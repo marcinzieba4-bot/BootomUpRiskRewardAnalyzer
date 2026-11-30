@@ -38076,7 +38076,9 @@ Controls and checks (before any outcome):
   before that year is current.
 - **Regression:** the 2008-2021 sheet regenerates byte for byte from the filings, the 732 earlier models rebuild byte for byte, and the
   shared code is untouched but for NFLX's firewall entries and the one anachronism term.
-- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (result below).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all
+  38 cutoffs (2022-01-03, every print, vintage, guide, debt, repurchase and split date of the range, the split's effective date, the live
+  dates of GENAI and GLP1, and 2026-11-28: 732 to 988 dates each), 0 files changed and no planted text, on its first run, one cutoff at a time.
 
 Seen in the build (method behaviour, not tuned): **CHEAP on all 256 dates; legacy tier BUY on all 256.**
 - The anchor and the window decide every class: the last full year's GAAP EPS against the price, inside a ten-year window whose median
