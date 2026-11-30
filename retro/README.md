@@ -36040,7 +36040,11 @@ Controls and checks (before any outcome):
   2024-03-08); positive control 256 of 256. **Forward references:** 0 in 77 facts (the first run caught two in the author's notes, the
   FY2022 guide note naming the Q1 2022 release and the distribution note naming its effective date: reworded). **Self-text scan:** 0 misses
   in 736 tokens with `--allow` for "Diversified" (carried), "ENERGY" and "GLP" (theme names) and "SO Mirant" (a method reference).
-- **Firewall:** see below (run after the build, validation outputs and this section were committed and pushed, before any outcome).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 15 cutoffs (2022-01-26, 2022-02-14, 2022-04-26, 2022-07-26, 2022-10-25, 2023-01-24, 2024-01-23, 2024-03-08, 2024-04-01,
+  2024-07-26, 2025-01-21, 2025-02-05, 2026-01-20, 2026-10-20 and 2026-11-28: 735 to 988 dates each, 2008-2021 included), 0 files changed
+  and no planted text, run one at a time. Besides the earlier plants, each cutoff plants later GENAI and GLP1 readings and an excluded
+  year on the vintage, a print basis, a later adjusted-basis EPS note and sales bound for every guided year, and a later distribution.
 
 Seen in the build (method behaviour, not tuned). The window holds 2012-2026 days on 3M's own earnings, a median of 19.3-20.2x:
 - **CHEAP 152, RICH 101, FAIR 3 of 256 dates;** legacy tiers BUY 152, AVOID 97, WATCHLIST 4, ACCUMULATE 3. 2022: CHEAP 45, RICH 5, FAIR
