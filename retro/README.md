@@ -37761,6 +37761,168 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/NFLX/FINDINGS.md` (the 2014-2017 section): hypotheses, never inputs.
 
+### NFLX 2018-2021: the FY2017-FY2020 vintages, consolidated point forecasts, the yearly operating margin targets, paid memberships from Q4 2018, the 2021 repurchases, EV and CRYPTO out of scope
+
+209 weekly dates, 2018-01-05 to 2021-12-31, on the same method (r2), builder and rule-T thresholds. The owner asked for 2018-2021 ("find
+newest code. do retrospective analysis for NFLX, 2018-2021. same rules as before"); the code is the branch
+`claude/determined-ramanujan-cxdmz3` at a0b5bd31 (NFLX 2008-2017 merged, with WFC, PYPL, AXP, META and the 46 tickers before them), as
+the coordinating session named it; nothing else was merged in. WFC, AXP and META were built in other sessions at the same time; this
+section touches none of them. The fact sheet only gains facts: `gen_nflx_1821.py` appends to the 2008-2017 sheet that `gen_nflx.py`,
+`gen_nflx_1013.py` and `gen_nflx_1417.py` regenerate byte for byte, and asserts every earlier source, print, guide, vintage, split, debt
+fact, guidance-policy sentence and the rule-T block unchanged; the 523 earlier models rebuild byte for byte after the builder changes
+below.
+
+```bash
+python3 retro/tools/edgar.py fetch 1065280 <dir> --from 2002-01-01 --to 2022-02-05 --forms 8-K 8-K/A 10-K 10-Q 424B4
+python3 -I retro/generators/nflx/gen_nflx.py --filings <dir> --out <s>/b0809.json             # the 2008-2009 sheet
+python3 -I retro/generators/nflx/gen_nflx_1013.py --filings <dir> --base <s>/b0809.json --out <s>/b1013.json
+python3 -I retro/generators/nflx/gen_nflx_1417.py --filings <dir> --base <s>/b1013.json --out <s>/b1417.json   # = the 2008-2017 sheet
+python3 -I retro/generators/nflx/gen_nflx_1821.py --filings <dir> --base <s>/b1417.json      # appends 2018-2021 -> retro/facts/NFLX.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_nflx_1821.json                            # 480/480
+python3 retro/build_nflx.py --weekly 2018-01-01 2021-12-31                                  # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/NFLX/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/nflx/controls_nflx.py --from 2018-01-01 --to 2022-01-01 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/nflx/sens_nflx_1821.py <scratch> --filings <dir>
+```
+
+**A full-data batch.** On 2026-11-30 `www.sec.gov` served every filing document to `edgar.py`'s plain client name (no contact address),
+and `data.sec.gov` the submissions index; EDGAR full-text search was not used.
+
+Read, by the session's model directly with no delegated transcription: the 16 letters to shareholders of Q4 2017 to Q3 2021 (8-K exhibit
+99.1: the summary table and its forecast column, the statements of operations, balance sheets and cash flows, and every sentence on the
+year's operating margin, revenue, operating income, net income and repurchases); the FY2017-FY2020 10-Ks (Items 1, 1A, 5, 6, 7 and 8
+searched for the history, the 'why', any cyclical, cloud, e-commerce, MVPD, electric vehicle, crypto, climate, repurchase and dividend
+wording); the 8-K of 2019-01-02 (the reclassification of personnel costs, with its exhibit's revised 2016-2018 quarters); the 8-K of
+2019-12-16 (the regional streaming history: no figure the models read, unencoded); the debt 8-Ks of 2018-04-26, 2018-10-26, 2019-04-29,
+2019-10-25 and 2020-04-28 and the revolving credit amendments of 2019-04-01 and 2021-06-17; the Q1 2021 letter's 8-K (Item 8.01, the
+repurchase authorization); the other 8-Ks of 2018-2021 by their items (officers, directors, votes, bylaws, the 2020 derivative settlement
+notice). **Not read:** the 10-Qs beyond their listing (the letters carry every figure the models use), the proxy statements, the video
+interviews and investor pages the letters link (none filed), and every filing after 2021-12-31 but the listing. The 28 sources are
+`NF77`-`NF104`; the batch adds 480 checklist strings, each found word for word in its own filing.
+
+Decided on 2026-11-30, in a new session that did not open the 2008-2017 outcomes, `SERIES.md` or `FINDINGS.md`, before any 2018-2021
+outcome was computed:
+
+- **Release timing.** Every letter of Q4 2017 to Q3 2021 was accepted after the close (16:02-17:09 ET), so each print is dated the next
+  trading day and the week's date is the trading day after it: 2018-01-23, 2018-04-17, 2018-07-17, 2018-10-17, 2019-01-18, 2019-04-17,
+  2019-07-18, 2019-10-17, 2020-01-22, 2020-04-22, 2020-07-17, 2020-10-21, 2021-01-20, 2021-04-21, 2021-07-21 and 2021-10-20. Two
+  letters came out on a Thursday (Q4 2018, Q2 2020), so their prints are dated the Friday and meet that Friday's close (public before
+  the open; the 2008-2009 rule). The 10-Ks were all accepted after the close (2018-01-29, 2019-01-29, 2020-01-29, 2021-01-28: dated
+  2018-01-30, 2019-01-30, 2020-01-30, 2021-01-29). A Q4 print's twelve-month columns extend the history until the 10-K (`fy_actual`):
+  FY2017 on 2018-01-24, FY2018 on 2019-01-18 and 2019-01-25, FY2019 on 2020-01-23, FY2020 on 2021-01-21.
+- **History: four more vintages,** each year from the latest filing that reports it (GAAP diluted EPS, revenues and diluted shares from
+  Item 6, which every 10-K of the range still prints; margins from the statements; the tax rate as income before income taxes less net
+  income over income before income taxes, as the FY2020 10-K prints the provision in parentheses): FY17 $1.25, FY18 $2.68, FY19 $4.13,
+  FY20 $6.08; no earlier year is restated (asserted). The ten fiscal years to the latest one: 2007, 2008, 2009 and 2010 leave one by one,
+  so the P/E window is ten years of days on every date. **No year meets the one-off tests:** the letters print no non-GAAP EPS (their
+  non-GAAP measures are free cash flow and EBITDA, then adjusted EBITDA), and FY2017's Tax Cuts and Jobs Act charge ("$79.1 million as
+  additional income tax expense in the fourth quarter of 2017", the FY2017 10-K) is under half its $558.9 million of net income with no
+  filing printing the year without it, so GAAP stands; the Q4 2019 tax true-up the letter describes (the final regulations, "we had
+  over-accrued in the first three quarters of 2019") falls inside the year.
+- **Current-FY EPS: the rollover rule.** No letter gives a fiscal-year EPS, net income or revenue range or point (the generator lists
+  every letter sentence that names a full year with a dollar figure for review: three, all actuals of the year just ended). So the last full
+  year's GAAP EPS stands: FY16's $0.43 to 2018-01-19, FY17's $1.25 from 2018-01-24, FY18's $2.68 from 2019-01-18, FY19's $4.13 from
+  2020-01-23 and FY20's $6.08 from 2021-01-21.
+- **Forward revenue growth: the consolidated point forecasts.** Every letter's summary table forecasts the next quarter's consolidated
+  revenue (the 'Total (Including DVD)' block to the Q3 2018 letter; from the Q4 2018 letter the table drops its blocks, with "Note: Figures
+  are consolidated, including DVD."), read against the year-ago quarter's revenues from that quarter's own letter (the level rule; a
+  one-value guide, the PYPL rule, as from the Q1 2017 letter): +39.8% for Q1 2018 down to +16.1% for Q4 2021. The forecast column's
+  operating margin, net income and EPS are display only.
+- **The full-year operating margin targets are guided steps.** Each letter states the year's operating margin target in numbers, method
+  r2's guided step from the last full year's operating margin (the FY2010 and FY2017 target rule), the latest letter's figure for the
+  current year winning: FY2018 10% (Q4 2017 letter), then "10%-11%" (Q1 2018), read at its midpoint, 10.5% (new: `op_margin_range`, the
+  range shown in the guide line), which the Q2 and Q3 2018 letters restate in words ("near the lower end of our 10-11% target range", "at
+  the lower end of the 10%-11% range"), so the range stands (step 4's rule); FY2019 13% (Q3 2018 to Q3 2019); FY2020 16% (Q4 2019 to Q2
+  2020), then "our FY20 operating margin is now expected to be 18% (vs. 16% originally)" (Q3 2020); FY2021 19% (Q2 and Q3 2020), then 20%
+  (Q4 2020 to Q3 2021, the last "20% or slightly better"). The Q3 2019 letter's "another 300 basis points" for 2020 is words with no level
+  (display). A target for the next year counts only once that year is current, by which time a later letter restates it. Steps: +270bp in
+  January 2018 (FY2017's 7% on FY2016), +283bp then +333bp (2018), +284bp (2019), +308bp then +508bp (2020), +166bp (2021).
+- **Signals: total memberships to Q3 2018, then paid memberships.** The subscriber signal keeps the 'Total Memberships' row under 'Total
+  Streaming' (paid and free trials, the row read from the Q1 2014 letter) while the table prints it, to the Q3 2018 letter; from the Q4
+  2018 letter the table states 'Global Streaming Paid Memberships' only (the FY2018 10-K's other data: "Global streaming paid memberships
+  at end of period"), with the year-ago quarter in the same table, so the signal reads paid memberships (a seam, named in each print's
+  note; `subs_paid`), through `nflx4_engine.py.tmpl`, the nflx3 copy whose second catalyst names the paid memberships (scoring unchanged).
+  Churn and subscriber acquisition cost stay n/r. The gross margin is revenues less cost of revenues; from Q4 2018 cost of revenues
+  includes the personnel costs reclassified by the 8-K of 2019-01-02 ("This change has no impact on operating profit or margin or total
+  operating expenses"), each letter's year-ago column on the same basis (asserted: the Q4 2018 letter's Q4 2017 figure is the 8-K's revised
+  one), the 2018 letters before it as first reported.
+- **No dividend; the 2021 repurchases are text.** Each 10-K states no dividend (in three wordings, quoted); the FY2020 10-K: "As our cash
+  provided by operating activities grows and exceeds our minimum cash needs, our future capital allocation may include stock repurchase
+  programs." The Q1 2021 letter's 8-K (Item 8.01): "In March 2021, our Board of Directors authorized the repurchase of up to $5 billion of
+  our common stock, with no expiration date."; the Q2 and Q3 2021 letters report $500 million and $100 million of repurchases. They are
+  `buyback_programs` (new for NFLX, the META encoding: the capital-return text only; the builder's BASE has no buyback term, and the
+  repurchases reach the models through the diluted shares). The debt notes (5.875% due 2028; 6.375% and €4.625% due 2029; 5.375% and
+  €3.875% due 2029; 4.875% and €3.625% due 2030; 3.625% and €3.000% due 2025) and the revolving credit facility ($750 million from the
+  amendment of 2019-03-29, $1 billion from 2021-06-17) are balance text from the 8-K that sells or amends them.
+- **Durability: DURABLE, risk 2** (no 10-K of FY2017-FY2020 contains "cyclical"; asserted). The "why" quotes each 10-K's opening (the
+  "internet television network" of FY2017, the "internet entertainment service" of FY2018, the "subscription streaming entertainment
+  service" of FY2019, "one of the world's leading entertainment services" of FY2020), its intensely competitive market and its MVPD
+  competitor sentence. **Live themes, each read on Netflix's own 10-K, none in scope**, the "why" quoting every live theme's scope and the
+  reading (text only): CLOUD (the AWS sentence), ECOMMERCE (the consumer-customs sentence and, new in the quotes, the 10-Ks' "internet based
+  e-commerce or entertainment video providers" competitor sentence: Netflix sells no physical goods), STREAMING (the company's own market,
+  the LLY GLP1 reading, as in 2015-2017), ENERGY_TRANSITION (no oil, gas, climate or greenhouse words, asserted), and from their live
+  dates **EV** (2020-01-01: no 10-K names electric vehicles) and **CRYPTO** (2020-10-21: no 10-K names crypto, bitcoin or blockchain),
+  both asserted on every 10-K of the range. The watch list stays empty.
+- **Anachronism list:** "Bridgerton" (first in the Q4 2020 letter, 2021-01-20) and "Squid Game" (first in the Q3 2021 letter,
+  2021-10-20) join `taxonomy_eras.json`, each the first filing read for NFLX that names it; no model of any ticker contains either.
+
+Builder and engine changes (none alters a 2008-2017 model): `op_margin_range` (a target range at its midpoint, the range in the guide
+line), the EV and CRYPTO readings, the e-commerce competitor sentence where a vintage quotes it, `buyback_programs` in the capital-return
+text, and `nflx4_engine.py.tmpl` for a print with paid memberships. The firewall plants a later repurchase fact, a target range and the
+vintage's competitor words too; `controls_nflx.py` also changes each repurchase fact's text.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Each carries false calendar-year warnings, as before: the gross margin's XBULL line
+  (2030.0bp), the notes' maturities ("due 2021" to "due 2030") and the revolving credit facility's ("maturing 2024", "maturing 2026").
+- **Self-text scan:** 0 misses of 1,022 tokens over 94 facts (the first run flagged "8-Ks" in four of the batch's own debt notes, reworded
+  "8-K filings" before validation, text only). **Forward references:** 53, each a forecast's own quarter label, a target's own year in its
+  letter ("for 2021", Q2 and Q3 2020) or a note's maturity, all stated in the filing on its date.
+- **Leak scan:** 0 hits in 119,066 (model, later token) pairs; positive control 209 of 209.
+- **Controls** (`controls_nflx.py --from 2018-01-01 --to 2022-01-01 --start 2018-01-01 --end 2021-12-31`, in memory): running at this commit; the result follows in the firewall commit.
+- **Regression:** the 2008-2017 sheet regenerates byte for byte from the filings, the 523 earlier models rebuild byte for byte, and the
+  shared code is untouched but for NFLX's firewall entries and the two anachronism terms.
+- **Firewall:** run after this section is committed and pushed; the result follows in its own commit.
+
+Seen in the build (method behaviour, not tuned): **RICH 44, FAIR 10, CHEAP 155**; legacy tier BUY 185, ACCUMULATE 21, AVOID 2,
+WATCHLIST 1.
+- The anchor still decides most classes: the last full year's GAAP EPS against the price. FY17's $1.25 puts 2018 at 197-514x against a
+  window median of 103-129x (RICH 44, FAIR on the three dates after the Q4 2017 print and in the December 2018 sell-off); from the Q4 2018
+  print FY18's $2.68 (98-270x), FY19's $4.13 (81-133x) and FY20's $6.08 (80-124x) sit at or under the median (116-131x), whose ten-year
+  window still holds the low-earnings years 2012 and 2015-2016, so every date from 2019-01-18 is CHEAP.
+- **BASE** is the next-quarter point forecast on every date: +27.8% to +41.2% (2018), +21.4% to +31.3% (2019), +20.2% to +30.0% (2020),
+  +16.1% to +23.6% (2021).
+- **The margin steps** (+166bp to +508bp) lift the margin signal on every date; the paid-membership growth (+8% to +27%) sits under its
+  BEAR line (+29%) on every print, the drag of the composite.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline; `sens_nflx_1821.py`; no
+outcome consulted):
+- **a five-year P/E window: 75 classes** (RICH to CHEAP 29, CHEAP to FAIR 23, RICH to FAIR 13, FAIR to CHEAP 10; 2018-01-05 to
+  2021-12-31) and 41 tiers: the batch's largest call, a frozen rule (the ten-year window) rather than a reading of this batch;
+- **no operating margin step** (the 2018-2021 targets unused, the latest quarter's margin change instead): 44 classes (CHEAP to FAIR 36,
+  FAIR to RICH 8; 2018-02-02 to 2021-01-08) and 51 tiers, the largest reading of this batch;
+- every data signal at its BEAR value, or at its XBULL value: 38 classes each (RICH to FAIR, 2018-02-16 to 2018-11-30), no tier;
+- the memberships unused (subscribers n/r): 17 classes (RICH to FAIR, 2018), no tier;
+- FY2017 at $1.43 without the Tax Act charge ($79.1 million over 446.8 million diluted shares, test only): 11 classes (RICH to FAIR, 2018)
+  and 19 tiers;
+- the next-quarter revenue forecasts unused (the latest quarter's revenue growth): 2 classes (RICH to FAIR, November 2018), 11 tiers;
+- paid memberships from the Q4 2017 letter (in place of total memberships to Q3 2018): no class, no tier;
+- the FY2018 range read at its lower end (10%) from the Q2 2018 letter's words: no class, 2 tiers.
+The classes of 2019-2021 rest on the anchor against the ten-year window (only the margin step and a five-year window move them); those of
+2018 also on the signals.
+
+Judgement calls that could carry hindsight:
+- the rollover rule throughout (no fiscal-year EPS guide: the last full year's GAAP EPS), with the ten-year window holding 2012's and
+  2015-2016's low earnings, which makes every date from the Q4 2018 print CHEAP; a rule applied as written, by a builder who knows
+  Netflix's later price path and earnings;
+- the operating margin targets read as guided steps, the FY2018 range at its midpoint through the "lower end" words, and the Q3 2020
+  "now expected to be 18%" read as the year's target;
+- total memberships read to Q3 2018 and paid memberships after (a seam), and the frozen rule-T lines on DVD-era years;
+- GAAP EPS with FY2017's Tax Act charge in, DURABLE, and STREAMING, ECOMMERCE, CLOUD, ENERGY_TRANSITION, EV and CRYPTO read as out of
+  scope (label and text only, untested);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/NFLX/FINDINGS.md` (the 2018-2021 section): hypotheses, never inputs.
+
 ## META (Facebook, Inc.): the forty-ninth ticker, in staging, from its 2012 listing (2012-05-18 to 2013-12-31 so far)
 
 The META series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
