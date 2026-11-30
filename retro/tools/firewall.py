@@ -192,7 +192,8 @@ per-share point guide, a net income range with a note, the climate-demand words,
 from OKE 2022-2026 also the climate risk factor heading, the cloud vendor words and the AI words); HON: a print whose segment sales,
 segment and pre-tax margins, EPS, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest vintage
 (or Q4 print) before CUTOFF, a later vintage with planted texts, figures, kind, window start and an excluded year, and a later EPS range,
-point and sales guide for every year guided before CUTOFF and for the cutoff's year and the next;
+point and sales guide for every year guided before CUTOFF and for the cutoff's year and the next (from HON 2010-2013 also a later
+segment margin guide and a later Q4 print restating every year of the history);
 WM: a print whose yield, volume,
 revenue, margins, EPS, notes and raw figures are absurd, a later vintage with planted texts, figures, window start and an excluded
 year, a later EPS guide and a later margin guide for every year guided before CUTOFF and for the cutoff's year and the next, and a
@@ -1758,7 +1759,9 @@ try:
         last["fy_actual"] = {"fy": max(rep_y) + 1, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01,
                              "diluted_shares_m": 1.0, "op_margin": -50.0, "op_margin_note": "PLANTED", "pretax_margin": -50.0,
                              "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "sales_growth": -60.0,
-                             "normalization_note": "PLANTED"}
+                             "normalization_note": "PLANTED",
+                             # (HON 2010-2013) the planted print republishes every year of the history before CUTOFF
+                             "restates": {y: {"eps": 0.01, "note": "PLANTED"} for y in v0["eps_normalized"]}}
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
                  tax_note="PLANTED", prev_fy_sales_growth=-60.0, dividend_annual=9.99, dividend_note="PLANTED", fcf_b=99.0,
@@ -1775,7 +1778,8 @@ try:
                 g.update(quote="PLANTED", eps_guide_note="PLANTED", rev_guide_usd_b=[0.1, 0.2], note="PLANTED")
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
-                                "eps_guide": [0.01, 0.01], "eps_guide_note": "PLANTED", "rev_guide_usd_b": [0.01, 0.01], "note": "PLANTED"})
+                                "eps_guide": [0.01, 0.01], "eps_guide_note": "PLANTED", "rev_guide_usd_b": [0.01, 0.01], "note": "PLANTED",
+                                "seg_margin_guide": [99.0, 99.0]})          # (HON 2010-2013) a later segment margin guide
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
                                 "eps_guide": [0.01, 0.02], "eps_guide_note": "PLANTED", "rev_guide_usd_b": None, "note": "PLANTED"})
         for x in f.get("listings", []):    # the planted later listing names a symbol, as the encoded one does
