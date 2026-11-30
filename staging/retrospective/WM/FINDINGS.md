@@ -62,3 +62,343 @@ hurdle or beat the benchmark (SPY), RICH should miss the hurdle and lag it, FAIR
 - **The kind held:** DURABLE then (no 10-K called the business cyclical), DURABLE in today's profile (risk 1). Label only.
 - One stock and two years: the pattern "an early low-EPS year in the window makes a steady compounder look cheap" is a hypothesis to test
   on other tickers whose history starts after losses, not a rule.
+
+# WM 2010-2013 (209 dates, 2010-01-08 to 2013-12-31): HINDSIGHT
+
+Written after the build, validation outputs, README section ("WM 2010-2013") and firewall result were committed and pushed, from
+`outcome.json` only (labels, never inputs). Written in the session that built 2010-2013 without opening the 2008-2009 outcomes or
+findings above. Nothing here may feed the fact sheet, the builder or a rule; every pattern is a hypothesis for other tickers or periods.
+
+## Summary (2-year total return incl. dividends; SPY the benchmark; hurdle 15%/yr)
+
+| Class | Dates | Median 2-yr | Median vs SPY | Cleared hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| CHEAP | 112 | +25.0% | -10.9pp | 47 | 15 | +15.1% | 47 |
+| FAIR | 38 | +10.5% | -12.4pp | 11 | 8 | -7.3% | 24 |
+| RICH | 59 | +30.1% | +6.4pp | 24 | 40 | +21.4% | 16 |
+
+| Legacy tier | Dates | Median 2-yr | Median vs SPY | Cleared hurdle | Beat SPY |
+|---|---|---|---|---|---|
+| BUY | 90 | +27.0% | -10.4pp | 43 | 11 |
+| ACCUMULATE | 53 | +9.7% | -12.9pp | 10 | 8 |
+| WATCHLIST | 20 | +53.3% | +6.1pp | 17 | 13 |
+| AVOID | 46 | +29.0% | +6.1pp | 12 | 31 |
+
+By year and class: 2010 CHEAP 41 (median +8.8%, none cleared the hurdle or beat SPY), FAIR 10 (-0.6%); 2011 CHEAP 35 (+38.3%, 23
+cleared), FAIR 17 (+9.6%, none); 2012 CHEAP 36 (+40.1%, 24 cleared), FAIR 11 (+53.3%), RICH 5 (+37.2%); 2013 RICH 53 (+29.7%, 38 beat
+SPY). The call held on 87 of 209 dates.
+
+## Hypotheses (not rules)
+
+- **The class did not rank the outcomes.** RICH (nearly all in 2013) returned more than CHEAP and beat SPY on 40 of 59 dates; the
+  2013 re-rating from 17x to 21x the guided EPS kept going. A stock's own ten-year P/E distribution, with a median falling from 18x to
+  16.6x as low-earnings 2001 days left the window, called a durable compounder RICH at the start of a long multiple expansion. Test:
+  do own-history RICH calls on DURABLE, low-beta names lag the market less than on cyclical ones?
+- **CHEAP in 2010 did poorly** (none of 41 cleared the hurdle): flat EPS guides (FY10E $2.11, FY11E $2.27 lowered to $2.16) and a
+  price near 16x left the stock range-bound for two years. CHEAP from 2011-07 on (14-15x, after the guide cut) did well. Price level
+  within the window mattered more than the class threshold.
+- **FAIR was the weakest class** (median +10.5%, below SPY), driven by late-2010/early-2011 dates bought near the range's top.
+- The weak tie between the classes and outcomes echoes the sensitivities: the classes rest mostly on the window and the frozen signals,
+  not on the EPS readings, which moved few classes.
+
+## Tables (`python3 retro/generators/wm/findings_tables.py 2010,2011,2012,2013`)
+
+
+## 2010 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2010-01-08 to 2010-01-08) | 1 | +4.0% | +4.0% to +4.0% | 0 | 0 | +2.0% | 1 |
+| class FAIR, legacy tier BUY (2010-01-15 to 2010-01-22) | 2 | +11.3% | +8.3% to +11.3% | 0 | 0 | +5.9% | 2 |
+| class CHEAP, legacy tier BUY (2010-01-29 to 2010-12-03) | 32 | +9.3% | +1.4% to +19.4% | 0 | 0 | +1.3% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2010-04-16 to 2010-11-26) | 9 | -1.2% | -2.4% to +8.5% | 0 | 0 | -4.7% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2010-10-01 to 2010-12-31) | 8 | -1.7% | -4.3% to +3.5% | 0 | 0 | -7.8% | 0 |
+| FY09E $1.97 (the Q3 2009 release's $1.95-1.99) (2010-01-08 to 2010-02-12) | 6 | +16.8% | +4.0% to +19.4% | 0 | 0 | +8.3% | 3 |
+| FY10E $2.11 (the Q4 2009 release's $2.09-2.13) (2010-02-17 to 2010-04-23) | 10 | +10.5% | +8.2% to +15.9% | 0 | 0 | +0.7% | 0 |
+| FY10E $2.11 (the Q1 2010 release's $2.09-2.13) (2010-04-30 to 2010-07-23) | 13 | +8.4% | +5.0% to +13.1% | 0 | 0 | +2.2% | 0 |
+| FY10E $2.11 (the Q2 2010 release's $2.09-2.13) (2010-07-30 to 2010-12-31) | 23 | +0.6% | -4.3% to +14.2% | 0 | 0 | -5.0% | 0 |
+| latest print Q3 2009 (2010-01-08 to 2010-02-12) | 6 | +16.8% | +4.0% to +19.4% | 0 | 0 | +8.3% | 3 |
+| latest print Q4 2009 (2010-02-17 to 2010-04-23) | 10 | +10.5% | +8.2% to +15.9% | 0 | 0 | +0.7% | 0 |
+| latest print Q1 2010 (2010-04-30 to 2010-07-23) | 13 | +8.4% | +5.0% to +13.1% | 0 | 0 | +2.2% | 0 |
+| latest print Q2 2010 (2010-07-30 to 2010-10-22) | 13 | +8.4% | -4.3% to +14.2% | 0 | 0 | -4.4% | 0 |
+| latest print Q3 2010 (2010-10-29 to 2010-12-31) | 10 | +0.4% | -2.4% to +3.5% | 0 | 0 | -5.8% | 0 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +11.2% to +44.6%
+1y range -10.8 24.3 excess 2y -34.9 -7.9
+drawdown -28.9 -28.9
+
+## 2011 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier ACCUMULATE (2011-01-07 to 2011-07-08) | 14 | +13.1% | +1.5% to +16.8% | 0 | 0 | -9.9% | 11 |
+| class FAIR, legacy tier WATCHLIST (2011-01-28 to 2011-02-11) | 3 | +2.8% | +2.6% to +3.6% | 0 | 0 | -10.9% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2011-02-18 to 2011-06-24) | 7 | +10.1% | +3.8% to +17.8% | 0 | 0 | -8.2% | 0 |
+| class CHEAP, legacy tier BUY (2011-02-25 to 2011-12-30) | 28 | +41.9% | +6.1% to +60.1% | 23 | 8 | +20.7% | 23 |
+| FY10E $2.11 (the Q2 2010 release's $2.09-2.13) (2011-01-07 to 2011-02-11) | 6 | +2.6% | +1.5% to +3.6% | 0 | 0 | -9.9% | 0 |
+| FY11E $2.27 (the Q4 2010 release's $2.24-2.30) (2011-02-18 to 2011-04-21) | 10 | +8.9% | +3.8% to +11.1% | 0 | 0 | -8.9% | 3 |
+| FY11E $2.27 (the Q1 2011 release's $2.24-2.30) (2011-04-29 to 2011-07-22) | 13 | +16.2% | +9.7% to +25.6% | 0 | 0 | -4.8% | 8 |
+| FY11E $2.16 (the Q2 2011 release's $2.14-2.18) (2011-07-29 to 2011-10-21) | 13 | +39.8% | +32.8% to +51.6% | 13 | 3 | +17.0% | 13 |
+| FY11E $2.16 (the Q3 2011 release's $2.14-2.18) (2011-10-28 to 2011-12-30) | 10 | +50.1% | +37.8% to +60.1% | 10 | 5 | +26.3% | 10 |
+| latest print Q3 2010 (2011-01-07 to 2011-02-11) | 6 | +2.6% | +1.5% to +3.6% | 0 | 0 | -9.9% | 0 |
+| latest print Q4 2010 (2011-02-18 to 2011-04-21) | 10 | +8.9% | +3.8% to +11.1% | 0 | 0 | -8.9% | 3 |
+| latest print Q1 2011 (2011-04-29 to 2011-07-22) | 13 | +16.2% | +9.7% to +25.6% | 0 | 0 | -4.8% | 8 |
+| latest print Q2 2011 (2011-07-29 to 2011-10-21) | 13 | +39.8% | +32.8% to +51.6% | 13 | 3 | +17.0% | 13 |
+| latest print Q3 2011 (2011-10-28 to 2011-12-30) | 10 | +50.1% | +37.8% to +60.1% | 10 | 5 | +26.3% | 10 |
+3y (52 dates with one): 23 of 52 cleared, 1 beat SPY; range +20.2% to +74.4%
+1y range -13.4 26.0 excess 2y -18.6 6.9
+drawdown -28.9 -14.2
+
+## 2012 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2012-01-06 to 2012-10-12) | 27 | +40.4% | +24.8% to +57.7% | 20 | 3 | +26.2% | 20 |
+| class CHEAP, legacy tier ACCUMULATE (2012-01-27 to 2012-11-16) | 9 | +29.3% | +23.3% to +65.5% | 4 | 4 | +18.2% | 4 |
+| class FAIR, legacy tier ACCUMULATE (2012-07-27 to 2012-11-30) | 6 | +57.6% | +37.7% to +64.6% | 6 | 4 | +36.7% | 6 |
+| class RICH, legacy tier WATCHLIST (2012-08-03 to 2012-12-21) | 5 | +37.2% | +36.1% to +58.8% | 5 | 2 | +23.5% | 0 |
+| class FAIR, legacy tier WATCHLIST (2012-08-31 to 2012-12-28) | 5 | +53.3% | +44.3% to +62.3% | 5 | 4 | +33.2% | 5 |
+| FY11E $2.16 (the Q3 2011 release's $2.14-2.18) (2012-01-06 to 2012-02-10) | 6 | +35.5% | +24.1% to +41.4% | 3 | 0 | +20.9% | 3 |
+| FY12E $2.26 (the Q4 2011 release's $2.22-2.30) (2012-02-17 to 2012-04-20) | 10 | +26.0% | +23.3% to +34.5% | 1 | 0 | +19.6% | 1 |
+| FY12E $2.26 (the Q1 2012 release's $2.22-2.30) (2012-04-27 to 2012-07-20) | 13 | +44.3% | +34.1% to +47.9% | 13 | 0 | +30.1% | 13 |
+| FY12E $2.175 (the Q2 2012 release's $2.15-2.20) (2012-07-27 to 2012-10-26) | 14 | +46.5% | +36.1% to +57.7% | 14 | 8 | +28.0% | 11 |
+| FY12E $2.105 (the Q3 2012 release's $2.08-2.13) (2012-11-01 to 2012-12-28) | 9 | +58.8% | +53.3% to +65.5% | 9 | 9 | +34.3% | 7 |
+| latest print Q3 2011 (2012-01-06 to 2012-02-10) | 6 | +35.5% | +24.1% to +41.4% | 3 | 0 | +20.9% | 3 |
+| latest print Q4 2011 (2012-02-17 to 2012-04-20) | 10 | +26.0% | +23.3% to +34.5% | 1 | 0 | +19.6% | 1 |
+| latest print Q1 2012 (2012-04-27 to 2012-07-20) | 13 | +44.3% | +34.1% to +47.9% | 13 | 0 | +30.1% | 13 |
+| latest print Q2 2012 (2012-07-27 to 2012-10-26) | 14 | +46.5% | +36.1% to +57.7% | 14 | 8 | +28.0% | 11 |
+| latest print Q3 2012 (2012-11-01 to 2012-12-28) | 9 | +58.8% | +53.3% to +65.5% | 9 | 9 | +34.3% | 7 |
+3y (52 dates with one): 52 of 52 cleared, 38 beat SPY; range +52.1% to +82.8%
+1y range 6.6 48.5 excess 2y -16.5 18.4
+drawdown -14.2 -12.3
+
+## 2013 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2013-01-04 to 2013-03-08) | 7 | +56.5% | +47.9% to +60.5% | 7 | 7 | +27.0% | 0 |
+| class RICH, legacy tier AVOID (2013-01-25 to 2013-12-31) | 46 | +29.0% | +20.6% to +56.8% | 12 | 31 | +19.7% | 15 |
+| FY12E $2.105 (the Q3 2012 release's $2.08-2.13) (2013-01-04 to 2013-02-08) | 6 | +56.6% | +49.8% to +60.5% | 6 | 6 | +28.7% | 0 |
+| FY13E $2.175 (the Q4 2012 release's $2.15-2.20) (2013-02-15 to 2013-04-19) | 10 | +49.9% | +43.8% to +57.0% | 10 | 10 | +25.6% | 0 |
+| FY13E $2.175 (the Q1 2013 release's $2.15-2.20) (2013-04-25 to 2013-07-26) | 14 | +25.5% | +20.6% to +39.0% | 1 | 1 | +18.5% | 13 |
+| FY13E $2.175 (the Q2 2013 release's $2.15-2.20) (2013-07-31 to 2013-10-25) | 13 | +29.7% | +24.4% to +34.6% | 1 | 11 | +19.7% | 2 |
+| FY13E $2.175 (the Q3 2013 release's $2.15-2.20) (2013-10-30 to 2013-12-31) | 10 | +25.7% | +22.1% to +33.5% | 1 | 10 | +15.0% | 0 |
+| latest print Q3 2012 (2013-01-04 to 2013-02-08) | 6 | +56.6% | +49.8% to +60.5% | 6 | 6 | +28.7% | 0 |
+| latest print Q4 2012 (2013-02-15 to 2013-04-19) | 10 | +49.9% | +43.8% to +57.0% | 10 | 10 | +25.6% | 0 |
+| latest print Q1 2013 (2013-04-25 to 2013-07-26) | 14 | +25.5% | +20.6% to +39.0% | 1 | 1 | +18.5% | 13 |
+| latest print Q2 2013 (2013-07-31 to 2013-10-25) | 13 | +29.7% | +24.4% to +34.6% | 1 | 11 | +19.7% | 2 |
+| latest print Q3 2013 (2013-10-30 to 2013-12-31) | 10 | +25.7% | +22.1% to +33.5% | 1 | 10 | +15.0% | 0 |
+3y (53 dates with one): 53 of 53 cleared, 53 beat SPY; range +52.2% to +75.9%
+1y range 5.8 33.9 excess 2y -11.5 15.8
+drawdown -16.0 -12.3
+landing {'BASE': 116, 'BEAR': 17, 'BULL': 76}
+drift {'{"then": {"kind": "DURABLE", "risk": 2}, "today": {"kind": "DURABLE", "reviewed": "2026-09-22", "risk": 1, "why": "Waste Management: landfill/collection moat wi'}
+2010-01-08 34.24 FY09E $1.97 (the Q3 2009 release's $1.95-1.99) Q3 2009 4.0 -11.7 32.2 11.2 2.0 -28.9 True BASE
+2010-01-15 33.25 FY09E $1.97 (the Q3 2009 release's $1.95-1.99) Q3 2009 8.3 -9.3 32.2 17.1 4.8 -28.9 True BASE
+2010-01-22 32.86 FY09E $1.97 (the Q3 2009 release's $1.95-1.99) Q3 2009 11.3 -14.0 32.2 21.1 5.9 -28.9 True BASE
+2010-01-29 32.05 FY09E $1.97 (the Q3 2009 release's $1.95-1.99) Q3 2009 16.8 -10.5 32.2 25.9 8.3 -28.9 False BASE
+2010-02-05 31.82 FY09E $1.97 (the Q3 2009 release's $1.95-1.99) Q3 2009 19.4 -11.3 32.2 25.7 9.0 -28.9 False BASE
+2010-02-12 31.83 FY09E $1.97 (the Q3 2009 release's $1.95-1.99) Q3 2009 18.9 -10.0 32.2 27.2 8.7 -28.9 False BASE
+2010-02-17 33.0 FY10E $2.11 (the Q4 2009 release's $2.09-2.13) Q4 2009 12.8 -15.3 32.2 23.4 4.7 -28.9 False BASE
+2010-02-26 33.02 FY10E $2.11 (the Q4 2009 release's $2.09-2.13) Q4 2009 15.9 -12.2 32.2 23.1 4.6 -28.9 False BASE
+2010-03-05 33.86 FY10E $2.11 (the Q4 2009 release's $2.09-2.13) Q4 2009 10.5 -13.5 32.2 21.8 1.9 -28.9 False BASE
+2010-03-12 33.42 FY10E $2.11 (the Q4 2009 release's $2.09-2.13) Q4 2009 12.4 -11.0 32.2 22.8 3.1 -28.9 False BASE
+2010-03-19 34.16 FY10E $2.11 (the Q4 2009 release's $2.09-2.13) Q4 2009 9.6 -16.1 32.2 21.5 0.7 -28.9 False BASE
+2010-03-26 34.43 FY10E $2.11 (the Q4 2009 release's $2.09-2.13) Q4 2009 10.6 -15.2 32.2 24.1 -0.2 -28.9 False BASE
+2010-04-01 34.58 FY10E $2.11 (the Q4 2009 release's $2.09-2.13) Q4 2009 8.8 -15.0 32.2 23.6 -0.8 -28.9 False BASE
+2010-04-09 34.77 FY10E $2.11 (the Q4 2009 release's $2.09-2.13) Q4 2009 8.2 -11.6 32.2 23.6 -1.5 -28.9 False BASE
+2010-04-16 35.03 FY10E $2.11 (the Q4 2009 release's $2.09-2.13) Q4 2009 8.5 -10.5 32.2 23.2 -2.3 -28.9 False BASE
+2010-04-23 35.53 FY10E $2.11 (the Q4 2009 release's $2.09-2.13) Q4 2009 8.4 -7.9 32.2 20.4 -3.8 -28.9 False BASE
+2010-04-30 34.68 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 6.3 -15.6 32.2 30.0 -1.7 -28.9 False BASE
+2010-05-07 32.86 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 11.6 -16.1 32.2 38.5 3.5 -28.9 False BASE
+2010-05-14 33.47 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 5.4 -16.7 32.2 36.2 1.3 -28.9 False BASE
+2010-05-21 32.4 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 9.0 -16.5 32.2 44.6 4.2 -28.9 False BASE
+2010-05-28 32.51 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 8.6 -16.7 32.2 42.2 3.6 -28.9 False BASE
+2010-06-04 31.56 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 9.3 -15.3 32.2 44.3 6.4 -28.9 False BEAR
+2010-06-11 32.77 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 6.6 -17.8 32.2 35.5 2.2 -28.9 False BEAR
+2010-06-18 33.53 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 5.0 -19.9 32.2 34.2 -0.4 -28.9 False BEAR
+2010-06-25 32.15 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 8.4 -18.1 32.2 34.5 3.6 -28.9 False BEAR
+2010-07-02 31.81 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 13.1 -25.5 32.2 40.0 4.4 -28.9 False BASE
+2010-07-09 32.78 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 9.0 -21.1 32.2 38.4 1.1 -28.9 False BASE
+2010-07-16 32.44 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 8.4 -23.4 32.2 41.8 1.9 -28.9 False BEAR
+2010-07-23 33.59 FY10E $2.11 (the Q1 2010 release's $2.09-2.13) Q1 2010 6.0 -21.0 32.2 38.6 -1.8 -28.9 False BASE
+2010-07-30 33.95 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 9.8 -20.6 32.2 35.1 -2.9 -28.9 False BASE
+2010-08-06 34.57 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 8.8 -20.0 32.2 35.3 -4.4 -28.9 False BASE
+2010-08-13 33.01 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 14.2 -20.5 32.2 44.3 0.5 -28.9 False BASE
+2010-08-20 33.6 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 11.0 -26.0 32.2 37.7 -1.0 -28.9 False BASE
+2010-08-27 33.62 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 9.4 -27.8 32.2 34.8 -0.9 -28.9 False BASE
+2010-09-03 34.11 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 8.4 -23.6 32.2 28.9 -2.3 -28.9 False BASE
+2010-09-10 34.0 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 8.9 -24.5 32.2 32.0 -1.8 -28.9 False BASE
+2010-09-17 35.0 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 4.8 -29.7 32.2 29.7 -4.4 -28.9 False BASE
+2010-09-24 35.76 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 -1.9 -33.3 32.2 28.3 -6.3 -28.9 False BEAR
+2010-10-01 35.93 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 -4.3 -34.9 32.2 27.4 -6.8 -28.9 False BEAR
+2010-10-08 36.35 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 -4.2 -33.7 32.2 22.9 -7.9 -28.9 False BEAR
+2010-10-15 36.61 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 -4.2 -31.2 32.2 24.6 -8.6 -28.9 False BEAR
+2010-10-22 36.79 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q2 2010 -4.0 -29.7 32.2 28.3 -9.1 -28.9 False BEAR
+2010-10-29 35.72 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 -1.2 -25.0 32.2 32.8 -6.4 -28.9 False BEAR
+2010-11-05 35.51 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 -1.4 -21.3 32.2 34.9 -5.8 -28.9 False BEAR
+2010-11-12 35.09 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 -1.5 -21.0 32.2 36.7 -4.7 -28.9 False BEAR
+2010-11-19 35.22 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 -2.4 -22.5 32.2 40.6 -5.0 -28.9 False BEAR
+2010-11-26 34.92 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 0.6 -22.6 32.2 42.9 -4.1 -28.9 False BEAR
+2010-12-03 34.8 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 1.4 -18.0 32.2 40.4 -3.7 -28.9 False BEAR
+2010-12-10 35.87 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 3.5 -15.3 32.2 36.0 -6.5 -28.9 False BASE
+2010-12-17 36.28 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 0.7 -18.7 32.2 31.5 -7.4 -28.9 False BASE
+2010-12-23 36.49 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 0.4 -17.8 32.2 34.2 -7.8 -28.9 False BASE
+2010-12-31 36.87 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 -1.7 -17.6 32.2 33.2 -8.7 -28.9 False BEAR
+2011-01-07 36.21 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 1.5 -17.8 32.2 33.4 -7.0 -28.9 False BASE
+2011-01-14 37.03 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 1.6 -16.4 32.2 28.4 -9.0 -28.9 False BASE
+2011-01-21 37.43 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 1.6 -18.4 32.2 26.0 -9.9 -28.9 False BASE
+2011-01-28 37.87 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 3.6 -18.3 32.2 20.6 -10.9 -28.9 False BASE
+2011-02-04 37.72 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 2.6 -15.8 32.2 20.7 -10.5 -28.9 False BASE
+2011-02-11 38.04 FY10E $2.11 (the Q2 2010 release's $2.09-2.13) Q3 2010 2.8 -15.5 32.2 23.8 -11.2 -28.9 False BASE
+2011-02-18 38.04 FY11E $2.27 (the Q4 2010 release's $2.24-2.30) Q4 2010 3.8 -13.5 32.2 20.8 -11.1 -28.9 False BASE
+2011-02-25 36.88 FY11E $2.27 (the Q4 2010 release's $2.24-2.30) Q4 2010 6.1 -10.8 32.2 22.0 -8.2 -28.9 False BASE
+2011-03-04 37.21 FY11E $2.27 (the Q4 2010 release's $2.24-2.30) Q4 2010 7.4 -12.3 32.2 22.6 -8.9 -28.9 False BASE
+2011-03-11 36.87 FY11E $2.27 (the Q4 2010 release's $2.24-2.30) Q4 2010 8.0 -15.6 32.2 23.5 -8.0 -28.9 False BASE
+2011-03-18 36.52 FY11E $2.27 (the Q4 2010 release's $2.24-2.30) Q4 2010 10.3 -15.5 32.2 24.8 -7.0 -28.9 False BASE
+2011-03-25 37.08 FY11E $2.27 (the Q4 2010 release's $2.24-2.30) Q4 2010 11.1 -11.4 32.2 21.0 -8.2 -28.9 False BASE
+2011-04-01 37.65 FY11E $2.27 (the Q4 2010 release's $2.24-2.30) Q4 2010 10.1 -11.5 32.2 22.7 -9.4 -28.9 False BASE
+2011-04-08 37.92 FY11E $2.27 (the Q4 2010 release's $2.24-2.30) Q4 2010 9.6 -12.4 32.2 22.0 -9.9 -28.9 True BASE
+2011-04-15 37.85 FY11E $2.27 (the Q4 2010 release's $2.24-2.30) Q4 2010 8.9 -12.9 32.2 20.7 -9.5 -28.9 True BASE
+2011-04-21 38.38 FY11E $2.27 (the Q4 2010 release's $2.24-2.30) Q4 2010 8.1 -12.4 32.2 20.2 -10.7 -28.9 True BASE
+2011-04-29 39.46 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 9.7 -11.4 32.2 22.1 -12.8 -28.6 True BASE
+2011-05-06 38.71 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 13.4 -11.5 32.2 23.6 -10.8 -28.2 True BASE
+2011-05-13 38.75 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 13.1 -13.2 32.2 24.9 -10.5 -28.2 True BASE
+2011-05-20 38.87 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 16.8 -12.5 32.2 22.7 -10.3 -27.5 True BASE
+2011-05-27 38.87 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 16.2 -11.9 32.2 23.5 -9.9 -27.5 True BASE
+2011-06-03 37.92 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 16.3 -14.2 32.2 28.2 -7.2 -25.9 True BASE
+2011-06-10 36.54 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 18.4 -15.3 32.2 33.7 -3.2 -25.9 False BASE
+2011-06-17 36.74 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 17.8 -15.7 32.2 32.2 -3.3 -25.9 False BASE
+2011-06-24 36.8 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 13.8 -14.8 32.2 32.3 -3.0 -25.9 False BASE
+2011-07-01 37.54 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 15.9 -9.1 32.2 30.9 -4.6 -25.9 True BASE
+2011-07-08 37.74 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 15.3 -11.2 32.2 29.6 -4.8 -25.4 True BASE
+2011-07-15 36.16 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 24.2 -8.1 32.2 35.0 -0.1 -23.0 False BASE
+2011-07-22 35.97 FY11E $2.27 (the Q1 2011 release's $2.24-2.30) Q1 2011 25.6 -4.8 32.2 35.7 1.0 -21.7 False BASE
+2011-07-29 31.49 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 41.9 6.9 32.2 58.5 15.9 -14.2 True BASE
+2011-08-05 30.37 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 50.0 2.9 32.2 60.7 20.7 -14.2 True BASE
+2011-08-12 30.79 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 49.4 1.1 32.2 61.7 19.6 -14.2 True BASE
+2011-08-19 29.4 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 51.6 -0.1 32.2 72.2 25.7 -14.2 True BASE
+2011-08-26 32.34 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 38.6 -7.3 32.2 57.3 14.7 -14.2 True BASE
+2011-09-02 30.71 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 39.8 -4.2 32.2 66.8 21.2 -14.2 True BASE
+2011-09-09 30.48 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 41.7 -8.1 32.2 68.5 22.5 -14.2 True BASE
+2011-09-16 32.01 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 38.3 -6.3 32.2 61.2 17.0 -14.2 True BASE
+2011-09-23 30.81 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 45.1 -10.1 32.2 66.4 22.2 -14.2 True BASE
+2011-09-30 32.56 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 35.4 -18.6 32.2 59.3 16.2 -14.2 True BASE
+2011-10-07 32.93 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 32.8 -17.3 32.2 55.1 15.4 -14.2 True BASE
+2011-10-14 32.92 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 35.4 -9.2 32.2 54.4 16.0 -14.2 True BASE
+2011-10-21 33.91 FY11E $2.16 (the Q2 2011 release's $2.14-2.18) Q2 2011 33.8 -11.9 32.2 52.2 13.2 -14.2 True BASE
+2011-10-28 33.72 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 37.8 -4.1 32.2 56.5 14.5 -14.2 True BASE
+2011-11-04 31.5 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 47.5 1.6 32.2 67.3 23.1 -14.2 True BASE
+2011-11-11 31.84 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 47.5 2.6 32.2 68.7 22.5 -14.2 True BASE
+2011-11-18 30.97 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 56.1 3.9 32.2 72.6 26.8 -14.2 True BASE
+2011-11-25 30.31 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 60.1 -0.5 32.2 74.4 30.3 -14.2 True BASE
+2011-12-02 31.23 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 53.2 3.6 32.2 69.1 27.3 -14.2 True BASE
+2011-12-09 31.66 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 50.1 1.3 32.2 68.4 26.3 -14.2 True BASE
+2011-12-16 31.0 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 50.4 -1.5 32.2 73.5 29.6 -14.2 True BASE
+2011-12-23 32.73 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 45.5 -4.1 32.2 69.8 23.4 -14.2 True BASE
+2011-12-30 32.71 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 46.0 -5.6 32.2 71.1 24.0 -14.2 True BASE
+2012-01-06 32.99 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 41.4 -6.5 32.2 68.7 23.4 -14.2 True BASE
+2012-01-13 33.4 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 37.5 -8.6 32.2 67.3 22.5 -14.2 True BASE
+2012-01-20 33.95 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 35.5 -8.6 32.2 68.7 20.9 -14.2 True BASE
+2012-01-27 34.81 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 27.6 -12.3 32.2 65.2 18.2 -14.2 False BASE
+2012-02-03 35.37 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 24.1 -10.2 32.2 60.1 16.7 -14.2 False BASE
+2012-02-10 35.21 FY11E $2.16 (the Q3 2011 release's $2.14-2.18) Q3 2011 29.3 -9.5 32.2 62.1 17.5 -14.2 False BASE
+2012-02-17 34.61 FY12E $2.26 (the Q4 2011 release's $2.22-2.30) Q4 2011 34.5 -5.1 32.2 68.5 19.9 -14.2 True BASE
+2012-02-24 35.64 FY12E $2.26 (the Q4 2011 release's $2.22-2.30) Q4 2011 23.3 -16.5 32.2 65.1 16.7 -14.2 False BASE
+2012-03-02 34.89 FY12E $2.26 (the Q4 2011 release's $2.22-2.30) Q4 2011 27.2 -13.2 32.2 69.8 19.4 -14.2 False BASE
+2012-03-09 34.9 FY12E $2.26 (the Q4 2011 release's $2.22-2.30) Q4 2011 26.9 -14.7 32.2 66.4 19.6 -14.2 False BASE
+2012-03-16 34.84 FY12E $2.26 (the Q4 2011 release's $2.22-2.30) Q4 2011 25.5 -10.3 32.2 68.8 20.0 -14.2 False BASE
+2012-03-23 34.95 FY12E $2.26 (the Q4 2011 release's $2.22-2.30) Q4 2011 24.8 -13.3 32.2 69.8 19.8 -14.2 False BASE
+2012-03-30 34.96 FY12E $2.26 (the Q4 2011 release's $2.22-2.30) Q4 2011 26.0 -10.5 32.2 67.1 19.9 -14.2 False BASE
+2012-04-05 35.11 FY12E $2.26 (the Q4 2011 release's $2.22-2.30) Q4 2011 27.4 -10.7 32.2 66.1 19.5 -14.2 False BASE
+2012-04-13 35.14 FY12E $2.26 (the Q4 2011 release's $2.22-2.30) Q4 2011 25.1 -12.1 32.2 68.6 19.6 -14.2 False BASE
+2012-04-20 35.96 FY12E $2.26 (the Q4 2011 release's $2.22-2.30) Q4 2011 24.9 -15.0 32.2 59.7 17.0 -14.2 False BASE
+2012-04-27 34.25 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 34.1 -3.3 32.2 65.5 23.0 -13.2 True BASE
+2012-05-04 33.97 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 38.5 -3.7 32.2 59.7 24.3 -13.2 True BASE
+2012-05-11 33.48 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 39.8 -3.7 32.2 60.8 26.2 -13.2 True BASE
+2012-05-18 32.3 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 44.6 -5.5 32.2 68.0 31.0 -13.2 True BASE
+2012-05-25 32.96 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 40.4 -8.8 32.2 65.3 28.4 -13.2 True BASE
+2012-06-01 32.16 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 47.9 -7.6 32.2 68.4 31.7 -13.2 True BASE
+2012-06-08 32.48 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 45.3 -6.5 32.2 62.9 30.6 -13.2 True BASE
+2012-06-15 32.5 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 44.4 -4.8 32.2 60.5 30.8 -13.2 True BASE
+2012-06-22 32.37 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 46.9 -5.1 32.2 61.1 31.6 -13.2 True BASE
+2012-06-29 33.4 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 43.0 -6.0 32.2 52.1 27.8 -13.2 True BASE
+2012-07-06 33.0 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 44.3 -7.1 32.2 54.5 29.6 -13.2 True BASE
+2012-07-13 32.37 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 46.0 -3.9 32.2 61.8 32.3 -13.2 True BASE
+2012-07-20 32.95 FY12E $2.26 (the Q1 2012 release's $2.22-2.30) Q1 2012 43.7 -6.2 32.2 60.8 30.1 -13.2 True BASE
+2012-07-27 34.15 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 37.7 -9.9 32.2 56.7 25.6 -13.2 True BULL
+2012-08-03 34.77 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 36.1 -7.0 32.2 58.9 23.5 -13.2 False BULL
+2012-08-10 35.05 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 37.2 -4.9 32.2 59.3 22.6 -13.2 False BULL
+2012-08-17 35.66 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 36.7 -5.8 32.2 60.1 20.7 -13.2 False BULL
+2012-08-24 34.28 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 44.0 -1.7 32.2 57.3 25.8 -12.3 True BULL
+2012-08-31 34.58 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 44.3 -2.8 32.2 58.0 25.1 -12.3 True BULL
+2012-09-07 34.5 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 44.8 0.7 32.2 56.6 25.7 -12.3 True BULL
+2012-09-14 33.96 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 46.5 6.5 32.2 60.1 28.0 -12.3 True BULL
+2012-09-21 32.48 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 54.8 12.4 32.2 68.0 34.2 -12.3 True BULL
+2012-09-28 32.08 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 56.2 13.9 32.2 69.1 36.2 -12.3 True BULL
+2012-10-05 32.05 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 57.7 18.4 32.2 74.5 36.7 -12.3 True BULL
+2012-10-12 32.09 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 55.1 16.8 32.2 80.4 37.0 -12.3 True BULL
+2012-10-19 32.53 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 52.7 16.3 32.2 75.2 35.4 -12.3 True BULL
+2012-10-26 32.54 FY12E $2.175 (the Q2 2012 release's $2.15-2.20) Q2 2012 56.4 12.5 32.2 77.2 35.6 -12.3 True BULL
+2012-11-01 33.0 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 57.1 10.9 32.2 76.5 34.0 -12.3 True BULL
+2012-11-09 31.82 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 64.6 12.3 32.2 82.8 39.3 -12.3 True BULL
+2012-11-16 31.43 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 65.5 10.6 32.2 81.5 41.3 -12.3 True BULL
+2012-11-23 32.36 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 59.1 7.8 32.2 81.1 37.5 -12.3 True BULL
+2012-11-30 32.57 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 57.6 6.8 32.2 77.7 36.7 -12.3 True BULL
+2012-12-07 34.12 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 53.6 2.6 32.2 65.9 30.8 -12.3 False BULL
+2012-12-14 33.57 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 53.3 6.9 32.2 67.8 33.2 -12.3 True BULL
+2012-12-21 33.85 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 58.8 9.1 32.2 69.3 32.5 -12.3 False BULL
+2012-12-28 33.46 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 62.3 8.4 32.2 74.6 34.3 -12.3 True BULL
+2013-01-04 34.08 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 60.5 15.3 32.2 67.1 32.2 -12.3 False BULL
+2013-01-11 34.81 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 56.5 12.8 32.2 64.8 29.9 -12.3 False BULL
+2013-01-18 35.25 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 56.6 15.8 32.2 58.9 28.7 -12.3 False BULL
+2013-01-25 35.69 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 56.8 15.6 32.2 59.0 27.6 -12.3 False BULL
+2013-02-01 36.3 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 49.8 13.2 32.2 59.1 26.1 -12.3 False BULL
+2013-02-08 36.3 FY12E $2.105 (the Q3 2012 release's $2.08-2.13) Q3 2012 52.6 12.5 32.2 57.6 26.6 -12.3 False BULL
+2013-02-15 36.69 FY13E $2.175 (the Q4 2012 release's $2.15-2.20) Q4 2012 47.9 5.2 32.2 59.4 25.8 -12.3 False BULL
+2013-02-22 36.61 FY13E $2.175 (the Q4 2012 release's $2.15-2.20) Q4 2012 57.0 13.2 32.2 65.7 26.6 -12.3 False BULL
+2013-03-01 36.9 FY13E $2.175 (the Q4 2012 release's $2.15-2.20) Q4 2012 55.7 12.4 32.2 66.8 26.4 -12.3 False BULL
+2013-03-08 36.92 FY13E $2.175 (the Q4 2012 release's $2.15-2.20) Q4 2012 53.4 15.3 32.2 67.6 27.0 -12.3 False BULL
+2013-03-15 37.52 FY13E $2.175 (the Q4 2012 release's $2.15-2.20) Q4 2012 50.1 13.8 32.2 68.5 25.6 -12.3 False BULL
+2013-03-22 38.37 FY13E $2.175 (the Q4 2012 release's $2.15-2.20) Q4 2012 49.9 9.9 32.2 64.2 23.6 -12.3 False BULL
+2013-03-28 39.21 FY13E $2.175 (the Q4 2012 release's $2.15-2.20) Q4 2012 43.8 7.7 32.2 63.0 21.6 -12.3 False BULL
+2013-04-05 38.51 FY13E $2.175 (the Q4 2012 release's $2.15-2.20) Q4 2012 47.7 9.9 32.2 63.1 24.4 -12.3 False BULL
+2013-04-12 39.21 FY13E $2.175 (the Q4 2012 release's $2.15-2.20) Q4 2012 48.2 11.3 32.2 57.5 22.8 -12.3 False BULL
+2013-04-19 38.7 FY13E $2.175 (the Q4 2012 release's $2.15-2.20) Q4 2012 44.3 5.8 32.2 59.4 25.0 -12.3 False BULL
+2013-04-25 40.02 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 39.0 0.8 32.2 52.2 21.4 -12.3 False BULL
+2013-05-03 41.12 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 29.1 -6.1 32.2 56.6 18.5 -12.3 True BULL
+2013-05-10 41.21 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 26.9 -7.1 32.2 59.9 18.5 -12.3 True BULL
+2013-05-17 42.39 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 24.6 -7.1 32.2 54.0 15.4 -12.3 True BULL
+2013-05-24 42.38 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 25.2 -8.2 32.2 54.8 15.8 -12.3 True BULL
+2013-05-31 41.93 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 25.5 -8.2 32.2 57.1 17.2 -12.3 True BULL
+2013-06-07 40.47 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 27.0 -4.8 32.2 64.7 21.7 -12.3 True BULL
+2013-06-14 39.68 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 29.6 -3.6 32.2 70.3 24.3 -12.4 True BULL
+2013-06-21 39.86 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 27.3 -10.0 32.2 68.9 23.9 -13.5 True BULL
+2013-06-28 40.33 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 24.1 -11.5 32.2 70.6 22.6 -14.9 True BULL
+2013-07-05 40.75 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 21.2 -10.7 32.2 75.9 21.4 -16.0 True BULL
+2013-07-12 42.07 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 20.6 -7.8 32.2 71.3 17.7 -16.0 True BULL
+2013-07-19 42.39 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 21.9 -8.2 32.2 70.3 17.0 -16.0 True BULL
+2013-07-26 42.05 FY13E $2.175 (the Q1 2013 release's $2.15-2.20) Q1 2013 23.3 -4.2 32.2 71.1 18.2 -16.0 True BULL
+2013-07-31 42.03 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 29.0 -0.5 32.2 68.2 18.4 -16.0 True BULL
+2013-08-09 43.2 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 24.4 -2.9 32.2 62.8 15.6 -16.0 True BULL
+2013-08-16 41.93 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 31.8 0.9 32.2 65.9 19.4 -16.0 False BULL
+2013-08-23 42.12 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 29.7 6.4 32.2 65.9 19.1 -16.0 False BULL
+2013-08-30 40.44 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 31.6 5.2 32.2 69.7 24.2 -16.0 False BULL
+2013-09-06 39.92 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 31.7 11.1 32.2 72.5 26.0 -16.0 False BULL
+2013-09-13 40.89 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 29.7 9.0 32.2 64.6 23.1 -16.0 False BULL
+2013-09-20 42.09 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 25.7 6.6 32.2 61.2 19.7 -16.0 False BULL
+2013-09-27 41.39 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 29.0 10.2 32.2 65.6 21.9 -16.0 False BULL
+2013-10-04 40.8 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 31.2 11.2 32.2 64.9 23.8 -16.0 False BULL
+2013-10-11 41.74 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 34.6 11.8 32.2 60.7 21.2 -16.0 False BULL
+2013-10-18 42.45 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 30.7 9.6 32.2 58.2 19.5 -16.0 False BULL
+2013-10-25 43.65 FY13E $2.175 (the Q2 2013 release's $2.15-2.20) Q2 2013 28.8 6.4 32.2 54.4 16.5 -16.0 False BULL
+2013-10-30 42.54 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 33.5 11.1 32.2 61.3 19.8 -16.0 False BULL
+2013-11-08 44.16 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 30.1 7.2 32.2 58.4 15.6 -16.0 False BULL
+2013-11-15 45.21 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 22.1 5.2 32.2 62.1 13.1 -16.0 False BULL
+2013-11-22 46.1 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 23.9 3.9 32.2 61.0 11.1 -16.0 False BULL
+2013-11-29 45.68 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 24.6 4.6 32.2 64.2 12.3 -16.0 False BULL
+2013-12-06 44.83 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 24.2 4.1 32.2 65.5 14.7 -16.0 False BULL
+2013-12-13 43.62 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 24.7 6.9 32.2 73.1 18.0 -16.0 False BULL
+2013-12-20 44.37 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 25.7 11.1 32.2 70.9 16.1 -16.0 False BULL
+2013-12-27 44.91 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 25.7 9.5 32.2 68.4 14.8 -16.0 False BULL
+2013-12-31 44.87 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 27.1 11.2 32.2 68.5 15.0 -16.0 False BULL
+no 2-year horizon yet: 0 [] []
