@@ -318,12 +318,12 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $103.33 | UPS Q3 2013 results | 2.30 | -0.73 | 6.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.3% | -14.3pp | -2.1% | ✓ |
 | 2013-12-27 | $104.72 | UPS Q3 2013 results | 2.30 | -0.77 | 6.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.7% | -17.9pp | -3.7% | ✓ |
 | 2013-12-31 | $105.08 | UPS Q3 2013 results | 2.30 | -0.77 | 7.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.3% | -18.1pp | -4.1% | ✓ |
-| 2014-01-03 | $103.09 | UPS Q3 2013 results | 2.30 | -0.73 | 5.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
-| 2014-01-10 | $102.52 | UPS Q3 2013 results | 2.30 | -0.72 | 5.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
-| 2014-01-17 | $99.91 | UPS Q3 2013 results | 2.30 | -0.74 | 6.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
-| 2014-01-24 | $96.33 | UPS Q3 2013 results | 2.30 | -0.65 | 4.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2014-01-03 | $103.09 | UPS Q3 2013 results | 2.30 | -0.73 | 5.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.2% | -17.1pp | -2.4% | ✓ |
+| 2014-01-10 | $102.52 | UPS Q3 2013 results | 2.30 | -0.72 | 5.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.4% | -14.0pp | -2.1% | ✓ |
+| 2014-01-17 | $99.91 | UPS Q3 2013 results | 2.30 | -0.74 | 6.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.3% | -10.9pp | +0.1% | ✓ |
+| 2014-01-24 | $96.33 | UPS Q3 2013 results | 2.30 | -0.65 | 4.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.9% | -11.9pp | +3.5% | ✓ |
 | 2014-01-31 | $95.23 | UPS Q4 2013 results | 2.40 | -0.08 | 2.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
-| 2014-02-07 | $95.37 | UPS Q4 2013 results | 2.40 | -0.09 | 2.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2014-02-07 | $95.37 | UPS Q4 2013 results | 2.40 | -0.09 | 2.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +5.9% | -3.2pp | +4.2% | ✓ |
 | 2014-02-14 | $97.24 | UPS Q4 2013 results | 2.40 | -0.19 | 2.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
 | 2014-02-21 | $96.11 | UPS Q4 2013 results | 2.40 | -0.15 | 2.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
 | 2014-02-28 | $95.77 | UPS Q4 2013 results | 2.40 | -0.12 | 2.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |

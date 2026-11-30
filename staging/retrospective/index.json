@@ -1086626,7 +1086626,20 @@
    "cons_return_2yr": -6.7,
    "path": "staging/retrospective/UPS/2014-01-03",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.1,
+    "tr_1y": 9.7,
+    "tr_2y": -1.2,
+    "tr_3y": 20.1,
+    "excess_6m": -7.3,
+    "excess_1y": -4.8,
+    "excess_2y": -17.1,
+    "excess_3y": -9.9,
+    "avg_m12_m24": -2.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "UPS",
@@ -1086645,7 +1086658,20 @@
    "cons_return_2yr": -6.2,
    "path": "staging/retrospective/UPS/2014-01-10",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.9,
+    "tr_1y": 9.5,
+    "tr_2y": -5.4,
+    "tr_3y": 19.6,
+    "excess_6m": -6.7,
+    "excess_1y": -3.5,
+    "excess_2y": -14.0,
+    "excess_3y": -10.2,
+    "avg_m12_m24": -2.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "UPS",
@@ -1086664,7 +1086690,20 @@
    "cons_return_2yr": -2.3,
    "path": "staging/retrospective/UPS/2014-01-17",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.1,
+    "tr_1y": 13.1,
+    "tr_2y": -4.3,
+    "tr_3y": 22.9,
+    "excess_6m": -3.4,
+    "excess_1y": 1.2,
+    "excess_2y": -10.9,
+    "excess_3y": -7.2,
+    "avg_m12_m24": 0.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "UPS",
@@ -1086683,7 +1086722,20 @@
    "cons_return_2yr": 1.3,
    "path": "staging/retrospective/UPS/2014-01-24",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.4,
+    "tr_1y": 9.6,
+    "tr_2y": -0.9,
+    "tr_3y": 29.5,
+    "excess_6m": -2.6,
+    "excess_1y": -7.1,
+    "excess_2y": -11.9,
+    "excess_3y": -4.7,
+    "avg_m12_m24": 3.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "UPS",
@@ -1086702,7 +1086754,20 @@
    "cons_return_2yr": 14.6,
    "path": "staging/retrospective/UPS/2014-01-31",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.7,
+    "tr_1y": 6.6,
+    "tr_2y": 3.7,
+    "tr_3y": 32.0,
+    "excess_6m": -5.8,
+    "excess_1y": -7.5,
+    "excess_2y": -9.5,
+    "excess_3y": -2.7,
+    "avg_m12_m24": 4.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "UPS",
@@ -1086721,7 +1086786,20 @@
    "cons_return_2yr": 14.4,
    "path": "staging/retrospective/UPS/2014-02-07",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.1,
+    "tr_1y": 8.4,
+    "tr_2y": 5.9,
+    "tr_3y": 20.0,
+    "excess_6m": -6.2,
+    "excess_1y": -8.2,
+    "excess_2y": -3.2,
+    "excess_3y": -14.5,
+    "avg_m12_m24": 4.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "UPS",
@@ -1086740,7 +1086818,20 @@
    "cons_return_2yr": 12.2,
    "path": "staging/retrospective/UPS/2014-02-14",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.9,
+    "tr_1y": 7.4,
+    "tr_2y": 5.8,
+    "tr_3y": 21.1,
+    "excess_6m": -6.5,
+    "excess_1y": -8.6,
+    "excess_2y": -0.0,
+    "excess_3y": -12.8,
+    "avg_m12_m24": 2.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "UPS",
