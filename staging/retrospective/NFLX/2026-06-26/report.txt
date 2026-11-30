@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  NFLX  ·  Netflix, Inc.  ·  $73.81  ·  RETROSPECTIVE as of 2026-06-26
+  Signal: ◉ BUY   Ratio B: 0.03x   Adj gap: +1.35  [UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2026-06-26; latest print Q1 2026 (Apr 16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenues         $ 51.20  $51.20  $73.59    +0.00   +22.39
+    +15.9% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 51.20  $51.20  $73.59    +0.00   +22.39
+  FY2026E = FY25 $45.183B × (1 + 13.3%: FY26 revenue guide midpoint ($50.70-51.70B, Q1 2026 letter)); split pro rata to FY25 revenues (FY2025 10-K: membership fees and, from 2022, advertising; one line), growth on the year before
+  Q1 2026 (Apr 16): revenue $12.250B +16.2% YoY (+1.7% QoQ); subscribers n/rM n/r%; churn n/r% (n/rbp); SAC $n/r n/r%;
+  gross margin 51.93% (+185.4bp); operating margin 32.30% (+55.6bp); EPS $1.23 vs $0.66
+  Revenue: revenues $12,249.8M vs $10,542.8M a year earlier, $12,050.8M the quarter before (the statement of operations); global streaming paid memberships: not reported from Q1 2025 (n/r: 'It’s why we stopped providing quarterly paid membership guidance in 2023 and, starting next year with our Q1'25 earnings, we will stop reporting quarterly membership numbers and ARM.', the Q1 2024 letter); the summary table has no membership row; churn and subscriber acquisition cost: not reported from Q1 2012 (n/r: 'in 2012, we will cease providing gross subscriber additions, subscriber acquisition costs, and churn', the Q4 2010 letter); GAAP diluted EPS $1.23 vs $0.66; the letter's non-GAAP measures are F/X neutral revenue and adjusted operating profit and margin, free cash flow and net debt, no EPS; GAAP is used; 'ten-for-one' (the letter's per-share basis); diluted shares 4,298.4M; Q1 2026 net income includes the Warner Bros. termination fee below operating income: 'Diluted EPS for the quarter amounted to $1.23 vs. $0.66 in Q1’25 (+86% year over year), above our forecast of $0.76, driven by higher-than-projected operating income and the $2.8B termination fee related to the Warner Bros. transaction, which was recognized in “interest and other income.”' (the quarter's EPS is display only); gross margin: revenues less cost of revenues (the statement prints cost of revenues in one line and no gross profit row, as from Q4 2012; from Q4 2018 on the basis of the 8-K of 2019-01-02, both columns)
+  Q2 2026 outlook: Q2 2026 revenue $12,574M ('the summary table (consolidated): Revenue 12,574 in the Q2'26 Forecast column') against Q2 2025's $11,079.2M: +13.5% YoY; display only: Q2 2026 forecast: operating margin 32.6%, net income $3,327M, diluted EPS $0.78 (the quarter's figures, display only); the letter's internal forecast, a point (a one-value guide, the PYPL rule): 'This is our raw internal best-guess forecast, so we should land above it sometimes and below it sometimes.' (the Q4 2013 letter); FY26 guide (Q4 2025 letter, Q1 2026 letter): no FY26 EPS range in numbers yet; revenue $50.70-51.70B (Q1 2026 letter; the segment bridge only); no FY2026 EPS or net income range in any letter; the operating margin target in numbers; operating margin approximately 31.5% ('Similarly, we’re still targeting an operating margin of 31.5% for 2026 based on F/X rates as of January 1, 2026 vs. 29.5% in 2025. (Q1 2026 letter)'): a guided step from FY25's 29.49%
+
+  FY2026E EPS check:  $51.200B × 28.2% pre-tax × (1−13.7%) ÷ 4.298B  =  $2.89  (FY2026E: no numeric EPS guide yet, FY25's $2.53 stands)
+  FY2028E BEAR check: $51.200B × 28.2% ÷ 4.289B  =  $2.90  (scenario $1.98)
+  FY2028E BULL check: $73.590B × 28.6% ÷ 4.289B  =  $4.23  (scenario $6.26)
+  Every 1pp of pre-tax margin ≈ $0.103 EPS ≈ $5.11/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscriber growth                     +29.0%    ≥51.0%    ≥74.0%   ≥173.0%       n/r  ◦ BASE  ██░░
+  Churn change                         +20.0bp  ≤-10.0bp  ≤-40.0bp  ≤-150.0bp       n/r  ◦ BASE  ██░░
+  Gross margin change                 -860.0bp  ≥-210.0bp  ≥440.0bp  ≥2030.0bp  +185.4bp  ◦ BASE  ██░░
+  Subscriber acquisition cost           +26.0%    ≤13.0%     ≤0.0%   ≤-55.0%       n/r  ◦ BASE  ██░░
+  Operating margin change             -3310.0bp  ≥-340.0bp  ≥2630.0bp  ≥43910.0bp  +201.0bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from $73.81 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.35  →  Gap +1.35  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenues +15.9%, subscribers n/r (no membership count in the FY2025 10-K), gross margin 48.5%; Q1 paid memberships n/r (not reported from Q1 2025), churn n/r  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 29.2x FY26E vs a 49.7x 10-yr median (11th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q2 2026 revenue guide (Q1 2026 letter) +13.5% vs a 18.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $12.288B (Q1 2026), the senior notes of the debt 8-K filings to 2020 (dollar and euro, each as it matures), the 2034 and 2054 notes of 2024; a $3 billion unsecured revolving credit facility maturing 2029; the merger agreement terminated on 2026-02-27 and with it the bridge, incremental, 2025 revolving and delayed draw commitments; the $2.8 billion termination fee received, FY25 free cash flow $9.461B (derived: net cash provided by operating activities less purchases of property and equipment (the statement of cash flows; the 10-K prints no free cash flow, and the letters define it so)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscriber growth                        n/r    +29.0%     n/r  Net additions slow: fewer sign-ups or…
+  Churn change                             n/r   +20.0bp     n/r  More subscribers cancel each month: c…
+  Gross margin change                 +185.4bp  -860.0bp  -1045.4bp  Content and postage costs outgrow sub…
+  Subscriber acquisition cost              n/r    +26.0%     n/r  Each gross addition costs more marketing
+  Operating margin change             +201.0bp  -3310.0bp  -3511.0bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$137.63  (model)  /  $57.02 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue went from +17.6% (Q4 2025) to +16.2% YoY (Q1 2026), +1.7% on the quarter before;
+  the bear case needs subscriber growth (n/r% YoY now) and the operating
+  margin (+55.6bp now) giving way. A subscription slowdown shows up in churn and subscriber acquisition cost
+  first, then in subscriber growth and revenue a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.53  (FY2026E: no numeric EPS guide yet, FY25's $2.53 stands)
+  Min viable P/E at panic:          43x  [median of calendar-year P/E lows: 2016 198.4x, 2017 102.0x, 2018 75.0x, 2019 61.6x, 2020 49.2x, 2021 43.1x, 2022 16.7x, 2023 24.4x, 2024 23.7x, 2025 32.7x, 2026 28.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $108.79/share
+  Current $73.81 vs Updated EPP $108.79:  -32%  ✓ BELOW panic floor — deep-value zone
+  Bear $57.02 vs Updated EPP $108.79:  -48%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscriber growth                             51.0        n/r   BASE floor (vs n/r now)
+  Churn change                                 -10.0        n/r   BASE floor (vs n/r now)
+  Gross margin change                         -210.0     -395.4   BASE floor (vs +185 now)
+  Subscriber acquisition cost                   13.0        n/r   BASE floor (vs n/r now)
+  Operating margin change                     -340.0     -541.0   BASE floor (vs +201 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.53 × (1+18.0%)² = $3.52
+  At 49x P/E (conservative):  $172.59/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $172.59  (▲98.78 from $73.81)
+  Conservative total return:  +134% over 2yr  = +67%/yr
+
+  At 29.2x the multiple is already near its 49x median, so the conservative
+  case is a growth question: breakeven at 49x needs FY2028E EPS of $1.51,
+  i.e. -22.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $70.86  –  $134.12  (at 5th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         34% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.37
+  1-sigma range (1yr):  $48.71  –  $98.91  ($73.81 ± 34%)
+  2-sigma range (1yr):  $23.62  –  $124.00
+  ────────────────────────────────────────────────────────────
+  Bear $57.02 requires:  ~0.7σ price move  (within normal vol range)
+  A subscription rental service priced on its growth: the stock is +4% off its June
+  low (52 weeks) while revenue went from +17.6% (Q4 2025) to +16.2% YoY (Q1 2026), +1.7% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.98   28.8x  $  57.02    17.6%     72.2%   -54.6pp  EPS -11.5%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE        3.64   49.7x  $ 180.91    61.5%     20.7%   +40.8pp  EPS +20.0%/yr (Q2 2026 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        6.26   91.5x  $ 572.79    17.6%      5.9%   +11.7pp  EPS +57.3%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      15.77  141.6x  $2,233.03     3.3%      1.1%    +2.2pp  EPS +149.7%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $296.35  /  Market EV: $137.63  /  Current: $73.81
+  Conservative EV (2yr, ④): $172.59 + $0.00 divs = $172.59 total value
+  Downside (→ Bear $57.02): 22.7%   Upside (→ Bull $572.79): 676.0%   Ratio B 0.03x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $73.81 the market needs $97.61 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 2.35: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.03x     -32%    +1.35  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.00x     -32%    +1.13  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.11x     -32%    +1.09  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.03x     -32%    +1.13  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.04x     -32%    +1.35  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.03x     -32%    +1.65  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.03x     -37%    +1.35  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.03x     -32%    +1.35  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2026 print (July) — revenue against the Q2 2026 revenue guide (Q1 2026 letter): +13.5% YoY
+  (2) Paid memberships — not reported from Q1 2025 (n/r in Q1 2026), and churn not from 2012: revenue growth and the operating margin carry the story
+  (3) A numeric FY26 EPS guide — none yet
+  (4) Operating margin — 32.30% in Q1 2026 (+56bp YoY): subscriber acquisition cost and churn are no longer reported, so the margin carries the cost of growth
+  (5) Capital structure at 29x — an additional $25 billion repurchase authorization of April 2026 (the 8-K of 2026-04-22: 'approximately $6.8 billion available for repurchase as of March 31, 2026' under the December 2024 one) ('On April 22, 2026, the Board of Directors (the “Board”) of Netflix, Inc. (the “Company”) authorized the repurchase of an additional $25 billion of the Company’s common stock, in addition to the repurchase program authorized in December 2024, each without an expiration date.', 2026-04-23; the program first stated 2021-04-21); no dividend; before it, 'In September 2023, the Board of Directors authorized the repurchase of up to $10 billion of our common stock, with no expiration date, and in December 2024, the Board of Directors increased the share repurchase authorization by an additional $15 billion, also with no expiration date.' (FY2025 10-K); no dividend
+  ◉ BUY  |  EPP floor $108.79  |  ADD below ~$153.77  |  TRIM above $572.79
+════════════════════════════════════════════════════════════════════════
+

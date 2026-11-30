@@ -1103,7 +1103,7 @@ touching either directory.
   dates (CHEAP on every date from 2023-02-10, the window's median 36-49x against 7-23x); no tested encoding moves more than 18 classes
   (the signals at XBULL; the non-GAAP guide 16); built in a new session without opening the 2016-2021 outcomes or findings
   (retro/README.md, "PYPL 2022-2026").
-  NFLX (Netflix, Inc., Nasdaq: NFLX, CIK 1065280), the fiftieth ticker, sits in `staging/retrospective/NFLX` (2008-01-04 to 2021-12-31),
+  NFLX (Netflix, Inc., Nasdaq: NFLX, CIK 1065280), the fiftieth ticker, sits in `staging/retrospective/NFLX` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov and data.sec.gov served a generic client name on 2026-11-30): the CRM machinery (`build_nflx.py`,
   `nflx_engine.py.tmpl`, `retro/generators/nflx/`) with a calendar fiscal year; prices as traded (Yahoo's 2015 seven-for-one and 2025
   ten-for-one splits undone, x70; the 2004 two-for-one is the `splits` record and precedes every filing a model reads); EPS is GAAP diluted
@@ -1154,7 +1154,22 @@ touching either directory.
   competitor sentence quoted, text only); "Bridgerton" and "Squid Game" join the anachronism list; RICH 44 (2018, on FY17's $1.25), FAIR
   10, CHEAP 155 (every date from the Q4 2018 print, the ten-year median 116-131x holding 2012's and 2015-2016's low earnings); a five-year
   window moves 75 classes, no margin step 44, the signals at BEAR or XBULL 38; built in a new session without opening the 2008-2017
-  outcomes or findings (retro/README.md, "NFLX 2018-2021").
+  outcomes or findings (retro/README.md, "NFLX 2018-2021"). From 2022 (a full-data batch, `gen_nflx_2226.py` appending to the 2008-2021
+  sheet, every earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches),
+  none refused; the FY2021-FY2025 10-Ks reserve Item 6, so each vintage takes three years from its statement of operations, earlier years
+  carried, the ten fiscal years to the latest one; GAAP every year (FY21 $11.24, FY22 $9.95, FY23 $12.03, FY24 $19.83, FY25 $2.53 after the
+  split; no year near the one-off tests, the Q3 2025 Brazilian tax expense in as reported); the ten-for-one split is the third `splits`
+  record, effective on Yahoo's date, 2025-11-17 (per-share facts published before it divided by 10, prices as traded); no fiscal-year EPS
+  guide, so the last full year's EPS stands (the rollover rule); every letter's next-quarter revenue point is BASE (+0.9% to +17.3%); each
+  year's operating margin target is a guided step (FY2022 19%-20% to FY2026 31.5%, the Q2 2025 F/X-neutral 29.5% as targeted, the FY2026
+  figure with the then pending merger's acquisition costs as published); the fiscal-year revenue guides in dollars set the bridge only;
+  paid memberships to Q4 2024, n/r from Q1 2025 (the company stops reporting them) through `nflx5_engine.py.tmpl`; the repurchase
+  authorizations ($10B, $15B, $25B) and the debt are text; the Warner Bros. Discovery merger (agreed 2025-12-04, terminated 2026-02-27 with
+  a $2.8 billion fee to Netflix) is balance text only, never in a figure; DURABLE (the FY2022-FY2025 10-Ks' one "cyclical" is advertising
+  spend, the CHTR reading); GENAI and GLP1 out of scope on the 10-Ks' own words (the FY2023-FY2025 generative AI sentences quoted,
+  `ai_reading`, text only); "KPop Demon Hunters" joins the anachronism list; CHEAP and BUY on all 256 dates (the ten-year window's median
+  48-116x holding 2015-2017's low earnings); only a five-year window moves a class (64); built in a new session without opening the
+  2008-2021 outcomes or findings (retro/README.md, "NFLX 2022-2026").
   META (Facebook, Inc., NASDAQ: FB, CIK 1326801), the forty-ninth ticker, from its 2012-05-18 listing (2012-05-18 to 2017-12-29 so far),
   a full-data batch: META is the series key and Yahoo's symbol, the models print Facebook, Inc. and FB (`LISTED_SYMBOL`, the BKR
   encoding); every weekly date before the listing (228, 2008-01-04 to 2012-05-11) is refused, no pre-IPO price standing in (the CTVA and
