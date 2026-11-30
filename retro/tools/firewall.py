@@ -212,7 +212,8 @@ NFLX: a print whose revenues, subscribers, churn, subscriber acquisition cost, m
 absurd, with absurd full-year actuals for the year after the latest vintage (or Q4 print) before CUTOFF, a later guide for every
 quarter and fiscal year guided before CUTOFF (a next-quarter dollar range, an EPS range, a revenue range, notes) and a still later
 loss range for every guided year, a later vintage with planted texts, figures, groups, window start, kind and an excluded year, and a
-later debt note;
+later debt note; from NFLX 2010-2013 also a later margin target, segment-only quarter guide, guidance-policy sentence and cloud
+words, and a later restatement of every earlier print;
 MMM: a print whose local-currency
 sales, price, sales, operating margin, EPS, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage before CUTOFF, a later vintage with planted texts, figures, groups, window start and per-year publication dates, a later guide
@@ -1596,7 +1597,21 @@ try:
                 x.update(eps_guide=[0.01, 0.02], eps_quote="PLANTED", eps_guide_note="PLANTED")
             if g.get("rev_guide_usd_b") is not None:
                 x.update(rev_guide_usd_b=[0.1, 0.2], rev_quote="PLANTED")
+            if g.get("op_margin_guide") is not None:     # (NFLX 2010-2013) the FY2010 operating margin target
+                x.update(op_margin_guide=-99.0, op_margin_quote="PLANTED")
+            if g.get("segments_only"):                   # (NFLX 2010-2013) a letter's segment-only quarter guide
+                x.update(quote="PLANTED", segment_margin_words="PLANTED", segment_lines=["PLANTED"])
             f["guides"].append(x)
+        # (NFLX 2010-2013) a later guidance-policy sentence and a later restatement of every print public before CUTOFF
+        for x in [x for x in f.get("guidance_policy", []) if x["published"] < cutoff]:
+            f["guidance_policy"].append({**x, "published": later, "doc": "PLANTED", "quote": "PLANTED"})
+        for p in [p for p in f["prints"] if p["published"] < cutoff and p.get("quarter") != "Q1 2099"]:
+            r0 = p["raw"]
+            om0 = r0["op_income_prior_k"] / r0["sales_prior_k"] * 100
+            p["restated"] = {"published": later, "source": last["source"], "sources": [last["source"]], "raw": {"op_income_k": -99.0, "pretax_k": -99.0},
+                             "op_margin": round(-99.0 / r0["sales_k"] * 100 + 0.0, 2),
+                             "op_margin_bp": round((-99.0 / r0["sales_k"] * 100 - om0) * 100 + 0.0, 1), "eps_q": 0.01, "note": "PLANTED",
+                             "rows": ["PLANTED"]}
         for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [-2.0, -1.0], "eps_quote": "PLANTED",
@@ -1614,7 +1629,7 @@ try:
                  prev_fy_sub_growth=-99.0, tax_rate=0.99, tax_note="PLANTED", fcf_b=-99.0, fcf_note="PLANTED", fcf_label="PLANTED",
                  cash_b=99.0, dividend_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED",
-                 fy_label="PLANTED", eps_first_excluded={"1990": "PLANTED"})
+                 fy_label="PLANTED", eps_first_excluded={"1990": "PLANTED"}, cloud_quote="PLANTED")
         f.setdefault("debt", []).append({"published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "MU":     # a later vintage excluding a year and readmitting none, with planted texts and figures
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}

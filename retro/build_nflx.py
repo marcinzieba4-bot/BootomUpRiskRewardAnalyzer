@@ -62,12 +62,20 @@ FACTS = os.path.join(HERE, "facts", "NFLX.json")
 with open(os.path.join(HERE, "taxonomy_eras.json"), encoding="utf-8") as _fh:
     TAXO = json.load(_fh)
 ENGINE = os.path.join(HERE, "templates", "nflx_engine.py.tmpl")
+# (NFLX 2010-2013) the None-tolerant copy: a print with no published subscriber count, churn or subscriber acquisition cost scores that
+# signal at BASE and prints n/r (the BKR, SPGI and SCHW encoding); the original engine for every print that has them all
+ENGINE2 = os.path.join(HERE, "templates", "nflx2_engine.py.tmpl")
+NR_KEYS = ("subs_pct", "churn_bp", "sac_pct")
 OUT = os.path.join(ROOT, "staging", "retrospective", "NFLX")
 SYMBOL = "NFLX"
 # the guide fields this builder has an encoding for; any other field needs its encoding decided first
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "level_m", "prior_label", "prior_sales_m", "prior_source",
               "prior_row", "yoy_pct", "quote", "rev_guide_usd_b", "rev_quote", "eps_guide", "eps_quote", "eps_guide_note", "note",
-              "display"}
+              "display",
+              # (NFLX 2010-2013) the FY2010 operating margin target (management's commentary, a filed exhibit): method r2's guided step;
+              # the letters' next-quarter guides by segment only (no total is stated and none is derived: the MSFT segment rule); a
+              # segment's margin target is a component, quoted only
+              "op_margin_guide", "op_margin_quote", "segments_only", "segment_lines", "segment_margin_words"}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"subs": (29, 51, 74, 173), "churn": (20, -10, -40, -150), "gross_margin": (-860, -210, 440, 2030),
                      "sac": (26, 13, 0, -55), "op_margin": (-3310, -340, 2630, 43910)}
@@ -117,19 +125,36 @@ def rule_t(rt):
 def check_print(p):
     """Re-derive a print's growth rates, margins and changes from its raw published figures ($ thousands; they must match)."""
     r = p["raw"]
-    pct = lambda a, b: (b / a - 1) * 100
-    r1 = lambda x: round(x + 0.0, 1)
+    pct = lambda a, b: (b / a - 1) * 100 if a is not None and b is not None else None
+    r1 = lambda x: round(x + 0.0, 1) if x is not None else None
+    if "cost_of_revenues_k" in r:          # (Q4 2012 on) no gross profit row: revenues less cost of revenues
+        assert (r["gross_profit_k"], r["gross_profit_prior_k"]) == (r["sales_k"] - r["cost_of_revenues_k"],
+                                                                    r["sales_prior_k"] - r["cost_of_revenues_prior_k"]), p["quarter"]
     gm, gm0 = r["gross_profit_k"] / r["sales_k"] * 100, r["gross_profit_prior_k"] / r["sales_prior_k"] * 100
     om, om0 = r["op_income_k"] / r["sales_k"] * 100, r["op_income_prior_k"] / r["sales_prior_k"] * 100
     want = dict(sales_b=round(r["sales_k"] / 1e6, 4), sales_pct=r1(pct(r["sales_prior_k"], r["sales_k"])),
-                seq_pct=r1(pct(r["sales_prev_q_k"], r["sales_k"])), subs_m=round(r["subs_k"] / 1000, 3),
+                seq_pct=r1(pct(r["sales_prev_q_k"], r["sales_k"])),
+                subs_m=round(r["subs_k"] / 1000, 3) if r["subs_k"] is not None else None,
                 subs_pct=r1(pct(r["subs_prior_k"], r["subs_k"])), churn_pct=r["churn_pct"],
-                churn_bp=r1((r["churn_pct"] - r["churn_prior_pct"]) * 100), sac_usd=r["sac_usd"],
+                churn_bp=r1((r["churn_pct"] - r["churn_prior_pct"]) * 100) if r["churn_pct"] is not None else None, sac_usd=r["sac_usd"],
                 sac_pct=r1(pct(r["sac_prior_usd"], r["sac_usd"])), gross_margin=round(gm + 0.0, 2), gross_margin_bp=r1((gm - gm0) * 100),
                 op_margin=round(om + 0.0, 2), op_margin_bp=r1((om - om0) * 100),
                 cash_b=round((r["cash_k"] + r["sti_k"]) / 1e6, 4))
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
+
+
+def as_restated(p, as_of):
+    """(NFLX 2010-2013) a print its own later filing restates takes the restated figures from that filing's date (the JPM and SCHW
+    'restated' encoding): Q4 2011, the FY2011 10-K's legal settlement."""
+    r = p.get("restated")
+    if not r or r["published"] > as_of:
+        return p
+    q = {**p, "raw": {**p["raw"], **r["raw"]}, "op_margin": r["op_margin"], "op_margin_bp": r["op_margin_bp"], "eps_q": r["eps_q"],
+         "restated_note": r["note"], "restated_sources": r["sources"]}
+    om, om0 = q["raw"]["op_income_k"] / q["raw"]["sales_k"] * 100, q["raw"]["op_income_prior_k"] / q["raw"]["sales_prior_k"] * 100
+    assert (round(om + 0.0, 2), round((om - om0) * 100 + 0.0, 1)) == (r["op_margin"], r["op_margin_bp"]), p["quarter"]
+    return q
 
 
 def check_guide(g):
@@ -200,6 +225,7 @@ def build(as_of, facts, raw, spx, engine, out):
     for v in facts["history_vintages"]:
         assert v["fiscal_year"] == "ends December 31"
     facts, split_ids = on_basis(facts, as_of)
+    facts["prints"] = [as_restated(p, as_of) for p in facts["prints"]]
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -247,6 +273,7 @@ def build(as_of, facts, raw, spx, engine, out):
     stated = lambda k: next((g for g in reversed(fy_guides) if g.get(k) is not None), None)
     ge = stated("eps_guide")
     gr = stated("rev_guide_usd_b")
+    gm = stated("op_margin_guide")
     loss_guide = bool(ge) and sum(ge["eps_guide"]) / 2 <= 0
     if ge and not loss_guide:
         eps_now = round(sum(ge["eps_guide"]) / 2, 6)
@@ -276,6 +303,14 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
         q_text = f"{next_q}: no revenue guide in numbers; the latest quarter's revenue growth stands in (the UNP rule)"
         guide_ids = []
+        sg = [g for g in facts["guides"] if g["published"] <= as_of and g.get("quarter") == next_q and g.get("segments_only")]
+        if sg:     # (NFLX 2010-2013) the letters guide the next quarter by segment only: no total is stated and none is derived
+            fwd_label = f"{latest['quarter']} revenue growth (the {next_q} guide is by segment only)"
+            q_text = (f"{next_q}: " + "; ".join(f"{g['doc']}: {g['quote']}" for g in sg)
+                      + f"; display only: {sg[-1]['display']}; {sg[-1]['note']}"
+                      + "".join(f"; a segment's margin target, a component (no guided step): '{g['segment_margin_words']}' ({g['doc']})"
+                                for g in sg if g.get("segment_margin_words")))
+            guide_ids = [g["source"] for g in sg]
     # a later guide for a quarter after next_q (the Q2 releases guide two quarters; the 8-K of 2008-10-06) is display only until
     # that quarter is next
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
@@ -292,18 +327,25 @@ def build(as_of, facts, raw, spx, engine, out):
              [f"no {fy_now} revenue range in numbers"])
     bits += [g["display"] for g in fy_guides[-1:] if g.get("display")]
     bits += [g["note"] for g in fy_guides[-1:] if g.get("note")]
+    if gm:
+        bits += [f"operating margin approximately {gm['op_margin_guide']:g}% ('{gm['op_margin_quote']}'): a guided step from "
+                 f"{h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%"]
+    pol = [x for x in facts.get("guidance_policy", []) if x["published"] <= as_of]
+    if pol and not fy_guides:
+        bits += [f"the letters guide the next quarter only: '{pol[-1]['quote']}' ({pol[-1]['doc']})"]
     guide_text = (f"{next_q} outlook: {q_text}; {fy_now} guide" + (f" ({', '.join(dict.fromkeys(g['doc'] for g in fy_guides))})" if fy_guides else "")
-                  + ": " + "; ".join(bits) + "; no margin guide")
+                  + ": " + "; ".join(bits) + ("" if gm else "; no margin guide"))
     cat3 = (f"(3) The {fy_now} EPS guide — ${_eps_rng(ge['eps_guide'])} GAAP ({ge['doc']})" if ge else
             f"(3) A numeric {fy_now} EPS guide — none yet")
-    margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter
-    fy_margin_base = h["prev_fy_op_margin"]
-    guide_src = [g["source"] for g in fy_guides]
+    margin_guided = bool(gm)                       # (FY2010) the operating margin target is a guided step; else the latest quarter
+    fy_margin_base = gm["op_margin_guide"] if gm else h["prev_fy_op_margin"]
+    guide_src = [g["source"] for g in fy_guides] + [x["source"] for x in pol[-1:] if not fy_guides]
 
     # ── dividend: none ('We have not declared or paid any cash dividends'); the balance text's debt from the latest 8-K that changes it ──
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
     debt = [d for d in facts.get("debt", []) if d["published"] <= as_of]
     debt_text = debt[-1]["note"] if debt else "no notes or bank borrowings"
+    debt_ids = (debt[-1].get("sources") or [debt[-1]["source"]]) if debt else []
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -344,13 +386,24 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("A subscription slowdown shows up in churn and subscriber acquisition cost\n"
                 "  first, then in subscriber growth and revenue a quarter or two later.")
     theme_summary = "no disruption theme has dated evidence"
-    live = sorted(((t["live_from"], k) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k in live] == ["OFFSHORE"], (as_of, live, "a theme with no encoding is live: decide its encoding first")
-    why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an online movie rental subscription service on this date "
-           "(OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on new delivery "
-           "technologies stay here (the PEP obesity rule)")
-    cat4 = (f"(4) Subscriber acquisition cost — ${latest['sac_usd']:.2f} per gross addition in {latest['quarter']} "
-            f"({latest['sac_pct']:+.1f}% YoY): what each new subscriber costs in marketing")
+    live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
+    if [k for _, k, _ in live] == ["OFFSHORE"]:
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for an online movie rental subscription service on this date "
+               "(OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on new delivery "
+               "technologies stay here (the PEP obesity rule)")
+    else:      # (NFLX 2010-2013) from CLOUD's live date: every live theme with its registered scope (the CB, UNH and CRM wording)
+        assert [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"], (as_of, live, "a theme with no encoding is live: decide its encoding first")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of "
+               f"the live themes, {scopes}: {h['cloud_quote']} names cloud computing only as the third-party computing service Netflix "
+               "runs on, the side that displaces on-premise hardware, not a substitute for its own service), so the watch list is empty "
+               "and the 10-K's words on new delivery technologies stay here (the PEP obesity rule)")
+    if latest["sac_usd"] is not None:
+        cat4 = (f"(4) Subscriber acquisition cost — ${latest['sac_usd']:.2f} per gross addition in {latest['quarter']} "
+                f"({latest['sac_pct']:+.1f}% YoY): what each new subscriber costs in marketing")
+    else:      # (2012 on) not reported
+        cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.0f}bp YoY): "
+                "subscriber acquisition cost and churn are no longer reported, so the margin carries the cost of growth")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -363,7 +416,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange = h["company"], h["exchange"]
     ids = (list(h["sources"]) + [facts["listing"]["source"]] + [p["source"] for p in prints]
-           + [public[i - 1]["source"]] + guide_ids + guide_src + split_ids + [d["source"] for d in debt[-1:]])
+           + [public[i - 1]["source"]] + guide_ids + guide_src + split_ids + debt_ids
+           + (latest.get("restated_sources") or []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, NFLX and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/NFLX/history",
@@ -377,7 +431,16 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['subs_note']}; {latest['eps_note']}; {latest['shares_note']}"
-                + (f"; {latest['note']}" if latest.get("note") else ""))
+                + (f"; {latest['note']}" if latest.get("note") else "")
+                + (f"; {latest['gross_margin_note']}" if latest.get("gross_margin_note") else "")
+                + (f"; {latest['restated_note']}" if latest.get("restated_note") else ""))
+    fy_sub = (f"{h['prev_fy_sub_growth']:+.1f}%" if h["prev_fy_sub_growth"] is not None else
+              "n/r (the Q4 release gives no consolidated count)")
+    share_gain = (f"Franchise: {h['fy_label']} revenues {h['prev_fy_sales_growth']:+.1f}%, subscribers {fy_sub}, "
+                  f"gross margin {h['prev_fy_gross_margin']:.1f}%; {latest['quarter'].split()[0]} ")
+    share_gain += (f"subscribers {latest['subs_m']:.2f}M {latest['subs_pct']:+.1f}% YoY" if latest["subs_m"] is not None else
+                   "subscribers n/r (no consolidated count)")
+    share_gain += (f", churn {latest['churn_pct']:.1f}%" if latest["churn_pct"] is not None else ", churn n/r")
     cash_return = h["cash_return_text"]
     R = repr
     head = f'''#!/usr/bin/env python3
@@ -456,7 +519,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenues {h['prev_fy_sales_growth']:+.1f}%, subscribers {h['prev_fy_sub_growth']:+.1f}%, gross margin {h['prev_fy_gross_margin']:.1f}%; {latest['quarter'].split()[0]} subscribers {latest['subs_m']:.2f}M {latest['subs_pct']:+.1f}% YoY, churn {latest['churn_pct']:.1f}%")}
+SHARE_GAIN_TEXT = {R(share_gain)}
 BALANCE_TEXT    = {R(f"Cash, cash equivalents and short-term investments ${latest['cash_b']:.3f}B ({latest['quarter']}), {debt_text}, {h['fcf_label']} free cash flow ${h['fcf_b']:.3f}B ({h['fcf_note']}), no dividend")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(cash_return)}
@@ -469,6 +532,9 @@ CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
+    if any(latest[k] is None for k in NR_KEYS):
+        with open(ENGINE2, encoding="utf-8") as fh2:
+            engine = fh2.read()
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
     return tag, latest["quarter"], stage
