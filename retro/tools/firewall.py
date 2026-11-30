@@ -246,7 +246,8 @@ gaps, pre-tax margin, EPS, capital ratio and label, notes and raw figures are ab
 vintage or Q4 print before CUTOFF, a later Q4 print whose full-year actuals exclude its own year and restate every year, a later
 restatement of the last print before CUTOFF (with absurd full-year actuals where that print is a Q4), a later outlook read as no guide, and
 a later vintage excluding a year with planted texts, a planted 'why' and theme words (from WFC 2018-2021 the EV, CLOUD and digital currencies words too), figures, kind and window start), then (META 2014-2017) a later repurchase program, no mobile user counts and a planted why, then (META 2018-2021) a later next-quarter
-revenue guide, outlook commentary, theme reading and company name, all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
+revenue guide, outlook commentary, theme reading and company name, then (META 2022-2026) a later dividend rate, listing
+symbol and print without monthly active users, all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
@@ -1391,6 +1392,17 @@ try:
         v["theme_words"] = "PLANTED"
         f["company_names"].append({"published": later, "source": "META1", "company": "PLANTED", "quote": "PLANTED",
                                    "symbol_note": "PLANTED"})
+        # (META 2022-2026) a later dividend rate, a later listing that names a symbol, the planted print's Family DAP growth, and a
+        # later print without Facebook monthly active users (the meta2 engine's None)
+        f["dividends"].append({"published": later, "source": "META1", "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED",
+                               "doc": "PLANTED"})
+        for x in f.get("listings", []):
+            if x.get("note") == "PLANTED":
+                x["symbol"] = "PLANTED"
+        last["dap_pct"] = -60.0
+        p2 = copy.deepcopy(last)
+        p2.update(quarter="Q2 2099", fy=2099, q=2, published=later, mau_pct=None, mau_b=None)
+        f["prints"].append(p2)
     if TICKER == "JPM":    # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later 10-Q restatement of the last
                            # print before CUTOFF with absurd figures (a real one public before CUTOFF stays), and a later vintage

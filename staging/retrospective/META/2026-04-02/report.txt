@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  META  ·  Meta Platforms, Inc.  ·  $574.46  ·  RETROSPECTIVE as of 2026-04-02
+  Signal: ◉ BUY   Ratio B: 0.71x   Adj gap: +0.06  [FAIRLY VALUED]
+  Point-in-time: 17 sources, latest published 2026-04-02; latest print Q4 2025 (Jan 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Advertising                   $255.00  $255.00  $396.28    +0.00   +141.28
+    +22.1% revenue in FY25
+  Other revenue                 $  3.36  $ 3.36  $ 5.22    +0.00    +1.86
+    +50.1% revenue in FY25
+  Reality Labs                  $  2.87  $ 2.87  $ 4.46    +0.00    +1.59
+    +2.8% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $261.23  $261.23  $405.96    +0.00   +144.73
+  FY2026E = FY25 $200.966B × (1 + 30.0%: the Q1 2026 revenue guide $53.5-56.5B vs $42,314M a year earlier, YoY, applied to the year (no FY26 revenue guide)); split pro rata to FY25 revenue by source (FY25 growth)
+  Q4 2025 (Jan 28): revenue $59.893B +23.8% YoY (+16.9% QoQ); MAUs n/r% YoY; R&D + M&S + G&A +49.8%;
+  gross margin 81.79% (+6.1bp); operating margin 41.32% (-697.4bp); EPS $8.88 vs $8.02
+  Revenue: revenue $59,893M vs $48,385M a year earlier, $51,242M the quarter before; advertising revenue $58,137M vs $46,783M a year earlier (the segment table: 'Advertising | 58,137 | 46,783 | 196,175 | 160,633'); users: Facebook monthly active users n/r (the FY2023 10-K: 'Beginning with our Quarterly Report on Form 10-Q to be filed for the first quarter of 2024, we will no longer report DAUs, MAUs, ARPU, and MAP in our periodic reports filed with the Securities and Exchange Commission.'); the release's Family metric, display only: 'Family daily active people (DAP) – DAP was 3.58 billion on average for December 2025, an increase of 7% year-over-year.'; GAAP diluted EPS $8.88 vs $8.02 (one-offs in, as published: 'Absent the valuation allowance charge as of the enactment date, our full year 2025 effective tax rate would have decreased by 17 percentage points to 13%, compared to the reported effective tax rate of 30%.'); diluted shares 2,565M (GAAP)
+  Q1 2026: revenue guide in numbers, Q1 2026 revenue guide $53.5-56.5B vs $42,314M a year earlier (META68), no EPS or margin guide; the release's outlook commentary: 'We expect first quarter 2026 total revenue to be in the range of $53.5-56.5 billion.' and 'We expect full year 2026 total expenses to be in the range of $162-169 billion.' (total expenses: a cost component, display only)
+
+  FY2026E EPS check:  $261.230B × 42.8% pre-tax × (1−29.6%) ÷ 2.565B  =  $30.64  (FY2026E: no EPS guide in numbers, FY25's $23.49 stands)
+  FY2028E BEAR check: $261.230B × 42.8% ÷ 2.492B  =  $31.54  (scenario $9.14)
+  FY2028E BULL check: $405.960B × 43.2% ÷ 2.492B  =  $49.47  (scenario $40.57)
+  Every 1pp of pre-tax margin ≈ $0.717 EPS ≈ $17.70/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        +35.0%    ≥78.0%   ≥121.0%   ≥186.0%    +23.8%  ⚠ BEAR  █░░░
+  Gross margin change                 -4030.0bp  ≥-1880.0bp  ≥280.0bp  ≥1690.0bp    +6.1bp  ◦ BASE  ██░░
+  Opex growth less revenue            +208.0pp   ≤56.0pp  ≤-96.0pp  ≤-142.0pp   +26.0pp  ◦ BASE  ██░░
+  Monthly active user growth            +24.0%    ≥39.0%    ≥54.0%    ≥69.0%       n/r  ◦ BASE  ██░░
+  Operating margin change             -4620.0bp  ≥-500.0bp  ≥3630.0bp  ≥6080.0bp  -697.4bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.72 / 4.00  (back-solved from $574.46 + 15% hurdle)
+  SCA adjustment:    +0.23  ·  EPP-distance adj -0.10  →  Adj composite 1.78  →  Gap +0.06  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue +22.2%, gross margin 82.0%; Q4 Facebook MAUs n/r (Family DAP +7%), gross margin 81.79% (+6bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 24.5x FY26E vs a 24.7x 10.0-yr median (48th percentile of its own range)  (+0.03 × 25%  =  +0.007)
+    +  Growth vs own history: Q1 2026 revenue guide $53.5-56.5B vs $42,314M a year earlier +26.44-33.53% vs a 22.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and marketable securities $81.592B, long-term debt $58,744M; operating lease liabilities $2,213M current and $22,940M non-current (Q4 2025), FY25 free cash flow $43.585B (free cash flow $43,585M (the 10-K's reconciliation, the company's definition of the year)), dividend $2.10 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +23.8%    +35.0%  +11.2%  Advertisers cut budgets: fewer ads de…
+  Gross margin change                   +6.1bp  -4030.0bp  -4036.1bp  Data-center and infrastructure costs …
+  Opex growth less revenue             +26.0pp  +208.0pp  +182.0pp  Hiring and R&D do not slow with revenue
+  Monthly active user growth               n/r    +24.0%     n/r  User growth stalls: fewer people to s…
+  Operating margin change             -697.4bp  -4620.0bp  -3922.6bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a soc…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$418.38  (model)  /  $164.52 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from +26.2% (Q3 2025) to +23.8% YoY (Q4 2025), +16.9% on the quarter before;
+  the bear case needs a downturn in gross margin (+6.1bp now)
+  and user growth (n/r% MAUs YoY) giving way. User growth slows first; the bear needs advertisers' budgets to give way
+  as growth in users and engagement slows.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $23.49  (FY2026E: no EPS guide in numbers, FY25's $23.49 stands)
+  Min viable P/E at panic:          17x  [median of calendar-year P/E lows: 2016 31.2x, 2017 21.7x, 2018 16.4x, 2019 20.5x, 2020 14.5x, 2021 17.8x, 2022 10.4x, 2023 8.4x, 2024 14.4x, 2025 20.6x, 2026 22.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $399.33/share
+  Current $574.46 vs Updated EPP $399.33:  +44%  ⚠ far above floor — large drawdown room
+  Bear $164.52 vs Updated EPP $399.33:  -59%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                78.0      +54.2   BASE floor (vs +24 now)
+  Gross margin change                        -1880.0    -1886.1   BASE floor (vs +6 now)
+  Opex growth less revenue                      56.0      +30.0   BASE floor (vs +26 now)
+  Monthly active user growth                    39.0        n/r   BASE floor (vs n/r now)
+  Operating margin change                     -500.0     +197.4   BASE floor (vs -697 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $23.49 × (1+29.4%)² = $39.34
+  At 24x P/E (conservative):  $944.21/share
+  + Cumul. dividends (2yr):  +$4.33/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $944.21  (▲369.75 from $574.46)
+  Conservative total return:  +65% over 2yr  = +33%/yr
+
+  At 24.5x the multiple is already near its 24x median, so the conservative
+  case is a growth question: breakeven at 24x needs FY2028E EPS of $23.76,
+  i.e. 0.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-05-18)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $479.80  –  $796.25  (at 30th pct of range)
+  Annual dividend:      $2.10/share  (yield 0.4%)
+  Realized vol:         38% annualized (250 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.46
+  1-sigma range (1yr):  $353.29  –  $795.63  ($574.46 ± 38%)
+  2-sigma range (1yr):  $132.13  –  $1,016.79
+  ────────────────────────────────────────────────────────────
+  Bear $164.52 requires:  ~1.9σ price move  (unusual — requires fundamental break)
+  An advertising business whose revenue follows its users and advertisers' budgets: the stock is +19% off its April
+  low (52 weeks, or since the listing) while revenue went from +26.2% (Q3 2025) to +23.8% YoY (Q4 2025), +16.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        9.14   18.0x  $ 164.52    40.7%     35.2%    +5.5pp  EPS -37.6%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE       40.57   24.7x  $1,002.08    44.2%     48.3%    -4.1pp  EPS +31.4%/yr (Q1 guide YoY + margin + buyback); P/E at its 10.0-yr median
+  BULL       40.57   28.4x  $1,152.19    12.7%     13.8%    -1.2pp  EPS +31.4%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      65.25   32.5x  $2,120.62     2.4%      2.6%    -0.2pp  EPS +66.7%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $707.01  /  Market EV: $757.21  /  Current: $574.46
+  Conservative EV (2yr, ④): $944.21 + $4.33 divs = $948.53 total value
+  Downside (→ Bear $164.52): 71.4%   Upside (→ Bull $1152.19): 100.6%   Ratio B 0.71x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $574.46 the market needs $759.72 in two years —
+  at or below the BASE case. That is a market composite of 1.72 against a model
+  read of 1.78: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.71x     +44%    +0.06  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.52x     +44%    +0.20  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.03x     +44%    -0.16  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.66x     +44%    +0.09  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.76x     +44%    +0.02  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.71x     +44%    +0.36  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.71x     +22%    +0.16  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.71x     +44%    +0.15  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2026 print (the quarter ends in March) — revenue against the Q1 2026 revenue guide $53.5-56.5B vs $42,314M a year earlier: +26.44-33.53% YoY
+  (2) Gross margin — +6.1bp in Q4 2025: data-center and infrastructure costs against revenue, what must hold if revenue does not
+  (3) The Q1 2026 revenue guide, +26.4% to +33.5% YoY: each release's outlook commentary gives the next quarter's total revenue range; Family daily active people and the advertising revenue line are in each release
+  (4) Users — Facebook monthly active users are no longer reported (from Q1 2024); Family daily active people +7% YoY in Q4 2025 (display only): slower user growth would show here before revenue
+  (5) Capital structure at 24x — repurchases of Class A common stock $-0M in the quarter, dividends and dividend equivalents paid $1,338M (the release's statement of cash flows)
+  ◉ BUY  |  EPP floor $399.33  |  ADD below ~$851.77  |  TRIM above $1,152.19
+════════════════════════════════════════════════════════════════════════
+

@@ -2897,6 +2897,24 @@
     "first_seen": "2021-01-11",
     "approx": false,
     "note": "the later name of a Wells Fargo operating segment (WFC): first in the filings read for WFC 2018-2021 in the 8-K 0000072971-21-000003 (Item 8.01, the revised segment data), accepted 2021-01-08 16:56 ET (after the close: counts from 2021-01-11); no earlier filing read names it (the 9.01-only 8-Ks were not read)"
+   },
+   {
+    "term": "Llama",
+    "first_seen": "2023-07-27",
+    "approx": true,
+    "note": "Meta's large language models (META 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the Q2 2023 release 0001326801-23-000089 (accepted 2023-07-26 16:06 ET, after the close); no model of any ticker contains the word"
+   },
+   {
+    "term": "Meta Superintelligence Labs",
+    "first_seen": "2025-10-30",
+    "approx": true,
+    "note": "Meta's AI research organization (META 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the Q3 2025 release 0001628280-25-047114 (accepted 2025-10-29 16:08 ET, after the close); no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Founder Alignment Agreement",
+    "first_seen": "2026-10-22",
+    "approx": true,
+    "note": "the agreement with Mark Zuckerberg on the Class C stock dividend (META 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the 8-K 0001628280-26-066700 with the Q3 2026 release (accepted 2026-10-21 16:03 ET, after the close); no model of any ticker contains the phrase"
    }
   ]
  }
