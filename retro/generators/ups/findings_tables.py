@@ -29,7 +29,8 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     o = json.load(open(os.path.join(d, "outcome.json")))
     m = open(os.path.join(d, "model.py"), encoding="utf-8").read()
     eps = eval(re.search(r'^EPS_LABEL\s+= (.+)$', m, re.M).group(1))
-    fy = re.search(r"(FY\d{4}E): UPS's diluted EPS guidance, the (.+?)'s \$([\d.]+-[\d.]+) a diluted share, midpoint = \$([\d.]+)", eps)
+    fy = re.search(r"(FY\d{4}E): UPS's diluted EPS guidance, the (.+?)'s (?:[^$]*\$[\d.]+ \(UP\d+\) = )?\$([\d.]+-[\d.]+) a diluted "
+                   r"share, midpoint = \$([\d.]+)", eps)     # (UPS 2010-2013) a growth-stated range: '... on FY09's adjusted $2.31 (UP25) = $...'
     if not fy:     # no fiscal-year guide: the last full year's EPS
         fy = re.search(r"(FY\d{4}E): no fiscal-year EPS guide in scope .*?, (FY\d\d)'s \$([\d.]+)() stands", eps)
         fy = type("M", (), {"group": lambda self, i, f=fy: {1: f.group(1), 2: "last full year, " + f.group(2), 3: f.group(3),
