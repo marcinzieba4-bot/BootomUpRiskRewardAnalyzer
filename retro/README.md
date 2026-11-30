@@ -34004,7 +34004,10 @@ Controls and checks (before any outcome):
 - **Regression:** the 314 models of 2008-2013 rebuild byte-identical with the extended sheet and builder; the shared code is untouched
   but `retro/tools/firewall.py` (HON's plants gain the vintage's climate and cloud words and a later distribution) and the
   `taxonomy_eras.json` entries above.
-- **Firewall:** see below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 13 cutoffs above (the Q4 2013 print, the FY2013 vintage, the Q4 2014 print, ENERGY_TRANSITION's first week, the Q2 2016 print, the
+  AdvanSix ex-date, the 8-Ks of 2016-10-06 and 2016-10-13, the Q3 2016 print, the Q4 2016 print, the Q1 2017 print, the 8-K of
+  2017-10-10, and 2018-01-01: 317 to 523 dates each, 2008-2013 included), 0 files changed and no planted text.
 
 Seen in the build (method behaviour, not tuned). The window holds 2009-2017 days on the company's EPS, a median of 13.8x rising to 15.9x:
 - **RICH 192, CHEAP 14, FAIR 3 of 209 dates;** legacy tiers WATCHLIST 70, ACCUMULATE 63, AVOID 53, BUY 23; robustness 8 of 8 on 127 dates,
