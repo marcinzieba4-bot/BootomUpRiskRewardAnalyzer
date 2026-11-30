@@ -1093,7 +1093,7 @@ touching either directory.
   delivery words stay in the "why"); the 2009 credit line and senior notes are balance text; Qwikster and House of Cards join the
   anachronism list; CHEAP 76, FAIR 21, RICH 8 of 105 dates, BUY on all; no EPS guide moves 69 classes, the signals at BEAR 62, FY2005 kept
   or a gap 29 (retro/README.md, "NFLX").
-  META (Facebook, Inc., NASDAQ: FB, CIK 1326801), the forty-ninth ticker, from its 2012-05-18 listing (2012-05-18 to 2013-12-31 so far),
+  META (Facebook, Inc., NASDAQ: FB, CIK 1326801), the forty-ninth ticker, from its 2012-05-18 listing (2012-05-18 to 2017-12-29 so far),
   a full-data batch: META is the series key and Yahoo's symbol, the models print Facebook, Inc. and FB (`LISTED_SYMBOL`, the BKR
   encoding); every weekly date before the listing (228, 2008-01-04 to 2012-05-11) is refused, no pre-IPO price standing in (the CTVA and
   KMI rule), and from the listing none is refused (86 built). EPS is GAAP diluted EPS attributable to Class A and Class B common
@@ -1107,6 +1107,17 @@ touching either directory.
   GOOG's with monthly active user growth where GOOG has its receivables gap, under rule T over the S-1/A's 2007-2011 (start-up years in)
   and its two MAU growth rates; DURABLE (a season, not a cycle), CLOUD out of scope; WhatsApp, Oculus, Reality Labs and Meta Platforms join
   the anachronism list; CHEAP 66, FAIR 20 of 86 dates, BUY on all; FY2012 kept at GAAP moves 39 classes, the signals at BEAR 28
-  (retro/README.md, "META").
+  (retro/README.md, "META"). From 2014 (a full-data batch, `gen_meta_1417.py` appending to the 2012-2013 sheet, every earlier fact
+  asserted unchanged): 209 dates to 2017-12-29, none refused; FY13 $0.60, FY14 $1.10, FY15 $1.29 and FY16 $3.49 are GAAP and kept (no
+  filing lists a one-off; the releases call their non-GAAP exclusions recurring), each Q4 print's year extending the history until its
+  10-K, FY2012 still excluded ("ex-FY12"); still no guide, dividend, split or name change (the 2016 Class C stock dividend was proposed
+  and withdrawn, never paid); the 8-K of 2016-11-18's $6.0 billion repurchase program is text only (`buyback_programs`, new; 6 false
+  calendar-year warnings on its "first quarter of 2017"), the 2017 repurchases reaching BASE through the diluted shares; WhatsApp and
+  Oculus as published, the 8-K/A's pro forma unused; ASU 2016-09 (FY2016) and the restated 2016 year-ago quarters as published;
+  ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope (no FY2013-FY2016 10-K names the cloud, e-commerce, streaming, climate or
+  oil); a text fix names the outlook words' own document (the 2013-02-01 model had named the FY2012 10-K a day early); Cambridge
+  Analytica and Libra Association join the anachronism list; FAIR 115, CHEAP 58, RICH 36, BUY on 204 of 209; FY2012 kept at GAAP moves
+  128 classes, the signals at XBULL 139 and at BEAR 124; built in a new session without opening the 2012-2013 outcomes or findings
+  (retro/README.md, "META 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
