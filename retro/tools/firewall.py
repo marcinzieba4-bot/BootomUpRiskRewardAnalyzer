@@ -196,7 +196,8 @@ segment and pre-tax margins, EPS, notes and raw figures are absurd, with absurd 
 point and sales guide for every year guided before CUTOFF and for the cutoff's year and the next (from HON 2010-2013 also a later
 segment margin guide and a later Q4 print restating every year of the history; from HON 2014-2017 also the vintage's climate and
 cloud words and a later distribution; from HON 2018-2021 also the vintage's cloud text and online words, a named later
-distribution and a later suspension of every guided year's guide);
+distribution and a later suspension of every guided year's guide; from HON 2022-2026 also the vintage's AI, electric-vehicle and
+online words, a later stated margin step and a later split);
 WM: a print whose yield, volume,
 revenue, margins, EPS, notes and raw figures are absurd, a later vintage with planted texts, figures, window start and an excluded
 year, a later EPS guide and a later margin guide for every year guided before CUTOFF and for the cutoff's year and the next, and a
@@ -1851,6 +1852,10 @@ try:
             v.update(cloud_text="PLANTED")
         if v.get("online_words"):
             v.update(online_words="PLANTED")
+        if "theme_text" in v:   # (HON 2022-2026) the 10-K's AI, electric-vehicle and online words, quoted
+            v.update(theme_text={k: ("PLANTED" if isinstance(x, str) else ["PLANTED"] * len(x)) for k, x in v["theme_text"].items()})
+        f.setdefault("splits", []).append({"effective": later, "ratio": 0.01, "published": later, "source": last["source"],
+                                           "note": "PLANTED"})    # (HON 2022-2026) a later split
         f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "yahoo_ratio": [999, 100],   # (HON 2014-2017)
                                                   "published": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED",
                                                   "name": "PLANTED"})          # (HON 2018-2021) a named distribution
@@ -1869,6 +1874,10 @@ try:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
                                 "eps_guide": None, "eps_guide_note": None, "rev_guide_usd_b": None, "note": "PLANTED",
                                 "withdrawn": True})                         # (HON 2018-2021) a later suspension
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
+                                "eps_guide": [0.01, 0.02], "eps_guide_note": "PLANTED", "rev_guide_usd_b": [0.01, 0.01],
+                                "note": "PLANTED", "seg_margin_guide": [1.0, 1.0],
+                                "seg_margin_step_bp": [-999, -999]})        # (HON 2022-2026) a later stated margin step
         for x in f.get("listings", []):    # the planted later listing names a symbol, as the encoded one does
             if x.get("note") == "PLANTED":
                 x["symbol"] = "PLANTED"

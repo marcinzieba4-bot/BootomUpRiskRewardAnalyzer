@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  HON  ·  Honeywell International Inc.  ·  $188.56  ·  RETROSPECTIVE as of 2022-02-25
+  Signal: ✕ AVOID   Ratio B: 6.25x   Adj gap: -1.76  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2022-02-25; latest print Q4 2021 (Feb 3)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace                 $    11.5  $  11.5  $  11.3      +0.0      -0.2
+    -4.5% revenues in FY21
+  Honeywell Building Techn  $     5.8  $   5.8  $   5.7      +0.0      -0.1
+    +6.7% revenues in FY21
+  Performance Materials an  $    10.5  $  10.5  $  10.2      +0.0      -0.3
+    +6.3% revenues in FY21
+  Safety and Productivity   $     8.2  $   8.2  $   8.0      +0.0      -0.2
+    +20.6% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    36.0  $  36.0  $  35.2      +0.0      -0.8
+  FY2022E = FY21 $34.39B × (1 + 4.4%: FY22 sales guide midpoint (Q4 2021 release)); split pro rata to FY21 segment net sales (FY2021 10-K segment note)
+  Q4 2021 (Feb 3): net sales $8.66B -2.7%; Aerospace -2.8%, Automation and Control Solutions -6.2%;
+  segment margin 21.38% (+27.0bp); pre-tax margin 20.71% (+150.0bp); EPS $2.05 vs $1.91
+  Activity: net sales $8,657M vs $8,900M a year earlier; Aerospace $2,896M vs $2,978M, Honeywell Building Technologies plus Safety and Productivity Solutions $3,156M vs $3,366M (the realigned Automation and Control Solutions: 'Honeywell also announced today that it is realigning its ACS business segment into two new segments: Home and Building Technologies (HBT) and Safety and Productivity Solutions (SPS).'; Home and Building Technologies without the Homes business is Honeywell Building Technologies: 'the spin-offs of the former Transportation Systems business (formerly in Aerospace) and the former Homes and ADI Global Distribution business (formerly in Honeywell Building Technologies)'); total segment profit $1,851M vs $1,879M, income before taxes $1,793M vs $1,710M; cash and cash equivalents $10,959M at the quarter's end; EPS diluted $2.05 vs $1.91
+  FY22 guide (Q4 2021 release): EPS $8.40-8.70 (Q4 2021 release: the company's adjusted range, which excludes any pension mark-to-market adjustment and the one-offs it lists, its only guided basis since 2010 (the GAAP range of the reconciliation is display only)); net sales $35.4-36.4B (+2.9-5.8% on FY21's $34.39B; Q4 2021 release); segment margin 21.1-21.5% (Q4 2021 release), a step of +33bp on FY21's 20.97%; Q4 2021 release: 'Earnings Per Share3 | $8.40 - $8.70' (sales: 'Sales | $35.4B - $36.4B'; segment margin: 'Segment Margin | 21.1% - 21.5%')
+
+  FY2022E EPS check:  $36.0B × 21.0% pre-tax × (1−22.5%) ÷ 0.696B  =  $8.44  (FY2022E EPS, guide midpoint ($8.40-8.70, Q4 2021 release))
+  FY2024E BEAR check: $36.0B × 21.0% ÷ 0.677B  =  $8.68  (scenario $6.47)
+  FY2024E BULL check: $35.2B × 21.4% ÷ 0.677B  =  $8.65  (scenario $9.84)
+  Every 1pp of pre-tax margin ≈ $0.40 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace sales growth             -17.0%   ≥-8.0%    ≥1.0%   ≥18.0%     -2.8%  ◦ BASE  ██░░
+  Automation & Control sales         -13.0%   ≥-3.0%    ≥7.0%   ≥21.0%     -6.2%  ⚠ BEAR  █░░░
+  Net sales growth                   -16.0%   ≥-6.0%    ≥5.0%   ≥13.0%     -2.7%  ◦ BASE  ██░░
+  Segment margin change             -650.0bp  ≥-290.0bp  ≥70.0bp  ≥150.0bp   +27.0bp  ◦ BASE  ██░░
+  Guided segment margin step        -2280.0bp  ≥-1140.0bp  ≥10.0bp  ≥1130.0bp   +33.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   3.63 / 4.00  (back-solved from $189 + 15% hurdle)
+  SCA adjustment:    +0.02  ·  EPP-distance adj -0.10  →  Adj composite 1.87  →  Gap -1.76  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net sales +5.4%, segment margin 20.97%; Q4 segment margin 21.38% (+27bp YoY), Aerospace sales -2.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.1x FY22E vs a 17.7x 10-yr median (83rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY22 sales guide +2.9-5.8% vs a 3.1% 9-yr median  (+0.12 × 20%  =  +0.024)
+    +  FY21 free cash flow $5.14B, dividend $3.92 a year, repurchases of common stock $3,380M in 2021 (FY2021 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aerospace sales growth               -2.8%    -17.0%  -14.2%  Flying hours, OE builds and defense b…
+  Automation & Control sales           -6.2%    -13.0%   -6.8%  Construction and industrial spending …
+  Net sales growth                     -2.7%    -16.0%  -13.3%  Autos, chemicals and aerospace turn t…
+  Segment margin change              +27.0bp  -650.0bp  -677.0bp  Volume falls faster than costs
+  Guided segment margin step         +33.0bp  -2280.0bp  -2313.0bp  Repositioning, asbestos and interest …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$118  (model)  /  $92 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: Net sales growth went from +8.7% (Q3 2021) to -2.7% (Q4 2021);
+  the bear case needs Aerospace (-2.8% now) and Automation and Control
+  (-6.2% now) to give way as well. Aerospace aftermarket, building controls and process automation carry the base;
+  specialty materials, UOP and warehouse automation swing with chemicals, refining and capex.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.55  (FY2022E EPS, guide midpoint ($8.40-8.70, Q4 2021 release))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2012 11.8x, 2013 13.0x, 2014 15.3x, 2015 15.0x, 2016 14.6x, 2017 16.2x, 2018 15.6x, 2019 15.9x, 2020 14.6x, 2021 24.2x, 2022 20.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $128/share
+  Current $189 vs Updated EPP $128:  +47%  ⚠ far above floor — large drawdown room
+  Bear $92 vs Updated EPP $128:  -28%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aerospace sales growth                      -8.0       -5.2   BASE floor (vs -3 now)
+  Automation & Control sales                  -3.0       +3.2   BASE floor (vs -6 now)
+  Net sales growth                            -6.0       -3.3   BASE floor (vs -3 now)
+  Segment margin change                     -290.0     -317.0   BASE floor (vs +27 now)
+  Guided segment margin step               -1140.0    -1173.0   BASE floor (vs +33 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.55 × (1+5.3%)² = $9.48
+  At 17x P/E (conservative):  $161/share
+  + Cumul. dividends (2yr):  +$8.08/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $161  (▼27 from $189)
+  Conservative total return:  -10% over 2yr  = -5%/yr
+
+  5.3% EPS growth is what is left once the premium multiple (22.1x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2024E EPS of $10.62,
+  i.e. 11.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $174.42  –  $236.86  (at 23th pct of range)
+  Annual dividend:      $3.92/share  (yield 2.1%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.93
+  1-sigma range (1yr):  $149  –  $228  ($189 ± 21%)
+  2-sigma range (1yr):  $110  –  $267
+  ────────────────────────────────────────────────────────────
+  Bear $92 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A diversified industrial whose 10-K calls no business cyclical with a 0.9 beta: the stock is +5% off its February
+  low while Net sales growth went from +8.7% (Q3 2021) to -2.7% (Q4 2021).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.47  14.2x  $     92    20.2%      1.7%   +18.5pp  EPS -13.0%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        9.84  17.7x  $    174    59.6%      5.8%   +53.7pp  EPS +7.3%/yr (FY22 guide + margin + buyback); P/E at its 10-yr median
+  BULL        9.84  20.7x  $    204    17.1%     20.3%    -3.3pp  EPS +7.3%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.61  25.6x  $    272     3.2%     72.2%   -68.9pp  EPS +11.4%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $166  /  Market EV: $249  /  Current: $189
+  Conservative EV (2yr, ④): $161 + $8.08 divs = $169 total value
+  Downside (→ Bear $92): 51.2%   Upside (→ Bull $204): 8.2%   Ratio B 6.25x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $189 the market needs $249 in two years —
+  above the BULL case. That is a market composite of 3.63 against a model
+  read of 1.87: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       6.25x     +47%    -1.76  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.29x     +47%    -1.03  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +47%    -2.03  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          4.36x     +47%    -1.64  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         10.55x     +47%    -1.90  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             6.25x     +47%    -1.46  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 6.25x     +23%    -1.66  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    6.25x     +47%    -1.42  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — the next read on Aerospace (-2.8% now) and Automation and Control (-6.2% now)
+  (2) Margins — segment +27.0bp and pre-tax +150.0bp in Q4 2021: volume, pricing and repositioning charges
+  (3) The FY22 EPS guide — $8.40-8.70 (Q4 2021 release)
+  (4) Repositioning and other charges — the gap between segment margin 21.38% and pre-tax margin 20.71% in Q4 2021: where repositioning, environmental and asbestos charges land
+  (5) Capital return at 22x — repurchases of common stock $3,380M in 2021 (FY2021 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $128  |  ADD below ~$148  |  TRIM above $204
+════════════════════════════════════════════════════════════════════════
+

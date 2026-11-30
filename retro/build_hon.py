@@ -52,6 +52,16 @@ after it. From the FY2019 10-K the history holds the ten fiscal years to the lat
 eleven drops the first. The listing moves to Nasdaq on 2021-05-11. EV and CRYPTO go live in 2020 and are read as out of scope on the
 10-Ks' own words (text only); from the FY2019 10-K no risk factor calls a business cyclical, so the kind is DURABLE (label only).
 
+(HON 2022-2026) The same rules carry on (gen_hon_2226.py) to FY2023; from FY2024 EPS is GAAP (from continuing operations where
+reported), as the company's adjusted EPS also excludes the recurring amortization of acquired intangibles from the second quarter of
+2024, and from the Q2 2024 release the guides are the GAAP ranges and the guided margin step is each table's own stated expansion
+('seg_margin_step_bp'). From Q1 2024 the Automation and Control signal reads Building Automation plus Industrial Automation, and from Q3
+2026 Aerospace is discontinued (n/r). The Solstice Advanced Materials spin-off (Yahoo's 1061:1000 of 2025-10-30) is a 'distributions'
+record; the Honeywell Aerospace spin-off and the 1-for-2 reverse split of 2026-06-29, which Yahoo books as one 1907:2000 factor, are a
+'distributions' record with its 'split_ratio' (only the distribution's x1.907 is undone) and a 'splits' record (every per-share fact
+published before it doubled, every share count halved: on_basis). GENAI and GLP1 go live and are read as out of scope on the 10-Ks' own
+words (text only).
+
 Output goes to staging/retrospective/HON until the series is added to the archive (--out archive/retrospective/HON).
 
 Usage
@@ -61,6 +71,7 @@ Usage
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/HON/<AS_OF>
 """
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -86,9 +97,11 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "acs_pct", "segm", "segm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "seg_note",
               "margin_note", "eps_note", "cash_note", "next_print", "source_title", "fy_actual", "fy_actual_gaap_eps"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note"}
-GUIDE_OPTIONAL = {"seg_margin_guide", "withdrawn"}         # (HON 2010-2013) the segment margin range; (HON 2018-2021) a suspension
+GUIDE_OPTIONAL = {"seg_margin_guide", "withdrawn",        # (HON 2010-2013) the segment margin range; (HON 2018-2021) a suspension
+                  "seg_margin_step_bp"}                     # (HON 2022-2026) the table's own stated expansion: the guided step
 YAHOO_FACTORS = {"2016-10-03": 1.0053, "2018-10-01": 1.011, "2018-10-29": 1.032, "2025-10-30": 1.061, "2026-06-29": 0.9535}
-STOP = "2025-10-30"     # (HON 2014-2017, 2018-2021) the AdvanSix, Garrett and Resideo spin-offs are 'distributions' records; the next factor needs one too
+STOP = "2026-11-28"     # (HON 2022-2026) every factor of Yahoo's series is encoded (the Solstice and Honeywell Aerospace spin-offs, the
+                        # reverse split); YAHOO_FACTORS refuses any new one. No date after the 2026-11-27 build is built
 ENGINE2 = os.path.join(HERE, "templates", "hon2_engine.py.tmpl")   # (HON 2010-2013) bounds_engine(ENGINE): one revenue year
 _GROWTH_OLD = '''    (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
      f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median", GROWTH_SCORE, 0.20),'''
@@ -166,6 +179,44 @@ def rule_t(rt, keys=RULE_T_KEYS):
     return out
 
 
+def on_basis(facts, as_of):
+    """(HON 2022-2026) The fact sheet with every per-share fact on the AS_OF share basis (the shared rule of build_unp.py, with HON's
+    fields): a split effective on or before AS_OF divides per-share values published before its effective date by its ratio (the 1-for-2
+    reverse split's 0.5: doubled) and multiplies share counts by it. Prints are checked against their raw figures first."""
+    f = copy.deepcopy(facts)
+    splits = [s for s in f.get("splits", []) if s["effective"] <= as_of]
+    if not splits:
+        return f
+    k = lambda pub: math.prod(s["ratio"] for s in splits if pub < s["effective"])
+    note = "; ".join(f"per share x{1 / s['ratio']:g} and share counts x{s['ratio']:g} for the reverse split effective {s['effective']} "
+                     f"({s['source']}), on every figure published before it" for s in splits)
+    for v in f["history_vintages"]:
+        r = k(v["published"])
+        v["eps_normalized"] = {y: e / r for y, e in v["eps_normalized"].items()}
+        v["diluted_shares_m"] = {y: n * r for y, n in v["diluted_shares_m"].items()}
+        v["dividend_annual"] /= r
+        if r != 1:
+            v["normalization"] = f"{v['normalization']}; {note}"
+    for p in f["prints"]:
+        r = k(p["published"])
+        p["eps_q"], p["eps_q_prior"], p["diluted_shares_m"] = p["eps_q"] / r, p["eps_q_prior"] / r, p["diluted_shares_m"] * r
+        a = p.get("fy_actual")
+        if a and r != 1:
+            a["eps_normalized"] /= r
+            a["diluted_shares_m"] *= r
+            a["normalization_note"] = f"{a['normalization_note']} ({note})"
+            for x in a.get("restates", {}).values():
+                x["eps"] /= r
+    for g in f["guides"]:
+        r = k(g["published"])
+        if r != 1 and g.get("eps_guide"):
+            g["eps_guide_note"] = f"{g['eps_guide_note']}; ${eps_rng(*g['eps_guide'])} before the reverse split"
+            g["eps_guide"] = [e / r for e in g["eps_guide"]]
+    for d in f["dividends"]:
+        d["quarterly"] /= k(d["published"])
+    return f
+
+
 def check_print(p):
     """Re-derive a print's growth rates and margins from its raw published figures (they must match the fact sheet)."""
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
@@ -173,19 +224,20 @@ def check_print(p):
     g = lambda a, b: round((b / a - 1) * 100 + 0.0, 1) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1)
     mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_prior_m"], r["rev_m"]),
-            "aero_pct": g(r["aero_prior_m"], r["aero_m"]), "acs_pct": g(r["acs_prior_m"], r["acs_m"]),
+            "aero_pct": g(r["aero_prior_m"], r["aero_m"]) if r["aero_m"] is not None else None,   # (HON 2022-2026) discontinued: n/r
+            "acs_pct": g(r["acs_prior_m"], r["acs_m"]),
             "segm": mg(r["sp_m"], r["rev_m"]), "segm_bp": round((mg(r["sp_m"], r["rev_m"]) - mg(r["sp_prior_m"], r["rev_prior_m"])) * 100, 1),
             "ptm": mg(r["pti_m"], r["rev_m"]), "ptm_bp": round((mg(r["pti_m"], r["rev_m"]) - mg(r["pti_prior_m"], r["rev_prior_m"])) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
-        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or (v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
 
 
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     if as_of >= STOP:
-        sys.exit(f"{as_of}: Yahoo's factors from {STOP} (distributions) need an encoding first")
+        sys.exit(f"{as_of}: after the last date the build allows ({STOP}); a later date needs Yahoo's factors checked first")
     chart = retro_tool.chart(SYMBOL)
     off = chart["meta"]["gmtoffset"]
     yahoo = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
@@ -201,8 +253,14 @@ def build(as_of, facts, raw, spx, engine, out):
     for x in dists:
         assert x["published"] <= as_of and round(yahoo.get(x["effective"], 0), 4) == x["yahoo_factor"], (x["effective"], "the factor")
         assert yahoo[x["effective"]] == x["yahoo_ratio"][0] / x["yahoo_ratio"][1], (x["effective"], "Yahoo's distribution ratio")
-        px = {d: (tuple(v * yahoo[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
-    for kind in ("events", "company_names", "splits"):
+        # (HON 2022-2026) a factor that books a split with the distribution (the 1-for-2 reverse split of 2026-06-29): only the
+        # distribution's part is undone, so the earlier days stay on the split-adjusted basis of the per-share facts (on_basis)
+        sr = x.get("split_ratio", 1)
+        assert sr == 1 or [s["ratio"] for s in facts.get("splits", []) if s["effective"] == x["effective"]] == [sr], (x["effective"], "split")
+        px = {d: (tuple(v * yahoo[x["effective"]] / sr for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
+    for s in [s for s in facts.get("splits", []) if s["effective"] <= as_of]:   # (HON 2022-2026) a split rides on a distribution's factor
+        assert any(x["effective"] == s["effective"] and x.get("split_ratio") == s["ratio"] for x in facts["distributions"]), s
+    for kind in ("events", "company_names"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the HON builder has no encoding for {kind}; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -217,9 +275,11 @@ def build(as_of, facts, raw, spx, engine, out):
         assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPTIONAL, (g["doc"], "a guide field with no encoding yet; decide one first",
                                                                     set(g) ^ GUIDE_KEYS)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
-    public = [p for p in facts["prints"] if p["published"] <= as_of]
-    for p in public:                                   # a print public on AS_OF must match its raw figures
+    for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
+    facts = on_basis(facts, as_of)                     # (HON 2022-2026) the reverse split: per-share facts on the AS_OF basis
+    vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
+    public = [p for p in facts["prints"] if p["published"] <= as_of]
     h = vintages[-1]                                   # latest annual history public on AS_OF
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
@@ -236,8 +296,9 @@ def build(as_of, facts, raw, spx, engine, out):
             assert a["eps_normalized"] > 0, (p["quarter"], "an excluded year needs an encoding first")
             restated = {k: r["eps"] for k, r in a.get("restates", {}).items()}   # (HON 2010-2013) a year the release republishes
             assert set(restated) <= set(h["eps_normalized"]), (p["quarter"], "a restated year outside the history")
+            rev_restated = {k: r["revenue_usd_b"] for k, r in a.get("restates", {}).items() if "revenue_usd_b" in r}  # (HON 2022-2026)
             h.update(fy_label=a["fy_label"], eps_normalized={**h["eps_normalized"], **restated, y: a["eps_normalized"]},
-                     revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
+                     revenue_usd_b={**h["revenue_usd_b"], **rev_restated, y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}'
                                    + "".join(f'; {r["note"]}, restating it until the 10-K' for r in a.get("restates", {}).values()),
@@ -294,19 +355,24 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_b, fy_rev_label = last_rev * (1 + latest["sales_pct"] / 100), f"the {fwd_label}, applied to the year"
     gm = stated("seg_margin_guide")   # (HON 2010-2013) from Q2 2012 a fiscal-year segment margin range: method r2's guided step
     margin_guided = gm is not None
-    fy_margin_base = round(sum(gm["seg_margin_guide"]) / 2, 3) if gm else h["prev_fy_op_margin"]
+    gstep = gm.get("seg_margin_step_bp") if gm else None   # (HON 2022-2026) the table's own stated expansion
+    fy_margin_base = (round(h["prev_fy_op_margin"] + sum(gstep) / 2 / 100, 3) if gstep else
+                      round(sum(gm["seg_margin_guide"]) / 2, 3) if gm else h["prev_fy_op_margin"])
     if guides:
         bits = ([f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: {ge['eps_guide_note']})"] if ge else ["no EPS range in numbers"]) + \
                ([f"net sales {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B; {gr['doc']})"]
                 if gr else ["no sales guide in numbers"]) + \
                ([f"segment margin {gm['seg_margin_guide'][0]:.1f}-{gm['seg_margin_guide'][1]:.1f}% ({gm['doc']}), a step of "
-                 f"{(fy_margin_base - h['prev_fy_op_margin']) * 100:+.0f}bp on {h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%"]
+                 f"{(fy_margin_base - h['prev_fy_op_margin']) * 100:+.0f}bp on {h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%"
+                 + (f" (the table's stated expansion, {gstep[0]:+d} to {gstep[1]:+d}bp)" if gstep else "")]
                 if gm else ["no margin guide in numbers"]) + \
                [f"{g['doc']}: '{g['quote']}' ({g['note']})" for g in guides[-1:] if g.get("note")]
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
         guide_text = f"{fy_now}: no guide yet; the latest quarter's sales growth stands in (the UNP rule)"
-    margin_comment = (f"True: the {fy_now} segment margin guide ({gm['doc']}), midpoint {fy_margin_base:.2f}% against {h['fy_label']}'s "
+    margin_comment = (f"True: the {fy_now} segment margin guide ({gm['doc']}), its stated expansion of {gstep[0]:+d} to {gstep[1]:+d}bp on "
+                      f"{h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%: method r2's guided step" if gstep else
+                      f"True: the {fy_now} segment margin guide ({gm['doc']}), midpoint {fy_margin_base:.2f}% against {h['fy_label']}'s "
                       f"{h['prev_fy_op_margin']:.2f}%: method r2's guided step" if margin_guided else
                       "False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change")
     cat3 = (f"(3) The {fy_now} EPS guide — ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge
@@ -360,7 +426,10 @@ def build(as_of, facts, raw, spx, engine, out):
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI",
+                                        "GLP1"]), \
         (as_of, "a live theme needs its scope reading for HON first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a diversified industrial"
@@ -370,6 +439,12 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  turbochargers and specialty materials swing with autos and chemicals.") if "Garrett Motion" not in spun else (
                "Aerospace aftermarket, building controls and process automation carry the base;\n"
                "  specialty materials, UOP and warehouse automation swing with chemicals, refining and capex.")
+    if "Honeywell Aerospace" in spun:      # (HON 2022-2026) after the Aerospace spin-off: Honeywell Technologies
+        key_tail = ("Building, industrial and process automation carry the base;\n"
+                    "  process technology (UOP catalysts, LNG and refining projects) swings with energy capex.")
+    elif "Solstice Advanced Materials" in spun:   # (HON 2022-2026) after the Solstice spin-off
+        key_tail = ("Aerospace aftermarket, building and process automation carry the base;\n"
+                    "  UOP, sensing and warehouse automation swing with refining, LNG and capex.")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped "
            "to IT services), so the watch list is empty")
     if len(live) > 1:   # (HON 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the OKE, UNH and CB wording)
@@ -380,7 +455,16 @@ def build(as_of, facts, raw, spx, engine, out):
             cloud = h["cloud_text"]
         keys = {k for _, k, _ in live}
         tail = ""
-        if "ECOMMERCE" in keys and "Resideo" not in spun:   # (HON 2014-2017) consumer retail distribution; no 10-K says e-commerce
+        tt = h.get("theme_text")               # (HON 2022-2026) the 10-K's own words for each live theme, quoted
+        if tt is not None and "ECOMMERCE" in keys:
+            tw = h["theme_words"]
+            assert tw["e-commerce"] == 0 and tw["online"] == len(tt.get("online", [])), (as_of, "the 10-K's online words")
+            tail += ("; ECOMMERCE's 'distribution' is read as the retail and consumer distribution e-commerce displaces, which Honeywell "
+                     "does not run (its distribution business, ADI Global Distribution, left with the Resideo spin-off of 2018-10-29), "
+                     + ("and the 10-K's uses of the word online are its own staff training and a cybersecurity risk ('"
+                        + "' '".join(tt["online"]) + "'), not shopping (text only)" if tt.get("online")
+                        else "and the 10-K never uses the words e-commerce or online"))
+        elif "ECOMMERCE" in keys and "Resideo" not in spun:   # (HON 2014-2017) consumer retail distribution; no 10-K says e-commerce
             tail += ("; ECOMMERCE's 'distribution' is read as the retail and consumer distribution e-commerce displaces, which Honeywell "
                      "does not run (its distribution business supplies security and fire products to installers), and the 10-K never "
                      "uses the words e-commerce or online")
@@ -397,7 +481,17 @@ def build(as_of, facts, raw, spx, engine, out):
             tail += ("; Honeywell holds no oil, gas or coal reserves and refines nothing (UOP licenses process technology to refiners), so "
                      f"ENERGY_TRANSITION is read as out of scope, and the 10-K's own climate words agree: '{h['climate_words']}' "
                      "(text only)")
-        if "EV" in keys:   # (HON 2018-2021) out of scope: the auto parts business left with Garrett; no electric-vehicle words
+        if "EV" in keys and tt is not None:   # (HON 2022-2026) the 10-K's own electric-vehicle or electrification words, quoted
+            tw = h["theme_words"]
+            assert "Garrett Motion" in spun and (tw["electric vehicle"] + tw["electrification"] > 0) == bool(tt.get("ev")), (as_of, "EV")
+            tail += ("; EV names auto parts suppliers among those displaced, and Honeywell's auto parts business (Transportation Systems, "
+                     "turbochargers) left with the Garrett Motion spin-off of 2018-10-01, "
+                     + (f"while the 10-K's electric-vehicle words name its own fleet or its sensors for electric vehicles ('{tt['ev']}'): a "
+                        "buyer of or supplier to electric vehicles, not the powertrains they displace, so EV is read as out of scope "
+                        "(text only)" if tt.get("ev") else
+                        "while the 10-K uses neither the words electric vehicle nor electrification, so EV is read as out of scope "
+                        "(text only)"))
+        elif "EV" in keys:   # (HON 2018-2021) out of scope: the auto parts business left with Garrett; no electric-vehicle words
             tw = h["theme_words"]
             assert "Garrett Motion" in spun and tw["electric vehicle"] == 0 and tw["electrification"] == 0, (as_of, "EV's reading")
             tail += ("; EV names auto parts suppliers among those displaced, and Honeywell's auto parts business (Transportation Systems, "
@@ -408,8 +502,25 @@ def build(as_of, facts, raw, spx, engine, out):
             assert tw["crypto"] == 0 and tw["blockchain"] == 0, (as_of, "CRYPTO's reading")
             tail += ("; CRYPTO names payments networks, banks, exchanges and remittance, none of which Honeywell runs, and the 10-K uses "
                      "neither the word crypto nor blockchain, so it is read as out of scope (text only)")
+        if "GENAI" in keys:   # (HON 2022-2026) out of scope: no software seats, services hours, information or content sold
+            tw = h["theme_words"]
+            ai = (tt or {}).get("ai", [])
+            assert (tw.get("artificial intelligence", 0) > 0) == bool(ai), (as_of, "GENAI's reading quotes the 10-K's AI words")
+            tail += ("; GENAI names software seats, IT services and BPO hours, professional information, search, education content and "
+                     "mobility as what generative AI substitutes, and Honeywell sells automation, process technology and (to its "
+                     "spin-off) aerospace products with its own software, so GENAI is read as out of scope, "
+                     + ("the 10-K's AI words being its own use of AI in its products or a technology to adopt ('" + "' '".join(ai)
+                        + "') (text only)" if ai else "the 10-K not using the words artificial intelligence (text only)"))
+        if "GLP1" in keys:    # (HON 2022-2026) out of scope: no food, beverage or medical device business; no GLP-1 words
+            tw = h["theme_words"]
+            assert tw.get("glp-1", 0) == 0 and tw.get("obesity", 0) == 0, (as_of, "GLP1's reading")
+            tail += ("; GLP1 names snacks, beverages and sleep-apnea, diabetes and cardio devices, none of which Honeywell makes, and the "
+                     "10-K names neither GLP-1 drugs nor obesity, so it is read as out of scope (text only)")
         names = ("aerospace, building and industrial controls, materials or turbochargers" if "Garrett Motion" not in spun else
                  "aerospace, building and industrial controls, materials, or safety and productivity products")
+        if h.get("theme_text") is not None:   # (HON 2022-2026) the 2024 segments, then Honeywell Technologies after the spin-offs
+            names = ("building, industrial and process automation or process technology" if "Honeywell Aerospace" in spun else
+                     "aerospace, building and industrial automation, process technology or materials")
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (of the live "
                f"themes, {scopes}: none names {names}; {cloud})"
                f"{tail}, so the watch list is empty")
@@ -418,7 +529,8 @@ def build(as_of, facts, raw, spx, engine, out):
                          "no theme in the registry is live for a diversified industrial on this date (CLOUD and OFFSHORE are scoped to "
                          "IT" + "".join(f", {k} to {w}" for k, w in (("ECOMMERCE", "retail and distribution"), ("STREAMING", "pay-TV"),
                                         ("ENERGY_TRANSITION", "reserves and refining"), ("EV", "combustion powertrains and auto parts"),
-                                        ("CRYPTO", "payments and banking")) if k in keys) + "); none has dated evidence")
+                                        ("CRYPTO", "payments and banking"), ("GENAI", "software, services and content"),
+                                        ("GLP1", "food, beverages and devices")) if k in keys) + "); none has dated evidence")
     kind = h["kind"]
     cat4 = (f"(4) Repositioning and other charges — the gap between segment margin {latest['segm']:.2f}% and pre-tax margin "
             f"{latest['ptm']:.2f}% in {latest['quarter']}: where repositioning, environmental and asbestos charges land")
@@ -441,7 +553,9 @@ def build(as_of, facts, raw, spx, engine, out):
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
-                                f"distribution from {window[0]}" + "".join(f" (days before {x['effective']} as traded, with {x.get('name', 'AdvanSix')})"
+                                f"distribution from {window[0]}" + "".join(f" (days before {x['effective']} as traded"
+                                                                           + (", doubled for the reverse split" if x.get("split_ratio") else "")
+                                                                           + f", with {x.get('name', 'AdvanSix')})"
                                                                            for x in dists if window[0] < x["effective"])})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
@@ -453,7 +567,8 @@ def build(as_of, facts, raw, spx, engine, out):
     activity = (f"Activity: {latest['sales_note']}; {latest['seg_note']}; {latest['margin_note']}; {latest['cash_note']}; "
                 f"EPS {latest['eps_note']}")
     franchise_q = (f"{latest['quarter'].split()[0]} segment margin {latest['segm']:.2f}% ({latest['segm_bp']:+.0f}bp YoY), "
-                   f"Aerospace sales {latest['aero_pct']:+.1f}%")
+                   + (f"Aerospace sales {latest['aero_pct']:+.1f}%" if latest["aero_pct"] is not None else
+                    "Aerospace not reported (discontinued)"))
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     LATEST = {k: latest.get(k) for k in latest_keys}
     R = repr
