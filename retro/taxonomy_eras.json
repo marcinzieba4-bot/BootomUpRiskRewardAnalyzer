@@ -2791,6 +2791,12 @@
     "note": "a later American Express acquisition (restaurant reservations; AXP); earliest hit of EDGAR full-text search for filings under CIK 4962 (from 2001), first page of results: the 10-K 0000004962-20-000030 filed 2020-02-13; not read beyond the search result"
    },
    {
+    "term": "Kabbage",
+    "first_seen": "2020-10-23",
+    "approx": true,
+    "note": "a later American Express acquisition (small business lending; AXP 2018-2021); the first 8-K, 10-Q or 10-K naming it in EDGAR full-text search for filings under CIK 4962 (from 2001): the Q3 2020 earnings 8-K 0000004962-20-000094 filed 2020-10-23 (three earlier 11-K employee plan filings also match, unread); no model of any ticker contains it"
+   },
+   {
     "term": "globally integrated payments company",
     "first_seen": "2018-07-18",
     "approx": false,
