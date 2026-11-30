@@ -36416,7 +36416,11 @@ Controls and checks (before any outcome):
   the Q2 2008 release and the 8-K of 2008-10-06, and the Q4 2009 range of the Q2 2009 release, each superseded before its quarter is next).
   The Q4 prints' full-year figures live exactly from their prints to their 10-Ks.
 - **Regression:** the shared code is untouched (the firewall tool gains an NFLX entry, `taxonomy_eras.json` the two terms).
-- **Firewall:** see the result recorded below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 14 cutoffs (2008-01-11, every print, vintage, guide and debt date of the range, and 2010-01-01: 1 to 105 dates each), 0 files changed
+  and no planted text, on its first run. As positive controls (in memory), a planted print dated 2008-07-01 with its own source reaches
+  2008-07-03 (its text in the model) and leaves 2008-06-27 byte-identical; the same print citing a source published after AS_OF (the Q3 2008
+  release) stops at the builder's check that every source is public on AS_OF.
 
 Seen in the build (method behaviour, not tuned). With the window from 2006-01-01, Netflix's own multiple of its guided GAAP EPS runs
 24-29x at the median, and the calendar-year lows (2006 26.2x, 2007 16.6x, 2008 14.0x then 13.6x, 2009 15.9-23.3x) set an EPP floor of 16-26x:
