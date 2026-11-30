@@ -402,3 +402,42 @@ drift {'{"then": {"kind": "DURABLE", "risk": 2}, "today": {"kind": "DURABLE", "r
 2013-12-27 44.91 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 25.7 9.5 32.2 68.4 14.8 -16.0 False BULL
 2013-12-31 44.87 FY13E $2.175 (the Q3 2013 release's $2.15-2.20) Q3 2013 27.1 11.2 32.2 68.5 15.0 -16.0 False BULL
 no 2-year horizon yet: 0 [] []
+
+## WM 2014-2017 (hindsight: hypotheses, never inputs)
+
+Computed on 2026-11-30, after the 2014-2017 build, validation outputs, README section and firewall were committed and pushed. The
+earlier sections of this file were not opened in the session that built 2014-2017; the `series WM` command printed the 2008-2013 rows of
+`SERIES.md` to the terminal after every 2014-2017 decision was committed and the firewall had passed (disclosed; nothing was changed
+after it). The 2y horizons of the 2016-2017 dates reach into 2018-2019, beyond the range.
+
+**The calls.** RICH and AVOID on all 208 dates (17.5-27.0x the current-year adjusted EPS guide against a ten-year median of
+16.7-17.4x, the 66th-100th percentile). The RICH call ("should miss the hurdle and lag the benchmark") held on **4 of 208** dates
+(2016-07-01 to 2016-07-22, the 2y excess -3.8 to -7.2pp, though the 2y total return still +26.8% to +30.2%).
+
+| year | dates | RICH held | 2y TR median (range) | 2y vs SPY median (min) | beat the 2y hurdle | lagged SPY | 2y scenario landing |
+|---|---|---|---|---|---|---|---|
+| 2014 | 51 | 0 | +45.1% (+26.5 to +59.7) | +32.8pp (+18.4) | 47 | 0 | XBULL 45, BULL 6 |
+| 2015 | 53 | 0 | +53.4% (+36.8 to +72.8) | +29.2pp (+20.0) | 53 | 0 | XBULL 53 |
+| 2016 | 52 | 4 | +45.9% (+26.8 to +77.8) | +11.3pp (-7.2) | 46 | 5 | XBULL 52 |
+| 2017 | 52 | 0 | +48.8% (+34.5 to +64.6) | +23.1pp (+11.5) | 52 | 0 | XBULL 52 |
+| all | 208 | 4 | +47.2% | +24.9pp | 198 | 5 | XBULL 202, BULL 6 |
+
+Median max drawdown within 2y: -9% to -16% by year. The return to the average price of months 12-24 (endpoint-robust) is positive on
+every year's median (+23% to +37%), so the miss is not an endpoint artefact.
+
+**Hypotheses (not rules; nothing here may enter a model):**
+1. *The window's anchor was the error, not the inputs.* The ten-year P/E window held 2004-2013, a decade of flat adjusted EPS ($1.60 to
+   $2.15) priced at 16-17x; from 2014 WM's adjusted EPS grew every year ($2.15 to $2.91, then guided $3.20) while the market re-rated the
+   stock to 20-27x. A window that only remembers the stagnant decade calls every re-rating RICH. No tested encoding moved a class
+   (sensitivities in the README), so the miss is structural to the price-against-own-history rule for a compounder whose growth
+   re-accelerates.
+2. *The scenario engine was too cautious on BASE.* Every 2y landing was BULL or XBULL. BASE rested on reported revenue growth, which the
+   2014 divestitures pushed to -10.5% to -1.8% in 2015, while the yield (1.5-2.3%), volume turning positive in 2016 and the adjusted EPS
+   guides (+8% to +11% a year) pointed up. A BASE on yield plus volume moved no class here either, so the frozen thresholds, not the BASE
+   input, bound the call.
+3. *Only the mid-2016 dates held,* when the price had just jumped to 22-25x the raised FY2016 guide and the next two years' S&P 500 gain
+   (2016-2018) outran WM's still strong +27-30%. The signal of overvaluation was weak even where the call held.
+4. *Labels:* DURABLE held (the profile today is DURABLE, risk 1); ENERGY_TRANSITION (text only) had no visible bearing on returns.
+
+These are observations on 208 overlapping weekly dates of one stock (about four independent 2-year periods); they are labels, not
+evidence for any rule change, which would need a new method version and a full re-run.
