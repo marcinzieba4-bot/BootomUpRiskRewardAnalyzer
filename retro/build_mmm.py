@@ -30,7 +30,11 @@ built or scored):
     operating margin excluding special items; margins 'consistent with 2008 levels' are words (no step);
   - dividend: the quarterly rate each 10-K states as raised in February, else the last.
 A 10-K updated by an 8-K (the recasts of 2007-05-25, 2008-05-19 and 2009-05-13) is a history vintage of its own (the MSFT recast
-rule). A Q4 print's full-year actuals extend the history from the release until the 10-K (the rollover rule). The kind is DURABLE:
+rule). From 2010 (retro/README.md, "MMM 2010-2013"): the recasts of 2010-05-17, 2011-05-26 and 2013-05-16 too; a
+fiscal-year sales range in dollars is read as growth on the last full year's net sales (the latest guide stating a total in numbers wins
+over an earlier local-currency or dollar range); a margin point ('approximately') is a guided step, a one-sided margin bound no step; EPS
+words keep the last range; a dividend declared in its own 8-K after the vintage sets the rate (the OKE rule); from CLOUD's live date the
+'why' quotes every live theme's scope. A Q4 print's full-year actuals extend the history from the release until the 10-K (the rollover rule). The kind is DURABLE:
 no 3M 10-K of FY2006-FY2008 calls its business cyclical (the MU and CAT rule). No disruption theme in taxonomy_eras.json is live for
 a diversified industrial in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, and any other live theme,
 until an encoding is decided.
