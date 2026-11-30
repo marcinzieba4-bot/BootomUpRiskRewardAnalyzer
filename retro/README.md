@@ -33752,7 +33752,12 @@ Controls and checks (before any outcome):
 - **Leak scan:** 0 hits in 71,736 (model, later token) pairs; positive control 209 of 209. **Forward references:** 0 in 57 facts.
   **Self-text scan:** 0 misses in 722 tokens with `--allow April "TNT Express"` (the one miss is the 2013 clause the vintages carry from
   the Q4 2013 release, `UP48`, public 2014-01-31, whose filing is not in this batch's download).
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): see below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 15 cutoffs (2018-01-05, 2018-02-01, 2018-02-22, 2019-01-31, 2019-02-22, 2020-01-01, 2020-01-30, 2020-02-21, 2020-04-28, 2020-10-21,
+  2021-02-02, 2021-02-23, 2021-07-27, 2021-10-26 and 2022-01-01: 523 to 732 dates each, 2008-2017 included), 0 files changed and no
+  planted text, run one at a time. The UPS plant gains a later withdrawal, a later 'no guide' statement and a later margin target for
+  every year guided before the cutoff and the next two, a later Q4 print's restatement of the year before (`prior_eps`) and planted
+  competitor and electric vehicle words; the rest is the 2008-2017 plant. The positive controls are the 37 controls above.
 
 Seen in the build (method behaviour, not tuned). The window is UPS's own ten years (median 17.7-18.7x), the EPP floor 15-16x:
 - **CHEAP 128, RICH 43, FAIR 38 of 209 dates;** tiers BUY 99, WATCHLIST 51, ACCUMULATE 36, AVOID 23. 2018: RICH 4 (January, FY17E
