@@ -66,6 +66,9 @@ ENGINE = os.path.join(HERE, "templates", "nflx_engine.py.tmpl")
 # signal at BASE and prints n/r (the BKR, SPGI and SCHW encoding); the original engine for every print that has them all
 ENGINE2 = os.path.join(HERE, "templates", "nflx2_engine.py.tmpl")
 NR_KEYS = ("subs_pct", "churn_bp", "sac_pct")
+# (NFLX 2014-2017) the nflx2 copy whose catalyst text names the global streaming members a print reports (from the Q1 2014 letter)
+# while churn and subscriber acquisition cost stay n/r; scoring identical to nflx2
+ENGINE3 = os.path.join(HERE, "templates", "nflx3_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "NFLX")
 SYMBOL = "NFLX"
 # the guide fields this builder has an encoding for; any other field needs its encoding decided first
@@ -168,17 +171,45 @@ def check_guide(g):
 
 def on_basis(facts, as_of):
     """The fact sheet with every per-share fact on the AS_OF share basis: a split effective on or before AS_OF divides per-share values
-    whose share basis predates it and multiplies share counts by it (the NVDA and CRM helper). A figure's basis is its filing's date.
-    The one split in the sheet (two-for-one, 2004-02-12) precedes every filing a model reads, so it changes nothing (asserted)."""
+    whose share basis predates it and multiplies share counts by it (the NVDA, GOOG and V helper). A figure's basis is its filing's date
+    (a history year's, the filing it comes from: 'eps_sources', 'shares_sources'). The 2004 split precedes every filing a model reads, so
+    it changes nothing (asserted); (NFLX 2014-2017) the seven-for-one split effective 2015-07-15 divides every per-share figure published
+    before it by 7 from that day. A figure whose factor is 1 is left untouched (no float conversion), so earlier models are unchanged."""
     f = copy.deepcopy(facts)
     splits = [s for s in f.get("splits", []) if s["effective"] <= as_of]
     k = lambda basis: math.prod(s["ratio"] for s in splits if basis < s["effective"])
+    early = [s for s in splits if s["effective"] <= f["history_vintages"][0]["pe_window_start"]]
+    for x in f["history_vintages"] + f["prints"] + f["guides"]:      # the 2004 split: no fact predates it
+        assert math.prod(s["ratio"] for s in early if x["published"] < s["effective"]) == 1, (x["published"], "predates the 2004 split")
+    pub = lambda v, kind, y: (f["sources"][v[kind][y]]["published"] if y in v.get(kind, {}) else v["published"])
     for v in f["history_vintages"]:
-        assert k(v["published"]) == 1, (v["published"], "a vintage published before a split needs its restatement encoded first")
+        notes = []
+        for kind, op in (("eps_normalized", lambda x, r: x / r), ("diluted_shares_m", lambda x, r: x * r)):
+            src = "eps_sources" if kind == "eps_normalized" else "shares_sources"
+            for y in list(v[kind]):
+                r = k(pub(v, src, y))
+                if r != 1:
+                    v[kind][y] = op(v[kind][y], r)
+        for s in splits:
+            ys = [y for y in sorted(v["eps_normalized"]) if pub(v, "eps_sources", y) < s["effective"]]
+            if ys and s not in early:
+                notes.append(f"per share ÷{s['ratio']:g} for the {s['label']} split effective {s['effective']} ({s['source']}) on "
+                             f"FY{ys[0][2:]}-FY{ys[-1][2:]}, as first published")
+        if notes:
+            v["normalization"] = v["normalization"] + "; " + "; ".join(notes)
     for p in f["prints"]:
-        assert k(p["published"]) == 1, (p["quarter"], "a print published before a split needs its restatement encoded first")
+        r = k(p["published"])
+        if r == 1:
+            continue
+        p["eps_q"], p["eps_q_prior"], p["diluted_shares_m"] = p["eps_q"] / r, p["eps_q_prior"] / r, p["diluted_shares_m"] * r
+        a = p.get("fy_actual")
+        if a:
+            a["eps_normalized"], a["diluted_shares_m"] = a["eps_normalized"] / r, a["diluted_shares_m"] * r
+            a["normalization_note"] += f" (÷{r:g} for the split)"
     for g in f["guides"]:
-        assert k(g["published"]) == 1, (g["doc"], "a guide published before a split needs its restatement encoded first")
+        r = k(g["published"])
+        if r != 1 and g.get("eps_guide") is not None:
+            g["eps_guide"] = [x / r for x in g["eps_guide"]]
     return f, [s["source"] for s in splits if s["effective"] > f["history_vintages"][0]["pe_window_start"]]
 
 
@@ -392,11 +423,24 @@ def build(as_of, facts, raw, spx, engine, out):
                "(OFFSHORE, the one theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on new delivery "
                "technologies stay here (the PEP obesity rule)")
     else:      # (NFLX 2010-2013) from CLOUD's live date: every live theme with its registered scope (the CB, UNH and CRM wording)
-        assert [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"], (as_of, live, "a theme with no encoding is live: decide its encoding first")
+        keys = [k for _, k, _ in live]
+        assert keys[:2] == ["OFFSHORE", "CLOUD"] and set(keys) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}, \
+            (as_of, live, "a theme with no encoding is live: decide its encoding first")
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        reads = [f"{h['cloud_quote']} names cloud computing only as the third-party computing service Netflix runs on, the side that "
+                 "displaces on-premise hardware, not a substitute for its own service"]
+        # (NFLX 2014-2017) the themes live from 2015, each read on Netflix's own 10-K
+        if "ECOMMERCE" in keys:
+            reads.append(f"{h['ecommerce_quote']} names e-commerce only as a consumer custom abroad: Netflix sells no physical retail, "
+                         "mall, grocery or distribution business that e-commerce displaces")
+        if "STREAMING" in keys:
+            reads.append(f"{h['streaming_quote']} places Netflix's own internet television service beside the MVPDs it competes with: the "
+                         "theme's displacing side is Netflix's own market, not a linear TV network or pay-TV bundle it owns (the LLY GLP1 "
+                         "reading: the company's own market)")
+        if "ENERGY_TRANSITION" in keys:
+            reads.append("no 10-K names oil, gas or coal reserves, refining or climate change: Netflix holds none")
         why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of "
-               f"the live themes, {scopes}: {h['cloud_quote']} names cloud computing only as the third-party computing service Netflix "
-               "runs on, the side that displaces on-premise hardware, not a substitute for its own service), so the watch list is empty "
+               f"the live themes, {scopes}: " + "; ".join(reads) + "), so the watch list is empty "
                "and the 10-K's words on new delivery technologies stay here (the PEP obesity rule)")
     if latest["sac_usd"] is not None:
         cat4 = (f"(4) Subscriber acquisition cost — ${latest['sac_usd']:.2f} per gross addition in {latest['quarter']} "
@@ -533,7 +577,7 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     if any(latest[k] is None for k in NR_KEYS):
-        with open(ENGINE2, encoding="utf-8") as fh2:
+        with open(ENGINE3 if latest["subs_note"].startswith("global streaming members") else ENGINE2, encoding="utf-8") as fh2:
             engine = fh2.read()
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)

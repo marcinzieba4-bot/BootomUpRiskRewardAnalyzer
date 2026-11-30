@@ -2741,6 +2741,18 @@
     "note": "the later Netflix original series (NFLX); earliest hit of EDGAR full-text search for filings under CIK 1065280 (from 2001), first page of results: the 8-K 0001193125-11-107751 filed 2011-04-25; not read beyond the search result; no model of any ticker contains the phrase"
    },
    {
+    "term": "Narcos",
+    "first_seen": "2014-04-22",
+    "approx": false,
+    "note": "a later Netflix original series (NFLX 2014-2017): first in the filings read for NFLX (every 8-K, 10-Q and 10-K under CIK 1065280 from 2002) in the Q1 2014 letter to shareholders, 8-K 0001065280-14-000009, accepted 2014-04-21 16:02 ET (after the close: counts from 2014-04-22); no model of any ticker contains the word"
+   },
+   {
+    "term": "Stranger Things",
+    "first_seen": "2016-01-20",
+    "approx": false,
+    "note": "a later Netflix original series (NFLX 2014-2017): first in the filings read for NFLX (every 8-K, 10-Q and 10-K under CIK 1065280 from 2002) in the Q4 2015 letter to shareholders, 8-K 0001065280-16-000044, accepted 2016-01-19 16:13 ET (after the close: counts from 2016-01-20); no model of any ticker contains the phrase"
+   },
+   {
     "term": "WhatsApp",
     "first_seen": "2014-02-20",
     "note": "the messaging app Facebook agreed to acquire in 2014; first in a Facebook filing in the 8-K of 2014-02-19 (accepted 16:59 ET, after the close), EDGAR full-text search"

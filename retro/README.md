@@ -37577,6 +37577,190 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/NFLX/FINDINGS.md` (the 2010-2013 section): hypotheses, never inputs.
 
+### NFLX 2014-2017: the FY2013-FY2016 vintages, the 2015 seven-for-one split, streaming-only forecasts then a consolidated point, global streaming members, the FY2017 margin target, STREAMING out of scope
+
+209 weekly dates, 2014-01-03 to 2017-12-29, on the same method (r2), builder and rule-T thresholds. The owner asked for 2014-2017 ("find
+newest code. do retrospective analysis for NFLX, 2014-2017. same rules as before"); the code is the branch
+`claude/determined-ramanujan-cxdmz3` at f725c517 (NFLX 2008-2013 merged, with WFC, PYPL, AXP, META and the 46 tickers before them), as
+the coordinating session named it; nothing else was merged in. WFC, PYPL, AXP and META were built in other sessions at the same time; this
+section touches none of them. The fact sheet only gains facts: `gen_nflx_1417.py` appends to the 2008-2013 sheet that `gen_nflx.py` and
+`gen_nflx_1013.py` regenerate byte for byte, and asserts every earlier source, print, guide, vintage, split, debt fact, guidance-policy
+sentence and the rule-T block unchanged; the 314 earlier models rebuild byte for byte after the builder changes below.
+
+```bash
+python3 retro/tools/edgar.py fetch 1065280 <dir> --from 2002-01-01 --to 2018-02-05 --forms 8-K 8-K/A 10-K 10-Q 424B4
+python3 -I retro/generators/nflx/gen_nflx.py --filings <dir> --out <s>/b0809.json             # the 2008-2009 sheet
+python3 -I retro/generators/nflx/gen_nflx_1013.py --filings <dir> --base <s>/b0809.json --out <s>/b1013.json   # = the 2008-2013 sheet
+python3 -I retro/generators/nflx/gen_nflx_1417.py --filings <dir> --base <s>/b1013.json      # appends 2014-2017 -> retro/facts/NFLX.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_nflx_1417.json                            # 425/425
+python3 retro/build_nflx.py --weekly 2014-01-01 2017-12-31                                  # 209 dates, 2014-01-03 .. 2017-12-29
+for d in staging/retrospective/NFLX/201[4-7]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/nflx/controls_nflx.py --from 2014-01-01 --to 2018-01-01 --start 2014-01-01 --end 2017-12-31
+python3 retro/generators/nflx/sens_nflx_1417.py <scratch>
+```
+
+**A full-data batch.** On 2026-11-30 `www.sec.gov` served every filing document to `edgar.py`'s plain client name (no contact address),
+and `data.sec.gov` the submissions index; EDGAR full-text search was not used.
+
+Read, by the session's model directly with no delegated transcription: the 16 letters to shareholders of Q4 2013 to Q3 2017 (8-K exhibit
+99.1: the summary table and its forecast column, the statements of operations, balance sheets, cash flows, the non-GAAP reconciliations,
+segment information and every sentence on the year's operating income, net income, margin and revenue); the FY2013-FY2016 10-Ks (Items 1,
+1A, 5, 6, 7 and 8 searched for the history, the 'why', any cyclical, cloud, e-commerce, MVPD, climate, repurchase and dividend wording);
+the 8-K of 2015-06-23 (the split) and its press release; the debt 8-Ks of 2014-02-05 and 2014-02-19, 2015-02-05, 2016-10-27, 2017-04-27,
+2017-05-03, 2017-07-28 (the revolving credit agreement) and 2017-10-26; the other 8-Ks of 2014-2017 by their items (officers, directors,
+votes). **Not read:** the 10-Qs beyond their listing (the letters carry every figure the models use), the proxy statements, the video
+interviews the letters announce, the investor pages and blog posts they link (none filed), and every filing after 2017-12-31 but the
+listing. The 27 sources are `NF50`-`NF76`; the batch adds 425 checklist strings, each found word for word in its own filing.
+
+Decided on 2026-11-30, in a new session that did not open the 2008-2013 outcomes, `SERIES.md` or `FINDINGS.md`, before any 2014-2017
+outcome was computed:
+
+- **Release timing.** Every letter of Q4 2013 to Q3 2017 was accepted after the close (16:02-16:22 ET), so each print is dated the next
+  trading day and the week's date is the trading day after it (the 2008-2013 calendar): 2014-01-23, 2014-04-22, 2014-07-22, 2014-10-16,
+  2015-01-21, 2015-04-16, 2015-07-16, 2015-10-15, 2016-01-20, 2016-04-19, 2016-07-19, 2016-10-18, 2017-01-19, 2017-04-18, 2017-07-18 and
+  2017-10-17. The 10-Ks: FY2013 after the close on Friday 2014-01-31 (dated 2014-02-03), FY2014, FY2015 and FY2016 during the session
+  (2015-01-29, 2016-01-28, 2017-01-27). A Q4 print's twelve-month columns extend the history until the 10-K (`fy_actual`): FY2013 on
+  2014-01-24 and 2014-01-31, FY2014 on 2015-01-22, FY2015 on 2016-01-21, FY2016 on 2017-01-20.
+- **The seven-for-one split.** "On June 23, 2015, Netflix, Inc. ("the Company") issued a press release announcing that the Company's Board
+  of Directors had declared a seven-for-one stock split to be effected by a stock dividend that will be paid on July 14, 2015 to all
+  shareholders of record as of July 2, 2015." (the 8-K, accepted after the close, dated 2015-06-24); "Netflix stock will begin trading
+  regular way at the post-split price on July 15, 2015." (its press release). It is the sheet's second `splits` record, effective on
+  Yahoo's split date, 2015-07-15 (asserted against the price data). Prices stay as traded: the builder multiplies Yahoo's close by the
+  splits after AS_OF (x70 to 2015-07-14, x10 from 2015-07-15: $680.60 on 2015-07-10, $114.77 on 2015-07-17). From 2015-07-15 every
+  per-share figure published before the split is divided by 7 and every share count multiplied by 7, each by its own filing's date (the
+  shared on_basis helper of NVDA, GOOG and V, now in `build_nflx.py`, a factor of 1 left untouched so no earlier model moves): FY14's $4.32
+  is $0.617 from 2015-07-15, and the history's 2006-2014 are the pre-split figures divided by 7 until a later 10-K restates them on the new
+  basis as published (the FY2015 10-K prints 2011-2015, rounded to the cent: 2012 $0.04 against $0.29 / 7 = $0.041), each note naming the
+  split. The two later splits in Yahoo's series (2015, 2025) were undone before; the 2025 one still follows every date.
+- **History: four more vintages,** each year from the latest filing that reports it (GAAP diluted EPS, revenues and diluted shares from
+  Item 6; margins and the tax rate from the statements, as Item 6 drops cost of revenues from FY2014): FY13 $1.85, FY14 $4.32 (pre-split),
+  FY15 $0.28, FY16 $0.43. The history holds the ten fiscal years to the latest one (README step 4): 2006 and the FY2005 note leave with the
+  FY2016 10-K, so the window from 2017-01-27 is ten years of 2007-2017 days. No year meets the one-off tests: the letters' only non-GAAP EPS
+  is the Q4 2014 and Q4 2015 quarters without a release of tax accruals ($38.6 million of FY2014's $266.8 million of net income, $13.4
+  million of FY2015's $122.6 million: under half the year, and no filing prints a year without it), so GAAP stands; FY2013's $25.1 million
+  loss on extinguishment of debt is small against its $171.1M of pre-tax income. The quarter's GAAP EPS is display only; each print's note
+  quotes the non-GAAP figure where the letter prints one.
+- **Current-FY EPS: the rollover rule.** No letter gives a fiscal-year EPS, net income or revenue range. The letters' words on the year are
+  quoted on each date's guide line with no field: "we expect full year operating income for 2015 to be lower than full year 2014" (Q4
+  2014), "run around break-even globally through 2016" (Q1 2015 to Q3 2016, in four wordings), "on track to exceed $11 billion in revenue in
+  2017" (Q3 2017, a bound); a guided break-even would have no P/E either (the LLY 2008 and CRM rule). So the last full year's GAAP EPS stands:
+  FY12's $0.29 to 2014-01-17, FY13's $1.85 from 2014-01-24, FY14's $4.32 from 2015-01-22 ($0.617 from 2015-07-15), FY15's $0.28 from
+  2016-01-21 and FY16's $0.43 from 2017-01-20.
+- **Forward revenue growth.** From the Q4 2013 letter Netflix prints its "internal forecast numbers for the quarter in the table at the
+  beginning of this letter" (a point: "This is our raw internal best-guess forecast, so we should land above it sometimes and below it
+  sometimes."; the guidance-policy list gains the sentence). To the Q4 2016 letter the forecast column gives revenue for the streaming
+  segments only (domestic and international, then a 'Total Streaming' subtotal from the Q1 2014 letter); the DVD segment's revenue is not
+  forecast and no consolidated revenue forecast is stated, so none is derived (the MSFT segment rule, as in 2011-2013) and BASE is the
+  latest quarter's revenue growth (the UNP rule), +22.7% to +35.9%. From the Q1 2017 letter the table's 'Total (Including DVD)' block
+  forecasts revenue: a consolidated next-quarter point, read against the year-ago quarter's revenues from that quarter's own letter (the
+  level rule; a one-value guide, the PYPL rule): Q2 2017 $2,755M on $2,105.2M (+30.9%), Q3 2017 $2,969M (+29.6%), Q4 2017 $3,274M (+32.1%).
+  The forecast column's net income and EPS are display only, as before.
+- **The FY2017 operating margin target is a guided step.** The Q4 2016 letter: "We’ve been around a 4% annual operating margin for the past
+  two years, and we are targeting about 7% for the full year 2017 based on current F/X rates." Each 2017 letter restates the 7% target in
+  numbers (Q1: "placing us on track to reach our 7% target for the full year", Q2, Q3), the latest one quoted. Method r2's guided step from
+  FY2016's 4.30% (+270bp; the FY2010 target rule of 2010-2013) on the 50 dates from 2017-01-20. The letters' contribution margin targets
+  for the US segment (a 2015 "200 bps/year" growth target, the 2020 goal of 40%) are a segment's, components with no step.
+- **Signals: global streaming members, as the company counts them.** From the Q1 2014 letter the summary table's 'Total Streaming' block
+  states the global streaming members at the quarter end ('Total Members', 'Total Memberships' from the Q2 2015 letter), with the year-ago
+  quarter in the same table; the FY2013 10-K's selected data names the same count "Total consolidated streaming members" (then "Total global
+  streaming members", "Global streaming memberships"). The subscriber signal reads it (the NEM `oz_basis` reading of a company's restated
+  headline count), named in each print's note: DVD-only members are outside it, while the 2000-2006 rule-T years counted DVD subscribers.
+  The Q4 2013 letter states no total (domestic and international streaming and DVD members only, none derived), so that print's
+  subscriber signal stays n/r. Churn and subscriber acquisition cost stay n/r ("in 2012, we will cease providing ..."). A print with the
+  members and no churn runs `nflx3_engine.py.tmpl`, the nflx2 copy whose second catalyst names the members (scoring unchanged); the gross
+  margin is revenues less cost of revenues, as from Q4 2012.
+- **No dividend, no repurchase; the balance text.** Each 10-K: "We have not declared or paid any cash dividends, and we have no present
+  intention of paying any cash dividends in the foreseeable future."; the FY2014 10-K: "There were no stock repurchases in 2012, 2013 or
+  2014." The debt notes: the $400 million of 5.750% Senior Notes due 2024 from 2014-02-20, the $700 million of 5.500% notes due 2022 and $800
+  million of 5.875% notes due 2025 from 2015-02-06, the $1.0 billion of 4.375% notes due 2026 from 2016-10-27, the €1.3 billion of 3.625%
+  notes due 2027 from 2017-05-04, the $500 million revolving credit facility (undrawn at closing) from 2017-07-31 and the $1.6 billion of
+  4.875% notes due 2028 from 2017-10-27, each from the 8-K that issues or sells them.
+- **Durability: DURABLE, risk 2** (no 10-K of FY2013-FY2016 contains "cyclical"; asserted). The "why" quotes each 10-K's opening ("the
+  world's leading Internet television network"), its "intensely competitive and subject to rapid change" market and its new-technologies
+  sentence (FY2013) or its competitor sentence ("We compete against other entertainment video providers, such as multichannel video
+  programming distributors ("MVPDs"), ...", FY2014-FY2016). **Live themes, each read on Netflix's own 10-K, none in scope**, the "why"
+  quoting every live theme's scope and the reading (text only):
+  - CLOUD, as in 2012-2013: the 10-Ks' AWS sentence names the computing service Netflix runs on (`cloud_quote`);
+  - ECOMMERCE (live 2015-01-01, "e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution"): the 10-Ks name
+    e-commerce only as a consumer custom abroad ("... in particular those dealing with e-commerce and Internet video ..."), and Netflix
+    sells no physical retail, mall, grocery or distribution business (`ecommerce_quote`);
+  - STREAMING (live 2015-08-04, "cord-cutting / streaming displaces linear TV networks and pay-TV bundles"): Netflix's internet television
+    service is the theme's displacing side, its own market, beside the MVPDs its 10-Ks name as competitors; it owns no linear TV network or
+    pay-TV bundle (the LLY GLP1 reading: the company's own market; `streaming_quote`). A label and text call: the builder has no encoding for a theme
+    whose displacing side is the company itself, so no class test was run;
+  - ENERGY_TRANSITION (live 2015-12-12): no 10-K names oil, gas or coal reserves, refining or climate change (asserted).
+  The watch list stays empty, and the delivery-technology words stay in the "why" (the PEP obesity rule).
+- **Anachronism list:** "Narcos" (first in the Q1 2014 letter, 2014-04-22) and "Stranger Things" (first in the Q4 2015 letter, 2016-01-20)
+  join `taxonomy_eras.json`, each the first filing read for NFLX that names it (every 8-K, 10-Q and 10-K from 2002); no model of any ticker
+  contains either.
+
+Builder and engine changes (none alters a 2008-2013 model): `on_basis` divides per-share facts by a later split (a factor of 1 untouched),
+the themes live from 2015 with their readings, and `nflx3_engine.py.tmpl` for a print with global streaming members and no churn. The
+firewall tool plants the vintage's e-commerce and streaming words too; `controls_nflx.py` also changes each year's words and the split's
+label.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Each carries false calendar-year warnings, as in 2008-2013: the gross margin's XBULL line
+  (2030.0bp), the notes' maturities ("due 2021" to "due 2028"), and the letters' own later years in the year's words ("material global
+  profits in 2017 and beyond", "which we plan on growing in 2018 and beyond").
+- **Self-text scan:** 0 misses of 979 tokens over 82 facts. **Forward references:** each guide's own quarter label, the debt notes'
+  maturities, the split's effective date (stated in its 8-K) and the Q2 2017 letter's own "in 2018", all stated in the filing on its date.
+  The first run caught three text leaks in the first draft, all corrected in the generator before validation (text only): the vintages'
+  normalization named the Q4 2014 and Q4 2015 tax accrual releases on vintages published before them, the 2014 prints' member note named
+  the row's later label ('Total Memberships', from Q2 2015), and the split's note named the Q2 2015 letter.
+- **Leak scan:** 31 hits in 116,398 (model, later token) pairs, all coincidences: 28 are 2013's diluted shares on the split basis
+  (60.761M x 7 = 425.327M, the figure the FY2015 10-K later prints), 3 are P/E percentiles or yearly lows equal to a later print's margin
+  change; positive control 209 of 209.
+- **Controls** (`controls_nflx.py --from 2014-01-01 --to 2018-01-01 --start 2014-01-01 --end 2017-12-31`, in memory): each print's revenues +10% (re-derived), each Q4 print's full-year
+  EPS +$0.10, each vintage's last-year EPS and revenue, each next-quarter revenue point +5%, each segment-only forecast's text, each FY2017
+  margin target +1pp, each year's words, the guidance-policy sentence, the split's label and each debt note's text: 63 controls, none
+  changes a model dated before its publication, 62 change from the first weekly date on or after it and the
+  split's label from 2015-07-17, the first weekly date on or after its effective date (2015-07-15); none is inert.
+- **Regression:** the 2008-2013 sheet regenerates byte for byte from the filings, the 314 earlier models rebuild byte for byte, and the
+  shared code is untouched but for NFLX's firewall entries and the two anachronism terms.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 33 cutoffs (2014-01-10, every print, vintage, guide, split and debt date of the range, the split's effective date 2015-07-15, the
+  live dates of ECOMMERCE, STREAMING and ENERGY_TRANSITION, and 2018-01-01: 315 to 523 dates each), 0 files changed and no planted text,
+  on its first run, one cutoff at a time.
+
+Seen in the build (method behaviour, not tuned): **RICH on all 209 dates**; legacy tier AVOID 158, WATCHLIST 35, ACCUMULATE 16.
+- The anchor decides every class: no fiscal-year guide, so the last full year's GAAP EPS stands, and Netflix's earnings stay small against
+  its price: FY12's $0.29 in early January 2014, FY13's $1.85 for 2014 ($327-$479, 177-260x after the Q4 2013 print), FY14's $4.32 for
+  2015 ($0.617 on the split basis; 96-212x), FY15's $0.28 for 2016 ($83-$127, up to 452x) and FY16's $0.43 for 2017 ($131-$200, 322-477x).
+- The window's median rises from 35x (2014) to 39-45x (2015), 46-67x (2016) and 68-102x (2017) as the years of low earnings (2012's
+  $0.04 on the split basis, 2015-2016) enter it, yet the AS_OF multiple sits at the 73rd to 100th percentile throughout.
+- **BASE** is the latest quarter's revenue growth to the Q4 2016 print (+22.2% to +35.9%), then the 2017 point forecasts (+29.6% to
+  +32.1%); the FY2017 margin step (+270bp) lifts the tiers from AVOID to WATCHLIST and ACCUMULATE on most 2017 dates.
+- **The proxy composite:** subscriber growth (+21% to +33% on the global streaming members) sits at or under its BEAR line (+29%) on most
+  prints, the gross and operating margin changes swing with content spending.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline; `sens_nflx_1417.py`; no
+outcome consulted):
+- **a five-year P/E window: 67 classes** (RICH to FAIR 47, RICH to CHEAP 20; 2015-01-02 to 2017-12-29) and 122 tiers: the batch's
+  largest call, a frozen rule (the ten-year window) rather than a reading of this batch;
+- every data signal at its BEAR or its XBULL value: 1 class each (2017-03-03, RICH to FAIR), no tier;
+- the global streaming members unused (subscribers n/r): no class, no tier;
+- the total streaming revenue forecast read as the next-quarter guide (Q2 2014 to Q1 2017, against the year-ago streaming revenue in the
+  same table): no class, 12 tiers;
+- no FY2017 operating margin step: no class, 44 tiers;
+- the 2017 consolidated revenue forecasts unused: no class, 5 tiers.
+No reading of this batch moves a class: the last full year's EPS against the price decides them all, and no rule gives another anchor (no
+fiscal-year guide, no year near the one-off tests).
+
+Judgement calls that could carry hindsight:
+- the rollover rule throughout (no fiscal-year guide: the last full year's GAAP EPS), which makes every date RICH at 96-1,252x; a rule
+  applied as written, by a builder who knows Netflix's later price path and earnings;
+- the global streaming members read as the subscriber signal from Q1 2014 (no class moves either way), and the frozen rule-T lines on
+  DVD-era years;
+- the streaming-only forecasts left underived to Q4 2016 (12 tiers), the 2017 consolidated points used (5 tiers) and the FY2017 margin
+  target read as a guided step (44 tiers);
+- STREAMING read as out of scope (Netflix's own market, the LLY GLP1 reading), ECOMMERCE, CLOUD and ENERGY_TRANSITION out of scope (label
+  and text only, untested);
+- GAAP EPS with the tax accrual releases in, DURABLE, the split on Yahoo's date with each history figure on its own filing's basis;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/NFLX/FINDINGS.md` (the 2014-2017 section): hypotheses, never inputs.
+
 ## META (Facebook, Inc.): the forty-ninth ticker, in staging, from its 2012 listing (2012-05-18 to 2013-12-31 so far)
 
 The META series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

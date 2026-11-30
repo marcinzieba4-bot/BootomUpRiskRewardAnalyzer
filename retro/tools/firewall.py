@@ -218,7 +218,8 @@ absurd, with absurd full-year actuals for the year after the latest vintage (or 
 quarter and fiscal year guided before CUTOFF (a next-quarter dollar range, an EPS range, a revenue range, notes) and a still later
 loss range for every guided year, a later vintage with planted texts, figures, groups, window start, kind and an excluded year, and a
 later debt note; from NFLX 2010-2013 also a later margin target, segment-only quarter guide, guidance-policy sentence and cloud
-words, and a later restatement of every earlier print;
+words, and a later restatement of every earlier print; from NFLX 2014-2017 also the vintage's e-commerce and streaming words (the
+point revenue forecasts and the FY2017 margin target are planted as the level guides and margin targets above);
 MMM: a print whose local-currency
 sales, price, sales, operating margin, EPS, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage before CUTOFF, a later vintage with planted texts, figures, groups, window start and per-year publication dates, a later guide
@@ -1776,6 +1777,7 @@ try:
                  cash_b=99.0, dividend_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02", kind="CYCLICAL", margin_signal_name="PLANTED",
                  fy_label="PLANTED", eps_first_excluded={"1990": "PLANTED"}, cloud_quote="PLANTED")
+        v.update(ecommerce_quote="PLANTED", streaming_quote="PLANTED", subs_basis="PLANTED")    # (NFLX 2014-2017) the theme words
         f.setdefault("debt", []).append({"published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "MU":     # a later vintage excluding a year and readmitting none, with planted texts and figures
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}

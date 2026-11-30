@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  NFLX  ·  Netflix, Inc.  ·  $329.29  ·  RETROSPECTIVE as of 2015-01-09
+  Signal: ◐ WATCHLIST   Ratio B: 1.69x   Adj gap: -0.85  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2015-01-09; latest print Q3 2014 (Oct 15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenues         $  5.57  $ 5.57  $ 8.50    +0.00    +2.93
+    +21.2% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  5.57  $ 5.57  $ 8.50    +0.00    +2.93
+  FY2014E = FY13 $4.375B × (1 + 27.4%: the Q3 2014 revenue growth (the Q4 2014 guide is by segment only), YoY, applied to the year (no FY14 revenue guide)); split pro rata to FY13 revenues (FY2013 10-K: one line, membership fees), growth on the year before
+  Q3 2014 (Oct 15): revenue $1.409B +27.4% YoY (+5.1% QoQ); subscribers 53.060M +31.7%; churn n/r% (n/rbp); SAC $n/r n/r%;
+  gross margin 32.29% (+451.9bp); operating margin 7.83% (+266.9bp); EPS $0.96 vs $0.52
+  Revenue: revenues $1,409.4M vs $1,106.0M a year earlier, $1,340.4M the quarter before (the statement of operations); global streaming members 53.06M at the quarter end vs 40.28M a year earlier (global streaming members at the quarter end: the 'Total Members' row of the letter's summary table under 'Total Streaming', against the year-ago quarter's column of the same table (the company's own count, which the FY2013 10-K's selected data calls 'Total consolidated streaming members'; DVD-only members are outside it)); churn and subscriber acquisition cost: not reported from Q1 2012 (n/r: 'in 2012, we will cease providing gross subscriber additions, subscriber acquisition costs, and churn', the Q4 2010 letter); GAAP diluted EPS $0.96 vs $0.52, pre-split; the letter's non-GAAP measures are free cash flow, no EPS; GAAP is used; diluted shares 61.8M, pre-split; gross margin: revenues less cost of revenues (the statement prints cost of revenues in one line and no gross profit row, as from Q4 2012)
+  Q4 2014 outlook: Q4 2014: Q3 2014 letter: the forecast column gives total streaming revenue $1,305M (domestic streaming $917M, international streaming $388M); no consolidated revenue forecast (the DVD segment's revenue is not forecast); display only: Q4 2014 forecast: net income $27M, diluted EPS $0.44 (pre-split; the quarter's EPS, display only); streaming segments only: no consolidated revenue forecast is stated and none is derived (the MSFT segment rule), so the latest quarter's revenue growth stands in; FY14 guide: no FY14 EPS range in numbers yet; no FY14 revenue range in numbers; the letters guide the next quarter only: 'Starting this quarter we are providing you our internal forecast numbers for the quarter in the table at the beginning of this letter.' (the Q4 2013 letter); no margin guide
+
+  FY2014E EPS check:  $5.570B × 3.9% pre-tax × (1−34.3%) ÷ 0.062B  =  $2.32  (FY2014E: no numeric EPS guide yet, FY13's $1.85 stands)
+  FY2016E BEAR check: $5.570B × 3.9% ÷ 0.060B  =  $2.40  (scenario $0.01)
+  FY2016E BULL check: $8.500B × 4.3% ÷ 0.060B  =  $4.04  (scenario $3.09)
+  Every 1pp of pre-tax margin ≈ $0.592 EPS ≈ $23.27/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscriber growth                     +29.0%    ≥51.0%    ≥74.0%   ≥173.0%    +31.7%  ⚠ BEAR  █░░░
+  Churn change                         +20.0bp  ≤-10.0bp  ≤-40.0bp  ≤-150.0bp       n/r  ◦ BASE  ██░░
+  Gross margin change                 -860.0bp  ≥-210.0bp  ≥440.0bp  ≥2030.0bp  +451.9bp  ▲ BULL  ███░
+  Subscriber acquisition cost           +26.0%    ≤13.0%     ≤0.0%   ≤-55.0%       n/r  ◦ BASE  ██░░
+  Operating margin change             -3310.0bp  ≥-340.0bp  ≥2630.0bp  ≥43910.0bp  +266.9bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   2.62 / 4.00  (back-solved from $329.29 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj -0.30  →  Adj composite 1.77  →  Gap -0.85  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenues +21.2%, subscribers +33.3%, gross margin 29.5%; Q3 subscribers 53.06M +31.7% YoY, churn n/r  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 178.0x FY14E vs a 39.3x 9.0-yr median (76th percentile of its own range)  (-0.43 × 25%  =  -0.107)
+    +  Growth vs own history: Q3 2014 revenue growth (the Q4 2014 guide is by segment only) +27.4% vs a 21.2% 7-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and short-term investments $1.667B (Q3 2014), $500 million of 5.375% Senior Notes due 2021 and $400 million of 5.750% Senior Notes due 2024 (issued 2014-02-19), FY13 free cash flow $-0.016B (the company's free cash flow (its reconciliation: operating cash flow less capital, content library and other asset purchases)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscriber growth                     +31.7%    +29.0%   -2.7%  Net additions slow: fewer sign-ups or…
+  Churn change                             n/r   +20.0bp     n/r  More subscribers cancel each month: c…
+  Gross margin change                 +451.9bp  -860.0bp  -1311.9bp  Content and postage costs outgrow sub…
+  Subscriber acquisition cost              n/r    +26.0%     n/r  Each gross addition costs more marketing
+  Operating margin change             +266.9bp  -3310.0bp  -3576.9bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$67.51  (model)  /  $0.20 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: revenue went from +25.3% (Q2 2014) to +27.4% YoY (Q3 2014), +5.1% on the quarter before;
+  the bear case needs subscriber growth (+31.7% YoY now) and the operating
+  margin (+266.9bp now) giving way. A subscription slowdown shows up in churn and subscriber acquisition cost
+  first, then in subscriber growth and revenue a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.85  (FY2014E: no numeric EPS guide yet, FY13's $1.85 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2006 26.2x, 2007 16.6x, 2008 13.6x, 2009 14.9x, 2010 16.6x, 2011 15.4x, 2012 185.5x, 2013 49.7x, 2014 169.8x, 2015 176.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $38.85/share
+  Current $329.29 vs Updated EPP $38.85:  +748%  ⚠ far above floor — large drawdown room
+  Bear $0.20 vs Updated EPP $38.85:  -99%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscriber growth                             51.0      +19.3   BASE floor (vs +32 now)
+  Churn change                                 -10.0        n/r   BASE floor (vs n/r now)
+  Gross margin change                         -210.0     -661.9   BASE floor (vs +452 now)
+  Subscriber acquisition cost                   13.0        n/r   BASE floor (vs n/r now)
+  Operating margin change                     -340.0     -606.9   BASE floor (vs +267 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.85 × (1+27.2%)² = $3.00
+  At 39x P/E (conservative):  $116.83/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $116.83  (▼212.46 from $329.29)
+  Conservative total return:  -65% over 2yr  = -32%/yr
+
+  27.2% EPS growth is what is left once the premium multiple (178.0x)
+  mean-reverts to 39x. Breakeven at 39x needs FY2016E EPS of $8.44,
+  i.e. 113.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $299.50  –  $489.29  (at 16th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         43% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.29
+  1-sigma range (1yr):  $188.35  –  $470.23  ($329.29 ± 43%)
+  2-sigma range (1yr):  $47.42  –  $611.16
+  ────────────────────────────────────────────────────────────
+  Bear $0.20 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A subscription rental service priced on its growth: the stock is +5% off its April
+  low (52 weeks) while revenue went from +25.3% (Q2 2014) to +27.4% YoY (Q3 2014), +5.1% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.01   19.8x  $   0.20    20.2%      7.2%   +13.0pp  EPS -93.0%/yr (worst year FY06-FY13, capped at 0%); P/E to its 10th pct
+  BASE        3.09   39.3x  $ 121.44    59.6%     25.1%   +34.4pp  EPS +29.2%/yr (Q3 revenue YoY + margin + buyback); P/E at its 9.0-yr median
+  BULL        3.09  169.6x  $ 524.06    17.1%     56.9%   -39.8pp  EPS +29.2%/yr (FY06-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.15  239.8x  $ 995.17     3.2%     10.7%    -7.5pp  EPS +49.7%/yr (best 2-yr run FY06-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $193.86  /  Market EV: $435.71  /  Current: $329.29
+  Conservative EV (2yr, ④): $116.83 + $0.00 divs = $116.83 total value
+  Downside (→ Bear $0.20): 99.9%   Upside (→ Bull $524.06): 59.1%   Ratio B 1.69x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $329.29 the market needs $435.49 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.62 against a model
+  read of 1.77: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.69x    +748%    -0.85  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.80x    +748%    -0.02  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +748%    -1.64  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.56x    +748%    -0.82  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.84x    +748%    -0.89  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.69x    +748%    -0.55  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.69x    +642%    -0.85  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.69x    +748%    -0.75  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2014 print (January) — revenue against the Q3 2014 revenue growth (the Q4 2014 guide is by segment only): +27.4% YoY
+  (2) Streaming members — 53.06M in Q3 2014 (+31.7% YoY, global streaming members): churn is not reported from 2012, so member growth carries the story
+  (3) A numeric FY14 EPS guide — none yet
+  (4) Operating margin — 7.83% in Q3 2014 (+267bp YoY): subscriber acquisition cost and churn are no longer reported, so the margin carries the cost of growth
+  (5) Capital structure at 178x — 'At December 31, 2012, this authorization expired and the remaining $41.0 million was not used.' (FY2013 10-K); no repurchase program and no dividend
+  ◐ WATCHLIST  |  EPP floor $38.85  |  ADD below ~$103.22  |  TRIM above $524.06
+════════════════════════════════════════════════════════════════════════
+
