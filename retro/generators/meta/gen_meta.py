@@ -375,7 +375,6 @@ VINT_S1 = {
 
 # ── the S-1/A prints: Q4 2011 (the previous quarter on the first dates) and Q1 2012 (the latest reported quarter at the listing) ──
 cash_q1 = cash_sel[0][5]
-cl_q1 = bs["cl_cur"][0][2] + bs["cl"][0][2]
 
 
 def s1_print(i, quarter, fy, q, period_end):
@@ -384,8 +383,7 @@ def s1_print(i, quarter, fy, q, period_end):
            "sm_m": q9["sm"][0][i], "sm_prior_m": q9["sm"][0][i - 4], "ga_m": q9["ga"][0][i], "ga_prior_m": q9["ga"][0][i - 4],
            "op_income_m": q9["oi"][0][i], "op_income_prior_m": q9["oi"][0][i - 4]}
     p = {"quarter": quarter, "fy": fy, "q": q, "published": SOURCES[SRC_S]["published"], "source": SRC_S,
-         "release": "S-1/A of May 16", "release_time": (f"in the registration statement, {SOURCES[SRC_S]['filed']}; public before "
-                                                       "the listing on 2012-05-18"),
+         "release": "S-1/A of May 16", "release_time": f"in the registration statement, {SOURCES[SRC_S]['filed']}",
          "period_end": period_end, "raw": raw, "rows": {k: q9[k][1] for k in q9}, **derived(raw)}
     p["sales_note"] = (f"revenue {money_m(raw['sales_m'])} vs {money_m(raw['sales_prior_m'])} a year earlier, "
                        f"{money_m(raw['sales_prev_q_m'])} the quarter before (advertising {money_m(q9['adv'][0][i])}, payments and "
@@ -397,7 +395,8 @@ P_Q4_11 = s1_print(7, "Q4 2011", 2011, 4, "2011-12-31")
 P_Q4_11.update(mau_b=0.845, mau_pct=39.0, mau_note=f"'{mau_2011}' (the S-1/A's MD&A; the year-end count, 845 million, is not stated in it)",
                eps_q=None, eps_q_prior=None, eps_note="no quarterly EPS in the S-1/A", diluted_shares_m=None,
                shares_note="no quarterly share count in the S-1/A", cash_b=cash_sel[0][4] / 1000,
-               debt_note=f"no borrowings; capital lease obligations {money_m(bs['cl_cur'][0][1] + bs['cl'][0][1])}",
+               debt_note=(f"no borrowings; capital lease obligations {money_m(bs['cl_cur'][0][1])} current and "
+                          f"{money_m(bs['cl'][0][1])} less current portion"),
                next_print="Q1 2012 (the quarter ends in March)", cash_return_text=None, note=None, role="previous quarter only")
 P_Q4_11["mau_b"] = None
 P_Q4_11["mau_note"] = f"'{mau_2011}' (the S-1/A's MD&A)"
@@ -407,7 +406,8 @@ P_Q1_12.update(mau_b=0.901, mau_pct=33.0, mau_note=f"'{q_mau}' '{dau_q1}' '{mob_
                eps_note=(f"GAAP diluted EPS {eps_s(sel['eps'][0][6])} vs {eps_s(sel['eps'][0][5])} (selected data); "
                          f"'{q_pre2011}'"),
                diluted_shares_m=sh[8], shares_note=f"diluted shares {sh[8]:,.0f}M (the EPS note's Class A column)",
-               cash_b=cash_q1 / 1000, debt_note=f"no borrowings; capital lease obligations {money_m(cl_q1)}",
+               cash_b=cash_q1 / 1000, debt_note=(f"no borrowings; capital lease obligations {money_m(bs['cl_cur'][0][2])} current and "
+                                                 f"{money_m(bs['cl'][0][2])} less current portion"),
                next_print="Q2 2012 print (the quarter ends in June)", cash_return_text=None, note=None)
 P_Q1_12["rows"]["eps"] = sel["eps"][1]
 P_Q1_12["rows"]["shares"] = sh_s[1]
@@ -472,8 +472,8 @@ for acc, quarter, fy, q, pend, rel, _doc in REL:
     pp.update(mau_b=round(mau_b, 3), mau_pct=mau_pct, mau_note=f"'{m.group(0)}' '{dau}' '{mob}'",
               eps_q=eps[0][1], eps_q_prior=eps[0][0], diluted_shares_m=shr[0][1],
               shares_note=f"diluted shares {shr[0][1]:,.0f}M (GAAP)", cash_b=(cash[0][1] + msec[0][1]) / 1000,
-              debt_note=(f"long-term debt {money_m(ltd[0][1])}, capital lease obligations {money_m(cl[0][1] + clc[0][1])}" if ltd[0][1]
-                         else f"no borrowings; capital lease obligations {money_m(cl[0][1] + clc[0][1])}"),
+              debt_note=((f"long-term debt {money_m(ltd[0][1])}, " if ltd[0][1] else "no borrowings; ")
+                         + f"capital lease obligations {money_m(clc[0][1])} current and {money_m(cl[0][1])} less current portion"),
               next_print=NEXT[q].format(y=fy, y1=fy + 1), cash_return_text=None, note=None)
     pp["sales_note"] = (f"revenue {money_m(raw['sales_m'])} vs {money_m(raw['sales_prior_m'])} a year earlier, "
                         f"{money_m(prev_sales)} the quarter before; '{adv}'")
