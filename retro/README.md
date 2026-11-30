@@ -33371,6 +33371,14 @@ Controls and checks (before any outcome):
   positive control 105 of 105; **forward references** 0 in 50 facts; **self-text** 0 misses of 512 tokens; no year after AS_OF in any
   model's text outside FY labels and accession numbers.
 - **Regression:** the shared code is untouched (the firewall tool gains a HON entry, `taxonomy_eras.json` the ten terms).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 12 cutoffs above (2008-01-11, every print and vintage date of the range, and 2010-01-01: 1 to 105 dates each), 0 files changed and
+  no planted text. The plants: a print with absurd segment sales, margins, EPS, notes and raw figures and absurd full-year actuals for the
+  year after the latest vintage or Q4 print; a later vintage whose texts, figures, kind, window start and exclusions are planted; a later
+  EPS range, EPS point and sales guide for every guided year and for the cutoff's year and the next; a dividend, a listing, a company
+  name and prices from the cutoff multiplied by 10. As positive controls, a planted print dated 2008-07-01 with its own source reaches
+  2008-07-03 (its text in the model) and not 2008-06-27; the same print citing a source published after AS_OF stops at the builder's
+  check that every source is public on AS_OF.
 
 Seen in the build (method behaviour, not tuned). The window holds 2003-2009 days on Honeywell's own earnings, a median of 17.0-18.7x:
 - **CHEAP 102, FAIR 2, RICH 1 of 105 dates; BUY on all 105** (robustness 8 of 8 on 95 dates, 7 of 8 on 7). 2008: CHEAP 52; 2009: CHEAP 50, FAIR 2
