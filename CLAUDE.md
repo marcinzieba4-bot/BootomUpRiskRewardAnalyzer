@@ -1033,5 +1033,19 @@ touching either directory.
   no crypto words; `ev_note`, `crypto_note`, text only), DURABLE; RICH 158, CHEAP 27, FAIR 24 of 209 dates; a five-year window moves 99
   classes, the signals at XBULL 110, GAAP EPS 33; built in a new session without opening the 2008-2017 outcomes or findings
   (retro/README.md, "MMM 2018-2021").
+  AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2009-12-31 so far), a full-data batch:
+  EPS is GAAP diluted EPS from continuing operations before accounting changes, each year from the latest filing that reports it (1997-2000
+  the consolidated company with Ameriprise as first reported, 2001 on from continuing operations, a seam as published; no filing prints a
+  figure excluding only one-offs, 1998 kept at GAAP; no year meets the one-off tests, so the window runs ten full years); Yahoo's 10000:8753
+  factor of 2005-10-03 (the Ameriprise spin-off) is a `distributions` record, undone for the days before it (prices as traded), and its
+  3:1 split of 2000-05-11 stays in (every per-share fact is post-split); each Q4 print extends the history until its 10-K and restates
+  the prior year it republishes (`restates`); current-FY EPS is the 8-K of 2008-01-10's FY2007 range ($3.38-3.40), then FY2008's "4 to 6
+  percent" growth converted on FY07's $3.39 (the UPS `eps_growth` rule) until the Q2 2008 release withdraws it (`withdrawn`), FY2009 none;
+  no revenue or margin guide (billed business and write-off outlooks are components, the long-term targets words), so BASE is the latest
+  quarter's revenue growth net of interest expense plus the buyback; signals revenue growth, card billed business growth, the provisions'
+  share of revenue, the expense gap and the pre-tax margin, rule T over 1997-2006; dividends $0.15, then $0.18 from the Q4 2007 supplement;
+  DURABLE (no 10-K says cyclical), no live theme; Loyalty Partner, Accertify, Centurion Lounge, InAuth and Resy join the anachronism list;
+  CHEAP on all 105 dates (BUY 90, ACCUMULATE 8, WATCHLIST 7); the signals at BEAR move 22 classes, a five-year window 15, Yahoo's adjusted
+  prices 6, no guide reading any (retro/README.md, "AXP").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
