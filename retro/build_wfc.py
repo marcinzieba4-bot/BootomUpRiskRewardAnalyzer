@@ -44,6 +44,12 @@ excluded from the 10-K vintage and the Q4 2020 print with its own days ('eps_exc
 $4.05 stands to the last date; EV and CLOUD are read on each vintage's own 10-K words ('theme_text'), out of scope, and CRYPTO, live
 from 2020-10-21 and scoped to banks, is on the watch list from that date on the 10-K's own digital currencies sentence
 ('crypto_quote', the JPM 2018-2021 encoding: company-acknowledged, no market read, no factor pair, text only).
+From 2022 (retro/README.md, "WFC 2022-2026") no rule changes: five more 10-K vintages (three years each from Table 1 and the statement
+of income, the rest carried; a year a 10-K republishes on a revised basis takes the later figure from that 10-K's date), twenty more
+prints, six dividend rates; FY2020 stays excluded (a gap once FY2021 is in, "ex-FY20" while its days are in the window); the Q4 2021
+release restates FY2020's revenue and the Q4 2023 release FY2022's EPS and revenue ('restates', 'restates_revenue', the JPM fields the
+builder already reads); GENAI and GLP1 are read on each vintage's own 10-K words ('theme_text'), out of scope, and CRYPTO stays on the
+watch list on each 10-K's digital currencies (FY2025: digital assets) sentence.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Wells Fargo released before the open, so a print's date is its release day and the weekly date
@@ -57,6 +63,7 @@ Usage
   python3 retro/build_wfc.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_wfc.py --weekly 2014-01-06 2017-12-29
   python3 retro/build_wfc.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_wfc.py --weekly 2022-01-03 2026-11-27
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/WFC/<AS_OF>
 """
 import argparse
@@ -348,8 +355,8 @@ def build(as_of, facts, raw, spx, engine, out):
         tail = "), so the watch list is empty and these words stay here (the PEP obesity rule)"
         assert why.count(empty) == 1 and why.count(tail) == 1, (as_of, "the vintage's why must hold the empty-watch-list sentence once")
         why = why.replace(empty, "the themes live on these dates are read on its filings (").replace(
-            tail, "); CRYPTO is scoped to banks, so the digital currencies words put it on the watch list, company-acknowledged, with no "
-                  "dated evidence that the market prices it for Wells Fargo")
+            tail, "); CRYPTO is scoped to banks, so the digital " + ("assets" if "digital assets" in h["crypto_quote"] else "currencies")
+                  + " words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for Wells Fargo")
     tenk_label = tenk_label
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]

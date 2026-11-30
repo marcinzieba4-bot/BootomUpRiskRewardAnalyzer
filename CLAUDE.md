@@ -1234,7 +1234,7 @@ touching either directory.
   of 209 dates (RICH on all of 2021 on FY20's $3.77); the signals at BEAR move 93 classes, FY2017 at GAAP 64, no EPS guide 61, the
   withdrawal unread 23, FY2020 excluded 19; 13 false calendar-year warnings (+2059.8bp); built in a new session without opening the
   2008-2017 outcomes or findings (retro/README.md, "AXP 2018-2021").
-  WFC (Wells Fargo & Company, NYSE: WFC, CIK 72971), the forty-sixth ticker, sits in `staging/retrospective/WFC` (2008-01-04 to 2009-12-31),
+  WFC (Wells Fargo & Company, NYSE: WFC, CIK 72971), the forty-sixth ticker, sits in `staging/retrospective/WFC` (2008-01-04 to 2026-11-27 so far),
   a full-data batch and the second bank: the JPM engine's bank signal set (revenue, credit cost, the expense gap, nonaccrual assets
   against loans, the pre-tax margin) with Wells Fargo's own rule-T thresholds over 1997-2006; revenue is net interest income plus
   noninterest income; EPS is GAAP diluted EPS before the 2002 FAS 142 cumulative effect, each year from the latest filing that reports it
@@ -1289,6 +1289,19 @@ touching either directory.
   "technological advances, including digital currencies, may diminish the importance of depository institutions" (`crypto_quote`, the
   JPM encoding, text only), EV and CLOUD out of scope on each 10-K's words (`theme_text`); "Consumer Banking and Lending" joins the
   anachronism list; CHEAP 147, RICH 43, FAIR 19 of 209 dates; the signals at BEAR move 119 classes, FY2008 as a gap 34; built in a new
-  session without opening the 2008-2017 outcomes or findings (retro/README.md, "WFC 2018-2021").
+  session without opening the 2008-2017 outcomes or findings (retro/README.md, "WFC 2018-2021"). From 2022 (a full-data batch, `gen_wfc_2226.py`
+  appending to the 2008-2021 sheet, every earlier fact asserted unchanged): the FY2021-FY2025 10-Ks are five more vintages (three years
+  each from Table 1 and the statement of income, the rest carried); GAAP every year (FY21 $4.95, then $5.08; FY22 $3.14, then $3.27; FY23
+  $4.83, FY24 $5.37, FY25 $6.26), the releases giving listed items' per-share effects only (2022's accruals about $(1.32), under half;
+  the Q4 2025 quarter's $1.76 excluding severance a quarter only); two revisions as published, each from the Q4 release that first prints
+  it (`restates`, `restates_revenue`: FY2020's revenue from the Q4 2021 release, the 2021 tax-credit accounting; FY2022 from the Q4 2023
+  release, ASU 2018-12) and the 10-Ks that republish the earlier years; FY2020 stays excluded, re-tested on the revised $0.43, a gap
+  ("ex-FY20" on every date); still no guide in any filing (net interest income and expense outlooks are components, the ROTCE target
+  words; `no_guide`), so BASE is the latest quarter's revenue growth plus the buyback; dividends $0.25 (FY2021 annual report) and $0.30 to
+  $0.50 from the Q2 10-Qs; twelve Friday releases and the Thursday before Good Friday 2022 date their own week; CRYPTO stays on the watch
+  list on the 10-Ks' digital currencies words and the FY2025 10-K's digital assets words (text only, no factor pair), GENAI and GLP1 out
+  of scope on each 10-K's words (`theme_text`, the JPM 2022-2026 reading); no anachronism added; the last date is 2026-11-27; RICH 181,
+  CHEAP 54, FAIR 21 of 256 dates (BEAR FY21 to FY22, -36.6%/yr, from the Q4 2022 print); FY2020 kept at GAAP moves 36 classes, the
+  signals at BEAR 46; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "WFC 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

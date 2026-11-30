@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  WFC  ·  Wells Fargo & Company  ·  $40.08  ·  RETROSPECTIVE as of 2022-06-10
+  Signal: ◉ BUY   Ratio B: -0.07x   Adj gap: +0.68  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2022-06-10; latest print Q1 2022 (Apr 14)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenue, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2022E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Noninterest income            $ 40.53  $40.53  $39.71    +0.00    -0.82
+    +24.5% revenue in FY21
+  Net interest income           $ 33.95  $33.95  $33.26    +0.00    -0.69
+    -10.5% revenue in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 74.48  $74.48  $72.97    +0.00    -1.51
+  FY2022E = FY21 $78.492B × (1 − 5.1%: the Q1 2022 revenue growth (no Q2 2022 guide), YoY, applied to the year (no FY22 revenue guide)); split pro rata to FY21 revenue by component (net interest income, noninterest income; FY21 growth)
+  Q1 2022 (Apr 14): revenue $17.592B -5.1% YoY (-15.7% QoQ); nonperforming assets -14.6% (loans +5.8%); noninterest expense -0.9%;
+  provision -4.47% of revenue (+118.1bp); pre-tax margin 25.63% (-453.8bp); EPS $0.88 vs $1.02
+  Revenue: revenue (net interest income plus noninterest income) $17,592M vs $18,532M a year earlier, $20,856M the quarter before; provision for credit losses $-787M vs $-1,048M; nonperforming assets $7,001M vs $8,195M a year earlier; loans $911,807M vs $861,572M; diluted EPS $0.88 vs $1.02, GAAP; diluted shares 3,868.9M; Common Equity Tier 1 ratio (the Standardized Approach, the binding ratio, estimated) 10.50%; noninterest expense $13,870M vs $13,989M; the release gives these items' per-share effects, never an EPS without them, so EPS stays GAAP: '$1.1 billion, or $0.21 per share, decrease in the allowance for credit losses'
+  Q2 2022: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the releases give credit outlooks in words, which method r2 has no input for
+
+  FY2022E EPS check:  $74.480B × 36.7% pre-tax × (1−19.4%) ÷ 3.869B  =  $5.70  (FY2022E: no EPS guide in numbers, FY21's $4.95 stands)
+  FY2024E BEAR check: $74.480B × 36.7% ÷ 3.639B  =  $6.06  (scenario $4.52)
+  FY2024E BULL check: $72.970B × 37.1% ÷ 3.639B  =  $6.00  (scenario $5.40)
+  Every 1pp of pre-tax margin ≈ $0.155 EPS ≈ $1.88/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -7.0%     ≥1.0%     ≥9.0%    ≥20.0%     -5.1%  ⚠ BEAR  █░░░
+  Credit cost (provision/revenue)     +780.0bp  ≤400.0bp   ≤10.0bp  ≤-340.0bp  +118.1bp  ◦ BASE  ██░░
+  Expense growth less revenue          +20.0pp   ≤10.0pp    ≤0.0pp  ≤-14.0pp    +4.2pp  ◦ BASE  ██░░
+  Nonperforming assets less loans     +121.0pp   ≤55.0pp  ≤-11.0pp  ≤-33.0pp   -20.4pp  ▲ BULL  ███░
+  Pre-tax margin change               -1560.0bp  ≥-790.0bp  ≥-20.0bp  ≥1300.0bp  -453.8bp  ◦ BASE  ██░░
+  Crypto: disintermediation of deposits and payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   1.62 / 4.00  (back-solved from $40.08 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.30  →  Gap +0.68  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue +5.7%, provision -5.3% of revenue; Q1 provision -4.5% of revenue (+118bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 8.1x FY22E vs a 12.1x 10-yr ex-FY20 median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q1 2022 revenue growth (no Q2 2022 guide) -5.1% vs a 0.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Common Equity Tier 1 ratio (the Standardized Approach, the binding ratio, estimated) 10.50%, nonaccrual loans and other assets $7.001B (-14.6% YoY) at the end of Q1 2022, dividend $1.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -5.1%     -7.0%   -1.9%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)     +118.1bp  +780.0bp  +661.9bp  Loan losses and reserve builds take m…
+  Expense growth less revenue           +4.2pp   +20.0pp  +15.8pp  Noninterest expense does not fall wit…
+  Nonperforming assets less loans      -20.4pp  +121.0pp  +141.4pp  Problem assets grow faster than the l…
+  Pre-tax margin change               -453.8bp  -1560.0bp  -1106.2bp  Credit costs and expenses outrun revenue
+  Crypto: disintermediation of deposits and payments    +2.0/4    +1.0/4  -1.0/4  Funds move to digital currencies that…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$47.36  (model)  /  $42.04 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: revenue went from +12.8% (Q4 2021) to -5.1% YoY (Q1 2022), -15.7% on the quarter before;
+  the bear case needs credit costs (+118.1bp of revenue now) rising further
+  and nonperforming assets (-20.4pp against loans) outgrowing the loan book. A credit downturn shows up in nonaccrual assets and the provision first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.95  (FY2022E: no EPS guide in numbers, FY21's $4.95 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2012 9.2x, 2013 8.9x, 2014 10.8x, 2015 12.1x, 2016 11.0x, 2017 12.1x, 2018 10.2x, 2019 10.6x, 2021 6.0x, 2022 8.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $49.50/share
+  Current $40.08 vs Updated EPP $49.50:  -19%  ✓ BELOW panic floor — deep-value zone
+  Bear $42.04 vs Updated EPP $49.50:  -15%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 1.0       +6.1   BASE floor (vs -5 now)
+  Credit cost (provision/revenue)              400.0     +281.9   BASE floor (vs +118 now)
+  Expense growth less revenue                   10.0       +5.8   BASE floor (vs +4 now)
+  Nonperforming assets less loans               55.0      +75.4   BASE floor (vs -20 now)
+  Pre-tax margin change                       -790.0     -336.2   BASE floor (vs -454 now)
+  Crypto: disintermediation of deposits and payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.95 × (1+0.0%)² = $4.95
+  At 12x P/E (conservative):  $59.40/share
+  + Cumul. dividends (2yr):  +$2.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $59.40  (▲19.32 from $40.08)
+  Conservative total return:  +53% over 2yr  = +27%/yr
+
+  At 8.1x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2024E EPS of $3.17,
+  i.e. -20.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $40.02  –  $60.30  (at 0th pct of range)
+  Annual dividend:      $1.00/share  (yield 2.5%)
+  Realized vol:         35% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.14
+  1-sigma range (1yr):  $25.93  –  $54.23  ($40.08 ± 35%)
+  2-sigma range (1yr):  $11.78  –  $68.38
+  ────────────────────────────────────────────────────────────
+  Bear $42.04 requires:  ~-0.1σ price move  (within normal vol range)
+  A bank whose earnings follow credit and markets: the stock is +0% off its June
+  low (52 weeks) while revenue went from +12.8% (Q4 2021) to -5.1% YoY (Q1 2022), -15.7% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        4.52    9.3x  $  42.04    20.2%     43.1%   -23.0pp  EPS -4.4%/yr (worst year FY12-FY21 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        4.75   12.1x  $  57.48    59.6%     42.4%   +17.1pp  EPS -2.1%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY20 median
+  BULL        5.40   13.0x  $  70.20    17.1%     12.2%    +4.9pp  EPS +4.4%/yr (FY12-FY21 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.04   13.6x  $  82.14     3.2%      2.3%    +0.9pp  EPS +10.5%/yr (best 2-yr run FY12-FY21 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $57.33  /  Market EV: $52.93  /  Current: $40.08
+  Conservative EV (2yr, ④): $59.40 + $2.06 divs = $61.46 total value
+  Downside (→ Bear $42.04): -4.9%   Upside (→ Bull $70.20): 75.1%   Ratio B -0.07x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $40.08 the market needs $53.01 in two years —
+  at or below the BASE case. That is a market composite of 1.62 against a model
+  read of 2.30: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.07x     -19%    +0.68  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.22x     -19%    +1.01  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.01x     -19%    +0.20  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.10x     -19%    +0.77  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.02x     -19%    +0.57  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.07x     -19%    +0.98  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.07x     -38%    +0.68  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.07x     -19%    +0.97  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2022 print (the quarter ends in June) — revenue against the Q1 2022 revenue growth (no Q2 2022 guide): -5.1% YoY
+  (2) Credit costs — the provision took -4.5% of revenue in Q1 2022 (+118.1bp YoY): what must turn before earnings can
+  (3) A Q2 2022 revenue guide — none: Wells Fargo gives no company-wide revenue, EPS or margin outlook in any filing; net charge-offs and credit reserve builds are in each release
+  (4) Nonaccrual loans and other assets — -14.6% against loans +5.8% in Q1 2022 (-20.4pp): problem loans outgrowing the book would show here first
+  (5) Capital at 8x — dividend $0.25 a quarter: 'On January 25, 2022, the Board approved an increase to the Company’s first quarter 2022 common stock dividend to $0.25 per share.' (FY2021 annual report; no earlier filing read states the rate); Common Equity Tier 1 ratio (the Standardized Approach, the binding ratio, estimated) 10.50% at the end of Q1 2022
+  ◉ BUY  |  EPP floor $49.50  |  ADD below ~$48.86  |  TRIM above $70.20
+════════════════════════════════════════════════════════════════════════
+
