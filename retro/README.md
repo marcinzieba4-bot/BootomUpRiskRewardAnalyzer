@@ -37544,7 +37544,10 @@ Controls and checks (before any outcome):
   split's label from 2015-07-17, the first weekly date on or after its effective date (2015-07-15); none is inert.
 - **Regression:** the 2008-2013 sheet regenerates byte for byte from the filings, the 314 earlier models rebuild byte for byte, and the
   shared code is untouched but for NFLX's firewall entries and the two anachronism terms.
-- **Firewall** FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 33 cutoffs (2014-01-10, every print, vintage, guide, split and debt date of the range, the split's effective date 2015-07-15, the
+  live dates of ECOMMERCE, STREAMING and ENERGY_TRANSITION, and 2018-01-01: 315 to 523 dates each), 0 files changed and no planted text,
+  on its first run, one cutoff at a time.
 
 Seen in the build (method behaviour, not tuned): **RICH on all 209 dates**; legacy tier AVOID 158, WATCHLIST 35, ACCUMULATE 16.
 - The anchor decides every class: no fiscal-year guide, so the last full year's GAAP EPS stands, and Netflix's earnings stay small against
