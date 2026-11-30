@@ -38039,7 +38039,11 @@ Controls and checks (before any outcome of the range):
   gains the three live themes, `theme_words` and `basis`, each used only by 2014-2017 facts; a full rebuild of the 314 dates of 2008-2013
   is byte-identical. A text bug caught in review before any commit (the dividend 8-Ks' titles read "8-K of 8-K") was fixed in the generator
   and the range rebuilt.
-- **Firewall:** pending (run after the build, validation outputs and this section are committed and pushed, before any outcome).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 29 cutoffs (2014-01-01, every print, vintage, guide and dividend date of the range, the live dates of ECOMMERCE, STREAMING and
+  ENERGY_TRANSITION, and 2018-01-01: 314 to 523 dates each), 0 files changed and no planted text, on its first run. `firewall.py`'s AXP
+  plants now also carry a later EPS range with a `basis` for every guided year and planted `theme_words` for every live theme on the
+  later vintage.
 
 Seen in the build (method behaviour, not tuned). The window holds 2004-2017 days on American Express's own earnings, its median falling
 from 17.0x to 13.4x as 2004-2007's multiples leave it, its 10th percentile from 11.4x to 10.8x:
