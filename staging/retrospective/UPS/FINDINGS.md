@@ -223,8 +223,8 @@ dates: CHEAP 128, RICH 43, FAIR 38. Tables: `python3 retro/generators/ups/findin
   - **2019:** all 52 CHEAP dates cleared the hurdle (+51% to +140%), their second year being 2020-2021's e-commerce surge.
   - **2020:** the 31 CHEAP dates to 2020-07-31 all cleared (+43% to +144%); the 22 RICH dates from 2020-08-07 (FY19's $7.53 after the
     withdrawal, at 19-23x) returned -3% to +37% (2 cleared, 14 beat SPY): the stock kept rising for a year after the class turned RICH.
-  - **2021:** no date cleared the hurdle at 2y or 3y. RICH (17) returned -31% to +24% (median about -15%), FAIR (24) -20% to +15%, CHEAP
-    (11, February-April and October) -9% to +26% (8 beat SPY over 2y).
+  - **2021:** no date cleared the hurdle at 2y or 3y. RICH (17) returned -31% to +24% (median -14.8%), FAIR (24) -20% to +15%, CHEAP
+    (11, February-April and October) -9% to +26% (9 beat SPY over 2y).
 - Scenario landing at 2y: BASE 72, BULL 70, BEAR 52, XBULL 15.
 - `retro_tool` records a profile drift on every date: CYCLICAL, risk 2 then; today's (2026) profile reads DURABLE, risk 3. That profile
   is a 2026 analysis and was not opened for the build.
@@ -232,7 +232,7 @@ dates: CHEAP 128, RICH 43, FAIR 38. Tables: `python3 retro/generators/ups/findin
 ## What the labels suggest (hypotheses only)
 
 - The 2021 guided margin step lifted BASE to +31-35%/yr on dates that then lagged: without the step 14 FAIR dates of late 2021 would have
-  been RICH, which fits the labels better there (median about -9% over 2y). This is one year of one ticker, and the step is method r2's
+  been RICH, which fits the labels better there (the FAIR dates of 2021-07-28 to 2021-10-15: median -9.3% over 2y). This is one year of one ticker, and the step is method r2's
   rule for any fiscal-year margin target; it is no reason to change the rule (rule 3 of the README).
 - The 2018 CHEAP dates that lagged were also the 51 dates the "no EPS guide" sensitivity moves (the guide midpoint $7.20 against FY17's
   $6.01 is the difference between CHEAP and FAIR or RICH): the guide's jump on the Tax Act year did not translate into returns within two
