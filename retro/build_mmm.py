@@ -72,7 +72,10 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "price_pct", "op_margin", "op_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows", "next_print",
               "note", "fy_actual"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "eps_bound", "rev_guide_lc", "rev_note",
-              "op_margin_guide", "volume_guide", "fx_guide", "margin_words"}
+              "op_margin_guide", "volume_guide", "fx_guide", "margin_words",
+              # (MMM 2010-2013) a fiscal-year sales range in dollars, EPS words, a one-sided margin bound, a margin point's words, the
+              # acquisitions' contribution, a quarter's sales in dollars and sales growth in words: text only but the first two
+              "rev_guide_usd_b", "eps_words", "op_margin_bound", "op_margin_note", "acq_guide", "q_sales_note", "rev_words"}
 LATER_FACTORS = {"2024-04-01": 1.196}      # Yahoo's factors after every built date: the Solventum distribution (as a split)
 STOP = "2024-04-01"                         # from here the factor falls inside the window: encode the distribution first
 
@@ -159,7 +162,8 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
         assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) - GUIDE_KEYS)
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
-    assert not [d for d in facts["dividends"] if d["published"] <= as_of], "a dividend fact outside a 10-K needs its encoding first"
+    for d in [d for d in facts["dividends"] if d["published"] <= as_of]:   # (MMM 2010-2013) the OKE encoding: a rate from its 8-K
+        assert set(d) == {"published", "source", "quarterly", "quote", "note"}, (d["source"], "a dividend field with no encoding yet")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
     facts, split_ids = on_basis(facts, as_of)
@@ -189,7 +193,8 @@ def build(as_of, facts, raw, spx, engine, out):
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
                      prev_fy_op_margin=a["op_margin"],
-                     prev_fy_op_margin_note=f'FY{y[2:]} operating income excluding special items on net sales ({p["source"]})',
+                     prev_fy_op_margin_note=a.get("op_margin_note",
+                                                  f'FY{y[2:]} operating income excluding special items on net sales ({p["source"]})'),
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
                      prev_fy_sales_growth=a["sales_growth"], prev_fy_lc_growth=a["lc_growth"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
@@ -211,6 +216,21 @@ def build(as_of, facts, raw, spx, engine, out):
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, gb, gr, gm = stated("eps_guide"), stated("eps_bound"), stated("rev_guide_lc"), stated("op_margin_guide")
     gv, gw = stated("volume_guide"), stated("margin_words")
+    # (MMM 2010-2013) a fiscal-year sales range in dollars, read as growth on the last full year's net sales (the UNH, LLY and HON
+    # rule); where a year has both kinds, the latest guide that states either (in 2012 the local-currency range comes later)
+    gd = stated("rev_guide_usd_b")
+    if gd and gr and gr["published"] >= gd["published"]:
+        gd = None
+    if gd:
+        gr = None
+    gmb, gew = stated("op_margin_bound"), stated("eps_words")
+    if gmb and gm and gm["published"] >= gmb["published"]:
+        gmb = None
+    if gew and ge and ge["published"] > gew["published"]:
+        gew = None
+    gq = stated("q_sales_note")
+    if gq and gq["published"] <= latest["published"]:
+        gq = None                                      # a quarter's sales update, shown until that quarter's print
     if gb and ge and gb["published"] < ge["published"]:
         gb = None                                      # a later range replaces an earlier bound
     if ge:
@@ -224,7 +244,14 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = (f"{fy_e}: the {gb['doc']} guides '{gb['eps_bound']}', a one-sided bound (no field), so FY{last_fy % 100:02d}'s "
                      f"${money(eps_now)} stands" if gb else
                      f"{fy_e}: no EPS range for the year yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
-    if gr:                                             # the fiscal-year local-currency sales growth range (no next-quarter guide)
+    if gd:                                             # (MMM 2010-2013) the fiscal-year sales range in dollars, as growth
+        d_lo, d_hi = gd["rev_guide_usd_b"]
+        fwd = [round((d_lo / last_rev - 1) * 100, 2), round((d_hi / last_rev - 1) * 100, 2)]
+        fwd_kind = (f"{fy_now} sales guide ${d_lo:g}-{d_hi:g}B ({gd['doc']}), read as growth on {h['fy_label']} net sales of "
+                    f"${last_rev:.3f}B (no next-quarter or local-currency guide)")
+        fwd_label, fwd_short, fwd_period = f"{fy_now} sales guide in dollars", f"{fy_now} sales guide", fy_now
+        fy_rev_label = f"{fy_now} sales guide midpoint, in dollars"
+    elif gr:                                           # the fiscal-year local-currency sales growth range (no next-quarter guide)
         fwd = list(gr["rev_guide_lc"])
         fwd_kind = f"{fy_now} local-currency sales growth guide {pct_range(*fwd)} ({gr['rev_note']}; no next-quarter guide)"
         fwd_label, fwd_short, fwd_period = f"{fy_now} local-currency sales guide", f"{fy_now} LC guide", fy_now
@@ -239,15 +266,20 @@ def build(as_of, facts, raw, spx, engine, out):
     if gm:
         m_lo, m_hi = gm["op_margin_guide"]
         margin_guided, fy_margin_base = True, round((m_lo + m_hi) / 2, 3)
-        m_txt = f"operating margin {m_lo:g}-{m_hi:g}% ({gm['doc']}), a step from {h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%"
+        m_fig = f"'{gm['op_margin_note']}'" if m_lo == m_hi else f"{m_lo:g}-{m_hi:g}%"     # (MMM 2010-2013) a point in words
+        m_txt = f"operating margin {m_fig} ({gm['doc']}), a step from {h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%"
     else:
         margin_guided, fy_margin_base, m_txt = False, h["prev_fy_op_margin"], None
     if guides:
         bits = ([f"EPS {eps_fig} ({ge['eps_guide_note']})"] if ge else []) + \
                ([f"EPS '{gb['eps_bound']}' (a one-sided bound: no field)"] if gb else []) + \
                ([f"local-currency sales {pct_range(*gr['rev_guide_lc'])} ({gr['rev_note']})"] if gr else
-                ["no sales guide in numbers"]) + \
+                [f"sales ${gd['rev_guide_usd_b'][0]:g}-{gd['rev_guide_usd_b'][1]:g}B ({gd['doc']}), {pct_range(*fwd)} on "
+                 f"{h['fy_label']}'s ${last_rev:.3f}B"] if gd else ["no sales guide in numbers"]) + \
                ([m_txt] if m_txt else []) + \
+               ([f"operating margin '{gmb['op_margin_bound']}' ({gmb['doc']}; a one-sided bound: no step)"] if gmb else []) + \
+               ([f"EPS words ({gew['doc']}): {gew['eps_words']}"] if gew else []) + \
+               ([gq["q_sales_note"] + f" ({gq['doc']})"] if gq else []) + \
                ([f"organic volume {pct_range(*gv['volume_guide'])} ({gv['doc']}; a component of sales: display only)"] if gv else []) + \
                ([f"'{gw['margin_words']}' (words: no step)"] if gw and not gm else [])
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
@@ -257,6 +289,10 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── dividend: the quarterly rate the latest 10-K states as raised in February ──
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
+    divs = [d for d in facts["dividends"] if d["published"] <= as_of and d["published"] > h["published"]]
+    if divs:                                           # (MMM 2010-2013) a rate declared after the vintage, from its own 8-K
+        dividend = round(divs[-1]["quarterly"] * 4, 2)
+        dividend_note = f"{divs[-1]['note']}: '{divs[-1]['quote']}' ({divs[-1]['source']})"
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -288,19 +324,26 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a diversified industrial on these
     # dates (OFFSHORE is scoped to IT services) ──
-    live = sorted(((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for MMM first", live)
+    live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for MMM first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a diversified industrial"
     theme_summary = "no theme in the registry is live for a diversified industrial on this date; none has dated evidence"
-    key_tail = ("Six businesses, more than 60% of sales outside the United States and price\n"
+    n_bus = {6: "Six", 5: "Five"}[len(h["groups"])]   # (MMM 2010-2013) five business segments from the 2013 realignment
+    key_tail = (f"{n_bus} businesses, more than 60% of sales outside the United States and price\n"
                 "  increases against raw materials; the bear needs volume to fall across most of them.")
     why = h["why"]
+    if len(live) > 1:   # (MMM 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB and OKE wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no disruption theme in the registry is live for a diversified industrial on this date (of the live themes, "
+                f"{scopes}: none names a diversified industrial), so the watch list is empty; {h['cloud_note']}")
+        theme_summary = "no theme in the registry is live for a diversified industrial on this date (CLOUD and OFFSHORE are scoped to IT)"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
             f"(3) The {fy_now} outlook — EPS '{gb['eps_bound']}' ({gb['doc']}): a bound, no range yet" if gb else
             f"(3) The {fy_now} outlook — none yet")
     cat4 = (f"(4) {fy_now} local-currency sales guide {pct_range(*gr['rev_guide_lc'])} ({gr['doc']})" if gr else
+            f"(4) {fy_now} sales guide ${gd['rev_guide_usd_b'][0]:g}-{gd['rev_guide_usd_b'][1]:g}B ({gd['doc']})" if gd else
             f"(4) {fy_now} organic volume guide {pct_range(*gv['volume_guide'])} ({gv['doc']}): volume, not sales" if gv else
             f"(4) A {fy_now} sales guide in numbers — none yet")
 
