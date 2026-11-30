@@ -52,6 +52,13 @@ on the watch list from its live date on the 10-K's own words ('crypto_quote', th
 10-K names a crypto offering of American Express's own). From Q1 2019 the earnings 8-Ks were accepted before the open and keep their
 own date.
 
+2022-2026 (retro/README.md, "AXP 2022-2026", facts from retro/generators/axp/gen_axp_2226.py): five more vintages (the FY2021-FY2025
+10-Ks, Item 6 reserved: three statement years each, the earlier years carried from the vintage before), FY2024 at the Q4 2024 release's
+EPS excluding the Accertify gain ($13.35; the ACN rule), FY2021-FY2023 and FY2025 GAAP; the EPS ranges and fiscal-year revenue growth
+ranges or points of every release (for 2026 the range excluding the GBTG gain beside the GAAP one: 'basis'); dividends $0.52 to $0.95;
+GENAI and GLP1 read as out of scope on each 10-K's words, CRYPTO still on the watch list (text only). Every earnings 8-K of the range was
+accepted before the open and keeps its own date.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2018 was accepted after the close and is dated the next trading day; on
 a Friday (Q1 2008, Q1-Q3 2009, Q4 2009, Q1-Q3 2010, Q4 2011, Q4 2012, Q4 2013, Q1 2015, Q4 2015, Q4 2016, Q4 2017, Q3 2018, Q4 2018) that day is the week's date and the print, public before its open, meets its close (the AVGO, CRM and
@@ -85,7 +92,8 @@ OUT = os.path.join(ROOT, "staging", "retrospective", "AXP")
 SYMBOL = "AXP"
 # the live themes read as out of scope for a card issuer and network (OFFSHORE and CLOUD from 2008-2013, the other three from 2014-2017,
 # each on the 10-K's own words from the FY2013 vintage: 'theme_words'); any other needs an encoding
-READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}
+# (AXP 2022-2026) GENAI (2022-11-30) and GLP1 (2023-08-08) read as out of scope, each on the vintage's own 10-K words ('theme_words')
 # (AXP 2018-2021) CRYPTO, whose scope names payments networks, goes on the watch list on the 10-K's own words ('crypto_quote')
 WATCH_THEMES = {"CRYPTO"}
 # Yahoo's factors from 1998 on (the P/E window's reach): the 3:1 split and the Ameriprise spin-off; any other needs an encoding
@@ -295,7 +303,8 @@ def build(as_of, facts, raw, spx, engine, out):
         rev_src = rg["source"]
         guide_text = (f"{next_q}: {rg['note']} ({rg['source']}), method r2's {'next-quarter' if rg['kind'] == 'q_rev_growth' else 'fiscal-year'} "
                       "revenue input; no margin guide in numbers (billed business growth and write-off rates are components); " + eps_label)
-        cat3 = (f"(3) The {per} revenue growth guide of {rg['rev_lo']:g}-{rg['rev_hi']:g}% ({rg['source']}): the spending and lending "
+        rng = f"{rg['rev_lo']:g}%" if rg["rev_lo"] == rg["rev_hi"] else f"{rg['rev_lo']:g}-{rg['rev_hi']:g}%"   # (AXP 2022-2026) a point
+        cat3 = (f"(3) The {per} revenue growth guide of {rng} ({rg['source']}): the spending and lending "
                 "volumes in each release show whether it holds")
     elif wd and [g for g in rgs if g["kind"] == "rev_growth" and g["fy"] == cur_fy]:
         guide_text += f"; the {fy_e} revenue guide is withdrawn with it"

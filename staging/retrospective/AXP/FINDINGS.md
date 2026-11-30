@@ -174,3 +174,57 @@ What the outcomes suggest (hypotheses):
   with FY2017 at GAAP (48 CHEAP to FAIR, the 2017-2018 days of the window repriced); the trough's CHEAP calls do not depend on the
   withdrawal reading (it moves only later 2020 dates, RICH to CHEAP); the late-2020 RICH calls are the 23 that reading the Investor Update
   as no withdrawal would make CHEAP; the 2021 RICH calls rest on FY2020 at GAAP (19 of the later ones move with FY2020 excluded).
+
+## 2022-2026 (hindsight)
+
+256 dates, 2022-01-07 to 2026-11-27. HINDSIGHT, computed 2026-11-30 after the build, the README section, the controls and the firewall
+were committed (`retro/generators/axp/findings_tables_2226.py`). Labels, never inputs: nothing here enters a model, and any rule it
+suggests needs a new method version and a full re-run.
+
+Horizons end at 2026-11-30, so only the earlier dates have them: 6 months on 230 dates, 1 year on 204, 2 years on 152 (to 2024-11-29),
+3 years on 99 (benchmark SPY, total returns with dividends; "beat" = excess over SPY above 0; the 2-year call check is `retro_tool
+outcome`'s: CHEAP should clear the hurdle or beat SPY, RICH should miss both).
+
+| Group | Dates | 6m total / excess (median), beat | 1y total / excess (median), beat | 2y total / excess (median), beat | 3y total / excess (median), beat | 2y call hit |
+|---|---|---|---|---|---|---|
+| class CHEAP | 33 | +17.8% / +4.4pp, 25 of 33 | +42.9% / +13.3pp, 24 of 33 | +104.6% / +47.5pp, 33 of 33 | +119.3% / +40.5pp, 33 of 33 | 33 of 33 |
+| class FAIR | 50 | +7.4% / +0.9pp, 27 of 50 | +24.2% / +4.3pp, 28 of 50 | +78.6% / +34.8pp, 50 of 50 | +106.2% / +36.9pp, 45 of 45 | 3 of 50 |
+| class RICH | 173 | +2.4% / +0.8pp, 77 of 147 | +15.5% / +1.7pp, 63 of 121 | +34.5% / +3.4pp, 39 of 69 | +65.2% / +23.2pp, 21 of 21 | 18 of 69 |
+| 2022 | 52 | +0.8% / -1.4pp, 24 of 52 | +2.2% / -4.6pp, 15 of 52 | +61.3% / +19.9pp, 48 of 52 | +104.4% / +44.4pp, 52 of 52 | 18 of 52 |
+| 2023 | 52 | +12.3% / +0.9pp, 29 of 52 | +46.5% / +24.1pp, 44 of 52 | +92.3% / +46.0pp, 52 of 52 | +108.0% / +31.9pp, 47 of 47 | 22 of 52 |
+| 2024 | 52 | +18.8% / +7.1pp, 45 of 52 | +27.6% / +11.2pp, 52 of 52 | +36.9% / -2.1pp, 22 of 48 | - | 14 of 48 |
+| 2025 | 52 | +9.1% / +2.1pp, 27 of 52 | +10.5% / -11.6pp, 4 of 48 | - | - | 0 of 0 |
+| 2026 | 48 | +0.3% / -11.6pp, 4 of 22 | - | - | - | 0 of 0 |
+| 2022-2023 CHEAP | 33 | +17.8% / +4.4pp, 25 of 33 | +42.9% / +13.3pp, 24 of 33 | +104.6% / +47.5pp, 33 of 33 | +119.3% / +40.5pp, 33 of 33 | 33 of 33 |
+| 2022-2023 FAIR | 48 | +6.2% / +0.6pp, 25 of 48 | +23.6% / +2.8pp, 26 of 48 | +78.4% / +33.0pp, 48 of 48 | +106.2% / +36.9pp, 45 of 45 | 3 of 48 |
+| 2022-2023 RICH | 23 | -14.5% / -5.8pp, 3 of 23 | -6.4% / -3.2pp, 9 of 23 | +24.0% / +5.8pp, 19 of 23 | +65.2% / +23.2pp, 21 of 21 | 4 of 23 |
+| tier ACCUMULATE | 11 | +21.2% / +9.0pp, 10 of 11 | +65.5% / +37.3pp, 6 of 11 | +105.8% / +60.7pp, 11 of 11 | +131.6% / +43.8pp, 11 of 11 | 11 of 11 |
+| tier WATCHLIST | 68 | +8.2% / +1.1pp, 39 of 68 | +30.2% / +7.0pp, 43 of 68 | +83.2% / +36.8pp, 68 of 68 | +109.0% / +37.4pp, 66 of 66 | 25 of 68 |
+| tier AVOID | 177 | +2.9% / +0.8pp, 80 of 151 | +15.8% / +2.2pp, 66 of 125 | +36.0% / +5.1pp, 43 of 73 | +66.7% / +25.9pp, 22 of 22 | 18 of 73 |
+| all | 256 | +8.1% / +1.6pp, 129 of 230 | +20.9% / +3.8pp, 115 of 204 | +63.6% / +23.1pp, 122 of 152 | +106.8% / +35.9pp, 99 of 99 | 54 of 152 |
+
+- **The CHEAP calls held, all 33.** Every CHEAP date (2022-07-01 to 2023-11-10, on the FY2022 and FY2023 ranges at 12.6x-16x against a
+  14.5x-15.0x median) cleared the 15%/yr hurdle and beat SPY at two years (median +104.6%, +47.5pp) and three years (+119.3%, +40.5pp).
+  The legacy ACCUMULATE dates (11: autumn 2022, one in May 2023, autumn 2023) did best (+105.8% at two years).
+- **FAIR was too cautious.** The 50 FAIR dates (almost all of 2022-2023) beat SPY on all 50 at two years (+78.6%, +34.8pp); the call
+  check counts only 3 as held, as FAIR's expectation is a middle result and the stock doubled.
+- **RICH was right only late.** The 23 RICH dates of 2022-2023 (FY20's $3.77 in January 2022, the FY2022 range at 17.6x-20.6x in the
+  spring, the last weeks of 2023) fell 14.5% in six months but beat SPY by 5.8pp at two years and 23.2pp at three. RICH on every date
+  of 2024 missed: the stock rose another 36.9% in two years (22 of 48 beat SPY; median excess +7.9pp on the first half of 2024, -11.1pp
+  on the second). From 2025 the RICH calls look right so far (2025 dates' 1-year excess -11.6pp, 4 of 48 beat SPY; 2026's 6 months
+  -11.6pp, 4 of 22), on short horizons.
+- **The 2-year scenario landing** was BULL on 127 of 152 dates, XBULL 13, BASE 12, BEAR 0: the guided EPS growth (FY2022 $9.85 to FY2025
+  $15.38, each year at or above its range) and the multiple's rise from 15x to 20x+ both came through, which the ten-year window's 14.5x-16x
+  median could not anticipate.
+- **Profile drift (a 2026 label, not an input):** the registry's current profile reads American Express as DURABLE, risk 2 ("Closed-loop
+  premium card network with fee flywheel; credit cycle is the swing"), the same as every built date: no drift.
+
+Hypotheses (to test elsewhere, never to fold back here):
+- An own-history median from a decade of 13-16x multiples reads a sustained re-rating as RICH for years (2024 here): a premium franchise
+  that compounds EPS at mid-teens may need a growth-adjusted reference before the class turns RICH.
+- The credit-cost signal, at BEAR or near it through 2022-2023 on the year-ago reserve releases, cost nothing here (the sensitivity moved
+  83 classes with every signal at BEAR); a signal read against a year-ago reserve release may need the releases' own reserve
+  build/release split before it can score credit (a method change, a new version, a full re-run).
+- None of the batch's own EPS readings (FY2024 without the Accertify gain, the gain in the 2024 ranges, the FY2026 adjusted range, the
+  Q3 2022 bound) moved more than 4 classes: the 2022-2026 results were decided by the window, the guides read as the current year and the
+  signals, not by the readings of the filings.
