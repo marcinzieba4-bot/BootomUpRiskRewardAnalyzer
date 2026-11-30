@@ -232,7 +232,8 @@ note and sales bound for every guided year and a later distribution; AXP: a prin
 whose revenues, billed business, provisions, expenses, margins, EPS, notes, outlook words and raw figures are absurd, with absurd full-year
 actuals for the year after the latest vintage (or Q4 print) before CUTOFF that restate every earlier year, a later vintage with planted
 texts, figures, groups, exchange, kind, window start and an excluded year, a later EPS range, EPS growth range and withdrawal for every
-guided year, a later dividend and a later distribution; a CLOUD event
+guided year (from 2014-2017 also a later range given beside a GAAP one, 'basis'), planted 10-K words for every live theme on the later
+vintage ('theme_words'), a later dividend and a later distribution; a CLOUD event
 from a later 10-K, as for every live theme); META: a print whose revenue, margins, opex gap, monthly active users, quarter EPS, cash,
 notes and raw figures are absurd, with absurd full-year actuals for the year after the latest vintage (or Q4 print) before CUTOFF, a
 later Q4 print whose full-year actuals exclude its own year, and a later vintage of the other kind excluding a year with planted texts,
@@ -1496,6 +1497,12 @@ try:
                                 "source": last["source"], "kind": "eps_growth", "growth_lo": -99.0, "growth_hi": -98.0, "note": "PLANTED"})
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),
                                 "source": last["source"], "kind": "withdrawn", "note": "PLANTED"})
+            # (AXP 2014-2017) a later EPS range given beside a GAAP one ('basis')
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(),
+                                "source": last["source"], "kind": "eps_range", "eps_lo": 0.1, "eps_hi": 0.2, "basis": "PLANTED",
+                                "note": "PLANTED"})
+        # (AXP 2014-2017) the planted vintage quotes every live theme with planted 10-K words
+        v["theme_words"] = {k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
         f["distributions"].append({"effective": later, "yahoo_factor": 9.99, "yahoo_ratio": [999, 100], "published": later,
                                    "source": last["source"], "kind": "PLANTED", "name": "PLANTED", "note": "PLANTED"})
     if TICKER == "V":      # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF (its
