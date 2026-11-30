@@ -1,0 +1,207 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "HON",
+ "company": "Honeywell International Inc.",
+ "as_of": "2012-03-02",
+ "price_date": "2012-03-02",
+ "price": 59.75,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with Honeywell's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Honeywell International Inc. (Honeywell) is a diversified technology and manufacturing company, serving customers worldwide with aerospace products and services, control, sensing and security technologies for buildings, homes and industry, turbochargers, automotive products, specialty chemicals, electronic and advanced materials, process technology for refining and petrochemicals, and energy efficient products and solutions for homes, business and transportation.' 'The operating results of our Aerospace segment, which generated 31 percent of our consolidated revenues in 2011, are directly tied to cyclical industry and economic conditions' (the FY2011 10-K's own words: the Aerospace segment's results are 'directly tied to cyclical industry and economic conditions', so CYCLICAL, the CAT, CB and NEM rule; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped to IT services), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Honeywell International Inc. (Honeywell) is a diversified technology and manufacturing company, serving customers worldwide with aerospace products and services, control, sensing and security technologies for buildings, homes and industry, turbochargers, automotive products, specialty chemicals, electronic and advanced materials, process technology for refining and petrochemicals, and energy efficient products and solutions for homes, business and transportation.' 'The operating results of our Aerospace segment, which generated 31 percent of our consolidated revenues in 2011, are directly tied to cyclical industry and economic conditions' (the FY2011 10-K's own words: the Aerospace segment's results are 'directly tied to cyclical industry and economic conditions', so CYCLICAL, the CAT, CB and NEM rule; the kind changes the class label only); no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped to IT services), so the watch list is empty. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.47x; +34% to EPP floor; model-vs-market gap -0.28; conservative 2yr +0%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.47,
+  "ratio_b_fmt": "0.47x",
+  "epp": 44.55,
+  "epp_gap_pct": 34.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.35,
+  "sca": -0.044,
+  "adj_composite": 2.306,
+  "market_composite": 2.59,
+  "adj_gap": -0.28,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 0.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.05,
+    "pe": 11.4,
+    "price": 46,
+    "desc": "EPS +0.0%/yr (worst year FY09-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.55,
+    "pe": 13.8,
+    "price": 63,
+    "desc": "EPS +6.0%/yr (Q4 sales YoY + margin + buyback); P/E at its 3.2-yr median"
+   },
+   "BULL": {
+    "eps": 6.1,
+    "pe": 14.6,
+    "price": 89,
+    "desc": "EPS +22.7%/yr (FY09-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.1,
+    "pe": 15.3,
+    "price": 93,
+    "desc": "EPS +22.7%/yr (best 2-yr run FY09-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.65,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.66,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 34.1,
+   "adj_gap": 0.02,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 5.4,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 34.1,
+   "adj_gap": -0.0,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 0.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "HON (retrospective, 2012-03-02) ◉ BUY — Ratio B 0.47x (23.0% downside to Bear $46 / +49.0% upside to Bull $89) | Adj composite 2.31 vs market 2.59: gap -0.28 [MODESTLY OVERVALUED] | +34% above the EPP floor $45 (11x FY12E $4.05) | Conservative 2-yr case: +0.5% total (+0.2%/yr) | At 14.8x FY12E the 15% hurdle price $79 sits between the BASE and BULL cases; Aerospace sales +7.8% and Automation and Control sales +3.5% in Q4 2011, forward revenues +8.3% (Q4 2011 sales growth (no FY12 guide)); no theme in the registry is live for a diversified industrial on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "HN37",
+   "published": "2012-01-27",
+   "filed": "accepted 2012-01-27 07:36 ET, before the open",
+   "title": "Honeywell Q4 2011 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041312000308/0000930413-12-000308.txt",
+   "supports": "Q4 2011: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN33",
+   "published": "2011-01-28",
+   "filed": "accepted 2011-01-28 07:21 ET, before the open",
+   "title": "Honeywell Q4 2010 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041311000474/0000930413-11-000474.txt",
+   "supports": "Q4 2010: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN26",
+   "published": "2012-02-17",
+   "filed": "accepted 2012-02-17 13:58 ET, during the session",
+   "title": "Honeywell International FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041312000976/0000930413-12-000976.txt",
+   "supports": "history vintage FY2011: 2007-2011 from continuing operations (the Consumer Products Group in discontinued operations); the 'why'"
+  },
+  {
+   "id": "HN36",
+   "published": "2011-10-21",
+   "filed": "accepted 2011-10-21 07:10 ET, before the open",
+   "title": "Honeywell Q3 2011 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041311006742/0000930413-11-006742.txt",
+   "supports": "Q3 2011: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter; the outlook"
+  },
+  {
+   "id": "HN11",
+   "published": "2007-07-19",
+   "filed": "accepted 2007-07-19 08:45 ET, before the open",
+   "title": "Honeywell Q2 2007 results (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/773840/000093041307006089/0000930413-07-006089.txt",
+   "supports": "Q2 2007: net sales, the Aerospace and Automation and Control Solutions segments' net sales, total segment profit, income before taxes, diluted EPS and diluted shares, against the year-ago quarter"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-03-02",
+   "title": "Yahoo Finance daily prices, Honeywell International Inc. common stock (NYSE: HON) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/HON/history",
+   "supports": "close $59.75 as traded on AS_OF, 52-week range, realized vol, beta, the 3.2-yr P/E distribution from 2009-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

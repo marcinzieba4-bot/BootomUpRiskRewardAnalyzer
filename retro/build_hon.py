@@ -65,10 +65,41 @@ ENGINE_THRESHOLDS = {"aero": (-17, -8, 1, 18), "acs": (-13, -3, 7, 21), "revenue
 RULE_T_KEYS = {"aero": (1, False), "acs": (1, False), "revenue": (1, False), "seg_margin": (10, False), "pretax_margin": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct", "aero_pct",
               "acs_pct", "segm", "segm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "seg_note",
-              "margin_note", "eps_note", "cash_note", "next_print", "source_title", "fy_actual"}
+              "margin_note", "eps_note", "cash_note", "next_print", "source_title", "fy_actual", "fy_actual_gaap_eps"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note"}
+GUIDE_OPTIONAL = {"seg_margin_guide"}                       # (HON 2010-2013) the fiscal-year segment margin range, from Q2 2012
 SPLITS_AFTER = {"2016-10-03": 1.0053, "2018-10-01": 1.011, "2018-10-29": 1.032, "2025-10-30": 1.061, "2026-06-29": 0.9535}
 STOP = "2016-10-03"                                          # from here a factor falls after nothing it could adjust: encode them first
+ENGINE2 = os.path.join(HERE, "templates", "hon2_engine.py.tmpl")   # (HON 2010-2013) bounds_engine(ENGINE): one revenue year
+_GROWTH_OLD = '''    (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
+     f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median", GROWTH_SCORE, 0.20),'''
+_GROWTH_NEW = '''    ((f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
+      f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median") if REV_MEDIAN_GROWTH is not None else
+     (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)}; no revenue change in the history "
+      f"(FY{_RY[0] % 100:02d} only) to compare it with"), GROWTH_SCORE, 0.20),'''
+
+
+def bounds_engine(engine):
+    """(HON 2010-2013) The engine with method r2's bounds rule for a history of one revenue year (the CHTR and AVGO wording): no revenue
+    change to take a median of, so the growth factor is neutral. Used only where the history holds one year (from the 8-K of
+    2010-11-16 until the Q4 2010 print adds FY2010); every other line is the engine's."""
+    edits = [
+        ("REV_MEDIAN_GROWTH = _median(REV_YOY)                                                # median revenue growth over the history",
+         "REV_MEDIAN_GROWTH = _median(REV_YOY) if REV_YOY else None                          # median revenue growth over the history"),
+        ("GROWTH_SCORE    = round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10)), 2)   # 0.1 per pp vs own history",
+         "GROWTH_SCORE    = (round(max(-0.5, min(0.5, (FWD_MID - REV_MEDIAN_GROWTH) * 10)), 2)   # 0.1 per pp vs own history\n"
+         "                   if REV_MEDIAN_GROWTH is not None else 0.0)                  # no revenue change in the history yet: neutral"),
+        (_GROWTH_OLD, _GROWTH_NEW),
+        ("# BASE floor, XBULL's BULL floor, no net buyback from one share count. Honeywell's history starts with FY2003 (FY2001 and FY2002\n"
+         "# are losses, retro/README.md, \"HON\"), four to six years long, enough to measure every rule; each line is r2's.",
+         "# BASE floor, XBULL's BULL floor, no net buyback from one share count, a neutral growth factor from one revenue year\n"
+         "# (retro/README.md, \"HON 2010-2013\": from the 8-K of 2010-11-16 FY2008 is distorted and takes the years before it, so the\n"
+         "# history is FY2009 alone until the Q4 2010 print). With enough years each line is r2's."),
+    ]
+    for old, new in edits:
+        assert engine.count(old) == 1, old[:60]
+        engine = engine.replace(old, new)
+    return engine
 
 
 def fiscal_year(day):
@@ -155,7 +186,8 @@ def build(as_of, facts, raw, spx, engine, out):
             assert f"{y}-12-31" == end, (y, end)
         assert not {d for d in yahoo if v["pe_window_start"] <= d <= as_of}, (as_of, "an unencoded split inside the P/E window")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) ^ GUIDE_KEYS)
+        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPTIONAL, (g["doc"], "a guide field with no encoding yet; decide one first",
+                                                                    set(g) ^ GUIDE_KEYS)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     for p in public:                                   # a print public on AS_OF must match its raw figures
@@ -174,10 +206,13 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] not in reported(h):          # the 10-K vintage, once out, wins
             y = str(a["fy"])
             assert a["eps_normalized"] > 0, (p["quarter"], "an excluded year needs an encoding first")
-            h.update(fy_label=a["fy_label"], eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
+            restated = {k: r["eps"] for k, r in a.get("restates", {}).items()}   # (HON 2010-2013) a year the release republishes
+            assert set(restated) <= set(h["eps_normalized"]), (p["quarter"], "a restated year outside the history")
+            h.update(fy_label=a["fy_label"], eps_normalized={**h["eps_normalized"], **restated, y: a["eps_normalized"]},
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
-                     normalization=f'{h["normalization"]}; {a["normalization_note"]}',
+                     normalization=f'{h["normalization"]}; {a["normalization_note"]}'
+                                   + "".join(f'; {r["note"]}, restating it until the 10-K' for r in a.get("restates", {}).values()),
                      prev_fy_op_margin=a["op_margin"], prev_fy_op_margin_note=a["op_margin_note"],
                      check_pretax_margin=a["pretax_margin"], check_pretax_note=a["pretax_margin_note"],
                      prev_fy_sales_growth=a["sales_growth"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
@@ -217,15 +252,23 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_label, fwd_short, fwd_period = f"{latest['quarter']} sales growth (no {fy_now} guide)", f"{latest['quarter'][:2]} sales YoY", latest["quarter"]
         fwd_kind = f"no sales guide in numbers: {latest['quarter']} net sales growth"
         fy_rev_b, fy_rev_label = last_rev * (1 + latest["sales_pct"] / 100), f"the {fwd_label}, applied to the year"
-    margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]     # no margin guide in any filing: no guided step
+    gm = stated("seg_margin_guide")   # (HON 2010-2013) from Q2 2012 a fiscal-year segment margin range: method r2's guided step
+    margin_guided = gm is not None
+    fy_margin_base = round(sum(gm["seg_margin_guide"]) / 2, 3) if gm else h["prev_fy_op_margin"]
     if guides:
         bits = ([f"EPS ${eps_rng(*ge['eps_guide'])} ({ge['doc']}: {ge['eps_guide_note']})"] if ge else ["no EPS range in numbers"]) + \
                ([f"net sales {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B; {gr['doc']})"]
-                if gr else ["no sales guide in numbers"]) + ["no margin guide in numbers"] + \
+                if gr else ["no sales guide in numbers"]) + \
+               ([f"segment margin {gm['seg_margin_guide'][0]:.1f}-{gm['seg_margin_guide'][1]:.1f}% ({gm['doc']}), a step of "
+                 f"{(fy_margin_base - h['prev_fy_op_margin']) * 100:+.0f}bp on {h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%"]
+                if gm else ["no margin guide in numbers"]) + \
                [f"{g['doc']}: '{g['quote']}' ({g['note']})" for g in guides[-1:] if g.get("note")]
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
         guide_text = f"{fy_now}: no guide yet; the latest quarter's sales growth stands in (the UNP rule)"
+    margin_comment = (f"True: the {fy_now} segment margin guide ({gm['doc']}), midpoint {fy_margin_base:.2f}% against {h['fy_label']}'s "
+                      f"{h['prev_fy_op_margin']:.2f}%: method r2's guided step" if margin_guided else
+                      "False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change")
     cat3 = (f"(3) The {fy_now} EPS guide — ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" if ge
             else f"(3) A numeric {fy_now} EPS guide — none yet")
 
@@ -273,7 +316,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a diversified industrial on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for HON first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for HON first",
+                                                                            live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a diversified industrial"
     theme_summary = "no theme in the registry is live for a diversified industrial on this date; none has dated evidence"
@@ -281,6 +325,13 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  turbochargers and specialty materials swing with autos and chemicals.")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped "
            "to IT services), so the watch list is empty")
+    if len(live) > 1:   # (HON 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the OKE, UNH and CB wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (of the live "
+               f"themes, {scopes}: none names aerospace, building and industrial controls, materials or turbochargers; the 10-K does "
+               "not use the word cloud), so the watch list is empty")
+        theme_summary = ("no theme in the registry is live for a diversified industrial on this date (CLOUD and OFFSHORE are scoped "
+                         "to IT); none has dated evidence")
     kind = h["kind"]
     cat4 = (f"(4) Repositioning and other charges — the gap between segment margin {latest['segm']:.2f}% and pre-tax margin "
             f"{latest['ptm']:.2f}% in {latest['quarter']}: where repositioning, environmental and asbestos charges land")
@@ -290,8 +341,10 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
-        tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+        assert "before the open" in rt or f"after the close: counts from {as_of}" in rt, (as_of, same_day[-1]["quarter"],
+                                                                                          "released on AS_OF, not before the open")
+        tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if "before the open" in rt else
+               f"(day after the {same_day[-1]['quarter']} print, released after the close)")
 
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [g["source"] for g in guides] + [public[i - 1]["source"]]
@@ -375,7 +428,7 @@ CHECK_PRETAX_MARGIN = {h["check_pretax_margin"]}   # {h["check_pretax_note"]}
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
 VOL_DIVIDEND  = CONS_DIVIDEND
-MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
+MARGIN_SIGNAL_NAME = {R("Guided segment margin step" if margin_guided else h["margin_signal_name"])}
 KIND_TEXT     = {R(h["kind_text"])}
 
 # ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and the {fy_now} guide ──
@@ -386,7 +439,7 @@ EPS_LABEL       = {R(eps_label_short)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_kind}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # False: no margin guide in numbers, so no guided step; the signal uses the latest quarter's change
+MARGIN_GUIDED   = {margin_guided}   # {margin_comment}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev_b:.4f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
@@ -408,7 +461,7 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + engine)
+        fh.write(head + (engine if len(rev) > 1 else bounds_engine(engine)))
     return tag, latest["quarter"], stage
 
 
@@ -422,6 +475,8 @@ def main():
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
+    with open(ENGINE2, encoding="utf-8") as fh:        # the committed bounds-rule copy must be bounds_engine(ENGINE), line for line
+        assert fh.read() == bounds_engine(engine), "hon2_engine.py.tmpl must equal bounds_engine(hon_engine.py.tmpl)"
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:
