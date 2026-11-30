@@ -1602,10 +1602,12 @@ try:
             if g.get("segments_only"):                   # (NFLX 2010-2013) a letter's segment-only quarter guide
                 x.update(quote="PLANTED", segment_margin_words="PLANTED", segment_lines=["PLANTED"])
             f["guides"].append(x)
-        # (NFLX 2010-2013) a later guidance-policy sentence and a later restatement of every print public before CUTOFF
+        # (NFLX 2010-2013) a later guidance-policy sentence and a later restatement of every print public before CUTOFF; the planted
+        # print, a copy of the latest one, drops that print's own restatement (its figures are planted)
+        last.pop("restated", None)
         for x in [x for x in f.get("guidance_policy", []) if x["published"] < cutoff]:
             f["guidance_policy"].append({**x, "published": later, "doc": "PLANTED", "quote": "PLANTED"})
-        for p in [p for p in f["prints"] if p["published"] < cutoff and p.get("quarter") != "Q1 2099"]:
+        for p in [p for p in f["prints"] if p["published"] < cutoff and p.get("quarter") != "Q1 2099" and not p.get("restated")]:
             r0 = p["raw"]
             om0 = r0["op_income_prior_k"] / r0["sales_prior_k"] * 100
             p["restated"] = {"published": later, "source": last["source"], "sources": [last["source"]], "raw": {"op_income_k": -99.0, "pretax_k": -99.0},
