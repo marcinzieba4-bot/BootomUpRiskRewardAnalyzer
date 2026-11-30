@@ -34628,7 +34628,11 @@ Controls and checks (before any outcome):
 - **Controls** (`controls_wm.py` on the range, in memory): 42 controls, none changes a model dated before its publication; 39 change
   from the first weekly date on or after it. 3 are inert, as expected: the Q4 2017-Q4 2019 prints' full years (each 10-K is public by
   the next weekly date). The Q4 2020 full year changes exactly 2021-02-19, and the Q1 2018 10-Q's yield changes from 2018-04-27.
-- **Firewall** (FIREWALL_RESULT)
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 22 cutoffs (2018-01-05, every print, vintage and later-yield date of the range, EV's and CRYPTO's first weekly dates 2020-01-03 and
+  2020-10-23, and 2022-01-01: 522 to 731 dates each), 0 files changed and no planted text; the plants now include a later revenue growth
+  guide for every guided year and the vintage's later theme words. The leak scan's 16 coincidence hits are among the models it rebuilds
+  unchanged.
 
 Seen in the build (method behaviour, not tuned). The window's median rises from 17.4x to 21.1x as the adjusted 2008-2011 days leave
 it, while WM traded at 20.2-41.4x the current-year EPS, the 59th-100th percentile:
