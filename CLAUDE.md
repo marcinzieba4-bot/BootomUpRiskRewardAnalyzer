@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2017-12-29 so far), WM (2008-01-04 to 2021-12-31 so far) and MMM (2008-01-04 to 2021-12-31 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2017-12-29 so far), WM (2008-01-04 to 2021-12-31 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -1009,6 +1009,20 @@ touching either directory.
   release's exhibit 99.2; four segments from the FY2019 10-K; EV and CRYPTO out of scope (automotive electrification a market 3M serves;
   no crypto words; `ev_note`, `crypto_note`, text only), DURABLE; RICH 158, CHEAP 27, FAIR 24 of 209 dates; a five-year window moves 99
   classes, the signals at XBULL 110, GAAP EPS 33; built in a new session without opening the 2008-2017 outcomes or findings
-  (retro/README.md, "MMM 2018-2021").
+  (retro/README.md, "MMM 2018-2021"). From 2022: six more vintages (the FY2021-FY2025 10-Ks, Item 6 reserved, so three years from
+  each statement of income, and the 8-K of 2022-04-26 updating the FY2021 10-K); GAAP EPS from FY2022 (FY22 $10.18, then $7.07 from
+  continuing operations; FY24 $7.26, FY25 $6.00), as the company's adjusted figures from Q1 2022 also remove the recurring net costs for
+  significant litigation (then the manufactured PFAS products' results and the Solventum shares' value), 2019-2021 keeping the FY2021
+  10-K's previous-basis $8.79, $8.85, $10.12 (FY2020's from the Q4 2021 release, `prior_eps`); FY2023 ($(12.63), the PWS and Combat Arms
+  charges) a loss, excluded ("ex-FY23", `eps_excluded`, new in `build_mmm.py`), so FY22's $10.18 anchors 2023-2024; the prints as
+  reported through `mmm2_engine.py.tmpl` (the wording copy), EPS growth on a year-ago loss on its absolute value (the CAT rule), the price
+  contribution n/r from Q1 2022; the Solventum spin-off (2024-04-01, one share for every four) is the `distributions` record (Yahoo's
+  1196:1000 factor undone for the days before it, prices as traded; the history keeps Health Care until the FY2024 10-K); every EPS guide
+  from Q3 2022 is adjusted only (`adj_note`, no field: the Q2 2022 GAAP range stands, the UNH 2016 reading), and the adjusted organic sales
+  ranges (PFAS products out) feed BASE as the 2007 divestiture-adjusted range, bounds no field (`rev_bound`); dividends $1.49-$1.51, then
+  $0.70 from the Q2 2024 10-Q, $0.73, $0.78; GENAI and GLP1 out of scope (`ai_note`, `glp1_note`, text only), DURABLE; "3M eXcellence" and
+  "Madison Fire" join the anachronism list; the last date is 2026-11-27; CHEAP 152, RICH 101, FAIR 3 of 256 dates; the adjusted EPS
+  guides move 41 classes, the continuing figures from the spin date 26, the signals at BEAR 22; built in a new session without opening
+  the 2008-2021 outcomes or findings (retro/README.md, "MMM 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
