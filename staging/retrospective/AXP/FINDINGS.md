@@ -126,3 +126,51 @@ What the outcomes suggest (hypotheses):
 - Which of these rest on the judgement calls: the CHEAP 2016 calls move with the signals at BEAR (21 CHEAP to RICH) and the guide reading
   (6 CHEAP to FAIR with no EPS guide); of the RICH 2017 calls only some early-2017 dates move, with the signals at XBULL (to 2017-04-13). The adjusted-EPS readings
   move at most 3 classes, so they do not explain the results.
+
+## 2018-2021 (hindsight)
+
+Labels, never inputs: computed after the 209 models, their validation, the README section and the firewall were committed and pushed,
+from the `outcome.json` files (`python3 retro/generators/axp/findings_tables_1821.py`). Written in the session that built 2018-2021,
+which did not open the 2008-2017 outcomes or findings above before the build was committed. Hypotheses only: nothing here may feed a
+model, a rule or a later batch.
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| 2018 (the FY2017 range, then the FY2018 ranges) | 52 | +1.1% | -20.3% to +47.1% | 6 | 11 | +13.7% | 32 of 52 |
+| 2019 (the FY2019 ranges) | 52 | +36.0% | +16.8% to +57.1% | 40 | 5 | +3.2% | 37 of 52 |
+| 2020 (the FY2020 range, then FY19's $8.20 from the 2020-03-17 withdrawal) | 53 | +53.5% | +20.2% to +162.0% | 45 | 48 | +64.1% | 23 of 53 |
+| 2021 (FY20's $3.77 from 2021-01-27) | 52 | +4.5% | -22.0% to +54.4% | 4 | 29 | -1.2% | 23 of 52 |
+| class CHEAP | 64 | +40.1% | -20.3% to +162.0% | 56 | 25 | +23.4% | 56 of 64 |
+| class FAIR | 41 | +16.8% | -13.5% to +43.6% | 11 | 8 | +15.4% | 16 of 41 |
+| class RICH | 104 | +13.4% | -22.0% to +72.5% | 28 | 60 | +3.8% | 43 of 104 |
+| tier BUY | 73 | +51.1% | +23.8% to +162.0% | 68 | 43 | +50.4% | 49 of 73 |
+| tier ACCUMULATE | 20 | +36.7% | +20.2% to +47.0% | 16 | 5 | +19.9% | 10 of 20 |
+| tier WATCHLIST | 42 | +23.0% | -20.3% to +47.1% | 7 | 16 | +18.6% | 13 of 42 |
+| tier AVOID | 74 | +2.8% | -22.0% to +54.4% | 4 | 29 | -0.8% | 43 of 74 |
+| all | 209 | +29.7% | -22.0% to +162.0% | 95 | 93 | +14.0% | 115 of 209 |
+
+3-year and scenario view, and class medians:
+
+    3y (209 dates): median +58.4%, beat SPY 144; 2-yr scenario landing: BEAR 1, BASE 65, BULL 91, XBULL 52
+    CHEAP 2y excess median -9.3pp 3y median +50.5%
+    FAIR 2y excess median -16.6pp 3y median +58.3%
+    RICH 2y excess median +4.8pp 3y median +59.7%
+
+What the outcomes suggest (hypotheses):
+- **CHEAP worked on the absolute hurdle, not against the market.** 56 of the 64 CHEAP dates cleared the 15%/yr hurdle (median +40.1%
+  over two years), but only 25 beat SPY. The 39 CHEAP dates of 2019 (12x-16x the FY2019 ranges against a 13.2x-13.4x median) returned a
+  median +36.2% and cleared the hurdle on 34, yet beat SPY on only 5: the stock rose with a strong market into the 2020 crash.
+- **The CHEAP dates of the COVID-19 trough were the batch's best calls.** The 13 CHEAP dates of March to May 2020 (FY19's $8.20 after the
+  withdrawal, the price 9x-11x) returned a median +97.5% and beat SPY on all 13; the 22 CHEAP dates of 2020 a median +77.8%.
+- **RICH was not a sell signal here either.** The 24 RICH dates from 2020-07-24 (on FY19's $8.20 with BASE at the 2020 revenue
+  declines) returned a median +43.8% and beat SPY on all 24: the revenue collapse BASE extrapolated reversed in 2021. The call held on
+  none of them.
+- **The 2021 RICH calls (FY20's $3.77, 30x-50x) were mixed:** the 28 dates to mid-July 2021 returned +12.7% and beat SPY on 21, the 24
+  from the Q2 2021 print +0.0% (the call held on 16). The current year resting on a year of reserve builds made every 2021 date RICH; the
+  two-year results neither confirm nor clearly refute it.
+- **2018 (FAIR and RICH on the FY2018 ranges)** returned little (+1.1% median), mostly ending in the 2020 drawdown: RICH 2018 held on 20
+  of 22 dates.
+- Which of these rest on the judgement calls: the CHEAP 2019 calls move with the signals at BEAR (52 CHEAP to RICH across the batch) and
+  with FY2017 at GAAP (48 CHEAP to FAIR, the 2017-2018 days of the window repriced); the trough's CHEAP calls do not depend on the
+  withdrawal reading (it moves only later 2020 dates, RICH to CHEAP); the late-2020 RICH calls are the 23 that reading the Investor Update
+  as no withdrawal would make CHEAP; the 2021 RICH calls rest on FY2020 at GAAP (19 of the later ones move with FY2020 excluded).
