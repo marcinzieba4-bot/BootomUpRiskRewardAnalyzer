@@ -860,7 +860,6 @@ touching either directory.
   dates 2011-04-21; CLOUD out of scope ("Performance Materials and Technologies" now first seen 2012-01-27); RICH 115, CHEAP 76, FAIR 18
   of 209 dates; FY2008 as a gap only moves 84 classes, the MTM as recurring 77, the signals at BEAR 90; built in a new session without
   opening the 2008-2009 outcomes or findings (retro/README.md, "HON 2010-2013").
-  WM (Waste Management, Inc., CIK 823768), the forty-fifth ticker, sits in `staging/retrospective/WM` (2008-01-04 to 2009-12-31 so far),
   WM (Waste Management, Inc., CIK 823768), the forty-fifth ticker, sits in `staging/retrospective/WM` (2008-01-04 to 2013-12-31 so far),
   a full-data batch: NYSE: WMI to the Q2 2009 release, NYSE: WM from the Q3 2009 release (2009-10-29), the first filing read that names it
   (WM is the series key and Yahoo's symbol; the models print each date's symbol, the BKR, SPGI and CB encoding); Yahoo's series has no
