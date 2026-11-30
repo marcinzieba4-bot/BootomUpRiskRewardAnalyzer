@@ -811,5 +811,22 @@ touching either directory.
   heading quoted for ENERGY_TRANSITION (text only), DURABLE; a digit separator where a positive figure reads as a later year (+2,095bp);
   the last date is 2026-11-27; CHEAP 242, FAIR 14 of 256 dates; built in a new session without opening the 2008-2021 outcomes or
   findings (retro/README.md, "OKE 2022-2026").
+  WM (Waste Management, Inc., CIK 823768), the forty-fifth ticker, sits in `staging/retrospective/WM` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch: NYSE: WMI to the Q2 2009 release, NYSE: WM from the Q3 2009 release (2009-10-29), the first filing read that names it
+  (WM is the series key and Yahoo's symbol; the models print each date's symbol, the BKR, SPGI and CB encoding); Yahoo's series has no
+  factor, so its close is the close as traded. EPS is diluted EPS before accounting changes, each year from the latest filing that
+  reports it; 1997-2000 are losses, so the history and the P/E window start with FY2001 (the MU rule); FY2006-FY2008 are the company's
+  'as adjusted' figures excluding only listed one-offs ($1.81, $2.07, $2.22; the ACN rule), 2001-2005 GAAP (no filing prints a full year
+  without its items; FY2001 and FY2005 pass the AAPL FY2002 test and its mirror); every release is before the open and a weekly date
+  falls between each Q4 release and its 10-K, so the Q4 print's full year extends the history (`fy_actual`); current-FY EPS is the
+  midpoint of the company's projection of adjusted EPS (FY2007's Q3 range derived from the release's own $0.04 reduction; FY2009 has
+  none until the Q2 2009 release, so FY08's $2.22 stands); no revenue guide in numbers (the yield and volume outlooks are components),
+  so BASE is the latest quarter's revenue growth plus the buyback; FY2008's "approximately 18%" operating margin is a guided step
+  (+107bp); the signals are the base business yield, the volume change (both in percent of revenues as published; from Q1 2009 the
+  'collection and disposal' yield on total company revenues), revenue and two margins, rule T over 1997-2006 (yield and volume from
+  2001); DURABLE, no live theme; the preliminary results 8-Ks of 2008 are no print; WM's profile in `data/business_profiles.json`,
+  `scripts/quality_classify.py`, `reports/*.json` and the root `wmb_signal_model.py` (Williams, a different company) are never inputs;
+  CHEAP 99, FAIR 4, RICH 2 of 105 dates, BUY on all; the signals at BEAR move 38 classes, FY2001 excluded 21, a five-year window 20
+  (retro/README.md, "WM").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
