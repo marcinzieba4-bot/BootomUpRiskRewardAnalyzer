@@ -36405,7 +36405,12 @@ Controls and checks (before any outcome):
   run also caught a sentence-initial "Every" in the split note (reworded; the note reaches no model).
 - **Regression:** the shared code is untouched but for the firewall tool's AXP entry and `taxonomy_eras.json`'s five terms; a full
   rebuild of the 105 dates is byte-identical.
-- **Firewall:** see the firewall result below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 13 cutoffs (2008-01-10, every print, vintage and guide date of the range, and 2010-01-01: 1 to 105 dates each), 0 files changed and
+  no planted text, on its first run. The plants: a print with absurd revenues, billed business, provisions, expenses, margins, EPS, notes,
+  outlook words and raw figures, with absurd full-year actuals restating every earlier year; a later vintage with planted texts, figures,
+  groups, exchange, kind, window start and an excluded year; a later EPS range, growth range and withdrawal for every guided year; a
+  dividend, a listing, a company name and a distribution; prices from the cutoff multiplied by 10.
 
 Seen in the build (method behaviour, not tuned). The window holds 1998-2009 days on American Express's own earnings, a median of 22.6x
 falling to 21.7x, its 10th percentile from 18.1x to 13.8x; the EPP floor (the median of the calendar-year lows) is 17x-18x:
