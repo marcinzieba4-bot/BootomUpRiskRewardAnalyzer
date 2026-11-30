@@ -2453,6 +2453,30 @@
     "note": "a UPS acquisition (crowdsourced local delivery) (UPS 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1090727 (from 2001): the 10-Q 0001090727-21-000042; approximate"
    },
    {
+    "term": "Fit to Serve",
+    "first_seen": "2024-02-20",
+    "approx": true,
+    "note": "UPS's 2024 workforce reduction initiative (UPS 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1090727 (from 2001): the 10-K 0001090727-24-000008 (FY2023); approximate"
+   },
+   {
+    "term": "Transformation 2.0",
+    "first_seen": "2024-09-26",
+    "approx": true,
+    "note": "a UPS transformation strategy initiative (UPS 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1090727 (from 2001): the CORRESP 0001090727-24-000053; approximate"
+   },
+   {
+    "term": "Efficiency Reimagined",
+    "first_seen": "2025-01-30",
+    "approx": true,
+    "note": "UPS's 2025 cost initiatives (UPS 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1090727 (from 2001): the 8-K 0001090727-25-000004 (Q4 2024 release); approximate"
+   },
+   {
+    "term": "Ground Saver",
+    "first_seen": "2025-05-07",
+    "approx": true,
+    "note": "a UPS ground product (UPS 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1090727 (from 2001): the 10-Q 0001090727-25-000049; approximate"
+   },
+   {
     "term": "Performance Materials and Technologies",
     "first_seen": "2012-01-27",
     "approx": true,

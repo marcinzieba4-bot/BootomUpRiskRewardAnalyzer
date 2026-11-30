@@ -33792,6 +33792,188 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/UPS/FINDINGS.md`: hypotheses, never inputs.
 
+### UPS 2022-2026: the FY2021-FY2025 vintages from the statements, revenue and margin guides, the 2025 guidance ended, FY2026 EPS points, DURABLE from FY2023, GENAI and GLP1 out of scope, the last date 2026-11-27
+
+Built on 2026-11-30 at the owner's request ("find newest code. do retrospective analysis for UPS, 2022-2026. same rules as before"),
+on the branch `claude/sharp-albattani-rdvlgi` as the coordinating session named it (its commit "Merge UPS 2018-2021 ..."); nothing else
+was merged in. A new session: the 2008-2021 outcomes and findings (`staging/retrospective/UPS/FINDINGS.md`, the `outcome.json` files,
+the hindsight part of `SERIES.md`) were not opened, and no 2026 analysis of UPS (`data/business_profiles.json`,
+`scripts/quality_classify.py`) was. The method is still r2, rule T and the engine frozen. Outputs go to `staging/retrospective/UPS/`.
+
+```bash
+python3 retro/tools/edgar.py index 1090727 <dir>
+python3 retro/tools/edgar.py fetch 1090727 <dir> --from 2021-12-01 --to 2026-11-30 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/ups/gen_ups_2226.py --filings <dir> --facts-in <2008-2021 sheet>   # -> retro/facts/UPS.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ups_2226.json                               # 406/406
+python3 retro/build_ups.py --weekly 2022-01-01 2026-11-27                                      # 256 dates, 2022-01-07 .. 2026-11-27
+for d in staging/retrospective/UPS/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/ups/controls_ups_2226.py; python3 retro/generators/ups/sens_ups_2226.py <scratch>
+python3 retro/tools/leak_scan.py UPS --from 2022-01-01; python3 retro/tools/forward_refs.py UPS --from 2022-01-01
+python3 -I retro/tools/selftext.py UPS --filings <dir> --from 2022-01-01 --allow "TNT Express"
+for c in 2022-02-01 2022-02-22 2023-01-31 2024-01-30 2024-02-21 2024-07-23 2025-01-30 2025-02-19 2025-07-29 2026-01-27 \
+         2026-02-17 2026-07-28 2026-10-27 2026-11-28; do python3 retro/tools/firewall.py $c UPS; done
+```
+
+**A full-data batch.** `www.sec.gov` served every document (50 filings of 2021-12 to 2026-11) to `edgar.py`'s plain client name (no
+contact address), and `efts.sec.gov` answered the same client for the four anachronism dates.
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases Q4 2021 to Q3 2026 (8-K exhibit 99.1
+and, to Q2 2026, the financial schedules of exhibit 99.2: the quarter's and the year's 'Selected Financial Data' and 'Selected Operating
+Data' tables, the adjusted income data rows and their footnotes, the non-GAAP reconciliations, the outlook paragraphs); the Q3 2026 8-K
+files the release alone (exhibit 99.1; its 8-K says the schedules were posted on the website), so that print is read from the release's
+own segment tables and reconciliations; Items 1, 1A, 5 and 7's overview, the statements of consolidated income and cash flows, the EPS
+note and the revenue disaggregation (FY2021: the segment note) of the FY2021-FY2025 10-Ks (Item 6 is "[Reserved]" in each, asserted).
+Every other 8-K of the range was read by its items and title and its text searched for a guide (officers, directors and their awards,
+the annual meeting votes, by-laws, the debt offerings of 2023, 2024, 2025 and 2026, the 2023 Teamsters contract presentation notice of
+2023-09-11, the Estafeta termination of 2025-09-18, the CFO change of 2024-05-06, whose release says "We affirm our full year guidance
+as previously shared in the last earnings call.", words, display only): none gives a fiscal-year figure. **Not read:** the 10-Qs, the
+proxy statements, the presentations and schedules posted on the website only (the Q3 2026 schedules among them), the March 2024 investor
+day (no 8-K carries it) and the conference calls. The source ids are `UP93`-`UP118`. Decided on 2026-11-30, before any 2022-2026 model
+was built or scored:
+
+- **Prints.** As in 2008-2021 (the release's own tables, each figure against the year-ago quarter as that release shows it; the adjusted
+  rows where the quarter's table prints them, the ACN rule; each print dated by its 8-K's acceptance, every one of the range before the open
+  on its release day). Every quarter of the range prints adjusted rows, titled 'As Adjusted Income Data (1):', 'As Adjusted Statement of
+  Income Data (1):' (Q4 2022) and from Q3 2024 'Non-GAAP Adjusted Income Data (1):' (matched case-insensitively). The items they exclude:
+  the pension mark-to-market gains (2021, 2022) and losses (2023, 2024), the transformation strategy costs (Transformation 2.0, Fit to
+  Serve, the network reconfiguration and Efficiency Reimagined), the UPS Freight divestiture gain (2021), the 2022 incentive compensation
+  design charge and MD-11 residual value charge, the 2023 one-time supervisor payment, goodwill and asset impairments (2023-2026), the
+  Coyote Logistics divestiture gain and the regulatory payments (2024), a multiemployer pension plan withdrawal (2024), a divestiture loss,
+  the reversal of an income tax valuation allowance (2025) and gains on sales of impaired aircraft parts (2026). The 2025 sale-leaseback gain
+  ($330 million, $0.30 a share) is not excluded by the company and stays in, as published. Each year-ago figure the models read equals the
+  earlier print's (asserted; the Q1 2025 air cargo recast changes none of them).
+- **Q3 2026: the release alone (new, `shares_note`).** Revenue is the sum of the three segment revenues the release prints ($22,853M
+  against $21,415M, +6.7%, as its headline states, asserted); U.S. Domestic Package average daily volume is the cost per piece
+  reconciliation's (15,621K against 16,150K, Q3 2025's own figure); International Package operating profit, operating profit, income before
+  income taxes and diluted EPS are the release's non-GAAP adjusted reconciliations' (GAAP beside them in the notes). The release prints no
+  share count, so the Q2 2026 print's 851M diluted shares stand, named in the model (display only: the engine's EPS checks; the Q3 2026
+  10-Q of 2026-11-05 was not read).
+- **History: five vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2021 10-K
+  (2022-02-22, before the open), the FY2022 10-K (2023-02-21), the FY2023 10-K (accepted after the close, 2024-02-21), the FY2024 10-K
+  (2025-02-19) and the FY2025 10-K (2026-02-17, during the session). Item 6 is reserved, so each takes the three years of its statement of
+  consolidated income (revenue) and its EPS note (the denominator for diluted earnings per share), the earlier years carried from the
+  latest earlier vintage; no 10-K of the range restates a year's revenue or shares (asserted). The company's adjusted diluted EPS comes from
+  each Q4 release (the 10-K's MD&A states it too, quoted): **2021 $12.13** (without the $3.272 billion mark-to-market gain and $334 million of
+  transformation and other costs, net of the UPS Freight divestiture gain; GAAP $14.68), **2022 $12.94** (without the $1.061 billion net
+  mark-to-market gain, the $505 million incentive compensation design charge, the $76 million MD-11 residual value charge and $178 million
+  of transformation and other costs; GAAP $13.20), **2023 $8.78** (without the $359 million mark-to-market loss, the $61 million one-time
+  compensation, $236 million of goodwill and asset impairments and $435 million of transformation and other costs; GAAP $7.80), **2024
+  $7.72** (without the transformation strategy costs, the Coyote gain, the regulatory items, impairments, the plan withdrawal and the $506
+  million after-tax mark-to-market loss; GAAP $6.75), **2025 $7.16** (without the transformation strategy costs, $156 million of impairments
+  after tax, the divestiture loss and the $109 million valuation allowance reversal; GAAP $6.56). The mark-to-market gains and losses stay
+  one-offs the company figure excludes (the 2010-2021 reading) and the transformation strategy costs a listed restructuring program (the
+  2018-2021 reading), though they recur in every year of the range. Each Q4 print carries its year until the 10-K (`fy_actual`; a weekly
+  date falls between each); each release prints the year before at the earlier figure (asserted), so no `prior_eps`. Segment revenue (U.S.
+  Domestic Package, International Package, Supply Chain Solutions) from each 10-K's revenue disaggregation, recast as each 10-K publishes
+  it (the 2024 move of U.S. air cargo into U.S. Domestic Package).
+- **Guides (new forms; decided here).** From 2022 the releases guide the fiscal year's consolidated revenue in dollars and its adjusted
+  operating margin, never EPS until the Q2 2026 release, each outlook headed "The company provides guidance on an adjusted (non-GAAP)
+  basis ..." (from 2025 "certain guidance on a non-GAAP adjusted basis"):
+  - **Revenue in dollars is BASE's forward revenue growth, read as growth on the last full year** (`guides` with `rev_guide_usd_b`, the
+    UNH, LLY, HON and MMM rule): FY2022 about $102B (+4.8% on FY21's $97.287B, four releases), FY2023 $97.0-99.4B, then about $97.0B, $93B
+    and $91.3-92.3B (-3.3% to -9.0% on FY22's $100.338B), FY2024 $92.0-94.5B, $93.0B, $91.1B (+1.1% to +3.9%, then +0.2%), FY2025 $89.0B
+    (-2.3%), FY2026 $89.7B, $91.2B, $92.6B (+1.2% to +4.4% on FY25's $88.661B). The Q2 2024 targets "Excludes the impacts of pending
+    disposition of Coyote and announced acquisition": used, as a guide that assumes no pending deal (the OKE pending-deal rule); the Q3 2024
+    guide excludes the completed Coyote while FY2023's base includes it (a seam, as published).
+  - **The operating margin is method r2's guided step** (the UPS 2018-2021 `margin_guides`): a point, a range's midpoint
+    (`op_margin_range`: 12.8-13.6%, 10.8-11.3%, 10.0-10.6%), or, for FY2026 from the Q2 2026 release, derived from guided adjusted operating
+    profit over guided revenue (`op_profit_b`, `revenue_b`: $8.65B on $91.2B = 9.48%, then $8.75B on $92.6B = 9.45%; the UNH 2008 rule),
+    from the vintage's last-year operating margin excluding the listed items. The Q4 2024 release's "operating margin to be approximately
+    10.8%" states no basis; the outlook it heads is "on a non-GAAP adjusted basis", so it is read as adjusted (the 2021 Q2 reading).
+  - **The 2025 guide ended (decided here).** The Q1 2025 release is "not providing any updates to its previously issued consolidated
+    full-year outlook" (words: the Q4 2024 guide stands); the Q2 2025 release says "the company is not providing revenue or operating profit
+    guidance", read as ending the year's guide (`withdrawn`, the 2020 encoding, which now also ends revenue and margin guides), so from
+    2025-07-29 BASE is the latest quarter's revenue growth and there is no margin step. The Q3 2025 release's fourth-quarter guide is
+    display only (summing quarters would be a new rule).
+  - **EPS.** No fiscal-year EPS guide for 2022-2025, so the last full year's adjusted EPS stands (the rollover rule; deriving EPS from the
+    revenue and margin guides would be a new rule). FY2026: "non-GAAP adjusted diluted EPS to approximately $7.22" (Q2 2026) and "of
+    approximately $7.28" (Q3 2026) are points (the 2014-2017 `point`); FY25's $7.16 stands before them.
+- **Unchanged:** the dividend is each vintage's declared rate ($1.52, $1.62, $1.63, $1.64, $1.64 a quarter; the FY2025 10-K's "the Board
+  approved a $1.64 per share dividend"), so the Q4 releases' declarations count from the 10-K (three weekly dates of 2022 keep $1.02 before
+  the 49% increase); the listing (no split or distribution in Yahoo's series to 2026-11-27, asserted); the signals and their rule-T
+  thresholds; UPS Freight (sold 2021-04-30), Coyote (sold 2024-09), MNX, Frigo-Trans, Andlauer and the other acquisitions in the figures as
+  published, pro forma unused.
+- **Durability: CYCLICAL to the FY2022 vintage, DURABLE from the FY2023 vintage (2024-02-21; decided here).** The FY2021-FY2022 10-Ks keep
+  "Our operations are subject to cyclicality affecting national and international economies in general, ..."; from the FY2023 10-K the
+  sentence reads "Our operations are subject to national and international economic factors, ..." and no sentence of the FY2023-FY2025
+  10-Ks uses the word cyclical (asserted). The kind follows each vintage's own words (the CB rule for CYCLICAL, the OKE and MMM rule for
+  DURABLE); it changes the class label only. Each vintage's overview sentence and risk factor heading are quoted.
+- **Themes: GENAI (live 2022-11-30) and GLP1 (2023-08-08) read as out of scope;** EV, CRYPTO, ECOMMERCE and the others as before. GENAI's
+  scope names software seats, IT services, BPO, professional information, search and education content, GLP1's snacks, beverages and
+  devices: none a carrier. The FY2023-FY2024 10-Ks' one AI sentence is a cybersecurity risk ("... the rapid evolution and increased
+  adoption of artificial intelligence technologies may intensify our cybersecurity risks."), the FY2025 10-K's is UPS's own use ("... we
+  are increasing our utilization of artificial intelligence ("AI") to optimize our operations, ..."), quoted (`ai_quote`, text only); no
+  10-K names a GLP-1 drug, crypto or blockchain (asserted, `theme_absent`). The FY2024-FY2025 10-Ks name "battery electric vehicles" only
+  among the low emission energy solutions UPS's operations need (`ev_quote` with `ev_lead`, text only). Each vintage's e-commerce words
+  and competition paragraph are quoted as before. The watch list stays empty and the theme slot at 2/4.
+- **The last date is 2026-11-27,** the Friday after Thanksgiving, an early close: the batch was built on 2026-11-30, after it (the NEM,
+  FANG, TRGP and OKE rule); 256 weekly dates, 2022-01-07 to 2026-11-27.
+- **Anachronism list:** "Fit to Serve" (2024-02-20), "Transformation 2.0" (2024-09-26), "Efficiency Reimagined" (2025-01-30) and "Ground
+  Saver" (2025-05-07) join `taxonomy_eras.json`, each the earliest file date on the first page of EDGAR full-text search results under CIK
+  1090727 (approximate); no model of any ticker contains them. ("Network of the Future" first appears in 2018 and was not added.)
+- **Builder changes** (`build_ups.py`, all inert on 2008-2021): `rev_guide_usd_b`, `op_margin_range`, the derived margin, withdrawals
+  that end revenue and margin guides, `shares_note`, the kind from each vintage, the GENAI and GLP1 readings (`ai_quote`) and the vintage's
+  EV reading (`ev_lead`); from FY2022 the EPS label, guide text and the outlook catalyst name the revenue and margin guides.
+
+Controls and checks (before any outcome):
+- **Regression:** the 2008-2021 rebuild is byte-identical (732 of 732 models); `gen_ups_2226.py` asserts every 2008-2021 fact unchanged.
+- **`retro_tool run` passes on all 256 dates, with no warning,** after one fix: the first run warned of "calendar year(s) 2024" on 100
+  dates of 2022-2023, a source's 'supports' text written by the generator that named the later 'Non-GAAP Adjusted' title "from Q3 2024"
+  (a forward reference in the builder's own words). The words were cut, the sheet regenerated and the 256 models rebuilt; no class moved.
+- **Controls** (`controls_ups_2226.py`, in memory): each print's revenue +10%, each vintage's last-year EPS and revenue, each Q4 print's
+  full-year EPS, each revenue guide +$1B, each margin guide +1 point (+$1B of guided operating profit for a derived one), each EPS point
+  +$0.10, the withdrawal dropped: 67 controls, none changes a model dated before its publication, all 67 change from the first weekly
+  date on or after it.
+- **Leak scan:** 0 hits in 106,739 (model, later token) pairs; positive control 256 of 256. **Forward references:** 0 in 88 facts.
+  **Self-text scan:** 1,203 tokens, 3 misses, all benign: the 2013 clause the FY2021-FY2022 vintages carry from the Q4 2013 release
+  ("TNT Express", `UP48`, public 2014-01-31, whose filing is not in this batch's download; allowed with `--allow "TNT Express"` as in
+  2018-2021) and Q3 2026's computed revenue ($22,853M, the segment sum, in no filing by construction).
+- **Firewall:** FIREWALL_PENDING
+
+Seen in the build (method behaviour, not tuned). The window is UPS's own ten years (median 17.7-18.4x in 2022 falling to 15.9-16.5x
+in 2026):
+- **CHEAP 101, RICH 101, FAIR 54 of 256 dates;** tiers BUY 125, WATCHLIST 66, AVOID 42, ACCUMULATE 23. 2022: CHEAP 47, FAIR 3, RICH 2
+  (January, on FY20's $8.23 at 26x before the Q4 2021 print); 2023: CHEAP 21, RICH 23, FAIR 8 (FY22's $12.94 at 10-15x against a 17x
+  median, with BASE turning from +4.8% to -3% to -9% on the cut revenue guides); 2024: RICH 42, FAIR 10 (FY23's $8.78 at 14-18x); 2025:
+  CHEAP 33, FAIR 19 (FY24's $7.72 at 11-16x); 2026: RICH 34, FAIR 14 (FY25's $7.16 and the $7.22-7.28 points at 13-17x, against a
+  16x median and BASE of +1% to +4%).
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed; `sens_ups_2226.py`; no outcome consulted):
+- **every data signal at its XBULL value: 104 classes** (RICH to CHEAP 37, RICH to FAIR 36, FAIR to CHEAP 31), no tier; **at BEAR:
+  90 classes** (FAIR to RICH 52, CHEAP to RICH 35, CHEAP to FAIR 3), no tier;
+- **2021-2025 at GAAP** (14.68, 13.20, 7.80, 6.75, 6.56: the mark-to-market gains and losses and every listed item read as recurring):
+  **75 classes** (CHEAP to FAIR 33, FAIR to RICH 31, RICH to FAIR 7, FAIR to CHEAP 3, RICH to CHEAP 1), 98 tiers, 2022-02-02 to
+  2026-03-27: the largest EPS call;
+- **the margin step from the last full year's GAAP margin** (13.17%, 13.05%, 10.05%, 9.30%, 8.87%): 55 classes (RICH to FAIR 31, FAIR to
+  CHEAP 15, RICH to CHEAP 9), 54 tiers; **no margin step:** 54 classes (RICH to CHEAP 19, RICH to FAIR 16, FAIR to CHEAP 10, CHEAP to
+  FAIR 7, FAIR to RICH 2), 20 tiers;
+- **a five-year P/E window:** 53 classes (CHEAP to RICH 25, FAIR to RICH 17, FAIR to CHEAP 9, CHEAP to FAIR 2), 39 tiers;
+- **the transformation strategy costs read as recurring** (2018-2025 less their after-tax $0.31, $0.23, $0.31, $0.28, $0.15, $0.39,
+  $0.29, $0.53 a share): 30 classes, 44 tiers;
+- **no revenue guide** (BASE on the latest quarter's revenue growth): 19 classes, 19 tiers;
+- **the prints as reported** (no adjusted rows): 14 classes, no tier;
+- **BASE on U.S. domestic volume growth** where no revenue guide stands: 6 classes; **the Q2 2025 statement not read as a withdrawal**
+  (the Q4 2024 guide stands to the Q4 2025 print): 4 classes (FAIR to CHEAP, 2025-10-29 to 2026-01-02), 9 tiers;
+- **the FY2026 EPS points unused** (FY25's $7.16 stands): 0 classes; **CYCLICAL kept from FY2023:** 0 classes (the label only).
+The classes rest above all on the frozen signals (90-104 classes at BEAR or XBULL), on the EPS basis (the company's adjusted figures
+against GAAP, 75), on the margin guides as a guided step (54-55) and on the window's length (53).
+
+Judgement calls that could carry hindsight:
+- the company's adjusted EPS every year (the ACN rule), with the mark-to-market gains and losses and the transformation strategy costs
+  read as one-offs though both recur through the range (GAAP for 2021-2025 moves 75 classes, the batch's largest call; the transformation
+  costs as recurring 30);
+- the revenue guides in dollars as BASE and the margin guides as the guided step (no margin step moves 54 classes), the Q4 2024 margin's
+  unstated basis read as adjusted, the FY2026 margin derived from guided operating profit and revenue, and the Q2 2024 targets used though
+  they exclude the pending Coyote sale and an acquisition;
+- the Q2 2025 statement read as ending the 2025 guide (4 classes if it is not);
+- the kind switched to DURABLE from the FY2023 vintage on the 10-Ks' own words (label only);
+- the Q3 2026 print from the release alone, its share count carried (display only);
+- the frozen signals and window, chosen by builders who know the later years;
+- GENAI, GLP1, EV and ECOMMERCE out of scope for a carrier whose 10-Ks name AI, electric vehicles and e-commerce companies (text only);
+- the parts of the filings listed as not read.
+
+The hindsight results for 2022-2026 are in `staging/retrospective/UPS/FINDINGS.md`, "UPS 2022-2026 (hindsight)": hypotheses, never inputs.
+
 ## HON (Honeywell International Inc.): the forty-third ticker, in staging, 2008-2009
 
 The HON series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
