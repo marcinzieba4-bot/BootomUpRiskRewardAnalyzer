@@ -86,3 +86,43 @@ Hypotheses (hindsight; to be tested on other tickers and periods, never folded b
 - **What carries the classes:** the ten-year window (a five-year one moves 114 classes), the signals (64 at BEAR), FY2012's adjusted
   EPS (33, all 2013). FY2012 at GAAP $3.89 would have made 23 of the FAIR dates RICH (which held on 2013's weak returns) and 10 CHEAP
   dates FAIR; the adjusted figure was decided before scoring, and the comparison is hindsight.
+
+## 2014-2017 (hindsight)
+
+Labels, never inputs: computed after the 209 models, their validation, the README section and the firewall were committed and pushed,
+from the `outcome.json` files (`python3 retro/generators/axp/findings_tables_1417.py`). Written in the session that built 2014-2017,
+which did not open the 2008-2013 outcomes or findings above. Hypotheses only: nothing here may feed a model, a rule or a later batch.
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| 2014 (FY12's $4.40, then FY13's $4.91) | 52 | -25.6% | -38.4% to -16.6% | 0 | 0 | -24.2% | 49 of 52 |
+| 2015 (FY14's $5.56, then the FY2015 range from 2015-10-22) | 53 | +8.7% | -17.9% to +50.6% | 10 | 10 | -7.2% | 36 of 53 |
+| 2016 (the FY2016 ranges from 2016-01-22) | 52 | +62.0% | +25.5% to +90.6% | 50 | 52 | +47.7% | 32 of 52 |
+| 2017 (the FY2017 ranges from 2017-01-20) | 52 | +40.8% | +25.5% to +58.8% | 40 | 52 | +29.0% | 0 of 52 |
+| class CHEAP | 31 | +66.7% | +53.8% to +90.6% | 31 | 31 | +51.0% | 31 of 31 |
+| class FAIR | 67 | +14.7% | -35.5% to +62.5% | 24 | 24 | -1.8% | 34 of 67 |
+| class RICH | 111 | +26.6% | -38.4% to +60.1% | 45 | 59 | +17.1% | 52 of 111 |
+| tier BUY | 9 | +81.6% | +58.9% to +90.6% | 9 | 9 | +58.4% | 9 of 9 |
+| tier ACCUMULATE | 36 | +62.0% | +50.6% to +78.1% | 36 | 36 | +47.4% | 24 of 36 |
+| tier WATCHLIST | 60 | +14.6% | -6.9% to +60.1% | 18 | 20 | -2.0% | 32 of 60 |
+| tier AVOID | 104 | -17.0% | -38.4% to +58.8% | 37 | 49 | -12.9% | 52 of 104 |
+| all | 209 | +30.1% | -38.4% to +90.6% | 100 | 114 | +17.1% | 117 of 209 |
+
+3-year and scenario view, and class medians:
+
+    3y (209 dates): median +28.1%, beat SPY 79; 2-yr scenario landing: BEAR 6, BASE 99, BULL 104, XBULL 0
+    CHEAP 2y excess median +29.5pp 3y median +93.0%
+    FAIR 2y excess median -10.6pp 3y median +39.1%
+    RICH 2y excess median +4.2pp 3y median +13.8%
+
+What the outcomes suggest (hypotheses):
+- **The 31 CHEAP dates (2016, at 9.5x-11.9x the FY2016 EPS ranges) all cleared the 15%/yr hurdle and beat SPY**, median +66.7% over two
+  years; the 9 BUY dates did best (+81.6%). The low multiple on the guided year was the signal that worked in this batch.
+- **RICH did not mean poor returns here.** RICH 2014 lost (median -25.6% for the year's dates, the Costco loss and the stronger dollar
+  ahead), but RICH 2017 (all 52 dates, 13x-17x against a 13.4x-13.8x median) returned +40.8% and beat SPY on every date: the ten-year
+  window's median had fallen with 2004-2007's multiples leaving it, so a price near or just above it read RICH while earnings resumed growth.
+  The call was held on 0 of 52 2017 dates.
+- **FAIR 2015 was mixed** (+14.7% median for class FAIR; 24 of 67 cleared the hurdle), the price drifting lower into the 2016 trough.
+- Which of these rest on the judgement calls: the CHEAP 2016 calls move with the signals at BEAR (21 CHEAP to RICH) and the guide reading
+  (6 CHEAP to FAIR with no EPS guide); of the RICH 2017 calls only some early-2017 dates move, with the signals at XBULL (to 2017-04-13). The adjusted-EPS readings
+  move at most 3 classes, so they do not explain the results.

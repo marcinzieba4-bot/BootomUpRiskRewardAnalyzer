@@ -35,9 +35,15 @@ Yahoo factor it does not know.
 10-Ks), FY2012 at the Q4 2012 release's EPS excluding its listed one-offs ($4.40; the ACN rule) in every vintage that holds the year,
 no guide in numbers in any filing (FY2010-FY2013: the last full year stands), dividends $0.20 (2012-03-26) and $0.23 (2013-04-30).
 
+2014-2017 (retro/README.md, "AXP 2014-2017", facts from retro/generators/axp/gen_axp_1417.py): four more vintages (the FY2013-FY2016
+10-Ks), FY2013, FY2015 and FY2016 at the Q4 releases' EPS excluding their listed one-offs ($4.91, $5.38, $5.93; the ACN rule) in every
+vintage that holds the year, FY2014 GAAP; the EPS ranges of the Q3 2015 to Q3 2017 releases (for 2016 the range excluding the
+restructuring charges where a release gives it beside the GAAP one: 'basis'); dividends $0.26 to $0.35; ECOMMERCE, STREAMING and
+ENERGY_TRANSITION read as out of scope, each live theme quoted with the vintage's own 10-K words ('theme_words').
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted after the close and is dated the next trading day; on
-a Friday (Q1 2008, Q1-Q3 2009, Q4 2009, Q1-Q3 2010, Q4 2011, Q4 2012) that day is the week's date and the print, public before its open, meets its close (the AVGO, CRM and
+is the first trading day after it. Every earnings 8-K of 2007-2017 was accepted after the close and is dated the next trading day; on
+a Friday (Q1 2008, Q1-Q3 2009, Q4 2009, Q1-Q3 2010, Q4 2011, Q4 2012, Q4 2013, Q1 2015, Q4 2015, Q4 2016) that day is the week's date and the print, public before its open, meets its close (the AVGO, CRM and
 SCHW rule).
 
 Output goes to staging/retrospective/AXP until the series is added to the archive (--out archive/retrospective/AXP).
@@ -65,6 +71,9 @@ FACTS = os.path.join(HERE, "facts", "AXP.json")
 ENGINE = os.path.join(HERE, "templates", "axp_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "AXP")
 SYMBOL = "AXP"
+# the live themes read as out of scope for a card issuer and network (OFFSHORE and CLOUD from 2008-2013, the other three from 2014-2017,
+# each on the 10-K's own words from the FY2013 vintage: 'theme_words'); any other needs an encoding
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 # Yahoo's factors from 1998 on (the P/E window's reach): the 3:1 split and the Ameriprise spin-off; any other needs an encoding
 YAHOO_FACTORS = {"2000-05-11": 3.0, "2005-10-03": 1.1425}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -159,8 +168,9 @@ def build(as_of, facts, raw, spx, engine, out):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the AXP builder has no encoding for {kind}; decide one first")
     live = sorted(k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    if live not in (["OFFSHORE"], ["CLOUD", "OFFSHORE"]):
-        sys.exit(f"{as_of}: live themes {live}: the AXP builder reads only OFFSHORE and CLOUD (out of scope); decide the others first")
+    if "OFFSHORE" not in live or not set(live) <= READ_THEMES:
+        sys.exit(f"{as_of}: live themes {live}: the AXP builder reads only {', '.join(sorted(READ_THEMES))} (out of scope); decide the "
+                 "others first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -217,6 +227,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if g and g["kind"] == "eps_range":
         eps_now = (g["eps_lo"] + g["eps_hi"]) / 2
         eps_label = f"{fy_e} ${money(g['eps_lo'])}-{money(g['eps_hi'])} EPS range midpoint ({g['source']})"
+        if g.get("basis"):              # (AXP 2014-2017) a range given beside a GAAP one
+            eps_label = f"{fy_e} ${money(g['eps_lo'])}-{money(g['eps_hi'])} EPS range midpoint, {g['basis']} ({g['source']})"
         guide_src = g["source"]
     elif g and g["kind"] == "eps_growth":
         assert cur_fy - 1 in eps_hist, (as_of, "an EPS growth guide needs the prior year's EPS in the history")
@@ -297,9 +309,17 @@ def build(as_of, facts, raw, spx, engine, out):
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(themes))
         head_why = why.split("; no theme in taxonomy_eras.json is live")[0]
         assert head_why != why, (as_of, "the vintage's why lost its theme clause")
-        why = (head_why + "; no disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of the live "
-               f"themes, {scopes}: none names card payments, and no 10-K names cloud or offshore delivery), so the watch list is "
-               "empty and these words stay here (the PEP obesity rule)")
+        if h.get("theme_words"):     # (AXP 2014-2017) each live theme on the vintage's own 10-K words
+            tw = h["theme_words"]
+            assert all(k in tw for _, k, _ in themes), (as_of, "a live theme without the vintage's words")
+            words = "; ".join(f"{k}: {tw[k]}" for _, k, _ in themes)
+            why = (head_why + "; no disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of the "
+                   f"live themes, {scopes}: none names card payments; {words}), so the watch list is empty and these words stay here "
+                   "(the PEP obesity rule)")
+        else:
+            why = (head_why + "; no disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of the "
+                   f"live themes, {scopes}: none names card payments, and no 10-K names cloud or offshore delivery), so the watch list "
+                   "is empty and these words stay here (the PEP obesity rule)")
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
     same_day = [p for p in prints if p["published"] == as_of]
