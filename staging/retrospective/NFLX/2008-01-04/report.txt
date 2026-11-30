@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  NFLX  ·  Netflix, Inc.  ·  $24.61  ·  RETROSPECTIVE as of 2008-01-04
+  Signal: ◉ BUY   Ratio B: 0.38x   Adj gap: -0.66  [OVERVALUED]
+  Point-in-time: 5 sources, latest published 2008-01-04; latest print Q3 2007 (Oct 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2007E revenue, USD bn  →  FY2009E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2007E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenues         $  1.20  $ 1.20  $ 1.20    +0.00    +0.00
+    +46.1% revenue in FY06
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  1.20  $ 1.20  $ 1.20    +0.00    +0.00
+  FY2007E = FY06 $0.997B × (1 + 20.7%: FY07 revenue guide midpoint ($1.2-1.205B, Q3 2007 release)); split pro rata to FY06 revenues (FY2006 10-K: one line, subscription), growth on the year before
+  Q3 2007 (Oct 22): revenue $0.294B +14.9% YoY (-3.2% QoQ); subscribers 7.028M +24.1%; churn 4.2% (+0bp); SAC $37.91 -16.4%;
+  gross margin 33.85% (-410.6bp); operating margin 7.33% (+66.8bp); EPS $0.23 vs $0.18
+  Revenue: revenues $294.0M vs $255.9M a year earlier, $303.7M the quarter before (the release's statement of operations); subscribers 7.028M at the quarter end vs 5.662M a year earlier; churn 4.2% vs 4.2%; subscriber acquisition cost $37.91 vs $45.32 (the release's other data); GAAP diluted EPS $0.23 vs $0.18; the release's non-GAAP net income excludes stock-based compensation, which recurs, so GAAP is used; diluted shares 68.1M; repurchases of common stock $35.3M in the quarter (the release's cash flow statement)
+  Q4 2007 outlook: Q4 2007 revenue $297-302M ('Revenue of $297 million to $302 million, up from $277 million to $287 million') against Q4 2006's $277.2M: +7.1% to +8.9% YoY; display only: Ending subscribers of 7.3 million to 7.5 million, up from 6.8 million to 7.3 million; GAAP EPS of $0.09 to $0.16 per diluted share, up from ($0.01) to $0.06 per diluted share (the quarter's EPS, display only); FY07 guide (Q3 2007 release): EPS $0.83-0.90 (Q3 2007 release: GAAP diluted EPS); revenue $1.2-1.205B (Q3 2007 release; the segment bridge only); Ending subscribers of 7.3 million to 7.5 million, up from 6.8 million to 7.3 million; GAAP net income of $57.2 million to $62.2 million, up from $42.4 million to $52.4 million; no margin guide
+
+  FY2007E EPS check:  $1.200B × 8.1% pre-tax × (1−38.9%) ÷ 0.068B  =  $0.87  (FY2007E EPS, guide midpoint ($0.83-0.90, Q3 2007 release))
+  FY2009E BEAR check: $1.200B × 8.1% ÷ 0.068B  =  $0.87  (scenario $0.86)
+  FY2009E BULL check: $1.200B × 8.5% ÷ 0.068B  =  $0.91  (scenario $1.01)
+  Every 1pp of pre-tax margin ≈ $0.108 EPS ≈ $3.09/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscriber growth                     +29.0%    ≥51.0%    ≥74.0%   ≥173.0%    +24.1%  ⚠ BEAR  █░░░
+  Churn change                         +20.0bp  ≤-10.0bp  ≤-40.0bp  ≤-150.0bp    +0.0bp  ⚠ BEAR  █░░░
+  Gross margin change                 -860.0bp  ≥-210.0bp  ≥440.0bp  ≥2030.0bp  -410.6bp  ⚠ BEAR  █░░░
+  Subscriber acquisition cost           +26.0%    ≤13.0%     ≤0.0%   ≤-55.0%    -16.4%  ▲ BULL  ███░
+  Operating margin change             -3310.0bp  ≥-340.0bp  ≥2630.0bp  ≥43910.0bp   +66.8bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   2.39 / 4.00  (back-solved from $24.61 + 15% hurdle)
+  SCA adjustment:    +0.13  ·  EPP-distance adj +0.00  →  Adj composite 1.73  →  Gap -0.66  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY06 revenues +46.1%, subscribers +51.1%, gross margin 37.1%; Q3 subscribers 7.03M +24.1% YoY, churn 4.2%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 28.5x FY07E vs a 28.7x 2.0-yr median (48th percentile of its own range)  (+0.03 × 25%  =  +0.007)
+    ·  Growth vs own history: Q4 2007 revenue guide (Q3 2007 release) +7.1-8.9%; no revenue change in the history (FY06 only) to compare it with  (+0.00 × 20%  =  +0.000)
+    +  Cash, cash equivalents and short-term investments $0.386B (Q3 2007), no notes or bank borrowings, FY06 free cash flow $0.062B (net cash provided by operating activities $247.9M less net cash used in investing activities $185.9M excluding purchases and sales of short-term investments (the company's definition)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscriber growth                     +24.1%    +29.0%   +4.9%  Net additions slow: fewer sign-ups or…
+  Churn change                          +0.0bp   +20.0bp  +20.0bp  More subscribers cancel each month: c…
+  Gross margin change                 -410.6bp  -860.0bp  -449.4bp  Content and postage costs outgrow sub…
+  Subscriber acquisition cost           -16.4%    +26.0%  +42.4%  Each gross addition costs more marketing
+  Operating margin change              +66.8bp  -3310.0bp  -3376.8bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$22.81  (model)  /  $19.52 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: revenue went from +26.9% (Q2 2007) to +14.9% YoY (Q3 2007), -3.2% on the quarter before;
+  the bear case needs subscriber growth (+24.1% YoY now) and the operating
+  margin (+66.8bp now) giving way. A subscription slowdown shows up in churn and subscriber acquisition cost
+  first, then in subscriber growth and revenue a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.86  (FY2007E EPS, guide midpoint ($0.83-0.90, Q3 2007 release))
+  Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 2006 26.2x, 2007 18.6x, 2008 28.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $22.49/share
+  Current $24.61 vs Updated EPP $22.49:  +9%  moderate distance to floor
+  Bear $19.52 vs Updated EPP $22.49:  -13%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscriber growth                             51.0      +26.9   BASE floor (vs +24 now)
+  Churn change                                 -10.0      -10.0   BASE floor (vs +0 now)
+  Gross margin change                         -210.0     +200.6   BASE floor (vs -411 now)
+  Subscriber acquisition cost                   13.0      +29.4   BASE floor (vs -16 now)
+  Operating margin change                     -340.0     -406.8   BASE floor (vs +67 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.86 × (1+6.0%)² = $0.97
+  At 28x P/E (conservative):  $27.21/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $27.21  (▲2.60 from $24.61)
+  Conservative total return:  +11% over 2yr  = +5%/yr
+
+  At 28.5x the multiple is already near its 28x median, so the conservative
+  case is a growth question: breakeven at 28x needs FY2009E EPS of $0.88,
+  i.e. 0.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $15.62  –  $29.14  (at 66th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         45% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.00
+  1-sigma range (1yr):  $13.61  –  $35.61  ($24.61 ± 45%)
+  2-sigma range (1yr):  $2.61  –  $46.61
+  ────────────────────────────────────────────────────────────
+  Bear $19.52 requires:  ~0.5σ price move  (within normal vol range)
+  A subscription rental service priced on its growth: the stock is +53% off its July
+  low (52 weeks) while revenue went from +26.9% (Q2 2007) to +14.9% YoY (Q3 2007), -3.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.86   22.7x  $  19.52    44.8%     11.3%   +33.5pp  Flat EPS (no EPS change in FY06-FY06 to measure: the 0% cap); P/E to its 10th pct
+  BASE        1.01   28.7x  $  28.99    41.2%     39.4%    +1.8pp  EPS +8.0%/yr (Q4 2007 guide YoY + margin + buyback); P/E at its 2.0-yr median
+  BULL        1.01   37.5x  $  37.88    11.8%     41.4%   -29.6pp  EPS +8.0%/yr (no FY06-FY06 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       1.01   40.3x  $  40.70     2.2%      7.8%    -5.6pp  EPS +8.0%/yr (no 2-yr run in FY06-FY06: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $26.06  /  Market EV: $32.52  /  Current: $24.61
+  Conservative EV (2yr, ④): $27.21 + $0.00 divs = $27.21 total value
+  Downside (→ Bear $19.52): 20.7%   Upside (→ Bull $37.88): 53.9%   Ratio B 0.38x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $24.61 the market needs $32.55 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.39 against a model
+  read of 1.73: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.38x      +9%    -0.66  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.16x      +9%    +0.04  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.65x      +9%    -1.59  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.31x      +9%    -0.56  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.47x      +9%    -0.77  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.38x      +9%    -0.36  MODESTLY OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.38x      -2%    -0.46  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.38x      +9%    -0.34  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2007 print (January) — revenue against the Q4 2007 revenue guide (Q3 2007 release): +7.1-8.9% YoY
+  (2) Churn — 4.2% a month in Q3 2007 (+0bp YoY): cancellations move before subscriber growth does
+  (3) The FY07 EPS guide — $0.83-0.90 GAAP (Q3 2007 release)
+  (4) Subscriber acquisition cost — $37.91 per gross addition in Q3 2007 (-16.4% YoY): what each new subscriber costs in marketing
+  (5) Capital structure at 28x — no share repurchase in the FY2006 10-K; no dividend
+  ◉ BUY  |  EPP floor $22.49  |  ADD below ~$24.64  |  TRIM above $37.88
+════════════════════════════════════════════════════════════════════════
+
