@@ -49,6 +49,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 CHTR         # the CHTR gate, and from 2019-02-01 its models (retro/README.md, "CHTR 2008-2009" to "CHTR 2018-2021")
     python3 retro/tools/firewall.py 2009-01-01 UPS          # the UPS series (United Parcel Service, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2013-01-01 FANG         # the FANG gate, and from 2014-02-21 its models (retro/README.md, "FANG 2008-2009", "FANG 2014-2017", "FANG 2018-2021", "FANG 2022-2026")
+    python3 retro/tools/firewall.py 2013-01-01 META         # the META series (Facebook, Inc., FB) in staging/retrospective (from the 2012 listing)
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -214,7 +215,11 @@ a quarter's sales note for every guided year, a planted margin basis on the full
 a later dividend declared in its own 8-K, then (MMM 2014-2017) a planted reading of the later themes on the vintage and a later EPS point
 and local-currency point for every guided year, then (MMM 2018-2021) planted EV and CRYPTO readings, a planted restatement of the year
 before on the full-year actuals, and a later withdrawal and next-quarter local-currency range for every guided year; a CLOUD event
-from a later 10-K, as for every live theme), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
+from a later 10-K, as for every live theme); META: a print whose revenue, margins, opex gap, monthly active users, quarter EPS, cash,
+notes and raw figures are absurd, with absurd full-year actuals for the year after the latest vintage (or Q4 print) before CUTOFF, a
+later Q4 print whose full-year actuals exclude its own year, and a later vintage of the other kind excluding a year with planted texts,
+figures, groups, outlook words, exchange, symbol and window start (the guide, dividend, listing, split and company name every fact
+sheet with those lists gets, too), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
@@ -256,7 +261,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "TRGP": "staging/retrospective/TRGP", "OKE": "staging/retrospective/OKE", "UPS": "staging/retrospective/UPS",
           "HON": "staging/retrospective/HON",
           "WM": "staging/retrospective/WM",
-          "MMM": "staging/retrospective/MMM"}[TICKER]
+          "MMM": "staging/retrospective/MMM",
+          "META": "staging/retrospective/META"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
 # absurd values for every field the builder reads from a print
@@ -471,6 +477,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                       raw=dict(sales_k=1, sales_prior_k=99, sales_prev_q_k=99, gross_profit_k=1, gross_profit_prior_k=1, rd_k=99,
                                rd_prior_k=1, sm_k=99, sm_prior_k=1, ga_k=99, ga_prior_k=1, op_income_k=-99, op_income_prior_k=99,
                                receivables_k=99, receivables_prior_k=1)),
+         "META": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
+                      sales_pct=-60.0, seq_pct=-60.0, gross_margin=1.0, gross_margin_bp=-999.0, op_margin=-50.0, op_margin_bp=-999.0,
+                      opex_pct=99.0, opex_gap_pp=99.0, mau_b=0.01, mau_pct=-60.0, mau_note="PLANTED", eps_q=0.01, eps_q_prior=9.99,
+                      diluted_shares_m=1.0, cash_b=99.0, debt_note="PLANTED", sales_note="PLANTED", eps_note="PLANTED",
+                      shares_note="PLANTED", next_print="PLANTED", cash_return_text="PLANTED", note="PLANTED", role=None,
+                      raw=dict(sales_m=1, sales_prior_m=99, sales_prev_q_m=99, cost_m=1, cost_prior_m=1, rd_m=99, rd_prior_m=1, sm_m=99,
+                               sm_prior_m=1, ga_m=99, ga_prior_m=1, op_income_m=-99, op_income_prior_m=99)),
          "MU": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
                     sales_pct=-60.0, seq_pct=-60.0, gross_margin=1.0, gross_margin_bp=-999.0, op_margin=-50.0, op_margin_bp=-999.0,
                     opex_pct=99.0, opex_gap_pp=99.0, inventory_b=99.0, inventory_pct=99.0, inventory_gap_pp=99.0, eps_q=0.01,
@@ -1183,6 +1196,30 @@ try:
                  groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02", outlook_words="PLANTED")
         # (GOOG 2014-2017) every per-share figure of the later vintage on a planted share basis before every split
         v["share_basis"] = {y: "1990-01-01" for y in v["eps_normalized"]}
+    if TICKER == "META":   # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
+                           # CUTOFF, a later Q4 print whose full-year actuals exclude its own year (FY2012's encoding), and a later
+                           # vintage excluding a year with planted texts, figures, outlook words, exchange, symbol and window start
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        rep_y = {int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]}
+        rep_y |= {p["fy_actual"]["fy"] for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff}
+        y0 = max(rep_y) + 1
+        fa = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "eps_gaap": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+              "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
+              "pretax_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED"}
+        last["fy_actual"] = fa
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
+        q4["fy_actual"] = {**fa, "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
+        f["prints"].append(q4)
+        v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
+        v.update(normalization="PLANTED", business_line="PLANTED", prev_fy_op_margin=-99.0, prev_fy_op_margin_note="PLANTED",
+                 prev_fy_pretax_margin=-99.0, prev_fy_pretax_margin_note="PLANTED", prev_fy_gross_margin=1.0,
+                 prev_fy_sales_growth=-99.0, tax_rate=0.99, tax_note="PLANTED", fcf_b=-99.0, fcf_note="PLANTED", cash_b=99.0,
+                 dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
+                 groups_basis="PLANTED", exchange="PLANTED", listed_symbol="PLANTED", pe_window_start="1990-01-02",
+                 outlook_words="PLANTED", kind="CYCLICAL", fy_label="FY99")
+        v["revenue_usd_b"] = {**v["revenue_usd_b"], "2098": 0.01}
+        v["diluted_shares_m"] = {**v["diluted_shares_m"], "2098": 1.0}
     if TICKER == "JPM":    # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later 10-Q restatement of the last
                            # print before CUTOFF with absurd figures (a real one public before CUTOFF stays), and a later vintage

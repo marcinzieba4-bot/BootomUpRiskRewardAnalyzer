@@ -2607,6 +2607,26 @@
     "first_seen": "2024-02-27",
     "approx": true,
     "note": "the name of 3M's later health care spin-off (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: the 8-K 0001140361-24-009810 filed 2024-02-27; not read beyond the search result"
+   },
+   {
+    "term": "WhatsApp",
+    "first_seen": "2014-02-20",
+    "note": "the messaging app Facebook agreed to acquire in 2014; first in a Facebook filing in the 8-K of 2014-02-19 (accepted 16:59 ET, after the close), EDGAR full-text search"
+   },
+   {
+    "term": "Oculus",
+    "first_seen": "2014-03-26",
+    "note": "the virtual reality company Facebook agreed to acquire in 2014; first in a Facebook filing in the 8-K of 2014-03-25 (accepted 18:29 ET, after the close), EDGAR full-text search"
+   },
+   {
+    "term": "Reality Labs",
+    "first_seen": "2021-01-28",
+    "note": "Facebook's AR/VR organization (Facebook Reality Labs); first in a Facebook filing in the FY2020 10-K (accepted 2021-01-27 21:13 ET, after the close), EDGAR full-text search"
+   },
+   {
+    "term": "Meta Platforms",
+    "first_seen": "2021-10-29",
+    "note": "the name Facebook, Inc. took in 2021; first in a Facebook filing in the 8-K of 2021-10-28 (accepted 17:23 ET, after the close), EDGAR full-text search"
    }
   ]
  }
