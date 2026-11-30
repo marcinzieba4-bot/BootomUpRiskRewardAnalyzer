@@ -36269,6 +36269,192 @@ Judgement calls that could carry hindsight:
 
 The hindsight results for 2018-2021 are in `staging/retrospective/MMM/FINDINGS.md`, "MMM 2018-2021 (hindsight)": hypotheses, never inputs.
 
+## PYPL (PayPal Holdings, Inc.): the forty-seventh ticker, in staging, built from 2016-01-29 (to 2017-12-29 so far)
+
+The PYPL series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/PYPL.json`, generated from the filings by `retro/generators/pypl/gen_pypl.py`), builder (`retro/build_pypl.py`, the FANG
+new-listing builder with a gate, PayPal's guides and the AVGO under-a-year market statistics) and engine
+(`retro/templates/pypl_engine.py.tmpl`, the FANG engine with digital payments signals). The method is still r2. No fact, parameter,
+outcome or finding of another ticker enters a PYPL model (V, the other payments company, lent only its precedents for GAAP EPS against
+non-GAAP figures that remove recurring items); the live `pypl_signal_model.py` at the repository root, any PYPL profile in
+`data/business_profiles.json` and `scripts/quality_classify.py` are 2026 analyses and were not read. Outputs go to
+`staging/retrospective/PYPL/`.
+
+```bash
+python3 retro/tools/edgar.py index 1633917 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1633917 <dir> --from 2015-06-01 --to 2018-02-28 --forms 10-K 10-Q 8-K 10-12B/A
+python3 -I retro/generators/pypl/gen_pypl.py --filings <dir>                # retro/facts/PYPL.json and <dir>/checklist_pypl.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_pypl.json                # 251/251
+python3 retro/build_pypl.py --weekly 2008-01-01 2015-12-31                  # 418 dates, every one refused with its reason
+python3 retro/build_pypl.py --weekly 2016-01-01 2017-12-29                  # 3 refused, 101 built (2016-01-29 .. 2017-12-29)
+python3 retro/build_pypl.py --gate-md                                       # staging/retrospective/PYPL/GATE.md: 522 dates, 421 refused
+for d in staging/retrospective/PYPL/20*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series PYPL
+python3 retro/generators/pypl/controls_pypl.py                              # 25 controls
+python3 retro/generators/pypl/sens_pypl.py <scratch>                        # the sensitivity below
+for c in 2015-07-01 2016-01-25 2016-02-12 2016-04-28 2016-07-22 2016-10-21 2017-01-20 2017-02-09 2017-04-27 2017-07-27 2017-10-20 \
+         2017-12-30; do python3 retro/tools/firewall.py $c PYPL; done
+```
+
+**What the owner asked for and what could be built.** On 2026-11-30 the coordinating session asked, for the owner, for PYPL 2008-2017 on
+the same rules. Under method r2 **the first date that can be built is 2016-01-29**; this batch builds the 101 weekly dates to 2017-12-29.
+The 421 earlier weekly dates (2008-01-04 to 2016-01-22) are refused, each with its reason in `GATE.md`; nothing was invented to fill them
+(the CTVA, KMI, LYB and TRGP precedents):
+
+- **2008-01-04 to 2015-07-17 (394 dates): no PYPL share.** PayPal Holdings, Inc. was incorporated in January 2015 and became an independent
+  company on 2015-07-17, when eBay Inc. distributed its shares; "PayPal’s common stock began “regular way” trading under the ticker symbol
+  “PYPL” on The NASDAQ Stock Market on July 20, 2015." (FY2015 10-K). Yahoo's PYPL series starts on 2015-07-06 with the when-issued
+  days, which are not read (the CTVA rule; two weekly dates, 2015-07-10 and 2015-07-17). Before them PayPal was eBay's payments business:
+  eBay's prices, and PayPal's figures as part of eBay, are never substituted for a stock price (the CTVA and KMI rule). Before the Form 10's
+  final amendment (2015-06-26, dated 2015-06-29) the sheet holds no PayPal filing at all.
+- **2015-07-24 to 2016-01-22 (27 dates): no full year of PayPal's own EPS.** The Form 10 prints combined statements: "Historical basic and
+  diluted earnings per share are not presented because PayPal’s financial information has been prepared on a combined basis." Its only
+  per-share figures are pro forma (2014 $0.31, Q1 2015 $0.20), never used (the CTVA, CHTR and FANG rule); the Q2 and Q3 2015 10-Qs and the
+  Q3 2015 release give quarters. The Q4 2015 release (accepted 2016-01-27 16:17 ET, dated 2016-01-28) is the first filing with a full
+  year of PayPal's own GAAP EPS (FY2015 $1.00 diluted), so the first weekly date is 2016-01-29. Counting the pro forma 2014 $0.31 would
+  let 27 dates pass the gate (the `--pro-forma` sensitivity); that is a new rule and the owner's call.
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to the plain client name of `edgar.py` on 2026-11-30 (no
+contact address; the owner's email was not used). Read, by the session's model directly with no delegated transcription: the Form 10/A
+No. 5 and its information statement (selected combined data 2010-2014, the MD&A's three-year tables of operating expenses, active customer
+accounts, payment transactions and TPV, revenues by type, free cash flow, the EPS and dividend statements, the risk factor headings), the
+FY2015 and FY2016 10-Ks (Item 5, Item 6, the MD&A key metrics and non-GAAP reconciliations, the statements of income, Item 1A), the nine
+earnings releases from Q3 2015 to Q3 2017 (each financial highlights table, statement of income, supplemental operating data, non-GAAP
+reconciliations and guidance), and every other 8-K of 2015-07 to 2017-12 by its item text and exhibits. The fact sheet is generated by a
+script from the filings' converted rows: each figure is read from its labelled row, every growth rate, margin, one-off test and rule-T
+value is computed, not typed, and 251 strings were checked with `verbatim.py`, each against its own filing (251/251). Source ids: `PY1`
+(the Form 10), `PY2`-`PY3` (the 10-Ks), `PY10`-`PY18` (the releases). Decided on 2026-11-30, before any PYPL model was built or any PYPL
+outcome computed:
+
+- **The listing and prices.** The P/E window runs from 2015-07-20 (the listing rule), up to ten years (135 trading days on the first
+  date, 2.4 years on the last); while the stock has traded under a year the range, realized volatility and beta are those since the
+  listing (the AVGO rule; the label says so). Yahoo records no split or distribution for PYPL, so its close is the price as traded.
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:10-16:38 ET; the calls at 2:00 p.m. Pacific Time),
+  so each print is dated the next trading day and the week's date is the trading day after that; the Q2 2016, Q3 2016, Q4 2016 and Q3
+  2017 releases, accepted on a Thursday, are dated the Friday, which meets them (the AVGO, CRM and SCHW rule). The 10-Ks are dated
+  2016-02-12 (2016-02-11 16:44 ET) and 2017-02-09 (2017-02-08 16:35 ET), the Form 10/A 2015-06-29 (2015-06-26 16:43 ET).
+- **EPS: GAAP diluted EPS, each year from the latest filing that reports it.** The years before the separation are on the shares
+  distributed on 2015-07-17, as the 10-Ks publish them ("Diluted net income per share for the year ended December 31, 2015, was calculated
+  using the number of common shares distributed on July 17, 2015 for periods prior to distribution."). PayPal's non-GAAP EPS also removes
+  stock-based compensation and the amortization of acquired intangibles, which recur, so it is shown only (the AVGO, PFE, V and CTVA rule):
+  FY2015 $1.00 (non-GAAP $1.29), FY2016 $1.15 ($1.50).
+- **FY2014 distorted, with the years before it.** FY2014's GAAP $0.34 carries the "Other certain significant gains, losses, or charges"
+  of $646M that every reconciliation lists (the tax provided when PayPal "altered our capital allocation strategy" and no longer held its
+  2013 and earlier foreign earnings as indefinitely reinvested, "approximately $650 million", the FY2015 10-K), against $419M of net
+  income: the AAPL FY2002 test. No filing prints the year excluding only that item (the non-GAAP $1.10 also removes the recurring items),
+  so FY2014 is excluded and the years before it leave with it (the MU FY2003 and NEM FY2001 rule): FY2013 $0.78 and FY2012 $0.64 are in
+  the vintages (`eps_before_excluded`) but not in the history, which starts with FY2015. FY2015 ($73M of listed separation, restructuring
+  and acquisition charges against $1,228M) and FY2016 (none) are kept.
+- **The rollover rule and the bounds rule.** To the Q4 2016 print the history holds FY2015 alone, so BEAR is the 0% cap, BULL takes BASE's
+  rate and XBULL BULL's; from it FY2015 to FY2016 (+15.0%) is the only change, so BEAR stays 0% and BULL and XBULL stay at BASE's rate.
+- **History.** Net revenues from the latest filing that reports each year: 2010-2014 from the Form 10's selected combined data until the
+  FY2015 10-K, then the 10-Ks' five years (PayPal as part of eBay before 2015, as published; the CTVA and TRGP reading). Diluted shares
+  from 2015 (1,229M, then 1,218M): the earlier counts are the distributed shares, not a count (the TRGP 2010 reading), so the net buyback
+  is 0 on one count and +0.9%/yr from the Q4 2016 print (the $2 billion repurchase program announced with the Q4 2015 results).
+- **Guides, all in numbers.** Every release from Q4 2015 guides the fiscal year and the next quarter: net revenue growth on an FX-neutral
+  basis and at spot rates, a dollar range, and GAAP and non-GAAP EPS ranges. Current-FY EPS is the latest GAAP EPS range's midpoint
+  (FY2016 $1.09-1.14, $1.11-1.14, $1.13-1.15; FY2017 $1.26-1.31, $1.28-1.33, $1.32-1.36, $1.34-1.36). BASE is the next-quarter FX-neutral
+  growth range's midpoint, method r2's local-currency guide (Q1 2016 19-21%, Q2 16-18%, Q3 19-21%, Q4 16-19%, Q1 2017 16-18%, Q2 17-19%,
+  Q3 18-20%, Q4 20-22%), as the release states it; the Q4 2015 release adds "Guidance net revenue growth rates represent year-over-year
+  comparisons versus non-GAAP pro forma measures." (the pro forma base is $3-4M a quarter below GAAP, display only). The fiscal-year
+  dollar range's midpoint sizes the segment bridge (the CTVA dollar-level rule). PayPal guides only non-GAAP margins, which also remove
+  recurring items, so there is no guided margin step (the SPGI `eps_guide_amort` reading). The Q3 2015 release guides FY2015 only; it is
+  the first date's previous print and never the latest.
+- **Signals.** Five, with the house weights, each against the year-ago quarter as the release shows it: total payment volume growth
+  (0.20) and active customer account growth (0.20) from the supplemental operating data, as reported (TPV at spot; the FX-neutral rates
+  are display only, as the 10-Ks' annual values are at spot); net revenue growth (0.15); the transaction margin change (0.15; net revenues
+  less transaction expense and transaction and loan losses, on net revenues, computed from the GAAP statement, not the releases'
+  pro forma table); the GAAP operating margin change (0.15); the theme slot at 2/4.
+- **Thresholds by rule T over the years the filings public on 2016-01-29 report** (the Form 10 and the Q4 2015 release; the bounds rule):
+
+  | Signal | Annual values | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | total payment volume | 2013-2014: 23.7, 26.4 % | 22 / 24 / 25 / 26 % |
+  | active customer accounts | 2013-2015: 16.3, 13.3, 10.5 % | 8 / 10 / 13 / 16 % |
+  | net revenues | 2011-2015: 28.3, 25.9, 18.8, 19.3, 15.2 % | 11 / 15 / 19 / 28 % |
+  | transaction margin change | 2013-2015: -148.4, -35.0, -188.0 bp | -230 / -190 / -150 / -30 bp |
+  | operating margin change | 2011-2015: 124.1, 318.4, 67.6, -41.8, -0.3 bp | -150 / -40 / 70 / 320 bp |
+
+  Every quarter of 2016-2017 compresses the transaction margin by 304-453bp, below the BEAR value, so
+  that signal scores BEAR on every date: the rule's result on three falling years, not a choice.
+- **Durability: DURABLE, risk 2.** No PayPal filing calls the business cyclical. The "why" quotes each filing's business sentence and the
+  risk factor heading "Substantial and increasingly intense competition worldwide in the global payments industry may harm our business."
+  No theme in the registry is live for a payments platform on these dates: OFFSHORE is scoped to IT services, CLOUD to on-premise IT,
+  ECOMMERCE to physical retail (whose online shift is the volume PayPal processes, not a substitute for it), STREAMING to pay-TV and
+  ENERGY_TRANSITION to reserves and refining; CRYPTO, the one theme whose scope names payments networks, is live only from 2020-10-21. The
+  FY2015 and FY2016 10-Ks name Bitcoin only as a currency Braintree merchants may accept, and the FY2016 10-K names cloud computing only
+  among its suppliers (quoted, text only). The watch list is empty; the "why" quotes every live theme's scope (the SCHW and LYB wording).
+- **No dividend:** "We have never paid any cash dividends and we currently do not anticipate paying any cash dividends in the foreseeable
+  future." (the 10-Ks; the Form 10: "PayPal does not expect to pay a regular cash dividend following the distribution.").
+- **Adds nothing:** the 7.01 8-K of 2015-07-01 (pro forma quarterly reconciliations), the distribution 8-K of 2015-07-20 (the information
+  statement re-filed, the separation agreements), the 2.02 8-K of 2016-04-12 (operating expenses reclassified among four lines from Q1
+  2016: net revenues, transaction expense, transaction and loan losses and operating income unchanged, so no signal moves), and the
+  officer, director, debt and vote-result 8-Ks: none guides a number.
+- **Names:** "PYUSD", "PayPal USD", "Venmo Credit Card" and "PayPal Complete Payments" join the anachronism list (dated by EDGAR
+  full-text search of PayPal's filings, not read beyond the result); no model contains any.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_pypl.py`): raising each print's TPV (its growth re-derived), each print's GAAP EPS guide, each Q4 print's
+  full-year EPS and each vintage's last EPS and revenue changes no model dated before its publication: 25 of 25, 24 changing the first
+  weekly date on or after it; the 25th, the Q3 2015 release's FY2015 guide, is superseded before the first date and reaches no model, as it
+  should (its TPV reaches the first dates as the previous print).
+- **Leak scan:** `leak_scan.py`: 12,389 (model, later token) pairs, 0 hits (positive control: the print in force shows in 101 of 101).
+  `forward_refs.py`: 0 hits in 32 dated facts, after the Form 10 vintage's share note was reworded without the distribution date (the
+  Form 10 states it, so it was no leak; two models changed in that comment only). `selftext.py`: 0 misses in 167 tokens.
+- **Years after the as-of date:** none in the 101 models and reports other than FY labels; `retro_tool run` passes on all 101 with no
+  warning.
+- **Firewall** (run after the build was committed, before any outcome): passes at the 12 cutoffs above, with 0 files changed and no planted
+  text (0 to 101 models each), and the gate test changes no refusal before any cutoff while the planted later vintage changes every date
+  after it. At 2016-01-29 and 2017-01-27 the gate control has no weekly date between the plant and the next real 10-K (its planted date
+  falls in the 10-K's own week), so those two cutoffs were moved to 2016-01-25 and 2017-01-20; their model tests passed too.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 54, RICH 44, FAIR 3.** 2016: CHEAP 42, RICH 4, FAIR 3; 2017: RICH 40, CHEAP 12. Legacy tiers: BUY 69, AVOID 24,
+  ACCUMULATE 6, WATCHLIST 2. Robustness: one class across all eight variants on 71 dates.
+- **The multiple.** The window's median stays at 33.8-35.1x on every date (the stock's own short history, on FY15's $1.00 for 2015 and
+  the guide midpoints since). Through 2016 the stock trades at 30.8-38.7x the GAAP guide's midpoint, around that median, so the class
+  moves between CHEAP and RICH with the price (RICH on four dates of October-November 2016 and three of January 2017). From
+  the Q1 2017 print (2017-04-28) the price rises from $47.72 to $78.57 (2017-11-24) against a GAAP guide of $1.305-1.35, so the current
+  P/E (36.6-58.2x) sits at or above the window's 92nd percentile and every date is RICH; AVOID from 2017-07-14.
+- **BASE follows the FX-neutral quarter guides:** +20.0%, +17.0%, +20.0% and +17.5%/yr in 2016, +17.9%, +18.9%, +19.9% and +21.9% in 2017
+  (with +0.9%/yr of buyback from the Q4 2016 print). BEAR is flat EPS on every date, so the bear price is the 10th-percentile P/E on the
+  guide: Ratio B under 0.75 (BUY) until the price runs past the 75th-percentile BULL price in 2017.
+
+Sensitivity (each call changed alone, the 101 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_pypl.py`):
+- **FY2014 kept at GAAP $0.34** (and FY2013 $0.78 with it): **55 classes** (CHEAP to RICH 29, CHEAP to FAIR 23, FAIR to RICH 3, 2016-02-12
+  to 2017-04-13) and 75 tiers: the 56% fall into 2014 becomes BEAR. The batch's largest call. At a derived $0.87 without the $646M item
+  (no filing prints it): no class, no tier;
+- **every signal at its BEAR value:** 44 classes (to RICH and FAIR); **at its XBULL value:** 23 classes (to CHEAP and FAIR); no tier;
+- **current-FY EPS on the non-GAAP guide** (the history GAAP): 33 classes (RICH to CHEAP 27) and 31 tiers;
+- **BASE on the spot-rate quarter guide** instead of the FX-neutral one: 28 classes (CHEAP to RICH 23) and 5 tiers;
+- **the revenue history from 2014** (the years as part of eBay out): 5 classes.
+The CHEAP calls of 2016 rest on the percentile of a seven-to-eighteen-month window and move with the FY2014 reading, the FX basis of BASE
+and the signals; the RICH calls of mid-2017 on rest on the price outrunning the GAAP guide.
+
+Judgement calls that could carry hindsight:
+- FY2014 excluded as distorted by its $646M tax item, taking FY2013 and FY2012 with it (55 classes kept at GAAP), by a builder who knows
+  how the stock traded;
+- no date before the first full year of PayPal's own GAAP EPS (the Form 10's pro forma $0.31 unused; 27 weeks after the listing unbuilt),
+  and the regular-way day as the listing (the when-issued days unread);
+- GAAP EPS and the GAAP guide rather than the non-GAAP figures (33 classes), on the recurring stock-based compensation rule;
+- the FX-neutral quarter guide as method r2's local-currency BASE (28 classes at spot), as stated against a pro forma base;
+- the signals, chosen by a builder who knows 2016-2017: TPV and active accounts at spot, revenue, the transaction margin and the GAAP
+  operating margin (rule T then sets the thresholds mechanically from two to five years as part of eBay);
+- DURABLE, with ECOMMERCE read as out of scope for the platform that processes online payments;
+- the pre-separation revenues and share counts (revenues kept as published, counts left out);
+- the non-earnings 8-Ks read by their item text and exhibits for guided numbers only.
+
+**Ready to extend.** The fact sheet's lists are in date order and hold every key the builder reads (`dividends`, `events`, `splits`,
+`distributions`, `company_names` empty); the builder refuses a dividend, event, split or distribution it has no encoding for, and asserts
+that only the five themes read here are live. A 2018-2021 batch starts with the Q4 2017 release of 2018-01-31 (the Tax Act year) and the
+FY2017 10-K, appended by a `gen_pypl_1821.py` that asserts this sheet unchanged.
+
+The hindsight results are in `staging/retrospective/PYPL/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

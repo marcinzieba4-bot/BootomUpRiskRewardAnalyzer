@@ -1033,5 +1033,21 @@ touching either directory.
   no crypto words; `ev_note`, `crypto_note`, text only), DURABLE; RICH 158, CHEAP 27, FAIR 24 of 209 dates; a five-year window moves 99
   classes, the signals at XBULL 110, GAAP EPS 33; built in a new session without opening the 2008-2017 outcomes or findings
   (retro/README.md, "MMM 2018-2021").
+  PYPL (PayPal Holdings, Inc., NASDAQ: PYPL, CIK 1633917), the forty-seventh ticker, sits in `staging/retrospective/PYPL` (2016-01-29 to 2017-12-29 so far), a full-data batch:
+  the stock traded regular way from its 2015-07-20 separation from eBay (Yahoo's when-issued days from 2015-07-06 unread), and eBay's
+  prices or PayPal's figures as part of eBay are never substituted (the CTVA and KMI rule), so `retro/build_pypl.py`'s gate refuses
+  every weekly date of 2008-01-04 to 2016-01-22 (421) with its reason (`staging/retrospective/PYPL/GATE.md`): 394 have no PYPL share,
+  27 no full year of PayPal's own EPS (the Form 10 prints combined statements with no historical EPS, its pro forma 2014 $0.31 unused,
+  the CTVA, CHTR and FANG rule); the Q4 2015 release (2016-01-27 after the close) first prints one, so 101 dates are built from
+  2016-01-29. EPS is GAAP diluted, the pre-separation years on the distributed shares as the 10-Ks publish them (the non-GAAP figures
+  also remove recurring stock-based compensation and amortization: the AVGO, PFE, V and CTVA rule); FY2014 ($0.34) is distorted by its
+  listed $646M tax item against $419M of net income (the AAPL FY2002 test) and leaves the history with the years before it, so the
+  history starts with FY2015's $1.00 (kept at GAAP, the batch's largest call: 55 classes); current-FY EPS is the latest GAAP range's
+  midpoint, BASE the next-quarter FX-neutral revenue guide as stated (against a pro forma base) plus the buyback, the fiscal-year dollar
+  range the segment bridge, no margin step (non-GAAP margin guides only); signals TPV, active customer accounts, revenue, the
+  transaction margin and the GAAP operating margin under rule T over the Form 10's 2010-2014 and 2015; the market statistics run from
+  the listing while under a year (the AVGO rule); DURABLE, no live theme (CRYPTO, the one scoped to payments networks, live only from
+  2020-10-21); no dividend; CHEAP 54, RICH 44, FAIR 3 (RICH on every date from the Q1 2017 print); the live `pypl_signal_model.py`, any
+  PYPL profile in `data/business_profiles.json` and `scripts/quality_classify.py` are 2026 analyses, never inputs (retro/README.md, "PYPL").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
