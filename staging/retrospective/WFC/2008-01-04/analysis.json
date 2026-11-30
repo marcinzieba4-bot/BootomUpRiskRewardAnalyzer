@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WFC",
+ "company": "Wells Fargo & Company",
+ "as_of": "2008-01-04",
+ "price_date": "2008-01-04",
+ "price": 27.49,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with Wells Fargo's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a diversified financial services company.' 'The financial services industry is highly competitive.' (FY2006 10-K, Item 1) 'AN ECONOMIC SLOWDOWN COULD REDUCE DEMAND FOR OUR PRODUCTS AND SERVICES AND LEAD TO LOWER REVENUE AND LOWER EARNINGS.' (FY2006 annual report, risk factors); DURABLE, risk 2: the 10-K ties revenue and earnings to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word is used of the economy ('the normal cyclical nature of the economy') and of bond yields (the JPM, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are a diversified financial services company.' 'The financial services industry is highly competitive.' (FY2006 10-K, Item 1) 'AN ECONOMIC SLOWDOWN COULD REDUCE DEMAND FOR OUR PRODUCTS AND SERVICES AND LEAD TO LOWER REVENUE AND LOWER EARNINGS.' (FY2006 annual report, risk factors); DURABLE, risk 2: the 10-K ties revenue and earnings to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word is used of the economy ('the normal cyclical nature of the economy') and of bond yields (the JPM, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.18x; -8% to EPP floor; model-vs-market gap +1.27; conservative 2yr +57%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.18,
+  "ratio_b_fmt": "0.18x",
+  "epp": 29.88,
+  "epp_gap_pct": -8.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.264,
+  "adj_composite": 2.814,
+  "market_composite": 1.54,
+  "adj_gap": 1.27,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 57.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.62,
+    "pe": 13.1,
+    "price": 21.22,
+    "desc": "EPS -19.4%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.01,
+    "pe": 14.7,
+    "price": 44.25,
+    "desc": "EPS +10.0%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.23,
+    "pe": 19.2,
+    "price": 62.02,
+    "desc": "EPS +13.8%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.65,
+    "pe": 25.8,
+    "price": 119.97,
+    "desc": "EPS +36.7%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.27,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.34,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.09,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.15,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.31,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.22,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.57,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -26.4,
+   "adj_gap": 1.27,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -8.0,
+   "adj_gap": 1.39,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 57.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "WFC (retrospective, 2008-01-04) ◉ BUY — Ratio B 0.18x (22.8% downside to Bear $21.22 / +125.6% upside to Bull $62.02) | Adj composite 2.81 vs market 1.54: gap +1.27 [UNDERVALUED] | -8% above the EPP floor $29.88 (12x FY07E $2.49) | Conservative 2-yr case: +57.2% total (+28.6%/yr) | At 11.0x FY07E the 15% hurdle price $36.36 sits at or below the BASE case; revenue +10.3% YoY in Q3 2007, forward revenues +10.3% (Q3 2007 revenue growth (no Q4 2007 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "WFC10",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 11:01 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2006 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013407004518/f27602exv13.htm",
+   "supports": "the six-year summary (2001-2006), the five-year nonaccrual loans and other assets (2002-2006) and the 2004-2006 consolidated statement of income: the FY06 history vintage; the 2001-2006 rule-T changes it reports; Items 1, 1A and 5"
+  },
+  {
+   "id": "WFC2",
+   "published": "2000-03-17",
+   "filed": "accepted 2000-03-17 (EDGAR gives the date only; treated as before the open)",
+   "title": "Wells Fargo & Company FY1999 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000091205700012168/EX-13__12",
+   "supports": "the 1997-1999 consolidated statement of income: the 1997-1998 pre-tax margin change and the 1997 diluted shares"
+  },
+  {
+   "id": "WFC3",
+   "published": "2001-03-16",
+   "filed": "accepted 2001-03-16 (EDGAR gives the date only; treated as before the open)",
+   "title": "Wells Fargo & Company FY2000 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000091205701504042/a2040410zex-13.txt",
+   "supports": "the six-year summary (1995-2000), the five-year nonaccrual and restructured loans and other assets (1996-2000) and the 1998-2000 consolidated statement of income: the 1996-1997 nonperforming-asset change, the 1998-1999 pre-tax margin change and the 1998 diluted shares"
+  },
+  {
+   "id": "WFC4",
+   "published": "2002-03-15",
+   "filed": "accepted 2002-03-15 (EDGAR gives the date only; treated as before the open)",
+   "title": "Wells Fargo & Company FY2001 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000091205702010174/a2072635zex-13.txt",
+   "supports": "the six-year summary (1996-2001), the five-year nonaccrual and restructured loans and other assets (1997-2001) and the 1999-2001 consolidated statement of income: the 1996-1997 revenue, provision and expense changes, the 1997-1998 nonperforming-asset change, the 1999-2000 pre-tax margin change and the 1999 diluted shares; the 2001 impairment and other special charges"
+  },
+  {
+   "id": "WFC5",
+   "published": "2003-03-14",
+   "filed": "accepted 2003-03-14 13:59 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2002 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000104746903008749/a2104743zex-13.htm",
+   "supports": "the six-year summary (1997-2002): the 1997-1998 revenue, provision and expense changes and the 1997 EPS and revenue"
+  },
+  {
+   "id": "WFC6",
+   "published": "2004-01-20",
+   "filed": "accepted 2004-01-16 16:17 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company FY2002 10-K/A (Amendment No. 1: automobile leases as operating leases)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095014904000152/f95455e10vkza.htm",
+   "supports": "the five-year summary (1998-2002), the five-year nonaccrual loans and other assets and the 2000-2002 consolidated statement of income as amended: the 1998-1999 nonperforming-asset change, the 2000-2001 pre-tax margin change and the 2000 diluted shares"
+  },
+  {
+   "id": "WFC7",
+   "published": "2004-03-12",
+   "filed": "accepted 2004-03-12 15:31 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2003 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013404003387/f97006exv13.htm",
+   "supports": "the six-year summary (1998-2003), the five-year nonaccrual loans and other assets (1999-2003) and the 2001-2003 consolidated statement of income: the 1998-1999 revenue, provision and expense changes, the 1999-2000 nonperforming-asset change, the 2001-2002 pre-tax margin change, the 1998 EPS and revenue and the 2001 diluted shares"
+  },
+  {
+   "id": "WFC8",
+   "published": "2005-03-11",
+   "filed": "accepted 2005-03-10 17:04 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company FY2004 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013405004623/f06409exv13.htm",
+   "supports": "the six-year summary (1999-2004), the five-year nonaccrual loans and other assets (2000-2004) and the 2002-2004 consolidated statement of income: the 1999-2000 revenue, provision and expense changes, the 2000-2001 nonperforming-asset change, the 2002-2003 pre-tax margin change, the 1999 EPS and revenue and the 2002 diluted shares"
+  },
+  {
+   "id": "WFC9",
+   "published": "2006-03-10",
+   "filed": "accepted 2006-03-09 17:03 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company FY2005 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095014906000083/f17867exv13.htm",
+   "supports": "the six-year summary (2000-2005), the five-year nonaccrual loans and other assets (2001-2005) and the 2003-2005 consolidated statement of income: the 2000-2001 revenue, provision and expense changes, the 2001-2002 nonperforming-asset change, the 2003-2004 pre-tax margin change, the 2000 EPS and revenue and the 2003 diluted shares"
+  },
+  {
+   "id": "WFC11",
+   "published": "2007-01-16",
+   "filed": "accepted 2007-01-16 08:02 ET (before the open)",
+   "title": "Wells Fargo Q4 2006 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013407000605/f26455exv99.htm",
+   "supports": "Q4 2006 five-quarter statement of income, loans, nonaccrual loans and other assets, capital ratios and diluted EPS; FY2006 actuals"
+  },
+  {
+   "id": "WFC12",
+   "published": "2007-04-17",
+   "filed": "accepted 2007-04-17 08:00 ET (before the open)",
+   "title": "Wells Fargo Q1 2007 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013407008308/f29251exv99.htm",
+   "supports": "Q1 2007 five-quarter statement of income, loans, nonaccrual loans and other assets, capital ratios and diluted EPS"
+  },
+  {
+   "id": "WFC13",
+   "published": "2007-07-17",
+   "filed": "accepted 2007-07-17 08:02 ET (before the open)",
+   "title": "Wells Fargo Q2 2007 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013407015257/f31931exv99.htm",
+   "supports": "Q2 2007 five-quarter statement of income, loans, nonaccrual loans and other assets, capital ratios and diluted EPS"
+  },
+  {
+   "id": "WFC15",
+   "published": "2007-10-16",
+   "filed": "accepted 2007-10-16 07:59 ET (before the open)",
+   "title": "Wells Fargo Q3 2007 earnings release (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013407021345/f34599exv99.htm",
+   "supports": "Q3 2007 five-quarter statement of income, loans, nonaccrual loans and other assets, capital ratios and diluted EPS"
+  },
+  {
+   "id": "WFC14",
+   "published": "2007-08-06",
+   "filed": "accepted 2007-08-06 15:32 ET (during market hours)",
+   "title": "Wells Fargo & Company Q2 2007 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013407016974/f32463e10vq.htm",
+   "supports": "the quarterly dividend raised to 31 cents a share (July 2007)"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-01-04",
+   "title": "Yahoo Finance daily prices, WFC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WFC/history",
+   "supports": "close $27.49 as traded on AS_OF (the series on the post-2006-split basis), 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-01-05"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}
