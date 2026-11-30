@@ -1033,5 +1033,21 @@ touching either directory.
   no crypto words; `ev_note`, `crypto_note`, text only), DURABLE; RICH 158, CHEAP 27, FAIR 24 of 209 dates; a five-year window moves 99
   classes, the signals at XBULL 110, GAAP EPS 33; built in a new session without opening the 2008-2017 outcomes or findings
   (retro/README.md, "MMM 2018-2021").
+  WFC (Wells Fargo & Company, NYSE: WFC, CIK 72971), the forty-sixth ticker, sits in `staging/retrospective/WFC` (2008-01-04 to 2009-12-31),
+  a full-data batch and the second bank: the JPM engine's bank signal set (revenue, credit cost, the expense gap, nonaccrual assets
+  against loans, the pre-tax margin) with Wells Fargo's own rule-T thresholds over 1997-2006; revenue is net interest income plus
+  noninterest income; EPS is GAAP diluted EPS before the 2002 FAS 142 cumulative effect, each year from the latest filing that reports it
+  (no filing prints an EPS excluding one-offs, and no year meets the AAPL FY2002 test); Yahoo's series is Norwest Corporation's stock to the
+  1998-11-02 merger, and the 2006-08-14 split is inside the window, so per-share facts published before it are restated by the shared
+  on_basis helper (`splits`, `eps_published`, `shares_published`); FY2008 is kept at GAAP ($0.75, then $0.70 from the 8-K of 2009-02-12),
+  the credit reserve build read as the provision, a recurring credit cost (the JPM reading; excluded as distorted, 49 classes move, the
+  batch's largest call); the Q4 2007 release restates FY2006 to $2.47 (the Visa expense, `restates`); Q4 2008 is restated by that 8-K, the
+  FY2008 10-K's quarterly data and the 8-K of 2009-05-11, which revises the FY2008 10-K for FAS 160 and is a vintage of its own (the MSFT
+  recast rule); no guide in any filing, so the last full year's EPS stands and BASE is the latest quarter's revenue growth plus the
+  buyback, Wachovia (acquired 2008-12-31) in it as published (+96% to +117% in 2009; at 0%, 28 classes move); the preliminary Q1 2009 8-K
+  is no print (the WM rule); dividends $0.31, $0.34, then $0.05 from the 8-K of 2009-03-06; DURABLE, no live theme; "Wachovia",
+  "Pick-a-Pay" and "Wells Fargo Advisors" join the anachronism list; CHEAP 53, FAIR 29, RICH 23 of 105 dates (CHEAP to 2009-01-23, RICH
+  and AVOID from the Q4 2008 print to the Q1 2009 print, FAIR or RICH after it on Wachovia's growth); any WFC profile in
+  `data/business_profiles.json` and `scripts/quality_classify.py` are 2026 analyses, never inputs (retro/README.md, "WFC").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
