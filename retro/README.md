@@ -37878,10 +37878,10 @@ Controls and checks (before any outcome):
   "8-K filings" before validation, text only). **Forward references:** 53, each a forecast's own quarter label, a target's own year in its
   letter ("for 2021", Q2 and Q3 2020) or a note's maturity, all stated in the filing on its date.
 - **Leak scan:** 0 hits in 119,066 (model, later token) pairs; positive control 209 of 209.
-- **Controls** (`controls_nflx.py --from 2018-01-01 --to 2022-01-01 --start 2018-01-01 --end 2021-12-31`, in memory): running at this commit; the result follows in the firewall commit.
+- **Controls** (`controls_nflx.py --from 2018-01-01 --to 2022-01-01 --start 2018-01-01 --end 2021-12-31`, in memory): each print's revenues +10% (re-derived), each Q4 print's full-year EPS +$0.10, each vintage's last-year EPS and revenue, each next-quarter revenue point +5%, each margin target +1pp, each year's words, each repurchase fact's text and each debt note's text: 89 controls (run in four shards by year of publication), none changes a model dated before its publication, 82 change from the first weekly date on or after it; the 7 inert are the next year's targets and words (the Q3 2018, Q3 2019, Q2 2020 and Q3 2020 letters), which a later letter restates before that year is current.
 - **Regression:** the 2008-2017 sheet regenerates byte for byte from the filings, the 523 earlier models rebuild byte for byte, and the
   shared code is untouched but for NFLX's firewall entries and the two anachronism terms.
-- **Firewall:** run after this section is committed and pushed; the result follows in its own commit.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all 30 cutoffs (2018-01-08, every print, vintage, guide, debt and repurchase date of the range, the live dates of EV and CRYPTO, and 2022-01-01: 524 to 732 dates each), 0 files changed and no planted text, on its first run, one cutoff at a time.
 
 Seen in the build (method behaviour, not tuned): **RICH 44, FAIR 10, CHEAP 155**; legacy tier BUY 185, ACCUMULATE 21, AVOID 2,
 WATCHLIST 1.
