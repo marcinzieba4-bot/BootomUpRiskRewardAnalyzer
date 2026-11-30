@@ -39933,7 +39933,9 @@ Controls and checks (before any outcome):
 - **Forward references:** 0 in 80 dated facts. **Self-text scan:** every capitalized word, dollar figure and year in each fact's own
   words is in a Wells Fargo filing published by its date (1,019 tokens, 0 misses with `--allow GLP`: the five vintages' GLP1 readings
   name the theme, a method word).
-- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 15
+  cutoffs above (2022-01-01, every Q4 print, vintage and dividend date sampled, the last print and 2026-11-28: 731 to 987 dates each), 0 files
+  changed and no planted text, on its first run.
 
 Seen in the build (method behaviour, not tuned). The anchor years are FY21's $4.95 (2022, $5.08 never anchors: FY2022 is in by then),
 FY22's $3.14, then $3.27 (2023), FY23's $4.83 (2024), FY24's $5.37 (2025) and FY25's $6.26 (2026), against a ten-year window, FY2020's
