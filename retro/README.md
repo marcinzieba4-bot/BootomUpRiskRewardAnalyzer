@@ -37923,6 +37923,194 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/NFLX/FINDINGS.md` (the 2018-2021 section): hypotheses, never inputs.
 
+### NFLX 2022-2026: the FY2021-FY2025 vintages from the statements, the ten-for-one split of 2025, paid memberships end with Q4 2024, the yearly operating margin targets, GENAI and GLP1 out of scope
+
+256 weekly dates, 2022-01-07 to 2026-11-27, on the same method (r2), builder and rule-T thresholds. The owner asked for 2022-2026 ("find
+newest code. do retrospective analysis for NFLX, 2022-2026. same rules as before"); the code is the branch
+`claude/determined-ramanujan-cxdmz3` at 6a43a8f1 (NFLX 2008-2021 merged, with WFC, PYPL, AXP, META and the 46 tickers before them), as the
+coordinating session named it; nothing else was merged in. WFC, AXP and META were built in other sessions at the same time; this section
+touches none of them. The fact sheet only gains facts: `gen_nflx_2226.py` appends to the 2008-2021 sheet that `gen_nflx.py`,
+`gen_nflx_1013.py`, `gen_nflx_1417.py` and `gen_nflx_1821.py` regenerate byte for byte, and asserts every earlier source, print, guide,
+vintage, split, debt fact, repurchase fact, guidance-policy sentence and the rule-T block unchanged; the 732 earlier models rebuild byte
+for byte after the builder changes below. The last date is 2026-11-27, the last-date rule of the other 2022-2026 batches (NEM, FANG, TRGP,
+OKE, UPS, WM, HON, MMM and PYPL, built after that day's early close); Yahoo's one factor in the range (10:1 on 2025-11-17) is encoded, so
+nothing stops the series short.
+
+```bash
+python3 retro/tools/edgar.py fetch 1065280 <dir> --from 2002-01-01 --to 2026-11-30 --forms 8-K 8-K/A 10-K 10-Q 424B4
+python3 -I retro/generators/nflx/gen_nflx.py --filings <dir> --out <s>/b0809.json             # the 2008-2009 sheet
+python3 -I retro/generators/nflx/gen_nflx_1013.py --filings <dir> --base <s>/b0809.json --out <s>/b1013.json
+python3 -I retro/generators/nflx/gen_nflx_1417.py --filings <dir> --base <s>/b1013.json --out <s>/b1417.json
+python3 -I retro/generators/nflx/gen_nflx_1821.py --filings <dir> --base <s>/b1417.json --out <s>/b1821.json   # = the 2008-2021 sheet
+python3 -I retro/generators/nflx/gen_nflx_2226.py --filings <dir> --base <s>/b1821.json      # appends 2022-2026 -> retro/facts/NFLX.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_nflx_2226.json                            # 596/596
+python3 retro/build_nflx.py --weekly 2022-01-03 2026-11-27                                  # 256 dates, 2022-01-07 .. 2026-11-27
+for d in staging/retrospective/NFLX/202{2,3,4,5,6}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/nflx/controls_nflx.py --from 2022-01-01 --to 2026-11-28 --start 2022-01-03 --end 2026-11-27
+python3 retro/generators/nflx/sens_nflx_2226.py <scratch>
+```
+
+**A full-data batch.** On 2026-11-30 `www.sec.gov` served every filing document to `edgar.py`'s plain client name (no contact address),
+and `data.sec.gov` the submissions index; EDGAR full-text search was not used.
+
+Read, by the session's model directly with no delegated transcription: the 20 letters to shareholders of Q4 2021 to Q3 2026 (8-K exhibit
+99.1: the summary table and its forecast column, the statements of operations, balance sheets and cash flows, and every sentence on the
+year's operating margin and revenue, the membership reporting, the Brazilian tax expense and the Warner Bros. termination fee); the
+FY2021-FY2025 10-Ks (Items 1, 1A, 5, 7 and 8 searched for the statements, the 'why', any cyclical, cloud, e-commerce, AI, GLP-1, electric
+vehicle, crypto, climate, DVD, repurchase and dividend wording); the 8-K of 2025-10-30 (the split); the debt 8-Ks of 2024-04-18 (the
+revolving credit agreement, Item 8.01 of the Q1 2024 letter's 8-K), 2024-08-01 and 2026-07-22 (notes); the Warner Bros. Discovery 8-Ks of
+2025-12-05, 2025-12-22, 2026-01-20 and 2026-02-27 (the merger agreement, its financing, the amended agreement and the termination); the
+repurchase authorizations (Item 8.01 of the Q3 2023 and Q4 2024 letters' 8-Ks, the 8-K of 2026-04-22); the other 8-Ks of 2022-2026 by
+their items (officers, directors, votes, bylaws). **Not read:** the 10-Qs beyond their listing (the letters carry every figure the models
+use), the proxy statements, the merger agreements' exhibits beyond the 8-Ks' summaries, the video interviews and investor pages the
+letters link (none filed), and every filing after 2026-11-27. The 33 sources are `NF105`-`NF137`; the batch adds 596 checklist strings,
+each found word for word in its own filing.
+
+Decided on 2026-11-30, in a new session that did not open the 2008-2021 outcomes, `SERIES.md` or `FINDINGS.md`, before any 2022-2026
+outcome was computed:
+
+- **Release timing.** Every letter of Q4 2021 to Q3 2026 was accepted after the close (16:01-16:51 ET), so each print is dated the next
+  trading day: 2022-01-21, 2022-04-20, 2022-07-20, 2022-10-19, 2023-01-20, 2023-04-19, 2023-07-20, 2023-10-19, 2024-01-24, 2024-04-19,
+  2024-07-19, 2024-10-18, 2025-01-22, 2025-04-21, 2025-07-18, 2025-10-22, 2026-01-21, 2026-04-17, 2026-07-17 and 2026-10-21. Eight letters
+  came out on a Thursday, so their prints are dated the Friday and meet that Friday's close (public before the open; the 2008-2009 rule);
+  the Q1 2025 letter (Thursday 2025-04-17) is dated Monday 2025-04-21, Good Friday being closed, and its week's date is 2025-04-22. The
+  10-Ks were all accepted after the close (dated 2022-01-28, 2023-01-27, 2024-01-29, 2025-01-28, 2026-01-26). A Q4 print's twelve-month
+  columns extend the history until the 10-K (`fy_actual`).
+- **History: five more vintages, three statement years each.** The FY2021-FY2025 10-Ks reserve Item 6, so each vintage takes GAAP diluted
+  EPS, revenues and diluted shares for its three years from its statement of operations, carries the earlier years from the latest earlier
+  vintage (`statement_years`; the PYPL, SCHW and CHTR encoding) and holds the ten fiscal years to the latest one (2011 to 2015 leave one by
+  one): FY21 $11.24, FY22 $9.95, FY23 $12.03, FY24 $19.83, FY25 $2.53 on the new basis. A year an earlier vintage reports is unchanged in
+  the later one (asserted, on each filing's split basis). The year-end paid memberships come from the MD&A's performance highlights
+  (FY2021-FY2024; the FY2025 10-K gives none, so the franchise line says n/r), free cash flow from the MD&A's table (FY2021-FY2023) or,
+  where the 10-K prints none (FY2024, FY2025), derived as net cash provided by operating activities less purchases of property and
+  equipment, the letters' definition (display only); cash is the balance sheet's cash and short-term investments. **No year meets the
+  one-off tests:** the letters print no non-GAAP EPS (their non-GAAP measures are free cash flow, adjusted EBITDA and F/X neutral figures),
+  the Q2 2022 restructuring ($150 million) and the Q3 2025 Brazilian non-income tax expense ("approximately $619 million", booked in cost
+  of revenues, about 20% of it for 2025) are a small part of their years, and FY2025 stays at GAAP $2.53 (test only: $2.65 without it).
+- **The ten-for-one split** ("Trading is expected to begin on a split-adjusted basis on November 17, 2025.", the 8-K of 2025-10-30,
+  accepted after the close, dated 2025-10-31) is the third `splits` record, effective on Yahoo's split date, 2025-11-17: from that day the
+  shared on_basis helper divides every per-share figure published before it by 10 (each history year by its own filing's date, so the
+  FY2025 10-K's 2023-2025 are on the new basis and 2016-2022 are divided), multiplies share counts by 10, and the prices are as traded
+  (Yahoo's close x10 before the split, x1 after). The forecast column's EPS of a letter published before the split is display text, and
+  the guide line says it is "as published, before the ten-for-one split" (a builder text change).
+- **Current-FY EPS: the rollover rule.** No letter gives a fiscal-year EPS or net income range or point (the generator lists every
+  letter sentence that names a full year with an EPS or net income dollar figure: none), so the last full year's GAAP EPS stands on every
+  date: FY20's $6.08 to 2022-01-14, FY21's $11.24 from 2022-01-21, FY22's $9.95 from 2023-01-20, FY23's $12.03 from 2024-01-24, FY24's
+  $19.83 ($1.983 from 2025-11-17) from 2025-01-22 and FY25's $2.53 from 2026-01-21.
+- **Forward revenue growth: the consolidated point forecasts.** Every letter's summary table forecasts the next quarter's revenue, read
+  against the year-ago quarter's revenues from that quarter's own letter (the level rule; a one-value guide): +16.1% for Q4 2021, then from
+  +10.3% (Q1 2022) down to +0.9% (Q4 2022), up to +17.3% (Q3 2025), and +11.5% for Q4 2026. The table's "Note: Figures are consolidated,
+  including DVD." is quoted while it is printed (to the Q3 2023 letter; the DVD service ended on 2023-09-29). The forecast column's
+  operating margin, net income and EPS are display only.
+- **The fiscal-year operating margin targets are guided steps** (the FY2010, FY2017 and 2018-2021 target rule), the latest letter's figure
+  for the current year winning, a range at its midpoint: FY2022 19%-20% (Q4 2021 to Q3 2022; the Q2 2022 letter's "excluding the
+  unanticipated $150m of restructuring costs" kept, the Q3 2022 words "on track" keep the range); FY2023 18%-20% (Q4 2022 to Q2 2023), then
+  20% (Q3 2023); FY2024 24% (Q4 2023), 25%, 26% and 27% (Q1-Q3 2024); FY2025 29% (Q4 2024, Q1 2025), 29.5% (Q2 2025: "we are now targeting
+  a 29.5% operating margin for 2025, based on F/X rates at the beginning of the year", the target as the letter names it; the reported
+  "roughly a 30%" is words), then 29% (Q3 2025, "both reported and based on F/X rates", the Brazilian tax matter); FY2026 31.5% (Q4 2025 to
+  Q3 2026; the Q4 2025 letter's figure "includes approximately $275M of acquisition-related expenses" of the then pending Warner Bros.
+  merger, a cost in the stand-alone forecast, not a forecast that assumes the merger, so used as published). A target for the next year
+  (FY2023 19%-20% in the Q3 2022 letter, FY2024 22%-23% in the Q3 2023 letter, FY2025 28% in the Q3 2024 letter) counts only once that
+  year is current, by which time a later letter restates it. Steps: +166bp on the dates before the Q4 2021 print (FY2021's 20%), -136bp
+  (2022), +118bp then +218bp (2023), +338bp to +638bp (2024), +229bp to +279bp (2025), +201bp (2026).
+- **Fiscal-year revenue guides set the segment bridge only.** In dollars from the Q3 2024 letter (FY2025 $43B-$44B, then $43.5-$44.5B,
+  $44.8B-$45.2B and the point $45.1B; FY2026 $50.7B-$51.7B, $51.0-$51.4B, then $51.1B), `rev_guide_usd_b` as in 2008-2009, display only;
+  the FY2024 growth rates (13% to 15%, 14% to 15%, 15%) are words in the guide line.
+- **Signals: paid memberships to Q4 2024, then n/r.** The subscriber signal reads the summary table's 'Global Streaming Paid Memberships'
+  row against the year-ago column, as from Q4 2018, to the Q4 2024 letter; the Q1 2024 letter: "It’s why we stopped providing quarterly paid
+  membership guidance in 2023 and, starting next year with our Q1'25 earnings, we will stop reporting quarterly membership numbers and
+  ARM.", so from the Q1 2025 print the table has no membership row and the signal scores BASE and prints n/r (nflx2's scoring) through
+  `nflx5_engine.py.tmpl`, the nflx4 copy whose second catalyst says so (`subs_nr`). Churn and subscriber acquisition cost stay n/r. The
+  gross margin is revenues less cost of revenues on the 2019 basis; the Q3 2025 print's cost of revenues carries the Brazilian expense as
+  reported (quoted in the print's note); the Q1 2026 print's EPS carries the $2.8 billion termination fee in interest and other income
+  (quoted; the quarter's EPS is display only).
+- **No dividend; the repurchase authorizations are text.** Each 10-K: "We have never declared or paid any cash dividends on our capital
+  stock, and we do not currently anticipate paying any cash dividends in the foreseeable future."; the repurchase authorizations of
+  September 2023 ($10 billion more), December 2024 ($15 billion more) and April 2026 ($25 billion more) are `buyback_programs` facts from the
+  8-Ks that state them (capital-return text only; the repurchases reach BASE through the diluted shares).
+- **Debt and the Warner Bros. Discovery merger: balance text only.** The $3 billion revolving credit facility of 2024-04-12, the 4.90%
+  notes due 2034 and 5.40% notes due 2054 (2024-08-01), the 5.250% notes due 2036 (2026-07-22); for the merger agreed on 2025-12-04, up to
+  $59 billion of bridge commitments (2025-12-05), replaced in part by a $5 billion revolving facility and $20 billion of delayed draw term
+  loans (2025-12-22), raised to $42.2 billion for the all-cash amended agreement (2026-01-20), and all terminated with the merger agreement
+  on 2026-02-27, when "PSKY, on behalf of WBD, paid the $2,800,000,000 termination fee owed to Netflix" (the 8-K accepted 15:15 ET that
+  Friday, dated its own day). The merger never closed: no figure, guide or signal reads it (the pending-deal rule; the NEE Dominion
+  reading), and the models say so in the balance text.
+- **Durability: DURABLE, risk 2.** The FY2021 10-K contains no "cyclical"; each of the FY2022-FY2025 10-Ks contains it once, in the risk
+  bullet "the impact of seasonal, cyclical or other shifts in advertising spend, including the impact of macroeconomic conditions;"
+  (asserted), the advertising market's cycles, a risk to the ad revenue line and not a cyclical business, so DURABLE (the CHTR reading of
+  "seasonal and cyclical variations"; label only, quoted in the 'why'). The "why" quotes each 10-K's opening, its competitive market, its
+  competitor sentence and, from FY2023, the DVD service's end.
+- **Live themes, each read on Netflix's own 10-K, none in scope** (text only, the watch list stays empty): CLOUD (the AWS sentence),
+  ECOMMERCE (the consumer-customs sentence and the competitor sentence, "internet based e-commerce or entertainment video providers and
+  platforms" from FY2024), STREAMING (the company's own market, the LLY GLP1 reading; the competitor sentence now names linear TV,
+  `streaming_reading`), ENERGY_TRANSITION, EV and CRYPTO (no 10-K names oil and gas, greenhouse gases, climate change, electric vehicles,
+  crypto, bitcoin or blockchain; asserted), and from their live dates **GENAI** (2022-11-30: the FY2021 and FY2022 10-Ks name no AI; the
+  FY2023-FY2025 10-Ks name generative AI as a technology development, a legal and cybersecurity risk and, in the FY2025 10-K, a power of
+  partners' "multi-service discovery interfaces (including those powered by generative AI)", none an AI substitute for Netflix's own series,
+  films and games, and entertainment content is outside the theme's registered scope; `ai_reading`, quoted) and **GLP1** (2023-08-08: no
+  10-K names GLP-1 or obesity drugs; `glp1_reading`).
+- **Anachronism list:** "KPop Demon Hunters" (first in the Q2 2025 letter, 2025-07-18) joins `taxonomy_eras.json`, the first filing read for
+  NFLX that names it; no model of any ticker contains it.
+
+Builder and engine changes (none alters a 2008-2021 model): `nflx5_engine.py.tmpl` for a print with no membership count (`subs_nr`), the
+GENAI and GLP1 readings and a vintage's own `streaming_reading`, a vintage's or Q4 print's `sub_growth_nr` text, and the split note on a
+forecast's EPS published before a split now effective. The firewall plants the vintage's streaming, AI and GLP-1 readings and its
+membership n/r text too (a later split cannot be planted: the builder requires every split to match the price data).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates.** Each carries false calendar-year warnings, as before: the gross margin's XBULL line
+  (2030.0bp), the revolving credit facilities' maturities ("maturing 2026", then "maturing 2029"), the notes' maturities ("due 2034", "due
+  2036", "due 2054") and, on the 11 dates from the Q3 2022 print, the FY2023 target's own year ("our 2022 and 2023 operating margin target").
+- **Self-text scan:** 16 misses of 1,368 tokens over 112 facts, all method words or one derived figure: "LLY GLP" and "GLP" (the LLY
+  GLP1 reading's name in the streaming reading), "MD&A" (the vintages' own notes) and "$39,001.0M" (FY2024 revenues of $39,000,966
+  thousand, rounded). **Forward references:** 44, each a forecast's own quarter label, a target's own year in its letter, a note's
+  maturity or the split's effective date, all stated in the filing on its date.
+- **Leak scan:** 12 hits in 189,653 (model, later token) pairs, all read and none a leak: two P/E percentiles that equal a later print's
+  margin change (177.2 on 2022-09-02, 235.4 on 2025-05-16) and FY2024's diluted shares on the new basis (439.261M x10, 4392.61, on the ten
+  dates from 2025-11-21 to 2026-01-22), which the FY2025 10-K later prints as 4,392,608 thousand; positive control 256 of 256.
+- **Controls** (`controls_nflx.py --from 2022-01-01 --to 2026-11-28 --start 2022-01-03 --end 2026-11-27`, in memory): each print's revenues +10% (re-derived), each Q4 print's
+  full-year EPS +$0.10, each vintage's last-year EPS and revenue, each next-quarter revenue point +5%, each margin target +1pp, each year's
+  words, the split's label, each repurchase fact's text and each debt note's text: 107 controls, none changes a model dated before its
+  publication, 101 change dates on or after it (the split's label from its effective date, 2025-11-21, as no model before the split
+  reads it); the 6 inert are the next year's targets and words (the Q3 2022, Q3 2023 and Q3 2024 letters), which a later letter restates
+  before that year is current.
+- **Regression:** the 2008-2021 sheet regenerates byte for byte from the filings, the 732 earlier models rebuild byte for byte, and the
+  shared code is untouched but for NFLX's firewall entries and the one anachronism term.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all
+  38 cutoffs (2022-01-03, every print, vintage, guide, debt, repurchase and split date of the range, the split's effective date, the live
+  dates of GENAI and GLP1, and 2026-11-28: 732 to 988 dates each), 0 files changed and no planted text, on its first run, one cutoff at a time.
+
+Seen in the build (method behaviour, not tuned): **CHEAP on all 256 dates; legacy tier BUY on all 256.**
+- The anchor and the window decide every class: the last full year's GAAP EPS against the price, inside a ten-year window whose median
+  (116x in January 2022, falling to 48x by November 2026) still holds the low-earnings years 2015-2017 (100-400x). The price sits at 16-89x
+  (2022), 28-49x (2023), 46-78x (2024), 43-73x (2025) and 22-46x (2026) the anchor, at the 0th-49th percentile of the window.
+- **BASE** is the next-quarter point forecast on every date: +0.9% to +16.1% (2022), +0.9% to +10.7% (2023), +10.7% to +15.9% (2024),
+  +11.2% to +17.3% (2025), +11.5% to +16.7% (2026).
+- **The margin steps** run from -136bp (2022) to +638bp (2024); the paid-membership growth (+4% to +17%) sits under its BEAR line (+29%)
+  on every print that reports it, and from Q1 2025 the signal is n/r.
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed and classified offline; `sens_nflx_2226.py`; no
+outcome consulted):
+- **a five-year P/E window: 64 classes** (CHEAP to FAIR 56, CHEAP to RICH 8; 2024-08-23 to 2025-11-28) and 32 tiers: the only call that
+  moves a class, a frozen rule (the ten-year window) rather than a reading of this batch;
+- no operating margin step, the revenue forecasts unused, the memberships unused, FY2025 at $2.65 without the Brazilian tax expense, the Q2
+  2025 target at the reported 30%, the FY2026 target without the acquisition costs, and every data signal at its BEAR or at its XBULL
+  value: no class and no tier each.
+The classes of 2022-2026 rest on the anchor against the ten-year window alone.
+
+Judgement calls that could carry hindsight:
+- the rollover rule throughout (no fiscal-year EPS guide: the last full year's GAAP EPS), with the ten-year window holding 2015-2017's low
+  earnings, which makes every date CHEAP; a rule applied as written, by a builder who knows Netflix's later price path and earnings;
+- the operating margin targets read as guided steps (the targeted F/X-neutral figure of Q2 2025, the FY2026 target with its acquisition
+  costs), none moving a class;
+- paid memberships read to Q4 2024 and n/r after (the company's own reporting change), and the frozen rule-T lines on DVD-era years;
+- GAAP EPS with the Brazilian tax expense and the termination fee in as reported, DURABLE on the advertising-spend reading of "cyclical",
+  the Warner Bros. Discovery merger as balance text only, and GENAI, GLP1, STREAMING, ECOMMERCE, CLOUD, ENERGY_TRANSITION, EV and CRYPTO
+  read as out of scope (label and text only, untested; GENAI the nearest call, on the FY2025 10-K's discovery-interface words);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/NFLX/FINDINGS.md` (the 2022-2026 section): hypotheses, never inputs.
+
 ## META (Facebook, Inc.): the forty-ninth ticker, in staging, from its 2012 listing (2012-05-18 to 2013-12-31 so far)
 
 The META series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

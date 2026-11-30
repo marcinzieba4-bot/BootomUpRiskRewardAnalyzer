@@ -220,7 +220,9 @@ loss range for every guided year, a later vintage with planted texts, figures, g
 later debt note; from NFLX 2010-2013 also a later margin target, segment-only quarter guide, guidance-policy sentence and cloud
 words, and a later restatement of every earlier print; from NFLX 2014-2017 also the vintage's e-commerce and streaming words (the
 point revenue forecasts and the FY2017 margin target are planted as the level guides and margin targets above); from NFLX 2018-2021
-also a later repurchase fact, a planted margin target range and the vintage's e-commerce competitor words;
+also a later repurchase fact, a planted margin target range and the vintage's e-commerce competitor words; from NFLX 2022-2026 also the
+vintage's streaming, AI and GLP-1 readings and its membership n/r text (a later split cannot be planted: the builder requires every
+split to match the price data);
 MMM: a print whose local-currency
 sales, price, sales, operating margin, EPS, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage before CUTOFF, a later vintage with planted texts, figures, groups, window start and per-year publication dates, a later guide
@@ -1830,6 +1832,8 @@ try:
                  fy_label="PLANTED", eps_first_excluded={"1990": "PLANTED"}, cloud_quote="PLANTED")
         v.update(ecommerce_quote="PLANTED", streaming_quote="PLANTED", subs_basis="PLANTED")    # (NFLX 2014-2017) the theme words
         v.update(ecommerce_competitor_quote="PLANTED")                                           # (NFLX 2018-2021)
+        v.update(streaming_reading="PLANTED", ai_reading="PLANTED", glp1_reading="PLANTED",
+                 sub_growth_nr="PLANTED")                                                        # (NFLX 2022-2026)
         f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "quote": "PLANTED",
                                                      "note": "PLANTED"})                          # (NFLX 2018-2021) a later repurchase fact
         f.setdefault("debt", []).append({"published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
