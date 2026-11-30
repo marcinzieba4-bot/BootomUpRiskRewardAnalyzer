@@ -33489,7 +33489,12 @@ Controls and checks (before any outcome):
   publication, all 42 change from the first weekly date on or after it.
 - **Leak scan:** 0 hits in 70,218 (model, later token) pairs; positive control 209 of 209. **Forward references:** 0 in 63 facts.
   **Self-text scan:** 0 misses in 803 tokens.
-- **Firewall:** see below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 16 cutoffs (2010-01-08, 2010-02-02, 2010-03-01, 2010-04-15, 2010-07-23, 2011-02-01, 2011-02-28, 2012-01-27, 2012-01-31, 2012-02-27,
+  2012-10-30, 2013-02-01, 2013-02-28, 2013-07-12, 2013-10-28 and 2014-01-01: 105 to 314 dates each, 2008-2009 included), 0 files changed
+  and no planted text. The UPS plant gains a later growth-stated range (`eps_growth`, consistent so the builder's re-derivation passes)
+  and a planted 'why' in the later vintage; the rest is the 2008-2009 plant (a print, a Q4 print's full year, a vintage, ranges and words,
+  a restatement, dividend, listing, name and prices x10). The positive controls are the 42 controls above, each reaching its own date.
 
 Seen in the build (method behaviour, not tuned). The window is UPS's own ten years (median 22-24x in 2010 falling to 19-20x by 2013):
 - **CHEAP 126, FAIR 44, RICH 39 of 209 dates;** tiers ACCUMULATE 87, BUY 49, AVOID 37, WATCHLIST 36. 2010: RICH 14 (January, then
