@@ -33388,7 +33388,16 @@ Controls and checks (before any outcome):
   scan:** 0 misses in 512 tokens (its first run caught "FSP APB", which the filing writes "FSP No. APB 14-1": corrected, text only).
 - **Regression:** the shared code is untouched but for the firewall tool's MMM entry and `taxonomy_eras.json`'s four terms; rebuilding
   OKE 2008-2009 and CAT 2008 changes nothing.
-- **Firewall:** see below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 16 cutoffs (2008-01-11, every print, vintage and outlook 8-K date of the range, and 2010-01-01: 1 to 105 dates each), 0 files
+  changed and no planted text. The plants: a print with absurd local-currency sales, price, sales, margin, EPS, notes and raw figures and
+  absurd full-year actuals; a later vintage whose texts, figures, groups, window start and per-year publication dates are planted; a
+  later guide with every guided field and a later bound-only guide for every guided year; a later split on Yahoo's next split date
+  (ratio 10), a dividend, a listing, an event and a company name; prices from the cutoff multiplied by 10. Its first run stopped the
+  builder on every date: the split guard compared every split record's ratio regardless of date, so the planted later split failed it.
+  The guard now checks a ratio once the split is effective (the NEE encoding; no model changed). As positive controls, a planted print
+  dated 2008-07-01 with its own source reaches 2008-07-03 (its text in the model) and not 2008-06-27; the same print citing a source
+  published after AS_OF stops at the builder's check that every source is public on AS_OF.
 
 Seen in the build (method behaviour, not tuned). The window holds 1998-2009 days on 3M's own earnings, a median of 21.5x falling to 19.0x:
 - **CHEAP 96, FAIR 4, RICH 5 of 105 dates;** legacy tier BUY on all 105. 2008: CHEAP 52; 2009: CHEAP 44, FAIR 4, RICH 5 (FAIR and RICH
