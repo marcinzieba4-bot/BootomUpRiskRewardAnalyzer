@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2021-12-31 so far), HON (2008-01-04 to 2017-12-29 so far), WM (2008-01-04 to 2017-12-29 so far) and MMM (2008-01-04 to 2017-12-29 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2021-12-31 so far), HON (2008-01-04 to 2017-12-29 so far), WM (2008-01-04 to 2021-12-31 so far) and MMM (2008-01-04 to 2017-12-29 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -892,7 +892,7 @@ touching either directory.
   "Home and Building Technologies" joins the anachronism list; RICH 192, CHEAP 14, FAIR 3 of 209 dates; the signals at XBULL move 136
   classes, FY2008 as a gap only 63; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
   "HON 2014-2017").
-  WM (Waste Management, Inc., CIK 823768), the forty-fifth ticker, sits in `staging/retrospective/WM` (2008-01-04 to 2017-12-29 so far),
+  WM (Waste Management, Inc., CIK 823768), the forty-fifth ticker, sits in `staging/retrospective/WM` (2008-01-04 to 2021-12-31 so far),
   a full-data batch: NYSE: WMI to the Q2 2009 release, NYSE: WM from the Q3 2009 release (2009-10-29), the first filing read that names it
   (WM is the series key and Yahoo's symbol; the models print each date's symbol, the BKR, SPGI and CB encoding); Yahoo's series has no
   factor, so its close is the close as traded. EPS is diluted EPS before accounting changes, each year from the latest filing that
@@ -928,7 +928,21 @@ touching either directory.
   scope, ENERGY_TRANSITION on the watch list from 2015-12-12 on the 10-Ks' interests in oil and gas producing properties and the
   greenhouse gas risk factor (the NEE rule, text only); RICH and AVOID on all 208 dates (17.5-27.0x against a 16.7-17.4x median), and no
   tested encoding moves a class; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
-  "WM 2014-2017").
+  "WM 2014-2017"). From 2018: the FY2017-FY2020 10-Ks are four more vintages (FY2007 leaves with the FY2017 10-K; the FY2020 10-K has no
+  Item 6 table, so 2018-2020 from its statements); FY2017-FY2020 are the company's adjusted figures ($3.22, $4.20, $4.40, $4.03; GAAP
+  $4.41 with the Tax Act's $529M benefit, $4.45, $3.91, $3.52), FY2017's equity compensation tax benefit read as a listed item (adjusted
+  in 2017 only) and the 2019-2020 ERP system costs as a project's one-off; the EPS guides are the adjusted ranges (FY2018 $3.97-4.05 to
+  $4.13-4.15, FY2019 $4.28-4.38), and FY2020-FY2021 have none (the Q4 2019 outlook gives none, the Q1 2020 release suspends the guidance,
+  text only), so FY19's $4.40 and FY20's $4.03 stand; new: from the Q2 2020 release the total revenue growth ranges feed BASE
+  (`rev_growth_guide`: FY2020 -5% to -4% without Advanced Disposal, FY2021 +10.75% to +17.5% with it), the EBITDA margin and
+  yield-and-volume outlooks display only; the yield on each release's total company base less divestitures, the Q1 2018 print's from the
+  10-Q's date (`yield_later`, the release printing percentages only); dividends $0.465 to $0.575 from the Q4 releases; Advanced Disposal
+  (2020-10-30) as published; the Q4 2020 full year read on 2021-02-19; a builder fix (an old Q4 print's year no longer re-enters a
+  ten-year history it has left), the 522 earlier models byte-identical; DURABLE; ENERGY_TRANSITION on the watch list on the FY2017 10-K,
+  out of scope from the FY2018 10-K after the 2017 sale of the oil and gas interests, EV and CRYPTO out of scope, the 10-Ks' cloud,
+  e-commerce and electric vehicle words quoted (text only); RICH on all 209 dates (20.2-41.4x against a 17.4-21.1x median), and no tested
+  encoding moves more than 3 classes (a five-year window, the signals at XBULL); 99 false calendar-year warnings (the 0.2062 and 0.2097
+  tax rates); built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "WM 2018-2021").
   MMM (3M Company, NYSE: MMM, CIK 66740), a full-data batch: EPS is diluted EPS before the extraordinary item and cumulative effects, each
   year from the latest filing that reports it, at the company's figure excluding special (non-recurring) items where a filing on the same
   basis prints it (1997-2001 from the FY1999 and FY2001 10-Ks' tables, 2005-2008 from the Q4 releases; the ACN rule), 2002-2004 as the

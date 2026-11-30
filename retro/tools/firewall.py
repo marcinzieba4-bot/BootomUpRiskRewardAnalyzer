@@ -201,7 +201,8 @@ revenue, margins, EPS, notes and raw figures are absurd, a later vintage with pl
 year, a later EPS guide and a later margin guide for every year guided before CUTOFF and for the cutoff's year and the next, and a
 later Q4 print with absurd full-year actuals for the year after the latest vintage before CUTOFF; from WM 2010-2013 also a quarter
 guide's note and the collection and disposal yield's amount; from WM 2014-2017 also a guide-words note, a yield base less divestitures,
-a later point EPS guide and the vintage's theme words;
+a later point EPS guide and the vintage's theme words; from WM 2018-2021 also a later revenue growth guide for every such year and the
+vintage's later theme words (the sale of the oil and gas interests, cloud, e-commerce and electric vehicle words, the acquisition note);
 MMM: a print whose local-currency
 sales, price, sales, operating margin, EPS, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage before CUTOFF, a later vintage with planted texts, figures, groups, window start and per-year publication dates, a later guide
@@ -1692,7 +1693,9 @@ try:
                  groups_basis="PLANTED", margin_signal_name="PLANTED", kind_text="PLANTED", pe_window_start="2099-01-01",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
-                 reserves_quote="PLANTED", ghg_quote="PLANTED", business_line_note="PLANTED")   # (WM 2014-2017) the theme words
+                 reserves_quote="PLANTED", ghg_quote="PLANTED", business_line_note="PLANTED",   # (WM 2014-2017) the theme words
+                 reserves_sold_quote="PLANTED", cloud_words="PLANTED", ecommerce_words="PLANTED", ev_quote="PLANTED",
+                 acquisition_note="PLANTED")                                                 # (WM 2018-2021) the later theme words
         yrs = sorted({g["fy"] for g in f["eps_guides"] + f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1})
         for y in yrs:
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
@@ -1701,6 +1704,8 @@ try:
                                     "quote": "PLANTED"})                  # (WM 2014-2017) a later point guide
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "op_margin_guide": 1.0,
                                 "quote": "PLANTED", "note": "PLANTED"})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",   # (WM 2018-2021) a later
+                                "rev_growth_guide": [-60.0, -50.0], "quote": "PLANTED", "note": "PLANTED"})  # revenue growth guide
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y4 = max(int(k) for k in v0["eps_normalized"]) + 1
         q4 = copy.deepcopy(last)

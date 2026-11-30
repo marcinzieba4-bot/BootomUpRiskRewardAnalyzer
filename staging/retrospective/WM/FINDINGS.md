@@ -441,3 +441,41 @@ every year's median (+23% to +37%), so the miss is not an endpoint artefact.
 
 These are observations on 208 overlapping weekly dates of one stock (about four independent 2-year periods); they are labels, not
 evidence for any rule change, which would need a new method version and a full re-run.
+
+## WM 2018-2021 (hindsight: hypotheses, never inputs)
+
+Computed on 2026-11-30, after the 2018-2021 build, validation outputs, README section and firewall were committed and pushed
+(0dd19a45e, 804e9b4e9, the README and firewall commits before f615f94c2). The earlier sections of this file were not opened in the
+session that built 2018-2021; the `series WM` command printed the 2008-2017 rows of `SERIES.md` to the terminal after every 2018-2021
+decision was committed and the firewall had passed (disclosed; nothing was changed after it). The 2y horizons of the 2020-2021 dates
+reach into 2022-2023, beyond the range. Tables from `retro/generators/wm/findings_tables.py 2018,2019,2020,2021`.
+
+**The calls.** RICH on all 209 dates (20.2-41.4x the current-year adjusted EPS against a ten-year median of 17.4-21.1x, the 59th-100th
+percentile); legacy tier AVOID on 206, WATCHLIST 2 and ACCUMULATE 1 (March-May 2020). The RICH call ("should miss the hurdle and lag
+the benchmark") held on **34 of 209** dates.
+
+| year | dates | RICH held | 2y TR median (range) | cleared the 2y hurdle (+32.2%) | beat SPY | 2y scenario landing |
+|---|---|---|---|---|---|---|
+| 2018 | 52 | 2 | +31.5% (+10.8 to +59.6) | 22 | 45 | mostly XBULL, BULL in March-May |
+| 2019 | 52 | 27 | +31.7% (+15.1 to +51.7) | 25 | 3 | XBULL and BULL |
+| 2020 | 53 | 5 | +50.3% FY20E dates (+16.3 to +84.7) | 48 | 39 | XBULL |
+| 2021 | 52 | 0 | +20.9% (-1.6 to +43.2) | 8 | 52 | XBULL |
+| all | 209 | 34 | | 103 | 139 | XBULL 193, BULL 16 |
+
+Median max drawdown within 2y: -10.7% to -30.4% (the March 2020 fall). The 3y totals were +26% to +95% on every date.
+
+**Hypotheses (not rules; nothing here may enter a model):**
+1. *RICH was half right in a way its two-part test hides.* About half the dates (103 of 209) missed the 15%/yr hurdle: WM at 20-41x
+   earned roughly 10-16%/yr, a premium that did not compound into excess growth. But the benchmark half of the test failed except in
+   2019, when the S&P 500's 2019-2021 run outpaced WM: 2018 and 2021 dates beat SPY (the 2020 crash, and the 2022 bear market, fell
+   inside their 2y windows). So "RICH" here read as "below the hurdle" more often than "below the market".
+2. *The window followed the re-rating.* The ten-year median rose from 17.4x to 21.1x as the 2008-2011 days left it; the stock kept
+   trading above it every week. As in 2014-2017, a price-against-own-history rule labels a steady re-rating RICH on every date; only
+   the March-May 2020 lows (the 59th-73rd percentile) came near the median, and those dates returned +63% to +85% over two years (the
+   tier moved to WATCHLIST and ACCUMULATE there; the class did not).
+3. *The 2021 dates are the call's best case in absolute terms:* 27.5-41.4x FY20's standing $4.03 (no EPS guide), and 2y total returns
+   of -1.6% to +43% with only 8 of 52 clearing the hurdle, yet every one beat SPY over 2021-2023.
+4. *Labels:* DURABLE held (the profile today is DURABLE, risk 1); the theme readings were text only and had no visible bearing.
+
+These are observations on 209 overlapping weekly dates of one stock (about four independent 2-year periods); they are labels, not
+evidence for any rule change, which would need a new method version and a full re-run.
