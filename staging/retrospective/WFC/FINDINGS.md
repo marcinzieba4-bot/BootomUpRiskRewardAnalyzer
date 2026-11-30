@@ -14,7 +14,7 @@ any outcome was computed. Tables: `python3 retro/generators/wfc/findings_tables.
 | 2008, RICH and BUY (2008-10-16, 2008-10-31) | 2 | -24.1% | -27.6% to -20.6% | 0 | 0 | -17.7% |
 | 2009, CHEAP and BUY (2009-01-09 to 2009-01-23) | 3 | +79.0% | +28.0% to +109.2% | 2 | 2 | +51.6% |
 | 2009, RICH and AVOID (2009-01-29 to 2009-04-17) | 12 | +116.8% | +49.9% to +275.3% | 12 | 11 | +86.4% |
-| 2009, FAIR, BUY or ACCUMULATE (2009-04-23 on) | 28 | +5.2% | -13.8% to +50.8% | 2 | 0 | +11.1% |
+| 2009, FAIR, BUY or ACCUMULATE (2009-04-23 on) | 28 | +4.9% | -13.8% to +50.8% | 2 | 0 | +7.5% |
 | 2009, RICH and ACCUMULATE (2009-05-08 on) | 9 | -10.2% | -14.2% to +12.5% | 0 | 0 | +2.2% |
 
 ## What stands out (hypotheses)
@@ -32,7 +32,7 @@ any outcome was computed. Tables: `python3 retro/generators/wfc/findings_tables.
    credit crisis (hypothesis).
 3. **BASE inflated by an acquisition did not mean much.** From the Q1 2009 print BASE was +97-117%/yr on Wachovia's revenue; the 37 dates
    after it returned a median +3% over two years, none beat SPY, 2 cleared the hurdle. The class there moved between FAIR and RICH with
-   the price, and RICH (median -10.2%) did a little worse than FAIR (+5.2%).
+   the price, and RICH (median -10.2%) did a little worse than FAIR (+4.9%).
 4. **The three CHEAP dates of January 2009** (on the stale FY07 $2.38, before the delayed Q4 2008 release) did well (+28% to +109%), but
    for a reason the model did not see: they priced the trough, not FY2007's earnings.
 5. **Scenario landing:** BEAR 50, BASE 43, XBULL 12 (the XBULL landings are the RICH/AVOID dates of early 2009). The profile drift
