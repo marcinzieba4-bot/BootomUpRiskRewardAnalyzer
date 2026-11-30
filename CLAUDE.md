@@ -1178,7 +1178,7 @@ touching either directory.
   BEAR 48; a first-draft text leak (later years' one-offs in the FY2017-FY2018 vintages' note) was caught by `retro_tool run` and
   `forward_refs.py` and corrected before any outcome; built in a new session without opening the 2012-2017 outcomes or findings
   (retro/README.md, "META 2018-2021").
-  AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2021-12-31 so far), a full-data batch:
+  AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2026-11-27 so far), a full-data batch:
   EPS is GAAP diluted EPS from continuing operations before accounting changes, each year from the latest filing that reports it (1997-2000
   the consolidated company with Ameriprise as first reported, 2001 on from continuing operations, a seam as published; no filing prints a
   figure excluding only one-offs, 1998 kept at GAAP; no year meets the one-off tests, so the window runs ten full years); Yahoo's 10000:8753
@@ -1233,7 +1233,19 @@ touching either directory.
   JPM encoding, text only, no factor pair: no AXP crypto offering); "Kabbage" joins the anachronism list; RICH 104, CHEAP 64, FAIR 41
   of 209 dates (RICH on all of 2021 on FY20's $3.77); the signals at BEAR move 93 classes, FY2017 at GAAP 64, no EPS guide 61, the
   withdrawal unread 23, FY2020 excluded 19; 13 false calendar-year warnings (+2059.8bp); built in a new session without opening the
-  2008-2017 outcomes or findings (retro/README.md, "AXP 2018-2021").
+  2008-2017 outcomes or findings (retro/README.md, "AXP 2018-2021"). From 2022 (a full-data batch, `gen_axp_2226.py` appending to the 2008-2021
+  sheet, every earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026
+  batches; no Yahoo factor), none refused; five more vintages (the FY2021-FY2025 10-Ks, Item 6 reserved, so three statement years each,
+  earlier years carried, no restatement); GAAP EPS (FY21 $10.02, FY22 $9.85, FY23 $11.21, FY25 $15.38; the Amex Ventures and GBTG book
+  value marks read as recurring) except FY2024 at the Q4 2024 release's $13.35 excluding the Accertify gain (GAAP $14.01; the ACN rule);
+  the EPS ranges of every release (the Q2 and Q3 2024 ranges with the Accertify gain used as published, the only ranges given; for FY2026
+  the Q3 2026 range excluding the GBTG gain beside the GAAP one, `basis`; the Q3 2022 "above" a bound); the fiscal-year revenue growth
+  ranges and points feed BASE (`rev_growth`: 18-20% to 9-10%, "around 9 percent" and "10 percent" points); every release before the
+  open; dividends $0.52 to $0.95 from the declaring 8-Ks; BEAR FY19-FY20 (-54.0%/yr) on every date; GENAI and GLP1 read as out of scope
+  (JPM and V), each 10-K's AI words quoted (`theme_words`, text only; the FY2024 10-K names generative AI as a possible disintermediator),
+  CRYPTO stays on the watch list without a factor pair; "premium lifestyle brand" joins the anachronism list; RICH 173, FAIR 50, CHEAP 33
+  of 256 dates (RICH on 150 of 152 from 2024); the signals at BEAR move 83 classes, a five-year window 66, no EPS guide 61, FY2020 excluded 59, the batch's EPS readings 0-4; 52 false calendar-year warnings (0.2035); built in a new session without
+  opening the 2008-2021 outcomes or findings (retro/README.md, "AXP 2022-2026").
   WFC (Wells Fargo & Company, NYSE: WFC, CIK 72971), the forty-sixth ticker, sits in `staging/retrospective/WFC` (2008-01-04 to 2009-12-31),
   a full-data batch and the second bank: the JPM engine's bank signal set (revenue, credit cost, the expense gap, nonaccrual assets
   against loans, the pre-tax margin) with Wells Fargo's own rule-T thresholds over 1997-2006; revenue is net interest income plus
