@@ -687,7 +687,8 @@ for acc, sid, title, q, note in (
         ("0001193125-13-034798", "NF45", "Netflix 8-K of 2013-02-01 (Items 1.01, 2.03): the 5.375% Senior Notes due 2021",
          "On February 1, 2013, the Company called the 2017 Notes for redemption on a redemption date of March 4, 2013.",
          "$500 million of 5.375% Senior Notes due 2021 issued 2013-02-01 and $200 million of Zero Coupon Senior Convertible Notes due 2018; "
-         "the 8.50% Senior Notes due 2017 called for redemption on 2013-03-04 (satisfied and discharged)"),
+         "the 8.50% Senior Notes due 2017 called for redemption on 2013-02-01, the redemption price deposited with the trustee "
+         "(satisfied and discharged)"),
         ("0001193125-13-167668", "NF48", "Netflix 8-K of 2013-04-23 (Item 3.02): the convertible notes converted",
          "On April 23, 2013, the aggregate principal amount of Notes that were mandatorily converted was $200 million and such Notes "
          "converted into approximately 2.3 million shares of Netflix’s common stock.",
