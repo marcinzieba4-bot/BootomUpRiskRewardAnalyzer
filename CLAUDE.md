@@ -1137,6 +1137,19 @@ touching either directory.
   is no print (the WM rule); dividends $0.31, $0.34, then $0.05 from the 8-K of 2009-03-06; DURABLE, no live theme; "Wachovia",
   "Pick-a-Pay" and "Wells Fargo Advisors" join the anachronism list; CHEAP 53, FAIR 29, RICH 23 of 105 dates (CHEAP to 2009-01-23, RICH
   and AVOID from the Q4 2008 print to the Q1 2009 print, FAIR or RICH after it on Wachovia's growth); any WFC profile in
-  `data/business_profiles.json` and `scripts/quality_classify.py` are 2026 analyses, never inputs (retro/README.md, "WFC").
+  `data/business_profiles.json` and `scripts/quality_classify.py` are 2026 analyses, never inputs (retro/README.md, "WFC"). From 2010 (a
+  full-data batch, `gen_wfc_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): the FY2009-FY2012 10-Ks are
+  four more vintages (no restatement of any year; each Q4 release's year and each 10-Q's signal rows equal the later filings, asserted);
+  GAAP every year (FY09 $1.75 after $0.76 of TARP preferred dividends, the deemed dividend on redemption included, a per-share effect
+  only; FY10 $2.21, FY11 $2.82, FY12 $3.36); no guide in any filing (the $11 billion expense target and the 55-59% efficiency ratio
+  range are cost components, quoted in `no_guide`, unencoded), so the last full year stands and BASE is the latest quarter's revenue
+  growth plus the buyback (Q4 2009's +139.5% against a quarter without Wachovia, as published; FAS 167 in 2010 as published); seven
+  Friday releases date their own week; dividends $0.12 (8-K of 2011-03-18), $0.22 (8-K of 2012-03-13, dated 2012-03-14), $0.25 (FY2012
+  10-K) and $0.30 (Q1 2013 10-Q; the release's rate "subject to Board approval" is an intention); the nonperforming-assets total is
+  narrower from Q2 2011, each print against its own year-ago column; DURABLE ("cyclically elevated credit costs" read as the economy's
+  cycle, label only); CLOUD (live 2012-10-30) read as out of scope, no 10-K naming cloud computing, every live theme's scope quoted from
+  2012-11-02 by the builder; RICH 142, CHEAP 62, FAIR 5 of 209 dates (CHEAP where the price sits under the 12x EPP floor, BASE being
+  negative or flat); FY2008 as a gap moves 93 classes, the batch's largest call; built in a new session without opening the 2008-2009
+  outcomes or findings (retro/README.md, "WFC 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

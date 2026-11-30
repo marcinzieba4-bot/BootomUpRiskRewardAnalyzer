@@ -37697,6 +37697,203 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
 
+### WFC 2010-2013: four 10-K vintages, Wachovia's last growth quarter, four dividend rates, CLOUD read on the filings, Friday releases
+
+209 weekly dates, 2010-01-08 to 2013-12-31 (52, 52, 52, 53), added to the 105 of 2008-2009 at the owner's request ("same rules as
+before"). The method is still r2, the engine and its rule-T thresholds are unchanged, and the batch was built in a new session without
+opening the earlier WFC outcomes or findings (`staging/retrospective/WFC/FINDINGS.md`, `SERIES.md` and the `outcome.json` files of
+2008-2009 were not read; none is an input). The code is the newest branch (`claude/determined-ramanujan-cxdmz3` at a4e363a6, "Merge WFC
+2008-2009"), built on with nothing else merged in. The 105 earlier models rebuild byte-identical after the changes below.
+
+```bash
+python3 -I retro/generators/wfc/gen_wfc_1013.py --filings <dir> --facts-in <the 2008-2009 sheet>   # 327 strings verbatim
+python3 retro/build_wfc.py --weekly 2010-01-04 2013-12-31                   # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/WFC/201[0-3]-*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series WFC
+for c in 2010-01-10 2010-01-20 2010-02-26 2010-04-21 2010-07-21 2010-10-20 2011-01-19 2011-02-25 2011-03-18 2011-04-20 2011-07-19 \
+         2011-10-17 2012-01-17 2012-02-28 2012-03-14 2012-04-13 2012-07-13 2012-10-12 2012-11-01 2013-01-11 2013-02-27 2013-04-12 \
+         2013-05-08 2013-07-12 2013-10-11 2014-01-01; do python3 retro/tools/firewall.py $c WFC; done
+```
+
+**A full-data batch.** On 2026-11-30 `www.sec.gov` (every filing document) and `data.sec.gov` (the submissions index) both served
+`edgar.py`'s generic client name with no contact address; no personal or guessed address was sent. Every filing below was downloaded and
+read as a document.
+
+What was read, and how (by the session's model directly, with no delegated transcription). The filing list is EDGAR's for CIK 72971,
+cut at 2013-12-31: nothing accepted later was downloaded or opened, so the Q4 2013 release (January 2014) and the FY2013 10-K were never
+fetched. Read by row and by search, as for 2008-2009: the annual reports (exhibit 13) of the FY2009-FY2012 10-Ks (the six-year summary,
+the consolidated statement of income and the quarterly financial data, by row and label) and their Items 1, 1A and 5 and risk factors,
+searched for the "why", the listing, every use of "cyclical" (and "cyclically", "cyclicality", "countercyclical") and of "cloud"; every
+earnings release of Q4 2009 to Q3 2013 (8-K exhibit 99.1: the five-quarter statement of income, the five-quarter balance sheet's
+period-end loans, the five-quarter nonaccrual loans and other (nonperforming) assets, the Tier 1 ratio, the quarter-and-year statement of
+the Q4 releases, the headlines, and the text searched for outlook, guidance, expectation, target and dividend sentences); the 10-Qs of
+Q1 2010 to Q3 2013, compared by script with their releases on every signal row (every one matches); all 73 8-Ks of the period that carry
+an item besides 9.01, by their item text, their exhibits searched for per-share, revenue, outlook, target and dividend statements. **Not
+read:** the 209 8-Ks of the period with item 9.01 only (exhibits to securities offerings), classified by item and not opened; the
+investor slides (each release's exhibit 99.2) beyond the keyword search; the 10-Qs' and 10-Ks' text outside the rows and sentences named
+here. The fact sheet is extended by a script (`retro/generators/wfc/gen_wfc_1013.py`, appending to the 2008-2009 sheet and asserting
+every earlier fact unchanged): each figure is read from its own row by label (the row is kept), every rate is computed, every quoted
+sentence is asserted present in its own filing, and the 327 new strings were checked with `verbatim.py` against their own filings
+(327/327). The new source ids are `WFC30`-`WFC52`, in publication order. Decided on 2026-11-30, before any 2010-2013 model was built or
+scored:
+
+- **Release timing.** Every earnings 8-K was accepted before the open (07:45-08:05 ET) and keeps its date. Seven of the sixteen came on a
+  Friday (2012-04-13, 2012-07-13, 2012-10-12, 2013-01-11, 2013-04-12, 2013-07-12, 2013-10-11), so the week has no later trading day and
+  the weekly date is the release day itself, public before the open (the builder's `release_time` check, the JPM 2010-2013 rule); the
+  others' weekly date is the next trading day. The four 10-Ks were accepted during market hours (2010-02-26 13:26, 2011-02-25 14:40,
+  2012-02-28 13:52 and 2013-02-27 11:07 ET) and keep their dates; the first two are Fridays and meet those weeks' closes. Each Q4 print
+  extends the history from its release to the 10-K (FY2009 for 5 dates, FY2010 for 5, FY2011 for 6, FY2012 for 7).
+- **Four 10-K vintages,** FY2009 to FY2012, each the ten fiscal years to the latest one, each year from the latest filing that reports
+  it: revenue and EPS from the six-year summary, diluted shares from the statement of income (three years), and a year no 2010-2013
+  10-K reports keeps the last earlier vintage's figure, source and publication date (so the split helper still restates 2000-2003 by
+  their own filings' dates). The summaries and statements agree on every year both print (asserted), and every year a later 10-K
+  republishes equals what the earlier vintage held: no restatement of revenue, EPS or shares in the period. 1999 leaves with the FY2009
+  10-K, 2001 (and its special charges) with the FY2011 10-K.
+- **EPS, the same rule:** diluted EPS, GAAP, each year from the latest filing that reports it. FY09 $1.75, FY10 $2.21, FY11 $2.82, FY12
+  $3.36.
+  - **No company figure excluding one-offs.** The releases give per-share effects only: "Diluted earnings per common share of $1.75
+    reduced by $0.76 per share for TARP preferred stock dividends, including the deemed dividend upon redemption of TARP preferred
+    stock" (Q4 2009), "Earnings per common share of $0.45 after integration expenses of $0.05 per common share" (Q1 2010). No year
+    meets the AAPL FY2002 test: the largest listed effect, FY2009's $0.76 of TARP preferred dividends (recurring coupons and the
+    redemption's deemed dividend together), is under half the year's EPS.
+  - **The provision stays the credit cost,** reserve releases included (2010-2013), as the reserve builds were (the JPM reading).
+    The Q3 2012 bankruptcy charge-offs under new OCC guidance, the Q4 2012 Independent Foreclosure Review accrual and foundation
+    contribution, the Freddie Mac and Fannie Mae repurchase resolutions (8-Ks of 2013-09-30 and 2013-12-30) and the Wachovia
+    integration costs reach the prints as published.
+  - **No EPS guide in any filing,** so the last full year stands (the rollover rule): FY08's $0.70 on 2010-01-08 and 2010-01-15, FY09's
+    $1.75 from the Q4 2009 print (2010-01-21) to 2011-01-14, FY10's $2.21 to 2012-01-13, FY11's $2.82 to 2013-01-04, FY12's $3.36 from
+    2013-01-11.
+- **No Q4 release restates the year before** (each one's prior-year EPS and revenue equal the vintage in force, asserted), and each 10-K
+  prints its year and its fourth quarter as the release did (asserted): no `restates` and no `restated` in the period.
+- **FAS 167 (2010-01-01).** From Q1 2010 the company consolidates variable interest entities under the new guidance, with no restatement
+  of earlier periods: loans, nonperforming assets, revenue and the provision of 2010 against 2009 carry it, as published (the JPM
+  reading of its 2010 consolidation).
+- **Wachovia's last growth quarter.** The Q4 2009 print's revenue growth is +139.5% against a fourth quarter of 2008 without Wachovia
+  (acquired 2008-12-31), as the release prints both columns; it is BASE on the 13 dates from 2010-01-21 to 2010-04-16, as the 2009 prints'
+  +96-117% were in 2009. From Q1 2010 both columns include Wachovia.
+- **No guide in any filing.** No release, 10-Q, 10-K or other 8-K of the period gives revenue, EPS or a margin in numbers. The outlooks
+  are credit words ("Based on our current forecasts, we expect continued improvement in credit in 2012", Q4 2011), merger-integration
+  costs and savings, and two expense targets: "targeting $11 billion of noninterest expense for fourth quarter 2012" (Q2 2011) and "we
+  will operate within our 55 to 59 percent efficiency ratio range" (Q2 2012; the range "we cited at our 2012 Investor Day", which was not
+  filed). An expense level and an efficiency ratio (noninterest expense over revenue, before the provision) are cost components, not a
+  pre-tax margin, revenue or EPS guide (the JPM and MSFT segment reading); both are recorded in the sheet (`no_guide`, quoted) and
+  neither is encoded. BASE stays the latest quarter's revenue growth plus the buyback term, with no margin step.
+- **Dividends,** the latest declared quarterly rate, each from the first filing that states it:
+  - $0.12 from the 8-K of 2011-03-18 (accepted 13:44 ET, so it meets that day's close: "The quarterly dividend rate increase to $0.12
+    per share was part of the capital plan the Company submitted to the Federal Reserve Board in January 2011."; the 8-K's $0.07 is the
+    increment declared to bring the first quarter to the new rate);
+  - $0.22 from the 8-K of 2012-03-13 (accepted 20:35 ET, after the close: 2012-03-14; "Wells Fargo & Company Increases Quarterly Cash
+    Dividend Rate to $0.22");
+  - $0.25 from the FY2012 10-K (2013-02-27: "In January 2013, the Company increased its dividend to $0.25 per share"; the January
+    declaration itself was not filed, and the Q4 2012 release prints only the $0.22 declared in the fourth quarter);
+  - $0.30 from the Q1 2013 10-Q (2013-05-08, 10:03 ET: "The capital plan included an increase in our second quarter 2013 common stock
+    dividend rate to $0.30 per share, which was approved by the Board on April 23, 2013."). The Q1 2013 release (2013-04-12) gives it
+    only as a rate "subject to Board approval": an intention, not a declared rate (the JPM 2013 reading), so the models of 2013-04-26 and
+    2013-05-03, after the declaration, carry $0.25.
+- **Signals and thresholds: unchanged** (rule T over 1997-2006, frozen at the 2008 vintage). Each value is the release's own against
+  the year-ago quarter in the same release. The labels change and are read by position in the release: the period-end loans total is
+  the five-quarter balance sheet's last loans row ("Total loans (net of unearned income)" to Q4 2011, "Total loans" from Q1 2012), the
+  one just above the five-quarter nonperforming-assets table, and the nonperforming-assets total is that table's ("Total nonaccrual loans
+  and other nonperforming assets" to Q1 2011, "Total nonperforming assets" from Q2 2011, a slightly narrower total: the Q2 2011 release
+  prints Q2 2010 at $32,805M, the Q2 2010 release $32,936M). Each print compares its own two columns, so the seam never enters a growth
+  rate; every quarter's figures equal its 10-Q.
+- **Durability: DURABLE, risk 2,** in each 10-K's own words ("We are a diversified financial services company." "The financial services
+  industry is highly competitive."; "The economic recession could reduce demand for our products and services and lead to lower revenue
+  and lower earnings." FY2009; "A worsening of economic conditions could reduce demand ..." FY2010; "our financial results have been,
+  and will continue to be, materially affected by general economic conditions" FY2011 and FY2012). No 10-K calls the business cyclical:
+  every use of the word and its forms is asserted against a list, and they are of its credit costs in the recession ("experienced
+  cyclically elevated credit costs", FY2009 and FY2010), of borrowers' businesses ("consumer cyclical goods and services", FY2009), of
+  the timing of expenses or the efficiency ratio ("may vary due to cyclical or seasonal factors", FY2011 and FY2012), of the
+  forward-looking factors ("business and economic cyclicality"), of a capital rule ("countercyclical buffer", FY2012) and of a loan
+  category ("Cyclical retailers"). "Cyclically elevated credit costs" comes closest to the company's own cycle; it is read as the
+  economy's cycle in the credit cost, which the signals score, not a label of the business (label only).
+- **CLOUD, live from 2012-10-30, read on Wells Fargo's own filings.** Its scope ("public cloud displaces on-premise hardware, storage,
+  legacy databases and data-center outsourcing") names no bank, and no 10-K of the period names cloud computing (the FY2010 and FY2011
+  10-Ks' only "clouds" is a mortgage title argument, "clouds the ownership of the loan"; asserted). The watch list stays empty, and from
+  2012-11-02 the "why" quotes every live theme's scope: the builder now reads the live themes from `taxonomy_eras.json` on each date and
+  refuses one it has no reading for (no other theme is live by 2013-12-31). The 2008-2009 models are unchanged by it (OFFSHORE alone).
+- **The segment line** is each 10-K's own: Community Banking; Wholesale Banking; and Wealth, Brokerage and Retirement (the FY2008
+  vintage's Wells Fargo Financial line stays on its dates).
+- **Adds nothing:** the Wachovia regulatory settlement (2010-03-17), the Treasury warrant auction and offering (2010-05-21, 2010-05-26),
+  the Wells Fargo Financial restructuring (2010-07-07; its charges reach the prints), the foreclosure-affidavit statement (2010-10-27),
+  the mortgage servicing settlement (2012-02-10), the Independent Foreclosure Review settlement (2013-01-08), the Freddie Mac and Fannie Mae
+  repurchase resolutions (2013-09-30, 2013-12-30), the SEC investigation closing (2012-11-28), the derivative-litigation notice
+  (2012-12-21); the trust preferred redemptions, the replacement capital covenant amendment, the Series I preferred issue, the debt tender
+  and exchange offers; the officer, bylaw and annual-meeting 8-Ks. None states a guide, a restatement or a dividend rate.
+
+Controls and checks (before any outcome):
+- **Generator assertions.** Every signal row of every 10-Q (Q1 2010 to Q3 2013) matches its release; each 10-K's statement of income
+  equals its Q4 release's year and its quarterly table the release's fourth quarter and year-ago quarter; each Q4 release's prior year
+  equals the vintage in force; each vintage's summary and statement agree; every year a later 10-K republishes equals the earlier
+  vintage's (checked by script: no difference in EPS, revenue or shares). Nothing in the period is restated.
+- **Regression:** the 105 dates of 2008-2009 rebuild byte-identical with the builder's theme reading (only OFFSHORE is live on them).
+  The shared code is untouched but for WFC's entries: the firewall's WFC block also plants a later `no_guide` outlook and a later
+  vintage with a planted "why".
+- **Controls** (`controls.py WFC 2010-01-01 2013-12-31`): 28 controls (each print's quarter EPS, each Q4 print's full-year revenue,
+  each vintage's last EPS year, each dividend) change no model dated before their publication, and all 28 change the first weekly date
+  on or after it (none inert).
+- **Leak scan:** 55 hits in 92,153 (model, later token) pairs, all read and dismissed: each is a close, 52-week high or 52-week low that
+  coincides with a later figure (the 2011-08-10 close of $22.88, every model's 52-week low from 2011-08-12 to 2012-08-03, against Q1
+  2013's nonperforming assets of $22.876 billion; $29.22, $33.07 and $33.31 against the FY2011 and FY2012 pre-tax margins and a 2013
+  quarter's). As a positive control, the latest print in force shows a token of its own in 209 of 209 models.
+- **Forward references:** 0 in 49 dated facts. **Self-text scan:** 0 misses in 588 tokens (every capitalized word, dollar figure and
+  year in each fact's own words is in a Wells Fargo filing of 2010-2013 published by its date).
+- **Reading the models.** The CLOUD wording first appears on 2012-11-02 (2012-10-26 still names OFFSHORE alone); each vintage quotes only
+  its own 10-K's words; the FAS 167 note names only January 1, 2010, a date its own release (2010-01-20) states as past.
+- **`retro_tool run` passes on all 209 dates.** Its only warning, on the 13 dates of 2011-07-20 to 2011-10-14, is a number that looks
+  like a year: the FY2011E revenue of $81.2051 billion.
+- **Firewall:** FIREWALL_RESULT
+
+Seen in the build (method behaviour, not tuned). The anchor years are FY09's $1.75 (2010), FY10's $2.21 (2011), FY11's $2.82 (2012) and
+FY12's $3.36 (2013), against a ten-year window whose median falls from 15.0x to 13.7x and whose 10th percentile falls from 13.2x to 9.7x
+as the 2009 prices on FY2008's $0.70 enter it:
+- **RICH 142, CHEAP 62, FAIR 5; legacy tier AVOID 154, WATCHLIST 40, BUY 15.** 2010: RICH 37, CHEAP 13, FAIR 2; 2011: RICH 31, CHEAP 18,
+  FAIR 3; 2012: RICH 39, CHEAP 13; 2013: RICH 35, CHEAP 18. Robustness agrees on a single class on 51 of the 209 dates.
+- **The class follows the EPP floor.** BASE is negative or near zero from Q1 2010 (revenue growth of -7.1% to +8.1% plus the buyback
+  term: EPS -10.6% to +3.4%/yr), so the price clears the 15% hurdle only from under the floor of 12x the anchor year: CHEAP on the dates
+  the close is below it or within a few cents of it (11.4-11.9x in 2011, 10.4-11.3x in 2012-2013), RICH above it (12.0-19.2x), with FAIR
+  between on 5 dates. In 2010 the price is 16-19x FY09's $1.75, the 69th-77th percentile, and RICH from the Q1 2010 print on.
+- **Wachovia's last quarter carries early 2010.** On the 13 dates from the Q4 2009 print (2010-01-21 to 2010-04-16) BASE is the Q4 2009
+  revenue growth of +139.5% (a fourth quarter of 2008 without Wachovia), so BASE, BULL and XBULL are +136-137%/yr and the class CHEAP and
+  BUY at 16x; on 2010-01-08 and 2010-01-15 FY08's $0.70 still anchors (41x, FAIR).
+- **BEAR and XBULL are 2008:** BEAR is FY07's $2.38 to FY08's $0.70, -70.6%/yr, on every date (a BEAR price of $0.79 to $2.81); XBULL
+  is FY08 to FY10, +77.7%/yr, from the Q4 2010 print. Both sit far outside the price, so the tier rests on BASE and the floor.
+- **The signals** score near the top from 2010: the provision falls as a share of revenue from Q2 2010 (-1,398bp in Q1 2011, -713bp in Q3 2013),
+  nonperforming assets shrink against loans from Q2 2011 (-8.9 to -22.9pp) and the pre-tax margin widens from Q3 2010 (+350 to +801bp); revenue
+  growth is the weak signal (-7.1% in Q3 2010, -1.7% to +0.4% in 2013).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `retro/generators/wfc/sens_wfc_1013.py`; no outcome consulted):
+- FY2008 out of the history as a gap (the 2008-2009 batch's largest call, its credit reserve build and impairment read as one-offs; its
+  own days out of the window, the years before kept, the milder of the two readings): 93 classes (66 RICH to CHEAP, 22 RICH to FAIR,
+  5 FAIR to CHEAP) and 154 tiers, the largest call of the batch: BEAR becomes FY2000-FY2001's and the window loses the 2008-2009 lows;
+- FY2009 at $2.51, with the $0.76 of TARP preferred dividends added back (no filing prints it, so no rule says so): 38 classes (30 RICH
+  to CHEAP, 4 RICH to FAIR, 3 CHEAP to RICH, 1 FAIR to RICH), 43 tiers;
+- no net share issuance or repurchase in BASE (a flat share history): 38 classes (21 RICH to FAIR, 17 RICH to CHEAP), 36 tiers;
+- the Q4 2009 print's revenue growth at 0% (Wachovia out of BASE; no filing gives it without Wachovia): 13 classes (CHEAP to RICH),
+  13 tiers;
+- the $0.30 dividend from the Q1 2013 release's rate "subject to Board approval": no class, no tier;
+- every data signal at its BEAR value: 46 classes (35 CHEAP to RICH, 6 CHEAP to FAIR, 5 FAIR to RICH), no tier; at its XBULL value:
+  4 classes (RICH to FAIR), no tier.
+
+Judgement calls that could carry hindsight:
+- everything listed for 2008-2009 still stands, and FY2008 kept at GAAP now moves the most (93 classes, 154 tiers): it sets BEAR on
+  every date and puts the 2009 lows in the window;
+- FY2009 kept at GAAP after the TARP preferred dividends and the deemed dividend on redemption (38 classes), by a builder who knows
+  the repayment was a one-time event;
+- Wachovia in the Q4 2009 growth rate as published (13 classes) and FAS 167's consolidations in the 2010 growth rates as published;
+- the expense target and the efficiency ratio range read as cost components, not a margin guide (no class was tested: method r2 has no
+  input for an efficiency ratio);
+- "experienced cyclically elevated credit costs" read as the economy's cycle in the credit cost, not a cyclical label (label only);
+- CLOUD read as out of scope for a bank (label only; the watch list is empty either way);
+- the signals' thresholds, set on 1997-2006, score the falling provisions of 2010-2013 near the top band (46 classes at BEAR);
+- the parts of the filings listed above as not read: a guide in an unread exhibit or slide would be missed.
+
+The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
