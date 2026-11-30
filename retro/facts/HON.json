@@ -224,7 +224,7 @@
     "2006": "HN8"
    },
    "shares_note": "diluted average shares, millions (each 10-K's earnings per share note, 'Total average shares' assuming dilution)",
-   "normalization": "diluted EPS from continuing operations (before the 2005 cumulative effect of the accounting change), each year from the latest filing that reports it, GAAP: no year from 2003 has listed one-off items near its income (the total net repositioning and other charges, pre-tax, are $278M, $775M, $412M, $483M, $543M and $1,012M in 2003-2008 against income from continuing operations of $1,309M to $2,792M; 2008's charges are offset by the $623M pre-tax gain on the Consumables Solutions sale), and Honeywell publishes no annual EPS excluding them",
+   "normalization": "diluted EPS from continuing operations (before the 2005 cumulative effect of the accounting change), each year from the latest filing that reports it, GAAP: no year from 2003 has listed one-off items near its income (the total net repositioning and other charges, pre-tax, are $278M, $775M, $412M, $483M in 2003-2006 against income from continuing operations of $1,246M to $2,078M), and Honeywell publishes no annual EPS excluding them",
    "pe_window_start": "2003-01-01",
    "prev_fy_op_margin": 13.01,
    "prev_fy_op_margin_note": "FY06 total segment profit $4,080M / net sales $31,367M (FY2006 10-K), the segment margin, Honeywell's own measure",
@@ -334,7 +334,7 @@
     "2007": "HN9"
    },
    "shares_note": "diluted average shares, millions (each 10-K's earnings per share note, 'Total average shares' assuming dilution)",
-   "normalization": "diluted EPS from continuing operations (before the 2005 cumulative effect of the accounting change), each year from the latest filing that reports it, GAAP: no year from 2003 has listed one-off items near its income (the total net repositioning and other charges, pre-tax, are $278M, $775M, $412M, $483M, $543M and $1,012M in 2003-2008 against income from continuing operations of $1,309M to $2,792M; 2008's charges are offset by the $623M pre-tax gain on the Consumables Solutions sale), and Honeywell publishes no annual EPS excluding them",
+   "normalization": "diluted EPS from continuing operations (before the 2005 cumulative effect of the accounting change), each year from the latest filing that reports it, GAAP: no year from 2003 has listed one-off items near its income (the total net repositioning and other charges, pre-tax, are $278M, $775M, $412M, $483M, $543M in 2003-2007 against income from continuing operations of $1,246M to $2,444M), and Honeywell publishes no annual EPS excluding them",
    "pe_window_start": "2003-01-01",
    "prev_fy_op_margin": 13.46,
    "prev_fy_op_margin_note": "FY07 total segment profit $4,654M / net sales $34,589M (FY2007 10-K), the segment margin, Honeywell's own measure",
@@ -452,7 +452,7 @@
     "2008": "HN10"
    },
    "shares_note": "diluted average shares, millions (each 10-K's earnings per share note, 'Total average shares' assuming dilution)",
-   "normalization": "diluted EPS from continuing operations (before the 2005 cumulative effect of the accounting change), each year from the latest filing that reports it, GAAP: no year from 2003 has listed one-off items near its income (the total net repositioning and other charges, pre-tax, are $278M, $775M, $412M, $483M, $543M and $1,012M in 2003-2008 against income from continuing operations of $1,309M to $2,792M; 2008's charges are offset by the $623M pre-tax gain on the Consumables Solutions sale), and Honeywell publishes no annual EPS excluding them",
+   "normalization": "diluted EPS from continuing operations (before the 2005 cumulative effect of the accounting change), each year from the latest filing that reports it, GAAP: no year from 2003 has listed one-off items near its income (the total net repositioning and other charges, pre-tax, are $278M, $775M, $412M, $483M, $543M, $1,012M in 2003-2008 against income from continuing operations of $1,246M to $2,792M; 2008's charges are offset by the $623M pre-tax gain on the Consumables Solutions sale), and Honeywell publishes no annual EPS excluding them",
    "pe_window_start": "2003-01-01",
    "prev_fy_op_margin": 13.25,
    "prev_fy_op_margin_note": "FY08 total segment profit $4,845M / net sales $36,556M (FY2008 10-K), the segment margin, Honeywell's own measure",

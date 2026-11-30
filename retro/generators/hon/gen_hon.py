@@ -324,19 +324,35 @@ FIRST_EXCL = {
              "year); the FY2001 10-K gives only the per-share effect of its charges ('" + L01 + "'), never an EPS without them (the SCHW "
              "and LYB per-share-effect rule); it falls before FY2002 in any case"),
 }
-NORM = ("diluted EPS from continuing operations (before the 2005 cumulative effect of the accounting change), each year from the latest "
-        "filing that reports it, GAAP: no year from 2003 has listed one-off items near its income (the total net repositioning and other "
-        "charges, pre-tax, are $278M, $775M, $412M, $483M, $543M and $1,012M in 2003-2008 against income from continuing operations of "
-        "$1,309M to $2,792M; 2008's charges are offset by the $623M pre-tax gain on the Consumables Solutions sale), and Honeywell "
-        "publishes no annual EPS excluding them")
+CHG = {}          # total net repositioning and other charges, pre-tax, each year from the latest 10-K that reports it
+
+
+def norm(fy, inc):
+    """The vintage's normalization note: only the years it holds (no later year's charges or gains)."""
+    ys = [y for y in range(2003, fy + 1)]
+    lo, hi = min(inc[y] for y in ys), max(inc[y] for y in ys)
+    tail = ("; 2008's charges are offset by the $623M pre-tax gain on the Consumables Solutions sale" if fy >= 2008 else "")
+    return ("diluted EPS from continuing operations (before the 2005 cumulative effect of the accounting change), each year from the "
+            "latest filing that reports it, GAAP: no year from 2003 has listed one-off items near its income (the total net repositioning "
+            f"and other charges, pre-tax, are {', '.join(f'${CHG[y]:,.0f}M' for y in ys)} in 2003-{fy} against income from continuing "
+            f"operations of ${lo:,.0f}M to ${hi:,.0f}M{tail}), and Honeywell publishes no annual EPS excluding them")
 
 
 def charges(f, n):
-    v, t = row(D[f], r"Total net repositioning and other charges", r"(?i)^Note \d+\s*[—-]+\s*Repositioning and Other Charges", n=n)
+    v, t = row(D[f], r"Total net repositioning and other charges\.?", r"(?i)^Note \d+\s*[—-]+\s*Repositioning and Other Charges", n=n)
     return v
 
 
 assert charges("F2005", 3) == [412, 775, 278] and charges("F2006", 3) == [483, 412, 775] and charges("F2008", 3) == [1012, 543, 483]
+assert charges("F2007", 3) == [543, 483, 412]
+CHG.update({2003: 278, 2004: 775, 2005: 412, 2006: 483, 2007: 543, 2008: 1012})
+quote(D["F2008"], "The pre-tax gain of $623 million is classified as Other (Income)/Expense in our Statement of Operations.")
+# income from continuing operations, each vintage's Item 6 (five years)
+INC = {}
+for f, fy in (("F2006", 2006), ("F2007", 2007), ("F2008", 2008)):
+    v = row(D[f], r"Income (\(loss\) )?from continuing operations", I6, n=5)[0]
+    INC[fy] = dict(zip(range(fy, fy - 5, -1), v))
+INC[2008][2003] = INC[2007][2003]
 
 
 def eps_note_shares(f):
@@ -388,7 +404,7 @@ def vintage(f, fy, eps, eps_src, rev, rev_src, sh, sh_src, lead, cyc, div_q, div
         "diluted_shares_m": {str(y): round(v, 3) for y, v in sorted(sh.items())},
         "shares_sources": {str(y): s for y, s in sorted(sh_src.items())},
         "shares_note": "diluted average shares, millions (each 10-K's earnings per share note, 'Total average shares' assuming dilution)",
-        "normalization": NORM, "pe_window_start": "2003-01-01",
+        "normalization": norm(fy, INC[fy]), "pe_window_start": "2003-01-01",
         "prev_fy_op_margin": m(sp[0], rv[0]),
         "prev_fy_op_margin_note": (f"FY{fy % 100:02d} total segment profit ${sp[0]:,.0f}M / net sales ${rv[0]:,.0f}M (FY{fy} 10-K), the "
                                    "segment margin, Honeywell's own measure"),
