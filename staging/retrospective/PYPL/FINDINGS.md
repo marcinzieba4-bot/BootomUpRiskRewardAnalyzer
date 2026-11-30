@@ -8,8 +8,8 @@ hypotheses to test on other tickers or periods.
 ## Totals (101 dates, 2016-01-29 to 2017-12-29; every date has its 2-year and 3-year horizons)
 
 - **Class CHEAP 54, RICH 44, FAIR 3; legacy tier BUY 69, AVOID 24, ACCUMULATE 6, WATCHLIST 2.** Every date but one cleared the 15%/yr
-  hurdle over two years (100 of 101) and all 101 beat SPY over two and three years: PYPL rose from $34-79 to $84-128 within the
-  horizons. In a series where everything worked, the test is the ordering, not the hit rate.
+  hurdle over two years (100 of 101) and all 101 beat SPY over two and three years: PYPL closed between $73.86 and $120.12 two years after these
+  dates (the as-of closes were $34.30 to $78.57). In a series where everything worked, the test is the ordering, not the hit rate.
 - **By the 2-year call check:** CHEAP held on all 54 (median +122.9%); FAIR (3) and RICH (44) held on none, as the stock kept rising
   (RICH median +87.0%, 43 of 44 still clearing the hurdle).
 - **The ordering held loosely.** The 24 AVOID dates (2017-07-14 to 2017-12-29, at 43.8-58.2x the GAAP guide) returned a median +53.2%
