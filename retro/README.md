@@ -33610,7 +33610,13 @@ Controls and checks (before any outcome):
 - **Leak scan:** 0 hits in 64,761 (model, later token) pairs; positive control 209 of 209. **Forward references:** 0 in 67 facts.
   **Self-text scan:** 0 misses in 596 tokens with `--allow April` (the one miss was the builder's fixed "Q1 print (late April)", a method
   word no January 2014 filing carries).
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 19 cutoffs (2014-01-03, 2014-01-17, 2014-01-31, 2014-03-03, 2014-04-25, 2014-07-29, 2014-10-24, 2014-11-13, 2015-01-02, 2015-01-23,
+  2015-02-03, 2015-03-02, 2015-10-27, 2016-02-02, 2016-02-25, 2017-01-31, 2017-02-21, 2017-10-26 and 2018-01-01: 314 to 523 dates each,
+  2008-2013 included), 0 files changed and no planted text. The UPS plant gains a later point, a later revenue growth guide and planted
+  e-commerce words (`ecommerce_quote`); the rest is the 2008-2013 plant. The positive controls are the 44 controls above. (A first attempt
+  ran the cutoffs in parallel; the firewall plants into the working tree, so those runs collided and were discarded; the 19 were rerun one
+  at a time.)
 
 Seen in the build (method behaviour, not tuned). The window is UPS's own ten years (median 18.3-19.1x); the current-FY guide midpoints
 put the stock at 16.4-22.6x ($103 on FY13E $4.75 in January 2014, $119 on FY17E $5.975 at the end of 2017), mostly above the median,
