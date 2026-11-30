@@ -34,7 +34,11 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
         fy = f"{g.group(1)[:2]}{g.group(1)[4:]} (the {g.group(3)}'s ${g.group(2)})"
     else:
         g = re.search(r"(FY\d{4}E): no numeric EPS guide yet, (FY\d\d)'s \$([\d.]+) stands", eps)
-        fy = f"{g.group(1)[:2]}{g.group(1)[4:]} (no guide: {g.group(2)}'s ${g.group(3)})"
+        if g:
+            fy = f"{g.group(1)[:2]}{g.group(1)[4:]} (no guide: {g.group(2)}'s ${g.group(3)})"
+        else:   # (HON 2018-2021) the year's guide suspended
+            g = re.search(r"(FY\d{4}E): the guide suspended \((.+?)\), (FY\d\d)'s \$([\d.]+) stands", eps)
+            fy = f"{g.group(1)[:2]}{g.group(1)[4:]} (suspended: {g.group(3)}'s ${g.group(4)})"
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)
     lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d \d{4})'", m).group(1)
     h2, h3 = o["horizons"].get("2y"), o["horizons"].get("3y")
