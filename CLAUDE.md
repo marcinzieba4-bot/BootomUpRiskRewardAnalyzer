@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2026-11-27 so far), WM (2008-01-04 to 2026-11-27 so far), WFC (2008-01-04 to 2021-12-31 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-11-27 so far), AXP (2008-01-04 to 2021-12-31 so far), META (from its 2012 listing: 2012-05-18 to 2021-12-31 so far), NFLX (2008-01-04 to 2017-12-29 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2026-11-27 so far), WM (2008-01-04 to 2026-11-27 so far), WFC (2008-01-04 to 2021-12-31 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-11-27 so far), AXP (2008-01-04 to 2021-12-31 so far), META (from its 2012 listing: 2012-05-18 to 2021-12-31 so far), NFLX (2008-01-04 to 2021-12-31 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM", "WFC", "PYPL", "AXP", "META", "NFLX"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -1103,7 +1103,7 @@ touching either directory.
   dates (CHEAP on every date from 2023-02-10, the window's median 36-49x against 7-23x); no tested encoding moves more than 18 classes
   (the signals at XBULL; the non-GAAP guide 16); built in a new session without opening the 2016-2021 outcomes or findings
   (retro/README.md, "PYPL 2022-2026").
-  NFLX (Netflix, Inc., Nasdaq: NFLX, CIK 1065280), the fiftieth ticker, sits in `staging/retrospective/NFLX` (2008-01-04 to 2009-12-31),
+  NFLX (Netflix, Inc., Nasdaq: NFLX, CIK 1065280), the fiftieth ticker, sits in `staging/retrospective/NFLX` (2008-01-04 to 2021-12-31),
   a full-data batch (www.sec.gov and data.sec.gov served a generic client name on 2026-11-30): the CRM machinery (`build_nflx.py`,
   `nflx_engine.py.tmpl`, `retro/generators/nflx/`) with a calendar fiscal year; prices as traded (Yahoo's 2015 seven-for-one and 2025
   ten-for-one splits undone, x70; the 2004 two-for-one is the `splits` record and precedes every filing a model reads); EPS is GAAP diluted
@@ -1140,7 +1140,21 @@ touching either directory.
   (n/r on Q4 2013) through `nflx3_engine.py.tmpl`; CLOUD, ECOMMERCE, STREAMING (Netflix's own market, the LLY GLP1 reading) and
   ENERGY_TRANSITION out of scope (text only); "Narcos" and "Stranger Things" join the anachronism list; RICH on all 209 dates (96-1,252x
   the last full year's EPS), and only a five-year window moves a class (67); built in a new session without opening the 2008-2013
-  outcomes or findings (retro/README.md, "NFLX 2014-2017").
+  outcomes or findings (retro/README.md, "NFLX 2014-2017"). From 2018 (a full-data batch, `gen_nflx_1821.py` appending to the 2008-2017
+  sheet, every earlier fact asserted unchanged): the FY2017-FY2020 10-Ks are four more vintages, GAAP every year (FY17 $1.25 with the
+  $79.1 million Tax Act charge, under half the year and no figure without it; FY18 $2.68, FY19 $4.13, FY20 $6.08), the ten fiscal years
+  to the latest one; no letter gives a fiscal-year EPS or revenue figure, so the last full year's EPS stands (the rollover rule); every
+  letter's consolidated next-quarter revenue point is BASE (the level rule: +16% to +41%); each year's operating margin target is a
+  guided step (FY2018 10%, then the "10%-11%" range at its midpoint, `op_margin_range`, new, through the "lower end" words; FY2019 13%;
+  FY2020 16%, then 18%; FY2021 19%, then 20%); the subscriber signal reads total memberships to Q3 2018 and the summary table's paid
+  memberships from Q4 2018 (a seam, `subs_paid`, through `nflx4_engine.py.tmpl`); the 2019-01-02 reclassification of personnel costs into
+  cost of revenues is in the gross margin as each letter shows both columns; the $5 billion repurchase authorization of March 2021 and the
+  2021 repurchases are capital-return text (`buyback_programs`, new for NFLX); the debt 8-Ks and revolver amendments are balance text;
+  DURABLE, every live theme out of scope on the 10-Ks' own words (EV and CRYPTO from their live dates: no 10-K names them; the e-commerce
+  competitor sentence quoted, text only); "Bridgerton" and "Squid Game" join the anachronism list; RICH 44 (2018, on FY17's $1.25), FAIR
+  10, CHEAP 155 (every date from the Q4 2018 print, the ten-year median 116-131x holding 2012's and 2015-2016's low earnings); a five-year
+  window moves 75 classes, no margin step 44, the signals at BEAR or XBULL 38; built in a new session without opening the 2008-2017
+  outcomes or findings (retro/README.md, "NFLX 2018-2021").
   META (Facebook, Inc., NASDAQ: FB, CIK 1326801), the forty-ninth ticker, from its 2012-05-18 listing (2012-05-18 to 2017-12-29 so far),
   a full-data batch: META is the series key and Yahoo's symbol, the models print Facebook, Inc. and FB (`LISTED_SYMBOL`, the BKR
   encoding); every weekly date before the listing (228, 2008-01-04 to 2012-05-11) is refused, no pre-IPO price standing in (the CTVA and

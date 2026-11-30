@@ -9,7 +9,7 @@ The generic retro/tools/controls.py alters a print's eps_q alone, which build_nf
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived, each Q4 print's full-year EPS is
 raised by $0.10, each vintage's last-year EPS and revenue are raised, each fiscal-year EPS guide's range is raised by $0.10, each
 next-quarter revenue guide by 5% (its growth re-derived), and each debt note's text is changed; (NFLX 2014-2017) each fiscal year's
-words and the 2015 split's label are changed too.
+words and the 2015 split's label are changed too; (NFLX 2018-2021) each repurchase fact's text.
 """
 import argparse
 import contextlib
@@ -114,6 +114,10 @@ for i, x in enumerate(facts0.get("guidance_policy", [])):
     if inside(x):
         cs.append((f"guidance policy of {x['published']}, text changed", x["published"],
                    lambda f, i=i: f["guidance_policy"][i].update(quote="CONTROL")))
+for i, x in enumerate(facts0.get("buyback_programs", [])):     # (NFLX 2018-2021) the repurchase authorization and sentences
+    if inside(x):
+        cs.append((f"repurchase fact of {x['published']}, text changed", x["published"],
+                   lambda f, i=i: f["buyback_programs"][i].update(note="CONTROL")))
 for i, d in enumerate(facts0.get("debt", [])):
     if inside(d):
         cs.append((f"debt note of {d['published']}, text changed", d["published"], lambda f, i=i: f["debt"][i].update(note="CONTROL")))

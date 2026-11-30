@@ -2753,6 +2753,18 @@
     "note": "a later Netflix original series (NFLX 2014-2017): first in the filings read for NFLX (every 8-K, 10-Q and 10-K under CIK 1065280 from 2002) in the Q4 2015 letter to shareholders, 8-K 0001065280-16-000044, accepted 2016-01-19 16:13 ET (after the close: counts from 2016-01-20); no model of any ticker contains the phrase"
    },
    {
+    "term": "Bridgerton",
+    "first_seen": "2021-01-20",
+    "approx": false,
+    "note": "a later Netflix original series (NFLX 2018-2021): first in the filings read for NFLX (every 8-K, 10-Q and 10-K under CIK 1065280 from 2002) in the Q4 2020 letter to shareholders, 8-K 0001065280-21-000037, accepted 2021-01-19 16:02 ET (after the close: counts from 2021-01-20); no model of any ticker contains the word"
+   },
+   {
+    "term": "Squid Game",
+    "first_seen": "2021-10-20",
+    "approx": false,
+    "note": "a later Netflix original series (NFLX 2018-2021): first in the filings read for NFLX (every 8-K, 10-Q and 10-K under CIK 1065280 from 2002) in the Q3 2021 letter to shareholders, 8-K 0001065280-21-000362, accepted 2021-10-19 16:02 ET (after the close: counts from 2021-10-20); no model of any ticker contains the phrase"
+   },
+   {
     "term": "WhatsApp",
     "first_seen": "2014-02-20",
     "note": "the messaging app Facebook agreed to acquire in 2014; first in a Facebook filing in the 8-K of 2014-02-19 (accepted 16:59 ET, after the close), EDGAR full-text search"
