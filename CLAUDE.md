@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2013-12-31 so far), HON (2008-01-04 to 2013-12-31 so far), WM (2008-01-04 to 2013-12-31 so far) and MMM (2008-01-04 to 2009-12-31 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2013-12-31 so far), HON (2008-01-04 to 2013-12-31 so far), WM (2008-01-04 to 2013-12-31 so far) and MMM (2008-01-04 to 2013-12-31 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -901,5 +901,18 @@ touching either directory.
   the operating margin excluding special items, sales and the price change under rule T over 1997-2006; DURABLE (no 10-K says cyclical),
   no live theme; the live `data/business_profiles.json` profile and `scripts/quality_classify.py` are 2026 analyses, never inputs; CHEAP
   96, FAIR 4, RICH 5 of 105 dates, BUY on all; a five-year window moves 29 classes, the signals at BEAR 31 (retro/README.md, "MMM").
+  From 2010: seven more vintages (the FY2009-FY2012 10-Ks and the 8-Ks of 2010-05-17, 2011-05-26 and 2013-05-16 recasting segments, the
+  last into five; consolidated figures asserted unchanged); EPS at the company's figure excluding special items where printed (FY09 $4.69,
+  FY10 $5.75 without the $84M Medicare Part D tax charge), GAAP for FY11 $5.96 and FY12 $6.32 (no special item); the EPS ranges, "GAAP"
+  from the Q4 2009 release, at the figure excluding the Medicare charge in 2010, FY2011's with the recurring pension increase and FY2012's
+  Q3 range with the Ceradyne costs as published, words (the 8-K of 2010-03-26) keep the last range; the fiscal-year sales ranges in
+  dollars (FY2010-FY2012, from the December outlook 8-Ks, the 8-K of 2009-12-08's FY2010 outlook added to the sheet) read as growth on
+  the last full year (`rev_guide_usd_b`, the UNH, LLY and HON rule) until an organic local-currency range (from Q2 2012) replaces them;
+  the Q2 2010 sales range in dollars feeds nothing (the ACN FY08 rule); "approximately 22.5 percent" (Q3 2010) and FY2012's ranges are
+  guided margin steps, "to exceed" a bound with no step; local-currency sales from Q1 2012 are organic plus acquisitions, the two rows
+  the table states; the 8-K of 2013-12-17's $0.855 dividend (the OKE rule); CLOUD out of scope, no 10-K naming cloud (`cloud_note`),
+  DURABLE; CHEAP 173 (2010-2012 and early 2013), FAIR 1, RICH 35 (from 2013-05-10) of 209 dates; a five-year window moves 70 classes,
+  the signals at BEAR 49, every guide reading none; built in a new session without opening the 2008-2009 outcomes or findings
+  (retro/README.md, "MMM 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

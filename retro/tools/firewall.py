@@ -204,7 +204,9 @@ MMM: a print whose local-currency
 sales, price, sales, operating margin, EPS, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage before CUTOFF, a later vintage with planted texts, figures, groups, window start and per-year publication dates, a later guide
 with every guided field (an EPS range, a bound, a local-currency sales range, a margin range, volume and currency guides and words) and
-a later bound-only guide for every guided year; a CLOUD event
+a later bound-only guide for every guided year, then (MMM 2010-2013) a later sales range in dollars with a margin bound, EPS words and
+a quarter's sales note for every guided year, a planted margin basis on the full-year actuals, a planted cloud reading on the vintage and
+a later dividend declared in its own 8-K; a CLOUD event
 from a later 10-K, as for every live theme), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
@@ -595,7 +597,10 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "CB": dict(eps_guide_note="PLANTED", eps_guide_operating=[0.01, 0.02], eps_guide_operating_note="PLANTED",
                           npe_guide_pc=[-50, -40], npe_guide_cons=[-50, -40], words="PLANTED", quotes=["PLANTED"], note="PLANTED"),
                "MMM": dict(eps_guide_note="PLANTED", eps_bound="PLANTED", rev_guide_lc=[-50, -40], rev_note="PLANTED",
-                           op_margin_guide=[-50.0, -49.0], fx_guide=[-50, -40], margin_words="PLANTED", quote="PLANTED"),
+                           op_margin_guide=[-50.0, -49.0], fx_guide=[-50, -40], margin_words="PLANTED", quote="PLANTED",
+                           # (MMM 2010-2013) the later guides' new fields
+                           op_margin_note="PLANTED", op_margin_bound="PLANTED", eps_words="PLANTED", acq_guide=[-50, -40],
+                           q_sales_note="PLANTED", rev_words="PLANTED"),
                "CAT": dict(rev_guide_usd_b=[0.1, 0.2], rev_guide_pct=[-50, -40], rev_growth_base_b=0.01, rev_growth_base_note="PLANTED",
                            eps_growth=[-99, -98], eps_growth_base=0.01, eps_growth_base_note="PLANTED", eps_guide_note="PLANTED",
                            rev_words="PLANTED", note="PLANTED"),
@@ -1825,6 +1830,13 @@ try:
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_bound": "PLANTED", "quote": "PLANTED",
                                 "volume_guide": [-50, -40], "margin_words": "PLANTED"})
+            # (MMM 2010-2013) then a later sales range in dollars, a margin bound and EPS words for every guided year
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "rev_guide_usd_b": [0.01, 0.02], "op_margin_bound": "PLANTED",
+                                "eps_words": "PLANTED", "q_sales_note": "PLANTED", "quote": "PLANTED"})
+        last["fy_actual"]["op_margin_note"] = "PLANTED"          # (MMM 2010-2013) the year's margin basis
+        v["cloud_note"] = "PLANTED"                              # and the 10-Ks' cloud reading
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "LMT":    # absurd full-year actuals on the planted print, for the year after the latest vintage before CUTOFF, and a later
                            # vintage whose every text and figure the models quote is planted (LMT 2008-2009)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
