@@ -33711,6 +33711,10 @@ Controls and checks (before any outcome):
 - **Regression:** the 105 models of 2008-2009 rebuild byte-identical with the extended sheet and builder; the shared code is untouched
   but `retro/tools/firewall.py` (HON's plants gain a later segment margin guide and a later Q4 print restating every year of the history)
   and the one `taxonomy_eras.json` date above.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 13 cutoffs above (the Q4 2009 print, the FY2009 vintage, the pension 8-K, the Q4 2010 print and FY2010 vintage, the after-close
+  Q1 2011 print, the Q4 2011 print and FY2011 vintage, the Wednesday Q2 2012 print, CLOUD's live date, the Q4 2012 print and FY2012
+  vintage, and 2014-01-01: 108 to 314 dates each, 2008-2009 included), 0 files changed and no planted text.
 
 Seen in the build (method behaviour, not tuned):
 - **RICH 115, CHEAP 76, FAIR 18 of 209 dates;** legacy tiers BUY 97, WATCHLIST 51, AVOID 44, ACCUMULATE 17. 2010: RICH 35, FAIR 16,
