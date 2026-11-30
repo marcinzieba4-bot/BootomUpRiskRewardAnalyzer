@@ -52,7 +52,7 @@ def bump_print(p):
     r = p["raw"]
     r["sales_k"] = round(r["sales_k"] * 1.1, 3)
     if "cost_of_revenues_k" in r:      # (NFLX 2010-2013) gross profit is revenues less cost of revenues
-        r["gross_profit_k"] = round(r["sales_k"] - r["cost_of_revenues_k"], 3)
+        r["gross_profit_k"] = r["sales_k"] - r["cost_of_revenues_k"]
     r1 = lambda x: round(x + 0.0, 1)
     pct = lambda x, y: (y / x - 1) * 100
     gm, gm0 = r["gross_profit_k"] / r["sales_k"] * 100, r["gross_profit_prior_k"] / r["sales_prior_k"] * 100
