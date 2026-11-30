@@ -35494,7 +35494,12 @@ Controls and checks (before any outcome):
 - **Regression:** the 2008-2017 models (523) rebuild byte-identical with the extended sheet and builder; the shared code is untouched but
   `retro/tools/firewall.py` (MMM's plants gain planted EV and CRYPTO readings, a planted restatement of the year before, and a later
   withdrawal and next-quarter local-currency range for every guided year).
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): the result is recorded below once run.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at all 14 cutoffs (the Q4 2017
+  print and its dividend, the FY2017 vintage and its recast, the investor day 8-K, the next-quarter guide's print, the first date after EV's
+  live date, the FY2019 vintage, the withdrawal, the September 2020 sales estimate, the first date after CRYPTO's live date, the Q4 2020
+  print with its restatement, the FY2020 vintage, the Q2 2021 print and 2022-01-01: 526 to 732 dates each, 2008-2017 included), 0 files
+  changed and no planted text. Besides the earlier plants, each cutoff plants later EV and CRYPTO readings, a restatement of the year
+  before on the planted full-year actuals, and a later withdrawal and next-quarter local-currency range for every guided year.
 
 Seen in the build (method behaviour, not tuned). The window holds 2008-2021 days on 3M's own earnings, a median of 16.0x (early 2018)
 rising to 19.4x (late 2021):
