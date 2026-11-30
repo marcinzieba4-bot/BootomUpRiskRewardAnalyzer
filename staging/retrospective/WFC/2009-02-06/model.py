@@ -136,7 +136,7 @@ SOURCES = [
 PIT_PROFILE = {
     "kind": 'DURABLE',
     "risk": 2,
-    "why": "'We are a diversified financial services company.' 'The financial services industry is highly competitive.' (FY2007 10-K, Item 1) 'AN ECONOMIC RECESSION OR EVEN A MODEST SLOWDOWN COULD REDUCE DEMAND FOR OUR PRODUCTS AND SERVICES AND LEAD TO LOWER REVENUE AND LOWER EARNINGS.' (FY2007 annual report, risk factors); DURABLE, risk 2: the 10-K ties revenue and earnings to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word is used of the economy ('the normal cyclical nature of the economy', FY2006 and FY2007), of bond yields and of a loan category ('Cyclical retailers', FY2008) (the JPM, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+    "why": "'We are a diversified financial services company.' 'The financial services industry is highly competitive.' (FY2007 10-K, Item 1) 'AN ECONOMIC RECESSION OR EVEN A MODEST SLOWDOWN COULD REDUCE DEMAND FOR OUR PRODUCTS AND SERVICES AND LEAD TO LOWER REVENUE AND LOWER EARNINGS.' (FY2007 annual report, risk factors); DURABLE, risk 2: the 10-K ties revenue and earnings to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word is used of the economy ('the normal cyclical nature of the economy') (the JPM, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
     "theme_watch": [],
     "evidence": [],
 }
@@ -178,7 +178,7 @@ EPP_TODAY_EPS   = 0.75   # FY2009E: no EPS guide in numbers, FY08's $0.75 stands
 EPS_LABEL       = "FY2009E: no EPS guide in numbers, FY08's $0.75 stands"
 FWD_GUIDE       = (-3.7, -3.7)   # no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = 'Q4 2008 revenue growth (no Q1 2009 guide)', 'Q4 2008', 'Q4 revenue YoY'
-GUIDE_TEXT      = "Q1 2009: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the releases give credit outlooks in words (and, from 2009, merger cost savings), which method r2 has no input for"
+GUIDE_TEXT      = "Q1 2009: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the releases give credit outlooks in words, which method r2 has no input for"
 MARGIN_GUIDED   = False   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = 8.49
 FY_REVENUE_B    = 40.6627
@@ -232,8 +232,8 @@ def _usd(v):
     return f"${v:.2f}" if v >= 0 else f"$({-v:.2f})"    # a loss per share in parentheses, as the filings print it
 
 # Short history (the bounds rule, retro/README.md "AVGO"): where a rule cannot be measured, its own bound stands: BEAR's 0% cap,
-# BULL's BASE floor, XBULL's BULL floor, no net buyback, a neutral growth factor, a flat bridge. Wells Fargo's history in
-# 2008-2009 is the ten fiscal years to the latest one (no year is excluded), long enough to measure every rule, so each line is r2's.
+# BULL's BASE floor, XBULL's BULL floor, no net buyback, a neutral growth factor, a flat bridge. Wells Fargo's history is
+# the ten fiscal years to the latest one (no year is excluded), long enough to measure every rule, so each line is r2's.
 _FY = sorted(EPS_NORM)     # a year excluded from the history (a distorted year, method r2) leaves a gap: growth is measured
                             # only between years in it (one-year changes between consecutive years, two-year runs between two)
 EPS_YOY           = [EPS_NORM[y] / EPS_NORM[y - 1] - 1 for y in _FY[1:] if y - 1 in EPS_NORM]

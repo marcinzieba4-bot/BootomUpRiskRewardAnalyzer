@@ -114,7 +114,14 @@ for p in f["prints"]:
     if p["quarter"] in ("Q1 2009", "Q2 2009", "Q3 2009"):
         p["sales_pct"] = 0.0
 variants["the 2009 prints' revenue growth at 0% (Wachovia out of BASE)"] = (f, engine0, False)
-# 6./7. every data signal at its BEAR or XBULL value
+# 6. the 8-K of 2009-05-11 (the FY2008 10-K revised for FAS 160) not read as a vintage: the FY2008 10-K and its quarter stand
+f = copy.deepcopy(facts0)
+f["history_vintages"] = [v for v in f["history_vintages"] if v["published"] != "2009-05-11"]
+for p in f["prints"]:
+    if p["quarter"] == "Q4 2008":
+        p["restated"] = [r for r in p["restated"] if r["published"] != "2009-05-11"]
+variants["the FAS 160 revision of 2009-05-11 not a vintage"] = (f, engine0, True)
+# 7./8. every data signal at its BEAR or XBULL value
 for lab in ("BEAR", "XBULL"):
     e = engine0
     keys = ('float(LATEST["sales_pct"])', 'float(LATEST["credit_cost_bp"])', 'float(LATEST["expense_gap_pp"])',

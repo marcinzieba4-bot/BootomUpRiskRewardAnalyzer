@@ -239,8 +239,7 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label = f"{latest['quarter']} revenue growth (no {next_q} guide)"
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
     guide_text = (f"{next_q}: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in "
-                  "(the UNP rule); the releases give credit outlooks in words (and, from 2009, merger cost savings), which method r2 "
-                  "has no input for")
+                  "(the UNP rule); the releases give credit outlooks in words, which method r2 has no input for")
     cat3 = (f"(3) A {next_q} revenue guide — none: Wells Fargo gives no company-wide revenue, EPS or margin outlook in any filing; "
             "net charge-offs and credit reserve builds are in each release")
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change

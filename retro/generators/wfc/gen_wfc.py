@@ -504,9 +504,14 @@ for k in ("K06", "K07", "K08"):
     allowed = ("normal cyclical nature of the economy", "the cyclical low in yields", "Cyclical retailers")
     assert uses and all(any(a in u for a in allowed) for u in uses), (k, uses)
 CYC = {k: quote(F[k], "the normal cyclical nature of the economy") for k in ("K06", "K07")}
+CYC["K08"] = quote(F["K08"], "Cyclical retailers")
+# each 10-K's own uses of the word, so a vintage quotes only its own filing (the first draft quoted all three in every vintage, a later
+# 10-K's words in an earlier vintage; found by reading the 2008 models before any validation output was kept)
+CYC_USE = {"K06": "the word is used of the economy ('the normal cyclical nature of the economy') and of bond yields",
+           "K07": "the word is used of the economy ('the normal cyclical nature of the economy')",
+           "K08": "the word is used of a loan category ('Cyclical retailers', a line of its loan tables)"}
 DUR = ("DURABLE, risk 2: the 10-K ties revenue and earnings to the economy and names competition, a cycle and a competitive field, "
-       "and does not call its own business cyclical: the word is used of the economy ('the normal cyclical nature of the economy', "
-       "FY2006 and FY2007), of bond yields and of a loan category ('Cyclical retailers', FY2008) (the JPM, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live "
+       "and does not call its own business cyclical: {cyc} (the JPM, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live "
        "for a bank holding company on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words "
        "stay here (the PEP obesity rule)")
 NORM = ("diluted EPS before the effect of the 2002 change in accounting principle (the FAS 142 goodwill transition charge), each "
@@ -547,7 +552,8 @@ def vintage(k, why_k=None):
     groups.sort(key=lambda g: -g[1])
     lab = f"FY{y % 100:02d}"
     wk = why_k or k
-    why = (f"'{DIVERS}' '{COMP}' (FY{y} 10-K, Item 1) '{ECON[wk]}' (FY{y} annual report, risk factors); {DUR}")
+    why = (f"'{DIVERS}' '{COMP}' (FY{y} 10-K, Item 1) '{ECON[wk]}' (FY{y} annual report, risk factors); "
+           f"{DUR.format(cyc=CYC_USE[wk])}")
     return dict(
         published=by, sources=[S[k]] + ([S[wk]] if wk != k else []) + [s for s in used if s not in (S[k], S[wk])], fy_label=lab,
         kind="DURABLE", why=why,
