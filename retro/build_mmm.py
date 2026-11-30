@@ -145,8 +145,11 @@ def build(as_of, facts, raw, spx, engine, out):
              for v in chart.get("events", {}).get("splits", {}).values()}
     later = {d: round(f, 4) for d, f in yahoo.items() if d > as_of}
     assert later == LATER_FACTORS, (as_of, "Yahoo's factors after AS_OF differ from the encoded ones", later)
-    # a split record must sit on a split date of the price data, and every split of the price data inside the window needs one
-    assert all(yahoo.get(s["effective"]) == s["ratio"] for s in facts["splits"]), "a split's date or ratio must match the price data"
+    # a split record must sit on a split date of the price data (its ratio checked once effective; on_basis applies it from then),
+    # and every split of the price data inside the window needs one (the NEE encoding)
+    assert all(s["effective"] in yahoo for s in facts["splits"]), "a split's effective date must match the price data"
+    assert all(yahoo[s["effective"]] == s["ratio"] for s in facts["splits"] if s["effective"] <= as_of), "a split's ratio must match"
+    assert {d for d in yahoo if minus_years(as_of, 10) < d <= as_of} <= {s["effective"] for s in facts["splits"]}, (as_of, "an unencoded split")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factor: the price as traded
     for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
