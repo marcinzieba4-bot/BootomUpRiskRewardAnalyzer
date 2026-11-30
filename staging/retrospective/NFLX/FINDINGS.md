@@ -296,3 +296,76 @@ drawdown -75.9 -22.9
 3y (52 dates with one): 1 of 52 cleared, 7 beat SPY; range -16.7% to +56.7%
 1y range -66.3 6.0 excess 2y -48.5 -18.3
 drawdown -75.9 -72.4
+
+## NFLX 2022-2026 (HINDSIGHT: hypotheses, never inputs)
+
+Computed on 2026-11-30, after the build, validation outputs, README section ("NFLX 2022-2026") and firewall result were committed and
+pushed; outcomes computed serially from one price-cache refresh (every cache file checked to parse). Nothing here may feed a fact sheet,
+a builder or a rule. Every date was CHEAP with legacy tier BUY (256 of 256), so the batch tests one call, not a ranking. 2-year outcomes
+exist for 2022-01-07 to 2024-11-29 (152 dates); later dates have 6-month and 1-year horizons only.
+
+- **2022 (52 dates):** median 2-year total return +189.2%, 49 cleared the 15%/yr hurdle, 50 beat SPY; the two January dates before the
+  Q4 2021 print (on FY20's $6.08, 89x and 86x) lost (-12.4%, -6.4%), every date from the print on gained (+21.5% to +285.1%). The call
+  held through a -69% drawdown from January 2022.
+- **2023 (52 dates):** median +191.5%, all 52 cleared the hurdle and beat SPY.
+- **2024 (48 dates with 2 years):** median +20.0% (-36.8% to +92.9%), 20 cleared, 16 beat SPY: the dates through the Q1 2024 print mostly
+  held, those from the Q2 and Q3 2024 prints (P/E 46-78x the anchor) did not (0 of 20). 1-year returns were all positive (median +73%).
+- **2025 (52 dates, short horizons):** 6-month median -16.0% (15 beat SPY), 1-year median -33.8% on 48 dates, none beat SPY.
+- **2026 (22 dates with 6 months):** median -21.4%, none beat SPY.
+
+What the outcomes suggest (hypotheses only):
+- CHEAP here rests on a ten-year window that still holds 2015-2017's 100-400x multiples on tiny earnings; the median falls from 116x to
+  48x as those years roll off, and "CHEAP" at 45-75x the anchor (2024-2025) was not cheap in the outcomes. A window that excludes a
+  company's low-earnings ramp years, or a five-year window (the only tested call that moved classes, 64 dates of 2024-2025 to FAIR or
+  RICH), would have flagged those dates; it is a frozen rule and changing it needs a new method version and a full re-run.
+- The rollover anchor (last full year's GAAP EPS) lagged a fast-growing earner in 2022-2023 and helped: the low P/E on trailing EPS after
+  the 2022 sell-off was the signal that paid.
+- The signals moved no class (BEAR or XBULL alike), so they carry no information in this batch.
+
+### 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2022-01-07 to 2022-12-30) | 52 | +189.2% | -12.4% to +285.1% | 49 | 50 | +125.5% | 50 |
+| FY21E on FY20's $6.08 (no guide) (2022-01-07 to 2022-01-14) | 2 | -6.4% | -12.4% to -6.4% | 0 | 0 | -24.7% | 0 |
+| FY22E on FY21's $11.24 (no guide) (2022-01-21 to 2022-12-30) | 50 | +189.7% | +21.5% to +285.1% | 49 | 50 | +127.4% | 50 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-14) | 2 | -6.4% | -12.4% to -6.4% | 0 | 0 | -24.7% | 0 |
+| latest print Q4 2021 (2022-01-21 to 2022-04-14) | 13 | +62.5% | +21.5% to +82.6% | 12 | 13 | +14.8% | 13 |
+| latest print Q1 2022 (2022-04-21 to 2022-07-15) | 13 | +243.9% | +154.3% to +285.1% | 13 | 13 | +161.8% | 13 |
+| latest print Q2 2022 (2022-07-21 to 2022-10-14) | 13 | +190.1% | +154.0% to +212.3% | 13 | 13 | +137.9% | 13 |
+| latest print Q3 2022 (2022-10-20 to 2022-12-30) | 11 | +189.7% | +153.3% to +216.8% | 11 | 11 | +120.7% | 11 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +57.6% to +618.9%
+1y range -41.7 146.1 excess 2y -15.6 232.4
+drawdown -69.3 -27.5
+
+### 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-12-29) | 52 | +191.5% | +91.5% to +251.4% | 52 | 52 | +127.3% | 52 |
+| FY22E on FY21's $11.24 (no guide) (2023-01-06 to 2023-01-13) | 2 | +179.4% | +152.5% to +179.4% | 2 | 2 | +114.6% | 2 |
+| FY23E on FY22's $9.95 (no guide) (2023-01-20 to 2023-12-29) | 50 | +192.8% | +91.5% to +251.4% | 50 | 50 | +129.1% | 50 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-13) | 2 | +179.4% | +152.5% to +179.4% | 2 | 2 | +114.6% | 2 |
+| latest print Q4 2022 (2023-01-20 to 2023-04-14) | 13 | +195.8% | +150.5% to +213.0% | 13 | 13 | +126.8% | 13 |
+| latest print Q1 2023 (2023-04-20 to 2023-07-14) | 13 | +204.0% | +183.7% to +251.4% | 13 | 13 | +111.3% | 13 |
+| latest print Q2 2023 (2023-07-21 to 2023-10-13) | 13 | +192.8% | +171.3% to +242.7% | 13 | 13 | +135.4% | 13 |
+| latest print Q3 2023 (2023-10-20 to 2023-12-29) | 11 | +134.3% | +91.5% to +208.9% | 11 | 11 | +134.7% | 11 |
+3y (47 dates with one): 43 of 52 cleared, 32 beat SPY; range +22.8% to +231.1%
+1y range 41.0 106.6 excess 2y 43.9 211.4
+drawdown -30.8 -19.2
+
+### 2024 (48 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2024-01-05 to 2024-11-29) | 48 | +20.0% | -36.8% to +92.9% | 20 | 16 | +58.5% | 20 |
+| FY23E on FY22's $9.95 (no guide) (2024-01-05 to 2024-01-19) | 3 | +82.2% | +81.7% to +92.9% | 3 | 3 | +127.5% | 3 |
+| FY24E on FY23's $12.03 (no guide) (2024-01-25 to 2024-11-29) | 45 | +17.0% | -36.8% to +75.3% | 17 | 13 | +55.5% | 17 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-19) | 3 | +82.2% | +81.7% to +92.9% | 3 | 3 | +127.5% | 3 |
+| latest print Q4 2023 (2024-01-25 to 2024-04-12) | 12 | +53.8% | +30.3% to +65.4% | 10 | 10 | +78.6% | 10 |
+| latest print Q1 2024 (2024-04-19 to 2024-07-12) | 13 | +34.1% | +9.4% to +75.3% | 7 | 3 | +64.1% | 7 |
+| latest print Q2 2024 (2024-07-19 to 2024-10-11) | 13 | +11.0% | -6.8% to +17.5% | 0 | 0 | +37.8% | 0 |
+| latest print Q3 2024 (2024-10-18 to 2024-11-29) | 7 | -20.2% | -36.8% to -7.7% | 0 | 0 | +6.3% | 0 |
+3y: none yet
+1y range 16.2 99.6 excess 2y -55.9 42.9
+drawdown -57.6 -32.1
