@@ -33524,6 +33524,122 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/UPS/FINDINGS.md`: hypotheses, never inputs.
 
+### UPS 2014-2017: the FY2013-FY2016 vintages, pre-announcement points, the 2015 revenue guide, ECOMMERCE out of scope
+
+Built on 2026-11-30 at the owner's request ("find newest code. do retrospective analysis for UPS, 2014-2017. same rules as before"),
+on the branch `claude/sharp-albattani-rdvlgi` as the coordinating session named it (its commit "Merge WM 2010-2013 ..."); nothing else
+was merged in. A new session: the 2008-2013 outcomes and findings were not opened, and no 2026 analysis of UPS (`data/business_profiles.json`,
+`scripts/quality_classify.py`) was. The method is still r2, rule T and the engine frozen. Outputs go to `staging/retrospective/UPS/`.
+
+```bash
+python3 retro/tools/edgar.py index 1090727 <dir>
+python3 retro/tools/edgar.py fetch 1090727 <dir> --from 2013-12-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/ups/gen_ups_1417.py --filings <dir> --facts-in <2008-2013 sheet>   # -> retro/facts/UPS.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ups_1417.json                               # 269/269
+python3 retro/build_ups.py --weekly 2014-01-01 2017-12-31                                      # 209 dates, 2014-01-03 .. 2017-12-29
+for d in staging/retrospective/UPS/201[4-7]*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/ups/controls_ups_1417.py; python3 retro/generators/ups/sens_ups_1417.py <scratch>
+python3 retro/tools/leak_scan.py UPS --from 2014-01-01; python3 retro/tools/forward_refs.py UPS --from 2014-01-01
+python3 -I retro/tools/selftext.py UPS --filings <dir> --from 2014-01-01 --allow April
+```
+
+**A full-data batch.** `www.sec.gov` served every document (58 filings) to `edgar.py`'s plain client name (no contact address).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases Q4 2013 to Q3 2017 (8-K exhibit 99.1:
+the quarter's and the year's 'Selected Financial Data' and 'Selected Operating Data' tables, the 'As adjusted income data' rows and their
+footnotes, the outlook paragraphs), the two pre-announcement 8-Ks (2014-01-17, Q4 2013; 2015-01-23, Q4 2014: text only, no tables), the two
+investor conference 8-Ks (2014-11-13, 2017-02-21), and Items 1, 1A, 5, 6 and 7's overview and the statements of cash flows of the
+FY2013-FY2016 10-Ks. Every other 8-K of the range was read by its items and title (officers, directors and their awards, the 2014 Teamsters
+ratification, credit facilities, debt offerings, the Coyote Logistics agreement of 2015-07-31, the 2016 Central States slides, the 2017
+by-laws): none gives a fiscal-year guide. **Not read:** the 10-Qs, the proxy statements and the conference presentations (not filed). The
+source ids are `UP48`-`UP71`. Decided on 2026-11-30, before any 2014-2017 model was built or scored:
+
+- **Prints.** As in 2008-2013 (the release's own tables, each figure against the year-ago quarter as that release shows it; the 'As
+  adjusted' rows where the quarter's table prints them, the ACN rule; each print dated by its 8-K's acceptance). Quarters whose table prints
+  'As adjusted' rows: Q4 2013 and Q1 2014 (their year-ago quarters' items: the 2012 mark-to-market loss, Q1 2013's TNT and currency items),
+  Q2 2014 (its own $1.066 billion postretirement transfer charge) and Q2 2015 (that charge a year earlier), and Q4 2014, Q4 2015 and Q4
+  2016 (each year's mark-to-market loss); the other nine, Q1 2016 to Q3 2017 among them, are as reported. From the Q4 2016 release a reconciliation table precedes the quarter's table,
+  which is still the one read. **Timing:** from Q4 2014 every release 8-K is accepted before the open; Q1 2014 after the close (2014-04-25);
+  Q4 2013 (Friday 2014-01-31, 12:02 ET) and Q3 2014 (Friday 2014-10-24, 15:52 ET) during the session on the week's last day, so each dates
+  its own week (the SCHW and LYB rule; new in `build_ups.py`, tagged "filed during the session").
+- **History: four vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2013 10-K
+  (accepted after the close, 2014-03-03), the FY2014 10-K (2015-03-02), the FY2015 10-K (2016-02-25) and the FY2016 10-K (2017-02-21,
+  before the open). The 10-Ks print GAAP only, so the company's adjusted figures come from the Q4 releases: 2013 $4.57 (without the TNT
+  termination penalty and transaction costs and the currency gain on liquidating a foreign subsidiary, a net $36 million gain; GAAP
+  $4.61), 2014 $4.75 (without the $1.062 billion mark-to-market loss and the postretirement transfer charge; GAAP $3.28), 2015 $5.43
+  (without the $118 million mark-to-market loss; GAAP $5.35), 2016 $5.75 (without the $2.651 billion mark-to-market loss; GAAP $3.87).
+  The mark-to-market loss stays a one-off the company figure excludes (the 2010-2013 reading), and the postretirement transfer charge is
+  a listed item (the ACN rule). 2004-2006 stay at GAAP as first reported and leave with the FY2014-FY2016 vintages. Each Q4 print carries its
+  year until the 10-K (`fy_actual`; a weekly date falls between each). Revenue and shares from each 10-K's Item 6, which restates no earlier
+  year (asserted). The normalization text now names only the years each vintage holds.
+- **Current-FY EPS: the latest fiscal-year EPS guide's midpoint** (the releases, the pre-announcement 8-Ks and the 2014 conference 8-K;
+  the guides exclude the items the company lists, as its adjusted EPS does). FY2014: $5.05-5.30 (Q4 2013; Q1 2014's "at the low end" is
+  words), $4.90-5.00 (Q2, Q3, the conference 8-K); FY2015: $5.05-5.30 (Q4 2014 to Q3 2015; "the higher-end" is words); FY2016: $5.70-5.90;
+  FY2017: $5.80-6.10, then $5.85-6.10 (Q3 2017). **New: a point.** The pre-announcement 8-Ks state the year just ended as one figure
+  ("Full-year 2013 adjusted diluted earnings per share are expected to be $4.57", "... 2014 ... is expected to be $4.75"); before the Q4
+  print that year is still the current one, so the point is its latest guide (`point`, the LLY 2025-01-14 and OKE rule) on 2014-01-17,
+  2014-01-24, 2015-01-23 and 2015-01-30. The conference's FY2015 $5.45-5.70 (2014-11-13) is superseded by the Q4 2014 release on the day
+  FY2015 becomes the current year, so it feeds no date; the growth words of the two pre-announcements ("in line with its long term targets
+  of 10-to-15%", "slightly less than its long-term target of 9%-to-13%") are words.
+- **BASE: the 2015 revenue guide (new).** The 8-K of 2014-11-13's "Highlights of 2015 guidance" give "Revenue growth 5% to 6% higher than
+  2014", the only fiscal-year revenue guide in numbers in the range; method r2 takes a fiscal-year revenue guide where one is given, so BASE
+  is 5-6% (midpoint 5.5%) plus the buyback on the 2015 dates (2015-02-04 to 2016-01-29), as no later filing restates or withdraws it (the
+  Q4 2014 release's cut of the EPS guide gives no revenue figure). Otherwise BASE is the latest quarter's revenue growth as reported plus
+  the buyback, as before. The multi-year goals (2015-2019 "Revenue growth of 5% to 7% average annual rate", the 2017 conference's 2018-2019
+  "Revenue growth 4% to 6% over the period") are not fiscal-year guides: display only (`quarter_guides_display`). No margin guide in numbers.
+- **Unchanged:** the dividend is each vintage's declared rate ($0.67, $0.73, $0.78, $0.83 a quarter); the listing; the signals and their
+  rule-T thresholds; Coyote Logistics (2015-09) and i-parcel (2014) in the figures as published.
+- **Durability: CYCLICAL, risk 2,** on the FY2013-FY2016 10-Ks' same risk factor ("General economic conditions ..." and "The factors that
+  create cyclical changes to the economy and to our business are beyond our control, ..."); each vintage's overview sentence.
+- **Themes: ECOMMERCE (live 2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) read as out of scope.** ECOMMERCE's
+  scope is "e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution": UPS's 10-Ks read e-commerce as the source
+  of their residential volume growth, not as something that displaces their business, and the "distribution" of the scope is read as the
+  retail distribution e-commerce bypasses, not the carriers that deliver its parcels (the UNP reading, "ECOMMERCE is a retail theme"). The
+  'why' quotes every live theme's scope and, from 2015-01-01, the vintage's own words ("Throughout much of the world, e-commerce growth
+  continues to outpace traditional lines of business. ...", from FY2016 "E-commerce continues to drive significant growth in package
+  delivery volume. ..."; `ecommerce_quote`, text only). The watch list stays empty and the theme slot at 2/4.
+
+Controls and checks (before any outcome):
+- **Regression:** the 2008-2013 rebuild is byte-identical (314 of 314 models); `gen_ups_1417.py` asserts every 2008-2013 fact unchanged.
+- **`retro_tool run` passes on all 209 dates** (2014-01-03 to 2017-12-29). Its validation was parallelised (each run rebuilds the staging
+  index; one `index` at the end); no date was refused.
+- **Controls** (`controls_ups_1417.py`, in memory): each print's revenue +10%, each vintage's last-year EPS and revenue, each Q4 print's
+  full-year EPS, each EPS range +$0.10, each point +$0.10 with its quoted figure, the revenue guide +1 point: 44 controls, none changes a
+  model dated before its publication; 43 change from the first weekly date on or after it (the revenue guide from 2015-02-04, when FY2015
+  becomes the current year), and the conference's FY2015 range is inert (superseded the day its year becomes current).
+- **Leak scan:** 0 hits in 64,761 (model, later token) pairs; positive control 209 of 209. **Forward references:** 0 in 67 facts.
+  **Self-text scan:** 0 misses in 596 tokens with `--allow April` (the one miss was the builder's fixed "Q1 print (late April)", a method
+  word no January 2014 filing carries).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): FIREWALL_RESULT
+
+Seen in the build (method behaviour, not tuned). The window is UPS's own ten years (median 18.3-19.1x); the current-FY guide midpoints
+put the stock at 16.4-22.6x ($103 on FY13E $4.75 in January 2014, $119 on FY17E $5.975 at the end of 2017), mostly above the median,
+against an EPP floor of 16x (the median of the calendar-year lows) and BASE growth of a few percent a year:
+- **RICH and AVOID on all 209 dates** (2014: 52, 2015: 53, 2016: 52, 2017: 52).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed; `sens_ups_1417.py`; no outcome consulted):
+- **2013-2016 at GAAP** (4.61, 3.28, 5.35, 3.87: the mark-to-market losses and the 2014 postretirement charge read as recurring; 2007-2012
+  kept): **48 classes** (RICH to FAIR, 2017-02-01 to 2017-12-29: GAAP 2016's $3.87 raises the window's 2016 multiples), 48 tiers: the largest;
+- **every data signal at its XBULL value:** 5 classes (RICH to FAIR); **at BEAR:** 0;
+- **the prints as reported:** 1 class (2016-02-03);
+- **no revenue guide** (BASE on the latest quarter in 2015), **the points not read as guides**, **the 2014 conference ranges not read**,
+  **no EPS guide at all**, **BASE on U.S. domestic volume**, **a five-year P/E window**: 0 classes each.
+The classes rest on the guided multiple against UPS's own window and floor with low single-digit BASE growth; only the EPS basis (the
+GAAP reading of the mark-to-market losses, 48 dates of 2017) moves more than five dates, and no tested call makes any date CHEAP.
+
+Judgement calls that could carry hindsight:
+- the pension mark-to-market losses (2014-2016) and the 2014 postretirement transfer charge read as one-offs the company's adjusted EPS
+  excludes (2013-2016 at GAAP moves 48 classes, all in 2017);
+- the 2015 revenue guide of the investor conference 8-K kept as BASE through 2015 after the EPS guide was cut (0 classes);
+- the pre-announcement 8-Ks' single figures as point guides for the year just ended (0 classes), and the two Friday prints filed during the
+  session dated their own week (2 dates' timing; not rebuilt);
+- ECOMMERCE read as out of scope for a package delivery company whose 10-Ks name e-commerce as their volume source (text only: the theme
+  slot stays 2/4 either way unless an encoding scored the theme against UPS, which none does);
+- the frozen signals and window, chosen by builders who know the later years (0-5 classes here);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/UPS/FINDINGS.md`: hypotheses, never inputs.
+
 ## HON (Honeywell International Inc.): the forty-third ticker, in staging, 2008-2009
 
 The HON series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
