@@ -25,7 +25,8 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     o = json.load(open(os.path.join(d, "outcome.json")))
     m = open(os.path.join(d, "model.py"), encoding="utf-8").read()
     eps = eval(re.search(r'^EPS_LABEL\s+= (.+)$', m, re.M).group(1))
-    g = re.search(r"(FY\d{4}E): the (.+?)'s \$([\d.]+-[\d.]+) a diluted share \(.*?\), midpoint = \$([\d.]+)", eps)
+    # (MMM 2014-2017) a point ('approximately $7.55') prints as one figure
+    g = re.search(r"(FY\d{4}E): the (.+?)'s \$([\d.]+(?:-[\d.]+)?) a diluted share \(.*?\), midpoint = \$([\d.]+)", eps)
     if g:
         fy = f"{g.group(1)[:2]}{g.group(1)[4:]} ${g.group(4)} (the {g.group(2)}'s ${g.group(3)})"
     else:

@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2017-12-29 so far), HON (2008-01-04 to 2017-12-29 so far), WM (2008-01-04 to 2017-12-29 so far) and MMM (2008-01-04 to 2013-12-31 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2017-12-29 so far), HON (2008-01-04 to 2017-12-29 so far), WM (2008-01-04 to 2017-12-29 so far) and MMM (2008-01-04 to 2017-12-29 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -943,6 +943,18 @@ touching either directory.
   the table states; the 8-K of 2013-12-17's $0.855 dividend (the OKE rule); CLOUD out of scope, no 10-K naming cloud (`cloud_note`),
   DURABLE; CHEAP 173 (2010-2012 and early 2013), FAIR 1, RICH 35 (from 2013-05-10) of 209 dates; a five-year window moves 70 classes,
   the signals at BEAR 49, every guide reading none; built in a new session without opening the 2008-2009 outcomes or findings
-  (retro/README.md, "MMM 2010-2013").
+  (retro/README.md, "MMM 2010-2013"). From 2014: seven more vintages (the FY2013-FY2016 10-Ks and the 8-Ks of 2014-05-15, 2016-05-17 and
+  2017-05-04 recasting segments; consolidated figures asserted unchanged); GAAP every new year (FY13 $6.72, FY14 $7.49, FY15 $7.58,
+  FY16 $8.16), FY2015 with its Q4 restructuring in, as no filing prints the year's diluted EPS without it, while the Q4 2015 print
+  takes the release's quarter figures excluding it ($1.80, 22.1%); 2005-2010 keep the company's figures; the Q1 2016 ASU 2016-09
+  benefit and Q2 2017's net divestiture gains stay in as reported; the EPS ranges as published, the figure excluding the restructuring
+  where both are given (Q3 2015), the 8-K of 2015-12-15's "approximately $7.55" a point (new in `build_mmm.py`), the FY2017 ranges with
+  the divestiture gains, the 8-K of 2015-08-04 and the "top half" of 2017-12-12 words; organic local-currency ranges feed BASE every
+  year ("approximately flat" is 0); no margin guide; the 8-K of 2014-12-16's $1.025 dividend (the OKE rule); ECOMMERCE, STREAMING and
+  ENERGY_TRANSITION join the live themes, out of scope with the 10-Ks' words read (`theme_note`: no e-commerce or streaming words,
+  climate change only as a disaster affecting operations), CLOUD out of scope on the FY2015-FY2016 10-Ks' accounting-standard and
+  library-platform cloud words, DURABLE; RICH 208, FAIR 1 (2014-01-31) of 209 dates, and only a five-year window and the signals at
+  BEAR or XBULL move a class (1 each); built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
+  "MMM 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
