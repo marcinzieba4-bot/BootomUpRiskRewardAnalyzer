@@ -37,6 +37,10 @@ is the first trading day after it. Netflix released after the close, so a print 
 week's last trading day, the print meets its close: public before the open; the AVGO and CRM rule); the Q2 2008 release came before
 the open on Friday 2008-07-25 and meets that day's close (release_time 'before the open').
 
+(NFLX 2022-2026) The ten-for-one split effective 2025-11-17 is the third `splits` record (on_basis divides every per-share figure
+published before it by 10 from that day); the letters stop reporting paid memberships from Q1 2025, so such a print takes nflx5 (the
+subscriber signal n/r at BASE); GENAI and GLP1 are read on each 10-K's own words (text only), as the earlier live themes are.
+
 Output goes to staging/retrospective/NFLX until the series is added to the archive (--out archive/retrospective/NFLX).
 
 Usage
@@ -72,6 +76,9 @@ ENGINE3 = os.path.join(HERE, "templates", "nflx3_engine.py.tmpl")
 # (NFLX 2018-2021) the nflx3 copy whose catalyst text names the global streaming paid memberships (from the Q4 2018 letter, whose
 # summary table states paid memberships only); scoring identical to nflx2
 ENGINE4 = os.path.join(HERE, "templates", "nflx4_engine.py.tmpl")
+# (NFLX 2022-2026) the nflx4 copy for a print with no membership count (the letters stop reporting paid memberships from Q1 2025):
+# the subscriber signal scores BASE and prints n/r (nflx2's scoring); only the second catalyst's words change
+ENGINE5 = os.path.join(HERE, "templates", "nflx5_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "NFLX")
 SYMBOL = "NFLX"
 # the guide fields this builder has an encoding for; any other field needs its encoding decided first
@@ -290,6 +297,8 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_gross_margin=a["gross_margin"], prev_fy_sales_growth=a["sales_growth"], prev_fy_sub_growth=a["sub_growth"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            if a.get("sub_growth_nr"):      # (NFLX 2022-2026) a Q4 print with no membership count
+                h["sub_growth_nr"] = a["sub_growth_nr"]
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -332,6 +341,9 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_short, fwd_period = f"{next_q} guide YoY", next_q
         q_text = (f"{next_q} revenue {lvl} ('{g['quote']}') against {g['prior_label']}'s ${g['prior_sales_m']:,.1f}M: "
                   f"{_range(fwd)} YoY; display only: {g['display']}" + (f"; {g['note']}" if g.get("note") else ""))
+        # (NFLX 2022-2026) the forecast column's per-share figure of a letter published before a split now effective
+        q_text += "".join(f"; its EPS as published, before the {s['label']} split effective {s['effective']}"
+                          for s in facts.get("splits", []) if g["published"] < s["effective"] <= as_of)
         guide_ids = [g["source"], g["prior_source"]]
     else:
         fwd = [latest["sales_pct"]] * 2
@@ -435,7 +447,7 @@ def build(as_of, facts, raw, spx, engine, out):
     else:      # (NFLX 2010-2013) from CLOUD's live date: every live theme with its registered scope (the CB, UNH and CRM wording)
         keys = [k for _, k, _ in live]
         assert keys[:2] == ["OFFSHORE", "CLOUD"] and set(keys) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",
-                                                                   "EV", "CRYPTO"}, \
+                                                                   "EV", "CRYPTO", "GENAI", "GLP1"}, \
             (as_of, live, "a theme with no encoding is live: decide its encoding first")
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         reads = [f"{h['cloud_quote']} names cloud computing only as the third-party computing service Netflix runs on, the side that "
@@ -448,7 +460,9 @@ def build(as_of, facts, raw, spx, engine, out):
         elif "ECOMMERCE" in keys:
             reads.append(f"{h['ecommerce_quote']} names e-commerce only as a consumer custom abroad: Netflix sells no physical retail, "
                          "mall, grocery or distribution business that e-commerce displaces")
-        if "STREAMING" in keys:
+        if "STREAMING" in keys and h.get("streaming_reading"):     # (NFLX 2022-2026) the vintage's own competitor sentence
+            reads.append(h["streaming_reading"])
+        elif "STREAMING" in keys:
             reads.append(f"{h['streaming_quote']} places Netflix's own internet television service beside the MVPDs it competes with: the "
                          "theme's displacing side is Netflix's own market, not a linear TV network or pay-TV bundle it owns (the LLY GLP1 "
                          "reading: the company's own market)")
@@ -459,6 +473,11 @@ def build(as_of, facts, raw, spx, engine, out):
             reads.append("no 10-K names electric vehicles: Netflix makes no ICE powertrain or auto part and sells no fuel")
         if "CRYPTO" in keys:
             reads.append("no 10-K names crypto, bitcoin or blockchain: Netflix is no payments network, bank, exchange or remittance business")
+        # (NFLX 2022-2026) the themes live from 2022-2023, each read on Netflix's own 10-K (text only)
+        if "GENAI" in keys:
+            reads.append(h["ai_reading"])
+        if "GLP1" in keys:
+            reads.append(h["glp1_reading"])
         why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of "
                f"the live themes, {scopes}: " + "; ".join(reads) + "), so the watch list is empty "
                "and the 10-K's words on new delivery technologies stay here (the PEP obesity rule)")
@@ -499,10 +518,11 @@ def build(as_of, facts, raw, spx, engine, out):
                 + (f"; {latest['gross_margin_note']}" if latest.get("gross_margin_note") else "")
                 + (f"; {latest['restated_note']}" if latest.get("restated_note") else ""))
     fy_sub = (f"{h['prev_fy_sub_growth']:+.1f}%" if h["prev_fy_sub_growth"] is not None else
-              "n/r (the Q4 release gives no consolidated count)")
+              h.get("sub_growth_nr") or "n/r (the Q4 release gives no consolidated count)")
     share_gain = (f"Franchise: {h['fy_label']} revenues {h['prev_fy_sales_growth']:+.1f}%, subscribers {fy_sub}, "
                   f"gross margin {h['prev_fy_gross_margin']:.1f}%; {latest['quarter'].split()[0]} ")
     share_gain += (f"subscribers {latest['subs_m']:.2f}M {latest['subs_pct']:+.1f}% YoY" if latest["subs_m"] is not None else
+                   "paid memberships n/r (not reported from Q1 2025)" if latest.get("subs_nr") else
                    "subscribers n/r (no consolidated count)")
     share_gain += (f", churn {latest['churn_pct']:.1f}%" if latest["churn_pct"] is not None else ", churn n/r")
     cash_return = h["cash_return_text"]
@@ -600,7 +620,7 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     if any(latest[k] is None for k in NR_KEYS):
-        with open(ENGINE4 if latest.get("subs_paid") else
+        with open(ENGINE5 if latest.get("subs_nr") else ENGINE4 if latest.get("subs_paid") else
                   ENGINE3 if latest["subs_note"].startswith("global streaming members") else ENGINE2, encoding="utf-8") as fh2:
             engine = fh2.read()
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
