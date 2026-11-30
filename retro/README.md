@@ -33928,7 +33928,12 @@ Controls and checks (before any outcome):
   **Self-text scan:** 1,203 tokens, 3 misses, all benign: the 2013 clause the FY2021-FY2022 vintages carry from the Q4 2013 release
   ("TNT Express", `UP48`, public 2014-01-31, whose filing is not in this batch's download; allowed with `--allow "TNT Express"` as in
   2018-2021) and Q3 2026's computed revenue ($22,853M, the segment sum, in no filing by construction).
-- **Firewall:** FIREWALL_PENDING
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 14 cutoffs (2022-02-01, 2022-02-22, 2023-01-31, 2024-01-30, 2024-02-21, 2024-07-23, 2025-01-30, 2025-02-19, 2025-07-29, 2026-01-27,
+  2026-02-17, 2026-07-28, 2026-10-27 and 2026-11-28: 736 to 988 dates each, 2008-2021 included), 0 files changed and no planted text, run
+  one at a time. The UPS plant gains a later revenue guide in dollars, a later margin range and a later derived margin for every year
+  guided before the cutoff and the next two, planted AI words and electric vehicle reading, a flipped kind and a planted shares note; the
+  rest is the 2008-2021 plant. The positive controls are the 67 controls above.
 
 Seen in the build (method behaviour, not tuned). The window is UPS's own ten years (median 17.7-18.4x in 2022 falling to 15.9-16.5x
 in 2026):
