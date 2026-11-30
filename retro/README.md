@@ -36462,6 +36462,8 @@ Judgement calls that could carry hindsight:
   live; the label only);
 - the parts of the filings listed as not read.
 
+The hindsight results are in `staging/retrospective/NFLX/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
