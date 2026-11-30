@@ -34,7 +34,10 @@ rule). From 2010 (retro/README.md, "MMM 2010-2013"): the recasts of 2010-05-17, 
 fiscal-year sales range in dollars is read as growth on the last full year's net sales (the latest guide stating a total in numbers wins
 over an earlier local-currency or dollar range); a margin point ('approximately') is a guided step, a one-sided margin bound no step; EPS
 words keep the last range; a dividend declared in its own 8-K after the vintage sets the rate (the OKE rule); from CLOUD's live date the
-'why' quotes every live theme's scope. A Q4 print's full-year actuals extend the history from the release until the 10-K (the rollover rule). The kind is DURABLE:
+'why' quotes every live theme's scope. From 2014 (retro/README.md, "MMM 2014-2017"): the recasts of 2014-05-15, 2016-05-17 and
+2017-05-04 are vintages too; an EPS point ('approximately $7.55') is a guide at that figure; from ECOMMERCE's 2015-01-01 the 'why'
+adds the vintage's reading of the 10-Ks' words for the later themes (no e-commerce or streaming words; climate change only as a
+disaster affecting operations). A Q4 print's full-year actuals extend the history from the release until the 10-K (the rollover rule). The kind is DURABLE:
 no 3M 10-K of FY2006-FY2008 calls its business cyclical (the MU and CAT rule). No disruption theme in taxonomy_eras.json is live for
 a diversified industrial in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, and any other live theme,
 until an encoding is decided.
@@ -240,7 +243,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if ge:
         lo, hi = ge["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
-        eps_fig = f"${money(lo)}-{money(hi)}"
+        eps_fig = f"${money(lo)}" if lo == hi else f"${money(lo)}-{money(hi)}"   # (MMM 2014-2017) a point: 'approximately'
+
         eps_label = f"{fy_e}: the {ge['doc']}'s {eps_fig} a diluted share ({ge['eps_guide_note']}), midpoint = ${money(eps_now)}"
     else:
         eps_now = eps_hist[last_fy]
@@ -329,7 +333,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a diversified industrial on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for MMM first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+        (as_of, "a live theme needs its scope reading for MMM first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a diversified industrial"
     theme_summary = "no theme in the registry is live for a diversified industrial on this date; none has dated evidence"
@@ -342,6 +349,10 @@ def build(as_of, facts, raw, spx, engine, out):
         why += (f"; no disruption theme in the registry is live for a diversified industrial on this date (of the live themes, "
                 f"{scopes}: none names a diversified industrial), so the watch list is empty; {h['cloud_note']}")
         theme_summary = "no theme in the registry is live for a diversified industrial on this date (CLOUD and OFFSHORE are scoped to IT)"
+    if len(live) > 2:   # (MMM 2014-2017) from ECOMMERCE's 2015-01-01: the vintage's reading of the 10-Ks' words for the later themes
+        why += f"; {h['theme_note']}"
+        theme_summary = ("no theme in the registry is live for a diversified industrial on this date (" +
+                         ", ".join(k for _, k, _ in live) + " are scoped to other industries)")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
             f"(3) The {fy_now} outlook — EPS '{gb['eps_bound']}' ({gb['doc']}): a bound, no range yet" if gb else

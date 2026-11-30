@@ -206,7 +206,8 @@ vintage before CUTOFF, a later vintage with planted texts, figures, groups, wind
 with every guided field (an EPS range, a bound, a local-currency sales range, a margin range, volume and currency guides and words) and
 a later bound-only guide for every guided year, then (MMM 2010-2013) a later sales range in dollars with a margin bound, EPS words and
 a quarter's sales note for every guided year, a planted margin basis on the full-year actuals, a planted cloud reading on the vintage and
-a later dividend declared in its own 8-K; a CLOUD event
+a later dividend declared in its own 8-K, then (MMM 2014-2017) a planted reading of the later themes on the vintage and a later EPS point
+and local-currency point for every guided year; a CLOUD event
 from a later 10-K, as for every live theme), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
@@ -1836,6 +1837,11 @@ try:
                                 "eps_words": "PLANTED", "q_sales_note": "PLANTED", "quote": "PLANTED"})
         last["fy_actual"]["op_margin_note"] = "PLANTED"          # (MMM 2010-2013) the year's margin basis
         v["cloud_note"] = "PLANTED"                              # and the 10-Ks' cloud reading
+        v["theme_note"] = "PLANTED"                              # (MMM 2014-2017) the later themes' reading of the 10-Ks
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.01], "eps_guide_note": "PLANTED",
+                                "rev_guide_lc": [-50, -50], "rev_note": "PLANTED", "quote": "PLANTED"})   # and a later EPS point
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "LMT":    # absurd full-year actuals on the planted print, for the year after the latest vintage before CUTOFF, and a later
                            # vintage whose every text and figure the models quote is planted (LMT 2008-2009)
