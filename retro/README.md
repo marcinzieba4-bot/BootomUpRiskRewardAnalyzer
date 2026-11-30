@@ -39067,6 +39067,9 @@ Controls and checks (before any outcome):
 - **Forward references:** 0 in 61 dated facts. **Self-text scan:** every capitalized word, dollar figure and year in each fact's own
   words is in a Wells Fargo filing published by its date (690 tokens), but one: "$15,042M" in the 8-K of 2018-04-20's restatement note,
   the quarter's expense computed from the release and the 8-K's $800 million (the 10-Q prints it on 2018-05-07).
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 30
+  cutoffs above (2018-01-01, every print, restatement, vintage, no-guide and dividend date of the range, CRYPTO's live date and 2022-01-01:
+  522 to 731 dates each), 0 files changed and no planted text, on its first run.
 - **Display only:** with FY2020 excluded, the EPS check line still reads FY2020's own pre-tax margin (0.80%) and tax rate (-517%, the
   year's $3,005 million tax benefit on $581 million) from 2021-01-15; it is no scenario input.
 
