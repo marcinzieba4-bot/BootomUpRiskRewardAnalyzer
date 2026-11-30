@@ -37535,9 +37535,14 @@ Controls and checks (before any outcome of the range):
   first-draft leak: the FY2009-FY2011 vintages' "why" named "the FY2009-FY2012 10-Ks'"; corrected to each vintage's own years before
   any commit. The same scan finds the engine's comment "American Express's history in 2008-2009" in the 52 models of 2008 (the 2008-2009
   batch's build range, a method comment, not a fact); the engine is left unchanged so those models stay byte-identical.
-- **Regression:** the shared code is untouched but for `build_axp.py` (the CLOUD clause and its docstring) and the firewall tool's AXP
-  entry; a full rebuild of the 105 dates of 2008-2009 is byte-identical.
-- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome of the range (its result is added in the next commit).
+- **Regression:** no shared code changed; AXP's own `build_axp.py` gains the CLOUD clause and its docstring; a full rebuild of the 105
+  dates of 2008-2009 is byte-identical.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome of the range):
+  it passes at all 25 cutoffs (2010-01-01, every print, vintage and dividend date of the range, CLOUD's live date 2012-10-30 and
+  2014-01-01: 105 to 314 dates each), 0 files changed and no planted text, on its first run. `firewall.py` needed no change: its AXP
+  plants (an absurd print with full-year actuals restating every earlier year, a planted later vintage, later EPS ranges, growth ranges
+  and withdrawals for every guided year and the year after the latest vintage, a later dividend, distribution and CLOUD event) cover
+  every field the 2010-2013 facts use; `taxonomy_eras.json` gains no term.
 
 Seen in the build (method behaviour, not tuned). The window holds 2000-2013 days on American Express's own earnings, its median falling
 from 21.6x to 17.0x as 2000-2003's high multiples leave it, its 10th percentile from 13.8x to 11.4x:
