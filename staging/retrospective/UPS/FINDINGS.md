@@ -168,3 +168,30 @@ drawdown -17.3 -10.9
   most often (all 23 dates after the Q2 2011 print, then 35 of 36 in 2012 from the Q1 2012 print).
 - The RICH run from 2013-07-19 (FY13E $4.75 at 18-22x, BASE +1-3%) held its call on all 25 dates: no date cleared the hurdle or beat SPY.
 - The profile drift line: the 2026 profile reads UPS as DURABLE, risk 3; the dated filings read CYCLICAL, risk 2. The label only.
+
+# UPS 2014-2017 (hindsight, labels never inputs)
+
+Written after the build, the validation outputs, the README section and the firewall were committed; these outcomes were computed only
+then (`retro_tool outcome`, total return with dividends against SPY, 15%/yr hurdle). Nothing here feeds any model. 209 dates, all
+RICH and AVOID (no CHEAP or FAIR date to compare against inside the batch).
+
+| Year | Dates | 1y total (median) | 1y vs SPY (median) | 2y total | 2y vs SPY | 2y beat hurdle | 3y total | 3y vs SPY |
+|---|---|---|---|---|---|---|---|---|
+| 2014 | 52 | +3.3% | -7.7pp | +11.2% | -1.3pp | 0 of 52 | +19.1% | -14.2pp |
+| 2015 | 53 | +9.5% | +5.1pp | +16.4% | -5.1pp | 0 of 53 | +21.9% | -17.7pp |
+| 2016 | 52 | +6.7% | -11.4pp | +14.8% | -24.3pp | 4 of 52 | +16.2% | -29.5pp |
+| 2017 | 52 | +4.4% | -9.5pp | +6.1% | -15.8pp | 0 of 52 | +12.6% | -17.5pp |
+
+- The 2y call check ("RICH: should miss the hurdle and lag the benchmark") holds on **180 of 209** dates. The 29 misses: 20 dates of 2014
+  and 5 of 2015 that beat SPY over two years without clearing the hurdle (SPY was flat from mid-2015 into early 2016), and the 4 dates of
+  2016 that cleared the roughly 32% two-year hurdle.
+- At 1y, the 2015 dates beat SPY on 44 of 53 (SPY's 2015-2016 drawdown), but by 2y and 3y every 2015 date lags.
+- The 3y excess is negative on every date of 2014-2016 and on 31 of 52 of 2017.
+
+## What the labels suggest (hypotheses only)
+
+- A guided multiple a few turns above the stock's own ten-year median, with low single-digit BASE growth, was followed by
+  benchmark-lagging returns over 2-3 years throughout this batch. One ticker, one regime; test elsewhere before reading anything into it.
+- The largest sensitivity (2013-2016 at GAAP, 48 dates of 2017 to FAIR) would have moved dates that then lagged SPY by about 16pp over
+  two years: the adjusted reading's RICH fits those labels better here, which is no reason to change the rule (rule 3 of the README).
+- Never fold these into the UPS archive or any other ticker's models.

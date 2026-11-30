@@ -1744,7 +1744,8 @@ try:
     if TICKER == "UPS":    # a later vintage whose every text and figure the models quote is planted, a later EPS guide (a range and words)
                            # for every year guided before CUTOFF and for the cutoff's year and the next, a later Q4 print with absurd
                            # full-year actuals for the year after the latest vintage, and a later restatement of the last print before
-                           # CUTOFF (UPS 2008-2009); a later growth-stated range and a planted 'why' (UPS 2010-2013)
+                           # CUTOFF (UPS 2008-2009); a later growth-stated range and a planted 'why' (UPS 2010-2013); a later
+                           # point, a later revenue growth guide and planted e-commerce words (UPS 2014-2017)
         last.pop("restated", None)
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
@@ -1762,6 +1763,14 @@ try:
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.01],
                                     "eps_growth": {"pct": [1, 2], "base": 0.01, "base_source": last["source"]}, "quote": "PLANTED"})
         v["why"] = "PLANTED"                       # (UPS 2010-2013) the vintage's own words, quoted in the 'why'
+        v["ecommerce_quote"] = "PLANTED"           # (UPS 2014-2017) the vintage's e-commerce words, quoted from ECOMMERCE's live date
+        f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]   # the generic plant's guide: fields this builder refuses
+        for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            # (UPS 2014-2017) a later point and a later revenue growth guide, for every year guided before CUTOFF and the next two
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.01],
+                                    "point": True, "quote": "PLANTED $0.01"})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
+                                "rev_growth_pct": [-99.0, -98.0]})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in v0["eps_normalized"]) + 1
         q4 = copy.deepcopy(last)
