@@ -2607,6 +2607,18 @@
     "first_seen": "2024-02-27",
     "approx": true,
     "note": "the name of 3M's later health care spin-off (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: the 8-K 0001140361-24-009810 filed 2024-02-27; not read beyond the search result"
+   },
+   {
+    "term": "Qwikster",
+    "first_seen": "2011-10-27",
+    "approx": true,
+    "note": "the later Netflix name for a separated DVD-by-mail service (NFLX); earliest hit of EDGAR full-text search for filings under CIK 1065280 (from 2001), first page of results: the 10-Q 0001193125-11-284366 filed 2011-10-27; not read beyond the search result"
+   },
+   {
+    "term": "House of Cards",
+    "first_seen": "2011-04-25",
+    "approx": true,
+    "note": "the later Netflix original series (NFLX); earliest hit of EDGAR full-text search for filings under CIK 1065280 (from 2001), first page of results: the 8-K 0001193125-11-107751 filed 2011-04-25; not read beyond the search result; no model of any ticker contains the phrase"
    }
   ]
  }
