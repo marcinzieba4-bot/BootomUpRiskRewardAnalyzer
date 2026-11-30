@@ -310,10 +310,12 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
-    exchange, listed = facts["listings"][-1]["exchange"], facts["listings"][-1]["symbol"]
+    listing = [x for x in facts["listings"] if x["published"] <= as_of and x.get("effective", x["published"]) <= as_of]
+    assert listing, (as_of, "no listing in scope")
+    exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
     groups = [tuple(g) for g in h["groups"]]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + split_ids
-           + [facts["listings"][-1]["source"]])
+           + [listing[-1]["source"]])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",

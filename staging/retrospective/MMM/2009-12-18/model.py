@@ -26,7 +26,7 @@ SOURCES = [
         "filed": "accepted 2009-05-12 20:40 ET, after the close: counts from 2009-05-13",
         "title": "3M 8-K updating the FY2008 10-K (Item 8.01, exhibit 99: the annual report recast)",
         "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465909031954/0001104659-09-031954.txt",
-        "supports": "history vintage FY2008 recast: SFAS 160 and FSP APB 14-1 (2004-2005 EPS restated), the 2009 segments with dual credit"
+        "supports": "history vintage FY2008 recast: SFAS No. 160 and FSP No. APB 14-1 (2004-2005 EPS restated), the 2009 segments with dual credit"
     },
     {
         "id": "MM5",

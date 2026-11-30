@@ -212,7 +212,7 @@ for y, (sid, acc) in RECAST.items():
     src(sid, acc, f"3M 8-K updating the FY{y} 10-K (Item 8.01, exhibit 99: the annual report recast)",
         {2006: "history vintage FY2006 recast: the 2007 segment realignment (segment sales only change)",
          2007: "history vintage FY2007 recast: the 2008 segment realignment (segment sales only change)",
-         2008: "history vintage FY2008 recast: SFAS 160 and FSP APB 14-1 (2004-2005 EPS restated), the 2009 segments with dual "
+         2008: "history vintage FY2008 recast: SFAS No. 160 and FSP No. APB 14-1 (2004-2005 EPS restated), the 2009 segments with dual "
                "credit"}[y])
 OUT8K = {"2008-12-08": ("MM28", "0001104659-08-075244"), "2009-12-08": ("MM29", "0001104659-09-068936")}
 OP = {}
@@ -694,7 +694,7 @@ for y, rec in ((2006, False), (2006, True), (2007, False), (2007, True), (2008, 
     if rec:
         v["recast_note"] = {2006: "the 2007 segment realignment: segment net sales recast, every consolidated figure unchanged",
                             2007: "the 2008 segment realignment: segment net sales recast, every consolidated figure unchanged",
-                            2008: "SFAS 160 and FSP APB 14-1 adopted 2009-01-01: FY2004 EPS restated to $3.55 (FY2005's $4.02 GAAP is "
+                            2008: "SFAS No. 160 and FSP No. APB 14-1 adopted 2009-01-01: FY2004 EPS restated to $3.55 (FY2005's $4.02 GAAP is "
                                   "restated too, but the history keeps the company's $4.12 excluding special items, as published); the "
                                   "2009 segments with dual credit (the elimination row left out of the groups)"}[y]
     VINT.append(v)
