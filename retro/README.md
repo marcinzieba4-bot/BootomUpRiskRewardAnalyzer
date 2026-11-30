@@ -33911,7 +33911,9 @@ Controls and checks (before any outcome):
   from the first weekly date on or after it. 6 are inert, as expected: the four Q4 prints' full years (each 10-K is public by the next
   weekly date) and the Q4 2010 and Q4 2011 dividends (the 10-K, dated a trading day later with the same rate, is the latest statement
   on every date).
-- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): see below.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 20 cutoffs (2010-01-08, every print and vintage date of the range, and 2014-01-01: 105 to 314 dates each), 0 files changed and no
+  planted text; the plants now include a quarter guide's note and the yield amount (`cd_yield_m`).
 
 Seen in the build (method behaviour, not tuned). The window's median falls from 18.0x to 16.6x as the 2001 days (29-41x) leave it:
 - **CHEAP 112, FAIR 38, RICH 59 of 209 dates; legacy tier BUY 90, ACCUMULATE 53, WATCHLIST 20, AVOID 46.** 2010: CHEAP 41, FAIR 10,
