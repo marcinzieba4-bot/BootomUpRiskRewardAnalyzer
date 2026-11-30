@@ -197,6 +197,13 @@
    "title": "Wells Fargo Q3 2009 earnings release (8-K exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/72971/000095012309051763/f53807exv99w1.htm",
    "supports": "Q3 2009 five-quarter statement of income, loans, nonaccrual loans and other assets, capital ratios and diluted EPS"
+  },
+  "WFC29": {
+   "published": "2009-05-11",
+   "filed": "accepted 2009-05-11 12:26 ET (during market hours)",
+   "title": "Wells Fargo & Company 8-K (Item 8.01) of 2009-05-11: Items 7 and 8 of the FY2008 10-K revised for FAS 160 and the segment realignment",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013409010239/f52336exv99w1.htm",
+   "supports": "the revised five-year summary (2004-2008), the 2006-2008 consolidated statement of income and the quarterly financial data: the FY08 history vintage as revised; Q4 2008 as revised"
   }
  },
  "history_vintages": [
@@ -671,6 +678,164 @@
     "Diluted average common shares outstanding | 3,391.3 | 3,382.8 | 3,410.1"
    ],
    "normalization": "diluted EPS before the effect of the 2002 change in accounting principle (the FAS 142 goodwill transition charge), each year from the latest filing that reports it, GAAP: no filing publishes a figure excluding one-offs, and no year meets the AAPL FY2002 test (the largest listed items, 2001's impairment and other special charges of $1.16 billion after tax and 1998's approximately $1 billion of merger-related expenses before tax, against $3.4 billion and $2.2 billion of net income); the provision for credit losses, reserve builds included, is a bank's recurring credit cost, not a one-off item"
+  },
+  {
+   "published": "2009-05-11",
+   "sources": [
+    "WFC29",
+    "WFC24",
+    "WFC4",
+    "WFC6",
+    "WFC7",
+    "WFC8",
+    "WFC9",
+    "WFC10",
+    "WFC18"
+   ],
+   "fy_label": "FY08",
+   "kind": "DURABLE",
+   "why": "'We are a diversified financial services company.' 'The financial services industry is highly competitive.' (FY2008 10-K, Item 1) 'The economic recession could reduce demand for our products and services and lead to lower revenue and lower earnings.' (FY2008 annual report, risk factors); DURABLE, risk 2: the 10-K ties revenue and earnings to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the word is used of the economy ('the normal cyclical nature of the economy', FY2006 and FY2007), of bond yields and of a loan category ('Cyclical retailers', FY2008) (the JPM, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+   "eps_normalized": {
+    "1999": 2.28,
+    "2000": 2.32,
+    "2001": 0.98,
+    "2002": 1.66,
+    "2003": 1.83,
+    "2004": 2.05,
+    "2005": 2.25,
+    "2006": 2.47,
+    "2007": 2.38,
+    "2008": 0.7
+   },
+   "eps_sources": {
+    "1999": "WFC8",
+    "2000": "WFC9",
+    "2001": "WFC10",
+    "2002": "WFC18",
+    "2003": "WFC24",
+    "2004": "WFC29",
+    "2005": "WFC29",
+    "2006": "WFC29",
+    "2007": "WFC29",
+    "2008": "WFC29"
+   },
+   "eps_published": {
+    "1999": "2005-03-11",
+    "2000": "2006-03-10",
+    "2001": "2007-03-01",
+    "2002": "2008-02-29",
+    "2003": "2009-02-27",
+    "2004": "2009-05-11",
+    "2005": "2009-05-11",
+    "2006": "2009-05-11",
+    "2007": "2009-05-11",
+    "2008": "2009-05-11"
+   },
+   "eps_excluded": {},
+   "eps_first_excluded": {},
+   "revenue_usd_b": {
+    "1999": 18.885,
+    "2000": 20.699,
+    "2001": 20.981,
+    "2002": 25.249,
+    "2003": 28.389,
+    "2004": 30.08,
+    "2005": 33.095,
+    "2006": 35.768,
+    "2007": 39.52,
+    "2008": 41.877
+   },
+   "revenue_sources": {
+    "1999": "WFC8",
+    "2000": "WFC9",
+    "2001": "WFC10",
+    "2002": "WFC18",
+    "2003": "WFC24",
+    "2004": "WFC29",
+    "2005": "WFC29",
+    "2006": "WFC29",
+    "2007": "WFC29",
+    "2008": "WFC29"
+   },
+   "diluted_shares_m": {
+    "1999": 1735.4,
+    "2000": 1718.4,
+    "2001": 1726.9,
+    "2002": 1718.0,
+    "2003": 1697.5,
+    "2004": 3426.7,
+    "2005": 3410.9,
+    "2006": 3410.1,
+    "2007": 3382.8,
+    "2008": 3391.3
+   },
+   "shares_sources": {
+    "1999": "WFC4",
+    "2000": "WFC6",
+    "2001": "WFC7",
+    "2002": "WFC8",
+    "2003": "WFC9",
+    "2004": "WFC10",
+    "2005": "WFC18",
+    "2006": "WFC29",
+    "2007": "WFC29",
+    "2008": "WFC29"
+   },
+   "shares_published": {
+    "1999": "2002-03-15",
+    "2000": "2004-01-20",
+    "2001": "2004-03-12",
+    "2002": "2005-03-11",
+    "2003": "2006-03-10",
+    "2004": "2007-03-01",
+    "2005": "2008-02-29",
+    "2006": "2009-05-11",
+    "2007": "2009-05-11",
+    "2008": "2009-05-11"
+   },
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_op_margin": 7.88,
+   "prev_fy_op_margin_note": "FY08 income before income tax expense $3,300M / revenue $41,877M",
+   "prev_fy_pretax_margin": 7.88,
+   "prev_fy_pretax_margin_note": "FY08 income before income tax expense $3,300M / revenue $41,877M",
+   "prev_fy_credit_cost": 38.16,
+   "prev_fy_sales_growth": 6.0,
+   "tax_rate": 0.1824,
+   "tax_note": "FY08 income tax expense $602M on pre-tax $3,300M",
+   "dividend_annual": 0.0,
+   "dividend_note": null,
+   "business_line": "bank holding company: community banking, wholesale banking, Wells Fargo Financial (consumer finance)",
+   "groups": [
+    [
+     "Net interest income",
+     25.143,
+     19.9
+    ],
+    [
+     "Noninterest income",
+     16.734,
+     -9.8
+    ]
+   ],
+   "groups_basis": "FY08 revenue by component (net interest income, noninterest income; FY08 growth)",
+   "company": "Wells Fargo & Company",
+   "exchange": "NYSE",
+   "pe_window_start": null,
+   "fiscal_year": "the calendar year",
+   "rows": [
+    "Net interest income | 25,143 | 20,974 | 19,951 | 18,504 | 17,150",
+    "Noninterest income | 16,734 | 18,546 | 15,817 | 14,591 | 12,930",
+    "Provision for credit losses | 15,979 | 4,939 | 2,204 | 2,383 | 1,717",
+    "Noninterest expense | 22,598 | 22,746 | 20,767 | 18,943 | 17,504",
+    "Diluted earnings per common share | 0.70 | 2.38 | 2.47 | 2.25 | 2.05",
+    "Loans | 864,830 | 382,195 | 319,116 | 310,837 | 287,586",
+    "NET INTEREST INCOME | 25,143 | 20,974 | 19,951",
+    "Total noninterest income | 16,734 | 18,546 | 15,817",
+    "INCOME BEFORE INCOME TAX EXPENSE | 3,300 | 11,835 | 12,797",
+    "Income tax expense | 602 | 3,570 | 4,230",
+    "Diluted average common shares outstanding | 3,391.3 | 3,382.8 | 3,410.1"
+   ],
+   "normalization": "diluted EPS before the effect of the 2002 change in accounting principle (the FAS 142 goodwill transition charge), each year from the latest filing that reports it, GAAP: no filing publishes a figure excluding one-offs, and no year meets the AAPL FY2002 test (the largest listed items, 2001's impairment and other special charges of $1.16 billion after tax and 1998's approximately $1 billion of merger-related expenses before tax, against $3.4 billion and $2.2 billion of net income); the provision for credit losses, reserve builds included, is a bank's recurring credit cost, not a one-off item; the 8-K of 2009-05-11 revises the FY2008 10-K's Items 7 and 8 for FAS 160 (noncontrolling interests in noninterest income and expense, so revenue and pre-tax income change, EPS and diluted shares do not) and the segment realignment: 2004-2008 from it, earlier years from the FY2008 10-K"
   }
  ],
  "prints": [
@@ -1386,6 +1551,49 @@
      ],
      "sales_note": "revenue (net interest income plus noninterest income) $9,496M vs $10,205M a year earlier, $10,379M the quarter before (the FY2008 10-K's quarterly financial data, with the impairment)",
      "eps_note": "diluted EPS $(0.84) vs $0.41, GAAP (the FY2008 10-K)"
+    },
+    {
+     "published": "2009-05-11",
+     "source": "WFC29",
+     "raw": {
+      "revenue_m": 9477.0,
+      "revenue_prior_m": 10234.0,
+      "revenue_prev_q_m": 10377.0,
+      "provision_m": 8444.0,
+      "provision_prior_m": 2612.0,
+      "expense_m": 5810.0,
+      "expense_prior_m": 5879.0,
+      "pretax_m": -4777.0,
+      "pretax_prior_m": 1743.0,
+      "npa_m": 9009.0,
+      "npa_prior_m": 3868.0,
+      "loans_m": 864830.0,
+      "loans_prior_m": 382195.0
+     },
+     "sales_pct": -7.4,
+     "seq_pct": -8.7,
+     "credit_cost": 89.1,
+     "credit_cost_bp": 6357.7,
+     "pretax_margin": -50.41,
+     "pretax_margin_bp": -6743.8,
+     "expense_pct": -1.2,
+     "expense_gap_pp": 6.2,
+     "npa_pct": 132.9,
+     "loans_pct": 126.3,
+     "npa_gap_pp": 6.6,
+     "eps_q": -0.84,
+     "sales_b": 9.477,
+     "rows": [
+      "NET INTEREST INCOME | 6,724 | 6,381 | 6,278 | 5,760 | 5,488 | 5,280 | 5,196 | 5,010",
+      "Provision for credit losses | 8,444 | 2,495 | 3,012 | 2,028 | 2,612 | 892 | 720 | 715",
+      "Total noninterest income | 2,753 | 3,996 | 5,182 | 4,803 | 4,746 | 4,609 | 4,747 | 4,444",
+      "Total noninterest expense | 5,810 | 5,501 | 5,845 | 5,442 | 5,879 | 5,648 | 5,709 | 5,510",
+      "INCOME (LOSS) BEFORE INCOME TAX EXPENSE (BENEFIT) | (4,777) | 2,381 | 2,603 | 3,093 | 1,743 | 3,349 | 3,514 | 3,229",
+      "DILUTED EARNINGS (LOSS) PER COMMON SHARE | (0.84) | 0.49 | 0.53 | 0.60 | 0.41 | 0.64 | 0.67 | 0.66",
+      "Diluted average common shares outstanding | 3,593.6 | 3,331.0 | 3,321.4 | 3,317.9 | 3,352.2 | 3,374.0 | 3,389.3 | 3,416.1"
+     ],
+     "sales_note": "revenue (net interest income plus noninterest income) $9,477M vs $10,234M a year earlier, $10,377M the quarter before (the 8-K of 2009-05-11, revised for FAS 160)",
+     "eps_note": "diluted EPS $(0.84) vs $0.41, GAAP (the 8-K of 2009-05-11)"
     }
    ]
   },
@@ -2477,7 +2685,7 @@
    "filed": "accepted 2009-04-09 08:01 ET (before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013409007222/f52091exv99w1.htm",
    "title": "Wells Fargo 8-K (Item 2.02) of 2009-04-09: expected first quarter 2009 results",
-   "note": "'said today it expects to report record net income of approximately $3 billion for first quarter 2009, or approximately $0.55 per common share after preferred dividends': an estimate of the quarter before its release (2009-04-22), not a print and not a fiscal-year guide; the builder does not read it (the WM rule for preliminary results 8-Ks)"
+   "note": "'said today it expects to report record net income of approximately $3 billion for first quarter 2009, or approximately $0.55 per common share after preferred dividends': an estimate of the quarter just ended ahead of its earnings release, not a print and not a fiscal-year guide; the builder does not read it (the WM rule: a preliminary results 8-K is no print)"
   }
  ],
  "fiscal_calendar": {

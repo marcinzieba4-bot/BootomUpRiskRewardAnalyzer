@@ -208,18 +208,20 @@ pct = lambda a, b: (b / a - 1) * 100
 # ── filings ─────────────────────────────────────────────────────────────────────
 K = {"K98": "0001047469-99-010171", "K99": "0000912057-00-012168", "K00": "0000912057-01-504042", "K01": "0000912057-02-010174",
      "K02": "0001047469-03-008749", "K02A": "0000950149-04-000152", "K03": "0000950134-04-003387", "K04": "0000950134-05-004623",
-     "K05": "0000950149-06-000083", "K06": "0000950134-07-004518", "K07": "0000950134-08-003822", "K08": "0000950134-09-003967"}
+     "K05": "0000950149-06-000083", "K06": "0000950134-07-004518", "K07": "0000950134-08-003822", "K08": "0000950134-09-003967",
+     "K08R": "0000950134-09-010239"}
 KF = {"K98": ("EX-13__16", "EX-13__16"), "K99": ("EX-13__12", "EX-13__12"),
       "K00": ("EX-13__a2040410zex-13.txt", "a2040410zex-13.txt"), "K01": ("EX-13__a2072635zex-13.txt", "a2072635zex-13.txt"),
       "K02": ("EX-13__a2104743zex-13.rows.txt", "a2104743zex-13.htm"), "K02A": ("10-K_A__f95455e10vkza.rows.txt", "f95455e10vkza.htm"),
       "K03": ("EX-13__f97006exv13.rows.txt", "f97006exv13.htm"), "K04": ("EX-13__f06409exv13.rows.txt", "f06409exv13.htm"),
       "K05": ("EX-13__f17867exv13.rows.txt", "f17867exv13.htm"), "K06": ("EX-13__f27602exv13.rows.txt", "f27602exv13.htm"),
-      "K07": ("EX-13__f38267exv13.rows.txt", "f38267exv13.htm"), "K08": ("EX-13__f51597exv13.rows.txt", "f51597exv13.htm")}
+      "K07": ("EX-13__f38267exv13.rows.txt", "f38267exv13.htm"), "K08": ("EX-13__f51597exv13.rows.txt", "f51597exv13.htm"),
+      "K08R": ("EX-99.1__f52336exv99w1.rows.txt", "f52336exv99w1.htm")}
 F = {k: doc(K[k], KF[k][0]) for k in K}
 TEXTFMT = {"K98", "K99", "K00", "K01"}
 F10K = {k: doc_like(K[k], "10-K__") for k in ("K06", "K07", "K08")}            # the 10-K documents (Items 1, 1A, 5)
 FY = {"K98": 1998, "K99": 1999, "K00": 2000, "K01": 2001, "K02": 2002, "K02A": 2002, "K03": 2003, "K04": 2004, "K05": 2005,
-      "K06": 2006, "K07": 2007, "K08": 2008}
+      "K06": 2006, "K07": 2007, "K08": 2008, "K08R": 2008}
 REL = {"Q4 2006": "0000950134-07-000605", "Q1 2007": "0000950134-07-008308", "Q2 2007": "0000950134-07-015257",
        "Q3 2007": "0000950134-07-021345", "Q4 2007": "0000950134-08-000645", "Q1 2008": "0000950134-08-006703",
        "Q2 2008": "0000950134-08-012790", "Q3 2008": "0000950134-08-017998", "Q4 2008": "0000950134-09-001225",
@@ -302,12 +304,20 @@ S["DIV09"] = source(25, DIV8K, "Wells Fargo & Company 8-K (Item 8.01): quarterly
 S["Q1 2009"] = source(26, REL["Q1 2009"], "Wells Fargo Q1 2009 earnings release (8-K exhibit 99.1)", RELF("Q1 2009"), QS("Q1 2009")[1])
 S["Q2 2009"] = source(27, REL["Q2 2009"], "Wells Fargo Q2 2009 earnings release (8-K exhibit 99.1)", RELF("Q2 2009"), QS("Q2 2009")[1])
 S["Q3 2009"] = source(28, REL["Q3 2009"], "Wells Fargo Q3 2009 earnings release (8-K exhibit 99.1)", RELF("Q3 2009"), QS("Q3 2009")[1])
+# the 8-K of 2009-05-11 revises Items 7 and 8 of the FY2008 10-K for the segment realignment and the adoption of FAS 160
+# (noncontrolling interests): a vintage of its own, as it changes figures the models read (revenue and pre-tax income; the MSFT
+# recast rule)
+S["K08R"] = source(29, K["K08R"], "Wells Fargo & Company 8-K (Item 8.01) of 2009-05-11: Items 7 and 8 of the FY2008 10-K revised for "
+                   "FAS 160 and the segment realignment", KF["K08R"][1],
+                   "the revised five-year summary (2004-2008), the 2006-2008 consolidated statement of income and the quarterly "
+                   "financial data: the FY08 history vintage as revised; Q4 2008 as revised")
 
 # ── annual tables: the six- or five-year summary, the statement of income, the nonperforming assets ───────────────────────────
 SUMMARY_YEARS = {"K01": list(range(2001, 1995, -1)), "K02": list(range(2002, 1996, -1)), "K02A": list(range(2002, 1997, -1)),
                  "K00": list(range(2000, 1994, -1))}
 for k in ("K03", "K04", "K05", "K06", "K07", "K08"):
     SUMMARY_YEARS[k] = list(range(FY[k], FY[k] - 6, -1))
+SUMMARY_YEARS["K08R"] = list(range(2008, 2003, -1))         # five years, though titled six-year
 
 
 def summary(k):
@@ -506,7 +516,7 @@ NORM = ("diluted EPS before the effect of the 2002 change in accounting principl
         "income); the provision for credit losses, reserve builds included, is a bank's recurring credit cost, not a one-off item")
 
 
-def vintage(k, prev_label=None):
+def vintage(k, why_k=None):
     """A 10-K vintage: the ten fiscal years to the latest one, each year from the latest filing that reports it."""
     y = FY[k]
     by = PUB[k]
@@ -536,9 +546,11 @@ def vintage(k, prev_label=None):
               ["Noninterest income", round(nonint[y] / 1000, 3), r1(pct(nonint[y - 1], nonint[y]))]]
     groups.sort(key=lambda g: -g[1])
     lab = f"FY{y % 100:02d}"
-    why = (f"'{DIVERS}' '{COMP}' (FY{y} 10-K, Item 1) '{ECON[k]}' (FY{y} annual report, risk factors); {DUR}")
+    wk = why_k or k
+    why = (f"'{DIVERS}' '{COMP}' (FY{y} 10-K, Item 1) '{ECON[wk]}' (FY{y} annual report, risk factors); {DUR}")
     return dict(
-        published=by, sources=[S[k]] + [s for s in used if s != S[k]], fy_label=lab, kind="DURABLE", why=why,
+        published=by, sources=[S[k]] + ([S[wk]] if wk != k else []) + [s for s in used if s not in (S[k], S[wk])], fy_label=lab,
+        kind="DURABLE", why=why,
         eps_normalized=eps, eps_sources=eps_src, eps_published=eps_pub, eps_excluded={}, eps_first_excluded={},
         revenue_usd_b=rev, revenue_sources=eps_src, diluted_shares_m=sh, shares_sources=sh_src, shares_published=sh_pub,
         margin_signal_name="Pre-tax margin change",
@@ -556,7 +568,15 @@ def vintage(k, prev_label=None):
         normalization=NORM)
 
 
-V = [vintage("K06"), vintage("K07"), vintage("K08")]
+V = [vintage("K06"), vintage("K07"), vintage("K08"), vintage("K08R", why_k="K08")]
+# the revision changes revenue and pre-tax income (FAS 160), not EPS or diluted shares (asserted)
+assert V[3]["eps_normalized"] == V[2]["eps_normalized"] and V[3]["diluted_shares_m"] == V[2]["diluted_shares_m"]
+assert V[3]["revenue_usd_b"] != V[2]["revenue_usd_b"]
+QFAS = quote(doc_like(K["K08R"], "8-K__"), "The adoption of FAS 160 required that noncontrolling interests (previously referred to as minority interests) be "
+                        "reported as a component of total equity in the Company’s consolidated balance sheet.")
+V[3]["normalization"] += ("; the 8-K of 2009-05-11 revises the FY2008 10-K's Items 7 and 8 for FAS 160 (noncontrolling interests in "
+                          "noninterest income and expense, so revenue and pre-tax income change, EPS and diluted shares do not) and the "
+                          "segment realignment: 2004-2008 from it, earlier years from the FY2008 10-K")
 
 # ── prints: each release's five-quarter tables (the quarter, the quarter before, the year-ago quarter as that release prints it) ──
 Q_END = {1: "March", 2: "June", 3: "September", 4: "December"}
@@ -754,7 +774,29 @@ rs2 = dict(published=SRC[S["K08"]]["published"], source=S["K08"], raw=raw10, **d
            sales_note=(f"revenue (net interest income plus noninterest income) ${qrev[0]:,.0f}M vs ${qrev[4]:,.0f}M a year earlier, "
                        f"${qrev[1]:,.0f}M the quarter before (the FY2008 10-K's quarterly financial data, with the impairment)"),
            eps_note="diluted EPS $(0.84) vs $0.41, GAAP (the FY2008 10-K)")
-p08["restated"] = [rs1, rs2]
+# the 8-K of 2009-05-11 prints the quarter again, revised for FAS 160 (a quarter from the latest filing that reports it)
+F8R = F["K08R"]
+iqr = first(F8R, r"^Condensed Consolidated Statement of Income — Quarterly")
+qtr = {m: rrow(F8R, lab, iqr, iqr + 45, None, ncells=8, regex=True) for m, lab in STMT.items() if m != "tax"}
+qvr = {m: x[1] for m, x in qtr.items()}
+qrevr = [qvr["nii"][j] + qvr["nonint"][j] for j in range(8)]
+raw10r = dict(p08["raw"], revenue_m=qrevr[0], revenue_prior_m=qrevr[4], revenue_prev_q_m=qrevr[1], provision_m=qvr["provision"][0],
+              provision_prior_m=qvr["provision"][4], expense_m=qvr["expense"][0], expense_prior_m=qvr["expense"][4],
+              pretax_m=qvr["pretax"][0], pretax_prior_m=qvr["pretax"][4])
+assert qvr["eps"][0] == -0.84 and qvr["shares"][0] == p08["diluted_shares_m"]
+cc, cc0 = raw10r["provision_m"] / raw10r["revenue_m"] * 100, raw10r["provision_prior_m"] / raw10r["revenue_prior_m"] * 100
+pm, pm0 = raw10r["pretax_m"] / raw10r["revenue_m"] * 100, raw10r["pretax_prior_m"] / raw10r["revenue_prior_m"] * 100
+der10r = dict(sales_pct=r1(pct(qrevr[4], qrevr[0])), seq_pct=r1(pct(qrevr[1], qrevr[0])), credit_cost=r2(cc),
+              credit_cost_bp=r1((cc - cc0) * 100), pretax_margin=r2(pm), pretax_margin_bp=r1((pm - pm0) * 100),
+              expense_pct=r1(pct(raw10r["expense_prior_m"], raw10r["expense_m"])),
+              expense_gap_pp=r1(pct(raw10r["expense_prior_m"], raw10r["expense_m"]) - pct(qrevr[4], qrevr[0])),
+              npa_pct=p08["npa_pct"], loans_pct=p08["loans_pct"], npa_gap_pp=p08["npa_gap_pp"])
+rs3 = dict(published=SRC[S["K08R"]]["published"], source=S["K08R"], raw=raw10r, **der10r, eps_q=-0.84,
+           sales_b=round(qrevr[0] / 1000, 3), rows=[x[0] for x in qtr.values()],
+           sales_note=(f"revenue (net interest income plus noninterest income) ${qrevr[0]:,.0f}M vs ${qrevr[4]:,.0f}M a year earlier, "
+                       f"${qrevr[1]:,.0f}M the quarter before (the 8-K of 2009-05-11, revised for FAS 160)"),
+           eps_note="diluted EPS $(0.84) vs $0.41, GAAP (the 8-K of 2009-05-11)")
+p08["restated"] = [rs1, rs2, rs3]
 # the FY2007 10-K's quarterly table prints Q4 2007 as released (checked)
 F7 = F["K07"]
 iq7 = [i for i, x in enumerate(lines(F7)) if x == "Quarterly Financial Data"][-1]
@@ -796,8 +838,8 @@ facts = dict(
     splits=splits, listings=[], distributions=[], rule_t=rule_t,
     no_print=[dict(published=published(PRELIM8K)[0], filed=published(PRELIM8K)[1], url=URL(PRELIM8K, "f52091exv99w1.htm"),
                    title="Wells Fargo 8-K (Item 2.02) of 2009-04-09: expected first quarter 2009 results",
-                   note=f"'{PRE}': an estimate of the quarter before its release (2009-04-22), not a print and not a fiscal-year "
-                        "guide; the builder does not read it (the WM rule for preliminary results 8-Ks)")],
+                   note=f"'{PRE}': an estimate of the quarter just ended ahead of its earnings release, not a print and not a fiscal-year "
+                        "guide; the builder does not read it (the WM rule: a preliminary results 8-K is no print)")],
     fiscal_calendar=dict(rule="the calendar year", quote=quote(F["K06"], "Table 2: Six-Year Summary of Selected Financial Data"),
                          source=S["K06"]),
     price_basis=("Yahoo's WFC series is the common stock of the registrant (CIK 72971): Norwest Corporation until its merger with "

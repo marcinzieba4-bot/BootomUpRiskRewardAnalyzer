@@ -160,7 +160,15 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in facts["prints"]:
         assert all(x["published"] >= s["effective"] for s in facts["splits"] for x in [p] + p.get("restated", [])), p["quarter"]
     assert all(d["published"] >= s["effective"] for s in facts["splits"] for d in facts["dividends"])
+    # on_basis divides every Q4 print's full-year EPS; an excluded year has none, so a NaN stands in for it there and None comes
+    # back after (the UNH, LLY and BMY encoding; no WFC year is excluded in 2008-2009)
+    held = {p["quarter"] for p in facts["prints"] if "fy_actual" in p and p["fy_actual"]["eps_normalized"] is None}
+    facts = {**facts, "prints": [{**p, "fy_actual": {**p["fy_actual"], "eps_normalized": math.nan}} if p["quarter"] in held else p
+                                 for p in facts["prints"]]}
     facts, split_ids = on_basis(facts, as_of)
+    for p in facts["prints"]:
+        if p["quarter"] in held:
+            p["fy_actual"]["eps_normalized"] = None
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p, as_of)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
