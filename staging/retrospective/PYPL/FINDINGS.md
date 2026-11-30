@@ -88,3 +88,39 @@ Hypotheses (to test elsewhere, never to fold back here):
   and still be right at three; horizon choice matters most for high-multiple growth stocks.
 - Treating strategic investment gains as recurring, and the 2020 withdrawal as no guide, barely mattered (6 and 0 classes): the
   non-GAAP reading (126 classes) is the call that decides PYPL's classes, as in 2016-2017.
+
+## 2022-2026 (256 dates, 2022-01-07 to 2026-11-27; HINDSIGHT, computed 2026-11-30 after the build, the README section, the controls and the firewall were committed)
+
+Horizons end at 2026-11-30, so only the earlier dates have them: 6 months on 230 dates, 1 year on 204, 2 years on 152 (to 2024-11-29),
+3 years on 99 (benchmark SPY, total returns with PayPal's dividends from 2025; "beat" = excess over SPY above 0; the 2-year call check is
+`retro_tool outcome`'s: CHEAP should clear the hurdle or beat SPY, RICH should miss both).
+
+| Class | Dates | 1y total / excess (median), beat | 2y total / excess (median), beat | 3y total / excess (median), beat | 2y call hit |
+|---|---|---|---|---|---|
+| CHEAP | 238 | -13.6% / -30.8pp, 32 of 186 | -16.7% / -53.8pp, 0 of 134 | -24.1% / -88.2pp, 0 of 81 | 1 of 134 |
+| FAIR | 3 | -55.5% / -43.9pp, 0 of 3 | -65.8% / -71.1pp, 0 of 3 | -51.1% / -83.7pp, 0 of 3 | 0 of 3 |
+| RICH | 15 | -35.3% / -48.5pp, 0 of 15 | -11.0% / -65.6pp, 0 of 15 | -24.3% / -101.4pp, 0 of 15 | 15 of 15 |
+
+- **The CHEAP call failed.** No CHEAP date with a 2-year horizon beat SPY (0 of 134), and the 2-year scenario landing is BEAR on 146 of 152
+  dates (BASE on six of early 2022). By year: 2022 CHEAP 35 (1-year -23.6%, 2-year -25.0%), 2023 CHEAP 51 (2-year +8.8% absolute but
+  -39.7pp against SPY, 3-year -28.4%), 2024 CHEAP 52 (6-month +13.1% and 28 of 52 beat SPY, then 2-year -26.9%), 2025 CHEAP 52 (1-year
+  -27.4% on the 48 with a horizon). The 22 dates of 2026 with a 6-month horizon rose +20.0% (17 of 22 beat SPY): too short to say anything.
+- **Why it was CHEAP:** the P/E window's median (36-49x) is the stock's own 2016-2021 history on the low GAAP EPS of those years, while the
+  price de-rated to 7-23x on GAAP guides of $3.27-$5.41. The method read the de-rating as a discount to "normal"; the market was setting a
+  new normal for a slower-growing business. The signals said so at the time: TPV and active accounts grew far below rule T's 2013-2015
+  values and scored BEAR on nearly every date, and FY2022's -40.6% made the BEAR scenario the steepest in the series; the price class
+  outweighed them, and the legacy tier was BUY on 245 dates (2-year call hit on 5 of 141).
+- **The RICH and FAIR calls of 2022 were right in direction** (all 18 lost to SPY at one, two and three years), but the CHEAP dates of
+  2022 lost too: in 2022 the whole series fell, whatever the class.
+- **Profile drift (a 2026 label, not an input):** the registry's current profile reads PayPal as TURNAROUND, risk 3 ("branded checkout
+  share loss vs Apple/Shop Pay; Venmo monetisation unproven"), against DURABLE, risk 2 on every built date. No filing of the period called
+  the business cyclical or named a live theme that covers it; the competition risk factor was the company's own named risk throughout.
+
+Hypotheses (to test elsewhere, never to fold back here):
+- A window drawn from a young growth stock's own listing years anchors the "normal" multiple on its growth phase; when growth slows, every
+  later date reads CHEAP. Together with the 2018-2021 note (the same window made 52x look FAIR in late 2021), this suggests the method's
+  own-history percentile needs a reference beyond the stock's own years, or a growth-adjusted multiple, before it can price a de-rating.
+- When the volume signals sit at BEAR for years while the price class says CHEAP, the signals may be the better guide for a platform
+  business: test whether a persistent all-BEAR franchise signal should cap the class at FAIR (a method change, a new version, a full re-run).
+- None of the batch's tested encodings (non-GAAP guide, BASE basis, words read as numbers, strategic investments, the dividend, a five-year
+  window) moves more than 18 classes: PayPal's 2022-2026 outcome was decided by the window, not by any single reading of the filings.

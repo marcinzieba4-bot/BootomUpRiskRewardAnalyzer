@@ -4,10 +4,12 @@ folder, and require that no model dated before the fact's publication changes an
 
     python3 retro/generators/pypl/controls_pypl.py [--from 2016-01-01] [--to 2017-12-29]
     python3 retro/generators/pypl/controls_pypl.py --from 2018-01-01 --to 2021-12-31 --facts-after 2017-12-29   # the 2018-2021 facts
+    python3 retro/generators/pypl/controls_pypl.py --from 2022-01-01 --to 2026-11-27 --facts-after 2021-12-31   # the 2022-2026 facts
 
 One control per fact: each print's TPV (raw and its growth re-derived), each print's GAAP EPS guide for the year (+0.10 on both ends),
 each Q4 print's full-year GAAP EPS (+0.10, its one-off test kept), each vintage's last EPS (+0.10) and its last revenue (+0.5B); a
-print whose guide withdraws the year (no EPS guide) takes its next-quarter spot revenue guide instead (+5 points on both ends), and
+print whose guide withdraws the year (no EPS guide) takes its next-quarter spot revenue guide instead (+5 points on both ends), a print
+whose year is guided in words with no numeric revenue guide its stated FX-neutral growth (+5 points), each declared dividend +$0.10, and
 --facts-after limits the controls to the facts published after a date (a later batch's own facts).
 Nothing on disk changes; the fact sheet is altered in memory only.
 """
@@ -62,6 +64,10 @@ def main():
             ctl.append((f"{p['quarter']} GAAP EPS guide", p["published"],
                         lambda f, i=i: f["prints"][i]["guide"].update(eps_gaap=[x + 0.10 for x in f["prints"][i]["guide"]["eps_gaap"]],
                                                                        eps_gaap_growth=None, eps_gaap_base=None)))
+        elif p["guide"]["q_guide"]["rev_spot"] is None:   # (2022-2026) a year guided in words with no numeric revenue guide: the
+            # release's stated FX-neutral growth, which BASE then reads (+5 points)
+            ctl.append((f"{p['quarter']} FX-neutral growth", p["published"],
+                        lambda f, i=i: f["prints"][i].update(sales_fxn_pct=f["prints"][i]["sales_fxn_pct"] + 5)))
         else:
             ctl.append((f"{p['quarter']} next-quarter spot guide", p["published"],
                         lambda f, i=i: f["prints"][i]["guide"]["q_guide"].update(
@@ -72,6 +78,9 @@ def main():
                 a_["eps_gaap"] += 0.10
                 a_["one_off_test"]["eps_gaap"] = a_["eps_gaap"]
             ctl.append((f"{p['quarter']} full-year EPS", p["published"], fye))
+    for k, dv in enumerate(facts["dividends"]):   # (2022-2026) each declared rate (+$0.10 a year)
+        ctl.append((f"dividend of {dv['published']}", dv["published"],
+                    lambda f, k=k: f["dividends"][k].update(annual=f["dividends"][k]["annual"] + 0.10)))
     for k, v in enumerate(facts["history_vintages"]):
         if v["eps_normalized"]:
             y = max(v["eps_normalized"])

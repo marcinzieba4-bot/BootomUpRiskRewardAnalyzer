@@ -37030,6 +37030,180 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/PYPL/FINDINGS.md` (section "2018-2021"): hypotheses, never inputs.
 
+### PYPL 2022-2026: five three-year vintages, GAAP every year, guides in words, BASE on the stated FX-neutral growth from Q2 2024, the 2025 dividend, GENAI and GLP1 out of scope, the last date 2026-11-27
+
+```bash
+python3 retro/tools/edgar.py index 1633917 <dir>
+python3 retro/tools/edgar.py fetch 1633917 <dir> --from 2021-12-01 --to 2026-11-30 --forms 10-K 8-K
+python3 -I retro/generators/pypl/gen_pypl_2226.py --filings <dir>              # appends to retro/facts/PYPL.json; <dir>/checklist_pypl_2226.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_pypl_2226.json              # 491/491
+python3 retro/build_pypl.py --weekly 2022-01-01 2026-11-27                     # 256 built (2022-01-07 .. 2026-11-27), none refused
+python3 retro/build_pypl.py --weekly 2016-01-01 2021-12-31                     # the 310 earlier models, byte-identical
+python3 retro/build_pypl.py --gate-md                                          # GATE.md: 987 dates, 421 refused (none from 2016-01-29)
+for d in staging/retrospective/PYPL/202{2,3,4,5,6}-*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series PYPL
+python3 retro/generators/pypl/controls_pypl.py --from 2022-01-01 --to 2026-11-27 --facts-after 2021-12-31   # 60 controls
+python3 retro/generators/pypl/sens_pypl_2226.py <scratch>                      # the sensitivity below
+for c in 2022-02-01 2022-08-01 2023-02-08 2023-11-01 2024-02-06 2024-07-29 2025-02-03 2025-07-28 2025-10-27 2026-02-02 \
+         2026-07-27 2026-11-02 2026-11-28; do python3 retro/tools/firewall.py $c PYPL; done
+```
+
+**What was asked and built.** On 2026-11-30 the coordinating session asked, for the owner, for PYPL 2022-2026 on the same rules. Every weekly
+date after 2021-12-31 to the last date passes the gate and is built: **256 dates, 2022-01-07 to 2026-11-27**, none refused. The last date
+follows the rule the other 2022-2026 batches used (NEM, FANG, TRGP, OKE, UPS, WM, HON and MMM, built after the 2026-11-27 early close):
+2026-11-27, the last full week's trading day before the build (2026-11-30). Yahoo's PYPL series records no split or distribution to the
+last date (the builder asserts it; its four dividend events are not price factors), so the close is the price as traded and the series
+does not stop short. Built in a new session without opening the 2016-2021 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the
+`outcome.json` files); the live `pypl_signal_model.py`, any PYPL profile in `data/business_profiles.json` and `scripts/quality_classify.py`
+were not read.
+
+**A full-data batch.** On 2026-11-30 `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s plain client name (no contact
+address; the owner's email was not used). Read, by the session's model directly with no delegated transcription: the FY2021-FY2025 10-Ks
+(Item 1's business and competition, Item 1A's competition and technology risk factors, Item 5's dividend policy, the statements of income
+and cash flows, revenues by type, Note 7's crypto asset safeguarding note), the twenty earnings releases Q4 2021 to Q3 2026 (statements of
+income, supplemental operating data, the net revenues by geography table, the non-GAAP reconciliations, every guidance bullet and guidance
+table, the dividend paragraphs), and every other 8-K of 2021-12 to 2026-11 by its items and exhibits (the 7.01 exhibits read whole).
+`gen_pypl_2226.py` appends to the sheet and asserts the 2008-2021 facts unchanged (a sha256 of the sheet `gen_pypl_1821.py` writes); each
+figure is read from its labelled row, every rate, margin and one-off test is computed, and 491 strings were checked with `verbatim.py`,
+each against its own filing (491/491); a re-run regenerates the sheet byte for byte. Source ids: `PY35`-`PY54` (the releases), `PY55`-`PY59`
+(the 10-Ks; `PY8`-`PY18` were taken). Decided on 2026-11-30, before any 2022-2026 model was built or outcome computed:
+
+- **Release timing.** To Q4 2023 every earnings 8-K was accepted after the close (16:14-17:03 ET; the calls at 2:00 or 2:30 p.m. Pacific
+  Time) and is dated the next trading day (Q3 2022's, dated Friday 2022-11-04, meets its Friday, the AVGO, CRM and SCHW rule); from Q1 2024
+  each was filed before the open (07:00-07:30 ET; the calls at 8:00 or 8:30 a.m. Eastern Time) and is dated that day, so its weekly date is
+  the next trading day (the builder's unchanged rule). The 10-Ks are dated 2022-02-04, 2023-02-10 (the same day as the Q4 2022 release),
+  2024-02-08 (the same day as the Q4 2023 release), 2025-02-05 and 2026-02-04; one weekly date (2022-02-03) reads a Q4 release's year
+  before its 10-K (`fy_actual`, as before).
+- **Two release formats.** Q4 2021 to Q4 2023 are slide images with a text layer, read by label and number (`srow`, as in 2020-2021);
+  from Q1 2024 exhibit 99.1 is an HTML document with tables, read by row. Each match is on the checklist word for word.
+- **The vintages.** Every 10-K of the range reserves Item 6 ("REMOVED AND RESERVED", then "[RESERVED]"), so each vintage takes three years
+  from its statement of income and carries the earlier years from the latest earlier vintage that reports each (`statement_years`,
+  `carried`, the CHTR and SCHW encoding), cut to **the ten fiscal years to the latest one** (FY2015 leaves with the FY2025 10-K). The builder
+  now cuts the history to those ten years after a Q4 release extends it; no earlier model held more than seven, so none changes (the 310
+  earlier models rebuild byte-identical). No 10-K restates an earlier year's EPS or revenue.
+- **EPS: GAAP diluted EPS every year,** FY2021 $3.52, FY2022 $2.09, FY2023 $3.84, FY2024 $3.99, FY2025 $5.41. No year meets the AAPL
+  FY2002 test or its mirror on the items each Q4 release lists (restructuring, acquisition transaction expense, the 'Other' rows): FY2021
+  $98M of charges against $4,169M of net income; FY2022 $617M (the $410M tax on an intra-group transfer of intellectual property among them)
+  against $2,419M; FY2023 $161M of charges and $256M of benefits (the "$339 million in pre-tax gain, net of transaction costs, related to the
+  sale of Happy Returns") against $4,246M; FY2024 $337M against $4,147M; FY2025 $138M of charges and $223M of benefits (the tax benefit
+  "related to a non-recurring internal legal entity restructuring") against $5,233M. The gains and losses on strategic investments (from
+  2025 with crypto assets held for investment) stay recurring marks (the 2018-2021 reading). PayPal's non-GAAP EPS removed stock-based
+  compensation and amortization to 2023; its new methodology from Q1 2024 ("includes the impact of stock-based compensation (SBC) expense")
+  still removes the amortization of acquired intangible assets, which recurs, so GAAP stands (the AVGO, PFE, V, HON 2024 rule).
+- **Guides.** Current-FY EPS is the latest GAAP EPS guide for the year (a range's midpoint, '~' or 'approximately' a point); BASE is the
+  next-quarter FX-neutral revenue guide plus the net buyback (unchanged rules), with three new forms, each decided here:
+  - **a fiscal-year EPS guide in words only** (the Q4 2025 to Q2 2026 releases' FY2026 "Mid-single digit decline" against $5.41) gives no
+    field (`eps_words`), so FY25's $5.41 stands until the Q3 2026 release's "~$5.07" (the withdrawal's encoding: the last full year's EPS);
+  - **a next-quarter revenue guide in words** (the Q2 2024 release's "Mid-single-digit", the Q3 2024 release's "Low single-digit growth",
+    `rev_words`) **or none at all** (from the Q4 2024 release the guide tables list EPS only, `rev_none`; asserted) gives no BASE input, and
+    with no fiscal-year revenue guide in numbers either (none from the Q4 2022 release on), BASE is the latest quarter's net revenue growth
+    on an FX-neutral basis as the release states it (`sales_fxn_pct`, the 'Net Revenues by Geography' table's total row, whole percent):
+    method r2's fallback in the NKE and PEP form, the FX-neutral basis the PYPL guides used. It feeds 122 dates (2024-07-31 on); the
+    segment bridge sizes those years at the latest quarter's reported growth on the last full year (display);
+  - the quarter EPS guides in words (the Q4 2023, Q4 2025 to Q2 2026 releases) are text only, as the quarter EPS guides always were.
+  The guides used:
+
+  | Releases | FY GAAP EPS guide (current-FY EPS) | Next-quarter revenue guide (BASE) |
+  |---|---|---|
+  | Q4 2021 to Q3 2022 | FY2022 $2.97-3.15, $2.19-2.34, $1.52-1.62, $2.11-2.13 | Q1-Q4 2022 FXN ~6%, ~9%, ~12%, ~9% |
+  | Q4 2022 to Q3 2023 | FY2023 ~$3.27, ~$3.42, ~$3.49, ~$3.75 | Q1-Q4 2023 FXN ~9%, 7.5-8%, ~8%, 7-8% |
+  | Q4 2023 to Q3 2024 | FY2024 ~$3.60, ~$3.65, $3.88-3.98, $3.92-3.96 | Q1, Q2 2024 FXN 7%, 7%; then words: the stated FXN growth 9%, 6% |
+  | Q4 2024 to Q3 2025 | FY2025 $4.80-4.95, $4.80-4.95, $4.90-5.05, $5.11-5.15 | none: the stated FXN growth 4%, 2%, 5%, 6% |
+  | Q4 2025 to Q3 2026 | FY2026 in words three times (FY25's $5.41 stands), then ~$5.07 | none: the stated FXN growth 3%, 5%, 3%, 1% |
+
+  The fiscal-year dollar or growth range sizes the segment bridge where given (FY2022 only). The Q4 2021 release's "revenue to surpass $29
+  billion" and TPV outlooks are bounds and components (no field); the GAAP guides carry what the releases say they carry, as published.
+- **Signals and thresholds** unchanged (rule T on the filings public on 2016-01-29; the 2018 metric redefinition stays a seam). Every
+  release prints its statement of income, active accounts and TPV with the year-ago quarter, so no signal is n/r. TPV and accounts grow
+  far below rule T's 2013-2015 values, so those two signals score BEAR on nearly every date: the rule's result, not a choice.
+- **The dividend.** The Q3 2025 release (2025-10-28): "approved the initiation of a quarterly cash dividend program and declared a cash
+  dividend of $0.14 per share on the Company’s common stock"; each later release declares $0.14 again. The dividend is the latest declared
+  rate annualized, $0.56 (method r2's dividend rule; `dividends`, new for PYPL), from 2025-10-29; the FY2021-FY2024 10-Ks' "We have never
+  paid any cash dividends ..." stands before it, and the FY2025 10-K says "In October 2025, we announced the initiation of a cash dividend
+  program." (no rate).
+- **Durability: DURABLE, risk 2,** in each 10-K's own words: the business sentence (FY2024 on: "Our products are designed to enable
+  digital payments and simplify commerce experiences ...") and the competition risk factor caption ("We face substantial and increasingly
+  intense competition worldwide in the global payments industry"). No 10-K of the range uses the word cyclical (asserted).
+- **Themes.** **CRYPTO** stays on the watch list on each 10-K's competitor words ("virtual currencies (such as cryptocurrencies and
+  stablecoins) and distributed ledger technologies" from the FY2023 10-K), with the factor pair that nets to zero on PayPal's own crypto
+  offering in each 10-K's words (the FY2021 10-K's buy, hold and sell service; Note 7's "We allow our customers in certain markets to buy,
+  hold, sell, ..." in the FY2022-FY2024 10-Ks; the FY2025 10-K's "including crypto and digital currencies (such as the PayPal USD
+  stablecoin)"); text only, the theme signal at 2/4. **GENAI** (live 2022-11-30) is scoped to software seats, IT services and BPO hours,
+  professional information, search, education content and mobility, and names no payments business: out of scope, each 10-K's own AI
+  words quoted (`ai_quote`, text only: "artificial intelligence and machine learning;" among the payments industry's technologies to the
+  FY2023 10-K; the FY2024 10-K's "generative AI technologies, will continue to emerge and may be superior to, or render obsolete, the
+  technologies we currently use"; the FY2025 10-K's shopping "through artificial intelligence (“AI”) agents"), the JPM, V and SCHW reading.
+  **GLP1** (live 2023-08-08) is out of scope; no 10-K names GLP-1 drugs or obesity (asserted). EV is still named by no 10-K (asserted);
+  CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION and OFFSHORE stay out of scope as before.
+- **Adds nothing:** the 7.01 8-K of 2022-03-08 (services in Russia suspended; Russia and Ukraine about 50 basis points of 2021 revenue, no
+  estimate), the Investor Day 8-K of 2025-02-25 (a medium-term outlook in transaction margin dollars and non-GAAP EPS growth, non-GAAP,
+  display only), the 8-K of 2026-04-30 (a reorganization into three businesses), the Q1 2024 release's exhibit 99.2 (2021-2023 recast to
+  the new non-GAAP methodology), and 46 officer, director, debt, credit facility and vote 8-Ks (their 7.01 exhibits officer and director
+  announcements, scanned for any guided number).
+- **Names:** "Fastlane", "PayPal Open" (both 2025-02-25), "PayPal World" and "agentic commerce" (both 2025-07-29) join the anachronism
+  list, each dated by the first filing among the batch's downloads that names it (10-Qs not searched); no model before those dates
+  contains them.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_pypl.py --facts-after 2021-12-31`): raising each print's TPV, its fiscal-year GAAP EPS guide (a print whose year is
+  guided in words: its stated FX-neutral growth, +5 points), each Q4 print's full-year EPS, each declared dividend and each vintage's last
+  EPS and revenue changes no model dated before its publication: 60 of 60, 56 changing the first weekly date on or after it; the other four,
+  the Q4 2022 to Q4 2025 releases' full years, are replaced by their 10-Ks before any weekly date reads them (the same day, or the next
+  trading day, which is the earnings week's date), as they should be.
+- **Leak scan:** `leak_scan.py --from 2022-01-01`: 103,139 (model, later token) pairs, 0 hits; positive control 256 of 256.
+  `forward_refs.py`: 0 in 118 dated facts (after the Investor Day note was reworded without its outlook years; text only, in no model).
+  `selftext.py`: 0 misses in 441 tokens.
+- **Validation:** `retro_tool run` passes on all 256 dates (0 failures); 15 dates (2023-08-04 to 2023-11-10) carry a false calendar-year warning, the P/E-window comment's trading-day counts (2026 to 2095 days; the SCHW reading); no year after the as-of date appears other than FY labels.
+- **Firewall** (after the build was committed, before any outcome): passes at the 13 cutoffs above, 0 files changed and no planted text (314 to 566 models each), the gate
+  unchanged before every cutoff. At 2026-11-28, after the last date, the gate control has no trading day after its plant to change (0 of
+  0), so the tool exits 1 by construction although its model test passes (566 models, 0 changes); 2026-11-02 was added so the gate control
+  runs on the batch's last weeks (4 of 4).
+- **Regression:** the 310 models of 2016-2021 rebuild byte-identical.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 238, RICH 15, FAIR 3.** 2022: CHEAP 35, RICH 14, FAIR 3; 2023: CHEAP 51, RICH 1; 2024, 2025: CHEAP 52 each; 2026: CHEAP 48.
+  Legacy tiers: BUY 245, WATCHLIST 5, ACCUMULATE 5, AVOID 1. Robustness: one class across all eight variants on 225 dates.
+- **The multiple.** The window (ten years from the 2015 listing's days, 6.5 to 10 years) has a median of 46.9x in January 2022, falling only
+  to 36.5x by the last date, because its 2017-2021 days on the low GAAP EPS of those years hold most of it. The current P/E on the GAAP guide
+  runs 28-64x in 2022 (52x on 2022-01-07; 51-64x on the Q2 2022 guide's $1.52-1.62, RICH on 2022-08-04 to 2022-11-11; FAIR or RICH again
+  on 2022-11-18 and 2023-02-03 at 40x), 14-40x in 2023, 16-23x in 2024, 12-23x in 2025 and 7-12x in 2026 (the price $40-92 from 2023
+  against GAAP guides of $3.27 to $5.41), at the window's 0-21st percentile: CHEAP on every date from 2023-02-10.
+- **BEAR** is FY2021's -0.6% until FY2022 joins the history (2023-02-10), then FY2022's -40.6%/yr on every date; BULL the history's CAGR
+  (+23.3%/yr in 2022, +11.1% to +18.8% after), XBULL FY2018-FY2020's +43.9%/yr. BASE (growth plus the net buyback) runs +6.6% to
+  +12.6%/yr on the quarter guides to 2024-07-30 and +3.6% to +10.3%/yr on the stated FX-neutral growth after.
+
+Sensitivity (each call changed alone, the 256 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_pypl_2226.py`):
+- **every signal at its XBULL value:** 18 classes (to CHEAP and FAIR, 2022-01-07 to 2023-02-03); **at its BEAR value:** 6 classes; no tier;
+- **current-FY EPS on the non-GAAP guide** where a release states it in dollars (14 releases; words keep GAAP): 16 classes (RICH to CHEAP
+  15, all 2022-08-04 to 2023-02-03) and 11 tiers: the batch's largest EPS call;
+- **a five-year P/E window** instead of ten: 5 classes (to CHEAP, 2022-01-07 to 2023-02-03) and 11 tiers;
+- **BASE at spot** (the spot quarter guide, and the reported growth where no guide): 2 classes; **the revenue words read as 5% and 2%:** 0;
+- **each year without its stated strategic investment impact** (FY21 -$0.06, FY22 +$0.20, FY23 -$0.14, FY24 +$0.23, FY25 -$0.14; derived,
+  no filing prints these EPS): 2 classes and 2 tiers;
+- **FY2026's words read as -5% on $5.41 ($5.14):** 0 classes; **no dividend:** 0 classes.
+The CHEAP calls of 2023-2026 move with none of the tested encodings: they rest on a window whose median is the stock's own 2017-2021
+multiple, against GAAP guides and prices of 2023-2026; the RICH calls of the second half of 2022 rest on the Q2 2022 GAAP guide's
+$1.52-1.62 and move with the non-GAAP reading.
+
+Judgement calls that could carry hindsight:
+- BASE on the latest quarter's stated FX-neutral growth when the releases guide revenue in words or not at all (122 dates; the spot basis
+  and the words as numbers move 2 and 0 classes);
+- the FY2026 EPS guide in words read as no field, FY25's $5.41 standing for 38 weeks (0 classes at -5%);
+- GAAP EPS and the GAAP guide rather than the non-GAAP figures (16 classes), on the recurring amortization rule after the 2024 methodology
+  change;
+- the strategic investment marks read as recurring (2 classes), and FY2023's Happy Returns gain and FY2025's tax benefit kept in (the
+  one-off tests pass either way);
+- the signals and their 2016 thresholds kept, so TPV and accounts score BEAR on nearly every date (every signal at XBULL: 18 classes);
+- the ten-year window and history cut and the carried years (a five-year window moves 5 classes);
+- GENAI and GLP1 out of scope for a payments platform, CRYPTO on the watch list as text only;
+- this batch decided by a builder who knows how PayPal traded in 2022-2026.
+
+The hindsight results are in `staging/retrospective/PYPL/FINDINGS.md` (section "2022-2026"): hypotheses, never inputs.
+
 ## NFLX (Netflix, Inc.): the fiftieth ticker, in staging, 2008-2009
 
 The NFLX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
