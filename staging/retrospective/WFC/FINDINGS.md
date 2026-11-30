@@ -128,3 +128,42 @@ firewall result were committed and pushed. Hypotheses for the live model, never 
 One stock over a flat period; the ENERGY_TRANSITION reading (a lender secured by reserves read as out of scope) is not tested by these
 outcomes, as the oil and gas losses reached the signals as credit costs either way. The largest encoding call (FY2008 kept, 60 classes)
 would have made 24 RICH dates CHEAP; whether that "helped" is hindsight and no reason to re-read FY2008.
+
+# WFC 2018-2021: hindsight findings
+
+**HINDSIGHT.** Computed from `outcome.json` after the 2018-2021 models, validation outputs, README section ("WFC 2018-2021") and
+firewall result were committed and pushed. Hypotheses for the live model, never inputs: nothing here may feed `retro/facts/WFC.json`,
+`retro/build_wfc.py`, the engine or any rule. Tables: `python3 retro/generators/wfc/findings_tables.py 2018,2019,2020,2021`. The
+2-year hurdle is 15%/yr (+32.2%). Every date has its full 2- and 3-year horizon.
+
+## The calls
+
+| Group | Dates | Median 2-yr total return | Range | Cleared hurdle | Beat SPY | Median 2-yr excess |
+|---|---|---|---|---|---|---|
+| CHEAP, all | 147 | +0.1% | -52.7% to +123.1% | 51 | 52 | -13.2pp |
+| FAIR, all | 19 | -15.7% | -50.8% to +9.9% | 0 | 2 | -17.4pp |
+| RICH, all | 43 | -6.9% | -52.5% to +34.5% | 1 | 1 | -40.1pp |
+| 2018, CHEAP / FAIR / RICH | 29 / 9 / 14 | -43.5% / -46.8% / -22.1% | | 0 | 0 | |
+| 2019, CHEAP / RICH | 41 / 11 | -2.0% / -3.9% | | 0 | 0 | |
+| 2020, CHEAP / RICH | 44 / 9 | +77.5% / +19.9% | | 44 / 1 | 41 / 0 | |
+| 2021, CHEAP / FAIR / RICH | 33 / 10 / 9 | -0.6% / -7.5% / -10.7% | | 7 / 0 / 0 | 11 / 2 / 1 | |
+
+## What stands out (hypotheses)
+
+1. **CHEAP was right once, in the crash.** The 44 CHEAP dates from 2020-03-06 (5.7-7.9x FY19's $4.05, the bottom of the window) all
+   cleared the hurdle (median +77.5%, 41 beat SPY). The 70 CHEAP dates of 2018-2019 at 10-12x, just under the 12x floor, lost
+   (2018 median -43.5%, through the 2020 crash; 2019 -2.0%): the EPP floor marked relative value while earnings and revenue were flat
+   to falling, as in 2014-2017.
+2. **The FY2020 exclusion did not help.** It kept FY19's $4.05 as the anchor through 2021, so 33 dates of 2021 were CHEAP and 10 FAIR;
+   their median 2-year return was about 0% to -8% and only 7 cleared. Kept at GAAP $0.41 (sensitivity: 42 classes to RICH), most of 2021
+   would have been RICH, which would have scored better from April 2021 on. The call was made on the AAPL test before any outcome; this
+   is no reason to re-read it, and it is the opposite of what a hindsight-tuned choice would have made.
+3. **RICH dates mostly held (median -6.9%, one cleared)** but were few and scattered (early 2018 at 15x, late 2019, early 2020 before
+   the crash, late 2021).
+4. **The signals' 2020 swings** (credit cost past BEAR in Q1-Q2 2020, nonperforming assets worse than BASE by Q4 2020) did not move the
+   class off CHEAP: the price was far under the floor.
+
+## Not concluded
+
+One stock across a crash and a recovery, with a regulatory asset cap throughout. The CRYPTO watch-list entry is text only and is not
+tested. Whether a bank's reserve builds should ever be read as one-offs (the 2008 call, still standing) is not answered by these dates.

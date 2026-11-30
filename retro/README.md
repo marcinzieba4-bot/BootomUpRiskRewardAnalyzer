@@ -39576,6 +39576,223 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
 
+### WFC 2018-2021: four 10-K vintages, the CFPB/OCC accrual restating Q1 2018, FY2020 excluded as distorted, CRYPTO on the watch list
+
+209 weekly dates, 2018-01-05 to 2021-12-31 (52, 52, 53, 52), added to the 522 of 2008-2017 at the owner's request ("same rules as
+before"). The range starts on the Monday after the last built week. The method is still r2, the engine and its rule-T thresholds are
+unchanged, and the batch was built in a new session without opening the earlier WFC outcomes or findings
+(`staging/retrospective/WFC/FINDINGS.md`, `SERIES.md` and the `outcome.json` files of 2008-2017 were not read; none is an input). The
+code is the newest branch (`claude/determined-ramanujan-cxdmz3` at c118f327, "Merge WFC 2014-2017"), built on with nothing else merged
+in. The 522 earlier models rebuild byte-identical after the changes below.
+
+```bash
+python3 -I retro/generators/wfc/gen_wfc_1821.py --filings <dir> --facts-in <the 2008-2017 sheet>   # 401 strings verbatim
+python3 retro/build_wfc.py --weekly 2018-01-01 2021-12-31                   # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/WFC/20{18,19,20,21}-*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series WFC
+python3 retro/generators/wfc/sens_wfc_1821.py <scratch>                      # the calls below, classified offline
+for c in 2018-01-01 2018-01-12 2018-02-05 2018-03-01 2018-04-13 2018-04-20 2018-05-07 2018-07-13 2018-08-06 2018-10-12 2019-01-15 \
+         2019-02-27 2019-04-12 2019-07-16 2019-08-02 2019-10-15 2020-01-14 2020-02-27 2020-04-14 2020-07-14 2020-08-04 2020-10-14 \
+         2020-10-21 2021-01-15 2021-02-24 2021-04-14 2021-07-14 2021-07-29 2021-10-14 2022-01-01; do
+  python3 retro/tools/firewall.py $c WFC; done
+```
+
+**A full-data batch.** On 2026-11-30 `www.sec.gov` (every filing document) and `data.sec.gov` (the submissions index) both served
+`edgar.py`'s generic client name with no contact address; no personal or guessed address was sent. Every filing below was downloaded and
+read as a document.
+
+What was read, and how (by the session's model directly, with no delegated transcription). The filing list is EDGAR's for CIK 72971,
+cut at 2021-12-31 (nothing accepted later was downloaded, so the Q4 2021 release and the FY2021 10-K were never fetched). Read by row
+and by search: the annual reports (exhibit 13) of the FY2017-FY2020 10-Ks (the six-year summary, or the FY2020 10-K's three-year "Table
+1: Summary of Selected Financial Data", the consolidated statement of income and the quarterly financial data, by row and label) and
+their Items 1, 1A and 5 and risk factors, searched for the "why", the listing, every use of "cyclical" (and its forms), "cloud",
+"streaming", "online video", "e-commerce", "electric vehicle", "crypto", "digital currenc", "digital asset", "blockchain", "distributed
+ledger", "oil" and "climate"; every earnings release of Q4 2017 to Q3 2021 (8-K exhibit 99.1 to Q3 2020: the five-quarter statement of
+income, loans and nonperforming-assets tables and the capital table; from Q4 2020 the release is a summary and the statements are in
+the quarterly supplement, exhibit 99.2, read by row the same way, with the release's capital line); each supplement and, from Q4 2020,
+each presentation (exhibit 99.3), searched for outlook, expectation, target, guidance and dividend sentences; the twelve 10-Qs of Q1 2018
+to Q3 2021, compared by script with their releases on every signal row and searched for dividend sentences; all 89 8-Ks and 8-K/As of
+the period with an item besides 9.01, by their item text, their exhibits searched for per-share, revenue, outlook and dividend
+statements. **Not read:** the 327 8-Ks with item 9.01 only (exhibits to securities offerings), classified by item and not opened; the
+supplements' and presentations' slides beyond the keyword search; the 10-Qs' and 10-Ks' text outside the rows and sentences named here.
+The fact sheet is extended by a script (`retro/generators/wfc/gen_wfc_1821.py`, appending to the 2008-2017 sheet and asserting every
+earlier fact unchanged): each figure from its own row by label (footnote marks read as part of the label), every rate computed, every
+quoted sentence asserted in its own filing, 401 strings checked with `verbatim.py` (401/401). The new source ids are `WFC77`-`WFC103`, in
+publication order. Decided on 2026-11-30, before any 2018-2021 outcome was computed:
+
+- **Release timing.** Every earnings 8-K was accepted before the open (06:46-08:00 ET) and keeps its date. Six came on a Friday
+  (2018-01-12, 2018-04-13, 2018-07-13, 2018-10-12, 2019-04-12, 2021-01-15), and their weeks are dated the release day itself, public
+  before the open (the builder's `release_time` check); the others' weekly date is the next trading day. The FY2017 and FY2018 10-Ks were
+  accepted during market hours (2018-03-01 12:38, 2019-02-27 15:23 ET) and keep their dates; the FY2019 and FY2020 10-Ks after the close
+  (2020-02-26 21:51, 2021-02-23 16:58 ET), dated 2020-02-27 and 2021-02-24. Each Q4 print extends the history from its release to the
+  10-K (FY2017 for 7 dates, FY2018 for 6, FY2019 for 6, FY2020 for 6).
+- **Four 10-K vintages,** FY2017 to FY2020, each the ten fiscal years to the latest one, each year from the latest filing that reports
+  it. The FY2020 10-K gives three years (2018-2020; the earlier years are carried from the FY2019 vintage). Every year a later 10-K
+  republishes equals what the earlier vintage held (EPS, revenue, diluted shares; asserted), and each Q4 release's year and prior year
+  equal the 10-Ks (asserted): no year is restated by a 10-K in the period. FY2008 leaves the history with the FY2018 10-K (2019-02-27).
+- **EPS: diluted, GAAP,** each year from the latest filing that reports it: FY17 $4.10, FY18 $4.28, FY19 $4.05; FY2020 excluded (below).
+  No filing of the period publishes a full year excluding one-offs: the releases give per-share effects only (Q4 2017: "$3.35 billion
+  after-tax benefit, or $0.67 per share, from the Tax Cuts & Jobs Act (Tax Act)", "$848 million pre-tax gain, or $0.11 per share, on
+  sale of Wells Fargo Insurance Services USA", "$3.25 billion pre-tax expense, or $(0.59) per share, from litigation accruals"; Q2 2018's
+  discrete tax $0.10; Q3 2019's litigation $(0.35) and IRT gain $0.20; Q4 2019's litigation $(0.33)). FY2017's net listed items are a
+  benefit of about $0.19 a share against $4.10 (the mirror test not met), FY2018's and FY2019's charges well under half the year's EPS.
+- **FY2020 excluded as a distorted latest year** (the AAPL FY2002 test; the batch's largest call). GAAP diluted EPS was $0.41 ($0.43 as
+  the Q2 2021 supplement revises it). The provision ($14.1 billion with the COVID-19 reserve build) stays a bank's recurring credit cost
+  (the 2008 reading), so it is not counted. The other items the filings list for 2020 are the customer remediation accruals ("2020
+  impacted by customer remediation accruals of $2.2 billion", the Q4 2020 presentation, which sets them and the restructuring charges
+  apart from 2020's expense base), the restructuring charges ($1,499 million, the Q4 2020 supplement's statement of income) and the Q1
+  impairment of securities ("an impairment of securities of $950 million, or $(0.17) per share"): $4,649 million before tax against the
+  year's $581 million of income before income tax, and about $0.83 a share at the releases' own conversion ("$(781) million, or ($0.14)
+  per share, impact of restructuring charges") against $0.41. Reported EPS is under half the year's EPS without them, and no filing
+  publishes a figure excluding them, so FY2020 is excluded with its own days, from the Q4 2020 print (2021-01-15) and in the FY2020
+  vintage (the NKE FY2018 rule: "10-yr ex-FY20"; `eps_excluded`, the builder's existing encoding). FY19's $4.05 therefore stands on every
+  date from the Q4 2019 print to 2021-12-31 (the rollover rule). Read the other way (the test after tax against net income before
+  preferred dividends, $3,301 million, where the items come to about $3.5 billion, or the remediation read as recurring operating
+  losses), the year is kept: measured below.
+- **Q1 2018 restated twice (`restated`, the 2009 and 2016 encoding).** The release was preliminary ("Our preliminary financial results
+  may need to be revised to reflect additional accruals for the CFPB/OCC matter"). The 8-K of 2018-04-20 (Item 2.02, accepted 10:20 ET,
+  during market hours) "has provided for an additional legal accrual which increased operating losses within noninterest expense by $800
+  million and was not tax deductible ... to $4.7 billion, or $0.96 per diluted common share": from 2018-04-20 the quarter's EPS is $0.96
+  and its expense and pre-tax income move by $800 million (the 8-K names the line, as in 2016); the 8-K/A of that evening clarifies net
+  income only. The Q1 2018 10-Q (2018-05-07) prints the same figures and is the quarter's source from its date. Nonperforming assets and
+  loans are as released. Every other 10-Q matches its release on every signal row.
+- **Revisions of earlier quarters by a later release.** The Q4 2017 release revises the 2017 quarters for ASU 2017-12, and the Q2 2021
+  release revises 2020 and Q1 2021 for the change to the proportional amortization method for low-income housing tax credit investments
+  and the presentation of solar investment tax credits ("Prior period financial statement line items have been revised"). Each print
+  compares its own two columns (the JPM 2018-2021 reading), so the revised year-ago quarters enter Q4 2017's and Q2-Q3 2021's growth
+  rates as published; the earlier prints stay as released (they appear later only as the "previous quarter" in the revenue-move text,
+  display only). The Q2 2021 supplement prints FY2020's revised EPS ($0.43) and the effects on two lines (noninterest income +$1,803
+  million, loan interest income +$121 million), not a revised total revenue, so FY2020's revenue stays the 10-K's $72,340 million (the
+  derived $74,264 million moves no class).
+- **CECL and COVID-19.** CECL from 2020-01-01, the year-ago quarters on the old basis, as published; the Q1-Q3 2020 statements print the
+  provision in two rows (debt securities and loans), read as their sum (the release's "Provision expense for loans and debt securities").
+  The 2020 reserve builds and the 2021 releases are in the provision as published: the credit cost change runs from +5,112bp (Q2 2020) to
+  -5,835bp (Q2 2021), beyond both thresholds.
+- **No guide in any filing.** No release, supplement, presentation, 10-Q, 10-K or other 8-K of the period gives revenue, EPS or a margin
+  in numbers. Recorded (`no_guide`, quoted) and not encoded: the 2018 and 2019 tax rates (~19%, ~18%), the expense savings and the 2019
+  expense target, the consent order presentation's "Net Income after Tax impact of Balance Sheet optimization to manage to the asset cap
+  is estimated to be ~$(300 – 400) million in 2018" (one action's effect, the 2008 Wachovia reading), the 2021 net interest income
+  outlook ("flat to down 4% from the annualized 4Q20 level of $36.8 billion": a revenue component, with noninterest income unguided, so
+  no revenue guide is derived, as JPM's net interest income outlooks) and the 2021 expense outlook. BASE stays the latest quarter's
+  revenue growth plus the buyback term, with no margin step.
+- **Dividends,** the latest declared quarterly rate, each from the first filing that states it: $0.43 from the Q2 2018 10-Q (2018-08-06:
+  "On July 24, 2018, the Company increased its quarterly common stock dividend to $0.43 per share, as approved by the Board"); $0.45 from
+  the FY2018 annual report (2019-02-27: "its current level of $0.45 per share as declared by the Company’s Board of Directors on January
+  22, 2019"); $0.51 from the Q2 2019 10-Q (2019-08-02); $0.10 from the Q2 2020 10-Q (2020-08-04: "On July 28, 2020, the Company reduced
+  its third quarter 2020 common stock dividend to $0.10 per share"); $0.20 from the Q2 2021 10-Q (2021-07-29). The Q2 releases state
+  each as expected or intended, "subject to" the Board: intentions (the 2013 reading).
+- **Signals and thresholds: unchanged** (rule T over 1997-2006). From Q4 2020 the period-end loans are the supplement's balance sheet
+  ("Loans") and the nonperforming-assets total its table's first amount column. **The capital line** (display only) is the Common Equity
+  Tier 1 ratio: fully phased-in to Q3 2019, then as estimated, and from Q4 2020 the lower of the Standardized and Advanced Approaches
+  (`capital_label`).
+- **Durability: DURABLE, risk 2,** in each 10-K's own words ("Wells Fargo & Company is a diversified financial services company." "The
+  financial services industry is highly competitive."; "Our financial results have been, and will continue to be, materially affected by
+  general economic conditions"). Every use of "cyclical" and its forms is asserted against a list (the forward-looking factors' "business
+  and economic cyclicality", the "countercyclical buffer", and in the FY2017 10-K a loan category, "Cyclical retailers"). The segment line
+  is each 10-K's own: three segments to FY2019, four from the FY2020 10-K.
+- **Themes, read on each vintage's own 10-K words** (`theme_text`; each sentence asserted in its own filing):
+  - **CRYPTO on the watch list from its live date** (new for WFC; `crypto_quote`, the JPM 2018-2021 encoding). From the FY2018 10-K the
+    competition risk factor says "In addition, technological advances, including digital currencies, may diminish the importance of
+    depository institutions and other financial intermediaries in the transfer of funds between parties." (the 10-Ks' only crypto words,
+    asserted; the FY2017 10-K has none). CRYPTO is live from 2020-10-21 and its scope names banks, so from that date the 10-K in force puts
+    it on the watch list, company-acknowledged, with no market read (the FY2019 10-K's words from 2020-10-23, the FY2020 10-K's from
+    2021-02-26: 63 dates). No 10-K names a crypto product of Wells Fargo's own, so no factor pair is added and the theme signal stays at
+    2/4: text only, by construction. Before the live date the words stay in the "why" (the PEP obesity rule).
+  - **EV** (live 2020-01-01): no 10-K of the period names electric vehicles (asserted), and a lender is outside the scope's powertrains,
+    parts and fuel retail: out of scope.
+  - **CLOUD**: the FY2018-FY2020 10-Ks name cloud only as cyber risk and their own use of it ("the use of the internet, mobile devices,
+    and cloud technologies to conduct financial transactions"; third-party "cloud service providers"; an accounting standard in FY2020):
+    a user of cloud services, not a seller of on-premise IT, so out of scope (the FY2017 10-K names no cloud, asserted).
+  - **ECOMMERCE** and **STREAMING** as in 2014-2017 (the e-commerce competition sentence in every 10-K; no streaming words, asserted).
+  - **ENERGY_TRANSITION**: the 10-Ks no longer say the E&P loans are secured by reserves; each vintage quotes its oil and gas loan
+    portfolio sentence ("Oil, gas and pipeline loans totaled $13.6 billion, or 1% of total outstanding loans, at December 31, 2019") and,
+    from FY2019, the climate sentence on borrowers ("changes in consumer behavior or other market conditions, such as in response to
+    climate change and other environmental and sustainability concerns, may adversely affect borrowers in certain industries or
+    sectors"): a lender's exposure, reaching the credit signals, out of scope (the 2014-2017 reading).
+- **Anachronism list:** "Consumer Banking and Lending" (first seen 2021-01-11, the 8-K of 2021-01-08 revising the segment data, after the
+  close). The models name it from the FY2020 vintage (2021-02-26) on; no other ticker's model contains it.
+- **Adds nothing:** the consent order 8-K of 2018-02-02 beyond its quoted estimate; the segment recasts of 2018-03-29 (Item 2.02,
+  furnished), 2019-02-26 (the FY2017 10-K's segments revised; consolidated results "not impacted") and 2021-01-08; the Investor Day and
+  conference-call consent order updates (2018-05-10, 2019-01-15, 2019-04-12); the DOJ RMBS (2018-08-01) and DOJ/SEC sales practices
+  (2020-02-21, $3 billion) resolutions; the OCC consent orders (2021-09-09); the asset cap amendment (2020-04-09); the stress test news
+  release (2020-06-29); the preferred redemptions, trust liquidations, tender offers and debt 8-Ks; the officer, director, bylaw,
+  annual-meeting and benefit-plan 8-Ks. None states a guide, a restatement of a figure the models read, or a declared dividend rate.
+
+Controls and checks (before any outcome):
+- **Generator assertions.** Every 10-Q signal row matches its release but Q1 2018's (expense, pre-tax income and EPS, by exactly the
+  8-K's $800 million and $0.16); each 10-K's statement equals its Q4 release's year and its quarterly table the release's fourth and
+  year-ago quarters; each Q4 release's prior year equals the vintage in force; each vintage's summary and statement agree.
+- **A leak found and corrected by validation.** `retro_tool run` refused 2018-04-13 on the first pass: the Q1 2018 print's note named
+  the 8-K of 2018-04-20 that revises it. The note now says only that the print is preliminary; 13 models (2018-04-13 to 2018-07-06)
+  changed in text only, before any outcome existed.
+- **`retro_tool run` passes on all 209 dates,** with no warning.
+- **Regression:** the 522 dates of 2008-2017 rebuild byte-identical with the builder's CRYPTO reading. The firewall's WFC block also
+  plants a later vintage's EV and CLOUD words and its digital currencies words.
+- **Controls** (`controls.py WFC 2018-01-01 2021-12-31`): 31 controls (each print's quarter EPS, each Q4 print's full-year revenue, both
+  Q1 2018 restatements, each vintage's last EPS year, each dividend) change no model dated before their publication, and all 31 change
+  the first weekly date on or after it (none inert).
+- **Leak scan:** 0 hits in 93,507 (model, later token) pairs; the latest print in force shows a token of its own in 209 of 209 models.
+- **Forward references:** 0 in 61 dated facts. **Self-text scan:** every capitalized word, dollar figure and year in each fact's own
+  words is in a Wells Fargo filing published by its date (690 tokens), but one: "$15,042M" in the 8-K of 2018-04-20's restatement note,
+  the quarter's expense computed from the release and the 8-K's $800 million (the 10-Q prints it on 2018-05-07).
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 30
+  cutoffs above (2018-01-01, every print, restatement, vintage, no-guide and dividend date of the range, CRYPTO's live date and 2022-01-01:
+  522 to 731 dates each), 0 files changed and no planted text, on its first run.
+- **Display only:** with FY2020 excluded, the EPS check line still reads FY2020's own pre-tax margin (0.80%) and tax rate (-517%, the
+  year's $3,005 million tax benefit on $581 million) from 2021-01-15; it is no scenario input.
+
+Seen in the build (method behaviour, not tuned). The anchor years are FY16's $3.99 (one date), FY17's $4.10 (2018), FY18's $4.28 (2019)
+and FY19's $4.05 (2020-2021, FY2020 excluded), against a ten-year window whose median falls from 12.5x to 12.0x (12.1x ex-FY20) and whose
+10th percentile is 8.8-9.6x:
+- **CHEAP 147, RICH 43, FAIR 19; legacy tier BUY 149, ACCUMULATE 33, WATCHLIST 14, AVOID 13.** 2018: CHEAP 29, RICH 14, FAIR 9; 2019:
+  CHEAP 41, RICH 11 (from the Q3 2019 print); 2020: CHEAP 44, RICH 9 (to 2020-02-28); 2021: CHEAP 33, FAIR 10, RICH 9 (from the Q3 2021
+  print).
+- **The class follows the price against the window and BASE.** BASE is the latest quarter's revenue growth plus the buyback term, the
+  history's net share change (-4.3%/yr while FY2008, before the Wachovia shares, is in the ten years; -0.6% from the FY2018 10-K, +1.9%
+  and +2.8%/yr from the FY2019 and FY2020 10-Ks): revenue growth runs -5.3% to +2.2% to Q4 2019, -18.0% to -9.7% through 2020, +2.0%, +10.8% and
+  -2.5% in 2021. In 2020 the price fell to 5.7-7.9x FY19's $4.05 (0th-7th percentile), CHEAP from 2020-03-06; in 2021 it recovered to
+  10.4-11.9x, CHEAP or FAIR, and RICH on the Q3 2021 print's -2.5%.
+- **BEAR** is FY07 to FY08 (-70.6%/yr) until FY2007 leaves the history with the FY2017 10-K (2018-03-01), then FY15 to FY16 (-3.2%/yr)
+  and from the FY2019 10-K FY18 to FY19 (-5.4%/yr); FY2008's $0.70 keeps the 2009 lows in the P/E window into 2019.
+- **The signals:** nonperforming assets shrink against loans to Q1 2020 (-7 to -23pp), grow from Q2 2020 (+25 to +65pp, worse than BASE's
+  55pp on Q4 2020) and shrink back to -6pp by Q3 2021; the credit cost change is near BULL in 2018-2019, past BEAR in Q1-Q2 2020 (+1,870bp,
+  +5,112bp) and beyond XBULL from Q4 2020 (-424 to -5,835bp); the pre-tax margin change swings from -7,040bp (Q2 2020) to +7,211bp (Q2
+  2021).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `retro/generators/wfc/sens_wfc_1821.py`; no outcome consulted):
+- FY2020 kept at GAAP $0.41 (or $0.43 from 2021-07-14): 42 classes (32 CHEAP and 10 FAIR to RICH, all 2021) and 46 tiers, the batch's
+  largest EPS call;
+- FY2008 out of the history as a gap (the 2008-2009 batch's call): 34 classes (22 CHEAP and 9 FAIR to RICH, 3 CHEAP to FAIR) and 41
+  tiers;
+- every data signal at its BEAR value: 119 classes (98 CHEAP and 19 FAIR to RICH, 2 CHEAP to FAIR), no tier; at XBULL: 39 classes (to
+  CHEAP or FAIR), no tier;
+- no net share issuance or repurchase in BASE: 4 classes (CHEAP to FAIR), 6 tiers;
+- the expected dividend rates read as declared from their releases: 1 class;
+- Q1 2018 as released until its 10-Q (the 8-K unused): none; FY2020 revenue at the derived $74.264 billion from 2021-07-14: none.
+
+Judgement calls that could carry hindsight:
+- **FY2020 excluded as distorted,** by a builder who knows that 2021 earnings recovered and the stock rose: the test was applied before
+  tax and per share against EPS after preferred dividends; after tax against net income before them it is close (about $3.5 billion
+  against $3,301 million), and reading the customer remediation accruals as recurring operating losses (Wells Fargo booked operating
+  losses every year) would keep the year. Kept, 42 classes of 2021 move to RICH;
+- everything listed for 2008-2017 still stands; FY2008 kept at GAAP sets BEAR to 2018-02-23 and keeps the 2009 lows in the window into
+  2019 (34 classes);
+- the provision, the 2020 COVID-19 reserve builds and the Q4 2020 student loan reserve release included, read as recurring credit cost;
+- CRYPTO put on the watch list on the 10-Ks' digital currencies sentence (text only, no class by construction); EV, CLOUD, ECOMMERCE,
+  STREAMING and ENERGY_TRANSITION read as out of scope (label only);
+- the revisions of earlier quarters (ASU 2017-12, the 2021 tax credit accounting) left to each print's own columns, and FY2020's revenue
+  left at the 10-K's (no class);
+- the net interest income and expense outlooks read as components and no guide (no class tested: method r2 has no input for them);
+- the dividend rates read from the first filing that states them as declared (1 class);
+- the signals' thresholds, set on 1997-2006 (119 classes at BEAR, 39 at XBULL);
+- the parts of the filings listed above as not read: a guide in an unread exhibit or slide would be missed.
+
+The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

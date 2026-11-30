@@ -37,6 +37,13 @@ From 2014 (retro/README.md, "WFC 2014-2017") the rules are unchanged again: four
 dividend rates; Q4 2015 is restated by the 8-K of 2016-02-03 (the FHA accrual: FY2015 $4.12) and the FY2015 10-K ('restated');
 ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on each vintage's own 10-K words ('theme_text'), all out of scope; from Q2 2015 the
 capital line is the Common Equity Tier 1 ratio (fully phased-in), display only ('capital_label').
+From 2018 (retro/README.md, "WFC 2018-2021") four more 10-K vintages (the FY2020 10-K's three years from its summary, the rest
+carried), sixteen more prints, five dividend rates; Q1 2018 is restated by the 8-K of 2018-04-20 (an $800 million accrual: $0.96) and
+its 10-Q ('restated'); FY2020 is a distorted latest year (the AAPL FY2002 test on the items its filings list besides the provision),
+excluded from the 10-K vintage and the Q4 2020 print with its own days ('eps_excluded', the NKE FY2018 rule, "ex-FY20"), so FY19's
+$4.05 stands to the last date; EV and CLOUD are read on each vintage's own 10-K words ('theme_text'), out of scope, and CRYPTO, live
+from 2020-10-21 and scoped to banks, is on the watch list from that date on the 10-K's own digital currencies sentence
+('crypto_quote', the JPM 2018-2021 encoding: company-acknowledged, no market read, no factor pair, text only).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Wells Fargo released before the open, so a print's date is its release day and the weekly date
@@ -49,6 +56,7 @@ Usage
   python3 retro/build_wfc.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_wfc.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_wfc.py --weekly 2014-01-06 2017-12-29
+  python3 retro/build_wfc.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/WFC/<AS_OF>
 """
 import argparse
@@ -310,12 +318,38 @@ def build(as_of, facts, raw, spx, engine, out):
     for k, t in h.get("theme_text", {}).items():
         if k in live:
             readings[k] = f"{k}, live from {themes[k]['live_from']}, to '{themes[k]['scope']}': {t}"
+    # (WFC 2018-2021) from the FY2018 10-K the competition risk factor says "technological advances, including digital currencies, may
+    # diminish the importance of depository institutions" ('crypto_quote' on the vintage). CRYPTO is live from 2020-10-21 and its scope
+    # names banks, so from that date the current 10-K's words put it on the watch list, company-acknowledged, with no market read (the
+    # JPM 2018-2021 encoding: no factor pair, since no 10-K names a crypto offering of Wells Fargo's own; the theme signal stays at
+    # 2/4, so only text changes). Before the live date the words stay in the "why" (the PEP obesity rule)
+    on_watch = "CRYPTO" in live and bool(h.get("crypto_quote"))
+    if on_watch:
+        cr = themes["CRYPTO"]
+        readings["CRYPTO"] = f"CRYPTO, live from {cr['live_from']}, to '{cr['scope']}': on the watch list (below)"
     unread = [k for k in live if k not in readings]
     if unread:
         sys.exit(f"{as_of}: the WFC builder has no reading of the live theme(s) {unread} on Wells Fargo's filings; decide one first")
     old_scope = "(OFFSHORE is scoped to IT services)"
     assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
     why = why.replace(old_scope, "(" + ", ".join(readings[k] for k in sorted(live, key=lambda k: themes[k]["live_from"])) + ")")
+    if on_watch:
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "crypto"
+        watch = [{"theme": "CRYPTO", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Wells Fargo's own FY20{tenk_label[2:]} 10-K says '{h['crypto_quote']}' The stock trades at "
+                             f"{close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated "
+                             "evidence shows the market pricing crypto disintermediation of Wells Fargo's deposits and payments "
+                             "specifically.")}]
+        sig_name = "Crypto: disintermediation of deposits and payments"
+        trigger = "Funds move to digital currencies that need no depository institution faster than the Company adapts its products"
+        theme_summary = "crypto is live and company-acknowledged; no dated evidence ties the multiple to it"
+        empty = "no theme in taxonomy_eras.json is live for a bank holding company on these dates ("
+        tail = "), so the watch list is empty and these words stay here (the PEP obesity rule)"
+        assert why.count(empty) == 1 and why.count(tail) == 1, (as_of, "the vintage's why must hold the empty-watch-list sentence once")
+        why = why.replace(empty, "the themes live on these dates are read on its filings (").replace(
+            tail, "); CRYPTO is scoped to banks, so the digital currencies words put it on the watch list, company-acknowledged, with no "
+                  "dated evidence that the market prices it for Wells Fargo")
     tenk_label = tenk_label
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]

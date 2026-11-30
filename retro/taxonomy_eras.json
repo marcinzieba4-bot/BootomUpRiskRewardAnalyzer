@@ -2879,6 +2879,12 @@
     "first_seen": "2025-01-30",
     "approx": true,
     "note": "Meta's paid verification subscription (META 2018-2021); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the FY2024 10-K 0001326801-25-000017 filed 2025-01-30; not read beyond the search result; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Consumer Banking and Lending",
+    "first_seen": "2021-01-11",
+    "approx": false,
+    "note": "the later name of a Wells Fargo operating segment (WFC): first in the filings read for WFC 2018-2021 in the 8-K 0000072971-21-000003 (Item 8.01, the revised segment data), accepted 2021-01-08 16:56 ET (after the close: counts from 2021-01-11); no earlier filing read names it (the 9.01-only 8-Ks were not read)"
    }
   ]
  }
