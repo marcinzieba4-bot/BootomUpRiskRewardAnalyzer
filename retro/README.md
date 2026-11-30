@@ -36859,6 +36859,177 @@ FY2017 10-K, appended by a `gen_pypl_1821.py` that asserts this sheet unchanged.
 
 The hindsight results are in `staging/retrospective/PYPL/FINDINGS.md`: hypotheses, never inputs.
 
+### PYPL 2018-2021: four more vintages, GAAP every year, slide releases (Q1 2020 from its 10-Q), point and growth guides, the 2020 withdrawal, spot-only quarter guides, CRYPTO on the watch list from its live date
+
+```bash
+python3 retro/tools/edgar.py index 1633917 <dir>
+python3 retro/tools/edgar.py fetch 1633917 <dir> --from 2017-12-01 --to 2022-02-04 --forms 10-K 8-K
+python3 retro/tools/edgar.py fetch 1633917 <dir> --from 2020-05-06 --to 2020-05-07 --forms 10-Q
+python3 -I retro/generators/pypl/gen_pypl_1821.py --filings <dir>              # appends to retro/facts/PYPL.json; <dir>/checklist_pypl_1821.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_pypl_1821.json              # 397/397
+python3 retro/build_pypl.py --weekly 2018-01-01 2021-12-31                     # 209 built (2018-01-05 .. 2021-12-31), none refused
+python3 retro/build_pypl.py --weekly 2016-01-01 2017-12-29                     # the 101 earlier models, byte-identical
+python3 retro/build_pypl.py --gate-md                                          # GATE.md: 731 dates, 421 refused (none from 2016-01-29)
+for d in staging/retrospective/PYPL/20{18,19,20,21}-*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series PYPL
+python3 retro/generators/pypl/controls_pypl.py --from 2018-01-01 --to 2021-12-31 --facts-after 2017-12-29   # 43 controls
+python3 retro/generators/pypl/sens_pypl_1821.py <scratch>                      # the sensitivity below
+for c in 2018-01-26 2018-04-20 2019-01-25 2019-07-19 2020-01-24 2020-05-01 2020-07-24 2020-10-23 2021-01-29 2021-07-23 \
+         2021-11-05 2022-01-01; do python3 retro/tools/firewall.py $c PYPL; done
+```
+
+**What was asked and built.** On 2026-11-30 the coordinating session asked, for the owner, for PYPL 2018-2021 on the same rules. Every weekly
+date after 2017-12-29 to 2021-12-31 passes the gate and is built: **209 dates, 2018-01-05 to 2021-12-31**, none refused. Yahoo's PYPL series
+records no split or distribution to the last date (the builder asserts it), so the close is the price as traded. Built in a new session
+without opening the 2016-2017 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files); the live `pypl_signal_model.py`,
+any PYPL profile in `data/business_profiles.json` and `scripts/quality_classify.py` were not read.
+
+**A full-data batch.** On 2026-11-30 `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s plain client name (no contact
+address; the owner's email was not used). Read, by the session's model directly with no delegated transcription: the FY2017-FY2020 10-Ks
+(Item 1's competition, Item 1A's competition and technology risk factors, Item 5, Item 6's five years, the statements of income and cash
+flows, revenues by type), the sixteen earnings releases Q4 2017 to Q3 2021 (statements of income, supplemental operating data, the
+non-GAAP reconciliations, every guidance bullet), the Q1 2020 10-Q (that print's figures, below), and every other 8-K of 2017-12 to
+2021-12 by its items and text. `gen_pypl_1821.py` appends to the sheet and asserts the 2008-2017 facts unchanged (a sha256 of the sheet
+`gen_pypl.py` writes); each figure is read from its labelled row, every rate, margin, one-off test and growth-to-level conversion is
+computed, and 397 strings were checked with `verbatim.py`, each against its own filing (397/397). Source ids: `PY4`-`PY7` (the 10-Ks),
+`PY19`-`PY34` (the releases), `PY28Q` (the Q1 2020 10-Q). Decided on 2026-11-30, before any 2018-2021 model was built or outcome computed:
+
+- **Release timing.** Every earnings 8-K was accepted after the close (16:21-16:36 ET; the calls at 2:00 or 3:00 p.m. Pacific Time), so
+  each print is dated the next trading day: a Thursday for fourteen of them, Friday 2018-10-19 for Q3 2018 (the Friday meets it, the
+  AVGO, CRM and SCHW rule), and Tuesday for Q3 2020 (2020-11-03) and Q3 2021 (2021-11-09). The 10-Ks are dated 2018-02-08, 2019-02-08,
+  2020-02-07 and 2021-02-05 (the last accepted 19:30 ET on 2021-02-04); between each Q4 release and its 10-K one weekly date reads the
+  release's year (`fy_actual`, as before).
+- **The slide releases.** From Q1 2020 exhibit 99.1 is a set of slide images with a white text layer. Q2 2020 to Q3 2021 are read from
+  that layer by label and number (`srow`; each matched label-and-numbers string is on the checklist, and each print's diluted EPS is
+  asserted against the release's own headline 'GAAP EPS of $...'). The Q1 2020 release's text layer is out of reading order, so that
+  print's figures (statement of income, active accounts and TPV) come from the Q1 2020 10-Q, accepted 19:34 ET the same evening and dated
+  the same trading day (2020-05-07; `figures_source` `PY28Q`); only its guide sentences, each quoted whole, come from the release.
+- **EPS: GAAP diluted EPS every year, each from the latest filing that reports it.** No year meets the AAPL FY2002 test or its mirror on
+  the items each Q4 release lists (restructuring, acquisition transaction expense, the 'Other' rows): FY2017 $1.47 ($264M of charges, the
+  Tax Act's $180M and an intellectual property transfer's $44M among them, against $302M of benefits from the held-for-sale accounting of
+  the U.S. consumer credit receivables, and $1,795M of net income; the release: "includes the impact of held for sale accounting of $0.26,
+  partially offset by the impact from the Tax Act of ($0.15)"), FY2018 $1.71 ($132M), FY2019 $2.07 ($327M, the intra-group transfer's
+  $230M tax among them), FY2020 $3.54 ($419M). PayPal's non-GAAP EPS still removes stock-based compensation and amortization, which recur,
+  so it is shown only (the 2016-2017 rule). The gains and losses on strategic investments (MercadoLibre above all) are read as recurring
+  marks, as the V and FANG batches read investment results and derivative marks: PayPal's non-GAAP figures included them until 2020 (the
+  8-K of 2020-04-09 changed that), they occur every quarter, and the Q4 2020 release lists them apart from the 'Other' items. Counted as
+  listed benefits they would still not distort FY2020 ($1,914M against $2,288M of income without them), so the reading moves no year
+  out of the history; FY2020 at $2.30 without its stated "$1.24 of net gains on strategic investments" is a sensitivity below.
+- **The vintages.** Each 10-K gives Item 6's five years (the 2016-2017 encoding), so FY2014 (excluded, with the years before it) leaves
+  with the FY2019 10-K and the history is FY2015 on. PayPal Holdings' own years are carried once a 10-K's five years drop them, each from
+  the latest filing that reports it (the CHTR `carried_from` encoding): the FY2020 10-K vintage carries FY2015 from the FY2019 10-K, as the
+  P/E window still runs from the 2015 listing. The 8-K of 2019-09-16 re-files the FY2018 10-K's Items 7 and 8 for the operating expense
+  reclassification; every figure a model reads is unchanged (asserted), so it is no vintage of its own (the NEM 2022 reading).
+- **Guides.** Current-FY EPS is the latest GAAP EPS guide for the year, BASE the next-quarter FX-neutral revenue guide plus the net buyback
+  (unchanged rules), with four new forms, each decided here:
+  - a point ('~$3.20', 'approximately 15%') is a one-value range (FY2021 $3.20, $3.33, $3.49, $3.62);
+  - a fiscal-year GAAP EPS guide stated as growth converts on the last full year's GAAP EPS, FY2019's $2.07 from the FY2019 10-K (the
+    UPS `eps_growth` rule): the Q2 2020 release's "~25%" is $2.59, the Q3 2020 release's "37%–38%" $2.84-2.86; the quarter EPS growth
+    guides convert on the year-ago print they name, text only;
+  - the Q1 2020 release's "PayPal is withdrawing its full year 2020 revenue and earnings guidance." leaves FY2020 without a guide
+    (`withdrawn`, the UPS, HON and MMM encoding), so FY19's $2.07 stands from 2020-05-08 to the Q2 2020 print (2020-07-31); the release
+    still guides Q2 2020 ("~15% FX-neutral revenue growth"), so BASE follows it;
+  - the Q2 and Q3 2021 releases guide the next quarter at spot rates only ("~13%-14%", "~12%-14%"), so BASE takes them as stated (no
+    FX-neutral rate to prefer; FXN elsewhere, the 2016-2017 rule).
+  The fiscal-year dollar range sizes the segment bridge where given; the 2020 guides give growth only, so the bridge applies the guided
+  growth at spot to FY2019 (and, after the withdrawal, the next quarter's guided growth: display only). The guides used:
+
+  | Release | FY GAAP EPS guide (current-FY EPS) | Next-quarter revenue guide (BASE) |
+  |---|---|---|
+  | Q4 2017 to Q3 2018 | FY2018 $1.79-1.86, $1.73-1.76, $1.44-1.51, $1.65-1.69 | Q1-Q4 2018 FXN 20-21%, 19-20%, 12-13%, 13-15% |
+  | Q4 2018 to Q3 2019 | FY2019 $1.83-1.93, $1.97-2.05, $2.16-2.22, $2.03-2.06 | Q1-Q4 2019 FXN 11-13%, 12-13%, 18-19%, 17-18% |
+  | Q4 2019, Q1 2020 | FY2020 $1.84-1.95, then withdrawn (FY19 $2.07 stands) | Q1 2020 FXN 17-18%, Q2 2020 ~15% |
+  | Q2, Q3 2020 | FY2020 ~25% and 37-38% growth on $2.07: $2.59, $2.84-2.86 | Q3 2020 ~25%, Q4 2020 20-25% FXN |
+  | Q4 2020 to Q3 2021 | FY2021 ~$3.20, ~$3.33, ~$3.49, ~$3.62 | Q1 2021 ~26%, Q2 2021 ~17% FXN; Q3 13-14%, Q4 12-14% at spot |
+
+  The GAAP guides carry what the releases say they carry (strategic investment gains recognized to date, no incremental credit
+  reserves, the 2018 Synchrony sale's revenue effect), as published. The 2020-02-27 Q1 revenue update the Q1 2020 release mentions was
+  not filed, so it is unused.
+- **Signals and thresholds** unchanged (rule T on the filings public on 2016-01-29). The 7.01 8-K of 2018-04-10 redefines active accounts
+  and TPV; from Q1 2018 each release states its year-ago quarter on the new definitions, which the signals read, while rule T stays on the
+  old ones (a seam, recorded). 'Transaction and loan losses' is 'Transaction and credit losses' from 2020, the same line. The Q4 2017
+  quarter's $283M held-for-sale allowance reversal is in its transaction margin as published (+742bp), and so in Q4 2018's year-ago
+  comparison (-1,050bp).
+- **Durability: DURABLE, risk 2,** in each 10-K's own words: the business sentence and the competition risk factor ("We face substantial and
+  increasingly intense competition worldwide in the global payments industry." from the FY2018 10-K). No 10-K calls the business cyclical.
+- **Themes.** EV (live from 2020-01-01) is scoped to ICE powertrains, parts and fuel retail, and no PayPal 10-K names electric vehicles
+  (asserted, text only). **CRYPTO** (live from 2020-10-21, scoped to payments networks, banks, exchanges and remittance) names PayPal's
+  business, so from the first weekly date on it (2020-10-23) the 10-K in force puts it on the watch list on its own words, company-
+  acknowledged, with no market read (the JPM and V encoding): the FY2019 10-K lists among PayPal's competitors "providers of virtual
+  currencies and distributed ledger technologies." (the FY2017 and FY2018 10-Ks say the same, unquoted before the live date), and the
+  FY2020 10-K (2021-02-05) names "virtual currencies, such as cryptocurrencies and stablecoins" among its competitors and "PayPal’s service
+  enabling customers to buy, hold, and sell cryptocurrency directly from their PayPal account", so from that date a factor pair is added
+  that nets to zero (the V encoding). The theme signal stays at 2/4: only text changes, and no dated evidence shows the market pricing
+  crypto disintermediation of PayPal. CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION and OFFSHORE stay out of scope as before (the FY2020
+  10-K: "Our business has benefited from the shift from in-store shopping and traditional payment methods towards e-commerce": the volume
+  PayPal processes).
+- **No dividend** (each 10-K's "We have never paid any cash dividends ..."); repurchases as each release reports them.
+- **Adds nothing:** the 7.01 8-K of 2018-04-10 (the metric definitions, above), the 2.01 8-K of 2018-07-03 (the Synchrony sale closed), the
+  2.02/7.01 8-Ks of 2019-04-09 (operating expenses reclassified; revenue, transaction expense, losses and operating income unchanged) and
+  2020-04-09 (non-GAAP to exclude strategic investment results), the 2.02 8-Ks of 2019-07-09, 2019-10-08 and 2020-01-09 (a quarter's
+  estimated strategic investment gain or loss, no guide), the 8.01 8-K of 2019-09-16 (above), and 23 officer, director, by-law, debt,
+  credit facility and vote 8-Ks.
+- **Names:** "iZettle", "Hyperwallet" (both 2018-07-25), "Honey Science" (2020-01-29) and "Paidy" (2021-11-08) join the anachronism list,
+  each dated by the first filing among the batch's downloads that names it; no model before those dates contains them.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_pypl.py --facts-after 2017-12-29`): raising each print's TPV and its fiscal-year GAAP EPS guide (the Q1 2020 print, which withdraws
+  it, its next-quarter spot guide instead), each Q4 print's full-year EPS and each vintage's last EPS and revenue changes no model dated
+  before its publication: 44 of 44, 43 changing the first weekly date on or after it; the 44th, the Q4 2020 release's FY2020 EPS, is
+  replaced by the FY2020 10-K on the very next weekly date (2021-02-05) and reaches no model, as it should.
+- **Leak scan:** `leak_scan.py --from 2018-01-01`: 64,101 (model, later token) pairs, 4 hits, all trading-day counts in the P/E-window
+  comment (1042, 1087, 1097, 1191; the SCHW reading), no leak; positive control 209 of 209. `forward_refs.py`: 0 in 80 dated facts.
+  `selftext.py`: 0 misses in 247 tokens (after the other 8-Ks' notes were reworded: "Items" is in no filing; text only).
+- **Validation:** `retro_tool run` passes on all 209 dates with no warning; no year after the as-of date appears other than FY labels.
+- **Firewall** (after the build was committed, before any outcome): passes at the 12 cutoffs above, 0 files changed and no planted text
+  (104 to 310 models each), the gate unchanged before every cutoff. At 2018-01-26, 2019-01-25 and 2020-01-24 the gate control has no weekly
+  date between its plant and the next real 10-K (0 of 0, the 2016-2017 note); their model tests passed.
+- **Regression:** the 101 models of 2016-2017 rebuild byte-identical.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 159, FAIR 40, CHEAP 10.** 2018: RICH 27, FAIR 17, CHEAP 8; 2019: RICH 36, FAIR 16; 2020: RICH 50, CHEAP 2, FAIR 1; 2021:
+  RICH 46, FAIR 6. Legacy tiers: AVOID 119, WATCHLIST 43, ACCUMULATE 31, BUY 16. Robustness: one class across all eight variants on 132
+  dates.
+- **The multiple.** The window (from the 2015 listing, 2.5 to 6.4 years) has a median of 34.5x in early 2018, rising to 46.8x by the end of
+  2021 as its own high-multiple days accumulate. The current P/E on the GAAP guide runs 40-65x in 2018-2019, so the class moves between
+  CHEAP, FAIR and RICH with the price and BASE (CHEAP on 2018-02-09 and 2018-03-23 to 2018-05-04, when the Q1 2018 guide's 19-20% FXN
+  growth meets 40-43x); RICH on most dates from mid-2018. In March-April 2020 three dates are CHEAP or FAIR (2020-03-20 to 2020-04-03), then
+  RICH on every date from 2020-04-09 to 2021-11-19 at 53-93x (the price from $120 to $294 against GAAP guides of $2.07 to $3.62), and FAIR
+  on the last six dates (2021-11-26 to 2021-12-31, 51-53x after the price fell to $189).
+- **BEAR** is flat EPS until FY2017 joins (0% cap); every year of FY2015-FY2020 grows, so BEAR stays at the cap, and BULL and XBULL take
+  the history's CAGR and best two-year run (FY2018 to FY2020: +43.9%/yr) from the FY2020 10-K.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_pypl_1821.py`):
+- **current-FY EPS on the non-GAAP guide** where a release states it in dollars (12 releases; the 2020 guides give non-GAAP growth only and
+  keep GAAP): **126 classes** (RICH to CHEAP 77, FAIR to CHEAP 40, RICH to FAIR 9; 2018-02-02 to 2021-12-31) and 136 tiers: the batch's
+  largest call, as in 2016-2017;
+- **every signal at its XBULL value:** 60 classes (to CHEAP and FAIR); **at its BEAR value:** 50 classes (to RICH); no tier;
+- **FY2020 at $2.30 without its stated strategic investment gains** (derived, no filing prints it): 6 classes (2021-11-26 to 2021-12-31) and
+  5 tiers;
+- **BASE on the spot-rate quarter guide** instead of the FX-neutral one: 1 class;
+- **the 2020 withdrawal not read** (the Q4 2019 release's $1.84-1.95 standing to the Q2 2020 print): 0 classes (those twelve dates are RICH
+  either way).
+The RICH calls rest on the price outrunning the GAAP guide against a window built from the stock's own short, rising history; the CHEAP
+calls of 2018 move with the signals and the non-GAAP reading.
+
+Judgement calls that could carry hindsight:
+- the strategic investment gains and losses read as recurring (FY2020 kept at GAAP $3.54; at $2.30 without its stated gains: 6 classes);
+- the Q1 2020 withdrawal read as leaving FY2020 without a guide, FY19's $2.07 standing for twelve weeks (0 classes), and the 2020 growth
+  guides converted on FY2019's GAAP EPS;
+- GAAP EPS and the GAAP guide rather than the non-GAAP figures (126 classes), on the recurring stock-based compensation rule;
+- BASE on the FX-neutral quarter guide (1 class at spot), and at spot where the release gives no FX-neutral rate (Q3, Q4 2021);
+- the Q1 2020 print read from its same-day 10-Q because the release's text layer is out of order;
+- the signals and their 2016 thresholds kept across the 2018 metric redefinition (every signal at BEAR: 50 classes; at XBULL: 60 classes);
+- CRYPTO on the watch list from its registry live date on the 10-Ks' competitor words (text only, no class moves), EV out of scope;
+- FY2015 carried after the FY2020 10-K's five years drop it, so the window keeps the listing year;
+- this batch decided by a builder who knows how PayPal traded in 2018-2021.
+
+The hindsight results are in `staging/retrospective/PYPL/FINDINGS.md` (section "2018-2021"): hypotheses, never inputs.
+
 ## NFLX (Netflix, Inc.): the fiftieth ticker, in staging, 2008-2009
 
 The NFLX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

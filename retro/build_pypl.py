@@ -4,6 +4,7 @@ PYPL (PayPal Holdings, Inc.) retrospective builder: the buildability gate, then 
 
     python3 retro/build_pypl.py --weekly 2008-01-01 2015-12-31        # every date refused, with its reason (retro/README.md, "PYPL")
     python3 retro/build_pypl.py --weekly 2016-01-01 2017-12-31        # 4 refused (2016-01-08 .. 2016-01-22), 101 built (2016-01-29 .. 2017-12-29)
+    python3 retro/build_pypl.py --weekly 2018-01-01 2021-12-31        # 209 built (2018-01-05 .. 2021-12-31; retro/README.md, "PYPL 2018-2021")
     python3 retro/build_pypl.py --gate-md                             # rewrite staging/retrospective/PYPL/GATE.md (every range)
     python3 retro/build_pypl.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's PYPL gate test)
     python3 retro/build_pypl.py --pro-forma --weekly START END        # sensitivity only: the Form 10's pro forma EPS counted (writes nothing)
@@ -38,6 +39,15 @@ years before it leave with it (the MU FY2003 and NEM FY2001 rule): the history s
 latest GAAP EPS range for the current fiscal year; BASE is the latest next-quarter FX-neutral revenue growth range's midpoint (method r2's
 local-currency guide, as the release states it) plus the net buyback; the fiscal-year revenue range in dollars sizes the segment bridge;
 PayPal guides no GAAP margin (its operating margin guides are non-GAAP, which also remove recurring items), so there is no margin step.
+2018-2021 (retro/README.md, "PYPL 2018-2021"): the FY2017-FY2020 10-Ks are four more vintages (each 10-K's five years), every year GAAP and
+kept (the one-off test on each Q4 release's listed items; the gains and losses on strategic investments recur); a guide stated as a point
+('~$3.20') is a one-value range, a fiscal-year GAAP EPS guide stated as growth converts on the last full year's GAAP EPS ('eps_gaap_growth',
+the UPS rule), the Q1 2020 release's withdrawal of the 2020 guidance leaves the year without a guide ('withdrawn': the last full year's
+EPS stands until the next fiscal-year guide), a next-quarter guide given only at spot rates (Q3 and Q4 2021) is BASE as stated (no
+FX-neutral rate to prefer), and with no fiscal-year revenue range in dollars the segment bridge sizes the year from the guided growth at
+spot on the last full year (else the next quarter's). CRYPTO is live from 2020-10-21 and its scope names payments networks and remittance:
+from that date the 10-K in force puts it on the watch list on its own words, and from the FY2020 10-K, which names PayPal's own
+cryptocurrency service, with a factor pair that nets to zero (the V encoding); EV's scope names no payments business.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading
 day after its 'published' date (every release of the range was accepted after the close and is dated the next trading day).
 """
@@ -59,14 +69,18 @@ FACTS = os.path.join(HERE, "facts", "PYPL.json")
 ENGINE = os.path.join(HERE, "templates", "pypl_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PYPL")
 SYMBOL = "PYPL"
-GATE_RANGES = [("2008-01-01", "2015-12-31"), ("2016-01-01", "2017-12-29")]
+GATE_RANGES = [("2008-01-01", "2015-12-31"), ("2016-01-01", "2017-12-29"), ("2018-01-01", "2021-12-31")]
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"tpv": (22, 24, 25, 26), "accounts": (8, 10, 13, 16), "revenue": (11, 15, 19, 28),
                      "txn_margin": (-230, -190, -150, -30), "op_margin": (-150, -40, 70, 320)}
 RULE_T_KEYS = {"tpv": (1, False), "accounts": (1, False), "revenue": (1, False), "txn_margin": (10, False), "op_margin": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "tpv_pct",
-              "accounts_pct", "txn_margin", "txn_margin_bp", "op_margin", "op_margin_bp", "next_print", "guide", "fy_actual"}
-GUIDE_KEYS = {"fy", "quotes", "eps_gaap", "fy_rev_fxn", "fy_rev_spot", "fy_rev_usd_b", "q_guide", "basis_quote"}
+              "accounts_pct", "txn_margin", "txn_margin_bp", "op_margin", "op_margin_bp", "next_print", "guide", "fy_actual",
+              "figures_source"}
+GUIDE_KEYS = {"fy", "quotes", "eps_gaap", "fy_rev_fxn", "fy_rev_spot", "fy_rev_usd_b", "q_guide", "basis_quote", "withdrawn",
+              "eps_gaap_growth", "eps_gaap_base"}
+Q_GUIDE_KEYS = {"quarter", "rev_fxn", "rev_spot", "rev_usd_b", "eps_gaap", "eps_gaap_growth", "eps_gaap_base"}
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # the themes PayPal's filings were read for
 
 
 def trading_days(symbol):
@@ -156,6 +170,12 @@ def check_print(p):
     """Re-derive a print's growth rates and margins from its raw published figures (they must match the fact sheet)."""
     assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
     assert set(p["guide"]) <= GUIDE_KEYS, (p["quarter"], sorted(set(p["guide"]) - GUIDE_KEYS), "a guide field with no encoding yet")
+    assert set(p["guide"].get("q_guide", {})) <= Q_GUIDE_KEYS, (p["quarter"], "a quarter guide field with no encoding yet")
+    g = p["guide"]
+    if g.get("eps_gaap_growth"):   # a growth guide must convert on its stated base exactly
+        b = g["eps_gaap_base"][1]
+        assert g["eps_gaap"] == [round(b * (1 + x / 100), 4) for x in g["eps_gaap_growth"]], p["quarter"]
+    assert ("withdrawn" in g) == (g["eps_gaap"] is None), (p["quarter"], "only a withdrawal leaves a print without a fiscal-year EPS guide")
     r = p["raw"]
     pct = lambda a, b: round(round((b / a - 1) * 100, 2), 1)
     tm = lambda rv, t, l: (rv - t - l) / rv * 100
@@ -244,19 +264,41 @@ def build(as_of, facts, raw, spx, engine, out):
     last_fy = max(eps_hist)
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
 
-    # ── current-FY EPS: the latest GAAP EPS range's midpoint ──
-    eps_now = round(sum(g["eps_gaap"]) / 2, 4)
-    eps_label = (f"{fy_e}: GAAP EPS guide ${g['eps_gaap'][0]:.2f}-{g['eps_gaap'][1]:.2f} ({latest['quarter']} release), "
-                 f"midpoint ${money(eps_now)}")
-    qg = g["q_guide"]
-    fwd = list(qg["rev_fxn"])
-    fwd_label, fwd_short, fwd_period = (f"{qg['quarter']} revenue guide, FX-neutral", f"{qg['quarter'][:2]} guide (FXN)", qg["quarter"])
+    # ── current-FY EPS: the latest GAAP EPS guide's midpoint (a point is a one-value range; a growth guide converted on its stated
+    # base); a withdrawn year has none, so the last full year's EPS stands until the next fiscal-year guide ──
     _r = lambda v: f"{v[0]:g}%" if v[0] == v[1] else f"{v[0]:g}-{v[1]:g}%"
-    guide_text = (f"{fy_now} guide ({latest['quarter']} release): revenue ${g['fy_rev_usd_b'][0]:.3f}-{g['fy_rev_usd_b'][1]:.3f}B "
-                  f"({_r(g['fy_rev_spot'])} at spot, {_r(g['fy_rev_fxn'])} FX-neutral), GAAP EPS ${g['eps_gaap'][0]:.2f}-{g['eps_gaap'][1]:.2f}; "
-                  f"{qg['quarter']}: revenue ${qg['rev_usd_b'][0]:.3f}-{qg['rev_usd_b'][1]:.3f}B ({_r(qg['rev_spot'])} at spot, "
-                  f"{_r(qg['rev_fxn'])} FX-neutral), GAAP EPS ${qg['eps_gaap'][0]:.2f}-{qg['eps_gaap'][1]:.2f}; no GAAP margin guide "
-                  "(non-GAAP EPS and margins display only)")
+    _d = lambda v, k=2: f"${v[0]:.{k}f}" if v[0] == v[1] else f"${v[0]:.{k}f}-{v[1]:.{k}f}"
+    if g["eps_gaap"] is None:
+        eps_now = eps_hist[last_fy]
+        eps_label = (f"{fy_e}: no GAAP EPS guide (the {latest['quarter']} release withdraws the {cur_fy} guidance); "
+                     f"FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
+    elif g.get("eps_gaap_growth"):
+        eps_now = round(sum(g["eps_gaap"]) / 2, 4)
+        eps_label = (f"{fy_e}: GAAP EPS guide {_r(g['eps_gaap_growth'])} growth on {g['eps_gaap_base'][0]}'s "
+                     f"${g['eps_gaap_base'][1]:.2f} ({latest['quarter']} release), ${money(eps_now)}")
+    else:
+        eps_now = round(sum(g["eps_gaap"]) / 2, 4)
+        eps_label = (f"{fy_e}: GAAP EPS guide {_d(g['eps_gaap'])} ({latest['quarter']} release)"
+                     + (f", midpoint ${money(eps_now)}" if g["eps_gaap"][0] != g["eps_gaap"][1] else ""))
+    qg = g["q_guide"]
+    if qg["rev_fxn"] is not None:
+        fwd = list(qg["rev_fxn"])
+        fwd_label, fwd_short, fwd_period = (f"{qg['quarter']} revenue guide, FX-neutral", f"{qg['quarter'][:2]} guide (FXN)", qg["quarter"])
+    else:   # the release guides the quarter at spot rates only (Q3 and Q4 2021): BASE as stated
+        fwd = list(qg["rev_spot"])
+        fwd_label, fwd_short, fwd_period = (f"{qg['quarter']} revenue guide, at spot (no FX-neutral rate given)",
+                                            f"{qg['quarter'][:2]} guide (spot)", qg["quarter"])
+    fy_part = (f"{fy_now} guidance withdrawn ({latest['quarter']} release: '{g['withdrawn']}')" if g["eps_gaap"] is None else
+               f"{fy_now} guide ({latest['quarter']} release): revenue "
+               + (f"{_d(g['fy_rev_usd_b'], 3)}B (" if g["fy_rev_usd_b"] else "(")
+               + f"{_r(g['fy_rev_spot'])} at spot, {_r(g['fy_rev_fxn'])} FX-neutral), GAAP EPS "
+               + (f"{_r(g['eps_gaap_growth'])} growth on {g['eps_gaap_base'][0]}'s ${g['eps_gaap_base'][1]:.2f}" if g.get("eps_gaap_growth")
+                  else _d(g["eps_gaap"])))
+    q_eps = (f"GAAP EPS {_r(qg['eps_gaap_growth'])} on {qg['eps_gaap_base'][0]}'s ${qg['eps_gaap_base'][1]:.2f}" if qg.get("eps_gaap_growth")
+             else f"GAAP EPS {_d(qg['eps_gaap'])}")
+    guide_text = (f"{fy_part}; {qg['quarter']}: revenue " + (f"{_d(qg['rev_usd_b'], 3)}B (" if qg["rev_usd_b"] else "(")
+                  + f"{_r(qg['rev_spot'])} at spot" + (f", {_r(qg['rev_fxn'])} FX-neutral" if qg["rev_fxn"] else "") + f"), {q_eps}; "
+                  "no GAAP margin guide (non-GAAP EPS and margins display only)")
 
     # ── market statistics, prices truncated at AS_OF, from the listing (the listing rule) ──
     days = sorted(d for d in px if d <= as_of)
@@ -296,20 +338,55 @@ def build(as_of, facts, raw, spx, engine, out):
            "The kind is DURABLE: no PayPal filing calls the business cyclical")
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
-    assert set(live_k) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}, \
-        (as_of, "a live theme the PYPL filings were not read for", live_k)
-    scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
+    assert set(live_k) <= LIVE_READ, (as_of, "a live theme the PYPL filings were not read for", live_k)
+    out_scope = [(k, sc) for _, k, sc in live if k != "CRYPTO"]
+    scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (k, sc) in enumerate(out_scope))
+    crypto_live = "CRYPTO" in live_k
     why += (f"; of the live disruption themes, {scopes}: none names a digital payments platform (ECOMMERCE's online shift is the "
-            "volume PayPal processes, not a substitute for it), so the watch list is empty")
+            "volume PayPal processes, not a substitute for it)" + ("" if crypto_live else ", so the watch list is empty"))
+    if "EV" in live_k:
+        assert h.get("ev_absent"), (as_of, "the vintage names electric vehicles: read it for EV first")
+        why += f"; no PayPal 10-K names electric vehicles ({h['fy_label']} 10-K read; EV text only)"
     if h.get("cloud_quote") and "cloud" in h["cloud_quote"]:
         why += f"; the {h['fy_label']} 10-K names cloud computing only among its own suppliers ('{h['cloud_quote']}'; text only)"
     watch, factors, stage = [], [], "none"
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a digital payments platform"
     theme_summary = "no theme in the registry is live for a digital payments platform on this date; none has dated evidence"
+    # (PYPL 2018-2021) CRYPTO is live from 2020-10-21 and its scope names payments networks and remittance: from that date the 10-K in
+    # force puts it on the watch list on its own words ('crypto_quote': virtual currency providers among PayPal's competitors),
+    # company-acknowledged, with no market read; from the FY2020 10-K, which names PayPal's own cryptocurrency service
+    # ('crypto_own_quote'), a factor pair is added that nets to zero (the V encoding). The theme signal stays at 2/4: only text changes
+    if crypto_live:
+        cr = retro_tool.load_taxonomy()["themes"]["CRYPTO"]
+        assert h.get("crypto_quote"), (as_of, "CRYPTO is live: the vintage needs its crypto reading")
+        pe_pct_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        own = h.get("crypto_own_quote")
+        stage = "crypto"
+        watch = [{"theme": "CRYPTO", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: PayPal's own {h['fy_label']} 10-K names among its competitors '{h['crypto_quote']}'"
+                             + (f" It names a crypto service of its own: '{own}'" if own else "")
+                             + f" The stock trades at {close / eps_now:.1f}x {fy_e_s} — {pe_pct_word}. Re-file as DISRUPTION_EXPOSED "
+                             "(CRYPTO) only if dated evidence shows the market pricing crypto disintermediation of PayPal specifically.")}]
+        if own:
+            factors = [(f"Crypto: PayPal's own buy, hold and sell service ({h['fy_label']} 10-K)", 0.2, 0.10),
+                       (f"Crypto competition ({h['fy_label']} 10-K): virtual currencies among PayPal's competitors", -0.2, 0.10)]
+        sig_name = "Crypto: disintermediation of digital payments"
+        trigger = "Payments move to crypto rails that bypass PayPal faster than PayPal links them to its own"
+        theme_summary = "crypto is live and company-acknowledged; no dated evidence ties the multiple to it"
+        why += (f"; CRYPTO is live (from {cr['live_from']}) and its scope names payments networks and remittance ('{cr['scope']}'): the "
+                "10-K's words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for PayPal")
     key_tail = ("Competition is the company's own named risk; the bear needs volume and\n"
                 "  accounts to slow together, not one quarter's take rate.")
-    cat3 = (f"(3) The {fy_now} guide — GAAP EPS ${g['eps_gaap'][0]:.2f}-{g['eps_gaap'][1]:.2f}, revenue "
-            f"${g['fy_rev_usd_b'][0]:.2f}-{g['fy_rev_usd_b'][1]:.2f}B ({_r(g['fy_rev_fxn'])} FX-neutral)")
+    if g["eps_gaap"] is None:
+        cat3 = f"(3) The {fy_now} guidance — withdrawn in the {latest['quarter']} release; the next fiscal-year guide resets the anchor"
+    elif not g.get("eps_gaap_growth") and g["fy_rev_usd_b"] and g["eps_gaap"][0] != g["eps_gaap"][1]:
+        cat3 = (f"(3) The {fy_now} guide — GAAP EPS ${g['eps_gaap'][0]:.2f}-{g['eps_gaap'][1]:.2f}, revenue "
+                f"${g['fy_rev_usd_b'][0]:.2f}-{g['fy_rev_usd_b'][1]:.2f}B ({_r(g['fy_rev_fxn'])} FX-neutral)")
+    else:
+        cat3 = (f"(3) The {fy_now} guide — GAAP EPS "
+                + (f"{_r(g['eps_gaap_growth'])} growth on {g['eps_gaap_base'][0]}'s ${g['eps_gaap_base'][1]:.2f}" if g.get("eps_gaap_growth")
+                   else _d(g["eps_gaap"]))
+                + ", revenue " + (f"{_d(g['fy_rev_usd_b'])}B (" if g["fy_rev_usd_b"] else "(") + f"{_r(g['fy_rev_fxn'])} FX-neutral)")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} ${h['fcf_b']:.2f}B: operating cash flow less purchases of property and equipment"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -324,11 +401,13 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     buy_txt = ("net share change in BASE" if len(shares) > 1 else "one share count since the separation: no net buyback yet")
     balance_tail = f", no dividend; {buy_txt}"
-    capital_return = ("no dividend; share repurchases under the $2 billion program announced with the Q4 2015 results"
+    capital_return = ("no dividend; share repurchases as each release reports them" if as_of >= "2018-02-01" else
+                      "no dividend; share repurchases under the $2 billion program announced with the Q4 2015 results"
                       if as_of >= "2016-01-28" else "no dividend")
     vint_src = h["source"]
-    ids = [vint_src] + [p["source"] for p in prints] + [public[i - 1]["source"], facts["listing"]["source"] if
-                                                         facts["listing"]["published"] <= as_of else vint_src, nd["source"]]
+    ids = [vint_src] + [x for p in prints for x in [p["source"]] + ([p["figures_source"]] if p.get("figures_source") else [])] + [
+        public[i - 1]["source"]] + ([public[i - 1]["figures_source"]] if public[i - 1].get("figures_source") else []) + [
+        facts["listing"]["source"] if facts["listing"]["published"] <= as_of else vint_src, nd["source"]]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": "Yahoo Finance daily prices, PayPal Holdings, Inc. common stock (NASDAQ: PYPL) and S&P 500, truncated at AS_OF",
@@ -347,8 +426,18 @@ def build(as_of, facts, raw, spx, engine, out):
     activity = (f"Activity: TPV ${r_['tpv_m']:,.0f}M vs ${r_['tpv_prior_m']:,.0f}M; active customer accounts {r_['accounts_m']:.0f}M vs "
                 f"{r_['accounts_prior_m']:.0f}M; transaction expense ${r_['te_m']:,.0f}M and transaction and loan losses ${r_['tl_m']:,.0f}M "
                 f"on net revenues ${r_['rev_m']:,.0f}M; EPS GAAP, diluted")
-    fy_rev = sum(g["fy_rev_usd_b"]) / 2
-    fy_rev_label = f"the {fy_now} guide ${g['fy_rev_usd_b'][0]:.3f}-{g['fy_rev_usd_b'][1]:.3f}B, midpoint ({latest['quarter']} release)"
+    last_rev_y = max(rev)
+    if g.get("fy_rev_usd_b"):
+        fy_rev = sum(g["fy_rev_usd_b"]) / 2
+        fy_rev_label = (f"the {fy_now} guide {_d(g['fy_rev_usd_b'], 3)}B" + (", midpoint" if g["fy_rev_usd_b"][0] != g["fy_rev_usd_b"][1] else "")
+                        + f" ({latest['quarter']} release)")
+    elif g.get("fy_rev_spot"):   # growth only: the guided growth at spot on the last full year
+        fy_rev = rev[last_rev_y] * (1 + sum(g["fy_rev_spot"]) / 200)
+        fy_rev_label = f"the {fy_now} guide's {_r(g['fy_rev_spot'])} growth at spot on FY{last_rev_y % 100:02d} ({latest['quarter']} release)"
+    else:   # the year's guidance withdrawn: the next quarter's guided growth at spot, carried over the year (display only)
+        fy_rev = rev[last_rev_y] * (1 + sum(qg["rev_spot"]) / 200)
+        fy_rev_label = (f"no {fy_now} revenue guide (withdrawn): the {qg['quarter']} guide's {_r(qg['rev_spot'])} at spot on "
+                        f"FY{last_rev_y % 100:02d}")
     franchise_q = f"{latest['quarter'].split()[0]} TPV {latest['tpv_pct']:+.1f}%, active accounts {latest['accounts_pct']:+.1f}%"
     R = repr
     norm_note = h["normalization"] + (f"; extended{h['extended']}" if h["extended"] else "")
