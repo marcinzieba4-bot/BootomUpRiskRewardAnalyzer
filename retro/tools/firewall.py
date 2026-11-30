@@ -204,6 +204,7 @@ later Q4 print with absurd full-year actuals for the year after the latest vinta
 guide's note and the collection and disposal yield's amount; from WM 2014-2017 also a guide-words note, a yield base less divestitures,
 a later point EPS guide and the vintage's theme words; from WM 2018-2021 also a later revenue growth guide for every such year and the
 vintage's later theme words (the sale of the oil and gas interests, cloud, e-commerce and electric vehicle words, the acquisition note);
+from WM 2022-2026 also a later dollar revenue guide on the base the history holds and the vintage's oil and gas customer and AI words;
 MMM: a print whose local-currency
 sales, price, sales, operating margin, EPS, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage before CUTOFF, a later vintage with planted texts, figures, groups, window start and per-year publication dates, a later guide
@@ -1698,7 +1699,8 @@ try:
                  eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
                  reserves_quote="PLANTED", ghg_quote="PLANTED", business_line_note="PLANTED",   # (WM 2014-2017) the theme words
                  reserves_sold_quote="PLANTED", cloud_words="PLANTED", ecommerce_words="PLANTED", ev_quote="PLANTED",
-                 acquisition_note="PLANTED")                                                 # (WM 2018-2021) the later theme words
+                 acquisition_note="PLANTED",                                                 # (WM 2018-2021) the later theme words
+                 og_customers_quote="PLANTED", ai_words="PLANTED")                          # (WM 2022-2026) the later theme words
         yrs = sorted({g["fy"] for g in f["eps_guides"] + f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1})
         for y in yrs:
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
@@ -1709,6 +1711,14 @@ try:
                                 "quote": "PLANTED", "note": "PLANTED"})
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",   # (WM 2018-2021) a later
                                 "rev_growth_guide": [-60.0, -50.0], "quote": "PLANTED", "note": "PLANTED"})  # revenue growth guide
+            bv = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+            by = str(y - 1)
+            if by in bv["revenue_usd_b"]:      # (WM 2022-2026) a later dollar revenue guide on the base the history holds
+                bb = round(bv["revenue_usd_b"][by], 3)
+                f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
+                                    "note": "PLANTED", "rev_guide_usd_b": [round(bb * 0.4, 6), round(bb * 0.5, 6)], "rev_base_usd_b": bb,
+                                    "rev_growth_guide": [round((round(bb * 0.4, 6) / bb - 1) * 100, 2),
+                                                         round((round(bb * 0.5, 6) / bb - 1) * 100, 2)]})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y4 = max(int(k) for k in v0["eps_normalized"]) + 1
         q4 = copy.deepcopy(last)

@@ -479,3 +479,25 @@ Median max drawdown within 2y: -10.7% to -30.4% (the March 2020 fall). The 3y to
 
 These are observations on 209 overlapping weekly dates of one stock (about four independent 2-year periods); they are labels, not
 evidence for any rule change, which would need a new method version and a full re-run.
+
+## WM 2022-2026 (hindsight: hypotheses, never inputs)
+
+Computed on 2026-11-30 after the build, validation outputs, README section ("WM 2022-2026") and firewall result were committed and
+pushed. Outcomes are labels; nothing here may feed a fact sheet, a builder or a rule. Benchmark SPY; the hurdle is 15%/yr. Horizons
+reach only to 2026-11-27, so the 2-year column covers 2022-01-07 to 2024-11-29 (152 dates), 1 year to 2025-11-28, and the 2025-2026
+dates are mostly unscored. Tables: `python3 retro/generators/wm/findings_tables.py 2022,2023,2024,2025,2026`.
+
+- **The model:** RICH 239, FAIR 17 of 256 dates (no CHEAP), AVOID on 214, as WM traded at 27-40x the last full year's adjusted EPS
+  against a window median of 21-27x.
+- **2-year outcomes of the RICH dates (152):** median total return +32.4%, median excess over SPY -13.8 points; 42 beat SPY, 77 cleared
+  the hurdle. By year: 2022 +34.5% (35 of 52 cleared, 22 beat SPY), 2023 +43.0% (41 of 51 cleared, 20 beat SPY), 2024 +12.3% (0 of 48
+  cleared, 0 beat SPY; the AVOID call held on all 48).
+- **1-year outcomes:** RICH (196 dates) median +9.0%, excess -5.0; FAIR (8 dated 2025-09-19 to 2025-11-28) median +14.0%, excess +5.3,
+  5 beat SPY. 6 months: RICH (216) +4.8%, FAIR (14) +5.6%.
+- **Hypotheses (not rules):** (1) RICH on a high-quality compounder with steady price-led growth was a poor *absolute* call in 2022-2023
+  (most dates cleared 15%/yr) but a fair *relative* one (the median trailed SPY), and a good call from 2024; (2) the few FAIR dates, at
+  the autumn 2025 lows after the Stericycle-inclusive guides were cut, did better than the RICH dates over one year, on 8 dates only;
+  (3) the class rests on the ten-year window (a five-year window moves 71 classes) and the frozen signals (47 at XBULL), so these
+  results say more about the window than about the year's facts.
+- Not tested: anything after 2026-11-27; any reading the README lists as a judgement call, re-scored by its outcome (that would be
+  fitting the rule to the labels).

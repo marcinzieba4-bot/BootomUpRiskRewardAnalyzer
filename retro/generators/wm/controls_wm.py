@@ -8,7 +8,7 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_wm.py's check that every print matches its raw
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived, each Q4 print's full-year EPS is
 raised by $0.10, each vintage's last-year EPS and revenue are raised, each EPS guide's range is raised by $0.10, the margin guide is
-raised by a point, each revenue guide by 5 points, a print's later yield by a point, and each dividend is set to $0.99 a quarter.
+raised by a point, each revenue guide by 5 points (a dollar guide by 5% of its base), a print's later yield by a point, and each dividend is set to $0.99 a quarter.
 """
 import argparse
 import contextlib
@@ -67,8 +67,13 @@ for i, p in enumerate(facts0["prints"]):
         if p.get("fy_actual"):
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(eps=round(f["prints"][i]["fy_actual"]["eps"] + 0.10, 2))))
+BASES = {str(g["fy"] - 1) for g in facts0["guides"] if "rev_base_usd_b" in g}   # (WM 2022-2026) a dollar revenue guide's base year
 for i, v in enumerate(facts0["history_vintages"]):
-    if inside(v):
+    if inside(v) and max(v["eps_normalized"]) in BASES:   # the base is checked against the history: its EPS alone is raised
+        y = max(v["eps_normalized"])
+        cs.append((f"{v['fy_label']} vintage, its {y} EPS +0.01 (its revenue is a dollar guide's base)", v["published"],
+                   lambda f, i=i, y=y: f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01})))
+    elif inside(v):
         y = max(v["eps_normalized"])
         cs.append((f"{v['fy_label']} vintage, its {y} EPS +0.01 and revenue +0.5", v["published"],
                    lambda f, i=i, y=y: (f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01}),
@@ -81,6 +86,12 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g) and "op_margin_guide" in g:
         cs.append((f"FY{g['fy']} margin guide of {g['published']} ({g['doc']}), +1 point", g["published"],
                    lambda f, i=i: f["guides"][i].update(op_margin_guide=f["guides"][i]["op_margin_guide"] + 1.0)))
+    elif inside(g) and "rev_guide_usd_b" in g:     # (WM 2022-2026) a dollar revenue guide, +5% of its base, the growth re-derived
+        def bump_usd(f, i=i):
+            gg = f["guides"][i]
+            gg["rev_guide_usd_b"] = [round(x + gg["rev_base_usd_b"] * 0.05, 6) for x in gg["rev_guide_usd_b"]]
+            gg["rev_growth_guide"] = [round((x / gg["rev_base_usd_b"] - 1) * 100, 2) for x in gg["rev_guide_usd_b"]]
+        cs.append((f"FY{g['fy']} dollar revenue guide of {g['published']} ({g['doc']}), +5% of its base", g["published"], bump_usd))
     elif inside(g):            # (WM 2018-2021) a revenue growth guide, +5 points
         cs.append((f"FY{g['fy']} revenue guide of {g['published']} ({g['doc']}), +5 points", g["published"],
                    lambda f, i=i: f["guides"][i].update(rev_growth_guide=[x + 5.0 for x in f["guides"][i]["rev_growth_guide"]])))

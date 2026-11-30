@@ -65,6 +65,19 @@ From 2018 (retro/README.md, "WM 2018-2021"; decided before any 2018-2021 model w
     factor quoted; EV (2020-01-01) and CRYPTO (2020-10-21) are out of scope, the 10-Ks' own cloud, e-commerce and electric vehicle words
     quoted ('cloud_words', 'ecommerce_words', 'ev_quote'; text only).
 
+From 2022 (retro/README.md, "WM 2022-2026"; decided before any 2022-2026 model was built or scored):
+  - five more vintages (the FY2021-FY2025 10-Ks, each reserving Item 6, so each takes its three statement years and earlier years
+    from the latest earlier vintage); FY2021-FY2025 at the company's adjusted figures from each Q4 release ($4.84, $5.59, $6.19,
+    $7.23, $7.50); the Q4 2021, Q4 2022, Q4 2024 and Q4 2025 prints' full years extend the history until their 10-Ks;
+  - no EPS guide in any filing, so the last full year's adjusted EPS stands on every date (the rollover rule);
+  - the revenue guides: growth ranges or a figure stated alone (a point), and from the 2025 outlook dollar ranges read as growth on
+    the last full year's operating revenues ('rev_guide_usd_b', 'rev_base_usd_b'; the builder re-derives the growth and checks the
+    base against the history public on AS_OF);
+  - the releases come after the close from Q1 2023 and count from the next trading day (the AVGO, CRM, SCHW and NEM rule);
+  - GENAI (2022-11-30) and GLP1 (2023-08-08) are out of scope for a solid waste company, the 10-Ks' own artificial intelligence words
+    quoted ('ai_words', text only); ENERGY_TRANSITION stays out of scope, the FY2021-FY2022 10-Ks' oil and gas customer words quoted
+    ('og_customers_quote', text only).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open.
 
@@ -107,7 +120,18 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
 GUIDE_KEYS_NOTE = GUIDE_KEYS | {"eps_guide_note"}
 MARGIN_GUIDE_KEYS = {"fy", "published", "source", "doc", "op_margin_guide", "quote", "note"}
 REV_GUIDE_KEYS = {"fy", "published", "source", "doc", "rev_growth_guide", "quote", "note"}      # (WM 2018-2021)
+REV_GUIDE_USD_KEYS = REV_GUIDE_KEYS | {"rev_guide_usd_b", "rev_base_usd_b"}                       # (WM 2022-2026) a dollar range
 YIELD_LATER_KEYS = {"published", "source", "cd_yield_m", "yield_base_m", "divested_m", "yield_pct", "rows", "yield_note"}
+
+
+def _rg_range(rg):
+    """A revenue growth guide's words: a range ('+5.8% to +6.2%'), a point (WM 2022-2026: '+10%'), and a dollar range with its base."""
+    lo, hi = rg["rev_growth_guide"]
+    txt = f"{lo:+g}% to {hi:+g}%" if lo != hi else f"{lo:+g}%"
+    if "rev_guide_usd_b" in rg:
+        a, b = rg["rev_guide_usd_b"]
+        txt += (f" (${a:g}B" + (f"-{b:g}B" if a != b else "") + f" on the last full year's ${rg['rev_base_usd_b']:g}B)")
+    return txt
 
 
 def fiscal_year_end(n):
@@ -196,7 +220,10 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
         assert set(g) in (GUIDE_KEYS, GUIDE_KEYS_NOTE), (g["doc"], "a guide field with no encoding yet; decide one first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) in (MARGIN_GUIDE_KEYS, REV_GUIDE_KEYS), (g["doc"], "a non-EPS guide field with no encoding yet; decide one first")
+        assert set(g) in (MARGIN_GUIDE_KEYS, REV_GUIDE_KEYS, REV_GUIDE_USD_KEYS), (g["doc"], "a non-EPS guide field with no encoding yet; "
+                                                                                 "decide one first")
+        if "rev_guide_usd_b" in g:    # (WM 2022-2026) a dollar range read as growth on the last full year's revenues: re-derived
+            assert g["rev_growth_guide"] == [round((x / g["rev_base_usd_b"] - 1) * 100, 2) for x in g["rev_guide_usd_b"]], g["doc"]
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -236,6 +263,8 @@ def build(as_of, facts, raw, spx, engine, out):
             for k in [k for k in h[d] if int(k) <= a["fy"] - 10]:
                 del h[d][k]
     first_fy = max(reported(h)) + 1
+    for g in [g for g in facts["guides"] if g["published"] <= as_of and "rev_guide_usd_b" in g and g["fy"] == first_fy]:
+        assert round(h["revenue_usd_b"][str(g["fy"] - 1)], 3) == g["rev_base_usd_b"], (as_of, g["doc"], "the dollar guide's base year")
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
     prints = [p for p in public if guide_fy(p) >= first_fy]
     for p in prints:                                   # a Q4 print in scope has its year in the history (its own or the 10-K's)
@@ -289,8 +318,7 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_text = (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" + (f" ({eg['eps_guide_note']})" if eg.get("eps_guide_note")
                                                                                  else "")
                 if eg else "no EPS guide in numbers for the year yet")
-    rev_text = (f"total revenue growth {rg['rev_growth_guide'][0]:+g}% to {rg['rev_growth_guide'][1]:+g}% guided ({rg['doc']}: "
-                f"'{rg['quote']}'; {rg['note']}); " if rg else
+    rev_text = (f"total revenue growth {_rg_range(rg)} guided ({rg['doc']}: '{rg['quote']}'; {rg['note']}); " if rg else
                 f"no revenue guide in numbers (BASE takes {latest['quarter']} revenue growth as reported); ")
     guide_text = (f"{fy_now}: " + rev_text
                   + (f"income from operations {mg['op_margin_guide']:.1f}% of revenue guided ({mg['doc']}: '{mg['quote']}'), a step of "
@@ -353,7 +381,9 @@ def build(as_of, facts, raw, spx, engine, out):
     assert keys in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"], ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                     ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                     ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],               # (WM 2018-2021)
-                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), (
+                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],     # (WM 2022-2026)
+                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]), (
         as_of, "a live theme needs its scope reading for WM first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers solid waste"
@@ -368,6 +398,8 @@ def build(as_of, facts, raw, spx, engine, out):
         # recycled cardboard demand, heavy-duty electric vehicles against its natural gas fleet); no WM 10-K names crypto
         assert h.get("ghg_quote"), (as_of, "the vintage needs its greenhouse gas words")
         own = {"CLOUD": h.get("cloud_words"), "ECOMMERCE": h.get("ecommerce_words"), "EV": h.get("ev_quote")}
+        if "GENAI" in keys:      # (WM 2022-2026) the 10-Ks' own artificial intelligence words, text only
+            own["GENAI"] = h.get("ai_words")
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         tk = f"FY20{h['fy_label'][2:]} 10-K"
         words = "; ".join(f"for {k} the {tk} says '{w}'" for k, w in own.items() if w)
@@ -376,8 +408,10 @@ def build(as_of, facts, raw, spx, engine, out):
                 "none names solid waste collection or disposal), so the watch list is empty: Waste Management sold certain oil and gas "
                 f"producing properties in 2017{sold} and no 10-K from FY2018 says it holds any, so ENERGY_TRANSITION is out of scope, the "
                 f"holder of no reserves (the TRGP and OKE reading), its risk factor reading '{h['ghg_quote']}'"
+                + (f"; its oil and gas exposure is a customer's: '{h['og_customers_quote']}'" if h.get("og_customers_quote") else "")
                 + (f"; {words}, a user's words, not exposure (text only)" if words else "")
-                + ("; no WM 10-K names cryptocurrency" if "CRYPTO" in keys else ""))
+                + ("; no WM 10-K names cryptocurrency" if "CRYPTO" in keys else "")
+                + ("; no WM 10-K names GLP-1 drugs or obesity" if "GLP1" in keys else ""))
         theme_summary = ("no theme in the registry is live for a solid waste company on this date (none of the live themes' scopes "
                          "names solid waste; the oil and gas interests were sold in 2017)")
     elif "ENERGY_TRANSITION" in keys:
@@ -415,8 +449,7 @@ def build(as_of, facts, raw, spx, engine, out):
             + (f"; income from operations ~{mg['op_margin_guide']:.0f}% of revenue" if mg else "") + "; no revenue guide in numbers"
             if eg else f"(3) The {fy_now} outlook — no EPS range in numbers yet; FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
     if rg:                     # (WM 2018-2021)
-        cat3 = cat3.replace("; no revenue guide in numbers", "") + (f"; total revenue growth {rg['rev_growth_guide'][0]:+g}% to "
-                                                                     f"{rg['rev_growth_guide'][1]:+g}% ({rg['doc']})")
+        cat3 = cat3.replace("; no revenue guide in numbers", "") + f"; total revenue growth {_rg_range(rg)} ({rg['doc']})"
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -424,7 +457,8 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+        assert "before the open" in rt or f"after the close: counts from {as_of}" in rt, (as_of, same_day[-1]["quarter"],
+                                                                                         "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
