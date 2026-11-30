@@ -2607,6 +2607,36 @@
     "first_seen": "2024-02-27",
     "approx": true,
     "note": "the name of 3M's later health care spin-off (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: the 8-K 0001140361-24-009810 filed 2024-02-27; not read beyond the search result"
+   },
+   {
+    "term": "Loyalty Partner",
+    "first_seen": "2010-12-16",
+    "approx": true,
+    "note": "a later American Express acquisition (loyalty programs; AXP); earliest hit of EDGAR full-text search for filings under CIK 4962 (from 2001), first page of results: the 8-K 0000004962-10-000069 filed 2010-12-16; not read beyond the search result"
+   },
+   {
+    "term": "Accertify",
+    "first_seen": "2011-02-28",
+    "approx": true,
+    "note": "a later American Express acquisition (fraud prevention; AXP); earliest hit of EDGAR full-text search for filings under CIK 4962 (from 2001), first page of results: the 10-K 0000950123-11-019072 filed 2011-02-28; not read beyond the search result"
+   },
+   {
+    "term": "Centurion Lounge",
+    "first_seen": "2014-07-29",
+    "approx": true,
+    "note": "a later American Express airport lounge network (AXP); earliest hit of EDGAR full-text search for filings under CIK 4962 (from 2001), first page of results: the 8-K 0000004962-14-000059 filed 2014-07-29; not read beyond the search result"
+   },
+   {
+    "term": "InAuth",
+    "first_seen": "2017-02-17",
+    "approx": true,
+    "note": "a later American Express acquisition (device authentication; AXP); earliest hit of EDGAR full-text search for filings under CIK 4962 (from 2001), first page of results: the 10-K 0001193125-17-047588 filed 2017-02-17; not read beyond the search result"
+   },
+   {
+    "term": "Resy",
+    "first_seen": "2020-02-13",
+    "approx": true,
+    "note": "a later American Express acquisition (restaurant reservations; AXP); earliest hit of EDGAR full-text search for filings under CIK 4962 (from 2001), first page of results: the 10-K 0000004962-20-000030 filed 2020-02-13; not read beyond the search result"
    }
   ]
  }
