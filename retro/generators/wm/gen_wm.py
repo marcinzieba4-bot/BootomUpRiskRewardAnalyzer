@@ -334,13 +334,18 @@ for q, k in (("Q4 2006", "2006"),):
     ADJ_ROWS[k] = _a06t
 ADJ = {"2006": 1.81}
 ADJ_SRC = {"2006": "WM10"}
-NORM = ("diluted EPS before accounting changes, each year from the latest filing that reports it, at the company's figure excluding "
-        "only one-offs where a filing on the same basis prints the year ('Net income and Diluted EPS, as adjusted': FY2006 $1.81, GAAP "
-        "$2.10, without the divestiture, asset impairment and unusual items, the unclaimed property charge and $195M of tax audit "
-        "settlements and other tax items, the Q4 2006 release; FY2007 $2.07, GAAP $2.23, the Q4 2007 release; FY2008 $2.22, GAAP $2.19, "
-        "the Q4 2008 release; the ACN rule); 2001-2005 GAAP, as no filing prints a full year without its items (FY2005's $2.09 keeps "
-        "its $398M of tax audit settlements, '" + X05 + "', under the mirror of the AAPL FY2002 test; FY2001's $0.80 keeps its $380M of "
-        "asset impairments and unusual items, under the test)")
+ADJ_TEXT = {2006: "FY2006 $1.81, GAAP $2.10, without the divestiture, asset impairment and unusual items, the unclaimed property "
+                  "charge and $195M of tax audit settlements and other tax items, the Q4 2006 release",
+            2007: "FY2007 $2.07, GAAP $2.23, the Q4 2007 release", 2008: "FY2008 $2.22, GAAP $2.19, the Q4 2008 release"}
+
+
+def norm(last):
+    """The vintage's normalization text, naming only the years it holds (a later year's figure would be a forward reference)."""
+    return ("diluted EPS before accounting changes, each year from the latest filing that reports it, at the company's figure excluding "
+            "only one-offs where a filing on the same basis prints the year ('Net income and Diluted EPS, as adjusted': "
+            + "; ".join(ADJ_TEXT[y] for y in sorted(ADJ_TEXT) if y <= last) + "; the ACN rule); 2001-2005 GAAP, as no filing prints a "
+            "full year without its items (FY2005's $2.09 keeps its $398M of tax audit settlements, '" + X05 + "', under the mirror of "
+            "the AAPL FY2002 test; FY2001's $0.80 keeps its $380M of asset impairments and unusual items, under the test)")
 
 
 def ann(f, label, anchor=r"^CONSOLIDATED STATEMENTS OF OPERATIONS$", n=3):
@@ -425,7 +430,7 @@ def vintage(f, fy, eps, eps_src, rev, rev_src, sh, sh_src, div_q, dnote):
         "diluted_shares_m": {str(y): v for y, v in sorted(sh.items())},
         "shares_sources": {str(y): s for y, s in sorted(sh_src.items())},
         "shares_note": "weighted average diluted common shares outstanding, millions (each 10-K's earnings per share note)",
-        "normalization": NORM, "pe_window_start": "2001-01-01",
+        "normalization": norm(fy), "pe_window_start": "2001-01-01",
         "prev_fy_op_margin": m(st["oi"][0], st["rev"][0]),
         "prev_fy_op_margin_note": (f"FY{fy % 100:02d} income from operations ${st['oi'][0]:,.0f}M / operating revenues "
                                    f"${st['rev'][0]:,.0f}M (FY{fy} 10-K), the operating margin"),
