@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  WM  ·  Waste Management, Inc.  ·  $41.19  ·  RETROSPECTIVE as of 2014-02-19
+  Signal: ✕ AVOID   Ratio B: 3.57x   Adj gap: -2.01  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2014-02-19; latest print Q4 2013 (Feb 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Collection                $     7.3  $   7.3  $   7.5      +0.0      +0.2
+    +1.3% revenues in FY13
+  Landfill                  $     2.4  $   2.4  $   2.5      +0.0      +0.1
+    +3.9% revenues in FY13
+  Transfer                  $     1.1  $   1.1  $   1.2      +0.0      +0.1
+    +2.5% revenues in FY13
+  Wheelabrator              $     0.7  $   0.7  $   0.7      +0.0      +0.0
+    -0.1% revenues in FY13
+  Recycling                 $     1.2  $   1.2  $   1.3      +0.0      +0.1
+    +6.4% revenues in FY13
+  Other                     $     1.4  $   1.4  $   1.4      +0.0      +0.0
+    +11.8% revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    14.1  $  14.1  $  14.6      +0.0      +0.5
+  FY2014E = FY13 $13.98B × (1 + 1.9%: no FY14 revenue guide in numbers, Q4 2013 revenues as reported, applied to the year (no FY14 revenue guide)); split pro rata to FY13 gross revenues by line of business (FY2013 10-K, Item 1; intercompany eliminations left out)
+  Q4 2013 (Feb 18): revenues $3.50B +1.9%; yield +2.0%, volume -2.2%;
+  operating margin -11.71% (-2580.0bp); pre-tax margin -17.23% (-2739.0bp); EPS $(1.29) vs $0.48
+  Activity: operating revenues $3,500M vs $3,434M a year earlier; internal revenue growth from yield on collection and disposal +2.0% of total company revenues (the line's $70M over the year-ago quarter's $3,434M; the release prints it as 2.4% of the related business revenues, its headline); internal revenue growth from volume -2.2% (the revenue table, total company); income from operations $-410M, income before income taxes $-603M; cash and cash equivalents $58M at the quarter's end; EPS diluted $(1.29) vs $0.48 (GAAP)
+  FY14: no revenue guide in numbers (BASE takes Q4 2013 revenue growth as reported); no margin guide in numbers; EPS $2.325 from the Q4 2013 release: '2014 adjusted earnings per diluted share are expected to be between $2.30 and $2.35.'
+
+  FY2014E EPS check:  $14.1B × 3.5% pre-tax × (1−73.7%) ÷ 0.470B  =  $0.28  (FY2014E: full-year projection of adjusted EPS, the Q4 2013 release's $2.30-2.35 a diluted share, as adjusted, midpoint = $2.325)
+  FY2016E BEAR check: $14.1B × 3.5% ÷ 0.448B  =  $0.29  (scenario $1.74)
+  FY2016E BULL check: $14.6B × 3.9% ÷ 0.448B  =  $0.34  (scenario $2.53)
+  Every 1pp of pre-tax margin ≈ $0.08 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Yield on base business              +0.2%    ≥0.6%    ≥1.1%    ≥3.6%     +2.0%  ▲ BULL  ███░
+  Volume change                       -2.8%   ≥-1.6%   ≥-0.4%    ≥3.0%     -2.2%  ⚠ BEAR  █░░░
+  Revenue growth                     -23.0%   ≥-9.0%    ≥4.0%    ≥9.0%     +1.9%  ◦ BASE  ██░░
+  Operating margin change           -2710.0bp  ≥-1280.0bp  ≥140.0bp  ≥540.0bp  -2580.0bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -2650.0bp  ≥-1260.0bp  ≥130.0bp  ≥440.0bp  -2739.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $41 + 15% hurdle)
+  SCA adjustment:    +0.04  ·  EPP-distance adj +0.00  →  Adj composite 1.74  →  Gap -2.01  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenues +2.4%; Q4 yield +2.0%, volume -2.2%, operating margin -11.71% (-2580bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.7x FY14E vs a 16.7x 10-yr median (69th percentile of its own range)  (-0.32 × 25%  =  -0.080)
+    -  Growth vs own history: no FY14 revenue guide in numbers, Q4 2013 revenues as reported +1.9% vs a 2.2% 9-yr median  (-0.03 × 20%  =  -0.006)
+    +  FY13 free cash flow $1.18B (operating cash flow less capital expenditures), dividend $1.50 a year, common stock repurchases $239M in 2013 (FY2013 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Yield on base business               +2.0%     +0.2%   -1.8%  Price roll-backs to hold customers
+  Volume change                        -2.2%     -2.8%   -0.6%  Recession cuts industrial and C&D tons
+  Revenue growth                       +1.9%    -23.0%  -24.9%  Volumes, commodities and fuel fall to…
+  Operating margin change           -2580.0bp  -2710.0bp  -130.0bp  Fixed landfill costs on fewer tons
+  Pre-tax margin change             -2739.0bp  -2650.0bp  +89.0bp  Charges and interest as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers solid…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$29  (model)  /  $24 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: Base business yield went from +2.0% (Q3 2013) to +2.0% (Q4 2013);
+  the bear case needs volumes (-2.2% now) and revenues
+  (+1.9% now) to give way as well. Landfills and collection routes carry most of the cash at priced-up yields; the bear needs
+  volumes, recycling commodities and fuel to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.33  (FY2014E: full-year projection of adjusted EPS, the Q4 2013 release's $2.30-2.35 a diluted share, as adjusted, midpoint = $2.325)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2004 16.4x, 2005 12.9x, 2006 16.7x, 2007 15.8x, 2008 11.6x, 2009 11.1x, 2010 15.0x, 2011 13.2x, 2012 14.9x, 2013 15.8x, 2014 17.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $35/share
+  Current $41 vs Updated EPP $35:  +18%  moderate distance to floor
+  Bear $24 vs Updated EPP $35:  -31%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Yield on base business                       0.6       -1.4   BASE floor (vs +2 now)
+  Volume change                               -1.6       +0.6   BASE floor (vs -2 now)
+  Revenue growth                              -9.0      -10.9   BASE floor (vs +2 now)
+  Operating margin change                  -1280.0    +1300.0   BASE floor (vs -2580 now)
+  Pre-tax margin change                    -1260.0    +1479.0   BASE floor (vs -2739 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.33 × (1+2.3%)² = $2.43
+  At 16x P/E (conservative):  $39/share
+  + Cumul. dividends (2yr):  +$3.09/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $39  (▼2 from $41)
+  Conservative total return:  +2% over 2yr  = +1%/yr
+
+  2.3% EPS growth is what is left once the premium multiple (17.7x)
+  mean-reverts to 16x. Breakeven at 16x needs FY2016E EPS of $2.38,
+  i.e. 1.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $36.23  –  $46.38  (at 49th pct of range)
+  Annual dividend:      $1.50/share  (yield 3.6%)
+  Realized vol (1yr):   15% annualized
+  Beta vs broad market: 0.89
+  1-sigma range (1yr):  $35  –  $47  ($41 ± 15%)
+  2-sigma range (1yr):  $29  –  $54
+  ────────────────────────────────────────────────────────────
+  Bear $24 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  A solid waste collection and disposal company with its own landfills with a 0.9 beta: the stock is +13% off its February
+  low while Base business yield went from +2.0% (Q3 2013) to +2.0% (Q4 2013).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.74  13.9x  $     24    36.7%      1.2%   +35.5pp  EPS -13.4%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        2.53  16.7x  $     42    47.2%      4.3%   +42.9pp  EPS +4.3%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr median
+  BULL        2.53  18.2x  $     46    13.5%     15.0%    -1.5pp  EPS +4.3%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       2.85  19.3x  $     55     2.6%     79.5%   -76.9pp  EPS +10.7%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $36  /  Market EV: $53  /  Current: $41
+  Conservative EV (2yr, ④): $39 + $3.09 divs = $42 total value
+  Downside (→ Bear $24): 41.7%   Upside (→ Bull $46): 11.7%   Ratio B 3.57x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $41 the market needs $54 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 1.74: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.57x     +18%    -2.01  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.94x     +18%    -1.65  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)    22.46x     +18%    -2.19  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.79x     +18%    -2.00  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.77x     +18%    -2.03  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.57x     +18%    -1.71  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.57x      -2%    -1.81  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.57x     +18%    -1.65  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — the next read on yield (+2.0% now) and volume (-2.2% now)
+  (2) Margins — operating -2580.0bp and pre-tax -2739.0bp in Q4 2013: fuel, recycling commodities and charges
+  (3) The FY14 outlook — adjusted EPS $2.325 (the Q4 2013 release's $2.30-2.35 a diluted share, as adjusted, midpoint); no revenue guide in numbers
+  (4) Free cash flow — FY13 net cash provided by operating activities $2,455M less capital expenditures $1,271M (FY2013 10-K)
+  (5) Capital return at 18x — common stock repurchases $239M in 2013 (FY2013 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $35  |  ADD below ~$36  |  TRIM above $46
+════════════════════════════════════════════════════════════════════════
+
