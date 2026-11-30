@@ -572,8 +572,7 @@ NOTES = {
                 ["$3.35 billion after-tax benefit, or $0.67 per share, from the Tax Cuts & Jobs Act (Tax Act)",
                  "$848 million pre-tax gain, or $0.11 per share, on sale of Wells Fargo Insurance Services USA",
                  "$3.25 billion pre-tax expense, or $(0.59) per share, from litigation accruals for a variety of matters"]),
-    "Q1 2018": ("a preliminary print: the release says its results 'may need to be revised to reflect additional accruals for the "
-                "CFPB/OCC matter'; the 8-K of 2018-04-20 revises them (below)",
+    "Q1 2018": ("a preliminary print, used as released until a filing revises it",
                 ["Our preliminary financial results may need to be revised to reflect additional accruals for the CFPB/OCC matter"]),
     "Q2 2018": ("the release gives the discrete tax expense's per-share effect, never an EPS without it, so EPS stays GAAP",
                 ["Diluted EPS of $0.98 included net discrete income tax expense of $0.10 per share"]),
