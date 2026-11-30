@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  HON  ·  Honeywell International Inc.  ·  $125.03  ·  RETROSPECTIVE as of 2017-02-24
+  Signal: ✕ AVOID   Ratio B: 2.15x   Adj gap: -1.71  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2017-02-24; latest print Q4 2016 (Jan 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenues, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2017E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace                 $    14.8  $  14.8  $  15.9      +0.0      +1.1
+    -3.2% revenues in FY16
+  Home and Building Techno  $    10.7  $  10.7  $  11.5      +0.0      +0.8
+    +16.3% revenues in FY16
+  Performance Materials an  $     9.3  $   9.3  $  10.0      +0.0      +0.7
+    -2.1% revenues in FY16
+  Safety and Productivity   $     4.6  $   4.6  $   5.0      +0.0      +0.4
+    -1.8% revenues in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    39.4  $  39.4  $  42.4      +0.0      +3.0
+  FY2017E = FY16 $39.30B × (1 + 0.0%: the Q4 2016 sales growth (no FY17 guide), applied to the year); split pro rata to FY16 segment net sales (FY2016 10-K segment note)
+  Q4 2016 (Jan 27): net sales $9.98B +0.0%; Aerospace -8.0%, Automation and Control Solutions +11.7%;
+  segment margin 19.02% (+19.0bp); pre-tax margin 14.34% (-222.0bp); EPS $1.34 vs $1.53
+  Activity: net sales $9,985M vs $9,982M a year earlier; Aerospace $3,666M vs $3,983M, Home and Building Technologies plus Safety and Productivity Solutions $4,091M vs $3,661M (the realigned Automation and Control Solutions: 'Honeywell also announced today that it is realigning its ACS business segment into two new segments: Home and Building Technologies (HBT) and Safety and Productivity Solutions (SPS).'); total segment profit $1,899M vs $1,880M, income before taxes $1,432M vs $1,653M; cash and cash equivalents $7,843M at the quarter's end; EPS diluted $1.34 vs $1.53
+  FY17 guide (Q4 2016 release): no EPS range in numbers; no sales guide in numbers; no margin guide in numbers; Q4 2016 release: 'We are reaffirming our 2017 earnings guidance today.' (a 2017 outlook in words only (the release states no 2017 range or level in numbers, and no other filing by its date states one; the December outlook call was not filed): no field, so FY16's EPS and the latest quarter's sales growth stand)
+
+  FY2017E EPS check:  $39.4B × 16.4% pre-tax × (1−24.8%) ÷ 0.772B  =  $6.29  (FY2017E: no numeric EPS guide yet, FY16's $6.60 stands)
+  FY2019E BEAR check: $39.4B × 16.4% ÷ 0.778B  =  $6.24  (scenario $6.60)
+  FY2019E BULL check: $42.4B × 16.8% ÷ 0.778B  =  $6.88  (scenario $8.53)
+  Every 1pp of pre-tax margin ≈ $0.38 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace sales growth             -17.0%   ≥-8.0%    ≥1.0%   ≥18.0%     -8.0%  ◦ BASE  ██░░
+  Automation & Control sales         -13.0%   ≥-3.0%    ≥7.0%   ≥21.0%    +11.7%  ▲ BULL  ███░
+  Net sales growth                   -16.0%   ≥-6.0%    ≥5.0%   ≥13.0%     +0.0%  ◦ BASE  ██░░
+  Segment margin change             -650.0bp  ≥-290.0bp  ≥70.0bp  ≥150.0bp   +19.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -2280.0bp  ≥-1140.0bp  ≥10.0bp  ≥1130.0bp  -222.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $125 + 15% hurdle)
+  SCA adjustment:    -0.06  ·  EPP-distance adj -0.10  →  Adj composite 2.04  →  Gap -1.71  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 net sales +1.9%, segment margin 18.28%; Q4 segment margin 19.02% (+19bp YoY), Aerospace sales -8.0%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 18.9x FY17E vs a 15.2x 8.1-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 2016 sales growth (no FY17 guide) +0% vs a 3.2% 7-yr median  (-0.32 × 20%  =  -0.064)
+    +  FY16 free cash flow $4.40B, dividend $2.66 a year, repurchases of common stock $2,079M in 2016 (FY2016 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aerospace sales growth               -8.0%    -17.0%   -9.0%  Flying hours, OE builds and defense b…
+  Automation & Control sales          +11.7%    -13.0%  -24.7%  Construction and industrial spending …
+  Net sales growth                     +0.0%    -16.0%  -16.0%  Autos, chemicals and aerospace turn t…
+  Segment margin change              +19.0bp  -650.0bp  -669.0bp  Volume falls faster than costs
+  Pre-tax margin change             -222.0bp  -2280.0bp  -2058.0bp  Repositioning, asbestos and interest …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$90  (model)  /  $82 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: Net sales growth went from +2.0% (Q3 2016) to +0.0% (Q4 2016);
+  the bear case needs Aerospace (-8.0% now) and Automation and Control
+  (+11.7% now) to give way as well. Aerospace aftermarket, building controls and process automation carry the base;
+  turbochargers and specialty materials swing with autos and chemicals.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.60  (FY2017E: no numeric EPS guide yet, FY16's $6.60 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2009 8.6x, 2010 12.3x, 2011 10.4x, 2012 11.8x, 2013 13.0x, 2014 15.3x, 2015 15.0x, 2016 14.6x, 2017 17.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $86/share
+  Current $125 vs Updated EPP $86:  +46%  ⚠ far above floor — large drawdown room
+  Bear $82 vs Updated EPP $86:  -4%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aerospace sales growth                      -8.0       +0.0   BASE floor (vs -8 now)
+  Automation & Control sales                  -3.0      -14.7   BASE floor (vs +12 now)
+  Net sales growth                            -6.0       -6.0   BASE floor (vs +0 now)
+  Segment margin change                     -290.0     -309.0   BASE floor (vs +19 now)
+  Pre-tax margin change                    -1140.0     -918.0   BASE floor (vs -222 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.60 × (1+0.0%)² = $6.60
+  At 15x P/E (conservative):  $99/share
+  + Cumul. dividends (2yr):  +$5.48/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $99  (▼26 from $125)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (18.9x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2019E EPS of $7.97,
+  i.e. 9.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $101.28  –  $125.42  (at 98th pct of range)
+  Annual dividend:      $2.66/share  (yield 2.1%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.99
+  1-sigma range (1yr):  $106  –  $145  ($125 ± 16%)
+  2-sigma range (1yr):  $86  –  $164
+  ────────────────────────────────────────────────────────────
+  Bear $82 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  A diversified industrial whose Aerospace segment is tied to cyclical conditions with a 1.0 beta: the stock is +23% off its February
+  low while Net sales growth went from +2.0% (Q3 2016) to +0.0% (Q4 2016).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.60  12.4x  $     82    14.7%      1.2%   +13.5pp  EPS +0.0%/yr (worst year FY09-FY16, capped at 0%); P/E to its 10th pct
+  BASE        6.55  15.2x  $    100    51.3%      4.3%   +47.0pp  EPS -0.4%/yr (Q4 sales YoY + margin + buyback); P/E at its 8.1-yr median
+  BULL        8.53  17.0x  $    145    28.6%     15.0%   +13.6pp  EPS +13.7%/yr (FY09-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.94  17.5x  $    174     5.4%     79.5%   -74.1pp  EPS +22.7%/yr (best 2-yr run FY09-FY16, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $114  /  Market EV: $165  /  Current: $125
+  Conservative EV (2yr, ④): $99 + $5.48 divs = $104 total value
+  Downside (→ Bear $82): 34.4%   Upside (→ Bull $145): 16.0%   Ratio B 2.15x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $125 the market needs $165 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 2.04: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.15x     +46%    -1.71  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.50x     +46%    -1.37  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     9.66x     +46%    -1.73  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.71x     +46%    -1.54  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.88x     +46%    -1.73  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.15x     +46%    -1.41  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.15x     +18%    -1.61  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.15x     +46%    -1.26  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April) — the next read on Aerospace (-8.0% now) and Automation and Control (+11.7% now)
+  (2) Margins — segment +19.0bp and pre-tax -222.0bp in Q4 2016: volume, pricing and repositioning charges
+  (3) A numeric FY17 EPS guide — none yet
+  (4) Repositioning and other charges — the gap between segment margin 19.02% and pre-tax margin 14.34% in Q4 2016: where repositioning, environmental and asbestos charges land
+  (5) Capital return at 19x — repurchases of common stock $2,079M in 2016 (FY2016 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $86  |  ADD below ~$85  |  TRIM above $145
+════════════════════════════════════════════════════════════════════════
+

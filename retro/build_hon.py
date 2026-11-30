@@ -34,10 +34,20 @@ the first trading day after it. Every earnings 8-K of 2007-2009 was accepted bef
 Monday) leave no later trading day in their week, so the week's date is the release day, public before the open (the NEE and SCHW
 Friday rule). A Q4 print's twelve months extend the history from its release until the 10-K (the UNH and CB builders).
 
+(HON 2014-2017) The same rules carry on: the company's EPS excluding the pension MTM adjustment (FY2016's also excluding the debt
+refinancing charge), the fiscal-year guides' midpoints (two 8-Ks' EPS ranges among them), the sales guides in dollars and the segment
+margin ranges as the guided step. From the Q3 2016 release Automation and Control Solutions is reported as the two segments it was
+realigned into, Home and Building Technologies and Safety and Productivity Solutions, so its signal is their sum (gen_hon_1417.py). The
+AdvanSix spin-off (one AdvanSix share for every 25, effective 2016-10-01; Yahoo's 10000:9947 factor of 2016-10-03) is the
+'distributions' record: prices stay as traded, the factor undone for the days before it, and the builder refuses dates from Yahoo's
+next factor (2018-10-01). ECOMMERCE, STREAMING and ENERGY_TRANSITION go live in 2015 and are read as out of scope, the vintage's
+climate-change sentence quoted (and, in the FY2015 and FY2016 10-Ks, its one use of the word cloud), text only.
+
 Output goes to staging/retrospective/HON until the series is added to the archive (--out archive/retrospective/HON).
 
 Usage
   python3 retro/build_hon.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_hon.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_hon.py 2008-01-25
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/HON/<AS_OF>
 """
@@ -68,8 +78,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "margin_note", "eps_note", "cash_note", "next_print", "source_title", "fy_actual", "fy_actual_gaap_eps"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note"}
 GUIDE_OPTIONAL = {"seg_margin_guide"}                       # (HON 2010-2013) the fiscal-year segment margin range, from Q2 2012
-SPLITS_AFTER = {"2016-10-03": 1.0053, "2018-10-01": 1.011, "2018-10-29": 1.032, "2025-10-30": 1.061, "2026-06-29": 0.9535}
-STOP = "2016-10-03"                                          # from here a factor falls after nothing it could adjust: encode them first
+YAHOO_FACTORS = {"2016-10-03": 1.0053, "2018-10-01": 1.011, "2018-10-29": 1.032, "2025-10-30": 1.061, "2026-06-29": 0.9535}
+STOP = "2018-10-01"     # (HON 2014-2017) the AdvanSix spin-off of 2016-10-03 is the 'distributions' record; the next factor needs one too
 ENGINE2 = os.path.join(HERE, "templates", "hon2_engine.py.tmpl")   # (HON 2010-2013) bounds_engine(ENGINE): one revenue year
 _GROWTH_OLD = '''    (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
      f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median", GROWTH_SCORE, 0.20),'''
@@ -166,16 +176,24 @@ def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     if as_of >= STOP:
-        sys.exit(f"{as_of}: Yahoo's factors from 2016-10-03 (distributions) need an encoding first")
+        sys.exit(f"{as_of}: Yahoo's factors from {STOP} (distributions) need an encoding first")
     chart = retro_tool.chart(SYMBOL)
     off = chart["meta"]["gmtoffset"]
     yahoo = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
-    later = {d: round(f, 4) for d, f in yahoo.items() if d > as_of}
-    assert later == SPLITS_AFTER, (as_of, "Yahoo's factors after AS_OF differ from the encoded ones", later)
+    assert {d: round(f, 4) for d, f in yahoo.items() if d > "1998-01-01"} == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the "
+                                                                                            "encoded ones")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the price as traded
-    for kind in ("events", "company_names", "splits", "distributions"):
+    # (HON 2014-2017) a distribution (the AdvanSix spin-off, one AdvanSix share for every 25 Honeywell shares) is not a split: Yahoo books
+    # it as a 10000:9947 split on 2016-10-03, so from that date its factor is undone for the days before it and every price stays as
+    # traded (the SO, CMCSA, SPGI and OKE 'distributions' rule; the drop stays in the series); per-share facts are not restated
+    dists = [x for x in facts.get("distributions", []) if x["effective"] <= as_of]
+    for x in dists:
+        assert x["published"] <= as_of and round(yahoo.get(x["effective"], 0), 4) == x["yahoo_factor"], (x["effective"], "the factor")
+        assert yahoo[x["effective"]] == x["yahoo_ratio"][0] / x["yahoo_ratio"][1], (x["effective"], "Yahoo's distribution ratio")
+        px = {d: (tuple(v * yahoo[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
+    for kind in ("events", "company_names", "splits"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the HON builder has no encoding for {kind}; decide one first")
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -184,7 +202,8 @@ def build(as_of, facts, raw, spx, engine, out):
     for v in vintages:                                 # the fiscal calendar the vintages state must match the rule
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert f"{y}-12-31" == end, (y, end)
-        assert not {d for d in yahoo if v["pe_window_start"] <= d <= as_of}, (as_of, "an unencoded split inside the P/E window")
+        assert not {d for d in yahoo if v["pe_window_start"] <= d <= as_of} - {x["effective"] for x in dists}, \
+            (as_of, "an unencoded split inside the P/E window")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
         assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPTIONAL, (g["doc"], "a guide field with no encoding yet; decide one first",
                                                                     set(g) ^ GUIDE_KEYS)
@@ -316,8 +335,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a diversified industrial on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for HON first",
-                                                                            live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+        (as_of, "a live theme needs its scope reading for HON first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a diversified industrial"
     theme_summary = "no theme in the registry is live for a diversified industrial on this date; none has dated evidence"
@@ -327,11 +348,27 @@ def build(as_of, facts, raw, spx, engine, out):
            "to IT services), so the watch list is empty")
     if len(live) > 1:   # (HON 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the OKE, UNH and CB wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        cloud = (f"the 10-K's one use of the word cloud is a cybersecurity risk ('{h['cloud_words']}', text only)" if h.get("cloud_words")
+                 else "the 10-K does not use the word cloud")
+        keys = {k for _, k, _ in live}
+        tail = ""
+        if "ECOMMERCE" in keys:   # (HON 2014-2017) ECOMMERCE's 'distribution' is consumer retail distribution; no 10-K says e-commerce
+            tail += ("; ECOMMERCE's 'distribution' is read as the retail and consumer distribution e-commerce displaces, which Honeywell "
+                     "does not run (its distribution business supplies security and fire products to installers), and the 10-K never "
+                     "uses the words e-commerce or online")
+        if "ENERGY_TRANSITION" in keys:   # (HON 2014-2017) out of scope: no reserves, no refining; the 10-K's climate words, text only
+            assert h.get("climate_words"), (as_of, "ENERGY_TRANSITION's reading quotes the vintage's climate-change sentence")
+            tail += ("; Honeywell holds no oil, gas or coal reserves and refines nothing (UOP licenses process technology to refiners), so "
+                     f"ENERGY_TRANSITION is read as out of scope, and the 10-K's own climate words agree: '{h['climate_words']}' "
+                     "(text only)")
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (of the live "
-               f"themes, {scopes}: none names aerospace, building and industrial controls, materials or turbochargers; the 10-K does "
-               "not use the word cloud), so the watch list is empty")
+               f"themes, {scopes}: none names aerospace, building and industrial controls, materials or turbochargers; {cloud})"
+               f"{tail}, so the watch list is empty")
         theme_summary = ("no theme in the registry is live for a diversified industrial on this date (CLOUD and OFFSHORE are scoped "
-                         "to IT); none has dated evidence")
+                         "to IT); none has dated evidence") if len(live) == 2 else (
+                         "no theme in the registry is live for a diversified industrial on this date (CLOUD and OFFSHORE are scoped to "
+                         "IT" + "".join(f", {k} to {w}" for k, w in (("ECOMMERCE", "retail and distribution"), ("STREAMING", "pay-TV"),
+                                        ("ENERGY_TRANSITION", "reserves and refining")) if k in keys) + "); none has dated evidence")
     kind = h["kind"]
     cat4 = (f"(4) Repositioning and other charges — the gap between segment margin {latest['segm']:.2f}% and pre-tax margin "
             f"{latest['ptm']:.2f}% in {latest['quarter']}: where repositioning, environmental and asbestos charges land")
@@ -354,7 +391,8 @@ def build(as_of, facts, raw, spx, engine, out):
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
-                                f"distribution from {window[0]}"})
+                                f"distribution from {window[0]}" + "".join(f" (days before {x['effective']} as traded, with AdvanSix)"
+                                                                           for x in dists if window[0] < x["effective"])})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
