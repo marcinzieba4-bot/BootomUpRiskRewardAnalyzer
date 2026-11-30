@@ -1529,6 +1529,19 @@ try:
                                 "note": "PLANTED"})
         # (AXP 2014-2017) the planted vintage quotes every live theme with planted 10-K words
         v["theme_words"] = {k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        # (AXP 2018-2021) planted words for EV and a planted crypto quote on the later vintage; later fiscal-year and next-quarter
+        # revenue growth guides for every guided year and quarter
+        v["theme_words"]["EV"] = "PLANTED"
+        v["crypto_quote"] = "PLANTED"
+        for i, y in enumerate(sorted({g["fy"] for g in f["guides"]} | {y0, 2099})):
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=4)).isoformat(),
+                                "source": last["source"], "kind": "rev_growth", "rev_lo": -99.0, "rev_hi": -98.0, "basis": "PLANTED",
+                                "note": "PLANTED"})
+            for qn in range(1, 5):
+                f["guides"].append({"fy": y, "quarter": f"Q{qn} {y}",
+                                    "published": (dt.date.fromisoformat(later) + dt.timedelta(days=5)).isoformat(),
+                                    "source": last["source"], "kind": "q_rev_growth", "rev_lo": -97.0, "rev_hi": -96.0,
+                                    "basis": "PLANTED", "note": "PLANTED"})
         f["distributions"].append({"effective": later, "yahoo_factor": 9.99, "yahoo_ratio": [999, 100], "published": later,
                                    "source": last["source"], "kind": "PLANTED", "name": "PLANTED", "note": "PLANTED"})
     if TICKER == "V":      # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF (its

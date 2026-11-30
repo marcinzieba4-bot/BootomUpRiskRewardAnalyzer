@@ -8,7 +8,7 @@ after it changes (a fact that changes nothing is 'inert').
 build_axp.py checks that every print matches its raw figures, so each print's revenues are raised 10% with every derived field
 re-derived (build_axp.derived); each Q4 print's full-year EPS and the prior year it restates are raised by $0.01; each vintage's
 last-year EPS and revenue are raised; each guide's EPS range is raised by $0.10 and each EPS growth range by 1 point (a withdrawal
-is altered to an EPS range of $9.00-9.10); each dividend is set to $0.99 a quarter.
+is altered to an EPS range of $9.00-9.10), each revenue growth range (2018-2021) by 1 point; each dividend is set to $0.99 a quarter.
 """
 import argparse
 import contextlib
@@ -78,6 +78,8 @@ for i, g in enumerate(facts0["guides"]):
         fn = lambda f, i=i: f["guides"][i].update(eps_lo=f["guides"][i]["eps_lo"] + 0.10, eps_hi=f["guides"][i]["eps_hi"] + 0.10)
     elif g["kind"] == "eps_growth":
         fn = lambda f, i=i: f["guides"][i].update(growth_lo=f["guides"][i]["growth_lo"] + 1, growth_hi=f["guides"][i]["growth_hi"] + 1)
+    elif g["kind"] in ("rev_growth", "q_rev_growth"):      # (AXP 2018-2021) a revenue growth range +1 point
+        fn = lambda f, i=i: f["guides"][i].update(rev_lo=f["guides"][i]["rev_lo"] + 1, rev_hi=f["guides"][i]["rev_hi"] + 1)
     else:
         fn = lambda f, i=i: f["guides"][i].update(kind="eps_range", eps_lo=9.0, eps_hi=9.1)
     cs.append((f"FY{g['fy']} {g['kind']} of {g['published']} ({g['source']})", g["published"], fn))

@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2026-11-27 so far), WM (2008-01-04 to 2026-11-27 so far), WFC (2008-01-04 to 2017-12-29 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-11-27 so far), AXP (2008-01-04 to 2017-12-29 so far), META (from its 2012 listing: 2012-05-18 to 2021-12-31 so far), NFLX (2008-01-04 to 2017-12-29 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2026-11-27 so far), WM (2008-01-04 to 2026-11-27 so far), WFC (2008-01-04 to 2017-12-29 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-11-27 so far), AXP (2008-01-04 to 2021-12-31 so far), META (from its 2012 listing: 2012-05-18 to 2021-12-31 so far), NFLX (2008-01-04 to 2017-12-29 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM", "WFC", "PYPL", "AXP", "META", "NFLX"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -1178,7 +1178,7 @@ touching either directory.
   BEAR 48; a first-draft text leak (later years' one-offs in the FY2017-FY2018 vintages' note) was caught by `retro_tool run` and
   `forward_refs.py` and corrected before any outcome; built in a new session without opening the 2012-2017 outcomes or findings
   (retro/README.md, "META 2018-2021").
-  AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2017-12-29 so far), a full-data batch:
+  AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2021-12-31 so far), a full-data batch:
   EPS is GAAP diluted EPS from continuing operations before accounting changes, each year from the latest filing that reports it (1997-2000
   the consolidated company with Ameriprise as first reported, 2001 on from continuing operations, a seam as published; no filing prints a
   figure excluding only one-offs, 1998 kept at GAAP; no year meets the one-off tests, so the window runs ten full years); Yahoo's 10000:8753
@@ -1217,7 +1217,23 @@ touching either directory.
   (`theme_words`, text only: the FY2013-FY2014 10-Ks' "cloud based accounts" and payment systems "in e-commerce"); "globally integrated
   payments company" joins the anachronism list; RICH 111, FAIR 67, CHEAP 31 of 209 dates; the signals at BEAR move 89 classes, at XBULL
   47, a five-year window 52, the adjusted EPS readings 3; built in a new session without opening the 2008-2013 outcomes or findings
-  (retro/README.md, "AXP 2014-2017").
+  (retro/README.md, "AXP 2014-2017"). From 2018 (a full-data batch, `gen_axp_1821.py` appending to the 2008-2017 sheet, every earlier
+  fact asserted unchanged): four more vintages (the FY2017-FY2020 10-Ks; the revenue recognition standard applied from 2016 as the FY2018
+  10-K restates it, 2015 and earlier as first published, a seam; the preliminary quarterly recast 8-K of 2018-03-09 is no vintage);
+  FY2017 $5.87 excluding the Tax Act charge (GAAP $2.97, then $2.99), FY2018 GAAP $7.91 until the Q4 2019 release prints $7.33 without
+  its discrete tax benefits (from that date, the `prior_eps` reading), FY2019 $8.20 without the Q1 litigation-related charge (the ACN
+  rule, in every vintage that holds each year), FY2020 GAAP $3.77 with the COVID-19 reserve builds (a lender's recurring credit cost);
+  the EPS ranges as published (FY2018 $6.90-7.30 then $7.30-7.40, "at the high end" words; FY2019 the adjusted $7.85-8.35 beside the GAAP
+  range, `basis`; FY2020 $8.85-9.25), the Item 7.01 Investor Update of 2020-03-17 withdrawing the FY2020 outlook (`withdrawn`) and
+  guiding Q1 2020 revenue 2-4% FX-adjusted, FY2021 none (FY20's $3.77 stands); new: revenue growth guides feed BASE (`rev_growth`, the
+  next quarter's `q_rev_growth` first: FY2018 9-10%, FY2019 8-10%, Q4 2019 8-10%, FY2020 8-10% FX-adjusted; "at least" a bound); the
+  earnings 8-Ks before the open from Q1 2019 keep their date; dividends $0.39 (2018-09-25) and $0.43 (2019-09-24); DURABLE (each
+  "cyclical" is the countercyclical capital buffer); EV out of scope, CRYPTO on the watch list from 2020-10-21 on the FY2019 and FY2020
+  10-Ks' competitor words ("digital currencies ..., blockchain and similar distributed ledger technologies"; `crypto_quote`, the V and
+  JPM encoding, text only, no factor pair: no AXP crypto offering); "Kabbage" joins the anachronism list; RICH 104, CHEAP 64, FAIR 41
+  of 209 dates (RICH on all of 2021 on FY20's $3.77); the signals at BEAR move 93 classes, FY2017 at GAAP 64, no EPS guide 61, the
+  withdrawal unread 23, FY2020 excluded 19; 13 false calendar-year warnings (+2059.8bp); built in a new session without opening the
+  2008-2017 outcomes or findings (retro/README.md, "AXP 2018-2021").
   WFC (Wells Fargo & Company, NYSE: WFC, CIK 72971), the forty-sixth ticker, sits in `staging/retrospective/WFC` (2008-01-04 to 2009-12-31),
   a full-data batch and the second bank: the JPM engine's bank signal set (revenue, credit cost, the expense gap, nonaccrual assets
   against loans, the pre-tax margin) with Wells Fargo's own rule-T thresholds over 1997-2006; revenue is net interest income plus

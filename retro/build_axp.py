@@ -41,10 +41,22 @@ vintage that holds the year, FY2014 GAAP; the EPS ranges of the Q3 2015 to Q3 20
 restructuring charges where a release gives it beside the GAAP one: 'basis'); dividends $0.26 to $0.35; ECOMMERCE, STREAMING and
 ENERGY_TRANSITION read as out of scope, each live theme quoted with the vintage's own 10-K words ('theme_words').
 
+2018-2021 (retro/README.md, "AXP 2018-2021", facts from retro/generators/axp/gen_axp_1821.py): four more vintages (the FY2017-FY2020
+10-Ks; the revenue recognition standard from 2016 as the FY2018 10-K restates it, a seam), FY2017, FY2018 and FY2019 at the releases'
+EPS excluding their listed one-offs ($5.87, $7.33 from the Q4 2019 release, $8.20; the ACN rule); the EPS ranges of the Q4 2017 to Q4
+2019 releases (for 2019 the range excluding the litigation-related charge beside the GAAP one: 'basis'); revenue growth guides feed BASE
+('rev_growth' for the fiscal year, 'q_rev_growth' for the next quarter, which comes first: method r2's order), and the Investor Update
+of 2020-03-17 withdraws the FY2020 outlook ('withdrawn' voids the year's EPS and revenue guides published before it) while guiding the
+first quarter's revenue; dividends $0.39 and $0.43; EV read as out of scope, and CRYPTO (live 2020-10-21, scoped to payments networks)
+on the watch list from its live date on the 10-K's own words ('crypto_quote', the V and JPM encoding, text only: no factor pair, as no
+10-K names a crypto offering of American Express's own). From Q1 2019 the earnings 8-Ks were accepted before the open and keep their
+own date.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2017 was accepted after the close and is dated the next trading day; on
-a Friday (Q1 2008, Q1-Q3 2009, Q4 2009, Q1-Q3 2010, Q4 2011, Q4 2012, Q4 2013, Q1 2015, Q4 2015, Q4 2016) that day is the week's date and the print, public before its open, meets its close (the AVGO, CRM and
-SCHW rule).
+is the first trading day after it. Every earnings 8-K of 2007-2018 was accepted after the close and is dated the next trading day; on
+a Friday (Q1 2008, Q1-Q3 2009, Q4 2009, Q1-Q3 2010, Q4 2011, Q4 2012, Q4 2013, Q1 2015, Q4 2015, Q4 2016, Q4 2017, Q3 2018, Q4 2018) that day is the week's date and the print, public before its open, meets its close (the AVGO, CRM and
+SCHW rule). From Q1 2019 the earnings 8-Ks were accepted before the open and keep their own date (on a Friday, or on Q1 2019's
+Thursday before Good Friday, the week's date is the print's day).
 
 Output goes to staging/retrospective/AXP until the series is added to the archive (--out archive/retrospective/AXP).
 
@@ -73,7 +85,9 @@ OUT = os.path.join(ROOT, "staging", "retrospective", "AXP")
 SYMBOL = "AXP"
 # the live themes read as out of scope for a card issuer and network (OFFSHORE and CLOUD from 2008-2013, the other three from 2014-2017,
 # each on the 10-K's own words from the FY2013 vintage: 'theme_words'); any other needs an encoding
-READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}
+# (AXP 2018-2021) CRYPTO, whose scope names payments networks, goes on the watch list on the 10-K's own words ('crypto_quote')
+WATCH_THEMES = {"CRYPTO"}
 # Yahoo's factors from 1998 on (the P/E window's reach): the 3:1 split and the Ameriprise spin-off; any other needs an encoding
 YAHOO_FACTORS = {"2000-05-11": 3.0, "2005-10-03": 1.1425}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -141,6 +155,14 @@ def check_print(p):
         assert p[k] == v, (p["quarter"], k, p[k], v)
 
 
+def vintages_crypto(facts, as_of):
+    vs = [v for v in facts["history_vintages"] if v["published"] <= as_of]
+    return bool(vs and vs[-1].get("crypto_quote"))
+
+
+EPS_KINDS = ("eps_range", "eps_growth", "withdrawn")
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
@@ -168,6 +190,8 @@ def build(as_of, facts, raw, spx, engine, out):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the AXP builder has no encoding for {kind}; decide one first")
     live = sorted(k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
+    if "CRYPTO" in live and not vintages_crypto(facts, as_of):
+        sys.exit(f"{as_of}: CRYPTO is live and the vintage in force has no 'crypto_quote'; read its 10-K first")
     if "OFFSHORE" not in live or not set(live) <= READ_THEMES:
         sys.exit(f"{as_of}: live themes {live}: the AXP builder reads only {', '.join(sorted(READ_THEMES))} (out of scope); decide the "
                  "others first")
@@ -221,7 +245,8 @@ def build(as_of, facts, raw, spx, engine, out):
     next_q = f"Q{nq % 4 + 1} {latest['fy'] + (1 if nq == 4 else 0)}"
 
     # ── current-FY EPS: the latest guide for the year (a range's midpoint, or growth on the last year's EPS); a withdrawal voids it ──
-    gs = sorted((g for g in facts.get("guides", []) if g["published"] <= as_of and g["fy"] == cur_fy), key=lambda g: g["published"])
+    gs = sorted((g for g in facts.get("guides", []) if g["published"] <= as_of and g["fy"] == cur_fy and g["kind"] in EPS_KINDS),
+                key=lambda g: g["published"])
     g = gs[-1] if gs else None
     guide_src = None
     if g and g["kind"] == "eps_range":
@@ -251,10 +276,31 @@ def build(as_of, facts, raw, spx, engine, out):
     guide_text = (f"{next_q}: no revenue or margin guide in numbers in any filing (billed business growth and write-off rates are "
                   "components; the long-term targets of at least 8% revenue growth and 12-15% EPS growth 'on average and over time' are "
                   "words); the latest quarter's revenue growth stands in (the UNP rule); " + eps_label)
-    if latest.get("outlook_words"):
-        guide_text += f"; the {latest['quarter']} release's outlook is words ('{latest['outlook_words']}')"
     cat3 = (f"(3) A {next_q} revenue guide — none: American Express gives no revenue or margin outlook in numbers in any filing; "
             "card billed business and the write-off rates in each release track spending and credit")
+    # (AXP 2018-2021) a revenue growth guide in numbers feeds BASE: the next quarter's first, then the fiscal year's (method r2's
+    # order); a withdrawal of the year voids the year's guides published before it (the next-quarter guide that comes with it stands)
+    rgs = [g for g in facts.get("guides", []) if g["published"] <= as_of and g["kind"] in ("rev_growth", "q_rev_growth")]
+    wd = max((g["published"] for g in facts.get("guides", []) if g["published"] <= as_of and g["kind"] == "withdrawn"
+              and g["fy"] == cur_fy), default="")
+    rq = [g for g in rgs if g["kind"] == "q_rev_growth" and g["quarter"] == next_q]
+    ry = [g for g in rgs if g["kind"] == "rev_growth" and g["fy"] == cur_fy and g["published"] > wd]
+    rg = max(rq, key=lambda g: g["published"]) if rq else (max(ry, key=lambda g: g["published"]) if ry else None)
+    rev_src = None
+    if rg:
+        per = next_q if rg["kind"] == "q_rev_growth" else fy_e
+        fwd = [float(rg["rev_lo"]), float(rg["rev_hi"])]
+        fwd_label = f"{per} revenue growth guide, {rg['basis']} ({rg['source']})"
+        fwd_short, fwd_period = f"{per.split()[0]} revenue guide", per
+        rev_src = rg["source"]
+        guide_text = (f"{next_q}: {rg['note']} ({rg['source']}), method r2's {'next-quarter' if rg['kind'] == 'q_rev_growth' else 'fiscal-year'} "
+                      "revenue input; no margin guide in numbers (billed business growth and write-off rates are components); " + eps_label)
+        cat3 = (f"(3) The {per} revenue growth guide of {rg['rev_lo']:g}-{rg['rev_hi']:g}% ({rg['source']}): the spending and lending "
+                "volumes in each release show whether it holds")
+    elif wd and [g for g in rgs if g["kind"] == "rev_growth" and g["fy"] == cur_fy]:
+        guide_text += f"; the {fy_e} revenue guide is withdrawn with it"
+    if latest.get("outlook_words"):
+        guide_text += f"; the {latest['quarter']} release's outlook is words ('{latest['outlook_words']}')"
     margin_guided = False
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -304,7 +350,8 @@ def build(as_of, facts, raw, spx, engine, out):
     why = h["why"]
     # (AXP 2010-2013) from CLOUD's live date (2012-10-30) every live theme is quoted with its registered scope (the SCHW, CB and UNH
     # wording): none names a card issuer or network, and no 10-K of FY2009-FY2012 names cloud (gen_axp_1013.py asserts it)
-    themes = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
+    themes = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items()
+                     if t["live_from"] <= as_of and k not in WATCH_THEMES))
     if [k for _, k, _ in themes] != ["OFFSHORE"]:
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(themes))
         head_why = why.split("; no theme in taxonomy_eras.json is live")[0]
@@ -313,13 +360,39 @@ def build(as_of, facts, raw, spx, engine, out):
             tw = h["theme_words"]
             assert all(k in tw for _, k, _ in themes), (as_of, "a live theme without the vintage's words")
             words = "; ".join(f"{k}: {tw[k]}" for _, k, _ in themes)
-            why = (head_why + "; no disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of the "
-                   f"live themes, {scopes}: none names card payments; {words}), so the watch list is empty and these words stay here "
-                   "(the PEP obesity rule)")
+            if retro_tool.load_taxonomy()["themes"]["CRYPTO"]["live_from"] <= as_of:     # (AXP 2018-2021) CRYPTO: below
+                why = (head_why + "; no other disruption theme in taxonomy_eras.json is live for a card issuer and network on this date "
+                       f"(of the other live themes, {scopes}: none names card payments; {words}), so these words stay here (the PEP "
+                       "obesity rule)")
+            else:
+                why = (head_why + "; no disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of "
+                       f"the live themes, {scopes}: none names card payments; {words}), so the watch list is empty and these words stay "
+                       "here (the PEP obesity rule)")
         else:
             why = (head_why + "; no disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of the "
                    f"live themes, {scopes}: none names card payments, and no 10-K names cloud or offshore delivery), so the watch list "
                    "is empty and these words stay here (the PEP obesity rule)")
+    # (AXP 2018-2021) CRYPTO is live from 2020-10-21 and its scope names payments networks and banks: from that date the 10-K in
+    # force's own words (its competition risk factor lists digital currencies and distributed ledgers among alternative payment
+    # competitors: 'crypto_quote') put it on the watch list, company-acknowledged, with no market read (the V and JPM encoding). No
+    # 10-K of the range names a crypto offering of American Express's own, so no factor pair is added and the theme signal stays at
+    # 2/4: only text changes. Before the live date the words are not quoted (the FY2017-FY2019 10-Ks hold them too)
+    cr = retro_tool.load_taxonomy()["themes"]["CRYPTO"]
+    if cr["live_from"] <= as_of:
+        tenk = vintages[-1]
+        tenk_year = f"FY20{tenk['fy_label'][2:]}"
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "crypto"
+        watch = [{"theme": "CRYPTO", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: American Express's own {tenk_year} 10-K lists among its competitors '{tenk['crypto_quote']}'. The "
+                             f"stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (CRYPTO) only "
+                             "if dated evidence shows the market pricing crypto disintermediation of American Express's network and "
+                             "card lending specifically.")}]
+        sig_name = "Crypto: disintermediation of card payments"
+        trigger = "Payments move to crypto rails that bypass card networks faster than American Express links them to its own"
+        theme_summary = "crypto is live and company-acknowledged; no dated evidence ties the multiple to it"
+        why += (f"; CRYPTO is live (from {cr['live_from']}) and its scope names payments networks and banks: the {tenk_year} 10-K's words "
+                "put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for American Express")
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
     same_day = [p for p in prints if p["published"] == as_of]
@@ -331,7 +404,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]]] + [public[i - 1]["source"]]
-           + ([guide_src] if guide_src else []) + ([dividend_src] if dividend_src else [])
+           + ([guide_src] if guide_src else []) + ([rev_src] if rev_src else []) + ([dividend_src] if dividend_src else [])
            + [x["source"] for x in dists])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, AXP and S&P 500, truncated at AS_OF",
@@ -416,13 +489,13 @@ LATEST          = {R({k: latest.get(k) for k in latest_keys})}
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label_short}
 EPS_LABEL       = {R(eps_label_short)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)
+FWD_GUIDE       = {R(tuple(fwd))}   # {"the revenue growth guide in numbers (method r2: next quarter, then the fiscal year)" if rev_src else "no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)"}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.4f}
-FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
+FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year" + ("" if rev_src else f" (no {fy_now} revenue guide)"))}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
