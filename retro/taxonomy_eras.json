@@ -2819,6 +2819,30 @@
     "first_seen": "2019-07-25",
     "approx": true,
     "note": "the digital-currency association Facebook joined in 2019 (META 2014-2017); earliest hit of EDGAR full-text search for filings under CIK 1326801 (from 2001), first page of results: the 10-Q 0001326801-19-000055 filed 2019-07-25; not read beyond the search result; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Calibra",
+    "first_seen": "2019-07-25",
+    "approx": true,
+    "note": "Facebook's planned Libra wallet (META 2018-2021); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the 10-Q 0001326801-19-000055 filed 2019-07-25 (accepted 2019-07-24 21:12 ET, after the close); the META models quote it from the FY2019 10-K (2020-01-30) on"
+   },
+   {
+    "term": "Diem Association",
+    "first_seen": "2021-01-28",
+    "approx": true,
+    "note": "the Libra Association's later name (META 2018-2021); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the FY2020 10-K 0001326801-21-000014 filed 2021-01-28 (accepted 2021-01-27 21:13 ET, after the close); the META models quote it from that 10-K on"
+   },
+   {
+    "term": "Horizon Worlds",
+    "first_seen": "2023-02-02",
+    "approx": true,
+    "note": "Meta's virtual-reality social platform (META 2018-2021); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the FY2022 10-K 0001326801-23-000013 filed 2023-02-02; not read beyond the search result; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Meta Verified",
+    "first_seen": "2025-01-30",
+    "approx": true,
+    "note": "Meta's paid verification subscription (META 2018-2021); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the FY2024 10-K 0001326801-25-000017 filed 2025-01-30; not read beyond the search result; no model of any ticker contains the phrase"
    }
   ]
  }
