@@ -235,7 +235,7 @@ whose revenues, billed business, provisions, expenses, margins, EPS, notes, outl
 actuals for the year after the latest vintage (or Q4 print) before CUTOFF that restate every earlier year, a later vintage with planted
 texts, figures, groups, exchange, kind, window start and an excluded year, a later EPS range, EPS growth range and withdrawal for every
 guided year (from 2014-2017 also a later range given beside a GAAP one, 'basis'), planted 10-K words for every live theme on the later
-vintage ('theme_words'), a later dividend and a later distribution; a CLOUD event
+vintage ('theme_words'; from 2022-2026 GENAI and GLP1 too, with planted statement years), a later dividend and a later distribution; a CLOUD event
 from a later 10-K, as for every live theme); META: a print whose revenue, margins, opex gap, monthly active users, quarter EPS, cash,
 notes and raw figures are absurd, with absurd full-year actuals for the year after the latest vintage (or Q4 print) before CUTOFF, a
 later Q4 print whose full-year actuals exclude its own year, and a later vintage of the other kind excluding a year with planted texts,
@@ -1533,6 +1533,9 @@ try:
         # revenue growth guides for every guided year and quarter
         v["theme_words"]["EV"] = "PLANTED"
         v["crypto_quote"] = "PLANTED"
+        # (AXP 2022-2026) planted words for GENAI and GLP1 and planted statement-year fields on the later vintage
+        v["theme_words"].update(GENAI="PLANTED", GLP1="PLANTED")
+        v.update(carried_from="PLANTED", statement_years=[2097, 2098, 2099])
         for i, y in enumerate(sorted({g["fy"] for g in f["guides"]} | {y0, 2099})):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=4)).isoformat(),
                                 "source": last["source"], "kind": "rev_growth", "rev_lo": -99.0, "rev_hi": -98.0, "basis": "PLANTED",

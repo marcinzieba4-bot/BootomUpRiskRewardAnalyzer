@@ -2815,6 +2815,12 @@
     "note": "American Express's later self-description (AXP; the FY2006-FY2016 10-Ks open with 'a global service(s) company'); earliest hit of EDGAR full-text search for filings under CIK 4962 (from 2001): the 8-K 0000004962-18-000090 filed 2018-07-18, and none filed from 2001-01-01 to 2018-07-17; not read beyond the search result"
    },
    {
+    "term": "premium lifestyle brand",
+    "first_seen": "2025-07-18",
+    "approx": false,
+    "note": "American Express's later self-description (AXP 2022-2026; the FY2025 10-K opens with 'a global payments and premium lifestyle brand powered by technology'); earliest hit of EDGAR full-text search for filings under CIK 4962 (from 2001): the Q2 2025 earnings 8-K 0000004962-25-000082 filed 2025-07-18, and none filed from 2001-01-01 to 2025-07-17; the AXP models quote it only from the FY2025 10-K (2026-02-06)"
+   },
+   {
     "term": "Wachovia",
     "first_seen": "2008-10-03",
     "approx": false,
