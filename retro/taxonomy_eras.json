@@ -2523,6 +2523,30 @@
     "first_seen": "2024-06-05",
     "approx": true,
     "note": "the later Waste Management acquisition of Stericycle (WM); earliest hit of EDGAR full-text search for filings under CIK 823768 (from 2001), first page of results: the 8-K 0001104659-24-068410 filed 2024-06-05; not read beyond the search result"
+   },
+   {
+    "term": "Capital Safety",
+    "first_seen": "2015-06-24",
+    "approx": true,
+    "note": "a later 3M acquisition (fall protection; MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: the 8-K 0000903423-15-000399 filed 2015-06-24; not read beyond the search result"
+   },
+   {
+    "term": "Scott Safety",
+    "first_seen": "2017-04-25",
+    "approx": true,
+    "note": "a later 3M acquisition (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: the 8-K 0001104659-17-025639 filed 2017-04-25; not read beyond the search result"
+   },
+   {
+    "term": "Acelity",
+    "first_seen": "2019-05-02",
+    "approx": true,
+    "note": "a later 3M acquisition (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: the 8-K 0001104659-19-026418 filed 2019-05-02; not read beyond the search result"
+   },
+   {
+    "term": "Solventum",
+    "first_seen": "2024-02-27",
+    "approx": true,
+    "note": "the name of 3M's later health care spin-off (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: the 8-K 0001140361-24-009810 filed 2024-02-27; not read beyond the search result"
    }
   ]
  }
