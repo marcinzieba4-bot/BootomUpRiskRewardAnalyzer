@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  HON  ·  Honeywell International Inc.  ·  $50.31  ·  RETROSPECTIVE as of 2008-07-03
+  Signal: ◉ BUY   Ratio B: -0.01x   Adj gap: +1.69  [UNDERVALUED]
+  Point-in-time: 8 sources, latest published 2008-07-03; latest print Q1 2008 (Apr 18)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenues, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace                 $    13.1  $  13.1  $  16.1      +0.0      +3.0
+    +10.0% revenues in FY07
+  Automation and Control S  $    13.4  $  13.4  $  16.4      +0.0      +3.0
+    +13.2% revenues in FY07
+  Specialty Materials       $     5.2  $   5.2  $   6.4      +0.0      +1.2
+    +5.1% revenues in FY07
+  Transportation Systems    $     5.4  $   5.4  $   6.6      +0.0      +1.2
+    +9.1% revenues in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    37.1  $  37.1  $  45.5      +0.0      +8.4
+  FY2008E = FY07 $34.59B × (1 + 7.3%: FY08 sales guide midpoint (Q1 2008 release)); split pro rata to FY07 segment net sales (FY2007 10-K segment note)
+  Q1 2008 (Apr 18): net sales $8.89B +10.6%; Aerospace +6.7%, Automation and Control Solutions +13.5%;
+  segment margin 14.04% (+62.0bp); pre-tax margin 9.84% (+94.0bp); EPS $0.85 vs $0.66
+  Activity: net sales $8,895M vs $8,041M a year earlier; Aerospace $3,030M vs $2,840M, Automation and Control Solutions $3,180M vs $2,801M; total segment profit $1,249M vs $1,079M, income before taxes $875M vs $716M; cash and cash equivalents $2,234M at the quarter's end; EPS diluted $0.85 vs $0.66
+  FY08 guide (Q4 2007 release, Q1 2008 release): EPS $3.70-3.80 (Q1 2008 release: GAAP diluted EPS range, as published); net sales $36.8-37.4B (+6.4-8.1% on FY07's $34.59B; Q1 2008 release); no margin guide in numbers
+
+  FY2008E EPS check:  $37.1B × 9.6% pre-tax × (1−26.4%) ÷ 0.753B  =  $3.48  (FY2008E EPS, guide midpoint ($3.70-3.80, Q1 2008 release))
+  FY2010E BEAR check: $37.1B × 9.6% ÷ 0.713B  =  $3.68  (scenario $3.41)
+  FY2010E BULL check: $45.5B × 10.0% ÷ 0.713B  =  $4.70  (scenario $5.41)
+  Every 1pp of pre-tax margin ≈ $0.36 EPS ≈ $7/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace sales growth             -17.0%   ≥-8.0%    ≥1.0%   ≥18.0%     +6.7%  ▲ BULL  ███░
+  Automation & Control sales         -13.0%   ≥-3.0%    ≥7.0%   ≥21.0%    +13.5%  ▲ BULL  ███░
+  Net sales growth                   -16.0%   ≥-6.0%    ≥5.0%   ≥13.0%    +10.6%  ▲ BULL  ███░
+  Segment margin change             -650.0bp  ≥-290.0bp  ≥70.0bp  ≥150.0bp   +62.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -2280.0bp  ≥-1140.0bp  ≥10.0bp  ≥1130.0bp   +94.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   1.39 / 4.00  (back-solved from $50 + 15% hurdle)
+  SCA adjustment:    +0.18  ·  EPP-distance adj +0.20  →  Adj composite 3.08  →  Gap +1.69  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 net sales +10.3%, segment margin 13.46%; Q1 segment margin 14.04% (+62bp YoY), Aerospace sales +6.7%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 13.4x FY08E vs a 18.3x 5.5-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY08 sales guide +6.4-8.1% vs a 10.5% 4-yr median  (-0.33 × 20%  =  -0.066)
+    +  FY07 free cash flow $3.14B, dividend $1.10 a year, repurchases of common stock $3,986M in 2007 (FY2007 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aerospace sales growth               +6.7%    -17.0%  -23.7%  Flying hours, OE builds and defense b…
+  Automation & Control sales          +13.5%    -13.0%  -26.5%  Construction and industrial spending …
+  Net sales growth                    +10.6%    -16.0%  -26.6%  Autos, chemicals and aerospace turn t…
+  Segment margin change              +62.0bp  -650.0bp  -712.0bp  Volume falls faster than costs
+  Pre-tax margin change              +94.0bp  -2280.0bp  -2374.0bp  Repositioning, asbestos and interest …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$62  (model)  /  $51 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: Net sales growth went from +12.1% (Q4 2007) to +10.6% (Q1 2008);
+  the bear case needs Aerospace (+6.7% now) and Automation and Control
+  (+13.5% now) to give way as well. Aerospace aftermarket, building controls and process automation carry the base;
+  turbochargers and specialty materials swing with autos and chemicals.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.75  (FY2008E EPS, guide midpoint ($3.70-3.80, Q1 2008 release))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2003 13.6x, 2004 21.9x, 2005 18.0x, 2006 14.3x, 2007 14.0x, 2008 13.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $52/share
+  Current $50 vs Updated EPP $52:  -4%  ✓ BELOW panic floor — deep-value zone
+  Bear $51 vs Updated EPP $52:  -3%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aerospace sales growth                      -8.0      -14.7   BASE floor (vs +7 now)
+  Automation & Control sales                  -3.0      -16.5   BASE floor (vs +14 now)
+  Net sales growth                            -6.0      -16.6   BASE floor (vs +11 now)
+  Segment margin change                     -290.0     -352.0   BASE floor (vs +62 now)
+  Pre-tax margin change                    -1140.0    -1234.0   BASE floor (vs +94 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.75 × (1+8.0%)² = $4.37
+  At 18x P/E (conservative):  $79/share
+  + Cumul. dividends (2yr):  +$2.27/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $79  (▲28 from $50)
+  Conservative total return:  +61% over 2yr  = +30%/yr
+
+  At 13.4x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2010E EPS of $2.67,
+  i.e. -15.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $48.43  –  $62.99  (at 13th pct of range)
+  Annual dividend:      $1.10/share  (yield 2.2%)
+  Realized vol (1yr):   27% annualized
+  Beta vs broad market: 0.90
+  1-sigma range (1yr):  $37  –  $64  ($50 ± 27%)
+  2-sigma range (1yr):  $23  –  $78
+  ────────────────────────────────────────────────────────────
+  Bear $51 requires:  ~-0.1σ price move  (within normal vol range)
+  A diversified industrial whose Aerospace segment is tied to cyclical conditions with a 0.9 beta: the stock is +2% off its June
+  low while Net sales growth went from +12.1% (Q4 2007) to +10.6% (Q1 2008).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.41  14.9x  $     51     6.0%     62.0%   -56.0pp  EPS -4.6%/yr (worst year FY03-FY07, capped at 0%); P/E to its 10th pct
+  BASE        4.54  18.3x  $     83    20.8%     28.3%    -7.5pp  EPS +10.0%/yr (FY08 guide + margin + buyback); P/E at its 5.5-yr median
+  BULL        5.41  20.4x  $    110    61.6%      8.1%   +53.4pp  EPS +20.1%/yr (FY03-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.49  24.4x  $    158    11.6%      1.5%   +10.1pp  EPS +31.6%/yr (best 2-yr run FY03-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $106  /  Market EV: $66  /  Current: $50
+  Conservative EV (2yr, ④): $79 + $2.27 divs = $81 total value
+  Downside (→ Bear $51): -1.4%   Upside (→ Bull $110): 118.6%   Ratio B -0.01x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $50 the market needs $67 in two years —
+  at or below the BASE case. That is a market composite of 1.39 against a model
+  read of 3.08: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.01x      -4%    +1.69  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.05x      -4%    +1.98  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.01x      -4%    +1.49  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.03x      -4%    +1.75  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.02x      -4%    +1.62  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.01x      -4%    +1.99  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.01x     -21%    +1.69  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.01x      -4%    +2.08  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — the next read on Aerospace (+6.7% now) and Automation and Control (+13.5% now)
+  (2) Margins — segment +62.0bp and pre-tax +94.0bp in Q1 2008: volume, pricing and repositioning charges
+  (3) The FY08 EPS guide — $3.70-3.80 (Q1 2008 release)
+  (4) Repositioning and other charges — the gap between segment margin 14.04% and pre-tax margin 9.84% in Q1 2008: where repositioning, environmental and asbestos charges land
+  (5) Capital return at 13x — repurchases of common stock $3,986M in 2007 (FY2007 10-K's statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $52  |  ADD below ~$71  |  TRIM above $110
+════════════════════════════════════════════════════════════════════════
+

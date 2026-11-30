@@ -24,9 +24,9 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far) and UPS (2008-01-04 to 2009-12-31 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2009-12-31 so far) and HON (2008-01-04 to 2009-12-31 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
-  "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
+  "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
   before its IPO, so its series starts at the listing (the listing and bounds rules of method r2). BKR's 2008 to 2017-06-30 dates are Baker
   Hughes Incorporated, listed as BHI: BKR is only the series key (and Yahoo's symbol for the history); the models print BHI. Its dates from
@@ -825,5 +825,20 @@ touching either directory.
   Package operating profit, revenue and two margins under rule T over 1997-2006 (volume from 1998); CYCLICAL on the 10-Ks' "Cyclical and
   seasonal fluctuations in our operating results"; no live theme; the live UPS profile in `data/business_profiles.json` and
   `scripts/quality_classify.py` are 2026 analyses, never inputs (retro/README.md, "UPS").
+  HON (Honeywell International Inc., NYSE: HON, CIK 773840), a full-data batch: EPS is GAAP diluted EPS from continuing operations,
+  each year from the latest filing that reports it (2003-2008 at GAAP: each year's repositioning and other charges are under half its
+  income, and no annual EPS excluding them is published); FY2002 ($(0.31)) and FY2001 ($(0.12)) are losses with no figure excluding only
+  their one-offs (the FY2001 10-K gives a per-share effect only), so FY2002 takes the years before it and the history and the P/E window
+  start with FY2003 (the MU and NEM rule; 5-7 years in 2008-2009); current-FY EPS is the midpoint of the latest fiscal-year EPS range or
+  point in the releases (the Q4 2007 release's "double digit" growth is words, so FY07's $3.16 stands to the Q1 2008 range; the December
+  outlook meetings were not filed; the Q2 2008 range without the Consumables Solutions gain as published); BASE is the fiscal-year sales
+  guide in dollars read as growth on the last full year (the UNH and LLY rule), the latest quarter's sales growth where none is given,
+  plus the buyback; no margin guide; dividends from the Q1 10-Qs' stated rates; the signals are Aerospace and Automation and Control
+  Solutions sales, net sales, the segment margin and the pre-tax margin under rule T over 1998-2006 (the combined company's statements
+  start with the FY1999 10-K); Yahoo's five later factors (2016-2026 spin-offs and separations) are undone (the price as traded) and the
+  builder refuses dates from 2016-10-03 until they are encoded; CYCLICAL on the 10-Ks' "directly tied to cyclical industry and economic
+  conditions" (Aerospace), no live theme; HON's profile in `data/business_profiles.json` and `scripts/quality_classify.py` are 2026
+  analyses, never inputs; CHEAP 102, FAIR 2, RICH 1 of 105 dates, BUY on all; the signals at BEAR move 39 classes, the largest call; the
+  scans caught and the batch corrected a text-only leak of later years' charges into the 2008 models' notes (retro/README.md, "HON").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "HON",
+ "as_of": "2009-03-06",
+ "computed": "2026-11-30",
+ "data_source": "Yahoo Finance daily closes + dividends (HON, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2009-09-04",
+   "price": 37.15,
+   "dividends": 0.61,
+   "total_return_pct": 60.0,
+   "benchmark_total_return_pct": 49.7,
+   "excess_pct": 10.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2010-03-05",
+   "price": 41.91,
+   "dividends": 1.21,
+   "total_return_pct": 82.7,
+   "benchmark_total_return_pct": 68.9,
+   "excess_pct": 13.8,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2011-03-04",
+   "price": 56.51,
+   "dividends": 2.45,
+   "total_return_pct": 149.8,
+   "benchmark_total_return_pct": 98.7,
+   "excess_pct": 51.2,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2012-03-06",
+   "price": 57.77,
+   "dividends": 3.87,
+   "total_return_pct": 161.2,
+   "benchmark_total_return_pct": 105.7,
+   "excess_pct": 55.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2011-02-18",
+   "price": 57.99
+  },
+  "low": {
+   "date": "2009-03-09",
+   "price": 23.23
+  },
+  "max_drawdown_pct": -20.6,
+  "return_to_avg_price_m12_m24_pct": 98.6
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 2,
+   "why": "Honeywell: diversified industrial post-spin; steady, fully priced",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
