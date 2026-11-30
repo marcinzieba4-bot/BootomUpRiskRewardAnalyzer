@@ -34446,7 +34446,10 @@ Controls and checks (before any outcome):
 - **Regression:** the 523 models of 2008-2017 rebuild byte-identical with the extended sheet and builder; the shared code is untouched
   but `retro/tools/firewall.py` (HON's plants gain the vintage's cloud text and online words, a named distribution and a later suspension)
   and the `taxonomy_eras.json` entries above.
-- **Firewall:** see below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 13 cutoffs above (the Q4 2017 print, the FY2017 vintage, the Bendix 8-K, the Garrett and Resideo ex-dates, the Q4 2018 print, the
+  FY2018 and FY2019 vintages, the 2020 suspension, the reinstated guide, the FY2020 vintage, the Nasdaq listing and 2022-01-01: 526 to
+  732 dates each, 2008-2017 included), 0 files changed and no planted text.
 
 Seen in the build (method behaviour, not tuned). The window holds nine to ten years of 2009-2021 days on the company's EPS, a median of
 15.9x rising to 17.6x:
