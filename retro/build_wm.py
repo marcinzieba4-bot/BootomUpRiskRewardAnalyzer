@@ -51,6 +51,20 @@ From 2014 (retro/README.md, "WM 2014-2017"; decided before any 2014-2017 model w
     the watch list, text only, on each 10-K's words on the interests in oil and gas producing properties and its greenhouse gas risk
     factor (the NEE rule; 'reserves_quote', 'ghg_quote'); no factor pair.
 
+From 2018 (retro/README.md, "WM 2018-2021"; decided before any 2018-2021 model was built or scored):
+  - four more vintages (the FY2017-FY2020 10-Ks; the FY2020 10-K's 2018-2020 from its statements); FY2017-FY2020 at the company's
+    adjusted figures from each Q4 release ($3.22, $4.20, $4.40, $4.03); the Q4 2020 print's full year is read on 2021-02-19;
+  - from the Q2 2018 release the revenue table's total company base is the year-ago revenues less divestitures on every quarter
+    ('yield_base_m'); the Q1 2018 release prints the yield only as a percentage of its related business, so the print carries that
+    headline and, from the Q1 2018 10-Q's date, the 10-Q's amount on its own base ('yield_later', the PEP and LLY later-figure rule);
+  - from the Q2 2020 release the outlooks give total revenue growth for the year in numbers ('guides' with 'rev_growth_guide'): the
+    latest range for the current year is BASE's forward revenue growth (method r2's revenue guide); FY2020 and FY2021 have no EPS guide,
+    so the last full year's EPS stands; the Q1 2020 suspension and the display-only outlooks are text ('guide_words_note');
+  - ENERGY_TRANSITION stays on the watch list on the FY2017 10-K's interests in oil and gas producing properties; from the FY2018 10-K
+    (which names only the 2017 sale) it is out of scope, the holder of no reserves (the TRGP and OKE reading), the greenhouse gas risk
+    factor quoted; EV (2020-01-01) and CRYPTO (2020-10-21) are out of scope, the 10-Ks' own cloud, e-commerce and electric vehicle words
+    quoted ('cloud_words', 'ecommerce_words', 'ev_quote'; text only).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open.
 
@@ -88,10 +102,12 @@ RULE_T_KEYS = {"yield": (0.1, False), "volume": (0.1, False), "revenue": (1, Fal
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct",
               "yield_pct", "vol_pct", "opm", "opm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note",
               "yield_note", "vol_note", "margin_note", "eps_note", "cash_note", "next_print", "source_title", "fy_actual",
-              "quarter_guide_note", "guide_words_note"}
+              "quarter_guide_note", "guide_words_note", "yield_later"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
 GUIDE_KEYS_NOTE = GUIDE_KEYS | {"eps_guide_note"}
 MARGIN_GUIDE_KEYS = {"fy", "published", "source", "doc", "op_margin_guide", "quote", "note"}
+REV_GUIDE_KEYS = {"fy", "published", "source", "doc", "rev_growth_guide", "quote", "note"}      # (WM 2018-2021)
+YIELD_LATER_KEYS = {"published", "source", "cd_yield_m", "yield_base_m", "divested_m", "yield_pct", "rows", "yield_note"}
 
 
 def fiscal_year_end(n):
@@ -145,7 +161,13 @@ def check_print(p):
             "opm": mg(r["oi_m"], r["rev_m"]), "opm_bp": round((mg(r["oi_m"], r["rev_m"]) - mg(r["oi_prior_m"], r["rev_prior_m"])) * 100, 1),
             "ptm": mg(r["pti_m"], r["rev_m"]), "ptm_bp": round((mg(r["pti_m"], r["rev_m"]) - mg(r["pti_prior_m"], r["rev_prior_m"])) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "diluted_shares_m": r["dil_sh_m"]}
-    if "cd_yield_m" in r:          # (WM 2010-2013) the collection and disposal yield over the year-ago quarter's total revenues
+    if r.get("yield_related_only"):  # (WM 2018-2021) a release printing the yield only on its related business (Q1 2018)
+        assert "cd_yield_m" not in r and r["yield_pct"] == r["cd_yield_related_pct"] and p.get("yield_later"), p["quarter"]
+        y = p["yield_later"]
+        assert set(y) == YIELD_LATER_KEYS and y["published"] > p["published"], (p["quarter"], "the later yield's encoding")
+        assert y["yield_base_m"] == r["rev_prior_m"] - y["divested_m"], (p["quarter"], "the later yield's base")
+        assert y["yield_pct"] == math.floor(round(y["cd_yield_m"] / y["yield_base_m"] * 1000, 9) + 0.5) / 10, p["quarter"]
+    elif "cd_yield_m" in r:        # (WM 2010-2013) the collection and disposal yield over the year-ago quarter's total revenues
         # (WM 2014-2017) over the release's own total company base where it leaves the divested businesses out ('yield_base_m')
         base = r.get("yield_base_m", r["rev_prior_m"])
         if "yield_base_m" in r:
@@ -174,12 +196,22 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
         assert set(g) in (GUIDE_KEYS, GUIDE_KEYS_NOTE), (g["doc"], "a guide field with no encoding yet; decide one first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) == MARGIN_GUIDE_KEYS, (g["doc"], "a non-EPS guide field with no encoding yet; decide one first")
+        assert set(g) in (MARGIN_GUIDE_KEYS, REV_GUIDE_KEYS), (g["doc"], "a non-EPS guide field with no encoding yet; decide one first")
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     for p in public:                                   # a print public on AS_OF must match its raw figures
         check_print(p)
+    # (WM 2018-2021) a yield a later filing gives for a print (the Q1 2018 10-Q's amount) replaces the print's headline from its date
+    for k, p in enumerate(public):
+        y = p.get("yield_later")
+        if y and y["published"] <= as_of:
+            p = copy.deepcopy(p)
+            p["yield_pct"], p["yield_note"] = y["yield_pct"], y["yield_note"]
+            p["raw"].update(cd_yield_m=y["cd_yield_m"], yield_base_m=y["yield_base_m"], divested_m=y["divested_m"],
+                            yield_pct=y["yield_pct"])
+            del p["raw"]["yield_related_only"]
+            public[k] = p
     h = vintages[-1]                                   # latest annual history public on AS_OF
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     # a Q4 print's full-year actuals extend the annual history from its release until the year's 10-K (the ACN rollover rule)
@@ -187,6 +219,8 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if not a or a["fy"] in reported(h):            # the 10-K vintage, once out, wins
             continue
+        if a["fy"] < max(reported(h)):                 # (WM 2018-2021) a year that has left the ten-year history stays out: only a
+            continue                                   # Q4 print ahead of the vintage extends it (the Q4 2007 print from the FY2017 10-K)
         y = str(a["fy"])
         h = copy.deepcopy(h)
         h["eps_normalized"][y] = a["eps"]
@@ -239,17 +273,26 @@ def build(as_of, facts, raw, spx, engine, out):
         how = None
         eps_label = f"{fy_e}: no EPS guide in numbers in scope yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
         guide_ids = []
-    fwd = [latest["sales_pct"]] * 2
-    fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide in numbers, {latest['quarter']} revenues as reported",
-                                        f"{latest['quarter'][:2]} revenues", latest["quarter"])
-    mgs = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    rgs = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy and "rev_growth_guide" in g]
+    rg = rgs[-1] if rgs else None
+    if rg:                     # (WM 2018-2021) a total revenue growth range for the year: method r2's revenue guide
+        fwd = list(rg["rev_growth_guide"])
+        fwd_label, fwd_short, fwd_period = (f"{fy_now} total revenue growth guide ({rg['doc']})", "revenue guide", fy_now)
+    else:
+        fwd = [latest["sales_pct"]] * 2
+        fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide in numbers, {latest['quarter']} revenues as reported",
+                                            f"{latest['quarter'][:2]} revenues", latest["quarter"])
+    mgs = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy and "op_margin_guide" in g]
     mg = mgs[-1] if mgs else None
     margin_guided = mg is not None
     fy_margin_base = mg["op_margin_guide"] if mg else h["prev_fy_op_margin"]
     eps_text = (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" + (f" ({eg['eps_guide_note']})" if eg.get("eps_guide_note")
                                                                                  else "")
                 if eg else "no EPS guide in numbers for the year yet")
-    guide_text = (f"{fy_now}: no revenue guide in numbers (BASE takes {latest['quarter']} revenue growth as reported); "
+    rev_text = (f"total revenue growth {rg['rev_growth_guide'][0]:+g}% to {rg['rev_growth_guide'][1]:+g}% guided ({rg['doc']}: "
+                f"'{rg['quote']}'; {rg['note']}); " if rg else
+                f"no revenue guide in numbers (BASE takes {latest['quarter']} revenue growth as reported); ")
+    guide_text = (f"{fy_now}: " + rev_text
                   + (f"income from operations {mg['op_margin_guide']:.1f}% of revenue guided ({mg['doc']}: '{mg['quote']}'), a step of "
                      f"{(mg['op_margin_guide'] - h['prev_fy_op_margin']) * 100:+.0f}bp on {h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%; "
                      if mg else "no margin guide in numbers; ") + eps_text)
@@ -259,6 +302,8 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text += f"; {latest['guide_words_note']}"
     if mg:
         guide_ids.append(mg["source"])
+    if rg:
+        guide_ids.append(rg["source"])
 
     # ── dividend: the latest quarterly rate a filing states ──
     divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
@@ -306,7 +351,9 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     keys = [k for _, k, _ in live]
     assert keys in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"], ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), (
+                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],               # (WM 2018-2021)
+                    ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), (
         as_of, "a live theme needs its scope reading for WM first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers solid waste"
@@ -314,7 +361,26 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("Landfills and collection routes carry most of the cash at priced-up yields; the bear needs\n"
                 "  volumes, recycling commodities and fuel to give way together.")
     why = h["why"]
-    if "ENERGY_TRANSITION" in keys:
+    if "ENERGY_TRANSITION" in keys and not h.get("reserves_quote"):
+        # (WM 2018-2021) from the FY2018 10-K no WM 10-K says it holds oil and gas producing properties (it sold certain of them in 2017),
+        # so ENERGY_TRANSITION is out of scope, the holder of no reserves (the TRGP and OKE reading); the greenhouse gas risk factor and the
+        # 10-Ks' own words on a live theme's subject are quoted, text only (cloud computing for its ERP system, e-commerce packaging in
+        # recycled cardboard demand, heavy-duty electric vehicles against its natural gas fleet); no WM 10-K names crypto
+        assert h.get("ghg_quote"), (as_of, "the vintage needs its greenhouse gas words")
+        own = {"CLOUD": h.get("cloud_words"), "ECOMMERCE": h.get("ecommerce_words"), "EV": h.get("ev_quote")}
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        tk = f"FY20{h['fy_label'][2:]} 10-K"
+        words = "; ".join(f"for {k} the {tk} says '{w}'" for k, w in own.items() if w)
+        sold = (f" (the {tk}: '{h['reserves_sold_quote']}')" if h.get("reserves_sold_quote") else "")
+        why += (f"; no disruption theme in the registry is live for a solid waste company on this date (of the live themes, {scopes}: "
+                "none names solid waste collection or disposal), so the watch list is empty: Waste Management sold certain oil and gas "
+                f"producing properties in 2017{sold} and no 10-K from FY2018 says it holds any, so ENERGY_TRANSITION is out of scope, the "
+                f"holder of no reserves (the TRGP and OKE reading), its risk factor reading '{h['ghg_quote']}'"
+                + (f"; {words}, a user's words, not exposure (text only)" if words else "")
+                + ("; no WM 10-K names cryptocurrency" if "CRYPTO" in keys else ""))
+        theme_summary = ("no theme in the registry is live for a solid waste company on this date (none of the live themes' scopes "
+                         "names solid waste; the oil and gas interests were sold in 2017)")
+    elif "ENERGY_TRANSITION" in keys:
         # (WM 2014-2017) ENERGY_TRANSITION is live from 2015-12-12 and scoped to oil, gas and coal reserves and refining; each FY2014-FY2016
         # 10-K says Waste Management holds interests in oil and gas producing properties, and its greenhouse gas risk factor puts the
         # theme on the watch list (the NEE rule: company-acknowledged, no market read). No factor pair is added, so only text changes
@@ -348,6 +414,9 @@ def build(as_of, facts, raw, spx, engine, out):
     cat3 = (f"(3) The {fy_now} outlook — adjusted EPS ${money(eps_now)} ({how})"
             + (f"; income from operations ~{mg['op_margin_guide']:.0f}% of revenue" if mg else "") + "; no revenue guide in numbers"
             if eg else f"(3) The {fy_now} outlook — no EPS range in numbers yet; FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
+    if rg:                     # (WM 2018-2021)
+        cat3 = cat3.replace("; no revenue guide in numbers", "") + (f"; total revenue growth {rg['rev_growth_guide'][0]:+g}% to "
+                                                                     f"{rg['rev_growth_guide'][1]:+g}% ({rg['doc']})")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -360,7 +429,9 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]]] + [public[i - 1]["source"]] + guide_ids
-           + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]])
+           + ([dividend_src] if dividend_src else []) + [listing[-1]["source"]]
+           + [x["yield_later"]["source"] for x in (latest, public[i - 1])                       # (WM 2018-2021) the later yield
+              if x.get("yield_later") and x["yield_later"]["published"] <= as_of])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
@@ -378,7 +449,7 @@ def build(as_of, facts, raw, spx, engine, out):
     activity = (f"Activity: {latest['sales_note']}; {latest['yield_note']}; {latest['vol_note']}; {latest['margin_note']}; "
                 f"{latest['cash_note']}; EPS {latest['eps_note']}")
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
-    fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
+    fy_rev_label = f"{fwd_label}, applied to the year" + ("" if rg else f" (no {fy_now} revenue guide)")
     franchise_q = (f"{latest['quarter'].split()[0]} yield {latest['yield_pct']:+.1f}%, volume {latest['vol_pct']:+.1f}%, operating margin "
                    f"{latest['opm']:.2f}% ({latest['opm_bp']:+.0f}bp)")
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
@@ -453,7 +524,7 @@ LATEST          = {R(LATEST)}
 PREV_SEG        = {R(prev_seg)}   # the previous print's base business yield
 EPP_TODAY_EPS   = {eps_now}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in numbers: the latest quarter's revenue growth as reported
+FWD_GUIDE       = {R(tuple(fwd))}   # {"the year's total revenue growth guide" if rg else "no revenue guide in numbers: the latest quarter's revenue growth as reported"}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # {margin_comment}

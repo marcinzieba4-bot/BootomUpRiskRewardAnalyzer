@@ -8,7 +8,7 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_wm.py's check that every print matches its raw
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived, each Q4 print's full-year EPS is
 raised by $0.10, each vintage's last-year EPS and revenue are raised, each EPS guide's range is raised by $0.10, the margin guide is
-raised by a point and each dividend is set to $0.99 a quarter.
+raised by a point, each revenue guide by 5 points, a print's later yield by a point, and each dividend is set to $0.99 a quarter.
 """
 import argparse
 import contextlib
@@ -78,9 +78,20 @@ for i, g in enumerate(facts0["eps_guides"]):
         cs.append((f"FY{g['fy']} EPS guide of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["eps_guides"][i].update(eps_guide=[x + 0.10 for x in f["eps_guides"][i]["eps_guide"]])))
 for i, g in enumerate(facts0["guides"]):
-    if inside(g):
+    if inside(g) and "op_margin_guide" in g:
         cs.append((f"FY{g['fy']} margin guide of {g['published']} ({g['doc']}), +1 point", g["published"],
                    lambda f, i=i: f["guides"][i].update(op_margin_guide=f["guides"][i]["op_margin_guide"] + 1.0)))
+    elif inside(g):            # (WM 2018-2021) a revenue growth guide, +5 points
+        cs.append((f"FY{g['fy']} revenue guide of {g['published']} ({g['doc']}), +5 points", g["published"],
+                   lambda f, i=i: f["guides"][i].update(rev_growth_guide=[x + 5.0 for x in f["guides"][i]["rev_growth_guide"]])))
+for i, p in enumerate(facts0["prints"]):    # (WM 2018-2021) a later filing's yield for a print (the Q1 2018 10-Q), +1 point
+    y = p.get("yield_later")
+    if y and a.frm <= y["published"] <= a.to:
+        def bump_y(f, i=i):
+            yl = f["prints"][i]["yield_later"]
+            yl["cd_yield_m"] = round(yl["cd_yield_m"] + yl["yield_base_m"] / 100, 6)
+            yl["yield_pct"] = round(yl["yield_pct"] + 1.0, 1)
+        cs.append((f"{p['quarter']} print's later yield ({y['source']}), +1 point", y["published"], bump_y))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
