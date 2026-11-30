@@ -54,3 +54,37 @@ hypotheses to test on other tickers or periods.
   forbids folding back.
 - A signal that scores BEAR on every date (the transaction margin, compressed 300-450bp a quarter against thresholds from three falling
   years) carried no information about the outcome in this period.
+
+## 2018-2021 (209 dates, 2018-01-05 to 2021-12-31; HINDSIGHT, computed 2026-11-30 after the build, the README section, the controls and the firewall were committed)
+
+Every date has its 1-, 2- and 3-year horizons (benchmark SPY, total returns; "beat" = excess over SPY above 0; the 2-year call check is
+`retro_tool outcome`'s: CHEAP should clear the hurdle and beat SPY, RICH should miss both).
+
+| Class | Dates | 1y total / excess (median), beat | 2y total / excess (median), beat | 3y total / excess (median), beat | 2y call hit |
+|---|---|---|---|---|---|
+| CHEAP | 10 | +41.8% / +29.5pp, 10 of 10 | +37.5% / +28.4pp, 8 of 10 | +237.0% / +175.3pp, 8 of 10 | 9 of 10 |
+| FAIR | 40 | +38.4% / +30.1pp, 34 of 40 | +86.2% / +70.2pp, 33 of 40 | -10.6% / -45.6pp, 17 of 40 | 0 of 40 |
+| RICH | 159 | +23.6% / +6.1pp, 95 of 159 | -44.5% / -67.0pp, 68 of 159 | -56.6% / -92.2pp, 31 of 159 | 91 of 159 |
+
+By year the RICH call is two different stories:
+- **2018-2019 (RICH 63, FAIR 33, CHEAP 8): the call was early.** Every 2018 and 2019 date, of every class, beat SPY over two years
+  (2-year excess medians +70pp to +100pp; the 2-year scenario landing XBULL on 79 of 96): the stock ran from about $75-120 to $250-300 into
+  2020-2021 on the pandemic's digital payments volume, which no 2018-2019 filing could guide. Over three years the 2019 dates (horizons in
+  2022) turn negative (-51pp FAIR, -60pp RICH), so RICH in 2019 was wrong at two years and right at three.
+- **2020-2021 (RICH 96, FAIR 7, CHEAP 2): the call was right.** RICH from 2020-04-09 to 2021-11-19 at 53-93x the GAAP guide: 1-year medians
+  +67% for the 2020 dates, then 2-year -51% (2020) and -75% (2021) and 3-year -61% and -75%; the 2-year call hit on 91 of 96 RICH dates,
+  landing at BEAR on 83. The six FAIR dates of late 2021 (51-53x, Ratio B under 0.6, legacy BUY) fell 54-68% over one to three years: the
+  window median of 46.6-46.8x, built from the stock's own rising history, made 52x look fair.
+- **The ten CHEAP dates** (2018-02-09, 2018-03-23 to 2018-05-04, 2020-03-20, 2020-04-03) beat SPY at one year on all ten; the two 2020
+  dates were bought near the March 2020 low and gave the gain back by their 2-year horizon.
+- Legacy tiers: AVOID (119) is the tier that worked at two and three years (2-year excess median -74pp); BUY (16, mostly late 2021) did not
+  (-61.5pp at two years).
+
+Hypotheses (to test elsewhere, never to fold back here):
+- A P/E window drawn only from a young stock's own listing years inherits that stock's re-rating: here the median rose from 34.5x to 46.8x,
+  so "FAIR" in late 2021 sat at a multiple the window had only recently learned. A minimum window length (or a reference band beyond the
+  stock's own years) may matter more for new listings than for the decade-long series.
+- The RICH call measured at two years can be wrong for the reason the 2018-2019 dates were (a demand shock the filings could not guide)
+  and still be right at three; horizon choice matters most for high-multiple growth stocks.
+- Treating strategic investment gains as recurring, and the 2020 withdrawal as no guide, barely mattered (6 and 0 classes): the
+  non-GAAP reading (126 classes) is the call that decides PYPL's classes, as in 2016-2017.
