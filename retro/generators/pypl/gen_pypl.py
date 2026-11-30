@@ -190,7 +190,7 @@ v0 = {"published": f10_day, "source": "PY1", "kind": "Form 10", "fy_label": "For
       "op_margin": {str(y): round(opi[i] / sel[i] * 100, 2) for y, i in f10_years.items()},
       "normalization": "the Form 10 prints no historical EPS (combined statements); its 2014 per-share figure is pro forma, unused",
       "revenue_note": "net revenues, the Form 10's selected combined data (PayPal as part of eBay Inc., as published)",
-      "shares_note": "no share count before the separation: the pre-separation EPS figures use the shares distributed on 2015-07-17",
+      "shares_note": "no share count: the Form 10's statements are combined (PayPal as part of eBay Inc.), with no shares of its own",
       "business_quote": quote(F10, "PayPal is a leading technology platform company that enables digital and mobile payments on behalf of "
                                    "consumers and merchants worldwide."),
       "competition_quote": quote(F10, "Substantial and increasingly intense competition worldwide in the global payments industry may harm "
