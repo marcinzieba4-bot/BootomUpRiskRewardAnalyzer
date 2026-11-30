@@ -195,3 +195,48 @@ RICH and AVOID (no CHEAP or FAIR date to compare against inside the batch).
 - The largest sensitivity (2013-2016 at GAAP, 48 dates of 2017 to FAIR) would have moved dates that then lagged SPY by about 16pp over
   two years: the adjusted reading's RICH fits those labels better here, which is no reason to change the rule (rule 3 of the README).
 - Never fold these into the UPS archive or any other ticker's models.
+
+# UPS 2018-2021 (hindsight, labels never inputs)
+
+Written after the build, the validation outputs, the README section and the firewall were committed and pushed; these outcomes were
+computed only then (`retro_tool outcome`, total return with dividends against SPY, 15%/yr hurdle). Nothing here feeds any model. 209
+dates: CHEAP 128, RICH 43, FAIR 38. Tables: `python3 retro/generators/ups/findings_tables.py 2018,2019,2020,2021`.
+
+| Year | Dates | 1y total (median) | 1y vs SPY (median) | 2y total | 2y vs SPY | 2y beat hurdle | 3y total | 3y vs SPY |
+|---|---|---|---|---|---|---|---|---|
+| 2018 | 52 | +3.4% | -5.4pp | +10.3% | -5.2pp | 21 of 52 | +76.5% | +15.9pp |
+| 2019 | 52 | +19.5% | +4.8pp | +75.6% | +19.7pp | 52 of 52 | +83.6% | +37.1pp |
+| 2020 | 53 | +47.7% | +21.6pp | +69.1% | +38.2pp | 33 of 53 | +66.5% | +25.5pp |
+| 2021 | 52 | -4.1% | +4.7pp | -7.5% | -11.7pp | 0 of 52 | -23.1% | -53.2pp |
+
+| Class | Dates | Median 2y total | Cleared the hurdle | Beat SPY over 2y | 2y call held |
+|---|---|---|---|---|---|
+| CHEAP | 128 | +68.2% | 92 | 102 | 102 |
+| RICH | 43 | +4.6% | 2 | 18 | 25 |
+| FAIR | 38 | -0.2% | 12 | 16 | 25 |
+
+- The 2y call check holds on **152 of 209** dates. The classes are ordered as the method intends across the batch (CHEAP well above RICH
+  and FAIR), but not inside every year:
+  - **2018:** the 25 CHEAP dates of 2018-02-02 to 2018-07-20 (FY18E $7.20 at 14-17x) returned -15% to +16% over two years (0 cleared the
+    hurdle, 1 beat SPY: the 2019 trough came inside their window), while the 14 FAIR dates of 2018-07-26 to 2018-11-30 returned +6% to +59%
+    (12 cleared). The 4 RICH dates of January 2018 (FY17E at 21-22x) fell 3-8%.
+  - **2019:** all 52 CHEAP dates cleared the hurdle (+51% to +140%), their second year being 2020-2021's e-commerce surge.
+  - **2020:** the 31 CHEAP dates to 2020-07-31 all cleared (+43% to +144%); the 22 RICH dates from 2020-08-07 (FY19's $7.53 after the
+    withdrawal, at 19-23x) returned -3% to +37% (2 cleared, 14 beat SPY): the stock kept rising for a year after the class turned RICH.
+  - **2021:** no date cleared the hurdle at 2y or 3y. RICH (17) returned -31% to +24% (median about -15%), FAIR (24) -20% to +15%, CHEAP
+    (11, February-April and October) -9% to +26% (8 beat SPY over 2y).
+- Scenario landing at 2y: BASE 72, BULL 70, BEAR 52, XBULL 15.
+- `retro_tool` records a profile drift on every date: CYCLICAL, risk 2 then; today's (2026) profile reads DURABLE, risk 3. That profile
+  is a 2026 analysis and was not opened for the build.
+
+## What the labels suggest (hypotheses only)
+
+- The 2021 guided margin step lifted BASE to +31-35%/yr on dates that then lagged: without the step 14 FAIR dates of late 2021 would have
+  been RICH, which fits the labels better there (median about -9% over 2y). This is one year of one ticker, and the step is method r2's
+  rule for any fiscal-year margin target; it is no reason to change the rule (rule 3 of the README).
+- The 2018 CHEAP dates that lagged were also the 51 dates the "no EPS guide" sensitivity moves (the guide midpoint $7.20 against FY17's
+  $6.01 is the difference between CHEAP and FAIR or RICH): the guide's jump on the Tax Act year did not translate into returns within two
+  years. A hypothesis about guides that embed a tax-rate change, to test on other tickers' 2018 dates, never to fold back.
+- After the 2020 withdrawal the last full year's EPS anchored the class while the price ran ahead of it; the RICH call was early by about a
+  year, then right in 2021. Labels, not inputs.
+- Never fold these into the UPS archive or any other ticker's models.
