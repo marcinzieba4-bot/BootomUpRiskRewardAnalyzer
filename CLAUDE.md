@@ -1063,7 +1063,7 @@ touching either directory.
   "Madison Fire" join the anachronism list; the last date is 2026-11-27; CHEAP 152, RICH 101, FAIR 3 of 256 dates; the adjusted EPS
   guides move 41 classes, the continuing figures from the spin date 26, the signals at BEAR 22; built in a new session without opening
   the 2008-2021 outcomes or findings (retro/README.md, "MMM 2022-2026").
-  PYPL (PayPal Holdings, Inc., NASDAQ: PYPL, CIK 1633917), the forty-seventh ticker, sits in `staging/retrospective/PYPL` (2016-01-29 to 2017-12-29 so far), a full-data batch:
+  PYPL (PayPal Holdings, Inc., NASDAQ: PYPL, CIK 1633917), the forty-seventh ticker, sits in `staging/retrospective/PYPL` (2016-01-29 to 2026-11-27 so far), a full-data batch:
   the stock traded regular way from its 2015-07-20 separation from eBay (Yahoo's when-issued days from 2015-07-06 unread), and eBay's
   prices or PayPal's figures as part of eBay are never substituted (the CTVA and KMI rule), so `retro/build_pypl.py`'s gate refuses
   every weekly date of 2008-01-04 to 2016-01-22 (421) with its reason (`staging/retrospective/PYPL/GATE.md`): 394 have no PYPL share,
