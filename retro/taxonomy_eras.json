@@ -2657,6 +2657,30 @@
     "note": "a PayPal acquisition of 2021 (PYPL 2018-2021); the first filing that names it among the batch's downloads (every 8-K and 10-K of 2017-12 to 2022-02 and the Q1 2020 10-Q, searched): the Q3 2021 earnings release, the 8-K 0001633917-21-000167 filed 2021-11-08; 10-Qs otherwise not searched"
    },
    {
+    "term": "Fastlane",
+    "first_seen": "2025-02-25",
+    "approx": true,
+    "note": "a PayPal guest checkout product (PYPL 2022-2026); the first filing that names it among the batch downloads (every 8-K and 10-K of 2021-12 to 2026-11, searched): the Investor Day 8-K 0001193125-25-034283 filed 2025-02-25; 10-Qs not searched"
+   },
+   {
+    "term": "PayPal Open",
+    "first_seen": "2025-02-25",
+    "approx": true,
+    "note": "a PayPal merchant platform (PYPL 2022-2026); the first filing that names it among the batch downloads (every 8-K and 10-K of 2021-12 to 2026-11, searched): the Investor Day 8-K 0001193125-25-034283 filed 2025-02-25; 10-Qs not searched"
+   },
+   {
+    "term": "PayPal World",
+    "first_seen": "2025-07-29",
+    "approx": true,
+    "note": "a PayPal cross-wallet interoperability platform (PYPL 2022-2026); the first filing that names it among the batch downloads (every 8-K and 10-K of 2021-12 to 2026-11, searched): the Q2 2025 earnings release, the 8-K 0001633917-25-000158 filed 2025-07-29; 10-Qs not searched"
+   },
+   {
+    "term": "agentic commerce",
+    "first_seen": "2025-07-29",
+    "approx": true,
+    "note": "a later commerce term in PayPal's filings (PYPL 2022-2026); the first filing that names it among the batch downloads (every 8-K and 10-K of 2021-12 to 2026-11, searched): the Q2 2025 earnings release, the 8-K 0001633917-25-000158 filed 2025-07-29; 10-Qs not searched"
+   },
+   {
     "term": "Honeywell Accelerator",
     "first_seen": "2022-07-28",
     "approx": true,
