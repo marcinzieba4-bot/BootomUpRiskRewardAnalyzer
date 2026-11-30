@@ -37786,6 +37786,141 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/META/FINDINGS.md`: hypotheses, never inputs.
 
+### META 2014-2017
+
+The owner asked for 2014-2017 ("same rules as before"). The code is the coordinator's newest branch (`claude/determined-ramanujan-cxdmz3`
+at 67555080, META 2012-2013 merged with 47 other tickers); this batch was built in a new session without opening the 2012-2013 outcomes
+or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files), and any META or FB profile in `data/business_profiles.json` and
+`scripts/quality_classify.py` stayed a 2026 analysis, never an input. Method r2, the META builder and engine and the frozen rule-T
+thresholds are unchanged in substance; the new code is `retro/generators/meta/gen_meta_1417.py` (it appends to the 2012-2013 sheet and
+asserts every earlier fact unchanged, the TRGP and WM pattern) and `retro/generators/meta/sens_meta_1417.py`.
+
+```bash
+python3 retro/tools/edgar.py index 1326801 <dir>
+python3 retro/tools/edgar.py fetch 1326801 <dir> --from 2014-01-01 --to 2017-12-31 --forms 8-K 10-Q 10-K 8-K/A 10-K/A
+python3 -I retro/generators/meta/gen_meta_1417.py --filings <dir> --facts-in <the 2012-2013 sheet>   # -> retro/facts/META.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_meta_1417.json        # 463/463
+python3 retro/build_meta.py --weekly 2014-01-01 2017-12-29               # 209 dates, 2014-01-03 .. 2017-12-29
+for d in staging/retrospective/META/201[4-7]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+for c in 2014-01-30 2014-02-03 2014-04-24 2014-07-24 2014-10-29 2015-01-29 2015-01-30 2015-04-23 2015-07-30 2015-11-05 2016-01-28 \
+         2016-01-29 2016-04-28 2016-07-28 2016-11-03 2016-11-21 2017-02-02 2017-02-03 2017-05-04 2017-07-27 2017-11-02 2018-01-01; do
+  python3 retro/tools/firewall.py $c META; done
+python3 retro/tools/controls.py META 2014-01-01 2017-12-31
+python3 retro/generators/meta/sens_meta_1417.py <scratch>               # how far each call moves the classes (no outcome read)
+```
+
+**Data.** On 2026-11-30 `www.sec.gov` and `data.sec.gov` again served every document to a generic client name with no contact address
+(`edgar.py`'s default User-Agent; never the owner's email), so this is a full-data batch. Read, by the session's model directly with no
+delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K exhibit 99.1: statements of income, balance sheets,
+cash flows, the user metrics, the advertising line, the non-GAAP reconciliation), the FY2013-FY2016 10-Ks (selected data, statements of
+income, the EPS line, revenue by source, the free cash flow reconciliation, business, risk factors, MD&A, Item 5), the twelve 10-Qs of
+Q1 2014 to Q3 2017 (each quarter's revenue and diluted EPS asserted equal to its release) and every other 8-K, 8-K/A and 10-K/A of the
+period by its items (listed in the sheet's `adds_nothing`; the generator asserts that no filing of those forms in the period is left
+unread). Nothing accepted after 2017-12-31 is read. Every raw figure is read from its labelled row (kept in the fact), every rate and
+margin is computed, and every quotation is asserted in its own filing: 463 strings, 463/463 with `verbatim.py`. Sources `META9`-`META29`.
+Decided on 2026-11-30, before any META 2014-2017 model was built or any outcome computed:
+
+- **Dates.** 209 weekly dates, 2014-01-03 to 2017-12-29; none is refused. Yahoo's META series still records no split or distribution,
+  so every close is the close as traded ($54.56 on 2014-01-03, $176.46 on 2017-12-29). The Class C stock dividend the board proposed with
+  the Q1 2016 release (8-K of 2016-04-27, Item 8.01) was never paid: the 8-K of 2017-09-22 withdraws it, so nothing is encoded. The models
+  keep printing Facebook, Inc., NASDAQ: FB (no name, symbol or listing change in the period).
+- **Release timing.** Every earnings 8-K was accepted after the close (16:03-16:28 ET) with the call "at 2 p.m. PT / 5 p.m. ET today",
+  so each print counts from the next trading day (2014-01-30 for Q4 2013 ... 2017-11-02 for Q3 2017) and the week's date is the trading
+  day after that. The 10-Ks: FY2013 2014-02-03, FY2014 2015-01-30, FY2015 2016-01-29, FY2016 2017-02-03 (each accepted after the close).
+  From the Q3 2014 release the statements print the current column first; the generator reads each header's years (and the balance
+  sheet's dates) and asserts the order.
+- **EPS: GAAP diluted EPS attributable to Class A and Class B common stockholders, each year kept:** FY13 $0.60, FY14 $1.10, FY15
+  $1.29, FY16 $3.49, each from its Q4 release (extending the history until its 10-K) and then from the 10-K (asserted equal; no 10-K
+  restates an earlier year's EPS, revenue or shares). No release or 10-K lists a one-off: the non-GAAP figures remove share-based
+  compensation, the related payroll tax, the amortization of intangible assets (from 2014) and their tax effects, which the releases
+  themselves call "recurring and will be reflected in our financial results for the foreseeable future" (quoted in each Q4 print's
+  note). FY2012 stays excluded and its days stay out of the window ("ex-FY12"); the history keeps FY2009-FY2011 from the S-1/A as
+  carried by each 10-K (FY2013's 10-K reports 2009-2013; later 10-Ks five years, earlier years carried, as the 2012-2013 batch did).
+  FY2016 carries the early adoption of ASU 2016-09 (excess tax benefits in the provision), and the 2017 releases print the year-ago 2016
+  quarters restated for it: both as published (the year-ago columns as each release prints them).
+- **No guide in any filing** (the releases carry no outlook; the 10-Ks' "We expect that our user growth and revenue growth rates will
+  decline over time ..." is display only), so the last full year's EPS stands on every date (FY13's $0.60 from 2014-01-31, FY14's $1.10
+  from 2015-01-30, FY15's $1.29 from 2016-01-29, FY16's $3.49 from 2017-02-03), and BASE is the latest quarter's revenue growth (+38.9% to
+  +71.6%) plus the net buyback of the history's diluted shares (the WhatsApp and Oculus shares in as published).
+- **Acquisitions as published.** WhatsApp (agreed 2014-02-19, closed 2014-10-06) and Oculus are in the figures as the releases publish
+  them; the 8-K/A of 2014-10-28 (WhatsApp's financial statements and pro forma information) is unused (the pro forma rule).
+- **No dividend; the first repurchase program is text only.** The 8-K of 2016-11-18 (accepted after the close, so 2016-11-21) authorizes
+  up to $6.0 billion of Class A repurchases from the first quarter of 2017; it is a new `buyback_programs` field, shown in the capital
+  return line from its date (2016-11-25 to 2017-01-27, while the latest vintage predates it), then the FY2016 10-K's words, then each 2017
+  release's repurchases from its statement of cash flows ($228M, $150M, $640M). It feeds no field; repurchases reach BASE only through the
+  history's diluted shares. Its "first quarter of 2017" makes 6 models (2016-11-25 to 2016-12-30) carry a false calendar-year warning in
+  `retro_tool run`: the year is the 8-K's own words, public by then.
+- **Signals and rule T unchanged** (the frozen thresholds from the S-1/A's years). Each print's values are the release's against the
+  year-ago quarter it prints. The releases stop giving mobile MAUs from Q1 2017 and the FY2015 and FY2016 10-Ks no longer carry the
+  mobile substitution risk factor; two text lines follow the facts (the catalyst line and the key-trigger tail), no input changes.
+- **Durability: DURABLE, risk 2.** No 10-K of the period calls the business cyclical; each names a season ("Advertising spending is
+  traditionally seasonally strong in the fourth quarter of each year."). The "why" quotes each 10-K's mission, revenue, user-retention,
+  competition and (FY2013, FY2014) mobile sentences.
+- **Live themes.** ECOMMERCE (from 2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) join OFFSHORE and CLOUD; each
+  is read as out of scope, as their registered scopes name physical retail, linear TV and pay-TV bundles, and fossil reserves, not a
+  social network or online advertising, and no FY2013-FY2016 10-K names the cloud, e-commerce, streaming, cord-cutting, climate,
+  greenhouse gases or oil (asserted in the generator). From the FY2013 10-K the "why" says "no Facebook 10-K names the cloud ..." rather
+  than "no Facebook filing": the WhatsApp merger agreement (exhibit 2.1 to the Q1 2014 10-Q) mentions "cloud computing services" in a
+  contract representation. The watch list stays empty.
+- **A text fix in the 2012-2013 range.** The builder named the outlook words' document from the year a Q4 print extends the history to,
+  so the 2013-02-01 model attributed the S-1/A's words to "the FY2012 10-K", one trading day before that 10-K (2013-02-04). The document
+  is now the vintage's own; only that model's guide line (and its report) changes; the 85 other 2012-2013 models rebuild byte-identical.
+- **Anachronism list:** Cambridge Analytica (2018-04-17) and Libra Association (2019-07-25), each the earliest EDGAR full-text hit under
+  Facebook's CIK (approx); no model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates** (and on the corrected 2013-02-01), with the 6 false calendar-year warnings above.
+- **Controls** (`controls.py META 2014-01-01 2017-12-31`): 24 controls, 21 change dates only from their publication (each print's quarter
+  EPS, the Q4 2013 full-year revenue, each 10-K vintage's latest EPS), 0 change an earlier date; 3 are inert by design: the Q4 2014, Q4
+  2015 and Q4 2016 full-year revenue, as each 10-K is public on the same weekly date as the print's first one and replaces the print's
+  year.
+- **Scans:** `leak_scan.py --from 2014-01-01` finds 2 hits in 88,592 (model, later token) pairs, both coincidences read and cleared:
+  2014-06-06's 52-week low close, $23.29 (2013-06-07), equals Q2 2016's cash, $23.29B; 2014-12-19's P/E 75th percentile, 114.1x, equals
+  Q1 2017's gross-margin change, +114.1bp. `forward_refs.py` finds 0 forward references in 42 facts; `selftext.py` 0 misses in 537 tokens
+  against the 77 filings of 2012-2017 (with only the 2014-2017 filings present it listed 10 tokens carried from 2012-2013 filings,
+  all found once those were downloaded).
+- **Firewall** (run after the build was committed, before any outcome): passes at the 22 cutoffs above (every print, vintage and
+  program date of the range and 2018-01-01), 0 files changed and no planted text (90 to 295 dates each). New planted facts: a later
+  repurchase program, a print without mobile user counts and a planted "why".
+- **Regression:** the shared code changes are META entries in `firewall.py` and two anachronism terms; no other builder, engine or fact
+  sheet is touched.
+
+Seen in the build (method behaviour, not tuned):
+- **FAIR on 115 dates, CHEAP on 58, RICH on 36; legacy tier BUY on 204, ACCUMULATE on 5.** By year: 2014 FAIR 40, CHEAP 9, RICH 3; 2015
+  RICH 31, FAIR 22; 2016 FAIR 49, RICH 2, CHEAP 1; 2017 CHEAP 48, FAIR 4.
+- **The multiple is the last full year's, measured against a window that starts in 2013.** On the year just reported the stock traded
+  at 95-135x in 2014 (FY13's $0.60), 68-131x in 2015, 79-102x in 2016 and 38-103x in 2017 (FY16's $3.49, after the FY2016 print nearly
+  tripled EPS); the window's median ran 52-92x, and the price sat at the 63rd-100th percentile of its own window on every date to the
+  FY2016 10-K, then from the 26th.
+- **BULL and XBULL stay the hypergrowth:** the FY2009-FY2016 EPS CAGR and the best two-year run (the pre-IPO years in), so Ratio B is
+  low and the tier BUY on almost every date, whatever the class.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline by
+`retro/generators/meta/sens_meta_1417.py`; no outcome consulted):
+- FY2012 kept at GAAP $0.01 (its days back in the window): 128 classes (88 FAIR to CHEAP, 23 RICH to FAIR, 13 RICH to CHEAP, 4 FAIR to
+  RICH, 2014-01-03 to 2017-01-20) and 59 tiers, the batch's largest call;
+- FY2012 at the company's non-GAAP $0.53: 60 classes (50 FAIR to RICH, 10 CHEAP to FAIR, to 2016-02-12), 14 tiers;
+- every signal at its BEAR value: 124 classes (114 FAIR to RICH, 10 CHEAP to RICH), no tier; at its XBULL value: 139 (103 FAIR to CHEAP,
+  33 RICH to CHEAP, 3 RICH to FAIR), no tier: the frozen rule-T bands (a start-up's growth) keep revenue and MAU growth at BEAR, so the
+  class rests on the other signals and the multiple;
+- BASE without the net share issuance: 41 classes (24 FAIR to CHEAP, 17 RICH to FAIR, 2014-02-07 to 2016-07-15), 5 tiers;
+- the S-1/A's pre-IPO years out of the EPS history: 17 classes (11 FAIR to RICH, 5 RICH to FAIR, 1 CHEAP to FAIR), 26 tiers;
+- rule T without the start-up year's change: 8 classes (7 FAIR to RICH, 1 CHEAP to FAIR), no tier;
+- a five-year P/E window: none (the window, which starts on 2013-01-02 once FY2012 leaves it, is under five years on every date).
+
+
+Judgement calls that could carry hindsight:
+- the FY2013-FY2016 years kept at GAAP: no filing lists a one-off, and the company calls its non-GAAP exclusions recurring;
+- FY2012 still excluded (128 classes if kept at GAAP, 60 at the non-GAAP figure), and the S-1/A's pre-IPO years still in the
+  history (17 classes; the 2012-2013 batch's calls, carried);
+- the frozen signals, chosen by a builder who knows what Facebook became (monthly active user growth in the receivables gap's place);
+- ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope (no 10-K names them; a builder who knows Facebook's later video and
+  shopping products could read STREAMING or ECOMMERCE otherwise);
+- the first repurchase program as text only, the WhatsApp and Oculus shares read as dilution in BASE, as published (41 classes);
+- the ASU 2016-09 adoption in FY2016 and the restated 2016 year-ago quarters, as published.
+
+The hindsight results are in `staging/retrospective/META/FINDINGS.md`, "2014-2017": hypotheses, never inputs.
+
 ## AXP (American Express Company): the forty-eighth ticker, in staging, 2008-2009
 
 The AXP series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

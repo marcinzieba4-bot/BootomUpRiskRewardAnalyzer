@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2026-11-27 so far), WM (2008-01-04 to 2026-11-27 so far), WFC (2008-01-04 to 2013-12-31 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-11-27 so far), AXP (2008-01-04 to 2013-12-31 so far), META (from its 2012 listing: 2012-05-18 to 2013-12-31 so far), NFLX (2008-01-04 to 2013-12-31 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2026-11-27 so far), WM (2008-01-04 to 2026-11-27 so far), WFC (2008-01-04 to 2013-12-31 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-11-27 so far), AXP (2008-01-04 to 2013-12-31 so far), META (from its 2012 listing: 2012-05-18 to 2017-12-29 so far), NFLX (2008-01-04 to 2013-12-31 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM", "WFC", "PYPL", "AXP", "META", "NFLX"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -1129,7 +1129,7 @@ touching either directory.
   notes, the 2021 notes and the conversion are balance text; DURABLE, CLOUD out of scope on the 10-Ks' own AWS words (text only), STREAMING
   not live; CHEAP 64, FAIR 22, RICH 123 of 209 dates (RICH on all 50 of 2013 on FY12's $0.29); the signals at BEAR move 36 classes, no
   EPS guide in 2010 16; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "NFLX 2010-2013").
-  META (Facebook, Inc., NASDAQ: FB, CIK 1326801), the forty-ninth ticker, from its 2012-05-18 listing (2012-05-18 to 2013-12-31 so far),
+  META (Facebook, Inc., NASDAQ: FB, CIK 1326801), the forty-ninth ticker, from its 2012-05-18 listing (2012-05-18 to 2017-12-29 so far),
   a full-data batch: META is the series key and Yahoo's symbol, the models print Facebook, Inc. and FB (`LISTED_SYMBOL`, the BKR
   encoding); every weekly date before the listing (228, 2008-01-04 to 2012-05-11) is refused, no pre-IPO price standing in (the CTVA and
   KMI rule), and from the listing none is refused (86 built). EPS is GAAP diluted EPS attributable to Class A and Class B common
@@ -1143,7 +1143,18 @@ touching either directory.
   GOOG's with monthly active user growth where GOOG has its receivables gap, under rule T over the S-1/A's 2007-2011 (start-up years in)
   and its two MAU growth rates; DURABLE (a season, not a cycle), CLOUD out of scope; WhatsApp, Oculus, Reality Labs and Meta Platforms join
   the anachronism list; CHEAP 66, FAIR 20 of 86 dates, BUY on all; FY2012 kept at GAAP moves 39 classes, the signals at BEAR 28
-  (retro/README.md, "META").
+  (retro/README.md, "META"). From 2014 (a full-data batch, `gen_meta_1417.py` appending to the 2012-2013 sheet, every earlier fact
+  asserted unchanged): 209 dates to 2017-12-29, none refused; FY13 $0.60, FY14 $1.10, FY15 $1.29 and FY16 $3.49 are GAAP and kept (no
+  filing lists a one-off; the releases call their non-GAAP exclusions recurring), each Q4 print's year extending the history until its
+  10-K, FY2012 still excluded ("ex-FY12"); still no guide, dividend, split or name change (the 2016 Class C stock dividend was proposed
+  and withdrawn, never paid); the 8-K of 2016-11-18's $6.0 billion repurchase program is text only (`buyback_programs`, new; 6 false
+  calendar-year warnings on its "first quarter of 2017"), the 2017 repurchases reaching BASE through the diluted shares; WhatsApp and
+  Oculus as published, the 8-K/A's pro forma unused; ASU 2016-09 (FY2016) and the restated 2016 year-ago quarters as published;
+  ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope (no FY2013-FY2016 10-K names the cloud, e-commerce, streaming, climate or
+  oil); a text fix names the outlook words' own document (the 2013-02-01 model had named the FY2012 10-K a day early); Cambridge
+  Analytica and Libra Association join the anachronism list; FAIR 115, CHEAP 58, RICH 36, BUY on 204 of 209; FY2012 kept at GAAP moves
+  128 classes, the signals at XBULL 139 and at BEAR 124; built in a new session without opening the 2012-2013 outcomes or findings
+  (retro/README.md, "META 2014-2017").
   AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2009-12-31 so far), a full-data batch:
   EPS is GAAP diluted EPS from continuing operations before accounting changes, each year from the latest filing that reports it (1997-2000
   the consolidated company with Ameriprise as first reported, 2001 on from continuing operations, a seam as published; no filing prints a

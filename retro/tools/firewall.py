@@ -242,7 +242,7 @@ sheet with those lists gets, too); WFC: the JPM plants (a print whose revenue, c
 gaps, pre-tax margin, EPS, Tier 1 ratio, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage or Q4 print before CUTOFF, a later Q4 print whose full-year actuals exclude its own year and restate every year, a later
 restatement of the last print before CUTOFF, a later outlook read as no guide, and a later vintage excluding a year with planted texts, a planted
-'why', figures, kind and window start), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
+'why', figures, kind and window start), then (META 2014-2017) a later repurchase program, no mobile user counts and a planted why, all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
@@ -1369,6 +1369,11 @@ try:
                  outlook_words="PLANTED", kind="CYCLICAL", fy_label="FY99")
         v["revenue_usd_b"] = {**v["revenue_usd_b"], "2098": 0.01}
         v["diluted_shares_m"] = {**v["diluted_shares_m"], "2098": 1.0}
+        # (META 2014-2017) a later repurchase program (the 8-K of 2016-11-18's encoding), the planted print without mobile user counts
+        # and a planted why with no mobile substitution words
+        f["buyback_programs"] = list(f.get("buyback_programs", [])) + [{"published": later, "source": "META1", "quote": "PLANTED"}]
+        last["mobile_reported"] = False
+        v["why"] = "PLANTED"
     if TICKER == "JPM":    # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later 10-Q restatement of the last
                            # print before CUTOFF with absurd figures (a real one public before CUTOFF stays), and a later vintage

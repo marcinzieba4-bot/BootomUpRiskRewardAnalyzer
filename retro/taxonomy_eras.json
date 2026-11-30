@@ -2807,6 +2807,18 @@
     "first_seen": "2009-07-22",
     "approx": false,
     "note": "the later name of the combined brokerage (WFC): first in the filings read for WFC 2008-2009 in the Q2 2009 release, 8-K 0000950123-09-024143, accepted 2009-07-22 08:01 ET (before the open); no earlier filing read names it (the 9.01-only 8-Ks were not read)"
+   },
+   {
+    "term": "Cambridge Analytica",
+    "first_seen": "2018-04-17",
+    "approx": true,
+    "note": "the data firm at the centre of Facebook's 2018 user-data controversy (META 2014-2017); earliest hit of EDGAR full-text search for filings under CIK 1326801 (from 2001), first page of results: a shareholder's PX14A6G filed 2018-04-17; not read beyond the search result; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Libra Association",
+    "first_seen": "2019-07-25",
+    "approx": true,
+    "note": "the digital-currency association Facebook joined in 2019 (META 2014-2017); earliest hit of EDGAR full-text search for filings under CIK 1326801 (from 2001), first page of results: the 10-Q 0001326801-19-000055 filed 2019-07-25; not read beyond the search result; no model of any ticker contains the phrase"
    }
   ]
  }

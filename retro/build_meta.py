@@ -29,6 +29,15 @@ taxonomy_eras.json is live for a social network and advertising company on these
 2012-10-30 to public cloud displacing on-premise IT), so the builder refuses events, guides, dividends, listings, company names and
 splits until an encoding is decided, and any theme that goes live until its scope is read for META.
 
+2014-2017 (retro/README.md, "META 2014-2017"; gen_meta_1417.py): the same rules. FY2013-FY2016 are GAAP and kept (no filing lists a
+one-off), each Q4 print's year extending the history until its 10-K; FY2012 stays excluded ('ex-FY12'). Still no guide, dividend,
+listing, name change or split in any filing (the 2016 Class C stock dividend was proposed and withdrawn, never paid). The first share
+repurchase program (the 8-K of 2016-11-18) is text only ('buyback_programs'); the repurchases from Q1 2017 reach BASE only through the
+history's diluted shares. ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as out of scope: their scopes name physical retail, linear
+TV and fossil reserves, and no Facebook 10-K of the period names the cloud, e-commerce, streaming, cord-cutting, climate or oil (asserted
+in the generator). The outlook words are now named by the vintage's own document (a text fix: the 2013-02-01 model named the FY2012 10-K
+one trading day early).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the release's date (the release's date being the next trading day for a release after the close).
 
@@ -36,6 +45,7 @@ Output goes to staging/retrospective/META until the series is added to the archi
 
 Usage
   python3 retro/build_meta.py --weekly 2012-05-14 2013-12-31
+  python3 retro/build_meta.py --weekly 2014-01-01 2017-12-29
   python3 retro/build_meta.py 2012-05-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/META/<AS_OF>
 """
@@ -63,7 +73,12 @@ ENGINE_THRESHOLDS = {"revenue": (35, 78, 121, 186), "gross_margin": (-4030, -188
 RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (1, True), "mau": (1, False),
                "op_margin": (10, False)}           # (rounding unit, lower is better)
 # the live themes whose scope has been read for META (from CLOUD's 2012-10-30 the 'why' quotes every live theme's registered scope)
-THEMES_READ = (["OFFSHORE"], ["OFFSHORE", "CLOUD"])
+THEMES_READ = (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"], ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"])
+# each live theme's subject, for the summary line (2014-2017: read on the FY2013-FY2016 10-Ks, none of which names the cloud,
+# e-commerce, streaming, cord-cutting, climate, greenhouse gases or oil; retro/README.md, "META 2014-2017")
+THEME_SUBJECT = {"OFFSHORE": "IT services", "CLOUD": "on-premise IT", "ECOMMERCE": "physical retail",
+                 "STREAMING": "linear TV and pay-TV", "ENERGY_TRANSITION": "fossil reserves and refining"}
 
 
 def fiscal_year(day):
@@ -207,11 +222,15 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd = [latest["sales_pct"]] * 2
     fwd_label = f"{latest['quarter']} revenue growth (no {next_q} guide)"
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
-    doc = "S-1/A" if h["fy_label"] == "FY11" and "10-K" not in h.get("extended", "") and len(h["sources"]) == 1 else f"FY20{h['fy_label'][2:]} 10-K"
+    # the outlook words are the vintage's own document's (a Q4 print extends the years, not the words; the 2014-2017 fix: before it
+    # the Q4 2012 print's date named the FY2012 10-K, one trading day before that 10-K, for the S-1/A's words)
+    base_label = vintages[-1]["fy_label"]
+    doc = "S-1/A" if base_label == "FY11" else f"FY20{base_label[2:]} 10-K"
     guide_text = (f"{next_q}: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in "
                   f"(the UNP rule); in words only, the {doc}: '{h['outlook_words']}' (display only)")
     cat3 = (f"(3) A {next_q} revenue guide — none: Facebook gives no revenue, EPS or margin outlook in any filing; daily active "
-            "users, mobile monthly active users and the advertising revenue line are in each release")
+            + ("users, mobile monthly active users and the advertising revenue line are in each release" if latest.get("mobile_reported", True)
+               else "users and the advertising revenue line are in each release (mobile user counts no longer, from Q1 2017)"))
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -264,13 +283,21 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no theme in the registry is live for a social network and advertising company on this date; none has dated evidence"
     key_tail = ("User growth slows first; the bear needs advertisers' budgets and the move\n"
                 "  of users to mobile, where ads are new, to give way together.")
+    if "substitute" not in h["why"]:     # from the FY2015 10-K the mobile substitution risk factor is gone
+        key_tail = ("User growth slows first; the bear needs advertisers' budgets to give way\n"
+                    "  as growth in users and engagement slows.")
     why = h["why"]
     if len(live) > 1:   # from CLOUD's 2012-10-30: every live theme with its registered scope (the OKE and WM wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why += (f"; no disruption theme in the registry is live for a social network and advertising company on this date (of the "
-                f"live themes, {scopes}: none names social networking or online advertising, and no Facebook filing names the cloud), "
-                "so the watch list is empty")
+                f"live themes, {scopes}: none names social networking or online advertising, and "
+                + ("no Facebook filing names the cloud" if base_label in ("FY11", "FY12") else
+                   "no Facebook 10-K names the cloud, e-commerce, streaming, cord-cutting, climate, greenhouse gases or oil")
+                + "), so the watch list is empty")
         theme_summary = "no theme in the registry is live for a social network on this date (CLOUD and OFFSHORE are scoped to IT)"
+        if len(live) > 2:   # from ECOMMERCE's 2015-01-01: each live theme's subject, read on the 10-Ks
+            theme_summary = ("no theme in the registry is live for a social network on this date ("
+                             + ", ".join(f"{k} is scoped to {THEME_SUBJECT[k]}" for _, k, _ in live) + ")")
     else:
         why += ("; no disruption theme in the registry is live for a social network and advertising company on this date (OFFSHORE is "
                 "scoped to IT services), so the watch list is empty")
@@ -290,7 +317,8 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
-    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]]
+    ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + \
+        [x["source"] for x in facts.get("buyback_programs", []) if x["published"] <= as_of]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {company} Class A common stock ({exchange}: {symbol}) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/META/history",
@@ -307,6 +335,11 @@ def build(as_of, facts, raw, spx, engine, out):
     rev_text = (f"Revenue: {latest['sales_note']}; users: {latest['mau_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
     cash_return = latest["cash_return_text"] or h["cash_return_text"]
+    # a repurchase program announced after the vintage and before the print that first reports repurchases (the 8-K of 2016-11-18)
+    programs = [x for x in facts.get("buyback_programs", []) if x["published"] <= as_of and x["published"] > vintages[-1]["published"]]
+    if programs and not latest["cash_return_text"]:
+        cash_return = (f"no dividend; no share repurchase yet: '{programs[-1]['quote']}' (8-K, {programs[-1]['source']}, "
+                       f"{programs[-1]['published']})")
     R = repr
     head = f'''#!/usr/bin/env python3
 """

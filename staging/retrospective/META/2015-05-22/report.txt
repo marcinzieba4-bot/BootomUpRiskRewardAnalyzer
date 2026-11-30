@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  META  ·  Facebook, Inc.  ·  $80.54  ·  RETROSPECTIVE as of 2015-05-22
+  Signal: ◉ BUY   Ratio B: 0.26x   Adj gap: -0.48  [MODESTLY OVERVALUED]
+  Point-in-time: 7 sources, latest published 2015-05-22; latest print Q1 2015 (Apr 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Advertising                   $ 16.27  $16.27  $49.38    +0.00   +33.11
+    +64.5% revenue in FY14
+  Payments and other fees       $  1.38  $ 1.38  $ 4.19    +0.00    +2.81
+    +9.9% revenue in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 17.65  $17.65  $53.57    +0.00   +35.92
+  FY2015E = FY14 $12.466B × (1 + 41.6%: the Q1 2015 revenue growth (no Q2 2015 guide), YoY, applied to the year (no FY15 revenue guide)); split pro rata to FY14 revenue by source (FY14 growth)
+  Q1 2015 (Apr 22): revenue $3.543B +41.6% YoY (-8.0% QoQ); MAUs +13% YoY; R&D + M&S + G&A +102.7%;
+  gross margin 81.54% (+0.6bp); operating margin 26.33% (-1663.2bp); EPS $0.18 vs $0.25
+  Revenue: revenue $3,543M vs $2,502M a year earlier, $3,851M the quarter before; 'Revenue from advertising was $3.32 billion, a 46% increase from the same quarter last year. Excluding the impact of year-over-year changes in foreign exchange rates, revenue from advertising would have increased by 55%.'; users: 'Monthly active users (MAUs) were 1.44 billion as of March 31, 2015, an increase of 13% year-over-year.' 'Daily active users (DAUs) were 936 million on average for March 2015, an increase of 17% year-over-year.' 'Mobile MAUs were 1.25 billion as of March 31, 2015, an increase of 24% year-over-year.'; GAAP diluted EPS $0.18 vs $0.25; diluted shares 2,836M (GAAP)
+  Q2 2015: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); in words only, the FY2014 10-K: 'We expect that our user growth and revenue growth rates will decline over time as the size of our active user base increases and as we achieve greater market penetration.' (display only)
+
+  FY2015E EPS check:  $17.650B × 39.4% pre-tax × (1−40.1%) ÷ 2.836B  =  $1.47  (FY2015E: no EPS guide in numbers, FY14's $1.10 stands)
+  FY2017E BEAR check: $17.650B × 39.4% ÷ 3.590B  =  $1.16  (scenario $1.10)
+  FY2017E BULL check: $53.570B × 39.8% ÷ 3.590B  =  $3.56  (scenario $2.87)
+  Every 1pp of pre-tax margin ≈ $0.037 EPS ≈ $2.43/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        +35.0%    ≥78.0%   ≥121.0%   ≥186.0%    +41.6%  ⚠ BEAR  █░░░
+  Gross margin change                 -4030.0bp  ≥-1880.0bp  ≥280.0bp  ≥1690.0bp    +0.6bp  ◦ BASE  ██░░
+  Opex growth less revenue            +208.0pp   ≤56.0pp  ≤-96.0pp  ≤-142.0pp   +61.1pp  ⚠ BEAR  █░░░
+  Monthly active user growth            +24.0%    ≥39.0%    ≥54.0%    ≥69.0%    +13.0%  ⚠ BEAR  █░░░
+  Operating margin change             -4620.0bp  ≥-500.0bp  ≥3630.0bp  ≥6080.0bp  -1663.2bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   1.63 / 4.00  (back-solved from $80.54 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.15  →  Gap -0.48  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue +58.4%, gross margin 82.7%; Q1 monthly active users +13%, gross margin 81.54% (+1bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 73.2x FY15E vs a 65.3x 2.4-yr ex-FY12 median (80th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 2015 revenue growth (no Q2 2015 guide) +41.6% vs a 58.4% 5-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $12.413B, no borrowings; capital lease obligations $73M current and $113M less current portion (Q1 2015), FY14 free cash flow $3.626B (free cash flow $3,626M (the 10-K's reconciliation, the company's definition of the year)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +41.6%    +35.0%   -6.6%  Advertisers cut budgets: fewer ads de…
+  Gross margin change                   +0.6bp  -4030.0bp  -4030.6bp  Data-center and infrastructure costs …
+  Opex growth less revenue             +61.1pp  +208.0pp  +146.9pp  Hiring and R&D do not slow with revenue
+  Monthly active user growth            +13.0%    +24.0%  +11.0%  User growth stalls: fewer people to s…
+  Operating margin change             -1663.2bp  -4620.0bp  -2956.8bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a soc…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$76.09  (model)  /  $48.18 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: revenue went from +49.0% (Q4 2014) to +41.6% YoY (Q1 2015), -8.0% on the quarter before;
+  the bear case needs a downturn in gross margin (+0.6bp now)
+  and user growth (+13% MAUs YoY) giving way. User growth slows first; the bear needs advertisers' budgets and the move
+  of users to mobile, where ads are new, to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.10  (FY2015E: no EPS guide in numbers, FY14's $1.10 stands)
+  Min viable P/E at panic:          48x  [median of calendar-year P/E lows: 2013 38.2x, 2014 48.7x, 2015 67.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $52.80/share
+  Current $80.54 vs Updated EPP $52.80:  +53%  ⚠ far above floor — large drawdown room
+  Bear $48.18 vs Updated EPP $52.80:  -9%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                78.0      +36.4   BASE floor (vs +42 now)
+  Gross margin change                        -1880.0    -1880.6   BASE floor (vs +1 now)
+  Opex growth less revenue                      56.0       -5.1   BASE floor (vs +61 now)
+  Monthly active user growth                    39.0      +26.0   BASE floor (vs +13 now)
+  Operating margin change                     -500.0    +1163.2   BASE floor (vs -1663 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.10 × (1+27.1%)² = $1.78
+  At 65x P/E (conservative):  $115.49/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $115.49  (▲34.95 from $80.54)
+  Conservative total return:  +43% over 2yr  = +22%/yr
+
+  27.1% EPS growth is what is left once the premium multiple (73.2x)
+  mean-reverts to 65x. Breakeven at 65x needs FY2017E EPS of $1.24,
+  i.e. 6.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-05-18)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $60.15  –  $86.07  (at 79th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         25% annualized (251 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.09
+  1-sigma range (1yr):  $60.65  –  $100.43  ($80.54 ± 25%)
+  2-sigma range (1yr):  $40.75  –  $120.33
+  ────────────────────────────────────────────────────────────
+  Bear $48.18 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  An advertising business whose revenue follows its users and advertisers' budgets: the stock is +31% off its May
+  low (52 weeks, or since the listing) while revenue went from +49.0% (Q4 2014) to +41.6% YoY (Q1 2015), -8.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.10   43.8x  $  48.18    65.1%     42.3%   +22.8pp  EPS +0.0%/yr (worst year FY09-FY14 ex-FY12, capped at 0%); P/E to its 10th pct
+  BASE        1.83   65.3x  $ 119.50    26.0%     43.0%   -17.0pp  EPS +29.1%/yr (Q1 revenue YoY + margin + buyback); P/E at its 2.4-yr ex-FY12 median
+  BULL        2.87   71.3x  $ 204.63     7.5%     12.3%    -4.9pp  EPS +61.5%/yr (FY09-FY14 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.06   77.8x  $ 393.67     1.4%      2.3%    -0.9pp  EPS +114.5%/yr (best 2-yr run FY09-FY14 ex-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $83.28  /  Market EV: $106.20  /  Current: $80.54
+  Conservative EV (2yr, ④): $115.49 + $0.00 divs = $115.49 total value
+  Downside (→ Bear $48.18): 40.2%   Upside (→ Bull $204.63): 154.1%   Ratio B 0.26x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $80.54 the market needs $106.51 in two years —
+  at or below the BASE case. That is a market composite of 1.63 against a model
+  read of 1.15: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.26x     +53%    -0.48  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.16x     +53%    -0.34  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.32x     +53%    -0.73  OVERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.24x     +53%    -0.45  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.29x     +53%    -0.52  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.26x     +53%    -0.18  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.26x     +44%    -0.48  MODESTLY OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.26x     +53%    -0.37  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2015 print (the quarter ends in June) — revenue against the Q1 2015 revenue growth (no Q2 2015 guide): +41.6% YoY
+  (2) Gross margin — +0.6bp in Q1 2015: data-center and infrastructure costs against revenue, what must hold if revenue does not
+  (3) A Q2 2015 revenue guide — none: Facebook gives no revenue, EPS or margin outlook in any filing; daily active users, mobile monthly active users and the advertising revenue line are in each release
+  (4) Users — monthly active users +13% YoY in Q1 2015 (the rule-T years: +69%, +39%): slower user growth would show here before revenue
+  (5) Capital structure at 73x — no dividend ('We have never declared or paid cash dividends on our capital stock.') and no share repurchase
+  ◉ BUY  |  EPP floor $52.80  |  ADD below ~$101.58  |  TRIM above $204.63
+════════════════════════════════════════════════════════════════════════
+
