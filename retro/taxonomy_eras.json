@@ -2831,6 +2831,12 @@
     "first_seen": "2017-03-01",
     "approx": false,
     "note": "a later Wells Fargo brokerage subsidiary name (WFC): first in the filings read for WFC 2014-2017 in the FY2016 10-K, 0000072971-17-000278, accepted 2017-03-01 13:42 ET (during market hours); no earlier filing read names it (the 9.01-only 8-Ks were not read)"
+   },
+   {
+    "term": "Consumer Banking and Lending",
+    "first_seen": "2021-01-11",
+    "approx": false,
+    "note": "the later name of a Wells Fargo operating segment (WFC): first in the filings read for WFC 2018-2021 in the 8-K 0000072971-21-000003 (Item 8.01, the revised segment data), accepted 2021-01-08 16:56 ET (after the close: counts from 2021-01-11); no earlier filing read names it (the 9.01-only 8-Ks were not read)"
    }
   ]
  }

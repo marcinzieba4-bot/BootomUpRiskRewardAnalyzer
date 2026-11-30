@@ -1222,6 +1222,20 @@ touching either directory.
   are secured by reserves, holding none of its own; the batch's theme call) read on each 10-K's words (`theme_text`), all out of scope;
   "Wealth and Investment Management" and "Wells Fargo Clearing Services" join the anachronism list; RICH 200, FAIR 8 of 208 dates (AVOID
   on all); FY2008 as a gap moves 60 classes, the batch's largest call; built in a new session without opening the 2008-2013 outcomes or
-  findings (retro/README.md, "WFC 2014-2017").
+  findings (retro/README.md, "WFC 2014-2017"). From 2018 (a full-data batch, `gen_wfc_1821.py` appending to the 2008-2017 sheet, every earlier fact
+  asserted unchanged): the FY2017-FY2020 10-Ks are four more vintages (the FY2020 10-K's three summary years, the rest carried; no year
+  restated); GAAP (FY17 $4.10, FY18 $4.28, FY19 $4.05), the releases giving per-share effects only; FY2020 ($0.41) is a distorted latest
+  year by the AAPL FY2002 test on the items its filings list besides the provision (the $2.2 billion of customer remediation accruals,
+  the $1,499 million of restructuring charges and the $950 million securities impairment: $4,649 million before tax against $581 million
+  of pre-tax income, about $0.83 a share against $0.41), excluded with its own days ("ex-FY20", the NKE FY2018 rule), so FY19's $4.05
+  stands to the last date (the batch's largest call: kept, 42 classes of 2021 move to RICH); Q1 2018 is restated by the 8-K of 2018-04-20
+  (the $800 million CFPB/OCC accrual, $0.96) and its 10-Q (`restated`); the ASU 2017-12 and 2021 tax credit accounting revisions of earlier
+  quarters are left to each print's own columns; from Q4 2020 the statements are the quarterly supplement's; still no guide in any filing
+  (the net interest income and expense outlooks are components, `no_guide`); dividends $0.43, $0.45, $0.51, $0.10 and $0.20, each from the
+  filing that first states it as declared; CRYPTO (live 2020-10-21, scoped to banks) on the watch list from its live date on the 10-Ks'
+  "technological advances, including digital currencies, may diminish the importance of depository institutions" (`crypto_quote`, the
+  JPM encoding, text only), EV and CLOUD out of scope on each 10-K's words (`theme_text`); "Consumer Banking and Lending" joins the
+  anachronism list; CHEAP 147, RICH 43, FAIR 19 of 209 dates; the signals at BEAR move 119 classes, FY2008 as a gap 34; built in a new
+  session without opening the 2008-2017 outcomes or findings (retro/README.md, "WFC 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

@@ -242,7 +242,7 @@ sheet with those lists gets, too); WFC: the JPM plants (a print whose revenue, c
 gaps, pre-tax margin, EPS, capital ratio and label, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage or Q4 print before CUTOFF, a later Q4 print whose full-year actuals exclude its own year and restate every year, a later
 restatement of the last print before CUTOFF (with absurd full-year actuals where that print is a Q4), a later outlook read as no guide, and
-a later vintage excluding a year with planted texts, a planted 'why' and theme words, figures, kind and window start), then (META 2014-2017) a later repurchase program, no mobile user counts and a planted why, all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
+a later vintage excluding a year with planted texts, a planted 'why' and theme words (from WFC 2018-2021 the EV, CLOUD and digital currencies words too), figures, kind and window start), then (META 2014-2017) a later repurchase program, no mobile user counts and a planted why, all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
@@ -1451,6 +1451,10 @@ try:
         v["theme_text"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
         if "fy_actual" in p0:
             p0["restated"][-1]["fy_actual"] = {**p0["fy_actual"], **{k: fa[k] for k in fa if k not in ("fy", "fy_label")}}
+        # (WFC 2018-2021) a later vintage's own 10-K words for EV and CLOUD ('theme_text') and its digital currencies words (the
+        # CRYPTO watch-list text, 'crypto_quote')
+        v["theme_text"].update({k: "PLANTED" for k in ("EV", "CLOUD")})
+        v["crypto_quote"] = "PLANTED"
     if TICKER == "SCHW":   # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, and a later vintage excluding a year
                            # with planted texts, figures, client assets and window start
