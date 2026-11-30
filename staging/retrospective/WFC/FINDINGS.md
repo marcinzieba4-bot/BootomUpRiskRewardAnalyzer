@@ -167,3 +167,44 @@ firewall result were committed and pushed. Hypotheses for the live model, never 
 
 One stock across a crash and a recovery, with a regulatory asset cap throughout. The CRYPTO watch-list entry is text only and is not
 tested. Whether a bank's reserve builds should ever be read as one-offs (the 2008 call, still standing) is not answered by these dates.
+
+# WFC 2022-2026: hindsight findings
+
+**HINDSIGHT.** Computed from `outcome.json` after the 2022-2026 models, validation outputs, README section ("WFC 2022-2026") and
+firewall result were committed and pushed. Hypotheses for the live model, never inputs: nothing here may feed `retro/facts/WFC.json`,
+`retro/build_wfc.py`, the engine or any rule. Tables: `python3 retro/generators/wfc/findings_tables.py 2022,2023,2024,2025,2026`. The
+2-year hurdle is 15%/yr (+32.2%). Only the 152 dates to 2024-11-29 have their 2-year horizon; 52 dates of 2025 have a 1-year horizon
+at most (48 of them), and the 48 of 2026 none.
+
+## The calls
+
+| Group | Dates | Median 2-yr total return | Range | Cleared hurdle | Beat SPY | Median 2-yr excess |
+|---|---|---|---|---|---|---|
+| CHEAP, to 2024-11-29 | 54 | +51.0% | -14.2% to +114.8% | 40 | 36 | +10.2pp |
+| FAIR, to 2024-11-29 | 20 | +88.5% | +43.2% to +99.5% | 20 | 19 | +44.9pp |
+| RICH, to 2024-11-29 | 78 | +54.0% | -4.5% to +132.5% | 66 | 56 | +16.5pp |
+| 2022, CHEAP / RICH / FAIR | 41 / 10 / 1 | +43.1% / +30.4% (9 BUY) / +43.2% | | 27 / 4 / 1 | 23 / 1 / 0 | |
+| 2023, RICH / FAIR / CHEAP | 26 / 16 / 10 | +96.8% / +88.6% / about +105% | | all 52 | all 52 | |
+| 2024, RICH / CHEAP / FAIR (to 2024-11-29) | 42 / 3 / 3 | +46.9% / +103.7% / +81.3% | | 36 / 3 / 3 | 29 / 3 / 3 | |
+| 2025, RICH (1-year horizon, 48 dates) | 52 | 1-yr median +10.0% | -3.1% to +39.6% | | 9 of 48 | |
+
+## What stands out (hypotheses)
+
+1. **RICH was wrong for two years.** From the Q4 2022 print BEAR is FY21 to FY22 (-36.6%/yr, then -35.6% revised), and with the
+   last full year's EPS as the anchor the stock was RICH or FAIR on most dates of 2023-2024 while it roughly doubled (2023's 26 RICH
+   dates: median +96.8% over two years, all cleared). The worst year of the decade was set by FY2021's reserve releases (an EPS lifted by
+   the provision) against FY2022's listed accruals (about $(1.32) a share kept in, under half the year): both read before any outcome as
+   recurring credit cost and as under the one-off test. A hypothesis, not a rule change: BEAR on one adjacent pair of years made a
+   bank's credit-cycle swing the bear case; the 2008-2021 batches did not test whether BEAR should look past a release-then-charge pair.
+2. **CHEAP in 2022 cleared on the second year.** The 41 CHEAP dates of 2022 (FY21's $4.95 under the window's median) lost over one year
+   (median -7.4%, 2 beat SPY) and gained over two (median +43.1%, 27 cleared). The 13 dates on the Q4 2021 print's +12.8% BASE (the
+   CTS and WFAM gains) did worst (+4.2%, none cleared).
+3. **The FY2020 gap mattered little here** (36 classes at GAAP, mostly 2022 CHEAP to FAIR); its days only widen the window.
+4. **2025's RICH calls** (11.4-17.7x the last full year, 52 dates) have a 1-year median of +10.0% with 9 of 48 beating SPY: too early
+   to score.
+
+## Not concluded
+
+One bank through a rate cycle and the end of its asset cap (2025-06-03), which no rule reads. The 2-year horizons of 2025-2026 have not
+ended. The CRYPTO watch-list entry is text only and is not tested; GENAI is read as out of scope by its registered scope, as for JPM.
+Whether BEAR should use more than one year-on-year change is a method question for every ticker, not WFC's alone.
