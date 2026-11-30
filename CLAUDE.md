@@ -1131,7 +1131,7 @@ touching either directory.
   and its two MAU growth rates; DURABLE (a season, not a cycle), CLOUD out of scope; WhatsApp, Oculus, Reality Labs and Meta Platforms join
   the anachronism list; CHEAP 66, FAIR 20 of 86 dates, BUY on all; FY2012 kept at GAAP moves 39 classes, the signals at BEAR 28
   (retro/README.md, "META").
-  AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2009-12-31 so far), a full-data batch:
+  AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2017-12-29 so far), a full-data batch:
   EPS is GAAP diluted EPS from continuing operations before accounting changes, each year from the latest filing that reports it (1997-2000
   the consolidated company with Ameriprise as first reported, 2001 on from continuing operations, a seam as published; no filing prints a
   figure excluding only one-offs, 1998 kept at GAAP; no year meets the one-off tests, so the window runs ten full years); Yahoo's 10000:8753
@@ -1156,7 +1156,21 @@ touching either directory.
   2012-10-30 with every live theme's scope quoted (no 10-K names cloud); RICH 65 (50 of 2010, on FY09's $1.54), CHEAP 114 (2011-2012),
   FAIR 30 of 209 dates; a five-year window moves 114 classes, the signals at BEAR 64; a first-draft text leak (later 10-K years in the
   FY2009-FY2011 vintages' "why") was caught by a year scan and corrected before any commit; built in a new session without opening the
-  2008-2009 outcomes or findings (retro/README.md, "AXP 2010-2013").
+  2008-2009 outcomes or findings (retro/README.md, "AXP 2010-2013"). From 2014 (a full-data batch, `gen_axp_1417.py` appending to the 2008-2013
+  sheet, every earlier fact asserted unchanged): four more vintages (the FY2013-FY2016 10-Ks; the FY2015 10-K revises 2011-2014 revenues
+  for the co-brand partner payments, as published); FY2013 $4.91, FY2015 $5.38 and FY2016 $5.93 are the Q4 releases' EPS excluding their
+  listed one-offs (the merchant litigation settlement, the Enterprise Growth charge, the restructuring charges; GAAP $4.88, $5.05, $5.65;
+  the ACN rule, in every vintage that holds the year), FY2016's keeping the Costco portfolio gain as the company's figure does, FY2014 GAAP
+  $5.56 with its gains and charges; the EPS ranges as published from the Q3 2015 release (FY2015 $5.20-5.35, FY2016 $5.40-5.70 then
+  $5.90-6.00, FY2017 $5.60-5.80 then $5.80-5.90), for 2016 the range excluding the restructuring charges where a release gives a GAAP one
+  beside it (`basis`), the Q1 2015 "flat to modestly down" words and "at least $5.60" a bound; no revenue guide, so BASE is the latest
+  quarter's revenue growth plus the buyback; the business travel joint venture, the partner payments reclassification, the held-for-sale
+  co-brand loans and the two gains booked as expense reductions are seams as published; dividends $0.26 to $0.35 from the declaring 8-Ks;
+  DURABLE; ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope, each live theme quoted with the vintage's own 10-K words
+  (`theme_words`, text only: the FY2013-FY2014 10-Ks' "cloud based accounts" and payment systems "in e-commerce"); "globally integrated
+  payments company" joins the anachronism list; RICH 111, FAIR 67, CHEAP 31 of 209 dates; the signals at BEAR move 89 classes, at XBULL
+  47, a five-year window 52, the adjusted EPS readings 3; built in a new session without opening the 2008-2013 outcomes or findings
+  (retro/README.md, "AXP 2014-2017").
   WFC (Wells Fargo & Company, NYSE: WFC, CIK 72971), the forty-sixth ticker, sits in `staging/retrospective/WFC` (2008-01-04 to 2009-12-31),
   a full-data batch and the second bank: the JPM engine's bank signal set (revenue, credit cost, the expense gap, nonaccrual assets
   against loans, the pre-tax margin) with Wells Fargo's own rule-T thresholds over 1997-2006; revenue is net interest income plus
