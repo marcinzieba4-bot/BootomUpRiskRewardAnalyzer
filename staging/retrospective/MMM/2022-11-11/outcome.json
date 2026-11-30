@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MMM",
+ "as_of": "2022-11-11",
+ "computed": "2026-11-30",
+ "data_source": "Yahoo Finance daily closes + dividends (MMM, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-05-11",
+   "price": 100.78,
+   "dividends": 2.99,
+   "total_return_pct": -22.0,
+   "benchmark_total_return_pct": 4.2,
+   "excess_pct": -26.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-11-10",
+   "price": 92.81,
+   "dividends": 5.99,
+   "total_return_pct": -25.7,
+   "benchmark_total_return_pct": 12.2,
+   "excess_pct": -37.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-11-11",
+   "price": 159.07,
+   "dividends": 10.67,
+   "total_return_pct": 27.6,
+   "benchmark_total_return_pct": 53.6,
+   "excess_pct": -26.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-11-11",
+   "price": 201.73,
+   "dividends": 14.13,
+   "total_return_pct": 62.3,
+   "benchmark_total_return_pct": 76.6,
+   "excess_pct": -14.3,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2024-09-26",
+   "price": 166.77
+  },
+  "low": {
+   "date": "2023-10-23",
+   "price": 85.6
+  },
+  "max_drawdown_pct": -35.6,
+  "return_to_avg_price_m12_m24_pct": -7.5
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 3,
+   "why": "3M: diversified industrial; PFAS litigation is a long-tail liability",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
