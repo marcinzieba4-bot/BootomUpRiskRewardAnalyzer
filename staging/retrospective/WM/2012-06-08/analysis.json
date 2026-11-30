@@ -1,0 +1,294 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WM",
+ "company": "Waste Management, Inc.",
+ "as_of": "2012-06-08",
+ "price_date": "2012-06-08",
+ "price": 32.48,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); solid waste signals with Waste Management's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are the leading provider of comprehensive waste management services in North America.' 'A weak economy generally results in decreased consumer spending and decreases in volumes of waste generated, which decreases our revenues.' (the FY2011 10-K's own words; no WM 10-K of FY2006-FY2011 calls the business cyclical, so DURABLE, the MU rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are the leading provider of comprehensive waste management services in North America.' 'A weak economy generally results in decreased consumer spending and decreases in volumes of waste generated, which decreases our revenues.' (the FY2011 10-K's own words; no WM 10-K of FY2006-FY2011 calls the business cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.48x; -4% to EPP floor; model-vs-market gap +0.88; conservative 2yr +37%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.48,
+  "ratio_b_fmt": "0.48x",
+  "epp": 33.9,
+  "epp_gap_pct": -4.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.35,
+  "sca": 0.296,
+  "adj_composite": 2.846,
+  "market_composite": 1.97,
+  "adj_gap": 0.88,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 37.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.7,
+    "pe": 13.9,
+    "price": 24,
+    "desc": "EPS -13.4%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.7,
+    "pe": 16.8,
+    "price": 45,
+    "desc": "EPS +9.2%/yr (Q1 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 2.7,
+    "pe": 18.4,
+    "price": 50,
+    "desc": "EPS +9.2%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.9,
+    "pe": 19.9,
+    "price": 78,
+    "desc": "EPS +31.4%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.48,
+   "epp_gap_pct": -4.2,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.3,
+   "epp_gap_pct": -4.2,
+   "adj_gap": 1.15,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.76,
+   "epp_gap_pct": -4.2,
+   "adj_gap": 0.43,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.46,
+   "epp_gap_pct": -4.2,
+   "adj_gap": 0.98,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.61,
+   "epp_gap_pct": -4.2,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.48,
+   "epp_gap_pct": -4.2,
+   "adj_gap": 1.18,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.48,
+   "epp_gap_pct": -20.2,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.48,
+   "epp_gap_pct": -4.2,
+   "adj_gap": 1.12,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "WM (retrospective, 2012-06-08) ◉ BUY — Ratio B 0.48x (26.1% downside to Bear $24 / +53.9% upside to Bull $50) | Adj composite 2.85 vs market 1.97: gap +0.88 [UNDERVALUED] | -4% above the EPP floor $34 (15x FY12E $2.26) | Conservative 2-yr case: +37.1% total (+18.5%/yr) | At 14.4x FY12E the 15% hurdle price $43 sits at or below the BASE case; base business yield +0.7% and volume +1.3% in Q1 2012, forward revenues +6.2% (no FY12 revenue guide in numbers, Q1 2012 revenues as reported); no theme in the registry is live for a solid waste company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "WM32",
+   "published": "2012-02-17",
+   "filed": "accepted 2012-02-16 16:20 ET, after the close: counts from 2012-02-17",
+   "title": "Waste Management FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312512065370/0001193125-12-065370.txt",
+   "supports": "history vintage FY2011 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; Item 1: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM31",
+   "published": "2012-02-16",
+   "filed": "accepted 2012-02-16 07:50 ET, before the open",
+   "title": "Waste Management Q4 2011 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312512064353/0001193125-12-064353.txt",
+   "supports": "Q4 2011: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM27",
+   "published": "2011-02-18",
+   "filed": "accepted 2011-02-17 17:21 ET, after the close: counts from 2011-02-18",
+   "title": "Waste Management FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012311015242/0000950123-11-015242.txt",
+   "supports": "history vintage FY2010 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; Item 1: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM26",
+   "published": "2011-02-17",
+   "filed": "accepted 2011-02-17 08:03 ET, before the open",
+   "title": "Waste Management Q4 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012311014952/0000950123-11-014952.txt",
+   "supports": "Q4 2010: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM22",
+   "published": "2010-02-16",
+   "filed": "accepted 2010-02-16 13:22 ET, during the session",
+   "title": "Waste Management FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012310013022/0000950123-10-013022.txt",
+   "supports": "history vintage FY2009 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; Item 1: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM21",
+   "published": "2010-02-16",
+   "filed": "accepted 2010-02-16 07:57 ET, before the open",
+   "title": "Waste Management Q4 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012310012809/0000950123-10-012809.txt",
+   "supports": "Q4 2009: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM17",
+   "published": "2009-02-12",
+   "filed": "accepted 2009-02-12 08:00 ET, before the open",
+   "title": "Waste Management Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012909000403/0000950129-09-000403.txt",
+   "supports": "Q4 2008: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the base business yield and the volume change"
+  },
+  {
+   "id": "WM13",
+   "published": "2008-02-13",
+   "filed": "accepted 2008-02-13 08:06 ET, before the open",
+   "title": "Waste Management Q4 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095013408002437/0000950134-08-002437.txt",
+   "supports": "Q4 2007: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the base business yield and the volume change"
+  },
+  {
+   "id": "WM10",
+   "published": "2007-02-08",
+   "filed": "accepted 2007-02-08 07:42 ET, before the open",
+   "title": "Waste Management Q4 2006 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095013407002389/0000950134-07-002389.txt",
+   "supports": "FY2006 diluted EPS as adjusted ($1.81), the company's figure excluding the year's divestiture, impairment, unclaimed property and tax items"
+  },
+  {
+   "id": "WM9",
+   "published": "2009-02-17",
+   "filed": "accepted 2009-02-17 11:25 ET, during the session",
+   "title": "Waste Management FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012909000426/0000950129-09-000426.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "WM8",
+   "published": "2008-02-19",
+   "filed": "accepted 2008-02-19 06:05 ET, before the open",
+   "title": "Waste Management FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095013408002947/0000950134-08-002947.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "WM7",
+   "published": "2007-02-16",
+   "filed": "accepted 2007-02-15 16:50 ET, after the close: counts from 2007-02-16",
+   "title": "Waste Management FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095013407003484/0000950134-07-003484.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6), base business yield and volume for 2005 and 2006 (MD&A); the 'why'"
+  },
+  {
+   "id": "WM6",
+   "published": "2006-02-22",
+   "filed": "accepted 2006-02-21 16:07 ET, after the close: counts from 2006-02-22",
+   "title": "Waste Management FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012906001649/0000950129-06-001649.txt",
+   "supports": "rule T: 2002 against 2001 (Item 6); base business yield and volume for 2004 (MD&A); FY2001 EPS and revenues; FY2003 diluted shares"
+  },
+  {
+   "id": "WM5",
+   "published": "2005-02-18",
+   "filed": "accepted 2005-02-17 16:35 ET, after the close: counts from 2005-02-18",
+   "title": "Waste Management FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012905001427/0000950129-05-001427.txt",
+   "supports": "rule T: 2001 against 2000 (Item 6); base business yield and volume for 2003 (MD&A); FY2000 a loss; FY2002 diluted shares"
+  },
+  {
+   "id": "WM33",
+   "published": "2012-04-26",
+   "filed": "accepted 2012-04-26 07:53 ET, before the open",
+   "title": "Waste Management Q1 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312512183934/0001193125-12-183934.txt",
+   "supports": "Q1 2012: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM20",
+   "published": "2009-10-29",
+   "filed": "accepted 2009-10-29 07:47 ET, before the open",
+   "title": "Waste Management Q3 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012309054492/0000950123-09-054492.txt",
+   "supports": "Q3 2009: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the base business yield and the volume change"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-06-08",
+   "title": "Yahoo Finance daily prices, Waste Management, Inc. common stock (NYSE: WM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WM/history",
+   "supports": "close $32.48 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2002-06-10"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

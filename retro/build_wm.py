@@ -30,6 +30,16 @@ solid waste company in 2008-2009 (OFFSHORE is scoped to IT services), so the bui
 an encoding is decided. The preliminary results 8-Ks of 2008-07-14 and 2008-10-14 are no print (no statements; the UNH 2012
 preliminary 8-K rule).
 
+From 2010 (retro/README.md, "WM 2010-2013"; decided before any 2010-2013 model was built or scored):
+  - four more vintages (the FY2009-FY2012 10-Ks), each the ten fiscal years to the latest one (FY2001 and the FY2000 note leave with
+    the FY2011 10-K); FY2009-FY2012 at the company's 'as adjusted' figures from each Q4 release ($2.00, $2.09, $2.14, $2.08);
+  - the yield signal stays on total company revenues: from the Q4 2009 release the revenue table prints the collection and disposal
+    yield only as a percent of its related business, so the print carries the line's amount ('cd_yield_m') and the signal is that
+    amount over the year-ago quarter's operating revenues, rounded half up to 0.1 point (the builder re-derives it);
+  - the Q3 2010 release's fourth-quarter EPS range is a quarter guide ('quarter_guide_note', text only); the FY2010 range stands;
+  - from CLOUD's 2012-10-30 the 'why' quotes every live theme's registered scope (the OKE, UNH, CB and NEE wording): none names solid
+    waste, and no WM 10-K of FY2009-FY2012 names cloud computing (the generator asserts it).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open.
 
@@ -66,7 +76,8 @@ RULE_T_KEYS = {"yield": (0.1, False), "volume": (0.1, False), "revenue": (1, Fal
                "pretax_margin": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct",
               "yield_pct", "vol_pct", "opm", "opm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note",
-              "yield_note", "vol_note", "margin_note", "eps_note", "cash_note", "next_print", "source_title", "fy_actual"}
+              "yield_note", "vol_note", "margin_note", "eps_note", "cash_note", "next_print", "source_title", "fy_actual",
+              "quarter_guide_note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
 GUIDE_KEYS_NOTE = GUIDE_KEYS | {"eps_guide_note"}
 MARGIN_GUIDE_KEYS = {"fy", "published", "source", "doc", "op_margin_guide", "quote", "note"}
@@ -123,6 +134,8 @@ def check_print(p):
             "opm": mg(r["oi_m"], r["rev_m"]), "opm_bp": round((mg(r["oi_m"], r["rev_m"]) - mg(r["oi_prior_m"], r["rev_prior_m"])) * 100, 1),
             "ptm": mg(r["pti_m"], r["rev_m"]), "ptm_bp": round((mg(r["pti_m"], r["rev_m"]) - mg(r["pti_prior_m"], r["rev_prior_m"])) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "diluted_shares_m": r["dil_sh_m"]}
+    if "cd_yield_m" in r:          # (WM 2010-2013) the collection and disposal yield over the year-ago quarter's total revenues
+        want["yield_pct"] = math.floor(round(r["cd_yield_m"] / r["rev_prior_m"] * 1000, 9) + 0.5) / 10
     for k, v in want.items():
         assert p[k] == v or (v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
     a = p.get("fy_actual")
@@ -224,6 +237,8 @@ def build(as_of, facts, raw, spx, engine, out):
                   + (f"income from operations {mg['op_margin_guide']:.1f}% of revenue guided ({mg['doc']}: '{mg['quote']}'), a step of "
                      f"{(mg['op_margin_guide'] - h['prev_fy_op_margin']) * 100:+.0f}bp on {h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%; "
                      if mg else "no margin guide in numbers; ") + eps_text)
+    if latest.get("quarter_guide_note"):      # (WM 2010-2013) a quarter guide is text only
+        guide_text += f"; {latest['quarter_guide_note']}"
     if mg:
         guide_ids.append(mg["source"])
 
@@ -271,13 +286,19 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a solid waste company on these dates
     # (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for WM first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for WM first",
+                                                                            live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers solid waste"
     theme_summary = "no theme in the registry is live for a solid waste company on this date; none has dated evidence"
     key_tail = ("Landfills and collection routes carry most of the cash at priced-up yields; the bear needs\n"
                 "  volumes, recycling commodities and fuel to give way together.")
     why = h["why"]
+    if len(live) > 1:   # (WM 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the OKE wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no disruption theme in the registry is live for a solid waste company on this date (of the live themes, {scopes}: "
+                "none names solid waste collection or disposal), so the watch list is empty")
+        theme_summary = "no theme in the registry is live for a solid waste company on this date (CLOUD and OFFSHORE are scoped to IT)"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — adjusted EPS ${money(eps_now)} ({how})"
             + (f"; income from operations ~{mg['op_margin_guide']:.0f}% of revenue" if mg else "") + "; no revenue guide in numbers"
