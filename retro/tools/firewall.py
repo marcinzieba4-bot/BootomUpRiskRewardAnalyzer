@@ -239,7 +239,8 @@ figures, groups, outlook words, exchange, symbol and window start (the guide, di
 sheet with those lists gets, too); WFC: the JPM plants (a print whose revenue, credit cost, expense and nonperforming-asset
 gaps, pre-tax margin, EPS, Tier 1 ratio, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage or Q4 print before CUTOFF, a later Q4 print whose full-year actuals exclude its own year and restate every year, a later
-restatement of the last print before CUTOFF, and a later vintage excluding a year with planted texts, figures, kind and window start), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
+restatement of the last print before CUTOFF, a later outlook read as no guide, and a later vintage excluding a year with planted texts, a planted
+'why', figures, kind and window start), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
@@ -1435,6 +1436,9 @@ try:
                  prev_fy_sales_growth=-99.0, tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02", kind="CYCLICAL",
                  eps_first_excluded={"1990": "PLANTED"})
+        # (WFC 2010-2013) a later outlook read as no guide (the 'no_guide' list), and a later vintage whose 'why' names no theme
+        f.setdefault("no_guide", []).append({"published": later, "source": p0["source"], "note": "PLANTED"})
+        v["why"] = "PLANTED"
     if TICKER == "SCHW":   # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, and a later vintage excluding a year
                            # with planted texts, figures, client assets and window start

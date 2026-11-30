@@ -30,7 +30,9 @@ model was built or scored):
   - dividend: the latest declared quarterly rate, each from the first filing that states it ('dividends').
 The kind is DURABLE: the 10-Ks tie results to the economy but do not call the business cyclical (the JPM, LOW and SHW reading). No
 disruption theme in taxonomy_eras.json is live for a bank holding company in 2008-2009, so the builder refuses events until a theme
-encoding is decided, and it refuses guides, listings, company names and distributions until their encodings are decided.
+encoding is decided, and it refuses guides, listings, company names and distributions until their encodings are decided. From 2010
+(retro/README.md, "WFC 2010-2013") nothing changes in the rules: four more 10-K vintages, sixteen more prints, four dividend rates;
+CLOUD, live from 2012-10-30, is read on Wells Fargo's filings (none names cloud computing) and its scope is quoted in the "why".
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Wells Fargo released before the open, so a print's date is its release day and the weekly date
@@ -41,6 +43,7 @@ Output goes to staging/retrospective/WFC until the series is added to the archiv
 Usage
   python3 retro/build_wfc.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_wfc.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_wfc.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/WFC/<AS_OF>
 """
 import argparse
@@ -290,6 +293,19 @@ def build(as_of, facts, raw, spx, engine, out):
     cat4 = (f"(4) Nonaccrual loans and other assets — {latest['npa_pct']:+.1f}% against loans {latest['loans_pct']:+.1f}% in {latest['quarter']} "
             f"({latest['npa_gap_pp']:+.1f}pp): problem loans outgrowing the book would show here first")
     why = h["why"]
+    # every theme live on AS_OF is read against Wells Fargo's own filings: OFFSHORE (IT services) from 2004 and, from its live date
+    # 2012-10-30, CLOUD, scoped to on-premise IT; no WFC 10-K of the period names cloud computing (asserted by the generator), so the
+    # watch list stays empty and the "why" quotes each live theme's scope. A theme without a reading here is refused.
+    themes = retro_tool.load_taxonomy()["themes"]
+    live = [k for k, t in themes.items() if t["live_from"] <= as_of]
+    readings = {"OFFSHORE": "OFFSHORE is scoped to IT services",
+                "CLOUD": f"CLOUD, live from {themes['CLOUD']['live_from']}, to '{themes['CLOUD']['scope']}'"}
+    unread = [k for k in live if k not in readings]
+    if unread:
+        sys.exit(f"{as_of}: the WFC builder has no reading of the live theme(s) {unread} on Wells Fargo's filings; decide one first")
+    old_scope = "(OFFSHORE is scoped to IT services)"
+    assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
+    why = why.replace(old_scope, "(" + ", ".join(readings[k] for k in sorted(live, key=lambda k: themes[k]["live_from"])) + ")")
     tenk_label = tenk_label
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
