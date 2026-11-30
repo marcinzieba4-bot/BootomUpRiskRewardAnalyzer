@@ -2633,6 +2633,30 @@
     "note": "a later PayPal merchant offering (PYPL); earliest hit of EDGAR full-text search for filings under CIK 1633917 (from 2001), first page of results: the DEF 14A 0001193125-23-100559 filed 2023-04-13; not read beyond the search result"
    },
    {
+    "term": "iZettle",
+    "first_seen": "2018-07-25",
+    "approx": true,
+    "note": "a PayPal acquisition of 2018 (PYPL 2018-2021); the first filing that names it among the batch's downloads (every 8-K and 10-K of 2017-12 to 2022-02 and the Q1 2020 10-Q, searched): the Q2 2018 earnings release, the 8-K 0001633917-18-000169 filed 2018-07-25; 10-Qs otherwise not searched"
+   },
+   {
+    "term": "Hyperwallet",
+    "first_seen": "2018-07-25",
+    "approx": true,
+    "note": "a PayPal acquisition of 2018 (PYPL 2018-2021); the first filing that names it among the batch's downloads (every 8-K and 10-K of 2017-12 to 2022-02 and the Q1 2020 10-Q, searched): the Q2 2018 earnings release, the 8-K 0001633917-18-000169 filed 2018-07-25; 10-Qs otherwise not searched"
+   },
+   {
+    "term": "Honey Science",
+    "first_seen": "2020-01-29",
+    "approx": true,
+    "note": "a PayPal acquisition of 2020 (PYPL 2018-2021); the first filing that names it among the batch's downloads (every 8-K and 10-K of 2017-12 to 2022-02 and the Q1 2020 10-Q, searched): the Q4 2019 earnings release, the 8-K 0001633917-20-000025 filed 2020-01-29; 10-Qs otherwise not searched"
+   },
+   {
+    "term": "Paidy",
+    "first_seen": "2021-11-08",
+    "approx": true,
+    "note": "a PayPal acquisition of 2021 (PYPL 2018-2021); the first filing that names it among the batch's downloads (every 8-K and 10-K of 2017-12 to 2022-02 and the Q1 2020 10-Q, searched): the Q3 2021 earnings release, the 8-K 0001633917-21-000167 filed 2021-11-08; 10-Qs otherwise not searched"
+   },
+   {
     "term": "Honeywell Accelerator",
     "first_seen": "2022-07-28",
     "approx": true,
