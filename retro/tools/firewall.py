@@ -1736,7 +1736,7 @@ try:
     if TICKER == "UPS":    # a later vintage whose every text and figure the models quote is planted, a later EPS guide (a range and words)
                            # for every year guided before CUTOFF and for the cutoff's year and the next, a later Q4 print with absurd
                            # full-year actuals for the year after the latest vintage, and a later restatement of the last print before
-                           # CUTOFF (UPS 2008-2009)
+                           # CUTOFF (UPS 2008-2009); a later growth-stated range and a planted 'why' (UPS 2010-2013)
         last.pop("restated", None)
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
@@ -1750,6 +1750,10 @@ try:
                                     "quote": "PLANTED"})
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "words": True,
                                     "quote": "PLANTED"})
+            # (UPS 2010-2013) a later range stated as growth on a base (eps_growth), consistent so the builder's re-derivation passes
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.01],
+                                    "eps_growth": {"pct": [1, 2], "base": 0.01, "base_source": last["source"]}, "quote": "PLANTED"})
+        v["why"] = "PLANTED"                       # (UPS 2010-2013) the vintage's own words, quoted in the 'why'
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in v0["eps_normalized"]) + 1
         q4 = copy.deepcopy(last)

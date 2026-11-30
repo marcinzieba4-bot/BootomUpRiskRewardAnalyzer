@@ -33406,6 +33406,124 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/UPS/FINDINGS.md`: hypotheses, never inputs.
 
+### UPS 2010-2013: the mark-to-market pension recast, growth-stated guides, CLOUD out of scope
+
+Built on 2026-11-30 at the owner's request ("find newest code. do retrospective analysis for UPS, 2010-2013. same rules as before"),
+on the branch `claude/sharp-albattani-rdvlgi` as the coordinating session named it (its commit "Merge WM 2008-2009 ..."); nothing else
+was merged in. A new session: the 2008-2009 outcomes and findings were not opened, and no 2026 analysis of UPS (`data/business_profiles.json`,
+`scripts/quality_classify.py`) was. The method is still r2, rule T and the engine frozen. Outputs go to `staging/retrospective/UPS/`.
+
+```bash
+python3 retro/tools/edgar.py index 1090727 <dir>
+python3 retro/tools/edgar.py fetch 1090727 <dir> --from 2009-12-01 --to 2013-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/ups/gen_ups_1013.py --filings <dir> --facts-in <2008-2009 sheet>   # -> retro/facts/UPS.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ups_1013.json                               # 323/323
+python3 retro/build_ups.py --weekly 2010-01-01 2013-12-31                                      # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/UPS/201[0-3]*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/ups/controls_ups_1013.py; python3 retro/generators/ups/sens_ups_1013.py <scratch>
+python3 retro/tools/leak_scan.py UPS --from 2010-01-01; python3 retro/tools/forward_refs.py UPS --from 2010-01-01
+python3 -I retro/tools/selftext.py UPS --filings <dir> --from 2010-01-01
+```
+
+**A full-data batch.** `www.sec.gov` served every document to `edgar.py`'s plain client name (no contact address).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases Q4 2009 to Q3 2013 (8-K exhibit 99.1:
+the quarter's and the year's 'Selected Financial Data' and 'Selected Operating Data' tables, the 'As adjusted income data' rows and their
+footnotes, the outlook paragraphs), the two pre-announcement 8-Ks (2010-04-14, Q1 2010; 2013-07-12, Q2 2013: text only, no tables), the
+pension accounting 8-K of 2012-01-27 (the release and the restated summary data for 2007-2011) and its 8-K/A of 2012-02-02, and Items 1,
+1A, 5, 6 and 7's overview and the statements of cash flows of the FY2009-FY2012 10-Ks. Every other 8-K of the range was read by its items
+and title, and those that could carry an outlook in full (the TNT Express talks of 2012-02-17, the offer of 2012-03-23, its termination of
+2013-01-28, the debt offerings of 2010-11-12 and 2012-09-27, the 2013 Teamsters agreement): none gives a fiscal-year guide. **Not read:**
+the 10-Qs, the proxy statements, the TNT offer document beyond the 8-K and the investor presentations (not filed). The source ids are
+`UP24`-`UP47`. Decided on 2026-11-30, before any 2010-2013 model was built or scored:
+
+- **Prints.** As in 2008-2009 (the release's own tables, each figure against the year-ago quarter as that release shows it; the 'As
+  adjusted' rows where the quarter's table prints them, the ACN rule; each print dated by its 8-K's acceptance). New layouts: the Q3 2011
+  release titles its table 'Selected Financial — Third Quarter'; the Q1 2012 and Q2 2013 tables have no 'As adjusted' rows (as reported);
+  the Q4 2011 release prints three quarter tables, and the first, 'inclusive of change in pension accounting', the basis of the company's
+  headline figures, is read. The listed items the adjusted rows exclude: the 2010 domestic restructuring charge, the German business sale,
+  the German tax filing charge, the 2010-2011 real estate gains and losses, the sale of UPS Logistics Technologies, the pension
+  mark-to-market losses (Q4 2010-Q4 2012, recast), the Q3 2012 multiemployer pension withdrawal charge ($896 million), the 2013 TNT
+  termination fee and the foreign subsidiary currency gain. Prints accepted after the close count from the next trading day (Q2 2010, Q1
+  2012, Q4 2012, Q1 2013).
+- **The pension accounting change: the 8-K of 2012-01-27 is a history vintage of its own** (the MSFT recast rule, as CAT's 8-K of
+  2016-05-16): UPS adopted mark-to-market recognition of actuarial gains and losses outside a 10% corridor in Q4 2011, "applied
+  retrospectively to prior periods", and the 8-K's restated data give 2007-2010 diluted EPS as adjusted inclusive of the change: 2007
+  $4.23, 2008 $3.58, 2009 $2.13, 2010 $3.48 (before: $4.11, $3.50, $2.31, $3.56). **The mark-to-market loss is read as a one-off the
+  company figure excludes** (the CAT and F reading of pension remeasurement; LMT's recurring marks were investment marks, not this), so the
+  company's adjusted EPS stands every year. 2004-2006 stay at GAAP as first reported (a seam, as published). The 8-K/A of 2012-02-02 repeats
+  every year's figure (it revises 2008's adjusted pre-tax income and Q4 2007's EPS) and is cited from the FY2011 vintage; it changes no figure
+  the models read, so it is no vintage. The prints stay as each release published them (the recast is an accounting change applied to the
+  history, not a correction of a print; one weekly date, 2012-01-27, has Q3 2011 on the earlier basis).
+- **History: five vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2009 10-K
+  (accepted after the close, so 2010-03-01), the FY2010 10-K (2011-02-28), the recast (2012-01-27), the FY2011 10-K (2012-02-27) and the
+  FY2012 10-K (2013-02-28). The 10-Ks print GAAP only, so the company's figures come from the releases: 2009 $2.31 (without the DC-8
+  impairment and the currency remeasurement; GAAP $2.14), 2010 $3.56 then $3.48, 2011 $4.35 (GAAP $3.84), 2012 $4.53 (without the
+  $4.831 billion mark-to-market loss and the withdrawal charge; GAAP $0.83, which alone would fail the AAPL FY2002 test). Each Q4 print
+  carries its year until the 10-K (`fy_actual`; a weekly date falls between each). Revenue and shares from each 10-K's Item 6; the
+  recast changes neither (asserted).
+- **Current-FY EPS: the latest fiscal-year EPS range's midpoint** (the releases and the two pre-announcement 8-Ks; the guides exclude the
+  items the company lists, as its adjusted EPS does). FY2010: $2.70-3.05, $3.05-3.30 (8-K of 2010-04-14 and the Q1 release), then the Q2
+  release's "adjusted earnings growth of 45%-to-50% per share", **converted on FY09's adjusted $2.31 to $3.35-3.47** (`eps_growth`, new in
+  the builder, which re-derives it, rounded half up to cents: the SPGI FY2008 and V FY2013 rule), and the Q3 release's "more than 50%" is
+  a one-sided bound, words (the UNH rule); FY2011: $4.12-4.35, $4.15-4.40 (reiterated twice); FY2012: $4.75-5.00, $4.50-4.70, $4.55-4.65;
+  FY2013: the Q4 2012 release's "increase 6% to 12% over 2012 adjusted results" converted on $4.53 to $4.80-5.07, then $4.80-5.06, $4.65-4.85
+  (the 8-K of 2013-07-12, before the open, and twice more). The Q2 2013 release's "EPS growth of 4-13% for the second half of the year"
+  is a half-year outlook, display only (`quarter_guides_display`).
+- **Unchanged:** no revenue or margin guide in numbers, so BASE is the latest quarter's revenue growth as reported plus the buyback (+12.7%
+  to -14.9%/yr in 2010, +7.3% to +9.3% in 2011, -0.7% to +8.0% in 2012, -0.7% to +3.4% in 2013); the dividend is each vintage's declared
+  rate ($0.47, $0.52, $0.57, $0.62 a quarter; the recast carries the FY2010 10-K's); the listing; the signals and their rule-T thresholds.
+  The TNT Express offer (2012-03-23; the termination agreement of 2013-01-22, 8-K of 2013-01-28) never closed and is in no figure but the excluded 2013 fee; it adds nothing.
+- **Durability: CYCLICAL, risk 2** (the CB rule), now on the FY2009-FY2012 10-Ks' risk factor "General economic conditions, both in the
+  U.S. and internationally, may adversely affect our results of operations." and its sentence "The factors that create cyclical changes
+  to the economy and to our business are beyond our control, ..." (the FY2006-FY2008 wording is gone); each vintage's overview sentence.
+- **Themes:** CLOUD is live from 2012-10-30, scoped to IT (none of the FY2009-FY2012 10-Ks names cloud); from that date the 'why' quotes
+  every live theme's registered scope (the UNH, CB, NEE and OKE wording) and the watch list stays empty. ECOMMERCE goes live only on
+  2015-01-01, after the range, though the 2013 releases headline e-commerce volume; nothing of it is encoded.
+
+Controls and checks (before any outcome):
+- **Regression:** the 2008-2009 rebuild is byte-identical (105 of 105 models); `gen_ups_1013.py` asserts every 2008-2009 fact unchanged.
+- **`retro_tool run` passes on all 209 dates** (2010-01-08 to 2013-12-31) on its first run.
+- **Controls** (`controls_ups_1013.py`, in memory): each print's revenue +10%, each vintage's last-year EPS and revenue, each Q4 print's
+  full-year EPS, each EPS range +$0.10 (a growth-stated range through its base): 42 controls, none changes a model dated before its
+  publication, all 42 change from the first weekly date on or after it.
+- **Leak scan:** 0 hits in 70,218 (model, later token) pairs; positive control 209 of 209. **Forward references:** 0 in 63 facts.
+  **Self-text scan:** 0 misses in 803 tokens.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 16 cutoffs (2010-01-08, 2010-02-02, 2010-03-01, 2010-04-15, 2010-07-23, 2011-02-01, 2011-02-28, 2012-01-27, 2012-01-31, 2012-02-27,
+  2012-10-30, 2013-02-01, 2013-02-28, 2013-07-12, 2013-10-28 and 2014-01-01: 105 to 314 dates each, 2008-2009 included), 0 files changed
+  and no planted text. The UPS plant gains a later growth-stated range (`eps_growth`, consistent so the builder's re-derivation passes)
+  and a planted 'why' in the later vintage; the rest is the 2008-2009 plant (a print, a Q4 print's full year, a vintage, ranges and words,
+  a restatement, dividend, listing, name and prices x10). The positive controls are the 42 controls above, each reaching its own date.
+
+Seen in the build (method behaviour, not tuned). The window is UPS's own ten years (median 22-24x in 2010 falling to 19-20x by 2013):
+- **CHEAP 126, FAIR 44, RICH 39 of 209 dates;** tiers ACCUMULATE 87, BUY 49, AVOID 37, WATCHLIST 36. 2010: RICH 14 (January, then
+  2010-02-03 to 2010-04-23 on the FY2010 guide's $2.875 at 20-22x with BASE at Q4 2009's -2.5%), FAIR 11, CHEAP 27 from June; 2011: CHEAP
+  49, FAIR 3; 2012: CHEAP 50, FAIR 2; 2013: FAIR 28 to 2013-07-12, RICH 25 from 2013-07-19 (FY13E $4.75 at 18-22x against a 19x median
+  and BASE of +1% to +3%).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed; `sens_ups_1013.py`; no outcome consulted):
+- **no EPS guide (the last full year's EPS): 123 classes** (CHEAP to FAIR 70, CHEAP to RICH 27, FAIR to RICH 26), 130 tiers;
+- **a five-year P/E window: 155 classes** (CHEAP to FAIR 100, FAIR to RICH 40, CHEAP to RICH 15), 171 tiers: the largest;
+- **every signal at its BEAR value:** 113 classes; **at XBULL:** 34;
+- **BASE on U.S. domestic volume growth** instead of revenue: 52 classes, mostly 2010-2011;
+- **the growth-stated ranges read as words:** 8 classes, 11 tiers; **the pre-announcement 8-Ks not read as guides:** 1;
+- **2009-2011 at GAAP** (2012 kept: GAAP $0.83 would fail the AAPL test and the builder has no excluded-year encoding): 3 classes, 29 tiers;
+- **2007-2010 on the earlier pension basis** (no recast): 2 classes, 19 tiers; **the prints as reported:** 2 classes.
+
+Judgement calls that could carry hindsight:
+- the pension mark-to-market loss read as a one-off the company's adjusted EPS excludes, every year (the CAT and F reading); its
+  alternative (read as recurring, so no company figure for 2007-2012) has no encoding and was not tested whole: GAAP for 2009-2011 moves 3
+  classes, and 2012 at GAAP $0.83 would be excluded;
+- the recast as a vintage of its own with 2004-2006 as first reported (a seam; the earlier basis kept moves 2 classes, 19 tiers);
+- the growth-stated ranges converted on the company's own adjusted base (8 classes as words), the "more than 50%" bound as words, the two
+  pre-announcement 8-Ks as guides (1 class);
+- the company's figures for each listed item, real estate gains among them, as one-offs (the ACN rule, as in 2008-2009);
+- the frozen signals and window, chosen by builders who know the later years (five-year window 155 classes, signals at BEAR 113);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/UPS/FINDINGS.md`: hypotheses, never inputs.
+
 ## HON (Honeywell International Inc.): the forty-third ticker, in staging, 2008-2009
 
 The HON series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

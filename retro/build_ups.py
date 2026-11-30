@@ -26,6 +26,15 @@ built or scored):
   - forward revenue growth: no filing guides revenue, so the latest quarter's revenue growth as reported (the UNP rule);
   - guided margin step: none (no margin guide); the margin signal uses the latest quarter's pre-tax margin change;
   - dividend: the vintage's latest declared quarterly rate (each 10-K states the January or February declaration).
+From 2010 (retro/README.md, "UPS 2010-2013"; decided before any 2010-2013 model was built or scored):
+  - the history adds the FY2009-FY2012 10-K vintages and the 8-K of 2012-01-27 (the change to mark-to-market pension accounting,
+    applied retrospectively: a vintage of its own, the MSFT recast rule), which restates 2007-2010 at the company's adjusted EPS
+    inclusive of the change ($4.23, $3.58, $2.13, $3.48: the mark-to-market loss excluded, the CAT and F reading); 2004-2006 stay as
+    first reported (a seam); 2009 $2.31, 2010 $3.56 (earlier basis), 2011 $4.35, 2012 $4.53, each the Q4 release's adjusted figure;
+  - a fiscal-year EPS range stated as growth on the last year's adjusted EPS ('eps_growth': the Q2 2010 release's 45-50% on $2.31,
+    the Q4 2012 release's 6-12% on $4.53) is converted on that base, rounded half up to cents, and re-derived here (the SPGI FY2008 and
+    V FY2013 rule); a one-sided bound ('more than 50%') is words; the pre-announcement 8-Ks of 2010-04-14 and 2013-07-12 are guides;
+  - from CLOUD's 2012-10-30 the 'why' quotes every live theme's registered scope (none names package delivery).
 The kind is CYCLICAL: each 10-K of FY2006-FY2008 names "Cyclical and seasonal fluctuations in our operating results due to decreased
 demand for our services" among its risk factors (the CB rule). No disruption theme in taxonomy_eras.json is live for a package
 delivery company in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, and any other live theme, until an
@@ -39,6 +48,7 @@ Output goes to staging/retrospective/UPS until the series is added to the archiv
 
 Usage
   python3 retro/build_ups.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_ups.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_ups.py 2008-02-05
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/UPS/<AS_OF>
 """
@@ -50,6 +60,7 @@ import math
 import os
 import re
 import sys
+from decimal import ROUND_HALF_UP, Decimal
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, ".."))
@@ -75,7 +86,8 @@ FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "revenue_usd_b", "diluted_shares_m", 
                   "pretax_note", "tax_rate", "tax_note", "note"}
 RESTATED_KEYS = {"published", "source", "eps_q", "eps_q_prior", "note", "fy_eps"}
 GUIDE_BASE = {"fy", "published", "source", "doc", "quote"}
-GUIDE_FIELDS = ({"eps_guide"}, {"words"})     # a fiscal-year EPS range, or words that restate it (the last numeric range stands)
+GUIDE_FIELDS = ({"eps_guide"}, {"words"},     # a fiscal-year EPS range, or words that restate it (the last numeric range stands)
+                {"eps_guide", "eps_growth"})  # (UPS 2010-2013) a range stated as growth on the last year's adjusted EPS, converted
 LISTING = "1999-11-10"
 
 
@@ -169,6 +181,11 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
         assert GUIDE_BASE <= set(g) and set(g) - GUIDE_BASE in GUIDE_FIELDS, (g["doc"], "a guide field with no encoding yet; decide one first")
+        if "eps_growth" in g:      # (UPS 2010-2013) the range re-derived from the stated growth and its base, rounded half up to cents
+            b = g["eps_growth"]
+            assert facts["sources"][b["base_source"]]["published"] <= g["published"], (g["doc"], "the growth base must be public first")
+            cents = lambda x: float(Decimal(str(x)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+            assert g["eps_guide"] == [cents(b["base"] * (1 + x / 100)) for x in b["pct"]], (g["doc"], "growth range")
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert not [d for d in facts["dividends"] if d["published"] <= as_of], "a dividend fact needs its encoding first (the vintage's rate)"
     facts = copy.deepcopy(facts)
@@ -242,6 +259,10 @@ def build(as_of, facts, raw, spx, engine, out):
         lo, hi = eg["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
         how = f"the {eg['doc']}'s ${money(lo)}-{money(hi)} a diluted share, midpoint"
+        if "eps_growth" in eg:     # (UPS 2010-2013) stated as growth on the last year's adjusted EPS (the SPGI FY2008 and V FY2013 rule)
+            b = eg["eps_growth"]
+            how = (f"the {eg['doc']}'s {b['pct'][0]:g}-{b['pct'][1]:g}% growth on FY{(eg['fy'] - 1) % 100:02d}'s adjusted ${money(b['base'])} "
+                   f"({b['base_source']}) = ${money(lo)}-{money(hi)} a diluted share, midpoint")
         eps_label = (f"{fy_e}: UPS's diluted EPS guidance, {how} = ${money(eps_now)} (the company's guides, like its adjusted EPS, "
                      "exclude the charges it lists)")
         words = [g for g in egs_all if "words" in g and g["published"] > eg["published"]]
@@ -305,13 +326,20 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a package delivery company on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for UPS first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for UPS first",
+                                                                           live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers package delivery"
     theme_summary = "no theme in the registry is live for a package delivery company on this date (OFFSHORE is scoped to IT services)"
     key_tail = ("Contract and residential ground volume carry part of the network's cost, export and\n"
                 "  premium air the margin; the bear needs both to give way.")
     why = h["why"]
+    if len(live) > 1:   # (UPS 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB, NEE and OKE wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no disruption theme in the registry is live for a package delivery company on this date (of the live themes, "
+                f"{scopes}: none names package delivery), so the watch list is empty")
+        theme_summary = ("no theme in the registry is live for a package delivery company on this date (CLOUD and OFFSHORE are scoped "
+                         "to IT)")
     kind, pit_risk = h["kind"], 2
     assert kind == "CYCLICAL", (as_of, "the kind follows the vintage's own words")
     cat3 = (f"(3) The {fy_now} outlook — EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
