@@ -34850,7 +34850,12 @@ Controls and checks (before any outcome):
   Automation and Control sums ($3,156M and the like), the carried realignment quotes of 2016 and 2018 ("Automation", "Control Solutions",
   "Home", "Homes"), "AdvanSix" in the distribution notes and Yahoo's "1907". No year after AS_OF in any model's text but FY labels and
   the 0.20xx tax rates above.
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): FIREWALL
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 13 cutoffs above (the Q4 2021 print, the FY2021 vintage, the realignment 8-K, the first 2024-segment print, the Carrier 8-K, the
+  first GAAP guide, the Solstice ex-date, the Q4 2025 print, the FY2025 vintage, the Aerospace ex-date and reverse split, the Q2 and Q3
+  2026 prints, and 2026-11-28: 736 to 988 dates each, 2008-2021 included), 0 files changed and no planted text, run one at a time. The HON
+  plant gains the vintage's AI, electric-vehicle and online words, a later stated margin step and a later split; the rest is the
+  2008-2021 plant. The positive controls are the 122 controls above.
 
 Seen in the build (method behaviour, not tuned). The window is ten years of Honeywell's own days on the company's EPS to FY2023 and GAAP
 after, a median of 17.6x rising to 21.9x:
