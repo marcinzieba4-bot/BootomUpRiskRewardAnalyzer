@@ -1,0 +1,232 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NFLX",
+ "company": "Netflix, Inc.",
+ "as_of": "2019-09-06",
+ "price_date": "2019-09-06",
+ "price": 290.17,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription rental signals with Netflix's rule-T thresholds; the listing rule (NFLX listed 2002-05-23), the window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Netflix, Inc. (“Netflix”, “the Company”, “we”, or “us”) is the world’s leading internet entertainment service with over 139 million paid memberships in over 190 countries enjoying TV series, documentaries and feature films across a wide variety of genres and languages.' 'The market for entertainment video is intensely competitive and subject to rapid change.' 'We compete against other entertainment video providers, such as multichannel video programming distributors (\"MVPDs\"), internet-based content providers (including those that provide pirated content), video gaming providers and DVD retailers and more broadly against other sources of entertainment that our members could choose in their moments of free time.' (FY2018 10-K); no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': 'Amazon Web Services (“AWS”) provides a distributed computing infrastructure platform for business operations, or what is commonly referred to as a \"cloud\" computing service.' (FY2018 10-K) names cloud computing only as the third-party computing service Netflix runs on, the side that displaces on-premise hardware, not a substitute for its own service; 'As our international offering evolves, we are managing and adjusting our business to address varied content offerings, consumer customs and practices, in particular those dealing with e-commerce and internet video, as well as differing legal and regulatory environments.' (FY2018 10-K) names e-commerce only as a consumer custom abroad, and 'Traditional providers of entertainment video, including broadcasters and cable network operators, as well as internet based e-commerce or entertainment video providers are increasing their internet-based video offerings.' (FY2018 10-K) names internet based e-commerce providers only as competitors adding video offerings: Netflix sells no physical retail, mall, grocery or distribution business that e-commerce displaces; 'We compete against other entertainment video providers, such as multichannel video programming distributors (\"MVPDs\"), internet-based content providers (including those that provide pirated content), video gaming providers and DVD retailers and more broadly against other sources of entertainment that our members could choose in their moments of free time.' (FY2018 10-K) places Netflix's own internet television service beside the MVPDs it competes with: the theme's displacing side is Netflix's own market, not a linear TV network or pay-TV bundle it owns (the LLY GLP1 reading: the company's own market); no 10-K names oil, gas or coal reserves, refining or climate change: Netflix holds none), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Netflix, Inc. (“Netflix”, “the Company”, “we”, or “us”) is the world’s leading internet entertainment service with over 139 million paid memberships in over 190 countries enjoying TV series, documentaries and feature films across a wide variety of genres and languages.' 'The market for entertainment video is intensely competitive and subject to rapid change.' 'We compete against other entertainment video providers, such as multichannel video programming distributors (\"MVPDs\"), internet-based content providers (including those that provide pirated content), video gaming providers and DVD retailers and more broadly against other sources of entertainment that our members could choose in their moments of free time.' (FY2018 10-K); no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': 'Amazon Web Services (“AWS”) provides a distributed computing infrastructure platform for business operations, or what is commonly referred to as a \"cloud\" computing service.' (FY2018 10-K) names cloud computing only as the third-party computing service Netflix runs on, the side that displaces on-premise hardware, not a substitute for its own service; 'As our international offering evolves, we are managing and adjusting our business to address varied content offerings, consumer customs and practices, in particular those dealing with e-commerce and internet video, as well as differing legal and regulatory environments.' (FY2018 10-K) names e-commerce only as a consumer custom abroad, and 'Traditional providers of entertainment video, including broadcasters and cable network operators, as well as internet based e-commerce or entertainment video providers are increasing their internet-based video offerings.' (FY2018 10-K) names internet based e-commerce providers only as competitors adding video offerings: Netflix sells no physical retail, mall, grocery or distribution business that e-commerce displaces; 'We compete against other entertainment video providers, such as multichannel video programming distributors (\"MVPDs\"), internet-based content providers (including those that provide pirated content), video gaming providers and DVD retailers and more broadly against other sources of entertainment that our members could choose in their moments of free time.' (FY2018 10-K) places Netflix's own internet television service beside the MVPDs it competes with: the theme's displacing side is Netflix's own market, not a linear TV network or pay-TV bundle it owns (the LLY GLP1 reading: the company's own market); no 10-K names oil, gas or coal reserves, refining or climate change: Netflix holds none), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.27x; +44% to EPP floor; model-vs-market gap +0.69; conservative 2yr +160%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.27,
+  "ratio_b_fmt": "0.27x",
+  "epp": 201.0,
+  "epp_gap_pct": 44.4,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.8,
+  "sca": 0.206,
+  "adj_composite": 1.906,
+  "market_composite": 1.22,
+  "adj_gap": 0.69,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 160.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.01,
+    "pe": 34.8,
+    "price": 0.35,
+    "desc": "EPS -93.2%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.2,
+    "pe": 125.1,
+    "price": 775.62,
+    "desc": "EPS +52.1%/yr (Q3 2019 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.2,
+    "pe": 218.1,
+    "price": 1352.22,
+    "desc": "EPS +52.1%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 41.54,
+    "pe": 307.1,
+    "price": 12756.93,
+    "desc": "EPS +293.7%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 44.4,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 160.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": 44.4,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 160.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.6,
+   "epp_gap_pct": 44.4,
+   "adj_gap": 0.46,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 160.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.26,
+   "epp_gap_pct": 44.4,
+   "adj_gap": 0.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 160.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.28,
+   "epp_gap_pct": 44.4,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 160.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 44.4,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 160.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 38.8,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 160.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 44.4,
+   "adj_gap": 0.69,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 160.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "NFLX (retrospective, 2019-09-06) ◉ BUY — Ratio B 0.27x (99.9% downside to Bear $0.35 / +366.0% upside to Bull $1352.22) | Adj composite 1.91 vs market 1.22: gap +0.69 [UNDERVALUED] | +44% above the EPP floor $201.00 (75x FY19E $2.68) | Conservative 2-yr case: +160.0% total (+80.0%/yr) | At 108.3x FY19E the 15% hurdle price $383.75 sits at or below the BASE case; revenue +26.0% YoY in Q2 2019, forward revenues +31.3% (Q3 2019 revenue guide (Q2 2019 letter)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NF86",
+   "published": "2019-01-30",
+   "filed": "accepted 2019-01-29 17:12 ET, after the close: counts from 2019-01-30",
+   "title": "Netflix FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528019000043/0001065280-19-000043.txt",
+   "supports": "history vintage FY2018 (Item 6 and the statements); the 'why'"
+  },
+  {
+   "id": "NF5",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:40 ET, after the close: counts from 2007-03-01",
+   "title": "Netflix FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312507042689/0001193125-07-042689.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6), fourth-quarter churn for 2005 and 2006 (MD&A); FY2005's deferred tax benefit; the listing; the 'why'"
+  },
+  {
+   "id": "NF85",
+   "published": "2019-01-18",
+   "filed": "accepted 2019-01-17 16:08 ET, after the close: counts from 2019-01-18",
+   "title": "Netflix Q4 2018 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528019000040/0001065280-19-000040.txt",
+   "supports": "Q4 2018 print: statements of operations, balance sheet and cash flows; the summary table and its forecast column for the next quarter; the letter's words on the year's operating margin"
+  },
+  {
+   "id": "NF88",
+   "published": "2019-04-17",
+   "filed": "accepted 2019-04-16 16:07 ET, after the close: counts from 2019-04-17",
+   "title": "Netflix Q1 2019 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528019000156/0001065280-19-000156.txt",
+   "supports": "Q1 2019 print: statements of operations, balance sheet and cash flows; the summary table and its forecast column for the next quarter; the letter's words on the year's operating margin"
+  },
+  {
+   "id": "NF90",
+   "published": "2019-07-18",
+   "filed": "accepted 2019-07-17 16:40 ET, after the close: counts from 2019-07-18",
+   "title": "Netflix Q2 2019 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528019000253/0001065280-19-000253.txt",
+   "supports": "Q2 2019 print: statements of operations, balance sheet and cash flows; the summary table and its forecast column for the next quarter; the letter's words on the year's operating margin"
+  },
+  {
+   "id": "NF82",
+   "published": "2018-10-17",
+   "filed": "accepted 2018-10-16 16:21 ET, after the close: counts from 2018-10-17",
+   "title": "Netflix Q3 2018 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528018000534/0001065280-18-000534.txt",
+   "supports": "Q3 2018 print: statements of operations, balance sheet and cash flows; the summary table and its forecast column for the next quarter; the letter's words on the year's operating margin"
+  },
+  {
+   "id": "NF60",
+   "published": "2015-06-24",
+   "filed": "accepted 2015-06-23 16:40 ET, after the close: counts from 2015-06-24",
+   "title": "Netflix 8-K of 2015-06-23 (Item 8.01): the seven-for-one stock split",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528015000027/0001065280-15-000027.txt",
+   "supports": "the 2015 split (per-share basis)"
+  },
+  {
+   "id": "NF89",
+   "published": "2019-04-30",
+   "filed": "accepted 2019-04-29 17:26 ET, after the close: counts from 2019-04-30",
+   "title": "Netflix 8-K of 2019-04-29 (Items 1.01, 2.03, 8.01): the 5.375% Senior Notes due 2029 and the 3.875% Senior Notes due 2029",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312519125758/0001193125-19-125758.txt",
+   "supports": "the balance text (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-09-06",
+   "title": "Yahoo Finance daily prices, NFLX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NFLX/history",
+   "supports": "close $290.17 as traded on AS_OF (Yahoo's split-adjusted close x10), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2009-09-08"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2021, 2027, 2028, 2029, 2030 after 2019 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-11-30"
+}

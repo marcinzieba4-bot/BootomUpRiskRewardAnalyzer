@@ -69,6 +69,9 @@ NR_KEYS = ("subs_pct", "churn_bp", "sac_pct")
 # (NFLX 2014-2017) the nflx2 copy whose catalyst text names the global streaming members a print reports (from the Q1 2014 letter)
 # while churn and subscriber acquisition cost stay n/r; scoring identical to nflx2
 ENGINE3 = os.path.join(HERE, "templates", "nflx3_engine.py.tmpl")
+# (NFLX 2018-2021) the nflx3 copy whose catalyst text names the global streaming paid memberships (from the Q4 2018 letter, whose
+# summary table states paid memberships only); scoring identical to nflx2
+ENGINE4 = os.path.join(HERE, "templates", "nflx4_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "NFLX")
 SYMBOL = "NFLX"
 # the guide fields this builder has an encoding for; any other field needs its encoding decided first
@@ -78,7 +81,9 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "le
               # (NFLX 2010-2013) the FY2010 operating margin target (management's commentary, a filed exhibit): method r2's guided step;
               # the letters' next-quarter guides by segment only (no total is stated and none is derived: the MSFT segment rule); a
               # segment's margin target is a component, quoted only
-              "op_margin_guide", "op_margin_quote", "segments_only", "segment_lines", "segment_margin_words"}
+              "op_margin_guide", "op_margin_quote", "segments_only", "segment_lines", "segment_margin_words",
+              # (NFLX 2018-2021) a full-year operating margin target stated as a range: the guided step at its midpoint
+              "op_margin_range"}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"subs": (29, 51, 74, 173), "churn": (20, -10, -40, -150), "gross_margin": (-860, -210, 440, 2030),
                      "sac": (26, 13, 0, -55), "op_margin": (-3310, -340, 2630, 43910)}
@@ -358,7 +363,11 @@ def build(as_of, facts, raw, spx, engine, out):
              [f"no {fy_now} revenue range in numbers"])
     bits += [g["display"] for g in fy_guides[-1:] if g.get("display")]
     bits += [g["note"] for g in fy_guides[-1:] if g.get("note")]
-    if gm:
+    if gm and gm.get("op_margin_range"):      # (NFLX 2018-2021) a target range: the guided step at its midpoint
+        lo, hi = gm["op_margin_range"]
+        bits += [f"operating margin {lo:g}-{hi:g}%, midpoint {gm['op_margin_guide']:g}% ('{gm['op_margin_quote']}'): a guided step from "
+                 f"{h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%"]
+    elif gm:
         bits += [f"operating margin approximately {gm['op_margin_guide']:g}% ('{gm['op_margin_quote']}'): a guided step from "
                  f"{h['fy_label']}'s {h['prev_fy_op_margin']:.2f}%"]
     pol = [x for x in facts.get("guidance_policy", []) if x["published"] <= as_of]
@@ -374,6 +383,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── dividend: none ('We have not declared or paid any cash dividends'); the balance text's debt from the latest 8-K that changes it ──
     dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
+    bb = [x for x in facts.get("buyback_programs", []) if x["published"] <= as_of]
     debt = [d for d in facts.get("debt", []) if d["published"] <= as_of]
     debt_text = debt[-1]["note"] if debt else "no notes or bank borrowings"
     debt_ids = (debt[-1].get("sources") or [debt[-1]["source"]]) if debt else []
@@ -424,13 +434,18 @@ def build(as_of, facts, raw, spx, engine, out):
                "technologies stay here (the PEP obesity rule)")
     else:      # (NFLX 2010-2013) from CLOUD's live date: every live theme with its registered scope (the CB, UNH and CRM wording)
         keys = [k for _, k, _ in live]
-        assert keys[:2] == ["OFFSHORE", "CLOUD"] and set(keys) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}, \
+        assert keys[:2] == ["OFFSHORE", "CLOUD"] and set(keys) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",
+                                                                   "EV", "CRYPTO"}, \
             (as_of, live, "a theme with no encoding is live: decide its encoding first")
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         reads = [f"{h['cloud_quote']} names cloud computing only as the third-party computing service Netflix runs on, the side that "
                  "displaces on-premise hardware, not a substitute for its own service"]
         # (NFLX 2014-2017) the themes live from 2015, each read on Netflix's own 10-K
-        if "ECOMMERCE" in keys:
+        if "ECOMMERCE" in keys and h.get("ecommerce_competitor_quote"):     # (NFLX 2018-2021) the 10-Ks' competitor sentence too
+            reads.append(f"{h['ecommerce_quote']} names e-commerce only as a consumer custom abroad, and "
+                         f"{h['ecommerce_competitor_quote']} names internet based e-commerce providers only as competitors adding video "
+                         "offerings: Netflix sells no physical retail, mall, grocery or distribution business that e-commerce displaces")
+        elif "ECOMMERCE" in keys:
             reads.append(f"{h['ecommerce_quote']} names e-commerce only as a consumer custom abroad: Netflix sells no physical retail, "
                          "mall, grocery or distribution business that e-commerce displaces")
         if "STREAMING" in keys:
@@ -439,6 +454,11 @@ def build(as_of, facts, raw, spx, engine, out):
                          "reading: the company's own market)")
         if "ENERGY_TRANSITION" in keys:
             reads.append("no 10-K names oil, gas or coal reserves, refining or climate change: Netflix holds none")
+        # (NFLX 2018-2021) the themes live from 2020, each read on Netflix's own 10-K (text only)
+        if "EV" in keys:
+            reads.append("no 10-K names electric vehicles: Netflix makes no ICE powertrain or auto part and sells no fuel")
+        if "CRYPTO" in keys:
+            reads.append("no 10-K names crypto, bitcoin or blockchain: Netflix is no payments network, bank, exchange or remittance business")
         why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of "
                f"the live themes, {scopes}: " + "; ".join(reads) + "), so the watch list is empty "
                "and the 10-K's words on new delivery technologies stay here (the PEP obesity rule)")
@@ -461,7 +481,7 @@ def build(as_of, facts, raw, spx, engine, out):
     company, exchange = h["company"], h["exchange"]
     ids = (list(h["sources"]) + [facts["listing"]["source"]] + [p["source"] for p in prints]
            + [public[i - 1]["source"]] + guide_ids + guide_src + split_ids + debt_ids
-           + (latest.get("restated_sources") or []))
+           + (latest.get("restated_sources") or []) + [x["source"] for x in bb])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, NFLX and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/NFLX/history",
@@ -486,6 +506,9 @@ def build(as_of, facts, raw, spx, engine, out):
                    "subscribers n/r (no consolidated count)")
     share_gain += (f", churn {latest['churn_pct']:.1f}%" if latest["churn_pct"] is not None else ", churn n/r")
     cash_return = h["cash_return_text"]
+    if bb:      # (NFLX 2018-2021) the 2021 repurchase authorization and the letters' repurchase sentences (display only)
+        cash_return = (f"{bb[-1]['note']} ('{bb[-1]['quote']}', {bb[-1]['published']}; the program first stated {bb[0]['published']}); "
+                       f"no dividend; before it, {cash_return}")
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -577,7 +600,8 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     if any(latest[k] is None for k in NR_KEYS):
-        with open(ENGINE3 if latest["subs_note"].startswith("global streaming members") else ENGINE2, encoding="utf-8") as fh2:
+        with open(ENGINE4 if latest.get("subs_paid") else
+                  ENGINE3 if latest["subs_note"].startswith("global streaming members") else ENGINE2, encoding="utf-8") as fh2:
             engine = fh2.read()
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
