@@ -229,7 +229,7 @@ from a later 10-K, as for every live theme); META: a print whose revenue, margin
 notes and raw figures are absurd, with absurd full-year actuals for the year after the latest vintage (or Q4 print) before CUTOFF, a
 later Q4 print whose full-year actuals exclude its own year, and a later vintage of the other kind excluding a year with planted texts,
 figures, groups, outlook words, exchange, symbol and window start (the guide, dividend, listing, split and company name every fact
-sheet with those lists gets, too), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
+sheet with those lists gets, too), then (META 2014-2017) a later repurchase program, no mobile user counts and a planted why, all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
@@ -1339,6 +1339,11 @@ try:
                  outlook_words="PLANTED", kind="CYCLICAL", fy_label="FY99")
         v["revenue_usd_b"] = {**v["revenue_usd_b"], "2098": 0.01}
         v["diluted_shares_m"] = {**v["diluted_shares_m"], "2098": 1.0}
+        # (META 2014-2017) a later repurchase program (the 8-K of 2016-11-18's encoding), the planted print without mobile user counts
+        # and a planted why with no mobile substitution words
+        f["buyback_programs"] = list(f.get("buyback_programs", [])) + [{"published": later, "source": "META1", "quote": "PLANTED"}]
+        last["mobile_reported"] = False
+        v["why"] = "PLANTED"
     if TICKER == "JPM":    # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later 10-Q restatement of the last
                            # print before CUTOFF with absurd figures (a real one public before CUTOFF stays), and a later vintage
