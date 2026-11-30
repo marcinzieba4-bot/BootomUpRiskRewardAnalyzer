@@ -680,7 +680,7 @@ dividends = [dict(published=SRC[SQ306]["published"], quarterly=0.15, source=SQ30
 sp = quote(EX13[2000], "During 2000, the company's shareholders approved an increase in authorized shares to effectuate a three-for-one "
                        "stock split for shareholders of record as of April 25, 2000.")
 splits = [dict(effective="2000-05-11", ratio=3, published=SRC[S[2000]]["published"], source=S[2000],
-               note=f"'{sp}' (FY2000 10-K); Yahoo's 3:1 split of 2000-05-11. Every per-share fact the models use comes from a filing "
+               note=f"'{sp}' (FY2000 10-K); Yahoo's 3:1 split of 2000-05-11; every per-share fact the models use comes from a filing "
                     f"published after it, on the post-split basis, and Yahoo's earlier closes are on that basis too (asserted by the "
                     f"builder), so no fact is restated")]
 spin = quote(EX13[2005], "On September 30, 2005, the Company completed the spin-off of Ameriprise Financial, Inc. (Ameriprise), formerly "

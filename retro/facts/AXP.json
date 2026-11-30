@@ -1252,7 +1252,7 @@
    "ratio": 3,
    "published": "2001-03-30",
    "source": "AXP3",
-   "note": "'During 2000, the company's shareholders approved an increase in authorized shares to effectuate a three-for-one stock split for shareholders of record as of April 25, 2000.' (FY2000 10-K); Yahoo's 3:1 split of 2000-05-11. Every per-share fact the models use comes from a filing published after it, on the post-split basis, and Yahoo's earlier closes are on that basis too (asserted by the builder), so no fact is restated"
+   "note": "'During 2000, the company's shareholders approved an increase in authorized shares to effectuate a three-for-one stock split for shareholders of record as of April 25, 2000.' (FY2000 10-K); Yahoo's 3:1 split of 2000-05-11; every per-share fact the models use comes from a filing published after it, on the post-split basis, and Yahoo's earlier closes are on that basis too (asserted by the builder), so no fact is restated"
   }
  ],
  "distributions": [
