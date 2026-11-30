@@ -34158,6 +34158,13 @@ Controls and checks (before any outcome):
 - **Regression:** the 2008-2009 models rebuild byte-identical with the extended sheet and builder (every new builder branch is reached
   only by a 2010-2013 fact); the shared code is untouched but `retro/tools/firewall.py` (MMM's plants gain the new guide fields, a planted
   margin basis, cloud reading and dividend).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 12 cutoffs (the Q4 2009 print, the FY2009 vintage, the Medicare charge 8-K, the Q2 2010 sales update, the Q3 2010 margin point,
+  the FY2010 vintage, the FY2012 outlook 8-K, the first organic local-currency guide, the first date after CLOUD's live date, the
+  five-segment recast, the dividend 8-K and 2014-01-01: 108 to 314 dates each, 2008-2009 included), 0 files changed and no planted text.
+  Besides the 2008-2009 plants, each cutoff plants a later sales range in dollars with a margin bound, EPS words and a quarter's sales
+  note for every guided year, a planted margin basis on the full-year actuals, a planted cloud reading on the vintage and a later
+  dividend declared in its own 8-K.
 
 Seen in the build (method behaviour, not tuned). The window holds 2000-2013 days on 3M's own earnings, a median of 19.0x falling to
 15.7x:
