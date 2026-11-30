@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2009-12-31 so far), HON (2008-01-04 to 2009-12-31 so far) and WM (2008-01-04 to 2009-12-31 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2009-12-31 so far), HON (2008-01-04 to 2009-12-31 so far) and WM (2008-01-04 to 2013-12-31 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -840,7 +840,7 @@ touching either directory.
   conditions" (Aerospace), no live theme; HON's profile in `data/business_profiles.json` and `scripts/quality_classify.py` are 2026
   analyses, never inputs; CHEAP 102, FAIR 2, RICH 1 of 105 dates, BUY on all; the signals at BEAR move 39 classes, the largest call; the
   scans caught and the batch corrected a text-only leak of later years' charges into the 2008 models' notes (retro/README.md, "HON").
-  WM (Waste Management, Inc., CIK 823768), the forty-fifth ticker, sits in `staging/retrospective/WM` (2008-01-04 to 2009-12-31 so far),
+  WM (Waste Management, Inc., CIK 823768), the forty-fifth ticker, sits in `staging/retrospective/WM` (2008-01-04 to 2013-12-31 so far),
   a full-data batch: NYSE: WMI to the Q2 2009 release, NYSE: WM from the Q3 2009 release (2009-10-29), the first filing read that names it
   (WM is the series key and Yahoo's symbol; the models print each date's symbol, the BKR, SPGI and CB encoding); Yahoo's series has no
   factor, so its close is the close as traded. EPS is diluted EPS before accounting changes, each year from the latest filing that
@@ -856,6 +856,15 @@ touching either directory.
   2001); DURABLE, no live theme; the preliminary results 8-Ks of 2008 are no print; WM's profile in `data/business_profiles.json`,
   `scripts/quality_classify.py`, `reports/*.json` and the root `wmb_signal_model.py` (Williams, a different company) are never inputs;
   CHEAP 99, FAIR 4, RICH 2 of 105 dates, BUY on all; the signals at BEAR move 38 classes, FY2001 excluded 21, a five-year window 20
-  (retro/README.md, "WM").
+  (retro/README.md, "WM"). From 2010: the FY2009-FY2012 10-Ks are four more vintages (ten fiscal years to the latest; FY2001 and the
+  FY2000 note leave with the FY2011 10-K); FY2009-FY2012 are the company's 'as adjusted' figures ($2.00, $2.09, $2.14, $2.08; GAAP
+  $2.01, $1.98, $2.04, $1.76), FY2011's Oakleaf results line read as an acquisition-year item; the EPS guides are the adjusted
+  ranges as published (the Q3 2012 "would adjust our guidance" $2.08-2.13 included), and the Q3 2010 release's fourth-quarter range
+  is no field (the UPS rule), so FY2010's $2.09-2.13 stands; no revenue or margin guide in numbers; from the Q4 2009 release the
+  yield is printed only on related business revenues, so the signal is the collection and disposal amount over the year-ago
+  quarter's revenues (`cd_yield_m`, reproducing 2009's published column); dividends $0.315 to $0.365 from the Q4 releases; Oakleaf
+  (2011-07-28) as published; DURABLE, CLOUD out of scope (every live theme's scope quoted from 2012-10-30); CHEAP 112, FAIR 38,
+  RICH 59 of 209 dates (RICH on all 53 of 2013); the signals at BEAR move 123 classes, a five-year window 85, no EPS guide 62; built
+  in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "WM 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

@@ -196,7 +196,8 @@ point and sales guide for every year guided before CUTOFF and for the cutoff's y
 WM: a print whose yield, volume,
 revenue, margins, EPS, notes and raw figures are absurd, a later vintage with planted texts, figures, window start and an excluded
 year, a later EPS guide and a later margin guide for every year guided before CUTOFF and for the cutoff's year and the next, and a
-later Q4 print with absurd full-year actuals for the year after the latest vintage before CUTOFF; a CLOUD event
+later Q4 print with absurd full-year actuals for the year after the latest vintage before CUTOFF; from WM 2010-2013 also a quarter
+guide's note and the collection and disposal yield's amount; a CLOUD event
 from a later 10-K, as for every live theme), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
@@ -523,8 +524,9 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                     yield_pct=-60.0, vol_pct=-60.0, opm=-50.0, opm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
                     diluted_shares_m=1.0, sales_note="PLANTED", yield_note="PLANTED", vol_note="PLANTED", margin_note="PLANTED",
                     eps_note="PLANTED", cash_note="PLANTED", next_print="PLANTED", source_title="PLANTED", rows={"PLANTED": "PLANTED"},
+                    quarter_guide_note="PLANTED",   # (WM 2010-2013) a quarter guide's text, and the derived yield's amount
                     raw=dict(rev_m=4, rev_prior_m=10, oi_m=-2, oi_prior_m=5, pti_m=-2, pti_prior_m=5, eps_q=0.01, eps_q_prior=9.99,
-                             dil_sh_m=1.0, yield_pct=-60.0, vol_pct=-60.0))}.get(TICKER, {})   # OKE: net margin as revenues less cost (OKE 2014-2017)   # CHTR: none (the gate test below)
+                             dil_sh_m=1.0, yield_pct=-60.0, vol_pct=-60.0, cd_yield_m=-6.0, cd_yield_related_pct=-60.0))}.get(TICKER, {})   # OKE: net margin as revenues less cost (OKE 2014-2017)   # CHTR: none (the gate test below)
 # LOW and AAPL guides carry more fields than UNP's: plant every one the builder reads (NKE's are words only)
 GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -999], margin_def="PLANTED", stores_guide=1,
                            store_opening_m=9999, fy_words="PLANTED",
