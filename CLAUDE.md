@@ -1141,7 +1141,7 @@ touching either directory.
   ENERGY_TRANSITION out of scope (text only); "Narcos" and "Stranger Things" join the anachronism list; RICH on all 209 dates (96-1,252x
   the last full year's EPS), and only a five-year window moves a class (67); built in a new session without opening the 2008-2013
   outcomes or findings (retro/README.md, "NFLX 2014-2017").
-  META (Facebook, Inc., NASDAQ: FB, CIK 1326801), the forty-ninth ticker, from its 2012-05-18 listing (2012-05-18 to 2017-12-29 so far),
+  META (Facebook, Inc., NASDAQ: FB, CIK 1326801), the forty-ninth ticker, from its 2012-05-18 listing (2012-05-18 to 2026-11-27 so far),
   a full-data batch: META is the series key and Yahoo's symbol, the models print Facebook, Inc. and FB (`LISTED_SYMBOL`, the BKR
   encoding); every weekly date before the listing (228, 2008-01-04 to 2012-05-11) is refused, no pre-IPO price standing in (the CTVA and
   KMI rule), and from the listing none is refused (86 built). EPS is GAAP diluted EPS attributable to Class A and Class B common
@@ -1177,7 +1177,21 @@ touching either directory.
   Verified join the anachronism list; CHEAP 171, FAIR 28, RICH 10, BUY on all 209; a five-year window moves 66 classes, the signals at
   BEAR 48; a first-draft text leak (later years' one-offs in the FY2017-FY2018 vintages' note) was caught by `retro_tool run` and
   `forward_refs.py` and corrected before any outcome; built in a new session without opening the 2012-2017 outcomes or findings
-  (retro/README.md, "META 2018-2021").
+  (retro/README.md, "META 2018-2021"). From 2022 (a full-data batch, `gen_meta_2226.py` appending to the 2012-2021 sheet, every earlier
+  fact asserted unchanged): 256 dates to 2026-11-27 (the last-date rule), none refused, no Yahoo factor; FY21 $13.77, FY22 $8.59, FY23
+  $14.87, FY24 $23.86 and FY25 $23.49 are GAAP and kept, as the releases give the 2022-2023 restructuring's, the 2023 legal accrual's and
+  the Q3 2025 $15.93 billion income tax charge's per-share or tax-rate effects only, never a year's EPS without them (FY2025 at a derived
+  $29.69 moves 37 classes, the batch's largest EPS call); each 10-K reserves Item 6, so three statement years per vintage, earlier years
+  carried, the ten fiscal years to the latest one (FY2012, excluded, leaves with the FY2022 10-K); every release's next-quarter total
+  revenue range is a `guides` fact, BASE against the year-ago quarter (the expense, capex and tax outlooks display only); NASDAQ: META
+  from 2022-06-09, the date the 8-K of 2022-05-31 states (`listings`, new for META); dividends $0.50 a quarter from the Q4 2023 release's
+  8-K and $0.525 from the Q1 2025 10-Q, the first filing that states it (`dividends`, new); Facebook MAUs are not reported from Q1 2024,
+  so that signal is n/r (BASE) through `meta2_engine.py.tmpl`, the None-tolerant copy (Family DAP display only; DAP in its place moves 18
+  classes); the 2026 Class C stock dividend (declared, contingent, unpaid), the METAM preferred stock and the unsettled forward sales are
+  text only; GENAI and GLP1 out of scope, the 10-Ks' generative AI, AI-competition and cloud words quoted (`theme_words`, text only);
+  Llama, Meta Superintelligence Labs and Founder Alignment Agreement join the anachronism list; FAIR 103, CHEAP 78, RICH 75 of 256 dates;
+  the signals at XBULL move 160 classes, a five-year window 90; built in a new session without opening the 2012-2021 outcomes or findings
+  (retro/README.md, "META 2022-2026").
   AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2017-12-29 so far), a full-data batch:
   EPS is GAAP diluted EPS from continuing operations before accounting changes, each year from the latest filing that reports it (1997-2000
   the consolidated company with Ameriprise as first reported, 2001 on from continuing operations, a seam as published; no filing prints a

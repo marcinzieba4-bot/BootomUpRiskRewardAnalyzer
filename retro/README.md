@@ -38252,6 +38252,174 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/META/FINDINGS.md`, "2018-2021": hypotheses, never inputs.
 
+### META 2022-2026
+
+The owner asked for 2022-2026 ("same rules as before"). The code is the coordinator's newest branch (`claude/determined-ramanujan-cxdmz3`
+at efa521fe, META 2012-2021 merged with the other tickers); this batch was built in a new session without opening the 2012-2021 outcomes
+or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files), and any META or FB profile in `data/business_profiles.json` and
+`scripts/quality_classify.py` stayed a 2026 analysis, never an input. Method r2, the META engine and the frozen rule-T thresholds are
+unchanged; the new code is `retro/generators/meta/gen_meta_2226.py` (it appends to the 2012-2021 sheet and asserts every earlier fact
+unchanged), `retro/templates/meta2_engine.py.tmpl` (the None-tolerant copy), four encodings in `retro/build_meta.py` (`listings`,
+`dividends`, the second engine, the GENAI and GLP1 readings; the 504 earlier models rebuild byte-identical) and
+`retro/generators/meta/sens_meta_2226.py`.
+
+```bash
+python3 retro/tools/edgar.py index 1326801 <dir>
+python3 retro/tools/edgar.py fetch 1326801 <dir> --from 2022-01-01 --to 2026-11-30 --forms 8-K 10-Q 10-K 8-K/A 10-K/A
+python3 -I retro/generators/meta/gen_meta_2226.py --filings <dir> --facts-in <the 2012-2021 sheet>   # -> retro/facts/META.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_meta_2226.json        # 737/737
+python3 retro/build_meta.py --weekly 2022-01-01 2026-11-27               # 256 dates, 2022-01-07 .. 2026-11-27
+for d in staging/retrospective/META/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+for c in 2022-02-03 2022-04-28 2022-06-01 2022-06-09 2022-07-28 2022-10-27 2023-02-02 2023-04-27 2023-07-27 2023-10-26 2024-02-02 \
+         2024-04-25 2024-08-01 2024-10-31 2025-01-30 2025-05-01 2025-07-31 2025-10-30 2026-01-29 2026-04-30 2026-07-30 2026-10-22 \
+         2026-11-28; do python3 retro/tools/firewall.py $c META; done
+python3 retro/tools/controls.py META 2022-01-01 2026-11-27
+python3 retro/generators/meta/sens_meta_2226.py <scratch>               # how far each call moves the classes (no outcome read)
+```
+
+**Data.** On 2026-11-30 `www.sec.gov`, `data.sec.gov` and `efts.sec.gov` served every request to a generic client name with no contact
+address (`edgar.py`'s default User-Agent; never the owner's email), so this is a full-data batch. Read, by the session's model directly
+with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K exhibit 99.1: the highlights, the statements of
+income, balance sheets and cash flows, the segment table's advertising line, the user metrics, the one-off notes and the CFO outlook
+commentary), the FY2021-FY2025 10-Ks (Item 6 reserved in each: the statements of income, the balance sheet, revenue by source, the free cash
+flow reconciliation, business, risk factors, Item 5), the fifteen 10-Qs of Q1 2022 to Q3 2026 (each quarter's revenue and diluted EPS
+asserted equal to its release; the Q1 2025 10-Q is also the first filing that states the $0.525 dividend) and every other 8-K and 8-K/A of
+the period by its items (listed in the sheet's `adds_nothing`; the generator asserts that no filing of those forms is left unread).
+Nothing accepted after 2026-11-27 is read. Every raw figure is read from its labelled row (kept in the fact), every rate and margin is
+computed, and every quotation is asserted in its own filing: 737 strings, 737/737 with `verbatim.py`. Sources `META52`-`META78`. Decided on
+2026-11-30, before any META 2022-2026 model was built or any outcome computed:
+
+- **Dates.** 256 weekly dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches); none is refused, and the
+  series does not stop short. Yahoo's META series records no split or distribution (its 2024-2026 events are cash dividends), so every
+  close is the close as traded ($331.79 on 2022-01-07, $628.96 on 2026-11-27); the builder still asserts that no split is recorded. The
+  Q3 2026 release declares a one-time stock dividend of one non-voting Class C share for each Class A and Class B share, contingent on a
+  restated charter effective 2027-01-19 ("we expect the market price for our Class A common stock to reflect the effect of a two-for-one
+  stock split"), and the 8-K of 2026-11-23 says no Class C share will be issued while the Class C Reclassification Litigation is pending:
+  nothing is paid by the last date, so nothing is encoded (both sentences are quoted in the Q3 2026 print's note, text only). The 6.50%
+  Series A mandatory convertible preferred stock (NASDAQ: METAM, closed 2026-10-29) and the forward sales of 46 million Class A shares
+  (unsettled) issue no common share and change no dividend by the last date (`adds_nothing`).
+- **Release timing.** Every earnings 8-K was accepted after the close (16:03-16:47 ET), so each print counts from the next trading day;
+  the Q4 2023 release (Thursday 2024-02-01) is dated Friday 2024-02-02 and meets that day's close (public before the open; the 2012
+  rule). The 10-Ks (FY2021 2022-02-03, FY2022 2023-02-02, FY2023 2024-02-02, FY2024 2025-01-30, FY2025 2026-01-29) were each accepted
+  the evening of their Q4 release and count from the same day as the print.
+- **EPS: GAAP diluted EPS, each year kept:** FY21 $13.77, FY22 $8.59, FY23 $14.87, FY24 $23.86, FY25 $23.49, each from its Q4 release
+  (extending the history until its 10-K) and then from the 10-K (asserted equal; no 10-K restates an earlier year's EPS, revenue or
+  shares). The releases state the one-offs with a per-share or tax-rate effect only, never a year's EPS without them, so each year stays
+  at GAAP (the 2018-2021 reading): the 2022 restructuring ($4.61 billion; Q4 2022's EPS "would have been $1.24 higher"), the 2023
+  restructuring ($3.45 billion) and the Irish DPC legal accrual ($1.87 billion), the 2024 Texas settlement and the $1.55 billion release of
+  accrued legal losses, and the Q3 2025 one-time, non-cash income tax charge of $15.93 billion on the One Big Beautiful Bill Act's
+  valuation allowance (Q3 2025's EPS "would have increased by $6.20 to $7.25"; the Q4 2025 release gives only the year's tax rate without
+  it, 13% against 30%). None meets the AAPL FY2002 test or its mirror (FY2025's charge against $76.4 billion of net income without it is
+  the closest, a fifth). Each quarter's print is as published, its one-off sentences quoted in its EPS note (the Q1 2026 tax benefit of
+  $8.03 billion, the Q2 2026 legal and severance charges and the Q3 2026 attorneys general charge of $9.89 billion included). The releases'
+  only non-GAAP measures are revenue and advertising revenue excluding FX and free cash flow.
+- **Ten fiscal years, three statement years.** Each 10-K reserves Item 6, so each vintage takes three years from its statement of income
+  and carries the earlier ones from the latest earlier vintage (as the other 2022-2026 batches did); each holds the ten fiscal years to its
+  latest one. FY2012, excluded since the 2012-2013 batch, leaves the history with the FY2022 10-K (its days had left the P/E window), so
+  the window is the plain ten years from 2023-02-03 (`EPS_EXCLUDED` empty).
+- **Guides.** Every release's CFO outlook commentary gives the next quarter's total revenue as a dollar range ("We expect first quarter
+  2022 total revenue to be in the range of $27-29 billion, ..."), so each is a `guides` fact (the 2021 encoding, now on every date) read
+  as growth against the year-ago quarter as its release published it (the CRM and NFLX rule): BASE's revenue term runs from -7.2% (Q4
+  2022's $30-32.5 billion against $33,671M, -10.9% to -3.5%, at the midpoint) to +30.0% (Q1 2026's $53.5-56.5 billion against $42,314M,
+  +26.4% to +33.5%) plus the net buyback. The total expense,
+  capital expenditure and tax rate outlooks are cost components and words (the WFC and SCHW reading; display only), as are the Item 7.01
+  messages of 2022-11-09 and 2023-03-14 (lower 2023 total expense ranges) and the Q4 2025 and Q3 2026 words that operating income will be
+  above 2025's (no number, no margin step). No EPS or margin guide, so the last full year's EPS stands (FY21's $13.77 from 2022-02-04,
+  FY22's $8.59 from 2023-02-03, FY23's $14.87 from 2024-02-02, FY24's $23.86 from 2025-01-31, FY25's $23.49 from 2026-01-30).
+- **The symbol.** The 8-K of 2022-05-31 (accepted 16:18 ET, so from 2022-06-01) states that the Class A common stock "will begin trading
+  on The Nasdaq Global Select Market under the new ticker symbol 'META' prior to market open on June 9, 2022", a dated change rather than
+  an intention (the MVRS sentence of 2021 was one), so it is a `listings` fact effective 2022-06-09 (the SPGI and NEE encoding, new for
+  META): the models print NASDAQ: FB to 2022-06-03 and NASDAQ: META from 2022-06-10, and the "why" quotes the 8-K in place of the 2021
+  symbol note. The name stays Meta Platforms, Inc. (the 8-K of 2021-10-28).
+- **Dividends** (`dividends`, new for META; the PYPL encoding: the latest declared quarterly rate, annualized): $0.50 a quarter from the
+  8-K of the Q4 2023 release ("On February 1, 2024, Meta's board of directors declared a cash dividend of $0.50 per share ..."; from
+  2024-02-02) and $0.525 from the Q1 2025 10-Q ("Our board of directors increased our first quarter 2025 cash dividend by 5% to $0.525
+  ...", from 2025-05-01), the first filing that states it: the increase was announced in an unfiled press release, so the dates of
+  February to April 2025 keep $0.50 (a $0.10 a year difference). No later rate is stated (the Q1-Q3 2026 10-Qs state payments of $0.525,
+  asserted). Repurchases are quoted from each release's statement of cash flows, with the authorization increases the Q4 2022 and Q4
+  2023 8-Ks state in Item 8.01; they reach BASE through the history's diluted shares.
+- **Borrowings.** The first senior notes (August 2022) and every later offering are in the balance text as each release's balance sheet
+  states long-term debt ($9.9 billion at the end of 2022 to $83.7 billion in mid-2026); the notes 8-Ks add nothing else.
+- **Signals and rule T unchanged.** From the Q1 2024 release no filing reports Facebook monthly active users ("Beginning with our
+  Quarterly Report on Form 10-Q to be filed for the first quarter of 2024, we will no longer report DAUs, MAUs, ARPU, and MAP ...", the
+  FY2023 10-K), so that signal is n/r and scores BASE on the 136 dates from 2024-04-26 through `meta2_engine.py.tmpl`, the None-tolerant
+  copy (the BKR, SPGI, SCHW and NFLX encoding); the Family daily active people line is quoted, display only (the 2018-2021 batch did not
+  read Family metrics, and DAP is a different metric under MAU thresholds). The advertising line now comes from each release's segment
+  table. Revenue growth scores BEAR on every date (-4.5% to +33.1% against the start-up's 35%), MAU growth (1-4%) on every date it is
+  reported.
+- **Durability: DURABLE, risk 2.** No 10-K of the period uses the word "cyclical" (asserted); each names the fourth-quarter season ("Revenue
+  is traditionally seasonally strong in the fourth quarter of each year due in part to seasonal holiday demand."). The "why" quotes each
+  10-K's mission (from the FY2024 10-K "to build the future of human connection and the technology that makes it possible"), revenue,
+  user-retention and competition sentences.
+- **Live themes.** GENAI (from 2022-11-30) and GLP1 (2023-08-08) join the seven earlier; each is read as out of scope: GENAI's scope names
+  software seats, IT services and BPO hours, professional information, search, education content and mobility, GLP1's snacks, beverages and
+  devices, not a social network or online advertising. The FY2022-FY2025 10-Ks name generative AI as Meta's own investments and products,
+  and the FY2025 10-K adds "We also compete with companies in the development and application of AI, particularly with respect to the
+  development of frontier AI models, ..." (AI as a field Meta competes in, not a substitute for its apps that its 10-K names); the FY2025
+  10-K names the cloud only as capacity Meta buys, the FY2021 10-K blockchain and a stablecoin only as Meta's own Novi pilot, and every 10-K
+  e-commerce only as other companies' platforms and a body of law and "climate" only as natural disasters and the economy. The generator
+  asserts each 10-K's theme words are exactly these and the "why" quotes them (`theme_words`, text only). The watch list stays empty.
+- **Anachronism list:** Llama (2023-07-27), Meta Superintelligence Labs (2025-10-30) and Founder Alignment Agreement (2026-10-22), each
+  the earliest EDGAR full-text hit among 10-K, 10-Q and 8-K filings under Meta's CIK (approx); no model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates.** 12 models (2024-02-02 to 2024-04-19, on the Q4 2023 print) keep a false calendar-year
+  warning: Q4 2023's operating-margin change, +2095.2bp, read as a year (the OKE case; the figure is the release's own arithmetic).
+- **Controls** (`controls.py META 2022-01-01 2026-11-27`): 33 controls, 28 change dates only from their publication, 0 change an earlier
+  date; 5 are inert by design (each Q4 print's full-year revenue, as each 10-K is public on the print's first weekly date). The listing
+  reaches 2022-06-10, the first weekly date after its effective date, and none before; each dividend its first weekly date.
+- **Scans:** `leak_scan.py --from 2022-01-01` finds 0 hits in 172,764 (model, later token) pairs (positive control: the latest print's
+  tokens in 256 of 256 models); `forward_refs.py` 0 forward references in 75 facts; `selftext.py` 0 misses in 850 tokens against the 128
+  filings of 2012-2026. Its first run listed 11: 4 tokens carried from 2012-2021 filings not yet downloaded (found once they were), and 7
+  of the generator's own words (a derived "$76,388M" for FY2025's net income without the charge, and "AI" and "GLP" in the vintages' lists
+  of absent theme words), reworded before any outcome.
+- **Regression:** the 504 models of 2012-2021 rebuild byte-identical; the shared code changes are META entries in `firewall.py` (a later
+  dividend rate, a listing that names a symbol and a print without monthly active users) and three anachronism terms.
+- **Firewall:** FIREWALL_RESULT
+
+Seen in the build (method behaviour, not tuned):
+- **FAIR on 103 dates, CHEAP on 78, RICH on 75; legacy tier BUY 106, ACCUMULATE 96, WATCHLIST 40, AVOID 14.** By year: 2022 CHEAP 52;
+  2023 RICH 24, CHEAP 19, FAIR 9; 2024 FAIR 29, RICH 23; 2025 FAIR 26, RICH 22, CHEAP 4; 2026 FAIR 39, RICH 6, CHEAP 3.
+- **The multiple swings with the last full year.** On FY20's $10.09 (the 4 dates of January 2022) the stock traded at 29.9-32.9x; on
+  FY21's $13.77 (2022-02-04 to 2023-01-27) at 6.6-17.2x against a window median of 28.4-30.3x, the 0th-4th percentile of its own range
+  (CHEAP on all 52 dates of 2022); on FY22's $8.59, a GAAP year with the restructuring in (from 2023-02-03), at 19.8-45.9x against a
+  27.9-28.5x median (11th-81st percentile); on FY23's $14.87 (from 2024-02-02) at 29.8-43.5x (64th-91st); on FY24's $23.86 (from
+  2025-01-31) at 21.0-32.9x against a 24.7-24.8x median (25th-88th); on FY25's $23.49 (from 2026-01-30) at 22.4-32.0x against 24.5-24.7x
+  (34th-93rd). The median falls as the 2015-2017 hypergrowth years leave the window.
+- **BEAR is FY2022's -37.6%** (the worst year of the history) from 2023-02-03, FY2019's -15.1% before; BULL the history's EPS CAGR (+40.9%,
+  +47.9%, +34.4%, +33.6%, +38.3%, then +23.6%/yr on the FY2025 vintage, BASE's rate where higher) and XBULL the best two-year run
+  (+104.4%/yr, FY15-FY17, to the FY2025 10-K; then FY22-FY24's +66.7%/yr).
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed and classified offline by
+`retro/generators/meta/sens_meta_2226.py`; no outcome consulted):
+- every signal at its XBULL value: 160 classes (101 FAIR to CHEAP, 32 RICH to CHEAP, 27 RICH to FAIR), no tier; at its BEAR value: 112
+  (102 FAIR to RICH, 7 CHEAP to RICH, 3 CHEAP to FAIR), no tier: the frozen rule-T bands (a start-up's growth) keep revenue growth at
+  BEAR, so the class rests on the other signals and the multiple;
+- a five-year P/E window: 90 classes (69 FAIR to RICH, 13 CHEAP to RICH, 8 CHEAP to FAIR, 2022-01-07 to 2026-11-27) and 154 tiers;
+- FY2022, FY2023 and FY2025 at figures derived from the per-share effects ($9.83, $15.56, $29.69): 63 classes (33 FAIR to CHEAP, 27 RICH to
+  FAIR, 3 RICH to CHEAP, from 2023-05-19) and 99 tiers; FY2025 alone at $29.69 (GAAP $23.49 plus the charge's $6.20): 37 classes (31 FAIR
+  to CHEAP, 5 RICH to FAIR, 1 RICH to CHEAP, from 2026-02-06) and 42 tiers, the batch's largest EPS call;
+- rule T without the start-up year's change: 38 classes (35 FAIR to RICH, 3 RICH to FAIR), no tier;
+- the 2022-2026 next-quarter revenue ranges unused (the latest quarter's growth instead): 22 classes (11 RICH to FAIR, 10 FAIR to RICH, 1
+  FAIR to CHEAP) and 26 tiers;
+- Family daily active people growth in the MAU signal's place from Q1 2024: 18 classes (FAIR to RICH, 2024-08-02 to 2026-11-27), no tier;
+- BASE without the net buyback: 2 classes (RICH to FAIR, 2023-09-29 to 2023-10-27), 4 tiers;
+- FY2012 kept at GAAP $0.01 (the 2022 dates whose vintage still holds it) and no dividend: none.
+
+Judgement calls that could carry hindsight:
+- every year kept at GAAP with its listed one-offs in, FY2025's $15.93 billion tax charge above all (37 classes at the derived $29.69; the
+  releases give a quarter's per-share effect and a year's tax rate, never a year's EPS without them);
+- Facebook monthly active users scored BASE (n/r) from Q1 2024 rather than read through Family daily active people (18 classes; a builder
+  who knows the later user trend could choose either);
+- GENAI read as out of scope although the FY2025 10-K names AI as a field Meta competes in (a builder who knows what AI did to search
+  and software could read it otherwise; no class moves on the theme slot, which stays at BASE);
+- the symbol from the 8-K of 2022-05-31's stated date, the $0.525 dividend from the first filing that states it (label and a $0.10 a year
+  difference), and the 2026 stock dividend, preferred stock and forward sales left as text (none paid, issued or settled by the last date);
+- carried from earlier batches: the frozen signals chosen by a builder who knows what Facebook became (160 classes at XBULL, 112 at
+  BEAR), the start-up year in rule T (38), the ten-year window (90 at five years), the per-share effects read as no figure.
+
+The hindsight results are in `staging/retrospective/META/FINDINGS.md`, "2022-2026": hypotheses, never inputs.
+
 ## AXP (American Express Company): the forty-eighth ticker, in staging, 2008-2009
 
 The AXP series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

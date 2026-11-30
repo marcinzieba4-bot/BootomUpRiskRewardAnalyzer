@@ -2873,6 +2873,24 @@
     "first_seen": "2025-01-30",
     "approx": true,
     "note": "Meta's paid verification subscription (META 2018-2021); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the FY2024 10-K 0001326801-25-000017 filed 2025-01-30; not read beyond the search result; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Llama",
+    "first_seen": "2023-07-27",
+    "approx": true,
+    "note": "Meta's large language models (META 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the Q2 2023 release 0001326801-23-000089 (accepted 2023-07-26 16:06 ET, after the close); no model of any ticker contains the word"
+   },
+   {
+    "term": "Meta Superintelligence Labs",
+    "first_seen": "2025-10-30",
+    "approx": true,
+    "note": "Meta's AI research organization (META 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the Q3 2025 release 0001628280-25-047114 (accepted 2025-10-29 16:08 ET, after the close); no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Founder Alignment Agreement",
+    "first_seen": "2026-10-22",
+    "approx": true,
+    "note": "the agreement with Mark Zuckerberg on the Class C stock dividend (META 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the 8-K 0001628280-26-066700 with the Q3 2026 release (accepted 2026-10-21 16:03 ET, after the close); no model of any ticker contains the phrase"
    }
   ]
  }

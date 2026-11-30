@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  META  ·  Meta Platforms, Inc.  ·  $297.89  ·  RETROSPECTIVE as of 2023-09-08
+  Signal: ◎ ACCUMULATE   Ratio B: 0.85x   Adj gap: -0.48  [MODESTLY OVERVALUED]
+  Point-in-time: 16 sources, latest published 2023-09-08; latest print Q2 2023 (Jul 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Advertising                   $136.35  $136.35  $248.19    +0.00   +111.84
+    -1.1% revenue in FY22
+  Other revenue                 $  0.97  $ 0.97  $ 1.76    +0.00    +0.79
+    +12.1% revenue in FY22
+  Reality Labs                  $  2.59  $ 2.59  $ 4.72    +0.00    +2.13
+    -5.1% revenue in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $139.91  $139.91  $254.67    +0.00   +114.76
+  FY2023E = FY22 $116.609B × (1 + 20.0%: the Q3 2023 revenue guide $32-34.5B vs $27,714M a year earlier, YoY, applied to the year (no FY23 revenue guide)); split pro rata to FY22 revenue by source (FY22 growth)
+  Q2 2023 (Jul 26): revenue $31.999B +11.0% YoY (+11.7% QoQ); MAUs +3% YoY; R&D + M&S + G&A +9.1%;
+  gross margin 81.42% (-56.5bp); operating margin 29.35% (+35.2bp); EPS $2.98 vs $2.46
+  Revenue: revenue $31,999M vs $28,822M a year earlier, $28,645M the quarter before; advertising revenue $31,498M vs $28,152M a year earlier (the segment table: 'Advertising | 31,498 | 28,152 | 59,599 | 55,150'); users: 'Facebook monthly active users (MAUs) – MAUs were 3.03 billion as of June 30, 2023, an increase of 3% year-over-year.' 'Facebook daily active users (DAUs) – DAUs were 2.06 billion on average for June 2023, an increase of 5% year-over-year.'; GAAP diluted EPS $2.98 vs $2.46 (one-offs in, as published: 'The second quarter 2023 general and administrative expenses include accrued legal expenses of $1.87 billion, which mostly relate to the fine imposed by the Irish Data Protection Commission in the ongoing data transfers matter and the adoption of new fining guidelines by the European Data Protection Board.' 'These charges lowered our operating margin by two percentage points and three percentage points for the three and six months ended June 30, 2023, respectively, and our diluted EPS by $0.25 and $0.61 for the three and six months ended June 30, 2023, respectively.'); diluted shares 2,612M (GAAP)
+  Q3 2023: revenue guide in numbers, Q3 2023 revenue guide $32-34.5B vs $27,714M a year earlier (META58), no EPS or margin guide; the release's outlook commentary: 'We expect third quarter 2023 total revenue to be in the range of $32-34.5 billion.' and 'We anticipate our full-year 2023 total expenses will be in the range of $88-91 billion, increased from our prior range of $86-90 billion due to legal-related expenses recorded in the second quarter of 2023.' (total expenses: a cost component, display only)
+
+  FY2023E EPS check:  $139.910B × 24.7% pre-tax × (1−19.5%) ÷ 2.612B  =  $10.65  (FY2023E: no EPS guide in numbers, FY22's $8.59 stands)
+  FY2025E BEAR check: $139.910B × 24.7% ÷ 2.653B  =  $10.49  (scenario $3.34)
+  FY2025E BULL check: $254.670B × 25.1% ÷ 2.653B  =  $19.40  (scenario $15.52)
+  Every 1pp of pre-tax margin ≈ $0.431 EPS ≈ $12.03/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        +35.0%    ≥78.0%   ≥121.0%   ≥186.0%    +11.0%  ⚠ BEAR  █░░░
+  Gross margin change                 -4030.0bp  ≥-1880.0bp  ≥280.0bp  ≥1690.0bp   -56.5bp  ◦ BASE  ██░░
+  Opex growth less revenue            +208.0pp   ≤56.0pp  ≤-96.0pp  ≤-142.0pp    -1.9pp  ◦ BASE  ██░░
+  Monthly active user growth            +24.0%    ≥39.0%    ≥54.0%    ≥69.0%     +3.0%  ⚠ BEAR  █░░░
+  Operating margin change             -4620.0bp  ≥-500.0bp  ≥3630.0bp  ≥6080.0bp   +35.2bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.96 / 4.00  (back-solved from $297.89 + 15% hurdle)
+  SCA adjustment:    -0.07  ·  EPP-distance adj -0.10  →  Adj composite 1.48  →  Gap -0.48  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenue -1.1%, gross margin 78.3%; Q2 monthly active users +3%, gross margin 81.42% (-56bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 34.7x FY23E vs a 27.9x 10.0-yr median (72nd percentile of its own range)  (-0.37 × 25%  =  -0.092)
+    -  Growth vs own history: Q3 2023 revenue guide $32-34.5B vs $27,714M a year earlier +15.47-24.49% vs a 37.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $53.446B, long-term debt $18,382M; operating lease liabilities $1,396M current and $16,440M non-current (Q2 2023), FY22 free cash flow $18.439B (free cash flow $18,439M (the 10-K's reconciliation, the company's definition of the year)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +11.0%    +35.0%  +24.0%  Advertisers cut budgets: fewer ads de…
+  Gross margin change                  -56.5bp  -4030.0bp  -3973.5bp  Data-center and infrastructure costs …
+  Opex growth less revenue              -1.9pp  +208.0pp  +209.9pp  Hiring and R&D do not slow with revenue
+  Monthly active user growth             +3.0%    +24.0%  +21.0%  User growth stalls: fewer people to s…
+  Operating margin change              +35.2bp  -4620.0bp  -4655.2bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a soc…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$179.00  (model)  /  $65.13 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from +2.6% (Q1 2023) to +11.0% YoY (Q2 2023), +11.7% on the quarter before;
+  the bear case needs a downturn in gross margin (-56.5bp now)
+  and user growth (+3% MAUs YoY) giving way. User growth slows first; the bear needs advertisers' budgets to give way
+  as growth in users and engagement slows.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.59  (FY2023E: no EPS guide in numbers, FY22's $8.59 stands)
+  Min viable P/E at panic:          20x  [median of calendar-year P/E lows: 2013 70.8x, 2014 48.7x, 2015 57.4x, 2016 27.0x, 2017 21.7x, 2018 16.4x, 2019 20.5x, 2020 14.5x, 2021 17.8x, 2022 10.4x, 2023 14.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $171.80/share
+  Current $297.89 vs Updated EPP $171.80:  +73%  ⚠ far above floor — large drawdown room
+  Bear $65.13 vs Updated EPP $171.80:  -62%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                78.0      +67.0   BASE floor (vs +11 now)
+  Gross margin change                        -1880.0    -1823.5   BASE floor (vs -56 now)
+  Opex growth less revenue                      56.0      +57.9   BASE floor (vs -2 now)
+  Monthly active user growth                    39.0      +36.0   BASE floor (vs +3 now)
+  Operating margin change                     -500.0     -535.2   BASE floor (vs +35 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.59 × (1+17.2%)² = $11.80
+  At 27x P/E (conservative):  $318.55/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $318.55  (▲20.66 from $297.89)
+  Conservative total return:  +7% over 2yr  = +3%/yr
+
+  17.2% EPS growth is what is left once the premium multiple (34.7x)
+  mean-reverts to 27x. Breakeven at 27x needs FY2025E EPS of $11.03,
+  i.e. 13.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-05-18)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $88.09  –  $326.20  (at 88th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         54% annualized (250 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.68
+  1-sigma range (1yr):  $137.92  –  $457.86  ($297.89 ± 54%)
+  2-sigma range (1yr):  $-22.04  –  $617.82
+  ────────────────────────────────────────────────────────────
+  Bear $65.13 requires:  ~1.5σ price move  (within normal vol range)
+  An advertising business whose revenue follows its users and advertisers' budgets: the stock is +235% off its November
+  low (52 weeks, or since the listing) while revenue went from +2.6% (Q1 2023) to +11.0% YoY (Q2 2023), +11.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.34   19.5x  $  65.13    40.7%     19.6%   +21.1pp  EPS -37.6%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE       12.20   27.9x  $ 340.38    44.2%     60.0%   -15.7pp  EPS +19.2%/yr (Q3 guide YoY + margin + buyback); P/E at its 10.0-yr median
+  BULL       15.52   36.8x  $ 571.14    12.7%     17.2%    -4.5pp  EPS +34.4%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      35.89   68.7x  $2,465.64     2.4%      3.2%    -0.9pp  EPS +104.4%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $308.48  /  Market EV: $394.94  /  Current: $297.89
+  Conservative EV (2yr, ④): $318.55 + $0.00 divs = $318.55 total value
+  Downside (→ Bear $65.13): 78.1%   Upside (→ Bull $571.14): 91.7%   Ratio B 0.85x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $297.89 the market needs $393.96 in two years —
+  between the BASE and BULL cases. That is a market composite of 1.96 against a model
+  read of 1.48: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.85x     +73%    -0.48  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.29x     +73%    -0.06  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.77x     +73%    -0.88  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.79x     +73%    -0.42  MODESTLY OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.92x     +73%    -0.53  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.85x     +73%    -0.18  FAIRLY VALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.85x     +51%    -0.48  MODESTLY OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.85x     +73%    -0.34  MODESTLY OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2023 print (the quarter ends in September) — revenue against the Q3 2023 revenue guide $32-34.5B vs $27,714M a year earlier: +15.47-24.49% YoY
+  (2) Gross margin — -56.5bp in Q2 2023: data-center and infrastructure costs against revenue, what must hold if revenue does not
+  (3) The Q3 2023 revenue guide, +15.5% to +24.5% YoY: each release's outlook commentary gives the next quarter's total revenue range; Facebook daily active users and the advertising revenue line are in each release
+  (4) Users — monthly active users +3% YoY in Q2 2023 (the rule-T years: +69%, +39%): slower user growth would show here before revenue
+  (5) Capital structure at 35x — repurchases of Class A common stock $898M in the quarter (the release's statement of cash flows)
+  ◎ ACCUMULATE  |  EPP floor $171.80  |  ADD below ~$289.32  |  TRIM above $571.14
+════════════════════════════════════════════════════════════════════════
+
