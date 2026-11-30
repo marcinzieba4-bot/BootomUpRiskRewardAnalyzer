@@ -1115,7 +1115,19 @@ touching either directory.
   n/r from Q1 2012, consolidated subscribers n/r from Q4 2012, through `nflx2_engine.py.tmpl`, the None-tolerant copy; the convertible
   notes, the 2021 notes and the conversion are balance text; DURABLE, CLOUD out of scope on the 10-Ks' own AWS words (text only), STREAMING
   not live; CHEAP 64, FAIR 22, RICH 123 of 209 dates (RICH on all 50 of 2013 on FY12's $0.29); the signals at BEAR move 36 classes, no
-  EPS guide in 2010 16; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "NFLX 2010-2013").
+  EPS guide in 2010 16; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "NFLX 2010-2013"). From 2014 (a full-data batch, `gen_nflx_1417.py` appending to the 2008-2013
+  sheet, every earlier fact asserted unchanged): the FY2013-FY2016 10-Ks are four more vintages, GAAP every year (FY13 $1.85, FY14 $4.32,
+  FY15 $0.28, FY16 $0.43; the Q4 2014 and Q4 2015 tax accrual releases under half the year), the ten fiscal years to the latest one (2006
+  and the FY2005 note leave with the FY2016 10-K); the seven-for-one split is the second `splits` record, effective on Yahoo's date,
+  2015-07-15 (prices as traded, x70 then x10; per-share facts published before it divided by 7 by the shared on_basis helper, now in
+  `build_nflx.py`); no fiscal-year guide, so the last full year's EPS stands (the rollover rule; the break-even and operating income words
+  and the 2017 revenue bound give no field); the letters' forecast column is streaming-only to Q4 2016 (no total derived, so BASE is the
+  latest quarter's revenue growth) and from the Q1 2017 letter a consolidated revenue point (the level rule); the FY2017 "about 7%"
+  operating margin target is a guided step (+270bp); the subscriber signal reads the global streaming members from the Q1 2014 letter
+  (n/r on Q4 2013) through `nflx3_engine.py.tmpl`; CLOUD, ECOMMERCE, STREAMING (Netflix's own market, the LLY GLP1 reading) and
+  ENERGY_TRANSITION out of scope (text only); "Narcos" and "Stranger Things" join the anachronism list; RICH on all 209 dates (96-1,252x
+  the last full year's EPS), and only a five-year window moves a class (67); built in a new session without opening the 2008-2013
+  outcomes or findings (retro/README.md, "NFLX 2014-2017").
   META (Facebook, Inc., NASDAQ: FB, CIK 1326801), the forty-ninth ticker, from its 2012-05-18 listing (2012-05-18 to 2013-12-31 so far),
   a full-data batch: META is the series key and Yahoo's symbol, the models print Facebook, Inc. and FB (`LISTED_SYMBOL`, the BKR
   encoding); every weekly date before the listing (228, 2008-01-04 to 2012-05-11) is refused, no pre-IPO price standing in (the CTVA and
