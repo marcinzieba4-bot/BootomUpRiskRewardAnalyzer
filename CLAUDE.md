@@ -1121,6 +1121,18 @@ touching either directory.
   share of revenue, the expense gap and the pre-tax margin, rule T over 1997-2006; dividends $0.15, then $0.18 from the Q4 2007 supplement;
   DURABLE (no 10-K says cyclical), no live theme; Loyalty Partner, Accertify, Centurion Lounge, InAuth and Resy join the anachronism list;
   CHEAP on all 105 dates (BUY 90, ACCUMULATE 8, WATCHLIST 7); the signals at BEAR move 22 classes, a five-year window 15, Yahoo's adjusted
-  prices 6, no guide reading any (retro/README.md, "AXP").
+  prices 6, no guide reading any (retro/README.md, "AXP") From 2010 (a full-data batch, `gen_axp_1013.py` appending
+  to the 2008-2009 sheet, every earlier fact asserted unchanged): four more vintages (the FY2009-FY2012 10-Ks, ten years each, 2005 on from
+  their five-year summaries on the two-class method, the years before from the FY2008 vintage); GAAP from continuing operations (FY09
+  $1.54 after the preferred accretion, FY10 $3.35, FY11 $4.09), except FY2012 at the Q4 2012 release's $4.40 excluding the restructuring,
+  the Membership Rewards estimation expense and the cardmember reimbursements (GAAP $3.89; the ACN rule, in every vintage that holds the
+  year; 33 classes, the batch's largest EPS call); the 2010 prints read across the prospective consolidation of the securitized loans, as
+  published (a seam); no guide in numbers in any filing (the 2011-01-19 and 2013-01-10 pre-announcements give a quarter's EPS, no field), so
+  the last full year stands and BASE is the latest quarter's revenue growth plus the buyback; dividends $0.20 (8-K of 2012-03-26) and $0.23
+  (8-K of 2013-04-30), the capital-plan 8-Ks intentions; DURABLE ("countercyclical" is the capital buffer), CLOUD out of scope from
+  2012-10-30 with every live theme's scope quoted (no 10-K names cloud); RICH 65 (50 of 2010, on FY09's $1.54), CHEAP 114 (2011-2012),
+  FAIR 30 of 209 dates; a five-year window moves 114 classes, the signals at BEAR 64; a first-draft text leak (later 10-K years in the
+  FY2009-FY2011 vintages' "why") was caught by a year scan and corrected before any commit; built in a new session without opening the
+  2008-2009 outcomes or findings (retro/README.md, "AXP 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
