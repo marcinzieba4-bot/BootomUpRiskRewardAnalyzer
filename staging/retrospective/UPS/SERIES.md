@@ -736,3 +736,259 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $206.59 | UPS Q3 2021 results | 2.25 | -0.49 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -15.0% | -19.9pp | -16.9% | ✗ |
 | 2021-12-23 | $212.19 | UPS Q3 2021 results | 2.25 | -0.82 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -19.5% | -22.9pp | -19.2% | ✓ |
 | 2021-12-31 | $214.34 | UPS Q3 2021 results | 2.25 | -0.91 | 1.39x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -20.8% | -23.6pp | -20.2% | ✓ |
+| 2022-01-07 | $218.16 | UPS Q3 2021 results | 2.25 | -1.04 | 1.53x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -21.5% | -24.7pp | -21.7% | ✓ |
+| 2022-01-14 | $206.54 | UPS Q3 2021 results | 2.25 | -0.47 | 1.14x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -17.3% | -22.6pp | -17.5% | ✗ |
+| 2022-01-21 | $201.95 | UPS Q3 2021 results | 2.25 | -0.33 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -16.1% | -29.2pp | -15.8% | ✗ |
+| 2022-01-28 | $198.25 | UPS Q3 2021 results | 2.25 | -0.21 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -13.3% | -26.5pp | -14.4% | ✗ |
+| 2022-02-02 | $232.11 | UPS Q4 2021 results | 2.45 | -0.61 | 1.13x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -33.5% | -44.4pp | -27.2% | ✓ |
+| 2022-02-11 | $213.49 | UPS Q4 2021 results | 2.45 | -0.08 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -25.6% | -42.3pp | -21.3% | ✗ |
+| 2022-02-18 | $209.36 | UPS Q4 2021 results | 2.45 | +0.03 | 0.51x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -23.1% | -41.1pp | -20.1% | ✗ |
+| 2022-02-25 | $209.95 | UPS Q4 2021 results | 2.45 | +0.02 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -23.2% | -42.1pp | -20.6% | ✗ |
+| 2022-03-04 | $210.39 | UPS Q4 2021 results | 2.45 | +0.01 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -22.4% | -43.9pp | -21.1% | ✗ |
+| 2022-03-11 | $203.90 | UPS Q4 2021 results | 2.45 | +0.17 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.9% | -42.7pp | -18.9% | ✗ |
+| 2022-03-18 | $219.78 | UPS Q4 2021 results | 2.45 | -0.29 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -25.2% | -43.6pp | -25.1% | ✗ |
+| 2022-03-25 | $215.35 | UPS Q4 2021 results | 2.45 | -0.14 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -21.4% | -39.1pp | -23.8% | ✗ |
+| 2022-04-01 | $206.64 | UPS Q4 2021 results | 2.45 | +0.10 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -22.4% | -40.6pp | -21.0% | ✗ |
+| 2022-04-08 | $190.97 | UPS Q4 2021 results | 2.45 | +0.51 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.8% | -33.6pp | -14.8% | ✗ |
+| 2022-04-14 | $188.02 | UPS Q4 2021 results | 2.45 | +0.61 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.2% | -35.9pp | -13.9% | ✗ |
+| 2022-04-22 | $187.15 | UPS Q4 2021 results | 2.45 | +0.63 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -15.6% | -35.9pp | -14.1% | ✗ |
+| 2022-04-27 | $186.40 | UPS Q1 2022 results | 2.10 | +0.30 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.0% | -39.0pp | -14.1% | ✗ |
+| 2022-05-06 | $179.92 | UPS Q1 2022 results | 2.10 | +0.67 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.4% | -40.2pp | -11.4% | ✗ |
+| 2022-05-13 | $178.04 | UPS Q1 2022 results | 2.10 | +0.71 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.2% | -41.2pp | -10.7% | ✗ |
+| 2022-05-20 | $171.04 | UPS Q1 2022 results | 2.10 | +0.84 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -6.2% | -45.7pp | -7.3% | ✗ |
+| 2022-05-27 | $182.53 | UPS Q1 2022 results | 2.10 | +0.41 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.0% | -47.7pp | -13.4% | ✗ |
+| 2022-06-03 | $185.49 | UPS Q1 2022 results | 2.10 | +0.33 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -18.5% | -50.3pp | -15.1% | ✗ |
+| 2022-06-10 | $173.05 | UPS Q1 2022 results | 2.10 | +0.80 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -13.1% | -53.9pp | -9.4% | ✗ |
+| 2022-06-17 | $171.07 | UPS Q1 2022 results | 2.10 | +0.84 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -13.1% | -65.8pp | -8.8% | ✗ |
+| 2022-06-24 | $183.30 | UPS Q1 2022 results | 2.10 | +0.39 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.4% | -60.0pp | -15.2% | ✗ |
+| 2022-07-01 | $184.99 | UPS Q1 2022 results | 2.10 | +0.34 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -19.6% | -66.2pp | -16.4% | ✗ |
+| 2022-07-08 | $185.40 | UPS Q1 2022 results | 2.10 | +0.33 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.0% | -66.3pp | -17.0% | ✗ |
+| 2022-07-15 | $182.59 | UPS Q1 2022 results | 2.10 | +0.41 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.1% | -63.3pp | -16.2% | ✗ |
+| 2022-07-22 | $187.98 | UPS Q1 2022 results | 2.10 | +0.24 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -16.0% | -59.7pp | -19.0% | ✗ |
+| 2022-07-27 | $183.90 | UPS Q2 2022 results | 2.10 | +0.37 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -23.0% | -62.1pp | -17.7% | ✗ |
+| 2022-08-05 | $196.76 | UPS Q2 2022 results | 2.10 | -0.02 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -29.5% | -57.8pp | -23.8% | ✗ |
+| 2022-08-12 | $204.89 | UPS Q2 2022 results | 2.10 | -0.21 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -33.6% | -61.6pp | -27.3% | ✗ |
+| 2022-08-19 | $208.43 | UPS Q2 2022 results | 2.10 | -0.30 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -31.9% | -67.7pp | -29.0% | ✗ |
+| 2022-08-26 | $198.93 | UPS Q2 2022 results | 2.10 | -0.08 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -28.5% | -70.2pp | -26.0% | ✗ |
+| 2022-09-02 | $196.05 | UPS Q2 2022 results | 2.10 | +0.01 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -27.9% | -75.0pp | -25.3% | ✗ |
+| 2022-09-09 | $198.69 | UPS Q2 2022 results | 2.10 | -0.07 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -28.6% | -66.3pp | -26.6% | ✗ |
+| 2022-09-16 | $176.71 | UPS Q2 2022 results | 2.10 | +0.73 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -19.8% | -68.8pp | -17.8% | ✗ |
+| 2022-09-23 | $164.33 | UPS Q2 2022 results | 2.10 | +0.95 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -13.8% | -72.3pp | -11.9% | ✗ |
+| 2022-09-30 | $161.54 | UPS Q2 2022 results | 2.10 | +0.99 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -7.6% | -72.0pp | -10.7% | ✗ |
+| 2022-10-07 | $159.14 | UPS Q2 2022 results | 2.10 | +1.03 | -0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -9.5% | -69.7pp | -9.6% | ✗ |
+| 2022-10-14 | $161.68 | UPS Q2 2022 results | 2.10 | +0.98 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -8.8% | -76.0pp | -11.3% | ✗ |
+| 2022-10-21 | $165.55 | UPS Q2 2022 results | 2.10 | +0.92 | -0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.9% | -72.4pp | -13.6% | ✗ |
+| 2022-10-26 | $168.99 | UPS Q3 2022 results | 2.15 | +0.91 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.0% | -66.2pp | -15.5% | ✗ |
+| 2022-11-04 | $165.69 | UPS Q3 2022 results | 2.15 | +0.96 | -0.00x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -12.0% | -66.9pp | -13.9% | ✗ |
+| 2022-11-11 | $178.19 | UPS Q3 2022 results | 2.15 | +0.74 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -19.8% | -73.4pp | -20.0% | ✗ |
+| 2022-11-18 | $178.97 | UPS Q3 2022 results | 2.15 | +0.72 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.2% | -69.2pp | -20.5% | ✗ |
+| 2022-11-25 | $182.52 | UPS Q3 2022 results | 2.15 | +0.45 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -17.5% | -69.4pp | -22.2% | ✗ |
+| 2022-12-02 | $189.39 | UPS Q3 2022 results | 2.15 | +0.23 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -22.4% | -74.0pp | -25.2% | ✗ |
+| 2022-12-09 | $177.64 | UPS Q3 2022 results | 2.15 | +0.75 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.3% | -77.5pp | -20.5% | ✗ |
+| 2022-12-16 | $178.20 | UPS Q3 2022 results | 2.15 | +0.74 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.6% | -81.9pp | -21.1% | ✗ |
+| 2022-12-23 | $177.01 | UPS Q3 2022 results | 2.15 | +0.76 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -21.6% | -80.5pp | -21.0% | ✗ |
+| 2022-12-30 | $173.84 | UPS Q3 2022 results | 2.15 | +0.82 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -20.4% | -77.8pp | -19.8% | ✗ |
+| 2023-01-06 | $178.95 | UPS Q3 2022 results | 2.15 | +0.52 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -23.3% | -80.3pp | -22.4% | ✗ |
+| 2023-01-13 | $182.15 | UPS Q3 2022 results | 2.15 | +0.44 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -24.2% | -73.6pp | -24.1% | ✗ |
+| 2023-01-20 | $178.13 | UPS Q3 2022 results | 2.15 | +0.54 | 0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -19.9% | -74.3pp | -22.6% | ✗ |
+| 2023-01-27 | $182.09 | UPS Q3 2022 results | 2.15 | +0.45 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -18.0% | -69.2pp | -24.6% | ✗ |
+| 2023-02-01 | $184.98 | UPS Q4 2022 results | 1.65 | -0.42 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -31.2% | -81.1pp | -26.0% | ✗ |
+| 2023-02-10 | $185.22 | UPS Q4 2022 results | 1.65 | -0.43 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -31.3% | -82.9pp | -26.5% | ✗ |
+| 2023-02-17 | $183.21 | UPS Q4 2022 results | 1.65 | -0.40 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -30.4% | -83.4pp | -26.0% | ✗ |
+| 2023-02-24 | $180.15 | UPS Q4 2022 results | 1.65 | -0.36 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -28.3% | -82.4pp | -25.1% | ✗ |
+| 2023-03-03 | $185.68 | UPS Q4 2022 results | 1.65 | -0.43 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -28.8% | -76.6pp | -27.6% | ✗ |
+| 2023-03-10 | $181.54 | UPS Q4 2022 results | 1.65 | -0.38 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -26.4% | -75.2pp | -26.3% | ✗ |
+| 2023-03-17 | $186.79 | UPS Q4 2022 results | 1.65 | -0.45 | 0.09x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -29.8% | -78.4pp | -28.8% | ✗ |
+| 2023-03-24 | $186.07 | UPS Q4 2022 results | 1.65 | -0.44 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -30.8% | -79.3pp | -28.9% | ✗ |
+| 2023-03-31 | $193.99 | UPS Q4 2022 results | 1.65 | -0.56 | 0.16x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -36.8% | -75.9pp | -32.1% | ✓ |
+| 2023-04-06 | $188.58 | UPS Q4 2022 results | 1.65 | -0.48 | 0.11x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -41.3% | -68.2pp | -30.7% | ✗ |
+| 2023-04-14 | $192.87 | UPS Q4 2022 results | 1.65 | -0.55 | 0.15x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -42.1% | -76.2pp | -32.8% | ✓ |
+| 2023-04-21 | $195.21 | UPS Q4 2022 results | 1.65 | -0.58 | 0.17x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -44.0% | -72.1pp | -34.0% | ✓ |
+| 2023-04-26 | $172.57 | UPS Q1 2023 results | 1.50 | -0.52 | -0.02x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -35.7% | -75.3pp | -25.9% | ✓ |
+| 2023-05-05 | $175.74 | UPS Q1 2023 results | 1.50 | -0.56 | 0.01x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -38.2% | -78.1pp | -27.9% | ✓ |
+| 2023-05-12 | $168.50 | UPS Q1 2023 results | 1.50 | -0.47 | -0.03x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -33.2% | -78.2pp | -25.4% | ✗ |
+| 2023-05-19 | $170.93 | UPS Q1 2023 results | 1.50 | -0.50 | -0.01x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -34.4% | -79.8pp | -27.0% | ✓ |
+| 2023-05-26 | $171.57 | UPS Q1 2023 results | 1.50 | -0.51 | -0.01x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -36.8% | -78.0pp | -27.8% | ✓ |
+| 2023-06-02 | $170.14 | UPS Q1 2023 results | 1.50 | -0.49 | -0.02x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -35.1% | -76.9pp | -27.6% | ✗ |
+| 2023-06-09 | $170.49 | UPS Q1 2023 results | 1.50 | -0.50 | -0.02x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -34.1% | -76.8pp | -28.2% | ✓ |
+| 2023-06-16 | $178.58 | UPS Q1 2023 results | 1.50 | -0.59 | 0.04x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -36.1% | -76.0pp | -31.8% | ✓ |
+| 2023-06-23 | $169.29 | UPS Q1 2023 results | 1.50 | -0.49 | -0.03x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -33.0% | -74.8pp | -28.5% | ✗ |
+| 2023-06-30 | $179.25 | UPS Q1 2023 results | 1.50 | -0.60 | 0.05x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -36.4% | -79.0pp | -32.8% | ✓ |
+| 2023-07-07 | $179.76 | UPS Q1 2023 results | 1.50 | -0.61 | 0.05x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -36.6% | -81.4pp | -33.3% | ✓ |
+| 2023-07-14 | $185.26 | UPS Q1 2023 results | 1.50 | -0.67 | 0.10x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -38.9% | -81.1pp | -35.7% | ✓ |
+| 2023-07-21 | $187.30 | UPS Q1 2023 results | 1.50 | -0.70 | 0.11x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -40.2% | -82.4pp | -36.9% | ✓ |
+| 2023-07-28 | $187.89 | UPS Q1 2023 results | 1.50 | -0.71 | 0.12x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -39.0% | -81.5pp | -37.4% | ✓ |
+| 2023-08-04 | $180.94 | UPS Q1 2023 results | 1.50 | -0.63 | 0.06x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -45.8% | -90.2pp | -35.4% | ✓ |
+| 2023-08-09 | $179.37 | UPS Q2 2023 results | 1.65 | -0.62 | 0.05x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -44.4% | -90.5pp | -35.2% | ✓ |
+| 2023-08-18 | $171.24 | UPS Q2 2023 results | 1.65 | -0.55 | -0.01x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -41.9% | -92.4pp | -32.7% | ✓ |
+| 2023-08-25 | $168.87 | UPS Q2 2023 results | 1.65 | -0.53 | -0.02x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -40.3% | -89.5pp | -32.2% | ✓ |
+| 2023-09-01 | $168.00 | UPS Q2 2023 results | 1.65 | -0.52 | -0.03x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | -40.2% | -86.3pp | -32.3% | ✓ |
+| 2023-09-08 | $161.04 | UPS Q2 2023 results | 1.65 | -0.46 | -0.07x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -39.5% | -88.3pp | -29.9% | ✗ |
+| 2023-09-15 | $160.49 | UPS Q2 2023 results | 1.65 | -0.46 | -0.08x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | -39.5% | -91.4pp | -30.2% | ✗ |
+| 2023-09-22 | $153.78 | UPS Q2 2023 results | 1.65 | -0.20 | -0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -36.7% | -95.0pp | -27.7% | ✗ |
+| 2023-09-29 | $155.87 | UPS Q2 2023 results | 1.65 | -0.42 | -0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -37.4% | -96.0pp | -29.3% | ✗ |
+| 2023-10-06 | $154.27 | UPS Q2 2023 results | 1.65 | -0.21 | -0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -35.4% | -95.1pp | -29.2% | ✗ |
+| 2023-10-13 | $155.08 | UPS Q2 2023 results | 1.65 | -0.21 | -0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -37.9% | -94.9pp | -30.2% | ✗ |
+| 2023-10-20 | $151.96 | UPS Q2 2023 results | 1.65 | -0.18 | -0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -34.2% | -97.0pp | -29.4% | ✗ |
+| 2023-10-27 | $134.83 | UPS Q3 2023 results | 1.50 | -0.29 | -0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -24.1% | -94.5pp | -21.1% | ✗ |
+| 2023-11-03 | $142.86 | UPS Q3 2023 results | 1.50 | -0.36 | -0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -25.0% | -85.5pp | -26.1% | ✗ |
+| 2023-11-10 | $138.11 | UPS Q3 2023 results | 1.50 | -0.32 | -0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -24.3% | -82.2pp | -24.1% | ✗ |
+| 2023-11-17 | $147.98 | UPS Q3 2023 results | 1.50 | -0.40 | -0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -27.5% | -78.3pp | -29.7% | ✗ |
+| 2023-11-24 | $152.03 | UPS Q3 2023 results | 1.50 | -0.44 | -0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -29.9% | -79.9pp | -32.1% | ✗ |
+| 2023-12-01 | $154.91 | UPS Q3 2023 results | 1.50 | -0.46 | -0.10x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -30.1% | -81.4pp | -33.8% | ✗ |
+| 2023-12-08 | $156.30 | UPS Q3 2023 results | 1.50 | -0.67 | -0.09x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -30.5% | -82.1pp | -34.8% | ✓ |
+| 2023-12-15 | $162.94 | UPS Q3 2023 results | 1.50 | -0.72 | -0.05x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -30.6% | -78.2pp | -37.8% | ✓ |
+| 2023-12-22 | $158.25 | UPS Q3 2023 results | 1.50 | -0.69 | -0.07x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -28.1% | -75.7pp | -36.3% | ✓ |
+| 2023-12-29 | $157.23 | UPS Q3 2023 results | 1.50 | -0.68 | -0.07x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -28.3% | -76.0pp | -36.1% | ✓ |
+| 2024-01-05 | $158.72 | UPS Q3 2023 results | 1.50 | -0.69 | -0.06x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -27.5% | -77.5pp | -37.0% | ✓ |
+| 2024-01-12 | $158.31 | UPS Q3 2023 results | 1.50 | -0.69 | -0.07x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -23.5% | -72.3pp | -37.0% | ✓ |
+| 2024-01-19 | $156.89 | UPS Q3 2023 results | 1.50 | -0.68 | -0.07x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -23.5% | -69.9pp | -36.7% | ✓ |
+| 2024-01-26 | $159.30 | UPS Q3 2023 results | 1.50 | -0.70 | -0.06x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -24.6% | -69.7pp | -37.9% | ✓ |
+| 2024-01-31 | $141.90 | UPS Q4 2023 results | 1.50 | -1.07 | 1.70x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.9% | -62.2pp | -30.5% | ✓ |
+| 2024-02-09 | $146.26 | UPS Q4 2023 results | 1.50 | -1.21 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -10.4% | -51.8pp | -32.5% | ✓ |
+| 2024-02-16 | $148.41 | UPS Q4 2023 results | 1.50 | -1.27 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.9% | -51.3pp | -33.5% | ✓ |
+| 2024-02-23 | $148.63 | UPS Q4 2023 results | 1.50 | -1.28 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.8% | -51.0pp | -33.6% | ✓ |
+| 2024-03-01 | $148.06 | UPS Q4 2023 results | 1.50 | -1.27 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.8% | -49.4pp | -33.4% | ✓ |
+| 2024-03-08 | $153.96 | UPS Q4 2023 results | 1.50 | -1.41 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.0% | -59.2pp | -36.1% | ✓ |
+| 2024-03-15 | $153.37 | UPS Q4 2023 results | 1.50 | -1.40 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -28.1% | -60.5pp | -36.1% | ✓ |
+| 2024-03-22 | $156.27 | UPS Q4 2023 results | 1.50 | -1.47 | 2.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.3% | -57.5pp | -37.5% | ✓ |
+| 2024-03-28 | $148.63 | UPS Q4 2023 results | 1.50 | -1.29 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -27.4% | -51.4pp | -34.5% | ✓ |
+| 2024-04-05 | $151.36 | UPS Q4 2023 results | 1.50 | -1.35 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.5% | -55.8pp | -35.8% | ✓ |
+| 2024-04-12 | $144.91 | UPS Q4 2023 results | 1.50 | -1.18 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.8% | -56.6pp | -32.9% | ✓ |
+| 2024-04-19 | $142.77 | UPS Q4 2023 results | 1.50 | -1.11 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.3% | -62.6pp | -31.8% | ✓ |
+| 2024-04-24 | $146.62 | UPS Q1 2024 results | 1.50 | -1.24 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.1% | -62.2pp | -33.4% | ✓ |
+| 2024-05-03 | $146.43 | UPS Q1 2024 results | 1.50 | -1.24 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.6% | -61.4pp | -33.2% | ✓ |
+| 2024-05-10 | $147.37 | UPS Q1 2024 results | 1.50 | -1.26 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.8% | -68.3pp | -33.6% | ✓ |
+| 2024-05-17 | $149.24 | UPS Q1 2024 results | 1.50 | -1.32 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -26.0% | -68.4pp | -34.4% | ✓ |
+| 2024-05-24 | $138.66 | UPS Q1 2024 results | 1.50 | -0.99 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.7% | -61.3pp | -29.4% | ✓ |
+| 2024-05-31 | $138.93 | UPS Q1 2024 results | 1.50 | -1.00 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.8% | -60.0pp | -29.5% | ✓ |
+| 2024-06-07 | $137.64 | UPS Q1 2024 results | 1.50 | -0.96 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.6% | -52.5pp | -28.6% | ✓ |
+| 2024-06-14 | $135.65 | UPS Q1 2024 results | 1.50 | -0.91 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.7% | -50.0pp | -27.5% | ✓ |
+| 2024-06-21 | $136.60 | UPS Q1 2024 results | 1.50 | -0.94 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.6% | -53.5pp | -27.9% | ✓ |
+| 2024-06-28 | $136.85 | UPS Q1 2024 results | 1.50 | -0.95 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.4% | -48.1pp | -27.9% | ✓ |
+| 2024-07-05 | $136.35 | UPS Q1 2024 results | 1.50 | -0.94 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.2% | -46.2pp | -27.6% | ✓ |
+| 2024-07-12 | $142.35 | UPS Q1 2024 results | 1.50 | -1.14 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.8% | -49.2pp | -30.5% | ✓ |
+| 2024-07-19 | $145.18 | UPS Q1 2024 results | 1.50 | -1.23 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.9% | -48.0pp | -31.7% | ✓ |
+| 2024-07-24 | $128.53 | UPS Q2 2024 results | 1.70 | -0.68 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -0.5% | -39.7pp | -22.6% | ✓ |
+| 2024-08-02 | $128.06 | UPS Q2 2024 results | 1.70 | -0.67 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -8.4% | -51.3pp | -22.1% | ✓ |
+| 2024-08-09 | $125.82 | UPS Q2 2024 results | 1.70 | -0.64 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -6.5% | -54.4pp | -20.4% | ✓ |
+| 2024-08-16 | $129.65 | UPS Q2 2024 results | 1.70 | -0.71 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.3% | -52.0pp | -22.5% | ✓ |
+| 2024-08-23 | $127.97 | UPS Q2 2024 results | 1.70 | -0.67 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -10.0% | -48.9pp | -21.2% | ✓ |
+| 2024-08-30 | $128.55 | UPS Q2 2024 results | 1.70 | -0.68 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -7.9% | -47.0pp | -21.3% | ✓ |
+| 2024-09-06 | $127.54 | UPS Q2 2024 results | 1.70 | -0.67 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -9.5% | -54.8pp | -20.4% | ✓ |
+| 2024-09-13 | $127.24 | UPS Q2 2024 results | 1.70 | -0.67 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -10.9% | -49.5pp | -20.0% | ✓ |
+| 2024-09-20 | $128.60 | UPS Q2 2024 results | 1.70 | -0.69 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -12.8% | -49.4pp | -20.6% | ✓ |
+| 2024-09-27 | $134.26 | UPS Q2 2024 results | 1.70 | -0.83 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.3% | -57.8pp | -23.8% | ✓ |
+| 2024-10-04 | $131.25 | UPS Q2 2024 results | 1.70 | -0.76 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -19.1% | -56.1pp | -21.9% | ✓ |
+| 2024-10-11 | $134.60 | UPS Q2 2024 results | 1.70 | -0.85 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.0% | -56.9pp | -23.7% | ✓ |
+| 2024-10-18 | $135.93 | UPS Q2 2024 results | 1.70 | -0.88 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.6% | -51.7pp | -24.3% | ✓ |
+| 2024-10-25 | $137.43 | UPS Q3 2024 results | 2.55 | -0.12 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -16.9% | -50.7pp | -25.0% | ✗ |
+| 2024-11-01 | $134.05 | UPS Q3 2024 results | 2.55 | -0.04 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -9.5% | -44.4pp | -22.9% | ✗ |
+| 2024-11-08 | $132.44 | UPS Q3 2024 results | 2.55 | +0.01 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -8.3% | -33.7pp | -21.7% | ✗ |
+| 2024-11-15 | $134.07 | UPS Q3 2024 results | 2.55 | -0.04 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -6.4% | -37.7pp | -22.4% | ✗ |
+| 2024-11-22 | $134.82 | UPS Q3 2024 results | 2.55 | -0.06 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -11.5% | -29.8pp | -22.6% | ✗ |
+| 2024-11-29 | $135.72 | UPS Q3 2024 results | 2.55 | -0.09 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -22.9% | - |
+| 2024-12-06 | $125.61 | UPS Q3 2024 results | 2.55 | +0.15 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -16.6% | - |
+| 2024-12-13 | $128.76 | UPS Q3 2024 results | 2.55 | +0.09 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -18.5% | - |
+| 2024-12-20 | $125.68 | UPS Q3 2024 results | 2.55 | +0.14 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -16.5% | - |
+| 2024-12-27 | $126.11 | UPS Q3 2024 results | 2.55 | +0.13 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -16.7% | - |
+| 2025-01-03 | $123.79 | UPS Q3 2024 results | 2.55 | +0.17 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -15.1% | - |
+| 2025-01-10 | $123.28 | UPS Q3 2024 results | 2.55 | +0.18 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -14.7% | - |
+| 2025-01-17 | $129.73 | UPS Q3 2024 results | 2.55 | +0.05 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -19.0% | - |
+| 2025-01-24 | $133.03 | UPS Q3 2024 results | 2.55 | -0.04 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -21.1% | - |
+| 2025-01-31 | $114.23 | UPS Q4 2024 results | 2.30 | +0.18 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -8.1% | - |
+| 2025-02-07 | $113.11 | UPS Q4 2024 results | 2.30 | +0.22 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | -7.4% | - |
+| 2025-02-14 | $116.22 | UPS Q4 2024 results | 2.30 | +0.09 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -10.2% | - |
+| 2025-02-21 | $116.33 | UPS Q4 2024 results | 2.30 | +0.09 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -10.4% | - |
+| 2025-02-28 | $119.03 | UPS Q4 2024 results | 2.30 | -0.01 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -12.7% | - |
+| 2025-03-07 | $121.62 | UPS Q4 2024 results | 2.30 | -0.11 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -14.7% | - |
+| 2025-03-14 | $116.76 | UPS Q4 2024 results | 2.30 | +0.08 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -11.0% | - |
+| 2025-03-21 | $115.10 | UPS Q4 2024 results | 2.30 | +0.13 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -9.6% | - |
+| 2025-03-28 | $109.66 | UPS Q4 2024 results | 2.30 | +0.33 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | -4.9% | - |
+| 2025-04-04 | $97.71 | UPS Q4 2024 results | 2.30 | +0.63 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +6.9% | - |
+| 2025-04-11 | $97.08 | UPS Q4 2024 results | 2.30 | +0.64 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +7.7% | - |
+| 2025-04-17 | $96.43 | UPS Q4 2024 results | 2.30 | +0.65 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +8.5% | - |
+| 2025-04-25 | $97.91 | UPS Q4 2024 results | 2.30 | +0.63 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +6.8% | - |
+| 2025-04-30 | $95.30 | UPS Q1 2025 results | 1.80 | +0.17 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +9.6% | - |
+| 2025-05-09 | $95.89 | UPS Q1 2025 results | 1.80 | +0.16 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +9.1% | - |
+| 2025-05-16 | $101.32 | UPS Q1 2025 results | 1.80 | +0.06 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +3.5% | - |
+| 2025-05-23 | $95.37 | UPS Q1 2025 results | 1.80 | +0.16 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +10.2% | - |
+| 2025-05-30 | $97.54 | UPS Q1 2025 results | 1.80 | +0.12 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +7.8% | - |
+| 2025-06-06 | $98.25 | UPS Q1 2025 results | 1.80 | +0.11 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +6.8% | - |
+| 2025-06-13 | $100.00 | UPS Q1 2025 results | 1.80 | +0.08 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +4.9% | - |
+| 2025-06-20 | $99.27 | UPS Q1 2025 results | 1.80 | +0.09 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +5.5% | - |
+| 2025-06-27 | $101.18 | UPS Q1 2025 results | 1.80 | +0.06 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +3.4% | - |
+| 2025-07-03 | $104.13 | UPS Q1 2025 results | 1.80 | +0.00 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +0.3% | - |
+| 2025-07-11 | $101.27 | UPS Q1 2025 results | 1.80 | +0.05 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +2.8% | - |
+| 2025-07-18 | $99.22 | UPS Q1 2025 results | 1.80 | +0.09 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +4.4% | - |
+| 2025-07-25 | $103.56 | UPS Q1 2025 results | 1.80 | +0.00 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -0.6% | - |
+| 2025-07-30 | $87.18 | UPS Q2 2025 results | 1.65 | +0.12 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +17.8% | - |
+| 2025-08-08 | $86.67 | UPS Q2 2025 results | 1.65 | +0.13 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +18.3% | - |
+| 2025-08-15 | $88.48 | UPS Q2 2025 results | 1.65 | +0.07 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +15.7% | - |
+| 2025-08-22 | $88.82 | UPS Q2 2025 results | 1.65 | +0.06 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +15.2% | - |
+| 2025-08-29 | $87.44 | UPS Q2 2025 results | 1.65 | +0.10 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +16.8% | - |
+| 2025-09-05 | $85.04 | UPS Q2 2025 results | 1.65 | +0.16 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +20.0% | - |
+| 2025-09-12 | $84.35 | UPS Q2 2025 results | 1.65 | +0.17 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +21.2% | - |
+| 2025-09-19 | $84.06 | UPS Q2 2025 results | 1.65 | +0.17 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +21.8% | - |
+| 2025-09-26 | $83.72 | UPS Q2 2025 results | 1.65 | +0.18 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +23.4% | - |
+| 2025-10-03 | $86.78 | UPS Q2 2025 results | 1.65 | +0.11 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +20.4% | - |
+| 2025-10-10 | $82.87 | UPS Q2 2025 results | 1.65 | +0.20 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +28.1% | - |
+| 2025-10-17 | $86.41 | UPS Q2 2025 results | 1.65 | +0.12 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +24.8% | - |
+| 2025-10-24 | $87.22 | UPS Q2 2025 results | 1.65 | +0.10 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +25.6% | - |
+| 2025-10-29 | $97.40 | UPS Q3 2025 results | 1.95 | -0.15 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +13.4% | - |
+| 2025-11-07 | $95.95 | UPS Q3 2025 results | 1.95 | -0.11 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +15.3% | - |
+| 2025-11-14 | $95.98 | UPS Q3 2025 results | 1.95 | -0.12 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +14.8% | - |
+| 2025-11-21 | $94.66 | UPS Q3 2025 results | 1.95 | -0.08 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +17.1% | - |
+| 2025-11-28 | $95.79 | UPS Q3 2025 results | 1.95 | -0.11 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2025-12-05 | $94.87 | UPS Q3 2025 results | 1.95 | -0.09 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2025-12-12 | $100.92 | UPS Q3 2025 results | 1.95 | -0.24 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-12-19 | $101.92 | UPS Q3 2025 results | 1.95 | -0.26 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-12-26 | $100.54 | UPS Q3 2025 results | 1.95 | -0.23 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-02 | $101.02 | UPS Q3 2025 results | 1.95 | -0.24 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-09 | $108.06 | UPS Q3 2025 results | 1.95 | -0.42 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-16 | $106.91 | UPS Q3 2025 results | 1.95 | -0.40 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-01-23 | $107.98 | UPS Q3 2025 results | 1.95 | -0.42 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-28 | $103.70 | UPS Q4 2025 results | 1.65 | -0.78 | 1.67x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-02-06 | $117.34 | UPS Q4 2025 results | 1.65 | -1.29 | 3.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $119.24 | UPS Q4 2025 results | 1.65 | -1.33 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $116.73 | UPS Q4 2025 results | 1.65 | -1.27 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $115.96 | UPS Q4 2025 results | 1.65 | -1.25 | 3.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $102.36 | UPS Q4 2025 results | 1.65 | -0.74 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-03-13 | $97.21 | UPS Q4 2025 results | 1.65 | -0.57 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-03-20 | $95.86 | UPS Q4 2025 results | 1.65 | -0.53 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-03-27 | $94.80 | UPS Q4 2025 results | 1.65 | -0.49 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-04-02 | $98.18 | UPS Q4 2025 results | 1.65 | -0.60 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-04-10 | $101.70 | UPS Q4 2025 results | 1.65 | -0.72 | 1.53x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-04-17 | $106.44 | UPS Q4 2025 results | 1.65 | -0.91 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $107.02 | UPS Q4 2025 results | 1.65 | -0.94 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-29 | $106.61 | UPS Q1 2026 results | 1.65 | -0.93 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $100.78 | UPS Q1 2026 results | 1.65 | -0.68 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-05-15 | $98.93 | UPS Q1 2026 results | 1.65 | -0.62 | 1.36x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-05-22 | $101.02 | UPS Q1 2026 results | 1.65 | -0.69 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-05-29 | $106.69 | UPS Q1 2026 results | 1.65 | -0.93 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $108.54 | UPS Q1 2026 results | 1.65 | -1.02 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $108.10 | UPS Q1 2026 results | 1.65 | -0.99 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $104.86 | UPS Q1 2026 results | 1.65 | -0.85 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $108.14 | UPS Q1 2026 results | 1.65 | -1.00 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $110.66 | UPS Q1 2026 results | 1.65 | -1.09 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $112.47 | UPS Q1 2026 results | 1.65 | -1.16 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $117.72 | UPS Q1 2026 results | 1.65 | -1.33 | 3.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $114.79 | UPS Q1 2026 results | 1.65 | -1.25 | 2.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-29 | $104.56 | UPS Q2 2026 results | 1.95 | -0.50 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-08-07 | $104.50 | UPS Q2 2026 results | 1.95 | -0.51 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-08-14 | $104.50 | UPS Q2 2026 results | 1.95 | -0.51 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-08-21 | $102.01 | UPS Q2 2026 results | 1.95 | -0.40 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-08-28 | $105.33 | UPS Q2 2026 results | 1.95 | -0.55 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-09-04 | $102.29 | UPS Q2 2026 results | 1.95 | -0.41 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-09-11 | $100.28 | UPS Q2 2026 results | 1.95 | -0.33 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-09-18 | $99.06 | UPS Q2 2026 results | 1.95 | -0.30 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-09-25 | $93.96 | UPS Q2 2026 results | 1.95 | -0.14 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-10-02 | $93.02 | UPS Q2 2026 results | 1.95 | -0.13 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-10-09 | $94.57 | UPS Q2 2026 results | 1.95 | -0.19 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-10-16 | $97.48 | UPS Q2 2026 results | 1.95 | -0.28 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-10-23 | $101.06 | UPS Q2 2026 results | 1.95 | -0.42 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-10-28 | $105.62 | UPS Q3 2026 results | 1.80 | -0.67 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-06 | $108.30 | UPS Q3 2026 results | 1.80 | -0.80 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $112.40 | UPS Q3 2026 results | 1.80 | -0.94 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $106.22 | UPS Q3 2026 results | 1.80 | -0.72 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-27 | $112.63 | UPS Q3 2026 results | 1.80 | -0.95 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |

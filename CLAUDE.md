@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2021-12-31 so far), HON (2008-01-04 to 2017-12-29 so far), WM (2008-01-04 to 2021-12-31 so far) and MMM (2008-01-04 to 2021-12-31 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2017-12-29 so far), WM (2008-01-04 to 2021-12-31 so far) and MMM (2008-01-04 to 2021-12-31 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -855,7 +855,20 @@ touching either directory.
   10-K's electric vehicle purchase quoted, `ev_quote`; no crypto words, `theme_absent`), ECOMMERCE still out of scope with the
   FY2019-FY2020 10-Ks' e-commerce competitors quoted (text only); "better not bigger" and Roadie join the anachronism list; CHEAP 128,
   RICH 43, FAIR 38 of 209 dates; the signals at BEAR move 70 classes, BASE on volume 59, no EPS guide 51, 2017-2019 at GAAP 42; built in
-  a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "UPS 2018-2021").
+  a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "UPS 2018-2021"). From 2022: the FY2021-FY2025
+  10-Ks are five more vintages, Item 6 reserved, so three years from each statement of income and EPS note (no restatement); 2021
+  $12.13, 2022 $12.94, 2023 $8.78, 2024 $7.72 and 2025 $7.16 are the Q4 releases' adjusted figures (GAAP $14.68, $13.20, $7.80, $6.75,
+  $6.56: the mark-to-market gains and losses and the transformation strategy costs still read as one-offs; GAAP moves 75 classes, the
+  batch's largest EPS call); the fiscal-year revenue guides in dollars are BASE, read as growth on the last full year (`rev_guide_usd_b`,
+  the UNH, LLY, HON and MMM rule), and the adjusted operating margin guides the guided step (a point, a range's midpoint, or for FY2026
+  derived from guided operating profit over revenue); the Q2 2024 targets excluding the pending Coyote sale are used (the pending-deal
+  rule); the Q2 2025 release's "not providing revenue or operating profit guidance" ends the 2025 guide (`withdrawn`); no EPS guide until
+  FY2026's points ($7.22, $7.28); the Q3 2026 8-K files the release alone, so that print is read from its own tables, its share count
+  carried (`shares_note`); CYCLICAL to the FY2022 vintage, DURABLE from the FY2023 10-K, which no longer names cyclicality (label only);
+  GENAI and GLP1 out of scope, the 10-Ks' AI words quoted (`ai_quote`, text only); "Fit to Serve", "Transformation 2.0", "Efficiency
+  Reimagined" and "Ground Saver" join the anachronism list; the last date is 2026-11-27; CHEAP 101, RICH 101, FAIR 54 of 256 dates;
+  the frozen signals at XBULL move 104 classes, a five-year window 53; built in a new session without opening the 2008-2021 outcomes or
+  findings (retro/README.md, "UPS 2022-2026").
   HON (Honeywell International Inc., NYSE: HON, CIK 773840), a full-data batch: EPS is GAAP diluted EPS from continuing operations,
   each year from the latest filing that reports it (2003-2008 at GAAP: each year's repositioning and other charges are under half its
   income, and no annual EPS excluding them is published); FY2002 ($(0.31)) and FY2001 ($(0.12)) are losses with no figure excluding only

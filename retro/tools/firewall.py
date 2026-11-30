@@ -527,6 +527,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      adv_pct=-60.0, intl_pct=-60.0, opm=-50.0, opm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
                      diluted_shares_m=1.0, sales_note="PLANTED", adv_note="PLANTED", intl_note="PLANTED", margin_note="PLANTED",
                      eps_note="PLANTED", next_print="PLANTED", source_title="PLANTED", rows={"PLANTED": "PLANTED"},
+                     shares_note="PLANTED",   # (UPS 2022-2026) a release that prints no share count
                      raw=dict(rev_m=4, rev_prior_m=10, adv_k=4, adv_prior_k=10, intl_m=-99, intl_prior_m=99, oi_m=-2, oi_prior_m=5,
                               pti_m=-2, pti_prior_m=5, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0)),
          "HON": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
@@ -1761,7 +1762,9 @@ try:
                            # CUTOFF (UPS 2008-2009); a later growth-stated range and a planted 'why' (UPS 2010-2013); a later
                            # point, a later revenue growth guide and planted e-commerce words (UPS 2014-2017); a later withdrawal, a
                            # later 'no guide' statement, a later margin target, planted competitor and electric vehicle words, and a
-                           # later Q4 print's restatement of the year before (UPS 2018-2021)
+                           # later Q4 print's restatement of the year before (UPS 2018-2021); a later revenue guide in dollars, margin
+                           # range and derived margin, planted AI words and electric vehicle reading, a flipped kind and a planted
+                           # shares note (UPS 2022-2026)
         last.pop("restated", None)
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
@@ -1807,6 +1810,16 @@ try:
             f["margin_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
                                        "quote": "PLANTED 99.0%", "op_margin_pct": 99.0})
         v.update(ecommerce_competitor_quote="PLANTED", ev_quote="PLANTED", theme_absent=["crypto", "blockchain"])
+        # (UPS 2022-2026) a later revenue guide in dollars, a later margin range and a later derived margin for every year guided
+        # before CUTOFF and the next two; planted AI words and electric vehicle reading, and the vintage's kind flipped (label only)
+        for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
+                                "rev_guide_usd_b": [0.01, 0.02]})
+            f["margin_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                       "quote": "PLANTED 1.0% 2.0%", "op_margin_range": [1.0, 2.0]})
+            f["margin_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                       "quote": "PLANTED", "op_profit_b": 0.01, "revenue_b": 0.02})
+        v.update(ai_quote="PLANTED", ev_lead="PLANTED", kind="DURABLE" if v.get("kind") == "CYCLICAL" else "CYCLICAL")
         p0 = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
         p0["restated"] = list(p0.get("restated", [])) + [{"published": later, "source": p0["source"], "eps_q": 0.01,
                                                           "eps_q_prior": 9.99, "note": "PLANTED", "fy_eps": 0.01}]
