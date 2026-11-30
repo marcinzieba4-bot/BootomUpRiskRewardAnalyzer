@@ -213,7 +213,9 @@ a later bound-only guide for every guided year, then (MMM 2010-2013) a later sal
 a quarter's sales note for every guided year, a planted margin basis on the full-year actuals, a planted cloud reading on the vintage and
 a later dividend declared in its own 8-K, then (MMM 2014-2017) a planted reading of the later themes on the vintage and a later EPS point
 and local-currency point for every guided year, then (MMM 2018-2021) planted EV and CRYPTO readings, a planted restatement of the year
-before on the full-year actuals, and a later withdrawal and next-quarter local-currency range for every guided year; a CLOUD event
+before on the full-year actuals, and a later withdrawal and next-quarter local-currency range for every guided year, then (MMM
+2022-2026) planted GENAI and GLP1 readings and a planted excluded year on the vintage, a planted print basis, a later adjusted-basis EPS
+note and sales bound for every guided year and a later distribution; a CLOUD event
 from a later 10-K, as for every live theme), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
@@ -1924,6 +1926,17 @@ try:
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.01], "eps_guide_note": "PLANTED",
                                 "rev_guide_lc": [-50, -50], "rev_note": "PLANTED", "quote": "PLANTED"})   # and a later EPS point
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
+        # (MMM 2022-2026) planted GENAI and GLP1 readings and a planted excluded year on the vintage, a print basis, a later adjusted-basis
+        # EPS note and sales bound for every guided year, and a later distribution
+        v["ai_note"] = v["glp1_note"] = "PLANTED"
+        v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
+        last["basis"] = "PLANTED"
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=6)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "adj_note": "PLANTED",
+                                "rev_bound": "PLANTED"})
+        f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "yahoo_ratio": [999, 100],
+                                                  "published": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
     if TICKER == "LMT":    # absurd full-year actuals on the planted print, for the year after the latest vintage before CUTOFF, and a later
                            # vintage whose every text and figure the models quote is planted (LMT 2008-2009)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])

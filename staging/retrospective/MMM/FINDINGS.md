@@ -398,3 +398,97 @@ drawdown -54.7 -48.1
   only; the 2018-2021 filings carried the litigation as listed charges the company excluded from its adjusted EPS.
 - One stock and four years: "a multiple under the own decade's median is no buy signal when the market is pricing an earnings decline
   the guides do not show" is a hypothesis to test on other industrials over the same dates, not a rule.
+
+# MMM 2022-2026 (hindsight)
+
+Patterns seen in `outcome.json` for the 256 MMM weekly dates from 2022-01-07 to 2026-11-27, all 3M Company (NYSE: MMM). They are
+**labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its point-in-time
+build, validation outputs, README section and firewall result were committed and pushed (8c4d58c7e, 3c975d236, 64a0ec8e3, 738199385),
+on 2026-11-30; the 2008-2021 outcomes and findings above were opened only then. 151 dates (2022-01-07 to 2024-11-22) have a 2-year
+horizon, 47 more a 1-year one, the rest 6 months or none. outcome.json's prices are Yahoo's adjusted series, so returns across 2024-04-01
+carry the Solventum distribution's value. Total returns include the dividends. The hurdle and "Call held" are as above.
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier ACCUMULATE (2022-01-07 to 2022-01-07) | 1 | -33.0% | -33.0% to -33.0% | 0 | 0 | -42.8% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2022-01-14 to 2022-11-11) | 2 | +27.6% | -32.8% to +27.6% | 0 | 0 | -7.5% | 0 |
+| class CHEAP, legacy tier BUY (2022-01-21 to 2022-12-30) | 43 | +0.1% | -36.2% to +59.9% | 12 | 0 | -23.1% | 12 |
+| class RICH, legacy tier WATCHLIST (2022-07-27 to 2022-08-19) | 3 | +11.4% | +8.8% to +17.7% | 0 | 0 | -25.5% | 3 |
+| class RICH, legacy tier AVOID (2022-08-12 to 2022-08-12) | 1 | +4.4% | +4.4% to +4.4% | 0 | 0 | -29.6% | 1 |
+| class RICH, legacy tier BUY (2022-08-26 to 2022-08-26) | 1 | +30.4% | +30.4% to +30.4% | 0 | 0 | -15.4% | 1 |
+| class FAIR, legacy tier BUY (2022-09-09 to 2022-09-09) | 1 | +33.5% | +33.5% to +33.5% | 1 | 0 | -9.8% | 1 |
+| FY21E $9.80 (the Q3 2021 release's $9.70-9.90) (2022-01-07 to 2022-01-21) | 3 | -32.8% | -33.0% to -30.7% | 0 | 0 | -42.6% | 0 |
+| FY22E $10.12 (FY21's, a bound or no range) (2022-01-26 to 2022-02-11) | 3 | -34.3% | -36.2% to -33.5% | 0 | 0 | -36.8% | 0 |
+| FY22E $10.40 (the 8-K of 2022-02-14's $10.15-10.65) (2022-02-18 to 2022-04-22) | 10 | -21.3% | -30.5% to -16.9% | 0 | 0 | -32.7% | 0 |
+| FY22E $10.14 (the Q1 2022 release's $9.89-10.39) (2022-04-27 to 2022-07-22) | 13 | -4.3% | -15.5% to +3.1% | 0 | 0 | -25.5% | 0 |
+| FY22E $7.57 (the Q2 2022 release's $7.32-7.82) (2022-07-27 to 2022-12-30) | 23 | +33.0% | +4.4% to +59.9% | 13 | 0 | -2.1% | 18 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-21) | 3 | -32.8% | -33.0% to -30.7% | 0 | 0 | -42.6% | 0 |
+| latest print Q4 2021 (2022-01-26 to 2022-04-22) | 13 | -24.8% | -36.2% to -16.9% | 0 | 0 | -33.2% | 0 |
+| latest print Q1 2022 (2022-04-27 to 2022-07-22) | 13 | -4.3% | -15.5% to +3.1% | 0 | 0 | -25.5% | 0 |
+| latest print Q2 2022 (2022-07-27 to 2022-10-21) | 13 | +41.2% | +4.4% to +59.9% | 8 | 0 | -9.5% | 13 |
+| latest print Q3 2022 (2022-10-26 to 2022-12-30) | 10 | +33.0% | +27.6% to +37.1% | 5 | 0 | -0.5% | 5 |
+3y (52 dates with one): 22 of 52 cleared, 2 beat SPY; range -2.9% to +85.9%
+1y range -31.2 -3.8 excess 2y -51.7 -0.3
+drawdown -52.7 -33.9
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-12-29) | 52 | +86.1% | +30.9% to +134.6% | 50 | 49 | +59.3% | 50 |
+| FY22E $7.57 (the Q2 2022 release's $7.32-7.82) (2023-01-06 to 2023-01-20) | 3 | +32.0% | +30.9% to +48.1% | 1 | 0 | +3.2% | 1 |
+| FY23E $10.18 (FY22's, a bound or no range) (2023-01-25 to 2023-12-29) | 49 | +87.0% | +53.3% to +134.6% | 49 | 49 | +59.9% | 49 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-20) | 3 | +32.0% | +30.9% to +48.1% | 1 | 0 | +3.2% | 1 |
+| latest print Q4 2022 (2023-01-25 to 2023-04-21) | 13 | +67.1% | +53.3% to +90.4% | 13 | 13 | +38.6% | 13 |
+| latest print Q1 2023 (2023-04-26 to 2023-07-21) | 13 | +84.0% | +68.7% to +95.7% | 13 | 13 | +58.9% | 13 |
+| latest print Q2 2023 (2023-07-26 to 2023-10-20) | 13 | +93.5% | +68.4% to +123.3% | 13 | 13 | +69.1% | 13 |
+| latest print Q3 2023 (2023-10-25 to 2023-12-29) | 10 | +115.3% | +83.8% to +134.6% | 10 | 10 | +85.1% | 10 |
+3y (47 dates with one): 47 of 52 cleared, 41 beat SPY; range +66.0% to +156.8%
+1y range -14.1 92.2 excess 2y -26.1 69.2
+drawdown -33.9 -18.7
+
+## 2024 (47 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2024-01-05 to 2024-11-22) | 47 | +58.8% | +23.1% to +132.8% | 41 | 39 | +55.0% | 41 |
+| FY23E $10.18 (FY22's, a bound or no range) (2024-01-05 to 2024-01-19) | 3 | +92.7% | +87.1% to +93.2% | 3 | 3 | +69.1% | 3 |
+| FY24E $10.18 (FY22's, a bound or no range) (2024-01-24 to 2024-11-22) | 44 | +58.3% | +23.1% to +132.8% | 38 | 36 | +53.7% | 38 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-19) | 3 | +92.7% | +87.1% to +93.2% | 3 | 3 | +69.1% | 3 |
+| latest print Q4 2023 (2024-01-24 to 2024-04-26) | 14 | +101.3% | +64.6% to +132.8% | 14 | 14 | +93.8% | 14 |
+| latest print Q1 2024 (2024-05-01 to 2024-07-19) | 12 | +58.8% | +44.4% to +66.2% | 12 | 12 | +55.1% | 12 |
+| latest print Q2 2024 (2024-07-26 to 2024-10-18) | 13 | +33.9% | +23.1% to +52.0% | 7 | 5 | +20.7% | 7 |
+| latest print Q3 2024 (2024-10-23 to 2024-11-22) | 5 | +42.3% | +40.3% to +46.2% | 5 | 5 | +26.6% | 5 |
+3y: none yet
+1y range 12.5 105.6 excess 2y -13.8 93.4
+drawdown -19.1 -18.7
+
+
+## 2025-2026 (no 2-year horizon yet)
+
+- 2025: RICH 48 (1-year median +8.6%, -4.1% to +24.2% on 43 dates, 6 beat SPY), CHEAP 3 (April, +21% to +28%, all beat SPY), FAIR 1.
+- 2026: RICH 48 (6-month median +10.5% on 21 dates); no later horizon.
+
+## What the labels suggest for 2022-2026 (hypotheses only)
+
+- **CHEAP in 2023-2024 was the best call of the series' recent decade:** 99 dates with a 2-year horizon, median +86% (2023) and +59%
+  (2024), 91 of them cleared the hurdle and 88 beat SPY. The call rested on FY22's $10.18 standing (no GAAP guide, FY2023 a loss) against
+  9-12x, and, after the spin-off, on a history that still carried Health Care while the price did not: by construction too generous a
+  multiple, so part of the CHEAP reading in 2024 came from the distribution rule's seam rather than from 3M's own earnings (26 classes
+  move to RICH on the continuing figures from the spin date, all of which then rose 23-52% over two years). The litigation settlements
+  of 2023 (PWS, Combat Arms) were charges the GAAP reading excluded with their year; the market's relief after them is what the returns
+  record.
+- **CHEAP in 2022 failed in its first half:** the 29 dates to 2022-07-22 (FY21E-FY22E $9.80-10.40 at 14-18x) returned -36% to +3% over
+  two years, none beat SPY; the 23 dates on the Q2 2022 GAAP range ($7.57, the Aearo charge in) returned +4% to +60%. A price under the decade's
+  median was again no floor while the litigation was still unpriced in the guides; the GAAP range that took in the charge priced better.
+- **RICH from 2025 on GAAP $7.26 and $6.00** (17-32x against a 19-20x median) has returned +8.6% (1-year median) and beaten SPY on 6 of 43
+  dates: consistent with RICH so far, but early. The company's adjusted EPS ($7.30-9.15 guides) would move 41 classes, mostly 2025-2026
+  RICH to FAIR or CHEAP: the hypothesis that GAAP after a litigation-heavy decade understates the earnings the market prices cannot be
+  checked until those dates have their horizons.
+- **Scenario landing:** BASE 108, BEAR 42, BULL 1 of 151: BEAR on the 29 dates to July 2022, 2 of April 2023 and 11 of April-June 2024
+  (whose scenarios still rest on FY22's $10.18 with Health Care, while the price no longer carries Solventum).
+- **The kind:** DURABLE then (no 10-K called the business cyclical), DURABLE in today's profile at risk 3 (the PFAS litigation). Label
+  only.
+- One stock and five years: "after a loss year from settlements, the last positive GAAP year as the anchor reads CHEAP correctly once
+  the settlements are booked" is a hypothesis to test on other tickers with a year excluded by a one-off loss, not a rule.

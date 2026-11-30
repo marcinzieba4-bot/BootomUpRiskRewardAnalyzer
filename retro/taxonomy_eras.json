@@ -2607,6 +2607,18 @@
     "first_seen": "2024-02-27",
     "approx": true,
     "note": "the name of 3M's later health care spin-off (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: the 8-K 0001140361-24-009810 filed 2024-02-27; not read beyond the search result"
+   },
+   {
+    "term": "3M eXcellence",
+    "first_seen": "2025-02-26",
+    "approx": true,
+    "note": "3M's later operating model (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: a filing of 2025-02-26 (the investor day 8-K); not read beyond the search result"
+   },
+   {
+    "term": "Madison Fire",
+    "first_seen": "2026-04-21",
+    "approx": true,
+    "note": "Madison Fire & Rescue, a later 3M acquisition (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: a filing of 2026-04-21 (the Q1 2026 release); not read beyond the search result"
    }
   ]
  }
