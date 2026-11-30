@@ -1,0 +1,208 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "NFLX",
+ "company": "Netflix, Inc.",
+ "as_of": "2015-06-12",
+ "price_date": "2015-06-12",
+ "price": 660.93,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); subscription rental signals with Netflix's rule-T thresholds; the listing rule (NFLX listed 2002-05-23), the window after FY2005",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Netflix, Inc. (“Netflix”, “the Company”, “we”, or “us”) is the world’s leading Internet television network with over 57 million streaming members in nearly 50 countries enjoying more than two billion hours of TV shows and movies per month, including original series, documentaries and feature films.' 'The market for entertainment video is intensely competitive and subject to rapid change.' 'We compete against other entertainment video providers, such as multichannel video programming distributors (\"MVPDs\"), Internet-based movie and TV content providers (including those that provide pirated content) and DVD rental outlets and more broadly against other sources of entertainment that our members could choose in their moments of free time.' (FY2014 10-K); no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': 'Amazon Web Services (\"AWS\") provides a distributed computing infrastructure platform for business operations, or what is commonly referred to as a \"cloud\" computing service.' (FY2014 10-K) names cloud computing only as the third-party computing service Netflix runs on, the side that displaces on-premise hardware, not a substitute for its own service; 'As we expand internationally, we are managing our business to address varied content offerings, consumer customs and practices, in particular those dealing with e-commerce and Internet video, as well as differing legal and regulatory environments.' (FY2014 10-K) names e-commerce only as a consumer custom abroad: Netflix sells no physical retail, mall, grocery or distribution business that e-commerce displaces), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Netflix, Inc. (“Netflix”, “the Company”, “we”, or “us”) is the world’s leading Internet television network with over 57 million streaming members in nearly 50 countries enjoying more than two billion hours of TV shows and movies per month, including original series, documentaries and feature films.' 'The market for entertainment video is intensely competitive and subject to rapid change.' 'We compete against other entertainment video providers, such as multichannel video programming distributors (\"MVPDs\"), Internet-based movie and TV content providers (including those that provide pirated content) and DVD rental outlets and more broadly against other sources of entertainment that our members could choose in their moments of free time.' (FY2014 10-K); no disruption theme in taxonomy_eras.json is live for an Internet subscription video service on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': 'Amazon Web Services (\"AWS\") provides a distributed computing infrastructure platform for business operations, or what is commonly referred to as a \"cloud\" computing service.' (FY2014 10-K) names cloud computing only as the third-party computing service Netflix runs on, the side that displaces on-premise hardware, not a substitute for its own service; 'As we expand internationally, we are managing our business to address varied content offerings, consumer customs and practices, in particular those dealing with e-commerce and Internet video, as well as differing legal and regulatory environments.' (FY2014 10-K) names e-commerce only as a consumer custom abroad: Netflix sells no physical retail, mall, grocery or distribution business that e-commerce displaces), so the watch list is empty and the 10-K's words on new delivery technologies stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 23.66x; +628% to EPP floor; model-vs-market gap -0.57; conservative 2yr -60%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 23.66,
+  "ratio_b_fmt": "23.66x",
+  "epp": 90.72,
+  "epp_gap_pct": 628.5,
+  "epp_adj": -0.3,
+  "proxy_composite": 1.8,
+  "sca": 0.042,
+  "adj_composite": 1.542,
+  "market_composite": 2.11,
+  "adj_gap": -0.57,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -60.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.02,
+    "pe": 20.0,
+    "price": 0.4,
+    "desc": "EPS -93.0%/yr (worst year FY06-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.78,
+    "pe": 40.8,
+    "price": 276.62,
+    "desc": "EPS +25.3%/yr (Q1 revenue YoY + margin + buyback); P/E at its 9.4-yr median"
+   },
+   "BULL": {
+    "eps": 6.78,
+    "pe": 101.6,
+    "price": 688.85,
+    "desc": "EPS +25.3%/yr (FY06-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 64.35,
+    "pe": 198.4,
+    "price": 12767.04,
+    "desc": "EPS +286.0%/yr (best 2-yr run FY06-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 23.66,
+   "epp_gap_pct": 628.5,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -60.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.97,
+   "epp_gap_pct": 628.5,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -60.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 628.5,
+   "adj_gap": -1.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -60.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 13.55,
+   "epp_gap_pct": 628.5,
+   "adj_gap": -0.55,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -60.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 89.14,
+   "epp_gap_pct": 628.5,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -60.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 23.66,
+   "epp_gap_pct": 628.5,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -60.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 23.66,
+   "epp_gap_pct": 537.5,
+   "adj_gap": -0.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -60.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 23.66,
+   "epp_gap_pct": 628.5,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -60.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "NFLX (retrospective, 2015-06-12) ✕ AVOID — Ratio B 23.66x (99.9% downside to Bear $0.40 / +4.2% upside to Bull $688.85) | Adj composite 1.54 vs market 2.11: gap -0.57 [OVERVALUED] | +629% above the EPP floor $90.72 (21x FY15E $4.32) | Conservative 2-yr case: -60.2% total (-30.1%/yr) | At 153.0x FY15E the 15% hurdle price $874.08 sits above the BULL case; revenue +23.9% YoY in Q1 2015, forward revenues +23.9% (Q1 2015 revenue growth (the Q2 2015 guide is by segment only)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "NF57",
+   "published": "2015-01-29",
+   "filed": "accepted 2015-01-29 13:55 ET, during the session",
+   "title": "Netflix FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528015000006/0001065280-15-000006.txt",
+   "supports": "history vintage FY2014 (Item 6 and the statements); the 'why'"
+  },
+  {
+   "id": "NF5",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:40 ET, after the close: counts from 2007-03-01",
+   "title": "Netflix FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312507042689/0001193125-07-042689.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Item 6), fourth-quarter churn for 2005 and 2006 (MD&A); FY2005's deferred tax benefit; the listing; the 'why'"
+  },
+  {
+   "id": "NF56",
+   "published": "2015-01-21",
+   "filed": "accepted 2015-01-20 16:04 ET, after the close: counts from 2015-01-21",
+   "title": "Netflix Q4 2014 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528015000003/0001065280-15-000003.txt",
+   "supports": "Q4 2014 print: statements of operations, balance sheet, cash flows and segment information; the summary table and its forecast column for the next quarter"
+  },
+  {
+   "id": "NF59",
+   "published": "2015-04-16",
+   "filed": "accepted 2015-04-15 16:08 ET, after the close: counts from 2015-04-16",
+   "title": "Netflix Q1 2015 letter to shareholders (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000106528015000014/0001065280-15-000014.txt",
+   "supports": "Q1 2015 print: statements of operations, balance sheet, cash flows and segment information; the summary table and its forecast column for the next quarter"
+  },
+  {
+   "id": "NF58",
+   "published": "2015-02-06",
+   "filed": "accepted 2015-02-05 16:02 ET, after the close: counts from 2015-02-06",
+   "title": "Netflix 8-K of 2015-02-05 (Items 1.01, 2.03, 8.01): the 5.500% Senior Notes due 2022 and the 5.875% Senior Notes due 2025",
+   "url": "https://www.sec.gov/Archives/edgar/data/1065280/000119312515035386/0001193125-15-035386.txt",
+   "supports": "the balance text (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-06-12",
+   "title": "Yahoo Finance daily prices, NFLX and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/NFLX/history",
+   "supports": "close $660.93 as traded on AS_OF (Yahoo's split-adjusted close x70), 52-week range, realized vol, beta, the 9.4-yr P/E distribution from 2006-01-03"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2016, 2017, 2021, 2022, 2024, 2025, 2030 after 2015 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-11-30"
+}
