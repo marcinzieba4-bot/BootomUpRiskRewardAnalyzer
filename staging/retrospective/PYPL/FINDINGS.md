@@ -68,7 +68,7 @@ Every date has its 1-, 2- and 3-year horizons (benchmark SPY, total returns; "be
 
 By year the RICH call is two different stories:
 - **2018-2019 (RICH 63, FAIR 33, CHEAP 8): the call was early.** Every 2018 and 2019 date, of every class, beat SPY over two years
-  (2-year excess medians +70pp to +100pp; the 2-year scenario landing XBULL on 79 of 96): the stock ran from about $75-120 to $250-300 into
+  (2-year excess medians +70pp to +100pp; the 2-year scenario landing XBULL on 96 of 104): the stock ran from about $75-120 to $250-300 into
   2020-2021 on the pandemic's digital payments volume, which no 2018-2019 filing could guide. Over three years the 2019 dates (horizons in
   2022) turn negative (-51pp FAIR, -60pp RICH), so RICH in 2019 was wrong at two years and right at three.
 - **2020-2021 (RICH 96, FAIR 7, CHEAP 2): the call was right.** RICH from 2020-04-09 to 2021-11-19 at 53-93x the GAAP guide: 1-year medians
