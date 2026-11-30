@@ -1161,6 +1161,19 @@ touching either directory.
   cycle, label only); CLOUD (live 2012-10-30) read as out of scope, no 10-K naming cloud computing, every live theme's scope quoted from
   2012-11-02 by the builder; RICH 142, CHEAP 62, FAIR 5 of 209 dates (CHEAP where the price sits under the 12x EPP floor, BASE being
   negative or flat); FY2008 as a gap moves 93 classes, the batch's largest call; built in a new session without opening the 2008-2009
-  outcomes or findings (retro/README.md, "WFC 2010-2013").
+  outcomes or findings (retro/README.md, "WFC 2010-2013") From 2014 (a full-data batch, `gen_wfc_1417.py` appending to the 2008-2013 sheet, every earlier fact
+  asserted unchanged): the FY2013-FY2016 10-Ks are four more vintages (no restatement of any year); GAAP every year (FY13 $3.89, FY14
+  $4.10, FY15 $4.12, FY16 $3.99; the releases give the hedge ineffectiveness and litigation accrual effects per share only); Q4 2015 is
+  restated by the 8-K of 2016-02-03 (the FHA accrual: $200 million of expense, FY2015 $4.12 from the release's $4.15) and by the FY2015
+  10-K's quarter (`restated`, the 2009 encoding); still no guide in any filing (the supplements' efficiency ratio ranges, expense savings
+  and a 2017 tax rate are quoted in `no_guide`, unencoded), so BASE is the latest quarter's revenue growth plus the buyback; GE Capital's
+  businesses (2015-2016) in the figures as published; dividends $0.35 and $0.375 from the Q1 10-Qs, $0.38 from the Q2 2016 release and
+  $0.39 from the Q2 2017 10-Q (the releases' proposed rates are intentions); eight Friday releases and the Thursday before Good Friday
+  2017 date their own week; the CET1 ratio (fully phased-in) replaces Tier 1 from Q2 2015 (`capital_label`, display only); ECOMMERCE
+  (e-commerce only as competitors' channel for banking products), STREAMING (no words) and ENERGY_TRANSITION (a lender whose E&P loans
+  are secured by reserves, holding none of its own; the batch's theme call) read on each 10-K's words (`theme_text`), all out of scope;
+  "Wealth and Investment Management" and "Wells Fargo Clearing Services" join the anachronism list; RICH 200, FAIR 8 of 208 dates (AVOID
+  on all); FY2008 as a gap moves 60 classes, the batch's largest call; built in a new session without opening the 2008-2013 outcomes or
+  findings (retro/README.md, "WFC 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
