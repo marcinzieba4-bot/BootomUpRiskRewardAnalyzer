@@ -2631,6 +2631,54 @@
     "first_seen": "2023-04-13",
     "approx": true,
     "note": "a later PayPal merchant offering (PYPL); earliest hit of EDGAR full-text search for filings under CIK 1633917 (from 2001), first page of results: the DEF 14A 0001193125-23-100559 filed 2023-04-13; not read beyond the search result"
+   },
+   {
+    "term": "Honeywell Accelerator",
+    "first_seen": "2022-07-28",
+    "approx": true,
+    "note": "Honeywell's operating system (HON 2022-2026); the 8-K 0001193125-22-204108 (accepted 2022-07-28, Vimal Kapur named President and COO) is the first filing of 2021-12 to 2026-11 to use it (every 8-K, 10-Q and 10-K of the range searched)"
+   },
+   {
+    "term": "Aerospace Technologies",
+    "first_seen": "2023-10-10",
+    "approx": true,
+    "note": "a later Honeywell segment name (HON 2022-2026); the 8-K 0000773840-23-000076 (accepted 2023-10-10 before the open, the realignment into four segments from 2024) is the first filing of 2021-12 to 2026-11 to use it (every 8-K, 10-Q and 10-K of the range searched)"
+   },
+   {
+    "term": "Building Automation",
+    "first_seen": "2023-10-10",
+    "approx": true,
+    "note": "a later Honeywell segment name (HON 2022-2026); the 8-K 0000773840-23-000076 (accepted 2023-10-10 before the open) is the first filing of 2021-12 to 2026-11 to use it (every 8-K, 10-Q and 10-K of the range searched)"
+   },
+   {
+    "term": "Energy and Sustainability Solutions",
+    "first_seen": "2023-10-10",
+    "approx": true,
+    "note": "a later Honeywell segment name (HON 2022-2026); the 8-K 0000773840-23-000076 (accepted 2023-10-10 before the open) is the first filing of 2021-12 to 2026-11 to use it (every 8-K, 10-Q and 10-K of the range searched)"
+   },
+   {
+    "term": "Process Automation and Technology",
+    "first_seen": "2025-10-22",
+    "approx": true,
+    "note": "a later Honeywell segment name (HON 2022-2026); the 8-K 0000773840-25-000099 (accepted 2025-10-22, the updated segment structure ahead of the Aerospace spin-off) is the first filing of 2021-12 to 2026-11 to use it (every 8-K, 10-Q and 10-K of the range searched)"
+   },
+   {
+    "term": "Honeywell Technologies",
+    "first_seen": "2026-06-05",
+    "approx": true,
+    "note": "the name Honeywell operates under after the 2026 Aerospace spin-off (HON 2022-2026); the 8-K 0000773840-26-000072 (accepted 2026-06-05 after the close) is the first filing of 2021-12 to 2026-11 to use it (every 8-K, 10-Q and 10-K of the range searched)"
+   },
+   {
+    "term": "3M eXcellence",
+    "first_seen": "2025-02-26",
+    "approx": true,
+    "note": "3M's later operating model (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: a filing of 2025-02-26 (the investor day 8-K); not read beyond the search result"
+   },
+   {
+    "term": "Madison Fire",
+    "first_seen": "2026-04-21",
+    "approx": true,
+    "note": "Madison Fire & Rescue, a later 3M acquisition (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: a filing of 2026-04-21 (the Q1 2026 release); not read beyond the search result"
    }
   ]
  }

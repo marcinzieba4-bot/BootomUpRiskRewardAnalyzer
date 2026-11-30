@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  HON  ·  Honeywell International Inc.  ·  $193.75  ·  RETROSPECTIVE as of 2023-05-26
+  Signal: ✕ AVOID   Ratio B: 1.89x   Adj gap: -0.95  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2023-05-26; latest print Q1 2023 (Apr 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace                 $    12.3  $  12.3  $  12.0      +0.0      -0.3
+    +7.3% revenues in FY22
+  Honeywell Building Techn  $     6.2  $   6.2  $   6.1      +0.0      -0.1
+    +8.3% revenues in FY22
+  Performance Materials an  $    11.2  $  11.2  $  10.9      +0.0      -0.3
+    +7.1% revenues in FY22
+  Safety and Productivity   $     7.2  $   7.2  $   7.0      +0.0      -0.2
+    -11.6% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    36.9  $  36.9  $  36.0      +0.0      -0.9
+  FY2023E = FY22 $35.47B × (1 + 4.0%: FY23 sales guide midpoint (Q1 2023 release)); split pro rata to FY22 segment net sales (FY2022 10-K segment note)
+  Q1 2023 (Apr 27): net sales $8.86B +5.8%; Aerospace +13.2%, Automation and Control Solutions -5.4%;
+  segment margin 21.97% (+89.0bp); pre-tax margin 20.10% (+213.0bp); EPS $2.07 vs $1.64
+  Activity: net sales $8,864M vs $8,376M a year earlier; Aerospace $3,111M vs $2,749M, Honeywell Building Technologies plus Safety and Productivity Solutions $3,002M vs $3,173M (the realigned Automation and Control Solutions: 'Honeywell also announced today that it is realigning its ACS business segment into two new segments: Home and Building Technologies (HBT) and Safety and Productivity Solutions (SPS).'; Home and Building Technologies without the Homes business is Honeywell Building Technologies: 'the spin-offs of the former Transportation Systems business (formerly in Aerospace) and the former Homes and ADI Global Distribution business (formerly in Honeywell Building Technologies)'); total segment profit $1,947M vs $1,766M, income before taxes $1,782M vs $1,505M; cash and cash equivalents $6,869M at the quarter's end; EPS diluted $2.07 vs $1.64
+  FY23 guide (Q4 2022 release, Q1 2023 release): EPS $9.00-9.25 (Q1 2023 release: the company's adjusted range, which excludes any pension mark-to-market adjustment and the one-offs it lists, its only guided basis since 2010 (the GAAP range of the reconciliation is display only)); net sales $36.5-37.3B (+2.9-5.2% on FY22's $35.47B; Q1 2023 release); segment margin 22.3-22.6% (Q1 2023 release), a step of +77bp on FY22's 21.68%; Q1 2023 release: 'Adjusted Earnings Per Share4 | $8.80 - $9.20 | $9.00 - $9.25' (sales: 'Sales | $36.0B - $37.0B | $36.5B - $37.3B'; segment margin: 'Segment Margin | 22.2% - 22.6% | 22.3% - 22.6%')
+
+  FY2023E EPS check:  $36.9B × 18.0% pre-tax × (1−22.1%) ÷ 0.673B  =  $7.68  (FY2023E EPS, guide midpoint ($9.00-9.25, Q1 2023 release))
+  FY2025E BEAR check: $36.9B × 18.0% ÷ 0.650B  =  $7.95  (scenario $6.91)
+  FY2025E BULL check: $36.0B × 18.4% ÷ 0.650B  =  $7.93  (scenario $10.88)
+  Every 1pp of pre-tax margin ≈ $0.43 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aerospace sales growth             -17.0%   ≥-8.0%    ≥1.0%   ≥18.0%    +13.2%  ▲ BULL  ███░
+  Automation & Control sales         -13.0%   ≥-3.0%    ≥7.0%   ≥21.0%     -5.4%  ⚠ BEAR  █░░░
+  Net sales growth                   -16.0%   ≥-6.0%    ≥5.0%   ≥13.0%     +5.8%  ▲ BULL  ███░
+  Segment margin change             -650.0bp  ≥-290.0bp  ≥70.0bp  ≥150.0bp   +89.0bp  ▲ BULL  ███░
+  Guided segment margin step        -2280.0bp  ≥-1140.0bp  ≥10.0bp  ≥1130.0bp   +77.0bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   3.36 / 4.00  (back-solved from $194 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj -0.10  →  Adj composite 2.41  →  Gap -0.95  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 net sales +3.1%, segment margin 21.68%; Q1 segment margin 21.97% (+89bp YoY), Aerospace sales +13.2%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 21.2x FY23E vs a 18.9x 10-yr median (70th percentile of its own range)  (-0.33 × 25%  =  -0.083)
+    +  Growth vs own history: FY23 sales guide +2.9-5.2% vs a 3.1% 9-yr median  (+0.09 × 20%  =  +0.018)
+    +  FY22 free cash flow $4.51B, dividend $4.12 a year, repurchases of common stock $4,200M in 2022 (FY2022 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aerospace sales growth              +13.2%    -17.0%  -30.2%  Flying hours, OE builds and defense b…
+  Automation & Control sales           -5.4%    -13.0%   -7.6%  Construction and industrial spending …
+  Net sales growth                     +5.8%    -16.0%  -21.8%  Autos, chemicals and aerospace turn t…
+  Segment margin change              +89.0bp  -650.0bp  -739.0bp  Volume falls faster than costs
+  Guided segment margin step         +77.0bp  -2280.0bp  -2357.0bp  Repositioning, asbestos and interest …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a div…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$142  (model)  /  $114 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: Net sales growth went from +6.1% (Q4 2022) to +5.8% (Q1 2023);
+  the bear case needs Aerospace (+13.2% now) and Automation and Control
+  (-5.4% now) to give way as well. Aerospace aftermarket, building controls and process automation carry the base;
+  specialty materials, UOP and warehouse automation swing with chemicals, refining and capex.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $9.12  (FY2023E EPS, guide midpoint ($9.00-9.25, Q1 2023 release))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2013 15.4x, 2014 15.3x, 2015 15.0x, 2016 14.6x, 2017 16.2x, 2018 15.6x, 2019 15.9x, 2020 14.6x, 2021 24.2x, 2022 19.1x, 2023 20.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $137/share
+  Current $194 vs Updated EPP $137:  +42%  ⚠ far above floor — large drawdown room
+  Bear $114 vs Updated EPP $137:  -17%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aerospace sales growth                      -8.0      -21.2   BASE floor (vs +13 now)
+  Automation & Control sales                  -3.0       +2.4   BASE floor (vs -5 now)
+  Net sales growth                            -6.0      -11.8   BASE floor (vs +6 now)
+  Segment margin change                     -290.0     -379.0   BASE floor (vs +89 now)
+  Guided segment margin step               -1140.0    -1217.0   BASE floor (vs +77 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $9.12 × (1+7.2%)² = $10.49
+  At 18x P/E (conservative):  $189/share
+  + Cumul. dividends (2yr):  +$8.49/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $189  (▼5 from $194)
+  Conservative total return:  +2% over 2yr  = +1%/yr
+
+  7.2% EPS growth is what is left once the premium multiple (21.2x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2025E EPS of $10.29,
+  i.e. 6.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $166.63  –  $220.96  (at 50th pct of range)
+  Annual dividend:      $4.12/share  (yield 2.1%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.82
+  1-sigma range (1yr):  $150  –  $237  ($194 ± 22%)
+  2-sigma range (1yr):  $107  –  $281
+  ────────────────────────────────────────────────────────────
+  Bear $114 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A diversified industrial whose 10-K calls no business cyclical with a 0.8 beta: the stock is +16% off its September
+  low while Net sales growth went from +6.1% (Q4 2022) to +5.8% (Q1 2023).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.91  16.5x  $    114    10.2%      2.9%    +7.3pp  EPS -13.0%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE       10.88  18.9x  $    206    35.5%     10.2%   +25.4pp  EPS +9.2%/yr (FY23 guide + margin + buyback); P/E at its 10-yr median
+  BULL       10.88  21.7x  $    236    45.6%     35.6%   +10.1pp  EPS +9.2%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.26  25.6x  $    288     8.6%     51.3%   -42.7pp  EPS +11.1%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $217  /  Market EV: $256  /  Current: $194
+  Conservative EV (2yr, ④): $189 + $8.49 divs = $197 total value
+  Downside (→ Bear $114): 41.2%   Upside (→ Bull $236): 21.8%   Ratio B 1.89x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $194 the market needs $256 in two years —
+  above the BULL case. That is a market composite of 3.36 against a model
+  read of 2.41: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.89x     +42%    -0.95  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     0.89x     +42%    -0.10  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     6.67x     +42%    -1.52  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.56x     +42%    -0.81  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.35x     +42%    -1.09  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.89x     +42%    -0.65  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.89x     +18%    -0.85  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.89x     +42%    -0.49  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — the next read on Aerospace (+13.2% now) and Automation and Control (-5.4% now)
+  (2) Margins — segment +89.0bp and pre-tax +213.0bp in Q1 2023: volume, pricing and repositioning charges
+  (3) The FY23 EPS guide — $9.00-9.25 (Q1 2023 release)
+  (4) Repositioning and other charges — the gap between segment margin 21.97% and pre-tax margin 20.10% in Q1 2023: where repositioning, environmental and asbestos charges land
+  (5) Capital return at 21x — repurchases of common stock $4,200M in 2022 (FY2022 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $137  |  ADD below ~$175  |  TRIM above $236
+════════════════════════════════════════════════════════════════════════
+

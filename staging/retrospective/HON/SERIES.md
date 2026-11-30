@@ -736,3 +736,259 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $205.17 | Honeywell Q3 2021 results | 2.85 | -1.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.1% | -1.8pp | -4.6% | ✓ |
 | 2021-12-23 | $205.22 | Honeywell Q3 2021 results | 2.85 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.2% | +0.8pp | -4.7% | ✗ |
 | 2021-12-31 | $208.51 | Honeywell Q3 2021 results | 2.85 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.5% | +1.7pp | -6.3% | ✗ |
+| 2022-01-07 | $215.75 | Honeywell Q3 2021 results | 2.85 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.9% | -5.1pp | -9.4% | ✓ |
+| 2022-01-14 | $217.65 | Honeywell Q3 2021 results | 2.85 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.9% | -9.2pp | -10.3% | ✓ |
+| 2022-01-21 | $205.10 | Honeywell Q3 2021 results | 2.85 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.9% | -11.2pp | -4.9% | ✓ |
+| 2022-01-28 | $201.99 | Honeywell Q3 2021 results | 2.85 | -0.97 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.9% | -9.3pp | -3.5% | ✓ |
+| 2022-02-04 | $191.50 | Honeywell Q4 2021 results | 1.95 | -1.84 | 8.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.7% | -6.4pp | +1.8% | ✓ |
+| 2022-02-11 | $186.99 | Honeywell Q4 2021 results | 1.95 | -1.73 | 5.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.6% | -8.2pp | +4.1% | ✓ |
+| 2022-02-18 | $182.13 | Honeywell Q4 2021 results | 1.95 | -1.61 | 4.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.7% | -5.3pp | +6.8% | ✓ |
+| 2022-02-25 | $188.56 | Honeywell Q4 2021 results | 1.95 | -1.76 | 6.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.2% | -8.8pp | +3.2% | ✓ |
+| 2022-03-04 | $187.43 | Honeywell Q4 2021 results | 1.95 | -1.73 | 5.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.7% | -10.8pp | +3.9% | ✓ |
+| 2022-03-11 | $182.24 | Honeywell Q4 2021 results | 1.95 | -1.61 | 4.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.4% | -10.4pp | +6.9% | ✓ |
+| 2022-03-18 | $194.72 | Honeywell Q4 2021 results | 1.95 | -2.06 | 10.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.3% | -13.1pp | +0.2% | ✓ |
+| 2022-03-25 | $197.79 | Honeywell Q4 2021 results | 1.95 | -2.06 | 14.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.5% | -13.2pp | -1.3% | ✓ |
+| 2022-04-01 | $196.03 | Honeywell Q4 2021 results | 1.95 | -1.90 | 11.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.3% | -10.9pp | -0.2% | ✓ |
+| 2022-04-08 | $190.16 | Honeywell Q4 2021 results | 1.95 | -1.79 | 6.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.3% | -10.5pp | +2.9% | ✓ |
+| 2022-04-14 | $195.19 | Honeywell Q4 2021 results | 1.95 | -1.90 | 9.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.7% | -15.0pp | +0.3% | ✓ |
+| 2022-04-22 | $190.63 | Honeywell Q4 2021 results | 1.95 | -1.80 | 6.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.9% | -13.5pp | +2.6% | ✓ |
+| 2022-04-29 | $193.51 | Honeywell Q1 2022 results | 2.15 | -1.61 | 6.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.4% | -22.6pp | +1.1% | ✓ |
+| 2022-05-06 | $195.43 | Honeywell Q1 2022 results | 2.15 | -1.66 | 7.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.0% | -24.8pp | +0.0% | ✓ |
+| 2022-05-13 | $193.53 | Honeywell Q1 2022 results | 2.15 | -1.61 | 5.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.1% | -23.9pp | +1.1% | ✓ |
+| 2022-05-20 | $189.75 | Honeywell Q1 2022 results | 2.15 | -1.51 | 4.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.2% | -27.2pp | +3.2% | ✓ |
+| 2022-05-27 | $196.35 | Honeywell Q1 2022 results | 2.15 | -1.72 | 7.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.9% | -24.7pp | -0.2% | ✓ |
+| 2022-06-03 | $194.82 | Honeywell Q1 2022 results | 2.15 | -1.64 | 5.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.2% | -23.6pp | +0.6% | ✓ |
+| 2022-06-10 | $186.28 | Honeywell Q1 2022 results | 2.15 | -1.41 | 3.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.6% | -23.2pp | +5.3% | ✓ |
+| 2022-06-17 | $179.70 | Honeywell Q1 2022 results | 2.15 | -1.15 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.6% | -30.1pp | +9.3% | ✓ |
+| 2022-06-24 | $180.02 | Honeywell Q1 2022 results | 2.15 | -1.15 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.6% | -18.0pp | +9.2% | ✓ |
+| 2022-07-01 | $175.11 | Honeywell Q1 2022 results | 2.15 | -1.04 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.2% | -21.3pp | +12.4% | ✓ |
+| 2022-07-08 | $173.34 | Honeywell Q1 2022 results | 2.15 | -0.99 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.9% | -19.4pp | +13.6% | ✓ |
+| 2022-07-15 | $172.80 | Honeywell Q1 2022 results | 2.15 | -0.98 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.7% | -19.6pp | +14.0% | ✓ |
+| 2022-07-22 | $181.47 | Honeywell Q1 2022 results | 2.15 | -1.19 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.2% | -19.6pp | +8.7% | ✓ |
+| 2022-07-29 | $192.46 | Honeywell Q2 2022 results | 2.15 | -1.55 | 4.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.0% | -26.5pp | +2.5% | ✓ |
+| 2022-08-05 | $192.27 | Honeywell Q2 2022 results | 2.15 | -1.54 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.2% | -20.2pp | +2.7% | ✓ |
+| 2022-08-12 | $200.87 | Honeywell Q2 2022 results | 2.15 | -1.68 | 7.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.6% | -26.4pp | -1.6% | ✓ |
+| 2022-08-19 | $201.56 | Honeywell Q2 2022 results | 2.15 | -1.68 | 7.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.9% | -32.8pp | -1.8% | ✓ |
+| 2022-08-26 | $193.06 | Honeywell Q2 2022 results | 2.15 | -1.56 | 4.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.0% | -31.7pp | +2.7% | ✓ |
+| 2022-09-02 | $186.89 | Honeywell Q2 2022 results | 2.15 | -1.40 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.8% | -31.4pp | +6.2% | ✓ |
+| 2022-09-09 | $191.69 | Honeywell Q2 2022 results | 2.15 | -1.52 | 3.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.3% | -28.3pp | +3.7% | ✓ |
+| 2022-09-16 | $177.35 | Honeywell Q2 2022 results | 2.15 | -1.04 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.2% | -28.9pp | +12.3% | ✓ |
+| 2022-09-23 | $171.38 | Honeywell Q2 2022 results | 2.15 | -0.89 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +23.8% | -34.7pp | +16.3% | ✓ |
+| 2022-09-30 | $166.97 | Honeywell Q2 2022 results | 2.15 | -0.75 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +28.9% | -35.6pp | +19.6% | ✓ |
+| 2022-10-07 | $171.41 | Honeywell Q2 2022 results | 2.15 | -0.89 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +23.5% | -36.7pp | +16.8% | ✓ |
+| 2022-10-14 | $174.16 | Honeywell Q2 2022 results | 2.15 | -0.96 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +29.8% | -37.4pp | +15.2% | ✓ |
+| 2022-10-21 | $182.81 | Honeywell Q2 2022 results | 2.15 | -1.28 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.8% | -33.8pp | +10.2% | ✓ |
+| 2022-10-28 | $204.93 | Honeywell Q3 2022 results | 2.50 | -1.35 | 7.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.7% | -48.1pp | -1.4% | ✓ |
+| 2022-11-04 | $207.85 | Honeywell Q3 2022 results | 2.50 | -1.35 | 9.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.9% | -51.1pp | -2.6% | ✓ |
+| 2022-11-11 | $212.73 | Honeywell Q3 2022 results | 2.50 | -1.35 | 16.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.4% | -44.3pp | -4.5% | ✓ |
+| 2022-11-18 | $214.53 | Honeywell Q3 2022 results | 2.50 | -1.35 | 24.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.7% | -41.3pp | -4.9% | ✓ |
+| 2022-11-25 | $220.05 | Honeywell Q3 2022 results | 2.50 | -1.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.7% | -43.2pp | -7.0% | ✓ |
+| 2022-12-02 | $219.08 | Honeywell Q3 2022 results | 2.50 | -1.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.9% | -42.8pp | -6.3% | ✓ |
+| 2022-12-09 | $211.63 | Honeywell Q3 2022 results | 2.50 | -1.35 | 14.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.4% | -46.8pp | -2.7% | ✓ |
+| 2022-12-16 | $209.74 | Honeywell Q3 2022 results | 2.50 | -1.35 | 10.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.6% | -44.8pp | -1.6% | ✓ |
+| 2022-12-23 | $213.87 | Honeywell Q3 2022 results | 2.50 | -1.35 | 17.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.2% | -48.7pp | -3.3% | ✓ |
+| 2022-12-30 | $214.30 | Honeywell Q3 2022 results | 2.50 | -1.37 | 18.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.7% | -47.7pp | -3.3% | ✓ |
+| 2023-01-06 | $210.27 | Honeywell Q3 2022 results | 2.50 | -1.37 | 10.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.5% | -47.4pp | -1.3% | ✓ |
+| 2023-01-13 | $216.61 | Honeywell Q3 2022 results | 2.50 | -1.37 | 24.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.1% | -44.2pp | -4.1% | ✓ |
+| 2023-01-20 | $202.03 | Honeywell Q3 2022 results | 2.50 | -1.37 | 4.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.4% | -40.0pp | +3.0% | ✓ |
+| 2023-01-27 | $208.13 | Honeywell Q3 2022 results | 2.50 | -1.37 | 7.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.5% | -38.6pp | +0.2% | ✓ |
+| 2023-02-03 | $202.69 | Honeywell Q4 2022 results | 2.80 | -1.02 | 3.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.9% | -34.3pp | +3.1% | ✓ |
+| 2023-02-10 | $200.47 | Honeywell Q4 2022 results | 2.80 | -0.95 | 3.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.3% | -43.3pp | +4.5% | ✓ |
+| 2023-02-17 | $201.42 | Honeywell Q4 2022 results | 2.80 | -0.98 | 3.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.9% | -48.2pp | +4.1% | ✓ |
+| 2023-02-24 | $192.04 | Honeywell Q4 2022 results | 2.80 | -0.71 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.2% | -40.9pp | +9.3% | ✓ |
+| 2023-03-03 | $196.82 | Honeywell Q4 2022 results | 2.80 | -0.84 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.1% | -35.7pp | +6.7% | ✓ |
+| 2023-03-10 | $193.33 | Honeywell Q4 2022 results | 2.80 | -0.73 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.1% | -33.7pp | +8.8% | ✓ |
+| 2023-03-17 | $184.64 | Honeywell Q4 2022 results | 2.80 | -0.40 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.6% | -29.9pp | +14.0% | ✗ |
+| 2023-03-24 | $188.16 | Honeywell Q4 2022 results | 2.80 | -0.50 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +17.2% | -31.4pp | +12.0% | ✓ |
+| 2023-03-31 | $191.12 | Honeywell Q4 2022 results | 2.80 | -0.68 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.6% | -24.5pp | +10.3% | ✓ |
+| 2023-04-06 | $190.46 | Honeywell Q4 2022 results | 2.80 | -0.66 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.8% | -22.1pp | +10.8% | ✓ |
+| 2023-04-14 | $196.55 | Honeywell Q4 2022 results | 2.80 | -0.83 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.3% | -27.8pp | +7.3% | ✓ |
+| 2023-04-21 | $196.08 | Honeywell Q4 2022 results | 2.80 | -0.82 | 2.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.5% | -24.6pp | +7.6% | ✓ |
+| 2023-04-28 | $199.84 | Honeywell Q1 2023 results | 2.45 | -1.13 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.7% | -31.0pp | +5.7% | ✓ |
+| 2023-05-05 | $198.42 | Honeywell Q1 2023 results | 2.45 | -1.09 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.3% | -27.6pp | +6.6% | ✓ |
+| 2023-05-12 | $193.62 | Honeywell Q1 2023 results | 2.45 | -0.95 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.2% | -27.8pp | +9.4% | ✓ |
+| 2023-05-19 | $197.35 | Honeywell Q1 2023 results | 2.45 | -1.06 | 2.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.4% | -27.0pp | +7.5% | ✓ |
+| 2023-05-26 | $193.75 | Honeywell Q1 2023 results | 2.45 | -0.95 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.1% | -22.1pp | +9.7% | ✓ |
+| 2023-06-02 | $198.85 | Honeywell Q1 2023 results | 2.45 | -1.10 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +17.8% | -23.9pp | +7.1% | ✓ |
+| 2023-06-09 | $197.89 | Honeywell Q1 2023 results | 2.45 | -1.07 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.2% | -23.5pp | +7.8% | ✓ |
+| 2023-06-16 | $202.97 | Honeywell Q1 2023 results | 2.45 | -1.23 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.7% | -25.2pp | +5.3% | ✓ |
+| 2023-06-23 | $200.09 | Honeywell Q1 2023 results | 2.45 | -1.14 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.7% | -25.1pp | +6.9% | ✓ |
+| 2023-06-30 | $207.50 | Honeywell Q1 2023 results | 2.45 | -1.38 | 3.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.4% | -26.1pp | +3.2% | ✓ |
+| 2023-07-07 | $203.26 | Honeywell Q1 2023 results | 2.45 | -1.24 | 2.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.1% | -22.7pp | +5.6% | ✓ |
+| 2023-07-14 | $206.14 | Honeywell Q1 2023 results | 2.45 | -1.32 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.7% | -22.5pp | +4.3% | ✓ |
+| 2023-07-21 | $208.60 | Honeywell Q1 2023 results | 2.45 | -1.40 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.0% | -25.2pp | +3.3% | ✓ |
+| 2023-07-28 | $195.19 | Honeywell Q2 2023 results | 2.45 | -0.93 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.8% | -22.7pp | +10.6% | ✓ |
+| 2023-08-04 | $189.21 | Honeywell Q2 2023 results | 2.45 | -0.66 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +21.3% | -23.1pp | +14.2% | ✓ |
+| 2023-08-11 | $190.67 | Honeywell Q2 2023 results | 2.45 | -0.69 | 1.53x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +17.6% | -28.3pp | +13.6% | ✓ |
+| 2023-08-18 | $186.58 | Honeywell Q2 2023 results | 2.45 | -0.56 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +20.7% | -29.9pp | +16.3% | ✓ |
+| 2023-08-25 | $186.30 | Honeywell Q2 2023 results | 2.45 | -0.55 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +23.2% | -26.0pp | +16.6% | ✓ |
+| 2023-09-01 | $188.39 | Honeywell Q2 2023 results | 2.45 | -0.62 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +21.2% | -24.9pp | +15.5% | ✓ |
+| 2023-09-08 | $184.52 | Honeywell Q2 2023 results | 2.45 | -0.49 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.2% | -27.6pp | +18.0% | ✗ |
+| 2023-09-15 | $193.04 | Honeywell Q2 2023 results | 2.45 | -0.86 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +14.3% | -37.6pp | +12.9% | ✓ |
+| 2023-09-22 | $189.78 | Honeywell Q2 2023 results | 2.45 | -0.67 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +14.8% | -43.5pp | +14.9% | ✓ |
+| 2023-09-29 | $184.74 | Honeywell Q2 2023 results | 2.45 | -0.49 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.1% | -40.5pp | +18.1% | ✗ |
+| 2023-10-06 | $184.66 | Honeywell Q2 2023 results | 2.45 | -0.49 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.0% | -41.7pp | +18.2% | ✗ |
+| 2023-10-13 | $183.56 | Honeywell Q2 2023 results | 2.45 | -0.45 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.4% | -41.6pp | +18.8% | ✗ |
+| 2023-10-20 | $181.32 | Honeywell Q2 2023 results | 2.45 | -0.35 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +18.5% | -44.3pp | +20.2% | ✗ |
+| 2023-10-27 | $177.00 | Honeywell Q3 2023 results | 2.30 | -0.29 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +26.5% | -43.8pp | +23.1% | ✗ |
+| 2023-11-03 | $188.99 | Honeywell Q3 2023 results | 2.30 | -0.78 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +15.7% | -44.8pp | +15.3% | ✓ |
+| 2023-11-10 | $186.71 | Honeywell Q3 2023 results | 2.30 | -0.71 | 1.35x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +15.6% | -42.3pp | +16.7% | ✓ |
+| 2023-11-17 | $191.21 | Honeywell Q3 2023 results | 2.30 | -0.86 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +13.5% | -37.3pp | +13.7% | ✓ |
+| 2023-11-24 | $193.41 | Honeywell Q3 2023 results | 2.30 | -1.02 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +8.2% | -41.8pp | +12.2% | ✓ |
+| 2023-12-01 | $197.78 | Honeywell Q3 2023 results | 2.30 | -1.16 | 1.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.6% | -44.7pp | +9.4% | ✓ |
+| 2023-12-08 | $194.61 | Honeywell Q3 2023 results | 2.30 | -1.06 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.3% | -42.3pp | +11.0% | ✓ |
+| 2023-12-15 | $203.40 | Honeywell Q3 2023 results | 2.30 | -1.33 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.4% | -40.2pp | +6.0% | ✓ |
+| 2023-12-22 | $205.64 | Honeywell Q3 2023 results | 2.30 | -1.40 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.5% | -42.1pp | +4.6% | ✓ |
+| 2023-12-29 | $209.71 | Honeywell Q3 2023 results | 2.30 | -1.53 | 2.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.0% | -43.7pp | +2.4% | ✓ |
+| 2024-01-05 | $203.53 | Honeywell Q3 2023 results | 2.30 | -1.33 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.3% | -40.8pp | +5.4% | ✓ |
+| 2024-01-12 | $201.10 | Honeywell Q3 2023 results | 2.30 | -1.25 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.5% | -34.3pp | +6.7% | ✓ |
+| 2024-01-19 | $200.78 | Honeywell Q3 2023 results | 2.30 | -1.24 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.4% | -25.9pp | +6.9% | ✓ |
+| 2024-01-26 | $201.80 | Honeywell Q3 2023 results | 2.30 | -1.26 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +20.7% | -24.3pp | +6.5% | ✓ |
+| 2024-02-02 | $196.11 | Honeywell Q4 2023 results | 2.15 | -0.60 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +27.7% | -15.9pp | +9.7% | ✓ |
+| 2024-02-09 | $194.84 | Honeywell Q4 2023 results | 2.15 | -0.54 | 1.06x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +35.2% | -6.1pp | +10.7% | ✗ |
+| 2024-02-16 | $197.17 | Honeywell Q4 2023 results | 2.15 | -0.64 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +34.5% | -4.9pp | +9.9% | ✗ |
+| 2024-02-23 | $200.63 | Honeywell Q4 2023 results | 2.15 | -0.77 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +33.0% | -4.2pp | +8.4% | ✗ |
+| 2024-03-01 | $198.67 | Honeywell Q4 2023 results | 2.15 | -0.69 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +34.7% | -1.8pp | +9.9% | ✗ |
+| 2024-03-08 | $200.75 | Honeywell Q4 2023 results | 2.15 | -0.77 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +28.9% | -5.3pp | +9.2% | ✓ |
+| 2024-03-15 | $197.69 | Honeywell Q4 2023 results | 2.15 | -0.65 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +30.5% | -1.9pp | +11.3% | ✓ |
+| 2024-03-22 | $200.73 | Honeywell Q4 2023 results | 2.15 | -0.77 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +21.7% | -5.6pp | +10.0% | ✓ |
+| 2024-03-28 | $205.25 | Honeywell Q4 2023 results | 2.15 | -0.91 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +19.8% | -4.2pp | +7.8% | ✓ |
+| 2024-04-05 | $197.15 | Honeywell Q4 2023 results | 2.15 | -0.63 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +28.2% | -1.2pp | +12.5% | ✓ |
+| 2024-04-12 | $196.16 | Honeywell Q4 2023 results | 2.15 | -0.59 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +31.8% | -4.0pp | +13.6% | ✓ |
+| 2024-04-19 | $194.26 | Honeywell Q4 2023 results | 2.15 | -0.50 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +32.3% | -14.1pp | +15.2% | ✗ |
+| 2024-04-26 | $193.45 | Honeywell Q1 2024 results | 2.15 | -0.46 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +21.7% | -21.7pp | +16.0% | ✗ |
+| 2024-05-03 | $195.81 | Honeywell Q1 2024 results | 2.15 | -0.57 | 1.09x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +19.8% | -23.9pp | +14.8% | ✓ |
+| 2024-05-10 | $202.92 | Honeywell Q1 2024 results | 2.15 | -0.84 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +16.0% | -28.4pp | +10.9% | ✓ |
+| 2024-05-17 | $205.97 | Honeywell Q1 2024 results | 2.15 | -0.94 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +14.4% | -28.0pp | +9.4% | ✓ |
+| 2024-05-24 | $199.69 | Honeywell Q1 2024 results | 2.15 | -0.72 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +25.8% | -17.8pp | +12.9% | ✓ |
+| 2024-05-31 | $202.19 | Honeywell Q1 2024 results | 2.15 | -0.81 | 1.30x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +29.5% | -16.7pp | +11.7% | ✓ |
+| 2024-06-07 | $208.78 | Honeywell Q1 2024 results | 2.15 | -1.17 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.2% | -27.6pp | +8.3% | ✓ |
+| 2024-06-14 | $208.53 | Honeywell Q1 2024 results | 2.15 | -1.16 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.6% | -22.7pp | +8.4% | ✓ |
+| 2024-06-21 | $215.09 | Honeywell Q1 2024 results | 2.15 | -1.35 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.3% | -22.5pp | +5.3% | ✓ |
+| 2024-06-28 | $213.54 | Honeywell Q1 2024 results | 2.15 | -1.31 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.8% | -16.9pp | +6.2% | ✓ |
+| 2024-07-05 | $212.24 | Honeywell Q1 2024 results | 2.15 | -1.27 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +14.0% | -22.9pp | +6.8% | ✓ |
+| 2024-07-12 | $215.11 | Honeywell Q1 2024 results | 2.15 | -1.35 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.8% | -26.6pp | +5.2% | ✓ |
+| 2024-07-19 | $214.61 | Honeywell Q1 2024 results | 2.15 | -1.33 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.4% | -27.6pp | +5.4% | ✓ |
+| 2024-07-26 | $202.74 | Honeywell Q2 2024 results | 2.00 | -1.25 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.0% | -12.5pp | +11.6% | ✓ |
+| 2024-08-02 | $203.69 | Honeywell Q2 2024 results | 2.00 | -1.28 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.3% | -17.6pp | +11.4% | ✓ |
+| 2024-08-09 | $198.23 | Honeywell Q2 2024 results | 2.00 | -1.00 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +30.4% | -17.4pp | +14.7% | ✓ |
+| 2024-08-16 | $198.50 | Honeywell Q2 2024 results | 2.00 | -1.01 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +23.8% | -18.9pp | +14.8% | ✓ |
+| 2024-08-23 | $202.48 | Honeywell Q2 2024 results | 2.00 | -1.24 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.3% | -26.5pp | +12.6% | ✓ |
+| 2024-08-30 | $207.91 | Honeywell Q2 2024 results | 2.00 | -1.40 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.1% | -29.0pp | +9.6% | ✓ |
+| 2024-09-06 | $198.13 | Honeywell Q2 2024 results | 2.00 | -1.00 | 1.47x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +11.6% | -33.7pp | +15.0% | ✓ |
+| 2024-09-13 | $204.15 | Honeywell Q2 2024 results | 2.00 | -1.29 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.7% | -33.9pp | +11.6% | ✓ |
+| 2024-09-20 | $203.35 | Honeywell Q2 2024 results | 2.00 | -1.26 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.1% | -29.5pp | +12.0% | ✓ |
+| 2024-09-27 | $207.63 | Honeywell Q2 2024 results | 2.00 | -1.40 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.9% | -29.7pp | +9.7% | ✓ |
+| 2024-10-04 | $203.78 | Honeywell Q2 2024 results | 2.00 | -1.27 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.7% | -26.3pp | +11.8% | ✓ |
+| 2024-10-11 | $215.99 | Honeywell Q2 2024 results | 2.00 | -1.65 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.5% | -35.4pp | +5.6% | ✓ |
+| 2024-10-18 | $222.02 | Honeywell Q2 2024 results | 2.00 | -1.78 | 3.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.4% | -32.7pp | +2.8% | ✓ |
+| 2024-10-25 | $208.00 | Honeywell Q3 2024 results | 2.35 | -1.34 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.9% | -21.9pp | +9.8% | ✓ |
+| 2024-11-01 | $209.19 | Honeywell Q3 2024 results | 2.35 | -1.37 | 3.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.9% | -25.0pp | +9.2% | ✓ |
+| 2024-11-08 | $219.49 | Honeywell Q3 2024 results | 2.35 | -1.63 | 5.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.5% | -19.9pp | +4.2% | ✓ |
+| 2024-11-15 | $228.99 | Honeywell Q3 2024 results | 2.35 | -1.63 | 13.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.0% | -29.3pp | +0.1% | ✓ |
+| 2024-11-22 | $229.11 | Honeywell Q3 2024 results | 2.35 | -1.63 | 13.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.4% | -20.7pp | +0.2% | ✓ |
+| 2024-11-29 | $232.93 | Honeywell Q3 2024 results | 2.35 | -1.63 | 27.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.9% | -20.4pp | -1.3% | ✓ |
+| 2024-12-06 | $226.38 | Honeywell Q3 2024 results | 2.35 | -1.63 | 9.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.8% | - |
+| 2024-12-13 | $227.62 | Honeywell Q3 2024 results | 2.35 | -1.63 | 10.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.5% | - |
+| 2024-12-20 | $228.32 | Honeywell Q3 2024 results | 2.35 | -1.63 | 11.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.4% | - |
+| 2024-12-27 | $229.51 | Honeywell Q3 2024 results | 2.35 | -1.63 | 13.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.0% | - |
+| 2025-01-03 | $226.52 | Honeywell Q3 2024 results | 2.35 | -1.63 | 8.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +2.5% | - |
+| 2025-01-10 | $218.19 | Honeywell Q3 2024 results | 2.35 | -1.63 | 4.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.6% | - |
+| 2025-01-17 | $222.58 | Honeywell Q3 2024 results | 2.35 | -1.63 | 6.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.6% | - |
+| 2025-01-24 | $221.51 | Honeywell Q3 2024 results | 2.35 | -1.63 | 5.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +5.1% | - |
+| 2025-01-31 | $223.72 | Honeywell Q3 2024 results | 2.35 | -1.63 | 6.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.0% | - |
+| 2025-02-07 | $205.52 | Honeywell Q4 2024 results | 2.35 | -0.70 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +13.0% | - |
+| 2025-02-14 | $202.75 | Honeywell Q4 2024 results | 2.35 | -0.58 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +14.3% | - |
+| 2025-02-21 | $211.94 | Honeywell Q4 2024 results | 2.35 | -0.91 | 1.62x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +9.1% | - |
+| 2025-02-28 | $212.89 | Honeywell Q4 2024 results | 2.35 | -0.94 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +8.3% | - |
+| 2025-03-07 | $214.52 | Honeywell Q4 2024 results | 2.35 | -1.00 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +7.1% | - |
+| 2025-03-14 | $209.47 | Honeywell Q4 2024 results | 2.35 | -0.83 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +9.4% | - |
+| 2025-03-21 | $210.12 | Honeywell Q4 2024 results | 2.35 | -0.85 | 1.53x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +8.9% | - |
+| 2025-03-28 | $210.34 | Honeywell Q4 2024 results | 2.35 | -0.86 | 1.54x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +8.6% | - |
+| 2025-04-04 | $190.99 | Honeywell Q4 2024 results | 2.35 | -0.04 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +19.5% | - |
+| 2025-04-11 | $198.55 | Honeywell Q4 2024 results | 2.35 | -0.39 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +14.7% | - |
+| 2025-04-17 | $196.60 | Honeywell Q4 2024 results | 2.35 | -0.27 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +15.5% | - |
+| 2025-04-25 | $199.16 | Honeywell Q4 2024 results | 2.35 | -0.42 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +13.9% | - |
+| 2025-04-30 | $210.50 | Honeywell Q1 2025 results | 2.50 | -0.71 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +7.8% | - |
+| 2025-05-09 | $213.03 | Honeywell Q1 2025 results | 2.50 | -0.79 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +6.5% | - |
+| 2025-05-16 | $222.88 | Honeywell Q1 2025 results | 2.50 | -1.23 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +1.8% | - |
+| 2025-05-23 | $222.03 | Honeywell Q1 2025 results | 2.50 | -1.20 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +2.0% | - |
+| 2025-05-30 | $226.67 | Honeywell Q1 2025 results | 2.50 | -1.33 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -0.3% | - |
+| 2025-06-06 | $228.78 | Honeywell Q1 2025 results | 2.50 | -1.33 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -1.5% | - |
+| 2025-06-13 | $224.29 | Honeywell Q1 2025 results | 2.50 | -1.30 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +0.4% | - |
+| 2025-06-20 | $221.80 | Honeywell Q1 2025 results | 2.50 | -1.19 | 2.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +1.3% | - |
+| 2025-06-27 | $228.85 | Honeywell Q1 2025 results | 2.50 | -1.33 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -2.2% | - |
+| 2025-07-03 | $240.40 | Honeywell Q1 2025 results | 2.50 | -1.33 | 4.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -7.0% | - |
+| 2025-07-11 | $235.93 | Honeywell Q1 2025 results | 2.50 | -1.33 | 3.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -5.3% | - |
+| 2025-07-18 | $236.54 | Honeywell Q1 2025 results | 2.50 | -1.33 | 3.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -5.6% | - |
+| 2025-07-25 | $224.24 | Honeywell Q2 2025 results | 2.50 | -1.08 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -0.8% | - |
+| 2025-08-01 | $217.71 | Honeywell Q2 2025 results | 2.50 | -0.73 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | +1.5% | - |
+| 2025-08-08 | $216.31 | Honeywell Q2 2025 results | 2.50 | -0.69 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +1.3% | - |
+| 2025-08-15 | $216.77 | Honeywell Q2 2025 results | 2.50 | -0.70 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +0.5% | - |
+| 2025-08-22 | $222.83 | Honeywell Q2 2025 results | 2.50 | -1.03 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -2.4% | - |
+| 2025-08-29 | $219.50 | Honeywell Q2 2025 results | 2.50 | -0.90 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | -1.1% | - |
+| 2025-09-05 | $214.25 | Honeywell Q2 2025 results | 2.50 | -0.60 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +1.6% | - |
+| 2025-09-12 | $211.46 | Honeywell Q2 2025 results | 2.50 | -0.49 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +3.3% | - |
+| 2025-09-19 | $209.37 | Honeywell Q2 2025 results | 2.50 | -0.40 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +4.9% | - |
+| 2025-09-26 | $208.19 | Honeywell Q2 2025 results | 2.50 | -0.34 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +5.8% | - |
+| 2025-10-03 | $209.05 | Honeywell Q2 2025 results | 2.50 | -0.38 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +5.7% | - |
+| 2025-10-10 | $200.91 | Honeywell Q2 2025 results | 2.50 | +0.06 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +10.6% | - |
+| 2025-10-17 | $202.96 | Honeywell Q2 2025 results | 2.50 | -0.02 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +10.3% | - |
+| 2025-10-24 | $216.14 | Honeywell Q3 2025 results | 2.50 | -0.02 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +4.1% | - |
+| 2025-10-31 | $201.33 | Honeywell Q3 2025 results | 2.50 | +0.45 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +5.7% | - |
+| 2025-11-07 | $194.07 | Honeywell Q3 2025 results | 2.50 | +0.67 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +9.8% | - |
+| 2025-11-14 | $199.04 | Honeywell Q3 2025 results | 2.50 | +0.51 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | +6.4% | - |
+| 2025-11-21 | $190.02 | Honeywell Q3 2025 results | 2.50 | +0.81 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +13.4% | - |
+| 2025-11-28 | $192.19 | Honeywell Q3 2025 results | 2.50 | +0.73 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | +14.1% | - |
+| 2025-12-05 | $191.33 | Honeywell Q3 2025 results | 2.50 | +0.76 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2025-12-12 | $193.66 | Honeywell Q3 2025 results | 2.50 | +0.69 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2025-12-19 | $199.11 | Honeywell Q3 2025 results | 2.50 | +0.51 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2025-12-26 | $197.37 | Honeywell Q3 2025 results | 2.50 | +0.57 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-01-02 | $195.88 | Honeywell Q3 2025 results | 2.50 | +0.62 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-09 | $207.38 | Honeywell Q3 2025 results | 2.50 | +0.28 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-01-16 | $219.39 | Honeywell Q3 2025 results | 2.50 | -0.19 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-01-23 | $221.46 | Honeywell Q3 2025 results | 2.50 | -0.29 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-30 | $227.52 | Honeywell Q4 2025 results | 2.50 | -0.55 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-02-06 | $238.38 | Honeywell Q4 2025 results | 2.50 | -0.86 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-13 | $241.38 | Honeywell Q4 2025 results | 2.50 | -0.95 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-20 | $243.97 | Honeywell Q4 2025 results | 2.50 | -0.86 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-27 | $243.59 | Honeywell Q4 2025 results | 2.50 | -0.85 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-03-06 | $235.29 | Honeywell Q4 2025 results | 2.50 | -0.64 | 1.67x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-03-13 | $234.50 | Honeywell Q4 2025 results | 2.50 | -0.62 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-03-20 | $221.50 | Honeywell Q4 2025 results | 2.50 | -0.20 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-27 | $223.12 | Honeywell Q4 2025 results | 2.50 | -0.27 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-02 | $229.45 | Honeywell Q4 2025 results | 2.50 | -0.48 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-10 | $235.04 | Honeywell Q4 2025 results | 2.50 | -0.64 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-04-17 | $233.55 | Honeywell Q4 2025 results | 2.50 | -0.59 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-04-24 | $213.17 | Honeywell Q1 2026 results | 2.50 | -0.47 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-01 | $212.50 | Honeywell Q1 2026 results | 2.50 | -0.45 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-08 | $213.12 | Honeywell Q1 2026 results | 2.50 | -0.47 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-15 | $213.24 | Honeywell Q1 2026 results | 2.50 | -0.47 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-22 | $227.92 | Honeywell Q1 2026 results | 2.50 | -0.90 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-05-29 | $237.86 | Honeywell Q1 2026 results | 2.50 | -1.18 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-06-05 | $213.97 | Honeywell Q1 2026 results | 2.50 | -0.49 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-06-12 | $220.31 | Honeywell Q1 2026 results | 2.50 | -0.68 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-06-18 | $229.01 | Honeywell Q1 2026 results | 2.50 | -0.93 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-06-26 | $232.21 | Honeywell Q1 2026 results | 2.50 | -1.03 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-02 | $229.86 | Honeywell Q1 2026 results | 2.50 | +1.71 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-10 | $226.42 | Honeywell Q1 2026 results | 2.50 | +1.73 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-17 | $225.02 | Honeywell Q1 2026 results | 2.50 | +1.93 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-24 | $243.15 | Honeywell Q2 2026 results | 2.35 | +0.58 | -0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-31 | $243.05 | Honeywell Q2 2026 results | 2.35 | +0.59 | -0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $246.21 | Honeywell Q2 2026 results | 2.35 | +0.57 | -0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $233.96 | Honeywell Q2 2026 results | 2.35 | +0.63 | -0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $215.90 | Honeywell Q2 2026 results | 2.35 | +1.01 | -0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $217.43 | Honeywell Q2 2026 results | 2.35 | +0.95 | -0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $209.61 | Honeywell Q2 2026 results | 2.35 | +1.24 | -0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $202.36 | Honeywell Q2 2026 results | 2.35 | +1.48 | -0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $206.46 | Honeywell Q2 2026 results | 2.35 | +1.36 | -0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $212.55 | Honeywell Q2 2026 results | 2.35 | +1.14 | -0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $213.99 | Honeywell Q2 2026 results | 2.35 | +1.08 | -0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $207.73 | Honeywell Q2 2026 results | 2.35 | +1.31 | -0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $211.41 | Honeywell Q2 2026 results | 2.35 | +1.18 | -0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $221.15 | Honeywell Q3 2026 results | 2.25 | +1.05 | -0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $218.33 | Honeywell Q3 2026 results | 2.25 | +1.14 | -0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-06 | $220.05 | Honeywell Q3 2026 results | 2.25 | +1.09 | -0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $222.46 | Honeywell Q3 2026 results | 2.25 | +1.01 | -0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $212.64 | Honeywell Q3 2026 results | 2.25 | +1.34 | -0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $228.48 | Honeywell Q3 2026 results | 2.25 | +0.80 | -0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
