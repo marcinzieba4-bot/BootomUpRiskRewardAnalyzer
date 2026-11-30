@@ -37180,7 +37180,12 @@ Controls and checks (before any outcome):
   from 2012-02-17 to the Q1 2012 print.
 - **Regression:** the 2008-2009 sheet regenerates byte for byte, the 105 earlier models rebuild byte for byte, and the shared code is
   untouched but for NFLX's firewall entries.
-- **Firewall:** run after this section was committed and pushed, before any outcome (the result follows).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 27 cutoffs (2010-01-08, every print, vintage, guide, restatement and debt date of the range, CLOUD's first date 2012-11-02, and
+  2014-01-01: 105 to 314 dates each), 0 files changed and no planted text. Two runs had to be repeated, neither a leak: started four at a
+  time, the runs collided on the price caches the tool rewrites in place (restored from its own untouched backups; all 314 models then
+  rebuilt byte for byte), so it runs one cutoff at a time; and at 2012-04-24 the planted print copied the real Q4 2011 restatement and the
+  planted restatement replaced it (the tool now plants only on prints without one; 2012-02-13 on were re-run).
 
 Seen in the build (method behaviour, not tuned): CHEAP 64, FAIR 22, RICH 123 of 209 dates; legacy tier BUY 85, ACCUMULATE 4, WATCHLIST 9,
 AVOID 111.
