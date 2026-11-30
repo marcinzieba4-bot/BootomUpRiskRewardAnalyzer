@@ -67,3 +67,44 @@ between. Tables from `retro/generators/nflx/findings_tables.py 2008,2009`.
   direction with the weaker outcome, but the price kept rising for a year after them.
 - The maximum drawdown within two years is -25% to -56% for the 2008 dates (the late-2008 market) and down to -79% for the 2009 dates
   (inside the 2-year window of late 2009 entries).
+
+## 2010-2013 (209 dates): HINDSIGHT — hypotheses, never inputs
+
+Written after the 2010-2013 build, validation outputs, README section ("NFLX 2010-2013") and firewall result were committed and
+pushed, from `outcome.json` (`retro/generators/nflx/findings_tables.py 2010,2011,2012,2013`). Nothing here may feed a fact sheet, a
+builder or a rule. Horizons run to 2015-12-31, so every date has a two-year horizon and most a three-year one.
+
+| Class | Dates | Median 2-yr total return | Call held (2 yr) | Cleared the 15%/yr hurdle | Beat SPY |
+|---|---|---|---|---|---|
+| CHEAP | 64 | +385.1% | 64 | 64 | 64 |
+| FAIR | 22 | +176.2% | 0 | 19 | 19 |
+| RICH | 123 | -5.3% | 69 | 53 | 52 |
+| (RICH to 2012-12-31) | 73 | -25.6% | 69 | | |
+| (RICH from 2013-01-25) | 50 | +157.7% | 0 | 50 | 50 |
+
+Legacy tiers: BUY 85 (median +300.3%, 84 cleared), ACCUMULATE 4 (-22.6%), WATCHLIST 9 (-27.9%), AVOID 111 (-2.6%, 51 cleared). The call
+held on 133 of 209 dates.
+
+By period:
+- **2010** (FY10E guide midpoints): CHEAP on 8 dates of January-March (+96% median, all held); RICH and AVOID on 26 dates from 2010-05-28
+  (-53.5% median, all held). The class turned with the price against a guide that rose less, and the 2011 collapse made the RICH calls good.
+- **2011 to 2011-09-02** (FY10's $2.96 standing): RICH and AVOID on 35 dates, -14.6% median, 34 held.
+- **2011-09-23 to 2012-12-28** (FY10's, then FY11's EPS standing): FAIR, then CHEAP on 56 dates; the CHEAP ones returned +275% to +740% over
+  two years (every one held). The FAIR dates of late 2011 and early 2012 also returned +134% to +257%: a FAIR call "missed" upward.
+- **2013** (FY12's $0.29 standing from 2013-01-25): RICH and AVOID on all 50 dates, and all 50 returned +107% to +250% over two years. The
+  batch's one systematic miss.
+
+Hypotheses (for the owner to test across tickers, never to fold back):
+1. **The rollover anchor on a depressed year misprices a recovery.** With no fiscal-year guide, the last full year's GAAP EPS was the
+   current year's, and FY2012's $0.29 (a year of international launch losses) put the multiple at 563-1,295x, so every 2013 date was RICH
+   while the earnings were recovering. This is CRM's 2008-2013 hypothesis again (for small GAAP EPS, a P/E-percentile call is mostly a call
+   on the next year's EPS level). A rule that used the latest guided quarters (Netflix gave a consolidated EPS range for each next
+   quarter) would have read a higher run rate; that would be a new rule and a new method version, not a fix.
+2. **The same anchor was right in 2010-2011.** FY10's $2.96 standing through 2011 kept the class RICH through the 2011 peak, and the drawdown
+   made those calls hold. The rule's hit rate here depends on whether the anchor year is a peak or a trough, which the rule cannot see.
+3. **The signals barely mattered.** They move 36 classes at BEAR and 16 at XBULL, none in 2013, and from 2012 three of five are n/r; the
+   price against the anchor decided nearly every class.
+4. **FAIR is a weak label for a stock this volatile:** 19 of 22 FAIR dates cleared the hurdle, none "held".
+
+Not tested here: whether any pre-registered alternative anchor (quarterly guides annualized, a trailing four quarters) would have done
+better across other tickers' depressed years. That is the owner's call and a new method version.
