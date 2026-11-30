@@ -34745,7 +34745,12 @@ Controls and checks (before any outcome):
   $114M charge, computed); with `--allow Diversified SFAS ENERGY` 1 miss, the computed figure.
 - **Regression:** the 2008-2013 models (314) rebuild byte-identical with the extended sheet and builder; the shared code is untouched but
   `retro/tools/firewall.py` (MMM's plants gain a planted theme reading and a later EPS and local-currency point for every guided year).
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): FWRESULT_PENDING (the result is added by the commit that records it).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at all 15 cutoffs (the Q4 2013 print, the FY2013 vintage and its
+  recast, the dividend 8-K of 2014-12-16, the first date after ECOMMERCE's live date, the two acquisition 8-Ks of 2015, the Q3 2015
+  restructuring range, the December 2015 point, the Q4 2015 print, the FY2015 recast, the 'approximately flat' guide, the Q2 2017 print,
+  the 8-K of 2017-12-12 and 2018-01-01: 318 to 523 dates each, 2008-2013 included), 0 files changed and no planted text. Besides the
+  earlier plants, each cutoff plants a later theme reading on the vintage and a later EPS point and local-currency point for every
+  guided year.
 
 Seen in the build (method behaviour, not tuned). The window holds 2004-2017 days on 3M's own earnings, a median of 15.7x (16.0x from
 April 2017):
