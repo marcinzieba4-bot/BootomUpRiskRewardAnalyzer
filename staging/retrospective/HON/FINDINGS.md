@@ -420,3 +420,44 @@ drift {'{"then": {"kind": "CYCLICAL", "risk": 2}, "today": {"kind": "DURABLE", "
 - **The kind:** CYCLICAL to the FY2018 10-K, DURABLE from the FY2019 10-K on the words alone; label only.
 - One stock, one cycle with a pandemic in it: "a RICH call at a multiple far above the window holds; one near it does not" is a hypothesis
   to test on other series, not a rule.
+
+## HON 2022-2026 (hindsight)
+
+HINDSIGHT: computed on 2026-11-30 from the 256 `outcome.json` files of 2022-01-07 to 2026-11-27 (`retro_tool outcome`, Yahoo daily
+closes and dividends, SPY as the benchmark), after the models, validation outputs, README section and firewall result were committed and
+pushed. These are hypotheses, never inputs: no rule, parameter or encoding of the archive changes because of them. Written in a new
+session that did not open the 2008-2021 outcomes or findings; no comparison with earlier batches is made here.
+
+Coverage: the 2-year horizon reaches the 144 dates to 2024-11-29 (all RICH or FAIR), the 1-year horizon the dates to 2025-11-28, the
+6-month horizon the dates to 2026-05-29; the 22 CHEAP dates from 2026-07-02 have no horizon yet. Yahoo's series is adjusted for the two
+spin-offs and the reverse split, so each return treats the distributed Solstice and Honeywell Aerospace shares as reinvested.
+
+By class (median total return, median excess over SPY):
+
+| class | dates | 6m TR / excess | 1y TR / excess | 2y TR / excess | 2y call held |
+|---|---|---|---|---|---|
+| RICH | 194 | +2.3% / -4.8pp (191) | +6.4% / -12.7pp (180) | +13.2% / -25.9pp (144) | 139 of 144 |
+| FAIR | 29 | +8.0% / -8.0pp (28) | +9.7% / -13.5pp (19) | +18.6% / -41.0pp (8) | 0 of 8 |
+| CHEAP | 33 | +13.1% / +5.0pp (11) | +8.7% / -0.4pp (5) | none yet | none yet |
+
+By period:
+- **2022 (RICH on all 52):** 2-year TR median +9.4%, excess -24.3pp; the call held on 52 of 52.
+- **2023 (RICH 45, FAIR 7):** 2-year TR +15.2%, excess -32.5pp; RICH held on 45 of 45; the 7 FAIR dates (2023-03-17, September-October
+  2023) lagged SPY by more than 15pp, so the FAIR call missed on all 7.
+- **2024 (RICH 51, FAIR 1):** 2-year TR (48 dates) +17.0%, excess -22.2pp; the call held on 42 of 48 (the misses: 2024-04-26's FAIR and
+  five RICH dates whose 2-year return cleared the 15%-a-year hurdle or the benchmark).
+- **2025 to the Solstice spin-off (RICH 32, FAIR 11):** 1-year TR +9.8%, excess -10.6pp.
+- **2025-10-31 to 2026-01-09 (CHEAP 11, after the Solstice spin-off):** 6-month TR +13.1%, excess +5.0pp; 1-year (5 dates) +8.7%, excess
+  -0.4pp.
+- **2026-01-16 to 2026-06-26 (RICH 14, FAIR 10):** 6-month TR (20 dates) -8.1%, excess -17.7pp.
+- **2026-07-02 to 2026-11-27 (CHEAP 22):** no horizon yet. These are the dates that rest on the guides with Aerospace (3) and then on the
+  GAAP guides with the Quantinuum deconsolidation gain (19), the batch's most outcome-sensitive reading (README, "HON 2022-2026": 19
+  classes at the adjusted ranges).
+
+Hypotheses (not rules):
+- On Honeywell's own 2022-2024 dates the RICH calls on 19-27x the guides against an 18-21x ten-year median were followed by returns well
+  behind SPY (139 of 144 held). Whether that reflects the multiple or the 2023-2024 market's leadership elsewhere cannot be told from one
+  ticker's dates.
+- The FAIR calls (multiple near the median) missed on all 8 scored dates by lagging the benchmark by more than 15pp, the same direction as
+  the RICH ones: the FAIR band's ±15pp test is narrow in a period when SPY returned roughly 35-60% over two years (each date's TR less its excess).
+- The short CHEAP run after the Solstice spin-off beat SPY over six months; too few dates and too short a horizon to read.
