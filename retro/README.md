@@ -38529,6 +38529,11 @@ Controls and checks (before any outcome of the range):
   revenue-range control; `firewall.py`'s AXP plants and `taxonomy_eras.json`'s one term; a full rebuild of the 523 dates of 2008-2017 (by
   their batch ranges) is byte-identical. A first build's 2008 withdrawal dates had picked up a new guide-line clause; it was limited to
   years with a revenue guide before any commit.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome of the range):
+  it passes at all 27 cutoffs (2018-01-01, every print, vintage, guide and dividend date of the range, EV's and CRYPTO's live dates
+  2020-01-01 and 2020-10-21, and 2022-01-01: 523 to 732 dates each), 0 files changed and no planted text, on its first run. `firewall.py`'s
+  AXP plants now also carry later fiscal-year and next-quarter revenue growth guides for every guided year and quarter, planted EV words
+  and a planted `crypto_quote` on the later vintage.
 
 Seen in the build (method behaviour, not tuned). The window holds 2008-2021 days on American Express's own earnings, its median 13.2x to
 14.6x, its 10th percentile 10.8x to 11.9x:
