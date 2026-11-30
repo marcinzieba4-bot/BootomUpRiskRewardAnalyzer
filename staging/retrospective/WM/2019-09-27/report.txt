@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  WM  ·  Waste Management, Inc.  ·  $113.59  ·  RETROSPECTIVE as of 2019-09-27
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.07  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2019-09-27; latest print Q2 2019 (Jul 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Collection                $     8.5  $   8.5  $   8.9      +0.0      +0.4
+    +5.0% revenues in FY18
+  Landfill                  $     3.1  $   3.1  $   3.3      +0.0      +0.2
+    +5.6% revenues in FY18
+  Transfer                  $     1.5  $   1.5  $   1.6      +0.0      +0.1
+    +7.5% revenues in FY18
+  Recycling                 $     1.1  $   1.1  $   1.2      +0.0      +0.1
+    -9.7% revenues in FY18
+  Other                     $     1.5  $   1.5  $   1.6      +0.0      +0.1
+    +1.3% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    15.7  $  15.7  $  16.6      +0.0      +0.9
+  FY2019E = FY18 $14.91B × (1 + 5.5%: no FY19 revenue guide in numbers, Q2 2019 revenues as reported, applied to the year (no FY19 revenue guide)); split pro rata to FY18 gross revenues by line of business (FY2018 10-K, MD&A; intercompany eliminations left out)
+  Q2 2019 (Jul 25): revenues $3.95B +5.5%; yield +2.4%, volume +4.0%;
+  operating margin 17.64% (-148.0bp); pre-tax margin 12.60% (-369.0bp); EPS $0.89 vs $1.15
+  Activity: operating revenues $3,946M vs $3,739M a year earlier; internal revenue growth from yield on collection and disposal +2.4% of total company revenues (the line's $87M over the year-ago quarter's $3,739M less the $40M of divested businesses' revenues, the base of the release's total company column; the release prints it as 2.7% of the related business revenues, its headline); internal revenue growth from volume +4.0% (the revenue table, total company, on the year-ago revenues less divestitures); income from operations $696M, income before income taxes $497M; cash and cash equivalents $2,250M at the quarter's end; EPS diluted $0.89 vs $1.15 (GAAP)
+  FY19: no revenue guide in numbers (BASE takes Q2 2019 revenue growth as reported); no margin guide in numbers; EPS $4.33 from the Q2 2019 release: 'we are reaffirming our full-year 2019 guidance of adjusted earnings per diluted share of $4.28 to $4.38'
+
+  FY2019E EPS check:  $15.7B × 15.9% pre-tax × (1−19.1%) ÷ 0.427B  =  $4.73  (FY2019E: full-year projection of adjusted EPS, the Q2 2019 release's $4.28-4.38 a diluted share, as adjusted, midpoint = $4.33)
+  FY2021E BEAR check: $15.7B × 15.9% ÷ 0.415B  =  $4.88  (scenario $4.09)
+  FY2021E BULL check: $16.6B × 16.3% ÷ 0.415B  =  $5.29  (scenario $5.11)
+  Every 1pp of pre-tax margin ≈ $0.30 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Yield on base business              +0.2%    ≥0.6%    ≥1.1%    ≥3.6%     +2.4%  ▲ BULL  ███░
+  Volume change                       -2.8%   ≥-1.6%   ≥-0.4%    ≥3.0%     +4.0%  ★ XBULL  ████
+  Revenue growth                     -23.0%   ≥-9.0%    ≥4.0%    ≥9.0%     +5.5%  ▲ BULL  ███░
+  Operating margin change           -2710.0bp  ≥-1280.0bp  ≥140.0bp  ≥540.0bp  -148.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -2650.0bp  ≥-1260.0bp  ≥130.0bp  ≥440.0bp  -369.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.75 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $114 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj -0.10  →  Adj composite 2.70  →  Gap -1.07  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenues +3.0%; Q2 yield +2.4%, volume +4.0%, operating margin 17.64% (-148bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 26.2x FY19E vs a 19.1x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY19 revenue guide in numbers, Q2 2019 revenues as reported +5.5% vs a 3.0% 9-yr median  (+0.25 × 20%  =  +0.050)
+    +  FY18 free cash flow $1.88B (operating cash flow less capital expenditures), dividend $2.05 a year, common stock repurchases $1,004M in 2018 (FY2018 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Yield on base business               +2.4%     +0.2%   -2.2%  Price roll-backs to hold customers
+  Volume change                        +4.0%     -2.8%   -6.8%  Recession cuts industrial and C&D tons
+  Revenue growth                       +5.5%    -23.0%  -28.5%  Volumes, commodities and fuel fall to…
+  Operating margin change           -148.0bp  -2710.0bp  -2562.0bp  Fixed landfill costs on fewer tons
+  Pre-tax margin change             -369.0bp  -2650.0bp  -2281.0bp  Charges and interest as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers solid…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$74  (model)  /  $64 (defined)
+  Bear probability (proxy model):  5.3%
+
+  KEY TRIGGER: Base business yield went from +2.4% (Q1 2019) to +2.4% (Q2 2019);
+  the bear case needs volumes (+4.0% now) and revenues
+  (+5.5% now) to give way as well. Landfills and collection routes carry most of the cash at priced-up yields; the bear needs
+  volumes, recycling commodities and fuel to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.33  (FY2019E: full-year projection of adjusted EPS, the Q2 2019 release's $4.28-4.38 a diluted share, as adjusted, midpoint = $4.33)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2009 14.2x, 2010 15.0x, 2011 13.2x, 2012 14.9x, 2013 15.8x, 2014 16.3x, 2015 17.8x, 2016 17.7x, 2017 21.5x, 2018 18.8x, 2019 20.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $69/share
+  Current $114 vs Updated EPP $69:  +64%  ⚠ far above floor — large drawdown room
+  Bear $64 vs Updated EPP $69:  -8%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Yield on base business                       0.6       -1.8   BASE floor (vs +2 now)
+  Volume change                               -1.6       -5.6   BASE floor (vs +4 now)
+  Revenue growth                              -9.0      -14.5   BASE floor (vs +6 now)
+  Operating margin change                  -1280.0    -1132.0   BASE floor (vs -148 now)
+  Pre-tax margin change                    -1260.0     -891.0   BASE floor (vs -369 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.33 × (1+5.0%)² = $4.77
+  At 19x P/E (conservative):  $91/share
+  + Cumul. dividends (2yr):  +$4.22/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $91  (▼23 from $114)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  5.0% EPS growth is what is left once the premium multiple (26.2x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2021E EPS of $5.76,
+  i.e. 15.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $83.22  –  $121.77  (at 79th pct of range)
+  Annual dividend:      $2.05/share  (yield 1.8%)
+  Realized vol (1yr):   16% annualized
+  Beta vs broad market: 0.52
+  1-sigma range (1yr):  $95  –  $132  ($114 ± 16%)
+  2-sigma range (1yr):  $77  –  $151
+  ────────────────────────────────────────────────────────────
+  Bear $64 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A solid waste collection and disposal company with its own landfills with a 0.5 beta: the stock is +36% off its December
+  low while Base business yield went from +2.4% (Q1 2019) to +2.4% (Q2 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.09  15.7x  $     64     5.3%      1.2%    +4.0pp  EPS -2.8%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        4.96  19.1x  $     95    18.4%      4.3%   +14.1pp  EPS +7.0%/yr (Q2 revenues + margin + buyback); P/E at its 10-yr median
+  BULL        5.11  21.5x  $    110    64.2%     15.0%   +49.2pp  EPS +8.6%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.25  23.5x  $    147    12.1%     79.5%   -67.3pp  EPS +20.1%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $109  /  Market EV: $138  /  Current: $114
+  Conservative EV (2yr, ④): $91 + $4.22 divs = $95 total value
+  Downside (→ Bear $64): 43.7%   Upside (→ Bull $110): -3.2%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $114 the market needs $150 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.70: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +64%    -1.07  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     6.96x     +64%    -0.77  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +64%    -1.23  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +64%    -1.05  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +64%    -1.05  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +64%    -0.77  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +38%    -0.97  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +64%    -1.02  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — the next read on yield (+2.4% now) and volume (+4.0% now)
+  (2) Margins — operating -148.0bp and pre-tax -369.0bp in Q2 2019: fuel, recycling commodities and charges
+  (3) The FY19 outlook — adjusted EPS $4.33 (the Q2 2019 release's $4.28-4.38 a diluted share, as adjusted, midpoint); no revenue guide in numbers
+  (4) Free cash flow — FY18 net cash provided by operating activities $3,570M less capital expenditures $1,694M (FY2018 10-K)
+  (5) Capital return at 26x — common stock repurchases $1,004M in 2018 (FY2018 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $69  |  ADD below ~$81  |  TRIM above $110
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,340 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WM",
+ "company": "Waste Management, Inc.",
+ "as_of": "2018-06-22",
+ "price_date": "2018-06-22",
+ "price": 81.88,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); solid waste signals with Waste Management's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are North America’s leading provider of comprehensive waste management environmental services' 'A weak economy generally results in decreased consumer spending and decreases in volumes of waste generated, which decreases our revenues.' (the FY2017 10-K's own words; no WM 10-K of FY2006-FY2017 calls the business cyclical, so DURABLE, the MU rule); ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): Waste Management holds interests in oil and gas producing properties and its greenhouse gas risk factor puts the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for Waste Management (the NEE rule, text only); of the other live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names solid waste collection or disposal",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Waste Management's own FY2017 10-K names 'In addition, we hold interests in oil and gas producing properties.' and its risk factor reads 'The adoption of climate change legislation or regulations restricting emissions of “greenhouse gases” could increase our costs to operate.' The stock trades at 20.4x FY18E — a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Waste Management's oil and gas interests specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are North America’s leading provider of comprehensive waste management environmental services' 'A weak economy generally results in decreased consumer spending and decreases in volumes of waste generated, which decreases our revenues.' (the FY2017 10-K's own words; no WM 10-K of FY2006-FY2017 calls the business cyclical, so DURABLE, the MU rule); ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): Waste Management holds interests in oil and gas producing properties and its greenhouse gas risk factor puts the theme on the watch list, company-acknowledged, with no dated evidence that the market prices it for Waste Management (the NEE rule, text only); of the other live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': none names solid waste collection or disposal. durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.76x; +36% to EPP floor; model-vs-market gap -1.21; conservative 2yr -10%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.76,
+  "ratio_b_fmt": "4.76x",
+  "epp": 60.15,
+  "epp_gap_pct": 36.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.55,
+  "sca": 0.014,
+  "adj_composite": 2.564,
+  "market_composite": 3.77,
+  "adj_gap": -1.21,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -9.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.25,
+    "pe": 14.7,
+    "price": 48,
+    "desc": "EPS -9.9%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.29,
+    "pe": 17.8,
+    "price": 76,
+    "desc": "EPS +3.4%/yr (Q1 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.36,
+    "pe": 20.4,
+    "price": 89,
+    "desc": "EPS +4.2%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.95,
+    "pe": 22.6,
+    "price": 112,
+    "desc": "EPS +11.1%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.76,
+   "epp_gap_pct": 36.1,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.75,
+   "epp_gap_pct": 36.1,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 36.1,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.25,
+   "epp_gap_pct": 36.1,
+   "adj_gap": -1.13,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 8.71,
+   "epp_gap_pct": 36.1,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.76,
+   "epp_gap_pct": 36.1,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.76,
+   "epp_gap_pct": 13.4,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.76,
+   "epp_gap_pct": 36.1,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -9.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "WM (retrospective, 2018-06-22) ✕ AVOID — Ratio B 4.76x (41.4% downside to Bear $48 / +8.7% upside to Bull $89) | Adj composite 2.56 vs market 3.77: gap -1.21 [OVERVALUED] | +36% above the EPP floor $60 (15x FY18E $4.01) | Conservative 2-yr case: -9.8% total (-4.9%/yr) | At 20.4x FY18E the 15% hurdle price $108 sits above the BULL case; base business yield +2.0% and volume +2.6% in Q1 2018, forward revenues +2.1% (no FY18 revenue guide in numbers, Q1 2018 revenues as reported); the energy transition is live and company-acknowledged (the interests in oil and gas producing properties); no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "WM62",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-15 12:17 ET, during the session",
+   "title": "Waste Management FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837018000716/0001558370-18-000716.txt",
+   "supports": "history vintage FY2017 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; MD&A: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM61",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-15 07:43 ET, before the open",
+   "title": "Waste Management Q4 2017 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465918009929/0001104659-18-009929.txt",
+   "supports": "Q4 2017: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM57",
+   "published": "2017-02-16",
+   "filed": "accepted 2017-02-16 14:12 ET, during the session",
+   "title": "Waste Management FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312517046480/0001193125-17-046480.txt",
+   "supports": "history vintage FY2016 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; Item 1: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM56",
+   "published": "2017-02-16",
+   "filed": "accepted 2017-02-16 07:43 ET, before the open",
+   "title": "Waste Management Q4 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312517045917/0001193125-17-045917.txt",
+   "supports": "Q4 2016: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM52",
+   "published": "2016-02-18",
+   "filed": "accepted 2016-02-18 11:45 ET, during the session",
+   "title": "Waste Management FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312516467957/0001193125-16-467957.txt",
+   "supports": "history vintage FY2015 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; Item 1: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM51",
+   "published": "2016-02-18",
+   "filed": "accepted 2016-02-18 07:44 ET, before the open",
+   "title": "Waste Management Q4 2015 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312516467730/0001193125-16-467730.txt",
+   "supports": "Q4 2015: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM47",
+   "published": "2015-02-17",
+   "filed": "accepted 2015-02-17 12:21 ET, during the session",
+   "title": "Waste Management FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012315002550/0000950123-15-002550.txt",
+   "supports": "history vintage FY2014 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; Item 1: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM46",
+   "published": "2015-02-17",
+   "filed": "accepted 2015-02-17 08:37 ET, before the open",
+   "title": "Waste Management Q4 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012315002332/0000950123-15-002332.txt",
+   "supports": "Q4 2014: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM42",
+   "published": "2014-02-18",
+   "filed": "accepted 2014-02-18 11:38 ET, during the session",
+   "title": "Waste Management FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312514056656/0001193125-14-056656.txt",
+   "supports": "history vintage FY2013 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; Item 1: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM41",
+   "published": "2014-02-18",
+   "filed": "accepted 2014-02-18 08:02 ET, before the open",
+   "title": "Waste Management Q4 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312514056259/0001193125-14-056259.txt",
+   "supports": "Q4 2013: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM37",
+   "published": "2013-02-14",
+   "filed": "accepted 2013-02-14 12:42 ET, during the session",
+   "title": "Waste Management FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312513058892/0001193125-13-058892.txt",
+   "supports": "history vintage FY2012 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; Item 1: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM36",
+   "published": "2013-02-14",
+   "filed": "accepted 2013-02-14 08:01 ET, before the open",
+   "title": "Waste Management Q4 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312513057554/0001193125-13-057554.txt",
+   "supports": "Q4 2012: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM32",
+   "published": "2012-02-17",
+   "filed": "accepted 2012-02-16 16:20 ET, after the close: counts from 2012-02-17",
+   "title": "Waste Management FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312512065370/0001193125-12-065370.txt",
+   "supports": "history vintage FY2011 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; Item 1: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM31",
+   "published": "2012-02-16",
+   "filed": "accepted 2012-02-16 07:50 ET, before the open",
+   "title": "Waste Management Q4 2011 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000119312512064353/0001193125-12-064353.txt",
+   "supports": "Q4 2011: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM27",
+   "published": "2011-02-18",
+   "filed": "accepted 2011-02-17 17:21 ET, after the close: counts from 2011-02-18",
+   "title": "Waste Management FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012311015242/0000950123-11-015242.txt",
+   "supports": "history vintage FY2010 (Item 6: operating revenues and diluted EPS; the earnings per share note: diluted shares; the statements: margins, tax rate, cash flows; Item 1: revenues by line of business); the 'why'; the dividend the Board expects"
+  },
+  {
+   "id": "WM26",
+   "published": "2011-02-17",
+   "filed": "accepted 2011-02-17 08:03 ET, before the open",
+   "title": "Waste Management Q4 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012311014952/0000950123-11-014952.txt",
+   "supports": "Q4 2010: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM21",
+   "published": "2010-02-16",
+   "filed": "accepted 2010-02-16 07:57 ET, before the open",
+   "title": "Waste Management Q4 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012310012809/0000950123-10-012809.txt",
+   "supports": "Q4 2009: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM17",
+   "published": "2009-02-12",
+   "filed": "accepted 2009-02-12 08:00 ET, before the open",
+   "title": "Waste Management Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012909000403/0000950129-09-000403.txt",
+   "supports": "Q4 2008: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the base business yield and the volume change"
+  },
+  {
+   "id": "WM63",
+   "published": "2018-04-20",
+   "filed": "accepted 2018-04-20 07:45 ET, before the open",
+   "title": "Waste Management Q1 2018 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000110465918025414/0001104659-18-025414.txt",
+   "supports": "Q1 2018: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the collection and disposal yield and the volume change"
+  },
+  {
+   "id": "WM20",
+   "published": "2009-10-29",
+   "filed": "accepted 2009-10-29 07:47 ET, before the open",
+   "title": "Waste Management Q3 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000095012309054492/0000950123-09-054492.txt",
+   "supports": "Q3 2009: operating revenues, income from operations, income before income taxes, diluted EPS, diluted shares, the base business yield and the volume change"
+  },
+  {
+   "id": "WM64",
+   "published": "2018-04-23",
+   "filed": "accepted 2018-04-23 10:06 ET, during the session",
+   "title": "Waste Management Q1 2018 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/823768/000155837018003147/0001558370-18-003147.txt",
+   "supports": "Q1 2018: the collection and disposal yield's amount ($68M) and its total company base (the year-ago revenues less divestitures), which the Q1 2018 release prints only as percentages"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-06-22",
+   "title": "Yahoo Finance daily prices, Waste Management, Inc. common stock (NYSE: WM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WM/history",
+   "supports": "close $81.88 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2008-06-23"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}
