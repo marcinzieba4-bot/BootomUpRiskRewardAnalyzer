@@ -2379,6 +2379,66 @@
     "first_seen": "2024-08-30",
     "approx": true,
     "note": "a later ONEOK acquisition (OKE 2018-2021); earliest hit of EDGAR full-text search for filings under CIK 1039684 (from 2001), first page of results: the 8-K 0001213900-24-074576 filed 2024-08-30; not read beyond the search result (EnLink Midstream, the other company of that 8-K, has a hit of 2017-06-20 and is not added)"
+   },
+   {
+    "term": "Performance Materials and Technologies",
+    "first_seen": "2012-02-17",
+    "approx": true,
+    "note": "a later Honeywell segment name (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 10-K 0000930413-12-000976 filed 2012-02-17; not read beyond the search result"
+   },
+   {
+    "term": "AdvanSix",
+    "first_seen": "2016-09-07",
+    "approx": true,
+    "note": "the materials business Honeywell spun off in 2016 (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0000930413-16-008120 filed 2016-09-07; not read beyond the search result"
+   },
+   {
+    "term": "Safety and Productivity Solutions",
+    "first_seen": "2016-07-22",
+    "approx": true,
+    "note": "a later Honeywell segment name (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 10-Q 0000930413-16-007670 filed 2016-07-22; not read beyond the search result"
+   },
+   {
+    "term": "Intelligrated",
+    "first_seen": "2016-07-22",
+    "approx": true,
+    "note": "a later Honeywell acquisition (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 10-Q 0000930413-16-007670 filed 2016-07-22; not read beyond the search result"
+   },
+   {
+    "term": "Honeywell Connected Enterprise",
+    "first_seen": "2018-04-20",
+    "approx": true,
+    "note": "a later Honeywell software unit (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 10-Q 0000930413-18-001371 filed 2018-04-20; not read beyond the search result"
+   },
+   {
+    "term": "Garrett Motion",
+    "first_seen": "2018-09-05",
+    "approx": true,
+    "note": "the transportation business Honeywell spun off in 2018 (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0000930413-18-002815 filed 2018-09-05; not read beyond the search result"
+   },
+   {
+    "term": "Resideo",
+    "first_seen": "2018-10-02",
+    "approx": true,
+    "note": "the homes business Honeywell spun off in 2018 (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0001193125-18-290912 filed 2018-10-02; not read beyond the search result"
+   },
+   {
+    "term": "Honeywell Forge",
+    "first_seen": "2019-07-18",
+    "approx": true,
+    "note": "a later Honeywell software offering (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0000773840-19-000012 filed 2019-07-18; not read beyond the search result"
+   },
+   {
+    "term": "Quantinuum",
+    "first_seen": "2022-02-03",
+    "approx": true,
+    "note": "a later Honeywell quantum computing affiliate (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0000773840-22-000009 filed 2022-02-03; not read beyond the search result"
+   },
+   {
+    "term": "Solstice Advanced Materials",
+    "first_seen": "2025-04-09",
+    "approx": true,
+    "note": "the materials business Honeywell spun off in 2025 (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the ARS 0000773840-25-000032 filed 2025-04-09; not read beyond the search result"
    }
   ]
  }
