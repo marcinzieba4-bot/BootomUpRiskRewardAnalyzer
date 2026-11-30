@@ -38232,7 +38232,9 @@ Controls and checks (before any outcome):
   2015-08-07 and ENERGY_TRANSITION's on 2015-12-18; each vintage quotes only its own 10-K's words. A first draft of the FY2016 vintage
   quoted another sentence for e-commerce and cut the oil and gas sentence short; both were corrected before any validation.
 - **`retro_tool run` passes on all 208 dates.** It gives no warning on any of them (the 0.3189, 0.3039, 0.3081 and 0.3137 tax rates do not read as years).
-- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): result to follow.
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 26
+  cutoffs above (2014-01-06, every print, restatement, vintage and dividend date of the range, and 2018-01-01: 314 to 522 dates each), 0
+  files changed and no planted text, on its first run.
 
 Seen in the build (method behaviour, not tuned). The anchor years are FY12's $3.36 (one date), FY13's $3.89 (2014), FY14's $4.10 (2015),
 FY15's $4.15 and $4.12 (2016) and FY16's $3.99 (2017), against a ten-year window whose median falls from 13.4x to 12.3-12.5x and whose
