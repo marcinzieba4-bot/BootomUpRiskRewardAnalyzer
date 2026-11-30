@@ -40299,6 +40299,193 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
 
+
+### WFC 2022-2026: five 10-K vintages, FY2020 kept out as a gap, the 2021 and 2023 revisions from their releases, GENAI and GLP1 read on the filings, the last date 2026-11-27
+
+256 weekly dates, 2022-01-07 to 2026-11-27 (52, 52, 52, 52, 48), added to the 731 of 2008-2021 at the owner's request ("same rules as
+before"). The range starts on Monday 2022-01-03 (2021-12-31, built with 2018-2021, is in ISO week 2021-W52) and ends with the last
+complete week: the series was built on Monday 2026-11-30, after the 2026-11-27 early close, so its last date is 2026-11-27 (the
+last-date rule of the NEM, FANG, TRGP, OKE, UPS, WM, HON, MMM and PYPL batches). Yahoo's WFC series records no split or distribution after
+2006, so nothing stops the series short of that date. The method is still r2, the engine and its rule-T thresholds are unchanged, and the
+batch was built in a new session without opening the earlier WFC outcomes or findings (`staging/retrospective/WFC/FINDINGS.md`,
+`SERIES.md` and the `outcome.json` files of 2008-2021 were not read; none is an input). The code is the newest branch
+(`claude/determined-ramanujan-cxdmz3` at 2b36e1db, "Merge WFC 2018-2021"), built on with nothing else merged in. The 731 earlier models
+rebuild byte-identical after the changes below.
+
+```bash
+python3 -I retro/generators/wfc/gen_wfc_2226.py --filings <dir> --facts-in <the 2008-2021 sheet>   # 473 strings verbatim
+python3 retro/build_wfc.py --weekly 2022-01-03 2026-11-27                   # 256 dates, 2022-01-07 .. 2026-11-27
+for d in staging/retrospective/WFC/202{2,3,4,5,6}-*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series WFC
+python3 retro/generators/wfc/sens_wfc_2226.py <scratch>                      # the calls below, classified offline
+for c in 2022-01-01 2022-01-14 2022-02-23 2022-08-02 2023-01-13 2023-02-22 2024-01-12 2024-02-21 2025-01-15 2025-02-26 \
+         2026-01-14 2026-02-25 2026-07-29 2026-10-13 2026-11-28; do
+  python3 retro/tools/firewall.py $c WFC; done
+```
+
+**A full-data batch.** On 2026-11-30 `www.sec.gov` (every filing document) and `data.sec.gov` (the submissions index) both served
+`edgar.py`'s generic client name with no contact address; no personal or guessed address was sent. Every filing below was downloaded and
+read as a document.
+
+What was read, and how (by the session's model directly, with no delegated transcription). The filing list is EDGAR's for CIK 72971,
+cut at 2026-11-27 (nothing accepted later was downloaded): the five 10-Ks (FY2021-FY2025), the fifteen 10-Qs (Q1 2022 to Q3 2026) and
+the 65 8-Ks of the period with an item besides 9.01, all downloaded. Read by row and by search: the annual reports (exhibit 13) of the
+five 10-Ks (the three-year "Table 1: Summary of Selected Financial Data", the consolidated statement of income and the quarterly
+financial data, by row and label) and their Items 1, 1A and 5 and risk factors, searched for the "why", the listing, every use of
+"cyclical" (and its forms), "artificial intelligence" and "AI", "cloud", "streaming", "online video", "e-commerce", "electric
+vehicle", "GLP-1", "obesity", "crypto", "digital currenc", "digital asset", "stablecoin", "token", "blockchain", "distributed ledger",
+"oil, gas" and "climate"; every earnings release of Q4 2021 to Q3 2026 (exhibit 99.1, a summary: its listed items with per-share
+effects, its headline and its capital line; the statements are in the quarterly supplement, exhibit 99.2, read by row: the five-quarter
+statement of income, the consolidated balance sheet's loans, the nonperforming-assets table and, in the fourth quarter, the year
+columns) and each presentation (exhibit 99.3), searched for outlook, expectation, target, guidance and dividend sentences; the fifteen
+10-Qs, compared by script with their releases on every signal row and searched for dividend sentences; every other 8-K by its item text.
+**Not read:** the 25 8-Ks with item 9.01 only (exhibits to securities offerings), classified by item and not opened; the supplements'
+and presentations' pages beyond the rows and searches named here; the 10-Qs' and 10-Ks' text outside them. The fact sheet is extended by
+a script (`retro/generators/wfc/gen_wfc_2226.py`, appending to the 2008-2021 sheet and asserting every earlier fact unchanged): each
+figure from its own row by label, every rate computed, every quoted sentence asserted in its own filing, 473 strings checked with
+`verbatim.py` (473/473). The new source ids are `WFC104`-`WFC143`, in publication order. Decided on 2026-11-30, before any 2022-2026
+outcome was computed:
+
+- **Release timing.** Every earnings 8-K was accepted before the open (06:28-06:46 ET) and keeps its date. Twelve came on a Friday
+  (2022-01-14, 2022-07-15, 2022-10-14, 2023-01-13, 2023-04-14, 2023-07-14, 2023-10-13, 2024-01-12, 2024-04-12, 2024-07-12,
+  2024-10-11, 2025-04-11) or on the Thursday before Good Friday (2022-04-14), and their weeks are dated the release day itself, public
+  before the open (the builder's `release_time` check); the others' weekly date is the next trading day. Every 10-K was accepted after
+  the close (2022-02-22 17:01, 2023-02-21 17:13, 2024-02-20 17:06, 2025-02-25 16:36, 2026-02-24 16:46 ET) and is dated the next trading
+  day. Each Q4 print extends the history from its release to the 10-K (FY2021 for 6 dates, FY2022 for 6, FY2023 for 6, FY2024 for 6,
+  FY2025 for 6).
+- **Five 10-K vintages,** FY2021 to FY2025, each the ten fiscal years to the latest one, each year from the latest filing that reports
+  it. Each 10-K's Table 1 and statement of income give three years; the earlier years are carried from the vintage before. **Two
+  revisions, as published:** the FY2021 10-K republishes 2019 and 2020 on the basis of the 2021 change to the proportional amortization
+  method for low-income housing tax credit investments (FY2019 $4.05 to $4.09, revenue $85.063 to $86.832 billion; FY2020 revenue
+  $72.340 to $74.264 billion, its $0.41 to $0.43); the FY2023 10-K republishes 2021 and 2022 for ASU 2018-12, adopted in the first
+  quarter of 2023 with retrospective application (FY2021 $4.95 to $5.08, FY2022 $3.14 to $3.27, revenue $78.492 to $79.166 and $73.785 to
+  $74.368 billion). Two Q4 releases print the year before on the new basis before the 10-K and restate it from their own dates
+  (`restates`, `restates_revenue`, the JPM fields the builder already reads): the Q4 2021 release FY2020's revenue ($74.264 billion; its
+  EPS stays excluded), the Q4 2023 release FY2022 ($3.27, $74.368 billion). Every other Q4 release's year before equals the vintage in
+  force, and each 10-K's year equals its Q4 release's (asserted).
+- **EPS: diluted, GAAP, every year** (FY21 $4.95, then $5.08; FY22 $3.14, then $3.27; FY23 $4.83; FY24 $5.37; FY25 $6.26). No filing
+  of the period publishes a full year excluding one-offs: each release lists items with their per-share effects, never an EPS without
+  them (each print's `note` quotes them), and the Q4 2025 release's "Net income, excluding a notable item, of $5.8 billion, or $1.76 per
+  diluted share" is a quarter only (the print stays GAAP, the quarter's EPS being display only). Against the AAPL FY2002 test and its
+  mirror, the listed items net to about +$0.13 a share in 2021 (the CTS and WFAM gains less the rail car impairment; the allowance
+  release is the provision), $(1.32) in 2022 (the historical-matters accruals and operating losses of $(0.45) and $(0.70), the equity
+  impairments, severance, discrete tax benefits), $(0.34) in 2023 (the FDIC special assessment, severance, discrete tax), $(0.15) in 2024
+  and $(0.03) in 2025: each under half the year's EPS, so every year is kept. The 2022 accruals are read as listed one-offs, as the 2020
+  remediation accruals were; read as recurring operating losses they change nothing.
+- **FY2020 stays excluded, a gap.** The FY2021 and FY2022 10-Ks republish it at $0.43 with $2,505 million of income before income tax;
+  the same listed items ($4,649 million before tax, about $0.83 a share) leave reported EPS under half the year's EPS without them, so the
+  exclusion decided at the Q4 2020 print stands (each vintage's `eps_excluded` note restates the test on the figures it holds). With
+  FY2021 in the history the year is a gap: no anchor rests on it, and the P/E window drops its days ("10-yr ex-FY20") on every date.
+- **No guide in any filing.** No release, supplement, presentation, 10-Q, 10-K or other 8-K of the period gives revenue, EPS or a margin
+  in numbers. Recorded (`no_guide`, quoted) and not encoded: the net interest income outlooks of each year ("2022 net interest income
+  could potentially be up to ~ 8% higher than the full year 2021 level of $35.8 billion" to "Expect 2026 net interest income (NII) to be
+  +/- $50 billion"), a revenue component with noninterest income unguided, so no revenue guide is derived (the MSFT segment rule, as
+  JPM's and WFC 2021's); the noninterest expense outlooks (cost components); the Q4 2025 release's return target ("have set a new
+  medium-term target of 17-18%", a ratio with no level of earnings). The current year's EPS is the last full year's (the rollover rule)
+  and BASE the latest quarter's revenue growth plus the buyback term, with no margin step.
+- **Dividends,** the latest declared quarterly rate, each from the first filing that states it as approved: $0.25 from the FY2021 annual
+  report (2022-02-23: "On January 25, 2022, the Board approved an increase to the Company’s first quarter 2022 common stock dividend to
+  $0.25 per share."), then $0.30, $0.35, $0.40, $0.45 and $0.50 from the Q2 10-Qs (2022-08-02, 2023-08-02, 2024-08-02, 2025-08-05,
+  2026-07-29). The Q2 releases state each as expected, before the Board's meeting: intentions (the 2013 reading).
+- **Signals and thresholds: unchanged** (rule T over 1997-2006), read from the supplements as from Q4 2020. Every 10-Q matches its
+  release on every signal row, so no quarter is restated. The ASU 2018-12 revision reaches the 2023 prints' year-ago columns as each
+  release prints them. **The capital line** (display only) is the release's Common Equity Tier 1 ratio, the Standardized Approach, which
+  the releases call the binding ratio (`capital_label`).
+- **Durability: DURABLE, risk 2,** in each 10-K's own words ("Wells Fargo & Company is a diversified financial services company." to the
+  FY2023 10-K, "Wells Fargo & Company is a leading financial services company." from the FY2024 10-K; "The financial services industry
+  is highly competitive."; "Our financial results have been, and will continue to be, materially affected by general economic
+  conditions"). Every use of "cyclical" and its forms is asserted against a list (the forward-looking factors' "business and economic
+  cyclicality" and the "countercyclical buffer"). Four segments in every vintage.
+- **Themes, read on each vintage's own 10-K words** (`theme_text`; each sentence asserted in its own filing):
+  - **CRYPTO stays on the watch list** (the 2018-2021 encoding, text only, no factor pair): the FY2021-FY2024 10-Ks keep "technological
+    advances, including digital currencies and alternative payment methods, may diminish the importance of depository institutions"
+    (in the FY2021 annual report a page break falls inside the sentence, so its two halves are asserted apart), and the FY2025 10-K
+    replaces it with "digital assets and alternative payment methods, such as cryptocurrencies, stablecoins, and tokens, as well as
+    distributed ledger-based payment, clearing, and settlement processes have the potential to reduce reliance on traditional depository
+    institutions ...". No 10-K names a crypto product of Wells Fargo's own. A one-word builder change names "digital assets" instead of
+    "digital currencies" in the watch-list sentence when the vintage's quote is the FY2025 one (no earlier model changes).
+  - **GENAI out of scope** (live 2022-11-30; the JPM 2022-2026 reading): the 10-Ks name artificial intelligence as their own use ("We
+    also use artificial intelligence to help further inform or automate ...") and, from the FY2024 10-K, as competitors' ("technological
+    advances, such as artificial intelligence, and other innovations may be leveraged by competitors"); the scope names no bank. Whether
+    GENAI's scope should reach banking is the owner's call, as for JPM.
+  - **GLP1 out of scope** (live 2023-08-08): no 10-K names GLP-1 drugs or obesity (asserted), and a bank sells none of the scope's
+    products.
+  - **CLOUD, ECOMMERCE, STREAMING, EV and ENERGY_TRANSITION** as in 2018-2021: the cloud words are cyber risk and its own use of cloud
+    services; the e-commerce competition sentence is in the FY2021-FY2024 10-Ks and gone from the FY2025 10-K (asserted); no streaming or
+    electric-vehicle words (asserted); the oil, gas and pipelines loans are a lender's exposure (each vintage quotes its own figure and
+    climate sentence).
+- **Anachronism list:** no name first seen in 2022-2026 reaches a model (the segment names and Corporate Trust Services, Wells Fargo
+  Asset Management and Home Lending all appear in earlier filings), so `taxonomy_eras.json` gains no WFC entry.
+- **Adds nothing:** the debt tender offer, redemption and LIBOR transition 8-Ks; the CFPB settlement news release (2022-12-20; its
+  operating losses reach the Q4 2022 print); the OCC formal agreement (2024-09-12); the consent order terminations (2025-01-28,
+  2025-02-13, 2025-03-17) and the Federal Reserve's removal of the asset cap (2025-06-03); the derivative-settlement notices (2025-04-30,
+  2026-01-22); the officer, director, compensation, bylaw, preferred stock and annual-meeting 8-Ks. None states a guide, a restatement of a
+  figure the models read, or a declared dividend rate.
+
+Controls and checks (before any outcome):
+- **Generator assertions.** Every 10-Q signal row matches its release; each 10-K's statement equals its Q4 release's year and its
+  quarterly table the release's fourth and year-ago quarters; each Q4 release's year before equals the vintage in force but the two
+  revisions above; each vintage's summary and statement agree.
+- **`retro_tool run` passes on all 256 dates,** with no warning.
+- **Regression:** the 731 dates of 2008-2021 rebuild byte-identical with the builder's change. The firewall's WFC block also plants a
+  later vintage's GENAI and GLP1 words.
+- **Controls** (`controls.py WFC 2022-01-01 2026-11-27`): 36 controls (each print's quarter EPS, each Q4 print's full-year revenue, each
+  vintage's last EPS year, each dividend) change no model dated before their publication, and all 36 change the first weekly date on or
+  after it (none inert).
+- **Leak scan:** 0 hits in 144,900 (model, later token) pairs; the latest print in force shows a token of its own in 256 of 256 models.
+- **Forward references:** 0 in 80 dated facts. **Self-text scan:** every capitalized word, dollar figure and year in each fact's own
+  words is in a Wells Fargo filing published by its date (1,019 tokens, 0 misses with `--allow GLP`: the five vintages' GLP1 readings
+  name the theme, a method word).
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 15
+  cutoffs above (2022-01-01, every Q4 print, vintage and dividend date sampled, the last print and 2026-11-28: 731 to 987 dates each), 0 files
+  changed and no planted text, on its first run.
+
+Seen in the build (method behaviour, not tuned). The anchor years are FY21's $4.95 (2022, $5.08 never anchors: FY2022 is in by then),
+FY22's $3.14, then $3.27 (2023), FY23's $4.83 (2024), FY24's $5.37 (2025) and FY25's $6.26 (2026), against a ten-year window, FY2020's
+days left out, whose median stays 12.1-12.8x and whose 10th percentile is 8.7-10.2x:
+- **RICH 181, CHEAP 54, FAIR 21; legacy tier AVOID 172, BUY 52, WATCHLIST 29, ACCUMULATE 3.** 2022: CHEAP 41, RICH 10, FAIR 1; 2023:
+  RICH 26, FAIR 16, CHEAP 10; 2024: RICH 46, CHEAP 3, FAIR 3; 2025: RICH 52; 2026: RICH 47, FAIR 1.
+- **BEAR sets the class from 2023.** BEAR is the worst year-on-year EPS change in the ten years: until the FY2022 10-K (and the Q4 2022
+  print) it is mild (-4.4%/yr in early 2022), and from then FY21 to FY22 (-36.6%/yr, -35.6%/yr on the revised figures) on every date to
+  2026-11-27, so the bear case sits at 8.7-9.7x of an EPS a third lower, and the stock is RICH whenever it trades above the window's
+  median of the last full year: 11.4-17.9x in 2025-2026.
+- **2022 is CHEAP** on FY21's $4.95, below the window's median, while the Q4 2021 print's +12.8% revenue growth (the CTS and WFAM gains, as published)
+  and then the rising rates' quarters hold BASE; the RICH weeks of 2022 follow the Q2 2022 print's -16.0%.
+- **The signals:** the credit cost change rises through 2022-2023 (+118 to +1,143bp, past BEAR from Q2 2022 to Q1 2023, the 2021
+  reserve releases in the year-ago quarters) and sits at or beyond BULL from 2024 (+153 to -237bp); nonperforming assets outgrow loans from Q2 2023 to Q3 2024 (+6 to +49pp) and shrink against
+  them from Q4 2024; the pre-tax margin change runs from -2,616bp (Q4 2022) to +1,798bp (Q4 2021).
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `retro/generators/wfc/sens_wfc_2226.py`; no outcome consulted):
+- FY2020 kept at GAAP ($0.41, then $0.43 as the FY2021 and FY2022 10-Ks republish it), its days back in the window: 36 classes (18
+  CHEAP to FAIR, 9 FAIR to RICH, 8 RICH to CHEAP, 1 FAIR to CHEAP) and 76 tiers, the batch's largest EPS call;
+- no net share issuance or repurchase in BASE: 23 classes (14 FAIR to RICH, 9 CHEAP to FAIR), 16 tiers;
+- a five-year P/E window: 11 classes, 3 tiers;
+- every data signal at its BEAR value: 46 classes (24 CHEAP and 21 FAIR to RICH, 1 CHEAP to FAIR), no tier; at XBULL: 16 classes (9 RICH and 1 FAIR to CHEAP, 6 RICH to FAIR), no tier;
+- the 2021 and 2023 revisions unused (each year's EPS as first published): none (BEAR is FY21 to FY22 either way, -36.6% or
+  -35.6%/yr);
+- the expected dividend rates read as declared from their Q2 releases: none.
+
+Judgement calls that could carry hindsight:
+- **FY2020 kept out as a gap,** decided at the Q4 2020 print by the 2018-2021 batch and re-tested here on the revised figures; kept at
+  GAAP its days return to the window at 50x and more (36 classes, 76 tiers);
+- **every year at GAAP,** the listed items of 2022 (about $(1.32) a share, the historical-matters accruals and operating losses above
+  all) read under the one-off tests, and the Q4 2025 quarter's figure excluding severance unused;
+- **the two revisions taken from the Q4 releases that first print them** (FY2020's revenue from 2022-01-14, FY2022 from 2024-01-12) and
+  from the 10-Ks that republish the earlier years (no class);
+- the provision, the 2021-2022 reserve releases and the 2023 builds included, read as recurring credit cost (unchanged since 2008);
+- the net interest income and expense outlooks read as components and no guide (no class tested: method r2 has no input for them);
+- CRYPTO kept on the watch list on the 10-Ks' digital currencies and digital assets words (text only, no class by construction); GENAI
+  and GLP1, CLOUD, ECOMMERCE, STREAMING, EV and ENERGY_TRANSITION read as out of scope (label only);
+- the dividend rates read from the first filing that states them as approved (no class);
+- the signals' thresholds, set on 1997-2006 (46 classes at BEAR, 16 at XBULL);
+- the parts of the filings listed above as not read: a guide in an unread exhibit or slide would be missed.
+
+The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  WFC  ·  Wells Fargo & Company  ·  $84.32  ·  RETROSPECTIVE as of 2025-07-25
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.45  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2025-07-25; latest print Q2 2025 (Jul 15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2025E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 47.96  $47.96  $47.49    +0.00    -0.47
+    -9.0% revenue in FY24
+  Noninterest income            $ 34.83  $34.83  $34.48    +0.00    -0.35
+    +14.6% revenue in FY24
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 82.79  $82.79  $81.97    +0.00    -0.82
+  FY2025E = FY24 $82.296B × (1 + 0.6%: the Q2 2025 revenue growth (no Q3 2025 guide), YoY, applied to the year (no FY25 revenue guide)); split pro rata to FY24 revenue by component (net interest income, noninterest income; FY24 growth)
+  Q2 2025 (Jul 15): revenue $20.822B +0.6% YoY (+3.3% QoQ); nonperforming assets -7.9% (loans +0.7%); noninterest expense +0.6%;
+  provision 4.83% of revenue (-114.8bp); pre-tax margin 30.92% (+114.5bp); EPS $1.60 vs $1.33
+  Revenue: revenue (net interest income plus noninterest income) $20,822M vs $20,689M a year earlier, $20,149M the quarter before; provision for credit losses $1,005M vs $1,236M; nonperforming assets $7,964M vs $8,650M a year earlier; loans $924,418M vs $917,907M; diluted EPS $1.60 vs $1.33, GAAP; diluted shares 3,267.0M; Common Equity Tier 1 ratio (the Standardized Approach, the binding ratio, estimated) 11.10%; noninterest expense $13,379M vs $13,293M; the release gives these items' per-share effects, never an EPS without them, so EPS stays GAAP: '$253 million, or $0.06 per share, gain associated with our acquisition of the remaining interest in our merchant services joint venture'
+  Q3 2025: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the releases give credit outlooks in words, which method r2 has no input for
+
+  FY2025E EPS check:  $82.790B × 28.4% pre-tax × (1−14.5%) ÷ 3.267B  =  $6.15  (FY2025E: no EPS guide in numbers, FY24's $5.37 stands)
+  FY2027E BEAR check: $82.790B × 28.4% ÷ 2.972B  =  $6.76  (scenario $2.23)
+  FY2027E BULL check: $81.970B × 28.8% ÷ 2.972B  =  $6.79  (scenario $5.95)
+  Every 1pp of pre-tax margin ≈ $0.217 EPS ≈ $2.64/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -7.0%     ≥1.0%     ≥9.0%    ≥20.0%     +0.6%  ⚠ BEAR  █░░░
+  Credit cost (provision/revenue)     +780.0bp  ≤400.0bp   ≤10.0bp  ≤-340.0bp  -114.8bp  ▲ BULL  ███░
+  Expense growth less revenue          +20.0pp   ≤10.0pp    ≤0.0pp  ≤-14.0pp    +0.0pp  ▲ BULL  ███░
+  Nonperforming assets less loans     +121.0pp   ≤55.0pp  ≤-11.0pp  ≤-33.0pp    -8.6pp  ◦ BASE  ██░░
+  Pre-tax margin change               -1560.0bp  ≥-790.0bp  ≥-20.0bp  ≥1300.0bp  +114.5bp  ▲ BULL  ███░
+  Crypto: disintermediation of deposits and payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.30 / 4.00
+  Market composite:   3.66 / 4.00  (back-solved from $84.32 + 15% hurdle)
+  SCA adjustment:    +0.01  ·  EPP-distance adj -0.10  →  Adj composite 2.21  →  Gap -1.45  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 revenue -0.4%, provision 5.3% of revenue; Q2 provision 4.8% of revenue (-115bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 15.7x FY25E vs a 12.2x 10-yr ex-FY20 median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 2025 revenue growth (no Q3 2025 guide) +0.6% vs a 0.1% 9-yr median  (+0.05 × 20%  =  +0.010)
+    +  Common Equity Tier 1 ratio (the Standardized Approach, the binding ratio, estimated) 11.10%, nonaccrual loans and other assets $7.964B (-7.9% YoY) at the end of Q2 2025, dividend $1.60 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +0.6%     -7.0%   -7.6%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)     -114.8bp  +780.0bp  +894.8bp  Loan losses and reserve builds take m…
+  Expense growth less revenue           +0.0pp   +20.0pp  +20.0pp  Noninterest expense does not fall wit…
+  Nonperforming assets less loans       -8.6pp  +121.0pp  +129.6pp  Problem assets grow faster than the l…
+  Pre-tax margin change               +114.5bp  -1560.0bp  -1674.5bp  Credit costs and expenses outrun revenue
+  Crypto: disintermediation of deposits and payments    +2.0/4    +1.0/4  -1.0/4  Funds move to digital currencies that…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$35.13  (model)  /  $19.40 (defined)
+  Bear probability (proxy model):  12.9%
+
+  KEY TRIGGER: revenue went from -3.4% (Q1 2025) to +0.6% YoY (Q2 2025), +3.3% on the quarter before;
+  the bear case needs credit costs (-114.8bp of revenue now) rising further
+  and nonperforming assets (-8.6pp against loans) outgrowing the loan book. A credit downturn shows up in nonaccrual assets and the provision first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.37  (FY2025E: no EPS guide in numbers, FY24's $5.37 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2015 12.1x, 2016 11.0x, 2017 12.1x, 2018 10.2x, 2019 10.6x, 2021 5.8x, 2022 11.4x, 2023 7.5x, 2024 8.6x, 2025 11.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $53.70/share
+  Current $84.32 vs Updated EPP $53.70:  +57%  ⚠ far above floor — large drawdown room
+  Bear $19.40 vs Updated EPP $53.70:  -64%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 1.0       +0.4   BASE floor (vs +1 now)
+  Credit cost (provision/revenue)              400.0     +514.8   BASE floor (vs -115 now)
+  Expense growth less revenue                   10.0      +10.0   BASE floor (vs +0 now)
+  Nonperforming assets less loans               55.0      +63.6   BASE floor (vs -9 now)
+  Pre-tax margin change                       -790.0     -904.5   BASE floor (vs +114 now)
+  Crypto: disintermediation of deposits and payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.37 × (1+3.2%)² = $5.72
+  At 12x P/E (conservative):  $68.67/share
+  + Cumul. dividends (2yr):  +$3.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $68.67  (▼15.65 from $84.32)
+  Conservative total return:  -15% over 2yr  = -7%/yr
+
+  3.2% EPS growth is what is left once the premium multiple (15.7x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2027E EPS of $6.75,
+  i.e. 12.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $50.15  –  $84.83  (at 99th pct of range)
+  Annual dividend:      $1.60/share  (yield 1.9%)
+  Realized vol:         33% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.12
+  1-sigma range (1yr):  $56.24  –  $112.40  ($84.32 ± 33%)
+  2-sigma range (1yr):  $28.16  –  $140.48
+  ────────────────────────────────────────────────────────────
+  Bear $19.40 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +64% off its September
+  low (52 weeks) while revenue went from -3.4% (Q1 2025) to +0.6% YoY (Q2 2025), +3.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.23    8.7x  $  19.40    12.9%      1.6%   +11.4pp  EPS -35.6%/yr (worst year FY15-FY24 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        5.95   12.2x  $  72.59    45.2%      5.4%   +39.8pp  EPS +5.2%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY20 median
+  BULL        5.95   13.3x  $  79.14    35.2%     18.9%   +16.3pp  EPS +5.2%/yr (FY15-FY24 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       8.82   14.1x  $ 124.36     6.6%     74.1%   -67.5pp  EPS +28.1%/yr (best 2-yr run FY15-FY24 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $71.45  /  Market EV: $111.38  /  Current: $84.32
+  Conservative EV (2yr, ④): $68.67 + $3.30 divs = $71.96 total value
+  Downside (→ Bear $19.40): 77.0%   Upside (→ Bull $79.14): -6.1%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $84.32 the market needs $111.51 in two years —
+  above the BULL case. That is a market composite of 3.66 against a model
+  read of 2.21: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +57%    -1.45  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx     +57%    -1.01  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +57%    -1.56  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +57%    -1.36  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +57%    -1.59  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +57%    -1.15  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +21%    -1.35  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +57%    -1.20  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2025 print (the quarter ends in September) — revenue against the Q2 2025 revenue growth (no Q3 2025 guide): +0.6% YoY
+  (2) Credit costs — the provision took 4.8% of revenue in Q2 2025 (-114.8bp YoY): what must turn before earnings can
+  (3) A Q3 2025 revenue guide — none: Wells Fargo gives no company-wide revenue, EPS or margin outlook in any filing; net charge-offs and credit reserve builds are in each release
+  (4) Nonaccrual loans and other assets — -7.9% against loans +0.7% in Q2 2025 (-8.6pp): problem loans outgrowing the book would show here first
+  (5) Capital at 16x — dividend $0.40 a quarter: 'On July 23, 2024, the Board approved an increase to the Company's third quarter 2024 common stock dividend to $0.40 per share.' (Q2 2024 10-Q; the Q2 2024 release gave it as an expected rate, 'subject to approval'); Common Equity Tier 1 ratio (the Standardized Approach, the binding ratio, estimated) 11.10% at the end of Q2 2025
+  ✕ AVOID  |  EPP floor $53.70  |  ADD below ~$61.70  |  TRIM above $79.14
+════════════════════════════════════════════════════════════════════════
+
