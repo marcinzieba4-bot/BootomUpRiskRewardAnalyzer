@@ -33361,7 +33361,14 @@ Controls and checks (before any outcome):
 - **Leak scan:** 0 hits in 14,784 (model, later token) pairs; positive control: the latest print's tokens in 105 of 105 models.
   **Forward references:** 0 in 46 facts. **Self-text scan:** 0 misses in 473 tokens.
 - **Regression:** the shared code is untouched (the firewall tool gains a UPS entry, `taxonomy_eras.json` the ten terms).
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): see below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 12 cutoffs above (2008-01-11, every print, vintage and revision date of the range, and 2010-01-01: 1 to 105 dates each), 0 files
+  changed and no planted text. The plants: a print with absurd revenue, volume, International operating profit, margins, EPS, notes and raw
+  figures; a later Q4 print whose full-year actuals are absurd; a later vintage whose texts and figures the models quote are planted; a later
+  EPS range and a later range in words for every guided year and for the cutoff's year and the next; a later restatement of the last print
+  before the cutoff; a dividend, a listing, a company name and prices from the cutoff multiplied by 10. As positive controls, a planted print
+  dated 2008-07-01 with its own source reaches 2008-07-03 (its text in the model) and not 2008-06-27; the same print citing a source published
+  after AS_OF stops at the builder's check that every source is public on AS_OF.
 
 Seen in the build (method behaviour, not tuned). The window holds UPS's own 1999-2009 days, a median of 22.5-24.4x (the 1999-2004
 listing-era multiples of 25-30x on $2.04-2.93):
