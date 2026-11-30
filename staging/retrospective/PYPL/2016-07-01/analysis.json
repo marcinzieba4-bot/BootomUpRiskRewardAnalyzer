@@ -1,0 +1,187 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PYPL",
+ "company": "PayPal Holdings, Inc.",
+ "as_of": "2016-07-01",
+ "price_date": "2016-07-01",
+ "price": 36.35,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); digital payments signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY15 filing (PY2): PayPal 'is a leading technology platform company that enables digital and mobile payments on behalf of consumers and merchants worldwide.' Risk factor: 'Substantial and increasingly intense competition worldwide in the global payments industry may harm our business.' The kind is DURABLE: no PayPal filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a digital payments platform (ECOMMERCE's online shift is the volume PayPal processes, not a substitute for it), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY15 filing (PY2): PayPal 'is a leading technology platform company that enables digital and mobile payments on behalf of consumers and merchants worldwide.' Risk factor: 'Substantial and increasingly intense competition worldwide in the global payments industry may harm our business.' The kind is DURABLE: no PayPal filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a digital payments platform (ECOMMERCE's online shift is the volume PayPal processes, not a substitute for it), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.13x; +12% to EPP floor; model-vs-market gap +0.94; conservative 2yr +38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.13,
+  "ratio_b_fmt": "0.13x",
+  "epp": 32.34,
+  "epp_gap_pct": 12.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.55,
+  "sca": 0.208,
+  "adj_composite": 2.758,
+  "market_composite": 1.82,
+  "adj_gap": 0.94,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 37.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.11,
+    "pe": 31.0,
+    "price": 34,
+    "desc": "Flat EPS (no EPS change in FY15-FY15 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.53,
+    "pe": 34.7,
+    "price": 53,
+    "desc": "EPS +17.0%/yr (Q2 guide (FXN) + margin + buyback); P/E at its 242-trading-day median"
+   },
+   "BULL": {
+    "eps": 1.53,
+    "pe": 35.7,
+    "price": 55,
+    "desc": "EPS +17.0%/yr (no FY15-FY15 CAGR to measure: BASE's rate); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.53,
+    "pe": 37.1,
+    "price": 57,
+    "desc": "EPS +17.0%/yr (no 2-yr run in FY15-FY15: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 12.4,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.03,
+   "epp_gap_pct": 12.4,
+   "adj_gap": 1.11,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 12.4,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 12.4,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.2,
+   "epp_gap_pct": 12.4,
+   "adj_gap": 0.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 12.4,
+   "adj_gap": 1.24,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 1.9,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.13,
+   "epp_gap_pct": 12.4,
+   "adj_gap": 1.21,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 37.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PYPL (retrospective, 2016-07-01) ◉ BUY — Ratio B 0.13x (6.5% downside to Bear $34 / +51.3% upside to Bull $55) | Adj composite 2.76 vs market 1.82: gap +0.94 [UNDERVALUED] | +12% above the EPP floor $32 (29x FY16E $1.11) | Conservative 2-yr case: +37.9% total (+19.0%/yr) | At 32.6x FY16E the 15% hurdle price $48 sits at or below the BASE case; total payment volume +28.6% and active accounts +11.5% in Q1 2016, forward revenues +16-18% (Q2 2016 revenue guide, FX-neutral); no theme in the registry is live for a digital payments platform on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PY2",
+   "published": "2016-02-12",
+   "filed": "2016-02-11 16:44 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Form 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391716000113/pypl201510-k.htm"
+  },
+  {
+   "id": "PY11",
+   "published": "2016-01-28",
+   "filed": "2016-01-27 16:17 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Q4 2015 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391716000095/exhibit991prq42015pypl.htm"
+  },
+  {
+   "id": "PY12",
+   "published": "2016-04-28",
+   "filed": "2016-04-27 16:12 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Q1 2016 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391716000158/exhibit991prq12016pypl.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-07-01",
+   "title": "Yahoo Finance daily prices, PayPal Holdings, Inc. common stock (NASDAQ: PYPL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PYPL/history",
+   "supports": "close $36.35 as traded on AS_OF, the since the listing range, realized vol, beta, the 242-trading-day P/E distribution from the listing (2015-07-20; the when-issued days before it not read)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}
