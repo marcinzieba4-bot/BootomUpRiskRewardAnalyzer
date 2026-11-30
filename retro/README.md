@@ -34912,6 +34912,8 @@ Judgement calls that could carry hindsight:
 - GENAI, GLP1, EV and ECOMMERCE out of scope for an industrial whose 10-Ks use AI, electric-vehicle and online words (text only);
 - the parts of the filings listed as not read.
 
+The hindsight results for 2022-2026 are in `staging/retrospective/HON/FINDINGS.md`, "HON 2022-2026 (hindsight)": hypotheses, never inputs.
+
 ## WM (Waste Management, Inc.): the forty-fifth ticker, in staging, 2008-2009
 
 The WM series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
