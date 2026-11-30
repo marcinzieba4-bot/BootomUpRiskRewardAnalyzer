@@ -111,7 +111,8 @@ variants["the Q4 2009 print's revenue growth at 0% (Wachovia out of BASE)"] = (f
 f = copy.deepcopy(facts0)
 for dv in f["dividends"]:
     if dv["quarterly"] == 0.30:
-        dv["published"] = "2013-04-12"
+        rel = [p for p in f["prints"] if p["quarter"] == "Q1 2013"][0]
+        dv["published"], dv["source"] = rel["published"], rel["source"]
 variants["the $0.30 dividend from the Q1 2013 release (an intention read as declared)"] = (f, engine0, True)
 # 6./7. every data signal at its BEAR or XBULL value
 for lab in ("BEAR", "XBULL"):
