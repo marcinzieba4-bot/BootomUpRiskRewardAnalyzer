@@ -1155,7 +1155,7 @@ touching either directory.
   Analytica and Libra Association join the anachronism list; FAIR 115, CHEAP 58, RICH 36, BUY on 204 of 209; FY2012 kept at GAAP moves
   128 classes, the signals at XBULL 139 and at BEAR 124; built in a new session without opening the 2012-2013 outcomes or findings
   (retro/README.md, "META 2014-2017").
-  AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2017-12-29 so far), a full-data batch:
+  AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2021-12-31 so far), a full-data batch:
   EPS is GAAP diluted EPS from continuing operations before accounting changes, each year from the latest filing that reports it (1997-2000
   the consolidated company with Ameriprise as first reported, 2001 on from continuing operations, a seam as published; no filing prints a
   figure excluding only one-offs, 1998 kept at GAAP; no year meets the one-off tests, so the window runs ten full years); Yahoo's 10000:8753
@@ -1194,7 +1194,23 @@ touching either directory.
   (`theme_words`, text only: the FY2013-FY2014 10-Ks' "cloud based accounts" and payment systems "in e-commerce"); "globally integrated
   payments company" joins the anachronism list; RICH 111, FAIR 67, CHEAP 31 of 209 dates; the signals at BEAR move 89 classes, at XBULL
   47, a five-year window 52, the adjusted EPS readings 3; built in a new session without opening the 2008-2013 outcomes or findings
-  (retro/README.md, "AXP 2014-2017").
+  (retro/README.md, "AXP 2014-2017"). From 2018 (a full-data batch, `gen_axp_1821.py` appending to the 2008-2017 sheet, every earlier
+  fact asserted unchanged): four more vintages (the FY2017-FY2020 10-Ks; the revenue recognition standard applied from 2016 as the FY2018
+  10-K restates it, 2015 and earlier as first published, a seam; the preliminary quarterly recast 8-K of 2018-03-09 is no vintage);
+  FY2017 $5.87 excluding the Tax Act charge (GAAP $2.97, then $2.99), FY2018 GAAP $7.91 until the Q4 2019 release prints $7.33 without
+  its discrete tax benefits (from that date, the `prior_eps` reading), FY2019 $8.20 without the Q1 litigation-related charge (the ACN
+  rule, in every vintage that holds each year), FY2020 GAAP $3.77 with the COVID-19 reserve builds (a lender's recurring credit cost);
+  the EPS ranges as published (FY2018 $6.90-7.30 then $7.30-7.40, "at the high end" words; FY2019 the adjusted $7.85-8.35 beside the GAAP
+  range, `basis`; FY2020 $8.85-9.25), the Item 7.01 Investor Update of 2020-03-17 withdrawing the FY2020 outlook (`withdrawn`) and
+  guiding Q1 2020 revenue 2-4% FX-adjusted, FY2021 none (FY20's $3.77 stands); new: revenue growth guides feed BASE (`rev_growth`, the
+  next quarter's `q_rev_growth` first: FY2018 9-10%, FY2019 8-10%, Q4 2019 8-10%, FY2020 8-10% FX-adjusted; "at least" a bound); the
+  earnings 8-Ks before the open from Q1 2019 keep their date; dividends $0.39 (2018-09-25) and $0.43 (2019-09-24); DURABLE (each
+  "cyclical" is the countercyclical capital buffer); EV out of scope, CRYPTO on the watch list from 2020-10-21 on the FY2019 and FY2020
+  10-Ks' competitor words ("digital currencies ..., blockchain and similar distributed ledger technologies"; `crypto_quote`, the V and
+  JPM encoding, text only, no factor pair: no AXP crypto offering); "Kabbage" joins the anachronism list; RICH 104, CHEAP 64, FAIR 41
+  of 209 dates (RICH on all of 2021 on FY20's $3.77); the signals at BEAR move 93 classes, FY2017 at GAAP 64, no EPS guide 61, the
+  withdrawal unread 23, FY2020 excluded 19; 13 false calendar-year warnings (+2059.8bp); built in a new session without opening the
+  2008-2017 outcomes or findings (retro/README.md, "AXP 2018-2021").
   WFC (Wells Fargo & Company, NYSE: WFC, CIK 72971), the forty-sixth ticker, sits in `staging/retrospective/WFC` (2008-01-04 to 2009-12-31),
   a full-data batch and the second bank: the JPM engine's bank signal set (revenue, credit cost, the expense gap, nonaccrual assets
   against loans, the pre-tax margin) with Wells Fargo's own rule-T thresholds over 1997-2006; revenue is net interest income plus

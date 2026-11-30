@@ -2,7 +2,7 @@
 """How far each AXP 2018-2021 judgement call moves the classes: rebuild the 209 dates with one encoding changed (in memory, into a
 scratch folder) and classify offline with retro_tool's own classifier. No outcome is read.
 
-    python3 retro/generators/axp/sens_axp_1821.py <scratch-out>
+    python3 retro/generators/axp/sens_axp_1821.py <scratch-out> [<part of a variant's name>]
 """
 import contextlib, copy, io, json, os, runpy, shutil, sys, types
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
@@ -156,6 +156,17 @@ for p in f["prints"]:
         for rs in p["fy_actual"].get("restates", {}).values():
             rs["diluted_shares_m"] = 1000.0
 V["no net buyback in BASE"] = (f, engine0, B)
+# 18. FY2020 excluded as a distorted latest year (no rule reads it so: the reserve builds are a lender's recurring credit cost and no
+#     filing prints the year without them; this shows what the 2021 dates rest on): FY19's $8.20 stands from the Q4 2020 print
+f = copy.deepcopy(facts0)
+for p in f["prints"]:
+    if p["quarter"] == "Q4 2020":
+        p.pop("fy_actual")
+for v in f["history_vintages"]:
+    if "2020" in v["eps_normalized"]:
+        v["eps_excluded"] = {"2020": "VARIANT: excluded as distorted"}
+        del v["eps_normalized"]["2020"]
+V["FY2020 excluded as a distorted latest year"] = (f, engine0, B)
 # 16./17. every data signal at its BEAR or XBULL value
 for lab, vals in (("BEAR", ("-18.0", "-12.0", "910.0", "14.0", "-1910.0")), ("XBULL", ("13.0", "18.0", "-290.0", "-10.0", "860.0"))):
     e = engine0
@@ -168,6 +179,8 @@ for lab, vals in (("BEAR", ("-18.0", "-12.0", "910.0", "14.0", "-1910.0")), ("XB
         blk = blk.replace(key, val)
     V[f"every data signal at its {lab} value"] = (facts0, e[:i0] + blk + e[i1:], B)
 for name, (f, e, m) in V.items():
+    if len(sys.argv) > 2 and sys.argv[2] not in name:
+        continue
     r = classify_all(f, e, "v", m)
     c, t, mv, span = diff(base, r)
     print(f"{name}: {c} classes, {t} tiers {mv} {span or ''}", flush=True)
