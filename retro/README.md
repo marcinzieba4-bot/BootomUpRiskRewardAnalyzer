@@ -39031,7 +39031,10 @@ Controls and checks (before any outcome of the range):
 - **Regression:** `build_axp.py` gains GENAI and GLP1 among the themes it reads and the wording of a one-value revenue guide ("10%", not
   "10-10%"), each used only by 2022-2026 facts; `firewall.py`'s AXP plants and `taxonomy_eras.json`'s one term; a full rebuild of the 732
   dates of 2008-2021 (by their batch ranges) is byte-identical.
-- **Firewall:** [FIREWALL]
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome of the range):
+  it passes at all 34 cutoffs (2022-01-01, every print, vintage, guide and dividend date of the range, GENAI's and GLP1's live dates
+  2022-11-30 and 2023-08-08, and 2026-11-28: 732 to 988 dates each), 0 files changed and no planted text, on its first run.
+  `firewall.py`'s AXP plants now also carry planted GENAI and GLP1 words and planted statement years on the later vintage.
 
 Seen in the build (method behaviour, not tuned). The window holds 2012-2026 days on American Express's own earnings, its median 14.5x to
 16.0x, its 10th percentile 11.9x to 13.3x:
