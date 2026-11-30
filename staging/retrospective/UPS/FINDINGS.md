@@ -182,9 +182,9 @@ RICH and AVOID (no CHEAP or FAIR date to compare against inside the batch).
 | 2016 | 52 | +6.7% | -11.4pp | +14.8% | -24.3pp | 4 of 52 | +16.2% | -29.5pp |
 | 2017 | 52 | +4.4% | -9.5pp | +6.1% | -15.8pp | 0 of 52 | +12.6% | -17.5pp |
 
-- The 2y call check ("RICH: should miss the hurdle and lag the benchmark") holds on **180 of 209** dates. Only 4 dates cleared the
-  30%-odd two-year hurdle; the misses of the check are mostly dates whose 2y return lagged neither SPY enough nor at all (2014 and
-  2015, when SPY itself was flat into early 2016).
+- The 2y call check ("RICH: should miss the hurdle and lag the benchmark") holds on **180 of 209** dates. The 29 misses: 20 dates of 2014
+  and 5 of 2015 that beat SPY over two years without clearing the hurdle (SPY was flat from mid-2015 into early 2016), and the 4 dates of
+  2016 that cleared the roughly 32% two-year hurdle.
 - At 1y, the 2015 dates beat SPY on 44 of 53 (SPY's 2015-2016 drawdown), but by 2y and 3y every 2015 date lags.
 - The 3y excess is negative on every date of 2014-2016 and on 31 of 52 of 2017.
 
