@@ -61,3 +61,107 @@ Ranks across all 86 dates: Spearman price: 2y -0.95, m12-24 -0.90; Spearman epp_
 Hypotheses for the live model, to test on other tickers and periods, never to fold back into this archive: a newly listed company's
 short own-history window may understate the multiple a hypergrowth business can hold; and the FAIR band around the benchmark is
 narrow for a stock whose growth inputs (BASE +24% to +46%) sit far above the market's.
+
+---
+
+# 2014-2017 (hindsight)
+
+Patterns seen in `outcome.json` for the 209 META weekly dates of 2014-01-03 to 2017-12-29 (retro/README.md, "META 2014-2017"). They are
+**labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its build, validation
+outputs, README section and firewall result were committed and pushed (e015e0dba); the outcomes were computed on 2026-11-30 by the session
+that built it. Every date has its 2-year horizon; the 3-year line covers the dates whose third year is complete. No dividend was paid in
+the horizons. The same conventions as above (hurdle +32.2% over two years; "Call held" is `call_check_2y`).
+## 2014 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier BUY | 37 | +67.9% | +45.2% to +98.3% | 37 | 37 | +49.5% | 0 |
+| class RICH, legacy tier BUY | 1 | +61.8% | +61.8% to +61.8% | 1 | 1 | +41.8% | 0 |
+| class RICH, legacy tier ACCUMULATE | 2 | +52.5% | +52.0% to +52.5% | 2 | 2 | +36.7% | 0 |
+| class FAIR, legacy tier ACCUMULATE | 3 | +57.6% | +51.5% to +62.3% | 3 | 3 | +35.4% | 0 |
+| class CHEAP, legacy tier BUY | 9 | +90.1% | +75.8% to +108.3% | 9 | 9 | +62.7% | 9 |
+| latest print Q3 2013 (2014-01-03 to 2014-01-24) | 4 | +79.9% | +68.0% to +91.8% | 4 | 4 | +62.8% | 0 |
+| latest print Q4 2013 (2014-01-31 to 2014-04-17) | 12 | +66.3% | +51.5% to +98.3% | 12 | 12 | +41.8% | 0 |
+| latest print Q1 2014 (2014-04-25 to 2014-07-18) | 13 | +88.6% | +61.2% to +108.3% | 13 | 13 | +59.7% | 9 |
+| latest print Q2 2014 (2014-07-25 to 2014-10-24) | 14 | +66.5% | +61.6% to +78.6% | 14 | 14 | +44.9% | 0 |
+| latest print Q3 2014 (2014-10-30 to 2014-12-26) | 9 | +53.8% | +45.2% to +77.2% | 9 | 9 | +52.0% | 0 |
+
+3-year: +95.0% to +162.9% (median +131.9%), cleared the 3-yr hurdle 52, beat SPY 52
+max drawdown within 2y: -22.1% to -16.6%; 2-yr landing: {'BASE': 41, 'BULL': 11}
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier BUY | 22 | +74.2% | +46.7% to +93.0% | 22 | 22 | +56.8% | 0 |
+| class RICH, legacy tier BUY | 31 | +75.6% | +61.5% to +95.0% | 31 | 31 | +49.6% | 0 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-23) | 4 | +65.7% | +46.7% to +70.7% | 4 | 4 | +52.3% | 0 |
+| latest print Q4 2014 (2015-01-30 to 2015-04-17) | 12 | +72.7% | +67.0% to +78.9% | 12 | 12 | +53.5% | 0 |
+| latest print Q1 2015 (2015-04-24 to 2015-07-24) | 14 | +84.1% | +68.2% to +93.0% | 14 | 14 | +58.6% | 0 |
+| latest print Q2 2015 (2015-07-31 to 2015-10-30) | 14 | +83.4% | +67.6% to +95.0% | 14 | 14 | +52.8% | 0 |
+| latest print Q3 2015 (2015-11-06 to 2015-12-31) | 9 | +68.7% | +61.5% to +75.3% | 9 | 9 | +43.3% | 0 |
+
+3-year: +18.1% to +148.8% (median +100.7%), cleared the 3-yr hurdle 42, beat SPY 47
+max drawdown within 2y: -16.6% to -13.7%; 2-yr landing: {'BASE': 32, 'BULL': 21}
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY | 2 | +93.4% | +89.3% to +93.4% | 2 | 2 | +63.1% | 0 |
+| class FAIR, legacy tier BUY | 49 | +42.1% | +6.5% to +88.9% | 32 | 34 | +45.9% | 26 |
+| class CHEAP, legacy tier BUY | 1 | +72.9% | +72.9% to +72.9% | 1 | 1 | +59.7% | 1 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-22) | 3 | +89.3% | +88.9% to +93.4% | 3 | 3 | +63.1% | 0 |
+| latest print Q4 2015 (2016-01-29 to 2016-04-22) | 13 | +65.7% | +37.7% to +74.2% | 13 | 13 | +52.4% | 5 |
+| latest print Q1 2016 (2016-04-29 to 2016-07-22) | 13 | +63.7% | +47.6% to +80.0% | 13 | 13 | +47.6% | 2 |
+| latest print Q2 2016 (2016-07-29 to 2016-10-28) | 14 | +28.3% | +10.7% to +44.3% | 6 | 6 | +41.5% | 11 |
+| latest print Q3 2016 (2016-11-04 to 2016-12-30) | 9 | +19.2% | +6.5% to +24.5% | 0 | 2 | +47.0% | 9 |
+
+3-year: +28.5% to +77.7% (median +55.7%), cleared the 3-yr hurdle 29, beat SPY 44
+max drawdown within 2y: -43.0% to -13.7%; 2-yr landing: {'BULL': 6, 'BASE': 46}
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier BUY | 4 | +12.7% | +11.8% to +18.1% | 0 | 0 | +33.4% | 4 |
+| class CHEAP, legacy tier BUY | 48 | +17.1% | +3.6% to +30.1% | 0 | 9 | +4.3% | 9 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-27) | 4 | +12.7% | +11.8% to +18.1% | 0 | 0 | +33.4% | 4 |
+| latest print Q4 2016 (2017-02-03 to 2017-04-28) | 13 | +22.2% | +17.1% to +28.5% | 0 | 3 | +19.9% | 3 |
+| latest print Q1 2017 (2017-05-05 to 2017-07-21) | 12 | +25.2% | +15.5% to +30.1% | 0 | 6 | +10.6% | 6 |
+| latest print Q2 2017 (2017-07-28 to 2017-10-27) | 14 | +9.1% | +3.6% to +15.8% | 0 | 0 | -1.5% | 0 |
+| latest print Q3 2017 (2017-11-03 to 2017-12-29) | 9 | +9.0% | +6.9% to +17.9% | 0 | 0 | -0.8% | 0 |
+
+3-year: +6.9% to +74.9% (median +52.7%), cleared the 3-yr hurdle 28, beat SPY 46
+max drawdown within 2y: -43.0% to -43.0%; 2-yr landing: {'BASE': 4, 'BEAR': 48}
+
+Ranks across all 209 dates:
+- Spearman price: 2y -0.77, m12-24 -0.76
+- Spearman epp_gap: 2y +0.25, m12-24 +0.21
+- Spearman ratio_b: 2y +0.19, m12-24 +0.21
+- Spearman adj_gap: 2y -0.54, m12-24 -0.38
+- Spearman proxy: 2y -0.08, m12-24 +0.05
+
+## What the outcomes say (hypotheses)
+
+- **2014-2015: every one of the 105 dates cleared the hurdle and beat SPY over two years (+45.2% to +108.3%), whatever the class.**
+  The 9 CHEAP dates of 2014 held; FAIR and RICH "missed" on all 96 others by doing far better than the call. RICH in 2015 (31 dates,
+  median +75.6%) returned the same as FAIR (22, +74.2%): the class did not rank the dates.
+- **2016 split by entry date.** The dates to mid-2016 cleared the hurdle; those after the Q2 and Q3 2016 prints (from 2016-07-29)
+  returned +6.5% to +44.3%, and 26 FAIR calls held as the stock tracked the market.
+- **2017: the CHEAP calls failed.** 48 of 52 dates were CHEAP, on FY16's $3.49 (the year that nearly tripled EPS, its multiple falling
+  from ~100x to 38-50x against a window whose median still carried 2013-2016's lower EPS). None cleared the hurdle (+3.6% to +30.1% over
+  two years, median +17.1%), 9 beat SPY, and every 2017 date sat through a 43% drawdown within two years; the two-year price landed
+  nearest BEAR on 48 dates.
+- **The ranks ran through the price; the valuation measures turned.** Across the 209 dates the entry price ranks the two-year return
+  at -0.77 (a lower price, a higher return). Ratio B (+0.19) and the EPP gap (+0.25) now carry the opposite sign to 2012-2013's (-0.70,
+  -0.57), and the adjusted gap -0.54 against +0.52: Ratio B and the floor looked most favourable in 2017, after the EPS jump, when the
+  returns were lowest. The proxy composite ranks nothing (-0.08).
+- **The frozen signals told little.** Revenue and MAU growth sat at BEAR on every date against the start-up's rule-T bands, so the
+  composite moved on the margins, the opex gap and the multiple; the sensitivity runs (README) show the signals alone at BEAR or XBULL
+  would have moved 124 to 139 classes.
+
+Hypotheses for the live model, to test on other tickers and periods, never to fold back into this archive: a single-year EPS step-up
+priced against a window built on the lower years reads as CHEAP before the market has had a year to re-rate (here it preceded the weakest
+returns of the series); and rule-T bands fixed on a start-up's years cannot separate a 50% grower from a 20% one once the business
+matures.
