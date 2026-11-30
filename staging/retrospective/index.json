@@ -870181,7 +870181,20 @@
    "cons_return_2yr": 50.4,
    "path": "staging/retrospective/PYPL/2016-01-29",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.0,
+    "tr_1y": 11.4,
+    "tr_2y": 133.3,
+    "tr_3y": 152.1,
+    "excess_6m": -10.1,
+    "excess_1y": -9.1,
+    "excess_2y": 81.5,
+    "excess_3y": 108.7,
+    "avg_m12_m24": 62.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870200,7 +870213,20 @@
    "cons_return_2yr": 54.9,
    "path": "staging/retrospective/PYPL/2016-02-05",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.6,
+    "tr_1y": 12.9,
+    "tr_2y": 113.0,
+    "tr_3y": 163.1,
+    "excess_6m": -8.6,
+    "excess_1y": -11.5,
+    "excess_2y": 67.6,
+    "excess_3y": 110.1,
+    "avg_m12_m24": 69.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870219,7 +870245,20 @@
    "cons_return_2yr": 58.4,
    "path": "staging/retrospective/PYPL/2016-02-12",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.3,
+    "tr_1y": 18.3,
+    "tr_2y": 119.5,
+    "tr_3y": 175.2,
+    "excess_6m": -5.9,
+    "excess_1y": -8.2,
+    "excess_2y": 72.3,
+    "excess_3y": 120.6,
+    "avg_m12_m24": 75.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870238,7 +870277,20 @@
    "cons_return_2yr": 47.6,
    "path": "staging/retrospective/PYPL/2016-02-19",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.5,
+    "tr_1y": 17.3,
+    "tr_2y": 119.2,
+    "tr_3y": 165.7,
+    "excess_6m": -8.4,
+    "excess_1y": -7.5,
+    "excess_2y": 72.0,
+    "excess_3y": 113.5,
+    "avg_m12_m24": 70.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870257,7 +870309,20 @@
    "cons_return_2yr": 40.8,
    "path": "staging/retrospective/PYPL/2016-02-26",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.4,
+    "tr_1y": 14.9,
+    "tr_2y": 111.7,
+    "tr_3y": 157.6,
+    "excess_6m": -12.0,
+    "excess_1y": -8.8,
+    "excess_2y": 64.4,
+    "excess_3y": 107.1,
+    "avg_m12_m24": 64.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870276,7 +870341,20 @@
    "cons_return_2yr": 35.2,
    "path": "staging/retrospective/PYPL/2016-03-04",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.0,
+    "tr_1y": 10.2,
+    "tr_2y": 102.0,
+    "tr_3y": 147.4,
+    "excess_6m": -15.1,
+    "excess_1y": -11.0,
+    "excess_2y": 63.1,
+    "excess_3y": 100.8,
+    "avg_m12_m24": 59.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870295,7 +870373,20 @@
    "cons_return_2yr": 33.7,
    "path": "staging/retrospective/PYPL/2016-03-11",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.7,
+    "tr_1y": 8.9,
+    "tr_2y": 104.4,
+    "tr_3y": 146.8,
+    "excess_6m": -10.0,
+    "excess_1y": -10.6,
+    "excess_2y": 62.2,
+    "excess_3y": 102.3,
+    "avg_m12_m24": 59.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870314,7 +870405,20 @@
    "cons_return_2yr": 33.9,
    "path": "staging/retrospective/PYPL/2016-03-18",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.3,
+    "tr_1y": 9.3,
+    "tr_2y": 108.5,
+    "tr_3y": 154.4,
+    "excess_6m": -2.2,
+    "excess_1y": -8.9,
+    "excess_2y": 69.7,
+    "excess_3y": 109.1,
+    "avg_m12_m24": 61.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870333,7 +870437,20 @@
    "cons_return_2yr": 39.6,
    "path": "staging/retrospective/PYPL/2016-03-24",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.0,
+    "tr_1y": 10.8,
+    "tr_2y": 96.4,
+    "tr_3y": 160.2,
+    "excess_6m": -4.4,
+    "excess_1y": -6.5,
+    "excess_2y": 64.7,
+    "excess_3y": 115.5,
+    "avg_m12_m24": 65.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870352,7 +870469,20 @@
    "cons_return_2yr": 37.9,
    "path": "staging/retrospective/PYPL/2016-04-01",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.0,
+    "tr_1y": 9.2,
+    "tr_2y": 92.6,
+    "tr_3y": 167.9,
+    "excess_6m": -1.6,
+    "excess_1y": -6.9,
+    "excess_2y": 60.9,
+    "excess_3y": 122.7,
+    "avg_m12_m24": 65.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870371,7 +870501,20 @@
    "cons_return_2yr": 37.4,
    "path": "staging/retrospective/PYPL/2016-04-08",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.8,
+    "tr_1y": 12.1,
+    "tr_2y": 92.3,
+    "tr_3y": 177.5,
+    "excess_6m": -2.4,
+    "excess_1y": -5.2,
+    "excess_2y": 60.7,
+    "excess_3y": 129.1,
+    "avg_m12_m24": 71.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870390,7 +870533,20 @@
    "cons_return_2yr": 36.8,
    "path": "staging/retrospective/PYPL/2016-04-15",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.7,
+    "tr_1y": 10.3,
+    "tr_2y": 100.3,
+    "tr_3y": 180.3,
+    "excess_6m": -1.9,
+    "excess_1y": -3.8,
+    "excess_2y": 68.2,
+    "excess_3y": 133.7,
+    "avg_m12_m24": 71.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870409,7 +870565,20 @@
    "cons_return_2yr": 30.9,
    "path": "staging/retrospective/PYPL/2016-04-22",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.5,
+    "tr_1y": 8.7,
+    "tr_2y": 95.3,
+    "tr_3y": 165.0,
+    "excess_6m": 6.1,
+    "excess_1y": -5.7,
+    "excess_2y": 63.2,
+    "excess_3y": 119.1,
+    "avg_m12_m24": 66.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -870428,7 +870597,20 @@
    "cons_return_2yr": 31.7,
    "path": "staging/retrospective/PYPL/2016-04-29",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.6,
+    "tr_1y": 21.8,
+    "tr_2y": 89.2,
+    "tr_3y": 187.0,
+    "excess_6m": 2.5,
+    "excess_1y": 4.2,
+    "excess_2y": 55.5,
+    "excess_3y": 137.5,
+    "avg_m12_m24": 72.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870447,7 +870629,20 @@
    "cons_return_2yr": 30.7,
    "path": "staging/retrospective/PYPL/2016-05-06",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.6,
+    "tr_1y": 24.9,
+    "tr_2y": 87.4,
+    "tr_3y": 180.8,
+    "excess_6m": 1.2,
+    "excess_1y": 6.2,
+    "excess_2y": 53.5,
+    "excess_3y": 131.3,
+    "avg_m12_m24": 72.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870466,7 +870661,20 @@
    "cons_return_2yr": 30.7,
    "path": "staging/retrospective/PYPL/2016-05-13",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.5,
+    "tr_1y": 25.1,
+    "tr_2y": 100.6,
+    "tr_3y": 170.6,
+    "excess_6m": -5.2,
+    "excess_1y": 6.1,
+    "excess_2y": 62.8,
+    "excess_3y": 126.3,
+    "avg_m12_m24": 73.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870485,7 +870693,20 @@
    "cons_return_2yr": 37.5,
    "path": "staging/retrospective/PYPL/2016-05-20",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.8,
+    "tr_1y": 31.6,
+    "tr_2y": 115.3,
+    "tr_3y": 198.8,
+    "excess_6m": -0.6,
+    "excess_1y": 13.4,
+    "excess_2y": 78.7,
+    "excess_3y": 153.5,
+    "avg_m12_m24": 84.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870504,7 +870725,20 @@
    "cons_return_2yr": 35.5,
    "path": "staging/retrospective/PYPL/2016-05-27",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.7,
+    "tr_1y": 34.4,
+    "tr_2y": 112.5,
+    "tr_3y": 188.4,
+    "excess_6m": -0.7,
+    "excess_1y": 17.3,
+    "excess_2y": 78.6,
+    "excess_3y": 146.9,
+    "avg_m12_m24": 83.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870523,7 +870757,20 @@
    "cons_return_2yr": 30.8,
    "path": "staging/retrospective/PYPL/2016-06-03",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.8,
+    "tr_1y": 39.6,
+    "tr_2y": 117.2,
+    "tr_3y": 175.3,
+    "excess_6m": -4.7,
+    "excess_1y": 21.4,
+    "excess_2y": 82.6,
+    "excess_3y": 137.8,
+    "avg_m12_m24": 83.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870542,7 +870789,20 @@
    "cons_return_2yr": 36.4,
    "path": "staging/retrospective/PYPL/2016-06-10",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.8,
+    "tr_1y": 45.2,
+    "tr_2y": 129.4,
+    "tr_3y": 214.4,
+    "excess_6m": -1.0,
+    "excess_1y": 27.2,
+    "excess_2y": 92.5,
+    "excess_3y": 169.9,
+    "avg_m12_m24": 92.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870561,7 +870821,20 @@
    "cons_return_2yr": 35.6,
    "path": "staging/retrospective/PYPL/2016-06-17",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.4,
+    "tr_1y": 40.2,
+    "tr_2y": 130.8,
+    "tr_3y": 216.9,
+    "excess_6m": -3.8,
+    "excess_1y": 20.5,
+    "excess_2y": 91.9,
+    "excess_3y": 170.2,
+    "avg_m12_m24": 93.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870580,7 +870853,20 @@
    "cons_return_2yr": 42.9,
    "path": "staging/retrospective/PYPL/2016-06-24",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.8,
+    "tr_1y": 54.9,
+    "tr_2y": 142.6,
+    "tr_3y": 232.1,
+    "excess_6m": 0.6,
+    "excess_1y": 33.0,
+    "excess_2y": 102.8,
+    "excess_3y": 180.2,
+    "avg_m12_m24": 105.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870599,7 +870885,20 @@
    "cons_return_2yr": 37.9,
    "path": "staging/retrospective/PYPL/2016-07-01",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.6,
+    "tr_1y": 47.6,
+    "tr_2y": 129.1,
+    "tr_3y": 216.5,
+    "excess_6m": 1.0,
+    "excess_1y": 30.3,
+    "excess_2y": 95.3,
+    "excess_3y": 168.5,
+    "avg_m12_m24": 100.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870618,7 +870917,20 @@
    "cons_return_2yr": 34.2,
    "path": "staging/retrospective/PYPL/2016-07-08",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.9,
+    "tr_1y": 44.5,
+    "tr_2y": 130.0,
+    "tr_3y": 213.0,
+    "excess_6m": 3.0,
+    "excess_1y": 28.4,
+    "excess_2y": 96.0,
+    "excess_3y": 166.4,
+    "avg_m12_m24": 96.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870637,7 +870949,20 @@
    "cons_return_2yr": 28.3,
    "path": "staging/retrospective/PYPL/2016-07-15",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.4,
+    "tr_1y": 46.2,
+    "tr_2y": 125.1,
+    "tr_3y": 209.3,
+    "excess_6m": 0.1,
+    "excess_1y": 30.3,
+    "excess_2y": 91.1,
+    "excess_3y": 163.0,
+    "avg_m12_m24": 89.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870656,7 +870981,20 @@
    "cons_return_2yr": 42.3,
    "path": "staging/retrospective/PYPL/2016-07-22",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.4,
+    "tr_1y": 56.8,
+    "tr_2y": 133.8,
+    "tr_3y": 217.2,
+    "excess_6m": 5.9,
+    "excess_1y": 41.0,
+    "excess_2y": 100.6,
+    "excess_3y": 173.2,
+    "avg_m12_m24": 99.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870675,7 +871013,20 @@
    "cons_return_2yr": 43.0,
    "path": "staging/retrospective/PYPL/2016-07-29",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.1,
+    "tr_1y": 59.0,
+    "tr_2y": 129.5,
+    "tr_3y": 199.3,
+    "excess_6m": 1.6,
+    "excess_1y": 43.1,
+    "excess_2y": 95.5,
+    "excess_3y": 153.5,
+    "avg_m12_m24": 101.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870694,7 +871045,20 @@
    "cons_return_2yr": 39.8,
    "path": "staging/retrospective/PYPL/2016-08-05",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.9,
+    "tr_1y": 54.5,
+    "tr_2y": 123.6,
+    "tr_3y": 171.9,
+    "excess_6m": -2.3,
+    "excess_1y": 39.0,
+    "excess_2y": 89.2,
+    "excess_3y": 135.0,
+    "avg_m12_m24": 98.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870713,7 +871077,20 @@
    "cons_return_2yr": 38.3,
    "path": "staging/retrospective/PYPL/2016-08-12",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.4,
+    "tr_1y": 50.7,
+    "tr_2y": 125.9,
+    "tr_3y": 166.7,
+    "excess_6m": -1.7,
+    "excess_1y": 36.9,
+    "excess_2y": 92.0,
+    "excess_3y": 128.0,
+    "avg_m12_m24": 97.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870732,7 +871109,20 @@
    "cons_return_2yr": 39.8,
    "path": "staging/retrospective/PYPL/2016-08-19",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.2,
+    "tr_1y": 56.1,
+    "tr_2y": 124.3,
+    "tr_3y": 182.7,
+    "excess_6m": 1.5,
+    "excess_1y": 42.9,
+    "excess_2y": 89.5,
+    "excess_3y": 142.1,
+    "avg_m12_m24": 101.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870751,7 +871141,20 @@
    "cons_return_2yr": 41.5,
    "path": "staging/retrospective/PYPL/2016-08-26",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.4,
+    "tr_1y": 59.3,
+    "tr_2y": 139.3,
+    "tr_3y": 185.9,
+    "excess_6m": 4.3,
+    "excess_1y": 44.6,
+    "excess_2y": 102.6,
+    "excess_3y": 146.5,
+    "avg_m12_m24": 105.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870770,7 +871173,20 @@
    "cons_return_2yr": 43.7,
    "path": "staging/retrospective/PYPL/2016-09-02",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.4,
+    "tr_1y": 65.8,
+    "tr_2y": 149.1,
+    "tr_3y": 194.2,
+    "excess_6m": 5.2,
+    "excess_1y": 50.2,
+    "excess_2y": 111.7,
+    "excess_3y": 153.4,
+    "avg_m12_m24": 109.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870789,7 +871205,20 @@
    "cons_return_2yr": 40.1,
    "path": "staging/retrospective/PYPL/2016-09-09",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.9,
+    "tr_1y": 60.8,
+    "tr_2y": 133.7,
+    "tr_3y": 177.4,
+    "excess_6m": 0.7,
+    "excess_1y": 43.0,
+    "excess_2y": 94.3,
+    "excess_3y": 130.5,
+    "avg_m12_m24": 105.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870808,7 +871237,20 @@
    "cons_return_2yr": 30.9,
    "path": "staging/retrospective/PYPL/2016-09-16",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.2,
+    "tr_1y": 53.6,
+    "tr_2y": 123.0,
+    "tr_3y": 161.7,
+    "excess_6m": -8.2,
+    "excess_1y": 34.5,
+    "excess_2y": 82.7,
+    "excess_3y": 114.5,
+    "avg_m12_m24": 93.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870827,7 +871269,20 @@
    "cons_return_2yr": 32.9,
    "path": "staging/retrospective/PYPL/2016-09-23",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.7,
+    "tr_1y": 62.4,
+    "tr_2y": 126.2,
+    "tr_3y": 162.3,
+    "excess_6m": -1.8,
+    "excess_1y": 44.7,
+    "excess_2y": 86.4,
+    "excess_3y": 117.2,
+    "avg_m12_m24": 98.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870846,7 +871301,20 @@
    "cons_return_2yr": 30.0,
    "path": "staging/retrospective/PYPL/2016-09-30",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.3,
+    "tr_1y": 56.3,
+    "tr_2y": 114.4,
+    "tr_3y": 152.8,
+    "excess_6m": -4.1,
+    "excess_1y": 37.9,
+    "excess_2y": 75.5,
+    "excess_3y": 108.6,
+    "avg_m12_m24": 94.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870865,7 +871333,20 @@
    "cons_return_2yr": 33.5,
    "path": "staging/retrospective/PYPL/2016-10-07",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.9,
+    "tr_1y": 65.6,
+    "tr_2y": 108.6,
+    "tr_3y": 154.8,
+    "excess_6m": -2.5,
+    "excess_1y": 45.1,
+    "excess_2y": 70.2,
+    "excess_3y": 111.4,
+    "avg_m12_m24": 101.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870884,7 +871365,20 @@
    "cons_return_2yr": 35.7,
    "path": "staging/retrospective/PYPL/2016-10-14",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.4,
+    "tr_1y": 75.0,
+    "tr_2y": 101.4,
+    "tr_3y": 159.3,
+    "excess_6m": -1.8,
+    "excess_1y": 53.1,
+    "excess_2y": 67.3,
+    "excess_3y": 113.3,
+    "avg_m12_m24": 105.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -870903,7 +871397,20 @@
    "cons_return_2yr": 17.1,
    "path": "staging/retrospective/PYPL/2016-10-21",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.8,
+    "tr_1y": 60.7,
+    "tr_2y": 92.0,
+    "tr_3y": 129.8,
+    "excess_6m": -11.5,
+    "excess_1y": 38.4,
+    "excess_2y": 58.3,
+    "excess_3y": 82.4,
+    "avg_m12_m24": 82.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -870922,7 +871429,20 @@
    "cons_return_2yr": 23.8,
    "path": "staging/retrospective/PYPL/2016-10-28",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.3,
+    "tr_1y": 70.2,
+    "tr_2y": 99.6,
+    "tr_3y": 155.3,
+    "excess_6m": 1.1,
+    "excess_1y": 46.7,
+    "excess_2y": 70.2,
+    "excess_3y": 105.4,
+    "avg_m12_m24": 94.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -870941,7 +871461,20 @@
    "cons_return_2yr": 26.4,
    "path": "staging/retrospective/PYPL/2016-11-04",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.6,
+    "tr_1y": 79.4,
+    "tr_2y": 104.2,
+    "tr_3y": 151.4,
+    "excess_6m": 4.0,
+    "excess_1y": 53.2,
+    "excess_2y": 69.1,
+    "excess_3y": 96.7,
+    "avg_m12_m24": 98.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -870960,7 +871493,20 @@
    "cons_return_2yr": 29.0,
    "path": "staging/retrospective/PYPL/2016-11-11",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.0,
+    "tr_1y": 84.6,
+    "tr_2y": 116.5,
+    "tr_3y": 156.2,
+    "excess_6m": 12.3,
+    "excess_1y": 63.1,
+    "excess_2y": 83.6,
+    "excess_3y": 106.6,
+    "avg_m12_m24": 103.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -870979,7 +871525,20 @@
    "cons_return_2yr": 29.0,
    "path": "staging/retrospective/PYPL/2016-11-18",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.5,
+    "tr_1y": 90.6,
+    "tr_2y": 112.2,
+    "tr_3y": 158.6,
+    "excess_6m": 13.1,
+    "excess_1y": 70.4,
+    "excess_2y": 82.5,
+    "excess_3y": 108.8,
+    "avg_m12_m24": 103.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -870998,7 +871557,20 @@
    "cons_return_2yr": 28.4,
    "path": "staging/retrospective/PYPL/2016-11-25",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.5,
+    "tr_1y": 95.2,
+    "tr_2y": 93.6,
+    "tr_3y": 159.4,
+    "excess_6m": 16.3,
+    "excess_1y": 75.5,
+    "excess_2y": 70.4,
+    "excess_3y": 111.1,
+    "avg_m12_m24": 102.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871017,7 +871589,20 @@
    "cons_return_2yr": 33.9,
    "path": "staging/retrospective/PYPL/2016-12-02",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.6,
+    "tr_1y": 95.0,
+    "tr_2y": 122.2,
+    "tr_3y": 175.0,
+    "excess_6m": 26.4,
+    "excess_1y": 72.4,
+    "excess_2y": 92.3,
+    "excess_3y": 126.2,
+    "avg_m12_m24": 111.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871036,7 +871621,20 @@
    "cons_return_2yr": 30.4,
    "path": "staging/retrospective/PYPL/2016-12-09",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.7,
+    "tr_1y": 83.9,
+    "tr_2y": 108.8,
+    "tr_3y": 161.7,
+    "excess_6m": 26.2,
+    "excess_1y": 64.6,
+    "excess_2y": 88.1,
+    "excess_3y": 116.4,
+    "avg_m12_m24": 107.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871055,7 +871653,20 @@
    "cons_return_2yr": 31.5,
    "path": "staging/retrospective/PYPL/2016-12-16",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.8,
+    "tr_1y": 92.4,
+    "tr_2y": 118.5,
+    "tr_3y": 178.7,
+    "excess_6m": 23.0,
+    "excess_1y": 71.8,
+    "excess_2y": 99.0,
+    "excess_3y": 130.5,
+    "avg_m12_m24": 109.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871074,7 +871685,20 @@
    "cons_return_2yr": 30.6,
    "path": "staging/retrospective/PYPL/2016-12-23",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.3,
+    "tr_1y": 86.7,
+    "tr_2y": 97.4,
+    "tr_3y": 174.4,
+    "excess_6m": 28.6,
+    "excess_1y": 66.0,
+    "excess_2y": 86.4,
+    "excess_3y": 125.2,
+    "avg_m12_m24": 108.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871093,7 +871717,20 @@
    "cons_return_2yr": 31.0,
    "path": "staging/retrospective/PYPL/2016-12-30",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.0,
+    "tr_1y": 86.5,
+    "tr_2y": 110.9,
+    "tr_3y": 173.5,
+    "excess_6m": 26.8,
+    "excess_1y": 65.0,
+    "excess_2y": 95.7,
+    "excess_3y": 123.0,
+    "avg_m12_m24": 109.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871112,7 +871749,20 @@
    "cons_return_2yr": 24.7,
    "path": "staging/retrospective/PYPL/2017-01-06",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.0,
+    "tr_1y": 89.9,
+    "tr_2y": 108.1,
+    "tr_3y": 165.8,
+    "excess_6m": 22.2,
+    "excess_1y": 67.4,
+    "excess_2y": 92.7,
+    "excess_3y": 116.5,
+    "avg_m12_m24": 99.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871131,7 +871781,20 @@
    "cons_return_2yr": 24.3,
    "path": "staging/retrospective/PYPL/2017-01-13",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.2,
+    "tr_1y": 93.6,
+    "tr_2y": 117.9,
+    "tr_3y": 177.1,
+    "excess_6m": 30.6,
+    "excess_1y": 69.1,
+    "excess_2y": 99.5,
+    "excess_3y": 125.8,
+    "avg_m12_m24": 99.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871150,7 +871813,20 @@
    "cons_return_2yr": 24.0,
    "path": "staging/retrospective/PYPL/2017-01-20",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 41.7,
+    "tr_1y": 101.1,
+    "tr_2y": 118.6,
+    "tr_3y": 178.3,
+    "excess_6m": 31.8,
+    "excess_1y": 75.3,
+    "excess_2y": 96.7,
+    "excess_3y": 125.1,
+    "avg_m12_m24": 99.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871169,7 +871845,20 @@
    "cons_return_2yr": 45.7,
    "path": "staging/retrospective/PYPL/2017-01-27",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 49.4,
+    "tr_1y": 112.2,
+    "tr_2y": 134.1,
+    "tr_3y": 186.2,
+    "excess_6m": 40.4,
+    "excess_1y": 84.9,
+    "excess_2y": 113.7,
+    "excess_3y": 138.1,
+    "avg_m12_m24": 106.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871188,7 +871877,20 @@
    "cons_return_2yr": 48.2,
    "path": "staging/retrospective/PYPL/2017-02-03",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 47.6,
+    "tr_1y": 93.4,
+    "tr_2y": 127.4,
+    "tr_3y": 194.3,
+    "excess_6m": 38.9,
+    "excess_1y": 71.2,
+    "excess_2y": 105.3,
+    "excess_3y": 146.2,
+    "avg_m12_m24": 110.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871207,7 +871909,20 @@
    "cons_return_2yr": 44.6,
    "path": "staging/retrospective/PYPL/2017-02-10",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 43.0,
+    "tr_1y": 84.2,
+    "tr_2y": 126.4,
+    "tr_3y": 195.9,
+    "excess_6m": 36.7,
+    "excess_1y": 69.2,
+    "excess_2y": 105.3,
+    "excess_3y": 144.6,
+    "avg_m12_m24": 106.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871226,7 +871941,20 @@
    "cons_return_2yr": 35.8,
    "path": "staging/retrospective/PYPL/2017-02-17",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 41.3,
+    "tr_1y": 86.8,
+    "tr_2y": 126.2,
+    "tr_3y": 193.1,
+    "excess_6m": 37.0,
+    "excess_1y": 68.6,
+    "excess_2y": 104.0,
+    "excess_3y": 142.9,
+    "avg_m12_m24": 100.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871245,7 +871973,20 @@
    "cons_return_2yr": 32.3,
    "path": "staging/retrospective/PYPL/2017-02-24",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.3,
+    "tr_1y": 85.0,
+    "tr_2y": 122.8,
+    "tr_3y": 170.4,
+    "excess_6m": 35.3,
+    "excess_1y": 67.0,
+    "excess_2y": 100.8,
+    "excess_3y": 127.6,
+    "avg_m12_m24": 95.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871264,7 +872005,20 @@
    "cons_return_2yr": 32.4,
    "path": "staging/retrospective/PYPL/2017-03-03",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 42.8,
+    "tr_1y": 83.3,
+    "tr_2y": 129.6,
+    "tr_3y": 155.1,
+    "excess_6m": 38.0,
+    "excess_1y": 68.4,
+    "excess_2y": 107.8,
+    "excess_3y": 122.6,
+    "avg_m12_m24": 96.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871283,7 +872037,20 @@
    "cons_return_2yr": 32.5,
    "path": "staging/retrospective/PYPL/2017-03-10",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 42.2,
+    "tr_1y": 87.7,
+    "tr_2y": 122.6,
+    "tr_3y": 155.3,
+    "excess_6m": 37.5,
+    "excess_1y": 68.4,
+    "excess_2y": 103.0,
+    "excess_3y": 127.4,
+    "avg_m12_m24": 97.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871302,7 +872069,20 @@
    "cons_return_2yr": 32.2,
    "path": "staging/retrospective/PYPL/2017-03-17",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 45.1,
+    "tr_1y": 90.7,
+    "tr_2y": 133.8,
+    "tr_3y": 127.2,
+    "excess_6m": 38.9,
+    "excess_1y": 73.0,
+    "excess_2y": 110.9,
+    "excess_3y": 114.4,
+    "avg_m12_m24": 98.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871321,7 +872101,20 @@
    "cons_return_2yr": 32.1,
    "path": "staging/retrospective/PYPL/2017-03-24",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 50.9,
+    "tr_1y": 77.2,
+    "tr_2y": 134.8,
+    "tr_3y": 125.6,
+    "excess_6m": 43.2,
+    "excess_1y": 64.8,
+    "excess_2y": 111.1,
+    "excess_3y": 114.8,
+    "avg_m12_m24": 99.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871340,7 +872133,20 @@
    "cons_return_2yr": 32.4,
    "path": "staging/retrospective/PYPL/2017-03-31",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 48.8,
+    "tr_1y": 76.4,
+    "tr_2y": 141.4,
+    "tr_3y": 125.5,
+    "excess_6m": 41.2,
+    "excess_1y": 62.7,
+    "excess_2y": 117.3,
+    "excess_3y": 107.8,
+    "avg_m12_m24": 100.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871359,7 +872165,20 @@
    "cons_return_2yr": 32.4,
    "path": "staging/retrospective/PYPL/2017-04-07",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 53.5,
+    "tr_1y": 71.6,
+    "tr_2y": 145.7,
+    "tr_3y": 133.0,
+    "excess_6m": 44.3,
+    "excess_1y": 59.1,
+    "excess_2y": 118.7,
+    "excess_3y": 113.5,
+    "avg_m12_m24": 102.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871378,7 +872197,20 @@
    "cons_return_2yr": 33.9,
    "path": "staging/retrospective/PYPL/2017-04-13",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 61.4,
+    "tr_1y": 81.6,
+    "tr_2y": 154.9,
+    "tr_3y": 149.1,
+    "excess_6m": 50.7,
+    "excess_1y": 65.5,
+    "excess_2y": 125.8,
+    "excess_3y": 123.7,
+    "avg_m12_m24": 105.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "PYPL",
@@ -871397,7 +872229,20 @@
    "cons_return_2yr": 30.0,
    "path": "staging/retrospective/PYPL/2017-04-21",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 62.0,
+    "tr_1y": 79.7,
+    "tr_2y": 145.1,
+    "tr_3y": 145.5,
+    "excess_6m": 51.4,
+    "excess_1y": 64.0,
+    "excess_2y": 117.1,
+    "excess_3y": 122.3,
+    "avg_m12_m24": 101.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871416,7 +872261,20 @@
    "cons_return_2yr": 23.3,
    "path": "staging/retrospective/PYPL/2017-04-28",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 48.9,
+    "tr_1y": 55.3,
+    "tr_2y": 131.7,
+    "tr_3y": 143.4,
+    "excess_6m": 39.6,
+    "excess_1y": 41.3,
+    "excess_2y": 104.2,
+    "excess_3y": 116.7,
+    "avg_m12_m24": 85.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871435,7 +872293,20 @@
    "cons_return_2yr": 19.4,
    "path": "staging/retrospective/PYPL/2017-05-05",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 48.9,
+    "tr_1y": 50.1,
+    "tr_2y": 127.1,
+    "tr_3y": 154.4,
+    "excess_6m": 40.0,
+    "excess_1y": 37.1,
+    "excess_2y": 100.2,
+    "excess_3y": 128.4,
+    "avg_m12_m24": 81.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871454,7 +872325,20 @@
    "cons_return_2yr": 19.2,
    "path": "staging/retrospective/PYPL/2017-05-12",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 49.9,
+    "tr_1y": 60.4,
+    "tr_2y": 123.6,
+    "tr_3y": 185.7,
+    "excess_6m": 40.9,
+    "excess_1y": 44.2,
+    "excess_2y": 98.9,
+    "excess_3y": 159.1,
+    "avg_m12_m24": 82.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871473,7 +872357,20 @@
    "cons_return_2yr": 19.2,
    "path": "staging/retrospective/PYPL/2017-05-19",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 54.6,
+    "tr_1y": 63.6,
+    "tr_2y": 128.4,
+    "tr_3y": 194.4,
+    "excess_6m": 45.4,
+    "excess_1y": 47.7,
+    "excess_2y": 104.2,
+    "excess_3y": 165.2,
+    "avg_m12_m24": 83.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871492,7 +872389,20 @@
    "cons_return_2yr": 15.0,
    "path": "staging/retrospective/PYPL/2017-05-26",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 53.5,
+    "tr_1y": 58.2,
+    "tr_2y": 114.6,
+    "tr_3y": 187.2,
+    "excess_6m": 44.8,
+    "excess_1y": 43.5,
+    "excess_2y": 93.4,
+    "excess_3y": 156.9,
+    "avg_m12_m24": 78.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871511,7 +872421,20 @@
    "cons_return_2yr": 10.0,
    "path": "staging/retrospective/PYPL/2017-06-02",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.7,
+    "tr_1y": 55.5,
+    "tr_2y": 105.1,
+    "tr_3y": 194.3,
+    "excess_6m": 31.4,
+    "excess_1y": 41.5,
+    "excess_2y": 88.2,
+    "excess_3y": 161.6,
+    "avg_m12_m24": 71.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871530,7 +872453,20 @@
    "cons_return_2yr": 10.2,
    "path": "staging/retrospective/PYPL/2017-06-09",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.5,
+    "tr_1y": 57.9,
+    "tr_2y": 113.5,
+    "tr_3y": 193.7,
+    "excess_6m": 26.5,
+    "excess_1y": 41.7,
+    "excess_2y": 91.2,
+    "excess_3y": 155.4,
+    "avg_m12_m24": 72.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871549,7 +872485,20 @@
    "cons_return_2yr": 13.5,
    "path": "staging/retrospective/PYPL/2017-06-16",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 45.9,
+    "tr_1y": 64.6,
+    "tr_2y": 124.1,
+    "tr_3y": 211.0,
+    "excess_6m": 35.0,
+    "excess_1y": 48.3,
+    "excess_2y": 101.2,
+    "excess_3y": 176.0,
+    "avg_m12_m24": 79.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871568,7 +872517,20 @@
    "cons_return_2yr": 8.3,
    "path": "staging/retrospective/PYPL/2017-06-23",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.0,
+    "tr_1y": 56.7,
+    "tr_2y": 113.9,
+    "tr_3y": 218.0,
+    "excess_6m": 24.9,
+    "excess_1y": 41.6,
+    "excess_2y": 88.7,
+    "excess_3y": 183.1,
+    "avg_m12_m24": 72.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871587,7 +872549,20 @@
    "cons_return_2yr": 13.0,
    "path": "staging/retrospective/PYPL/2017-06-30",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.2,
+    "tr_1y": 55.2,
+    "tr_2y": 113.3,
+    "tr_3y": 224.6,
+    "excess_6m": 25.7,
+    "excess_1y": 40.9,
+    "excess_2y": 87.8,
+    "excess_3y": 190.5,
+    "avg_m12_m24": 75.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871606,7 +872581,20 @@
    "cons_return_2yr": 12.4,
    "path": "staging/retrospective/PYPL/2017-07-07",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 45.8,
+    "tr_1y": 59.2,
+    "tr_2y": 117.1,
+    "tr_3y": 228.5,
+    "excess_6m": 31.8,
+    "excess_1y": 43.4,
+    "excess_2y": 89.5,
+    "excess_3y": 192.2,
+    "avg_m12_m24": 75.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871625,7 +872613,20 @@
    "cons_return_2yr": 6.1,
    "path": "staging/retrospective/PYPL/2017-07-14",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.9,
+    "tr_1y": 53.9,
+    "tr_2y": 110.1,
+    "tr_3y": 201.4,
+    "excess_6m": 26.7,
+    "excess_1y": 38.1,
+    "excess_2y": 83.5,
+    "excess_3y": 165.0,
+    "avg_m12_m24": 66.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871644,7 +872645,20 @@
    "cons_return_2yr": 3.4,
    "path": "staging/retrospective/PYPL/2017-07-21",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 42.9,
+    "tr_1y": 49.1,
+    "tr_2y": 102.2,
+    "tr_3y": 199.3,
+    "excess_6m": 28.3,
+    "excess_1y": 33.8,
+    "excess_2y": 77.6,
+    "excess_3y": 161.1,
+    "avg_m12_m24": 63.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871663,7 +872677,20 @@
    "cons_return_2yr": 7.0,
    "path": "staging/retrospective/PYPL/2017-07-28",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 44.3,
+    "tr_1y": 44.4,
+    "tr_2y": 95.1,
+    "tr_3y": 197.8,
+    "excess_6m": 27.2,
+    "excess_1y": 28.4,
+    "excess_2y": 68.6,
+    "excess_3y": 161.2,
+    "avg_m12_m24": 63.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871682,7 +872709,20 @@
    "cons_return_2yr": 7.6,
    "path": "staging/retrospective/PYPL/2017-08-04",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.1,
+    "tr_1y": 44.7,
+    "tr_2y": 81.9,
+    "tr_3y": 235.3,
+    "excess_6m": 17.7,
+    "excess_1y": 28.1,
+    "excess_2y": 59.5,
+    "excess_3y": 195.3,
+    "avg_m12_m24": 65.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871701,7 +872741,20 @@
    "cons_return_2yr": 9.1,
    "path": "staging/retrospective/PYPL/2017-08-11",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.8,
+    "tr_1y": 49.9,
+    "tr_2y": 80.6,
+    "tr_3y": 225.7,
+    "excess_6m": 20.6,
+    "excess_1y": 31.9,
+    "excess_2y": 56.9,
+    "excess_3y": 182.8,
+    "avg_m12_m24": 68.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871720,7 +872773,20 @@
    "cons_return_2yr": 6.6,
    "path": "staging/retrospective/PYPL/2017-08-18",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.8,
+    "tr_1y": 43.8,
+    "tr_2y": 78.6,
+    "tr_3y": 227.3,
+    "excess_6m": 18.3,
+    "excess_1y": 24.3,
+    "excess_2y": 55.3,
+    "excess_3y": 181.2,
+    "avg_m12_m24": 64.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871739,7 +872805,20 @@
    "cons_return_2yr": 5.6,
    "path": "staging/retrospective/PYPL/2017-08-25",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.9,
+    "tr_1y": 50.2,
+    "tr_2y": 76.8,
+    "tr_3y": 236.3,
+    "excess_6m": 19.5,
+    "excess_1y": 30.7,
+    "excess_2y": 56.1,
+    "excess_3y": 189.0,
+    "avg_m12_m24": 63.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871758,7 +872837,20 @@
    "cons_return_2yr": 3.0,
    "path": "staging/retrospective/PYPL/2017-09-01",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.0,
+    "tr_1y": 50.2,
+    "tr_2y": 77.4,
+    "tr_3y": 239.9,
+    "excess_6m": 18.9,
+    "excess_1y": 31.1,
+    "excess_2y": 55.3,
+    "excess_3y": 191.2,
+    "avg_m12_m24": 60.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871777,7 +872869,20 @@
    "cons_return_2yr": 3.6,
    "path": "staging/retrospective/PYPL/2017-09-08",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.7,
+    "tr_1y": 45.3,
+    "tr_2y": 80.0,
+    "tr_3y": 204.2,
+    "excess_6m": 18.4,
+    "excess_1y": 26.7,
+    "excess_2y": 55.0,
+    "excess_3y": 162.5,
+    "avg_m12_m24": 61.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871796,7 +872901,20 @@
    "cons_return_2yr": 1.3,
    "path": "staging/retrospective/PYPL/2017-09-15",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.1,
+    "tr_1y": 45.2,
+    "tr_2y": 71.2,
+    "tr_3y": 197.6,
+    "excess_6m": 21.2,
+    "excess_1y": 27.0,
+    "excess_2y": 46.7,
+    "excess_3y": 155.2,
+    "avg_m12_m24": 58.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871815,7 +872933,20 @@
    "cons_return_2yr": -2.7,
    "path": "staging/retrospective/PYPL/2017-09-22",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.7,
+    "tr_1y": 39.2,
+    "tr_2y": 60.8,
+    "tr_3y": 188.5,
+    "excess_6m": 14.0,
+    "excess_1y": 20.2,
+    "excess_2y": 37.0,
+    "excess_3y": 149.6,
+    "avg_m12_m24": 52.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871834,7 +872965,20 @@
    "cons_return_2yr": -1.1,
    "path": "staging/retrospective/PYPL/2017-09-29",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.5,
+    "tr_1y": 37.2,
+    "tr_2y": 59.6,
+    "tr_3y": 203.8,
+    "excess_6m": 12.8,
+    "excess_1y": 19.5,
+    "excess_2y": 37.9,
+    "excess_3y": 165.0,
+    "avg_m12_m24": 55.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871853,7 +872997,20 @@
    "cons_return_2yr": -4.1,
    "path": "staging/retrospective/PYPL/2017-10-06",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.8,
+    "tr_1y": 25.9,
+    "tr_2y": 55.6,
+    "tr_3y": 190.2,
+    "excess_6m": 8.8,
+    "excess_1y": 10.8,
+    "excess_2y": 35.8,
+    "excess_3y": 152.1,
+    "avg_m12_m24": 51.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871872,7 +873029,20 @@
    "cons_return_2yr": -7.8,
    "path": "staging/retrospective/PYPL/2017-10-13",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.5,
+    "tr_1y": 15.1,
+    "tr_2y": 47.9,
+    "tr_3y": 202.6,
+    "excess_6m": 7.6,
+    "excess_1y": 4.9,
+    "excess_2y": 27.6,
+    "excess_3y": 158.9,
+    "avg_m12_m24": 46.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871891,7 +873061,20 @@
    "cons_return_2yr": -7.0,
    "path": "staging/retrospective/PYPL/2017-10-20",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.9,
+    "tr_1y": 19.5,
+    "tr_2y": 42.6,
+    "tr_3y": 184.6,
+    "excess_6m": 6.3,
+    "excess_1y": 10.1,
+    "excess_2y": 22.6,
+    "excess_3y": 144.7,
+    "avg_m12_m24": 42.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871910,7 +873093,20 @@
    "cons_return_2yr": -7.1,
    "path": "staging/retrospective/PYPL/2017-10-27",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.3,
+    "tr_1y": 17.3,
+    "tr_2y": 50.8,
+    "tr_3y": 182.1,
+    "excess_6m": -0.1,
+    "excess_1y": 12.4,
+    "excess_2y": 29.7,
+    "excess_3y": 144.5,
+    "avg_m12_m24": 42.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871929,7 +873125,20 @@
    "cons_return_2yr": -10.1,
    "path": "staging/retrospective/PYPL/2017-11-03",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.1,
+    "tr_1y": 13.8,
+    "tr_2y": 43.0,
+    "tr_3y": 145.0,
+    "excess_6m": -2.5,
+    "excess_1y": 6.6,
+    "excess_2y": 20.5,
+    "excess_3y": 108.7,
+    "avg_m12_m24": 38.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871948,7 +873157,20 @@
    "cons_return_2yr": -10.8,
    "path": "staging/retrospective/PYPL/2017-11-10",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.0,
+    "tr_1y": 17.3,
+    "tr_2y": 37.1,
+    "tr_3y": 147.8,
+    "excess_6m": 0.7,
+    "excess_1y": 7.7,
+    "excess_2y": 13.3,
+    "excess_3y": 104.4,
+    "avg_m12_m24": 38.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871967,7 +873189,20 @@
    "cons_return_2yr": -13.6,
    "path": "staging/retrospective/PYPL/2017-11-17",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.7,
+    "tr_1y": 11.4,
+    "tr_2y": 36.4,
+    "tr_3y": 151.8,
+    "excess_6m": -2.8,
+    "excess_1y": 3.3,
+    "excess_2y": 11.4,
+    "excess_3y": 105.6,
+    "avg_m12_m24": 34.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -871986,7 +873221,20 @@
    "cons_return_2yr": -16.0,
    "path": "staging/retrospective/PYPL/2017-11-24",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.8,
+    "tr_1y": -0.8,
+    "tr_2y": 29.5,
+    "tr_3y": 162.2,
+    "excess_6m": -1.9,
+    "excess_1y": -3.8,
+    "excess_2y": 6.1,
+    "excess_3y": 116.5,
+    "avg_m12_m24": 30.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -872005,7 +873253,20 @@
    "cons_return_2yr": -12.4,
    "path": "staging/retrospective/PYPL/2017-12-01",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.6,
+    "tr_1y": 14.0,
+    "tr_2y": 43.4,
+    "tr_3y": 187.6,
+    "excess_6m": 6.2,
+    "excess_1y": 7.8,
+    "excess_2y": 20.6,
+    "excess_3y": 143.0,
+    "avg_m12_m24": 37.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -872024,7 +873285,20 @@
    "cons_return_2yr": -9.5,
    "path": "staging/retrospective/PYPL/2017-12-08",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.7,
+    "tr_1y": 13.5,
+    "tr_2y": 43.1,
+    "tr_3y": 197.5,
+    "excess_6m": 10.0,
+    "excess_1y": 12.4,
+    "excess_2y": 20.6,
+    "excess_3y": 152.0,
+    "avg_m12_m24": 42.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -872043,7 +873317,20 @@
    "cons_return_2yr": -12.8,
    "path": "staging/retrospective/PYPL/2017-12-15",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.8,
+    "tr_1y": 13.6,
+    "tr_2y": 42.3,
+    "tr_3y": 192.9,
+    "excess_6m": 7.9,
+    "excess_1y": 14.5,
+    "excess_2y": 19.8,
+    "excess_3y": 148.7,
+    "avg_m12_m24": 37.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -872062,7 +873349,20 @@
    "cons_return_2yr": -10.7,
    "path": "staging/retrospective/PYPL/2017-12-22",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.2,
+    "tr_1y": 5.8,
+    "tr_2y": 47.2,
+    "tr_3y": 229.5,
+    "excess_6m": 11.6,
+    "excess_1y": 13.9,
+    "excess_2y": 23.3,
+    "excess_3y": 186.1,
+    "avg_m12_m24": 41.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "PYPL",
@@ -872081,7 +873381,20 @@
    "cons_return_2yr": -10.4,
    "path": "staging/retrospective/PYPL/2017-12-29",
    "generated": "2026-11-30",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.1,
+    "tr_1y": 13.1,
+    "tr_2y": 48.6,
+    "tr_3y": 213.8,
+    "excess_6m": 10.6,
+    "excess_1y": 18.3,
+    "excess_2y": 23.6,
+    "excess_3y": 168.5,
+    "avg_m12_m24": 42.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "RCL",
