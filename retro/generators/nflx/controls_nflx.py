@@ -32,7 +32,7 @@ ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
-engine = open(B.ENGINE, encoding="utf-8").read()
+engine = open(B.ENGINE, encoding="utf-8").read()     # (build_nflx.py reads ENGINE2 itself for a print with an n/r signal)
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
 dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
 tmp = tempfile.mkdtemp()
@@ -51,6 +51,8 @@ def build_all(f):
 def bump_print(p):
     r = p["raw"]
     r["sales_k"] = round(r["sales_k"] * 1.1, 3)
+    if "cost_of_revenues_k" in r:      # (NFLX 2010-2013) gross profit is revenues less cost of revenues
+        r["gross_profit_k"] = r["sales_k"] - r["cost_of_revenues_k"]
     r1 = lambda x: round(x + 0.0, 1)
     pct = lambda x, y: (y / x - 1) * 100
     gm, gm0 = r["gross_profit_k"] / r["sales_k"] * 100, r["gross_profit_prior_k"] / r["sales_prior_k"] * 100
@@ -58,6 +60,10 @@ def bump_print(p):
     p.update(sales_b=round(r["sales_k"] / 1e6, 4), sales_pct=r1(pct(r["sales_prior_k"], r["sales_k"])),
              seq_pct=r1(pct(r["sales_prev_q_k"], r["sales_k"])), gross_margin=round(gm + 0.0, 2), gross_margin_bp=r1((gm - gm0) * 100),
              op_margin=round(om + 0.0, 2), op_margin_bp=r1((om - om0) * 100))
+    if p.get("restated"):        # (NFLX 2010-2013) the restated operating margin on the bumped revenues
+        rs = p["restated"]
+        om = rs["raw"]["op_income_k"] / r["sales_k"] * 100
+        rs.update(op_margin=round(om + 0.0, 2), op_margin_bp=r1((om - om0) * 100))
 
 
 inside = lambda x: a.frm <= x["published"] <= a.to
@@ -85,6 +91,21 @@ for i, g in enumerate(facts0["guides"]):
             gg["level_m"] = [round(x * 1.05, 3) for x in gg["level_m"]]
             gg["yoy_pct"] = [round((x / gg["prior_sales_m"] - 1) * 100 + 0.0, 1) for x in gg["level_m"]]
         cs.append((f"{g['quarter']} revenue guide of {g['published']} ({g['doc']}), +5%", g["published"], bump_q))
+    if inside(g) and g.get("op_margin_guide") is not None:      # (NFLX 2010-2013) the FY2010 operating margin target
+        cs.append((f"FY{g['fy']} margin target of {g['published']} ({g['doc']}), +1pp", g["published"],
+                   lambda f, i=i: f["guides"][i].update(op_margin_guide=f["guides"][i]["op_margin_guide"] + 1.0)))
+    if inside(g) and g.get("segments_only"):                     # (NFLX 2010-2013) the letters' segment-only quarter guides
+        cs.append((f"{g['quarter']} segment guide of {g['published']} ({g['doc']}), text changed", g["published"],
+                   lambda f, i=i: f["guides"][i].update(quote="CONTROL")))
+for i, p in enumerate(facts0["prints"]):                      # (NFLX 2010-2013) a print's restatement by a later filing
+    r = p.get("restated")
+    if r and a.frm <= r["published"] <= a.to:
+        cs.append((f"{p['quarter']} restatement of {r['published']}, EPS +$0.10", r["published"],
+                   lambda f, i=i: f["prints"][i]["restated"].update(eps_q=round(f["prints"][i]["restated"]["eps_q"] + 0.10, 2))))
+for i, x in enumerate(facts0.get("guidance_policy", [])):
+    if inside(x):
+        cs.append((f"guidance policy of {x['published']}, text changed", x["published"],
+                   lambda f, i=i: f["guidance_policy"][i].update(quote="CONTROL")))
 for i, d in enumerate(facts0.get("debt", [])):
     if inside(d):
         cs.append((f"debt note of {d['published']}, text changed", d["published"], lambda f, i=i: f["debt"][i].update(note="CONTROL")))

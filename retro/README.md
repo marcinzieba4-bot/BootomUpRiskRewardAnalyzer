@@ -37225,6 +37225,184 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/NFLX/FINDINGS.md`: hypotheses, never inputs.
 
+### NFLX 2010-2013: the FY2009-FY2012 vintages, letters with segment guides only, churn and SAC end, the Q4 2011 restatement, CLOUD out of scope
+
+209 weekly dates, 2010-01-08 to 2013-12-31, on the same method (r2), builder and rule-T thresholds. The owner asked for 2010-2013 ("find
+newest code. do retrospective analysis for NFLX, 2010-2013. same rules as before"); the code is the branch
+`claude/determined-ramanujan-cxdmz3` at 7157102b (NFLX 2008-2009 merged, with PYPL and the 46 tickers before it), as the coordinating
+session named it; nothing else was merged in. WFC, PYPL, AXP and META were built in other sessions at the same time; this section touches
+none of them. The fact sheet only gains facts: `gen_nflx_1013.py` appends to the 2008-2009 sheet that `gen_nflx.py` regenerates byte for
+byte, and asserts every earlier source, print, guide, vintage, split, debt fact and the rule-T block unchanged; the 105 earlier models
+rebuild byte for byte after the builder changes below.
+
+```bash
+python3 retro/tools/edgar.py fetch 1065280 <dir> --from 2002-01-01 --to 2014-02-05 --forms 8-K 8-K/A 10-K 10-Q 424B4
+python3 -I retro/generators/nflx/gen_nflx.py --filings <dir>                  # the 2008-2009 sheet (byte for byte)
+python3 -I retro/generators/nflx/gen_nflx_1013.py --filings <dir>             # appends 2010-2013 -> retro/facts/NFLX.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_nflx_1013.json             # 568/568
+python3 retro/build_nflx.py --weekly 2010-01-04 2013-12-31                   # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/NFLX/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/nflx/controls_nflx.py --from 2010-01-01 --to 2014-01-01 --start 2010-01-04 --end 2013-12-31
+python3 retro/generators/nflx/sens_nflx_1013.py <scratch>
+```
+
+**A full-data batch.** On 2026-11-30 `www.sec.gov` served every filing document to `edgar.py`'s plain client name (no contact address),
+and `data.sec.gov` the submissions index; EDGAR full-text search answered inconsistently and was not used (no anachronism term added).
+
+Read, by the session's model directly with no delegated transcription: the 16 earnings 8-Ks of Q4 2009 to Q3 2013 (exhibit 99.1: the
+releases to Q3 2010, then the letters to shareholders from Q4 2010, with their statements of operations, balance sheets, cash flows, other
+data, segment information and business outlooks; exhibit 99.2, management's commentary, of Q4 2009 to Q3 2010); the 8-K of 2011-09-15
+(Item 2.02, a letter); the FY2009-FY2012 10-Ks (Items 1, 1A, 5, 6, 7 and 8 searched for the history, the 'why', any cyclical, cloud or
+dividend wording and the repurchase programs; the FY2011 10-K's quarterly data); the 8-Ks of 2011-11-21, 2011-11-22 and 2011-11-28 (the
+convertible notes and the share offering), 2012-02-10 (the FY2011 update), 2012-11-05 (the rights plan), 2012-12-06 and 2013-04-10 (the
+Wells Notice and its close), 2013-01-29 (two: the 2021 notes' offering memorandum excerpt, read for guides, and the pricing releases),
+2013-02-01 (the 2021 notes), 2013-04-23 (the conversion) and 2013-12-30 (the rights plan's end); the other 8-Ks of 2010-2013 by their items
+(officers, directors, votes, the auditor change of 2012-03-23 and its 8-K/A). **Not read:** the 10-Qs beyond their listing (the releases
+and letters carry every figure the models use), the proxy statements, the calls and interviews, the blog and the investor pages the
+letters cite (none filed), and every filing after 2013-12-31 but the listing. The 26 sources are `NF24`-`NF49`; the batch adds 568
+checklist strings (911 with the 343 of 2008-2009), each found word for word in its own filing.
+
+Decided on 2026-11-30, in a new session that did not open the 2008-2009 outcomes, `SERIES.md` or `FINDINGS.md`, before any 2010-2013
+outcome was computed:
+
+- **Release timing.** Every earnings 8-K of Q4 2009 to Q3 2013 was accepted after the close (16:03-17:01 ET), so each print is dated the
+  next trading day (none on a Friday) and the week's date is the trading day after it (the 2008-2009 calendar): 2010-01-28, 2010-04-22,
+  2010-07-22, 2010-10-21, 2011-01-27, 2011-04-26, 2011-07-26, 2011-10-25, 2012-01-26, 2012-04-24, 2012-07-25, 2012-10-24, 2013-01-24,
+  2013-04-23, 2013-07-23 and 2013-10-22. The 10-Ks: FY2009 and FY2010 accepted during the session (2010-02-22, 2011-02-18), FY2011 after the
+  close on Friday 2012-02-10 (dated 2012-02-13), FY2012 on 2013-01-31 at 21:43 ET (dated 2013-02-01). A Q4 print's twelve-month columns
+  extend the history until the 10-K (`fy_actual`): FY2009 on 2010-01-29 to 2010-02-19, FY2010 on 2011-01-28 to 2011-02-11, FY2011 ($4.26)
+  on 2012-01-27 to 2012-02-10, FY2012 on 2013-01-25.
+- **History: four more vintages,** each year from the latest filing that reports it (GAAP diluted EPS, revenues and diluted shares from
+  Item 6; margins and the tax rate from the statements): FY09 $1.98, FY10 $2.96, FY11 $4.16, FY12 $0.29. The five-year tables stop
+  reaching 2006 and 2007, which keep the latest earlier vintage's figures. FY2005 stays excluded with the years before it, so the window
+  still starts on 2006-01-01 (4.0 to 7.8 years). No year is near the one-off tests: FY2011's $9.0 million settlement and $9.5 million of
+  termination benefits are small against its $359.5M of pre-tax income, and FY2012 has no listed item. The releases' non-GAAP net income to
+  Q3 2010 excludes stock-based compensation, which recurs, and the letters from Q4 2010 print no non-GAAP EPS, so GAAP stands throughout.
+- **The Q4 2011 restatement.** The FY2011 10-K expenses a $9.0 million legal settlement agreed after the Q4 2011 letter ("This mediation
+  resulted in a settlement of the matter which includes payment of $9.0 million recognized as an expense in the Consolidated Statement of
+  Operations for the year ended December 31, 2011", the 8-K of 2012-02-10). FY2011 is the letter's $4.26 until the 10-K, then $4.16; the Q4
+  2011 print takes the 10-K's figures from 2012-02-13 (`restated`, the JPM and SCHW encoding, new in `build_nflx.py`): diluted EPS $0.64
+  from the 10-K's quarterly data, operating and pre-tax income as the 10-K's year less the Q3 2011 letter's nine months (the NEM and OKE
+  `source_10k` reading), so the operating margin change moves from -507bp to -610bp. Later letters print the quarter as restated.
+- **Current-FY EPS.** FY2010: the midpoint of each release's fiscal-year GAAP EPS range ($2.28-2.50, $2.41-2.63, $2.58-2.86, $2.68-2.83;
+  $2.39 to $2.755). From the Q4 2010 letter Netflix gives no fiscal-year range ("Our business is so dynamic that we will be doing less
+  calendar year guidance than in the past.", quoted in the guide line), only the next quarter's consolidated net income and EPS (display
+  only, as in 2008-2009), so the last full year's EPS stands (the rollover rule): FY10's $2.96 through 2011, FY11's $4.26 then $4.16
+  through 2012, FY12's $0.29 from 2013-01-25. The Q4 2011 letter's "As a result, we expect modest quarterly losses, as well as losses for the
+  calendar year." is words with no figure, so no field (and a guided loss would have no P/E either, the LLY 2008 and CRM rule).
+- **Forward revenue growth.** To the Q3 2010 release, the next-quarter revenue guide in dollars against the year-ago quarter, as before
+  (Q1 2010 +24.3% to +25.9%, Q2 +26.6% to +28.5%, Q3 +29.0% to +30.9%, Q4 +31.8% to +34.5%). From the Q4 2010 letter the next quarter is
+  guided by segment only (domestic and international, then domestic streaming, international streaming and domestic DVD; from the Q1 2013
+  letter the DVD segment's contribution profit only): no consolidated revenue range is stated and none is derived (the MSFT segment rule),
+  so BASE is the latest quarter's revenue growth (the UNP rule), +34.1% (Q4 2010) to +8.0% (Q4 2012) and +22.2% (Q3 2013). Each date's
+  guide line quotes the segment ranges, the quarter's EPS range and the letter's segment margin targets. The 8-K of 2011-09-15 (before the
+  open) lowers the domestic subscriber estimate in a graphic and says "Our financial guidance for the quarter is unchanged": words, no field.
+- **The FY2010 operating margin target is a guided step.** Management's commentary, a filed exhibit 99.2 of the Q4 2009 and Q1 2010
+  earnings 8-Ks: "We plan to manage the business to an annual operating margin of approximately 11% for the calendar year 2010." Method
+  r2's guided step from FY2009's 11.49% (-49bp; the UPS 2018-2021 target rule) on the 52 dates of 2010-01-29 to 2011-01-21. The letters'
+  later targets are a segment's (a domestic operating margin "of approximately 14%" in 2011, a domestic streaming contribution margin
+  improving "about 400 basis points" a year in 2013): components, no step (the segment rule), quoted.
+- **Signals: as published, n/r where the company stops publishing them.** Subscribers are the consolidated count at the quarter end (the
+  other data to Q4 2010, the segment information's consolidated total in 2011, its "Total unique subscribers" from Q4 2011 to Q3 2012);
+  from Q4 2012 the segment information gives each segment's members, and a domestic member of both plans is in two of them, so no total
+  is stated and none is derived: n/r on the 50 dates from 2013-01-25. Churn and subscriber acquisition cost are consolidated to Q4 2010
+  and the domestic figures in 2011 ("For 2011, we’ll continue to report on them for our domestic business.", the Q4 2010 letter), each
+  against the year-ago quarter's figure in the same table (the NEM `oz_basis` and HON successor readings); from Q1 2012 ("in 2012, we will
+  cease providing gross subscriber additions, subscriber acquisition costs, and churn") they are n/r. A signal that is n/r scores BASE and
+  prints n/r through `nflx2_engine.py.tmpl`, the None-tolerant copy (the BKR, SPGI and SCHW encoding), on the 89 dates from 2012-04-25. The
+  gross margin from Q4 2012 is revenues less cost of revenues (the statement drops its gross profit row; the same definition, asserted).
+- **No dividend; the balance text.** Each 10-K: "We have not declared or paid any cash dividends, and we have no present intention of
+  paying any cash dividends in the foreseeable future." The repurchase programs are text (the 2009 and 2010 $300 million plans, expired
+  2012-12-31 with $41.0 million unused). The debt notes: from 2011-11-29 the $200 million of 8.50% Senior Notes due 2017 and the $200
+  million of Zero Coupon Senior Convertible Notes due 2018 (Technology Crossover Ventures), beside the 2,857,143-share offering; from
+  2013-02-04 the $500 million of 5.375% Senior Notes due 2021 with the 2017 notes called and discharged; from 2013-04-24 the convertible notes converted
+  into about 2.3 million shares. The shares issued are in the diluted counts as published. The rights plan (2012-11-02 to 2013-12-30) is a
+  dividend of rights, not cash: text only, unencoded.
+- **No split or distribution** in Yahoo's series between 2010 and 2013 (the 2015 and 2025 splits follow every date, x70 as before).
+- **Durability: DURABLE, risk 2** (no 10-K of FY2009-FY2012 contains "cyclical"; asserted). The "why" quotes each 10-K's opening, its
+  "intensely competitive and subject to rapid change" market and its new-technologies sentence. **CLOUD** (live 2012-10-30, scoped to
+  "public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing") is out of scope: from 2012-11-02 the
+  "why" quotes every live theme's scope and the 10-K's own cloud words ("We utilize the services of third-party cloud computing providers,
+  more specifically, Amazon Web Services ...", the FY2011 and then FY2012 10-K), which name the computing service Netflix runs on, the
+  side that displaces on-premise hardware (`cloud_quote`, text only; the CRM 2010-2012 wording). STREAMING is not live before 2015-08-04, so
+  the watch list stays empty and the delivery-technology words stay in the "why" (the PEP obesity rule).
+- **Anachronism list:** unchanged (Qwikster and House of Cards, from 2011; no model quotes either).
+
+Builder and engine changes (none alters a 2008-2009 model): `as_restated`, the segment-only guide line, the margin target, the guidance
+policy sentence, the CLOUD scope text, n/r-tolerant text, and `nflx2_engine.py.tmpl` for a print with an n/r signal. The firewall tool
+plants a later margin target, segment guide, guidance policy, cloud words and restatement.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Each carries false calendar-year warnings, as in 2008-2009: the gross margin's XBULL line
+  (2030.0bp), the notes' maturities ("due 2017", "due 2018", "due 2021"), the Q2 2013 letter's own "into 2014" and the bridge's digits
+  (3.2046). Its first run failed 4 dates (2013-02-08 to 2013-03-01): the 2013-02-04 debt note stated the 2017 notes' redemption date
+  (2013-03-04), a date after AS_OF though the 8-K names it; the note now names the deposit with the trustee on 2013-02-01 (text only, 11
+  models), and all 209 pass.
+- **Self-text scan:** 0 misses of 1,270 tokens over 74 facts. **Forward references:** each segment guide's own quarter label, the debt
+  notes' maturities, and the Q2 2013 letter's own "into 2014", all stated in the filing on its date. The first run
+  caught a text leak in the first draft (2010 prints' notes named "the releases to Q4 2010"); corrected in the generator before validation.
+- **Leak scan:** 1 hit in 127,415 (model, later token) pairs, a coincidence (2010-01-08's 52-week low close, $29.54, equals the Q2 2013
+  gross margin, 29.54%); positive control 209 of 209.
+- **Controls** (`controls_nflx.py --from 2010-01-01 --to 2014-01-01 --start 2010-01-04 --end 2013-12-31`, in memory; extended for this
+  batch to the margin target, the segment guides, the guidance-policy sentence and the restatement, its revenue bump re-deriving the
+  restated margin and, from Q4 2012, gross profit as revenues less cost of revenues): 53 controls, none changes a model dated before its
+  publication; 52 change from the first weekly date on or after it, 1 is inert (the Q2 2010 release's Q4 2010 range, superseded by the Q3
+  2010 release's before Q4 is next). The Q4 prints' full-year figures live exactly from their prints to their 10-Ks, and the restatement
+  from 2012-02-17 to the Q1 2012 print.
+- **Regression:** the 2008-2009 sheet regenerates byte for byte, the 105 earlier models rebuild byte for byte, and the shared code is
+  untouched but for NFLX's firewall entries.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 27 cutoffs (2010-01-08, every print, vintage, guide, restatement and debt date of the range, CLOUD's first date 2012-11-02, and
+  2014-01-01: 105 to 314 dates each), 0 files changed and no planted text. Two runs had to be repeated, neither a leak: started four at a
+  time, the runs collided on the price caches the tool rewrites in place (restored from its own untouched backups; all 314 models then
+  rebuilt byte for byte), so it runs one cutoff at a time; and at 2012-04-24 the planted print copied the real Q4 2011 restatement and the
+  planted restatement replaced it (the tool now plants only on prints without one; 2012-02-13 on were re-run).
+
+Seen in the build (method behaviour, not tuned): CHEAP 64, FAIR 22, RICH 123 of 209 dates; legacy tier BUY 85, ACCUMULATE 4, WATCHLIST 9,
+AVOID 111.
+- **2010** (FY10E $2.39 to $2.755, the window's median 23-24x): CHEAP and FAIR to 2010-04-01 ($51-$75, 25-31x), then RICH on almost every
+  date from 2010-04-09 as the price rises to $82-$195 (34-71x) against a guide that rises less (FAIR on 2010-05-07 and the two dates after the Q2 print).
+- **2011 to 2011-09-16** (FY10's $2.96 stands, no fiscal-year guide): RICH and AVOID on 53 dates in a row from 2010-09-03 to 2011-09-02
+  ($138-$295, 51-100x).
+- **2011-09-23 to 2012-12-28** (FY10's $2.96, then FY11's $4.26 and $4.16): FAIR and CHEAP as the price falls to $54-$129 (13-44x); CHEAP on
+  the 40 dates from 2012-03-30, BUY on every date.
+- **2013** (FY12's $0.29 from the Q4 2012 print): FAIR on the three dates before it, then RICH and AVOID on all 50 dates from 2013-01-25
+  ($163-$376, 563-1,295x the last full year's $0.29).
+- **The revenue read** behind BASE is the next-quarter guides in 2010 (+22% to +35% YoY), then the latest quarter's revenue growth
+  (+34% to +52% in 2011, +10% to +47% in 2012, +8% to +22% in 2013).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline; `sens_nflx_1013.py`; no
+outcome consulted):
+- **every data signal at its BEAR value: 36 classes** (FAIR to RICH 13, CHEAP to FAIR 13, CHEAP to RICH 7, FAIR to CHEAP 3), no tier; at
+  its XBULL value: 16 classes (FAIR to CHEAP 13, RICH to FAIR 3), no tier: the batch's largest call, all on dates to 2013-01-18 (from
+  2013-01-25 the anchor alone decides);
+- **no EPS guide in 2010 (the last full year's EPS): 16 classes and 16 tiers** (FAIR to RICH 8, CHEAP to FAIR 6, CHEAP to RICH 2;
+  2010-01-08 to 2010-07-30);
+- the letters' segment revenue ranges summed into a next-quarter guide (Q1 2011 to Q1 2013, where every revenue segment is guided; test
+  only): 9 classes (CHEAP to FAIR, 2012-02-24 to 2012-12-14), 2 tiers;
+- the 2011 domestic churn and subscriber acquisition cost read as n/r: 5 classes (FAIR to CHEAP, 2012-01-27 to 2012-03-23), no tier;
+- a five-year P/E window: 5 classes (CHEAP to FAIR, 2012), no tier;
+- no FY2010 margin step: 3 classes (2010-03-12 to 2010-04-09), no tier;
+- the Q4 2011 restatement unused: no class.
+No test moves a 2013 date from 2013-01-25: FY12's $0.29 anchors them all, and no rule gives another anchor (no fiscal-year guide, no
+one-off in FY2012).
+
+Judgement calls that could carry hindsight:
+- the rollover rule from 2011: with no fiscal-year guide, the last full year's GAAP EPS is the current year's (FY10's $2.96 through
+  2011, FY11's $4.16 through 2012, FY12's $0.29 in 2013), which makes all 50 dates of 2013 RICH at 563-1,295x; a rule applied as written
+  (no other rule gives an anchor), by a builder who knows 2013's price path and FY2013's earnings;
+- the signals, chosen in 2008-2009 and kept: the domestic churn and subscriber acquisition cost read in 2011 (5 classes), subscribers n/r
+  from Q4 2012 rather than a sum of the segments' members (untested; a member of two domestic plans would be counted twice), and the
+  frozen rule-T lines (36 classes at BEAR, 16 at XBULL);
+- the letters' segment-only revenue ranges left underived (the MSFT segment rule; 9 classes summed);
+- the FY2010 operating margin target in management's commentary (exhibit 99.2) read as a guided step (3 classes), and the 2011-2013
+  segment margin targets left as components;
+- GAAP EPS, DURABLE, and CLOUD out of scope on Netflix's own cloud words (label and text only); the 2011-09-15 letter and the FY2012 loss
+  words read as words;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/NFLX/FINDINGS.md` (the 2010-2013 section): hypotheses, never inputs.
+
 ## META (Facebook, Inc.): the forty-ninth ticker, in staging, from its 2012 listing (2012-05-18 to 2013-12-31 so far)
 
 The META series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

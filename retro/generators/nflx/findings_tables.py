@@ -27,8 +27,12 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     m = open(os.path.join(d, "model.py"), encoding="utf-8").read()
     eps = eval(re.search(r'^EPS_LABEL\s+= (.+)$', m, re.M).group(1))
     f0 = re.search(r"(FY\d{4}E) EPS, guide midpoint \(\$([\d.]+-[\d.]+), (.+?)\)", eps)
-    mid = round(sum(float(x) for x in f0.group(2).split("-")) / 2, 4)
-    fy = type("M", (), {"group": lambda self, i, f=f0, mid=mid: {1: f.group(1), 2: f.group(3), 3: f.group(2), 4: f"{mid:g}"}[i]})()
+    if f0:
+        mid = round(sum(float(x) for x in f0.group(2).split("-")) / 2, 4)
+        fyk = f"{f0.group(1)[:2]}{f0.group(1)[4:]} ${mid:g} (the {f0.group(3)}'s ${f0.group(2)})"
+    else:      # (NFLX 2010-2013) no fiscal-year guide: the last full year's EPS stands
+        f1 = re.search(r"(FY\d{4}E): .*?(FY\d\d)'s \$([\d.]+) stands", eps)
+        fyk = f"{f1.group(1)[:2]}{f1.group(1)[4:]} on {f1.group(2)}'s ${f1.group(3)} (no guide)"
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)
     lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d \d{4})'", m).group(1)
     h2, h3 = o["horizons"].get("2y"), o["horizons"].get("3y")
@@ -36,7 +40,7 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
         pending.append(a["as_of"])
         continue
     rows.append(dict(date=a["as_of"], price=a["price"], cls=a["classification"]["price_state"], tier=a["legacy_signal_short"],
-                     fy=f"{fy.group(1)[:2]}{fy.group(1)[4:]} ${fy.group(4)} (the {fy.group(2)}'s ${fy.group(3)})", lq=lq,
+                     fy=fyk, lq=lq,
                      r2=h2["total_return_pct"], x2=h2["excess_pct"], hu2=h2["hurdle_pct"], r3=h3["total_return_pct"] if h3 else None,
                      x3=h3["excess_pct"] if h3 else None, hu3=h3["hurdle_pct"] if h3 else None,
                      avg=o["within_2y"]["return_to_avg_price_m12_m24_pct"], dd=o["within_2y"]["max_drawdown_pct"],

@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  NFLX  ·  Netflix, Inc.  ·  $115.04  ·  RETROSPECTIVE as of 2012-03-30
+  Signal: ◉ BUY   Ratio B: 0.15x   Adj gap: +0.03  [FAIRLY VALUED]
+  Point-in-time: 8 sources, latest published 2012-03-30; latest print Q4 2011 (Jan 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenue, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2012E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenues         $  4.71  $ 4.71  $ 7.51    +0.00    +2.80
+    +48.2% revenue in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4.71  $ 4.71  $ 7.51    +0.00    +2.80
+  FY2012E = FY11 $3.205B × (1 + 46.9%: the Q4 2011 revenue growth (the Q1 2012 guide is by segment only), YoY, applied to the year (no FY12 revenue guide)); split pro rata to FY11 revenues (FY2011 10-K: one line, subscription), growth on the year before
+  Q4 2011 (Jan 25): revenue $0.876B +46.9% YoY (+6.5% QoQ); subscribers 26.253M +31.2%; churn 5.3% (+160bp); SAC $15.62 +43.7%;
+  gross margin 34.31% (-11.1bp); operating margin 7.07% (-609.9bp); EPS $0.64 vs $0.87
+  Revenue: revenues $875.6M vs $595.9M a year earlier, $821.8M the quarter before (the statement of operations); subscribers 26.253M at the quarter end vs 20.010M a year earlier (consolidated unique subscribers at the quarter end (the segment information's consolidated 'Total unique subscribers at end of period')); churn 5.3% vs 3.7%; subscriber acquisition cost $15.62 vs $10.87; churn and subscriber acquisition cost are the letter's domestic figures (its 'Domestic churn' and 'Domestic subscriber acquisition cost' rows, against the year-ago quarter's domestic figures in the same table): from Q1 2011 the company reports them for its domestic business only ('For 2011, we’ll continue to report on them for our domestic business.'); GAAP diluted EPS $0.73 vs $0.87; the letter prints no non-GAAP EPS (its non-GAAP measures are free cash flow and contribution profit); GAAP is used; diluted shares 55.4M; Q4 2011 restated by the FY2011 10-K: 'This mediation resulted in a settlement of the matter which includes payment of $9.0 million recognized as an expense in the Consolidated Statement of Operations for the year ended December 31, 2011, and which is anticipated to be paid in 2012.' (the 8-K of 2012-02-10); operating income $61.9M and pre-tax income $56.8M (the 10-K's year less the Q3 2011 release's nine months), diluted EPS $0.64 (the 10-K's quarterly data)
+  Q1 2012 outlook: Q1 2012: Q4 2011 letter: 3 segment revenue ranges ($496 m to $511 m, $38 m to $44 m, $308 m to $322 m); no consolidated revenue range; display only: EPS ($0.49) to ($0.16) (the quarter's consolidated EPS, display only); segment ranges only: no consolidated revenue range is stated and none is derived (the MSFT segment rule), so the latest quarter's revenue growth stands in; FY12 guide (Q4 2011 letter): no FY12 EPS range in numbers yet; no FY12 revenue range in numbers; words, no field: 'As a result, we expect modest quarterly losses, as well as losses for the calendar year.' (no numeric FY2012 range; a guided loss would have no P/E either, so the last full year's EPS stands); no margin guide
+
+  FY2012E EPS check:  $4.710B × 11.2% pre-tax × (1−37.1%) ÷ 0.055B  =  $6.00  (FY2012E: no numeric EPS guide yet, FY11's $4.16 stands)
+  FY2014E BEAR check: $4.710B × 11.2% ÷ 0.050B  =  $6.63  (scenario $4.16)
+  FY2014E BULL check: $7.510B × 11.6% ÷ 0.050B  =  $10.96  (scenario $9.59)
+  Every 1pp of pre-tax margin ≈ $0.535 EPS ≈ $13.74/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscriber growth                     +29.0%    ≥51.0%    ≥74.0%   ≥173.0%    +31.2%  ⚠ BEAR  █░░░
+  Churn change                         +20.0bp  ≤-10.0bp  ≤-40.0bp  ≤-150.0bp  +160.0bp  ⚠ BEAR  █░░░
+  Gross margin change                 -860.0bp  ≥-210.0bp  ≥440.0bp  ≥2030.0bp   -11.1bp  ◦ BASE  ██░░
+  Subscriber acquisition cost           +26.0%    ≤13.0%     ≤0.0%   ≤-55.0%    +43.7%  ⚠ BEAR  █░░░
+  Operating margin change             -3310.0bp  ≥-340.0bp  ≥2630.0bp  ≥43910.0bp  -609.9bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.30 / 4.00
+  Market composite:   1.37 / 4.00  (back-solved from $115.04 + 15% hurdle)
+  SCA adjustment:    +0.21  ·  EPP-distance adj -0.10  →  Adj composite 1.41  →  Gap +0.03  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY11 revenues +48.2%, subscribers +31.2%, gross margin 36.3%; Q4 subscribers 26.25M +31.2% YoY, churn 5.3%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 27.7x FY12E vs a 25.7x 6.2-yr median (55th percentile of its own range)  (-0.08 × 25%  =  -0.020)
+    +  Growth vs own history: Q4 2011 revenue growth (the Q1 2012 guide is by segment only) +46.9% vs a 22.4% 5-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and short-term investments $0.798B (Q4 2011), $200 million of 8.50% Senior Notes due 2017 and $200 million of Zero Coupon Senior Convertible Notes due 2018 issued to Technology Crossover Ventures on 2011-11-28, beside 2,857,143 shares of common stock sold in a public offering (the 8-K of 2011-11-22), FY11 free cash flow $0.186B (the company's free cash flow (its reconciliation: operating cash flow less capital, content library and intangible purchases plus DVD sales)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscriber growth                     +31.2%    +29.0%   -2.2%  Net additions slow: fewer sign-ups or…
+  Churn change                        +160.0bp   +20.0bp  -140.0bp  More subscribers cancel each month: c…
+  Gross margin change                  -11.1bp  -860.0bp  -848.9bp  Content and postage costs outgrow sub…
+  Subscriber acquisition cost           +43.7%    +26.0%  -17.7%  Each gross addition costs more marketing
+  Operating margin change             -609.9bp  -3310.0bp  -2700.1bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$134.36  (model)  /  $76.54 (defined)
+  Bear probability (proxy model):  68.8%
+
+  KEY TRIGGER: revenue went from +48.6% (Q3 2011) to +46.9% YoY (Q4 2011), +6.5% on the quarter before;
+  the bear case needs subscriber growth (+31.2% YoY now) and the operating
+  margin (-609.9bp now) giving way. A subscription slowdown shows up in churn and subscriber acquisition cost
+  first, then in subscriber growth and revenue a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.16  (FY2012E: no numeric EPS guide yet, FY11's $4.16 stands)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2006 26.2x, 2007 16.6x, 2008 13.6x, 2009 14.9x, 2010 16.6x, 2011 15.4x, 2012 17.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $66.56/share
+  Current $115.04 vs Updated EPP $66.56:  +73%  ⚠ far above floor — large drawdown room
+  Bear $76.54 vs Updated EPP $66.56:  +15%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscriber growth                             51.0      +19.8   BASE floor (vs +31 now)
+  Churn change                                 -10.0     -170.0   BASE floor (vs +160 now)
+  Gross margin change                         -210.0     -198.9   BASE floor (vs -11 now)
+  Subscriber acquisition cost                   13.0      -30.7   BASE floor (vs +44 now)
+  Operating margin change                     -340.0     +269.9   BASE floor (vs -610 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.16 × (1+49.8%)² = $9.34
+  At 25x P/E (conservative):  $233.39/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $233.39  (▲118.35 from $115.04)
+  Conservative total return:  +103% over 2yr  = +51%/yr
+
+  49.8% EPS growth is what is left once the premium multiple (27.7x)
+  mean-reverts to 25x. Breakeven at 25x needs FY2014E EPS of $4.60,
+  i.e. 5.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $62.37  –  $304.79  (at 22th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         75% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.97
+  1-sigma range (1yr):  $28.53  –  $201.55  ($115.04 ± 75%)
+  2-sigma range (1yr):  $-57.98  –  $288.06
+  ────────────────────────────────────────────────────────────
+  Bear $76.54 requires:  ~0.4σ price move  (within normal vol range)
+  A subscription rental service priced on its growth: the stock is +80% off its November
+  low (52 weeks) while revenue went from +48.6% (Q3 2011) to +46.9% YoY (Q4 2011), +6.5% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        4.16   18.4x  $  76.54    68.8%     63.6%    +5.2pp  EPS +0.0%/yr (worst year FY06-FY11, capped at 0%); P/E to its 10th pct
+  BASE        9.59   25.7x  $ 246.46    23.3%     27.2%    -3.9pp  EPS +51.8%/yr (Q4 revenue YoY + margin + buyback); P/E at its 6.2-yr median
+  BULL        9.59   38.9x  $ 373.05     6.7%      7.8%    -1.1pp  EPS +51.8%/yr (FY06-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.59   55.1x  $ 528.41     1.3%      1.5%    -0.2pp  EPS +51.8%/yr (best 2-yr run FY06-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $141.57  /  Market EV: $152.44  /  Current: $115.04
+  Conservative EV (2yr, ④): $233.39 + $0.00 divs = $233.39 total value
+  Downside (→ Bear $76.54): 33.5%   Upside (→ Bull $373.05): 224.3%   Ratio B 0.15x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $115.04 the market needs $152.14 in two years —
+  at or below the BASE case. That is a market composite of 1.37 against a model
+  read of 1.41: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.15x     +73%    +0.03  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.06x     +73%    +0.30  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.33x     +73%    -0.17  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.13x     +73%    +0.06  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.17x     +73%    +0.01  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.15x     +73%    +0.33  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.15x     +46%    +0.03  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.15x     +73%    +0.12  FAIRLY VALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2012 print (April) — revenue against the Q4 2011 revenue growth (the Q1 2012 guide is by segment only): +46.9% YoY
+  (2) Churn — 5.3% a month in Q4 2011 (+160bp YoY): cancellations move before subscriber growth does
+  (3) A numeric FY12 EPS guide — none yet
+  (4) Subscriber acquisition cost — $15.62 per gross addition in Q4 2011 (+43.7% YoY): what each new subscriber costs in marketing
+  (5) Capital structure at 28x — 'On June 11, 2010, we announced that our Board of Directors authorized a stock repurchase program allowing us to repurchase $300 million of our common stock through the end of 2012.' 'As of December 31, 2011, $41.0 million of this authorization is remaining.' (FY2011 10-K); no dividend
+  ◉ BUY  |  EPP floor $66.56  |  ADD below ~$209.49  |  TRIM above $373.05
+════════════════════════════════════════════════════════════════════════
+
