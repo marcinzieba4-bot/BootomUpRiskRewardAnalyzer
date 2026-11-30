@@ -24,9 +24,9 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2009-12-31 so far) and HON (2008-01-04 to 2009-12-31 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2009-12-31 so far), HON (2008-01-04 to 2009-12-31 so far) and WM (2008-01-04 to 2009-12-31 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
-  "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
+  "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
   before its IPO, so its series starts at the listing (the listing and bounds rules of method r2). BKR's 2008 to 2017-06-30 dates are Baker
   Hughes Incorporated, listed as BHI: BKR is only the series key (and Yahoo's symbol for the history); the models print BHI. Its dates from
@@ -840,5 +840,22 @@ touching either directory.
   conditions" (Aerospace), no live theme; HON's profile in `data/business_profiles.json` and `scripts/quality_classify.py` are 2026
   analyses, never inputs; CHEAP 102, FAIR 2, RICH 1 of 105 dates, BUY on all; the signals at BEAR move 39 classes, the largest call; the
   scans caught and the batch corrected a text-only leak of later years' charges into the 2008 models' notes (retro/README.md, "HON").
+  WM (Waste Management, Inc., CIK 823768), the forty-fifth ticker, sits in `staging/retrospective/WM` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch: NYSE: WMI to the Q2 2009 release, NYSE: WM from the Q3 2009 release (2009-10-29), the first filing read that names it
+  (WM is the series key and Yahoo's symbol; the models print each date's symbol, the BKR, SPGI and CB encoding); Yahoo's series has no
+  factor, so its close is the close as traded. EPS is diluted EPS before accounting changes, each year from the latest filing that
+  reports it; 1997-2000 are losses, so the history and the P/E window start with FY2001 (the MU rule); FY2006-FY2008 are the company's
+  'as adjusted' figures excluding only listed one-offs ($1.81, $2.07, $2.22; the ACN rule), 2001-2005 GAAP (no filing prints a full year
+  without its items; FY2001 and FY2005 pass the AAPL FY2002 test and its mirror); every release is before the open and a weekly date
+  falls between each Q4 release and its 10-K, so the Q4 print's full year extends the history (`fy_actual`); current-FY EPS is the
+  midpoint of the company's projection of adjusted EPS (FY2007's Q3 range derived from the release's own $0.04 reduction; FY2009 has
+  none until the Q2 2009 release, so FY08's $2.22 stands); no revenue guide in numbers (the yield and volume outlooks are components),
+  so BASE is the latest quarter's revenue growth plus the buyback; FY2008's "approximately 18%" operating margin is a guided step
+  (+107bp); the signals are the base business yield, the volume change (both in percent of revenues as published; from Q1 2009 the
+  'collection and disposal' yield on total company revenues), revenue and two margins, rule T over 1997-2006 (yield and volume from
+  2001); DURABLE, no live theme; the preliminary results 8-Ks of 2008 are no print; WM's profile in `data/business_profiles.json`,
+  `scripts/quality_classify.py`, `reports/*.json` and the root `wmb_signal_model.py` (Williams, a different company) are never inputs;
+  CHEAP 99, FAIR 4, RICH 2 of 105 dates, BUY on all; the signals at BEAR move 38 classes, FY2001 excluded 21, a five-year window 20
+  (retro/README.md, "WM").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
