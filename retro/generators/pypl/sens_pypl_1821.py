@@ -75,7 +75,7 @@ n_ng = 0
 for p in f["prints"]:
     if p["published"] < "2018-01-01" or p["guide"]["eps_gaap"] is None:
         continue
-    t = " ".join(p["guide"]["quotes"][:3])
+    t = " ".join(p["guide"]["quotes"])   # the fiscal-year sentence comes first in a match: rows list it first, slides word it "non-GAAP EPS"
     m = (re.search(r"non-GAAP earnings per diluted share in the range of \$(\d+\.\d+) - \$(\d+\.\d+)", t)
          or re.search(r"non-GAAP EPS to grow ~\d+%,? to ~\$(\d+\.\d+)", t))
     if m:
@@ -107,7 +107,8 @@ q4_19 = next(p for p in f["prints"] if p["quarter"] == "Q4 2019")
 for p in f["prints"]:
     if p["quarter"] == "Q1 2020":
         p["guide"].pop("withdrawn")
-        p["guide"]["eps_gaap"] = list(q4_19["guide"]["eps_gaap"])
+        for k in ("eps_gaap", "fy_rev_spot", "fy_rev_fxn", "fy_rev_usd_b"):
+            p["guide"][k] = list(q4_19["guide"][k])
 V["the 2020 withdrawal not read (FY2020 $1.84-1.95 stands)"] = (f, engine0)
 for name, (f, e) in V.items():
     n, nt, mv, span = diff(base, classify_all(f, e, "v"))

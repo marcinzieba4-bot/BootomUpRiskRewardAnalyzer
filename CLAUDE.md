@@ -1078,6 +1078,17 @@ touching either directory.
   transaction margin and the GAAP operating margin under rule T over the Form 10's 2010-2014 and 2015; the market statistics run from
   the listing while under a year (the AVGO rule); DURABLE, no live theme (CRYPTO, the one scoped to payments networks, live only from
   2020-10-21); no dividend; CHEAP 54, RICH 44, FAIR 3 (RICH on every date from the Q1 2017 print); the live `pypl_signal_model.py`, any
-  PYPL profile in `data/business_profiles.json` and `scripts/quality_classify.py` are 2026 analyses, never inputs (retro/README.md, "PYPL").
+  PYPL profile in `data/business_profiles.json` and `scripts/quality_classify.py` are 2026 analyses, never inputs (retro/README.md, "PYPL"). From 2018 (a full-data batch,
+  `gen_pypl_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none
+  refused; GAAP every year (FY17 $1.47, FY18 $1.71, FY19 $2.07, FY20 $3.54), as no year meets the one-off tests on each Q4 release's listed
+  items and the strategic investment gains and losses are read as recurring marks (FY2020 at $2.30 without its stated $1.24 moves 6
+  classes); each 10-K's five years, FY2015 carried after the FY2020 10-K (`carried_from`); from Q1 2020 the releases are slide images read
+  from their text layer, Q1 2020's figures from its same-day 10-Q (`figures_source`); points ('~$3.20') are one-value guides, the 2020 GAAP
+  EPS growth guides convert on FY2019's $2.07, the Q1 2020 withdrawal leaves FY19's $2.07 standing to the Q2 2020 print (`withdrawn`), and
+  the Q3 and Q4 2021 quarter guides given at spot only are BASE as stated; the 2018 metric redefinition is a seam under the 2016 rule-T
+  thresholds; CRYPTO on the watch list from its 2020-10-21 live date on the 10-Ks' competitor words, with a net-zero factor pair from the
+  FY2020 10-K, which names PayPal's own crypto service (the V encoding), EV out of scope; "iZettle", "Hyperwallet", "Honey Science" and
+  "Paidy" join the anachronism list; RICH 159, FAIR 40, CHEAP 10 of 209 dates; the non-GAAP guide moves 126 classes, the signals at
+  XBULL 60; built in a new session without opening the 2016-2017 outcomes or findings (retro/README.md, "PYPL 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
