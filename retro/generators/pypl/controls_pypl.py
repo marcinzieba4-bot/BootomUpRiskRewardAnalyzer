@@ -3,9 +3,12 @@
 folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
     python3 retro/generators/pypl/controls_pypl.py [--from 2016-01-01] [--to 2017-12-29]
+    python3 retro/generators/pypl/controls_pypl.py --from 2018-01-01 --to 2021-12-31 --facts-after 2017-12-29   # the 2018-2021 facts
 
 One control per fact: each print's TPV (raw and its growth re-derived), each print's GAAP EPS guide for the year (+0.10 on both ends),
-each Q4 print's full-year GAAP EPS (+0.10, its one-off test kept), each vintage's last EPS (+0.10) and its last revenue (+0.5B).
+each Q4 print's full-year GAAP EPS (+0.10, its one-off test kept), each vintage's last EPS (+0.10) and its last revenue (+0.5B); a
+print whose guide withdraws the year (no EPS guide) takes its next-quarter spot revenue guide instead (+5 points on both ends), and
+--facts-after limits the controls to the facts published after a date (a later batch's own facts).
 Nothing on disk changes; the fact sheet is altered in memory only.
 """
 import argparse
@@ -38,6 +41,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from", dest="start", default="2016-01-01")
     ap.add_argument("--to", dest="end", default="2017-12-29")
+    ap.add_argument("--facts-after", default="0000-00-00")
     a = ap.parse_args()
     facts = json.load(open(B.FACTS, encoding="utf-8"))
     engine = open(B.ENGINE, encoding="utf-8").read()
@@ -54,8 +58,14 @@ def main():
             r["tpv_m"] += 1000
             f["prints"][i]["tpv_pct"] = round(round((r["tpv_m"] / r["tpv_prior_m"] - 1) * 100, 2), 1)
         ctl.append((f"{p['quarter']} TPV", p["published"], tpv))
-        ctl.append((f"{p['quarter']} GAAP EPS guide", p["published"],
-                    lambda f, i=i: f["prints"][i]["guide"].update(eps_gaap=[x + 0.10 for x in f["prints"][i]["guide"]["eps_gaap"]])))
+        if p["guide"]["eps_gaap"] is not None:
+            ctl.append((f"{p['quarter']} GAAP EPS guide", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(eps_gaap=[x + 0.10 for x in f["prints"][i]["guide"]["eps_gaap"]],
+                                                                       eps_gaap_growth=None, eps_gaap_base=None)))
+        else:
+            ctl.append((f"{p['quarter']} next-quarter spot guide", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"]["q_guide"].update(
+                            rev_spot=[x + 5 for x in f["prints"][i]["guide"]["q_guide"]["rev_spot"]])))
         if "fy_actual" in p:
             def fye(f, i=i):
                 a_ = f["prints"][i]["fy_actual"]
@@ -70,6 +80,7 @@ def main():
         y = max(v["revenue_usd_b"])
         ctl.append((f"{v['fy_label']} vintage FY{y} revenue", v["published"],
                     lambda f, k=k, y=y: f["history_vintages"][k]["revenue_usd_b"].update({y: f["history_vintages"][k]["revenue_usd_b"][y] + 0.5})))
+    ctl = [c for c in ctl if c[1] > a.facts_after]
     bad = 0
     for name, pub, fn in ctl:
         f = copy.deepcopy(facts)
