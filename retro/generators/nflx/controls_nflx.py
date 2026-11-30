@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_nflx.py's check that every print matches its raw
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived, each Q4 print's full-year EPS is
 raised by $0.10, each vintage's last-year EPS and revenue are raised, each fiscal-year EPS guide's range is raised by $0.10, each
-next-quarter revenue guide by 5% (its growth re-derived), and each debt note's text is changed.
+next-quarter revenue guide by 5% (its growth re-derived), and each debt note's text is changed; (NFLX 2014-2017) each fiscal year's
+words and the 2015 split's label are changed too.
 """
 import argparse
 import contextlib
@@ -97,6 +98,13 @@ for i, g in enumerate(facts0["guides"]):
     if inside(g) and g.get("segments_only"):                     # (NFLX 2010-2013) the letters' segment-only quarter guides
         cs.append((f"{g['quarter']} segment guide of {g['published']} ({g['doc']}), text changed", g["published"],
                    lambda f, i=i: f["guides"][i].update(quote="CONTROL")))
+    if inside(g) and not g.get("quarter") and g.get("eps_guide") is None and g.get("display"):   # (NFLX 2014-2017) the year's words
+        cs.append((f"FY{g['fy']} words of {g['published']} ({g['doc']}), text changed", g["published"],
+                   lambda f, i=i: f["guides"][i].update(display="CONTROL")))
+for i, x in enumerate(facts0.get("splits", [])):              # (NFLX 2014-2017) the 2015 split: its label (the history's note)
+    if inside(x):
+        cs.append((f"split effective {x['effective']} (published {x['published']}), label changed", x["published"],
+                   lambda f, i=i: f["splits"][i].update(label="CONTROL")))
 for i, p in enumerate(facts0["prints"]):                      # (NFLX 2010-2013) a print's restatement by a later filing
     r = p.get("restated")
     if r and a.frm <= r["published"] <= a.to:
