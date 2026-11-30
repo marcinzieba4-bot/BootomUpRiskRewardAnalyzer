@@ -299,3 +299,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $180.18 | - | 1.65 | +0.28 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.7% | -14.8pp | -0.8% | ✗ |
 | 2017-12-22 | $177.20 | - | 1.65 | +0.31 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.4% | -7.5pp | +1.6% | ✗ |
 | 2017-12-29 | $176.46 | - | 1.65 | +0.31 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.9% | -7.1pp | +2.7% | ✗ |
+| 2018-01-05 | $186.85 | - | 1.65 | +0.24 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.7% | -10.2pp | -2.4% | ✗ |
+| 2018-01-12 | $179.37 | - | 1.65 | +0.29 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.6% | +0.5pp | +2.5% | ✓ |
+| 2018-01-19 | $181.29 | - | 1.65 | +0.28 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.5% | +0.3pp | +2.2% | ✓ |
+| 2018-01-26 | $190.00 | - | 1.65 | +0.22 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.7% | -3.8pp | -1.8% | ✗ |
+| 2018-02-02 | $190.28 | - | 1.65 | +0.51 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.1% | -14.6pp | -1.4% | ✗ |
+| 2018-02-09 | $176.11 | - | 1.65 | +0.89 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.6% | -10.6pp | +7.0% | ✗ |
+| 2018-02-16 | $177.36 | - | 1.65 | +0.76 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.8% | -6.8pp | +6.8% | ✗ |
+| 2018-02-23 | $183.29 | - | 1.65 | +0.73 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.7% | -10.6pp | +3.8% | ✗ |
+| 2018-03-02 | $176.62 | - | 1.65 | +0.98 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +11.2% | -7.6pp | +8.1% | ✗ |
+| 2018-03-09 | $185.23 | - | 1.65 | +0.72 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.5% | -10.7pp | +3.2% | ✗ |
+| 2018-03-16 | $185.09 | - | 1.65 | +0.72 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -21.1% | -12.1pp | +3.2% | ✗ |
+| 2018-03-23 | $159.39 | - | 1.65 | +1.00 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -7.1% | +2.2pp | +19.7% | ✓ |
+| 2018-03-29 | $159.79 | - | 1.65 | +1.00 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.9% | -2.4pp | +19.4% | ✗ |
+| 2018-04-06 | $157.20 | - | 1.65 | +1.00 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.3% | -0.9pp | +21.1% | ✗ |
+| 2018-04-13 | $164.52 | - | 1.65 | +0.90 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.2% | -1.9pp | +15.7% | ✗ |
+| 2018-04-20 | $166.28 | - | 1.65 | +0.90 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.2% | -2.6pp | +14.5% | ✗ |
+| 2018-04-27 | $173.59 | - | 1.65 | +0.77 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.0% | -3.8pp | +9.6% | ✗ |
+| 2018-05-04 | $176.61 | - | 1.65 | +0.76 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.2% | +5.5pp | +7.8% | ✓ |
+| 2018-05-11 | $186.99 | - | 1.65 | +0.73 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.0% | +2.8pp | +2.0% | ✓ |
+| 2018-05-18 | $182.68 | - | 1.65 | +0.52 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.7% | +3.9pp | +4.7% | ✓ |
+| 2018-05-25 | $184.92 | - | 1.65 | +0.73 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.0% | +14.4pp | +3.8% | ✓ |
+| 2018-06-01 | $193.99 | - | 1.65 | +0.49 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.5% | +3.8pp | -0.6% | ✓ |
+| 2018-06-08 | $189.10 | - | 1.65 | +0.50 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.4% | +2.2pp | +2.6% | ✓ |
+| 2018-06-15 | $195.85 | - | 1.65 | +0.61 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.7% | +4.4pp | -0.3% | ✓ |
+| 2018-06-22 | $201.74 | - | 1.65 | +0.69 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.6% | +1.5pp | -2.8% | ✓ |
+| 2018-06-29 | $194.32 | - | 1.65 | +0.49 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.5% | -2.8pp | +1.3% | ✗ |
+| 2018-07-06 | $203.23 | - | 1.65 | +0.69 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +18.2% | -0.9pp | -2.8% | ✗ |
+| 2018-07-13 | $207.32 | - | 1.65 | +0.69 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.3% | -1.3pp | -4.3% | ✗ |
+| 2018-07-20 | $209.94 | - | 1.65 | +0.47 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +16.9% | -3.0pp | -5.1% | ✗ |
+| 2018-07-27 | $174.89 | - | 1.65 | +0.99 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.5% | +14.7pp | +14.3% | ✓ |
+| 2018-08-03 | $177.78 | - | 1.65 | +0.97 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.7% | +21.9pp | +12.9% | ✓ |
+| 2018-08-10 | $180.26 | - | 1.65 | +0.76 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.9% | +23.5pp | +12.2% | ✓ |
+| 2018-08-17 | $173.80 | - | 1.65 | +0.99 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.3% | +27.8pp | +17.2% | ✓ |
+| 2018-08-24 | $174.65 | - | 1.65 | +0.99 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.4% | +32.2pp | +17.6% | ✓ |
+| 2018-08-31 | $175.73 | - | 1.65 | +0.99 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.1% | +42.5pp | +17.9% | ✓ |
+| 2018-09-07 | $163.04 | - | 1.65 | +0.78 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.4% | +50.4pp | +28.3% | ✓ |
+| 2018-09-14 | $162.32 | - | 1.65 | +0.78 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.0% | +43.8pp | +29.9% | ✓ |
+| 2018-09-21 | $162.93 | - | 1.65 | +0.90 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.3% | +36.5pp | +30.3% | ✓ |
+| 2018-09-28 | $164.46 | - | 1.65 | +0.90 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +56.2% | +37.4pp | +29.9% | ✓ |
+| 2018-10-05 | $157.33 | - | 1.65 | +0.78 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +68.2% | +46.3pp | +36.9% | ✓ |
+| 2018-10-12 | $153.74 | - | 1.65 | +0.78 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.4% | +47.6pp | +41.2% | ✓ |
+| 2018-10-19 | $154.05 | - | 1.65 | +0.78 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.7% | +41.8pp | +41.9% | ✓ |
+| 2018-10-26 | $145.37 | - | 1.65 | +0.78 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.6% | +58.5pp | +51.6% | ✓ |
+| 2018-11-01 | $151.75 | - | 1.50 | +0.63 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.4% | +49.9pp | +46.2% | ✓ |
+| 2018-11-09 | $144.96 | - | 1.50 | +0.63 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +92.3% | +60.6pp | +54.4% | ✓ |
+| 2018-11-16 | $139.53 | - | 1.50 | +0.85 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +99.9% | +63.4pp | +61.6% | ✓ |
+| 2018-11-23 | $131.73 | - | 1.50 | +0.63 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +103.8% | +63.7pp | +72.3% | ✓ |
+| 2018-11-30 | $140.61 | - | 1.50 | +0.63 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +97.0% | +61.6pp | +62.3% | ✓ |
+| 2018-12-07 | $137.42 | - | 1.50 | +0.63 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +107.8% | +63.5pp | +67.3% | ✓ |
+| 2018-12-14 | $144.06 | - | 1.50 | +0.75 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.3% | +46.0pp | +60.6% | ✓ |
+| 2018-12-21 | $124.95 | - | 1.50 | +0.85 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +118.3% | +60.8pp | +86.4% | ✓ |
+| 2018-12-28 | $133.20 | - | 1.50 | +0.63 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +108.0% | +53.2pp | +75.6% | ✓ |
+| 2019-01-04 | $137.95 | - | 1.50 | +0.63 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.0% | +44.4pp | +70.3% | ✓ |
+| 2019-01-11 | $143.80 | - | 1.50 | +0.63 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.6% | +28.0pp | +64.0% | ✓ |
+| 2019-01-18 | $150.04 | - | 1.50 | +0.43 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.5% | +22.3pp | +57.6% | ✓ |
+| 2019-01-25 | $149.01 | - | 1.50 | +0.43 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.6% | +37.7pp | +59.3% | ✓ |
+| 2019-02-01 | $165.71 | - | 1.50 | +0.63 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.1% | +14.6pp | +43.9% | ✓ |
+| 2019-02-08 | $167.33 | - | 1.50 | +0.85 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +59.3% | +10.8pp | +43.2% | ✓ |
+| 2019-02-15 | $162.50 | - | 1.50 | +0.75 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.5% | +20.8pp | +48.1% | ✓ |
+| 2019-02-22 | $161.89 | - | 1.50 | +0.85 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +60.8% | +18.1pp | +49.2% | ✓ |
+| 2019-03-01 | $162.28 | - | 1.50 | +0.63 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +63.2% | +20.3pp | +49.7% | ✓ |
+| 2019-03-08 | $169.60 | - | 1.50 | +0.63 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.5% | +7.3pp | +44.0% | ✓ |
+| 2019-03-15 | $165.98 | - | 1.50 | +0.63 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +64.9% | +20.4pp | +48.4% | ✓ |
+| 2019-03-22 | $164.34 | - | 1.50 | +0.63 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.6% | +34.0pp | +51.5% | ✓ |
+| 2019-03-29 | $166.69 | - | 1.50 | +0.85 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.5% | +30.3pp | +50.9% | ✓ |
+| 2019-04-05 | $175.72 | - | 1.50 | +0.63 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.8% | +31.0pp | +44.6% | ✓ |
+| 2019-04-12 | $179.10 | - | 1.50 | +0.63 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.9% | +28.2pp | +43.2% | ✓ |
+| 2019-04-18 | $178.28 | - | 1.50 | +0.63 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.7% | +24.0pp | +45.2% | ✓ |
+| 2019-04-26 | $191.49 | - | 1.35 | +0.48 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.3% | +12.1pp | +36.5% | ✓ |
+| 2019-05-03 | $195.47 | - | 1.35 | +0.69 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +65.0% | +18.9pp | +35.0% | ✓ |
+| 2019-05-10 | $188.34 | - | 1.35 | +0.48 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.5% | +13.4pp | +41.2% | ✓ |
+| 2019-05-17 | $185.30 | - | 1.35 | +0.70 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.2% | +20.9pp | +44.6% | ✓ |
+| 2019-05-24 | $181.06 | - | 1.35 | +0.48 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.3% | +27.0pp | +49.0% | ✓ |
+| 2019-05-31 | $177.47 | - | 1.35 | +0.48 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +85.2% | +28.5pp | +52.9% | ✓ |
+| 2019-06-07 | $173.35 | - | 1.35 | +0.48 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +94.2% | +43.4pp | +57.7% | ✓ |
+| 2019-06-14 | $181.33 | - | 1.35 | +0.70 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +85.7% | +34.8pp | +51.9% | ✓ |
+| 2019-06-21 | $191.14 | - | 1.35 | +0.69 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.8% | +26.9pp | +45.1% | ✓ |
+| 2019-06-28 | $193.00 | - | 1.35 | +0.47 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.3% | +34.5pp | +44.8% | ✓ |
+| 2019-07-05 | $196.40 | - | 1.35 | +0.46 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.6% | +31.5pp | +43.3% | ✓ |
+| 2019-07-12 | $204.87 | - | 1.35 | +0.47 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.4% | +23.2pp | +38.4% | ✓ |
+| 2019-07-19 | $198.36 | - | 1.35 | +0.46 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +69.9% | +23.1pp | +44.0% | ✓ |
+| 2019-07-26 | $199.75 | - | 1.50 | +0.60 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.5% | +36.7pp | +44.2% | ✓ |
+| 2019-08-02 | $189.02 | - | 1.50 | +0.74 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.2% | +32.8pp | +53.7% | ✓ |
+| 2019-08-09 | $187.85 | - | 1.50 | +0.74 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +92.5% | +37.0pp | +55.7% | ✓ |
+| 2019-08-16 | $183.70 | - | 1.50 | +0.85 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +99.5% | +40.9pp | +60.3% | ✓ |
+| 2019-08-23 | $177.75 | - | 1.50 | +0.63 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +104.4% | +43.4pp | +66.7% | ✓ |
+| 2019-08-30 | $185.67 | - | 1.50 | +0.63 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +105.0% | +46.5pp | +60.5% | ✓ |
+| 2019-09-06 | $187.49 | - | 1.50 | +0.62 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +100.7% | +44.9pp | +59.7% | ✓ |
+| 2019-09-13 | $187.19 | - | 1.50 | +0.62 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +101.1% | +49.1pp | +61.0% | ✓ |
+| 2019-09-20 | $189.93 | - | 1.50 | +0.62 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +87.3% | +38.0pp | +59.8% | ✓ |
+| 2019-09-27 | $177.10 | - | 1.50 | +0.85 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +99.6% | +46.0pp | +72.5% | ✓ |
+| 2019-10-04 | $180.45 | - | 1.50 | +0.85 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.8% | +31.3pp | +70.2% | ✓ |
+| 2019-10-11 | $184.19 | - | 1.50 | +0.85 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.7% | +26.1pp | +67.4% | ✓ |
+| 2019-10-18 | $185.85 | - | 1.50 | +0.85 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.4% | +26.6pp | +66.5% | ✓ |
+| 2019-10-25 | $187.89 | - | 1.50 | +0.84 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.9% | +20.1pp | +65.4% | ✓ |
+| 2019-11-01 | $193.62 | - | 1.65 | +0.75 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +70.4% | +16.5pp | +60.9% | ✓ |
+| 2019-11-08 | $190.84 | - | 1.65 | +0.76 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +77.4% | +22.0pp | +63.9% | ✓ |
+| 2019-11-15 | $195.10 | - | 1.65 | +0.97 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.1% | +24.6pp | +60.9% | ✓ |
+| 2019-11-22 | $198.82 | - | 1.65 | +0.96 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.5% | +17.5pp | +58.6% | ✓ |
+| 2019-11-29 | $201.64 | - | 1.65 | +0.74 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.6% | +16.2pp | +56.8% | ✓ |
+| 2019-12-06 | $201.05 | - | 1.65 | +0.73 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +58.1% | +8.8pp | +57.6% | ✓ |
+| 2019-12-13 | $194.11 | - | 1.65 | +0.75 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.3% | +21.7pp | +63.7% | ✓ |
+| 2019-12-20 | $206.30 | - | 1.65 | +0.52 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +57.8% | +12.3pp | +54.6% | ✓ |
+| 2019-12-27 | $208.10 | - | 1.65 | +0.52 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +66.4% | +15.0pp | +53.8% | ✓ |
+| 2020-01-03 | $208.67 | - | 1.65 | +0.52 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +62.2% | +10.5pp | +53.9% | ✓ |
+| 2020-01-10 | $218.06 | - | 1.65 | +0.51 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.4% | +4.0pp | +47.9% | ✓ |
+| 2020-01-17 | $222.14 | - | 1.65 | +0.50 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.4% | +6.0pp | +45.9% | ✓ |
+| 2020-01-24 | $217.94 | - | 1.65 | +0.51 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.6% | +4.4pp | +49.0% | ✓ |
+| 2020-01-31 | $201.91 | - | 1.65 | +0.26 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.4% | +8.5pp | +61.1% | ✓ |
+| 2020-02-07 | $212.33 | - | 1.65 | +0.18 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.9% | -32.1pp | +53.2% | ✗ |
+| 2020-02-14 | $214.18 | - | 1.65 | +0.16 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.6% | -31.8pp | +51.5% | ✗ |
+| 2020-02-21 | $210.18 | - | 1.65 | +0.19 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -1.9% | -35.5pp | +53.9% | ✗ |
+| 2020-02-28 | $192.47 | - | 1.65 | +0.32 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.6% | -41.6pp | +67.5% | ✗ |
+| 2020-03-06 | $181.09 | - | 1.65 | +0.40 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.5% | -38.6pp | +77.7% | ✗ |
+| 2020-03-13 | $170.28 | - | 1.65 | +0.49 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.2% | -50.0pp | +88.1% | ✗ |
+| 2020-03-20 | $149.73 | - | 1.65 | +0.78 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +44.6% | -54.7pp | +112.9% | ✓ |
+| 2020-03-27 | $156.79 | - | 1.65 | +0.80 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +41.5% | -41.6pp | +102.4% | ✓ |
+| 2020-04-03 | $154.18 | - | 1.65 | +1.00 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.8% | -41.2pp | +104.9% | ✓ |
+| 2020-04-09 | $175.19 | - | 1.65 | +0.45 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.9% | -38.1pp | +79.4% | ✗ |
+| 2020-04-17 | $179.24 | - | 1.65 | +0.41 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.3% | -39.4pp | +74.5% | ✗ |
+| 2020-04-24 | $190.07 | - | 1.65 | +0.33 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.1% | -57.7pp | +63.5% | ✗ |
+| 2020-05-01 | $202.27 | - | 1.65 | +0.21 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -0.9% | -50.6pp | +52.4% | ✗ |
+| 2020-05-08 | $212.35 | - | 1.65 | +0.12 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.0% | -48.6pp | +44.2% | ✗ |
+| 2020-05-15 | $210.88 | - | 1.65 | +0.14 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.8% | -50.1pp | +44.2% | ✗ |
+| 2020-05-22 | $234.91 | - | 1.65 | -0.12 | 0.23x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -17.6% | -53.3pp | +28.4% | ✗ |
+| 2020-05-29 | $225.09 | - | 1.65 | -0.07 | 0.21x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -13.3% | -53.5pp | +32.8% | ✗ |
+| 2020-06-05 | $230.77 | - | 1.65 | -0.10 | 0.22x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -17.3% | -49.4pp | +28.6% | ✗ |
+| 2020-06-12 | $228.58 | - | 1.65 | -0.09 | 0.21x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -23.2% | -55.1pp | +28.6% | ✗ |
+| 2020-06-19 | $238.79 | - | 1.65 | -0.15 | 0.24x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -31.4% | -53.7pp | +21.7% | ✗ |
+| 2020-06-26 | $216.08 | - | 1.65 | -0.01 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -21.3% | -55.1pp | +33.0% | ✗ |
+| 2020-07-02 | $233.42 | - | 1.65 | -0.11 | 0.23x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -31.4% | -57.3pp | +21.5% | ✗ |
+| 2020-07-10 | $245.07 | - | 1.65 | -0.19 | 0.25x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -30.3% | -56.3pp | +14.6% | ✗ |
+| 2020-07-17 | $242.03 | - | 1.65 | -0.18 | 0.25x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -32.0% | -55.3pp | +14.5% | ✗ |
+| 2020-07-24 | $230.71 | - | 1.65 | -0.10 | 0.22x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -26.6% | -53.4pp | +18.6% | ✗ |
+| 2020-07-31 | $253.67 | - | 1.65 | -0.32 | 0.27x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -37.3% | -67.0pp | +6.3% | ✗ |
+| 2020-08-07 | $268.44 | - | 1.65 | -0.44 | 0.31x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.7% | -64.8pp | -1.0% | ✓ |
+| 2020-08-14 | $261.24 | - | 1.65 | -0.38 | 0.29x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.9% | -61.1pp | +0.3% | ✓ |
+| 2020-08-21 | $267.01 | - | 1.65 | -0.42 | 0.31x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.1% | -64.9pp | -3.2% | ✓ |
+| 2020-08-28 | $293.66 | - | 1.65 | -0.55 | 0.38x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -44.9% | -63.8pp | -13.4% | ✓ |
+| 2020-09-04 | $282.73 | - | 1.65 | -0.51 | 0.35x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -43.3% | -61.2pp | -11.6% | ✓ |
+| 2020-09-11 | $266.61 | - | 1.65 | -0.42 | 0.31x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -36.6% | -61.7pp | -7.5% | ✓ |
+| 2020-09-18 | $252.53 | - | 1.65 | -0.31 | 0.27x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -42.1% | -62.3pp | -4.1% | ✗ |
+| 2020-09-25 | $254.82 | - | 1.65 | -0.32 | 0.28x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -44.9% | -60.4pp | -6.6% | ✗ |
+| 2020-10-02 | $259.94 | - | 1.65 | -0.36 | 0.29x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -47.8% | -58.3pp | -10.0% | ✓ |
+| 2020-10-09 | $264.45 | - | 1.65 | -0.40 | 0.30x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -49.5% | -57.5pp | -13.0% | ✓ |
+| 2020-10-16 | $265.93 | - | 1.65 | -0.42 | 0.31x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.3% | -58.7pp | -14.9% | ✓ |
+| 2020-10-23 | $284.79 | - | 1.65 | -0.53 | 0.36x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -54.3% | -66.0pp | -22.0% | ✓ |
+| 2020-10-30 | $263.11 | - | 1.65 | -0.25 | 0.30x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -62.3% | -85.1pp | -17.1% | ✗ |
+| 2020-11-06 | $293.41 | - | 1.65 | -0.46 | 0.39x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -69.1% | -79.9pp | -27.3% | ✗ |
+| 2020-11-13 | $276.95 | - | 1.65 | -0.34 | 0.34x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -59.2% | -73.8pp | -24.6% | ✗ |
+| 2020-11-20 | $269.70 | - | 1.65 | -0.30 | 0.32x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -58.5% | -73.2pp | -24.3% | ✗ |
+| 2020-11-27 | $277.81 | - | 1.65 | -0.34 | 0.34x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -59.9% | -73.8pp | -27.8% | ✗ |
+| 2020-12-04 | $279.70 | - | 1.65 | -0.36 | 0.35x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -55.8% | -69.1pp | -29.7% | ✗ |
+| 2020-12-11 | $273.55 | - | 1.65 | -0.32 | 0.33x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -57.6% | -68.2pp | -29.7% | ✗ |
+| 2020-12-18 | $276.40 | - | 1.65 | -0.34 | 0.34x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -56.8% | -63.9pp | -32.0% | ✗ |
+| 2020-12-24 | $267.40 | - | 1.65 | -0.27 | 0.32x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -55.9% | -62.9pp | -31.0% | ✗ |
+| 2020-12-31 | $273.16 | - | 1.65 | -0.31 | 0.33x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -55.9% | -61.5pp | -33.8% | ✗ |
+| 2021-01-08 | $267.57 | - | 1.65 | -0.27 | 0.32x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -51.4% | -56.4pp | -34.1% | ✗ |
+| 2021-01-15 | $251.36 | - | 1.65 | -0.17 | 0.27x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -45.5% | -54.8pp | -31.4% | ✗ |
+| 2021-01-22 | $274.50 | - | 1.65 | -0.32 | 0.34x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -49.2% | -55.8pp | -38.3% | ✗ |
+| 2021-01-29 | $258.33 | - | 1.65 | +0.50 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -41.3% | -54.1pp | -35.6% | ✗ |
+| 2021-02-05 | $268.10 | - | 1.65 | +0.45 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -30.4% | -39.9pp | -38.8% | ✗ |
+| 2021-02-12 | $270.50 | - | 1.65 | +0.43 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -35.6% | -42.6pp | -39.7% | ✗ |
+| 2021-02-19 | $261.56 | - | 1.65 | +0.48 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -33.9% | -41.4pp | -37.9% | ✗ |
+| 2021-02-26 | $257.62 | - | 1.65 | +0.50 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -33.9% | -41.2pp | -37.2% | ✗ |
+| 2021-03-05 | $264.28 | - | 1.65 | +0.46 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -29.9% | -38.4pp | -39.0% | ✗ |
+| 2021-03-12 | $268.40 | - | 1.65 | +0.44 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -33.1% | -34.1pp | -40.0% | ✗ |
+| 2021-03-19 | $290.11 | - | 1.65 | +0.33 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -32.6% | -35.9pp | -44.5% | ✗ |
+| 2021-03-26 | $283.02 | - | 1.65 | +0.36 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -27.2% | -30.2pp | -43.2% | ✗ |
+| 2021-04-01 | $298.66 | - | 1.65 | +0.29 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -29.0% | -34.3pp | -46.3% | ✗ |
+| 2021-04-09 | $312.46 | - | 1.65 | +0.24 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -30.8% | -33.3pp | -48.9% | ✗ |
+| 2021-04-16 | $306.18 | - | 1.65 | +0.26 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -27.7% | -29.4pp | -47.7% | ✗ |
+| 2021-04-23 | $301.13 | - | 1.65 | +0.28 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -29.3% | -31.2pp | -46.7% | ✗ |
+| 2021-04-30 | $325.08 | - | 1.65 | +0.43 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -26.1% | -28.7pp | -50.5% | ✗ |
+| 2021-05-07 | $319.08 | - | 1.65 | +0.46 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -27.0% | -27.7pp | -49.4% | ✗ |
+| 2021-05-14 | $315.94 | - | 1.65 | +0.47 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -26.0% | -27.7pp | -48.6% | ✗ |
+| 2021-05-21 | $316.23 | - | 1.65 | +0.47 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -22.3% | -26.2pp | -48.4% | ✗ |
+| 2021-05-28 | $328.73 | - | 1.65 | +0.41 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -20.3% | -23.2pp | -50.0% | ✗ |
+| 2021-06-04 | $330.35 | - | 1.65 | +0.41 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -17.5% | -21.6pp | -49.8% | ✗ |
+| 2021-06-11 | $331.26 | - | 1.65 | +0.41 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -20.0% | -24.2pp | -49.5% | ✗ |
+| 2021-06-18 | $329.66 | - | 1.65 | +0.41 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -14.8% | -23.7pp | -48.6% | ✗ |
+| 2021-06-25 | $341.37 | - | 1.65 | +0.26 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -15.4% | -19.9pp | -49.8% | ✗ |
+| 2021-07-02 | $354.70 | - | 1.65 | +0.23 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -19.1% | -24.2pp | -51.0% | ✗ |
+| 2021-07-09 | $350.42 | - | 1.65 | +0.24 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.1% | -20.7pp | -49.8% | ✗ |
+| 2021-07-16 | $341.16 | - | 1.65 | +0.27 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -9.5% | -16.5pp | -47.6% | ✗ |
+| 2021-07-23 | $369.79 | - | 1.65 | +0.18 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.4% | -26.1pp | -51.0% | ✗ |
+| 2021-07-30 | $356.30 | - | 1.65 | +0.30 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -8.7% | -15.7pp | -48.3% | ✗ |
+| 2021-08-06 | $363.51 | - | 1.65 | +0.28 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -14.5% | -18.3pp | -48.5% | ✗ |
+| 2021-08-13 | $363.18 | - | 1.65 | +0.28 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -16.9% | -19.7pp | -47.7% | ✗ |
+| 2021-08-20 | $359.37 | - | 1.65 | +0.29 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -21.2% | -22.5pp | -46.5% | ✗ |
+| 2021-08-27 | $372.63 | - | 1.65 | +0.26 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -23.4% | -23.9pp | -47.8% | ✗ |
+| 2021-09-03 | $376.26 | - | 1.65 | +0.24 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -21.2% | -23.6pp | -47.6% | ✗ |
+| 2021-09-10 | $378.69 | - | 1.65 | +0.24 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -21.3% | -24.2pp | -47.3% | ✗ |
+| 2021-09-17 | $364.72 | - | 1.65 | +0.28 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.7% | -21.0pp | -44.5% | ✗ |
+| 2021-09-24 | $352.96 | - | 1.65 | +0.31 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -15.3% | -15.1pp | -41.7% | ✗ |
+| 2021-10-01 | $343.01 | - | 1.65 | +0.35 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -12.5% | -13.8pp | -39.1% | ✗ |
+| 2021-10-08 | $330.05 | - | 1.65 | +0.49 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.4% | -5.4pp | -35.7% | ✗ |
+| 2021-10-15 | $324.76 | - | 1.65 | +0.52 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -3.1% | -2.7pp | -33.4% | ✗ |
+| 2021-10-22 | $324.61 | - | 1.65 | +0.52 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -4.9% | -0.7pp | -32.3% | ✗ |
+| 2021-10-27 | $312.22 | - | 1.65 | +0.15 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -5.0% | +1.8pp | -28.6% | ✓ |
+| 2021-11-05 | $341.13 | - | 1.65 | -0.11 | 0.23x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -7.8% | -3.3pp | -33.2% | ✓ |
+| 2021-11-12 | $340.89 | - | 1.65 | -0.11 | 0.23x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -3.6% | -0.6pp | -31.9% | ✓ |
+| 2021-11-19 | $345.30 | - | 1.65 | -0.12 | 0.23x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -3.0% | -1.8pp | -31.5% | ✓ |
+| 2021-11-26 | $333.12 | - | 1.65 | +0.04 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +1.5% | -0.4pp | -27.9% | ✗ |
+| 2021-12-03 | $306.84 | - | 1.65 | +0.17 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.9% | +1.8pp | -20.3% | ✓ |
+| 2021-12-10 | $329.75 | - | 1.65 | +0.06 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.9% | +0.5pp | -24.6% | ✓ |
+| 2021-12-17 | $333.79 | - | 1.65 | +0.03 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.3% | -4.5pp | -24.2% | ✗ |
+| 2021-12-23 | $335.24 | - | 1.65 | +0.03 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.4% | +2.0pp | -23.2% | ✓ |
+| 2021-12-31 | $336.35 | - | 1.65 | +0.02 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +5.2% | +2.4pp | -22.3% | ✓ |
