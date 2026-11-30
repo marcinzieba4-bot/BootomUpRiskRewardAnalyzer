@@ -37577,6 +37577,8 @@ Judgement calls that could carry hindsight:
 - CLOUD read as out of scope for a card issuer and network;
 - the parts of the filings listed as not read, above all the investor presentations searched by keyword only.
 
+The hindsight results are in `staging/retrospective/AXP/FINDINGS.md` ("2010-2013 (hindsight)"): hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
