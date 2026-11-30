@@ -2486,25 +2486,31 @@
     "term": "Honeywell Connected Enterprise",
     "first_seen": "2018-04-20",
     "approx": true,
-    "note": "a later Honeywell software unit (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 10-Q 0000930413-18-001371 filed 2018-04-20; not read beyond the search result"
+    "note": "a later Honeywell software unit (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 10-Q 0000930413-18-001371 filed 2018-04-20; confirmed by HON 2018-2021, which read every 8-K, 10-Q and 10-K of 2017-12 to 2021-12: that 10-Q is the first of them to use the name"
    },
    {
     "term": "Garrett Motion",
-    "first_seen": "2018-09-05",
+    "first_seen": "2018-08-23",
     "approx": true,
-    "note": "the transportation business Honeywell spun off in 2018 (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0000930413-18-002815 filed 2018-09-05; not read beyond the search result"
+    "note": "the transportation business Honeywell spun off in 2018 (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0000930413-18-002815 filed 2018-09-05; moved to 2018-08-23 by HON 2018-2021, which read every 8-K, 10-Q and 10-K of 2017-12 to 2021-12: the Item 7.01 8-K of 2018-08-23 (0000930413-18-002680, accepted during the session), on the Bendix asbestos accounting, is the first of them to use the name (the Q2 2018 release says 'Garrett' alone)"
    },
    {
     "term": "Resideo",
     "first_seen": "2018-10-02",
     "approx": true,
-    "note": "the homes business Honeywell spun off in 2018 (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0001193125-18-290912 filed 2018-10-02; not read beyond the search result"
+    "note": "the homes business Honeywell spun off in 2018 (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0001193125-18-290912 filed 2018-10-02; confirmed by HON 2018-2021, which read every 8-K, 10-Q and 10-K of 2017-12 to 2021-12: that 8-K is the first of them to use the name"
    },
    {
     "term": "Honeywell Forge",
     "first_seen": "2019-07-18",
     "approx": true,
-    "note": "a later Honeywell software offering (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0000773840-19-000012 filed 2019-07-18; not read beyond the search result"
+    "note": "a later Honeywell software offering (HON); earliest hit of EDGAR full-text search for filings under CIK 773840 (from 2001), first page of results: the 8-K 0000773840-19-000012 filed 2019-07-18; confirmed by HON 2018-2021, which read every 8-K, 10-Q and 10-K of 2017-12 to 2021-12: that Q2 2019 earnings release is the first of them to use the name"
+   },
+   {
+    "term": "Honeywell Building Technologies",
+    "first_seen": "2019-02-01",
+    "approx": true,
+    "note": "a later Honeywell segment name (HON 2018-2021): Home and Building Technologies without the Homes business; the Q4 2018 earnings release (8-K 0000930413-19-000246, accepted 2019-02-01 before the open) is the first filing of 2017-12 to 2021-12 to use it (every 8-K, 10-Q and 10-K of the range read by its items and text)"
    },
    {
     "term": "Quantinuum",

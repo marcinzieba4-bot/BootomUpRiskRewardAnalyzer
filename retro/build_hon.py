@@ -43,6 +43,15 @@ AdvanSix spin-off (one AdvanSix share for every 25, effective 2016-10-01; Yahoo'
 next factor (2018-10-01). ECOMMERCE, STREAMING and ENERGY_TRANSITION go live in 2015 and are read as out of scope, the vintage's
 climate-change sentence quoted (and, in the FY2015 and FY2016 10-Ks, its one use of the word cloud), text only.
 
+(HON 2018-2021) The same rules carry on (gen_hon_1821.py): the company's EPS excluding the MTM adjustment and the one-offs each Q4
+release lists (the Tax Act charge and its adjustments, the spin-off separation costs, the Garrett-related charges), the fiscal-year
+guides' midpoints, the sales guides in dollars and the segment margin ranges. The Garrett Motion and Resideo spin-offs (Yahoo's
+1011:1000 of 2018-10-01 and 1032:1000 of 2018-10-29) are 'distributions' records like AdvanSix, so the builder now refuses dates from
+Yahoo's next factor (2025-10-30). The Q1 2020 release suspends the FY2020 guidance ('withdrawn'): no earlier field for the year stands
+after it. From the FY2019 10-K the history holds the ten fiscal years to the latest one, and a Q4 print's year that would make it
+eleven drops the first. The listing moves to Nasdaq on 2021-05-11. EV and CRYPTO go live in 2020 and are read as out of scope on the
+10-Ks' own words (text only); from the FY2019 10-K no risk factor calls a business cyclical, so the kind is DURABLE (label only).
+
 Output goes to staging/retrospective/HON until the series is added to the archive (--out archive/retrospective/HON).
 
 Usage
@@ -77,9 +86,9 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "acs_pct", "segm", "segm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "seg_note",
               "margin_note", "eps_note", "cash_note", "next_print", "source_title", "fy_actual", "fy_actual_gaap_eps"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note"}
-GUIDE_OPTIONAL = {"seg_margin_guide"}                       # (HON 2010-2013) the fiscal-year segment margin range, from Q2 2012
+GUIDE_OPTIONAL = {"seg_margin_guide", "withdrawn"}         # (HON 2010-2013) the segment margin range; (HON 2018-2021) a suspension
 YAHOO_FACTORS = {"2016-10-03": 1.0053, "2018-10-01": 1.011, "2018-10-29": 1.032, "2025-10-30": 1.061, "2026-06-29": 0.9535}
-STOP = "2018-10-01"     # (HON 2014-2017) the AdvanSix spin-off of 2016-10-03 is the 'distributions' record; the next factor needs one too
+STOP = "2025-10-30"     # (HON 2014-2017, 2018-2021) the AdvanSix, Garrett and Resideo spin-offs are 'distributions' records; the next factor needs one too
 ENGINE2 = os.path.join(HERE, "templates", "hon2_engine.py.tmpl")   # (HON 2010-2013) bounds_engine(ENGINE): one revenue year
 _GROWTH_OLD = '''    (f"Growth vs own history: {FWD_GUIDE_LABEL} {_pct_range(*FWD_GUIDE)} "
      f"vs a {REV_MEDIAN_GROWTH*100:.1f}% {len(REV_YOY)}-yr median", GROWTH_SCORE, 0.20),'''
@@ -236,6 +245,12 @@ def build(as_of, facts, raw, spx, engine, out):
                      check_pretax_margin=a["pretax_margin"], check_pretax_note=a["pretax_margin_note"],
                      prev_fy_sales_growth=a["sales_growth"], tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+    ys = sorted(int(k) for k in h["eps_normalized"])
+    if len(ys) > 10:   # (HON 2018-2021) the ten fiscal years to the latest one: a Q4 print's year that would make eleven drops the first
+        keep = {str(y) for y in ys[-10:]}
+        cut = lambda d: {k: v for k, v in d.items() if k in keep}
+        h.update(eps_normalized=cut(h["eps_normalized"]), revenue_usd_b=cut(h["revenue_usd_b"]), diluted_shares_m=cut(h["diluted_shares_m"]),
+                 eps_first_excluded={}, extended=f'{h["extended"]}; FY{ys[0] % 100:02d} leaves (the ten fiscal years to the latest one)')
     latest = prints[-1]
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
@@ -251,12 +266,18 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year: each field from the latest guide public on AS_OF that states it ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    stated = lambda k: next((g for g in reversed(guides) if g.get(k) is not None), None)
+    wd = [g for g in guides if g.get("withdrawn")]     # (HON 2018-2021) a suspended guide: no earlier field for the year stands
+    live_g = guides[guides.index(wd[-1]) + 1:] if wd else guides
+    stated = lambda k: next((g for g in reversed(live_g) if g.get(k) is not None), None)
     ge, gr = stated("eps_guide"), stated("rev_guide_usd_b")
     if ge:
         eps_now = round(sum(ge["eps_guide"]) / 2, 4)
         eps_label = f"{fy_e} EPS, guide midpoint (${eps_rng(*ge['eps_guide'])}, {ge['doc']}: {ge['eps_guide_note']})"
         eps_label_short = f"{fy_e} EPS, guide midpoint (${eps_rng(*ge['eps_guide'])}, {ge['doc']})"
+    elif wd:   # (HON 2018-2021) the year's guide suspended: the last full year's EPS stands
+        eps_now = eps_hist[last_fy]
+        eps_label = eps_label_short = (f"{fy_e}: the guide suspended ({wd[-1]['doc']}), FY{last_fy % 100:02d}'s ${money(eps_now)} "
+                                       "stands")
     else:      # no numeric EPS guide yet: the last full year's EPS stands (the rollover rule)
         eps_now = eps_hist[last_fy]
         eps_label = eps_label_short = f"{fy_e}: no numeric EPS guide yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
@@ -337,38 +358,67 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
         (as_of, "a live theme needs its scope reading for HON first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a diversified industrial"
     theme_summary = "no theme in the registry is live for a diversified industrial on this date; none has dated evidence"
+    spun = {x.get("name", "AdvanSix") for x in dists}   # (HON 2018-2021) the businesses distributed by AS_OF
     key_tail = ("Aerospace aftermarket, building controls and process automation carry the base;\n"
-                "  turbochargers and specialty materials swing with autos and chemicals.")
+                "  turbochargers and specialty materials swing with autos and chemicals.") if "Garrett Motion" not in spun else (
+               "Aerospace aftermarket, building controls and process automation carry the base;\n"
+               "  specialty materials, UOP and warehouse automation swing with chemicals, refining and capex.")
     why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (OFFSHORE is scoped "
            "to IT services), so the watch list is empty")
     if len(live) > 1:   # (HON 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the OKE, UNH and CB wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         cloud = (f"the 10-K's one use of the word cloud is a cybersecurity risk ('{h['cloud_words']}', text only)" if h.get("cloud_words")
                  else "the 10-K does not use the word cloud")
+        if h.get("cloud_text"):   # (HON 2018-2021) the 10-K's several uses of the word cloud, each quoted
+            cloud = h["cloud_text"]
         keys = {k for _, k, _ in live}
         tail = ""
-        if "ECOMMERCE" in keys:   # (HON 2014-2017) ECOMMERCE's 'distribution' is consumer retail distribution; no 10-K says e-commerce
+        if "ECOMMERCE" in keys and "Resideo" not in spun:   # (HON 2014-2017) consumer retail distribution; no 10-K says e-commerce
             tail += ("; ECOMMERCE's 'distribution' is read as the retail and consumer distribution e-commerce displaces, which Honeywell "
                      "does not run (its distribution business supplies security and fire products to installers), and the 10-K never "
                      "uses the words e-commerce or online")
+        elif "ECOMMERCE" in keys:   # (HON 2018-2021) the distribution business left with Resideo; FY2020's one 'online' quoted
+            tw = h.get("theme_words", {})
+            assert tw.get("e-commerce") == 0 and tw.get("online") == (1 if h.get("online_words") else 0), (as_of, "the 10-K's words")
+            tail += ("; ECOMMERCE's 'distribution' is read as the retail and consumer distribution e-commerce displaces, which Honeywell "
+                     "does not run (its distribution business, ADI Global Distribution, left with the Resideo spin-off of 2018-10-29), "
+                     + (f"and the 10-K's one use of the word online names online shopping as a source of demand for Honeywell's warehouse "
+                        f"automation ('{h['online_words']}'): a supplier to e-commerce, not the retail it displaces (text only)"
+                        if h.get("online_words") else "and the 10-K never uses the words e-commerce or online"))
         if "ENERGY_TRANSITION" in keys:   # (HON 2014-2017) out of scope: no reserves, no refining; the 10-K's climate words, text only
             assert h.get("climate_words"), (as_of, "ENERGY_TRANSITION's reading quotes the vintage's climate-change sentence")
             tail += ("; Honeywell holds no oil, gas or coal reserves and refines nothing (UOP licenses process technology to refiners), so "
                      f"ENERGY_TRANSITION is read as out of scope, and the 10-K's own climate words agree: '{h['climate_words']}' "
                      "(text only)")
+        if "EV" in keys:   # (HON 2018-2021) out of scope: the auto parts business left with Garrett; no electric-vehicle words
+            tw = h["theme_words"]
+            assert "Garrett Motion" in spun and tw["electric vehicle"] == 0 and tw["electrification"] == 0, (as_of, "EV's reading")
+            tail += ("; EV names auto parts suppliers among those displaced, and Honeywell's auto parts business (Transportation Systems, "
+                     "turbochargers) left with the Garrett Motion spin-off of 2018-10-01, while the 10-K uses neither the words electric "
+                     "vehicle nor electrification, so EV is read as out of scope (text only)")
+        if "CRYPTO" in keys:   # (HON 2018-2021) out of scope: no payments, banking or exchange business; no crypto words
+            tw = h["theme_words"]
+            assert tw["crypto"] == 0 and tw["blockchain"] == 0, (as_of, "CRYPTO's reading")
+            tail += ("; CRYPTO names payments networks, banks, exchanges and remittance, none of which Honeywell runs, and the 10-K uses "
+                     "neither the word crypto nor blockchain, so it is read as out of scope (text only)")
+        names = ("aerospace, building and industrial controls, materials or turbochargers" if "Garrett Motion" not in spun else
+                 "aerospace, building and industrial controls, materials, or safety and productivity products")
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a diversified industrial on this date (of the live "
-               f"themes, {scopes}: none names aerospace, building and industrial controls, materials or turbochargers; {cloud})"
+               f"themes, {scopes}: none names {names}; {cloud})"
                f"{tail}, so the watch list is empty")
         theme_summary = ("no theme in the registry is live for a diversified industrial on this date (CLOUD and OFFSHORE are scoped "
                          "to IT); none has dated evidence") if len(live) == 2 else (
                          "no theme in the registry is live for a diversified industrial on this date (CLOUD and OFFSHORE are scoped to "
                          "IT" + "".join(f", {k} to {w}" for k, w in (("ECOMMERCE", "retail and distribution"), ("STREAMING", "pay-TV"),
-                                        ("ENERGY_TRANSITION", "reserves and refining")) if k in keys) + "); none has dated evidence")
+                                        ("ENERGY_TRANSITION", "reserves and refining"), ("EV", "combustion powertrains and auto parts"),
+                                        ("CRYPTO", "payments and banking")) if k in keys) + "); none has dated evidence")
     kind = h["kind"]
     cat4 = (f"(4) Repositioning and other charges — the gap between segment margin {latest['segm']:.2f}% and pre-tax margin "
             f"{latest['ptm']:.2f}% in {latest['quarter']}: where repositioning, environmental and asbestos charges land")
@@ -391,7 +441,7 @@ def build(as_of, facts, raw, spx, engine, out):
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
-                                f"distribution from {window[0]}" + "".join(f" (days before {x['effective']} as traded, with AdvanSix)"
+                                f"distribution from {window[0]}" + "".join(f" (days before {x['effective']} as traded, with {x.get('name', 'AdvanSix')})"
                                                                            for x in dists if window[0] < x["effective"])})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
