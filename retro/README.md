@@ -35118,8 +35118,11 @@ Controls and checks (before any outcome):
   Q3 2021 release and FY2020 10-K, cited sources, were added to the scanned filings).
 - **Controls** (`controls_wm.py` on the range, in memory): 47 controls, none changes a model dated before its publication; 46 change from
   the first weekly date on or after it. 1 is inert, as expected: the Q4 2023 print's full year (its 10-K counts from the same day).
-- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): see the result
-  below.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 28 cutoffs (2022-01-07, every print and vintage date of the range, GENAI's and GLP1's first weekly dates 2022-12-02 and 2023-08-11,
+  and 2026-11-28: 731 to 987 dates each), 0 files changed and no planted text; the plants now include a later dollar revenue guide on the
+  base the history holds and the vintage's later oil and gas customer and AI words. The leak scan's 27 coincidence hits are among the
+  models it rebuilds unchanged.
 
 Seen in the build (method behaviour, not tuned). The window's median rises from 21.1x to 27.4x as the adjusted 2012-2016 days leave it,
 while WM traded at 26.7-40.1x the last full year's adjusted EPS (no EPS guide), the 51st-100th percentile:
