@@ -1745,7 +1745,9 @@ try:
                            # for every year guided before CUTOFF and for the cutoff's year and the next, a later Q4 print with absurd
                            # full-year actuals for the year after the latest vintage, and a later restatement of the last print before
                            # CUTOFF (UPS 2008-2009); a later growth-stated range and a planted 'why' (UPS 2010-2013); a later
-                           # point, a later revenue growth guide and planted e-commerce words (UPS 2014-2017)
+                           # point, a later revenue growth guide and planted e-commerce words (UPS 2014-2017); a later withdrawal, a
+                           # later 'no guide' statement, a later margin target, planted competitor and electric vehicle words, and a
+                           # later Q4 print's restatement of the year before (UPS 2018-2021)
         last.pop("restated", None)
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
@@ -1778,7 +1780,19 @@ try:
         q4["fy_actual"] = {"fy": y0, "fy_label": "FY99", "eps": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
                            "sales_growth": -99.0, "margin": -99.0, "margin_note": "PLANTED", "pretax_margin": -99.0,
                            "pretax_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "note": "PLANTED"}
+        q4["fy_actual"]["prior_eps"] = {"fy": y0 - 1, "eps": 0.01, "was": v0["eps_normalized"].get(str(y0 - 1), 0.0), "note": "PLANTED"}
         f["prints"].append(q4)
+        # (UPS 2018-2021) a later withdrawal, 'no guide' statement and operating margin target for every year guided before CUTOFF and
+        # the next two; planted competitor and electric vehicle words in the later vintage
+        f.setdefault("margin_guides", [])
+        for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "withdrawn": True,
+                                    "quote": "PLANTED"})
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "none_given": True,
+                                    "quote": "PLANTED"})
+            f["margin_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                       "quote": "PLANTED 99.0%", "op_margin_pct": 99.0})
+        v.update(ecommerce_competitor_quote="PLANTED", ev_quote="PLANTED", theme_absent=["crypto", "blockchain"])
         p0 = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
         p0["restated"] = list(p0.get("restated", [])) + [{"published": later, "source": p0["source"], "eps_q": 0.01,
                                                           "eps_q_prior": 9.99, "note": "PLANTED", "fy_eps": 0.01}]

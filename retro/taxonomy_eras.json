@@ -2441,6 +2441,18 @@
     "note": "a later UPS acquisition (UPS 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1090727 (from 2001); approximate"
    },
    {
+    "term": "better not bigger",
+    "first_seen": "2020-10-28",
+    "approx": true,
+    "note": "UPS's strategic framework from 2020 (UPS 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1090727 (from 2001): the 8-K 0001090727-20-000044 (Q3 2020 release); approximate"
+   },
+   {
+    "term": "Roadie",
+    "first_seen": "2021-11-04",
+    "approx": true,
+    "note": "a UPS acquisition (crowdsourced local delivery) (UPS 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1090727 (from 2001): the 10-Q 0001090727-21-000042; approximate"
+   },
+   {
     "term": "Performance Materials and Technologies",
     "first_seen": "2012-01-27",
     "approx": true,

@@ -33646,6 +33646,147 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/UPS/FINDINGS.md`: hypotheses, never inputs.
 
+### UPS 2018-2021: the FY2017-FY2020 vintages, the 2020 withdrawal, the 2021 margin targets, EV and CRYPTO out of scope
+
+Built on 2026-11-30 at the owner's request ("find newest code. do retrospective analysis for UPS, 2018-2021. same rules as before"),
+on the branch `claude/sharp-albattani-rdvlgi` as the coordinating session named it (its commit "Merge UPS 2014-2017 ..."); nothing else
+was merged in. A new session: the 2008-2017 outcomes and findings were not opened, and no 2026 analysis of UPS (`data/business_profiles.json`,
+`scripts/quality_classify.py`) was. The method is still r2, rule T and the engine frozen. Outputs go to `staging/retrospective/UPS/`.
+
+```bash
+python3 retro/tools/edgar.py index 1090727 <dir>
+python3 retro/tools/edgar.py fetch 1090727 <dir> --from 2017-12-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/ups/gen_ups_1821.py --filings <dir> --facts-in <2008-2017 sheet>   # -> retro/facts/UPS.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ups_1821.json                               # 303/303
+python3 retro/build_ups.py --weekly 2018-01-01 2021-12-31                                      # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/UPS/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/ups/controls_ups_1821.py; python3 retro/generators/ups/sens_ups_1821.py <scratch>
+python3 retro/tools/leak_scan.py UPS --from 2018-01-01; python3 retro/tools/forward_refs.py UPS --from 2018-01-01
+python3 -I retro/tools/selftext.py UPS --filings <dir> --from 2018-01-01 --allow April "TNT Express"
+```
+
+**A full-data batch.** `www.sec.gov` served every document (44 filings) to `edgar.py`'s plain client name (no contact address), and
+`efts.sec.gov` answered the same client for the two anachronism dates.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases Q4 2017 to Q3 2021 (8-K exhibit 99.1
+and, from Q4 2018, the financial schedules of exhibit 99.2: the quarter's and the year's 'Selected Financial Data' and 'Selected Operating
+Data' tables, the 'As adjusted income data' rows and their footnotes, the non-GAAP reconciliations, the outlook paragraphs), the
+transformation conference 8-K of 2018-09-13, the UPS Freight sale 8-K of 2021-01-25 (Items 2.06 and 7.01), and Items 1, 1A, 5, 6 and 7's
+overview and the statements of cash flows of the FY2017-FY2020 10-Ks. Every other 8-K of the range was read by its items and title
+(officers, directors and their awards, the annual meeting votes, the debt offerings of 2019-03-15, 2019-08-16 and 2020-03-25, the investor
+conference notice of 2020-03-02, which gives no figure, the corporate governance guidelines, the Boeing 767 order of 2021-12-21): none
+gives a fiscal-year guide. **Not read:** the 10-Qs, the proxy statements, the conference presentations and the June 2021 Investor and
+Analyst Day (no 8-K carries it). The source ids are `UP72`-`UP92`. Decided on 2026-11-30, before any 2018-2021 model was built or scored:
+
+- **Prints.** As in 2008-2017 (the release's own tables, each figure against the year-ago quarter as that release shows it; the 'As
+  adjusted' rows where the quarter's table prints them, the ACN rule; each print dated by its 8-K's acceptance, every one of the range
+  before the open on its release day). New layouts: from Q4 2018 the tables are the financial schedules filed as exhibit 99.2 (the
+  generator takes the exhibit that holds the quarter's 'Selected Financial Data' table); from 2020 the adjusted rows are titled 'As
+  adjusted income data (1):' and in 2021 'As Adjusted Income Data (1):' (matched case-insensitively); footnote markers ' (1) (2)' are
+  matched. Q1 2018 prints no adjusted rows (as reported); the other fifteen do. From Q1 2018 the year-ago quarters are recast for the
+  accounting standards adopted in 2018 (ASC 606 and the pension cost presentation, applied retrospectively), as each release shows them.
+  The items the adjusted rows exclude: the mark-to-market losses (and the Q1 2021 gain), the 2017 Tax Act benefit, the transformation
+  strategy costs (2018-2021), the 2019 legal contingencies, the UPS Freight goodwill and other asset impairment (Q4 2020) and the gain on
+  its divestiture (Q2 2021). The Q4 2020 release's GAAP year ($1.64, a $556 million impairment) is revised by the FY2020 10-K ($1.54, $686
+  million); the adjusted figures the models read are the same in both, so no `restated` record.
+- **History: four vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2017 10-K
+  (accepted after the close, 2018-02-22), the FY2018 10-K (2019-02-22), the FY2019 10-K (2020-02-21) and the FY2020 10-K (2021-02-23). The
+  10-Ks print GAAP only, so the company's adjusted figures come from the Q4 releases: **2017 $6.01** (without the $800 million
+  mark-to-market loss and the $258 million income tax benefit of the Tax Cuts and Jobs Act; GAAP $5.61), **2018 $7.24** (without $360
+  million of transformation strategy costs and the $1.627 billion mark-to-market loss; GAAP $5.51), **2019 $7.53** (without $255 million of
+  transformation strategy costs, a $97 million increase in legal reserves and the $2.387 billion mark-to-market loss; GAAP $5.11), **2020
+  $8.23** (without $904 million of transformation and other costs, the UPS Freight impairment among them, and the $6.484 billion
+  mark-to-market loss; GAAP $1.54). The mark-to-market loss stays a one-off the company figure excludes (the 2010-2017 reading); the Tax Act
+  benefit is a one-off (the JPM, LMT and CB rule); **the transformation strategy costs are read as charges of a restructuring program the
+  company lists** (the ACN rule, as the 2010 domestic restructuring charge was), though they recur in each year 2018-2021. Each Q4 print
+  carries its year until the 10-K (`fy_actual`). **New: the Q4 2018 release restates FY2017 to $6.00** on the new accounting standards
+  ('prior_eps' on its full year, from its own date; the FANG 2022-2026 encoding of a release restating the year before), and the later
+  vintages keep $6.00; 2014-2016 keep the company's figures as first published (a seam). Revenue and shares from each 10-K's Item 6: **the
+  FY2018 10-K restates 2014-2017 revenue** (ASC 606: 2017 $65.872B to $66.585B, 2014 $58.232B to $59.178B), so the FY2018-FY2020 vintages
+  carry the restated years and 2013 and earlier as first published (a seam at 2013-2014, as published); shares are unchanged (asserted).
+- **Builder fix (new, no earlier model moves):** a Q4 print's full year extended the history while its year was not in the vintage; once
+  the ten-year window drops 2007 (the FY2017 vintage), the 2007 and 2008 Q4 prints would have re-entered the history. A Q4 print's year is
+  now used only while it is newer than the vintage's latest year. The 2008-2017 rebuild is byte-identical (523 of 523 models).
+- **Current-FY EPS: the latest fiscal-year EPS range's midpoint** (the releases; the guides exclude the items the company lists). FY2018:
+  $7.03-7.37 (Q4 2017 to Q3 2018); FY2019: $7.45-7.75 (Q4 2018 to Q3 2019); FY2020: $7.76-8.06 (Q4 2019). **New: the Q1 2020 release
+  withdraws it** ("the company is withdrawing its previously issued 2020 revenue and diluted earnings per share growth guidance";
+  `withdrawn`, the SPGI, V and UNH encoding), so FY19's $7.53 stands from 2020-04-29 (the rollover rule), and the Q2-Q3 2020 and the
+  Q4 2020-Q1 2021 releases' statements that no revenue or EPS guidance is given are quoted (`none_given`, text only): **FY2021 has no EPS
+  guide**, so FY20's $8.23 stands on every 2021 date. The quarter guides, the Q4 2018 release's operating profit words and the
+  transformation conference's incremental $1.00-1.20 by 2022 are display only (`quarter_guides_display`).
+- **New: a guided margin step for 2021.** The Q2 2021 release's "consolidated operating margin of approximately 12.7%" and the Q3 2021
+  release's "consolidated adjusted operating margin target to approximately 13.0%" are fiscal-year margin targets in numbers, method r2's
+  guided step (the HON, CRM and ACN rule; `margin_guides`), from the FY2020 vintage's operating margin excluding the listed items
+  (10.30%): MARGIN_CONTRIB +18.9%, then +20.8% (BASE +31% to +35%/yr on 2021-07-28 to 2021-12-31). The Q2 wording states no basis; UPS's
+  releases since 2018 had said "The company provides guidance on an adjusted (non-GAAP) basis ...", so it is read on the adjusted basis,
+  as the Q3 target is (decided here). FY2020's base includes UPS Freight (sold 2021-04-30) and the targets do not, as published (a seam).
+- **Unchanged:** no revenue guide in numbers in any filing, so BASE is the latest quarter's revenue growth as reported plus the buyback
+  (+7% to +11% in 2018, +0.3% to +8% in 2019, +4% to +16% in 2020, +9% to +27% in 2021); the dividend is each vintage's declared rate
+  ($0.91, $0.96, $1.01, $1.02 a quarter); the listing (no split or distribution in Yahoo's series to 2021); the signals and their rule-T
+  thresholds; UPS Freight's divestiture in the figures as published.
+- **Durability: CYCLICAL, risk 2.** The FY2017-FY2018 10-Ks keep the risk factor "General economic conditions, both in the U.S. and
+  internationally, may adversely affect our results of operations." with "The factors that create cyclical changes to the economy and to
+  our business are beyond our control, may adversely impact our credit rating ..."; the FY2019-FY2020 10-Ks word it "Changes in general
+  economic conditions, in the U.S. and internationally, may adversely affect us." and "Our operations are subject to cyclicality affecting
+  national and international economies in general, ...". Each vintage's overview sentence is quoted.
+- **Themes: EV (live 2020-01-01) and CRYPTO (2020-10-21) read as out of scope.** EV's scope names ICE powertrains, auto parts suppliers and
+  fuel retail; UPS buys vehicles: the FY2019 10-K's one electric vehicle sentence is its purchase commitment ("... our January 29, 2020
+  announced commitment to purchase 10,000 electric vehicles."), quoted (`ev_quote`); the FY2018 and FY2020 10-Ks name none. No 10-K of the
+  range names crypto or blockchain (`theme_absent`, the OKE encoding, checked by the generator). ECOMMERCE stays out of scope (the 2014-2017
+  reading, frozen): each vintage's own e-commerce volume sentence is quoted, and from the FY2019 10-K its competition paragraph's "large
+  transportation and e-commerce companies that are making significant investments in their capabilities" is quoted too
+  (`ecommerce_competitor_quote`, text only), read as delivery competition, not the retail distribution the scope names. The watch list
+  stays empty and the theme slot at 2/4.
+- **Anachronism list:** "better not bigger" (2020-10-28, the Q3 2020 release) and Roadie (2021-11-04, the Q3 2021 10-Q) join
+  `taxonomy_eras.json`, each the earliest file date on the first page of EDGAR full-text search results under CIK 1090727 (approximate);
+  no model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **Regression:** the 2008-2017 rebuild is byte-identical (523 of 523 models; the 2013-12-31 date of the 2010-2013 batch built on its own);
+  `gen_ups_1821.py` asserts every 2008-2017 fact unchanged.
+- **`retro_tool run` passes on all 209 dates** (2018-01-05 to 2021-12-31) on its first run after the builder fix (an earlier build, before
+  validation, showed the re-entered 2007 and 2008 years at 2020-01-03, which led to the fix; it was deleted and rebuilt).
+- **Controls** (`controls_ups_1821.py`, in memory): each print's revenue +10%, each vintage's last-year EPS and revenue, each Q4 print's
+  full-year EPS and the FY2017 restatement, each EPS range +$0.10, the withdrawal dropped, each margin target +1 point: 37 controls, none
+  changes a model dated before its publication, all 37 change from the first weekly date on or after it.
+- **Leak scan:** 0 hits in 71,736 (model, later token) pairs; positive control 209 of 209. **Forward references:** 0 in 57 facts.
+  **Self-text scan:** 0 misses in 722 tokens with `--allow April "TNT Express"` (the one miss is the 2013 clause the vintages carry from
+  the Q4 2013 release, `UP48`, public 2014-01-31, whose filing is not in this batch's download).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): see below.
+
+Seen in the build (method behaviour, not tuned). The window is UPS's own ten years (median 17.7-18.7x), the EPP floor 15-16x:
+- **CHEAP 128, RICH 43, FAIR 38 of 209 dates;** tiers BUY 99, WATCHLIST 51, ACCUMULATE 36, AVOID 23. 2018: RICH 4 (January, FY17E
+  $5.975 at 21-22x), CHEAP 34 and FAIR 14 on FY18E $7.20 (13-18x); 2019: CHEAP 52 (FY19E $7.60 at 12-16x); 2020: CHEAP 31 to 2020-07-31
+  (FY20E $7.91, then FY19's $7.53 after the withdrawal), RICH 22 from 2020-08-07 (the price at 19-23x on FY19's $7.53); 2021: CHEAP 11,
+  FAIR 24, RICH 17 (FY20's $8.23 at 19-26x; BASE on 2021's +9% to +27% revenue growth, plus the margin step from 2021-07-28).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed; `sens_ups_1821.py`; no outcome consulted):
+- **every data signal at its BEAR value: 70 classes** (CHEAP to RICH 26, FAIR to RICH 38), no tier; **at XBULL:** 41 classes;
+- **BASE on U.S. domestic volume growth** instead of revenue: 59 classes, 85 tiers;
+- **no EPS guide (the last full year's EPS): 51 classes**, all in 2018 (2018-02-02 to 2019-01-25);
+- **2017-2019 at GAAP** (5.61, 5.51, 5.11; 2020's GAAP $1.54 would fail the AAPL FY2002 test and has no excluded-year encoding): 42
+  classes, 51 tiers, from 2020-04-29;
+- **a five-year P/E window:** 24 classes, 36 tiers;
+- **the 2021 margin step from FY2020's GAAP margin** (9.08%): 19 classes (FAIR to CHEAP 12, RICH to FAIR 7); **no margin step:** 16
+  classes (FAIR to RICH 14);
+- **the transformation strategy costs read as recurring** (2018-2020 less their after-tax $0.31, $0.23, $0.31 a share): 15 classes, 24 tiers;
+- **the prints as reported:** 2 classes; **the FY2020 withdrawal not read** (the range stands): 1 class, 19 tiers; **FY2017 at $6.01** (no
+  restatement): 0.
+
+Judgement calls that could carry hindsight:
+- the transformation strategy costs (2018-2021) read as a listed restructuring program the company figure excludes, though they recur
+  every year of the range (15 classes as recurring), and the mark-to-market losses and the Tax Act benefit as one-offs (2017-2019 at GAAP
+  moves 42);
+- the 2021 margin targets as a guided step, the Q2 target's unstated basis read as adjusted, and FY2020's base with UPS Freight in it (16
+  classes without the step, 19 from the GAAP base);
+- the Q1 2020 withdrawal read as leaving FY2020 without a guide (1 class, 19 tiers), and no FY2021 EPS anchor but FY20's $8.23;
+- ECOMMERCE kept out of scope although the FY2019-FY2020 10-Ks name e-commerce companies among UPS's competitors (text only: the theme slot
+  stays 2/4 either way unless an encoding scored it), and EV out of scope for a buyer of electric vehicles;
+- the frozen signals and window, chosen by builders who know the later years (signals at BEAR 70 classes, a five-year window 24);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/UPS/FINDINGS.md`: hypotheses, never inputs.
+
 ## HON (Honeywell International Inc.): the forty-third ticker, in staging, 2008-2009
 
 The HON series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
