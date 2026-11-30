@@ -25,13 +25,19 @@ AXP model was built or scored):
   - guided margin step: none; the margin signal uses the latest quarter's pre-tax margin change;
   - dividend: the latest declared quarterly rate, each from the first filing that states it ('dividends').
 A Q4 release's full year extends the history until the 10-K, and the prior year it republishes on its own basis is restated from the
-release until that 10-K ('restates', the LMT and CB encoding). The kind is DURABLE (no 10-K of FY2006-FY2008 calls the business
-cyclical). No disruption theme in taxonomy_eras.json is live for a card issuer and network in 2008-2009, so the builder refuses events,
-listings, company names and any live theme beyond OFFSHORE until an encoding is decided, and any Yahoo factor it does not know.
+release until that 10-K ('restates', the LMT and CB encoding). The kind is DURABLE (no 10-K of FY2006-FY2012 calls the business
+cyclical). No disruption theme in taxonomy_eras.json is live for a card issuer and network in 2008-2013: from CLOUD's live date
+(2012-10-30) the 'why' quotes every live theme's registered scope (none names card payments; no FY2009-FY2012 10-K names cloud). The
+builder refuses events, listings, company names and any live theme beyond OFFSHORE and CLOUD until an encoding is decided, and any
+Yahoo factor it does not know.
+
+2010-2013 (retro/README.md, "AXP 2010-2013", facts from retro/generators/axp/gen_axp_1013.py): four more vintages (the FY2009-FY2012
+10-Ks), FY2012 at the Q4 2012 release's EPS excluding its listed one-offs ($4.40; the ACN rule) in every vintage that holds the year,
+no guide in numbers in any filing (FY2010-FY2013: the last full year stands), dividends $0.20 (2012-03-26) and $0.23 (2013-04-30).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted after the close and is dated the next trading day; on
-a Friday (Q1 2008, Q1-Q3 2009) that day is the week's date and the print, public before its open, meets its close (the AVGO, CRM and
+is the first trading day after it. Every earnings 8-K of 2007-2013 was accepted after the close and is dated the next trading day; on
+a Friday (Q1 2008, Q1-Q3 2009, Q4 2009, Q1-Q3 2010, Q4 2011, Q4 2012) that day is the week's date and the print, public before its open, meets its close (the AVGO, CRM and
 SCHW rule).
 
 Output goes to staging/retrospective/AXP until the series is added to the archive (--out archive/retrospective/AXP).
@@ -153,8 +159,8 @@ def build(as_of, facts, raw, spx, engine, out):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the AXP builder has no encoding for {kind}; decide one first")
     live = sorted(k for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of)
-    if live != ["OFFSHORE"]:
-        sys.exit(f"{as_of}: live themes {live}: the AXP builder reads only OFFSHORE (out of scope); decide the others first")
+    if live not in (["OFFSHORE"], ["CLOUD", "OFFSHORE"]):
+        sys.exit(f"{as_of}: live themes {live}: the AXP builder reads only OFFSHORE and CLOUD (out of scope); decide the others first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -284,6 +290,16 @@ def build(as_of, facts, raw, spx, engine, out):
     cat4 = (f"(4) Credit — provisions for losses {latest['credit_cost']:.1f}% of revenues in {latest['quarter']} "
             f"({latest['credit_cost_bp']:+.0f}bp YoY): the cost of the lending book")
     why = h["why"]
+    # (AXP 2010-2013) from CLOUD's live date (2012-10-30) every live theme is quoted with its registered scope (the SCHW, CB and UNH
+    # wording): none names a card issuer or network, and no 10-K of FY2009-FY2012 names cloud (gen_axp_1013.py asserts it)
+    themes = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
+    if [k for _, k, _ in themes] != ["OFFSHORE"]:
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(themes))
+        head_why = why.split("; no theme in taxonomy_eras.json is live")[0]
+        assert head_why != why, (as_of, "the vintage's why lost its theme clause")
+        why = (head_why + "; no disruption theme in taxonomy_eras.json is live for a card issuer and network on this date (of the live "
+               f"themes, {scopes}: none names card payments, and no 10-K names cloud or offshore delivery), so the watch list is "
+               "empty and these words stay here (the PEP obesity rule)")
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
     same_day = [p for p in prints if p["published"] == as_of]

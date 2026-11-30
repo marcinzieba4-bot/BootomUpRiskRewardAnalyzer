@@ -38,3 +38,51 @@ Hypotheses (hindsight; to be tested on other tickers and periods, never folded b
   matched the smaller gains that followed.
 - **The signals at their BEAR values** (22 classes to RICH, all from 2009-08-07) would have cost the late-2009 dates, which beat SPY
   (+31pp median for April-December 2009): a hypothesis that credit-cost and revenue signals at the trough read late for a card issuer.
+
+## 2010-2013 (hindsight)
+
+Patterns seen in `outcome.json` for the 209 AXP weekly dates of 2010-01-08 to 2013-12-31. They are **labels and hypotheses**: never
+feed them back into the method or the fact sheet, and never into another ticker. The batch was scored only after its point-in-time
+build, validation outputs, README section and firewall result were committed and pushed (a8f1daac4, f2a197f65, 72703df8a), on
+2026-11-30, in a session that had not opened the 2008-2009 outcomes or findings before then. Every date has its 6-month, 1-, 2- and
+3-year horizons. Total returns include the dividends ($0.18, $0.20, then $0.23 a quarter); the 15%/yr hurdle is +32.2% over two years.
+"Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat SPY, FAIR land within +/-15pp of SPY, RICH lag it. Tables:
+`python3 retro/generators/axp/findings_tables_1013.py`.
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| 2010 (FY09's $1.54 from 2010-01-22) | 52 | +38.2% | +18.5% to +58.8% | 44 | 52 | +25.1% | 1 of 52 |
+| 2011 (FY10's $3.35 from 2011-01-26) | 52 | +52.8% | +33.3% to +93.4% | 52 | 52 | +30.2% | 49 of 52 |
+| 2012 (FY11's $4.09 from 2012-01-20) | 52 | +62.6% | +47.5% to +88.9% | 52 | 52 | +48.3% | 52 of 52 |
+| 2013 (FY12's $4.40 from 2013-01-18) | 53 | +9.4% | -20.4% to +58.8% | 7 | 6 | +14.4% | 21 of 53 |
+| class CHEAP | 114 | +58.3% | +18.5% to +93.4% | 108 | 108 | +44.4% | 109 of 114 |
+| class FAIR | 30 | +9.4% | +0.8% to +49.2% | 1 | 1 | +14.5% | 2 of 30 |
+| class RICH | 65 | +35.5% | -20.4% to +58.8% | 46 | 53 | +23.4% | 12 of 65 |
+| tier BUY | 102 | +60.0% | +29.6% to +93.4% | 101 | 101 | +45.2% | 101 of 102 |
+| tier ACCUMULATE | 18 | +27.5% | +13.4% to +58.8% | 7 | 6 | +34.8% | 9 of 18 |
+| tier WATCHLIST | 24 | +7.6% | +0.8% to +20.8% | 0 | 2 | +12.2% | 1 of 24 |
+| tier AVOID | 65 | +35.6% | -20.4% to +58.8% | 47 | 53 | +23.6% | 12 of 65 |
+| all | 209 | +45.6% | -20.4% to +93.4% | 155 | 162 | +29.9% | 123 of 209 |
+
+3y (209 dates): median +59.7%, beat SPY 110; 2-yr scenario landing: BEAR 0, BASE 153, BULL 56, XBULL 0
+
+By class and year: RICH 2010 (50 dates) median +38.2% over two years, +12.0pp over SPY, held on none; RICH 2013 (12 dates, from
+2013-10-18) median -12.7%, -32.1pp, held on all 12; FAIR 2013 (29) median +9.4%, -20.4pp, held on 2; CHEAP 2013 (12, January to
+April) median +35.9%, -4.5pp, held on 7.
+
+Hypotheses (hindsight; to be tested on other tickers and periods, never folded back):
+- **The CHEAP call held on 109 of 114 dates**, all but one of them 2011-2012 (FY10's $3.35 and FY11's $4.09 at 12x-16x against an
+  18x-21x ten-year median): median +58.3% over two years, 108 cleared the hurdle and 108 beat SPY.
+- **RICH in 2010 was wrong on all 50 dates.** With no guide in any filing, the current year rested on FY2009's trough EPS ($1.54, after
+  the credit losses and the preferred accretion), so a recovering earner looked 25x-31x; the stock beat SPY on every 2010 date (FY2010
+  printed $3.35). The rollover rule's last full year is a poor anchor in the first year out of a trough when the company gives no guide;
+  the 2008-2009 batch's CHEAP calls on the same series rested on the year before the trough. A hypothesis about the rollover rule, not
+  a rule.
+- **2013 was the year the multiple caught up.** From March the price reached the ten-year median on FY12's $4.40: FAIR (29 dates)
+  lagged SPY by a median 20pp, which the FAIR call (within +/-15pp) missed on 27; the RICH calls from the day after the Q3 2013 print
+  (20x against 17x) held on all 12, the stock -13% over two years while SPY rose.
+- **The BULL scenario was reached on 56 dates and BEAR never** (BASE 153): the 2-year landings sat in BASE-BULL for a franchise whose
+  multiple re-rated from 12x to 20x over the four years.
+- **What carries the classes:** the ten-year window (a five-year one moves 114 classes), the signals (64 at BEAR), FY2012's adjusted
+  EPS (33, all 2013). FY2012 at GAAP $3.89 would have made 23 of the FAIR dates RICH (which held on 2013's weak returns) and 10 CHEAP
+  dates FAIR; the adjusted figure was decided before scoring, and the comparison is hindsight.
