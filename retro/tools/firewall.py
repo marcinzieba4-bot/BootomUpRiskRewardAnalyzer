@@ -49,6 +49,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 CHTR         # the CHTR gate, and from 2019-02-01 its models (retro/README.md, "CHTR 2008-2009" to "CHTR 2018-2021")
     python3 retro/tools/firewall.py 2009-01-01 UPS          # the UPS series (United Parcel Service, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2013-01-01 FANG         # the FANG gate, and from 2014-02-21 its models (retro/README.md, "FANG 2008-2009", "FANG 2014-2017", "FANG 2018-2021", "FANG 2022-2026")
+    python3 retro/tools/firewall.py 2016-07-01 PYPL         # the PYPL gate, and from 2016-01-29 its models (retro/README.md, "PYPL")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -256,7 +257,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "TRGP": "staging/retrospective/TRGP", "OKE": "staging/retrospective/OKE", "UPS": "staging/retrospective/UPS",
           "HON": "staging/retrospective/HON",
           "WM": "staging/retrospective/WM",
-          "MMM": "staging/retrospective/MMM"}[TICKER]
+          "MMM": "staging/retrospective/MMM",
+          "PYPL": "staging/retrospective/PYPL"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
 # absurd values for every field the builder reads from a print
@@ -713,6 +715,103 @@ if TICKER == "FANG":   # the gate's test (the CHTR encoding; retro/README.md, "F
                 for arr in blk.values():
                     if isinstance(arr, list):
                         for i, t in enumerate(r["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *built], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if gate_bad or mchanged or mplanted else 0)
+if TICKER == "PYPL":   # the gate's test and the models' (the FANG encoding; retro/README.md, "PYPL"): in memory, a later vintage with a
+                       # twelve-month year of the opposite sign to the real facts' verdict after the plant, so that the control sees it;
+                       # every weekly date before CUTOFF must keep its exact refusal or pass, and the planted vintage must change the gate
+                       # on the dates after it until a real later vintage
+    sys.path.insert(0, os.path.join(ROOT, "retro"))
+    import build_pypl
+    with open(FACTS, encoding="utf-8") as fh:
+        f0 = json.load(fh)
+    f1 = copy.deepcopy(f0)
+    pypl, spx = build_pypl.trading_days("PYPL"), build_pypl.trading_days("^GSPC")
+    g = lambda d, f: build_pypl.gate(d, f, {k: c for k, c in pypl.items() if k <= d})
+    probe = [d for d in sorted(spx) if d >= later][:1]
+    sign = -1 if probe and not g(probe[0], f0) else 1
+    f1["history_vintages"].append({"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY99", "eps_basis": "PLANTED",
+                                   "periods": {"2099": {"issuer": "PLANTED", "start": "2099-01-01", "end": "2099-12-31", "months": 12,
+                                                        "revenue_m": 0.01, "net_income_m": 99.99, "eps_diluted": 99.99 * sign,
+                                                        "eps_pro_forma": None}}})
+    f1["no_dividend"].append({"published": later, "source": "PLANTED", "quote": "PLANTED"})
+    before = build_pypl.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
+    nxt = min([v["published"] for v in f0["history_vintages"] if v["published"] > later] + ["9999-12-31"])
+    after = [d for d in build_pypl.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx)
+             if d < nxt]
+    changed = [d for d in before if g(d, f0) != g(d, f1)]
+    moved = [d for d in after if g(d, f0) != g(d, f1)]
+    print(f"{len(before)} weekly dates before {cutoff}: {len(changed)} refusals changed by the planted later facts; "
+          f"control: {len(moved)} of {len(after)} dates after {later} changed")
+    gate_bad = bool(changed) or not after or len(moved) != len(after)
+    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(1 if gate_bad else 0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        f = copy.deepcopy(f0)
+        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
+        r = {"rev_m": 5.0, "rev_prior_m": 400.0, "te_m": 4.0, "te_prior_m": 1.0, "tl_m": 0.5, "tl_prior_m": 1.0, "oi_m": -99.0,
+             "oi_prior_m": 99.0, "pti_m": -99.0, "pti_prior_m": 99.0, "ni_m": -99.0, "eps_q": 0.01, "eps_q_prior": 9.99, "dil_sh_m": 1.0,
+             "accounts_m": 1.0, "accounts_prior_m": 100.0, "tpv_m": 1.0, "tpv_prior_m": 100.0}
+        tm = lambda rv, t, l: (rv - t - l) / rv * 100
+        pc = lambda a, b: round(round((b / a - 1) * 100, 2), 1)
+        test = {"fy": 2099, "net_income_m": 0.01, "listed_charges_m": 0.0, "listed_benefits_m": 0.0, "items_m": {}, "eps_gaap": 0.01,
+                "loss": False, "distorted": False, "kept": True, "source": "PLANTED"}
+        last.update(published=later, release=later, release_time="PLANTED", quarter="Q4 2099", fy=2099, q=4, raw=r, next_print="PLANTED",
+                    sales_b=round(r["rev_m"] / 1000, 4), sales_pct=pc(400.0, 5.0), tpv_pct=pc(100.0, 1.0), accounts_pct=pc(100.0, 1.0),
+                    txn_margin=round(tm(5.0, 4.0, 0.5), 2), txn_margin_bp=round((tm(5.0, 4.0, 0.5) - tm(400.0, 1.0, 1.0)) * 100, 1),
+                    op_margin=round(-99.0 / 5.0 * 100, 2), op_margin_bp=round((-99.0 / 5.0 - 99.0 / 400.0) * 10000, 1),
+                    guide={"fy": 2100, "quotes": ["PLANTED"], "eps_gaap": [0.01, 0.02], "fy_rev_fxn": [-50.0, -40.0],
+                           "fy_rev_spot": [-50.0, -40.0], "fy_rev_usd_b": [0.01, 0.02], "basis_quote": "PLANTED",
+                           "q_guide": {"quarter": "Q1 2100", "rev_fxn": [-50.0, -40.0], "rev_spot": [-50.0, -40.0],
+                                       "rev_usd_b": [0.01, 0.02], "eps_gaap": [0.01, 0.02]}},
+                    fy_actual={"fy": 2099, "eps_gaap": 0.01, "revenue_m": 0.01, "revenue_prior_m": 99.0, "diluted_shares_m": 1.0,
+                               "pretax_m": 0.01, "net_income_m": 0.01, "op_m": -99.0, "te_m": 1.0, "tl_m": 1.0, "revenue_usd_b": 0.0,
+                               "pretax_margin": -99.0, "op_margin": -99.0, "sales_growth": -99.0, "tax_rate": 0.99, "fcf_m": -99.0,
+                               "one_off_test": test, "prior_year": {"fy": 2098, "eps_gaap": 0.01, "revenue_m": 99.0, "net_income_m": 0.01,
+                                                                     "diluted_shares_m": 1.0, "one_off_test": {**test, "fy": 2098}}})
+        f["prints"].append(last)
+        v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"]))
+        v.update(published=later, source=last["source"], fy_label="FY99", eps_basis="PLANTED")
+        for k in v["periods"]:
+            v["periods"][k].update(eps_diluted=0.01, revenue_m=0.01)
+        v.update(eps_normalized={k: 0.01 for k in v["eps_normalized"]}, revenue_usd_b={k: 0.01 for k in v["revenue_usd_b"]},
+                 diluted_shares_m={k: 1.0 for k in v["diluted_shares_m"]}, groups=[["PLANTED", 1, -99]],
+                 eps_excluded={k: "PLANTED" for k in v["eps_excluded"]},
+                 **{k: "PLANTED" for k in ("normalization", "revenue_note", "shares_note", "business_quote", "competition_quote",
+                                            "no_dividend_quote", "groups_basis", "cloud_quote", "fcf_label", "listing_quote")},
+                 **{k: -99.0 for k in ("prev_fy_op_margin", "prev_fy_txn_margin", "check_pretax_margin", "tax_rate", "fcf_b",
+                                        "prev_fy_sales_growth")})
+        f["history_vintages"].append(v)
+        f["no_dividend"].append({"published": later, "source": last["source"], "quote": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            rr = d["chart"]["result"][0]
+            for blk in rr["indicators"].get("quote", []) + rr["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(rr["timestamp"]):
                             if t >= ts_cut and arr[i] is not None:
                                 arr[i] *= 10
             with open(c, "w") as fh:

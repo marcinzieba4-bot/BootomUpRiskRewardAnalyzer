@@ -2607,6 +2607,30 @@
     "first_seen": "2024-02-27",
     "approx": true,
     "note": "the name of 3M's later health care spin-off (MMM); earliest hit of EDGAR full-text search for filings under CIK 66740 (from 2001), first page of results: the 8-K 0001140361-24-009810 filed 2024-02-27; not read beyond the search result"
+   },
+   {
+    "term": "PYUSD",
+    "first_seen": "2023-11-02",
+    "approx": true,
+    "note": "PayPal's later stablecoin (PYPL); earliest hit of EDGAR full-text search for filings under CIK 1633917 (from 2001), first page of results: the 10-Q 0001633917-23-000156 filed 2023-11-02; not read beyond the search result"
+   },
+   {
+    "term": "PayPal USD",
+    "first_seen": "2023-11-02",
+    "approx": true,
+    "note": "PayPal's later stablecoin (PYPL); earliest hit of EDGAR full-text search for filings under CIK 1633917 (from 2001), first page of results: the 10-Q 0001633917-23-000156 filed 2023-11-02; not read beyond the search result"
+   },
+   {
+    "term": "Venmo Credit Card",
+    "first_seen": "2020-11-02",
+    "approx": true,
+    "note": "a later Venmo product (PYPL); earliest hit of EDGAR full-text search for filings under CIK 1633917 (from 2001), first page of results: the 8-K 0001633917-20-000167 filed 2020-11-02; not read beyond the search result"
+   },
+   {
+    "term": "PayPal Complete Payments",
+    "first_seen": "2023-04-13",
+    "approx": true,
+    "note": "a later PayPal merchant offering (PYPL); earliest hit of EDGAR full-text search for filings under CIK 1633917 (from 2001), first page of results: the DEF 14A 0001193125-23-100559 filed 2023-04-13; not read beyond the search result"
    }
   ]
  }
