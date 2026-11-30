@@ -37845,7 +37845,9 @@ Controls and checks (before any outcome):
   its own 10-K's words; the FAS 167 note names only January 1, 2010, a date its own release (2010-01-20) states as past.
 - **`retro_tool run` passes on all 209 dates.** Its only warning, on the 13 dates of 2011-07-20 to 2011-10-14, is a number that looks
   like a year: the FY2011E revenue of $81.2051 billion.
-- **Firewall:** FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 26
+  cutoffs above (2010-01-10, every print, vintage and dividend date of the range, the first day CLOUD's wording reaches a model, and
+  2014-01-01: 106 to 314 dates each), 0 files changed and no planted text, on its first run.
 
 Seen in the build (method behaviour, not tuned). The anchor years are FY09's $1.75 (2010), FY10's $2.21 (2011), FY11's $2.82 (2012) and
 FY12's $3.36 (2013), against a ten-year window whose median falls from 15.0x to 13.7x and whose 10th percentile falls from 13.2x to 9.7x
