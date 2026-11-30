@@ -34490,6 +34490,8 @@ Judgement calls that could carry hindsight:
 - the dividend rates from the Q3 10-Qs' sentences, a reading earlier batches did not make (dividends moved no class in 2008-2009);
 - the parts of the filings listed as not read.
 
+The hindsight results for 2018-2021 are in `staging/retrospective/HON/FINDINGS.md`, "HON 2018-2021 (hindsight)": hypotheses, never inputs.
+
 ## WM (Waste Management, Inc.): the forty-fifth ticker, in staging, 2008-2009
 
 The WM series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
