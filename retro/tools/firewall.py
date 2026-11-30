@@ -194,7 +194,8 @@ from OKE 2022-2026 also the climate risk factor heading, the cloud vendor words 
 segment and pre-tax margins, EPS, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest vintage
 (or Q4 print) before CUTOFF, a later vintage with planted texts, figures, kind, window start and an excluded year, and a later EPS range,
 point and sales guide for every year guided before CUTOFF and for the cutoff's year and the next (from HON 2010-2013 also a later
-segment margin guide and a later Q4 print restating every year of the history);
+segment margin guide and a later Q4 print restating every year of the history; from HON 2014-2017 also the vintage's climate and
+cloud words and a later distribution);
 WM: a print whose yield, volume,
 revenue, margins, EPS, notes and raw figures are absurd, a later vintage with planted texts, figures, window start and an excluded
 year, a later EPS guide and a later margin guide for every year guided before CUTOFF and for the cutoff's year and the next, and a
@@ -1789,7 +1790,10 @@ try:
                  groups_basis="PLANTED", margin_signal_name="PLANTED", kind_text="PLANTED", pe_window_start="2099-01-01",
                  kind="DURABLE" if v.get("kind") == "CYCLICAL" else "CYCLICAL",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
-                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"})
+                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
+                 climate_words="PLANTED", cloud_words="PLANTED")    # (HON 2014-2017) the theme readings' 10-K words
+        f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "yahoo_ratio": [999, 100],   # (HON 2014-2017)
+                                                  "published": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
         keys = ("fy", "published", "source", "doc", "quote", "eps_guide", "eps_guide_note", "rev_guide_usd_b", "note")
         for g in f["guides"]:
             if g.get("doc") == "PLANTED":
