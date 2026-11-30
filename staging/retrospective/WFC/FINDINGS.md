@@ -90,3 +90,41 @@ firewall result were committed and pushed. Hypotheses for the live model, never 
 One stock over an up-cycle mostly rewards owning it; nothing here tests the bank signal set, which needs the other banks on the same
 dates. The largest encoding call (FY2008 kept, 93 classes) would have made most RICH dates CHEAP; that it would have "helped" is
 hindsight and is not a reason to re-read FY2008.
+
+# WFC 2014-2017: hindsight findings
+
+**HINDSIGHT.** Computed from `outcome.json` after the 2014-2017 models, validation outputs, README section ("WFC 2014-2017") and
+firewall result were committed and pushed. Hypotheses for the live model, never inputs: nothing here may feed `retro/facts/WFC.json`,
+`retro/build_wfc.py`, the engine or any rule. Tables: `python3 retro/generators/wfc/findings_tables.py 2014,2015,2016,2017`. The
+2-year hurdle is 15%/yr (+32.2%). Every date has its full 2- and 3-year horizon.
+
+## The calls
+
+| Group | Dates | Median 2-yr total return | Range | Cleared hurdle | Beat SPY | Median 2-yr excess |
+|---|---|---|---|---|---|---|
+| RICH, all (AVOID) | 200 | +3.7% | -13.7% to +38.3% | 3 | 8 | -19.1pp |
+| FAIR, all (AVOID; 2016-06-24, 2016-09-16 to 2016-11-04) | 8 | +25.3% | +23.6% to +27.4% | 0 | 0 | -12.8pp |
+| 2014, RICH | 51 | +3.7% | -10.2% to +17.0% | 0 | 8 | |
+| 2015, RICH | 53 | +6.0% | -3.3% to +18.9% | 0 | 0 | |
+| 2016, RICH | 44 | +21.6% | -13.7% to +38.3% | 3 | 0 | |
+| 2017, RICH | 52 | -5.3% | -10.5% to +7.2% | 0 | 0 | |
+
+## What stands out (hypotheses)
+
+1. **The AVOID call held on every date.** No date cleared the hurdle but the three of 2016-01-15 to 2016-01-29 (+34% to +38%); WFC beat
+   SPY over two years on only 8 of 208 dates (all early 2014), with a median excess of -19pp. After 2010-2013, where RICH was wrong in
+   absolute terms, here RICH was right: revenue was flat to falling (BASE -6% to +4%/yr), and the stock did about as little.
+2. **The FAIR dates were the best entries, but not good enough.** The 8 FAIR dates of mid- and late 2016 (10.7-11.2x, the lows of the
+   window) returned +24% to +27%, the best group, yet none cleared 15%/yr or beat SPY. The EPP floor marked relative value, not an
+   absolute buy, in a period when earnings did not grow (compare 2011-2013's rising earnings, where every date under the floor cleared).
+3. **The 2016-2017 events landed after the window's anchors.** The sales practices settlement (September 2016) came after the FAIR
+   dates' lows; the 2017 dates, all RICH, returned -5% over two years. Nothing in the signals of 2016 (the expense gap at +4.9pp, the
+   pre-tax margin falling) separated those dates from earlier ones; the class rested on BASE and the floor, as before.
+4. **Scenario landing:** BASE 189, BULL 19 of 208; BEAR (FY07 to FY08, -70.6%/yr) never came close. The profile drift field shows
+   today's reading as CYCLICAL against DURABLE then (label only, as in 2008-2013).
+
+## Not concluded
+
+One stock over a flat period; the ENERGY_TRANSITION reading (a lender secured by reserves read as out of scope) is not tested by these
+outcomes, as the oil and gas losses reached the signals as credit costs either way. The largest encoding call (FY2008 kept, 60 classes)
+would have made 24 RICH dates CHEAP; whether that "helped" is hindsight and no reason to re-read FY2008.

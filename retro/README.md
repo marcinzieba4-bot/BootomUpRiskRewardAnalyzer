@@ -38689,6 +38689,222 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
 
+### WFC 2014-2017: four 10-K vintages, the FHA accrual restating FY2015, the CET1 ratio, three themes read on the filings, Friday releases
+
+208 weekly dates, 2014-01-10 to 2017-12-29 (51, 53, 52, 52), added to the 314 of 2008-2013 at the owner's request ("same rules as
+before"). The range starts on the Monday after the last built week (2013-12-31 is the date of the ISO week of 2014-01-01; the "Adding
+dates" step 7): a first build from 2014-01-01 also made 2014-01-03, which was deleted before any validation or outcome. The method is
+still r2, the engine and its rule-T thresholds are unchanged, and the batch was built in a new session without opening the earlier WFC
+outcomes or findings (`staging/retrospective/WFC/FINDINGS.md`, `SERIES.md` and the `outcome.json` files of 2008-2013 were not read;
+none is an input). The code is the newest branch (`claude/determined-ramanujan-cxdmz3` at 0c655337, "Merge WFC 2010-2013"), built on
+with nothing else merged in. The 314 earlier models rebuild byte-identical after the changes below.
+
+```bash
+python3 -I retro/generators/wfc/gen_wfc_1417.py --filings <dir> --facts-in <the 2008-2013 sheet>   # 340 strings verbatim
+python3 retro/build_wfc.py --weekly 2014-01-06 2017-12-29                   # 208 dates, 2014-01-10 .. 2017-12-29
+for d in staging/retrospective/WFC/201[4-7]-*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series WFC
+for c in 2014-01-06 2014-01-14 2014-02-26 2014-04-11 2014-05-07 2014-07-11 2014-10-14 2015-01-14 2015-02-25 2015-04-14 2015-05-06 \
+         2015-07-14 2015-10-14 2016-01-15 2016-02-03 2016-02-24 2016-04-14 2016-07-15 2016-10-14 2017-01-13 2017-03-01 2017-04-13 \
+         2017-07-14 2017-08-04 2017-10-13 2018-01-01; do python3 retro/tools/firewall.py $c WFC; done
+```
+
+**A full-data batch.** On 2026-11-30 `www.sec.gov` (every filing document) and `data.sec.gov` (the submissions index) both served
+`edgar.py`'s generic client name with no contact address; no personal or guessed address was sent. Every filing below was downloaded and
+read as a document.
+
+What was read, and how (by the session's model directly, with no delegated transcription). The filing list is EDGAR's for CIK 72971,
+cut at 2017-12-31: nothing accepted later was downloaded or opened, so the Q4 2017 release (January 2018) and the FY2017 10-K were never
+fetched. Read by row and by search, as for 2010-2013: the annual reports (exhibit 13) of the FY2013-FY2016 10-Ks (the six-year summary,
+the consolidated statement of income and the quarterly financial data, by row and label) and their Items 1, 1A and 5 and risk factors,
+searched for the "why", the listing, every use of "cyclical" (and its forms), "cloud", "streaming", "online video", "e-commerce", "oil
+and gas" and "climate"; every earnings release of Q4 2013 to Q3 2017 (8-K exhibit 99.1: the five-quarter statement of income, the
+five-quarter loans and nonperforming-assets tables, the capital ratio, the quarter-and-year statement of the Q4 releases, the headlines,
+and the text searched for outlook, guidance, expectation, target and dividend sentences); each release's quarterly supplement (exhibit
+99.2, slides with a text layer), searched for the same words; the 10-Qs of Q1 2014 to Q3 2017, compared by script with their releases on
+every signal row (every one matches) and searched for dividend sentences; all 74 8-Ks of the period that carry an item besides 9.01, by
+their item text, their exhibits searched for per-share, revenue, outlook, target and dividend statements. **Not read:** the 8-Ks of the
+period with item 9.01 only (exhibits to securities offerings; 386 of the 476 8-K, 10-Q and 10-K filings listed), classified by item and
+not opened; the supplements' slides beyond the keyword search; the 10-Qs' and 10-Ks' text outside the rows and sentences named here. The
+fact sheet is extended by a script (`retro/generators/wfc/gen_wfc_1417.py`, appending to the 2008-2013 sheet and asserting every earlier
+fact unchanged): each figure is read from its own row by label (the row is kept), every rate is computed, every quoted sentence is
+asserted present in its own filing, and the 340 new strings were checked with `verbatim.py` against their own filings (340/340). The new
+source ids are `WFC53`-`WFC76`, in publication order. Decided on 2026-11-30, before any 2014-2017 model was built or scored:
+
+- **Release timing.** Every earnings 8-K was accepted before the open (07:59-08:05 ET) and keeps its date. Eight of the sixteen came on a
+  Friday (2014-04-11, 2014-07-11, 2016-01-15, 2016-07-15, 2016-10-14, 2017-01-13, 2017-07-14, 2017-10-13), and the Q1 2017 release on
+  Thursday 2017-04-13, the day before Good Friday (the market closed): in each of those weeks there is no later trading day, so the weekly
+  date is the release day itself, public before the open (the builder's `release_time` check, the JPM 2010-2013 rule and the UNP Good
+  Friday rule); the others' weekly date is the next trading day. The four 10-Ks were accepted during market hours (2014-02-26 11:55,
+  2015-02-25 13:17, 2016-02-24 12:12 and 2017-03-01 13:42 ET) and keep their dates. Each Q4 print extends the history from its release to
+  the 10-K (FY2013 for 6 dates, FY2014 for 6, FY2015 for 6, FY2016 for 7).
+- **Four 10-K vintages,** FY2013 to FY2016, each the ten fiscal years to the latest one, each year from the latest filing that reports
+  it (the 2010-2013 rule; 2003-2006 leave one by one, and the split helper's restated 2003 with the FY2013 10-K). Every year a later 10-K
+  republishes equals what the earlier vintage held (EPS, revenue and diluted shares, asserted): no restatement of a year in the period.
+- **EPS, the same rule:** diluted EPS, GAAP, each year from the latest filing that reports it: FY13 $3.89, FY14 $4.10, FY15 $4.12, FY16
+  $3.99.
+  - **No company figure excluding one-offs.** The releases give per-share effects only: "Diluted EPS of $0.96 included net hedge
+    ineffectiveness accounting impact of $(0.07)" (Q4 2016), "Diluted EPS of $0.84 included the impact of a discrete litigation accrual
+    of $(0.20) per share for previously disclosed mortgage-related regulatory investigations" (Q3 2017; the year is outside the range).
+    No year meets the AAPL FY2002 test or its mirror (the largest listed effect, Q1 2015's $0.07 discrete tax benefit or the Q4 2016
+    hedge impact, is a few percent of the year's EPS). The sales practices settlements (8 September 2016), the FHA and other legal
+    accruals and the oil and gas reserve build of 2016 reach the prints as published.
+  - **Q4 2015 restated twice (`restated`, the 2009 encoding).** The 8-K of 2016-02-03 (Item 2.02, before the open) records an
+    additional legal accrual after the Q4 2015 release: it "increased operating losses within noninterest expense by $200 million. As a
+    result, the Company reduced its net income for the year ended December 31, 2015, by $134 million, or $0.03 per common share, to $22.9
+    billion, or $4.12 per common share." From 2016-02-03 the year's EPS is $4.12 (the release's $4.15) and the quarter's noninterest
+    expense and pre-tax income move by the 8-K's $200 million (to $12,599M and $8,156M; the year's pre-tax income to $33,641M and its tax
+    rate on the release's tax less the $66 million the two figures imply); the quarter's EPS stays as released ($1.03), as the 8-K prints
+    none. The FY2015 10-K (2016-02-24) prints the quarter with the accrual ($1.00; its other lines as the 8-K moved them), and from then on
+    the quarter is the 10-K's. Nonaccrual assets and loans are in neither filing and stay as released. Unlike 2009's 8-K, this one names
+    the line, so the line moves with the EPS (3 dates, 2016-02-05 to 2016-02-19).
+  - **No EPS guide in any filing,** so the last full year stands (the rollover rule): FY12's $3.36 on 2014-01-10, FY13's $3.89 from the
+    Q4 2013 print (2014-01-15) to 2015-01-09, FY14's $4.10 to 2016-01-08, FY15's $4.15 from the Q4 2015 print (2016-01-15), $4.12 from
+    2016-02-05, FY16's $3.99 from 2017-01-13.
+- **No Q4 release restates the year before** (each one's prior-year EPS and revenue equal the vintage in force, asserted; the Q4 2016
+  release prints FY2015 at the 8-K's $4.12), and each 10-K prints its year and its fourth quarter as the release did, Q4 2015 aside
+  (asserted).
+- **The factoring revision (Q1 2014).** The Q1 2014 release revises prior periods' loans ("Prior period financial information has been
+  revised to reflect our determination that certain factoring arrangements did not qualify as loans."): each print compares its own two
+  columns, so the revision enters no growth rate.
+- **GE Capital (2015-2016).** The GE Capital loan purchase (Q2 2015) and the acquisition of GE Capital's Commercial Distribution
+  Finance, Vendor Finance and part of its Corporate Finance businesses (closed in Q1 2016, "Added $30.8 billion of loans and leases from
+  GE Capital acquisitions") are in loans, revenue and expenses as published, nothing pro forma. The 8-K of 2015-10-14's "neutral to
+  modestly accretive in 2016 due to transition-related costs" is words and one transaction's effect (the 2008 Wachovia reading).
+- **No guide in any filing.** No release, supplement, 10-Q, 10-K or other 8-K of the period gives revenue, EPS or a margin in numbers.
+  The supplements give an efficiency ratio range each quarter ("Expect to operate within targeted efficiency ratio range of 55%-59% for
+  full year 2015"; "at the higher end" for 2016; "Efficiency ratio expected to remain at an elevated level" from Q3 2016), expense savings
+  ("We expect our efficiency initiatives will reduce expenses by ~$2 billion annually by year-end 2018", from Q4 2016; "an additional $2
+  billion" by the end of 2019, Q3 2017) and from 2017 a tax rate ("Full year 2017 effective income tax rate currently expected to be
+  ~30%"). An efficiency ratio and an expense level are cost components and a tax rate has no input in method r2 (the 2012 reading); all
+  eight are recorded in the sheet (`no_guide`, quoted) and none is encoded. BASE stays the latest quarter's revenue growth plus the
+  buyback term, with no margin step.
+- **Dividends,** the latest declared quarterly rate, each from the first filing that states it:
+  - $0.35 from the Q1 2014 10-Q (2014-05-07: "The capital plan included an increase in our second quarter 2014 common stock dividend rate
+    to $0.35 per share, which was approved by the Board on April 29, 2014."); the Q1 2014 release (2014-04-11) gives it as "a proposed
+    dividend rate of $0.35 per share for second quarter 2014, subject to Board approval", an intention (the 2013 reading);
+  - $0.375 from the Q1 2015 10-Q (2015-05-06; approved April 28, 2015), the Q1 2015 release's rate again "subject to Board approval";
+  - $0.38 from the Q2 2016 release (2016-07-15: "Increased quarterly common stock dividend to $0.38 per share under the Company's 2015
+    Comprehensive Capital Analysis and Review (CCAR) submission"); no earlier filing states the rate (the declaration was not filed);
+  - $0.39 from the Q2 2017 10-Q (2017-08-04: "On July 25, 2017, the Company increased its quarterly common stock dividend to $0.39 per
+    share, as approved by the Board"); the Q2 2017 release (2017-07-14) "expects to increase" it, "subject to approval".
+- **Signals and thresholds: unchanged** (rule T over 1997-2006, frozen at the 2008 vintage). Each value is the release's own against the
+  year-ago quarter in the same release. From Q1 2014 the period-end loans total is the "FIVE QUARTER LOANS" table's last row ("Total
+  loans (1)(3)" and the like, footnote marks read as part of the label), the table just above the five-quarter nonperforming-assets table,
+  and the nonperforming-assets total is that table's ("Total nonperforming assets"); every quarter's figures equal its 10-Q.
+- **The capital line (display only).** The five-quarter summary prints the Tier 1 capital ratio to Q1 2015; from Q2 2015 the releases
+  give the Common Equity Tier 1 ratio (fully phased-in, a preliminary estimate), which the models show under its own label
+  (`capital_label`); it is not scored.
+- **Durability: DURABLE, risk 2,** in each 10-K's own words ("We are a diversified financial services company." "The financial services
+  industry is highly competitive."; "our financial results have been, and will continue to be, materially affected by general economic
+  conditions"). No 10-K calls the business cyclical: every use of the word and its forms is asserted against a list, and they are of the
+  forward-looking factors ("business and economic cyclicality"), a capital rule ("countercyclical buffer") and a loan category
+  ("Cyclical retailers").
+- **Three themes go live and are read on Wells Fargo's own filings** (the builder now reads each vintage's `theme_text` for a live theme
+  and refuses one it has none for); all three are out of scope, so the watch list stays empty and the "why" quotes each:
+  - **ECOMMERCE** (live 2015-01-01; "displaces physical retail, malls, grocery, distribution"): every 10-K of the period names e-commerce
+    only as a channel through which others compete for banking products ("Continued technological advances and the growth of e-commerce
+    have made it possible for non-depository institutions to offer products and services that traditionally were banking products"); not
+    physical retail. The JPM reading left "financial technology companies" without a theme; this is the same competition.
+  - **STREAMING** (live 2015-08-04): no 10-K of the period names streaming or online video (asserted).
+  - **ENERGY_TRANSITION** (live 2015-12-12; "strands oil, gas and coal reserves and refining"): Wells Fargo lends to oil and gas
+    companies, and its 10-Ks say the E&P loans are secured by reserves ("Slightly more than half of our oil and gas loans were to
+    businesses in the exploration and production (E&P) sector. Nearly all of these E&P loans are secured by oil and/or gas reserves",
+    FY2014; "Most of these" in FY2015 and FY2016). It holds no reserves or refining of its own: a lender's exposure, which reaches the
+    provision and nonaccrual signals as credit costs (the 2016 reserve build for the oil and gas portfolio is in the provision as
+    published), so it is out of scope (the TRGP and OKE reading). This is the batch's theme call: a lender secured by the reserves the theme
+    would strand comes closest of any theme so far to WFC's scope.
+  - CLOUD stays out of scope (no 10-K of the period names cloud; asserted).
+- **The segment line** is each 10-K's own: Wealth, Brokerage and Retirement to the FY2014 10-K, Wealth and Investment Management from
+  the FY2015 10-K (the Q3 2015 release's realignment).
+- **Anachronism list:** "Wealth and Investment Management" (first seen 2015-10-14, the Q3 2015 release) and "Wells Fargo Clearing
+  Services" (2017-03-01, the FY2016 10-K), each first in the filings read for this batch. The models name the first from the FY2015
+  vintage (2016-02-26) on; the second appears in no model. No other ticker's model contains either.
+- **Adds nothing:** the 8-Ks on the derivative settlement (2014-05-23), the sales practices inquiries (2016-09-28) and the independent
+  directors' report (2017-04-11), the monthly Retail Banking customer activity releases (November 2016 to March 2017), the OCC's
+  revocation of relief (2016-11-21), the resolution plan notices (2016-04-14, 2016-12-14) and support agreement (2017-06-28), the CRA
+  rating (2017-03-28), the class-action settlement and remediation updates (2017-06-01, 2017-07-10, 2017-08-31), the sale of Wells Fargo
+  Insurance Services USA (closed 2017-12-04; its gain falls in Q4 2017, outside the range), the trust preferred redemption (2017-04-28),
+  and the officer, director, bylaw, compensation and annual-meeting 8-Ks. None states a guide, a restatement or a dividend rate.
+
+Controls and checks (before any outcome):
+- **Generator assertions.** Every signal row of every 10-Q (Q1 2014 to Q3 2017) matches its release; each 10-K's statement of income
+  equals its Q4 release's year and its quarterly table the release's fourth quarter and year-ago quarter, but Q4 2015, which differs by
+  exactly the 8-K's $200 million pre-tax, $66 million of tax and $0.03 a share (asserted); each Q4 release's prior year equals the
+  vintage in force; each vintage's summary and statement agree; every year a later 10-K republishes equals the earlier vintage's.
+- **Regression:** the 314 dates of 2008-2013 rebuild byte-identical with the builder's new theme and capital readings. The shared code is
+  untouched but for WFC's entries: the firewall's WFC block also plants a later vintage's theme words, a capital label on the planted
+  print and absurd full-year actuals on the later restatement where the last print is a Q4.
+- **Controls** (`controls.py WFC 2014-01-06 2017-12-29`): 29 controls (each print's quarter EPS, each Q4 print's full-year revenue, the
+  FY2015 10-K's restatement of Q4 2015, each vintage's last EPS year, each dividend) change no model dated before their publication, and
+  all 29 change the first weekly date on or after it (none inert).
+- **Leak scan:** 13 hits in 89,103 (model, later token) pairs, all read and dismissed: the 52-week low of $47.75 in every model from
+  2015-10-23 to 2016-01-15 against FY2016's net interest income of $47.754 billion. As a positive control, the latest print in force
+  shows a token of its own in 208 of 208 models.
+- **Forward references:** 0 in 58 dated facts. **Self-text scan:** every capitalized word, dollar figure and year in each fact's own
+  words is in a Wells Fargo filing published by its date (671 tokens), but two: "$12,599M" and "$33,641M" in the notes of the 8-K of
+  2016-02-03's restatement, the quarter's expense and the year's pre-tax income that the script computes from the release's figures and
+  the 8-K's $200 million (both printed by the FY2015 10-K three weeks later). A first draft named another ticker's acquisition in a
+  `no_guide` note ("the JPM Washington Mutual ... reading"); the scan caught it and the note now names only the 2008 Wachovia reading
+  (text the builder never reads; no model changed).
+- **Reading the models.** ECOMMERCE's reading first appears on 2015-01-02 (2014-12-26 names OFFSHORE and CLOUD only), STREAMING's on
+  2015-08-07 and ENERGY_TRANSITION's on 2015-12-18; each vintage quotes only its own 10-K's words. A first draft of the FY2016 vintage
+  quoted another sentence for e-commerce and cut the oil and gas sentence short; both were corrected before any validation.
+- **`retro_tool run` passes on all 208 dates.** It gives no warning on any of them (the 0.3189, 0.3039, 0.3081 and 0.3137 tax rates do not read as years).
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 26
+  cutoffs above (2014-01-06, every print, restatement, vintage and dividend date of the range, and 2018-01-01: 314 to 522 dates each), 0
+  files changed and no planted text, on its first run.
+
+Seen in the build (method behaviour, not tuned). The anchor years are FY12's $3.36 (one date), FY13's $3.89 (2014), FY14's $4.10 (2015),
+FY15's $4.15 and $4.12 (2016) and FY16's $3.99 (2017), against a ten-year window whose median falls from 13.4x to 12.3-12.5x and whose
+10th percentile is 9.4x from 2014-02-28 (the 2009 prices on FY2008's $0.70 still in it):
+- **RICH 200, FAIR 8; legacy tier AVOID on all 208.** 2014: RICH 51; 2015: RICH 53; 2016: RICH 44, FAIR 8 (2016-06-24 and
+  2016-09-16 to 2016-11-04, at 10.7-11.2x FY15's $4.12, the 26th-32nd percentile); 2017: RICH 52.
+- **The class follows BASE and the EPP floor.** BASE is the latest quarter's revenue growth plus the buyback term: revenue grows -5.8% to
+  +4.3% a year (-5.8% to -1.5% on the Q4 2013 to Q2 2014 prints, +0.7% to +4.3% from Q3 2014 to Q3 2016, -1.8% to +0.0% from Q4 2016), so the price clears the 15%
+  hurdle only from under the floor of 12x the anchor year. The close is 10.7-15.4x the anchor year, the 26th-87th percentile of the
+  window, above the floor on every date but the 8 FAIR ones, where it is close to it.
+- **BEAR and XBULL are still 2008-2010:** BEAR is FY07's $2.38 to FY08's $0.70, -70.6%/yr, on every date (the ten-year history to FY2016
+  still holds 2007 and 2008); XBULL is FY08 to FY10. Both sit far outside the price, so the tier rests on BASE and the floor.
+- **The signals:** nonperforming assets shrink against loans on every print (-16.2 to -26.1pp, near XBULL);
+  the provision rises as a share of revenue from Q3 2014 to Q3 2016 (+37 to +344bp, the oil and gas reserve build) and falls in 2017;
+  the pre-tax margin narrows from Q3 2014 (-0.9 to -569bp, Q3 2017's litigation accrual the largest); the expense gap widens from Q3
+  2016 (+4.9 to +10.0pp: the sales practices costs, Q3 2017's accrual); revenue growth is below the BASE threshold (+1%) on the Q4 2013 to Q2 2014 prints and from Q4 2016, between BASE and BULL
+  otherwise.
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `retro/generators/wfc/sens_wfc_1417.py`; no outcome consulted):
+- FY2008 out of the history as a gap (the 2008-2009 batch's largest call; its own days out of the window, the years before kept): 60
+  classes (28 RICH to FAIR, 24 RICH to CHEAP, 8 FAIR to CHEAP) and 99 tiers, the largest call of the batch: BEAR becomes a milder year
+  and the window loses the 2009 lows;
+- FY2009 at $2.51, with the $0.76 of TARP preferred dividends added back: 8 classes (FAIR to RICH), no tier;
+- every data signal at its BEAR value: 8 classes (FAIR to RICH), no tier; at its XBULL value: none;
+- no net share issuance or repurchase in BASE (a flat share history): none;
+- FY2015 at the release's $4.15 until the 10-K (the 8-K of 2016-02-03 unused): none;
+- the proposed dividend rates read as declared from their releases: none;
+- the Q3 2017 litigation accrual out of that print's signals: none.
+
+Judgement calls that could carry hindsight:
+- everything listed for 2008-2013 still stands; FY2008 kept at GAAP sets BEAR (FY07 to FY08, -70.6%/yr) on every date and keeps the
+  2009 lows in the window (60 classes, 99 tiers);
+- FY2009 kept at GAAP after the TARP preferred dividends (8 classes);
+- the 8-K of 2016-02-03 read as restating FY2015 and the quarter's expense line from its date, a reading of an 8-K that names its line
+  (no class);
+- ENERGY_TRANSITION read as out of scope for a lender whose E&P loans are secured by reserves, by a builder who knows how the 2015-2016
+  energy loan losses ran (not tested: method r2's watch-list slot would score the theme, and the reading is text only); ECOMMERCE read as
+  out of scope though the 10-Ks name e-commerce competitors (label only);
+- the efficiency ratio ranges, expense savings and tax rate read as cost components and no guide (no class tested: method r2 has no input
+  for them);
+- the dividend rates read from the first filing that states them as declared, not the releases' proposed rates (no class);
+- the litigation accrual of Q3 2017 and the hedge ineffectiveness of Q4 2016 left in the signals as published (the Q3 2017 accrual moves no class; the Q4 2016 hedge impact was not tested);
+- the signals' thresholds, set on 1997-2006 (8 classes at BEAR, none at XBULL);
+- the parts of the filings listed above as not read: a guide in an unread exhibit or slide would be missed.
+
+The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

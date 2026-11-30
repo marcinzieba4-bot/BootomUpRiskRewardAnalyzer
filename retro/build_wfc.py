@@ -33,6 +33,10 @@ disruption theme in taxonomy_eras.json is live for a bank holding company in 200
 encoding is decided, and it refuses guides, listings, company names and distributions until their encodings are decided. From 2010
 (retro/README.md, "WFC 2010-2013") nothing changes in the rules: four more 10-K vintages, sixteen more prints, four dividend rates;
 CLOUD, live from 2012-10-30, is read on Wells Fargo's filings (none names cloud computing) and its scope is quoted in the "why".
+From 2014 (retro/README.md, "WFC 2014-2017") the rules are unchanged again: four more 10-K vintages, sixteen more prints, four
+dividend rates; Q4 2015 is restated by the 8-K of 2016-02-03 (the FHA accrual: FY2015 $4.12) and the FY2015 10-K ('restated');
+ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on each vintage's own 10-K words ('theme_text'), all out of scope; from Q2 2015 the
+capital line is the Common Equity Tier 1 ratio (fully phased-in), display only ('capital_label').
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Wells Fargo released before the open, so a print's date is its release day and the weekly date
@@ -44,6 +48,7 @@ Usage
   python3 retro/build_wfc.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_wfc.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_wfc.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_wfc.py --weekly 2014-01-06 2017-12-29
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/WFC/<AS_OF>
 """
 import argparse
@@ -300,6 +305,11 @@ def build(as_of, facts, raw, spx, engine, out):
     live = [k for k, t in themes.items() if t["live_from"] <= as_of]
     readings = {"OFFSHORE": "OFFSHORE is scoped to IT services",
                 "CLOUD": f"CLOUD, live from {themes['CLOUD']['live_from']}, to '{themes['CLOUD']['scope']}'"}
+    # (WFC 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION, each read on the vintage's own 10-K words ('theme_text': e-commerce
+    # as a competitor's channel for banking products, no streaming words, oil and gas as a loan portfolio), all out of scope
+    for k, t in h.get("theme_text", {}).items():
+        if k in live:
+            readings[k] = f"{k}, live from {themes[k]['live_from']}, to '{themes[k]['scope']}': {t}"
     unread = [k for k in live if k not in readings]
     if unread:
         sys.exit(f"{as_of}: the WFC builder has no reading of the live theme(s) {unread} on Wells Fargo's filings; decide one first")
@@ -336,7 +346,8 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['credit_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
-    cash_return = f"dividend {dividend_note}; Tier 1 capital ratio {latest['tier1']:.2f}% at the end of {latest['quarter']}"
+    cap = latest.get("capital_label", "Tier 1 capital ratio")      # (2015-2017) the CET1 ratio (fully phased-in) once Tier 1 leaves
+    cash_return = f"dividend {dividend_note}; {cap} {latest['tier1']:.2f}% at the end of {latest['quarter']}"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -416,7 +427,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, provision {h['prev_fy_credit_cost']:.1f}% of revenue; {latest['quarter'].split()[0]} provision {latest['credit_cost']:.1f}% of revenue ({latest['credit_cost_bp']:+.0f}bp YoY)")}
-BALANCE_TEXT    = {R(f"Tier 1 capital ratio {latest['tier1']:.2f}%, nonaccrual loans and other assets ${latest['npa_b']:.3f}B ({latest['npa_pct']:+.1f}% YoY) at the end of {latest['quarter']}, dividend ${dividend:.2f} a year")}
+BALANCE_TEXT    = {R(f"{cap} {latest['tier1']:.2f}%, nonaccrual loans and other assets ${latest['npa_b']:.3f}B ({latest['npa_pct']:+.1f}% YoY) at the end of {latest['quarter']}, dividend ${dividend:.2f} a year")}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(cash_return)}
 THEME_FACTORS   = {R(factors)}

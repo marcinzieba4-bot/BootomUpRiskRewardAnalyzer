@@ -239,10 +239,10 @@ notes and raw figures are absurd, with absurd full-year actuals for the year aft
 later Q4 print whose full-year actuals exclude its own year, and a later vintage of the other kind excluding a year with planted texts,
 figures, groups, outlook words, exchange, symbol and window start (the guide, dividend, listing, split and company name every fact
 sheet with those lists gets, too); WFC: the JPM plants (a print whose revenue, credit cost, expense and nonperforming-asset
-gaps, pre-tax margin, EPS, Tier 1 ratio, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
+gaps, pre-tax margin, EPS, capital ratio and label, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage or Q4 print before CUTOFF, a later Q4 print whose full-year actuals exclude its own year and restate every year, a later
-restatement of the last print before CUTOFF, a later outlook read as no guide, and a later vintage excluding a year with planted texts, a planted
-'why', figures, kind and window start), then (META 2014-2017) a later repurchase program, no mobile user counts and a planted why, all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
+restatement of the last print before CUTOFF (with absurd full-year actuals where that print is a Q4), a later outlook read as no guide, and
+a later vintage excluding a year with planted texts, a planted 'why' and theme words, figures, kind and window start), then (META 2014-2017) a later repurchase program, no mobile user counts and a planted why, all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
@@ -466,7 +466,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
          "WFC": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
                      npa_b=99.0, sales_pct=-60.0, seq_pct=-60.0, credit_cost=99.0, credit_cost_bp=9999.0, pretax_margin=-50.0,
                      pretax_margin_bp=-9999.0, expense_pct=99.0, expense_gap_pp=99.0, npa_pct=999.0, loans_pct=-99.0, npa_gap_pp=999.0,
-                     eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0, tier1=0.1, sales_note="PLANTED", credit_note="PLANTED",
+                     eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0, tier1=0.1, capital_label="PLANTED", sales_note="PLANTED", credit_note="PLANTED",
                      eps_note="PLANTED", shares_note="PLANTED", next_print="PLANTED", cash_return_text="PLANTED", note="PLANTED",
                      raw=dict(revenue_m=1, revenue_prior_m=99, revenue_prev_q_m=99, provision_m=99, provision_prior_m=1, expense_m=99,
                               expense_prior_m=1, pretax_m=-99, pretax_prior_m=99, npa_m=99, npa_prior_m=1, loans_m=1, loans_prior_m=99)),
@@ -1446,6 +1446,11 @@ try:
         # (WFC 2010-2013) a later outlook read as no guide (the 'no_guide' list), and a later vintage whose 'why' names no theme
         f.setdefault("no_guide", []).append({"published": later, "source": p0["source"], "note": "PLANTED"})
         v["why"] = "PLANTED"
+        # (WFC 2014-2017) a later vintage's own 10-K words for every live theme ('theme_text'), and full-year actuals with absurd values
+        # on the later restatement of the last print before CUTOFF (the 8-K of 2016-02-03 revised a Q4 print's year)
+        v["theme_text"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        if "fy_actual" in p0:
+            p0["restated"][-1]["fy_actual"] = {**p0["fy_actual"], **{k: fa[k] for k in fa if k not in ("fy", "fy_label")}}
     if TICKER == "SCHW":   # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, and a later vintage excluding a year
                            # with planted texts, figures, client assets and window start

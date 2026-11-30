@@ -2819,6 +2819,18 @@
     "first_seen": "2019-07-25",
     "approx": true,
     "note": "the digital-currency association Facebook joined in 2019 (META 2014-2017); earliest hit of EDGAR full-text search for filings under CIK 1326801 (from 2001), first page of results: the 10-Q 0001326801-19-000055 filed 2019-07-25; not read beyond the search result; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Wealth and Investment Management",
+    "first_seen": "2015-10-14",
+    "approx": false,
+    "note": "the later name of Wells Fargo's Wealth, Brokerage and Retirement segment (WFC): first in the filings read for WFC 2014-2017 in the Q3 2015 release, 8-K 0000072971-15-000648, accepted 2015-10-14 08:00 ET (before the open: 'Effective third quarter 2015, we realigned our asset management business from Wholesale Banking to Wealth and Investment Management (WIM) (formerly Wealth, Brokerage and Retirement)'); no earlier filing read names it (the 9.01-only 8-Ks were not read)"
+   },
+   {
+    "term": "Wells Fargo Clearing Services",
+    "first_seen": "2017-03-01",
+    "approx": false,
+    "note": "a later Wells Fargo brokerage subsidiary name (WFC): first in the filings read for WFC 2014-2017 in the FY2016 10-K, 0000072971-17-000278, accepted 2017-03-01 13:42 ET (during market hours); no earlier filing read names it (the 9.01-only 8-Ks were not read)"
    }
   ]
  }
