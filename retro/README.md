@@ -38375,7 +38375,10 @@ Controls and checks (before any outcome):
   of absent theme words), reworded before any outcome.
 - **Regression:** the 504 models of 2012-2021 rebuild byte-identical; the shared code changes are META entries in `firewall.py` (a later
   dividend rate, a listing that names a symbol and a print without monthly active users) and three anachronism terms.
-- **Firewall:** FIREWALL_RESULT
+- **Firewall:** run after the build, validation outputs and README section were committed and pushed, before any outcome: passes at the
+  23 cutoffs above (every print, vintage, listing and dividend date of the range and 2026-11-28), 0 files changed and no planted text
+  (508 to 760 dates each), on its first run. New planted facts: a later dividend rate, a later listing that names a symbol and a later
+  print without monthly active users (the meta2 engine's None).
 
 Seen in the build (method behaviour, not tuned):
 - **FAIR on 103 dates, CHEAP on 78, RICH on 75; legacy tier BUY 106, ACCUMULATE 96, WATCHLIST 40, AVOID 14.** By year: 2022 CHEAP 52;
