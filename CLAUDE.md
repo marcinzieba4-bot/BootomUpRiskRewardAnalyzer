@@ -1154,7 +1154,18 @@ touching either directory.
   oil); a text fix names the outlook words' own document (the 2013-02-01 model had named the FY2012 10-K a day early); Cambridge
   Analytica and Libra Association join the anachronism list; FAIR 115, CHEAP 58, RICH 36, BUY on 204 of 209; FY2012 kept at GAAP moves
   128 classes, the signals at XBULL 139 and at BEAR 124; built in a new session without opening the 2012-2013 outcomes or findings
-  (retro/README.md, "META 2014-2017").
+  (retro/README.md, "META 2014-2017") From 2018 (a full-data batch, `gen_meta_1821.py` appending to the 2012-2017 sheet, every
+  earlier fact asserted unchanged): 209 dates to 2021-12-31, none refused; FY17 $5.39, FY18 $7.57, FY19 $6.43 and FY20 $10.09 are GAAP and
+  kept, as the releases give the Tax Act's, the FTC and Altera charges' and the 2020 tax election's per-share effects only, never an EPS
+  without them (derived figures move 37 classes, FY2019 alone 35, the batch's largest EPS call); each vintage holds the ten fiscal years to
+  its latest one (FY2009 and FY2010 leave; 1 class); the 2020-2021 outlook commentary is words and cost components (display only), and the
+  Q3 2021 release's Q4 range ($31.5-34 billion) is the one guide, BASE against the year-ago quarter (`guides`, new; 3 classes); Meta
+  Platforms, Inc. from the 8-K of 2021-10-28 (`company_names`, new), the symbol staying FB (its MVRS sentence an intention); EV and CRYPTO
+  out of scope, the 10-Ks' Libra and Diem words quoted (`theme_words`, text only); Calibra, Diem Association, Horizon Worlds and Meta
+  Verified join the anachronism list; CHEAP 171, FAIR 28, RICH 10, BUY on all 209; a five-year window moves 66 classes, the signals at
+  BEAR 48; a first-draft text leak (later years' one-offs in the FY2017-FY2018 vintages' note) was caught by `retro_tool run` and
+  `forward_refs.py` and corrected before any outcome; built in a new session without opening the 2012-2017 outcomes or findings
+  (retro/README.md, "META 2018-2021").
   AXP (American Express Company, NYSE: AXP, CIK 4962), the forty-eighth ticker, sits in `staging/retrospective/AXP` (2008-01-04 to 2009-12-31 so far), a full-data batch:
   EPS is GAAP diluted EPS from continuing operations before accounting changes, each year from the latest filing that reports it (1997-2000
   the consolidated company with Ameriprise as first reported, 2001 on from continuing operations, a seam as published; no filing prints a

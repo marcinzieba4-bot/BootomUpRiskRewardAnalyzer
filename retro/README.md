@@ -37921,6 +37921,153 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/META/FINDINGS.md`, "2014-2017": hypotheses, never inputs.
 
+### META 2018-2021
+
+The owner asked for 2018-2021 ("same rules as before"). The code is the coordinator's newest branch (`claude/determined-ramanujan-cxdmz3`
+at 1eb60def, META 2012-2017 merged with the other tickers); this batch was built in a new session without opening the 2012-2017 outcomes
+or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files), and any META or FB profile in `data/business_profiles.json` and
+`scripts/quality_classify.py` stayed a 2026 analysis, never an input. Method r2, the META engine and the frozen rule-T thresholds are
+unchanged; the new code is `retro/generators/meta/gen_meta_1821.py` (it appends to the 2012-2017 sheet and asserts every earlier fact
+unchanged), two encodings in `retro/build_meta.py` (`guides`, `company_names`; the 295 earlier models rebuild byte-identical) and
+`retro/generators/meta/sens_meta_1821.py`.
+
+```bash
+python3 retro/tools/edgar.py index 1326801 <dir>
+python3 retro/tools/edgar.py fetch 1326801 <dir> --from 2018-01-01 --to 2021-12-31 --forms 8-K 10-Q 10-K 8-K/A 10-K/A
+python3 -I retro/generators/meta/gen_meta_1821.py --filings <dir> --facts-in <the 2012-2017 sheet>   # -> retro/facts/META.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_meta_1821.json        # 492/492
+python3 retro/build_meta.py --weekly 2018-01-01 2021-12-31               # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/META/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+for c in 2018-02-01 2018-02-02 2018-04-26 2018-07-26 2018-10-31 2018-12-10 2019-01-31 2019-02-01 2019-04-25 2019-07-25 2019-10-31 \
+         2020-01-30 2020-04-30 2020-07-31 2020-10-30 2021-01-28 2021-04-29 2021-07-29 2021-10-26 2021-10-29 2022-01-01; do
+  python3 retro/tools/firewall.py $c META; done
+python3 retro/tools/controls.py META 2018-01-01 2021-12-31
+python3 retro/generators/meta/sens_meta_1821.py <scratch>               # how far each call moves the classes (no outcome read)
+```
+
+**Data.** On 2026-11-30 `www.sec.gov` and `data.sec.gov` served every document to a generic client name with no contact address
+(`edgar.py`'s default User-Agent; never the owner's email), so this is a full-data batch. Read, by the session's model directly with no
+delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K exhibit 99.1: the highlights table, statements of
+income, balance sheets, cash flows, the user metrics, the one-off footnotes and, from Q1 2020, the outlook commentary), the FY2017-FY2020
+10-Ks (selected data, statements of income, revenue by source, the free cash flow reconciliation, business, risk factors, MD&A, Item 5),
+the twelve 10-Qs of Q1 2018 to Q3 2021 (each quarter's revenue and diluted EPS asserted equal to its release) and every other 8-K and 8-K/A
+of the period by its items (listed in the sheet's `adds_nothing`; the generator asserts that no filing of those forms is left unread).
+Nothing accepted after 2021-12-31 is read. Every raw figure is read from its labelled row (kept in the fact), every rate and margin is
+computed, and every quotation is asserted in its own filing: 492 strings, 492/492 with `verbatim.py`. Sources `META30`-`META51`. Decided
+on 2026-11-30, before any META 2018-2021 model was built or any outcome computed:
+
+- **Dates.** 209 weekly dates, 2018-01-05 to 2021-12-31; none is refused. Yahoo's META series records no split or distribution, so every
+  close is the close as traded ($186.85 on 2018-01-05, $336.35 on 2021-12-31).
+- **Release timing.** Every earnings 8-K was accepted after the close (16:08-19:18 ET; the calls at 2 p.m. PT, at 3 p.m. PT for Q2 and Q3
+  2020), so each print counts from the next trading day; the Q2 2020 release (accepted Thursday 2020-07-30 19:18 ET) is dated Friday
+  2020-07-31 and meets that day's close (public before the open; the 2012 rule). The 10-Ks: FY2017 2018-02-02, FY2018 2019-02-01, FY2019
+  2020-01-30, FY2020 2021-01-28 (each after the close); every one is public by the weekly date after its Q4 print. From Q1 2019 the
+  statements' year headers carry an asterisk; the generator reads each header's years and asserts the current column first.
+- **EPS: GAAP diluted EPS attributable to Class A and Class B common stockholders, each year kept:** FY17 $5.39, FY18 $7.57, FY19 $6.43,
+  FY20 $10.09, each from its Q4 release (extending the history until its 10-K) and then from the 10-K (asserted equal; no 10-K restates an
+  earlier year's EPS, revenue or shares; ASC 606 in 2018 and ASC 842 in 2019 were adopted without restating). The releases list one-offs
+  with their per-share effect only, never an EPS without them, so each year stays at GAAP (the LYB 2017 and SCHW 2014-2017 rule): the Tax
+  Act's $2.27 billion in FY2017 ("Our diluted EPS decreased by $0.77"), the FTC accruals ($3.0 billion in Q1 2019, $2.0 billion in Q2 2019)
+  and the $1.11 billion Altera tax expense in FY2019 ($1.04 and $1.08 a share), the Q3 2020 tax election's $913 million benefit ($0.31).
+  None meets the AAPL FY2002 test or its mirror (FY2019's $6.1 billion against $18,485M of net income is the closest). The releases' only
+  non-GAAP measures are revenue excluding FX and free cash flow. FY2012 stays excluded ("ex-FY12"). Each quarter's print is as published,
+  the one-off footnotes quoted in its EPS note (Q1 2019's operating-margin change, -2,354bp, and Q1 2020's, +1,122bp, carry the FTC accrual).
+- **Ten fiscal years.** Each 10-K vintage now holds the ten fiscal years to its latest one (the procedure's rule, applied in the
+  generator, so no earlier model moves): FY2009 leaves the history with the FY2019 10-K, FY2010 with the FY2020 10-K; FY2012 stays reported
+  and excluded inside it. The P/E window is unchanged (from 2013-01-02, FY2012's days out).
+- **Guides.** No filing of 2018-2019 guides anything. From Q1 2020 each release carries an outlook commentary; it guides total expenses
+  and capital expenditures in dollars (a cost component, display only, the WFC and SCHW reading) and revenue in words ("not providing
+  specific revenue guidance", "roughly similar to this July performance", "stable or modestly accelerate", "decelerate significantly"),
+  shown in the guide text, no field. Q1 2020's snapshot ("advertising revenue has been approximately flat" over three weeks of April) is
+  read as a snapshot, not a guide, as the release itself says. The one revenue guide in numbers is the Q3 2021 release's "We expect fourth
+  quarter 2021 total revenue to be in a range of $31.5 billion to $34 billion.", a new `guides` fact read as next-quarter growth against
+  the year-ago quarter as the Q4 2020 release published it ($28,072M: +12.2% to +21.1%; the CRM and NFLX rule) on the 10 dates
+  2021-10-27 to 2021-12-31. Otherwise BASE is the latest quarter's revenue growth plus the net buyback (+10.7% to +55.6%), and the last
+  full year's EPS stands (FY17's $5.39 from 2018-02-02, FY18's $7.57 from 2019-02-01, FY19's $6.43 from 2020-01-31, FY20's $10.09 from
+  2021-01-29). No margin guide, so no guided step.
+- **The name and the symbol.** The 8-K of 2021-10-28 (Items 5.03 and 8.01, accepted 17:23 ET, so from 2021-10-29) changes the name to
+  Meta Platforms, Inc. (`company_names`, new for META: the models print it from 2021-11-05, the first weekly date after), and "intends for
+  its Class A common shares to cease trading under the ticker symbol “FB” and begin trading under its new ticker symbol, “MVRS”", expected
+  on 2021-12-01. That is an intention; no filing of the period says it took effect, and the stock traded as FB through the range, so the
+  symbol stays NASDAQ: FB (the sentence is quoted in the "why"). The 8-K's new segment structure (Family of Apps, Reality Labs) starts with
+  the Q4 2021 report, after the range.
+- **No dividend; repurchases as published.** Each print quotes the quarter's repurchases from its statement of cash flows ($613M to
+  $13,457M) and the authorization increases its own 8-K states (2018-04-25, 2020-01-29, 2021-01-27, 2021-10-25); the 8-K of 2018-12-07
+  (accepted after the close, so 2018-12-10) is a `buyback_programs` fact shown after the latest print until the next one. They feed no
+  field; repurchases reach BASE through the history's diluted shares.
+- **Signals and rule T unchanged.** MAUs are now "Facebook monthly active users" (Family metrics from Q4 2019 are not read); each print's
+  values are the release's against the year-ago quarter it prints. Revenue growth and MAU growth (6-14%) score BEAR on every date.
+- **Durability: DURABLE, risk 2.** No 10-K calls the business cyclical; each names the fourth-quarter season. The "why" quotes each
+  10-K's mission ("to give people the power to build community and bring the world closer together"), revenue, user-retention and
+  competition sentences (the FY2020 10-K names Google, Apple, YouTube, Tencent, Snap, Twitter, ByteDance, Microsoft and Amazon).
+- **Live themes.** EV (from 2020-01-01) and CRYPTO (2020-10-21) join the five earlier; each is read as out of scope: EV's scope names
+  combustion powertrains and fuel retail (no Facebook 10-K names electric vehicles), CRYPTO's payments networks, banks, exchanges and
+  remittance. The FY2019 and FY2020 10-Ks name blockchain only as Facebook's own proposed payments project (Libra, Calibra; then Diem,
+  Novi), an initiative of an advertising company, not a business of Facebook's that crypto displaces; the 10-K's words are quoted in the
+  "why" (`theme_words`, text only; the NEM `crypto_words` reading, not the V and PYPL factor pair, which is for payments networks in
+  scope). The FY2018-FY2020 10-Ks name e-commerce only as other companies' platforms (and the FY2020 10-K in a list of laws), and
+  "climate" only as "the global economic climate"; the generator asserts each 10-K's theme words are exactly these. The watch list stays
+  empty.
+- **Anachronism list:** Calibra (2019-07-25), Diem Association (2021-01-28), Horizon Worlds (2023-02-02) and Meta Verified (2025-01-30),
+  each the earliest EDGAR full-text hit among 10-K, 10-Q and 8-K filings under Facebook's CIK; the first two appear in META models only
+  from the 10-Ks that quote them, the last two in no model of any ticker.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** A first build failed it in substance: its calendar-year warning (and `forward_refs.py`)
+  caught the FY2017 and FY2018 vintages' normalization note naming "the 2019 FTC and Altera charges and the 2020 tax election" (a
+  generator sentence written for the whole batch). The note now names only the one-offs public by each vintage; the 156 models it reached
+  were rebuilt and re-run before any outcome. 16 models (2021-01-15 to 2021-04-30) keep a false calendar-year warning: the P/E window's
+  trading-day count (2,025 to 2,097) in a comment, the SCHW case.
+- **Controls** (`controls.py META 2018-01-01 2021-12-31`): 24 controls, 20 change dates only from their publication, 0 change an earlier
+  date; 4 are inert by design (each Q4 print's full-year revenue, as each 10-K is public on the print's first weekly date). The guide and
+  the name change reach their first weekly dates (2021-10-27, 2021-11-05) and none before (checked in the models).
+- **Scans:** `leak_scan.py --from 2018-01-01` finds 0 hits in 102,951 (model, later token) pairs; `forward_refs.py` 0 forward references
+  in 45 facts (after the fix above); `selftext.py` 0 misses in 631 tokens against the 127 filings of 2012-2021.
+- **Firewall:** run after the build was committed, before any outcome: passes at the 21 cutoffs above (every print, vintage,
+  program and name date of the range and 2022-01-01), 0 files changed and no planted text (299 to 504 dates each). New planted facts: a
+  later next-quarter revenue guide for every quarter guided and the next one, a later outlook commentary, theme reading and company name.
+- **Regression:** the 295 models of 2012-2017 rebuild byte-identical; the shared code changes are META entries in `firewall.py` (a later
+  next-quarter revenue guide, outlook commentary, theme reading and company name) and four anachronism terms.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP on 171 dates, FAIR on 28, RICH on 10; legacy tier BUY on all 209.** By year: 2018 CHEAP 52; 2019 CHEAP 52; 2020 FAIR 22,
+  CHEAP 21, RICH 10; 2021 CHEAP 46, FAIR 6.
+- **The multiple falls against its own window.** On the last full year the stock traded at 23-54x in 2018 (FY16's $3.49 to the Q4 2017
+  print, then FY17's $5.39), 21-28x in 2019, 23-46x in 2020 (FY19's $6.43, the year with the FTC charges) and 26-43x in 2021, against a
+  window median (2013 on, ex-FY12) falling from 51.6x to 31.6-34.5x; the price sat at the 0th-55th percentile of its window in
+  2018-2019, the 9th-59th in the first half of 2020, the 56th-66th in the second and the 23rd-65th in 2021.
+- **BULL and XBULL stay the hypergrowth** of the history's EPS CAGR, so Ratio B is low and the tier BUY throughout; BEAR is FY2019's
+  -15.1% from 2020-01-31.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline by
+`retro/generators/meta/sens_meta_1821.py`; no outcome consulted):
+- a five-year P/E window: 66 classes (31 CHEAP to FAIR, 28 FAIR to RICH, 7 CHEAP to RICH, 2020-05-01 to 2021-12-31) and 29 tiers, the
+  largest call (the ten-year window, from 2013 here, is the r2 rule);
+- every signal at its BEAR value: 48 classes (28 FAIR to RICH, 19 CHEAP to FAIR, 1 CHEAP to RICH); at XBULL: 34 (24 FAIR to CHEAP, 10
+  RICH to FAIR); no tier;
+- FY2017, FY2019 and FY2020 at figures derived from the per-share effects ($6.16, $8.55, $9.78): 37 classes (27 FAIR to CHEAP, 9 RICH to
+  CHEAP, 1 RICH to FAIR, 2020-05-22 to 2021-11-12), no tier; FY2019 alone at $8.55: 35, the batch's largest EPS call;
+- FY2012 kept at GAAP $0.01: 32 classes (25 FAIR to CHEAP, 7 RICH to FAIR), no tier;
+- rule T without the start-up year's change: 13 classes (12 FAIR to RICH, 1 CHEAP to FAIR);
+- BASE without the net buyback: 9 classes (RICH to FAIR, 2020-08-07 to 2020-10-23);
+- the Q4 2021 revenue range unused: 3 classes (FAIR to CHEAP, 2021-11-05 to 2021-11-19);
+- no ten-year cut (FY2009-FY2010 kept): 1 class; the S-1/A's pre-IPO years out of the history: none; Q1 2020's April snapshot as a 0% Q2
+  guide: none.
+
+Judgement calls that could carry hindsight:
+- FY2017, FY2019 and FY2020 kept at GAAP with their listed one-offs in (the releases give per-share effects only; 37 classes derived,
+  35 for FY2019 alone);
+- the outlook commentary read as words and cost components, Q1 2020's April snapshot as no guide, and the Q3 2021 fourth-quarter range as
+  the one guide (3 classes);
+- the name from the 8-K of 2021-10-28 with the symbol kept at FB, the MVRS sentence read as an intention (label only);
+- EV and CRYPTO read as out of scope (a builder who knows Facebook's later Diem wind-down could read CRYPTO either way; no class moves on
+  the theme slot, which stays at BASE);
+- carried from earlier batches: FY2012 excluded (32 classes), the frozen signals chosen by a builder who knows what Facebook became (48 at
+  BEAR, 34 at XBULL), the start-up year in rule T (13), the ten-year window (66 at five years);
+- the ten-year cut of the history, new here for META (1 class).
+
+The hindsight results are in `staging/retrospective/META/FINDINGS.md`, "2018-2021": hypotheses, never inputs.
+
 ## AXP (American Express Company): the forty-eighth ticker, in staging, 2008-2009
 
 The AXP series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
