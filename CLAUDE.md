@@ -1092,6 +1092,18 @@ touching either directory.
   over 1997-2006 as published (start-up years in; churn on four fourth-quarter changes); DURABLE, no live theme (the 10-Ks' VOD and Internet
   delivery words stay in the "why"); the 2009 credit line and senior notes are balance text; Qwikster and House of Cards join the
   anachronism list; CHEAP 76, FAIR 21, RICH 8 of 105 dates, BUY on all; no EPS guide moves 69 classes, the signals at BEAR 62, FY2005 kept
-  or a gap 29 (retro/README.md, "NFLX").
+  or a gap 29 (retro/README.md, "NFLX"). From 2010 (a full-data batch, `gen_nflx_1013.py` appending to the 2008-2009 sheet, every earlier
+  fact asserted unchanged): the FY2009-FY2012 10-Ks are four more vintages, GAAP every year (FY09 $1.98, FY10 $2.96, FY11 $4.16, FY12 $0.29;
+  no year near the one-off tests), FY2005 still excluded with the years before it; FY2011 is the Q4 letter's $4.26 until the 10-K, whose
+  $9.0 million settlement restates the Q4 2011 print from 2012-02-13 (`restated`, the JPM and SCHW encoding, new in `build_nflx.py`);
+  current-FY EPS is the FY2010 GAAP range's midpoint, then, as the letters from Q4 2010 give no fiscal-year range ("we will be doing less
+  calendar year guidance"), the last full year's EPS (the rollover rule; the Q4 2011 letter's FY2012 loss words give no field); the
+  next-quarter revenue guide in dollars to Q3 2010, then segment ranges only (no total is stated and none is derived: the MSFT segment rule),
+  so BASE is the latest quarter's revenue growth; the FY2010 "annual operating margin of approximately 11%" (management's commentary, a filed
+  exhibit 99.2) is a guided step, the later domestic targets components; churn and subscriber acquisition cost are domestic in 2011 and
+  n/r from Q1 2012, consolidated subscribers n/r from Q4 2012, through `nflx2_engine.py.tmpl`, the None-tolerant copy; the convertible
+  notes, the 2021 notes and the conversion are balance text; DURABLE, CLOUD out of scope on the 10-Ks' own AWS words (text only), STREAMING
+  not live; CHEAP 64, FAIR 22, RICH 123 of 209 dates (RICH on all 50 of 2013 on FY12's $0.29); the signals at BEAR move 36 classes, no
+  EPS guide in 2010 16; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "NFLX 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
