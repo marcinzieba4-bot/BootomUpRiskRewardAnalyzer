@@ -1033,5 +1033,20 @@ touching either directory.
   no crypto words; `ev_note`, `crypto_note`, text only), DURABLE; RICH 158, CHEAP 27, FAIR 24 of 209 dates; a five-year window moves 99
   classes, the signals at XBULL 110, GAAP EPS 33; built in a new session without opening the 2008-2017 outcomes or findings
   (retro/README.md, "MMM 2018-2021").
+  META (Facebook, Inc., NASDAQ: FB, CIK 1326801), the forty-ninth ticker, from its 2012-05-18 listing (2012-05-18 to 2013-12-31 so far),
+  a full-data batch: META is the series key and Yahoo's symbol, the models print Facebook, Inc. and FB (`LISTED_SYMBOL`, the BKR
+  encoding); every weekly date before the listing (228, 2008-01-04 to 2012-05-11) is refused, no pre-IPO price standing in (the CTVA and
+  KMI rule), and from the listing none is refused (86 built). EPS is GAAP diluted EPS attributable to Class A and Class B common
+  stockholders, each year from the latest filing that reports it, the S-1/A's pre-IPO years counting as years of the history (the AVGO
+  and GOOG rule; the batch's deciding call: without them no date of 2012-2013 can be built); FY2007-FY2008 are losses and the first
+  years, so the history starts with FY2009 ($0.10, $0.28, $0.46); FY2012 ($0.01) is excluded as distorted by the IPO's Pre-2011 RSU
+  expense ($1,038M plus $94M of payroll tax against $53M of net income; the non-GAAP $0.53 also removes recurring share-based
+  compensation), as the latest year ("ex-FY12", the NKE FY2018 rule); no filing guides revenue, EPS or a margin, so FY11's $0.46 stands
+  on every date and BASE is the latest quarter's revenue growth plus the net buyback (the preferred conversion and RSU settlement in as
+  published); the P/E window runs from the listing (one trading day on 2012-05-18, volatility n/a there: the AVGO rule); the signals are
+  GOOG's with monthly active user growth where GOOG has its receivables gap, under rule T over the S-1/A's 2007-2011 (start-up years in)
+  and its two MAU growth rates; DURABLE (a season, not a cycle), CLOUD out of scope; WhatsApp, Oculus, Reality Labs and Meta Platforms join
+  the anachronism list; CHEAP 66, FAIR 20 of 86 dates, BUY on all; FY2012 kept at GAAP moves 39 classes, the signals at BEAR 28
+  (retro/README.md, "META").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
