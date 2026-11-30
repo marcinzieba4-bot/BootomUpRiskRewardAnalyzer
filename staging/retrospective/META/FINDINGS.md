@@ -165,3 +165,98 @@ Hypotheses for the live model, to test on other tickers and periods, never to fo
 priced against a window built on the lower years reads as CHEAP before the market has had a year to re-rate (here it preceded the weakest
 returns of the series); and rule-T bands fixed on a start-up's years cannot separate a 50% grower from a 20% one once the business
 matures.
+
+# 2018-2021 (hindsight)
+
+Patterns seen in `outcome.json` for the 209 META weekly dates of 2018-01-05 to 2021-12-31 (retro/README.md, "META 2018-2021"). They are
+**labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its build, validation
+outputs, README section and firewall result were committed and pushed (466dff94c); the outcomes were computed on 2026-11-30 by the session
+that built it. Every date has its 2-year horizon; the 3-year line covers the dates whose third year is complete. No dividend was paid in
+the horizons. The same conventions as above (hurdle +32.2% over two years; "Call held" is `call_check_2y`).
+## 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY | 52 | +22.4% | -21.1% to +118.3% | 23 | 34 | +14.3% | 34 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-26) | 4 | +21.6% | +11.7% to +22.5% | 0 | 2 | +2.2% | 2 |
+| latest print Q4 2017 (2018-02-02 to 2018-04-20) | 12 | +6.2% | -21.1% to +20.8% | 0 | 1 | +8.1% | 1 |
+| latest print Q1 2018 (2018-04-27 to 2018-07-20) | 13 | +16.9% | +8.0% to +27.0% | 0 | 8 | +1.3% | 8 |
+| latest print Q2 2018 (2018-07-27 to 2018-10-26) | 14 | +64.0% | +33.5% to +90.6% | 14 | 14 | +29.9% | 14 |
+| latest print Q3 2018 (2018-11-01 to 2018-12-28) | 9 | +99.9% | +73.4% to +118.3% | 9 | 9 | +62.3% | 9 |
+
+3-year: +40.0% to +167.5% (median +82.3%), cleared the 3-yr hurdle 43, beat SPY 46
+max drawdown within 2y: -43.0% to -34.6%; 2-yr landing: {'BEAR': 39, 'BASE': 13}
+
+## 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY | 52 | +75.8% | +50.5% to +105.0% | 52 | 52 | +53.8% | 52 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-25) | 4 | +86.6% | +67.5% to +95.0% | 4 | 4 | +64.0% | 4 |
+| latest print Q4 2018 (2019-02-01 to 2019-04-18) | 12 | +66.5% | +50.5% to +78.6% | 12 | 12 | +48.1% | 12 |
+| latest print Q1 2019 (2019-04-26 to 2019-07-19) | 13 | +73.8% | +58.3% to +94.2% | 13 | 13 | +44.6% | 13 |
+| latest print Q2 2019 (2019-07-26 to 2019-10-25) | 14 | +92.5% | +74.9% to +105.0% | 14 | 14 | +61.0% | 14 |
+| latest print Q3 2019 (2019-11-01 to 2019-12-27) | 9 | +70.4% | +57.8% to +78.1% | 9 | 9 | +58.6% | 9 |
+
+3-year: -50.8% to +144.0% (median -9.7%), cleared the 3-yr hurdle 5, beat SPY 5
+max drawdown within 2y: -34.6% to -34.6%; 2-yr landing: {'BASE': 44, 'BEAR': 8}
+
+## 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY | 21 | +10.5% | -21.3% to +62.2% | 8 | 5 | +53.9% | 8 |
+| class FAIR, legacy tier BUY | 22 | -42.1% | -69.1% to -13.3% | 0 | 0 | -4.1% | 0 |
+| class RICH, legacy tier BUY | 10 | -43.3% | -54.3% to -30.9% | 0 | 0 | -10.0% | 10 |
+| latest print Q3 2019 (2020-01-03 to 2020-01-24) | 4 | +50.4% | +41.6% to +62.2% | 4 | 4 | +49.0% | 4 |
+| latest print Q4 2019 (2020-01-31 to 2020-04-24) | 13 | +10.5% | -3.1% to +49.4% | 4 | 1 | +74.5% | 4 |
+| latest print Q1 2020 (2020-05-01 to 2020-07-24) | 13 | -21.3% | -32.0% to -0.9% | 0 | 0 | +28.6% | 0 |
+| latest print Q2 2020 (2020-07-31 to 2020-10-23) | 13 | -43.3% | -54.3% to -30.9% | 0 | 0 | -7.5% | 10 |
+| latest print Q3 2020 (2020-10-30 to 2020-12-31) | 10 | -57.6% | -69.1% to -55.8% | 0 | 0 | -27.8% | 0 |
+
+3-year: -40.2% to +38.2% (median +17.7%), cleared the 3-yr hurdle 0, beat SPY 0
+max drawdown within 2y: -76.7% to -33.0%; 2-yr landing: {'BASE': 21, 'BEAR': 32}
+
+## 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class FAIR, legacy tier BUY | 6 | -7.8% | -51.4% to -3.0% | 0 | 0 | -31.9% | 3 |
+| class CHEAP, legacy tier BUY | 46 | -20.0% | -41.3% to +5.9% | 0 | 5 | -46.3% | 5 |
+| latest print Q3 2020 (2021-01-08 to 2021-01-22) | 3 | -49.2% | -51.4% to -45.5% | 0 | 0 | -34.1% | 0 |
+| latest print Q4 2020 (2021-01-29 to 2021-04-23) | 13 | -30.8% | -41.3% to -27.2% | 0 | 0 | -40.0% | 0 |
+| latest print Q1 2021 (2021-04-30 to 2021-07-23) | 13 | -20.0% | -27.0% to -9.5% | 0 | 0 | -49.8% | 0 |
+| latest print Q2 2021 (2021-07-30 to 2021-10-22) | 13 | -15.3% | -23.4% to -3.1% | 0 | 0 | -46.5% | 0 |
+| latest print Q3 2021 (2021-10-27 to 2021-12-31) | 10 | +0.9% | -7.8% to +5.9% | 0 | 5 | -24.6% | 8 |
+
+3-year: +30.3% to +100.5% (median +62.9%), cleared the 3-yr hurdle 29, beat SPY 52
+max drawdown within 2y: -76.7% to -73.7%; 2-yr landing: {'BEAR': 42, 'BASE': 10}
+Ranks across all 209 dates:
+- Spearman price: 2y -0.73, m12-24 -0.78
+- Spearman epp_gap: 2y -0.87, m12-24 -0.68
+- Spearman ratio_b: 2y -0.88, m12-24 -0.69
+- Spearman adj_gap: 2y +0.73, m12-24 +0.52
+- Spearman proxy: 2y -0.70, m12-24 -0.55
+
+## What the outcomes say (hypotheses)
+
+- **CHEAP held through 2019, then failed with the 2022 drawdown.** 2018's 52 CHEAP dates split by entry: those after the Q2 2018 print
+  (the July 2018 fall, from 2018-07-27) returned +33.5% to +118.3% and cleared the hurdle on all 23, those before it had medians of +6.2% to
+  +21.6%, none clearing it. All 52 of 2019 (CHEAP, 21-28x the last full year) cleared the hurdle and beat SPY (+50.5% to +105.0%). From mid-2020 the
+  two-year windows end in 2022's fall (a 74-77% drawdown within two years for the 2021 dates): no 2021 date cleared the hurdle, and the
+  46 CHEAP calls of 2021 (on FY20's $10.09, 26-43x) returned -41.3% to +5.9%.
+- **2020's FAIR and RICH dates were the worst entries and the class said so, weakly.** The 22 FAIR (median -42.1%) and 10 RICH (-43.3%)
+  dates of mid-to-late 2020, when the price stood at the 56th-66th percentile of its window on FY19's FTC-depressed $6.43, did worse than
+  2020's 21 CHEAP dates (+10.5%); the RICH calls "held" (10 of 10) only because the price fell. The class ranked the 2020 dates, not the
+  2021 ones, which were CHEAP at the 23rd-65th percentile and lost money.
+- **The valuation measures ranked the returns this time.** Across the 209 dates the entry price ranks the two-year return at -0.73,
+  Ratio B at -0.88, the EPP gap at -0.87 and the adjusted gap at +0.73, roughly the reverse of 2014-2017's signs (+0.19, +0.25, -0.54)
+  and close to 2012-2013's. The proxy composite ranks it too, inversely (-0.70).
+- **The one-off call mattered where the returns turned.** FY2019 at a derived $8.55 (instead of GAAP $6.43) would have moved 35 classes,
+  25 FAIR and 9 RICH to CHEAP, all on 2020-05-22 to 2021-01-22, dates whose two-year returns ran from -1% to -69%: the GAAP reading (the method's) was the
+  more cautious here; it is a hindsight observation, not a reason to change the rule.
+
+Hypotheses for the live model, to test on other tickers and periods, never to fold back into this archive: a multiple measured against
+a window anchored on a year depressed by a non-recurring charge reads richer than the business, and in 2020 that caution was right for
+reasons (2022's re-rating) no filing of the time contained; and a run of CHEAP calls on a stock whose revenue growth rebounds on an easy
+comparison (2021) says little about the next two years.

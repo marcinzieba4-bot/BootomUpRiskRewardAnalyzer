@@ -244,7 +244,8 @@ sheet with those lists gets, too); WFC: the JPM plants (a print whose revenue, c
 gaps, pre-tax margin, EPS, capital ratio and label, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage or Q4 print before CUTOFF, a later Q4 print whose full-year actuals exclude its own year and restate every year, a later
 restatement of the last print before CUTOFF (with absurd full-year actuals where that print is a Q4), a later outlook read as no guide, and
-a later vintage excluding a year with planted texts, a planted 'why' and theme words, figures, kind and window start), then (META 2014-2017) a later repurchase program, no mobile user counts and a planted why, all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
+a later vintage excluding a year with planted texts, a planted 'why' and theme words, figures, kind and window start), then (META 2014-2017) a later repurchase program, no mobile user counts and a planted why, then (META 2018-2021) a later next-quarter
+revenue guide, outlook commentary, theme reading and company name, all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
@@ -1376,6 +1377,19 @@ try:
         f["buyback_programs"] = list(f.get("buyback_programs", [])) + [{"published": later, "source": "META1", "quote": "PLANTED"}]
         last["mobile_reported"] = False
         v["why"] = "PLANTED"
+        # (META 2018-2021) a later revenue guide for the quarter after the last print before CUTOFF and for every quarter guided in the
+        # fact sheet, a later outlook commentary on the planted print, a planted theme reading on the vintage and a later company name
+        # in META's own encoding
+        p0 = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
+        nq = f"Q{p0['q'] % 4 + 1} {p0['fy'] + (1 if p0['q'] == 4 else 0)}"
+        for q in sorted({g["quarter"] for g in f["guides"] if "quarter" in g} | {nq}):
+            f["guides"].append({"fy": int(q.split()[1]), "published": later, "source": "META1", "quarter": q,
+                                "q_rev_guide_usd_b": [0.01, 0.02], "year_ago_q_rev_m": 99999.0, "year_ago_source": "META1",
+                                "quote": "PLANTED"})
+        last["outlook_note"] = "PLANTED"
+        v["theme_words"] = "PLANTED"
+        f["company_names"].append({"published": later, "source": "META1", "company": "PLANTED", "quote": "PLANTED",
+                                   "symbol_note": "PLANTED"})
     if TICKER == "JPM":    # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later 10-Q restatement of the last
                            # print before CUTOFF with absurd figures (a real one public before CUTOFF stays), and a later vintage

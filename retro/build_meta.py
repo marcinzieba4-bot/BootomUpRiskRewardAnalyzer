@@ -38,6 +38,21 @@ TV and fossil reserves, and no Facebook 10-K of the period names the cloud, e-co
 in the generator). The outlook words are now named by the vintage's own document (a text fix: the 2013-02-01 model named the FY2012 10-K
 one trading day early).
 
+2018-2021 (retro/README.md, "META 2018-2021"; gen_meta_1821.py): the same rules. FY2017-FY2020 are GAAP and kept (the releases give the
+per-share effects of the 2017 Tax Act, the 2019 FTC and Altera charges and the 2020 tax election, never an EPS without them, and no year
+meets the AAPL FY2002 test or its mirror); each 10-K vintage holds the ten fiscal years to its latest one (FY2009 leaves with the FY2019
+10-K, FY2010 with the FY2020 10-K), FY2012 still excluded. Two encodings are new:
+  - 'guides': the only revenue guide in numbers in any filing of the period, the Q3 2021 release's fourth-quarter total revenue range
+    ($31.5-34 billion), is read as next-quarter revenue growth against the year-ago quarter as its release published it (the CRM and
+    NFLX rule) on the dates from its print to the next print; every other outlook (the 2020-2021 releases' outlook commentary: revenue
+    words and total expense ranges, a cost component) is shown in the guide text, display only;
+  - 'company_names': Meta Platforms, Inc. from the 8-K of 2021-10-28 (counted from 2021-10-29); the symbol stays FB, as that 8-K states
+    only an intention to change it.
+EV (2020-01-01) and CRYPTO (2020-10-21) are read as out of scope: their scopes name combustion powertrains and payments networks, banks,
+exchanges and remittance; no Facebook 10-K names electric vehicles, and the FY2019 and FY2020 10-Ks name blockchain only as Facebook's own
+proposed payments project (Libra, then Diem), not a business of Facebook's that crypto displaces. From the FY2017 10-K the "why" quotes
+the vintage's own reading of the theme words ('theme_words').
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after the release's date (the release's date being the next trading day for a release after the close).
 
@@ -74,11 +89,14 @@ RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (
                "op_margin": (10, False)}           # (rounding unit, lower is better)
 # the live themes whose scope has been read for META (from CLOUD's 2012-10-30 the 'why' quotes every live theme's registered scope)
 THEMES_READ = (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"], ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"])
+               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],               # 2018-2021: read on the
+               ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"])     # FY2017-FY2020 10-Ks
 # each live theme's subject, for the summary line (2014-2017: read on the FY2013-FY2016 10-Ks, none of which names the cloud,
 # e-commerce, streaming, cord-cutting, climate, greenhouse gases or oil; retro/README.md, "META 2014-2017")
 THEME_SUBJECT = {"OFFSHORE": "IT services", "CLOUD": "on-premise IT", "ECOMMERCE": "physical retail",
-                 "STREAMING": "linear TV and pay-TV", "ENERGY_TRANSITION": "fossil reserves and refining"}
+                 "STREAMING": "linear TV and pay-TV", "ENERGY_TRANSITION": "fossil reserves and refining",
+                 "EV": "combustion powertrains and fuel retail", "CRYPTO": "payments networks, banks, exchanges and remittance"}
 
 
 def fiscal_year(day):
@@ -144,6 +162,14 @@ def check_print(p):
         assert p[k] == v, (p["quarter"], k, p[k], v)
 
 
+def money_m_(x):
+    return f"${x:,.0f}M"
+
+
+def _pct_range_(a, b):
+    return f"{a:+.1f}%" if a == b else f"{a:+.1f}% to {b:+.1f}%"
+
+
 def _usd_b(x):
     return f"${x:.3f}B" if x >= 0 else f"$({-x:.3f})B"
 
@@ -161,7 +187,7 @@ def build(as_of, facts, raw, spx, engine, out):
     px = dict(raw)
     # no filing of the period guides revenue, EPS or a margin in numbers, declares a dividend, moves the listing, renames the company
     # or splits the stock, and no theme event is encoded: the builder refuses any such fact until its encoding is decided
-    for kind in ("guides", "dividends", "listings", "company_names", "splits", "events"):
+    for kind in ("dividends", "listings", "splits", "events"):
         if [x for x in facts.get(kind, []) if x["published"] <= as_of]:
             sys.exit(f"{as_of}: the META builder has no encoding for {kind}; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
@@ -218,10 +244,21 @@ def build(as_of, facts, raw, spx, engine, out):
         f" (FY{y % 100:02d} is excluded: {excluded[y]})" for y in range(last_fy + 1, cur_fy))
     eps_label_short = (f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands (FY" +
                        ", FY".join(f"{y % 100:02d}" for y in range(last_fy + 1, cur_fy)) + " excluded)") if cur_fy > last_fy + 1 else eps_label
-    # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's revenue growth (the UNP rule) ──
-    fwd = [latest["sales_pct"]] * 2
-    fwd_label = f"{latest['quarter']} revenue growth (no {next_q} guide)"
-    fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
+    # ── forward revenue growth: the next quarter's revenue guide where a filing gives one in numbers (2018-2021: the Q3 2021 release's
+    #    fourth-quarter range, read against the year-ago quarter as its release published it), else the latest quarter's revenue
+    #    growth (the UNP rule) ──
+    qg = [g for g in facts.get("guides", []) if g["published"] <= as_of and g.get("quarter") == next_q and g["published"] >= latest["published"]
+          and "q_rev_guide_usd_b" in g]
+    if qg:
+        g = qg[-1]
+        fwd = [round(pct(g["year_ago_q_rev_m"], x * 1000), 2) for x in g["q_rev_guide_usd_b"]]
+        fwd_label = (f"{next_q} revenue guide ${g['q_rev_guide_usd_b'][0]:g}-{g['q_rev_guide_usd_b'][1]:g}B vs "
+                     f"{money_m_(g['year_ago_q_rev_m'])} a year earlier")
+        fwd_short, fwd_period = f"{next_q.split()[0]} guide YoY", next_q
+    else:
+        fwd = [latest["sales_pct"]] * 2
+        fwd_label = f"{latest['quarter']} revenue growth (no {next_q} guide)"
+        fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
     # the outlook words are the vintage's own document's (a Q4 print extends the years, not the words; the 2014-2017 fix: before it
     # the Q4 2012 print's date named the FY2012 10-K, one trading day before that 10-K, for the S-1/A's words)
     base_label = vintages[-1]["fy_label"]
@@ -231,6 +268,18 @@ def build(as_of, facts, raw, spx, engine, out):
     cat3 = (f"(3) A {next_q} revenue guide — none: Facebook gives no revenue, EPS or margin outlook in any filing; daily active "
             + ("users, mobile monthly active users and the advertising revenue line are in each release" if latest.get("mobile_reported", True)
                else "users and the advertising revenue line are in each release (mobile user counts no longer, from Q1 2017)"))
+    if latest.get("outlook_note"):     # from Q1 2020 the releases carry an outlook commentary (2018-2021)
+        if qg:
+            guide_text = (f"{next_q}: revenue guide in numbers, {fwd_label} ({g['source']}"
+                          + ("" if g["quote"] in latest["outlook_note"] else f": '{g['quote']}'") + "), no EPS or margin guide; "
+                          f"{latest['outlook_note']}; in words, the {doc}: '{h['outlook_words']}' (display only)")
+            cat3 = (f"(3) The {next_q} revenue guide, {_pct_range_(*fwd)} YoY: the first revenue outlook in numbers in any Facebook "
+                    "filing; daily active users and the advertising revenue line are in each release")
+        else:
+            guide_text = (f"{next_q}: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands "
+                          f"in (the UNP rule); {latest['outlook_note']}; in words, the {doc}: '{h['outlook_words']}' (display only)")
+            cat3 = (f"(3) A {next_q} revenue guide — none in numbers: the release's outlook commentary gives revenue in words and a total "
+                    "expense range (a cost component); daily active users and the advertising revenue line are in each release")
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -274,6 +323,10 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
+    company = h["company"]
+    names = [x for x in facts.get("company_names", []) if x["published"] <= as_of]
+    if names:                                  # the name of the date (the 8-K of 2021-10-28); the symbol stays the listing's
+        company = names[-1]["company"]
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a social network on these dates ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     keys = [k for _, k, _ in live]
@@ -292,6 +345,7 @@ def build(as_of, facts, raw, spx, engine, out):
         why += (f"; no disruption theme in the registry is live for a social network and advertising company on this date (of the "
                 f"live themes, {scopes}: none names social networking or online advertising, and "
                 + ("no Facebook filing names the cloud" if base_label in ("FY11", "FY12") else
+                   vintages[-1]["theme_words"] if vintages[-1].get("theme_words") else
                    "no Facebook 10-K names the cloud, e-commerce, streaming, cord-cutting, climate, greenhouse gases or oil")
                 + "), so the watch list is empty")
         theme_summary = "no theme in the registry is live for a social network on this date (CLOUD and OFFSHORE are scoped to IT)"
@@ -302,6 +356,8 @@ def build(as_of, facts, raw, spx, engine, out):
         why += ("; no disruption theme in the registry is live for a social network and advertising company on this date (OFFSHORE is "
                 "scoped to IT services), so the watch list is empty")
     kind = h["kind"]
+    if names:       # the name change, with its own words (the symbol stays FB)
+        why += f"; the name of the date: '{names[-1]['quote']}' ({names[-1]['source']}), and {names[-1]['symbol_note']}"
     cat4 = (f"(4) Users — monthly active users {latest['mau_pct']:+.0f}% YoY in {latest['quarter']} (the rule-T years: +69%, +39%): "
             "slower user growth would show here before revenue")
 
@@ -316,9 +372,9 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "before the open" in same_day[-1].get("release_time", ""), (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    company = h["company"]
     ids = list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + \
-        [x["source"] for x in facts.get("buyback_programs", []) if x["published"] <= as_of]
+        [x["source"] for x in facts.get("buyback_programs", []) if x["published"] <= as_of] + \
+        [x["source"] for x in names] + ([g["source"]] if qg else [])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": f"Yahoo Finance daily prices, {company} Class A common stock ({exchange}: {symbol}) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/META/history",
@@ -340,6 +396,11 @@ def build(as_of, facts, raw, spx, engine, out):
     if programs and not latest["cash_return_text"]:
         cash_return = (f"no dividend; no share repurchase yet: '{programs[-1]['quote']}' (8-K, {programs[-1]['source']}, "
                        f"{programs[-1]['published']})")
+    # a repurchase authorization in an 8-K of its own after the latest print (2018-2021: the 8-K of 2018-12-07)
+    newer = [x for x in facts.get("buyback_programs", []) if latest["published"] < x["published"] <= as_of]
+    if newer and latest["cash_return_text"]:
+        cash_return += f"; then '{newer[-1]['quote']}' (8-K, {newer[-1]['source']}, {newer[-1]['published']})"
+
     R = repr
     head = f'''#!/usr/bin/env python3
 """
