@@ -76,8 +76,8 @@ for p in f["prints"]:
     if p["published"] < "2018-01-01" or p["guide"]["eps_gaap"] is None:
         continue
     t = " ".join(p["guide"]["quotes"][:3])
-    m = (re.search(r"non-GAAP earnings per diluted share in the range of \$([\d.]+) - \$([\d.]+)", t)
-         or re.search(r"non-GAAP EPS to grow ~\d+%,? to ~\$([\d.]+)", t))
+    m = (re.search(r"non-GAAP earnings per diluted share in the range of \$(\d+\.\d+) - \$(\d+\.\d+)", t)
+         or re.search(r"non-GAAP EPS to grow ~\d+%,? to ~\$(\d+\.\d+)", t))
     if m:
         p["guide"].update(eps_gaap=[float(m.group(1)), float(m.group(m.lastindex))], eps_gaap_growth=None, eps_gaap_base=None)
         n_ng += 1
