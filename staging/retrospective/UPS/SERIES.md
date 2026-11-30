@@ -527,3 +527,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $118.00 | UPS Q3 2017 results | 2.20 | -0.53 | 3.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.9% | -15.6pp | -6.9% | ✓ |
 | 2017-12-22 | $118.64 | UPS Q3 2017 results | 2.20 | -0.54 | 3.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.3% | -18.6pp | -7.0% | ✓ |
 | 2017-12-29 | $119.15 | UPS Q3 2017 results | 2.20 | -0.56 | 3.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.1% | -18.9pp | -7.1% | ✓ |
+| 2018-01-05 | $127.62 | UPS Q3 2017 results | 2.20 | -0.74 | 6.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.7% | -24.5pp | -13.0% | ✓ |
+| 2018-01-12 | $134.09 | UPS Q3 2017 results | 2.20 | -0.93 | 11.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.0% | -29.1pp | -16.9% | ✓ |
+| 2018-01-19 | $133.08 | UPS Q3 2017 results | 2.20 | -0.82 | 9.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -5.3% | -27.5pp | -16.0% | ✓ |
+| 2018-01-26 | $132.72 | UPS Q3 2017 results | 2.20 | -0.81 | 9.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.5% | -24.9pp | -15.6% | ✓ |
+| 2018-02-02 | $116.47 | UPS Q4 2017 results | 2.55 | +0.93 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -4.7% | -25.4pp | -3.7% | ✗ |
+| 2018-02-09 | $106.39 | UPS Q4 2017 results | 2.55 | +1.29 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.0% | -27.2pp | +5.4% | ✗ |
+| 2018-02-16 | $106.40 | UPS Q4 2017 results | 2.55 | +1.29 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +5.8% | -21.8pp | +5.2% | ✗ |
+| 2018-02-23 | $105.61 | UPS Q4 2017 results | 2.55 | +1.30 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +3.7% | -21.6pp | +5.9% | ✗ |
+| 2018-03-02 | $105.37 | UPS Q4 2017 results | 2.55 | +1.30 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -4.8% | -23.6pp | +5.8% | ✗ |
+| 2018-03-09 | $110.38 | UPS Q4 2017 results | 2.55 | +1.23 | 0.94x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.2% | -16.3pp | +0.7% | ✗ |
+| 2018-03-16 | $110.91 | UPS Q4 2017 results | 2.55 | +1.22 | 0.96x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -14.7% | -5.7pp | -0.2% | ✗ |
+| 2018-03-23 | $101.66 | UPS Q4 2017 results | 2.55 | +1.34 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.1% | +7.2pp | +8.7% | ✓ |
+| 2018-03-29 | $104.66 | UPS Q4 2017 results | 2.55 | +1.30 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.4% | -0.1pp | +5.4% | ✗ |
+| 2018-04-06 | $105.33 | UPS Q4 2017 results | 2.55 | +1.29 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -2.0% | -8.2pp | +4.2% | ✗ |
+| 2018-04-13 | $107.25 | UPS Q4 2017 results | 2.55 | +1.27 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -1.2% | -9.3pp | +2.1% | ✗ |
+| 2018-04-20 | $108.55 | UPS Q4 2017 results | 2.55 | +1.25 | 0.90x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.2% | -9.5pp | +0.7% | ✗ |
+| 2018-04-27 | $113.99 | UPS Q1 2018 results | 2.35 | +0.93 | 1.09x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -3.4% | -15.2pp | -4.3% | ✗ |
+| 2018-05-04 | $111.31 | UPS Q1 2018 results | 2.35 | +0.97 | 1.02x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -11.9% | -22.7pp | -2.2% | ✗ |
+| 2018-05-11 | $115.45 | UPS Q1 2018 results | 2.35 | +0.69 | 1.15x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -12.1% | -23.3pp | -5.9% | ✗ |
+| 2018-05-18 | $115.38 | UPS Q1 2018 results | 2.35 | +0.70 | 1.15x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -10.9% | -23.7pp | -5.9% | ✗ |
+| 2018-05-25 | $115.49 | UPS Q1 2018 results | 2.35 | +0.69 | 1.15x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -9.6% | -22.2pp | -6.0% | ✗ |
+| 2018-06-01 | $117.25 | UPS Q1 2018 results | 2.35 | +0.63 | 1.22x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -8.8% | -24.5pp | -7.4% | ✗ |
+| 2018-06-08 | $116.60 | UPS Q1 2018 results | 2.35 | +0.65 | 1.19x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +1.3% | -18.8pp | -6.7% | ✗ |
+| 2018-06-15 | $116.77 | UPS Q1 2018 results | 2.35 | +0.65 | 1.20x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -3.0% | -17.3pp | -6.8% | ✗ |
+| 2018-06-22 | $113.70 | UPS Q1 2018 results | 2.35 | +0.93 | 1.10x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +0.8% | -16.3pp | -4.2% | ✗ |
+| 2018-06-29 | $106.23 | UPS Q1 2018 results | 2.35 | +1.06 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.3% | -6.1pp | +2.7% | ✗ |
+| 2018-07-06 | $106.03 | UPS Q1 2018 results | 2.35 | +1.06 | 0.88x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.0% | -3.1pp | +3.1% | ✗ |
+| 2018-07-13 | $108.97 | UPS Q1 2018 results | 2.35 | +1.01 | 0.96x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.4% | -5.2pp | +0.5% | ✗ |
+| 2018-07-20 | $112.07 | UPS Q1 2018 results | 2.35 | +0.96 | 1.05x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.5% | -7.5pp | -2.0% | ✗ |
+| 2018-07-26 | $118.87 | UPS Q2 2018 results | 2.15 | +0.35 | 1.32x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.0% | -11.2pp | -7.6% | ✓ |
+| 2018-08-03 | $119.15 | UPS Q2 2018 results | 2.15 | +0.34 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.8% | +5.9pp | -7.5% | ✓ |
+| 2018-08-10 | $119.27 | UPS Q2 2018 results | 2.15 | +0.33 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.2% | +17.8pp | -7.0% | ✗ |
+| 2018-08-17 | $121.80 | UPS Q2 2018 results | 2.15 | +0.25 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +37.2% | +14.7pp | -8.2% | ✓ |
+| 2018-08-24 | $122.74 | UPS Q2 2018 results | 2.15 | +0.21 | 1.48x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +37.0% | +13.8pp | -8.2% | ✓ |
+| 2018-08-31 | $122.88 | UPS Q2 2018 results | 2.15 | +0.21 | 1.49x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +38.5% | +13.9pp | -7.7% | ✓ |
+| 2018-09-07 | $122.99 | UPS Q2 2018 results | 2.15 | +0.20 | 1.49x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +37.1% | +14.1pp | -7.1% | ✓ |
+| 2018-09-14 | $120.39 | UPS Q2 2018 results | 2.15 | +0.29 | 1.38x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.5% | +19.3pp | -4.5% | ✗ |
+| 2018-09-21 | $118.49 | UPS Q2 2018 results | 2.15 | +0.35 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +42.5% | +26.7pp | -2.3% | ✗ |
+| 2018-09-28 | $116.75 | UPS Q2 2018 results | 2.15 | +0.40 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +51.3% | +32.5pp | -0.1% | ✗ |
+| 2018-10-05 | $117.24 | UPS Q2 2018 results | 2.15 | +0.38 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +50.9% | +29.0pp | +0.3% | ✗ |
+| 2018-10-12 | $115.64 | UPS Q2 2018 results | 2.15 | +0.43 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +59.4% | +27.6pp | +2.7% | ✗ |
+| 2018-10-19 | $116.49 | UPS Q2 2018 results | 2.15 | +0.40 | 1.23x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +54.4% | +26.6pp | +3.0% | ✗ |
+| 2018-10-25 | $107.82 | UPS Q3 2018 results | 2.20 | +0.77 | 1.04x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.6% | +34.5pp | +12.1% | ✓ |
+| 2018-11-02 | $105.99 | UPS Q3 2018 results | 2.20 | +0.81 | 0.98x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.9% | +32.3pp | +15.0% | ✓ |
+| 2018-11-09 | $109.51 | UPS Q3 2018 results | 2.20 | +0.74 | 1.10x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.2% | +24.5pp | +12.1% | ✓ |
+| 2018-11-16 | $110.09 | UPS Q3 2018 results | 2.20 | +0.73 | 1.12x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.2% | +23.6pp | +12.3% | ✓ |
+| 2018-11-23 | $108.69 | UPS Q3 2018 results | 2.20 | +0.76 | 1.07x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.5% | +20.5pp | +14.6% | ✓ |
+| 2018-11-30 | $115.29 | UPS Q3 2018 results | 2.20 | +0.36 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +55.2% | +19.8pp | +8.7% | ✗ |
+| 2018-12-07 | $105.32 | UPS Q3 2018 results | 2.20 | +0.82 | 0.96x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.5% | +22.2pp | +19.9% | ✓ |
+| 2018-12-14 | $98.66 | UPS Q3 2018 results | 2.20 | +0.93 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +76.9% | +32.6pp | +29.0% | ✓ |
+| 2018-12-21 | $93.50 | UPS Q3 2018 results | 2.20 | +1.00 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +93.0% | +35.5pp | +37.3% | ✓ |
+| 2018-12-28 | $96.53 | UPS Q3 2018 results | 2.20 | +0.96 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +85.7% | +30.9pp | +33.9% | ✓ |
+| 2019-01-04 | $97.74 | UPS Q3 2018 results | 2.20 | +0.94 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +75.6% | +25.0pp | +33.0% | ✓ |
+| 2019-01-11 | $97.91 | UPS Q3 2018 results | 2.20 | +0.94 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.4% | +22.8pp | +33.7% | ✓ |
+| 2019-01-18 | $101.60 | UPS Q3 2018 results | 2.20 | +0.88 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.2% | +18.9pp | +29.6% | ✓ |
+| 2019-01-25 | $100.83 | UPS Q3 2018 results | 2.20 | +0.89 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +68.2% | +19.4pp | +31.3% | ✓ |
+| 2019-02-01 | $106.09 | UPS Q4 2018 results | 2.20 | +1.27 | -0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.7% | +11.2pp | +25.7% | ✓ |
+| 2019-02-08 | $108.10 | UPS Q4 2018 results | 2.20 | +1.21 | -0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +58.5% | +9.9pp | +24.4% | ✓ |
+| 2019-02-15 | $110.87 | UPS Q4 2018 results | 2.20 | +1.11 | -0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.5% | +8.8pp | +22.3% | ✓ |
+| 2019-02-22 | $110.36 | UPS Q4 2018 results | 2.20 | +1.10 | -0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.5% | +11.8pp | +23.7% | ✓ |
+| 2019-03-01 | $112.13 | UPS Q4 2018 results | 2.20 | +1.03 | -0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +51.1% | +8.1pp | +22.9% | ✓ |
+| 2019-03-08 | $106.68 | UPS Q4 2018 results | 2.20 | +1.19 | -0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +58.2% | +15.0pp | +30.5% | ✓ |
+| 2019-03-15 | $109.52 | UPS Q4 2018 results | 2.20 | +1.10 | -0.11x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +55.8% | +11.3pp | +28.5% | ✓ |
+| 2019-03-22 | $107.35 | UPS Q4 2018 results | 2.20 | +1.16 | -0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.4% | +12.8pp | +32.3% | ✓ |
+| 2019-03-29 | $111.74 | UPS Q4 2018 results | 2.20 | +1.04 | -0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.6% | +13.5pp | +28.3% | ✓ |
+| 2019-04-05 | $114.33 | UPS Q4 2018 results | 2.20 | +0.95 | -0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.3% | +12.6pp | +26.7% | ✓ |
+| 2019-04-12 | $114.46 | UPS Q4 2018 results | 2.20 | +0.95 | -0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.0% | +17.2pp | +27.7% | ✓ |
+| 2019-04-18 | $114.15 | UPS Q4 2018 results | 2.20 | +0.95 | -0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.4% | +16.6pp | +29.3% | ✓ |
+| 2019-04-26 | $103.95 | UPS Q1 2019 results | 2.00 | +0.89 | -0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +76.8% | +30.6pp | +43.6% | ✓ |
+| 2019-05-03 | $106.65 | UPS Q1 2019 results | 2.00 | +0.80 | -0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +106.4% | +60.3pp | +41.9% | ✓ |
+| 2019-05-10 | $100.63 | UPS Q1 2019 results | 2.00 | +1.00 | -0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +122.7% | +73.7pp | +52.8% | ✓ |
+| 2019-05-17 | $99.40 | UPS Q1 2019 results | 2.00 | +1.04 | -0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +124.6% | +75.3pp | +57.2% | ✓ |
+| 2019-05-24 | $95.85 | UPS Q1 2019 results | 2.00 | +1.35 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +131.0% | +78.8pp | +65.4% | ✓ |
+| 2019-05-31 | $92.92 | UPS Q1 2019 results | 2.00 | +1.35 | -0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +139.6% | +82.8pp | +72.6% | ✓ |
+| 2019-06-07 | $98.23 | UPS Q1 2019 results | 2.00 | +1.07 | -0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +124.9% | +74.2pp | +65.5% | ✓ |
+| 2019-06-14 | $101.62 | UPS Q1 2019 results | 2.00 | +0.94 | -0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +105.8% | +54.8pp | +61.9% | ✓ |
+| 2019-06-21 | $102.17 | UPS Q1 2019 results | 2.00 | +0.92 | -0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +106.8% | +59.8pp | +62.8% | ✓ |
+| 2019-06-28 | $103.27 | UPS Q1 2019 results | 2.00 | +0.87 | -0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +106.5% | +56.7pp | +62.9% | ✓ |
+| 2019-07-05 | $102.42 | UPS Q1 2019 results | 2.00 | +0.90 | -0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +114.3% | +65.2pp | +65.8% | ✓ |
+| 2019-07-12 | $105.91 | UPS Q1 2019 results | 2.00 | +0.77 | -0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +109.0% | +59.8pp | +62.1% | ✓ |
+| 2019-07-19 | $103.31 | UPS Q1 2019 results | 2.00 | +0.86 | -0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +112.4% | +65.6pp | +68.0% | ✓ |
+| 2019-07-25 | $118.25 | UPS Q2 2019 results | 2.55 | +1.01 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +85.7% | +35.3pp | +48.3% | ✓ |
+| 2019-08-02 | $117.20 | UPS Q2 2019 results | 2.55 | +1.06 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.6% | +17.2pp | +50.8% | ✓ |
+| 2019-08-09 | $115.75 | UPS Q2 2019 results | 2.55 | +1.11 | 0.01x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.9% | +16.4pp | +53.4% | ✓ |
+| 2019-08-16 | $115.30 | UPS Q2 2019 results | 2.55 | +1.12 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.0% | +18.4pp | +54.6% | ✓ |
+| 2019-08-23 | $111.28 | UPS Q2 2019 results | 2.55 | +1.25 | -0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +80.7% | +19.7pp | +60.8% | ✓ |
+| 2019-08-30 | $118.66 | UPS Q2 2019 results | 2.55 | +0.96 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +70.3% | +11.8pp | +51.4% | ✓ |
+| 2019-09-06 | $120.08 | UPS Q2 2019 results | 2.55 | +0.90 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.1% | +15.2pp | +50.1% | ✓ |
+| 2019-09-13 | $122.67 | UPS Q2 2019 results | 2.55 | +0.62 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +65.0% | +13.0pp | +47.4% | ✓ |
+| 2019-09-20 | $120.70 | UPS Q2 2019 results | 2.55 | +0.88 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.6% | +14.3pp | +50.4% | ✓ |
+| 2019-09-27 | $118.95 | UPS Q2 2019 results | 2.55 | +0.94 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.9% | +10.2pp | +53.0% | ✓ |
+| 2019-10-04 | $117.49 | UPS Q2 2019 results | 2.55 | +1.00 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +58.7% | +9.2pp | +55.1% | ✓ |
+| 2019-10-11 | $116.02 | UPS Q2 2019 results | 2.55 | +1.07 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.6% | +13.0pp | +57.3% | ✓ |
+| 2019-10-18 | $117.35 | UPS Q2 2019 results | 2.55 | +1.00 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +71.7% | +17.8pp | +55.7% | ✓ |
+| 2019-10-23 | $115.15 | UPS Q3 2019 results | 2.70 | +1.35 | 0.02x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +84.0% | +29.1pp | +59.1% | ✓ |
+| 2019-11-01 | $119.51 | UPS Q3 2019 results | 2.70 | +1.18 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +83.2% | +29.2pp | +54.2% | ✓ |
+| 2019-11-08 | $124.30 | UPS Q3 2019 results | 2.70 | +0.78 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +74.9% | +19.4pp | +49.0% | ✓ |
+| 2019-11-15 | $123.73 | UPS Q3 2019 results | 2.70 | +0.80 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +76.7% | +23.1pp | +50.4% | ✓ |
+| 2019-11-22 | $119.32 | UPS Q3 2019 results | 2.70 | +1.18 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +83.5% | +29.5pp | +56.7% | ✓ |
+| 2019-11-29 | $119.73 | UPS Q3 2019 results | 2.70 | +1.16 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.7% | +26.3pp | +56.7% | ✓ |
+| 2019-12-06 | $117.53 | UPS Q3 2019 results | 2.70 | +1.26 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +78.8% | +29.5pp | +60.1% | ✓ |
+| 2019-12-13 | $118.62 | UPS Q3 2019 results | 2.70 | +1.21 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +80.8% | +30.2pp | +59.3% | ✓ |
+| 2019-12-20 | $117.40 | UPS Q3 2019 results | 2.70 | +1.26 | 0.05x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +79.3% | +33.9pp | +61.5% | ✓ |
+| 2019-12-27 | $118.94 | UPS Q3 2019 results | 2.70 | +1.19 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +87.7% | +36.3pp | +59.9% | ✓ |
+| 2020-01-03 | $116.72 | UPS Q3 2019 results | 2.70 | +1.08 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.9% | +38.2pp | +63.7% | ✓ |
+| 2020-01-10 | $115.87 | UPS Q3 2019 results | 2.70 | +1.11 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +89.7% | +43.3pp | +65.8% | ✓ |
+| 2020-01-17 | $118.60 | UPS Q3 2019 results | 2.70 | +1.01 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.0% | +37.6pp | +62.7% | ✓ |
+| 2020-01-24 | $116.66 | UPS Q3 2019 results | 2.70 | +1.08 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +81.9% | +44.7pp | +66.1% | ✓ |
+| 2020-01-31 | $103.52 | UPS Q4 2019 results | 2.70 | +1.73 | -0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +99.4% | +58.4pp | +87.9% | ✓ |
+| 2020-02-07 | $103.12 | UPS Q4 2019 results | 2.70 | +1.74 | -0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +126.1% | +88.1pp | +90.0% | ✓ |
+| 2020-02-14 | $105.95 | UPS Q4 2019 results | 2.70 | +1.64 | -0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +109.6% | +76.2pp | +85.9% | ✓ |
+| 2020-02-21 | $102.94 | UPS Q4 2019 results | 2.70 | +1.73 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +112.7% | +79.1pp | +92.2% | ✓ |
+| 2020-02-28 | $90.49 | UPS Q4 2019 results | 2.70 | +1.92 | -0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +142.1% | +90.8pp | +119.7% | ✓ |
+| 2020-03-06 | $94.00 | UPS Q4 2019 results | 2.70 | +1.92 | -0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +133.0% | +83.9pp | +112.4% | ✓ |
+| 2020-03-13 | $94.23 | UPS Q4 2019 results | 2.70 | +1.92 | -0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +125.5% | +65.3pp | +112.8% | ✓ |
+| 2020-03-20 | $93.46 | UPS Q4 2019 results | 2.70 | +2.03 | -0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +144.4% | +45.1pp | +115.7% | ✓ |
+| 2020-03-27 | $97.52 | UPS Q4 2019 results | 2.70 | +2.03 | -0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +129.7% | +46.6pp | +107.8% | ✓ |
+| 2020-04-03 | $90.00 | UPS Q4 2019 results | 2.70 | +2.03 | -0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +139.2% | +52.1pp | +126.0% | ✓ |
+| 2020-04-09 | $98.69 | UPS Q4 2019 results | 2.70 | +1.87 | -0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +102.2% | +37.3pp | +106.6% | ✓ |
+| 2020-04-17 | $102.75 | UPS Q4 2019 results | 2.70 | +1.71 | -0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +91.4% | +34.7pp | +98.7% | ✓ |
+| 2020-04-24 | $100.18 | UPS Q4 2019 results | 2.70 | +1.79 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +95.4% | +40.9pp | +104.0% | ✓ |
+| 2020-04-29 | $96.11 | UPS Q1 2020 results | 2.25 | +1.39 | -0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +96.2% | +51.9pp | +112.4% | ✓ |
+| 2020-05-08 | $94.83 | UPS Q1 2020 results | 2.25 | +1.43 | -0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +98.8% | +54.3pp | +114.6% | ✓ |
+| 2020-05-15 | $91.03 | UPS Q1 2020 results | 2.25 | +1.50 | -0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +106.7% | +62.4pp | +122.7% | ✓ |
+| 2020-05-22 | $96.72 | UPS Q1 2020 results | 2.25 | +1.36 | -0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +86.3% | +50.6pp | +108.8% | ✓ |
+| 2020-05-29 | $99.71 | UPS Q1 2020 results | 2.25 | +1.26 | -0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +92.2% | +52.0pp | +101.8% | ✓ |
+| 2020-06-05 | $106.65 | UPS Q1 2020 results | 2.25 | +1.02 | -0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +82.5% | +50.4pp | +88.3% | ✓ |
+| 2020-06-12 | $101.48 | UPS Q1 2020 results | 2.25 | +1.19 | -0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +79.5% | +47.7pp | +97.4% | ✓ |
+| 2020-06-19 | $107.77 | UPS Q1 2020 results | 2.25 | +0.96 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.2% | +44.9pp | +85.4% | ✓ |
+| 2020-06-26 | $107.32 | UPS Q1 2020 results | 2.25 | +0.98 | -0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +79.3% | +45.5pp | +85.7% | ✓ |
+| 2020-07-02 | $114.36 | UPS Q1 2020 results | 2.25 | +0.44 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.8% | +43.9pp | +73.8% | ✓ |
+| 2020-07-10 | $115.07 | UPS Q1 2020 results | 2.25 | +0.39 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.1% | +43.0pp | +72.4% | ✓ |
+| 2020-07-17 | $118.55 | UPS Q1 2020 results | 2.25 | +0.21 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +61.7% | +38.4pp | +66.8% | ✓ |
+| 2020-07-24 | $118.35 | UPS Q1 2020 results | 2.25 | +0.22 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +66.6% | +39.8pp | +66.6% | ✓ |
+| 2020-07-31 | $142.76 | UPS Q2 2020 results | 2.55 | -0.41 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +42.9% | +13.2pp | +38.0% | ✓ |
+| 2020-08-07 | $156.90 | UPS Q2 2020 results | 2.55 | -1.28 | 1.42x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +31.2% | +4.2pp | +25.6% | ✗ |
+| 2020-08-14 | $160.74 | UPS Q2 2020 results | 2.55 | -1.24 | 1.73x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.1% | +3.9pp | +22.7% | ✗ |
+| 2020-08-21 | $159.03 | UPS Q2 2020 results | 2.55 | -1.24 | 1.58x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.1% | +9.4pp | +24.2% | ✗ |
+| 2020-08-28 | $162.36 | UPS Q2 2020 results | 2.55 | -1.24 | 1.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.5% | +9.6pp | +21.8% | ✗ |
+| 2020-09-04 | $160.78 | UPS Q2 2020 results | 2.55 | -1.24 | 1.74x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.9% | +10.1pp | +22.9% | ✗ |
+| 2020-09-11 | $158.87 | UPS Q2 2020 results | 2.55 | -1.24 | 1.57x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.1% | +6.0pp | +24.5% | ✗ |
+| 2020-09-18 | $159.66 | UPS Q2 2020 results | 2.55 | -1.24 | 1.64x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.7% | -3.5pp | +23.8% | ✓ |
+| 2020-09-25 | $166.12 | UPS Q2 2020 results | 2.55 | -1.38 | 2.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.7% | -10.8pp | +18.8% | ✓ |
+| 2020-10-02 | $166.96 | UPS Q2 2020 results | 2.55 | -1.38 | 2.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.5% | -8.0pp | +18.0% | ✓ |
+| 2020-10-09 | $174.69 | UPS Q2 2020 results | 2.55 | -1.38 | 4.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.4% | -11.4pp | +12.6% | ✓ |
+| 2020-10-16 | $174.44 | UPS Q2 2020 results | 2.55 | -1.38 | 4.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.8% | -8.2pp | +12.4% | ✓ |
+| 2020-10-23 | $171.90 | UPS Q2 2020 results | 2.55 | -1.38 | 3.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.9% | -9.7pp | +13.7% | ✓ |
+| 2020-10-29 | $161.36 | UPS Q3 2020 results | 2.55 | -1.20 | 1.36x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +9.6% | -11.9pp | +20.6% | ✓ |
+| 2020-11-06 | $167.68 | UPS Q3 2020 results | 2.55 | -1.20 | 1.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.6% | -6.3pp | +15.5% | ✓ |
+| 2020-11-13 | $163.67 | UPS Q3 2020 results | 2.55 | -1.20 | 1.52x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +15.1% | +0.5pp | +17.9% | ✗ |
+| 2020-11-20 | $163.76 | UPS Q3 2020 results | 2.55 | -1.22 | 1.53x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +15.5% | +0.7pp | +17.4% | ✗ |
+| 2020-11-27 | $168.89 | UPS Q3 2020 results | 2.55 | -1.22 | 1.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.1% | +0.2pp | +13.6% | ✗ |
+| 2020-12-04 | $167.25 | UPS Q3 2020 results | 2.55 | -1.22 | 1.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.3% | +6.1pp | +14.5% | ✗ |
+| 2020-12-11 | $168.40 | UPS Q3 2020 results | 2.55 | -1.22 | 1.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +11.5% | +0.9pp | +13.4% | ✗ |
+| 2020-12-18 | $175.18 | UPS Q3 2020 results | 2.55 | -1.22 | 2.74x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +7.5% | +0.4pp | +8.8% | ✗ |
+| 2020-12-24 | $172.19 | UPS Q3 2020 results | 2.55 | -1.22 | 2.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +8.7% | +1.7pp | +10.3% | ✗ |
+| 2020-12-31 | $168.40 | UPS Q3 2020 results | 2.55 | -1.22 | 1.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +9.3% | +3.8pp | +12.5% | ✗ |
+| 2021-01-08 | $158.39 | UPS Q3 2020 results | 2.55 | -1.00 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +19.4% | +14.4pp | +19.0% | ✗ |
+| 2021-01-15 | $158.90 | UPS Q3 2020 results | 2.55 | -0.99 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +21.0% | +11.8pp | +18.3% | ✗ |
+| 2021-01-22 | $158.99 | UPS Q3 2020 results | 2.55 | -0.99 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +18.4% | +11.9pp | +18.0% | ✗ |
+| 2021-01-29 | $155.00 | UPS Q3 2020 results | 2.55 | -0.66 | 1.00x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +24.0% | +11.2pp | +20.7% | ✗ |
+| 2021-02-03 | $159.71 | UPS Q4 2020 results | 3.00 | +0.93 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +26.4% | +15.2pp | +16.8% | ✓ |
+| 2021-02-12 | $163.39 | UPS Q4 2020 results | 3.00 | +0.77 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +19.6% | +12.6pp | +13.6% | ✓ |
+| 2021-02-19 | $160.54 | UPS Q4 2020 results | 3.00 | +0.90 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +20.8% | +13.3pp | +15.3% | ✓ |
+| 2021-02-26 | $157.83 | UPS Q4 2020 results | 3.00 | +1.03 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.0% | +13.6pp | +17.0% | ✓ |
+| 2021-03-05 | $164.40 | UPS Q4 2020 results | 3.00 | +0.74 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +19.5% | +11.0pp | +12.0% | ✓ |
+| 2021-03-12 | $167.69 | UPS Q4 2020 results | 3.00 | +0.61 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +14.7% | +13.7pp | +9.6% | ✓ |
+| 2021-03-19 | $159.29 | UPS Q4 2020 results | 3.00 | +0.95 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.0% | +20.7pp | +15.0% | ✓ |
+| 2021-03-26 | $167.98 | UPS Q4 2020 results | 3.00 | +0.60 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +17.2% | +14.1pp | +8.7% | ✓ |
+| 2021-04-01 | $171.28 | UPS Q4 2020 results | 3.00 | +0.46 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +19.5% | +14.3pp | +6.3% | ✓ |
+| 2021-04-09 | $175.94 | UPS Q4 2020 results | 3.00 | +0.06 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +13.3% | +10.9pp | +3.4% | ✓ |
+| 2021-04-16 | $179.71 | UPS Q4 2020 results | 3.00 | -0.21 | 1.04x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +13.3% | +11.5pp | +1.2% | ✓ |
+| 2021-04-23 | $178.96 | UPS Q4 2020 results | 3.00 | -0.16 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.1% | +13.2pp | +1.7% | ✓ |
+| 2021-04-28 | $198.37 | UPS Q1 2021 results | 3.35 | +0.10 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -3.9% | -6.5pp | -8.3% | ✓ |
+| 2021-05-07 | $217.50 | UPS Q1 2021 results | 3.35 | -0.45 | 2.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -14.3% | -14.9pp | -16.4% | ✓ |
+| 2021-05-14 | $216.38 | UPS Q1 2021 results | 3.35 | -0.45 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -16.4% | -18.2pp | -16.0% | ✓ |
+| 2021-05-21 | $211.87 | UPS Q1 2021 results | 3.35 | -0.45 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -14.0% | -17.8pp | -14.3% | ✓ |
+| 2021-05-28 | $214.60 | UPS Q1 2021 results | 3.35 | -0.45 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -14.8% | -17.7pp | -15.4% | ✓ |
+| 2021-06-04 | $210.63 | UPS Q1 2021 results | 3.35 | -0.45 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -13.8% | -18.0pp | -13.9% | ✓ |
+| 2021-06-11 | $203.20 | UPS Q1 2021 results | 3.35 | -0.09 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -10.5% | -14.7pp | -10.9% | ✓ |
+| 2021-06-18 | $197.77 | UPS Q1 2021 results | 3.35 | +0.19 | 1.21x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -4.0% | -12.9pp | -8.4% | ✓ |
+| 2021-06-25 | $205.61 | UPS Q1 2021 results | 3.35 | -0.20 | 1.46x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -12.1% | -16.6pp | -12.0% | ✗ |
+| 2021-07-02 | $211.53 | UPS Q1 2021 results | 3.35 | -0.45 | 1.73x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -9.9% | -15.0pp | -14.5% | ✓ |
+| 2021-07-09 | $213.92 | UPS Q1 2021 results | 3.35 | -0.45 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -10.7% | -14.2pp | -15.5% | ✓ |
+| 2021-07-16 | $210.57 | UPS Q1 2021 results | 3.35 | -0.45 | 1.68x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -6.6% | -13.7pp | -14.1% | ✓ |
+| 2021-07-23 | $211.64 | UPS Q1 2021 results | 3.35 | -0.40 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -6.1% | -11.8pp | -14.5% | ✓ |
+| 2021-07-28 | $192.04 | UPS Q2 2021 results | 2.25 | +0.10 | 0.73x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +3.8% | -3.2pp | -5.8% | ✓ |
+| 2021-08-06 | $192.60 | UPS Q2 2021 results | 2.25 | +0.11 | 0.73x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -0.2% | -4.0pp | -6.2% | ✓ |
+| 2021-08-13 | $193.98 | UPS Q2 2021 results | 2.25 | +0.07 | 0.76x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -2.3% | -5.0pp | -7.1% | ✓ |
+| 2021-08-20 | $193.24 | UPS Q2 2021 results | 2.25 | +0.09 | 0.74x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -5.2% | -6.5pp | -7.1% | ✓ |
+| 2021-08-27 | $193.30 | UPS Q2 2021 results | 2.25 | +0.09 | 0.75x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -6.5% | -6.9pp | -7.5% | ✓ |
+| 2021-09-03 | $197.34 | UPS Q2 2021 results | 2.25 | -0.02 | 0.82x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -8.8% | -11.2pp | -9.6% | ✓ |
+| 2021-09-10 | $193.26 | UPS Q2 2021 results | 2.25 | +0.10 | 0.74x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -10.5% | -13.3pp | -8.0% | ✓ |
+| 2021-09-17 | $190.03 | UPS Q2 2021 results | 2.25 | +0.23 | 0.68x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -9.3% | -12.6pp | -6.8% | ✓ |
+| 2021-09-24 | $188.02 | UPS Q2 2021 results | 2.25 | +0.28 | 0.65x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -11.8% | -11.7pp | -5.9% | ✓ |
+| 2021-10-01 | $181.49 | UPS Q2 2021 results | 2.25 | +0.37 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -7.5% | -8.9pp | -2.7% | ✗ |
+| 2021-10-08 | $183.49 | UPS Q2 2021 results | 2.25 | +0.35 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -9.4% | -10.4pp | -3.8% | ✗ |
+| 2021-10-15 | $193.75 | UPS Q2 2021 results | 2.25 | +0.11 | 0.74x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -13.8% | -13.4pp | -9.0% | ✓ |
+| 2021-10-22 | $203.81 | UPS Q2 2021 results | 2.25 | -0.17 | 0.93x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -19.6% | -15.3pp | -13.6% | ✗ |
+| 2021-10-27 | $212.21 | UPS Q3 2021 results | 2.25 | -0.92 | 1.37x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -30.8% | -24.1pp | -17.3% | ✓ |
+| 2021-11-05 | $208.22 | UPS Q3 2021 results | 2.25 | -0.69 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -25.6% | -21.1pp | -15.9% | ✓ |
+| 2021-11-12 | $213.19 | UPS Q3 2021 results | 2.25 | -0.93 | 1.39x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -28.8% | -25.9pp | -18.1% | ✓ |
+| 2021-11-19 | $208.47 | UPS Q3 2021 results | 2.25 | -0.70 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -23.0% | -21.8pp | -16.6% | ✓ |
+| 2021-11-26 | $205.30 | UPS Q3 2021 results | 2.25 | -0.49 | 1.14x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -19.8% | -21.8pp | -15.6% | ✗ |
+| 2021-12-03 | $200.73 | UPS Q3 2021 results | 2.25 | -0.33 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -16.6% | -20.6pp | -14.0% | ✗ |
+| 2021-12-10 | $209.11 | UPS Q3 2021 results | 2.25 | -0.67 | 1.22x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -19.2% | -19.7pp | -17.6% | ✓ |
+| 2021-12-17 | $206.59 | UPS Q3 2021 results | 2.25 | -0.49 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -15.0% | -19.9pp | -16.9% | ✗ |
+| 2021-12-23 | $212.19 | UPS Q3 2021 results | 2.25 | -0.82 | 1.32x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -19.5% | -22.9pp | -19.2% | ✓ |
+| 2021-12-31 | $214.34 | UPS Q3 2021 results | 2.25 | -0.91 | 1.39x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -20.8% | -23.6pp | -20.2% | ✓ |
