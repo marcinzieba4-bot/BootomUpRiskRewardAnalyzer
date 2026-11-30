@@ -209,7 +209,8 @@ with every guided field (an EPS range, a bound, a local-currency sales range, a 
 a later bound-only guide for every guided year, then (MMM 2010-2013) a later sales range in dollars with a margin bound, EPS words and
 a quarter's sales note for every guided year, a planted margin basis on the full-year actuals, a planted cloud reading on the vintage and
 a later dividend declared in its own 8-K, then (MMM 2014-2017) a planted reading of the later themes on the vintage and a later EPS point
-and local-currency point for every guided year; a CLOUD event
+and local-currency point for every guided year, then (MMM 2018-2021) planted EV and CRYPTO readings, a planted restatement of the year
+before on the full-year actuals, and a later withdrawal and next-quarter local-currency range for every guided year; a CLOUD event
 from a later 10-K, as for every live theme), all dated after CUTOFF and filled with absurd values, and multiplies every price of the ticker and
 the S&P 500 from CUTOFF on by 10. Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
@@ -1871,6 +1872,16 @@ try:
         last["fy_actual"]["op_margin_note"] = "PLANTED"          # (MMM 2010-2013) the year's margin basis
         v["cloud_note"] = "PLANTED"                              # and the 10-Ks' cloud reading
         v["theme_note"] = "PLANTED"                              # (MMM 2014-2017) the later themes' reading of the 10-Ks
+        v["ev_note"] = v["crypto_note"] = "PLANTED"              # (MMM 2018-2021) the EV and CRYPTO readings
+        last["fy_actual"]["prior_eps"] = {"fy": last["fy_actual"]["fy"] - 1, "eps": 0.01, "was": 0.01, "note": "PLANTED"}
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            # (MMM 2018-2021) a later withdrawal and a later next-quarter local-currency range for every quarter of every guided year
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=4)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", "withdrawn": "PLANTED", "quote": "PLANTED"})
+            for qq in (1, 2, 3, 4):
+                f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=5)).isoformat(),
+                                    "source": last["source"], "doc": "PLANTED", "quote": "PLANTED", "q_eps_note": "PLANTED",
+                                    "q_rev_guide_lc": {"quarter": f"Q{qq} {y}", "pct": [-50, -50]}})
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.01], "eps_guide_note": "PLANTED",

@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2021-12-31 so far), HON (2008-01-04 to 2017-12-29 so far), WM (2008-01-04 to 2017-12-29 so far) and MMM (2008-01-04 to 2017-12-29 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2021-12-31 so far), HON (2008-01-04 to 2017-12-29 so far), WM (2008-01-04 to 2017-12-29 so far) and MMM (2008-01-04 to 2021-12-31 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -968,6 +968,20 @@ touching either directory.
   climate change only as a disaster affecting operations), CLOUD out of scope on the FY2015-FY2016 10-Ks' accounting-standard and
   library-platform cloud words, DURABLE; RICH 208, FAIR 1 (2014-01-31) of 209 dates, and only a five-year window and the signals at
   BEAR or XBULL move a class (1 each); built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
-  "MMM 2014-2017").
+  "MMM 2014-2017"). From 2018: five more vintages (the FY2017-FY2020 10-Ks and the 8-K of 2018-05-08 recasting the FY2017 10-K for
+  ASU No. 2017-07, its operating margin moving and every other consolidated figure asserted unchanged); the company's adjusted EPS from
+  each release's and 10-K's reconciliation (FY17 $9.17 without the TCJA, FY18 $10.46 without the TCJA adjustments and the Minnesota
+  settlement, FY19 $9.10 without the litigation charges and Venezuela, FY20 $8.74), 3M's special items read as listed one-offs as decided
+  in 2008; gains on sale of businesses become a special item in 2020, so FY2019 is $8.88 from the Q4 2020 release (`prior_eps`, the UPS
+  encoding) and FY2018 $9.91 from the FY2020 10-K, FY2017 keeping its gains (a seam); the 8-K of 2021-03-22's pension restatement is
+  non-GAAP by its own words, not a vintage; the prints at the adjusted figures where a release reconciles the quarter (12 of 16), as
+  reported otherwise; the adjusted EPS ranges where a release gives both; the Q3 2019 release's fourth-quarter organic local-currency range
+  (-3 to -1%) is method r2's next-quarter BASE input (`q_rev_guide_lc`, new); the Q1 2020 release withdraws the FY2020 outlook
+  (`withdrawn`, new: every earlier field of the year void), so FY19's $9.10 stands and BASE follows the latest quarter to the Q4 2020
+  print; the 2020 monthly sales 8-Ks are no print, their quarter estimates in dollars no field; the $1.36 dividend from the Q4 2017
+  release's exhibit 99.2; four segments from the FY2019 10-K; EV and CRYPTO out of scope (automotive electrification a market 3M serves;
+  no crypto words; `ev_note`, `crypto_note`, text only), DURABLE; RICH 158, CHEAP 27, FAIR 24 of 209 dates; a five-year window moves 99
+  classes, the signals at XBULL 110, GAAP EPS 33; built in a new session without opening the 2008-2017 outcomes or findings
+  (retro/README.md, "MMM 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
