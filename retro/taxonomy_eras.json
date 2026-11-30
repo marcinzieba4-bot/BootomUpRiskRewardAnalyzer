@@ -2543,6 +2543,18 @@
     "note": "the later Waste Management acquisition of Stericycle (WM); earliest hit of EDGAR full-text search for filings under CIK 823768 (from 2001), first page of results: the 8-K 0001104659-24-068410 filed 2024-06-05; not read beyond the search result"
    },
    {
+    "term": "Recycling Processing and Sales",
+    "first_seen": "2024-02-13",
+    "approx": false,
+    "note": "a later Waste Management segment name (WM): first in the filings read for WM 2022-2026 in the Q4 2023 release, 8-K 0001104659-24-015422, accepted 2024-02-12 18:22 ET (after the close: counts from 2024-02-13); no earlier filing read names it"
+   },
+   {
+    "term": "WM Legacy Business",
+    "first_seen": "2025-01-30",
+    "approx": false,
+    "note": "a later Waste Management reporting term (WM, the business without the acquired Stericycle): first in the filings read for WM 2022-2026 in the Q4 2024 release, 8-K 0001104659-25-007338, accepted 2025-01-29 20:55 ET (after the close: counts from 2025-01-30); no earlier filing read names it"
+   },
+   {
     "term": "Capital Safety",
     "first_seen": "2015-06-24",
     "approx": true,

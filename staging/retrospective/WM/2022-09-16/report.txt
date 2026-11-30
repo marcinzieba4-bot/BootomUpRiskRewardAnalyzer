@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  WM  ·  Waste Management, Inc.  ·  $169.34  ·  RETROSPECTIVE as of 2022-09-16
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.57  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2022-09-16; latest print Q2 2022 (Jul 27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Collection                $    10.6  $  10.6  $  11.3      +0.0      +0.7
+    +16.1% revenues in FY21
+  Landfill                  $     3.8  $   3.8  $   4.0      +0.0      +0.2
+    +13.3% revenues in FY21
+  Transfer                  $     1.9  $   1.9  $   2.0      +0.0      +0.1
+    +11.7% revenues in FY21
+  Recycling                 $     1.5  $   1.5  $   1.6      +0.0      +0.1
+    +49.2% revenues in FY21
+  Other                     $     1.9  $   1.9  $   2.0      +0.0      +0.1
+    +18.9% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    19.7  $  19.7  $  20.9      +0.0      +1.2
+  FY2022E = FY21 $17.93B × (1 + 10.0%: FY22 total revenue growth guide (Q2 2022 release), applied to the year); split pro rata to FY21 gross revenues by line of business (FY2021 10-K, MD&A; intercompany eliminations left out)
+  Q2 2022 (Jul 27): revenues $5.03B +12.3%; yield +5.4%, volume +1.6%;
+  operating margin 17.70% (+3.0bp); pre-tax margin 15.44% (+525.0bp); EPS $1.41 vs $0.83
+  Activity: operating revenues $5,027M vs $4,476M a year earlier; internal revenue growth from yield on collection and disposal +5.4% of total company revenues (the line's $241M over the year-ago quarter's $4,476M less the $6M of divested businesses' revenues, the base of the release's total company column; the release prints it as 6.2% of the related business revenues, its headline); internal revenue growth from volume +1.6% (the revenue table, total company, on the year-ago revenues less divestitures); income from operations $890M, income before income taxes $776M; cash and cash equivalents $894M at the quarter's end; EPS diluted $1.41 vs $0.83 (GAAP)
+  FY22: total revenue growth +10% guided (Q2 2022 release: 'Total Company revenue growth in 2022 is expected to be approximately 10%, an increase of 400 basis points from the midpoint of prior guidance.'; raised, a figure stated alone (a point); 'The Company’s revenue and operating EBITDA guidance provided above exclude incremental contributions from acquisitions.'); no margin guide in numbers; no EPS guide in numbers for the year yet
+
+  FY2022E EPS check:  $19.7B × 13.1% pre-tax × (1−22.7%) ÷ 0.416B  =  $4.79  (FY2022E: no EPS guide in numbers in scope yet, FY21's $4.84 stands)
+  FY2024E BEAR check: $19.7B × 13.1% ÷ 0.408B  =  $4.90  (scenario $4.06)
+  FY2024E BULL check: $20.9B × 13.5% ÷ 0.408B  =  $5.35  (scenario $5.97)
+  Every 1pp of pre-tax margin ≈ $0.37 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Yield on base business              +0.2%    ≥0.6%    ≥1.1%    ≥3.6%     +5.4%  ★ XBULL  ████
+  Volume change                       -2.8%   ≥-1.6%   ≥-0.4%    ≥3.0%     +1.6%  ▲ BULL  ███░
+  Revenue growth                     -23.0%   ≥-9.0%    ≥4.0%    ≥9.0%    +12.3%  ★ XBULL  ████
+  Operating margin change           -2710.0bp  ≥-1280.0bp  ≥140.0bp  ≥540.0bp    +3.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -2650.0bp  ≥-1260.0bp  ≥130.0bp  ≥440.0bp  +525.0bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.20 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $169 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.20  →  Gap -0.57  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenues +17.8%; Q2 yield +5.4%, volume +1.6%, operating margin 17.70% (+3bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 35.0x FY22E vs a 21.8x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY22 total revenue growth guide (Q2 2022 release) +10% vs a 3.0% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 free cash flow $2.43B (operating cash flow less capital expenditures), dividend $2.60 a year, common stock repurchases $1,350M in 2021 (FY2021 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Yield on base business               +5.4%     +0.2%   -5.2%  Price roll-backs to hold customers
+  Volume change                        +1.6%     -2.8%   -4.4%  Recession cuts industrial and C&D tons
+  Revenue growth                      +12.3%    -23.0%  -35.3%  Volumes, commodities and fuel fall to…
+  Operating margin change             +3.0bp  -2710.0bp  -2713.0bp  Fixed landfill costs on fewer tons
+  Pre-tax margin change             +525.0bp  -2650.0bp  -3175.0bp  Charges and interest as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers solid…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$91  (model)  /  $73 (defined)
+  Bear probability (proxy model):  3.7%
+
+  KEY TRIGGER: Base business yield went from +4.8% (Q1 2022) to +5.4% (Q2 2022);
+  the bear case needs volumes (+1.6% now) and revenues
+  (+12.3% now) to give way as well. Landfills and collection routes carry most of the cash at priced-up yields; the bear needs
+  volumes, recycling commodities and fuel to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.84  (FY2022E: no EPS guide in numbers in scope yet, FY21's $4.84 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2012 14.9x, 2013 15.8x, 2014 16.3x, 2015 17.8x, 2016 17.7x, 2017 21.5x, 2018 18.8x, 2019 20.1x, 2020 21.8x, 2021 22.7x, 2022 29.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $87/share
+  Current $169 vs Updated EPP $87:  +94%  ⚠ far above floor — large drawdown room
+  Bear $73 vs Updated EPP $87:  -16%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Yield on base business                       0.6       -4.8   BASE floor (vs +5 now)
+  Volume change                               -1.6       -3.2   BASE floor (vs +2 now)
+  Revenue growth                              -9.0      -21.3   BASE floor (vs +12 now)
+  Operating margin change                  -1280.0    -1283.0   BASE floor (vs +3 now)
+  Pre-tax margin change                    -1260.0    -1785.0   BASE floor (vs +525 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.84 × (1+9.0%)² = $5.76
+  At 21x P/E (conservative):  $121/share
+  + Cumul. dividends (2yr):  +$5.36/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $121  (▼48 from $169)
+  Conservative total return:  -25% over 2yr  = -13%/yr
+
+  9.0% EPS growth is what is left once the premium multiple (35.0x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2024E EPS of $7.81,
+  i.e. 27.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $138.58  –  $175.98  (at 82th pct of range)
+  Annual dividend:      $2.60/share  (yield 1.5%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.48
+  1-sigma range (1yr):  $134  –  $204  ($169 ± 21%)
+  2-sigma range (1yr):  $99  –  $239
+  ────────────────────────────────────────────────────────────
+  Bear $73 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A solid waste collection and disposal company with its own landfills with a 0.5 beta: the stock is +20% off its February
+  low while Base business yield went from +4.8% (Q1 2022) to +5.4% (Q2 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.06  17.9x  $     73     3.7%      1.2%    +2.5pp  EPS -8.4%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        5.97  21.8x  $    130    12.9%      4.3%    +8.6pp  EPS +11.0%/yr (revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL        5.97  26.3x  $    157    45.1%     15.0%   +30.1pp  EPS +11.0%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.99  30.8x  $    215    38.2%     79.5%   -41.2pp  EPS +20.1%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $173  /  Market EV: $201  /  Current: $169
+  Conservative EV (2yr, ④): $121 + $5.36 divs = $126 total value
+  Downside (→ Bear $73): 56.9%   Upside (→ Bull $157): -7.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $169 the market needs $224 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 3.20: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +94%    -0.57  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     6.09x     +94%    -0.32  MODESTLY OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +94%    -0.57  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +94%    -0.57  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +94%    -0.60  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +94%    -0.27  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +67%    -0.57  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +94%    -0.57  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — the next read on yield (+5.4% now) and volume (+1.6% now)
+  (2) Margins — operating +3.0bp and pre-tax +525.0bp in Q2 2022: fuel, recycling commodities and charges
+  (3) The FY22 outlook — no EPS range in numbers yet; FY21's $4.84 stands; total revenue growth +10% (Q2 2022 release)
+  (4) Free cash flow — FY21 net cash provided by operating activities $4,338M less capital expenditures $1,904M (FY2021 10-K)
+  (5) Capital return at 35x — common stock repurchases $1,350M in 2021 (FY2021 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $87  |  ADD below ~$110  |  TRIM above $157
+════════════════════════════════════════════════════════════════════════
+

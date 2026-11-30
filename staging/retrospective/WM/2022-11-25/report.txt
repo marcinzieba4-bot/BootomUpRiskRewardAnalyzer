@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  WM  ·  Waste Management, Inc.  ·  $164.46  ·  RETROSPECTIVE as of 2022-11-25
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.02  [OVERVALUED]
+  Point-in-time: 23 sources, latest published 2022-11-25; latest print Q3 2022 (Oct 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Collection                $    10.6  $  10.6  $  11.3      +0.0      +0.7
+    +16.1% revenues in FY21
+  Landfill                  $     3.8  $   3.8  $   4.0      +0.0      +0.2
+    +13.3% revenues in FY21
+  Transfer                  $     1.9  $   1.9  $   2.0      +0.0      +0.1
+    +11.7% revenues in FY21
+  Recycling                 $     1.5  $   1.5  $   1.6      +0.0      +0.1
+    +49.2% revenues in FY21
+  Other                     $     1.9  $   1.9  $   2.0      +0.0      +0.1
+    +18.9% revenues in FY21
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    19.7  $  19.7  $  20.9      +0.0      +1.2
+  FY2022E = FY21 $17.93B × (1 + 10.0%: FY22 total revenue growth guide (Q2 2022 release), applied to the year); split pro rata to FY21 gross revenues by line of business (FY2021 10-K, MD&A; intercompany eliminations left out)
+  Q3 2022 (Oct 26): revenues $5.08B +8.8%; yield +6.0%, volume +1.0%;
+  operating margin 18.56% (+128.0bp); pre-tax margin 16.32% (+119.0bp); EPS $1.54 vs $1.28
+  Activity: operating revenues $5,075M vs $4,665M a year earlier; internal revenue growth from yield on collection and disposal +6.0% of total company revenues (the line's $280M over the year-ago quarter's $4,665M less the $2M of divested businesses' revenues, the base of the release's total company column; the release prints it as 7.1% of the related business revenues, its headline); internal revenue growth from volume +1.0% (the revenue table, total company, on the year-ago revenues less divestitures); income from operations $942M, income before income taxes $828M; cash and cash equivalents $137M at the quarter's end; EPS diluted $1.54 vs $1.28 (GAAP)
+  FY22: total revenue growth +10% guided (Q2 2022 release: 'Total Company revenue growth in 2022 is expected to be approximately 10%, an increase of 400 basis points from the midpoint of prior guidance.'; raised, a figure stated alone (a point); 'The Company’s revenue and operating EBITDA guidance provided above exclude incremental contributions from acquisitions.'); no margin guide in numbers; no EPS guide in numbers for the year yet; the Q3 2022 release: 'Our operational performance puts us on track to achieve the higher full-year outlook we provided last quarter' (words: the Q2 2022 revenue figure stands)
+
+  FY2022E EPS check:  $19.7B × 13.1% pre-tax × (1−22.7%) ÷ 0.414B  =  $4.82  (FY2022E: no EPS guide in numbers in scope yet, FY21's $4.84 stands)
+  FY2024E BEAR check: $19.7B × 13.1% ÷ 0.406B  =  $4.92  (scenario $4.06)
+  FY2024E BULL check: $20.9B × 13.5% ÷ 0.406B  =  $5.38  (scenario $5.97)
+  Every 1pp of pre-tax margin ≈ $0.37 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Yield on base business              +0.2%    ≥0.6%    ≥1.1%    ≥3.6%     +6.0%  ★ XBULL  ████
+  Volume change                       -2.8%   ≥-1.6%   ≥-0.4%    ≥3.0%     +1.0%  ▲ BULL  ███░
+  Revenue growth                     -23.0%   ≥-9.0%    ≥4.0%    ≥9.0%     +8.8%  ▲ BULL  ███░
+  Operating margin change           -2710.0bp  ≥-1280.0bp  ≥140.0bp  ≥540.0bp  +128.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -2650.0bp  ≥-1260.0bp  ≥130.0bp  ≥440.0bp  +119.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.75 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $164 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.75  →  Gap -1.02  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenues +17.8%; Q3 yield +6.0%, volume +1.0%, operating margin 18.56% (+128bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 34.0x FY22E vs a 22.1x 10-yr median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY22 total revenue growth guide (Q2 2022 release) +10% vs a 3.0% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY21 free cash flow $2.43B (operating cash flow less capital expenditures), dividend $2.60 a year, common stock repurchases $1,350M in 2021 (FY2021 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Yield on base business               +6.0%     +0.2%   -5.8%  Price roll-backs to hold customers
+  Volume change                        +1.0%     -2.8%   -3.8%  Recession cuts industrial and C&D tons
+  Revenue growth                       +8.8%    -23.0%  -31.8%  Volumes, commodities and fuel fall to…
+  Operating margin change           +128.0bp  -2710.0bp  -2838.0bp  Fixed landfill costs on fewer tons
+  Pre-tax margin change             +119.0bp  -2650.0bp  -2769.0bp  Charges and interest as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers solid…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$92  (model)  /  $73 (defined)
+  Bear probability (proxy model):  5.3%
+
+  KEY TRIGGER: Base business yield went from +5.4% (Q2 2022) to +6.0% (Q3 2022);
+  the bear case needs volumes (+1.0% now) and revenues
+  (+8.8% now) to give way as well. Landfills and collection routes carry most of the cash at priced-up yields; the bear needs
+  volumes, recycling commodities and fuel to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.84  (FY2022E: no EPS guide in numbers in scope yet, FY21's $4.84 stands)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2012 15.3x, 2013 15.8x, 2014 16.3x, 2015 17.8x, 2016 17.7x, 2017 21.5x, 2018 18.8x, 2019 20.1x, 2020 21.8x, 2021 22.7x, 2022 29.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $87/share
+  Current $164 vs Updated EPP $87:  +89%  ⚠ far above floor — large drawdown room
+  Bear $73 vs Updated EPP $87:  -16%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Yield on base business                       0.6       -5.4   BASE floor (vs +6 now)
+  Volume change                               -1.6       -2.6   BASE floor (vs +1 now)
+  Revenue growth                              -9.0      -17.8   BASE floor (vs +9 now)
+  Operating margin change                  -1280.0    -1408.0   BASE floor (vs +128 now)
+  Pre-tax margin change                    -1260.0    -1379.0   BASE floor (vs +119 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.84 × (1+9.0%)² = $5.76
+  At 22x P/E (conservative):  $127/share
+  + Cumul. dividends (2yr):  +$5.36/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $127  (▼38 from $164)
+  Conservative total return:  -20% over 2yr  = -10%/yr
+
+  9.0% EPS growth is what is left once the premium multiple (34.0x)
+  mean-reverts to 22x. Breakeven at 22x needs FY2024E EPS of $7.23,
+  i.e. 22.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $138.58  –  $175.98  (at 69th pct of range)
+  Annual dividend:      $2.60/share  (yield 1.6%)
+  Realized vol (1yr):   22% annualized
+  Beta vs broad market: 0.49
+  1-sigma range (1yr):  $128  –  $201  ($164 ± 22%)
+  2-sigma range (1yr):  $92  –  $237
+  ────────────────────────────────────────────────────────────
+  Bear $73 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A solid waste collection and disposal company with its own landfills with a 0.5 beta: the stock is +17% off its February
+  low while Base business yield went from +5.4% (Q2 2022) to +6.0% (Q3 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.06  18.0x  $     73     5.3%      1.2%    +4.0pp  EPS -8.4%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct
+  BASE        5.97  22.1x  $    132    18.4%      4.3%   +14.1pp  EPS +11.0%/yr (revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL        5.97  26.6x  $    159    64.2%     15.0%   +49.2pp  EPS +11.0%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.99  31.6x  $    221    12.1%     79.5%   -67.3pp  EPS +20.1%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $157  /  Market EV: $206  /  Current: $164
+  Conservative EV (2yr, ④): $127 + $5.36 divs = $132 total value
+  Downside (→ Bear $73): 55.6%   Upside (→ Bull $159): -3.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $164 the market needs $217 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.75: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +89%    -1.02  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     3.44x     +89%    -0.64  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +89%    -1.00  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +89%    -1.02  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +89%    -1.05  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +89%    -0.72  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +62%    -1.02  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +89%    -0.85  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (after the year end) — the next read on yield (+6.0% now) and volume (+1.0% now)
+  (2) Margins — operating +128.0bp and pre-tax +119.0bp in Q3 2022: fuel, recycling commodities and charges
+  (3) The FY22 outlook — no EPS range in numbers yet; FY21's $4.84 stands; total revenue growth +10% (Q2 2022 release)
+  (4) Free cash flow — FY21 net cash provided by operating activities $4,338M less capital expenditures $1,904M (FY2021 10-K)
+  (5) Capital return at 34x — common stock repurchases $1,350M in 2021 (FY2021 10-K's statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $87  |  ADD below ~$112  |  TRIM above $159
+════════════════════════════════════════════════════════════════════════
+
