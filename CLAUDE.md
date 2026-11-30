@@ -24,9 +24,9 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) and OKE (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far), OKE (2008-01-04 to 2026-11-27 so far) and MMM (2008-01-04 to 2009-12-31 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
-  "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
+  "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "MMM"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
   before its IPO, so its series starts at the listing (the listing and bounds rules of method r2). BKR's 2008 to 2017-06-30 dates are Baker
   Hughes Incorporated, listed as BHI: BKR is only the series key (and Yahoo's symbol for the history); the models print BHI. Its dates from
@@ -811,5 +811,20 @@ touching either directory.
   heading quoted for ENERGY_TRANSITION (text only), DURABLE; a digit separator where a positive figure reads as a later year (+2,095bp);
   the last date is 2026-11-27; CHEAP 242, FAIR 14 of 256 dates; built in a new session without opening the 2008-2021 outcomes or
   findings (retro/README.md, "OKE 2022-2026").
+  MMM (3M Company, NYSE: MMM, CIK 66740), a full-data batch: EPS is diluted EPS before the extraordinary item and cumulative effects, each
+  year from the latest filing that reports it, at the company's figure excluding special (non-recurring) items where a filing on the same
+  basis prints it (1997-2001 from the FY1999 and FY2001 10-Ks' tables, 2005-2008 from the Q4 releases; the ACN rule), 2002-2004 as the
+  FY2006 10-K restates them for SFAS 123R; no year meets the one-off tests, so the history and the window run ten full years; the 2003
+  two-for-one split halves the per-share facts published before it (`splits`, the shared on_basis helper), and Yahoo's 1196:1000 factor
+  of 2024-04-01 (the health care spin-off, recorded as a split) follows every date and is undone (the price as traded), the builder
+  refusing dates from 2024-04-01; the three 8-Ks updating a 10-K (2007-05-25, 2008-05-19, 2009-05-13) are vintages of their own; each Q4
+  print's full year extends the history until its 10-K; current-FY EPS is the latest EPS range's midpoint, the figure excluding special
+  items where a release gives both, the reported FY2007 ranges with their stated gain where it gives one, and FY2008's "minimum 10 percent"
+  bounds give no field (FY07's $4.98 stands to the Q3 2008 range); BASE is the FY2007 local-currency sales growth range (adjusted for the
+  pharmaceuticals divestiture), then the latest quarter's local-currency sales growth as stated (the LLY rule; the 2009 organic volume
+  and currency guides display only); the Q2 and Q3 2008 operating margin ranges are a guided step; signals local-currency sales, EPS and
+  the operating margin excluding special items, sales and the price change under rule T over 1997-2006; DURABLE (no 10-K says cyclical),
+  no live theme; the live `data/business_profiles.json` profile and `scripts/quality_classify.py` are 2026 analyses, never inputs; CHEAP
+  96, FAIR 4, RICH 5 of 105 dates, BUY on all; a five-year window moves 29 classes, the signals at BEAR 31 (retro/README.md, "MMM").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
