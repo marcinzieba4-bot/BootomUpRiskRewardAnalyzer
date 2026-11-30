@@ -673,7 +673,7 @@ assert all(set(FILINGS[a][5].split(",")) <= {"1.01", "1.02", "2.03", "5.02", "5.
 for a in others:
     day, filed = published(a)
     adds.append({"accession": a, "published": day, "filed": filed,
-                 "why": f"Items {FILINGS[a][5]}: officers, directors, by-laws, debt, credit facilities or vote results; no guided number"})
+                 "why": f"the 8-K's items {FILINGS[a][5]}: officers, directors, by-laws, debt, credit facilities or vote results; no guided number"})
 adds.sort(key=lambda x: (x["published"], x["accession"]))
 
 # ── theme readings (text only; the builder applies them from each live date) ──────────────────────────────────────────────────
