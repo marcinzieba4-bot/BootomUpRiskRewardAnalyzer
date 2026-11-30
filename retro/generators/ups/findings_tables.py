@@ -6,6 +6,7 @@ class and legacy tier, by current-FY EPS and by latest print, per year, plus 3-y
     python3 retro/generators/ups/findings_tables.py 2010,2011,2012,2013
     python3 retro/generators/ups/findings_tables.py 2014,2015,2016,2017
     python3 retro/generators/ups/findings_tables.py 2018,2019,2020,2021   # (2018-2021: the withdrawn and 'not given' labels)
+    python3 retro/generators/ups/findings_tables.py 2022,2023,2024,2025,2026   # (2022-2026: the 'not EPS' label and points)
 
 Run it only after the batch's build, validation outputs, README section and firewall result are committed and pushed, and
 `retro_tool.py outcome` has written the outcomes (retro/README.md, "Adding dates"). Nothing it prints may feed a fact sheet,
@@ -30,11 +31,14 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     m = open(os.path.join(d, "model.py"), encoding="utf-8").read()
     eps = eval(re.search(r'^EPS_LABEL\s+= (.+)$', m, re.M).group(1))
     fy = re.search(r"(FY\d{4}E): UPS's diluted EPS guidance, the (.+?)'s (?:[^$]*\$[\d.]+ \(UP\d+\) = )?\$([\d.]+-[\d.]+) a diluted "
-                   r"share, midpoint = \$([\d.]+)", eps)     # (UPS 2010-2013) a growth-stated range: '... on FY09's adjusted $2.31 (UP25) = $...'
+                   r"share, midpoint = \$([\d.]+)", eps)
+    fy = fy or re.search(r"(FY\d{4}E): UPS's diluted EPS guidance, the (.+?)'s \$([\d.]+) a diluted share \(a point\) = \$([\d.]+)", eps)     # (UPS 2010-2013) a growth-stated range: '... on FY09's adjusted $2.31 (UP25) = $...'
     if not fy:     # no fiscal-year guide: the last full year's EPS
         fy = (re.search(r"(FY\d{4}E): no fiscal-year EPS guide in scope .*?, (FY\d\d)'s \$([\d.]+)() stands", eps) or
               # (UPS 2018-2021) a withdrawn guide or none given: '...; FY19's $7.53 stands (the rollover rule)'
-              re.search(r"(FY\d{4}E): .*; (FY\d\d)'s \$([\d.]+)() stands \(the rollover rule\)", eps))
+              re.search(r"(FY\d{4}E): .*; (FY\d\d)'s \$([\d.]+)() stands \(the rollover rule\)", eps) or
+              # (UPS 2022-2026) '...(the releases guide revenue and an adjusted operating margin, not EPS), FY21's $12.13 stands ...'
+              re.search(r"(FY\d{4}E): .*, (FY\d\d)'s \$([\d.]+)() stands \(the rollover rule\)", eps))
         fy = type("M", (), {"group": lambda self, i, f=fy: {1: f.group(1), 2: "last full year, " + f.group(2), 3: f.group(3),
                                                               4: f.group(3)}[i]})()
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)

@@ -240,3 +240,91 @@ dates: CHEAP 128, RICH 43, FAIR 38. Tables: `python3 retro/generators/ups/findin
 - After the 2020 withdrawal the last full year's EPS anchored the class while the price ran ahead of it; the RICH call was early by about a
   year, then right in 2021. Labels, not inputs.
 - Never fold these into the UPS archive or any other ticker's models.
+
+
+# UPS 2022-2026 (hindsight, labels never inputs)
+
+Computed on 2026-11-30 with `retro_tool.py outcome` after the build, the validation outputs, the README section ("UPS 2022-2026") and the
+firewall result were committed and pushed. Nothing here feeds a fact sheet, a builder or a rule. Tables:
+`python3 retro/generators/ups/findings_tables.py 2022,2023,2024,2025,2026`. 255 of the 256 dates have an outcome (2026-11-27 has no close
+after it yet); 151 (2022-01-07 to 2024-11-22) have a 2-year horizon, 203 a 1-year one.
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier WATCHLIST (2022-01-07 to 2022-02-02) | 2 | -21.5% | -33.5% to -21.5% | 0 | 0 | -21.7% | 2 |
+| class FAIR, legacy tier WATCHLIST (2022-01-14 to 2022-01-14) | 1 | -17.3% | -17.3% to -17.3% | 0 | 0 | -17.5% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2022-01-21 to 2022-01-28) | 2 | -13.3% | -16.1% to -13.3% | 0 | 0 | -14.4% | 0 |
+| class CHEAP, legacy tier BUY (2022-02-11 to 2022-12-30) | 47 | -18.5% | -33.6% to -6.2% | 0 | 0 | -17.8% | 0 |
+| FY21E $8.23 (the last full year, FY20's $8.23) (2022-01-07 to 2022-01-28) | 4 | -16.1% | -21.5% to -13.3% | 0 | 0 | -15.8% | 1 |
+| FY22E $12.13 (the last full year, FY21's $12.13) (2022-02-02 to 2022-12-30) | 48 | -18.5% | -33.6% to -6.2% | 0 | 0 | -17.8% | 1 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-28) | 4 | -16.1% | -21.5% to -13.3% | 0 | 0 | -15.8% | 1 |
+| latest print Q4 2021 (2022-02-02 to 2022-04-22) | 12 | -22.4% | -33.5% to -14.8% | 0 | 0 | -20.6% | 1 |
+| latest print Q1 2022 (2022-04-27 to 2022-07-22) | 13 | -14.1% | -20.0% to -6.2% | 0 | 0 | -14.1% | 0 |
+| latest print Q2 2022 (2022-07-27 to 2022-10-21) | 13 | -23.0% | -33.6% to -7.6% | 0 | 0 | -17.8% | 0 |
+| latest print Q3 2022 (2022-10-26 to 2022-12-30) | 10 | -19.8% | -22.4% to -11.0% | 0 | 0 | -20.5% | 0 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -48.6% to -22.1%
+1y range -18.9 8.1 excess 2y -81.9 -22.6
+drawdown -41.9 -35.3
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-11-24) | 21 | -28.8% | -37.9% to -18.0% | 0 | 0 | -26.3% | 0 |
+| class FAIR, legacy tier BUY (2023-03-17 to 2023-12-01) | 8 | -33.2% | -41.3% to -29.8% | 0 | 0 | -28.8% | 0 |
+| class RICH, legacy tier BUY (2023-03-31 to 2023-12-29) | 23 | -36.8% | -45.8% to -28.1% | 0 | 0 | -32.8% | 23 |
+| FY22E $12.13 (the last full year, FY21's $12.13) (2023-01-06 to 2023-01-27) | 4 | -19.9% | -24.2% to -18.0% | 0 | 0 | -22.6% | 0 |
+| FY23E $12.94 (the last full year, FY22's $12.94) (2023-02-01 to 2023-12-29) | 48 | -35.1% | -45.8% to -24.1% | 0 | 0 | -29.7% | 23 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-27) | 4 | -19.9% | -24.2% to -18.0% | 0 | 0 | -22.6% | 0 |
+| latest print Q4 2022 (2023-02-01 to 2023-04-21) | 12 | -30.8% | -44.0% to -26.4% | 0 | 0 | -27.6% | 3 |
+| latest print Q1 2023 (2023-04-26 to 2023-08-04) | 15 | -36.4% | -45.8% to -33.0% | 0 | 0 | -28.5% | 12 |
+| latest print Q2 2023 (2023-08-09 to 2023-10-20) | 11 | -39.5% | -44.4% to -34.2% | 0 | 0 | -30.2% | 4 |
+| latest print Q3 2023 (2023-10-27 to 2023-12-29) | 10 | -28.1% | -30.6% to -24.1% | 0 | 0 | -32.1% | 4 |
+3y (47 dates with one): 0 of 52 cleared, 0 beat SPY; range -41.0% to -6.6%
+1y range -28.0 6.8 excess 2y -97.0 -68.2
+drawdown -53.6 -37.4
+
+## 2024 (47 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2024-01-05 to 2024-01-26) | 4 | -23.5% | -27.5% to -23.5% | 0 | 0 | -37.0% | 4 |
+| class RICH, legacy tier WATCHLIST (2024-01-31 to 2024-10-18) | 21 | -11.4% | -20.3% to -0.5% | 0 | 0 | -23.7% | 21 |
+| class RICH, legacy tier AVOID (2024-02-09 to 2024-07-19) | 17 | -18.1% | -30.3% to -9.9% | 0 | 0 | -33.5% | 17 |
+| class FAIR, legacy tier WATCHLIST (2024-10-25 to 2024-11-22) | 5 | -9.5% | -16.9% to -6.4% | 0 | 0 | -22.6% | 0 |
+| FY23E $12.94 (the last full year, FY22's $12.94) (2024-01-05 to 2024-01-26) | 4 | -23.5% | -27.5% to -23.5% | 0 | 0 | -37.0% | 4 |
+| FY24E $8.78 (the last full year, FY23's $8.78) (2024-01-31 to 2024-11-22) | 43 | -12.8% | -30.3% to -0.5% | 0 | 0 | -27.9% | 38 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-26) | 4 | -23.5% | -27.5% to -23.5% | 0 | 0 | -37.0% | 4 |
+| latest print Q4 2023 (2024-01-31 to 2024-04-19) | 12 | -16.3% | -30.3% to -10.4% | 0 | 0 | -33.5% | 12 |
+| latest print Q1 2024 (2024-04-24 to 2024-07-19) | 13 | -13.6% | -26.0% to -9.2% | 0 | 0 | -29.5% | 13 |
+| latest print Q2 2024 (2024-07-24 to 2024-10-18) | 13 | -10.0% | -20.3% to -0.5% | 0 | 0 | -21.9% | 13 |
+| latest print Q3 2024 (2024-10-25 to 2024-11-22) | 5 | -9.5% | -16.9% to -6.4% | 0 | 0 | -22.6% | 0 |
+3y: none yet
+1y range -33.6 -12.4 excess 2y -77.5 -29.8
+drawdown -48.8 -40.0
+
+## 2025 and 2026 (no 2-year horizon yet)
+
+1-year total returns where they exist (to 2025-11-21): CHEAP 31 dates of 2025 (2025-04-04 to 2025-11-21), median +19.7% (+4.1% to
++28.3%), 16 beat SPY; FAIR 16 dates of 2025, median -4.2%, 1 beat SPY. The 2026 dates have no 1-year horizon.
+
+## What the labels suggest (hypotheses only)
+
+- **Every date with a 2-year horizon lost money and none beat SPY** (151 dates, 2022-01-07 to 2024-11-22): CHEAP median -21.5% (68
+  dates), FAIR -23.6% (16), RICH -23.5% (67). The class separated nothing in sign; the RICH calls "held" (67 of 67) and the CHEAP calls
+  failed (0 of 68) because the stock fell whatever the class.
+- **The 2022-2023 CHEAP calls rested on a peak-year anchor.** With no EPS guide from 2022 to mid-2026, the rollover rule priced the stock
+  on the last full year's adjusted EPS: FY21's $12.13 through 2022 and FY22's $12.94 through 2023, against a ten-year median of 17-18x,
+  while the guides themselves (revenue cut from $97.0-99.4B to $91.3-92.3B in 2023, the margin from 12.8-13.6% to 10.8-11.3%) already
+  pointed down. The next anchors were $8.78, $7.72 and $7.16. A hypothesis for a later method version, not an input: when a company
+  guides revenue and margin but not EPS, the last full year's EPS overstates the year a falling guide describes.
+- **The 1-year labels of 2025 run the other way:** the CHEAP dates of April-November 2025 (FY24's $7.72 at 10.7-13.1x, after the Q2 2025
+  release ended the year's guidance) gained a median +19.7% in a year; their 2-year labels are not yet in.
+- **The tested calls that move the most classes** (the README's sensitivity list) are the frozen signals (90-104), the GAAP basis (75),
+  the margin step (54-55) and the window (53); none was tuned to these labels, and none should be changed because of them without a new
+  method version and a full re-run.
+- **Profile drift:** the 2026 profile in `data/business_profiles.json` reads UPS as DURABLE, risk 3 (the outcome files' `profile_drift`);
+  the models read CYCLICAL to the FY2022 vintage and DURABLE from the FY2023 vintage on the 10-Ks' own words, risk 2 throughout (label
+  only: CYCLICAL kept moves no class).

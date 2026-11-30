@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "UPS",
+ "as_of": "2023-03-10",
+ "computed": "2026-11-30",
+ "data_source": "Yahoo Finance daily closes + dividends (UPS, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2023-09-08",
+   "price": 161.04,
+   "dividends": 3.24,
+   "total_return_pct": -9.5,
+   "benchmark_total_return_pct": 16.3,
+   "excess_pct": -25.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-03-08",
+   "price": 153.96,
+   "dividends": 6.49,
+   "total_return_pct": -11.6,
+   "benchmark_total_return_pct": 34.3,
+   "excess_pct": -45.9,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-03-10",
+   "price": 120.62,
+   "dividends": 13.02,
+   "total_return_pct": -26.4,
+   "benchmark_total_return_pct": 48.8,
+   "excess_pct": -75.2,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-03-10",
+   "price": 100.92,
+   "dividends": 19.58,
+   "total_return_pct": -33.6,
+   "benchmark_total_return_pct": 80.9,
+   "excess_pct": -114.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2023-04-19",
+   "price": 196.03
+  },
+  "low": {
+   "date": "2025-02-03",
+   "price": 111.29
+  },
+  "max_drawdown_pct": -43.2,
+  "return_to_avg_price_m12_m24_pct": -26.3
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 3,
+   "why": "UPS: the Amazon glide-down is a chosen volume exit and margin reset rather than lost demand, but it leaves a network sized for parcels that are no longer there while the ground franchise itself stays durable",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
