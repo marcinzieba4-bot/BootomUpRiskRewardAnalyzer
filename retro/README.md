@@ -34340,7 +34340,10 @@ Controls and checks (before any outcome):
 - **Controls** (`controls_wm.py` on the range, in memory): 41 controls, none changes a model dated before its publication; 37 change
   from the first weekly date on or after it. 4 are inert, as expected: the four Q4 prints' full years (each 10-K is public by the next
   weekly date).
-- **Firewall:** FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 21 cutoffs (2014-01-10, every print and vintage date of the range, ENERGY_TRANSITION's first weekly date 2015-12-14, and
+  2018-01-01: 314 to 522 dates each), 0 files changed and no planted text; the plants now include a guide-words note, a yield base
+  less divestitures, a later point guide and the vintage's theme words.
 
 Seen in the build (method behaviour, not tuned). The window's median is 16.7-17.4x (its 2004-2013 days, at the company's adjusted
 EPS), while WM traded at 17.5-27.0x the current-year guide, the 66th-100th percentile:
