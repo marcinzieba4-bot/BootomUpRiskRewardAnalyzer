@@ -1,0 +1,287 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MMM",
+ "company": "3M Company",
+ "as_of": "2009-10-09",
+ "price_date": "2009-10-09",
+ "price": 74.73,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); diversified industrial signals with 3M's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'3M is a diversified global manufacturer, technology innovator and marketer of a wide variety of products.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic and capital markets conditions.' No 3M 10-K of FY2006-FY2008 calls the business cyclical",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'3M is a diversified global manufacturer, technology innovator and marketer of a wide variety of products.' The first risk factor: 'Results are impacted by the effects of, and changes in, worldwide economic and capital markets conditions.' No 3M 10-K of FY2006-FY2008 calls the business cyclical. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.47x; +5% to EPP floor; model-vs-market gap -0.58; conservative 2yr +12%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.47,
+  "ratio_b_fmt": "0.47x",
+  "epp": 71.4,
+  "epp_gap_pct": 4.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.75,
+  "sca": 0.088,
+  "adj_composite": 1.837,
+  "market_composite": 2.42,
+  "adj_gap": -0.58,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 12.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.65,
+    "pe": 14.2,
+    "price": 52,
+    "desc": "EPS -6.8%/yr (worst year FY99-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.57,
+    "pe": 19.4,
+    "price": 69,
+    "desc": "EPS -7.8%/yr (Q2 LC sales + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.13,
+    "pe": 23.9,
+    "price": 123,
+    "desc": "EPS +10.5%/yr (FY99-FY08 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.43,
+    "pe": 26.6,
+    "price": 171,
+    "desc": "EPS +23.7%/yr (best 2-yr run FY99-FY08, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 4.7,
+   "adj_gap": -0.58,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 4.7,
+   "adj_gap": -0.29,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.1,
+   "epp_gap_pct": 4.7,
+   "adj_gap": -1.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 12.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.42,
+   "epp_gap_pct": 4.7,
+   "adj_gap": -0.53,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.56,
+   "epp_gap_pct": 4.7,
+   "adj_gap": -0.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 4.7,
+   "adj_gap": -0.28,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.47,
+   "epp_gap_pct": -11.0,
+   "adj_gap": -0.38,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 4.7,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 12.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "MMM (retrospective, 2009-10-09) ◉ BUY — Ratio B 0.47x (30.4% downside to Bear $52 / +64.6% upside to Bull $123) | Adj composite 1.84 vs market 2.42: gap -0.58 [OVERVALUED] | +5% above the EPP floor $71 (17x FY09E $4.20) | Conservative 2-yr case: +12.4% total (+6.2%/yr) | At 17.8x FY09E the 15% hurdle price $99 sits between the BASE and BULL cases; local-currency sales -9.4% and EPS -13.7% (excluding special items) in Q2 2009, forward revenues -9.4% (no FY09 sales guide in numbers, Q2 2009 local-currency sales); no theme in the registry is live for a diversified industrial on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "MM27",
+   "published": "2009-05-13",
+   "filed": "accepted 2009-05-12 20:40 ET, after the close: counts from 2009-05-13",
+   "title": "3M 8-K updating the FY2008 10-K (Item 8.01, exhibit 99: the annual report recast)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465909031954/0001104659-09-031954.txt",
+   "supports": "history vintage FY2008 recast: SFAS 160 and FSP APB 14-1 (2004-2005 EPS restated), the 2009 segments with dual credit"
+  },
+  {
+   "id": "MM5",
+   "published": "2002-03-11",
+   "filed": "filed 2002-03-11 (EDGAR gives the filing date only; counted as before the open)",
+   "title": "3M Company FY2001 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674002000006/0000066740-02-000006.txt",
+   "supports": "rule T: 1997-2001 net sales, 2000's components and the operating margin excluding non-recurring items; 1999-2001 EPS excluding non-recurring items; 1999 diluted shares"
+  },
+  {
+   "id": "MM6",
+   "published": "2003-03-11",
+   "filed": "accepted 2003-03-10 17:21 ET, after the close: counts from 2003-03-11",
+   "title": "3M Company FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000006674003000005/0000066740-03-000005.txt",
+   "supports": "rule T: 1998-2002 net sales, 2001's components and the operating margin of 2000-2002 excluding non-recurring items; 2000 diluted shares"
+  },
+  {
+   "id": "MM7",
+   "published": "2004-03-03",
+   "filed": "accepted 2004-03-02 17:25 ET, after the close: counts from 2004-03-03",
+   "title": "3M Company FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000089710104000425/0000897101-04-000425.txt",
+   "supports": "rule T: 1999-2003 net sales, 2002's components; 2001 diluted shares"
+  },
+  {
+   "id": "MM8",
+   "published": "2005-02-24",
+   "filed": "accepted 2005-02-24 09:00 ET, before the open",
+   "title": "3M Company FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465905008057/0001104659-05-008057.txt",
+   "supports": "rule T: 2000-2004 net sales, 2003's components and the operating margin of 2002-2004; 2002 diluted shares; the 2003 two-for-one split"
+  },
+  {
+   "id": "MM9",
+   "published": "2006-02-22",
+   "filed": "accepted 2006-02-21 17:18 ET, after the close: counts from 2006-02-22",
+   "title": "3M Company FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465906010894/0001104659-06-010894.txt",
+   "supports": "rule T: 2001-2005 net sales, 2004's components and the operating margin of 2003-2005; 2003 diluted shares"
+  },
+  {
+   "id": "MM10",
+   "published": "2007-02-26",
+   "filed": "accepted 2007-02-23 21:35 ET, after the close: counts from 2007-02-26",
+   "title": "3M Company FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465907013613/0001104659-07-013613.txt",
+   "supports": "history vintage FY2006; rule T: 2002-2006 net sales, 2005's and 2006's components and the 2004-2006 operating margin"
+  },
+  {
+   "id": "MM11",
+   "published": "2008-02-19",
+   "filed": "accepted 2008-02-15 17:23 ET, after the close: counts from 2008-02-19",
+   "title": "3M Company FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465908011226/0001104659-08-011226.txt",
+   "supports": "history vintage FY2007"
+  },
+  {
+   "id": "MM12",
+   "published": "2009-02-17",
+   "filed": "accepted 2009-02-13 20:17 ET, after the close: counts from 2009-02-17",
+   "title": "3M Company FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465909009669/0001104659-09-009669.txt",
+   "supports": "history vintage FY2008"
+  },
+  {
+   "id": "MM13",
+   "published": "2007-01-30",
+   "filed": "accepted 2007-01-30 07:49 ET, before the open",
+   "title": "3M Q4 2006 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465907005584/0001104659-07-005584.txt",
+   "supports": "the Q4 2006 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM17",
+   "published": "2008-01-29",
+   "filed": "accepted 2008-01-29 07:53 ET, before the open",
+   "title": "3M Q4 2007 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465908005272/0001104659-08-005272.txt",
+   "supports": "the Q4 2007 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM21",
+   "published": "2009-01-29",
+   "filed": "accepted 2009-01-29 08:20 ET, before the open",
+   "title": "3M Q4 2008 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465909004822/0001104659-09-004822.txt",
+   "supports": "the Q4 2008 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM22",
+   "published": "2009-04-24",
+   "filed": "accepted 2009-04-24 07:52 ET, before the open",
+   "title": "3M Q1 2009 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465909025943/0001104659-09-025943.txt",
+   "supports": "the Q1 2009 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM23",
+   "published": "2009-07-23",
+   "filed": "accepted 2009-07-23 08:20 ET, before the open",
+   "title": "3M Q2 2009 earnings release (8-K Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465909044380/0001104659-09-044380.txt",
+   "supports": "the Q2 2009 print: the statement of income, the reconciliation of the company's figures excluding special items, the sales change analysis, the outlook"
+  },
+  {
+   "id": "MM28",
+   "published": "2008-12-08",
+   "filed": "accepted 2008-12-08 11:35 ET, during the session",
+   "title": "3M 8-K of 2008-12-08 (Item 2.02, exhibit 99: the outlook announced for the institutional investor meeting)",
+   "url": "https://www.sec.gov/Archives/edgar/data/66740/000110465908075244/0001104659-08-075244.txt",
+   "supports": "an EPS guide in numbers and words"
+  },
+  {
+   "id": "Y0",
+   "published": "2009-10-09",
+   "title": "Yahoo Finance daily prices, 3M Company common stock (NYSE: MMM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MMM/history",
+   "supports": "close $74.73 as traded on AS_OF (Yahoo's adjusted close x1.196), 52-week range, realized vol, beta, the 10-yr P/E distribution from 1999-10-11"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}
