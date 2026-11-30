@@ -199,7 +199,8 @@ WM: a print whose yield, volume,
 revenue, margins, EPS, notes and raw figures are absurd, a later vintage with planted texts, figures, window start and an excluded
 year, a later EPS guide and a later margin guide for every year guided before CUTOFF and for the cutoff's year and the next, and a
 later Q4 print with absurd full-year actuals for the year after the latest vintage before CUTOFF; from WM 2010-2013 also a quarter
-guide's note and the collection and disposal yield's amount;
+guide's note and the collection and disposal yield's amount; from WM 2014-2017 also a guide-words note, a yield base less divestitures,
+a later point EPS guide and the vintage's theme words;
 MMM: a print whose local-currency
 sales, price, sales, operating margin, EPS, notes and raw figures are absurd, with absurd full-year actuals for the year after the latest
 vintage before CUTOFF, a later vintage with planted texts, figures, groups, window start and per-year publication dates, a later guide
@@ -535,8 +536,10 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                     diluted_shares_m=1.0, sales_note="PLANTED", yield_note="PLANTED", vol_note="PLANTED", margin_note="PLANTED",
                     eps_note="PLANTED", cash_note="PLANTED", next_print="PLANTED", source_title="PLANTED", rows={"PLANTED": "PLANTED"},
                     quarter_guide_note="PLANTED",   # (WM 2010-2013) a quarter guide's text, and the derived yield's amount
+                    guide_words_note="PLANTED",     # (WM 2014-2017) guide words, and the yield on a base less divestitures
                     raw=dict(rev_m=4, rev_prior_m=10, oi_m=-2, oi_prior_m=5, pti_m=-2, pti_prior_m=5, eps_q=0.01, eps_q_prior=9.99,
-                             dil_sh_m=1.0, yield_pct=-60.0, vol_pct=-60.0, cd_yield_m=-6.0, cd_yield_related_pct=-60.0)),
+                             dil_sh_m=1.0, yield_pct=-60.0, vol_pct=-60.0, cd_yield_m=-4.8, cd_yield_related_pct=-60.0,
+                             yield_base_m=8, divested_m=2)),
          "MMM": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      lc_pct=-60.0, price_pct=-60.0, op_margin=-50.0, op_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9,
                      diluted_shares_m=1.0, note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
@@ -1686,11 +1689,14 @@ try:
                  fcf_label="PLANTED", fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", margin_signal_name="PLANTED", kind_text="PLANTED", pe_window_start="2099-01-01",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
-                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"})
+                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"},
+                 reserves_quote="PLANTED", ghg_quote="PLANTED", business_line_note="PLANTED")   # (WM 2014-2017) the theme words
         yrs = sorted({g["fy"] for g in f["eps_guides"] + f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1})
         for y in yrs:
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
                                     "quote": "PLANTED", "eps_guide_note": "PLANTED"})
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.03, 0.03],
+                                    "quote": "PLANTED"})                  # (WM 2014-2017) a later point guide
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "op_margin_guide": 1.0,
                                 "quote": "PLANTED", "note": "PLANTED"})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
