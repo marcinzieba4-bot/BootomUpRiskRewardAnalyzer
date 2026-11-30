@@ -1033,5 +1033,19 @@ touching either directory.
   no crypto words; `ev_note`, `crypto_note`, text only), DURABLE; RICH 158, CHEAP 27, FAIR 24 of 209 dates; a five-year window moves 99
   classes, the signals at XBULL 110, GAAP EPS 33; built in a new session without opening the 2008-2017 outcomes or findings
   (retro/README.md, "MMM 2018-2021").
+  NFLX (Netflix, Inc., Nasdaq: NFLX, CIK 1065280), the fiftieth ticker, sits in `staging/retrospective/NFLX` (2008-01-04 to 2009-12-31),
+  a full-data batch (www.sec.gov and data.sec.gov served a generic client name on 2026-11-30): the CRM machinery (`build_nflx.py`,
+  `nflx_engine.py.tmpl`, `retro/generators/nflx/`) with a calendar fiscal year; prices as traded (Yahoo's 2015 seven-for-one and 2025
+  ten-for-one splits undone, x70; the 2004 two-for-one is the `splits` record and precedes every filing a model reads); EPS is GAAP diluted
+  (the non-GAAP figures exclude stock-based compensation, which recurs); 1998-2002 are losses and FY2005 is excluded by the mirror of the
+  AAPL FY2002 test (its $34,905K deferred tax benefit against $7,122K of net income without it, no GAAP figure without it), taking
+  FY2003-FY2004 with it, so the history and the P/E window start with FY2006 (2006-01-01; the listing rule never binds; one year of history
+  and the bounds rule to 2008-01-18); current-FY EPS is the fiscal-year GAAP EPS range's midpoint, an unfiled FY2008 update the Q1 2008
+  release mentions unused; BASE is the next-quarter revenue guide in dollars against the year-ago quarter; no margin guide, no dividend;
+  signals the 10-Ks' key metrics (churn, subscriber acquisition cost, gross margin) with subscriber growth and the operating margin, rule T
+  over 1997-2006 as published (start-up years in; churn on four fourth-quarter changes); DURABLE, no live theme (the 10-Ks' VOD and Internet
+  delivery words stay in the "why"); the 2009 credit line and senior notes are balance text; Qwikster and House of Cards join the
+  anachronism list; CHEAP 76, FAIR 21, RICH 8 of 105 dates, BUY on all; no EPS guide moves 69 classes, the signals at BEAR 62, FY2005 kept
+  or a gap 29 (retro/README.md, "NFLX").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
