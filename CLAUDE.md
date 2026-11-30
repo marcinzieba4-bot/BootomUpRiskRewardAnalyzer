@@ -1089,7 +1089,20 @@ touching either directory.
   thresholds; CRYPTO on the watch list from its 2020-10-21 live date on the 10-Ks' competitor words, with a net-zero factor pair from the
   FY2020 10-K, which names PayPal's own crypto service (the V encoding), EV out of scope; "iZettle", "Hyperwallet", "Honey Science" and
   "Paidy" join the anachronism list; RICH 159, FAIR 40, CHEAP 10 of 209 dates; the non-GAAP guide moves 126 classes, the signals at
-  XBULL 60; built in a new session without opening the 2016-2017 outcomes or findings (retro/README.md, "PYPL 2018-2021").
+  XBULL 60; built in a new session without opening the 2016-2017 outcomes or findings (retro/README.md, "PYPL 2018-2021"). From 2022 (a full-data batch,
+  `gen_pypl_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the
+  last-date rule of the other 2022-2026 batches; no Yahoo factor), none refused; each 10-K reserves Item 6, so three statement years per
+  vintage, earlier years carried, the ten fiscal years to the latest one (a builder cut that moves no earlier model); GAAP every year
+  (FY21 $3.52 to FY25 $5.41; no year near the one-off tests; the 2024 non-GAAP methodology includes stock-based compensation but still
+  removes recurring amortization); the releases are slides to Q4 2023 and HTML tables from Q1 2024, filed before the open from Q1 2024;
+  the FY2026 EPS guide in words ('Mid-single digit decline', `eps_words`) gives no field, so FY25's $5.41 stands to the Q3 2026 '~$5.07';
+  revenue guides in words (Q2, Q3 2024) or none (from Q4 2024) give no BASE input, and with no fiscal-year revenue guide BASE is the
+  latest quarter's FX-neutral growth as stated (`sales_fxn_pct`, 122 dates); the dividend of $0.14 a quarter from the Q3 2025 release
+  (`dividends`, new); CRYPTO stays on the watch list with its net-zero factor pair, GENAI and GLP1 out of scope (`ai_quote`, text
+  only); "Fastlane", "PayPal Open", "PayPal World" and "agentic commerce" join the anachronism list; CHEAP 238, RICH 15, FAIR 3 of 256
+  dates (CHEAP on every date from 2023-02-10, the window's median 36-49x against 7-23x); no tested encoding moves more than 18 classes
+  (the signals at XBULL; the non-GAAP guide 16); built in a new session without opening the 2016-2021 outcomes or findings
+  (retro/README.md, "PYPL 2022-2026").
   NFLX (Netflix, Inc., Nasdaq: NFLX, CIK 1065280), the fiftieth ticker, sits in `staging/retrospective/NFLX` (2008-01-04 to 2009-12-31),
   a full-data batch (www.sec.gov and data.sec.gov served a generic client name on 2026-11-30): the CRM machinery (`build_nflx.py`,
   `nflx_engine.py.tmpl`, `retro/generators/nflx/`) with a calendar fiscal year; prices as traded (Yahoo's 2015 seven-for-one and 2025
