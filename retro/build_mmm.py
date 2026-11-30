@@ -37,7 +37,12 @@ words keep the last range; a dividend declared in its own 8-K after the vintage 
 'why' quotes every live theme's scope. From 2014 (retro/README.md, "MMM 2014-2017"): the recasts of 2014-05-15, 2016-05-17 and
 2017-05-04 are vintages too; an EPS point ('approximately $7.55') is a guide at that figure; from ECOMMERCE's 2015-01-01 the 'why'
 adds the vintage's reading of the 10-Ks' words for the later themes (no e-commerce or streaming words; climate change only as a
-disaster affecting operations). A Q4 print's full-year actuals extend the history from the release until the 10-K (the rollover rule). The kind is DURABLE:
+disaster affecting operations). From 2018 (retro/README.md, "MMM 2018-2021"): the recast
+of 2018-05-08 is a vintage too; a withdrawn outlook ('withdrawn', the Q1 2020 release) voids every earlier field for its year, so the
+last full year's EPS stands and BASE takes the latest quarter's local-currency sales; a next-quarter local-currency sales range
+('q_rev_guide_lc', the Q3 2019 release) is method r2's first BASE input until that quarter's print; a Q4 release's restatement of
+the year before ('prior_eps') holds from its date; from EV's 2020-01-01 and CRYPTO's 2020-10-21 the 'why' adds the vintage's reading.
+A Q4 print's full-year actuals extend the history from the release until the 10-K (the rollover rule). The kind is DURABLE:
 no 3M 10-K of FY2006-FY2008 calls its business cyclical (the MU and CAT rule). No disruption theme in taxonomy_eras.json is live for
 a diversified industrial in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, and any other live theme,
 until an encoding is decided.
@@ -82,7 +87,11 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "eps_guide", "eps_gui
               "op_margin_guide", "volume_guide", "fx_guide", "margin_words",
               # (MMM 2010-2013) a fiscal-year sales range in dollars, EPS words, a one-sided margin bound, a margin point's words, the
               # acquisitions' contribution, a quarter's sales in dollars and sales growth in words: text only but the first two
-              "rev_guide_usd_b", "eps_words", "op_margin_bound", "op_margin_note", "acq_guide", "q_sales_note", "rev_words"}
+              "rev_guide_usd_b", "eps_words", "op_margin_bound", "op_margin_note", "acq_guide", "q_sales_note", "rev_words",
+              # (MMM 2018-2021) a withdrawn outlook, the next quarter's local-currency sales range (method r2's first BASE input) and a
+              # quarter's EPS range (text only)
+              "withdrawn", "q_rev_guide_lc", "q_eps_note"}
+FY_ACTUAL_PRIOR_KEYS = {"fy", "eps", "was", "note"}   # (MMM 2018-2021) the year before, as a Q4 release restates it
 LATER_FACTORS = {"2024-04-01": 1.196}      # Yahoo's factors after every built date: the Solventum distribution (as a split)
 STOP = "2024-04-01"                         # from here the factor falls inside the window: encode the distribution first
 
@@ -206,6 +215,13 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_sales_growth=a["sales_growth"], prev_fy_lc_growth=a["lc_growth"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f', FY{y[2:]} from {p["source"]} ({p["published"]})')
+            if "prior_eps" in a:     # (MMM 2018-2021) the year before, as the Q4 release restates it (from the release's date; UPS)
+                b = a["prior_eps"]
+                assert set(b) == FY_ACTUAL_PRIOR_KEYS and b["fy"] == a["fy"] - 1, (p["quarter"], "prior_eps")
+                assert h["eps_normalized"][str(b["fy"])] == b["was"], (as_of, p["quarter"], "prior_eps")
+                h.update(eps_normalized={**h["eps_normalized"], str(b["fy"]): b["eps"]},
+                         normalization=f'{h["normalization"]}; FY{b["fy"] % 100:02d} ${b["eps"]:.2f} from {p["source"]} '
+                                       f'({p["published"]}): {b["note"]}')
     latest = prints[-1]
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     i = public.index(latest)
@@ -220,7 +236,9 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year, each field from the latest guide that states it (the WMT rule) ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    stated = lambda k: next((g for g in reversed(guides) if k in g), None)
+    wd = [g for g in guides if "withdrawn" in g]     # (MMM 2018-2021) a withdrawn outlook voids every earlier field for its year
+    live_g = [g for g in guides if not wd or g["published"] > wd[-1]["published"]]
+    stated = lambda k: next((g for g in reversed(live_g) if k in g), None)
     ge, gb, gr, gm = stated("eps_guide"), stated("eps_bound"), stated("rev_guide_lc"), stated("op_margin_guide")
     gv, gw = stated("volume_guide"), stated("margin_words")
     # (MMM 2010-2013) a fiscal-year sales range in dollars, read as growth on the last full year's net sales (the UNH, LLY and HON
@@ -235,7 +253,7 @@ def build(as_of, facts, raw, spx, engine, out):
         gmb = None
     if gew and ge and ge["published"] > gew["published"]:
         gew = None
-    gq = stated("q_sales_note")
+    gq = next((g for g in reversed(guides) if "q_sales_note" in g), None)
     if gq and gq["published"] <= latest["published"]:
         gq = None                                      # a quarter's sales update, shown until that quarter's print
     if gb and ge and gb["published"] < ge["published"]:
@@ -251,8 +269,18 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_fig = None
         eps_label = (f"{fy_e}: the {gb['doc']} guides '{gb['eps_bound']}', a one-sided bound (no field), so FY{last_fy % 100:02d}'s "
                      f"${money(eps_now)} stands" if gb else
+                     f"{fy_e}: the {wd[0]['doc']} withdrew the year's outlook ('{wd[0]['quote']}')" +
+                     (f"; the {wd[-1]['doc']}: '{wd[-1]['quote']}'" if len(wd) > 1 else "") +
+                     f"; FY{last_fy % 100:02d}'s ${money(eps_now)} stands (the rollover rule)" if wd else
                      f"{fy_e}: no EPS range for the year yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
-    if gd:                                             # (MMM 2010-2013) the fiscal-year sales range in dollars, as growth
+    nq = f"Q{latest['q'] % 4 + 1} {latest['fy'] + (1 if latest['q'] == 4 else 0)}"
+    gnq = next((g for g in reversed(live_g) if g.get("q_rev_guide_lc", {}).get("quarter") == nq), None)
+    if gnq:                                            # (MMM 2018-2021) the next quarter's local-currency sales range: method r2's
+        fwd = list(gnq["q_rev_guide_lc"]["pct"])       # first BASE input, ahead of the fiscal-year range
+        fwd_kind = f"{nq} local-currency sales growth guide {pct_range(*fwd)} ({gnq['doc']}; organic, the next quarter)"
+        fwd_label, fwd_short, fwd_period = f"{nq} local-currency sales guide", f"{nq[:2]} LC guide", nq
+        fy_rev_label = f"{nq} local-currency sales guide midpoint, applied to {h['fy_label']} net sales (no currency guide)"
+    elif gd:                                           # (MMM 2010-2013) the fiscal-year sales range in dollars, as growth
         d_lo, d_hi = gd["rev_guide_usd_b"]
         fwd = [round((d_lo / last_rev - 1) * 100, 2), round((d_hi / last_rev - 1) * 100, 2)]
         fwd_kind = (f"{fy_now} sales guide ${d_lo:g}-{d_hi:g}B ({gd['doc']}), read as growth on {h['fy_label']} net sales of "
@@ -288,6 +316,10 @@ def build(as_of, facts, raw, spx, engine, out):
                ([f"operating margin '{gmb['op_margin_bound']}' ({gmb['doc']}; a one-sided bound: no step)"] if gmb else []) + \
                ([f"EPS words ({gew['doc']}): {gew['eps_words']}"] if gew else []) + \
                ([gq["q_sales_note"] + f" ({gq['doc']})"] if gq else []) + \
+               ([f"next-quarter local-currency sales {pct_range(*gnq['q_rev_guide_lc']['pct'])} ({gnq['doc']}; method r2's "
+                 "next-quarter input, used for BASE)"] if gnq else []) + \
+               ([f"{gnq['q_eps_note']}"] if gnq and "q_eps_note" in gnq else []) + \
+               ([f"outlook withdrawn ({wd[-1]['doc']}: {wd[-1]['withdrawn']})"] if wd and not ge else []) + \
                ([f"organic volume {pct_range(*gv['volume_guide'])} ({gv['doc']}; a component of sales: display only)"] if gv else []) + \
                ([f"'{gw['margin_words']}' (words: no step)"] if gw and not gm else [])
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
@@ -335,12 +367,14 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
         (as_of, "a live theme needs its scope reading for MMM first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a diversified industrial"
     theme_summary = "no theme in the registry is live for a diversified industrial on this date; none has dated evidence"
-    n_bus = {6: "Six", 5: "Five"}[len(h["groups"])]   # (MMM 2010-2013) five business segments from the 2013 realignment
+    n_bus = {6: "Six", 5: "Five", 4: "Four"}[len(h["groups"])]   # (MMM 2018-2021) four from the 2019 realignment   # (MMM 2010-2013) five business segments from the 2013 realignment
     key_tail = (f"{n_bus} businesses, more than 60% of sales outside the United States and price\n"
                 "  increases against raw materials; the bear needs volume to fall across most of them.")
     why = h["why"]
@@ -353,13 +387,22 @@ def build(as_of, facts, raw, spx, engine, out):
         why += f"; {h['theme_note']}"
         theme_summary = ("no theme in the registry is live for a diversified industrial on this date (" +
                          ", ".join(k for _, k, _ in live) + " are scoped to other industries)")
+    keys = [k for _, k, _ in live]
+    if "EV" in keys:    # (MMM 2018-2021) EV's ICE powertrains, auto parts and fuel retail, CRYPTO's payments and banks: the vintage's words
+        why += f"; EV is read as out of scope: {h['ev_note']} (text only)"
+    if "CRYPTO" in keys:
+        why += f"; CRYPTO is out of scope: {h['crypto_note']} (text only)"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
             f"(3) The {fy_now} outlook — EPS '{gb['eps_bound']}' ({gb['doc']}): a bound, no range yet" if gb else
+            f"(3) The {fy_now} outlook — withdrawn ({wd[0]['doc']}), FY{last_fy % 100:02d}'s ${money(eps_now)} stands" if wd else
             f"(3) The {fy_now} outlook — none yet")
-    cat4 = (f"(4) {fy_now} local-currency sales guide {pct_range(*gr['rev_guide_lc'])} ({gr['doc']})" if gr else
+    cat4 = (f"(4) {nq} local-currency sales guide {pct_range(*gnq['q_rev_guide_lc']['pct'])} ({gnq['doc']}), the next quarter"
+            if gnq else
+            f"(4) {fy_now} local-currency sales guide {pct_range(*gr['rev_guide_lc'])} ({gr['doc']})" if gr else
             f"(4) {fy_now} sales guide ${gd['rev_guide_usd_b'][0]:g}-{gd['rev_guide_usd_b'][1]:g}B ({gd['doc']})" if gd else
             f"(4) {fy_now} organic volume guide {pct_range(*gv['volume_guide'])} ({gv['doc']}): volume, not sales" if gv else
+            f"(4) A {fy_now} sales guide in numbers — withdrawn ({wd[0]['doc']})" if wd else
             f"(4) A {fy_now} sales guide in numbers — none yet")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
