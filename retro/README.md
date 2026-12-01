@@ -42841,6 +42841,159 @@ Judgement calls that could carry hindsight:
 The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`: hypotheses, never inputs (scored after the firewall: RICH on all 209
 dates, and every date beat SPY over two years, so no call held).
 
+### SYK 2018-2021: FY2017 excluded as distorted (the Tax Act), FY2018-FY2020 GAAP, adjusted-only guides from Q3 2018, the 2020 withdrawal, the 2021 ranges "from 2019", EV and CRYPTO read on the filings
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for SYK, 2018-2021. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` at 51d3380a (its commit "Merge SYK 2014-2017 ... SYK 2008-01-04 to 2017-12-29 (523 dates)"),
+as the coordinating session named it; nothing else was merged in. Built in a new session without opening the 2008-2017 outcomes or
+findings (`staging/retrospective/SYK/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); the root `syk_signal_model.py`, any SYK profile
+in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` were not opened. AMGN, TMO and WMB were built by
+other sessions at the same time; this section touches none of them.
+
+```bash
+python3 retro/tools/edgar.py index 310764 <dir>
+python3 retro/tools/edgar.py fetch 310764 <dir> --from 2017-12-01 --to 2022-02-28 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/syk/gen_syk_1821.py --filings <dir> --facts-in <the 2008-2017 sheet>   # -> retro/facts/SYK.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_syk_1821.json             # 375/375
+python3 retro/build_syk.py --weekly 2018-01-01 2021-12-31                   # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/SYK/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+for c in 2018-01-09 2018-01-31 2018-02-09 2018-08-30 2018-10-26 2019-01-30 2020-01-29 2020-04-01 2021-01-28 \
+         2021-10-29 2022-01-01; do python3 retro/tools/firewall.py $c SYK; done
+python3 retro/generators/syk/controls_syk.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/syk/sens_syk_1821.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served every filing document and the submissions index to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K Item 2.02,
+exhibit 99.1: the statements of earnings, the net sales growth overviews and sales growth analyses, the reconciliations of reported to
+adjusted results, the reconciliations of expected net earnings per diluted share where printed (Q4 2017 to Q2 2018) and the outlook
+paragraphs); the preliminary-results 8-K of 2018-01-09 (Item 2.02); the K2M agreement 8-K of 2018-08-30 (Item 7.01, exhibit 99.1, with its
+FY2018 expected reconciliation); the 8-K of 2020-03-31 (Item 7.01, the withdrawal); and Items 1, 1A, 6 and 7 of the FY2017-FY2020 10-Ks
+(Item 8's statements of earnings for the diluted shares, the quarterly data note for the dividend); every 10-K was also scanned whole for
+the live themes' words and 'cyclical'. Every other 8-K of December 2017 to December 2021 was read by its items and first paragraphs
+(officers and directors, the annual meetings' votes, the Boston Scientific statement of 2018-06-13, the K2M closing of 2018-11-09, the
+Wright Medical agreement and closing, the notes offerings and credit agreements, the 2020-02-25 director nomination, the 2020-07-30 webcast
+notice): none states a guided figure but those above. The 8-Ks and 10-K of 2022 (after the range) were listed only. **Not read:** the 10-Qs
+(the releases carry every figure the models use), the proxy statements, and the webcasts, conference presentations and website material
+the releases point to (not filed). The sheet is extended by a script (`gen_syk_1821.py` loads the 2008-2017 sheet and asserts every earlier
+fact unchanged; each figure from its labelled row, the row text kept; every rate and test sum computed; every quote asserted, 375/375 with
+`verbatim.py`); the source ids are `SK78`-`SK100`, each dated by EDGAR's acceptance time. Decided on 2026-12-01, before any SYK 2018-2021
+model was built or any of its outcomes computed:
+
+- **The company and its listing.** Stryker Corporation, NYSE: SYK on every release ("(NYSE:SYK)", asserted); no change of name or listing,
+  and Yahoo's series records no factor after 2004, so the close is the close as traded on every date ($161.06 on 2018-01-05, $267.42 on
+  2021-12-31).
+- **Release timing.** Every earnings 8-K was accepted after the close (16:08-18:51 ET; the call at 4:30 p.m.), so each print counts from
+  the next trading day; the Thursday releases count from Fridays (the SCHW rule, as before). The FY2017 10-K was accepted after the close
+  (dated 2018-02-09); the FY2018-FY2020 10-Ks during market hours (2019-02-07, 2020-02-06, 2021-02-11, each its own day); the 8-Ks of
+  2018-01-09 and 2018-08-30 before the open; the withdrawal 8-K of 2020-03-31 after the close (dated 2020-04-01).
+- **FY2017 is distorted and excluded** (the AAPL FY2002 test, as FY2014): the one-offs the FY2017 10-K's reconciliation lists other than
+  the recurring amortization (the Tax Cuts and Jobs Act and other tax matters $833 million, restructuring $155 million, the Rejuvenate and
+  other recall matters $131 million, the acquisition and integration charges $31 million, legal matters $25 million and the inventory
+  step-up $20 million, after tax), $1,195 million summed, exceed its $1,020 million of net earnings, and no filing prints the year
+  excluding only them (the adjusted $6.49 also excludes amortization). It is excluded from the Q4 2017 print (the release's own
+  reconciliation gives the same sums, asserted) as the latest year and then a gap ("ex-FY17", its own days out of the window).
+- **FY2018-FY2020 at GAAP, kept.** FY2018's $9.34 carries a $1,559 million tax benefit; its listed items net
+  to a $1,112 million benefit against $2,441 million of net earnings without them, so the mirror of the AAPL FY2002 test is not met (the tax
+  item alone, $1,559 million against $1,994 million, neither): kept at GAAP, the batch's largest EPS call (measured below). FY2019 $5.48
+  ($681 million of listed one-offs against $2,083 million) and FY2020 $4.20 ($847 million against $1,599 million, the COVID-19 year's
+  restructuring and the Wright Medical charges in) are kept.
+- **Current-FY EPS.** FY2018: the GAAP "Expected - Reported" ranges of the Q4 2017 ($5.85-6.10), Q1 2018 ($5.35-5.60) and Q2 2018
+  ($5.07-5.22) releases and the K2M 8-K (the same $5.07-5.22), one-offs in, each asserted not distorted. From the Q3 2018 release every
+  EPS guide is the adjusted measure only, with "We are unable to present a quantitative reconciliation of our expected net earnings per
+  diluted share to expected adjusted net earnings per diluted share" (quoted in the guide line): no field (`eps_guide_amort`, as
+  2014-2016), so the Q2 2018 GAAP range stands to the Q4 2018 print (the UNH 2016 and MMM 2022 reading), then the last full year's GAAP EPS
+  stands (the rollover rule): FY18's $9.34 through 2019, FY19's $5.48 through 2020, FY20's $4.20 through 2021. The 8-K of 2018-01-09's
+  adjusted FY2017 range ("toward the high end of ... $6.45 to $6.50") is text only.
+- **The 2020 withdrawal.** The 8-K of 2020-03-31: "Stryker Corporation is withdrawing its first quarter and full year 2020 organic sales
+  growth and earnings per share guidance"; the Q1-Q3 2020 releases give none ("we will not be providing ... guidance for 2020"). Each is a
+  `withdrawn` guide (new in `build_syk.py`, the MMM and UPS encoding): every earlier field of the year is void, so BASE falls to the latest
+  quarter's constant-currency growth (+9.4%, +2.9%, -23.5%, +3.8%) and FY19's $5.48 stands.
+- **Forward revenue growth.** Still no next-quarter guide, so BASE takes the fiscal-year organic range (the MMM organic rule): 2018
+  6.0-6.5%, 6.5-7.0%, 7.0-7.5% (organic excluding the ASC 606 reclassification, as the releases state), "at the high end of the range of 7.0%
+  to 7.5%" keeping the range; 2019 6.5-7.5%, 6.8-7.5%, 7.5-8.0%, "toward the higher end" keeping it; 2020 6.5-7.5% until the withdrawal.
+  **The 2021 ranges are stated "from 2019"** ("as this is a more normal baseline"): 8-10%, 8-10%, 9-10%, 7-8%. Decided here: they are
+  read as growth on 2020 through FY2020's organic growth as the Q4 2020 release states it (-4.8%): (1 + the range) / (1 - 4.8%) - 1, so
+  +13.4-15.5%, +13.4-15.5%, +14.5-15.5%, +12.4-13.4% (`rev_stated`, `rev_base_pct`; the stated range and the reading in the guide line).
+  The currency effects in numbers (2018 +1.0%, +2.3%, +0.5%, +0.5%; 2019 -1.0% three times) join the segment bridge; words ("nominally")
+  give no field.
+- **The prints.** Diluted EPS as reported against the year-ago quarter as each release shows it; constant currency from each release's
+  net sales growth overview (2018's excluding the ASC 606 reclassification, as stated; from Q1 2021 the year-ago group, not the 2019
+  comparison), asserted against the sales growth analysis. Two year-ago quarters are losses (Q4 2017 $(0.66), Q2 2020 $(0.22)), so the Q4
+  2018 and Q2 2021 prints measure EPS growth on the absolute value (the CAT rule, new in `build_syk.py`'s check: +924.2%, the release's
+  own figure, and +804.5%, which the release calls 'nm'). K2M (2018-11-09) and Wright Medical (2020-11) are in the figures as published.
+- **Segments, margin, dividends.** Orthopaedic Implants stays n/r (BASE); no margin guide; the quarterly rate each 10-K's quarterly data
+  states as declared in the fourth quarter, times four: $0.47, $0.52, $0.575, $0.63 ($1.88 to $2.52 a year); repurchases from Item 6
+  ($230, $300, $307 million, none in 2020).
+- **Durability: DURABLE, risk 2**: no 10-K of FY2017-FY2020 uses the word cyclical (asserted); the FY2020 10-K's COVID-19 risk factor is
+  quoted in the 'why' (a shock, not a cycle). **Themes:** EV (2020-01-01) and CRYPTO (2020-10-21) join the live themes, each scoped to
+  another industry. Each 10-K was scanned whole for every live theme's words: the FY2018-FY2020 10-Ks' 'cloud' is the IT risk factor's
+  "internet sites, cloud and SaaS solutions" (services Stryker relies on) and, in the FY2018 10-K, an accounting standard's title; the
+  FY2020 10-K's one 'climate' is the workplace climate of its human capital section; no 10-K names e-commerce, streaming, greenhouse
+  gases, oil and gas, fossil fuels, electric vehicles, batteries or crypto (asserted). Each occurrence is quoted with its reading
+  (`theme_quotes`, text only), so the watch list stays empty.
+- **Anachronism list:** no term added (K2M and Wright Medical are companies the releases name; "Wright Medical Group
+  N.V.", "Mako SmartRobotics" and "Gauss Surgical" are already on it from earlier batches; no model of the range prints them).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates** no error and no warning (RICH 197, FAIR 12; legacy tier AVOID 163, WATCHLIST 36, ACCUMULATE 10, the same as
+  the offline classification).
+- **Controls** (`controls_syk.py`, now also each withdrawal removed): 67 controls; none changes a model dated before its publication; 66
+  change from the first weekly date on or after it, and 1 is inert (the Q4 2017 print's full-year EPS: the year is excluded, so its
+  figure is never read).
+- **Leak scan:** 0 hits in 46,016 (model, later token) pairs; positive control: the latest print's tokens in 209 of 209 models.
+  **Forward references:** 0 in 62 facts. **Self-text scan:** 0 misses in 805 tokens with `--allow SK README.md "Orthopaedic Implants"
+  '$1,162' '$1,195' '$1,112' '$2,441' Reconstructive 2002 2011 'The FY'` (the source ids, the pointer to this file, earlier segment
+  names, the computed test sums, the method's year labels). A scan of every 2018-2021 model for a calendar year after its own date
+  finds only the FY+2 horizon label (`FY_H`), as in every earlier batch.
+- **Regression:** the 523 SYK models of 2008-2017 rebuild byte-identical with the extended sheet and builder; the shared code is untouched
+  but for `firewall.py`'s SYK plants (a withdrawal, a stated base-year range, EV and CRYPTO words, theme quotes).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 11 cutoffs (the 8-K of 2018-01-09, the Q4 2017 print with its excluded year, the FY2017 10-K, the K2M 8-K, the first adjusted-only
+  print of 2018-10-26, the Q4 2018 print, the Q4 2019 print, the withdrawal of 2020-04-01, the Q4 2020 print, the Q3 2021 print and
+  2022-01-01: 524 to 732 dates each), 0 files changed and no planted text, the new fields (`withdrawn`, `rev_stated`, `rev_base_pct`,
+  `theme_quotes`, EV and CRYPTO words) planted among the rest. Every price cache parses after the runs.
+
+Seen in the build (method behaviour, not tuned). The ten-year window holds 2008-2021 days less FY2014's and FY2017's: its median is
+16.2-16.8x in 2018, 16.3-17.3x in 2019, 17.3-20.2x in 2020 and 20.9-25.5x in 2021 (the high-multiple GAAP years entering, 2010-2011 leaving),
+the EPP floor 12.7-13.2x. The price runs from 19x to 66x the current-year EPS:
+- **RICH on 197 dates, FAIR on 12** (2019-01-31 to 2019-04-18); legacy tier AVOID 163, WATCHLIST 36, ACCUMULATE 10.
+- **2018 (the FY2018 GAAP ranges, $5.975 to $5.145):** 25-35x, the 85th-100th percentile; RICH.
+- **2019 (FY18's $9.34 standing, its tax benefit in):** 19-33x; FAIR on the 12 dates from the Q4 2018 print to 2019-04-18, RICH after.
+- **2020 (FY19's $5.48; the guidance withdrawn):** 22-45x; RICH, BASE on the latest quarter (-23.5% after the Q2 2020 print).
+- **2021 (FY20's $4.20, the COVID-19 year):** 44-66x, the 91st-100th percentile; RICH, BASE +12-16% on the 2021 ranges read on 2020.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_syk_1821.py`; no outcome consulted; base RICH 197, FAIR 12):
+- **a five-year P/E window:** 43 classes (25 RICH to CHEAP, 12 FAIR to CHEAP, 6 RICH to FAIR; 2019-01-31 to 2020-03-20), 59 tiers: the
+  largest call, so the classes of 2019-2020 rest on the ten-year window;
+- **every data signal at its XBULL value:** 41 classes (40 RICH to FAIR, 1 FAIR to CHEAP; 2019-01-31 to 2020-01-24); **at BEAR:** 12
+  (the FAIR dates to RICH);
+- **the company's adjusted EPS (amortization excluded) as the history and every adjusted range as the guide** (2013 $4.49 to 2020 $7.43,
+  FY2014 and FY2017 kept): 13 classes (12 FAIR to RICH, 1 RICH to CHEAP), 54 tiers;
+- **FY2018 excluded as distorted** (its tax benefit read as distorting the year): 12 classes (the FAIR dates to RICH), 46 tiers;
+- **FY2017 kept at GAAP $2.68:** no class, 25 tiers;
+- **the GAAP guide ranges left out, the withdrawal unread, the 2021 ranges as stated or given no field, BASE on the latest quarter
+  throughout:** no class and no tier each (every such date is RICH by a wide margin).
+The class is RICH on 197 dates under every tested encoding but the five-year window and the signals at XBULL; the 12 FAIR dates of early
+2019 rest on FY2018's $9.34 kept at GAAP.
+
+Judgement calls that could carry hindsight:
+- FY2017 excluded by the AAPL FY2002 test on the 10-K's listed items, as FY2014 was, and FY2018 kept at GAAP with its $1,559 million tax
+  benefit because the mirror test is not met (12 classes);
+- the adjusted-only guides of Q3 2018 on given no field, so the last full year's GAAP EPS stands from 2019 (the amortization reading of
+  2014, measured above);
+- the 2021 organic ranges stated "from 2019" read as growth on 2020 through FY2020's stated organic growth (decided here; no class);
+- the 2020 withdrawal and the releases' "will not be providing" read as voiding the year's fields;
+- BASE on the fiscal-year organic ranges, the P/E window and the signals as decided in 2008 and 2013 (rule T over 1997-2006);
+- CLOUD, ENERGY_TRANSITION, EV and CRYPTO read as out of scope on the 10-Ks' words;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`, "SYK 2018-2021": hypotheses, never inputs (scored after the
+firewall: the call held on 97 of 209 dates; 165 missed the 15%/yr hurdle, but most dates of 2018 and 2021 beat SPY over two years).
+
 ## WMB (The Williams Companies, Inc.): the fifty-fifth ticker, in staging, 2008-2009
 
 The WMB series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
