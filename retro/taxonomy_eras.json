@@ -3160,6 +3160,42 @@
     "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0001193125-17-005707; not read beyond the search result; no model of any ticker contains it"
    },
    {
+    "term": "Leidy South",
+    "first_seen": "2018-10-31",
+    "approx": true,
+    "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-18-000028; not read beyond the search result; no model of any ticker contains it (WMB 2014-2017)"
+   },
+   {
+    "term": "Bluestem Pipeline",
+    "first_seen": "2019-02-13",
+    "approx": true,
+    "note": "a later Williams NGL pipeline (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-19-000003; not read beyond the search result; no model of any ticker contains it (WMB 2014-2017)"
+   },
+   {
+    "term": "Regional Energy Access",
+    "first_seen": "2021-02-24",
+    "approx": true,
+    "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 10-K 0000107263-21-000006; not read beyond the search result; no model of any ticker contains it (WMB 2014-2017)"
+   },
+   {
+    "term": "Sequent Energy Management",
+    "first_seen": "2021-05-03",
+    "approx": true,
+    "note": "a later Williams acquisition (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 10-Q 0000107263-21-000012; not read beyond the search result; no model of any ticker contains it (WMB 2014-2017)"
+   },
+   {
+    "term": "Louisiana Energy Gateway",
+    "first_seen": "2022-05-02",
+    "approx": true,
+    "note": "a later Williams gathering project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-22-000012; not read beyond the search result; no model of any ticker contains it (WMB 2014-2017)"
+   },
+   {
+    "term": "Southeast Supply Enhancement",
+    "first_seen": "2023-11-01",
+    "approx": true,
+    "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-23-000025; not read beyond the search result; no model of any ticker contains it (WMB 2014-2017)"
+   },
+   {
     "term": "Patheon",
     "first_seen": "2017-05-15",
     "approx": true,

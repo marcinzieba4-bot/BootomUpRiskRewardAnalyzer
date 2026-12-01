@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2026-11-27 so far), WM (2008-01-04 to 2026-11-27 so far), WFC (2008-01-04 to 2026-11-27 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-11-27 so far), AXP (2008-01-04 to 2026-11-27 so far), META (from its 2012 listing: 2012-05-18 to 2026-11-27 so far), NFLX (2008-01-04 to 2026-11-27 so far), AMGN (2008-01-04 to 2013-12-31 so far), TMO (2008-01-04 to 2021-12-31 so far), SYK (2008-01-04 to 2017-12-29 so far), MRNA (from its first full year of EPS: 2022-02-25 to 2026-11-27 so far), WMB (2008-01-04 to 2013-12-31 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2026-11-27 so far), WM (2008-01-04 to 2026-11-27 so far), WFC (2008-01-04 to 2026-11-27 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-11-27 so far), AXP (2008-01-04 to 2026-11-27 so far), META (from its 2012 listing: 2012-05-18 to 2026-11-27 so far), NFLX (2008-01-04 to 2026-11-27 so far), AMGN (2008-01-04 to 2013-12-31 so far), TMO (2008-01-04 to 2021-12-31 so far), SYK (2008-01-04 to 2017-12-29 so far), MRNA (from its first full year of EPS: 2022-02-25 to 2026-11-27 so far), WMB (2008-01-04 to 2017-12-29 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM", "WFC", "PYPL", "AXP", "META", "NFLX", "AMGN", "TMO", "SYK", "MRNA", "WMB"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -1517,7 +1517,7 @@ touching either directory.
   `theme_words_absent`, text only); RICH on all 209 dates (legacy tier BUY 47, AVOID 105); the signals at XBULL move 94 classes, the
   adjusted EPS as history and guides 36; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
   "SYK 2014-2017").
-  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2013-12-31 so far),
+  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2017-12-31 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the OKE machinery (`build_wmb.py`,
   `wmb_engine.py.tmpl`, `retro/generators/wmb/`) with WM's Q4 full-year extension (`fy_actual`: every release is before the open and a
   weekly date falls between each Q4 release and its 10-K); prices as traded (Yahoo's 2012-01-03 WPX Energy factor follows every date and is
@@ -1552,6 +1552,22 @@ touching either directory.
   dividends $0.11 to $0.36625 a quarter; DURABLE, CLOUD out of scope (no 10-K names cloud computing); Hillabee, Dalton Expansion and
   Garden State Expansion join the anachronism list; RICH 108, CHEAP 58, FAIR 43 of 209 dates; the signals at BEAR move 45 classes, the
   after-MTM ranges as guides 44, the spin-off as a split 33, the Arkoma basis reading and FY2010 at the after-MTM $1.28 24 each; built
-  in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "WMB 2010-2013").
+  in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "WMB 2010-2013"). From 2014 (a full-data batch,
+  `gen_wmb_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 209 dates, 2014-01-03 to 2017-12-29, none
+  refused, no Yahoo factor; seven more vintages (the FY2013-FY2016 10-Ks and the segment recast 8-Ks of 2014-05-22, 2015-05-06 and
+  2017-05-25, each a vintage of its own), all on B4 (no new discontinued operation); EPS the company's adjusted diluted EPS (FY13 $0.81,
+  FY14 $0.80, then $0.71 from the 8-K of 2015-05-06 vintage as the Q1 2015 release recasts 2014 for the merger and the minimum volume
+  commitments, FY15 $0.54, FY16 $0.60; GAAP $0.64, $2.91 with the ACMP remeasurement gain, $(0.76), $(0.57)), so no year is excluded;
+  the Q4 2013 and Q1 2014 releases' 2014 and 2015 ranges ($1.00-1.20, $1.35-1.65) stand, as from the Q2 2014 release the guidance tables
+  carry no EPS row and no filing withdraws them (the ACN words and MSFT `guide_on_call` reading: FY15E $1.50 through 2015, the batch's
+  largest guide call, 45 classes), FY16E and FY17E the last full year's; Access Midstream consolidated from 2014-07-01 and merged into
+  Williams Partners 2015-02-02, the Energy Transfer merger (agreed 2015-09-28, terminated 2016-06-29) text only; BASE the latest quarter's
+  revenue growth plus the buyback (+27.5% and +29.0% on the ACMP quarters); dividends $0.38 to $0.64, $0.20 from Q3 2016, $0.30 from Q1
+  2017; DURABLE; ECOMMERCE and STREAMING name no pipeline business and ENERGY_TRANSITION is out of scope (no reserves of its own; the
+  10-Ks' greenhouse gas and connected-reserves words and the FY2015 10-K's directors' cloud and e-commerce words quoted, `theme_quotes`,
+  text only); Leidy South, Bluestem Pipeline, Regional Energy Access, Sequent Energy Management, Louisiana Energy Gateway and Southeast
+  Supply Enhancement join the anachronism list; RICH 155, CHEAP 31, FAIR 23 of 209 dates; GAAP EPS throughout moves 135 classes, a
+  five-year window 69, no EPS guide 45, the signals at BEAR 35; built in a new session without opening the 2008-2013 outcomes or findings
+  (retro/README.md, "WMB 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

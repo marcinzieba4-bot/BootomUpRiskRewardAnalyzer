@@ -43092,6 +43092,180 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WMB/FINDINGS.md` (2010-2013 section): hypotheses, never inputs.
 
+### WMB 2014-2017
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for WMB, 2014-2017. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` (f5175fcd, "Merge WMB 2010-2013"), as the coordinating session named it; nothing else was
+merged in. Built in a new session without opening the 2008-2013 outcomes or findings (`staging/retrospective/WMB/FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); the root `wmb_signal_model.py` and any WMB profile in `data/business_profiles.json`,
+`scripts/quality_classify.py` and `reports/*.json` are 2026 analyses and were not opened. Every judgement call below was decided before
+any 2014-2017 outcome was computed.
+
+```bash
+python3 -I retro/generators/wmb/gen_wmb_1417.py --filings <dir> --facts-in <2008-2013 sheet>   # -> retro/facts/WMB.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_wmb_1417.json                                  # 289/289
+python3 retro/build_wmb.py --weekly 2008-01-01 2013-12-31                                         # the 314 earlier models, byte-identical
+python3 retro/build_wmb.py --weekly 2014-01-01 2017-12-31                                         # 209 dates, 2014-01-03 .. 2017-12-29
+python3 retro/generators/wmb/controls_wmb.py --from 2013-11-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+python3 retro/generators/wmb/sens_wmb_1417.py <scratch>
+python3 retro/tools/firewall.py 2018-01-01 WMB      # and the cutoffs listed below
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address), and `efts.sec.gov` answered the same client for the anachronism dates.
+The 2008-2013 sheet is the `--facts-in` (the committed `retro/facts/WMB.json` of f5175fcd); its two generators were not re-run here, as
+their downloads were not fetched again, and the new generator asserts every earlier fact unchanged.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K exhibit
+99.1: the consolidated statements of income or operations, the reconciliations of income to adjusted income, the guidance tables and
+their headlines); Items 1, 1A, 6, 7 and 8 of the FY2013-FY2016 10-Ks; the three 8-Ks that re-file Items 6, 7, 7A and 8 of a 10-K for a
+segment change (2014-05-22, the Canada dropdown into Williams Partners; 2015-05-06, the merger of Williams Partners and Access Midstream
+Partners; 2017-05-25, the former Williams NGL & Petchem Services segment and ASU 2016-09); and the Item 7.01 8-K of 2017-01-09 (the
+financial repositioning, with 2017 guidance). Every other 8-K of 2014 to 2017 was read by its items and first paragraph (officers and
+directors, the Corvex agreement, the equity and debt offerings of 2014 and 2017, the Access Midstream purchase from Global
+Infrastructure Partners and its completion on 2014-07-01, the WPZ-ACMP merger agreement of 2014-10-26 and its 2015-02-02 closing, the
+proposed Williams-WPZ merger of 2015-05-12 and its termination, the Energy Transfer merger agreement of 2015-09-28, its litigation
+supplement and its termination notice of 2016-06-29, the Canadian sale of 2016-08-08, the Western Gas swap, the Geismar sale and its
+2017-07-06 completion, the Constitution Pipeline ruling, the auditor change of 2014): none states an EPS range for Williams (the 8-K of
+2017-01-09's "Net income | $1.7" billion is Williams Partners', a component; Williams' own column guides only its dividend, its cash
+available for dividends and its coverage ratio). **Not read:** the 10-Qs, the proxy statements and the S-4 of Energy Transfer Corp,
+Williams Partners' and Access Midstream Partners' own filings, the data books, analyst packages and Analyst Day presentations the
+releases point to on the website (not filed), and the 8-Ks of 2018 (the Q4 2017 release and the FY2017 10-K come after the range). The
+fact sheet is extended by `retro/generators/wmb/gen_wmb_1417.py`; every earlier fact is asserted unchanged and the 314 earlier models
+rebuild byte-identically. The source ids are `WB56`-`WB78`.
+
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:29-18:32 ET) and counts from the next trading day,
+  except Q3 2016's (2016-10-31 07:31 ET, before the open), which counts from its own day; the weekly date is the next trading day
+  (2014-02-21, 2014-05-02, 2014-08-01, 2014-10-31, 2015-02-20, 2015-05-01, 2015-07-31, 2015-10-30, 2016-02-19, 2016-05-06, 2016-08-03,
+  2016-11-01, 2017-02-17, 2017-05-05, 2017-08-04, 2017-11-03). Each Q4 release came a weekly date or two before its 10-K (the FY2013
+  10-K 2014-02-27, FY2014 2015-02-25 during the session, FY2015 2016-02-29 after a Friday close, FY2016 2017-02-22 before the open), so the
+  Q4 print's full year extends the history until the 10-K (`fy_actual`, as before).
+- **One basis, B4,** throughout: WPX Energy discontinued (from the Q4 2011 release), no later discontinued operation to 2017. Access
+  Midstream Partners is an equity investment to 2014-06-30 and consolidated from 2014-07-01 (the purchase of Global Infrastructure
+  Partners' interests, which remeasured the earlier stake at a $2.5 billion pre-tax gain), merged into Williams Partners on 2015-02-02;
+  the Canadian operations dropped into Williams Partners (2014-02-28) and sold under the agreements of 2016-08-08, the Geismar interest
+  sold (2017-07-06): all
+  in the figures as published, pro forma unused. The Energy Transfer merger agreement (2015-09-28, terminated 2016-06-29) and the
+  proposed Williams-WPZ mergers are text only; Williams Partners and Access Midstream Partners are never priced.
+- **Seven new vintages** (the ten fiscal years to the latest one, each year from the latest filing that reports it): the FY2013 10-K
+  (2014-02-27), the 8-K of 2014-05-22 (2014-05-23), the FY2014 10-K (2015-02-25), the 8-K of 2015-05-06 (2015-05-07), the FY2015 10-K
+  (2016-02-29), the FY2016 10-K (2017-02-22) and the 8-K of 2017-05-25 (2017-05-26). Each recast 8-K is a vintage of its own (the MSFT
+  recast rule): every consolidated figure the models read is asserted equal to its 10-K's, but for the FY2014 adjusted EPS below. Item 6
+  gives five years each; diluted shares the statement's three; earlier years carry the latest earlier vintage's. FY2005 leaves with the
+  FY2015 10-K, FY2006 with the FY2016 10-K, and the FY2003 and FY2004 notes ('EPS_FIRST_EXCLUDED') with the FY2014 10-K, the first
+  vintage whose ten years no longer reach 2004.
+- **EPS: the company's adjusted diluted EPS on B4, as from the Q4 2011 release.** Each release's 'Adjusted diluted earnings per common
+  share' removes only the items its reconciliation lists (impairments, the ACMP remeasurement gain, merger, acquisition and strategic
+  alternatives costs, the Geismar incident and its insurance timing, severance, gains on sales, debt extinguishment, tax items, and from
+  Q3 2014 the 'Estimated minimum volume commitments' that normalize ACMP's annual minimum volume revenue across the quarters, a timing item
+  that nets to zero over a full year once a year is wholly consolidated; quoted: "Adjusted income from continuing operations reflects the
+  removal of items considered unrepresentative of ongoing operations and is a non-GAAP measure."); no mark-to-market adjustment, so it
+  is the history's measure (the ACN rule). The histories: 2013 $0.81 (GAAP $0.64), 2014 $0.80 (GAAP $2.91 with the remeasurement gain),
+  then **$0.71 as the Q1 2015 release recasts 2014** ("Recast due to the merger between Williams Partners L.P. and Access Midstream
+  Partners, L.P. and the change to Modified EBITDA as our measure of segment performance in first quarter 2015.", with the minimum volume
+  commitments normalized), 2015 $0.54 (GAAP $(0.76)) and 2016 $0.60 (GAAP $(0.57)). The recast reaches the history with the 8-K of
+  2015-05-06 vintage, the first filing after it (the release's own year column, as the vintage rule takes each year from the latest filing
+  on its date); the one weekly date between, 2015-05-01, keeps $0.80 (a seam; no class moves with $0.80 kept throughout, below). The
+  FY2015 10-K's GAAP $(0.76) is $0.02 below its Q4 release's $(0.74) (the 10-K's equity-method impairments $1,359M against the release's
+  $1,320M, asserted); the release's adjusted $0.54 is kept against it, as the added impairment is an item the measure removes.
+  - **No year is a loss on the history's measure**, so none is excluded: the 2015 and 2016 GAAP losses (impairments of goodwill,
+    equity-method investments and assets) have the company's figures without them, as FY2013-FY2014's GAAP figures do.
+- **Current-FY EPS: the midpoint of the latest 'Adjusted Earnings Per Share' range for the year,** else the last full year's (the rollover
+  rule). The Q4 2013 and Q1 2014 releases guide 2014 at $1.00-1.20 and 2015 at $1.35-1.65 (quoted with the footnote "Adjusted Segment
+  Profit and Adjusted Diluted EPS are adjusted to remove items considered unrepresentative of ongoing operations and are non-GAAP
+  measures."). **From the Q2 2014 release the guidance tables carry no EPS row** ("Updating Financial Guidance Primarily to Reflect
+  Acquisition of Additional Interests in Access Midstream Partners", then dividends, cash flow, segment profit, Adjusted EBITDA and capital
+  spending; the Q4 2014 release's "Updating Guidance to Reflect Sharply Lower Commodity Price Assumptions" likewise, and the Q2 and Q3 2017
+  releases refer to the unfiled Analyst Day guidance of 2017-05-11), and no filing withdraws the EPS ranges, so the last range for a year stands (the ACN words rule and the MSFT
+  `guide_on_call` reading: a range is ended by a later range or a withdrawal, not by silence). So FY13E $0.825 (the Q3 2013 range) to
+  2014-02-14; **FY14E $1.10** from 2014-02-21 to 2015-02-13; **FY15E $1.50** (the Q1 2014 range) from 2015-02-20 to 2016-02-12, through
+  the 2015 commodity collapse; FY16E FY15's $0.54 and FY17E FY16's $0.60 (no range for either). The generator asserts that no release from
+  Q2 2014 prints an adjusted EPS guide row. This reading is the batch's largest guide call (45 classes, below). The Q3 2013 release's 2014
+  and 2015 ranges (published before the range, not in the sheet) are superseded by the Q4 2013 release before 2014 becomes current.
+- **No revenue or margin guide in numbers** (segment profit, Adjusted EBITDA, distributions, dividends, coverage and capital spending are
+  components or not EPS), so BASE stays the latest quarter's revenue growth as reported plus the buyback (the diluted share count's
+  change since 2005: the 2014 and 2017 equity issues read as dilution, as published). The ACMP consolidation lifts Q3 2014 to +27.5% and
+  Q4 2014 to +29.0%; the 2015-2016 quarters run -13.0% to +9.6%; 2017 +19.8%, +10.8%, -0.7%.
+- **Signals, the 2008-2009 thresholds unchanged:** Midstream Gas & Liquids and Exploration & Production segment profit stay n/r (BASE);
+  revenue and the two margins from each release's statement, the year-ago quarter as the release recasts it (the Q3 2014 remeasurement
+  gain: the pre-tax margin +11,477bp; Q3 2015's and Q4 2015's impairments -14,402bp and -10,679bp; capped by the thresholds).
+- **Dividends:** each release's "Common dividends per share", then "Cash dividends declared per share": $0.38 a quarter (Q4 2013) to
+  $0.64 (Q3 2015 to Q2 2016), $0.20 from the Q3 2016 release (the cut), $0.30 from the Q1 2017 release.
+- **Durability: DURABLE, risk 2** (no FY2013-FY2016 10-K uses the word cyclical; asserted); the 'why' quotes each 10-K's "We are
+  primarily an energy infrastructure company ..." and its commodity price risk factor.
+- **The live themes, each read on the 10-K in force (text only):** ECOMMERCE (2015-01-01) and STREAMING (2015-08-04) name no pipeline
+  or midstream business; **ENERGY_TRANSITION (2015-12-12) is read as out of scope** (the TRGP, OKE and BKR reading): Williams holds no
+  reserves of its own and refines nothing since the WPX spin-off, the reserves its systems connect being its producers' ("We do not obtain
+  independent evaluations of natural gas and NGL reserves connected to our systems and processing facilities.", FY2014-FY2015 10-Ks;
+  "natural gas reserves", FY2016), and its greenhouse gas risk factor is quoted ("In addition, climate change regulations and the costs
+  associated with the regulation of emissions of greenhouse gases ... have the potential to affect our business."). The FY2015 10-K's one
+  'cloud' and one 'e-commerce' are in directors' biographies (Cloud Peak Energy; Lockheed Martin's e-commerce initiatives), quoted, and
+  no 10-K names cloud computing or streaming (asserted). The builder now admits these three live themes for WMB with that reading
+  (`theme_quotes`, text only; the watch list stays empty).
+- **Anachronism list:** Leidy South (2018-10-31), Bluestem Pipeline (2019-02-13), Regional Energy Access (2021-02-24), Sequent Energy
+  Management (2021-05-03), Louisiana Energy Gateway (2022-05-02) and Southeast Supply Enhancement (2023-11-01) join `taxonomy_eras.json`,
+  each the earliest date on the first page of EDGAR full-text search results under CIK 107263 (approximate); no model of any ticker
+  contains them. Northeast Supply Enhancement (2017-01-09, listed in 2008-2009) falls inside the range; no WMB model names it.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, with no warning** (RICH 155, CHEAP 31, FAIR 23).
+- **Verbatim** 289/289; **forward references** 0 in 86 facts; **self-text** 0 misses in 873 tokens with `--allow WB "Midstream Gas"
+  Exploration Production Liquids "WPX Energy" April` (33 misses without it: the source-id prefix and the n/r notes' segment names and
+  next-print month, carried from the 2008-2013 sheet, whose filings were not in this session's download folder); **leak scan** 0 hits in
+  62,151 (model, later token) pairs; positive control 209 of 209.
+- **Controls** (`controls_wmb.py --from 2013-11-01 --to 2017-12-31`, in memory): each print's revenues +10% with every derived field
+  re-derived (a Q4 print's full-year EPS +0.01), each vintage's last year's EPS and revenue, each EPS guide +$0.10, each dividend $0.99 a
+  quarter: 43 controls, none changes a model dated before its publication; 42 change from the first weekly date on or after it, and 1 is
+  inert: the Q4 2013 release's 2015 range, superseded by the Q1 2014 release's before 2015 became current.
+- **Regression:** the 314 earlier WMB models rebuild byte-identically with the extended sheet and builder; the shared code is untouched
+  (the firewall gains WMB plants, `taxonomy_eras.json` six terms).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 28 cutoffs (2014-01-10, every print and vintage date of the range, ECOMMERCE's 2015-01-01, STREAMING's 2015-08-04, ENERGY_TRANSITION's
+  2015-12-12 and 2018-01-01: 315 to 523 dates each, 2008-2013 included), 0 files changed and no planted text. The plants add, to the
+  2008-2013 set, a later vintage's own 'why' and theme words (greenhouse gas, reserves, cloud, e-commerce).
+
+Seen in the build (method behaviour, not tuned). RICH 155, CHEAP 31, FAIR 23 of 209 dates; legacy tiers AVOID 157, WATCHLIST 25,
+ACCUMULATE 14, BUY 13. The window holds 2005 on (ten years from 2015), a median of 31-42x rising as the 2006-2009 low earnings and the
+2010s' high prices accumulate:
+- **FY13E $0.825** (the Q3 2013 range, 2014-01-03 to 2014-02-14, 7 dates): 46-50x against a 31x median: RICH.
+- **FY14E $1.10** (2014-02-21 to 2015-02-13, 52 dates): 36.5-54.0x against 31-33x, the price rising to $59 on the Access Midstream
+  purchase: RICH 43, FAIR 8 (2014-12-12 to 2015-02-06, the price back to $42-46 and BASE +27.5% on the ACMP quarter), CHEAP 1 (2015-01-16).
+- **FY15E $1.50** (the Q1 2014 range standing, 2015-02-20 to 2016-02-12, 52 dates): 9.0-38.6x against a 33-34x median as the price
+  falls from $58 to $13: CHEAP 30 (February to April 2015 on BASE +29.0%, then from September 2015), RICH 13 (May to July 2015, BASE
+  -1.9%), FAIR 9.
+- **FY16E $0.54** (FY15's adjusted, 2016-02-19 to 2017-02-10, 52 dates): 28.4-60.0x against 36.5-38.4x: RICH 46, FAIR 6 (February to April
+  2016 at $15-16).
+- **FY17E $0.60** (FY16's adjusted, 2017-02-17 to 2017-12-29, 46 dates): 45.4-53.3x against 36.6-42.3x: RICH on all 46.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_wmb_1417.py`; no outcome consulted):
+- **GAAP EPS throughout** (the company's adjusted figures unused, a GAAP loss excluded: FY14 $2.91, FY15 and FY16 excluded): **135
+  classes** and 153 tiers (RICH to CHEAP 96, FAIR to CHEAP 23, RICH to FAIR 16), 2014-10-31 to 2017-12-29: the largest EPS call;
+- **a five-year window:** 69 classes (RICH to FAIR 34, RICH to CHEAP 25, FAIR to CHEAP 7, CHEAP to FAIR 3), 68 tiers;
+- **no EPS guide** (the last full year's EPS on every date) and, the same 45, **the Q2 2014 guidance table read as a withdrawal** of
+  the 2014 and 2015 ranges: **45 classes** and 45 tiers (CHEAP to RICH 24, FAIR to RICH 17, CHEAP to FAIR 4), 2014-12-12 to 2016-01-29:
+  the largest guide call;
+- **every data signal at its BEAR value:** 35 classes (FAIR to RICH 23, CHEAP to FAIR 7, CHEAP to RICH 5); **at XBULL:** 8;
+- **the n/r segment signals at BEAR** instead of BASE: 16 classes;
+- **FY2014 kept at $0.80** (the Q1 2015 recast unused): no class, 2 tiers.
+
+Judgement calls that could carry hindsight:
+- the guide reading: the Q1 2014 range for 2015 ($1.35-1.65) left standing through 2015, as the later guidance tables drop the EPS row
+  without withdrawing it (45 classes if read as withdrawn or unused); a rule applied as written (a range ends with a later range or a
+  withdrawal), by a builder who knows that 2015 adjusted EPS came in at $0.54;
+- the EPS measure: the company's adjusted EPS kept on B4 as in 2012-2013, with its minimum volume commitment and Geismar insurance timing
+  items read as within-year timing and its impairments, remeasurement gain and merger costs as one-offs (GAAP throughout moves 135
+  classes); the FY2015 10-K's lower GAAP figure kept against the release's adjusted $0.54;
+- the vintage rule's reach for the Q1 2015 recast of 2014 (from the next filing, the 8-K of 2015-05-06; no class either way);
+- rule T's 1997-2006 thresholds kept for a pipeline and midstream company, two of five signals n/r since 2010-2011 (35 and 8 classes at
+  BEAR and XBULL, 16 with the n/r signals at BEAR);
+- BASE on revenues as reported, with the Access Midstream consolidation and the 2014 and 2017 equity issues in as published;
+- ENERGY_TRANSITION read as out of scope (Williams holds no reserves; its volumes depend on producers' gas), and DURABLE rather than
+  CYCLICAL (label only), as no 10-K uses the word;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/WMB/FINDINGS.md` (2014-2017 section): hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

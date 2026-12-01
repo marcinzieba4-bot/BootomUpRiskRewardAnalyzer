@@ -27,7 +27,8 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     m = open(os.path.join(d, "model.py"), encoding="utf-8").read()
     eps = eval(re.search(r'^EPS_LABEL\s+= (.+)$', m, re.M).group(1))
     now = float(re.search(r'^EPP_TODAY_EPS\s+= ([\d.]+)', m, re.M).group(1))
-    g = re.search(r"(FY\d{4}E): recurring EPS guide, the (.+?)'s 'Recurring EPS' \$([\d.]+-[\d.]+), midpoint", eps)
+    g = re.search(r"(FY\d{4}E): (?:recurring|adjusted) EPS guide(?: \(the history's measure\))?, the (.+?)'s '[^']+' \$([\d.]+(?:-[\d.]+)?)",
+                  eps)                     # (WMB 2014-2017) the adjusted label and a point too
     n = re.search(r"(FY\d{4}E): no recurring EPS guide on the history's basis in scope, (FY\d\d)'s \$([\d.]+) stands", eps)
     src = f"the {g.group(2)}'s ${g.group(3)}" if g else f"last full year, {n.group(2)}"
     fyl = (g or n).group(1)
