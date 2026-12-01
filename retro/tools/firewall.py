@@ -51,6 +51,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 AXP          # the AXP series (American Express Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 WFC          # the WFC series (Wells Fargo & Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 WMB          # the WMB series (The Williams Companies, Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 WMB          # the WMB series, 2010-2013 too (retro/README.md, "WMB 2010-2013")
     python3 retro/tools/firewall.py 2010-01-01 CHTR         # the CHTR gate, and from 2019-02-01 its models (retro/README.md, "CHTR 2008-2009" to "CHTR 2018-2021")
     python3 retro/tools/firewall.py 2009-01-01 UPS          # the UPS series (United Parcel Service, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 NFLX         # the NFLX series (Netflix, Inc.) in staging/retrospective
@@ -616,7 +617,8 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_note="PLANTED", cash_note="PLANTED", next_print="PLANTED", source_title="PLANTED", rows={"PLANTED": "PLANTED"},
                      raw=dict(rev_m=4, rev_prior_m=10, oi_m=-2, oi_prior_m=5, pti_m=-2, pti_prior_m=5, ep_m=-99, ep_prior_m=99,
                               mid_m=-99, mid_prior_m=99, eps_q=0.01, eps_q_prior=9.99, eps_gaap_q=0.01, eps_gaap_q_prior=9.99,
-                              dil_sh_m=1.0, dividend_q=9.99)),
+                              dil_sh_m=1.0, dividend_q=9.99),
+                     eps_measure="PLANTED"),   # (WMB 2010-2013) the print's EPS measure
          "UPS": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      adv_pct=-60.0, intl_pct=-60.0, opm=-50.0, opm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
                      diluted_shares_m=1.0, sales_note="PLANTED", adv_note="PLANTED", intl_note="PLANTED", margin_note="PLANTED",
@@ -2269,6 +2271,26 @@ try:
         f["prints"].append(q4)
         f["recurring_eps"].append({"fy": 2099, "basis": "B2", "eps": 0.01, "eps_gaap": 0.01, "source": last["source"], "published": later,
                                    "row": "PLANTED"})
+        # (WMB 2010-2013) a later adjusted EPS guide with its own row name on every basis and a point, a later display guide, a later
+        # distribution with an absurd factor, a later Q4 print whose full year is excluded and another that restates the prior year on
+        # a planted basis, a later recurring figure on each new basis, and the print's EPS measure
+        for y in sorted({g["fy"] for g in f["eps_guides"] + f["display_guides"] if g["published"] < cutoff}
+                        | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            for b in ("B3", "B3a", "B4", "PLANTED"):
+                f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.01],
+                                        "basis": b, "quote": "PLANTED", "basis_quote": "PLANTED", "label": "PLANTED"})
+        f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "source": last["source"], "kind": "PLANTED",
+                                                  "note": "PLANTED"})
+        for b in ("B3a", "B4"):
+            f["recurring_eps"].append({"fy": 2099, "basis": b, "eps": 0.01, "eps_gaap": 0.01, "source": last["source"],
+                                       "published": later, "row": "PLANTED"})
+        q4x = copy.deepcopy(q4)
+        q4x.update(quarter="Q4 2097", basis="PLANTED", eps_measure="PLANTED",
+                   published=(dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat())
+        q4x["fy_actual"] = {**q4["fy_actual"], "eps": None, "excluded": "PLANTED",
+                            "restates": {str(q4["fy"] - 1): {"eps": 0.01, "eps_gaap": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                                                             "note": "PLANTED"}}}
+        f["prints"].append(q4x)
     if TICKER == "UPS":    # a later vintage whose every text and figure the models quote is planted, a later EPS guide (a range and words)
                            # for every year guided before CUTOFF and for the cutoff's year and the next, a later Q4 print with absurd
                            # full-year actuals for the year after the latest vintage, and a later restatement of the last print before

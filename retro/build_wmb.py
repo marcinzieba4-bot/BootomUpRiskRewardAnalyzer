@@ -35,7 +35,25 @@ separate listed entities: their units' prices and per-unit figures are never use
 published.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open.
+is the first trading day after it. Every earnings 8-K of 2007-2010 was accepted before the open; from the Q1 2011 release they were
+accepted after the close and count from the next trading day (the AVGO, CRM, SCHW and NEM rule).
+
+From 2010 (retro/README.md, "WMB 2010-2013"):
+  - the bases: B3a with E&P's Arkoma operations discontinued too (the 8-K of 2011-06-01 and the Q1-Q3 2011 releases), B4 with WPX Energy
+    (the former Exploration & Production segment) discontinued (from the Q4 2011 release). From the Q4 2010 release to the Q3 2011
+    release the only adjusted EPS the releases print also removes the mark-to-market effect, so those prints and ranges are shown only;
+    from the Q4 2011 release the adjusted EPS removes only the listed items (no mark-to-market adjustment) and is the history's measure;
+  - a year that is a loss on its vintage's basis is excluded ('eps_excluded'; FY2010 on B3 and B3a): as the latest year its days leave
+    the window and the last full year's EPS stands (the MU and NEM rule); a Q4 print's full year may be such a year ('excluded'), and a Q4
+    print on a new basis restates the prior year it republishes ('restates') until the 10-K;
+  - the WPX Energy spin-off (one WPX share for every three Williams shares, distributed 2011-12-31) is the 'distributions' record:
+    Yahoo's 10000:8152 factor of 2012-01-03 is undone for the days before it and every price stays as traded (the SO, OKE, HON and MMM
+    'distributions' rule); per-share facts are not restated, and the history keeps WPX until a filing restates it (the Q4 2011 release);
+  - Midstream Gas & Liquids segment profit is not reported from the Q1 2010 release (the Williams Partners segment holds it with the
+    gas pipelines) and Exploration & Production segment profit from the Q4 2011 release (WPX discontinued): each is n/r, scored at BASE
+    (the OKE Distribution rule);
+  - from CLOUD's 2012-10-30 the 'why' quotes every live theme's registered scope (the UNH, CB, NEE and OKE wording); no Williams 10-K
+    names cloud computing, so CLOUD is out of scope.
 
 Output goes to staging/retrospective/WMB until the series is added to the archive (--out archive/retrospective/WMB).
 
@@ -70,17 +88,23 @@ ENGINE_THRESHOLDS = {"mid": (-81, -38, 4, 179), "ep": (-134, -41, 52, 982), "rev
 RULE_T_KEYS = {"mid": (1, False), "ep": (1, False), "revenue": (1, False), "op_margin": (10, False), "pretax_margin": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "basis", "raw", "rows", "sales_b", "sales_pct",
               "mid_pct", "ep_pct", "opm", "opm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "sales_note", "mid_note",
-              "ep_note", "margin_note", "eps_note", "cash_note", "next_print", "source_title", "fy_actual"}
+              "ep_note", "margin_note", "eps_note", "cash_note", "next_print", "source_title", "fy_actual",
+              "eps_measure"}                       # (WMB 2010-2013) which EPS the print's eps_q is: recurring, adjusted or GAAP
 RAW_KEYS = {"rev_m", "rev_prior_m", "oi_m", "oi_prior_m", "pti_m", "pti_prior_m", "ep_m", "ep_prior_m", "mid_m", "mid_prior_m", "eps_q",
             "eps_q_prior", "eps_gaap_q", "eps_gaap_q_prior", "dil_sh_m", "dividend_q"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "margin", "margin_note", "pretax_margin",
                   "pretax_note", "tax_rate", "tax_note", "sales_growth", "rows", "note"}
+FY_ACTUAL_EXTRA = {"excluded", "restates"}         # (WMB 2010-2013) a loss year excluded; the prior year republished on a new basis
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "basis", "quote", "basis_quote"}
+GUIDE_EXTRA = {"label"}                            # (WMB 2010-2013) the range's own row name ('Recurring EPS' when absent)
 DISPLAY_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote", "basis_note"}
 # Yahoo's factors: the 2:1, 3:2 and 2:1 splits of the 1990s and the 1000:918 Williams Communications distribution of 2001-04-24
 # precede the P/E window; the 10000:8152 WPX Energy distribution of 2012-01-03 follows every built date and is not yet encoded
 YAHOO_FACTORS = {"1993-11-08": 2.0, "1996-12-31": 1.5, "1997-12-30": 2.0, "2001-04-24": 1.0893, "2012-01-03": 1.2267}
-UNENCODED_FROM = "2012-01-03"
+# (WMB 2010-2013) the WPX Energy factor of 2012-01-03 is the 'distributions' record; any later factor refuses the dates from it
+# (WMB 2010-2013) each basis change a guide can lag behind, in words ('other' guides: on an earlier basis, unused)
+BASIS_WORDS = {"B3": "before the Venezuela operations were discontinued", "B3a": "before the Arkoma operations were discontinued",
+               "B4": "before WPX Energy was discontinued"}
 
 
 def fiscal_year_end(n):
@@ -128,16 +152,18 @@ def check_print(p):
     assert set(r) <= RAW_KEYS, (p["quarter"], sorted(set(r) - RAW_KEYS), "a raw field with no encoding yet")
     g = lambda a, b: round((b / a - 1) * 100 + 0.0, 1) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1)   # over a loss's |value|
     mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
-    want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_prior_m"], r["rev_m"]), "mid_pct": g(r["mid_prior_m"], r["mid_m"]),
-            "ep_pct": g(r["ep_prior_m"], r["ep_m"]),
+    gn = lambda a, b: None if a is None or b is None else g(a, b)      # (WMB 2010-2013) a segment not reported: n/r
+    want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_prior_m"], r["rev_m"]),
+            "mid_pct": gn(r["mid_prior_m"], r["mid_m"]), "ep_pct": gn(r["ep_prior_m"], r["ep_m"]),
             "opm": mg(r["oi_m"], r["rev_m"]), "opm_bp": round((mg(r["oi_m"], r["rev_m"]) - mg(r["oi_prior_m"], r["rev_prior_m"])) * 100, 1),
             "ptm": mg(r["pti_m"], r["rev_m"]), "ptm_bp": round((mg(r["pti_m"], r["rev_m"]) - mg(r["pti_prior_m"], r["rev_prior_m"])) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
-        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or (p[k] is not None and v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
     a = p.get("fy_actual")
     if a:
-        assert set(a) == FY_ACTUAL_KEYS and p["q"] == 4 and a["fy"] == p["fy"] and a["eps"] > 0, (p["quarter"], "full-year actuals")
+        assert FY_ACTUAL_KEYS <= set(a) <= FY_ACTUAL_KEYS | FY_ACTUAL_EXTRA and p["q"] == 4 and a["fy"] == p["fy"], (p["quarter"], "full-year actuals")
+        assert (a["eps"] is None) == ("excluded" in a) and (a["eps"] is None or a["eps"] > 0), (p["quarter"], "an excluded year has no EPS")
 
 
 def shares_lit(x):
@@ -158,15 +184,24 @@ def num_lit(x, as_of):
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
-    if as_of >= UNENCODED_FROM:
-        sys.exit(f"{as_of}: Yahoo's factor of {UNENCODED_FROM} (the WPX Energy distribution) needs its encoding first")
     chart = retro_tool.chart(SYMBOL)
     off = chart["meta"]["gmtoffset"]
     yahoo = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
     assert {d: round(x, 4) for d, x in yahoo.items()} == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones")
+    dists = facts.get("distributions", [])
+    encoded = {x["effective"] for x in dists}
+    unencoded = sorted(d for d in yahoo if d >= "2005-01-01" and d not in encoded)
+    if unencoded and as_of >= unencoded[0]:
+        sys.exit(f"{as_of}: Yahoo's factor of {unencoded[0]} needs its encoding first")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the price as traded
+    # (WMB 2010-2013) a distribution (the WPX Energy spin-off, one WPX share for every three Williams shares) is not a split: Yahoo books
+    # it as a 10000:8152 split on 2012-01-03, so from that date its factor is undone for the days before it and every price stays as
+    # traded (the SO, OKE, HON and MMM 'distributions' rule; the drop stays in the series); per-share facts are not restated
+    for x in [x for x in dists if x["effective"] <= as_of]:
+        assert round(yahoo.get(x["effective"], 0), 4) == x["yahoo_factor"], (x["effective"], "Yahoo's distribution factor")
+        px = {d: (tuple(v * yahoo[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
     facts = copy.deepcopy(facts)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -174,9 +209,10 @@ def build(as_of, facts, raw, spx, engine, out):
     for v in vintages:                                 # the fiscal calendar the vintages state must match the rule
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
-        assert not [d for d in yahoo if v["pe_window_start"] <= d <= as_of], (as_of, "a split or distribution inside the P/E window")
+        assert not [d for d in yahoo if v["pe_window_start"] <= d <= as_of and d not in encoded], \
+            (as_of, "an unencoded split or distribution inside the P/E window")
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
+        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_EXTRA, (g["doc"], "a guide field with no encoding yet; decide one first")
     for g in [g for g in facts["display_guides"] if g["published"] <= as_of]:
         assert set(g) == DISPLAY_KEYS, (g["doc"], "a display guide field with no encoding yet; decide one first")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
@@ -193,9 +229,24 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if not a or a["fy"] in reported(h) or a["fy"] < max(reported(h)):
             continue
-        assert p["basis"] == h["basis"], (as_of, p["quarter"], "a Q4 print on another basis than the vintage")
+        # (WMB 2010-2013) a Q4 print on a new basis restates the prior year it republishes, until the 10-K; earlier years stay the
+        # vintage's (a seam, as published)
+        assert p["basis"] == h["basis"] or set(a.get("restates", {})) == {str(a["fy"] - 1)}, \
+            (as_of, p["quarter"], "a Q4 print on another basis than the vintage")
+        for ry, r in a.get("restates", {}).items():
+            h["eps_normalized"][ry], h["eps_gaap"][ry] = r["eps"], r["eps_gaap"]
+            h.get("eps_excluded", {}).pop(ry, None)
+            h["revenue_usd_b"][ry], h["diluted_shares_m"][ry] = r["revenue_usd_b"], r["diluted_shares_m"]
+            h["eps_sources"][ry] = h["revenue_sources"][ry] = h["shares_sources"][ry] = p["source"]
+            h["eps_normalized"] = dict(sorted(h["eps_normalized"].items()))
+        if a.get("restates"):
+            h["basis"] = p["basis"]
         y = str(a["fy"])
-        h["eps_normalized"][y], h["eps_gaap"][y] = a["eps"], a["eps_gaap"]
+        if a["eps"] is None:                           # (WMB 2010-2013) the year is a loss: excluded (the MU and NEM rule)
+            h.setdefault("eps_excluded", {})[y] = a["excluded"]
+            h["eps_gaap"][y] = a["eps_gaap"]
+        else:
+            h["eps_normalized"][y], h["eps_gaap"][y] = a["eps"], a["eps_gaap"]
         h["revenue_usd_b"][y], h["diluted_shares_m"][y] = a["revenue_usd_b"], a["diluted_shares_m"]
         h["eps_sources"][y] = h["revenue_sources"][y] = h["shares_sources"][y] = p["source"]
         h["fiscal_year_ends"][y] = f"{y}-12-31"
@@ -237,18 +288,25 @@ def build(as_of, facts, raw, spx, engine, out):
         eg = egs[-1]
         lo, hi = eg["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
-        how = f"the {eg['doc']}'s 'Recurring EPS' ${money(lo)}-{money(hi)}, midpoint"
-        eps_label = f"{fy_e}: recurring EPS guide, {how} = ${money(eps_now)}"
+        lbl = eg.get("label", "Recurring EPS")
+        if lo == hi:                                   # (WMB 2010-2013) a midpoint stated alone: a point (the OKE rule)
+            how = f"the {eg['doc']}'s '{lbl}' ${money(lo)}, a midpoint stated alone (a point)"
+        else:
+            how = f"the {eg['doc']}'s '{lbl}' ${money(lo)}-{money(hi)}, midpoint"
+        eps_label = (f"{fy_e}: recurring EPS guide, {how} = ${money(eps_now)}" if lbl == "Recurring EPS" else
+                     f"{fy_e}: adjusted EPS guide (the history's measure), {how} = ${money(eps_now)}")
         guide_ids = [eg["source"]]
     else:
         eg = None
         eps_now = eps_hist[last_fy]
         how = None
         eps_label = f"{fy_e}: no recurring EPS guide on the history's basis in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        if cur_fy - 1 in excluded:                     # (WMB 2010-2013) the latest year is excluded: the year before stands
+            eps_label += f" (FY{(cur_fy - 1) % 100:02d} is excluded: {excluded[cur_fy - 1]})"
         guide_ids = []
     if other:     # a recurring guide on an earlier basis (before a discontinued operation the vintage reclassifies): shown, unused
         eps_label += (f" (the {other[-1]['doc']}'s ${money(other[-1]['eps_guide'][0])}-{money(other[-1]['eps_guide'][1])} is on an "
-                      "earlier basis, before the Venezuela operations were discontinued, and is not used)")
+                      f"earlier basis, {BASIS_WORDS[h['basis']]}, and is not used)")
         guide_ids.append(other[-1]["source"])
     if dgs:       # the releases' ranges after mark-to-market adjustments: shown only (the NEE and PEP 2008 core rule)
         dg = dgs[-1]
@@ -308,15 +366,29 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a natural gas company on these dates
     # (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for WMB first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for WMB first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers natural gas"
     theme_summary = "no theme in the registry is live for a natural gas producer and pipeline company on this date; none has dated evidence"
     key_tail = ("Fee-based pipelines and gathering carry part of the cash, gas prices, NGL margins and\n"
                 "  production volumes the rest; the bear needs both to give way.")
     why = h["why"]
+    spun = [x for x in dists if x["effective"] <= as_of]
+    if spun:      # (WMB 2010-2013) after the WPX Energy spin-off: no production of its own
+        key_tail = ("Fee-based pipelines and gathering carry most of the cash, NGL and olefin margins\n"
+                    "  the rest; the bear needs both to give way.")
+        theme_summary = ("no theme in the registry is live for a gas pipeline, midstream and olefins company on this date; none has "
+                         "dated evidence")
+    if len(live) > 1:   # (WMB 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB, NEE and OKE wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no disruption theme in the registry is live for a natural gas pipeline and midstream company on this date (of the "
+                f"live themes, {scopes}: none names gas transmission, gathering, processing or olefins, and no Williams 10-K names "
+                "cloud computing), so the watch list is empty")
+        theme_summary = ("no theme in the registry is live for a gas pipeline, midstream and olefins company on this date (CLOUD and "
+                         "OFFSHORE are scoped to IT)")
     kind, pit_risk = "DURABLE", 2
-    cat3 = (f"(3) The {fy_now} outlook — recurring EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
+    cat3 = (f"(3) The {fy_now} outlook — {'recurring' if eg.get('label', 'Recurring EPS') == 'Recurring EPS' else 'adjusted'} EPS "
+            f"${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no recurring EPS guide on the history's basis: Williams guides EPS after mark-to-market "
             "adjustments, segment profit and capital spending, not revenue or a margin")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
@@ -326,18 +398,21 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+        assert "before the open" in rt or f"after the close: counts from {as_of}" in rt, (as_of, same_day[-1]["quarter"],
+                                                                                         "released on AS_OF, not before the open")
+        assert "before the open" in rt or f"after the close: counts from {as_of}" in rt
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
     ids = (list(h["sources"]) + fy_ids + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
-           + [dividend_src, listing[-1]["source"]])
+           + [dividend_src, listing[-1]["source"]] + [x["source"] for x in spun])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
-                                f"distribution from {window[0]}"})
+                                f"distribution from {window[0]}" + "".join(f" (days before {x['effective']} as traded, with WPX Energy)"
+                                                                        for x in spun)})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
@@ -354,7 +429,8 @@ def build(as_of, facts, raw, spx, engine, out):
     bp_txt = f"{latest['opm_bp']:+.0f}"
     if re.fullmatch(r"\+(19|20)\d\d", bp_txt) and bp_txt[1:] > as_of[:4]:     # +2095bp would read as a later year
         bp_txt = f"{latest['opm_bp']:+,.0f}"
-    franchise_q = (f"{latest['quarter'].split()[0]} Midstream segment profit {latest['mid_pct']:+.1f}%, operating margin "
+    mid_txt = "n/r" if latest["mid_pct"] is None else f"{latest['mid_pct']:+.1f}%"     # (WMB 2010-2013) not reported from Q1 2010
+    franchise_q = (f"{latest['quarter'].split()[0]} Midstream segment profit {mid_txt}, operating margin "
                    f"{latest['opm']:.2f}% ({bp_txt}bp)")
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     LATEST = {k: latest.get(k) for k in latest_keys}
