@@ -84,7 +84,8 @@ two-year hurdle: the stock outran the S&P 500 by +29pp on average over two years
 almost all of them on low current-year EPS anchors (FY09's B3a $0.76 in 2011, the 2013 guides of $0.73-0.95), and the stock rose anyway
 (+48% over two years on the RICH dates, +18pp over SPY). CHEAP was right on 57 of 58 dates (+84%, +50pp); FAIR on 43 dates returned +72%.
 Only the last ten dates (FY13E $0.825, November-December 2013) saw a flat two years (-0.5%, -19pp), and the deepest drawdown within two
-years of a date was -64.6% (late-2013 dates into the 2015 collapse, outside the two-year mark for most).
+years of a date was -64.6% (2013-12-20 to 2013-12-31, into the late-2015 collapse; 14 dates, all from late 2013, saw more than
+-40%).
 
 ### Observations (hypotheses)
 
