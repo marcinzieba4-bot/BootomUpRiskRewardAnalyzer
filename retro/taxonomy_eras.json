@@ -3081,6 +3081,11 @@
     "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0000318154-24-000042, accepted 2024-10-30 16:06 ET (after the close: counts from 2024-10-31); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
    },
    {
+    "term": "MariTide",
+    "first_seen": "2024-05-03",
+    "note": "an Amgen product name (AMGN 2022-2026: the name of maridebart cafraglutide); first in a filing under CIK 318154 in the 8-K 0000318154-24-000018, accepted 2024-05-02 16:03 ET (after the close: counts from 2024-05-03); earliest of 28 hits of EDGAR full-text search under CIK 318154 (every page of results, from 2001); not read beyond the search result"
+   },
+   {
     "term": "Stryker Neurovascular",
     "first_seen": "2010-11-01",
     "approx": true,

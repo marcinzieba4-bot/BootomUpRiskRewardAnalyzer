@@ -68,7 +68,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 PYPL         # PYPL's 310 models to 2021-12-31 (retro/README.md, "PYPL 2018-2021")
     python3 retro/tools/firewall.py 2026-11-28 PYPL         # PYPL's 566 models to 2026-11-27 (retro/README.md, "PYPL 2022-2026")
     python3 retro/tools/firewall.py 2019-03-14 MRNA         # the MRNA gate, and from 2022-02-25 its models (retro/README.md, "MRNA", "MRNA 2022-2026")
-    python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -278,7 +278,8 @@ withdrawal of its revenue range and a still later loss range, and a later vintag
 from AMGN 2010-2013 also a restated prior-year EPS for every year on the planted print, a later Q4 print stating no growth ex-FX,
 a later dividend rate and the later vintage's own; from AMGN 2014-2017 a still later guide with a planted adjusted-EPS label, a
 words-only guide and a planted recast note and free cash flow on the later vintage; from AMGN 2018-2021 a planted note on what the
-non-GAAP figure removes and planted cloud words on the later vintage). Run it on a clean working tree (commit first). Exit code 0 means no model
+non-GAAP figure removes and planted cloud words on the later vintage; from AMGN 2022-2026 planted words for every theme the later
+vintage reads). Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -1468,6 +1469,8 @@ try:
                                 "source": last["source"], "doc": "PLANTED", "note": "PLANTED"})
         v.update(recast_note="PLANTED", fcf_note="PLANTED", fcf_b=999.0)   # (AMGN 2014-2017) the later vintage as a planted recast
         v.update(cloud_quote="PLANTED", cloud_doc="PLANTED")   # (AMGN 2018-2021) the later vintage quoting planted cloud words
+        # (AMGN 2022-2026) the later vintage quoting planted words for every theme it reads
+        v.update(theme_quotes={k: ["PLANTED", "PLANTED"] for k in ("ENERGY_TRANSITION", "EV", "GENAI", "GLP1")}, theme_doc="PLANTED")
     if TICKER == "NVDA":   # a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins), in numbers
                            # and in words, and absurd full-year actuals on the planted print for the year after the latest vintage
         for g in [g for g in f["guides"] if g["published"] < cutoff]:

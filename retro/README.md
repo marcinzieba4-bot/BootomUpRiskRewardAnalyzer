@@ -42659,6 +42659,189 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/AMGN/FINDINGS.md` (section "2018-2021"): hypotheses, never inputs.
 
+### AMGN 2022-2026
+
+256 weekly dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches), on the same method, engine and rule-T
+thresholds; none is refused. This is AMGN's last range: the series now runs 2008-01-04 to 2026-11-27 (988 dates). The owner asked for
+2022-2026 ("same rules as before"); the code is branch `claude/determined-ramanujan-cxdmz3` at 7e971b58, the coordinating session's
+merge holding AMGN 2008-2021. The fact sheet only gains facts: `retro/generators/amgn/gen_amgn_2226.py` appends to the 2008-2021 sheet
+that the four earlier generators write and asserts every earlier source, vintage, print, guide, dividend and the rule-T block unchanged;
+the 730 earlier models rebuild byte for byte after the builder changes below. A full-data batch: on 2026-12-01 `www.sec.gov` and
+`data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot"), and EDGAR full-text search
+(`efts.sec.gov`) answered too.
+
+```bash
+python3 retro/tools/edgar.py fetch 318154 DIR --from 2021-01-01 --to 2026-11-30 --forms 8-K 10-K 10-K/A 8-K/A
+python3 -I retro/generators/amgn/gen_amgn_2226.py DIR               # appends 2022-2026 (--check compares with the committed sheet)
+python3 -I retro/tools/verbatim.py DIR/checklist_amgn_2226.json    # 533/533
+python3 retro/build_amgn.py --weekly 2022-01-01 2026-11-27          # 256 dates, 2022-01-07 .. 2026-11-27
+for d in staging/retrospective/AMGN/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/amgn/controls_amgn_2226.py                 # 83 controls (--part K --parts N splits them)
+python3 retro/generators/amgn/sens_amgn_2226.py SCRATCH              # the calls below
+for c in 2022-01-01 2022-02-08 2022-02-17 2022-04-28 2022-08-05 2022-11-04 2022-11-30 2023-02-01 2023-02-10 2023-04-28 \
+         2023-08-04 2023-08-08 2023-10-09 2023-10-31 2024-02-07 2024-02-15 2024-05-03 2024-08-07 2024-10-31 2025-02-05 2025-02-18 \
+         2025-05-02 2025-08-06 2025-11-05 2026-02-04 2026-02-17 2026-05-01 2026-08-05 2026-11-04 2026-11-28; do python3 retro/tools/firewall.py $c AMGN; done
+```
+
+Read, by the session's model directly with no delegated transcription: the 20 earnings releases of Q4 2021 to Q3 2026 (the statements
+of income, the product sales tables by region, the guidance sections, the reconciliations of GAAP to non-GAAP EPS and EPS guidance, the
+dividend, repurchase and debt sentences); the FY2021-FY2025 10-Ks (Item 6 "RESERVED", the statements of income and cash flows, the
+balance sheets, the statements of stockholders' equity, the MD&A product sales tables and selected financial information, the
+investments note's BeiGene (BeOne) gains, the dividend passages, the cover's exchange line, and the openings of Items 1 and 1A with the
+reimbursement and biosimilar sentences), each scanned in full for cloud, e-commerce, streaming, climate, greenhouse, electric vehicle,
+crypto, blockchain, bitcoin, digital currency or asset, artificial intelligence, AI, generative, GLP-1, obesity and cyclical words; the
+Item 7.01 and 8.01 8-Ks of 2022-10-20 (the ChemoCentryx closing), 2022-12-02 and 2022-12-12 (the Horizon offer and agreement: "Amgen is
+not providing or updating 2022 or 2030 guidance as a result of the Acquisition"), 2023-05-16, 2023-09-01 and the other 2023 Horizon 8-Ks
+(the FTC action and its consent order), 2023-10-06 (the Horizon closing), the Item 1.05 8-K of 2026-07-31 (a cybersecurity incident in
+"cloud environments hosted by third-party cloud service providers", "not reasonably likely to have a material impact") and the Item 7.01
+8-K of 2026-11-24 (a patent settlement for ABP 206); and every other 8-K of 2022-2026 by its item text and a guidance search of its
+exhibits. **Not read:** the 10-Qs (each release prints the quarter's statement and its regional split), the proxy statements, the XBRL
+files, the Q4 2022 release's exhibit 99.2 (the non-GAAP policy update, display measures only), and the Business Review of 2022-02-08,
+slide presentations and conference calls on the company's website (not filed). Each source's date comes from EDGAR's acceptance time
+(UTC, converted to ET); the source ids are `AM98`-`AM123`. The generator reads each figure from its own row and asserts the identities:
+each 10-K's statement against the years an earlier 10-K reports (no year restated), the products and U.S. plus ROW against total product
+sales, each Q4 release's year against the 10-K that follows, each year-ago column (revenues, product sales, cost of sales, pre-tax income,
+EPS) against the year-ago release (none restated in 2022-2026), the guide reconciliation's GAAP EPS against the statement's, the one-off
+tests and the theme-word scans below.
+
+Decided on 2026-12-01 in a new session, before any 2022-2026 model was built or any outcome computed, without opening the 2008-2021
+outcomes or findings (`staging/retrospective/AMGN/FINDINGS.md`, `SERIES.md` and the `outcome.json` files were not read):
+
+- **Release timing.** Every earnings 8-K of 2022-2026 was accepted after the close (16:03-16:37 ET) and is dated the next trading day,
+  but the Q3 2023 release, accepted at 07:15 ET on 2023-10-31, before the open: that print is dated 2023-10-31 and meets that day's close
+  (its week's date is 2023-11-01, the first trading day after it). The 10-Ks: FY2021 accepted 2022-02-16 16:39 ET (dated 2022-02-17),
+  FY2022 2023-02-09 16:26 ET (2023-02-10), FY2023 2024-02-14 16:23 ET (2024-02-15), FY2024 Friday 2025-02-14 16:18 ET (2025-02-18, after
+  Presidents' Day), FY2025 Friday 2026-02-13 16:07 ET (2026-02-17). A Q4 print extends the history from its release to the 10-K.
+- **History: each year from the latest filing that reports it,** the ten fiscal years to the latest one. **Item 6 is reserved** from
+  the FY2021 10-K, so each vintage takes three years from its statement of income and carries the earlier years from the latest earlier
+  vintage (the years both report asserted equal; no EPS, revenue or share count is restated). GAAP diluted EPS: 2021 $10.28, 2022 $12.11,
+  2023 $12.49, 2024 $7.56, 2025 $14.23. Nasdaq: AMGN and Amgen Inc. throughout (each 10-K's cover); no split or distribution in Yahoo's
+  series after 1999 (checked on the series' events), so the close is the price as traded.
+  - **No year meets a one-off test.** Each statement's listed charges ('Other' operating expenses and acquired in-process R&D: 2021's
+    $1,505 million Five Prime write-off plus $194 million, the largest, against $5,893 million of net income; 2025's $1,312 million with
+    the Otezla impairments against $7,711 million) are under half of each year's net income, and the largest listed benefit, the
+    unrealized gains on the BeiGene (BeOne) investment ("$2.3 billion, $82 million, and $1.2 billion" for 2025, 2024 and 2023, the FY2025
+    10-K; 2023's at the change from the equity method to fair value), is read as an equity investment mark, which recurs (the PYPL and AXP
+    reading; Amgen's own non-GAAP measures exclude these gains and losses from 2021), and is under half of each year's net income without it
+    even as a one-off (asserted pre-tax). So GAAP stands every year (the AAPL FY2002 test and its mirror), FY2024's $7.56 included: its fall
+    comes from the Horizon amortization and the higher interest cost, which recur.
+  - **FY2017 stays excluded** (AMGN 2018-2021) while it is in the ten years ("10-yr ex-FY17" on every date).
+  - **Horizon (2023-10-06), ChemoCentryx (2022-10-20) and the other acquisitions are in the figures as published;** pro forma figures
+    unused.
+- **GAAP EPS; the non-GAAP figures stay out** (the amortization of acquired intangible assets, which recurs; shown only, `adj_why`).
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint** from each release's reconciliation table, one-offs in as published:
+  FY2022 $12.53-13.58 (Q1 2022), $11.01-12.15, $11.46-12.17; FY2023 $13.16-14.41, $15.38-16.59, $14.30-15.41, $11.23-12.73 (Q3 2023,
+  Horizon in); FY2024 $8.42-9.87, $7.15-8.40, $6.57-7.62, $8.71-9.56; FY2025 $10.89-12.14, $12.21-13.46, $10.97-12.11, $13.76-14.60;
+  FY2026 $15.45-16.94, $15.62-17.10, $15.80-17.08, $18.34-19.28.
+  - **The Q4 2021 release gives no 2022 guide** ("Additionally, the Company will provide financial guidance for 2022 and longer-term
+    financial guidance through the end of the decade.", at the Business Review webcast of 2022-02-08, not filed), so from the Q4 2021 print
+    to the Q1 2022 print (11 dates) FY21's $10.28 stands (the rollover rule) and BASE is Q4 2021's product sales growth as reported (-1.0%;
+    the 2010-2013 fallback, reached here for the first time). The release's note is a guide fact with a note only.
+  - **The Q4 2022 to Q2 2023 guides leave out the pending Horizon acquisition** ("2023 Guidance (Excludes any contribution from the
+    announced acquisition of Horizon Therapeutics ...)"), as published (the pending-deal rule), and the closing 8-K of 2023-10-06 (dated
+    2023-10-09) says only "Amgen expects to provide updated FY 2023 guidance during its third quarter earnings call." (words: a guide fact
+    with a note only), so the Q2 2023 ranges stand on the 3 dates from the closing to the Q3 2023 print.
+- **Forward revenue growth: the fiscal-year total revenue range in dollars, read as growth on the last full year's total revenues**
+  (`rev_guide_usd_b`, unchanged): FY2022 $25.4-26.5B (-2.2% to +2.0% on FY21's $25.979B) to $26.0-26.3B; FY2023 $26.0-27.2B to
+  $26.6-27.4B without Horizon, $28.0-28.4B with it; FY2024 $32.4-33.8B (+14.9% to +19.9% on FY23's $28.190B, Horizon's first full year)
+  to $33.0-33.8B; FY2025 $34.3-35.7B to $35.8-36.6B; FY2026 $37.0-38.4B to $38.9-39.7B. No release states total growth excluding foreign
+  exchange. BASE adds the net buyback (diluted shares 573M in 2021 to 542M in 2025; the 2022 $6 billion accelerated repurchase, then
+  repurchases "not to exceed $500 million" while Amgen reduced the Horizon debt).
+- **Signals unchanged** (LLY's weights, rule T over fiscal 1997-2006), each against the year-ago quarter as the same release prints it;
+  the year-ago regional split is the year-ago release's own (the Q4 2021 full-year split takes 2020 from the Q4 2020 release). From Q2
+  2024 the table's header reads 'U.S. | ROW | TOTAL' (the same columns). Q1 2024 is a GAAP loss ($(0.21), as published),
+  noted on the print, and Q1 2025's year-ago quarter with it.
+- **Dividends** come from the 10-Ks: no release of 2022-2026 states a new quarterly rate before the 10-K that declares it (the Q1
+  releases restate it later), so each rides on its vintage: $1.94 (FY2021 10-K, 2022-02-17), $2.13, $2.25, $2.38, $2.52 (FY2025 10-K,
+  2026-02-17; its own words "February, 13 2026" quoted as printed).
+- **Durability: DURABLE, risk 2,** unchanged; the "why" quotes each 10-K's Item 1 opening (from the FY2023 10-K "Amgen Inc. ...
+  discovers, develops, manufactures and delivers innovative medicines to fight some of the world's toughest diseases."), its segment
+  sentence (from the FY2024 10-K "We operate our business in one operating segment: human therapeutics."), the reimbursement risk factor
+  and its biosimilar sentence. No 10-K of the range contains "cyclical" (asserted).
+- **Live themes:** GENAI (2022-11-30) and GLP1 (2023-08-08) join CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO and
+  OFFSHORE. Each is read on the 10-K in force and quoted where it has the words (`theme_quotes`, new, text only; the builder names the
+  words the 10-K lacks and quotes the rest, from the FY2021 vintage; earlier models unchanged); every theme stays out of scope and the
+  watch list empty:
+  - CLOUD: the information technology risk factor's cloud services (Amgen's own systems; the 2019-2020 reading), from the FY2025 10-K
+    with "artificial intelligence (AI)-enabled tools"; the 2026 cyber incident 8-K's "cloud environments" is the same reading (text here);
+  - ENERGY_TRANSITION: from the FY2021 10-K "The severity and frequency of weather-related natural disasters has been amplified, and is
+    expected to continue to be amplified by, global climate change." (a risk to Amgen's island facilities, no reserves or refining);
+  - EV: the FY2022 10-K's "electric vehicle components", a supply risk to its own environmental sustainability goals;
+  - GENAI: no FY2021 or FY2022 10-K names artificial intelligence; from the FY2023 10-K "... are applying artificial intelligence to our
+    R&D activities, including applying such technologies to advance our human data efforts and our generative biology platform ..."
+    (a tool Amgen applies, not a substitute for its medicines; the registry's scope names software, services, information and search);
+  - **GLP1, read as Amgen's own market** (decided here; the LLY reading): from the FY2022 10-K (2023-02-10, before the live date) each
+    10-K names GLP-1 only as the mechanism of Amgen's own obesity candidate ("AMG 133 is a gastric inhibitory polypeptide receptor (GIPR)
+    antagonist and glucagon-like peptide 1 (GLP-1) receptor agonist. It is being investigated for the treatment of obesity.", then
+    maridebart cafraglutide, then MariTide "for the treatment of chronic weight management, cardiovascular disease, heart failure,
+    obstructive sleep apnea and Type 2 diabetes"); no 10-K names GLP-1 drugs as a competitor or a demand risk to Amgen's products (its
+    cardiovascular drug Repatha included), and the registry's scope names snacks, beverages and devices, not a drug maker;
+  - ECOMMERCE, STREAMING and CRYPTO: no 10-K of the range has their words (asserted).
+- **Adds nothing:** the Horizon offer and agreement 8-Ks (2022-12-02, 2022-12-12: "not providing or updating 2022 or 2030 guidance";
+  "expected to be accretive to Amgen's revenue and non-GAAP earnings per share from 2024", words on a later year), the FTC 8-Ks of 2023,
+  the ChemoCentryx agreement and closing 8-Ks, the notes offerings and credit agreements, the cyber incident 8-K of 2026-07-31, the
+  settlement 8-K of 2026-11-24, the officer, director and meeting 8-Ks, and the releases' capital expenditure, tax rate and share
+  repurchase outlooks (cost components and capital-return outlooks).
+- **Anachronism list:** one name added, "MariTide" (maridebart cafraglutide), first in a filing under CIK 318154 in the Q1 2024 release
+  (8-K 0000318154-24-000018, accepted 2024-05-02 16:03 ET, counting from 2024-05-03), the earliest of 28 hits of EDGAR full-text search;
+  only AMGN models from the FY2024 vintage (2025-02-18) name it. Tepezza, Krystexxa and Uplizna, acquired with Horizon's public history,
+  stay off it (the 2008-2009 reading).
+- **Builder** (`retro/build_amgn.py`): the theme words for GENAI ("artificial intelligence") and GLP1 ("GLP-1 drugs or obesity") and the
+  vintage's `theme_quotes`; nothing else. `retro/tools/firewall.py` gains planted words for every theme the later vintage reads.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates.** 3 dates (2023-10-13 to 2023-10-27) carry a false calendar-year warning: the Horizon
+  closing 8-K's quoted "from 2024" (words on a later year, published 2023-10-09).
+- **Generator:** 533 strings checked word for word against their own filings (533/533); the identities above asserted; `--check`
+  reproduces the sheet byte for byte.
+- **Controls** (`controls_amgn_2226.py`, rebuilding the 987 weekly dates of 2008-2026 for each, in four interleaved parts): each print's
+  reported product sales growth (-3 points) with its quarter EPS (+$0.01), each Q4 print's full-year EPS (+$0.10), each vintage's
+  last-year EPS and revenue, its theme quotes and its dividend, each GAAP EPS guide (+$0.10), each dollar revenue range (+$0.5B) and each
+  guide note: 83 controls, every one changes the first weekly date on or after its publication, none is inert, and none changes an
+  earlier date.
+- **Leak scan:** 0 hits in 107,641 (model, later token) pairs; the positive control finds the latest print's own token in 256 of 256.
+  `forward_refs.py`: 0 forward references in 72 facts. `selftext.py`: 0 misses in 958 tokens against 72 dated filings.
+- **Regression:** the 730 models of 2008-2021 rebuild byte for byte; the shared code is untouched but `firewall.py` (AMGN's plants) and
+  `taxonomy_eras.json` (MariTide).
+- **Firewall** (after the build was committed, before any outcome): 0 files changed and no planted text at all 30 cutoffs (2022-01-01,
+  every print, vintage and guide date of the range, the live dates of GENAI and GLP1, and 2026-11-28: 732 to 988 dates each); every price
+  cache parses after the runs. The plants are the 2018-2021 batch's, with planted words for every theme the later vintage reads.
+
+Seen in the build (method behaviour, not tuned). The window's median rises from 16.6x to 20.1x the current-year GAAP EPS as 2012-2016
+leave it, while the price runs 13.6-47.6x the GAAP guide midpoint (highest in 2024, when the Horizon amortization holds the GAAP guides at
+$6.57-9.87):
+- **RICH 242, CHEAP 14** of 256 dates; tiers AVOID 224, WATCHLIST 17, ACCUMULATE 1, BUY 14. CHEAP and BUY only from the Q1 2023 print to
+  2023-07-28 (14 dates), at 13.6-15.0x the Q1 2023 release's FY2023 GAAP guide ($15.38-16.59) against a 17.3x median; RICH on every
+  other date.
+- **BEAR** is 2021's fall (-16.5%/yr, $12.31 to $10.28) to the Q4 2024 print, then 2024's (-39.5%/yr, $12.49 to $7.56) on every date from
+  2025-02-07; FY2017 never enters it (excluded).
+- **BASE** is the dollar ranges read on the last full year: -2.2% to +2.0% (FY2022), -1.2% to +3.3% up to +6.4% to +7.9% (FY2023, with
+  Horizon from the Q3 2023 print), +14.9% to +19.9% (FY2024), +2.6% to +6.8% up to +7.1% to +9.5% (FY2025), +0.7% to +4.5% up to +5.8% to
+  +8.0% (FY2026); -1.0% on the 11 dates without a guide in 2022; plus the buyback.
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed and classified offline; no outcome consulted;
+`sens_amgn_2226.py`): the company's non-GAAP EPS guide midpoints as current-year EPS move **200 classes** (174 RICH to CHEAP, 26 RICH to
+FAIR, from 2022-04-29: the batch's largest call; the non-GAAP figures run $4-13 above GAAP, the Horizon amortization above all); every
+data signal at its XBULL value 22 (2023), at its BEAR value 8 (the 14 CHEAP dates' 8 to RICH); FY2017 kept at GAAP $2.69 8 (CHEAP to
+FAIR, 2023) and 32 tiers; no dollar revenue range from 2022 (BASE on the quarter's growth as reported) 2; a five-year P/E window 1;
+FY2024 excluded as distorted 0 (no tier); the guides without Horizon read as void from its closing 0 (1 tier).
+
+Judgement calls that could carry hindsight:
+- GAAP EPS rather than the company's non-GAAP figures, on the recurring amortization (carried over from 2008 by a builder who knows how
+  the stock went later; the non-GAAP guides move 200 classes, the largest call);
+- FY2024 kept at GAAP $7.56, the Horizon amortization and interest read as recurring and the BeiGene marks as recurring marks (no class or tier if excluded);
+- FY2017 still excluded as distorted by the 2017 Tax Act charge (8 classes and 32 tiers kept at GAAP);
+- the Horizon-excluding 2023 guides standing after the closing until the Q3 2023 print (no class, 1 tier);
+- the Q4 2021 release's missing guide (the rollover rule and the latest quarter's growth for 11 dates; no alternative in a filing);
+- the signals and DURABLE carried over unchanged from 2008-2009 (at XBULL 22 classes, at BEAR 8; DURABLE is the class label only);
+- GLP1 read as Amgen's own market and GENAI, CLOUD, ENERGY_TRANSITION and EV read as out of scope on the 10-Ks' own words (the watch list
+  stays empty; a builder who knows how the obesity market went later chose the reading);
+- dividends from the 10-Ks (no release states a new rate first; display and yield only);
+- the parts of the filings listed above as not read (a guide in an unread exhibit or an unfiled presentation would be missed; every
+  release and every 8-K's guidance passages were read).
+
+The hindsight results are in `staging/retrospective/AMGN/FINDINGS.md` (section "2022-2026"): hypotheses, never inputs.
+
 ## SYK (Stryker Corporation): the fifty-third ticker, in staging, 2008-2009
 
 The SYK series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
