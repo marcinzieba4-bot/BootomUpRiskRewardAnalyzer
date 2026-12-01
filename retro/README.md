@@ -41975,6 +41975,12 @@ Judgement calls that could carry hindsight:
 - the ten-year window as written (41 classes on five years);
 - the parts of the filings listed as not read.
 
+The hindsight results (256 outcomes, computed serially after one price-cache refresh, every cached price file checked to parse; the
+2-year horizon exists for 152 dates, the 1-year for 204) are appended to `staging/retrospective/TMO/FINDINGS.md` under "TMO 2022-2026",
+written without reading its 2008-2021 sections; `SERIES.md` is regenerated: hypotheses, never inputs. In brief (hindsight): TMO lagged
+SPY over two years on 148 of 152 dates of 2022-2024, so RICH hit 98 of 102 and CHEAP 0 of 36; the 2022 CHEAP calls stood on FY2021's GAAP
+EPS with the COVID-19 response revenue in, a peak, which is the call the labels point to first.
+
 ## AMGN (Amgen Inc.): the fifty-first ticker, in staging, 2008-2009
 
 The AMGN series is built apart from the other fifty and shares nothing with them but the machinery: its own fact sheet

@@ -1,0 +1,65 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "TMO",
+ "as_of": "2024-05-03",
+ "computed": "2026-12-01",
+ "data_source": "Yahoo Finance daily closes + dividends (TMO, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-11-01",
+   "price": 557.92,
+   "dividends": 0.78,
+   "total_return_pct": -2.4,
+   "benchmark_total_return_pct": 12.4,
+   "excess_pct": -14.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2025-05-02",
+   "price": 423.55,
+   "dividends": 1.6,
+   "total_return_pct": -25.7,
+   "benchmark_total_return_pct": 12.3,
+   "excess_pct": -38.0,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2026-05-01",
+   "price": 469.21,
+   "dividends": 3.36,
+   "total_return_pct": -17.4,
+   "benchmark_total_return_pct": 43.8,
+   "excess_pct": -61.2,
+   "hurdle_pct": 32.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-01-22",
+   "price": 639.45
+  },
+  "low": {
+   "date": "2025-06-17",
+   "price": 390.26
+  },
+  "max_drawdown_pct": -37.5,
+  "return_to_avg_price_m12_m24_pct": -12.0
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Thermo Fisher: life-science tools leader",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
