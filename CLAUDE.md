@@ -1436,7 +1436,7 @@ touching either directory.
   dividend; 21 later Amgen product names join the anachronism list; CHEAP and BUY on all 105 dates, robustness 8 of 8, and no tested
   encoding moves a class (a ten-year window with 1998-2001 included and the signals at BEAR or XBULL among them); any AMGN profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "AMGN").
-  SYK (Stryker Corporation, NYSE: SYK, CIK 310764), the fifty-third ticker, sits in `staging/retrospective/SYK` (2008-01-04 to 2013-12-31 so far),
+  SYK (Stryker Corporation, NYSE: SYK, CIK 310764), the fifty-third ticker, sits in `staging/retrospective/SYK` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the MMM machinery (`build_syk.py`,
   `syk_engine.py.tmpl`, `retro/generators/syk/`); Yahoo's two-for-one splits of 2000-05-15 and 2004-05-17 are the `splits` records
   (per-share facts published before each restated, prices as traded; no factor after 2004); EPS is diluted EPS before the extraordinary
@@ -1463,7 +1463,20 @@ touching either directory.
   four; two Thursday releases (Q2, Q3 2013) count from Fridays; DURABLE, CLOUD out of scope (no 10-K names cloud; every live theme's scope
   quoted from 2012-11-02), no anachronism added; CHEAP 201, RICH 6, FAIR 2 of 209 dates (RICH and FAIR in November-December 2013, the
   window's median falling to 17.5x); a five-year P/E window moves 50 classes, the largest call, and every other tested encoding 0-8, all in late 2013; built in a new session without opening the 2008-2009 outcomes or findings
-  (retro/README.md, "SYK 2010-2013").
+  (retro/README.md, "SYK 2010-2013"). From 2014 (a full-data batch, `gen_syk_1417.py` appending to the 2008-2013 sheet, every
+  earlier fact asserted unchanged): the FY2013-FY2016 10-Ks are four more vintages; from 2014 the company's adjusted EPS also excludes the
+  amortization of intangible assets ("Beginning in 2014 we will also exclude amortization ...", the Q4 2013 release), which recurs, so FY2014
+  on are GAAP (the AVGO, PFE, V, SPGI and HON reading) and FY2013 keeps the FY2013 10-K's adjusted $4.23 (a seam); FY2014 ($1.34) fails
+  the AAPL FY2002 test ($1,162M of listed one-offs against $515M) and is excluded as the latest year, then a gap ("ex-FY14", `eps_excluded`,
+  new in `build_syk.py`), FY2015 $3.78 and FY2016 $4.35 kept; every adjusted range gives no field (`eps_guide_amort`, guide line only), so
+  FY13's $4.23 and FY15's $3.78 stand until the GAAP "Expected - Reported" ranges of the releases from Q2 2016 (FY16E $4.65-4.89 to
+  $4.28-4.39, FY17E $5.44-5.69 to $5.00-5.15); the 8-K of 2015-01-13's reported FY2014 range fails the same test and gives no field
+  (decided here); the quarter's EPS signal as reported from Q1 2014; BASE the fiscal-year organic or constant-currency ranges; Reconstructive
+  renamed Orthopaedics (December 2014), Orthopaedic Implants still n/r; Physio-Control and Sage (2016) as published; dividends $1.22 to
+  $1.70 a year from the 10-Ks; DURABLE, ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope (no 10-K of FY2013-FY2016 names their words,
+  `theme_words_absent`, text only); RICH on all 209 dates (legacy tier BUY 47, AVOID 105); the signals at XBULL move 94 classes, the
+  adjusted EPS as history and guides 36; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
+  "SYK 2014-2017").
   WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the OKE machinery (`build_wmb.py`,
   `wmb_engine.py.tmpl`, `retro/generators/wmb/`) with WM's Q4 full-year extension (`fy_actual`: every release is before the open and a
