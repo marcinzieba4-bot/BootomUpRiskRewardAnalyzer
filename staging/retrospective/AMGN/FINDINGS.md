@@ -32,3 +32,39 @@ What the labels suggest (hypotheses only):
   rebounded and AMGN stayed flat.
 - **The 3-year returns of 2009 (+42% median) came after the 2-year horizon**, in 2011-2012: a patient holder was paid, a two-year test
   says no. This is one stock and one regime; it says nothing about stock selection on its own.
+
+## AMGN 2010-2013 (209 dates): HINDSIGHT — hypotheses, never inputs
+
+Written after the 2010-2013 build, validation outputs, README section ("AMGN 2010-2013") and firewall result were committed and
+pushed, from `outcome.json` (`retro/generators/amgn/findings_tables_1013.py`). Nothing here may feed a fact sheet, a builder or a rule.
+Horizons run to 2015-12-31, so every date has a full two-year horizon.
+
+| Class | Dates | Median 2-yr total return | Call held (2 yr) | Cleared the 15%/yr hurdle | Beat SPY | Median return to the months 12-24 average price |
+|---|---|---|---|---|---|---|
+| CHEAP | 203 | +66.2% | 189 | 179 | 189 | +44.3% |
+| FAIR | 6 | +47.5% | 3 | 6 | 6 | +34.4% |
+| all | 209 | +65.3% | 192 | 185 | 195 | +43.7% |
+
+By year: 2010 +45.5% median (38 of 52 held), 2011 +93.7% (52 of 52), 2012 +75.2% (52 of 52), 2013 +55.0% (50 of 53). Legacy tier
+BUY on all 209. The scenario landing was BASE on 180 dates and BEAR on 29. The lowest two-year return was +10.6% (2010-04-16), the
+highest +122.3% (2011-08-12, the series' cheapest multiple, 10.7x FY11E).
+
+- **The 14 misses are January-April 2010** (CHEAP on the FY2009E and FY2010E guides): AMGN returned +10.6% to +23.9% over two years
+  while SPY returned +15.7% to +30.7%; the stock stayed flat through mid-2011 while the market rose. Every CHEAP call from 2010-04-23
+  to 2013-12-31 held.
+- **The 6 FAIR dates of 2013 all returned +33% to +51%** and all beat SPY; three of them "missed" upward (FAIR expects no clearing).
+  FAIR appeared only as the 2003-2007 boom years left the ten-year window and the median fell toward the price.
+
+Hypotheses (for the owner to test across tickers, never to fold back):
+1. **The own-history anchor finally paid.** The same rule that said CHEAP through the flat 2008-2010 stretch kept saying it through
+   2011-2013 at 10.7-17.5x the GAAP guide against a 15-25x window median, and the re-rating came in 2011-2013. Read with the 2008-2009
+   section: a CHEAP call against an ex-growth company's boom-era multiple can be early by two to three years; a two-year test scores it
+   a miss, a longer one a hit.
+2. **The frozen growth signals did not stop a good call.** U.S. and total revenue growth sat at or near BEAR in 2010-2011 against the
+   1997-2006 thresholds, yet the price against the window decided the class; at BEAR every signal would have turned 31 dates of
+   2012-2013 RICH, all of which returned well over the hurdle. A growth decade's rule-T bands may be too strict for a mature company.
+3. **The GAAP guide with one-offs in was harmless here.** The Q3 2011 GAAP range with the legal settlement reserve ($3.89-4.05) made the
+   anchor lower and the class still CHEAP; the adjusted or derived alternatives move at most 6 classes, all in 2013.
+
+One stock, one regime (a mature biotech re-rated by buybacks, dividends from 2011 and new products): it says nothing about stock
+selection on its own.
