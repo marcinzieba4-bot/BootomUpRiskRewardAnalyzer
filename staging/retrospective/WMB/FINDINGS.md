@@ -70,3 +70,80 @@ drawdown -75.6 -39.7
 1y range 2.7 139.8 excess 2y 15.5 124.5
 drawdown -39.7 -27.9
 landing {'BEAR': 77, 'BASE': 17, 'BULL': 11}
+
+## 2010-2013 (209 dates): HINDSIGHT, hypotheses only
+
+Computed after the 2010-2013 build, validation outputs, README section ("WMB 2010-2013") and firewall result were committed and
+pushed. Nothing here may feed the fact sheet, the builder or a rule. Returns are `retro_tool outcome`'s: Yahoo's adjusted series, so a
+holder through the WPX Energy spin-off (2011-12-31) keeps the WPX shares' value in the return.
+
+### What happened, in one paragraph
+
+Williams rose from about $21 in early 2010 to the high $40s and $50s by 2014-2015, and every 2010-2012 date but one cleared its
+two-year hurdle: the stock outran the S&P 500 by +29pp on average over two years (209 dates). The method called 108 of the dates RICH,
+almost all of them on low current-year EPS anchors (FY09's B3a $0.76 in 2011, the 2013 guides of $0.73-0.95), and the stock rose anyway
+(+48% over two years on the RICH dates, +18pp over SPY). CHEAP was right on 57 of 58 dates (+84%, +50pp); FAIR on 43 dates returned +72%.
+Only the last ten dates (FY13E $0.825, November-December 2013) saw a flat two years (-0.5%, -19pp), and the deepest drawdown within two
+years of a date was -64.6% (late-2013 dates into the 2015 collapse, outside the two-year mark for most).
+
+### Observations (hypotheses)
+
+- **The ordering held, the level did not.** CHEAP > FAIR > RICH by return (+84%, +72%, +48%) and BUY > ACCUMULATE/WATCHLIST > AVOID, but
+  RICH dates still cleared the hurdle on 93 of 108: in a rerating from a commodity producer to an infrastructure company the price ran
+  ahead of every EPS anchor. A hypothesis, not a rule: a ten-year window holding 2005-2009 multiples priced the new business against the
+  old one.
+- **The low anchors carried the RICH calls.** FY2011E at FY09's B3a $0.76 (38 dates, 1 hit) and the 2013 guides (46 dates, 10 hits) are
+  where the misses sit; the README's sensitivity already flags both (the Arkoma basis reading, 24 classes; FY2010 excluded, 24). Whether
+  the basis rule should survive a small divestiture is a question for the owner, not something these outcomes may decide.
+- **The September 2010 range** (FY10E $1.13, 22 dates, 6 hits) turned CHEAP to FAIR and RICH just before the best two years of the
+  sample (+90%).
+- **The late-2013 RICH calls** (FY13E $0.825) are the only ones the two-year returns bear out, and only at that horizon.
+
+### Tables
+
+### By class
+
+| cls | dates | 2y total return, mean | 2y excess vs SPY, mean | cleared the 2y hurdle | to the m12-m24 average price, mean | call checks hit |
+|---|---|---|---|---|---|---|
+| RICH | 108 | +48.3% | +17.8pp | 93 | +38.7% | 10/108 |
+| CHEAP | 58 | +83.6% | +49.6pp | 57 | +46.8% | 57/58 |
+| FAIR | 43 | +72.3% | +30.7pp | 42 | +48.4% | 10/43 |
+
+### By legacy tier
+
+| tier | dates | 2y total return, mean | 2y excess vs SPY, mean | cleared the 2y hurdle | to the m12-m24 average price, mean | call checks hit |
+|---|---|---|---|---|---|---|
+| BUY | 50 | +86.0% | +52.4pp | 50 | +49.9% | 44/50 |
+| ACCUMULATE | 13 | +70.6% | +39.9pp | 12 | +33.0% | 12/13 |
+| WATCHLIST | 40 | +71.6% | +30.6pp | 39 | +46.9% | 10/40 |
+| AVOID | 106 | +48.1% | +16.6pp | 91 | +39.4% | 11/106 |
+
+### By current-FY EPS
+
+| anchor | dates | 2y total return, mean | 2y excess vs SPY, mean | cleared the 2y hurdle | to the m12-m24 average price, mean | call checks hit |
+|---|---|---|---|---|---|---|
+| FY2009E $0.805 | 6 | +69.7% | +45.5pp | 6 | +38.6% | 0/6 |
+| FY2010E $1.37 | 11 | +69.7% | +46.5pp | 11 | +34.0% | 11/11 |
+| FY2010E $1.295 | 19 | +102.0% | +72.5pp | 19 | +69.5% | 19/19 |
+| FY2010E $1.13 | 22 | +90.3% | +68.0pp | 22 | +63.6% | 6/22 |
+| FY2011E $1.24 | 15 | +52.2% | +29.5pp | 15 | +30.7% | 0/15 |
+| FY2011E $0.76 | 38 | +57.9% | +14.7pp | 38 | +43.5% | 1/38 |
+| FY2012E $1.375 | 4 | +48.2% | +8.8pp | 4 | +21.6% | 4/4 |
+| FY2012E $1.35 | 5 | +38.8% | +0.9pp | 5 | +17.7% | 5/5 |
+| FY2012E $1.4 | 13 | +75.7% | +27.1pp | 12 | +26.9% | 12/13 |
+| FY2012E $1.15 | 30 | +64.5% | +19.8pp | 29 | +38.7% | 9/30 |
+| FY2013E $0.95 | 11 | +46.3% | +7.7pp | 11 | +38.8% | 0/11 |
+| FY2013E $0.73 | 12 | +65.0% | +32.5pp | 12 | +50.1% | 0/12 |
+| FY2013E $0.75 | 13 | +38.1% | +14.9pp | 8 | +39.7% | 1/13 |
+| FY2013E $0.825 | 10 | -0.5% | -19.2pp | 0 | +31.1% | 9/10 |
+
+### By year
+
+| year | dates | 2y total return, mean | 2y excess vs SPY, mean | cleared the 2y hurdle | to the m12-m24 average price, mean | call checks hit |
+|---|---|---|---|---|---|---|
+| 2010 | 52 | +90.3% | +64.6pp | 52 | +58.5% | 36/52 |
+| 2011 | 52 | +59.0% | +24.3pp | 52 | +42.8% | 0/52 |
+| 2012 | 52 | +64.8% | +20.1pp | 51 | +30.2% | 26/52 |
+| 2013 | 53 | +38.6% | +8.5pp | 37 | +40.5% | 15/53 |
+
+All 209: 2y mean +63.1% excess +29.3pp hits 77 3y mean +72.5% worst drawdown -64.6.
