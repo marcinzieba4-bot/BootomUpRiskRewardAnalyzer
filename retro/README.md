@@ -40839,7 +40839,14 @@ Controls and checks (before any outcome):
   misses in 410 tokens with `--allow SK` (the source ids' prefix).
 - **Regression:** the shared code is untouched but for the firewall tool's SYK entry and `taxonomy_eras.json`'s five terms; rebuilding
   MMM 2008-01-04 to 2008-03-28 and META 2013-01-04 changes nothing.
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): see below.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 15 cutoffs (2008-01-11, every print, vintage, guidance 8-K and dividend date of the range, and 2010-01-01: 1 to 105 dates each), 0
+  files changed and no planted text. The plants: a print with absurd sales, constant-currency and Orthopaedic Implants growth, gross
+  margin, EPS, notes and raw figures and absurd full-year actuals; a later vintage whose texts, figures, groups, window start and per-year
+  publication dates are planted; a later guide with every guided field for every guided year and the cutoff's year and the next; a later
+  dividend, listing, event and company name; prices from the cutoff multiplied by 10. Both price caches parse after the runs. As positive
+  controls, a planted print dated 2008-07-01 with its own source reaches 2008-07-03 (its text in the model) and not 2008-06-27; the same
+  print citing a source published after AS_OF stops at the builder's check that every source is public on AS_OF.
 
 Seen in the build (method behaviour, not tuned). The window holds 1998-2009 days on Stryker's own adjusted earnings, a median of 32.1x
 to 32.8x through 2008 and 30.6x at the end of 2009; the EPP floor (the median of the calendar-year lows) is 27x:
