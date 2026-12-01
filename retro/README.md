@@ -42113,7 +42113,8 @@ Judgement calls that could carry hindsight:
 - ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope on the 10-Ks' words;
 - the parts of the filings listed as not read.
 
-The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`: hypotheses, never inputs.
+The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`: hypotheses, never inputs (scored after the firewall: RICH on all 209
+dates, and every date beat SPY over two years, so no call held).
 
 ## WMB (The Williams Companies, Inc.): the fifty-fifth ticker, in staging, 2008-2009
 
