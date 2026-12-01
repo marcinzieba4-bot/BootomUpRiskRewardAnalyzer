@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  TMO  ·  Thermo Fisher Scientific Inc.  ·  $465.78  ·  RETROSPECTIVE as of 2020-12-31
+  Signal: ✕ AVOID   Ratio B: 3.30x   Adj gap: -0.52  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2020-12-31; latest print Q3 2020 (2020-10-21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Life Sciences Solutions   $     9.2  $   9.2  $  11.2      +0.0      +2.0
+    +9.4% revenues in 2019
+  Analytical Instruments    $     7.4  $   7.4  $   9.0      +0.0      +1.6
+    +1.0% revenues in 2019
+  Specialty Diagnostics     $     5.0  $   5.0  $   6.1      +0.0      +1.1
+    -0.2% revenues in 2019
+  Laboratory Products and   $    14.2  $  14.2  $  17.3      +0.0      +3.1
+    +5.6% revenues in 2019
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    35.8  $  35.8  $  43.6      +0.0      +7.8
+  FY2020E = FY19 $25.54B × (1 + 40.0%: Q4 2020 organic growth guide midpoint, applied to FY19 revenues (no currency guide)); split pro rata to 2019 revenues by business segment
+  Q3 2020 (2020-10-21): revenues $8.52B +35.9%; organic +34.0%;
+  operating margin 28.47% (+1339.0bp), pre-tax 26.43% (+1332.0bp); EPS $4.84 vs $1.88 (+157.4%), GAAP from continuing operations
+  Activity: Q3 2020 revenues +35.9%, organic +34.0% (organic +34% as the release states it (as reported; currency +1%, acquisitions +1%) (the release: 'Revenue for the quarter grew 36% to $8.52 billion in 2020, versus $6.27 billion in 2019. Organic revenue growth was 34%, currency translation increased revenue by 1% and acquisitions increased revenue by 1%. Generated $2.0 billion of COVID-19 related revenue in the quarter and returned the base business to growth.')); GAAP figures as the release reports them (diluted EPS (no discontinued operations in either quarter)), the year-ago quarter from its own column; the COVID-19 response revenue in, as published
+  FY20 guide (Q1 2020 release, 8-K of 2020-05-13, 8-K of 2020-07-06, 8-K of 2020-09-10, 8-K of 2020-12-01): revenues (no dollar figure), +22% over FY2019 as reported (organic growth; no dollar range) (the growth the release states); adjusted EPS $19.17 (excludes the amortization of acquisition-related intangible assets, which recurs): no field; no margin guide; the Q1 2020 release: 'Thermo Fisher announced on April 6, 2020, that it withdrew its 2020 annual guidance due to the evolving COVID-19 pandemic and related customer impact.'; the next quarter (Q4 2020): organic growth +40% (8-K of 2020-12-01)
+
+  FY2020E EPS check:  $35.8B × 15.9% pre-tax × (1−9.2%) ÷ 0.399B  =  $12.98  (FY2020E: the 8-K of 2020-12-01 guides adjusted EPS only ($19.17, without the recurring amortization of acquisition-related intangible assets): no field, so FY19's GAAP $9.17 stands (the rollover rule))
+  FY2022E BEAR check: $35.8B × 15.9% ÷ 0.398B  =  $13.03  (scenario $9.17)
+  FY2022E BULL check: $43.6B × 16.3% ÷ 0.398B  =  $16.26  (scenario $18.02)
+  Every 1pp of pre-tax margin ≈ $0.81 EPS ≈ $22/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic revenue growth             -14.0%   ≥-5.0%    ≥4.0%    ≥7.0%    +34.0%  ★ XBULL  ████
+  EPS growth (GAAP, continuing)      -73.0%  ≥-32.0%    ≥9.0%  ≥185.0%   +157.4%  ▲ BULL  ███░
+  Revenue growth                     -22.0%   ≥-6.0%   ≥10.0%   ≥44.0%    +35.9%  ▲ BULL  ███░
+  Op. margin chg (GAAP)             -1630.0bp  ≥-820.0bp   ≥0.0bp  ≥490.0bp  +1339.0bp  ★ XBULL  ████
+  Pre-tax margin change (GAAP)      -940.0bp  ≥-610.0bp  ≥-270.0bp  ≥1040.0bp  +1332.0bp  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.35 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $466 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.20  →  Adj composite 3.25  →  Gap -0.52  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenues +4.9% as reported (acquisitions in, as published), organic +6.0% (the FY2019 10-K: 'Aside from the effects of acquisitions/divestitures and currency translation, revenues increased $1.47 billion (6%)'); Q3 organic +34.0%, operating margin 28.47% (+1339bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 50.8x FY20E vs a 27.3x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q4 2020 organic growth guide +40% vs a 8.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY19 free cash flow $4.05B (operating cash flow $4.973B less capital spending $0.926B), dividend $0.22 a quarter, On November 8, 2019, the Board of Directors replaced the existing authorization to repurchase the company's common stock, of which $500 million was remaining, with a new authorization to repurchase up to $2.50 billion of the company's common stock. At February 26, 2020, authorization remained for $1.00 billion of future repurchases of the company's common stock.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic revenue growth              +34.0%    -14.0%  -48.0%  Instrument orders fall with capital b…
+  EPS growth (GAAP, continuing)      +157.4%    -73.0%  -230.4%  Deleverage outruns the merger synergies
+  Revenue growth                      +35.9%    -22.0%  -57.9%  Volumes and a stronger dollar both cu…
+  Op. margin chg (GAAP)             +1339.0bp  -1630.0bp  -2969.0bp  Deleverage and mix squeeze margins
+  Pre-tax margin change (GAAP)      +1332.0bp  -940.0bp  -2272.0bp  Interest and other costs add to the s…
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers life-…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$261  (model)  /  $165 (defined)
+  Bear probability (proxy model):  3.0%
+
+  KEY TRIGGER: Organic revenue growth went from +11.0% (Q2 2020) to +34.0% (Q3 2020);
+  the bear case needs EPS (+157.4% now) and sales
+  (+35.9% now) to give way as well. Four segments, instruments sold on customers' capital budgets beside
+  life-science reagents, diagnostics, consumables and services; the bear needs all to fall.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $9.17  (FY2020E: the 8-K of 2020-12-01 guides adjusted EPS only ($19.17, without the recurring amortization of acquisition-related intangible assets): no field, so FY19's GAAP $9.17 stands (the rollover rule))
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2011 16.4x, 2012 13.4x, 2013 18.5x, 2014 23.3x, 2015 24.0x, 2016 23.9x, 2017 25.2x, 2018 26.7x, 2019 23.1x, 2020 27.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $211/share
+  Current $466 vs Updated EPP $211:  +121%  ⚠ far above floor — large drawdown room
+  Bear $165 vs Updated EPP $211:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic revenue growth                      -5.0      -39.0   BASE floor (vs +34 now)
+  EPS growth (GAAP, continuing)              -32.0     -189.4   BASE floor (vs +157 now)
+  Revenue growth                              -6.0      -41.9   BASE floor (vs +36 now)
+  Op. margin chg (GAAP)                     -820.0    -2159.0   BASE floor (vs +1339 now)
+  Pre-tax margin change (GAAP)              -610.0    -1942.0   BASE floor (vs +1332 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $9.17 × (1+38.2%)² = $17.51
+  At 27x P/E (conservative):  $473/share
+  + Cumul. dividends (2yr):  +$1.81/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $473  (▲7 from $466)
+  Conservative total return:  +2% over 2yr  = +1%/yr
+
+  38.2% EPS growth is what is left once the premium multiple (50.8x)
+  mean-reverts to 27x. Breakeven at 27x needs FY2022E EPS of $17.18,
+  i.e. 36.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $250.21  –  $532.57  (at 76th pct of range)
+  Annual dividend:      $0.88/share  (yield 0.2%)
+  Realized vol (1yr):   37% annualized
+  Beta vs broad market: 0.72
+  1-sigma range (1yr):  $293  –  $639  ($466 ± 37%)
+  2-sigma range (1yr):  $119  –  $812
+  ────────────────────────────────────────────────────────────
+  Bear $165 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  A life-science tools company with a 0.7 beta: the stock is +82% off its March
+  low while Organic revenue growth went from +11.0% (Q2 2020) to +34.0% (Q3 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        9.17  18.0x  $    165     3.0%      1.2%    +1.7pp  EPS +0.0%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE       18.02  27.3x  $    492    10.4%      4.3%    +6.1pp  EPS +40.2%/yr (Q4 organic guide + margin + buyback); P/E at its 10-yr median
+  BULL       18.02  30.9x  $    557    36.2%     15.0%   +21.2pp  EPS +40.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      18.02  34.6x  $    623    50.5%     79.5%   -29.0pp  EPS +40.2%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $572  /  Market EV: $602  /  Current: $466
+  Conservative EV (2yr, ④): $473 + $1.81 divs = $475 total value
+  Downside (→ Bear $165): 64.6%   Upside (→ Bull $557): 19.6%   Ratio B 3.30x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $466 the market needs $616 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 3.25: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.30x    +121%    -0.52  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.54x    +121%    +0.67  UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    12.04x    +121%    -0.52  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.73x    +121%    -0.43  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.12x    +121%    -0.68  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.30x    +121%    -0.22  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.30x     +95%    -0.42  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.30x    +121%    +0.00  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2020 print — the next read on organic revenue growth (+34.0% now) and revenues (+35.9% now)
+  (2) Margins — operating +1339.0bp in Q3 2020 (GAAP): volume, mix, merger synergies and amortization
+  (3) The FY20 outlook — revenues as growth only (8-K of 2020-12-01); EPS guided on the adjusted basis only
+  (4) Q4 2020 organic growth guide +40% (8-K of 2020-12-01), the next quarter
+  (5) Capital return at 51x — On November 8, 2019, the Board of Directors replaced the existing authorization to repurchase the company's common stock, of which $500 million was remaining, with a new authorization to repurchase up to $2.50 billion of the company's common stock. At February 26, 2020, authorization remained for $1.00 billion of future repurchases of the company's common stock.: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $211  |  ADD below ~$418  |  TRIM above $557
+════════════════════════════════════════════════════════════════════════
+

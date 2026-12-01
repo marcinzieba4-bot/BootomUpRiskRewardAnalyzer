@@ -49,6 +49,15 @@ year's revenues (rev_growth absent: the UNH, LLY and HON rule); the guides given
 vintage's reading of the 10-K's words for the later themes (theme_note: ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope, the
 MMM wording); four segments from the FY2014 10-K (display only); the dividend stays the Q4 2012 release's $0.15 a quarter.
 
+From 2018 (retro/README.md, "TMO 2018-2021"): four more 10-K vintages (the FY2020 10-K reserves Item 6, so its three years come
+from the statement of income); a next-quarter organic revenue growth guide in a filed 8-K (2020: Items 2.02 and 7.01; q_rev_guide) is
+method r2's first BASE input until that quarter's print, ahead of the fiscal-year guide (the MMM 2018-2021 encoding), an estimate for a
+quarter just ended read as its guide; a withdrawal (withdrawn) voids the year's earlier guides and is quoted (FY2020's was never filed,
+so nothing is voided); a fiscal-year organic growth figure with no dollar range is rev_growth alone; the dividend rate from the Q1 10-Q
+that first states each ($0.17, $0.19, $0.22, $0.26); from EV's 2020-01-01 and CRYPTO's 2020-10-21 the 'why' adds the vintage's reading
+of each (ev_note, crypto_note: out of scope); the kind follows each vintage (CYCLICAL from the FY2019 10-K's new market risk factor,
+"Certain of our businesses operate in industries that may experience periodic, cyclical downturns."; label only).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open (07:32-08:14 ET).
 
@@ -85,7 +94,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "opm", "opm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows", "next_print",
               "organic_note", "note", "fy_actual"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "rev_growth", "rev_guide_usd_b", "rev_basis", "eps_adj", "adj_note",
-              "adj_only_quote"}
+              "adj_only_quote",
+              "q_rev_guide", "withdrawn"}     # (TMO 2018-2021) the next quarter's organic growth (2020), a withdrawal
 LATER_FACTORS = {}       # Yahoo's split factors after 1996: none (the 2001 spin-offs are booked as dividends)
 
 
@@ -185,7 +195,10 @@ def build(as_of, facts, raw, spx, engine, out):
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
         assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) - GUIDE_KEYS)
-        assert "eps_adj" in g and "eps_guide" not in g, (g["doc"], "an EPS guide on a GAAP basis needs its encoding first")
+        assert "eps_guide" not in g, (g["doc"], "an EPS guide on a GAAP basis needs its encoding first")
+        assert "eps_adj" in g or not ({"rev_growth", "rev_guide_usd_b"} <= set(g)), (g["doc"], "a release guide without its EPS range")
+        for qg in g.get("q_rev_guide", []):        # (TMO 2018-2021) a quarter's organic growth range
+            assert set(qg) == {"quarter", "pct", "basis"} and qg["pct"][0] <= qg["pct"][1], (g["doc"], qg)
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     for d in [d for d in facts["dividends"] if d["published"] <= as_of]:   # (TMO 2010-2013) each rate from the filing that first states it
         assert set(d) == {"published", "source", "quarterly", "annual", "quote"} and d["annual"] == round(d["quarterly"] * 4, 2), d
@@ -247,6 +260,9 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year: the latest guide that states each field (the WMT rule) ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    wd = [g for g in guides if "withdrawn" in g]      # (TMO 2018-2021) a withdrawal voids the year's earlier guides (the MMM rule)
+    if wd:
+        guides = [g for g in guides if g["published"] >= wd[-1]["published"]]
     gr = next((g for g in reversed(guides) if "rev_growth" in g or "rev_guide_usd_b" in g), None)
     stated = "as the release states it" if gr is None or "rev_growth" in gr else "as growth on the last full year"
     if gr and "rev_growth" not in gr:   # (TMO 2014-2017) a dollar range with no stated growth: growth on the last full year's revenues
@@ -255,14 +271,28 @@ def build(as_of, facts, raw, spx, engine, out):
                            f"last full year, the UNH, LLY and HON rule)"}
     ga = next((g for g in reversed(guides) if "eps_adj" in g), None)
     eps_now = eps_hist[last_fy]            # every EPS guide is adjusted only: the last full year's GAAP EPS stands (the rollover rule)
-    eps_label = (f"{fy_e}: the {ga['doc']} guides adjusted EPS only (${money(ga['eps_adj'][0])}-{money(ga['eps_adj'][1])}, without "
+    _rng = lambda v: f"${money(v[0])}" if v[0] == v[1] else f"${money(v[0])}-{money(v[1])}"   # (TMO 2018-2021) a point
+    eps_label = (f"{fy_e}: the {ga['doc']} guides adjusted EPS only ({_rng(ga['eps_adj'])}, without "
                  f"the recurring amortization of acquisition-related intangible assets): no field, so FY{last_fy % 100:02d}'s GAAP "
                  f"${money(eps_now)} stands (the rollover rule)" if ga else
+                 f"{fy_e}: the {wd[-1]['doc']} withdrew the year's guidance ('{wd[-1]['withdrawn']}'); no EPS guide, "
+                 f"FY{last_fy % 100:02d}'s GAAP ${money(eps_now)} stands (the rollover rule)" if wd else
                  f"{fy_e}: no guide yet, FY{last_fy % 100:02d}'s GAAP ${money(eps_now)} stands")
-    if gr:                                             # the fiscal-year revenue guide, as the growth the release states with it
+    _usd = lambda g: ("" if "rev_guide_usd_b" not in g else       # (TMO 2018-2021) a point, or no dollar figure (organic growth only)
+                      f"${g['rev_guide_usd_b'][0]:g}B" if g["rev_guide_usd_b"][0] == g["rev_guide_usd_b"][1] else
+                      f"${g['rev_guide_usd_b'][0]:g}-{g['rev_guide_usd_b'][1]:g}B")
+    nq = f"Q{latest['q'] % 4 + 1} {latest['fy'] + (1 if latest['q'] == 4 else 0)}"
+    gnq = next(((g, qg) for g in reversed([g for g in facts["guides"] if g["published"] <= as_of])
+                for qg in reversed(g.get("q_rev_guide", [])) if qg["quarter"] == nq), None)
+    if gnq:                                            # (TMO 2018-2021) the next quarter's organic growth range in a filed 8-K: method
+        g_q, qg = gnq                                  # r2's first BASE input, ahead of the fiscal-year guide (the MMM 2018-2021 rule)
+        fwd = list(qg["pct"])
+        fwd_kind = f"{nq} organic revenue growth guide {pct_range(*fwd)} ({g_q['doc']}; {qg['basis']}; the next quarter)"
+        fwd_label, fwd_short, fwd_period = f"{nq} organic growth guide", f"{nq[:2]} organic guide", nq
+        fy_rev_label = f"{nq} organic growth guide midpoint, applied to {h['fy_label']} revenues (no currency guide)"
+    elif gr:                                           # the fiscal-year revenue guide, as the growth the release states with it
         fwd = list(gr["rev_growth"])
-        d_lo, d_hi = gr["rev_guide_usd_b"]
-        fwd_kind = (f"{fy_now} revenue guide ${d_lo:g}-{d_hi:g}B ({gr['doc']}), {pct_range(*fwd)} {stated} "
+        fwd_kind = (f"{fy_now} revenue guide {_usd(gr) or 'in growth only'} ({gr['doc']}), {pct_range(*fwd)} {stated} "
                     f"(against {gr['rev_basis']}; no next-quarter guide)")
         fwd_label, fwd_short, fwd_period = f"{fy_now} revenue guide", f"{fy_now} revenue guide", fy_now
         fy_rev_label = f"{fy_now} revenue guide's {'stated' if stated.startswith('as the release') else 'derived'} growth, applied to {h['fy_label']} revenues (no currency guide)"
@@ -275,9 +305,11 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
     if guides:
-        bits = ([f"revenues ${gr['rev_guide_usd_b'][0]:g}-{gr['rev_guide_usd_b'][1]:g}B, {pct_range(*gr['rev_growth'])} over "
+        bits = ([f"revenues {_usd(gr) or '(no dollar figure)'}, {pct_range(*gr['rev_growth'])} over "
                  f"{gr['rev_basis']}{' (the growth the release states)' if stated.startswith('as the release') else ''}"] if gr else ["no revenue guide in numbers"]) + \
-               ([ga["adj_note"]] if ga else []) + ["no margin guide"]
+               ([ga["adj_note"]] if ga else []) + ["no margin guide"] + \
+               ([f"the {wd[-1]['doc']}: '{wd[-1]['withdrawn']}'"] if wd else []) + \
+               ([f"the next quarter ({nq}): organic growth {pct_range(*gnq[1]['pct'])} ({gnq[0]['doc']})"] if gnq else [])
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
         guide_text = f"{fy_now}: no guide yet"
@@ -326,7 +358,9 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
         (as_of, "a live theme needs its scope reading for TMO first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers life-science tools"
@@ -344,16 +378,23 @@ def build(as_of, facts, raw, spx, engine, out):
         why += f"; {h['theme_note']}"
         theme_summary = ("no theme in the registry is live for a life-science tools company on this date ("
                          + ", ".join(k for _, k, _ in live) + " are scoped to other industries)")
+    if len(live) > 5:   # (TMO 2018-2021) from EV's 2020-01-01 and CRYPTO's 2020-10-21: the vintage's reading of each
+        why += f"; {h['ev_note']}"
+    if len(live) > 6:
+        why += f"; {h['crypto_note']}"
     if len(h["groups"]) == 4:   # (TMO 2014-2017) four segments from the FY2014 10-K
         key_tail = ("Four segments, instruments sold on customers' capital budgets beside\n"
                     "  life-science reagents, diagnostics, consumables and services; the bear needs all to fall.")
     if len(h["groups"]) == 3:   # (TMO 2010-2013) three segments from the FY2011 10-K
         key_tail = ("Three segments, instruments sold on customers' capital budgets beside\n"
                     "  diagnostics, consumables and services; the bear needs all to fall.")
-    kind, pit_risk = "DURABLE", 2
-    cat3 = (f"(3) The {fy_now} outlook — revenues ${gr['rev_guide_usd_b'][0]:g}-{gr['rev_guide_usd_b'][1]:g}B ({gr['doc']}); EPS "
-            "guided on the adjusted basis only" if gr else f"(3) The {fy_now} outlook — none yet")
-    cat4 = (f"(4) {fy_now} revenue growth {pct_range(*gr['rev_growth'])} {'as stated' if stated.startswith('as the release') else 'derived'} ({gr['doc']}, against {gr['rev_basis']})" if gr else
+    kind, pit_risk = h.get("kind", "DURABLE"), 2   # (TMO 2018-2021) the vintage's own words: CYCLICAL from the FY2019 10-K
+    assert kind in ("DURABLE", "CYCLICAL") and (kind == "DURABLE" or h["published"] >= "2020-02-26"), (as_of, kind)
+    cat3 = (f"(3) The {fy_now} outlook — revenues {_usd(gr) or 'as growth only'} ({gr['doc']}); EPS "
+            "guided on the adjusted basis only" if gr else
+            f"(3) The {fy_now} outlook — withdrawn ({wd[-1]['doc']})" if wd else f"(3) The {fy_now} outlook — none yet")
+    cat4 = (f"(4) {nq} organic growth guide {pct_range(*gnq[1]['pct'])} ({gnq[0]['doc']}), the next quarter" if gnq else
+            f"(4) {fy_now} revenue growth {pct_range(*gr['rev_growth'])} {'as stated' if stated.startswith('as the release') else 'derived'} ({gr['doc']}, against {gr['rev_basis']})" if gr else
             f"(4) A {fy_now} revenue guide in numbers — none yet")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
