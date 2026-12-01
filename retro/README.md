@@ -43114,7 +43114,10 @@ Controls and checks (before any outcome):
   every 2022-2026 model for a calendar year after its own date finds only the FY+2 horizon label (`FY_H`), as in every earlier batch.
 - **Regression:** the 732 SYK models of 2008-2021 rebuild byte-identical with the extended sheet and builder; the shared code is untouched
   but for `firewall.py`'s SYK plants (the GENAI and GLP1 words and quotes, the acquisition quote) and the anachronism term.
-- **Firewall** (run after this section is committed and pushed; result to follow)
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 11 cutoffs (the Q4 2021 print, the FY2021 10-K, the Q4 2022 to Q4 2025 prints, the FY2024 and FY2025 10-Ks, the Q1 2026 print after
+  the cybersecurity incident, the Q3 2026 print and 2026-11-28: 735 to 988 dates each), 0 files changed and no planted text, the new
+  fields (the GENAI and GLP1 words and quotes, `acq_quote`, `acq_note`) planted among the rest. Every price cache parses after the runs.
 
 Seen in the build (method behaviour, not tuned). The ten-year window holds 2012-2026 days less FY2014's (to the FY2024 10-K) and FY2017's;
 its median rises from 25.5-28.2x in 2022 to 28.7-36.7x in 2023, 34.4-37.0x in 2024, 35.5-39.0x in 2025 and 39.0-40.2x in 2026 (the
