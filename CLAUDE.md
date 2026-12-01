@@ -1448,7 +1448,7 @@ touching either directory.
   (label only); The Binding Site joins the anachronism list; RICH 176, CHEAP 25 (2021-02-02 to 2021-07-23), FAIR 8 of 209 dates; the
   adjusted EPS guides move 116 classes, FY2020 excluded 30, the no-guide weeks at 0% 26; built in a new session without opening the
   2008-2017 outcomes or findings (retro/README.md, "TMO 2018-2021").
-  AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2017-12-29 so far),
+  AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the LLY machinery
   (`build_amgn.py`, `amgn_engine.py.tmpl`, `retro/generators/amgn/`); prices as traded (Yahoo's 1999 splits precede every window); EPS is
   GAAP diluted (the company's adjusted EPS also removes stock option expense and the amortization of acquired intangibles, ENBREL's
@@ -1490,6 +1490,20 @@ touching either directory.
   first-draft forward reference (the "non-GAAP" label dated "from 2016" in the FY2013-FY2014 notes) was caught by `forward_refs.py` and
   fixed before `retro_tool run`; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "AMGN
   2014-2017").
+  From 2018 (a full-data batch, `gen_amgn_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209
+  dates, 2018-01-05 to 2021-12-31, none refused; the FY2017-FY2020 10-Ks are four more vintages (the 10-K/A of 2020-02-13 adds only the
+  auditor's signature: no vintage; no year restated); FY2017 ($2.69) is excluded as distorted by the 2017 Tax Act's $6.1 billion net
+  charge against its $1,979 million net income (the AAPL FY2002 test; no figure excluding only it), as the latest year from the Q4 2017
+  print and then a gap ("10-yr ex-FY17"); FY18 $12.62, FY19 $12.88, FY20 $12.31 GAAP (the non-GAAP figures still remove the recurring
+  amortization of acquired intangibles; each guide now says so, `adj_why`); the GAAP EPS ranges' midpoints and the dollar total revenue
+  ranges as before, the Q3 2019 guide without the pending Otezla acquisition and the closing 8-K of 2019-11-21 a guide of its own (Otezla
+  in from the close, as published), the 8-K of 2021-03-04's reaffirmation adding nothing; dividends $1.32, $1.45, $1.60 from the Q4
+  releases and $1.76 from the FY2020 10-K (the Q4 2020 release's "increased to" states no declaration); EV and CRYPTO out of scope, no
+  10-K naming electric vehicles or crypto, and the FY2019-FY2020 10-Ks' one cloud sentence (Amgen's own IT) quoted (`cloud_quote`, text
+  only); every release after the close; RICH 208, FAIR 1 of 209 dates; the non-GAAP guides move 109 classes, the signals at XBULL 100, a
+  five-year window 26, FY2017 kept at GAAP 1 class and 91 tiers; a first-draft text leak ("the 2017 Tax Act", the 10-K's later name, in
+  the Q4 2017 print's note) was caught by `selftext.py` and fixed before `retro_tool run`; built in a new session without opening the
+  2008-2017 outcomes or findings (retro/README.md, "AMGN 2018-2021").
   SYK (Stryker Corporation, NYSE: SYK, CIK 310764), the fifty-third ticker, sits in `staging/retrospective/SYK` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the MMM machinery (`build_syk.py`,
   `syk_engine.py.tmpl`, `retro/generators/syk/`); Yahoo's two-for-one splits of 2000-05-15 and 2004-05-17 are the `splits` records
