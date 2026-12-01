@@ -2927,6 +2927,24 @@
     "first_seen": "2026-10-22",
     "approx": true,
     "note": "the agreement with Mark Zuckerberg on the Class C stock dividend (META 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the 8-K 0001628280-26-066700 with the Q3 2026 release (accepted 2026-10-21 16:03 ET, after the close); no model of any ticker contains the phrase"
+   },
+   {
+    "term": "mRNA-1273",
+    "first_seen": "2020-02-26",
+    "approx": true,
+    "note": "Moderna's COVID-19 vaccine candidate (MRNA); first in the Moderna filings downloaded for \"MRNA\" (2018-11 to 2021-12): the Q4 2019 release, 8-K 0001193125-20-049112, accepted 2020-02-26 07:13 ET (before the open); other issuers' filings not searched; no model of any ticker contains it"
+   },
+   {
+    "term": "Moderna COVID-19 Vaccine",
+    "first_seen": "2020-12-21",
+    "approx": true,
+    "note": "the product name of Moderna's authorized vaccine (MRNA); first in the Moderna filings downloaded for \"MRNA\" (2018-11 to 2021-12): the 8-K 0001193125-20-322279, accepted 2020-12-21 07:03 ET (before the open); other issuers' filings not searched; no model of any ticker contains it"
+   },
+   {
+    "term": "Spikevax",
+    "first_seen": "2021-08-05",
+    "approx": true,
+    "note": "the brand name of Moderna's COVID-19 vaccine (MRNA); first in the Moderna filings downloaded for \"MRNA\" (2018-11 to 2021-12): the Q2 2021 release, 8-K 0001193125-21-236922, accepted 2021-08-05 06:42 ET (before the open); other issuers' filings not searched; no model of any ticker contains it"
    }
   ]
  }
