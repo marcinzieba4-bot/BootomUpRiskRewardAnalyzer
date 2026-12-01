@@ -1358,5 +1358,25 @@ touching either directory.
   of scope on each 10-K's words (`theme_text`, the JPM 2022-2026 reading); no anachronism added; the last date is 2026-11-27; RICH 181,
   CHEAP 54, FAIR 21 of 256 dates (BEAR FY21 to FY22, -36.6%/yr, from the Q4 2022 print); FY2020 kept at GAAP moves 36 classes, the
   signals at BEAR 46; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "WFC 2022-2026").
+  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the OKE machinery (`build_wmb.py`,
+  `wmb_engine.py.tmpl`, `retro/generators/wmb/`) with WM's Q4 full-year extension (`fy_actual`: every release is before the open and a
+  weekly date falls between each Q4 release and its 10-K); prices as traded (Yahoo's 2012-01-03 WPX Energy factor follows every date and is
+  undone, the builder refusing dates from it; the 2001 Williams Communications factor precedes the window); Williams Partners (WPZ) and
+  Williams Pipeline Partners (WMZ) are never priced, their consolidation in as published. EPS is diluted EPS from continuing operations at
+  the company's recurring EPS where a filing on the vintage's basis prints it (B2 the power business discontinued, B3 the Venezuela
+  operations too; the ACN rule), GAAP otherwise; the figures 'after mark-to-market adjustments' also remove recurring derivative marks and
+  are never used (the NEE and PEP 2008 core rule); FY2003 is a loss and FY2004 fails the AAPL FY2002 test on its latest filing ($168.3M of
+  listed items after tax against $148.6M; its $0.49 recurring figure is on an earlier basis), so the history and the P/E window start with
+  FY2005 (2005 $0.79, 2006 $0.89, 2007 $1.44, 2008 $2.23; on B3 from the 8-K of 2009-08-27, $0.75, $0.55, $1.37, $2.18); five vintages (the
+  recast 8-Ks of 2007-10-12, 2009-05-28 and 2009-08-27 each a vintage of its own); current-FY EPS is the midpoint of the latest 'Recurring
+  EPS' range on the vintage's basis (the guidance 8-Ks of 2008-06-25, FY2008 $2.31-2.81 and FY2009 $2.08-2.93, and 2009-09-10, FY2009
+  $0.73-0.88), else the last full year's, the releases' after-MTM ranges shown only; no revenue or margin guide, so BASE is the latest
+  quarter's revenue growth plus the buyback; signals Midstream and E&P segment profit (the FY2006 10-K's two largest), revenue and two
+  margins under rule T over 1997-2006; dividends from each release's statement row; DURABLE (no 10-K uses the word cyclical), no live
+  theme; WPX Energy, Constitution Pipeline, Ohio Valley Midstream, Access Midstream, Atlantic Sunrise and Northeast Supply Enhancement join
+  the anachronism list; the root `wmb_signal_model.py` and any WMB profile in `data/business_profiles.json`, `scripts/quality_classify.py`
+  and `reports/*.json` are 2026 analyses, never inputs; CHEAP 81, RICH 23, FAIR 1 of 105 dates (RICH on the 7 FY07E and 16 of the 17
+  FY09E $0.805 dates); the after-MTM ranges as guides move 36 classes, FY2004 kept at GAAP 24 (retro/README.md, "WMB").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
