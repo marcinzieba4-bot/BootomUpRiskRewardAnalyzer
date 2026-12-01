@@ -1,0 +1,334 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WMB",
+ "company": "The Williams Companies, Inc.",
+ "as_of": "2026-10-09",
+ "price_date": "2026-10-09",
+ "price": 72.67,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); natural gas production, midstream and pipeline signals with Williams' rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Williams is an energy company committed to being the leader in providing infrastructure that safely delivers natural gas products to reliably fuel the clean energy economy.' 'Prices for natural gas, NGLs, oil, LNG, and other commodities are volatile, and this volatility has and could continue to adversely affect Williams’ financial condition, results of operations, cash flows, access to capital, and ability to maintain or grow its business.' (the FY2025 10-K's own words; no Williams 10-K of FY2006-FY2025 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a natural gas pipeline and midstream company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names gas transmission, gathering, processing or olefins, and no Williams 10-K names cloud computing), so the watch list is empty; ENERGY_TRANSITION's reserves and refining are out of scope: Williams holds no reserves of its own and refines nothing, the reserves its systems connect being its producers' ('Williams, Transco, and NWP do not obtain independent evaluations of natural gas reserves, and thus, do not have independent estimates of total reserves dedicated to, or the anticipated life of reserves connected to, Williams’, Transco’s, and NWP’s systems and processing facilities.'); its greenhouse gas risk factor: 'Williams’, Transco’s, and NWP’s operations are subject to environmental laws and regulations, including laws and regulations relating to climate change and greenhouse gas emissions, which may expose them to significant costs, liabilities, and expenditures that could exceed expectations.' (text only); EV's fuel retail and CRYPTO's payments, banks and exchanges name no gas pipeline or midstream business, and no 10-K of FY2017-FY2025 uses the words e-commerce, streaming, electric vehicle, electrification, crypto, bitcoin, blockchain or digital currency (text only); GENAI's software, services, information and education seats and GLP1's snacks, beverages and devices name no gas pipeline or midstream business, and no 10-K of FY2021-FY2025 uses the words generative, GLP-1 or obesity; 'Williams regularly faces cybersecurity and other security threats to its information technology infrastructure, including risks that may be enhanced through the use of artificial intelligence, which could include threats to operational industrial control systems and safety systems that'; 'He has extensive expertise in digital transformation, cloud strategies, enterprise artificial intelligence initiatives, and cybersecurity, as well as managing large-scale system implementations and integrations.'; 'Williams is investing in construction projects to support the power demands created by new data center and industrial development in power grid-constrained markets, including agreements with a large, investment-grade company to provide onsite natural gas and power generation infrastructure.' (an officer's biography, a cybersecurity risk and the power demand of Williams' customers: Williams as a supplier, not a substitute) (text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Williams is an energy company committed to being the leader in providing infrastructure that safely delivers natural gas products to reliably fuel the clean energy economy.' 'Prices for natural gas, NGLs, oil, LNG, and other commodities are volatile, and this volatility has and could continue to adversely affect Williams’ financial condition, results of operations, cash flows, access to capital, and ability to maintain or grow its business.' (the FY2025 10-K's own words; no Williams 10-K of FY2006-FY2025 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a natural gas pipeline and midstream company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names gas transmission, gathering, processing or olefins, and no Williams 10-K names cloud computing), so the watch list is empty; ENERGY_TRANSITION's reserves and refining are out of scope: Williams holds no reserves of its own and refines nothing, the reserves its systems connect being its producers' ('Williams, Transco, and NWP do not obtain independent evaluations of natural gas reserves, and thus, do not have independent estimates of total reserves dedicated to, or the anticipated life of reserves connected to, Williams’, Transco’s, and NWP’s systems and processing facilities.'); its greenhouse gas risk factor: 'Williams’, Transco’s, and NWP’s operations are subject to environmental laws and regulations, including laws and regulations relating to climate change and greenhouse gas emissions, which may expose them to significant costs, liabilities, and expenditures that could exceed expectations.' (text only); EV's fuel retail and CRYPTO's payments, banks and exchanges name no gas pipeline or midstream business, and no 10-K of FY2017-FY2025 uses the words e-commerce, streaming, electric vehicle, electrification, crypto, bitcoin, blockchain or digital currency (text only); GENAI's software, services, information and education seats and GLP1's snacks, beverages and devices name no gas pipeline or midstream business, and no 10-K of FY2021-FY2025 uses the words generative, GLP-1 or obesity; 'Williams regularly faces cybersecurity and other security threats to its information technology infrastructure, including risks that may be enhanced through the use of artificial intelligence, which could include threats to operational industrial control systems and safety systems that'; 'He has extensive expertise in digital transformation, cloud strategies, enterprise artificial intelligence initiatives, and cybersecurity, as well as managing large-scale system implementations and integrations.'; 'Williams is investing in construction projects to support the power demands created by new data center and industrial development in power grid-constrained markets, including agreements with a large, investment-grade company to provide onsite natural gas and power generation infrastructure.' (an officer's biography, a cybersecurity risk and the power demand of Williams' customers: Williams as a supplier, not a substitute) (text only). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.40x; +41% to EPP floor; model-vs-market gap -0.42; conservative 2yr -16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.4,
+  "ratio_b_fmt": "1.40x",
+  "epp": 51.7,
+  "epp_gap_pct": 40.6,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.3,
+  "sca": 0.12,
+  "adj_composite": 2.32,
+  "market_composite": 2.74,
+  "adj_gap": -0.42,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -15.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.35,
+    "pe": 16.9,
+    "price": 40,
+    "desc": "EPS +0.0%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.57,
+    "pe": 23.8,
+    "price": 61,
+    "desc": "EPS +4.5%/yr (Q2 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.1,
+    "pe": 31.0,
+    "price": 96,
+    "desc": "EPS +14.9%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.89,
+    "pe": 45.4,
+    "price": 177,
+    "desc": "EPS +28.6%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.43,
+   "epp_gap_pct": 40.6,
+   "adj_gap": 0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 26.82,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.2,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -0.34,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.66,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -0.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 23.7,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.4,
+   "epp_gap_pct": 40.6,
+   "adj_gap": -0.2,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "WMB (retrospective, 2026-10-09) ◐ WATCHLIST — Ratio B 1.40x (45.0% downside to Bear $40 / +32.1% upside to Bull $96) | Adj composite 2.32 vs market 2.74: gap -0.42 [MODESTLY OVERVALUED] | +41% above the EPP floor $52 (22x FY26E $2.35) | Conservative 2-yr case: -15.9% total (-7.9%/yr) | At 30.9x FY26E the 15% hurdle price $96 sits above the BULL case; Midstream segment profit n/r and E&P segment profit n/r in Q2 2026, forward revenues +9.8% (no FY26 revenue guide in numbers, Q2 2026 revenues as reported); no theme in the registry is live for a gas pipeline, midstream and olefins company on this date (CLOUD and OFFSHORE are scoped to IT, ECOMMERCE to retail, STREAMING to TV, ENERGY_TRANSITION to reserves and refining, EV to vehicles and fuel retail, CRYPTO to payments, banks and exchanges, GENAI to software, services, information and education, GLP1 to snacks, beverages and devices).",
+ "sources": [
+  {
+   "id": "WB123",
+   "published": "2026-02-24",
+   "filed": "accepted 2026-02-24 14:11 ET, during the session",
+   "title": "Williams FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000006/0000107263-26-000006.txt",
+   "supports": "history vintage FY2025; the 'why'"
+  },
+  {
+   "id": "WB122",
+   "published": "2026-02-10",
+   "filed": "accepted 2026-02-10 08:08 ET, before the open",
+   "title": "Williams Q4 2025 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000003/0000107263-26-000003.txt",
+   "supports": "Q4 2025: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares"
+  },
+  {
+   "id": "WB118",
+   "published": "2025-02-26",
+   "filed": "accepted 2025-02-25 17:07 ET, after the close: counts from 2025-02-26",
+   "title": "Williams FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000031/0000107263-25-000031.txt",
+   "supports": "history vintage FY2024; the 'why'"
+  },
+  {
+   "id": "WB117",
+   "published": "2025-02-13",
+   "filed": "accepted 2025-02-12 16:28 ET, after the close: counts from 2025-02-13",
+   "title": "Williams Q4 2024 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726325000005/0000107263-25-000005.txt",
+   "supports": "Q4 2024: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares"
+  },
+  {
+   "id": "WB113",
+   "published": "2024-02-22",
+   "filed": "accepted 2024-02-21 16:07 ET, after the close: counts from 2024-02-22",
+   "title": "Williams FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726324000019/0000107263-24-000019.txt",
+   "supports": "history vintage FY2023; the 'why'"
+  },
+  {
+   "id": "WB112",
+   "published": "2024-02-14",
+   "filed": "accepted 2024-02-14 07:08 ET, before the open",
+   "title": "Williams Q4 2023 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726324000015/0000107263-24-000015.txt",
+   "supports": "Q4 2023: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares"
+  },
+  {
+   "id": "WB108",
+   "published": "2023-02-27",
+   "filed": "accepted 2023-02-27 08:24 ET, before the open",
+   "title": "Williams FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726323000007/0000107263-23-000007.txt",
+   "supports": "history vintage FY2022; the 'why'"
+  },
+  {
+   "id": "WB107",
+   "published": "2023-02-21",
+   "filed": "accepted 2023-02-21 06:02 ET, before the open",
+   "title": "Williams Q4 2022 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726323000003/0000107263-23-000003.txt",
+   "supports": "Q4 2022: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares"
+  },
+  {
+   "id": "WB104",
+   "published": "2022-05-03",
+   "filed": "accepted 2022-05-02 19:24 ET, after the close: counts from 2022-05-03",
+   "title": "Williams 8-K: Items 7, 7A and 8 of the FY2021 10-K recast for the segment change (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726322000016/0000107263-22-000016.txt",
+   "supports": "history vintage FY2021 (recast for the segment change)"
+  },
+  {
+   "id": "WB101",
+   "published": "2022-02-22",
+   "filed": "accepted 2022-02-22 06:03 ET, before the open",
+   "title": "Williams Q4 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726322000004/0000107263-22-000004.txt",
+   "supports": "Q4 2021: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares"
+  },
+  {
+   "id": "WB97",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-24 16:03 ET, after the close: counts from 2021-02-25",
+   "title": "Williams FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726321000006/0000107263-21-000006.txt",
+   "supports": "history vintage FY2020; the 'why'"
+  },
+  {
+   "id": "WB96",
+   "published": "2021-02-23",
+   "filed": "accepted 2021-02-22 16:21 ET, after the close: counts from 2021-02-23",
+   "title": "Williams Q4 2020 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726321000004/0000107263-21-000004.txt",
+   "supports": "Q4 2020: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares"
+  },
+  {
+   "id": "WB93",
+   "published": "2020-05-05",
+   "filed": "accepted 2020-05-04 17:02 ET, after the close: counts from 2020-05-05",
+   "title": "Williams 8-K: Items 6, 7, 7A and 8 of the FY2019 10-K recast for the segment change (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726320000018/0000107263-20-000018.txt",
+   "supports": "history vintage FY2019 (recast for the segment change)"
+  },
+  {
+   "id": "WB90",
+   "published": "2020-02-20",
+   "filed": "accepted 2020-02-19 16:30 ET, after the close: counts from 2020-02-20",
+   "title": "Williams Q4 2019 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726320000002/0000107263-20-000002.txt",
+   "supports": "Q4 2019: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares"
+  },
+  {
+   "id": "WB86",
+   "published": "2019-02-21",
+   "filed": "accepted 2019-02-21 08:42 ET, before the open",
+   "title": "Williams FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726319000007/0000107263-19-000007.txt",
+   "supports": "history vintage FY2018; the 'why'"
+  },
+  {
+   "id": "WB85",
+   "published": "2019-02-14",
+   "filed": "accepted 2019-02-13 16:58 ET, after the close: counts from 2019-02-14",
+   "title": "Williams Q4 2018 results (8-K exhibit 99.1 and the analyst package, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726319000003/0000107263-19-000003.txt",
+   "supports": "Q4 2018: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB79",
+   "published": "2018-02-15",
+   "filed": "accepted 2018-02-14 17:30 ET, after the close: counts from 2018-02-15",
+   "title": "Williams Q4 2017 results (8-K exhibit 99.1 and the analyst package, exhibit 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726318000003/0000107263-18-000003.txt",
+   "supports": "Q4 2017: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB124",
+   "published": "2026-05-05",
+   "filed": "accepted 2026-05-04 16:18 ET, after the close: counts from 2026-05-05",
+   "title": "Williams Q1 2026 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000015/0000107263-26-000015.txt",
+   "supports": "Q1 2026: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares"
+  },
+  {
+   "id": "WB125",
+   "published": "2026-08-04",
+   "filed": "accepted 2026-08-03 16:18 ET, after the close: counts from 2026-08-04",
+   "title": "Williams Q2 2026 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726326000024/0000107263-26-000024.txt",
+   "supports": "Q2 2026: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares"
+  },
+  {
+   "id": "WB17",
+   "published": "2007-08-02",
+   "filed": "accepted 2007-08-02 07:45 ET, before the open",
+   "title": "Williams Q2 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095013407016560/0000950134-07-016560.txt",
+   "supports": "Q2 2007: revenues, operating income, income from continuing operations before income taxes, the Exploration & Production and Midstream Gas & Liquids segment profit, recurring and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB43",
+   "published": "2011-12-01",
+   "filed": "accepted 2011-12-01 15:21 ET, during the session",
+   "title": "Williams 8-K: the spin-off of WPX Energy, Inc. approved, with its distribution ratio, record date and distribution date (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312511327408/0001193125-11-327408.txt",
+   "supports": "the distribution of WPX Energy common stock (one share for every three Williams shares)"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-10-09",
+   "title": "Yahoo Finance daily prices, The Williams Companies, Inc. common stock (NYSE: WMB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WMB/history",
+   "supports": "close $72.67 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2016-10-10 (days before 2012-01-03 as traded, with WPX Energy)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

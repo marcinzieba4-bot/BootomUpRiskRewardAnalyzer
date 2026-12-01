@@ -65,6 +65,12 @@ Williams 10-K of FY2017-FY2020 uses their words, so both are out of scope (the v
 stays empty. No other rule changes: the releases' new layouts are read by the generator (gen_wmb_1821.py), and Williams Partners'
 merger into Williams (2018-08-10) is in the figures as published.
 
+From 2022 (retro/README.md, "WMB 2022-2026"): GENAI (2022-11-30) and GLP1 (2023-08-08) name no gas pipeline or midstream business and no
+Williams 10-K of FY2021-FY2025 uses the words generative, GLP-1 or obesity; the FY2024 and FY2025 10-Ks' only AI and cloud sentences (an
+officer's biography, a cybersecurity risk) and their data center words (customers' power demand) are quoted (the vintage's 'genai_words'
+and 'ai_words', text only); the watch list stays empty. No other rule changes: the Q4 releases before the open (all but Q4 2024's) date
+their own day, and the acquisitions of the range are in the figures as published.
+
 Output goes to staging/retrospective/WMB until the series is added to the archive (--out archive/retrospective/WMB).
 
 Usage
@@ -380,7 +386,9 @@ def build(as_of, facts, raw, spx, engine, out):
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],      # (WMB 2018-2021)
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],  # (WMB 2022-2026)
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]), \
         (as_of, "a live theme needs its scope reading for WMB first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers natural gas"
@@ -418,11 +426,25 @@ def build(as_of, facts, raw, spx, engine, out):
             assert "absent_words" in tq, (as_of, "the vintage's reading of the EV and CRYPTO words")
             why += (f"; EV's fuel retail and CRYPTO's payments, banks and exchanges name no gas pipeline or midstream business, and "
                     f"{tq['absent_words']} (text only)")
+        if "GENAI" in keys:   # (WMB 2022-2026) GENAI's scope (software seats, IT services, BPO hours, information, search, education)
+            # and GLP1's (snacks, beverages, medical devices) name no gas pipeline or midstream business; each 10-K's words are read and
+            # quoted (the generator asserts: no 'generative', 'GLP-1' or 'obesity' in any FY2021-FY2025 10-K; from the FY2024 10-K its only
+            # 'cloud', 'AI' and 'artificial intelligence' sentences and its data center words, which name Williams' customers' power
+            # demand, the side that supplies AI infrastructure rather than the side AI substitutes); text only
+            assert "genai_words" in tq, (as_of, "the vintage's reading of the GENAI and GLP1 words")
+            why += (f"; GENAI's software, services, information and education seats" + (" and GLP1's snacks, beverages and devices"
+                                                                                       if "GLP1" in keys else "")
+                    + f" name no gas pipeline or midstream business, and {tq['genai_words']}"
+                    + ("".join(f"; '{x}'" for x in tq.get("ai_words", [])) + " (an officer's biography, a cybersecurity risk and the "
+                       "power demand of Williams' customers: Williams as a supplier, not a substitute)" if tq.get("ai_words") else "")
+                    + " (text only)")
         theme_summary = ("no theme in the registry is live for a gas pipeline, midstream and olefins company on this date (CLOUD and "
                          "OFFSHORE are scoped to IT, ECOMMERCE to retail" + (", STREAMING to TV" if "STREAMING" in keys else "")
                          + (", ENERGY_TRANSITION to reserves and refining" if "ENERGY_TRANSITION" in keys else "")
                          + (", EV to vehicles and fuel retail" if "EV" in keys else "")
-                         + (", CRYPTO to payments, banks and exchanges" if "CRYPTO" in keys else "") + ")")
+                         + (", CRYPTO to payments, banks and exchanges" if "CRYPTO" in keys else "")
+                         + (", GENAI to software, services, information and education" if "GENAI" in keys else "")
+                         + (", GLP1 to snacks, beverages and devices" if "GLP1" in keys else "") + ")")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — {'recurring' if eg.get('label', 'Recurring EPS') == 'Recurring EPS' else 'adjusted'} EPS "
             f"${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
