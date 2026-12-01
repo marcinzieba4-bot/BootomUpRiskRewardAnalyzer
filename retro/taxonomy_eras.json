@@ -3074,6 +3074,36 @@
     "term": "Pavblu",
     "first_seen": "2024-10-31",
     "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0000318154-24-000042, accepted 2024-10-30 16:06 ET (after the close: counts from 2024-10-31); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Stryker Neurovascular",
+    "first_seen": "2010-11-01",
+    "approx": true,
+    "note": "Stryker's neurovascular division, from the Boston Scientific Neurovascular acquisition (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2010-11-01; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Mako SmartRobotics",
+    "first_seen": "2019-11-06",
+    "approx": true,
+    "note": "Stryker's robotic-arm platform name (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2019-11-06; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Wright Medical Group N.V.",
+    "first_seen": "2019-11-04",
+    "approx": true,
+    "note": "acquired by Stryker in 2020 (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2019-11-04; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Gauss Surgical",
+    "first_seen": "2021-10-29",
+    "approx": true,
+    "note": "acquired by Stryker in 2021 (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2021-10-29; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Inari Medical",
+    "first_seen": "2025-01-07",
+    "approx": true,
+    "note": "acquired by Stryker in 2025 (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2025-01-07; no model of any ticker contains the phrase"
    }
   ]
  }
