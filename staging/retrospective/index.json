@@ -30768,7 +30768,20 @@
    "cons_return_2yr": 76.0,
    "path": "staging/retrospective/AMGN/2008-01-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.5,
+    "tr_1y": 31.7,
+    "tr_2y": 28.8,
+    "tr_3y": 26.7,
+    "excess_6m": 23.2,
+    "excess_1y": 64.0,
+    "excess_2y": 45.2,
+    "excess_3y": 31.7,
+    "avg_m12_m24": 22.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30787,7 +30800,20 @@
    "cons_return_2yr": 65.6,
    "path": "staging/retrospective/AMGN/2008-01-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.1,
+    "tr_1y": 21.3,
+    "tr_2y": 19.7,
+    "tr_3y": 18.0,
+    "excess_6m": 17.8,
+    "excess_1y": 55.8,
+    "excess_2y": 34.4,
+    "excess_3y": 22.0,
+    "avg_m12_m24": 15.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30806,7 +30832,20 @@
    "cons_return_2yr": 66.2,
    "path": "staging/retrospective/AMGN/2008-01-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.8,
+    "tr_1y": 21.2,
+    "tr_2y": 18.5,
+    "tr_3y": 20.7,
+    "excess_6m": 14.4,
+    "excess_1y": 54.8,
+    "excess_2y": 28.8,
+    "excess_3y": 17.2,
+    "avg_m12_m24": 15.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30825,7 +30864,20 @@
    "cons_return_2yr": 123.4,
    "path": "staging/retrospective/AMGN/2008-01-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.0,
+    "tr_1y": 10.5,
+    "tr_2y": 15.7,
+    "tr_3y": 18.7,
+    "excess_6m": 16.7,
+    "excess_1y": 46.0,
+    "excess_2y": 29.5,
+    "excess_3y": 16.3,
+    "avg_m12_m24": 14.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30844,7 +30896,20 @@
    "cons_return_2yr": 127.1,
    "path": "staging/retrospective/AMGN/2008-02-01",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.6,
+    "tr_1y": 15.8,
+    "tr_2y": 24.0,
+    "tr_3y": 17.6,
+    "excess_6m": 41.2,
+    "excess_1y": 54.5,
+    "excess_2y": 42.3,
+    "excess_3y": 18.8,
+    "avg_m12_m24": 16.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30863,7 +30928,20 @@
    "cons_return_2yr": 131.0,
    "path": "staging/retrospective/AMGN/2008-02-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.0,
+    "tr_1y": 24.6,
+    "tr_2y": 23.4,
+    "tr_3y": 18.0,
+    "excess_6m": 38.8,
+    "excess_1y": 57.2,
+    "excess_2y": 40.2,
+    "excess_3y": 13.0,
+    "avg_m12_m24": 18.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30882,7 +30960,20 @@
    "cons_return_2yr": 130.6,
    "path": "staging/retrospective/AMGN/2008-02-15",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.5,
+    "tr_1y": 24.1,
+    "tr_2y": 21.1,
+    "tr_3y": 15.4,
+    "excess_6m": 42.2,
+    "excess_1y": 60.9,
+    "excess_2y": 37.5,
+    "excess_3y": 11.7,
+    "avg_m12_m24": 17.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30901,7 +30992,20 @@
    "cons_return_2yr": 131.7,
    "path": "staging/retrospective/AMGN/2008-02-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.9,
+    "tr_1y": 22.1,
+    "tr_2y": 23.0,
+    "tr_3y": 11.7,
+    "excess_6m": 41.3,
+    "excess_1y": 63.0,
+    "excess_2y": 37.4,
+    "excess_3y": 9.3,
+    "avg_m12_m24": 18.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30920,7 +31024,20 @@
    "cons_return_2yr": 136.3,
    "path": "staging/retrospective/AMGN/2008-02-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.1,
+    "tr_1y": 7.5,
+    "tr_2y": 24.4,
+    "tr_3y": 12.8,
+    "excess_6m": 40.9,
+    "excess_1y": 50.2,
+    "excess_2y": 37.9,
+    "excess_3y": 7.9,
+    "avg_m12_m24": 20.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30939,7 +31056,20 @@
    "cons_return_2yr": 143.5,
    "path": "staging/retrospective/AMGN/2008-03-07",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.7,
+    "tr_1y": 5.0,
+    "tr_2y": 29.6,
+    "tr_3y": 17.1,
+    "excess_6m": 39.8,
+    "excess_1y": 49.7,
+    "excess_2y": 37.7,
+    "excess_3y": 10.3,
+    "avg_m12_m24": 24.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30958,7 +31088,20 @@
    "cons_return_2yr": 141.9,
    "path": "staging/retrospective/AMGN/2008-03-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 41.4,
+    "tr_1y": 15.3,
+    "tr_2y": 29.2,
+    "tr_3y": 20.4,
+    "excess_6m": 43.1,
+    "excess_1y": 54.5,
+    "excess_2y": 36.3,
+    "excess_3y": 14.5,
+    "avg_m12_m24": 24.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30977,7 +31120,20 @@
    "cons_return_2yr": 168.2,
    "path": "staging/retrospective/AMGN/2008-03-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 49.5,
+    "tr_1y": 21.2,
+    "tr_2y": 49.6,
+    "tr_3y": 32.0,
+    "excess_6m": 54.5,
+    "excess_1y": 61.1,
+    "excess_2y": 58.2,
+    "excess_3y": 29.9,
+    "avg_m12_m24": 38.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -30996,7 +31152,20 @@
    "cons_return_2yr": 159.5,
    "path": "staging/retrospective/AMGN/2008-03-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 46.4,
+    "tr_1y": 24.6,
+    "tr_2y": 43.3,
+    "tr_3y": 27.0,
+    "excess_6m": 53.4,
+    "excess_1y": 60.5,
+    "excess_2y": 51.1,
+    "excess_3y": 22.0,
+    "avg_m12_m24": 34.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31015,7 +31184,20 @@
    "cons_return_2yr": 159.0,
    "path": "staging/retrospective/AMGN/2008-04-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 41.8,
+    "tr_1y": 12.1,
+    "tr_2y": 46.4,
+    "tr_3y": 30.1,
+    "excess_6m": 60.2,
+    "excess_1y": 48.7,
+    "excess_2y": 56.9,
+    "excess_3y": 27.6,
+    "avg_m12_m24": 34.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31034,7 +31216,20 @@
    "cons_return_2yr": 150.1,
    "path": "staging/retrospective/AMGN/2008-04-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.0,
+    "tr_1y": 11.2,
+    "tr_2y": 41.6,
+    "tr_3y": 26.3,
+    "excess_6m": 45.6,
+    "excess_1y": 44.9,
+    "excess_2y": 48.4,
+    "excess_3y": 21.7,
+    "avg_m12_m24": 30.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31053,7 +31248,20 @@
    "cons_return_2yr": 149.7,
    "path": "staging/retrospective/AMGN/2008-04-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.5,
+    "tr_1y": 9.3,
+    "tr_2y": 41.0,
+    "tr_3y": 28.2,
+    "excess_6m": 48.2,
+    "excess_1y": 44.5,
+    "excess_2y": 51.4,
+    "excess_3y": 28.8,
+    "avg_m12_m24": 31.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31072,7 +31280,20 @@
    "cons_return_2yr": 154.6,
    "path": "staging/retrospective/AMGN/2008-04-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.3,
+    "tr_1y": 17.9,
+    "tr_2y": 39.4,
+    "tr_3y": 29.4,
+    "excess_6m": 72.0,
+    "excess_1y": 54.0,
+    "excess_2y": 48.7,
+    "excess_3y": 28.6,
+    "avg_m12_m24": 34.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31091,7 +31312,20 @@
    "cons_return_2yr": 150.5,
    "path": "staging/retrospective/AMGN/2008-05-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.5,
+    "tr_1y": 13.2,
+    "tr_2y": 33.5,
+    "tr_3y": 33.7,
+    "excess_6m": 70.1,
+    "excess_1y": 49.3,
+    "excess_2y": 46.2,
+    "excess_3y": 32.4,
+    "avg_m12_m24": 32.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31110,7 +31344,20 @@
    "cons_return_2yr": 155.8,
    "path": "staging/retrospective/AMGN/2008-05-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.0,
+    "tr_1y": 12.2,
+    "tr_2y": 29.5,
+    "tr_3y": 37.2,
+    "excess_6m": 71.4,
+    "excess_1y": 43.4,
+    "excess_2y": 46.0,
+    "excess_3y": 35.1,
+    "avg_m12_m24": 35.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31129,7 +31376,20 @@
    "cons_return_2yr": 146.8,
    "path": "staging/retrospective/AMGN/2008-05-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.5,
+    "tr_1y": 14.6,
+    "tr_2y": 30.1,
+    "tr_3y": 42.4,
+    "excess_6m": 76.9,
+    "excess_1y": 50.6,
+    "excess_2y": 47.0,
+    "excess_3y": 44.1,
+    "avg_m12_m24": 36.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31148,7 +31408,20 @@
    "cons_return_2yr": 144.7,
    "path": "staging/retrospective/AMGN/2008-05-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.5,
+    "tr_1y": 16.3,
+    "tr_2y": 23.7,
+    "tr_3y": 42.7,
+    "excess_6m": 70.8,
+    "excess_1y": 49.7,
+    "excess_2y": 41.0,
+    "excess_3y": 41.6,
+    "avg_m12_m24": 35.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31167,7 +31440,20 @@
    "cons_return_2yr": 135.6,
    "path": "staging/retrospective/AMGN/2008-05-30",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.1,
+    "tr_1y": 13.4,
+    "tr_2y": 17.6,
+    "tr_3y": 34.8,
+    "excess_6m": 61.0,
+    "excess_1y": 45.6,
+    "excess_2y": 36.3,
+    "excess_3y": 34.6,
+    "avg_m12_m24": 30.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31186,7 +31472,20 @@
    "cons_return_2yr": 134.4,
    "path": "staging/retrospective/AMGN/2008-06-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.7,
+    "tr_1y": 15.0,
+    "tr_2y": 22.8,
+    "tr_3y": 32.5,
+    "excess_6m": 64.2,
+    "excess_1y": 43.7,
+    "excess_2y": 41.0,
+    "excess_3y": 32.6,
+    "avg_m12_m24": 29.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31205,7 +31504,20 @@
    "cons_return_2yr": 135.9,
    "path": "staging/retrospective/AMGN/2008-06-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.2,
+    "tr_1y": 14.6,
+    "tr_2y": 23.0,
+    "tr_3y": 32.8,
+    "excess_6m": 65.8,
+    "excess_1y": 42.8,
+    "excess_2y": 39.0,
+    "excess_3y": 33.8,
+    "avg_m12_m24": 30.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31224,7 +31536,20 @@
    "cons_return_2yr": 129.6,
    "path": "staging/retrospective/AMGN/2008-06-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.0,
+    "tr_1y": 15.9,
+    "tr_2y": 22.2,
+    "tr_3y": 29.4,
+    "excess_6m": 59.9,
+    "excess_1y": 44.0,
+    "excess_2y": 33.8,
+    "excess_3y": 27.0,
+    "avg_m12_m24": 27.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31243,7 +31568,20 @@
    "cons_return_2yr": 123.7,
    "path": "staging/retrospective/AMGN/2008-06-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.7,
+    "tr_1y": 13.9,
+    "tr_2y": 21.3,
+    "tr_3y": 24.8,
+    "excess_6m": 54.3,
+    "excess_1y": 39.9,
+    "excess_2y": 33.1,
+    "excess_3y": 19.0,
+    "avg_m12_m24": 24.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31262,7 +31600,20 @@
    "cons_return_2yr": 104.0,
    "path": "staging/retrospective/AMGN/2008-07-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.0,
+    "tr_1y": 1.2,
+    "tr_2y": 1.7,
+    "tr_3y": 14.6,
+    "excess_6m": 41.3,
+    "excess_1y": 28.2,
+    "excess_2y": 17.1,
+    "excess_3y": 3.0,
+    "avg_m12_m24": 13.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31281,7 +31632,20 @@
    "cons_return_2yr": 103.3,
    "path": "staging/retrospective/AMGN/2008-07-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.2,
+    "tr_1y": 13.3,
+    "tr_2y": 3.0,
+    "tr_3y": 11.5,
+    "excess_6m": 40.2,
+    "excess_1y": 40.3,
+    "excess_2y": 12.1,
+    "excess_3y": -0.7,
+    "avg_m12_m24": 12.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31300,7 +31664,20 @@
    "cons_return_2yr": 97.3,
    "path": "staging/retrospective/AMGN/2008-07-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.4,
+    "tr_1y": 11.9,
+    "tr_2y": -0.7,
+    "tr_3y": 4.0,
+    "excess_6m": 40.8,
+    "excess_1y": 35.2,
+    "excess_2y": 10.9,
+    "excess_3y": -5.3,
+    "avg_m12_m24": 9.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31319,7 +31696,20 @@
    "cons_return_2yr": 92.4,
    "path": "staging/retrospective/AMGN/2008-07-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.4,
+    "tr_1y": 13.0,
+    "tr_2y": -2.2,
+    "tr_3y": 1.8,
+    "excess_6m": 31.3,
+    "excess_1y": 32.9,
+    "excess_2y": 6.2,
+    "excess_3y": -10.4,
+    "avg_m12_m24": 6.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
@@ -31338,7 +31728,20 @@
    "cons_return_2yr": 75.0,
    "path": "staging/retrospective/AMGN/2008-07-30",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -12.0,
+    "tr_1y": 1.3,
+    "tr_2y": -12.5,
+    "tr_3y": -12.2,
+    "excess_6m": 22.5,
+    "excess_1y": 22.6,
+    "excess_2y": -1.8,
+    "excess_3y": -18.3,
+    "avg_m12_m24": -8.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31357,7 +31760,20 @@
    "cons_return_2yr": 70.9,
    "path": "staging/retrospective/AMGN/2008-08-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.0,
+    "tr_1y": -5.2,
+    "tr_2y": -12.3,
+    "tr_3y": -21.8,
+    "excess_6m": 22.6,
+    "excess_1y": 14.7,
+    "excess_2y": -2.7,
+    "excess_3y": -14.0,
+    "avg_m12_m24": -10.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31376,7 +31792,20 @@
    "cons_return_2yr": 67.6,
    "path": "staging/retrospective/AMGN/2008-08-15",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.0,
+    "tr_1y": -6.5,
+    "tr_2y": -15.4,
+    "tr_3y": -20.7,
+    "excess_6m": 24.3,
+    "excess_1y": 14.2,
+    "excess_2y": -2.2,
+    "excess_3y": -18.8,
+    "avg_m12_m24": -12.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31395,7 +31824,20 @@
    "cons_return_2yr": 70.3,
    "path": "staging/retrospective/AMGN/2008-08-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.4,
+    "tr_1y": -5.3,
+    "tr_2y": -18.2,
+    "tr_3y": -17.8,
+    "excess_6m": 27.8,
+    "excess_1y": 13.4,
+    "excess_2y": -4.7,
+    "excess_3y": -10.2,
+    "avg_m12_m24": -11.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31414,7 +31856,20 @@
    "cons_return_2yr": 73.5,
    "path": "staging/retrospective/AMGN/2008-08-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -22.1,
+    "tr_1y": -5.2,
+    "tr_2y": -17.1,
+    "tr_3y": -12.4,
+    "excess_6m": 19.4,
+    "excess_1y": 12.6,
+    "excess_2y": -3.7,
+    "excess_3y": -12.1,
+    "avg_m12_m24": -10.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31433,7 +31888,20 @@
    "cons_return_2yr": 80.5,
    "path": "staging/retrospective/AMGN/2008-09-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -21.9,
+    "tr_1y": -2.4,
+    "tr_2y": -12.4,
+    "tr_3y": -10.0,
+    "excess_6m": 21.7,
+    "excess_1y": 13.6,
+    "excess_2y": -5.2,
+    "excess_3y": -10.4,
+    "avg_m12_m24": -6.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31452,7 +31920,20 @@
    "cons_return_2yr": 73.4,
    "path": "staging/retrospective/AMGN/2008-09-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -20.0,
+    "tr_1y": -6.9,
+    "tr_2y": -13.6,
+    "tr_3y": -13.6,
+    "excess_6m": 19.0,
+    "excess_1y": 8.0,
+    "excess_2y": -5.6,
+    "excess_3y": -11.7,
+    "avg_m12_m24": -10.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31471,7 +31952,20 @@
    "cons_return_2yr": 81.8,
    "path": "staging/retrospective/AMGN/2008-09-19",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -18.5,
+    "tr_1y": 1.4,
+    "tr_2y": -7.9,
+    "tr_3y": -5.3,
+    "excess_6m": 17.3,
+    "excess_1y": 13.5,
+    "excess_2y": -2.2,
+    "excess_3y": -7.8,
+    "avg_m12_m24": -6.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31490,7 +31984,20 @@
    "cons_return_2yr": 79.7,
    "path": "staging/retrospective/AMGN/2008-09-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -15.2,
+    "tr_1y": -0.7,
+    "tr_2y": -7.2,
+    "tr_3y": -8.2,
+    "excess_6m": 15.0,
+    "excess_1y": 11.0,
+    "excess_2y": -5.9,
+    "excess_3y": -10.1,
+    "avg_m12_m24": -7.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31509,7 +32016,20 @@
    "cons_return_2yr": 85.1,
    "path": "staging/retrospective/AMGN/2008-10-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -20.9,
+    "tr_1y": -0.5,
+    "tr_2y": -5.7,
+    "tr_3y": -8.0,
+    "excess_6m": 1.6,
+    "excess_1y": 4.5,
+    "excess_2y": -13.7,
+    "excess_3y": -13.9,
+    "avg_m12_m24": -4.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31528,7 +32048,20 @@
    "cons_return_2yr": 124.4,
    "path": "staging/retrospective/AMGN/2008-10-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.5,
+    "tr_1y": 22.3,
+    "tr_2y": 16.1,
+    "tr_3y": 18.7,
+    "excess_6m": 0.1,
+    "excess_1y": -1.5,
+    "excess_2y": -20.7,
+    "excess_3y": -24.3,
+    "avg_m12_m24": 15.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31547,7 +32080,20 @@
    "cons_return_2yr": 117.2,
    "path": "staging/retrospective/AMGN/2008-10-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.2,
+    "tr_1y": 22.2,
+    "tr_2y": 13.0,
+    "tr_3y": 13.0,
+    "excess_6m": -1.0,
+    "excess_1y": 2.9,
+    "excess_2y": -18.1,
+    "excess_3y": -23.5,
+    "avg_m12_m24": 11.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31566,7 +32112,20 @@
    "cons_return_2yr": 102.3,
    "path": "staging/retrospective/AMGN/2008-10-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -12.8,
+    "tr_1y": -1.7,
+    "tr_2y": 0.7,
+    "tr_3y": 3.6,
+    "excess_6m": -13.9,
+    "excess_1y": -28.6,
+    "excess_2y": -40.5,
+    "excess_3y": -48.6,
+    "avg_m12_m24": -2.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31585,7 +32144,20 @@
    "cons_return_2yr": 93.1,
    "path": "staging/retrospective/AMGN/2008-10-31",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.1,
+    "tr_1y": -10.5,
+    "tr_2y": -4.5,
+    "tr_3y": -4.0,
+    "excess_6m": -10.7,
+    "excess_1y": -19.8,
+    "excess_2y": -31.5,
+    "excess_3y": -44.0,
+    "avg_m12_m24": -6.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31604,7 +32176,20 @@
    "cons_return_2yr": 96.5,
    "path": "staging/retrospective/AMGN/2008-11-07",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -20.0,
+    "tr_1y": -7.1,
+    "tr_2y": -5.9,
+    "tr_3y": -0.3,
+    "excess_6m": -18.2,
+    "excess_1y": -23.7,
+    "excess_2y": -41.4,
+    "excess_3y": -42.2,
+    "avg_m12_m24": -4.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31623,7 +32208,20 @@
    "cons_return_2yr": 98.6,
    "path": "staging/retrospective/AMGN/2008-11-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.3,
+    "tr_1y": -4.8,
+    "tr_2y": -6.5,
+    "tr_3y": -1.1,
+    "excess_6m": -22.0,
+    "excess_1y": -34.1,
+    "excess_2y": -50.4,
+    "excess_3y": -53.9,
+    "avg_m12_m24": -3.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31642,7 +32240,20 @@
    "cons_return_2yr": 110.7,
    "path": "staging/retrospective/AMGN/2008-11-21",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.9,
+    "tr_1y": 0.9,
+    "tr_2y": 0.2,
+    "tr_3y": 1.1,
+    "excess_6m": -23.6,
+    "excess_1y": -39.6,
+    "excess_2y": -56.8,
+    "excess_3y": -58.1,
+    "avg_m12_m24": 1.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31661,7 +32272,20 @@
    "cons_return_2yr": 108.2,
    "path": "staging/retrospective/AMGN/2008-11-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.8,
+    "tr_1y": 1.7,
+    "tr_2y": -3.6,
+    "tr_3y": 1.7,
+    "excess_6m": -12.2,
+    "excess_1y": -22.5,
+    "excess_2y": -40.4,
+    "excess_3y": -39.0,
+    "avg_m12_m24": 0.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31680,7 +32304,20 @@
    "cons_return_2yr": 101.5,
    "path": "staging/retrospective/AMGN/2008-12-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.3,
+    "tr_1y": -1.0,
+    "tr_2y": -6.4,
+    "tr_3y": 1.1,
+    "excess_6m": -20.3,
+    "excess_1y": -29.8,
+    "excess_2y": -51.3,
+    "excess_3y": -50.3,
+    "avg_m12_m24": -2.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31699,7 +32336,20 @@
    "cons_return_2yr": 99.0,
    "path": "staging/retrospective/AMGN/2008-12-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.3,
+    "tr_1y": -3.1,
+    "tr_2y": -7.3,
+    "tr_3y": -0.7,
+    "excess_6m": -21.6,
+    "excess_1y": -30.6,
+    "excess_2y": -52.2,
+    "excess_3y": -48.1,
+    "avg_m12_m24": -4.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31718,7 +32368,20 @@
    "cons_return_2yr": 100.0,
    "path": "staging/retrospective/AMGN/2008-12-19",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.5,
+    "tr_1y": -3.5,
+    "tr_2y": -0.7,
+    "tr_3y": 5.0,
+    "excess_6m": -15.1,
+    "excess_1y": -30.9,
+    "excess_2y": -46.7,
+    "excess_3y": -39.3,
+    "avg_m12_m24": -3.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31737,7 +32400,20 @@
    "cons_return_2yr": 101.6,
    "path": "staging/retrospective/AMGN/2008-12-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.9,
+    "tr_1y": 0.1,
+    "tr_2y": -1.1,
+    "tr_3y": 12.0,
+    "excess_6m": -14.6,
+    "excess_1y": -31.4,
+    "excess_2y": -50.3,
+    "excess_3y": -41.1,
+    "avg_m12_m24": -2.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31756,7 +32432,20 @@
    "cons_return_2yr": 100.3,
    "path": "staging/retrospective/AMGN/2008-12-31",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -8.3,
+    "tr_1y": -0.4,
+    "tr_2y": -3.8,
+    "tr_3y": 12.2,
+    "excess_6m": -11.4,
+    "excess_1y": -27.5,
+    "excess_2y": -48.1,
+    "excess_3y": -34.7,
+    "avg_m12_m24": -3.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31775,7 +32464,20 @@
    "cons_return_2yr": 100.2,
    "path": "staging/retrospective/AMGN/2009-01-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.6,
+    "tr_1y": -1.7,
+    "tr_2y": -1.4,
+    "tr_3y": 12.1,
+    "excess_6m": 0.4,
+    "excess_1y": -32.8,
+    "excess_2y": -49.1,
+    "excess_3y": -39.5,
+    "avg_m12_m24": -3.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31794,7 +32496,20 @@
    "cons_return_2yr": 101.1,
    "path": "staging/retrospective/AMGN/2009-01-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.7,
+    "tr_1y": -2.2,
+    "tr_2y": -1.8,
+    "tr_3y": 18.5,
+    "excess_6m": -9.1,
+    "excess_1y": -38.4,
+    "excess_2y": -59.0,
+    "excess_3y": -41.2,
+    "avg_m12_m24": -3.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31813,7 +32528,20 @@
    "cons_return_2yr": 117.4,
    "path": "staging/retrospective/AMGN/2009-01-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.5,
+    "tr_1y": 6.4,
+    "tr_2y": 7.1,
+    "tr_3y": 28.5,
+    "excess_6m": -6.3,
+    "excess_1y": -27.6,
+    "excess_2y": -52.7,
+    "excess_3y": -38.3,
+    "avg_m12_m24": 4.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31832,7 +32560,20 @@
    "cons_return_2yr": 116.5,
    "path": "staging/retrospective/AMGN/2009-01-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.0,
+    "tr_1y": 6.1,
+    "tr_2y": 1.0,
+    "tr_3y": 25.8,
+    "excess_6m": 0.8,
+    "excess_1y": -20.6,
+    "excess_2y": -50.2,
+    "excess_3y": -33.0,
+    "avg_m12_m24": 1.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31851,7 +32592,20 @@
    "cons_return_2yr": 104.3,
    "path": "staging/retrospective/AMGN/2009-02-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.6,
+    "tr_1y": -0.6,
+    "tr_2y": -4.9,
+    "tr_3y": 20.1,
+    "excess_6m": -11.5,
+    "excess_1y": -25.7,
+    "excess_2y": -60.8,
+    "excess_3y": -42.6,
+    "avg_m12_m24": -4.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31870,7 +32624,20 @@
    "cons_return_2yr": 104.7,
    "path": "staging/retrospective/AMGN/2009-02-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.1,
+    "tr_1y": -2.5,
+    "tr_2y": -7.2,
+    "tr_3y": 19.4,
+    "excess_6m": -18.9,
+    "excess_1y": -35.6,
+    "excess_2y": -73.4,
+    "excess_3y": -52.7,
+    "avg_m12_m24": -3.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31889,7 +32656,20 @@
    "cons_return_2yr": 109.1,
    "path": "staging/retrospective/AMGN/2009-02-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.4,
+    "tr_1y": 1.2,
+    "tr_2y": -7.8,
+    "tr_3y": 21.2,
+    "excess_6m": -25.5,
+    "excess_1y": -45.1,
+    "excess_2y": -87.4,
+    "excess_3y": -64.1,
+    "avg_m12_m24": -2.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31908,7 +32688,20 @@
    "cons_return_2yr": 142.3,
    "path": "staging/retrospective/AMGN/2009-02-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.1,
+    "tr_1y": 15.7,
+    "tr_2y": 6.8,
+    "tr_3y": 39.7,
+    "excess_6m": -18.2,
+    "excess_1y": -37.0,
+    "excess_2y": -78.2,
+    "excess_3y": -55.3,
+    "avg_m12_m24": 13.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31927,7 +32720,20 @@
    "cons_return_2yr": 155.6,
    "path": "staging/retrospective/AMGN/2009-03-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.1,
+    "tr_1y": 23.4,
+    "tr_2y": 12.8,
+    "tr_3y": 45.5,
+    "excess_6m": -22.5,
+    "excess_1y": -45.5,
+    "excess_2y": -85.8,
+    "excess_3y": -60.3,
+    "avg_m12_m24": 19.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31946,7 +32752,20 @@
    "cons_return_2yr": 131.3,
    "path": "staging/retrospective/AMGN/2009-03-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.2,
+    "tr_1y": 12.1,
+    "tr_2y": 4.4,
+    "tr_3y": 36.3,
+    "excess_6m": -24.9,
+    "excess_1y": -42.5,
+    "excess_2y": -73.3,
+    "excess_3y": -57.0,
+    "avg_m12_m24": 7.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31965,7 +32784,20 @@
    "cons_return_2yr": 143.8,
    "path": "staging/retrospective/AMGN/2009-03-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.1,
+    "tr_1y": 23.4,
+    "tr_2y": 8.9,
+    "tr_3y": 40.9,
+    "excess_6m": -15.4,
+    "excess_1y": -30.5,
+    "excess_2y": -63.4,
+    "excess_3y": -51.4,
+    "avg_m12_m24": 13.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -31984,7 +32816,20 @@
    "cons_return_2yr": 129.5,
    "path": "staging/retrospective/AMGN/2009-03-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.7,
+    "tr_1y": 15.0,
+    "tr_2y": 2.9,
+    "tr_3y": 33.1,
+    "excess_6m": -12.6,
+    "excess_1y": -30.4,
+    "excess_2y": -63.4,
+    "excess_3y": -48.6,
+    "avg_m12_m24": 6.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32003,7 +32848,20 @@
    "cons_return_2yr": 154.6,
    "path": "staging/retrospective/AMGN/2009-04-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.8,
+    "tr_1y": 30.6,
+    "tr_2y": 14.0,
+    "tr_3y": 47.8,
+    "excess_6m": 2.9,
+    "excess_1y": -11.7,
+    "excess_2y": -49.3,
+    "excess_3y": -28.2,
+    "avg_m12_m24": 17.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32022,7 +32880,20 @@
    "cons_return_2yr": 147.8,
    "path": "staging/retrospective/AMGN/2009-04-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.2,
+    "tr_1y": 27.3,
+    "tr_2y": 12.7,
+    "tr_3y": 42.0,
+    "excess_6m": -2.0,
+    "excess_1y": -14.5,
+    "excess_2y": -47.3,
+    "excess_3y": -27.3,
+    "avg_m12_m24": 14.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32041,7 +32912,20 @@
    "cons_return_2yr": 151.8,
    "path": "staging/retrospective/AMGN/2009-04-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.3,
+    "tr_1y": 29.0,
+    "tr_2y": 17.9,
+    "tr_3y": 45.0,
+    "excess_6m": 4.0,
+    "excess_1y": -10.5,
+    "excess_2y": -38.8,
+    "excess_3y": -22.8,
+    "avg_m12_m24": 16.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32060,7 +32944,20 @@
    "cons_return_2yr": 126.2,
    "path": "staging/retrospective/AMGN/2009-04-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.7,
+    "tr_1y": 18.2,
+    "tr_2y": 7.7,
+    "tr_3y": 39.6,
+    "excess_6m": -13.2,
+    "excess_1y": -24.8,
+    "excess_2y": -51.7,
+    "excess_3y": -27.0,
+    "avg_m12_m24": 9.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32079,7 +32976,20 @@
    "cons_return_2yr": 131.9,
    "path": "staging/retrospective/AMGN/2009-05-01",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.3,
+    "tr_1y": 17.9,
+    "tr_2y": 17.0,
+    "tr_3y": 47.3,
+    "excess_6m": -8.7,
+    "excess_1y": -19.7,
+    "excess_2y": -43.3,
+    "excess_3y": -20.9,
+    "avg_m12_m24": 12.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32098,7 +33008,20 @@
    "cons_return_2yr": 138.8,
    "path": "staging/retrospective/AMGN/2009-05-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.9,
+    "tr_1y": 15.4,
+    "tr_2y": 22.1,
+    "tr_3y": 51.7,
+    "excess_6m": -0.5,
+    "excess_1y": -6.5,
+    "excess_2y": -27.0,
+    "excess_3y": -2.7,
+    "avg_m12_m24": 15.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32117,7 +33040,20 @@
    "cons_return_2yr": 125.4,
    "path": "staging/retrospective/AMGN/2009-05-15",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.1,
+    "tr_1y": 13.6,
+    "tr_2y": 25.6,
+    "tr_3y": 49.4,
+    "excess_6m": -9.7,
+    "excess_1y": -17.2,
+    "excess_2y": -30.5,
+    "excess_3y": -8.9,
+    "avg_m12_m24": 13.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32136,7 +33072,20 @@
    "cons_return_2yr": 120.2,
    "path": "staging/retrospective/AMGN/2009-05-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.3,
+    "tr_1y": 6.4,
+    "tr_2y": 23.4,
+    "tr_3y": 42.4,
+    "excess_6m": -11.7,
+    "excess_1y": -18.6,
+    "excess_2y": -31.6,
+    "excess_3y": -14.1,
+    "avg_m12_m24": 11.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32155,7 +33104,20 @@
    "cons_return_2yr": 117.4,
    "path": "staging/retrospective/AMGN/2009-05-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.1,
+    "tr_1y": 3.7,
+    "tr_2y": 18.8,
+    "tr_3y": 41.3,
+    "excess_6m": -6.4,
+    "excess_1y": -16.8,
+    "excess_2y": -30.2,
+    "excess_3y": -10.8,
+    "avg_m12_m24": 10.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32174,7 +33136,20 @@
    "cons_return_2yr": 113.3,
    "path": "staging/retrospective/AMGN/2009-06-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.7,
+    "tr_1y": 6.8,
+    "tr_2y": 15.3,
+    "tr_3y": 37.0,
+    "excess_6m": -6.8,
+    "excess_1y": -8.4,
+    "excess_2y": -27.3,
+    "excess_3y": -7.0,
+    "avg_m12_m24": 8.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32193,7 +33168,20 @@
    "cons_return_2yr": 115.4,
    "path": "staging/retrospective/AMGN/2009-06-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.7,
+    "tr_1y": 7.3,
+    "tr_2y": 15.1,
+    "tr_3y": 38.7,
+    "excess_6m": -6.2,
+    "excess_1y": -10.2,
+    "excess_2y": -23.8,
+    "excess_3y": -8.5,
+    "avg_m12_m24": 9.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32212,7 +33200,20 @@
    "cons_return_2yr": 107.4,
    "path": "staging/retrospective/AMGN/2009-06-19",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.6,
+    "tr_1y": 5.5,
+    "tr_2y": 10.8,
+    "tr_3y": 42.0,
+    "excess_6m": -14.3,
+    "excess_1y": -18.2,
+    "excess_2y": -32.1,
+    "excess_3y": -13.3,
+    "avg_m12_m24": 5.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32231,7 +33232,20 @@
    "cons_return_2yr": 105.6,
    "path": "staging/retrospective/AMGN/2009-06-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.7,
+    "tr_1y": 6.6,
+    "tr_2y": 8.0,
+    "tr_3y": 37.8,
+    "excess_6m": -14.9,
+    "excess_1y": -13.2,
+    "excess_2y": -35.0,
+    "excess_3y": -13.8,
+    "avg_m12_m24": 4.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32250,7 +33264,20 @@
    "cons_return_2yr": 110.9,
    "path": "staging/retrospective/AMGN/2009-07-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.9,
+    "tr_1y": 0.4,
+    "tr_2y": 13.2,
+    "tr_3y": 47.0,
+    "excess_6m": -15.4,
+    "excess_1y": -15.7,
+    "excess_2y": -40.9,
+    "excess_3y": -13.1,
+    "avg_m12_m24": 7.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32269,7 +33296,20 @@
    "cons_return_2yr": 87.8,
    "path": "staging/retrospective/AMGN/2009-07-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.8,
+    "tr_1y": -9.1,
+    "tr_2y": -0.3,
+    "tr_3y": 31.8,
+    "excess_6m": -33.3,
+    "excess_1y": -34.2,
+    "excess_2y": -58.3,
+    "excess_3y": -28.9,
+    "avg_m12_m24": -4.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32288,7 +33328,20 @@
    "cons_return_2yr": 84.6,
    "path": "staging/retrospective/AMGN/2009-07-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -4.3,
+    "tr_1y": -11.3,
+    "tr_2y": -6.4,
+    "tr_3y": 36.1,
+    "excess_6m": -26.2,
+    "excess_1y": -26.8,
+    "excess_2y": -51.1,
+    "excess_3y": -16.4,
+    "avg_m12_m24": -5.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32307,7 +33360,20 @@
    "cons_return_2yr": 78.2,
    "path": "staging/retrospective/AMGN/2009-07-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.1,
+    "tr_1y": -13.4,
+    "tr_2y": -9.4,
+    "tr_3y": 27.5,
+    "excess_6m": -19.6,
+    "excess_1y": -28.2,
+    "excess_2y": -51.2,
+    "excess_3y": -16.5,
+    "avg_m12_m24": -8.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32326,7 +33392,20 @@
    "cons_return_2yr": 85.4,
    "path": "staging/retrospective/AMGN/2009-07-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.5,
+    "tr_1y": -15.6,
+    "tr_2y": -13.5,
+    "tr_3y": 34.7,
+    "excess_6m": -18.6,
+    "excess_1y": -30.7,
+    "excess_2y": -50.6,
+    "excess_3y": -14.7,
+    "avg_m12_m24": -12.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32345,7 +33424,20 @@
    "cons_return_2yr": 93.9,
    "path": "staging/retrospective/AMGN/2009-08-07",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -4.6,
+    "tr_1y": -7.5,
+    "tr_2y": -13.8,
+    "tr_3y": 37.0,
+    "excess_6m": -11.1,
+    "excess_1y": -20.7,
+    "excess_2y": -37.0,
+    "excess_3y": -8.8,
+    "avg_m12_m24": -8.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32364,7 +33456,20 @@
    "cons_return_2yr": 92.7,
    "path": "staging/retrospective/AMGN/2009-08-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.2,
+    "tr_1y": -9.6,
+    "tr_2y": -17.8,
+    "tr_3y": 40.0,
+    "excess_6m": -15.5,
+    "excess_1y": -19.1,
+    "excess_2y": -39.5,
+    "excess_3y": -6.9,
+    "avg_m12_m24": -9.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32383,7 +33488,20 @@
    "cons_return_2yr": 93.4,
    "path": "staging/retrospective/AMGN/2009-08-21",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.4,
+    "tr_1y": -13.7,
+    "tr_2y": -13.8,
+    "tr_3y": 39.8,
+    "excess_6m": -14.4,
+    "excess_1y": -20.2,
+    "excess_2y": -27.6,
+    "excess_3y": -4.9,
+    "avg_m12_m24": -8.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32402,7 +33520,20 @@
    "cons_return_2yr": 96.7,
    "path": "staging/retrospective/AMGN/2009-08-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.0,
+    "tr_1y": -12.6,
+    "tr_2y": -8.8,
+    "tr_3y": 43.7,
+    "excess_6m": -13.2,
+    "excess_1y": -18.0,
+    "excess_2y": -27.3,
+    "excess_3y": -0.1,
+    "avg_m12_m24": -7.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32421,7 +33552,20 @@
    "cons_return_2yr": 98.9,
    "path": "staging/retrospective/AMGN/2009-09-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.7,
+    "tr_1y": -10.2,
+    "tr_2y": -7.8,
+    "tr_3y": 45.8,
+    "excess_6m": -15.1,
+    "excess_1y": -21.0,
+    "excess_2y": -27.7,
+    "excess_3y": 0.6,
+    "avg_m12_m24": -6.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32440,7 +33584,20 @@
    "cons_return_2yr": 100.3,
    "path": "staging/retrospective/AMGN/2009-09-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.8,
+    "tr_1y": -7.2,
+    "tr_2y": -7.2,
+    "tr_3y": 46.2,
+    "excess_6m": -13.0,
+    "excess_1y": -15.6,
+    "excess_2y": -22.2,
+    "excess_3y": 1.9,
+    "avg_m12_m24": -5.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32459,7 +33616,20 @@
    "cons_return_2yr": 92.9,
    "path": "staging/retrospective/AMGN/2009-09-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -4.1,
+    "tr_1y": -9.2,
+    "tr_2y": -6.3,
+    "tr_3y": 37.6,
+    "excess_6m": -14.3,
+    "excess_1y": -16.6,
+    "excess_2y": -24.5,
+    "excess_3y": -6.1,
+    "avg_m12_m24": -8.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32478,7 +33648,20 @@
    "cons_return_2yr": 94.6,
    "path": "staging/retrospective/AMGN/2009-09-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.7,
+    "tr_1y": -6.6,
+    "tr_2y": -8.1,
+    "tr_3y": 41.8,
+    "excess_6m": -14.4,
+    "excess_1y": -18.6,
+    "excess_2y": -21.3,
+    "excess_3y": -3.4,
+    "avg_m12_m24": -8.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32497,7 +33680,20 @@
    "cons_return_2yr": 100.2,
    "path": "staging/retrospective/AMGN/2009-10-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.8,
+    "tr_1y": -5.2,
+    "tr_2y": -5.7,
+    "tr_3y": 50.2,
+    "excess_6m": -12.2,
+    "excess_1y": -19.2,
+    "excess_2y": -20.7,
+    "excess_3y": 1.9,
+    "avg_m12_m24": -5.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32516,7 +33712,20 @@
    "cons_return_2yr": 97.3,
    "path": "staging/retrospective/AMGN/2009-10-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.5,
+    "tr_1y": -5.1,
+    "tr_2y": -4.8,
+    "tr_3y": 46.5,
+    "excess_6m": -10.0,
+    "excess_1y": -15.8,
+    "excess_2y": -17.1,
+    "excess_3y": 5.1,
+    "avg_m12_m24": -6.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32535,7 +33744,20 @@
    "cons_return_2yr": 91.2,
    "path": "staging/retrospective/AMGN/2009-10-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.0,
+    "tr_1y": -7.5,
+    "tr_2y": -5.8,
+    "tr_3y": 46.2,
+    "excess_6m": -11.6,
+    "excess_1y": -17.6,
+    "excess_2y": -22.6,
+    "excess_3y": 5.7,
+    "avg_m12_m24": -9.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32554,7 +33776,20 @@
    "cons_return_2yr": 104.5,
    "path": "staging/retrospective/AMGN/2009-10-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.8,
+    "tr_1y": 2.5,
+    "tr_2y": 4.8,
+    "tr_3y": 58.4,
+    "excess_6m": -8.9,
+    "excess_1y": -9.1,
+    "excess_2y": -14.2,
+    "excess_3y": 20.6,
+    "avg_m12_m24": -1.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32573,7 +33808,20 @@
    "cons_return_2yr": 114.2,
    "path": "staging/retrospective/AMGN/2009-10-30",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.9,
+    "tr_1y": 6.7,
+    "tr_2y": 7.3,
+    "tr_3y": 66.5,
+    "excess_6m": -8.9,
+    "excess_1y": -9.9,
+    "excess_2y": -21.4,
+    "excess_3y": 22.7,
+    "avg_m12_m24": 3.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32592,7 +33840,20 @@
    "cons_return_2yr": 110.0,
    "path": "staging/retrospective/AMGN/2009-11-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.1,
+    "tr_1y": 1.3,
+    "tr_2y": 1.4,
+    "tr_3y": 62.6,
+    "excess_6m": -6.3,
+    "excess_1y": -15.3,
+    "excess_2y": -20.1,
+    "excess_3y": 22.1,
+    "avg_m12_m24": 1.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32611,7 +33872,20 @@
    "cons_return_2yr": 107.3,
    "path": "staging/retrospective/AMGN/2009-11-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.8,
+    "tr_1y": -1.7,
+    "tr_2y": 4.9,
+    "tr_3y": 58.4,
+    "excess_6m": -5.9,
+    "excess_1y": -13.4,
+    "excess_2y": -14.9,
+    "excess_3y": 25.8,
+    "avg_m12_m24": 0.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32630,7 +33904,20 @@
    "cons_return_2yr": 107.4,
    "path": "staging/retrospective/AMGN/2009-11-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -4.4,
+    "tr_1y": -0.7,
+    "tr_2y": 1.4,
+    "tr_3y": 59.9,
+    "excess_6m": -3.7,
+    "excess_1y": -12.6,
+    "excess_2y": -14.4,
+    "excess_3y": 25.9,
+    "avg_m12_m24": 0.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32649,7 +33936,20 @@
    "cons_return_2yr": 103.3,
    "path": "staging/retrospective/AMGN/2009-11-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.0,
+    "tr_1y": -5.2,
+    "tr_2y": -2.3,
+    "tr_3y": 57.5,
+    "excess_6m": -11.0,
+    "excess_1y": -15.6,
+    "excess_2y": -12.7,
+    "excess_3y": 22.6,
+    "avg_m12_m24": -1.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32668,7 +33968,20 @@
    "cons_return_2yr": 102.1,
    "path": "staging/retrospective/AMGN/2009-12-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -4.4,
+    "tr_1y": -5.5,
+    "tr_2y": 3.2,
+    "tr_3y": 58.9,
+    "excess_6m": -1.6,
+    "excess_1y": -18.2,
+    "excess_2y": -13.5,
+    "excess_3y": 24.9,
+    "avg_m12_m24": -2.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32687,7 +34000,20 @@
    "cons_return_2yr": 104.0,
    "path": "staging/retrospective/AMGN/2009-12-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.9,
+    "tr_1y": -4.3,
+    "tr_2y": 5.0,
+    "tr_3y": 63.3,
+    "excess_6m": -3.6,
+    "excess_1y": -18.3,
+    "excess_2y": -12.6,
+    "excess_3y": 27.4,
+    "avg_m12_m24": -1.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32706,7 +34032,20 @@
    "cons_return_2yr": 105.9,
    "path": "staging/retrospective/AMGN/2009-12-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.1,
+    "tr_1y": 2.9,
+    "tr_2y": 8.6,
+    "tr_3y": 63.6,
+    "excess_6m": -3.4,
+    "excess_1y": -11.9,
+    "excess_2y": -6.1,
+    "excess_3y": 25.4,
+    "avg_m12_m24": -0.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32725,7 +34064,20 @@
    "cons_return_2yr": 100.1,
    "path": "staging/retrospective/AMGN/2009-12-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.2,
+    "tr_1y": -1.2,
+    "tr_2y": 11.9,
+    "tr_3y": 55.7,
+    "excess_6m": 1.4,
+    "excess_1y": -14.9,
+    "excess_2y": -4.8,
+    "excess_3y": 22.1,
+    "avg_m12_m24": -2.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMGN",
@@ -32744,7 +34096,20 @@
    "cons_return_2yr": 103.1,
    "path": "staging/retrospective/AMGN/2009-12-31",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.0,
+    "tr_1y": -1.8,
+    "tr_2y": 14.5,
+    "tr_3y": 54.2,
+    "excess_6m": -0.5,
+    "excess_1y": -16.7,
+    "excess_2y": -2.5,
+    "excess_3y": 21.4,
+    "avg_m12_m24": -0.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AVGO",
