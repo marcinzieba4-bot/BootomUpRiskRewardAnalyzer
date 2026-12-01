@@ -43101,7 +43101,9 @@ each dated by EDGAR's acceptance time. Decided on 2026-12-01, before any SYK 202
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 256 dates**, no error and no warning (RICH 243, FAIR 10, CHEAP 3; legacy tier AVOID 243, WATCHLIST
   13, the same as the offline classification).
-- **Controls** (`controls_syk.py`, unchanged): (results pending; filled in after the run, before the firewall)
+- **Controls** (`controls_syk.py`, unchanged): 76 controls (each print's net sales, each Q4 print's full-year EPS, each vintage's last year, each guide's
+  sales range, currency effect and adjusted EPS range); none changes a model dated before its publication, and all 76 change from the
+  first weekly date on or after it (none inert).
 - **Leak scan:** 13 hits in 75,555 (model, later token) pairs, all the token '17.92' in models of 2022-11-02 to 2023-01-27: their
   computed FY_REVENUE_B ($17.92 billion) equals a later vintage's pre-tax margin (17.92%) by coincidence, read and cleared; positive
   control: the latest print's tokens in 256 of 256 models. **Forward references:** 0 in 70 facts; the first draft had 20 (the prints of
