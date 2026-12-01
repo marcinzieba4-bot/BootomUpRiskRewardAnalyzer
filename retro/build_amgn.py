@@ -20,20 +20,26 @@ as a dollar range. The method r2 inputs map as follows (retro/README.md, "AMGN")
   - forward revenue growth: no next-quarter guide; the fiscal-year total revenue range in dollars read as growth on the last full
     year's total revenues (the UNH, LLY and HON dollar-level rule); a range the company puts 'up for review' ('rev_withdrawn': the
     Q1 2007 release) is withdrawn, and with no range standing the latest quarter's product sales growth excluding foreign exchange
-    as the release states it (the NKE, MSFT, BMY and LLY rule),
+    as the release states it (the NKE, MSFT, BMY and LLY rule), or, where the release states none (from the Q1 2010 release), its
+    total product sales growth as reported (the SPGI rule; AMGN 2010-2013),
   - guided margin step: none (the cost and expense outlooks are words); the margin signal takes the latest quarter's pre-tax
     margin change.
-U.S. and international product sales growth is each release's product sales table, against the year-ago quarter.
+U.S. and international product sales growth is each release's product sales table, against the year-ago quarter (from the Q2 2012
+release, which splits only the current quarter by region, the year-ago split is the year-ago release's own; AMGN 2010-2013). A Q4
+release that prints the prior year's EPS restated ('restates_eps': the Q4 2009 release's FY2008, FSP APB 14-1) restates it in the
+history until the 10-K. From CLOUD's live date (2012-10-30) the 'why' quotes every live theme's registered scope.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted after the close, so each print is dated the next
-trading day (its 'published' date), and a print dated a Friday meets that Friday's close.
+is the first trading day after it. Every earnings 8-K of 2007-2013 but one was accepted after the close, so each print is dated the
+next trading day (its 'published' date), and a print dated a Friday meets that Friday's close; the Q2 2011 release was accepted
+before the open of Friday 2011-07-29 and meets that day's close.
 
 Output goes to staging/retrospective/AMGN until the series is added to the archive (--out archive/retrospective/AMGN).
 
 Usage
   python3 retro/build_amgn.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_amgn.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_amgn.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMGN/<AS_OF>
 """
 import argparse
@@ -208,7 +214,11 @@ def build(as_of, facts, raw, spx, engine, out):
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})',
                      **({"revenue_label": a["revenue_label"]} if a.get("revenue_label") else {}))
-            if a.get("restates_revenue"):     # (the LLY 2010-2013 encoding, unused in AMGN 2008-2009) a release that prints the year
+            if a.get("restates_eps"):         # (AMGN 2010-2013: the Q4 2009 release's FY2008 for FSP APB 14-1) a release that prints the
+                                              # year before restated: the history takes it until the 10-K (the LMT, SPGI and CB rule)
+                h.update(eps_normalized={**h["eps_normalized"], **a["restates_eps"]},
+                         extended=f'{h["extended"]}; {a["restates_eps_note"]}')
+            if a.get("restates_revenue"):     # (the LLY 2010-2013 encoding, unused in AMGN 2008-2013) a release that prints the year
                                               # before on a revised basis: the history takes it until the 10-K (the JPM rule)
                 h.update(revenue_usd_b={**h["revenue_usd_b"], **a["restates_revenue"]},
                          extended=f'{h["extended"]}; {a["restates_revenue_note"]}')
@@ -257,14 +267,21 @@ def build(as_of, facts, raw, spx, engine, out):
         # no revenue range standing: the latest quarter's product sales growth excluding foreign exchange, as the release states
         # it (the NKE, MSFT, BMY and LLY rule)
         gr = None
-        fwd = [latest["lc_pct"]] * 2
         q2 = latest["quarter"][:2]
-        fwd_label = f"no {fy_now} revenue guide standing, {latest['quarter']} {noun} growth ex-FX"
-        fwd_short, fwd_period = f"{q2} sales ex-FX", latest["quarter"]
+        if latest["lc_pct"] is not None:
+            g_now, g_kind, g_short = latest["lc_pct"], "growth ex-FX", f"{q2} sales ex-FX"
+            g_why = f"growth excluding foreign exchange ({latest['lc_note']})"
+        else:   # (AMGN 2010-2013) the release states no total growth excluding foreign exchange: as reported (the SPGI rule)
+            g_now, g_kind, g_short = latest["ps_pct"], "growth as reported", f"{q2} sales growth"
+            g_why = (f"growth as reported, {latest['ps_pct']:+.1f}% (product sales ${latest['raw']['ps_m']:,.0f}M against "
+                     f"${latest['raw']['ps_prior_m']:,.0f}M; {latest['lc_note']})")
+        fwd = [g_now] * 2
+        fwd_label = f"no {fy_now} revenue guide standing, {latest['quarter']} {noun} {g_kind}"
+        fwd_short, fwd_period = g_short, latest["quarter"]
         fwd_kind = (f"no revenue guide standing" + (f" (withdrawn: '{gx['rev_withdrawn']}', {gx['doc']})" if withdrawn else "") +
-                    f": {latest['quarter']} {noun} growth excluding foreign exchange ({latest['lc_note']})")
-        fy_rev_b = last_rev * (1 + latest["lc_pct"] / 100)
-        fy_rev_label = f"{latest['quarter']} {noun} growth ex-FX, applied to the year"
+                    f": {latest['quarter']} {noun} {g_why}")
+        fy_rev_b = last_rev * (1 + g_now / 100)
+        fy_rev_label = f"{latest['quarter']} {noun} {g_kind}, applied to the year"
     if guides:
         bits = ([f"GAAP EPS ${eps_rng(*ge['eps_guide'])}" + (" (a loss: no P/E, so not used)" if loss_guide else "")]
                 if ge else ["no GAAP EPS range in numbers"]) + \
@@ -322,6 +339,15 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("Reimbursement, label and biosimilar pressure drive the decline, by the company's own\n"
                 "  account; the bear needs new products and cost cuts to stop covering them.")
     theme_summary = "no disruption theme has dated evidence"
+    live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
+    assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD"}, (as_of, "a live theme needs its scope reading for Amgen first", live)
+    why = h["why"]
+    if [k for _, k, _ in live] != ["OFFSHORE"]:   # from CLOUD's 2012-10-30: every live theme with its registered scope (the NEE,
+                                                  # NEM and LLY 2010-2013 wording); no Amgen 10-K to the FY2012 one names cloud
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += ("; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, "
+                f"{scopes}: none names a drug maker, and no Amgen 10-K to this date names cloud computing), so the watch list is "
+                "empty")
     cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (": a loss, no P/E" if loss_guide else "")
             if ge else f"(3) A numeric {fy_now} GAAP EPS guide — none yet")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
@@ -330,7 +356,7 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{latest['next_print'].split(' print')[0]} print)"
     # a print dated AS_OF meets AS_OF's close only if it was public before it: before the open or during the session
-    # (every AMGN release came after the close and is dated the next trading day: public before that day's open)
+    # (every AMGN release came after the close, dated the next trading day, but Q2 2011's, accepted before the open of its day)
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
@@ -353,7 +379,9 @@ def build(as_of, facts, raw, spx, engine, out):
     latest_view = {**latest, "us_pct": us_now, "intl_pct": intl_now}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     pv = lambda v, u="%": "n/r" if v is None else f"{v:+.1f}{u}"
-    volumes = (f"U.S. and international product sales: {geo_note}; {noun} growth ex-FX {latest['lc_pct']:+.0f}% ({latest['lc_note']})"
+    volumes = (f"U.S. and international product sales: {geo_note}; " +
+               (f"{noun} growth ex-FX {latest['lc_pct']:+.0f}% ({latest['lc_note']})" if latest["lc_pct"] is not None else
+                f"{noun} growth as reported {latest['ps_pct']:+.1f}% ({latest['lc_note']})")
                + (f"; {latest['eps_note']}" if latest.get("eps_note") else "")
                + (f"; {latest['note']}" if latest.get("note") else ""))
     lead_name, lead_v = groups[0][0], groups[0][1]       # the largest product: Aranesp (FY2006), Neulasta/NEUPOGEN (FY2007-FY2008)
@@ -385,7 +413,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 PIT_PROFILE = {{
     "kind": "DURABLE",
     "risk": 2,
-    "why": {R(h["why"])},
+    "why": {R(why)},
     "theme_watch": {R(watch)},
     "evidence": [],
 }}
