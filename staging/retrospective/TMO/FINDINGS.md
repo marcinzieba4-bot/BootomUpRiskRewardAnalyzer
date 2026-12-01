@@ -199,3 +199,70 @@ What the labels say (hypotheses):
   against SPY +15.7 and +24.7 points against +19.3): too few dates, all in the 2015-2016 dips, to read as a signal.
 - The robust RICH dates (all eight variants RICH, 125) did better than the non-robust ones (68): +24.4 points against +10.1 versus SPY.
   So robustness did not mark the warnings that held.
+
+## TMO 2018-2021 (hindsight: labels, never inputs)
+
+Written after the 209 outcomes of 2018-01-05 to 2021-12-31 were computed (serially, after one price-cache refresh, every cached price
+file checked to parse), without reading this file's 2008-2017 sections. These are hypotheses about the method, never inputs: no rule,
+parameter or fact of any TMO date changes because of them, and changing a rule would mean a new method version and a full re-run.
+The tables come from `retro/generators/tmo/findings_tables_1821.py` (2y vs SPY: total return less SPY's over the same two years).
+
+
+By class (all 209 dates):
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| CHEAP | 25 | +16.9% | +13.6% | +15.1% | +10.4% (+12.3%) | +15.2% | -27.4% | 24 of 25 |
+| FAIR | 8 | +29.1% | +7.9% | +42.1% | +6.6% (-1.1%) | +37.2% | -25.2% | 6 of 8 |
+| RICH | 176 | +28.8% | +14.2% | +59.5% | +29.9% (+33.5%) | +44.2% | -25.1% | 157 of 176 |
+
+By legacy tier:
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| BUY | 25 | +16.9% | +13.6% | +15.1% | +10.4% (+12.3%) | +15.2% | -27.4% | 24 of 25 |
+| WATCHLIST | 9 | +32.0% | +9.8% | +47.2% | +9.9% (-0.8%) | +42.8% | -24.8% | 7 of 9 |
+| AVOID | 175 | +28.6% | +14.1% | +59.4% | +29.9% (+33.4%) | +44.0% | -25.2% | 156 of 175 |
+
+By year and class:
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| 2018 RICH | 52 | +26.4% | +18.0% | +71.9% | +50.7% (+51.5%) | +44.2% | -23.3% | 52 of 52 |
+| 2019 RICH | 52 | +36.7% | +24.6% | +90.6% | +40.6% (+41.5%) | +63.5% | -24.9% | 52 of 52 |
+| 2020 FAIR | 3 | +63.4% | -1.5% | +111.0% | +21.2% (+23.5%) | +98.8% | -21.5% | 3 of 3 |
+| 2020 RICH | 50 | +39.2% | +5.7% | +46.4% | +17.1% (+15.7%) | +47.7% | -24.7% | 49 of 50 |
+| 2021 CHEAP | 25 | +16.9% | +13.6% | +15.1% | +10.4% (+12.3%) | +15.2% | -27.4% | 24 of 25 |
+| 2021 FAIR | 5 | +8.5% | +13.5% | +0.8% | -2.2% (-1.4%) | +0.2% | -27.4% | 3 of 5 |
+| 2021 RICH | 22 | -8.0% | -0.2% | -13.4% | -15.2% (-18.2%) | -8.8% | -31.1% | 4 of 22 |
+
+By class and robustness (robust: all eight variants give the same class):
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| CHEAP robust | 25 | +16.9% | +13.6% | +15.1% | +10.4% (+12.3%) | +15.2% | -27.4% | 24 of 25 |
+| FAIR not robust | 8 | +29.1% | +7.9% | +42.1% | +6.6% (-1.1%) | +37.2% | -25.2% | 6 of 8 |
+| RICH robust | 162 | +31.5% | +15.1% | +65.0% | +33.6% (+34.5%) | +47.8% | -24.7% | 155 of 162 |
+| RICH not robust | 14 | -2.6% | +3.3% | -4.0% | -12.0% (-16.4%) | +2.9% | -30.0% | 2 of 14 |
+
+SPY-relative 2y excess by class, share of dates beating SPY:
+- CHEAP: 22 of 25
+- FAIR: 3 of 8
+- RICH: 153 of 176
+
+What the labels say (hindsight):
+- **RICH was wrong-signed on 2018-2020 and right on late 2021.** The 154 RICH dates of 2018-2020 earned +46% to +91% over two years on
+  average and beat SPY on 150 of 154 (the 2018-2019 dates +45.7% against SPY on average); the 22 RICH dates of August-December 2021 lost
+  13.4% over two years (-15.2% against SPY, 4 of 22 positive). The anchor is the last full year's GAAP EPS, which trailed the company's
+  adjusted guides by 1.4-2.1x; on the adjusted midpoints (the batch's largest call) 116 dates move, 109 of them RICH to CHEAP, and those
+  116 beat SPY by +32.2% on average over two years (92 of 116). As in the 2014-2017 findings' brief, the GAAP anchor against a
+  non-GAAP guide is the call the labels point to first, now over four more years; it is not adopted (the AVGO, PFE and V rule stands
+  for every ticker, and changing it would be a new method version).
+- **The 25 CHEAP dates of February-July 2021 were right on average** (+15.1% over two years, +10.4% against SPY, 22 of 25 beating it),
+  but they rest on two calls made knowing 2021-2023: FY2020's GAAP EPS with the COVID-19 response revenue in (excluded, all 25 go RICH)
+  and BASE at the latest quarter's 51-53% organic growth in the weeks before the first filed 2021 guide (at 0%, all 25 go FAIR). The
+  move from CHEAP to RICH within 2021 came with the filed FY2021 guides (+11% then +15%), not with a change in the price's position in
+  its window (60th-95th percentile throughout).
+- **The FAIR dates** (March-April 2020's fall; August 2021) split: the three of 2020 beat SPY by +21%, the five of 2021 lagged it by 2%.
+- **Robustness:** the 162 robust RICH dates beat SPY by +33.6% on average; the 14 RICH dates where a variant disagrees lagged it by 12.0%
+  (12 of them September-December 2021, two in February-March 2020).

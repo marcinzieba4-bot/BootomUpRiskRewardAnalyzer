@@ -11,7 +11,8 @@ EPS are raised, each vintage's last-year EPS and revenue are raised, each guide'
 adjusted EPS range (text only: no field) by $0.10, and (TMO 2010-2013) each dividend rate by $0.05 a quarter; a print whose release
 states organic growth keeps it as stated. For 2010-2013: --from 2009-12-19 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31.
 For 2014-2017 (a guide in dollars with no stated growth is raised by $0.5B): --from 2013-12-19 --to 2017-12-31 --start 2014-01-01
---end 2017-12-31.
+--end 2017-12-31. For 2018-2021 (each next-quarter organic growth range is raised by 5 points too): --from 2017-12-19 --to
+2021-12-31 --start 2018-01-01 --end 2021-12-31.
 """
 import argparse
 import contextlib
@@ -89,6 +90,9 @@ for i, g in enumerate(facts0["guides"]):
         if fld in g and (fld != "rev_guide_usd_b" or "rev_growth" not in g):   # (TMO 2014-2017) a dollar range with no stated growth
             cs.append((f"FY{g['fy']} {fld} of {g['published']} ({g['doc']}), +{step:g}", g["published"],
                        lambda f, i=i, fld=fld, step=step: f["guides"][i].update({fld: [x + step for x in f["guides"][i][fld]]})))
+    for j, qg in enumerate(g.get("q_rev_guide", [])):   # (TMO 2018-2021) each next-quarter organic growth range, +5 points
+        cs.append((f"{qg['quarter']} q_rev_guide of {g['published']} ({g['doc']}), +5", g["published"],
+                   lambda f, i=i, j=j: f["guides"][i]["q_rev_guide"][j].update(pct=[x + 5 for x in f["guides"][i]["q_rev_guide"][j]["pct"]])))
 for i, d in enumerate(facts0["dividends"]):      # (TMO 2010-2013) each dividend rate, +$0.05 a quarter
     if inside(d):
         cs.append((f"dividend of {d['published']}, +$0.05 a quarter", d["published"],
