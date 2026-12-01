@@ -32,6 +32,14 @@ Stryker 10-K of FY2006-FY2008 calls its business cyclical (the MU, CAT and MMM r
 for a medical technology company in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, and any other live
 theme, until an encoding is decided.
 
+From 2010 (retro/README.md, "SYK 2010-2013"): four more vintages (the FY2009-FY2012 10-Ks; the company's adjusted EPS, as decided in
+2008); the guides of the January preliminary-results 8-Ks (2010-2013) and the 8-K of 2010-12-10 count like the releases' (their sales
+figures are no print); FY2012's 'double-digit' EPS growth, with its stated minimum, is words and a bound (no field, the last full
+year's EPS stands to the Q3 2012 range); the Q3 2013 organic sales range is that year's sales guide (rev_basis, the MMM organic rule);
+from Q1 2011 the releases report Reconstructive, MedSurg and Neurotechnology and Spine, so the Orthopaedic Implants signal is None (n/r,
+scored at BASE: the engine is None-tolerant); each vintage's dividend is the quarterly rate its 10-K states as declared in the fourth
+quarter, times four; from CLOUD's 2012-10-30 the 'why' quotes every live theme's scope (CLOUD and OFFSHORE are scoped to IT).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2006-2009 was accepted after the 16:00 close and counts from the next trading
 day; three of them (Q1, Q2 and Q3 2008, released on Thursdays) count from a Friday, which is that week's date (the SCHW 2014-2017
@@ -41,6 +49,7 @@ Output goes to staging/retrospective/SYK until the series is added to the archiv
 
 Usage
   python3 retro/build_syk.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_syk.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_syk.py 2008-01-25
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/SYK/<AS_OF>
 """
@@ -70,7 +79,9 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "ortho_cc_pct", "gross_margin", "gross_margin_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m", "rows",
               "next_print", "note", "fy_actual"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "eps_guide_note", "eps_quote", "rev_guide_cc", "rev_quote", "fx_guide",
-              "fx_quote", "prelim_quote", "rev_note"}
+              "fx_quote", "prelim_quote", "rev_note",
+              # (SYK 2010-2013) EPS growth in words with a minimum (a bound: no field) and the organic basis of the Q3 2013 sales range
+              "eps_words", "eps_words_note", "bound_quote", "rev_basis"}
 DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note"}
 LATER_FACTORS = {}                          # Yahoo's SYK series records no factor after 2004-05-17 (asserted on every date)
 
@@ -224,11 +235,13 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = f"{fy_e}: no EPS guide for the year yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     if gr:                                             # the fiscal-year constant-currency net sales growth range (no next-quarter guide)
         fwd = list(gr["rev_guide_cc"])
-        fwd_kind = f"{fy_now} constant-currency net sales growth guide {pct_range(*fwd)} ({gr['doc']}; no next-quarter guide)"
-        fwd_label, fwd_short, fwd_period = f"{fy_now} constant-currency sales guide", f"{fy_now} cc guide", fy_now
+        basis = "organic" if gr.get("rev_basis") else "constant-currency"   # (SYK 2010-2013) the Q3 2013 range is organic
+        fwd_kind = f"{fy_now} {basis} net sales growth guide {pct_range(*fwd)} ({gr['doc']}; no next-quarter guide)"
+        fwd_label, fwd_short = f"{fy_now} {basis} sales guide", f"{fy_now} {'organic' if gr.get('rev_basis') else 'cc'} guide"
+        fwd_period = fy_now
         fxg = list(gf["fx_guide"]) if gf and gf["published"] >= gr["published"] else None
         fx_txt = f" + the {fy_now} currency effect {pct_range(*fxg)} ({gf['doc']})" if fxg else " (no currency guide with it)"
-        fy_rev_label = f"{fy_now} constant-currency sales guide midpoint{fx_txt}, applied to {h['fy_label']} net sales"
+        fy_rev_label = f"{fy_now} {basis} sales guide midpoint{fx_txt}, applied to {h['fy_label']} net sales"
         fy_rev_b = last_rev * (1 + (sum(fwd) / 2 + (sum(fxg) / 2 if fxg else 0)) / 100)
     else:                                              # none: the latest quarter's constant-currency growth as stated (LLY)
         fwd = [latest["cc_pct"]] * 2
@@ -239,8 +252,12 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_gross_margin"]       # no margin guide: no step
     if guides:
-        bits = ([f"EPS {eps_fig} ({ge['eps_guide_note']})"] if ge else []) + \
-               ([f"constant-currency net sales {pct_range(*gr['rev_guide_cc'])}"] if gr else ["no sales guide in numbers"]) + \
+        gw = next((g for g in reversed(guides) if "eps_words" in g), None)   # (SYK 2010-2013) words and a bound: no EPS field
+        words = ([f"EPS in words, '{gw['eps_words']}' ({gw['doc']}; {gw['eps_words_note']})"]
+                 if gw and (not ge or gw["published"] > ge["published"]) else [])
+        bits = ([f"EPS {eps_fig} ({ge['eps_guide_note']})"] if ge else []) + words + \
+               ([f"{'organic' if gr.get('rev_basis') else 'constant-currency'} net sales {pct_range(*gr['rev_guide_cc'])}" +
+                 (f" ({gr['rev_basis']})" if gr.get("rev_basis") else "")] if gr else ["no sales guide in numbers"]) + \
                ([f"currency effect {pct_range(*gf['fx_guide'])} (bridge only)"] if gf else []) + ["no margin guide"]
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
@@ -285,18 +302,26 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a medical technology company on
     # these dates (OFFSHORE is scoped to IT services) ──
-    live = sorted(((t["live_from"], k) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for SYK first", live)
+    live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for SYK first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers medical devices"
     theme_summary = "no theme in the registry is live for a medical technology company on this date; none has dated evidence"
     key_tail = ("Two segments, implants for elective and trauma procedures and equipment\n"
                 "  bought from hospital capital budgets; the bear needs both to slow at once.")
+    if h["groups"][0][0] == "Reconstructive":   # (SYK 2010-2013) three segments from the FY2011 10-K
+        key_tail = ("Three segments, implants for elective and trauma procedures, equipment bought\n"
+                    "  from hospital capital budgets, and neurotechnology and spine; the bear needs all three to slow.")
     why = h["why"]
+    if len(live) > 1:   # (SYK 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the MMM and UNH wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = why.rstrip(".") + (f"; no disruption theme in the registry is live for a medical technology company on this date (of the live themes, "
+                f"{scopes}: none names medical devices), so the watch list is empty; {h['cloud_note']}")
+        theme_summary = "no theme in the registry is live for a medical technology company on this date (CLOUD and OFFSHORE are scoped to IT)"
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
             f"(3) The {fy_now} outlook — none yet")
-    cat4 = (f"(4) {fy_now} constant-currency sales guide {pct_range(*gr['rev_guide_cc'])} ({gr['doc']})" if gr else
+    cat4 = (f"(4) {fy_now} {'organic' if gr.get('rev_basis') else 'constant-currency'} sales guide {pct_range(*gr['rev_guide_cc'])} ({gr['doc']})" if gr else
             f"(4) A {fy_now} sales guide in numbers — none yet")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -331,8 +356,10 @@ def build(as_of, facts, raw, spx, engine, out):
     split_txt = ("; per-share figures published before each two-for-one split (" +
                  ", ".join(f"effective {s['effective']}, {s['source']}" for s in window_splits) +
                  ") restated to the AS_OF share basis") if window_splits else ""
-    activity = (f"Activity: {latest['quarter']} constant-currency net sales {latest['cc_pct']:+.1f}%, Orthopaedic Implants "
-                f"{latest['ortho_cc_pct']:+.1f}% constant currency, net sales {latest['sales_pct']:+.1f}% as reported")
+    ortho_txt = (f"Orthopaedic Implants {latest['ortho_cc_pct']:+.1f}% constant currency" if latest["ortho_cc_pct"] is not None else
+                 "Orthopaedic Implants n/r (three segments from Q1 2011: Reconstructive, MedSurg, Neurotechnology and Spine)")
+    activity = (f"Activity: {latest['quarter']} constant-currency net sales {latest['cc_pct']:+.1f}%, {ortho_txt}, "
+                f"net sales {latest['sales_pct']:+.1f}% as reported")
     franchise_q = (f"{latest['quarter'].split()[0]} constant currency {latest['cc_pct']:+.1f}%, gross margin {latest['gross_margin']:.2f}% "
                    f"({latest['gross_margin_bp']:+.0f}bp)")
     LATEST = {k: latest.get(k) for k in latest_keys}
