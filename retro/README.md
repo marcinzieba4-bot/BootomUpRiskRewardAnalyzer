@@ -40845,7 +40845,14 @@ Controls and checks (before any outcome):
   none.
 - **Regression:** the shared code is untouched but for the firewall tool's TMO entry and `taxonomy_eras.json`'s four terms; rebuilding MMM
   and HON's early 2008 dates changes nothing.
-- **Firewall:** run after this section was committed and pushed, before any outcome (below).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 13 cutoffs (2008-01-11, every print, vintage and recast date of the range, and 2010-01-01: 1 to 105 dates each), 0 files changed and
+  no planted text. The plants: a print with absurd revenues, organic growth, margins, EPS, notes and raw figures and absurd full-year
+  actuals; a later vintage whose texts, figures, groups, window start and excluded year are planted; a later guide with every field TMO's
+  guides carry for every guided year and the cutoff's year; a later dividend, listing, event and company name; prices from the cutoff
+  multiplied by 10 (no split can be planted: Yahoo's series has none after the cutoffs). As positive controls, a planted print dated
+  2008-07-01 with its own source reaches 2008-07-03 (its text in the model) and not 2008-06-27; the same print citing a source published
+  after AS_OF stops at the builder's check that every source is public on AS_OF.
 
 Seen in the build (method behaviour, not tuned). The window holds Thermo Electron's own 2000-2009 days on its own continuing-operations EPS:
 2000-2001's small earnings ($0.31, $0.41) and 2006-2007's FY06 $0.82 give a two-humped distribution (about 15-26x and 50-70x), so the median
