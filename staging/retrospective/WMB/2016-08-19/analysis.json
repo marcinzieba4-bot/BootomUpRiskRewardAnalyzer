@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WMB",
+ "company": "The Williams Companies, Inc.",
+ "as_of": "2016-08-19",
+ "price_date": "2016-08-19",
+ "price": 27.68,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); natural gas production, midstream and pipeline signals with Williams' rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are primarily an energy infrastructure company focused on connecting North America’s significant hydrocarbon resource plays to markets for natural gas, NGLs, and olefins.' 'Prices for NGLs, olefins, natural gas, oil and other commodities, are volatile and this volatility has and could continue to adversely affect our financial results, cash flows, access to capital and ability to maintain our existing businesses.' (the FY2015 10-K's own words; no Williams 10-K of FY2006-FY2015 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a natural gas pipeline and midstream company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names gas transmission, gathering, processing or olefins, and no Williams 10-K names cloud computing), so the watch list is empty; ENERGY_TRANSITION's reserves and refining are out of scope: Williams holds no reserves of its own and refines nothing, the reserves its systems connect being its producers' ('We do not obtain independent evaluations of natural gas and NGL reserves connected to our systems and processing facilities.'); its greenhouse gas risk factor: 'In addition, climate change regulations and the costs associated with the regulation of emissions of greenhouse gases (“GHGs”) have the potential to affect our business.' (text only); the 10-K's one 'cloud' and one 'e-commerce' are in its directors' biographies: 'He has also served as a director of Cloud Peak Energy, Inc.' 'Cleveland was responsible for Lockheed Martin’s information technology vision, consolidating its resources, implementing e-commerce initiatives, leveraging economies of scale, and supporting its businesses.' (text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are primarily an energy infrastructure company focused on connecting North America’s significant hydrocarbon resource plays to markets for natural gas, NGLs, and olefins.' 'Prices for NGLs, olefins, natural gas, oil and other commodities, are volatile and this volatility has and could continue to adversely affect our financial results, cash flows, access to capital and ability to maintain our existing businesses.' (the FY2015 10-K's own words; no Williams 10-K of FY2006-FY2015 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry is live for a natural gas pipeline and midstream company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names gas transmission, gathering, processing or olefins, and no Williams 10-K names cloud computing), so the watch list is empty; ENERGY_TRANSITION's reserves and refining are out of scope: Williams holds no reserves of its own and refines nothing, the reserves its systems connect being its producers' ('We do not obtain independent evaluations of natural gas and NGL reserves connected to our systems and processing facilities.'); its greenhouse gas risk factor: 'In addition, climate change regulations and the costs associated with the regulation of emissions of greenhouse gases (“GHGs”) have the potential to affect our business.' (text only); the 10-K's one 'cloud' and one 'e-commerce' are in its directors' biographies: 'He has also served as a director of Cloud Peak Energy, Inc.' 'Cleveland was responsible for Lockheed Martin’s information technology vision, consolidating its resources, implementing e-commerce initiatives, leveraging economies of scale, and supporting its businesses.' (text only). durable franchise (obsolescence risk 2/5); price rich; +105% to EPP floor; model-vs-market gap -1.21; conservative 2yr -11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 13.5,
+  "epp_gap_pct": 105.0,
+  "epp_adj": -0.2,
+  "proxy_composite": 1.7,
+  "sca": -0.027,
+  "adj_composite": 1.472,
+  "market_composite": 2.68,
+  "adj_gap": -1.21,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -10.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.08,
+    "pe": 23.0,
+    "price": 2,
+    "desc": "EPS -61.1%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.46,
+    "pe": 36.5,
+    "price": 17,
+    "desc": "EPS -7.9%/yr (Q2 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 0.54,
+    "pe": 48.5,
+    "price": 26,
+    "desc": "EPS +0.0%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 1.9,
+    "pe": 78.3,
+    "price": 149,
+    "desc": "EPS +87.5%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.0,
+   "adj_gap": -1.21,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.79,
+   "epp_gap_pct": 105.0,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.0,
+   "adj_gap": -1.56,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.0,
+   "adj_gap": -1.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.0,
+   "adj_gap": -1.28,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.0,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 83.1,
+   "adj_gap": -1.11,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 105.0,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "WMB (retrospective, 2016-08-19) ✕ AVOID — Ratio B infx (92.8% downside to Bear $2 / +-6.1% upside to Bull $26) | Adj composite 1.47 vs market 2.68: gap -1.21 [OVERVALUED] | +105% above the EPP floor $14 (25x FY16E $0.54) | Conservative 2-yr case: -10.7% total (-5.4%/yr) | At 51.3x FY16E the 15% hurdle price $37 sits above the BULL case; Midstream segment profit n/r and E&P segment profit n/r in Q2 2016, forward revenues -5.6% (no FY16 revenue guide in numbers, Q2 2016 revenues as reported); no theme in the registry is live for a gas pipeline, midstream and olefins company on this date (CLOUD and OFFSHORE are scoped to IT, ECOMMERCE to retail, STREAMING to TV, ENERGY_TRANSITION to reserves and refining).",
+ "sources": [
+  {
+   "id": "WB69",
+   "published": "2016-02-29",
+   "filed": "accepted 2016-02-26 17:32 ET, after the close: counts from 2016-02-29",
+   "title": "Williams FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726316000021/0000107263-16-000021.txt",
+   "supports": "history vintage FY2015; the 'why'"
+  },
+  {
+   "id": "WB68",
+   "published": "2016-02-18",
+   "filed": "accepted 2016-02-17 17:28 ET, after the close: counts from 2016-02-18",
+   "title": "Williams Q4 2015 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312516467289/0001193125-16-467289.txt",
+   "supports": "Q4 2015: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB65",
+   "published": "2015-05-07",
+   "filed": "accepted 2015-05-06 17:33 ET, after the close: counts from 2015-05-07",
+   "title": "Williams 8-K: Items 6, 7, 7A and 8 of the FY2014 10-K recast for the merger of Williams Partners and Access Midstream Partners (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726315000009/0000107263-15-000009.txt",
+   "supports": "history vintage FY2014 (recast for the segment change)"
+  },
+  {
+   "id": "WB62",
+   "published": "2015-02-19",
+   "filed": "accepted 2015-02-18 16:49 ET, after the close: counts from 2015-02-19",
+   "title": "Williams Q4 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312515052850/0001193125-15-052850.txt",
+   "supports": "Q4 2014: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB59",
+   "published": "2014-05-23",
+   "filed": "accepted 2014-05-22 16:46 ET, after the close: counts from 2014-05-23",
+   "title": "Williams 8-K: Items 6, 7, 7A and 8 of the FY2013 10-K recast for the Canada dropdown (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000010726314000009/0000107263-14-000009.txt",
+   "supports": "history vintage FY2013 (recast for the segment change)"
+  },
+  {
+   "id": "WB56",
+   "published": "2014-02-20",
+   "filed": "accepted 2014-02-19 17:26 ET, after the close: counts from 2014-02-20",
+   "title": "Williams Q4 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312514059013/0001193125-14-059013.txt",
+   "supports": "Q4 2013: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB52",
+   "published": "2013-02-28",
+   "filed": "accepted 2013-02-27 16:19 ET, after the close: counts from 2013-02-28",
+   "title": "Williams FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312513080025/0001193125-13-080025.txt",
+   "supports": "history vintage FY2012; the 'why'"
+  },
+  {
+   "id": "WB51",
+   "published": "2013-02-21",
+   "filed": "accepted 2013-02-20 17:19 ET, after the close: counts from 2013-02-21",
+   "title": "Williams Q4 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312513067480/0001193125-13-067480.txt",
+   "supports": "Q4 2012: revenues, operating income, income from continuing operations before income taxes, adjusted and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB45",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-27 20:47 ET, after the close: counts from 2012-02-28",
+   "title": "Williams FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312512082513/0001193125-12-082513.txt",
+   "supports": "history vintage FY2011 (WPX Energy discontinued); the 'why'"
+  },
+  {
+   "id": "WB44",
+   "published": "2012-02-23",
+   "filed": "accepted 2012-02-22 17:20 ET, after the close: counts from 2012-02-23",
+   "title": "Williams Q4 2011 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312512073016/0001193125-12-073016.txt",
+   "supports": "Q4 2011: revenues, operating income, income from continuing operations before income taxes, adjusted and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB39",
+   "published": "2011-06-02",
+   "filed": "accepted 2011-06-01 17:06 ET, after the close: counts from 2011-06-02",
+   "title": "Williams 8-K: Items 6, 7 and 8 of the FY2010 10-K recast for the Midstream Canada & Olefins segment and the Arkoma operations as discontinued operations (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095012311055801/0000950123-11-055801.txt",
+   "supports": "history vintage FY2010 (recast for the Arkoma operations as discontinued operations)"
+  },
+  {
+   "id": "WB32",
+   "published": "2010-05-27",
+   "filed": "accepted 2010-05-26 17:13 ET, after the close: counts from 2010-05-27",
+   "title": "Williams 8-K: Items 6, 7 and 8 of the FY2009 10-K recast for the new segments (Williams Partners, Exploration & Production, Other) (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095012310053287/0000950123-10-053287.txt",
+   "supports": "history vintage FY2009 (recast for the segment change)"
+  },
+  {
+   "id": "WB14",
+   "published": "2009-08-27",
+   "filed": "accepted 2009-08-27 06:02 ET, before the open",
+   "title": "Williams 8-K: Items 6, 7 and 8 of the FY2008 10-K revised for certain Venezuela operations as discontinued operations (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095012309038414/0000950123-09-038414.txt",
+   "supports": "history vintage FY2008 (recast for the Venezuela operations)"
+  },
+  {
+   "id": "WB70",
+   "published": "2016-05-05",
+   "filed": "accepted 2016-05-04 17:26 ET, after the close: counts from 2016-05-05",
+   "title": "Williams Q1 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312516577973/0001193125-16-577973.txt",
+   "supports": "Q1 2016: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB71",
+   "published": "2016-08-02",
+   "filed": "accepted 2016-08-01 17:21 ET, after the close: counts from 2016-08-02",
+   "title": "Williams Q2 2016 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312516666833/0001193125-16-666833.txt",
+   "supports": "Q2 2016: revenues, operating income, income before income taxes, adjusted and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB17",
+   "published": "2007-08-02",
+   "filed": "accepted 2007-08-02 07:45 ET, before the open",
+   "title": "Williams Q2 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095013407016560/0000950134-07-016560.txt",
+   "supports": "Q2 2007: revenues, operating income, income from continuing operations before income taxes, the Exploration & Production and Midstream Gas & Liquids segment profit, recurring and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB43",
+   "published": "2011-12-01",
+   "filed": "accepted 2011-12-01 15:21 ET, during the session",
+   "title": "Williams 8-K: the spin-off of WPX Energy, Inc. approved, with its distribution ratio, record date and distribution date (Item 8.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000119312511327408/0001193125-11-327408.txt",
+   "supports": "the distribution of WPX Energy common stock (one share for every three Williams shares)"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-08-19",
+   "title": "Yahoo Finance daily prices, The Williams Companies, Inc. common stock (NYSE: WMB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WMB/history",
+   "supports": "close $27.68 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2006-08-21 (days before 2012-01-03 as traded, with WPX Energy)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}
