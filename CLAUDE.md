@@ -1461,7 +1461,7 @@ touching either directory.
   factor and its own tool); Clario joins the anachronism list; RICH 142, CHEAP 84, FAIR 30 of 256 dates; the signals at BEAR move 113
   classes, the adjusted EPS guides 111, at XBULL 93, FY2020-FY2021 excluded 41, a five-year window 41; built in a new session without
   opening the 2008-2021 outcomes or findings (retro/README.md, "TMO 2022-2026").
-  AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2021-12-31 so far),
+  AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the LLY machinery
   (`build_amgn.py`, `amgn_engine.py.tmpl`, `retro/generators/amgn/`); prices as traded (Yahoo's 1999 splits precede every window); EPS is
   GAAP diluted (the company's adjusted EPS also removes stock option expense and the amortization of acquired intangibles, ENBREL's
@@ -1516,7 +1516,21 @@ touching either directory.
   only); every release after the close; RICH 208, FAIR 1 of 209 dates; the non-GAAP guides move 109 classes, the signals at XBULL 100, a
   five-year window 26, FY2017 kept at GAAP 1 class and 91 tiers; a first-draft text leak ("the 2017 Tax Act", the 10-K's later name, in
   the Q4 2017 print's note) was caught by `selftext.py` and fixed before `retro_tool run`; built in a new session without opening the
-  2008-2017 outcomes or findings (retro/README.md, "AMGN 2018-2021").
+  2008-2017 outcomes or findings (retro/README.md, "AMGN 2018-2021"). From 2022 (a full-data batch, `gen_amgn_2226.py` appending
+  to the 2008-2021 sheet, every earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the last-date rule), none refused,
+  no Yahoo factor; AMGN's last range (988 dates in all); the FY2021-FY2025 10-Ks reserve Item 6, so three statement years per vintage, the
+  rest carried (no restatement); GAAP every year (FY21 $10.28, FY22 $12.11, FY23 $12.49, FY24 $7.56, FY25 $14.23; the listed charges,
+  2021's Five Prime IPR&D among them, under half each year's income, and the BeiGene (BeOne) gains read as recurring equity marks), FY2017
+  still excluded ("10-yr ex-FY17"), so BEAR is 2021's -16.5%/yr, then 2024's -39.5%/yr from the Q4 2024 print; the GAAP EPS ranges'
+  midpoints and the dollar total revenue ranges as before; the Q4 2021 release gives no 2022 guide (an unfiled Business Review), so FY21's
+  $10.28 and Q4 2021's -1.0% product sales growth stand for 11 dates; the Q4 2022 to Q2 2023 guides exclude the pending Horizon
+  acquisition, as published, and its closing 8-K of 2023-10-06 is words, so they stand to the Q3 2023 print (the one release before the
+  open); Horizon and ChemoCentryx in the figures as published; dividends $1.94 to $2.52 from the 10-Ks (no release states a new rate
+  first); DURABLE; GENAI (from the FY2023 10-K, AI in Amgen's own R&D) and GLP1 (Amgen's own obesity candidate, AMG 133 then MariTide:
+  read as Amgen's own market, the LLY reading) out of scope, with CLOUD, ENERGY_TRANSITION and EV, each 10-K's words quoted
+  (`theme_quotes`, new in `build_amgn.py`, text only); "MariTide" joins the anachronism list; RICH 242, CHEAP 14 (2023-04-28 to
+  2023-07-28) of 256 dates; the non-GAAP guides move 200 classes, the signals at XBULL 22, FY2017 kept at GAAP 8, FY2024 excluded 0;
+  built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "AMGN 2022-2026").
   SYK (Stryker Corporation, NYSE: SYK, CIK 310764), the fifty-third ticker, sits in `staging/retrospective/SYK` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the MMM machinery (`build_syk.py`,
   `syk_engine.py.tmpl`, `retro/generators/syk/`); Yahoo's two-for-one splits of 2000-05-15 and 2004-05-17 are the `splits` records
