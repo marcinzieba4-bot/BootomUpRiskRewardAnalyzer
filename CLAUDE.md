@@ -1544,7 +1544,7 @@ touching either directory.
   anachronism added; RICH 197, FAIR 12 (2019-01-31 to 2019-04-18, on FY18's $9.34) of 209 dates; a five-year window moves 43 classes, the
   signals at XBULL 41, FY2018 excluded 12; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md,
   "SYK 2018-2021").
-  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2021-12-31 so far),
+  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the OKE machinery (`build_wmb.py`,
   `wmb_engine.py.tmpl`, `retro/generators/wmb/`) with WM's Q4 full-year extension (`fy_actual`: every release is before the open and a
   weekly date falls between each Q4 release and its 10-K); prices as traded (Yahoo's 2012-01-03 WPX Energy factor follows every date and is
@@ -1609,6 +1609,22 @@ touching either directory.
   and CRYPTO out of scope (no FY2017-FY2020 10-K uses their words, `absent_words`, text only), ENERGY_TRANSITION still out of scope;
   Trace Midstream, NorTex, MountainWest and Socrates join the anachronism list; CHEAP 161, RICH 43, FAIR 5 of 209 dates (RICH on
   every date to 2018-10-26, CHEAP on every date from 2019-02-15); GAAP EPS throughout moves 122 classes, a five-year window 41, the signals at BEAR 40,
-  no EPS guide 15; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "WMB 2018-2021").
+  no EPS guide 15; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "WMB 2018-2021"). From 2022 (a full-data batch,
+  `gen_wmb_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the
+  last-date rule), none refused, no Yahoo factor; six more vintages (the FY2021-FY2025 10-Ks, none with selected financial data, so three
+  statement years each, the rest carried, and the segment recast 8-K of 2022-05-02, a vintage of its own), all on B4; EPS the company's
+  adjusted diluted EPS (FY21 $1.36, FY22 $1.82, FY23 $1.91, FY24 $1.92, FY25 $2.10; GAAP $1.24, $1.67, $2.68 with the Energy Transfer
+  litigation gain, $1.82, $2.14), from continuing operations from 2023 (the litigation-related discontinued charges outside it), no year
+  excluded; current-FY EPS the midpoint of each guidance reconciliation's adjusted EPS range, from the Q2 2026 release the 'Midpoint'
+  column alone ($2.35, a point, the OKE rule), used as published although it includes the then pending Momentum Midstream acquisition (no
+  stand-alone figure; 7 classes); the Q4 releases before the open except Q4 2024's, each Q4 quarter the year less the nine months; share
+  counts in millions from the Q3 2025 release; still no revenue or margin guide in numbers (BASE the latest quarter's revenue growth plus
+  the buyback); dividends $0.425 to $0.525 a quarter from the 10-Ks and, from Q4 2022, the Q4 releases' "has increased the dividend"
+  sentences; Trace, NorTex, MountainWest, the Gulf Coast storage and Momentum (September 2026) as published; DURABLE; GENAI and GLP1 out of
+  scope (no 10-K uses generative, GLP-1 or obesity; the FY2024-FY2025 10-Ks' AI, cloud and data center sentences quoted, `ai_words`, text
+  only); Gulf of America, Power Innovation, Transmission, Power & Gulf and Momentum Midstream join the anachronism list; CHEAP 141, FAIR 78,
+  RICH 37 of 256 dates (CHEAP on all 110 to 2024-02-09); a five-year window moves 151 classes, the signals at BEAR 121, GAAP EPS
+  throughout 94, no EPS guide 51; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
+  "WMB 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

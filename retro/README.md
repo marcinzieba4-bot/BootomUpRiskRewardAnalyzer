@@ -43745,6 +43745,187 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WMB/FINDINGS.md` (2018-2021 section): hypotheses, never inputs.
 
+### WMB 2022-2026
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for WMB, 2022-2026. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` (4cef3c02, "Merge WMB 2018-2021"), as the coordinating session named it; nothing else was
+merged in. The range is the weekly dates of 2022-01-01 to 2026-11-27 (the last-date rule of the other 2022-2026 batches), WMB's last
+range. Built in a new session without opening the 2008-2021 outcomes or findings (`staging/retrospective/WMB/FINDINGS.md`, `SERIES.md`,
+the `outcome.json` files); the root `wmb_signal_model.py` and any WMB profile in `data/business_profiles.json`,
+`scripts/quality_classify.py` and `reports/*.json` are 2026 analyses and were not opened. Every judgement call below was decided before
+any 2022-2026 outcome was computed.
+
+```bash
+python3 -I retro/generators/wmb/gen_wmb_2226.py --filings <dir> --facts-in <2008-2021 sheet>   # -> retro/facts/WMB.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_wmb_2226.json                                  # 356/356
+python3 retro/build_wmb.py --weekly 2008-01-01 2021-12-31                                         # the 732 earlier models, byte-identical
+python3 retro/build_wmb.py --weekly 2022-01-01 2026-11-27                                         # 256 dates, 2022-01-07 .. 2026-11-27
+python3 retro/generators/wmb/controls_wmb.py --from 2021-11-03 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27
+python3 retro/generators/wmb/sens_wmb_2226.py <scratch>
+python3 retro/tools/firewall.py 2026-11-28 WMB      # and the cutoffs listed below
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address), and `efts.sec.gov` answered the same client for the anachronism dates.
+The 2008-2021 sheet is the `--facts-in` (the committed `retro/facts/WMB.json` of 4cef3c02); its four generators were not re-run here, as
+their downloads were not fetched again, and the new generator asserts every earlier fact unchanged. One earlier filing is read again:
+the Q3 2021 release (WB100, in the sheet since 2021-11-02), for the nine months the Q4 2021 quarter is derived from (its quarter
+asserted equal to the sheet's).
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K exhibit
+99.1: the consolidated statement of income, the balance sheet's cash, the reconciliation of income to adjusted income with its quarterly
+columns, each year's guidance reconciliation, the summary and guidance text); the statements of income and cash flows, the segment note
+(FY2021-FY2023) or the revenue note's table by segment (FY2024-FY2025), the business description, the commodity price, greenhouse gas
+and reserves risk factors and the dividend sentences of the FY2021-FY2025 10-Ks, each 10-K also searched for the live themes' words; the
+8-K of 2022-05-02 that re-files Items 7, 7A and 8 of the FY2021 10-K for the 2022 segment change. Every other 8-K of 2022 to 2026 was read
+by its items and first paragraph: officers and directors (with their press releases), the meeting votes, the debt offerings (Items 7.01,
+8.01 and 1.01) and the credit agreements of 2025-11-20, 2025-12-01 and 2026-05-20, the two Item 7.01 8-Ks of 2025-03-03 and 2025-10-01
+(power generation projects raising the year's growth capex and leverage guide, no EPS figure), the Item 7.01 8-K of 2026-07-13 (the power
+projects' joint venture with Blackstone: "All other per-share guidance ranges remain unchanged.", words) and the resale prospectus 8-Ks of
+2026-09-03 and 2026-11-02 (up to 26,874,496 shares registered for selling securityholders); none states an EPS figure for Williams. **Not
+read:** the 10-Qs, the proxy statements, the S-3 and its prospectus supplements, the earnings presentations and calls (not filed; the
+releases cite them), and Momentum Midstream's acquisition agreement. The fact sheet is extended by
+`retro/generators/wmb/gen_wmb_2226.py`; every earlier fact is asserted unchanged and the 732 earlier models rebuild byte-identically. The
+source ids are `WB101`-`WB126`.
+
+- **Release timing.** Every Q1-Q3 earnings 8-K was accepted after the close and counts from the next trading day; the Q4 releases were
+  accepted before the open (2022-02-22, 2023-02-21, 2024-02-14 and 2026-02-10) except Q4 2024's (2025-02-12 after the close, counting from
+  2025-02-13), so the weekly date is the trading day after each (the builder's rule). Each Q4 release came at least a weekly date before
+  its 10-K (FY2021 2022-02-28 after the close, FY2022 2023-02-27 before the open, FY2023 2024-02-21 after the close, FY2024 2025-02-25
+  after the close, FY2025 2026-02-24 during the session), so the Q4 print's full year extends the history until the 10-K (`fy_actual`).
+- **Two release layouts, each read by its own tables** (the generator's docstring): Q1-Q3, the statement with the quarter and the
+  year-ago quarter; **Q4, whose statement gives the three years only, so the quarter's revenues, operating income and pre-tax income are
+  the year less the Q3 release's nine months (both years; the 2018-2021 reading)**, each Q4 derivation asserted to reproduce the year-ago
+  quarter the next Q4 release derives. The EPS and diluted shares of every print come from the reconciliation's quarterly columns.
+  **Share counts are in thousands to the Q2 2025 release and in millions from the Q3 2025 release and in the FY2025 10-K**, each read by
+  its own label; the FY2025 10-K's rounded 2023-2025 counts (1,223, 1,223, 1,225 million) replace the earlier exact ones (the LLY and OKE
+  reading). The derived Q4 quarters' dollar figures are the self-text misses below.
+- **One basis, B4,** throughout. The 2023 loss from discontinued operations ($97 million, litigation-related charges of former
+  operations; no earlier year restated) is outside the EPS read, which is from continuing operations, as the reconciliation labels it from
+  the Q2 2023 release. The acquisitions the releases name (Trace Midstream's Haynesville assets and NorTex in 2022, MountainWest in 2023,
+  the Gulf Coast storage portfolio in 2024, Momentum Midstream in September 2026) and Sequent (from 2021-07-01) are in the figures as
+  published; Momentum's shares reach the Q3 2026 print's diluted count (1,239 million). Affiliates are never priced.
+- **Six new vintages** (the ten fiscal years to the latest one, each year from the latest filing that reports it): the FY2021 10-K
+  (2022-03-01), the 8-K of 2022-05-02 (2022-05-03), the FY2022 10-K (2023-02-27), the FY2023 10-K (2024-02-22), the FY2024 10-K
+  (2025-02-26) and the FY2025 10-K (2026-02-24). **No 10-K of the range has selected financial data (Item 6)**, so each takes the three
+  years of its statement of income and carries the earlier years (`statement_years`, the FY2020 reading). The recast 8-K is a vintage of
+  its own (the MSFT recast rule) and changes segments only (the NGL and natural gas marketing services moved from West into Gas & NGL
+  Marketing Services; every consolidated figure the models read asserted equal to the 10-K's). FY2011 leaves with the FY2021 10-K, and one
+  year each with the later ones (FY2016 is the first year of the FY2025 vintage). The segment bridge (display) leaves out a segment whose
+  total revenues are negative: Sequent's $(86) million in the FY2021 10-K (its marketing revenues net of the other adjustments), named in
+  the basis.
+- **EPS: the company's adjusted diluted EPS on B4, as from the Q4 2011 release.** Each reconciliation removes only the items it lists
+  ("Adjusted EBITDA further excludes items of income or loss that we characterize as unrepresentative of our ongoing operations."):
+  2021 $1.36 (GAAP $1.24), 2022 $1.82 (GAAP $1.67), 2023 $1.91 (GAAP $2.68 from continuing operations, with the $534 million net gain from
+  the Energy Transfer litigation judgment), 2024 $1.92 (GAAP $1.82), 2025 $2.10 (GAAP $2.14). No release of the range recasts an earlier
+  year's adjusted EPS (asserted; the Q4 2021 release's Q3 2021 quarter, $0.35, against the Q3 2021 release's $0.34, is a quarter, read as
+  each release shows its year-ago quarter), and no year is a loss on the measure, so none is excluded. GAAP throughout moves 94
+  classes (below).
+- **Current-FY EPS: the midpoint of the latest adjusted diluted EPS guide for the year,** from each guidance reconciliation ('Adjusted
+  diluted earnings per common share', from the Q3 2023 release 'Adjusted income from continuing operations - diluted earnings per common
+  share'), else the last full year's (the rollover rule): 2022 $1.29-1.54, $1.47-1.64, $1.59-1.76; 2023 $1.67-1.92, $1.78-1.90 (Q3 2023);
+  2024 $1.65-1.86, $1.83-1.93 (Q3 2024); 2025 $1.94-2.18, $2.01-2.19 (Q2 2025); 2026 $2.20-2.38, then **from the Q2 2026 release the
+  midpoint alone, $2.35 (the table's single 'Midpoint' column), a point (the OKE rule)**. The Q4 2023 to Q3 2024 releases also give 2025
+  ($1.85-2.10), inert: superseded by the Q4 2024 release before 2025 is current. **The Q2 2026 point is the only 2026 EPS figure after the
+  Momentum Midstream agreement and includes the then pending acquisition** ("Raising 2026 Adjusted EBITDA guidance midpoint by $200
+  million to $8.4 billion, reflecting Momentum Midstream acquisition"; closed in September 2026): used as published, as no stand-alone
+  figure is printed beside it (the OKE pending-deal rule applies only where one is; the NFLX FY2026 reading); the Q1 2026 range instead
+  moves 7 classes. No filing of the range withdraws or suspends a guide (asserted).
+- **No revenue or margin guide in numbers** (Adjusted EBITDA, available funds from operations, capex, leverage and dividend coverage are
+  components or not EPS), so BASE stays the latest quarter's revenue growth as reported plus the buyback: +28.0% (Q3 2021) and +55.7% (Q4
+  2021) in early 2022, -15.3% to +22.1% in 2022-2023, -10.1% to +3.7% in 2024, -1.5% to +19.0% in 2025, -0.6% to +16.6% in 2026.
+- **Signals, the 2008-2009 thresholds unchanged:** Midstream Gas & Liquids and Exploration & Production segment profit stay n/r (BASE);
+  revenue and the two margins from each print as above (Q4 2024's pre-tax margin -3,340bp against Q4 2023's litigation gain; capped by
+  the thresholds).
+- **Dividends: the rate in force from the first filing that states it** (the WFC and OKE rule): each 10-K's sentence on the quarterly
+  dividend its board approved before it was filed ($0.425, $0.4475, $0.4750, $0.5000 and $0.525) and, **from the Q4 2022 release, each Q4
+  release's sentence that the dividend has been increased to an annualized rate** ("The dividend has been increased by 5.3% on an
+  annualized basis to $1.79 in 2023 from $1.70 in 2022.", then $1.90, $2.00 and $2.10; a quarter of it, the board's approval before the
+  release as the 10-K states), a week or two before the 10-K. The Q4 2021 release's "Dividend guidance increased 3.7% on an annualized
+  basis to $1.70 in 2022 from $1.64 in 2021." is guidance, a plan (the 2019-2021 reading), so $0.425 comes from the FY2021 10-K. The 10-Ks
+  only move no class.
+- **Durability: DURABLE, risk 2** (no FY2021-FY2025 10-K uses the word cyclical; asserted); the 'why' quotes each 10-K's "We are an
+  energy company committed to being the leader in providing infrastructure that safely delivers natural gas products to reliably fuel the
+  clean energy economy." ("Williams is ..." from the FY2024 10-K, a combined filing with Transco and NWP) and its commodity price risk
+  factor.
+- **The live themes, each read on the 10-K in force (text only):** ENERGY_TRANSITION stays out of scope on the FY2021-FY2025 10-Ks' own
+  words (the reserves sentence, "We do not obtain independent evaluations of natural gas reserves connected to our systems and processing
+  facilities.", and from the FY2024 10-K its Williams, Transco and NWP form; the greenhouse gas risk factor's heading, quoted). EV and
+  CRYPTO stay out of scope (no FY2021-FY2025 10-K uses their words, asserted). **GENAI (2022-11-30) is scoped to AI substituting software
+  seats, IT services, BPO hours, information, search and education, and GLP1 (2023-08-08) to snacks, beverages and devices: neither names
+  a gas pipeline or midstream business, and no FY2021-FY2025 10-K uses the words generative, GLP-1 or obesity (asserted)**, so both are
+  read as out of scope. The FY2021-FY2023 10-Ks contain no 'artificial intelligence', 'AI', 'cloud' or 'data center'; the FY2024 and
+  FY2025 10-Ks' only such sentences are quoted (`ai_words`, every occurrence asserted to be in them): an officer's biography ("cloud
+  strategies, enterprise AI initiatives"), a cybersecurity risk "enhanced through the use of artificial intelligence", and the power demand
+  "created by new data center development" that Williams' power generation projects serve: Williams as a supplier to AI infrastructure,
+  not a business AI substitutes. The builder admits GENAI and GLP1 for WMB with that reading; the watch list stays empty.
+- **Anachronism list:** Gulf of America (2025-02-25), Power Innovation (2025-03-03), Transmission, Power & Gulf (2025-11-03) and Momentum
+  Midstream (2026-08-03) join `taxonomy_eras.json`, each the earliest date on the first page of EDGAR full-text search results under CIK
+  107263 (approximate); the WMB models contain the first and third only from the dates their 10-Ks count from, and no model of any ticker
+  contains the others.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates, with no warning** (CHEAP 141, FAIR 78, RICH 37). The runs used `retro_tool`'s own
+  `cmd_run` with the index rebuilt once at the end instead of after every date (the same files; a scratch wrapper, not committed). With the
+  four new anachronism terms, `pit_checks` passes on all 988 WMB models (2008-2026).
+- **Verbatim** 356/356; **forward references** 0 in 110 facts; **self-text** 11 misses in 1,057 tokens with `--allow WB GLP "Selected
+  Financial Data" AI "Midstream Gas" Liquids May 2010 "Williams Partners"` (the derived Q4 quarters' dollar figures, printed by no filing;
+  the allow list is the source-id prefix, the theme words the reading names as absent, and the n/r notes' segment names and dates carried
+  from the 2008-2021 sheet); **leak scan** 3 hits in 96,099 (model, later token) pairs, all coincidences read: the close of 2022-09-09
+  ($32.77) and of 2022-10-07 ($29.79) equal the Q4 2025 and Q2 2024 operating margins, and the 52-week high of 2023-11-24 ($36.49) the Q3
+  2024 pre-tax margin; positive control 256 of 256.
+- **Controls** (`controls_wmb.py --from 2021-11-03 --to 2026-11-27`, in memory): each print's revenues +10% with every derived field
+  re-derived (a Q4 print's full-year EPS +0.01), each vintage's last year's EPS and revenue, each EPS guide +$0.10, each dividend $0.99 a
+  quarter: 59 controls, none changes a model dated before its publication; 55 change from the first weekly date on or after it, and 4
+  are inert: the Q4 2023 to Q3 2024 releases' 2025 range, superseded by the Q4 2024 release before 2025 became current.
+- **Regression:** the 732 earlier WMB models rebuild byte-identically with the extended sheet and builder; the shared code is untouched
+  (the firewall gains WMB plants, `taxonomy_eras.json` four terms).
+- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (result below).
+
+Seen in the build (method behaviour, not tuned). CHEAP 141, FAIR 78, RICH 37 of 256 dates; legacy tiers BUY 179, WATCHLIST 40,
+ACCUMULATE 34, AVOID 3. The window holds ten years (from 2012-2016), a median of 35.0x in 2022 falling to 23.7-23.8x from late 2024 as
+2012-2016's low earnings at higher prices leave and 2020-2023's richer years enter:
+- **FY21E $1.26 then FY22E $1.415-1.675** (2022-01-07 to 2023-02-17, 59 dates): 17.1-25.1x against 34.4-35.0x: CHEAP on all 59.
+- **FY23E $1.795 then $1.84** (2023-02-22 to 2024-02-09, 51 dates): 15.8-20.3x against 27.7-34.4x: CHEAP on all 51.
+- **FY24E $1.755 then $1.88** (2024-02-15 to 2025-02-07, 52 dates): 19.5-31.7x against 23.9-27.7x as the price rose from $34 to $60:
+  CHEAP 27, FAIR 15, RICH 10 (from 2024-11-08).
+- **FY25E $2.06 then $2.10** (2025-02-14 to 2026-02-06, 52 dates): 26.4-32.0x against 23.7x: FAIR 42, RICH 7, CHEAP 3 (where the latest
+  quarter's revenue growth, +19.0% and +10.2%, lifts BASE).
+- **FY26E $2.29 then $2.35** (2026-02-11 to 2026-11-27, 42 dates): 27.4-34.3x against 23.8x: RICH 20, FAIR 21, CHEAP 1.
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_wmb_2226.py`; no outcome consulted):
+- **a five-year window:** **151 classes** (FAIR to RICH 78, CHEAP to RICH 44, CHEAP to FAIR 29) and 191 tiers, 2022-05-04 to 2026-11-27:
+  the batch's largest call;
+- **every data signal at its BEAR value:** 121 classes (FAIR to RICH 78, CHEAP to RICH 40, CHEAP to FAIR 3); **at XBULL:** 52 (RICH to
+  FAIR 35, FAIR to CHEAP 17); **the n/r segment signals at BEAR:** 83 (FAIR to RICH 66, CHEAP to RICH 10, CHEAP to FAIR 7);
+- **GAAP EPS throughout** (the company's adjusted figures unused, a GAAP loss excluded, no guide, as every guide is adjusted): 94 classes
+  and 183 tiers (FAIR to RICH 63, CHEAP to FAIR 14, RICH to FAIR 7, FAIR to CHEAP 6, CHEAP to RICH 4), 2022-05-04 to 2026-11-27;
+- **no EPS guide** (the last full year's EPS on every date): 51 classes (FAIR to RICH 39, FAIR to CHEAP 6, CHEAP to FAIR 4, RICH to
+  FAIR 2), 2024-08-23 to 2026-11-27;
+- **no buyback term:** 22 classes (RICH to FAIR 17, FAIR to CHEAP 5), 2024-11-08 to 2026-10-30;
+- **the 2026 midpoints stated alone unread** (the Q1 2026 range stands, the pending Momentum acquisition out of the guide): 7 classes
+  (FAIR to RICH 6, CHEAP to FAIR 1), 2026-08-05 to 2026-11-20;
+- **dividends from the 10-Ks only:** no class.
+
+Judgement calls that could carry hindsight:
+- the EPS measure: the company's adjusted EPS kept on B4 as in 2012-2021, its impairments, gains on sales, the Energy Transfer litigation
+  gain and the 2023 discontinued charges read as one-offs (GAAP throughout moves 94 classes), by a builder who knows how the
+  2022-2026 results were followed;
+- the guide reading: each year's adjusted EPS range from the guidance reconciliations, the 2026 midpoint stated alone read as a point,
+  and that point used as published although it includes the then pending Momentum acquisition (the Q1 2026 range instead moves 7
+  classes; no guide at all 51);
+- the Q4 quarters derived as the year less the nine months (the releases print the years only);
+- the Q4 releases' "has increased the dividend ... to $X annualized" read as the first statement of each rate (the 10-Ks only: no class),
+  and the Q4 2021 release's "Dividend guidance increased" read as a plan;
+- rule T's 1997-2006 thresholds kept for a pipeline and midstream company, two of five signals n/r since 2010-2011;
+- ENERGY_TRANSITION, EV, CRYPTO, GENAI and GLP1 read as out of scope, the FY2024 and FY2025 10-Ks' data center and AI words read as
+  Williams supplying, not being substituted, and DURABLE rather than CYCLICAL (label only), as no 10-K uses the word;
+- Sequent's negative segment revenues left out of the FY2021 bridge (display only);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/WMB/FINDINGS.md` (2022-2026 section): hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

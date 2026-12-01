@@ -3225,6 +3225,30 @@
     "note": "a later Williams power innovation project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 10-Q 0000107263-25-000102; not read beyond the search result; no model of any ticker contains it (WMB 2018-2021)"
    },
    {
+    "term": "Power Innovation",
+    "first_seen": "2025-03-03",
+    "approx": true,
+    "note": "a Williams business line, behind-the-meter power generation for large customers (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-25-000046; not read beyond the search result; no model of any ticker contains it (WMB 2022-2026)"
+   },
+   {
+    "term": "Gulf of America",
+    "first_seen": "2025-02-25",
+    "approx": true,
+    "note": "the Gulf of Mexico's renamed form in Williams' segment name (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 10-K 0000107263-25-000031; not read beyond the search result; the WMB models contain it only from 2025-02-26, the date that 10-K counts from (WMB 2022-2026)"
+   },
+   {
+    "term": "Transmission, Power & Gulf",
+    "first_seen": "2025-11-03",
+    "approx": true,
+    "note": "a renamed Williams segment (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-25-000143 and the 10-Q 0000107263-25-000145; not read beyond the search result; the WMB models contain it only from 2026-02-24 (the FY2025 10-K's segment revenues) (WMB 2022-2026)"
+   },
+   {
+    "term": "Momentum Midstream",
+    "first_seen": "2026-08-03",
+    "approx": true,
+    "note": "a Williams acquisition of 2026 (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-26-000024; not read beyond the search result; no model of any ticker contains it (WMB 2022-2026)"
+   },
+   {
     "term": "Patheon",
     "first_seen": "2017-05-15",
     "approx": true,
