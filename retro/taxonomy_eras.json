@@ -2969,6 +2969,111 @@
     "first_seen": "2023-07-26",
     "approx": true,
     "note": "the real-world evidence business Thermo Fisher acquired (TMO 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 97745): the 8-K 0000097745-23-000054 filed 2023-07-26; not read beyond the search result; no model of any ticker contains the word"
+   },
+   {
+    "term": "Nplate",
+    "first_seen": "2008-01-25",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-08-011479, accepted 2008-01-24 16:19 ET (after the close: counts from 2008-01-25); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Prolia",
+    "first_seen": "2009-10-22",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-09-211129, accepted 2009-10-21 16:24 ET (after the close: counts from 2009-10-22); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Xgeva",
+    "first_seen": "2011-01-25",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-11-012892, accepted 2011-01-24 16:25 ET (after the close: counts from 2011-01-25); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Repatha",
+    "first_seen": "2015-01-28",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-15-021824, accepted 2015-01-27 16:15 ET (after the close: counts from 2015-01-28); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Blincyto",
+    "first_seen": "2015-01-28",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-15-021824, accepted 2015-01-27 16:15 ET (after the close: counts from 2015-01-28); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Corlanor",
+    "first_seen": "2015-01-28",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-15-021824, accepted 2015-01-27 16:15 ET (after the close: counts from 2015-01-28); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Imlygic",
+    "first_seen": "2015-10-29",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-15-356290, accepted 2015-10-28 16:09 ET (after the close: counts from 2015-10-29); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Parsabiv",
+    "first_seen": "2016-01-29",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-16-441832, accepted 2016-01-28 16:13 ET (after the close: counts from 2016-01-29); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Evenity",
+    "first_seen": "2017-02-03",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-17-029270, accepted 2017-02-02 16:55 ET (after the close: counts from 2017-02-03); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Amgevita",
+    "first_seen": "2017-04-27",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-17-139540, accepted 2017-04-26 16:23 ET (after the close: counts from 2017-04-27); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Aimovig",
+    "first_seen": "2017-07-26",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-17-235011, accepted 2017-07-25 16:16 ET (after the close: counts from 2017-07-26); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Mvasi",
+    "first_seen": "2017-10-26",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-17-319303, accepted 2017-10-25 16:20 ET (after the close: counts from 2017-10-26); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Kanjinti",
+    "first_seen": "2018-04-25",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-18-128816, accepted 2018-04-24 16:17 ET (after the close: counts from 2018-04-25); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Avsola",
+    "first_seen": "2020-01-31",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0000318154-20-000012, accepted 2020-01-30 16:13 ET (after the close: counts from 2020-01-31); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Riabni",
+    "first_seen": "2021-02-09",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 10-K 0000318154-21-000010, accepted 2021-02-08 19:24 ET (after the close: counts from 2021-02-09); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Lumakras",
+    "first_seen": "2021-04-28",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0000318154-21-000017, accepted 2021-04-27 16:10 ET (after the close: counts from 2021-04-28); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Tezspire",
+    "first_seen": "2022-02-08",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0000318154-22-000005, accepted 2022-02-07 16:16 ET (after the close: counts from 2022-02-08); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Wezlana",
+    "first_seen": "2024-02-15",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 10-K 0000318154-24-000011, accepted 2024-02-14 16:23 ET (after the close: counts from 2024-02-15); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Imdelltra",
+    "first_seen": "2024-08-07",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0000318154-24-000033, accepted 2024-08-06 16:05 ET (after the close: counts from 2024-08-07); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Bkemv",
+    "first_seen": "2024-08-07",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0000318154-24-000033, accepted 2024-08-06 16:05 ET (after the close: counts from 2024-08-07); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
+    "term": "Pavblu",
+    "first_seen": "2024-10-31",
+    "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0000318154-24-000042, accepted 2024-10-30 16:06 ET (after the close: counts from 2024-10-31); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
    }
   ]
  }
