@@ -93,10 +93,8 @@ def gate(as_of, facts, mrna, ttm_reading=False):
                    "Moderna's common stock; no share of it or its predecessors traded before")
     v, periods, q4 = latest(as_of, facts)
     if v is None:
-        first = min(facts["history_vintages"], key=lambda v: v["published"])
-        return why + [f"no offering document or 10-K of Moderna is public on {as_of} (the first, the {first['fy_label']} of "
-                      f"{first['published']}; the company's earlier filings are a Form D and confidential drafts, with no "
-                      "financial statements on EDGAR)"]
+        # the reason names no later filing: what a date's refusal says must not depend on facts published after it
+        return why + [f"no offering document or 10-K of Moderna is public on {as_of}"]
     years = {k: p for k, p in periods.items() if p["months"] == 12}
     kept = {k: p["eps_diluted"] for k, p in years.items() if p["eps_diluted"] is not None and p["eps_diluted"] > 0}
     if ttm_reading and not kept:
