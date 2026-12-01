@@ -41339,7 +41339,10 @@ Controls and checks (before any outcome):
   margin of 82.08% (published 2013-04-24); the positive control finds the latest print's own token in 209 of 209. `forward_refs.py`: 0 forward references in 58 facts. `selftext.py`: 0 misses in 617 tokens against 134
   dated filings.
 - **Regression:** the 105 models of 2008-2009 rebuild byte for byte; the shared code is untouched but `firewall.py` (AMGN's plants).
-- **Firewall** (after the build was committed, before any outcome): FIREWALL_PENDING
+- **Firewall** (after the build was committed, before any outcome): 0 files changed and no planted text at all 23 cutoffs (2010-01-01, every
+  print, vintage and dividend date of the range, CLOUD's 2012-10-30, and 2014-01-01: 105 to 314 dates each). The plants are the
+  2008-2009 batch's, with a restated prior-year EPS for every year on the planted print, a later Q4 print stating no growth ex-FX, a
+  later dividend rate and the later vintage's own; every price of AMGN and the S&P 500 from the cutoff times 10.
 
 Seen in the build (method behaviour, not tuned): Amgen's own 2003-2012 multiples hold the window's median at 15.4-25.1x the
 current-year GAAP EPS, while the price sits at 10.7-17.5x it (lowest 2011-08-12, highest 2012-01-20), so the rules that read the window
