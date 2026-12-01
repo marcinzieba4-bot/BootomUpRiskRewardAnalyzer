@@ -42390,7 +42390,11 @@ Controls and checks (before any outcome):
   finds only the FY+2 horizon label (`FY_H`), as in every earlier batch.
 - **Regression:** the 523 SYK models of 2008-2017 rebuild byte-identical with the extended sheet and builder; the shared code is untouched
   but for `firewall.py`'s SYK plants (a withdrawal, a stated base-year range, EV and CRYPTO words, theme quotes).
-- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (result FIREWALL_PENDING).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 11 cutoffs (the 8-K of 2018-01-09, the Q4 2017 print with its excluded year, the FY2017 10-K, the K2M 8-K, the first adjusted-only
+  print of 2018-10-26, the Q4 2018 print, the Q4 2019 print, the withdrawal of 2020-04-01, the Q4 2020 print, the Q3 2021 print and
+  2022-01-01: 524 to 732 dates each), 0 files changed and no planted text, the new fields (`withdrawn`, `rev_stated`, `rev_base_pct`,
+  `theme_quotes`, EV and CRYPTO words) planted among the rest. Every price cache parses after the runs.
 
 Seen in the build (method behaviour, not tuned). The ten-year window holds 2008-2021 days less FY2014's and FY2017's: its median is
 16.2-16.8x in 2018, 16.3-17.3x in 2019, 17.3-20.2x in 2020 and 20.9-25.5x in 2021 (the high-multiple GAAP years entering, 2010-2011 leaving),
