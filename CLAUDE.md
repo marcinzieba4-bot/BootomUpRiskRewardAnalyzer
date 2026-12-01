@@ -1424,7 +1424,7 @@ touching either directory.
   growth, rule T over 1997-2006 (Howmedica's 1999 in as published); DURABLE, no live theme; CHEAP and BUY on all 105 dates, robustness 8 of
   8, and no tested encoding but the signals at BEAR (2 classes) moves a class; the root `syk_signal_model.py`, any SYK profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "SYK").
-  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2009-12-31 so far),
+  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the OKE machinery (`build_wmb.py`,
   `wmb_engine.py.tmpl`, `retro/generators/wmb/`) with WM's Q4 full-year extension (`fy_actual`: every release is before the open and a
   weekly date falls between each Q4 release and its 10-K); prices as traded (Yahoo's 2012-01-03 WPX Energy factor follows every date and is
@@ -1443,6 +1443,22 @@ touching either directory.
   theme; WPX Energy, Constitution Pipeline, Ohio Valley Midstream, Access Midstream, Atlantic Sunrise and Northeast Supply Enhancement join
   the anachronism list; the root `wmb_signal_model.py` and any WMB profile in `data/business_profiles.json`, `scripts/quality_classify.py`
   and `reports/*.json` are 2026 analyses, never inputs; CHEAP 81, RICH 23, FAIR 1 of 105 dates (RICH on the 7 FY07E and 16 of the 17
-  FY09E $0.805 dates); the after-MTM ranges as guides move 36 classes, FY2004 kept at GAAP 24 (retro/README.md, "WMB").
+  FY09E $0.805 dates); the after-MTM ranges as guides move 36 classes, FY2004 kept at GAAP 24 (retro/README.md, "WMB"). From 2010 (a full-data batch,
+  `gen_wmb_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none
+  refused; six more vintages (the FY2009-FY2012 10-Ks and the recast 8-Ks of 2010-05-26, segments only, and 2011-06-01, E&P's Arkoma
+  operations discontinued, basis B3a; the 2012 10-K/As change no figure read, no vintage); from the Q4 2011 release WPX Energy is
+  discontinued (B4); EPS at the company's recurring or adjusted figure before any mark-to-market adjustment where a filing on the
+  vintage's basis prints it (B3 2009 $0.90; B4 2010 $0.91, 2011 $1.23, 2012 $1.11), GAAP otherwise (B3a 2008 $2.37, 2009 $0.76; B4
+  2007-2009), the Q4 2010 to Q3 2011 adjusted figures also removing the mark-to-market effect (shown only); FY2010 ($(1.87), then
+  $(1.86)) is a loss on B3 and B3a, excluded ("ex-FY10", `fy_actual.excluded`, new) until the Q4 2011 release restates it on B4
+  (`fy_actual.restates`, new); current-FY EPS the latest range on the vintage's basis in the history's measure (the forecast
+  reconciliations' 'Recurring EPS', 'Adjusted EPS before MTM' and 'Adjusted EPS' of 2009-2010, the post-separation 'Adjusted diluted EPS'
+  from September 2011; the Q1 2013 midpoint a point), so FY09's B3a $0.76 anchors 2011-06-03 to 2012-02-17; the WPX Energy spin-off (one
+  for three, 2011-12-31; Yahoo's 10000:8152 factor of 2012-01-03) is the `distributions` record from the 8-K of 2011-12-01, prices as
+  traded; releases after the close from Q1 2011; Midstream segment profit n/r from Q1 2010 and E&P from Q4 2011 (scored at BASE);
+  dividends $0.11 to $0.36625 a quarter; DURABLE, CLOUD out of scope (no 10-K names cloud computing); Hillabee, Dalton Expansion and
+  Garden State Expansion join the anachronism list; RICH 108, CHEAP 58, FAIR 43 of 209 dates; the signals at BEAR move 45 classes, the
+  after-MTM ranges as guides 44, the spin-off as a split 33, the Arkoma basis reading and FY2010 at the after-MTM $1.28 24 each; built
+  in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "WMB 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
