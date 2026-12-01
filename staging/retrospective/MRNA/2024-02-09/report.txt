@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRNA  ·  Moderna, Inc.  ·  $87.41  ·  RETROSPECTIVE as of 2024-02-09
+  Signal: ✕ AVOID   Ratio B: 66.80x   Adj gap: -1.82  [OVERVALUED]
+  Point-in-time: 10 sources, latest published 2024-02-09; latest print Q3 2023 (2023-11-02)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net product sales         $   6.692  $ 6.692  $ 7.278    +0.000    +0.586
+    +4.3% revenues in FY2022
+  Other revenue (grant, co  $   0.301  $ 0.301  $ 0.327    +0.000    +0.026
+    +4.0% revenues in FY2022
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   6.993  $ 6.993  $ 7.605    +0.000    +0.612
+  FY2023E = FY22 $19.263B × (1 − 63.7%: FY23 product sales guide $6.7B vs FY22's $18.435B (MR50), applied to the year); split pro rata to FY2022 revenues (net product sales and other revenue, the statement of operations' lines)
+  Q3 2023 (2023-11-02): revenue $1.831B -45.6%; grant, collaboration and other -69.7%;
+  R&D +41.5%; pre-tax margin -106.94% (-14311.3bp); EPS $(9.53) vs $2.53
+  Activity: total revenue $1,831M vs $3,364M (net product sales $1,757M vs $3,120M); R&D $1,160M vs $820M, SG&A $442M vs $278M; income (loss) before income taxes $(1,958)M vs $1,217M; EPS GAAP, diluted
+  FY23: 'Company announces product sales for 2023 of approximately $6.7 billion (unaudited)' (MR50, 2024-01-08) (the year just ended before its Q4 release: a point guide (the pre-announcement rule)); no EPS or margin guide (cost of sales, operating expense and tax outlooks are components, display only)
+
+  FY2023E EPS check:  $6.993B × 49.7% pre-tax × (1−12.7%) ÷ 0.381B  =  $7.97  (FY2023E: no EPS guide, FY22's GAAP $20.12 stands)
+  FY2025E BEAR check: $6.993B × 49.7% ÷ 0.354B  =  $8.58  (scenario $10.18)
+  FY2025E BULL check: $7.605B × 50.1% ÷ 0.354B  =  $9.40  (scenario $10.18)
+  Every 1pp of pre-tax margin ≈ $0.16 EPS ≈ $1/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                    -201.0%  ≥-56.0%   ≥90.0%  ≥2200.0%    -45.6%  ◦ BASE  ██░░
+  Grant and collaboration revenue   -143.0%  ≥-56.0%   ≥32.0%  ≥905.0%    -69.7%  ⚠ BEAR  █░░░
+  R&D expense growth                +307.0%  ≤176.0%   ≤45.0%    ≤9.0%    +41.5%  ▲ BULL  ███░
+  Opex growth less revenue          +179.0pp  ≤66.0pp  ≤-47.0pp  ≤-2136.0pp   +91.5pp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -122160.0bp  ≥-57370.0bp  ≥7410.0bp  ≥76570.0bp  -14311.3bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $87 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 1.95  →  Gap -1.82  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenue +4.3%; Q3 revenue -45.6%, pre-tax margin -106.9%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 4.3x FY23E vs a 7.0x 3.1-yr median (7th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY23 product sales guide $6.7B vs FY22's $18.435B (MR50) -63.7% vs a 4.3% 1-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and investments $12.8B (Q3 2023 release), no dividend; no debt; share repurchases ('The Board of Directors has authorized a new share repurchase program for $3 billion to return excess capital to shareholders.' (MR27); 'The Board of Directors has authorized an additional share repurchase program for $3 billion in August 2022' (MR29)) reach BASE through the diluted share count  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                      -45.6%   -201.0%  -155.4%  Vaccine demand and contracts fall away
+  Grant and collaboration revenue     -69.7%   -143.0%  -73.3%  Grants and partners' payments end
+  R&D expense growth                  +41.5%   +307.0%  +265.5%  Pipeline spending outruns revenue
+  Opex growth less revenue           +91.5pp  +179.0pp  +87.5pp  R&D and SG&A do not come down with sales
+  Pre-tax margin change             -14311.3bp  -122160.0bp  -107848.7bp  Losses widen as sales fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers an mR…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$46  (model)  /  $48 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue growth went from -92.8% (Q2 2023) to -45.6% (Q3 2023);
+  the bear case needs grant and collaboration revenue (-69.7% now) and the
+  pre-tax margin (-14311bp now) to give way as well. Respiratory vaccine demand is seasonal, with greater demand in the fall
+  and winter: one quarter's sales do not make a year.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $20.12  (FY2023E: no EPS guide, FY22's GAAP $20.12 stands)
+  Min viable P/E at panic:          4x  [median of calendar-year P/E lows: 2021 3.9x, 2022 5.8x, 2023 3.5x, 2024 4.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $80/share
+  Current $87 vs Updated EPP $80:  +9%  moderate distance to floor
+  Bear $48 vs Updated EPP $80:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                             -56.0      -10.4   BASE floor (vs -46 now)
+  Grant and collaboration revenue            -56.0      +13.7   BASE floor (vs -70 now)
+  R&D expense growth                         176.0     +134.5   BASE floor (vs +42 now)
+  Opex growth less revenue                    66.0      -25.5   BASE floor (vs +92 now)
+  Pre-tax margin change                   -57370.0   -43058.7   BASE floor (vs -14311 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $20.12 × (1+0.0%)² = $20.12
+  At 7x P/E (conservative):  $141/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $141  (▲53 from $87)
+  Conservative total return:  +61% over 2yr  = +31%/yr
+
+  At 4.3x the multiple is already near its 7x median, so the conservative
+  case is a growth question: breakeven at 7x needs FY2025E EPS of $12.49,
+  i.e. -21.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $62.55  –  $177.37  (at 22th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   48% annualized
+  Beta vs broad market: 1.01
+  1-sigma range (1yr):  $46  –  $129  ($87 ± 48%)
+  2-sigma range (1yr):  $4  –  $171
+  ────────────────────────────────────────────────────────────
+  Bear $48 requires:  ~0.9σ price move  (within normal vol range)
+  An mRNA vaccine and therapeutics company with a 1.0 beta: the stock is +26% off its November
+  low while revenue growth went from -92.8% (Q2 2023) to -45.6% (Q3 2023).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       10.18   4.7x  $     48    29.4%      1.2%   +28.2pp  EPS -28.9%/yr (worst year FY21-FY22, capped at 0%); P/E to its 10th pct
+  BASE        3.20   7.0x  $     22    52.7%      4.3%   +48.4pp  EPS -60.1%/yr (FY23 guide + margin + buyback); P/E at its 3.1-yr median
+  BULL       10.18   8.6x  $     88    15.1%     15.0%    +0.1pp  EPS -28.9%/yr (FY21-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.18  11.0x  $    112     2.9%     79.5%   -76.6pp  EPS -28.9%/yr (no 2-yr run in FY21-FY22: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $42  /  Market EV: $104  /  Current: $87
+  Conservative EV (2yr, ④): $141 + $0.00 divs = $141 total value
+  Downside (→ Bear $48): 45.1%   Upside (→ Bull $88): 0.7%   Ratio B 66.80x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $87 the market needs $116 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.95: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      66.80x      +9%    -1.82  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.20x      +9%    -1.13  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx      +9%    -1.85  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         14.83x      +9%    -1.98  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx      +9%    -1.82  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            66.80x      +9%    -1.52  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                66.80x     -38%    -1.62  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   66.80x      +9%    -1.82  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q4 2023 release — the next read on revenue (-45.6% now) and R&D (+41.5% now)
+  (2) Pre-tax margin — -14311.3bp in Q3 2023: sales against research, selling and manufacturing costs
+  (3) The FY23 outlook — FY23 product sales guide $6.7B vs FY22's $18.435B (MR50)
+  (4) Spending — R&D +41.5% and R&D plus SG&A against revenue +91.5pp in Q3 2023: the cost of the pipeline against the sales that fund it
+  (5) Capital return at 4x — no dividend; 2 share repurchase authorizations since the FY2021 results; the share count's net change is in BASE: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $80  |  ADD below ~$19  |  TRIM above $88
+════════════════════════════════════════════════════════════════════════
+

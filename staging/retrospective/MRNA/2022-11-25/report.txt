@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  MRNA  ·  Moderna, Inc.  ·  $176.40  ·  RETROSPECTIVE as of 2022-11-25
+  Signal: ◉ BUY   Ratio B: 0.58x   Adj gap: -0.47  [MODESTLY OVERVALUED]
+  Point-in-time: 6 sources, latest published 2022-11-25; latest print Q3 2022 (2022-11-03)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net product sales         $  18.497  $18.497  $18.497    +0.000    +0.000
+    new in FY2021 (no prior year)
+  Other revenue (grant, co  $   0.833  $ 0.833  $ 0.833    +0.000    +0.000
+    new in FY2021 (no prior year)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  19.330  $19.330  $19.330    +0.000    +0.000
+  FY2022E = FY21 $18.471B × (1 + 4.6%: FY22 product sales guide $18-19B vs FY21's $17.675B (MR30), applied to the year); split pro rata to FY2021 revenues (net product sales and other revenue, the statement of operations' lines)
+  Q3 2022 (2022-11-03): revenue $3.364B -32.3%; grant, collaboration and other +53.5%;
+  R&D +57.4%; pre-tax margin 36.18% (-3530.6bp); EPS $2.53 vs $7.70
+  Activity: total revenue $3,364M vs $4,969M (net product sales $3,120M vs $4,810M); R&D $820M vs $521M, SG&A $278M vs $168M; income (loss) before income taxes $1,217M vs $3,552M; EPS GAAP, diluted
+  FY22: 'Revenue from Moderna’s APAs for product sales for anticipated delivery in 2022 are expected to be $18-19 billion, reflecting deferrals of $2-$3 billion to 2023.' (MR30, 2022-11-03) (the first statement of expected 2022 revenue (from the APAs, the only product sales)); no EPS or margin guide (cost of sales, operating expense and tax outlooks are components, display only)
+
+  FY2022E EPS check:  $19.330B × 71.9% pre-tax × (1−8.2%) ÷ 0.412B  =  $30.99  (FY2022E: no EPS guide, FY21's GAAP $28.29 stands)
+  FY2024E BEAR check: $19.330B × 71.9% ÷ 0.412B  =  $30.99  (scenario $28.29)
+  FY2024E BULL check: $19.330B × 72.3% ÷ 0.412B  =  $31.17  (scenario $30.98)
+  Every 1pp of pre-tax margin ≈ $0.43 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                    -201.0%  ≥-56.0%   ≥90.0%  ≥2200.0%    -32.3%  ◦ BASE  ██░░
+  Grant and collaboration revenue   -143.0%  ≥-56.0%   ≥32.0%  ≥905.0%    +53.5%  ▲ BULL  ███░
+  R&D expense growth                +307.0%  ≤176.0%   ≤45.0%    ≤9.0%    +57.4%  ◦ BASE  ██░░
+  Opex growth less revenue          +179.0pp  ≤66.0pp  ≤-47.0pp  ≤-2136.0pp   +91.7pp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -122160.0bp  ≥-57370.0bp  ≥7410.0bp  ≥76570.0bp  -3530.6bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.05 / 4.00
+  Market composite:   2.51 / 4.00  (back-solved from $176 + 15% hurdle)
+  SCA adjustment:    +0.09  ·  EPP-distance adj -0.10  →  Adj composite 2.04  →  Gap -0.47  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 revenue (no prior year in the history); Q3 revenue -32.3%, pre-tax margin 36.2%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 6.2x FY22E vs a 5.9x 1.9-yr median (59th percentile of its own range)  (-0.15 × 25%  =  -0.037)
+    ·  Growth vs own history: FY22 product sales guide $18-19B vs FY21's $17.675B (MR30) +1.8-7.5%; no revenue change in the history to compare (one year: the bounds rule, 0)  (+0.00 × 20%  =  +0.000)
+    +  Cash, cash equivalents and investments $17.0B (Q3 2022 release), no dividend; no debt; share repurchases ('The Board of Directors has authorized a new share repurchase program for $3 billion to return excess capital to shareholders.' (MR27); 'The Board of Directors has authorized an additional share repurchase program for $3 billion in August 2022' (MR29)) reach BASE through the diluted share count  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Revenue growth                      -32.3%   -201.0%  -168.7%  Vaccine demand and contracts fall away
+  Grant and collaboration revenue     +53.5%   -143.0%  -196.5%  Grants and partners' payments end
+  R&D expense growth                  +57.4%   +307.0%  +249.6%  Pipeline spending outruns revenue
+  Opex growth less revenue           +91.7pp  +179.0pp  +87.3pp  R&D and SG&A do not come down with sales
+  Pre-tax margin change             -3530.6bp  -122160.0bp  -118629.4bp  Losses widen as sales fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers an mR…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$151  (model)  /  $130 (defined)
+  Bear probability (proxy model):  17.0%
+
+  KEY TRIGGER: revenue growth went from +9.1% (Q2 2022) to -32.3% (Q3 2022);
+  the bear case needs grant and collaboration revenue (+53.5% now) and the
+  pre-tax margin (-3531bp now) to give way as well. Respiratory vaccine demand is seasonal, with greater demand in the fall
+  and winter: one quarter's sales do not make a year.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $28.29  (FY2022E: no EPS guide, FY21's GAAP $28.29 stands)
+  Min viable P/E at panic:          4x  [median of calendar-year P/E lows: 2021 3.9x, 2022 4.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $113/share
+  Current $176 vs Updated EPP $113:  +56%  ⚠ far above floor — large drawdown room
+  Bear $130 vs Updated EPP $113:  +15%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Revenue growth                             -56.0      -23.7   BASE floor (vs -32 now)
+  Grant and collaboration revenue            -56.0     -109.5   BASE floor (vs +54 now)
+  R&D expense growth                         176.0     +118.6   BASE floor (vs +57 now)
+  Opex growth less revenue                    66.0      -25.7   BASE floor (vs +92 now)
+  Pre-tax margin change                   -57370.0   -53839.4   BASE floor (vs -3531 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $28.29 × (1+2.7%)² = $29.81
+  At 5x P/E (conservative):  $149/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $149  (▼27 from $176)
+  Conservative total return:  -16% over 2yr  = -8%/yr
+
+  2.7% EPS growth is what is left once the premium multiple (6.2x)
+  mean-reverts to 5x. Breakeven at 5x needs FY2024E EPS of $35.28,
+  i.e. 11.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $115.03  –  $376.65  (at 23th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   72% annualized
+  Beta vs broad market: 1.52
+  1-sigma range (1yr):  $49  –  $304  ($176 ± 72%)
+  2-sigma range (1yr):  $-78  –  $431
+  ────────────────────────────────────────────────────────────
+  Bear $130 requires:  ~0.4σ price move  (within normal vol range)
+  An mRNA vaccine and therapeutics company with a 1.5 beta: the stock is +51% off its June
+  low while revenue growth went from +9.1% (Q2 2022) to -32.3% (Q3 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR       28.29   4.6x  $    130    17.0%      9.1%    +7.9pp  Flat EPS (no EPS change in FY21-FY21 to measure: the 0% cap); P/E to its 10th pct
+  BASE       30.98   5.9x  $    183    59.2%     31.7%   +27.5pp  EPS +4.7%/yr (FY22 guide + margin + buyback); P/E at its 1.9-yr median
+  BULL       30.98   8.3x  $    257    20.0%     49.8%   -29.7pp  EPS +4.7%/yr (no FY21-FY21 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL      30.98  12.3x  $    381     3.8%      9.4%    -5.6pp  EPS +4.7%/yr (no 2-yr run in FY21-FY21: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $196  /  Market EV: $234  /  Current: $176
+  Conservative EV (2yr, ④): $149 + $0.00 divs = $149 total value
+  Downside (→ Bear $130): 26.3%   Upside (→ Bull $257): 45.7%   Ratio B 0.58x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $176 the market needs $233 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.51 against a model
+  read of 2.04: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.58x     +56%    -0.47  MODESTLY OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.17x     +56%    +0.38  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     7.94x     +56%    -1.58  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.48x     +56%    -0.39  MODESTLY OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.69x     +56%    -0.56  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.58x     +56%    -0.17  FAIRLY VALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.58x     -11%    -0.17  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.58x     +56%    -0.24  MODESTLY OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q4 2022 release — the next read on revenue (-32.3% now) and R&D (+57.4% now)
+  (2) Pre-tax margin — -3530.6bp in Q3 2022: sales against research, selling and manufacturing costs
+  (3) The FY22 outlook — FY22 product sales guide $18-19B vs FY21's $17.675B (MR30)
+  (4) Spending — R&D +57.4% and R&D plus SG&A against revenue +91.7pp in Q3 2022: the cost of the pipeline against the sales that fund it
+  (5) Capital return at 6x — no dividend; 2 share repurchase authorizations since the FY2021 results; the share count's net change is in BASE: management's own read of the multiple
+  ◉ BUY  |  EPP floor $113  |  ADD below ~$156  |  TRIM above $257
+════════════════════════════════════════════════════════════════════════
+
