@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMGN",
+ "company": "Amgen Inc.",
+ "as_of": "2024-08-23",
+ "price_date": "2024-08-23",
+ "price": 328.8,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) discovers, develops, manufactures and delivers innovative medicines to fight some of the world’s toughest diseases.' (FY2023 10-K); 'We operate in one business segment: human therapeutics.' (FY2023 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2023 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2023 10-K); no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a drug maker; the FY2023 10-K names no e-commerce, streaming, electric vehicles, or cryptocurrencies or blockchains; the FY2023 10-K names cloud services only as Amgen's own information technology: 'To achieve our business objectives, we rely on sophisticated information technology systems, including hardware, software, technology infrastructure, online sites and networks for both internal and external operations, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.'; it names climate change only as a natural-disaster risk to Amgen's own facilities: 'The severity and frequency of weather-related natural disasters has been amplified, and is expected to continue to be amplified by, global climate change.'; it names artificial intelligence only as a tool Amgen applies to its own research and development: 'We have invested considerable time, energy and resources into developing our expertise in human genetics, acquiring access to libraries of genetic information, and are applying artificial intelligence to our R&D activities, including applying such technologies to advance our human data efforts and our generative biology platform that seek to discover and design new drugs.'; it names GLP-1 only as the mechanism of Amgen's own obesity candidate, a market it develops for: 'Maridebart cafraglutide is a gastric inhibitory polypeptide receptor (GIPR) antagonist and glucagon-like peptide 1 (GLP-1) receptor agonist. It is being investigated for the treatment of obesity.'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) discovers, develops, manufactures and delivers innovative medicines to fight some of the world’s toughest diseases.' (FY2023 10-K); 'We operate in one business segment: human therapeutics.' (FY2023 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2023 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2023 10-K); no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a drug maker; the FY2023 10-K names no e-commerce, streaming, electric vehicles, or cryptocurrencies or blockchains; the FY2023 10-K names cloud services only as Amgen's own information technology: 'To achieve our business objectives, we rely on sophisticated information technology systems, including hardware, software, technology infrastructure, online sites and networks for both internal and external operations, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.'; it names climate change only as a natural-disaster risk to Amgen's own facilities: 'The severity and frequency of weather-related natural disasters has been amplified, and is expected to continue to be amplified by, global climate change.'; it names artificial intelligence only as a tool Amgen applies to its own research and development: 'We have invested considerable time, energy and resources into developing our expertise in human genetics, acquiring access to libraries of genetic information, and are applying artificial intelligence to our R&D activities, including applying such technologies to advance our human data efforts and our generative biology platform that seek to discover and design new drugs.'; it names GLP-1 only as the mechanism of Amgen's own obesity candidate, a market it develops for: 'Maridebart cafraglutide is a gastric inhibitory polypeptide receptor (GIPR) antagonist and glucagon-like peptide 1 (GLP-1) receptor agonist. It is being investigated for the treatment of obesity.'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +190% to EPP floor; model-vs-market gap -1.67; conservative 2yr -38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 113.52,
+  "epp_gap_pct": 189.6,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.2,
+  "sca": 0.1,
+  "adj_composite": 2.1,
+  "market_composite": 3.77,
+  "adj_gap": -1.67,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -38.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.95,
+    "pe": 14.5,
+    "price": 72,
+    "desc": "EPS -16.5%/yr (worst year FY14-FY23 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.6,
+    "pe": 18.5,
+    "price": 196,
+    "desc": "EPS +22.2%/yr (FY24 guide + margin + buyback); P/E at its 10-yr ex-FY17 median"
+   },
+   "BULL": {
+    "eps": 10.6,
+    "pe": 20.9,
+    "price": 222,
+    "desc": "EPS +22.2%/yr (FY14-FY23 ex-FY17 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.84,
+    "pe": 24.2,
+    "price": 262,
+    "desc": "EPS +23.6%/yr (best 2-yr run FY14-FY23 ex-FY17); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.6,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.6,
+   "adj_gap": -1.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.6,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.6,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.6,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.6,
+   "adj_gap": -1.37,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 143.9,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 189.6,
+   "adj_gap": -1.67,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AMGN (retrospective, 2024-08-23) ✕ AVOID — Ratio B infx (78.1% downside to Bear $72 / +-32.5% upside to Bull $222) | Adj composite 2.10 vs market 3.77: gap -1.67 [OVERVALUED] | +190% above the EPP floor $114 (16x FY24E $7.09) | Conservative 2-yr case: -38.2% total (-19.1%/yr) | At 46.3x FY24E the 15% hurdle price $435 sits above the BULL case; U.S. product sales +23.3% in Q2 2024, forward revenues +16.4-19.9% (FY24 revenue guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AM72",
+   "published": "2017-02-15",
+   "filed": "2017-02-14 16:21 ET, after the close",
+   "title": "Amgen FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815417000004/amgn-12312016x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.15 declared in December 2016"
+  },
+  {
+   "id": "AM78",
+   "published": "2018-02-14",
+   "filed": "2018-02-13 16:48 ET, after the close",
+   "title": "Amgen FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815418000004/amgn-12312017x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.32 declared in December 2017"
+  },
+  {
+   "id": "AM83",
+   "published": "2019-02-14",
+   "filed": "2019-02-13 17:20 ET, after the close",
+   "title": "Amgen FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815419000008/amgn-12312018x10kq42018.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.45 declared in December 2018"
+  },
+  {
+   "id": "AM89",
+   "published": "2020-02-13",
+   "filed": "2020-02-12 17:15 ET, after the close",
+   "title": "Amgen FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815420000017/amgn-12312019x10kq42019.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.60 declared in December 2019"
+  },
+  {
+   "id": "AM94",
+   "published": "2021-02-09",
+   "filed": "2021-02-08 19:24 ET, after the close",
+   "title": "Amgen FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000010/amgn-20201231.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.76 declared in December 2020"
+  },
+  {
+   "id": "AM99",
+   "published": "2022-02-17",
+   "filed": "2022-02-16 16:39 ET, after the close",
+   "title": "Amgen FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000010/amgn-20211231.htm",
+   "supports": "history vintage: statements of income and cash flows (Item 6 reserved), balance sheet, product sales table, Items 1, 1A and 1C; the quarterly dividend $1.94 declared in December 2021"
+  },
+  {
+   "id": "AM104",
+   "published": "2023-02-10",
+   "filed": "2023-02-09 16:26 ET, after the close",
+   "title": "Amgen FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000017/amgn-20221231.htm",
+   "supports": "history vintage: statements of income and cash flows (Item 6 reserved), balance sheet, product sales table, Items 1, 1A and 1C; the quarterly dividend $2.13 declared in December 2022"
+  },
+  {
+   "id": "AM110",
+   "published": "2024-02-15",
+   "filed": "2024-02-14 16:23 ET, after the close",
+   "title": "Amgen FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000011/amgn-20231231.htm",
+   "supports": "history vintage: statements of income and cash flows (Item 6 reserved), balance sheet, product sales table, Items 1, 1A and 1C; the quarterly dividend $2.25 declared in December 2023"
+  },
+  {
+   "id": "AM109",
+   "published": "2024-02-07",
+   "filed": "2024-02-06 16:20 ET, after the close",
+   "title": "Amgen Q4 2023 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000004/amgn-20231231earningsrelea.htm",
+   "supports": "Q4 2023: statement of income (total revenues $8,196M vs $6,839M, product sales $7,833M, cost of sales $3,112M, income before income taxes $852M, GAAP diluted EPS $1.42), product sales by U.S. and rest of world, the full year 2023 (EPS $12.49); FY2024 guide: GAAP EPS $8.42-9.87, non-GAAP EPS $18.90-20.30, total revenue $32.4-33.8B"
+  },
+  {
+   "id": "AM111",
+   "published": "2024-05-03",
+   "filed": "2024-05-02 16:03 ET, after the close",
+   "title": "Amgen Q1 2024 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000018/amgn-20240331earningsrelea.htm",
+   "supports": "Q1 2024: statement of income (total revenues $7,447M vs $6,105M, product sales $7,118M, cost of sales $3,200M, income before income taxes $-68M, GAAP diluted EPS $(0.21)), product sales by U.S. and rest of world; FY2024 guide: GAAP EPS $7.15-8.40, non-GAAP EPS $19.00-20.20, total revenue $32.5-33.8B"
+  },
+  {
+   "id": "AM112",
+   "published": "2024-08-07",
+   "filed": "2024-08-06 16:05 ET, after the close",
+   "title": "Amgen Q2 2024 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000033/amgn-20240630earningsrelea.htm",
+   "supports": "Q2 2024: statement of income (total revenues $8,388M vs $6,986M, product sales $8,041M, cost of sales $3,236M, income before income taxes $794M, GAAP diluted EPS $1.38), product sales by U.S. and rest of world; FY2024 guide: GAAP EPS $6.57-7.62, non-GAAP EPS $19.10-20.10, total revenue $32.8-33.8B"
+  },
+  {
+   "id": "W0",
+   "published": "2024-08-23",
+   "title": "Yahoo Finance daily prices, AMGN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMGN/history",
+   "supports": "close $328.80 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY17 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

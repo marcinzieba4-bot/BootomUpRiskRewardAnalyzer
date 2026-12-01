@@ -3,6 +3,7 @@
  "_doc_2010_2013": "2010-2013 appended by retro/generators/amgn/gen_amgn_1013.py from the filings accepted 2010-01-01 to 2013-12-31 (a full-data batch: www.sec.gov and data.sec.gov served a generic client name on 2026-12-01); every earlier fact unchanged (asserted). Vintages: the FY2009-FY2012 10-Ks, each year from the latest filing that reports it, the ten fiscal years to the latest one (the FY2009 10-K restates 2005-2008 for FSP APB 14-1, as published). Prints: the Q4 2009 to Q3 2013 releases (every one after the close but Q2 2011's, accepted before the open); from the Q2 2012 release the product sales table splits only the current quarter by region, so the year-ago split is the year-ago release's own; 'ps_pct' is total product sales growth as reported (the BASE input when no revenue range stands and the release states no growth excluding foreign exchange, 'lc_pct' None). A Q4 release that prints the prior year's EPS restated ('restates_eps', the Q4 2009 release's FY2008) restates it until the 10-K. Dividends: the first filing that states each quarterly rate as declared.",
  "_doc_2014_2017": "2014-2017 appended by retro/generators/amgn/gen_amgn_1417.py from the filings accepted 2014-01-01 to 2017-12-31 (a full-data batch: www.sec.gov and data.sec.gov served a generic client name on 2026-12-01); every earlier fact unchanged (asserted). Vintages: the FY2013-FY2016 10-Ks and the 8-K of 2016-10-31 recasting the FY2015 10-K for ASU 2015-03 and ASU 2016-09 (a vintage of its own; only operating cash flow moves), each year from the latest filing that reports it, the ten fiscal years to the latest one; no restatement of any EPS, revenue or share figure. Prints: the Q4 2013 to Q3 2017 releases, every one after the close; the year-ago regional split is the year-ago release's own. Guides: each release's GAAP EPS range (the reconciliation table; the company's adjusted, from Q2 2016 'non-GAAP', range shown only) and total revenue range in dollars; the Q3 2015 release also guides 2016 (preliminary); the 8-K of 2017-12-22 (U.S. tax reform) gives words and a tax expense, no EPS range. Dividends: the first filing that states each quarterly rate as declared (each Q4 release).",
  "_doc_2018_2021": "2018-2021 appended by retro/generators/amgn/gen_amgn_1821.py from the filings accepted 2018-01-01 to 2021-12-31 (a full-data batch: www.sec.gov and data.sec.gov served a generic client name on 2026-12-01); every earlier fact unchanged (asserted). Vintages: the FY2017-FY2020 10-Ks (the 10-K/A of 2020-02-13 only adds the auditor's conformed signature: no vintage), each year from the latest filing that reports it, the ten fiscal years to the latest one; no restatement of any EPS, revenue or share figure; FY2017 excluded as distorted by the 2017 Tax Act charge ($6.1 billion against $1,979 million of net income). Prints: the Q4 2017 to Q3 2021 releases, every one after the close; the year-ago regional split is the year-ago release's own. Guides: each release's GAAP EPS range (the reconciliation table; the non-GAAP range shown only) and total revenue range in dollars, and the 8-K of 2019-11-21 closing the Otezla acquisition. Dividends: the first filing that states each quarterly rate as declared (the Q4 2017, Q4 2018 and Q4 2019 releases; $1.76 from the FY2020 10-K).",
+ "_doc_2022_2026": "2022-2026 appended by retro/generators/amgn/gen_amgn_2226.py from the filings accepted 2022-01-01 to 2026-11-27 (a full-data batch: www.sec.gov and data.sec.gov served a generic client name on 2026-12-01); every earlier fact unchanged (asserted). Vintages: the FY2021-FY2025 10-Ks, each reserving Item 6, so three years from each statement of income and the earlier years carried, the ten fiscal years to the latest one; no restatement of any EPS, revenue or share figure; FY2017 still excluded. Prints: the Q4 2021 to Q3 2026 releases, every one after the close but Q3 2023's (before the open); the year-ago regional split is the year-ago release's own. Guides: each release's GAAP EPS range (the reconciliation table; the non-GAAP range shown only) and total revenue range in dollars (none in the Q4 2021 release; the Q4 2022 to Q2 2023 ranges without the pending Horizon acquisition, as published), and the Horizon closing 8-K's words. Dividends: each rate first stated as declared by a 10-K (no release of the range states a new rate first).",
  "ticker": "AMGN",
  "sources": {
   "AM1": {
@@ -620,6 +621,188 @@
    "title": "Amgen Q3 2021 earnings release (8-K, Exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000042/amgn-2021930xq3ex991.htm",
    "supports": "Q3 2021: statement of income (total revenues $6,706M vs $6,423M, product sales $6,320M, cost of sales $1,609M, income before income taxes $2,155M, GAAP diluted EPS $3.31), product sales by U.S. and rest of world; FY2021 guide: GAAP EPS $9.55-10.21, non-GAAP EPS $16.50-17.10, total revenue $25.8-26.2B"
+  },
+  "AM98": {
+   "published": "2022-02-08",
+   "filed": "2022-02-07 16:16 ET, after the close",
+   "title": "Amgen Q4 2021 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000005/amgenq42021earningsrelease.htm",
+   "supports": "Q4 2021: statement of income (total revenues $6,846M vs $6,634M, product sales $6,271M, cost of sales $1,718M, income before income taxes $2,131M, GAAP diluted EPS $3.36), product sales by U.S. and rest of world, the full year 2021 (EPS $10.28); FY2022: no guide in numbers (words only)"
+  },
+  "AM99": {
+   "published": "2022-02-17",
+   "filed": "2022-02-16 16:39 ET, after the close",
+   "title": "Amgen FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000010/amgn-20211231.htm",
+   "supports": "history vintage: statements of income and cash flows (Item 6 reserved), balance sheet, product sales table, Items 1, 1A and 1C; the quarterly dividend $1.94 declared in December 2021"
+  },
+  "AM100": {
+   "published": "2022-04-28",
+   "filed": "2022-04-27 16:19 ET, after the close",
+   "title": "Amgen Q1 2022 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000019/amgenq12022earningsrelease.htm",
+   "supports": "Q1 2022: statement of income (total revenues $6,238M vs $5,901M, product sales $5,731M, cost of sales $1,561M, income before income taxes $1,675M, GAAP diluted EPS $2.68), product sales by U.S. and rest of world; FY2022 guide: GAAP EPS $12.53-13.58, non-GAAP EPS $17.00-18.00, total revenue $25.4-26.5B"
+  },
+  "AM101": {
+   "published": "2022-08-05",
+   "filed": "2022-08-04 16:37 ET, after the close",
+   "title": "Amgen Q2 2022 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000039/amgn-2022630earningsrelease.htm",
+   "supports": "Q2 2022: statement of income (total revenues $6,594M vs $6,526M, product sales $6,281M, cost of sales $1,510M, income before income taxes $1,531M, GAAP diluted EPS $2.45), product sales by U.S. and rest of world; FY2022 guide: GAAP EPS $11.01-12.15, non-GAAP EPS $17.00-18.00, total revenue $25.5-26.4B"
+  },
+  "AM102": {
+   "published": "2022-11-04",
+   "filed": "2022-11-03 16:16 ET, after the close",
+   "title": "Amgen Q3 2022 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815422000053/amgn-2022930earningsrelease.htm",
+   "supports": "Q3 2022: statement of income (total revenues $6,652M vs $6,706M, product sales $6,237M, cost of sales $1,588M, income before income taxes $2,392M, GAAP diluted EPS $3.98), product sales by U.S. and rest of world; FY2022 guide: GAAP EPS $11.46-12.17, non-GAAP EPS $17.25-17.85, total revenue $26.0-26.3B"
+  },
+  "AM103": {
+   "published": "2023-02-01",
+   "filed": "2023-01-31 16:15 ET, after the close",
+   "title": "Amgen Q4 2022 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000011/amgn-20221231earningsrelea.htm",
+   "supports": "Q4 2022: statement of income (total revenues $6,839M vs $6,846M, product sales $6,552M, cost of sales $1,747M, income before income taxes $1,748M, GAAP diluted EPS $3.00), product sales by U.S. and rest of world, the full year 2022 (EPS $12.11); FY2023 guide: GAAP EPS $13.16-14.41, non-GAAP EPS $17.40-18.60, total revenue $26.0-27.2B"
+  },
+  "AM104": {
+   "published": "2023-02-10",
+   "filed": "2023-02-09 16:26 ET, after the close",
+   "title": "Amgen FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000017/amgn-20221231.htm",
+   "supports": "history vintage: statements of income and cash flows (Item 6 reserved), balance sheet, product sales table, Items 1, 1A and 1C; the quarterly dividend $2.13 declared in December 2022"
+  },
+  "AM105": {
+   "published": "2023-04-28",
+   "filed": "2023-04-27 16:11 ET, after the close",
+   "title": "Amgen Q1 2023 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000026/amgn-2023331earningsrelease.htm",
+   "supports": "Q1 2023: statement of income (total revenues $6,105M vs $6,238M, product sales $5,846M, cost of sales $1,720M, income before income taxes $3,442M, GAAP diluted EPS $5.28), product sales by U.S. and rest of world; FY2023 guide: GAAP EPS $15.38-16.59, non-GAAP EPS $17.60-18.70, total revenue $26.2-27.3B"
+  },
+  "AM106": {
+   "published": "2023-08-04",
+   "filed": "2023-08-03 16:12 ET, after the close",
+   "title": "Amgen Q2 2023 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000049/amgn-2023630earningsrelease.htm",
+   "supports": "Q2 2023: statement of income (total revenues $6,986M vs $6,594M, product sales $6,683M, cost of sales $1,813M, income before income taxes $1,614M, GAAP diluted EPS $2.57), product sales by U.S. and rest of world; FY2023 guide: GAAP EPS $14.30-15.41, non-GAAP EPS $17.80-18.80, total revenue $26.6-27.4B"
+  },
+  "AM107": {
+   "published": "2023-10-09",
+   "filed": "2023-10-06 16:01 ET, after the close",
+   "title": "Amgen 8-K (Items 2.01, 2.03 and 7.01) on the completed Horizon Therapeutics acquisition (Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312523252361/d534754dex991.htm",
+   "supports": "FY2023: no guide in numbers (words only)"
+  },
+  "AM108": {
+   "published": "2023-10-31",
+   "filed": "2023-10-31 07:15 ET, before the open",
+   "title": "Amgen Q3 2023 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815423000061/amgn-2023930earningsrelease.htm",
+   "supports": "Q3 2023: statement of income (total revenues $6,903M vs $6,652M, product sales $6,548M, cost of sales $1,806M, income before income taxes $1,947M, GAAP diluted EPS $3.22), product sales by U.S. and rest of world; FY2023 guide: GAAP EPS $11.23-12.73, non-GAAP EPS $18.20-18.80, total revenue $28.0-28.4B"
+  },
+  "AM109": {
+   "published": "2024-02-07",
+   "filed": "2024-02-06 16:20 ET, after the close",
+   "title": "Amgen Q4 2023 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000004/amgn-20231231earningsrelea.htm",
+   "supports": "Q4 2023: statement of income (total revenues $8,196M vs $6,839M, product sales $7,833M, cost of sales $3,112M, income before income taxes $852M, GAAP diluted EPS $1.42), product sales by U.S. and rest of world, the full year 2023 (EPS $12.49); FY2024 guide: GAAP EPS $8.42-9.87, non-GAAP EPS $18.90-20.30, total revenue $32.4-33.8B"
+  },
+  "AM110": {
+   "published": "2024-02-15",
+   "filed": "2024-02-14 16:23 ET, after the close",
+   "title": "Amgen FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000011/amgn-20231231.htm",
+   "supports": "history vintage: statements of income and cash flows (Item 6 reserved), balance sheet, product sales table, Items 1, 1A and 1C; the quarterly dividend $2.25 declared in December 2023"
+  },
+  "AM111": {
+   "published": "2024-05-03",
+   "filed": "2024-05-02 16:03 ET, after the close",
+   "title": "Amgen Q1 2024 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000018/amgn-20240331earningsrelea.htm",
+   "supports": "Q1 2024: statement of income (total revenues $7,447M vs $6,105M, product sales $7,118M, cost of sales $3,200M, income before income taxes $-68M, GAAP diluted EPS $(0.21)), product sales by U.S. and rest of world; FY2024 guide: GAAP EPS $7.15-8.40, non-GAAP EPS $19.00-20.20, total revenue $32.5-33.8B"
+  },
+  "AM112": {
+   "published": "2024-08-07",
+   "filed": "2024-08-06 16:05 ET, after the close",
+   "title": "Amgen Q2 2024 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000033/amgn-20240630earningsrelea.htm",
+   "supports": "Q2 2024: statement of income (total revenues $8,388M vs $6,986M, product sales $8,041M, cost of sales $3,236M, income before income taxes $794M, GAAP diluted EPS $1.38), product sales by U.S. and rest of world; FY2024 guide: GAAP EPS $6.57-7.62, non-GAAP EPS $19.10-20.10, total revenue $32.8-33.8B"
+  },
+  "AM113": {
+   "published": "2024-10-31",
+   "filed": "2024-10-30 16:06 ET, after the close",
+   "title": "Amgen Q3 2024 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815424000042/amgn-20240930earningsrelea.htm",
+   "supports": "Q3 2024: statement of income (total revenues $8,503M vs $6,903M, product sales $8,151M, cost of sales $3,310M, income before income taxes $3,101M, GAAP diluted EPS $5.22), product sales by U.S. and rest of world; FY2024 guide: GAAP EPS $8.71-9.56, non-GAAP EPS $19.20-20.00, total revenue $33.0-33.8B"
+  },
+  "AM114": {
+   "published": "2025-02-05",
+   "filed": "2025-02-04 16:05 ET, after the close",
+   "title": "Amgen Q4 2024 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000005/amgn-20241231earningsrelea.htm",
+   "supports": "Q4 2024: statement of income (total revenues $9,086M vs $8,196M, product sales $8,716M, cost of sales $3,112M, income before income taxes $782M, GAAP diluted EPS $1.16), product sales by U.S. and rest of world, the full year 2024 (EPS $7.56); FY2025 guide: GAAP EPS $10.89-12.14, non-GAAP EPS $20.00-21.20, total revenue $34.3-35.7B"
+  },
+  "AM115": {
+   "published": "2025-02-18",
+   "filed": "2025-02-14 16:18 ET, after the close",
+   "title": "Amgen FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000010/amgn-20241231.htm",
+   "supports": "history vintage: statements of income and cash flows (Item 6 reserved), balance sheet, product sales table, Items 1, 1A and 1C; the quarterly dividend $2.38 declared in December 2024"
+  },
+  "AM116": {
+   "published": "2025-05-02",
+   "filed": "2025-05-01 16:04 ET, after the close",
+   "title": "Amgen Q1 2025 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000018/amgn-20250331earningsrelea.htm",
+   "supports": "Q1 2025: statement of income (total revenues $8,149M vs $7,447M, product sales $7,873M, cost of sales $2,968M, income before income taxes $1,973M, GAAP diluted EPS $3.20), product sales by U.S. and rest of world; FY2025 guide: GAAP EPS $12.21-13.46, non-GAAP EPS $20.00-21.20, total revenue $34.3-35.7B"
+  },
+  "AM117": {
+   "published": "2025-08-06",
+   "filed": "2025-08-05 16:03 ET, after the close",
+   "title": "Amgen Q2 2025 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000054/amgn-20250630earningsrelea.htm",
+   "supports": "Q2 2025: statement of income (total revenues $9,179M vs $8,388M, product sales $8,771M, cost of sales $3,011M, income before income taxes $1,568M, GAAP diluted EPS $2.65), product sales by U.S. and rest of world; FY2025 guide: GAAP EPS $10.97-12.11, non-GAAP EPS $20.20-21.30, total revenue $35.0-36.0B"
+  },
+  "AM118": {
+   "published": "2025-11-05",
+   "filed": "2025-11-04 16:04 ET, after the close",
+   "title": "Amgen Q3 2025 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815425000070/amgn-20250930earningsrelea.htm",
+   "supports": "Q3 2025: statement of income (total revenues $9,557M vs $8,503M, product sales $9,137M, cost of sales $3,082M, income before income taxes $3,921M, GAAP diluted EPS $5.93), product sales by U.S. and rest of world; FY2025 guide: GAAP EPS $13.76-14.60, non-GAAP EPS $20.60-21.40, total revenue $35.8-36.6B"
+  },
+  "AM119": {
+   "published": "2026-02-04",
+   "filed": "2026-02-03 16:03 ET, after the close",
+   "title": "Amgen Q4 2025 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000003/amgn-20251231earningsrelea.htm",
+   "supports": "Q4 2025: statement of income (total revenues $9,866M vs $9,086M, product sales $9,367M, cost of sales $2,976M, income before income taxes $1,514M, GAAP diluted EPS $2.45), product sales by U.S. and rest of world, the full year 2025 (EPS $14.23); FY2026 guide: GAAP EPS $15.45-16.94, non-GAAP EPS $21.60-23.00, total revenue $37.0-38.4B"
+  },
+  "AM120": {
+   "published": "2026-02-17",
+   "filed": "2026-02-13 16:07 ET, after the close",
+   "title": "Amgen FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000010/amgn-20251231.htm",
+   "supports": "history vintage: statements of income and cash flows (Item 6 reserved), balance sheet, product sales table, Items 1, 1A and 1C; the quarterly dividend $2.52 declared in December 2025"
+  },
+  "AM121": {
+   "published": "2026-05-01",
+   "filed": "2026-04-30 16:03 ET, after the close",
+   "title": "Amgen Q1 2026 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000054/amgn-20260331earningsrelea.htm",
+   "supports": "Q1 2026: statement of income (total revenues $8,618M vs $8,149M, product sales $8,218M, cost of sales $2,744M, income before income taxes $2,084M, GAAP diluted EPS $3.34), product sales by U.S. and rest of world; FY2026 guide: GAAP EPS $15.62-17.10, non-GAAP EPS $21.70-23.10, total revenue $37.1-38.5B"
+  },
+  "AM122": {
+   "published": "2026-08-05",
+   "filed": "2026-08-04 16:03 ET, after the close",
+   "title": "Amgen Q2 2026 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000124/amgn-20260630earningsrelea.htm",
+   "supports": "Q2 2026: statement of income (total revenues $10,054M vs $9,179M, product sales $9,537M, cost of sales $2,811M, income before income taxes $2,768M, GAAP diluted EPS $4.37), product sales by U.S. and rest of world; FY2026 guide: GAAP EPS $15.80-17.08, non-GAAP EPS $22.30-23.50, total revenue $38.2-39.4B"
+  },
+  "AM123": {
+   "published": "2026-11-04",
+   "filed": "2026-11-03 16:05 ET, after the close",
+   "title": "Amgen Q3 2026 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815426000153/amgn-20260930earningsrelea.htm",
+   "supports": "Q3 2026: statement of income (total revenues $10,365M vs $9,557M, product sales $9,883M, cost of sales $2,788M, income before income taxes $4,686M, GAAP diluted EPS $7.08), product sales by U.S. and rest of world; FY2026 guide: GAAP EPS $18.34-19.28, non-GAAP EPS $22.90-23.70, total revenue $38.9-39.7B"
   }
  },
  "history_vintages": [
@@ -3292,6 +3475,1108 @@
    "cloud_quote": "To achieve our business objectives, we rely on sophisticated information technology systems, including software, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.",
    "cloud_doc": "FY2020 10-K",
    "normalization": "diluted EPS, GAAP, each year from the latest filing that reports it (the five-year summaries; the ten fiscal years to the latest one); the company's non-GAAP EPS excludes the amortization of acquired intangible assets, which recurs, besides acquisition, restructuring and other items and, for 2017, the 2017 Tax Act, so it is shown only (the NKE FY2007, PFE, BMY and LLY rule); FY2017 is excluded as distorted by the 2017 Tax Act charge, with no figure excluding only it (the AAPL FY2002 test); no other year in the history has listed one-off items larger than half its net income"
+  },
+  {
+   "published": "2022-02-17",
+   "sources": [
+    "AM61",
+    "AM70",
+    "AM72",
+    "AM78",
+    "AM83",
+    "AM89",
+    "AM94",
+    "AM99"
+   ],
+   "company": "Amgen Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY21",
+   "business_line": "biotechnology: human therapeutics in supportive cancer care, nephrology, inflammation and bone health",
+   "fiscal_year_ends": {
+    "2012": "2012-12-31",
+    "2013": "2013-12-31",
+    "2014": "2014-12-31",
+    "2015": "2015-12-31",
+    "2016": "2016-12-31",
+    "2017": "2017-12-31",
+    "2018": "2018-12-31",
+    "2019": "2019-12-31",
+    "2020": "2020-12-31",
+    "2021": "2021-12-31"
+   },
+   "eps_gaap": {
+    "2012": 5.52,
+    "2013": 6.64,
+    "2014": 6.7,
+    "2015": 9.06,
+    "2016": 10.24,
+    "2017": 2.69,
+    "2018": 12.62,
+    "2019": 12.88,
+    "2020": 12.31,
+    "2021": 10.28
+   },
+   "eps_normalized": {
+    "2012": 5.52,
+    "2013": 6.64,
+    "2014": 6.7,
+    "2015": 9.06,
+    "2016": 10.24,
+    "2018": 12.62,
+    "2019": 12.88,
+    "2020": 12.31,
+    "2021": 10.28
+   },
+   "eps_sources": {
+    "2012": "AM72",
+    "2013": "AM78",
+    "2014": "AM83",
+    "2015": "AM89",
+    "2016": "AM94",
+    "2017": "AM94",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM99",
+    "2021": "AM99"
+   },
+   "eps_excluded": {
+    "2017": "reported $2.69 a diluted share: the FY2017 10-K's five-year summary lists the 2017 Tax Act ('In 2017, we recorded a net charge of $6.1 billion as a result of the 2017 Tax Act.'), more than the year's $1,979 million net income (the AAPL FY2002 test), and no figure excluding only it is published (the non-GAAP $12.58 also removes the amortization of acquired intangible assets, which recurs)"
+   },
+   "revenue_usd_b": {
+    "2012": 17.265,
+    "2013": 18.676,
+    "2014": 20.063,
+    "2015": 21.662,
+    "2016": 22.991,
+    "2017": 22.849,
+    "2018": 23.747,
+    "2019": 23.362,
+    "2020": 25.424,
+    "2021": 25.979
+   },
+   "revenue_sources": {
+    "2012": "AM72",
+    "2013": "AM78",
+    "2014": "AM83",
+    "2015": "AM89",
+    "2016": "AM94",
+    "2017": "AM94",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM99",
+    "2021": "AM99"
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2012": 787.0,
+    "2013": 765.0,
+    "2014": 770.0,
+    "2015": 766.0,
+    "2016": 754.0,
+    "2017": 735.0,
+    "2018": 665.0,
+    "2019": 609.0,
+    "2020": 590.0,
+    "2021": 573.0
+   },
+   "shares_sources": {
+    "2012": "AM61",
+    "2013": "AM70",
+    "2014": "AM72",
+    "2015": "AM78",
+    "2016": "AM83",
+    "2017": "AM89",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM99",
+    "2021": "AM99"
+   },
+   "shares_note": "weighted-average shares for diluted EPS, millions (each 10-K's statement of income; earlier years from the latest earlier 10-K that reports them)",
+   "pe_window_start": "2003-01-01",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 25.79,
+   "prev_fy_pretax_margin_note": "FY21 income before income taxes $6,701M / total revenues $25,979M (FY2021 10-K)",
+   "prev_fy_gross_margin": 73.44,
+   "prev_fy_sales_growth": 2.2,
+   "prev_fy_us_pct": -3.9,
+   "prev_fy_intl_pct": 12.1,
+   "tax_rate": 0.1206,
+   "tax_note": "FY21 provision for income taxes $808M / pre-tax $6,701M (FY2021 10-K)",
+   "fcf_label": "FY21",
+   "fcf_b": 8.38,
+   "fcf_note": "net cash provided by operating activities $9,261M less purchases of property, plant and equipment $880M",
+   "cash_b": 8.04,
+   "cash_note": "cash and cash equivalents $7,989M and marketable securities $48M at December 31",
+   "dividend_annual": 7.76,
+   "dividend_note": "$1.94 quarterly ('Additionally, on December 3, 2021, the Board of Directors declared a quarterly cash dividend of $1.94 per share of common stock, which will be paid on March 8, 2022, to all stockholders of record as of the close of business on February 15, 2022.', FY2021 10-K)",
+   "cash_return_text": "dividend $1.94 a quarter; repurchases of common stock $4,987M in 2021 (FY2021 10-K, statement of stockholders' equity)",
+   "groups": [
+    [
+     "Other products",
+     5.851,
+     2.2
+    ],
+    [
+     "ENBREL",
+     4.465,
+     -10.6
+    ],
+    [
+     "Prolia",
+     3.248,
+     17.6
+    ],
+    [
+     "Otezla",
+     2.249,
+     2.5
+    ],
+    [
+     "XGEVA",
+     2.018,
+     6.3
+    ],
+    [
+     "Neulasta",
+     1.734,
+     -24.4
+    ],
+    [
+     "Aranesp",
+     1.48,
+     -5.6
+    ],
+    [
+     "Repatha",
+     1.117,
+     25.9
+    ],
+    [
+     "KYPROLIS",
+     1.108,
+     4.0
+    ],
+    [
+     "Nplate",
+     1.027,
+     20.8
+    ]
+   ],
+   "groups_basis": "FY21 product sales by product (FY2021 10-K, MD&A product sales table)",
+   "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) is a biotechnology company committed to unlocking the potential of biology for patients suffering from serious illnesses by discovering, developing, manufacturing and delivering innovative human therapeutics.' (FY2021 10-K); 'We operate in one business segment: human therapeutics.' (FY2021 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2021 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2021 10-K)",
+   "cloud_quote": "To achieve our business objectives, we rely on sophisticated information technology systems, including software, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.",
+   "cloud_doc": "FY2021 10-K",
+   "theme_quotes": {
+    "ENERGY_TRANSITION": [
+     "The severity and frequency of weather-related natural disasters has been amplified, and is expected to continue to be amplified by, global climate change.",
+     "climate change only as a natural-disaster risk to Amgen's own facilities"
+    ]
+   },
+   "theme_doc": "FY2021 10-K",
+   "normalization": "diluted EPS, GAAP, each year from the latest filing that reports it (Item 6 is reserved from the FY2021 10-K, so 2019-2021 come from the FY2021 10-K's statement of income and 2012-2018 from the latest earlier 10-K; the ten fiscal years to the latest one); the company's non-GAAP EPS excludes the amortization of acquired intangible assets, which recurs, besides acquisition, restructuring and other items and gains and losses on equity investments, so it is shown only (the NKE FY2007, PFE, BMY and LLY rule); FY2017 is excluded as distorted by the 2017 Tax Act charge, with no figure excluding only it (the AAPL FY2002 test); no other year in the history has listed one-off items larger than half its net income (the 2019-2021 'Other' operating expense and acquired in-process R&D lines included)"
+  },
+  {
+   "published": "2023-02-10",
+   "sources": [
+    "AM70",
+    "AM72",
+    "AM78",
+    "AM83",
+    "AM89",
+    "AM94",
+    "AM99",
+    "AM104"
+   ],
+   "company": "Amgen Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY22",
+   "business_line": "biotechnology: human therapeutics in supportive cancer care, nephrology, inflammation and bone health",
+   "fiscal_year_ends": {
+    "2013": "2013-12-31",
+    "2014": "2014-12-31",
+    "2015": "2015-12-31",
+    "2016": "2016-12-31",
+    "2017": "2017-12-31",
+    "2018": "2018-12-31",
+    "2019": "2019-12-31",
+    "2020": "2020-12-31",
+    "2021": "2021-12-31",
+    "2022": "2022-12-31"
+   },
+   "eps_gaap": {
+    "2013": 6.64,
+    "2014": 6.7,
+    "2015": 9.06,
+    "2016": 10.24,
+    "2017": 2.69,
+    "2018": 12.62,
+    "2019": 12.88,
+    "2020": 12.31,
+    "2021": 10.28,
+    "2022": 12.11
+   },
+   "eps_normalized": {
+    "2013": 6.64,
+    "2014": 6.7,
+    "2015": 9.06,
+    "2016": 10.24,
+    "2018": 12.62,
+    "2019": 12.88,
+    "2020": 12.31,
+    "2021": 10.28,
+    "2022": 12.11
+   },
+   "eps_sources": {
+    "2013": "AM78",
+    "2014": "AM83",
+    "2015": "AM89",
+    "2016": "AM94",
+    "2017": "AM94",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM104",
+    "2022": "AM104"
+   },
+   "eps_excluded": {
+    "2017": "reported $2.69 a diluted share: the FY2017 10-K's five-year summary lists the 2017 Tax Act ('In 2017, we recorded a net charge of $6.1 billion as a result of the 2017 Tax Act.'), more than the year's $1,979 million net income (the AAPL FY2002 test), and no figure excluding only it is published (the non-GAAP $12.58 also removes the amortization of acquired intangible assets, which recurs)"
+   },
+   "revenue_usd_b": {
+    "2013": 18.676,
+    "2014": 20.063,
+    "2015": 21.662,
+    "2016": 22.991,
+    "2017": 22.849,
+    "2018": 23.747,
+    "2019": 23.362,
+    "2020": 25.424,
+    "2021": 25.979,
+    "2022": 26.323
+   },
+   "revenue_sources": {
+    "2013": "AM78",
+    "2014": "AM83",
+    "2015": "AM89",
+    "2016": "AM94",
+    "2017": "AM94",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM104",
+    "2022": "AM104"
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2013": 765.0,
+    "2014": 770.0,
+    "2015": 766.0,
+    "2016": 754.0,
+    "2017": 735.0,
+    "2018": 665.0,
+    "2019": 609.0,
+    "2020": 590.0,
+    "2021": 573.0,
+    "2022": 541.0
+   },
+   "shares_sources": {
+    "2013": "AM70",
+    "2014": "AM72",
+    "2015": "AM78",
+    "2016": "AM83",
+    "2017": "AM89",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM104",
+    "2022": "AM104"
+   },
+   "shares_note": "weighted-average shares for diluted EPS, millions (each 10-K's statement of income; earlier years from the latest earlier 10-K that reports them)",
+   "pe_window_start": "2003-01-01",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 27.91,
+   "prev_fy_pretax_margin_note": "FY22 income before income taxes $7,346M / total revenues $26,323M (FY2022 10-K)",
+   "prev_fy_gross_margin": 74.17,
+   "prev_fy_sales_growth": 1.3,
+   "prev_fy_us_pct": 2.6,
+   "prev_fy_intl_pct": 0.7,
+   "tax_rate": 0.1081,
+   "tax_note": "FY22 provision for income taxes $794M / pre-tax $7,346M (FY2022 10-K)",
+   "fcf_label": "FY22",
+   "fcf_b": 8.79,
+   "fcf_note": "net cash provided by operating activities $9,721M less purchases of property, plant and equipment $936M",
+   "cash_b": 9.3,
+   "cash_note": "cash and cash equivalents $7,629M and marketable securities $1,676M at December 31",
+   "dividend_annual": 8.52,
+   "dividend_note": "$2.13 quarterly ('Additionally, on December 12, 2022, the Board of Directors declared a quarterly cash dividend of $2.13 per share of common stock, which will be paid in March 2023, to all stockholders of record as of the close of business on February 15, 2023.', FY2022 10-K)",
+   "cash_return_text": "dividend $2.13 a quarter; repurchases of common stock $6,310M in 2022 (FY2022 10-K, statement of stockholders' equity)",
+   "groups": [
+    [
+     "Other products",
+     5.57,
+     4.7
+    ],
+    [
+     "ENBREL",
+     4.117,
+     -7.8
+    ],
+    [
+     "Prolia",
+     3.628,
+     11.7
+    ],
+    [
+     "Otezla",
+     2.288,
+     1.7
+    ],
+    [
+     "XGEVA",
+     2.014,
+     -0.2
+    ],
+    [
+     "Aranesp",
+     1.421,
+     -4.0
+    ],
+    [
+     "Nplate",
+     1.307,
+     27.3
+    ],
+    [
+     "Repatha",
+     1.296,
+     16.0
+    ],
+    [
+     "KYPROLIS",
+     1.247,
+     12.5
+    ],
+    [
+     "Neulasta",
+     1.126,
+     -35.1
+    ],
+    [
+     "EVENITY",
+     0.787,
+     48.5
+    ]
+   ],
+   "groups_basis": "FY22 product sales by product (FY2022 10-K, MD&A product sales table)",
+   "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) is a biotechnology company committed to unlocking the potential of biology for patients suffering from serious illnesses by discovering, developing, manufacturing and delivering innovative human therapeutics.' (FY2022 10-K); 'We operate in one business segment: human therapeutics.' (FY2022 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2022 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2022 10-K)",
+   "cloud_quote": "To achieve our business objectives, we rely on sophisticated information technology systems, including software, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.",
+   "cloud_doc": "FY2022 10-K",
+   "theme_quotes": {
+    "ENERGY_TRANSITION": [
+     "The severity and frequency of weather-related natural disasters has been amplified, and is expected to continue to be amplified by, global climate change.",
+     "climate change only as a natural-disaster risk to Amgen's own facilities"
+    ],
+    "EV": [
+     "For example, impacts on the commodity market and supply chains caused by the armed conflict in Ukraine could limit the availability of electric vehicle components, impairing our ability to meet some of our environmental sustainability goals.",
+     "electric vehicles only as components for Amgen's own environmental sustainability goals"
+    ],
+    "GLP1": [
+     "AMG 133 is a gastric inhibitory polypeptide receptor (GIPR) antagonist and glucagon-like peptide 1 (GLP-1) receptor agonist. It is being investigated for the treatment of obesity.",
+     "GLP-1 only as the mechanism of Amgen's own obesity candidate, a market it develops for"
+    ]
+   },
+   "theme_doc": "FY2022 10-K",
+   "normalization": "diluted EPS, GAAP, each year from the latest filing that reports it (Item 6 is reserved from the FY2021 10-K, so 2020-2022 come from the FY2022 10-K's statement of income and 2013-2019 from the latest earlier 10-K; the ten fiscal years to the latest one); the company's non-GAAP EPS excludes the amortization of acquired intangible assets, which recurs, besides acquisition, restructuring and other items and gains and losses on equity investments, so it is shown only (the NKE FY2007, PFE, BMY and LLY rule); FY2017 is excluded as distorted by the 2017 Tax Act charge, with no figure excluding only it (the AAPL FY2002 test); no other year in the history has listed one-off items larger than half its net income (the 2020-2022 'Other' operating expense and acquired in-process R&D lines included)"
+  },
+  {
+   "published": "2024-02-15",
+   "sources": [
+    "AM72",
+    "AM78",
+    "AM83",
+    "AM89",
+    "AM94",
+    "AM99",
+    "AM104",
+    "AM110"
+   ],
+   "company": "Amgen Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY23",
+   "business_line": "biotechnology: human therapeutics in supportive cancer care, nephrology, inflammation and bone health",
+   "fiscal_year_ends": {
+    "2014": "2014-12-31",
+    "2015": "2015-12-31",
+    "2016": "2016-12-31",
+    "2017": "2017-12-31",
+    "2018": "2018-12-31",
+    "2019": "2019-12-31",
+    "2020": "2020-12-31",
+    "2021": "2021-12-31",
+    "2022": "2022-12-31",
+    "2023": "2023-12-31"
+   },
+   "eps_gaap": {
+    "2014": 6.7,
+    "2015": 9.06,
+    "2016": 10.24,
+    "2017": 2.69,
+    "2018": 12.62,
+    "2019": 12.88,
+    "2020": 12.31,
+    "2021": 10.28,
+    "2022": 12.11,
+    "2023": 12.49
+   },
+   "eps_normalized": {
+    "2014": 6.7,
+    "2015": 9.06,
+    "2016": 10.24,
+    "2018": 12.62,
+    "2019": 12.88,
+    "2020": 12.31,
+    "2021": 10.28,
+    "2022": 12.11,
+    "2023": 12.49
+   },
+   "eps_sources": {
+    "2014": "AM83",
+    "2015": "AM89",
+    "2016": "AM94",
+    "2017": "AM94",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM110",
+    "2022": "AM110",
+    "2023": "AM110"
+   },
+   "eps_excluded": {
+    "2017": "reported $2.69 a diluted share: the FY2017 10-K's five-year summary lists the 2017 Tax Act ('In 2017, we recorded a net charge of $6.1 billion as a result of the 2017 Tax Act.'), more than the year's $1,979 million net income (the AAPL FY2002 test), and no figure excluding only it is published (the non-GAAP $12.58 also removes the amortization of acquired intangible assets, which recurs)"
+   },
+   "revenue_usd_b": {
+    "2014": 20.063,
+    "2015": 21.662,
+    "2016": 22.991,
+    "2017": 22.849,
+    "2018": 23.747,
+    "2019": 23.362,
+    "2020": 25.424,
+    "2021": 25.979,
+    "2022": 26.323,
+    "2023": 28.19
+   },
+   "revenue_sources": {
+    "2014": "AM83",
+    "2015": "AM89",
+    "2016": "AM94",
+    "2017": "AM94",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM110",
+    "2022": "AM110",
+    "2023": "AM110"
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2014": 770.0,
+    "2015": 766.0,
+    "2016": 754.0,
+    "2017": 735.0,
+    "2018": 665.0,
+    "2019": 609.0,
+    "2020": 590.0,
+    "2021": 573.0,
+    "2022": 541.0,
+    "2023": 538.0
+   },
+   "shares_sources": {
+    "2014": "AM72",
+    "2015": "AM78",
+    "2016": "AM83",
+    "2017": "AM89",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM110",
+    "2022": "AM110",
+    "2023": "AM110"
+   },
+   "shares_note": "weighted-average shares for diluted EPS, millions (each 10-K's statement of income; earlier years from the latest earlier 10-K that reports them)",
+   "pe_window_start": "2003-01-01",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 27.86,
+   "prev_fy_pretax_margin_note": "FY23 income before income taxes $7,855M / total revenues $28,190M (FY2023 10-K)",
+   "prev_fy_gross_margin": 68.6,
+   "prev_fy_sales_growth": 7.1,
+   "prev_fy_us_pct": 8.6,
+   "prev_fy_intl_pct": 8.2,
+   "tax_rate": 0.1449,
+   "tax_note": "FY23 provision for income taxes $1,138M / pre-tax $7,855M (FY2023 10-K)",
+   "fcf_label": "FY23",
+   "fcf_b": 7.36,
+   "fcf_note": "net cash provided by operating activities $8,471M less purchases of property, plant and equipment $1,112M",
+   "cash_b": 10.94,
+   "cash_note": "cash and cash equivalents $10,944M and marketable securities $0M at December 31",
+   "dividend_annual": 9.0,
+   "dividend_note": "$2.25 quarterly ('Additionally, on December 12, 2023, the Board of Directors declared a quarterly cash dividend of $2.25 per share of common stock, which will be paid in March 2024, to all stockholders of record as of the close of business on February 16, 2024.', FY2023 10-K)",
+   "cash_return_text": "dividend $2.25 a quarter; repurchases of common stock $4,975M in 2023 (FY2023 10-K, statement of stockholders' equity)",
+   "groups": [
+    [
+     "Other products",
+     5.263,
+     0.8
+    ],
+    [
+     "Prolia",
+     4.048,
+     11.6
+    ],
+    [
+     "ENBREL",
+     3.697,
+     -10.2
+    ],
+    [
+     "Otezla",
+     2.188,
+     -4.4
+    ],
+    [
+     "XGEVA",
+     2.112,
+     4.9
+    ],
+    [
+     "Repatha",
+     1.635,
+     26.2
+    ],
+    [
+     "Nplate",
+     1.477,
+     13.0
+    ],
+    [
+     "KYPROLIS",
+     1.403,
+     12.5
+    ],
+    [
+     "Aranesp",
+     1.362,
+     -4.2
+    ],
+    [
+     "EVENITY",
+     1.16,
+     47.4
+    ],
+    [
+     "Vectibix",
+     0.984,
+     10.2
+    ],
+    [
+     "BLINCYTO",
+     0.861,
+     47.7
+    ],
+    [
+     "TEPEZZA",
+     0.448,
+     null
+    ],
+    [
+     "KRYSTEXXA",
+     0.272,
+     null
+    ]
+   ],
+   "groups_basis": "FY23 product sales by product (FY2023 10-K, MD&A product sales table)",
+   "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) discovers, develops, manufactures and delivers innovative medicines to fight some of the world’s toughest diseases.' (FY2023 10-K); 'We operate in one business segment: human therapeutics.' (FY2023 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2023 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2023 10-K)",
+   "cloud_quote": "To achieve our business objectives, we rely on sophisticated information technology systems, including hardware, software, technology infrastructure, online sites and networks for both internal and external operations, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.",
+   "cloud_doc": "FY2023 10-K",
+   "theme_quotes": {
+    "ENERGY_TRANSITION": [
+     "The severity and frequency of weather-related natural disasters has been amplified, and is expected to continue to be amplified by, global climate change.",
+     "climate change only as a natural-disaster risk to Amgen's own facilities"
+    ],
+    "GENAI": [
+     "We have invested considerable time, energy and resources into developing our expertise in human genetics, acquiring access to libraries of genetic information, and are applying artificial intelligence to our R&D activities, including applying such technologies to advance our human data efforts and our generative biology platform that seek to discover and design new drugs.",
+     "artificial intelligence only as a tool Amgen applies to its own research and development"
+    ],
+    "GLP1": [
+     "Maridebart cafraglutide is a gastric inhibitory polypeptide receptor (GIPR) antagonist and glucagon-like peptide 1 (GLP-1) receptor agonist. It is being investigated for the treatment of obesity.",
+     "GLP-1 only as the mechanism of Amgen's own obesity candidate, a market it develops for"
+    ]
+   },
+   "theme_doc": "FY2023 10-K",
+   "normalization": "diluted EPS, GAAP, each year from the latest filing that reports it (Item 6 is reserved from the FY2021 10-K, so 2021-2023 come from the FY2023 10-K's statement of income and 2014-2020 from the latest earlier 10-K; the ten fiscal years to the latest one); the company's non-GAAP EPS excludes the amortization of acquired intangible assets, which recurs, besides acquisition, restructuring and other items and gains and losses on equity investments, so it is shown only (the NKE FY2007, PFE, BMY and LLY rule); FY2017 is excluded as distorted by the 2017 Tax Act charge, with no figure excluding only it (the AAPL FY2002 test); no other year in the history has listed one-off items larger than half its net income (the 2021-2023 'Other' operating expense and acquired in-process R&D lines included)"
+  },
+  {
+   "published": "2025-02-18",
+   "sources": [
+    "AM78",
+    "AM83",
+    "AM89",
+    "AM94",
+    "AM99",
+    "AM104",
+    "AM110",
+    "AM115"
+   ],
+   "company": "Amgen Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY24",
+   "business_line": "biotechnology: human therapeutics in supportive cancer care, nephrology, inflammation and bone health",
+   "fiscal_year_ends": {
+    "2015": "2015-12-31",
+    "2016": "2016-12-31",
+    "2017": "2017-12-31",
+    "2018": "2018-12-31",
+    "2019": "2019-12-31",
+    "2020": "2020-12-31",
+    "2021": "2021-12-31",
+    "2022": "2022-12-31",
+    "2023": "2023-12-31",
+    "2024": "2024-12-31"
+   },
+   "eps_gaap": {
+    "2015": 9.06,
+    "2016": 10.24,
+    "2017": 2.69,
+    "2018": 12.62,
+    "2019": 12.88,
+    "2020": 12.31,
+    "2021": 10.28,
+    "2022": 12.11,
+    "2023": 12.49,
+    "2024": 7.56
+   },
+   "eps_normalized": {
+    "2015": 9.06,
+    "2016": 10.24,
+    "2018": 12.62,
+    "2019": 12.88,
+    "2020": 12.31,
+    "2021": 10.28,
+    "2022": 12.11,
+    "2023": 12.49,
+    "2024": 7.56
+   },
+   "eps_sources": {
+    "2015": "AM89",
+    "2016": "AM94",
+    "2017": "AM94",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM110",
+    "2022": "AM115",
+    "2023": "AM115",
+    "2024": "AM115"
+   },
+   "eps_excluded": {
+    "2017": "reported $2.69 a diluted share: the FY2017 10-K's five-year summary lists the 2017 Tax Act ('In 2017, we recorded a net charge of $6.1 billion as a result of the 2017 Tax Act.'), more than the year's $1,979 million net income (the AAPL FY2002 test), and no figure excluding only it is published (the non-GAAP $12.58 also removes the amortization of acquired intangible assets, which recurs)"
+   },
+   "revenue_usd_b": {
+    "2015": 21.662,
+    "2016": 22.991,
+    "2017": 22.849,
+    "2018": 23.747,
+    "2019": 23.362,
+    "2020": 25.424,
+    "2021": 25.979,
+    "2022": 26.323,
+    "2023": 28.19,
+    "2024": 33.424
+   },
+   "revenue_sources": {
+    "2015": "AM89",
+    "2016": "AM94",
+    "2017": "AM94",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM110",
+    "2022": "AM115",
+    "2023": "AM115",
+    "2024": "AM115"
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2015": 766.0,
+    "2016": 754.0,
+    "2017": 735.0,
+    "2018": 665.0,
+    "2019": 609.0,
+    "2020": 590.0,
+    "2021": 573.0,
+    "2022": 541.0,
+    "2023": 538.0,
+    "2024": 541.0
+   },
+   "shares_sources": {
+    "2015": "AM78",
+    "2016": "AM83",
+    "2017": "AM89",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM110",
+    "2022": "AM115",
+    "2023": "AM115",
+    "2024": "AM115"
+   },
+   "shares_note": "weighted-average shares for diluted EPS, millions (each 10-K's statement of income; earlier years from the latest earlier 10-K that reports them)",
+   "pe_window_start": "2003-01-01",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 13.79,
+   "prev_fy_pretax_margin_note": "FY24 income before income taxes $4,609M / total revenues $33,424M (FY2024 10-K)",
+   "prev_fy_gross_margin": 59.85,
+   "prev_fy_sales_growth": 18.6,
+   "prev_fy_us_pct": 20.9,
+   "prev_fy_intl_pct": 14.2,
+   "tax_rate": 0.1126,
+   "tax_note": "FY24 provision for income taxes $519M / pre-tax $4,609M (FY2024 10-K)",
+   "fcf_label": "FY24",
+   "fcf_b": 10.39,
+   "fcf_note": "net cash provided by operating activities $11,490M less purchases of property, plant and equipment $1,096M",
+   "cash_b": 11.97,
+   "cash_note": "cash and cash equivalents $11,973M and marketable securities $0M at December 31",
+   "dividend_annual": 9.52,
+   "dividend_note": "$2.38 quarterly ('Additionally, on December 10, 2024, the Board of Directors declared a quarterly cash dividend of $2.38 per share of common stock, which will be paid in March 2025, to all stockholders of record as of the close of business on February 14, 2025.', FY2024 10-K)",
+   "cash_return_text": "dividend $2.38 a quarter; repurchases of common stock $6,360M in 2024 (FY2024 10-K, statement of stockholders' equity)",
+   "groups": [
+    [
+     "Other products",
+     5.63,
+     19.9
+    ],
+    [
+     "Prolia",
+     4.374,
+     8.1
+    ],
+    [
+     "ENBREL",
+     3.316,
+     -10.3
+    ],
+    [
+     "XGEVA",
+     2.225,
+     5.4
+    ],
+    [
+     "Repatha",
+     2.222,
+     35.9
+    ],
+    [
+     "Otezla",
+     2.126,
+     -2.8
+    ],
+    [
+     "TEPEZZA",
+     1.851,
+     313.2
+    ],
+    [
+     "EVENITY",
+     1.563,
+     34.7
+    ],
+    [
+     "KYPROLIS",
+     1.503,
+     7.1
+    ],
+    [
+     "Nplate",
+     1.456,
+     -1.4
+    ],
+    [
+     "Aranesp",
+     1.342,
+     -1.5
+    ],
+    [
+     "BLINCYTO",
+     1.216,
+     41.2
+    ],
+    [
+     "KRYSTEXXA",
+     1.185,
+     335.7
+    ],
+    [
+     "Vectibix",
+     1.045,
+     6.2
+    ],
+    [
+     "TEZSPIRE",
+     0.972,
+     71.4
+    ]
+   ],
+   "groups_basis": "FY24 product sales by product (FY2024 10-K, MD&A product sales table)",
+   "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) discovers, develops, manufactures and delivers innovative medicines to fight some of the world’s toughest diseases.' (FY2024 10-K); 'We operate our business in one operating segment: human therapeutics.' (FY2024 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2024 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2024 10-K)",
+   "cloud_quote": "To achieve our business objectives, we rely on sophisticated information technology systems, including hardware, software, technology infrastructure, online sites and networks for both internal and external operations, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.",
+   "cloud_doc": "FY2024 10-K",
+   "theme_quotes": {
+    "ENERGY_TRANSITION": [
+     "The severity and frequency of weather-related natural disasters has been amplified, and is expected to continue to be amplified by, global climate change.",
+     "climate change only as a natural-disaster risk to Amgen's own facilities"
+    ],
+    "GENAI": [
+     "We have invested considerable time, energy and resources into developing our expertise in human genetics and acquiring access to libraries of genetic information, and are applying artificial intelligence to our R&D activities, including applying such technologies to advance our human data efforts and our generative biology platform that seek to discover and design new drugs.",
+     "artificial intelligence only as a tool Amgen applies to its own research and development"
+    ],
+    "GLP1": [
+     "MariTide is a differentiated peptide-antibody conjugate that activates the glucagon like peptide 1 (GLP-1) receptor and antagonizes gastric inhibitory polypeptide receptor (GIPR). It is being investigated for the treatment of obesity and type 2 diabetes.",
+     "GLP-1 only as the mechanism of Amgen's own obesity candidate, a market it develops for"
+    ]
+   },
+   "theme_doc": "FY2024 10-K",
+   "normalization": "diluted EPS, GAAP, each year from the latest filing that reports it (Item 6 is reserved from the FY2021 10-K, so 2022-2024 come from the FY2024 10-K's statement of income and 2015-2021 from the latest earlier 10-K; the ten fiscal years to the latest one); the company's non-GAAP EPS excludes the amortization of acquired intangible assets, which recurs, besides acquisition, restructuring and other items and gains and losses on equity investments, so it is shown only (the NKE FY2007, PFE, BMY and LLY rule); FY2017 is excluded as distorted by the 2017 Tax Act charge, with no figure excluding only it (the AAPL FY2002 test); no other year in the history has listed one-off items larger than half its net income (the 2022-2024 'Other' operating expense and acquired in-process R&D lines included)"
+  },
+  {
+   "published": "2026-02-17",
+   "sources": [
+    "AM83",
+    "AM89",
+    "AM94",
+    "AM99",
+    "AM104",
+    "AM110",
+    "AM115",
+    "AM120"
+   ],
+   "company": "Amgen Inc.",
+   "exchange": "Nasdaq",
+   "fy_label": "FY25",
+   "business_line": "biotechnology: human therapeutics in supportive cancer care, nephrology, inflammation and bone health",
+   "fiscal_year_ends": {
+    "2016": "2016-12-31",
+    "2017": "2017-12-31",
+    "2018": "2018-12-31",
+    "2019": "2019-12-31",
+    "2020": "2020-12-31",
+    "2021": "2021-12-31",
+    "2022": "2022-12-31",
+    "2023": "2023-12-31",
+    "2024": "2024-12-31",
+    "2025": "2025-12-31"
+   },
+   "eps_gaap": {
+    "2016": 10.24,
+    "2017": 2.69,
+    "2018": 12.62,
+    "2019": 12.88,
+    "2020": 12.31,
+    "2021": 10.28,
+    "2022": 12.11,
+    "2023": 12.49,
+    "2024": 7.56,
+    "2025": 14.23
+   },
+   "eps_normalized": {
+    "2016": 10.24,
+    "2018": 12.62,
+    "2019": 12.88,
+    "2020": 12.31,
+    "2021": 10.28,
+    "2022": 12.11,
+    "2023": 12.49,
+    "2024": 7.56,
+    "2025": 14.23
+   },
+   "eps_sources": {
+    "2016": "AM94",
+    "2017": "AM94",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM110",
+    "2022": "AM115",
+    "2023": "AM120",
+    "2024": "AM120",
+    "2025": "AM120"
+   },
+   "eps_excluded": {
+    "2017": "reported $2.69 a diluted share: the FY2017 10-K's five-year summary lists the 2017 Tax Act ('In 2017, we recorded a net charge of $6.1 billion as a result of the 2017 Tax Act.'), more than the year's $1,979 million net income (the AAPL FY2002 test), and no figure excluding only it is published (the non-GAAP $12.58 also removes the amortization of acquired intangible assets, which recurs)"
+   },
+   "revenue_usd_b": {
+    "2016": 22.991,
+    "2017": 22.849,
+    "2018": 23.747,
+    "2019": 23.362,
+    "2020": 25.424,
+    "2021": 25.979,
+    "2022": 26.323,
+    "2023": 28.19,
+    "2024": 33.424,
+    "2025": 36.751
+   },
+   "revenue_sources": {
+    "2016": "AM94",
+    "2017": "AM94",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM110",
+    "2022": "AM115",
+    "2023": "AM120",
+    "2024": "AM120",
+    "2025": "AM120"
+   },
+   "revenue_label": "total revenues",
+   "diluted_shares_m": {
+    "2016": 754.0,
+    "2017": 735.0,
+    "2018": 665.0,
+    "2019": 609.0,
+    "2020": 590.0,
+    "2021": 573.0,
+    "2022": 541.0,
+    "2023": 538.0,
+    "2024": 541.0,
+    "2025": 542.0
+   },
+   "shares_sources": {
+    "2016": "AM83",
+    "2017": "AM89",
+    "2018": "AM94",
+    "2019": "AM99",
+    "2020": "AM104",
+    "2021": "AM110",
+    "2022": "AM115",
+    "2023": "AM120",
+    "2024": "AM120",
+    "2025": "AM120"
+   },
+   "shares_note": "weighted-average shares for diluted EPS, millions (each 10-K's statement of income; earlier years from the latest earlier 10-K that reports them)",
+   "pe_window_start": "2003-01-01",
+   "margin_signal_name": "Pre-tax margin change",
+   "prev_fy_pretax_margin": 24.42,
+   "prev_fy_pretax_margin_note": "FY25 income before income taxes $8,976M / total revenues $36,751M (FY2025 10-K)",
+   "prev_fy_gross_margin": 65.75,
+   "prev_fy_sales_growth": 10.0,
+   "prev_fy_us_pct": 10.1,
+   "prev_fy_intl_pct": 8.8,
+   "tax_rate": 0.1409,
+   "tax_note": "FY25 provision for income taxes $1,265M / pre-tax $8,976M (FY2025 10-K)",
+   "fcf_label": "FY25",
+   "fcf_b": 8.1,
+   "fcf_note": "net cash provided by operating activities $9,958M less purchases of property, plant and equipment $1,858M",
+   "cash_b": 9.13,
+   "cash_note": "cash and cash equivalents $9,129M and marketable securities $0M at December 31",
+   "dividend_annual": 10.08,
+   "dividend_note": "$2.52 quarterly ('Additionally, in December 2025, the Board of Directors declared a quarterly cash dividend of $2.52 per share of common stock, which will be paid in March 2026, to all stockholders of record as of the close of business on February, 13 2026.', FY2025 10-K)",
+   "cash_return_text": "dividend $2.52 a quarter; no repurchases of common stock in 2025 (FY2025 10-K, statement of stockholders' equity)",
+   "groups": [
+    [
+     "Other products",
+     7.263,
+     29.0
+    ],
+    [
+     "Prolia",
+     4.414,
+     0.9
+    ],
+    [
+     "Repatha",
+     3.016,
+     35.7
+    ],
+    [
+     "Otezla",
+     2.265,
+     6.5
+    ],
+    [
+     "ENBREL",
+     2.226,
+     -32.9
+    ],
+    [
+     "EVENITY",
+     2.1,
+     34.4
+    ],
+    [
+     "XGEVA",
+     2.084,
+     -6.3
+    ],
+    [
+     "TEPEZZA",
+     1.903,
+     2.8
+    ],
+    [
+     "BLINCYTO",
+     1.559,
+     28.2
+    ],
+    [
+     "Nplate",
+     1.524,
+     4.7
+    ],
+    [
+     "TEZSPIRE",
+     1.478,
+     52.1
+    ],
+    [
+     "KYPROLIS",
+     1.412,
+     -6.1
+    ],
+    [
+     "Aranesp",
+     1.389,
+     3.5
+    ],
+    [
+     "KRYSTEXXA",
+     1.34,
+     13.1
+    ],
+    [
+     "Vectibix",
+     1.175,
+     12.4
+    ]
+   ],
+   "groups_basis": "FY25 product sales by product (FY2025 10-K, MD&A product sales table)",
+   "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) discovers, develops, manufactures and delivers innovative medicines to fight some of the world’s toughest diseases.' (FY2025 10-K); 'We operate our business in one operating segment: human therapeutics.' (FY2025 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2025 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2025 10-K)",
+   "cloud_quote": "To achieve our business objectives, we rely on sophisticated information technology systems, including hardware, software, technology infrastructure, online sites and networks for both internal and external operations, mobile applications, cloud services, artificial intelligence (AI)-enabled tools and systems, and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.",
+   "cloud_doc": "FY2025 10-K",
+   "theme_quotes": {
+    "ENERGY_TRANSITION": [
+     "The severity and frequency of weather-related natural disasters has been amplified, and is expected to continue to be amplified by, global climate change.",
+     "climate change only as a natural-disaster risk to Amgen's own facilities"
+    ],
+    "GENAI": [
+     "We have invested considerable time, energy and resources into developing our expertise in human genetics and acquiring access to libraries of genetic information, and are applying artificial intelligence to our R&D activities, including applying such technologies to advance our human data efforts and our generative biology platform that seek to discover and design new drugs.",
+     "artificial intelligence only as a tool Amgen applies to its own research and development"
+    ],
+    "GLP1": [
+     "MariTide is a differentiated antibody-peptide conjugate that activates the GLP-1 receptor and antagonizes the GIPR. It is being investigated for the treatment of chronic weight management, cardiovascular disease, heart failure, obstructive sleep apnea and Type 2 diabetes.",
+     "GLP-1 only as the mechanism of Amgen's own obesity candidate, a market it develops for"
+    ]
+   },
+   "theme_doc": "FY2025 10-K",
+   "normalization": "diluted EPS, GAAP, each year from the latest filing that reports it (Item 6 is reserved from the FY2021 10-K, so 2023-2025 come from the FY2025 10-K's statement of income and 2016-2022 from the latest earlier 10-K; the ten fiscal years to the latest one); the company's non-GAAP EPS excludes the amortization of acquired intangible assets, which recurs, besides acquisition, restructuring and other items and gains and losses on equity investments, so it is shown only (the NKE FY2007, PFE, BMY and LLY rule); FY2017 is excluded as distorted by the 2017 Tax Act charge, with no figure excluding only it (the AAPL FY2002 test); no other year in the history has listed one-off items larger than half its net income (the 2023-2025 'Other' operating expense and acquired in-process R&D lines included)"
   }
  ],
  "prints": [
@@ -6030,6 +7315,953 @@
    "cash_return_text": "'During the third quarter, the Company repurchased 4.6 million shares of common stock at a total cost of $1.1 billion.'",
    "next_print": "Q4 2021 print (late January or early February)",
    "eps_note": "GAAP diluted EPS $3.31 against $3.43; the company's non-GAAP $4.67 against $4.19 (shown only)"
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-08",
+   "source": "AM98",
+   "release": "Feb 7",
+   "release_time": "8-K accepted 2022-02-07 16:16 ET, after the close, so it is public before the open of the next trading day 2022-02-08",
+   "period_end": "2021-12-31",
+   "raw": {
+    "rev_m": 6846.0,
+    "rev_prior_m": 6634.0,
+    "ps_m": 6271.0,
+    "ps_prior_m": 6334.0,
+    "cos_m": 1718.0,
+    "cos_prior_m": 1597.0,
+    "pretax_m": 2131.0,
+    "pretax_prior_m": 1877.0,
+    "diluted_shares_m": 565.0,
+    "us_m": 4451.0,
+    "us_prior_m": 4660.0,
+    "intl_m": 1820.0,
+    "intl_prior_m": 1674.0
+   },
+   "sales_b": 6.846,
+   "sales_pct": 3.2,
+   "ps_pct": -1.0,
+   "us_pct": -4.5,
+   "intl_pct": 8.7,
+   "geo_note": "U.S. product sales $4,451M against $4,660M, international $1,820M against $1,674M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q4 2020 release (AM93), whose total product sales the table repeats)",
+   "gross_margin": 72.6,
+   "gross_margin_bp": -218.3,
+   "pretax_margin": 31.13,
+   "pretax_margin_bp": 283.4,
+   "eps_q": 3.36,
+   "eps_q_prior": 2.76,
+   "diluted_shares_m": 565.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the fourth quarter, the Company repurchased 6.9 million shares of common stock at a total cost of $1.5 billion. For the full year, the Company repurchased 21.7 million of common stock at a total cost of $5.0 billion.'",
+   "next_print": "Q1 2022 print (late April)",
+   "eps_note": "GAAP diluted EPS $3.36 against $2.76; the company's non-GAAP $4.36 against $3.46 (shown only)",
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 10.28,
+    "revenue_usd_b": 25.979,
+    "revenue_label": "total revenues",
+    "diluted_shares_m": 573.0,
+    "normalization_note": "FY21 $10.28 GAAP diluted EPS from the Q4 2021 release (the company's non-GAAP $17.10 also removes the recurring amortization of acquired intangible assets: shown only)",
+    "pretax_margin": 25.79,
+    "pretax_margin_note": "FY21 income before income taxes $6,701M / total revenues $25,979M (Q4 2021 release)",
+    "gross_margin": 73.44,
+    "sales_growth": 2.2,
+    "us_pct": -3.9,
+    "intl_pct": 12.1,
+    "tax_rate": 0.1206,
+    "tax_note": "FY21 provision $808M / pre-tax $6,701M"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-04-28",
+   "source": "AM100",
+   "release": "Apr 27",
+   "release_time": "8-K accepted 2022-04-27 16:19 ET, after the close, so it is public before the open of the next trading day 2022-04-28",
+   "period_end": "2022-03-31",
+   "raw": {
+    "rev_m": 6238.0,
+    "rev_prior_m": 5901.0,
+    "ps_m": 5731.0,
+    "ps_prior_m": 5592.0,
+    "cos_m": 1561.0,
+    "cos_prior_m": 1490.0,
+    "pretax_m": 1675.0,
+    "pretax_prior_m": 1857.0,
+    "diluted_shares_m": 551.0,
+    "us_m": 4037.0,
+    "us_prior_m": 3903.0,
+    "intl_m": 1694.0,
+    "intl_prior_m": 1689.0
+   },
+   "sales_b": 6.238,
+   "sales_pct": 5.7,
+   "ps_pct": 2.5,
+   "us_pct": 3.4,
+   "intl_pct": 0.3,
+   "geo_note": "U.S. product sales $4,037M against $3,903M, international $1,694M against $1,689M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q1 2021 release (AM95), whose total product sales the table repeats)",
+   "gross_margin": 72.76,
+   "gross_margin_bp": -59.3,
+   "pretax_margin": 26.85,
+   "pretax_margin_bp": -461.8,
+   "eps_q": 2.68,
+   "eps_q_prior": 2.83,
+   "diluted_shares_m": 551.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'On February 24, 2022, the Company entered into Accelerated Stock Repurchase (ASR) agreements to repurchase an aggregate of up to $6 billion of the Company's common stock with an initial 23.3 million shares received and retired. The final number of shares to be repurchased by the Company under the ASR will be based on the daily volume-weighted average stock price of the Company's common stock, subject to the terms of the ASR agreements. In total, the Company repurchased 24.6 million shares of common stock at a total cost of $6.3 billion during the first quarter of 2022, including shares received under the ASR agreements.'",
+   "next_print": "Q2 2022 print (late July or early August)",
+   "eps_note": "GAAP diluted EPS $2.68 against $2.83; the company's non-GAAP $4.25 against $3.70 (shown only)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-08-05",
+   "source": "AM101",
+   "release": "Aug 4",
+   "release_time": "8-K accepted 2022-08-04 16:37 ET, after the close, so it is public before the open of the next trading day 2022-08-05",
+   "period_end": "2022-06-30",
+   "raw": {
+    "rev_m": 6594.0,
+    "rev_prior_m": 6526.0,
+    "ps_m": 6281.0,
+    "ps_prior_m": 6114.0,
+    "cos_m": 1510.0,
+    "cos_prior_m": 1637.0,
+    "pretax_m": 1531.0,
+    "pretax_prior_m": 558.0,
+    "diluted_shares_m": 537.0,
+    "us_m": 4446.0,
+    "us_prior_m": 4374.0,
+    "intl_m": 1835.0,
+    "intl_prior_m": 1740.0
+   },
+   "sales_b": 6.594,
+   "sales_pct": 1.0,
+   "ps_pct": 2.7,
+   "us_pct": 1.6,
+   "intl_pct": 5.5,
+   "geo_note": "U.S. product sales $4,446M against $4,374M, international $1,835M against $1,740M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q2 2021 release (AM96), whose total product sales the table repeats)",
+   "gross_margin": 75.96,
+   "gross_margin_bp": 273.4,
+   "pretax_margin": 23.22,
+   "pretax_margin_bp": 1466.8,
+   "eps_q": 2.45,
+   "eps_q_prior": 0.81,
+   "diluted_shares_m": 537.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the second quarter, there were no repurchases of shares of common stock, following the 24.6 million shares of common stock repurchased in the first quarter primarily in connection with accelerated share repurchase agreements that the Company entered into in February 2022.'",
+   "next_print": "Q3 2022 print (late October or early November)",
+   "eps_note": "GAAP diluted EPS $2.45 against $0.81; the company's non-GAAP $4.65 against $1.77 (shown only)"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-11-04",
+   "source": "AM102",
+   "release": "Nov 3",
+   "release_time": "8-K accepted 2022-11-03 16:16 ET, after the close, so it is public before the open of the next trading day 2022-11-04",
+   "period_end": "2022-09-30",
+   "raw": {
+    "rev_m": 6652.0,
+    "rev_prior_m": 6706.0,
+    "ps_m": 6237.0,
+    "ps_prior_m": 6320.0,
+    "cos_m": 1588.0,
+    "cos_prior_m": 1609.0,
+    "pretax_m": 2392.0,
+    "pretax_prior_m": 2155.0,
+    "diluted_shares_m": 538.0,
+    "us_m": 4466.0,
+    "us_prior_m": 4558.0,
+    "intl_m": 1771.0,
+    "intl_prior_m": 1762.0
+   },
+   "sales_b": 6.652,
+   "sales_pct": -0.8,
+   "ps_pct": -1.3,
+   "us_pct": -2.0,
+   "intl_pct": 0.5,
+   "geo_note": "U.S. product sales $4,466M against $4,558M, international $1,771M against $1,762M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q3 2021 release (AM97), whose total product sales the table repeats)",
+   "gross_margin": 74.54,
+   "gross_margin_bp": -0.2,
+   "pretax_margin": 35.96,
+   "pretax_margin_bp": 382.4,
+   "eps_q": 3.98,
+   "eps_q_prior": 3.31,
+   "diluted_shares_m": 538.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the third quarter, 1.5 million shares of common stock were retired in connection with the final settlement of accelerated share repurchase agreements that the Company entered into in February 2022.'",
+   "next_print": "Q4 2022 print (late January or early February)",
+   "eps_note": "GAAP diluted EPS $3.98 against $3.31; the company's non-GAAP $4.70 against $4.08 (shown only)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-01",
+   "source": "AM103",
+   "release": "Jan 31",
+   "release_time": "8-K accepted 2023-01-31 16:15 ET, after the close, so it is public before the open of the next trading day 2023-02-01",
+   "period_end": "2022-12-31",
+   "raw": {
+    "rev_m": 6839.0,
+    "rev_prior_m": 6846.0,
+    "ps_m": 6552.0,
+    "ps_prior_m": 6271.0,
+    "cos_m": 1747.0,
+    "cos_prior_m": 1718.0,
+    "pretax_m": 1748.0,
+    "pretax_prior_m": 2131.0,
+    "diluted_shares_m": 539.0,
+    "us_m": 4794.0,
+    "us_prior_m": 4451.0,
+    "intl_m": 1758.0,
+    "intl_prior_m": 1820.0
+   },
+   "sales_b": 6.839,
+   "sales_pct": -0.1,
+   "ps_pct": 4.5,
+   "us_pct": 7.7,
+   "intl_pct": -3.4,
+   "geo_note": "U.S. product sales $4,794M against $4,451M, international $1,758M against $1,820M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q4 2021 release (AM98), whose total product sales the table repeats)",
+   "gross_margin": 73.34,
+   "gross_margin_bp": 73.2,
+   "pretax_margin": 25.56,
+   "pretax_margin_bp": -556.8,
+   "eps_q": 3.0,
+   "eps_q_prior": 3.36,
+   "diluted_shares_m": 539.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the fourth quarter, there were no repurchases of common stock. 26.1 million shares of common stock were repurchased in 2022.'",
+   "next_print": "Q1 2023 print (late April)",
+   "eps_note": "GAAP diluted EPS $3.00 against $3.36; the company's non-GAAP $4.09 against $4.40 (shown only)",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 12.11,
+    "revenue_usd_b": 26.323,
+    "revenue_label": "total revenues",
+    "diluted_shares_m": 541.0,
+    "normalization_note": "FY22 $12.11 GAAP diluted EPS from the Q4 2022 release (the company's non-GAAP $17.69 also removes the recurring amortization of acquired intangible assets: shown only)",
+    "pretax_margin": 27.91,
+    "pretax_margin_note": "FY22 income before income taxes $7,346M / total revenues $26,323M (Q4 2022 release)",
+    "gross_margin": 74.17,
+    "sales_growth": 1.3,
+    "us_pct": 2.6,
+    "intl_pct": 0.7,
+    "tax_rate": 0.1081,
+    "tax_note": "FY22 provision $794M / pre-tax $7,346M"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-04-28",
+   "source": "AM105",
+   "release": "Apr 27",
+   "release_time": "8-K accepted 2023-04-27 16:11 ET, after the close, so it is public before the open of the next trading day 2023-04-28",
+   "period_end": "2023-03-31",
+   "raw": {
+    "rev_m": 6105.0,
+    "rev_prior_m": 6238.0,
+    "ps_m": 5846.0,
+    "ps_prior_m": 5731.0,
+    "cos_m": 1720.0,
+    "cos_prior_m": 1561.0,
+    "pretax_m": 3442.0,
+    "pretax_prior_m": 1675.0,
+    "diluted_shares_m": 538.0,
+    "us_m": 3975.0,
+    "us_prior_m": 4037.0,
+    "intl_m": 1871.0,
+    "intl_prior_m": 1694.0
+   },
+   "sales_b": 6.105,
+   "sales_pct": -2.1,
+   "ps_pct": 2.0,
+   "us_pct": -1.5,
+   "intl_pct": 10.4,
+   "geo_note": "U.S. product sales $3,975M against $4,037M, international $1,871M against $1,694M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q1 2022 release (AM100), whose total product sales the table repeats)",
+   "gross_margin": 70.58,
+   "gross_margin_bp": -218.4,
+   "pretax_margin": 56.38,
+   "pretax_margin_bp": 2952.8,
+   "eps_q": 5.28,
+   "eps_q_prior": 2.68,
+   "diluted_shares_m": 538.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the first quarter, there were no repurchases of common stock.'",
+   "next_print": "Q2 2023 print (late July or early August)",
+   "eps_note": "GAAP diluted EPS $5.28 against $2.68; the company's non-GAAP $3.98 against $4.25 (shown only)"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-08-04",
+   "source": "AM106",
+   "release": "Aug 3",
+   "release_time": "8-K accepted 2023-08-03 16:12 ET, after the close, so it is public before the open of the next trading day 2023-08-04",
+   "period_end": "2023-06-30",
+   "raw": {
+    "rev_m": 6986.0,
+    "rev_prior_m": 6594.0,
+    "ps_m": 6683.0,
+    "ps_prior_m": 6281.0,
+    "cos_m": 1813.0,
+    "cos_prior_m": 1510.0,
+    "pretax_m": 1614.0,
+    "pretax_prior_m": 1531.0,
+    "diluted_shares_m": 537.0,
+    "us_m": 4736.0,
+    "us_prior_m": 4446.0,
+    "intl_m": 1947.0,
+    "intl_prior_m": 1835.0
+   },
+   "sales_b": 6.986,
+   "sales_pct": 5.9,
+   "ps_pct": 6.4,
+   "us_pct": 6.5,
+   "intl_pct": 6.1,
+   "geo_note": "U.S. product sales $4,736M against $4,446M, international $1,947M against $1,835M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q2 2022 release (AM101), whose total product sales the table repeats)",
+   "gross_margin": 72.87,
+   "gross_margin_bp": -308.8,
+   "pretax_margin": 23.1,
+   "pretax_margin_bp": -11.5,
+   "eps_q": 2.57,
+   "eps_q_prior": 2.45,
+   "diluted_shares_m": 537.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the second quarter, there were no repurchases of common stock.'",
+   "next_print": "Q3 2023 print (late October or early November)",
+   "eps_note": "GAAP diluted EPS $2.57 against $2.45; the company's non-GAAP $5.00 against $4.65 (shown only)"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-10-31",
+   "source": "AM108",
+   "release": "Oct 31",
+   "release_time": "8-K accepted 2023-10-31 07:15 ET, before the open, so it is public before the open of 2023-10-31 and meets that day's close",
+   "period_end": "2023-09-30",
+   "raw": {
+    "rev_m": 6903.0,
+    "rev_prior_m": 6652.0,
+    "ps_m": 6548.0,
+    "ps_prior_m": 6237.0,
+    "cos_m": 1806.0,
+    "cos_prior_m": 1588.0,
+    "pretax_m": 1947.0,
+    "pretax_prior_m": 2392.0,
+    "diluted_shares_m": 538.0,
+    "us_m": 4691.0,
+    "us_prior_m": 4466.0,
+    "intl_m": 1857.0,
+    "intl_prior_m": 1771.0
+   },
+   "sales_b": 6.903,
+   "sales_pct": 3.8,
+   "ps_pct": 5.0,
+   "us_pct": 5.0,
+   "intl_pct": 4.9,
+   "geo_note": "U.S. product sales $4,691M against $4,466M, international $1,857M against $1,771M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q3 2022 release (AM102), whose total product sales the table repeats)",
+   "gross_margin": 72.42,
+   "gross_margin_bp": -212.0,
+   "pretax_margin": 28.21,
+   "pretax_margin_bp": -775.4,
+   "eps_q": 3.22,
+   "eps_q_prior": 3.98,
+   "diluted_shares_m": 538.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "the release has no share repurchase sentence",
+   "next_print": "Q4 2023 print (late January or early February)",
+   "eps_note": "GAAP diluted EPS $3.22 against $3.98; the company's non-GAAP $4.96 against $4.70 (shown only)"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-07",
+   "source": "AM109",
+   "release": "Feb 6",
+   "release_time": "8-K accepted 2024-02-06 16:20 ET, after the close, so it is public before the open of the next trading day 2024-02-07",
+   "period_end": "2023-12-31",
+   "raw": {
+    "rev_m": 8196.0,
+    "rev_prior_m": 6839.0,
+    "ps_m": 7833.0,
+    "ps_prior_m": 6552.0,
+    "cos_m": 3112.0,
+    "cos_prior_m": 1747.0,
+    "pretax_m": 852.0,
+    "pretax_prior_m": 1748.0,
+    "diluted_shares_m": 540.0,
+    "us_m": 5870.0,
+    "us_prior_m": 4794.0,
+    "intl_m": 1963.0,
+    "intl_prior_m": 1758.0
+   },
+   "sales_b": 8.196,
+   "sales_pct": 19.8,
+   "ps_pct": 19.6,
+   "us_pct": 22.4,
+   "intl_pct": 11.7,
+   "geo_note": "U.S. product sales $5,870M against $4,794M, international $1,963M against $1,758M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q4 2022 release (AM103), whose total product sales the table repeats)",
+   "gross_margin": 60.27,
+   "gross_margin_bp": -1306.6,
+   "pretax_margin": 10.4,
+   "pretax_margin_bp": -1516.4,
+   "eps_q": 1.42,
+   "eps_q_prior": 3.0,
+   "diluted_shares_m": 540.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the fourth quarter, there were no repurchases of shares of common stock.'",
+   "next_print": "Q1 2024 print (late April or early May)",
+   "eps_note": "GAAP diluted EPS $1.42 against $3.00; the company's non-GAAP $4.71 against $4.09 (shown only)",
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 12.49,
+    "revenue_usd_b": 28.19,
+    "revenue_label": "total revenues",
+    "diluted_shares_m": 538.0,
+    "normalization_note": "FY23 $12.49 GAAP diluted EPS from the Q4 2023 release (the company's non-GAAP $18.65 also removes the recurring amortization of acquired intangible assets: shown only)",
+    "pretax_margin": 27.86,
+    "pretax_margin_note": "FY23 income before income taxes $7,855M / total revenues $28,190M (Q4 2023 release)",
+    "gross_margin": 68.6,
+    "sales_growth": 7.1,
+    "us_pct": 8.6,
+    "intl_pct": 8.2,
+    "tax_rate": 0.1449,
+    "tax_note": "FY23 provision $1,138M / pre-tax $7,855M"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-05-03",
+   "source": "AM111",
+   "release": "May 2",
+   "release_time": "8-K accepted 2024-05-02 16:03 ET, after the close, so it is public before the open of the next trading day 2024-05-03",
+   "period_end": "2024-03-31",
+   "raw": {
+    "rev_m": 7447.0,
+    "rev_prior_m": 6105.0,
+    "ps_m": 7118.0,
+    "ps_prior_m": 5846.0,
+    "cos_m": 3200.0,
+    "cos_prior_m": 1720.0,
+    "pretax_m": -68.0,
+    "pretax_prior_m": 3442.0,
+    "diluted_shares_m": 536.0,
+    "us_m": 4973.0,
+    "us_prior_m": 3975.0,
+    "intl_m": 2145.0,
+    "intl_prior_m": 1871.0
+   },
+   "sales_b": 7.447,
+   "sales_pct": 22.0,
+   "ps_pct": 21.8,
+   "us_pct": 25.1,
+   "intl_pct": 14.6,
+   "geo_note": "U.S. product sales $4,973M against $3,975M, international $2,145M against $1,871M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q1 2023 release (AM105), whose total product sales the table repeats)",
+   "gross_margin": 55.04,
+   "gross_margin_bp": -1553.5,
+   "pretax_margin": -0.91,
+   "pretax_margin_bp": -5729.3,
+   "eps_q": -0.21,
+   "eps_q_prior": 5.28,
+   "diluted_shares_m": 536.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "the release has no share repurchase sentence",
+   "next_print": "Q2 2024 print (late July or early August)",
+   "eps_note": "GAAP diluted EPS $(0.21) against $5.28; the company's non-GAAP $3.96 against $3.98 (shown only)",
+   "note": "the quarter is a GAAP loss ($(0.21) a share); its pre-tax figures read as published"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-08-07",
+   "source": "AM112",
+   "release": "Aug 6",
+   "release_time": "8-K accepted 2024-08-06 16:05 ET, after the close, so it is public before the open of the next trading day 2024-08-07",
+   "period_end": "2024-06-30",
+   "raw": {
+    "rev_m": 8388.0,
+    "rev_prior_m": 6986.0,
+    "ps_m": 8041.0,
+    "ps_prior_m": 6683.0,
+    "cos_m": 3236.0,
+    "cos_prior_m": 1813.0,
+    "pretax_m": 794.0,
+    "pretax_prior_m": 1614.0,
+    "diluted_shares_m": 541.0,
+    "us_m": 5840.0,
+    "us_prior_m": 4736.0,
+    "intl_m": 2201.0,
+    "intl_prior_m": 1947.0
+   },
+   "sales_b": 8.388,
+   "sales_pct": 20.1,
+   "ps_pct": 20.3,
+   "us_pct": 23.3,
+   "intl_pct": 13.0,
+   "geo_note": "U.S. product sales $5,840M against $4,736M, international $2,201M against $1,947M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q2 2023 release (AM106), whose total product sales the table repeats)",
+   "gross_margin": 59.76,
+   "gross_margin_bp": -1311.5,
+   "pretax_margin": 9.47,
+   "pretax_margin_bp": -1363.7,
+   "eps_q": 1.38,
+   "eps_q_prior": 2.57,
+   "diluted_shares_m": 541.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "the release has no share repurchase sentence",
+   "next_print": "Q3 2024 print (late October or early November)",
+   "eps_note": "GAAP diluted EPS $1.38 against $2.57; the company's non-GAAP $4.97 against $5.00 (shown only)"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-31",
+   "source": "AM113",
+   "release": "Oct 30",
+   "release_time": "8-K accepted 2024-10-30 16:06 ET, after the close, so it is public before the open of the next trading day 2024-10-31",
+   "period_end": "2024-09-30",
+   "raw": {
+    "rev_m": 8503.0,
+    "rev_prior_m": 6903.0,
+    "ps_m": 8151.0,
+    "ps_prior_m": 6548.0,
+    "cos_m": 3310.0,
+    "cos_prior_m": 1806.0,
+    "pretax_m": 3101.0,
+    "pretax_prior_m": 1947.0,
+    "diluted_shares_m": 542.0,
+    "us_m": 5979.0,
+    "us_prior_m": 4691.0,
+    "intl_m": 2172.0,
+    "intl_prior_m": 1857.0
+   },
+   "sales_b": 8.503,
+   "sales_pct": 23.2,
+   "ps_pct": 24.5,
+   "us_pct": 27.5,
+   "intl_pct": 17.0,
+   "geo_note": "U.S. product sales $5,979M against $4,691M, international $2,172M against $1,857M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q3 2023 release (AM108), whose total product sales the table repeats)",
+   "gross_margin": 59.39,
+   "gross_margin_bp": -1302.8,
+   "pretax_margin": 36.47,
+   "pretax_margin_bp": 826.4,
+   "eps_q": 5.22,
+   "eps_q_prior": 3.22,
+   "diluted_shares_m": 542.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "the release has no share repurchase sentence",
+   "next_print": "Q4 2024 print (late January or early February)",
+   "eps_note": "GAAP diluted EPS $5.22 against $3.22; the company's non-GAAP $5.58 against $4.96 (shown only)"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-05",
+   "source": "AM114",
+   "release": "Feb 4",
+   "release_time": "8-K accepted 2025-02-04 16:05 ET, after the close, so it is public before the open of the next trading day 2025-02-05",
+   "period_end": "2024-12-31",
+   "raw": {
+    "rev_m": 9086.0,
+    "rev_prior_m": 8196.0,
+    "ps_m": 8716.0,
+    "ps_prior_m": 7833.0,
+    "cos_m": 3112.0,
+    "cos_prior_m": 3112.0,
+    "pretax_m": 782.0,
+    "pretax_prior_m": 852.0,
+    "diluted_shares_m": 542.0,
+    "us_m": 6509.0,
+    "us_prior_m": 5870.0,
+    "intl_m": 2207.0,
+    "intl_prior_m": 1963.0
+   },
+   "sales_b": 9.086,
+   "sales_pct": 10.9,
+   "ps_pct": 11.3,
+   "us_pct": 10.9,
+   "intl_pct": 12.4,
+   "geo_note": "U.S. product sales $6,509M against $5,870M, international $2,207M against $1,963M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q4 2023 release (AM109), whose total product sales the table repeats)",
+   "gross_margin": 64.3,
+   "gross_margin_bp": 402.5,
+   "pretax_margin": 8.61,
+   "pretax_margin_bp": -178.9,
+   "eps_q": 1.16,
+   "eps_q_prior": 1.42,
+   "diluted_shares_m": 542.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'For the fourth quarter and full year, the Company repurchased 0.7 million shares of common stock at a total cost of $200 million.'",
+   "next_print": "Q1 2025 print (late April or early May)",
+   "eps_note": "GAAP diluted EPS $1.16 against $1.42; the company's non-GAAP $5.31 against $4.71 (shown only)",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 7.56,
+    "revenue_usd_b": 33.424,
+    "revenue_label": "total revenues",
+    "diluted_shares_m": 541.0,
+    "normalization_note": "FY24 $7.56 GAAP diluted EPS from the Q4 2024 release (the company's non-GAAP $19.84 also removes the recurring amortization of acquired intangible assets: shown only)",
+    "pretax_margin": 13.79,
+    "pretax_margin_note": "FY24 income before income taxes $4,609M / total revenues $33,424M (Q4 2024 release)",
+    "gross_margin": 59.85,
+    "sales_growth": 18.6,
+    "us_pct": 20.9,
+    "intl_pct": 14.2,
+    "tax_rate": 0.1126,
+    "tax_note": "FY24 provision $519M / pre-tax $4,609M"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-05-02",
+   "source": "AM116",
+   "release": "May 1",
+   "release_time": "8-K accepted 2025-05-01 16:04 ET, after the close, so it is public before the open of the next trading day 2025-05-02",
+   "period_end": "2025-03-31",
+   "raw": {
+    "rev_m": 8149.0,
+    "rev_prior_m": 7447.0,
+    "ps_m": 7873.0,
+    "ps_prior_m": 7118.0,
+    "cos_m": 2968.0,
+    "cos_prior_m": 3200.0,
+    "pretax_m": 1973.0,
+    "pretax_prior_m": -68.0,
+    "diluted_shares_m": 541.0,
+    "us_m": 5662.0,
+    "us_prior_m": 4973.0,
+    "intl_m": 2211.0,
+    "intl_prior_m": 2145.0
+   },
+   "sales_b": 8.149,
+   "sales_pct": 9.4,
+   "ps_pct": 10.6,
+   "us_pct": 13.9,
+   "intl_pct": 3.1,
+   "geo_note": "U.S. product sales $5,662M against $4,973M, international $2,211M against $2,145M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q1 2024 release (AM111), whose total product sales the table repeats)",
+   "gross_margin": 62.3,
+   "gross_margin_bp": 725.8,
+   "pretax_margin": 24.21,
+   "pretax_margin_bp": 2512.5,
+   "eps_q": 3.2,
+   "eps_q_prior": -0.21,
+   "diluted_shares_m": 541.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the first quarter, there were no repurchases of shares of common stock.'",
+   "next_print": "Q2 2025 print (late July or early August)",
+   "eps_note": "GAAP diluted EPS $3.20 against $(0.21); the company's non-GAAP $4.90 against $3.96 (shown only)",
+   "note": "the year-ago quarter is a GAAP loss ($(0.21) a share), as published"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-08-06",
+   "source": "AM117",
+   "release": "Aug 5",
+   "release_time": "8-K accepted 2025-08-05 16:03 ET, after the close, so it is public before the open of the next trading day 2025-08-06",
+   "period_end": "2025-06-30",
+   "raw": {
+    "rev_m": 9179.0,
+    "rev_prior_m": 8388.0,
+    "ps_m": 8771.0,
+    "ps_prior_m": 8041.0,
+    "cos_m": 3011.0,
+    "cos_prior_m": 3236.0,
+    "pretax_m": 1568.0,
+    "pretax_prior_m": 794.0,
+    "diluted_shares_m": 541.0,
+    "us_m": 6324.0,
+    "us_prior_m": 5840.0,
+    "intl_m": 2447.0,
+    "intl_prior_m": 2201.0
+   },
+   "sales_b": 9.179,
+   "sales_pct": 9.4,
+   "ps_pct": 9.1,
+   "us_pct": 8.3,
+   "intl_pct": 11.2,
+   "geo_note": "U.S. product sales $6,324M against $5,840M, international $2,447M against $2,201M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q2 2024 release (AM112), whose total product sales the table repeats)",
+   "gross_margin": 65.67,
+   "gross_margin_bp": 591.5,
+   "pretax_margin": 17.08,
+   "pretax_margin_bp": 761.7,
+   "eps_q": 2.65,
+   "eps_q_prior": 1.38,
+   "diluted_shares_m": 541.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the second quarter of 2025, there were no repurchases of shares of common stock.'",
+   "next_print": "Q3 2025 print (late October or early November)",
+   "eps_note": "GAAP diluted EPS $2.65 against $1.38; the company's non-GAAP $6.02 against $4.97 (shown only)"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-11-05",
+   "source": "AM118",
+   "release": "Nov 4",
+   "release_time": "8-K accepted 2025-11-04 16:04 ET, after the close, so it is public before the open of the next trading day 2025-11-05",
+   "period_end": "2025-09-30",
+   "raw": {
+    "rev_m": 9557.0,
+    "rev_prior_m": 8503.0,
+    "ps_m": 9137.0,
+    "ps_prior_m": 8151.0,
+    "cos_m": 3082.0,
+    "cos_prior_m": 3310.0,
+    "pretax_m": 3921.0,
+    "pretax_prior_m": 3101.0,
+    "diluted_shares_m": 542.0,
+    "us_m": 6751.0,
+    "us_prior_m": 5979.0,
+    "intl_m": 2386.0,
+    "intl_prior_m": 2172.0
+   },
+   "sales_b": 9.557,
+   "sales_pct": 12.4,
+   "ps_pct": 12.1,
+   "us_pct": 12.9,
+   "intl_pct": 9.9,
+   "geo_note": "U.S. product sales $6,751M against $5,979M, international $2,386M against $2,172M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q3 2024 release (AM113), whose total product sales the table repeats)",
+   "gross_margin": 66.27,
+   "gross_margin_bp": 687.8,
+   "pretax_margin": 41.03,
+   "pretax_margin_bp": 455.8,
+   "eps_q": 5.93,
+   "eps_q_prior": 5.22,
+   "diluted_shares_m": 542.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the third quarter of 2025, there were no repurchases of shares of common stock under our stock repurchase program.'",
+   "next_print": "Q4 2025 print (late January or early February)",
+   "eps_note": "GAAP diluted EPS $5.93 against $5.22; the company's non-GAAP $5.64 against $5.58 (shown only)"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-04",
+   "source": "AM119",
+   "release": "Feb 3",
+   "release_time": "8-K accepted 2026-02-03 16:03 ET, after the close, so it is public before the open of the next trading day 2026-02-04",
+   "period_end": "2025-12-31",
+   "raw": {
+    "rev_m": 9866.0,
+    "rev_prior_m": 9086.0,
+    "ps_m": 9367.0,
+    "ps_prior_m": 8716.0,
+    "cos_m": 2976.0,
+    "cos_prior_m": 3112.0,
+    "pretax_m": 1514.0,
+    "pretax_prior_m": 782.0,
+    "diluted_shares_m": 543.0,
+    "us_m": 6919.0,
+    "us_prior_m": 6509.0,
+    "intl_m": 2448.0,
+    "intl_prior_m": 2207.0
+   },
+   "sales_b": 9.866,
+   "sales_pct": 8.6,
+   "ps_pct": 7.5,
+   "us_pct": 6.3,
+   "intl_pct": 10.9,
+   "geo_note": "U.S. product sales $6,919M against $6,509M, international $2,448M against $2,207M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q4 2024 release (AM114), whose total product sales the table repeats)",
+   "gross_margin": 68.23,
+   "gross_margin_bp": 393.3,
+   "pretax_margin": 15.35,
+   "pretax_margin_bp": 673.9,
+   "eps_q": 2.45,
+   "eps_q_prior": 1.16,
+   "diluted_shares_m": 543.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the fourth quarter and full year of 2025, there were no repurchases of shares of common stock under our stock repurchase program.'",
+   "next_print": "Q1 2026 print (late April or early May)",
+   "eps_note": "GAAP diluted EPS $2.45 against $1.16; the company's non-GAAP $5.29 against $5.31 (shown only)",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 14.23,
+    "revenue_usd_b": 36.751,
+    "revenue_label": "total revenues",
+    "diluted_shares_m": 542.0,
+    "normalization_note": "FY25 $14.23 GAAP diluted EPS from the Q4 2025 release (the company's non-GAAP $21.84 also removes the recurring amortization of acquired intangible assets: shown only)",
+    "pretax_margin": 24.42,
+    "pretax_margin_note": "FY25 income before income taxes $8,976M / total revenues $36,751M (Q4 2025 release)",
+    "gross_margin": 65.75,
+    "sales_growth": 10.0,
+    "us_pct": 10.1,
+    "intl_pct": 8.8,
+    "tax_rate": 0.1409,
+    "tax_note": "FY25 provision $1,265M / pre-tax $8,976M"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-05-01",
+   "source": "AM121",
+   "release": "Apr 30",
+   "release_time": "8-K accepted 2026-04-30 16:03 ET, after the close, so it is public before the open of the next trading day 2026-05-01",
+   "period_end": "2026-03-31",
+   "raw": {
+    "rev_m": 8618.0,
+    "rev_prior_m": 8149.0,
+    "ps_m": 8218.0,
+    "ps_prior_m": 7873.0,
+    "cos_m": 2744.0,
+    "cos_prior_m": 2968.0,
+    "pretax_m": 2084.0,
+    "pretax_prior_m": 1973.0,
+    "diluted_shares_m": 544.0,
+    "us_m": 5773.0,
+    "us_prior_m": 5662.0,
+    "intl_m": 2445.0,
+    "intl_prior_m": 2211.0
+   },
+   "sales_b": 8.618,
+   "sales_pct": 5.8,
+   "ps_pct": 4.4,
+   "us_pct": 2.0,
+   "intl_pct": 10.6,
+   "geo_note": "U.S. product sales $5,773M against $5,662M, international $2,445M against $2,211M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q1 2025 release (AM116), whose total product sales the table repeats)",
+   "gross_margin": 66.61,
+   "gross_margin_bp": 430.8,
+   "pretax_margin": 24.18,
+   "pretax_margin_bp": -3.0,
+   "eps_q": 3.34,
+   "eps_q_prior": 3.2,
+   "diluted_shares_m": 544.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the first quarter of 2026, there were no repurchases of shares of common stock under our stock repurchase program.'",
+   "next_print": "Q2 2026 print (late July or early August)",
+   "eps_note": "GAAP diluted EPS $3.34 against $3.20; the company's non-GAAP $5.15 against $4.90 (shown only)"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-08-05",
+   "source": "AM122",
+   "release": "Aug 4",
+   "release_time": "8-K accepted 2026-08-04 16:03 ET, after the close, so it is public before the open of the next trading day 2026-08-05",
+   "period_end": "2026-06-30",
+   "raw": {
+    "rev_m": 10054.0,
+    "rev_prior_m": 9179.0,
+    "ps_m": 9537.0,
+    "ps_prior_m": 8771.0,
+    "cos_m": 2811.0,
+    "cos_prior_m": 3011.0,
+    "pretax_m": 2768.0,
+    "pretax_prior_m": 1568.0,
+    "diluted_shares_m": 544.0,
+    "us_m": 6990.0,
+    "us_prior_m": 6324.0,
+    "intl_m": 2547.0,
+    "intl_prior_m": 2447.0
+   },
+   "sales_b": 10.054,
+   "sales_pct": 9.5,
+   "ps_pct": 8.7,
+   "us_pct": 10.5,
+   "intl_pct": 4.1,
+   "geo_note": "U.S. product sales $6,990M against $6,324M, international $2,547M against $2,447M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q2 2025 release (AM117), whose total product sales the table repeats)",
+   "gross_margin": 70.53,
+   "gross_margin_bp": 485.4,
+   "pretax_margin": 27.53,
+   "pretax_margin_bp": 1044.9,
+   "eps_q": 4.37,
+   "eps_q_prior": 2.65,
+   "diluted_shares_m": 544.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the second quarter of 2026, there were no repurchases of shares of common stock under our stock repurchase program.'",
+   "next_print": "Q3 2026 print (late October or early November)",
+   "eps_note": "GAAP diluted EPS $4.37 against $2.65; the company's non-GAAP $6.29 against $6.02 (shown only)"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-11-04",
+   "source": "AM123",
+   "release": "Nov 3",
+   "release_time": "8-K accepted 2026-11-03 16:05 ET, after the close, so it is public before the open of the next trading day 2026-11-04",
+   "period_end": "2026-09-30",
+   "raw": {
+    "rev_m": 10365.0,
+    "rev_prior_m": 9557.0,
+    "ps_m": 9883.0,
+    "ps_prior_m": 9137.0,
+    "cos_m": 2788.0,
+    "cos_prior_m": 3082.0,
+    "pretax_m": 4686.0,
+    "pretax_prior_m": 3921.0,
+    "diluted_shares_m": 546.0,
+    "us_m": 7259.0,
+    "us_prior_m": 6751.0,
+    "intl_m": 2624.0,
+    "intl_prior_m": 2386.0
+   },
+   "sales_b": 10.365,
+   "sales_pct": 8.5,
+   "ps_pct": 8.2,
+   "us_pct": 7.5,
+   "intl_pct": 10.0,
+   "geo_note": "U.S. product sales $7,259M against $6,751M, international $2,624M against $2,386M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q3 2025 release (AM118), whose total product sales the table repeats)",
+   "gross_margin": 71.79,
+   "gross_margin_bp": 552.1,
+   "pretax_margin": 45.21,
+   "pretax_margin_bp": 418.2,
+   "eps_q": 7.08,
+   "eps_q_prior": 5.93,
+   "diluted_shares_m": 546.0,
+   "lc_pct": null,
+   "lc_note": "the release states no total product sales growth excluding foreign exchange",
+   "cash_return_text": "'During the third quarter of 2026, there were no repurchases of shares of common stock under our stock repurchase program.'",
+   "next_print": "Q4 2026 print (late January or early February)",
+   "eps_note": "GAAP diluted EPS $7.08 against $5.93; the company's non-GAAP $6.45 against $5.64 (shown only)"
   }
  ],
  "guides": [
@@ -7295,6 +9527,441 @@
    ],
    "rev_label": "total revenue",
    "rev_quote": "Total revenues in the range of $25.8 billion to $26.2 billion"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-08",
+   "source": "AM98",
+   "doc": "Q4 2021 release",
+   "note": "the Q4 2021 release gives no 2022 guide in numbers: 'Additionally, the Company will provide financial guidance for 2022 and longer-term financial guidance through the end of the decade.' (the Business Review webcast of the next morning, not filed)"
+  },
+  {
+   "fy": 2022,
+   "published": "2022-04-28",
+   "source": "AM100",
+   "doc": "Q1 2022 release",
+   "eps_guide": [
+    12.53,
+    13.58
+   ],
+   "eps_adj": [
+    17.0,
+    18.0
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    25.4,
+    26.5
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $25.4 billion to $26.5 billion."
+  },
+  {
+   "fy": 2022,
+   "published": "2022-08-05",
+   "source": "AM101",
+   "doc": "Q2 2022 release",
+   "eps_guide": [
+    11.01,
+    12.15
+   ],
+   "eps_adj": [
+    17.0,
+    18.0
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    25.5,
+    26.4
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $25.5 billion to $26.4 billion."
+  },
+  {
+   "fy": 2022,
+   "published": "2022-11-04",
+   "source": "AM102",
+   "doc": "Q3 2022 release",
+   "eps_guide": [
+    11.46,
+    12.17
+   ],
+   "eps_adj": [
+    17.25,
+    17.85
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    26.0,
+    26.3
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $26.0 billion to $26.3 billion."
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-01",
+   "source": "AM103",
+   "doc": "Q4 2022 release",
+   "eps_guide": [
+    13.16,
+    14.41
+   ],
+   "eps_adj": [
+    17.4,
+    18.6
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    26.0,
+    27.2
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $26.0 billion to $27.2 billion.",
+   "note": "the Q4 2022 release's 2023 guidance leaves out the pending Horizon acquisition ('2023 Guidance (Excludes any contribution from the announced acquisition of Horizon Therapeutics)'), as published"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-04-28",
+   "source": "AM105",
+   "doc": "Q1 2023 release",
+   "eps_guide": [
+    15.38,
+    16.59
+   ],
+   "eps_adj": [
+    17.6,
+    18.7
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    26.2,
+    27.3
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $26.2 billion to $27.3 billion.",
+   "note": "the Q1 2023 release's 2023 guidance leaves out the pending Horizon acquisition ('2023 Guidance (Excludes any contribution from the announced acquisition of Horizon Therapeutics plc)'), as published"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-08-04",
+   "source": "AM106",
+   "doc": "Q2 2023 release",
+   "eps_guide": [
+    14.3,
+    15.41
+   ],
+   "eps_adj": [
+    17.8,
+    18.8
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    26.6,
+    27.4
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $26.6 billion to $27.4 billion.",
+   "note": "the Q2 2023 release's 2023 guidance leaves out the pending Horizon acquisition ('2023 Guidance (Excludes any contribution from the announced acquisition of Horizon Therapeutics plc)'), as published"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-09",
+   "source": "AM107",
+   "doc": "8-K of 2023-10-06",
+   "note": "the 8-K of 2023-10-06 (accepted 2023-10-06 16:01 ET, after the close) closing the Horizon acquisition: 'Amgen expects to provide updated FY 2023 guidance during its third quarter earnings call.' (words, no range; 'Acceleration of revenue growth; expected to be accretive to non-GAAP earnings per share from 2024.' is words on a later year), so the Q2 2023 ranges without Horizon stand"
+  },
+  {
+   "fy": 2023,
+   "published": "2023-10-31",
+   "source": "AM108",
+   "doc": "Q3 2023 release",
+   "eps_guide": [
+    11.23,
+    12.73
+   ],
+   "eps_adj": [
+    18.2,
+    18.8
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    28.0,
+    28.4
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $28.0 billion to $28.4 billion."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-02-07",
+   "source": "AM109",
+   "doc": "Q4 2023 release",
+   "eps_guide": [
+    8.42,
+    9.87
+   ],
+   "eps_adj": [
+    18.9,
+    20.3
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    32.4,
+    33.8
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $32.4 billion to $33.8 billion."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-05-03",
+   "source": "AM111",
+   "doc": "Q1 2024 release",
+   "eps_guide": [
+    7.15,
+    8.4
+   ],
+   "eps_adj": [
+    19.0,
+    20.2
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    32.5,
+    33.8
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $32.5 billion to $33.8 billion."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-08-07",
+   "source": "AM112",
+   "doc": "Q2 2024 release",
+   "eps_guide": [
+    6.57,
+    7.62
+   ],
+   "eps_adj": [
+    19.1,
+    20.1
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    32.8,
+    33.8
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $32.8 billion to $33.8 billion."
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-31",
+   "source": "AM113",
+   "doc": "Q3 2024 release",
+   "eps_guide": [
+    8.71,
+    9.56
+   ],
+   "eps_adj": [
+    19.2,
+    20.0
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    33.0,
+    33.8
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $33.0 billion to $33.8 billion."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-05",
+   "source": "AM114",
+   "doc": "Q4 2024 release",
+   "eps_guide": [
+    10.89,
+    12.14
+   ],
+   "eps_adj": [
+    20.0,
+    21.2
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    34.3,
+    35.7
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $34.3 billion to $35.7 billion."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-05-02",
+   "source": "AM116",
+   "doc": "Q1 2025 release",
+   "eps_guide": [
+    12.21,
+    13.46
+   ],
+   "eps_adj": [
+    20.0,
+    21.2
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    34.3,
+    35.7
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $34.3 billion to $35.7 billion."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-08-06",
+   "source": "AM117",
+   "doc": "Q2 2025 release",
+   "eps_guide": [
+    10.97,
+    12.11
+   ],
+   "eps_adj": [
+    20.2,
+    21.3
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    35.0,
+    36.0
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $35.0 billion to $36.0 billion."
+  },
+  {
+   "fy": 2025,
+   "published": "2025-11-05",
+   "source": "AM118",
+   "doc": "Q3 2025 release",
+   "eps_guide": [
+    13.76,
+    14.6
+   ],
+   "eps_adj": [
+    20.6,
+    21.4
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    35.8,
+    36.6
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $35.8 billion to $36.6 billion."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-04",
+   "source": "AM119",
+   "doc": "Q4 2025 release",
+   "eps_guide": [
+    15.45,
+    16.94
+   ],
+   "eps_adj": [
+    21.6,
+    23.0
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    37.0,
+    38.4
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $37.0 billion to $38.4 billion."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-05-01",
+   "source": "AM121",
+   "doc": "Q1 2026 release",
+   "eps_guide": [
+    15.62,
+    17.1
+   ],
+   "eps_adj": [
+    21.7,
+    23.1
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    37.1,
+    38.5
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $37.1 billion to $38.5 billion."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-08-05",
+   "source": "AM122",
+   "doc": "Q2 2026 release",
+   "eps_guide": [
+    15.8,
+    17.08
+   ],
+   "eps_adj": [
+    22.3,
+    23.5
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    38.2,
+    39.4
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $38.2 billion to $39.4 billion."
+  },
+  {
+   "fy": 2026,
+   "published": "2026-11-04",
+   "source": "AM123",
+   "doc": "Q3 2026 release",
+   "eps_guide": [
+    18.34,
+    19.28
+   ],
+   "eps_adj": [
+    22.9,
+    23.7
+   ],
+   "eps_adj_label": "non-GAAP",
+   "adj_why": "it also removes the amortization of acquired intangible assets, which recurs",
+   "rev_guide_usd_b": [
+    38.9,
+    39.7
+   ],
+   "rev_label": "total revenue",
+   "rev_quote": "Total revenues in the range of $38.9 billion to $39.7 billion."
   }
  ],
  "dividends": [
