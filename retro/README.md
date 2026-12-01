@@ -41161,7 +41161,11 @@ Controls and checks (before any outcome):
   to equal a later guide's endpoint. Positive control: the latest print's tokens in 209 of 209 models. **Forward references:** 0 in 62
   facts. **Self-text scan:** 0 misses in 453 tokens with three tokens allowed: "TF" (the source ids' prefix) and the FY1999 note's
   "$124,759.0K" and "1999", carried unchanged from the 2008-2009 sheet, whose FY2001 and FY2003 filings this batch did not download.
-- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (the result follows).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 24 cutoffs (every print, vintage, recast and dividend date of the range, CLOUD's 2012-10-30 and 2014-01-01: 109 to 314 dates each,
+  the 2008-2009 models included), 0 files changed and no planted text. The TMO plants now include a later dividend in TMO's own encoding
+  and planted sales and cloud readings on the later vintage and the planted print's full-year actuals; the in-memory controls above are
+  the positive controls (each fact reaches the first weekly date on or after its publication).
 
 Seen in the build (method behaviour, not tuned): the window holds the stock's own days of the ten years to each date on continuing-operations EPS (2000-2001's and 2006's
 small earnings put their days at about 40-100x, the other years mostly at 15-30x), and its median sits at 22-24x throughout, its 75th
