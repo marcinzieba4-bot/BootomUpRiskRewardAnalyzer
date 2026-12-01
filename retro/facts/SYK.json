@@ -70,7 +70,7 @@
    "filed": "accepted 2007-02-28 15:32 ET, during market hours",
    "title": "Stryker Corporation FY2006 10-K",
    "url": "https://www.sec.gov/Archives/edgar/data/310764/000031076407000062/0000310764-07-000062.txt",
-   "supports": "history vintage FY2006 (2002-2006 on the SFAS 123R basis, adjusted EPS 2004-2006); rule T: 2005 and 2006 components, 2006 Orthopaedic Implants growth, 2002-2006 gross margin; the listing"
+   "supports": "history vintage FY2006 (2002-2006 restated for FASB Statement No. 123 (revised), adjusted EPS 2004-2006); rule T: 2005 and 2006 components, 2006 Orthopaedic Implants growth, 2002-2006 gross margin; the listing"
   },
   "SK11": {
    "published": "2008-02-28",
@@ -318,7 +318,7 @@
    "company": "Stryker Corporation",
    "exchange": "NYSE",
    "business_line": "Medical technology: Orthopaedic Implants (reconstructive, trauma, spinal and craniomaxillofacial implants, bone cement, OP-1) and MedSurg Equipment (surgical, endoscopic and navigation systems, patient handling and emergency medical equipment)",
-   "normalization": "diluted EPS before the extraordinary item, from continuing operations where the filing reports them, at the company's figure excluding one-offs where a filing on the same basis prints it: FY97 $0.64 GAAP (the FY2001 10-K); FY98 the FY2000 10-K's $.72 excluding the nonrecurring Howmedica acquisition charges (GAAP $.31); FY99 the FY2001 10-K's $.81 excluding the nonrecurring charges, the inventory step-up among them (GAAP $.10); FY00 $.55 (the FY2004 10-K) and FY01 $.67 before the extraordinary loss (the FY2005 10-K), GAAP; FY02 $0.81 and FY03 $1.07 as the FY2006 10-K restates them for SFAS 123R (FY02 with its $17.2 million restructuring charges: no filing prints it without them on that basis); FY04 $1.37, FY05 $1.67 and FY06 $2.02 the FY2006 10-K's adjusted diluted EPS excluding the purchased in-process R&D charges (SpineCore, eTrauma and PlasmaSol, Sightline) and the 2005 repatriation tax (GAAP $1.08, $1.57, $1.89)",
+   "normalization": "diluted EPS before the extraordinary item, from continuing operations where the filing reports them, at the company's figure excluding one-offs where a filing on the same basis prints it: FY97 $0.64 GAAP (the FY2001 10-K); FY98 the FY2000 10-K's $.72 excluding the nonrecurring Howmedica acquisition charges (GAAP $.31); FY99 the FY2001 10-K's $.81 excluding the nonrecurring charges, the inventory step-up among them (GAAP $.10); FY00 $.55 (the FY2004 10-K) and FY01 $.67 before the extraordinary loss (the FY2005 10-K), GAAP; FY02 $0.81 and FY03 $1.07 as the FY2006 10-K restates them for FASB Statement No. 123 (revised) (FY02 with its $17.2 million restructuring charges: no filing prints it without them on that basis); FY04 $1.37, FY05 $1.67 and FY06 $2.02 the FY2006 10-K's adjusted diluted EPS excluding the purchased in-process research and development charges (SpineCore, eTrauma and PlasmaSol, Sightline) and the 2005 repatriation tax (GAAP $1.08, $1.57, $1.89)",
    "fy_label": "FY06",
    "prev_fy_gross_margin": 65.8,
    "prev_fy_gross_margin_note": "FY06 gross profit on net sales, as reported (SK10)",
@@ -352,7 +352,7 @@
     ]
    ],
    "groups_basis": "2006 net sales by segment (Physical Therapy Services sold in 2007)",
-   "why": "'Stryker is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK10); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' No Stryker 10-K of FY2006-FY2008 calls the business cyclical.",
+   "why": "'Stryker is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK10); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' The business is called cyclical in no 10-K of FY2006-FY2008.",
    "pe_window_start": null,
    "prev_fy_cc_growth": 11.1,
    "prev_fy_cc_note": "FY06 constant-currency net sales growth as the Q4 2006 release states it (SK13)"
@@ -457,7 +457,7 @@
    "company": "Stryker Corporation",
    "exchange": "NYSE",
    "business_line": "Medical technology: Orthopaedic Implants (reconstructive, trauma, spinal and craniomaxillofacial implants, bone cement, OP-1) and MedSurg Equipment (surgical, endoscopic and navigation systems, patient handling and emergency medical equipment)",
-   "normalization": "diluted EPS before the extraordinary item, from continuing operations where the filing reports them, at the company's figure excluding one-offs where a filing on the same basis prints it: FY97 $0.64 GAAP (the FY2001 10-K); FY98 the FY2000 10-K's $.72 excluding the nonrecurring Howmedica acquisition charges (GAAP $.31); FY99 the FY2001 10-K's $.81 excluding the nonrecurring charges, the inventory step-up among them (GAAP $.10); FY00 $.55 (the FY2004 10-K) and FY01 $.67 before the extraordinary loss (the FY2005 10-K), GAAP; FY02 $0.81 from the FY2006 10-K (with Physical Therapy Services); FY03 $1.03 and FY04 $1.07 from continuing operations as the FY2007 10-K reports them (FY04 with the $120.8 million SpineCore purchased R&D charge: no filing prints FY04 from continuing operations without it); FY05 $1.65, FY06 $2.00 and FY07 $2.40 the FY2007 10-K's adjusted diluted EPS from continuing operations (GAAP $1.54, $1.87, $2.37)",
+   "normalization": "diluted EPS before the extraordinary item, from continuing operations where the filing reports them, at the company's figure excluding one-offs where a filing on the same basis prints it: FY97 $0.64 GAAP (the FY2001 10-K); FY98 the FY2000 10-K's $.72 excluding the nonrecurring Howmedica acquisition charges (GAAP $.31); FY99 the FY2001 10-K's $.81 excluding the nonrecurring charges, the inventory step-up among them (GAAP $.10); FY00 $.55 (the FY2004 10-K) and FY01 $.67 before the extraordinary loss (the FY2005 10-K), GAAP; FY02 $0.81 from the FY2006 10-K (with Physical Therapy Services); FY03 $1.03 and FY04 $1.07 from continuing operations as the FY2007 10-K reports them (FY04 with the $120.8 million SpineCore purchased in-process research and development charge: no filing prints FY04 from continuing operations without it); FY05 $1.65, FY06 $2.00 and FY07 $2.40 the FY2007 10-K's adjusted diluted EPS from continuing operations (GAAP $1.54, $1.87, $2.37)",
    "fy_label": "FY07",
    "prev_fy_gross_margin": 68.92,
    "prev_fy_gross_margin_note": "FY07 gross profit on net sales, as reported (SK11)",
@@ -486,7 +486,7 @@
     ]
    ],
    "groups_basis": "2007 net sales by segment",
-   "why": "'Stryker is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK11); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' No Stryker 10-K of FY2006-FY2008 calls the business cyclical.",
+   "why": "'Stryker is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK11); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' The business is called cyclical in no 10-K of FY2006-FY2008.",
    "pe_window_start": null,
    "prev_fy_cc_growth": 14.0,
    "prev_fy_cc_note": "FY07 constant-currency net sales growth as the Q4 2007 release states it (SK17)"
@@ -620,7 +620,7 @@
     ]
    ],
    "groups_basis": "2008 net sales by segment",
-   "why": "'Stryker Corporation (the Company or Stryker) is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK12); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' No Stryker 10-K of FY2006-FY2008 calls the business cyclical.",
+   "why": "'Stryker Corporation (the Company or Stryker) is one of the world's leading medical technology companies with the most broadly based range of products in orthopaedics and a significant presence in other medical specialties.' (SK12); the risk factors name pricing, not the economy's cycle: 'Stricter pricing guidelines for the Orthopaedic Implants industry could have a negative impact on the Company's future operating results.' The business is called cyclical in no 10-K of FY2006-FY2008.",
    "pe_window_start": null,
    "prev_fy_cc_growth": 10.5,
    "prev_fy_cc_note": "FY08 constant-currency net sales growth as the Q4 2008 release states it (SK21)"
@@ -655,7 +655,7 @@
     "Diluted | 413.8 | 410.5 | 411.8 | 410.8"
    ],
    "next_print": "Q1 2007 print",
-   "note": "adjusted diluted EPS, the year-ago quarter without the PlasmaSol purchased R&D charge and the repatriation tax item (GAAP $0.43); the release's basis includes Physical Therapy Services",
+   "note": "adjusted diluted EPS, the year-ago quarter without the PlasmaSol purchased in-process research and development charge and the repatriation tax item (GAAP $0.43); the release's basis includes Physical Therapy Services",
    "fy_actual": {
     "fy": 2006,
     "fy_label": "FY06",
@@ -669,7 +669,7 @@
     "tax_note": "FY06 income taxes on earnings before income taxes",
     "sales_growth": 11.0,
     "cc_growth": 11.1,
-    "normalization_note": "FY06 the Q4 2006 release's adjusted diluted EPS $2.02, excluding the Sightline purchased R&D charge (GAAP $1.89)",
+    "normalization_note": "FY06 the Q4 2006 release's adjusted diluted EPS $2.02, excluding the Sightline purchased in-process research and development charge (GAAP $1.89)",
     "rows": [
      "EARNINGS BEFORE INCOME TAXES | 317.5 | 253.2 | 25.4 | 1,103.8 | 954.6 | 15.6",
      "Income taxes | 89.6 | 74.8 | 19.8 | 326.1 | 311.0 | 4.9",
@@ -715,7 +715,7 @@
     "Diluted | 416.0 | 411.3"
    ],
    "next_print": "Q2 2007 print",
-   "note": "adjusted diluted EPS, the year-ago quarter without the Sightline purchased R&D charge (GAAP $0.36)",
+   "note": "adjusted diluted EPS, the year-ago quarter without the Sightline purchased in-process research and development charge (GAAP $0.36)",
    "sales_b": 1.4893,
    "sales_pct": 12.7,
    "cc_pct": 10.9,
@@ -1563,7 +1563,7 @@
    "published": "2009-12-03",
    "source": "SK27",
    "quarterly": 0.15,
-   "quote": "the Company announced that its Board of Directors has declared its first quarterly dividend of $0.15 per share payable January 29, 2010 to shareholders of record at the close of business on December 30, 2009.",
+   "quote": "the Company announced that its Board of Directors has declared its first quarterly dividend of $0.15 per share",
    "note": "the first quarterly dividend under the policy adopted in October 2009 (the 8-K of 2009-10-30's $0.10 transition dividend is not a rate, and its 'targeted quarterly rate of $0.15' an intention)"
   }
  ],
@@ -2118,7 +2118,7 @@
     "BULL": 70,
     "XBULL": 450
    },
-   "note": "gross profit (before the inventory step-up where the 10-K separates it) on net sales, each change from the latest 10-K that tabulates both years; the 2001 freight revenue reclassification and the SFAS 123R restatement are seams as published"
+   "note": "gross profit (before the inventory step-up where the 10-K separates it) on net sales, each change from the latest 10-K that tabulates both years; the 2001 freight revenue reclassification and the restatement for FASB Statement No. 123 (revised) are seams as published"
   },
   "ortho_cc": {
    "unit": 1,

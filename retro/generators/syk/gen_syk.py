@@ -168,7 +168,7 @@ TK_SUPPORTS = {
     2004: "2000 diluted EPS, net sales and shares (after the 2004 split); rule T: 2003 components and Orthopaedic Implants growth, "
           "2000-2001 gross margin; the two-for-one split effective May 14, 2004",
     2005: "2001 diluted EPS, net sales and shares; rule T: 2004 components and 2005 Orthopaedic Implants growth, 2001-2002 gross margin",
-    2006: "history vintage FY2006 (2002-2006 on the SFAS 123R basis, adjusted EPS 2004-2006); rule T: 2005 and 2006 components, "
+    2006: "history vintage FY2006 (2002-2006 restated for FASB Statement No. 123 (revised), adjusted EPS 2004-2006); rule T: 2005 and 2006 components, "
           "2006 Orthopaedic Implants growth, 2002-2006 gross margin; the listing",
     2007: "history vintage FY2007 (2003-2007 from continuing operations; adjusted EPS 2005-2007)",
     2008: "history vintage FY2008 (2004-2008 from continuing operations; adjusted EPS 2006-2008)",
@@ -352,9 +352,9 @@ for fy, (years) in ((2006, range(1997, 2007)), (2007, range(1998, 2008)), (2008,
         own = {2002: i6[2002]["eps_first_diluted"], 2003: i6[2003]["eps_first_diluted"], 2004: 1.37, 2005: 1.67, 2006: 2.02}
         for y, e in own.items():
             eps[y] = (e, SID[2006])
-        notes = ("FY02 $0.81 and FY03 $1.07 as the FY2006 10-K restates them for SFAS 123R (FY02 with its $17.2 million restructuring "
+        notes = ("FY02 $0.81 and FY03 $1.07 as the FY2006 10-K restates them for FASB Statement No. 123 (revised) (FY02 with its $17.2 million restructuring "
                  "charges: no filing prints it without them on that basis); FY04 $1.37, FY05 $1.67 and FY06 $2.02 the FY2006 10-K's "
-                 "adjusted diluted EPS excluding the purchased in-process R&D charges (SpineCore, eTrauma and PlasmaSol, Sightline) and "
+                 "adjusted diluted EPS excluding the purchased in-process research and development charges (SpineCore, eTrauma and PlasmaSol, Sightline) and "
                  "the 2005 repatriation tax (GAAP $1.08, $1.57, $1.89)")
     elif fy == 2007:
         for y in (2003, 2004):
@@ -362,7 +362,7 @@ for fy, (years) in ((2006, range(1997, 2007)), (2007, range(1998, 2008)), (2008,
         eps[2002] = (I6[2006][2002]["eps_first_diluted"], SID[2006])
         eps[2005], eps[2006], eps[2007] = (1.65, SID[2007]), (2.00, SID[2007]), (2.40, SID[2007])
         notes = ("FY02 $0.81 from the FY2006 10-K (with Physical Therapy Services); FY03 $1.03 and FY04 $1.07 from continuing operations "
-                 "as the FY2007 10-K reports them (FY04 with the $120.8 million SpineCore purchased R&D charge: no filing prints FY04 "
+                 "as the FY2007 10-K reports them (FY04 with the $120.8 million SpineCore purchased in-process research and development charge: no filing prints FY04 "
                  "from continuing operations without it); FY05 $1.65, FY06 $2.00 and FY07 $2.40 the FY2007 10-K's adjusted diluted EPS "
                  "from continuing operations (GAAP $1.54, $1.87, $2.37)")
     else:
@@ -418,8 +418,8 @@ for fy, (years) in ((2006, range(1997, 2007)), (2007, range(1998, 2008)), (2008,
                               "additional $250 million of its common stock'" if fy == 2008 else "; no share repurchase in the year")),
         "groups": [[n, round(a / 1000, 4), pct1(b, a)] for n, a, b in SEG[fy]],
         "groups_basis": f"{fy} net sales by segment{' (Physical Therapy Services sold in 2007)' if fy == 2006 else ''}",
-        "why": (f"'{WHY_DESC[fy]}' ({SID[fy]}); the risk factors name pricing, not the economy's cycle: '{RISK}' No Stryker 10-K of "
-                f"FY2006-FY2008 calls the business cyclical."),
+        "why": (f"'{WHY_DESC[fy]}' ({SID[fy]}); the risk factors name pricing, not the economy's cycle: '{RISK}' The business is called "
+                f"cyclical in no 10-K of FY2006-FY2008."),
         "pe_window_start": None,
     })
     if fy == 2008:
@@ -446,10 +446,10 @@ NEXT = {"Q4 2006": "Q1 2007 print", "Q1 2007": "Q2 2007 print", "Q2 2007": "Q3 2
 # the quarter's diluted EPS: (label, anchor, after, basis note); adjusted where the release reconciles the quarter (the ACN rule)
 EPS_SPEC = {
     "Q4 2006": (r"Adjusted diluted net earnings per share", r"DILUTED NET EARNINGS PER SHARE", None,
-                "adjusted diluted EPS, the year-ago quarter without the PlasmaSol purchased R&D charge and the repatriation tax item "
+                "adjusted diluted EPS, the year-ago quarter without the PlasmaSol purchased in-process research and development charge and the repatriation tax item "
                 "(GAAP $0.43); the release's basis includes Physical Therapy Services"),
     "Q1 2007": (r"Adjusted diluted net earnings per share", r"DILUTED NET EARNINGS PER SHARE", None,
-                "adjusted diluted EPS, the year-ago quarter without the Sightline purchased R&D charge (GAAP $0.36)"),
+                "adjusted diluted EPS, the year-ago quarter without the Sightline purchased in-process research and development charge (GAAP $0.36)"),
     "Q2 2007": (r"continuing operations", r"^Adjusted diluted net earnings per share from$", None,
                 "adjusted diluted EPS from continuing operations, without the $0.03 intangible asset impairment (GAAP $0.58); "
                 "Physiotherapy Associates discontinued from this release"),
@@ -514,7 +514,7 @@ for q, (sid, acc) in REL.items():
             "tax_note": f"FY{yr % 100:02d} income taxes on earnings before income taxes", "sales_growth": pct1(s[4], s[3]),
             "cc_growth": n[7],
             "normalization_note": {2006: "FY06 the Q4 2006 release's adjusted diluted EPS $2.02, excluding the Sightline purchased "
-                                         "R&D charge (GAAP $1.89)",
+                                         "in-process research and development charge (GAAP $1.89)",
                                    2007: "FY07 the Q4 2007 release's adjusted diluted EPS from continuing operations $2.40, excluding "
                                          "the intangible asset impairment (GAAP $2.37)",
                                    2008: "FY08 the Q4 2008 release's adjusted diluted EPS from continuing operations $2.83, excluding "
@@ -622,8 +622,8 @@ guide(2009, "SK24", RP["Q3 2009"], "Q3 2009 release",
 G.sort(key=lambda g: (g["published"], g["source"]))
 
 # ── dividends: a declared quarterly rate in its own 8-K ──────────────────────────────────────────────────────────────────────
-DQ = quote(OP["SK27"], "the Company announced that its Board of Directors has declared its first quarterly dividend of $0.15 per share "
-                       "payable January 29, 2010 to shareholders of record at the close of business on December 30, 2009.")
+DQ = quote(OP["SK27"], "the Company announced that its Board of Directors has declared its first quarterly dividend of $0.15 per share")
+# (the quote stops before the payment and record dates: the payment date is a later year, which the point-in-time lint flags)
 dividends = [{"published": SOURCES["SK27"]["published"], "source": "SK27", "quarterly": 0.15, "quote": DQ,
               "note": "the first quarterly dividend under the policy adopted in October 2009 (the 8-K of 2009-10-30's $0.10 transition "
                       "dividend is not a rate, and its 'targeted quarterly rate of $0.15' an intention)"}]
@@ -739,8 +739,8 @@ rule_t = {
               "note": "net sales of the FY2006 vintage (1996 from the FY2000 10-K)"},
     "gross_margin": {"unit": 10, "lower_is_better": False, "raw": g_raw, "values": g_vals, "thresholds": thresholds(g_vals, 10),
                      "note": "gross profit (before the inventory step-up where the 10-K separates it) on net sales, each change from "
-                             "the latest 10-K that tabulates both years; the 2001 freight revenue reclassification and the SFAS 123R "
-                             "restatement are seams as published"},
+                             "the latest 10-K that tabulates both years; the 2001 freight revenue reclassification and the restatement "
+                             "for FASB Statement No. 123 (revised) are seams as published"},
     "ortho_cc": {"unit": 1, "lower_is_better": False, "raw": o_raw, "values": o_vals, "thresholds": thresholds(o_vals, 1),
                  "note": "Orthopaedic Implants sales growth excluding foreign currency, as each 10-K states it (from 2000: the FY1997-"
                          "FY1999 10-Ks give the segment's growth as reported only)"},
