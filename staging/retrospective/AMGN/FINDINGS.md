@@ -107,3 +107,39 @@ Hypotheses (for the owner to test across tickers, never to fold back):
 3. **Read with the 2008-2013 sections** (a series built in separate sessions): the same frozen rules gave CHEAP through 2013 and a mix
    after the re-rating; the transition happened through the window's median falling as the 2003-2007 years left it, not through any
    change in the rules.
+
+## AMGN 2018-2021 (209 dates): HINDSIGHT — hypotheses, never inputs
+
+Written after the 2018-2021 build, validation outputs, README section ("AMGN 2018-2021") and firewall result were committed and
+pushed, from `outcome.json` (`retro/generators/amgn/findings_tables_1821.py`). Nothing here may feed a fact sheet, a builder or a rule.
+Horizons run to 2023-12-31, so every date has a full two-year horizon.
+
+| Class | Dates | Median 2-yr total return | Call held (2 yr) | Cleared the 15%/yr hurdle | Beat SPY | Median return to the months 12-24 average price |
+|---|---|---|---|---|---|---|
+| FAIR | 1 | +44.2% | 0 | 1 | 1 | +22.7% |
+| RICH | 208 | +22.0% | 97 | 62 | 88 | +11.0% |
+| all | 209 | +22.2% | 97 | 63 | 89 | +11.1% |
+
+By year: 2018 +28.9% median (11 of 52 held), 2019 +30.0% (27 of 52), 2020 +11.6% (40 of 53), 2021 +10.5% (19 of 52). By current-year
+anchor: FY2017E +34.0% (4 dates), FY2018E +28.4%, FY2019E +27.6%, FY2020E +12.3%, FY2021E +10.1%. Legacy tiers BUY 1 (+50.4%),
+ACCUMULATE 26 (+42.7% median), WATCHLIST 67 (+27.9%), AVOID 115 (+11.2%). The scenario landing was BULL on 150 dates and BASE on 59,
+never BEAR. The lowest two-year return was -7.6% (2019-11-29, just after the Otezla close), the highest +56.1% (2019-05-17); the median
+maximum drawdown inside two years was -25.1%.
+
+- **RICH everywhere, so the class did not sort.** The one FAIR date (2018-05-04) made +44.2%; the 208 RICH dates made +22.0% median,
+  62 cleared the 15%/yr hurdle and 88 beat SPY, so the RICH call "held" on fewer than half (97). The misses cluster in 2018 (41 of 52)
+  and 2021 (33 of 52); the RICH dates of 2020 held best (40 of 53), bought at 18-20x the GAAP guide and flat over two years.
+- **The legacy tiers did sort, in order:** BUY/ACCUMULATE +42-50%, WATCHLIST +27.9%, AVOID +11.2% median two-year return; the tiers
+  move with Ratio B and the EPP distance within RICH, where the class does not.
+- **Every class made money again** (2018-2021 GAAP EPS rose from $12.62 to $12.31-12.88 flat; the returns came from the multiple and
+  the dividend, about 3%/yr).
+
+Hypotheses (for the owner to test across tickers, never to fold back):
+1. **Within a single class the tier carries the information.** With the class stuck on RICH (the GAAP guide at 15-22x against a 14.5-16.4x
+   median), the EPP-distance tiers still ranked the outcomes (ACCUMULATE about four times AVOID's median); test whether the tier, not the
+   class, is the better sort on series that sit in one class for years.
+2. **GAAP guides that carry acquisition amortization (Otezla from 2020) keep a drug maker RICH.** The non-GAAP guides move 109 classes
+   toward CHEAP or FAIR (README); 2018's RICH misses sit mostly on the low FY2018E GAAP midpoint ($11.77) against a non-GAAP $13.15. Test,
+   as a new method version and across tickers, whether "GAAP minus listed acquisition amortization" sorts better; never as a patch.
+3. **FY2017's exclusion barely mattered** (1 class, 91 tiers): a distorted year far below its neighbours mostly changes BEAR, so the tier,
+   not the class, is where such a call shows.
