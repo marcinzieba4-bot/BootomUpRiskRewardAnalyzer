@@ -55,6 +55,11 @@ From 2010 (retro/README.md, "WMB 2010-2013"):
   - from CLOUD's 2012-10-30 the 'why' quotes every live theme's registered scope (the UNH, CB, NEE and OKE wording); no Williams 10-K
     names cloud computing, so CLOUD is out of scope.
 
+From 2014 (retro/README.md, "WMB 2014-2017"): no builder rule changes. ECOMMERCE (2015-01-01) and STREAMING (2015-08-04) name no
+pipeline or midstream business; ENERGY_TRANSITION (2015-12-12) is read as out of scope (Williams holds no reserves of its own and
+refines nothing; the TRGP, OKE and BKR reading), with each vintage's greenhouse gas and reserves words quoted ('theme_quotes', text
+only), and the FY2015 10-K's 'cloud' and 'e-commerce' (directors' biographies) quoted too.
+
 Output goes to staging/retrospective/WMB until the series is added to the archive (--out archive/retrospective/WMB).
 
 Usage
@@ -366,7 +371,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a natural gas company on these dates
     # (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for WMB first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],      # (WMB 2014-2017)
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+        (as_of, "a live theme needs its scope reading for WMB first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers natural gas"
     theme_summary = "no theme in the registry is live for a natural gas producer and pipeline company on this date; none has dated evidence"
@@ -386,6 +394,21 @@ def build(as_of, facts, raw, spx, engine, out):
                 "cloud computing), so the watch list is empty")
         theme_summary = ("no theme in the registry is live for a gas pipeline, midstream and olefins company on this date (CLOUD and "
                          "OFFSHORE are scoped to IT)")
+    if len(live) > 2:   # (WMB 2014-2017) ECOMMERCE and STREAMING name no pipeline or midstream business; ENERGY_TRANSITION is read
+        # as out of scope (the TRGP, OKE and BKR reading): Williams holds no reserves of its own and refines nothing, the reserves its
+        # systems connect being its producers'; the 10-K's greenhouse gas words and any cloud or e-commerce words are quoted, text only
+        tq, keys = h.get("theme_quotes", {}), [k for _, k, _ in live]
+        if "ENERGY_TRANSITION" in keys:
+            assert "ENERGY_TRANSITION_ghg" in tq and "ENERGY_TRANSITION_reserves" in tq, (as_of, "the vintage's GHG and reserves words")
+            why += (f"; ENERGY_TRANSITION's reserves and refining are out of scope: Williams holds no reserves of its own and refines "
+                    f"nothing, the reserves its systems connect being its producers' ('{tq['ENERGY_TRANSITION_reserves']}'); its "
+                    f"greenhouse gas risk factor: '{tq['ENERGY_TRANSITION_ghg']}' (text only)")
+        if "CLOUD_words" in tq or "ECOMMERCE_words" in tq:
+            why += ("; the 10-K's one 'cloud' and one 'e-commerce' are in its directors' biographies: "
+                    f"'{tq['CLOUD_words']}' '{tq['ECOMMERCE_words']}' (text only)")
+        theme_summary = ("no theme in the registry is live for a gas pipeline, midstream and olefins company on this date (CLOUD and "
+                         "OFFSHORE are scoped to IT, ECOMMERCE to retail" + (", STREAMING to TV" if "STREAMING" in keys else "")
+                         + (", ENERGY_TRANSITION to reserves and refining" if "ENERGY_TRANSITION" in keys else "") + ")")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — {'recurring' if eg.get('label', 'Recurring EPS') == 'Recurring EPS' else 'adjusted'} EPS "
             f"${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
