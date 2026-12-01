@@ -40674,7 +40674,7 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
 
-## MRNA (Moderna, Inc.): the fifty-fourth ticker, in staging, set up with no date built (2008-2021: every date refused)
+## MRNA (Moderna, Inc.): the fifty-fourth ticker, in staging, built from 2022-02-25 (to 2026-11-27 so far; 2008-2021: every date refused)
 
 The MRNA series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/MRNA.json`, generated from the filings by `retro/generators/mrna/gen_mrna.py`), builder (`retro/build_mrna.py`, a gate that
@@ -40695,7 +40695,18 @@ python3 retro/build_mrna.py --gate-md                                       # st
 python3 retro/build_mrna.py --ttm --weekly 2008-01-01 2021-12-31            # the sensitivity below (writes nothing)
 python3 retro/generators/mrna/controls_mrna.py                              # the gate's controls (20)
 for c in 2008-02-01 2010-01-01 2014-01-01 2018-11-09 2018-11-27 2018-12-05 2018-12-08 2019-03-07 2019-03-14 2019-05-10 2020-02-27 \
-         2020-02-29 2021-02-26 2021-03-02 2021-05-07 2021-11-05 2022-01-01; do python3 retro/tools/firewall.py $c MRNA; done
+         2020-02-29 2021-02-26 2021-03-02 2021-05-07 2021-11-05 2022-01-01; do python3 retro/tools/firewall.py $c MRNA; done# 2022-2026 ("MRNA 2022-2026"): the FY2021-FY2025 filings appended, the models built and checked
+python3 retro/tools/edgar.py fetch 1682852 <dir> --from 2022-01-01 --to 2026-11-30 --forms 10-K 10-K/A 10-Q 8-K 8-K/A
+python3 retro/tools/edgar.py fetch 1682852 <dir> --from 2018-12-01 --to 2021-03-05 --forms 10-K 424B4   # rule T's FY2019-FY2020 10-Ks
+python3 -I retro/generators/mrna/gen_mrna_2226.py --filings <dir>          # appends to the 2008-2021 sheet (regenerate that first)
+python3 -I retro/tools/verbatim.py <dir>/checklist_mrna_2226.json           # 342/342
+python3 retro/build_mrna.py --weekly 2022-01-01 2026-11-27                  # 7 refused, 249 built
+python3 retro/build_mrna.py --gate-md                                       # GATE.md (five ranges)
+for d in staging/retrospective/MRNA/20*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/mrna/controls_mrna_models.py                       # 86 controls
+python3 retro/generators/mrna/sens_mrna_2226.py <scratch>                   # the sensitivities below
+for c in 2022-02-25 2022-05-05 2022-08-04 2022-11-04 2023-01-10 2023-02-24 2023-05-05 2023-08-04 2024-01-09 2024-02-23 2024-08-02 \
+         2025-01-14 2025-08-02 2025-11-07 2026-02-14 2026-09-03 2026-11-07 2026-11-28; do python3 retro/tools/firewall.py $c MRNA; done
 ```
 
 ### MRNA 2008-2021: requested, no date can be built
@@ -40810,6 +40821,158 @@ Judgement calls that could carry hindsight (the builder knows what Moderna's sto
 - the three anachronism terms and their dates (approximate, from this batch's downloads only).
 
 No outcome was computed, so there is no `FINDINGS.md`.
+
+### MRNA 2022-2026: FY2021 the first anchor, 249 models from 2022-02-25, FY2023-FY2025 losses excluded, the revenue guides by line, the last date 2026-11-27
+
+**What the owner asked for and what was built.** On 2026-12-01 the owner asked for MRNA 2022-2026 on the same rules ("find newest code. do
+retrospective analysis for MRNA, 2022-2026. same rules as before"); the newest code is the coordinating session's branch
+(`claude/determined-ramanujan-cxdmz3` at 31ded783, MRNA set up with no date built), checked out as the base with nothing else merged in, and
+this batch is on `claude/mrna-retro-2022-2026`. Of the 256 weekly dates from 2022-01-07 to 2026-11-27 (the last-date rule of the other
+2022-2026 batches, built after that day's early close), **249 are built (2022-02-25 to 2026-11-27) and 7 are refused** (2022-01-07 to
+2022-02-18): until the Q4 2021 release (2022-02-24, 07:16 ET, before the open) no filing holds a positive full year, so those dates keep the
+2008-2021 gate's refusal (the FY2020 10-K's losses; the nine months of 2021 not a year). The Q4 2021 release's FY2021 ($28.29 diluted) is the
+first anchor, and the first built date is 2022-02-25 (the earnings-week rule; the FY2021 10-K is public that morning, 08:07 ET). Yahoo's MRNA
+series records no split and no dividend to 2026-11-30, so the close is the price as traded on every date and nothing stops the series short
+of 2026-11-27. The trailing-twelve-month anchor the 2008-2021 batch left to the owner was **not** adopted (the coordinator's instruction):
+the method is unchanged, and that call stays open ("MRNA 2008-2021"). The 2008-2021 refusals are unchanged (the GATE.md lines of the four
+earlier ranges are byte-identical; the 2022-2026 range is appended, its dates the builder's earnings-week dates).
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name
+("BottomUpRetro research-bot", no contact address; the owner's email was not used). Read by the session's model directly: the FY2021-FY2025
+10-Ks (each Item 6 "[Reserved]", so the statements of operations, Item 5's dividend sentence and the AI, cloud, obesity and seasonality
+words), the 20 earnings releases from Q4 2021 to Q3 2026 (each statement of operations, cash position and financial framework), the Item
+7.01 and 2.02 8-Ks of each January (J.P. Morgan Healthcare Conference updates with the year just ended and the next year's outlook), the R&D
+Day of 2024-09-12, the 8-K of 2023-10-16, the Analyst Day of 2025-11-20, the shareholder letter of 2026-01-05, and the debt 8-Ks (2025-11-24,
+2026-11-16, 2026-09-01); every other 8-K of 2022-2026 was downloaded and searched for revenue outlooks in numbers (none). For rule T only, the
+FY2019 and FY2020 10-Ks (already in the sheet as `MR10`, `MR12`). `gen_mrna_2226.py` reads the 2008-2021 sheet, asserts every earlier fact
+unchanged, reads each figure from its labelled row, asserts each quoted sentence in its own filing, and writes a checklist: 342 of 342
+strings verbatim.
+
+**The anchor and the history.** EPS is GAAP diluted EPS: no filing prints a figure excluding one-offs, and no release lists a one-off item
+with a per-share or after-tax figure, so each year is as reported. FY21 $28.29 and FY22 $20.12 are kept; FY2023 $(12.33), FY2024 $(9.28) and
+FY2025 $(7.26) are losses, each excluded as the latest year and then a gap (the MU and NEM loss rule; "ex-FY23 ex-FY24 ex-FY25"), so the
+last full year is FY22's $20.12 on every date from the Q4 2023 print (2024-02-23). 2016-2020 are losses before the first positive year, so
+FY2020 takes the years before it and the history and the P/E window start with FY2021 (`history_start` 2021, the CHTR encoding of the MU
+FY2003 and NEM rule); revenue and diluted shares start there too, so the first dates have one revenue year and one share count (the bounds
+rule: growth factor 0, no net buyback, a flat bridge bull; BEAR the 0% cap, BULL BASE's rate, XBULL BULL's), and from the FY2022 10-K the
+one EPS change FY21-FY22 (-28.9%) is BEAR on every later date. Each 10-K reserves Item 6, so each vintage takes three years from its
+statement of operations and carries the earlier years from the latest earlier vintage (`carried_from`); each Q4 release's year extends the
+history from the release until its 10-K (`fy_actual`; the FY2022 to FY2025 10-Ks were accepted after the close or a week later, so 1-2
+weekly dates each read the release's year). No figure was restated between a release and its 10-K.
+
+**Guides (BASE's revenue input).** Moderna never guides EPS or an operating margin in numbers (cost of sales as a share of product sales, R&D,
+SG&A, tax and capital spending outlooks are components, display only; method r2's no-margin-guide fallback). Revenue outlooks are read in the
+order method r2 sets: the next-quarter guide where the latest print gives one, else the latest fiscal-year guide in numbers for the current
+year, else the latest quarter's revenue growth as reported; plus the net buyback.
+- **Dollar guides on the line they name** (decided here): a guide of product sales ("COVID-19 sales", "net product sales") is read as growth on
+  the last full year's product sales, a guide of revenue on its total revenue (the LLY, UNH and HON `rev_guide_usd_b` rule, by line).
+- **One next-quarter guide:** the Q1 2023 release's "second quarter 2023 sales are expected to be between $0.2-$0.3 billion", read against Q2
+  2022's $4,531M of product sales (-95.6% to -93.4%), on the 13 dates to the Q2 2023 print.
+- **Fiscal-year guides with a field:** FY2022 $18-19B from the Q3 2022 release ("Revenue from Moderna's APAs ... are expected to be $18-19
+  billion"); FY2023 $6-8B from the Q2 2023 release (the Q3 2023 "at least $6 billion" is a bound, so the range stands: the WM 2016 reading; the
+  8-K of 2023-10-16 reaffirms it in words); FY2024 ~$4B of revenue (Q4 2023, Q1 2024), then $3.0-3.5B of net product sales (Q2, Q3 2024);
+  FY2025 $1.5-2.5B, $1.5-2.2B, $1.6-2.0B of revenue (the 8-K of 2025-01-13, Q4 2024 to Q3 2025 releases, the letter of 2026-01-05); FY2026
+  "total revenue growth of 15% to 25%" from the Q3 2026 release (2026-11-06; 3 dates).
+- **The January 8-Ks' figures for the year just ended are point guides** until the Q4 release (the UPS pre-announcement rule): 2022 ~$18.4B,
+  2023 ~$6.7B, 2024 $3.0-3.1B of product sales, 2025 ~$1.9B of revenue (4 to 6 dates each).
+- **No field** (`field: false`, each with its reason): the advance purchase agreement totals of the Q4 2021 to Q2 2022 releases (~$19B, ~$21B;
+  the Q4 2021 release's own forward-looking statement says the amounts "should not be construed as expected 2022 revenue"), the FY2023
+  "currently contracted" and "expected minimum" ~$5B (contracts and a floor), every half-year figure (no quarter is derived from a half),
+  the 2026-2028 "more than 25%" CAGR, and every FY2026 "up to 10%" (a one-sided bound: the UNH, WM and AXP bound rule). So FY2023 has no
+  field from 2023-02-24 to the Q1 2023 print (BASE the Q4 2022 quarter's -29.5%), and FY2026 none from 2026-02-13 to 2026-11-06: BASE is the
+  latest quarter's revenue growth (Q4 2025 -29.8%, Q1 2026 **+260.2%** on $389M against $108M, Q2 2026 +2.1%). The first dates read Q4 2021's
+  **+1,162.9%** the same way (2022-02-25 to 2022-04-29; the APAs give no field), so BASE, BULL and XBULL run at four-digit rates there: the
+  rule's own result on a company whose sales started in December 2020, disclosed and tested below.
+
+**Signals (rule T, Moderna's own).** The 2008-2021 batch named placeholders only; chosen here from what every release's statement of
+operations prints and what the filings public on 2022-02-25 report for at least two years (rule T's minimum): product sales exist only from
+December 2020 (one annual change), and gross margin and U.S./international revenue likewise give one or two changes, so none is a signal.
+The five, with rule T over the 2017-2021 changes (2016-2017 the FY2019 10-K's Item 6, general and administrative; 2018 the FY2020 10-K; 2019-2021
+the FY2021 10-K, selling, general and administrative; start-up years in, the CRM and META rule; ASC 606 from 2019 without restatement, a
+seam):
+- revenue growth (-201 / -56 / +90 / +2,200%);
+- grant, collaboration and other revenue growth, total revenue less product sales (-143 / -56 / +32 / +905%); on Q1 2025 its year-ago
+  quarter is zero (Q1 2024 printed product sales only), so its growth is None and scores BASE (n/m, the F rule);
+- research and development expense growth, lower is better (+307 / +176 / +45 / +9%);
+- R&D plus SG&A growth less revenue growth, points, lower is better (the CRM opex gap: +179 / +66 / -47 / -2,136pp);
+- the pre-tax margin change (-122,160 / -57,370 / +7,410 / +76,570bp).
+The thresholds are wide because the start-up years are (revenue fell 56% in 2019 and rose 2,200% in 2021); the builder re-derives the values
+and thresholds from the sheet's annual figures (`rule_t_years`). The engine is `mrna_engine.py.tmpl` (the FANG and LYB new-listing code path,
+with a guard for a history with no revenue change); the placeholder template of the set-up is replaced.
+
+**Durability, themes and capital.** DURABLE: no FY2021-FY2025 10-K calls the business cyclical (label only, the LLY rule); the FY2021 10-K's
+"we anticipate greater seasonality for sales" is quoted as a season, not a cycle (the META reading). No live theme's scope names a vaccine or
+mRNA medicines maker: GENAI (from 2022-11-30) is read on each 10-K's AI words, which name AI as Moderna's own tool ("a digital operating
+model using artificial intelligence (AI)"; text only, `ai_quote`), and GLP1 (from 2023-08-08) is scoped to snacks, beverages and devices,
+the 10-Ks naming obesity only among COVID-19 comorbidities; no 10-K names crypto, electric vehicles, e-commerce or streaming (asserted by the
+generator); the cloud words are Moderna's own IT. No dividend ("We have never declared or paid cash dividends on our common stock", every
+10-K); the two $3 billion repurchase programs (2022) reach BASE through the diluted share count; the term loan (2025-11-24) and the 0.00%
+convertible notes due 2032 (2026-09-01) are balance text only. Cash, cash equivalents and investments come from each release's cash
+sentence (the Q1 and Q2 2023 releases state none, so the Q4 2022 figure stands there). The models print Moderna, Inc. and MRNA on every date
+(no name or listing change). "mRESVIA" (2024-08-01), "mNEXSPIKE" (2025-08-01) and "mCOMBRIAX" (2026-03-05) join the anachronism list, each at
+its first appearance in this batch's downloads (approximate); no model of any ticker contains them.
+
+**Results (no outcome consulted).** CHEAP 132, RICH 110, FAIR 7 of 249 dates; BUY 144, AVOID 93, ACCUMULATE 8, WATCHLIST 4. By year: 2022
+CHEAP 35, RICH 7, FAIR 3 (CHEAP to 2022-10-28 on FY21's $28.29 and the latest quarter's growth); 2023 RICH 49, FAIR 3; 2024 RICH 39 (to
+2024-09-27), CHEAP 13; 2025 CHEAP 52; 2026 CHEAP 32, RICH 15 (from 2026-08-21), FAIR 1. The P/E is on FY22's $20.12 from 2024 while the price
+falls (1.6x-3x against a 7x window median), which makes 2024-10-04 to 2026-08-14 CHEAP; the window holds only 2021, 2022 and the current
+year's days (ex-FY23 ex-FY24 ex-FY25).
+
+Decided here (no outcome exists to consult):
+- **The signals and their directions** (above), the first buildable batch's decision under the set-up's note, by rule T's two-value minimum;
+- **dollar guides read on the line they name** (product sales or revenue);
+- **advance purchase agreement totals are not guides** (the Q3 2022 statement of expected revenue from them is);
+- **the January 8-Ks' figures for the year just ended are guides** (the UPS rule) and the 2025-01-05 letter's range is a filed guide;
+- **"up to 10%" is a one-sided bound** (no field), so FY2026's BASE is the latest quarter until the Q3 2026 range;
+- **a year-ago zero gives no growth rate** (Q1 2025's other revenue; None, BASE);
+- **the history start is FY2021 for revenue and shares too** (the MU and NEM cut), not the listing (2018) or the start-up years.
+
+Checks:
+- **Verbatim:** 342 of 342 strings, each against its own filing. **Forward references** (`forward_refs.py MRNA --from 2022-01-01`): 0 in 111
+  dated facts. **Self-text** (`selftext.py MRNA --allow MR --from 2022-01-01`): 0 misses of 361 tokens (the first draft's exclusion notes
+  named the source as "Moderna FY2025 10-K", a token no filing prints; the notes now name the source id).
+- **Point-in-time validation:** `retro_tool.py run` on all 249 dates, no error; the only warnings are false calendar-year ones from the
+  filings' own words (9 dates of late 2022: the Q3 2022 release's "deferrals of $2-$3 billion to 2023"; 13 of late 2026: the notes "due 2032").
+- **Leak scan** (`leak_scan.py MRNA --from 2022-01-01`): 6 hits, all read: each is a figure a Q4 release published before its 10-K repeated
+  it (FY2022 product sales 18.435 and the tax rate 0.1267 on 2023-02-24; 6.671 on 2024-02-23; 3.109 on 2025-02-14; 1.818 on 2026-02-13 and
+  2026-02-20), shown from the release's year (`fy_actual`).
+- **Controls:** the gate's (`controls_mrna.py`): 30 of 30; the models' (`controls_mrna_models.py`): 86 controls (each print's R&D and a Q4
+  print's full-year shares, each vintage's last revenue and EPS and its quoted sentences, every guide statement, every event), none changes a
+  model dated before its fact; 70 change the first weekly date on or after it, 15 change none (guides superseded before any date reads them,
+  next-year guides, and no-field words a later statement replaces), and the FY2021 10-K's AI sentence first reaches a model when GENAI goes
+  live (2022-12-02).
+- **Firewall** (`firewall.py <cutoff> MRNA`, run serially): at the 17 cutoffs of 2008-2022 the gate's test passes as before (no refusal before the cutoff changes; every
+  control window moves), and at 18 cutoffs from 2022-02-25 to 2026-11-28 (each print, January 8-K, vintage and event in the range) no
+  refusal or pass before the cutoff changes, and every model dated before it rebuilds byte for byte with no planted text under a planted
+  later print with a full year, a later 10-K vintage with its model fields, a guide with a field and one without, a debt event, a listing,
+  a no-dividend statement and every MRNA and S&P 500 price from the cutoff times 10 (10 to 249 models each, 0 files changed). The new
+  branch reads the gate as FANG's does (the planted vintage's years are losses where the real facts already pass the dates after the plant,
+  so that the control sees it; the control window ends at the next real 10-K vintage or Q4 release's year); its first draft crashed at the
+  three cutoffs before any vintage (2008-02-01, 2010-01-01, 2014-01-01) and counted 5 of 6 control dates at 2023-01-10 (the Q4 2022
+  release's year, not a vintage, replaced the plant on the sixth): both fixed, and all four re-run and passing. At 2026-11-28 the gate's
+  control window is empty (Yahoo's series ends 2026-11-30, so no weekly date follows the plant), so the tool exits 1 by design there, as
+  at the set-up's 2018-11-28; its model test passes (249 models, 0 files changed).
+- **Regression:** the 2008-2021 refusals are unchanged (GATE.md's four earlier ranges byte-identical); `staging/retrospective/index.json`
+  regenerated with `retro_tool.py index`.
+
+Sensitivity (`sens_mrna_2226.py`, rebuilt in memory and classified offline; no outcome consulted): the offline classification reproduces the run (CHEAP 132, RICH 110, FAIR 7).
+- every signal at its BEAR value: 28 classes (CHEAP to RICH 21, FAIR to RICH 7; 2022-08-04 to 2026-02-06), the batch's largest call;
+- every signal at its XBULL value: 22 classes (RICH to FAIR 10, RICH to CHEAP 7, FAIR to CHEAP 5);
+- no guide used (BASE always the latest quarter's revenue growth): 10 classes, 23 tiers (2022-11-04 to 2024-09-27);
+- the APA and contracted totals as point guides: 1 class (2022-08-04); the revenue history from 2016: 2 classes (February 2023);
+- the January pre-announcement points unused: 0 classes, 1 tier; the one-sided bounds ("at least $6 billion", "up to 10%") as fields: 0
+  classes, 1 tier; no net share change in BASE: 0.
+The four-digit BASE rates of the first ten dates and Q1 2026's +260% move no class in any reading tested: the class rests on the multiple
+against the window (and the EPP floor), which those rates do not touch.
+
+Judgement calls that could carry hindsight (the builder knows what Moderna's sales and stock did after each date):
+- the signal set and directions (R&D growth and the opex gap lower-is-better), chosen by a builder who knows the sales collapse that
+  followed 2022 (the thresholds are rule T's, from 2017-2021 only);
+- the APA totals not read as guides (the Q4 2021 release's own disclaimer is the basis; read as guides they move 1 class);
+- "up to 10%" a bound with no field, which leaves Q1 2026's +260% as BASE on 13 dates (as a 0-10% range, 0 classes and 1 tier);
+- the dollar guides read by line, and the January figures for the year just ended read as guides;
+- the history start at FY2021 for revenue and shares as well as EPS;
+- not adopting the trailing-twelve-month anchor (the owner's open call; it would only add 2021 dates, which this batch does not build).
 
 ## Categories change with the era
 

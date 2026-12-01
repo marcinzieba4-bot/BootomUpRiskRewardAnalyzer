@@ -80,8 +80,9 @@ V["every signal at its XBULL value"] = (facts0, signals_at(engine0, 5))
 old = "BUYBACK           = _cagr(SHARES_HIST[_SY[-1]], SHARES_HIST[_SY[0]], _SY[-1] - _SY[0]) if len(_SY) > 1 else 0.0"
 assert engine0.count(old) == 1
 V["no net share change in BASE"] = (facts0, engine0.replace(old, "BUYBACK = 0.0"))
-V["no guide used (BASE the latest quarter's revenue growth)"] = (guides(lambda g: g.update(field=False)), engine0)
-V["the pre-announcement points unused"] = (guides(lambda g: g.update(field=False) if "pre-announcement" in g.get("note", "") else None), engine0)
+off = lambda g: g.update(field=False, why=g.get("why", "unused in this sensitivity"))
+V["no guide used (BASE the latest quarter's revenue growth)"] = (guides(off), engine0)
+V["the pre-announcement points unused"] = (guides(lambda g: off(g) if "pre-announcement" in g.get("note", "") else None), engine0)
 
 
 def apa(g):   # the contract totals and floors read as point guides on product sales
