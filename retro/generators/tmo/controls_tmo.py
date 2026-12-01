@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_tmo.py's check that every print matches its raw
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived, a Q4 print's full-year revenue and
 EPS are raised, each vintage's last-year EPS and revenue are raised, each guide's revenue growth range is raised by 5 points and its
-adjusted EPS range (text only: no field) by $0.10.
+adjusted EPS range (text only: no field) by $0.10, and (TMO 2010-2013) each dividend rate by $0.05 a quarter; a print whose release
+states organic growth keeps it as stated. For 2010-2013: --from 2009-12-19 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31.
 """
 import argparse
 import contextlib
@@ -56,7 +57,7 @@ def bump_print(p):
     t, t0 = round(r["pti_m"] / r["rev_m"] * 100, 2), round(r["pti_prior_m"] / r["rev_prior_m"] * 100, 2)
     p.update(sales_b=round(r["rev_m"] / 1000, 4), sales_pct=round((r["rev_m"] / r["rev_prior_m"] - 1) * 100 + 0.0, 1), opm=m,
              opm_bp=round((m - m0) * 100, 1), ptm=t, ptm_bp=round((t - t0) * 100, 1),
-             organic_pct=round(r["growth_pct"] - r["fx_pct"] - r["acq_pct"] + 0.0, 1))
+             organic_pct=(r["organic_stated"] if "organic_stated" in r else round(r["growth_pct"] - r["fx_pct"] - r["acq_pct"] + 0.0, 1)))
 
 
 def bump_fy(a):
@@ -85,6 +86,11 @@ for i, g in enumerate(facts0["guides"]):
         if fld in g:
             cs.append((f"FY{g['fy']} {fld} of {g['published']} ({g['doc']}), +{step:g}", g["published"],
                        lambda f, i=i, fld=fld, step=step: f["guides"][i].update({fld: [x + step for x in f["guides"][i][fld]]})))
+for i, d in enumerate(facts0["dividends"]):      # (TMO 2010-2013) each dividend rate, +$0.05 a quarter
+    if inside(d):
+        cs.append((f"dividend of {d['published']}, +$0.05 a quarter", d["published"],
+                   lambda f, i=i: f["dividends"][i].update(quarterly=round(f["dividends"][i]["quarterly"] + 0.05, 2),
+                                                           annual=round(f["dividends"][i]["annual"] + 0.20, 2))))
 try:
     base = build_all(facts0)
     bad = live = 0

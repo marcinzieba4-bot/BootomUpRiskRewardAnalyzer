@@ -41040,6 +41040,182 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/TMO/FINDINGS.md`: hypotheses, never inputs.
 
+### TMO 2010-2013: four 10-K vintages and two discontinued-operations recasts, organic growth as stated, the first dividend, CLOUD read on the filings
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for TMO, 2010-2013. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` (88854b2e, the TMO 2008-2009 merge), as the coordinating session named it; nothing else was
+merged in. AMGN, SYK, MRNA and WMB were being built by other sessions at the same time. Built in a new session without opening the
+2008-2009 outcomes or findings (`staging/retrospective/TMO/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); any TMO profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis and was not opened.
+
+```bash
+python3 -I retro/generators/tmo/gen_tmo_1013.py --filings <dir> --facts-in <2008-2009 sheet>   # appends; every earlier fact asserted
+python3 -I retro/tools/verbatim.py <dir>/checklist_tmo_1013.json                               # 285/285
+python3 retro/build_tmo.py --weekly 2008-01-01 2009-12-31                                       # the 105 earlier models, byte-identical
+python3 retro/build_tmo.py --weekly 2010-01-01 2013-12-31                                       # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/TMO/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/tmo/controls_tmo.py --from 2009-12-19 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/tmo/sens_tmo_1013.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c TMO; done
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used), and `efts.sec.gov`
+answered the same client for the one anachronism term.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Item
+2.02, exhibit 99.1: the statements of income for the quarter and, in the Q4 releases, the year; the paragraphs stating revenue growth with
+its currency and acquisition contributions, and from Q2 2012 organic growth itself; the annual guidance paragraph and the "Use of
+Non-GAAP Financial Measures" section); Items 1, 1A, 5, 6, 7 and 8 of the FY2009-FY2012 10-Ks; the 8-Ks of 2011-07-12 and 2012-08-10
+(exhibit 99.1, Items 6, 7 and 8 of the FY2010 and FY2011 10-Ks recast for discontinued operations); the 10-Qs of 2012-2013 for the
+dividend sentences. Every other 8-K of 2009-12-19 to 2013-12-31 was read by its items and exhibits: officers, directors and meetings
+(5.02, 5.03, 5.07), credit agreements and the notes' underwriting agreements (1.01, 2.03, 8.01), the Dionex agreement of 2010-12-13 and
+its close (8.01, 2011-05-18), the Phadia close (2.01, 2011-08-24), the three-segment recast of 2011-10-06 (Item 2.02, historical quarters
+by segment only), the laboratory workstations exit (2.05, 2012-06-28), the Life Technologies agreement of 2013-04-15 and its financing
+(7.01, 2013-06-05; 8.01, 2013-06-12 and 2013-12-06), the unregistered shares (3.02, 2013-11-15), the 8-K of 2013-05-03 updating the
+FY2012 10-K's Items 7 and 8 for a segment reclassification ("The segment reclassification had no effect on the Company’s historical
+reported net income or earnings per share.": no consolidated figure changes, so not a vintage, the NEM 2023 reading) and the FY2012 10-K/A
+(2013-02-28, "solely to amend Exhibit 23.1"). None states a guided number a field takes: the Dionex and Life Technologies presentations
+give the accretion to adjusted EPS of a pending deal. **Not read:** the 10-Qs beyond the dividend sentences and their listing (the
+releases carry every figure the models use), the proxy statements, the Schedule TO and the merger proxies, the press releases the 8-Ks
+incorporate by reference to other filings, the guidance update when Phadia closed in August 2011 (the Q3 2011 release names it as the
+"previous" $4.15-4.25 and $11.79-11.89 billion; it was never filed, so unused), and the webcasts and website material the releases point
+to. The source ids are `TF25`-`TF46`, each dated by EDGAR's acceptance time. Decided on 2026-12-01, before any 2010-2013 model was
+built or any outcome of the batch computed:
+
+- **The company, its name and its listing:** Thermo Fisher Scientific Inc., NYSE: TMO on every date ("Thermo Fisher Scientific Inc.
+  (NYSE: TMO)", each release). Yahoo's series still has no split factor after 1996 (asserted by the generator and the builder), so its
+  close is the close as traded ($48.92 on 2010-01-08, $111.35 on 2013-12-31).
+- **Release timing.** Every earnings 8-K was accepted before the open (06:15-07:42 ET), so each week's date is the next trading day. The
+  FY2009 and FY2012 10-Ks (15:15 and 15:07 ET) and both recast 8-Ks (14:41 and 13:24 ET) were accepted during the session and keep their
+  day; the FY2010 and FY2011 10-Ks were accepted after the close (16:59 and 16:27 ET) and count from 2011-02-25 and 2012-03-01.
+- **Six history vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2009 10-K
+  (2010-02-26), the FY2010 10-K (2011-02-25), the 8-K of 2011-07-12 (the FY2010 10-K's Items 6-8 recast for Athena Diagnostics and Lancaster
+  Laboratories, sold in April 2011 and discontinued: 2006-2010 from continuing operations, FY10 $2.52 to $2.44), the FY2011 10-K
+  (2012-03-01), the 8-K of 2012-08-10 (the FY2011 10-K recast for the laboratory workstations business, discontinued from Q2 2012: FY11
+  $2.65 to $2.66, 2007-2010 again) and the FY2012 10-K (2013-02-27). Each recast is a vintage of its own (the MSFT recast rule, as the
+  8-K of 2009-07-09 was); each says "The reclassification had no effect on the Company’s historical reported net income or earnings per
+  share", but EPS from continuing operations moves. The years before each restated window keep their earlier filings (2005 and before as
+  first published: seams, as published). FY2000 and the FY1999 note leave with the FY2010 10-K (and on the three dates between the Q4 2010
+  print and it, below); from 2013-02-27 the history is 2003-2012.
+- **Each Q4 print precedes its 10-K by three to four weeks** (2010-02-03, 2011-02-02, 2012-02-01, 2013-01-31), so its twelve-month
+  statement extends the history until the 10-K (the rollover rule; 3, 3, 4 and 4 weekly dates), now holding the ten fiscal years to the
+  latest one: the Q4 print's year drops the first (FY00, FY01 and FY02 leave a few weeks early; the HON, UPS and WM rule, new in
+  `build_tmo.py`; no 2008-2009 date held more than nine years, so none moves). The Q4 2011 release states no currency or acquisition
+  component for the year ("Revenues for 2011 grew 11% to $11.73 billion, versus $10.57 billion a year ago."), so FY11's organic growth is
+  n/r on those four dates (display only).
+- **EPS: GAAP diluted EPS from continuing operations, unchanged.** The adjusted EPS still removes the recurring amortization of
+  acquisition-related intangible assets (the AVGO, PFE and V rule). **The one-off test** on each year's Item 6 items against its income
+  from continuing operations (the 2008-2009 encoding): FY2009's $69.0M, FY2010's $79.4M, FY2011's $234.7M (the Dionex and Phadia year) and
+  FY2012's $150.2M of restructuring and other costs are each far under the year's $851M-$1,258M, so every year is kept. FY09 $2.01
+  (then $1.95 and $1.91 as later recasts restate it), FY10 $2.52 ($2.44, $2.41), FY11 $2.65 ($2.66), FY12 $3.43.
+- **Current-FY EPS: the last full year's GAAP EPS on every date** (unchanged): every guide of the range is adjusted only ("Thermo
+  Fisher’s earnings guidance, however, is only provided on an adjusted basis.", each release), quoted in the guide line (FY2010 $3.30-3.45
+  to $3.47-3.53, FY2011 $4.00-4.10 to $4.11-4.17, FY2012 $4.67-4.82 to $4.81-4.88, FY2013 $5.32-5.46 to $5.31-5.39). So FY08's $2.24 stands
+  on 2010-01-08 to 2010-01-29, FY09's $2.01 to 2011-01-28, FY10's $2.52 then $2.44 (2011-07-15) to 2012-01-27, FY11's $2.65 then $2.66
+  (2012-08-10) to 2013-01-25, FY12's $3.43 from 2013-02-01.
+- **Forward revenue growth: the fiscal-year revenue guide's stated growth,** as in 2008-2009 (each release gives the dollar range and
+  the growth it means; FY2010 "5 to 7 percent" to "6% to 7%", FY2011 "5% to 6%" to "10% to 11%", FY2012 "4% to 5%" to "7%", FY2013 "2% to
+  4%" to "3% to 4%"). Guides that exclude a pending acquisition (Dionex in the Q4 2010 guide, Phadia in Q2 2011, One Lambda in Q2 2012, Life
+  Technologies from Q1 2013) are used as published (the pending-deal rule), and a guide that adds an acquisition from its expected close
+  (Dionex in Q1 2011) or reflects a divestiture as discontinued (Q2 2012) is used as stated, against the base it names.
+- **Organic growth as the release states it** (the signal, 0.20): to Q1 2012 the release's revenue growth less the currency and
+  acquisition contributions it states (from Q2 2011 to Q1 2012 the pro forma growth "as if Dionex [and Phadia] were owned" in both
+  quarters, the base the release gives, as for 2007's pro forma 2006); from Q2 2012 the release states organic growth itself ("resulting
+  in organic revenue growth of 4%"), which is used as stated (`organic_stated` in the print's raw figures, new in `build_tmo.py`; Q2 2012's
+  components would give 3%); "negligible" and "nominal" currency effects are 0 (the "flat is 0" rule). The quarters read +1% (Q4 2009),
+  +13%, +5%, +4%, -3% (Q4 2010, the release's own components), +1%, +4%, +3%, +5%, +4%, +4%, +4%, +4%, +3%, +2%, +2%. The other signals are
+  unchanged (the release's statement of income, each against the year-ago column as the release shows it, the discontinued businesses out
+  of both as restated; Q2-Q3 2010's statements print one EPS, as neither quarter has discontinued operations, asserted).
+- **Rule T and the thresholds are frozen** (1997-2006, the 2008-2009 batch's); the engine is unchanged.
+- **The dividend.** "on February 29, 2012 we announced that the Board of Directors decided to initiate a quarterly cash dividend. The
+  first cash dividend of $0.13 per outstanding share of our common stock will be paid on April 16, 2012" (the FY2011 10-K, the first
+  filing that states it: the announcement itself was not filed), then $0.15 from the Q4 2012 release ("increased dividend by 15% in the
+  fourth quarter to $0.15"; no earlier filing states the new rate); each annualized (x4) from its filing's date (the OKE rule: each rate
+  from the filing that first states it; `dividends`, new in `build_tmo.py`, which refused any before). The FY2009-FY2010 10-Ks' "The company
+  has never paid cash dividends and currently does not expect to pay cash dividends in the foreseeable future." stays the note before it.
+- **Net buyback:** method r2's CAGR of the diluted shares over the history, unchanged, so the 2006-2007 merger shares (203.2M to 443.6M)
+  stay in the ten years on every date and read as -7.7% to -11.0%/yr of dilution, while 2010-2013's repurchases cut the count from 422.8M
+  (2009) to 366.6M (2012); the 2013 equity issue for Life Technologies is in the Q3 2013 print's 367.3M as published.
+- **Themes.** CLOUD is live from 2012-10-30: from then the "why" quotes every live theme's scope (OFFSHORE and CLOUD, each scoped to IT;
+  the MMM wording) and the vintage's own cloud reading ("the FY2011 10-K does not name cloud computing (the word 'cloud' does not occur in
+  it)", then the FY2012 10-K's; `cloud_note`, asserted by the generator for each 10-K), so the watch list stays empty. DURABLE still: the
+  word "cyclical" occurs in none of the FY2009-FY2012 10-Ks (asserted); each vintage's "why" quotes its own 10-K's mission sentence ("We
+  enable ...", from FY2011 "Our mission is to enable ...") and the capital spending risk factor ("Demand for most of our products", from
+  FY2011 "some of our products").
+- **Segments** (display only): two to the FY2010 vintages, three from the FY2011 10-K (Analytical Technologies, Specialty Diagnostics,
+  Laboratory Products and Services), each vintage's from its MD&A overview table; the key-trigger text names three segments from then.
+- **Anachronism list:** Patheon (2017-05-15, the earliest date on the first page of EDGAR full-text search results under CIK 97745,
+  approximate) joins `taxonomy_eras.json`; no model of any ticker contains it.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** with no warning.
+- **Regression:** the 105 2008-2009 models rebuild byte-identical with the new fact sheet and builder.
+- **Controls** (`controls_tmo.py`, in memory): each print's revenues +10% (every derived field re-derived, the organic
+  growth kept as stated where the release states it), each Q4 print's full-year EPS and revenue, each vintage's last-year EPS and revenue,
+  each guide's revenue growth range +5 points and its adjusted EPS range (text only) +$0.10, and each dividend rate +$0.05 a quarter: 60
+  controls, none changes a model dated before its publication, and all 60 change the first weekly date on or after it (none inert).
+- **Leak scan:** 52 hits in 61,233 (model, later token) pairs, all benign: the Q4 print's "FY.. operating income on revenues, as
+  reported" on the dates before each 10-K (14), which the 10-K repeats; and two computed figures, FY_REVENUE_B $10.72B (FY09's revenues
+  times the FY2010 guide's growth, 25 dates of 2010) and $12.95B (FY12's revenues times the FY2013 guide's, 13 dates of 2013), that happen
+  to equal a later guide's endpoint. Positive control: the latest print's tokens in 209 of 209 models. **Forward references:** 0 in 62
+  facts. **Self-text scan:** 0 misses in 453 tokens with three tokens allowed: "TF" (the source ids' prefix) and the FY1999 note's
+  "$124,759.0K" and "1999", carried unchanged from the 2008-2009 sheet, whose FY2001 and FY2003 filings this batch did not download.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 24 cutoffs (every print, vintage, recast and dividend date of the range, CLOUD's 2012-10-30 and 2014-01-01: 109 to 314 dates each,
+  the 2008-2009 models included), 0 files changed and no planted text. The TMO plants now include a later dividend in TMO's own encoding
+  and planted sales and cloud readings on the later vintage and the planted print's full-year actuals; the in-memory controls above are
+  the positive controls (each fact reaches the first weekly date on or after its publication).
+
+The hindsight results (209 outcomes, computed serially after one price-cache refresh, every cached price file checked to parse) are
+appended to `staging/retrospective/TMO/FINDINGS.md` under "TMO 2010-2013", written without reading its 2008-2009 sections; `SERIES.md`
+is regenerated: hypotheses, never inputs.
+
+Seen in the build (method behaviour, not tuned): the window holds the stock's own days of the ten years to each date on continuing-operations EPS (2000-2001's and 2006's
+small earnings put their days at about 40-100x, the other years mostly at 15-30x), and its median sits at 22-24x throughout, its 75th
+and 90th percentiles falling (from 40.8x and 56.1x in mid-2010 to 25.9x and 35.6x by 2012) as 2000 and 2001 leave the window:
+- **CHEAP 77, FAIR 81, RICH 51 of 209 dates;** legacy tier BUY 66, ACCUMULATE 34, WATCHLIST 58, AVOID 51. 2010: CHEAP 27, FAIR 24, RICH 1;
+  2011: CHEAP 34, FAIR 13, RICH 5; 2012: CHEAP 16, FAIR 30, RICH 6; 2013: FAIR 14, RICH 39.
+- **FY08's $2.24 for FY2010** (2010-01-08 to 2010-01-29, 4 dates): 20.6-21.8x against a 24.1x median, BASE -15.5%/yr (the FY2009 guide's
+  -5% to -4% on the last vintage of 2009, less the merger dilution), CHEAP and BUY.
+- **FY09's $2.01** (2010-02-04 to 2011-01-28, 52 dates): 21.5-28.4x against 23.8-24.2x, BASE -4.1% to -3.1%/yr on the FY2010 guides of
+  +5-7%; CHEAP 23, FAIR 25, RICH 4.
+- **FY10's $2.52, then $2.44** (2011-02-03 to 2012-01-27, 52 dates): 18.0-26.6x against 22.3-22.8x, BASE -3.0% to +2.0%/yr on the FY2011
+  guides (+5-6%, then +9-11% with Dionex); CHEAP 38 (the August-December 2011 fall to 18-20x), FAIR 12, RICH 2.
+- **FY11's $2.65, then $2.66** (2012-02-02 to 2013-01-25, 52 dates): 18.5-26.8x against 22.0-22.3x, BASE -3.2% to -0.7%/yr on the FY2012
+  guides; CHEAP 12, FAIR 30, RICH 10 (from 2012-11-23, at the 70th-77th percentile).
+- **FY12's $3.43** (2013-02-01 to 2013-12-31, 49 dates): 21.3-32.5x against 22.0-22.9x, BASE -5.1% to -4.6%/yr on the FY2013 guides of
+  +2-4%; FAIR 14, RICH 35 (every date from 2013-05-10, the price rising from $84 to $111 against an anchor that stays FY12's GAAP EPS).
+- BEAR is FY05-FY06 (-33.1%/yr, then -35.5% on the recast FY06 $0.78) on every date: the merger year's GAAP EPS.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_tmo_1013.py`; no outcome consulted):
+- **every data signal at its BEAR value:** 152 classes (CHEAP to RICH 68, FAIR to RICH 81, CHEAP to FAIR 3), no tier; **at its XBULL
+  value:** 17 classes (RICH to FAIR 12, FAIR to CHEAP 5);
+- **the adjusted EPS guides' midpoints as current-FY EPS:** 132 classes (FAIR to CHEAP 81, RICH to CHEAP 47, RICH to FAIR 4), 143 tiers,
+  from 2010-04-01 to the last date: the batch's largest encoding call;
+- **FY2001 excluded on its charges alone** (the 2008-2009 batch's largest call, which still binds while FY2001 is in the ten years): 99
+  classes (CHEAP to FAIR 42, CHEAP to RICH 20, FAIR to RICH 37), 108 tiers, 2010-01-08 to 2012-01-27;
+- **a five-year P/E window:** 50 classes (FAIR to RICH 24, FAIR to CHEAP 19, RICH to FAIR 6, CHEAP to FAIR 1), 61 tiers;
+- **no net buyback term** (the merger shares not read as dilution): 31 classes (FAIR to CHEAP 25, RICH to FAIR 6), no tier;
+- **organic growth n/r on the prints against a pro forma base** (Q2 2011 to Q3 2012): 17 classes, no tier;
+- **the 2011 and 2012 recasts not read as vintages:** 4 classes, 6 tiers;
+- **organic growth from the components where the release states it:** 2 classes;
+- **the dollar revenue guides read as growth on the last reported year** and **no dividend:** no class, no tier.
+The CHEAP calls of 2010-2011 rest on the window's 2000-2009 multiples and the one-off readings of FY2001; the RICH calls of 2013 rest on
+GAAP EPS as the anchor (every one moves to CHEAP on the adjusted guides) and survive every other tested encoding.
+
+Judgement calls that could carry hindsight:
+- GAAP EPS with every adjusted EPS guide read as no field, so the last full year's GAAP EPS anchors every date (the batch's largest call,
+  132 classes and 143 tiers on the adjusted midpoints);
+- the merger's 2006-2007 share issuance read as dilution in BASE for as long as 2006 is in the ten years (31 classes without it);
+- the two discontinued-operations recasts read as vintages of their own, and the 2013 segment-only recast not (4 classes either way);
+- organic growth as stated from Q2 2012, and from the pro forma components in Q2 2011-Q1 2012 (2 and 17 classes);
+- the signals and their frozen 1997-2006 thresholds (152 and 17 classes at BEAR and XBULL), chosen by a builder who knows 2010-2013;
+- the ten-year window as written (50 classes on five years);
+- DURABLE rather than CYCLICAL (label only), and CLOUD read as out of scope on the 10-Ks' own words;
+- the parts of the filings listed as not read.
+
 ## AMGN (Amgen Inc.): the fifty-first ticker, in staging, 2008-2009
 
 The AMGN series is built apart from the other fifty and shares nothing with them but the machinery: its own fact sheet
