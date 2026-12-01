@@ -49,6 +49,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 TMO          # the TMO series (Thermo Fisher Scientific Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 SYK          # the SYK series (Stryker Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 TMO          # its 2010-2013 dates (cutoffs at each print, vintage and dividend of the range)
+    python3 retro/tools/firewall.py 2018-01-01 TMO          # its 2014-2017 dates (cutoffs at each print, vintage and live theme of the range)
     python3 retro/tools/firewall.py 2009-01-01 AXP          # the AXP series (American Express Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 WFC          # the WFC series (Wells Fargo & Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 WMB          # the WMB series (The Williams Companies, Inc.) in staging/retrospective
@@ -243,7 +244,8 @@ note and sales bound for every guided year and a later distribution; TMO: a prin
 notes and raw figures are absurd, with absurd full-year actuals for the year after the latest vintage before CUTOFF, a later vintage
 with planted texts, figures, groups, window start and an excluded year, a later guide with every field TMO's guides carry for every guided
 year and the cutoff's year, and a later dividend (from TMO 2010-2013 in TMO's own encoding, with planted sales and cloud readings
-on the vintage and its full-year actuals); AXP: a print
+on the vintage and its full-year actuals; from TMO 2014-2017 also a planted reading of the later themes on the vintage and a later dollar
+range with no stated growth for every guided year); AXP: a print
 whose revenues, billed business, provisions, expenses, margins, EPS, notes, outlook words and raw figures are absurd, with absurd full-year
 actuals for the year after the latest vintage (or Q4 print) before CUTOFF that restate every earlier year, a later vintage with planted
 texts, figures, groups, exchange, kind, window start and an excluded year, a later EPS range, EPS growth range and withdrawal for every
@@ -2459,6 +2461,7 @@ try:
         v.update(business_line="PLANTED", normalization="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED",
                  prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED",
                  sales_note="PLANTED", cloud_note="PLANTED",           # (TMO 2010-2013) the vintages' sales and cloud readings
+                 theme_note="PLANTED",                                 # (TMO 2014-2017) the later themes' reading of the 10-Ks
                  prev_fy_sales_growth=-60.0, prev_fy_organic_growth=-60.0, prev_fy_organic_note="PLANTED", dividend_annual=9.99,
                  dividend_note="PLANTED", ocf_b=99.0, capex_b=99.0, fcf_b=99.0, fcf_label="PLANTED", cash_return_text="PLANTED",
                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", pe_window_start="2099-01-01", fy_label="FY99",
@@ -2468,6 +2471,9 @@ try:
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),  # (TMO 2014-2017)
+                                "source": last["source"], "doc": "PLANTED",   # a dollar range with no stated growth, read on the last year
+                                **{k: v for k, v in GUIDE_PLANT.items() if k != "rev_growth"}, "rev_guide_usd_b": [0.03, 0.04]})
         f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff]   # the generic plant's dividend, in TMO's encoding (a
         f["dividends"].append({"published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(), # rate from 2012, TMO 2010-2013)
                                "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED"})

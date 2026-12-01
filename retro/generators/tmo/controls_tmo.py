@@ -10,6 +10,8 @@ figures refuses; here each print's revenues are raised 10% with every derived fi
 EPS are raised, each vintage's last-year EPS and revenue are raised, each guide's revenue growth range is raised by 5 points and its
 adjusted EPS range (text only: no field) by $0.10, and (TMO 2010-2013) each dividend rate by $0.05 a quarter; a print whose release
 states organic growth keeps it as stated. For 2010-2013: --from 2009-12-19 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31.
+For 2014-2017 (a guide in dollars with no stated growth is raised by $0.5B): --from 2013-12-19 --to 2017-12-31 --start 2014-01-01
+--end 2017-12-31.
 """
 import argparse
 import contextlib
@@ -52,7 +54,8 @@ def build_all(f):
 def bump_print(p):
     r = p["raw"]
     r["rev_m"] = round(r["rev_m"] * 1.1, 6)
-    r["growth_pct"] = round(r["growth_pct"] + 10, 6)
+    if r["growth_pct"] is not None:   # (TMO 2014-2017) a release that states no total growth leaves it None
+        r["growth_pct"] = round(r["growth_pct"] + 10, 6)
     m, m0 = round(r["oi_m"] / r["rev_m"] * 100, 2), round(r["oi_prior_m"] / r["rev_prior_m"] * 100, 2)
     t, t0 = round(r["pti_m"] / r["rev_m"] * 100, 2), round(r["pti_prior_m"] / r["rev_prior_m"] * 100, 2)
     p.update(sales_b=round(r["rev_m"] / 1000, 4), sales_pct=round((r["rev_m"] / r["rev_prior_m"] - 1) * 100 + 0.0, 1), opm=m,
@@ -82,8 +85,8 @@ for i, v in enumerate(facts0["history_vintages"]):
 for i, g in enumerate(facts0["guides"]):
     if not inside(g):
         continue
-    for fld, step in (("rev_growth", 5), ("eps_adj", 0.10)):
-        if fld in g:
+    for fld, step in (("rev_growth", 5), ("eps_adj", 0.10), ("rev_guide_usd_b", 0.5)):
+        if fld in g and (fld != "rev_guide_usd_b" or "rev_growth" not in g):   # (TMO 2014-2017) a dollar range with no stated growth
             cs.append((f"FY{g['fy']} {fld} of {g['published']} ({g['doc']}), +{step:g}", g["published"],
                        lambda f, i=i, fld=fld, step=step: f["guides"][i].update({fld: [x + step for x in f["guides"][i][fld]]})))
 for i, d in enumerate(facts0["dividends"]):      # (TMO 2010-2013) each dividend rate, +$0.05 a quarter
