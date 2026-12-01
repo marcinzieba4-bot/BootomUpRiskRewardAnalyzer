@@ -46,6 +46,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 HON          # the HON series (Honeywell International Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 WM           # the WM series (Waste Management, Inc., WMI then WM) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 MMM          # the MMM series (3M Company) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 TMO          # the TMO series (Thermo Fisher Scientific Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 AXP          # the AXP series (American Express Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 WFC          # the WFC series (Wells Fargo & Company) in staging/retrospective
     python3 retro/tools/firewall.py 2010-01-01 CHTR         # the CHTR gate, and from 2019-02-01 its models (retro/README.md, "CHTR 2008-2009" to "CHTR 2018-2021")
@@ -234,7 +235,10 @@ a later dividend declared in its own 8-K, then (MMM 2014-2017) a planted reading
 and local-currency point for every guided year, then (MMM 2018-2021) planted EV and CRYPTO readings, a planted restatement of the year
 before on the full-year actuals, and a later withdrawal and next-quarter local-currency range for every guided year, then (MMM
 2022-2026) planted GENAI and GLP1 readings and a planted excluded year on the vintage, a planted print basis, a later adjusted-basis EPS
-note and sales bound for every guided year and a later distribution; AXP: a print
+note and sales bound for every guided year and a later distribution; TMO: a print whose revenues, organic growth, margins, EPS,
+notes and raw figures are absurd, with absurd full-year actuals for the year after the latest vintage before CUTOFF, a later vintage
+with planted texts, figures, groups, window start and an excluded year, a later guide with every field TMO's guides carry for every guided
+year and the cutoff's year, and a later dividend; AXP: a print
 whose revenues, billed business, provisions, expenses, margins, EPS, notes, outlook words and raw figures are absurd, with absurd full-year
 actuals for the year after the latest vintage (or Q4 print) before CUTOFF that restate every earlier year, a later vintage with planted
 texts, figures, groups, exchange, kind, window start and an excluded year, a later EPS range, EPS growth range and withdrawal for every
@@ -293,6 +297,7 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "HON": "staging/retrospective/HON",
           "WM": "staging/retrospective/WM",
           "MMM": "staging/retrospective/MMM",
+          "TMO": "staging/retrospective/TMO",
           "PYPL": "staging/retrospective/PYPL",
           "NFLX": "staging/retrospective/NFLX",
           "META": "staging/retrospective/META",
@@ -615,6 +620,11 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      diluted_shares_m=1.0, note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
                      raw=dict(rev_m=4, rev_prior_m=10, oi_m=-2, oi_prior_m=5, eps_q=0.01, eps_q_prior=9.99, oi_gaap_m=-2, eps_gaap=0.01,
                               dil_sh_m=1.0, lc_pct=-60.0, price_pct=-60.0)),
+         "TMO": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                     organic_pct=-60.0, opm=-50.0, opm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9,
+                     diluted_shares_m=1.0, note="PLANTED", organic_note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
+                     raw=dict(rev_m=4, rev_prior_m=10, oi_m=-2, oi_prior_m=5, pti_m=-2, pti_prior_m=5, eps_q=0.01, eps_q_prior=9.99,
+                              dil_sh_m=1.0, growth_pct=-60.0, fx_pct=0.0, acq_pct=0.0)),
          "NFLX": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
                       sales_pct=-60.0, seq_pct=-60.0, subs_m=0.01, subs_pct=-60.0, churn_pct=99.0, churn_bp=999.0, sac_usd=999.0,
                       sac_pct=999.0, gross_margin=1.0, gross_margin_bp=-999.0, op_margin=-50.0, op_margin_bp=-999.0, eps_q=0.01,
@@ -685,6 +695,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                            op_margin_note="PLANTED", op_margin_bound="PLANTED", eps_words="PLANTED", acq_guide=[-50, -40],
                            q_sales_note="PLANTED", rev_words="PLANTED"),
                "AXP": dict(kind="eps_range", eps_lo=0.1, eps_hi=0.2, note="PLANTED"),
+               "TMO": dict(rev_growth=[-50, -40], rev_guide_usd_b=[0.01, 0.02], rev_basis="PLANTED", eps_adj=[0.01, 0.02],
+                           adj_note="PLANTED", adj_only_quote="PLANTED", quote="PLANTED"),
                "CAT": dict(rev_guide_usd_b=[0.1, 0.2], rev_guide_pct=[-50, -40], rev_growth_base_b=0.01, rev_growth_base_note="PLANTED",
                            eps_growth=[-99, -98], eps_growth_base=0.01, eps_growth_base_note="PLANTED", eps_guide_note="PLANTED",
                            rev_words="PLANTED", note="PLANTED"),
@@ -2348,6 +2360,28 @@ try:
                                 "rev_bound": "PLANTED"})
         f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "yahoo_ratio": [999, 100],
                                                   "published": later, "source": last["source"], "kind": "PLANTED", "note": "PLANTED"})
+    if TICKER == "TMO":    # absurd full-year actuals on the planted print for the year after the latest vintage before CUTOFF, a later
+                           # vintage whose every text and figure the models quote is planted, and a later guide for every guided year and the
+                           # cutoff's year with only the fields TMO's guides carry (TMO 2008-2009)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        last["fy_actual"] = {"fy": max(int(y) for y in v0["eps_normalized"]) + 1, "fy_label": "FY99", "eps_normalized": 0.01,
+                             "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "op_margin": -50.0, "pretax_margin": -50.0,
+                             "pretax_margin_note": "PLANTED", "tax_rate": 0.99, "tax_note": "PLANTED", "sales_growth": -60.0,
+                             "organic_growth": -60.0, "organic_note": "PLANTED", "normalization_note": "PLANTED", "rows": ["PLANTED"]}
+        v.update(business_line="PLANTED", normalization="PLANTED", prev_fy_op_margin=-50.0, prev_fy_op_margin_note="PLANTED",
+                 prev_fy_pretax_margin=-50.0, prev_fy_pretax_margin_note="PLANTED", tax_rate=0.99, tax_note="PLANTED",
+                 prev_fy_sales_growth=-60.0, prev_fy_organic_growth=-60.0, prev_fy_organic_note="PLANTED", dividend_annual=9.99,
+                 dividend_note="PLANTED", ocf_b=99.0, capex_b=99.0, fcf_b=99.0, fcf_label="PLANTED", cash_return_text="PLANTED",
+                 groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", pe_window_start="2099-01-01", fy_label="FY99",
+                 eps_first_excluded={"2098": "PLANTED"},
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+        f["guides"] = [g for g in f["guides"] if g["published"] < cutoff or "eps_adj" in g]   # the generic plant's GAAP EPS guide
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
+                                "source": last["source"], "doc": "PLANTED", **GUIDE_PLANT})
+        f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff]   # the generic plant's dividend: TMO's builder refuses any
+        f["dividends"].append({"published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(), "source": last["source"],
+                               "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "LMT":    # absurd full-year actuals on the planted print, for the year after the latest vintage before CUTOFF, and a later
                            # vintage whose every text and figure the models quote is planted (LMT 2008-2009)
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])

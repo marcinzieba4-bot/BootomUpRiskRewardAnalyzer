@@ -2945,6 +2945,30 @@
     "first_seen": "2021-08-05",
     "approx": true,
     "note": "the brand name of Moderna's COVID-19 vaccine (MRNA); first in the Moderna filings downloaded for \"MRNA\" (2018-11 to 2021-12): the Q2 2021 release, 8-K 0001193125-21-236922, accepted 2021-08-05 06:42 ET (before the open); other issuers' filings not searched; no model of any ticker contains it"
+   },
+   {
+    "term": "Unity Lab Services",
+    "first_seen": "2012-02-01",
+    "approx": true,
+    "note": "Thermo Fisher's laboratory services brand (TMO 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 97745, first page of 102 hits): the 8-K 0000097745-12-000006 filed 2012-02-01; not read beyond the search result; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Brammer Bio",
+    "first_seen": "2019-04-24",
+    "approx": true,
+    "note": "the viral vector manufacturer Thermo Fisher acquired (TMO 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 97745): the 8-K 0000097745-19-000012 filed 2019-04-24; not read beyond the search result; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Orbitrap Exploris",
+    "first_seen": "2020-01-30",
+    "approx": true,
+    "note": "a Thermo Fisher mass spectrometer line (TMO 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 97745): the 8-K 0000097745-20-000005 filed 2020-01-30; not read beyond the search result; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "CorEvitas",
+    "first_seen": "2023-07-26",
+    "approx": true,
+    "note": "the real-world evidence business Thermo Fisher acquired (TMO 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 97745): the 8-K 0000097745-23-000054 filed 2023-07-26; not read beyond the search result; no model of any ticker contains the word"
    }
   ]
  }

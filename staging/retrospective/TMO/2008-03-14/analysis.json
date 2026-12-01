@@ -1,0 +1,230 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TMO",
+ "company": "Thermo Fisher Scientific Inc.",
+ "as_of": "2008-03-14",
+ "price_date": "2008-03-14",
+ "price": 53.3,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); life-science tools signals with Thermo Fisher's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We enable our customers to make the world healthier, cleaner and safer by providing analytical instruments, equipment, reagents and consumables, software and services for research, manufacturing, analysis, discovery and diagnostics.' The capital spending risk factor: 'Demand for most of our products depends on capital spending policies of our customers and on government funding policies.' 'Many factors, including public policy spending priorities, available resources and product and economic cycles, have a significant effect on the capital spending policies of these entities.' (the word 'cyclical' does not occur in this 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'We enable our customers to make the world healthier, cleaner and safer by providing analytical instruments, equipment, reagents and consumables, software and services for research, manufacturing, analysis, discovery and diagnostics.' The capital spending risk factor: 'Demand for most of our products depends on capital spending policies of our customers and on government funding policies.' 'Many factors, including public policy spending priorities, available resources and product and economic cycles, have a significant effect on the capital spending policies of these entities.' (the word 'cyclical' does not occur in this 10-K). durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.44x; +51% to EPP floor; model-vs-market gap +1.22; conservative 2yr -14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.44,
+  "ratio_b_fmt": "0.44x",
+  "epp": 35.2,
+  "epp_gap_pct": 51.4,
+  "epp_adj": -0.1,
+  "proxy_composite": 3.35,
+  "sca": 0.0,
+  "adj_composite": 3.25,
+  "market_composite": 2.03,
+  "adj_gap": 1.22,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": -14.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.81,
+    "pe": 17.1,
+    "price": 14,
+    "desc": "EPS -32.2%/yr (worst year FY00-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.61,
+    "pe": 26.3,
+    "price": 42,
+    "desc": "EPS -4.3%/yr (FY08 revenue guide + margin + buyback); P/E at its 8.2-yr median"
+   },
+   "BULL": {
+    "eps": 2.89,
+    "pe": 49.6,
+    "price": 143,
+    "desc": "EPS +28.2%/yr (FY00-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.64,
+    "pe": 65.9,
+    "price": 438,
+    "desc": "EPS +94.3%/yr (best 2-yr run FY00-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.44,
+   "epp_gap_pct": 51.4,
+   "adj_gap": 1.22,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 51.4,
+   "adj_gap": 1.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.78,
+   "epp_gap_pct": 51.4,
+   "adj_gap": 0.88,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -14.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 51.4,
+   "adj_gap": 1.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 51.4,
+   "adj_gap": 1.2,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.44,
+   "epp_gap_pct": 51.4,
+   "adj_gap": 1.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.44,
+   "epp_gap_pct": 31.7,
+   "adj_gap": 1.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.44,
+   "epp_gap_pct": 51.4,
+   "adj_gap": 1.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -14.1,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR"
+ ],
+ "summary": "TMO (retrospective, 2008-03-14) ◉ BUY — Ratio B 0.44x (73.7% downside to Bear $14 / +168.3% upside to Bull $143) | Adj composite 3.25 vs market 2.03: gap +1.22 [UNDERVALUED] | +51% above the EPP floor $35 (20x FY08E $1.76) | Conservative 2-yr case: -14.1% total (-7.1%/yr) | At 30.3x FY08E the 15% hurdle price $70 sits between the BASE and BULL cases; organic revenues +6.0% and EPS +562.5% (GAAP, continuing) in Q4 2007, forward revenues +8-9% (FY08 revenue guide); no theme in the registry is live for a life-science tools company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "TF10",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-29 12:58 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774508000043/0000097745-08-000043.txt",
+   "supports": "history vintage FY2007"
+  },
+  {
+   "id": "TF5",
+   "published": "2003-03-10",
+   "filed": "accepted 2003-03-07 17:10 ET, after the close: counts from 2003-03-10",
+   "title": "Thermo Electron Corporation FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774503000034/0000097745-03-000034.txt",
+   "supports": "the FY1998 diluted EPS from continuing operations; rule T: 1998-2002 revenues and operating income (Item 6), the 2000-2001 pre-tax margin, 2001's revenue change excluding acquisitions, divestitures and currency translation; 2000 diluted shares"
+  },
+  {
+   "id": "TF6",
+   "published": "2004-03-03",
+   "filed": "accepted 2004-03-02 17:06 ET, after the close: counts from 2004-03-03",
+   "title": "Thermo Electron Corporation FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774504000036/0000097745-04-000036.txt",
+   "supports": "the FY1999 diluted EPS from continuing operations and its listed items; rule T: 1999-2003 revenues and operating income (Item 6), the 2001-2002 pre-tax margin, 2002's revenue change excluding acquisitions, divestitures and currency translation; 2001 diluted shares"
+  },
+  {
+   "id": "TF7",
+   "published": "2005-03-16",
+   "filed": "accepted 2005-03-16 14:41 ET, during the session",
+   "title": "Thermo Electron Corporation FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774505000045/0000097745-05-000045.txt",
+   "supports": "the FY2000 diluted EPS and revenues; rule T: 2000-2004 revenues and operating income (Item 6), the 2002-2003 pre-tax margin, 2003's revenue change excluding acquisitions, divestitures and currency translation; 2002 diluted shares"
+  },
+  {
+   "id": "TF8",
+   "published": "2006-03-02",
+   "filed": "accepted 2006-03-02 14:07 ET, during the session",
+   "title": "Thermo Electron Corporation FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774506000048/0000097745-06-000048.txt",
+   "supports": "the FY2001 diluted EPS, revenues and listed items; rule T: 2001-2005 revenues and operating income (Item 6), the 2003-2004 pre-tax margin, 2004's revenue change excluding acquisitions, divestitures and currency translation; 2003 diluted shares"
+  },
+  {
+   "id": "TF9",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:41 ET, after the close: counts from 2007-03-02",
+   "title": "Thermo Fisher Scientific Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774507000053/0000097745-07-000053.txt",
+   "supports": "history vintage FY2006; rule T: 2002-2006 revenues and operating income (Item 6), the 2004-2006 pre-tax margin, 2005's and 2006's revenue change excluding acquisitions, divestitures and currency translation"
+  },
+  {
+   "id": "TF16",
+   "published": "2008-02-06",
+   "filed": "accepted 2008-02-06 07:56 ET, before the open",
+   "title": "Thermo Fisher Scientific Q4 2007 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774508000018/0000097745-08-000018.txt",
+   "supports": "the Q4 2007 print: the statement of income, the revenue growth and its currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF15",
+   "published": "2007-10-25",
+   "filed": "accepted 2007-10-25 08:08 ET, before the open",
+   "title": "Thermo Fisher Scientific Q3 2007 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774507000217/0000097745-07-000217.txt",
+   "supports": "the Q3 2007 print: the statement of income, the revenue growth and its currency and acquisition components, the outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-03-14",
+   "title": "Yahoo Finance daily prices, Thermo Fisher Scientific Inc. common stock (NYSE: TMO) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TMO/history",
+   "supports": "close $53.30 as traded on AS_OF (Yahoo's close x1: no split factor after 1996), 52-week range, realized vol, beta, the 8.2-yr P/E distribution from 2000-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}
