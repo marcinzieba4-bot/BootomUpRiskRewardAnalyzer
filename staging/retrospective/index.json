@@ -662221,7 +662221,20 @@
    "cons_return_2yr": 20705.0,
    "path": "staging/retrospective/MRNA/2022-02-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.1,
+    "tr_1y": -8.0,
+    "tr_2y": -36.3,
+    "tr_3y": -78.0,
+    "excess_6m": -2.6,
+    "excess_1y": 0.0,
+    "excess_2y": -55.2,
+    "excess_3y": -118.3,
+    "avg_m12_m24": -26.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662240,7 +662253,20 @@
    "cons_return_2yr": 22972.1,
    "path": "staging/retrospective/MRNA/2022-03-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.5,
+    "tr_1y": 4.9,
+    "tr_2y": -29.6,
+    "tr_3y": -77.7,
+    "excess_6m": 10.1,
+    "excess_1y": 10.0,
+    "excess_2y": -51.2,
+    "excess_3y": -115.9,
+    "avg_m12_m24": -18.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662259,7 +662285,20 @@
    "cons_return_2yr": 22681.6,
    "path": "staging/retrospective/MRNA/2022-03-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.0,
+    "tr_1y": 0.1,
+    "tr_2y": -19.0,
+    "tr_3y": -75.6,
+    "excess_6m": 5.5,
+    "excess_1y": 6.7,
+    "excess_2y": -43.8,
+    "excess_3y": -112.7,
+    "avg_m12_m24": -20.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662278,7 +662317,20 @@
    "cons_return_2yr": 17495.8,
    "path": "staging/retrospective/MRNA/2022-03-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -23.0,
+    "tr_1y": -16.2,
+    "tr_2y": -41.7,
+    "tr_3y": -81.1,
+    "excess_6m": -10.5,
+    "excess_1y": -5.3,
+    "excess_2y": -60.1,
+    "excess_3y": -111.5,
+    "avg_m12_m24": -39.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662297,7 +662349,20 @@
    "cons_return_2yr": 18875.5,
    "path": "staging/retrospective/MRNA/2022-03-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -25.5,
+    "tr_1y": -9.1,
+    "tr_2y": -33.5,
+    "tr_3y": -79.6,
+    "excess_6m": -7.5,
+    "excess_1y": 2.1,
+    "excess_2y": -51.2,
+    "excess_3y": -111.2,
+    "avg_m12_m24": -34.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662316,7 +662381,20 @@
    "cons_return_2yr": 15182.0,
    "path": "staging/retrospective/MRNA/2022-04-01",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -33.0,
+    "tr_1y": -13.0,
+    "tr_2y": -40.2,
+    "tr_3y": -84.6,
+    "excess_6m": -12.6,
+    "excess_1y": -4.8,
+    "excess_2y": -58.4,
+    "excess_3y": -113.0,
+    "avg_m12_m24": -39.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662335,7 +662413,20 @@
    "cons_return_2yr": 16678.4,
    "path": "staging/retrospective/MRNA/2022-04-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -25.8,
+    "tr_1y": -1.6,
+    "tr_2y": -34.7,
+    "tr_3y": -84.7,
+    "excess_6m": -7.6,
+    "excess_1y": 5.5,
+    "excess_2y": -53.5,
+    "excess_3y": -100.2,
+    "avg_m12_m24": -33.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662354,7 +662445,20 @@
    "cons_return_2yr": 16207.0,
    "path": "staging/retrospective/MRNA/2022-04-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.0,
+    "tr_1y": -5.1,
+    "tr_2y": -36.5,
+    "tr_3y": -83.8,
+    "excess_6m": -1.4,
+    "excess_1y": -0.8,
+    "excess_2y": -56.2,
+    "excess_3y": -111.6,
+    "avg_m12_m24": -36.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662373,7 +662477,20 @@
    "cons_return_2yr": 19129.3,
    "path": "staging/retrospective/MRNA/2022-04-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -8.6,
+    "tr_1y": 0.4,
+    "tr_2y": -25.6,
+    "tr_3y": -81.7,
+    "excess_6m": 2.8,
+    "excess_1y": 2.1,
+    "excess_2y": -46.0,
+    "excess_3y": -110.2,
+    "avg_m12_m24": -25.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662392,7 +662509,20 @@
    "cons_return_2yr": 19977.7,
    "path": "staging/retrospective/MRNA/2022-04-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.3,
+    "tr_1y": -1.1,
+    "tr_2y": -17.0,
+    "tr_3y": -79.3,
+    "excess_6m": 17.1,
+    "excess_1y": -3.7,
+    "excess_2y": -44.0,
+    "excess_3y": -118.8,
+    "avg_m12_m24": -22.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662411,7 +662541,20 @@
    "cons_return_2yr": 1057.5,
    "path": "staging/retrospective/MRNA/2022-05-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.5,
+    "tr_1y": -3.5,
+    "tr_2y": -12.0,
+    "tr_3y": -80.4,
+    "excess_6m": 19.8,
+    "excess_1y": -4.8,
+    "excess_2y": -38.7,
+    "excess_3y": -121.5,
+    "avg_m12_m24": -26.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662430,7 +662573,20 @@
    "cons_return_2yr": 1092.0,
    "path": "staging/retrospective/MRNA/2022-05-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.1,
+    "tr_1y": -6.2,
+    "tr_2y": -8.9,
+    "tr_3y": -81.5,
+    "excess_6m": 24.1,
+    "excess_1y": -10.3,
+    "excess_2y": -41.8,
+    "excess_3y": -132.7,
+    "avg_m12_m24": -24.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662449,7 +662605,20 @@
    "cons_return_2yr": 1106.5,
    "path": "staging/retrospective/MRNA/2022-05-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 33.3,
+    "tr_1y": -7.3,
+    "tr_2y": 3.5,
+    "tr_3y": -79.5,
+    "excess_6m": 30.8,
+    "excess_1y": -16.4,
+    "excess_2y": -35.9,
+    "excess_3y": -136.8,
+    "avg_m12_m24": -23.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662468,7 +662637,20 @@
    "cons_return_2yr": 1013.3,
    "path": "staging/retrospective/MRNA/2022-05-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.5,
+    "tr_1y": -14.5,
+    "tr_2y": 12.8,
+    "tr_3y": -81.9,
+    "excess_6m": 21.8,
+    "excess_1y": -17.2,
+    "excess_2y": -17.8,
+    "excess_3y": -129.1,
+    "avg_m12_m24": -29.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662487,7 +662669,20 @@
    "cons_return_2yr": 1098.6,
    "path": "staging/retrospective/MRNA/2022-06-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 33.0,
+    "tr_1y": -4.8,
+    "tr_2y": 7.8,
+    "tr_3y": -79.7,
+    "excess_6m": 33.1,
+    "excess_1y": -10.6,
+    "excess_2y": -24.0,
+    "excess_3y": -129.9,
+    "avg_m12_m24": -23.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662506,7 +662701,20 @@
    "cons_return_2yr": 1193.2,
    "path": "staging/retrospective/MRNA/2022-06-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.5,
+    "tr_1y": -3.0,
+    "tr_2y": 16.9,
+    "tr_3y": -78.2,
+    "excess_6m": 37.8,
+    "excess_1y": -15.0,
+    "excess_2y": -23.9,
+    "excess_3y": -138.2,
+    "avg_m12_m24": -17.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662525,7 +662733,20 @@
    "cons_return_2yr": 1184.0,
    "path": "staging/retrospective/MRNA/2022-06-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 51.0,
+    "tr_1y": 0.5,
+    "tr_2y": 7.7,
+    "tr_3y": -80.0,
+    "excess_6m": 45.3,
+    "excess_1y": -21.4,
+    "excess_2y": -45.0,
+    "excess_3y": -148.5,
+    "avg_m12_m24": -17.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662544,7 +662765,20 @@
    "cons_return_2yr": 1039.4,
    "path": "staging/retrospective/MRNA/2022-06-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.0,
+    "tr_1y": -17.9,
+    "tr_2y": -5.0,
+    "tr_3y": -81.4,
+    "excess_6m": 39.0,
+    "excess_1y": -30.6,
+    "excess_2y": -47.6,
+    "excess_3y": -142.2,
+    "avg_m12_m24": -26.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662563,7 +662797,20 @@
    "cons_return_2yr": 996.3,
    "path": "staging/retrospective/MRNA/2022-07-01",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.8,
+    "tr_1y": -19.0,
+    "tr_2y": -22.7,
+    "tr_3y": -80.9,
+    "excess_6m": 18.6,
+    "excess_1y": -37.0,
+    "excess_2y": -69.2,
+    "excess_3y": -148.3,
+    "avg_m12_m24": -29.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662582,7 +662829,20 @@
    "cons_return_2yr": 832.8,
    "path": "staging/retrospective/MRNA/2022-07-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.3,
+    "tr_1y": -32.5,
+    "tr_2y": -33.9,
+    "tr_3y": -81.5,
+    "excess_6m": 1.6,
+    "excess_1y": -47.1,
+    "excess_2y": -80.2,
+    "excess_3y": -146.4,
+    "avg_m12_m24": -40.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662601,7 +662861,20 @@
    "cons_return_2yr": 884.9,
    "path": "staging/retrospective/MRNA/2022-07-15",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.0,
+    "tr_1y": -27.3,
+    "tr_2y": -27.2,
+    "tr_3y": -81.1,
+    "excess_6m": 10.7,
+    "excess_1y": -45.6,
+    "excess_2y": -76.5,
+    "excess_3y": -148.0,
+    "avg_m12_m24": -36.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662620,7 +662893,20 @@
    "cons_return_2yr": 905.3,
    "path": "staging/retrospective/MRNA/2022-07-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.6,
+    "tr_1y": -22.7,
+    "tr_2y": -25.1,
+    "tr_3y": -80.0,
+    "excess_6m": 17.6,
+    "excess_1y": -38.8,
+    "excess_2y": -68.9,
+    "excess_3y": -144.3,
+    "avg_m12_m24": -35.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662639,7 +662925,20 @@
    "cons_return_2yr": 901.8,
    "path": "staging/retrospective/MRNA/2022-07-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.4,
+    "tr_1y": -27.7,
+    "tr_2y": -25.5,
+    "tr_3y": -80.1,
+    "excess_6m": 16.1,
+    "excess_1y": -40.2,
+    "excess_2y": -61.0,
+    "excess_3y": -139.3,
+    "avg_m12_m24": -35.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662658,7 +662957,20 @@
    "cons_return_2yr": 0.3,
    "path": "staging/retrospective/MRNA/2022-08-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.8,
+    "tr_1y": -44.3,
+    "tr_2y": -55.4,
+    "tr_3y": -85.8,
+    "excess_6m": -11.2,
+    "excess_1y": -53.7,
+    "excess_2y": -87.3,
+    "excess_3y": -143.1,
+    "avg_m12_m24": -45.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662677,7 +662989,20 @@
    "cons_return_2yr": 13.7,
    "path": "staging/retrospective/MRNA/2022-08-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.1,
+    "tr_1y": -40.7,
+    "tr_2y": -52.5,
+    "tr_3y": -85.0,
+    "excess_6m": 2.6,
+    "excess_1y": -46.6,
+    "excess_2y": -80.5,
+    "excess_3y": -140.3,
+    "avg_m12_m24": -38.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662696,7 +663021,20 @@
    "cons_return_2yr": 33.3,
    "path": "staging/retrospective/MRNA/2022-08-19",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.0,
+    "tr_1y": -30.4,
+    "tr_2y": -38.4,
+    "tr_3y": -80.9,
+    "excess_6m": 16.8,
+    "excess_1y": -35.4,
+    "excess_2y": -74.2,
+    "excess_3y": -137.3,
+    "avg_m12_m24": -28.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662715,7 +663053,20 @@
    "cons_return_2yr": 42.4,
    "path": "staging/retrospective/MRNA/2022-08-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.9,
+    "tr_1y": -18.1,
+    "tr_2y": -40.3,
+    "tr_3y": -81.9,
+    "excess_6m": 3.2,
+    "excess_1y": -28.3,
+    "excess_2y": -81.9,
+    "excess_3y": -146.2,
+    "avg_m12_m24": -23.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662734,7 +663085,20 @@
    "cons_return_2yr": 40.5,
    "path": "staging/retrospective/MRNA/2022-09-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.5,
+    "tr_1y": -18.8,
+    "tr_2y": -44.1,
+    "tr_3y": -82.5,
+    "excess_6m": -2.8,
+    "excess_1y": -35.5,
+    "excess_2y": -91.3,
+    "excess_3y": -151.0,
+    "avg_m12_m24": -25.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662753,7 +663117,20 @@
    "cons_return_2yr": 36.8,
    "path": "staging/retrospective/MRNA/2022-09-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.5,
+    "tr_1y": -24.3,
+    "tr_2y": -46.2,
+    "tr_3y": -82.8,
+    "excess_6m": -0.6,
+    "excess_1y": -35.5,
+    "excess_2y": -83.8,
+    "excess_3y": -147.8,
+    "avg_m12_m24": -27.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662772,7 +663149,20 @@
    "cons_return_2yr": 41.4,
    "path": "staging/retrospective/MRNA/2022-09-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.2,
+    "tr_1y": -16.8,
+    "tr_2y": -49.8,
+    "tr_3y": -82.0,
+    "excess_6m": 7.0,
+    "excess_1y": -33.5,
+    "excess_2y": -98.8,
+    "excess_3y": -158.1,
+    "avg_m12_m24": -25.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662791,7 +663181,20 @@
    "cons_return_2yr": 57.5,
    "path": "staging/retrospective/MRNA/2022-09-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.9,
+    "tr_1y": -19.1,
+    "tr_2y": -48.1,
+    "tr_3y": -79.1,
+    "excess_6m": 13.1,
+    "excess_1y": -37.9,
+    "excess_2y": -106.6,
+    "excess_3y": -165.0,
+    "avg_m12_m24": -17.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662810,7 +663213,20 @@
    "cons_return_2yr": 37.2,
    "path": "staging/retrospective/MRNA/2022-09-30",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.7,
+    "tr_1y": -12.7,
+    "tr_2y": -43.5,
+    "tr_3y": -78.2,
+    "excess_6m": 10.7,
+    "excess_1y": -34.2,
+    "excess_2y": -107.9,
+    "excess_3y": -170.5,
+    "avg_m12_m24": -14.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662829,7 +663245,20 @@
    "cons_return_2yr": 36.0,
    "path": "staging/retrospective/MRNA/2022-10-07",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.6,
+    "tr_1y": -12.9,
+    "tr_2y": -50.8,
+    "tr_3y": -77.1,
+    "excess_6m": 18.9,
+    "excess_1y": -33.1,
+    "excess_2y": -111.0,
+    "excess_3y": -167.2,
+    "avg_m12_m24": -16.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662848,7 +663277,20 @@
    "cons_return_2yr": 21.1,
    "path": "staging/retrospective/MRNA/2022-10-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.2,
+    "tr_1y": -26.6,
+    "tr_2y": -56.9,
+    "tr_3y": -80.4,
+    "excess_6m": 1.0,
+    "excess_1y": -49.1,
+    "excess_2y": -124.1,
+    "excess_3y": -171.4,
+    "avg_m12_m24": -26.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662867,7 +663309,20 @@
    "cons_return_2yr": 26.4,
    "path": "staging/retrospective/MRNA/2022-10-21",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.8,
+    "tr_1y": -37.3,
+    "tr_2y": -58.1,
+    "tr_3y": -78.6,
+    "excess_6m": -1.2,
+    "excess_1y": -51.6,
+    "excess_2y": -117.6,
+    "excess_3y": -163.5,
+    "avg_m12_m24": -23.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662886,7 +663341,20 @@
    "cons_return_2yr": 7.5,
    "path": "staging/retrospective/MRNA/2022-10-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -12.0,
+    "tr_1y": -52.4,
+    "tr_2y": -63.7,
+    "tr_3y": -83.2,
+    "excess_6m": -19.7,
+    "excess_1y": -59.6,
+    "excess_2y": -116.5,
+    "excess_3y": -165.2,
+    "avg_m12_m24": -35.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662905,7 +663373,20 @@
    "cons_return_2yr": -5.9,
    "path": "staging/retrospective/MRNA/2022-11-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -15.2,
+    "tr_1y": -51.1,
+    "tr_2y": -66.2,
+    "tr_3y": -85.0,
+    "excess_6m": -23.7,
+    "excess_1y": -68.3,
+    "excess_2y": -121.2,
+    "excess_3y": -169.9,
+    "avg_m12_m24": -38.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662924,7 +663405,20 @@
    "cons_return_2yr": -12.9,
    "path": "staging/retrospective/MRNA/2022-11-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -25.0,
+    "tr_1y": -59.1,
+    "tr_2y": -75.0,
+    "tr_3y": -84.6,
+    "excess_6m": -29.2,
+    "excess_1y": -71.3,
+    "excess_2y": -128.7,
+    "excess_3y": -161.2,
+    "avg_m12_m24": -43.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -662943,7 +663437,20 @@
    "cons_return_2yr": -17.9,
    "path": "staging/retrospective/MRNA/2022-11-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -31.0,
+    "tr_1y": -57.9,
+    "tr_2y": -78.2,
+    "tr_3y": -86.3,
+    "excess_6m": -37.7,
+    "excess_1y": -73.4,
+    "excess_2y": -130.2,
+    "excess_3y": -158.2,
+    "avg_m12_m24": -46.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -662962,7 +663469,20 @@
    "cons_return_2yr": -15.5,
    "path": "staging/retrospective/MRNA/2022-11-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -28.3,
+    "tr_1y": -55.5,
+    "tr_2y": -75.2,
+    "tr_3y": -86.0,
+    "excess_6m": -32.2,
+    "excess_1y": -70.3,
+    "excess_2y": -127.1,
+    "excess_3y": -158.9,
+    "avg_m12_m24": -45.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -662981,7 +663501,20 @@
    "cons_return_2yr": -18.3,
    "path": "staging/retrospective/MRNA/2022-12-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -28.4,
+    "tr_1y": -56.2,
+    "tr_2y": -75.7,
+    "tr_3y": -86.8,
+    "excess_6m": -34.4,
+    "excess_1y": -70.6,
+    "excess_2y": -127.4,
+    "excess_3y": -159.4,
+    "avg_m12_m24": -47.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663000,7 +663533,20 @@
    "cons_return_2yr": -16.0,
    "path": "staging/retrospective/MRNA/2022-12-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -30.5,
+    "tr_1y": -54.7,
+    "tr_2y": -74.3,
+    "tr_3y": -84.1,
+    "excess_6m": -40.6,
+    "excess_1y": -73.4,
+    "excess_2y": -131.4,
+    "excess_3y": -163.0,
+    "avg_m12_m24": -46.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663019,7 +663565,20 @@
    "cons_return_2yr": -22.9,
    "path": "staging/retrospective/MRNA/2022-12-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -33.4,
+    "tr_1y": -55.5,
+    "tr_2y": -78.4,
+    "tr_3y": -84.5,
+    "excess_6m": -48.9,
+    "excess_1y": -79.7,
+    "excess_2y": -139.7,
+    "excess_3y": -166.6,
+    "avg_m12_m24": -51.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663038,7 +663597,20 @@
    "cons_return_2yr": -25.1,
    "path": "staging/retrospective/MRNA/2022-12-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -40.5,
+    "tr_1y": -52.3,
+    "tr_2y": -80.1,
+    "tr_3y": -83.8,
+    "excess_6m": -54.4,
+    "excess_1y": -77.8,
+    "excess_2y": -139.0,
+    "excess_3y": -168.9,
+    "avg_m12_m24": -53.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663057,7 +663629,20 @@
    "cons_return_2yr": -0.4,
    "path": "staging/retrospective/MRNA/2022-12-30",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -32.4,
+    "tr_1y": -44.6,
+    "tr_2y": -78.1,
+    "tr_3y": -83.1,
+    "excess_6m": -49.1,
+    "excess_1y": -70.7,
+    "excess_2y": -135.5,
+    "excess_3y": -168.2,
+    "avg_m12_m24": -49.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663076,7 +663661,20 @@
    "cons_return_2yr": -0.8,
    "path": "staging/retrospective/MRNA/2023-01-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -34.4,
+    "tr_1y": -38.4,
+    "tr_2y": -76.4,
+    "tr_3y": -80.2,
+    "excess_6m": -48.5,
+    "excess_1y": -60.7,
+    "excess_2y": -133.3,
+    "excess_3y": -163.9,
+    "avg_m12_m24": -49.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663095,7 +663693,20 @@
    "cons_return_2yr": -7.8,
    "path": "staging/retrospective/MRNA/2023-01-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -34.1,
+    "tr_1y": -44.8,
+    "tr_2y": -81.7,
+    "tr_3y": -79.4,
+    "excess_6m": -47.7,
+    "excess_1y": -66.1,
+    "excess_2y": -131.0,
+    "excess_3y": -158.7,
+    "avg_m12_m24": -53.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663114,7 +663725,20 @@
    "cons_return_2yr": -8.8,
    "path": "staging/retrospective/MRNA/2023-01-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -35.7,
+    "tr_1y": -48.6,
+    "tr_2y": -82.4,
+    "tr_3y": -77.8,
+    "excess_6m": -50.7,
+    "excess_1y": -72.1,
+    "excess_2y": -136.9,
+    "excess_3y": -154.3,
+    "avg_m12_m24": -54.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663133,7 +663757,20 @@
    "cons_return_2yr": -6.6,
    "path": "staging/retrospective/MRNA/2023-01-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -37.4,
+    "tr_1y": -46.2,
+    "tr_2y": -78.0,
+    "tr_3y": -76.0,
+    "excess_6m": -49.7,
+    "excess_1y": -68.0,
+    "excess_2y": -129.1,
+    "excess_3y": -152.6,
+    "avg_m12_m24": -54.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663152,7 +663789,20 @@
    "cons_return_2yr": 2.1,
    "path": "staging/retrospective/MRNA/2023-02-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -36.5,
+    "tr_1y": -43.7,
+    "tr_2y": -78.9,
+    "tr_3y": -75.6,
+    "excess_6m": -46.1,
+    "excess_1y": -65.2,
+    "excess_2y": -127.2,
+    "excess_3y": -147.9,
+    "avg_m12_m24": -50.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -663171,7 +663821,20 @@
    "cons_return_2yr": 4.5,
    "path": "staging/retrospective/MRNA/2023-02-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -40.8,
+    "tr_1y": -48.4,
+    "tr_2y": -81.2,
+    "tr_3y": -75.2,
+    "excess_6m": -50.8,
+    "excess_1y": -72.8,
+    "excess_2y": -132.8,
+    "excess_3y": -150.0,
+    "avg_m12_m24": -50.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -663190,7 +663853,20 @@
    "cons_return_2yr": 6.2,
    "path": "staging/retrospective/MRNA/2023-02-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -36.2,
+    "tr_1y": -47.0,
+    "tr_2y": -80.2,
+    "tr_3y": -73.6,
+    "excess_6m": -44.1,
+    "excess_1y": -71.2,
+    "excess_2y": -133.3,
+    "excess_3y": -146.5,
+    "avg_m12_m24": -49.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -663209,7 +663885,20 @@
    "cons_return_2yr": 1.1,
    "path": "staging/retrospective/MRNA/2023-02-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.1,
+    "tr_1y": -30.7,
+    "tr_2y": -75.7,
+    "tr_3y": -63.7,
+    "excess_6m": -30.1,
+    "excess_1y": -60.5,
+    "excess_2y": -129.8,
+    "excess_3y": -142.4,
+    "avg_m12_m24": -40.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663228,7 +663917,20 @@
    "cons_return_2yr": -1.6,
    "path": "staging/retrospective/MRNA/2023-03-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -21.4,
+    "tr_1y": -33.6,
+    "tr_2y": -78.9,
+    "tr_3y": -65.2,
+    "excess_6m": -33.8,
+    "excess_1y": -62.1,
+    "excess_2y": -126.7,
+    "excess_3y": -138.7,
+    "avg_m12_m24": -43.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663247,7 +663949,20 @@
    "cons_return_2yr": 1.8,
    "path": "staging/retrospective/MRNA/2023-03-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -22.2,
+    "tr_1y": -25.5,
+    "tr_2y": -74.0,
+    "tr_3y": -60.2,
+    "excess_6m": -38.4,
+    "excess_1y": -59.8,
+    "excess_2y": -122.8,
+    "excess_3y": -141.2,
+    "avg_m12_m24": -42.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663266,7 +663981,20 @@
    "cons_return_2yr": -6.1,
    "path": "staging/retrospective/MRNA/2023-03-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -23.6,
+    "tr_1y": -30.8,
+    "tr_2y": -76.9,
+    "tr_3y": -64.1,
+    "excess_6m": -38.1,
+    "excess_1y": -63.2,
+    "excess_2y": -125.4,
+    "excess_3y": -141.0,
+    "avg_m12_m24": -47.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663285,7 +664013,20 @@
    "cons_return_2yr": -6.7,
    "path": "staging/retrospective/MRNA/2023-03-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -33.7,
+    "tr_1y": -30.1,
+    "tr_2y": -77.4,
+    "tr_3y": -66.0,
+    "excess_6m": -43.3,
+    "excess_1y": -63.5,
+    "excess_2y": -125.9,
+    "excess_3y": -136.4,
+    "avg_m12_m24": -48.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663304,7 +664045,20 @@
    "cons_return_2yr": -8.3,
    "path": "staging/retrospective/MRNA/2023-03-31",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -32.7,
+    "tr_1y": -30.6,
+    "tr_2y": -79.7,
+    "tr_3y": -68.6,
+    "excess_6m": -38.0,
+    "excess_1y": -60.0,
+    "excess_2y": -118.9,
+    "excess_3y": -128.2,
+    "avg_m12_m24": -50.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663323,7 +664077,20 @@
    "cons_return_2yr": -11.0,
    "path": "staging/retrospective/MRNA/2023-04-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -34.4,
+    "tr_1y": -35.0,
+    "tr_2y": -84.1,
+    "tr_3y": -69.2,
+    "excess_6m": -40.1,
+    "excess_1y": -63.3,
+    "excess_2y": -111.0,
+    "excess_3y": -135.4,
+    "avg_m12_m24": -52.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663342,7 +664109,20 @@
    "cons_return_2yr": -10.4,
    "path": "staging/retrospective/MRNA/2023-04-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -37.4,
+    "tr_1y": -33.1,
+    "tr_2y": -82.9,
+    "tr_3y": -66.4,
+    "excess_6m": -42.8,
+    "excess_1y": -58.6,
+    "excess_2y": -117.0,
+    "excess_3y": -139.9,
+    "avg_m12_m24": -53.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663361,7 +664141,20 @@
    "cons_return_2yr": -0.0,
    "path": "staging/retrospective/MRNA/2023-04-21",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -42.9,
+    "tr_1y": -28.0,
+    "tr_2y": -82.2,
+    "tr_3y": -61.5,
+    "excess_6m": -45.9,
+    "excess_1y": -49.8,
+    "excess_2y": -110.2,
+    "excess_3y": -137.5,
+    "avg_m12_m24": -49.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663380,7 +664173,20 @@
    "cons_return_2yr": 6.0,
    "path": "staging/retrospective/MRNA/2023-04-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -45.9,
+    "tr_1y": -18.8,
+    "tr_2y": -79.3,
+    "tr_3y": -64.5,
+    "excess_6m": -45.4,
+    "excess_1y": -42.6,
+    "excess_2y": -115.1,
+    "excess_3y": -140.7,
+    "avg_m12_m24": -47.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663399,7 +664205,20 @@
    "cons_return_2yr": 2.8,
    "path": "staging/retrospective/MRNA/2023-05-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -43.4,
+    "tr_1y": -8.8,
+    "tr_2y": -79.7,
+    "tr_3y": -65.9,
+    "excess_6m": -49.6,
+    "excess_1y": -34.3,
+    "excess_2y": -119.6,
+    "excess_3y": -146.5,
+    "avg_m12_m24": -50.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663418,7 +664237,20 @@
    "cons_return_2yr": 8.9,
    "path": "staging/retrospective/MRNA/2023-05-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -45.8,
+    "tr_1y": -9.3,
+    "tr_2y": -80.1,
+    "tr_3y": -58.8,
+    "excess_6m": -53.7,
+    "excess_1y": -37.4,
+    "excess_2y": -125.1,
+    "excess_3y": -143.3,
+    "avg_m12_m24": -48.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663437,7 +664269,20 @@
    "cons_return_2yr": 11.6,
    "path": "staging/retrospective/MRNA/2023-05-19",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -39.4,
+    "tr_1y": 5.3,
+    "tr_2y": -79.1,
+    "tr_3y": -63.8,
+    "excess_6m": -47.9,
+    "excess_1y": -22.8,
+    "excess_2y": -124.5,
+    "excess_3y": -144.1,
+    "avg_m12_m24": -49.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663456,7 +664301,20 @@
    "cons_return_2yr": 11.6,
    "path": "staging/retrospective/MRNA/2023-05-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -37.8,
+    "tr_1y": 32.0,
+    "tr_2y": -79.2,
+    "tr_3y": -62.7,
+    "excess_6m": -47.0,
+    "excess_1y": 4.3,
+    "excess_2y": -120.4,
+    "excess_3y": -146.5,
+    "avg_m12_m24": -51.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663475,7 +664333,20 @@
    "cons_return_2yr": 7.9,
    "path": "staging/retrospective/MRNA/2023-06-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -38.8,
+    "tr_1y": 9.2,
+    "tr_2y": -79.3,
+    "tr_3y": -65.0,
+    "excess_6m": -46.9,
+    "excess_1y": -15.6,
+    "excess_2y": -121.0,
+    "excess_3y": -147.5,
+    "avg_m12_m24": -54.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663494,7 +664365,20 @@
    "cons_return_2yr": 14.3,
    "path": "staging/retrospective/MRNA/2023-06-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -34.8,
+    "tr_1y": 22.5,
+    "tr_2y": -77.2,
+    "tr_3y": -61.3,
+    "excess_6m": -42.6,
+    "excess_1y": -3.3,
+    "excess_2y": -119.9,
+    "excess_3y": -137.7,
+    "avg_m12_m24": -53.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663513,7 +664397,20 @@
    "cons_return_2yr": 9.4,
    "path": "staging/retrospective/MRNA/2023-06-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -33.2,
+    "tr_1y": 8.8,
+    "tr_2y": -79.8,
+    "tr_3y": -57.0,
+    "excess_6m": -40.8,
+    "excess_1y": -15.9,
+    "excess_2y": -119.7,
+    "excess_3y": -132.2,
+    "avg_m12_m24": -57.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663532,7 +664429,20 @@
    "cons_return_2yr": 18.9,
    "path": "staging/retrospective/MRNA/2023-06-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.9,
+    "tr_1y": 12.6,
+    "tr_2y": -78.3,
+    "tr_3y": -48.5,
+    "excess_6m": -30.1,
+    "excess_1y": -14.7,
+    "excess_2y": -120.1,
+    "excess_3y": -122.8,
+    "avg_m12_m24": -55.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663551,7 +664461,20 @@
    "cons_return_2yr": 15.9,
    "path": "staging/retrospective/MRNA/2023-06-30",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -18.1,
+    "tr_1y": -2.3,
+    "tr_2y": -77.3,
+    "tr_3y": -42.4,
+    "excess_6m": -26.2,
+    "excess_1y": -26.6,
+    "excess_2y": -119.8,
+    "excess_3y": -115.7,
+    "avg_m12_m24": -58.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663570,7 +664493,20 @@
    "cons_return_2yr": 18.5,
    "path": "staging/retrospective/MRNA/2023-07-07",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.5,
+    "tr_1y": -0.5,
+    "tr_2y": -74.8,
+    "tr_3y": -32.9,
+    "excess_6m": -14.0,
+    "excess_1y": -28.5,
+    "excess_2y": -119.6,
+    "excess_3y": -108.3,
+    "avg_m12_m24": -58.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663589,7 +664525,20 @@
    "cons_return_2yr": 16.1,
    "path": "staging/retrospective/MRNA/2023-07-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -12.7,
+    "tr_1y": 0.1,
+    "tr_2y": -72.9,
+    "tr_3y": -44.4,
+    "excess_6m": -19.6,
+    "excess_1y": -26.1,
+    "excess_2y": -115.1,
+    "excess_3y": -116.6,
+    "avg_m12_m24": -60.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663608,7 +664557,20 @@
    "cons_return_2yr": 11.4,
    "path": "staging/retrospective/MRNA/2023-07-21",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -21.1,
+    "tr_1y": -4.2,
+    "tr_2y": -75.5,
+    "tr_3y": -52.8,
+    "excess_6m": -28.6,
+    "excess_1y": -27.1,
+    "excess_2y": -117.7,
+    "excess_3y": -123.1,
+    "avg_m12_m24": -63.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663627,7 +664589,20 @@
    "cons_return_2yr": 18.7,
    "path": "staging/retrospective/MRNA/2023-07-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -14.2,
+    "tr_1y": 2.9,
+    "tr_2y": -71.4,
+    "tr_3y": -53.0,
+    "excess_6m": -21.6,
+    "excess_1y": -17.7,
+    "excess_2y": -113.9,
+    "excess_3y": -119.8,
+    "avg_m12_m24": -62.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663646,7 +664621,20 @@
    "cons_return_2yr": 30.2,
    "path": "staging/retrospective/MRNA/2023-08-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.9,
+    "tr_1y": -20.0,
+    "tr_2y": -74.5,
+    "tr_3y": -47.3,
+    "excess_6m": -21.3,
+    "excess_1y": -40.8,
+    "excess_2y": -118.8,
+    "excess_3y": -124.8,
+    "avg_m12_m24": -60.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663665,7 +664653,20 @@
    "cons_return_2yr": 38.8,
    "path": "staging/retrospective/MRNA/2023-08-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.9,
+    "tr_1y": -16.3,
+    "tr_2y": -74.9,
+    "tr_3y": -40.3,
+    "excess_6m": -27.1,
+    "excess_1y": -37.5,
+    "excess_2y": -120.7,
+    "excess_3y": -118.1,
+    "avg_m12_m24": -59.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663684,7 +664685,20 @@
    "cons_return_2yr": 38.6,
    "path": "staging/retrospective/MRNA/2023-08-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.0,
+    "tr_1y": -14.5,
+    "tr_2y": -72.4,
+    "tr_3y": -38.0,
+    "excess_6m": -28.3,
+    "excess_1y": -43.1,
+    "excess_2y": -122.9,
+    "excess_3y": -118.8,
+    "avg_m12_m24": -60.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663703,7 +664717,20 @@
    "cons_return_2yr": 25.8,
    "path": "staging/retrospective/MRNA/2023-08-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.8,
+    "tr_1y": -26.3,
+    "tr_2y": -77.4,
+    "tr_3y": 41.9,
+    "excess_6m": -30.0,
+    "excess_1y": -55.7,
+    "excess_2y": -126.6,
+    "excess_3y": -37.1,
+    "avg_m12_m24": -65.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663722,7 +664749,20 @@
    "cons_return_2yr": 25.1,
    "path": "staging/retrospective/MRNA/2023-09-01",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -15.5,
+    "tr_1y": -31.2,
+    "tr_2y": -78.6,
+    "tr_3y": 37.1,
+    "excess_6m": -30.0,
+    "excess_1y": -57.7,
+    "excess_2y": -124.7,
+    "excess_3y": -36.6,
+    "avg_m12_m24": -66.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663741,7 +664781,20 @@
    "cons_return_2yr": 30.8,
    "path": "staging/retrospective/MRNA/2023-09-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -4.3,
+    "tr_1y": -32.3,
+    "tr_2y": -76.9,
+    "tr_3y": 30.4,
+    "excess_6m": -19.9,
+    "excess_1y": -55.1,
+    "excess_2y": -125.7,
+    "excess_3y": -46.4,
+    "avg_m12_m24": -65.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663760,7 +664813,20 @@
    "cons_return_2yr": 22.9,
    "path": "staging/retrospective/MRNA/2023-09-15",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.4,
+    "tr_1y": -40.4,
+    "tr_2y": -79.2,
+    "tr_3y": 25.5,
+    "excess_6m": -25.2,
+    "excess_1y": -68.4,
+    "excess_2y": -131.0,
+    "excess_3y": -49.9,
+    "avg_m12_m24": -68.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663779,7 +664845,20 @@
    "cons_return_2yr": 40.9,
    "path": "staging/retrospective/MRNA/2023-09-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.4,
+    "tr_1y": -34.3,
+    "tr_2y": -73.4,
+    "tr_3y": 82.6,
+    "excess_6m": -16.5,
+    "excess_1y": -68.0,
+    "excess_2y": -131.7,
+    "excess_3y": -2.2,
+    "avg_m12_m24": -64.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663798,7 +664877,20 @@
    "cons_return_2yr": 36.4,
    "path": "staging/retrospective/MRNA/2023-09-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.2,
+    "tr_1y": -36.3,
+    "tr_2y": -75.5,
+    "tr_3y": 97.0,
+    "excess_6m": -20.0,
+    "excess_1y": -71.7,
+    "excess_2y": -134.1,
+    "excess_3y": 13.1,
+    "avg_m12_m24": -66.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663817,7 +664909,20 @@
    "cons_return_2yr": 35.6,
    "path": "staging/retrospective/MRNA/2023-10-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.0,
+    "tr_1y": -42.0,
+    "tr_2y": -73.5,
+    "tr_3y": 80.5,
+    "excess_6m": -22.5,
+    "excess_1y": -77.1,
+    "excess_2y": -133.2,
+    "excess_3y": -6.0,
+    "avg_m12_m24": -67.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663836,7 +664941,20 @@
    "cons_return_2yr": 43.3,
    "path": "staging/retrospective/MRNA/2023-10-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.0,
+    "tr_1y": -40.7,
+    "tr_2y": -72.8,
+    "tr_3y": 120.0,
+    "excess_6m": -12.2,
+    "excess_1y": -76.6,
+    "excess_2y": -129.8,
+    "excess_3y": 34.6,
+    "avg_m12_m24": -66.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663855,7 +664973,20 @@
    "cons_return_2yr": 75.2,
    "path": "staging/retrospective/MRNA/2023-10-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.1,
+    "tr_1y": -32.7,
+    "tr_2y": -66.1,
+    "tr_3y": 201.1,
+    "excess_6m": 7.7,
+    "excess_1y": -73.2,
+    "excess_2y": -128.9,
+    "excess_3y": 113.3,
+    "avg_m12_m24": -59.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663874,7 +665005,20 @@
    "cons_return_2yr": 95.9,
    "path": "staging/retrospective/MRNA/2023-10-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 50.1,
+    "tr_1y": -26.2,
+    "tr_2y": -62.9,
+    "tr_3y": 189.2,
+    "excess_6m": 25.5,
+    "excess_1y": -68.9,
+    "excess_2y": -133.3,
+    "excess_3y": 96.5,
+    "avg_m12_m24": -55.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663893,7 +665037,20 @@
    "cons_return_2yr": 81.7,
    "path": "staging/retrospective/MRNA/2023-11-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 61.2,
+    "tr_1y": -29.5,
+    "tr_2y": -67.9,
+    "tr_3y": 194.6,
+    "excess_6m": 42.8,
+    "excess_1y": -62.5,
+    "excess_2y": -128.4,
+    "excess_3y": 116.1,
+    "avg_m12_m24": -59.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663912,7 +665069,20 @@
    "cons_return_2yr": 101.1,
    "path": "staging/retrospective/MRNA/2023-11-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 67.5,
+    "tr_1y": -33.1,
+    "tr_2y": -64.7,
+    "tr_3y": 258.1,
+    "excess_6m": 48.5,
+    "excess_1y": -70.5,
+    "excess_2y": -122.5,
+    "excess_3y": 182.9,
+    "avg_m12_m24": -55.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663931,7 +665101,20 @@
    "cons_return_2yr": 84.2,
    "path": "staging/retrospective/MRNA/2023-11-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 73.9,
+    "tr_1y": -51.8,
+    "tr_2y": -67.6,
+    "tr_3y": 170.5,
+    "excess_6m": 55.6,
+    "excess_1y": -83.3,
+    "excess_2y": -118.4,
+    "excess_3y": 103.2,
+    "avg_m12_m24": -59.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663950,7 +665133,20 @@
    "cons_return_2yr": 79.4,
    "path": "staging/retrospective/MRNA/2023-11-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 112.2,
+    "tr_1y": -47.6,
+    "tr_2y": -69.2,
+    "tr_3y": 189.6,
+    "excess_6m": 95.1,
+    "excess_1y": -80.0,
+    "excess_2y": -119.3,
+    "excess_3y": 126.9,
+    "avg_m12_m24": -61.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663969,7 +665165,18 @@
    "cons_return_2yr": 76.4,
    "path": "staging/retrospective/MRNA/2023-12-01",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 78.6,
+    "tr_1y": -46.1,
+    "tr_2y": -69.7,
+    "excess_6m": 62.9,
+    "excess_1y": -78.8,
+    "excess_2y": -121.0,
+    "avg_m12_m24": -62.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -663988,7 +665195,18 @@
    "cons_return_2yr": 75.3,
    "path": "staging/retrospective/MRNA/2023-12-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 88.0,
+    "tr_1y": -44.7,
+    "tr_2y": -65.2,
+    "excess_6m": 71.2,
+    "excess_1y": -78.3,
+    "excess_2y": -116.8,
+    "avg_m12_m24": -62.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664007,7 +665225,18 @@
    "cons_return_2yr": 63.7,
    "path": "staging/retrospective/MRNA/2023-12-15",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 62.8,
+    "tr_1y": -51.4,
+    "tr_2y": -65.2,
+    "excess_6m": 46.8,
+    "excess_1y": -81.2,
+    "excess_2y": -112.9,
+    "avg_m12_m24": -65.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664026,7 +665255,18 @@
    "cons_return_2yr": 48.4,
    "path": "staging/retrospective/MRNA/2023-12-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.6,
+    "tr_1y": -58.5,
+    "tr_2y": -63.2,
+    "excess_6m": 24.9,
+    "excess_1y": -84.8,
+    "excess_2y": -110.8,
+    "avg_m12_m24": -69.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664045,7 +665285,18 @@
    "cons_return_2yr": 41.6,
    "path": "staging/retrospective/MRNA/2023-12-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.4,
+    "tr_1y": -59.6,
+    "tr_2y": -68.7,
+    "excess_6m": 4.2,
+    "excess_1y": -86.3,
+    "excess_2y": -116.4,
+    "avg_m12_m24": -70.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664064,7 +665315,18 @@
    "cons_return_2yr": 26.7,
    "path": "staging/retrospective/MRNA/2024-01-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.5,
+    "tr_1y": -62.0,
+    "tr_2y": -71.0,
+    "excess_6m": -12.8,
+    "excess_1y": -90.1,
+    "excess_2y": -121.1,
+    "avg_m12_m24": -73.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664083,7 +665345,18 @@
    "cons_return_2yr": 32.9,
    "path": "staging/retrospective/MRNA/2024-01-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.6,
+    "tr_1y": -60.1,
+    "tr_2y": -68.1,
+    "excess_6m": -3.5,
+    "excess_1y": -83.4,
+    "excess_2y": -116.9,
+    "avg_m12_m24": -72.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664102,7 +665375,18 @@
    "cons_return_2yr": 41.3,
    "path": "staging/retrospective/MRNA/2024-01-19",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.5,
+    "tr_1y": -65.8,
+    "tr_2y": -58.0,
+    "excess_6m": 7.0,
+    "excess_1y": -91.2,
+    "excess_2y": -104.4,
+    "avg_m12_m24": -70.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664121,7 +665405,18 @@
    "cons_return_2yr": 38.3,
    "path": "staging/retrospective/MRNA/2024-01-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.9,
+    "tr_1y": -59.3,
+    "tr_2y": -52.9,
+    "excess_6m": 7.6,
+    "excess_1y": -85.5,
+    "excess_2y": -97.9,
+    "avg_m12_m24": -71.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664140,7 +665435,18 @@
    "cons_return_2yr": 44.5,
    "path": "staging/retrospective/MRNA/2024-02-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.2,
+    "tr_1y": -59.6,
+    "tr_2y": -56.4,
+    "excess_6m": -19.7,
+    "excess_1y": -82.7,
+    "excess_2y": -99.9,
+    "avg_m12_m24": -70.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664159,7 +665465,18 @@
    "cons_return_2yr": 61.1,
    "path": "staging/retrospective/MRNA/2024-02-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.8,
+    "tr_1y": -62.7,
+    "tr_2y": -52.0,
+    "excess_6m": -9.8,
+    "excess_1y": -84.0,
+    "excess_2y": -93.3,
+    "avg_m12_m24": -66.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664178,7 +665495,18 @@
    "cons_return_2yr": 59.4,
    "path": "staging/retrospective/MRNA/2024-02-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.7,
+    "tr_1y": -62.7,
+    "tr_2y": -52.2,
+    "excess_6m": -13.4,
+    "excess_1y": -86.1,
+    "excess_2y": -91.6,
+    "avg_m12_m24": -66.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664197,7 +665525,18 @@
    "cons_return_2yr": 46.0,
    "path": "staging/retrospective/MRNA/2024-02-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -14.5,
+    "tr_1y": -63.2,
+    "tr_2y": -47.9,
+    "excess_6m": -25.9,
+    "excess_1y": -82.7,
+    "excess_2y": -85.1,
+    "avg_m12_m24": -69.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664216,7 +665555,18 @@
    "cons_return_2yr": 48.2,
    "path": "staging/retrospective/MRNA/2024-03-01",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -18.6,
+    "tr_1y": -67.4,
+    "tr_2y": -43.6,
+    "excess_6m": -29.1,
+    "excess_1y": -84.7,
+    "excess_2y": -80.2,
+    "avg_m12_m24": -68.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664235,7 +665585,18 @@
    "cons_return_2yr": 36.7,
    "path": "staging/retrospective/MRNA/2024-03-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -29.3,
+    "tr_1y": -65.4,
+    "tr_2y": -49.0,
+    "excess_6m": -35.5,
+    "excess_1y": -79.4,
+    "excess_2y": -83.2,
+    "avg_m12_m24": -70.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664254,7 +665615,18 @@
    "cons_return_2yr": 35.6,
    "path": "staging/retrospective/MRNA/2024-03-15",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -34.3,
+    "tr_1y": -66.7,
+    "tr_2y": -49.4,
+    "excess_6m": -44.8,
+    "excess_1y": -78.1,
+    "excess_2y": -81.8,
+    "avg_m12_m24": -70.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664273,7 +665645,18 @@
    "cons_return_2yr": 33.6,
    "path": "staging/retrospective/MRNA/2024-03-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -37.7,
+    "tr_1y": -69.0,
+    "tr_2y": -51.3,
+    "excess_6m": -47.4,
+    "excess_1y": -78.6,
+    "excess_2y": -78.5,
+    "avg_m12_m24": -70.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664292,7 +665675,18 @@
    "cons_return_2yr": 32.2,
    "path": "staging/retrospective/MRNA/2024-03-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -38.3,
+    "tr_1y": -70.8,
+    "tr_2y": -53.5,
+    "excess_6m": -48.2,
+    "excess_1y": -78.4,
+    "excess_2y": -77.5,
+    "avg_m12_m24": -70.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664311,7 +665705,18 @@
    "cons_return_2yr": 36.9,
    "path": "staging/retrospective/MRNA/2024-04-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -41.5,
+    "tr_1y": -75.6,
+    "tr_2y": -52.2,
+    "excess_6m": -52.7,
+    "excess_1y": -74.4,
+    "excess_2y": -81.5,
+    "avg_m12_m24": -68.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664330,7 +665735,18 @@
    "cons_return_2yr": 34.0,
    "path": "staging/retrospective/MRNA/2024-04-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -44.6,
+    "tr_1y": -75.1,
+    "tr_2y": -51.5,
+    "excess_6m": -58.7,
+    "excess_1y": -81.0,
+    "excess_2y": -87.4,
+    "avg_m12_m24": -69.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664349,7 +665765,18 @@
    "cons_return_2yr": 38.9,
    "path": "staging/retrospective/MRNA/2024-04-19",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -46.7,
+    "tr_1y": -75.6,
+    "tr_2y": -47.0,
+    "excess_6m": -65.4,
+    "excess_1y": -83.4,
+    "excess_2y": -93.4,
+    "avg_m12_m24": -67.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664368,7 +665795,18 @@
    "cons_return_2yr": 30.4,
    "path": "staging/retrospective/MRNA/2024-04-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -50.8,
+    "tr_1y": -74.8,
+    "tr_2y": -53.0,
+    "excess_6m": -65.4,
+    "excess_1y": -84.5,
+    "excess_2y": -96.3,
+    "avg_m12_m24": -68.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664387,7 +665825,18 @@
    "cons_return_2yr": 12.7,
    "path": "staging/retrospective/MRNA/2024-05-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -56.3,
+    "tr_1y": -77.9,
+    "tr_2y": -63.7,
+    "excess_6m": -68.7,
+    "excess_1y": -90.2,
+    "excess_2y": -107.5,
+    "avg_m12_m24": -72.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664406,7 +665855,18 @@
    "cons_return_2yr": 20.1,
    "path": "staging/retrospective/MRNA/2024-05-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -60.1,
+    "tr_1y": -79.3,
+    "tr_2y": -53.7,
+    "excess_6m": -75.6,
+    "excess_1y": -89.1,
+    "excess_2y": -98.1,
+    "avg_m12_m24": -70.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664425,7 +665885,18 @@
    "cons_return_2yr": 6.0,
    "path": "staging/retrospective/MRNA/2024-05-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -72.3,
+    "tr_1y": -81.3,
+    "tr_2y": -63.1,
+    "excess_6m": -83.6,
+    "excess_1y": -94.9,
+    "excess_2y": -105.5,
+    "avg_m12_m24": -73.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664444,7 +665915,18 @@
    "cons_return_2yr": -15.5,
    "path": "staging/retrospective/MRNA/2024-05-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -75.3,
+    "tr_1y": -84.2,
+    "tr_2y": -71.9,
+    "excess_6m": -88.5,
+    "excess_1y": -95.0,
+    "excess_2y": -115.4,
+    "avg_m12_m24": -78.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664463,7 +665945,18 @@
    "cons_return_2yr": -1.2,
    "path": "staging/retrospective/MRNA/2024-05-31",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -69.8,
+    "tr_1y": -81.4,
+    "tr_2y": -66.9,
+    "excess_6m": -84.7,
+    "excess_1y": -94.5,
+    "excess_2y": -113.1,
+    "avg_m12_m24": -74.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664482,7 +665975,18 @@
    "cons_return_2yr": -6.7,
    "path": "staging/retrospective/MRNA/2024-06-07",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -70.6,
+    "tr_1y": -81.8,
+    "tr_2y": -68.6,
+    "excess_6m": -85.0,
+    "excess_1y": -95.4,
+    "excess_2y": -109.4,
+    "avg_m12_m24": -76.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664501,7 +666005,18 @@
    "cons_return_2yr": 0.6,
    "path": "staging/retrospective/MRNA/2024-06-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -70.1,
+    "tr_1y": -81.0,
+    "tr_2y": -64.4,
+    "excess_6m": -82.1,
+    "excess_1y": -92.3,
+    "excess_2y": -103.7,
+    "avg_m12_m24": -73.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664520,7 +666035,18 @@
    "cons_return_2yr": 5.6,
    "path": "staging/retrospective/MRNA/2024-06-21",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -70.5,
+    "tr_1y": -80.6,
+    "tr_2y": -52.1,
+    "excess_6m": -79.7,
+    "excess_1y": -91.0,
+    "excess_2y": -91.9,
+    "avg_m12_m24": -72.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664539,7 +666065,18 @@
    "cons_return_2yr": 18.6,
    "path": "staging/retrospective/MRNA/2024-06-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -66.2,
+    "tr_1y": -77.1,
+    "tr_2y": -43.4,
+    "excess_6m": -76.2,
+    "excess_1y": -91.4,
+    "excess_2y": -80.0,
+    "avg_m12_m24": -68.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664558,7 +666095,18 @@
    "cons_return_2yr": 19.0,
    "path": "staging/retrospective/MRNA/2024-07-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -64.4,
+    "tr_1y": -74.2,
+    "tr_2y": -32.6,
+    "excess_6m": -71.7,
+    "excess_1y": -88.3,
+    "excess_2y": -69.5,
+    "avg_m12_m24": -67.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664577,7 +666125,18 @@
    "cons_return_2yr": 16.0,
    "path": "staging/retrospective/MRNA/2024-07-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -65.2,
+    "tr_1y": -72.3,
+    "tr_2y": -43.8,
+    "excess_6m": -69.5,
+    "excess_1y": -84.9,
+    "excess_2y": -81.2,
+    "avg_m12_m24": -67.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664596,7 +666155,18 @@
    "cons_return_2yr": 16.3,
    "path": "staging/retrospective/MRNA/2024-07-19",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -71.9,
+    "tr_1y": -74.2,
+    "tr_2y": -49.0,
+    "excess_6m": -81.4,
+    "excess_1y": -89.8,
+    "excess_2y": -87.0,
+    "avg_m12_m24": -66.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664615,7 +666185,18 @@
    "cons_return_2yr": 15.3,
    "path": "staging/retrospective/MRNA/2024-07-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -66.1,
+    "tr_1y": -72.0,
+    "tr_2y": -55.7,
+    "excess_6m": -78.4,
+    "excess_1y": -90.4,
+    "excess_2y": -94.1,
+    "avg_m12_m24": -66.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664634,7 +666215,18 @@
    "cons_return_2yr": 62.7,
    "path": "staging/retrospective/MRNA/2024-08-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -54.5,
+    "tr_1y": -68.1,
+    "tr_2y": -36.7,
+    "excess_6m": -68.1,
+    "excess_1y": -86.1,
+    "excess_2y": -79.6,
+    "avg_m12_m24": -52.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664653,7 +666245,18 @@
    "cons_return_2yr": 65.8,
    "path": "staging/retrospective/MRNA/2024-08-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -61.6,
+    "tr_1y": -69.2,
+    "tr_2y": -30.3,
+    "excess_6m": -75.0,
+    "excess_1y": -90.1,
+    "excess_2y": -78.2,
+    "avg_m12_m24": -50.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664672,7 +666275,18 @@
    "cons_return_2yr": 62.2,
    "path": "staging/retrospective/MRNA/2024-08-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -62.0,
+    "tr_1y": -67.7,
+    "tr_2y": -27.1,
+    "excess_6m": -72.7,
+    "excess_1y": -85.1,
+    "excess_2y": -69.8,
+    "avg_m12_m24": -51.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664691,7 +666305,18 @@
    "cons_return_2yr": 70.8,
    "path": "staging/retrospective/MRNA/2024-08-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -56.9,
+    "tr_1y": -67.1,
+    "tr_2y": 76.0,
+    "excess_6m": -64.3,
+    "excess_1y": -83.2,
+    "excess_2y": 37.2,
+    "avg_m12_m24": -46.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -664710,7 +666335,18 @@
    "cons_return_2yr": 82.0,
    "path": "staging/retrospective/MRNA/2024-08-30",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -60.0,
+    "tr_1y": -68.9,
+    "tr_2y": 78.3,
+    "excess_6m": -66.1,
+    "excess_1y": -84.6,
+    "excess_2y": 39.2,
+    "avg_m12_m24": -39.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -664729,7 +666365,18 @@
    "cons_return_2yr": 93.2,
    "path": "staging/retrospective/MRNA/2024-09-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -52.9,
+    "tr_1y": -65.5,
+    "tr_2y": 99.7,
+    "excess_6m": -59.6,
+    "excess_1y": -86.6,
+    "excess_2y": 54.4,
+    "avg_m12_m24": -32.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -664748,7 +666395,18 @@
    "cons_return_2yr": 106.3,
    "path": "staging/retrospective/MRNA/2024-09-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -49.8,
+    "tr_1y": -65.6,
+    "tr_2y": 110.9,
+    "excess_6m": -48.5,
+    "excess_1y": -83.8,
+    "excess_2y": 72.2,
+    "avg_m12_m24": -25.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -664767,7 +666425,18 @@
    "cons_return_2yr": 114.4,
    "path": "staging/retrospective/MRNA/2024-09-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -50.6,
+    "tr_1y": -61.6,
+    "tr_2y": 134.5,
+    "excess_6m": -50.5,
+    "excess_1y": -79.7,
+    "excess_2y": 97.8,
+    "avg_m12_m24": -18.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -664786,7 +666455,18 @@
    "cons_return_2yr": 114.2,
    "path": "staging/retrospective/MRNA/2024-09-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -51.1,
+    "tr_1y": -62.8,
+    "tr_2y": 202.5,
+    "excess_6m": -51.0,
+    "excess_1y": -79.8,
+    "excess_2y": 164.9,
+    "avg_m12_m24": -13.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MRNA",
@@ -664805,7 +666485,18 @@
    "cons_return_2yr": 134.0,
    "path": "staging/retrospective/MRNA/2024-10-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -58.3,
+    "tr_1y": -52.7,
+    "tr_2y": 215.6,
+    "excess_6m": -47.1,
+    "excess_1y": -70.7,
+    "excess_2y": 178.7,
+    "avg_m12_m24": -0.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664824,7 +666515,18 @@
    "cons_return_2yr": 107.1,
    "path": "staging/retrospective/MRNA/2024-10-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -55.1,
+    "tr_1y": -54.0,
+    "tr_2y": 286.0,
+    "excess_6m": -47.8,
+    "excess_1y": -67.9,
+    "excess_2y": 249.1,
+    "avg_m12_m24": 8.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664843,7 +666545,18 @@
    "cons_return_2yr": 123.1,
    "path": "staging/retrospective/MRNA/2024-10-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -54.3,
+    "tr_1y": -51.9,
+    "tr_2y": 303.0,
+    "excess_6m": -45.0,
+    "excess_1y": -66.8,
+    "excess_2y": 269.9,
+    "avg_m12_m24": 24.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664862,7 +666575,18 @@
    "cons_return_2yr": 127.4,
    "path": "staging/retrospective/MRNA/2024-10-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -48.7,
+    "tr_1y": -49.6,
+    "tr_2y": 276.9,
+    "excess_6m": -44.5,
+    "excess_1y": -67.8,
+    "excess_2y": 243.1,
+    "avg_m12_m24": 34.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664881,7 +666605,18 @@
    "cons_return_2yr": 121.0,
    "path": "staging/retrospective/MRNA/2024-11-01",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -50.5,
+    "tr_1y": -50.3,
+    "tr_2y": 305.9,
+    "excess_6m": -49.0,
+    "excess_1y": -71.0,
+    "excess_2y": 270.9,
+    "avg_m12_m24": 37.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664900,7 +666635,18 @@
    "cons_return_2yr": 157.8,
    "path": "staging/retrospective/MRNA/2024-11-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -47.9,
+    "tr_1y": -47.6,
+    "tr_2y": 442.8,
+    "excess_6m": -43.0,
+    "excess_1y": -61.0,
+    "excess_2y": 417.4,
+    "avg_m12_m24": 69.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664919,7 +666665,18 @@
    "cons_return_2yr": 227.6,
    "path": "staging/retrospective/MRNA/2024-11-15",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -35.8,
+    "tr_1y": -32.8,
+    "tr_2y": 506.2,
+    "excess_6m": -37.3,
+    "excess_1y": -48.7,
+    "excess_2y": 474.8,
+    "avg_m12_m24": 127.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664938,7 +666695,18 @@
    "cons_return_2yr": 193.7,
    "path": "staging/retrospective/MRNA/2024-11-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -35.0,
+    "tr_1y": -42.3,
+    "tr_2y": 374.3,
+    "excess_6m": -33.5,
+    "excess_1y": -54.2,
+    "excess_2y": 356.0,
+    "avg_m12_m24": 112.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664957,7 +666725,18 @@
    "cons_return_2yr": 180.4,
    "path": "staging/retrospective/MRNA/2024-11-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -37.5,
+    "tr_1y": -39.7,
+    "tr_2y": 431.0,
+    "excess_6m": -36.0,
+    "excess_1y": -54.3,
+    "excess_2y": 407.6,
+    "avg_m12_m24": 110.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MRNA",
@@ -664976,7 +666755,16 @@
    "cons_return_2yr": 171.6,
    "path": "staging/retrospective/MRNA/2024-12-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -38.2,
+    "tr_1y": -37.7,
+    "excess_6m": -37.4,
+    "excess_1y": -51.7,
+    "avg_m12_m24": 107.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -664995,7 +666783,16 @@
    "cons_return_2yr": 188.6,
    "path": "staging/retrospective/MRNA/2024-12-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -36.2,
+    "tr_1y": -29.6,
+    "excess_6m": -35.7,
+    "excess_1y": -43.6,
+    "avg_m12_m24": 124.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665014,7 +666811,16 @@
    "cons_return_2yr": 206.5,
    "path": "staging/retrospective/MRNA/2024-12-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -34.2,
+    "tr_1y": -14.2,
+    "excess_6m": -35.4,
+    "excess_1y": -30.6,
+    "avg_m12_m24": 141.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665033,7 +666839,16 @@
    "cons_return_2yr": 200.8,
    "path": "staging/retrospective/MRNA/2024-12-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -32.3,
+    "tr_1y": -22.3,
+    "excess_6m": -36.2,
+    "excess_1y": -39.5,
+    "avg_m12_m24": 139.5,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665052,7 +666867,16 @@
    "cons_return_2yr": 186.2,
    "path": "staging/retrospective/MRNA/2025-01-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -27.7,
+    "tr_1y": -26.8,
+    "excess_6m": -33.9,
+    "excess_1y": -43.5,
+    "avg_m12_m24": 130.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665071,7 +666895,16 @@
    "cons_return_2yr": 185.7,
    "path": "staging/retrospective/MRNA/2025-01-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -18.9,
+    "tr_1y": -18.8,
+    "excess_6m": -27.3,
+    "excess_1y": -39.6,
+    "avg_m12_m24": 133.5,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665090,7 +666923,16 @@
    "cons_return_2yr": 254.4,
    "path": "staging/retrospective/MRNA/2025-01-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.5,
+    "tr_1y": 22.8,
+    "excess_6m": -11.1,
+    "excess_1y": 5.9,
+    "avg_m12_m24": 193.7,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665109,7 +666951,16 @@
    "cons_return_2yr": 191.5,
    "path": "staging/retrospective/MRNA/2025-01-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.9,
+    "tr_1y": 17.6,
+    "excess_6m": -22.8,
+    "excess_1y": 3.1,
+    "avg_m12_m24": 143.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665128,7 +666979,16 @@
    "cons_return_2yr": 206.2,
    "path": "staging/retrospective/MRNA/2025-01-31",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -18.4,
+    "tr_1y": 11.8,
+    "excess_6m": -24.4,
+    "excess_1y": -4.4,
+    "avg_m12_m24": 159.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665147,7 +667007,16 @@
    "cons_return_2yr": 270.3,
    "path": "staging/retrospective/MRNA/2025-02-07",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -18.4,
+    "tr_1y": 25.8,
+    "excess_6m": -24.2,
+    "excess_1y": 9.6,
+    "avg_m12_m24": 218.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665166,7 +667035,16 @@
    "cons_return_2yr": 326.9,
    "path": "staging/retrospective/MRNA/2025-02-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.1,
+    "tr_1y": 28.0,
+    "excess_6m": -25.4,
+    "excess_1y": 15.0,
+    "avg_m12_m24": 219.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665185,7 +667063,16 @@
    "cons_return_2yr": 296.4,
    "path": "staging/retrospective/MRNA/2025-02-21",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -26.2,
+    "tr_1y": 40.4,
+    "excess_6m": -32.7,
+    "excess_1y": 24.2,
+    "avg_m12_m24": 199.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665204,7 +667091,16 @@
    "cons_return_2yr": 354.9,
    "path": "staging/retrospective/MRNA/2025-02-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -21.0,
+    "tr_1y": 73.0,
+    "excess_6m": -30.8,
+    "excess_1y": 56.4,
+    "avg_m12_m24": 248.8,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665223,7 +667119,16 @@
    "cons_return_2yr": 295.5,
    "path": "staging/retrospective/MRNA/2025-03-07",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -29.4,
+    "tr_1y": 47.5,
+    "excess_6m": -42.4,
+    "excess_1y": 29.5,
+    "avg_m12_m24": 207.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665242,7 +667147,16 @@
    "cons_return_2yr": 306.8,
    "path": "staging/retrospective/MRNA/2025-03-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -32.1,
+    "tr_1y": 51.8,
+    "excess_6m": -49.5,
+    "excess_1y": 32.9,
+    "avg_m12_m24": 220.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665261,7 +667175,16 @@
    "cons_return_2yr": 331.2,
    "path": "staging/retrospective/MRNA/2025-03-21",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -22.7,
+    "tr_1y": 57.3,
+    "excess_6m": -41.0,
+    "excess_1y": 41.0,
+    "avg_m12_m24": 245.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665280,7 +667203,16 @@
    "cons_return_2yr": 352.6,
    "path": "staging/retrospective/MRNA/2025-03-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -21.3,
+    "tr_1y": 59.3,
+    "excess_6m": -41.1,
+    "excess_1y": 43.8,
+    "avg_m12_m24": 267.8,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665299,7 +667231,16 @@
    "cons_return_2yr": 460.9,
    "path": "staging/retrospective/MRNA/2025-04-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.5,
+    "tr_1y": 95.9,
+    "excess_6m": -19.7,
+    "excess_1y": 64.7,
+    "avg_m12_m24": 362.1,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665318,7 +667259,16 @@
    "cons_return_2yr": 437.6,
    "path": "staging/retrospective/MRNA/2025-04-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.4,
+    "tr_1y": 94.5,
+    "excess_6m": -20.6,
+    "excess_1y": 65.9,
+    "avg_m12_m24": 350.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665337,7 +667287,16 @@
    "cons_return_2yr": 469.7,
    "path": "staging/retrospective/MRNA/2025-04-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.2,
+    "tr_1y": 117.4,
+    "excess_6m": -21.7,
+    "excess_1y": 81.1,
+    "avg_m12_m24": 386.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665356,7 +667315,16 @@
    "cons_return_2yr": 417.4,
    "path": "staging/retrospective/MRNA/2025-04-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.8,
+    "tr_1y": 86.4,
+    "excess_6m": -25.4,
+    "excess_1y": 55.4,
+    "avg_m12_m24": 349.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665375,7 +667343,16 @@
    "cons_return_2yr": 410.1,
    "path": "staging/retrospective/MRNA/2025-05-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.6,
+    "tr_1y": 64.3,
+    "excess_6m": -22.6,
+    "excess_1y": 35.9,
+    "avg_m12_m24": 352.5,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665394,7 +667371,16 @@
    "cons_return_2yr": 480.8,
    "path": "staging/retrospective/MRNA/2025-05-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.2,
+    "tr_1y": 124.1,
+    "excess_6m": -18.3,
+    "excess_1y": 92.1,
+    "avg_m12_m24": 426.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665413,7 +667399,16 @@
    "cons_return_2yr": 466.5,
    "path": "staging/retrospective/MRNA/2025-05-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.4,
+    "tr_1y": 97.3,
+    "excess_6m": -14.0,
+    "excess_1y": 71.6,
+    "avg_m12_m24": 424.7,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665432,7 +667427,16 @@
    "cons_return_2yr": 436.3,
    "path": "staging/retrospective/MRNA/2025-05-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.7,
+    "tr_1y": 78.5,
+    "excess_6m": -24.1,
+    "excess_1y": 48.5,
+    "avg_m12_m24": 408.8,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665451,7 +667455,16 @@
    "cons_return_2yr": 430.3,
    "path": "staging/retrospective/MRNA/2025-05-30",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.2,
+    "tr_1y": 77.7,
+    "excess_6m": -18.7,
+    "excess_1y": 48.1,
+    "avg_m12_m24": 413.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665470,7 +667483,16 @@
    "cons_return_2yr": 412.9,
    "path": "staging/retrospective/MRNA/2025-06-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.9,
+    "tr_1y": 72.8,
+    "excess_6m": -14.2,
+    "excess_1y": 48.4,
+    "avg_m12_m24": 409.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665489,7 +667511,16 @@
    "cons_return_2yr": 428.1,
    "path": "staging/retrospective/MRNA/2025-06-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.5,
+    "tr_1y": 87.1,
+    "excess_6m": -4.3,
+    "excess_1y": 61.7,
+    "avg_m12_m24": 439.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665508,7 +667539,16 @@
    "cons_return_2yr": 443.8,
    "path": "staging/retrospective/MRNA/2025-06-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.5,
+    "tr_1y": 146.9,
+    "excess_6m": 15.3,
+    "excess_1y": 120.0,
+    "avg_m12_m24": 467.2,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665527,7 +667567,16 @@
    "cons_return_2yr": 418.6,
    "path": "staging/retrospective/MRNA/2025-06-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.9,
+    "tr_1y": 147.7,
+    "excess_6m": 2.0,
+    "excess_1y": 127.9,
+    "avg_m12_m24": 455.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665546,7 +667595,16 @@
    "cons_return_2yr": 361.9,
    "path": "staging/retrospective/MRNA/2025-07-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.2,
+    "tr_1y": 161.6,
+    "excess_6m": -8.6,
+    "excess_1y": 141.3,
+    "avg_m12_m24": 404.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665565,7 +667623,16 @@
    "cons_return_2yr": 318.7,
    "path": "staging/retrospective/MRNA/2025-07-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.0,
+    "tr_1y": 102.9,
+    "excess_6m": -9.9,
+    "excess_1y": 80.7,
+    "avg_m12_m24": 369.0,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665584,7 +667651,16 @@
    "cons_return_2yr": 350.5,
    "path": "staging/retrospective/MRNA/2025-07-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 33.8,
+    "tr_1y": 97.8,
+    "excess_6m": 23.0,
+    "excess_1y": 78.1,
+    "avg_m12_m24": 420.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665603,7 +667679,16 @@
    "cons_return_2yr": 312.4,
    "path": "staging/retrospective/MRNA/2025-07-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 42.6,
+    "tr_1y": 58.3,
+    "excess_6m": 33.9,
+    "excess_1y": 41.2,
+    "avg_m12_m24": 393.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665622,7 +667707,16 @@
    "cons_return_2yr": 410.3,
    "path": "staging/retrospective/MRNA/2025-08-01",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 59.6,
+    "tr_1y": 98.6,
+    "excess_6m": 47.7,
+    "excess_1y": 77.2,
+    "avg_m12_m24": 535.1,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665641,7 +667735,16 @@
    "cons_return_2yr": 439.2,
    "path": "staging/retrospective/MRNA/2025-08-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 57.0,
+    "tr_1y": 126.5,
+    "excess_6m": 48.0,
+    "excess_1y": 104.0,
+    "avg_m12_m24": 599.9,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665660,7 +667763,16 @@
    "cons_return_2yr": 330.8,
    "path": "staging/retrospective/MRNA/2025-08-15",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 50.7,
+    "tr_1y": 126.0,
+    "excess_6m": 44.2,
+    "excess_1y": 104.2,
+    "avg_m12_m24": 581.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665679,7 +667791,16 @@
    "cons_return_2yr": 345.1,
    "path": "staging/retrospective/MRNA/2025-08-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 83.9,
+    "tr_1y": 435.1,
+    "excess_6m": 76.5,
+    "excess_1y": 415.3,
+    "avg_m12_m24": 624.2,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665698,7 +667819,16 @@
    "cons_return_2yr": 401.1,
    "path": "staging/retrospective/MRNA/2025-08-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 122.4,
+    "tr_1y": 472.8,
+    "excess_6m": 115.4,
+    "excess_1y": 452.4,
+    "avg_m12_m24": 731.7,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665717,7 +667847,16 @@
    "cons_return_2yr": 380.2,
    "path": "staging/retrospective/MRNA/2025-09-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 114.1,
+    "tr_1y": 479.0,
+    "excess_6m": 108.3,
+    "excess_1y": 458.8,
+    "avg_m12_m24": 714.7,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665736,7 +667875,16 @@
    "cons_return_2yr": 413.5,
    "path": "staging/retrospective/MRNA/2025-09-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 127.1,
+    "tr_1y": 512.4,
+    "excess_6m": 125.2,
+    "excess_1y": 495.0,
+    "avg_m12_m24": 791.5,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665755,7 +667903,16 @@
    "cons_return_2yr": 378.3,
    "path": "staging/retrospective/MRNA/2025-09-19",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 107.5,
+    "tr_1y": 510.3,
+    "excess_6m": 107.8,
+    "excess_1y": 494.4,
+    "avg_m12_m24": 754.1,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665774,7 +667931,16 @@
    "cons_return_2yr": 392.9,
    "path": "staging/retrospective/MRNA/2025-09-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 118.7,
+    "tr_1y": 712.1,
+    "excess_6m": 120.7,
+    "excess_1y": 694.4,
+    "avg_m12_m24": 793.6,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665793,7 +667959,16 @@
    "cons_return_2yr": 323.7,
    "path": "staging/retrospective/MRNA/2025-10-03",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 72.7,
+    "tr_1y": 566.9,
+    "excess_6m": 74.1,
+    "excess_1y": 550.8,
+    "avg_m12_m24": 678.8,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665812,7 +667987,16 @@
    "cons_return_2yr": 349.9,
    "path": "staging/retrospective/MRNA/2025-10-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 89.9,
+    "tr_1y": 738.6,
+    "excess_6m": 85.3,
+    "excess_1y": 718.2,
+    "avg_m12_m24": 737.7,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665831,7 +668015,16 @@
    "cons_return_2yr": 364.1,
    "path": "staging/retrospective/MRNA/2025-10-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 106.5,
+    "tr_1y": 738.2,
+    "excess_6m": 99.1,
+    "excess_1y": 722.2,
+    "avg_m12_m24": 765.7,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665850,7 +668043,16 @@
    "cons_return_2yr": 351.5,
    "path": "staging/retrospective/MRNA/2025-10-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 89.7,
+    "tr_1y": 648.3,
+    "excess_6m": 83.7,
+    "excess_1y": 635.0,
+    "avg_m12_m24": 743.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665869,7 +668071,16 @@
    "cons_return_2yr": 344.5,
    "path": "staging/retrospective/MRNA/2025-10-31",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 69.1,
+    "tr_1y": 716.3,
+    "excess_6m": 63.2,
+    "excess_1y": 704.4,
+    "avg_m12_m24": 741.8,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665888,7 +668099,16 @@
    "cons_return_2yr": 391.9,
    "path": "staging/retrospective/MRNA/2025-11-07",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 97.8,
+    "tr_1y": 935.8,
+    "excess_6m": 88.2,
+    "excess_1y": 925.1,
+    "avg_m12_m24": 815.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665907,7 +668127,16 @@
    "cons_return_2yr": 387.4,
    "path": "staging/retrospective/MRNA/2025-11-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 102.0,
+    "tr_1y": 801.8,
+    "excess_6m": 90.1,
+    "excess_1y": 788.4,
+    "avg_m12_m24": 766.3,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665926,7 +668155,16 @@
    "cons_return_2yr": 408.9,
    "path": "staging/retrospective/MRNA/2025-11-21",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 99.2,
+    "tr_1y": 722.1,
+    "excess_6m": 86.0,
+    "excess_1y": 716.3,
+    "avg_m12_m24": 855.1,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665945,7 +668183,16 @@
    "cons_return_2yr": 364.7,
    "path": "staging/retrospective/MRNA/2025-11-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 83.1,
+    "tr_1y": 780.1,
+    "excess_6m": 72.1,
+    "excess_1y": 772.4,
+    "avg_m12_m24": 838.4,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665964,7 +668211,14 @@
    "cons_return_2yr": 335.8,
    "path": "staging/retrospective/MRNA/2025-12-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 71.3,
+    "excess_6m": 63.1,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -665983,7 +668237,14 @@
    "cons_return_2yr": 309.8,
    "path": "staging/retrospective/MRNA/2025-12-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 69.4,
+    "excess_6m": 60.1,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666002,7 +668263,14 @@
    "cons_return_2yr": 257.2,
    "path": "staging/retrospective/MRNA/2025-12-19",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 89.2,
+    "excess_6m": 79.0,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666021,7 +668289,14 @@
    "cons_return_2yr": 286.9,
    "path": "staging/retrospective/MRNA/2025-12-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 115.6,
+    "excess_6m": 109.5,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666040,7 +668315,14 @@
    "cons_return_2yr": 291.2,
    "path": "staging/retrospective/MRNA/2026-01-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 158.5,
+    "excess_6m": 148.9,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666059,7 +668341,14 @@
    "cons_return_2yr": 252.0,
    "path": "staging/retrospective/MRNA/2026-01-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 123.2,
+    "excess_6m": 114.4,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666078,7 +668367,14 @@
    "cons_return_2yr": 188.6,
    "path": "staging/retrospective/MRNA/2026-01-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 51.0,
+    "excess_6m": 41.9,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666097,7 +668393,14 @@
    "cons_return_2yr": 147.8,
    "path": "staging/retrospective/MRNA/2026-01-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.1,
+    "excess_6m": 9.4,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666116,7 +668419,14 @@
    "cons_return_2yr": 173.9,
    "path": "staging/retrospective/MRNA/2026-01-30",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.4,
+    "excess_6m": 23.7,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666135,7 +668445,14 @@
    "cons_return_2yr": 194.4,
    "path": "staging/retrospective/MRNA/2026-02-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.3,
+    "excess_6m": 19.5,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666154,7 +668471,14 @@
    "cons_return_2yr": 233.5,
    "path": "staging/retrospective/MRNA/2026-02-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 50.7,
+    "excess_6m": 36.1,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666173,7 +668497,14 @@
    "cons_return_2yr": 182.4,
    "path": "staging/retrospective/MRNA/2026-02-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 167.3,
+    "excess_6m": 156.2,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666192,7 +668523,14 @@
    "cons_return_2yr": 162.9,
    "path": "staging/retrospective/MRNA/2026-02-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 166.5,
+    "excess_6m": 153.6,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666211,7 +668549,14 @@
    "cons_return_2yr": 168.2,
    "path": "staging/retrospective/MRNA/2026-03-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 177.1,
+    "excess_6m": 162.0,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666230,7 +668575,14 @@
    "cons_return_2yr": 168.0,
    "path": "staging/retrospective/MRNA/2026-03-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 173.9,
+    "excess_6m": 158.0,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666249,7 +668601,14 @@
    "cons_return_2yr": 174.1,
    "path": "staging/retrospective/MRNA/2026-03-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 199.8,
+    "excess_6m": 181.8,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666268,7 +668627,14 @@
    "cons_return_2yr": 184.2,
    "path": "staging/retrospective/MRNA/2026-03-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 301.3,
+    "excess_6m": 279.0,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666287,7 +668653,14 @@
    "cons_return_2yr": 186.3,
    "path": "staging/retrospective/MRNA/2026-04-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 286.2,
+    "excess_6m": 268.3,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666306,7 +668679,14 @@
    "cons_return_2yr": 176.4,
    "path": "staging/retrospective/MRNA/2026-04-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 341.5,
+    "excess_6m": 326.4,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666325,7 +668705,14 @@
    "cons_return_2yr": 162.2,
    "path": "staging/retrospective/MRNA/2026-04-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 305.8,
+    "excess_6m": 297.8,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666344,7 +668731,14 @@
    "cons_return_2yr": 177.6,
    "path": "staging/retrospective/MRNA/2026-04-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 294.4,
+    "excess_6m": 287.5,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666363,7 +668757,14 @@
    "cons_return_2yr": 3940.9,
    "path": "staging/retrospective/MRNA/2026-05-01",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 388.7,
+    "excess_6m": 383.3,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666382,7 +668783,14 @@
    "cons_return_2yr": 3273.3,
    "path": "staging/retrospective/MRNA/2026-05-08",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 367.7,
+    "excess_6m": 367.5,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666401,7 +668809,14 @@
    "cons_return_2yr": 3638.5,
    "path": "staging/retrospective/MRNA/2026-05-15",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 355.5,
+    "excess_6m": 352.9,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666420,7 +668835,14 @@
    "cons_return_2yr": 3810.8,
    "path": "staging/retrospective/MRNA/2026-05-22",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 316.0,
+    "excess_6m": 322.9,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666439,7 +668861,14 @@
    "cons_return_2yr": 3785.1,
    "path": "staging/retrospective/MRNA/2026-05-29",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 384.5,
+    "excess_6m": 387.7,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666458,7 +668887,12 @@
    "cons_return_2yr": 3764.6,
    "path": "staging/retrospective/MRNA/2026-06-05",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666477,7 +668911,12 @@
    "cons_return_2yr": 3573.4,
    "path": "staging/retrospective/MRNA/2026-06-12",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666496,7 +668935,12 @@
    "cons_return_2yr": 2766.4,
    "path": "staging/retrospective/MRNA/2026-06-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666515,7 +668959,12 @@
    "cons_return_2yr": 2625.4,
    "path": "staging/retrospective/MRNA/2026-06-26",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666534,7 +668983,12 @@
    "cons_return_2yr": 2198.6,
    "path": "staging/retrospective/MRNA/2026-07-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666553,7 +669007,12 @@
    "cons_return_2yr": 2585.5,
    "path": "staging/retrospective/MRNA/2026-07-10",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666572,7 +669031,12 @@
    "cons_return_2yr": 2865.7,
    "path": "staging/retrospective/MRNA/2026-07-17",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666591,7 +669055,12 @@
    "cons_return_2yr": 3290.7,
    "path": "staging/retrospective/MRNA/2026-07-24",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666610,7 +669079,12 @@
    "cons_return_2yr": 171.0,
    "path": "staging/retrospective/MRNA/2026-07-31",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666629,7 +669103,12 @@
    "cons_return_2yr": 151.0,
    "path": "staging/retrospective/MRNA/2026-08-07",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666648,7 +669127,12 @@
    "cons_return_2yr": 101.1,
    "path": "staging/retrospective/MRNA/2026-08-14",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666667,7 +669151,12 @@
    "cons_return_2yr": -12.3,
    "path": "staging/retrospective/MRNA/2026-08-21",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666686,7 +669175,12 @@
    "cons_return_2yr": -7.7,
    "path": "staging/retrospective/MRNA/2026-08-28",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666705,7 +669199,12 @@
    "cons_return_2yr": 2.1,
    "path": "staging/retrospective/MRNA/2026-09-04",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666724,7 +669223,12 @@
    "cons_return_2yr": 3.2,
    "path": "staging/retrospective/MRNA/2026-09-11",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666743,7 +669247,12 @@
    "cons_return_2yr": -3.6,
    "path": "staging/retrospective/MRNA/2026-09-18",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666762,7 +669271,12 @@
    "cons_return_2yr": -25.3,
    "path": "staging/retrospective/MRNA/2026-09-25",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666781,7 +669295,12 @@
    "cons_return_2yr": -21.8,
    "path": "staging/retrospective/MRNA/2026-10-02",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666800,7 +669319,12 @@
    "cons_return_2yr": -34.0,
    "path": "staging/retrospective/MRNA/2026-10-09",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666819,7 +669343,12 @@
    "cons_return_2yr": -31.9,
    "path": "staging/retrospective/MRNA/2026-10-16",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666838,7 +669367,12 @@
    "cons_return_2yr": -25.8,
    "path": "staging/retrospective/MRNA/2026-10-23",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666857,7 +669391,12 @@
    "cons_return_2yr": -33.0,
    "path": "staging/retrospective/MRNA/2026-10-30",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666876,7 +669415,12 @@
    "cons_return_2yr": -19.4,
    "path": "staging/retrospective/MRNA/2026-11-06",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666895,7 +669439,12 @@
    "cons_return_2yr": -8.3,
    "path": "staging/retrospective/MRNA/2026-11-13",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666914,7 +669463,12 @@
    "cons_return_2yr": 5.0,
    "path": "staging/retrospective/MRNA/2026-11-20",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MRNA",
@@ -666933,7 +669487,12 @@
    "cons_return_2yr": -10.4,
    "path": "staging/retrospective/MRNA/2026-11-27",
    "generated": "2026-12-01",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "avg_m12_m24": null,
+    "scenario_landing_2y": null,
+    "call_hit_2y": null
+   }
   },
   {
    "ticker": "MSFT",
