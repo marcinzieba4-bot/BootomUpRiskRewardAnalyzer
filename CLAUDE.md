@@ -1358,5 +1358,25 @@ touching either directory.
   of scope on each 10-K's words (`theme_text`, the JPM 2022-2026 reading); no anachronism added; the last date is 2026-11-27; RICH 181,
   CHEAP 54, FAIR 21 of 256 dates (BEAR FY21 to FY22, -36.6%/yr, from the Q4 2022 print); FY2020 kept at GAAP moves 36 classes, the
   signals at BEAR 46; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "WFC 2022-2026").
+  TMO (Thermo Fisher Scientific Inc., NYSE: TMO, CIK 97745), the fifty-second ticker, sits in `staging/retrospective/TMO` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the registrant is Thermo Electron Corporation,
+  renamed at its 2006-11-09 merger with Fisher Scientific, so its own filings carry the years before the merger and Fisher is in the
+  figures from 2006-11-09 as published (pro forma unused but where a guide states its growth against pro forma 2006); NYSE: TMO and
+  Thermo Fisher's name on every date; Yahoo's series has no split factor after 1996 and books the 2001 Kadant and Viasys spin-offs as
+  dividends, so its close is as traded (the builder refuses a new factor); Thermo Electron's fiscal years end on the Saturday nearest
+  December 31 through 2002. EPS is GAAP diluted from continuing operations, each year from the latest filing that reports it (the
+  company's adjusted EPS also removes the recurring amortization of acquisition-related intangibles: the AVGO, PFE and V rule); the
+  one-off test on the items each year's latest Item 6 lists against its income from continuing operations (the OKE FY2001 encoding,
+  charges and gains summed) excludes FY1999 ($65.2M against $38.8M), which takes the years before it, so the history and the P/E window
+  start with FY2000 (2000-01-02), and keeps FY2001 ($72.3M net against $76.0M; its charges alone would exclude it, 61 classes, the
+  largest call) and FY2006 ($160.0M against $166.3M); every EPS guide is adjusted only ("only provided on an adjusted basis"), so no
+  guide gives a field and the last full year's GAAP EPS stands on every date (FY06 $0.82, FY07 $1.76, FY08 $2.27, then $2.24 from the 8-K
+  of 2009-07-09 recasting the FY2008 10-K for FSP APB No. 14-1, a vintage of its own; the adjusted midpoints move 39 classes); BASE is
+  the fiscal-year revenue guide's stated growth (FY2007's over pro forma 2006), less the merger's share issuance read as dilution (19
+  classes without it); no margin guide, no dividend; signals organic growth as each release states its components, GAAP EPS growth,
+  revenue growth and the GAAP operating and pre-tax margin changes under rule T over 1997-2006 as published; DURABLE, no live theme;
+  any TMO profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never
+  inputs; CHEAP 66, FAIR 29, RICH 10 of 105 dates (RICH and AVOID on the 5 of January 2008, CHEAP on every date of 2009)
+  (retro/README.md, "TMO").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
