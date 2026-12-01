@@ -40845,7 +40845,13 @@ Controls and checks (before any outcome):
   prefix 'WB' (two rule-T sources) and Q2 2007's year-ago revenues in millions ($2,220M), rounded from the release's $2,219.9 million.
 - **Regression:** the shared code is untouched (the firewall tool gains a WMB entry, `taxonomy_eras.json` six terms); rebuilding OKE
   2008-2009 changes nothing.
-FIREWALL_LINE
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 16 cutoffs above (2008-01-11, every print, vintage and guidance 8-K date of the range, and 2010-01-01: 1 to 105 dates each), 0 files
+  changed and no planted text. The plants: a print with absurd revenues, segment profit, margins, EPS, dividend, notes and raw figures; a
+  later vintage whose texts, figures, basis, window start and exclusions are planted; a later recurring EPS guide on each basis and a
+  later display guide for every guided year and for the cutoff's year and the next; a later Q4 print with absurd full-year actuals for
+  the year after the latest vintage; a later recurring EPS figure, dividend, listing and company name; and prices from the cutoff
+  multiplied by 10. The controls above are the positive check that each kind of fact does reach the dates after its publication.
 
 Seen in the build (method behaviour, not tuned). The window holds 2005-2009 days on Williams' own earnings, a median of 22.1-28.0x:
 - **CHEAP 81, RICH 23, FAIR 1 of 105 dates;** legacy tiers BUY 98, AVOID 7.
