@@ -41564,7 +41564,11 @@ Controls and checks (before any outcome):
   file).
 - **Regression:** the shared code is untouched but for `firewall.py`'s SYK plants (the vintage's `why`, `cloud_note` and `segment_note`,
   the guides' `eps_words`, `eps_words_note`, `bound_quote` and `rev_basis`); the 105 SYK 2008-2009 models rebuild byte-identical.
-- **Firewall:** run after this section was committed; its result is the next commit.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 12 cutoffs (the first January 8-K, the Q4 2009 print, the FY2009 10-K, the 8-K of 2010-12-10, Q1 2011's first three-segment print,
+  the 8-K of 2012-01-10, the FY2011 10-K, the Q3 2012 print with its next-year guide, the 8-K of 2013-01-09, the two Friday-dated 2013
+  prints and 2014-01-01: 106 to 314 dates each), 0 files changed and no planted text, the new fields (`eps_words`, `rev_basis`,
+  `cloud_note`, `segment_note`) planted among the rest. Both price caches parse after the runs.
 
 Seen in the build (method behaviour, not tuned). The window holds Stryker's own adjusted earnings for the ten years to each date: its
 median falls from 30.6x (2010-01-08) to 28-29x through 2010, 26-28x in 2011, 23-26x in 2012 and 17.5-23x in 2013 as 2000-2003's 30-40x
