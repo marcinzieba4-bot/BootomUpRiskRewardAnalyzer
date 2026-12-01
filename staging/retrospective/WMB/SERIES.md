@@ -318,3 +318,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $37.01 | Williams Q3 2013 results | 2.30 | -0.72 | 34.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -29.9% | -44.5pp | +25.1% | ✓ |
 | 2013-12-27 | $38.30 | Williams Q3 2013 results | 2.30 | -0.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -23.5% | -39.7pp | +20.0% | ✓ |
 | 2013-12-31 | $38.57 | Williams Q3 2013 results | 2.30 | -0.76 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -25.3% | -41.1pp | +18.5% | ✓ |
+| 2014-01-03 | $38.03 | Williams Q3 2013 results | 2.30 | -0.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.8% | -36.7pp | +20.0% | ✓ |
+| 2014-01-10 | $39.35 | Williams Q3 2013 results | 2.30 | -0.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.2% | -45.8pp | +15.0% | ✓ |
+| 2014-01-17 | $39.22 | Williams Q3 2013 results | 2.30 | -0.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -47.7% | -54.4pp | +14.1% | ✓ |
+| 2014-01-24 | $38.97 | Williams Q3 2013 results | 2.30 | -0.76 | 1199.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -38.0% | -49.0pp | +13.7% | ✓ |
+| 2014-01-31 | $40.49 | Williams Q3 2013 results | 2.30 | -0.89 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.4% | -54.7pp | +8.3% | ✓ |
+| 2014-02-07 | $41.42 | Williams Q3 2013 results | 2.30 | -0.92 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -48.0% | -57.1pp | +4.5% | ✓ |
+| 2014-02-14 | $40.83 | Williams Q3 2013 results | 2.30 | -0.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.2% | -62.0pp | +4.3% | ✓ |
+| 2014-02-21 | $42.06 | Williams Q4 2013 results | 2.00 | -0.86 | 7.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.6% | -61.4pp | +0.0% | ✓ |
+| 2014-02-28 | $41.30 | Williams Q4 2013 results | 2.00 | -0.81 | 6.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -51.5% | -60.5pp | +0.2% | ✓ |
+| 2014-03-07 | $42.69 | Williams Q4 2013 results | 2.00 | -0.89 | 8.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.0% | -55.8pp | -4.7% | ✓ |
+| 2014-03-14 | $41.41 | Williams Q4 2013 results | 2.00 | -0.82 | 6.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -48.9% | -63.0pp | -3.2% | ✓ |
+| 2014-03-21 | $40.61 | Williams Q4 2013 results | 2.00 | -0.78 | 5.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.8% | -60.2pp | -2.7% | ✓ |
+| 2014-03-28 | $40.92 | Williams Q4 2013 results | 2.00 | -0.80 | 6.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -51.6% | -65.7pp | -4.9% | ✓ |
+| 2014-04-04 | $40.26 | Williams Q4 2013 results | 2.00 | -0.77 | 5.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -50.7% | -65.8pp | -4.9% | ✓ |
+| 2014-04-11 | $40.14 | Williams Q4 2013 results | 2.00 | -0.77 | 5.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.9% | -62.9pp | -6.3% | ✓ |
+| 2014-04-17 | $41.79 | Williams Q4 2013 results | 2.00 | -0.85 | 7.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -46.9% | -62.8pp | -11.4% | ✓ |
+| 2014-04-25 | $41.26 | Williams Q4 2013 results | 2.00 | -0.81 | 6.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -42.5% | -59.0pp | -12.1% | ✓ |
+| 2014-05-02 | $42.84 | Williams Q1 2014 results | 2.15 | -0.59 | 9.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.2% | -60.2pp | -16.8% | ✓ |
+| 2014-05-09 | $43.69 | Williams Q1 2014 results | 2.15 | -0.63 | 11.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -46.0% | -60.0pp | -19.8% | ✓ |
+| 2014-05-16 | $45.60 | Williams Q1 2014 results | 2.15 | -0.70 | 29.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -44.7% | -59.0pp | -24.6% | ✓ |
+| 2014-05-23 | $46.87 | Williams Q1 2014 results | 2.15 | -0.75 | 329.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -43.3% | -55.4pp | -28.0% | ✓ |
+| 2014-05-30 | $46.96 | Williams Q1 2014 results | 2.15 | -0.75 | 1074.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -44.4% | -57.8pp | -29.2% | ✓ |
+| 2014-06-06 | $47.73 | Williams Q1 2014 results | 2.15 | -0.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.3% | -53.7pp | -31.4% | ✓ |
+| 2014-06-13 | $47.18 | Williams Q1 2014 results | 2.15 | -0.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -44.8% | -56.5pp | -31.7% | ✓ |
+| 2014-06-20 | $57.66 | Williams Q1 2014 results | 2.15 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -52.9% | -63.2pp | -45.0% | ✓ |
+| 2014-06-27 | $58.56 | Williams Q1 2014 results | 2.15 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -57.5% | -63.8pp | -47.1% | ✓ |
+| 2014-07-03 | $58.11 | Williams Q1 2014 results | 2.15 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.3% | -66.4pp | -47.7% | ✓ |
+| 2014-07-11 | $58.21 | Williams Q1 2014 results | 2.15 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -56.0% | -68.9pp | -49.0% | ✓ |
+| 2014-07-18 | $58.22 | Williams Q1 2014 results | 2.15 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -49.5% | -63.2pp | -50.2% | ✓ |
+| 2014-07-25 | $58.20 | Williams Q1 2014 results | 2.15 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -51.0% | -64.9pp | -51.2% | ✓ |
+| 2014-08-01 | $55.55 | Williams Q2 2014 results | 2.15 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -50.7% | -67.8pp | -49.9% | ✓ |
+| 2014-08-08 | $56.25 | Williams Q2 2014 results | 2.15 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.3% | -62.5pp | -51.4% | ✓ |
+| 2014-08-15 | $57.79 | Williams Q2 2014 results | 2.15 | -1.07 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -45.6% | -61.8pp | -53.5% | ✓ |
+| 2014-08-22 | $58.51 | Williams Q2 2014 results | 2.15 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -44.8% | -58.7pp | -55.0% | ✓ |
+| 2014-08-29 | $59.44 | Williams Q2 2014 results | 2.15 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -44.6% | -57.6pp | -56.3% | ✓ |
+| 2014-09-05 | $59.13 | Williams Q2 2014 results | 2.15 | -1.09 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -43.8% | -56.5pp | -56.7% | ✓ |
+| 2014-09-12 | $56.20 | Williams Q2 2014 results | 2.15 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.9% | -50.7pp | -54.9% | ✓ |
+| 2014-09-19 | $56.42 | Williams Q2 2014 results | 2.15 | -1.04 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -38.9% | -49.4pp | -55.6% | ✓ |
+| 2014-09-26 | $56.51 | Williams Q2 2014 results | 2.15 | -1.05 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -38.3% | -50.9pp | -56.1% | ✓ |
+| 2014-10-03 | $55.83 | Williams Q2 2014 results | 2.15 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -37.1% | -51.2pp | -55.8% | ✓ |
+| 2014-10-10 | $50.15 | Williams Q2 2014 results | 2.15 | -0.83 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -30.1% | -48.0pp | -51.3% | ✓ |
+| 2014-10-17 | $52.10 | Williams Q2 2014 results | 2.15 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.6% | -52.8pp | -53.6% | ✓ |
+| 2014-10-24 | $53.24 | Williams Q2 2014 results | 2.15 | -0.99 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.1% | -48.9pp | -55.0% | ✓ |
+| 2014-10-31 | $55.51 | Williams Q3 2014 results | 2.45 | -0.19 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -38.4% | -48.1pp | -57.2% | ✓ |
+| 2014-11-07 | $55.38 | Williams Q3 2014 results | 2.45 | -0.19 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -39.1% | -48.1pp | -57.4% | ✓ |
+| 2014-11-14 | $54.05 | Williams Q3 2014 results | 2.45 | -0.12 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -35.9% | -46.1pp | -56.6% | ✓ |
+| 2014-11-21 | $55.48 | Williams Q3 2014 results | 2.45 | -0.17 | 2.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -36.9% | -47.5pp | -57.9% | ✓ |
+| 2014-11-28 | $51.75 | Williams Q3 2014 results | 2.45 | +0.05 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -34.8% | -45.3pp | -55.1% | ✓ |
+| 2014-12-05 | $50.04 | Williams Q3 2014 results | 2.45 | +0.11 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -28.2% | -38.6pp | -53.7% | ✓ |
+| 2014-12-12 | $42.76 | Williams Q3 2014 results | 2.45 | +0.45 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -20.3% | -37.2pp | -45.7% | ✗ |
+| 2014-12-19 | $46.00 | Williams Q3 2014 results | 2.45 | +0.29 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -24.2% | -37.6pp | -49.3% | ✗ |
+| 2014-12-26 | $45.63 | Williams Q3 2014 results | 2.45 | +0.32 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -21.8% | -34.3pp | -48.6% | ✗ |
+| 2015-01-02 | $45.22 | Williams Q3 2014 results | 2.45 | +0.34 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -22.0% | -35.1pp | -48.0% | ✗ |
+| 2015-01-09 | $42.48 | Williams Q3 2014 results | 2.45 | +0.48 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -15.1% | -30.3pp | -44.2% | ✗ |
+| 2015-01-16 | $42.00 | Williams Q3 2014 results | 2.45 | +0.51 | 1.15x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -22.2% | -39.1pp | -43.0% | ✗ |
+| 2015-01-23 | $43.35 | Williams Q3 2014 results | 2.45 | +0.44 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | -25.4% | -40.0pp | -44.4% | ✗ |
+| 2015-01-30 | $43.86 | Williams Q3 2014 results | 2.45 | +0.41 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -26.4% | -44.8pp | -44.6% | ✗ |
+| 2015-02-06 | $46.38 | Williams Q3 2014 results | 2.45 | +0.29 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -28.2% | -43.8pp | -47.2% | ✗ |
+| 2015-02-13 | $49.41 | Williams Q3 2014 results | 2.45 | +0.15 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -32.9% | -48.0pp | -49.7% | ✓ |
+| 2015-02-20 | $48.97 | Williams Q4 2014 results | 2.60 | +1.07 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -34.0% | -49.4pp | -48.9% | ✗ |
+| 2015-02-27 | $49.04 | Williams Q4 2014 results | 2.60 | +1.07 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -34.2% | -50.9pp | -48.5% | ✗ |
+| 2015-03-06 | $47.79 | Williams Q4 2014 results | 2.60 | +1.09 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -28.9% | -47.7pp | -46.6% | ✗ |
+| 2015-03-13 | $46.14 | Williams Q4 2014 results | 2.60 | +1.14 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -29.1% | -48.9pp | -44.2% | ✗ |
+| 2015-03-20 | $48.28 | Williams Q4 2014 results | 2.60 | +1.08 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -32.5% | -49.2pp | -46.2% | ✗ |
+| 2015-03-27 | $49.28 | Williams Q4 2014 results | 2.60 | +1.06 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -34.0% | -51.9pp | -46.9% | ✗ |
+| 2015-04-02 | $50.30 | Williams Q4 2014 results | 2.60 | +1.03 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -33.5% | -52.0pp | -47.5% | ✗ |
+| 2015-04-10 | $50.88 | Williams Q4 2014 results | 2.60 | +1.02 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -32.4% | -48.7pp | -47.5% | ✗ |
+| 2015-04-17 | $51.72 | Williams Q4 2014 results | 2.60 | +1.00 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -34.2% | -51.3pp | -47.9% | ✗ |
+| 2015-04-24 | $52.57 | Williams Q4 2014 results | 2.60 | +0.88 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -35.6% | -51.9pp | -48.3% | ✗ |
+| 2015-05-01 | $51.13 | Williams Q1 2015 results | 2.00 | -0.21 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -32.2% | -49.7pp | -46.4% | ✓ |
+| 2015-05-08 | $50.94 | Williams Q1 2015 results | 2.00 | -0.19 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -32.3% | -49.7pp | -45.8% | ✓ |
+| 2015-05-15 | $53.80 | Williams Q1 2015 results | 2.00 | -0.38 | 4.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -35.6% | -52.9pp | -48.2% | ✓ |
+| 2015-05-22 | $52.99 | Williams Q1 2015 results | 2.00 | -0.35 | 4.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -35.7% | -52.3pp | -47.1% | ✓ |
+| 2015-05-29 | $51.10 | Williams Q1 2015 results | 2.00 | -0.18 | 3.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -34.4% | -53.0pp | -44.8% | ✓ |
+| 2015-06-05 | $48.77 | Williams Q1 2015 results | 2.00 | -0.11 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -32.7% | -53.2pp | -42.0% | ✓ |
+| 2015-06-12 | $46.99 | Williams Q1 2015 results | 2.00 | -0.05 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -29.7% | -49.8pp | -39.5% | ✓ |
+| 2015-06-19 | $48.34 | Williams Q1 2015 results | 2.00 | -0.09 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -32.9% | -53.2pp | -40.9% | ✓ |
+| 2015-06-26 | $57.12 | Williams Q1 2015 results | 2.00 | -0.45 | 6.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -43.0% | -63.3pp | -49.8% | ✓ |
+| 2015-07-02 | $57.60 | Williams Q1 2015 results | 2.00 | -0.47 | 7.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.2% | -62.2pp | -49.9% | ✓ |
+| 2015-07-10 | $57.89 | Williams Q1 2015 results | 2.00 | -0.48 | 7.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -41.3% | -62.4pp | -49.8% | ✓ |
+| 2015-07-17 | $57.67 | Williams Q1 2015 results | 2.00 | -0.48 | 7.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -39.3% | -59.1pp | -49.4% | ✓ |
+| 2015-07-24 | $52.64 | Williams Q1 2015 results | 2.00 | -0.22 | 3.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -33.1% | -56.1pp | -44.3% | ✓ |
+| 2015-07-31 | $52.48 | Williams Q2 2015 results | 2.30 | +0.31 | 1.94x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -32.3% | -53.8pp | -43.8% | ✗ |
+| 2015-08-07 | $48.80 | Williams Q2 2015 results | 2.30 | +0.44 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -29.1% | -52.7pp | -39.3% | ✗ |
+| 2015-08-14 | $52.23 | Williams Q2 2015 results | 2.30 | +0.32 | 1.91x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -35.5% | -57.6pp | -43.1% | ✗ |
+| 2015-08-21 | $49.65 | Williams Q2 2015 results | 2.30 | +0.41 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -34.4% | -61.7pp | -40.0% | ✗ |
+| 2015-08-28 | $48.92 | Williams Q2 2015 results | 2.30 | +0.44 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -33.1% | -60.3pp | -39.1% | ✗ |
+| 2015-09-04 | $46.42 | Williams Q2 2015 results | 2.30 | +0.55 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -27.6% | -60.9pp | -35.7% | ✗ |
+| 2015-09-11 | $42.97 | Williams Q2 2015 results | 2.30 | +0.70 | 1.12x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.6% | -51.9pp | -30.6% | ✗ |
+| 2015-09-18 | $46.14 | Williams Q2 2015 results | 2.30 | +0.56 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -25.4% | -57.8pp | -35.3% | ✗ |
+| 2015-09-25 | $41.60 | Williams Q2 2015 results | 2.30 | +0.76 | 1.03x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -18.7% | -52.6pp | -28.3% | ✗ |
+| 2015-10-02 | $41.02 | Williams Q2 2015 results | 2.30 | +0.79 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -18.9% | -53.0pp | -27.3% | ✗ |
+| 2015-10-09 | $43.83 | Williams Q2 2015 results | 2.30 | +0.66 | 1.17x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -24.1% | -54.8pp | -32.0% | ✗ |
+| 2015-10-16 | $42.28 | Williams Q2 2015 results | 2.30 | +0.73 | 1.07x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -21.6% | -51.7pp | -29.5% | ✗ |
+| 2015-10-23 | $39.20 | Williams Q2 2015 results | 2.30 | +0.86 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -18.2% | -46.1pp | -23.9% | ✗ |
+| 2015-10-30 | $39.44 | Williams Q3 2015 results | 2.00 | -0.03 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -19.5% | -47.4pp | -24.5% | ✗ |
+| 2015-11-06 | $37.98 | Williams Q3 2015 results | 2.00 | +0.03 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -15.7% | -43.3pp | -21.6% | ✗ |
+| 2015-11-13 | $35.10 | Williams Q3 2015 results | 2.00 | +0.32 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -10.4% | -42.5pp | -15.2% | ✗ |
+| 2015-11-20 | $36.82 | Williams Q3 2015 results | 2.00 | +0.27 | 1.13x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.1% | -44.9pp | -19.3% | ✗ |
+| 2015-11-27 | $36.14 | Williams Q3 2015 results | 2.00 | +0.29 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -13.7% | -42.2pp | -17.9% | ✗ |
+| 2015-12-04 | $31.11 | Williams Q3 2015 results | 2.00 | +0.49 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.7% | -26.7pp | -4.7% | ✗ |
+| 2015-12-11 | $26.42 | Williams Q3 2015 results | 2.00 | +0.67 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.3% | -16.2pp | +12.0% | ✗ |
+| 2015-12-18 | $21.54 | Williams Q3 2015 results | 2.00 | +0.83 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +53.3% | +14.5pp | +37.3% | ✓ |
+| 2015-12-24 | $24.91 | Williams Q3 2015 results | 2.00 | +0.72 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.2% | -1.4pp | +18.7% | ✓ |
+| 2015-12-31 | $25.70 | Williams Q3 2015 results | 2.00 | +0.70 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.8% | -5.6pp | +15.0% | ✗ |
+| 2016-01-08 | $20.31 | Williams Q3 2015 results | 2.00 | +0.87 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.6% | +27.0pp | +45.6% | ✓ |
+| 2016-01-15 | $16.10 | Williams Q3 2015 results | 2.00 | +1.02 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +124.2% | +71.2pp | +84.0% | ✓ |
+| 2016-01-22 | $19.74 | Williams Q3 2015 results | 2.00 | +0.89 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +81.0% | +27.7pp | +50.5% | ✓ |
+| 2016-01-29 | $19.30 | Williams Q3 2015 results | 2.00 | +0.91 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.6% | +28.8pp | +54.3% | ✓ |
+| 2016-02-05 | $17.12 | Williams Q3 2015 results | 2.00 | +0.97 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +89.0% | +43.6pp | +74.3% | ✓ |
+| 2016-02-12 | $13.47 | Williams Q3 2015 results | 2.00 | +1.13 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +139.8% | +92.6pp | +121.6% | ✓ |
+| 2016-02-19 | $15.51 | Williams Q4 2015 results | 1.70 | -0.16 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +105.0% | +57.9pp | +92.6% | ✗ |
+| 2016-02-26 | $15.64 | Williams Q4 2015 results | 1.70 | -0.18 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +100.1% | +52.8pp | +91.0% | ✗ |
+| 2016-03-04 | $19.15 | Williams Q4 2015 results | 1.70 | -0.54 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.6% | +17.7pp | +55.9% | ✗ |
+| 2016-03-11 | $16.01 | Williams Q4 2015 results | 1.70 | -0.22 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +91.0% | +48.9pp | +86.3% | ✗ |
+| 2016-03-18 | $18.15 | Williams Q4 2015 results | 1.70 | -0.38 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +64.1% | +25.4pp | +64.2% | ✗ |
+| 2016-03-24 | $15.35 | Williams Q4 2015 results | 1.70 | -0.15 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +83.8% | +52.2pp | +93.9% | ✗ |
+| 2016-04-01 | $15.52 | Williams Q4 2015 results | 1.70 | -0.17 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +76.8% | +45.1pp | +91.4% | ✗ |
+| 2016-04-08 | $16.24 | Williams Q4 2015 results | 1.70 | -0.23 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +66.0% | +34.4pp | +82.2% | ✗ |
+| 2016-04-15 | $17.55 | Williams Q4 2015 results | 1.70 | -0.34 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +58.0% | +25.9pp | +68.0% | ✗ |
+| 2016-04-22 | $19.54 | Williams Q4 2015 results | 1.70 | -0.57 | 2.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +43.8% | +11.7pp | +50.5% | ✗ |
+| 2016-04-29 | $19.39 | Williams Q4 2015 results | 1.70 | -0.57 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +45.1% | +11.4pp | +51.1% | ✗ |
+| 2016-05-06 | $19.70 | Williams Q1 2016 results | 2.15 | -0.06 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.0% | +12.2pp | +48.3% | ✗ |
+| 2016-05-13 | $19.35 | Williams Q1 2016 results | 2.15 | -0.03 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +53.6% | +15.8pp | +50.6% | ✗ |
+| 2016-05-20 | $22.15 | Williams Q1 2016 results | 2.15 | -0.21 | 5.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.2% | +0.5pp | +31.3% | ✗ |
+| 2016-05-27 | $21.48 | Williams Q1 2016 results | 2.15 | -0.18 | 4.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.7% | +3.8pp | +35.1% | ✗ |
+| 2016-06-03 | $22.83 | Williams Q1 2016 results | 2.15 | -0.27 | 6.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.2% | -6.4pp | +27.0% | ✓ |
+| 2016-06-10 | $22.04 | Williams Q1 2016 results | 2.15 | -0.21 | 5.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.8% | -5.1pp | +31.3% | ✓ |
+| 2016-06-17 | $22.53 | Williams Q1 2016 results | 2.15 | -0.24 | 5.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +28.5% | -10.3pp | +28.3% | ✓ |
+| 2016-06-24 | $21.31 | Williams Q1 2016 results | 2.15 | -0.16 | 4.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.4% | +0.5pp | +35.5% | ✗ |
+| 2016-07-01 | $20.56 | Williams Q1 2016 results | 2.15 | -0.11 | 3.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.9% | +9.2pp | +40.2% | ✗ |
+| 2016-07-08 | $20.99 | Williams Q1 2016 results | 2.15 | -0.14 | 3.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.3% | +8.2pp | +37.1% | ✗ |
+| 2016-07-15 | $23.44 | Williams Q1 2016 results | 2.15 | -0.31 | 8.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.3% | -7.7pp | +22.5% | ✓ |
+| 2016-07-22 | $24.52 | Williams Q1 2016 results | 2.15 | -0.39 | 15.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.8% | -6.4pp | +16.8% | ✓ |
+| 2016-07-29 | $23.97 | Williams Q1 2016 results | 2.15 | -0.35 | 10.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +30.9% | -3.1pp | +19.3% | ✓ |
+| 2016-08-03 | $25.67 | Williams Q2 2016 results | 1.70 | -0.98 | 71.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.2% | -5.4pp | +11.3% | ✓ |
+| 2016-08-12 | $26.21 | Williams Q2 2016 results | 1.70 | -1.02 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.0% | -4.0pp | +9.1% | ✓ |
+| 2016-08-19 | $27.68 | Williams Q2 2016 results | 1.70 | -1.21 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.3% | -16.5pp | +3.3% | ✓ |
+| 2016-08-26 | $27.83 | Williams Q2 2016 results | 1.70 | -1.22 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.3% | -20.4pp | +2.9% | ✓ |
+| 2016-09-02 | $28.40 | Williams Q2 2016 results | 1.70 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.2% | -25.1pp | +0.8% | ✓ |
+| 2016-09-09 | $30.04 | Williams Q2 2016 results | 1.70 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.2% | -36.1pp | -4.7% | ✓ |
+| 2016-09-16 | $29.76 | Williams Q2 2016 results | 1.70 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.5% | -37.8pp | -4.0% | ✓ |
+| 2016-09-23 | $30.34 | Williams Q2 2016 results | 1.70 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.1% | -39.9pp | -6.0% | ✓ |
+| 2016-09-30 | $30.73 | Williams Q2 2016 results | 1.70 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.6% | -42.6pp | -7.3% | ✓ |
+| 2016-10-07 | $30.38 | Williams Q2 2016 results | 1.70 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.1% | -39.5pp | -6.4% | ✓ |
+| 2016-10-14 | $29.13 | Williams Q2 2016 results | 1.70 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.1% | -34.2pp | -2.6% | ✓ |
+| 2016-10-21 | $30.23 | Williams Q2 2016 results | 1.70 | -1.31 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.5% | -37.2pp | -6.3% | ✓ |
+| 2016-10-28 | $29.67 | Williams Q2 2016 results | 1.70 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.9% | -39.3pp | -4.8% | ✓ |
+| 2016-11-01 | $28.57 | Williams Q3 2016 results | 2.30 | -0.40 | 61.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.4% | -35.7pp | -1.3% | ✓ |
+| 2016-11-11 | $30.10 | Williams Q3 2016 results | 2.30 | -0.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.8% | -40.7pp | -6.6% | ✓ |
+| 2016-11-18 | $30.15 | Williams Q3 2016 results | 2.30 | -0.48 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.6% | -38.4pp | -6.9% | ✓ |
+| 2016-11-25 | $30.09 | Williams Q3 2016 results | 2.30 | -0.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.4% | -33.7pp | -6.9% | ✓ |
+| 2016-12-02 | $30.83 | Williams Q3 2016 results | 2.30 | -0.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.0% | -40.0pp | -9.3% | ✓ |
+| 2016-12-09 | $30.20 | Williams Q3 2016 results | 2.30 | -0.47 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.6% | -32.3pp | -7.7% | ✓ |
+| 2016-12-16 | $30.81 | Williams Q3 2016 results | 2.30 | -0.52 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.6% | -35.1pp | -9.8% | ✓ |
+| 2016-12-23 | $31.56 | Williams Q3 2016 results | 2.30 | -0.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.9% | -33.9pp | -12.5% | ✓ |
+| 2016-12-30 | $31.14 | Williams Q3 2016 results | 2.30 | -0.51 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -22.8% | -38.1pp | -11.8% | ✓ |
+| 2017-01-06 | $32.42 | Williams Q3 2016 results | 2.30 | -0.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -19.5% | -34.9pp | -15.7% | ✓ |
+| 2017-01-13 | $28.56 | Williams Q3 2016 results | 2.30 | -0.35 | 10.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.4% | -21.8pp | -4.9% | ✓ |
+| 2017-01-20 | $28.21 | Williams Q3 2016 results | 2.30 | -0.32 | 9.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.7% | -19.2pp | -4.1% | ✓ |
+| 2017-01-27 | $28.50 | Williams Q3 2016 results | 2.30 | -0.33 | 10.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.6% | -17.8pp | -5.5% | ✓ |
+| 2017-02-03 | $28.89 | Williams Q3 2016 results | 2.30 | -0.35 | 12.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.8% | -18.3pp | -7.1% | ✓ |
+| 2017-02-10 | $28.44 | Williams Q3 2016 results | 2.30 | -0.33 | 10.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.5% | -17.6pp | -5.8% | ✓ |
+| 2017-02-17 | $28.20 | Williams Q4 2016 results | 2.60 | +0.24 | 4.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.8% | -16.4pp | -5.2% | ✓ |
+| 2017-02-24 | $27.97 | Williams Q4 2016 results | 2.60 | +0.25 | 4.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.1% | -16.0pp | -4.5% | ✓ |
+| 2017-03-03 | $29.65 | Williams Q4 2016 results | 2.60 | +0.17 | 6.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.1% | -20.6pp | -10.0% | ✓ |
+| 2017-03-10 | $28.92 | Williams Q4 2016 results | 2.60 | +0.21 | 5.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.2% | -17.4pp | -7.7% | ✓ |
+| 2017-03-17 | $28.57 | Williams Q4 2016 results | 2.60 | +0.23 | 4.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.7% | -17.2pp | -6.6% | ✓ |
+| 2017-03-24 | $28.69 | Williams Q4 2016 results | 2.60 | +0.22 | 5.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.4% | -15.3pp | -6.8% | ✓ |
+| 2017-03-31 | $29.59 | Williams Q4 2016 results | 2.60 | +0.17 | 6.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.0% | -18.1pp | -9.4% | ✓ |
+| 2017-04-07 | $30.35 | Williams Q4 2016 results | 2.60 | +0.14 | 7.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.6% | -22.4pp | -11.4% | ✓ |
+| 2017-04-13 | $30.06 | Williams Q4 2016 results | 2.60 | +0.17 | 5.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.1% | -24.1pp | -10.3% | ✓ |
+| 2017-04-21 | $30.01 | Williams Q4 2016 results | 2.60 | +0.17 | 5.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.2% | -24.8pp | -10.0% | ✓ |
+| 2017-04-28 | $30.63 | Williams Q4 2016 results | 2.60 | +0.14 | 6.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.6% | -25.9pp | -11.6% | ✓ |
+| 2017-05-05 | $30.25 | Williams Q1 2017 results | 2.75 | +0.49 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.1% | -26.9pp | -10.4% | ✓ |
+| 2017-05-12 | $30.32 | Williams Q1 2017 results | 2.75 | +0.48 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.4% | -25.2pp | -10.5% | ✓ |
+| 2017-05-19 | $30.20 | Williams Q1 2017 results | 2.75 | +0.49 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.2% | -24.4pp | -10.2% | ✓ |
+| 2017-05-26 | $29.69 | Williams Q1 2017 results | 2.75 | +0.52 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.2% | -21.4pp | -8.6% | ✓ |
+| 2017-06-02 | $28.88 | Williams Q1 2017 results | 2.75 | +0.59 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +0.5% | -16.4pp | -6.1% | ✓ |
+| 2017-06-09 | $29.39 | Williams Q1 2017 results | 2.75 | +0.55 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.7% | -18.6pp | -7.6% | ✓ |
+| 2017-06-16 | $29.12 | Williams Q1 2017 results | 2.75 | +0.58 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +2.0% | -20.9pp | -6.7% | ✓ |
+| 2017-06-23 | $28.75 | Williams Q1 2017 results | 2.75 | +0.60 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +5.8% | -19.4pp | -5.6% | ✓ |
+| 2017-06-30 | $30.28 | Williams Q1 2017 results | 2.75 | +0.50 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.6% | -23.9pp | -10.3% | ✓ |
+| 2017-07-07 | $30.41 | Williams Q1 2017 results | 2.75 | +0.49 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.2% | -25.4pp | -10.6% | ✓ |
+| 2017-07-14 | $31.43 | Williams Q1 2017 results | 2.75 | +0.44 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +0.4% | -26.2pp | -13.5% | ✓ |
+| 2017-07-21 | $31.45 | Williams Q1 2017 results | 2.75 | +0.44 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -3.7% | -28.3pp | -13.5% | ✓ |
+| 2017-07-28 | $31.99 | Williams Q1 2017 results | 2.75 | +0.41 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.9% | -39.4pp | -15.1% | ✓ |
+| 2017-08-04 | $30.98 | Williams Q2 2017 results | 2.60 | +0.18 | 5.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.5% | -32.9pp | -12.7% | ✓ |
+| 2017-08-11 | $30.08 | Williams Q2 2017 results | 2.60 | +0.23 | 4.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.2% | -34.9pp | -10.6% | ✓ |
+| 2017-08-18 | $29.07 | Williams Q2 2017 results | 2.60 | +0.29 | 3.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.6% | -33.8pp | -8.0% | ✓ |
+| 2017-08-25 | $29.39 | Williams Q2 2017 results | 2.60 | +0.27 | 4.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.9% | -33.6pp | -9.4% | ✓ |
+| 2017-09-01 | $30.06 | Williams Q2 2017 results | 2.60 | +0.23 | 4.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.4% | -34.6pp | -11.9% | ✓ |
+| 2017-09-08 | $29.69 | Williams Q2 2017 results | 2.60 | +0.26 | 4.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.6% | -35.7pp | -11.1% | ✓ |
+| 2017-09-15 | $30.30 | Williams Q2 2017 results | 2.60 | +0.21 | 4.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.2% | -33.7pp | -13.1% | ✓ |
+| 2017-09-22 | $30.00 | Williams Q2 2017 results | 2.60 | +0.23 | 4.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.3% | -32.1pp | -12.5% | ✓ |
+| 2017-09-29 | $30.01 | Williams Q2 2017 results | 2.60 | +0.23 | 4.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.0% | -31.8pp | -12.7% | ✓ |
+| 2017-10-06 | $30.11 | Williams Q2 2017 results | 2.60 | +0.23 | 4.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.2% | -32.0pp | -13.2% | ✓ |
+| 2017-10-13 | $29.87 | Williams Q2 2017 results | 2.60 | +0.25 | 4.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.3% | -33.7pp | -12.8% | ✓ |
+| 2017-10-20 | $29.33 | Williams Q2 2017 results | 2.60 | +0.29 | 4.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.3% | -32.3pp | -11.5% | ✓ |
+| 2017-10-27 | $28.62 | Williams Q2 2017 results | 2.60 | +0.35 | 3.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.0% | -30.1pp | -9.4% | ✓ |
+| 2017-11-03 | $28.26 | Williams Q3 2017 results | 2.00 | -0.59 | 35.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -9.1% | -31.6pp | -8.4% | ✓ |
+| 2017-11-10 | $28.62 | Williams Q3 2017 results | 2.00 | -0.62 | 70.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.0% | -36.8pp | -9.8% | ✓ |
+| 2017-11-17 | $27.26 | Williams Q3 2017 results | 2.00 | -0.53 | 14.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.7% | -32.7pp | -5.5% | ✓ |
+| 2017-11-24 | $28.07 | Williams Q3 2017 results | 2.00 | -0.58 | 28.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -7.7% | -31.2pp | -8.4% | ✓ |
+| 2017-12-01 | $29.29 | Williams Q3 2017 results | 2.00 | -0.67 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.9% | -35.7pp | -12.3% | ✓ |
+| 2017-12-08 | $28.55 | Williams Q3 2017 results | 2.00 | -0.60 | 59.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -12.8% | -35.4pp | -10.3% | ✓ |
+| 2017-12-15 | $29.73 | Williams Q3 2017 results | 2.00 | -0.68 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.9% | -36.4pp | -13.9% | ✓ |
+| 2017-12-22 | $30.31 | Williams Q3 2017 results | 2.00 | -0.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.0% | -35.9pp | -15.5% | ✓ |
+| 2017-12-29 | $30.49 | Williams Q3 2017 results | 2.00 | -0.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.2% | -38.2pp | -15.8% | ✓ |
