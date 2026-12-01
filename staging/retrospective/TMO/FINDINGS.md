@@ -266,3 +266,89 @@ What the labels say (hindsight):
 - **The FAIR dates** (March-April 2020's fall; August 2021) split: the three of 2020 beat SPY by +21%, the five of 2021 lagged it by 2%.
 - **Robustness:** the 162 robust RICH dates beat SPY by +33.6% on average; the 14 RICH dates where a variant disagrees lagged it by 12.0%
   (12 of them September-December 2021, two in February-March 2020).
+
+## TMO 2022-2026 (hindsight: hypotheses, never inputs)
+
+Written in the session that built the 256 dates of 2022-01-07 to 2026-11-27 (retro/README.md, "TMO 2022-2026"), after the build,
+validation, controls and firewall were committed, and without reading this file's 2008-2021 sections. Outcomes were computed on
+2026-12-01, serially after one price-cache refresh, every cached price file checked to parse. **The horizons are short at the end:** the
+2-year horizon exists for the 152 dates to late 2024, the 1-year for 204, the 6-month for 230; the 2025 and 2026 rows are partial and say
+little. Tables: `python3 retro/generators/tmo/findings_tables_2226.py`.
+
+256 dates with an outcome; 0 without (): no close after AS_OF yet
+horizons reached: 6m 230, 1y 204, 2y 152
+
+By class (all dates with an outcome):
+
+| group | dates | 6m vs SPY | 1y TR (n) | 1y vs SPY | 2y TR (n) | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y call hit |
+|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 84 | +9.9% | +11.0% (61) | -12.1% | +11.1% (36) | -41.2% (-39.9%) | +19.8% | -26.3% | 0 of 36 |
+| FAIR | 30 | -10.6% | +0.1% (23) | -18.3% | +6.5% (14) | -37.5% (-34.0%) | +2.1% | -27.6% | 0 of 14 |
+| RICH | 142 | -13.4% | -2.6% (120) | -17.5% | -5.8% (102) | -42.9% (-48.2%) | -3.1% | -31.0% | 98 of 102 |
+
+By legacy tier:
+
+| group | dates | 6m vs SPY | 1y TR (n) | 1y vs SPY | 2y TR (n) | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y call hit |
+|---|---|---|---|---|---|---|---|---|---|
+| BUY | 118 | +4.5% | +6.2% (100) | -13.0% | +3.1% (78) | -41.8% (-39.9%) | +9.8% | -28.7% | 31 of 78 |
+| ACCUMULATE | 35 | -10.8% | +5.7% (29) | -16.5% | -9.1% (22) | -50.8% (-54.9%) | +3.4% | -29.1% | 19 of 22 |
+| WATCHLIST | 27 | -18.6% | +8.0% (20) | -9.4% | +8.8% (7) | -26.3% (-45.4%) | +9.4% | -27.5% | 4 of 7 |
+| AVOID | 76 | -15.6% | -10.7% (55) | -23.4% | -4.6% (45) | -40.3% (-43.8%) | -6.8% | -30.0% | 44 of 45 |
+
+By year and class:
+
+| group | dates | 6m vs SPY | 1y TR (n) | 1y vs SPY | 2y TR (n) | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y call hit |
+|---|---|---|---|---|---|---|---|---|---|
+| 2022 CHEAP | 22 | -1.7% | -4.1% (22) | -18.8% | +9.0% (22) | -40.5% (-41.3%) | +3.5% | -28.7% | 0 of 22 |
+| 2022 FAIR | 7 | -2.3% | -5.3% (7) | -17.2% | +3.0% (7) | -36.7% (-32.0%) | -3.9% | -28.7% | 0 of 7 |
+| 2022 RICH | 23 | +2.1% | -3.3% (23) | -2.1% | -1.6% (23) | -26.6% (-19.9%) | -6.2% | -29.2% | 23 of 23 |
+| 2023 CHEAP | 14 | -0.3% | +15.9% (14) | -18.0% | +14.2% (14) | -42.2% (-36.3%) | +2.8% | -36.9% | 0 of 14 |
+| 2023 FAIR | 3 | -7.3% | +5.8% (3) | -21.1% | +4.3% (3) | -44.8% (-38.2%) | -5.2% | -37.5% | 0 of 3 |
+| 2023 RICH | 35 | -14.5% | +5.1% (35) | -20.9% | -13.6% (35) | -58.1% (-58.0%) | -0.9% | -33.1% | 35 of 35 |
+| 2024 FAIR | 4 | -13.4% | +1.8% (4) | -23.9% | +14.3% (4) | -33.3% (-34.0%) | -8.0% | -37.5% | 0 of 4 |
+| 2024 RICH | 48 | -15.1% | -13.0% (48) | -27.7% | -1.8% (44) | -39.2% (-43.8%) | -7.7% | -37.0% | 40 of 44 |
+| 2025 CHEAP | 25 | +15.2% | +21.5% (25) | -2.8% | - (0) | - (-) | +43.7% | -31.5% | 0 of 0 |
+| 2025 FAIR | 9 | -17.8% | +1.5% (9) | -15.7% | - (0) | - (-) | +13.7% | -31.5% | 0 of 0 |
+| 2025 RICH | 18 | -24.8% | +14.5% (14) | +0.4% | - (0) | - (-) | +12.4% | -32.6% | 0 of 0 |
+| 2026 CHEAP | 23 | +26.8% | - (0) | - | - (0) | - (-) | - | -11.8% | 0 of 0 |
+| 2026 FAIR | 7 | -6.3% | - (0) | - | - (0) | - (-) | - | -11.5% | 0 of 0 |
+| 2026 RICH | 18 | -20.6% | - (0) | - | - (0) | - (-) | - | -11.7% | 0 of 0 |
+
+By class and robustness (robust: all eight variants give the same class):
+
+| group | dates | 6m vs SPY | 1y TR (n) | 1y vs SPY | 2y TR (n) | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y call hit |
+|---|---|---|---|---|---|---|---|---|---|
+| CHEAP robust | 47 | +15.6% | +11.6% (35) | -15.0% | +18.5% (19) | -38.3% (-38.8%) | +24.4% | -26.8% | 0 of 19 |
+| CHEAP not robust | 37 | +2.4% | +10.2% (26) | -8.1% | +2.7% (17) | -44.5% (-47.7%) | +13.7% | -25.6% | 0 of 17 |
+| FAIR robust | 6 | -12.2% | +1.0% (6) | -24.9% | +12.9% (6) | -34.7% (-34.8%) | -7.4% | -37.5% | 0 of 6 |
+| FAIR not robust | 24 | -10.1% | -0.3% (17) | -15.9% | +1.7% (8) | -39.5% (-32.9%) | +5.5% | -25.1% | 0 of 8 |
+| RICH robust | 86 | -13.8% | -6.9% (73) | -21.4% | -7.2% (65) | -43.7% (-45.3%) | -5.7% | -32.5% | 63 of 65 |
+| RICH not robust | 56 | -12.7% | +4.0% (47) | -11.5% | -3.3% (37) | -41.4% (-53.7%) | +1.0% | -28.6% | 35 of 37 |
+
+SPY-relative excess by class, share of dates beating SPY (dates with the horizon):
+- CHEAP 1y: 11 of 61
+- CHEAP 2y: 0 of 36
+- FAIR 1y: 2 of 23
+- FAIR 2y: 0 of 14
+- RICH 1y: 25 of 120
+- RICH 2y: 4 of 102
+
+What the labels suggest (hypotheses to test on other tickers and periods, not rules to fold back):
+
+- **TMO lagged SPY over two years on almost every date of 2022-2024** (2y excess -26% to -58% by group; 4 of 152 dates beat it). In
+  that stretch any class that is not RICH is "wrong" by the 2-year check: RICH hits 98 of 102, CHEAP 0 of 36, FAIR 0 of 14. The
+  classes ranked the dates only weakly: CHEAP dates still had the best absolute 2-year return (+11.1% against RICH -5.8%) and the best
+  average price in months 12-24 (+19.8% against -3.1%).
+- **The 2022 CHEAP calls rested on FY2021's GAAP EPS of $19.46, with $9.23 billion of COVID-19 response revenue in it** (the build kept
+  it as operating results). The earnings fell to $17.63 and $15.45 in the next two years, so the 2022 multiples that looked at or below
+  the window's median were on a peak. The excluded-COVID-years variant (FY2020 and FY2021 as gaps) moved 23 CHEAP dates to RICH (from
+  2022-04-29; not all of them in 2022): on those dates the label sides with the variant the build did not take. Hypothesis: a year inflated by a demand shock the company itself sizes (the
+  release's own "COVID-19 response revenue") deserves the one-off test even when no filing lists it as one; testing it needs a rule
+  written before outcomes, on other tickers' shock years.
+- **The adjusted-EPS anchor would have made it worse:** that variant turned 96 RICH dates of 2022-2024 CHEAP, and the RICH dates of 2022-2024
+  lagged SPY by 27-58% on average over two years (by year). GAAP as the anchor is again the call the labels side with in this period.
+- **2025-2026 (partial):** the CHEAP dates of 2025 returned +21.5% over one year (still -2.8% against SPY) with the average price in months
+  12-24 +43.7% so far, and the CHEAP dates of 2026 lead SPY by +26.8% over six months, while the RICH dates of 2025-2026 trail it by 21-25%
+  over six months. Too few horizons to score.
+- **Robustness:** the robust RICH dates (all eight variants agree) hit 63 of 65; the robust CHEAP dates still missed (0 of 19), so
+  agreement across the method's own variants did not protect against the earnings peak.

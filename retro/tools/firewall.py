@@ -51,6 +51,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 TMO          # its 2010-2013 dates (cutoffs at each print, vintage and dividend of the range)
     python3 retro/tools/firewall.py 2018-01-01 TMO          # its 2014-2017 dates (cutoffs at each print, vintage and live theme of the range)
     python3 retro/tools/firewall.py 2022-01-01 TMO          # its 2018-2021 dates (cutoffs at each print, vintage, guide 8-K, dividend and live theme)
+    python3 retro/tools/firewall.py 2026-11-28 TMO          # its 2022-2026 dates (cutoffs at each print, vintage, guide, dividend and live theme)
     python3 retro/tools/firewall.py 2009-01-01 AXP          # the AXP series (American Express Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 WFC          # the WFC series (Wells Fargo & Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 WMB          # the WMB series (The Williams Companies, Inc.) in staging/retrospective
@@ -250,7 +251,8 @@ with planted texts, figures, groups, window start and an excluded year, a later 
 year and the cutoff's year, and a later dividend (from TMO 2010-2013 in TMO's own encoding, with planted sales and cloud readings
 on the vintage and its full-year actuals; from TMO 2014-2017 also a planted reading of the later themes on the vintage and a later dollar
 range with no stated growth for every guided year; from TMO 2018-2021 also planted EV and CRYPTO readings and kind on the vintage, and a
-later withdrawal and next-quarter organic growth range for every quarter of every guided year); AXP: a print
+later withdrawal and next-quarter organic growth range for every quarter of every guided year; from TMO 2022-2026 also planted GENAI
+and GLP1 readings on the vintage and a planted Core organic growth figure on every later guide); AXP: a print
 whose revenues, billed business, provisions, expenses, margins, EPS, notes, outlook words and raw figures are absurd, with absurd full-year
 actuals for the year after the latest vintage (or Q4 print) before CUTOFF that restate every earlier year, a later vintage with planted
 texts, figures, groups, exchange, kind, window start and an excluded year, a later EPS range, EPS growth range and withdrawal for every
@@ -740,7 +742,8 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                            q_sales_note="PLANTED", rev_words="PLANTED"),
                "AXP": dict(kind="eps_range", eps_lo=0.1, eps_hi=0.2, note="PLANTED"),
                "TMO": dict(rev_growth=[-50, -40], rev_guide_usd_b=[0.01, 0.02], rev_basis="PLANTED", eps_adj=[0.01, 0.02],
-                           adj_note="PLANTED", adj_only_quote="PLANTED", quote="PLANTED"),
+                           adj_note="PLANTED", adj_only_quote="PLANTED", quote="PLANTED",
+                           core_organic=[-50, -40]),                     # (TMO 2022-2026) a Core organic growth figure, display
                "SYK": dict(eps_guide_note="PLANTED", eps_quote="PLANTED", rev_guide_cc=[-50, -40], rev_quote="PLANTED",
                            fx_guide=[-50, -40], fx_quote="PLANTED", prelim_quote="PLANTED", rev_note="PLANTED",
                            # (SYK 2010-2013) EPS words with a bound, and the organic basis of a sales range
@@ -2595,6 +2598,7 @@ try:
                  sales_note="PLANTED", cloud_note="PLANTED",           # (TMO 2010-2013) the vintages' sales and cloud readings
                  theme_note="PLANTED",                                 # (TMO 2014-2017) the later themes' reading of the 10-Ks
                  ev_note="PLANTED", crypto_note="PLANTED", kind="CYCLICAL",   # (TMO 2018-2021) EV and CRYPTO readings, the kind
+                 ai_note="PLANTED", glp1_note="PLANTED",               # (TMO 2022-2026) GENAI and GLP1 readings
                  prev_fy_sales_growth=-60.0, prev_fy_organic_growth=-60.0, prev_fy_organic_note="PLANTED", dividend_annual=9.99,
                  dividend_note="PLANTED", ocf_b=99.0, capex_b=99.0, fcf_b=99.0, fcf_label="PLANTED", cash_return_text="PLANTED",
                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", pe_window_start="2099-01-01", fy_label="FY99",

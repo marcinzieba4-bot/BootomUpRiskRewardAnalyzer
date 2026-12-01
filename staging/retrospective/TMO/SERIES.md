@@ -736,3 +736,259 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $651.07 | - | 2.40 | -0.82 | 5.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.0% | -24.9pp | -18.5% | ✓ |
 | 2021-12-23 | $650.70 | - | 2.40 | -0.81 | 4.92x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -18.3% | -21.7pp | -18.5% | ✓ |
 | 2021-12-31 | $667.24 | - | 2.40 | -0.86 | 6.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.1% | -22.9pp | -20.6% | ✓ |
+| 2022-01-07 | $607.07 | - | 2.40 | -0.65 | 2.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -12.1% | -15.2pp | -12.8% | ✓ |
+| 2022-01-14 | $594.80 | - | 2.40 | -0.59 | 2.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -8.0% | -13.4pp | -11.1% | ✓ |
+| 2022-01-21 | $580.33 | - | 2.40 | -0.52 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -4.5% | -17.6pp | -9.0% | ✓ |
+| 2022-01-28 | $572.03 | - | 2.40 | -0.47 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -3.9% | -17.1pp | -7.8% | ✓ |
+| 2022-02-03 | $594.93 | - | 1.65 | -1.03 | 0.87x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.8% | -20.4pp | -11.4% | ✓ |
+| 2022-02-11 | $566.29 | - | 1.65 | -0.87 | 0.66x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.3% | -19.0pp | -7.0% | ✓ |
+| 2022-02-18 | $537.14 | - | 1.65 | -0.70 | 0.51x | BUY | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +2.5% | -15.5pp | -2.0% | ✓ |
+| 2022-02-25 | $549.83 | - | 1.65 | -0.77 | 0.56x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +3.2% | -15.8pp | -4.3% | ✓ |
+| 2022-03-04 | $547.32 | - | 1.65 | -0.75 | 0.53x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +6.7% | -14.8pp | -3.7% | ✓ |
+| 2022-03-11 | $529.81 | - | 1.65 | -0.66 | 0.44x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +13.6% | -11.2pp | -0.4% | ✓ |
+| 2022-03-18 | $589.09 | - | 1.65 | -0.99 | 0.74x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.1% | -19.4pp | -10.3% | ✓ |
+| 2022-03-25 | $574.29 | - | 1.65 | -0.91 | 0.64x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.3% | -17.4pp | -7.8% | ✓ |
+| 2022-04-01 | $592.34 | - | 1.65 | -1.01 | 0.74x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.1% | -20.3pp | -10.6% | ✓ |
+| 2022-04-08 | $608.86 | - | 1.65 | -1.08 | 0.85x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -4.5% | -23.3pp | -13.0% | ✓ |
+| 2022-04-14 | $568.90 | - | 1.65 | -0.88 | 0.58x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.2% | -19.9pp | -7.0% | ✓ |
+| 2022-04-22 | $561.28 | - | 1.65 | -0.82 | 0.54x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -1.8% | -22.2pp | -5.8% | ✓ |
+| 2022-04-29 | $552.92 | - | 2.00 | -0.42 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +4.8% | -22.2pp | -4.3% | ✗ |
+| 2022-05-06 | $546.68 | - | 2.00 | -0.38 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +5.4% | -23.4pp | -3.1% | ✗ |
+| 2022-05-13 | $541.42 | - | 2.00 | -0.35 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +9.6% | -23.4pp | -2.0% | ✗ |
+| 2022-05-20 | $555.15 | - | 2.00 | -0.43 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +7.5% | -31.9pp | -4.2% | ✗ |
+| 2022-05-27 | $572.35 | - | 2.00 | -0.53 | 0.58x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +2.5% | -28.2pp | -6.8% | ✓ |
+| 2022-06-03 | $558.10 | - | 2.00 | -0.44 | 0.50x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +2.5% | -29.2pp | -4.3% | ✗ |
+| 2022-06-10 | $526.88 | - | 2.00 | -0.26 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.9% | -29.9pp | +1.6% | ✗ |
+| 2022-06-17 | $500.90 | - | 2.00 | -0.08 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.0% | -38.8pp | +7.1% | ✗ |
+| 2022-06-24 | $544.81 | - | 2.00 | -0.37 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.4% | -38.2pp | -1.5% | ✗ |
+| 2022-07-01 | $548.27 | - | 2.00 | -0.38 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -0.7% | -47.2pp | -2.0% | ✗ |
+| 2022-07-08 | $553.71 | - | 2.00 | -0.42 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -2.6% | -48.9pp | -2.9% | ✗ |
+| 2022-07-15 | $538.87 | - | 2.00 | -0.32 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.6% | -47.7pp | -0.1% | ✗ |
+| 2022-07-22 | $561.54 | - | 2.00 | -0.46 | 0.49x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -2.2% | -46.0pp | -4.1% | ✗ |
+| 2022-07-29 | $598.41 | - | 2.15 | -0.52 | 0.69x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +1.4% | -34.1pp | -10.0% | ✓ |
+| 2022-08-05 | $590.26 | - | 2.15 | -0.48 | 0.63x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +1.8% | -26.6pp | -8.5% | ✗ |
+| 2022-08-12 | $603.21 | - | 2.15 | -0.54 | 0.70x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -0.2% | -28.2pp | -10.3% | ✓ |
+| 2022-08-19 | $588.55 | - | 2.15 | -0.47 | 0.60x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +3.7% | -32.0pp | -7.8% | ✗ |
+| 2022-08-26 | $563.71 | - | 2.15 | -0.31 | 0.47x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +7.9% | -33.7pp | -3.5% | ✗ |
+| 2022-09-02 | $543.55 | - | 2.15 | -0.19 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.7% | -33.4pp | +0.2% | ✗ |
+| 2022-09-09 | $569.40 | - | 2.15 | -0.35 | 0.49x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +9.4% | -28.2pp | -4.1% | ✗ |
+| 2022-09-16 | $541.28 | - | 2.15 | -0.17 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.0% | -35.0pp | +1.3% | ✗ |
+| 2022-09-23 | $520.79 | - | 2.15 | -0.05 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.7% | -40.7pp | +5.7% | ✗ |
+| 2022-09-30 | $507.19 | - | 2.15 | +0.04 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.5% | -41.9pp | +9.0% | ✗ |
+| 2022-10-07 | $523.61 | - | 2.15 | -0.06 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.9% | -45.3pp | +5.9% | ✗ |
+| 2022-10-14 | $503.05 | - | 2.15 | +0.08 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.6% | -46.6pp | +10.7% | ✗ |
+| 2022-10-21 | $496.74 | - | 2.15 | +0.12 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.4% | -39.1pp | +12.6% | ✗ |
+| 2022-10-27 | $498.32 | - | 1.85 | -0.19 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.8% | -44.1pp | +12.7% | ✗ |
+| 2022-11-04 | $495.55 | - | 1.85 | -0.16 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.7% | -42.3pp | +13.8% | ✗ |
+| 2022-11-11 | $538.68 | - | 1.85 | -0.44 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +2.1% | -51.6pp | +5.0% | ✗ |
+| 2022-11-18 | $535.24 | - | 1.85 | -0.43 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -5.8% | -57.7pp | +6.0% | ✗ |
+| 2022-11-25 | $551.25 | - | 1.85 | -0.52 | 0.33x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -6.2% | -58.1pp | +2.9% | ✓ |
+| 2022-12-02 | $563.00 | - | 1.85 | -0.60 | 0.38x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -5.4% | -57.0pp | +0.9% | ✓ |
+| 2022-12-09 | $560.23 | - | 1.85 | -0.57 | 0.36x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -3.6% | -60.8pp | +1.6% | ✓ |
+| 2022-12-16 | $536.44 | - | 1.85 | -0.43 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -0.6% | -62.0pp | +6.1% | ✗ |
+| 2022-12-23 | $540.68 | - | 1.85 | -0.46 | 0.27x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -2.3% | -61.2pp | +5.3% | ✗ |
+| 2022-12-30 | $550.69 | - | 1.85 | -0.52 | 0.30x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -5.2% | -62.6pp | +3.4% | ✓ |
+| 2023-01-06 | $535.00 | - | 1.85 | -0.41 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +1.0% | -56.0pp | +6.4% | ✗ |
+| 2023-01-13 | $583.84 | - | 1.85 | -0.73 | 0.45x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -4.3% | -53.7pp | -2.5% | ✓ |
+| 2023-01-20 | $593.66 | - | 1.85 | -0.78 | 0.50x | BUY | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -5.2% | -59.6pp | -4.1% | ✓ |
+| 2023-01-27 | $573.63 | - | 1.85 | -0.66 | 0.39x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +2.3% | -48.9pp | -0.6% | ✓ |
+| 2023-02-02 | $587.07 | - | 2.15 | -0.86 | 1.27x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +2.3% | -45.4pp | -2.8% | ✓ |
+| 2023-02-10 | $571.41 | - | 2.15 | -0.77 | 1.10x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -2.7% | -54.3pp | -0.0% | ✓ |
+| 2023-02-17 | $559.70 | - | 2.15 | -0.60 | 0.97x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -4.4% | -57.5pp | +2.0% | ✓ |
+| 2023-02-24 | $542.79 | - | 2.15 | -0.50 | 0.83x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -0.8% | -54.9pp | +5.1% | ✓ |
+| 2023-03-03 | $559.44 | - | 2.15 | -0.60 | 0.96x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -5.9% | -53.7pp | +1.8% | ✓ |
+| 2023-03-10 | $543.83 | - | 2.15 | -0.51 | 0.83x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -2.6% | -51.4pp | +4.5% | ✓ |
+| 2023-03-17 | $547.34 | - | 2.15 | -0.52 | 0.86x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -4.5% | -53.1pp | +3.6% | ✓ |
+| 2023-03-24 | $558.26 | - | 2.15 | -0.59 | 0.94x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -6.3% | -54.9pp | +1.3% | ✓ |
+| 2023-03-31 | $576.37 | - | 2.15 | -0.78 | 1.12x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -12.7% | -51.8pp | -2.0% | ✓ |
+| 2023-04-06 | $575.35 | - | 2.15 | -0.77 | 1.09x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -23.4% | -50.2pp | -2.2% | ✓ |
+| 2023-04-14 | $588.84 | - | 2.15 | -0.85 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.2% | -57.3pp | -5.0% | ✓ |
+| 2023-04-21 | $571.68 | - | 2.15 | -0.75 | 1.05x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -25.7% | -53.7pp | -2.5% | ✓ |
+| 2023-04-27 | $543.02 | - | 1.15 | -1.48 | 0.80x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.3% | -58.2pp | +2.3% | ✓ |
+| 2023-05-05 | $546.38 | - | 1.15 | -1.51 | 0.82x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.2% | -62.1pp | +1.0% | ✓ |
+| 2023-05-12 | $524.65 | - | 1.15 | -1.37 | 0.67x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.0% | -62.0pp | +4.5% | ✓ |
+| 2023-05-19 | $527.38 | - | 1.15 | -1.39 | 0.69x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.9% | -66.4pp | +3.3% | ✓ |
+| 2023-05-26 | $522.02 | - | 1.15 | -1.35 | 0.65x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.0% | -65.2pp | +3.8% | ✓ |
+| 2023-06-02 | $520.14 | - | 1.15 | -1.34 | 0.64x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.2% | -64.9pp | +3.5% | ✓ |
+| 2023-06-09 | $518.18 | - | 1.15 | -1.32 | 0.63x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -20.6% | -63.3pp | +3.2% | ✓ |
+| 2023-06-16 | $537.30 | - | 1.15 | -1.45 | 0.75x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -24.0% | -64.0pp | -1.1% | ✓ |
+| 2023-06-23 | $524.21 | - | 1.15 | -1.35 | 0.66x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -23.1% | -64.8pp | +0.9% | ✓ |
+| 2023-06-30 | $521.75 | - | 1.15 | -1.34 | 0.65x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.7% | -64.2pp | +0.8% | ✓ |
+| 2023-07-07 | $513.73 | - | 1.15 | -1.28 | 0.59x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.9% | -62.6pp | +2.0% | ✓ |
+| 2023-07-14 | $529.36 | - | 1.15 | -1.39 | 0.69x | BUY | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -19.1% | -61.2pp | -1.4% | ✓ |
+| 2023-07-21 | $562.19 | - | 1.15 | -1.60 | 0.94x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -27.4% | -69.6pp | -7.6% | ✓ |
+| 2023-07-27 | $560.02 | - | 2.00 | -0.76 | 0.91x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -14.0% | -57.9pp | -7.6% | ✓ |
+| 2023-08-04 | $548.64 | - | 2.00 | -0.69 | 0.82x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -14.4% | -58.8pp | -6.3% | ✓ |
+| 2023-08-11 | $543.78 | - | 2.00 | -0.66 | 0.78x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -14.4% | -60.2pp | -5.9% | ✓ |
+| 2023-08-18 | $532.38 | - | 2.00 | -0.58 | 0.70x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -7.8% | -58.4pp | -4.4% | ✓ |
+| 2023-08-25 | $541.59 | - | 2.00 | -0.64 | 0.77x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | -8.8% | -58.0pp | -6.4% | ✓ |
+| 2023-09-01 | $557.22 | - | 2.00 | -0.75 | 0.89x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -11.0% | -57.1pp | -9.5% | ✓ |
+| 2023-09-08 | $518.27 | - | 2.00 | -0.50 | 0.61x | BUY | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | -5.3% | -54.1pp | -3.0% | ✓ |
+| 2023-09-15 | $515.53 | - | 2.00 | -0.48 | 0.60x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -7.3% | -59.2pp | -3.1% | ✗ |
+| 2023-09-22 | $502.79 | - | 2.00 | -0.39 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -4.9% | -63.1pp | -1.1% | ✗ |
+| 2023-09-29 | $506.17 | - | 2.00 | -0.41 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -8.1% | -66.7pp | -2.4% | ✗ |
+| 2023-10-06 | $498.55 | - | 2.00 | -0.36 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +9.7% | -49.9pp | -1.2% | ✗ |
+| 2023-10-13 | $482.85 | - | 2.00 | -0.27 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.3% | -47.7pp | +1.7% | ✗ |
+| 2023-10-20 | $464.36 | - | 2.00 | -0.16 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.8% | -45.0pp | +5.5% | ✗ |
+| 2023-10-26 | $440.16 | - | 2.50 | +0.43 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.8% | -36.8pp | +11.2% | ✗ |
+| 2023-11-03 | $454.74 | - | 2.50 | +0.38 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.9% | -35.6pp | +7.7% | ✗ |
+| 2023-11-10 | $448.43 | - | 2.50 | +0.40 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +29.2% | -28.7pp | +9.3% | ✗ |
+| 2023-11-17 | $466.42 | - | 2.50 | +0.29 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.3% | -28.5pp | +5.3% | ✗ |
+| 2023-11-24 | $490.78 | - | 2.50 | +0.15 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.1% | -29.9pp | +0.3% | ✗ |
+| 2023-12-01 | $496.13 | - | 2.50 | +0.12 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.6% | -32.7pp | -0.5% | ✗ |
+| 2023-12-08 | $489.77 | - | 2.50 | +0.16 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.7% | -35.0pp | +1.0% | ✗ |
+| 2023-12-15 | $518.03 | - | 2.50 | -0.01 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.8% | -35.9pp | -4.4% | ✗ |
+| 2023-12-22 | $529.05 | - | 2.50 | -0.08 | 0.68x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +9.4% | -38.2pp | -6.2% | ✗ |
+| 2023-12-29 | $530.79 | - | 2.50 | -0.10 | 0.69x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +10.8% | -36.9pp | -6.3% | ✗ |
+| 2024-01-05 | $531.23 | - | 2.50 | -0.10 | 0.69x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +15.7% | -34.4pp | -6.2% | ✗ |
+| 2024-01-12 | $544.32 | - | 2.50 | -0.18 | 0.79x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +13.7% | -35.2pp | -8.2% | ✗ |
+| 2024-01-19 | $551.75 | - | 2.50 | -0.23 | 0.84x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +12.7% | -33.6pp | -9.3% | ✗ |
+| 2024-01-26 | $547.33 | - | 2.50 | -0.20 | 0.81x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +15.1% | -30.0pp | -8.3% | ✗ |
+| 2024-02-01 | $552.23 | - | 2.10 | -1.13 | 2.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +5.4% | -39.0pp | -9.1% | ✓ |
+| 2024-02-09 | $550.75 | - | 2.10 | -1.12 | 2.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -0.1% | -41.4pp | -8.9% | ✓ |
+| 2024-02-16 | $547.84 | - | 2.10 | -1.11 | 2.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -7.3% | -46.6pp | -8.5% | ✓ |
+| 2024-02-23 | $564.71 | - | 2.10 | -1.16 | 3.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -8.0% | -45.2pp | -11.3% | ✓ |
+| 2024-03-01 | $576.33 | - | 2.10 | -1.20 | 4.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -9.0% | -45.6pp | -13.2% | ✓ |
+| 2024-03-08 | $597.61 | - | 2.10 | -1.27 | 6.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -15.5% | -49.7pp | -16.3% | ✓ |
+| 2024-03-15 | $584.15 | - | 2.10 | -1.22 | 4.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -19.9% | -52.3pp | -14.5% | ✓ |
+| 2024-03-22 | $583.09 | - | 2.10 | -1.22 | 4.61x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -18.1% | -45.3pp | -14.5% | ✓ |
+| 2024-03-28 | $581.21 | - | 2.10 | -1.21 | 4.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -18.0% | -42.0pp | -14.3% | ✓ |
+| 2024-04-05 | $579.46 | - | 2.10 | -1.20 | 4.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -14.6% | -43.9pp | -14.0% | ✓ |
+| 2024-04-12 | $565.23 | - | 2.10 | -1.15 | 3.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -11.6% | -47.5pp | -11.6% | ✓ |
+| 2024-04-19 | $544.78 | - | 2.10 | -1.08 | 2.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.7% | -49.1pp | -8.0% | ✓ |
+| 2024-04-25 | $571.73 | - | 2.30 | -0.97 | 3.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.3% | -61.9pp | -12.1% | ✓ |
+| 2024-05-03 | $572.38 | - | 2.30 | -0.98 | 3.68x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.4% | -61.2pp | -12.0% | ✓ |
+| 2024-05-10 | $593.03 | - | 2.30 | -1.04 | 5.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -21.0% | -65.4pp | -14.9% | ✓ |
+| 2024-05-17 | $595.30 | - | 2.30 | -1.04 | 5.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -25.8% | -68.2pp | -15.1% | ✓ |
+| 2024-05-24 | $584.05 | - | 2.30 | -1.01 | 4.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -22.7% | -66.3pp | -13.3% | ✓ |
+| 2024-05-31 | $567.98 | - | 2.30 | -0.95 | 3.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -12.7% | -58.9pp | -10.7% | ✓ |
+| 2024-06-07 | $581.09 | - | 2.30 | -0.99 | 4.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -18.1% | -58.9pp | -12.4% | ✓ |
+| 2024-06-14 | $572.05 | - | 2.30 | -0.97 | 3.54x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.4% | -56.8pp | -10.8% | ✓ |
+| 2024-06-21 | $564.60 | - | 2.30 | -0.94 | 3.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -17.1% | -56.9pp | -9.4% | ✓ |
+| 2024-06-28 | $553.00 | - | 2.30 | -0.89 | 2.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.6% | -43.3pp | -7.2% | ✓ |
+| 2024-07-05 | $540.10 | - | 2.30 | -0.84 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.4% | -39.4pp | -4.8% | ✓ |
+| 2024-07-12 | $548.09 | - | 2.30 | -0.87 | 2.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.2% | -40.7pp | -5.8% | ✓ |
+| 2024-07-19 | $534.35 | - | 2.30 | -0.81 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.3% | -37.8pp | -2.9% | ✓ |
+| 2024-07-25 | $594.50 | - | 2.50 | -0.82 | 5.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.8% | -43.8pp | -12.5% | ✓ |
+| 2024-08-02 | $615.69 | - | 2.50 | -0.88 | 8.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -6.2% | -49.1pp | -15.2% | ✓ |
+| 2024-08-09 | $596.18 | - | 2.50 | -0.82 | 5.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.2% | -47.6pp | -12.0% | ✓ |
+| 2024-08-16 | $603.98 | - | 2.50 | -0.85 | 6.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.0% | -44.7pp | -12.7% | ✓ |
+| 2024-08-23 | $606.12 | - | 2.50 | -0.85 | 6.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.4% | -34.4pp | -12.6% | ✓ |
+| 2024-08-30 | $615.07 | - | 2.50 | -0.88 | 7.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.7% | -37.4pp | -13.5% | ✓ |
+| 2024-09-06 | $611.33 | - | 2.50 | -0.86 | 7.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.0% | -44.3pp | -12.6% | ✓ |
+| 2024-09-13 | $611.17 | - | 2.50 | -0.86 | 6.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +0.3% | -38.3pp | -12.2% | ✓ |
+| 2024-09-20 | $613.69 | - | 2.50 | -0.86 | 7.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +6.7% | -29.9pp | -12.0% | ✓ |
+| 2024-09-27 | $614.42 | - | 2.50 | -0.87 | 7.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.4% | -27.1pp | -11.5% | ✓ |
+| 2024-10-04 | $598.61 | - | 2.50 | -0.82 | 5.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.0% | -26.9pp | -8.6% | ✓ |
+| 2024-10-11 | $596.92 | - | 2.50 | -0.81 | 4.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +10.8% | -26.1pp | -7.9% | ✓ |
+| 2024-10-18 | $601.71 | - | 2.50 | -0.82 | 5.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.3% | -17.8pp | -8.2% | ✓ |
+| 2024-10-24 | $557.38 | - | 2.15 | -1.02 | 2.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.5% | -12.2pp | -0.4% | ✓ |
+| 2024-11-01 | $557.92 | - | 2.15 | -1.03 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.6% | -9.4pp | -0.0% | ✓ |
+| 2024-11-08 | $551.74 | - | 2.15 | -1.00 | 2.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.6% | +1.2pp | +1.5% | ✗ |
+| 2024-11-15 | $513.08 | - | 2.15 | -0.70 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +37.2% | +5.8pp | +9.7% | ✗ |
+| 2024-11-22 | $513.26 | - | 2.15 | -0.70 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +31.1% | +12.8pp | +10.1% | ✗ |
+| 2024-11-29 | $529.63 | - | 2.15 | -0.80 | 1.72x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.6% | +6.3pp | +7.0% | ✗ |
+| 2024-12-06 | $529.36 | - | 2.15 | -0.80 | 1.69x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +7.1% | - |
+| 2024-12-13 | $526.89 | - | 2.15 | -0.78 | 1.65x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +7.6% | - |
+| 2024-12-20 | $524.05 | - | 2.15 | -0.77 | 1.57x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +8.1% | - |
+| 2024-12-27 | $526.07 | - | 2.15 | -0.78 | 1.61x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +7.7% | - |
+| 2025-01-03 | $532.02 | - | 2.15 | -0.81 | 1.72x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +6.4% | - |
+| 2025-01-10 | $542.31 | - | 2.15 | -0.95 | 1.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +4.2% | - |
+| 2025-01-17 | $559.65 | - | 2.15 | -1.02 | 2.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +0.7% | - |
+| 2025-01-24 | $574.82 | - | 2.15 | -1.07 | 2.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -2.1% | - |
+| 2025-01-31 | $597.75 | - | 2.70 | -0.47 | 2.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | -6.1% | - |
+| 2025-02-07 | $571.47 | - | 2.70 | -0.26 | 1.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | -1.7% | - |
+| 2025-02-14 | $531.85 | - | 2.70 | +0.02 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +5.8% | - |
+| 2025-02-21 | $532.55 | - | 2.70 | +0.02 | 1.19x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +5.8% | - |
+| 2025-02-28 | $528.96 | - | 2.70 | +0.05 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +6.8% | - |
+| 2025-03-07 | $531.71 | - | 2.70 | +0.02 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +6.5% | - |
+| 2025-03-14 | $522.05 | - | 2.70 | +0.10 | 1.07x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +8.9% | - |
+| 2025-03-21 | $517.72 | - | 2.70 | +0.13 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +10.3% | - |
+| 2025-03-28 | $500.16 | - | 2.70 | +0.27 | 0.86x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +14.7% | - |
+| 2025-04-04 | $437.91 | - | 2.70 | +0.75 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +31.5% | - |
+| 2025-04-11 | $438.15 | - | 2.70 | +0.74 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +32.0% | - |
+| 2025-04-17 | $427.50 | - | 2.70 | +0.82 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +35.7% | - |
+| 2025-04-24 | $426.66 | - | 2.50 | +0.53 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +36.6% | - |
+| 2025-05-02 | $423.55 | - | 2.50 | +0.55 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +38.5% | - |
+| 2025-05-09 | $403.13 | - | 2.50 | +0.70 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +46.5% | - |
+| 2025-05-16 | $412.06 | - | 2.50 | +0.63 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +44.6% | - |
+| 2025-05-23 | $393.66 | - | 2.50 | +0.98 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +52.8% | - |
+| 2025-05-30 | $402.82 | - | 2.50 | +0.70 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +50.4% | - |
+| 2025-06-06 | $401.90 | - | 2.50 | +0.71 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +52.0% | - |
+| 2025-06-13 | $402.76 | - | 2.50 | +0.70 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +53.1% | - |
+| 2025-06-20 | $397.88 | - | 2.50 | +0.75 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +56.3% | - |
+| 2025-06-27 | $408.28 | - | 2.50 | +0.65 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +53.8% | - |
+| 2025-07-03 | $429.33 | - | 2.50 | +0.51 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +47.3% | - |
+| 2025-07-11 | $434.86 | - | 2.50 | +0.48 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +46.7% | - |
+| 2025-07-18 | $414.75 | - | 2.50 | +0.60 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +55.2% | - |
+| 2025-07-24 | $475.03 | - | 2.15 | -0.12 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +36.7% | - |
+| 2025-08-01 | $463.04 | - | 2.15 | -0.02 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +41.2% | - |
+| 2025-08-08 | $460.72 | - | 2.15 | -0.01 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +42.9% | - |
+| 2025-08-15 | $489.01 | - | 2.15 | -0.21 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +35.5% | - |
+| 2025-08-22 | $499.99 | - | 2.15 | -0.31 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +33.3% | - |
+| 2025-08-29 | $492.72 | - | 2.15 | -0.25 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +35.9% | - |
+| 2025-09-05 | $492.60 | - | 2.15 | -0.25 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | +36.9% | - |
+| 2025-09-12 | $479.46 | - | 2.15 | -0.15 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +41.7% | - |
+| 2025-09-19 | $479.58 | - | 2.15 | -0.15 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +42.4% | - |
+| 2025-09-26 | $464.24 | - | 2.15 | -0.03 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +47.5% | - |
+| 2025-10-03 | $543.32 | - | 2.15 | -0.65 | 1.35x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | +26.4% | - |
+| 2025-10-10 | $524.80 | - | 2.15 | -0.49 | 1.12x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +31.6% | - |
+| 2025-10-17 | $538.92 | - | 2.15 | -0.61 | 1.29x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | +28.6% | - |
+| 2025-10-23 | $571.91 | - | 2.30 | -0.67 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +21.5% | - |
+| 2025-10-31 | $567.39 | - | 2.30 | -0.64 | 1.72x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | +22.4% | - |
+| 2025-11-07 | $572.41 | - | 2.30 | -0.67 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | +21.4% | - |
+| 2025-11-14 | $578.71 | - | 2.30 | -0.79 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +18.7% | - |
+| 2025-11-21 | $587.48 | - | 2.30 | -0.83 | 2.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +17.1% | - |
+| 2025-11-28 | $590.83 | - | 2.30 | -0.84 | 2.20x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +16.4% | - |
+| 2025-12-05 | $572.77 | - | 2.30 | -0.66 | 1.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2025-12-12 | $572.28 | - | 2.30 | -0.66 | 1.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2025-12-19 | $567.83 | - | 2.30 | -0.63 | 1.68x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2025-12-26 | $580.74 | - | 2.30 | -0.79 | 1.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $592.51 | - | 2.30 | -0.84 | 2.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $618.86 | - | 2.30 | -0.93 | 3.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $618.72 | - | 2.30 | -0.93 | 3.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $625.98 | - | 2.30 | -0.95 | 3.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $578.61 | - | 2.50 | -0.23 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-02-06 | $542.83 | - | 2.50 | +0.04 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-02-13 | $504.82 | - | 2.50 | +0.31 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-20 | $510.93 | - | 2.50 | +0.27 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-02-27 | $521.11 | - | 2.50 | +0.20 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-03-06 | $501.97 | - | 2.50 | +0.33 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-13 | $464.37 | - | 2.50 | +0.56 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $474.39 | - | 2.50 | +0.50 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $473.36 | - | 2.50 | +0.51 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $491.46 | - | 2.50 | +0.40 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-10 | $496.11 | - | 2.50 | +0.37 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-17 | $526.60 | - | 2.50 | +0.16 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-04-24 | $469.71 | - | 2.50 | +0.48 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-01 | $469.21 | - | 2.50 | +0.48 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-08 | $465.00 | - | 2.50 | +0.50 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-15 | $438.34 | - | 2.50 | +0.86 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $448.28 | - | 2.50 | +0.60 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-29 | $492.51 | - | 2.50 | +0.35 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-05 | $472.80 | - | 2.50 | +0.46 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-12 | $469.34 | - | 2.50 | +0.48 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-18 | $464.61 | - | 2.50 | +0.51 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-26 | $513.03 | - | 2.50 | +0.22 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-02 | $523.44 | - | 2.50 | +0.15 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-07-10 | $527.05 | - | 2.50 | +0.12 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-07-17 | $532.48 | - | 2.50 | +0.08 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-07-24 | $568.26 | - | 2.85 | +0.23 | 1.18x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-31 | $574.30 | - | 2.85 | +0.19 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-08-07 | $594.00 | - | 2.85 | +0.02 | 1.49x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-08-14 | $588.29 | - | 2.85 | +0.07 | 1.42x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-08-21 | $629.27 | - | 2.85 | -0.25 | 2.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-28 | $622.18 | - | 2.85 | -0.22 | 1.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-09-04 | $613.78 | - | 2.85 | -0.08 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-09-11 | $609.82 | - | 2.85 | -0.06 | 1.71x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-09-18 | $651.45 | - | 2.85 | -0.33 | 2.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-25 | $675.00 | - | 2.85 | -0.40 | 3.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-02 | $654.80 | - | 2.85 | -0.33 | 2.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-09 | $658.02 | - | 2.85 | -0.34 | 2.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-10-16 | $690.00 | - | 2.85 | -0.44 | 4.16x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-22 | $676.54 | - | 2.50 | -0.75 | 3.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $697.00 | - | 2.50 | -0.81 | 4.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $694.76 | - | 2.50 | -0.80 | 4.35x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-13 | $700.22 | - | 2.50 | -0.81 | 4.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-20 | $669.54 | - | 2.50 | -0.72 | 3.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-27 | $683.04 | - | 2.50 | -0.76 | 3.59x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |

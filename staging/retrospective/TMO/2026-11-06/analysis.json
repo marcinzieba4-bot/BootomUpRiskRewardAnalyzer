@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TMO",
+ "company": "Thermo Fisher Scientific Inc.",
+ "as_of": "2026-11-06",
+ "price_date": "2026-11-06",
+ "price": 694.76,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); life-science tools signals with Thermo Fisher's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Our Mission is to enable our customers to make the world healthier, cleaner and safer.' The capital spending risk factor: 'Demand for some of our products depends on capital spending policies of our customers and on government funding policies.' 'Many factors, including public policy spending priorities such as national procurement initiatives, available resources, cost reimbursement policies, and product and economic cycles, have had and we expect to have a significant effect on the capital spending policies of these entities.'; the market risk factor: 'Our growth would be impacted if the markets into which we sell our products and services decline, do not grow as anticipated or experience cyclicality.' 'Certain of our businesses operate in industries that may experience periodic, cyclical downturns.' (CYCLICAL: the 10-K calls certain of its businesses' industries cyclical, the HON and UPS rule; label only); no disruption theme in the registry is live for a life-science tools company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a life-science tools company), so the watch list is empty; the FY2025 10-K names cloud only as services provided to Thermo Fisher, in its cybersecurity risk factor ('Cyber-attacks, disruptions or other incidents described above, or breaches of security in our networks, in our customers’ or third-party providers’ networks, in third-party products we use, or in cloud-based services provided to us, regardless of whether the breach is attributable to a vulnerability in our products or services, a privileged account compromise, or a failure to maintain the digital security infrastructure or security tools that protect the integrity of our products, services, and systems and data, could materially interrupt our operations or our customer’s operations, delay production and shipments, impact quality, result in theft of our and our customers’ intellectual property and trade secrets, damage our reputation or key relationships, result in defective products or services, legal claims and proceedings, liability and penalties under privacy laws and increased cost for security and remediation, in each case resulting in an adverse effect on our business and financial results.' 'Despite our efforts, any particular system we operate or use may be susceptible to compromise of a vulnerability or a privileged account, damage or interruption from natural disasters, power loss, telecommunication failures, data center failure, third party provider failures (including failures at cloud services), hardware and software failures, improper or unauthorized use of AI, human error or sabotage, terrorist attacks, geopolitical events, computer hackers, computer viruses, ransomware, phishing, computer denial-of-service attacks, unauthorized access to customer or employee data or company trade secrets, and other attempts to harm our systems and access our information.'): a user of cloud services, not the on-premise hardware, storage or data-center business CLOUD is scoped to; no Thermo Fisher 10-K of FY2013-FY2025 names streaming, internet competition or oil and gas; the FY2025 10-K's climate change words are a natural disaster risk to its operations ('An earthquake or other natural disaster (including the effects of climate change such as sea level rise, drought, flooding, wildfires and more intense weather events), could disrupt our operations, including the ability to fulfill supply obligations to our customers, or impair our critical systems.'), not the reserves or refining ENERGY_TRANSITION is scoped to (Thermo Fisher holds none; its petroleum is a commodity it buys: 'Our primary commodity exposures are for fuel, petroleum-based resins and steel.'); its one e-commerce is its own sales channel ('The company’s references to strategic investments generally refer to targeted spending for enhancing commercial capabilities, including expansion of geographic sales reach and e-commerce platforms, marketing initiatives, expanded service and operational infrastructure, research and development projects and other expenditures to enhance the customer experience, as well as incentive compensation and recognition for employees.'), not the displacement of physical retail ECOMMERCE is scoped to; its one 'online' is its colleagues' training ('We provide multiple programs at all career levels, from online learning for all colleagues through Thermo Fisher University, to focused trainings for managers at various experience levels, to our Global Leadership Program for executives.'); the FY2025 10-K's one battery is a market its acquired filtration business serves ('In addition, its industrial filtration and membrane solutions will expand our reach into industries including battery, semiconductor and medical device manufacturing.'), not a vehicle powertrain, part or fuel retail business EV is scoped to; it names no electric vehicle; the FY2025 10-K names no cryptocurrency, blockchain or digital currency (none of the words occurs in it), and CRYPTO is scoped to payments networks, banks, exchanges and remittance; the FY2025 10-K names AI as a competitive factor ('Failure to keep pace with rapid developments in AI technologies could adversely affect our competitive position and results of operations.') and the tool it adopts ('For example, we are incorporating AI and machine learning technologies into our products, services and internal processes.'), not as a substitute for what it sells; GENAI is scoped to generative or autonomous AI substituting a core product (software seats, IT services and BPO hours, professional information, search, education content, mobility), which names no instrument, consumable, diagnostic or pharma and clinical research service Thermo Fisher sells; the FY2025 10-K names no GLP-1 drug, obesity or weight loss (none of the words occurs in it), and GLP1 is scoped to snacks, beverages and sleep-apnea, diabetes and cardio devices",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "TOO MUCH CYCLE RISK",
+  "quality_label": "✕ TOO MUCH CYCLE RISK",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Our Mission is to enable our customers to make the world healthier, cleaner and safer.' The capital spending risk factor: 'Demand for some of our products depends on capital spending policies of our customers and on government funding policies.' 'Many factors, including public policy spending priorities such as national procurement initiatives, available resources, cost reimbursement policies, and product and economic cycles, have had and we expect to have a significant effect on the capital spending policies of these entities.'; the market risk factor: 'Our growth would be impacted if the markets into which we sell our products and services decline, do not grow as anticipated or experience cyclicality.' 'Certain of our businesses operate in industries that may experience periodic, cyclical downturns.' (CYCLICAL: the 10-K calls certain of its businesses' industries cyclical, the HON and UPS rule; label only); no disruption theme in the registry is live for a life-science tools company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a life-science tools company), so the watch list is empty; the FY2025 10-K names cloud only as services provided to Thermo Fisher, in its cybersecurity risk factor ('Cyber-attacks, disruptions or other incidents described above, or breaches of security in our networks, in our customers’ or third-party providers’ networks, in third-party products we use, or in cloud-based services provided to us, regardless of whether the breach is attributable to a vulnerability in our products or services, a privileged account compromise, or a failure to maintain the digital security infrastructure or security tools that protect the integrity of our products, services, and systems and data, could materially interrupt our operations or our customer’s operations, delay production and shipments, impact quality, result in theft of our and our customers’ intellectual property and trade secrets, damage our reputation or key relationships, result in defective products or services, legal claims and proceedings, liability and penalties under privacy laws and increased cost for security and remediation, in each case resulting in an adverse effect on our business and financial results.' 'Despite our efforts, any particular system we operate or use may be susceptible to compromise of a vulnerability or a privileged account, damage or interruption from natural disasters, power loss, telecommunication failures, data center failure, third party provider failures (including failures at cloud services), hardware and software failures, improper or unauthorized use of AI, human error or sabotage, terrorist attacks, geopolitical events, computer hackers, computer viruses, ransomware, phishing, computer denial-of-service attacks, unauthorized access to customer or employee data or company trade secrets, and other attempts to harm our systems and access our information.'): a user of cloud services, not the on-premise hardware, storage or data-center business CLOUD is scoped to; no Thermo Fisher 10-K of FY2013-FY2025 names streaming, internet competition or oil and gas; the FY2025 10-K's climate change words are a natural disaster risk to its operations ('An earthquake or other natural disaster (including the effects of climate change such as sea level rise, drought, flooding, wildfires and more intense weather events), could disrupt our operations, including the ability to fulfill supply obligations to our customers, or impair our critical systems.'), not the reserves or refining ENERGY_TRANSITION is scoped to (Thermo Fisher holds none; its petroleum is a commodity it buys: 'Our primary commodity exposures are for fuel, petroleum-based resins and steel.'); its one e-commerce is its own sales channel ('The company’s references to strategic investments generally refer to targeted spending for enhancing commercial capabilities, including expansion of geographic sales reach and e-commerce platforms, marketing initiatives, expanded service and operational infrastructure, research and development projects and other expenditures to enhance the customer experience, as well as incentive compensation and recognition for employees.'), not the displacement of physical retail ECOMMERCE is scoped to; its one 'online' is its colleagues' training ('We provide multiple programs at all career levels, from online learning for all colleagues through Thermo Fisher University, to focused trainings for managers at various experience levels, to our Global Leadership Program for executives.'); the FY2025 10-K's one battery is a market its acquired filtration business serves ('In addition, its industrial filtration and membrane solutions will expand our reach into industries including battery, semiconductor and medical device manufacturing.'), not a vehicle powertrain, part or fuel retail business EV is scoped to; it names no electric vehicle; the FY2025 10-K names no cryptocurrency, blockchain or digital currency (none of the words occurs in it), and CRYPTO is scoped to payments networks, banks, exchanges and remittance; the FY2025 10-K names AI as a competitive factor ('Failure to keep pace with rapid developments in AI technologies could adversely affect our competitive position and results of operations.') and the tool it adopts ('For example, we are incorporating AI and machine learning technologies into our products, services and internal processes.'), not as a substitute for what it sells; GENAI is scoped to generative or autonomous AI substituting a core product (software seats, IT services and BPO hours, professional information, search, education content, mobility), which names no instrument, consumable, diagnostic or pharma and clinical research service Thermo Fisher sells; the FY2025 10-K names no GLP-1 drug, obesity or weight loss (none of the words occurs in it), and GLP1 is scoped to snacks, beverages and sleep-apnea, diabetes and cardio devices. cyclical (obsolescence risk 2/5); price rich; Ratio B 4.35x; +57% to EPP floor; model-vs-market gap -0.80; conservative 2yr -16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.35,
+  "ratio_b_fmt": "4.35x",
+  "epp": 443.5,
+  "epp_gap_pct": 56.7,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.5,
+  "sca": -0.1,
+  "adj_composite": 2.3,
+  "market_composite": 3.1,
+  "adj_gap": -0.8,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -15.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 13.62,
+    "pe": 24.1,
+    "price": 328,
+    "desc": "EPS -12.4%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 20.14,
+    "pe": 30.7,
+    "price": 618,
+    "desc": "EPS +6.5%/yr (Q3 organic + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 23.4,
+    "pe": 33.3,
+    "price": 779,
+    "desc": "EPS +14.9%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 39.11,
+    "pe": 35.2,
+    "price": 1377,
+    "desc": "EPS +48.5%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.35,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.46,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -0.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 16.9,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.3,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 6.15,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -0.85,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.35,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.35,
+   "epp_gap_pct": 39.9,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.35,
+   "epp_gap_pct": 56.7,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TMO (retrospective, 2026-11-06) ✕ AVOID — Ratio B 4.35x (52.8% downside to Bear $328 / +12.1% upside to Bull $779) | Adj composite 2.30 vs market 3.10: gap -0.80 [OVERVALUED] | +57% above the EPP floor $443 (25x FY26E $17.74) | Conservative 2-yr case: -15.7% total (-7.9%/yr) | At 39.2x FY26E the 15% hurdle price $919 sits above the BULL case; organic revenues +6.0% and EPS +8.7% (GAAP, continuing) in Q3 2026, forward revenues +6% (no FY26 revenue guide, Q3 2026 organic growth); no theme in the registry is live for a life-science tools company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO, GENAI, GLP1 are scoped to other industries).",
+ "sources": [
+  {
+   "id": "TF123",
+   "published": "2026-02-26",
+   "filed": "accepted 2026-02-26 12:11 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000018/0000097745-26-000018.txt",
+   "supports": "history vintage FY2025"
+  },
+  {
+   "id": "TF74",
+   "published": "2019-02-28",
+   "filed": "accepted 2019-02-27 16:15 ET, after the close: counts from 2019-02-28",
+   "title": "Thermo Fisher Scientific Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774519000007/0000097745-19-000007.txt",
+   "supports": "history vintage FY2018"
+  },
+  {
+   "id": "TF80",
+   "published": "2020-02-26",
+   "filed": "accepted 2020-02-26 15:33 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774520000009/0000097745-20-000009.txt",
+   "supports": "history vintage FY2019"
+  },
+  {
+   "id": "TF92",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-24 17:36 ET, after the close: counts from 2021-02-25",
+   "title": "Thermo Fisher Scientific Inc. FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774521000011/0000097745-21-000011.txt",
+   "supports": "history vintage FY2020"
+  },
+  {
+   "id": "TF99",
+   "published": "2022-02-24",
+   "filed": "accepted 2022-02-24 12:58 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774522000011/0000097745-22-000011.txt",
+   "supports": "history vintage FY2021"
+  },
+  {
+   "id": "TF105",
+   "published": "2023-02-23",
+   "filed": "accepted 2023-02-23 12:54 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774523000008/0000097745-23-000008.txt",
+   "supports": "history vintage FY2022"
+  },
+  {
+   "id": "TF111",
+   "published": "2024-02-22",
+   "filed": "accepted 2024-02-22 13:06 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774524000007/0000097745-24-000007.txt",
+   "supports": "history vintage FY2023"
+  },
+  {
+   "id": "TF117",
+   "published": "2025-02-20",
+   "filed": "accepted 2025-02-20 13:33 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774525000010/0000097745-25-000010.txt",
+   "supports": "history vintage FY2024"
+  },
+  {
+   "id": "TF122",
+   "published": "2026-01-29",
+   "filed": "accepted 2026-01-29 06:02 ET, before the open",
+   "title": "Thermo Fisher Scientific Q4 2025 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000012/0000097745-26-000012.txt",
+   "supports": "the Q4 2025 print: the statement of income, the revenue growth and its organic, currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF124",
+   "published": "2026-04-23",
+   "filed": "accepted 2026-04-23 06:03 ET, before the open",
+   "title": "Thermo Fisher Scientific Q1 2026 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000086/0000097745-26-000086.txt",
+   "supports": "the Q1 2026 print: the statement of income, the revenue growth and its organic, currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF126",
+   "published": "2026-07-23",
+   "filed": "accepted 2026-07-23 06:04 ET, before the open",
+   "title": "Thermo Fisher Scientific Q2 2026 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000138/0000097745-26-000138.txt",
+   "supports": "the Q2 2026 print: the statement of income, the revenue growth and its organic, currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF127",
+   "published": "2026-10-21",
+   "filed": "accepted 2026-10-21 06:03 ET, before the open",
+   "title": "Thermo Fisher Scientific Q3 2026 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774526000173/0000097745-26-000173.txt",
+   "supports": "the Q3 2026 print: the statement of income, the revenue growth and its organic, currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF9",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:41 ET, after the close: counts from 2007-03-02",
+   "title": "Thermo Fisher Scientific Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774507000053/0000097745-07-000053.txt",
+   "supports": "history vintage FY2006; rule T: 2002-2006 revenues and operating income (Item 6), the 2004-2006 pre-tax margin, 2005's and 2006's revenue change excluding acquisitions, divestitures and currency translation"
+  },
+  {
+   "id": "Y0",
+   "published": "2026-11-06",
+   "title": "Yahoo Finance daily prices, Thermo Fisher Scientific Inc. common stock (NYSE: TMO) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TMO/history",
+   "supports": "close $694.76 as traded on AS_OF (Yahoo's close x1: no split factor after 1996), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2016-11-07"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

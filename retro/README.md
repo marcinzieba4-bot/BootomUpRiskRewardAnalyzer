@@ -41776,6 +41776,211 @@ Judgement calls that could carry hindsight:
 - EV, CRYPTO, CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope on the 10-Ks' own words;
 - the parts of the filings listed as not read.
 
+### TMO 2022-2026: five 10-K vintages, PPD to Clario as published, organic growth from the releases' tables, the FY2023 and FY2024 dollar guides, GENAI and GLP1 read on the filings
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for TMO, 2022-2026. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` (5b0e03dd, the TMO 2018-2021 merge), as the coordinating session named it; nothing else was
+merged in. AMGN, SYK and WMB were being built by other sessions at the same time. This is TMO's last range; the last date is 2026-11-27,
+the last-date rule of the other 2022-2026 batches (WFC, PYPL, AXP, META, NFLX, MRNA). Built in a new session without opening the
+2008-2021 outcomes or findings (`staging/retrospective/TMO/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); any TMO profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis and was not opened.
+
+```bash
+python3 retro/tools/edgar.py fetch 97745 <dir> --from 2021-12-19 --to 2026-11-30 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/tmo/gen_tmo_2226.py --filings <dir> --facts-in <2008-2021 sheet>   # appends; every earlier fact asserted
+python3 -I retro/tools/verbatim.py <dir>/checklist_tmo_2226.json                               # 528/528
+python3 retro/build_tmo.py --weekly 2008-01-01 2021-12-31                                       # the 732 earlier models, byte-identical
+python3 retro/build_tmo.py --weekly 2022-01-01 2026-11-27                                       # 256 dates, 2022-01-07 .. 2026-11-27
+for d in staging/retrospective/TMO/202{2,3,4,5,6}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/tmo/controls_tmo.py --from 2021-12-19 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27
+python3 retro/generators/tmo/sens_tmo_2226.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c TMO; done
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served the submissions index and all 71 filings of 2021-12-19
+to 2026-11-30 to `edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used),
+and `efts.sec.gov` answered the same client for the one anachronism term. (`retro_tool run` was driven from one Python process with the
+staging index rebuilt once at the end, the same checks and outputs, as in 2018-2021.)
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Item
+2.02, exhibit 99.1: the statements of income for the quarter and, in the Q4 releases, the year; the revenue paragraph; the 'Organic
+(and Core organic) revenue growth' table, from Q1 2022; the 'Annual Guidance' paragraph; the "Use of Non-GAAP Financial Measures"
+section); Items 1, 1A, 5, 6 (reserved in every year) and 7 and the statements of income and cash flows of the FY2021-FY2025 10-Ks; the
+Q1 10-Qs of 2022-2026 for the dividend rows. Every other 8-K of 2021-12-19 to 2026-11-27 was read by its items and exhibits: officers,
+directors and meetings (5.02, 5.04, 5.07, the 8-K/A of 2023-09-21), the commercial paper program (8.01 of 2022-01-07), the notes'
+redemptions, offerings and underwriting agreements (7.01 of 2022-01-21 and 2023-08-08; 1.01 and 8.01 of 2022-10-20, 2022-11-21,
+2023-08-10, 2023-12-05, 2025-10-07, 2025-12-01 and 2026-02-12, the last naming the pending Clario acquisition as the use of proceeds),
+and the acquisitions: Olink (agreement 8.01 of 2023-10-17, tender result 2024-07-10), the purification and filtration business of
+Solventum (agreement 8.01 of 2025-02-25, close 2025-09-02) and Clario (agreement 8.01 of 2025-10-29, close 2026-03-24). Their EPS
+effects are adjusted EPS ("dilutive to adjusted EPS by $0.17", "adds $0.45 of adjusted EPS"), and the Clario close says "Details on the
+positive impact on Thermo Fisher's 2026 financials will be provided on the upcoming first quarter earnings call." (words, no field). None
+states a guided number. **Not read:** the 10-Qs beyond the dividend rows and their listing (the releases carry every figure the models
+use), the proxy statements, the 10-Ks' notes beyond the statements, and the guidance given only on the earnings calls (the opening and
+updated 2022 guidance, the 2023 update of the Q1 2023 release, and all 2025 and 2026 guidance: "The company will provide updated 2022
+financial guidance during its earnings conference call this morning at 8:30 a.m. Eastern time.", the Q4 2021 release, and so in
+thirteen of the twenty releases; never filed, so unused, the MU rule), and the webcasts and website material the releases point to. The
+source ids are `TF98`-`TF127`, each dated by EDGAR's acceptance time. Decided on 2026-12-01, before any 2022-2026 model was built or any
+outcome of the batch computed:
+
+- **The company, its name and its listing:** Thermo Fisher Scientific Inc., NYSE: TMO on every date ("Thermo Fisher Scientific Inc.
+  (NYSE: TMO)", each release, asserted). Yahoo's series still has no split factor after 1996 (asserted by the generator and the
+  builder) and records no distribution, so its close is the close as traded ($607.07 on 2022-01-07, $683.04 on 2026-11-27).
+- **Release timing.** Every earnings 8-K was accepted before the open (06:02-06:09 ET), so each week's date is the first trading day
+  after it. The five 10-Ks (2022-02-24, 2023-02-23, 2024-02-22, 2025-02-20, 2026-02-26) and the Q1 10-Qs were accepted during the session
+  and keep their day.
+- **Five history vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2021-FY2025
+  10-Ks. Each reserves Item 6 ("Item 6. Reserved", asserted), so its three years come from its statement of income (the FY2020
+  encoding), the earlier years carried from the latest earlier vintage; the 10-Ks restate no earlier figure (asserted: each repeats the
+  years the earlier ones give, EPS, revenues, diluted shares and net income). No 10-K of the range reports discontinued operations, so
+  each statement prints one EPS ("Earnings per share attributable to Thermo Fisher Scientific Inc.", asserted).
+- **Each Q4 print precedes its 10-K by three to four weeks** (2022-02-02, 2023-02-01, 2024-01-31, 2025-01-30, 2026-01-29), so its
+  twelve-month statement extends the history until the 10-K (the rollover rule; 3, 3, 3, 3 and 4 weekly dates), with the year's organic
+  growth as the release states it (17%, 0%, -5%, 0%, 2%); each 10-K repeats the release's EPS, revenues and diluted shares (asserted).
+- **EPS: GAAP diluted EPS, unchanged** (FY21 $19.46, FY22 $17.63, FY23 $15.45, FY24 $16.53, FY25 $17.74). The adjusted EPS still removes
+  the recurring amortization of acquisition-related intangible assets (the AVGO, PFE and V rule). **The one-off test** on each statement
+  of income's "Restructuring and other costs" against the year's net income attributable to Thermo Fisher (Item 6 reserved: the FY2020
+  encoding): $197M, $114M, $459M, $379M and $362M against $7,725M, $6,950M, $5,995M, $6,335M and $6,704M; FY2021's $570 million loss on
+  the early extinguishment of debt (the Q4 2021 release's footnote) would not change it. Every year is kept. **The COVID-19 response
+  revenue stays operating results** ($9.23 billion in 2021, the FY2021 10-K; no filing lists it among one-off items or publishes a year
+  without it), so FY2021 stands at GAAP $19.46, as FY2020 did (FY2020 and FY2021 excluded: below).
+- **Current-FY EPS: the last full year's GAAP EPS on every date** (unchanged): every EPS guide of the range is adjusted only ("Thermo
+  Fisher Scientific does not provide GAAP financial measures on a forward-looking basis ...", asserted per guide), quoted in the guide
+  line (the 8-K of 2021-09-17's FY2022 $21.16; FY2023 $23.70, $22.28-22.72, $21.50; FY2024 $20.95-22.00 to $21.35-22.07). So FY20's
+  $15.96 stands on 2022-01-07 to 2022-01-28, FY21's $19.46 to 2023-01-27, FY22's $17.63 to 2024-01-26, FY23's $15.45 to 2025-01-24, FY24's
+  $16.53 to 2026-01-23 and FY25's $17.74 from 2026-01-30.
+- **Forward revenue growth.** Only the FY2023 and FY2024 guides are filed in numbers, each total revenues in dollars with no stated total
+  growth, so each is read as growth on the last full year's revenues (the 2014-2017 rule, the UNH, LLY and HON encoding): FY2023 $45.3
+  billion (Q4 2022 release, +0.9% on FY2022's $44.92B), $43.4-44.0 billion (Q2 2023, -3.4% to -2.0%), $42.7 billion (Q3 2023, -4.9%);
+  FY2024 $42.1-43.3 billion (Q4 2023, -1.8% to +1.0%), then $42.3-43.3 and $42.4-43.3 billion (the Q3 2024 release's "Revenue guidance
+  continues to be in the range of $42.4 to $43.3 billion" restates the numbers). The FY2023 guides' "Core organic revenue growth" (7%,
+  2-4%, 1%) leaves out COVID-19 testing revenue as well as acquisitions and currency, a component of total revenues, so it is shown in the
+  guide line only (`core_organic`, new; the MSFT segment rule). The 2022 weeks keep the FY2022 point the 8-K of 2021-09-17 filed ($40.3
+  billion, given before PPD closed on 2021-12-08; +2.8% on FY2021's $39.21B; no later filed figure replaces it, the call's update being
+  unfiled: decided here, the "words keep the last numeric range" reading); the 2025 and 2026 weeks have no filed guide and take the latest
+  quarter's organic growth (the builder's rule: +4%, +1%, +2%, +3%, +3%, +1%, +5%, +6%).
+- **Organic growth as the release states it** (the signal, 0.20; `organic_stated` in every print): the Q4 2021 release in its revenue
+  paragraph ("Organic revenue decreased 4%, acquisitions increased revenue by 6% and currency translation decreased revenue by 1%."), the
+  later ones in their organic growth table (revenue growth, acquisitions, currency translation and organic growth rows, asserted to sum
+  within a point): -4%, +3%, +3%, -1%, -3%, -8%, -3%, -3%, -7%, -4%, -1%, 0%, +4%, +1%, +2%, +3%, +3%, +1%, +5%, +6%. The tables'
+  "Core organic revenue growth" (2022-2024, which also leaves out COVID-19 testing revenue and adds PPD as though owned from January 1,
+  2021: +16% in Q1 2022 against organic +3%) is quoted in the note only (Core organic as the signal: below). PPD (from 2021-12-08), The
+  Binding Site (January 2023), CorEvitas (August 2023), Olink (2024-07-10), Solventum's purification and filtration business
+  (2025-09-01) and Clario (2026-03-24) are in the figures as published, pro forma unused. Rule T and the thresholds are frozen
+  (1997-2006, the 2008-2009 batch's); the engine is unchanged.
+- **The dividend:** each new rate from the filing that first states it, the Q1 10-Q ($0.30 from 2022-05-06, $0.35 from 2023-05-05, $0.39
+  from 2024-05-03, $0.43 from 2025-05-02, $0.47 from 2026-05-01), annualized (the OKE rule, as 2018-2021).
+- **Net buyback:** method r2's CAGR of the diluted shares over the ten years, unchanged: -0.9%/yr from the Q4 2021 print (2012's 366.6M to
+  2021's 397M; the 2014 Life Technologies issue inside it), -0.8%/yr from the Q4 2022 print (2013-2022), then +0.4%/yr (2014-2023, 402.3M
+  to 388M, the issue out of the window) and +0.5%/yr (2015-2024, 2016-2025).
+- **Themes.** GENAI (live 2022-11-30) and GLP1 (2023-08-08) join the live themes: the builder now accepts them, and from each live date
+  the "why" adds the vintage's own reading (`ai_note`, `glp1_note`, text only). GENAI: the FY2021-FY2022 10-Ks name no artificial
+  intelligence; the FY2023 10-K names it once, as a cyber threat ("particularly with the advancement of artificial intelligence"); the
+  FY2024 10-K as a competitive factor ("Competitive factors include technological innovation, including the increased adoption and use of
+  artificial intelligence, ..."); the FY2025 10-K in fourteen sentences, among them "Failure to keep pace with rapid developments in AI
+  technologies could adversely affect our competitive position and results of operations." and "For example, we are incorporating AI and
+  machine learning technologies into our products, services and internal processes."; GENAI is scoped to AI substituting a core product
+  (software seats, IT services and BPO hours, professional information, search, education content, mobility), which names no instrument,
+  consumable, diagnostic or pharma and clinical research service Thermo Fisher sells, so it is read as out of scope (the JPM, V and AXP
+  reading of AI words that name no substitution). GLP1: no 10-K names a GLP-1 drug, obesity or weight loss (asserted), and GLP1 is scoped
+  to snacks, beverages and sleep-apnea, diabetes and cardio devices. The earlier themes on each 10-K's words (`theme_note`, `cloud_note`,
+  `ev_note`): no 10-K names streaming, internet competition, greenhouse gases or oil and gas; its climate change words are an ESG
+  disclosure matter (FY2021) and a natural disaster risk to its operations (from FY2022), its petroleum a commodity it buys, its one
+  e-commerce its own sales channel and its one "online" its colleagues' training; the FY2023-FY2025 10-Ks name cloud only as services
+  provided to Thermo Fisher (the cybersecurity risk factor: "in cloud-based services provided to us"), a user, not the on-premise business
+  CLOUD is scoped to; the FY2025 10-K's one battery is a market of the acquired filtration business ("its industrial filtration and
+  membrane solutions will expand our reach into industries including battery, semiconductor and medical device manufacturing"), not a
+  powertrain; no crypto words. So the watch list stays empty.
+- **The kind: CYCLICAL** on every vintage: each 10-K keeps the market risk factor ("Our growth would suffer if ... experience
+  cyclicality.", from the FY2024 10-K "would be impacted") and "Certain of our businesses operate in industries that may experience
+  periodic, cyclical downturns." (asserted per vintage). The kind changes the class label only.
+- **Segments** (display only): the four of the FY2014 10-K, Laboratory Products and Services renamed Laboratory Products and Biopharma
+  Services, each vintage's from its MD&A segment table (asserted to sum to the consolidated revenues less eliminations).
+- **Anachronism list:** Clario (2025-10-29, the earliest date on the first page of EDGAR full-text search results under CIK 97745, 12
+  hits, approximate) joins `taxonomy_eras.json`; no model of any ticker dated before it contains the word (the TMO models name it from
+  2026-04-24, the Q1 2026 print's note).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates,** with no warning.
+- **Regression:** the 732 2008-2021 models rebuild byte-identical with the new fact sheet and builder.
+- **Controls** (`controls_tmo.py`, in memory; each Core organic guide figure is raised by 5 points too): each print's revenues +10%
+  (every derived field re-derived, the organic growth kept as stated), each Q4 print's full-year EPS and revenue, each vintage's last-year
+  EPS and revenue, each dollar guide +$0.5B, its adjusted EPS range (text only) +$0.10 and its Core organic figure (display) +5 points,
+  and each dividend rate +$0.05 a quarter: 52 controls, none changes a model dated before its publication, and all 52 change the first
+  weekly date on or after it (none inert). A first run of the controls crashed when the firewall, started alongside it, rewrote the price
+  cache it re-reads (35 controls had passed); it was rerun alone after the firewall.
+- **Leak scan:** 16 hits in 87,876 (model, later token) pairs, all benign: the Q4 print's "FY.. operating income on revenues, as
+  reported" on the dates before each 10-K, which the 10-K repeats. Positive control: the latest print's tokens in 256 of 256 models.
+  **Forward references:** 0 in 67 facts. **Self-text scan:** 0 misses in 603 tokens with two tokens allowed: "ENERGY" and "GLP" (the
+  registered theme names in `theme_note` and `glp1_note`). A scan of every model for a four-digit year after its as-of year (outside FY
+  labels and print names) finds none.
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome; this section was committed
+  after it): it passes at all 34 cutoffs (2022-01-14, every print, vintage
+  and dividend date of the range, GENAI's 2022-11-30, GLP1's 2023-08-08, and 2026-11-28: 733 to 988 dates each, the 2008-2021 models
+  included), 0 files changed and no planted text. The TMO plants now include planted GENAI and GLP1 readings on the vintage and a planted
+  Core organic figure on every later guide; the in-memory controls above are the positive controls. Every cached price file parses after
+  the run.
+
+Seen in the build (method behaviour, not tuned): the window holds the stock's own days of the ten years to each date on GAAP EPS, its
+median at 27.1-30.7x, while the anchor stays the last full year's GAAP EPS, which falls from $19.46 to $15.45 and recovers to $17.74 as the
+COVID-19 revenue fades, and the price moves between $393.66 (2025-05-23) and $700.22 (2026-11-13):
+- **RICH 142, CHEAP 84, FAIR 30 of 256 dates;** legacy tier BUY 118, AVOID 76, ACCUMULATE 35, WATCHLIST 27. 2022: RICH 23, CHEAP 22,
+  FAIR 7; 2023: RICH 35, CHEAP 14, FAIR 3; 2024: RICH 48, FAIR 4; 2025: CHEAP 25, RICH 18, FAIR 9; 2026: CHEAP 23, RICH 18, FAIR 7. The
+  eight robustness variants agree on 139 dates.
+- **FY20's $15.96 for FY2021** (2022-01-07 to 2022-01-28, 4 dates): 35.8-38.0x against a 27.6x median (97th-98th percentile), RICH.
+- **FY21's $19.46 for FY2022** (2022-02-03 to 2023-01-27, 52 dates): 25.5-31.3x against 27.1-27.8x (25th-85th percentile); BASE +1.9%/yr on
+  the FY2022 point of 2021-09-17; RICH 22, CHEAP 23, FAIR 7 as the price swings.
+- **FY22's $17.63 for FY2023** (2023-02-02 to 2024-01-26, 52 dates): 25.0-33.4x against 28.2-28.9x; BASE -5.7% to +0.1%/yr on the dollar
+  guides; RICH 32, CHEAP 13 (the autumn 2023 fall), FAIR 7.
+- **FY23's $15.45 for FY2024** (2024-02-01 to 2025-01-24, 52 dates): 33.2-39.9x against 29.1-30.1x (76th-100th percentile); BASE +0.0% to
+  +0.4%/yr; RICH on every date.
+- **FY24's $16.53 for FY2025** (2025-01-31 to 2026-01-23, 52 dates): 23.8-37.9x against 30.1-30.6x; BASE +1.5% to +4.5%/yr on the latest
+  quarter's organic growth; CHEAP 25 (the spring and summer 2025 fall), RICH 18, FAIR 9.
+- **FY25's $17.74 for FY2026** (2026-01-30 to 2026-11-27, 44 dates): 24.7-39.5x against 30.4-30.7x; BASE +1.5% to +6.5%/yr; CHEAP 23, RICH
+  14, FAIR 7.
+- BEAR is the 0% cap (no down year in FY2011-FY2021) until the Q4 2022 print, then FY22's -9.4%/yr and from the Q4 2023 print FY23's
+  -12.4%/yr; XBULL is FY18-FY20's +48.5%/yr on every date.
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_tmo_2226.py`; no outcome consulted):
+- **the adjusted EPS guides' midpoints as current-FY EPS:** 111 classes (RICH to CHEAP 96, FAIR to CHEAP 14, RICH to FAIR 1), 82 tiers,
+  2022-01-07 to 2025-01-24 (no EPS guide is filed after the Q3 2024 release): the batch's largest encoding call (as in 2010-2021);
+- **every data signal at its BEAR value:** 113 classes (CHEAP to RICH 82, FAIR to RICH 30, CHEAP to FAIR 1), no tier; **at its XBULL
+  value:** 93 classes (RICH to FAIR 67, FAIR to CHEAP 14, RICH to CHEAP 12), no tier: the signals carry the CHEAP and FAIR calls of
+  2022-2026 more than in any earlier TMO batch;
+- **FY2020 and FY2021 excluded as distorted by the COVID-19 response revenue** (each a gap, its days out of the window; the NKE FY2018
+  encoding): 41 classes (CHEAP to RICH 23, FAIR to RICH 8, FAIR to CHEAP 7, RICH to FAIR 3), 110 tiers, 2022-04-29 to 2026-09-04;
+- **a five-year P/E window:** 41 classes (RICH to FAIR 22, FAIR to CHEAP 14, RICH to CHEAP 5), 35 tiers;
+- **Core organic growth as the organic signal where a release states it** (2022-2024): 21 classes (RICH to FAIR 18, RICH to CHEAP 2, FAIR
+  to CHEAP 1), no tier, 2022-05-27 to 2023-04-21;
+- **no net buyback term:** 6 classes, no tier;
+- **the 8-K of 2021-09-17's FY2022 point unused** (the 2022 weeks on the latest quarter's organic growth): 5 classes (CHEAP to FAIR 3,
+  CHEAP to RICH 1, FAIR to RICH 1), 2022-11-11 to 2023-01-06; **the FY2023 Core organic guides as BASE:** 5 classes (RICH to CHEAP 3, RICH
+  to FAIR 1, FAIR to CHEAP 1);
+- **the weeks with no filed guide (2025-2026) at 0%** instead of the latest quarter's organic growth: 1 class (2025-10-10, FAIR to RICH).
+The RICH calls of 2022-2024 rest on GAAP EPS as the anchor (96 move to CHEAP on the adjusted guides); the CHEAP calls of 2025-2026 rest on
+the window's 30x median against a price at 24-30x the last full year's GAAP EPS, and move with the signals (82 to RICH at BEAR).
+
+Judgement calls that could carry hindsight:
+- GAAP EPS with every adjusted EPS guide read as no field, so the last full year's GAAP EPS anchors every date (111 classes and 82 tiers on
+  the adjusted midpoints, the batch's largest encoding call, as in 2010-2021);
+- FY2021 kept at GAAP with the COVID-19 response revenue in as operating results, as FY2020 was (FY2020 and FY2021 excluded: 41 classes
+  and 110 tiers), a call made knowing how the pandemic demand faded;
+- organic growth, not the company's Core organic growth, as the frozen organic signal in 2022-2024 (21 classes), and the FY2023 Core
+  organic guides display only (5 classes as BASE);
+- the 8-K of 2021-09-17's FY2022 point kept for the 2022 weeks though PPD closed after it and the call updated it unfiled (5 classes
+  unused);
+- the call-only guides unused, so the 2025-2026 weeks take the latest quarter's organic growth (1 class at 0%);
+- GENAI and GLP1 read as out of scope on the 10-Ks' own words, and CYCLICAL kept (label only);
+- the signals and their frozen 1997-2006 thresholds (113 and 93 classes at BEAR and XBULL), chosen by a builder who knows 2022-2026;
+- the ten-year window as written (41 classes on five years);
+- the parts of the filings listed as not read.
+
+The hindsight results (256 outcomes, computed serially after one price-cache refresh, every cached price file checked to parse; the
+2-year horizon exists for 152 dates, the 1-year for 204) are appended to `staging/retrospective/TMO/FINDINGS.md` under "TMO 2022-2026",
+written without reading its 2008-2021 sections; `SERIES.md` is regenerated: hypotheses, never inputs. In brief (hindsight): TMO lagged
+SPY over two years on 148 of 152 dates of 2022-2024, so RICH hit 98 of 102 and CHEAP 0 of 36; the 2022 CHEAP calls stood on FY2021's GAAP
+EPS with the COVID-19 response revenue in, a peak, which is the call the labels point to first.
+
 ## AMGN (Amgen Inc.): the fifty-first ticker, in staging, 2008-2009
 
 The AMGN series is built apart from the other fifty and shares nothing with them but the machinery: its own fact sheet
