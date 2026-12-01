@@ -42489,7 +42489,10 @@ Controls and checks (before any outcome):
   inert: the Q4 2013 release's 2015 range, superseded by the Q1 2014 release's before 2015 became current.
 - **Regression:** the 314 earlier WMB models rebuild byte-identically with the extended sheet and builder; the shared code is untouched
   (the firewall gains WMB plants, `taxonomy_eras.json` six terms).
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): pending.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 28 cutoffs (2014-01-10, every print and vintage date of the range, ECOMMERCE's 2015-01-01, STREAMING's 2015-08-04, ENERGY_TRANSITION's
+  2015-12-12 and 2018-01-01: 315 to 523 dates each, 2008-2013 included), 0 files changed and no planted text. The plants add, to the
+  2008-2013 set, a later vintage's own 'why' and theme words (greenhouse gas, reserves, cloud, e-commerce).
 
 Seen in the build (method behaviour, not tuned). RICH 155, CHEAP 31, FAIR 23 of 209 dates; legacy tiers AVOID 157, WATCHLIST 25,
 ACCUMULATE 14, BUY 13. The window holds 2005 on (ten years from 2015), a median of 31-42x rising as the 2006-2009 low earnings and the
