@@ -1358,5 +1358,20 @@ touching either directory.
   of scope on each 10-K's words (`theme_text`, the JPM 2022-2026 reading); no anachronism added; the last date is 2026-11-27; RICH 181,
   CHEAP 54, FAIR 21 of 256 dates (BEAR FY21 to FY22, -36.6%/yr, from the Q4 2022 print); FY2020 kept at GAAP moves 36 classes, the
   signals at BEAR 46; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "WFC 2022-2026").
+  SYK (Stryker Corporation, NYSE: SYK, CIK 310764), the fifty-third ticker, sits in `staging/retrospective/SYK` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the MMM machinery (`build_syk.py`,
+  `syk_engine.py.tmpl`, `retro/generators/syk/`); Yahoo's two-for-one splits of 2000-05-15 and 2004-05-17 are the `splits` records
+  (per-share facts published before each restated, prices as traded; no factor after 2004); EPS is diluted EPS before the extraordinary
+  item, from continuing operations where reported, at the company's adjusted figure excluding listed one-offs where a filing on the same
+  basis prints it (1998 $.72 and 1999 $.81 without the Howmedica charges, 2004-2006 without purchased in-process research and development
+  and the 2005 repatriation tax, FY07 $2.40, FY08 $2.83; the ACN rule), GAAP otherwise (2004 from continuing operations $1.07 in the
+  FY2007 and FY2008 vintages, a seam), no year excluded; current-FY EPS is the latest guide's midpoint (points 'will approximate' $2.42,
+  $2.40, $2.88, then ranges; the 8-K of 2008-12-19's adjusted $2.82-2.84); BASE is the fiscal-year constant-currency net sales growth range
+  (no next-quarter guide; the currency effect in the bridge only); no margin guide; the annual dividend from the 10-Ks, then the 8-K of
+  2009-12-03's $0.15 a quarter; every release after the close, the three Thursday releases of 2008 counting from Fridays (the SCHW rule);
+  signals constant-currency and reported sales growth, adjusted EPS growth, the gross margin and Orthopaedic Implants constant-currency
+  growth, rule T over 1997-2006 (Howmedica's 1999 in as published); DURABLE, no live theme; CHEAP and BUY on all 105 dates, robustness 8 of
+  8, and no tested encoding but the signals at BEAR (2 classes) moves a class; the root `syk_signal_model.py`, any SYK profile in
+  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "SYK").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
