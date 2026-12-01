@@ -1395,7 +1395,7 @@ touching either directory.
   any TMO profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never
   inputs; CHEAP 66, FAIR 29, RICH 10 of 105 dates (RICH and AVOID on the 5 of January 2008, CHEAP on every date of 2009)
   (retro/README.md, "TMO").
-  AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2009-12-31 so far),
+  AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the LLY machinery
   (`build_amgn.py`, `amgn_engine.py.tmpl`, `retro/generators/amgn/`); prices as traded (Yahoo's 1999 splits precede every window); EPS is
   GAAP diluted (the company's adjusted EPS also removes stock option expense and the amortization of acquired intangibles, ENBREL's
@@ -1408,6 +1408,20 @@ touching either directory.
   the pre-tax margin, rule T over 1997-2006 on the 10-Ks' geographic revenues (a disclosed basis difference); DURABLE, no live theme; no
   dividend; 21 later Amgen product names join the anachronism list; CHEAP and BUY on all 105 dates, robustness 8 of 8, and no tested
   encoding moves a class (a ten-year window with 1998-2001 included and the signals at BEAR or XBULL among them); any AMGN profile in
-  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "AMGN").
+  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "AMGN"). From 2010
+  (a full-data batch, `gen_amgn_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates,
+  2010-01-08 to 2013-12-31, none refused; the FY2009-FY2012 10-Ks are four more vintages, GAAP every year (FY09 $4.51, FY10 $4.79, FY11
+  $4.04 with the $780M legal settlement charge, FY12 $5.52; each year's listed charges under half its net income, asserted); the FY2009
+  10-K restates 2005-2008 for FSP APB 14-1 as published (2003-2004 keep the FY2008 10-K's, a seam) and the Q4 2009 release's FY2008
+  $3.77 extends the history from its date (`restates_eps`, new in `build_amgn.py`); 2002's loss note leaves with the FY2012 10-K; the
+  GAAP EPS ranges' midpoints and the dollar total revenue ranges as before, words ("slightly below $15.1 billion", "at the upper end")
+  keeping the last range; no release from Q1 2010 states total growth ex-FX, so the no-range fallback reads growth as reported (`ps_pct`;
+  never reached); from the Q2 2012 release the year-ago U.S. and ROW split is the year-ago release's own; the 2013 cost of sales
+  reclassification read through each print's own columns; the Q2 2011 release came before the open (dated its own Friday); dividends
+  $0.28 (Q2 2011 release), $0.36 (FY2011 10-K), $0.47 (Q4 2012 release); CLOUD (live 2012-10-30) out of scope, every live theme's scope
+  quoted from 2012-11-02, no 10-K naming cloud; CHEAP 203, FAIR 6 (2013), BUY on all 209; the signals at BEAR move 43 classes, no other
+  tested call more than 6; a first-draft text leak (a later 10-K/A's date in the FY2012 10-K's source line) was caught by `retro_tool
+  run` and removed before any outcome; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md,
+  "AMGN 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
