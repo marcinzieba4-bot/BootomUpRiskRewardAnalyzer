@@ -40674,6 +40674,143 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WFC/FINDINGS.md`: hypotheses, never inputs.
 
+## MRNA (Moderna, Inc.): the fifty-fourth ticker, in staging, set up with no date built (2008-2021: every date refused)
+
+The MRNA series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/MRNA.json`, generated from the filings by `retro/generators/mrna/gen_mrna.py`), builder (`retro/build_mrna.py`, a gate that
+decides whether method r2 can build a date and writes nothing but `GATE.md` when it cannot; the CHTR and FANG encoding) and engine
+(`retro/templates/mrna_engine.py.tmpl`, a copy of the LLY drug-maker engine with every signal threshold unset and the signals renamed as
+placeholders, which stops with an error if any model is run on it, so no LLY value is carried). The method is still r2. No fact, parameter,
+outcome or finding of another ticker (LLY, PFE and BMY included) enters MRNA's files, and neither does any 2026 analysis
+(`data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json`). Outputs go to `staging/retrospective/MRNA/`, which holds
+only `GATE.md`, the builder's refusal of each date.
+
+```bash
+python3 retro/tools/edgar.py index 1682852 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1682852 <dir> --from 2018-11-01 --to 2021-12-31 --forms S-1 S-1/A 8-A12B 424B4 10-K 10-K/A 10-Q 8-K 8-K/A
+python3 -I retro/generators/mrna/gen_mrna.py --filings <dir>                # retro/facts/MRNA.json and <dir>/checklist_mrna.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_mrna.json                # 81/81
+python3 retro/build_mrna.py --weekly 2008-01-01 2021-12-31                  # 731 dates, every one refused, nothing written
+python3 retro/build_mrna.py --gate-md                                       # staging/retrospective/MRNA/GATE.md (four ranges, 732 lines)
+python3 retro/build_mrna.py --ttm --weekly 2008-01-01 2021-12-31            # the sensitivity below (writes nothing)
+python3 retro/generators/mrna/controls_mrna.py                              # the gate's controls (20)
+for c in 2008-02-01 2010-01-01 2014-01-01 2018-11-09 2018-11-27 2018-12-05 2018-12-08 2019-03-07 2019-03-14 2019-05-10 2020-02-27 \
+         2020-02-29 2021-02-26 2021-03-02 2021-05-07 2021-11-05 2022-01-01; do python3 retro/tools/firewall.py $c MRNA; done
+```
+
+### MRNA 2008-2021: requested, no date can be built
+
+**What the owner asked for and what could be built.** On 2026-12-01 the owner asked for MRNA 2008-2021 on the same rules ("find newest
+code. do retrospective analysis for MRNA, 2008-2021. same rules as before"); the newest code is the coordinating session's branch
+(`claude/determined-ramanujan-cxdmz3` at b7e38565), checked out as the base, with nothing else merged in, and this batch is on
+`claude/mrna-retro-2008-2021`. Under method r2 **no weekly date from 2008-01-04 to 2021-12-31 can be built** (731 ISO weeks; `GATE.md`'s
+four ranges list 732 lines, as 2013-12-31 and 2014-01-03 share an ISO week across the ranges' boundary, the CHTR and FANG convention), so
+none was, and nothing was invented to fill the gap (the BKR 2018, CTVA, KMI, LYB, CHTR and FANG precedents). Checked against the filings,
+before any price level was read (Yahoo was read for its MRNA series' first date, its trading days and its event types only; it records no
+split and no dividend, so no factor needs an encoding):
+
+- **No share before 2018-12-07 (the listing rule; 571 dates).** Moderna, Inc. (CIK 1682852) "was incorporated under the laws of the State
+  of Delaware on July 22, 2016", the successor to Moderna LLC (formed 2013) and to Moderna Therapeutics, Inc. (incorporated 2009 as Newco
+  LS18, Inc. by Flagship Pioneering); "In August 2018, we changed our name from Moderna Therapeutics, Inc. to Moderna, Inc." (the S-1,
+  EDGAR's former name for the same registrant). Its first filing with financial statements is the S-1 of 2018-11-09 (before it, EDGAR
+  lists a Form D of 2016 and confidential drafts); S-1/A No. 2 (2018-12-04): "Prior to this offering, there has been no public market for
+  our common stock."; the Form 8-A12B of 2018-12-04 registers the common stock on The NASDAQ Stock Market LLC; the 424B4 (accepted
+  2018-12-07 16:38 ET, dated 2018-12-10); the FY2018 10-K: "Our common stock began trading on the Nasdaq Global Select Market under the
+  symbol "MRNA" on December 7, 2018." Yahoo's MRNA series starts on 2018-12-07 (`firstTradeDate`). No pre-IPO price, no private
+  financing round and no predecessor's history stands in (the CTVA, KMI, LYB, TRGP, PYPL and META rule).
+- **No full year of positive EPS in any filing to 2021-12-31 (the loss rule of F, MU, CRM and CHTR; 161 dates with a close).** Every full
+  year any vintage reports is a loss per share ("Net loss per share attributable to common stockholders, basic and diluted"): 2016
+  $(3.79), 2017 $(4.18) (the S-1/A No. 1, No. 2 and the 424B4, after the 1-for-2.18 reverse split effected on 2018-11-27; the S-1 prints
+  $(1.74) and $(1.92) before it), 2018 $(4.95) (the FY2018 10-K), 2019 $(1.55) (the FY2019 10-K), 2020 $(1.96) (the FY2020 10-K, whose Item
+  6 is reserved, so 2018-2020 come from its statement of operations and 2016-2017 are carried from the FY2019 10-K, `carried_from`). A loss
+  has no P/E, so no history can anchor the window, the EPP floor or the scenarios. The offering documents' pro forma figures (2017
+  $(0.97), the nine months of 2018 $(0.83)) are losses too and are never used in any case (the CTVA, CHTR and FANG rule).
+- **The Q4 releases add no positive year.** Each Q4 release's year extends the vintage from the release until the 10-K that reports it
+  (the CHTR `q4_actuals` encoding): the Q4 2018 release (2019-03-06) prints the year's net loss ($384.734M) and no per-share figure, the Q4
+  2019 release (2020-02-26) $(1.55), the Q4 2020 release (2021-02-25) $(1.96).
+- **The 2021 income is in interim periods, which are not years (the CTVA 2017 rule).** The Q1-Q3 2021 releases print diluted earnings
+  per share of $2.84 for the quarter to March, $9.30 for the six months and $17.00 for the nine months to September (2021-05-06,
+  2021-08-05, 2021-11-04, each before the open). None is a fiscal year, and the method has no trailing-twelve-month anchor; the 2019-2020
+  10-Qs' year-to-date periods are losses. Each refusal from 2019-05-10 names the latest interim, "not a year".
+
+The first date that could be built lies after 2021-12-31 and was **not determined** in this session: the FY2021 filings were not read
+(the coordinator's instruction and the CHTR and FANG stop), so whether FY2021 is a positive year that passes the AAPL FY2002 test and its
+mirror, and from which date, is the next range session's to establish from the filings. From that date the bounds rule would cover a
+one-year history and the listing rule the window (from 2018-12-07, losses' days out of it), as for AVGO, V, KMI, CTVA, LYB and FANG.
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name
+("BottomUpRetro research-bot", no contact address; the owner's email was not used). Read by the session's model directly, with no
+delegated transcription: the S-1, S-1/A No. 1 and No. 2 and the 424B4 (the selected consolidated financial data, the reverse split, the
+listing, dividend and corporate history sentences), the Form 8-A12B, the FY2018 and FY2019 10-Ks (Items 5 and 6), the FY2020 10-K (Item 5,
+the statement of operations), the FY2018 10-K/A (Part III only: "The purpose of this Amendment is to amend Part III, Items 10 through 14 of
+the Original Form 10-K to include information previously omitted", so not a vintage), the Q4 2018-2020 releases and the Q1-Q3 2021
+releases (their statements of operations), and the 2019-2020 10-Qs (their per-share rows only). The other 8-Ks of 2018-12 to 2021-12 were
+downloaded and searched only for later product names (below). The fact sheet is generated by a script from the filings' converted rows:
+each figure is read from its labelled row, the row is asserted present in its own filing, and 81 strings were checked with `verbatim.py`,
+each against its own filing, and all 81 were found. Each source's date comes from EDGAR's acceptance time (ET): `MR1` S-1 (2018-11-09 14:13,
+during the session), `MR2` S-1/A No. 1 (2018-11-28, before the open), `MR3` 8-A12B and `MR4` S-1/A No. 2 (2018-12-04), `MR5` 424B4
+(dated 2018-12-10), `MR6`, `MR9`, `MR11` the Q4 releases (each before the open), `MR7`, `MR10`, `MR12` the 10-Ks (each after the close:
+dated 2019-03-14, 2020-02-28, 2021-03-01), `MR8` the 10-K/A (dated 2019-04-26), `MR13`-`MR18` the 2019-2020 10-Qs (dated by their
+acceptance; the releases a day or two earlier, every figure a loss either way), `MR19`-`MR21` the 2021 releases.
+
+**What was set up.** The fact sheet holds only what decides buildability: seven history vintages (S-1, S-1/A No. 1, S-1/A No. 2, 424B4,
+FY2018-FY2020 10-Ks: total revenue, net loss, the per-share loss and its weighted shares for each period, each with its months and the
+pro forma figure apart), three Q4 releases' years, nine interim periods, four listing facts, the name (Moderna, Inc. from the S-1; the
+models would print Moderna, Inc. and MRNA), the corporate history sentence, three no-dividend sentences ("We do not currently intend to
+declare or pay cash dividends on our capital stock.", the 424B4; "We have never declared or paid cash dividends on our common stock", the
+FY2018 and FY2019 10-Ks) and the price basis. No print, guide, signal, rule-T value or theme event is transcribed: the builder stops with
+an error at any date that passes the gate rather than build from a partial sheet, and the engine refuses to run with its thresholds
+unset. Its placeholder signals (product sales, collaboration and grant revenue, revenue and research and development growth, the pre-tax
+margin) are names only: choosing MRNA's signals and deriving their rule-T values from Moderna's own filings is the first buildable batch's
+decision. The live themes were not read (no date reaches a "why"; GENAI and GLP1 are not live before 2022). "mRNA-1273" (2020-02-26, the Q4
+2019 release), "Moderna COVID-19 Vaccine" (2020-12-21, the 8-K of that day) and "Spikevax" (2021-08-05, the Q2 2021 release) join the
+anachronism list, each at its first appearance in the Moderna filings downloaded here (approximate); no model of any ticker contains any
+of them. To extend (2022 on): a `gen_mrna_2226.py` that reads this sheet and asserts every earlier fact unchanged (the FANG, TRGP and PYPL
+pattern), the later vintages, Q4 releases and interims appended, and `GATE_RANGES` extended.
+
+Decided here (no outcome exists to consult):
+- **The S-1's per-share figures before the reverse split are the vintage as published** (2018-11-09 to 2018-11-27, three dates with no
+  close in any case); S-1/A No. 1 restates them (`split_note`).
+- **Interim periods are not years**, and a trailing-twelve-month EPS would be a new rule (below), the owner's call.
+- **Gate dates are each ISO week's last trading day** (the CHTR and FANG gates); a built series would use the earnings-week rule.
+- **A refusal names no later filing:** the first draft's refusal before any filing named the S-1 and its date, a later fact in a date's
+  own text; the firewall's plant at 2008-02-01 caught it (5 refusals changed), and the reason was cut to "no offering document or 10-K of
+  Moderna is public on" the date before any later check.
+
+Checks (no model exists, so `retro_tool.py run`, outcomes, the series table and the leak scan have nothing to process; `staging/
+retrospective/index.json` gains no row and was regenerated, its stamp only changing):
+- **Verbatim:** 81 of 81 strings (every table header and row behind a figure, and every quoted sentence), each against its own filing.
+- **Forward references** (`forward_refs.py MRNA`): 0 in 50 dated facts (the first draft's note on the S-1 vintage named the later reverse
+  split and Amendment No. 1; it moved to the S-1/A No. 1 vintage). **Self-text** (`selftext.py MRNA --allow MR`): 0 misses of 107 tokens.
+- **Controls** (`controls_mrna.py`): 20 of 20. Setting each vintage's latest full year to a positive EPS changes the gate's result on
+  exactly the weekly dates from that vintage's publication to the next vintage and lets each of them with a close pass (S-1: 3 dates, 0
+  with a close; S-1/A No. 1: 1, 0; S-1/A No. 2: 2018-12-07; the 424B4: 13; FY2018 10-K: 50; FY2019 10-K: 53; FY2020 10-K: 44); each Q4
+  release's year likewise until its 10-K (1, 0 and 1 dates: the Q4 2019 release and its 10-K fall in one week, so that control is
+  vacuous); altering each interim changes only the dates whose refusal names it (9 to 17 each), every one still refused; an MRNA close a
+  year before the series start removes only that year's price reason (52 dates, each still refused).
+- **Firewall** (the gate's version, in `firewall.py`'s MRNA branch: in memory, a later 10-K vintage and a later Q4 release with a positive
+  year, a later interim, a later listing and a later no-dividend statement): at the 17 cutoffs above no refusal of a date before the
+  cutoff changes (5 to 731 dates each), and every weekly date between the plant and the next real vintage changes (1 to 10 dates): all 17
+  pass. A cutoff of 2018-11-28 was also run: no earlier refusal changed, but its control window is empty (the S-1/A No. 2 and the 424B4
+  follow within ten days), so the tool exits 1 by design; 2018-11-27 replaces it.
+
+Sensitivity (the gate re-run, nothing written; no outcome consulted): **a trailing-twelve-month EPS counted as a year** (`--ttm`: the last
+full year plus the latest interim of the next year less its year-ago period, per-share figures on different share counts summed) lets the
+35 weekly dates from 2021-05-07 to 2021-12-31 pass the gate (about $1.23 after the Q1 2021 release, $8.00 after Q2, $16.30 after Q3);
+every date before stays refused. Those dates would still need prints, guides and signals, which are not transcribed, and a P/E series on
+a trailing basis, which method r2 does not have. Counting the pro forma figures adds nothing (both are losses).
+
+Judgement calls that could carry hindsight (the builder knows what Moderna's stock and earnings did after 2021):
+- the interim 2021 income not a year, and no trailing-twelve-month anchor (the CTVA 2017 rule; the alternative admits 35 dates and is the
+  batch's deciding call, the owner's);
+- no pre-IPO valuation or predecessor history substituted (moot: no year of any of them is positive);
+- stopping at the gate rather than reading the FY2021 filings or transcribing 2019-2021 prints that no model would use;
+- the placeholder signal names in the engine template, chosen by a builder who knows the vaccine's later course (no threshold is set, and
+  no model runs on them);
+- the three anachronism terms and their dates (approximate, from this batch's downloads only).
+
+No outcome was computed, so there is no `FINDINGS.md`.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
