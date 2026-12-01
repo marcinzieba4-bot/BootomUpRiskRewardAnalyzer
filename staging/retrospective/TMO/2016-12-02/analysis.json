@@ -1,0 +1,272 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "TMO",
+ "company": "Thermo Fisher Scientific Inc.",
+ "as_of": "2016-12-02",
+ "price_date": "2016-12-02",
+ "price": 141.91,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); life-science tools signals with Thermo Fisher's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our mission is to enable our customers to make the world healthier, cleaner and safer.' The capital spending risk factor: 'Demand for some of our products depends on capital spending policies of our customers and on government funding policies.' 'Many factors, including public policy spending priorities, available resources and product and economic cycles, have a significant effect on the capital spending policies of these entities.' (the word 'cyclical' does not occur in this 10-K); no disruption theme in the registry is live for a life-science tools company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a life-science tools company), so the watch list is empty; the FY2015 10-K does not name cloud computing (the word 'cloud' does not occur in it); no Thermo Fisher 10-K of FY2013-FY2015 names streaming, online or internet competition, climate change or oil and gas; the FY2015 10-K's e-commerce is its own sales channel ('These products are offered through an extensive network of direct sales professionals, industry-specific catalogs, e-commerce capabilities and supply-chain management services.'), not the displacement of physical retail ECOMMERCE is scoped to, and its petroleum a commodity it buys ('Our primary commodity exposures are for fuel, petroleum-based resins and steel.'), not the reserves or refining ENERGY_TRANSITION is scoped to (Thermo Fisher holds none)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Our mission is to enable our customers to make the world healthier, cleaner and safer.' The capital spending risk factor: 'Demand for some of our products depends on capital spending policies of our customers and on government funding policies.' 'Many factors, including public policy spending priorities, available resources and product and economic cycles, have a significant effect on the capital spending policies of these entities.' (the word 'cyclical' does not occur in this 10-K); no disruption theme in the registry is live for a life-science tools company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a life-science tools company), so the watch list is empty; the FY2015 10-K does not name cloud computing (the word 'cloud' does not occur in it); no Thermo Fisher 10-K of FY2013-FY2015 names streaming, online or internet competition, climate change or oil and gas; the FY2015 10-K's e-commerce is its own sales channel ('These products are offered through an extensive network of direct sales professionals, industry-specific catalogs, e-commerce capabilities and supply-chain management services.'), not the displacement of physical retail ECOMMERCE is scoped to, and its petroleum a commodity it buys ('Our primary commodity exposures are for fuel, petroleum-based resins and steel.'), not the reserves or refining ENERGY_TRANSITION is scoped to (Thermo Fisher holds none). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.25x; +60% to EPP floor; model-vs-market gap -0.27; conservative 2yr -16%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.25,
+  "ratio_b_fmt": "1.25x",
+  "epp": 88.74,
+  "epp_gap_pct": 59.9,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.35,
+  "sca": 0.012,
+  "adj_composite": 2.262,
+  "market_composite": 2.53,
+  "adj_gap": -0.27,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -15.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.85,
+    "pe": 17.3,
+    "price": 67,
+    "desc": "EPS -11.6%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.0,
+    "pe": 24.8,
+    "price": 124,
+    "desc": "EPS +0.7%/yr (FY16 revenue guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 7.43,
+    "pe": 27.2,
+    "price": 202,
+    "desc": "EPS +22.7%/yr (FY06-FY15 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 13.65,
+    "pe": 30.9,
+    "price": 422,
+    "desc": "EPS +66.4%/yr (best 2-yr run FY06-FY15, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.25,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.71,
+   "epp_gap_pct": 59.9,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.1,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -0.22,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.42,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.25,
+   "epp_gap_pct": 59.9,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.25,
+   "epp_gap_pct": 37.1,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.25,
+   "epp_gap_pct": 59.9,
+   "adj_gap": -0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -15.8,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "TMO (retrospective, 2016-12-02) ◐ WATCHLIST — Ratio B 1.25x (52.8% downside to Bear $67 / +42.3% upside to Bull $202) | Adj composite 2.26 vs market 2.53: gap -0.27 [MODESTLY OVERVALUED] | +60% above the EPP floor $89 (18x FY16E $4.93) | Conservative 2-yr case: -15.8% total (-7.9%/yr) | At 28.8x FY16E the 15% hurdle price $188 sits between the BASE and BULL cases; organic revenues +4.0% and EPS +0.0% (GAAP, continuing) in Q3 2016, forward revenues +8% (FY16 revenue guide); no theme in the registry is live for a life-science tools company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION are scoped to other industries).",
+ "sources": [
+  {
+   "id": "TF58",
+   "published": "2016-02-25",
+   "filed": "accepted 2016-02-25 14:24 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774516000043/0000097745-16-000043.txt",
+   "supports": "history vintage FY2015"
+  },
+  {
+   "id": "TF24",
+   "published": "2009-07-09",
+   "filed": "accepted 2009-07-09 13:19 ET, during the session",
+   "title": "Thermo Fisher Scientific 8-K updating the FY2008 10-K (Item 8.01, exhibits 99.1-99.3: Items 6, 7 and 8 recast)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774509000032/0000097745-09-000032.txt",
+   "supports": "history vintage FY2008 recast: FSP APB No. 14-1 and FSP EITF 03-6-1 adopted 2009-01-01, 2006-2008 restated"
+  },
+  {
+   "id": "TF26",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 15:15 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774510000008/0000097745-10-000008.txt",
+   "supports": "history vintage FY2009"
+  },
+  {
+   "id": "TF33",
+   "published": "2011-07-12",
+   "filed": "accepted 2011-07-12 14:41 ET, during the session",
+   "title": "Thermo Fisher Scientific 8-K updating the FY2010 10-K (Item 8.01, exhibit 99.1: Items 6, 7 and 8 recast for discontinued operations)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774511000033/0000097745-11-000033.txt",
+   "supports": "history vintage FY2010 recast"
+  },
+  {
+   "id": "TF40",
+   "published": "2012-08-10",
+   "filed": "accepted 2012-08-10 13:24 ET, during the session",
+   "title": "Thermo Fisher Scientific 8-K updating the FY2011 10-K (Item 8.01, exhibit 99.1: Items 6, 7 and 8 recast for discontinued operations)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774512000032/0000097745-12-000032.txt",
+   "supports": "history vintage FY2011 recast"
+  },
+  {
+   "id": "TF43",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-27 15:07 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774513000007/0000097745-13-000007.txt",
+   "supports": "history vintage FY2012"
+  },
+  {
+   "id": "TF48",
+   "published": "2014-02-27",
+   "filed": "accepted 2014-02-27 15:36 ET, during the session",
+   "title": "Thermo Fisher Scientific Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774514000014/0000097745-14-000014.txt",
+   "supports": "history vintage FY2013"
+  },
+  {
+   "id": "TF53",
+   "published": "2015-02-27",
+   "filed": "accepted 2015-02-26 16:27 ET, after the close: counts from 2015-02-27",
+   "title": "Thermo Fisher Scientific Inc. FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774515000007/0000097745-15-000007.txt",
+   "supports": "history vintage FY2014"
+  },
+  {
+   "id": "TF57",
+   "published": "2016-01-28",
+   "filed": "accepted 2016-01-28 07:32 ET, before the open",
+   "title": "Thermo Fisher Scientific Q4 2015 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774516000036/0000097745-16-000036.txt",
+   "supports": "the Q4 2015 print: the statement of income, the revenue growth and its organic, currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF59",
+   "published": "2016-04-28",
+   "filed": "accepted 2016-04-28 07:31 ET, before the open",
+   "title": "Thermo Fisher Scientific Q1 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774516000049/0000097745-16-000049.txt",
+   "supports": "the Q1 2016 print: the statement of income, the revenue growth and its organic, currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF60",
+   "published": "2016-07-28",
+   "filed": "accepted 2016-07-28 07:30 ET, before the open",
+   "title": "Thermo Fisher Scientific Q2 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774516000063/0000097745-16-000063.txt",
+   "supports": "the Q2 2016 print: the statement of income, the revenue growth and its organic, currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF61",
+   "published": "2016-10-27",
+   "filed": "accepted 2016-10-27 07:31 ET, before the open",
+   "title": "Thermo Fisher Scientific Q3 2016 earnings release (8-K Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774516000070/0000097745-16-000070.txt",
+   "supports": "the Q3 2016 print: the statement of income, the revenue growth and its organic, currency and acquisition components, the outlook"
+  },
+  {
+   "id": "TF9",
+   "published": "2007-03-02",
+   "filed": "accepted 2007-03-01 16:41 ET, after the close: counts from 2007-03-02",
+   "title": "Thermo Fisher Scientific Inc. FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/97745/000009774507000053/0000097745-07-000053.txt",
+   "supports": "history vintage FY2006; rule T: 2002-2006 revenues and operating income (Item 6), the 2004-2006 pre-tax margin, 2005's and 2006's revenue change excluding acquisitions, divestitures and currency translation"
+  },
+  {
+   "id": "Y0",
+   "published": "2016-12-02",
+   "title": "Yahoo Finance daily prices, Thermo Fisher Scientific Inc. common stock (NYSE: TMO) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/TMO/history",
+   "supports": "close $141.91 as traded on AS_OF (Yahoo's close x1: no split factor after 1996), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2006-12-04"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2082 after 2016 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-01"
+}

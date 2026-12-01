@@ -42,6 +42,13 @@ year's organic growth n/r; the dividend (from the FY2011 10-K's first $0.13 a qu
 rate public on AS_OF, annualized; from CLOUD's 2012-10-30 the 'why' quotes every live theme's scope and the vintage's own cloud reading
 (no Thermo Fisher 10-K names cloud computing); three segments from the FY2011 10-K (display only).
 
+From 2014 (retro/README.md, "TMO 2014-2017"): four more 10-K vintages; Life Technologies (2014-02-03), Affymetrix, FEI and Patheon in
+the figures as published; a fiscal-year revenue guide in dollars that states no growth (FY2015) is read as growth on the last full
+year's revenues (rev_growth absent: the UNH, LLY and HON rule); the guides given only on the earnings call (the opening 2015, 2016 and
+2017 guides) were never filed, so those weeks take the latest quarter's organic growth; from ECOMMERCE's 2015-01-01 the 'why' adds the
+vintage's reading of the 10-K's words for the later themes (theme_note: ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope, the
+MMM wording); four segments from the FY2014 10-K (display only); the dividend stays the Q4 2012 release's $0.15 a quarter.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open (07:32-08:14 ET).
 
@@ -240,7 +247,12 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year: the latest guide that states each field (the WMT rule) ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    gr = next((g for g in reversed(guides) if "rev_growth" in g), None)
+    gr = next((g for g in reversed(guides) if "rev_growth" in g or "rev_guide_usd_b" in g), None)
+    stated = "as the release states it" if gr is None or "rev_growth" in gr else "as growth on the last full year"
+    if gr and "rev_growth" not in gr:   # (TMO 2014-2017) a dollar range with no stated growth: growth on the last full year's revenues
+        gr = {**gr, "rev_growth": [round((x / last_rev - 1) * 100 + 0.0, 1) for x in gr["rev_guide_usd_b"]],
+              "rev_basis": f"{h['fy_label']}'s ${last_rev:.2f}B as reported (no growth stated: the dollar range read as growth on the "
+                           f"last full year, the UNH, LLY and HON rule)"}
     ga = next((g for g in reversed(guides) if "eps_adj" in g), None)
     eps_now = eps_hist[last_fy]            # every EPS guide is adjusted only: the last full year's GAAP EPS stands (the rollover rule)
     eps_label = (f"{fy_e}: the {ga['doc']} guides adjusted EPS only (${money(ga['eps_adj'][0])}-{money(ga['eps_adj'][1])}, without "
@@ -250,10 +262,10 @@ def build(as_of, facts, raw, spx, engine, out):
     if gr:                                             # the fiscal-year revenue guide, as the growth the release states with it
         fwd = list(gr["rev_growth"])
         d_lo, d_hi = gr["rev_guide_usd_b"]
-        fwd_kind = (f"{fy_now} revenue guide ${d_lo:g}-{d_hi:g}B ({gr['doc']}), {pct_range(*fwd)} as the release states it "
+        fwd_kind = (f"{fy_now} revenue guide ${d_lo:g}-{d_hi:g}B ({gr['doc']}), {pct_range(*fwd)} {stated} "
                     f"(against {gr['rev_basis']}; no next-quarter guide)")
         fwd_label, fwd_short, fwd_period = f"{fy_now} revenue guide", f"{fy_now} revenue guide", fy_now
-        fy_rev_label = f"{fy_now} revenue guide's stated growth, applied to {h['fy_label']} revenues (no currency guide)"
+        fy_rev_label = f"{fy_now} revenue guide's {'stated' if stated.startswith('as the release') else 'derived'} growth, applied to {h['fy_label']} revenues (no currency guide)"
     else:                                              # none: the latest quarter's organic growth as the release states it
         fwd = [latest["organic_pct"]] * 2
         fwd_kind = f"no {fy_now} revenue guide: {latest['quarter']} organic growth (revenue growth less currency and acquisitions)"
@@ -264,7 +276,7 @@ def build(as_of, facts, raw, spx, engine, out):
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
     if guides:
         bits = ([f"revenues ${gr['rev_guide_usd_b'][0]:g}-{gr['rev_guide_usd_b'][1]:g}B, {pct_range(*gr['rev_growth'])} over "
-                 f"{gr['rev_basis']} (the growth the release states)"] if gr else ["no revenue guide in numbers"]) + \
+                 f"{gr['rev_basis']}{' (the growth the release states)' if stated.startswith('as the release') else ''}"] if gr else ["no revenue guide in numbers"]) + \
                ([ga["adj_note"]] if ga else []) + ["no margin guide"]
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
@@ -312,8 +324,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a life-science tools company on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for TMO first",
-                                                                            live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+        (as_of, "a live theme needs its scope reading for TMO first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers life-science tools"
     theme_summary = "no theme in the registry is live for a life-science tools company on this date; none has dated evidence"
@@ -326,13 +340,20 @@ def build(as_of, facts, raw, spx, engine, out):
                 f"{scopes}: none names a life-science tools company), so the watch list is empty; {h['cloud_note']}")
         theme_summary = ("no theme in the registry is live for a life-science tools company on this date (CLOUD and OFFSHORE are "
                          "scoped to IT)")
+    if len(live) > 2:   # (TMO 2014-2017) from ECOMMERCE's 2015-01-01: the vintage's reading of the 10-K's words for the later themes
+        why += f"; {h['theme_note']}"
+        theme_summary = ("no theme in the registry is live for a life-science tools company on this date ("
+                         + ", ".join(k for _, k, _ in live) + " are scoped to other industries)")
+    if len(h["groups"]) == 4:   # (TMO 2014-2017) four segments from the FY2014 10-K
+        key_tail = ("Four segments, instruments sold on customers' capital budgets beside\n"
+                    "  life-science reagents, diagnostics, consumables and services; the bear needs all to fall.")
     if len(h["groups"]) == 3:   # (TMO 2010-2013) three segments from the FY2011 10-K
         key_tail = ("Three segments, instruments sold on customers' capital budgets beside\n"
                     "  diagnostics, consumables and services; the bear needs all to fall.")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — revenues ${gr['rev_guide_usd_b'][0]:g}-{gr['rev_guide_usd_b'][1]:g}B ({gr['doc']}); EPS "
             "guided on the adjusted basis only" if gr else f"(3) The {fy_now} outlook — none yet")
-    cat4 = (f"(4) {fy_now} revenue growth {pct_range(*gr['rev_growth'])} as stated ({gr['doc']}, against {gr['rev_basis']})" if gr else
+    cat4 = (f"(4) {fy_now} revenue growth {pct_range(*gr['rev_growth'])} {'as stated' if stated.startswith('as the release') else 'derived'} ({gr['doc']}, against {gr['rev_basis']})" if gr else
             f"(4) A {fy_now} revenue guide in numbers — none yet")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]

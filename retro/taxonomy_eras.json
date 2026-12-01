@@ -3182,6 +3182,12 @@
     "first_seen": "2026-03-05",
     "approx": true,
     "note": "the brand name of Moderna's flu and COVID-19 combination vaccine (MRNA); first in the Moderna filings downloaded for \"MRNA 2022-2026\": the 8-K 0001682852-26-000047, accepted 2026-03-04 20:20 ET (after the close, so dated the next trading day); other issuers' filings not searched; no model of any ticker contains it"
+   },
+   {
+    "term": "Olink",
+    "first_seen": "2023-10-17",
+    "approx": true,
+    "note": "the proteomics company Thermo Fisher agreed to acquire (TMO 2014-2017); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 97745, 24 hits): the 8-K 0000950157-23-001058 filed 2023-10-17; not read beyond the search result; no model of any ticker contains the word"
    }
   ]
  }
