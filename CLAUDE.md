@@ -24,7 +24,7 @@ touching either directory.
   NKE (2008-2026 so far), AVGO (from its 2009-08-06 listing to 2026-10-30 so far), PEP (2008 to 2026-10-30 so far), MSFT
   (2008 to 2026-10-30 so far), XOM (2008 to 2026-10-30 so far), SHW (2008 to 2026-11-06 so far), WMT (2008 to 2026-11-06 so far), RCL (2008 to 2026-11-06 so far), MAR (2008 to 2026-11-03 so far), BKR (2008 to 2017-06-30, then 2019-02-01 to 2026-11-06 so far), PFE (2008 to 2026-11-04 so far), CMCSA (2008 to 2026-11-06 so far), CAT (2008 to 2026-11-06 so far), BMY (2008 to 2026-11-06 so far), NVDA (2008 to 2026-11-06 so far), F (2008-01-04 to 2026-11-06 so far; 2022-01-07 onward was built first at the owner's request, and dates before 2022 are an early era with its
   own 1997-2006 rule-T thresholds, engine and records) SO (2008-01-04 to 2026-11-13 so far, at the owner's request) CTVA (from its 2019 listing: 2021-02-05 to 2026-09-25), KMI (from its 2011 listing: 2013-01-18 to 2026-11-13 so far) LMT (2008-01-04 to 2026-11-13 so far), MU (2008-01-04 to 2021-12-31 so far), GOOG (2008-01-04 to 2026-11-13 so far), JPM (2008-01-04 to 2026-11-13 so far), V (2009-10-29 to 2026-11-13 so far), SPGI (2008-01-04 to 2026-11-20 so far), CB (2008-01-04 to 2026-11-20 so far), LLY (2008-01-04 to 2026-11-20 so far), UNH (2008-01-04 to 2026-11-20 so far), CRM (2008-01-04 to 2026-11-20 so far), SCHW (2008-01-04 to 2026-11-20 so far), NEE (2008-01-04 to 2026-11-20 so far), NEM (2008-01-04 to 2026-11-27 so far), LYB (from its 2010 share issue: 2012-02-10 to 2026-11-20 so far), CHTR (from its first
-  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2026-11-27 so far), WM (2008-01-04 to 2026-11-27 so far), WFC (2008-01-04 to 2026-11-27 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-11-27 so far), AXP (2008-01-04 to 2026-11-27 so far), META (from its 2012 listing: 2012-05-18 to 2026-11-27 so far), NFLX (2008-01-04 to 2026-11-27 so far), AMGN (2008-01-04 to 2021-12-31 so far), TMO (2008-01-04 to 2026-11-27 so far), SYK (2008-01-04 to 2026-11-27 so far), MRNA (from its first full year of EPS: 2022-02-25 to 2026-11-27 so far), WMB (2008-01-04 to 2021-12-31 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
+  anchoring year: 2019-02-01 to 2026-11-20 so far), FANG (from its first anchoring year: 2014-02-21 to 2026-11-27 so far), TRGP (from its first full year of EPS: 2012-02-24 to 2026-11-27 so far) OKE (2008-01-04 to 2026-11-27 so far), UPS (2008-01-04 to 2026-11-27 so far), HON (2008-01-04 to 2026-11-27 so far), WM (2008-01-04 to 2026-11-27 so far), WFC (2008-01-04 to 2026-11-27 so far), PYPL (from its 2015 listing: 2016-01-29 to 2026-11-27 so far), AXP (2008-01-04 to 2026-11-27 so far), META (from its 2012 listing: 2012-05-18 to 2026-11-27 so far), NFLX (2008-01-04 to 2026-11-27 so far), AMGN (2008-01-04 to 2021-12-31 so far), TMO (2008-01-04 to 2026-11-27 so far), SYK (2008-01-04 to 2026-11-27 so far), MRNA (from its first full year of EPS: 2022-02-25 to 2026-11-27 so far), WMB (2008-01-04 to 2026-11-27 so far) and MMM (2008-01-04 to 2026-11-27 so far) sit in `staging/retrospective/` until the owner adds
   them to the archive (retro/README.md, "UNP", "LOW", "AAPL", "NKE", "AVGO", "PEP", "MSFT", "XOM", "SHW", "WMT", "RCL", "MAR", "BKR", "PFE", "CMCSA", "CAT",
   "BMY", "NVDA", "F", "SO", "CTVA", "KMI", "LMT", "MU", "GOOG", "JPM", "V", "SPGI", "CB", "LLY", "UNH", "CRM", "SCHW", "NEE", "NEM", "LYB", "CHTR", "FANG", "TRGP", "OKE", "UPS", "HON", "WM", "MMM", "WFC", "PYPL", "AXP", "META", "NFLX", "AMGN", "TMO", "SYK", "MRNA", "WMB"). The live `nke_signal_model.py`, `avgo_*.py`, `msft_signal_model.py`, `rcl_signal_model.py`, `wmt_signal_model.py`, `mar_signal_model.py` and `bmy_signal_model.py` (other branches) and `cat_signal_model.py`, `mu_signal_model.py`, `v_signal_model.py`, `spgi_signal_model.py` and `lly_signal_model.py` (other branches) files
   and today's profiles in `data/business_profiles.json` (NVDA's, SO's, V's, SPGI's, CB's, LLY's, UNH's, CRM's and NEE's included) are 2026 analyses: never inputs to a retrospective. AVGO did not trade
@@ -1585,7 +1585,7 @@ touching either directory.
   excluded 20, a five-year window 17; a first-draft forward reference (a segment rename named in the 2022-2024 prints' notes) was caught by
   `forward_refs.py` and fixed before any outcome; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "SYK 2022-2026").
-  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2021-12-31 so far),
+  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the OKE machinery (`build_wmb.py`,
   `wmb_engine.py.tmpl`, `retro/generators/wmb/`) with WM's Q4 full-year extension (`fy_actual`: every release is before the open and a
   weekly date falls between each Q4 release and its 10-K); prices as traded (Yahoo's 2012-01-03 WPX Energy factor follows every date and is
@@ -1650,6 +1650,22 @@ touching either directory.
   and CRYPTO out of scope (no FY2017-FY2020 10-K uses their words, `absent_words`, text only), ENERGY_TRANSITION still out of scope;
   Trace Midstream, NorTex, MountainWest and Socrates join the anachronism list; CHEAP 161, RICH 43, FAIR 5 of 209 dates (RICH on
   every date to 2018-10-26, CHEAP on every date from 2019-02-15); GAAP EPS throughout moves 122 classes, a five-year window 41, the signals at BEAR 40,
-  no EPS guide 15; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "WMB 2018-2021").
+  no EPS guide 15; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "WMB 2018-2021"). From 2022 (a full-data batch,
+  `gen_wmb_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the
+  last-date rule), none refused, no Yahoo factor; six more vintages (the FY2021-FY2025 10-Ks, none with selected financial data, so three
+  statement years each, the rest carried, and the segment recast 8-K of 2022-05-02, a vintage of its own), all on B4; EPS the company's
+  adjusted diluted EPS (FY21 $1.36, FY22 $1.82, FY23 $1.91, FY24 $1.92, FY25 $2.10; GAAP $1.24, $1.67, $2.68 with the Energy Transfer
+  litigation gain, $1.82, $2.14), from continuing operations from 2023 (the litigation-related discontinued charges outside it), no year
+  excluded; current-FY EPS the midpoint of each guidance reconciliation's adjusted EPS range, from the Q2 2026 release the 'Midpoint'
+  column alone ($2.35, a point, the OKE rule), used as published although it includes the then pending Momentum Midstream acquisition (no
+  stand-alone figure; 7 classes); the Q4 releases before the open except Q4 2024's, each Q4 quarter the year less the nine months; share
+  counts in millions from the Q3 2025 release; still no revenue or margin guide in numbers (BASE the latest quarter's revenue growth plus
+  the buyback); dividends $0.425 to $0.525 a quarter from the 10-Ks and, from Q4 2022, the Q4 releases' "has increased the dividend"
+  sentences; Trace, NorTex, MountainWest, the Gulf Coast storage and Momentum (September 2026) as published; DURABLE; GENAI and GLP1 out of
+  scope (no 10-K uses generative, GLP-1 or obesity; the FY2024-FY2025 10-Ks' AI, cloud and data center sentences quoted, `ai_words`, text
+  only); Gulf of America, Power Innovation, Transmission, Power & Gulf and Momentum Midstream join the anachronism list; CHEAP 141, FAIR 78,
+  RICH 37 of 256 dates (CHEAP on all 110 to 2024-02-09); a five-year window moves 151 classes, the signals at BEAR 121, GAAP EPS
+  throughout 94, no EPS guide 51; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
+  "WMB 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
