@@ -1435,7 +1435,7 @@ touching either directory.
   engine; the gross margin as reported, the inventory step-ups in; dividends $0.60 to $1.06 a year, each 10-K's fourth-quarter rate times
   four; two Thursday releases (Q2, Q3 2013) count from Fridays; DURABLE, CLOUD out of scope (no 10-K names cloud; every live theme's scope
   quoted from 2012-11-02), no anachronism added; CHEAP 201, RICH 6, FAIR 2 of 209 dates (RICH and FAIR in November-December 2013, the
-  window's median falling to 17.5x); @@SENS_SHORT@@; built in a new session without opening the 2008-2009 outcomes or findings
+  window's median falling to 17.5x); a five-year P/E window moves 50 classes, the largest call, and every other tested encoding 0-8, all in late 2013; built in a new session without opening the 2008-2009 outcomes or findings
   (retro/README.md, "SYK 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
