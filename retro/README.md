@@ -43880,7 +43880,10 @@ Controls and checks (before any outcome):
   are inert: the Q4 2023 to Q3 2024 releases' 2025 range, superseded by the Q4 2024 release before 2025 became current.
 - **Regression:** the 732 earlier WMB models rebuild byte-identically with the extended sheet and builder; the shared code is untouched
   (the firewall gains WMB plants, `taxonomy_eras.json` four terms).
-- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (result below).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 29 cutoffs (2022-01-12, every print and vintage date of the range, GENAI's 2022-11-30, GLP1's 2023-08-08 and 2026-11-28: 733 to
+  988 dates each, 2008-2021 included), 0 files changed and no planted text. The plants add, to the 2008-2021 set, a later vintage's
+  GENAI and GLP1 reading ('genai_words') and its AI, cloud and data center sentences ('ai_words').
 
 Seen in the build (method behaviour, not tuned). CHEAP 141, FAIR 78, RICH 37 of 256 dates; legacy tiers BUY 179, WATCHLIST 40,
 ACCUMULATE 34, AVOID 3. The window holds ten years (from 2012-2016), a median of 35.0x in 2022 falling to 23.7-23.8x from late 2024 as
