@@ -736,3 +736,259 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $25.79 | Williams Q3 2021 results | 2.15 | +1.34 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.8% | +42.9pp | +25.9% | ✓ |
 | 2021-12-23 | $25.85 | Williams Q3 2021 results | 2.15 | +1.34 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.4% | +46.0pp | +25.8% | ✓ |
 | 2021-12-31 | $26.04 | Williams Q3 2021 results | 2.15 | +1.34 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.2% | +44.4pp | +25.0% | ✓ |
+| 2022-01-07 | $28.01 | Williams Q3 2021 results | 2.15 | +1.28 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.4% | +36.2pp | +16.4% | ✓ |
+| 2022-01-14 | $29.29 | Williams Q3 2021 results | 2.15 | +1.24 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.1% | +25.8pp | +11.5% | ✓ |
+| 2022-01-21 | $28.76 | Williams Q3 2021 results | 2.15 | +1.26 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.9% | +16.8pp | +13.7% | ✓ |
+| 2022-01-28 | $29.64 | Williams Q3 2021 results | 2.15 | +1.23 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.4% | +16.2pp | +10.5% | ✓ |
+| 2022-02-04 | $30.58 | Williams Q3 2021 results | 2.15 | +0.99 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.2% | +12.2pp | +7.3% | ✓ |
+| 2022-02-11 | $30.71 | Williams Q3 2021 results | 2.15 | +0.99 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.2% | +5.5pp | +7.0% | ✓ |
+| 2022-02-18 | $29.62 | Williams Q3 2021 results | 2.15 | +1.23 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.6% | +9.6pp | +11.1% | ✓ |
+| 2022-02-23 | $30.12 | Williams Q4 2021 results | 2.45 | +1.90 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.6% | +4.2pp | +9.4% | ✓ |
+| 2022-03-04 | $33.47 | Williams Q4 2021 results | 2.45 | +1.88 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +19.1% | -2.4pp | -1.2% | ✗ |
+| 2022-03-11 | $31.90 | Williams Q4 2021 results | 2.45 | +1.89 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.0% | +1.2pp | +4.1% | ✓ |
+| 2022-03-18 | $31.46 | Williams Q4 2021 results | 2.45 | +1.89 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.6% | +11.2pp | +6.0% | ✓ |
+| 2022-03-25 | $33.88 | Williams Q4 2021 results | 2.45 | +1.72 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.2% | +5.5pp | -1.0% | ✓ |
+| 2022-04-01 | $33.83 | Williams Q4 2021 results | 2.45 | +1.72 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.4% | +7.2pp | -0.3% | ✓ |
+| 2022-04-08 | $34.42 | Williams Q4 2021 results | 2.45 | +1.50 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.5% | +4.6pp | -1.6% | ✓ |
+| 2022-04-14 | $35.52 | Williams Q4 2021 results | 2.45 | +1.48 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.2% | -2.5pp | -4.2% | ✗ |
+| 2022-04-22 | $35.10 | Williams Q4 2021 results | 2.45 | +1.49 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.2% | -0.2pp | -2.5% | ✗ |
+| 2022-04-29 | $34.29 | Williams Q4 2021 results | 2.45 | +1.51 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.7% | -2.3pp | +0.3% | ✗ |
+| 2022-05-04 | $36.89 | Williams Q1 2022 results | 2.00 | +0.35 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.4% | -7.8pp | -6.4% | ✗ |
+| 2022-05-13 | $34.79 | Williams Q1 2022 results | 2.00 | +0.47 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.2% | -8.8pp | -0.1% | ✗ |
+| 2022-05-20 | $35.38 | Williams Q1 2022 results | 2.00 | +0.44 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +27.1% | -12.3pp | -1.1% | ✗ |
+| 2022-05-27 | $37.46 | Williams Q1 2022 results | 2.00 | +0.11 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.6% | -14.1pp | -6.0% | ✗ |
+| 2022-06-03 | $37.51 | Williams Q1 2022 results | 2.00 | +0.11 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.7% | -13.1pp | -5.6% | ✗ |
+| 2022-06-10 | $34.89 | Williams Q1 2022 results | 2.00 | +0.46 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.1% | -11.7pp | +2.1% | ✗ |
+| 2022-06-17 | $29.74 | Williams Q1 2022 results | 2.00 | +0.71 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.8% | -1.9pp | +20.5% | ✓ |
+| 2022-06-24 | $30.05 | Williams Q1 2022 results | 2.00 | +0.70 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +55.4% | +12.9pp | +19.9% | ✓ |
+| 2022-07-01 | $31.29 | Williams Q1 2022 results | 2.00 | +0.65 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.0% | +0.4pp | +15.8% | ✓ |
+| 2022-07-08 | $31.32 | Williams Q1 2022 results | 2.00 | +0.64 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.7% | +0.4pp | +16.2% | ✓ |
+| 2022-07-15 | $31.38 | Williams Q1 2022 results | 2.00 | +0.64 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +47.1% | -2.2pp | +16.6% | ✓ |
+| 2022-07-22 | $32.34 | Williams Q1 2022 results | 2.00 | +0.60 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +49.5% | +5.8pp | +13.7% | ✓ |
+| 2022-07-29 | $34.09 | Williams Q1 2022 results | 2.00 | +0.50 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.5% | +1.0pp | +8.4% | ✓ |
+| 2022-08-03 | $32.63 | Williams Q2 2022 results | 2.00 | +1.03 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.3% | +8.5pp | +13.7% | ✓ |
+| 2022-08-12 | $34.16 | Williams Q2 2022 results | 2.00 | +0.98 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.3% | +9.3pp | +9.1% | ✓ |
+| 2022-08-19 | $34.93 | Williams Q2 2022 results | 2.00 | +0.94 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.2% | +3.4pp | +7.3% | ✓ |
+| 2022-08-26 | $35.03 | Williams Q2 2022 results | 2.00 | +0.94 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +40.1% | -1.5pp | +7.5% | ✓ |
+| 2022-09-02 | $33.72 | Williams Q2 2022 results | 2.00 | +0.99 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +46.4% | -0.7pp | +12.3% | ✓ |
+| 2022-09-09 | $32.77 | Williams Q2 2022 results | 2.00 | +1.02 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.5% | +7.8pp | +16.1% | ✓ |
+| 2022-09-16 | $31.69 | Williams Q2 2022 results | 2.00 | +1.06 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +54.9% | +5.8pp | +20.7% | ✓ |
+| 2022-09-23 | $29.15 | Williams Q2 2022 results | 2.00 | +1.13 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.1% | +12.6pp | +32.0% | ✓ |
+| 2022-09-30 | $28.63 | Williams Q2 2022 results | 2.00 | +1.14 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +72.2% | +7.7pp | +35.2% | ✓ |
+| 2022-10-07 | $29.79 | Williams Q2 2022 results | 2.00 | +1.11 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +79.0% | +18.8pp | +31.0% | ✓ |
+| 2022-10-14 | $29.41 | Williams Q2 2022 results | 2.00 | +1.12 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +85.9% | +18.7pp | +33.7% | ✓ |
+| 2022-10-21 | $31.52 | Williams Q2 2022 results | 2.00 | +1.06 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +76.5% | +17.0pp | +25.8% | ✓ |
+| 2022-10-28 | $32.67 | Williams Q2 2022 results | 2.00 | +1.03 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.2% | +18.4pp | +22.4% | ✓ |
+| 2022-11-02 | $33.04 | Williams Q3 2022 results | 2.60 | +1.75 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +67.1% | +11.1pp | +21.9% | ✓ |
+| 2022-11-11 | $34.08 | Williams Q3 2022 results | 2.60 | +1.71 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +77.6% | +24.0pp | +19.6% | ✓ |
+| 2022-11-18 | $33.40 | Williams Q3 2022 results | 2.60 | +1.74 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.1% | +32.2pp | +23.3% | ✓ |
+| 2022-11-25 | $33.90 | Williams Q3 2022 results | 2.60 | +1.72 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.4% | +30.5pp | +22.7% | ✓ |
+| 2022-12-02 | $34.96 | Williams Q3 2022 results | 2.60 | +1.68 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +71.9% | +20.2pp | +20.0% | ✓ |
+| 2022-12-09 | $32.59 | Williams Q3 2022 results | 2.60 | +1.77 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +77.6% | +20.4pp | +30.0% | ✓ |
+| 2022-12-16 | $32.35 | Williams Q3 2022 results | 2.60 | +1.77 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.2% | +16.9pp | +32.2% | ✓ |
+| 2022-12-23 | $33.32 | Williams Q3 2022 results | 2.60 | +1.74 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.3% | +14.4pp | +29.4% | ✓ |
+| 2022-12-30 | $32.90 | Williams Q3 2022 results | 2.60 | +1.76 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.8% | +18.4pp | +32.0% | ✓ |
+| 2023-01-06 | $32.56 | Williams Q3 2022 results | 2.60 | +1.77 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.7% | +25.8pp | +34.4% | ✓ |
+| 2023-01-13 | $32.81 | Williams Q3 2022 results | 2.60 | +1.76 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.0% | +32.7pp | +34.5% | ✓ |
+| 2023-01-20 | $31.46 | Williams Q3 2022 results | 2.60 | +1.79 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +99.7% | +45.3pp | +41.5% | ✓ |
+| 2023-01-27 | $31.51 | Williams Q3 2022 results | 2.60 | +1.79 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.8% | +33.7pp | +42.8% | ✓ |
+| 2023-02-03 | $32.08 | Williams Q3 2022 results | 2.60 | +1.77 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.7% | +38.4pp | +41.6% | ✓ |
+| 2023-02-10 | $31.82 | Williams Q3 2022 results | 2.60 | +1.78 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.1% | +36.5pp | +44.1% | ✓ |
+| 2023-02-17 | $31.26 | Williams Q3 2022 results | 2.60 | +1.79 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +94.1% | +41.0pp | +48.0% | ✓ |
+| 2023-02-22 | $30.91 | Williams Q4 2022 results | 2.45 | +1.26 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +97.8% | +43.8pp | +50.7% | ✓ |
+| 2023-03-03 | $30.97 | Williams Q4 2022 results | 2.45 | +1.26 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +97.9% | +50.1pp | +52.1% | ✓ |
+| 2023-03-10 | $28.90 | Williams Q4 2022 results | 2.45 | +1.33 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +98.1% | +49.3pp | +64.3% | ✓ |
+| 2023-03-17 | $28.30 | Williams Q4 2022 results | 2.45 | +1.35 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +119.6% | +71.0pp | +69.2% | ✓ |
+| 2023-03-24 | $28.74 | Williams Q4 2022 results | 2.45 | +1.34 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +125.6% | +77.0pp | +68.1% | ✓ |
+| 2023-03-31 | $29.86 | Williams Q4 2022 results | 2.45 | +1.30 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +110.8% | +71.6pp | +62.9% | ✓ |
+| 2023-04-06 | $29.65 | Williams Q4 2022 results | 2.45 | +1.30 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +96.7% | +69.8pp | +65.4% | ✓ |
+| 2023-04-14 | $30.39 | Williams Q4 2022 results | 2.45 | +1.28 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +101.1% | +67.0pp | +62.6% | ✓ |
+| 2023-04-21 | $29.93 | Williams Q4 2022 results | 2.45 | +1.28 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +101.1% | +73.0pp | +66.3% | ✓ |
+| 2023-04-28 | $30.26 | Williams Q4 2022 results | 2.45 | +1.27 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +109.5% | +73.8pp | +65.8% | ✓ |
+| 2023-05-05 | $30.18 | Williams Q1 2023 results | 2.60 | +1.88 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +111.8% | +71.8pp | +67.7% | ✓ |
+| 2023-05-12 | $29.28 | Williams Q1 2023 results | 2.60 | +2.15 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +107.9% | +62.9pp | +74.1% | ✓ |
+| 2023-05-19 | $29.24 | Williams Q1 2023 results | 2.60 | +2.15 | 0.13x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +113.0% | +67.6pp | +75.6% | ✓ |
+| 2023-05-26 | $28.75 | Williams Q1 2023 results | 2.60 | +2.15 | 0.12x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +118.2% | +77.0pp | +79.7% | ✓ |
+| 2023-06-02 | $30.23 | Williams Q1 2023 results | 2.60 | +1.88 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +115.1% | +73.3pp | +72.0% | ✓ |
+| 2023-06-09 | $30.39 | Williams Q1 2023 results | 2.60 | +1.87 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +107.2% | +64.4pp | +72.4% | ✓ |
+| 2023-06-16 | $30.53 | Williams Q1 2023 results | 2.60 | +1.87 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +106.2% | +66.2pp | +72.8% | ✓ |
+| 2023-06-23 | $30.59 | Williams Q1 2023 results | 2.60 | +1.86 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +110.1% | +68.4pp | +73.4% | ✓ |
+| 2023-06-30 | $32.63 | Williams Q1 2023 results | 2.60 | +1.81 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +104.1% | +61.6pp | +63.7% | ✓ |
+| 2023-07-07 | $32.73 | Williams Q1 2023 results | 2.60 | +1.81 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.3% | +45.5pp | +64.0% | ✓ |
+| 2023-07-14 | $33.38 | Williams Q1 2023 results | 2.60 | +1.77 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +88.2% | +46.1pp | +61.8% | ✓ |
+| 2023-07-21 | $33.85 | Williams Q1 2023 results | 2.60 | +1.76 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +81.6% | +39.5pp | +60.4% | ✓ |
+| 2023-07-28 | $34.06 | Williams Q1 2023 results | 2.60 | +1.75 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.0% | +37.5pp | +60.3% | ✓ |
+| 2023-08-04 | $34.36 | Williams Q2 2023 results | 2.45 | +1.21 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +86.4% | +42.0pp | +59.9% | ✓ |
+| 2023-08-11 | $35.38 | Williams Q2 2023 results | 2.45 | +1.15 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.8% | +29.0pp | +56.2% | ✓ |
+| 2023-08-18 | $34.77 | Williams Q2 2023 results | 2.45 | +1.18 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +73.5% | +22.9pp | +59.7% | ✓ |
+| 2023-08-25 | $34.67 | Williams Q2 2023 results | 2.45 | +1.18 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.9% | +25.7pp | +60.9% | ✓ |
+| 2023-09-01 | $34.69 | Williams Q2 2023 results | 2.45 | +1.18 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +77.8% | +31.7pp | +61.5% | ✓ |
+| 2023-09-08 | $33.82 | Williams Q2 2023 results | 2.45 | +1.23 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.0% | +29.2pp | +66.2% | ✓ |
+| 2023-09-15 | $34.34 | Williams Q2 2023 results | 2.45 | +1.19 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +81.3% | +29.4pp | +64.5% | ✓ |
+| 2023-09-22 | $33.62 | Williams Q2 2023 results | 2.45 | +1.23 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +90.4% | +32.1pp | +68.9% | ✓ |
+| 2023-09-29 | $33.69 | Williams Q2 2023 results | 2.45 | +1.22 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +101.3% | +42.7pp | +69.6% | ✓ |
+| 2023-10-06 | $33.68 | Williams Q2 2023 results | 2.45 | +1.21 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +100.2% | +40.5pp | +70.6% | ✓ |
+| 2023-10-13 | $35.19 | Williams Q2 2023 results | 2.45 | +1.12 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +89.1% | +32.1pp | +64.0% | ✓ |
+| 2023-10-20 | $34.92 | Williams Q2 2023 results | 2.45 | +1.14 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +91.6% | +28.8pp | +66.0% | ✓ |
+| 2023-10-27 | $34.05 | Williams Q2 2023 results | 2.45 | +1.18 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.7% | +10.3pp | +70.6% | ✓ |
+| 2023-11-03 | $36.08 | Williams Q3 2023 results | 2.45 | +0.85 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.3% | +13.8pp | +61.4% | ✓ |
+| 2023-11-10 | $34.88 | Williams Q3 2023 results | 2.45 | +0.93 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.8% | +26.9pp | +67.1% | ✓ |
+| 2023-11-17 | $35.43 | Williams Q3 2023 results | 2.45 | +0.91 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +80.0% | +29.1pp | +64.8% | ✓ |
+| 2023-11-24 | $36.32 | Williams Q3 2023 results | 2.45 | +0.84 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +74.2% | +24.2pp | +60.7% | ✓ |
+| 2023-12-01 | $37.28 | Williams Q3 2023 results | 2.45 | +0.74 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +75.1% | +23.8pp | +56.7% | ✓ |
+| 2023-12-08 | $35.52 | Williams Q3 2023 results | 2.45 | +0.87 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +84.0% | +32.3pp | +64.8% | ✓ |
+| 2023-12-15 | $34.62 | Williams Q3 2023 results | 2.45 | +0.94 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +83.1% | +35.4pp | +69.4% | ✓ |
+| 2023-12-22 | $35.14 | Williams Q3 2023 results | 2.45 | +0.90 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +78.8% | +31.2pp | +67.2% | ✓ |
+| 2023-12-29 | $34.83 | Williams Q3 2023 results | 2.45 | +0.92 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +82.9% | +35.2pp | +68.9% | ✓ |
+| 2024-01-05 | $35.55 | Williams Q3 2023 results | 2.45 | +0.67 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +83.0% | +33.0pp | +65.7% | ✓ |
+| 2024-01-12 | $34.92 | Williams Q3 2023 results | 2.45 | +0.71 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +81.7% | +32.9pp | +68.9% | ✓ |
+| 2024-01-19 | $33.86 | Williams Q3 2023 results | 2.45 | +0.80 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +93.3% | +47.0pp | +74.4% | ✓ |
+| 2024-01-26 | $34.87 | Williams Q3 2023 results | 2.45 | +0.68 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +95.6% | +50.5pp | +69.5% | ✓ |
+| 2024-02-02 | $34.80 | Williams Q3 2023 results | 2.45 | +0.69 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +101.8% | +58.3pp | +70.5% | ✓ |
+| 2024-02-09 | $34.03 | Williams Q3 2023 results | 2.45 | +0.75 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +110.8% | +69.5pp | +75.0% | ✓ |
+| 2024-02-15 | $34.19 | Williams Q4 2023 results | 2.30 | +0.67 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +122.8% | +84.2pp | +75.0% | ✓ |
+| 2024-02-23 | $34.94 | Williams Q4 2023 results | 2.30 | +0.63 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +120.0% | +82.8pp | +72.0% | ✓ |
+| 2024-03-01 | $36.40 | Williams Q4 2023 results | 2.30 | +0.56 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +116.0% | +79.4pp | +65.9% | ✓ |
+| 2024-03-08 | $36.05 | Williams Q4 2023 results | 2.30 | +0.57 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +115.4% | +81.2pp | +68.6% | ✓ |
+| 2024-03-15 | $37.00 | Williams Q4 2023 results | 2.30 | +0.50 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +108.9% | +76.5pp | +65.2% | ✓ |
+| 2024-03-22 | $38.25 | Williams Q4 2023 results | 2.30 | +0.43 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +99.6% | +72.4pp | +60.6% | ✓ |
+| 2024-03-28 | $38.97 | Williams Q4 2023 results | 2.30 | +0.39 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +98.9% | +74.9pp | +58.3% | ✓ |
+| 2024-04-05 | $39.23 | Williams Q4 2023 results | 2.30 | +0.36 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +93.6% | +64.3pp | +57.8% | ✓ |
+| 2024-04-12 | $38.08 | Williams Q4 2023 results | 2.30 | +0.44 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +101.4% | +65.5pp | +63.5% | ✓ |
+| 2024-04-19 | $38.51 | Williams Q4 2023 results | 2.30 | +0.41 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +95.0% | +48.7pp | +62.3% | ✓ |
+| 2024-04-26 | $39.26 | Williams Q4 2023 results | 2.30 | +0.36 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +93.9% | +50.6pp | +59.9% | ✓ |
+| 2024-05-03 | $38.67 | Williams Q4 2023 results | 2.30 | +0.39 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +105.6% | +61.8pp | +63.1% | ✓ |
+| 2024-05-08 | $39.32 | Williams Q1 2024 results | 2.00 | +0.00 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +93.1% | +47.6pp | +61.1% | ✓ |
+| 2024-05-17 | $41.27 | Williams Q1 2024 results | 2.00 | -0.06 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +97.9% | +55.5pp | +54.4% | ✓ |
+| 2024-05-24 | $40.13 | Williams Q1 2024 results | 2.00 | -0.04 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +105.4% | +61.8pp | +59.8% | ✓ |
+| 2024-05-31 | $41.51 | Williams Q1 2024 results | 2.00 | -0.07 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +81.5% | +35.3pp | +55.0% | ✓ |
+| 2024-06-07 | $40.70 | Williams Q1 2024 results | 2.00 | -0.05 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +85.3% | +44.5pp | +58.6% | ✓ |
+| 2024-06-14 | $41.17 | Williams Q1 2024 results | 2.00 | -0.06 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +84.8% | +45.5pp | +57.4% | ✓ |
+| 2024-06-21 | $42.06 | Williams Q1 2024 results | 2.00 | -0.10 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +83.4% | +43.5pp | +54.5% | ✓ |
+| 2024-06-28 | $42.50 | Williams Q1 2024 results | 2.00 | -0.11 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +92.8% | +56.1pp | +53.6% | ✓ |
+| 2024-07-05 | $42.48 | Williams Q1 2024 results | 2.00 | -0.11 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +81.6% | +44.7pp | +54.2% | ✓ |
+| 2024-07-12 | $42.98 | Williams Q1 2024 results | 2.00 | -0.13 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +83.9% | +46.4pp | +53.2% | ✓ |
+| 2024-07-19 | $44.00 | Williams Q1 2024 results | 2.00 | -0.17 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +75.9% | +37.8pp | +50.4% | ✓ |
+| 2024-07-26 | $42.52 | Williams Q1 2024 results | 2.00 | -0.13 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +83.4% | +45.0pp | +56.4% | ✓ |
+| 2024-08-02 | $42.20 | Williams Q1 2024 results | 2.00 | -0.12 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +79.0% | +36.1pp | +58.1% | ✓ |
+| 2024-08-07 | $43.00 | Williams Q2 2024 results | 2.00 | -0.12 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +73.0% | +21.1pp | +55.7% | ✓ |
+| 2024-08-16 | $44.13 | Williams Q2 2024 results | 2.00 | -0.15 | 0.49x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +79.5% | +36.8pp | +52.5% | ✓ |
+| 2024-08-23 | $45.29 | Williams Q2 2024 results | 2.00 | -0.28 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +64.5% | +25.6pp | +49.3% | ✗ |
+| 2024-08-30 | $45.77 | Williams Q2 2024 results | 2.00 | -0.29 | 0.54x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +69.8% | +30.7pp | +48.4% | ✗ |
+| 2024-09-06 | $44.26 | Williams Q2 2024 results | 2.00 | -0.26 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +76.6% | +31.3pp | +54.1% | ✗ |
+| 2024-09-13 | $45.03 | Williams Q2 2024 results | 2.00 | -0.28 | 0.52x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +70.8% | +32.2pp | +52.2% | ✗ |
+| 2024-09-20 | $45.38 | Williams Q2 2024 results | 2.00 | -0.29 | 0.53x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +67.7% | +31.0pp | +51.5% | ✗ |
+| 2024-09-27 | $45.16 | Williams Q2 2024 results | 2.00 | -0.29 | 0.52x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +62.3% | +24.8pp | +52.6% | ✗ |
+| 2024-10-04 | $49.63 | Williams Q2 2024 results | 2.00 | -0.41 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +50.3% | +13.4pp | +39.1% | ✓ |
+| 2024-10-11 | $50.48 | Williams Q2 2024 results | 2.00 | -0.43 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +52.0% | +15.1pp | +37.1% | ✗ |
+| 2024-10-18 | $52.36 | Williams Q2 2024 results | 2.00 | -0.48 | 0.77x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +43.9% | +10.8pp | +32.5% | ✓ |
+| 2024-10-25 | $52.50 | Williams Q2 2024 results | 2.00 | -0.49 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +44.3% | +10.5pp | +32.6% | ✓ |
+| 2024-11-01 | $51.56 | Williams Q2 2024 results | 2.00 | -0.48 | 0.78x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +52.1% | +17.1pp | +35.6% | ✗ |
+| 2024-11-08 | $56.31 | Williams Q3 2024 results | 2.15 | -0.18 | 0.84x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.0% | -4.4pp | +24.5% | ✓ |
+| 2024-11-15 | $56.55 | Williams Q3 2024 results | 2.15 | -0.19 | 0.87x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | -2.0pp | +24.3% | ✓ |
+| 2024-11-22 | $59.65 | Williams Q3 2024 results | 2.15 | -0.28 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.6% | -3.7pp | +18.1% | ✓ |
+| 2024-11-29 | $58.52 | Williams Q3 2024 results | 2.15 | -0.28 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.6% | -1.7pp | +20.5% | ✓ |
+| 2024-12-06 | $56.85 | Williams Q3 2024 results | 2.15 | -0.28 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +24.4% | - |
+| 2024-12-13 | $54.43 | Williams Q3 2024 results | 2.15 | -0.22 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +30.3% | - |
+| 2024-12-20 | $53.49 | Williams Q3 2024 results | 2.15 | -0.21 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +33.0% | - |
+| 2024-12-27 | $53.94 | Williams Q3 2024 results | 2.15 | -0.22 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +32.3% | - |
+| 2025-01-03 | $56.60 | Williams Q3 2024 results | 2.15 | -0.30 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +26.4% | - |
+| 2025-01-10 | $55.52 | Williams Q3 2024 results | 2.15 | -0.27 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.3% | - |
+| 2025-01-17 | $59.14 | Williams Q3 2024 results | 2.15 | -0.39 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.8% | - |
+| 2025-01-24 | $59.57 | Williams Q3 2024 results | 2.15 | -0.42 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +21.2% | - |
+| 2025-01-31 | $55.43 | Williams Q3 2024 results | 2.15 | -0.30 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +30.6% | - |
+| 2025-02-07 | $55.94 | Williams Q3 2024 results | 2.15 | -0.32 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +29.6% | - |
+| 2025-02-14 | $56.98 | Williams Q4 2024 results | 2.00 | -0.44 | 0.46x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +27.3% | - |
+| 2025-02-21 | $57.44 | Williams Q4 2024 results | 2.00 | -0.45 | 0.47x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +26.3% | - |
+| 2025-02-28 | $58.18 | Williams Q4 2024 results | 2.00 | -0.48 | 0.51x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +24.6% | - |
+| 2025-03-07 | $54.38 | Williams Q4 2024 results | 2.00 | -0.37 | 0.39x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +33.2% | - |
+| 2025-03-14 | $57.27 | Williams Q4 2024 results | 2.00 | -0.46 | 0.49x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +26.4% | - |
+| 2025-03-21 | $59.60 | Williams Q4 2024 results | 2.00 | -0.53 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +21.4% | - |
+| 2025-03-28 | $59.19 | Williams Q4 2024 results | 2.00 | -0.52 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +22.2% | - |
+| 2025-04-04 | $54.57 | Williams Q4 2024 results | 2.00 | -0.39 | 0.42x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +32.6% | - |
+| 2025-04-11 | $56.39 | Williams Q4 2024 results | 2.00 | -0.44 | 0.48x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +28.2% | - |
+| 2025-04-17 | $58.62 | Williams Q4 2024 results | 2.00 | -0.52 | 0.57x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +23.4% | - |
+| 2025-04-25 | $59.03 | Williams Q4 2024 results | 2.00 | -0.54 | 0.60x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +22.6% | - |
+| 2025-05-02 | $60.00 | Williams Q4 2024 results | 2.00 | -0.57 | 0.64x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | +20.6% | - |
+| 2025-05-07 | $58.94 | Williams Q1 2025 results | 2.15 | -0.14 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.6% | - |
+| 2025-05-16 | $58.79 | Williams Q1 2025 results | 2.15 | -0.15 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.7% | - |
+| 2025-05-23 | $58.99 | Williams Q1 2025 results | 2.15 | -0.15 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +21.9% | - |
+| 2025-05-30 | $60.51 | Williams Q1 2025 results | 2.15 | -0.21 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +18.7% | - |
+| 2025-06-06 | $60.56 | Williams Q1 2025 results | 2.15 | -0.22 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +18.7% | - |
+| 2025-06-13 | $59.78 | Williams Q1 2025 results | 2.15 | -0.19 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +20.2% | - |
+| 2025-06-20 | $60.49 | Williams Q1 2025 results | 2.15 | -0.22 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +18.8% | - |
+| 2025-06-27 | $62.67 | Williams Q1 2025 results | 2.15 | -0.30 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +14.3% | - |
+| 2025-07-03 | $58.64 | Williams Q1 2025 results | 2.15 | -0.16 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.0% | - |
+| 2025-07-11 | $58.22 | Williams Q1 2025 results | 2.15 | -0.15 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.6% | - |
+| 2025-07-18 | $59.35 | Williams Q1 2025 results | 2.15 | -0.19 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +20.0% | - |
+| 2025-07-25 | $57.82 | Williams Q1 2025 results | 2.15 | -0.14 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.9% | - |
+| 2025-08-01 | $60.27 | Williams Q1 2025 results | 2.15 | -0.24 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +18.0% | - |
+| 2025-08-06 | $58.64 | Williams Q2 2025 results | 2.45 | +0.24 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +21.2% | - |
+| 2025-08-15 | $57.46 | Williams Q2 2025 results | 2.45 | +0.30 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +23.5% | - |
+| 2025-08-22 | $57.07 | Williams Q2 2025 results | 2.45 | +0.31 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +24.1% | - |
+| 2025-08-29 | $57.88 | Williams Q2 2025 results | 2.45 | +0.28 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +22.0% | - |
+| 2025-09-05 | $57.20 | Williams Q2 2025 results | 2.45 | +0.30 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | +22.9% | - |
+| 2025-09-12 | $58.81 | Williams Q2 2025 results | 2.45 | +0.22 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +19.1% | - |
+| 2025-09-19 | $60.11 | Williams Q2 2025 results | 2.45 | +0.17 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | - | - | +16.2% | - |
+| 2025-09-26 | $64.01 | Williams Q2 2025 results | 2.45 | +0.01 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +9.0% | - |
+| 2025-10-03 | $64.48 | Williams Q2 2025 results | 2.45 | -0.01 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +8.3% | - |
+| 2025-10-10 | $62.61 | Williams Q2 2025 results | 2.45 | +0.05 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +11.1% | - |
+| 2025-10-17 | $62.46 | Williams Q2 2025 results | 2.45 | +0.06 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +10.6% | - |
+| 2025-10-24 | $57.48 | Williams Q2 2025 results | 2.45 | +0.27 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +19.4% | - |
+| 2025-10-31 | $57.87 | Williams Q2 2025 results | 2.45 | +0.24 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | +16.3% | - |
+| 2025-11-05 | $57.54 | Williams Q3 2025 results | 2.30 | +0.01 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | +16.3% | - |
+| 2025-11-14 | $60.99 | Williams Q3 2025 results | 2.30 | -0.15 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +9.1% | - |
+| 2025-11-21 | $59.61 | Williams Q3 2025 results | 2.30 | -0.10 | 0.78x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +11.6% | - |
+| 2025-11-28 | $60.93 | Williams Q3 2025 results | 2.30 | -0.16 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +11.0% | - |
+| 2025-12-05 | $62.81 | Williams Q3 2025 results | 2.30 | -0.24 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-12-12 | $59.74 | Williams Q3 2025 results | 2.30 | -0.11 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-12-19 | $58.26 | Williams Q3 2025 results | 2.30 | -0.06 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-12-26 | $59.52 | Williams Q3 2025 results | 2.30 | -0.11 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-01-02 | $60.85 | Williams Q3 2025 results | 2.30 | -0.17 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-01-09 | $60.32 | Williams Q3 2025 results | 2.30 | -0.15 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-01-16 | $61.55 | Williams Q3 2025 results | 2.30 | -0.21 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-01-23 | $64.96 | Williams Q3 2025 results | 2.30 | -0.34 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-01-30 | $67.26 | Williams Q3 2025 results | 2.30 | -0.44 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $66.92 | Williams Q3 2025 results | 2.30 | -0.43 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-11 | $71.12 | Williams Q4 2025 results | 2.45 | -0.16 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-02-20 | $72.98 | Williams Q4 2025 results | 2.45 | -0.23 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-02-27 | $74.72 | Williams Q4 2025 results | 2.45 | -0.31 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-06 | $74.24 | Williams Q4 2025 results | 2.45 | -0.29 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-13 | $73.34 | Williams Q4 2025 results | 2.45 | -0.23 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-03-20 | $72.41 | Williams Q4 2025 results | 2.45 | -0.19 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-03-27 | $73.58 | Williams Q4 2025 results | 2.45 | -0.24 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-04-02 | $72.00 | Williams Q4 2025 results | 2.45 | -0.16 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-04-10 | $72.74 | Williams Q4 2025 results | 2.45 | -0.20 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-04-17 | $71.15 | Williams Q4 2025 results | 2.45 | -0.13 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-04-24 | $72.18 | Williams Q4 2025 results | 2.45 | -0.17 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-05-01 | $75.54 | Williams Q4 2025 results | 2.45 | -0.32 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-06 | $73.76 | Williams Q1 2026 results | 2.45 | -0.54 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $77.72 | Williams Q1 2026 results | 2.45 | -0.66 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $78.47 | Williams Q1 2026 results | 2.45 | -0.68 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $71.39 | Williams Q1 2026 results | 2.45 | -0.44 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $71.96 | Williams Q1 2026 results | 2.45 | -0.46 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $72.08 | Williams Q1 2026 results | 2.45 | -0.48 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $73.12 | Williams Q1 2026 results | 2.45 | -0.53 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-26 | $77.92 | Williams Q1 2026 results | 2.45 | -0.68 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $73.14 | Williams Q1 2026 results | 2.45 | -0.53 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $75.02 | Williams Q1 2026 results | 2.45 | -0.59 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $73.38 | Williams Q1 2026 results | 2.45 | -0.54 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-24 | $74.00 | Williams Q1 2026 results | 2.45 | -0.56 | 1.52x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-31 | $71.54 | Williams Q1 2026 results | 2.45 | -0.46 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-05 | $71.81 | Williams Q2 2026 results | 2.30 | -0.25 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-08-14 | $75.20 | Williams Q2 2026 results | 2.30 | -0.50 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-08-21 | $70.49 | Williams Q2 2026 results | 2.30 | -0.19 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-08-28 | $73.73 | Williams Q2 2026 results | 2.30 | -0.44 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-04 | $74.15 | Williams Q2 2026 results | 2.30 | -0.46 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-11 | $72.85 | Williams Q2 2026 results | 2.30 | -0.42 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $72.05 | Williams Q2 2026 results | 2.30 | -0.29 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-25 | $69.26 | Williams Q2 2026 results | 2.30 | -0.17 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-10-02 | $70.54 | Williams Q2 2026 results | 2.30 | -0.22 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-10-09 | $72.67 | Williams Q2 2026 results | 2.30 | -0.42 | 1.40x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-16 | $71.28 | Williams Q2 2026 results | 2.30 | -0.26 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-10-23 | $71.70 | Williams Q2 2026 results | 2.30 | -0.28 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-10-30 | $74.35 | Williams Q2 2026 results | 2.30 | -0.50 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-04 | $67.86 | Williams Q3 2026 results | 2.00 | -0.43 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-11-13 | $69.09 | Williams Q3 2026 results | 2.00 | -0.48 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-20 | $64.31 | Williams Q3 2026 results | 2.00 | -0.27 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $67.13 | Williams Q3 2026 results | 2.00 | -0.39 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
