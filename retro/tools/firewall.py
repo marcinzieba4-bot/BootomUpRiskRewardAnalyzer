@@ -260,7 +260,9 @@ the S&P 500 from CUTOFF on by 10; AMGN: the LLY plants (a print whose total reve
 international growth, margins, quarter EPS, notes and raw figures are absurd, with absurd full-year actuals for the year after the
 latest vintage or Q4 print before CUTOFF that restate every year's revenue, a later Q4 print whose full-year actuals exclude its own
 year, a later guide for every guided year with a GAAP and an adjusted EPS range, a dollar revenue range and a note, then a later
-withdrawal of its revenue range and a still later loss range, and a later vintage excluding a year with a planted window start). Run it on a clean working tree (commit first). Exit code 0 means no model
+withdrawal of its revenue range and a still later loss range, and a later vintage excluding a year with a planted window start;
+from AMGN 2010-2013 also a restated prior-year EPS for every year on the planted print, a later Q4 print stating no growth ex-FX,
+a later dividend rate and the later vintage's own). Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -440,6 +442,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      next_print="PLANTED", cash_return_text="PLANTED", note="PLANTED", period_end="PLANTED", release_time="PLANTED",
                      raw=dict(rev_m=2, rev_prior_m=198, cos_m=1, cos_prior_m=1, pretax_m=-99, pretax_prior_m=99, diluted_shares_m=1)),
          "AMGN": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", sales_b=0.01, sales_pct=-60.0, lc_pct=-60.0, lc_note="PLANTED",
+                      ps_pct=-60.0,   # (AMGN 2010-2013) total product sales growth as reported
                       us_pct=-60.0, intl_pct=-60.0, geo_note="PLANTED", gross_margin=1.0, gross_margin_bp=-999.0,
                       pretax_margin=-50.0, pretax_margin_bp=-999.0, eps_q=0.01, eps_q_prior=9.99, eps_note="PLANTED", diluted_shares_m=1.0,
                       next_print="PLANTED", cash_return_text="PLANTED", note="PLANTED", period_end="PLANTED",
@@ -1321,13 +1324,18 @@ try:
                              "normalization_note": "PLANTED", "gross_margin": 1.0, "pretax_margin": -50.0, "pretax_margin_note": "PLANTED",
                              "sales_growth": -60.0, "us_pct": -60.0, "intl_pct": -60.0, "tax_rate": 0.99, "tax_note": "PLANTED",
                              "revenue_label": "PLANTED", "restates_revenue": {y: 0.01 for y in v0["revenue_usd_b"]},
-                             "restates_revenue_note": "PLANTED"}
+                             "restates_revenue_note": "PLANTED",
+                             # (AMGN 2010-2013) a restated prior-year EPS for every year of the vintage
+                             "restates_eps": {y: 0.01 for y in v0["eps_normalized"]}, "restates_eps_note": "PLANTED"}
         q4 = copy.deepcopy(last)
-        q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
+        q4.update(quarter="Q4 2098", fy=2098, q=4, published=later, lc_pct=None)   # (AMGN 2010-2013) no growth ex-FX stated
         q4["fy_actual"] = {**last["fy_actual"], "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
         f["prints"].append(q4)
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
         v.update(pe_window_start="2098-01-01", eps_first_excluded={"2097": "PLANTED"})
+        # (AMGN 2010-2013) a later dividend rate, and the later vintage's own
+        v.update(dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED")
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         for y in sorted({g["fy"] for g in f["guides"]} | {2099}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "rev_withdrawn": "PLANTED"})
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat(),
