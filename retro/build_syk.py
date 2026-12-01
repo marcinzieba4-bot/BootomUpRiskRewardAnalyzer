@@ -40,6 +40,14 @@ from Q1 2011 the releases report Reconstructive, MedSurg and Neurotechnology and
 scored at BASE: the engine is None-tolerant); each vintage's dividend is the quarterly rate its 10-K states as declared in the fourth
 quarter, times four; from CLOUD's 2012-10-30 the 'why' quotes every live theme's scope (CLOUD and OFFSHORE are scoped to IT).
 
+From 2014 (retro/README.md, "SYK 2014-2017"): the company's adjusted EPS also excludes the amortization of intangible assets from
+2014, a cost that recurs, so FY2014 on enter at GAAP (the AVGO, PFE, V, SPGI and HON reading; FY2013 keeps the FY2013 10-K's adjusted
+figure, the last on the one-offs basis); FY2014 ($1.34) fails the AAPL FY2002 test and is excluded ('eps_excluded': the latest year,
+then a gap; its own days leave the P/E window; the NEM and MMM encoding); every EPS guide on the new adjusted basis gives no field
+('eps_guide_amort', guide line only), the GAAP ranges of the expected reconciliation tables (from the Q2 2016 release) are the guides,
+and the 8-K of 2015-01-13's reported FY2014 range, distorted by the same test, gives none ('eps_distorted_quote'); ECOMMERCE, STREAMING
+and ENERGY_TRANSITION are read on each 10-K's words (none occurs: 'theme_words_absent'), so the watch list stays empty.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2006-2009 was accepted after the 16:00 close and counts from the next trading
 day; three of them (Q1, Q2 and Q3 2008, released on Thursdays) count from a Friday, which is that week's date (the SCHW 2014-2017
@@ -81,7 +89,11 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "eps_guide_note", "eps_quote", "rev_guide_cc", "rev_quote", "fx_guide",
               "fx_quote", "prelim_quote", "rev_note",
               # (SYK 2010-2013) EPS growth in words with a minimum (a bound: no field) and the organic basis of the Q3 2013 sales range
-              "eps_words", "eps_words_note", "bound_quote", "rev_basis"}
+              "eps_words", "eps_words_note", "bound_quote", "rev_basis",
+              # (SYK 2014-2017) an adjusted EPS range that also excludes amortization (no field), a distorted reported range (no
+              # field), and a currency effect in words or a bound (no field)
+              "eps_guide_amort", "eps_guide_amort_note", "eps_guide_amort_quote", "eps_distorted_quote", "eps_distorted_note",
+              "fx_words_quote"}
 DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note"}
 LATER_FACTORS = {}                          # Yahoo's SYK series records no factor after 2004-05-17 (asserted on every date)
 
@@ -178,7 +190,7 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
     window_splits = [s for s in facts["splits"] if s["effective"] > minus_years(as_of, 10) and s["effective"] <= as_of]
     h = vintages[-1]                                   # latest annual history public on AS_OF
-    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
     prints = [p for p in facts["prints"] if p["published"] <= as_of and guide_fy(p) >= first_fy]
@@ -193,8 +205,11 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if a and a["fy"] not in reported(h):          # the 10-K vintage, once out, wins
             y = str(a["fy"])
+            if "eps_excluded" in a:                   # (SYK 2014-2017) a distorted year enters as an excluded year (the MMM encoding)
+                h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["eps_excluded"]})
+            else:
+                h.update(eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]})
             h.update(fy_label=a["fy_label"],                # added to the vintage's years (the ACN, CAT and NEE encoding)
-                     eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
@@ -211,8 +226,9 @@ def build(as_of, facts, raw, spx, engine, out):
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
     prev_cc = (public[i - 1]["cc_pct"], public[i - 1]["quarter"])
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
-    cur_fy = max(eps_hist) + 1
-    last_fy = max(eps_hist)
+    excluded = {int(k): v for k, v in h.get("eps_excluded", {}).items()}     # (SYK 2014-2017) a distorted year: out of the history
+    cur_fy = max(reported(h)) + 1
+    last_fy = max(eps_hist)        # the last full year in the history: cur_fy - 1 unless that year is excluded
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     last_rev = rev[max(rev)]
@@ -233,6 +249,14 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         eps_fig = None
         eps_label = f"{fy_e}: no EPS guide for the year yet, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
+        if any("eps_guide_amort" in g for g in guides) or excluded:   # (SYK 2014-2017)
+            gd = next((g for g in reversed(guides) if "eps_distorted_quote" in g), None)
+            eps_label = (f"{fy_e}: no EPS guide in a field" +
+                         (" (the year's guides are adjusted and also exclude the amortization of intangible assets, which recurs)"
+                          if any("eps_guide_amort" in g for g in guides) else "") +
+                         (f"; the {gd['doc']}'s '{gd['eps_distorted_quote']}' is {gd['eps_distorted_note']}" if gd else "") +
+                         f", so FY{last_fy % 100:02d}'s ${money(eps_now)} stands" +
+                         "".join(f" (FY{y % 100:02d} excluded: distorted)" for y in range(last_fy + 1, cur_fy)))
     if gr:                                             # the fiscal-year constant-currency net sales growth range (no next-quarter guide)
         fwd = list(gr["rev_guide_cc"])
         basis = "organic" if gr.get("rev_basis") else "constant-currency"   # (SYK 2010-2013) the Q3 2013 range is organic
@@ -255,6 +279,10 @@ def build(as_of, facts, raw, spx, engine, out):
         gw = next((g for g in reversed(guides) if "eps_words" in g), None)   # (SYK 2010-2013) words and a bound: no EPS field
         words = ([f"EPS in words, '{gw['eps_words']}' ({gw['doc']}; {gw['eps_words_note']})"]
                  if gw and (not ge or gw["published"] > ge["published"]) else [])
+        ga = next((g for g in reversed(guides) if "eps_guide_amort" in g), None)   # (SYK 2014-2017) text only
+        gdq = next((g for g in reversed(guides) if "eps_distorted_quote" in g), None)
+        words += ([f"adjusted EPS ${money(ga['eps_guide_amort'][0])}-{money(ga['eps_guide_amort'][1])} ({ga['doc']}; {ga['eps_guide_amort_note']})"]
+                  if ga else []) + ([f"reported EPS '{gdq['eps_distorted_quote']}' ({gdq['doc']}; no field)"] if gdq else [])
         bits = ([f"EPS {eps_fig} ({ge['eps_guide_note']})"] if ge else []) + words + \
                ([f"{'organic' if gr.get('rev_basis') else 'constant-currency'} net sales {pct_range(*gr['rev_guide_cc'])}" +
                  (f" ({gr['rev_basis']})" if gr.get("rev_basis") else "")] if gr else ["no sales guide in numbers"]) + \
@@ -286,9 +314,11 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}                                # + current-FY EPS, for the P/E series
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
     window = [d for d in days if d > minus_years(as_of, 10) and (not h["pe_window_start"] or d >= h["pe_window_start"])]
+    gone = sorted({fy(d) for d in window} & set(excluded))       # (SYK 2014-2017) an excluded year's own days leave the window
+    window = [d for d in window if fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -303,21 +333,31 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a medical technology company on
     # these dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for SYK first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+        (as_of, "a live theme needs its scope reading for SYK first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers medical devices"
     theme_summary = "no theme in the registry is live for a medical technology company on this date; none has dated evidence"
     key_tail = ("Two segments, implants for elective and trauma procedures and equipment\n"
                 "  bought from hospital capital budgets; the bear needs both to slow at once.")
-    if h["groups"][0][0] == "Reconstructive":   # (SYK 2010-2013) three segments from the FY2011 10-K
+    if h["groups"][0][0] in ("Reconstructive", "Orthopaedics"):   # (SYK 2010-2013) three segments from the FY2011 10-K
         key_tail = ("Three segments, implants for elective and trauma procedures, equipment bought\n"
                     "  from hospital capital budgets, and neurotechnology and spine; the bear needs all three to slow.")
     why = h["why"]
     if len(live) > 1:   # (SYK 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the MMM and UNH wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        tw = h.get("theme_words_absent")                # (SYK 2014-2017) each live theme's words, absent from the vintage's 10-K
+        note = (f"the {h['fy_label'].replace('FY', 'FY20')} 10-K names none of the live themes' words (" +
+                "; ".join(f"{k}: {', '.join(repr(w) for w in tw[k])}" for _, k, _ in live if k in tw) + f"; {h['theme_note']})"
+                if tw else h["cloud_note"])
         why = why.rstrip(".") + (f"; no disruption theme in the registry is live for a medical technology company on this date (of the live themes, "
-                f"{scopes}: none names medical devices), so the watch list is empty; {h['cloud_note']}")
-        theme_summary = "no theme in the registry is live for a medical technology company on this date (CLOUD and OFFSHORE are scoped to IT)"
+                f"{scopes}: none names medical devices), so the watch list is empty; {note}")
+        theme_summary = ("no theme in the registry is live for a medical technology company on this date (CLOUD and OFFSHORE are scoped to IT)"
+                         if len(live) == 2 else
+                         "no theme in the registry is live for a medical technology company on this date (each live theme is scoped to "
+                         "another industry)")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS {eps_fig} ({ge['doc']}, {ge['eps_guide_note']})" if ge else
             f"(3) The {fy_now} outlook — none yet")
@@ -357,7 +397,8 @@ def build(as_of, facts, raw, spx, engine, out):
                  ", ".join(f"effective {s['effective']}, {s['source']}" for s in window_splits) +
                  ") restated to the AS_OF share basis") if window_splits else ""
     ortho_txt = (f"Orthopaedic Implants {latest['ortho_cc_pct']:+.1f}% constant currency" if latest["ortho_cc_pct"] is not None else
-                 "Orthopaedic Implants n/r (three segments from Q1 2011: Reconstructive, MedSurg, Neurotechnology and Spine)")
+                 "Orthopaedic Implants n/r (three segments from Q1 2011: Reconstructive, MedSurg, Neurotechnology and Spine)" +
+                 ("; Reconstructive renamed Orthopaedics in December 2014" if (latest["fy"], latest["q"]) >= (2014, 4) else ""))
     activity = (f"Activity: {latest['quarter']} constant-currency net sales {latest['cc_pct']:+.1f}%, {ortho_txt}, "
                 f"net sales {latest['sales_pct']:+.1f}% as reported")
     franchise_q = (f"{latest['quarter'].split()[0]} constant currency {latest['cc_pct']:+.1f}%, gross margin {latest['gross_margin']:.2f}% "
@@ -414,7 +455,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}{split_txt}
-EPS_FIRST_EXCLUDED = ''
+EPS_FIRST_EXCLUDED = {R("; ".join(f"FY{y % 100:02d}: {t}" for y, t in sorted(excluded.items())))}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # net sales, USD bn (from continuing operations where the filing reports them)
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # diluted, millions{" (after the split)" if window_splits else ""}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}

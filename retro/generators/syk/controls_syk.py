@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_syk.py's check that every print matches its raw
 figures refuses; here each print's net sales are raised 10% with every derived field re-derived, each vintage's last-year EPS and
 revenue are raised, each guide's EPS range is raised by $0.10, its constant-currency sales range by 5 points and its currency
-effect by 5 points, and each dividend's quarterly rate is set to $0.99.
+effect by 5 points, and each dividend's quarterly rate is set to $0.99; from 2014 also each Q4 print's full-year EPS (+$0.01) and each
+adjusted EPS range that also excludes amortization (+$0.10, text only).
 """
 import argparse
 import contextlib
@@ -61,6 +62,9 @@ cs = []
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, net sales +10%", p["published"], lambda f, i=i: bump_print(f["prints"][i])))
+        if "fy_actual" in p and p["published"] >= "2014-01-01":   # (SYK 2014-2017) the Q4 print's full-year EPS
+            cs.append((f"{p['quarter']} print, FY EPS +0.01", p["published"],
+                       lambda f, i=i: f["prints"][i]["fy_actual"].update(eps_normalized=f["prints"][i]["fy_actual"]["eps_normalized"] + 0.01)))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         y = max(v["eps_normalized"])
@@ -70,7 +74,7 @@ for i, v in enumerate(facts0["history_vintages"]):
 for i, g in enumerate(facts0["guides"]):
     if not inside(g):
         continue
-    for fld, step in (("eps_guide", 0.10), ("rev_guide_cc", 5), ("fx_guide", 5)):
+    for fld, step in (("eps_guide", 0.10), ("rev_guide_cc", 5), ("fx_guide", 5), ("eps_guide_amort", 0.10)):
         if fld in g:
             cs.append((f"FY{g['fy']} {fld} of {g['published']} ({g['doc']}), +{step:g}", g["published"],
                        lambda f, i=i, fld=fld, step=step: f["guides"][i].update({fld: [x + step for x in f["guides"][i][fld]]})))
