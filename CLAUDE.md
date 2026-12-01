@@ -1422,7 +1422,7 @@ touching either directory.
   names cloud, `cloud_note`, text only), DURABLE; three segments from the FY2011 10-K (display); Patheon joins the anachronism list;
   CHEAP 77, FAIR 81, RICH 51 of 209 dates (RICH on 35 of 2013); the signals at BEAR move 152 classes, the adjusted EPS guides 132, FY2001
   on its charges alone 99; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "TMO 2010-2013").
-  AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2013-12-31 so far),
+  AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the LLY machinery
   (`build_amgn.py`, `amgn_engine.py.tmpl`, `retro/generators/amgn/`); prices as traded (Yahoo's 1999 splits precede every window); EPS is
   GAAP diluted (the company's adjusted EPS also removes stock option expense and the amortization of acquired intangibles, ENBREL's
@@ -1449,7 +1449,21 @@ touching either directory.
   quoted from 2012-11-02, no 10-K naming cloud; CHEAP 203, FAIR 6 (2013), BUY on all 209; the signals at BEAR move 43 classes, no other
   tested call more than 6; a first-draft text leak (a later 10-K/A's date in the FY2012 10-K's source line) was caught by `retro_tool
   run` and removed before any outcome; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md,
-  "AMGN 2010-2013").
+  "AMGN 2010-2013"). From 2014 (a full-data batch, `gen_amgn_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2014-01-03 to 2017-12-29, none refused; the FY2013-FY2016 10-Ks are four more vintages, GAAP every year (FY13
+  $6.64, FY14 $6.70 with the restructuring, FY15 $9.06, FY16 $10.24; each year's 'Other' line under half its net income, asserted; no year
+  restated), and the 8-K of 2016-10-31 recasting the FY2015 10-K for ASU 2015-03 and ASU 2016-09 is a vintage of its own (the MSFT recast
+  rule; only operating cash flow moves, so the displayed free cash flow); the company's adjusted EPS, "non-GAAP" from the Q2 2016 release
+  (`eps_adj_label`, new), still removes recurring amortization and stock option expense, shown only; the GAAP EPS ranges' midpoints and
+  the dollar total revenue ranges as before, the Q3 2015 release's preliminary FY2016 ranges recorded but never read (the Q4 2015 guide
+  comes the same day), and the Item 7.01 8-K of 2017-12-22 (a $6-6.5 billion tax reform expense, words on the GAAP guide) a guide with a
+  note only, so the Q3 2017 range stands; dividends $0.61, $0.79, $1.00, $1.15 from each Q4 release; every release after the close;
+  ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope, no FY2013-FY2016 10-K containing cloud, e-commerce, streaming, climate or
+  greenhouse (asserted; text only); "Amjevita" joins the anachronism list (2016-10-28); RICH 132, FAIR 55, CHEAP 22 of 209 dates; the
+  adjusted EPS guides move 158 classes, the batch's largest call, the signals at XBULL 127 and at BEAR 77, a five-year window 63; a
+  first-draft forward reference (the "non-GAAP" label dated "from 2016" in the FY2013-FY2014 notes) was caught by `forward_refs.py` and
+  fixed before `retro_tool run`; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "AMGN
+  2014-2017").
   SYK (Stryker Corporation, NYSE: SYK, CIK 310764), the fifty-third ticker, sits in `staging/retrospective/SYK` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the MMM machinery (`build_syk.py`,
   `syk_engine.py.tmpl`, `retro/generators/syk/`); Yahoo's two-for-one splits of 2000-05-15 and 2004-05-17 are the `splits` records
