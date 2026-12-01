@@ -1375,7 +1375,7 @@ touching either directory.
   "Spikevax" join the anachronism list; verbatim 81/81, forward references 0, self-text 0 misses, controls 20/20, firewall 17 cutoffs
   (0 earlier refusals change); any MRNA profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json`
   are 2026 analyses, never inputs (retro/README.md, "MRNA").
-  TMO (Thermo Fisher Scientific Inc., NYSE: TMO, CIK 97745), the fifty-second ticker, sits in `staging/retrospective/TMO` (2008-01-04 to 2013-12-31 so far),
+  TMO (Thermo Fisher Scientific Inc., NYSE: TMO, CIK 97745), the fifty-second ticker, sits in `staging/retrospective/TMO` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the registrant is Thermo Electron Corporation,
   renamed at its 2006-11-09 merger with Fisher Scientific, so its own filings carry the years before the merger and Fisher is in the
   figures from 2006-11-09 as published (pro forma unused but where a guide states its growth against pro forma 2006); NYSE: TMO and
@@ -1405,7 +1405,18 @@ touching either directory.
   dividend, $0.13 a quarter from the FY2011 10-K, then $0.15 from the Q4 2012 release (`dividends`, new); CLOUD out of scope (no 10-K
   names cloud, `cloud_note`, text only), DURABLE; three segments from the FY2011 10-K (display); Patheon joins the anachronism list;
   CHEAP 77, FAIR 81, RICH 51 of 209 dates (RICH on 35 of 2013); the signals at BEAR move 152 classes, the adjusted EPS guides 132, FY2001
-  on its charges alone 99; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "TMO 2010-2013").
+  on its charges alone 99; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "TMO 2010-2013"). From 2014 (a full-data batch, `gen_tmo_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): the
+  FY2013-FY2016 10-Ks are four more vintages (no restatement; the 2014 and 2017 segment and cash-flow recast 8-Ks change no consolidated
+  figure, so not vintages); GAAP EPS from continuing operations every year (FY13 $3.50, FY14 $4.71, FY15 $4.93, FY16 $5.10), FY2014 kept
+  by the mirror test on its listed $139.9M net gain on the businesses sold (its $895M gross gains too); every guide still adjusted only
+  (from Q3 2016 "does not provide GAAP financial measures on a forward-looking basis"), so the last full year's GAAP EPS stands on every
+  date; BASE the fiscal-year revenue guide's stated growth, Life Technologies (2014-02-03), Affymetrix, FEI and Patheon in as published
+  (+19.7% to +21.2%/yr in 2014), the FY2015 dollar ranges with no stated growth read on FY2014's revenues (the UNH, LLY and HON rule, new
+  in `build_tmo.py`), the opening 2015-2017 guides given on the call unused (those weeks take the latest quarter's organic growth); the
+  dividend stays $0.15 a quarter; ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope on the 10-Ks' words (`theme_note`: e-commerce
+  is Thermo Fisher's own channel, petroleum a commodity it buys; text only), DURABLE; four segments from the FY2014 10-K (display);
+  Olink joins the anachronism list; RICH 193, FAIR 15, CHEAP 1 of 209 dates; the adjusted EPS guides move 172 classes, no buyback term 48,
+  the signals at XBULL 43; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "TMO 2014-2017").
   AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the LLY machinery
   (`build_amgn.py`, `amgn_engine.py.tmpl`, `retro/generators/amgn/`); prices as traded (Yahoo's 1999 splits precede every window); EPS is

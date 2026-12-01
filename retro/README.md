@@ -41216,6 +41216,192 @@ Judgement calls that could carry hindsight:
 - DURABLE rather than CYCLICAL (label only), and CLOUD read as out of scope on the 10-Ks' own words;
 - the parts of the filings listed as not read.
 
+### TMO 2014-2017: four 10-K vintages, Life Technologies, Affymetrix, FEI and Patheon as published, a dollar guide with no stated growth, the later themes read on the filings
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for TMO, 2014-2017. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` (7c40ba60, the TMO 2010-2013 merge), as the coordinating session named it; nothing else was
+merged in. AMGN, SYK, MRNA and WMB were being built by other sessions at the same time. Built in a new session without opening the
+2008-2013 outcomes or findings (`staging/retrospective/TMO/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); any TMO profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis and was not opened.
+
+```bash
+python3 -I retro/generators/tmo/gen_tmo_1417.py --filings <dir> --facts-in <2008-2013 sheet>   # appends; every earlier fact asserted
+python3 -I retro/tools/verbatim.py <dir>/checklist_tmo_1417.json                               # 254/254
+python3 retro/build_tmo.py --weekly 2008-01-01 2013-12-31                                       # the 314 earlier models, byte-identical
+python3 retro/build_tmo.py --weekly 2014-01-01 2017-12-31                                       # 209 dates, 2014-01-03 .. 2017-12-29
+for d in staging/retrospective/TMO/201[4-7]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/tmo/controls_tmo.py --from 2013-12-19 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+python3 retro/generators/tmo/sens_tmo_1417.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c TMO; done
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used), and `efts.sec.gov`
+answered the same client for the one anachronism term.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K Item
+2.02, exhibit 99.1: the statements of income for the quarter and, in the Q4 releases, the year; the paragraph stating revenue growth
+with organic growth and its currency and acquisition components; the annual guidance paragraph and the "Use of Non-GAAP Financial
+Measures" section); Items 1, 1A, 5, 6, 7 and 8 of the FY2013-FY2016 10-Ks; the FY2014 10-K/A (2015-03-05: one MD&A table, "There are no
+other changes to the Form 10-K."). Every other 8-K of 2013-12-19 to 2017-12-31 was read by its items and exhibits: officers, directors
+and meetings (5.02, 5.03, 5.07), credit agreements, the notes' underwriting agreements and indentures and a redemption (1.01, 2.03, 8.01),
+the Life Technologies close (2.01, 3.02, 7.01 of 2014-02-04) and the two 8-K/As with its financial statements and pro forma information
+(2014-04-16, 2014-11-05: pro forma, unused), the Affymetrix agreement and close (8.01 of 2016-01-11 and 2016-03-31), the Enzo settlement
+(8.01 of 2016-05-16), the FEI agreement and close (8.01 of 2016-05-27 and 2016-09-23), the Patheon agreement, tender offer and close
+(8.01 of 2017-05-15, 2017-08-29 and 2017-09-13), and the segment recasts: the four-segment structure (7.01 of 2014-03-24; 8.01 of
+2014-05-02 updating the FY2013 10-K's segment information) and the 2017 product-line transfers with the cash-flow presentation of ASU
+2016-09 (7.01 of 2017-04-17; 8.01 of 2017-05-05: "The segment reclassification and adoption of new accounting guidance had no effect on
+the company’s historical reported net income or earnings per share."): no consolidated figure a model computes with changes, so neither
+is a vintage (the 2013-05-03 reading; the 2017 recast moves the display-only operating cash flow). None states a guided number a field
+takes: the deal 8-Ks give the accretion to adjusted EPS of a pending or just-closed deal. **Not read:** the 10-Qs beyond their listing
+and the dividend rows (the releases carry every figure the models use), the proxy statements, the Patheon tender offer documents, the
+recast historical data the 8-K of 2017-04-17 points to on the website, the opening guides of 2015, 2016 and 2017 (given on the earnings
+calls: "The company will provide 2015 financial guidance on its earnings conference call this morning at 8:30 a.m. EST.", the Q4 2014
+release, and so for 2016 and 2017; never filed, so unused, the MU rule; the later releases name them as "previous" or "original"), and
+the webcasts and website material the releases point to. The source ids are `TF47`-`TF66`, each dated by EDGAR's acceptance time.
+Decided on 2026-12-01, before any 2014-2017 model was built or any outcome of the batch computed:
+
+- **The company, its name and its listing:** Thermo Fisher Scientific Inc., NYSE: TMO on every date ("Thermo Fisher Scientific Inc.
+  (NYSE: TMO)", each release). Yahoo's series still has no split factor after 1996 (asserted by the generator and the builder), so its
+  close is the close as traded.
+- **Release timing.** Every earnings 8-K was accepted before the open (07:18-08:00 ET), so each week's date is the first trading day
+  after it. The FY2013, FY2015 and FY2016 10-Ks were accepted during the session (15:36, 14:24 and 15:22 ET) and keep their day; the FY2014
+  10-K was accepted after the close (2015-02-26 16:27 ET) and counts from 2015-02-27.
+- **Four history vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2013 10-K
+  (2014-02-27), the FY2014 10-K (2015-02-27), the FY2015 10-K (2016-02-25) and the FY2016 10-K (2017-02-28). Item 6 gives five years
+  (revenues, operating income, income and diluted EPS from continuing operations), each statement of income three years of diluted
+  shares; no year is restated in the range (each 10-K repeats the earlier ones' years, asserted), and the years before each Item 6 keep
+  their earlier filings (2003 and before as first published, as in 2010-2013). From the FY2013 10-K the history is 2004-2013, from the
+  FY2014 10-K 2005-2014, from the FY2015 10-K 2006-2015 and from the FY2016 10-K 2007-2016; each Q4 print drops the first year three to
+  four weeks early (the 2010-2013 ten-year rule), so the merger year 2006 and its 203.2M diluted shares leave with the Q4 2016 print.
+- **Each Q4 print precedes its 10-K by four weeks** (2014-01-30, 2015-01-29, 2016-01-28, 2017-01-31), so its twelve-month statement
+  extends the history until the 10-K (the rollover rule; 4 weekly dates each), with the year's organic growth as the release states it
+  (3%, 4%, 5%, 4%); each 10-K repeats the release's EPS and revenues (asserted).
+- **EPS: GAAP diluted EPS from continuing operations, unchanged** (FY13 $3.50, FY14 $4.71, FY15 $4.93, FY16 $5.10). The adjusted EPS still
+  removes the recurring amortization of acquisition-related intangible assets (the AVGO, PFE and V rule). **The one-off test** on each
+  year's Item 6 items against its income from continuing operations (the 2008-2009 encoding): FY2013's $179.8M, FY2015's $171M and
+  FY2016's $395M of pre-tax charges for restructuring and other costs are far under the year's $1,279M-$2,025M; FY2014 lists "$139.9
+  million of pre-tax income from gains on sale of businesses, net of restructuring and other costs" (the Life Technologies year: the
+  businesses sold to GE Healthcare and Cole-Parmer), a net benefit under its $1,755.6M of income without it (the mirror test); the
+  gross gains the FY2015 10-K names ("net gains of $895 million on the sale of businesses in 2014, offset in part by $450 million of
+  charges") are under the year's income without them and the charges too, so FY2014 is kept either way. Every year is kept.
+- **Current-FY EPS: the last full year's GAAP EPS on every date** (unchanged): every guide of the range is adjusted only ("Thermo
+  Fisher’s earnings guidance, however, is only provided on an adjusted basis.", each release to Q2 2016; from Q3 2016 "Thermo Fisher does
+  not provide GAAP financial measures on a forward-looking basis because we are unable to predict with reasonable certainty and without
+  unreasonable effort items such as ...", asserted per guide), quoted in the guide line (FY2014 $6.70-6.90 to $6.87-6.95, FY2015
+  $7.25-7.40 to $7.33-7.41, FY2016 $8.05-8.19 to $8.19-8.30, FY2017 $9.12-9.28 to $9.29-9.38). So FY12's $3.43 stands on 2014-01-03 to
+  2014-01-24, FY13's $3.50 to 2015-01-23, FY14's $4.71 to 2016-01-22, FY15's $4.93 to 2017-01-27 and FY16's $5.10 from 2017-02-01.
+- **Forward revenue growth: the fiscal-year revenue guide's stated growth,** as in 2008-2013: FY2014 "27% to 29%" to "growth of 28%"
+  (Life Technologies in "from an assumed close date", then as owned: the acquisition's growth in BASE as published, the CB Chubb and SPGI
+  IHS Markit reading), FY2016 "5 to 6 percent" to "8%" (Affymetrix, then FEI in), FY2017 "7 to 8%" to "12 to 13%" (Patheon in). **New:**
+  the FY2015 guides are dollar ranges with no stated revenue growth ($16.67-16.83, $16.72-16.86 and $16.81-16.91 billion; the releases state
+  the EPS growth only), read as growth on FY2014's reported $16.89B (-1.3% to -0.4%, -1.0% to -0.2%, -0.5% to +0.1%; the UNH, LLY and HON
+  rule, derived by the builder: `rev_growth` absent). The opening guides of 2015, 2016 and 2017 were given on the call and never filed, so
+  the weeks between each Q4 print and the Q1 release take the latest quarter's organic growth (the builder's rule with no guide: Q4
+  2014's 6%, Q4 2015's 7%, Q4 2016's 0%).
+- **Organic growth as the release states it** (the signal, 0.20; `organic_stated` in every print): +6%, +2%, +5%, +4%, +6%, +2%, +6%,
+  +4%, +7%, +10%, +4%, +4%, 0% (Q4 2016, "essentially flat", four fewer selling days), +4%, +4%, +5%. Words for a component
+  ("negligible", "nominal", "immaterial", "slightly") are 0 (the "flat is 0" rule; display only, as the stated organic growth is used),
+  and the Q2-Q3 2015 and FY2015 releases state no total growth (None, display only). Q1-Q2 2015's statements print one EPS, as neither
+  quarter has discontinued operations (asserted). The other signals are unchanged (the release's statement of income, each against the
+  year-ago column as the release shows it), so Q1 2014's GAAP margins carry the $582M gain on the businesses sold (operating margin
+  +1,030bp) and Q2 2014's the Life Technologies inventory and integration charges (-354bp), as published.
+- **Rule T and the thresholds are frozen** (1997-2006, the 2008-2009 batch's); the engine is unchanged.
+- **The dividend:** $0.15 a quarter throughout (each 10-K's "Cash Dividends Declared per Share" .60, asserted; no filing of the range
+  states a new rate), so no dividend fact is added and the Q4 2012 release's rate stays in force.
+- **Net buyback:** method r2's CAGR of the diluted shares over the history, unchanged, so the 2006-2007 merger shares stay in the ten
+  years to the Q4 2016 print (-8.1% to -9.4%/yr of dilution, the 2014 equity issue for Life Technologies, 34.9 million shares, in the
+  FY2014 count of 402.3M as published), then +1.2%/yr from 2017-02-01 (2007's 443.6M to 2016's 397.4M).
+- **Themes.** ECOMMERCE (live 2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) join OFFSHORE and CLOUD: the builder
+  now accepts them, and from ECOMMERCE's live date the "why" adds the vintage's own reading (`theme_note`, the MMM 2014-2017 wording, text
+  only): no Thermo Fisher 10-K of FY2013-FY2016 names streaming, online or internet competition, climate change or oil and gas (asserted
+  per 10-K); the 10-Ks' one "e-commerce" is Thermo Fisher's own sales channel ("These products are offered through an extensive network of
+  direct sales professionals, industry-specific catalogs, e-commerce capabilities and supply-chain management services.", and the FY2016
+  10-K's "expansion of geographic sales reach and e-commerce platforms"), not the displacement of physical retail ECOMMERCE is scoped to
+  (the UPS reading), and their petroleum a commodity it buys ("Our primary commodity exposures are for fuel, petroleum-based resins and
+  steel."), not reserves or refining (Thermo Fisher holds none). So the watch list stays empty. CLOUD as before (no 10-K names cloud,
+  asserted). DURABLE still: the word "cyclical" occurs in none of the FY2013-FY2016 10-Ks (asserted); each vintage's "why" quotes its own
+  10-K's mission sentence, now "Our mission is to enable our customers to make the world healthier, cleaner and safer.", and the capital
+  spending risk factor ("Demand for some of our products ...").
+- **Segments** (display only): three on the FY2013 vintage, four from the FY2014 10-K (Life Sciences Solutions, Analytical Instruments,
+  Specialty Diagnostics, Laboratory Products and Services), each from its MD&A overview table; the key-trigger text names four segments
+  from then (Life Sciences Solutions +488.9% in 2014, Life Technologies in).
+- **The tax rate** (display only, the EPS check): FY2015 and FY2016 record a benefit from income taxes, so their rate is negative (-2.27%
+  and -0.07%; `tax_note` says so), where earlier vintages' provisions were read as positive rates.
+- **Anachronism list:** Olink (2023-10-17, the earliest date on the first page of EDGAR full-text search results under CIK 97745,
+  approximate) joins `taxonomy_eras.json`; no model of any ticker contains it. Patheon (first seen 2017-05-15, added by the 2010-2013
+  batch) appears from the Q3 2017 guide's quote on, after its date.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** 53 carry a false calendar-year warning (2016-02-26 to 2017-02-24, the FY2015 vintage:
+  Analytical Instruments' $3.2082B of 2015 revenues in the segment groups read as a year).
+- **Regression:** the 314 2008-2013 models rebuild byte-identical with the new fact sheet and builder.
+- **Controls** (`controls_tmo.py`, in memory; a guide in dollars with no stated growth is raised by $0.5B): each print's revenues +10% (every derived field re-derived, the
+  organic growth kept as stated), each Q4 print's full-year EPS and revenue, each vintage's last-year EPS and revenue, each guide's
+  revenue growth range +5 points (or, for the FY2015 dollar ranges with no stated growth, the range +$0.5B) and its adjusted EPS range
+  (text only) +$0.10: 50 controls, none changes a model dated before its publication, and all 50 change the first weekly date on or
+  after it (none inert).
+- **Leak scan:** 16 hits in 52,152 (model, later token) pairs, all benign: the Q4 print's "FY.. operating income on revenues, as
+  reported" on the four dates before each 10-K, which the 10-K repeats. Positive control: the latest print's tokens in 209 of 209
+  models. **Forward references:** 0 in 53 facts. **Self-text scan:** 0 misses in 369 tokens with two tokens allowed: "TF" (the source
+  ids' prefix) and "ENERGY" (the registered theme name ENERGY_TRANSITION in `theme_note`). A scan of every model for a four-digit year
+  after its as-of year (outside FY labels and accession numbers) finds none.
+- **Firewall:** run after the build, validation outputs and this section are committed and pushed, before any outcome (result below).
+
+The hindsight results (209 outcomes, computed serially after one price-cache refresh, every cached price file checked to parse) are
+appended to `staging/retrospective/TMO/FINDINGS.md` under "TMO 2014-2017", written without reading its 2008-2013 sections; `SERIES.md`
+is regenerated: hypotheses, never inputs.
+
+Seen in the build (method behaviour, not tuned): the window holds the stock's own days of the ten years to each date on
+continuing-operations EPS, its median at 22.9-25.0x throughout, while the anchor stays the last full year's GAAP EPS and the price rises
+from $110 to $200:
+- **RICH 193, FAIR 15, CHEAP 1 of 209 dates;** legacy tier AVOID 162, WATCHLIST 42, ACCUMULATE 4, BUY 1. 2014: RICH 52; 2015: RICH 46,
+  FAIR 7; 2016: RICH 43, FAIR 8, CHEAP 1; 2017: RICH 52.
+- **FY12's $3.43 for FY2013** (2014-01-03 to 2014-01-24, 4 dates): 32.1-33.8x against a 22.9x median (85th-87th percentile), RICH.
+- **FY13's $3.50 for FY2014** (2014-01-31 to 2015-01-23, 52 dates): 32.1-37.1x against 22.9-24.1x (79th-90th percentile); BASE +19.7% to
+  +21.2%/yr (the Life Technologies guides of +27-30% less the merger dilution) does not lift any date out of RICH.
+- **FY14's $4.71 for FY2015** (2015-01-30 to 2016-01-22, 52 dates): 25.7-30.1x against 24.0-25.0x; BASE -10.3% to -3.4%/yr (Q4 2014's
+  organic 6%, then the dollar guides read as -1.3% to +0.1%, less 9.4%/yr of dilution); RICH 45, FAIR 7 (early February and
+  September-October 2015, at the 59th-73rd percentile).
+- **FY15's $4.93 for FY2016** (2016-01-29 to 2017-01-27, 53 dates): 25.0-32.3x against 24.8-24.9x; BASE -1.8% to +0.7%/yr; FAIR 8 and
+  CHEAP 1 (2016-02-05, the 51st percentile) in the February-March 2016 fall, RICH 44.
+- **FY16's $5.10 for FY2017** (2017-02-01 to 2017-12-29, 48 dates): 29.8-39.3x against 24.8x (88th-100th percentile); BASE +1.2% to
+  +13.7%/yr (Q4 2016's flat organic growth, then the guides of +7% to +13% with the buyback term turned positive); RICH on every date.
+- BEAR is FY05-FY06 (-35.5%/yr) to the FY2015 10-K, then FY08-FY09 (-11.6%/yr); XBULL FY06-FY07 (+66.4%/yr) until FY2006 leaves with the
+  Q4 2016 print, then +19.3%/yr.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_tmo_1417.py`; no outcome consulted):
+- **the adjusted EPS guides' midpoints as current-FY EPS:** 172 classes (RICH to CHEAP 163, FAIR to CHEAP 5, RICH to FAIR 4), 172 tiers,
+  2014-01-03 to the last date: the batch's largest encoding call (as in 2010-2013);
+- **no net buyback term** (the 2006-2007 merger shares and the 2014 equity issue not read as dilution): 48 classes (RICH to FAIR 47,
+  FAIR to CHEAP 1), 6 tiers, 2014-04-24 to 2017-01-27;
+- **every data signal at its XBULL value:** 43 classes (RICH to FAIR), no tier; **at its BEAR value:** 16 classes (FAIR to RICH 15, CHEAP
+  to RICH 1), no tier;
+- **a five-year P/E window:** 21 classes (RICH to FAIR 14, FAIR to RICH 7), 15 tiers;
+- **the FY2015 dollar guides unread** (the latest quarter's organic growth instead of the derived -1.3% to +0.1%): 5 classes (RICH to
+  FAIR, 2015-08-21 to 2015-10-16), no tier;
+- **organic growth from the components** (n/r where no total is stated): 1 class;
+- **every dollar revenue guide read as growth on the last reported year** and **the FY2014 guides (Life Technologies in) unread:** no
+  class, no tier.
+The RICH calls rest on GAAP EPS as the anchor (163 move to CHEAP on the adjusted guides) and on the window's 2004-2016 multiples; they
+survive every other tested encoding but for 47 dates without the buyback term and 43 with every signal at XBULL.
+
+Judgement calls that could carry hindsight:
+- GAAP EPS with every adjusted EPS guide read as no field, so the last full year's GAAP EPS anchors every date (the batch's largest call,
+  172 classes and tiers on the adjusted midpoints);
+- the merger's 2006-2007 share issuance and the 2014 Life Technologies equity issue read as dilution in BASE (48 classes without the term);
+- the FY2015 dollar guides with no stated growth read as growth on FY2014's revenues (5 classes if unread), and the call-only opening
+  guides of 2015-2017 unused;
+- Life Technologies, Affymetrix, FEI and Patheon in the guides' growth as published (no class either way for the FY2014 guides);
+- the segment and cash-flow recasts of 2014 and 2017 not read as vintages (no consolidated figure a model computes with changes);
+- FY2014 kept by the mirror test on its listed net gain (kept on its gross gains too);
+- the signals and their frozen 1997-2006 thresholds (43 and 16 classes at XBULL and BEAR), chosen by a builder who knows 2014-2017;
+- the ten-year window as written (21 classes on five years);
+- DURABLE rather than CYCLICAL (label only), and CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope on the 10-Ks' own
+  words;
+- the parts of the filings listed as not read.
+
 ## AMGN (Amgen Inc.): the fifty-first ticker, in staging, 2008-2009
 
 The AMGN series is built apart from the other fifty and shares nothing with them but the machinery: its own fact sheet
