@@ -41346,7 +41346,12 @@ Controls and checks (before any outcome):
   models. **Forward references:** 0 in 53 facts. **Self-text scan:** 0 misses in 369 tokens with two tokens allowed: "TF" (the source
   ids' prefix) and "ENERGY" (the registered theme name ENERGY_TRANSITION in `theme_note`). A scan of every model for a four-digit year
   after its as-of year (outside FY labels and accession numbers) finds none.
-- **Firewall:** run after the build, validation outputs and this section are committed and pushed, before any outcome (result below).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 24 cutoffs (every print and vintage date of the range, the live dates of ECOMMERCE, STREAMING and ENERGY_TRANSITION, and
+  2018-01-01: 318 to 523 dates each, the 2008-2013 models included), 0 files changed and no planted text. The TMO plants now include a
+  planted reading of the later themes on the vintage (`theme_note`) and a later dollar revenue range with no stated growth for every
+  guided year; the in-memory controls above are the positive controls (each fact reaches the first weekly date on or after its
+  publication).
 
 The hindsight results (209 outcomes, computed serially after one price-cache refresh, every cached price file checked to parse) are
 appended to `staging/retrospective/TMO/FINDINGS.md` under "TMO 2014-2017", written without reading its 2008-2013 sections; `SERIES.md`
