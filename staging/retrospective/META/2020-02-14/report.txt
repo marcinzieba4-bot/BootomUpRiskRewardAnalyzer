@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  META  ·  Facebook, Inc.  ·  $214.18  ·  RETROSPECTIVE as of 2020-02-14
+  Signal: ◉ BUY   Ratio B: 0.18x   Adj gap: +0.16  [FAIRLY VALUED]
+  Point-in-time: 13 sources, latest published 2020-02-14; latest print Q4 2019 (Jan 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Advertising                   $ 86.79  $86.79  $192.23    +0.00   +105.44
+    +26.6% revenue in FY19
+  Other revenue                 $  1.30  $ 1.30  $ 2.88    +0.00    +1.58
+    +26.3% revenue in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 88.09  $88.09  $195.11    +0.00   +107.02
+  FY2020E = FY19 $70.697B × (1 + 24.6%: the Q4 2019 revenue growth (no Q1 2020 guide), YoY, applied to the year (no FY20 revenue guide)); split pro rata to FY19 revenue by source (FY19 growth)
+  Q4 2019 (Jan 29): revenue $21.082B +24.6% YoY (+19.4% QoQ); MAUs +8% YoY; R&D + M&S + G&A +38.6%;
+  gross margin 83.44% (-3.3bp); operating margin 42.02% (-421.7bp); EPS $2.56 vs $2.38
+  Revenue: revenue $21,082M vs $16,914M a year earlier, $17,652M the quarter before; advertising revenue $20,736M vs $16,640M a year earlier (the release's highlights table: 'Advertising | 20,736 | 16,640 | 25% | 69,655 | 55,013 | 27%'); users: 'Facebook monthly active users (MAUs) – MAUs were 2.50 billion as of December 31, 2019, an increase of 8% year-over-year.' 'Facebook daily active users (DAUs) – DAUs were 1.66 billion on average for December 2019, an increase of 9% year-over-year.'; GAAP diluted EPS $2.56 vs $2.38; diluted shares 2,871M (GAAP)
+  Q1 2020: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); in words only, the FY2019 10-K: 'We expect our revenue growth rate will continue to decline over time as our revenue increases to higher levels.' (display only)
+
+  FY2020E EPS check:  $88.090B × 35.1% pre-tax × (1−25.5%) ÷ 2.871B  =  $8.02  (FY2020E: no EPS guide in numbers, FY19's $6.43 stands)
+  FY2022E BEAR check: $88.090B × 35.1% ÷ 3.323B  =  $6.93  (scenario $4.64)
+  FY2022E BULL check: $195.110B × 35.5% ÷ 3.323B  =  $15.53  (scenario $12.90)
+  Every 1pp of pre-tax margin ≈ $0.229 EPS ≈ $7.73/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        +35.0%    ≥78.0%   ≥121.0%   ≥186.0%    +24.6%  ⚠ BEAR  █░░░
+  Gross margin change                 -4030.0bp  ≥-1880.0bp  ≥280.0bp  ≥1690.0bp    -3.3bp  ◦ BASE  ██░░
+  Opex growth less revenue            +208.0pp   ≤56.0pp  ≤-96.0pp  ≤-142.0pp   +14.0pp  ◦ BASE  ██░░
+  Monthly active user growth            +24.0%    ≥39.0%    ≥54.0%    ≥69.0%     +8.0%  ⚠ BEAR  █░░░
+  Operating margin change             -4620.0bp  ≥-500.0bp  ≥3630.0bp  ≥6080.0bp  -421.7bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.52 / 4.00  (back-solved from $214.18 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj +0.00  →  Adj composite 1.68  →  Gap +0.16  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenue +26.6%, gross margin 81.9%; Q4 monthly active users +8%, gross margin 83.44% (-3bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 33.3x FY20E vs a 33.8x 7.1-yr ex-FY12 median (48th percentile of its own range)  (+0.03 × 25%  =  +0.007)
+    -  Growth vs own history: Q4 2019 revenue growth (no Q1 2020 guide) +24.6% vs a 47.1% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $54.855B, no borrowings; operating lease liabilities $800M current and $9,524M non-current (Q4 2019), FY19 free cash flow $20.660B (free cash flow $20,660M (the 10-K's reconciliation, the company's definition of the year)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +24.6%    +35.0%  +10.4%  Advertisers cut budgets: fewer ads de…
+  Gross margin change                   -3.3bp  -4030.0bp  -4026.7bp  Data-center and infrastructure costs …
+  Opex growth less revenue             +14.0pp  +208.0pp  +194.0pp  Hiring and R&D do not slow with revenue
+  Monthly active user growth             +8.0%    +24.0%  +16.0%  User growth stalls: fewer people to s…
+  Operating margin change             -421.7bp  -4620.0bp  -4198.3bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a soc…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$209.59  (model)  /  $109.97 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from +28.6% (Q3 2019) to +24.6% YoY (Q4 2019), +19.4% on the quarter before;
+  the bear case needs a downturn in gross margin (-3.3bp now)
+  and user growth (+8% MAUs YoY) giving way. User growth slows first; the bear needs advertisers' budgets to give way
+  as growth in users and engagement slows.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.43  (FY2020E: no EPS guide in numbers, FY19's $6.43 stands)
+  Min viable P/E at panic:          29x  [median of calendar-year P/E lows: 2013 38.2x, 2014 48.7x, 2015 57.4x, 2016 27.0x, 2017 21.7x, 2018 16.4x, 2019 20.5x, 2020 31.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $186.47/share
+  Current $214.18 vs Updated EPP $186.47:  +15%  moderate distance to floor
+  Bear $109.97 vs Updated EPP $186.47:  -41%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                78.0      +53.4   BASE floor (vs +25 now)
+  Gross margin change                        -1880.0    -1876.7   BASE floor (vs -3 now)
+  Opex growth less revenue                      56.0      +42.0   BASE floor (vs +14 now)
+  Monthly active user growth                    39.0      +31.0   BASE floor (vs +8 now)
+  Operating margin change                     -500.0      -78.3   BASE floor (vs -422 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.43 × (1+15.0%)² = $8.51
+  At 33x P/E (conservative):  $280.69/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $280.69  (▲66.51 from $214.18)
+  Conservative total return:  +31% over 2yr  = +16%/yr
+
+  At 33.3x the multiple is already near its 33x median, so the conservative
+  case is a growth question: breakeven at 33x needs FY2022E EPS of $6.49,
+  i.e. 0.5%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-05-18)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $159.28  –  $224.20  (at 85th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         26% annualized (251 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.20
+  1-sigma range (1yr):  $159.35  –  $269.01  ($214.18 ± 26%)
+  2-sigma range (1yr):  $104.52  –  $323.84
+  ────────────────────────────────────────────────────────────
+  Bear $109.97 requires:  ~1.9σ price move  (unusual — requires fundamental break)
+  An advertising business whose revenue follows its users and advertisers' budgets: the stock is +34% off its February
+  low (52 weeks, or since the listing) while revenue went from +28.6% (Q3 2019) to +24.6% YoY (Q4 2019), +19.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        4.64   23.7x  $ 109.97    40.7%     51.4%   -10.7pp  EPS -15.1%/yr (worst year FY10-FY19 ex-FY12, capped at 0%); P/E to its 10th pct
+  BASE        8.80   33.8x  $ 297.44    44.2%     36.2%    +8.0pp  EPS +17.0%/yr (Q4 revenue YoY + margin + buyback); P/E at its 7.1-yr ex-FY12 median
+  BULL       12.90   61.3x  $ 790.77    12.7%     10.4%    +2.3pp  EPS +41.7%/yr (FY10-FY19 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      26.87   72.0x  $1,934.64     2.4%      2.0%    +0.4pp  EPS +104.4%/yr (best 2-yr run FY10-FY19 ex-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $322.86  /  Market EV: $284.36  /  Current: $214.18
+  Conservative EV (2yr, ④): $280.69 + $0.00 divs = $280.69 total value
+  Downside (→ Bear $109.97): 48.7%   Upside (→ Bull $790.77): 269.2%   Ratio B 0.18x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $214.18 the market needs $283.25 in two years —
+  at or below the BASE case. That is a market composite of 1.52 against a model
+  read of 1.68: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.18x     +15%    +0.16  FAIRLY VALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.12x     +15%    +0.68  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.51x     +15%    -0.19  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.17x     +15%    +0.19  FAIRLY VALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.19x     +15%    +0.13  FAIRLY VALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.18x     +15%    +0.46  MODESTLY UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.18x      +4%    +0.16  FAIRLY VALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.18x     +15%    +0.25  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2020 print (the quarter ends in March) — revenue against the Q4 2019 revenue growth (no Q1 2020 guide): +24.6% YoY
+  (2) Gross margin — -3.3bp in Q4 2019: data-center and infrastructure costs against revenue, what must hold if revenue does not
+  (3) A Q1 2020 revenue guide — none: Facebook gives no revenue, EPS or margin outlook in any filing; daily active users and the advertising revenue line are in each release (mobile user counts no longer, from Q1 2017)
+  (4) Users — monthly active users +8% YoY in Q4 2019 (the rule-T years: +69%, +39%): slower user growth would show here before revenue
+  (5) Capital structure at 33x — no dividend; repurchases of Class A common stock $1,296M in the quarter (the release's statement of cash flows); the 8-K's Item 8.01: 'On January 29, 2020, Facebook announced an increase of $10.0 billion in the amount authorized under its share repurchase program.'
+  ◉ BUY  |  EPP floor $186.47  |  ADD below ~$252.82  |  TRIM above $790.77
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  UPS  ·  United Parcel Service, Inc.  ·  $53.33  ·  RETROSPECTIVE as of 2008-12-19
+  Signal: ◉ BUY   Ratio B: 0.04x   Adj gap: +0.85  [UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2008-12-19; latest print Q3 2008 (October 23, 2008)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenues, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Domestic Package     $    33.3  $  33.3  $  38.9      +0.0      +5.6
+    +1.7% revenues in FY07
+  International Package     $    11.0  $  11.0  $  12.9      +0.0      +1.9
+    +13.1% revenues in FY07
+  Supply Chain & Freight    $     9.0  $   9.0  $  10.6      +0.0      +1.6
+    +5.3% revenues in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    53.3  $  53.3  $  62.4      +0.0      +9.1
+  FY2008E = FY07 $49.69B × (1 + 7.4%: no FY08 revenue guide in numbers, Q3 2008 revenue as reported, applied to the year (no FY08 revenue guide)); split pro rata to FY07 segment revenue (FY2007 10-K, Item 6)
+  Q3 2008 (October 23, 2008): revenue $13.11B +7.4%; U.S. domestic volume -3.4%, International Package operating profit -9.8%;
+  operating margin 12.45% (-192.0bp); pre-tax margin 11.55% (-250.0bp); EPS $0.96 vs $1.05
+  Activity: revenue $13,113M vs $12,205M a year earlier; U.S. Domestic Package average daily volume 12,947K vs 13,403K; International Package operating profit $386M vs $428M; operating profit $1,632M, income before income taxes $1,515M as adjusted (reported $1,632M and $1,515M; a year earlier $1,708M and $1,669M); EPS diluted $0.96 vs $1.05 as adjusted (reported $0.96 vs $1.02)
+  FY08: no revenue or margin guide in numbers (BASE takes Q3 2008 revenue growth as reported); EPS $3.60 from the Q2 2008 release: 'Therefore, we are providing earnings-per-share guidance for 2008 within a range of $3.50 to $3.70.'
+
+  FY2008E EPS check:  $53.3B × 13.8% pre-tax × (1−36.4%) ÷ 1.013B  =  $4.63  (FY2008E: UPS's diluted EPS guidance, the Q2 2008 release's $3.50-3.70 a diluted share, midpoint = $3.60 (the company's guides, like its adjusted EPS, exclude the charges it lists); restated in words: 'But we still expect 2008 earnings per share should be toward the lower end of the $3.50-to-$3.70 range that we provided mid-year.' (Q3 2008 release; the last range stands))
+  FY2010E BEAR check: $53.3B × 13.8% ÷ 1.004B  =  $4.67  (scenario $2.86)
+  FY2010E BULL check: $62.4B × 14.2% ÷ 1.004B  =  $5.63  (scenario $4.46)
+  Every 1pp of pre-tax margin ≈ $0.33 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic volume growth         -7.0%   ≥-2.0%    ≥3.0%    ≥5.0%     -3.4%  ⚠ BEAR  █░░░
+  Intl Package op. profit growth    -171.0%  ≥-55.0%   ≥61.0%  ≥667.0%     -9.8%  ◦ BASE  ██░░
+  Revenue growth                      -8.0%    ≥0.0%    ≥9.0%   ≥16.0%     +7.4%  ◦ BASE  ██░░
+  Operating margin change           -470.0bp  ≥-220.0bp  ≥30.0bp  ≥480.0bp  -192.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -800.0bp  ≥-400.0bp  ≥-10.0bp  ≥860.0bp  -250.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   1.36 / 4.00  (back-solved from $53 + 15% hurdle)
+  SCA adjustment:    +0.21  ·  EPP-distance adj +0.20  →  Adj composite 2.21  →  Gap +0.85  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 revenue +4.5%; Q3 U.S. domestic volume -3.4%, operating margin 12.45% (-192bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 14.8x FY08E vs a 23.9x 9.1-yr median (1st percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no FY08 revenue guide in numbers, Q3 2008 revenue as reported +7.4% vs a 9.2% 9-yr median  (-0.18 × 20%  =  -0.036)
+    +  FY07 free cash flow $(1.70)B, dividend $1.80 a year, purchases of common stock $2,639M in 2007 (FY2007 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic volume growth          -3.4%     -7.0%   -3.6%  U.S. shipments fall with the economy
+  Intl Package op. profit growth       -9.8%   -171.0%  -161.2%  Export volume and yields fall with trade
+  Revenue growth                       +7.4%     -8.0%  -15.4%  Volume, fuel surcharges and pricing fall
+  Operating margin change           -192.0bp  -470.0bp  -278.0bp  Network costs outrun lower volume
+  Pre-tax margin change             -250.0bp  -800.0bp  -550.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$66  (model)  /  $51 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: U.S. domestic volume growth went from -1.3% (Q2 2008) to -3.4% (Q3 2008);
+  the bear case needs International (-9.8% now) and revenue
+  (+7.4% now) to give way as well. Contract and residential ground volume carry part of the network's cost, export and
+  premium air the margin; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.60  (FY2008E: UPS's diluted EPS guidance, the Q2 2008 release's $3.50-3.70 a diluted share, midpoint = $3.60 (the company's guides, like its adjusted EPS, exclude the charges it lists); restated in words: 'But we still expect 2008 earnings per share should be toward the lower end of the $3.50-to-$3.70 range that we provided mid-year.' (Q3 2008 release; the last range stands))
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 1999 30.9x, 2000 21.3x, 2001 22.6x, 2002 25.4x, 2003 21.8x, 2004 23.2x, 2005 19.3x, 2006 17.1x, 2007 16.9x, 2008 12.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $76/share
+  Current $53 vs Updated EPP $76:  -29%  ✓ BELOW panic floor — deep-value zone
+  Bear $51 vs Updated EPP $76:  -33%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic volume growth                 -2.0       +1.4   BASE floor (vs -3 now)
+  Intl Package op. profit growth             -55.0      -45.2   BASE floor (vs -10 now)
+  Revenue growth                               0.0       -7.4   BASE floor (vs +7 now)
+  Operating margin change                   -220.0      -28.0   BASE floor (vs -192 now)
+  Pre-tax margin change                     -400.0     -150.0   BASE floor (vs -250 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.60 × (1+5.9%)² = $4.03
+  At 23x P/E (conservative):  $93/share
+  + Cumul. dividends (2yr):  +$3.71/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $93  (▲39 from $53)
+  Conservative total return:  +81% over 2yr  = +40%/yr
+
+  At 14.8x the multiple is already near its 23x median, so the conservative
+  case is a growth question: breakeven at 23x needs FY2010E EPS of $2.16,
+  i.e. -22.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $43.32  –  $75.08  (at 32th pct of range)
+  Annual dividend:      $1.80/share  (yield 3.4%)
+  Realized vol (1yr):   39% annualized
+  Beta vs broad market: 0.76
+  1-sigma range (1yr):  $32  –  $74  ($53 ± 39%)
+  2-sigma range (1yr):  $12  –  $95
+  ────────────────────────────────────────────────────────────
+  Bear $51 requires:  ~0.1σ price move  (within normal vol range)
+  A package delivery network whose volumes follow the economy with a 0.8 beta: the stock is +19% off its October
+  low while U.S. domestic volume growth went from -1.3% (Q2 2008) to -3.4% (Q3 2008).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.86  17.8x  $     51    29.4%     64.3%   -35.0pp  EPS -10.9%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        4.19  23.9x  $    100    52.7%     26.6%   +26.1pp  EPS +7.9%/yr (Q3 revenue + margin + buyback); P/E at its 9.1-yr median
+  BULL        4.46  26.4x  $    118    15.1%      7.6%    +7.5pp  EPS +11.3%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.46  28.8x  $    157     2.9%      1.4%    +1.4pp  EPS +23.1%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $90  /  Market EV: $71  /  Current: $53
+  Conservative EV (2yr, ④): $93 + $3.71 divs = $96 total value
+  Downside (→ Bear $51): 4.4%   Upside (→ Bull $118): 121.3%   Ratio B 0.04x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $53 the market needs $71 in two years —
+  at or below the BASE case. That is a market composite of 1.36 against a model
+  read of 2.21: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.04x     -29%    +0.85  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.04x     -29%    +0.99  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.08x     -29%    +0.65  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.02x     -29%    +0.89  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.07x     -29%    +0.80  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.04x     -29%    +1.15  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.04x     -38%    +0.85  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.04x     -29%    +1.21  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 and full-year print (late January or early February) — the next read on U.S. volume (-3.4% now) and International (-9.8% now)
+  (2) Margins — operating -192.0bp and pre-tax -250.0bp in Q3 2008: fuel, network costs and interest
+  (3) The FY08 outlook — EPS $3.60 (the Q2 2008 release's $3.50-3.70 a diluted share, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY07 net cash from operating activities $1,123M less capital expenditures $2,820M (FY2007 10-K)
+  (5) Capital return at 15x — purchases of common stock $2,639M in 2007 (FY2007 10-K's statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $76  |  ADD below ~$85  |  TRIM above $118
+════════════════════════════════════════════════════════════════════════
+

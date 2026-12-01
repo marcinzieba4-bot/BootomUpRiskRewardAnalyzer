@@ -1,0 +1,206 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "META",
+ "company": "Facebook, Inc.",
+ "as_of": "2013-10-25",
+ "price_date": "2013-10-25",
+ "price": 51.95,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, margin, expense and monthly active user signals with Facebook's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our mission is to make the world more open and connected.' 'We generate substantially all of our revenue from advertising and from fees associated with our Payments infrastructure that enables users to purchase virtual and digital goods from our Platform developers.' 'If we fail to retain existing users or add new users, or if our users decrease their level of engagement with Facebook, our revenue, financial results, and business may be significantly harmed.' 'We face significant competition in every aspect of our business, including from companies that provide tools to facilitate the sharing of information, companies that enable marketers to display personalized advertising and companies that provide development platforms for applications developers.' 'Growth in the use of Facebook through our mobile products as a substitute for use on personal computers may negatively affect our revenue and financial results.' No filing calls the business cyclical; the 10-K names a season, not a cycle: 'Advertising spending is traditionally seasonally strong in the fourth quarter of each year.'; no disruption theme in the registry is live for a social network and advertising company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names social networking or online advertising, and no Facebook filing names the cloud), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Our mission is to make the world more open and connected.' 'We generate substantially all of our revenue from advertising and from fees associated with our Payments infrastructure that enables users to purchase virtual and digital goods from our Platform developers.' 'If we fail to retain existing users or add new users, or if our users decrease their level of engagement with Facebook, our revenue, financial results, and business may be significantly harmed.' 'We face significant competition in every aspect of our business, including from companies that provide tools to facilitate the sharing of information, companies that enable marketers to display personalized advertising and companies that provide development platforms for applications developers.' 'Growth in the use of Facebook through our mobile products as a substitute for use on personal computers may negatively affect our revenue and financial results.' No filing calls the business cyclical; the 10-K names a season, not a cycle: 'Advertising spending is traditionally seasonally strong in the fourth quarter of each year.'; no disruption theme in the registry is live for a social network and advertising company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names social networking or online advertising, and no Facebook filing names the cloud), so the watch list is empty. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.22x; +130% to EPP floor; model-vs-market gap +0.20; conservative 2yr -0%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.22,
+  "ratio_b_fmt": "0.22x",
+  "epp": 22.54,
+  "epp_gap_pct": 130.5,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.3,
+  "sca": -0.1,
+  "adj_composite": 2.0,
+  "market_composite": 1.8,
+  "adj_gap": 0.2,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": -0.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.46,
+    "pe": 52.9,
+    "price": 24.33,
+    "desc": "EPS +0.0%/yr (worst year FY09-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.89,
+    "pe": 60.7,
+    "price": 54.02,
+    "desc": "EPS +38.9%/yr (Q2 revenue YoY + margin + buyback); P/E at its 207-trading-day ex-FY12 median"
+   },
+   "BULL": {
+    "eps": 2.12,
+    "pe": 83.3,
+    "price": 176.6,
+    "desc": "EPS +114.5%/yr (FY09-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.12,
+    "pe": 105.3,
+    "price": 223.24,
+    "desc": "EPS +114.5%/yr (best 2-yr run FY09-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 130.5,
+   "adj_gap": 0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.15,
+   "epp_gap_pct": 130.5,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.37,
+   "epp_gap_pct": 130.5,
+   "adj_gap": -0.09,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 130.5,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 130.5,
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 130.5,
+   "adj_gap": 0.5,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 117.2,
+   "adj_gap": 0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 130.5,
+   "adj_gap": 0.32,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -0.5,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR"
+ ],
+ "summary": "META (retrospective, 2013-10-25) ◉ BUY — Ratio B 0.22x (53.2% downside to Bear $24.33 / +239.9% upside to Bull $176.60) | Adj composite 2.00 vs market 1.80: gap +0.20 [FAIRLY VALUED] | +130% above the EPP floor $22.54 (49x FY13E $0.46) | Conservative 2-yr case: -0.5% total (-0.2%/yr) | At 112.9x FY13E the 15% hurdle price $68.70 sits between the BASE and BULL cases; revenue +53.1% YoY in Q2 2013, forward revenues +53.1% (Q2 2013 revenue growth (no Q3 2013 guide)); no theme in the registry is live for a social network on this date (CLOUD and OFFSHORE are scoped to IT).",
+ "sources": [
+  {
+   "id": "META8",
+   "published": "2013-02-04",
+   "filed": "accepted 2013-02-01 16:43 ET (after the 16:00 ET close)",
+   "title": "Facebook FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680113000003/fb-12312012x10k.htm",
+   "supports": "selected financial data 2008-2012, the statements of income 2010-2012, the EPS note (diluted shares 2010-2012, the Class A column), revenue by source 2010-2012, the free cash flow reconciliation, the business description, risk factors, the MD&A's annual MAU growth and Item 5"
+  },
+  {
+   "id": "META1",
+   "published": "2012-05-16",
+   "filed": "accepted 2012-05-16 06:36 ET, before the open",
+   "title": "Facebook, Inc. registration statement on Form S-1, Amendment No. 8 (the last before the listing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512235588/d287954ds1a.htm",
+   "supports": "selected consolidated financial data 2007-2011 and the first quarters of 2011 and 2012, the quarterly results of operations of the nine quarters to March 31, 2012, the EPS note (diluted shares, the Class A column), the balance sheets, revenue by source, the free cash flow reconciliation, the user metrics and the MD&A's annual MAU growth, the business description, risk factors and the dividend policy"
+  },
+  {
+   "id": "META4",
+   "published": "2013-01-31",
+   "filed": "accepted 2013-01-30 16:18 ET (after the 16:00 ET close)",
+   "title": "Facebook Q4 2012 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312513029993/d476012dex991.htm",
+   "supports": "the Q4 2012 statements of operations and balance sheet, the user metrics, the non-GAAP reconciliation"
+  },
+  {
+   "id": "META5",
+   "published": "2013-05-02",
+   "filed": "accepted 2013-05-01 16:12 ET (after the 16:00 ET close)",
+   "title": "Facebook Q1 2013 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312513192397/d530318dex991.htm",
+   "supports": "the Q1 2013 statements of operations and balance sheet, the user metrics, the non-GAAP reconciliation"
+  },
+  {
+   "id": "META6",
+   "published": "2013-07-25",
+   "filed": "accepted 2013-07-24 16:12 ET (after the 16:00 ET close)",
+   "title": "Facebook Q2 2013 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680113000016/ex991.htm",
+   "supports": "the Q2 2013 statements of operations and balance sheet, the user metrics, the non-GAAP reconciliation"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-10-25",
+   "title": "Yahoo Finance daily prices, Facebook, Inc. Class A common stock (NASDAQ: FB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/META/history",
+   "supports": "close $51.95 as traded on AS_OF, 52-week range, realized vol, beta, the 207-trading-day ex-FY12 P/E distribution from 2013-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

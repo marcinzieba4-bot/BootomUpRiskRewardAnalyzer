@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  META  ·  Facebook, Inc.  ·  $159.97  ·  RETROSPECTIVE as of 2017-07-14
+  Signal: ◉ BUY   Ratio B: 0.09x   Adj gap: +0.49  [MODESTLY UNDERVALUED]
+  Point-in-time: 10 sources, latest published 2017-07-14; latest print Q1 2017 (May 3)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2017E revenue, USD bn  →  FY2019E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2017E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Advertising                   $ 40.11  $40.11  $111.29    +0.00   +71.18
+    +57.4% revenue in FY16
+  Payments and other fees       $  1.12  $ 1.12  $ 3.12    +0.00    +2.00
+    -11.3% revenue in FY16
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 41.23  $41.23  $114.41    +0.00   +73.18
+  FY2017E = FY16 $27.638B × (1 + 49.2%: the Q1 2017 revenue growth (no Q2 2017 guide), YoY, applied to the year (no FY17 revenue guide)); split pro rata to FY16 revenue by source (FY16 growth)
+  Q1 2017 (May 3): revenue $8.032B +49.2% YoY (-8.8% QoQ); MAUs +17% YoY; R&D + M&S + G&A +39.9%;
+  gross margin 85.57% (+114.1bp); operating margin 41.42% (+407.5bp); EPS $1.04 vs $0.60
+  Revenue: revenue $8,032M vs $5,382M a year earlier, $8,809M the quarter before; advertising revenue $7,857M vs $5,201M a year earlier (the release's highlights table: 'Advertising | 7,857 | 5,201 | 51%'); users: 'Monthly active users (MAUs) – MAUs were 1.94 billion as of March 31, 2017, an increase of 17% year-over-year.' 'Daily active users (DAUs) – DAUs were 1.28 billion on average for March 2017, an increase of 18% year-over-year.'; GAAP diluted EPS $1.04 vs $0.60 (the year-ago quarter as the release prints it: 'We elected to early adopt ASU 2016-09 in the fourth quarter of 2016. Our condensed consolidated statement of income for the three months ended March 31, 2016, had been adjusted to include the impact of ASU 2016-09 adoption.'); diluted shares 2,944M (GAAP)
+  Q2 2017: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); in words only, the FY2016 10-K: 'We expect that our user growth and revenue growth rates will decline over time as the size of our active user base increases and as we achieve greater market penetration.' (display only)
+
+  FY2017E EPS check:  $41.230B × 45.3% pre-tax × (1−18.4%) ÷ 2.944B  =  $5.18  (FY2017E: no EPS guide in numbers, FY16's $3.49 stands)
+  FY2019E BEAR check: $41.230B × 45.3% ÷ 3.582B  =  $4.25  (scenario $3.49)
+  FY2019E BULL check: $114.410B × 45.7% ÷ 3.582B  =  $11.91  (scenario $9.63)
+  Every 1pp of pre-tax margin ≈ $0.114 EPS ≈ $6.22/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        +35.0%    ≥78.0%   ≥121.0%   ≥186.0%    +49.2%  ⚠ BEAR  █░░░
+  Gross margin change                 -4030.0bp  ≥-1880.0bp  ≥280.0bp  ≥1690.0bp  +114.1bp  ◦ BASE  ██░░
+  Opex growth less revenue            +208.0pp   ≤56.0pp  ≤-96.0pp  ≤-142.0pp    -9.3pp  ◦ BASE  ██░░
+  Monthly active user growth            +24.0%    ≥39.0%    ≥54.0%    ≥69.0%    +17.0%  ⚠ BEAR  █░░░
+  Operating margin change             -4620.0bp  ≥-500.0bp  ≥3630.0bp  ≥6080.0bp  +407.5bp  ◦ BASE  ██░░
+  Disruption theme: none in scope       +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.65 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $159.97 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj +0.00  →  Adj composite 1.71  →  Gap +0.49  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY16 revenue +54.2%, gross margin 86.3%; Q1 monthly active users +17%, gross margin 85.57% (+114bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 45.8x FY17E vs a 54.4x 4.5-yr ex-FY12 median (42nd percentile of its own range)  (+0.13 × 25%  =  +0.033)
+    -  Growth vs own history: Q1 2017 revenue growth (no Q2 2017 guide) +49.2% vs a 54.7% 7-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and marketable securities $32.306B, no borrowings; no capital lease obligations (Q1 2017), FY16 free cash flow $11.617B (free cash flow $11,617M (the 10-K's reconciliation, the company's definition of the year)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +49.2%    +35.0%  -14.2%  Advertisers cut budgets: fewer ads de…
+  Gross margin change                 +114.1bp  -4030.0bp  -4144.1bp  Data-center and infrastructure costs …
+  Opex growth less revenue              -9.3pp  +208.0pp  +217.3pp  Hiring and R&D do not slow with revenue
+  Monthly active user growth            +17.0%    +24.0%   +7.0%  User growth stalls: fewer people to s…
+  Operating margin change             +407.5bp  -4620.0bp  -5027.5bp  Operating leverage works in reverse
+  Disruption theme: none in scope       +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a soc…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$213.07  (model)  /  $117.26 (defined)
+  Bear probability (proxy model):  40.7%
+
+  KEY TRIGGER: revenue went from +50.8% (Q4 2016) to +49.2% YoY (Q1 2017), -8.8% on the quarter before;
+  the bear case needs a downturn in gross margin (+114.1bp now)
+  and user growth (+17% MAUs YoY) giving way. User growth slows first; the bear needs advertisers' budgets to give way
+  as growth in users and engagement slows.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.49  (FY2017E: no EPS guide in numbers, FY16's $3.49 stands)
+  Min viable P/E at panic:          38x  [median of calendar-year P/E lows: 2013 38.2x, 2014 48.7x, 2015 57.4x, 2016 27.0x, 2017 33.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $132.62/share
+  Current $159.97 vs Updated EPP $132.62:  +21%  moderate distance to floor
+  Bear $117.26 vs Updated EPP $132.62:  -12%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                78.0      +28.8   BASE floor (vs +49 now)
+  Gross margin change                        -1880.0    -1994.1   BASE floor (vs +114 now)
+  Opex growth less revenue                      56.0      +65.3   BASE floor (vs -9 now)
+  Monthly active user growth                    39.0      +22.0   BASE floor (vs +17 now)
+  Operating margin change                     -500.0     -907.5   BASE floor (vs +408 now)
+  Disruption theme: none in scope                2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.49 × (1+36.9%)² = $6.54
+  At 54x P/E (conservative):  $353.17/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $353.17  (▲193.20 from $159.97)
+  Conservative total return:  +121% over 2yr  = +60%/yr
+
+  At 45.8x the multiple is already near its 54x median, so the conservative
+  case is a growth question: breakeven at 54x needs FY2019E EPS of $2.96,
+  i.e. -7.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr, or since the listing on 2012-05-18)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $113.55  –  $160.32  (at 99th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         17% annualized (251 daily log returns, 1-yr or since the listing)
+  Beta vs broad market: 1.11
+  1-sigma range (1yr):  $132.14  –  $187.80  ($159.97 ± 17%)
+  2-sigma range (1yr):  $104.30  –  $215.64
+  ────────────────────────────────────────────────────────────
+  Bear $117.26 requires:  ~1.5σ price move  (unusual — requires fundamental break)
+  An advertising business whose revenue follows its users and advertisers' budgets: the stock is +39% off its December
+  low (52 weeks, or since the listing) while revenue went from +50.8% (Q4 2016) to +49.2% YoY (Q1 2017), -8.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.49   33.6x  $ 117.26    40.7%     72.2%   -31.6pp  EPS +0.0%/yr (worst year FY09-FY16 ex-FY12, capped at 0%); P/E to its 10th pct
+  BASE        6.73   54.4x  $ 366.11    44.2%     20.7%   +23.5pp  EPS +38.9%/yr (Q1 revenue YoY + margin + buyback); P/E at its 4.5-yr ex-FY12 median
+  BULL        9.63   67.8x  $ 652.91    12.7%      5.9%    +6.7pp  EPS +66.1%/yr (FY09-FY16 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      16.05   77.0x  $1,235.85     2.4%      1.1%    +1.3pp  EPS +114.5%/yr (best 2-yr run FY09-FY16 ex-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $322.00  /  Market EV: $213.07  /  Current: $159.97
+  Conservative EV (2yr, ④): $353.17 + $0.00 divs = $353.17 total value
+  Downside (→ Bear $117.26): 26.7%   Upside (→ Bull $652.91): 308.1%   Ratio B 0.09x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $159.97 the market needs $211.56 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 1.71: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.09x     +21%    +0.49  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.04x     +21%    +0.49  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.13x     +21%    +0.27  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.08x     +21%    +0.61  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.10x     +21%    +0.44  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.09x     +21%    +0.79  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.09x     +12%    +0.49  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.09x     +21%    +0.49  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2017 print (the quarter ends in June) — revenue against the Q1 2017 revenue growth (no Q2 2017 guide): +49.2% YoY
+  (2) Gross margin — +114.1bp in Q1 2017: data-center and infrastructure costs against revenue, what must hold if revenue does not
+  (3) A Q2 2017 revenue guide — none: Facebook gives no revenue, EPS or margin outlook in any filing; daily active users and the advertising revenue line are in each release (mobile user counts no longer, from Q1 2017)
+  (4) Users — monthly active users +17% YoY in Q1 2017 (the rule-T years: +69%, +39%): slower user growth would show here before revenue
+  (5) Capital structure at 46x — no dividend; repurchases of Class A common stock $228M in the quarter (the release's statement of cash flows), under the program of the 8-K of 2016-11-21: 'On November 18, 2016, the Board of Directors of Facebook, Inc. (the "Company") authorized the Company to repurchase up to $6.0 billion of its Class A common stock.' 'The repurchase program will go into effect in the first quarter of 2017 and does not have a fixed expiration.'
+  ◉ BUY  |  EPP floor $132.62  |  ADD below ~$311.19  |  TRIM above $652.91
+════════════════════════════════════════════════════════════════════════
+

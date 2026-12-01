@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AXP  ·  American Express Company  ·  $147.33  ·  RETROSPECTIVE as of 2021-03-05
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.27  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2021-03-05; latest print Q4 2020 (Jan 26)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Discount revenue              $ 16.79  $16.79  $17.51    +0.00    +0.72
+    -22.0% revenue in FY20
+  Net card fees                 $  3.84  $ 3.84  $ 4.00    +0.00    +0.16
+    +15.4% revenue in FY20
+  Other revenues net of intere  $  9.07  $ 9.07  $ 9.46    +0.00    +0.39
+    -17.4% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 29.70  $29.70  $30.97    +0.00    +1.27
+  FY2021E = FY20 $36.087B × (1 − 17.7%: the Q4 2020 revenue growth (no Q1 2021 guide), YoY, applied to the year (no FY21 revenue guide)); split pro rata to FY20 revenues by component (discount revenue, net card fees, the rest of total revenues net of interest expense; FY20 growth)
+  Q4 2020 (Jan 26): revenues net of interest expense $9.351B -17.7% YoY (+6.9% QoQ); card billed business $277.5B -14.7%;
+  provisions -1.19% of revenues (-1019.7bp); expenses -9.0%; pre-tax margin 19.87% (+239.5bp); EPS $1.76 vs $2.03
+  Revenue: revenues net of interest expense $9,351M vs $11,365M a year earlier, $8,751M the quarter before (the release's five-quarter statement of income); billed business $277.5B vs $325.2B; provisions for credit losses $-111M vs $1,024M (-1.19% of revenues); diluted EPS (no discontinued operations) $1.76 vs $2.03, GAAP; diluted shares 806M; expenses $7,604M vs $8,355M; the quarter's provisions are a benefit on a reserve release, as published: 'Consolidated provisions for credit losses drove a $111 million benefit this quarter, primarily reflecting a reserve release2 of $674 million due to an improving macroeconomic outlook during the quarter and strong credit performance, as well as lower net write-offs.'
+  Q1 2021: no revenue or margin guide in numbers in any filing (billed business growth and write-off rates are components; the long-term targets of at least 8% revenue growth and 12-15% EPS growth 'on average and over time' are words); the latest quarter's revenue growth stands in (the UNP rule); FY2021E: no EPS guide in numbers, FY20's $3.77 stands; the Q4 2020 release's outlook is words ('provides us with a solid foundation as we move into 2021, which we see as a transition year')
+
+  FY2021E EPS check:  $29.700B × 11.9% pre-tax × (1−27.0%) ÷ 0.806B  =  $3.20  (FY2021E: no EPS guide in numbers, FY20's $3.77 stands)
+  FY2023E BEAR check: $29.700B × 11.9% ÷ 0.737B  =  $3.50  (scenario $0.80)
+  FY2023E BULL check: $30.970B × 12.3% ÷ 0.737B  =  $3.77  (scenario $3.70)
+  Every 1pp of pre-tax margin ≈ $0.269 EPS ≈ $3.79/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (net of interest)      -18.0%    ≥-5.0%     ≥9.0%    ≥13.0%    -17.7%  ⚠ BEAR  █░░░
+  Card billed business growth           -12.0%     ≥0.0%    ≥13.0%    ≥18.0%    -14.7%  ⚠ BEAR  █░░░
+  Provisions / revenue change         +910.0bp  ≤430.0bp  ≤-50.0bp  ≤-290.0bp  -1019.7bp  ★ XBULL  ████
+  Expense growth less revenue          +14.0pp    ≤7.0pp    ≤1.0pp  ≤-10.0pp    +8.7pp  ⚠ BEAR  █░░░
+  Pre-tax margin change               -1910.0bp  ≥-940.0bp   ≥30.0bp  ≥860.0bp  +239.5bp  ▲ BULL  ███░
+  Crypto: disintermediation of card payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.90 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $147.33 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.50  →  Gap -2.27  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenues -17.1%, card billed business $1,010.6B (-18.6%); Q4 billed business -14.7%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 39.1x FY21E vs a 14.1x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 2020 revenue growth (no Q1 2021 guide) -17.7% vs a 4.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Provisions for losses -1.2% of revenues in Q4 2020 (-1020bp YoY), pre-tax margin 19.9%, dividend $1.72 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth (net of interest)      -17.7%    -18.0%   -0.3%  Discount revenue and lending income f…
+  Card billed business growth           -14.7%    -12.0%   +2.7%  Cardmembers spend less
+  Provisions / revenue change         -1019.7bp  +910.0bp  +1929.7bp  Write-offs and reserves rise
+  Expense growth less revenue           +8.7pp   +14.0pp  +5.3pp  Expenses do not fall with revenue
+  Pre-tax margin change               +239.5bp  -1910.0bp  -2149.5bp  Expenses outrun revenue
+  Crypto: disintermediation of card payments    +2.0/4    +1.0/4  -1.0/4  Payments move to crypto rails that by…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$19.59  (model)  /  $8.96 (defined)
+  Bear probability (proxy model):  23.0%
+
+  KEY TRIGGER: revenue went from -20.4% (Q3 2020) to -17.7% YoY (Q4 2020), +6.9% on the quarter before;
+  the bear case needs card billed business (-14.7% YoY now) shrinking
+  and provisions (-1020bp of revenue YoY) rising with it. Slower card spending shows up in billed business and discount revenue first;
+  the bear needs credit losses in the provisions as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.77  (FY2021E: no EPS guide in numbers, FY20's $3.77 stands)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2011 10.4x, 2012 11.0x, 2013 12.0x, 2014 14.4x, 2015 12.6x, 2016 8.6x, 2017 12.8x, 2018 12.1x, 2019 11.4x, 2020 18.3x, 2021 30.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $45.24/share
+  Current $147.33 vs Updated EPP $45.24:  +226%  ⚠ far above floor — large drawdown room
+  Bear $8.96 vs Updated EPP $45.24:  -80%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth (net of interest)              -5.0      +12.7   BASE floor (vs -18 now)
+  Card billed business growth                    0.0      +14.7   BASE floor (vs -15 now)
+  Provisions / revenue change                  430.0    +1449.7   BASE floor (vs -1020 now)
+  Expense growth less revenue                    7.0       -1.7   BASE floor (vs +9 now)
+  Pre-tax margin change                       -940.0    -1179.5   BASE floor (vs +240 now)
+  Crypto: disintermediation of card payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.77 × (1+0.0%)² = $3.77
+  At 14x P/E (conservative):  $52.78/share
+  + Cumul. dividends (2yr):  +$3.54/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $52.78  (▼94.55 from $147.33)
+  Conservative total return:  -62% over 2yr  = -31%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (39.1x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2023E EPS of $10.27,
+  i.e. 65.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $67.00  –  $147.96  (at 99th pct of range)
+  Annual dividend:      $1.72/share  (yield 1.2%)
+  Realized vol:         62% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.44
+  1-sigma range (1yr):  $55.25  –  $239.41  ($147.33 ± 62%)
+  2-sigma range (1yr):  $-36.83  –  $331.49
+  ────────────────────────────────────────────────────────────
+  Bear $8.96 requires:  ~1.5σ price move  (unusual — requires fundamental break)
+  A card issuer whose earnings follow spending and credit: the stock is +114% off its March
+  low (52 weeks) while revenue went from -20.4% (Q3 2020) to -17.7% YoY (Q4 2020), +6.9% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.80   11.2x  $   8.96    23.0%      1.2%   +21.7pp  EPS -54.0%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        2.83   14.1x  $  39.90    57.5%      4.3%   +53.2pp  EPS -13.3%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        3.70   15.7x  $  58.09    16.5%     15.0%    +1.5pp  EPS -0.9%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.27   24.0x  $ 126.48     3.1%     79.5%   -76.4pp  EPS +18.2%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $38.48  /  Market EV: $111.05  /  Current: $147.33
+  Conservative EV (2yr, ④): $52.78 + $3.54 divs = $56.32 total value
+  Downside (→ Bear $8.96): 93.9%   Upside (→ Bull $58.09): -60.6%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $147.33 the market needs $194.84 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +226%    -2.27  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +226%    -2.43  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +226%    -2.30  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +226%    -2.43  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +226%    -2.27  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +226%    -1.97  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +161%    -2.17  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +226%    -2.27  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2021 print (the quarter ends in March) — revenue against the Q4 2020 revenue growth (no Q1 2021 guide): -17.7% YoY
+  (2) Card billed business — $277.5B in Q4 2020 (-14.7% YoY): discount revenue follows it
+  (3) A Q1 2021 revenue guide — none: American Express gives no revenue or margin outlook in numbers in any filing; card billed business and the write-off rates in each release track spending and credit
+  (4) Credit — provisions for losses -1.2% of revenues in Q4 2020 (-1020bp YoY): the cost of the lending book
+  (5) Capital at 39x — dividend $0.43 a quarter: 'The dividend was raised to $0.43 per common share, from $0.39, payable on November 8, 2019 to shareholders of record on October 4, 2019.' (8-K of 2019-09-23, the first filing that states it as declared)
+  ✕ AVOID  |  EPP floor $45.24  |  ADD below ~$33.91  |  TRIM above $58.09
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  UPS  ·  United Parcel Service, Inc.  ·  $156.90  ·  RETROSPECTIVE as of 2020-08-07
+  Signal: ◐ WATCHLIST   Ratio B: 1.42x   Adj gap: -1.28  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2020-08-07; latest print Q2 2020 (July 30, 2020)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  U.S. Domestic Package     $    52.7  $  52.7  $  57.7      +0.0      +5.0
+    +6.7% revenues in FY19
+  International Package     $    16.1  $  16.1  $  17.6      +0.0      +1.5
+    -1.5% revenues in FY19
+  Supply Chain & Freight    $    15.2  $  15.2  $  16.6      +0.0      +1.4
+    -3.2% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    84.0  $  84.0  $  91.9      +0.0      +7.9
+  FY2020E = FY19 $74.09B × (1 + 13.4%: no FY20 revenue guide in numbers, Q2 2020 revenue as reported, applied to the year (no FY20 revenue guide)); split pro rata to FY19 segment revenue (FY2019 10-K, Item 6)
+  Q2 2020 (July 30, 2020): revenue $20.46B +13.4%; U.S. domestic volume +22.8%, International Package operating profit +26.6%;
+  operating margin 11.36% (-63.0bp); pre-tax margin 12.07% (-26.0bp); EPS $2.13 vs $1.96
+  Activity: revenue $20,459M vs $18,048M a year earlier; U.S. Domestic Package average daily volume 21,127K vs 17,207K; International Package operating profit $842M vs $665M as adjusted (reported $771M vs $663M); operating profit $2,324M, income before income taxes $2,469M as adjusted (reported $2,212M and $2,357M; a year earlier $2,143M and $2,204M); EPS diluted $2.13 vs $1.96 as adjusted (reported $2.03 vs $1.94)
+  FY20: no revenue or margin guide in numbers (BASE takes Q2 2020 revenue growth as reported); no fiscal-year EPS guide for the year: 'UPS is not providing revenue and diluted earnings per share guidance due to the uncertainty around the timing and pace of the economic recovery.' (Q2 2020 release)
+
+  FY2020E EPS check:  $84.0B × 11.3% pre-tax × (1−22.0%) ÷ 0.869B  =  $8.53  (FY2020E: the Q1 2020 release withdrew the fiscal-year guide ('As a result, the company is withdrawing its previously issued 2020 revenue and diluted earnings per share growth guidance.'); the Q2 2020 release: 'UPS is not providing revenue and diluted earnings per share guidance due to the uncertainty around the timing and pace of the economic recovery.'; FY19's $7.53 stands (the rollover rule))
+  FY2022E BEAR check: $84.0B × 11.3% ÷ 0.841B  =  $8.81  (scenario $7.53)
+  FY2022E BULL check: $91.9B × 11.7% ÷ 0.841B  =  $9.98  (scenario $9.96)
+  Every 1pp of pre-tax margin ≈ $0.75 EPS ≈ $13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. domestic volume growth         -7.0%   ≥-2.0%    ≥3.0%    ≥5.0%    +22.8%  ★ XBULL  ████
+  Intl Package op. profit growth    -171.0%  ≥-55.0%   ≥61.0%  ≥667.0%    +26.6%  ◦ BASE  ██░░
+  Revenue growth                      -8.0%    ≥0.0%    ≥9.0%   ≥16.0%    +13.4%  ▲ BULL  ███░
+  Operating margin change           -470.0bp  ≥-220.0bp  ≥30.0bp  ≥480.0bp   -63.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -800.0bp  ≥-400.0bp  ≥-10.0bp  ≥860.0bp   -26.0bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $157 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.65  →  Gap -1.28  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenue +3.1%; Q2 U.S. domestic volume +22.8%, operating margin 11.36% (-63bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.8x FY20E vs a 17.7x 10-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY20 revenue guide in numbers, Q2 2020 revenue as reported +13.4% vs a 4.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY19 free cash flow $2.26B, dividend $4.04 a year, purchases of common stock $1,004M in 2019 (FY2019 10-K's statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. domestic volume growth         +22.8%     -7.0%  -29.8%  U.S. shipments fall with the economy
+  Intl Package op. profit growth      +26.6%   -171.0%  -197.6%  Export volume and yields fall with trade
+  Revenue growth                      +13.4%     -8.0%  -21.4%  Volume, fuel surcharges and pricing fall
+  Operating margin change            -63.0bp  -470.0bp  -407.0bp  Network costs outrun lower volume
+  Pre-tax margin change              -26.0bp  -800.0bp  -774.0bp  Interest and charges as earnings fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers packa…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$129  (model)  /  $110 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: U.S. domestic volume growth went from +8.5% (Q1 2020) to +22.8% (Q2 2020);
+  the bear case needs International (+26.6% now) and revenue
+  (+13.4% now) to give way as well. Contract and residential ground volume carry part of the network's cost, export and
+  premium air the margin; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.53  (FY2020E: the Q1 2020 release withdrew the fiscal-year guide ('As a result, the company is withdrawing its previously issued 2020 revenue and diluted earnings per share growth guidance.'); the Q2 2020 release: 'UPS is not providing revenue and diluted earnings per share guidance due to the uncertainty around the timing and pace of the economic recovery.'; FY19's $7.53 stands (the rollover rule))
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2010 18.2x, 2011 14.2x, 2012 15.5x, 2013 16.7x, 2014 19.7x, 2015 17.4x, 2016 15.4x, 2017 17.1x, 2018 12.4x, 2019 12.3x, 2020 11.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $113/share
+  Current $157 vs Updated EPP $113:  +39%  moderate distance to floor
+  Bear $110 vs Updated EPP $113:  -3%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. domestic volume growth                 -2.0      -24.8   BASE floor (vs +23 now)
+  Intl Package op. profit growth             -55.0      -81.6   BASE floor (vs +27 now)
+  Revenue growth                               0.0      -13.4   BASE floor (vs +13 now)
+  Operating margin change                   -220.0     -157.0   BASE floor (vs -63 now)
+  Pre-tax margin change                     -400.0     -374.0   BASE floor (vs -26 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.53 × (1+13.0%)² = $9.62
+  At 17x P/E (conservative):  $163/share
+  + Cumul. dividends (2yr):  +$8.32/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $163  (▲7 from $157)
+  Conservative total return:  +9% over 2yr  = +5%/yr
+
+  13.0% EPS growth is what is left once the premium multiple (20.8x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2022E EPS of $8.74,
+  i.e. 7.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $82.00  –  $156.90  (at 100th pct of range)
+  Annual dividend:      $4.04/share  (yield 2.6%)
+  Realized vol (1yr):   39% annualized
+  Beta vs broad market: 0.77
+  1-sigma range (1yr):  $96  –  $218  ($157 ± 39%)
+  2-sigma range (1yr):  $35  –  $279
+  ────────────────────────────────────────────────────────────
+  Bear $110 requires:  ~0.8σ price move  (within normal vol range)
+  A package delivery network whose volumes follow the economy with a 0.8 beta: the stock is +82% off its March
+  low while U.S. domestic volume growth went from +8.5% (Q1 2020) to +22.8% (Q2 2020).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        7.53  14.6x  $    110     8.4%      1.2%    +7.2pp  EPS +0.0%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        9.96  17.7x  $    176    29.3%      4.3%   +25.0pp  EPS +15.0%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        9.96  19.1x  $    190    52.4%     15.0%   +37.4pp  EPS +15.0%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.96  20.5x  $    204     9.9%     79.5%   -69.6pp  EPS +15.0%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $181  /  Market EV: $200  /  Current: $157
+  Conservative EV (2yr, ④): $163 + $8.32 divs = $172 total value
+  Downside (→ Bear $110): 29.9%   Upside (→ Bull $190): 21.1%   Ratio B 1.42x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $157 the market needs $208 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 2.65: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.42x     +39%    -1.28  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.78x     +39%    -0.42  MODESTLY OVERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     2.87x     +39%    -1.10  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.12x     +39%    -1.15  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.78x     +39%    -1.12  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.42x     +39%    -0.98  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.42x     +16%    -1.28  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.42x     +39%    -0.51  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — the next read on U.S. volume (+22.8% now) and International (+26.6% now)
+  (2) Margins — operating -63.0bp and pre-tax -26.0bp in Q2 2020: fuel, network costs and interest
+  (3) The FY20 outlook — no EPS guide (withdrawn by the Q1 2020 release), FY19's $7.53 stands; no revenue or margin guide in numbers
+  (4) Free cash flow — FY19 net cash from operating activities $8,639M less capital expenditures $6,380M (FY2019 10-K)
+  (5) Capital return at 21x — purchases of common stock $1,004M in 2019 (FY2019 10-K's statement of cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $113  |  ADD below ~$150  |  TRIM above $190
+════════════════════════════════════════════════════════════════════════
+

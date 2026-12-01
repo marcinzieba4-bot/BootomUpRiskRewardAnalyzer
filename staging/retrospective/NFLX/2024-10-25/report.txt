@@ -1,0 +1,147 @@
+
+════════════════════════════════════════════════════════════════════════
+  NFLX  ·  Netflix, Inc.  ·  $754.68  ·  RETROSPECTIVE as of 2024-10-25
+  Signal: ◉ BUY   Ratio B: 0.27x   Adj gap: +0.67  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2024-10-25; latest print Q3 2024 (Oct 17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Subscription revenues         $ 38.68  $38.68  $57.87    +0.00   +19.19
+    +6.7% revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 38.68  $38.68  $57.87    +0.00   +19.19
+  FY2024E = FY23 $33.723B × (1 + 14.7%: the Q4 2024 revenue guide (Q3 2024 letter), YoY, applied to the year (no FY24 revenue guide)); split pro rata to FY23 revenues (FY2023 10-K: membership fees and, from 2022, advertising; one line), growth on the year before
+  Q3 2024 (Oct 17): revenue $9.825B +15.0% YoY (+2.8% QoQ); subscribers 282.720M +14.4%; churn n/r% (n/rbp); SAC $n/r n/r%;
+  gross margin 47.89% (+561.4bp); operating margin 29.61% (+717.8bp); EPS $5.40 vs $3.73
+  Revenue: revenues $9,824.7M vs $8,541.7M a year earlier, $9,559.3M the quarter before (the statement of operations); global streaming paid memberships 282.72M at the quarter end vs 247.15M a year earlier (global streaming paid memberships at the quarter end: the 'Global Streaming Paid Memberships' row of the letter's summary table, against the year-ago quarter's column of the same table (the count read from the Q4 2018 letter)); churn and subscriber acquisition cost: not reported from Q1 2012 (n/r: 'in 2012, we will cease providing gross subscriber additions, subscriber acquisition costs, and churn', the Q4 2010 letter); GAAP diluted EPS $5.40 vs $3.73; the letter's non-GAAP measures are F/X neutral revenue and adjusted operating profit and margin, free cash flow and net debt, no EPS; GAAP is used; diluted shares 437.9M; gross margin: revenues less cost of revenues (the statement prints cost of revenues in one line and no gross profit row, as from Q4 2012; from Q4 2018 on the basis of the 8-K of 2019-01-02, both columns)
+  Q4 2024 outlook: Q4 2024 revenue $10,128M ('the summary table (consolidated): Revenue 10,128 in the Q4'24 Forecast column') against Q4 2023's $8,832.8M: +14.7% YoY; display only: Q4 2024 forecast: operating margin 21.6%, net income $1,847M, diluted EPS $4.23 (the quarter's figures, display only); the letter's internal forecast, a point (a one-value guide, the PYPL rule): 'This is our raw internal best-guess forecast, so we should land above it sometimes and below it sometimes.' (the Q4 2013 letter); FY24 guide (Q3 2023 letter, Q4 2023 letter, Q1 2024 letter, Q2 2024 letter, Q3 2024 letter): no FY24 EPS range in numbers yet; no FY24 revenue range in numbers; no FY2024 EPS or net income range in any letter; the operating margin target in numbers; words, no field: 'Our fourth quarter guidance implies that revenue will grow 15% year over year for the full year 2024, at the high end of our prior 14%-15% revenue growth expectation.'; operating margin approximately 27% ('Given the slightly higher revenue forecast, we’re now forecasting 2024 operating margin of 27% based on F/X rates as of 1/1/24 and on a reported basis, up from 26% previously. (Q3 2024 letter)'): a guided step from FY23's 20.62%
+
+  FY2024E EPS check:  $38.680B × 18.4% pre-tax × (1−12.9%) ÷ 0.438B  =  $14.16  (FY2024E: no numeric EPS guide yet, FY23's $12.03 stands)
+  FY2026E BEAR check: $38.680B × 18.4% ÷ 0.442B  =  $14.03  (scenario $2.45)
+  FY2026E BULL check: $57.870B × 18.8% ÷ 0.442B  =  $21.45  (scenario $23.25)
+  Every 1pp of pre-tax margin ≈ $0.769 EPS ≈ $61.32/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Subscriber growth                     +29.0%    ≥51.0%    ≥74.0%   ≥173.0%    +14.4%  ⚠ BEAR  █░░░
+  Churn change                         +20.0bp  ≤-10.0bp  ≤-40.0bp  ≤-150.0bp       n/r  ◦ BASE  ██░░
+  Gross margin change                 -860.0bp  ≥-210.0bp  ≥440.0bp  ≥2030.0bp  +561.4bp  ▲ BULL  ███░
+  Subscriber acquisition cost           +26.0%    ≤13.0%     ≤0.0%   ≤-55.0%       n/r  ◦ BASE  ██░░
+  Operating margin change             -3310.0bp  ≥-340.0bp  ≥2630.0bp  ≥43910.0bp  +638.0bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.95 / 4.00
+  Market composite:   1.34 / 4.00  (back-solved from $754.68 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj +0.00  →  Adj composite 2.01  →  Gap +0.67  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenues +6.7%, subscribers +12.8%, gross margin 41.5%; Q3 subscribers 282.72M +14.4% YoY, churn n/r  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 62.7x FY24E vs a 79.7x 10-yr median (41st percentile of its own range)  (+0.15 × 25%  =  +0.037)
+    -  Growth vs own history: Q4 2024 revenue guide (Q3 2024 letter) +14.7% vs a 24.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $9.224B (Q3 2024), the senior notes of the debt 8-K filings to 2020 (dollar and euro, each as it matures), and $1 billion of 4.90% notes due 2034 and $800 million of 5.40% notes due 2054 (the 8-K of 2024-08-01); a $3 billion unsecured revolving credit facility maturing 2029, FY23 free cash flow $6.926B (the company's free cash flow (its reconciliation in the MD&A)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Subscriber growth                     +14.4%    +29.0%  +14.6%  Net additions slow: fewer sign-ups or…
+  Churn change                             n/r   +20.0bp     n/r  More subscribers cancel each month: c…
+  Gross margin change                 +561.4bp  -860.0bp  -1421.4bp  Content and postage costs outgrow sub…
+  Subscriber acquisition cost              n/r    +26.0%     n/r  Each gross addition costs more marketing
+  Operating margin change             +638.0bp  -3310.0bp  -3948.0bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$830.18  (model)  /  $73.50 (defined)
+  Bear probability (proxy model):  20.2%
+
+  KEY TRIGGER: revenue went from +16.8% (Q2 2024) to +15.0% YoY (Q3 2024), +2.8% on the quarter before;
+  the bear case needs subscriber growth (+14.4% YoY now) and the operating
+  margin (+717.8bp now) giving way. A subscription slowdown shows up in churn and subscriber acquisition cost
+  first, then in subscriber growth and revenue a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $12.03  (FY2024E: no numeric EPS guide yet, FY23's $12.03 stands)
+  Min viable P/E at panic:          61x  [median of calendar-year P/E lows: 2014 72.9x, 2015 162.7x, 2016 192.5x, 2017 102.0x, 2018 75.0x, 2019 61.6x, 2020 49.2x, 2021 43.1x, 2022 16.7x, 2023 24.3x, 2024 38.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $733.83/share
+  Current $754.68 vs Updated EPP $733.83:  +3%  moderate distance to floor
+  Bear $73.50 vs Updated EPP $733.83:  -90%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Subscriber growth                             51.0      +36.6   BASE floor (vs +14 now)
+  Churn change                                 -10.0        n/r   BASE floor (vs n/r now)
+  Gross margin change                         -210.0     -771.4   BASE floor (vs +561 now)
+  Subscriber acquisition cost                   13.0        n/r   BASE floor (vs n/r now)
+  Operating margin change                     -340.0     -978.0   BASE floor (vs +638 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $12.03 × (1+35.9%)² = $22.21
+  At 79x P/E (conservative):  $1,754.88/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $1,754.88  (▲1,000.20 from $754.68)
+  Conservative total return:  +133% over 2yr  = +66%/yr
+
+  At 62.7x the multiple is already near its 79x median, so the conservative
+  case is a growth question: breakeven at 79x needs FY2026E EPS of $9.55,
+  i.e. -10.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $395.62  –  $773.00  (at 95th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         29% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.20
+  1-sigma range (1yr):  $533.56  –  $975.80  ($754.68 ± 29%)
+  2-sigma range (1yr):  $312.44  –  $1,196.92
+  ────────────────────────────────────────────────────────────
+  Bear $73.50 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A subscription rental service priced on its growth: the stock is +90% off its October
+  low (52 weeks) while revenue went from +16.8% (Q2 2024) to +15.0% YoY (Q3 2024), +2.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.45   30.0x  $  73.50    20.2%     65.9%   -45.7pp  EPS -54.8%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE       22.87   79.7x  $1,822.74    59.6%     25.5%   +34.1pp  EPS +37.9%/yr (Q4 2024 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL       23.25  140.7x  $3,271.27    17.1%      7.3%    +9.8pp  EPS +39.0%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      74.98  245.0x  $18,370.10     3.2%      1.4%    +1.8pp  EPS +149.7%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $2,250.59  /  Market EV: $1,004.53  /  Current: $754.68
+  Conservative EV (2yr, ④): $1,754.88 + $0.00 divs = $1,754.88 total value
+  Downside (→ Bear $73.50): 90.3%   Upside (→ Bull $3271.27): 333.5%   Ratio B 0.27x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $754.68 the market needs $998.06 in two years —
+  at or below the BASE case. That is a market composite of 1.34 against a model
+  read of 2.01: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.27x      +3%    +0.67  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.13x      +3%    +0.79  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.63x      +3%    +0.35  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.26x      +3%    +0.69  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.28x      +3%    +0.66  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.27x      +3%    +0.97  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.27x      -2%    +0.87  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.27x      +3%    +0.72  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2024 print (January) — revenue against the Q4 2024 revenue guide (Q3 2024 letter): +14.7% YoY
+  (2) Streaming paid memberships — 282.72M in Q3 2024 (+14.4% YoY, global streaming paid memberships): churn is not reported from 2012, so membership growth carries the story
+  (3) A numeric FY24 EPS guide — none yet
+  (4) Operating margin — 29.61% in Q3 2024 (+718bp YoY): subscriber acquisition cost and churn are no longer reported, so the margin carries the cost of growth
+  (5) Capital structure at 63x — an additional $10 billion repurchase authorization of September 2023, beside the $5 billion of March 2021 (the Q3 2023 8-K, Item 8.01: 'approximately $10.9 billion available for repurchases as of September 30, 2023') ('In September 2023, the Board of Directors (the “Board”) of Netflix, Inc. (the “Company”) authorized the repurchase of an additional $10 billion of the Company’s common stock, in addition to the repurchase program authorized in March 2021, each without an expiration date.', 2023-10-19; the program first stated 2021-04-21); no dividend; before it, 'In March 2021, our Board of Directors authorized the repurchase of up to $5 billion of our common stock, with no expiration date, and in September 2023, the Board of Directors increased the share repurchase authorization by an additional $10 billion, also with no expiration date.' (FY2023 10-K); no dividend
+  ◉ BUY  |  EPP floor $733.83  |  ADD below ~$1,549.33  |  TRIM above $3,271.27
+════════════════════════════════════════════════════════════════════════
+

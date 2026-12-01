@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  WFC  ·  Wells Fargo & Company  ·  $87.25  ·  RETROSPECTIVE as of 2026-08-07
+  Signal: ✕ AVOID   Ratio B: 3.16x   Adj gap: -0.38  [MODESTLY OVERVALUED]
+  Point-in-time: 14 sources, latest published 2026-08-07; latest print Q2 2026 (Jul 14)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 51.57  $51.57  $50.96    +0.00    -0.61
+    -0.4% revenue in FY25
+  Noninterest income            $ 39.33  $39.33  $38.87    +0.00    -0.46
+    +4.6% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 90.90  $90.90  $89.83    +0.00    -1.07
+  FY2026E = FY25 $83.699B × (1 + 8.6%: the Q2 2026 revenue growth (no Q3 2026 guide), YoY, applied to the year (no FY26 revenue guide)); split pro rata to FY25 revenue by component (net interest income, noninterest income; FY25 growth)
+  Q2 2026 (Jul 14): revenue $22.622B +8.6% YoY (+5.5% QoQ); nonperforming assets -0.3% (loans +11.5%); noninterest expense +2.1%;
+  provision 4.04% of revenue (-78.6bp); pre-tax margin 35.57% (+465.2bp); EPS $2.00 vs $1.60
+  Revenue: revenue (net interest income plus noninterest income) $22,622M vs $20,822M a year earlier, $21,446M the quarter before; provision for credit losses $914M vs $1,005M; nonperforming assets $7,944M vs $7,964M a year earlier; loans $1,031,115M vs $924,418M; diluted EPS $2.00 vs $1.60, GAAP; diluted shares 3,074.6M; Common Equity Tier 1 ratio (the Standardized Approach, the binding ratio, estimated) 10.30%; noninterest expense $13,661M vs $13,379M; the release gives these items' per-share effects, never an EPS without them, so EPS stays GAAP: '$132 million, or $0.04 per share, of discrete tax benefits related to the resolution of prior period matters'
+  Q3 2026: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in (the UNP rule); the releases give credit outlooks in words, which method r2 has no input for
+
+  FY2026E EPS check:  $90.900B × 30.1% pre-tax × (1−15.2%) ÷ 3.075B  =  $7.55  (FY2026E: no EPS guide in numbers, FY25's $6.26 stands)
+  FY2028E BEAR check: $90.900B × 30.1% ÷ 2.764B  =  $8.39  (scenario $2.59)
+  FY2028E BULL check: $89.830B × 30.5% ÷ 2.764B  =  $8.40  (scenario $8.10)
+  Every 1pp of pre-tax margin ≈ $0.251 EPS ≈ $3.06/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         -7.0%     ≥1.0%     ≥9.0%    ≥20.0%     +8.6%  ◦ BASE  ██░░
+  Credit cost (provision/revenue)     +780.0bp  ≤400.0bp   ≤10.0bp  ≤-340.0bp   -78.6bp  ▲ BULL  ███░
+  Expense growth less revenue          +20.0pp   ≤10.0pp    ≤0.0pp  ≤-14.0pp    -6.5pp  ▲ BULL  ███░
+  Nonperforming assets less loans     +121.0pp   ≤55.0pp  ≤-11.0pp  ≤-33.0pp   -11.8pp  ▲ BULL  ███░
+  Pre-tax margin change               -1560.0bp  ≥-790.0bp  ≥-20.0bp  ≥1300.0bp  +465.2bp  ▲ BULL  ███░
+  Crypto: disintermediation of deposits and payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   3.13 / 4.00  (back-solved from $87.25 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.75  →  Gap -0.38  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenue +1.7%, provision 4.4% of revenue; Q2 provision 4.0% of revenue (-79bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 13.9x FY26E vs a 12.2x 10-yr ex-FY20 median (88th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q2 2026 revenue growth (no Q3 2026 guide) +8.6% vs a 0.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Common Equity Tier 1 ratio (the Standardized Approach, the binding ratio, estimated) 10.30%, nonaccrual loans and other assets $7.944B (-0.3% YoY) at the end of Q2 2026, dividend $2.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +8.6%     -7.0%  -15.6%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)      -78.6bp  +780.0bp  +858.6bp  Loan losses and reserve builds take m…
+  Expense growth less revenue           -6.5pp   +20.0pp  +26.5pp  Noninterest expense does not fall wit…
+  Nonperforming assets less loans      -11.8pp  +121.0pp  +132.8pp  Problem assets grow faster than the l…
+  Pre-tax margin change               +465.2bp  -1560.0bp  -2025.2bp  Credit costs and expenses outrun revenue
+  Crypto: disintermediation of deposits and payments    +2.0/4    +1.0/4  -1.0/4  Funds move to digital currencies that…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$44.75  (model)  /  $22.53 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: revenue went from +6.4% (Q1 2026) to +8.6% YoY (Q2 2026), +5.5% on the quarter before;
+  the bear case needs credit costs (-78.6bp of revenue now) rising further
+  and nonperforming assets (-11.8pp against loans) outgrowing the loan book. A credit downturn shows up in nonaccrual assets and the provision first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.26  (FY2026E: no EPS guide in numbers, FY25's $6.26 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2016 11.0x, 2017 12.1x, 2018 10.2x, 2019 10.6x, 2021 5.8x, 2022 11.4x, 2023 7.5x, 2024 8.6x, 2025 9.7x, 2026 11.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $62.60/share
+  Current $87.25 vs Updated EPP $62.60:  +39%  moderate distance to floor
+  Bear $22.53 vs Updated EPP $62.60:  -64%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 1.0       -7.6   BASE floor (vs +9 now)
+  Credit cost (provision/revenue)              400.0     +478.6   BASE floor (vs -79 now)
+  Expense growth less revenue                   10.0      +16.5   BASE floor (vs -6 now)
+  Nonperforming assets less loans               55.0      +66.8   BASE floor (vs -12 now)
+  Pre-tax margin change                       -790.0    -1255.2   BASE floor (vs +465 now)
+  Crypto: disintermediation of deposits and payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.26 × (1+11.8%)² = $7.82
+  At 12x P/E (conservative):  $93.86/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $93.86  (▲6.61 from $87.25)
+  Conservative total return:  +12% over 2yr  = +6%/yr
+
+  11.8% EPS growth is what is left once the premium multiple (13.9x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2028E EPS of $6.93,
+  i.e. 5.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $72.78  –  $97.76  (at 58th pct of range)
+  Annual dividend:      $2.00/share  (yield 2.3%)
+  Realized vol:         27% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.76
+  1-sigma range (1yr):  $63.95  –  $110.55  ($87.25 ± 27%)
+  2-sigma range (1yr):  $40.66  –  $133.84
+  ────────────────────────────────────────────────────────────
+  Bear $22.53 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +19% off its May
+  low (52 weeks) while revenue went from +6.4% (Q1 2026) to +8.6% YoY (Q2 2026), +5.5% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.59    8.7x  $  22.53     6.7%      4.0%    +2.7pp  EPS -35.6%/yr (worst year FY16-FY25 ex-FY20, capped at 0%); P/E to its 10th pct
+  BASE        8.10   12.2x  $  98.82    23.5%     14.1%    +9.4pp  EPS +13.8%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY20 median
+  BULL        8.10   13.3x  $ 107.73    58.7%     49.0%    +9.7pp  EPS +13.8%/yr (FY16-FY25 ex-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.28   14.1x  $ 144.95    11.1%     32.9%   -21.8pp  EPS +28.1%/yr (best 2-yr run FY16-FY25 ex-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $104.04  /  Market EV: $115.28  /  Current: $87.25
+  Conservative EV (2yr, ④): $93.86 + $4.12 divs = $97.98 total value
+  Downside (→ Bear $22.53): 74.2%   Upside (→ Bull $107.73): 23.5%   Ratio B 3.16x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $87.25 the market needs $115.39 in two years —
+  above the BULL case. That is a market composite of 3.13 against a model
+  read of 2.75: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.16x     +39%    -0.38  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.26x     +39%    +0.07  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)     5.71x     +39%    -0.64  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.70x     +39%    -0.27  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          3.79x     +39%    -0.49  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.16x     +39%    -0.08  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.16x      +7%    -0.38  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.16x     +39%    +0.03  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2026 print (the quarter ends in September) — revenue against the Q2 2026 revenue growth (no Q3 2026 guide): +8.6% YoY
+  (2) Credit costs — the provision took 4.0% of revenue in Q2 2026 (-78.6bp YoY): what must turn before earnings can
+  (3) A Q3 2026 revenue guide — none: Wells Fargo gives no company-wide revenue, EPS or margin outlook in any filing; net charge-offs and credit reserve builds are in each release
+  (4) Nonaccrual loans and other assets — -0.3% against loans +11.5% in Q2 2026 (-11.8pp): problem loans outgrowing the book would show here first
+  (5) Capital at 14x — dividend $0.50 a quarter: 'On July 28, 2026, the Board approved an increase to the Company’s third quarter 2026 common stock dividend to $0.50 per share.' (Q2 2026 10-Q; the Q2 2026 release gave it as an expected rate); Common Equity Tier 1 ratio (the Standardized Approach, the binding ratio, estimated) 10.30% at the end of Q2 2026
+  ✕ AVOID  |  EPP floor $62.60  |  ADD below ~$84.00  |  TRIM above $107.73
+════════════════════════════════════════════════════════════════════════
+

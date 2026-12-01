@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "META",
+ "company": "Facebook, Inc.",
+ "as_of": "2020-01-03",
+ "price_date": "2020-01-03",
+ "price": 208.67,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, margin, expense and monthly active user signals with Facebook's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our mission is to give people the power to build community and bring the world closer together.' 'We generate substantially all of our revenue from selling advertising placements to marketers.' 'If we fail to retain existing users or add new users, or if our users decrease their level of engagement with our products, our revenue, financial results, and business may be significantly harmed.' 'We face significant competition in every aspect of our business, including from companies that facilitate communication and the sharing of content and information, companies that enable marketers to display advertising, companies that distribute video and other forms of media content, and companies that provide development platforms for applications developers.' No filing calls the business cyclical; the 10-K names a season, not a cycle: 'Advertising spending is traditionally seasonally strong in the fourth quarter of each year.'; no disruption theme in the registry is live for a social network and advertising company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names social networking or online advertising, and the FY2018 10-K names e-commerce only as other companies' platforms ('or features into products they control such as mobile device operating systems, search engines, browsers, or e-commerce platforms'), and none of the cloud, streaming, cord-cutting, greenhouse gases, oil or electric vehicles), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Our mission is to give people the power to build community and bring the world closer together.' 'We generate substantially all of our revenue from selling advertising placements to marketers.' 'If we fail to retain existing users or add new users, or if our users decrease their level of engagement with our products, our revenue, financial results, and business may be significantly harmed.' 'We face significant competition in every aspect of our business, including from companies that facilitate communication and the sharing of content and information, companies that enable marketers to display advertising, companies that distribute video and other forms of media content, and companies that provide development platforms for applications developers.' No filing calls the business cyclical; the 10-K names a season, not a cycle: 'Advertising spending is traditionally seasonally strong in the fourth quarter of each year.'; no disruption theme in the registry is live for a social network and advertising company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names social networking or online advertising, and the FY2018 10-K names e-commerce only as other companies' platforms ('or features into products they control such as mobile device operating systems, search engines, browsers, or e-commerce platforms'), and none of the cloud, streaming, cord-cutting, greenhouse gases, oil or electric vehicles), so the watch list is empty. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.04x; +2% to EPP floor; model-vs-market gap +0.52; conservative 2yr +68%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.04,
+  "ratio_b_fmt": "0.04x",
+  "epp": 204.39,
+  "epp_gap_pct": 2.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.65,
+  "sca": 0.093,
+  "adj_composite": 1.742,
+  "market_composite": 1.22,
+  "adj_gap": 0.52,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 68.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 7.57,
+    "pe": 22.7,
+    "price": 171.84,
+    "desc": "EPS +0.0%/yr (worst year FY09-FY18 ex-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 10.99,
+    "pe": 33.8,
+    "price": 371.46,
+    "desc": "EPS +20.5%/yr (Q3 revenue YoY + margin + buyback); P/E at its 7.0-yr ex-FY12 median"
+   },
+   "BULL": {
+    "eps": 19.8,
+    "pe": 61.6,
+    "price": 1219.68,
+    "desc": "EPS +61.7%/yr (FY09-FY18 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 34.82,
+    "pe": 72.4,
+    "price": 2520.97,
+    "desc": "EPS +114.5%/yr (best 2-yr run FY09-FY18 ex-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 68.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 68.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 68.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.03,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.74,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 68.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 68.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 68.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -8.1,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 68.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.04,
+   "epp_gap_pct": 2.1,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 68.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "META (retrospective, 2020-01-03) ◉ BUY — Ratio B 0.04x (17.6% downside to Bear $171.84 / +484.5% upside to Bull $1219.68) | Adj composite 1.74 vs market 1.22: gap +0.52 [UNDERVALUED] | +2% above the EPP floor $204.39 (27x FY19E $7.57) | Conservative 2-yr case: +68.1% total (+34.1%/yr) | At 27.6x FY19E the 15% hurdle price $275.97 sits at or below the BASE case; revenue +28.6% YoY in Q3 2019, forward revenues +28.6% (Q3 2019 revenue growth (no Q4 2019 guide)); no theme in the registry is live for a social network on this date (OFFSHORE is scoped to IT services, CLOUD is scoped to on-premise IT, ECOMMERCE is scoped to physical retail, STREAMING is scoped to linear TV and pay-TV, ENERGY_TRANSITION is scoped to fossil reserves and refining, EV is scoped to combustion powertrains and fuel retail).",
+ "sources": [
+  {
+   "id": "META48",
+   "published": "2019-02-01",
+   "filed": "accepted 2019-01-31 16:58 ET (after the 16:00 ET close)",
+   "title": "Facebook FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680119000009/fb-12312018x10k.htm",
+   "supports": "selected financial data 2014-2018, the statements of income 2016-2018 (diluted shares), revenue by source, the free cash flow reconciliation, the business description, risk factors and Item 5"
+  },
+  {
+   "id": "META26",
+   "published": "2014-02-03",
+   "filed": "accepted 2014-01-31 16:10 ET (after the 16:00 ET close)",
+   "title": "Facebook FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680114000007/fb-12312013x10k.htm",
+   "supports": "selected financial data 2009-2013, the statements of income 2011-2013 (diluted shares), revenue by source, the free cash flow reconciliation, the business description, risk factors and Item 5"
+  },
+  {
+   "id": "META27",
+   "published": "2015-01-30",
+   "filed": "accepted 2015-01-29 16:35 ET (after the 16:00 ET close)",
+   "title": "Facebook FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680115000006/fb-12312014x10k.htm",
+   "supports": "selected financial data 2010-2014, the statements of income 2012-2014 (diluted shares), revenue by source, the free cash flow reconciliation, the business description, risk factors and Item 5"
+  },
+  {
+   "id": "META28",
+   "published": "2016-01-29",
+   "filed": "accepted 2016-01-28 16:17 ET (after the 16:00 ET close)",
+   "title": "Facebook FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680116000043/fb-12312015x10k.htm",
+   "supports": "selected financial data 2011-2015, the statements of income 2013-2015 (diluted shares), revenue by source, the free cash flow reconciliation, the business description, risk factors and Item 5"
+  },
+  {
+   "id": "META47",
+   "published": "2018-02-02",
+   "filed": "accepted 2018-02-01 16:58 ET (after the 16:00 ET close)",
+   "title": "Facebook FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000009/fb-12312017x10k.htm",
+   "supports": "selected financial data 2013-2017, the statements of income 2015-2017 (diluted shares), revenue by source, the free cash flow reconciliation, the business description, risk factors and Item 5"
+  },
+  {
+   "id": "META29",
+   "published": "2017-02-03",
+   "filed": "accepted 2017-02-02 21:13 ET (after the 16:00 ET close)",
+   "title": "Facebook FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680117000007/fb-12312016x10k.htm",
+   "supports": "selected financial data 2012-2016, the statements of income 2014-2016 (diluted shares), revenue by source, the free cash flow reconciliation, the business description, risk factors and Item 5"
+  },
+  {
+   "id": "META1",
+   "published": "2012-05-16",
+   "filed": "accepted 2012-05-16 06:36 ET, before the open",
+   "title": "Facebook, Inc. registration statement on Form S-1, Amendment No. 8 (the last before the listing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000119312512235588/d287954ds1a.htm",
+   "supports": "selected consolidated financial data 2007-2011 and the first quarters of 2011 and 2012, the quarterly results of operations of the nine quarters to March 31, 2012, the EPS note (diluted shares, the Class A column), the balance sheets, revenue by source, the free cash flow reconciliation, the user metrics and the MD&A's annual MAU growth, the business description, risk factors and the dividend policy"
+  },
+  {
+   "id": "META8",
+   "published": "2013-02-04",
+   "filed": "accepted 2013-02-01 16:43 ET (after the 16:00 ET close)",
+   "title": "Facebook FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680113000003/fb-12312012x10k.htm",
+   "supports": "selected financial data 2008-2012, the statements of income 2010-2012, the EPS note (diluted shares 2010-2012, the Class A column), revenue by source 2010-2012, the free cash flow reconciliation, the business description, risk factors, the MD&A's annual MAU growth and Item 5"
+  },
+  {
+   "id": "META35",
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-30 16:16 ET (after the 16:00 ET close)",
+   "title": "Facebook Q4 2018 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680119000003/fb-12312018xex991.htm",
+   "supports": "the Q4 2018 statements of income, balance sheet and cash flows, the user metrics, the advertising line"
+  },
+  {
+   "id": "META36",
+   "published": "2019-04-25",
+   "filed": "accepted 2019-04-24 16:09 ET (after the 16:00 ET close)",
+   "title": "Facebook Q1 2019 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680119000035/fb-03312019xex991.htm",
+   "supports": "the Q1 2019 statements of income, balance sheet and cash flows, the user metrics, the advertising line"
+  },
+  {
+   "id": "META37",
+   "published": "2019-07-25",
+   "filed": "accepted 2019-07-24 16:27 ET (after the 16:00 ET close)",
+   "title": "Facebook Q2 2019 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680119000053/fb-06302019xex991.htm",
+   "supports": "the Q2 2019 statements of income, balance sheet and cash flows, the user metrics, the advertising line"
+  },
+  {
+   "id": "META38",
+   "published": "2019-10-31",
+   "filed": "accepted 2019-10-30 16:13 ET (after the 16:00 ET close)",
+   "title": "Facebook Q3 2019 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680119000066/fb-09302019xex991.htm",
+   "supports": "the Q3 2019 statements of income, balance sheet and cash flows, the user metrics, the advertising line"
+  },
+  {
+   "id": "META9",
+   "published": "2016-11-21",
+   "filed": "accepted 2016-11-18 16:12 ET (after the 16:00 ET close)",
+   "title": "Facebook 8-K (Item 8.01): the share repurchase program",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680116000093/form8-knovember2016.htm",
+   "supports": "the board's authorization of up to $6.0 billion of Class A common stock repurchases from the first quarter of 2017"
+  },
+  {
+   "id": "META30",
+   "published": "2018-12-10",
+   "filed": "accepted 2018-12-07 16:31 ET (after the 16:00 ET close)",
+   "title": "Facebook 8-K (Item 8.01): the share repurchase program increased",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000132680118000069/form8-k12072018.htm",
+   "supports": "the board's approval of an additional $9.0 billion of Class A common stock repurchases"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-01-03",
+   "title": "Yahoo Finance daily prices, Facebook, Inc. Class A common stock (NASDAQ: FB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/META/history",
+   "supports": "close $208.67 as traded on AS_OF, 52-week range, realized vol, beta, the 7.0-yr ex-FY12 P/E distribution from 2013-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

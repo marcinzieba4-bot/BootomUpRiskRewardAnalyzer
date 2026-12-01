@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  PYPL  ·  PayPal Holdings, Inc.  ·  $41.03  ·  RETROSPECTIVE as of 2026-02-04
+  Signal: ◉ BUY   Ratio B: 0.04x   Adj gap: +0.95  [UNDERVALUED]
+  Point-in-time: 5 sources, latest published 2026-02-04; latest print Q4 2025 (2026-02-03)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Transaction revenues      $  30.901  $30.901  $39.618    +0.000    +8.717
+    +3.3% revenues in 2025
+  Other value added servic  $   3.499  $ 3.499  $ 4.486    +0.000    +0.987
+    +14.2% revenues in 2025
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  34.400  $34.400  $44.104    +0.000    +9.704
+  FY2026E = FY25 $33.172B × (1 + 3.7%: no FY26 revenue guide in numbers: the Q4 2025 reported growth (+3.7%) on FY25); split pro rata to 2025 net revenues by type (FY2025 10-K)
+  Q4 2025 (2026-02-03): net revenues $8.676B +3.7%; TPV +8.5%, active accounts +1.1%;
+  transaction margin 46.50% (-54.0bp); operating margin 17.42% (+19.1bp); EPS $1.53 vs $1.11
+  Activity: TPV $475,135M vs $437,836M; active customer accounts 439M vs 434M; transaction expense $4,252M and transaction and loan losses $390M on net revenues $8,676M; EPS GAAP, diluted
+  FY26 guide (Q4 2025 release): no revenue guide, GAAP EPS in words only ('Mid-single digit decline'); Q1 2026: no revenue guide, GAAP EPS in words ('Mid-single digit decline'); no GAAP margin guide (non-GAAP EPS and margins display only)
+
+  FY2026E EPS check:  $34.400B × 19.0% pre-tax × (1−16.8%) ÷ 0.939B  =  $5.78  (FY2026E: GAAP EPS guided in words only ('Mid-single digit decline', Q4 2025 release): no field; FY25's $5.41 stands)
+  FY2028E BEAR check: $34.400B × 19.0% ÷ 0.891B  =  $6.09  (scenario $1.91)
+  FY2028E BULL check: $44.104B × 19.4% ÷ 0.891B  =  $7.97  (scenario $7.63)
+  Every 1pp of pre-tax margin ≈ $0.30 EPS ≈ $11/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Total payment volume               +22.0%   ≥24.0%   ≥25.0%   ≥26.0%     +8.5%  ⚠ BEAR  █░░░
+  Active customer accounts            +8.0%   ≥10.0%   ≥13.0%   ≥16.0%     +1.1%  ⚠ BEAR  █░░░
+  Revenue growth                     +11.0%   ≥15.0%   ≥19.0%   ≥28.0%     +3.7%  ⚠ BEAR  █░░░
+  Transaction margin change         -230.0bp  ≥-190.0bp  ≥-150.0bp  ≥-30.0bp   -54.0bp  ▲ BULL  ███░
+  Operating margin change           -150.0bp  ≥-40.0bp  ≥70.0bp  ≥320.0bp   +19.1bp  ◦ BASE  ██░░
+  Crypto: disintermediation of digital payments   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.60 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from $41 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.95  →  Gap +0.95  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 net revenues +4.3%; Q4 TPV +8.5%, active accounts +1.1%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 7.6x FY26E vs a 36.6x 10-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: Q4 2025 net revenue growth, FX-neutral as stated (Q4 2025 release: no Q1 2026 revenue guide) +3% vs a 15.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY25 free cash flow $5.56B, dividend $0.56 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+    +  Crypto: PayPal's own buy, hold and sell service (FY25 10-K)  (+0.20 × 10%  =  +0.020)
+    -  Crypto competition (FY25 10-K): virtual currencies among PayPal's competitors  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Total payment volume                 +8.5%    +22.0%  +13.5%  Merchants and consumers take volume e…
+  Active customer accounts             +1.1%     +8.0%   +6.9%  New accounts stall
+  Revenue growth                       +3.7%    +11.0%   +7.3%  Volume and take rate slow together
+  Transaction margin change          -54.0bp  -230.0bp  -176.0bp  Funding costs and losses outgrow revenue
+  Operating margin change            +19.1bp  -150.0bp  -169.1bp  Spending runs ahead of revenue
+  Crypto: disintermediation of digital payments    +2.0/4    +1.0/4  -1.0/4  Payments move to crypto rails that by…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$96  (model)  /  $27 (defined)
+  Bear probability (proxy model):  44.8%
+
+  KEY TRIGGER: total payment volume growth went from +8.4% (Q3 2025) to +8.5% (Q4 2025);
+  the bear case needs active accounts (+1.1% now) and revenues
+  (+3.7% now) to give way as well. Competition is the company's own named risk; the bear needs volume and
+  accounts to slow together, not one quarter's take rate.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.41  (FY2026E: GAAP EPS guided in words only ('Mid-single digit decline', Q4 2025 release): no field; FY25's $5.41 stands)
+  Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 2016 28.4x, 2017 26.7x, 2018 41.9x, 2019 39.7x, 2020 24.1x, 2021 50.9x, 2022 32.3x, 2023 13.1x, 2024 14.1x, 2025 10.6x, 2026 7.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $141/share
+  Current $41 vs Updated EPP $141:  -71%  ✓ BELOW panic floor — deep-value zone
+  Bear $27 vs Updated EPP $141:  -81%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Total payment volume                        24.0      +15.5   BASE floor (vs +8 now)
+  Active customer accounts                    10.0       +8.9   BASE floor (vs +1 now)
+  Revenue growth                              15.0      +11.3   BASE floor (vs +4 now)
+  Transaction margin change                 -190.0     -136.0   BASE floor (vs -54 now)
+  Operating margin change                    -40.0      -59.1   BASE floor (vs +19 now)
+  Crypto: disintermediation of digital payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.41 × (1+3.6%)² = $5.80
+  At 36x P/E (conservative):  $209/share
+  + Cumul. dividends (2yr):  +$1.15/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $209  (▲168 from $41)
+  Conservative total return:  +412% over 2yr  = +206%/yr
+
+  At 7.6x the multiple is already near its 36x median, so the conservative
+  case is a growth question: breakeven at 36x needs FY2028E EPS of $1.11,
+  i.e. -54.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $39.96  –  $79.74  (at 3th pct of range)
+  Annual dividend:      $0.56/share  (yield 1.4%)
+  Realized vol:         42% annualized (52-week, 250 daily returns)
+  Beta vs broad market: 1.38
+  1-sigma range (1yr):  $24  –  $58  ($41 ± 42%)
+  2-sigma range (1yr):  $7  –  $75
+  ────────────────────────────────────────────────────────────
+  Bear $27 requires:  ~0.8σ price move  (within normal vol range)
+  A digital payments platform with a 1.4 beta: the stock is +0% off its February
+  low while total payment volume growth went from +8.4% (Q3 2025) to +8.5% (Q4 2025).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.91  14.2x  $     27    44.8%     72.2%   -27.5pp  EPS -40.6%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE        6.03  36.6x  $    221    41.2%     20.7%   +20.5pp  EPS +5.6%/yr (Q4 growth (FXN) + margin + buyback); P/E at its 10-yr median
+  BULL        7.63  50.6x  $    386    11.8%      5.9%    +5.9pp  EPS +18.8%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.20  61.3x  $    687     2.2%      1.1%    +1.1pp  EPS +43.9%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $164  /  Market EV: $96  /  Current: $41
+  Conservative EV (2yr, ④): $209 + $1.15 divs = $210 total value
+  Downside (→ Bear $27): 34.2%   Upside (→ Bull $386): 840.8%   Ratio B 0.04x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $41 the market needs $54 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 1.95: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.04x     -71%    +0.95  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.01x     -71%    +0.95  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.07x     -71%    +0.73  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.04x     -71%    +0.95  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.05x     -71%    +0.85  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.04x     -71%    +1.25  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.04x     -74%    +0.95  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.04x     -71%    +0.95  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2026 results (the release date was not yet public) — the next read on TPV (+8.5% now) and active accounts (+1.1% now)
+  (2) Transaction margin — -54.0bp in Q4 2025: the funding mix and losses against the take rate
+  (3) The FY26 guide — GAAP EPS in words only ('Mid-single digit decline', Q4 2025 release); a numeric guide resets the anchor
+  (4) Free cash flow — FY25 $5.56B: operating cash flow less purchases of property and equipment
+  (5) Capital return at 8x — a dividend of $0.56 a year ($0.14 a quarter, initiated with the Q3 2025 results); share repurchases as each release reports them: management's own read of the multiple
+  ◉ BUY  |  EPP floor $141  |  ADD below ~$188  |  TRIM above $386
+════════════════════════════════════════════════════════════════════════
+

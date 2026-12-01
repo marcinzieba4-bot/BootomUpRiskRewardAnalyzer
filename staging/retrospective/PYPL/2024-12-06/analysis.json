@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PYPL",
+ "company": "PayPal Holdings, Inc.",
+ "as_of": "2024-12-06",
+ "price_date": "2024-12-06",
+ "price": 89.88,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); digital payments signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY23 filing (PY57): PayPal 'is a leading technology platform that enables digital payments and simplifies commerce experiences on behalf of merchants and consumers worldwide.' Risk factor: 'We face substantial and increasingly intense competition worldwide in the global payments industry' The kind is DURABLE: no PayPal filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a digital payments platform (ECOMMERCE's online shift is the volume PayPal processes, not a substitute for it); no PayPal 10-K names electric vehicles (FY23 10-K read; EV text only); the FY23 10-K names cloud computing only among its own suppliers ('(including data center and cloud computing providers)'; text only); the FY23 10-K's own AI words: 'artificial intelligence and machine learning;' (GENAI's scope names no payments business; text only); no PayPal 10-K names GLP-1 drugs (FY23 10-K read; GLP1 text only); CRYPTO is live (from 2020-10-21) and its scope names payments networks and remittance ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): the 10-K's words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for PayPal",
+  "theme_watch": [
+   {
+    "theme": "CRYPTO",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: PayPal's own FY23 10-K names among its competitors 'virtual currencies (such as cryptocurrencies and stablecoins) and distributed ledger technologies,' It names a crypto service of its own: 'We allow our customers in certain markets to buy, hold, sell, convert, receive, and send certain cryptocurrencies' The stock trades at 22.8x FY24E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing crypto disintermediation of PayPal specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY23 filing (PY57): PayPal 'is a leading technology platform that enables digital payments and simplifies commerce experiences on behalf of merchants and consumers worldwide.' Risk factor: 'We face substantial and increasingly intense competition worldwide in the global payments industry' The kind is DURABLE: no PayPal filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names a digital payments platform (ECOMMERCE's online shift is the volume PayPal processes, not a substitute for it); no PayPal 10-K names electric vehicles (FY23 10-K read; EV text only); the FY23 10-K names cloud computing only among its own suppliers ('(including data center and cloud computing providers)'; text only); the FY23 10-K's own AI words: 'artificial intelligence and machine learning;' (GENAI's scope names no payments business; text only); no PayPal 10-K names GLP-1 drugs (FY23 10-K read; GLP1 text only); CRYPTO is live (from 2020-10-21) and its scope names payments networks and remittance ('crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): the 10-K's words put it on the watch list, company-acknowledged, with no dated evidence that the market prices it for PayPal. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.35x; -18% to EPP floor; model-vs-market gap +0.72; conservative 2yr +94%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.35,
+  "ratio_b_fmt": "0.35x",
+  "epp": 110.32,
+  "epp_gap_pct": -18.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.9,
+  "sca": 0.145,
+  "adj_composite": 2.245,
+  "market_composite": 1.53,
+  "adj_gap": 0.72,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 94.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.39,
+    "pe": 16.5,
+    "price": 23,
+    "desc": "EPS -40.6%/yr (worst year FY15-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.54,
+    "pe": 40.2,
+    "price": 183,
+    "desc": "EPS +7.3%/yr (Q3 growth (FXN) + margin + buyback); P/E at its 9.4-yr median"
+   },
+   "BULL": {
+    "eps": 5.52,
+    "pe": 51.1,
+    "price": 282,
+    "desc": "EPS +18.3%/yr (FY15-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.16,
+    "pe": 65.4,
+    "price": 534,
+    "desc": "EPS +43.9%/yr (best 2-yr run FY15-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.35,
+   "epp_gap_pct": -18.5,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 94.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -18.5,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 94.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.51,
+   "epp_gap_pct": -18.5,
+   "adj_gap": 0.48,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 94.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -18.5,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 94.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.37,
+   "epp_gap_pct": -18.5,
+   "adj_gap": 0.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 94.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.35,
+   "epp_gap_pct": -18.5,
+   "adj_gap": 1.01,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 94.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.35,
+   "epp_gap_pct": -26.4,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 94.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.35,
+   "epp_gap_pct": -18.5,
+   "adj_gap": 0.79,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 94.5,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "PYPL (retrospective, 2024-12-06) ◉ BUY — Ratio B 0.35x (74.4% downside to Bear $23 / +213.8% upside to Bull $282) | Adj composite 2.25 vs market 1.53: gap +0.72 [UNDERVALUED] | -19% above the EPP floor $110 (28x FY24E $3.94) | Conservative 2-yr case: +94.5% total (+47.2%/yr) | At 22.8x FY24E the 15% hurdle price $119 sits at or below the BASE case; total payment volume +9.0% and active accounts +0.9% in Q3 2024, forward revenues +6% (Q3 2024 net revenue growth, FX-neutral as stated (Q3 2024 release: its Q4 2024 revenue guide is in words ('Revenue | Low single-digit growthReflects impact of price-to-value strategy and prioritization of profitable growth'))); crypto is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "PY57",
+   "published": "2024-02-08",
+   "filed": "2024-02-07 19:35 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Form 10-K for fiscal 2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391724000024/pypl-20231231.htm"
+  },
+  {
+   "id": "PY43",
+   "published": "2024-02-08",
+   "filed": "2024-02-07 16:14 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Q4 2023 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391724000022/q423paypalearningsreleas.htm"
+  },
+  {
+   "id": "PY44",
+   "published": "2024-04-30",
+   "filed": "2024-04-30 07:30 ET (before the open)",
+   "title": "PayPal Holdings, Inc. Q1 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000119312524123690/d831310dex991.htm"
+  },
+  {
+   "id": "PY45",
+   "published": "2024-07-30",
+   "filed": "2024-07-30 07:01 ET (before the open)",
+   "title": "PayPal Holdings, Inc. Q2 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391724000096/pypl2q-24earningsrelease.htm"
+  },
+  {
+   "id": "PY46",
+   "published": "2024-10-29",
+   "filed": "2024-10-29 07:00 ET (before the open)",
+   "title": "PayPal Holdings, Inc. Q3 2024 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391724000108/pypl3q-24earningsrelease.htm"
+  },
+  {
+   "id": "PY2",
+   "published": "2016-02-12",
+   "filed": "2016-02-11 16:44 ET (after the close)",
+   "title": "PayPal Holdings, Inc. Form 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1633917/000163391716000113/pypl201510-k.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-12-06",
+   "title": "Yahoo Finance daily prices, PayPal Holdings, Inc. common stock (NASDAQ: PYPL) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PYPL/history",
+   "supports": "close $89.88 as traded on AS_OF, the 52-week range, realized vol, beta, the 9.4-yr P/E distribution from the listing (2015-07-20; the when-issued days before it not read)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

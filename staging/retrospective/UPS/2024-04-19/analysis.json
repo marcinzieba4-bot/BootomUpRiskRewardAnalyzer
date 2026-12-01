@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "UPS",
+ "company": "United Parcel Service, Inc.",
+ "as_of": "2024-04-19",
+ "price_date": "2024-04-19",
+ "price": 142.77,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); package delivery signals with UPS's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'United Parcel Service, Inc. (\"UPS\"), founded in 1907, is the world’s premier package delivery company and a leading provider of global supply chain management solutions.' 'Changes in general economic conditions, in the U.S. and internationally, may adversely affect us.' 'Our operations are subject to national and international economic factors, as well as the local economic environments in which we operate.' (the FY2023 10-K's own words: its risk factor on economic conditions no longer names cyclicality and no sentence of the 10-K uses the word cyclical, so DURABLE, the OKE and MMM rule); no disruption theme in the registry is live for a package delivery company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names package delivery), so the watch list is empty; the FY2023 10-K reads e-commerce as a source of its own package volume, not as a business it displaces: 'These services are driven by the continued growth of e-commerce that has increased our customers' need for efficient and reliable returns, and are designed to promote efficiency and a friction-free consumer experience.'; its competition paragraph names 'large transportation and e-commerce companies that continue to make significant investments in their own logistics capabilities' among its competitors, read as delivery competition, not the retail distribution ECOMMERCE's scope names (text only); EV is out of scope (the 10-K names no electric vehicles); CRYPTO is out of scope (the 10-K names no crypto) (text only); GENAI is out of scope (the 10-K's AI words: 'In addition, the rapid evolution and increased adoption of artificial intelligence technologies may intensify our cybersecurity risks.'); GLP1 is out of scope (the 10-K names no GLP-1 drug) (text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'United Parcel Service, Inc. (\"UPS\"), founded in 1907, is the world’s premier package delivery company and a leading provider of global supply chain management solutions.' 'Changes in general economic conditions, in the U.S. and internationally, may adversely affect us.' 'Our operations are subject to national and international economic factors, as well as the local economic environments in which we operate.' (the FY2023 10-K's own words: its risk factor on economic conditions no longer names cyclicality and no sentence of the 10-K uses the word cyclical, so DURABLE, the OKE and MMM rule); no disruption theme in the registry is live for a package delivery company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names package delivery), so the watch list is empty; the FY2023 10-K reads e-commerce as a source of its own package volume, not as a business it displaces: 'These services are driven by the continued growth of e-commerce that has increased our customers' need for efficient and reliable returns, and are designed to promote efficiency and a friction-free consumer experience.'; its competition paragraph names 'large transportation and e-commerce companies that continue to make significant investments in their own logistics capabilities' among its competitors, read as delivery competition, not the retail distribution ECOMMERCE's scope names (text only); EV is out of scope (the 10-K names no electric vehicles); CRYPTO is out of scope (the 10-K names no crypto) (text only); GENAI is out of scope (the 10-K's AI words: 'In addition, the rapid evolution and increased adoption of artificial intelligence technologies may intensify our cybersecurity risks.'); GLP1 is out of scope (the 10-K names no GLP-1 drug) (text only). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.78x; +8% to EPP floor; model-vs-market gap -1.11; conservative 2yr +14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.78,
+  "ratio_b_fmt": "1.78x",
+  "epp": 131.7,
+  "epp_gap_pct": 8.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.5,
+  "sca": 0.143,
+  "adj_composite": 1.643,
+  "market_composite": 2.75,
+  "adj_gap": -1.11,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 14.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.04,
+    "pe": 13.5,
+    "price": 55,
+    "desc": "EPS -32.1%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.43,
+    "pe": 17.5,
+    "price": 148,
+    "desc": "EPS -2.0%/yr (FY24 revenue guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 10.06,
+    "pe": 19.1,
+    "price": 192,
+    "desc": "EPS +7.1%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.14,
+    "pe": 20.6,
+    "price": 291,
+    "desc": "EPS +26.9%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.78,
+   "epp_gap_pct": 8.4,
+   "adj_gap": -1.11,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.27,
+   "epp_gap_pct": 8.4,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.73,
+   "epp_gap_pct": 8.4,
+   "adj_gap": -1.41,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.57,
+   "epp_gap_pct": 8.4,
+   "adj_gap": -1.01,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.08,
+   "epp_gap_pct": 8.4,
+   "adj_gap": -1.24,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.78,
+   "epp_gap_pct": 8.4,
+   "adj_gap": -0.81,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.78,
+   "epp_gap_pct": -9.7,
+   "adj_gap": -0.91,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.78,
+   "epp_gap_pct": 8.4,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "UPS (retrospective, 2024-04-19) ✕ AVOID — Ratio B 1.78x (61.5% downside to Bear $55 / +34.5% upside to Bull $192) | Adj composite 1.64 vs market 2.75: gap -1.11 [OVERVALUED] | +8% above the EPP floor $132 (15x FY24E $8.78) | Conservative 2-yr case: +14.0% total (+7.0%/yr) | At 16.3x FY24E the 15% hurdle price $189 sits between the BASE and BULL cases; U.S. domestic volume -7.4% and International Package operating profit -17.6% in Q4 2023, forward revenues +1.1-3.9% (FY24 revenue guide (Q4 2023 release)); no theme in the registry is live for a package delivery company on this date (OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO, GENAI, GLP1 are scoped to other businesses; e-commerce is a source of UPS's volume).",
+ "sources": [
+  {
+   "id": "UP104",
+   "published": "2024-02-21",
+   "filed": "accepted 2024-02-20 16:18 ET, after the close: counts from 2024-02-21",
+   "title": "UPS FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072724000008/0001090727-24-000008.txt",
+   "supports": "history vintage FY2023 (the statements: 2021-2023 revenue, GAAP EPS and diluted shares; Item 6 is reserved); the 'why'; the e-commerce, competition, electric vehicle and AI words"
+  },
+  {
+   "id": "UP103",
+   "published": "2024-01-30",
+   "filed": "accepted 2024-01-30 06:07 ET, before the open",
+   "title": "UPS Q4 2023 results (8-K exhibits 99.1 and 99.2, the press release of January 30, 2024 and its financial schedules)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072724000004/0001090727-24-000004.txt",
+   "supports": "Q4 2023: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the adjusted income data rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP99",
+   "published": "2023-02-21",
+   "filed": "accepted 2023-02-21 06:16 ET, before the open",
+   "title": "UPS FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072723000006/0001090727-23-000006.txt",
+   "supports": "history vintage FY2022 (the statements: 2020-2022 revenue, GAAP EPS and diluted shares; Item 6 is reserved); the 'why'; the e-commerce, competition, electric vehicle and AI words"
+  },
+  {
+   "id": "UP98",
+   "published": "2023-01-31",
+   "filed": "accepted 2023-01-31 06:10 ET, before the open",
+   "title": "UPS Q4 2022 results (8-K exhibits 99.1 and 99.2, the press release of January 31, 2023 and its financial schedules)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072723000003/0001090727-23-000003.txt",
+   "supports": "Q4 2022: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the adjusted income data rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP94",
+   "published": "2022-02-22",
+   "filed": "accepted 2022-02-22 06:14 ET, before the open",
+   "title": "UPS FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072722000007/0001090727-22-000007.txt",
+   "supports": "history vintage FY2021 (the statements: 2019-2021 revenue, GAAP EPS and diluted shares; Item 6 is reserved); the 'why'; the e-commerce, competition, electric vehicle and AI words"
+  },
+  {
+   "id": "UP93",
+   "published": "2022-02-01",
+   "filed": "accepted 2022-02-01 06:16 ET, before the open",
+   "title": "UPS Q4 2021 results (8-K exhibits 99.1 and 99.2, the press release of February 1, 2022 and its financial schedules)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072722000004/0001090727-22-000004.txt",
+   "supports": "Q4 2021: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the adjusted income data rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP88",
+   "published": "2021-02-23",
+   "filed": "accepted 2021-02-22 17:27 ET, after the close: counts from 2021-02-23",
+   "title": "UPS FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072721000013/0001090727-21-000013.txt",
+   "supports": "history vintage FY2020 (Item 6: 2016-2020 revenue, diluted shares, GAAP EPS); the 'why'; the e-commerce, competition and electric vehicle words"
+  },
+  {
+   "id": "UP87",
+   "published": "2021-02-02",
+   "filed": "accepted 2021-02-02 06:14 ET, before the open",
+   "title": "UPS Q4 2020 results (8-K exhibits 99.1 and 99.2, the press release of February 2, 2021 and its financial schedules)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072721000010/0001090727-21-000010.txt",
+   "supports": "Q4 2020: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP83",
+   "published": "2020-02-21",
+   "filed": "accepted 2020-02-20 17:05 ET, after the close: counts from 2020-02-21",
+   "title": "UPS FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072720000005/0001090727-20-000005.txt",
+   "supports": "history vintage FY2019 (Item 6: 2015-2019 revenue, diluted shares, GAAP EPS); the 'why'; the e-commerce, competition and electric vehicle words"
+  },
+  {
+   "id": "UP82",
+   "published": "2020-01-30",
+   "filed": "accepted 2020-01-30 07:35 ET, before the open",
+   "title": "UPS Q4 2019 results (8-K exhibits 99.1 and 99.2, the press release of January 30, 2020 and its financial schedules)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072720000003/0001090727-20-000003.txt",
+   "supports": "Q4 2019: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP78",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 17:02 ET, after the close: counts from 2019-02-22",
+   "title": "UPS FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072719000006/0001090727-19-000006.txt",
+   "supports": "history vintage FY2018 (Item 6: 2014-2018 revenue, diluted shares, GAAP EPS); the 'why'; the e-commerce, competition and electric vehicle words"
+  },
+  {
+   "id": "UP77",
+   "published": "2019-01-31",
+   "filed": "accepted 2019-01-31 07:29 ET, before the open",
+   "title": "UPS Q4 2018 results (8-K exhibits 99.1 and 99.2, the press release of January 31, 2019 and its financial schedules)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072719000003/0001090727-19-000003.txt",
+   "supports": "Q4 2018: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP63",
+   "published": "2017-01-31",
+   "filed": "accepted 2017-01-31 07:53 ET, before the open",
+   "title": "UPS Q4 2016 results (8-K exhibit 99.1, the press release of January 31, 2017)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072717000005/0001090727-17-000005.txt",
+   "supports": "Q4 2016: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP58",
+   "published": "2016-02-02",
+   "filed": "accepted 2016-02-02 08:08 ET, before the open",
+   "title": "UPS Q4 2015 results (8-K exhibit 99.1, the press release of February 2, 2016)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072716000048/0001090727-16-000048.txt",
+   "supports": "Q4 2015: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP53",
+   "published": "2015-02-03",
+   "filed": "accepted 2015-02-03 08:02 ET, before the open",
+   "title": "UPS Q4 2014 results (8-K exhibit 99.1, the press release of February 3, 2015)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072715000005/0001090727-15-000005.txt",
+   "supports": "Q4 2014: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the 'As adjusted income data' rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP102",
+   "published": "2023-10-26",
+   "filed": "accepted 2023-10-26 06:03 ET, before the open",
+   "title": "UPS Q3 2023 results (8-K exhibits 99.1 and 99.2, the press release of October 26, 2023 and its financial schedules)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000109072723000050/0001090727-23-000050.txt",
+   "supports": "Q3 2023: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares (the adjusted income data rows where the quarter's table prints them)"
+  },
+  {
+   "id": "UP12",
+   "published": "2007-07-27",
+   "filed": "accepted 2007-07-26 17:46 ET, after the close: counts from 2007-07-27",
+   "title": "UPS Q2 2007 results (8-K exhibit 99.1, the press release of July 24, 2007)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1090727/000095014407006888/0000950144-07-006888.txt",
+   "supports": "Q2 2007: revenue, U.S. Domestic Package average daily volume, International Package operating profit, operating profit, income before income taxes, diluted EPS and diluted shares"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-04-19",
+   "title": "Yahoo Finance daily prices, United Parcel Service, Inc. class B common stock (NYSE: UPS) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/UPS/history",
+   "supports": "close $142.77 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2014-04-21 (the class B listing day or later)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}

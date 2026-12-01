@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MMM",
+ "as_of": "2009-09-25",
+ "computed": "2026-11-30",
+ "data_source": "Yahoo Finance daily closes + dividends (MMM, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2010-03-25",
+   "price": 80.93,
+   "dividends": 1.03,
+   "total_return_pct": 11.1,
+   "benchmark_total_return_pct": 12.7,
+   "excess_pct": -1.6,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2010-09-24",
+   "price": 86.96,
+   "dividends": 2.08,
+   "total_return_pct": 20.7,
+   "benchmark_total_return_pct": 12.0,
+   "excess_pct": 8.6,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2011-09-23",
+   "price": 73.99,
+   "dividends": 4.26,
+   "total_return_pct": 6.0,
+   "benchmark_total_return_pct": 13.2,
+   "excess_pct": -7.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2012-09-25",
+   "price": 92.83,
+   "dividends": 6.58,
+   "total_return_pct": 34.7,
+   "benchmark_total_return_pct": 45.2,
+   "excess_pct": -10.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2011-07-07",
+   "price": 97.97
+  },
+  "low": {
+   "date": "2009-10-02",
+   "price": 71.93
+  },
+  "max_drawdown_pct": -25.6,
+  "return_to_avg_price_m12_m24_pct": 20.3
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 3,
+   "why": "3M: diversified industrial; PFAS litigation is a long-tail liability",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AXP  ·  American Express Company  ·  $301.70  ·  RETROSPECTIVE as of 2026-11-20
+  Signal: ✕ AVOID   Ratio B: 1.91x   Adj gap: +0.12  [FAIRLY VALUED]
+  Point-in-time: 17 sources, latest published 2026-11-20; latest print Q3 2026 (Oct 23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenue, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2026E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Discount revenue              $ 41.14  $41.14  $48.19    +0.00    +7.05
+    +6.3% revenue in FY25
+  Net card fees                 $ 10.99  $10.99  $12.88    +0.00    +1.89
+    +18.3% revenue in FY25
+  Other revenues net of intere  $ 27.32  $27.32  $32.00    +0.00    +4.68
+    +11.3% revenue in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 79.45  $79.45  $93.07    +0.00   +13.62
+  FY2026E = FY25 $72.229B × (1 + 10.0%: the FY2026E revenue growth guide, as reported, a point (AXP121), YoY, applied to the year); split pro rata to FY25 revenues by component (discount revenue, net card fees, the rest of total revenues net of interest expense; FY25 growth)
+  Q3 2026 (Oct 23): revenues net of interest expense $20.062B +8.9% YoY (+2.2% QoQ); card billed business $454.0B +7.8%;
+  provisions 4.91% of revenues (-207.5bp); expenses +9.3%; pre-tax margin 22.58% (+182.6bp); EPS $5.42 vs $4.14
+  Revenue: revenues net of interest expense $20,062M vs $18,426M a year earlier, $19,637M the quarter before (the release's five-quarter statement of income); billed business $454.0B vs $421.0B; provisions for credit losses $985M vs $1,287M (4.91% of revenues); diluted EPS (no discontinued operations) $5.42 vs $4.14, GAAP; diluted shares 674M; expenses $14,546M vs $13,314M; the quarter carries the GBTG gain net of a restructuring charge, GAAP as published (the quarter's EPS is display only): 'Adjusted net income was $3.2 billion, or $4.68 per share, which excludes the $982 million pre-tax gain ($751 million after-tax) from the previously-announced sale of the company's equity interest in Global Business Travel Group, Inc. (GBTG), net of the portion of the gain used to fund restructuring related to efficiency initiatives.'
+  Q4 2026: FY2026 revenue growth 10% (as stated: no basis named, read as reported, a point (the WM 'approximately' rule)): 'we are raising our full-year revenue growth guidance to 10 percent' (AXP121), method r2's fiscal-year revenue input; no margin guide in numbers (billed business growth and write-off rates are components); FY2026E $17.60-17.90 EPS range midpoint, excluding the GBTG gain net of a restructuring charge, as the release gives it beside the GAAP range (AXP122)
+
+  FY2026E EPS check:  $79.450B × 19.1% pre-tax × (1−21.5%) ÷ 0.674B  =  $17.68  (FY2026E $17.60-17.90 EPS range midpoint, excluding the GBTG gain net of a restructuring charge, as the release gives it beside the GAAP range (AXP122))
+  FY2028E BEAR check: $79.450B × 19.1% ÷ 0.630B  =  $18.92  (scenario $3.75)
+  FY2028E BULL check: $93.070B × 19.5% ÷ 0.630B  =  $22.63  (scenario $22.80)
+  Every 1pp of pre-tax margin ≈ $0.926 EPS ≈ $14.81/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth (net of interest)      -18.0%    ≥-5.0%     ≥9.0%    ≥13.0%     +8.9%  ◦ BASE  ██░░
+  Card billed business growth           -12.0%     ≥0.0%    ≥13.0%    ≥18.0%     +7.8%  ◦ BASE  ██░░
+  Provisions / revenue change         +910.0bp  ≤430.0bp  ≤-50.0bp  ≤-290.0bp  -207.5bp  ▲ BULL  ███░
+  Expense growth less revenue          +14.0pp    ≤7.0pp    ≤1.0pp  ≤-10.0pp    +0.4pp  ▲ BULL  ███░
+  Pre-tax margin change               -1910.0bp  ≥-940.0bp   ≥30.0bp  ≥860.0bp  +182.6bp  ▲ BULL  ███░
+  Crypto: disintermediation of card payments    +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   2.32 / 4.00  (back-solved from $301.70 + 15% hurdle)
+  SCA adjustment:    +0.09  ·  EPP-distance adj -0.10  →  Adj composite 2.44  →  Gap +0.12  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenues +9.5%, card billed business $1,669.8B (+7.7%); Q3 billed business +7.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.0x FY26E vs a 16.0x 10-yr median (60th percentile of its own range)  (-0.17 × 25%  =  -0.043)
+    +  Growth vs own history: FY2026E revenue growth guide, as reported, a point (AXP121) +10% vs a 9.4% 9-yr median  (+0.06 × 20%  =  +0.012)
+    +  Provisions for losses 4.9% of revenues in Q3 2026 (-208bp YoY), pre-tax margin 22.6%, dividend $3.80 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth (net of interest)       +8.9%    -18.0%  -26.9%  Discount revenue and lending income f…
+  Card billed business growth            +7.8%    -12.0%  -19.8%  Cardmembers spend less
+  Provisions / revenue change         -207.5bp  +910.0bp  +1117.5bp  Write-offs and reserves rise
+  Expense growth less revenue           +0.4pp   +14.0pp  +13.6pp  Expenses do not fall with revenue
+  Pre-tax margin change               +182.6bp  -1910.0bp  -2092.6bp  Expenses outrun revenue
+  Crypto: disintermediation of card payments    +2.0/4    +1.0/4  -1.0/4  Payments move to crypto rails that by…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$149.40  (model)  /  $49.88 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: revenue went from +10.0% (Q2 2026) to +8.9% YoY (Q3 2026), +2.2% on the quarter before;
+  the bear case needs card billed business (+7.8% YoY now) shrinking
+  and provisions (-208bp of revenue YoY) rising with it. Slower card spending shows up in billed business and discount revenue first;
+  the bear needs credit losses in the provisions as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $17.75  (FY2026E $17.60-17.90 EPS range midpoint, excluding the GBTG gain net of a restructuring charge, as the release gives it beside the GAAP range (AXP122))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2016 12.1x, 2017 12.8x, 2018 12.1x, 2019 11.4x, 2020 18.3x, 2021 11.4x, 2022 13.7x, 2023 12.6x, 2024 13.5x, 2025 15.0x, 2026 16.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $213.00/share
+  Current $301.70 vs Updated EPP $213.00:  +42%  ⚠ far above floor — large drawdown room
+  Bear $49.88 vs Updated EPP $213.00:  -77%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth (net of interest)              -5.0      -13.9   BASE floor (vs +9 now)
+  Card billed business growth                    0.0       -7.8   BASE floor (vs +8 now)
+  Provisions / revenue change                  430.0     +637.5   BASE floor (vs -208 now)
+  Expense growth less revenue                    7.0       +6.6   BASE floor (vs +0 now)
+  Pre-tax margin change                       -940.0    -1122.6   BASE floor (vs +183 now)
+  Crypto: disintermediation of card payments             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $17.75 × (1+11.3%)² = $22.00
+  At 16x P/E (conservative):  $352.03/share
+  + Cumul. dividends (2yr):  +$7.83/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $352.03  (▲50.33 from $301.70)
+  Conservative total return:  +19% over 2yr  = +10%/yr
+
+  At 17.0x the multiple is already near its 16x median, so the conservative
+  case is a growth question: breakeven at 16x needs FY2028E EPS of $18.37,
+  i.e. 1.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $290.97  –  $387.49  (at 11th pct of range)
+  Annual dividend:      $3.80/share  (yield 1.3%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.84
+  1-sigma range (1yr):  $223.56  –  $379.84  ($301.70 ± 26%)
+  2-sigma range (1yr):  $145.42  –  $457.98
+  ────────────────────────────────────────────────────────────
+  Bear $49.88 requires:  ~3.2σ price move  (unusual — requires fundamental break)
+  A card issuer whose earnings follow spending and credit: the stock is +3% off its March
+  low (52 weeks) while revenue went from +10.0% (Q2 2026) to +8.9% YoY (Q3 2026), +2.2% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.75   13.3x  $  49.88    10.2%     12.6%    -2.4pp  EPS -54.0%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE       22.80   16.0x  $ 364.80    35.5%     43.9%    -8.4pp  EPS +13.3%/yr (FY2026E revenue guide + margin + buyback); P/E at its 10-yr median
+  BULL       22.80   19.0x  $ 433.20    45.6%     36.6%    +9.1pp  EPS +13.3%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      46.38   23.4x  $1,085.29     8.6%      6.9%    +1.7pp  EPS +61.6%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $426.06  /  Market EV: $399.95  /  Current: $301.70
+  Conservative EV (2yr, ④): $352.03 + $7.83 divs = $359.86 total value
+  Downside (→ Bear $49.88): 83.5%   Upside (→ Bull $433.20): 43.6%   Ratio B 1.91x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $301.70 the market needs $399.00 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.32 against a model
+  read of 2.44: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.91x     +42%    +0.12  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.07x     +42%    +0.55  UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     4.01x     +42%    -0.27  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.73x     +42%    +0.18  FAIRLY VALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.14x     +42%    +0.06  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.91x     +42%    +0.42  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.91x     +13%    +0.22  MODESTLY UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.91x     +42%    +0.31  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2026 print (the quarter ends in December) — revenue against the FY2026E revenue growth guide, as reported, a point (AXP121): +10% YoY
+  (2) Card billed business — $454.0B in Q3 2026 (+7.8% YoY): discount revenue follows it
+  (3) The FY2026E revenue growth guide of 10% (AXP121): the spending and lending volumes in each release show whether it holds
+  (4) Credit — provisions for losses 4.9% of revenues in Q3 2026 (-208bp YoY): the cost of the lending book
+  (5) Capital at 17x — dividend $0.95 a quarter: 'The dividend was raised to $0.95 per common share, from $0.82, payable on May 8, 2026, to shareholders of record on April 3, 2026.' (8-K of 2026-03-02, the first filing that states it as declared; the Q4 2025 release's plan is an intention)
+  ✕ AVOID  |  EPP floor $213.00  |  ADD below ~$310.08  |  TRIM above $433.20
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,294 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WFC",
+ "company": "Wells Fargo & Company",
+ "as_of": "2018-10-12",
+ "price_date": "2018-10-12",
+ "price": 52.11,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with Wells Fargo's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Wells Fargo & Company is a diversified financial services company.' 'The financial services industry is highly competitive.' (FY2017 10-K, Item 1) 'our financial results have been, and will continue to be, materially affected by general economic conditions' (FY2017 annual report, risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the words are used in the forward-looking factors ('business and economic cyclicality'), of a capital rule ('countercyclical buffer') and of a loan category ('Cyclical retailers') (the JPM, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services, CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': its words on e-commerce are of competition for banking products ('Continued technological advances and the growth of e-commerce have made it possible for non-depository institutions to offer products and services that traditionally were banking products', FY2017 10-K), not of physical retail, so it is out of scope, STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': no FY2017 10-K words name streaming or online video, so it is out of scope, ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining': Wells Fargo lends to oil and gas companies ('The oil and gas loan portfolio totaled $12.5 billion, or 1% of total outstanding loans at December 31, 2017', FY2017 annual report) and holds no reserves or refining of its own: a lender's exposure, which reaches the provision and nonaccrual signals as credit costs, so it is out of scope (the TRGP and OKE reading)), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Wells Fargo & Company is a diversified financial services company.' 'The financial services industry is highly competitive.' (FY2017 10-K, Item 1) 'our financial results have been, and will continue to be, materially affected by general economic conditions' (FY2017 annual report, risk factors); DURABLE, risk 2: the 10-K ties results to the economy and names competition, a cycle and a competitive field, and does not call its own business cyclical: the words are used in the forward-looking factors ('business and economic cyclicality'), of a capital rule ('countercyclical buffer') and of a loan category ('Cyclical retailers') (the JPM, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services, CLOUD, live from 2012-10-30, to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE, live from 2015-01-01, to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': its words on e-commerce are of competition for banking products ('Continued technological advances and the growth of e-commerce have made it possible for non-depository institutions to offer products and services that traditionally were banking products', FY2017 10-K), not of physical retail, so it is out of scope, STREAMING, live from 2015-08-04, to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': no FY2017 10-K words name streaming or online video, so it is out of scope, ENERGY_TRANSITION, live from 2015-12-12, to 'decarbonisation strands oil, gas and coal reserves and refining': Wells Fargo lends to oil and gas companies ('The oil and gas loan portfolio totaled $12.5 billion, or 1% of total outstanding loans at December 31, 2017', FY2017 annual report) and holds no reserves or refining of its own: a lender's exposure, which reaches the provision and nonaccrual signals as credit costs, so it is out of scope (the TRGP and OKE reading)), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.54x; +27% to EPP floor; model-vs-market gap +0.20; conservative 2yr +1%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.54,
+  "ratio_b_fmt": "0.54x",
+  "epp": 41.0,
+  "epp_gap_pct": 27.1,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.45,
+  "sca": 0.089,
+  "adj_composite": 2.539,
+  "market_composite": 2.34,
+  "adj_gap": 0.2,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 1.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.85,
+    "pe": 9.4,
+    "price": 36.19,
+    "desc": "EPS -3.2%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.79,
+    "pe": 12.4,
+    "price": 47.0,
+    "desc": "EPS -3.9%/yr (Q3 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.07,
+    "pe": 13.4,
+    "price": 81.34,
+    "desc": "EPS +21.7%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 12.94,
+    "pe": 14.5,
+    "price": 187.63,
+    "desc": "EPS +77.7%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 27.1,
+   "adj_gap": 0.2,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.3,
+   "epp_gap_pct": 27.1,
+   "adj_gap": 0.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.75,
+   "epp_gap_pct": 27.1,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.47,
+   "epp_gap_pct": 27.1,
+   "adj_gap": 0.24,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.63,
+   "epp_gap_pct": 27.1,
+   "adj_gap": 0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 27.1,
+   "adj_gap": 0.5,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": -2.2,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 27.1,
+   "adj_gap": 0.33,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 1.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "WFC (retrospective, 2018-10-12) ◉ BUY — Ratio B 0.54x (30.6% downside to Bear $36.19 / +56.1% upside to Bull $81.34) | Adj composite 2.54 vs market 2.34: gap +0.20 [FAIRLY VALUED] | +27% above the EPP floor $41.00 (10x FY18E $4.10) | Conservative 2-yr case: +1.2% total (+0.6%/yr) | At 12.7x FY18E the 15% hurdle price $68.92 sits between the BASE and BULL cases; revenue +0.4% YoY in Q3 2018, forward revenues +0.4% (Q3 2018 revenue growth (no Q4 2018 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "WFC79",
+   "published": "2018-03-01",
+   "filed": "accepted 2018-03-01 12:38 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2017 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297118000272/wfc-12312017xex13.htm",
+   "supports": "the six-year summary (2012-2017), the 2015-2017 consolidated statement of income and the quarterly financial data: the FY17 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC36",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-25 14:40 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2010 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095012311018541/f56816exv13.htm",
+   "supports": "the six-year summary (2005-2010), the 2008-2010 consolidated statement of income and the quarterly financial data: the FY10 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC42",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-28 13:52 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2011 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000119312512084528/d280360dex13.htm",
+   "supports": "the six-year summary (2006-2011), the 2009-2011 consolidated statement of income and the quarterly financial data: the FY11 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC48",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-27 11:07 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2012 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000119312513078820/d450230dex13.htm",
+   "supports": "the six-year summary (2007-2012), the 2010-2012 consolidated statement of income and the quarterly financial data: the FY12 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC54",
+   "published": "2014-02-26",
+   "filed": "accepted 2014-02-26 11:55 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2013 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297114000337/wfc10k_20131231-ex13.htm",
+   "supports": "the six-year summary (2008-2013), the 2011-2013 consolidated statement of income and the quarterly financial data: the FY13 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC60",
+   "published": "2015-02-25",
+   "filed": "accepted 2015-02-25 13:17 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2014 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297115000449/wfc-12312014xex13.htm",
+   "supports": "the six-year summary (2009-2014), the 2012-2014 consolidated statement of income and the quarterly financial data: the FY14 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC67",
+   "published": "2016-02-24",
+   "filed": "accepted 2016-02-24 12:12 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2015 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297116001045/wfc-12312015xex13.htm",
+   "supports": "the six-year summary (2010-2015), the 2013-2015 consolidated statement of income and the quarterly financial data: the FY15 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC72",
+   "published": "2017-03-01",
+   "filed": "accepted 2017-03-01 13:42 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2016 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297117000278/wfc-12312016xex13.htm",
+   "supports": "the six-year summary (2011-2016), the 2014-2016 consolidated statement of income and the quarterly financial data: the FY16 history vintage; Items 1, 1A and 5 and the annual report's risk factors"
+  },
+  {
+   "id": "WFC77",
+   "published": "2018-01-12",
+   "filed": "accepted 2018-01-12 08:00 ET (before the open)",
+   "title": "Wells Fargo Q4 2017 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297118000006/wfc4qer1-12x2018exx991.htm",
+   "supports": "Q4 2017 five-quarter statement of income, period-end loans, nonperforming assets, a capital ratio and diluted EPS; the full year's actuals"
+  },
+  {
+   "id": "WFC80",
+   "published": "2018-04-13",
+   "filed": "accepted 2018-04-13 08:00 ET (before the open)",
+   "title": "Wells Fargo Q1 2018 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297118000299/wfc1qer4-13x2018exx991.htm",
+   "supports": "Q1 2018 five-quarter statement of income, period-end loans, nonperforming assets, a capital ratio and diluted EPS"
+  },
+  {
+   "id": "WFC81",
+   "published": "2018-04-20",
+   "filed": "accepted 2018-04-20 10:20 ET (during market hours)",
+   "title": "Wells Fargo & Company 8-K (Items 2.02 and 8.01) of 2018-04-20: first quarter 2018 results revised for an additional legal accrual",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297118000305/wfc-04202018xform8k.htm",
+   "supports": "Q1 2018 diluted EPS revised to $0.96 from $1.12 (an additional $800 million legal accrual in noninterest expense, not tax deductible)"
+  },
+  {
+   "id": "WFC82",
+   "published": "2018-05-07",
+   "filed": "accepted 2018-05-04 16:02 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company Q1 2018 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297118000324/wfc-03312018x10q.htm",
+   "supports": "the first quarter 2018 statement of income with the additional $800 million legal accrual"
+  },
+  {
+   "id": "WFC83",
+   "published": "2018-07-13",
+   "filed": "accepted 2018-07-13 08:00 ET (before the open)",
+   "title": "Wells Fargo Q2 2018 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297118000365/wfc2qer7-13x2018exx991.htm",
+   "supports": "Q2 2018 five-quarter statement of income, period-end loans, nonperforming assets, a capital ratio and diluted EPS"
+  },
+  {
+   "id": "WFC85",
+   "published": "2018-10-12",
+   "filed": "accepted 2018-10-12 08:00 ET (before the open)",
+   "title": "Wells Fargo Q3 2018 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297118000434/wfc3qer10-12x2018exx991.htm",
+   "supports": "Q3 2018 five-quarter statement of income, period-end loans, nonperforming assets, a capital ratio and diluted EPS"
+  },
+  {
+   "id": "WFC84",
+   "published": "2018-08-06",
+   "filed": "accepted 2018-08-03 16:08 ET (after the close), so dated the next trading day",
+   "title": "Wells Fargo & Company Q2 2018 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000007297118000408/wfc-06302018x10q.htm",
+   "supports": "the quarterly common stock dividend increased to $0.43 a share on July 24, 2018, as approved by the Board"
+  },
+  {
+   "id": "WFC10",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-03-01 11:01 ET (during market hours)",
+   "title": "Wells Fargo & Company FY2006 10-K (annual report, exhibit 13, and Items 1, 1A and 5)",
+   "url": "https://www.sec.gov/Archives/edgar/data/72971/000095013407004518/f27602exv13.htm",
+   "supports": "the six-year summary (2001-2006), the five-year nonaccrual loans and other assets (2002-2006) and the 2004-2006 consolidated statement of income: the FY06 history vintage; the 2001-2006 rule-T changes it reports; Items 1, 1A and 5"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-10-12",
+   "title": "Yahoo Finance daily prices, WFC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WFC/history",
+   "supports": "close $52.11 as traded on AS_OF (the series on the post-2006-split basis), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2008-10-13"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-11-30"
+}
