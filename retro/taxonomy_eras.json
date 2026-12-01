@@ -3196,6 +3196,30 @@
     "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-23-000025; not read beyond the search result; no model of any ticker contains it (WMB 2014-2017)"
    },
    {
+    "term": "Trace Midstream",
+    "first_seen": "2022-05-02",
+    "approx": true,
+    "note": "a later Williams Haynesville gathering acquisition (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 10-Q 0000107263-22-000014; not read beyond the search result; no model of any ticker contains it (WMB 2018-2021)"
+   },
+   {
+    "term": "NorTex",
+    "first_seen": "2022-10-31",
+    "approx": true,
+    "note": "a later Williams gas storage and pipeline acquisition (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 10-Q 0000107263-22-000030; not read beyond the search result; no model of any ticker contains it (WMB 2018-2021)"
+   },
+   {
+    "term": "MountainWest",
+    "first_seen": "2023-02-21",
+    "approx": true,
+    "note": "a later Williams pipeline acquisition (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0000107263-23-000003; not read beyond the search result; no model of any ticker contains it (WMB 2018-2021)"
+   },
+   {
+    "term": "Socrates",
+    "first_seen": "2025-05-05",
+    "approx": true,
+    "note": "a later Williams power innovation project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 10-Q 0000107263-25-000102; not read beyond the search result; no model of any ticker contains it (WMB 2018-2021)"
+   },
+   {
     "term": "Patheon",
     "first_seen": "2017-05-15",
     "approx": true,
