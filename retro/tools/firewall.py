@@ -715,8 +715,9 @@ if TICKER == "MRNA":   # the gate's test (the CHTR and FANG encoding; retro/READ
     sign = -1 if probe and not g(probe[0], f0) else 1
     yr = lambda y: {"issuer": "PLANTED", "start": f"{y}-01-01", "end": f"{y}-12-31", "months": 12, "revenue_m": 0.01,
                     "net_income_m": 99.99, "eps_diluted": 99.99 * sign, "diluted_shares_m": 1.0, "eps_pro_forma": None}
-    years = {k: yr(k) for k in max((v for v in f0["history_vintages"] if v["published"] <= later), key=lambda v: v["published"])["periods"]
-             if k.isdigit()} | {str(a["fy"]): yr(a["fy"]) for a in f0["q4_actuals"] if a["published"] <= later}
+    vs = [v for v in f0["history_vintages"] if v["published"] <= later]
+    years = ({k: yr(k) for k in max(vs, key=lambda v: v["published"])["periods"] if k.isdigit()} if vs else {}) | \
+        {str(a["fy"]): yr(a["fy"]) for a in f0["q4_actuals"] if a["published"] <= later}
     f1["history_vintages"].append({"published": later, "source": "PLANTED", "kind": "10-K", "fy_label": "FY99",
                                    "periods": {**years, "2099": yr(2099)}})
     f1["q4_actuals"].append({"published": later, "source": "PLANTED", "fy": 2098, "period": yr(2098)})
@@ -726,7 +727,8 @@ if TICKER == "MRNA":   # the gate's test (the CHTR and FANG encoding; retro/READ
                            "symbol": "PLANTED", "quote": "PLANTED"})
     f1["no_dividend"].append({"published": later, "source": "PLANTED", "quote": "PLANTED"})
     before = build_mrna.weekly_dates("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat(), spx)
-    nxt = min([v["published"] for v in f0["history_vintages"] if v["published"] > later] + ["9999-12-31"])
+    # the control window ends at the next real 10-K vintage or Q4 release's year, either of which replaces the plant ("MRNA 2022-2026")
+    nxt = min([v["published"] for v in f0["history_vintages"] + f0["q4_actuals"] if v["published"] > later] + ["9999-12-31"])
     after = [d for d in build_mrna.weekly_dates(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat(), spx)
              if d < nxt]
     changed = [d for d in before if g(d, f0) != g(d, f1)]
