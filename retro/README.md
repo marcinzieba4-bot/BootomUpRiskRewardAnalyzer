@@ -41571,6 +41571,205 @@ Judgement calls that could carry hindsight:
   words;
 - the parts of the filings listed as not read.
 
+### TMO 2018-2021: four 10-K vintages, the 2020 withdrawal and next-quarter organic guides in 8-Ks, COVID-19 revenue as published, CYCLICAL from the FY2019 10-K
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for TMO, 2018-2021. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` (0737891a, the TMO 2014-2017 merge), as the coordinating session named it; nothing else was
+merged in. AMGN, SYK and WMB were being built by other sessions at the same time. Built in a new session without opening the 2008-2017
+outcomes or findings (`staging/retrospective/TMO/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); any TMO profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis and was not opened.
+
+```bash
+python3 retro/tools/edgar.py fetch 97745 <dir> --from 2017-12-19 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/tmo/gen_tmo_1821.py --filings <dir> --facts-in <2008-2017 sheet>   # appends; every earlier fact asserted
+python3 -I retro/tools/verbatim.py <dir>/checklist_tmo_1821.json                               # 278/278
+python3 retro/build_tmo.py --weekly 2008-01-01 2017-12-31                                       # the 523 earlier models, byte-identical
+python3 retro/build_tmo.py --weekly 2018-01-01 2021-12-31                                       # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/TMO/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/tmo/controls_tmo.py --from 2017-12-19 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/tmo/sens_tmo_1821.py <scratch>
+for c in <the cutoffs below>; do python3 retro/tools/firewall.py $c TMO; done
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served the submissions index and every filing document to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used), and `efts.sec.gov`
+answered the same client for the one anachronism term. (`retro_tool run` was driven from one Python process with the staging index
+rebuilt once at the end rather than after each date, the same checks and outputs: run date by date it rebuilds the whole index 209
+times.)
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K Item
+2.02, exhibit 99.1: the statements of income for the quarter and, in the Q4 releases, the year; the paragraph stating revenue growth
+with organic growth and its currency and acquisition components; the guidance paragraph and the "Use of Non-GAAP Financial Measures"
+section); Items 1, 1A, 5, 6, 7 and 8 of the FY2017-FY2020 10-Ks; the seven 8-Ks that state an expected growth figure (Item 2.02 of
+2020-04-06, 2020-07-06 and 2021-01-11; Item 7.01 of 2020-05-13, 2020-09-10, 2020-12-01 and 2021-09-17); the Q1 10-Qs of 2018-2021 for
+the dividend rows. Every other 8-K of 2017-12-19 to 2021-12-31 was read by its items and exhibits: officers, directors and meetings
+(5.02, 5.03, 5.07), the notes' underwriting agreements, indentures, credit agreements and redemptions (1.01, 2.03, 8.01, and 7.01 of
+2021-12-15), the data center outage of 2019-06-28 (8.01: "The company does not expect any impact on its full year 2019 financial
+guidance.", words), the QIAGEN agreement, financing, amendment and termination (8.01 and 1.01 of 2020-03-03 to 2020-07-16, 8.01 of
+2020-08-04, 1.02 of 2020-08-13: a pending, then terminated deal, text only; its accretion is adjusted EPS), the repurchase update of
+2021-03-11 (7.01) and the PPD agreement and close (8.01 of 2021-04-15 and 2021-12-08: the accretion is adjusted EPS; PPD closed after the
+last print of the range, so it is in no figure a model reads). **Not read:** the 10-Qs beyond the dividend rows and their listing (the
+releases carry every figure the models use), the proxy statements, the QIAGEN offer documents, and the opening guides of 2018-2021 and
+the 2021 update of the Q1 2021 release, all given on the earnings calls ("The company will provide 2018 financial guidance on its
+earnings conference call this morning at 8:30 a.m. Eastern time.", the Q4 2017 release, and so for 2019, 2020 and 2021; "The company will
+provide updates on its 2021 financial guidance during its earnings conference call", the Q1 2021 release; never filed, so unused, the MU
+rule), as are the next-quarter estimates given on the Q1, Q2 and Q3 2020 calls (the later 8-Ks name them as "original"), and the webcasts
+and website material the releases point to. The source ids are `TF67`-`TF97`, each dated by EDGAR's acceptance time. Decided on
+2026-12-01, before any 2018-2021 model was built or any outcome of the batch computed:
+
+- **The company, its name and its listing:** Thermo Fisher Scientific Inc., NYSE: TMO on every date ("Thermo Fisher Scientific Inc.
+  (NYSE: TMO)", each release). Yahoo's series still has no split factor after 1996 (asserted by the generator and the builder), so its
+  close is the close as traded ($202.39 on 2018-01-05, $667.24 on 2021-12-31).
+- **Release timing.** Every earnings 8-K was accepted before the open (06:05-07:32 ET), so each week's date is the first trading day
+  after it; so were the guidance 8-Ks but that of 2020-12-01 (12:45 ET, during the session, keeping its day). The FY2017 10-K was
+  accepted before the open (2018-02-28 09:19 ET) and the FY2019 10-K during the session (15:33 ET), each keeping its day; the FY2018 and
+  FY2020 10-Ks were accepted after the close (16:15 and 17:36 ET) and count from 2019-02-28 and 2021-02-25. The Q1 10-Qs were accepted
+  during the session.
+- **Four history vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2017 10-K
+  (2018-02-28), the FY2018 10-K (2019-02-28), the FY2019 10-K (2020-02-26) and the FY2020 10-K (2021-02-25). The FY2017-FY2019 10-Ks' Item 6
+  gives five years of revenues, income and diluted EPS from continuing operations (no longer operating income, which comes from each
+  statement of income); the FY2020 10-K reserves it ("Item 6. Reserved"), so its three years come from the statement of income (the ACN
+  FY21, SPGI and WM encoding), the earlier years carried from the FY2019 10-K. From the FY2017 10-K every table prints whole millions, so
+  2013-2016 revenues and 2015-2016 diluted shares take the latest filing's rounded figures (FY15 401.9M to 402M, FY16 397.4M to 397M; as
+  published, the LLY FY2025 reading); no EPS is restated (asserted). From the Q1 2018 release the 2017 quarters are "restated for the
+  immaterial impacts of adopting new guidance on pension accounting" (operating income only; the FY2018 10-K's 2017 operating income
+  $2,960M against $2,968M), used as each release shows them.
+- **Each Q4 print precedes its 10-K by four weeks** (2018-01-31, 2019-01-30, 2020-01-30, 2021-02-01), so its twelve-month statement
+  extends the history until the 10-K (the rollover rule; 4, 4, 4 and 3 weekly dates), with the year's organic growth as the release
+  states it (5%, 8%, 6%, 25%); each 10-K repeats the release's EPS and revenues (asserted).
+- **EPS: GAAP diluted EPS from continuing operations, unchanged** (FY17 $5.60, FY18 $7.24, FY19 $9.17, FY20 $15.96; from FY2019 no
+  discontinued operations, so the statements print one EPS, asserted). The adjusted EPS still removes the recurring amortization of
+  acquisition-related intangible assets (the AVGO, PFE and V rule). **The one-off test** on each year's Item 6 items against its income
+  from continuing operations (the 2008-2009 encoding, charges and gains summed): FY2017's $298M of pre-tax charges (with the $204M
+  one-time tax reform provision the Q4 2017 release names, $502M) and FY2018's $91M are far under $2,228M and $2,938M; FY2019 lists "$334
+  million of pre-tax income from gains on sale of businesses, net of restructuring and other costs and $184 million of pre-tax losses on
+  the early extinguishment of debt" (the Anatomical Pathology sale, its gross gain "approximately $478 million"), a net $150M benefit
+  under its $3,696M by the mirror test, and kept on either item alone; the FY2020 10-K reserves Item 6, so FY2020's test runs on its
+  statement of income's "Restructuring and other costs (income), net" ($99M against $6,375M). Every year is kept. **The COVID-19 response
+  revenue is operating results, not a listed item** ("Sales of products that address COVID-19 testing and treatment totaled $6.63
+  billion in 2020", the FY2020 10-K; no filing lists it among one-off items or publishes a year without it), so FY2020 stands at GAAP
+  $15.96 (excluded as distorted, 30 classes move: below).
+- **Current-FY EPS: the last full year's GAAP EPS on every date** (unchanged): every EPS guide of the range is adjusted only ("Thermo
+  Fisher does not provide GAAP financial measures on a forward-looking basis ...", asserted per guide), quoted in the guide line (FY2018
+  $10.80-10.96 to $11.00-11.06, FY2019 $12.08-12.22 to $12.28-12.34, FY2020 the 8-K of 2020-12-01's $19.17, FY2021 $22.07 then $23.37,
+  points). So FY16's $5.10 stands on 2018-01-05 to 2018-01-26, FY17's $5.60 to 2019-01-25, FY18's $7.24 to 2020-01-24, FY19's $9.17 to
+  2021-01-29 and FY20's $15.96 from 2021-02-02.
+- **Forward revenue growth.** The fiscal-year revenue guide's stated growth, as in 2008-2017 (FY2018 "13 to 14%" to "15%"; FY2019 "3 to
+  5%" to "4 to 5%"; FY2021 the points "$35.90 billion; this would result in 11% revenue growth" and "$37.1 billion; ... 15%"), read as
+  stated; the weeks with no filed guide (the call-only opening guides) take the latest quarter's organic growth (the builder's rule:
+  Q4 2017's 8%, Q4 2018's 8%, Q4 2019's 5%, and in 2021 Q4 2020's 51% and Q1 2021's 53%, the COVID-19 response revenue in). **New:** in
+  2020 Thermo Fisher filed next-quarter organic growth figures, which are method r2's first BASE input until that quarter's print, ahead
+  of any fiscal-year figure (`q_rev_guide`; the MMM 2018-2021 `q_rev_guide_lc` encoding): Q1 2020 "1 to 2%" (8-K of 2020-04-06), Q2 2020
+  "between flat and negative 10%" (2020-05-13) then "approximately 10%" (2020-07-06), Q3 2020 24% (2020-09-10), Q4 2020 "13% to 27%"
+  (2020-09-10), 40% (2020-12-01) and "approximately 50%" (2021-01-11). An estimate for a quarter just ended (2020-04-06, 2020-07-06,
+  2021-01-11) is read as that quarter's guide until its print (the UPS pre-announcement rule; decided here); Q4's "13% to 27%" stands
+  after the Q3 print to 2020-11-27, the call's 29% being unfiled. The fiscal-year 2020 organic growth figures (13-16%, ~22%, ~25%) carry
+  no dollar range (`rev_growth` alone) and never reach BASE, as a quarter guide applies on every date after them (display only).
+- **The 2020 withdrawal.** "it is withdrawing 2020 annual guidance, which was provided on January 30, 2020" (the 8-K of 2020-04-06,
+  restated in the Q1 2020 release): the withdrawn guide was given on the call and never filed, so no field is voided; the builder now
+  voids a year's earlier guides at a withdrawal (`withdrawn`, the MMM rule) and quotes it in the guide and EPS lines.
+- **Organic growth as the release states it** (the signal, 0.20; `organic_stated` in every print): +8%, +7%, +8%, +10%, +8%, +7%, +5%,
+  +7%, +5%, +2%, +11%, +34%, +51%, +53%, +28%, +7%. A component the release does not name (acquisitions in Q3 2019, Q2 2020 and Q4 2020)
+  is 0 (display only). Q2 2019's GAAP margins carry the Anatomical Pathology gain (operating margin +827bp) and the 2020-2021 quarters the
+  COVID-19 response revenue, as published. Rule T and the thresholds are frozen (1997-2006, the 2008-2009 batch's); the engine is
+  unchanged.
+- **The dividend:** each new rate from the filing that first states it, the Q1 10-Q ($0.17 from 2018-05-04, $0.19 from 2019-05-03, $0.22
+  from 2020-05-01, $0.26 from 2021-05-07; the releases give only the percentage increase, "increased our dividend by 12 percent"),
+  annualized (the OKE rule).
+- **Net buyback:** method r2's CAGR of the diluted shares over the ten years, unchanged; the 2006-2007 merger shares have left the window,
+  so it is small: +1.0%/yr from the Q4 2017 print (2008's 434.7M to 2017's 398M), +0.5% and +0.2% on the next years' histories, then
+  -0.4%/yr from the Q4 2020 print (2011's 384.8M to 2020's 399M; the 2014 Life Technologies issue inside it).
+- **Themes.** EV (live 2020-01-01) and CRYPTO (2020-10-21) join the live themes: the builder now accepts them, and from each live date the
+  "why" adds the vintage's own reading (`ev_note`, `crypto_note`, text only): no Thermo Fisher 10-K of FY2017-FY2020 names electric
+  vehicles, batteries, combustion engines, cryptocurrency, blockchain or digital currency (asserted per 10-K). The other themes as
+  2014-2017 (`theme_note`): no 10-K names streaming, internet competition, climate change or oil and gas, its one "e-commerce" is its own
+  sales channel ("expansion of geographic sales reach and e-commerce platforms"), its petroleum a commodity it buys; the FY2020 10-K's one
+  "online" is colleagues' training ("online learning for all colleagues through Thermo Fisher University"). CLOUD: the FY2017-FY2019 10-Ks
+  name cloud only for a business Thermo Fisher acquired ("a North America-based provider of cloud-based platforms supporting scientific
+  data management", Core Informatics, 2017), a provider of cloud software, not the on-premise business CLOUD is scoped to; the FY2020 10-K
+  does not name it (`cloud_note`). So the watch list stays empty.
+- **The kind: CYCLICAL from the FY2019 10-K** (2020-02-26), whose new market risk factor says "Our growth could suffer if the markets into
+  which we sell our products and services decline, do not grow as anticipated or experience cyclicality. ... Certain of our businesses
+  operate in industries that may experience periodic, cyclical downturns." (the FY2020 10-K: "would suffer"): the 10-K calls certain of
+  its businesses' industries cyclical (the HON, UPS, CB and NEM rule; `kind` on each vintage, asserted; the word occurs in no earlier TMO
+  10-K). DURABLE on the FY2017-FY2018 vintages. The kind changes the class label only.
+- **Segments** (display only): the four of the FY2014 10-K, each vintage's from its MD&A overview table.
+- **Anachronism list:** The Binding Site (2022-11-04, the earliest date on the first page of EDGAR full-text search results under CIK
+  97745, approximate) joins `taxonomy_eras.json`; no model of any ticker contains it.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** with no warning.
+- **Regression:** the 523 2008-2017 models rebuild byte-identical with the new fact sheet and builder.
+- **Controls** (`controls_tmo.py`, in memory; each next-quarter organic range is raised by 5 points too): each print's revenues +10%
+  (every derived field re-derived, the organic growth kept as stated), each Q4 print's full-year EPS and revenue, each vintage's last-year
+  EPS and revenue, each guide's revenue growth range +5 points (the FY2022 dollar point +$0.5B) and its adjusted EPS range (text only)
+  +$0.10, each next-quarter organic range +5 points and each dividend rate +$0.05 a quarter: 57 controls, none changes a model dated
+  before its publication; 54 change the first weekly date on or after it, one (the 2020-09-10 8-K's Q4 range) from the Q3 2020 print, when
+  Q4 becomes the next quarter, and 2 are inert (the 8-K of 2021-09-17's FY2022 points: FY2022 is not the current year on any date of the
+  range).
+- **Leak scan:** 15 hits in 59,923 (model, later token) pairs, all benign: the Q4 print's "FY.. operating income on revenues, as
+  reported" on the dates before each 10-K, which the 10-K repeats. Positive control: the latest print's tokens in 209 of 209 models.
+  **Forward references:** 0 in 71 facts. **Self-text scan:** 0 misses in 509 tokens with five tokens allowed: "TF" (the source ids'
+  prefix), "ENERGY" (the registered theme name in `theme_note`), and FY2010-FY2012's income from continuing operations ($1,033.1M,
+  $1,019.6M, $1,258.4M) in the vintages' normalization note, carried unchanged from the 2010-2013 sheet, whose filings this batch did not
+  download. A scan of every model for a four-digit year after its as-of year (outside FY labels and accession numbers) finds none.
+- **Firewall** (run after the build and validation outputs were committed and pushed, before any outcome; this section was committed
+  after it): it passes at
+  all 33 cutoffs (every print, vintage, guidance 8-K and dividend date of the range, EV's 2020-01-01, CRYPTO's 2020-10-21 with the Q3 2020
+  print, and 2022-01-01: 527 to 732 dates each, the 2008-2017 models included), 0 files changed and no planted text. The TMO plants now
+  include planted EV and CRYPTO readings and kind on the vintage, and a later withdrawal and next-quarter organic range for every quarter
+  of every guided year; the in-memory controls above are the positive controls.
+
+Seen in the build (method behaviour, not tuned): the window holds the stock's own days of the ten years to each date on
+continuing-operations EPS, its median at 24.8-27.6x throughout, while the anchor stays the last full year's GAAP EPS and the price rises
+from $202 to $667:
+- **RICH 176, CHEAP 25, FAIR 8 of 209 dates;** legacy tier AVOID 175, BUY 25, WATCHLIST 9. 2018: RICH 52; 2019: RICH 52; 2020: RICH 50,
+  FAIR 3; 2021: CHEAP 25, RICH 22, FAIR 5. Robustness: the eight variants agree on 187 dates.
+- **FY16's $5.10 for FY2017** (2018-01-05 to 2018-01-26, 4 dates): 39.7-43.1x against a 24.8x median (100th percentile), RICH.
+- **FY17's $5.60 for FY2018** (2018-02-01 to 2019-01-25, 52 dates): 35.7-44.6x against 24.9-25.3x (95th-100th percentile); BASE +9.0% to
+  +16.0%/yr on the FY2018 guides of +13-15%; RICH on every date.
+- **FY18's $7.24 for FY2019** (2019-01-31 to 2020-01-24, 52 dates): 33.6-46.8x against 25.3-26.3x; BASE +4.5% to +8.5%/yr; RICH.
+- **FY19's $9.17 for FY2020** (2020-01-31 to 2021-01-29, 53 dates): 29.9-57.5x against 26.2-27.4x; BASE -4.8% to +50.2%/yr on the
+  quarter guides; FAIR 3 (2020-03-20 to 2020-04-03, the March 2020 fall, 77th-82nd percentile), RICH 50.
+- **FY20's $15.96 for FY2021** (2021-02-02 to 2021-12-31, 48 dates): 27.9-41.8x against 26.5-27.6x; BASE +50.6% and +52.6%/yr on Q4 2020's
+  and Q1 2021's organic growth (no filed guide), then +10.6% to +14.6%/yr on the FY2021 points; CHEAP 25 (2021-02-02 to 2021-07-23, at the
+  60th-95th percentile, on that BASE), FAIR 5, RICH 18.
+- BEAR is FY08-FY09's -11.6%/yr until FY2008 leaves with the Q4 2018 print, then the 0% cap (no down year in FY2009-FY2020); XBULL
+  +19.3%/yr, then FY17-FY19's +28.0%/yr from the Q4 2019 print and FY18-FY20's +48.5%/yr from the Q4 2020 print, BASE's own rate where
+  it is higher (the "at least BULL" floor: +40.2% to +52.6%/yr from 2020-12-04 to 2021-07-23).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_tmo_1821.py`; no outcome consulted):
+- **the adjusted EPS guides' midpoints as current-FY EPS:** 116 classes (RICH to CHEAP 109, FAIR to CHEAP 5, RICH to FAIR 2), 116
+  tiers, 2018-01-05 to the last date: the batch's largest encoding call (as in 2010-2017);
+- **FY2020 excluded as distorted by the COVID-19 response revenue** (the latest year, its days out of the window, FY19's $9.17 for
+  FY2021; the NKE FY2018 encoding): 30 classes (CHEAP to RICH 25, FAIR to RICH 5), 30 tiers, 2021-02-02 to 2021-08-27;
+- **the weeks with no filed guide at 0%** instead of the latest quarter's organic growth: 26 classes (CHEAP to FAIR 25, FAIR to RICH 1), 16
+  tiers: every CHEAP date of 2021 rests on Q4 2020's and Q1 2021's organic growth in BASE;
+- **a five-year P/E window:** 18 classes (RICH to FAIR 10, FAIR to CHEAP 7, RICH to CHEAP 1), 42 tiers;
+- **every data signal at its BEAR value:** 12 classes (FAIR to RICH 8, CHEAP to FAIR 4), no tier; **at its XBULL value:** 2 classes (RICH
+  to FAIR);
+- **the 2020 next-quarter organic guides unread**, **the estimates for a quarter just ended unread**, **the FY2020 organic growth figures
+  ahead of the quarter guides** and **no net buyback term:** no class, no tier (the 2020 dates sit at 30-57x against a 26-27x median).
+The RICH calls of 2018-2020 rest on GAAP EPS as the anchor (109 move to CHEAP on the adjusted guides) and survive every other tested
+encoding; the CHEAP calls of 2021 rest on FY2020's GAAP EPS with the COVID-19 revenue in and on the latest quarter's organic growth as
+BASE in the weeks before the first filed 2021 guide.
+
+Judgement calls that could carry hindsight:
+- GAAP EPS with every adjusted EPS guide read as no field, so the last full year's GAAP EPS anchors every date (the batch's largest call,
+  116 classes and tiers on the adjusted midpoints);
+- FY2020 kept at GAAP with the COVID-19 response revenue in as operating results (30 classes if excluded), a call made knowing how the
+  pandemic demand evolved;
+- the call-only opening guides unused, so the 2021 weeks before the Q2 2021 release take Q4 2020's and Q1 2021's 51-53% organic growth as
+  BASE (26 classes at 0%);
+- the 2020 next-quarter organic figures in filed 8-Ks read as method r2's next-quarter guide, an estimate for a quarter just ended as
+  its guide (no class either way), and the unfiled call figures unused;
+- CYCLICAL from the FY2019 10-K's new risk factor (label only);
+- the signals and their frozen 1997-2006 thresholds (12 and 2 classes at BEAR and XBULL), chosen by a builder who knows 2018-2021;
+- the ten-year window as written (18 classes on five years);
+- EV, CRYPTO, CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope on the 10-Ks' own words;
+- the parts of the filings listed as not read.
+
 ## AMGN (Amgen Inc.): the fifty-first ticker, in staging, 2008-2009
 
 The AMGN series is built apart from the other fifty and shares nothing with them but the machinery: its own fact sheet

@@ -1391,7 +1391,7 @@ touching either directory.
   2026 convertible notes text only; "mRESVIA", "mNEXSPIKE" and "mCOMBRIAX" join the anachronism list; CHEAP 132, RICH 110, FAIR 7 of 249
   dates; verbatim 342/342, forward references 0, self-text 0 misses, model controls 86/86, firewall 0 changes at every cutoff; built in a
   new session without opening any outcome (retro/README.md, "MRNA 2022-2026").
-  TMO (Thermo Fisher Scientific Inc., NYSE: TMO, CIK 97745), the fifty-second ticker, sits in `staging/retrospective/TMO` (2008-01-04 to 2017-12-29 so far),
+  TMO (Thermo Fisher Scientific Inc., NYSE: TMO, CIK 97745), the fifty-second ticker, sits in `staging/retrospective/TMO` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the registrant is Thermo Electron Corporation,
   renamed at its 2006-11-09 merger with Fisher Scientific, so its own filings carry the years before the merger and Fisher is in the
   figures from 2006-11-09 as published (pro forma unused but where a guide states its growth against pro forma 2006); NYSE: TMO and
@@ -1433,6 +1433,21 @@ touching either directory.
   is Thermo Fisher's own channel, petroleum a commodity it buys; text only), DURABLE; four segments from the FY2014 10-K (display);
   Olink joins the anachronism list; RICH 193, FAIR 15, CHEAP 1 of 209 dates; the adjusted EPS guides move 172 classes, no buyback term 48,
   the signals at XBULL 43; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "TMO 2014-2017").
+  From 2018 (a full-data batch, `gen_tmo_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): the
+  FY2017-FY2020 10-Ks are four more vintages (FY2020's Item 6 reserved, so three years from its statement of income, the rest carried;
+  whole millions from the FY2017 10-K, rounded figures replacing the exact ones); GAAP EPS from continuing operations every year (FY17
+  $5.60 with the $204M tax reform provision, FY18 $7.24, FY19 $9.17 with the Anatomical Pathology gain, FY20 $15.96 with the COVID-19
+  response revenue as operating results, as no filing lists it as a one-off), every year kept by the one-off test; every EPS guide still
+  adjusted only, so the last full year's GAAP EPS stands on every date; BASE the fiscal-year revenue guide's stated growth (points in
+  2021), the call-only opening guides of 2018-2021 unused (those weeks take the latest quarter's organic growth: 51% and 53% in early
+  2021), and new: the next-quarter organic growth figures of the 2020 8-Ks (Items 2.02 and 7.01) are method r2's first BASE input
+  (`q_rev_guide`, the MMM `q_rev_guide_lc` encoding), an estimate for a quarter just ended read as its guide; the 8-K of 2020-04-06
+  withdraws a guide never filed (`withdrawn`, text); dividends $0.17 to $0.26 a quarter from the Q1 10-Qs; EV and CRYPTO out of scope on
+  the 10-Ks' words (`ev_note`, `crypto_note`, text only), CLOUD on Core Informatics' cloud-based platforms (an acquired provider);
+  CYCLICAL from the FY2019 10-K's "Certain of our businesses operate in industries that may experience periodic, cyclical downturns."
+  (label only); The Binding Site joins the anachronism list; RICH 176, CHEAP 25 (2021-02-02 to 2021-07-23), FAIR 8 of 209 dates; the
+  adjusted EPS guides move 116 classes, FY2020 excluded 30, the no-guide weeks at 0% 26; built in a new session without opening the
+  2008-2017 outcomes or findings (retro/README.md, "TMO 2018-2021").
   AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the LLY machinery
   (`build_amgn.py`, `amgn_engine.py.tmpl`, `retro/generators/amgn/`); prices as traded (Yahoo's 1999 splits precede every window); EPS is
