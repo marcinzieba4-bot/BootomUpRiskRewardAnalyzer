@@ -58,6 +58,15 @@ that first states each ($0.17, $0.19, $0.22, $0.26); from EV's 2020-01-01 and CR
 of each (ev_note, crypto_note: out of scope); the kind follows each vintage (CYCLICAL from the FY2019 10-K's new market risk factor,
 "Certain of our businesses operate in industries that may experience periodic, cyclical downturns."; label only).
 
+From 2022 (retro/README.md, "TMO 2022-2026"): five more 10-K vintages (each reserves Item 6, so its three years come from the statement
+of income); PPD, The Binding Site, CorEvitas, Olink, Solventum's purification and filtration business and Clario in the figures as
+published; organic growth as each release states it (its organic growth table from Q1 2022), Core organic growth display only; the
+FY2023 and FY2024 guides are dollar revenue figures with no stated total growth (read as growth on the last full year) beside adjusted
+EPS only, the FY2023 ones with a Core organic growth figure (core_organic, display only); the 2022, 2025 and 2026 guides were given on
+the calls (unused), so the 2022 weeks keep the 8-K of 2021-09-17's FY2022 point and the 2025-2026 weeks take the latest quarter's
+organic growth; from GENAI's 2022-11-30 and GLP1's 2023-08-08 the 'why' adds the vintage's reading of each (ai_note, glp1_note: out of
+scope); the dividend rate from the Q1 10-Q that first states each ($0.30 to $0.47).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open (07:32-08:14 ET).
 
@@ -95,7 +104,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "source", "published", "release_time", "rele
               "organic_note", "note", "fy_actual"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quote", "rev_growth", "rev_guide_usd_b", "rev_basis", "eps_adj", "adj_note",
               "adj_only_quote",
-              "q_rev_guide", "withdrawn"}     # (TMO 2018-2021) the next quarter's organic growth (2020), a withdrawal
+              "q_rev_guide", "withdrawn",     # (TMO 2018-2021) the next quarter's organic growth (2020), a withdrawal
+              "core_organic"}                 # (TMO 2022-2026) a Core organic growth figure beside the dollar guide (display only)
 LATER_FACTORS = {}       # Yahoo's split factors after 1996: none (the 2001 spin-offs are booked as dividends)
 
 
@@ -304,9 +314,12 @@ def build(as_of, facts, raw, spx, engine, out):
         fy_rev_label = f"no {fy_now} revenue guide, {latest['quarter']} organic growth, applied to the year"
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
     margin_guided, fy_margin_base = False, h["prev_fy_op_margin"]
+    gc = next((g for g in reversed(guides) if "core_organic" in g), None)   # (TMO 2022-2026) display only
     if guides:
         bits = ([f"revenues {_usd(gr) or '(no dollar figure)'}, {pct_range(*gr['rev_growth'])} over "
                  f"{gr['rev_basis']}{' (the growth the release states)' if stated.startswith('as the release') else ''}"] if gr else ["no revenue guide in numbers"]) + \
+               ([f"Core organic growth {pct_range(*gc['core_organic'])} ({gc['doc']}; it also leaves out COVID-19 testing revenue: "
+                 f"display only)"] if gc else []) + \
                ([ga["adj_note"]] if ga else []) + ["no margin guide"] + \
                ([f"the {wd[-1]['doc']}: '{wd[-1]['withdrawn']}'"] if wd else []) + \
                ([f"the next quarter ({nq}): organic growth {pct_range(*gnq[1]['pct'])} ({gnq[0]['doc']})"] if gnq else [])
@@ -360,7 +373,10 @@ def build(as_of, facts, raw, spx, engine, out):
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI",
+                                        "GLP1"]), \
         (as_of, "a live theme needs its scope reading for TMO first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers life-science tools"
@@ -382,6 +398,10 @@ def build(as_of, facts, raw, spx, engine, out):
         why += f"; {h['ev_note']}"
     if len(live) > 6:
         why += f"; {h['crypto_note']}"
+    if len(live) > 7:   # (TMO 2022-2026) from GENAI's 2022-11-30 and GLP1's 2023-08-08: the vintage's reading of each
+        why += f"; {h['ai_note']}"
+    if len(live) > 8:
+        why += f"; {h['glp1_note']}"
     if len(h["groups"]) == 4:   # (TMO 2014-2017) four segments from the FY2014 10-K
         key_tail = ("Four segments, instruments sold on customers' capital budgets beside\n"
                     "  life-science reagents, diagnostics, consumables and services; the bear needs all to fall.")

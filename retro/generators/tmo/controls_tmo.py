@@ -12,7 +12,8 @@ adjusted EPS range (text only: no field) by $0.10, and (TMO 2010-2013) each divi
 states organic growth keeps it as stated. For 2010-2013: --from 2009-12-19 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31.
 For 2014-2017 (a guide in dollars with no stated growth is raised by $0.5B): --from 2013-12-19 --to 2017-12-31 --start 2014-01-01
 --end 2017-12-31. For 2018-2021 (each next-quarter organic growth range is raised by 5 points too): --from 2017-12-19 --to
-2021-12-31 --start 2018-01-01 --end 2021-12-31.
+2021-12-31 --start 2018-01-01 --end 2021-12-31. For 2022-2026 (each Core organic growth figure, display only, is raised by 5 points
+too): --from 2021-12-19 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27.
 """
 import argparse
 import contextlib
@@ -86,7 +87,7 @@ for i, v in enumerate(facts0["history_vintages"]):
 for i, g in enumerate(facts0["guides"]):
     if not inside(g):
         continue
-    for fld, step in (("rev_growth", 5), ("eps_adj", 0.10), ("rev_guide_usd_b", 0.5)):
+    for fld, step in (("rev_growth", 5), ("eps_adj", 0.10), ("rev_guide_usd_b", 0.5), ("core_organic", 5)):   # (2022-2026) core
         if fld in g and (fld != "rev_guide_usd_b" or "rev_growth" not in g):   # (TMO 2014-2017) a dollar range with no stated growth
             cs.append((f"FY{g['fy']} {fld} of {g['published']} ({g['doc']}), +{step:g}", g["published"],
                        lambda f, i=i, fld=fld, step=step: f["guides"][i].update({fld: [x + step for x in f["guides"][i][fld]]})))

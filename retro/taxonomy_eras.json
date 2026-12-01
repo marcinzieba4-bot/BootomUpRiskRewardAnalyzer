@@ -3194,6 +3194,12 @@
     "first_seen": "2022-11-04",
     "approx": true,
     "note": "the specialty diagnostics company Thermo Fisher acquired (TMO 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 97745, 24 hits): the 10-Q 0000097745-22-000057 filed 2022-11-04; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Clario",
+    "first_seen": "2025-10-29",
+    "approx": true,
+    "note": "the clinical trial endpoint data company Thermo Fisher agreed to acquire (TMO 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 97745, 12 hits): the 8-K 0000097745-25-000156 filed 2025-10-29; read as a filing of this batch; no model of any ticker dated before it contains the word"
    }
   ]
  }
