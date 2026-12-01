@@ -1517,7 +1517,7 @@ touching either directory.
   `theme_words_absent`, text only); RICH on all 209 dates (legacy tier BUY 47, AVOID 105); the signals at XBULL move 94 classes, the
   adjusted EPS as history and guides 36; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
   "SYK 2014-2017").
-  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2017-12-31 so far),
+  WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the OKE machinery (`build_wmb.py`,
   `wmb_engine.py.tmpl`, `retro/generators/wmb/`) with WM's Q4 full-year extension (`fy_actual`: every release is before the open and a
   weekly date falls between each Q4 release and its 10-K); prices as traded (Yahoo's 2012-01-03 WPX Energy factor follows every date and is
@@ -1568,6 +1568,20 @@ touching either directory.
   text only); Leidy South, Bluestem Pipeline, Regional Energy Access, Sequent Energy Management, Louisiana Energy Gateway and Southeast
   Supply Enhancement join the anachronism list; RICH 155, CHEAP 31, FAIR 23 of 209 dates; GAAP EPS throughout moves 135 classes, a
   five-year window 69, no EPS guide 45, the signals at BEAR 35; built in a new session without opening the 2008-2013 outcomes or findings
-  (retro/README.md, "WMB 2014-2017").
+  (retro/README.md, "WMB 2014-2017"). From 2018 (a full-data batch, `gen_wmb_1821.py` appending to the 2008-2017 sheet, every earlier
+  fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; six more vintages (the FY2017-FY2020
+  10-Ks and the recast 8-Ks of 2018-05-03, ASU 2017-07 and ASU 2016-15, and 2020-05-04, segments only, each a vintage of its own; the
+  FY2020 10-K has no Item 6, so three statement years, the rest carried), all on B4; EPS the company's adjusted diluted EPS (FY17 $0.63,
+  FY18 $0.79, FY19 $0.99, FY20 $1.10; GAAP $2.62 with the Tax Reform remeasurement, $(0.16), $0.71, $0.17 after the impairments), so no
+  year is excluded; three release layouts read by their own tables (the 2018 analyst packages, exhibit 99.2, hold the statements; the
+  Q4 2019 and Q4 2020 statements give years only, so those quarters are the year less the nine months); current-FY EPS the midpoint of
+  each guidance reconciliation's 'Adjusted diluted earnings per common share' (no filing guides 2018, so FY17's $0.63 stands; FY2019
+  $0.89 point, $0.77-1.01, $0.83-1.07; FY2020 $0.95-1.20, standing through COVID-19 as no filing withdraws it; FY2021 $0.99-1.23 to
+  $1.24-1.28); Williams Partners' merger into Williams (2018-08-10) in the figures as published, its share issuance read as dilution in
+  BASE; dividends $0.30 to $0.41 a quarter from the releases' statements (2018) and the 10-Ks' approved-rate sentences; DURABLE; EV
+  and CRYPTO out of scope (no FY2017-FY2020 10-K uses their words, `absent_words`, text only), ENERGY_TRANSITION still out of scope;
+  Trace Midstream, NorTex, MountainWest and Socrates join the anachronism list; CHEAP 161, RICH 43, FAIR 5 of 209 dates (RICH on
+  every date to 2018-10-26, CHEAP on every date from 2019-02-15); GAAP EPS throughout moves 122 classes, a five-year window 41, the signals at BEAR 40,
+  no EPS guide 15; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "WMB 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
