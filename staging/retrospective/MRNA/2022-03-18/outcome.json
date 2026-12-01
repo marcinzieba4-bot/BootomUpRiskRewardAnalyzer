@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "MRNA",
+ "as_of": "2022-03-18",
+ "computed": "2026-12-01",
+ "data_source": "Yahoo Finance daily closes + dividends (MRNA, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2022-09-16",
+   "price": 137.74,
+   "dividends": 0,
+   "total_return_pct": -23.0,
+   "benchmark_total_return_pct": -12.5,
+   "excess_pct": -10.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-03-17",
+   "price": 150.02,
+   "dividends": 0,
+   "total_return_pct": -16.2,
+   "benchmark_total_return_pct": -10.8,
+   "excess_pct": -5.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-03-18",
+   "price": 104.26,
+   "dividends": 0,
+   "total_return_pct": -41.7,
+   "benchmark_total_return_pct": 18.3,
+   "excess_pct": -60.1,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-03-18",
+   "price": 33.81,
+   "dividends": 0,
+   "total_return_pct": -81.1,
+   "benchmark_total_return_pct": 30.4,
+   "excess_pct": -111.5,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2022-12-21",
+   "price": 210.04
+  },
+  "low": {
+   "date": "2023-11-09",
+   "price": 69.51
+  },
+  "max_drawdown_pct": -66.9,
+  "return_to_avg_price_m12_m24_pct": -39.0
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ }
+}

@@ -1,0 +1,211 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MRNA",
+ "company": "Moderna, Inc.",
+ "as_of": "2023-06-09",
+ "price_date": "2023-06-09",
+ "price": 123.26,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); mRNA medicines signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY22 10-K: no 10-K calls the business cyclical, so the kind is DURABLE (label only; the LLY rule); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names a vaccine or mRNA medicines maker; the FY22 10-K names AI as Moderna's own tool, not a substitute for its products: 'We believe that digital technologies, such as robotics, automation, artificial intelligence (AI) and cloud computing, are critical to operationalize our strategy, accelerate our pace of learning and execute at scale, and we have invested heavily in these technologies.' (text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY22 10-K: no 10-K calls the business cyclical, so the kind is DURABLE (label only; the LLY rule); of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': none names a vaccine or mRNA medicines maker; the FY22 10-K names AI as Moderna's own tool, not a substitute for its products: 'We believe that digital technologies, such as robotics, automation, artificial intelligence (AI) and cloud computing, are critical to operationalize our strategy, accelerate our pace of learning and execute at scale, and we have invested heavily in these technologies.' (text only). durable franchise (obsolescence risk 2/5); price rich; +22% to EPP floor; model-vs-market gap -2.17; conservative 2yr +14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 100.6,
+  "epp_gap_pct": 22.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.45,
+  "sca": 0.15,
+  "adj_composite": 1.6,
+  "market_composite": 3.77,
+  "adj_gap": -2.17,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 14.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 10.18,
+    "pe": 5.6,
+    "price": 57,
+    "desc": "EPS -28.9%/yr (worst year FY21-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.17,
+    "pe": 7.6,
+    "price": 1,
+    "desc": "EPS -90.9%/yr (Q2 sales guide + margin + buyback); P/E at its 2.4-yr median"
+   },
+   "BULL": {
+    "eps": 10.18,
+    "pe": 8.9,
+    "price": 91,
+    "desc": "EPS -28.9%/yr (FY21-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 10.18,
+    "pe": 11.8,
+    "price": 120,
+    "desc": "EPS -28.9%/yr (no 2-yr run in FY21-FY22: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -2.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -2.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -2.33,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -1.87,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": -23.4,
+   "adj_gap": -1.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 22.5,
+   "adj_gap": -2.17,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 14.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MRNA (retrospective, 2023-06-09) ✕ AVOID — Ratio B infx (53.8% downside to Bear $57 / +-26.2% upside to Bull $91) | Adj composite 1.60 vs market 3.77: gap -2.17 [OVERVALUED] | +23% above the EPP floor $101 (5x FY23E $20.12) | Conservative 2-yr case: +14.3% total (+7.1%/yr) | At 6.1x FY23E the 15% hurdle price $163 sits above the BULL case; revenue -69.3% and R&D +104.2% in Q1 2023, forward revenues -95.6% to -93.4% (Q2 2023 product sales guide $0.2-0.3B vs Q2 2022's $4,531M (MR32)); no theme in the registry is live for a vaccine maker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "MR23",
+   "published": "2023-02-27",
+   "filed": "2023-02-24 16:03 ET (after the close)",
+   "accession": "0001682852-23-000011",
+   "title": "Moderna FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000011/mrna-20221231",
+   "supports": "the consolidated statements of operations (Item 6 is reserved): revenue lines, operating expenses, income (loss) before income taxes, the provision, net income (loss), diluted earnings (loss) per share and its weighted average shares; Item 5 (the dividend policy); Item 1 (the business and its digital words)"
+  },
+  {
+   "id": "MR31",
+   "published": "2023-02-23",
+   "filed": "2023-02-23 07:03 ET (before the open)",
+   "accession": "0001682852-23-000008",
+   "title": "Moderna Q4 2022 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000008/exhibit9912022q4pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and the year and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "MR32",
+   "published": "2023-05-04",
+   "filed": "2023-05-04 06:33 ET (before the open)",
+   "accession": "0001682852-23-000018",
+   "title": "Moderna Q1 2023 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000018/exhibit9912023q1pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "MR27",
+   "published": "2022-02-24",
+   "filed": "2022-02-24 07:16 ET (before the open)",
+   "accession": "0001193125-22-051058",
+   "title": "Moderna Q4 2021 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312522051058/d318366dex991",
+   "supports": "the condensed consolidated statement of operations for the quarter and the year and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "MR29",
+   "published": "2022-08-03",
+   "filed": "2022-08-03 07:04 ET (before the open)",
+   "accession": "0001682852-22-000040",
+   "title": "Moderna Q2 2022 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285222000040/exhibit9912022q2pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  {
+   "id": "Y0",
+   "published": "2023-06-09",
+   "title": "Yahoo Finance daily prices, Moderna, Inc. common stock (Nasdaq: MRNA) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MRNA/history",
+   "supports": "close $123.26 as traded on AS_OF, 52-week range, realized vol, beta, the 2.4-yr P/E distribution from the history start (2021-01-04)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

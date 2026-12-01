@@ -172,6 +172,294 @@
    "title": "Moderna Form 8-A12B of 2018-12-04",
    "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312518341735/d662736d8a12b",
    "supports": "the registration of the common stock on Nasdaq"
+  },
+  "MR22": {
+   "published": "2022-02-25",
+   "filed": "2022-02-25 08:07 ET (before the open)",
+   "accession": "0001682852-22-000012",
+   "title": "Moderna FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285222000012/mrna-20211231",
+   "supports": "the consolidated statements of operations (Item 6 is reserved): revenue lines, operating expenses, income (loss) before income taxes, the provision, net income (loss), diluted earnings (loss) per share and its weighted average shares; Item 5 (the dividend policy); Item 1 (the business and its digital words)"
+  },
+  "MR23": {
+   "published": "2023-02-27",
+   "filed": "2023-02-24 16:03 ET (after the close)",
+   "accession": "0001682852-23-000011",
+   "title": "Moderna FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000011/mrna-20221231",
+   "supports": "the consolidated statements of operations (Item 6 is reserved): revenue lines, operating expenses, income (loss) before income taxes, the provision, net income (loss), diluted earnings (loss) per share and its weighted average shares; Item 5 (the dividend policy); Item 1 (the business and its digital words)"
+  },
+  "MR24": {
+   "published": "2024-02-26",
+   "filed": "2024-02-23 16:03 ET (after the close)",
+   "accession": "0001682852-24-000015",
+   "title": "Moderna FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000015/mrna-20231231",
+   "supports": "the consolidated statements of operations (Item 6 is reserved): revenue lines, operating expenses, income (loss) before income taxes, the provision, net income (loss), diluted earnings (loss) per share and its weighted average shares; Item 5 (the dividend policy); Item 1 (the business and its digital words)"
+  },
+  "MR25": {
+   "published": "2025-02-21",
+   "filed": "2025-02-21 07:11 ET (before the open)",
+   "accession": "0001682852-25-000022",
+   "title": "Moderna FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000022/mrna-20241231",
+   "supports": "the consolidated statements of operations (Item 6 is reserved): revenue lines, operating expenses, income (loss) before income taxes, the provision, net income (loss), diluted earnings (loss) per share and its weighted average shares; Item 5 (the dividend policy); Item 1 (the business and its digital words)"
+  },
+  "MR26": {
+   "published": "2026-02-23",
+   "filed": "2026-02-20 16:02 ET (after the close)",
+   "accession": "0001682852-26-000033",
+   "title": "Moderna FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000033/mrna-20251231",
+   "supports": "the consolidated statements of operations (Item 6 is reserved): revenue lines, operating expenses, income (loss) before income taxes, the provision, net income (loss), diluted earnings (loss) per share and its weighted average shares; Item 5 (the dividend policy); Item 1 (the business and its digital words)"
+  },
+  "MR27": {
+   "published": "2022-02-24",
+   "filed": "2022-02-24 07:16 ET (before the open)",
+   "accession": "0001193125-22-051058",
+   "title": "Moderna Q4 2021 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312522051058/d318366dex991",
+   "supports": "the condensed consolidated statement of operations for the quarter and the year and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR28": {
+   "published": "2022-05-04",
+   "filed": "2022-05-04 06:58 ET (before the open)",
+   "accession": "0001682852-22-000020",
+   "title": "Moderna Q1 2022 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285222000020/exhibit9912022q1pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR29": {
+   "published": "2022-08-03",
+   "filed": "2022-08-03 07:04 ET (before the open)",
+   "accession": "0001682852-22-000040",
+   "title": "Moderna Q2 2022 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285222000040/exhibit9912022q2pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR30": {
+   "published": "2022-11-03",
+   "filed": "2022-11-03 07:04 ET (before the open)",
+   "accession": "0001682852-22-000049",
+   "title": "Moderna Q3 2022 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285222000049/exhibit9912022q3pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR31": {
+   "published": "2023-02-23",
+   "filed": "2023-02-23 07:03 ET (before the open)",
+   "accession": "0001682852-23-000008",
+   "title": "Moderna Q4 2022 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000008/exhibit9912022q4pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and the year and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR32": {
+   "published": "2023-05-04",
+   "filed": "2023-05-04 06:33 ET (before the open)",
+   "accession": "0001682852-23-000018",
+   "title": "Moderna Q1 2023 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000018/exhibit9912023q1pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR33": {
+   "published": "2023-08-03",
+   "filed": "2023-08-03 06:33 ET (before the open)",
+   "accession": "0001682852-23-000025",
+   "title": "Moderna Q2 2023 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000025/exhibit9912023q2pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR34": {
+   "published": "2023-11-02",
+   "filed": "2023-11-02 06:33 ET (before the open)",
+   "accession": "0001682852-23-000038",
+   "title": "Moderna Q3 2023 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000038/exhibit9912023q3pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR35": {
+   "published": "2024-02-22",
+   "filed": "2024-02-22 06:32 ET (before the open)",
+   "accession": "0001682852-24-000010",
+   "title": "Moderna Q4 2023 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000010/exhibit9912023q4pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and the year and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR36": {
+   "published": "2024-05-02",
+   "filed": "2024-05-02 06:31 ET (before the open)",
+   "accession": "0001682852-24-000023",
+   "title": "Moderna Q1 2024 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000023/exhibit9912024q1pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR37": {
+   "published": "2024-08-01",
+   "filed": "2024-08-01 06:31 ET (before the open)",
+   "accession": "0001682852-24-000043",
+   "title": "Moderna Q2 2024 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000043/exhibit9912024q2pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR38": {
+   "published": "2024-11-07",
+   "filed": "2024-11-07 06:33 ET (before the open)",
+   "accession": "0001682852-24-000057",
+   "title": "Moderna Q3 2024 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000057/exhibit9912024q3pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR39": {
+   "published": "2025-02-14",
+   "filed": "2025-02-14 06:30 ET (before the open)",
+   "accession": "0001682852-25-000006",
+   "title": "Moderna Q4 2024 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000006/exhibit9912024q4pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and the year and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR40": {
+   "published": "2025-05-01",
+   "filed": "2025-05-01 06:31 ET (before the open)",
+   "accession": "0001682852-25-000031",
+   "title": "Moderna Q1 2025 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000031/exhibit9912025q1pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR41": {
+   "published": "2025-08-01",
+   "filed": "2025-08-01 07:02 ET (before the open)",
+   "accession": "0001682852-25-000041",
+   "title": "Moderna Q2 2025 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000041/exhibit9912025q2pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR42": {
+   "published": "2025-11-06",
+   "filed": "2025-11-06 07:03 ET (before the open)",
+   "accession": "0001682852-25-000073",
+   "title": "Moderna Q3 2025 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000073/exhibit9912025q3pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR43": {
+   "published": "2026-02-13",
+   "filed": "2026-02-13 07:02 ET (before the open)",
+   "accession": "0001682852-26-000015",
+   "title": "Moderna Q4 2025 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000015/exhibit9912025q4pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and the year and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR44": {
+   "published": "2026-05-01",
+   "filed": "2026-05-01 06:32 ET (before the open)",
+   "accession": "0001682852-26-000057",
+   "title": "Moderna Q1 2026 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000057/exhibit9912026q1pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR45": {
+   "published": "2026-07-31",
+   "filed": "2026-07-31 07:03 ET (before the open)",
+   "accession": "0001682852-26-000147",
+   "title": "Moderna Q2 2026 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000147/exhibit9912026q2pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR46": {
+   "published": "2026-11-06",
+   "filed": "2026-11-06 06:47 ET (before the open)",
+   "accession": "0001682852-26-000194",
+   "title": "Moderna Q3 2026 release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000194/exhibit9912026q3pressrelea",
+   "supports": "the condensed consolidated statement of operations for the quarter and its year-ago columns; the cash position; the financial framework (the guide statements)"
+  },
+  "MR47": {
+   "published": "2022-01-10",
+   "filed": "2022-01-10 07:22 ET (before the open)",
+   "accession": "0001682852-22-000007",
+   "title": "Moderna 8-K of 2022-01-10 (exhibit 99.1, J.P. Morgan Healthcare Conference update)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285222000007/exhibit991-jpmjan2022",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  "MR48": {
+   "published": "2023-01-09",
+   "filed": "2023-01-09 07:03 ET (before the open)",
+   "accession": "0001682852-23-000004",
+   "title": "Moderna 8-K of 2023-01-09 (exhibit 99.1, J.P. Morgan Healthcare Conference update)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000004/exhibit991-jpmjan2023",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  "MR49": {
+   "published": "2023-10-16",
+   "filed": "2023-10-16 08:59 ET (before the open)",
+   "accession": "0001682852-23-000033",
+   "title": "Moderna 8-K of 2023-10-16 (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285223000033/mrna-20231016",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  "MR50": {
+   "published": "2024-01-08",
+   "filed": "2024-01-08 07:03 ET (before the open)",
+   "accession": "0001682852-24-000004",
+   "title": "Moderna 8-K of 2024-01-08 (exhibit 99.1, J.P. Morgan Healthcare Conference update)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000004/exhibit991-01082024jpm",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  "MR51": {
+   "published": "2024-09-12",
+   "filed": "2024-09-12 06:03 ET (before the open)",
+   "accession": "0001682852-24-000049",
+   "title": "Moderna 8-K of 2024-09-12 (exhibit 99.1, R&D Day)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285224000049/exhibit991-09122024",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  "MR52": {
+   "published": "2025-01-13",
+   "filed": "2025-01-13 07:03 ET (before the open)",
+   "accession": "0001682852-25-000002",
+   "title": "Moderna 8-K of 2025-01-13 (exhibit 99.1, J.P. Morgan Healthcare Conference update)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285225000002/exhibit991-01132025",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  "MR53": {
+   "published": "2025-11-20",
+   "filed": "2025-11-20 07:12 ET (before the open)",
+   "accession": "0001628280-25-053318",
+   "title": "Moderna 8-K of 2025-11-20 (exhibit 99, Analyst Day)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000162828025053318/exhibit9912025analystday",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  "MR54": {
+   "published": "2026-01-05",
+   "filed": "2026-01-05 09:04 ET (before the open)",
+   "accession": "0001682852-26-000003",
+   "title": "Moderna 8-K of 2026-01-05 (exhibit 99.1, letter to shareholders)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000003/exhibit991-01052026lettert",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  "MR55": {
+   "published": "2026-01-12",
+   "filed": "2026-01-12 07:01 ET (before the open)",
+   "accession": "0001682852-26-000007",
+   "title": "Moderna 8-K of 2026-01-12 (exhibit 99.1, J.P. Morgan Healthcare Conference update)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000168285226000007/exhibit991-01122026",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  "MR56": {
+   "published": "2025-11-25",
+   "filed": "2025-11-24 16:29 ET (after the close)",
+   "accession": "0001628280-25-053816",
+   "title": "Moderna 8-K of 2025-11-24 (Items 1.01 and 2.03, the credit agreement)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000162828025053816/mrna-20251119",
+   "supports": "the outlook statements quoted in the guides"
+  },
+  "MR57": {
+   "published": "2026-09-02",
+   "filed": "2026-09-01 16:37 ET (after the close)",
+   "accession": "0001193125-26-378505",
+   "title": "Moderna 8-K of 2026-09-01 (Items 1.01, 2.03 and 3.02, the convertible notes)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1682852/000119312526378505/d108896d8k",
+   "supports": "the outlook statements quoted in the guides"
   }
  },
  "history_vintages": [
@@ -553,6 +841,760 @@
     "2016": "MR10",
     "2017": "MR10"
    }
+  },
+  {
+   "published": "2022-02-25",
+   "source": "MR22",
+   "kind": "10-K",
+   "fy_label": "FY21",
+   "periods": {
+    "2016": {
+     "issuer": "Moderna, Inc.",
+     "start": "2016-01-01",
+     "end": "2016-12-31",
+     "months": 12,
+     "revenue_m": 108.396,
+     "net_income_m": -216.211,
+     "eps_diluted": -3.79,
+     "diluted_shares_m": 60.747426,
+     "eps_pro_forma": null
+    },
+    "2017": {
+     "issuer": "Moderna, Inc.",
+     "start": "2017-01-01",
+     "end": "2017-12-31",
+     "months": 12,
+     "revenue_m": 205.825,
+     "net_income_m": -255.916,
+     "eps_diluted": -4.18,
+     "diluted_shares_m": 64.497544,
+     "eps_pro_forma": null
+    },
+    "2018": {
+     "issuer": "Moderna, Inc.",
+     "start": "2018-01-01",
+     "end": "2018-12-31",
+     "months": 12,
+     "revenue_m": 135.068,
+     "net_income_m": -384.734,
+     "eps_diluted": -4.95,
+     "diluted_shares_m": 81.114183,
+     "eps_pro_forma": null
+    },
+    "2019": {
+     "issuer": "Moderna, Inc.",
+     "start": "2019-01-01",
+     "end": "2019-12-31",
+     "months": 12,
+     "revenue_m": 60.0,
+     "net_income_m": -514.0,
+     "eps_diluted": -1.55,
+     "diluted_shares_m": 331.0,
+     "eps_pro_forma": null
+    },
+    "2020": {
+     "issuer": "Moderna, Inc.",
+     "start": "2020-01-01",
+     "end": "2020-12-31",
+     "months": 12,
+     "revenue_m": 803.0,
+     "net_income_m": -747.0,
+     "eps_diluted": -1.96,
+     "diluted_shares_m": 381.0,
+     "eps_pro_forma": null
+    },
+    "2021": {
+     "issuer": "Moderna, Inc.",
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "months": 12,
+     "revenue_m": 18471.0,
+     "net_income_m": 12202.0,
+     "eps_diluted": 28.29,
+     "diluted_shares_m": 431.0,
+     "eps_pro_forma": null
+    }
+   },
+   "carried_from": {
+    "2016": "MR10",
+    "2017": "MR10",
+    "2018": "MR12"
+   },
+   "eps_basis": "GAAP diluted earnings (loss) per share (no filing prints a figure excluding one-offs)",
+   "history_start": 2021,
+   "history_start_note": "2016-2020 are losses per share (2016 $(3.79) to 2020 $(1.96)), so FY2020 takes the years before it and the history and the P/E window start with FY2021 (the MU FY2003 and NEM rule)",
+   "eps_normalized": {
+    "2021": 28.29
+   },
+   "eps_excluded": {},
+   "revenue_usd_b": {
+    "2021": 18.471
+   },
+   "product_usd_b": {
+    "2021": 17.675
+   },
+   "diluted_shares_m": {
+    "2021": 431.0
+   },
+   "prev_fy_pretax_margin": 71.92,
+   "prev_fy_sales_growth": null,
+   "check_year": 2021,
+   "check_pretax_margin": 71.92,
+   "tax_rate": 0.0815,
+   "groups": [
+    [
+     "Net product sales",
+     17.675,
+     null
+    ],
+    [
+     "Other revenue (grant, collaboration and other)",
+     0.796,
+     null
+    ]
+   ],
+   "groups_basis": "FY2021 revenues (net product sales and other revenue, the statement of operations' lines)",
+   "normalization": "GAAP diluted EPS from FY2021, each year from the latest filing that reports it; loss years excluded (a loss has no P/E), each as the latest year and then a gap (the MU and NEM loss rule); 2016-2020 losses before the history",
+   "revenue_note": "total revenue from FY2021 (the history start), each year from the latest filing that reports it",
+   "shares_note": "weighted average diluted shares, millions (a loss year's diluted count equals its basic count, as published)",
+   "no_dividend_quote": "We have never declared or paid cash dividends on our common stock and do not expect to pay dividends on our common stock for the foreseeable future.",
+   "ai_quote": "We believe that digital technologies, such as robotics, automation, artificial intelligence (AI) and cloud computing, are critical to operationalize our strategy, accelerate our pace of learning and execute at scale.",
+   "season_quote": "As the COVID-19 pandemic evolves into an endemic phase, we anticipate greater seasonality for sales, with greater demand in the fall/winter season in each hemisphere"
+  },
+  {
+   "published": "2023-02-27",
+   "source": "MR23",
+   "kind": "10-K",
+   "fy_label": "FY22",
+   "periods": {
+    "2016": {
+     "issuer": "Moderna, Inc.",
+     "start": "2016-01-01",
+     "end": "2016-12-31",
+     "months": 12,
+     "revenue_m": 108.396,
+     "net_income_m": -216.211,
+     "eps_diluted": -3.79,
+     "diluted_shares_m": 60.747426,
+     "eps_pro_forma": null
+    },
+    "2017": {
+     "issuer": "Moderna, Inc.",
+     "start": "2017-01-01",
+     "end": "2017-12-31",
+     "months": 12,
+     "revenue_m": 205.825,
+     "net_income_m": -255.916,
+     "eps_diluted": -4.18,
+     "diluted_shares_m": 64.497544,
+     "eps_pro_forma": null
+    },
+    "2018": {
+     "issuer": "Moderna, Inc.",
+     "start": "2018-01-01",
+     "end": "2018-12-31",
+     "months": 12,
+     "revenue_m": 135.068,
+     "net_income_m": -384.734,
+     "eps_diluted": -4.95,
+     "diluted_shares_m": 81.114183,
+     "eps_pro_forma": null
+    },
+    "2019": {
+     "issuer": "Moderna, Inc.",
+     "start": "2019-01-01",
+     "end": "2019-12-31",
+     "months": 12,
+     "revenue_m": 60.0,
+     "net_income_m": -514.0,
+     "eps_diluted": -1.55,
+     "diluted_shares_m": 331.0,
+     "eps_pro_forma": null
+    },
+    "2020": {
+     "issuer": "Moderna, Inc.",
+     "start": "2020-01-01",
+     "end": "2020-12-31",
+     "months": 12,
+     "revenue_m": 803.0,
+     "net_income_m": -747.0,
+     "eps_diluted": -1.96,
+     "diluted_shares_m": 381.0,
+     "eps_pro_forma": null
+    },
+    "2021": {
+     "issuer": "Moderna, Inc.",
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "months": 12,
+     "revenue_m": 18471.0,
+     "net_income_m": 12202.0,
+     "eps_diluted": 28.29,
+     "diluted_shares_m": 431.0,
+     "eps_pro_forma": null
+    },
+    "2022": {
+     "issuer": "Moderna, Inc.",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "months": 12,
+     "revenue_m": 19263.0,
+     "net_income_m": 8362.0,
+     "eps_diluted": 20.12,
+     "diluted_shares_m": 416.0,
+     "eps_pro_forma": null
+    }
+   },
+   "carried_from": {
+    "2016": "MR10",
+    "2017": "MR10",
+    "2018": "MR12",
+    "2019": "MR22"
+   },
+   "eps_basis": "GAAP diluted earnings (loss) per share (no filing prints a figure excluding one-offs)",
+   "history_start": 2021,
+   "history_start_note": "2016-2020 are losses per share (2016 $(3.79) to 2020 $(1.96)), so FY2020 takes the years before it and the history and the P/E window start with FY2021 (the MU FY2003 and NEM rule)",
+   "eps_normalized": {
+    "2021": 28.29,
+    "2022": 20.12
+   },
+   "eps_excluded": {},
+   "revenue_usd_b": {
+    "2021": 18.471,
+    "2022": 19.263
+   },
+   "product_usd_b": {
+    "2021": 17.675,
+    "2022": 18.435
+   },
+   "diluted_shares_m": {
+    "2021": 431.0,
+    "2022": 416.0
+   },
+   "prev_fy_pretax_margin": 49.71,
+   "prev_fy_sales_growth": 4.3,
+   "check_year": 2022,
+   "check_pretax_margin": 49.71,
+   "tax_rate": 0.1267,
+   "groups": [
+    [
+     "Net product sales",
+     18.435,
+     4.3
+    ],
+    [
+     "Other revenue (grant, collaboration and other)",
+     0.828,
+     4.0
+    ]
+   ],
+   "groups_basis": "FY2022 revenues (net product sales and other revenue, the statement of operations' lines)",
+   "normalization": "GAAP diluted EPS from FY2021, each year from the latest filing that reports it; loss years excluded (a loss has no P/E), each as the latest year and then a gap (the MU and NEM loss rule); 2016-2020 losses before the history",
+   "revenue_note": "total revenue from FY2021 (the history start), each year from the latest filing that reports it",
+   "shares_note": "weighted average diluted shares, millions (a loss year's diluted count equals its basic count, as published)",
+   "no_dividend_quote": "We have never declared or paid cash dividends on our common stock and do not expect to pay dividends on our common stock for the foreseeable future.",
+   "ai_quote": "We believe that digital technologies, such as robotics, automation, artificial intelligence (AI) and cloud computing, are critical to operationalize our strategy, accelerate our pace of learning and execute at scale, and we have invested heavily in these technologies."
+  },
+  {
+   "published": "2024-02-26",
+   "source": "MR24",
+   "kind": "10-K",
+   "fy_label": "FY23",
+   "periods": {
+    "2016": {
+     "issuer": "Moderna, Inc.",
+     "start": "2016-01-01",
+     "end": "2016-12-31",
+     "months": 12,
+     "revenue_m": 108.396,
+     "net_income_m": -216.211,
+     "eps_diluted": -3.79,
+     "diluted_shares_m": 60.747426,
+     "eps_pro_forma": null
+    },
+    "2017": {
+     "issuer": "Moderna, Inc.",
+     "start": "2017-01-01",
+     "end": "2017-12-31",
+     "months": 12,
+     "revenue_m": 205.825,
+     "net_income_m": -255.916,
+     "eps_diluted": -4.18,
+     "diluted_shares_m": 64.497544,
+     "eps_pro_forma": null
+    },
+    "2018": {
+     "issuer": "Moderna, Inc.",
+     "start": "2018-01-01",
+     "end": "2018-12-31",
+     "months": 12,
+     "revenue_m": 135.068,
+     "net_income_m": -384.734,
+     "eps_diluted": -4.95,
+     "diluted_shares_m": 81.114183,
+     "eps_pro_forma": null
+    },
+    "2019": {
+     "issuer": "Moderna, Inc.",
+     "start": "2019-01-01",
+     "end": "2019-12-31",
+     "months": 12,
+     "revenue_m": 60.0,
+     "net_income_m": -514.0,
+     "eps_diluted": -1.55,
+     "diluted_shares_m": 331.0,
+     "eps_pro_forma": null
+    },
+    "2020": {
+     "issuer": "Moderna, Inc.",
+     "start": "2020-01-01",
+     "end": "2020-12-31",
+     "months": 12,
+     "revenue_m": 803.0,
+     "net_income_m": -747.0,
+     "eps_diluted": -1.96,
+     "diluted_shares_m": 381.0,
+     "eps_pro_forma": null
+    },
+    "2021": {
+     "issuer": "Moderna, Inc.",
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "months": 12,
+     "revenue_m": 18471.0,
+     "net_income_m": 12202.0,
+     "eps_diluted": 28.29,
+     "diluted_shares_m": 431.0,
+     "eps_pro_forma": null
+    },
+    "2022": {
+     "issuer": "Moderna, Inc.",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "months": 12,
+     "revenue_m": 19263.0,
+     "net_income_m": 8362.0,
+     "eps_diluted": 20.12,
+     "diluted_shares_m": 416.0,
+     "eps_pro_forma": null
+    },
+    "2023": {
+     "issuer": "Moderna, Inc.",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "months": 12,
+     "revenue_m": 6848.0,
+     "net_income_m": -4714.0,
+     "eps_diluted": -12.33,
+     "diluted_shares_m": 382.0,
+     "eps_pro_forma": null
+    }
+   },
+   "carried_from": {
+    "2016": "MR10",
+    "2017": "MR10",
+    "2018": "MR12",
+    "2019": "MR22",
+    "2020": "MR23"
+   },
+   "eps_basis": "GAAP diluted earnings (loss) per share (no filing prints a figure excluding one-offs)",
+   "history_start": 2021,
+   "history_start_note": "2016-2020 are losses per share (2016 $(3.79) to 2020 $(1.96)), so FY2020 takes the years before it and the history and the P/E window start with FY2021 (the MU FY2003 and NEM rule)",
+   "eps_normalized": {
+    "2021": 28.29,
+    "2022": 20.12
+   },
+   "eps_excluded": {
+    "2023": "a GAAP loss, $(12.33) diluted (MR24, its statement of operations); no filing publishes a figure excluding one-offs, and the company's own reported EPS is a loss"
+   },
+   "revenue_usd_b": {
+    "2021": 18.471,
+    "2022": 19.263,
+    "2023": 6.848
+   },
+   "product_usd_b": {
+    "2021": 17.675,
+    "2022": 18.435,
+    "2023": 6.671
+   },
+   "diluted_shares_m": {
+    "2021": 431.0,
+    "2022": 416.0,
+    "2023": 382.0
+   },
+   "prev_fy_pretax_margin": -57.56,
+   "prev_fy_sales_growth": -64.4,
+   "check_year": 2022,
+   "check_pretax_margin": 49.71,
+   "tax_rate": 0.1267,
+   "groups": [
+    [
+     "Net product sales",
+     6.671,
+     -63.8
+    ],
+    [
+     "Other revenue (grant, collaboration and other)",
+     0.177,
+     -78.6
+    ]
+   ],
+   "groups_basis": "FY2023 revenues (net product sales and other revenue, the statement of operations' lines)",
+   "normalization": "GAAP diluted EPS from FY2021, each year from the latest filing that reports it; loss years excluded (a loss has no P/E), each as the latest year and then a gap (the MU and NEM loss rule); 2016-2020 losses before the history",
+   "revenue_note": "total revenue from FY2021 (the history start), each year from the latest filing that reports it",
+   "shares_note": "weighted average diluted shares, millions (a loss year's diluted count equals its basic count, as published)",
+   "no_dividend_quote": "We have never declared or paid cash dividends on our common stock and do not expect to pay dividends on our common stock for the foreseeable future.",
+   "ai_quote": "Leveraging over a decade of experience developing mRNA medicines, we have built a large library of data that, combined with our platform approach and cloud-native infrastructure, positions us well to scale a digital operating model using artificial intelligence (AI)."
+  },
+  {
+   "published": "2025-02-21",
+   "source": "MR25",
+   "kind": "10-K",
+   "fy_label": "FY24",
+   "periods": {
+    "2016": {
+     "issuer": "Moderna, Inc.",
+     "start": "2016-01-01",
+     "end": "2016-12-31",
+     "months": 12,
+     "revenue_m": 108.396,
+     "net_income_m": -216.211,
+     "eps_diluted": -3.79,
+     "diluted_shares_m": 60.747426,
+     "eps_pro_forma": null
+    },
+    "2017": {
+     "issuer": "Moderna, Inc.",
+     "start": "2017-01-01",
+     "end": "2017-12-31",
+     "months": 12,
+     "revenue_m": 205.825,
+     "net_income_m": -255.916,
+     "eps_diluted": -4.18,
+     "diluted_shares_m": 64.497544,
+     "eps_pro_forma": null
+    },
+    "2018": {
+     "issuer": "Moderna, Inc.",
+     "start": "2018-01-01",
+     "end": "2018-12-31",
+     "months": 12,
+     "revenue_m": 135.068,
+     "net_income_m": -384.734,
+     "eps_diluted": -4.95,
+     "diluted_shares_m": 81.114183,
+     "eps_pro_forma": null
+    },
+    "2019": {
+     "issuer": "Moderna, Inc.",
+     "start": "2019-01-01",
+     "end": "2019-12-31",
+     "months": 12,
+     "revenue_m": 60.0,
+     "net_income_m": -514.0,
+     "eps_diluted": -1.55,
+     "diluted_shares_m": 331.0,
+     "eps_pro_forma": null
+    },
+    "2020": {
+     "issuer": "Moderna, Inc.",
+     "start": "2020-01-01",
+     "end": "2020-12-31",
+     "months": 12,
+     "revenue_m": 803.0,
+     "net_income_m": -747.0,
+     "eps_diluted": -1.96,
+     "diluted_shares_m": 381.0,
+     "eps_pro_forma": null
+    },
+    "2021": {
+     "issuer": "Moderna, Inc.",
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "months": 12,
+     "revenue_m": 18471.0,
+     "net_income_m": 12202.0,
+     "eps_diluted": 28.29,
+     "diluted_shares_m": 431.0,
+     "eps_pro_forma": null
+    },
+    "2022": {
+     "issuer": "Moderna, Inc.",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "months": 12,
+     "revenue_m": 19263.0,
+     "net_income_m": 8362.0,
+     "eps_diluted": 20.12,
+     "diluted_shares_m": 416.0,
+     "eps_pro_forma": null
+    },
+    "2023": {
+     "issuer": "Moderna, Inc.",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "months": 12,
+     "revenue_m": 6848.0,
+     "net_income_m": -4714.0,
+     "eps_diluted": -12.33,
+     "diluted_shares_m": 382.0,
+     "eps_pro_forma": null
+    },
+    "2024": {
+     "issuer": "Moderna, Inc.",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "months": 12,
+     "revenue_m": 3236.0,
+     "net_income_m": -3561.0,
+     "eps_diluted": -9.28,
+     "diluted_shares_m": 384.0,
+     "eps_pro_forma": null
+    }
+   },
+   "carried_from": {
+    "2016": "MR10",
+    "2017": "MR10",
+    "2018": "MR12",
+    "2019": "MR22",
+    "2020": "MR23",
+    "2021": "MR24"
+   },
+   "eps_basis": "GAAP diluted earnings (loss) per share (no filing prints a figure excluding one-offs)",
+   "history_start": 2021,
+   "history_start_note": "2016-2020 are losses per share (2016 $(3.79) to 2020 $(1.96)), so FY2020 takes the years before it and the history and the P/E window start with FY2021 (the MU FY2003 and NEM rule)",
+   "eps_normalized": {
+    "2021": 28.29,
+    "2022": 20.12
+   },
+   "eps_excluded": {
+    "2023": "a GAAP loss, $(12.33) diluted (MR25, its statement of operations); no filing publishes a figure excluding one-offs, and the company's own reported EPS is a loss",
+    "2024": "a GAAP loss, $(9.28) diluted (MR25, its statement of operations); no filing publishes a figure excluding one-offs, and the company's own reported EPS is a loss"
+   },
+   "revenue_usd_b": {
+    "2021": 18.471,
+    "2022": 19.263,
+    "2023": 6.848,
+    "2024": 3.236
+   },
+   "product_usd_b": {
+    "2021": 17.675,
+    "2022": 18.435,
+    "2023": 6.671,
+    "2024": 3.109
+   },
+   "diluted_shares_m": {
+    "2021": 431.0,
+    "2022": 416.0,
+    "2023": 382.0,
+    "2024": 384.0
+   },
+   "prev_fy_pretax_margin": -111.46,
+   "prev_fy_sales_growth": -52.7,
+   "check_year": 2022,
+   "check_pretax_margin": 49.71,
+   "tax_rate": 0.1267,
+   "groups": [
+    [
+     "Net product sales",
+     3.109,
+     -53.4
+    ],
+    [
+     "Other revenue (grant, collaboration and other)",
+     0.127,
+     -28.2
+    ]
+   ],
+   "groups_basis": "FY2024 revenues (net product sales and other revenue, the statement of operations' lines)",
+   "normalization": "GAAP diluted EPS from FY2021, each year from the latest filing that reports it; loss years excluded (a loss has no P/E), each as the latest year and then a gap (the MU and NEM loss rule); 2016-2020 losses before the history",
+   "revenue_note": "total revenue from FY2021 (the history start), each year from the latest filing that reports it",
+   "shares_note": "weighted average diluted shares, millions (a loss year's diluted count equals its basic count, as published)",
+   "no_dividend_quote": "We have never declared or paid cash dividends on our common stock and do not expect to pay dividends on our common stock for the foreseeable future.",
+   "ai_quote": "Leveraging over a decade of experience developing mRNA medicines, we have built a large library of data that, combined with our platform approach and cloud-native infrastructure, positions us well to scale a digital operating model using artificial intelligence (AI)."
+  },
+  {
+   "published": "2026-02-23",
+   "source": "MR26",
+   "kind": "10-K",
+   "fy_label": "FY25",
+   "periods": {
+    "2016": {
+     "issuer": "Moderna, Inc.",
+     "start": "2016-01-01",
+     "end": "2016-12-31",
+     "months": 12,
+     "revenue_m": 108.396,
+     "net_income_m": -216.211,
+     "eps_diluted": -3.79,
+     "diluted_shares_m": 60.747426,
+     "eps_pro_forma": null
+    },
+    "2017": {
+     "issuer": "Moderna, Inc.",
+     "start": "2017-01-01",
+     "end": "2017-12-31",
+     "months": 12,
+     "revenue_m": 205.825,
+     "net_income_m": -255.916,
+     "eps_diluted": -4.18,
+     "diluted_shares_m": 64.497544,
+     "eps_pro_forma": null
+    },
+    "2018": {
+     "issuer": "Moderna, Inc.",
+     "start": "2018-01-01",
+     "end": "2018-12-31",
+     "months": 12,
+     "revenue_m": 135.068,
+     "net_income_m": -384.734,
+     "eps_diluted": -4.95,
+     "diluted_shares_m": 81.114183,
+     "eps_pro_forma": null
+    },
+    "2019": {
+     "issuer": "Moderna, Inc.",
+     "start": "2019-01-01",
+     "end": "2019-12-31",
+     "months": 12,
+     "revenue_m": 60.0,
+     "net_income_m": -514.0,
+     "eps_diluted": -1.55,
+     "diluted_shares_m": 331.0,
+     "eps_pro_forma": null
+    },
+    "2020": {
+     "issuer": "Moderna, Inc.",
+     "start": "2020-01-01",
+     "end": "2020-12-31",
+     "months": 12,
+     "revenue_m": 803.0,
+     "net_income_m": -747.0,
+     "eps_diluted": -1.96,
+     "diluted_shares_m": 381.0,
+     "eps_pro_forma": null
+    },
+    "2021": {
+     "issuer": "Moderna, Inc.",
+     "start": "2021-01-01",
+     "end": "2021-12-31",
+     "months": 12,
+     "revenue_m": 18471.0,
+     "net_income_m": 12202.0,
+     "eps_diluted": 28.29,
+     "diluted_shares_m": 431.0,
+     "eps_pro_forma": null
+    },
+    "2022": {
+     "issuer": "Moderna, Inc.",
+     "start": "2022-01-01",
+     "end": "2022-12-31",
+     "months": 12,
+     "revenue_m": 19263.0,
+     "net_income_m": 8362.0,
+     "eps_diluted": 20.12,
+     "diluted_shares_m": 416.0,
+     "eps_pro_forma": null
+    },
+    "2023": {
+     "issuer": "Moderna, Inc.",
+     "start": "2023-01-01",
+     "end": "2023-12-31",
+     "months": 12,
+     "revenue_m": 6848.0,
+     "net_income_m": -4714.0,
+     "eps_diluted": -12.33,
+     "diluted_shares_m": 382.0,
+     "eps_pro_forma": null
+    },
+    "2024": {
+     "issuer": "Moderna, Inc.",
+     "start": "2024-01-01",
+     "end": "2024-12-31",
+     "months": 12,
+     "revenue_m": 3236.0,
+     "net_income_m": -3561.0,
+     "eps_diluted": -9.28,
+     "diluted_shares_m": 384.0,
+     "eps_pro_forma": null
+    },
+    "2025": {
+     "issuer": "Moderna, Inc.",
+     "start": "2025-01-01",
+     "end": "2025-12-31",
+     "months": 12,
+     "revenue_m": 1944.0,
+     "net_income_m": -2822.0,
+     "eps_diluted": -7.26,
+     "diluted_shares_m": 389.0,
+     "eps_pro_forma": null
+    }
+   },
+   "carried_from": {
+    "2016": "MR10",
+    "2017": "MR10",
+    "2018": "MR12",
+    "2019": "MR22",
+    "2020": "MR23",
+    "2021": "MR24",
+    "2022": "MR25"
+   },
+   "eps_basis": "GAAP diluted earnings (loss) per share (no filing prints a figure excluding one-offs)",
+   "history_start": 2021,
+   "history_start_note": "2016-2020 are losses per share (2016 $(3.79) to 2020 $(1.96)), so FY2020 takes the years before it and the history and the P/E window start with FY2021 (the MU FY2003 and NEM rule)",
+   "eps_normalized": {
+    "2021": 28.29,
+    "2022": 20.12
+   },
+   "eps_excluded": {
+    "2023": "a GAAP loss, $(12.33) diluted (MR26, its statement of operations); no filing publishes a figure excluding one-offs, and the company's own reported EPS is a loss",
+    "2024": "a GAAP loss, $(9.28) diluted (MR26, its statement of operations); no filing publishes a figure excluding one-offs, and the company's own reported EPS is a loss",
+    "2025": "a GAAP loss, $(7.26) diluted (MR26, its statement of operations); no filing publishes a figure excluding one-offs, and the company's own reported EPS is a loss"
+   },
+   "revenue_usd_b": {
+    "2021": 18.471,
+    "2022": 19.263,
+    "2023": 6.848,
+    "2024": 3.236,
+    "2025": 1.944
+   },
+   "product_usd_b": {
+    "2021": 17.675,
+    "2022": 18.435,
+    "2023": 6.671,
+    "2024": 3.109,
+    "2025": 1.818
+   },
+   "diluted_shares_m": {
+    "2021": 431.0,
+    "2022": 416.0,
+    "2023": 382.0,
+    "2024": 384.0,
+    "2025": 389.0
+   },
+   "prev_fy_pretax_margin": -142.39,
+   "prev_fy_sales_growth": -39.9,
+   "check_year": 2022,
+   "check_pretax_margin": 49.71,
+   "tax_rate": 0.1267,
+   "groups": [
+    [
+     "Net product sales",
+     1.818,
+     -41.5
+    ],
+    [
+     "Other revenue (grant, collaboration and other)",
+     0.126,
+     -0.8
+    ]
+   ],
+   "groups_basis": "FY2025 revenues (net product sales and other revenue, the statement of operations' lines)",
+   "normalization": "GAAP diluted EPS from FY2021, each year from the latest filing that reports it; loss years excluded (a loss has no P/E), each as the latest year and then a gap (the MU and NEM loss rule); 2016-2020 losses before the history",
+   "revenue_note": "total revenue from FY2021 (the history start), each year from the latest filing that reports it",
+   "shares_note": "weighted average diluted shares, millions (a loss year's diluted count equals its basic count, as published)",
+   "no_dividend_quote": "We have never declared or paid cash dividends on our common stock and do not expect to pay dividends on our common stock for the foreseeable future.",
+   "ai_quote": "We plan to leverage our global production network, artificial intelligence (AI) and digital tools to improve cost efficiency."
   }
  ],
  "q4_actuals": [
@@ -608,6 +1650,96 @@
    },
    "quarter_eps_diluted": -0.69,
    "prior_quarter_eps_diluted": -0.37
+  },
+  {
+   "published": "2022-02-24",
+   "source": "MR27",
+   "fy": 2021,
+   "period": {
+    "issuer": "Moderna, Inc.",
+    "start": "2021-01-01",
+    "end": "2021-12-31",
+    "months": 12,
+    "revenue_m": 18471.0,
+    "net_income_m": 12202.0,
+    "eps_diluted": 28.29,
+    "diluted_shares_m": 431.0,
+    "eps_pro_forma": null
+   },
+   "quarter_eps_diluted": 11.29,
+   "prior_quarter_eps_diluted": -0.69
+  },
+  {
+   "published": "2023-02-23",
+   "source": "MR31",
+   "fy": 2022,
+   "period": {
+    "issuer": "Moderna, Inc.",
+    "start": "2022-01-01",
+    "end": "2022-12-31",
+    "months": 12,
+    "revenue_m": 19263.0,
+    "net_income_m": 8362.0,
+    "eps_diluted": 20.12,
+    "diluted_shares_m": 416.0,
+    "eps_pro_forma": null
+   },
+   "quarter_eps_diluted": 3.61,
+   "prior_quarter_eps_diluted": 11.29
+  },
+  {
+   "published": "2024-02-22",
+   "source": "MR35",
+   "fy": 2023,
+   "period": {
+    "issuer": "Moderna, Inc.",
+    "start": "2023-01-01",
+    "end": "2023-12-31",
+    "months": 12,
+    "revenue_m": 6848.0,
+    "net_income_m": -4714.0,
+    "eps_diluted": -12.33,
+    "diluted_shares_m": 382.0,
+    "eps_pro_forma": null
+   },
+   "quarter_eps_diluted": 0.55,
+   "prior_quarter_eps_diluted": 3.61
+  },
+  {
+   "published": "2025-02-14",
+   "source": "MR39",
+   "fy": 2024,
+   "period": {
+    "issuer": "Moderna, Inc.",
+    "start": "2024-01-01",
+    "end": "2024-12-31",
+    "months": 12,
+    "revenue_m": 3236.0,
+    "net_income_m": -3561.0,
+    "eps_diluted": -9.28,
+    "diluted_shares_m": 384.0,
+    "eps_pro_forma": null
+   },
+   "quarter_eps_diluted": -2.91,
+   "prior_quarter_eps_diluted": 0.55
+  },
+  {
+   "published": "2026-02-13",
+   "source": "MR43",
+   "fy": 2025,
+   "period": {
+    "issuer": "Moderna, Inc.",
+    "start": "2025-01-01",
+    "end": "2025-12-31",
+    "months": 12,
+    "revenue_m": 1944.0,
+    "net_income_m": -2822.0,
+    "eps_diluted": -7.26,
+    "diluted_shares_m": 389.0,
+    "eps_pro_forma": null
+   },
+   "quarter_eps_diluted": -2.11,
+   "prior_quarter_eps_diluted": -2.91
   }
  ],
  "interims": [
@@ -778,9 +1910,1451 @@
    "note": "Part III only: not a vintage (no figure the gate reads changes)"
   }
  ],
- "prints": [],
- "guides": [],
+ "prints": [
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-24",
+   "source": "MR27",
+   "release": "2022-02-24",
+   "release_time": "2022-02-24 07:16 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 7211.0,
+    "rev_prior_m": 571.0,
+    "ps_m": 6935.0,
+    "ps_prior_m": 200.0,
+    "rd_m": 648.0,
+    "rd_prior_m": 759.0,
+    "sga_m": 201.0,
+    "sga_prior_m": 79.0,
+    "pti_m": 5410.0,
+    "pti_prior_m": -271.0,
+    "eps_q": 11.29,
+    "eps_q_prior": -0.69,
+    "dil_sh_m": 431.0,
+    "cash_b": 17.6
+   },
+   "sales_b": 7.211,
+   "sales_pct": 1162.9,
+   "product_pct": 3367.5,
+   "other_pct": -25.6,
+   "rd_pct": -14.6,
+   "opex_gap_pp": -1161.6,
+   "pretax_margin": 75.02,
+   "pretax_margin_bp": 12248.5,
+   "next_print": "the Q1 2022 release",
+   "fy_actual": {
+    "fy": 2021,
+    "eps_gaap": 28.29,
+    "revenue_m": 18471.0,
+    "product_m": 17675.0,
+    "pretax_m": 13285.0,
+    "tax_m": 1083.0,
+    "net_income_m": 12202.0,
+    "diluted_shares_m": 431.0,
+    "rd_m": 1991.0,
+    "sga_m": 567.0,
+    "revenue_usd_b": 18.471,
+    "pretax_margin": 71.92,
+    "sales_growth": 2200.2,
+    "one_off_test": {
+     "fy": 2021,
+     "pretax_m": 13285.0,
+     "listed_charges_m": 0.0,
+     "listed_benefits_m": 0.0,
+     "eps_gaap": 28.29,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "MR27",
+     "note": "the release lists no one-off item with a per-share or after-tax figure and prints no adjusted EPS, so the year is GAAP; a loss is excluded"
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-05-04",
+   "source": "MR28",
+   "release": "2022-05-04",
+   "release_time": "2022-05-04 06:58 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 6066.0,
+    "rev_prior_m": 1937.0,
+    "ps_m": 5925.0,
+    "ps_prior_m": 1733.0,
+    "rd_m": 554.0,
+    "rd_prior_m": 401.0,
+    "sga_m": 268.0,
+    "sga_prior_m": 77.0,
+    "pti_m": 4229.0,
+    "pti_prior_m": 1260.0,
+    "eps_q": 8.58,
+    "eps_q_prior": 2.84,
+    "dil_sh_m": 426.0,
+    "cash_b": 19.3
+   },
+   "sales_b": 6.066,
+   "sales_pct": 213.2,
+   "product_pct": 241.9,
+   "other_pct": -30.9,
+   "rd_pct": 38.1,
+   "opex_gap_pp": -141.2,
+   "pretax_margin": 69.72,
+   "pretax_margin_bp": 466.7,
+   "next_print": "the Q2 2022 release"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-08-03",
+   "source": "MR29",
+   "release": "2022-08-03",
+   "release_time": "2022-08-03 07:04 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 4749.0,
+    "rev_prior_m": 4354.0,
+    "ps_m": 4531.0,
+    "ps_prior_m": 4197.0,
+    "rd_m": 710.0,
+    "rd_prior_m": 421.0,
+    "sga_m": 211.0,
+    "sga_prior_m": 121.0,
+    "pti_m": 2474.0,
+    "pti_prior_m": 3063.0,
+    "eps_q": 5.24,
+    "eps_q_prior": 6.46,
+    "dil_sh_m": 419.0,
+    "cash_b": 18.1
+   },
+   "sales_b": 4.749,
+   "sales_pct": 9.1,
+   "product_pct": 8.0,
+   "other_pct": 38.9,
+   "rd_pct": 68.7,
+   "opex_gap_pp": 60.9,
+   "pretax_margin": 52.1,
+   "pretax_margin_bp": -1825.4,
+   "next_print": "the Q3 2022 release"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-11-03",
+   "source": "MR30",
+   "release": "2022-11-03",
+   "release_time": "2022-11-03 07:04 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 3364.0,
+    "rev_prior_m": 4969.0,
+    "ps_m": 3120.0,
+    "ps_prior_m": 4810.0,
+    "rd_m": 820.0,
+    "rd_prior_m": 521.0,
+    "sga_m": 278.0,
+    "sga_prior_m": 168.0,
+    "pti_m": 1217.0,
+    "pti_prior_m": 3552.0,
+    "eps_q": 2.53,
+    "eps_q_prior": 7.7,
+    "dil_sh_m": 412.0,
+    "cash_b": 17.0
+   },
+   "sales_b": 3.364,
+   "sales_pct": -32.3,
+   "product_pct": -35.1,
+   "other_pct": 53.5,
+   "rd_pct": 57.4,
+   "opex_gap_pp": 91.7,
+   "pretax_margin": 36.18,
+   "pretax_margin_bp": -3530.6,
+   "next_print": "the Q4 2022 release"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-23",
+   "source": "MR31",
+   "release": "2023-02-23",
+   "release_time": "2023-02-23 07:03 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 5084.0,
+    "rev_prior_m": 7211.0,
+    "ps_m": 4859.0,
+    "ps_prior_m": 6935.0,
+    "rd_m": 1211.0,
+    "rd_prior_m": 648.0,
+    "sga_m": 375.0,
+    "sga_prior_m": 201.0,
+    "pti_m": 1655.0,
+    "pti_prior_m": 5410.0,
+    "eps_q": 3.61,
+    "eps_q_prior": 11.29,
+    "dil_sh_m": 405.0,
+    "cash_b": 18.2
+   },
+   "sales_b": 5.084,
+   "sales_pct": -29.5,
+   "product_pct": -29.9,
+   "other_pct": -18.5,
+   "rd_pct": 86.9,
+   "opex_gap_pp": 116.3,
+   "pretax_margin": 32.55,
+   "pretax_margin_bp": -4247.1,
+   "next_print": "the Q1 2023 release",
+   "fy_actual": {
+    "fy": 2022,
+    "eps_gaap": 20.12,
+    "revenue_m": 19263.0,
+    "product_m": 18435.0,
+    "pretax_m": 9575.0,
+    "tax_m": 1213.0,
+    "net_income_m": 8362.0,
+    "diluted_shares_m": 416.0,
+    "rd_m": 3295.0,
+    "sga_m": 1132.0,
+    "revenue_usd_b": 19.263,
+    "pretax_margin": 49.71,
+    "sales_growth": 4.3,
+    "one_off_test": {
+     "fy": 2022,
+     "pretax_m": 9575.0,
+     "listed_charges_m": 0.0,
+     "listed_benefits_m": 0.0,
+     "eps_gaap": 20.12,
+     "loss": false,
+     "distorted": false,
+     "kept": true,
+     "source": "MR31",
+     "note": "the release lists no one-off item with a per-share or after-tax figure and prints no adjusted EPS, so the year is GAAP; a loss is excluded"
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-05-04",
+   "source": "MR32",
+   "release": "2023-05-04",
+   "release_time": "2023-05-04 06:33 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 1862.0,
+    "rev_prior_m": 6066.0,
+    "ps_m": 1828.0,
+    "ps_prior_m": 5925.0,
+    "rd_m": 1131.0,
+    "rd_prior_m": 554.0,
+    "sga_m": 305.0,
+    "sga_prior_m": 268.0,
+    "pti_m": -305.0,
+    "pti_prior_m": 4229.0,
+    "eps_q": 0.19,
+    "eps_q_prior": 8.58,
+    "dil_sh_m": 405.0,
+    "cash_b": null
+   },
+   "sales_b": 1.862,
+   "sales_pct": -69.3,
+   "product_pct": -69.2,
+   "other_pct": -75.9,
+   "rd_pct": 104.2,
+   "opex_gap_pp": 144.0,
+   "pretax_margin": -16.38,
+   "pretax_margin_bp": -8609.7,
+   "next_print": "the Q2 2023 release"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-08-03",
+   "source": "MR33",
+   "release": "2023-08-03",
+   "release_time": "2023-08-03 06:33 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 344.0,
+    "rev_prior_m": 4749.0,
+    "ps_m": 293.0,
+    "ps_prior_m": 4531.0,
+    "rd_m": 1148.0,
+    "rd_prior_m": 710.0,
+    "sga_m": 332.0,
+    "sga_prior_m": 211.0,
+    "pti_m": -1749.0,
+    "pti_prior_m": 2474.0,
+    "eps_q": -3.62,
+    "eps_q_prior": 5.24,
+    "dil_sh_m": 381.0,
+    "cash_b": null
+   },
+   "sales_b": 0.344,
+   "sales_pct": -92.8,
+   "product_pct": -93.5,
+   "other_pct": -76.6,
+   "rd_pct": 61.7,
+   "opex_gap_pp": 153.4,
+   "pretax_margin": -508.43,
+   "pretax_margin_bp": -56052.5,
+   "next_print": "the Q3 2023 release"
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-11-02",
+   "source": "MR34",
+   "release": "2023-11-02",
+   "release_time": "2023-11-02 06:33 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 1831.0,
+    "rev_prior_m": 3364.0,
+    "ps_m": 1757.0,
+    "ps_prior_m": 3120.0,
+    "rd_m": 1160.0,
+    "rd_prior_m": 820.0,
+    "sga_m": 442.0,
+    "sga_prior_m": 278.0,
+    "pti_m": -1958.0,
+    "pti_prior_m": 1217.0,
+    "eps_q": -9.53,
+    "eps_q_prior": 2.53,
+    "dil_sh_m": 381.0,
+    "cash_b": 12.8
+   },
+   "sales_b": 1.831,
+   "sales_pct": -45.6,
+   "product_pct": -43.7,
+   "other_pct": -69.7,
+   "rd_pct": 41.5,
+   "opex_gap_pp": 91.5,
+   "pretax_margin": -106.94,
+   "pretax_margin_bp": -14311.3,
+   "next_print": "the Q4 2023 release"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-02-22",
+   "source": "MR35",
+   "release": "2024-02-22",
+   "release_time": "2024-02-22 06:32 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 2811.0,
+    "rev_prior_m": 5084.0,
+    "ps_m": 2793.0,
+    "ps_prior_m": 4859.0,
+    "rd_m": 1406.0,
+    "rd_prior_m": 1211.0,
+    "sga_m": 470.0,
+    "sga_prior_m": 375.0,
+    "pti_m": 70.0,
+    "pti_prior_m": 1655.0,
+    "eps_q": 0.55,
+    "eps_q_prior": 3.61,
+    "dil_sh_m": 395.0,
+    "cash_b": 13.3
+   },
+   "sales_b": 2.811,
+   "sales_pct": -44.7,
+   "product_pct": -42.5,
+   "other_pct": -92.0,
+   "rd_pct": 16.1,
+   "opex_gap_pp": 63.0,
+   "pretax_margin": 2.49,
+   "pretax_margin_bp": -3006.3,
+   "next_print": "the Q1 2024 release",
+   "fy_actual": {
+    "fy": 2023,
+    "eps_gaap": -12.33,
+    "revenue_m": 6848.0,
+    "product_m": 6671.0,
+    "pretax_m": -3942.0,
+    "tax_m": 772.0,
+    "net_income_m": -4714.0,
+    "diluted_shares_m": 382.0,
+    "rd_m": 4845.0,
+    "sga_m": 1549.0,
+    "revenue_usd_b": 6.848,
+    "pretax_margin": -57.56,
+    "sales_growth": -64.5,
+    "one_off_test": {
+     "fy": 2023,
+     "pretax_m": -3942.0,
+     "listed_charges_m": 0.0,
+     "listed_benefits_m": 0.0,
+     "eps_gaap": -12.33,
+     "loss": true,
+     "distorted": false,
+     "kept": false,
+     "source": "MR35",
+     "note": "the release lists no one-off item with a per-share or after-tax figure and prints no adjusted EPS, so the year is GAAP; a loss is excluded"
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-05-02",
+   "source": "MR36",
+   "release": "2024-05-02",
+   "release_time": "2024-05-02 06:31 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 167.0,
+    "rev_prior_m": 1862.0,
+    "ps_m": 167.0,
+    "ps_prior_m": 1828.0,
+    "rd_m": 1063.0,
+    "rd_prior_m": 1131.0,
+    "sga_m": 274.0,
+    "sga_prior_m": 305.0,
+    "pti_m": -1165.0,
+    "pti_prior_m": -305.0,
+    "eps_q": -3.07,
+    "eps_q_prior": 0.19,
+    "dil_sh_m": 382.0,
+    "cash_b": 12.2
+   },
+   "sales_b": 0.167,
+   "sales_pct": -91.0,
+   "product_pct": -90.9,
+   "other_pct": -100.0,
+   "rd_pct": -6.0,
+   "opex_gap_pp": 84.1,
+   "pretax_margin": -697.6,
+   "pretax_margin_bp": -68122.5,
+   "next_print": "the Q2 2024 release"
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-08-01",
+   "source": "MR37",
+   "release": "2024-08-01",
+   "release_time": "2024-08-01 06:31 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 241.0,
+    "rev_prior_m": 344.0,
+    "ps_m": 184.0,
+    "ps_prior_m": 293.0,
+    "rd_m": 1221.0,
+    "rd_prior_m": 1148.0,
+    "sga_m": 268.0,
+    "sga_prior_m": 332.0,
+    "pti_m": -1279.0,
+    "pti_prior_m": -1749.0,
+    "eps_q": -3.33,
+    "eps_q_prior": -3.62,
+    "dil_sh_m": 384.0,
+    "cash_b": 10.8
+   },
+   "sales_b": 0.241,
+   "sales_pct": -29.9,
+   "product_pct": -37.2,
+   "other_pct": 11.8,
+   "rd_pct": 6.4,
+   "opex_gap_pp": 30.6,
+   "pretax_margin": -530.71,
+   "pretax_margin_bp": -2227.5,
+   "next_print": "the Q3 2024 release"
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-11-07",
+   "source": "MR38",
+   "release": "2024-11-07",
+   "release_time": "2024-11-07 06:33 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 1862.0,
+    "rev_prior_m": 1831.0,
+    "ps_m": 1820.0,
+    "ps_prior_m": 1757.0,
+    "rd_m": 1137.0,
+    "rd_prior_m": 1160.0,
+    "sga_m": 281.0,
+    "sga_prior_m": 442.0,
+    "pti_m": 21.0,
+    "pti_prior_m": -1958.0,
+    "eps_q": 0.03,
+    "eps_q_prior": -9.53,
+    "dil_sh_m": 399.0,
+    "cash_b": 9.2
+   },
+   "sales_b": 1.862,
+   "sales_pct": 1.7,
+   "product_pct": 3.6,
+   "other_pct": -43.2,
+   "rd_pct": -2.0,
+   "opex_gap_pp": -13.2,
+   "pretax_margin": 1.13,
+   "pretax_margin_bp": 10806.4,
+   "next_print": "the Q4 2024 release"
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-14",
+   "source": "MR39",
+   "release": "2025-02-14",
+   "release_time": "2025-02-14 06:30 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 966.0,
+    "rev_prior_m": 2811.0,
+    "ps_m": 938.0,
+    "ps_prior_m": 2793.0,
+    "rd_m": 1122.0,
+    "rd_prior_m": 1406.0,
+    "sga_m": 351.0,
+    "sga_prior_m": 470.0,
+    "pti_m": -1184.0,
+    "pti_prior_m": 70.0,
+    "eps_q": -2.91,
+    "eps_q_prior": 0.55,
+    "dil_sh_m": 385.0,
+    "cash_b": 9.5
+   },
+   "sales_b": 0.966,
+   "sales_pct": -65.6,
+   "product_pct": -66.4,
+   "other_pct": 55.6,
+   "rd_pct": -20.2,
+   "opex_gap_pp": 44.1,
+   "pretax_margin": -122.57,
+   "pretax_margin_bp": -12505.8,
+   "next_print": "the Q1 2025 release",
+   "fy_actual": {
+    "fy": 2024,
+    "eps_gaap": -9.28,
+    "revenue_m": 3236.0,
+    "product_m": 3109.0,
+    "pretax_m": -3607.0,
+    "tax_m": -46.0,
+    "net_income_m": -3561.0,
+    "diluted_shares_m": 384.0,
+    "rd_m": 4543.0,
+    "sga_m": 1174.0,
+    "revenue_usd_b": 3.236,
+    "pretax_margin": -111.46,
+    "sales_growth": -52.8,
+    "one_off_test": {
+     "fy": 2024,
+     "pretax_m": -3607.0,
+     "listed_charges_m": 0.0,
+     "listed_benefits_m": 0.0,
+     "eps_gaap": -9.28,
+     "loss": true,
+     "distorted": false,
+     "kept": false,
+     "source": "MR39",
+     "note": "the release lists no one-off item with a per-share or after-tax figure and prints no adjusted EPS, so the year is GAAP; a loss is excluded"
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-05-01",
+   "source": "MR40",
+   "release": "2025-05-01",
+   "release_time": "2025-05-01 06:31 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 108.0,
+    "rev_prior_m": 167.0,
+    "ps_m": 86.0,
+    "ps_prior_m": 167.0,
+    "rd_m": 856.0,
+    "rd_prior_m": 1063.0,
+    "sga_m": 212.0,
+    "sga_prior_m": 274.0,
+    "pti_m": -964.0,
+    "pti_prior_m": -1165.0,
+    "eps_q": -2.52,
+    "eps_q_prior": -3.07,
+    "dil_sh_m": 386.0,
+    "cash_b": 8.4
+   },
+   "sales_b": 0.108,
+   "sales_pct": -35.3,
+   "product_pct": -48.5,
+   "other_pct": null,
+   "rd_pct": -19.5,
+   "opex_gap_pp": 15.2,
+   "pretax_margin": -892.59,
+   "pretax_margin_bp": -19498.8,
+   "next_print": "the Q2 2025 release"
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-08-01",
+   "source": "MR41",
+   "release": "2025-08-01",
+   "release_time": "2025-08-01 07:02 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 142.0,
+    "rev_prior_m": 241.0,
+    "ps_m": 114.0,
+    "ps_prior_m": 184.0,
+    "rd_m": 700.0,
+    "rd_prior_m": 1221.0,
+    "sga_m": 230.0,
+    "sga_prior_m": 268.0,
+    "pti_m": -818.0,
+    "pti_prior_m": -1279.0,
+    "eps_q": -2.13,
+    "eps_q_prior": -3.33,
+    "dil_sh_m": 388.0,
+    "cash_b": 7.5
+   },
+   "sales_b": 0.142,
+   "sales_pct": -41.1,
+   "product_pct": -38.0,
+   "other_pct": -50.9,
+   "rd_pct": -42.7,
+   "opex_gap_pp": 3.5,
+   "pretax_margin": -576.06,
+   "pretax_margin_bp": -4535.1,
+   "next_print": "the Q3 2025 release"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-11-06",
+   "source": "MR42",
+   "release": "2025-11-06",
+   "release_time": "2025-11-06 07:03 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 1016.0,
+    "rev_prior_m": 1862.0,
+    "ps_m": 973.0,
+    "ps_prior_m": 1820.0,
+    "rd_m": 801.0,
+    "rd_prior_m": 1137.0,
+    "sga_m": 268.0,
+    "sga_prior_m": 281.0,
+    "pti_m": -187.0,
+    "pti_prior_m": 21.0,
+    "eps_q": -0.51,
+    "eps_q_prior": 0.03,
+    "dil_sh_m": 390.0,
+    "cash_b": 6.6
+   },
+   "sales_b": 1.016,
+   "sales_pct": -45.4,
+   "product_pct": -46.5,
+   "other_pct": 2.4,
+   "rd_pct": -29.6,
+   "opex_gap_pp": 20.8,
+   "pretax_margin": -18.41,
+   "pretax_margin_bp": -1953.3,
+   "next_print": "the Q4 2025 release"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-13",
+   "source": "MR43",
+   "release": "2026-02-13",
+   "release_time": "2026-02-13 07:02 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 678.0,
+    "rev_prior_m": 966.0,
+    "ps_m": 645.0,
+    "ps_prior_m": 938.0,
+    "rd_m": 775.0,
+    "rd_prior_m": 1122.0,
+    "sga_m": 308.0,
+    "sga_prior_m": 351.0,
+    "pti_m": -799.0,
+    "pti_prior_m": -1184.0,
+    "eps_q": -2.11,
+    "eps_q_prior": -2.91,
+    "dil_sh_m": 392.0,
+    "cash_b": 8.1
+   },
+   "sales_b": 0.678,
+   "sales_pct": -29.8,
+   "product_pct": -31.2,
+   "other_pct": 17.9,
+   "rd_pct": -30.9,
+   "opex_gap_pp": 3.3,
+   "pretax_margin": -117.85,
+   "pretax_margin_bp": 472.1,
+   "next_print": "the Q1 2026 release",
+   "fy_actual": {
+    "fy": 2025,
+    "eps_gaap": -7.26,
+    "revenue_m": 1944.0,
+    "product_m": 1818.0,
+    "pretax_m": -2768.0,
+    "tax_m": 54.0,
+    "net_income_m": -2822.0,
+    "diluted_shares_m": 389.0,
+    "rd_m": 3132.0,
+    "sga_m": 1018.0,
+    "revenue_usd_b": 1.944,
+    "pretax_margin": -142.39,
+    "sales_growth": -39.9,
+    "one_off_test": {
+     "fy": 2025,
+     "pretax_m": -2768.0,
+     "listed_charges_m": 0.0,
+     "listed_benefits_m": 0.0,
+     "eps_gaap": -7.26,
+     "loss": true,
+     "distorted": false,
+     "kept": false,
+     "source": "MR43",
+     "note": "the release lists no one-off item with a per-share or after-tax figure and prints no adjusted EPS, so the year is GAAP; a loss is excluded"
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-05-01",
+   "source": "MR44",
+   "release": "2026-05-01",
+   "release_time": "2026-05-01 06:32 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 389.0,
+    "rev_prior_m": 108.0,
+    "ps_m": 352.0,
+    "ps_prior_m": 86.0,
+    "rd_m": 649.0,
+    "rd_prior_m": 856.0,
+    "sga_m": 173.0,
+    "sga_prior_m": 212.0,
+    "pti_m": -1334.0,
+    "pti_prior_m": -964.0,
+    "eps_q": -3.4,
+    "eps_q_prior": -2.52,
+    "dil_sh_m": 395.0,
+    "cash_b": 7.5
+   },
+   "sales_b": 0.389,
+   "sales_pct": 260.2,
+   "product_pct": 309.3,
+   "other_pct": 68.2,
+   "rd_pct": -24.2,
+   "opex_gap_pp": -283.2,
+   "pretax_margin": -342.93,
+   "pretax_margin_bp": 54966.2,
+   "next_print": "the Q2 2026 release"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-07-31",
+   "source": "MR45",
+   "release": "2026-07-31",
+   "release_time": "2026-07-31 07:03 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 145.0,
+    "rev_prior_m": 142.0,
+    "ps_m": 94.0,
+    "ps_prior_m": 114.0,
+    "rd_m": 651.0,
+    "rd_prior_m": 700.0,
+    "sga_m": 216.0,
+    "sga_prior_m": 230.0,
+    "pti_m": -767.0,
+    "pti_prior_m": -818.0,
+    "eps_q": -1.97,
+    "eps_q_prior": -2.13,
+    "dil_sh_m": 398.0,
+    "cash_b": 6.9
+   },
+   "sales_b": 0.145,
+   "sales_pct": 2.1,
+   "product_pct": -17.5,
+   "other_pct": 82.1,
+   "rd_pct": -7.0,
+   "opex_gap_pp": -8.9,
+   "pretax_margin": -528.97,
+   "pretax_margin_bp": 4709.1,
+   "next_print": "the Q3 2026 release"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-11-06",
+   "source": "MR46",
+   "release": "2026-11-06",
+   "release_time": "2026-11-06 06:47 ET (before the open); a live conference call and webcast at 8:00 a.m. ET",
+   "raw": {
+    "rev_m": 1313.0,
+    "rev_prior_m": 1016.0,
+    "ps_m": 1273.0,
+    "ps_prior_m": 973.0,
+    "rd_m": 583.0,
+    "rd_prior_m": 801.0,
+    "sga_m": 282.0,
+    "sga_prior_m": 268.0,
+    "pti_m": 171.0,
+    "pti_prior_m": -187.0,
+    "eps_q": 0.38,
+    "eps_q_prior": -0.51,
+    "dil_sh_m": 430.0,
+    "cash_b": 8.0
+   },
+   "sales_b": 1.313,
+   "sales_pct": 29.2,
+   "product_pct": 30.8,
+   "other_pct": -7.0,
+   "rd_pct": -27.2,
+   "opex_gap_pp": -48.3,
+   "pretax_margin": 13.02,
+   "pretax_margin_bp": 3142.9,
+   "next_print": "the Q4 2026 release"
+  }
+ ],
+ "guides": [
+  {
+   "published": "2022-01-10",
+   "source": "MR47",
+   "fy": 2021,
+   "quote": "Product Sales: Product sales for 2021 were approximately $17.5 billion (unaudited).",
+   "field": true,
+   "kind": "fy",
+   "basis": "product_sales",
+   "usd_b": [
+    17.5,
+    17.5
+   ],
+   "note": "the year just ended before its Q4 release: a point guide (the UPS, LLY and OKE pre-announcement rule)"
+  },
+  {
+   "published": "2022-01-10",
+   "source": "MR47",
+   "fy": 2022,
+   "quote": "Moderna has signed 2022 APAs for product sales of approximately $18.5 billion",
+   "field": false,
+   "why": "advance purchase agreements signed, a contract total, not a revenue expectation"
+  },
+  {
+   "published": "2022-02-24",
+   "source": "MR27",
+   "fy": 2022,
+   "quote": "Moderna has signed 2022 APAs for product sales of approximately $19 billion and approximately $3 billion in options (probabilized)",
+   "field": false,
+   "why": "a contract total; the release's own forward-looking statement says the amounts 'should not be construed as expected 2022 revenue'",
+   "disclaimer": "anticipated vaccine deliveries under advance purchase agreements and options in 2022 and the associated dollar amounts to be received, which should not be construed as expected 2022 revenue"
+  },
+  {
+   "published": "2022-05-04",
+   "source": "MR28",
+   "fy": 2022,
+   "quote": "Advanced Purchase Agreements (APAs): Moderna’s 2022 APAs for product sales are approximately $21 billion.",
+   "field": false,
+   "why": "a contract total (read as the Q4 2021 release's APAs), not a revenue expectation"
+  },
+  {
+   "published": "2022-08-03",
+   "source": "MR29",
+   "fy": 2022,
+   "quote": "Moderna’s APAs for product sales for which we expect to make delivery in 2022 are approximately $21 billion.",
+   "field": false,
+   "why": "a contract total (read as the Q4 2021 release's APAs), not a revenue expectation"
+  },
+  {
+   "published": "2022-11-03",
+   "source": "MR30",
+   "fy": 2022,
+   "quote": "Revenue from Moderna’s APAs for product sales for anticipated delivery in 2022 are expected to be $18-19 billion, reflecting deferrals of $2-$3 billion to 2023.",
+   "field": true,
+   "kind": "fy",
+   "basis": "product_sales",
+   "usd_b": [
+    18.0,
+    19.0
+   ],
+   "note": "the first statement of expected 2022 revenue (from the APAs, the only product sales)"
+  },
+  {
+   "published": "2022-11-03",
+   "source": "MR30",
+   "fy": 2023,
+   "quote": "Confirmed APAs, as well as previously deferred product sales, currently represent $4.5-$5.5 billion in anticipated product sales in 2023. The Company expects additional sales",
+   "field": false,
+   "why": "contracted sales with additional sales expected: a floor"
+  },
+  {
+   "published": "2023-01-09",
+   "source": "MR48",
+   "fy": 2022,
+   "quote": "2022 COVID-19 vaccine sales of approximately $18.4 billion (unaudited)",
+   "field": true,
+   "kind": "fy",
+   "basis": "product_sales",
+   "usd_b": [
+    18.4,
+    18.4
+   ],
+   "note": "the year just ended before its Q4 release: a point guide (the pre-announcement rule); COVID-19 vaccine sales were the year's product sales"
+  },
+  {
+   "published": "2023-01-09",
+   "source": "MR48",
+   "fy": 2023,
+   "quote": "Reiterating 2023 expected minimum COVID-19 vaccines sales of approximately $5.0 billion",
+   "field": false,
+   "why": "'minimum': a one-sided bound, no field (the UNH, WM and AXP bound rule)"
+  },
+  {
+   "published": "2023-02-23",
+   "source": "MR31",
+   "fy": 2023,
+   "quote": "The Company has COVID vaccine sales of approximately $5 billion currently contracted for 2023 delivery",
+   "field": false,
+   "why": "a contract total, with additional sales opportunities named: a floor"
+  },
+  {
+   "published": "2023-02-23",
+   "source": "MR31",
+   "fy": 2023,
+   "quote": "The Company expects product sales in the first half of 2023 of approximately $2.0 billion.",
+   "field": false,
+   "why": "a half-year figure: neither a quarter nor the fiscal year (no figure is derived from it)"
+  },
+  {
+   "published": "2023-05-04",
+   "source": "MR32",
+   "fy": 2023,
+   "quote": "second quarter 2023 sales are expected to be between $0.2-$0.3 billion",
+   "field": true,
+   "kind": "q",
+   "basis": "product_sales",
+   "quarter": "Q2 2023",
+   "q": 2,
+   "usd_b": [
+    0.2,
+    0.3
+   ],
+   "note": "the next quarter's product sales, method r2's first BASE input, read against the same quarter a year earlier"
+  },
+  {
+   "published": "2023-08-03",
+   "source": "MR33",
+   "fy": 2023,
+   "quote": "The Company is expecting 2023 COVID-19 sales of $6 billion to $8 billion, dependent on U.S. vaccination rates.",
+   "field": true,
+   "kind": "fy",
+   "basis": "product_sales",
+   "usd_b": [
+    6.0,
+    8.0
+   ]
+  },
+  {
+   "published": "2023-10-16",
+   "source": "MR49",
+   "fy": 2023,
+   "quote": "Moderna remains comfortable that its guided wide range of $6 billion to $8 billion for anticipated revenues from sale of its COVID-19 vaccine for the full year 2023",
+   "field": false,
+   "why": "words reaffirming the August range, which stands"
+  },
+  {
+   "published": "2023-11-02",
+   "source": "MR34",
+   "fy": 2023,
+   "quote": "The Company now expects product sales of at least $6 billion for 2023.",
+   "field": false,
+   "why": "'at least': a one-sided bound, so the last numeric range ($6-8 billion) stands (the WM 2016 reading)"
+  },
+  {
+   "published": "2023-11-02",
+   "source": "MR34",
+   "fy": 2024,
+   "quote": "Moderna is projecting approximately $4 billion in sales in 2024",
+   "field": true,
+   "kind": "fy",
+   "basis": "product_sales",
+   "usd_b": [
+    4.0,
+    4.0
+   ],
+   "note": "a guide for the year after the current one: used only once FY2024 is the current year"
+  },
+  {
+   "published": "2024-01-08",
+   "source": "MR50",
+   "fy": 2023,
+   "quote": "Company announces product sales for 2023 of approximately $6.7 billion (unaudited)",
+   "field": true,
+   "kind": "fy",
+   "basis": "product_sales",
+   "usd_b": [
+    6.7,
+    6.7
+   ],
+   "note": "the year just ended before its Q4 release: a point guide (the pre-announcement rule)"
+  },
+  {
+   "published": "2024-01-08",
+   "source": "MR50",
+   "fy": 2024,
+   "quote": "Company reiterates 2024 expected product sales of approximately $4 billion",
+   "field": true,
+   "kind": "fy",
+   "basis": "product_sales",
+   "usd_b": [
+    4.0,
+    4.0
+   ]
+  },
+  {
+   "published": "2024-02-22",
+   "source": "MR35",
+   "fy": 2024,
+   "quote": "Revenue: The Company expects revenue of approximately $4 billion for 2024 from its respiratory franchise.",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "usd_b": [
+    4.0,
+    4.0
+   ]
+  },
+  {
+   "published": "2024-05-02",
+   "source": "MR36",
+   "fy": 2024,
+   "quote": "Revenue: The Company reaffirms its 2024 expected revenue of approximately $4 billion from its respiratory franchise",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "usd_b": [
+    4.0,
+    4.0
+   ]
+  },
+  {
+   "published": "2024-05-02",
+   "source": "MR36",
+   "fy": 2024,
+   "quote": "now expects approximately $0.3 billion in net sales in the first half of the year",
+   "field": false,
+   "why": "a half-year figure (no figure is derived from it)"
+  },
+  {
+   "published": "2024-08-01",
+   "source": "MR37",
+   "fy": 2024,
+   "quote": "Net Sales: The Company revises its 2024 expected net product sales to $3.0 to $3.5 billion from its respiratory franchise.",
+   "field": true,
+   "kind": "fy",
+   "basis": "product_sales",
+   "usd_b": [
+    3.0,
+    3.5
+   ]
+  },
+  {
+   "published": "2024-08-01",
+   "source": "MR37",
+   "fy": 2024,
+   "quote": "For the second half of the year, it expects a sales split of 40-50% in the third quarter",
+   "field": false,
+   "why": "a share of the half-year, no quarter figure (none is derived)"
+  },
+  {
+   "published": "2024-09-12",
+   "source": "MR51",
+   "fy": 2025,
+   "quote": "Revenue: The Company expects 2025 revenue of $2.5 billion to $3.5 billion.",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "usd_b": [
+    2.5,
+    3.5
+   ],
+   "note": "a guide for the year after the current one: used only once FY2025 is the current year"
+  },
+  {
+   "published": "2024-09-12",
+   "source": "MR51",
+   "fy": 2026,
+   "quote": "For 2026-2028 the Company expects a compounded annual growth rate of more than 25% or more",
+   "field": false,
+   "why": "'more than': a one-sided bound over three years, no field"
+  },
+  {
+   "published": "2024-11-07",
+   "source": "MR38",
+   "fy": 2024,
+   "quote": "Net Sales: The Company reiterates its 2024 expected net product sales of $3.0 to $3.5 billion from its respiratory franchise.",
+   "field": true,
+   "kind": "fy",
+   "basis": "product_sales",
+   "usd_b": [
+    3.0,
+    3.5
+   ]
+  },
+  {
+   "published": "2025-01-13",
+   "source": "MR52",
+   "fy": 2024,
+   "quote": "Achieved 2024 product sales of $3.0 to 3.1 billion (unaudited)",
+   "field": true,
+   "kind": "fy",
+   "basis": "product_sales",
+   "usd_b": [
+    3.0,
+    3.1
+   ],
+   "note": "the year just ended before its Q4 release: a guide (the pre-announcement rule)"
+  },
+  {
+   "published": "2025-01-13",
+   "source": "MR52",
+   "fy": 2025,
+   "quote": "Updates 2025 expected revenue range to $1.5 to 2.5 billion",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "usd_b": [
+    1.5,
+    2.5
+   ]
+  },
+  {
+   "published": "2025-02-14",
+   "source": "MR39",
+   "fy": 2025,
+   "quote": "Revenue: The Company reiterates 2025 expected revenue of $1.5 to $2.5 billion.",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "usd_b": [
+    1.5,
+    2.5
+   ]
+  },
+  {
+   "published": "2025-02-14",
+   "source": "MR39",
+   "fy": 2025,
+   "quote": "Moderna expects revenue of approximately $0.2 billion in the first half of the year",
+   "field": false,
+   "why": "a half-year figure (no figure is derived from it)"
+  },
+  {
+   "published": "2025-05-01",
+   "source": "MR40",
+   "fy": 2025,
+   "quote": "Revenue: The Company reiterates 2025 expected revenue of $1.5 to $2.5 billion.",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "usd_b": [
+    1.5,
+    2.5
+   ]
+  },
+  {
+   "published": "2025-08-01",
+   "source": "MR41",
+   "fy": 2025,
+   "quote": "Revenue: The Company updated its 2025 projected revenue range to $1.5 to $2.2 billion",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "usd_b": [
+    1.5,
+    2.2
+   ]
+  },
+  {
+   "published": "2025-11-06",
+   "source": "MR42",
+   "fy": 2025,
+   "quote": "Revenue: The Company narrowed its 2025 projected revenue range from $1.5 to $2.2 billion to $1.6 to $2.0 billion",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "usd_b": [
+    1.6,
+    2.0
+   ]
+  },
+  {
+   "published": "2025-11-20",
+   "source": "MR53",
+   "fy": 2026,
+   "quote": "targeting up to 10% revenue growth in 2026",
+   "field": false,
+   "why": "'up to': a one-sided bound, no field"
+  },
+  {
+   "published": "2026-01-05",
+   "source": "MR54",
+   "fy": 2025,
+   "quote": "For 2025, we are aiming at a projected revenue range of $1.6 to $2.0 billion",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "usd_b": [
+    1.6,
+    2.0
+   ]
+  },
+  {
+   "published": "2026-01-12",
+   "source": "MR55",
+   "fy": 2025,
+   "quote": "Expects 2025 revenue of approximately $1.9 billion (unaudited)",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "usd_b": [
+    1.9,
+    1.9
+   ],
+   "note": "the year just ended before its Q4 release: a point guide (the pre-announcement rule)"
+  },
+  {
+   "published": "2026-01-12",
+   "source": "MR55",
+   "fy": 2026,
+   "quote": "Reiterates plan to deliver up to 10% revenue growth and GAAP operating expense reductions in 2026",
+   "field": false,
+   "why": "'up to': a one-sided bound, no field"
+  },
+  {
+   "published": "2026-02-13",
+   "source": "MR43",
+   "fy": 2026,
+   "quote": "Revenue: The Company is targeting up to 10% growth from 2025 revenue",
+   "field": false,
+   "why": "'up to': a one-sided bound, no field"
+  },
+  {
+   "published": "2026-05-01",
+   "source": "MR44",
+   "fy": 2026,
+   "quote": "Revenue: The Company is targeting up to 10% growth from 2025 revenue",
+   "field": false,
+   "why": "'up to': a one-sided bound, no field"
+  },
+  {
+   "published": "2026-07-31",
+   "source": "MR45",
+   "fy": 2026,
+   "quote": "Revenue: The Company is targeting up to 10% growth from 2025 revenue",
+   "field": false,
+   "why": "'up to': a one-sided bound, no field"
+  },
+  {
+   "published": "2026-11-06",
+   "source": "MR46",
+   "fy": 2026,
+   "quote": "Revenue: The Company now expects total revenue growth of 15% to 25% in 2026",
+   "field": true,
+   "kind": "fy",
+   "basis": "revenue",
+   "growth_pct": [
+    15.0,
+    25.0
+   ]
+  }
+ ],
  "dividends": [],
- "events": [],
- "splits": []
+ "events": [
+  {
+   "published": "2022-02-24",
+   "source": "MR27",
+   "kind": "buyback",
+   "quote": "The Board of Directors has authorized a new share repurchase program for $3 billion to return excess capital to shareholders.",
+   "note": "text only: repurchases reach BASE through the diluted share count"
+  },
+  {
+   "published": "2022-08-03",
+   "source": "MR29",
+   "kind": "buyback",
+   "quote": "The Board of Directors has authorized an additional share repurchase program for $3 billion in August 2022",
+   "note": "text only: repurchases reach BASE through the diluted share count"
+  },
+  {
+   "published": "2025-11-25",
+   "source": "MR56",
+   "kind": "debt",
+   "quote": "The Credit Agreement provides for a $1,500,000,000 credit facility of which $600,000,000 will be funded as an initial term loan",
+   "note": "balance text only"
+  },
+  {
+   "published": "2026-09-02",
+   "source": "MR57",
+   "kind": "debt",
+   "quote": "completed its previously announced private offering (the “Offering”) of $3,000,000,000 aggregate principal amount of 0.00% Convertible Senior Notes due 2032",
+   "note": "balance text only; the notes' conversion shares enter no share count before they are issued"
+  }
+ ],
+ "splits": [],
+ "rule_t": {
+  "revenue": {
+   "unit": 1,
+   "lower_is_better": false,
+   "what": "total revenue growth",
+   "values": {
+    "2017": 89.88,
+    "2018": -34.38,
+    "2019": -55.58,
+    "2020": 1238.33,
+    "2021": 2200.25
+   },
+   "thresholds": {
+    "BEAR": -201,
+    "BASE": -56,
+    "BULL": 90,
+    "XBULL": 2200
+   }
+  },
+  "other_revenue": {
+   "unit": 1,
+   "lower_is_better": false,
+   "what": "total revenue less product sales (grant, collaboration and other revenue) growth",
+   "values": {
+    "2017": 89.88,
+    "2018": -34.38,
+    "2019": -55.58,
+    "2020": 905.0,
+    "2021": 32.01
+   },
+   "thresholds": {
+    "BEAR": -143,
+    "BASE": -56,
+    "BULL": 32,
+    "XBULL": 905
+   }
+  },
+  "rd": {
+   "unit": 1,
+   "lower_is_better": true,
+   "what": "research and development expense growth (lower is better)",
+   "values": {
+    "2017": 49.41,
+    "2018": 10.63,
+    "2019": 9.23,
+    "2020": 176.21,
+    "2021": 45.33
+   },
+   "thresholds": {
+    "BEAR": 307,
+    "BASE": 176,
+    "BULL": 45,
+    "XBULL": 9
+   }
+  },
+  "opex_gap": {
+   "unit": 1,
+   "lower_is_better": true,
+   "what": "research and development plus selling, general and administrative (general and administrative to 2019) expense growth less total revenue growth, in points (lower is better)",
+   "values": {
+    "2017": -46.83,
+    "2018": 49.77,
+    "2019": 66.1,
+    "2020": -1081.23,
+    "2021": -2136.07
+   },
+   "thresholds": {
+    "BEAR": 179,
+    "BASE": 66,
+    "BULL": -47,
+    "XBULL": -2136
+   }
+  },
+  "pretax_margin": {
+   "unit": 10,
+   "lower_is_better": false,
+   "what": "the change in income (loss) before income taxes on total revenue, in basis points",
+   "values": {
+    "2017": 7412.6,
+    "2018": -16022.8,
+    "2019": -57373.0,
+    "2020": 76568.1,
+    "2021": 16457.6
+   },
+   "thresholds": {
+    "BEAR": -122160,
+    "BASE": -57370,
+    "BULL": 7410,
+    "XBULL": 76570
+   }
+  }
+ },
+ "rule_t_years": {
+  "years": {
+   "2016": {
+    "source": "MR10",
+    "revenue_m": 108.396,
+    "product_m": 0.0,
+    "rd_m": 274.717,
+    "sga_m": 57.45,
+    "pretax_m": -215.168
+   },
+   "2017": {
+    "source": "MR10",
+    "revenue_m": 205.825,
+    "product_m": 0.0,
+    "rd_m": 410.459,
+    "sga_m": 64.722,
+    "pretax_m": -255.996
+   },
+   "2018": {
+    "source": "MR12",
+    "revenue_m": 135.068,
+    "product_m": 0.0,
+    "rd_m": 454.082,
+    "sga_m": 94.252,
+    "pretax_m": -384.408
+   },
+   "2019": {
+    "source": "MR22",
+    "revenue_m": 60.0,
+    "product_m": 0.0,
+    "rd_m": 496.0,
+    "sga_m": 110.0,
+    "pretax_m": -515.0
+   },
+   "2020": {
+    "source": "MR22",
+    "revenue_m": 803.0,
+    "product_m": 200.0,
+    "rd_m": 1370.0,
+    "sga_m": 188.0,
+    "pretax_m": -744.0
+   },
+   "2021": {
+    "source": "MR22",
+    "revenue_m": 18471.0,
+    "product_m": 17675.0,
+    "rd_m": 1991.0,
+    "sga_m": 567.0,
+    "pretax_m": 13285.0
+   }
+  },
+  "note": "2017-2021 changes, from the filings public on 2022-02-25 (the first built date): 2016-2017 the FY2019 10-K's Item 6 (G&A), 2018 the FY2020 10-K's statement, 2019-2021 the FY2021 10-K's statement (SG&A); start-up years in (the CRM and META rule), ASC 606 from 2019 without restatement (a seam, as published)"
+ },
+ "_doc_2226": "Appended by retro/generators/mrna/gen_mrna_2226.py (retro/README.md, \"MRNA 2022-2026\"): the FY2021-FY2025 10-K vintages with their model fields, the Q4 releases' years, 20 prints (Q4 2021 to Q3 2026), the revenue guides and the guide statements that give no field, the balance-sheet events (text only) and rule T. Every earlier fact is unchanged (asserted by the generator)."
 }
