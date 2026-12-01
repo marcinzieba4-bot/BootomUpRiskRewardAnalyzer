@@ -131,8 +131,8 @@ maximum drawdown inside two years was -25.1%.
   and 2021 (33 of 52); the RICH dates of 2020 held best (40 of 53), bought at 18-20x the GAAP guide and flat over two years.
 - **The legacy tiers did sort, in order:** BUY/ACCUMULATE +42-50%, WATCHLIST +27.9%, AVOID +11.2% median two-year return; the tiers
   move with Ratio B and the EPP distance within RICH, where the class does not.
-- **Every class made money again** (2018-2021 GAAP EPS rose from $12.62 to $12.31-12.88 flat; the returns came from the multiple and
-  the dividend, about 3%/yr).
+- **Every class made money again** (GAAP EPS was flat: FY2018 $12.62, FY2019 $12.88, FY2020 $12.31; the returns came from the multiple
+  and the dividend, about 3%/yr).
 
 Hypotheses (for the owner to test across tickers, never to fold back):
 1. **Within a single class the tier carries the information.** With the class stuck on RICH (the GAAP guide at 15-22x against a 14.5-16.4x
