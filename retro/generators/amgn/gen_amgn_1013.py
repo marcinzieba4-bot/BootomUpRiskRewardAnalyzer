@@ -677,7 +677,8 @@ for d in DIVS:
 for fy, (acc, sid) in TENK.items():
     if DIV_10K[fy]:
         SOURCES[sid]["supports"] += f"; the quarterly dividend ${DIV_10K[fy][0]:.2f} declared in December {fy}"
-SOURCES["AM51"]["supports"] += ("; the 10-K/A of 2013-07-31 amends only Exhibit 10.54 ('" + TENKA_QUOTE + "'), so it is no vintage")
+# (the 10-K/A of 2013-07-31 is named in the README only: a source dated 2013-02-28 must not name a later filing, which retro_tool run
+# caught in a first draft of this line)
 
 # ── assemble: every earlier fact unchanged, appended in publication order ──
 F = copy.deepcopy(BASE)
