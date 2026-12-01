@@ -28,12 +28,14 @@ U.S. and international product sales growth is each release's product sales tabl
 release, which splits only the current quarter by region, the year-ago split is the year-ago release's own; AMGN 2010-2013). A Q4
 release that prints the prior year's EPS restated ('restates_eps': the Q4 2009 release's FY2008, FSP APB 14-1) restates it in the
 history until the 10-K. From CLOUD's live date (2012-10-30) the 'why' quotes every live theme's registered scope; from 2015 ECOMMERCE,
-STREAMING and ENERGY_TRANSITION join it, read on the 10-Ks as out of scope (AMGN 2014-2017). From Q2 2016 the company calls its
-adjusted figures 'non-GAAP' ('eps_adj_label'); the 8-K of 2017-12-22 (U.S. tax reform) is a guide with words only, so the Q3 2017
-GAAP range stands.
+STREAMING and ENERGY_TRANSITION join it, read on the 10-Ks as out of scope (AMGN 2014-2017), and from 2020 EV and CRYPTO (AMGN
+2018-2021; from the FY2019 10-K its one cloud sentence, Amgen's own information technology, is quoted: 'cloud_quote'). From Q2 2016
+the company calls its adjusted figures 'non-GAAP' ('eps_adj_label'; from 2018 a guide states what they remove: 'adj_why'); the 8-K
+of 2017-12-22 (U.S. tax reform) is a guide with words only, so the Q3 2017 GAAP range stands. FY2017 is excluded as a year distorted
+by the 2017 Tax Act charge (its own days leave the window, "ex-FY17"; AMGN 2018-2021).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
-is the first trading day after it. Every earnings 8-K of 2007-2017 but one was accepted after the close, so each print is dated the
+is the first trading day after it. Every earnings 8-K of 2007-2021 but one was accepted after the close, so each print is dated the
 next trading day (its 'published' date), and a print dated a Friday meets that Friday's close; the Q2 2011 release was accepted
 before the open of Friday 2011-07-29 and meets that day's close.
 
@@ -44,6 +46,7 @@ Usage
   python3 retro/build_amgn.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_amgn.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_amgn.py --weekly 2014-01-01 2017-12-31
+  python3 retro/build_amgn.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AMGN/<AS_OF>
 """
 import argparse
@@ -289,8 +292,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if guides:
         bits = ([f"GAAP EPS ${eps_rng(*ge['eps_guide'])}" + (" (a loss: no P/E, so not used)" if loss_guide else "")]
                 if ge else ["no GAAP EPS range in numbers"]) + \
-               ([f"the company's {ga.get('eps_adj_label', 'adjusted')} EPS ${eps_rng(*ga['eps_adj'])} (shown only: it also "
-                 f"removes stock option expense and the amortization of acquired intangible assets, which recur)"] if ga else []) + \
+               ([f"the company's {ga.get('eps_adj_label', 'adjusted')} EPS ${eps_rng(*ga['eps_adj'])} (shown only: " +
+                 ga.get("adj_why", "it also removes stock option expense and the amortization of acquired intangible assets, "
+                                   "which recur") + ")"] if ga else []) + \
                ([f"{gr['rev_label']} {usd_rng(*gr['rev_guide_usd_b'])} ({pct_range(*fwd)} on {fy_prev_s}'s ${last_rev:.2f}B)"]
                 if gr else []) + \
                ([f"revenue range withdrawn ('{gx['rev_withdrawn']}', {gx['doc']})"] if withdrawn else []) + \
@@ -346,18 +350,24 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     # (AMGN 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION read on the FY2013-FY2016 10-Ks: none names e-commerce, streaming,
     # climate change or greenhouse gases (gen_amgn_1417.py asserts it on each 10-K's text), so each is out of scope, text only
+    # (AMGN 2018-2021) EV and CRYPTO read on the FY2019-FY2020 10-Ks: none names electric vehicles, cryptocurrencies or blockchains
+    # (gen_amgn_1821.py asserts it); from the FY2019 10-K the one cloud sentence is Amgen's own information technology, quoted
     theme_words = {"CLOUD": "cloud computing", "ECOMMERCE": "e-commerce", "STREAMING": "streaming",
-                   "ENERGY_TRANSITION": "climate change or greenhouse gases"}
+                   "ENERGY_TRANSITION": "climate change or greenhouse gases", "EV": "electric vehicles",
+                   "CRYPTO": "cryptocurrencies or blockchains"}
     assert {k for _, k, _ in live} <= {"OFFSHORE"} | set(theme_words), (as_of, "a live theme needs its scope reading for Amgen first", live)
     why = h["why"]
     if [k for _, k, _ in live] != ["OFFSHORE"]:   # from CLOUD's 2012-10-30: every live theme with its registered scope (the NEE,
                                                   # NEM and LLY 2010-2013 wording); no Amgen 10-K to the FY2016 one names cloud
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
-        words = [theme_words[k] for _, k, _ in live if k in theme_words]
+        quoted = {"CLOUD"} if h.get("cloud_quote") else set()
+        words = [theme_words[k] for _, k, _ in live if k in theme_words and k not in quoted]
         words = words[0] if len(words) == 1 else ", ".join(words[:-1]) + ", " + words[-1]
+        cloud = (f"; the {h['cloud_doc']} names cloud services only as Amgen's own information technology: "
+                 f"'{h['cloud_quote']}'" if quoted else "")
         why += ("; no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, "
-                f"{scopes}: none names a drug maker, and no Amgen 10-K to this date names {words}), so the watch list is "
-                "empty")
+                f"{scopes}: none names a drug maker, and no Amgen 10-K to this date names {words}{cloud}), so the watch list "
+                "is empty")
     cat3 = (f"(3) {fy_now} GAAP EPS guide ${eps_rng(*ge['eps_guide'])} ({ge['doc']})" + (": a loss, no P/E" if loss_guide else "")
             if ge else f"(3) A numeric {fy_now} GAAP EPS guide — none yet")
     cat4 = (f"(4) Pre-tax margin — {latest['pretax_margin']:.2f}% in {latest['quarter']} ({latest['pretax_margin_bp']:+.1f}bp): "
