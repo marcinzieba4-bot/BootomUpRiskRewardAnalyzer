@@ -749,7 +749,9 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                            eps_distorted_quote="PLANTED", eps_distorted_note="PLANTED", fx_words_quote="PLANTED",
                            # (SYK 2018-2021) a withdrawal, and a range stated from an earlier base year
                            withdrawn=True, withdrawn_note="PLANTED", withdrawn_quote="PLANTED", rev_stated=[-50, -40],
-                           rev_base_pct=-99.0, rev_base_note="PLANTED"),
+                           rev_base_pct=-99.0, rev_base_note="PLANTED",
+                           # (SYK 2022-2026) an acquisition's sales beside the organic range (text only)
+                           acq_quote="PLANTED", acq_note="PLANTED"),
                "CAT": dict(rev_guide_usd_b=[0.1, 0.2], rev_guide_pct=[-50, -40], rev_growth_base_b=0.01, rev_growth_base_note="PLANTED",
                            eps_growth=[-99, -98], eps_growth_base=0.01, eps_growth_base_note="PLANTED", eps_guide_note="PLANTED",
                            rev_words="PLANTED", note="PLANTED"),
@@ -2629,9 +2631,11 @@ try:
                  why="PLANTED", cloud_note="PLANTED", segment_note="PLANTED",   # (SYK 2010-2013) the theme and segment notes
                  # (SYK 2014-2017) the live themes' absent words, the theme note and an excluded year
                  theme_words_absent={k: ["PLANTED"] for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",
-                                                              "EV", "CRYPTO")},   # (SYK 2018-2021) EV and CRYPTO
+                                                              "EV", "CRYPTO",   # (SYK 2018-2021) EV and CRYPTO
+                                                              "GENAI", "GLP1")},   # (SYK 2022-2026) GENAI and GLP1
                  theme_note="PLANTED", eps_excluded={"2098": "PLANTED"},
-                 theme_quotes={k: "PLANTED" for k in ("CLOUD", "ENERGY_TRANSITION", "EV", "CRYPTO")})   # (SYK 2018-2021)
+                 theme_quotes={k: "PLANTED" for k in ("CLOUD", "ENERGY_TRANSITION", "EV", "CRYPTO",   # (SYK 2018-2021)
+                                                      "GENAI", "GLP1")})   # (SYK 2022-2026)
         last["fy_actual"]["eps_excluded"] = "PLANTED"     # (SYK 2014-2017) the planted year read as excluded
         v["shares_published"]["2099"] = later
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
@@ -2642,7 +2646,8 @@ try:
                                 "eps_guide_amort": [0.01, 0.01], "eps_guide_amort_note": "PLANTED",   # (SYK 2014-2017)
                                 "eps_guide_amort_quote": "PLANTED", "eps_distorted_quote": "PLANTED", "eps_distorted_note": "PLANTED",
                                 "withdrawn": True, "withdrawn_note": "PLANTED", "withdrawn_quote": "PLANTED",   # (SYK 2018-2021)
-                                "rev_stated": [-50, -50], "rev_base_pct": -99.0, "rev_base_note": "PLANTED"})
+                                "rev_stated": [-50, -50], "rev_base_pct": -99.0, "rev_base_note": "PLANTED",
+                                "acq_quote": "PLANTED", "acq_note": "PLANTED"})   # (SYK 2022-2026) an acquisition's sales (text)
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "LMT":    # absurd full-year actuals on the planted print, for the year after the latest vintage before CUTOFF, and a later
                            # vintage whose every text and figure the models quote is planted (LMT 2008-2009)

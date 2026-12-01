@@ -57,6 +57,13 @@ organic sales ranges are stated 'from 2019' and read as growth on 2020 through F
 'rev_base_pct'); a year-ago loss measures the quarter's EPS growth on its absolute value (the CAT rule; Q4 2018, Q2 2021); EV and
 CRYPTO join the live themes, read on each 10-K's words ('theme_quotes' quotes the words that occur, none in a market sense).
 
+From 2022 (retro/README.md, "SYK 2022-2026"): FY2021-FY2025 are GAAP (no year near the one-off tests); every EPS guide is adjusted
+only ('eps_guide_amort': no field), so the last full year's GAAP EPS stands on every date; the fiscal-year organic sales ranges feed
+BASE as before, the Inari stub-period sales of the Q4 2024 release a component (text only: 'acq_quote', 'acq_note'); two segments
+from the Q4 2021 release (MedSurg and Neurotechnology, Orthopaedics and Spine, then Orthopaedics), so the key-trigger text names them;
+GENAI and GLP1 join the live themes, read on each 10-K's words (GLP1: no Stryker 10-K names GLP-1 drugs or obesity, the PEP GLP1
+rule), so the watch list stays empty.
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2006-2009 was accepted after the 16:00 close and counts from the next trading
 day; three of them (Q1, Q2 and Q3 2008, released on Thursdays) count from a Friday, which is that week's date (the SCHW 2014-2017
@@ -105,7 +112,9 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "eps_guide_note",
               "fx_words_quote",
               # (SYK 2018-2021) a withdrawn year's guidance (no field; every earlier field of the year void), and an organic range
               # stated from an earlier base year with the base year's organic growth it is read through
-              "withdrawn", "withdrawn_note", "withdrawn_quote", "rev_stated", "rev_base_pct", "rev_base_note"}
+              "withdrawn", "withdrawn_note", "withdrawn_quote", "rev_stated", "rev_base_pct", "rev_base_note",
+              # (SYK 2022-2026) an acquisition's sales stated beside the organic range (a component: text only)
+              "acq_quote", "acq_note"}
 DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note"}
 LATER_FACTORS = {}                          # Yahoo's SYK series records no factor after 2004-05-17 (asserted on every date)
 
@@ -363,7 +372,11 @@ def build(as_of, facts, raw, spx, engine, out):
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                        # (SYK 2018-2021) EV and CRYPTO, read on each 10-K's words
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                       # (SYK 2022-2026) GENAI and GLP1, read on each 10-K's words
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI",
+                                        "GLP1"]), \
         (as_of, "a live theme needs its scope reading for SYK first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers medical devices"
@@ -373,6 +386,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if h["groups"][0][0] in ("Reconstructive", "Orthopaedics"):   # (SYK 2010-2013) three segments from the FY2011 10-K
         key_tail = ("Three segments, implants for elective and trauma procedures, equipment bought\n"
                     "  from hospital capital budgets, and neurotechnology and spine; the bear needs all three to slow.")
+    if h["groups"][0][0] == "MedSurg and Neurotechnology":        # (SYK 2022-2026) two segments from the FY2021 10-K
+        key_tail = ("Two segments, MedSurg and Neurotechnology (equipment bought from hospital capital\n"
+                    "  budgets, neurovascular products) and orthopaedic implants; the bear needs both to slow.")
     why = h["why"]
     if len(live) > 1:   # (SYK 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the MMM and UNH wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
@@ -386,8 +402,11 @@ def build(as_of, facts, raw, spx, engine, out):
                     "; ".join(f"{k}: {', '.join(repr(w) for w in tw[k])}" for _, k, _ in live if tw.get(k)) +
                     f"; {h['theme_note']}), and the others only outside the themes' sense: " +
                     "; ".join(f"{k}: {v}" for k, v in tq.items()))
+        none_names = ("none names medical devices" if "GLP1" not in [k for _, k, _ in live] else   # (SYK 2022-2026)
+                      "none names Stryker's products; GLP1's devices are sleep-apnea, diabetes and cardio devices, and no Stryker 10-K "
+                      "names GLP-1 drugs, obesity or weight loss (the PEP GLP1 rule)")
         why = why.rstrip(".") + (f"; no disruption theme in the registry is live for a medical technology company on this date (of the live themes, "
-                f"{scopes}: none names medical devices), so the watch list is empty; {note}")
+                f"{scopes}: {none_names}), so the watch list is empty; {note}")
         theme_summary = ("no theme in the registry is live for a medical technology company on this date (CLOUD and OFFSHORE are scoped to IT)"
                          if len(live) == 2 else
                          "no theme in the registry is live for a medical technology company on this date (each live theme is scoped to "
@@ -433,6 +452,9 @@ def build(as_of, facts, raw, spx, engine, out):
     ortho_txt = (f"Orthopaedic Implants {latest['ortho_cc_pct']:+.1f}% constant currency" if latest["ortho_cc_pct"] is not None else
                  "Orthopaedic Implants n/r (three segments from Q1 2011: Reconstructive, MedSurg, Neurotechnology and Spine)" +
                  ("; Reconstructive renamed Orthopaedics in December 2014" if (latest["fy"], latest["q"]) >= (2014, 4) else ""))
+    if (latest["fy"], latest["q"]) >= (2021, 4):                  # (SYK 2022-2026) two segments from the Q4 2021 release
+        ortho_txt = ("Orthopaedic Implants n/r (two segments from Q4 2021: MedSurg and Neurotechnology, Orthopaedics and Spine" +
+                     ("; Orthopaedics from Q4 2024)" if (latest["fy"], latest["q"]) >= (2024, 4) else ")"))
     activity = (f"Activity: {latest['quarter']} constant-currency net sales {latest['cc_pct']:+.1f}%, {ortho_txt}, "
                 f"net sales {latest['sales_pct']:+.1f}% as reported")
     franchise_q = (f"{latest['quarter'].split()[0]} constant currency {latest['cc_pct']:+.1f}%, gross margin {latest['gross_margin']:.2f}% "
