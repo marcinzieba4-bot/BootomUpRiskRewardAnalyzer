@@ -41355,7 +41355,8 @@ Controls and checks (before any outcome):
 
 The hindsight results (209 outcomes, computed serially after one price-cache refresh, every cached price file checked to parse) are
 appended to `staging/retrospective/TMO/FINDINGS.md` under "TMO 2014-2017", written without reading its 2008-2013 sections; `SERIES.md`
-is regenerated: hypotheses, never inputs.
+is regenerated: hypotheses, never inputs. In brief (hindsight): every one of the 209 dates had a positive two-year total return, and RICH beat SPY on 179 of
+193; the GAAP anchor against adjusted guides 1.4-1.9x higher is the call the labels point to first.
 
 Seen in the build (method behaviour, not tuned): the window holds the stock's own days of the ten years to each date on
 continuing-operations EPS, its median at 22.9-25.0x throughout, while the anchor stays the last full year's GAAP EPS and the price rises

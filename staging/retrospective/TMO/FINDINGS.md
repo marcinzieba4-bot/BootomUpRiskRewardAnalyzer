@@ -133,3 +133,69 @@ What the tables suggest (hypotheses, never inputs):
   BUY sits mostly on 2010, AVOID on 2013.
 - **Robust calls were not better:** the 18 FAIR dates on which all eight robustness variants agree (2010) lagged SPY by 13 points over two
   years; the robust CHEAP and RICH dates did no better than the rest of their class.
+
+## TMO 2014-2017 (hindsight: labels, never inputs)
+
+Written after the 209 outcomes were computed, without reading the 2008-2013 sections above. Every finding here is a hypothesis from
+hindsight and must not feed a rule, a parameter or a later batch's encoding (retro/README.md, "TMO 2014-2017"; CLAUDE.md).
+Tables from `retro/generators/tmo/findings_tables_1417.py`:
+
+By class (all 209 dates):
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| CHEAP | 1 | +23.4% | -1.0% | +70.1% | +24.7% (+24.7%) | +45.7% | -12.5% | 1 of 1 |
+| FAIR | 15 | +17.2% | +2.2% | +51.8% | +15.7% (+15.6%) | +31.8% | -13.7% | 15 of 15 |
+| RICH | 193 | +17.4% | +6.2% | +41.9% | +19.3% (+15.5%) | +28.1% | -15.4% | 193 of 193 |
+
+By legacy tier:
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| BUY | 1 | +23.4% | -1.0% | +70.1% | +24.7% (+24.7%) | +45.7% | -12.5% | 1 of 1 |
+| ACCUMULATE | 4 | +19.5% | -4.4% | +64.2% | +15.8% (+15.6%) | +39.1% | -12.5% | 4 of 4 |
+| WATCHLIST | 42 | +23.9% | +5.0% | +54.2% | +23.0% (+19.6%) | +39.4% | -13.0% | 42 of 42 |
+| AVOID | 162 | +15.6% | +6.4% | +39.1% | +18.1% (+14.9%) | +25.3% | -15.9% | 162 of 162 |
+
+By year and class:
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| 2014 RICH | 52 | +9.4% | +0.4% | +22.7% | +10.0% (+13.1%) | +14.5% | -16.0% | 52 of 52 |
+| 2015 FAIR | 7 | +18.2% | +10.6% | +45.3% | +17.2% (+20.7%) | +27.5% | -15.1% | 7 of 7 |
+| 2015 RICH | 46 | +11.0% | +7.8% | +31.5% | +9.0% (+8.5%) | +18.9% | -15.5% | 46 of 46 |
+| 2016 CHEAP | 1 | +23.4% | -1.0% | +70.1% | +24.7% (+24.7%) | +45.7% | -12.5% | 1 of 1 |
+| 2016 FAIR | 8 | +16.4% | -5.1% | +57.5% | +14.4% (+15.2%) | +35.6% | -12.5% | 8 of 8 |
+| 2016 RICH | 43 | +20.0% | +1.4% | +52.1% | +18.0% (+15.3%) | +36.8% | -12.3% | 43 of 43 |
+| 2017 RICH | 52 | +28.6% | +14.4% | +62.0% | +38.8% (+37.2%) | +42.8% | -17.3% | 52 of 52 |
+
+By class and robustness (robust: all eight variants give the same class):
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| CHEAP not robust | 1 | +23.4% | -1.0% | +70.1% | +24.7% (+24.7%) | +45.7% | -12.5% | 1 of 1 |
+| FAIR robust | 5 | +17.8% | -4.7% | +60.9% | +16.0% (+15.6%) | +38.1% | -12.5% | 5 of 5 |
+| FAIR not robust | 10 | +16.9% | +5.7% | +47.2% | +15.6% (+16.9%) | +28.7% | -14.3% | 10 of 10 |
+| RICH robust | 125 | +21.5% | +8.6% | +49.2% | +24.4% (+25.6%) | +34.0% | -15.3% | 125 of 125 |
+| RICH not robust | 68 | +9.6% | +1.7% | +28.5% | +10.1% (+11.8%) | +17.4% | -15.6% | 68 of 68 |
+
+SPY-relative 2y excess by class, share of dates beating SPY:
+- CHEAP: 1 of 1
+- FAIR: 14 of 15
+- RICH: 179 of 193
+
+What the labels say (hypotheses):
+- **The RICH calls did not pay as a warning.** RICH and AVOID on 193 of 209 dates, yet every one of the 209 dates had a positive two-year
+  total return and RICH beat SPY over two years on 179 of 193 (mean +19.3 points). The worst RICH cohort (2014, on FY13's $3.50 at
+  32-37x) still returned +22.7% in two years; the most expensive (2017, 30-39x FY16's $5.10, the 88th-100th percentile) returned +62.0%.
+- **The anchor is the likeliest cause.** Every date rests on the last full year's GAAP EPS, which carries the recurring amortization of
+  the Life Technologies, Affymetrix, FEI and Patheon intangibles; the company's adjusted EPS guides ($6.70-9.38) were 1.4-1.9x the GAAP
+  anchor. The sensitivity run (no outcome consulted) showed the adjusted midpoints would have moved 163 of these dates from RICH to
+  CHEAP. In hindsight that is the call to examine first, across tickers whose acquisitions put large recurring amortization into GAAP
+  EPS, not by retuning TMO.
+- **The ten-year window held the market's lower multiples of 2004-2013,** a median of 23-25x, while the price re-rated; the five-year
+  window moved only 21 classes, so the window length is not the main driver.
+- **The few FAIR and CHEAP dates did no better than RICH** over two years (FAIR +51.8%, CHEAP +70.1% on one date, RICH +41.9%;
+  against SPY +15.7 and +24.7 points against +19.3): too few dates, all in the 2015-2016 dips, to read as a signal.
+- The robust RICH dates (all eight variants RICH, 125) did better than the non-robust ones (68): +24.4 points against +10.1 versus SPY.
+  So robustness did not mark the warnings that held.
