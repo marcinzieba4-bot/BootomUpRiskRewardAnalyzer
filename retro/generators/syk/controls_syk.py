@@ -9,7 +9,7 @@ The generic retro/tools/controls.py alters a print's eps_q alone, which build_sy
 figures refuses; here each print's net sales are raised 10% with every derived field re-derived, each vintage's last-year EPS and
 revenue are raised, each guide's EPS range is raised by $0.10, its constant-currency sales range by 5 points and its currency
 effect by 5 points, and each dividend's quarterly rate is set to $0.99; from 2014 also each Q4 print's full-year EPS (+$0.01) and each
-adjusted EPS range that also excludes amortization (+$0.10, text only).
+adjusted EPS range that also excludes amortization (+$0.10, text only); from 2018 also each withdrawal (the flag removed).
 """
 import argparse
 import contextlib
@@ -78,6 +78,9 @@ for i, g in enumerate(facts0["guides"]):
         if fld in g:
             cs.append((f"FY{g['fy']} {fld} of {g['published']} ({g['doc']}), +{step:g}", g["published"],
                        lambda f, i=i, fld=fld, step=step: f["guides"][i].update({fld: [x + step for x in f["guides"][i][fld]]})))
+    if g.get("withdrawn"):                                      # (SYK 2018-2021) the withdrawal removed
+        cs.append((f"FY{g['fy']} withdrawal of {g['published']} ({g['doc']}), removed", g["published"],
+                   lambda f, i=i: f["guides"][i].pop("withdrawn")))
 for i, dv in enumerate(facts0["dividends"]):
     if inside(dv):
         cs.append((f"dividend of {dv['published']}, quarterly $0.99", dv["published"],

@@ -1450,7 +1450,7 @@ touching either directory.
   tested call more than 6; a first-draft text leak (a later 10-K/A's date in the FY2012 10-K's source line) was caught by `retro_tool
   run` and removed before any outcome; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md,
   "AMGN 2010-2013").
-  SYK (Stryker Corporation, NYSE: SYK, CIK 310764), the fifty-third ticker, sits in `staging/retrospective/SYK` (2008-01-04 to 2017-12-29 so far),
+  SYK (Stryker Corporation, NYSE: SYK, CIK 310764), the fifty-third ticker, sits in `staging/retrospective/SYK` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the MMM machinery (`build_syk.py`,
   `syk_engine.py.tmpl`, `retro/generators/syk/`); Yahoo's two-for-one splits of 2000-05-15 and 2004-05-17 are the `splits` records
   (per-share facts published before each restated, prices as traded; no factor after 2004); EPS is diluted EPS before the extraordinary
@@ -1490,7 +1490,20 @@ touching either directory.
   $1.70 a year from the 10-Ks; DURABLE, ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope (no 10-K of FY2013-FY2016 names their words,
   `theme_words_absent`, text only); RICH on all 209 dates (legacy tier BUY 47, AVOID 105); the signals at XBULL move 94 classes, the
   adjusted EPS as history and guides 36; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
-  "SYK 2014-2017").
+  "SYK 2014-2017"). From 2018 (a full-data batch, `gen_syk_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused; the FY2017-FY2020 10-Ks are four more vintages; FY2017 ($2.68) fails the
+  AAPL FY2002 test (the Tax Act's $833 million among $1,195 million of listed one-offs against $1,020 million) and is excluded like FY2014
+  ("ex-FY14 ex-FY17"); FY2018 $9.34 (with a $1,559 million tax benefit; its net $1,112 million of listed benefits under the $2,441 million
+  without them, so the mirror test is not met), FY2019 $5.48 and FY2020 $4.20 are GAAP and kept; the GAAP "Expected - Reported" ranges of
+  the Q4 2017 to Q2 2018 releases and the K2M 8-K are the FY2018 guides, and from the Q3 2018 release every EPS guide is adjusted only
+  (no field), so the last full year's GAAP EPS stands from 2019; the 8-K of 2020-03-31 withdraws the 2020 guidance and the 2020 releases
+  give none (`withdrawn`, new in `build_syk.py`: every earlier field of the year void, BASE the latest quarter); the 2021 organic ranges
+  stated "from 2019" are read as growth on 2020 through FY2020's stated organic -4.8% (`rev_stated`, `rev_base_pct`; decided here, no
+  class); a year-ago loss measures EPS growth on its absolute value (the CAT rule; Q4 2018, Q2 2021); dividends $1.88 to $2.52 a year
+  from the 10-Ks; DURABLE; EV and CRYPTO join the live themes, the 10-Ks' cloud and climate words quoted (`theme_quotes`, text only), no
+  anachronism added; RICH 197, FAIR 12 (2019-01-31 to 2019-04-18, on FY18's $9.34) of 209 dates; a five-year window moves 43 classes, the
+  signals at XBULL 41, FY2018 excluded 12; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md,
+  "SYK 2018-2021").
   WMB (The Williams Companies, Inc., NYSE: WMB, CIK 107263), the fifty-fifth ticker, sits in `staging/retrospective/WMB` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the OKE machinery (`build_wmb.py`,
   `wmb_engine.py.tmpl`, `retro/generators/wmb/`) with WM's Q4 full-year extension (`fy_actual`: every release is before the open and a

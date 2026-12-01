@@ -48,6 +48,15 @@ then a gap; its own days leave the P/E window; the NEM and MMM encoding); every 
 and the 8-K of 2015-01-13's reported FY2014 range, distorted by the same test, gives none ('eps_distorted_quote'); ECOMMERCE, STREAMING
 and ENERGY_TRANSITION are read on each 10-K's words (none occurs: 'theme_words_absent'), so the watch list stays empty.
 
+From 2018 (retro/README.md, "SYK 2018-2021"): FY2017 ($2.68, the Tax Cuts and Jobs Act charge) fails the AAPL FY2002 test and is
+excluded like FY2014 ('ex-FY17'); FY2018-FY2020 are GAAP (FY2018's $9.34 with its tax benefit, which the mirror test does not meet);
+from the Q3 2018 release every EPS guide is adjusted only ('eps_guide_amort': no field), so the GAAP ranges of the Q4 2017 to Q2 2018
+releases and the K2M 8-K are the last EPS guides and the last full year's GAAP EPS stands from 2019; the 8-K of 2020-03-31 withdraws the
+2020 guidance and the 2020 releases give none ('withdrawn': every earlier field of the year void, the MMM and UPS encoding); the 2021
+organic sales ranges are stated 'from 2019' and read as growth on 2020 through FY2020's stated organic growth ('rev_stated',
+'rev_base_pct'); a year-ago loss measures the quarter's EPS growth on its absolute value (the CAT rule; Q4 2018, Q2 2021); EV and
+CRYPTO join the live themes, read on each 10-K's words ('theme_quotes' quotes the words that occur, none in a market sense).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2006-2009 was accepted after the 16:00 close and counts from the next trading
 day; three of them (Q1, Q2 and Q3 2008, released on Thursdays) count from a Friday, which is that week's date (the SCHW 2014-2017
@@ -93,7 +102,10 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "eps_guide_note",
               # (SYK 2014-2017) an adjusted EPS range that also excludes amortization (no field), a distorted reported range (no
               # field), and a currency effect in words or a bound (no field)
               "eps_guide_amort", "eps_guide_amort_note", "eps_guide_amort_quote", "eps_distorted_quote", "eps_distorted_note",
-              "fx_words_quote"}
+              "fx_words_quote",
+              # (SYK 2018-2021) a withdrawn year's guidance (no field; every earlier field of the year void), and an organic range
+              # stated from an earlier base year with the base year's organic growth it is read through
+              "withdrawn", "withdrawn_note", "withdrawn_quote", "rev_stated", "rev_base_pct", "rev_base_note"}
 DIVIDEND_KEYS = {"published", "source", "quarterly", "quote", "note"}
 LATER_FACTORS = {}                          # Yahoo's SYK series records no factor after 2004-05-17 (asserted on every date)
 
@@ -152,7 +164,9 @@ def check_print(p):
     want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": round((r["rev_m"] / r["rev_prior_m"] - 1) * 100 + 0.0, 1),
             "cc_pct": r["cc_pct"], "ortho_cc_pct": r["ortho_cc_pct"], "gross_margin": m, "gross_margin_bp": round((m - m0) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"],
-            "eps_pct": round((r["eps_q"] / r["eps_q_prior"] - 1) * 100 + 0.0, 1), "diluted_shares_m": r["dil_sh_m"]}
+            "eps_pct": (round((r["eps_q"] / r["eps_q_prior"] - 1) * 100 + 0.0, 1) if r["eps_q_prior"] > 0 else   # (SYK 2018-2021)
+                        round((r["eps_q"] - r["eps_q_prior"]) / abs(r["eps_q_prior"]) * 100 + 0.0, 1)),   # a year-ago loss: the CAT rule
+            "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
 
@@ -235,6 +249,9 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year, each field from the latest guide that states it (the WMT rule) ──
     guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    wd = [g for g in guides if g.get("withdrawn")]     # (SYK 2018-2021) a withdrawal voids every earlier field of the year
+    if wd:
+        guides = [g for g in guides if g["published"] >= wd[-1]["published"]]
     stated = lambda k: next((g for g in reversed(guides) if k in g), None)
     ge, gr, gf = stated("eps_guide"), stated("rev_guide_cc"), stated("fx_guide")
     eps_fig_of = lambda g: (f"approximately ${money(g['eps_guide'][0])}" if g["eps_guide"][0] == g["eps_guide"][1] else
@@ -257,10 +274,15 @@ def build(as_of, facts, raw, spx, engine, out):
                          (f"; the {gd['doc']}'s '{gd['eps_distorted_quote']}' is {gd['eps_distorted_note']}" if gd else "") +
                          f", so FY{last_fy % 100:02d}'s ${money(eps_now)} stands" +
                          "".join(f" (FY{y % 100:02d} excluded: distorted)" for y in range(last_fy + 1, cur_fy)))
+        if wd:                                         # (SYK 2018-2021)
+            eps_label = (f"{fy_e}: the year's guidance withdrawn or not given ({wd[-1]['doc']}), so FY{last_fy % 100:02d}'s "
+                         f"${money(eps_now)} stands")
     if gr:                                             # the fiscal-year constant-currency net sales growth range (no next-quarter guide)
         fwd = list(gr["rev_guide_cc"])
         basis = "organic" if gr.get("rev_basis") else "constant-currency"   # (SYK 2010-2013) the Q3 2013 range is organic
         fwd_kind = f"{fy_now} {basis} net sales growth guide {pct_range(*fwd)} ({gr['doc']}; no next-quarter guide)"
+        if gr.get("rev_stated"):                       # (SYK 2018-2021) a range stated from an earlier base year
+            fwd_kind += f"; stated {pct_range(*gr['rev_stated'])} from 2019, read through FY{cur_fy - 1}'s organic {gr['rev_base_pct']:+.1f}%"
         fwd_label, fwd_short = f"{fy_now} {basis} sales guide", f"{fy_now} {'organic' if gr.get('rev_basis') else 'cc'} guide"
         fwd_period = fy_now
         fxg = list(gf["fx_guide"]) if gf and gf["published"] >= gr["published"] else None
@@ -283,9 +305,12 @@ def build(as_of, facts, raw, spx, engine, out):
         gdq = next((g for g in reversed(guides) if "eps_distorted_quote" in g), None)
         words += ([f"adjusted EPS ${money(ga['eps_guide_amort'][0])}-{money(ga['eps_guide_amort'][1])} ({ga['doc']}; {ga['eps_guide_amort_note']})"]
                   if ga else []) + ([f"reported EPS '{gdq['eps_distorted_quote']}' ({gdq['doc']}; no field)"] if gdq else [])
+        words += [f"'{g['withdrawn_quote']}' ({g['doc']}; {g['withdrawn_note']})" for g in wd[-1:]]   # (SYK 2018-2021)
         bits = ([f"EPS {eps_fig} ({ge['eps_guide_note']})"] if ge else []) + words + \
                ([f"{'organic' if gr.get('rev_basis') else 'constant-currency'} net sales {pct_range(*gr['rev_guide_cc'])}" +
-                 (f" ({gr['rev_basis']})" if gr.get("rev_basis") else "")] if gr else ["no sales guide in numbers"]) + \
+                 (f" ({gr['rev_basis']})" if gr.get("rev_basis") else "") +
+                 (f", stated {pct_range(*gr['rev_stated'])}: {gr['rev_base_note']}" if gr.get("rev_stated") else "")]
+                if gr else ["no sales guide in numbers"]) + \
                ([f"currency effect {pct_range(*gf['fx_guide'])} (bridge only)"] if gf else []) + ["no margin guide"]
         guide_text = f"{fy_now} guide ({', '.join(dict.fromkeys(g['doc'] for g in guides))}): " + "; ".join(bits)
     else:
@@ -335,7 +360,10 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                                       # (SYK 2018-2021) EV and CRYPTO, read on each 10-K's words
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
         (as_of, "a live theme needs its scope reading for SYK first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers medical devices"
@@ -352,6 +380,12 @@ def build(as_of, facts, raw, spx, engine, out):
         note = (f"the {h['fy_label'].replace('FY', 'FY20')} 10-K names none of the live themes' words (" +
                 "; ".join(f"{k}: {', '.join(repr(w) for w in tw[k])}" for _, k, _ in live if k in tw) + f"; {h['theme_note']})"
                 if tw else h["cloud_note"])
+        tq = {k: h["theme_quotes"][k] for _, k, _ in live if k in h.get("theme_quotes", {})}   # (SYK 2018-2021)
+        if tw and tq:
+            note = (f"the {h['fy_label'].replace('FY', 'FY20')} 10-K names none of these live themes' words (" +
+                    "; ".join(f"{k}: {', '.join(repr(w) for w in tw[k])}" for _, k, _ in live if tw.get(k)) +
+                    f"; {h['theme_note']}), and the others only outside the themes' sense: " +
+                    "; ".join(f"{k}: {v}" for k, v in tq.items()))
         why = why.rstrip(".") + (f"; no disruption theme in the registry is live for a medical technology company on this date (of the live themes, "
                 f"{scopes}: none names medical devices), so the watch list is empty; {note}")
         theme_summary = ("no theme in the registry is live for a medical technology company on this date (CLOUD and OFFSHORE are scoped to IT)"
