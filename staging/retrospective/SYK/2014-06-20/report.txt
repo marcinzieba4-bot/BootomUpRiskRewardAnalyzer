@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  SYK  ·  Stryker Corporation  ·  $86.08  ·  RETROSPECTIVE as of 2014-06-20
+  Signal: ◉ BUY   Ratio B: 0.49x   Adj gap: -0.97  [OVERVALUED]
+  Point-in-time: 16 sources, latest published 2014-06-20; latest print Q1 2014 (released April 23, 2014 after the close (conference call 4:30 p.m. ET))
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Reconstructive            $     4.2  $   4.2  $   5.0      +0.0      +0.8
+    +4.7% revenues in 2013
+  MedSurg                   $     3.5  $   3.5  $   4.2      +0.0      +0.7
+    +2.9% revenues in 2013
+  Neurotechnology and Spin  $     1.7  $   1.7  $   2.1      +0.0      +0.4
+    +5.7% revenues in 2013
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     9.4  $   9.4  $  11.3      +0.0      +1.9
+  FY2014E = FY13 $9.02B × (1 + 5.2%: FY14 organic sales guide midpoint (no currency guide with it), applied to FY13 net sales); split pro rata to 2013 net sales by segment (Reconstructive, MedSurg, Neurotechnology and Spine)
+  Q1 2014 (released April 23, 2014 after the close (conference call 4:30 p.m. ET)): net sales $2.31B +5.3%; constant currency +6.4%, Orthopaedic Implants n/r constant currency;
+  gross margin 66.64% (-80.0bp); EPS $0.18 vs $0.79 (-77.2%), diluted EPS as reported (the year-ago quarter as this release shows it); the release's adjusted figure also excludes the amortization of intangible assets, which recurs, so it is not used (from 2014); Orthopaedic Implants is not reported from Q1 2011 (three segments), so that signal is n/r
+  Activity: Q1 2014 constant-currency net sales +6.4%, Orthopaedic Implants n/r (three segments from Q1 2011: Reconstructive, MedSurg, Neurotechnology and Spine), net sales +5.3% as reported
+  FY14 guide (Q4 2013 release, Q1 2014 release): adjusted EPS $4.75-4.90 (Q1 2014 release; adjusted diluted EPS that also excludes the amortization of intangible assets, which recurs: no field (the SPGI and HON reading, `eps_guide_amort`); guide line only); organic net sales +4.5-6% (organic (constant currency without acquisitions): the release's only sales range, read as the year's sales guide (the MMM organic rule)); no margin guide
+
+  FY2014E EPS check:  $9.4B × 13.4% pre-tax × (1−17.0%) ÷ 0.383B  =  $2.74  (FY2014E: no EPS guide in a field (the year's guides are adjusted and also exclude the amortization of intangible assets, which recurs), so FY13's $4.23 stands)
+  FY2016E BEAR check: $9.4B × 13.4% ÷ 0.377B  =  $2.78  (scenario $4.23)
+  FY2016E BULL check: $11.3B × 13.8% ÷ 0.377B  =  $3.45  (scenario $5.74)
+  Every 1pp of pre-tax margin ≈ $0.20 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Constant-currency sales growth      +7.0%   ≥11.0%   ≥15.0%   ≥90.0%     +6.4%  ⚠ BEAR  █░░░
+  EPS growth (adjusted)               +4.0%   ≥13.0%   ≥21.0%   ≥36.0%    -77.2%  ⚠ BEAR  █░░░
+  Sales growth                        +1.0%    ≥8.0%   ≥14.0%   ≥91.0%     +5.3%  ⚠ BEAR  █░░░
+  Gross margin chg                  -370.0bp  ≥-150.0bp  ≥70.0bp  ≥450.0bp   -80.0bp  ◦ BASE  ██░░
+  Ortho Implants growth (cc)          +3.0%    ≥8.0%   ≥13.0%   ≥17.0%       n/r  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   2.31 / 4.00  (back-solved from $86 + 15% hurdle)
+  SCA adjustment:    -0.00  ·  EPP-distance adj -0.10  →  Adj composite 1.34  →  Gap -0.97  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 net sales +4.2%, constant currency +5.9%; Q1 constant currency +6.4%, gross margin 66.64% (-80bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.3x FY14E vs a 17.5x 10-yr median (57th percentile of its own range)  (-0.12 × 25%  =  -0.030)
+    -  Growth vs own history: FY14 organic sales guide +4.5-6% vs a 11.7% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY13 free cash flow $1.69B (operating cash flow $1.886B less capital spending $0.195B), dividend $1.22 a year, a quarterly dividend of $0.305 declared for the next quarter; $317.0 million of common stock repurchased in 2013  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Constant-currency sales growth       +6.4%     +7.0%   +0.6%  Procedures deferred and capital budge…
+  EPS growth (adjusted)               -77.2%     +4.0%  +81.2%  Sales slow faster than costs are cut
+  Sales growth                         +5.3%     +1.0%   -4.3%  Slower volumes and a stronger dollar
+  Gross margin chg                   -80.0bp  -370.0bp  -290.0bp  Pricing pressure and mix erode margins
+  Ortho Implants growth (cc)             n/r     +3.0%     n/r  Implant pricing and elective volumes …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers medic…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$68  (model)  /  $55 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: Constant-currency sales growth went from +7.4% (Q4 2013) to +6.4% (Q1 2014);
+  the bear case needs EPS (-77.2% now) and sales
+  (+5.3% now) to give way as well. Three segments, implants for elective and trauma procedures, equipment bought
+  from hospital capital budgets, and neurotechnology and spine; the bear needs all three to slow.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.23  (FY2014E: no EPS guide in a field (the year's guides are adjusted and also exclude the amortization of intangible assets, which recurs), so FY13's $4.23 stands)
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2004 39.0x, 2005 24.1x, 2006 20.4x, 2007 23.0x, 2008 12.9x, 2009 10.6x, 2010 12.9x, 2011 11.8x, 2012 12.2x, 2013 13.2x, 2014 17.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $55/share
+  Current $86 vs Updated EPP $55:  +57%  ⚠ far above floor — large drawdown room
+  Bear $55 vs Updated EPP $55:  +0%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Constant-currency sales growth              11.0       +4.6   BASE floor (vs +6 now)
+  EPS growth (adjusted)                       13.0      +90.2   BASE floor (vs -77 now)
+  Sales growth                                 8.0       +2.7   BASE floor (vs +5 now)
+  Gross margin chg                          -150.0      -70.0   BASE floor (vs -80 now)
+  Ortho Implants growth (cc)                   8.0        n/r   BASE floor (not reported now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.23 × (1+4.0%)² = $4.58
+  At 17x P/E (conservative):  $78/share
+  + Cumul. dividends (2yr):  +$2.51/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $78  (▼8 from $86)
+  Conservative total return:  -7% over 2yr  = -3%/yr
+
+  4.0% EPS growth is what is left once the premium multiple (20.3x)
+  mean-reverts to 17x. Breakeven at 17x needs FY2016E EPS of $4.92,
+  i.e. 7.8%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $63.71  –  $86.93  (at 96th pct of range)
+  Annual dividend:      $1.22/share  (yield 1.4%)
+  Realized vol (1yr):   14% annualized
+  Beta vs broad market: 0.93
+  1-sigma range (1yr):  $74  –  $98  ($86 ± 14%)
+  2-sigma range (1yr):  $61  –  $111
+  ────────────────────────────────────────────────────────────
+  Bear $55 requires:  ~2.5σ price move  (unusual — requires fundamental break)
+  A medical technology company with a 0.9 beta: the stock is +34% off its July
+  low while Constant-currency sales growth went from +7.4% (Q4 2013) to +6.4% (Q1 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.23  13.1x  $     55    57.2%     12.8%   +44.4pp  EPS +0.0%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        4.75  17.5x  $     83    31.9%     44.6%   -12.6pp  EPS +6.0%/yr (FY14 organic guide + margin + buyback); P/E at its 10-yr median
+  BULL        5.74  26.0x  $    149     9.1%     35.9%   -26.7pp  EPS +16.5%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.91  30.0x  $    237     1.7%      6.8%    -5.1pp  EPS +36.7%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $76  /  Market EV: $114  /  Current: $86
+  Conservative EV (2yr, ④): $78 + $2.51 divs = $80 total value
+  Downside (→ Bear $55): 36.1%   Upside (→ Bull $149): 73.1%   Ratio B 0.49x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $86 the market needs $114 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.31 against a model
+  read of 1.34: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.49x     +57%    -0.97  OVERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.28x     +57%    -0.33  MODESTLY OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.30x     +57%    -1.59  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.43x     +57%    -0.91  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.54x     +57%    -1.01  OVERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.49x     +57%    -0.67  OVERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.49x     +27%    -0.86  OVERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.49x     +57%    -0.82  OVERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2014 print — the next read on constant-currency sales (+6.4% now) and Orthopaedic Implants (n/r now)
+  (2) Margins — gross -80.0bp in Q1 2014: pricing, mix and the cost of compliance
+  (3) The FY14 outlook — none yet
+  (4) FY14 organic sales guide +4.5-6% (Q1 2014 release)
+  (5) Capital return at 20x — a quarterly dividend of $0.305 declared for the next quarter; $317.0 million of common stock repurchased in 2013: management's own read of the multiple
+  ◉ BUY  |  EPP floor $55  |  ADD below ~$71  |  TRIM above $149
+════════════════════════════════════════════════════════════════════════
+
