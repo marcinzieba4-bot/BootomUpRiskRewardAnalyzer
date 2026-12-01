@@ -41765,6 +41765,189 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`: hypotheses, never inputs.
 
+### SYK 2010-2013: the company's adjusted EPS still, the preliminary-results 8-Ks, FY2012's double-digit bound, three segments from 2011 (Orthopaedic Implants n/r), the Q3 2013 organic range, quarterly dividends, CLOUD out of scope
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for SYK, 2010-2013. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` at bba0b47b (its commit "Merge SYK 2008-2009 ... SYK 2008-01-04 to 2009-12-31 (105 dates)"),
+as the coordinating session named it; nothing else was merged in. Built in a new session without opening the 2008-2009 outcomes or
+findings (`staging/retrospective/SYK/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); the root `syk_signal_model.py`, any SYK profile
+in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` were not opened. AMGN, TMO, MRNA and WMB were built
+by other sessions at the same time; this section touches none of them.
+
+```bash
+python3 retro/tools/edgar.py index 310764 <dir>
+python3 retro/tools/edgar.py fetch 310764 <dir> --from 2009-12-04 --to 2014-02-28 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/syk/gen_syk_1013.py --filings <dir> --facts-in <the 2008-2009 sheet>   # -> retro/facts/SYK.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_syk_1013.json             # 256/256
+python3 retro/build_syk.py --weekly 2010-01-01 2013-12-31                   # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/SYK/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+for c in 2010-01-12 2010-01-27 2010-03-01 2010-12-13 2011-04-20 2012-01-11 \
+         2012-02-14 2012-10-18 2013-01-09 2013-07-19 2013-10-18 2014-01-01; do python3 retro/tools/firewall.py $c SYK; done
+python3 retro/generators/syk/controls_syk.py --from 2009-12-04 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/syk/sens_syk_1013.py <scratch> <dir>
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served every filing document and the submissions index to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Item 2.02,
+exhibit 99: the condensed statements of earnings, the reconciliations to adjusted net earnings and diluted EPS, the condensed sales
+analyses with constant-currency growth, and the outlook paragraphs); the January preliminary-results 8-Ks of 2010-01-12, 2011-01-10,
+2012-01-10 and 2013-01-09 (Item 2.02: the expected results of the year just ended and the next year's outlook); the 8-K of 2010-12-10
+(the OP-1 sale release of 2010-12-06, which restates the FY2010 adjusted range); the 8-K of 2012-01-18 (the Stryker Biotech settlement:
+FY2011 "at the low end of its current range of $3.72 to $3.74", words, so the range stands); the 8-K of 2011-04-20 (Items 2.02 and 7.01:
+2010 product sales recast into the three new segments); the 8-K of 2011-11-10 (the restructuring and "consistent double-digit per share
+earnings growth in 2011 and beyond", words); and Items 1, 1A, 5, 6 and 7 of the FY2009-FY2012 10-Ks (Item 8's statements of cash flows
+for the repurchases). Every other 8-K of December 2009 to December 2013 was read by its items and exhibits (the Ascent closing of
+2009-12-31; the 2010, 2011 and 2013 notes offerings; the FDA warning letters' resolution of 2010-05-19; the Boston Scientific
+Neurovascular agreement of 2010-10-28; the Orthovita offer and closing of 2011; officers and directors, the CEO transition of 2012 and the
+appointment of Kevin A. Lobo; the annual meetings' votes; the Trauson offer of 2013-01-17 and its Hong Kong announcement of 2013-03-01;
+the MAKO agreement of 2013-09-25 and closing of 2013-12-17): none states a guided number but those above. The 10-K/A of 2012-04-24
+corrects a reference in Item 9A and adds a certification ("no financial statements have been included in this Form 10-K/A"), so it is no
+vintage. **Not read:** the 10-Qs (the releases carry every figure the models use), the proxy statements, the webcasts the releases point
+to (not filed), and the 8-Ks of 2014 and the FY2013 10-K (listed only). The sheet is extended by a script (`gen_syk_1013.py` loads the
+2008-2009 sheet and asserts every earlier fact unchanged; each figure from its labelled row, the row text kept; every rate computed; every
+quote asserted, 256/256 with `verbatim.py`); the source ids are `SK28`-`SK52`, each dated by EDGAR's acceptance time. Decided on
+2026-12-01, before any SYK 2010-2013 model was built or any of its outcomes computed:
+
+- **The company and its listing.** Stryker Corporation, NYSE: SYK on every release ("(NYSE:SYK)", asserted); no change of name or listing,
+  and Yahoo's series records no factor after 2004, so the close is the close as traded on every date ($55.42 on 2010-01-08, $75.14 on
+  2013-12-31) and the builder's assertion that no later factor exists holds. The 2004 split stays inside the ten-year window to
+  2014-05-17; the split helper restates only 1999's $.81 (the FY2001 10-K, before the split) on the dates before the FY2009 10-K, every
+  later vintage's per-share figures having been published after it.
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:01-16:18 ET; the conference call at 4:30 p.m.), so
+  each print counts from the next trading day; the Q2 and Q3 2013 releases (Thursdays 2013-07-18 and 2013-10-17) count from Fridays
+  (2013-07-19, 2013-10-18), each that week's date and public before its open (the SCHW rule, as in 2008). The FY2009 10-K (2010-02-26
+  16:32 ET) counts from 2010-03-01, the FY2010 10-K (2011-02-18 09:54 ET) keeps its day, the FY2011 10-K (2012-02-13 16:25 ET) counts from
+  2012-02-14 and the FY2012 10-K (2013-02-27 17:24 ET) from 2013-02-28. The preliminary-results 8-Ks of 2010-01-12 (07:06 ET) and
+  2013-01-09 (08:06 ET) keep their day; those of 2011-01-10 (17:28 ET) and 2012-01-10 (16:40 ET) count from the next day, and the 8-K of
+  2010-12-10 (16:43 ET) from 2010-12-13.
+- **Four more history vintages,** each year from the latest filing that reports it, the ten fiscal years to the latest one: the FY2009 10-K
+  (2000-2009), the FY2010 10-K (2001-2010), the FY2011 10-K (2002-2011) and the FY2012 10-K (2003-2012). Net sales and diluted shares come
+  from each Item 6 (five years; from the FY2011 10-K in rounded millions, which replace the earlier exact figures, the LLY and OKE rule),
+  earlier years from the latest earlier vintage. No 10-K of the range restates a year.
+- **Each Q4 print precedes its 10-K by four to five weeks** (2010-01-27, 2011-01-26, 2012-01-25, 2013-01-24), so its full-year actuals
+  extend the history until the 10-K, as in 2008-2009.
+- **EPS: the company's adjusted diluted EPS, as decided in 2008** (the ACN rule): Stryker's measure removes the items each filing lists as
+  affecting comparability, not a line removed every year, and in this range never the amortization of intangibles (the AVGO, PFE and V
+  test is not met). 2009 $2.95 (GAAP $2.77: the patent litigation gain, the repatriation tax, the 2009 restructuring), 2010 $3.33 (GAAP
+  $3.19: the OP-1 impairment, the Caen gain, a repatriation tax adjustment), 2011 $3.72 (GAAP $3.45: the acquisition and integration
+  charges with the inventory step-ups, the 2011 restructuring, the uncertain income tax position adjustments) and 2012 $4.07 (GAAP $3.39:
+  the Rejuvenate and ABG II recall charge, the OtisKnee matter, restructuring, acquisition and integration), each from Item 7's
+  reconciliation of the latest 10-K that prints it (three years from the FY2011 10-K, two before), 2007 $2.40 from the FY2009 10-K and 2008
+  $2.83 from the FY2010 10-K. 2002-2006 keep the earlier vintages' figures (2004 $1.07 from continuing operations, the seam of 2008). On the
+  company's figures no year meets the AAPL FY2002 test or its mirror (each year's listed items are under half its income either way,
+  asserted), so no year is excluded. Restructuring is now in 2008, 2009, 2011 and 2012 and acquisition charges in 2011-2012: still not
+  every year (none in 2010), so the 2008 reading stands; reading them as recurring is measured below as GAAP throughout.
+- **The quarter's EPS for the signal** is the adjusted figure where the release reconciles the quarter (from Q3 2010 every quarter; Q1 and
+  Q2 2010 have no item in either quarter and are GAAP), each against the year-ago quarter as the release shows it.
+- **Current-FY EPS: the midpoint of the latest EPS range for the year**, the adjusted figure where a filing gives both (the ACN rule):
+  FY2009 the 8-K of 2010-01-12's adjusted $2.94-2.96 (reported $2.75-2.78) to the Q4 2009 print; FY2010 $3.20-3.30 (the 8-K of
+  2010-01-12, the Q4 2009 to Q2 2010 releases: "diluted net earnings per share", stated as an increase over 2009's adjusted $2.95), the
+  adjusted $3.27-3.30 (Q3 2010, restated by the 8-K of 2010-12-10 excluding the OP-1 charge) and $3.31-3.33 (the 8-K of 2011-01-10; reported
+  $3.17-3.19); FY2011 the adjusted $3.65-3.73 (the 8-K of 2011-01-10 to Q2 2011), $3.70-3.74 (Q3 2011) and $3.72-3.74 (the 8-K of
+  2012-01-10); FY2012 none until the Q3 2012 release's $4.04-4.07, then $4.05-4.07 (the 8-K of 2013-01-09); FY2013 $4.25-4.40 (the Q3 2012
+  release, the 8-K of 2013-01-09, Q4 2012 and Q1 2013), then $4.20-4.26 (Q2 and Q3 2013). The next year's guide in a Q3 release or a
+  January 8-K is current only from the Q4 print, which repeats or supersedes it (as in 2008-2009). The preliminary sales the January 8-Ks
+  report are no print and give no sales field (the WM rule).
+- **FY2012's EPS guide is words and a bound** (decided here): the 8-K of 2012-01-10 and the Q4 2011, Q1 and Q2 2012 releases project 2012
+  adjusted EPS "to grow at double-digit levels", and the reconciliations' $4.09 (the 8-K's $4.10) "represents the minimum adjusted diluted
+  net earnings per share necessary for a double-digit increase": a minimum is a one-sided bound, which gives no field (the MMM FY2008
+  "minimum 10 percent" and UNH "at least" rule), so FY11's $3.72 stands on the 38 dates of 2012-01-26 to 2012-10-12 ( `eps_words`, a new guide
+  field, shown in the guide line). The point reading is measured below.
+- **Forward revenue growth.** Stryker still guides no next-quarter sales, so BASE takes the fiscal-year constant-currency net sales growth
+  range (as decided in 2008): FY2010 5-8%, then 7-8%; FY2011 11-13% (with the Neurovascular acquisition), then 11-12%; FY2012 3.5-6.5%,
+  then 4-5.5%; FY2013 3.0-5.5%, 4.0-6.5%, 5.0-6.5%. The Q3 2013 release gives only "Organic sales growth for the full year 2013 is projected
+  to be in the range of 4.5% to 5.5%" (constant currency without acquisitions); it is read as the year's sales guide, the latest range in
+  numbers (the MMM organic rule; `rev_basis`, a new guide field that labels it organic), for the 12 dates from 2013-10-18. The ranges
+  excluding acquisitions that the earlier releases give beside the constant-currency range are unused, as in 2008-2009. The currency
+  effect each guide states joins the segment bridge only.
+- **Three segments from 2011.** From the Q1 2011 release Stryker reports Reconstructive, MedSurg and Neurotechnology and Spine ("Effective in
+  2011, the Company began segregating its operations into three reportable business segments", the 8-K of 2011-04-20); Orthopaedic
+  Implants, the signal's segment, is reported through the Q4 2010 release only, and no filing maps it onto the new segments (spine and
+  craniomaxillofacial moved to Neurotechnology and Spine). So from Q1 2011 the Orthopaedic Implants constant-currency signal is None, n/r,
+  and scores BASE (the BKR, SPGI and NEE n/r encoding; the SYK engine already tolerates None, so no engine copy), its weight unchanged;
+  Reconstructive as a successor is measured below. The segment bridge shows each vintage's own segments.
+- **The gross margin** is still gross profit on net sales as the condensed statement of earnings reports it: from 2011 the inventory
+  step-ups of the acquisitions (and from 2013 some restructuring) are in cost of sales, which the 2008 decision did not meet (no listed item
+  touched gross profit then). It stays as reported, the step-ups in: the releases give an adjusted gross profit only from Q2 2013, so an
+  adjusted margin could not be read on one basis across the range (Q1-Q4 2011's -187bp to -418bp read the step-ups).
+- **No margin guide:** no guided step, as before.
+- **Dividends:** the quarterly rate each 10-K states as declared in the year's fourth quarter, times four: the FY2009 10-K's first quarterly
+  dividend of $0.15 (a sentence in its Note 10; $0.60 a year, as the 8-K of 2009-12-03 already gave), then $0.18, $0.2125 and $0.265 from
+  the FY2010-FY2012 10-Ks' quarterly tables ($0.72, $0.85, $1.06). Each December increase was announced in a press release that no 8-K
+  files, so its first filing is the 10-K; the January 8-Ks' "20% increase" and "25% increase" give no rate in dollars.
+- **Signals and thresholds:** unchanged, the 2008 rule-T values over 1997-2006 (the engine is untouched).
+- **Durability: DURABLE, risk 2**, as no 10-K of FY2009-FY2012 calls the business cyclical (asserted); the "why" quotes each 10-K's first
+  business sentence and its pricing risk factor. **Themes:** CLOUD is live from 2012-10-30, scoped to "public cloud displaces on-premise
+  hardware, storage, legacy databases and data-center outsourcing", which names no medical device, and no Stryker 10-K of FY2009-FY2012
+  names cloud computing (asserted), so the watch list stays empty and from 2012-11-02 the "why" quotes every live theme's scope (the MMM
+  and UNH wording; `cloud_note`). The builder refuses any other live theme until its scope is read.
+- **Anachronism list:** no term added; the range's new names (Neurovascular, Orthovita, Memometal, Concentric, Surpass, Trauson, MAKO) were
+  public companies or businesses before they joined Stryker, and the 2008 batch's later terms stand.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, no error;** 52 dates (2012-01-26 to 2013-01-18) carry the known false calendar-year warning
+  on FY2011's tax rate (0.2023). The first full run was stopped and restarted after two builder text fixes (a stray ". ;" in the CLOUD
+  "why" and the three-segment key line, which had also caught the FY2006 vintage's three segments); the final 314 models (2008-2013)
+  rebuild byte-identical, the 2008-2009 ones unchanged.
+- **Controls** (`controls_syk.py` with this range's dates, in memory): each print's net sales +10% (every derived field
+  re-derived), each vintage's last-year EPS and revenue, each guide's EPS +$0.10, sales range +5 points and currency effect +5 points: 82
+  controls, none changes a model dated before its publication; 70 change from the first weekly date on or after it, and 12 are inert (the
+  next year's guides of the January 8-Ks and of the Q3 2012 release, superseded by the Q4 print on the day the year becomes current, and
+  the FY2012 sales range and currency effect of the 8-K of 2012-01-10, repeated by the Q4 2011 release before FY2012 is current).
+- **Leak scan:** 1 hit in 51,615 (model, later token) pairs, benign: the close of 2013-08-23, $68.29, equals Q3 2013's gross margin,
+  68.29% (the same coincidence as 2008's); positive control: the latest print's tokens in 209 of 209 models. **Forward references:** 1 in
+  71 facts, the forecast year in the Q3 2012 release's own FY2013 guide quotation (verbatim-checked); a note of mine that named the year was
+  reworded first. **Self-text scan:** 0 misses in 669 tokens with `--allow SK README.md` (the source ids and the vintages' pointer to this
+  file).
+- **Regression:** the shared code is untouched but for `firewall.py`'s SYK plants (the vintage's `why`, `cloud_note` and `segment_note`,
+  the guides' `eps_words`, `eps_words_note`, `bound_quote` and `rev_basis`); the 105 SYK 2008-2009 models rebuild byte-identical.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 12 cutoffs (the first January 8-K, the Q4 2009 print, the FY2009 10-K, the 8-K of 2010-12-10, Q1 2011's first three-segment print,
+  the 8-K of 2012-01-10, the FY2011 10-K, the Q3 2012 print with its next-year guide, the 8-K of 2013-01-09, the two Friday-dated 2013
+  prints and 2014-01-01: 106 to 314 dates each), 0 files changed and no planted text, the new fields (`eps_words`, `rev_basis`,
+  `cloud_note`, `segment_note`) planted among the rest. Both price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned). The window holds Stryker's own adjusted earnings for the ten years to each date: its
+median falls from 30.6x (2010-01-08) to 28-29x through 2010, 26-28x in 2011, 23-26x in 2012 and 17.5-23x in 2013 as 2000-2003's 30-40x
+years leave it and 2008-2012's 11-14x lows enter; the EPP floor (the median of the calendar-year lows) is 23-24x in 2010-2011, 20x in
+2012, then 12-13x from 2013-01-04 (2002 leaving, the 2008-2012 lows the majority):
+- **CHEAP 201, FAIR 2, RICH 6;** legacy tier BUY on all 209; the robustness variants agree on 172 (all 37 others from 2013-04-26).
+- **2010-2012:** 11.9-19.0x the current-year EPS, the 1st-23rd percentile of the window, 17-48% under the EPP floor on every date; BASE
+  +1.1%/yr in January 2010 (the FY2009 guide's 1-2%), then +5.3% to +12.2%/yr from the constant-currency guides; CHEAP throughout.
+- **2013:** 14.0-17.8x FY13E $4.33, then $4.23; the floor has fallen to 12-13x, so the price sits 8-37% above it, and the class rests on the
+  scenario ratios; BASE +4.9% to +6.4%/yr; CHEAP to 2013-10-25, then FAIR on 2013-11-01 and 2013-11-15, RICH on 2013-11-22, 2013-11-29,
+  2013-12-06, 2013-12-20, 2013-12-27 and 2013-12-31, and CHEAP on 2013-11-08 and 2013-12-13, as the P/E (16.9-17.7x) sits at the
+  window's median (17.5-17.9x).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_syk_1013.py`; no outcome consulted):
+- **a five-year P/E window:** 50 classes (47 CHEAP to RICH, from 2012-09-14), 17 tiers: the largest call, as the CHEAP calls of
+  2012-2013 rest on the window's 2003-2007 multiples;
+- **every signal at its XBULL value:** 8 classes (the late-2013 RICH and FAIR dates to CHEAP); **at its BEAR value:** 7 (from 2013-10-11);
+- **GAAP EPS in the history** (2005-2012 at GAAP; the restructuring, acquisition, recall and legal items read as recurring): 7 classes,
+  all in November-December 2013;
+- **BASE on the latest quarter's constant-currency growth:** 6 classes; **the Q3 2013 organic range left out:** 4 classes (both late
+  2013);
+- **FY2012's minimum as a point EPS guide ($4.09-4.10)**, **Reconstructive as the Orthopaedic Implants successor** and **the
+  preliminary-results and OP-1 8-Ks' guides left out:** no class, no tier.
+Only the window moves classes before October 2013; every other tested call moves only the 8 RICH and FAIR dates of its last weeks or
+their neighbours.
+
+Judgement calls that could carry hindsight:
+- the company's adjusted EPS for 2009-2012, its restructuring, acquisition and integration, recall and legal items read as one-offs (the
+  2008 reading carried; GAAP throughout is measured above);
+- FY2012's "double-digit" guide with its stated minimum read as words and a bound (no field, so FY11's $3.72 stands for 38 dates);
+- the January preliminary-results 8-Ks' EPS ranges and next-year outlooks used as guides, their preliminary sales not as prints;
+- Orthopaedic Implants left n/r from Q1 2011 (BASE) rather than read through Reconstructive;
+- the Q3 2013 organic range read as the year's sales guide;
+- the gross margin as reported, the acquisitions' inventory step-ups in;
+- the P/E window and the signals, as decided in 2008 (rule T over 1997-2006, Howmedica's 1999 in);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`: hypotheses, never inputs.
+
 ## WMB (The Williams Companies, Inc.): the fifty-fifth ticker, in staging, 2008-2009
 
 The WMB series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
