@@ -43157,6 +43157,10 @@ Judgement calls that could carry hindsight:
 - the P/E window and the signals as decided in 2008 and 2013 (rule T over 1997-2006);
 - the parts of the filings listed as not read.
 
+The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`, "SYK 2022-2026": hypotheses, never inputs (scored after the
+firewall: the call held on 67 of the 152 dates with a 2-year horizon; the 2022 dates, all RICH, returned a median +54%, the 2024 dates
+held; outcomes for 2025-2026 are short or empty).
+
 ## WMB (The Williams Companies, Inc.): the fifty-fifth ticker, in staging, 2008-2009
 
 The WMB series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
