@@ -143,3 +143,33 @@ Hypotheses (for the owner to test across tickers, never to fold back):
    as a new method version and across tickers, whether "GAAP minus listed acquisition amortization" sorts better; never as a patch.
 3. **FY2017's exclusion barely mattered** (1 class, 91 tiers): a distorted year far below its neighbours mostly changes BEAR, so the tier,
    not the class, is where such a call shows.
+
+## AMGN 2022-2026 (256 dates): HINDSIGHT — hypotheses, never inputs
+
+Written after the 2022-2026 build, validation outputs, README section ("AMGN 2022-2026") and firewall result were committed and
+pushed, from `outcome.json` (`retro/generators/amgn/findings_tables_2226.py`). Nothing here may feed a fact sheet, a builder or a rule.
+Prices run to 2026-11-30, so the horizons are short: 152 dates (to 2024-11-29) have a two-year outcome, 204 a one-year, 230 a
+six-month; the 26 dates from 2026-06 on have none of these, and the 2025-2026 figures below are one-year or shorter.
+
+| Group | Horizon | Dates with the horizon | Median total return | Cleared the 15%/yr hurdle | Beat SPY | Call held (2 yr) |
+|---|---|---|---|---|---|---|
+| CHEAP | 2y | 14 | +33.8% | 9 | 0 | 9 of 14 |
+| RICH | 2y | 138 | +29.1% | 62 | 39 | 69 of 138 |
+| all | 2y | 152 | +30.6% | 71 | 39 | 78 of 152 |
+| CHEAP | 1y | 14 | +44.0% | 14 | 13 | - |
+| RICH | 1y | 190 | +13.9% | 92 | 78 | - |
+| all | 1y | 204 | +16.5% | 106 | 91 | - |
+
+By year (two years): 2022 +33.5% median (17 of 52 held), 2023 +25.8% (39 of 52), 2024 to 2024-11-29 +32.3% (22 of 48); one year:
+2022 +3.4%, 2023 +24.8%, 2024 -3.8%, 2025 +28.9% (48 dates). By current-year anchor (one year): FY2022E +3.4%, FY2023E +23.9%,
+FY2024E +0.1%, FY2025E +30.1%. The lowest two-year return was +0.3% (2023-01-06), the highest +74.5% (2024-11-29).
+
+- **The 14 CHEAP dates (2023-04-28 to 2023-07-28) did best one year out** (+44.0% median, 14 of 14 over the hurdle, 13 beat SPY) and
+  cleared the hurdle on 9 of 14 at two years, but none beat SPY over two years (+33.8% median).
+- **RICH did not mean poor returns.** The RICH dates made +29.1% median over two years; 62 of 138 cleared the 15%/yr hurdle, so the RICH
+  call "held" on half (69). Hypothesis: on GAAP EPS the Horizon amortization (2024: GAAP guides $6.57-9.87 against non-GAAP $19.00-20.20)
+  keeps the multiple far above the window, while the market priced the cash earnings; the non-GAAP guides would have made 174 of these
+  dates CHEAP (sensitivity, README). This is the same pattern the earlier AMGN sections record and is a hypothesis about the GAAP rule
+  for an acquirer with large recurring amortization, not a rule to adopt; changing it would be a new method version and a full re-run.
+- **The no-guide weeks of 2022** (FY21's $10.28 standing) and the Horizon-excluding 2023 guides moved little either way.
+- Short horizons: every 2025-2026 conclusion here rests on one year or less and should be re-read when the outcomes mature.
