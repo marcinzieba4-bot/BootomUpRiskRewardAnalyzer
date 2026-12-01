@@ -42431,6 +42431,9 @@ Judgement calls that could carry hindsight:
 - CLOUD, ENERGY_TRANSITION, EV and CRYPTO read as out of scope on the 10-Ks' words;
 - the parts of the filings listed as not read.
 
+The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`, "SYK 2018-2021": hypotheses, never inputs (scored after the
+firewall: the call held on 97 of 209 dates; 165 missed the 15%/yr hurdle, but most dates of 2018 and 2021 beat SPY over two years).
+
 ## WMB (The Williams Companies, Inc.): the fifty-fifth ticker, in staging, 2008-2009
 
 The WMB series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
