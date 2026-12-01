@@ -42113,6 +42113,174 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`: hypotheses, never inputs.
 
+### SYK 2014-2017: GAAP EPS from FY2014 after the amortization change, FY2014 excluded as distorted, the GAAP guide ranges from Q2 2016, Reconstructive renamed Orthopaedics, ECOMMERCE, STREAMING and ENERGY_TRANSITION read on the filings
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for SYK, 2014-2017. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` at 24a52d7b (its commit "Merge SYK 2010-2013 ... SYK 2008-01-04 to 2013-12-31 (314 dates)"),
+as the coordinating session named it; nothing else was merged in. Built in a new session without opening the 2008-2013 outcomes or
+findings (`staging/retrospective/SYK/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); the root `syk_signal_model.py`, any SYK profile
+in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` were not opened. AMGN, TMO and WMB were built by
+other sessions at the same time; this section touches none of them.
+
+```bash
+python3 retro/tools/edgar.py index 310764 <dir>
+python3 retro/tools/edgar.py fetch 310764 <dir> --from 2013-12-01 --to 2018-02-28 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/syk/gen_syk_1417.py --filings <dir> --facts-in <the 2008-2013 sheet>   # -> retro/facts/SYK.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_syk_1417.json             # 286/286
+python3 retro/build_syk.py --weekly 2014-01-01 2017-12-31                   # 209 dates, 2014-01-03 .. 2017-12-29
+for d in staging/retrospective/SYK/201[4-7]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+for c in 2014-01-23 2014-02-14 2015-01-14 2015-01-28 2015-02-13 2016-01-27 2016-07-22 2017-01-11 \
+         2017-01-25 2017-10-27 2018-01-01; do python3 retro/tools/firewall.py $c SYK; done
+python3 retro/generators/syk/controls_syk.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+python3 retro/generators/syk/sens_syk_1417.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served every filing document and the submissions index to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K Item 2.02,
+exhibit 99.1: the condensed statements of earnings, the condensed sales analyses with constant-currency growth, the reconciliations of
+reported to adjusted results, from Q2 2016 the reconciliations of expected net earnings per diluted share, and the outlook paragraphs); the
+January preliminary-results 8-Ks of 2015-01-13, 2016-01-12 and 2017-01-10 (Item 2.02); the Sage Products 8-K of 2016-02-01 and the
+Physio-Control 8-K of 2016-02-16 (Item 7.01: each restates the 2016 adjusted EPS range); and Items 1, 1A, 5, 6 and 7 of the FY2013-FY2016
+10-Ks (Item 8's statements of earnings and cash flows for FY2016's diluted shares and the repurchases). Every other 8-K of December 2013 to
+December 2017 was read by its items and first paragraphs (officers and directors, the annual meetings' votes, the MAKO closing of
+2013-12-17, the Smith & Nephew Rule 2.8 statement of 2014-05-28, the OtisMed settlement of 2014-12-08, the commercial paper program, the
+notes offerings and credit agreements, the Sage and Physio-Control closings of 2016-04-01 and 2016-04-05, the lead independent director,
+the Sage oral care recall of 2017-08-23): none states a guided figure but those above. The 8-K of 2018-01-08 and later filings (after the
+range) were listed only. **Not read:** the 10-Qs (the releases carry every figure the models use), the proxy statements, and the
+webcasts, conference presentations and website material the releases point to (not filed). The sheet is extended by a script
+(`gen_syk_1417.py` loads the 2008-2013 sheet and asserts every earlier fact unchanged; each figure from its labelled row, the row text kept;
+every rate and test sum computed; every quote asserted, 286/286 with `verbatim.py`); the source ids are `SK53`-`SK77`, each dated by
+EDGAR's acceptance time. Decided on 2026-12-01, before any SYK 2014-2017 model was built or any of its outcomes computed:
+
+- **The company and its listing.** Stryker Corporation, NYSE: SYK on every release ("(NYSE:SYK)", asserted); no change of name or listing,
+  and Yahoo's series records no factor after 2004, so the close is the close as traded on every date ($74.84 on 2014-01-03, $154.84 on
+  2017-12-29). The 2004 split leaves the ten-year window on 2014-05-17; the split helper restates nothing a 2014-2017 model reads (every
+  per-share figure in their vintages was published after the split).
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:02-16:16 ET; the conference call at 4:30 p.m.), so
+  each print counts from the next trading day; the releases of Thursdays (Q2 and Q3 of 2014, 2015, 2016 and 2017) count from Fridays,
+  each that week's date and public before its open (the SCHW rule, as before). The 10-Ks were all accepted after the close and count from
+  the next day (2014-02-14, 2015-02-13, 2016-02-12, 2017-02-10); the preliminary-results 8-Ks too (2015-01-14, 2016-01-13, 2017-01-11);
+  the Sage and Physio-Control 8-Ks were accepted before the open and keep their day.
+- **The adjusted measure changes in 2014.** The Q4 2013 release: "Beginning in 2014 we will also exclude amortization of intangible
+  assets from our adjusted net earnings per share". The amortization of intangible assets recurs every year (it is a line of every
+  statement of earnings), so from 2014 the company's adjusted EPS is not a figure excluding only one-offs (the AVGO, PFE, V, SPGI 2014-2017
+  and HON 2022-2026 reading): **FY2014 on enter at GAAP**, and no figure is derived by adding the amortization back (the reconciliations'
+  per-share columns are not used to build one: the 2009 rule). FY2013 keeps the FY2013 10-K's adjusted $4.23 (its reconciliation is still
+  on the old measure, one-offs only; the FY2014 10-K's $4.49 also removes amortization), and 2004-2012 keep their earlier vintages' figures:
+  a seam, as published, between 2013's adjusted and 2015's GAAP figures.
+- **FY2014 is distorted and excluded** (the AAPL FY2002 test): the one-offs the FY2014 10-K's reconciliation lists (the Rejuvenate and
+  recall matters $628 million, the tax matters $391 million, restructuring $78 million, other acquisition and integration charges
+  $50 million and the inventory step-up $15 million, after tax), $1,162 million summed, exceed its $515 million of net earnings, and no
+  filing prints the year excluding only them. It is excluded as the latest year and then a gap ("ex-FY14"; its own days leave the P/E
+  window), through `eps_excluded` (new in `build_syk.py`, the NEM and MMM encoding), from the Q4 2014 print (the release's own
+  reconciliation gives the same sums, asserted). FY2015 ($3.78; $363 million of listed one-offs against $1,439 million) and FY2016 ($4.35;
+  $326 million against $1,647 million) are kept; no benefit comes near the mirror test. So FY13's $4.23 anchors to the Q4 2015 print, FY15's
+  $3.78 to the first GAAP guide.
+- **Current-FY EPS: the GAAP range of the expected reconciliation, else the last full year's EPS.** Every EPS guide of 2014 to the Q1 2016
+  release is the adjusted measure that also excludes amortization (FY2014 $4.75-4.90 to $4.72-4.74, FY2015 $4.90-5.10 to $5.09-5.12,
+  FY2016 $5.50-5.70, $5.55-5.75 (the Sage 8-K), $5.57-5.77 (the Physio-Control 8-K), $5.65-5.80), so none gives a field (`eps_guide_amort`,
+  new, guide line only; the SPGI FY2016 reading) and the last full year's EPS stands (the rollover rule). From the Q2 2016 release each
+  release reconciles its expected adjusted EPS to "Expected - Reported", a GAAP range, which is the guide, one-offs in as published (the
+  SPGI FY2017 and HON reading; each asserted not distorted: its listed items other than amortization are under its low end): FY2016
+  $4.65-4.89 (Q2 2016), $4.42-4.63 (Q3 2016), $4.28-4.39 (the 8-K of 2017-01-10); FY2017 $5.44-5.69 (Q4 2016, Q1 2017), $5.05-5.25 (Q2
+  2017), $5.00-5.15 (Q3 2017).
+- **The 8-K of 2015-01-13's reported FY2014 range ($1.28-1.37) gives no field** (decided here): its own reconciliation lists $3.09 or more
+  a share of items other than amortization against it, the AAPL FY2002 test met, so it is read like the LLY 2008 loss guide (a range with
+  no usable P/E) and FY13's $4.23 stands on its two dates (2015-01-16, 2015-01-23), as it does after the Q4 2014 print excludes the year
+  (`eps_distorted_quote`, text only). Using it is measured below.
+- **The quarter's EPS for the signal** (the engine's label still reads "EPS growth (adjusted)", label only): the Q4 2013 print at the adjusted figure on the old measure ($1.23 against $1.14), then diluted
+  EPS as reported from Q1 2014, each against the year-ago quarter as the release shows it (the Q2 2015 release shows Q2 2014 at $0.33, the
+  Q2 2014 release had printed $0.56: as published). The recall, tax and acquisition charges swing the reported quarters (-77.2% in Q1 2014,
+  +393.8% in Q3 2015); they stay as reported (the SPGI and CAT reading). No year-ago quarter is a loss.
+- **Forward revenue growth.** Still no next-quarter sales guide, so BASE takes the fiscal-year range: organic for 2014 (4.5-6.0%, then
+  5.0-6.0%; `rev_basis`, the Q3 2013 rule), constant currency for 2015 (5.5-7.0%, 6.0-7.0%, 6.5-7.5%) and in the Q4 2015 release (5.0-6.0%),
+  then organic (2016 5.5-6.5%, 6.0-6.5%; 2017 5.5-6.5%, 6.5-7.0%), each the release's only range or, where a release gives both, the
+  constant-currency one (as before). The currency effects in numbers join the segment bridge; those in words or bounds ("less than 1.0%",
+  "not ... significant", "less than 0.5%", "nominally impacted") give no field (`fx_words_quote`, text). Physio-Control and Sage (closed
+  2016-04-01 and 2016-04-05) are in the prints as published (+16.3% to +18.4% reported growth from Q2 2016 to Q1 2017).
+- **Segments.** Reconstructive is renamed Orthopaedics in December 2014 ("The change in name had no financial impact.", the Q4 2014
+  release); Orthopaedic Implants stays n/r (BASE) as decided in 2010-2013. The gross margin stays as reported.
+- **No margin guide:** no guided step, as before.
+- **Dividends:** the quarterly rate each 10-K states as declared in the fourth quarter, times four: $0.305, $0.345, $0.38 and $0.425
+  ($1.22, $1.38, $1.52, $1.70 a year); no release or 8-K of the range states a rate.
+- **Signals and thresholds:** unchanged, the 2008 rule-T values over 1997-2006 (the engine is untouched).
+- **Durability: DURABLE, risk 2**: no 10-K of FY2013-FY2016 uses the word cyclical (asserted). **Themes:** ECOMMERCE (2015-01-01),
+  STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) join CLOUD and OFFSHORE; each is scoped to another industry (retail, linear TV,
+  reserves and refining), and each 10-K was read for its words: none of 'cloud', 'e-commerce', 'ecommerce', 'online retail', 'streaming',
+  'climate', 'greenhouse', 'oil and gas' or 'fossil' occurs in any FY2013-FY2016 10-K (asserted; the only internet words are the IT risk
+  factor's "internet sites"). So the watch list stays empty; the "why" quotes every live theme's scope and, from the FY2013 vintage, names
+  the live themes' absent words (`theme_words_absent`, only those of themes live on the date).
+- **Anachronism list:** no term added: the range's names (Orthopaedics, Sage Products, Physio-Control, Berchtold, Small Bone Innovations,
+  Patient Safety Technologies, Pivot Medical) are generic or were companies before Stryker bought them; the earlier batches' terms stand.
+- **As before:** a Q4 print's year extends the vintage until the 10-K, so the history holds eleven years for those weeks (2008-2013
+  behaviour, unchanged).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, no error and no warning** (RICH on all 209; legacy tier BUY 47,
+  ACCUMULATE 17, WATCHLIST 40, AVOID 105, the same as the offline classification). The first run was stopped after a guide note named a
+  later year ("SPGI 2016", a precedent's label) and the vintages pointed to this section by its years; both reworded, the 209 models
+  rebuilt.
+- **Controls** (`controls_syk.py` with this range's dates, in memory; now also each Q4 print's full-year EPS and each amortization-basis
+  range): 78 controls (each print's net sales +10% with
+  every derived field re-derived, each Q4 print's full-year EPS, each vintage's last-year EPS and revenue, each guide's GAAP EPS range,
+  amortization-basis range, sales range and currency effect): none changes a model dated before its publication; 77 change from the
+  first weekly date on or after it, and 1 is inert (the Q4 2014 print's full-year EPS: the year is excluded, so its figure is never
+  read).
+- **Leak scan:** 0 hits in 51,718 (model, later token) pairs; positive control: the latest print's tokens in 209 of 209 models.
+  **Forward references:** 0 in 66 facts. **Self-text scan:** 0 misses in 716 tokens with `--allow SK README.md "Orthopaedic Implants"
+  '$1,162'` (the source ids, the vintages' pointer to this file, the old segment's name in the prints' notes, and the computed sum of
+  FY2014's listed items). After the rewording above, a scan of every 2014-2017 model for a calendar year after its own date
+  found none.
+- **Regression:** the 314 SYK models of 2008-2013 rebuild byte-identical with the extended sheet and builder; the shared code is untouched
+  but for `firewall.py`'s SYK plants (the new guide and vintage fields and an excluded year).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 11 cutoffs (the Q4 2013 print, the FY2013 10-K, the 8-K of 2015-01-13, the Q4 2014 print with its excluded year, the FY2014 10-K,
+  the Q4 2015 print, the first GAAP-guide print of 2016-07-22, the 8-K of 2017-01-10, the Q4 2016 print, the Q3 2017 print and
+  2018-01-01: 317 to 523 dates each), 0 files changed and no planted text, the new fields (`eps_guide_amort`, `eps_distorted_quote`,
+  `theme_words_absent`, `theme_note`, an excluded year) planted among the rest. Both price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned). The ten-year window now holds 2004-2017 days on Stryker's adjusted earnings to 2013 and
+GAAP from 2015: its median is 17.5x in 2014 and 16.8x from 2015 (2014's days gone), the EPP floor (the median of the calendar-year lows)
+13.2x throughout. The price runs from 17.7x to 32.4x the current-year EPS:
+- **RICH on all 209 dates;** legacy tier BUY 47, ACCUMULATE 17, WATCHLIST 40, AVOID 105 (BUY to 2014-11-21, AVOID on most dates from
+  2015-07-24 and on every date from 2017-02-24).
+- **2014 (FY13 $4.23 standing, the year's guides on the amortization basis):** 17.7-22x, the 51st-63rd percentile of the window, 34-67%
+  above the 13.2x floor; BASE from the organic ranges (4.5-6.0%, then 5.0-6.0%).
+- **2015 (FY13's $4.23, FY2014 excluded):** 22-24x, the 63rd-78th percentile; BASE from the constant-currency ranges (5.5-7.0% to 6.5-7.5%).
+- **2016:** FY15's $3.78 to 2016-07-15 (25.7-28.9x, the 85th-97th percentile), then the GAAP ranges' $4.77, $4.525 and $4.335 (24.5-28.4x).
+- **2017:** FY17E $5.565, then $5.15 and $5.075 (21.7x in January to 31.5x in October, the 59th-100th percentile).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_syk_1417.py`; no outcome consulted):
+- **every data signal at its XBULL value:** 94 classes (40 to CHEAP, 54 to FAIR, 2014-01-03 to 2017-02-03), no tier: the largest call,
+  so the RICH calls rest on the signals' scoring as much as on the multiple; **at its BEAR value:** none;
+- **the company's adjusted EPS (amortization excluded) as the history and every adjusted range as the guide** (2013 $4.49 from the FY2014
+  10-K on, 2014 $4.73, 2015 $5.12, 2016 $5.80; FY2014 kept): 36 classes (31 to FAIR, 5 to CHEAP, 2014-01-24 to 2016-03-24), 97 tiers;
+- **BASE on the latest quarter's constant-currency growth:** 9 classes (to FAIR, 2016-09-09 to 2017-04-13, the Physio-Control and Sage
+  quarters' +16.7% to +18.8%), 49 tiers;
+- **GAAP EPS throughout** (2005-2013 too): 2 classes (2017-01-26, 2017-02-03), 99 tiers; **a five-year P/E window:** 1 class, 104 tiers;
+- **FY2014 kept at GAAP $1.34:** no class, 48 tiers; **the GAAP guide ranges left out:** no class, 4 tiers; **the 8-K of 2015-01-13's
+  reported FY2014 range as a guide:** no class, 2 tiers.
+The class is RICH under every tested encoding but the signals at XBULL and the amortization reading, which move it to FAIR or CHEAP on
+some dates; the tiers move with the EPS reading.
+
+Judgement calls that could carry hindsight:
+- the amortization change read as making the company's adjusted EPS recurring-cost-free no longer, so GAAP from FY2014 (the largest
+  call, measured above), with FY2013 kept at the old measure (a seam);
+- FY2014 excluded by the AAPL FY2002 test on the 10-K's listed items, and the 8-K of 2015-01-13's reported FY2014 range given no field
+  by the same test (decided here);
+- the GAAP "Expected - Reported" ranges used as guides from Q2 2016, one-offs in;
+- the reported quarters' EPS in the signal, recall and tax charges in;
+- BASE on the fiscal-year organic or constant-currency ranges, as decided in 2008 and 2013;
+- the P/E window and the signals, as decided in 2008 (rule T over 1997-2006, Howmedica's 1999 in);
+- ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope on the 10-Ks' words;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`: hypotheses, never inputs (scored after the firewall: RICH on all 209
+dates, and every date beat SPY over two years, so no call held).
+
 ## WMB (The Williams Companies, Inc.): the fifty-fifth ticker, in staging, 2008-2009
 
 The WMB series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

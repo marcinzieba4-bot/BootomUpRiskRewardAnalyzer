@@ -158,3 +158,107 @@ drawdown -10.5 -8.8
 drawdown -12.7 -8.8
 
 Scenario landing over two years: BEAR 109, BASE 100. Profile drift: the 2026 profile (DURABLE, risk 1) against the dates' DURABLE, risk 2 (label only).
+
+
+# SYK 2014-2017 (hindsight)
+
+The 209 weekly dates from 2014-01-03 to 2017-12-29, Stryker Corporation (NYSE: SYK). **Labels and hypotheses**: never feed them back into
+the method or the fact sheet. Scored on 2026-12-01 only after the batch's build, validation outputs, README section and firewall result were
+committed and pushed (2555d6aa4, d46bce0c8, 194d38153), in a session that had not opened the 2008-2013 outcomes or this file before then.
+Every date has its 6-month, 1- and 2-year horizons and a 3-year one. The 15%/yr hurdle is +32.2% over two years. "Call held" is
+`call_check_2y`: RICH should miss the hurdle and lag SPY.
+
+
+## 2014 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier BUY (2014-01-03 to 2014-11-21) | 47 | +39.9% | +15.9% to +51.5% | 35 | 47 | +23.0% | 0 |
+| class RICH, legacy tier ACCUMULATE (2014-11-28 to 2014-12-26) | 5 | +28.4% | +21.4% to +31.0% | 0 | 5 | +15.8% | 0 |
+| FY13E $4.23 (2014-01-03 to 2014-01-17) | 3 | +19.9% | +15.9% to +27.8% | 0 | 3 | +22.3% | 0 |
+| FY14E $4.23 (2014-01-24 to 2014-12-26) | 49 | +39.7% | +20.0% to +51.5% | 35 | 49 | +22.7% | 0 |
+| latest print Q3 2013 (2014-01-03 to 2014-01-17) | 3 | +19.9% | +15.9% to +27.8% | 0 | 3 | +22.3% | 0 |
+| latest print Q4 2013 (2014-01-24 to 2014-04-17) | 13 | +31.2% | +20.0% to +42.9% | 6 | 13 | +20.1% | 0 |
+| latest print Q1 2014 (2014-04-25 to 2014-07-11) | 12 | +41.5% | +35.5% to +49.3% | 12 | 12 | +21.3% | 0 |
+| latest print Q2 2014 (2014-07-18 to 2014-10-10) | 13 | +45.7% | +38.4% to +51.5% | 13 | 13 | +27.8% | 0 |
+| latest print Q3 2014 (2014-10-17 to 2014-12-26) | 11 | +29.3% | +21.4% to +45.1% | 4 | 11 | +20.1% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +55.4% to +91.1%
+1y range -2.3 30.5 excess 2y 7.3 37.8
+drawdown -16.3 -12.7
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier ACCUMULATE (2015-01-02 to 2015-04-17) | 11 | +36.2% | +29.0% to +47.8% | 9 | 11 | +22.2% | 0 |
+| class RICH, legacy tier WATCHLIST (2015-02-13 to 2015-12-31) | 34 | +50.2% | +34.7% to +73.9% | 34 | 34 | +28.8% | 0 |
+| class RICH, legacy tier AVOID (2015-07-24 to 2015-10-16) | 8 | +48.5% | +43.2% to +50.5% | 8 | 8 | +28.4% | 0 |
+| FY14E $4.23 (2015-01-02 to 2015-01-23) | 4 | +34.2% | +29.0% to +36.2% | 2 | 4 | +20.9% | 0 |
+| FY15E $4.23 (2015-01-29 to 2015-12-31) | 49 | +48.5% | +34.7% to +73.9% | 49 | 49 | +28.0% | 0 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-23) | 4 | +34.2% | +29.0% to +36.2% | 2 | 4 | +20.9% | 0 |
+| latest print Q4 2014 (2015-01-29 to 2015-04-17) | 12 | +44.8% | +34.7% to +47.8% | 12 | 12 | +25.8% | 0 |
+| latest print Q1 2015 (2015-04-23 to 2015-07-17) | 13 | +48.6% | +39.9% to +54.7% | 13 | 13 | +26.8% | 0 |
+| latest print Q2 2015 (2015-07-24 to 2015-10-16) | 13 | +48.5% | +43.2% to +52.6% | 13 | 13 | +29.4% | 0 |
+| latest print Q3 2015 (2015-10-23 to 2015-12-31) | 11 | +65.9% | +61.4% to +73.9% | 11 | 11 | +41.0% | 0 |
+3y (53 dates with one): 53 of 53 cleared, 53 beat SPY; range +59.1% to +91.7%
+1y range -5.6 31.8 excess 2y 13.8 37.9
+drawdown -16.3 -13.1
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier ACCUMULATE (2016-01-08 to 2016-01-08) | 1 | +89.5% | +89.5% to +89.5% | 1 | 1 | +60.0% | 0 |
+| class RICH, legacy tier WATCHLIST (2016-01-15 to 2016-01-22) | 2 | +77.3% | +76.6% to +77.3% | 2 | 2 | +55.1% | 0 |
+| class RICH, legacy tier AVOID (2016-01-28 to 2016-12-30) | 49 | +52.5% | +27.8% to +77.0% | 48 | 49 | +39.7% | 0 |
+| FY15E $4.23 (2016-01-08 to 2016-01-22) | 3 | +77.3% | +76.6% to +89.5% | 3 | 3 | +55.1% | 0 |
+| FY16E $3.78 (2016-01-28 to 2016-07-15) | 25 | +57.5% | +43.1% to +77.0% | 25 | 25 | +37.3% | 0 |
+| FY16E $4.77 (2016-07-22 to 2016-10-21) | 14 | +51.9% | +46.6% to +56.7% | 14 | 14 | +40.2% | 0 |
+| FY16E $4.53 (2016-10-28 to 2016-12-30) | 10 | +48.0% | +27.8% to +59.7% | 9 | 10 | +44.4% | 0 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-22) | 3 | +77.3% | +76.6% to +89.5% | 3 | 3 | +55.1% | 0 |
+| latest print Q4 2015 (2016-01-28 to 2016-04-15) | 12 | +61.6% | +46.1% to +77.0% | 12 | 12 | +41.1% | 0 |
+| latest print Q1 2016 (2016-04-22 to 2016-07-15) | 13 | +54.1% | +43.1% to +59.8% | 13 | 13 | +35.6% | 0 |
+| latest print Q2 2016 (2016-07-22 to 2016-10-21) | 14 | +51.9% | +46.6% to +56.7% | 14 | 14 | +40.2% | 0 |
+| latest print Q3 2016 (2016-10-28 to 2016-12-30) | 10 | +48.0% | +27.8% to +59.7% | 9 | 10 | +44.4% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +65.9% to +101.5%
+1y range 16.6 41.5 excess 2y 9.1 41.9
+drawdown -19.3 -12.4
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 48 | +45.7% | +29.4% to +59.7% | 46 | 48 | +28.0% | 0 |
+| class RICH, legacy tier WATCHLIST (2017-01-26 to 2017-02-17) | 4 | +50.8% | +40.2% to +51.1% | 4 | 4 | +35.9% | 0 |
+| FY16E $4.53 (2017-01-06 to 2017-01-06) | 1 | +36.5% | +36.5% to +36.5% | 1 | 1 | +41.7% | 0 |
+| FY16E $4.33 (2017-01-13 to 2017-01-20) | 2 | +40.6% | +32.7% to +40.6% | 2 | 2 | +37.1% | 0 |
+| FY17E $5.57 (2017-01-26 to 2017-07-21) | 26 | +46.7% | +29.4% to +52.9% | 25 | 26 | +28.9% | 0 |
+| FY17E $5.15 (2017-07-28 to 2017-10-20) | 13 | +53.2% | +45.7% to +59.7% | 13 | 13 | +29.4% | 0 |
+| FY17E $5.08 (2017-10-27 to 2017-12-29) | 10 | +35.3% | +31.9% to +38.8% | 9 | 10 | +25.8% | 0 |
+| latest print Q3 2016 (2017-01-06 to 2017-01-20) | 3 | +36.5% | +32.7% to +40.6% | 3 | 3 | +37.1% | 0 |
+| latest print Q4 2016 (2017-01-26 to 2017-04-21) | 13 | +49.5% | +38.4% to +52.9% | 13 | 13 | +30.5% | 0 |
+| latest print Q1 2017 (2017-04-27 to 2017-07-21) | 13 | +41.9% | +29.4% to +50.9% | 12 | 13 | +25.1% | 0 |
+| latest print Q2 2017 (2017-07-28 to 2017-10-20) | 13 | +53.2% | +45.7% to +59.7% | 13 | 13 | +29.4% | 0 |
+| latest print Q3 2017 (2017-10-27 to 2017-12-29) | 10 | +35.3% | +31.9% to +38.8% | 9 | 10 | +25.8% | 0 |
+3y (52 dates with one): 17 of 52 cleared, 41 beat SPY; range +10.0% to +85.2%
+1y range -1.0 41.2 excess 2y 8.1 37.0
+drawdown -19.3 -19.3
+
+Scenario landing over two years: BASE 31, BULL 62, XBULL 116. Profile drift: the 2026 profile (DURABLE, risk 1) against the dates'
+DURABLE, risk 2 (label only).
+
+## What the 2014-2017 labels suggest (hypotheses only)
+
+- **The RICH call failed on every date.** All 209 dates beat SPY over two years and 187 cleared the hurdle (median two-year total returns
+  +20% to +66% by latest print); no date's call held, and 116 landed in XBULL. Legacy tiers BUY (47), ACCUMULATE, WATCHLIST and AVOID (105) all
+  did well, and the AVOID dates did no worse than the BUY ones.
+- **What the call rests on.** The price ran at 18-32x the anchor EPS against a ten-year median of 16.8-17.5x that still held 2008-2012's
+  11-14x lows; the anchor itself was depressed by the encoding: FY13's $4.23 standing through 2015 (FY2014 excluded, every guide on the
+  amortization basis giving no field) and then GAAP figures with recall, restructuring and acquisition charges in ($3.78, then guides of
+  $4.28-5.69). The two encodings that moved classes in the offline sensitivity were the signals at XBULL (94 classes to FAIR or CHEAP) and
+  reading the company's amortization-excluded EPS as the history and guides (36 classes); with hindsight both lean toward the better call,
+  but each was measured before any outcome and neither is adopted.
+- **Hypothesis:** for a serial acquirer whose amortization and recall charges recur, the rule "GAAP once the adjusted measure removes
+  amortization" puts the multiple on a depressed base and the mean-reverting ten-year window then calls a compounding stock RICH for years
+  (as the 2010 dates, CHEAP on the same window, lagged). One stock over four years tests mostly "when"; any rule change would be a new method
+  version run on all tickers, not a SYK-specific fix.
