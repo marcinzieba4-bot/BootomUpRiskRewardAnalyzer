@@ -42483,6 +42483,182 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/AMGN/FINDINGS.md` (section "2014-2017"): hypotheses, never inputs.
 
+### AMGN 2018-2021
+
+209 weekly dates, 2018-01-05 to 2021-12-31, on the same method, engine and rule-T thresholds. The owner asked for 2018-2021 ("same
+rules as before"); the code is branch `claude/determined-ramanujan-cxdmz3` at 7491b00c, the coordinating session's merge holding AMGN
+2008-2017. The fact sheet only gains facts: `retro/generators/amgn/gen_amgn_1821.py` appends to the 2008-2017 sheet that the three
+earlier generators write and asserts every earlier source, vintage, print, guide, dividend and the rule-T block unchanged; the 522
+earlier models rebuild byte for byte after the builder changes below. A full-data batch: on 2026-12-01 `www.sec.gov` and
+`data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot").
+
+```bash
+python3 retro/tools/edgar.py fetch 318154 DIR --from 2017-01-01 --to 2021-12-31 --forms 8-K 10-K 10-K/A 8-K/A
+python3 -I retro/generators/amgn/gen_amgn_1821.py DIR               # appends 2018-2021 (--check compares with the committed sheet)
+python3 -I retro/tools/verbatim.py DIR/checklist_amgn_1821.json    # 455/455
+python3 retro/build_amgn.py --weekly 2018-01-01 2021-12-31          # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/AMGN/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/amgn/controls_amgn_1821.py                 # 67 controls (--part K --parts N splits them)
+python3 retro/generators/amgn/sens_amgn_1821.py SCRATCH              # the calls below
+for c in 2018-01-01 2018-02-02 2018-02-14 2018-04-25 2018-07-27 2018-10-31 2019-01-30 2019-02-14 2019-05-01 2019-07-31 2019-10-30 \
+         2019-11-21 2020-01-01 2020-01-31 2020-02-13 2020-05-01 2020-07-29 2020-10-21 2020-10-29 2021-02-03 2021-02-09 2021-04-28 \
+         2021-08-04 2021-11-03 2022-01-01; do python3 retro/tools/firewall.py $c AMGN; done
+```
+
+Read, by the session's model directly with no delegated transcription: the 16 earnings releases of Q4 2017 to Q3 2021 (the
+statements of income, the product sales tables by region, the guidance sections, the reconciliations of GAAP to non-GAAP EPS and EPS
+guidance, the dividend and repurchase sentences); the FY2017-FY2020 10-Ks (the five-year summaries and their footnotes, the statements
+of income and cash flows, the balance sheets, the statements of stockholders' equity, the MD&A product sales tables, the dividend
+passages, the cover's exchange line, and the openings of Items 1 and 1A with the reimbursement and biosimilar sentences), each scanned
+in full for cloud, e-commerce, streaming, climate, greenhouse, electric vehicle, crypto, blockchain, bitcoin, digital currency or asset
+and cyclical words; the 10-K/A of 2020-02-13 (the auditor's conformed signature only, "for the sole purpose of inserting the conformed
+signature of Ernst & Young LLP": no vintage); the Item 2.01 and 7.01 8-K of 2019-11-21 (the Otezla closing, with updated 2019 guidance);
+the Item 7.01 8-Ks of 2019-08-26 (the Otezla agreement), 2019-10-31 (BeiGene), 2020-01-02 (the BeiGene closing), 2020-03-31 (a COVID-19
+update for media), 2021-03-04 (Five Prime), 2021-04-16 (the Five Prime closing), 2021-06-01 (Kyowa Kirin) and 2021-07-27 (Teneobio);
+and every other 8-K of 2018-2021 by its item text and a guidance search of its exhibits. **Not read:** the 10-Qs (each release prints
+the quarter's statement and its regional split), the proxy statements, the XBRL files, the 8-K/A of 2020-01-27 (Otezla's special-purpose
+statements and pro forma information, unused), and the slide presentations and conference calls on the company's website (not filed).
+Each source's date comes from EDGAR's acceptance time (UTC, converted to ET); the source ids are `AM77`-`AM97`. The generator reads each
+figure from its own row and asserts the identities: the five-year summary against the statement of income, the products and U.S. plus
+ROW against total product sales, each Q4 release's year against the 10-K that follows, each year-ago column (revenues, product sales,
+cost of sales, pre-tax income, EPS) against the year-ago release (no year-ago quarter is restated in 2018-2021), each later 10-K's EPS,
+revenue and share counts against the earlier ones (no year is restated: ASC 606 was adopted without restating 2017), and the one-off
+tests below.
+
+Decided on 2026-12-01 in a new session, before any 2018-2021 model was built or any outcome computed, without opening the 2008-2017
+outcomes or findings (`staging/retrospective/AMGN/FINDINGS.md`, `SERIES.md` and the `outcome.json` files were not read):
+
+- **Release timing.** Every earnings 8-K of 2018-2021 was accepted after the close (16:03-16:59 ET) and is dated the next trading
+  day; three land on a Friday (Q2 2018 on 2018-07-27, Q4 2019 on 2020-01-31, Q1 2020 on 2020-05-01) and meet that day's close. The
+  10-Ks: FY2017 accepted 2018-02-13 16:48 ET (dated 2018-02-14), FY2018 2019-02-13 17:20 ET (2019-02-14), FY2019 2020-02-12 17:15 ET
+  (2020-02-13), FY2020 2021-02-08 19:24 ET (2021-02-09). A Q4 print extends the history from its release to the 10-K: FY2017 on 2
+  dates, FY2018 on 2, FY2019 on 2, FY2020 on 1. The Otezla 8-K of 2019-11-21 was accepted at 06:57 ET, before the open, and is dated
+  that day.
+- **History: each year from the latest filing that reports it,** the ten fiscal years to the latest one (2011-2020 from the FY2020
+  10-K, which still prints Item 6). GAAP diluted EPS: 2018 $12.62, 2019 $12.88, 2020 $12.31; no filing of the range restates an
+  earlier year's EPS, revenue or share count (asserted). Nasdaq: AMGN and Amgen Inc. throughout (each 10-K's cover: "The NASDAQ Global
+  Select Market"); no split or distribution in Yahoo's series after 1999, so the close is the price as traded.
+  - **FY2017 is excluded, a year distorted by the 2017 Tax Act charge** (the AAPL FY2002 test; decided here). The Q4 2017 release:
+    "GAAP loss per share of $5.89 for the fourth quarter and GAAP earnings per share (EPS) of $2.69 for the full year include a $6.1
+    billion charge related to impacts of U.S. corporate tax reform."; each 10-K's five-year summary lists it ("In 2017, we recorded a
+    net charge of $6.1 billion as a result of the 2017 Tax Act."), more than the year's $1,979 million net income, and no filing
+    publishes a figure excluding only it (the non-GAAP $12.58 also removes the amortization of acquired intangible assets, which
+    recurs). It is excluded as the latest year from the Q4 2017 print (2018-02-02) and then stays a gap (the NKE FY2018 and LLY FY2017
+    encoding: `fy_actual.eps_normalized` None with an `excluded_note`, each vintage's `eps_excluded`): its own days leave the P/E window
+    ("10-yr ex-FY17" on every date from 2018-02-02), and BEAR measures only one-year changes between years in the history. No builder
+    change was needed for it.
+  - **No other year meets a one-off test.** The FY2016-FY2020 five-year summaries print no 'Other' operating expense line, so each
+    10-K's statement of income gives it (2018 $314M, 2019 $66M, 2020 $189M, all far under each year's net income) and no listed gain;
+    the 2018 IPR&D impairment the MD&A names is inside 'Other'. Otezla (acquired 2019-11-21) and the BeiGene stake (2020-01-02) are in
+    the figures as published.
+- **GAAP EPS; the non-GAAP figures stay out.** The company's non-GAAP EPS excludes "primarily noncash amortization of intangible
+  assets" acquired in business combinations, which recurs, besides restructuring, acquisition and other items (and from January 2021
+  gains and losses on equity investments: the Q4 2020 release's policy note); shown only. From 2018 each guide states what the non-GAAP
+  figure removes (`adj_why`, new: "it also removes the amortization of acquired intangible assets, which recurs"), as no 2017-2021
+  release names stock option expense among the adjustments; the builder's earlier text is kept where a guide has no `adj_why`.
+- **Current-FY EPS: the fiscal-year GAAP EPS range's midpoint** from each release's reconciliation table, one-offs in as published:
+  FY2018 $11.18-12.36 (Q4 2017), $11.30-12.28, $11.83-12.62, $12.23-12.55; FY2019 $11.55-12.75, $11.68-12.73, $12.10-12.71,
+  $12.50-12.80, then $12.50-12.75 (the 8-K of 2019-11-21, "The updated GAAP guidance reflects charges between close and the end of the
+  year related to the intangibles and inventory acquired"); FY2020 $10.85-11.65, $10.65-11.45, $10.73-11.43,
+  $11.53-11.93; FY2021 $12.12-13.17, $9.11-10.71, $8.84-9.90, $9.55-10.21.
+  - **The Q3 2019 guide leaves out the pending Otezla acquisition** ("2019 Guidance does not include the Otezla acquisition which is
+    expected to close by the end of the fourth quarter."), as published, and the closing 8-K of 2019-11-21 is a guide of its own with
+    Otezla in (the pending-deal rule: a deal is text until it closes).
+  - **The 8-K of 2021-03-04 adds nothing:** "Amgen reaffirmed its full-year outlook with Revenue guidance of $25.8 to $26.6 billion and
+    non-GAAP EPS guidance of $16.00-$17.00." repeats the standing revenue range and gives no GAAP figure (the ACN reaffirmation rule).
+- **Forward revenue growth: the fiscal-year total revenue range in dollars, read as growth on the last full year's total revenues**
+  (`rev_guide_usd_b`, unchanged): FY2018 $21.8-22.8B (-4.6% to -0.2% on FY17's $22.849B), $21.9-22.8B, $22.5-23.2B, $23.2-23.5B; FY2019
+  $21.8-22.9B (-8.2% to -3.6% on FY18's $23.747B) to $22.8-23.0B, then $23.1-23.3B with Otezla; FY2020 $25.0-25.6B (+7.0% to +9.6% on
+  FY19's $23.362B), $25.1-25.5B; FY2021 $25.8-26.6B (+1.5% to +4.6% on FY20's $25.424B), $25.8-26.2B. Every release states a range in
+  numbers; none states total growth excluding foreign exchange. BASE adds the net buyback (diluted shares 735M in 2017 to 590M in 2020,
+  the 2018 $10 billion tender offer among the repurchases).
+- **Signals unchanged** (LLY's weights, rule T over fiscal 1997-2006), each against the year-ago quarter as the same release prints it;
+  the regional split of the year-ago quarter is the year-ago release's own (the 2012-2017 reading; the Q4 2017 full-year split takes
+  2016 from the Q4 2016 release). The Q4 2017 quarter is a GAAP loss on the tax charge; its pre-tax income ($2,214M) is before it, so
+  the margins read as published (noted on the print).
+- **Dividends,** from the first filing that states each quarterly rate as declared: $1.32 (Q4 2017 release, 2018-02-02), $1.45 (Q4
+  2018, 2019-01-30), $1.60 (Q4 2019, 2020-01-31), then each 10-K's December declaration sentence. **$1.76 from the FY2020 10-K**
+  (2021-02-09; decided here): the Q4 2020 release's guidance list says only "Quarterly dividend increased to $1.76 per share.", with no
+  declaration, record or payment date, so the 10-K's "declared a quarterly cash dividend of $1.76" is the first statement of the rate
+  as declared (one weekly date, 2021-02-04, reads $1.60).
+- **Durability: DURABLE, risk 2,** unchanged; the "why" quotes each 10-K's Item 1 opening (from FY2017 "Amgen Inc. ... is committed to
+  unlocking the potential of biology for patients suffering from serious illnesses by discovering, developing, manufacturing and
+  delivering innovative human therapeutics."), its segment sentence, the reimbursement risk factor (FY2020 "... and pricing and
+  reimbursement pressures have affected, and are likely to continue to affect, our profitability.") and its biosimilar sentence
+  ("Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from
+  biosimilars and generics."). No 10-K of the range contains "cyclical" (asserted).
+- **Live themes:** EV (2020-01-01) and CRYPTO (2020-10-21) join CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION and OFFSHORE. No
+  FY2017-FY2020 10-K contains e-commerce, streaming, climate, greenhouse, electric vehicle, crypto, blockchain, bitcoin or digital
+  currency words (asserted on each 10-K's full text), so each is out of scope, text only. The FY2019 and FY2020 10-Ks name cloud
+  services once each, in the information technology risk factor ("To achieve our business objectives, we rely to a large extent upon
+  sophisticated information technology systems, including cloud services and network-connected control systems, ..."): Amgen's own
+  systems, not a substitute for its products, so CLOUD stays out of scope and the "why" quotes the sentence (`cloud_quote`, new, text
+  only, the CRM, SCHW and LYB reading) instead of saying no 10-K names it. The watch list stays empty and no event is encoded.
+- **Adds nothing:** the 8-K of 2021-03-04 (above); the tender offer blackout 8-K of 2018-02-05; the Otezla agreement 8-K of 2019-08-26
+  ("Immediate non-GAAP EPS accretion": words) and its amendment (2019-10-18); the BeiGene, Five Prime, Kyowa Kirin and Teneobio 8-Ks; the
+  COVID-19 update of 2020-03-31; the notes offerings, exchange offers and credit agreements (2019-12-12, 2020-02-21, 2020-05-06,
+  2020-07-30, 2020-08-14, 2020-08-18, 2021-08-09); the officer, director and meeting 8-Ks; the releases' capital expenditure and share
+  repurchase outlooks (capital-return outlooks, through the share count).
+- **Anachronism list:** no name added. The products the 2018-2021 models name come from each 10-K's product table (ENBREL, Neulasta,
+  Prolia, Aranesp, XGEVA, Sensipar/Mimpara, EPOGEN, KYPROLIS, Otezla, Repatha, Other products); the list's dated names (Repatha, Aimovig,
+  Evenity, Mvasi, Kanjinti, Avsola, Riabni, Lumakras) count from their first filings, and Otezla, acquired with a public history, stays
+  off it (the 2008-2009 reading); `retro_tool run` finds no anachronism.
+- **Builder** (`retro/build_amgn.py`): the theme words for EV ("electric vehicles") and CRYPTO ("cryptocurrencies or blockchains"), the
+  vintage's `cloud_quote`, and the guide's `adj_why`; nothing else. `retro/tools/firewall.py` gains a planted `adj_why` on the still later
+  guide and planted cloud words on the later vintage.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.**
+- **Generator:** 455 strings checked word for word against their own filings (455/455); the identities above asserted; `--check`
+  reproduces the sheet byte for byte.
+- **Controls** (`controls_amgn_1821.py`, rebuilding the 731 weekly dates of 2008-2021 for each): each print's reported product sales
+  growth (-3 points) with its quarter EPS (+$0.01), each Q4 print's full-year EPS (+$0.10) or, for Q4 2017, its exclusion note, each
+  vintage's last-year EPS and revenue, each GAAP EPS guide (+$0.10), each dollar revenue range (+$0.5B), each guide note, each dividend
+  fact (+$0.05 a quarter) and each vintage's dividend: 67 controls, 66 change the first weekly date on or after their publication, 1 is
+  inert (Q4 2017's exclusion note, which no model prints while a GAAP guide stands), and none changes an earlier date.
+- **Leak scan:** 4 hits in 65,044 (model, later token) pairs, all `FY_REVENUE_B = 22.85` on 2018-01-05 to 2018-01-26: the midpoint of the
+  Q3 2017 release's FY2017 range ($22.7-23.0B), which equals FY2017's later $22.849B rounded; no leak. The positive control finds the
+  latest print's own token in 209 of 209. `forward_refs.py`: 0 forward references in 61 facts. `selftext.py`: 0 misses in 688 tokens
+  against 63 dated filings, after one fix: a first draft of the Q4 2017 print's exclusion note called the charge "the 2017 Tax Act", a
+  name first used by the FY2017 10-K twelve days later; it now uses the release's own words, and the models were rebuilt before
+  `retro_tool run`.
+- **Regression:** the 522 models of 2008-2017 rebuild byte for byte; the shared code is untouched but `firewall.py` (AMGN's plants).
+- **Firewall** (after the build was committed, before any outcome): 0 files changed and no planted text at all 25 cutoffs (2018-01-01,
+  every print, vintage, dividend and guide date of the range, the live dates of EV and CRYPTO, and 2022-01-01: 523 to 732 dates each);
+  every price cache parses after the runs.
+
+Seen in the build (method behaviour, not tuned). The window's median rises from 14.5x to 16.4x the current-year GAAP EPS as the
+2008-2010 lows leave it, while the price runs 14.5-21.8x the GAAP guide midpoint; the class turns on BEAR and the EPP floor more than on
+the median:
+- **RICH 208, FAIR 1** of 209 dates (FAIR on 2018-05-04, the week after the Q1 2018 print, at $167.98); tiers BUY 1, ACCUMULATE 26,
+  WATCHLIST 67, AVOID 115 (AVOID on every date from 2019-10-31 but 2020-03-20 and the five weeks of 2021-02-12 to 2021-03-12, as the price reaches 17-22x).
+- **BEAR** is 2011's fall (-15.7%/yr, $4.79 to $4.04) to the FY2020 10-K, then 2020's (-4.4%/yr, $12.88 to $12.31) once 2010 has left
+  the ten years; FY2017 never enters it (excluded).
+- **BASE** is the dollar ranges read on the last full year: -4.6% to -0.2% (FY2018) up to +1.5% to +2.8%; -8.2% to -3.6% (FY2019) up
+  to -2.7% to -1.9% with Otezla; +7.0% to +9.6% (FY2020); +1.5% to +4.6% (FY2021), then +1.5% to +3.1%; plus the buyback.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline; no outcome consulted;
+`sens_amgn_1821.py`): the company's non-GAAP EPS guide midpoints as current-year EPS move **109 classes** (89 RICH to CHEAP, 19 RICH to
+FAIR, from 2018-02-09: the batch's largest call; the non-GAAP figures run $1.4-7.0 above GAAP, the recurring amortization of acquired
+intangibles above all); every data signal at its XBULL value 100 (55 RICH to FAIR, 44 RICH to CHEAP), at its BEAR value 1; a five-year
+P/E window 26 (2018-02-09 to 2019-05-31); no dollar revenue range from 2018 (BASE on the quarter's growth as reported) 7; **FY2017 kept
+at GAAP $2.69** 1 class but 91 tiers (BEAR becomes 2017's -73.7% fall); the Otezla closing 8-K's guide unread 0; the $1.76 dividend
+from the Q4 2020 release 0.
+
+Judgement calls that could carry hindsight:
+- GAAP EPS rather than the company's non-GAAP figures, on the recurring amortization (the non-GAAP guides move 109 classes, the largest
+  call; carried over from 2008 by a builder who knows how the stock went later);
+- FY2017 excluded as distorted by the 2017 Tax Act charge (1 class, 91 tiers kept at GAAP);
+- the signals and DURABLE carried over unchanged from 2008-2009 (at XBULL 100 classes, at BEAR 1; DURABLE is the class label only);
+- the Q3 2019 guide without the pending Otezla acquisition, then the closing 8-K's guide (no class either way);
+- the $1.76 dividend from the FY2020 10-K rather than the Q4 2020 release's words (no class);
+- EV, CRYPTO, ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope on the 10-Ks' absence of their words, and CLOUD on the
+  FY2019-FY2020 10-Ks' own-IT sentence (the watch list stays empty);
+- the parts of the filings listed above as not read (a guide in an unread exhibit or an unfiled presentation would be missed; every
+  release and every 8-K's guidance passages were read).
+
+The hindsight results are in `staging/retrospective/AMGN/FINDINGS.md` (section "2018-2021"): hypotheses, never inputs.
+
 ## SYK (Stryker Corporation): the fifty-third ticker, in staging, 2008-2009
 
 The SYK series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

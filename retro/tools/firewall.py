@@ -276,7 +276,8 @@ year, a later guide for every guided year with a GAAP and an adjusted EPS range,
 withdrawal of its revenue range and a still later loss range, and a later vintage excluding a year with a planted window start;
 from AMGN 2010-2013 also a restated prior-year EPS for every year on the planted print, a later Q4 print stating no growth ex-FX,
 a later dividend rate and the later vintage's own; from AMGN 2014-2017 a still later guide with a planted adjusted-EPS label, a
-words-only guide and a planted recast note and free cash flow on the later vintage). Run it on a clean working tree (commit first). Exit code 0 means no model
+words-only guide and a planted recast note and free cash flow on the later vintage; from AMGN 2018-2021 a planted note on what the
+non-GAAP figure removes and planted cloud words on the later vintage). Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -1460,10 +1461,12 @@ try:
             # (AMGN 2014-2017) a still later guide with a planted adjusted-EPS label, then a words-only guide (a note, no range)
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "eps_guide": [-0.3, -0.2], "eps_adj": [0.3, 0.4],
-                                "eps_adj_label": "PLANTED", "rev_guide_usd_b": [0.3, 0.4], "rev_label": "PLANTED"})
+                                "eps_adj_label": "PLANTED", "rev_guide_usd_b": [0.3, 0.4], "rev_label": "PLANTED",
+                                "adj_why": "PLANTED"})   # (AMGN 2018-2021) a planted note on what the non-GAAP figure removes
             f["guides"].append({"fy": y, "published": (dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(),
                                 "source": last["source"], "doc": "PLANTED", "note": "PLANTED"})
         v.update(recast_note="PLANTED", fcf_note="PLANTED", fcf_b=999.0)   # (AMGN 2014-2017) the later vintage as a planted recast
+        v.update(cloud_quote="PLANTED", cloud_doc="PLANTED")   # (AMGN 2018-2021) the later vintage quoting planted cloud words
     if TICKER == "NVDA":   # a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins), in numbers
                            # and in words, and absurd full-year actuals on the planted print for the year after the latest vintage
         for g in [g for g in f["guides"] if g["published"] < cutoff]:

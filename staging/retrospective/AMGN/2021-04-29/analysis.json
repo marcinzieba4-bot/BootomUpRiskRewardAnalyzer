@@ -1,0 +1,246 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMGN",
+ "company": "Amgen Inc.",
+ "as_of": "2021-04-29",
+ "price_date": "2021-04-29",
+ "price": 234.71,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) is committed to unlocking the potential of biology for patients suffering from serious illnesses by discovering, developing, manufacturing and delivering innovative human therapeutics.' (FY2020 10-K); 'We operate in one business segment: human therapeutics.' (FY2020 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2020 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2020 10-K); no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a drug maker, and no Amgen 10-K to this date names e-commerce, streaming, climate change or greenhouse gases, electric vehicles, cryptocurrencies or blockchains; the FY2020 10-K names cloud services only as Amgen's own information technology: 'To achieve our business objectives, we rely on sophisticated information technology systems, including software, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.'), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” or “us”) is committed to unlocking the potential of biology for patients suffering from serious illnesses by discovering, developing, manufacturing and delivering innovative human therapeutics.' (FY2020 10-K); 'We operate in one business segment: human therapeutics.' (FY2020 10-K); 'Our sales depend on coverage and reimbursement from government and commercial third-party payers, and pricing and reimbursement pressures have affected, and are likely to continue to affect, our profitability.' (FY2020 10-K); 'Certain of the existing patents on our principal products have expired, and we face new and increasing competition, including from biosimilars and generics.' (FY2020 10-K); no disruption theme in the registry is live for a biotechnology company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a drug maker, and no Amgen 10-K to this date names e-commerce, streaming, climate change or greenhouse gases, electric vehicles, cryptocurrencies or blockchains; the FY2020 10-K names cloud services only as Amgen's own information technology: 'To achieve our business objectives, we rely on sophisticated information technology systems, including software, mobile applications, cloud services and network-connected control systems, some of which are managed, hosted, provided or serviced by third parties.'), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +82% to EPP floor; model-vs-market gap -2.16; conservative 2yr -23%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 128.83,
+  "epp_gap_pct": 82.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.8,
+  "sca": -0.088,
+  "adj_composite": 1.612,
+  "market_composite": 3.77,
+  "adj_gap": -2.16,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -22.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 9.05,
+    "pe": 13.5,
+    "price": 122,
+    "desc": "EPS -4.4%/yr (worst year FY11-FY20 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.56,
+    "pe": 15.9,
+    "price": 184,
+    "desc": "EPS +8.0%/yr (FY21 guide + margin + buyback); P/E at its 10-yr ex-FY17 median"
+   },
+   "BULL": {
+    "eps": 12.69,
+    "pe": 17.8,
+    "price": 226,
+    "desc": "EPS +13.2%/yr (FY11-FY20 ex-FY17 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 16.29,
+    "pe": 19.7,
+    "price": 321,
+    "desc": "EPS +28.2%/yr (best 2-yr run FY11-FY20 ex-FY17); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 82.2,
+   "adj_gap": -2.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 6.78,
+   "epp_gap_pct": 82.2,
+   "adj_gap": -1.61,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 82.2,
+   "adj_gap": -2.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 82.2,
+   "adj_gap": -2.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 82.2,
+   "adj_gap": -2.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 82.2,
+   "adj_gap": -1.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 48.0,
+   "adj_gap": -2.16,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 82.2,
+   "adj_gap": -1.94,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AMGN (retrospective, 2021-04-29) ✕ AVOID — Ratio B infx (48.0% downside to Bear $122 / +-3.7% upside to Bull $226) | Adj composite 1.61 vs market 3.77: gap -2.16 [OVERVALUED] | +82% above the EPP floor $129 (13x FY21E $9.91) | Conservative 2-yr case: -22.6% total (-11.3%/yr) | At 23.7x FY21E the 15% hurdle price $310 sits above the BULL case; U.S. product sales -8.8% in Q1 2021, forward revenues +1.5-4.6% (FY21 revenue guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AM56",
+   "published": "2014-02-25",
+   "filed": "2014-02-24 16:07 ET, after the close",
+   "title": "Amgen FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815414000004/amgn-12312013x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $0.61 declared in December 2013"
+  },
+  {
+   "id": "AM61",
+   "published": "2015-02-20",
+   "filed": "2015-02-19 17:06 ET, after the close",
+   "title": "Amgen FY2014 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815415000005/amgn-12312014x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $0.79 declared in December 2014"
+  },
+  {
+   "id": "AM70",
+   "published": "2016-11-01",
+   "filed": "2016-10-31 16:35 ET, after the close",
+   "title": "Amgen 8-K recasting the FY2015 10-K (Items 6, 7, 7A, 8 and 9A) for ASU 2015-03 and ASU 2016-09",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815416000055/amgn8k.htm",
+   "supports": "history vintage: the recast five-year summary (Exhibit 99.1), MD&A product sales table (Exhibit 99.2), statements of income and cash flows and balance sheet (Exhibit 99.4)"
+  },
+  {
+   "id": "AM72",
+   "published": "2017-02-15",
+   "filed": "2017-02-14 16:21 ET, after the close",
+   "title": "Amgen FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815417000004/amgn-12312016x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.15 declared in December 2016"
+  },
+  {
+   "id": "AM78",
+   "published": "2018-02-14",
+   "filed": "2018-02-13 16:48 ET, after the close",
+   "title": "Amgen FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815418000004/amgn-12312017x10k.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.32 declared in December 2017"
+  },
+  {
+   "id": "AM83",
+   "published": "2019-02-14",
+   "filed": "2019-02-13 17:20 ET, after the close",
+   "title": "Amgen FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815419000008/amgn-12312018x10kq42018.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.45 declared in December 2018"
+  },
+  {
+   "id": "AM89",
+   "published": "2020-02-13",
+   "filed": "2020-02-12 17:15 ET, after the close",
+   "title": "Amgen FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815420000017/amgn-12312019x10kq42019.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.60 declared in December 2019"
+  },
+  {
+   "id": "AM94",
+   "published": "2021-02-09",
+   "filed": "2021-02-08 19:24 ET, after the close",
+   "title": "Amgen FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000010/amgn-20201231.htm",
+   "supports": "history vintage: five-year summary, statements of income and cash flows, balance sheet, product sales table, Items 1 and 1A; the quarterly dividend $1.76 declared in December 2020"
+  },
+  {
+   "id": "AM93",
+   "published": "2021-02-03",
+   "filed": "2021-02-02 16:13 ET, after the close",
+   "title": "Amgen Q4 2020 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000005/amgn-20201231xq4ex991.htm",
+   "supports": "Q4 2020: statement of income (total revenues $6,634M vs $6,197M, product sales $6,334M, cost of sales $1,597M, income before income taxes $1,877M, GAAP diluted EPS $2.76), product sales by U.S. and rest of world, the full year 2020 (EPS $12.31); FY2021 guide: GAAP EPS $12.12-13.17, non-GAAP EPS $16.00-17.00, total revenue $25.8-26.6B"
+  },
+  {
+   "id": "AM95",
+   "published": "2021-04-28",
+   "filed": "2021-04-27 16:10 ET, after the close",
+   "title": "Amgen Q1 2021 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000031815421000017/amgn-2021331xq1ex991.htm",
+   "supports": "Q1 2021: statement of income (total revenues $5,901M vs $6,161M, product sales $5,592M, cost of sales $1,490M, income before income taxes $1,857M, GAAP diluted EPS $2.83), product sales by U.S. and rest of world; FY2021 guide: GAAP EPS $9.11-10.71, non-GAAP EPS $16.00-17.00, total revenue $25.8-26.6B"
+  },
+  {
+   "id": "W0",
+   "published": "2021-04-29",
+   "title": "Yahoo Finance daily prices, AMGN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMGN/history",
+   "supports": "close $234.71 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY17 P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}
