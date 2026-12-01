@@ -1,0 +1,163 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMGN  ·  Amgen Inc.  ·  $160.13  ·  RETROSPECTIVE as of 2016-04-15
+  Signal: ◐ WATCHLIST   Ratio B: 1.24x   Adj gap: -0.51  [OVERVALUED]
+  Point-in-time: 11 sources, latest published 2016-04-15; latest print Q4 2015 (Jan 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenues, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2016E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  ENBREL                    $     5.7  $   5.7  $   6.3      +0.0      +0.6
+    +14.4% revenues in FY15
+  Neulasta                  $     5.0  $   5.0  $   5.5      +0.0      +0.5
+    +2.6% revenues in FY15
+  Aranesp                   $     2.1  $   2.1  $   2.3      +0.0      +0.2
+    +1.1% revenues in FY15
+  Other products            $     2.0  $   2.0  $   2.2      +0.0      +0.2
+    +24.0% revenues in FY15
+  EPOGEN                    $     2.0  $   2.0  $   2.2      +0.0      +0.2
+    -8.6% revenues in FY15
+  Sensipar/Mimpara          $     1.5  $   1.5  $   1.6      +0.0      +0.1
+    +22.2% revenues in FY15
+  XGEVA                     $     1.5  $   1.5  $   1.6      +0.0      +0.1
+    +15.1% revenues in FY15
+  Prolia                    $     1.4  $   1.4  $   1.5      +0.0      +0.1
+    +27.4% revenues in FY15
+  NEUPOGEN                  $     1.1  $   1.1  $   1.2      +0.0      +0.1
+    -9.5% revenues in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    22.3  $  22.3  $  24.4      +0.0      +2.1
+  FY2016E = FY15 $21.66B × (1 + 2.7%: FY16 revenue guide midpoint); split pro rata to FY15 product sales by product (FY2015 10-K, MD&A product sales table)
+  Q4 2015 (Jan 28): total revenues $5.54B +3.8%; U.S. product sales +5.5%; international -5.5%; gross margin on product sales 79.90% (+276.7bp);
+  pre-tax margin 34.56% (+1043.3bp); EPS $2.37 vs $1.68
+  U.S. and international product sales: U.S. product sales $4,222M against $4,003M, international $1,107M against $1,171M (this quarter from the release's 'US | ROW | TOTAL' table (ROW: the rest of the world), the year-ago quarter's split from the Q4 2014 release (AM60), whose total product sales the table repeats); product sales growth as reported +3.0% (the release states no total product sales growth excluding foreign exchange); GAAP diluted EPS $2.37 against $1.68; the company's adjusted $2.61 against $2.16 (shown only)
+  FY16 guide (Q3 2015 release, Q4 2015 release): GAAP EPS $9.13-9.58; the company's adjusted EPS $10.60-11.00 (shown only: it also removes stock option expense and the amortization of acquired intangible assets, which recur); total revenue $22.0-22.5B (+1.6-3.9% on FY15's $21.66B)
+
+  FY2016E EPS check:  $22.3B × 36.8% pre-tax × (1−13.0%) ÷ 0.761B  =  $9.39  (FY2016E GAAP EPS, guide midpoint)
+  FY2018E BEAR check: $22.3B × 36.8% ÷ 0.687B  =  $10.41  (scenario $6.65)
+  FY2018E BULL check: $24.4B × 37.2% ÷ 0.687B  =  $11.51  (scenario $12.61)
+  Every 1pp of pre-tax margin ≈ $0.25 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  U.S. product sales growth           -1.0%    ≥8.0%   ≥17.0%   ≥44.0%     +5.5%  ⚠ BEAR  █░░░
+  International product sales growth   -36.0%  ≥-10.0%   ≥15.0%  ≥123.0%     -5.5%  ◦ BASE  ██░░
+  Total revenue growth                -2.0%    ≥7.0%   ≥16.0%   ≥51.0%     +3.8%  ⚠ BEAR  █░░░
+  Gross margin change               -460.0bp  ≥-230.0bp   ≥0.0bp  ≥220.0bp  +276.7bp  ★ XBULL  ████
+  Pre-tax margin change             -10630.0bp  ≥-5440.0bp  ≥-240.0bp  ≥5040.0bp  +1043.3bp  ▲ BULL  ███░
+  Disruption theme: none live        +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.10 / 4.00
+  Market composite:   2.56 / 4.00  (back-solved from $160 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj -0.10  →  Adj composite 2.05  →  Gap -0.51  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 total revenues +8.0% (U.S. product sales +12.2%, international -3.8%), ENBREL 26% of product sales; Q4 gross margin 79.90% (+276.7bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 17.1x FY16E vs a 15.5x 10-yr median (65th percentile of its own range)  (-0.25 × 25%  =  -0.062)
+    -  Growth vs own history: FY16 revenue guide +1.6-3.9% vs a 3.5% 9-yr median  (-0.08 × 20%  =  -0.016)
+    +  FY15 year-end cash and short-term investments $31.38B, FY15 free cash flow $8.48B, dividend $4.00 a year, dividend $1.00 a quarter; repurchases of common stock $1,853M in 2015 (FY2015 10-K, statement of stockholders' equity)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  U.S. product sales growth            +5.5%     -1.0%   -6.5%  Reimbursement and label changes cut U…
+  International product sales growth     -5.5%    -36.0%  -30.5%  Biosimilars, price cuts and currency …
+  Total revenue growth                 +3.8%     -2.0%   -5.8%  Franchise declines outrun new products
+  Gross margin change               +276.7bp  -460.0bp  -736.7bp  Excess capacity and write-offs raise …
+  Pre-tax margin change             +1043.3bp  -10630.0bp  -11673.3bp  Charges and deleverage on falling sales
+  Disruption theme: none live         +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$108  (model)  /  $77 (defined)
+  Bear probability (proxy model):  16.3%
+
+  KEY TRIGGER: U.S. product sales growth went from +20.2% (Q3 2015) to +5.5% (Q4 2015);
+  the bear case needs U.S. demand losses that international growth (-5.5% now)
+  and the cost base no longer absorb. Reimbursement, label and biosimilar pressure drive the decline, by the company's own
+  account; the bear needs new products and cost cuts to stop covering them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $9.36  (FY2016E GAAP EPS, guide midpoint)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2006 27.1x, 2007 16.9x, 2008 10.6x, 2009 10.0x, 2010 10.5x, 2011 11.9x, 2012 11.6x, 2013 12.4x, 2014 16.5x, 2015 14.6x, 2016 15.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $112/share
+  Current $160 vs Updated EPP $112:  +43%  ⚠ far above floor — large drawdown room
+  Bear $77 vs Updated EPP $112:  -31%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  U.S. product sales growth                    8.0       +2.5   BASE floor (vs +6 now)
+  International product sales growth           -10.0       -4.5   BASE floor (vs -6 now)
+  Total revenue growth                         7.0       +3.2   BASE floor (vs +4 now)
+  Gross margin change                       -230.0     -506.7   BASE floor (vs +277 now)
+  Pre-tax margin change                    -5440.0    -6483.3   BASE floor (vs +1043 now)
+  Disruption theme: none live                  2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $9.36 × (1+5.8%)² = $10.47
+  At 15x P/E (conservative):  $157/share
+  + Cumul. dividends (2yr):  +$8.24/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $157  (▼3 from $160)
+  Conservative total return:  +3% over 2yr  = +2%/yr
+
+  5.8% EPS growth is what is left once the premium multiple (17.1x)
+  mean-reverts to 15x. Breakeven at 15x needs FY2018E EPS of $10.13,
+  i.e. 4.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $130.09  –  $181.81  (at 58th pct of range)
+  Annual dividend:      $4.00/share  (yield 2.5%)
+  Realized vol (1yr):   29% annualized
+  Beta vs broad market: 1.31
+  1-sigma range (1yr):  $113  –  $207  ($160 ± 29%)
+  2-sigma range (1yr):  $66  –  $254
+  ────────────────────────────────────────────────────────────
+  Bear $77 requires:  ~1.8σ price move  (unusual — requires fundamental break)
+  A biotechnology company with a 1.3 beta: the stock is +21% off its September
+  low while U.S. product sales growth went from +20.2% (Q3 2015) to +5.5% (Q4 2015).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.65  11.6x  $     77    16.3%      8.2%    +8.1pp  EPS -15.7%/yr (worst year FY06-FY15, capped at 0%); P/E to its 10th pct
+  BASE       10.86  15.5x  $    168    56.8%     28.7%   +28.1pp  EPS +7.8%/yr (FY16 guide + margin + buyback); P/E at its 10-yr median
+  BULL       12.61  18.0x  $    227    22.7%     53.1%   -30.4pp  EPS +16.1%/yr (FY06-FY15 CAGR); P/E holds its 75th pct
+  XBULL      15.40  23.9x  $    368     4.3%     10.0%    -5.7pp  EPS +28.3%/yr (best 2-yr run FY06-FY15); P/E at its 90th pct
+
+  Proxy EV (2yr): $175  /  Market EV: $212  /  Current: $160
+  Conservative EV (2yr, ④): $157 + $8.24 divs = $165 total value
+  Downside (→ Bear $77): 51.9%   Upside (→ Bull $227): 41.8%   Ratio B 1.24x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $160 the market needs $212 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.56 against a model
+  read of 2.05: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.24x     +43%    -0.51  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.54x     +43%    -0.03  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     2.47x     +43%    -1.12  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.10x     +43%    -0.43  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.42x     +43%    -0.60  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.24x     +43%    -0.21  MODESTLY OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.24x     +14%    -0.41  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.24x     +43%    -0.29  MODESTLY OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2016 print (late April) — the next read on U.S. product sales (+5.5% now) and the guide
+  (2) Gross margin — +276.7bp in Q4 2015: cost of sales against excess capacity and mix, what must hold if U.S. product sales do not
+  (3) FY16 GAAP EPS guide $9.13-9.58 (Q4 2015 release)
+  (4) Pre-tax margin — 34.56% in Q4 2015 (+1043.3bp): where in-process R&D, restructuring and impairment charges land
+  (5) Capital return at 17x — 'During the fourth quarter, the Company repurchased 1.2 million shares of common stock at a total cost of $184 million.': management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $112  |  ADD below ~$143  |  TRIM above $227
+════════════════════════════════════════════════════════════════════════
+
