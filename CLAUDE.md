@@ -1409,7 +1409,7 @@ touching either directory.
   dividend; 21 later Amgen product names join the anachronism list; CHEAP and BUY on all 105 dates, robustness 8 of 8, and no tested
   encoding moves a class (a ten-year window with 1998-2001 included and the signals at BEAR or XBULL among them); any AMGN profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "AMGN").
-  SYK (Stryker Corporation, NYSE: SYK, CIK 310764), the fifty-third ticker, sits in `staging/retrospective/SYK` (2008-01-04 to 2009-12-31 so far),
+  SYK (Stryker Corporation, NYSE: SYK, CIK 310764), the fifty-third ticker, sits in `staging/retrospective/SYK` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the MMM machinery (`build_syk.py`,
   `syk_engine.py.tmpl`, `retro/generators/syk/`); Yahoo's two-for-one splits of 2000-05-15 and 2004-05-17 are the `splits` records
   (per-share facts published before each restated, prices as traded; no factor after 2004); EPS is diluted EPS before the extraordinary
@@ -1423,6 +1423,19 @@ touching either directory.
   signals constant-currency and reported sales growth, adjusted EPS growth, the gross margin and Orthopaedic Implants constant-currency
   growth, rule T over 1997-2006 (Howmedica's 1999 in as published); DURABLE, no live theme; CHEAP and BUY on all 105 dates, robustness 8 of
   8, and no tested encoding but the signals at BEAR (2 classes) moves a class; the root `syk_signal_model.py`, any SYK profile in
-  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "SYK").
+  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "SYK"). From 2010 (a full-data batch,
+  `gen_syk_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): the FY2009-FY2012 10-Ks are four more
+  vintages (no restatement; from the FY2011 10-K rounded millions); EPS is still the company's adjusted figure (FY09 $2.95, FY10 $3.33,
+  FY11 $3.72, FY12 $4.07; GAAP $2.77, $3.19, $3.45, $3.39), its restructuring, acquisition and integration, recall and legal items read as
+  one-offs as decided in 2008 (no amortization removed in the range; no year near the one-off tests); the January preliminary-results 8-Ks
+  (2010-2013) and the 8-K of 2010-12-10 give EPS ranges, their sales no print; FY2012's "double-digit" growth with its stated minimum
+  ($4.09) is words and a bound (`eps_words`, no field), so FY11's $3.72 stands on 38 dates to the Q3 2012 range; BASE is the fiscal-year
+  constant-currency range, the Q3 2013 organic range read as that year's guide (`rev_basis`, the MMM organic rule); three segments from
+  Q1 2011 (Reconstructive, MedSurg, Neurotechnology and Spine), so the Orthopaedic Implants signal is n/r (BASE) through the None-tolerant
+  engine; the gross margin as reported, the inventory step-ups in; dividends $0.60 to $1.06 a year, each 10-K's fourth-quarter rate times
+  four; two Thursday releases (Q2, Q3 2013) count from Fridays; DURABLE, CLOUD out of scope (no 10-K names cloud; every live theme's scope
+  quoted from 2012-11-02), no anachronism added; CHEAP 201, RICH 6, FAIR 2 of 209 dates (RICH and FAIR in November-December 2013, the
+  window's median falling to 17.5x); @@SENS_SHORT@@; built in a new session without opening the 2008-2009 outcomes or findings
+  (retro/README.md, "SYK 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

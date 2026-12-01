@@ -591,7 +591,7 @@ guide(2012, "SK52", "8-K of 2013-01-09",
 # FY2013
 guide(2013, "SK43", "Q3 2012 release",
       "The company also projects 2013 adjusted diluted net earnings per share to be in the range of $4.25 to $4.40", [4.25, 4.40],
-      "adjusted diluted EPS", rev_note="the release gives no 2013 sales guide")
+      "adjusted diluted EPS", rev_note="the release gives no sales guide for that year")
 C13 = "For the full year 2013, Stryker is projecting constant currency sales growth in a range of 3.0% to 5.5%"
 N13 = "adjusted diluted EPS, including the medical device excise tax"
 guide(2013, "SK52", "8-K of 2013-01-09",
