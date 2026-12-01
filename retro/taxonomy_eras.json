@@ -3136,6 +3136,24 @@
     "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0001193125-13-419011; not read beyond the search result; no model of any ticker contains it"
    },
    {
+    "term": "Hillabee",
+    "first_seen": "2014-03-24",
+    "approx": true,
+    "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0001193125-14-112392; not read beyond the search result; no model of any ticker contains it (WMB 2010-2013)"
+   },
+   {
+    "term": "Dalton Expansion",
+    "first_seen": "2014-04-30",
+    "approx": true,
+    "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0001193125-14-172320; not read beyond the search result; no model of any ticker contains it (WMB 2010-2013)"
+   },
+   {
+    "term": "Garden State Expansion",
+    "first_seen": "2014-07-31",
+    "approx": true,
+    "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 425 0001193125-14-287372; not read beyond the search result; no model of any ticker contains it (WMB 2010-2013)"
+   },
+   {
     "term": "Northeast Supply Enhancement",
     "first_seen": "2017-01-09",
     "approx": true,

@@ -42176,6 +42176,192 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WMB/FINDINGS.md`: hypotheses, never inputs.
 
+### WMB 2010-2013
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for WMB, 2010-2013. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` (31d3c425, "Merge WMB 2008-2009"), as the coordinating session named it; nothing else was
+merged in. Built in a new session without opening the 2008-2009 outcomes or findings (`staging/retrospective/WMB/FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); the root `wmb_signal_model.py` and any WMB profile in `data/business_profiles.json`,
+`scripts/quality_classify.py` and `reports/*.json` are 2026 analyses and were not opened. Every judgement call below was decided before
+any 2010-2013 outcome was computed.
+
+```bash
+python3 -I retro/generators/wmb/gen_wmb.py --filings <dir> --out <scratch>/WMB0809.json          # the 2008-2009 sheet, byte-identical
+python3 -I retro/generators/wmb/gen_wmb_1013.py --filings <dir> --facts-in <scratch>/WMB0809.json  # -> retro/facts/WMB.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_wmb_1013.json                                   # 339/339
+python3 retro/build_wmb.py --weekly 2008-01-01 2009-12-31                                          # the 105 earlier models, byte-identical
+python3 retro/build_wmb.py --weekly 2010-01-01 2013-12-31                                          # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/wmb/controls_wmb.py --from 2009-09-10 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/wmb/sens_wmb_1013.py <scratch>
+python3 retro/tools/firewall.py 2014-01-01 WMB      # and the cutoffs listed below
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address), and `efts.sec.gov` answered the same client for the anachronism dates.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K exhibit
+99.1: the statements of operations or income, the reconciliations of income from continuing operations to recurring or adjusted income,
+the segment profit reconciliations, the guidance tables and their forecast reconciliations); the guidance 8-Ks of 2010-09-16, 2011-09-19
+(Item 7.01), 2012-03-20 (Item 7.01) and 2012-07-23 (Item 2.02: guidance and preliminary second-quarter estimates); the two 8-Ks that
+re-file Items 6-8 of a 10-K (2010-05-26, the new segments; 2011-06-01, the Midstream Canada & Olefins segment and the Arkoma operations
+discontinued); the 8-K of 2011-12-01 (the WPX Energy spin-off approved, with its ratio, record date and distribution date), the 8-K of
+2012-01-06 (the spin-off completed) and the Item 4.02 8-K of 2012-05-01; Items 1, 1A, 6, 7 and 8 of the FY2009-FY2012 10-Ks; and, from
+2009, the 8-K of 2009-09-10 and the Q3 2009 release again, for their 2010 and 2011 ranges. Every other 8-K of 2010 to 2013 was read by
+its items and first paragraph (the Williams Partners restructuring and the debt tender offers of early 2010, the reserves releases, the
+Bakken acquisition, officers and directors, the Southern Union proposals of 2011, the WPX separation plan and its S-1 excerpts, the debt
+tender of November 2011, the 2012 equity offering for the Caiman investment, the Lathrop fire, the Access Midstream acquisition, the
+equity and notes offerings of December 2012, the commercial paper program, the Geismar incident 8-K of Williams Partners): none states
+an EPS range on the history's measure that is not encoded below. The 10-K/As of 2012-04-11 (Amendment No. 1) and 2012-05-01
+(Amendment No. 2, the restatement for deferred taxes on the Williams Partners investment) change no figure the models read (the 8-K of
+2012-05-01: "The accounting correction reflected in the restated financial statements has no impact on our Consolidated Statement of
+Operations, Consolidated Statement of Cash Flows or previously announced earnings, cash flows and dividend guidance."), so neither is a
+vintage (the NEM 10-K/A reading). **Not read:** the 10-Qs, the proxy statements, Williams Partners', WPX Energy's and Access Midstream
+Partners' own filings, the 8-Ks of 2014 (listed only), and the data books, analyst packages and presentations the releases point to on
+the website (not filed). The fact sheet is extended by `retro/generators/wmb/gen_wmb_1013.py` from the 2008-2009 sheet, which
+`gen_wmb.py` regenerates byte for byte from the same downloads; every earlier fact is asserted unchanged and the 105 earlier models
+rebuild byte-identically. The source ids are `WB29`-`WB55`; WB26 and WB28 (read in 2008-2009) gain their 2010 and 2011 ranges.
+
+- **Release timing.** The earnings 8-Ks of Q4 2009 to Q4 2010 were accepted before the open (07:32-07:46 ET) and count from their own
+  day; from the Q1 2011 release every one was accepted after the close (16:55-21:49 ET) and counts from the next trading day (the AVGO,
+  CRM, SCHW and NEM rule): 2011-05-05, 2011-08-04, 2011-11-02, 2012-02-23, 2012-04-26, 2012-08-02, 2012-11-01, 2013-02-21, 2013-05-08,
+  2013-08-01, 2013-10-31. Each Q4 release came a weekly date before its 10-K (2010-02-19, 2011-02-18, 2012-02-24, 2013-02-22), so the Q4
+  print's full year extends the history until the 10-K (`fy_actual`).
+- **Bases.** B3 (the power business and certain Venezuela operations discontinued) carries through the FY2010 10-K. **B3a**: the 8-K of
+  2011-06-01 recasts the FY2010 10-K with E&P's Arkoma operations "as discontinued operations" (quoted), and the Q1-Q3 2011 releases are on
+  it. **B4**: from the Q4 2011 release WPX Energy, the former Exploration & Production segment, is in discontinued operations (spun off
+  2011-12-31). A recurring or adjusted figure counts only on the basis it was published for (the 2008-2009 rule, unchanged).
+- **Six new vintages** (the ten fiscal years to the latest one, 2005 on as before, each year from the latest filing that
+  reports it): the FY2009 10-K (2010-02-26, B3), the 8-K of 2010-05-26 (B3; the segment recast, every consolidated figure the models read
+  asserted equal to the 10-K's), the FY2010 10-K (2011-02-25, B3), the 8-K of 2011-06-01 (2011-06-02, B3a), the FY2011 10-K (2012-02-28,
+  B4) and the FY2012 10-K (2013-02-28, B4). Item 6 gives five years each; diluted shares the statement's three; the earlier years carry
+  the latest earlier vintage's (a seam where the basis changed, as published: on B4, 2005-2006 keep the B3 and B3a figures).
+- **EPS: the company's figure excluding only its listed items, where a filing on the vintage's basis prints it; GAAP otherwise.** The Q4
+  2009 to Q2 2010 releases print 'Recurring' EPS and the Q3 2010 release 'Adjusted' EPS, both before the mark-to-market adjustment (the
+  Q3 2010 year to date, $0.89, is the recurring Q1 and Q2 plus the adjusted Q3, asserted): the history's measure. From the Q4 2010 to
+  the Q3 2011 release the only adjusted EPS "reflects the removal of items considered unrepresentative of ongoing operations and the
+  effect of mark-to-market accounting" (quoted), so it also removes the recurring mark-to-market effect and is shown only (the NEE and
+  PEP 2008 core rule, as in 2008-2009); those prints show GAAP EPS from continuing operations. From the Q4 2011 release the adjusted EPS
+  "reflect[s] the removal of items considered unrepresentative of ongoing operations" (quoted, no mark-to-market adjustment: the
+  derivatives went with WPX), and its reconciliations list one-offs only (early debt retirement, tax settlements, the Venezuela gains,
+  acquisition and reorganization costs, the Geismar incident; the Access Midstream amortization stays in): the history's measure on B4.
+  The histories: B3 2005 $0.75, 2006 $0.55, 2007 $1.37, 2008 $2.18, 2009 $0.90 (Q4 2009 release; GAAP $0.75); B3a 2006 $0.54, 2007
+  $1.37, 2008 $2.37, 2009 $0.76 (GAAP: no B3a figure without only the items is published); B4 2007 $1.00, 2008 $0.90, 2009 $0.35
+  (GAAP), 2010 $0.91 (GAAP $0.17), 2011 $1.23 (GAAP $1.34), 2012 $1.11 (GAAP $1.15). Every GAAP year a B3a or B4 vintage keeps passes
+  the AAPL FY2002 test and its mirror on the items its latest Q4 release lists (asserted: 2006 $192M against $327M; 2007 $26M against
+  $606M; 2008 $16M of net gains; 2009 $93M against $206M on B4).
+  - **FY2010 is a loss on B3 and B3a** ($(1.87), then $(1.86), a diluted share from continuing operations: the $1.0 billion goodwill and
+    $678 million property impairments of the third quarter and the $648 million restructuring costs), and no figure excluding only its
+    items is published on either basis (the Q4 2010 release's adjusted $1.28 also removes the mark-to-market effect), so it is excluded
+    (`eps_excluded`; the MU and NEM rule): as the latest year its days leave the window ("ex-FY10") and the last full year stands. The Q4
+    2010 print's full year carries the exclusion until the 10-K (`fy_actual.excluded`, new).
+  - **The Q4 2011 release restates FY2010 on B4** (adjusted $0.91, revenues $6,638M) until the FY2011 10-K (`fy_actual.restates`, new:
+    a Q4 print on a new basis republishes the prior year), which ends the exclusion; the years before keep the vintage's figures (a
+    seam, as published).
+- **Current-FY EPS: the midpoint of the latest range for the year on the vintage's basis in the history's measure,** else the last full
+  year's EPS (the rollover rule). B3 ranges: the 8-K of 2009-09-10's 'Recurring EPS' for 2010 ($0.82-1.92) and 2011 ($1.09-2.64), the
+  Q1 2010 release's 'Recurring EPS' ($1.02-1.57; $1.14-2.49), the 8-K of 2010-09-16's 'Adjusted EPS before MTM' ($1.03-1.23;
+  $0.84-1.64) and the Q3 2010 release's 'Adjusted EPS' ($1.03-1.23; $0.89-1.59), each from its forecast reconciliation. The headline
+  ranges after the mark-to-market adjustment are shown only (19 new display guides, 2010 and 2011). B4 ranges ('Adjusted diluted EPS',
+  no mark-to-market adjustment): the 8-K of 2011-09-19 and the Q3 2011 release for 2012-2013 ("POST E&P SEPARATION", their adjustments
+  '—'), the Q4 2011, Q1 2012, Q2 2012 and Q3 2012 releases and the 8-Ks of 2012-03-20 and 2012-07-23, the Q4 2012 ($0.75-1.15), Q2 2013
+  ($0.70-0.80) and Q3 2013 ($0.80-0.85) releases; the Q1 2013 release states midpoints only ("Guidance ranges for 2013-14 are available in
+  the Data Book", not filed), so its $0.73 is a point (the OKE rule; the label `label` and the point are new in the builder). So: FY09E
+  $0.805 to 2010-02-12; FY10E $1.37 (2010-02-19), $1.295 (2010-05-06), $1.13 (2010-09-17); FY11E $1.24 from the Q3 2010 B3 range
+  (2011-02-18 to 2011-05-27, the Q4 2010 release's $1.05-1.75 after mark-to-market shown), then, on the B3a vintage from 2011-06-02, no
+  range on its basis (the B3 ranges are on an earlier basis and unused, the 2008-2009 rule), FY10 excluded, so **FY09's B3a $0.76 stands
+  to 2012-02-17** (with the FY2010 exclusion, the batch's largest EPS calls, 24 classes each, below); FY12E $1.375, $1.35, $1.40, $1.15; FY13E $0.95, $0.73, $0.75, $0.825.
+- **The WPX Energy spin-off is the `distributions` record** (new for WMB): the 8-K of 2011-12-01 declared "a dividend of one share of WPX
+  Energy common stock for every three shares of Williams common stock" with the distribution on 2011-12-31 and WPX trading "regular
+  way" from Jan. 3, 2012 (quoted); Yahoo books it as a 10000:8152 split on 2012-01-03, so from that date its factor is undone for the
+  days before it and every price stays as traded (the SO, OKE, HON and MMM rule; the window's earlier days with WPX). The builder now
+  refuses only dates after an unencoded factor (none to 2013-12-31). Per-share facts are not restated; the history keeps WPX until the
+  Q4 2011 release restates it (B4). The completion 8-K (2012-01-06 after the close) came after the factor's date and is not the source.
+- **No revenue or margin guide in numbers** (segment profit, capital expenditure, cash flow and commodity price outlooks are components
+  or not EPS), so BASE stays the latest quarter's revenue growth as reported plus the buyback, as in 2008-2009.
+- **Signals, the 2008-2009 thresholds unchanged.** Midstream Gas & Liquids segment profit is not reported from the Q1 2010 release
+  (the Williams Partners segment holds the midstream business with the gas pipelines; the Q4 2009 release names the new segments) and
+  Exploration & Production segment profit from the Q4 2011 release (WPX discontinued): each is n/r and scored at BASE (the OKE
+  Distribution rule; the engine already printed n/r). Revenue and the two margins continue from each release's statement, the year-ago
+  quarter as the release recasts it (Q3 2010's E&P impairment: segment profit -1,703% and the margins -7,481bp and -7,285bp, as
+  reported; Q3 2011 the mirror).
+- **Dividends:** each release's "Common dividends per share" for its quarter, $0.11 to $0.36625 (the 2011 intention 8-Ks are not a rate).
+- **Durability: DURABLE, risk 2** (no FY2009-FY2012 10-K uses the word cyclical; asserted). The kind text follows the vintage: a gas
+  producer, gatherer, processor and pipeline company to the FY2010 vintages, an energy infrastructure company from the FY2011 10-K ("We
+  are an energy infrastructure company focused on connecting North America’s hydrocarbon resource plays to growing markets for natural
+  gas, NGLs, and olefins.", quoted). **CLOUD** (live 2012-10-30) is out of scope: no Williams 10-K names cloud computing (asserted), and
+  from 2012-11-02 the "why" quotes every live theme's registered scope (the UNH, CB, NEE and OKE wording); no other theme is live.
+- **Anachronism list:** Hillabee (2014-03-24), Dalton Expansion (2014-04-30) and Garden State Expansion (2014-07-31) join
+  `taxonomy_eras.json`, each the earliest date on the first page of EDGAR full-text search results under CIK 107263 (approximate); no
+  model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, with no warning** (RICH 108, CHEAP 58, FAIR 43, as the offline classifier counts).
+- **Verbatim** 339/339; **forward references** 0 in 121 facts (a first draft's basis quote named the guided years 2013 and 2014, the
+  company's own guidance words, never shown in a model; replaced by the release's non-GAAP sentence); **self-text** 0 misses in 1,033
+  tokens; **leak scan** 6 hits in 69,937 (model, later token) pairs, all one coincidence: the 52-week low of $15.81 (July-August 2010)
+  equals the Q3 2012 pre-tax margin, 15.81%; positive control 209 of 209.
+- **Controls** (`controls_wmb.py --from 2009-09-10`, in memory): each print's revenues +10% with every derived field re-derived (a Q4
+  print's full-year EPS, or for the excluded FY2010 its GAAP figure, +0.01; the restated FY2010 +0.01), each vintage's last kept year's EPS
+  and revenue, each EPS guide and display guide +$0.10, each dividend $0.99 a quarter: 90 controls, none changes a model dated before its
+  publication; 67 change from the first weekly date on or after it, and 23 are inert, each superseded before its year became current or
+  its year never current on these dates: the 2011 ranges of 2009-2010 on B3 (the B3a vintage from 2011-06-02 leaves them unused and the
+  Q3 2010 range supersedes them), the September and November 2011 post-separation ranges and the 2013 ranges before the Q4 2012 release,
+  and the after-MTM ranges for 2009-2011 published before a later display range of the same year.
+- **Regression:** `gen_wmb.py` regenerates the 2008-2009 sheet byte for byte; the 105 earlier WMB models rebuild byte-identically with the
+  extended sheet and builder; the shared code is untouched (the firewall gains WMB plants, `taxonomy_eras.json` three terms).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 20 cutoffs (2010-01-15, every print, vintage and guidance 8-K date of the range, the distribution's 2011-12-01 and 2012-01-03,
+  CLOUD's 2012-10-30 and 2014-01-01: 106 to 314 dates each, 2008-2009 included), 0 files changed and no planted text. The plants add, to
+  the 2008-2009 set, a later adjusted EPS guide with its own row name on every basis, a later distribution with an absurd factor, a
+  later Q4 print whose full year is excluded and which restates the prior year on a planted basis, later B3a and B4 recurring figures,
+  and a planted EPS measure on the print.
+
+Seen in the build (method behaviour, not tuned). RICH 108, CHEAP 58, FAIR 43 of 209 dates; legacy tiers AVOID 106, BUY 50, WATCHLIST 40,
+ACCUMULATE 13. The window holds 2005 on (ex-FY10 on the 53 dates of the B3 and B3a vintages from the Q4 2010 print), a median of 21-31x:
+- **FY09E $0.805** (2010-01-08 to 2010-02-12, 6 dates): 25-28x, RICH.
+- **FY10E $1.37, $1.295, $1.13** (2010-02-19 to 2011-02-11, 52 dates): 14-24x against a 21-22x median, BASE +10% to +35%: CHEAP on 36,
+  FAIR 8, RICH 8 (late 2010 as the price rose to $27).
+- **FY11E $1.24** (the Q3 2010 B3 range, 2011-02-18 to 2011-05-27, 15 dates): 24-27x, RICH; **FY11E $0.76** (FY09 on B3a, 2011-06-03 to
+  2012-02-17, 38 dates): 32-43x, RICH 30, FAIR 8.
+- **FY12E** (2012-02-24 to 2013-02-15, 52 dates): $1.375-1.40 at 20-24x against a 24-29x median, CHEAP on 22; $1.15 from July 2012 at
+  27-31x, FAIR 27, RICH 3.
+- **FY13E $0.95 to $0.73** (2013-02-22 to 2013-12-31, 46 dates): 36-51x against a 29-31x median, BASE -4% to -10%: RICH on all 46.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_wmb_1013.py`; no outcome consulted):
+- **every data signal at its BEAR value:** 45 classes (FAIR to RICH 42, CHEAP to FAIR 3); **at XBULL:** 17;
+- **the after-MTM ranges used as EPS guides** (the latest of either kind, on the vintage's basis): **44 classes** and 39 tiers (RICH to
+  CHEAP 23, RICH to FAIR 12, FAIR to CHEAP 8, FAIR to RICH 1), 2010-01-15 to 2012-02-17: the largest guide call;
+- **the WPX spin-off read as a split** (Yahoo's adjusted prices before 2012-01-03): 33 classes (FAIR to RICH 28), 46 tiers;
+- **the n/r segments at BEAR** instead of BASE: 29 classes;
+- **no EPS guide** (the last full year's EPS on every date): 26 classes, 54 tiers;
+- **a five-year window:** 25 classes;
+- **the Arkoma recast read as no change of basis** (the B3 figures and ranges kept on the B3a vintage: FY11E $1.24, 2008 $2.18, 2009
+  $0.90): 24 classes (RICH to FAIR 14, FAIR to CHEAP 7, RICH to CHEAP 3), all 2011-08-05 to 2012-02-17;
+- **FY2010 at the after-MTM adjusted $1.28** instead of excluded: 24 classes (RICH to FAIR 17, FAIR to CHEAP 7), the same span;
+- **GAAP EPS throughout:** 6 classes, 33 tiers.
+
+Judgement calls that could carry hindsight:
+- the basis rule applied to the Arkoma recast: a small divestiture moves the vintage to B3a, the B3 recurring figures and ranges go
+  unused, and FY09's GAAP $0.76 anchors 38 dates of mid-2011 to early 2012 at 32-43x (24 classes if the basis is read as unchanged); a
+  rule from 2008-2009 applied as written, by a builder who knows what 2011-2013 earned;
+- FY2010 excluded as a loss on B3 and B3a, with no figure excluding only its items on those bases (the after-MTM $1.28 kept: 24 classes),
+  and the Q4 2011 release's restatement of FY2010 on B4 ending the exclusion before the 10-K;
+- the mark-to-market reading: the Q4 2010 to Q3 2011 adjusted figures and every after-MTM range shown only (44 classes if used), and
+  the post-separation ranges of September and November 2011 read as the history's measure because their reconciliations show no
+  mark-to-market adjustment (inert: the Q4 2011 release's own range is in force when 2012 becomes current);
+- the n/r reading of the two segment signals (Midstream from Q1 2010, E&P from Q4 2011) rather than a successor (the Williams Partners
+  segment mixes the gas pipelines in; 29 classes at BEAR), and rule T's 1997-2006 thresholds kept for a company that became a pipeline
+  and midstream company (45 and 17 classes at BEAR and XBULL);
+- the WPX spin-off as a distribution, the window's 2005-2011 prices with WPX against EPS without it from the B4 vintage (33 classes as a
+  split);
+- the Q1 2013 midpoint read as a point guide, and the 8-K of 2012-07-23 (an Item 2.02 with preliminary estimates) read as a guide but no
+  print;
+- DURABLE rather than CYCLICAL (label only), as no 10-K uses the word;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/WMB/FINDINGS.md` (2010-2013 section): hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

@@ -4,6 +4,7 @@ of the range, and require that no model dated before the fact's publication chan
 after it changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/wmb/controls_wmb.py [--from 2007-06-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/wmb/controls_wmb.py --from 2009-09-10 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31   # (WMB 2010-2013)
 
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_wmb.py's check that every print matches its raw
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived (and a Q4 print's full-year EPS
@@ -49,8 +50,12 @@ def build_all(f):
 
 
 def bump_print(p):
-    if "fy_actual" in p:
+    if "fy_actual" in p and p["fy_actual"]["eps"] is not None:      # (WMB 2010-2013) an excluded year has no EPS: its GAAP figure
         p["fy_actual"]["eps"] = round(p["fy_actual"]["eps"] + 0.01, 4)
+    elif "fy_actual" in p:
+        p["fy_actual"]["eps_gaap"] = round(p["fy_actual"]["eps_gaap"] + 0.01, 4)
+    for r in p.get("fy_actual", {}).get("restates", {}).values():   # (WMB 2010-2013) the prior year it restates
+        r["eps"] = round(r["eps"] + 0.01, 4)
     r = p["raw"]
     r["rev_m"] = round(r["rev_m"] * 1.1, 6)
     g = lambda x, y: round((y / x - 1) * 100 + 0.0, 1) if x > 0 else round((y - x) / abs(x) * 100 + 0.0, 1)
@@ -67,7 +72,7 @@ for i, p in enumerate(facts0["prints"]):
         cs.append((f"{p['quarter']} print, revenues +10%", p["published"], lambda f, i=i: bump_print(f["prints"][i])))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
-        y = max(v["eps_normalized"])
+        y = max(v["eps_normalized"])     # (WMB 2010-2013) an excluded latest year leaves the last kept year as the one altered
         cs.append((f"{v['fy_label']} vintage, its {y} EPS +0.01 and revenue +0.5", v["published"],
                    lambda f, i=i, y=y: (f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01}),
                                         f["history_vintages"][i]["revenue_usd_b"].update({y: f["history_vintages"][i]["revenue_usd_b"][y] + 0.5}))))

@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "WMB",
+ "as_of": "2013-06-14",
+ "computed": "2026-12-01",
+ "data_source": "Yahoo Finance daily closes + dividends (WMB, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2013-12-13",
+   "price": 34.25,
+   "dividends": 0.75,
+   "total_return_pct": 5.1,
+   "benchmark_total_return_pct": 10.2,
+   "excess_pct": -5.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2014-06-13",
+   "price": 47.18,
+   "dividends": 1.57,
+   "total_return_pct": 46.4,
+   "benchmark_total_return_pct": 21.1,
+   "excess_pct": 25.3,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2015-06-12",
+   "price": 46.99,
+   "dividends": 3.87,
+   "total_return_pct": 52.7,
+   "benchmark_total_return_pct": 33.2,
+   "excess_pct": 19.5,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2016-06-14",
+   "price": 21.18,
+   "dividends": 5.79,
+   "total_return_pct": -19.0,
+   "benchmark_total_return_pct": 34.7,
+   "excess_pct": -53.7,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2014-08-29",
+   "price": 59.44
+  },
+  "low": {
+   "date": "2013-06-24",
+   "price": 31.65
+  },
+  "max_drawdown_pct": -31.1,
+  "return_to_avg_price_m12_m24_pct": 55.7
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Williams: Transco gas pipeline annuity; AI-power demand",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
