@@ -1375,7 +1375,7 @@ touching either directory.
   "Spikevax" join the anachronism list; verbatim 81/81, forward references 0, self-text 0 misses, controls 20/20, firewall 17 cutoffs
   (0 earlier refusals change); any MRNA profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json`
   are 2026 analyses, never inputs (retro/README.md, "MRNA").
-  TMO (Thermo Fisher Scientific Inc., NYSE: TMO, CIK 97745), the fifty-second ticker, sits in `staging/retrospective/TMO` (2008-01-04 to 2009-12-31 so far),
+  TMO (Thermo Fisher Scientific Inc., NYSE: TMO, CIK 97745), the fifty-second ticker, sits in `staging/retrospective/TMO` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-01): the registrant is Thermo Electron Corporation,
   renamed at its 2006-11-09 merger with Fisher Scientific, so its own filings carry the years before the merger and Fisher is in the
   figures from 2006-11-09 as published (pro forma unused but where a guide states its growth against pro forma 2006); NYSE: TMO and
@@ -1394,6 +1394,17 @@ touching either directory.
   revenue growth and the GAAP operating and pre-tax margin changes under rule T over 1997-2006 as published; DURABLE, no live theme;
   any TMO profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never
   inputs; CHEAP 66, FAIR 29, RICH 10 of 105 dates (RICH and AVOID on the 5 of January 2008, CHEAP on every date of 2009)
-  (retro/README.md, "TMO").
+  (retro/README.md, "TMO"). From 2010 (a full-data batch, `gen_tmo_1013.py` appending to the 2008-2009 sheet, every earlier fact
+  asserted unchanged): the FY2009-FY2012 10-Ks and the 8-Ks of 2011-07-12 and 2012-08-10 updating the FY2010 and FY2011 10-Ks for
+  discontinued operations (Athena Diagnostics and Lancaster Laboratories, then laboratory workstations), each recast a vintage of its own
+  (the MSFT recast rule; the segment-only recast of 2013-05-03 not); GAAP EPS from continuing operations every year (FY09 $2.01 to FY12
+  $3.43, each restated by the later recasts; no year near the one-off test), every guide still adjusted only, so the last full year's
+  GAAP EPS stands on every date; BASE the fiscal-year revenue guide's stated growth, pending deals out as published (Dionex, Phadia, One
+  Lambda, Life Technologies); organic growth from the releases' pro forma components (Q2 2011-Q1 2012) and as stated from Q2 2012
+  (`organic_stated`); a Q4 print's year keeps the history at ten years (the HON, UPS and WM rule, new in `build_tmo.py`); the first
+  dividend, $0.13 a quarter from the FY2011 10-K, then $0.15 from the Q4 2012 release (`dividends`, new); CLOUD out of scope (no 10-K
+  names cloud, `cloud_note`, text only), DURABLE; three segments from the FY2011 10-K (display); Patheon joins the anachronism list;
+  CHEAP 77, FAIR 81, RICH 51 of 209 dates (RICH on 35 of 2013); the signals at BEAR move 152 classes, the adjusted EPS guides 132, FY2001
+  on its charges alone 99; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "TMO 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
