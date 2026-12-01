@@ -61,3 +61,75 @@ after it. The 15%/yr hurdle is +32.2% over two years. "Call held" is `call_check
   Label only.
 - One stock and two years: "a GAAP anchor that carries heavy acquisition amortization makes a serial acquirer look expensive against its
   own history" is a hypothesis to test on other acquisitive companies over the same dates, not a rule.
+
+## TMO 2010-2013 (209 dates, 2010-01-08 to 2013-12-31): hindsight, hypotheses only
+
+Computed on 2026-12-01 after the build, the validation, the README section ("TMO 2010-2013") and the firewall were committed and pushed;
+written in a new session that did not open the 2008-2009 outcomes or findings above. Every number here is a label: none may enter a
+TMO model, a rule or another ticker's analysis. Tables by `retro/generators/tmo/findings_tables_1013.py`; total returns include
+dividends; "vs SPY" is the excess over SPY's total return.
+
+By class (all 209 dates):
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| CHEAP | 77 | +25.3% | +8.3% | +66.8% | +29.4% (+21.5%) | +43.0% | -24.8% | 75 of 77 |
+| FAIR | 81 | +27.6% | +12.6% | +62.2% | +28.9% (+28.8%) | +43.1% | -22.4% | 75 of 81 |
+| RICH | 51 | +32.1% | +13.6% | +51.3% | +22.1% (+18.9%) | +42.0% | -16.6% | 51 of 51 |
+
+By legacy tier:
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| BUY | 66 | +18.0% | +2.6% | +39.2% | +7.7% (-6.2%) | +23.7% | -29.9% | 58 of 66 |
+| ACCUMULATE | 34 | +17.4% | +3.1% | +70.6% | +34.4% (+25.2%) | +42.7% | -23.5% | 34 of 34 |
+| WATCHLIST | 58 | +33.7% | +18.5% | +82.3% | +45.5% (+40.9%) | +56.4% | -18.5% | 58 of 58 |
+| AVOID | 51 | +40.8% | +19.8% | +59.7% | +27.7% (+20.9%) | +52.1% | -14.1% | 51 of 51 |
+
+By year and class:
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| 2010 CHEAP | 27 | +17.7% | +2.0% | +17.2% | -11.8% (-9.6%) | +12.9% | -33.6% | 25 of 27 |
+| 2010 FAIR | 24 | +5.1% | -6.8% | +9.4% | -12.9% (-14.9%) | +3.7% | -33.6% | 18 of 24 |
+| 2010 RICH | 1 | -18.8% | -20.6% | +14.6% | -1.3% (-1.3%) | +1.5% | -33.6% | 1 of 1 |
+| 2011 CHEAP | 34 | +15.1% | -0.2% | +76.5% | +37.4% (+28.2%) | +41.7% | -23.9% | 34 of 34 |
+| 2011 FAIR | 13 | -15.8% | -19.9% | +36.7% | +8.9% (+7.5%) | +5.5% | -33.1% | 13 of 13 |
+| 2011 RICH | 5 | -14.6% | -18.2% | +28.9% | +4.5% (+3.1%) | +4.1% | -33.4% | 5 of 5 |
+| 2012 CHEAP | 16 | +59.9% | +37.2% | +130.0% | +81.8% (+84.6%) | +96.5% | -11.8% | 16 of 16 |
+| 2012 FAIR | 30 | +50.6% | +31.4% | +111.4% | +69.6% (+72.8%) | +83.6% | -13.0% | 30 of 30 |
+| 2012 RICH | 6 | +65.0% | +35.0% | +102.6% | +52.1% (+51.8%) | +86.9% | -13.4% | 6 of 6 |
+| 2013 FAIR | 14 | +56.8% | +35.6% | +70.8% | +32.0% (+31.4%) | +58.9% | -13.4% | 14 of 14 |
+| 2013 RICH | 39 | +34.3% | +15.3% | +47.2% | +20.4% (+18.9%) | +41.0% | -14.5% | 39 of 39 |
+
+By class and robustness (robust: all eight variants give the same class):
+
+| group | dates | 1y TR | 1y vs SPY | 2y TR | 2y vs SPY (median) | avg price m12-m24 | max drawdown | 2y TR > 0 |
+|---|---|---|---|---|---|---|---|---|
+| CHEAP robust | 17 | +26.8% | +12.3% | +60.0% | +22.8% (-4.6%) | +41.2% | -27.5% | 16 of 17 |
+| CHEAP not robust | 60 | +24.9% | +7.2% | +68.8% | +31.3% (+25.2%) | +43.5% | -24.0% | 59 of 60 |
+| FAIR robust | 18 | +7.6% | -5.1% | +10.5% | -13.0% (-10.9%) | +4.5% | -33.6% | 13 of 18 |
+| FAIR not robust | 63 | +33.2% | +17.6% | +77.0% | +40.9% (+40.3%) | +54.2% | -19.2% | 62 of 63 |
+| RICH robust | 24 | +28.0% | +10.9% | +39.0% | +16.8% (+15.3%) | +34.1% | -15.1% | 24 of 24 |
+| RICH not robust | 27 | +35.7% | +16.1% | +62.3% | +26.8% (+21.3%) | +48.9% | -17.9% | 27 of 27 |
+
+SPY-relative 2y excess by class, share of dates beating SPY:
+- CHEAP: 50 of 77
+- FAIR: 60 of 81
+- RICH: 49 of 51
+
+What the tables suggest (hypotheses, never inputs):
+- **The classes did not separate on 2010-2013.** Every class rose: 2-year total returns averaged +66.8% (CHEAP), +62.2% (FAIR) and +51.3%
+  (RICH), each beating SPY on average (+29.4, +28.9, +22.1 points); the order of the 2-year returns matches the classes, weakly, while
+  the 1-year order is reversed. RICH dates beat SPY over two years on 49 of 51 dates: the stock's re-rating from 2012 lifted every class.
+- **The year mattered more than the class.** The 2010 dates (on FY08's and FY09's GAAP EPS) lagged SPY by 12-13 points over two years
+  whatever their class; the 34 CHEAP dates of 2011 beat it by 37 points on average and the 52 dates of 2012 by 52-82 points
+  by class.
+- **The GAAP anchor and the 2013 RICH calls.** The 35 RICH dates of 2013 rest on FY12's GAAP $3.43 against a price rising from $84 to
+  $111 (the adjusted EPS guides' midpoints would have made all of them CHEAP: the sensitivity table in the README); they still returned
+  +47% on average over two years. A hypothesis to test across tickers, never a rule to fold back: for a serial acquirer whose GAAP EPS
+  carries growing acquisition amortization, the GAAP anchor may read RICH while the business compounds.
+- **The legacy tiers inverted:** BUY dates returned +39.2% over two years (+7.7 points over SPY, median -6.2), AVOID dates +59.7% (+27.7);
+  BUY sits mostly on 2010, AVOID on 2013.
+- **Robust calls were not better:** the 18 FAIR dates on which all eight robustness variants agree (2010) lagged SPY by 13 points over two
+  years; the robust CHEAP and RICH dates did no better than the rest of their class.

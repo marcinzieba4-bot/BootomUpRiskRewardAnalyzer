@@ -41167,6 +41167,10 @@ Controls and checks (before any outcome):
   and planted sales and cloud readings on the later vintage and the planted print's full-year actuals; the in-memory controls above are
   the positive controls (each fact reaches the first weekly date on or after its publication).
 
+The hindsight results (209 outcomes, computed serially after one price-cache refresh, every cached price file checked to parse) are
+appended to `staging/retrospective/TMO/FINDINGS.md` under "TMO 2010-2013", written without reading its 2008-2009 sections; `SERIES.md`
+is regenerated: hypotheses, never inputs.
+
 Seen in the build (method behaviour, not tuned): the window holds the stock's own days of the ten years to each date on continuing-operations EPS (2000-2001's and 2006's
 small earnings put their days at about 40-100x, the other years mostly at 15-30x), and its median sits at 22-24x throughout, its 75th
 and 90th percentiles falling (from 40.8x and 56.1x in mid-2010 to 25.9x and 35.6x by 2012) as 2000 and 2001 leave the window:
