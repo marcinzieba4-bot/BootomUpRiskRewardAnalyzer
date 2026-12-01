@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMGN",
+ "company": "Amgen Inc.",
+ "as_of": "2009-06-26",
+ "price_date": "2009-06-26",
+ "price": 52.8,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” and “us”) was incorporated in 1980 and is a global biotechnology company organized as a Delaware corporation that discovers, develops, manufactures and markets human therapeutics based on advances in cellular and molecular biology. We operate in one business segment — human therapeutics.' (FY2008 10-K); 'Our sales depend on coverage and reimbursement from third-party payors, and to the extent that access to and reimbursement for products is reduced, this could negatively impact the utilization of our products.' (FY2008 10-K); 'Certain of our marketed products are under increased competitive pressures, including from biosimilar and other products in Europe, which compete or are expected to compete with Aranesp®, Neulasta® and NEUPOGEN®, as well as our marketed products in the United States, including ENBREL.' (FY2008 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “the Company,” “we,” “our” and “us”) was incorporated in 1980 and is a global biotechnology company organized as a Delaware corporation that discovers, develops, manufactures and markets human therapeutics based on advances in cellular and molecular biology. We operate in one business segment — human therapeutics.' (FY2008 10-K); 'Our sales depend on coverage and reimbursement from third-party payors, and to the extent that access to and reimbursement for products is reduced, this could negatively impact the utilization of our products.' (FY2008 10-K); 'Certain of our marketed products are under increased competitive pressures, including from biosimilar and other products in Europe, which compete or are expected to compete with Aranesp®, Neulasta® and NEUPOGEN®, as well as our marketed products in the United States, including ENBREL.' (FY2008 10-K). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.13x; -33% to EPP floor; model-vs-market gap +0.96; conservative 2yr +106%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.13,
+  "ratio_b_fmt": "0.13x",
+  "epp": 79.33,
+  "epp_gap_pct": -33.4,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.95,
+  "sca": 0.15,
+  "adj_composite": 2.3,
+  "market_composite": 1.34,
+  "adj_gap": 0.96,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 105.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.99,
+    "pe": 12.1,
+    "price": 36,
+    "desc": "EPS -15.4%/yr (worst year FY03-FY08, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.34,
+    "pe": 26.8,
+    "price": 116,
+    "desc": "EPS +1.9%/yr (FY09 guide + margin + buyback); P/E at its 6.5-yr median"
+   },
+   "BULL": {
+    "eps": 5.83,
+    "pe": 31.3,
+    "price": 182,
+    "desc": "EPS +18.2%/yr (FY03-FY08 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.24,
+    "pe": 35.6,
+    "price": 258,
+    "desc": "EPS +31.7%/yr (best 2-yr run FY03-FY08); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -33.4,
+   "adj_gap": 0.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.01,
+   "epp_gap_pct": -33.4,
+   "adj_gap": 1.3,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -33.4,
+   "adj_gap": 0.73,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -33.4,
+   "adj_gap": 0.99,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.14,
+   "epp_gap_pct": -33.4,
+   "adj_gap": 0.94,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -33.4,
+   "adj_gap": 1.26,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -42.5,
+   "adj_gap": 0.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.13,
+   "epp_gap_pct": -33.4,
+   "adj_gap": 1.06,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "AMGN (retrospective, 2009-06-26) ◉ BUY — Ratio B 0.13x (31.8% downside to Bear $36 / +244.7% upside to Bull $182) | Adj composite 2.30 vs market 1.34: gap +0.96 [UNDERVALUED] | -33% above the EPP floor $79 (19x FY09E $4.17) | Conservative 2-yr case: +105.6% total (+52.8%/yr) | At 12.6x FY09E the 15% hurdle price $70 sits at or below the BASE case; U.S. product sales -10.3% in Q1 2009, forward revenues -4% to -1.4% (FY09 revenue guide); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AM8",
+   "published": "2006-03-13",
+   "filed": "2006-03-10 16:58 ET, after the close",
+   "title": "Amgen FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000110465906015851/a06-5805_110k.htm",
+   "supports": "rule T: geographic note (revenues by location), statement of operations"
+  },
+  {
+   "id": "AM9",
+   "published": "2007-03-01",
+   "filed": "2007-02-28 16:07 ET, after the close",
+   "title": "Amgen FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312507042586/d10k.htm",
+   "supports": "rule T and history vintage: five-year summary, statements of operations and cash flows, balance sheet, product sales table, geographic note, Items 1 and 1A"
+  },
+  {
+   "id": "AM20",
+   "published": "2008-02-28",
+   "filed": "2008-02-27 20:55 ET, after the close",
+   "title": "Amgen FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312508040431/d10k.htm",
+   "supports": "rule T and history vintage: five-year summary, statements of operations and cash flows, balance sheet, product sales table, geographic note, Items 1 and 1A"
+  },
+  {
+   "id": "AM30",
+   "published": "2009-03-02",
+   "filed": "2009-02-27 16:46 ET, after the close",
+   "title": "Amgen FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312509041091/d10k.htm",
+   "supports": "rule T and history vintage: five-year summary, statements of operations and cash flows, balance sheet, product sales table, geographic note, Items 1 and 1A"
+  },
+  {
+   "id": "AM31",
+   "published": "2009-01-27",
+   "filed": "2009-01-26 16:24 ET, after the close",
+   "title": "Amgen Q4 2008 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312509011135/dex991.htm",
+   "supports": "Q4 2008: statement of operations (total revenues $3,751M vs $3,745M, product sales $3,674M, cost of sales $558M, income before income taxes $1,154M, GAAP diluted EPS $0.91), product sales by U.S. and international, product sales growth excluding foreign exchange as stated; FY2009 guide: GAAP EPS $4.04-4.31, adjusted EPS $4.55-4.75, total revenue $14.8-15.2B"
+  },
+  {
+   "id": "AM32",
+   "published": "2009-04-24",
+   "filed": "2009-04-23 16:17 ET, after the close",
+   "title": "Amgen Q1 2009 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312509085797/dex991.htm",
+   "supports": "Q1 2009: statement of operations (total revenues $3,308M vs $3,613M, product sales $3,238M, cost of sales $477M, income before income taxes $1,232M, GAAP diluted EPS $0.98), product sales by U.S. and international, product sales growth excluding foreign exchange as stated; FY2009 guide: GAAP EPS $4.05-4.30, adjusted EPS $4.55-4.75, total revenue $14.4-14.8B"
+  },
+  {
+   "id": "W0",
+   "published": "2009-06-26",
+   "title": "Yahoo Finance daily prices, AMGN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMGN/history",
+   "supports": "close $52.80 as traded on AS_OF, 52-week range, realized vol, beta, the 6.5-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}

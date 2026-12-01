@@ -1,0 +1,222 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMGN",
+ "company": "Amgen Inc.",
+ "as_of": "2008-01-18",
+ "price_date": "2008-01-18",
+ "price": 47.45,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); biotechnology signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “we,” “our” and “us”) was incorporated in 1980 and is a global biotechnology company that discovers, develops, manufactures and markets human therapeutics based on advances in cellular and molecular biology. We operate in one business segment — human therapeutics.' (FY2006 10-K); 'Our sales depend on payment and reimbursement from third-party payers, and, to the extent that reimbursement for our products is reduced, this could negatively impact the utilization of our products.' (FY2006 10-K); 'Certain of our products are expected to face competition in certain geographic areas from biosimilar products.' (FY2006 10-K)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Amgen Inc. (including its subsidiaries, referred to as “Amgen,” “we,” “our” and “us”) was incorporated in 1980 and is a global biotechnology company that discovers, develops, manufactures and markets human therapeutics based on advances in cellular and molecular biology. We operate in one business segment — human therapeutics.' (FY2006 10-K); 'Our sales depend on payment and reimbursement from third-party payers, and, to the extent that reimbursement for our products is reduced, this could negatively impact the utilization of our products.' (FY2006 10-K); 'Certain of our products are expected to face competition in certain geographic areas from biosimilar products.' (FY2006 10-K). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.11x; -22% to EPP floor; model-vs-market gap +0.41; conservative 2yr +66%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.11,
+  "ratio_b_fmt": "0.11x",
+  "epp": 60.5,
+  "epp_gap_pct": -21.6,
+  "epp_adj": 0.2,
+  "proxy_composite": 1.5,
+  "sca": 0.15,
+  "adj_composite": 1.85,
+  "market_composite": 1.44,
+  "adj_gap": 0.41,
+  "valuation": "MODESTLY UNDERVALUED",
+  "cons_return_2yr": 66.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.97,
+    "pe": 20.1,
+    "price": 40,
+    "desc": "EPS -15.4%/yr (worst year FY03-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.93,
+    "pe": 28.5,
+    "price": 84,
+    "desc": "EPS +3.2%/yr (Q3 sales ex-FX + margin + buyback); P/E at its 5.0-yr median"
+   },
+   "BULL": {
+    "eps": 3.55,
+    "pe": 32.6,
+    "price": 116,
+    "desc": "EPS +13.6%/yr (FY03-FY06 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.77,
+    "pe": 36.4,
+    "price": 174,
+    "desc": "EPS +31.7%/yr (best 2-yr run FY03-FY06); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -21.6,
+   "adj_gap": 0.41,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -21.6,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.18,
+   "epp_gap_pct": -21.6,
+   "adj_gap": 0.12,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.09,
+   "epp_gap_pct": -21.6,
+   "adj_gap": 0.45,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.15,
+   "epp_gap_pct": -21.6,
+   "adj_gap": 0.35,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -21.6,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -31.0,
+   "adj_gap": 0.41,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.11,
+   "epp_gap_pct": -21.6,
+   "adj_gap": 0.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 66.2,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "AMGN (retrospective, 2008-01-18) ◉ BUY — Ratio B 0.11x (15.7% downside to Bear $40 / +144.5% upside to Bull $116) | Adj composite 1.85 vs market 1.44: gap +0.41 [MODESTLY UNDERVALUED] | -22% above the EPP floor $60 (22x FY07E $2.75) | Conservative 2-yr case: +66.2% total (+33.1%/yr) | At 17.3x FY07E the 15% hurdle price $63 sits at or below the BASE case; U.S. product sales -1.9% in Q3 2007, forward revenues -1% (no FY07 revenue guide standing, Q3 2007 product sales growth ex-FX); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AM8",
+   "published": "2006-03-13",
+   "filed": "2006-03-10 16:58 ET, after the close",
+   "title": "Amgen FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000110465906015851/a06-5805_110k.htm",
+   "supports": "rule T: geographic note (revenues by location), statement of operations"
+  },
+  {
+   "id": "AM9",
+   "published": "2007-03-01",
+   "filed": "2007-02-28 16:07 ET, after the close",
+   "title": "Amgen FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312507042586/d10k.htm",
+   "supports": "rule T and history vintage: five-year summary, statements of operations and cash flows, balance sheet, product sales table, geographic note, Items 1 and 1A"
+  },
+  {
+   "id": "AM13",
+   "published": "2007-07-27",
+   "filed": "2007-07-26 16:38 ET, after the close",
+   "title": "Amgen Q2 2007 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312507163069/dex991.htm",
+   "supports": "Q2 2007: statement of operations (total revenues $3,728M vs $3,604M, product sales $3,604M, cost of sales $558M, income before income taxes $1,137M, GAAP diluted EPS $0.90), product sales by U.S. and international, product sales growth excluding foreign exchange as stated; FY2007 guide: GAAP EPS $3.74-3.76, adjusted EPS $4.30-4.30"
+  },
+  {
+   "id": "AM15",
+   "published": "2007-10-25",
+   "filed": "2007-10-24 16:49 ET, after the close",
+   "title": "Amgen Q3 2007 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312507224785/dex991.htm",
+   "supports": "Q3 2007: statement of operations (total revenues $3,611M vs $3,612M, product sales $3,524M, cost of sales $792M, income before income taxes $372M, GAAP diluted EPS $0.18), product sales by U.S. and international, product sales growth excluding foreign exchange as stated; FY2007 guide: GAAP EPS $2.68-2.82, adjusted EPS $4.13-4.23"
+  },
+  {
+   "id": "AM10",
+   "published": "2007-01-26",
+   "filed": "2007-01-25 16:26 ET, after the close",
+   "title": "Amgen Q4 2006 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312507013058/dex991.htm",
+   "supports": "FY2007 guide: GAAP EPS $3.97-4.19, adjusted EPS $4.30-4.50, total revenue $15.4-16.0B"
+  },
+  {
+   "id": "AM11",
+   "published": "2007-04-24",
+   "filed": "2007-04-23 16:48 ET, after the close",
+   "title": "Amgen Q1 2007 earnings release (8-K, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312507087718/dex991.htm",
+   "supports": "FY2007 guide: GAAP EPS $3.92-4.14, adjusted EPS $4.30-4.50; revenue guidance withdrawn ('up for review')"
+  },
+  {
+   "id": "AM14",
+   "published": "2007-08-16",
+   "filed": "2007-08-15 17:09 ET, after the close",
+   "title": "Amgen 8-K of 2007-08-15 (restructuring; Exhibit 99.1, the 2007 adjusted and GAAP EPS guidance)",
+   "url": "https://www.sec.gov/Archives/edgar/data/318154/000119312507183978/dex991.htm",
+   "supports": "FY2007 guide: GAAP EPS $3.37-3.55, adjusted EPS $4.13-4.23"
+  },
+  {
+   "id": "W0",
+   "published": "2008-01-18",
+   "title": "Yahoo Finance daily prices, AMGN and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMGN/history",
+   "supports": "close $47.45 as traded on AS_OF, 52-week range, realized vol, beta, the 5.0-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}
