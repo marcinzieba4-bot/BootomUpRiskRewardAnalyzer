@@ -1,0 +1,214 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "WMB",
+ "company": "The Williams Companies, Inc.",
+ "as_of": "2008-04-18",
+ "price_date": "2008-04-18",
+ "price": 36.58,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); natural gas production, midstream and pipeline signals with Williams' rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Today, we primarily find, produce, gather, process and transport natural gas.' 'Prices for natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2007 10-K's own words; no Williams 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Today, we primarily find, produce, gather, process and transport natural gas.' 'Prices for natural gas liquids, natural gas and other commodities are volatile and this volatility could adversely affect our financial results, cash flows, access to capital and ability to maintain existing businesses.' (the FY2007 10-K's own words; no Williams 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.23x; +27% to EPP floor; model-vs-market gap +0.55; conservative 2yr +14%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.23,
+  "ratio_b_fmt": "0.23x",
+  "epp": 28.8,
+  "epp_gap_pct": 27.0,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.158,
+  "adj_composite": 2.658,
+  "market_composite": 2.11,
+  "adj_gap": 0.55,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 13.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.44,
+    "pe": 19.9,
+    "price": 29,
+    "desc": "EPS +0.0%/yr (worst year FY05-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.76,
+    "pe": 24.2,
+    "price": 43,
+    "desc": "EPS +10.7%/yr (Q4 revenues + margin + buyback); P/E at its 3.3-yr median"
+   },
+   "BULL": {
+    "eps": 2.62,
+    "pe": 26.7,
+    "price": 70,
+    "desc": "EPS +35.0%/yr (FY05-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 2.62,
+    "pe": 28.4,
+    "price": 74,
+    "desc": "EPS +35.0%/yr (best 2-yr run FY05-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 0.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 0.34,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 0.47,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 0.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 10.4,
+   "adj_gap": 0.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 27.0,
+   "adj_gap": 0.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 13.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "WMB (retrospective, 2008-04-18) ◉ BUY — Ratio B 0.23x (20.7% downside to Bear $29 / +91.4% upside to Bull $70) | Adj composite 2.66 vs market 2.11: gap +0.55 [UNDERVALUED] | +27% above the EPP floor $29 (20x FY08E $1.44) | Conservative 2-yr case: +13.8% total (+6.9%/yr) | At 25.4x FY08E the 15% hurdle price $48 sits between the BASE and BULL cases; Midstream segment profit +119.8% and E&P segment profit +35.7% in Q4 2007, forward revenues +11% (no FY08 revenue guide in numbers, Q4 2007 revenues as reported); no theme in the registry is live for a natural gas producer and pipeline company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "WB19",
+   "published": "2008-02-21",
+   "filed": "accepted 2008-02-21 08:01 ET, before the open",
+   "title": "Williams Q4 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095013408003133/0000950134-08-003133.txt",
+   "supports": "Q4 2007: revenues, operating income, income from continuing operations before income taxes, the Exploration & Production and Midstream Gas & Liquids segment profit, recurring and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB16",
+   "published": "2006-02-28",
+   "filed": "accepted 2006-02-28 08:16 ET, before the open",
+   "title": "Williams fourth-quarter and year-end 2005 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095013406003895/0000950134-06-003895.txt",
+   "supports": "the 2004 nonrecurring items (the reconciliation of income from continuing operations to recurring earnings)"
+  },
+  {
+   "id": "WB15",
+   "published": "2005-02-23",
+   "filed": "accepted 2005-02-23 08:21 ET, before the open",
+   "title": "Williams fourth-quarter and year-end 2004 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095013405003567/0000950134-05-003567.txt",
+   "supports": "the company's recurring EPS for 2003 and 2004 (a loss for 2003)"
+  },
+  {
+   "id": "WB11",
+   "published": "2008-02-26",
+   "filed": "accepted 2008-02-26 14:55 ET, during the session",
+   "title": "Williams FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095013408003448/0000950134-08-003448.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "WB18",
+   "published": "2007-11-01",
+   "filed": "accepted 2007-11-01 07:47 ET, before the open",
+   "title": "Williams Q3 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095013407022485/0000950134-07-022485.txt",
+   "supports": "Q3 2007: revenues, operating income, income from continuing operations before income taxes, the Exploration & Production and Midstream Gas & Liquids segment profit, recurring and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "WB17",
+   "published": "2007-08-02",
+   "filed": "accepted 2007-08-02 07:45 ET, before the open",
+   "title": "Williams Q2 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/107263/000095013407016560/0000950134-07-016560.txt",
+   "supports": "Q2 2007: revenues, operating income, income from continuing operations before income taxes, the Exploration & Production and Midstream Gas & Liquids segment profit, recurring and GAAP diluted EPS, diluted shares, the quarter's common dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-04-18",
+   "title": "Yahoo Finance daily prices, The Williams Companies, Inc. common stock (NYSE: WMB) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/WMB/history",
+   "supports": "close $36.58 as traded on AS_OF, 52-week range, realized vol, beta, the 3.3-yr P/E distribution from 2005-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-01"
+}
