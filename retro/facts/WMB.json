@@ -187,14 +187,14 @@
   "WB27": {
    "published": "2008-06-25",
    "filed": "accepted 2008-06-25 07:59 ET, before the open",
-   "title": "Williams 8-K: 2008 and 2009 guidance increased (Item 7.01)",
+   "title": "Williams 8-K: earnings guidance increased for the current and the next year (Item 7.01)",
    "url": "https://www.sec.gov/Archives/edgar/data/107263/000095013408011781/0000950134-08-011781.txt",
    "supports": "EPS guides (recurring, after mark-to-market adjustments: shown only; and recurring EPS)"
   },
   "WB28": {
    "published": "2009-09-10",
    "filed": "accepted 2009-09-10 07:32 ET, before the open",
-   "title": "Williams 8-K: 2009 guidance updated, 2010 and 2011 guidance (Item 7.01)",
+   "title": "Williams 8-K: guidance updated for the current year and given for the next two (Item 7.01)",
    "url": "https://www.sec.gov/Archives/edgar/data/107263/000095012309042261/0000950123-09-042261.txt",
    "supports": "the FY2009 EPS guides: recurring EPS (used) and recurring EPS after mark-to-market adjustments (shown)"
   }
@@ -213,7 +213,7 @@
    "company": "The Williams Companies, Inc.",
    "exchange": "NYSE",
    "symbol": "WMB",
-   "business_line": "natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate pipelines and gas marketing; the general partner of Williams Partners L.P. (and from 2008 Williams Pipeline Partners L.P.), consolidated",
+   "business_line": "natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate pipelines and gas marketing; the general partner of Williams Partners L.P., consolidated",
    "fy_label": "FY06",
    "fiscal_year_ends": {
     "2005": "2005-12-31",
@@ -314,7 +314,7 @@
    "company": "The Williams Companies, Inc.",
    "exchange": "NYSE",
    "symbol": "WMB",
-   "business_line": "natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate pipelines and gas marketing; the general partner of Williams Partners L.P. (and from 2008 Williams Pipeline Partners L.P.), consolidated",
+   "business_line": "natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate pipelines and gas marketing; the general partner of Williams Partners L.P. and Williams Pipeline Partners L.P., consolidated",
    "fy_label": "FY07",
    "fiscal_year_ends": {
     "2005": "2005-12-31",
@@ -425,7 +425,7 @@
    "company": "The Williams Companies, Inc.",
    "exchange": "NYSE",
    "symbol": "WMB",
-   "business_line": "natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate pipelines and gas marketing; the general partner of Williams Partners L.P. (and from 2008 Williams Pipeline Partners L.P.), consolidated",
+   "business_line": "natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate pipelines and gas marketing; the general partner of Williams Partners L.P. and Williams Pipeline Partners L.P., consolidated",
    "fy_label": "FY08",
    "fiscal_year_ends": {
     "2005": "2005-12-31",
@@ -546,7 +546,7 @@
    "company": "The Williams Companies, Inc.",
    "exchange": "NYSE",
    "symbol": "WMB",
-   "business_line": "natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate pipelines and gas marketing; the general partner of Williams Partners L.P. (and from 2008 Williams Pipeline Partners L.P.), consolidated",
+   "business_line": "natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate pipelines and gas marketing; the general partner of Williams Partners L.P. and Williams Pipeline Partners L.P., consolidated",
    "fy_label": "FY08",
    "fiscal_year_ends": {
     "2005": "2005-12-31",
@@ -665,7 +665,7 @@
    "company": "The Williams Companies, Inc.",
    "exchange": "NYSE",
    "symbol": "WMB",
-   "business_line": "natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate pipelines and gas marketing; the general partner of Williams Partners L.P. (and from 2008 Williams Pipeline Partners L.P.), consolidated",
+   "business_line": "natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate pipelines and gas marketing; the general partner of Williams Partners L.P. and Williams Pipeline Partners L.P., consolidated",
    "fy_label": "FY08",
    "fiscal_year_ends": {
     "2005": "2005-12-31",

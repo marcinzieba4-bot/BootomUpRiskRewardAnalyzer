@@ -623,6 +623,11 @@ def to_vintage(v, why_txt):
                 sh[y], sh_src[y] = pv["sh"][y], pv["sh_src"][y]
     v["sh"], v["sh_src"] = sh, sh_src
     gr, grows = groups(key, fy)
+    # the second partnership, as each vintage's own 10-K or recast names it (the FY2007 10-K first: formed in the third quarter of 2007)
+    v["wmz"] = "Williams Pipeline Partners L.P." in text(D[key])[0]
+    if v["wmz"]:
+        quote(D["F2007"], "During third-quarter 2007, we formed Williams Pipeline Partners L.P. (WMZ) to own and operate natural gas "
+              "transportation and storage assets.")
     m = lambda a, b: round(a / b * 100 + 0.0, 2)
     return {
         "published": v["pub"], "basis": v["basis"],
@@ -630,8 +635,9 @@ def to_vintage(v, why_txt):
                           key=lambda s: -int(s[2:])),
         "company": "The Williams Companies, Inc.", "exchange": "NYSE", "symbol": "WMB",
         "business_line": ("natural gas exploration and production, gathering and processing (Midstream Gas & Liquids), interstate "
-                          "pipelines and gas marketing; the general partner of Williams Partners L.P. (and from 2008 Williams Pipeline "
-                          "Partners L.P.), consolidated"),
+                          "pipelines and gas marketing; the general partner of " + ("Williams Partners L.P. and Williams Pipeline Partners "
+                                                                                     "L.P., consolidated" if v["wmz"] else
+                                                                                     "Williams Partners L.P., consolidated")),
         "fy_label": f"FY{fy % 100:02d}", "fiscal_year_ends": {str(y): f"{y}-12-31" for y in years},
         "eps_normalized": {str(y): v["eps"][y] for y in years}, "eps_gaap": {str(y): v["gaap"][y] for y in years},
         "eps_sources": {str(y): v["eps_src"][y] for y in years}, "eps_excluded": {}, "eps_first_excluded": excl_text(v),
@@ -740,7 +746,7 @@ dguide(2009, "WB20", "0000950134-08-008079", "Q1 2008 release", "For 2009, Willi
        "guidance to a range of $2.6 billion to $3.2 billion and earnings per share of $1.80 to $2.30.", 1.80, 2.30)
 dguide(2008, "WB27", "0000950134-08-011781", "8-K of 2008-06-25", "Williams has increased its 2008 consolidated recurring segment "
        "profit guidance to a range of $3.1 billion to $3.65 billion and earnings per share to a range of $2.30 to $2.80.", 2.30, 2.80,
-       "Williams 8-K: 2008 and 2009 guidance increased (Item 7.01)")
+       "Williams 8-K: earnings guidance increased for the current and the next year (Item 7.01)")
 dguide(2009, "WB27", "0000950134-08-011781", "8-K of 2008-06-25", "For 2009, Williams has increased its consolidated segment profit "
        "guidance to a range of $2.9 billion to $3.8 billion and earnings per share to a range of $2.05 to $2.90.", 2.05, 2.90)
 dguide(2008, "WB21", "0000950134-08-014489", "Q2 2008 release", "For 2008, Williams has updated its consolidated segment profit "
@@ -769,7 +775,7 @@ for q in ("Q3 2008", "Q4 2008", "Q1 2009"):
 # the guidance 8-K of 2009-09-10: its after-MTM range for 2009 (shown) and its reconciliation's Recurring EPS
 G0910 = path("0000950123-09-042261", "EX-99.1__*.rows.txt")
 SOURCES["WB28"] = {"published": pub("0000950123-09-042261")[0], "filed": pub("0000950123-09-042261")[1],
-                   "title": "Williams 8-K: 2009 guidance updated, 2010 and 2011 guidance (Item 7.01)",
+                   "title": "Williams 8-K: guidance updated for the current year and given for the next two (Item 7.01)",
                    "url": "https://www.sec.gov/Archives/edgar/data/107263/000095012309042261/0000950123-09-042261.txt",
                    "supports": "the FY2009 EPS guides: recurring EPS (used) and recurring EPS after mark-to-market adjustments (shown)"}
 CHECK.setdefault(G0910, [])
