@@ -41720,6 +41720,12 @@ Controls and checks (before any outcome):
   include planted EV and CRYPTO readings and kind on the vintage, and a later withdrawal and next-quarter organic range for every quarter
   of every guided year; the in-memory controls above are the positive controls.
 
+The hindsight results (209 outcomes, computed serially after one price-cache refresh, every cached price file checked to parse) are
+appended to `staging/retrospective/TMO/FINDINGS.md` under "TMO 2018-2021", written without reading its 2008-2017 sections; `SERIES.md`
+is regenerated: hypotheses, never inputs. In brief (hindsight): the RICH dates of 2018-2020 beat SPY over two years on 150 of 154, the
+22 RICH dates of late 2021 lagged it by 15%, and the 25 CHEAP dates of 2021 beat it on 22; the GAAP anchor against adjusted guides 1.4-2.1x
+higher is again the call the labels point to first.
+
 Seen in the build (method behaviour, not tuned): the window holds the stock's own days of the ten years to each date on
 continuing-operations EPS, its median at 24.8-27.6x throughout, while the anchor stays the last full year's GAAP EPS and the price rises
 from $202 to $667:
