@@ -35,6 +35,13 @@ FY2008 10-K for FSP APB No. 14-1 and FSP EITF 03-6-1 is a vintage of its own (th
 life-science tools company in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, and any other live theme,
 until an encoding is decided.
 
+From 2010 (retro/README.md, "TMO 2010-2013"): four more 10-K vintages and the 8-Ks of 2011-07-12 and 2012-08-10 updating the FY2010
+and FY2011 10-Ks for discontinued operations (each a vintage of its own, the MSFT recast rule); a print whose release states organic
+growth itself (from Q2 2012) uses it as stated (raw organic_stated), and a Q4 release that states no full-year component leaves the
+year's organic growth n/r; the dividend (from the FY2011 10-K's first $0.13 a quarter, then the Q4 2012 release's $0.15) is the latest
+rate public on AS_OF, annualized; from CLOUD's 2012-10-30 the 'why' quotes every live theme's scope and the vintage's own cloud reading
+(no Thermo Fisher 10-K names cloud computing); three segments from the FY2011 10-K (display only).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open (07:32-08:14 ET).
 
@@ -136,7 +143,8 @@ def check_print(p):
     m, m0 = round(r["oi_m"] / r["rev_m"] * 100, 2), round(r["oi_prior_m"] / r["rev_prior_m"] * 100, 2)
     t, t0 = round(r["pti_m"] / r["rev_m"] * 100, 2), round(r["pti_prior_m"] / r["rev_prior_m"] * 100, 2)
     want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": round((r["rev_m"] / r["rev_prior_m"] - 1) * 100 + 0.0, 1),
-            "organic_pct": round(r["growth_pct"] - r["fx_pct"] - r["acq_pct"] + 0.0, 1),
+            "organic_pct": (r["organic_stated"] if "organic_stated" in r else
+                            round(r["growth_pct"] - r["fx_pct"] - r["acq_pct"] + 0.0, 1)),
             "opm": m, "opm_bp": round((m - m0) * 100, 1), "ptm": t, "ptm_bp": round((t - t0) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"],
             "eps_pct": round((r["eps_q"] / r["eps_q_prior"] - 1) * 100 + 0.0, 1), "diluted_shares_m": r["dil_sh_m"]}
@@ -172,7 +180,8 @@ def build(as_of, facts, raw, spx, engine, out):
         assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) - GUIDE_KEYS)
         assert "eps_adj" in g and "eps_guide" not in g, (g["doc"], "an EPS guide on a GAAP basis needs its encoding first")
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
-    assert not [d for d in facts["dividends"] if d["published"] <= as_of], "a dividend needs its encoding first"
+    for d in [d for d in facts["dividends"] if d["published"] <= as_of]:   # (TMO 2010-2013) each rate from the filing that first states it
+        assert set(d) == {"published", "source", "quarterly", "annual", "quote"} and d["annual"] == round(d["quarterly"] * 4, 2), d
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:   # a print public on AS_OF must match its raw figures
         check_print(p)
     facts, split_ids = on_basis(facts, as_of)
@@ -205,9 +214,18 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_op_margin_note=f'FY{y[2:]} operating income on revenues, as reported ({p["source"]})',
                      prev_fy_pretax_margin=a["pretax_margin"], prev_fy_pretax_margin_note=a["pretax_margin_note"],
                      prev_fy_sales_growth=a["sales_growth"], prev_fy_organic_growth=a["organic_growth"],
+                     **({"sales_note": a["sales_note"]} if "sales_note" in a else {}),
                      prev_fy_organic_note=f'the {p["quarter"]} release: {a["organic_note"]}',
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f', FY{y[2:]} from {p["source"]} ({p["published"]})')
+            old = [k for k in h["eps_normalized"] if int(k) <= a["fy"] - 10]
+            if old:     # (TMO 2010-2013) the ten fiscal years to the latest one: the Q4 print's year drops the first (the HON, UPS
+                        # and WM rule; no 2008-2009 date holds more than nine)
+                for d in ("eps_normalized", "revenue_usd_b", "diluted_shares_m", "fiscal_year_ends"):
+                    h[d] = {k: v for k, v in h[d].items() if int(k) > a["fy"] - 10}
+                h["eps_first_excluded"] = {k: v for k, v in h.get("eps_first_excluded", {}).items()   # an excluded year's note leaves
+                                           if int(k) + 1 == int(min(h["eps_normalized"]))}          # with the first year after it
+                h["extended"] += f'; FY{int(old[0]) % 100:02d} leaves (the ten fiscal years to the latest one)'
     latest = prints[-1]
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     i = public.index(latest)
@@ -253,8 +271,15 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_text = f"{fy_now}: no guide yet"
     guide_ids = [g["source"] for g in guides]
 
-    # ── dividend: none ──
-    dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
+    # ── dividend: none to the first rate; from it, the latest rate public on AS_OF, annualized (TMO 2010-2013) ──
+    divs = [d for d in facts["dividends"] if d["published"] <= as_of]
+    if divs:
+        d = divs[-1]
+        dividend = d["annual"]
+        dividend_note = (f"${d['quarterly']:.2f} a quarter x4, the rate the {facts['sources'][d['source']]['title']} first states "
+                         f"('{d['quote']}', {d['source']})")
+    else:
+        dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
 
     # ── market statistics, prices truncated at AS_OF ──
     days = sorted(d for d in px if d <= as_of)
@@ -287,13 +312,23 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for a life-science tools company on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for TMO first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for TMO first",
+                                                                            live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers life-science tools"
     theme_summary = "no theme in the registry is live for a life-science tools company on this date; none has dated evidence"
     key_tail = ("Two segments, instruments sold on customers' capital budgets beside\n"
                 "  consumables and services; the bear needs both to fall.")
     why = h["why"]
+    if len(live) > 1:   # (TMO 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the MMM wording)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no disruption theme in the registry is live for a life-science tools company on this date (of the live themes, "
+                f"{scopes}: none names a life-science tools company), so the watch list is empty; {h['cloud_note']}")
+        theme_summary = ("no theme in the registry is live for a life-science tools company on this date (CLOUD and OFFSHORE are "
+                         "scoped to IT)")
+    if len(h["groups"]) == 3:   # (TMO 2010-2013) three segments from the FY2011 10-K
+        key_tail = ("Three segments, instruments sold on customers' capital budgets beside\n"
+                    "  diagnostics, consumables and services; the bear needs all to fall.")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — revenues ${gr['rev_guide_usd_b'][0]:g}-{gr['rev_guide_usd_b'][1]:g}B ({gr['doc']}); EPS "
             "guided on the adjusted basis only" if gr else f"(3) The {fy_now} outlook — none yet")
@@ -334,6 +369,7 @@ def build(as_of, facts, raw, spx, engine, out):
                    f"({latest['opm_bp']:+.0f}bp)")
     LATEST = {k: latest.get(k) for k in latest_keys}
     R = repr
+    _org = lambda v: "n/r" if v is None else f"{v:+.1f}%"   # a Q4 release that states no full-year component (TMO 2010-2013)
     head = f'''#!/usr/bin/env python3
 """
 {listed} Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
@@ -373,7 +409,7 @@ REQUIRED_RETURN = 0.15
 HORIZON_YEARS   = 2
 PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
 PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
-WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF (the history starts with FY2000)
+WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF (the history starts with FY{min(eps_hist)})
 YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)
 VOL_ANNUAL_PCT  = {vol:.3f}   # 1-yr realized, daily log returns
 VOL_BETA        = {beta:.2f}    # 1-yr beta vs S&P 500
@@ -412,8 +448,8 @@ SHARES_DIL_B    = {round(latest["diluted_shares_m"] / 1000, 4)!r}   # diluted sh
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenues {h['prev_fy_sales_growth']:+.1f}% as reported (the Fisher merger in), organic {h['prev_fy_organic_growth']:+.1f}% ({h['prev_fy_organic_note']}); {franchise_q}")}
-BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B (operating cash flow ${h['ocf_b']:.3f}B less capital spending ${h['capex_b']:.3f}B), no dividend, {h['cash_return_text']}")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenues {h['prev_fy_sales_growth']:+.1f}% as reported ({h.get('sales_note', 'the Fisher merger in')}), organic {_org(h['prev_fy_organic_growth'])} ({h['prev_fy_organic_note']}); {franchise_q}")}
+BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B (operating cash flow ${h['ocf_b']:.3f}B less capital spending ${h['capex_b']:.3f}B), {f'dividend ${dividend / 4:.2f} a quarter' if dividend else 'no dividend'}, {h['cash_return_text']}")}
 ACTIVITY_TEXT   = {R(activity)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
 THEME_FACTORS   = {R(factors)}

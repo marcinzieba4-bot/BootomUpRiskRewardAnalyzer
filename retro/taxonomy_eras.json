@@ -2969,6 +2969,12 @@
     "first_seen": "2023-07-26",
     "approx": true,
     "note": "the real-world evidence business Thermo Fisher acquired (TMO 2008-2009); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 97745): the 8-K 0000097745-23-000054 filed 2023-07-26; not read beyond the search result; no model of any ticker contains the word"
+   },
+   {
+    "term": "Patheon",
+    "first_seen": "2017-05-15",
+    "approx": true,
+    "note": "the contract development and manufacturing business Thermo Fisher acquired (TMO 2010-2013); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 97745, first page of 95 hits): the 8-K 0001193125-17-169978 filed 2017-05-15; not read beyond the search result; no model of any ticker contains the word"
    }
   ]
  }
