@@ -2927,6 +2927,36 @@
     "first_seen": "2026-10-22",
     "approx": true,
     "note": "the agreement with Mark Zuckerberg on the Class C stock dividend (META 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the 8-K 0001628280-26-066700 with the Q3 2026 release (accepted 2026-10-21 16:03 ET, after the close); no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Stryker Neurovascular",
+    "first_seen": "2010-11-01",
+    "approx": true,
+    "note": "Stryker's neurovascular division, from the Boston Scientific Neurovascular acquisition (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2010-11-01; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Mako SmartRobotics",
+    "first_seen": "2019-11-06",
+    "approx": true,
+    "note": "Stryker's robotic-arm platform name (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2019-11-06; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Wright Medical Group N.V.",
+    "first_seen": "2019-11-04",
+    "approx": true,
+    "note": "acquired by Stryker in 2020 (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2019-11-04; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Gauss Surgical",
+    "first_seen": "2021-10-29",
+    "approx": true,
+    "note": "acquired by Stryker in 2021 (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2021-10-29; no model of any ticker contains the phrase"
+   },
+   {
+    "term": "Inari Medical",
+    "first_seen": "2025-01-07",
+    "approx": true,
+    "note": "acquired by Stryker in 2025 (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2025-01-07; no model of any ticker contains the phrase"
    }
   ]
  }
