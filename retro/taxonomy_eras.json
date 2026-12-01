@@ -3011,6 +3011,11 @@
     "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-16-441832, accepted 2016-01-28 16:13 ET (after the close: counts from 2016-01-29); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
    },
    {
+    "term": "Amjevita",
+    "first_seen": "2016-10-28",
+    "note": "an Amgen product name (AMGN 2014-2017: the U.S. name of the biosimilar the list already holds as Amgevita); first in a filing under CIK 318154 in the 8-K 0001193125-16-749786, accepted 2016-10-27 16:34 ET (after the close: counts from 2016-10-28); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
+   },
+   {
     "term": "Evenity",
     "first_seen": "2017-02-03",
     "note": "an Amgen product name; first in a filing under CIK 318154 in the 8-K 0001193125-17-029270, accepted 2017-02-02 16:55 ET (after the close: counts from 2017-02-03); earliest hit of EDGAR full-text search (every page of results, from 2001); not read beyond the search result"
