@@ -43582,6 +43582,169 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/WMB/FINDINGS.md` (2014-2017 section): hypotheses, never inputs.
 
+### WMB 2018-2021
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for WMB, 2018-2021. same rules as before"); the code is the
+branch `claude/determined-ramanujan-cxdmz3` (a28e9d6e, "Merge WMB 2014-2017"), as the coordinating session named it; nothing else was
+merged in. Built in a new session without opening the 2008-2017 outcomes or findings (`staging/retrospective/WMB/FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); the root `wmb_signal_model.py` and any WMB profile in `data/business_profiles.json`,
+`scripts/quality_classify.py` and `reports/*.json` are 2026 analyses and were not opened. Every judgement call below was decided before
+any 2018-2021 outcome was computed.
+
+```bash
+python3 -I retro/generators/wmb/gen_wmb_1821.py --filings <dir> --facts-in <2008-2017 sheet>   # -> retro/facts/WMB.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_wmb_1821.json                                  # 301/301
+python3 retro/build_wmb.py --weekly 2008-01-01 2017-12-31                                         # the 523 earlier models, byte-identical
+python3 retro/build_wmb.py --weekly 2018-01-01 2021-12-31                                         # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/wmb/controls_wmb.py --from 2017-11-03 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/wmb/sens_wmb_1821.py <scratch>
+python3 retro/tools/firewall.py 2022-01-01 WMB      # and the cutoffs listed below
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address), and `efts.sec.gov` answered the same client for the anachronism dates.
+The 2008-2017 sheet is the `--facts-in` (the committed `retro/facts/WMB.json` of a28e9d6e); its three generators were not re-run here, as
+their downloads were not fetched again, and the new generator asserts every earlier fact unchanged.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K exhibit
+99.1, and for Q4 2017 to Q4 2018 the analyst package filed with it as exhibit 99.2: the consolidated statements of operations, the
+reconciliations of income to adjusted income, the guidance tables and reconciliations, and the summary and guidance text); Items 1, 1A,
+5, 6, 7 and 8 of the FY2017-FY2020 10-Ks; the two 8-Ks that re-file Items 6, 7, 7A and 8 of a 10-K (2018-05-03, ASU 2017-07 and ASU
+2016-15; 2020-05-04, Northwest Pipeline moved into the Transmission & Gulf of Mexico segment). Every other 8-K of 2018 to 2021 was read
+by its items and first paragraph (officers and directors, the meeting votes, the credit facility and debt offerings of 2018, 2020 and
+2021, the Williams Partners merger agreement of 2018-05-17 with its announcement release and its 2018-08-10 completion, the preferred
+stock and rights plan 8-Ks of 2020 and 2021, the Item 7.01 8-Ks of 2021): none states an EPS figure for Williams (the merger release
+of 2018-05-17 calls it "Immediately accretive to cash available for dividends for Williams", words). **Not read:** the 10-Qs, the proxy
+statements and the merger's S-4, Williams Partners' own filings, the Analyst Day presentation of 2018-05-17 and the investor update
+call of 2020-03-25 (not filed; the releases cite both), and the 8-Ks of 2022 (the Q4 2021 release and the FY2021 10-K come after the
+range). The fact sheet is extended by `retro/generators/wmb/gen_wmb_1821.py`; every earlier fact is asserted unchanged and the 523
+earlier models rebuild byte-identically. The source ids are `WB79`-`WB100`.
+
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:20-17:30 ET) and counts from the next trading
+  day; the weekly date is the trading day after that (2018-02-16, 2018-05-04, 2018-08-03, 2018-11-02, 2019-02-15, 2019-05-03,
+  2019-08-02, 2019-11-01, 2020-02-21, 2020-05-06, 2020-08-05, 2020-11-04, 2021-02-24, 2021-05-05, 2021-08-04, 2021-11-03). Each Q4
+  release came a weekly date before its 10-K (the FY2017 10-K 2018-02-22 and the FY2018 10-K 2019-02-21 before the open, FY2019
+  2020-02-24 and FY2020 2021-02-24 after the close), so the Q4 print's full year extends the history until the 10-K (`fy_actual`).
+- **Three release layouts, each read by its own tables** (the generator's docstring): Q4 2017 to Q4 2018, the statement of operations
+  in the analyst package (exhibit 99.2, quarterly columns) and the reconciliation in exhibit 99.1; Q1 2019 to Q3 2021, exhibit 99.1
+  alone, the statement with the quarter and the year-ago quarter; **Q4 2019 and Q4 2020, whose statements give the three years only, so
+  the quarter's revenues, operating income and pre-tax income are the year less the Q3 release's nine months (both years; the NEM and
+  OKE reading)**, asserted to reproduce the Q4 2018 and Q4 2019 quarters the earlier releases print. The EPS and diluted shares of every
+  print come from the reconciliation's quarterly columns (the adjusted count; a full year's shares from the statement, as the 10-K's).
+  The Q4 2019 quarter's derived revenues ($2,107M) is the one self-text miss below.
+- **One basis, B4,** throughout. Williams Partners' merger into Williams (2018-08-10: Williams issued its shares for the public common
+  units; the diluted shares rise from 830 million to 1,213 million in the reconciliations) is in the figures as published, and BASE's
+  buyback term reads the issuance as dilution (5 classes without it). The Four Corners sale (2018), the Northeast JV (2019) and the Q4 2019 release's $15 million loss from discontinued
+  operations (no year restated; the EPS read is from continuing operations) are in the figures as published. Williams Partners is
+  never priced.
+- **Six new vintages** (the ten fiscal years to the latest one, each year from the latest filing that reports it): the FY2017 10-K
+  (2018-02-22), the 8-K of 2018-05-03 (2018-05-03), the FY2018 10-K (2019-02-21), the FY2019 10-K (2020-02-25), the 8-K of 2020-05-04
+  (2020-05-05) and the FY2020 10-K (2021-02-25). Each recast 8-K is a vintage of its own (the MSFT recast rule): ASU 2017-07 moves the
+  FY2017 operating margin (11.26% to 11.54%) and ASU 2016-15 the FY2017 free cash flow ($0.16B to $0.69B), every other figure the models
+  read asserted equal to the 10-K's; the 2020 recast changes segments only (asserted). Item 6 gives five years in the FY2017-FY2019
+  10-Ks; **the FY2020 10-K has no Item 6**, so 2018-2020 come from its statement of operations and the earlier years are carried
+  (`statement_years`, text; the NEM, UNH and TMO reading). FY2007 leaves with the FY2017 10-K, FY2008 with FY2018, FY2009 with FY2019, FY2010 with FY2020.
+- **EPS: the company's adjusted diluted EPS on B4, as from the Q4 2011 release.** Each reconciliation removes only the items it lists
+  ("Adjusted EBITDA further excludes items of income or loss that we characterize as unrepresentative of our ongoing operations.";
+  "Such items are excluded from net income to determine adjusted income.", the Q4 2020 release): 2017 $0.63 (GAAP $2.62 with the Tax
+  Reform deferred tax remeasurement, the Geismar gain and impairments), 2018 $0.79 (GAAP $(0.16), the Barnett impairment and the Four
+  Corners gain), 2019 $0.99 (GAAP $0.71, the Constitution and equity-method impairments), 2020 $1.10 (GAAP $0.17, the goodwill and
+  equity-method impairments of 2020). No release of the range recasts an earlier year's adjusted EPS (asserted), and no year is a
+  loss on the measure, so none is excluded. GAAP throughout moves 122 classes (below), the batch's largest call.
+- **Current-FY EPS: the midpoint of the latest 'Adjusted diluted earnings per common share' guide for the year,** from each guidance
+  reconciliation ("Reconciliation of ... Net Income ... to ... Adjusted Income", under the year's 'Guidance' heading), else the last
+  full year's (the rollover rule). **No filing gives a 2018 EPS figure** (the Q4 2017 release guides Williams Partners' measures and
+  "For Williams, the above-described 2018 guidance for Williams Partners will support 10 to 15 percent dividend growth and at least 1.35x
+  dividend-coverage ratio."; the Analyst Day of 2018-05-17 was not filed), so FY17's $0.63 stands through 2018. 2019: the Q2 and Q3 2018
+  analyst packages' midpoint alone, $0.89 (a point, the OKE rule; inert, superseded before 2019 is current), the Q4 2018 package's
+  $0.77-1.01, then $0.83-1.07 from the Q1 2019 release ("Raising guidance for Net Income and Adjusted EPS."; 'Prior Guidance: $0.77 to
+  $1.01'). 2020: $0.95-1.20 from the Q4 2019 release to the Q3 2020 release; the Q1-Q3 2020 releases' "toward the lower end" and "lower
+  half" words are about Adjusted EBITDA and the reconciliation keeps the EPS range, so the range stands (no filing withdraws it,
+  asserted; its low end instead moves no class). 2021: $0.99-1.23, $1.09-1.25 (Q1 2021), $1.24-1.28 (Q3 2021). The tables print a
+  rounded midpoint ($1.08 for $0.95-1.20); the rule's midpoint is $1.075.
+- **No revenue or margin guide in numbers** (Adjusted EBITDA, DCF, available funds from operations, capex, leverage and dividend
+  coverage are components or not EPS), so BASE stays the latest quarter's revenue growth as reported plus the buyback (the merger's
+  issuance as dilution): +1.4% to +21.8% in 2018 (Q3 2018 on the merger quarter), -13.2% to -1.1% in 2019, -12.7% to -0.7% in 2020,
+  +28.0% to +36.5% in 2021.
+- **Signals, the 2008-2009 thresholds unchanged:** Midstream Gas & Liquids and Exploration & Production segment profit stay n/r (BASE);
+  revenue and the two margins from each print as above (Q1 2020's impairments: the pre-tax margin -5,424bp; Q1 2021 against it
+  +6,251bp; capped by the thresholds).
+- **Dividends: the rate in force from the first filing that states it** (the WFC and OKE rule): each layout-A release's 'Cash dividends
+  declared per share' ($0.30 for Q4 2017, $0.34 for 2018) and each 10-K's sentence on the quarterly dividend its board approved before
+  it was filed ("On February 21, 2018, our board of directors approved a regular quarterly dividend of $0.34 per share payable on March
+  26, 2018.", then $0.38, $0.40 and $0.41 in the FY2018-FY2020 10-Ks), as the 2019-2021 releases print no dividend per share (the
+  guided annual totals, $1.52 and $1.60, are plans). Releases only would move no class.
+- **Durability: DURABLE, risk 2** (no FY2017-FY2020 10-K uses the word cyclical; asserted); the 'why' quotes each 10-K's "We are an
+  energy infrastructure company focused on connecting North America’s significant hydrocarbon resource plays to growing markets for
+  natural gas and NGLs ..." and its commodity price risk factor.
+- **The live themes, each read on the 10-K in force (text only):** ENERGY_TRANSITION stays out of scope on the FY2017-FY2020 10-Ks' own
+  words (the reserves sentence, "We do not obtain independent evaluations of natural gas reserves connected to our systems and
+  processing facilities.", and the greenhouse gas risk factor, quoted); **EV (2020-01-01) and CRYPTO (2020-10-21) name no gas
+  pipeline or midstream business, and no FY2017-FY2020 10-K uses the words cloud, e-commerce, streaming, electric vehicle,
+  electrification, crypto, bitcoin, blockchain or digital currency (asserted)**, so both are read as out of scope, the vintage's
+  `absent_words` quoted (text only; the builder now admits EV and CRYPTO for WMB with that reading). The watch list stays empty.
+- **Anachronism list:** Trace Midstream (2022-05-02), NorTex (2022-10-31), MountainWest (2023-02-21) and Socrates (2025-05-05) join
+  `taxonomy_eras.json`, each the earliest date on the first page of EDGAR full-text search results under CIK 107263 (approximate); no
+  model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, with no warning** (CHEAP 161, RICH 43, FAIR 5). The runs used `retro_tool`'s own
+  `cmd_run` with the index rebuilt once at the end instead of after every date (the same files; a scratch wrapper, not committed).
+- **Verbatim** 301/301; **forward references** 0 in 87 facts; **self-text** 1 miss in 825 tokens with `--allow WB "Midstream Gas"
+  Exploration Production Liquids "WPX Energy" April May 2011` (the Q4 2019 quarter's derived revenues, $2,107M, printed by no filing; 31
+  misses without the allow list: the source-id prefix and the n/r notes' segment names, months and spin-off year carried from the
+  2008-2017 sheet, whose filings were not in this session's download folder); **leak scan** 3 hits in 59,540 (model, later token)
+  pairs, all coincidences read: the 52-week low of 2018-03-16 and 2018-03-23 ($24.76) equals the Q4 2020 operating margin (24.76%), and
+  the 52-week high of 2020-07-31 ($26.28) the Q2 2021 operating margin; positive control 209 of 209.
+- **Controls** (`controls_wmb.py --from 2017-11-03 --to 2021-12-31`, in memory): each print's revenues +10% with every derived field
+  re-derived (a Q4 print's full-year EPS +0.01), each vintage's last year's EPS and revenue, each EPS guide +$0.10, each dividend $0.99 a
+  quarter: 45 controls, none changes a model dated before its publication; 43 change from the first weekly date on or after it, and 2
+  are inert: the Q2 and Q3 2018 analyst packages' 2019 point, superseded by the Q4 2018 package's range before 2019 became current.
+- **Regression:** the 523 earlier WMB models rebuild byte-identically with the extended sheet and builder; the shared code is untouched
+  (the firewall gains WMB plants, `taxonomy_eras.json` four terms).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 24 cutoffs (2018-01-12, every print and vintage date of the range, EV's 2020-01-01, CRYPTO's 2020-10-21 and 2022-01-01: 524 to
+  732 dates each, 2008-2017 included), 0 files changed and no planted text. The plants add, to the 2008-2017 set, a later vintage's
+  EV and CRYPTO reading ('absent_words'), its statement-years note and its recast note.
+
+Seen in the build (method behaviour, not tuned). CHEAP 161, RICH 43, FAIR 5 of 209 dates; legacy tiers BUY 151, AVOID 43, WATCHLIST
+11, ACCUMULATE 4. The window holds ten years (from 2008-2011), a median of 42-44x in 2018 falling to 35x from 2020 as the 2008-2010
+earnings leave:
+- **FY17E at FY16's $0.60** (2018-01-05 to 2018-02-09, 6 dates), **then FY18E at FY17's $0.63** (no 2018 guide; 2018-02-16 to
+  2019-02-08, 52 dates): 34-55x against a 42-44x median: RICH 43 (to 2018-10-26), CHEAP 10 (2018-11-09 to 2019-01-11, the price at
+  $21-25 and Q3 2018 revenues +21.8% on the merger quarter), FAIR 5 (2018-11-02 and 2019-01-18 to 2019-02-08).
+- **FY19E $0.89 (the Q4 2018 package's $0.77-1.01), then $0.95** (2019-02-15 to 2020-02-14, 53 dates): 21.8-32.7x against 35-41x: CHEAP on all 53.
+- **FY20E $1.075** (2020-02-21 to 2021-02-19, 53 dates): 10.7-21.2x against 35.0x, the price falling to $11.53 in March 2020: CHEAP on
+  all 53.
+- **FY21E $1.11, $1.17, $1.26** (2021-02-24 to 2021-12-31, 45 dates): 20.5-25.3x against 35.0x: CHEAP on all 45.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_wmb_1821.py`; no outcome consulted):
+- **GAAP EPS throughout** (the company's adjusted figures unused, a GAAP loss excluded, no guide, as every guide is adjusted): **122
+  classes** and 139 tiers (CHEAP to RICH 50, RICH to CHEAP 37, CHEAP to FAIR 30, FAIR to CHEAP 5), 2018-02-16 to 2021-12-31: the
+  batch's largest call;
+- **a five-year window:** 41 classes (RICH to FAIR 27, RICH to CHEAP 9, FAIR to CHEAP 5), 51 tiers, all in 2018 and early 2019;
+- **every data signal at its BEAR value:** 40 classes (CHEAP to RICH 26, CHEAP to FAIR 9, FAIR to RICH 5), 2018-11-02 to 2020-01-17;
+  **at XBULL:** 0; **the n/r segment signals at BEAR:** 0;
+- **no EPS guide** (the last full year's EPS on every date): 15 classes (CHEAP to FAIR), 2019-03-15 to 2019-07-19;
+- **no buyback term** (the merger's issuance not read as dilution): 5 classes, 2018-10-26 to 2019-02-08;
+- **the 2020 range at its low end from the Q1 2020 release** and **dividends from the releases only:** no class.
+
+Judgement calls that could carry hindsight:
+- the EPS measure: the company's adjusted EPS kept on B4 as in 2012-2017, its impairments, gains on sales, the Tax Reform
+  remeasurement and the merger costs read as one-offs (GAAP throughout moves 122 classes), by a builder who knows how the 2018-2020
+  impairments were followed;
+- the guide reading: each year's adjusted EPS range from the guidance reconciliations, the 2020 range standing through COVID-19 as no
+  filing withdrew it (its low end moves no class; no guide at all moves 15);
+- the Q4 2019 and Q4 2020 quarters derived as the year less the nine months (the releases print the years only);
+- the merger's share issuance read as dilution in BASE (5 classes), and the 10-Ks' approved dividend sentences as the first statement
+  of each rate (no class);
+- rule T's 1997-2006 thresholds kept for a pipeline and midstream company, two of five signals n/r since 2010-2011 (40 classes at BEAR);
+- ENERGY_TRANSITION, EV and CRYPTO read as out of scope, and DURABLE rather than CYCLICAL (label only), as no 10-K uses the word;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/WMB/FINDINGS.md` (2018-2021 section): hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

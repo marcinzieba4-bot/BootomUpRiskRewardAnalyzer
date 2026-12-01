@@ -60,6 +60,11 @@ pipeline or midstream business; ENERGY_TRANSITION (2015-12-12) is read as out of
 refines nothing; the TRGP, OKE and BKR reading), with each vintage's greenhouse gas and reserves words quoted ('theme_quotes', text
 only), and the FY2015 10-K's 'cloud' and 'e-commerce' (directors' biographies) quoted too.
 
+From 2018 (retro/README.md, "WMB 2018-2021"): EV (2020-01-01) and CRYPTO (2020-10-21) name no pipeline or midstream business and no
+Williams 10-K of FY2017-FY2020 uses their words, so both are out of scope (the vintage's 'absent_words', text only); the watch list
+stays empty. No other rule changes: the releases' new layouts are read by the generator (gen_wmb_1821.py), and Williams Partners'
+merger into Williams (2018-08-10) is in the figures as published.
+
 Output goes to staging/retrospective/WMB until the series is added to the archive (--out archive/retrospective/WMB).
 
 Usage
@@ -373,7 +378,9 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],      # (WMB 2014-2017)
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],      # (WMB 2018-2021)
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
         (as_of, "a live theme needs its scope reading for WMB first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers natural gas"
@@ -406,9 +413,16 @@ def build(as_of, facts, raw, spx, engine, out):
         if "CLOUD_words" in tq or "ECOMMERCE_words" in tq:
             why += ("; the 10-K's one 'cloud' and one 'e-commerce' are in its directors' biographies: "
                     f"'{tq['CLOUD_words']}' '{tq['ECOMMERCE_words']}' (text only)")
+        if "EV" in keys:      # (WMB 2018-2021) EV and CRYPTO name no pipeline or midstream business, and no Williams 10-K of the range
+            # uses their words (asserted by the generator, 'absent_words'); text only
+            assert "absent_words" in tq, (as_of, "the vintage's reading of the EV and CRYPTO words")
+            why += (f"; EV's fuel retail and CRYPTO's payments, banks and exchanges name no gas pipeline or midstream business, and "
+                    f"{tq['absent_words']} (text only)")
         theme_summary = ("no theme in the registry is live for a gas pipeline, midstream and olefins company on this date (CLOUD and "
                          "OFFSHORE are scoped to IT, ECOMMERCE to retail" + (", STREAMING to TV" if "STREAMING" in keys else "")
-                         + (", ENERGY_TRANSITION to reserves and refining" if "ENERGY_TRANSITION" in keys else "") + ")")
+                         + (", ENERGY_TRANSITION to reserves and refining" if "ENERGY_TRANSITION" in keys else "")
+                         + (", EV to vehicles and fuel retail" if "EV" in keys else "")
+                         + (", CRYPTO to payments, banks and exchanges" if "CRYPTO" in keys else "") + ")")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — {'recurring' if eg.get('label', 'Recurring EPS') == 'Recurring EPS' else 'adjusted'} EPS "
             f"${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
