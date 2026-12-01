@@ -43199,6 +43199,173 @@ Judgement calls that could carry hindsight:
 The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`, "SYK 2018-2021": hypotheses, never inputs (scored after the
 firewall: the call held on 97 of 209 dates; 165 missed the 15%/yr hurdle, but most dates of 2018 and 2021 beat SPY over two years).
 
+
+### SYK 2022-2026: FY2021-FY2025 GAAP, every EPS guide adjusted only, the organic ranges as BASE, two segments, GENAI and GLP1 read on the filings, the last date 2026-11-27
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for SYK, 2022-2026. same rules as before"), SYK's last range;
+the code is the branch `claude/determined-ramanujan-cxdmz3` at 0cad69c8 (its commit "Merge SYK 2018-2021 ... SYK 2008-01-04 to
+2021-12-31 (732 dates)"), as the coordinating session named it; nothing else was merged in. Built in a new session without opening the
+2008-2021 outcomes or findings (`staging/retrospective/SYK/FINDINGS.md`, `SERIES.md`, the `outcome.json` files); the root
+`syk_signal_model.py`, any SYK profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` were not
+opened. Disclosed: the closing paragraph of "SYK 2018-2021" above (one line of its hindsight summary) was on screen while this section's
+predecessor was read; no rule below refers to it. AMGN, TMO and WMB were built by other sessions at the same time; this section touches
+none of them.
+
+```bash
+python3 retro/tools/edgar.py index 310764 <dir>
+python3 retro/tools/edgar.py fetch 310764 <dir> --from 2021-12-01 --to 2026-12-01 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/syk/gen_syk_2226.py --filings <dir> --facts-in <the 2008-2021 sheet>   # -> retro/facts/SYK.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_syk_2226.json             # 532/532
+python3 retro/build_syk.py --weekly 2022-01-01 2026-11-27                   # 256 dates, 2022-01-07 .. 2026-11-27
+for d in staging/retrospective/SYK/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/syk/controls_syk.py --from 2022-01-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27
+python3 retro/generators/syk/sens_syk_2226.py <scratch>
+for c in 2022-01-28 2022-02-11 2023-02-01 2024-01-31 2025-01-29 2025-02-12 2026-01-30 2026-02-11 2026-05-01 2026-10-30 \
+         2026-11-28; do python3 retro/tools/firewall.py $c SYK; done
+```
+
+**A full-data batch.** On 2026-12-01 `www.sec.gov` and `data.sec.gov` served every filing document and the submissions index to
+`edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used). The `retro_tool run`
+step was run in one process over the 256 folders with the index rebuilt once at the end (`retro_tool index`), the same checks and outputs.
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Item 2.02,
+exhibit 99.1: the statements of earnings, the net sales growth overviews and sales growth analyses, the reconciliations of reported to
+adjusted results and the outlook paragraphs) and Items 1, 1A, 5, 6 and 7 of the FY2021-FY2025 10-Ks (Item 8's statements of earnings for
+the diluted shares, the quarterly data note for the dividend); every 10-K was also scanned whole for the live themes' words and
+'cyclical'. Every other 8-K of December 2021 to November 2026 was read by its items and first paragraphs: the Wright Medical merger notice
+(2022-01-03), the Vocera agreement and closing (2022-01-11, 2022-02-23), the supplemental product sales 8-K of 2022-01-14 (its two-segment
+recast of 2019-2021 product sales: display only, no figure the models read), the notes offerings and credit agreements, the annual
+meetings' votes, the officer and director 8-Ks (2022-11-15, 2025-01-28, 2025-12-04, 2026-05-20, 2026-10-06, 2026-11-09), the Inari
+agreement and closing (2025-01-07, 2025-02-19), the cybersecurity incident 8-Ks of 2026-03-11, 2026-03-12, 2026-03-23 and the 8-K/A of
+2026-04-09 (Item 1.05: "The Company believes that the incident has not had, and is not reasonably likely to have, a material impact on
+the Company's 2026 full-year guidance." words, no figure: the Q4 2025 release's ranges stand, then the Q1 2026 release maintains them),
+and the 8-K of 2026-06-26 recasting the FY2025 10-K's Items 7, 8 and 15 for the Ortho Tech reorganization (segments only: no consolidated
+figure changes, so not a vintage, the TMO 2013 reading; the models keep the FY2025 10-K's segment split, display only). None states a
+guided figure but the releases. **Not read:** the 10-Qs (the releases carry every figure the models use), the proxy statements, and the
+webcasts, investor presentations and website updates the releases and the cybersecurity 8-Ks point to (not filed). The sheet is extended
+by a script (`gen_syk_2226.py` loads the 2008-2021 sheet and asserts every earlier fact unchanged; each figure from its labelled row, the
+row text kept; every rate and test sum computed; every quote asserted, 532/532 with `verbatim.py`); the source ids are `SK101`-`SK125`,
+each dated by EDGAR's acceptance time. Decided on 2026-12-01, before any SYK 2022-2026 model was built or any of its outcomes computed:
+
+- **The company and its listing.** Stryker Corporation, NYSE: SYK on every release ("(NYSE:SYK)", asserted; the dateline moves from
+  Kalamazoo to Portage, Michigan); no change of name or listing, and Yahoo's series records no factor after 2004 (asserted on every date),
+  so the close is the close as traded ($263.57 on 2022-01-07, $334.27 on 2026-11-27).
+- **Release timing.** Every earnings 8-K was accepted after the close (16:07-16:25 ET), so each print counts from the next trading day.
+  The FY2021, FY2023, FY2024 and FY2025 10-Ks were accepted during market hours (each its own day: 2022-02-11, 2024-02-14, 2025-02-12,
+  2026-02-11), the FY2022 10-K after the close (dated 2023-02-13). A weekly date falls between each Q4 release and its 10-K, so the Q4
+  print's year extends the history until the 10-K (`fy_actual`, as before).
+- **The history.** Stryker still prints Item 6 (five years of selected financial data) in every 10-K of the range, so each vintage reads
+  it as before (`item6`; the FY2025 10-K drops the repurchase row: no repurchase in 2021-2025, asserted from the earlier 10-Ks' dashes and
+  the FY2025 statements); every earlier year's diluted EPS in each 10-K equals the earlier filings' (asserted: no restatement). The ten
+  fiscal years to the latest one: FY2014 and its excluded note leave with the FY2024 10-K, FY2017's stays (excluded) through the range.
+- **FY2021-FY2025 at GAAP, kept.** The one-off test on each 10-K's Item 7 reconciliation (every listed item but the recurring
+  amortization, summed after tax; the release's own full-year reconciliation gives the same sums, asserted): FY2021 $5.21 ($991 million
+  of listed items against $1,994 million of net earnings), FY2022 $6.17 ($718 million, the $216 million goodwill impairment in, against
+  $2,358 million), FY2023 $8.25 ($398 million against $3,165 million), FY2024 $7.76 ($1,212 million, the $852 million goodwill and other
+  impairments of the spine business in, against $2,993 million) and FY2025 $8.40 ($1,440 million, the $660 million tax matters in,
+  against $3,246 million): neither the AAPL FY2002 test nor its mirror is met, so every year is kept at GAAP. The company's adjusted EPS
+  ($9.09, $9.34, $10.60, $12.19, $13.63) also excludes the amortization of intangible assets, which recurs (the 2014 reading): shown only.
+- **Current-FY EPS.** Every EPS guide of the range is the adjusted measure only, with "We are unable to present a quantitative
+  reconciliation of our expected net earnings per diluted share to expected adjusted net earnings per diluted share" (quoted in the guide
+  line): no field (`eps_guide_amort`, as since Q3 2018), so the last full year's GAAP EPS stands on every date (the rollover rule): FY20's
+  $4.20 on the 3 dates before the Q4 2021 print, then FY21's $5.21, FY22's $6.17 (from 2023-02-02), FY23's $8.25 (from 2024-02-01), FY24's
+  $7.76 (from 2025-01-30) and FY25's $8.40 (from 2026-01-30). The adjusted ranges ($9.60-10.00 for FY2022 to $14.80-14.90 for FY2026; the
+  Q1 2022 "lower end" and Q1 2025 ranges with the Inari dilution and tariffs as stated) are in the guide line only.
+- **Forward revenue growth.** Still no next-quarter guide, so BASE takes the fiscal-year organic range (the MMM organic rule): 2022 6-8%
+  ("towards the high end" keeping it), 8-9%, 8.5-9.0%; 2023 7.0-8.5%, 8.0-9.0%, 9.5-10.5%, 10.0-10.5%; 2024 7.5-9.0%, 8.5-9.5%,
+  9.0-10.0%, 9.5-10.0%; 2025 8.0-9.0%, 8.5-9.5%, 9.5-10.0%, 9.8-10.2%; 2026 8.0-9.5% (maintained after the cybersecurity incident),
+  8.3-9.3%, 6.5-7.0%. The currency effects in numbers (2022 -1.2%, -2% to -3%, -4%; 2023 -0.3%, -0.6%; 2025 -1%) join the segment bridge;
+  words ("modestly unfavorably", "slightly favorable") give no field (`fx_words_quote`). The Q4 2024 release's "Inari is expected to
+  deliver approximately $590 million of sales in the 2025 stub period" is an acquisition's sales outside the organic range: a component,
+  text only (`acq_quote`, `acq_note`, new in `build_syk.py`; the MSFT segment rule).
+- **The prints.** Diluted EPS as reported against the year-ago quarter as each release shows it (no loss quarter in the range, asserted);
+  constant currency from each release's net sales growth overview (Q4 2021's year-ago group, not its 2019 comparison), asserted against
+  the sales growth analysis's company total (from Q2 2026 that table opens with business subtotals; the total is found by its value). One
+  stated reported growth rate differs by 0.1 point from the rate on the printed millions (Q3 2025: 10.3% stated, 10.2% computed); the
+  models use the computed rate, as every earlier print. Vocera (2022-02-23), Inari (2025-02-19) and the spinal implants divestiture (2025)
+  are in the figures as published (no discontinued operations).
+- **Segments, margin, dividends.** Two segments from the Q4 2021 release (MedSurg and Neurotechnology, Orthopaedics and Spine;
+  Orthopaedics from the Q4 2024 release and the FY2024 10-K), so Orthopaedic Implants stays n/r (BASE) and the key-trigger text names the
+  two (`build_syk.py`, from the FY2021 vintage); no margin guide; the quarterly rate each 10-K's quarterly data states as declared in the
+  fourth quarter, times four: $0.695, $0.75, $0.80, $0.84, $0.88 ($2.78 to $3.52 a year); no repurchase in 2021-2025.
+- **Durability: DURABLE, risk 2**: no 10-K of FY2021-FY2025 uses the word cyclical (asserted); each 10-K's COVID-19 risk factor is quoted
+  in the 'why' (a shock, not a cycle). **Themes:** GENAI (2022-11-30) and GLP1 (2023-08-08) join the live themes. Each 10-K was scanned
+  whole for every live theme's words; the words that occur are read in their sentences and quoted with the reading (`theme_quotes`, text
+  only; from this batch each word's occurrences are summarized by the quoted sentences, every occurrence read but not each quoted):
+  'cloud' is the IT risk factor's cloud services Stryker relies on; 'climate' is the human capital section's workplace climate and a risk
+  factor on weather and climate measures affecting Stryker's own operations (no reserves, no refining); the FY2025 10-K's one 'battery'
+  is a Stryker product's (Steri-Shield 8); 'artificial intelligence' and 'generative' are an acquired product's feature (Gauss's Triton,
+  FY2021-FY2022), competitors' possible product features (from FY2023), a cybersecurity risk and Stryker's own use (FY2024-FY2025). GENAI's
+  scope names software, IT services, BPO, professional information, search, education and mobility, no medical device: out of scope. No
+  10-K names GLP-1 drugs, obesity or weight loss (asserted), so GLP1 is not recorded on the company's own words (the PEP GLP1 rule),
+  though its scope names sleep-apnea, diabetes and cardio devices and Inari (from 2025) treats venous thromboembolism; the 'why' says so.
+  The watch list stays empty.
+- **Anachronism list:** "Steri-Shield 8" added (first seen in the FY2025 10-K of 2026-02-11, EDGAR full-text search; the only filing
+  that names it, and only the SYK models from 2026-02-13 print it). Vocera, care.ai, Ortho Tech and VB Spine are printed by no model.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates**, no error and no warning (RICH 243, FAIR 10, CHEAP 3; legacy tier AVOID 243, WATCHLIST
+  13, the same as the offline classification).
+- **Controls** (`controls_syk.py`, unchanged): 76 controls (each print's net sales, each Q4 print's full-year EPS, each vintage's last year, each guide's
+  sales range, currency effect and adjusted EPS range); none changes a model dated before its publication, and all 76 change from the
+  first weekly date on or after it (none inert).
+- **Leak scan:** 13 hits in 75,555 (model, later token) pairs, all the token '17.92' in models of 2022-11-02 to 2023-01-27: their
+  computed FY_REVENUE_B ($17.92 billion) equals a later vintage's pre-tax margin (17.92%) by coincidence, read and cleared; positive
+  control: the latest print's tokens in 256 of 256 models. **Forward references:** 0 in 70 facts; the first draft had 20 (the prints of
+  Q4 2021 to Q3 2024 noted "Orthopaedics from the Q4 2024 release" in their segment note, which the models print), caught by
+  `forward_refs.py` before any outcome and fixed (each print now names only what its own release shows). **Self-text scan:** 0 misses in
+  916 tokens with `--allow SK README.md "Orthopaedic Implants" "The FY" 2014 '$1,195' '$1,162' '$991' '$718' '$398' '$1,212' '$1,440'`
+  (the source ids, the pointer to this file, the earlier segment name, the method's year labels and the computed test sums). A scan of
+  every 2022-2026 model for a calendar year after its own date finds only the FY+2 horizon label (`FY_H`), as in every earlier batch.
+- **Regression:** the 732 SYK models of 2008-2021 rebuild byte-identical with the extended sheet and builder; the shared code is untouched
+  but for `firewall.py`'s SYK plants (the GENAI and GLP1 words and quotes, the acquisition quote) and the anachronism term.
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 11 cutoffs (the Q4 2021 print, the FY2021 10-K, the Q4 2022 to Q4 2025 prints, the FY2024 and FY2025 10-Ks, the Q1 2026 print after
+  the cybersecurity incident, the Q3 2026 print and 2026-11-28: 735 to 988 dates each), 0 files changed and no planted text, the new
+  fields (the GENAI and GLP1 words and quotes, `acq_quote`, `acq_note`) planted among the rest. Every price cache parses after the runs.
+
+Seen in the build (method behaviour, not tuned). The ten-year window holds 2012-2026 days less FY2014's (to the FY2024 10-K) and FY2017's;
+its median rises from 25.5-28.2x in 2022 to 28.7-36.7x in 2023, 34.4-37.0x in 2024, 35.5-39.0x in 2025 and 39.0-40.2x in 2026 (the
+high-multiple 2020-2023 GAAP years entering, the low 2012-2016 years leaving). The price runs from 32x to 64x the last full year's GAAP EPS:
+- **RICH on 243 dates, FAIR on 10, CHEAP on 3**; legacy tier AVOID 243, WATCHLIST 13.
+- **2022 (FY21's $5.21 standing):** 37-64x, the 64th-97th percentile; RICH on all 52.
+- **2023 (FY22's $6.17):** 42-50x, the 65th-89th percentile; RICH on all 52.
+- **2024 (FY23's $8.25):** 39-51x; RICH on all 52.
+- **2025 (FY24's $7.76, its spine impairments in):** 44-52x; RICH on all 52.
+- **2026 (FY25's $8.40, its tax matters in):** 32-47x, the 18th-77th percentile against a 39-40x median; RICH 35, FAIR 10 (2026-05-01 to
+  2026-06-05 but for 2026-05-15 and 2026-05-22, and 2026-09-04 to 2026-10-30 but for the CHEAP dates), CHEAP 3 (2026-09-18 to
+  2026-10-02), with the price lower after the March 2026 cybersecurity incident and the Q1 2026 print (+1.0% in constant currency).
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_syk_2226.py`; no outcome consulted; base RICH 243, FAIR 10, CHEAP 3):
+- **the company's adjusted EPS (amortization excluded) as the history and every adjusted range as the guide** (2013 $4.49 to 2025 $13.63,
+  FY2014 and FY2017 kept): 38 classes (25 RICH to CHEAP, 10 FAIR to CHEAP, 3 RICH to FAIR; 2026-01-30 to 2026-11-20), 81 tiers: the
+  largest call on one consistent basis;
+- **the adjusted ranges as the current-year EPS with the GAAP history kept** (a mixed basis, tested for scale only): 245 classes (134 RICH
+  to FAIR, 101 RICH to CHEAP), 253 tiers: the classes of 2022-2025 rest on reading the adjusted-only guides as no field;
+- **FY2018 excluded as distorted** (its tax benefit): 20 classes (2026-03-13 to 2026-10-30); **a five-year P/E window:** 17 classes
+  (2022-06-17 to 2026-10-30); **every data signal at its BEAR value:** 13 (the FAIR and CHEAP dates to RICH), **at XBULL:** 6;
+  **FY2017 kept at GAAP $2.68:** 6; **BASE on the latest quarter's constant-currency growth throughout:** 5; **the stated currency
+  effects added to BASE:** no class.
+The class is RICH on every date of 2022-2025 under every tested encoding on one basis; the 13 FAIR and CHEAP dates of 2026 move with most
+of them.
+
+Judgement calls that could carry hindsight:
+- the adjusted-only EPS guides given no field, so the last full year's GAAP EPS stands on every date (the amortization reading of 2014,
+  measured above: the batch's largest call);
+- FY2021-FY2025 kept at GAAP by the one-off tests on each 10-K's listed items (FY2024's impairments and FY2025's tax matters under half
+  their years), and FY2017 still excluded, FY2018 still kept (measured above);
+- BASE on the fiscal-year organic ranges, the Inari stub sales outside them as a component, the currency effects in the bridge only;
+- the 2026 cybersecurity 8-Ks read as words (no field), and the 8-K of 2026-06-26 (segments only) as no vintage;
+- GENAI and GLP1 read as out of scope or unrecorded on the 10-Ks' words (GLP1 on the company's own words, though Inari's venous devices
+  sit near its scope), with CLOUD, ENERGY_TRANSITION, EV and CRYPTO as before;
+- the P/E window and the signals as decided in 2008 and 2013 (rule T over 1997-2006);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/SYK/FINDINGS.md`, "SYK 2022-2026": hypotheses, never inputs (scored after the
+firewall: the call held on 67 of the 152 dates with a 2-year horizon; the 2022 dates, all RICH, returned a median +54%, the 2024 dates
+held; outcomes for 2025-2026 are short or empty).
+
 ## WMB (The Williams Companies, Inc.): the fifty-fifth ticker, in staging, 2008-2009
 
 The WMB series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

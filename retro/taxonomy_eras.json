@@ -3111,6 +3111,12 @@
     "note": "acquired by Stryker in 2025 (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): a filing of 2025-01-07; no model of any ticker contains the phrase"
    },
    {
+    "term": "Steri-Shield 8",
+    "first_seen": "2026-02-11",
+    "approx": true,
+    "note": "Stryker's personal protection system (SYK); earliest hit of EDGAR full-text search under CIK 310764 (2001 on): the FY2025 10-K of 2026-02-11, whose EV reading quotes it; only SYK models from 2026-02-13 contain the phrase"
+   },
+   {
     "term": "WPX Energy",
     "first_seen": "2011-05-05",
     "approx": true,
