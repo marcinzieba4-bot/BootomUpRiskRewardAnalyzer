@@ -41787,7 +41787,12 @@ Controls and checks (before any outcome):
   and the after-MTM ranges for 2009-2011 published before a later display range of the same year.
 - **Regression:** `gen_wmb.py` regenerates the 2008-2009 sheet byte for byte; the 105 earlier WMB models rebuild byte-identically with the
   extended sheet and builder; the shared code is untouched (the firewall gains WMB plants, `taxonomy_eras.json` three terms).
-- **Firewall** FIREWALLRESULT
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 20 cutoffs (2010-01-15, every print, vintage and guidance 8-K date of the range, the distribution's 2011-12-01 and 2012-01-03,
+  CLOUD's 2012-10-30 and 2014-01-01: 106 to 314 dates each, 2008-2009 included), 0 files changed and no planted text. The plants add, to
+  the 2008-2009 set, a later adjusted EPS guide with its own row name on every basis, a later distribution with an absurd factor, a
+  later Q4 print whose full year is excluded and which restates the prior year on a planted basis, later B3a and B4 recurring figures,
+  and a planted EPS measure on the print.
 
 Seen in the build (method behaviour, not tuned). RICH 108, CHEAP 58, FAIR 43 of 209 dates; legacy tiers AVOID 106, BUY 50, WATCHLIST 40,
 ACCUMULATE 13. The window holds 2005 on (ex-FY10 on the 53 dates of the B3 and B3a vintages from the Q4 2010 print), a median of 21-31x:
