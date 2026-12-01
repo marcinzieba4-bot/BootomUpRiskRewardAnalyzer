@@ -210,6 +210,12 @@ def five_year(fy):
     g = lambda lab: nums(quote(p, next(l for l in blk if l.startswith(lab))))
     v = {"product": g("Product sales"), "revenues": g("Total revenues"), "net_income": g("Net income"),
          "eps": g("Diluted earnings")}
+    # the listed one-off lines: 'Other charges' / 'Other' and the in-process R&D write-off ('—' is none)
+    oth = next(l for l in blk if re.match(r"Other( charges)?(\(\d+\))* \|", l))
+    ipr = [l for l in blk if l.startswith("Write-off of acquired in-process research and development")]
+    cells = lambda l: [0.0 if c.strip() in ("—", "-") else num(c) for c in l.split("|")[1:]]
+    v["other"] = cells(quote(p, oth))
+    v["ipr"] = cells(quote(p, ipr[0])) if ipr else [0.0] * 5
     assert all(len(x) == 5 for x in v.values()), (fy, v)
     return hdr, v
 
@@ -338,8 +344,9 @@ for fy in sorted(TENK):
     keep = lambda d: {k: v for k, v in d.items() if int(k) > fy - 10}
     eps, rev, shares, eps_src, rev_src, sh_src = map(keep, (eps, rev, shares, eps_src, rev_src, sh_src))
     # one-off tests (the AAPL FY2002 test and its mirror) on the items the summary lists against each year's net income
-    for j, y in enumerate(hdr):
+    for j, y in enumerate(hdr):   # each year's listed charges under half its net income, no listed gain: neither test is met
         assert fv["net_income"][j] > 0 and fv["eps"][j] > 0, (fy, y)
+        assert 0 <= fv["other"][j] + fv["ipr"][j] < 0.5 * fv["net_income"][j], (fy, y, fv["other"][j], fv["ipr"][j])
     grp, us, intl, tot = product_table(fy)
     assert tot[0] == st["product"][0]
     cf = cashflow(fy)

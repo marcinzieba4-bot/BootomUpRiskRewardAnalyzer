@@ -5,7 +5,7 @@ whether the first weekly date on or after it changes (a fact that changes nothin
 2008-2009 batch, with the 2010-2013 fields: a print without a stated growth ex-FX has its reported product sales growth lowered
 instead, a Q4 print's restated prior-year EPS and each dividend rate are changed too.
 
-    python3 retro/generators/amgn/controls_amgn_1013.py
+    python3 retro/generators/amgn/controls_amgn_1013.py [--part K --parts N]    # the K-th of N interleaved shares of the controls
 
 The generic retro/tools/controls.py alters a print's eps_q alone; here each print's product sales growth ex-FX (lc_pct, which
 the builder's raw-figure check does not derive) is lowered by 3 points and its quarter EPS raised by $0.01, each Q4 print's full-year
@@ -32,6 +32,8 @@ ap.add_argument("--from", dest="frm", default="2010-01-01")
 ap.add_argument("--to", default="2013-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2013-12-31")
+ap.add_argument("--part", type=int, default=0)
+ap.add_argument("--parts", type=int, default=1)
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -93,6 +95,7 @@ for i, v in enumerate(facts0["history_vintages"]):
     if inside(v) and v["dividend_annual"]:
         cs.append((f"{v['fy_label']} vintage, its dividend +$0.20 a year", v["published"],
                    lambda f, i=i: f["history_vintages"][i].update(dividend_annual=round(f["history_vintages"][i]["dividend_annual"] + 0.2, 2))))
+cs = cs[a.part::a.parts]
 try:
     base = build_all(facts0)
     bad = live = 0
