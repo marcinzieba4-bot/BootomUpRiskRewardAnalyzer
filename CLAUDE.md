@@ -1358,5 +1358,19 @@ touching either directory.
   of scope on each 10-K's words (`theme_text`, the JPM 2022-2026 reading); no anachronism added; the last date is 2026-11-27; RICH 181,
   CHEAP 54, FAIR 21 of 256 dates (BEAR FY21 to FY22, -36.6%/yr, from the Q4 2022 print); FY2020 kept at GAAP moves 36 classes, the
   signals at BEAR 46; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "WFC 2022-2026").
+  AMGN (Amgen Inc., Nasdaq: AMGN, CIK 318154), the fifty-first ticker, sits in `staging/retrospective/AMGN` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-01): the LLY machinery
+  (`build_amgn.py`, `amgn_engine.py.tmpl`, `retro/generators/amgn/`); prices as traded (Yahoo's 1999 splits precede every window); EPS is
+  GAAP diluted (the company's adjusted EPS also removes stock option expense and the amortization of acquired intangibles, ENBREL's
+  above all, which recur: shown only); 2002 ($(1.21), the Immunex in-process R&D) is a loss and takes the years before it, so the
+  history and the P/E window start with 2003 (the MU, NEM and HON rule); current-FY EPS is the GAAP range's midpoint from each release's
+  reconciliation table; BASE is the fiscal-year total revenue range in dollars read as growth on the last full year (the UNH, LLY and
+  HON rule), and the Q1 2007 release's "Revenue guidance is up for review at this time" withdraws the FY2007 range (`rev_withdrawn`,
+  decided here), so the 3 dates of FY2007 take Q3 2007's product sales growth ex-FX; every earnings 8-K came after the close, dated the
+  next trading day; signals U.S. and international product sales growth, total revenue growth, the gross margin on product sales and
+  the pre-tax margin, rule T over 1997-2006 on the 10-Ks' geographic revenues (a disclosed basis difference); DURABLE, no live theme; no
+  dividend; 21 later Amgen product names join the anachronism list; CHEAP and BUY on all 105 dates, robustness 8 of 8, and no tested
+  encoding moves a class (a ten-year window with 1998-2001 included and the signals at BEAR or XBULL among them); any AMGN profile in
+  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "AMGN").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
