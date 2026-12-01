@@ -2927,6 +2927,42 @@
     "first_seen": "2026-10-22",
     "approx": true,
     "note": "the agreement with Mark Zuckerberg on the Class C stock dividend (META 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 1326801): the 8-K 0001628280-26-066700 with the Q3 2026 release (accepted 2026-10-21 16:03 ET, after the close); no model of any ticker contains the phrase"
+   },
+   {
+    "term": "WPX Energy",
+    "first_seen": "2011-05-05",
+    "approx": true,
+    "note": "the exploration and production business Williams spun off at the end of 2011 (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 10-Q 0000950123-11-045402; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Access Midstream",
+    "first_seen": "2012-12-12",
+    "approx": true,
+    "note": "a later Williams acquisition (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0001193125-12-498770; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Constitution Pipeline",
+    "first_seen": "2012-02-22",
+    "approx": true,
+    "note": "a later Williams pipeline project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0001193125-12-073016; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Ohio Valley Midstream",
+    "first_seen": "2012-08-01",
+    "approx": true,
+    "note": "a later Williams gathering and processing business (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0001193125-12-329201; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Atlantic Sunrise",
+    "first_seen": "2013-10-31",
+    "approx": true,
+    "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0001193125-13-419011; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Northeast Supply Enhancement",
+    "first_seen": "2017-01-09",
+    "approx": true,
+    "note": "a later Transco expansion project (WMB); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 107263 (from 2001): the 8-K 0001193125-17-005707; not read beyond the search result; no model of any ticker contains it"
    }
   ]
  }
