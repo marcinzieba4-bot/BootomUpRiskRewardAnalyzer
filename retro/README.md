@@ -42070,7 +42070,11 @@ Controls and checks (before any outcome):
   found none.
 - **Regression:** the 314 SYK models of 2008-2013 rebuild byte-identical with the extended sheet and builder; the shared code is untouched
   but for `firewall.py`'s SYK plants (the new guide and vintage fields and an excluded year).
-- **Firewall:** (pending)
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at
+  all 11 cutoffs (the Q4 2013 print, the FY2013 10-K, the 8-K of 2015-01-13, the Q4 2014 print with its excluded year, the FY2014 10-K,
+  the Q4 2015 print, the first GAAP-guide print of 2016-07-22, the 8-K of 2017-01-10, the Q4 2016 print, the Q3 2017 print and
+  2018-01-01: 317 to 523 dates each), 0 files changed and no planted text, the new fields (`eps_guide_amort`, `eps_distorted_quote`,
+  `theme_words_absent`, `theme_note`, an excluded year) planted among the rest. Both price caches parse after the runs.
 
 Seen in the build (method behaviour, not tuned). The ten-year window now holds 2004-2017 days on Stryker's adjusted earnings to 2013 and
 GAAP from 2015: its median is 17.5x in 2014 and 16.8x from 2015 (2014's days gone), the EPP floor (the median of the calendar-year lows)
