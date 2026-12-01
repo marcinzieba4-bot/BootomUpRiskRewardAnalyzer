@@ -68,3 +68,42 @@ Hypotheses (for the owner to test across tickers, never to fold back):
 
 One stock, one regime (a mature biotech re-rated by buybacks, dividends from 2011 and new products): it says nothing about stock
 selection on its own.
+
+## AMGN 2014-2017 (209 dates): HINDSIGHT — hypotheses, never inputs
+
+Written after the 2014-2017 build, validation outputs, README section ("AMGN 2014-2017") and firewall result were committed and
+pushed, from `outcome.json` (`retro/generators/amgn/findings_tables_1417.py`). Nothing here may feed a fact sheet, a builder or a rule.
+Horizons run to 2019-12-31, so every date has a full two-year horizon.
+
+| Class | Dates | Median 2-yr total return | Call held (2 yr) | Cleared the 15%/yr hurdle | Beat SPY | Median return to the months 12-24 average price |
+|---|---|---|---|---|---|---|
+| CHEAP | 22 | +35.8% | 17 | 16 | 13 | +26.5% |
+| FAIR | 55 | +25.6% | 32 | 11 | 19 | +16.5% |
+| RICH | 132 | +15.8% | 91 | 23 | 41 | +5.7% |
+| all | 209 | +22.0% | 140 | 50 | 73 | +11.0% |
+
+By year: 2014 +28.9% median (18 of 52 held), 2015 +13.1% (50 of 53), 2016 +25.9% (41 of 52), 2017 +17.3% (31 of 52). By current-year
+anchor: FY2014E +27.6%, FY2015E +14.4%, FY2016E +26.4%, FY2017E +16.9%. Legacy tiers BUY 27, ACCUMULATE 64, WATCHLIST 55, AVOID 63. The
+scenario landing was BASE on 169 dates and BULL on 40, never BEAR. The lowest two-year return was -9.9% (2014-12-05), the highest +51.5%
+(2016-12-02, a CHEAP date after the Q3 2016 print); the median maximum drawdown inside two years was -23.0%.
+
+- **The classes ranked in order:** CHEAP +35.8%, FAIR +25.6%, RICH +15.8% median; return to the months 12-24 average price +26.5%,
+  +16.5%, +5.7%. Only CHEAP cleared the 15%/yr hurdle on most dates (16 of 22).
+- **RICH was right in level more than in sign.** The 132 RICH dates still made +15.8% (only 23 cleared the hurdle, 41 beat SPY); the
+  91 "held" are mostly the 2015 dates (50 of 53 held), bought at 17-20x the GAAP guide against a 15.4-15.7x median, which went sideways
+  for two years while SPY rose. The 41 RICH misses are 26 of 2014 (2014-04-24 to 2014-10-17, RICH on the GAAP guides of the Q1-Q3 2014
+  prints, then +27% to +49% over two years), 13 of 2017 and 2 of 2015.
+- **FAIR** dates returned +13% to +40%; FAIR expects neither clearing nor shortfall, and 11 of 55 cleared the hurdle.
+
+Hypotheses (for the owner to test across tickers, never to fold back):
+1. **On a slow-growing compounder, the own-history median works as a level, not a timer.** With the window's median near 15x and the
+   price oscillating around it, CHEAP/FAIR/RICH sorted the two-year returns in order, but every class made money (Amgen's EPS grew
+   from $6.64 to $10.24 under the GAAP guides); the class says "how much", not "whether".
+2. **GAAP guides with one-off charges make the stock look rich right when the charge lands.** The Q1 and Q2 2014 prints cut the GAAP
+   FY2014E to $6.65-6.95 and $6.38-6.67 (the Q2 2014 restructuring among the charges) while the adjusted guide rose to $8.20-8.40; 26
+   of the 41 RICH misses are those 2014 dates. The adjusted-guide reading moves
+   158 classes (README), mostly toward CHEAP: test whether "GAAP guide minus listed restructuring only" (not the recurring amortization)
+   would have sorted better, as a new method version, never as a patch.
+3. **Read with the 2008-2013 sections** (a series built in separate sessions): the same frozen rules gave CHEAP through 2013 and a mix
+   after the re-rating; the transition happened through the window's median falling as the 2003-2007 years left it, not through any
+   change in the rules.
