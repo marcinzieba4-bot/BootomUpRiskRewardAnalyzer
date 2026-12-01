@@ -43386,7 +43386,10 @@ Controls and checks (before any outcome):
   are inert: the Q2 and Q3 2018 analyst packages' 2019 point, superseded by the Q4 2018 package's range before 2019 became current.
 - **Regression:** the 523 earlier WMB models rebuild byte-identically with the extended sheet and builder; the shared code is untouched
   (the firewall gains WMB plants, `taxonomy_eras.json` four terms).
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): to follow.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 24 cutoffs (2018-01-12, every print and vintage date of the range, EV's 2020-01-01, CRYPTO's 2020-10-21 and 2022-01-01: 524 to
+  732 dates each, 2008-2017 included), 0 files changed and no planted text. The plants add, to the 2008-2017 set, a later vintage's
+  EV and CRYPTO reading ('absent_words'), its statement-years note and its recast note.
 
 Seen in the build (method behaviour, not tuned). CHEAP 161, RICH 43, FAIR 5 of 209 dates; legacy tiers BUY 151, AVOID 43, WATCHLIST
 11, ACCUMULATE 4. The window holds ten years (from 2008-2011), a median of 42-44x in 2018 falling to 35x from 2020 as the 2008-2010
