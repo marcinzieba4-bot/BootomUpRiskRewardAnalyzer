@@ -1,0 +1,65 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "IBM",
+ "as_of": "2023-12-15",
+ "computed": "2026-12-02",
+ "data_source": "Yahoo Finance daily closes + dividends (IBM, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-06-14",
+   "price": 169.21,
+   "dividends": 3.33,
+   "total_return_pct": 6.4,
+   "benchmark_total_return_pct": 16.0,
+   "excess_pct": -9.6,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-12-13",
+   "price": 230.82,
+   "dividends": 6.67,
+   "total_return_pct": 46.4,
+   "benchmark_total_return_pct": 29.8,
+   "excess_pct": 16.6,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-12-15",
+   "price": 308.66,
+   "dividends": 13.38,
+   "total_return_pct": 98.5,
+   "benchmark_total_return_pct": 47.7,
+   "excess_pct": 50.8,
+   "hurdle_pct": 32.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2025-11-12",
+   "price": 314.98
+  },
+  "low": {
+   "date": "2024-01-05",
+   "price": 159.16
+  },
+  "max_drawdown_pct": -20.4,
+  "return_to_avg_price_m12_m24_pct": 62.0
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "AI_EXPOSED",
+   "risk": 3,
+   "why": "IBM: consulting + software + mainframe; consulting is the AI-deflation exposure",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

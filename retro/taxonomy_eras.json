@@ -3344,6 +3344,30 @@
     "note": "IBM's containerized software offerings (IBM 2018-2021); earliest in the 2018-2021 8-Ks, 10-Qs and 10-Ks this batch read (29 filings): the 8-K 0001558370-19-006902 of 2019-08-02 (Item 7.01, the Red Hat investor briefing, during the session); no model of any ticker dated before it contains it"
    },
    {
+    "term": "watsonx",
+    "first_seen": "2023-07-20",
+    "approx": true,
+    "note": "IBM's AI and data platform (IBM 2022-2026); earliest in the 2022-2026 8-Ks, 10-Qs and 10-Ks this batch read (31 filings): the Q2 2023 release's 8-K 0000051143-23-000010, accepted 2023-07-19 16:15 ET (after the close, so dated 2023-07-20); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "z17",
+    "first_seen": "2025-01-31",
+    "approx": true,
+    "note": "IBM's mainframe generation (IBM 2022-2026); earliest in the 2022-2026 filings this batch read (12 filings): the 8-K 0000051143-25-000007 (Item 7.01, the Q4 2024 earnings presentation), accepted 2025-01-30 16:14 ET (dated 2025-01-31); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Anderon",
+    "first_seen": "2026-05-28",
+    "approx": true,
+    "note": "the quantum wafer foundry IBM announced with the U.S. Department of Commerce (IBM 2022-2026); earliest in the filings this batch read (5 filings): the 8-K 0000051143-26-000047 of 2026-05-28 (Item 7.01, before the open); no model of any ticker contains it"
+   },
+   {
+    "term": "Lightwell",
+    "first_seen": "2026-07-14",
+    "approx": true,
+    "note": "IBM's open source vulnerability offering (IBM 2022-2026); earliest in the filings this batch read (4 filings): the preliminary second-quarter letter, 8-K 0000051143-26-000070 of 2026-07-14 (before the open); no model of any ticker contains it"
+   },
+   {
     "term": "Intel Atom",
     "first_seen": "2008-04-16",
     "approx": true,

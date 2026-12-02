@@ -45323,6 +45323,184 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/IBM/FINDINGS.md` ("2018-2021"): hypotheses, never inputs.
 
+### IBM 2022-2026
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for IBM, 2022-2026. same rules as before"); the code is
+the branch `claude/happy-thompson-r1il85` (951d37e8, "Merge IBM 2018-2021"), as the coordinating session named it; nothing else was
+merged in. This is IBM's last range: the weekly dates from 2022-01-01 to 2026-11-27, the last-date rule of the other 2022-2026 batches.
+Built in a new session without opening the 2008-2021 outcomes or findings (`staging/retrospective/IBM/FINDINGS.md`, `SERIES.md`, the
+`outcome.json` files); no IBM profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was opened,
+and nothing of ADBE, INTC or AMD (built beside it) was read. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py fetch 51143 <dir> --from 2022-01-01 --to 2026-11-27 --forms 8-K 10-K 10-K/A 8-K/A 10-Q
+python3 -I retro/generators/ibm/gen_ibm_2226.py --filings <dir> --facts-in <the 2008-2021 sheet>   # -> retro/facts/IBM.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ibm_2226.json                                    # 361/361
+python3 retro/build_ibm.py --weekly 2022-01-01 2026-11-27                                          # 256 dates, 2022-01-07 .. 2026-11-27
+python3 retro/generators/ibm/controls_ibm.py --from 2021-10-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27
+python3 retro/generators/ibm/sens_ibm_2226.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-02 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address).
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Item
+2.02: the highlights' revenue sentence, the comparative financial results with the Software segment row, the full-year expectations;
+for Q4 the twelve-month columns); the earnings presentations and prepared remarks the 8-Ks file (Exhibit 99.3 of the Q4 2021 to Q2 2022
+releases and the next-day Item 7.01 8-Ks of 2022-2025: the expectations slides and their reconciliations of the operating pre-tax margin
+to GAAP); Exhibit 13 (the statement of earnings, the segment revenue table, the segment reconciliation, the statement of cash flows, the
+notes on the one-time items) and Items 1 and 1A (the business, the competitors, the risk factors, the cloud and AI words, and the
+e-commerce, streaming, climate, oil, electric vehicle, crypto, GLP-1 and obesity words) of the FY2021-FY2025 10-Ks; the dividend
+sentences of the Q1 10-Qs of 2022-2024, the 8-K of 2025-04-29 (Item 8.01) and the Q1 2026 release; and the preliminary second-quarter
+letter of 2026-07-14. Every other 8-K of 2022-2026 was read by its items and the sentences that state an EPS, revenue, margin or
+dividend figure (the segment recast 8-Ks of 2022-03-31, 2024-02-26 and 2024-03-18, the category update of 2025-03-12, the Investor Day
+of 2025-02-04 and its announcement, the two pension annuity 8-Ks, the quantum 7.01 of 2026-05-28, debt, officers, bylaws and votes):
+none states a GAAP EPS figure, a revenue range or a GAAP margin change for a year the models use beyond those encoded below. **Not
+read:** the 10-Qs beyond their dividend sentences, the proxy statements, and the presentations of 2026 (none is filed). The source ids
+are `IB108`-`IB148`. Decided on 2026-12-02, before any 2022-2026 model was built or any outcome of the range computed:
+
+- **Every earlier fact unchanged:** the generator appends to the 2008-2021 sheet and asserts every earlier list and source unchanged;
+  the 732 models of 2008-2021 rebuild byte for byte from the extended sheet and builder.
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:10-16:19 ET), so each print counts from the next
+  trading day and its weekly date is the day after; each next-day presentation 8-K (16:10-16:17 ET) counts from that weekly date. Each Q4
+  release's full year extends the history until the 10-K (`fy_actual`), each equal to the 10-K's figure (asserted). The letter of
+  2026-07-14 ("selected preliminary second-quarter 2026 financial results", "our final results could be slightly different") is no
+  print (the WM and ADBE rule) and gives no guide: text only.
+- **Kyndryl as a discontinued operation.** From the Q4 2021 release IBM reports continuing operations without Kyndryl. The release's
+  twelve-month columns restate FY2020 to $4.38, revenue $55,179M and 896.6M diluted shares: a `restatements` record from 2022-01-25
+  (the 2014 Microelectronics encoding) until the FY2021 10-K, whose statement gives 2019-2021 from continuing operations ($8.00, $4.38,
+  $5.21); 2018 and before keep Kyndryl as first reported (a seam as published, which sets the 2018-2019 change at -15.9%). The prices of
+  the days before 2021-11-04 stay as traded, with Kyndryl (the `distributions` record of 2018-2021), against EPS without it for 2019-2020
+  (the SO Mirant reading; 20 classes if the factor is read as a split, below).
+- **Five more vintages,** the FY2021-FY2025 10-Ks (2022-02-23, 2023-03-01, 2024-02-26, 2025-02-26, 2026-02-25), each reserving Item 6,
+  so the three years of each statement of earnings and the earlier years from the latest earlier vintage (asserted equal where they
+  overlap: no restatement after the FY2021 10-K), the ten fiscal years to the latest one. From the FY2023 10-K the financial statements
+  sit later in Exhibit 13 under a run-together heading; rows are read by label all the same.
+- **EPS: GAAP diluted EPS from continuing operations;** the one-off test reads the items each year's filings list as one-time, after
+  tax, against income from continuing operations. **FY2022 ($1.95) is excluded as distorted:** its "one-time, non-cash, pre-tax pension
+  settlement charge of $5.9 billion ($4.4 billion net of tax)", $4.84 a share, exceeds its $1,783M of income from continuing operations
+  (the AAPL FY2002 test), and no filing prints the year without only it (the operating EPS also removes the recurring amortization and
+  retirement-related costs). It leaves the EPS history as the latest year from the Q4 2022 print (`excluded_note` on the print,
+  `eps_excluded` in the vintages, new in `build_ibm.py`) and then stays a gap; its own days leave the P/E window ("10-yr ex-FY22"; the
+  NKE FY2018 and AMGN FY2017 rule). Kept: 2020 ($4.38 with the $1.5 billion structural actions, $1.33 a share), 2021 ($5.21), 2023
+  ($8.15), 2024 ($6.42 with the $3.1 billion of U.S. and non-U.S. pension settlement charges, $2.4 billion net of tax, against $6,015M;
+  the $240M gain on The Weather Company assets on the other side) and 2025 ($11.14 with a tax benefit "primarily driven by the resolution
+  of certain tax audit matters", no amount stated as one-time, near $1.7 billion on the tax rates, under half of $10,571M). **FY2022's
+  exclusion is a large EPS call** (below).
+- **Current-FY EPS: no GAAP EPS figure or bound for any year of 2022-2026 in any filing** (the expectations are revenue growth and free
+  cash flow), so the last full year's EPS stands on every date (the rollover rule): FY22E $5.21, FY23E $5.21 (FY2022 excluded), FY24E
+  $8.15, FY25E $6.42, FY26E $11.14.
+- **Revenue guides (new `guides` kinds).** Words and bounds give no field (`rev_words`: the "mid-single digit" model of 2022-2024 and
+  Q3 2024's "fourth-quarter constant currency revenue growth consistent with the third quarter"; `rev_bound`: 2025's "at least 5 percent"
+  and "more than 5 percent", 2026's "more than 5 percent"; shown in the guide line). Two numeric ranges at constant currency are BASE
+  (`rev_growth`): FY2023 "three percent to five percent" (the Q1-Q3 2023 releases, from 2023-04-20) and FY2026 "in the range of
+  four-to-five percent" (the Q2-Q3 2026 releases, from 2026-07-23); a range once given stands through later words (the ACN words rule).
+  The Q1 2025 release's "second-quarter revenue to be in the range of $16.40 billion to $16.75 billion" is the next-quarter guide
+  (`q_rev_level`), read against Q2 2024's $15,770M from its own release (+4.0% to +6.2%; the NVDA level rule), BASE first until the Q2
+  2025 print. Otherwise BASE is the latest quarter's revenue growth at constant currency as the release states it ("at constant
+  currency" replaces "adjusting for currency"), plus the buyback; the Q2 2026 release states no total growth at constant currency, so
+  its reported growth as the release prints it ("Year/Year | 1%", `cc_basis` "reported") stands in the print (never BASE: the FY2026
+  range is public the same day).
+- **Margin guide (new): the full-year GAAP pre-tax margin change** of the earnings presentations' reconciliation of the operating
+  (non-GAAP) pre-tax margin expectation (the GAAP column first, as the CFO's remarks confirm; the INTC rule that the GAAP column is used
+  where both are given) is method r2's guided step (`margin_step`, stated as the change itself: the SPGI `op_margin_step_bp` and HON
+  reading): FY2022 "~5 pts" (Exhibit 99.3 of the Q4 2021 release), FY2023 "~12 pts" (four presentations, from 2023-01-27), FY2024 "Flat"
+  (0: the "flat is 0" rule) and from 2024-10-25 "~(5 pts)" with the third-quarter pension settlement in, as published (no GAAP figure
+  without it: the LMT 2022-2026 rule). FY2025's ">5 pts" and ">6 pts" are bounds (`margin_bound`, shown only), and no 2026 presentation
+  is filed. **New, decided here:** the step is measured from the pre-tax margin of the year whose EPS stands to the guided level (the
+  latest reported year's margin plus the stated change), so with FY2022 excluded the FY2023 step runs from FY2021's 8.43% to FY2022's
+  1.91% + 12 = 13.91% (+548bp), not from the excluded year (the alternative moves 11 classes). The vintages carry each statement year's
+  pre-tax margin (`pretax_margins`). The quarterly margin and tax-rate expectations are not encoded. **The guided step
+  is the batch's largest call** (95 classes without it, below): on a low base it is a large EPS growth term (BASE +45.5% to +56.0% in
+  2022-2023, -52.2% from 2024-10-25).
+- **Signals and rule T unchanged.** From Q4 2021 the segments are Software, Consulting, Infrastructure and Financing: **the Software
+  signal is read again on the Software segment by its own label** (`SW_RETURNS`, the 2018-2021 Global Services reading; each print
+  against its year-ago column as the release recasts it), and Global Services is n/r (no Global Technology Services or Global Business
+  Services row: `GS_ENDS`); 1 class if Software stays n/r.
+- **Dividends:** $1.65 (the Q1 2022 10-Q, 2022-04-27), $1.66 (2023-04-26), $1.67 (2024-04-30), $1.68 (the 8-K of 2025-04-29) and $1.69
+  (the Q1 2026 release, 2026-04-23) a quarter, each from the first filing that states it. No common stock was repurchased in 2021-2025
+  (the statements of cash flows: repurchases for tax withholdings only), so the buyback term is the share count's growth.
+- **No split or distribution after Kyndryl:** Yahoo's series records no factor after 2021-11-04 to 2026-12-02 (asserted by the
+  builder), so prices stay as traded. HashiCorp, StreamSets and webMethods, Confluent and the divestitures (the healthcare data
+  assets, The Weather Company assets, QRadar SaaS) are in the figures as published.
+- **Durability: DURABLE** (label only): no 10-K of FY2021-FY2025 calls a business cyclical (asserted).
+- **OFFSHORE and CLOUD stay company-acknowledged** on every date: each 10-K names "India-based service providers" among Consulting's
+  competitors (IBM's own advantages quoted from the same section), keeps "Additionally, emerging business and delivery models may
+  unfavorably impact demand and profitability for our other products or services", names Amazon among the Software segment's principal
+  competitors and says cloud service providers "compete with traditional providers" for server and storage systems (FY2021: "as-a-Service
+  providers, such as Amazon, Google and Microsoft"); the cloud reason names the role (`competitor_role`, text only).
+- **GENAI (live 2022-11-30) is in scope and joins the watch list, not company-acknowledged** (text only, the 2012 CLOUD encoding): its
+  registered scope names software seats and IT services, which IBM sells, but no FY2021-FY2025 10-K names AI as a substitute that
+  reduces demand for IBM's offerings: AI is IBM's own strategy ("IBM has moved into areas, including those that incorporate or utilize
+  hybrid cloud, AI (including generative AI), quantum ...") and, from the FY2024 10-K, a risk to its standing as "an AI leader"; no word
+  "replaced" (asserted). No dated evidence of the market pricing AI substitution for IBM is used. The theme signal and factors stay with
+  OFFSHORE, so no class depends on it.
+- **ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO and GLP1 (live 2023-08-08) are read as out of scope** on each 10-K's own words
+  (`theme_words`, text only): no FY2021-FY2025 10-K uses e-commerce, streaming, fossil, oil and gas, greenhouse, electric vehicle,
+  digital currency, cryptocurrency, GLP-1 or obesity (asserted); the climate risk factor is a cost to IBM's own operations ("We do not
+  expect climate change ... to have a disproportionate effect on the company"), and the one "crypto" is "crypto mining" as a means of
+  attack.
+- **Anachronism list:** "watsonx" (2023-07-20), "z17" (2025-01-31), "Anderon" (2026-05-28) and "Lightwell" (2026-07-14) are added, each
+  dated by the first filing of this batch that names it; no model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates**, with no warning.
+- **Controls** (`controls_ibm.py`, in memory; it gains the guides, each quote marked and each number moved, and the excluded year's
+  note): each print's revenues +10% (a Q4 print's full-year EPS +0.01), each vintage's last-year EPS and revenue, the FY2020
+  restatement's EPS, each guide and each dividend $0.99 a quarter: 65 controls, none changes a model dated before its publication, and
+  all 65 change the first weekly date on or after it.
+- **Leak scan:** 0 hits in 123,213 (model, later token) pairs; positive control: the latest print's tokens in 256 of 256 models. **Forward references:** 0 in 105 facts. **Self-text scan:** 17 tokens of 1,175, all benign: "An IT" (the
+  kind text), "TV" and "GLP" (the out-of-scope wording), "April" (the next-print label) and "Global Services" (the n/r wording).
+- **Regression:** the 732 models of 2008-2021 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
+  firewall tool gains IBM plants: a later vintage's GENAI and GLP1 readings and pre-tax margins, and later revenue ranges, words, bounds,
+  margin steps and bounds for each year and next-quarter ranges for each quarter).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome):
+  it passes at all 45 cutoffs (2022-01-01, every print, vintage, presentation, dividend and restatement date of the range, the live
+  dates of GENAI and GLP1, and 2026-11-28: 732 to 988 dates each), 0 files changed and no planted text.
+
+Seen in the build (method behaviour, not tuned). The window holds ten years of IBM's own P/E (median 13.3x in January 2022, rising to
+23.3x by 2026 as the 2016-2021 lows leave it and the window's days before 2021-11-04 carry Kyndryl):
+- **RICH 145, FAIR 98, CHEAP 13 of 256 dates;** legacy tiers AVOID 140, ACCUMULATE 56, BUY 40, WATCHLIST 20.
+- **FY21E $6.13** (FY20's, the 3 dates before the Q4 2021 print): 21-22x against 13.3x: RICH.
+- **FY22E $5.21** (52 dates) and **FY23E $5.21** (52, FY2022 excluded): 23-33x against 13-17x, but BASE +45.5% to +56.0% on the guided
+  margin steps: FAIR 82, CHEAP 13, RICH 9 (September and November-December 2023).
+- **FY24E $8.15** (53 dates): 20-29x against 17-18x: RICH on all (BASE +4% to +5%, then -52% on the "~(5 pts)" step).
+- **FY25E $6.42** (52 dates, with the 2024 pension settlements): 35-48x against 18-24x: RICH on all.
+- **FY26E $11.14** (44 dates): 19-28x against 23x: RICH 28, FAIR 16.
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_ibm_2226.py`; no outcome consulted):
+- **no guided margin step** (the presentations' GAAP margin changes unused): **95 classes** (FAIR to RICH 82, CHEAP to RICH 10, CHEAP to
+  FAIR 3), 2022-01-26 to 2024-01-19: **the batch's largest call**;
+- **a five-year P/E window:** 93 classes (FAIR to CHEAP 82, RICH to CHEAP 9, RICH to FAIR 2), 2022-01-26 to 2026-04-17;
+- **FY2022 kept at GAAP $1.95:** 51 classes (FAIR to RICH 39, RICH to FAIR 8, CHEAP to RICH 4), 2023-01-27 to 2026-10-16; **FY2022 at
+  $6.79 without the settlement** (no filing prints it): 50 classes (FAIR to CHEAP 39, RICH to CHEAP 9, FAIR to RICH 2);
+- **the Kyndryl factor read as a split:** 20 classes (FAIR to RICH 14, CHEAP to FAIR 6);
+- **no revenue range read** (BASE the latest quarter): 13 classes (FAIR to RICH 12, CHEAP to FAIR 1);
+- **the FY2023 step from the excluded year's margin:** 11 classes (RICH to FAIR 9, FAIR to CHEAP 2), 2023-09-01 to 2024-01-19;
+- **Software n/r from Q4 2021:** 1 class;
+- **FY2024's "~(5 pts)" unused (the "Flat" stands):** none;
+- **every signal at its BEAR value:** 111 classes (FAIR to RICH 98, CHEAP to RICH 13); **at its XBULL value:** 6.
+The classes rest on the guided margin steps (2022-2023), the ten-year window and FY2022's exclusion; the signals sit at their BASE floor
+or above on most dates, so BEAR values move most FAIR dates.
+
+Judgement calls that could carry hindsight:
+- the presentations' full-year GAAP pre-tax margin change read as method r2's guided step (95 classes unused), stated as the change
+  itself, the Q3 2024 "~(5 pts)" with the pension settlement in as published, and the step measured from the margin of the year whose EPS
+  stands (new, 11 classes from the excluded year);
+- FY2022 excluded as distorted by its pension settlement (51 classes kept at GAAP, 50 at a derived $6.79), the other years kept, the
+  2025 tax benefit read under the mirror test without a stated amount;
+- the ten-year window (93 classes on a five-year one);
+- the Kyndryl seam: 2019-2021 from continuing operations, 2018 and before with Kyndryl, and prices before 2021-11-04 as traded (20 classes
+  as a split);
+- the FY2023 and FY2026 ranges and the Q2 2025 range as BASE, words and bounds as no field (13 classes);
+- the Software signal read again on the new Software segment (1 class), Global Services n/r;
+- GENAI in scope but not company-acknowledged, OFFSHORE and CLOUD kept acknowledged, and the other live themes read as out of scope, by a
+  builder who knows what followed (label and text only);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/IBM/FINDINGS.md` ("2022-2026"): hypotheses, never inputs.
+
 ## INTC (Intel Corporation): the fifty-eighth ticker, in staging, 2008-2009
 
 The INTC series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

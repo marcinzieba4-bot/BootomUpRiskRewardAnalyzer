@@ -1,0 +1,243 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "IBM",
+ "company": "International Business Machines Corporation",
+ "as_of": "2022-11-04",
+ "price_date": "2022-11-04",
+ "price": 136.96,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); IT services, software and systems signals with IBM's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Our hybrid cloud platform and AI technology support clients’ digital transformations and helps them reimagine critical workflows, at scale, and modernize applications to increase agility, drive innovation and create operational efficiencies.' 'Downturn in Economic Environment and Client Spending Budgets Could Impact the Company’s Business: If overall demand for IBM’s products and solutions decreases, whether due to general economic conditions, including those associated with the COVID-19 pandemic, or a shift in client buying patterns, the company’s revenue and profit could be impacted.' (the FY2021 10-K); no 10-K of FY2009-FY2021 calls a business cyclical, so the kind is DURABLE (label only; the HON and UPS rule); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; ECOMMERCE read as out of scope for IBM: the FY2021 10-K never uses the word e-commerce, and IBM sells no goods through physical retail, malls, grocery or distribution; STREAMING read as out of scope for IBM: the FY2021 10-K never uses the word streaming, and IBM owns no linear TV network or pay-TV bundle; ENERGY_TRANSITION read as out of scope for IBM: the FY2021 10-K names no greenhouse gas limit, fossil fuel or oil and gas; its climate risk factor is a cost to IBM's own operations: 'We do not expect climate change or compliance with environmental laws and regulations focused on climate change to have a disproportionate effect on the company or its financial position, results of operations and competitive position.'; IBM holds no oil, gas or coal reserves and no refining; EV read as out of scope for IBM: the FY2021 10-K never names electric vehicles, and IBM makes no ICE powertrains or auto parts and sells no fuel; CRYPTO read as out of scope for IBM: the FY2021 10-K names no digital currency or cryptocurrency (its one 'crypto' is a means of attack on IBM's systems: 'the loss of access to critical data or systems through ransomware, crypto mining, destructive attacks or other means'); IBM runs no payments network, bank, exchange or remittance business",
+  "theme_watch": [
+   {
+    "theme": "OFFSHORE",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: IBM's own FY2021 10-K names Indian service providers among its services competitors: 'We compete with broad-based competitors including: Accenture, Capgemini, India-based service providers, management consulting firms, the consulting practices of public accounting firms, and many companies that primarily focus on local markets or niche service areas.' IBM runs its own global delivery ('We differentiate from other providers, as our breadth and depth of expertise enables us to take different technologies and bring them together to solve the most pressing business issues of our clients.'). Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for IBM specifically."
+   },
+   {
+    "theme": "CLOUD",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live from 2012-10-30 and scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which covers IBM's servers, storage, software and outsourcing. IBM's own FY2021 10-K says 'Additionally, emerging business and delivery models may unfavorably impact demand and profitability for our other products or services.' and names Amazon among its Software segment competitors: 'The principal competitors in this segment include Alphabet Inc. (Google), Amazon.com, Inc. (Amazon), BMC, Broadcom, Cisco Systems, Inc. (Cisco), Informatica, Microsoft Corporation (Microsoft), Oracle Corporation (Oracle), Palo Alto Networks, Salesforce, SAP, Splunk and VMware.' 'Further, as-a-Service providers, such as Amazon, Google and Microsoft are leveraging innovation in technology and service delivery to compete with traditional providers and to offer new routes to market for server and storage systems.' At the same time it sells cloud itself: 'Our hybrid cloud platform and AI technology support clients’ digital transformations and helps them reimagine critical workflows, at scale, and modernize applications to increase agility, drive innovation and create operational efficiencies.' Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market pricing cloud substitution for IBM specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Our hybrid cloud platform and AI technology support clients’ digital transformations and helps them reimagine critical workflows, at scale, and modernize applications to increase agility, drive innovation and create operational efficiencies.' 'Downturn in Economic Environment and Client Spending Budgets Could Impact the Company’s Business: If overall demand for IBM’s products and solutions decreases, whether due to general economic conditions, including those associated with the COVID-19 pandemic, or a shift in client buying patterns, the company’s revenue and profit could be impacted.' (the FY2021 10-K); no 10-K of FY2009-FY2021 calls a business cyclical, so the kind is DURABLE (label only; the HON and UPS rule); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; ECOMMERCE read as out of scope for IBM: the FY2021 10-K never uses the word e-commerce, and IBM sells no goods through physical retail, malls, grocery or distribution; STREAMING read as out of scope for IBM: the FY2021 10-K never uses the word streaming, and IBM owns no linear TV network or pay-TV bundle; ENERGY_TRANSITION read as out of scope for IBM: the FY2021 10-K names no greenhouse gas limit, fossil fuel or oil and gas; its climate risk factor is a cost to IBM's own operations: 'We do not expect climate change or compliance with environmental laws and regulations focused on climate change to have a disproportionate effect on the company or its financial position, results of operations and competitive position.'; IBM holds no oil, gas or coal reserves and no refining; EV read as out of scope for IBM: the FY2021 10-K never names electric vehicles, and IBM makes no ICE powertrains or auto parts and sells no fuel; CRYPTO read as out of scope for IBM: the FY2021 10-K names no digital currency or cryptocurrency (its one 'crypto' is a means of attack on IBM's systems: 'the loss of access to critical data or systems through ransomware, crypto mining, destructive attacks or other means'); IBM runs no payments network, bank, exchange or remittance business. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.69x; +119% to EPP floor; model-vs-market gap +0.66; conservative 2yr +52%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.69,
+  "ratio_b_fmt": "0.69x",
+  "epp": 62.52,
+  "epp_gap_pct": 119.1,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.65,
+  "sca": 0.1,
+  "adj_composite": 2.55,
+  "market_composite": 1.89,
+  "adj_gap": 0.66,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 52.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.28,
+    "pe": 11.5,
+    "price": 15,
+    "desc": "EPS -50.4%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 12.51,
+    "pe": 16.2,
+    "price": 203,
+    "desc": "EPS +55.0%/yr (Q3 revenue @CC + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 12.51,
+    "pe": 25.1,
+    "price": 314,
+    "desc": "EPS +55.0%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 12.51,
+    "pe": 27.7,
+    "price": 347,
+    "desc": "EPS +55.0%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 119.1,
+   "adj_gap": 0.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.58,
+   "epp_gap_pct": 119.1,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.86,
+   "epp_gap_pct": 119.1,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 52.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.66,
+   "epp_gap_pct": 119.1,
+   "adj_gap": 0.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.73,
+   "epp_gap_pct": 119.1,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 119.1,
+   "adj_gap": 0.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 75.3,
+   "adj_gap": 0.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 119.1,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 52.4,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "IBM (retrospective, 2022-11-04) ◉ BUY — Ratio B 0.69x (89.0% downside to Bear $15 / +129.3% upside to Bull $314) | Adj composite 2.55 vs market 1.89: gap +0.66 [UNDERVALUED] | +119% above the EPP floor $63 (12x FY22E $5.21) | Conservative 2-yr case: +52.4% total (+26.2%/yr) | At 26.3x FY22E the 15% hurdle price $181 sits at or below the BASE case; Global Services revenue n/r and Software revenue +7.5% in Q3 2022, forward revenues +15% (no FY22 revenue guide in numbers, Q3 2022 revenue growth at constant currency); offshore competition is live and company-acknowledged; no dated evidence ties the multiple to it; cloud is live and on the watch list, company-acknowledged, with no dated evidence.",
+ "sources": [
+  {
+   "id": "IB108",
+   "published": "2022-02-23",
+   "filed": "accepted 2022-02-22 16:07 ET, after the close: counts from 2022-02-23",
+   "title": "IBM FY2021 10-K (Exhibit 13, the annual report; Items 1 and 1A)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837022001584/0001558370-22-001584.txt",
+   "supports": "history vintage: the statement of earnings (three years; Item 6 reserved), the segment revenue table, the statement of cash flows, the one-time items; the 'why', the competitors, the cloud words and the live themes' words"
+  },
+  {
+   "id": "IB113",
+   "published": "2022-01-25",
+   "filed": "accepted 2022-01-24 16:12 ET, after the close: counts from 2022-01-25",
+   "title": "IBM Q4 2021 results (8-K Item 2.02, the release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837022000384/0001558370-22-000384.txt",
+   "supports": "Q4 2021: revenue (and its growth at constant currency), Software segment revenue, gross profit, income from continuing operations before income taxes, diluted EPS from continuing operations and shares, the full year; the full-year expectations"
+  },
+  {
+   "id": "IB114",
+   "published": "2022-04-20",
+   "filed": "accepted 2022-04-19 16:13 ET, after the close: counts from 2022-04-20",
+   "title": "IBM Q1 2022 results (8-K Item 2.02, the release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837022005584/0001558370-22-005584.txt",
+   "supports": "Q1 2022: revenue (and its growth at constant currency), Software segment revenue, gross profit, income from continuing operations before income taxes, diluted EPS from continuing operations and shares; the full-year expectations"
+  },
+  {
+   "id": "IB115",
+   "published": "2022-07-19",
+   "filed": "accepted 2022-07-18 16:15 ET, after the close: counts from 2022-07-19",
+   "title": "IBM Q2 2022 results (8-K Item 2.02, the release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837022010793/0001558370-22-010793.txt",
+   "supports": "Q2 2022: revenue (and its growth at constant currency), Software segment revenue, gross profit, income from continuing operations before income taxes, diluted EPS from continuing operations and shares; the full-year expectations"
+  },
+  {
+   "id": "IB116",
+   "published": "2022-10-20",
+   "filed": "accepted 2022-10-19 16:15 ET, after the close: counts from 2022-10-20",
+   "title": "IBM Q3 2022 results (8-K Item 2.02, the release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837022015079/0001558370-22-015079.txt",
+   "supports": "Q3 2022: revenue (and its growth at constant currency), Software segment revenue, gross profit, income from continuing operations before income taxes, diluted EPS from continuing operations and shares; the full-year expectations"
+  },
+  {
+   "id": "IB145",
+   "published": "2022-04-27",
+   "filed": "accepted 2022-04-26 16:19 ET, after the close: counts from 2022-04-27",
+   "title": "IBM Q1 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000155837022005983/0001558370-22-005983.txt",
+   "supports": "the quarterly dividend rate"
+  },
+  {
+   "id": "IB13",
+   "published": "2007-07-19",
+   "filed": "accepted 2007-07-18 16:20 ET, after the close: counts from 2007-07-19",
+   "title": "IBM Q2 2007 results (8-K Item 2.02, Attachment I)",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465907054637/0001104659-07-054637.txt",
+   "supports": "Q2 2007: revenue (and its growth adjusting for currency), Global Technology Services, Global Business Services and Software revenues, gross profit, income from continuing operations before income taxes, diluted EPS and shares"
+  },
+  {
+   "id": "IB106",
+   "published": "2021-10-12",
+   "filed": "accepted 2021-10-12 08:37 ET, before the open",
+   "title": "IBM 8-K (Item 8.01): the board's approval of the Kyndryl separation, its record and distribution dates",
+   "url": "https://www.sec.gov/Archives/edgar/data/51143/000110465921125064/0001104659-21-125064.txt",
+   "supports": "the Kyndryl distribution: one Kyndryl share for every five IBM shares, record date 2021-10-25"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-11-04",
+   "title": "Yahoo Finance daily prices, International Business Machines Corporation common stock (NYSE: IBM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/IBM/history",
+   "supports": "close $136.96 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2012-11-05 (on today's share basis, after the 1999 two-for-one split, as every per-share fact is); the days before 2021-11-04 as traded, with Kyndryl (the spin-off is a distribution, not a split)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

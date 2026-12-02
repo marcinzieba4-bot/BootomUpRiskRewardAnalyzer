@@ -736,3 +736,259 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $127.40 | IBM Q3 2021 results | 1.65 | -1.62 | 69.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.7% | +32.8pp | +8.6% | ✗ |
 | 2021-12-23 | $130.63 | IBM Q3 2021 results | 1.65 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.2% | +30.8pp | +6.2% | ✗ |
 | 2021-12-31 | $133.66 | IBM Q3 2021 results | 1.65 | -1.69 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.3% | +29.5pp | +4.1% | ✗ |
+| 2022-01-07 | $134.83 | IBM Q3 2021 results | 1.65 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.8% | +24.7pp | +3.4% | ✗ |
+| 2022-01-14 | $134.21 | IBM Q3 2021 results | 1.65 | -1.70 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.4% | +28.0pp | +4.1% | ✗ |
+| 2022-01-21 | $129.35 | IBM Q3 2021 results | 1.65 | -1.64 | 172.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.8% | +29.7pp | +8.4% | ✗ |
+| 2022-01-26 | $134.26 | IBM Q4 2021 results | 2.50 | +0.19 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +49.4% | +34.0pp | +5.0% | ✗ |
+| 2022-02-04 | $137.15 | IBM Q4 2021 results | 2.50 | +0.17 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +45.1% | +32.0pp | +3.5% | ✗ |
+| 2022-02-11 | $132.69 | IBM Q4 2021 results | 2.50 | +0.22 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +50.4% | +33.7pp | +7.8% | ✗ |
+| 2022-02-18 | $124.35 | IBM Q4 2021 results | 2.50 | +0.35 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.5% | +43.5pp | +15.8% | ✗ |
+| 2022-02-25 | $124.18 | IBM Q4 2021 results | 2.50 | +0.51 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +60.2% | +41.2pp | +16.6% | ✓ |
+| 2022-03-04 | $126.62 | IBM Q4 2021 results | 2.50 | +0.37 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +62.9% | +41.4pp | +15.4% | ✗ |
+| 2022-03-11 | $123.96 | IBM Q4 2021 results | 2.50 | +0.53 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +65.4% | +40.6pp | +18.9% | ✓ |
+| 2022-03-18 | $128.76 | IBM Q4 2021 results | 2.50 | +0.36 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +59.2% | +40.8pp | +15.6% | ✗ |
+| 2022-03-25 | $131.35 | IBM Q4 2021 results | 2.50 | +0.32 | 0.77x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +53.8% | +36.1pp | +14.3% | ✗ |
+| 2022-04-01 | $130.15 | IBM Q4 2021 results | 2.50 | +0.36 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.0% | +37.8pp | +16.2% | ✗ |
+| 2022-04-08 | $127.73 | IBM Q4 2021 results | 2.50 | +0.41 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +59.0% | +40.1pp | +19.2% | ✗ |
+| 2022-04-14 | $126.56 | IBM Q4 2021 results | 2.50 | +0.43 | 0.71x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +54.5% | +34.8pp | +21.1% | ✗ |
+| 2022-04-21 | $139.85 | IBM Q1 2022 results | 2.70 | +0.49 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +39.3% | +23.3pp | +10.4% | ✗ |
+| 2022-04-29 | $132.21 | IBM Q1 2022 results | 2.70 | +0.60 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +36.7% | +9.7pp | +17.6% | ✓ |
+| 2022-05-06 | $137.67 | IBM Q1 2022 results | 2.70 | +0.53 | 0.79x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.1% | +3.3pp | +13.5% | ✓ |
+| 2022-05-13 | $133.60 | IBM Q1 2022 results | 2.70 | +0.58 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.3% | +2.4pp | +17.7% | ✓ |
+| 2022-05-20 | $128.48 | IBM Q1 2022 results | 2.70 | +0.70 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +42.6% | +3.1pp | +23.0% | ✓ |
+| 2022-05-27 | $139.27 | IBM Q1 2022 results | 2.70 | +0.52 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.2% | +1.6pp | +14.1% | ✓ |
+| 2022-06-03 | $141.18 | IBM Q1 2022 results | 2.70 | +0.50 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +26.5% | -5.3pp | +13.0% | ✓ |
+| 2022-06-10 | $136.19 | IBM Q1 2022 results | 2.70 | +0.56 | 0.76x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +34.8% | -6.0pp | +17.6% | ✓ |
+| 2022-06-17 | $135.02 | IBM Q1 2022 results | 2.70 | +0.58 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.4% | -17.4pp | +19.1% | ✗ |
+| 2022-06-24 | $142.06 | IBM Q1 2022 results | 2.70 | +0.49 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.5% | -10.0pp | +13.7% | ✓ |
+| 2022-07-01 | $141.12 | IBM Q1 2022 results | 2.70 | +0.50 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.5% | -13.1pp | +15.0% | ✓ |
+| 2022-07-08 | $140.47 | IBM Q1 2022 results | 2.70 | +0.51 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.9% | -10.4pp | +16.0% | ✓ |
+| 2022-07-15 | $139.92 | IBM Q1 2022 results | 2.70 | +0.52 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.2% | -9.1pp | +17.1% | ✓ |
+| 2022-07-20 | $129.18 | IBM Q2 2022 results | 2.50 | +0.57 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +52.1% | +9.7pp | +27.5% | ✓ |
+| 2022-07-29 | $130.79 | IBM Q2 2022 results | 2.50 | +0.55 | 0.62x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.6% | +21.1pp | +26.8% | ✗ |
+| 2022-08-05 | $132.48 | IBM Q2 2022 results | 2.50 | +0.54 | 0.64x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +48.4% | +20.0pp | +25.8% | ✗ |
+| 2022-08-12 | $134.01 | IBM Q2 2022 results | 2.50 | +0.51 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +51.3% | +23.3pp | +25.1% | ✗ |
+| 2022-08-19 | $138.37 | IBM Q2 2022 results | 2.50 | +0.46 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +50.3% | +14.6pp | +21.9% | ✓ |
+| 2022-08-26 | $130.38 | IBM Q2 2022 results | 2.50 | +0.57 | 0.62x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +62.0% | +20.4pp | +30.2% | ✗ |
+| 2022-09-02 | $127.79 | IBM Q2 2022 results | 2.50 | +0.62 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +68.6% | +21.5pp | +33.5% | ✗ |
+| 2022-09-09 | $129.19 | IBM Q2 2022 results | 2.50 | +0.60 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +67.8% | +30.2pp | +32.9% | ✗ |
+| 2022-09-16 | $127.27 | IBM Q2 2022 results | 2.50 | +0.63 | 0.59x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +81.1% | +32.0pp | +35.9% | ✗ |
+| 2022-09-23 | $122.71 | IBM Q2 2022 results | 2.50 | +0.79 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +90.5% | +32.0pp | +42.0% | ✓ |
+| 2022-09-30 | $118.81 | IBM Q2 2022 results | 2.50 | +0.84 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +97.3% | +32.8pp | +48.0% | ✓ |
+| 2022-10-07 | $118.82 | IBM Q2 2022 results | 2.50 | +0.84 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +102.3% | +42.1pp | +49.4% | ✓ |
+| 2022-10-14 | $120.04 | IBM Q2 2022 results | 2.50 | +0.84 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +107.0% | +39.9pp | +49.4% | ✓ |
+| 2022-10-21 | $129.90 | IBM Q3 2022 results | 2.65 | +0.74 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +88.6% | +29.1pp | +39.5% | ✗ |
+| 2022-10-28 | $138.51 | IBM Q3 2022 results | 2.65 | +0.64 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +63.3% | +10.5pp | +32.0% | ✓ |
+| 2022-11-04 | $136.96 | IBM Q3 2022 results | 2.65 | +0.66 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +60.3% | +5.3pp | +34.4% | ✓ |
+| 2022-11-11 | $143.17 | IBM Q3 2022 results | 2.65 | +0.59 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +57.3% | +3.7pp | +29.5% | ✓ |
+| 2022-11-18 | $147.64 | IBM Q3 2022 results | 2.65 | +0.55 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +50.0% | -2.0pp | +26.3% | ✓ |
+| 2022-11-25 | $148.37 | IBM Q3 2022 results | 2.65 | +0.53 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.4% | +9.5pp | +26.5% | ✓ |
+| 2022-12-02 | $148.67 | IBM Q3 2022 results | 2.65 | +0.54 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +61.9% | +10.2pp | +27.0% | ✓ |
+| 2022-12-09 | $147.05 | IBM Q3 2022 results | 2.65 | +0.56 | 0.79x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +65.5% | +8.3pp | +29.4% | ✓ |
+| 2022-12-16 | $140.16 | IBM Q3 2022 results | 2.65 | +0.64 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +73.1% | +11.7pp | +36.7% | ✓ |
+| 2022-12-23 | $141.65 | IBM Q3 2022 results | 2.65 | +0.63 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +66.1% | +7.2pp | +36.2% | ✓ |
+| 2022-12-30 | $140.89 | IBM Q3 2022 results | 2.65 | +0.65 | 0.71x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +65.8% | +8.4pp | +37.6% | ✓ |
+| 2023-01-06 | $143.70 | IBM Q3 2022 results | 2.65 | +0.72 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +64.2% | +7.3pp | +35.6% | ✓ |
+| 2023-01-13 | $145.89 | IBM Q3 2022 results | 2.65 | +0.59 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +58.1% | +8.8pp | +34.3% | ✓ |
+| 2023-01-20 | $141.20 | IBM Q3 2022 results | 2.65 | +0.75 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +68.6% | +14.2pp | +39.3% | ✓ |
+| 2023-01-27 | $134.39 | IBM Q4 2022 results | 2.45 | +0.27 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +76.7% | +25.6pp | +47.1% | ✗ |
+| 2023-02-03 | $136.94 | IBM Q4 2022 results | 2.45 | +0.23 | 0.84x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +100.1% | +51.8pp | +45.2% | ✗ |
+| 2023-02-10 | $135.60 | IBM Q4 2022 results | 2.45 | +0.25 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +93.7% | +42.1pp | +47.7% | ✗ |
+| 2023-02-17 | $135.02 | IBM Q4 2022 results | 2.45 | +0.27 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +103.4% | +50.3pp | +49.2% | ✗ |
+| 2023-02-24 | $130.57 | IBM Q4 2022 results | 2.45 | +0.35 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +110.8% | +56.6pp | +55.5% | ✗ |
+| 2023-03-03 | $129.64 | IBM Q4 2022 results | 2.45 | +0.38 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +103.3% | +55.4pp | +57.7% | ✗ |
+| 2023-03-10 | $125.45 | IBM Q4 2022 results | 2.45 | +0.45 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +115.4% | +66.6pp | +63.9% | ✗ |
+| 2023-03-17 | $123.69 | IBM Q4 2022 results | 2.45 | +0.58 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +115.3% | +66.7pp | +67.1% | ✓ |
+| 2023-03-24 | $125.29 | IBM Q4 2022 results | 2.45 | +0.46 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +108.9% | +60.4pp | +65.8% | ✗ |
+| 2023-03-31 | $131.09 | IBM Q4 2022 results | 2.45 | +0.36 | 0.76x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +96.3% | +57.2pp | +59.2% | ✗ |
+| 2023-04-06 | $130.50 | IBM Q4 2022 results | 2.45 | +0.38 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +84.5% | +57.6pp | +60.8% | ✗ |
+| 2023-04-14 | $128.14 | IBM Q4 2022 results | 2.45 | +0.42 | 0.73x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +97.0% | +62.9pp | +64.5% | ✗ |
+| 2023-04-21 | $125.73 | IBM Q1 2023 results | 2.45 | +0.43 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +98.5% | +70.4pp | +68.4% | ✗ |
+| 2023-04-28 | $126.41 | IBM Q1 2023 results | 2.45 | +0.43 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +97.4% | +61.6pp | +68.5% | ✗ |
+| 2023-05-05 | $123.65 | IBM Q1 2023 results | 2.45 | +0.58 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +112.3% | +72.4pp | +73.5% | ✓ |
+| 2023-05-12 | $122.84 | IBM Q1 2023 results | 2.45 | +0.60 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +117.4% | +72.4pp | +76.0% | ✓ |
+| 2023-05-19 | $127.26 | IBM Q1 2023 results | 2.45 | +0.42 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +121.4% | +76.0pp | +71.4% | ✗ |
+| 2023-05-26 | $128.89 | IBM Q1 2023 results | 2.45 | +0.40 | 0.77x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +111.0% | +69.8pp | +70.5% | ✗ |
+| 2023-06-02 | $132.42 | IBM Q1 2023 results | 2.45 | +0.33 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +109.4% | +67.6pp | +67.2% | ✗ |
+| 2023-06-09 | $135.30 | IBM Q1 2023 results | 2.45 | +0.27 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +111.0% | +68.2pp | +65.1% | ✗ |
+| 2023-06-16 | $137.48 | IBM Q1 2023 results | 2.45 | +0.25 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +114.7% | +74.8pp | +64.1% | ✗ |
+| 2023-06-23 | $129.43 | IBM Q1 2023 results | 2.45 | +0.40 | 0.78x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +133.7% | +92.0pp | +75.7% | ✗ |
+| 2023-06-30 | $133.81 | IBM Q1 2023 results | 2.45 | +0.32 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +130.3% | +87.7pp | +71.7% | ✗ |
+| 2023-07-07 | $132.08 | IBM Q1 2023 results | 2.45 | +0.35 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +131.5% | +86.8pp | +75.4% | ✗ |
+| 2023-07-14 | $133.40 | IBM Q1 2023 results | 2.45 | +0.33 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +122.7% | +80.5pp | +75.3% | ✗ |
+| 2023-07-21 | $138.94 | IBM Q2 2023 results | 2.65 | +0.43 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +114.5% | +72.4pp | +69.7% | ✗ |
+| 2023-07-28 | $143.45 | IBM Q2 2023 results | 2.65 | +0.38 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +92.8% | +50.3pp | +65.5% | ✗ |
+| 2023-08-04 | $144.24 | IBM Q2 2023 results | 2.65 | +0.37 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +83.9% | +39.5pp | +65.5% | ✗ |
+| 2023-08-11 | $143.12 | IBM Q2 2023 results | 2.65 | +0.39 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +74.4% | +28.6pp | +67.6% | ✗ |
+| 2023-08-18 | $141.41 | IBM Q2 2023 results | 2.65 | +0.41 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +78.8% | +28.2pp | +70.3% | ✗ |
+| 2023-08-25 | $145.35 | IBM Q2 2023 results | 2.65 | +0.36 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +73.9% | +24.7pp | +66.3% | ✗ |
+| 2023-09-01 | $147.94 | IBM Q2 2023 results | 2.65 | +0.33 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +73.6% | +27.5pp | +64.0% | ✗ |
+| 2023-09-08 | $147.68 | IBM Q2 2023 results | 2.65 | +0.34 | 1.00x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +82.5% | +33.7pp | +64.8% | ✗ |
+| 2023-09-15 | $145.99 | IBM Q2 2023 results | 2.65 | +0.36 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +84.7% | +32.8pp | +67.3% | ✗ |
+| 2023-09-22 | $146.91 | IBM Q2 2023 results | 2.65 | +0.35 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +93.8% | +35.6pp | +66.9% | ✗ |
+| 2023-09-29 | $140.30 | IBM Q2 2023 results | 2.65 | +0.44 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +109.0% | +50.4pp | +75.6% | ✗ |
+| 2023-10-06 | $142.03 | IBM Q2 2023 results | 2.65 | +0.43 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +113.2% | +53.5pp | +74.4% | ✗ |
+| 2023-10-13 | $138.46 | IBM Q2 2023 results | 2.65 | +0.48 | 0.85x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +109.9% | +52.9pp | +79.7% | ✗ |
+| 2023-10-20 | $137.16 | IBM Q2 2023 results | 2.65 | +0.51 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +116.5% | +53.8pp | +82.0% | ✗ |
+| 2023-10-27 | $142.52 | IBM Q3 2023 results | 2.80 | +0.57 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +129.1% | +58.7pp | +76.2% | ✗ |
+| 2023-11-03 | $147.90 | IBM Q3 2023 results | 2.80 | +0.50 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +115.1% | +54.6pp | +71.1% | ✗ |
+| 2023-11-10 | $149.02 | IBM Q3 2023 results | 2.80 | +0.50 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +116.4% | +58.5pp | +71.1% | ✗ |
+| 2023-11-17 | $152.89 | IBM Q3 2023 results | 2.80 | +0.45 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +103.1% | +52.3pp | +68.0% | ✗ |
+| 2023-11-24 | $155.18 | IBM Q3 2023 results | 2.80 | +0.43 | 1.06x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +104.6% | +54.6pp | +66.6% | ✗ |
+| 2023-12-01 | $160.55 | IBM Q3 2023 results | 2.80 | +0.37 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +98.7% | +47.4pp | +61.8% | ✗ |
+| 2023-12-08 | $161.96 | IBM Q3 2023 results | 2.80 | +0.36 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +99.2% | +47.5pp | +61.3% | ✗ |
+| 2023-12-15 | $162.23 | IBM Q3 2023 results | 2.80 | +0.36 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +98.5% | +50.8pp | +62.0% | ✗ |
+| 2023-12-22 | $162.14 | IBM Q3 2023 results | 2.80 | +0.36 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +95.0% | +47.4pp | +63.0% | ✗ |
+| 2023-12-29 | $163.55 | IBM Q3 2023 results | 2.80 | +0.35 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +95.1% | +47.4pp | +62.4% | ✗ |
+| 2024-01-05 | $159.16 | IBM Q3 2023 results | 2.80 | +0.50 | 1.11x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +93.7% | +43.7pp | +67.7% | ✓ |
+| 2024-01-12 | $165.80 | IBM Q3 2023 results | 2.80 | +0.43 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +96.4% | +47.5pp | +61.8% | ✗ |
+| 2024-01-19 | $171.48 | IBM Q3 2023 results | 2.80 | +0.37 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +86.1% | +39.7pp | +57.3% | ✗ |
+| 2024-01-26 | $187.42 | IBM Q4 2023 results | 2.30 | -0.82 | 5.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.2% | +20.2pp | +44.6% | ✗ |
+| 2024-02-02 | $185.79 | IBM Q4 2023 results | 2.30 | -0.80 | 4.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +76.6% | +33.0pp | +46.6% | ✗ |
+| 2024-02-09 | $186.34 | IBM Q4 2023 results | 2.30 | -0.80 | 5.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.3% | +24.0pp | +46.5% | ✗ |
+| 2024-02-16 | $187.64 | IBM Q4 2023 results | 2.30 | -0.82 | 5.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.0% | +7.6pp | +45.7% | ✗ |
+| 2024-02-23 | $185.72 | IBM Q4 2023 results | 2.30 | -0.80 | 4.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.5% | -9.7pp | +47.0% | ✓ |
+| 2024-03-01 | $188.20 | IBM Q4 2023 results | 2.30 | -0.82 | 5.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | -1.8pp | +45.0% | ✗ |
+| 2024-03-08 | $195.95 | IBM Q4 2023 results | 2.30 | -0.92 | 7.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.9% | +4.7pp | +39.2% | ✗ |
+| 2024-03-15 | $191.07 | IBM Q4 2023 results | 2.30 | -0.86 | 6.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.9% | +3.5pp | +42.7% | ✗ |
+| 2024-03-22 | $190.84 | IBM Q4 2023 results | 2.30 | -0.86 | 5.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.7% | +6.5pp | +42.9% | ✗ |
+| 2024-03-28 | $190.96 | IBM Q4 2023 results | 2.30 | -0.86 | 5.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.8% | +6.8pp | +42.8% | ✗ |
+| 2024-04-05 | $189.14 | IBM Q4 2023 results | 2.30 | -0.83 | 5.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.3% | +9.0pp | +44.2% | ✗ |
+| 2024-04-12 | $182.27 | IBM Q4 2023 results | 2.30 | -0.75 | 4.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.0% | -1.9pp | +49.8% | ✗ |
+| 2024-04-19 | $181.58 | IBM Q4 2023 results | 2.30 | -0.73 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.0% | +0.6pp | +50.3% | ✗ |
+| 2024-04-26 | $167.13 | IBM Q1 2024 results | 2.35 | -0.48 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.8% | +3.5pp | +63.4% | ✗ |
+| 2024-05-03 | $165.71 | IBM Q1 2024 results | 2.35 | -0.45 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.2% | +4.4pp | +64.7% | ✗ |
+| 2024-05-10 | $167.15 | IBM Q1 2024 results | 2.35 | -0.48 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.5% | +1.1pp | +63.0% | ✗ |
+| 2024-05-17 | $169.03 | IBM Q1 2024 results | 2.35 | -0.51 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.7% | -4.7pp | +60.7% | ✗ |
+| 2024-05-24 | $170.89 | IBM Q1 2024 results | 2.35 | -0.53 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.4% | +12.8pp | +58.6% | ✗ |
+| 2024-05-31 | $166.85 | IBM Q1 2024 results | 2.35 | -0.47 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +86.5% | +40.3pp | +62.6% | ✗ |
+| 2024-06-07 | $170.01 | IBM Q1 2024 results | 2.35 | -0.52 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +75.4% | +34.6pp | +60.0% | ✗ |
+| 2024-06-14 | $169.21 | IBM Q1 2024 results | 2.35 | -0.51 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.8% | +29.5pp | +60.8% | ✗ |
+| 2024-06-21 | $172.46 | IBM Q1 2024 results | 2.35 | -0.55 | 3.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.2% | +12.4pp | +57.5% | ✗ |
+| 2024-06-28 | $172.95 | IBM Q1 2024 results | 2.35 | -0.56 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +64.8% | +28.2pp | +56.8% | ✗ |
+| 2024-07-05 | $176.02 | IBM Q1 2024 results | 2.35 | -0.60 | 3.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +72.1% | +35.2pp | +54.0% | ✗ |
+| 2024-07-12 | $182.83 | IBM Q1 2024 results | 2.35 | -0.70 | 4.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +64.6% | +27.2pp | +48.3% | ✗ |
+| 2024-07-19 | $183.25 | IBM Q1 2024 results | 2.35 | -0.70 | 4.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | -14.7pp | +47.4% | ✓ |
+| 2024-07-26 | $191.75 | IBM Q2 2024 results | 2.35 | -0.78 | 5.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -19.7pp | +40.2% | ✓ |
+| 2024-08-02 | $189.12 | IBM Q2 2024 results | 2.35 | -0.74 | 4.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | -17.6pp | +41.8% | ✓ |
+| 2024-08-09 | $191.45 | IBM Q2 2024 results | 2.35 | -0.77 | 5.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.1% | -17.8pp | +39.9% | ✓ |
+| 2024-08-16 | $193.78 | IBM Q2 2024 results | 2.35 | -0.80 | 5.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | -14.8pp | +38.2% | ✓ |
+| 2024-08-23 | $196.10 | IBM Q2 2024 results | 2.35 | -0.83 | 6.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | -11.8pp | +36.5% | ✓ |
+| 2024-08-30 | $202.13 | IBM Q2 2024 results | 2.35 | -0.90 | 8.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.2% | -15.9pp | +32.3% | ✓ |
+| 2024-09-06 | $200.74 | IBM Q2 2024 results | 2.35 | -0.88 | 7.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.7% | -21.5pp | +33.1% | ✓ |
+| 2024-09-13 | $214.79 | IBM Q2 2024 results | 2.35 | -1.05 | 23.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.5% | -19.1pp | +24.3% | ✓ |
+| 2024-09-20 | $217.70 | IBM Q2 2024 results | 2.35 | -1.08 | 36.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.6% | -25.0pp | +22.4% | ✓ |
+| 2024-09-27 | $220.84 | IBM Q2 2024 results | 2.35 | -1.11 | 91.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.2% | -29.4pp | +20.3% | ✓ |
+| 2024-10-04 | $226.00 | IBM Q2 2024 results | 2.35 | -1.17 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.5% | -32.5pp | +17.0% | ✓ |
+| 2024-10-11 | $233.26 | IBM Q2 2024 results | 2.35 | -1.35 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.1% | -33.8pp | +12.8% | ✓ |
+| 2024-10-18 | $232.20 | IBM Q2 2024 results | 2.35 | -1.33 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.8% | -27.3pp | +12.9% | ✓ |
+| 2024-10-25 | $214.67 | IBM Q3 2024 results | 2.40 | -1.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.4% | -9.4pp | +21.7% | ✓ |
+| 2024-11-01 | $208.25 | IBM Q3 2024 results | 2.40 | -1.13 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.3% | -4.7pp | +24.9% | ✓ |
+| 2024-11-08 | $213.72 | IBM Q3 2024 results | 2.40 | -1.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.9% | -4.5pp | +21.2% | ✓ |
+| 2024-11-15 | $204.99 | IBM Q3 2024 results | 2.40 | -1.10 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.1% | -4.2pp | +25.7% | ✓ |
+| 2024-11-22 | $222.97 | IBM Q3 2024 results | 2.40 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.7% | -11.6pp | +15.0% | ✓ |
+| 2024-11-29 | $227.41 | IBM Q3 2024 results | 2.40 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.0% | -8.3pp | +12.3% | ✓ |
+| 2024-12-06 | $238.04 | IBM Q3 2024 results | 2.40 | -1.49 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +6.8% | - |
+| 2024-12-13 | $230.82 | IBM Q3 2024 results | 2.40 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.7% | - |
+| 2024-12-20 | $223.36 | IBM Q3 2024 results | 2.40 | -1.26 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.9% | - |
+| 2024-12-27 | $222.78 | IBM Q3 2024 results | 2.40 | -1.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.8% | - |
+| 2025-01-03 | $222.65 | IBM Q3 2024 results | 2.40 | -1.25 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +12.5% | - |
+| 2025-01-10 | $219.75 | IBM Q3 2024 results | 2.40 | -1.23 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +13.4% | - |
+| 2025-01-17 | $224.79 | IBM Q3 2024 results | 2.40 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +10.3% | - |
+| 2025-01-24 | $224.80 | IBM Q3 2024 results | 2.40 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +9.9% | - |
+| 2025-01-31 | $255.70 | IBM Q4 2024 results | 2.55 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -3.8% | - |
+| 2025-02-07 | $252.34 | IBM Q4 2024 results | 2.55 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -3.0% | - |
+| 2025-02-14 | $261.28 | IBM Q4 2024 results | 2.55 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -6.7% | - |
+| 2025-02-21 | $261.48 | IBM Q4 2024 results | 2.55 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -6.9% | - |
+| 2025-02-28 | $252.44 | IBM Q4 2024 results | 2.55 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -3.4% | - |
+| 2025-03-07 | $261.54 | IBM Q4 2024 results | 2.55 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -6.8% | - |
+| 2025-03-14 | $248.35 | IBM Q4 2024 results | 2.55 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -2.0% | - |
+| 2025-03-21 | $243.87 | IBM Q4 2024 results | 2.55 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -0.2% | - |
+| 2025-03-28 | $244.00 | IBM Q4 2024 results | 2.55 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -0.3% | - |
+| 2025-04-04 | $227.48 | IBM Q4 2024 results | 2.55 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +7.0% | - |
+| 2025-04-11 | $235.48 | IBM Q4 2024 results | 2.55 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +3.4% | - |
+| 2025-04-17 | $238.81 | IBM Q4 2024 results | 2.55 | -1.39 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +1.9% | - |
+| 2025-04-25 | $232.41 | IBM Q1 2025 results | 2.50 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.7% | - |
+| 2025-05-02 | $245.55 | IBM Q1 2025 results | 2.50 | -1.54 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -0.7% | - |
+| 2025-05-09 | $249.20 | IBM Q1 2025 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -2.0% | - |
+| 2025-05-16 | $266.76 | IBM Q1 2025 results | 2.50 | -1.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -8.1% | - |
+| 2025-05-23 | $258.63 | IBM Q1 2025 results | 2.50 | -1.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -5.0% | - |
+| 2025-05-30 | $259.06 | IBM Q1 2025 results | 2.50 | -1.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -5.5% | - |
+| 2025-06-06 | $268.87 | IBM Q1 2025 results | 2.50 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -9.9% | - |
+| 2025-06-13 | $277.22 | IBM Q1 2025 results | 2.50 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -13.1% | - |
+| 2025-06-20 | $280.97 | IBM Q1 2025 results | 2.50 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -14.5% | - |
+| 2025-06-27 | $289.70 | IBM Q1 2025 results | 2.50 | -1.41 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -17.4% | - |
+| 2025-07-03 | $291.97 | IBM Q1 2025 results | 2.50 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -18.6% | - |
+| 2025-07-11 | $283.59 | IBM Q1 2025 results | 2.50 | -1.36 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -17.3% | - |
+| 2025-07-18 | $285.87 | IBM Q1 2025 results | 2.50 | -1.38 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -17.9% | - |
+| 2025-07-25 | $259.72 | IBM Q2 2025 results | 2.85 | -1.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -9.1% | - |
+| 2025-08-01 | $250.05 | IBM Q2 2025 results | 2.85 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -5.3% | - |
+| 2025-08-08 | $242.27 | IBM Q2 2025 results | 2.85 | -1.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -2.1% | - |
+| 2025-08-15 | $239.72 | IBM Q2 2025 results | 2.85 | -1.01 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -1.1% | - |
+| 2025-08-22 | $242.09 | IBM Q2 2025 results | 2.85 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -1.9% | - |
+| 2025-08-29 | $243.49 | IBM Q2 2025 results | 2.85 | -1.03 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -2.4% | - |
+| 2025-09-05 | $248.53 | IBM Q2 2025 results | 2.85 | -1.06 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -4.2% | - |
+| 2025-09-12 | $253.44 | IBM Q2 2025 results | 2.85 | -1.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -6.1% | - |
+| 2025-09-19 | $266.40 | IBM Q2 2025 results | 2.85 | -1.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -10.7% | - |
+| 2025-09-26 | $284.31 | IBM Q2 2025 results | 2.85 | -1.19 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -16.1% | - |
+| 2025-10-03 | $288.37 | IBM Q2 2025 results | 2.85 | -1.16 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -16.5% | - |
+| 2025-10-10 | $277.82 | IBM Q2 2025 results | 2.85 | -1.16 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -12.5% | - |
+| 2025-10-17 | $281.28 | IBM Q2 2025 results | 2.85 | -1.16 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -12.9% | - |
+| 2025-10-24 | $307.46 | IBM Q3 2025 results | 3.00 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -20.4% | - |
+| 2025-10-31 | $307.41 | IBM Q3 2025 results | 3.00 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -21.2% | - |
+| 2025-11-07 | $306.38 | IBM Q3 2025 results | 3.00 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -21.6% | - |
+| 2025-11-14 | $305.69 | IBM Q3 2025 results | 3.00 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -22.3% | - |
+| 2025-11-21 | $297.44 | IBM Q3 2025 results | 3.00 | -0.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -18.3% | - |
+| 2025-11-28 | $308.58 | IBM Q3 2025 results | 3.00 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -20.0% | - |
+| 2025-12-05 | $307.94 | IBM Q3 2025 results | 3.00 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-12-12 | $309.24 | IBM Q3 2025 results | 3.00 | -0.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-12-19 | $300.98 | IBM Q3 2025 results | 3.00 | -0.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-12-26 | $305.09 | IBM Q3 2025 results | 3.00 | -0.85 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-02 | $291.50 | IBM Q3 2025 results | 3.00 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-09 | $304.22 | IBM Q3 2025 results | 3.00 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-16 | $305.67 | IBM Q3 2025 results | 3.00 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-23 | $292.44 | IBM Q3 2025 results | 3.00 | -0.87 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-01-30 | $306.70 | IBM Q4 2025 results | 3.00 | -0.15 | 4.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-06 | $298.93 | IBM Q4 2025 results | 3.00 | -0.06 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-13 | $262.38 | IBM Q4 2025 results | 3.00 | +0.51 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-20 | $257.16 | IBM Q4 2025 results | 3.00 | +0.61 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-02-27 | $240.21 | IBM Q4 2025 results | 3.00 | +0.83 | 1.69x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-06 | $258.85 | IBM Q4 2025 results | 3.00 | +0.57 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-03-13 | $246.28 | IBM Q4 2025 results | 3.00 | +0.75 | 1.83x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-20 | $241.77 | IBM Q4 2025 results | 3.00 | +0.82 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-03-27 | $236.34 | IBM Q4 2025 results | 3.00 | +0.88 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-02 | $248.16 | IBM Q4 2025 results | 3.00 | +0.74 | 1.87x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-04-10 | $230.76 | IBM Q4 2025 results | 3.00 | +0.96 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-04-17 | $253.47 | IBM Q4 2025 results | 3.00 | +0.66 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-04-24 | $231.98 | IBM Q1 2026 results | 2.85 | +0.65 | 1.77x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-01 | $232.20 | IBM Q1 2026 results | 2.85 | +0.65 | 1.77x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-08 | $229.76 | IBM Q1 2026 results | 2.85 | +0.68 | 1.71x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-15 | $219.30 | IBM Q1 2026 results | 2.85 | +0.81 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-05-22 | $253.84 | IBM Q1 2026 results | 2.85 | +0.32 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-05-29 | $297.80 | IBM Q1 2026 results | 2.85 | -0.38 | 5.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $284.84 | IBM Q1 2026 results | 2.85 | -0.13 | 4.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $272.24 | IBM Q1 2026 results | 2.85 | +0.03 | 3.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $249.10 | IBM Q1 2026 results | 2.85 | +0.42 | 2.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-06-26 | $271.63 | IBM Q1 2026 results | 2.85 | +0.04 | 3.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-02 | $289.52 | IBM Q1 2026 results | 2.85 | -0.18 | 4.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-10 | $287.56 | IBM Q1 2026 results | 2.85 | -0.16 | 4.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-07-17 | $212.67 | IBM Q1 2026 results | 2.85 | +0.92 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2026-07-24 | $214.19 | IBM Q2 2026 results | 2.20 | +0.15 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-07-31 | $223.65 | IBM Q2 2026 results | 2.20 | +0.02 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-08-07 | $237.28 | IBM Q2 2026 results | 2.20 | -0.16 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-14 | $234.32 | IBM Q2 2026 results | 2.20 | -0.11 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-21 | $235.68 | IBM Q2 2026 results | 2.20 | -0.14 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-08-28 | $235.59 | IBM Q2 2026 results | 2.20 | -0.13 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-04 | $234.89 | IBM Q2 2026 results | 2.20 | -0.12 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-09-11 | $243.29 | IBM Q2 2026 results | 2.20 | -0.24 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-09-18 | $229.55 | IBM Q2 2026 results | 2.20 | -0.05 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-09-25 | $225.51 | IBM Q2 2026 results | 2.20 | +0.01 | 1.72x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-10-02 | $222.64 | IBM Q2 2026 results | 2.20 | +0.04 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-10-09 | $227.13 | IBM Q2 2026 results | 2.20 | -0.01 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2026-10-16 | $232.14 | IBM Q2 2026 results | 2.20 | -0.08 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-10-23 | $253.56 | IBM Q3 2026 results | 2.35 | -0.28 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-10-30 | $257.81 | IBM Q3 2026 results | 2.35 | -0.35 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-11-06 | $245.00 | IBM Q3 2026 results | 2.35 | -0.12 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-13 | $247.13 | IBM Q3 2026 results | 2.35 | -0.15 | 2.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-11-20 | $224.44 | IBM Q3 2026 results | 2.35 | +0.17 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-11-27 | $248.08 | IBM Q3 2026 results | 2.35 | -0.17 | 2.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |

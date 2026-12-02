@@ -10,6 +10,8 @@ figures refuses; here each print's revenues are raised 10% with every derived fi
 +0.01), each vintage's last-year EPS and revenue are raised, each restatement's EPS +0.01, each EPS range and each 'at least' bound
 raised by $0.10 (a growth range by one point, converted again), and each dividend set to $0.99 a quarter. (IBM 2018-2021) Each
 withdrawal's and each revenue-words fact's quote gains a marker; the Kyndryl distribution is checked by the firewall's planted one.
+(IBM 2022-2026) A Q4 print's excluded year gains a marker in its note; each revenue or margin guide ('guides') gains a marker in its
+quote, a revenue growth range one point, a next-quarter range $0.1 billion and a margin step 100bp.
 """
 import argparse
 import contextlib
@@ -17,6 +19,7 @@ import copy
 import io
 import json
 import os
+import re
 import shutil
 import sys
 import tempfile
@@ -52,10 +55,16 @@ def build_all(f):
 def bump_print(p):
     if "fy_actual" in p:
         p["fy_actual"]["eps"] = round(p["fy_actual"]["eps"] + 0.01, 4)
+        if "excluded_note" in p["fy_actual"]:      # (IBM 2022-2026) the excluded year's EPS is not in the history: its note
+            p["fy_actual"]["excluded_note"] += " CONTROL"
     r = p["raw"]
     r["rev_m"] = round(r["rev_m"] * 1.1, 6)
     nd = 0 if float(r["rev_pct_stated"]).is_integer() else 1      # (IBM 2018-2021) a tenth of a percent from Q1 2019
     r["rev_pct_stated"] = round(r["rev_m"] / r["rev_prior_m"] * 100 - 100, nd) if nd else round(r["rev_m"] / r["rev_prior_m"] * 100 - 100)
+    if p.get("cc_basis") == "reported":     # (IBM 2022-2026, Q2 2026) the growth as reported is the stated figure: it moves too
+        r["rev_cc_pct"] = r["rev_pct_stated"]
+        p["sales_cc_pct"] = float(r["rev_pct_stated"])
+        p["rev_sentence"] = re.sub(r"^Year/Year \| -?\d+%", f"Year/Year | {r['rev_pct_stated']:g}%", p["rev_sentence"])
     g = lambda x, y: round((y / x - 1) * 100 + 0.0, 1)
     mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
     p.update(sales_b=round(r["rev_m"] / 1000, 3), sales_pct=g(r["rev_prior_m"], r["rev_m"]), gm=mg(r["gp_m"], r["rev_m"]),
@@ -106,6 +115,24 @@ for key in ("bound_withdrawals", "revenue_words"):     # (IBM 2018-2021)
         if inside(w):
             cs.append((f"{key} of {w['published']} ({w['doc']}), its quote marked", w["published"],
                        lambda f, i=i, key=key: f[key][i].update(quote=f[key][i]["quote"] + " CONTROL")))
+
+
+def bump_rev_guide(g):
+    """(IBM 2022-2026) a revenue or margin guide: its quote marked and its number moved."""
+    g["quote"] += " CONTROL"
+    if g["kind"] == "rev_growth":
+        g["rev_growth_pct"] = [x + 1 for x in g["rev_growth_pct"]]
+    elif g["kind"] == "q_rev_level":
+        g["rev_usd_b"] = [round(x + 0.1, 2) for x in g["rev_usd_b"]]
+        g["growth_pct"] = [round((x * 1000 / g["base_rev_m"] - 1) * 100, 1) for x in g["rev_usd_b"]]
+    elif g["kind"] == "margin_step":
+        g["step_bp"] += 100
+
+
+for i, g in enumerate(facts0["guides"]):
+    if inside(g):
+        cs.append((f"FY{g['fy']} {g['kind']} of {g['published']} ({g['doc']})", g["published"],
+                   lambda f, i=i: bump_rev_guide(f["guides"][i])))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
