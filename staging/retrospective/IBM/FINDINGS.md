@@ -276,3 +276,104 @@ drawdown -40.9 -23.2
 3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -28.6% to +3.0%
 1y range -23.2 8.9 excess 2y -42.2 -12.5
 drawdown -40.9 -36.4
+
+## 2018-2021 (209 dates): HINDSIGHT, hypotheses only
+
+Computed after the 2018-2021 build, validation outputs, README section ("IBM 2018-2021") and firewall result were committed and
+pushed. Nothing here may feed the fact sheet, the builder or a rule of any ticker. Returns are `retro_tool outcome`'s (Yahoo's
+adjusted series, dividends in; from 2021-11-04 that series also carries the Kyndryl distribution as a price factor, so the returns
+of dates before it count the Kyndryl shares received). Tables: `python3 retro/generators/ibm/findings_tables.py 2018,2019,2020,2021`.
+
+### What happened, in one paragraph
+
+IBM traded at $162.49 on 2018-01-05 ($167.34 on 2018-01-26), fell to $95.39 on 2020-03-20 and ended at $133.66 on 2021-12-31 (after
+the Kyndryl spin-off), while revenue kept shrinking as reported (Red Hat from July 2019 included) and GAAP EPS from continuing operations
+swung with one-off charges: $6.14 (2017, the tax reform charge), $9.51, $10.57, $6.13 (2020, the structural actions). The method called
+RICH on 205 dates, FAIR on 3 and CHEAP on 1 (all four in March-April 2020). RICH held on 137 of 205 (all 104 of 2018-2019, 26 of 49 in
+2020, 7 of 52 in 2021); its median two-year return was +10.5% (-21.5pp against SPY; 67 beat SPY, 20 cleared the 15%/yr hurdle). The
+three FAIR dates returned +32% to +41% and the one CHEAP date (2020-03-20) +55% over two years, all trailing SPY's rebound from the
+March 2020 low. The deepest drawdown within two years of a date was -41.1%.
+
+### Observations (hypotheses)
+
+- **RICH rested on depressed GAAP anchors, and it held while IBM went nowhere.** 2018's FY18E was FY17's $6.14 (the tax reform charge
+  in), 2021's FY20's $6.13 (the structural actions in): 18-27x against a 12-13x median. The 2018-2019 RICH calls all held (median
+  two-year return -5.3% and +5.8%); the 2021 ones mostly failed as IBM rose after the Kyndryl separation (+16.3% median, 45 of 52 beat
+  SPY). A hypothesis: one-off charges below the AAPL test's line still move the P/E anchor far, both ways.
+- **The largest reading call cuts the wrong way for 2018-2019.** FY2017 at $11.98 without the tax charge (20 classes, RICH to CHEAP 14,
+  2018-10-18 to 2020-11-06) would have called CHEAP on dates that then returned little in 2018-2019; it is not a rule the outcomes
+  support, and the frozen rule (a figure no filing prints is not used) stands.
+- **The March 2020 low was the one non-RICH stretch,** and the rebound made it right on price but not against SPY; a five-year window
+  (25 classes, RICH to FAIR, 2020) would have widened it. Neither is adoptable from outcomes.
+- **Signals, BASE and the Global Services reading barely mattered** (0-3 classes): the classes rest on the GAAP anchor against the
+  ten-year window, as in 2014-2017's later years.
+- **Kyndryl:** the nine dates after the spin-off priced IBM ex-Kyndryl against EPS with it (RICH); the 2021-12-27 recast, had it been a
+  vintage, could have reached one date. The outcome series' treatment of the distribution is Yahoo's, not the method's.
+
+### Tables
+
+### 2018 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2018-01-05 to 2018-12-28) | 52 | -5.3% | -30.2% to +22.9% | 0 | 0 | -9.4% | 52 |
+| FY17E $12.39 (last full year, FY16) (2018-01-05 to 2018-01-12) | 2 | -8.5% | -9.5% to -8.5% | 0 | 0 | -15.5% | 2 |
+| FY18E $6.14 (last full year, FY17) (2018-01-19 to 2018-12-28) | 50 | -5.2% | -30.2% to +22.9% | 0 | 0 | -8.5% | 50 |
+| latest print Q3 2017 (2018-01-05 to 2018-01-12) | 2 | -8.5% | -9.5% to -8.5% | 0 | 0 | -15.5% | 2 |
+| latest print Q4 2017 (2018-01-19 to 2018-04-13) | 13 | -8.4% | -30.2% to +11.1% | 0 | 0 | -11.1% | 13 |
+| latest print Q1 2018 (2018-04-19 to 2018-07-13) | 13 | -6.6% | -10.0% to +1.7% | 0 | 0 | -7.0% | 13 |
+| latest print Q2 2018 (2018-07-20 to 2018-10-12) | 13 | -6.0% | -12.0% to -0.5% | 0 | 0 | -11.0% | 13 |
+| latest print Q3 2018 (2018-10-18 to 2018-12-28) | 11 | +9.8% | +0.2% to +22.9% | 0 | 0 | +4.1% | 11 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -15.4% to +40.0%
+1y range -24.0 28.0 excess 2y -34.6 -16.8
+drawdown -41.1 -33.1
+
+### 2019 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2019-01-04 to 2019-12-27) | 52 | +5.8% | -3.9% to +23.4% | 0 | 0 | -7.0% | 52 |
+| FY18E $6.14 (last full year, FY17) (2019-01-04 to 2019-01-18) | 3 | +16.5% | +14.1% to +16.7% | 0 | 0 | +2.2% | 3 |
+| FY19E $9.51 (last full year, FY18) (2019-01-24 to 2019-12-27) | 49 | +5.3% | -3.9% to +23.4% | 0 | 0 | -7.3% | 49 |
+| latest print Q3 2018 (2019-01-04 to 2019-01-18) | 3 | +16.5% | +14.1% to +16.7% | 0 | 0 | +2.2% | 3 |
+| latest print Q4 2018 (2019-01-24 to 2019-04-12) | 12 | +1.5% | -3.9% to +5.5% | 0 | 0 | -12.6% | 12 |
+| latest print Q1 2019 (2019-04-18 to 2019-07-12) | 13 | +14.8% | +4.5% to +23.4% | 0 | 0 | -7.8% | 13 |
+| latest print Q2 2019 (2019-07-19 to 2019-10-11) | 13 | +8.6% | +0.8% to +17.8% | 0 | 0 | -7.1% | 13 |
+| latest print Q3 2019 (2019-10-18 to 2019-12-27) | 11 | +3.9% | +0.5% to +15.9% | 0 | 0 | -0.5% | 11 |
+3y (52 dates with one): 0 of 52 cleared, 3 beat SPY; range +0.3% to +39.7%
+1y range -26.9 20.0 excess 2y -53.5 -29.9
+drawdown -39.5 -39.5
+
+### 2020 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2020-01-03 to 2020-12-31) | 49 | +22.6% | -4.4% to +43.6% | 11 | 22 | +11.4% | 26 |
+| class FAIR, legacy tier WATCHLIST (2020-03-13 to 2020-04-03) | 3 | +39.4% | +32.4% to +40.5% | 3 | 0 | +27.3% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2020-03-20 to 2020-03-20) | 1 | +55.1% | +55.1% to +55.1% | 1 | 0 | +44.2% | 1 |
+| FY19E $9.51 (last full year, FY18) (2020-01-03 to 2020-01-17) | 3 | +12.9% | +11.0% to +15.7% | 0 | 0 | -1.1% | 3 |
+| FY20E $10.57 (last full year, FY19) (2020-01-23 to 2020-12-31) | 50 | +26.5% | -4.4% to +55.1% | 15 | 22 | +11.9% | 24 |
+| latest print Q3 2019 (2020-01-03 to 2020-01-17) | 3 | +12.9% | +11.0% to +15.7% | 0 | 0 | -1.1% | 3 |
+| latest print Q4 2019 (2020-01-23 to 2020-04-17) | 13 | +14.0% | -4.4% to +55.1% | 4 | 0 | +7.5% | 10 |
+| latest print Q1 2020 (2020-04-22 to 2020-07-17) | 13 | +27.6% | +21.9% to +38.2% | 4 | 5 | +12.9% | 7 |
+| latest print Q2 2020 (2020-07-22 to 2020-10-16) | 13 | +19.8% | +7.8% to +28.4% | 0 | 6 | +11.2% | 7 |
+| latest print Q3 2020 (2020-10-21 to 2020-12-31) | 11 | +34.7% | +27.2% to +43.6% | 7 | 11 | +12.0% | 0 |
+3y (53 dates with one): 6 of 53 cleared, 22 beat SPY; range +4.6% to +59.2%
+1y range -17.4 42.0 excess 2y -46.6 28.8
+drawdown -39.5 -19.9
+
+### 2021 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2021-01-08 to 2021-12-31) | 52 | +16.3% | -2.9% to +46.2% | 9 | 45 | +3.7% | 7 |
+| FY20E $10.57 (last full year, FY19) (2021-01-08 to 2021-01-15) | 2 | +29.4% | +27.5% to +29.4% | 0 | 2 | +9.1% | 0 |
+| FY21E $6.13 (last full year, FY20) (2021-01-22 to 2021-12-31) | 50 | +16.2% | -2.9% to +46.2% | 9 | 43 | +3.2% | 7 |
+| latest print Q3 2020 (2021-01-08 to 2021-01-15) | 2 | +29.4% | +27.5% to +29.4% | 0 | 2 | +9.1% | 0 |
+| latest print Q4 2020 (2021-01-22 to 2021-04-16) | 13 | +21.5% | +6.1% to +35.9% | 1 | 13 | +14.6% | 0 |
+| latest print Q1 2021 (2021-04-21 to 2021-07-16) | 13 | +2.8% | -2.9% to +10.3% | 0 | 6 | -2.9% | 7 |
+| latest print Q2 2021 (2021-07-21 to 2021-10-15) | 13 | +16.2% | +9.7% to +23.1% | 0 | 13 | -0.6% | 0 |
+| latest print Q3 2021 (2021-10-22 to 2021-12-31) | 11 | +36.4% | +23.0% to +46.2% | 8 | 11 | +12.0% | 0 |
+3y (52 dates with one): 36 of 52 cleared, 51 beat SPY; range +30.7% to +114.8%
+1y range -8.5 33.8 excess 2y -3.5 44.3
+drawdown -19.9 -19.7
