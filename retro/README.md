@@ -46266,6 +46266,189 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/AMD/FINDINGS.md`: hypotheses, never inputs.
 
+### AMD 2018-2021: FY17's $0.04, FY18's $0.32 and FY19's $0.30 at GAAP, FY2020 kept with its tax benefit, dollar-level guides
+
+209 weekly dates, 2018-01-05 to 2021-12-31, on the same method, engine and AMD's 2008-2009 rule-T thresholds. The fact sheet only
+gains facts: `retro/generators/amd/gen_amd_1821.py` appends to the sheet `gen_amd_1417.py` writes (every earlier source, vintage,
+print, guide, listing and the rule-T block asserted unchanged; `--check` cuts the committed sheet back to 2017 and reproduces it byte for
+byte), and the 522 earlier models rebuild byte for byte after the builder changes below. Built on 2026-12-02 at the owner's request ("do
+retrospective analysis for AMD, 2018-2021. same rules as before"), on the newest code (`claude/happy-thompson-r1il85`, 8ad1c1aa), in a
+new session that did not open the 2008-2017 outcomes, `SERIES.md` or `FINDINGS.md`; any AMD profile in `data/business_profiles.json`,
+`scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, not read; the INTC, IBM and ADBE batches are separate.
+
+```bash
+python3 retro/tools/edgar.py index 2488 DIR
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2017-04-01 --to 2021-12-31 --forms 10-Q
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2003-01-01 --to 2017-12-31 --forms 10-K       # selftext.py's carried words only
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2009-10-01 --to 2011-02-28 --forms 8-K       # selftext.py's carried words only
+python3 -I retro/generators/amd/gen_amd_1821.py DIR                        # on the committed 2008-2017 sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_amd_1821.json              # 360/360
+python3 retro/build_amd.py --weekly 2018-01-01 2021-12-31                   # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/amd/controls_amd.py --from 2018-01-01 --to 2021-12-31 --start 2017-10-01 --end 2021-12-31
+python3 retro/generators/amd/sens_amd_1821.py SCRATCH                        # the calls below, classified offline
+for c in 2018-01-01 2018-01-31 2018-02-28 2018-04-26 2018-07-26 2018-10-25 2019-01-30 2019-02-11 2019-05-01 2019-07-31 2019-10-30 \
+         2020-01-01 2020-01-29 2020-02-05 2020-04-29 2020-07-29 2020-10-21 2020-10-27 2021-01-27 2021-02-01 2021-04-28 2021-07-28 \
+         2021-10-27 2022-01-01; do
+  python3 retro/tools/firewall.py $c AMD; done
+```
+
+**Data.** A full-data batch: on 2026-12-02 `www.sec.gov`, `data.sec.gov` and `efts.sec.gov` served `retro/tools/edgar.py`'s generic client
+name ("BottomUpRetro research-bot", no contact address), so every figure was read from the filings themselves, by the session's model
+directly, with no delegated transcription: the 16 earnings releases of Q4 2017 to Q3 2021 (8-K exhibit 99.1: statements of operations,
+balance sheets, the GAAP to non-GAAP reconciliations, Current Outlook), the FY2017-FY2020 10-Ks (Items 1, 1A, 5 and 6, the statements of
+operations, the segment tables, the cash flow statements, the balance sheets), the 10-Qs of Q1 2017 to Q3 2020 for the year-ago
+quarters' inventories, and every other 8-K of 2018-2021 by its items (below). The CFO commentaries (exhibit 99.2, slide images from
+2019) were not needed: the release states every outlook figure. The source ids are `AMD106`-`AMD140`; 360 quoted strings (every row
+behind a print, a vintage and a one-off test, every quoted sentence) were checked with `verbatim.py` (360/360). Decided on 2026-12-02,
+before any 2018-2021 model was built or any outcome computed:
+
+- **Listing, name, prices.** Advanced Micro Devices, Inc., NASDAQ: AMD on every date (each 10-K's Item 5: "Our common stock is listed on
+  The NASDAQ Capital Market (NASDAQ) under the symbol “AMD”." in the FY2017 10-K, The NASDAQ Global Select Market from the FY2018 10-K;
+  no `listings` or `company_names` record). Yahoo's series has no factor in or after the range's window but the 2000 split, so the close
+  is the price as traded; no `distributions` or `splits` record. No dividend (the FY2017 10-K's "Currently, we do not have any plans to
+  pay dividends on our common stock.", the later 10-Ks' "The expected dividend yield is zero as the Company does not expect to pay
+  dividends in the (near) future."). The $4 billion repurchase program the Q2 2021 release announces and the Q3 2021 repurchases ($750
+  million) are text on those prints (`cash_return_text`); they reach BASE through the diluted shares, as published. The WCH warrant
+  shares (75,000,000, the 8-K of 2019-02-14) and the 2019 note exchanges (the Item 3.02 8-Ks) reach the share counts the same way.
+- **Release timing.** Every earnings 8-K was accepted after the close (16:06-17:11 ET) and is dated the next trading day, except the Q3
+  2020 release, accepted at 06:34 ET on 2020-10-27 with the Xilinx announcement (before the open, dated that day; the week's date is the
+  next trading day, 2020-10-28). The FY2017-FY2020 10-Ks were accepted after the close (dated 2018-02-28, 2019-02-11, 2020-02-05,
+  2021-02-01). A Q4 print's year extends the history from its release to the 10-K, as before.
+- **History vintages: the FY2017-FY2020 10-Ks**, each year from the latest filing that reports it, the ten fiscal years to the latest one
+  (FY2007 to FY2010 leave one by one; FY2011 stays to the end of the range). The FY2018-FY2020 10-Ks' selected data print 2016 and 2017
+  on ASC 606, "adjusted to reflect the retrospective application" (full retrospective adoption); 2015 and earlier stay as first published
+  (a seam: FY2017's revenue $5,329M, then $5,253M). The 8-K of 2018-02-27 (Items 2.02 and 7.01) furnishes the 2016-2017 statements on ASC
+  606 as images only (its exhibit's tables are graphics), so it is text, not a vintage; the restated figures reach the models through the
+  2018 releases' year-ago columns, the Q4 2018 release and the FY2018 10-K. No 8-K recasts a 10-K in the range.
+- **EPS: GAAP diluted EPS, as before** (the releases' non-GAAP figures also remove stock-based compensation, the non-cash interest on the
+  convertible notes and the investee results, which recur: the AVGO, PFE and V rule). The one-off tests run on the lines each Q4 release's
+  GAAP to non-GAAP net income reconciliation lists, every listed line summed, recurring lines left out (the CB FY2005, TMO FY2001, NEM
+  FY2018 and AMD FY2011 rule); the generator asserts each line is read one way or the other:
+  - **FY2017 ($0.04, the Q4 2017 release and the FY2017 10-K) is kept**: its $12M debt redemption loss and the ATMP sale's $3M gain and
+    $1M tax are $10M of net charges against $53M of net income without them. The THATIC licensing gain ($52M, a line of the statement of
+    operations in 2016-2019 and kept in the company's non-GAAP figures) is read as recurring (measured below). From the Q4 2017 print
+    (2018-01-31) **FY17's $0.04 is the anchor**, FY11's $0.67 before it.
+  - **The Q4 2018 release republishes FY2017 on ASC 606 as a loss ($(0.03); net loss $33M)**: from that print the restated year replaces
+    the vintage's (`fy_actual.restates`, new in `build_amd.py`: revenue $5,253M, 952M shares, EPS out of the history as a loss), as the
+    FY2018 10-K confirms nine days later; FY2017 is a gap from then (2 dates read it before the 10-K; no class either way).
+  - **FY2018 ($0.32) is kept**: the $45M impairment of technology licenses, the $12M debt loss and the $43M withholding tax refund are
+    $14M of net charges against $351M. **FY2019 ($0.30) is kept**: the $176M loss on debt redemption and conversion and the $12M loss
+    contingency are $188M of charges against $341M of net income (under it: the AAPL FY2002 test not met).
+  - **FY2020 ($2.06) is kept, narrowly**: the Q4 2020 release lists the $1,301M release of valuation allowance on deferred tax assets
+    ("contributed $1.07 to annual EPS"), the $54M loss on debt redemption/conversion and $14M of Xilinx acquisition-related costs: $1,233M
+    of net benefits against $1,257M of net income without them, so the mirror test is not met with every listed line summed, as for AMD's
+    FY2011 (whose dilution gain alone would also have met it). The tax benefit alone ($1,301M against $1,189M) would meet it; the "Income
+    tax provision (benefit)" line ($43M, the tax effect of all the adjustments, stock-based compensation included) is left out as
+    recurring (counted, the year is still kept). No filing prints a figure excluding only the benefit (the release gives its per-share
+    effect; the non-GAAP $1.29 also removes stock-based compensation), so GAAP stands. This is the batch's largest call (measured below).
+  - So the anchor is **FY11's $0.67 to 2018-01-26, FY17's $0.04 from 2018-01-31, FY18's $0.32 from 2019-01-30, FY19's $0.30 from
+    2020-01-29 and FY20's $2.06 from 2021-01-27** (the rollover rule: no EPS guide in any filing). FY2012-FY2016 stay gaps, FY2017 is one
+    from the Q4 2018 print; the window drops each excluded year's own days, so in 2018 it holds FY2011's days (6-13x) and the days of
+    2017-2018 on FY17's $0.04 (200-800x), and in 2021 the days of 2018-2021 on their own years' EPS.
+- **Revenue and shares** from the latest filing that reports each year, the ten years to the latest (FY2017 $5,329M, then $5,253M on ASC
+  606; FY2018 $6,475M; FY2019 $6,731M; FY2020 $9,763M; diluted shares 1,039M, then 952M, to 1,207M), so the net-issuance term follows the
+  share counts (the WCH warrant and note exchanges in, as published).
+- **Guides: the next quarter's revenue, a dollar level in every release.** From the Q4 2017 release each Current Outlook states "AMD
+  expects revenue to be approximately $X billion, plus or minus $Y million" (the generator parses both figures from the quoted sentence),
+  read as a range against the year-ago quarter from its own release (the NVDA level rule, `level_stated`): $1,500-1,600M for Q1 2018
+  against Q1 2017's $984M (+52.4% to +62.6%) down to $1,200-1,300M for Q1 2019 (-27.1% to -21.1%), then $3,100-3,300M for Q1 2021
+  (+73.6% to +84.8%) and $4,400-4,600M for Q4 2021 (+35.6% to +41.8%). The four 2018 guides state their year-over-year change on the
+  year-ago quarter restated for ASC 606 ("an increase of 32 percent year-over-year"; the Q3 2018 release: "For comparative purposes, Q4
+  2017 revenue was $1.34 billion, adjusted for the ASC 606 revenue accounting standard, ..."), while the rule reads the year-ago quarter as its own release published it,
+  before ASC 606: the stated rates are display only, a seam as published (measured below). No filing withdraws a guide (the Q1 2020
+  release widens the band to plus or minus $100 million and keeps the year's guide through COVID-19).
+- **Fiscal-year revenue guides set the segment bridge only.** From the Q4 2019 release each release (but Q1 2019 and Q3 2019) gives the
+  year's revenue growth: in words for 2019 ("high single digit percentage revenue growth", then "a mid-single digit percent": display
+  only), in numbers from FY2020 ("approximately 28 to 30 percent", "25 percent, plus or minus 5 percentage points", 32, 41; FY2021 37, 50,
+  60, 65). The r2 order puts the next quarter first, so they feed only the segment bridge's total (display; the ADBE rule): a new guide
+  field, `fy_revenue`, on the release's next-quarter guide, and the builder's guide line names it. The non-GAAP gross margin outlooks
+  are components (display only); no operating margin is guided, so there is no margin step.
+- **Signals,** from each release's statement against the year-ago quarter in the same release, inventories against the year-ago quarter's
+  end from its 10-Q (a Q4's from the release's prior year-end column), as before. The 2018 releases' year-ago columns are on ASC 606 as
+  published while the Q1-Q3 2017 10-Qs' inventories are not (a seam: the inventory gaps of Q1-Q3 2018, -54.6pp, -62.5pp, -11.4pp, are
+  partly the basis). From Q4 2019 the statements call the dollar row "Gross profit" and the percent row "Gross margin" (read by label).
+  Charges and gains stay in, as published: Q4 2018's $45M technology license charge in the gross margin, Q1 2019's $60M licensing gain,
+  the debt losses below the operating line, Q4 2020's tax benefit below it.
+- **Durability: DURABLE, risk 2, unchanged.** Each 10-K repeats "The semiconductor industry is highly cyclical ..." (the industry) and
+  "Intel Corporation’s dominance of the microprocessor market ..." (the FY2020 10-K adds "on a level playing field"). CLOUD stays out of
+  scope on each 10-K's "Servers are also used in cloud computing ..." (AMD's own server market). The themes are read on the vintage's own
+  words (`theme_reading`, now with EV and CRYPTO; the firewall plants planted readings): ECOMMERCE: no 10-K mentions e-commerce;
+  STREAMING: only as a workload AMD's chips serve (quoted; the FY2019 10-K does not use the word); ENERGY_TRANSITION: no 10-K names climate
+  change, greenhouse gas, carbon or fossil fuel; EV (live 2020-01-01): no 10-K names an electric vehicle, and autonomous driving is an
+  application of AMD's GPUs (quoted); CRYPTO (live 2020-10-21, scoped to payments networks, banks, exchanges and remittance): the 10-Ks
+  name cryptocurrency mining as a source of GPU demand ("In addition, the GPU market has at times seen elevated demand due to the
+  application of GPU products to cryptocurrency mining."), AMD's own market, not a substitute (the NVDA reading). All out of scope; the
+  watch list stays empty.
+- **Adds nothing:** the ASC 606 8-K (2018-02-27, above), the Xilinx merger agreement and its 8-Ks (2020-10-27, 2021-01-12, 2021-03-08,
+  2021-04-08, 2021-06-30: a pending deal, text until it closes, after the range), the GLOBALFOUNDRIES wafer supply amendments (the Q4 2018
+  release's Item 1.01, 2021-05-13, 2021-12-23), the WCH warrant exercise and the note exchanges (2019-02-14, 2019-09-06, 2019-11-12,
+  2019-12-02: share counts), the credit agreement (2019-06-10), the bylaw, officer, director and vote 8-Ks. None changes a guided number;
+  none states a dividend.
+- **Anachronism list:** Radeon VII (2019-01-30), CDNA (2020-07-29), AMD Instinct (2021-01-27), Infinity Cache and Smart Access Memory
+  (2021-02-01), FidelityFX (2021-07-28) and 3D V-Cache (2022-02-02) join `taxonomy_eras.json`, each from the first filing under AMD's
+  CIK that uses it (EDGAR full-text search); no model of any ticker contains them. Xilinx and other companies are left out (the NVDA
+  Mellanox reading); "Zen" is a common word.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_amd.py` over the 222 dates from 2017-10-06 with the facts of 2018-2021, now also each restated prior year's
+  revenue and each numeric fiscal-year revenue guide): 49 of 49 alterations change the models from the first weekly date on or after
+  their publication; none changes an earlier date, none is inert.
+- **Scans:** `leak_scan.py` 24 hits in 89,604 (model, later token) pairs (12,047 later tokens dropped as carried; the latest print shows a
+  token of its own in all 209 models), all read and all coincidences: the close of 2018-07-06 ($16.36) and the 52-week low of 22 dates of
+  July-December 2019 ($16.03) equal later prints' operating margins, and a P/E percentile of 2018-12-14 (343.2x) a later gross margin
+  change; `forward_refs.py` 0 forward references in 68 dated facts; `selftext.py` 0 misses in 970 tokens against 109 dated filings (the
+  first pass missed "Samsung" and "TV", carried 2008-2010 words, only because those filings were not yet downloaded; the computed
+  "$1,257M" of the FY2020 test passes because an earlier filing happens to print the figure).
+- **`retro_tool run` passes on all 209 dates**, with no warning.
+- **Regression:** the 522 dates of 2008-2017 rebuild byte for byte; the shared code touched is `firewall.py` (AMD's plants) and
+  `taxonomy_eras.json` (seven terms in no model).
+- **Firewall** (run after the build was committed, before any outcome): passes at the 24 cutoffs above (every print, guide and vintage
+  date of the range, EV's and CRYPTO's live dates, 2018-01-01 and 2022-01-01), 0 files changed and no planted text (522 to 731 dates
+  each), with the earlier plants and this batch's: a planted restatement of the year before on the planted full year, a later
+  fiscal-year revenue guide for every year guided before the cutoff and for the cutoff's year and the next, planted fiscal-year figures
+  on the planted copies of real guides, and planted EV and CRYPTO readings. A full rebuild of the 731 dates is byte-identical, and the
+  price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 29, FAIR 36, RICH 144 of 209 dates** (legacy tier BUY 58, ACCUMULATE 7, WATCHLIST 6, AVOID 138):
+  - to the Q4 2017 print (4 dates), on FY11's $0.67: $11.88-12.95 is 18-19x against a window median of 14-15x; CHEAP 3, FAIR 1;
+  - on FY17's $0.04 (52 dates): $9.61-32.72 is 240-818x against a median of 249-290x (the days of 2017-2018 on the same four cents
+    outweigh FY2011's); FAIR 8 and CHEAP 4 to 2018-04-20, RICH on the 40 after as the price leaves $10-13;
+  - on FY18's $0.32 and FY19's $0.30 (104 dates): $22.01-95.92 is 69-320x against a median of 31-80x; RICH on all 104;
+  - on FY20's $2.06 (49 dates): $74.59-155.41 is 36-75x against a median of 40-47x, with BASE at +36% to +92% from the guides; CHEAP 22,
+    FAIR 27.
+- **BEAR** is the 0% cap while the history has no consecutive years (to the Q4 2019 print), then FY2018 to FY2019's -6.2%, capped at 0%;
+  **BULL** is BASE's rate in 2018 (FY2011 to FY2017 is a decline), the FY2011-FY2018 and FY2011-FY2019 CAGRs at least BASE, then the
+  FY2011-FY2020 CAGR (+13.3%/yr) at least BASE; **XBULL** is FY2018 to FY2020's +153.7%/yr from the Q4 2020 print.
+- **BASE follows the guides:** +52.4% to +62.6% YoY (Q1 2018, on the pre-ASC 606 year-ago quarter) to -27.1% to -21.1% (Q1 2019),
+  +44.5% to +51.5% (Q4 2019) and +73.6% to +91.5% (Q1-Q2 2021), each less the dilution.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline, `sens_amd_1821.py`; no
+outcome consulted):
+- FY2020 excluded by the mirror test on its tax benefit alone (the debt loss read as recurring): 49 classes (22 CHEAP and 27 FAIR to RICH,
+  2021-01-28 to 2021-12-31), 49 tiers; the batch's largest call;
+- FY2020 at GAAP less the release's stated $1.07 ($0.99, a derived figure): 38 classes (20 CHEAP to FAIR, 18 FAIR to RICH, 2021), 23 tiers;
+- a five-year P/E window: 29 classes (15 FAIR to CHEAP, 11 RICH to CHEAP, 3 RICH to FAIR, 2018-01-26 to 2021-10-01), 26 tiers;
+- every signal at its BEAR value: 28 classes (18 FAIR to RICH, 7 CHEAP to FAIR, 3 CHEAP to RICH), no tier; at XBULL 1 class, no tier;
+- FY2017 excluded as distorted (the THATIC licensing gain read as a listed one-off): 12 classes (2018-02-09 to 2018-05-25), 4 tiers;
+- the 2018 guides read on the ASC 606 year-ago quarters (the stated rates): 11 classes (2018-02-01 to 2018-05-11), 19 tiers;
+- no numeric guide (the latest quarter's growth on every date): 7 classes (2018-02-01 to 2018-03-16), 17 tiers;
+- FY2017 restated only from the FY2018 10-K; the fiscal-year revenue guides as BASE: no class, 2 tiers each.
+
+Judgement calls that could carry hindsight:
+- FY2020 kept at GAAP $2.06 with its $1,301M tax benefit, by $24M with every listed line summed (49 classes the other way), as no
+  filing prints the year without only the benefit;
+- FY2017 kept at $0.04 with the THATIC licensing gain read as recurring, which makes a four-cent year the anchor of 2018 (12 classes the
+  other way), and its ASC 606 restatement read from the Q4 2018 release;
+- the 2018 guides against the year-ago quarters as first published, not on the ASC 606 basis the releases state (11 classes), and the
+  Q1-Q3 2018 inventory gaps across the same seam;
+- the fiscal-year revenue guides as display only (the r2 order; no class);
+- the signals and DURABLE as before, and the 2020 themes (EV, CRYPTO) read as out of scope on AMD's own 10-K words, by a builder who knows
+  how AMD's stock and Xilinx deal went after 2021.
+
+The hindsight results are in `staging/retrospective/AMD/FINDINGS.md`: hypotheses, never inputs.
+
 ## ADBE (Adobe Systems Incorporated): the fifty-sixth ticker, in staging, 2008-2009
 
 The ADBE series is built apart from the other fifty-five and shares nothing with them but the machinery: its own fact sheet

@@ -289,7 +289,8 @@ raw figures are absurd, with absurd full-year actuals for the year after the lat
 print whose full-year actuals exclude its own year, a later guide for every quarter guided before CUTOFF, as a stated level and in
 words, planted words for every guided quarter, and a later vintage excluding a year with planted texts, figures, kind and window
 start; from AMD 2010-2013 also planted cloud words on the later vintage; from AMD 2014-2017 planted readings for the themes live
-from 2015 on the later vintage). Run it on a clean working tree (commit first). Exit code 0 means no model
+from 2015 on the later vintage; from AMD 2018-2021 a planted restatement of the year before on the planted full year, a later
+fiscal-year revenue guide for every year guided before CUTOFF and the cutoff's year and the next, and planted EV and CRYPTO readings). Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -1635,6 +1636,19 @@ try:
         q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
         q4["fy_actual"] = {**fa, "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
         f["prints"].append(q4)
+        # (AMD 2018-2021) the planted full year restates the year before on a new basis ('restates', FY2017 on ASC 606), and a later
+        # fiscal-year revenue guide ('fy_revenue') for every year guided before CUTOFF, the cutoff's year and the next; the planted
+        # copies of real guides carry planted fiscal-year figures
+        fa["restates"] = {str(y0 - 1): {"eps": -9.99, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "excluded_note": "PLANTED",
+                                        "note": "PLANTED"}}
+        pl = [g for g in f["guides"] if g["published"] == later and "level_m" in g]
+        for g in pl:
+            if g.get("fy_revenue"):
+                g["fy_revenue"] = {"fy": g["fy_revenue"]["fy"], "quote": "PLANTED", "growth_pct": [-50.0, -40.0], "reading": "PLANTED"}
+        yrs = {g["fy_revenue"]["fy"] for g in f["guides"] if g.get("fy_revenue")} | {int(cutoff[:4]), int(cutoff[:4]) + 1}
+        for y in sorted(yrs) if pl else []:
+            f["guides"].append({**copy.deepcopy(pl[-1]), "fy_revenue": {"fy": y, "quote": "PLANTED", "growth_pct": [-50.0, -40.0],
+                                                                         "reading": "PLANTED"}})
         # (INTC 2010-2013) the planted full year restates the year before ('prior_eps'), and every print public before CUTOFF gets a
         # later restatement ('restated') with absurd figures; a restatement already public stays
         fa["prior_eps"] = {"fy": y0 - 1, "eps": 9.99, "was": v0["eps_normalized"].get(str(y0 - 1)), "source": last["source"],
@@ -2280,7 +2294,7 @@ try:
         v.update(kind="DURABLE" if v.get("kind") == "CYCLICAL" else "CYCLICAL")
         v.update(cloud_quote="PLANTED", cloud_doc="PLANTED")   # (AMD 2010-2013) planted cloud words, read from CLOUD's live date
         # (AMD 2014-2017) planted readings for the themes live from 2015 (ECOMMERCE, STREAMING, ENERGY_TRANSITION)
-        v.update(theme_reading={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
+        v.update(theme_reading={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})   # +AMD 2018-2021
     if TICKER == "NVDA":   # a later vintage excluding a year, with every per-share figure on a planted share basis before every split
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
         v["share_basis"] = {y: "1990-01-01" for y in v["eps_normalized"]}

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMD  ·  Advanced Micro Devices, Inc.  ·  $27.35  ·  RETROSPECTIVE as of 2018-10-05
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.15  [OVERVALUED]
+  Point-in-time: 9 sources, latest published 2018-10-05; latest print Q2 2018 (Jul 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenue, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2018E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Computing and Graphics        $  3.13  $ 3.13  $ 3.07    +0.00    -0.06
+    +54.0% revenue in FY17
+  Enterprise, Embedded and Sem  $  2.38  $ 2.38  $ 2.33    +0.00    -0.05
+    -0.2% revenue in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  5.51  $ 5.51  $ 5.40    +0.00    -0.11
+  FY2018E = FY17 $5.329B × (1 + 3.5%: the Q3 2018 revenue guide (Q2 2018 release), YoY, applied to the year (no FY18 revenue guide)); split pro rata to FY17 segment net revenue (FY2017 10-K)
+  Q2 2018 (Jul 25): revenue $1.756B +52.6% YoY (+6.6% QoQ); inventories -10.0%; R&D + MG&A +21.1%;
+  gross margin 37.13% (+359.4bp); operating margin 8.71% (+880.0bp); EPS $0.11 vs $(0.04)
+  Revenue: net revenue $1,756M vs $1,151M a year earlier, $1,647M the quarter before; inventories $750M (2018-06-30) vs $833M a year earlier (the Q2 2017 10-Q); GAAP diluted EPS $0.11 vs $(0.04); shares used in the per-share calculation 1,147M; the year-ago columns on ASC 606 as published, the year-ago inventories from the Q2 2017 10-Q before ASC 606 (a seam); the year-ago quarter with a $25M licensing gain
+  Q3 2018 outlook (Q2 2018 release): revenue $1,650.00M-$1,750.00M ('For the third quarter of 2018, AMD expects revenue to be approximately $1.7 billion, plus or minus $50 million, an increase of approximately 7 percent year-over-year, and non-GAAP gross margin to increase to approximately 38 percent, driven by the sales growth of Ryzen and EPYC products, partially offset by lower sales of GPU products in the blockchain market.') against Q3 2017's $1,643.0M: +0.4% to +6.5% YoY; display only: a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide); the stated year-over-year change is on the year-ago quarter restated for ASC 606, while the level is read against the year-ago quarter as its own release published it (a seam, as published); no fiscal-year revenue, EPS or margin guide
+
+  FY2018E EPS check:  $5.510B × 1.2% pre-tax × (1−30.6%) ÷ 1.147B  =  $0.04  (FY2018E: no EPS guide in numbers, FY17's $0.04 stands)
+  FY2020E BEAR check: $5.510B × 1.2% ÷ 1.284B  =  $0.03  (scenario $0.04)
+  FY2020E BULL check: $5.400B × 1.6% ÷ 1.284B  =  $0.05  (scenario $0.04)
+  Every 1pp of pre-tax margin ≈ $0.033 EPS ≈ $9.32/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -76.0%   ≥-31.0%    ≥15.0%    ≥63.0%    +52.6%  ▲ BULL  ███░
+  Gross margin change                 -2830.0bp  ≥-1240.0bp  ≥350.0bp  ≥1460.0bp  +359.4bp  ▲ BULL  ███░
+  Opex growth less revenue             +89.0pp   ≤48.0pp    ≤6.0pp  ≤-57.0pp   -31.4pp  ▲ BULL  ███░
+  Inventory growth less revenue       +220.0pp  ≤113.0pp    ≤6.0pp  ≤-72.0pp   -62.5pp  ▲ BULL  ███░
+  Operating margin change             -8630.0bp  ≥-4390.0bp  ≥-150.0bp  ≥3880.0bp  +880.0bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $27.35 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj -0.30  →  Adj composite 2.60  →  Gap -1.15  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 net revenue +24.7%, gross margin 34.2%; Q2 gross margin 37.13% (+359bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 683.8x FY18E vs a 279.7x 7.8-yr ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q3 2018 revenue guide (Q2 2018 release) +0.4-6.5% vs a 1.1% 9-yr median  (+0.23 × 20%  =  +0.046)
+    +  Cash, cash equivalents and marketable securities $0.983B, long-term debt $1,170M and short-term debt or the current portion $223M (Long-term debt, net; Short-term debt) (Q2 2018), FY17 free cash flow $(0.045)B (net cash provided by (used in) operating activities $68M less purchases of property and equipment $113M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +52.6%    -76.0%  -128.6%  Price competition and a weak PC marke…
+  Gross margin change                 +359.4bp  -2830.0bp  -3189.4bp  Average selling prices fall faster th…
+  Opex growth less revenue             -31.4pp   +89.0pp  +120.4pp  R&D and MG&A do not come down with re…
+  Inventory growth less revenue        -62.5pp  +220.0pp  +282.5pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +880.0bp  -8630.0bp  -9510.0bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$3.55  (model)  /  $0.36 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: revenue went from +39.8% (Q1 2018) to +52.6% YoY (Q2 2018), +6.6% on the quarter before;
+  the bear case needs a downturn in gross margin (+359.4bp now)
+  and inventories (-62.5pp against revenue) giving way. A microprocessor price war shows up in average selling prices and
+  gross margin first; the bear needs it in inventories as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.04  (FY2018E: no EPS guide in numbers, FY17's $0.04 stands)
+  Min viable P/E at panic:          125x  [median of calendar-year P/E lows: 2010 12.0x, 2011 6.8x, 2017 243.8x, 2018 238.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $5.00/share
+  Current $27.35 vs Updated EPP $5.00:  +447%  ⚠ far above floor — large drawdown room
+  Bear $0.36 vs Updated EPP $5.00:  -93%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0      -83.6   BASE floor (vs +53 now)
+  Gross margin change                        -1240.0    -1599.4   BASE floor (vs +359 now)
+  Opex growth less revenue                      48.0      +79.4   BASE floor (vs -31 now)
+  Inventory growth less revenue                113.0     +175.5   BASE floor (vs -62 now)
+  Operating margin change                    -4390.0    -5270.0   BASE floor (vs +880 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.04 × (1+0.0%)² = $0.04
+  At 279x P/E (conservative):  $11.16/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $11.16  (▼16.19 from $27.35)
+  Conservative total return:  -59% over 2yr  = -30%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (683.8x)
+  mean-reverts to 279x. Breakeven at 279x needs FY2020E EPS of $0.10,
+  i.e. 56.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $9.04  –  $34.14  (at 73th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         52% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.55
+  1-sigma range (1yr):  $13.26  –  $41.44  ($27.35 ± 52%)
+  2-sigma range (1yr):  $-0.82  –  $55.52
+  ────────────────────────────────────────────────────────────
+  Bear $0.36 requires:  ~1.9σ price move  (unusual — requires fundamental break)
+  A microprocessor and graphics maker priced against one dominant rival: the stock is +187% off its April
+  low (52 weeks) while revenue went from +39.8% (Q1 2018) to +52.6% YoY (Q2 2018), +6.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.04    9.1x  $   0.36     5.0%      1.2%    +3.8pp  Flat EPS (no EPS change in FY11-FY17 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 to measure: the 0% cap); P/E to its 10th pct
+  BASE        0.04  279.7x  $  11.19    17.6%      4.3%   +13.3pp  EPS -2.3%/yr (Q3 2018 guide YoY + margin + buyback); P/E at its 7.8-yr ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 median
+  BULL        0.04  332.8x  $  13.31    61.3%     15.0%   +46.3pp  EPS -2.3%/yr (FY11-FY17 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.04  401.2x  $  16.05    16.1%     79.5%   -63.3pp  EPS -2.3%/yr (no 2-yr run in FY11-FY17 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $12.73  /  Market EV: $15.24  /  Current: $27.35
+  Conservative EV (2yr, ④): $11.16 + $0.00 divs = $11.16 total value
+  Downside (→ Bear $0.36): 98.7%   Upside (→ Bull $13.31): -51.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $27.35 the market needs $36.17 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 2.60: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +447%    -1.15  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +447%    -1.33  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +447%    -1.15  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +447%    -1.17  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +447%    -1.17  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +447%    -0.85  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +434%    -1.15  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +447%    -1.15  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2018 print (late October) — revenue against the Q3 2018 revenue guide (Q2 2018 release): +0.4-6.5% YoY
+  (2) Gross margin — +359.4bp in Q2 2018: selling prices against unit cost, what must hold if revenue does not
+  (3) The Q3 2018 guide — revenue $1,650.00M-$1,750.00M (+0.4% to +6.5% YoY): AMD guides one quarter at a time, mostly in words
+  (4) Inventories — -10.0% against revenue +52.6% in Q2 2018 (-62.5pp): write-downs follow if selling prices fall below cost
+  (5) Capital structure at 684x — no dividend ('Currently, we do not have any plans to pay dividends on our common stock.', FY2017 10-K) and no repurchase program
+  ✕ AVOID  |  EPP floor $5.00  |  ADD below ~$9.51  |  TRIM above $13.31
+════════════════════════════════════════════════════════════════════════
+

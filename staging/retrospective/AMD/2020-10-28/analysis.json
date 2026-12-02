@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AMD",
+ "company": "Advanced Micro Devices, Inc.",
+ "as_of": "2020-10-28",
+ "price_date": "2020-10-28",
+ "price": 76.4,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with AMD's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are a global semiconductor company.' 'Intel Corporation’s dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only); no disruption theme in the registry is live for a microprocessor and graphics maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; the FY2019 10-K names cloud computing only as a market AMD's server processors serve: 'Servers are also used in cloud computing, which is a computing model where data, applications and services are delivered over the internet or an intranet which can be rapidly provisioned and released with minimal effort.', the NVDA FY2013 and AVGO FY2012 reading; ECOMMERCE: the FY2019 10-K does not mention e-commerce, and AMD is a chip supplier, not a physical retailer; STREAMING: the FY2019 10-K does not use the word streaming; AMD sells no pay-TV; ENERGY_TRANSITION: the FY2019 10-K names no climate change, greenhouse gas, carbon or fossil fuel (its one 'climate' is the business climate of the goodwill test); AMD holds no reserves and refines nothing; EV: the FY2019 10-K names no electric vehicle; it names autonomous driving only as an application of AMD's GPUs '(e.g., cryptocurrency mining and autonomous driving).', and AMD makes no combustion powertrain, auto part or fuel; CRYPTO: the FY2019 10-K names cryptocurrency mining as a source of demand for AMD's GPUs: 'In addition, the GPU market has at times seen elevated demand due to the application of GPU products to cryptocurrency mining.'; AMD is no payments network, bank, exchange or remittance business (the NVDA reading: its own market, not a substitute)), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'We are a global semiconductor company.' 'Intel Corporation’s dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only); no disruption theme in the registry is live for a microprocessor and graphics maker on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; the FY2019 10-K names cloud computing only as a market AMD's server processors serve: 'Servers are also used in cloud computing, which is a computing model where data, applications and services are delivered over the internet or an intranet which can be rapidly provisioned and released with minimal effort.', the NVDA FY2013 and AVGO FY2012 reading; ECOMMERCE: the FY2019 10-K does not mention e-commerce, and AMD is a chip supplier, not a physical retailer; STREAMING: the FY2019 10-K does not use the word streaming; AMD sells no pay-TV; ENERGY_TRANSITION: the FY2019 10-K names no climate change, greenhouse gas, carbon or fossil fuel (its one 'climate' is the business climate of the goodwill test); AMD holds no reserves and refines nothing; EV: the FY2019 10-K names no electric vehicle; it names autonomous driving only as an application of AMD's GPUs '(e.g., cryptocurrency mining and autonomous driving).', and AMD makes no combustion powertrain, auto part or fuel; CRYPTO: the FY2019 10-K names cryptocurrency mining as a source of demand for AMD's GPUs: 'In addition, the GPU market has at times seen elevated demand due to the application of GPU products to cryptocurrency mining.'; AMD is no payments network, bank, exchange or remittance business (the NVDA reading: its own market, not a substitute)), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; +778% to EPP floor; model-vs-market gap -1.48; conservative 2yr -48%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 8.7,
+  "epp_gap_pct": 778.2,
+  "epp_adj": -0.3,
+  "proxy_composite": 2.65,
+  "sca": 0.1,
+  "adj_composite": 2.45,
+  "market_composite": 3.93,
+  "adj_gap": -1.48,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -48.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.26,
+    "pe": 9.7,
+    "price": 2.52,
+    "desc": "EPS -6.2%/yr (worst year FY11-FY19 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.56,
+    "pe": 73.4,
+    "price": 41.1,
+    "desc": "EPS +36.4%/yr (Q4 2020 guide YoY + margin + buyback); P/E at its 9.8-yr ex-FY10 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 median"
+   },
+   "BULL": {
+    "eps": 0.56,
+    "pe": 122.4,
+    "price": 68.54,
+    "desc": "EPS +36.4%/yr (FY11-FY19 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.56,
+    "pe": 182.5,
+    "price": 102.2,
+    "desc": "EPS +36.4%/yr (no 2-yr run in FY11-FY19 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17: BULL's rate); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 778.2,
+   "adj_gap": -1.48,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.83,
+   "epp_gap_pct": 778.2,
+   "adj_gap": -0.36,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 778.2,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 778.2,
+   "adj_gap": -1.32,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 778.2,
+   "adj_gap": -1.3,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 778.2,
+   "adj_gap": -1.18,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 695.8,
+   "adj_gap": -1.48,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 778.2,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AMD (retrospective, 2020-10-28) ✕ AVOID — Ratio B infx (96.7% downside to Bear $2.52 / -10.3% upside to Bull $68.54) | Adj composite 2.45 vs market 3.93: gap -1.48 [OVERVALUED] | +778% above the EPP floor $8.70 (29x FY20E $0.30) | Conservative 2-yr case: -48.2% total (-24.1%/yr) | At 254.7x FY20E the 15% hurdle price $101.04 sits above the BULL case; revenue +55.5% YoY in Q3 2020, forward revenues +36.3-45.7% (Q4 2020 revenue guide (Q3 2020 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AMD136",
+   "published": "2020-02-05",
+   "filed": "2020-02-04 17:21 ET, after the close",
+   "title": "AMD FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000008/amdform10-kfy2019.htm",
+   "supports": "the FY2019 history vintage (EPS, net revenue, diluted shares, margins, segments, cash flow, Items 1, 1A and 5)"
+  },
+  {
+   "id": "AMD120",
+   "published": "2020-01-29",
+   "filed": "2020-01-28 16:17 ET, after the close",
+   "title": "AMD Q4 2019 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000006/q419991.htm",
+   "supports": "the Q4 2019 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD121",
+   "published": "2020-04-29",
+   "filed": "2020-04-28 16:29 ET, after the close",
+   "title": "AMD Q1 2020 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000048/q12020991.htm",
+   "supports": "the Q1 2020 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD122",
+   "published": "2019-05-02",
+   "filed": "2019-05-01 16:36 ET, after the close",
+   "title": "AMD Q1 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000045/amd0330201910q.htm",
+   "supports": "the Q1 2019 quarter-end inventories, the year-ago column of the Q1 2020 print's inventory signal"
+  },
+  {
+   "id": "AMD123",
+   "published": "2020-07-29",
+   "filed": "2020-07-28 16:20 ET, after the close",
+   "title": "AMD Q2 2020 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000101/q22020991.htm",
+   "supports": "the Q2 2020 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD124",
+   "published": "2019-08-01",
+   "filed": "2019-07-31 16:27 ET, after the close",
+   "title": "AMD Q2 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000104/amd0629201910q.htm",
+   "supports": "the Q2 2019 quarter-end inventories, the year-ago column of the Q2 2020 print's inventory signal"
+  },
+  {
+   "id": "AMD125",
+   "published": "2020-10-27",
+   "filed": "2020-10-27 06:34 ET, before the open",
+   "title": "AMD Q3 2020 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248820000161/q32020991.htm",
+   "supports": "the Q3 2020 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  {
+   "id": "AMD126",
+   "published": "2019-10-31",
+   "filed": "2019-10-30 16:17 ET, after the close",
+   "title": "AMD Q3 2019 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000159/amd0928201910q.htm",
+   "supports": "the Q3 2019 quarter-end inventories, the year-ago column of the Q3 2020 print's inventory signal"
+  },
+  {
+   "id": "AMD99",
+   "published": "2014-12-10",
+   "filed": "2014-12-09 16:24 ET, after the close",
+   "title": "AMD 8-K of 2014-12-09 (Item 3.01): the transfer of the listing of its common stock to NASDAQ",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312514437727/d834230d8k.htm",
+   "supports": "NASDAQ: AMD from January 2, 2015 (display only)"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-10-28",
+   "title": "Yahoo Finance daily prices, AMD and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AMD/history",
+   "supports": "close $76.40 as traded on AS_OF, 52-week range, realized vol, beta, the 9.8-yr ex-FY10 ex-FY12 ex-FY13 ex-FY14 ex-FY15 ex-FY16 ex-FY17 P/E distribution from 2010-12-27"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

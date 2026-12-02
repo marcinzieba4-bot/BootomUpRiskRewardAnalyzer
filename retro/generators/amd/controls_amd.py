@@ -7,7 +7,8 @@ after it changes (a fact that changes nothing is 'inert').
 
 The generic retro/tools/controls.py alters a print's eps_q and a guide's eps/revenue fields; AMD's guides are next-quarter dollar
 levels and words, so here each print's quarter EPS is raised by $0.01, each Q4 print's full-year revenue by $0.5B, each vintage's
-FY2005 EPS by $0.01 and its last year's revenue by $0.5B, each numeric guide's quote and each words guide's words changed.
+FY2005 EPS by $0.01 and its last year's revenue by $0.5B, each numeric guide's quote and each words guide's words changed; from AMD
+2018-2021 also each restated prior year's revenue (+$0.5B) and each numeric fiscal-year revenue guide (+10pp).
 """
 import argparse
 import contextlib
@@ -57,6 +58,10 @@ for i, p in enumerate(facts0["prints"]):
             cs.append((f"{p['quarter']} print, full-year revenue +$0.5B", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(
                            revenue_usd_b=round(f["prints"][i]["fy_actual"]["revenue_usd_b"] + 0.5, 3))))
+        for ry in (p.get("fy_actual") or {}).get("restates", {}):        # (AMD 2018-2021) a restated prior year
+            cs.append((f"{p['quarter']} print, restated FY{ry} revenue +$0.5B", p["published"],
+                       lambda f, i=i, ry=ry: f["prints"][i]["fy_actual"]["restates"][ry].update(
+                           revenue_usd_b=round(f["prints"][i]["fy_actual"]["restates"][ry]["revenue_usd_b"] + 0.5, 3))))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         y, yr = max(v["eps_normalized"]), max(v["revenue_usd_b"])
@@ -72,6 +77,10 @@ for i, g in enumerate(facts0["guides"]):
     else:
         cs.append((f"{g['quarter']} guide of {g['published']} ({g['doc']}), quote changed", g["published"],
                    lambda f, i=i: f["guides"][i].update(quote="CONTROL")))
+        if (g.get("fy_revenue") or {}).get("growth_pct"):                  # (AMD 2018-2021) the fiscal-year revenue guide
+            cs.append((f"FY{g['fy_revenue']['fy']} revenue guide of {g['published']} ({g['doc']}), +10pp", g["published"],
+                       lambda f, i=i: f["guides"][i]["fy_revenue"].update(
+                           growth_pct=[x + 10 for x in f["guides"][i]["fy_revenue"]["growth_pct"]])))
 try:
     base = build_all(facts0)
     bad = live = 0

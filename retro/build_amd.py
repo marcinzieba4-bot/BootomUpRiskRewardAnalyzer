@@ -38,6 +38,13 @@ first year still in it (FY2004 from the Q4 2014 print, FY2005 from Q4 2015, FY20
 ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on each 10-K's own words ('theme_reading') and are out of scope; the
 listing moves to NASDAQ on 2015-01-02 (the 'listings' record from the 8-K of 2014-12-09; display only).
 
+2018-2021 (retro/README.md, "AMD 2018-2021"): FY2017-FY2020 are profits kept at GAAP by the one-off tests, so a Q4 print's year can
+carry EPS; the Q4 2018 release republishes FY2017 on ASC 606 as a loss ('fy_actual.restates': from that print to the FY2018 10-K the
+restated year replaces the vintage's, a loss leaving the EPS history as a gap); each release guides the next quarter's revenue as a
+dollar level plus or minus a stated amount ('level_stated'), and from Q4 2019 the fiscal-year revenue growth guide ('fy_revenue', on
+the next-quarter guide of the same release) sets the segment bridge's total only (display: the r2 order puts the next quarter first,
+the ADBE rule); EV (2020-01-01) and CRYPTO (2020-10-21) are read on each 10-K's own words and are out of scope.
+
 Usage
   python3 retro/build_amd.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_amd.py --weekly 2009-01-05 2009-12-31
@@ -71,7 +78,8 @@ RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (
 # quarter's revenue, 'seq_pct' on 'base_sales_m'; and an estimate for a quarter just ended, the TMO rule); any other field needs its
 # encoding decided first
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "level_m", "seq_pct", "base_quarter", "base_sales_m",
-              "prior_label", "prior_sales_m", "prior_source", "yoy_pct", "quote", "display", "words", "estimate_after_end"}
+              "prior_label", "prior_sales_m", "prior_source", "yoy_pct", "quote", "display", "words", "estimate_after_end",
+              "fy_revenue"}
 
 
 def fiscal_year_end(n):
@@ -244,6 +252,17 @@ def build(as_of, facts, raw, spx, engine, out):
             y = str(a["fy"])
             if a["eps_normalized"] is None:           # a loss year: reported, but out of the EPS history
                 h.update(eps_excluded={**h.get("eps_excluded", {}), y: a["excluded_note"]})
+            for ry, r in sorted((a.get("restates") or {}).items()):   # (AMD 2018-2021) a prior year the Q4 release
+                # republishes on a new basis (FY2017 on ASC 606 in the Q4 2018 release): it replaces the vintage's until the next 10-K
+                h.update(revenue_usd_b={**h["revenue_usd_b"], ry: r["revenue_usd_b"]},
+                         diluted_shares_m={**h["diluted_shares_m"], ry: r["diluted_shares_m"]},
+                         normalization=f'{h["normalization"]}; {r["note"]}')
+                if r["eps"] < 0:
+                    h.update(eps_normalized={k: v for k, v in h["eps_normalized"].items() if k != ry},
+                             eps_excluded={**h.get("eps_excluded", {}), ry: r["excluded_note"]})
+                else:
+                    h.update(eps_normalized={**h["eps_normalized"], ry: r["eps"]},
+                             eps_excluded={k: v for k, v in h.get("eps_excluded", {}).items() if k != ry})
             h.update(fy_label=a["fy_label"],
                      eps_normalized={**h["eps_normalized"], **({y: a["eps_normalized"]} if a["eps_normalized"] is not None else {})},
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
@@ -317,6 +336,18 @@ def build(as_of, facts, raw, spx, engine, out):
                       + "; the latest quarter's revenue growth stands in (the UNP rule); no fiscal-year revenue, EPS or margin guide")
         cat3 = (f"(3) A {next_q} revenue guide — none in numbers" + (f"; the {w['doc']} says '{w['words']}'" if w else ""))
         guide_ids = [w["source"]] if w else []
+    # (AMD 2018-2021) the fiscal-year revenue growth guide in force for the current year: the segment bridge's total only (display;
+    # the r2 order puts the next quarter first, the ADBE rule); a fiscal year's revenue in words gives no field
+    fyg = [g for g in facts.get("guides", []) if g["published"] <= as_of and g.get("fy_revenue", {}).get("fy") == cur_fy]
+    fy_rev_guide = fyg[-1] if fyg else None
+    fy_rev_num = fy_rev_guide["fy_revenue"]["growth_pct"] if fy_rev_guide else None
+    if fy_rev_guide:
+        fr = fy_rev_guide["fy_revenue"]
+        fy_rev_text = (f"{fy_now} revenue ({fy_rev_guide['doc']}): '{fr['quote']}' ("
+                       + (f"{_range(fy_rev_num)}: " if fy_rev_num else "") + f"{fr['reading']})")
+        guide_text = guide_text.replace("; no fiscal-year revenue, EPS or margin guide",
+                                        f"; {fy_rev_text}; no EPS or operating margin guide")
+        guide_ids.append(fy_rev_guide["source"])
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -377,7 +408,7 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     # (AMD 2014-2017) ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are read on the vintage's
     # own 10-K words ('theme_reading'): none names AMD's business, so each is out of scope and the watch list stays empty
-    later = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")
+    later = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")   # (AMD 2018-2021) EV and CRYPTO read alike
     assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD", *later}, (as_of, "a live theme needs its scope reading for AMD first", live)
     if [k for _, k, _ in live] != ["OFFSHORE"]:
         assert h.get("cloud_quote"), (as_of, "CLOUD is live: the vintage needs its cloud reading")
@@ -493,8 +524,8 @@ FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, 
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = {fy_margin_base}
-FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.4f}
-FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
+FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fy_rev_num or fwd) / 2 / 100):.4f}
+FY_REVENUE_LABEL = {R(f"the {fy_now} revenue growth guide ({fy_rev_guide['doc']}), {_range(fy_rev_num)}" if fy_rev_num else f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
