@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  INTC  ·  Intel Corporation  ·  $54.22  ·  RETROSPECTIVE as of 2021-09-24
+  Signal: ◐ WATCHLIST   Ratio B: 1.32x   Adj gap: -0.08  [FAIRLY VALUED]
+  Point-in-time: 13 sources, latest published 2021-09-24; latest print Q2 2021 (Jul 22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenue, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2021E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Client Computing Group        $ 41.74  $41.74  $45.28    +0.00    +3.54
+    +7.8% revenue in FY20
+  Data Center Group             $ 27.20  $27.20  $29.50    +0.00    +2.30
+    +11.2% revenue in FY20
+  Non-Volatile Memory Solution  $  5.58  $ 5.58  $ 6.06    +0.00    +0.48
+    +22.8% revenue in FY20
+  Internet of Things            $  4.14  $ 4.14  $ 4.49    +0.00    +0.35
+    -15.4% revenue in FY20
+  Programmable Solutions Group  $  1.93  $ 1.93  $ 2.09    +0.00    +0.16
+    -6.7% revenue in FY20
+  All other                     $  0.54  $ 0.54  $ 0.59    +0.00    +0.05
+    +80.6% revenue in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 81.13  $81.13  $88.01    +0.00    +6.88
+  FY2021E = FY20 $77.867B × (1 + 4.2%: the Q3 2021 revenue guide (Q2 2021 release), YoY, applied to the year (no FY21 revenue guide)); split pro rata to FY20 operating segment net revenue (FY2020 10-K)
+  Q2 2021 (Jul 22): revenue $19.631B -0.5% YoY (-0.2% QoQ); inventories -1.7%; R&D + SG&A +10.7%;
+  gross margin 57.08% (+382.4bp); operating margin 28.25% (-62.7bp); EPS $1.24 vs $1.19
+  Revenue: net revenue $19,631M vs $19,728M a year earlier, $19,673M the quarter before; inventories $8,817M (2021-06-26) vs $8,969M a year earlier (the year-ago quarter's release); GAAP diluted EPS $1.24 vs $1.19; diluted shares 4,084M; the NAND memory business, agreed to be sold to SK hynix (2020-10-20; first closing after the range), in the GAAP figures as published; charges stay in, as published: 'Restructuring and other charges | 346 | 9 | 2,555 | 171' (a separate operating-expense line, outside R&D plus MG&A); the release's non-GAAP figures exclude the acquisition-related adjustments (the amortization of acquisition-related intangibles above all, which recurs) together with restructuring and other charges, divestiture gains and the tax reform items, so the figures are GAAP (the AVGO and PFE rule) (and from 2021 the NAND business)
+  Q3 2021 outlook (Q2 2021 release): revenue approximately $19,100.0M, a point ('Revenue | $19.1 billion | $18.2 billion') against Q3 2020's $18,333.0M: +4.2% YoY; display only: 'Approximately | Approximately'; FY21 outlook (Q2 2021 release), the GAAP column: 'Earnings per share | $4.09 | $4.80' (a point, FY2021E); 'Gross Margin | 54.2% | 56.5%' is a gross margin, not an operating margin: no guided step (the AAPL gross-margin rule); the non-GAAP columns display only (they exclude the NAND business and remove recurring amortization); the fiscal-year revenue outlook ('Revenue | $77.6 billion | $73.5 billion') display only (the next-quarter guide is BASE)
+
+  FY2021E EPS check:  $81.130B × 32.2% pre-tax × (1−16.7%) ÷ 4.084B  =  $5.33  (FY2021E: GAAP EPS guide approximately $4.09, a point (Q2 2021 release))
+  FY2023E BEAR check: $81.130B × 32.2% ÷ 3.861B  =  $5.64  (scenario $3.22)
+  FY2023E BULL check: $88.010B × 32.6% ÷ 3.861B  =  $6.19  (scenario $4.81)
+  Every 1pp of pre-tax margin ≈ $0.166 EPS ≈ $2.07/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -55.0%   ≥-21.0%    ≥12.0%    ≥20.0%     -0.5%  ◦ BASE  ██░░
+  Gross margin change                 -2790.0bp  ≥-1330.0bp  ≥130.0bp  ≥700.0bp  +382.4bp  ▲ BULL  ███░
+  Opex growth less revenue             +35.0pp   ≤19.0pp    ≤4.0pp   ≤-9.0pp   +11.2pp  ◦ BASE  ██░░
+  Inventory growth less revenue        +91.0pp   ≤47.0pp    ≤3.0pp  ≤-18.0pp    -1.2pp  ▲ BULL  ███░
+  Operating margin change             -4610.0bp  ≥-2230.0bp  ≥140.0bp  ≥860.0bp   -62.7bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   2.48 / 4.00  (back-solved from $54.22 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 2.40  →  Gap -0.08  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY20 net revenue +8.2%, gross margin 56.0%; Q2 gross margin 57.08% (+382bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 13.3x FY21E vs a 12.5x 10-yr median (61st percentile of its own range)  (-0.18 × 25%  =  -0.045)
+    -  Growth vs own history: Q3 2021 revenue guide (Q2 2021 release) +4.2% vs a 5.7% 9-yr median  (-0.15 × 20%  =  -0.030)
+    +  Cash and short-term investments $7.760B, short-term and long-term debt $35.409B (Q2 2021), FY20 free cash flow $21.125B (net cash provided by operating activities $35,384M less additions to property, plant and equipment $14,259M), dividend $1.39 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -0.5%    -55.0%  -54.5%  PC builds and channel destocking cut …
+  Gross margin change                 +382.4bp  -2790.0bp  -3172.4bp  Underloaded factories, start-up costs…
+  Opex growth less revenue             +11.2pp   +35.0pp  +23.8pp  R&D and MG&A do not come down with re…
+  Inventory growth less revenue         -1.2pp   +91.0pp  +92.2pp  Inventory builds ahead of demand: wri…
+  Operating margin change              -62.7bp  -4610.0bp  -4547.3bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$41.69  (model)  /  $32.52 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from -0.8% (Q1 2021) to -0.5% YoY (Q2 2021), -0.2% on the quarter before;
+  the bear case needs a downturn in gross margin (+382.4bp now)
+  and inventories (-1.2pp against revenue) giving way. A PC downturn shows up in the next quarter's revenue outlook and in
+  inventories first; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.09  (FY2021E: GAAP EPS guide approximately $4.09, a point (Q2 2021 release))
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2011 8.6x, 2012 9.1x, 2013 10.7x, 2014 10.2x, 2015 11.1x, 2016 13.3x, 2017 16.8x, 2018 9.5x, 2019 9.2x, 2020 8.9x, 2021 12.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $40.90/share
+  Current $54.22 vs Updated EPP $40.90:  +33%  moderate distance to floor
+  Bear $32.52 vs Updated EPP $40.90:  -20%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -21.0      -20.5   BASE floor (vs -0 now)
+  Gross margin change                        -1330.0    -1712.4   BASE floor (vs +382 now)
+  Opex growth less revenue                      19.0       +7.8   BASE floor (vs +11 now)
+  Inventory growth less revenue                 47.0      +48.2   BASE floor (vs -1 now)
+  Operating margin change                    -2230.0    -2167.3   BASE floor (vs -63 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.09 × (1+5.0%)² = $4.51
+  At 12x P/E (conservative):  $54.08/share
+  + Cumul. dividends (2yr):  +$2.86/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $54.08  (▼0.14 from $54.22)
+  Conservative total return:  +5% over 2yr  = +3%/yr
+
+  5.0% EPS growth is what is left once the premium multiple (13.3x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2023E EPS of $4.28,
+  i.e. 2.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $43.61  –  $68.49  (at 43th pct of range)
+  Annual dividend:      $1.39/share  (yield 2.6%)
+  Realized vol:         33% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.22
+  1-sigma range (1yr):  $36.44  –  $72.00  ($54.22 ± 33%)
+  2-sigma range (1yr):  $18.65  –  $89.79
+  ────────────────────────────────────────────────────────────
+  Bear $32.52 requires:  ~1.2σ price move  (within normal vol range)
+  A microprocessor maker whose volumes follow PC builds: the stock is +23% off its October
+  low (52 weeks) while revenue went from -0.8% (Q1 2021) to -0.5% YoY (Q2 2021), -0.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.22   10.1x  $  32.52    12.0%      9.6%    +2.4pp  EPS -11.3%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct
+  BASE        4.68   12.5x  $  58.50    42.0%     33.6%    +8.4pp  EPS +7.0%/yr (Q3 2021 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        4.81   14.7x  $  70.71    38.7%     47.7%    -9.1pp  EPS +8.4%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       9.68   17.4x  $ 168.43     7.3%      9.0%    -1.7pp  EPS +53.8%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $68.12  /  Market EV: $71.73  /  Current: $54.22
+  Conservative EV (2yr, ④): $54.08 + $2.86 divs = $56.94 total value
+  Downside (→ Bear $32.52): 40.0%   Upside (→ Bull $70.71): 30.4%   Ratio B 1.32x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $54.22 the market needs $71.71 in two years —
+  above the BULL case. That is a market composite of 2.48 against a model
+  read of 2.40: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.32x     +33%    -0.08  FAIRLY VALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.63x     +33%    +0.37  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.84x     +33%    -0.48  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.11x     +33%    +0.00  FAIRLY VALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.58x     +33%    -0.16  FAIRLY VALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.32x     +33%    +0.22  MODESTLY UNDERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.32x      +2%    -0.08  FAIRLY VALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.32x     +33%    +0.14  FAIRLY VALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2021 print (October) — revenue against the Q3 2021 revenue guide (Q2 2021 release): +4.2% YoY
+  (2) Gross margin — +382.4bp in Q2 2021: factory loading, unit costs and start-up costs, what must hold if revenue does not
+  (3) The Q3 2021 guide — revenue approximately $19,100.0M, a point (+4.2% YoY): Intel guides one quarter at a time, in revenue
+  (4) Inventories — -1.7% against revenue -0.5% in Q2 2021 (-1.2pp): factory loading and write-offs follow if orders slow
+  (5) Capital structure at 13x — 'During 2020, we repurchased $14.2 billion of common stock under our authorized common stock repurchase program, compared to $13.6 billion in 2019.' (FY2020 10-K)
+  ◐ WATCHLIST  |  EPP floor $40.90  |  ADD below ~$49.73  |  TRIM above $70.71
+════════════════════════════════════════════════════════════════════════
+

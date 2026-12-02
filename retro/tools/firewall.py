@@ -1613,6 +1613,25 @@ try:
                 "eps_pm_pct": 1.0, "eps_range": [round(0.01 * 0.99, 4), round(0.01 * 1.01, 4)], "eps_row": "PLANTED",
                 "op_income_m": 1.0, "op_income_row": "PLANTED", "revenue_m": 100.0, "revenue_row": "PLANTED",
                 "revenue_basis": "PLANTED", "op_margin": 1.0, "pending": "PLANTED"})
+        # (INTC 2018-2021) for every fiscal year guided before CUTOFF and the planted years: a later 'Approximately' guide with a stated
+        # operating margin, a later one with a gross margin only and a planted one-off, and a later withdrawal; and a later point
+        # guide ('Approximately') for every quarter guided before CUTOFF, valid so it would reach a model
+        for y in sorted({g["fy"] for g in f.get("fy_guides", []) if g["published"] < cutoff} | {y0, 2098}):
+            f["fy_guides"].append({
+                "fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_center": 0.02, "eps_pm": None,
+                "eps_pm_pct": None, "eps_point": True, "eps_range": [0.02, 0.02], "eps_row": "PLANTED", "revenue_m": 100.0,
+                "revenue_row": "PLANTED", "revenue_basis": "PLANTED", "op_margin": 2.0, "op_margin_row": "PLANTED",
+                "op_margin_stated": True, "pending": "PLANTED"})
+            f["fy_guides"].append({
+                "fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_center": 0.03, "eps_pm": None,
+                "eps_pm_pct": None, "eps_point": True, "eps_range": [0.03, 0.03], "eps_row": "PLANTED", "revenue_m": 100.0,
+                "revenue_row": "PLANTED", "revenue_basis": "PLANTED", "op_margin": None, "gross_margin_row": "PLANTED",
+                "one_off_in": "PLANTED"})
+            f["fy_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "withdrawn": "PLANTED"})
+        for g in [g for g in f["guides"] if g["published"] < cutoff and "words" not in g]:
+            f["guides"].append({**{k: v for k, v in copy.deepcopy(g).items() if k not in ("level_pm_m", "level_pm_pct")},
+                                "published": later, "doc": "PLANTED", "level_point": True, "level_center_m": 0.5, "level_m": [0.5, 0.5],
+                                "prior_sales_m": 1.0, "yoy_pct": [-50.0, -50.0], "quote": "PLANTED", "display": "PLANTED"})
     if TICKER == "AMD":    # (the MU plants) a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins),
                            # as a valid stated level (so it would reach a model) and in words, and planted words for every guided quarter
         for g in [g for g in f["guides"] if g["published"] < cutoff]:
@@ -2281,6 +2300,10 @@ try:
                  groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02",
                  kind="DURABLE" if v.get("kind") == "CYCLICAL" else "CYCLICAL", cloud_quote="PLANTED")   # (INTC 2010-2013) cloud
         v["theme_words"] = {"ENERGY_TRANSITION": "PLANTED", "absent": ["e-commerce", "streaming"]}   # (INTC 2014-2017) theme words
+        # (INTC 2018-2021) the later vintage's cloud market words and its streaming, electric-vehicle and crypto readings planted
+        v.update(cloud_market="PLANTED")
+        v["theme_words"].update(STREAMING="PLANTED", EV="PLANTED", absent=["e-commerce", "electric vehicles", "cryptocurrency",
+                                                                           "blockchain"])
     if TICKER == "AMD":    # (the MU plants) a later vintage excluding a year and readmitting none, with planted texts, figures, kind
                            # and window start
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
