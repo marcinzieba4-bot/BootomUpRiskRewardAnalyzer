@@ -46803,6 +46803,197 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/AMD/FINDINGS.md`: hypotheses, never inputs.
 
+### AMD 2022-2026: FY2021-FY2025 kept at GAAP, three statement years per 10-K, Xilinx and ZT Systems as published, dollar-level guides
+
+256 weekly dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches), none refused, on the same method,
+engine and AMD's 2008-2009 rule-T thresholds. This is AMD's last range (987 dates in all). The fact sheet only gains facts:
+`retro/generators/amd/gen_amd_2226.py` appends to the sheet `gen_amd_1821.py` writes (every earlier source, vintage, print, guide,
+listing and the rule-T block asserted unchanged; `--check` cuts the committed sheet back to 2021 and reproduces it byte for byte), and
+the 731 earlier models rebuild byte for byte after the builder change below. Built on 2026-12-02 at the owner's request ("do
+retrospective analysis for AMD, 2022-2026. same rules as before"), on the newest code (`claude/happy-thompson-r1il85`, 2878f634), in a
+new session that did not open the 2008-2021 outcomes, `SERIES.md` or `FINDINGS.md`; any AMD profile in `data/business_profiles.json`,
+`scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, not read; the INTC, IBM and ADBE batches are separate.
+
+```bash
+python3 retro/tools/edgar.py index 2488 DIR
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2021-04-01 --to 2026-11-30 --forms 10-Q
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2022-01-01 --to 2026-11-30 --forms 8-K 8-K/A 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2003-01-01 --to 2021-12-31 --forms 10-K       # selftext.py's carried words only
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2009-10-01 --to 2011-02-28 --forms 8-K       # selftext.py's carried words only
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2018-01-01 --to 2021-12-31 --forms 8-K       # selftext.py's carried words only
+python3 -I retro/generators/amd/gen_amd_2226.py DIR                        # on the committed 2008-2021 sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_amd_2226.json              # 487/487
+python3 retro/build_amd.py --weekly 2022-01-03 2026-11-29                   # 256 dates, 2022-01-07 .. 2026-11-27
+python3 retro/generators/amd/controls_amd.py --from 2022-01-01 --to 2026-11-27 --start 2021-10-01 --end 2026-11-27
+python3 retro/generators/amd/sens_amd_2226.py SCRATCH                        # the calls below, classified offline
+for c in 2022-01-01 2022-02-02 2022-02-04 2022-05-04 2022-08-03 2022-10-07 2022-11-02 2022-11-30 2023-02-01 2023-02-28 2023-05-03 \
+         2023-08-02 2023-08-08 2023-11-01 2024-01-31 2024-02-01 2024-05-01 2024-07-31 2024-10-30 2025-02-05 2025-02-06 2025-05-07 \
+         2025-08-06 2025-11-05 2026-02-04 2026-05-06 2026-08-05 2026-11-04 2026-11-28; do
+  python3 retro/tools/firewall.py $c AMD; done
+```
+
+**Data.** A full-data batch: on 2026-12-02 `www.sec.gov`, `data.sec.gov` and `efts.sec.gov` served `retro/tools/edgar.py`'s generic client
+name ("BottomUpRetro research-bot", no contact address), so every figure was read from the filings themselves, by the session's model
+directly, with no delegated transcription: the 20 earnings releases of Q4 2021 to Q3 2026 (8-K exhibit 99.1: statements of operations,
+balance sheets, the GAAP to non-GAAP reconciliations, Current Outlook), the preliminary Q3 2022 release (8-K of 2022-10-06), the
+FY2021-FY2025 10-Ks (Items 1, 1A, 5, 7 and 8), the FY2025 10-K/A, the 10-Qs of Q1 2021 to Q3 2025 for the year-ago quarters'
+inventories, and every other 8-K of 2022-2026 by its items (below). The earnings slides (exhibit 99.2, images) were not needed: the
+release states every outlook figure. The source ids are `AMD141`-`AMD190`; 487 quoted strings (every row behind a print, a vintage and
+a one-off test, every quoted sentence) were checked with `verbatim.py` (487/487). Decided on 2026-12-02, before any 2022-2026 model was
+built or any outcome computed:
+
+- **Listing, name, prices.** Advanced Micro Devices, Inc., NASDAQ: AMD on every date (each 10-K's Item 5: "Our common stock is listed on
+  The NASDAQ Global Select Market (NASDAQ) under the symbol “AMD”."; no `listings` or `company_names` record). Yahoo's series records no
+  factor after the 2000 split, so the close is the price as traded; no `distributions` or `splits` record. No dividend (each 10-K: "The
+  expected dividend yield is zero as the Company does not expect to pay dividends in the near future."). The repurchases (the $8 billion
+  program the Q1 2022 release announces; the quarters' repurchase sentences of Q4 2021 to Q4 2022, `cash_return_text`), the Xilinx
+  merger shares (about 429 million, 2022-02-14), the ZT Systems shares (8,335,849, 2025-03-31) and the OpenAI and Meta warrants (up to
+  160 million shares each, 8-Ks of 2025-10-06 and 2026-02-24, vesting on GPU purchases) reach BASE only through the diluted shares, as
+  published.
+- **Release timing.** Every earnings 8-K was accepted after the close (16:08-16:55 ET) and is dated the next trading day. The FY2021,
+  FY2022 and FY2023 10-Ks were accepted after the close two or more days after their Q4 releases (dated 2022-02-04, 2023-02-28,
+  2024-02-01), so each Q4 print's full year extends the history for a few dates, as before; the FY2024 and FY2025 10-Ks were accepted the
+  evening after their releases (dated 2025-02-06 and 2026-02-04; the FY2025 10-K the same evening as its release, so the vintage wins on
+  the print's own date).
+- **History vintages: the FY2021-FY2025 10-Ks, three statement years each.** Item 6 is "[Reserved]" in every one, so each vintage takes
+  its three years from its statement of operations (EPS, net revenue, diluted shares) and carries the earlier years from the latest
+  earlier vintage (the NVDA, SPGI and CHTR encoding), the ten fiscal years to the latest one (FY2011 leaves with the FY2021 10-K, FY2012
+  to FY2015 one by one). No 10-K restates a carried year (asserted: every reprinted year's revenue and shares equal the carried figures).
+  The 10-K/A of 2026-02-04 corrects MD&A narrative figures only ("Except as described above, this Amendment does not amend, update or
+  change any other items or disclosures contained in the Original Filing."), so it is text, not a vintage.
+- **EPS: GAAP diluted EPS, from continuing operations where reported** (the 2008-2009 rule), as before: the releases' non-GAAP figures
+  also remove stock-based compensation and, from Q1 2022, the amortization of the Xilinx and Pensando intangibles ($3,548M in 2022,
+  $2,254M in 2025), which recur (the AVGO, PFE and V rule). The one-off tests run on the lines each Q4 release's GAAP to non-GAAP net
+  income reconciliation lists, every listed line summed, recurring lines left out (stock-based compensation, the amortization, the equity
+  investee and the (gains) losses on equity investments, read as recurring marks: the PYPL and AMGN reading; the tax line), and the
+  generator asserts each line is read one way or the other:
+  - **FY2021 ($2.57) kept**: the $7M debt loss and $42M of acquisition-related costs are $49M of charges against $3,211M of net income
+    without them.
+  - **FY2022 ($0.84) kept**: the $521M of acquisition-related costs (the Xilinx transaction, its inventory step-up among them) against
+    $1,841M. The Xilinx amortization is a recurring cost of the acquisition, not a listed one-off (measured below: the batch's second
+    largest call).
+  - **FY2023 ($0.53) kept**: $262M of acquisition-related and other costs against $1,116M.
+  - **FY2024 ($1.00) kept**: $187M of acquisition-related and other costs, the $65M inventory loss at a contract manufacturer and the
+    $186M restructuring charge, $438M against $2,079M.
+  - **FY2025 ($2.61 from continuing operations; $2.65 with ZT Systems' manufacturing business, discontinued) kept**: $231M of
+    acquisition-related and other costs, the $67M inventory recovery, the $21M loss contingency and the $853M release of reserves for
+    uncertain tax positions net to $668M of benefits against $3,601M of income from continuing operations without them (the mirror test
+    not met; the tax release alone is $853M against $3,416M). The MI308 export-control charges (about $800M in Q2 2025, $360M released in
+    Q4 2025) are not a reconciling line in any release (the non-GAAP gross margin includes them), so they stay in, as published.
+  - So the anchor is **FY20's $2.06 to 2022-01-28, FY21's $2.57 from 2022-02-03, FY22's $0.84 from 2023-02-02, FY23's $0.53 from
+    2024-02-01, FY24's $1.00 from 2025-02-06 and FY25's $2.61 from 2026-02-05** (the rollover rule: no EPS guide in any filing). FY2016
+    and FY2017 (losses, gaps) stay in the ten years to the FY2025 10-K, so the window drops their days ("ex-FY16 ex-FY17" from 2026).
+- **Prints.** Each release's statement has three, four or five columns (Q4 2022's and the Q2 and Q3 2022 statements print no prior-quarter
+  column); the generator identifies each column by its period-end date in the header, and where no prior-quarter column is printed the
+  sequential base is the quarter before as its own release published it (an extra source on the print). Signals against the year-ago
+  quarter in the same release; inventories against the year-ago quarter's 10-Q (a Q4's from the release's prior year-end column), as
+  before. Xilinx (from 2022-02-14) and Pensando (from 2022-05-27) are in the figures as published, the year-ago quarters without them
+  (revenue +70.9% and +70.1% in Q1 and Q2 2022); their amortization sits in cost of sales and its own operating-expense line, so it moves
+  the gross and operating margins and stays out of the opex gap (R&D plus MG&A), as published. ZT Systems (from 2025-03-31) is in as
+  published, its manufacturing business in discontinued operations from the Q2 2025 release (sale agreed 2025-05-18, closed 2025-10-27):
+  the prints' EPS from continuing operations, revenue as the statements print it. Charges stay in, as published: Q3 2022's $160M
+  inventory, pricing and related charges, Q4 2024's $186M restructuring charge, Q2 2025's ~$800M MI308 charges (gross margin -928bp YoY),
+  Q4 2025's ~$360M release.
+- **Guides: the next quarter's revenue, a dollar level in every release.** Each Current Outlook states "For the [n]th quarter of [year],
+  AMD expects revenue to be approximately $X billion, plus or minus $Y million", read against the year-ago quarter from its own release
+  (the NVDA level rule, `level_stated`): $4,900-5,100M for Q1 2022 (+42.2% to +48.0%), down to $5,000-5,600M for Q2 2023 (-23.7% to
+  -14.5%), up to $10,900-11,500M for Q2 2026 (+41.8% to +49.6%). The Q3 2026 release's "approximately $17 billion, plus or minus 3%" is the
+  same band in percent ($16,490-17,510M, +60.6% to +70.5%; NVIDIA's "plus or minus 2%" reading). The 8-K of 2022-10-06 (after the close,
+  dated 2022-10-07) states "Preliminary third quarter revenue of approximately $5.6 billion, lower than prior outlook of $6.7 billion plus
+  or minus $200 million, ...": an estimate for a quarter just ended, read as its guide (the TMO rule, as the 8-Ks of 2011-01-10 and
+  2012-10-11), +29.8% against Q3 2021 on the 4 dates to the Q3 2022 print, in place of +50.7% to +60.0%. The stated year-over-year and
+  sequential changes, the non-GAAP gross margin outlooks, the 14-week Q4 2022 and the MI308 sentences (Q2 2025's "does not include any
+  revenue from AMD Instinct MI308 shipments to China", Q4 2025's "including approximately $100 million of AMD Instinct MI308 sales to
+  China") are display only. No filing withdraws a guide.
+- **Fiscal-year revenue guides set the segment bridge only** (as from Q4 2019): only for 2022, in dollars with the growth stated (Q4 2021
+  "approximately $21.5 billion, an increase of approximately 31 percent", Q1 2022 $26.3 billion and 60% with Xilinx, Q2 2022 the same,
+  Q3 2022 $23.5 billion and 43%; `fy_revenue`, the stated growth). No release from Q4 2022 gives a fiscal-year revenue figure. No margin
+  is guided (the non-GAAP gross margin is a component), so there is no margin step.
+- **Durability: DURABLE, risk 2, unchanged.** Each 10-K repeats "The semiconductor industry is highly cyclical and has experienced severe
+  downturns ..." (the industry); the "why" quotes each 10-K's opening ("We are a global semiconductor company." to FY2023; "AMD is the
+  high performance and adaptive computing leader, ..." FY2024; "AMD drives innovation in high performance and AI computing ..." FY2025)
+  and its first competitive risk (Intel's dominance to FY2024, with Nvidia's dominance in GPUs in FY2024; FY2025's "The markets in which
+  our products are sold are highly competitive and rapidly evolving."). CLOUD stays out of scope on each 10-K's cloud words (servers
+  used in cloud computing; public cloud service providers among the customers; hyperscale data centers supporting public cloud computing,
+  AMD's own market). The themes are read on the vintage's own words (`theme_reading`, now with GENAI and GLP1; the firewall plants planted
+  readings): ECOMMERCE: no 10-K mentions e-commerce; STREAMING: only the FY2023 10-K, as a workload of AMD's Alveo media accelerator
+  (quoted); ENERGY_TRANSITION: climate change as a risk to AMD's own operations and costs (natural disasters to FY2022, a climate risk
+  factor and greenhouse gas regulation and reporting costs from FY2023; quoted), and AMD holds no reserves (the INTC reading); EV: no 10-K
+  names an electric vehicle or autonomous driving, automotive is a market of AMD's embedded products (quoted); CRYPTO: cryptocurrency
+  mining as a source of GPU demand (quoted; the NVDA reading); GENAI (live 2022-11-30): AI as AMD's own market and offering (FY2021 "...
+  markets such as gaming, compute, artificial intelligence, ...", FY2022 "enabling pervasive artificial intelligence (AI)", FY2023-FY2025
+  "we offer products that are optimized for generative AI applications ..."; quoted), never a substitute for its products (the NVDA and
+  AVGO reading); GLP1 (live 2023-08-08): no 10-K names a GLP-1 drug or obesity. All out of scope; the watch list stays empty.
+- **Adds nothing:** the Xilinx regulatory 8-Ks (2022-01-27, 2022-02-10) and its completion (2022-02-14; the S-4 pro forma and the 8-K/As
+  of 2022-04-27 and 2022-06-06, unused), the 2022 notes and credit agreements (2022-05-03, 2022-06-08, 2022-06-09, 2026-05-15, 2026-08-17),
+  the ZT Systems agreement (2024-08-19), completion (2025-03-31), sale agreement (2025-05-19) and sale (2025-10-27), the MI308 export
+  control 8-K of 2025-04-16 (an estimate of "charges of up to approximately $800 million", no guided figure; the charges are in the Q2
+  2025 print), the OpenAI and Meta warrants (2025-10-06, 2026-02-24), the World Labs acquisition (8-K of 2026-09-28 and 8-K/A of
+  2026-11-16; closed 2026-11-13, after the last print of the range), and the officer, director, bylaw and vote 8-Ks. None changes a
+  guided number; none states a dividend.
+- **Anachronism list:** Ryzen 7000 and Zen 4 (2022-02-02), Instinct MI300 and Zen 5 (2022-08-03), Ryzen AI (2023-02-01), MI300X
+  (2023-08-02), MI325X (2024-07-31), MI355X (2025-05-07), MI450 (2025-10-06) and AMD Helios (2025-11-05) join `taxonomy_eras.json`, each
+  from the first filing under AMD's CIK that uses it (EDGAR full-text search); no model of any ticker contains them. Xilinx, Pensando, ZT
+  Systems, Silo AI and other companies are left out (the NVDA Mellanox reading); Versal and Alveo were Xilinx's products before 2022.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_amd.py` over the 270 dates from 2021-10-01 with the facts of 2022-2026): 55 alterations (each print's quarter EPS, each Q4 print's
+  full-year revenue, each vintage's last EPS and revenue year, each guide's quote and each 2022 fiscal-year revenue guide): 52 change the
+  models from the first weekly date on or after their publication, none changes an earlier date, and 3 are inert by design (the Q4
+  2023, Q4 2024 and Q4 2025 prints' full-year revenue, which their 10-Ks replace by the first weekly date after them). The run used the
+  sheet before the text-only note fix below (one note and one display source; no figure).
+- **Scans:** `leak_scan.py` 2 hits in 175,764 (model, later token) pairs (24,713 later tokens dropped as carried; the latest
+  print shows a token of its own in all 256 models), both trading-day counts in the P/E window comment (1476 on 2023-11-10, 1637 on
+  2024-07-05) equal to later figures; `forward_refs.py` 0 forward references in 93 dated facts (a first draft's note on the Q2 2025 print named the
+  ZT manufacturing sale's 2025-10-27 closing; caught here and replaced by the sale agreement of the 8-K of 2025-05-19 before any outcome);
+  `selftext.py` 6 misses in 1,235 tokens against 185 dated filings (with `--allow GLP Ks`, the GLP1 theme's own name and "8-Ks"), all
+  computed sums of the one-off tests and pre-tax lines ($3,211M and $3,675M for FY2021, $1,198M and $1,841M for FY2022).
+- **`retro_tool run` passes on all 256 dates**, with 15 false warnings (2026-01-30 to 2026-05-07): the P/E window comment's trading-day counts (2031 to 2098)
+  read as calendar years.
+- **Regression:** the 731 dates of 2008-2021 rebuild byte for byte; the shared code touched is `build_amd.py` (GENAI and GLP1 join the
+  themes read on the vintage's words; its docstring gains the 2022-2026 paragraph), `firewall.py` (AMD's plants) and
+  `taxonomy_eras.json` (ten terms in no model).
+- **Firewall** (run after the build was committed, before any outcome): passes at the 29 cutoffs above (every print, guide and vintage
+  date of the range, GENAI's and GLP1's live dates, 2022-01-01 and 2026-11-28), 0 files changed and no planted text (731 to 987 dates
+  each), with the earlier plants and this batch's planted GENAI and GLP1 readings. The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 57, FAIR 24, RICH 175 of 256 dates** (legacy tier BUY 70, ACCUMULATE 14, WATCHLIST 16, AVOID 156):
+  - to the Q4 2021 print (4 dates), on FY20's $2.06: $105.24-136.88 is 51-66x against a window median of 47-48x; FAIR 2, CHEAP 2;
+  - on FY21's $2.57 (52 dates, 2022-02-03 to 2023-01-27): $55.94-121.06 is 22-47x against a median of 40-43x; CHEAP and BUY on all 52;
+  - on FY22's $0.84 (52 dates): $78.09-177.25 is 93-211x against a median of 57-76x; RICH on all 52;
+  - on FY23's $0.53 (53 dates): $115.95-207.39 is 219-391x against a median of 76-91x; RICH and AVOID on all 53;
+  - on FY24's $1.00 (52 dates): $85.76-259.68 is 86-260x against a median of 92-101x; RICH 41, FAIR 8 and CHEAP 3 (2025-02-28 to
+    2025-05-08, the April 2025 low: CHEAP on 2025-04-04, 2025-04-11 and 2025-04-17);
+  - on FY25's $2.61 (43 dates): $192.43-633.91 is 74-243x against a median of 80-86x; FAIR on 14 (2026-02-05 to 2026-04-17, 2026-11-05,
+    2026-11-20, 2026-11-27), RICH on 29.
+- By year: 2022 CHEAP 50, FAIR 2; 2023 RICH 48, CHEAP 4; 2024 RICH 52; 2025 RICH 41, FAIR 8, CHEAP 3; 2026 RICH 34, FAIR 14.
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed and classified offline, `sens_amd_2226.py`; no
+outcome consulted):
+- FY2021-FY2025 at the company's non-GAAP EPS (which also removes stock-based compensation and the Xilinx amortization): 106 classes
+  (63 RICH to CHEAP, 31 RICH to FAIR, 8 FAIR to CHEAP, 4 FAIR to RICH, 2023-02-02 to 2026-11-27), 163 tiers; the batch's largest call;
+- FY2022 excluded as distorted (the Xilinx amortization read as a one-off with the acquisition costs): 58 classes (29 RICH to CHEAP,
+  26 RICH to FAIR, 3 CHEAP to FAIR, 2023-02-02 to 2025-06-13), 80 tiers;
+- a five-year P/E window: 34 classes (19 FAIR to CHEAP, 9 RICH to CHEAP, 6 RICH to FAIR, 2025-02-06 to 2026-11-13), 43 tiers;
+- every signal at its BEAR value: 20 classes (14 FAIR to RICH, 6 CHEAP to FAIR), no tier; at XBULL none;
+- no numeric guide (the latest quarter's growth on every date): 8 classes (2025-05-16 to 2026-11-27), 18 tiers;
+- FY2025 at a derived $2.09 (without the $0.52 tax reserve release): 5 classes (FAIR to RICH, 2026-04-10 to 2026-11-27), 11 tiers;
+- FY2025 at total diluted EPS ($2.65): no class, 3 tiers; the preliminary Q3 2022 revenue unused and the 2022 fiscal-year revenue
+  guides as BASE: no class, no tier.
+
+Judgement calls that could carry hindsight:
+- the non-GAAP EPS left out (it removes the Xilinx amortization and stock-based compensation, which recur), so FY22's $0.84 and FY23's
+  $0.53 anchor 2023-2025 at 93-391x (106 classes the other way), and the Xilinx amortization read as recurring rather than a one-off of
+  the acquisition (FY2022 excluded instead moves 58);
+- FY2025 at GAAP from continuing operations with its $853M tax reserve release (5 classes without it), and the MI308 charges and release
+  left in each quarter as published;
+- the preliminary Q3 2022 revenue read as a guide (the TMO rule; no class), and the Q3 2026 percent band read as a dollar range;
+- the signals and DURABLE as before, and GENAI read as AMD's own market rather than a theme, by a builder who knows how AMD's AI business
+  and stock went after each date.
+
+The hindsight results are in `staging/retrospective/AMD/FINDINGS.md`: hypotheses, never inputs.
+
 ## ADBE (Adobe Systems Incorporated): the fifty-sixth ticker, in staging, 2008-2009
 
 The ADBE series is built apart from the other fifty-five and shares nothing with them but the machinery: its own fact sheet

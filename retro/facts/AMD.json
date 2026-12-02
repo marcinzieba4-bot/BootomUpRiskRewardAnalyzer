@@ -3,6 +3,7 @@
  "_doc_2010_2013": "2010-2013 appended by retro/generators/amd/gen_amd_1013.py from the filings accepted 2010-01-01 to 2013-12-31 (a full-data batch: www.sec.gov and data.sec.gov served a generic client name on 2026-12-02); every earlier fact unchanged (asserted). Vintages: the FY2009-FY2012 10-Ks, each year from the latest filing that reports it, the years their five-year data no longer print carried. Prints: the Q4 2009 to Q3 2013 releases, every one after the close; the year-ago quarters' inventories from their 10-Qs. FY2009 and FY2010 are excluded as distorted by one-off benefits (the mirror test), FY2012 as a loss; FY2011 is kept. Guides: the next quarter's revenue, in words to the Q1 2011 release, then a sequential change plus or minus a stated amount; the preliminary-results 8-Ks of 2011-01-10 and 2012-10-11 are estimates for quarters just ended.",
  "_doc_2014_2017": "2014-2017 appended by retro/generators/amd/gen_amd_1417.py from the filings accepted 2014-01-01 to 2017-12-31 (and the 2013 10-Qs for the year-ago inventories; a full-data batch: www.sec.gov and data.sec.gov served a generic client name on 2026-12-02); every earlier fact unchanged (asserted). Vintages: the FY2013-FY2016 10-Ks, each year from the latest filing that reports it, the ten fiscal years to the latest one (FY2004, FY2005 and FY2006 leave one by one). Prints: the Q4 2013 to Q3 2017 releases, every one after the close; the year-ago quarters' inventories from their 10-Qs. FY2013, FY2014, FY2015 and FY2016 are losses, each excluded as the latest year and then a gap. Guides: the next quarter's revenue, a sequential change plus or minus a stated amount in every release; the 8-K of 2015-07-06 is an estimate for a quarter just ended. Listing: NASDAQ from 2015-01-02 (the 8-K of 2014-12-09).",
  "_doc_2018_2021": "2018-2021 appended by retro/generators/amd/gen_amd_1821.py from the filings accepted 2018-01-01 to 2021-12-31 (and the 2017 10-Qs for the year-ago inventories; a full-data batch: www.sec.gov and data.sec.gov served a generic client name on 2026-12-02); every earlier fact unchanged (asserted). Vintages: the FY2017-FY2020 10-Ks, each year from the latest filing that reports it, the ten fiscal years to the latest one (FY2007 to FY2010 leave one by one); FY2016-FY2017 on ASC 606 from the FY2018 10-K. Prints: the Q4 2017 to Q3 2021 releases, after the close but Q3 2020 (before the open); the year-ago quarters' inventories from their 10-Qs. FY2017 ($0.04 as first reported), FY2018, FY2019 and FY2020 are kept at GAAP by the one-off tests on each Q4 release's listed lines; the Q4 2018 release republishes FY2017 on ASC 606 as a loss ($(0.03)), a gap from then. Guides: the next quarter's revenue, a dollar level plus or minus a stated amount in every release; the fiscal-year revenue growth guides from Q4 2019 set the segment bridge only.",
+ "_doc_2022_2026": "2022-2026 appended by retro/generators/amd/gen_amd_2226.py from the filings accepted 2022-01-01 to 2026-11-27 (and the 2021 10-Qs for the year-ago inventories; a full-data batch: www.sec.gov and data.sec.gov served a generic client name on 2026-12-02); every earlier fact unchanged (asserted). Vintages: the FY2021-FY2025 10-Ks, Item 6 reserved, so three years from each statement of operations and the earlier years carried, the ten fiscal years to the latest one. Prints: the Q4 2021 to Q3 2026 releases, all after the close; the year-ago quarters' inventories from their 10-Qs; Xilinx (2022-02-14), Pensando (2022) and ZT Systems (2025-03-31) in the figures as published, ZT Systems' manufacturing business discontinued (EPS from continuing operations where reported). FY2021-FY2025 are kept at GAAP by the one-off tests on each Q4 release's listed lines. Guides: the next quarter's revenue, a dollar level plus or minus a stated amount (from the Q3 2026 release a stated percent) in every release; the 8-K of 2022-10-06's preliminary Q3 2022 revenue (the TMO rule); the 2022 fiscal-year revenue guides set the segment bridge only.",
  "ticker": "AMD",
  "sources": {
   "AMD1": {
@@ -984,6 +985,356 @@
    "title": "AMD 8-K of 2019-02-14 (Item 3.02): the exercise of the WCH warrant",
    "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248819000018/a201902form8-kwarrantshare.htm",
    "supports": "text only: 75,000,000 shares issued, in the share counts from the prints that follow, as published"
+  },
+  "AMD141": {
+   "published": "2022-02-02",
+   "filed": "2022-02-01 16:17 ET, after the close",
+   "title": "AMD Q4 2021 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000014/q421991amd.htm",
+   "supports": "the Q4 2021 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD142": {
+   "published": "2022-05-04",
+   "filed": "2022-05-03 16:11 ET, after the close",
+   "title": "AMD Q1 2022 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000074/q12022991.htm",
+   "supports": "the Q1 2022 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD143": {
+   "published": "2021-04-29",
+   "filed": "2021-04-28 16:39 ET, after the close",
+   "title": "AMD Q1 2021 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000056/amd-20210327.htm",
+   "supports": "the Q1 2021 quarter-end inventories, the year-ago column of the Q1 2022 print's inventory signal"
+  },
+  "AMD144": {
+   "published": "2022-08-03",
+   "filed": "2022-08-02 16:08 ET, after the close",
+   "title": "AMD Q2 2022 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000120/q22022991.htm",
+   "supports": "the Q2 2022 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD145": {
+   "published": "2021-07-29",
+   "filed": "2021-07-28 16:46 ET, after the close",
+   "title": "AMD Q2 2021 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000116/amd-20210626.htm",
+   "supports": "the Q2 2021 quarter-end inventories, the year-ago column of the Q2 2022 print's inventory signal"
+  },
+  "AMD146": {
+   "published": "2022-11-02",
+   "filed": "2022-11-01 16:17 ET, after the close",
+   "title": "AMD Q3 2022 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000168/q32022991.htm",
+   "supports": "the Q3 2022 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD147": {
+   "published": "2021-10-28",
+   "filed": "2021-10-27 16:37 ET, after the close",
+   "title": "AMD Q3 2021 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248821000178/amd-20210925.htm",
+   "supports": "the Q3 2021 quarter-end inventories, the year-ago column of the Q3 2022 print's inventory signal"
+  },
+  "AMD148": {
+   "published": "2023-02-01",
+   "filed": "2023-01-31 16:55 ET, after the close",
+   "title": "AMD Q4 2022 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000007/q42022991final.htm",
+   "supports": "the Q4 2022 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD149": {
+   "published": "2023-05-03",
+   "filed": "2023-05-02 16:17 ET, after the close",
+   "title": "AMD Q1 2023 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000074/q12023991.htm",
+   "supports": "the Q1 2023 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD150": {
+   "published": "2022-05-05",
+   "filed": "2022-05-04 16:50 ET, after the close",
+   "title": "AMD Q1 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000078/amd-20220326.htm",
+   "supports": "the Q1 2022 quarter-end inventories, the year-ago column of the Q1 2023 print's inventory signal"
+  },
+  "AMD151": {
+   "published": "2023-08-02",
+   "filed": "2023-08-01 16:16 ET, after the close",
+   "title": "AMD Q2 2023 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000135/q22023991.htm",
+   "supports": "the Q2 2023 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD152": {
+   "published": "2022-08-04",
+   "filed": "2022-08-03 17:15 ET, after the close",
+   "title": "AMD Q2 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000123/amd-20220625.htm",
+   "supports": "the Q2 2022 quarter-end inventories, the year-ago column of the Q2 2023 print's inventory signal"
+  },
+  "AMD153": {
+   "published": "2023-11-01",
+   "filed": "2023-10-31 16:16 ET, after the close",
+   "title": "AMD Q3 2023 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000192/q32023991.htm",
+   "supports": "the Q3 2023 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD154": {
+   "published": "2022-11-03",
+   "filed": "2022-11-02 16:35 ET, after the close",
+   "title": "AMD Q3 2022 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000170/amd-20220924.htm",
+   "supports": "the Q3 2022 quarter-end inventories, the year-ago column of the Q3 2023 print's inventory signal"
+  },
+  "AMD155": {
+   "published": "2024-01-31",
+   "filed": "2024-01-30 16:16 ET, after the close",
+   "title": "AMD Q4 2023 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000009/q42023991final.htm",
+   "supports": "the Q4 2023 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD156": {
+   "published": "2024-05-01",
+   "filed": "2024-04-30 16:16 ET, after the close",
+   "title": "AMD Q1 2024 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000054/q12024991.htm",
+   "supports": "the Q1 2024 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD157": {
+   "published": "2023-05-04",
+   "filed": "2023-05-03 16:28 ET, after the close",
+   "title": "AMD Q1 2023 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000076/amd-20230401.htm",
+   "supports": "the Q1 2023 quarter-end inventories, the year-ago column of the Q1 2024 print's inventory signal"
+  },
+  "AMD158": {
+   "published": "2024-07-31",
+   "filed": "2024-07-30 16:17 ET, after the close",
+   "title": "AMD Q2 2024 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000121/q22024991.htm",
+   "supports": "the Q2 2024 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD159": {
+   "published": "2023-08-03",
+   "filed": "2023-08-02 17:12 ET, after the close",
+   "title": "AMD Q2 2023 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000139/amd-20230701.htm",
+   "supports": "the Q2 2023 quarter-end inventories, the year-ago column of the Q2 2024 print's inventory signal"
+  },
+  "AMD160": {
+   "published": "2024-10-30",
+   "filed": "2024-10-29 16:16 ET, after the close",
+   "title": "AMD Q3 2024 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000161/q32024991.htm",
+   "supports": "the Q3 2024 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD161": {
+   "published": "2023-11-02",
+   "filed": "2023-11-01 16:20 ET, after the close",
+   "title": "AMD Q3 2023 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000195/amd-20230930.htm",
+   "supports": "the Q3 2023 quarter-end inventories, the year-ago column of the Q3 2024 print's inventory signal"
+  },
+  "AMD162": {
+   "published": "2025-02-05",
+   "filed": "2025-02-04 16:17 ET, after the close",
+   "title": "AMD Q4 2024 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000009/q42024991.htm",
+   "supports": "the Q4 2024 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD163": {
+   "published": "2025-05-07",
+   "filed": "2025-05-06 16:16 ET, after the close",
+   "title": "AMD Q1 2025 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000045/q12025991.htm",
+   "supports": "the Q1 2025 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD164": {
+   "published": "2024-05-02",
+   "filed": "2024-05-01 16:10 ET, after the close",
+   "title": "AMD Q1 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000056/amd-20240330.htm",
+   "supports": "the Q1 2024 quarter-end inventories, the year-ago column of the Q1 2025 print's inventory signal"
+  },
+  "AMD165": {
+   "published": "2025-08-06",
+   "filed": "2025-08-05 16:16 ET, after the close",
+   "title": "AMD Q2 2025 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000106/q22025991.htm",
+   "supports": "the Q2 2025 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD166": {
+   "published": "2024-08-01",
+   "filed": "2024-07-31 16:20 ET, after the close",
+   "title": "AMD Q2 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000123/amd-20240629.htm",
+   "supports": "the Q2 2024 quarter-end inventories, the year-ago column of the Q2 2025 print's inventory signal"
+  },
+  "AMD167": {
+   "published": "2025-11-05",
+   "filed": "2025-11-04 16:16 ET, after the close",
+   "title": "AMD Q3 2025 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000163/q32025991.htm",
+   "supports": "the Q3 2025 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD168": {
+   "published": "2024-10-31",
+   "filed": "2024-10-30 16:26 ET, after the close",
+   "title": "AMD Q3 2024 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000163/amd-20240928.htm",
+   "supports": "the Q3 2024 quarter-end inventories, the year-ago column of the Q3 2025 print's inventory signal"
+  },
+  "AMD169": {
+   "published": "2026-02-04",
+   "filed": "2026-02-03 16:16 ET, after the close",
+   "title": "AMD Q4 2025 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000014/q42025991.htm",
+   "supports": "the Q4 2025 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD170": {
+   "published": "2026-05-06",
+   "filed": "2026-05-05 16:16 ET, after the close",
+   "title": "AMD Q1 2026 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000072/q12026991.htm",
+   "supports": "the Q1 2026 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD171": {
+   "published": "2025-05-07",
+   "filed": "2025-05-06 18:04 ET, after the close",
+   "title": "AMD Q1 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000047/amd-20250329.htm",
+   "supports": "the Q1 2025 quarter-end inventories, the year-ago column of the Q1 2026 print's inventory signal"
+  },
+  "AMD172": {
+   "published": "2026-08-05",
+   "filed": "2026-08-04 16:16 ET, after the close",
+   "title": "AMD Q2 2026 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/q22026991.htm",
+   "supports": "the Q2 2026 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD173": {
+   "published": "2025-08-06",
+   "filed": "2025-08-05 18:08 ET, after the close",
+   "title": "AMD Q2 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000108/amd-20250628.htm",
+   "supports": "the Q2 2025 quarter-end inventories, the year-ago column of the Q2 2026 print's inventory signal"
+  },
+  "AMD174": {
+   "published": "2026-11-04",
+   "filed": "2026-11-03 16:16 ET, after the close",
+   "title": "AMD Q3 2026 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000188/q32026991.htm",
+   "supports": "the Q3 2026 print: net revenue, gross margin, R&D, MG&A and operating income against the year-ago quarter, inventories, cash, debt, EPS and shares; its Current Outlook"
+  },
+  "AMD175": {
+   "published": "2025-11-05",
+   "filed": "2025-11-04 18:07 ET, after the close",
+   "title": "AMD Q3 2025 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000166/amd-20250927.htm",
+   "supports": "the Q3 2025 quarter-end inventories, the year-ago column of the Q3 2026 print's inventory signal"
+  },
+  "AMD176": {
+   "published": "2022-10-07",
+   "filed": "2022-10-06 16:20 ET, after the close",
+   "title": "AMD 8-K of 2022-10-06 (exhibit 99.1): 'AMD Announces Preliminary Third Quarter 2022 Financial Results'",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000163/q322earnings_prelimxfina.htm",
+   "supports": "the preliminary Q3 2022 revenue for the quarter just ended (read as its guide, the TMO rule)"
+  },
+  "AMD177": {
+   "published": "2022-02-04",
+   "filed": "2022-02-03 17:22 ET, after the close",
+   "title": "AMD FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000016/amd-20211225.htm",
+   "supports": "the FY2021 history vintage (the statement of operations' three years: EPS, net revenue, diluted shares, margins; segments, cash flow, balance sheet, Items 1, 1A and 5)"
+  },
+  "AMD178": {
+   "published": "2023-02-28",
+   "filed": "2023-02-27 16:20 ET, after the close",
+   "title": "AMD FY2022 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248823000047/amd-20221231.htm",
+   "supports": "the FY2022 history vintage (the statement of operations' three years: EPS, net revenue, diluted shares, margins; segments, cash flow, balance sheet, Items 1, 1A and 5)"
+  },
+  "AMD179": {
+   "published": "2024-02-01",
+   "filed": "2024-01-31 17:16 ET, after the close",
+   "title": "AMD FY2023 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248824000012/amd-20231230.htm",
+   "supports": "the FY2023 history vintage (the statement of operations' three years: EPS, net revenue, diluted shares, margins; segments, cash flow, balance sheet, Items 1, 1A and 5)"
+  },
+  "AMD180": {
+   "published": "2025-02-06",
+   "filed": "2025-02-05 16:42 ET, after the close",
+   "title": "AMD FY2024 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000012/amd-20241228.htm",
+   "supports": "the FY2024 history vintage (the statement of operations' three years: EPS, net revenue, diluted shares, margins; segments, cash flow, balance sheet, Items 1, 1A and 5)"
+  },
+  "AMD181": {
+   "published": "2026-02-04",
+   "filed": "2026-02-03 18:14 ET, after the close",
+   "title": "AMD FY2025 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000018/amd-20251227.htm",
+   "supports": "the FY2025 history vintage (the statement of operations' three years: EPS, net revenue, diluted shares, margins; segments, cash flow, balance sheet, Items 1, 1A and 5)"
+  },
+  "AMD182": {
+   "published": "2022-02-14",
+   "filed": "2022-02-14 08:41 ET, before the open",
+   "title": "AMD 8-K of 2022-02-14 (Items 1.01, 2.01, 2.03, 5.02, 7.01): the completion of the Xilinx acquisition",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248822000031/amd-20220214.htm",
+   "supports": "text only: Xilinx in the figures from the Q1 2022 print, as published (pro forma figures unused)"
+  },
+  "AMD183": {
+   "published": "2025-04-16",
+   "filed": "2025-04-16 09:03 ET, before the open",
+   "title": "AMD 8-K of 2025-04-16 (Item 8.01): the MI308 export control",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248825000039/amd-20250415.htm",
+   "supports": "text only: an estimate of charges ('up to approximately $800 million'), no guided figure; the charges are in the Q2 2025 print"
+  },
+  "AMD184": {
+   "published": "2025-03-31",
+   "filed": "2025-03-31 08:37 ET, before the open",
+   "title": "AMD 8-K of 2025-03-31 (Items 2.01, 2.03, 3.02, 7.01): the completion of the ZT Systems acquisition",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525067902/d943962d8k.htm",
+   "supports": "text only: ZT Systems in the figures as published (its manufacturing business in discontinued operations)"
+  },
+  "AMD185": {
+   "published": "2025-05-19",
+   "filed": "2025-05-19 07:50 ET, before the open",
+   "title": "AMD 8-K of 2025-05-19 (Items 1.01, 7.01): the agreement to sell ZT Systems' manufacturing business",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525122121/d831221d8k.htm",
+   "supports": "text only: the manufacturing business in discontinued operations from the Q2 2025 print, as published"
+  },
+  "AMD186": {
+   "published": "2025-10-27",
+   "filed": "2025-10-27 08:49 ET, before the open",
+   "title": "AMD 8-K of 2025-10-27 (Items 2.01, 7.01): the sale of ZT Systems' manufacturing business to Sanmina",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525250803/d917887d8k.htm",
+   "supports": "text only: the discontinued operation as published"
+  },
+  "AMD187": {
+   "published": "2025-10-06",
+   "filed": "2025-10-06 07:04 ET, before the open",
+   "title": "AMD 8-K of 2025-10-06 (Items 1.01, 3.02, 7.01): the OpenAI warrant",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312525230895/d28189d8k.htm",
+   "supports": "text only: a performance-based warrant for up to 160 million shares; vested shares reach the diluted share counts as published"
+  },
+  "AMD188": {
+   "published": "2026-02-24",
+   "filed": "2026-02-24 07:01 ET, before the open",
+   "title": "AMD 8-K of 2026-02-24 (Items 1.01, 3.02, 7.01): the Meta warrant",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000045/amd-20260223.htm",
+   "supports": "text only: a performance-based warrant for up to 160 million shares; vested shares reach the diluted share counts as published"
+  },
+  "AMD189": {
+   "published": "2026-11-16",
+   "filed": "2026-11-16 09:12 ET, before the open",
+   "title": "AMD 8-K/A of 2026-11-16 (Item 3.02): the World Labs acquisition's shares",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000119312526462340/d105780d8ka.htm",
+   "supports": "text only: the acquisition closed 2026-11-13, after the last print of the range"
+  },
+  "AMD190": {
+   "published": "2026-02-04",
+   "filed": "2026-02-04 15:06 ET, during the session",
+   "title": "AMD 10-K/A of 2026-02-04 (Amendment No. 1 to the FY2025 10-K): MD&A presentation corrections",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000021/amd-20251227.htm",
+   "supports": "text only: it corrects MD&A narrative figures and changes no statement figure a model reads, so it is no vintage"
   }
  },
  "history_vintages": [
@@ -3087,6 +3438,793 @@
     "ENERGY_TRANSITION": "the FY2020 10-K names no climate change, greenhouse gas, carbon or fossil fuel (its one 'climate' is the business climate of the goodwill test); AMD holds no reserves and refines nothing",
     "EV": "the FY2020 10-K names no electric vehicle; it names autonomous driving only as an application of AMD's GPUs '(e.g., cryptocurrency mining and autonomous driving).', and AMD makes no combustion powertrain, auto part or fuel",
     "CRYPTO": "the FY2020 10-K names cryptocurrency mining as a source of demand for AMD's GPUs: 'In addition, the GPU market has at times seen elevated demand due to the application of GPU products to cryptocurrency mining.'; AMD is no payments network, bank, exchange or remittance business (the NVDA reading: its own market, not a substitute)"
+   }
+  },
+  {
+   "published": "2022-02-04",
+   "sources": [
+    "AMD177"
+   ],
+   "fy_label": "FY21",
+   "kind": "DURABLE",
+   "why": "'We are a global semiconductor company.' 'Intel Corporation’s dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively on a level playing field.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only)",
+   "eps_normalized": {
+    "2018": 0.32,
+    "2019": 0.3,
+    "2020": 2.06,
+    "2021": 2.57
+   },
+   "eps_sources": {
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD177",
+    "2021": "AMD177"
+   },
+   "eps_excluded": {
+    "2012": "a loss: $(1.60) a diluted share (net loss per share; no discontinued operations in the five years) (FY2016 10-K), a gap",
+    "2013": "a loss: $(0.11) a diluted share (FY2017 10-K), a gap",
+    "2014": "a loss: $(0.53) a diluted share (FY2018 10-K), a gap",
+    "2015": "a loss: $(0.84) a diluted share (FY2019 10-K), a gap",
+    "2016": "a loss: $(0.60) a diluted share (FY2020 10-K), a gap",
+    "2017": "a loss: $(0.03) a diluted share (FY2020 10-K, on ASC 606 as restated), a gap"
+   },
+   "revenue_usd_b": {
+    "2012": 5.422,
+    "2013": 5.299,
+    "2014": 5.506,
+    "2015": 3.991,
+    "2016": 4.319,
+    "2017": 5.253,
+    "2018": 6.475,
+    "2019": 6.731,
+    "2020": 9.763,
+    "2021": 16.434
+   },
+   "revenue_sources": {
+    "2012": "AMD103",
+    "2013": "AMD134",
+    "2014": "AMD135",
+    "2015": "AMD136",
+    "2016": "AMD137",
+    "2017": "AMD137",
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD177",
+    "2021": "AMD177"
+   },
+   "diluted_shares_m": {
+    "2012": 741.0,
+    "2013": 754.0,
+    "2014": 768.0,
+    "2015": 783.0,
+    "2016": 835.0,
+    "2017": 952.0,
+    "2018": 1064.0,
+    "2019": 1120.0,
+    "2020": 1207.0,
+    "2021": 1229.0
+   },
+   "shares_sources": {
+    "2012": "AMD103",
+    "2013": "AMD134",
+    "2014": "AMD135",
+    "2015": "AMD136",
+    "2016": "AMD137",
+    "2017": "AMD137",
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD177",
+    "2021": "AMD177"
+   },
+   "fiscal_year_ends": {
+    "2019": "2019-12-28",
+    "2020": "2020-12-26",
+    "2021": "2021-12-25"
+   },
+   "normalization": "GAAP diluted EPS, each year from the latest filing that reports it, the ten fiscal years to FY2021 (Item 6 is reserved, so the FY2021 10-K gives three years from its statement of operations and the earlier years are carried): FY18 carried from AMD FY2020 10-K, FY19 the FY2021 10-K, FY20 the FY2021 10-K, FY21 the FY2021 10-K; FY2018-FY2020 kept by the 2018-2021 one-off tests; FY21 $2.57 kept (its Q4 release's listed one-off lines net to $49M of charges against $3,211M without them); FY11 leaves (the ten fiscal years to the latest one)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 22.2,
+   "prev_fy_op_margin_note": "FY21 operating income (loss) $3,648M / net revenue $16,434M (FY2021 10-K)",
+   "prev_fy_pretax_margin": 22.36,
+   "prev_fy_pretax_margin_note": "FY21 income (loss) before income taxes $3,675M (with the investee line of the statement of operations) / net revenue $16,434M (FY2021 10-K, the statement of operations)",
+   "prev_fy_gross_margin": 48.25,
+   "prev_fy_sales_growth": 68.3,
+   "tax_rate": 0.1396,
+   "tax_note": "FY21 income tax provision (benefit) $513M / pre-tax $3,675M (FY2021 10-K)",
+   "fcf_b": 3.22,
+   "fcf_label": "FY21",
+   "fcf_note": "net cash provided by operating activities $3,521M less purchases of property and equipment $301M",
+   "cash_b": 3.608,
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.' (FY2021 10-K)",
+   "cash_return_text": "no dividend ('The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.', FY2021 10-K); share repurchases, where made, reach the share counts",
+   "business_line": "x86 microprocessors, APUs, chipsets and discrete and professional graphics (Computing and Graphics) and server and embedded processors, semi-custom SoCs and IP licensing (Enterprise, Embedded and Semi-Custom)",
+   "groups": [
+    [
+     "Computing and Graphics",
+     9.332,
+     45.1
+    ],
+    [
+     "Enterprise, Embedded and Semi-Custom",
+     7.102,
+     113.2
+    ]
+   ],
+   "groups_basis": "FY21 segment net revenue (FY2021 10-K)",
+   "company": "Advanced Micro Devices, Inc.",
+   "exchange": "NASDAQ",
+   "exchange_quote": "Our common stock is listed on The NASDAQ Global Select Market (NASDAQ) under the symbol “AMD”.",
+   "pe_window_start": "2003-12-29",
+   "rows": {
+    "eps": "Diluted | 2.57 | 2.06 | 0.30",
+    "sales": "Net revenue | 16,434 | 9,763 | 6,731",
+    "shares": "Diluted | 1,229 | 1,207 | 1,120",
+    "oi": "Operating income | 3,648 | 1,369 | 631",
+    "pt": "Income before income taxes and equity income | 3,669 | 1,275 | 372",
+    "gm": "Gross profit | 7,929 | 4,347 | 2,868",
+    "tax": "Income tax provision (benefit) | 513 | (1,210) | 31",
+    "cfo": "Net cash provided by operating activities | 3,521 | 1,071 | 493",
+    "capex": "Purchases of property and equipment | (301) | (294) | (217)",
+    "cash": [
+     "Cash and cash equivalents | 2,535 | 1,595",
+     "Short-term investments | 1,073 | 695"
+    ],
+    "segments": [
+     "Computing and Graphics | 9,332 | 6,432",
+     "Enterprise, Embedded and Semi-Custom | 7,102 | 3,331"
+    ]
+   },
+   "cloud_quote": "Servers are also used in cloud computing, which is a computing model where data, applications and services are delivered over the internet or an intranet which can be rapidly provisioned and released with minimal effort.",
+   "cloud_doc": "FY2021 10-K",
+   "theme_reading": {
+    "ECOMMERCE": "the FY2021 10-K does not mention e-commerce, and AMD is a chip supplier, not a physical retailer",
+    "STREAMING": "the FY2021 10-K does not use the word streaming; AMD sells no pay-TV",
+    "ENERGY_TRANSITION": "the FY2021 10-K names climate change only as a risk to AMD's own operations and costs: 'In addition, our worldwide operations (or those of our business partners) could be subject to natural disasters and climate change such as earthquakes, tsunamis, flooding, typhoons, droughts, fires, extreme heat and volcanic eruptions that disrupt our operations, or those of our manufacturers, vendors or customers.'; AMD holds no reserves and refines nothing (the INTC reading)",
+    "EV": "the FY2021 10-K names no electric vehicle or autonomous driving; it names automotive only as a market AMD's embedded products serve ('3D graphics performance and 4K multimedia requirements of automotive infotainment systems.'), and AMD makes no combustion powertrain, auto part or fuel",
+    "CRYPTO": "the FY2021 10-K names cryptocurrency mining as a source of demand for AMD's GPUs: 'In addition, the GPU market has at times seen elevated demand due to the application of GPU products to cryptocurrency mining.'; AMD is no payments network, bank, exchange or remittance business (the NVDA reading: its own market, not a substitute)",
+    "GENAI": "the FY2021 10-K names AI only as AMD's own market and offering: 'We also invest in high-performance GPUs and software for markets such as gaming, compute, artificial intelligence, cloud gaming, and virtual and augmented reality.'; AMD sells no software seats, IT services, BPO hours, information, search or education content that AI would substitute (the NVDA and AVGO reading: its own market, not a substitute)",
+    "GLP1": "the FY2021 10-K names no GLP-1 drug or obesity; AMD sells no snacks, beverages or medical devices"
+   }
+  },
+  {
+   "published": "2023-02-28",
+   "sources": [
+    "AMD178"
+   ],
+   "fy_label": "FY22",
+   "kind": "DURABLE",
+   "why": "'We are a global semiconductor company.' 'Intel Corporation’s dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively on a level playing field.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only)",
+   "eps_normalized": {
+    "2018": 0.32,
+    "2019": 0.3,
+    "2020": 2.06,
+    "2021": 2.57,
+    "2022": 0.84
+   },
+   "eps_sources": {
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD178",
+    "2022": "AMD178"
+   },
+   "eps_excluded": {
+    "2013": "a loss: $(0.11) a diluted share (FY2017 10-K), a gap",
+    "2014": "a loss: $(0.53) a diluted share (FY2018 10-K), a gap",
+    "2015": "a loss: $(0.84) a diluted share (FY2019 10-K), a gap",
+    "2016": "a loss: $(0.60) a diluted share (FY2020 10-K), a gap",
+    "2017": "a loss: $(0.03) a diluted share (FY2020 10-K, on ASC 606 as restated), a gap"
+   },
+   "revenue_usd_b": {
+    "2013": 5.299,
+    "2014": 5.506,
+    "2015": 3.991,
+    "2016": 4.319,
+    "2017": 5.253,
+    "2018": 6.475,
+    "2019": 6.731,
+    "2020": 9.763,
+    "2021": 16.434,
+    "2022": 23.601
+   },
+   "revenue_sources": {
+    "2013": "AMD134",
+    "2014": "AMD135",
+    "2015": "AMD136",
+    "2016": "AMD137",
+    "2017": "AMD137",
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD178",
+    "2022": "AMD178"
+   },
+   "diluted_shares_m": {
+    "2013": 754.0,
+    "2014": 768.0,
+    "2015": 783.0,
+    "2016": 835.0,
+    "2017": 952.0,
+    "2018": 1064.0,
+    "2019": 1120.0,
+    "2020": 1207.0,
+    "2021": 1229.0,
+    "2022": 1571.0
+   },
+   "shares_sources": {
+    "2013": "AMD134",
+    "2014": "AMD135",
+    "2015": "AMD136",
+    "2016": "AMD137",
+    "2017": "AMD137",
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD178",
+    "2022": "AMD178"
+   },
+   "fiscal_year_ends": {
+    "2020": "2020-12-26",
+    "2021": "2021-12-25",
+    "2022": "2022-12-31"
+   },
+   "normalization": "GAAP diluted EPS, each year from the latest filing that reports it, the ten fiscal years to FY2022 (Item 6 is reserved, so the FY2022 10-K gives three years from its statement of operations and the earlier years are carried): FY18 carried from AMD FY2020 10-K, FY19 carried from AMD FY2021 10-K, FY20 the FY2022 10-K, FY21 the FY2022 10-K, FY22 the FY2022 10-K; FY2018-FY2020 kept by the 2018-2021 one-off tests; FY22 $0.84 kept (its Q4 release's listed one-off lines net to $521M of charges against $1,841M without them); FY21 $2.57 kept (its Q4 release's listed one-off lines net to $49M of charges against $3,211M without them); FY12 leaves (the ten fiscal years to the latest one)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 5.36,
+   "prev_fy_op_margin_note": "FY22 operating income (loss) $1,264M / net revenue $23,601M (FY2022 10-K)",
+   "prev_fy_pretax_margin": 5.08,
+   "prev_fy_pretax_margin_note": "FY22 income (loss) before income taxes $1,198M (with the investee line of the statement of operations) / net revenue $23,601M (FY2022 10-K, the statement of operations)",
+   "prev_fy_gross_margin": 44.93,
+   "prev_fy_sales_growth": 43.6,
+   "tax_rate": -0.1018,
+   "tax_note": "FY22 income tax provision (benefit) $-122M / pre-tax $1,198M (FY2022 10-K)",
+   "fcf_b": 3.115,
+   "fcf_label": "FY22",
+   "fcf_note": "net cash provided by operating activities $3,565M less purchases of property and equipment $450M",
+   "cash_b": 5.855,
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.' (FY2022 10-K)",
+   "cash_return_text": "no dividend ('The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.', FY2022 10-K); share repurchases, where made, reach the share counts",
+   "business_line": "server CPUs, data center GPUs, DPUs, FPGAs and adaptive SoCs (Data Center), client processors (Client), discrete GPUs and semi-custom SoCs (Gaming) and embedded processors, FPGAs and adaptive SoCs (Embedded)",
+   "groups": [
+    [
+     "Data Center",
+     6.043,
+     63.6
+    ],
+    [
+     "Client",
+     6.201,
+     -10.0
+    ],
+    [
+     "Gaming",
+     6.805,
+     21.4
+    ],
+    [
+     "Embedded",
+     4.552,
+     1750.4
+    ]
+   ],
+   "groups_basis": "FY22 segment net revenue (FY2022 10-K)",
+   "company": "Advanced Micro Devices, Inc.",
+   "exchange": "NASDAQ",
+   "exchange_quote": "Our common stock is listed on The NASDAQ Global Select Market (NASDAQ) under the symbol “AMD”.",
+   "pe_window_start": "2003-12-29",
+   "rows": {
+    "eps": "Diluted | 0.84 | 2.57 | 2.06",
+    "sales": "Net revenue | 23,601 | 16,434 | 9,763",
+    "shares": "Diluted | 1,571 | 1,229 | 1,207",
+    "oi": "Operating income | 1,264 | 3,648 | 1,369",
+    "pt": "Income before income taxes and equity income | 1,184 | 3,669 | 1,275",
+    "gm": "Gross profit | 10,603 | 7,929 | 4,347",
+    "tax": "Income tax provision (benefit) | (122) | 513 | (1,210)",
+    "cfo": "Net cash provided by operating activities | 3,565 | 3,521 | 1,071",
+    "capex": "Purchases of property and equipment | (450) | (301) | (294)",
+    "cash": [
+     "Cash and cash equivalents | 4,835 | 2,535",
+     "Short-term investments | 1,020 | 1,073"
+    ],
+    "segments": [
+     "Data Center | 6,043 | 3,694",
+     "Client | 6,201 | 6,887",
+     "Gaming | 6,805 | 5,607",
+     "Embedded | 4,552 | 246"
+    ]
+   },
+   "cloud_quote": "Our microprocessor customers consist primarily of original equipment manufacturers (OEMs), large public cloud service providers, original design manufacturers (ODMs), system integrators and independent distributors in both domestic and international markets.",
+   "cloud_doc": "FY2022 10-K",
+   "theme_reading": {
+    "ECOMMERCE": "the FY2022 10-K does not mention e-commerce, and AMD is a chip supplier, not a physical retailer",
+    "STREAMING": "the FY2022 10-K does not use the word streaming; AMD sells no pay-TV",
+    "ENERGY_TRANSITION": "the FY2022 10-K names climate change only as a risk to AMD's own operations and costs: 'In addition, our worldwide operations (or those of our business partners) could be subject to natural disasters and climate change such as earthquakes, tsunamis, flooding, typhoons, droughts, fires, extreme heat and volcanic eruptions that disrupt our operations, or those of our manufacturers, vendors or customers.'; its greenhouse gas words are regulation and reporting costs and its credit facility's sustainability-linked pricing; AMD holds no reserves and refines nothing (the INTC reading)",
+    "EV": "the FY2022 10-K names no electric vehicle or autonomous driving; it names automotive only as a market AMD's embedded products serve ('3D graphics performance and 4K multimedia requirements of automotive infotainment systems.'), and AMD makes no combustion powertrain, auto part or fuel",
+    "CRYPTO": "the FY2022 10-K names cryptocurrency mining as a source of demand for AMD's GPUs: 'In addition, the GPU market has at times seen elevated demand due to the application of GPU products to cryptocurrency mining.'; AMD is no payments network, bank, exchange or remittance business (the NVDA reading: its own market, not a substitute)",
+    "GENAI": "the FY2022 10-K names AI only as AMD's own market and offering: 'Our strategy is focused on five strategic pillars: compute technology leadership, expanding data center leadership, enabling pervasive artificial intelligence (AI), providing software platforms and developer enablement, and designing custom silicon and solutions.'; AMD sells no software seats, IT services, BPO hours, information, search or education content that AI would substitute (the NVDA and AVGO reading: its own market, not a substitute)",
+    "GLP1": "the FY2022 10-K names no GLP-1 drug or obesity; AMD sells no snacks, beverages or medical devices"
+   }
+  },
+  {
+   "published": "2024-02-01",
+   "sources": [
+    "AMD179"
+   ],
+   "fy_label": "FY23",
+   "kind": "DURABLE",
+   "why": "'We are a global semiconductor company.' 'Intel Corporation’s dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively on a level playing field.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only)",
+   "eps_normalized": {
+    "2018": 0.32,
+    "2019": 0.3,
+    "2020": 2.06,
+    "2021": 2.57,
+    "2022": 0.84,
+    "2023": 0.53
+   },
+   "eps_sources": {
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD179",
+    "2022": "AMD179",
+    "2023": "AMD179"
+   },
+   "eps_excluded": {
+    "2014": "a loss: $(0.53) a diluted share (FY2018 10-K), a gap",
+    "2015": "a loss: $(0.84) a diluted share (FY2019 10-K), a gap",
+    "2016": "a loss: $(0.60) a diluted share (FY2020 10-K), a gap",
+    "2017": "a loss: $(0.03) a diluted share (FY2020 10-K, on ASC 606 as restated), a gap"
+   },
+   "revenue_usd_b": {
+    "2014": 5.506,
+    "2015": 3.991,
+    "2016": 4.319,
+    "2017": 5.253,
+    "2018": 6.475,
+    "2019": 6.731,
+    "2020": 9.763,
+    "2021": 16.434,
+    "2022": 23.601,
+    "2023": 22.68
+   },
+   "revenue_sources": {
+    "2014": "AMD135",
+    "2015": "AMD136",
+    "2016": "AMD137",
+    "2017": "AMD137",
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD179",
+    "2022": "AMD179",
+    "2023": "AMD179"
+   },
+   "diluted_shares_m": {
+    "2014": 768.0,
+    "2015": 783.0,
+    "2016": 835.0,
+    "2017": 952.0,
+    "2018": 1064.0,
+    "2019": 1120.0,
+    "2020": 1207.0,
+    "2021": 1229.0,
+    "2022": 1571.0,
+    "2023": 1625.0
+   },
+   "shares_sources": {
+    "2014": "AMD135",
+    "2015": "AMD136",
+    "2016": "AMD137",
+    "2017": "AMD137",
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD179",
+    "2022": "AMD179",
+    "2023": "AMD179"
+   },
+   "fiscal_year_ends": {
+    "2021": "2021-12-25",
+    "2022": "2022-12-31",
+    "2023": "2023-12-30"
+   },
+   "normalization": "GAAP diluted EPS, each year from the latest filing that reports it, the ten fiscal years to FY2023 (Item 6 is reserved, so the FY2023 10-K gives three years from its statement of operations and the earlier years are carried): FY18 carried from AMD FY2020 10-K, FY19 carried from AMD FY2021 10-K, FY20 carried from AMD FY2022 10-K, FY21 the FY2023 10-K, FY22 the FY2023 10-K, FY23 the FY2023 10-K; FY2018-FY2020 kept by the 2018-2021 one-off tests; FY23 $0.53 kept (its Q4 release's listed one-off lines net to $262M of charges against $1,116M without them); FY22 $0.84 kept (its Q4 release's listed one-off lines net to $521M of charges against $1,841M without them); FY21 $2.57 kept (its Q4 release's listed one-off lines net to $49M of charges against $3,211M without them); FY13 leaves (the ten fiscal years to the latest one)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 1.77,
+   "prev_fy_op_margin_note": "FY23 operating income (loss) $401M / net revenue $22,680M (FY2023 10-K)",
+   "prev_fy_pretax_margin": 2.24,
+   "prev_fy_pretax_margin_note": "FY23 income (loss) before income taxes $508M (with the investee line of the statement of operations) / net revenue $22,680M (FY2023 10-K, the statement of operations)",
+   "prev_fy_gross_margin": 46.12,
+   "prev_fy_sales_growth": -3.9,
+   "tax_rate": -0.6811,
+   "tax_note": "FY23 income tax provision (benefit) $-346M / pre-tax $508M (FY2023 10-K)",
+   "fcf_b": 1.121,
+   "fcf_label": "FY23",
+   "fcf_note": "net cash provided by operating activities $1,667M less purchases of property and equipment $546M",
+   "cash_b": 5.773,
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.' (FY2023 10-K)",
+   "cash_return_text": "no dividend ('The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.', FY2023 10-K); share repurchases, where made, reach the share counts",
+   "business_line": "server CPUs, data center GPUs, DPUs, FPGAs and adaptive SoCs (Data Center), client processors (Client), discrete GPUs and semi-custom SoCs (Gaming) and embedded processors, FPGAs and adaptive SoCs (Embedded)",
+   "groups": [
+    [
+     "Data Center",
+     6.496,
+     7.5
+    ],
+    [
+     "Client",
+     4.651,
+     -25.0
+    ],
+    [
+     "Gaming",
+     6.212,
+     -8.7
+    ],
+    [
+     "Embedded",
+     5.321,
+     16.9
+    ]
+   ],
+   "groups_basis": "FY23 segment net revenue (FY2023 10-K)",
+   "company": "Advanced Micro Devices, Inc.",
+   "exchange": "NASDAQ",
+   "exchange_quote": "Our common stock is listed on The NASDAQ Global Select Market (NASDAQ) under the symbol “AMD”.",
+   "pe_window_start": "2003-12-29",
+   "rows": {
+    "eps": "Diluted | 0.53 | 0.84 | 2.57",
+    "sales": "Net revenue | 22,680 | 23,601 | 16,434",
+    "shares": "Diluted | 1,625 | 1,571 | 1,229",
+    "oi": "Operating income | 401 | 1,264 | 3,648",
+    "pt": "Income before income taxes and equity income | 492 | 1,184 | 3,669",
+    "gm": "Gross profit | 10,460 | 10,603 | 7,929",
+    "tax": "Income tax provision (benefit) | (346) | (122) | 513",
+    "cfo": "Net cash provided by operating activities | 1,667 | 3,565 | 3,521",
+    "capex": "Purchases of property and equipment | (546) | (450) | (301)",
+    "cash": [
+     "Cash and cash equivalents | 3,933 | 4,835",
+     "Short-term investments | 1,840 | 1,020"
+    ],
+    "segments": [
+     "Data Center | 6,496 | 6,043",
+     "Client | 4,651 | 6,201",
+     "Gaming | 6,212 | 6,805",
+     "Embedded | 5,321 | 4,552"
+    ]
+   },
+   "cloud_quote": "Hyperscale data centers use these products to operate web-based applications or to support public cloud computing and storage service offerings, including but not limited to AI workloads such as generative AI models.",
+   "cloud_doc": "FY2023 10-K",
+   "theme_reading": {
+    "ECOMMERCE": "the FY2023 10-K does not mention e-commerce, and AMD is a chip supplier, not a physical retailer",
+    "STREAMING": "the FY2023 10-K names streaming only as a workload AMD's chips serve: 'We launched the AMD Alveo™ MA35D media accelerator to power live interactive streaming services at scale, as well as the AMD Alveo UL3524 accelerator card.'; AMD sells no pay-TV",
+    "ENERGY_TRANSITION": "the FY2023 10-K names climate change only as a risk to AMD's own operations and costs: 'Climate change may have an adverse impact on our business and the business of our suppliers and customers.'; its greenhouse gas words are regulation and reporting costs and its credit facility's sustainability-linked pricing; AMD holds no reserves and refines nothing (the INTC reading)",
+    "EV": "the FY2023 10-K names no electric vehicle or autonomous driving; it names automotive only as a market AMD's embedded products serve ('3D graphics performance and 4K multimedia requirements of automotive infotainment systems.'), and AMD makes no combustion powertrain, auto part or fuel",
+    "CRYPTO": "the FY2023 10-K names cryptocurrency mining as a source of demand for AMD's GPUs: 'In addition, our GPU revenue in the past has been affected in part by the volatility of the cryptocurrency mining market.'; AMD is no payments network, bank, exchange or remittance business (the NVDA reading: its own market, not a substitute)",
+    "GENAI": "the FY2023 10-K names AI only as AMD's own market and offering: 'For instance, in our Data Center segment, we offer products that are optimized for generative AI applications and in the fourth quarter of 2023, we experienced significant demand for our AI accelerators.'; AMD sells no software seats, IT services, BPO hours, information, search or education content that AI would substitute (the NVDA and AVGO reading: its own market, not a substitute)",
+    "GLP1": "the FY2023 10-K names no GLP-1 drug or obesity; AMD sells no snacks, beverages or medical devices"
+   }
+  },
+  {
+   "published": "2025-02-06",
+   "sources": [
+    "AMD180"
+   ],
+   "fy_label": "FY24",
+   "kind": "DURABLE",
+   "why": "'AMD is the high performance and adaptive computing leader, powering the products and services that help solve the world’s most important challenges.' 'Intel Corporation’s dominance of the microprocessor market and its aggressive business practices may limit our ability to compete effectively on a level playing field.' 'Nvidia’s dominance in the graphics processing unit market and its aggressive business practices may limit our ability to compete effectively on a level playing field.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only)",
+   "eps_normalized": {
+    "2018": 0.32,
+    "2019": 0.3,
+    "2020": 2.06,
+    "2021": 2.57,
+    "2022": 0.84,
+    "2023": 0.53,
+    "2024": 1.0
+   },
+   "eps_sources": {
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD179",
+    "2022": "AMD180",
+    "2023": "AMD180",
+    "2024": "AMD180"
+   },
+   "eps_excluded": {
+    "2015": "a loss: $(0.84) a diluted share (FY2019 10-K), a gap",
+    "2016": "a loss: $(0.60) a diluted share (FY2020 10-K), a gap",
+    "2017": "a loss: $(0.03) a diluted share (FY2020 10-K, on ASC 606 as restated), a gap"
+   },
+   "revenue_usd_b": {
+    "2015": 3.991,
+    "2016": 4.319,
+    "2017": 5.253,
+    "2018": 6.475,
+    "2019": 6.731,
+    "2020": 9.763,
+    "2021": 16.434,
+    "2022": 23.601,
+    "2023": 22.68,
+    "2024": 25.785
+   },
+   "revenue_sources": {
+    "2015": "AMD136",
+    "2016": "AMD137",
+    "2017": "AMD137",
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD179",
+    "2022": "AMD180",
+    "2023": "AMD180",
+    "2024": "AMD180"
+   },
+   "diluted_shares_m": {
+    "2015": 783.0,
+    "2016": 835.0,
+    "2017": 952.0,
+    "2018": 1064.0,
+    "2019": 1120.0,
+    "2020": 1207.0,
+    "2021": 1229.0,
+    "2022": 1571.0,
+    "2023": 1625.0,
+    "2024": 1637.0
+   },
+   "shares_sources": {
+    "2015": "AMD136",
+    "2016": "AMD137",
+    "2017": "AMD137",
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD179",
+    "2022": "AMD180",
+    "2023": "AMD180",
+    "2024": "AMD180"
+   },
+   "fiscal_year_ends": {
+    "2022": "2022-12-31",
+    "2023": "2023-12-30",
+    "2024": "2024-12-28"
+   },
+   "normalization": "GAAP diluted EPS, each year from the latest filing that reports it, the ten fiscal years to FY2024 (Item 6 is reserved, so the FY2024 10-K gives three years from its statement of operations and the earlier years are carried): FY18 carried from AMD FY2020 10-K, FY19 carried from AMD FY2021 10-K, FY20 carried from AMD FY2022 10-K, FY21 carried from AMD FY2023 10-K, FY22 the FY2024 10-K, FY23 the FY2024 10-K, FY24 the FY2024 10-K; FY2018-FY2020 kept by the 2018-2021 one-off tests; FY24 $1.00 kept (its Q4 release's listed one-off lines net to $438M of charges against $2,079M without them); FY23 $0.53 kept (its Q4 release's listed one-off lines net to $262M of charges against $1,116M without them); FY22 $0.84 kept (its Q4 release's listed one-off lines net to $521M of charges against $1,841M without them); FY14 leaves (the ten fiscal years to the latest one)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 7.37,
+   "prev_fy_op_margin_note": "FY24 operating income (loss) $1,900M / net revenue $25,785M (FY2024 10-K)",
+   "prev_fy_pretax_margin": 7.84,
+   "prev_fy_pretax_margin_note": "FY24 income (loss) before income taxes $2,022M (with the investee line of the statement of operations) / net revenue $25,785M (FY2024 10-K, the statement of operations)",
+   "prev_fy_gross_margin": 49.35,
+   "prev_fy_sales_growth": 13.7,
+   "tax_rate": 0.1884,
+   "tax_note": "FY24 income tax provision (benefit) $381M / pre-tax $2,022M (FY2024 10-K)",
+   "fcf_b": 2.405,
+   "fcf_label": "FY24",
+   "fcf_note": "net cash provided by operating activities $3,041M less purchases of property and equipment $636M",
+   "cash_b": 5.132,
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.' (FY2024 10-K)",
+   "cash_return_text": "no dividend ('The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.', FY2024 10-K); share repurchases, where made, reach the share counts",
+   "business_line": "server CPUs, data center GPUs, DPUs, FPGAs and adaptive SoCs (Data Center), client processors (Client), discrete GPUs and semi-custom SoCs (Gaming) and embedded processors, FPGAs and adaptive SoCs (Embedded)",
+   "groups": [
+    [
+     "Data Center",
+     12.579,
+     93.6
+    ],
+    [
+     "Client",
+     7.054,
+     51.7
+    ],
+    [
+     "Gaming",
+     2.595,
+     -58.2
+    ],
+    [
+     "Embedded",
+     3.557,
+     -33.2
+    ]
+   ],
+   "groups_basis": "FY24 segment net revenue (FY2024 10-K)",
+   "company": "Advanced Micro Devices, Inc.",
+   "exchange": "NASDAQ",
+   "exchange_quote": "Our common stock is listed on The NASDAQ Global Select Market (NASDAQ) under the symbol “AMD”.",
+   "pe_window_start": "2003-12-29",
+   "rows": {
+    "eps": "Diluted | 1.00 | 0.53 | 0.84",
+    "sales": "Net revenue | 25,785 | 22,680 | 23,601",
+    "shares": "Diluted | 1,637 | 1,625 | 1,571",
+    "oi": "Operating income | 1,900 | 401 | 1,264",
+    "pt": "Income before income taxes and equity income | 1,989 | 492 | 1,184",
+    "gm": "Gross profit | 12,725 | 10,460 | 10,603",
+    "tax": "Income tax provision (benefit) | 381 | (346) | (122)",
+    "cfo": "Net cash provided by operating activities | 3,041 | 1,667 | 3,565",
+    "capex": "Purchases of property and equipment | (636) | (546) | (450)",
+    "cash": [
+     "Cash and cash equivalents | 3,787 | 3,933",
+     "Short-term investments | 1,345 | 1,840"
+    ],
+    "segments": [
+     "Data Center | 12,579 | 6,496",
+     "Client | 7,054 | 4,651",
+     "Gaming | 2,595 | 6,212",
+     "Embedded | 3,557 | 5,321"
+    ]
+   },
+   "cloud_quote": "Hyperscale data centers use these products to operate web-based applications or to support public cloud computing and storage service offerings, including but not limited to AI workloads such as generative AI models.",
+   "cloud_doc": "FY2024 10-K",
+   "theme_reading": {
+    "ECOMMERCE": "the FY2024 10-K does not mention e-commerce, and AMD is a chip supplier, not a physical retailer",
+    "STREAMING": "the FY2024 10-K does not use the word streaming; AMD sells no pay-TV",
+    "ENERGY_TRANSITION": "the FY2024 10-K names climate change only as a risk to AMD's own operations and costs: 'Climate change may have an adverse impact on our business and the business of our suppliers and customers.'; its greenhouse gas words are regulation and reporting costs and its credit facility's sustainability-linked pricing; AMD holds no reserves and refines nothing (the INTC reading)",
+    "EV": "the FY2024 10-K names no electric vehicle or autonomous driving; it names automotive only as a market AMD's embedded products serve ('3D graphics performance and 4K multimedia requirements of automotive infotainment systems.'), and AMD makes no combustion powertrain, auto part or fuel",
+    "CRYPTO": "the FY2024 10-K names cryptocurrency mining as a source of demand for AMD's GPUs: 'In addition, our GPU revenue in the past has been affected in part by the volatility of the cryptocurrency mining market.'; AMD is no payments network, bank, exchange or remittance business (the NVDA reading: its own market, not a substitute)",
+    "GENAI": "the FY2024 10-K names AI only as AMD's own market and offering: 'For instance, in our Data Center segment, we offer products that are optimized for generative AI applications and since the fourth quarter of 2023, we have experienced significant demand for our AI accelerators.'; AMD sells no software seats, IT services, BPO hours, information, search or education content that AI would substitute (the NVDA and AVGO reading: its own market, not a substitute)",
+    "GLP1": "the FY2024 10-K names no GLP-1 drug or obesity; AMD sells no snacks, beverages or medical devices"
+   }
+  },
+  {
+   "published": "2026-02-04",
+   "sources": [
+    "AMD181"
+   ],
+   "fy_label": "FY25",
+   "kind": "DURABLE",
+   "why": "'AMD drives innovation in high performance and AI computing to solve the world’s most important challenges.' 'The markets in which our products are sold are highly competitive and rapidly evolving.' 'The semiconductor industry is highly cyclical and has experienced severe downturns that have materially adversely affected, and may continue to materially adversely affect, our business in the future.' The 10-K calls the semiconductor industry cyclical, not AMD's own business (the AVGO and MU reading: DURABLE, label only)",
+   "eps_normalized": {
+    "2018": 0.32,
+    "2019": 0.3,
+    "2020": 2.06,
+    "2021": 2.57,
+    "2022": 0.84,
+    "2023": 0.53,
+    "2024": 1.0,
+    "2025": 2.61
+   },
+   "eps_sources": {
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD179",
+    "2022": "AMD180",
+    "2023": "AMD181",
+    "2024": "AMD181",
+    "2025": "AMD181"
+   },
+   "eps_excluded": {
+    "2016": "a loss: $(0.60) a diluted share (FY2020 10-K), a gap",
+    "2017": "a loss: $(0.03) a diluted share (FY2020 10-K, on ASC 606 as restated), a gap"
+   },
+   "revenue_usd_b": {
+    "2016": 4.319,
+    "2017": 5.253,
+    "2018": 6.475,
+    "2019": 6.731,
+    "2020": 9.763,
+    "2021": 16.434,
+    "2022": 23.601,
+    "2023": 22.68,
+    "2024": 25.785,
+    "2025": 34.639
+   },
+   "revenue_sources": {
+    "2016": "AMD137",
+    "2017": "AMD137",
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD179",
+    "2022": "AMD180",
+    "2023": "AMD181",
+    "2024": "AMD181",
+    "2025": "AMD181"
+   },
+   "diluted_shares_m": {
+    "2016": 835.0,
+    "2017": 952.0,
+    "2018": 1064.0,
+    "2019": 1120.0,
+    "2020": 1207.0,
+    "2021": 1229.0,
+    "2022": 1571.0,
+    "2023": 1625.0,
+    "2024": 1637.0,
+    "2025": 1636.0
+   },
+   "shares_sources": {
+    "2016": "AMD137",
+    "2017": "AMD137",
+    "2018": "AMD137",
+    "2019": "AMD177",
+    "2020": "AMD178",
+    "2021": "AMD179",
+    "2022": "AMD180",
+    "2023": "AMD181",
+    "2024": "AMD181",
+    "2025": "AMD181"
+   },
+   "fiscal_year_ends": {
+    "2023": "2023-12-30",
+    "2024": "2024-12-28",
+    "2025": "2025-12-27"
+   },
+   "normalization": "GAAP diluted EPS (from continuing operations where reported), each year from the latest filing that reports it, the ten fiscal years to FY2025 (Item 6 is reserved, so the FY2025 10-K gives three years from its statement of operations and the earlier years are carried): FY18 carried from AMD FY2020 10-K, FY19 carried from AMD FY2021 10-K, FY20 carried from AMD FY2022 10-K, FY21 carried from AMD FY2023 10-K, FY22 carried from AMD FY2024 10-K, FY23 the FY2025 10-K, FY24 the FY2025 10-K, FY25 the FY2025 10-K; FY2018-FY2020 kept by the 2018-2021 one-off tests; FY25 $2.61 kept (its Q4 release's listed one-off lines net to $668M of benefits against $3,601M without them); FY24 $1.00 kept (its Q4 release's listed one-off lines net to $438M of charges against $2,079M without them); FY23 $0.53 kept (its Q4 release's listed one-off lines net to $262M of charges against $1,116M without them); FY15 leaves (the ten fiscal years to the latest one)",
+   "margin_signal_name": "Operating margin change",
+   "prev_fy_op_margin": 10.66,
+   "prev_fy_op_margin_note": "FY25 operating income (loss) $3,694M / net revenue $34,639M (FY2025 10-K)",
+   "prev_fy_pretax_margin": 12.03,
+   "prev_fy_pretax_margin_note": "FY25 income (loss) from continuing operations before income taxes $4,166M (with the investee line of the statement of operations) / net revenue $34,639M (FY2025 10-K, the statement of operations)",
+   "prev_fy_gross_margin": 49.52,
+   "prev_fy_sales_growth": 34.3,
+   "tax_rate": -0.0247,
+   "tax_note": "FY25 income tax provision (benefit) $-103M / pre-tax $4,166M (FY2025 10-K)",
+   "fcf_b": 5.519,
+   "fcf_label": "FY25",
+   "fcf_note": "net cash provided by operating activities of continuing operations $6,493M less purchases of property and equipment $974M",
+   "cash_b": 10.552,
+   "dividend_annual": 0.0,
+   "dividend_note": "none: 'The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.' (FY2025 10-K)",
+   "cash_return_text": "no dividend ('The expected dividend yield is zero as the Company does not expect to pay dividends in the near future.', FY2025 10-K); share repurchases, where made, reach the share counts",
+   "business_line": "AI accelerators, server CPUs, GPUs, DPUs, FPGAs and adaptive SoCs (Data Center), client processors, discrete GPUs and semi-custom SoCs (Client and Gaming) and embedded processors, FPGAs and adaptive SoCs (Embedded)",
+   "groups": [
+    [
+     "Data Center",
+     16.635,
+     32.2
+    ],
+    [
+     "Client and Gaming",
+     14.55,
+     50.8
+    ],
+    [
+     "Embedded",
+     3.454,
+     -2.9
+    ]
+   ],
+   "groups_basis": "FY25 segment net revenue (FY2025 10-K)",
+   "company": "Advanced Micro Devices, Inc.",
+   "exchange": "NASDAQ",
+   "exchange_quote": "Our common stock is listed on The NASDAQ Global Select Market (NASDAQ) under the symbol “AMD”.",
+   "pe_window_start": "2003-12-29",
+   "rows": {
+    "eps": "Earnings from continuing operations - diluted | 2.61 | 1.00 | 0.53",
+    "sales": "Net revenue | 34,639 | 25,785 | 22,680",
+    "shares": "Diluted | 1,636 | 1,637 | 1,625",
+    "oi": "Operating income | 3,694 | 1,900 | 401",
+    "pt": "Income from continuing operations before income taxes and equity income | 4,140 | 1,989 | 492",
+    "gm": "Gross profit | 17,152 | 12,725 | 10,460",
+    "tax": "Income tax provision (benefit) | (103) | 381 | (346)",
+    "cfo": "Net cash provided by operating activities of continuing operations | 6,493 | 3,041",
+    "capex": "Purchases of property and equipment | (974) | (636) | (546)",
+    "cash": [
+     "Cash and cash equivalents | 5,539 | 3,787",
+     "Short-term investments | 5,013 | 1,345"
+    ],
+    "segments": [
+     "Data Center | 16,635 | 12,579",
+     "Total Client and Gaming | 14,550 | 9,649",
+     "Embedded | 3,454 | 3,557"
+    ]
+   },
+   "cloud_quote": "Hyperscale data centers use these products to operate web-based applications or to support public cloud computing and storage service offerings, including but not limited to AI workloads such as generative AI models.",
+   "cloud_doc": "FY2025 10-K",
+   "theme_reading": {
+    "ECOMMERCE": "the FY2025 10-K does not mention e-commerce, and AMD is a chip supplier, not a physical retailer",
+    "STREAMING": "the FY2025 10-K does not use the word streaming; AMD sells no pay-TV",
+    "ENERGY_TRANSITION": "the FY2025 10-K names climate change only as a risk to AMD's own operations and costs: 'Climate change may adversely affect our business, as well as that of our suppliers and customers.'; its greenhouse gas words are regulation and reporting costs and its credit facility's sustainability-linked pricing; AMD holds no reserves and refines nothing (the INTC reading)",
+    "EV": "the FY2025 10-K names no electric vehicle or autonomous driving; it names automotive only as a market AMD's embedded products serve ('3D graphics performance and 4K multimedia requirements of automotive infotainment systems.'), and AMD makes no combustion powertrain, auto part or fuel",
+    "CRYPTO": "the FY2025 10-K names cryptocurrency mining as a source of demand for AMD's GPUs: 'In addition, our GPU revenue in the past has been affected in part by the volatility of the cryptocurrency mining market.'; AMD is no payments network, bank, exchange or remittance business (the NVDA reading: its own market, not a substitute)",
+    "GENAI": "the FY2025 10-K names AI only as AMD's own market and offering: 'In our Data Center segment, we offer products that are optimized for generative AI applications and since 2024, we have experienced significant demand for our AI accelerators.'; AMD sells no software seats, IT services, BPO hours, information, search or education content that AI would substitute (the NVDA and AVGO reading: its own market, not a substitute)",
+    "GLP1": "the FY2025 10-K names no GLP-1 drug or obesity; AMD sells no snacks, beverages or medical devices"
    }
   }
  ],
@@ -7486,6 +8624,1546 @@
    "next_print": "Q4 2021 print (late January)",
    "cash_return_text": "no dividend; 'The Company repurchased more than 7 million shares of common stock for $750 million during the quarter.' (Q3 2021 release; display only, the repurchases reach the share counts)",
    "note": null
+  },
+  {
+   "quarter": "Q4 2021",
+   "fy": 2021,
+   "q": 4,
+   "published": "2022-02-02",
+   "source": "AMD141",
+   "release": "Feb 1",
+   "release_time": "after the close on Feb 1: 8-K accepted 2022-02-01 16:17 ET; public before the open of the next trading day",
+   "period_end": "2021-12-25",
+   "raw": {
+    "sales_m": 4826.0,
+    "sales_prior_m": 3244.0,
+    "sales_prev_q_m": 4313.0,
+    "gross_profit_m": 2426.0,
+    "gross_profit_prior_m": 1451.0,
+    "rd_m": 811.0,
+    "rd_prior_m": 573.0,
+    "sga_m": 412.0,
+    "sga_prior_m": 308.0,
+    "op_income_m": 1207.0,
+    "op_income_prior_m": 570.0,
+    "inventory_m": 1955.0,
+    "inventory_prior_m": 1399.0
+   },
+   "rows": {
+    "sales": "Net revenue | 4,826 | 4,313 | 3,244 | 16,434 | 9,763",
+    "gp": "Gross profit | 2,426 | 2,086 | 1,451 | 7,929 | 4,347",
+    "rd": "Research and development | 811 | 765 | 573 | 2,845 | 1,983",
+    "sga": "Marketing, general and administrative | 412 | 376 | 308 | 1,448 | 995",
+    "op": "Operating income | 1,207 | 948 | 570 | 3,648 | 1,369",
+    "eps": "Diluted | 0.80 | 0.75 | 1.45 | 2.57 | 2.06",
+    "shares": "Diluted | 1,222 | 1,230 | 1,226 | 1,229 | 1,207",
+    "cash": "Cash and cash equivalents | 2,535 | 1,595",
+    "Short-term investments": "Short-term investments | 1,073 | 695",
+    "inv": "Inventories | 1,955 | 1,399",
+    "cur_debt": "Short-term debt | 312 | —",
+    "ltd": "Long-term debt, net | 1 | 330",
+    "fy_sales": "Net revenue | 4,826 | 4,313 | 3,244 | 16,434 | 9,763",
+    "fy_gp": "Gross profit | 2,426 | 2,086 | 1,451 | 7,929 | 4,347",
+    "fy_op": "Operating income | 1,207 | 948 | 570 | 3,648 | 1,369",
+    "fy_pt": "Income before income taxes and equity income | 1,203 | 1,003 | 546 | 3,669 | 1,275",
+    "fy_eq": "Equity income in investee | — | 2 | 3 | 6 | 5",
+    "fy_tax": "Income tax provision | 229 | 82 | (1,232) | 513 | (1,210)",
+    "fy_eps": "Diluted | 0.80 | 0.75 | 1.45 | 2.57 | 2.06",
+    "fy_shares": "Diluted | 1,222 | 1,230 | 1,226 | 1,229 | 1,207"
+   },
+   "inventory_prior_row": {
+    "source": "AMD141",
+    "row": "Inventories | 1,955 | 1,399"
+   },
+   "extra_sources": [],
+   "sales_b": 4.826,
+   "sales_pct": 48.8,
+   "seq_pct": 11.9,
+   "gross_margin": 50.27,
+   "gross_margin_bp": 554.1,
+   "op_margin": 25.01,
+   "op_margin_bp": 743.9,
+   "opex_pct": 38.8,
+   "opex_gap_pp": -9.9,
+   "inventory_b": 1.955,
+   "inventory_pct": 39.7,
+   "inventory_gap_pp": -9.0,
+   "eps_q": 0.8,
+   "eps_q_prior": 1.45,
+   "diluted_shares_m": 1222.0,
+   "cash_b": 3.608,
+   "ltd_b": 0.001,
+   "debt_note": "long-term debt $1M and short-term debt or the current portion $312M (Long-term debt, net; Short-term debt)",
+   "sales_note": "net revenue $4,826M vs $3,244M a year earlier, $4,313M the quarter before",
+   "inventory_note": "inventories $1,955M (2021-12-25) vs $1,399M a year earlier (the release's prior year-end column)",
+   "eps_note": "GAAP diluted EPS $0.80 vs $1.45",
+   "shares_note": "shares used in the per-share calculation 1,222M",
+   "next_print": "Q1 2022 print (early May)",
+   "cash_return_text": "no dividend; 'The company repurchased $756 million of common stock during the quarter.' (Q4 2021 release; display only, the repurchases reach the share counts)",
+   "note": null,
+   "fy_actual": {
+    "fy": 2021,
+    "fy_label": "FY21",
+    "eps_normalized": 2.57,
+    "revenue_usd_b": 16.434,
+    "diluted_shares_m": 1229.0,
+    "excluded_note": null,
+    "normalization_note": "FY21 $2.57 GAAP diluted EPS from the Q4 2021 release, kept: the Q4 2021 release's listed one-off lines (Loss on debt redemption/conversion $7M; Acquisition-related costs $42M; Release of valuation allowance on deferred tax assets $0M) net to $49M of charges against $3,211M of net income without them (GAAP $3,162M): neither the AAPL FY2002 test nor its mirror is met, every listed line summed (the AMD FY2011 rule); the company's non-GAAP $2.79 also removes stock-based compensation and the amortization of acquisition-related intangibles, which recur (the AVGO, PFE and V rule)",
+    "op_margin": 22.2,
+    "op_margin_note": "FY21 operating income (loss) $3,648M / net revenue $16,434M (Q4 2021 release)",
+    "pretax_margin": 22.36,
+    "pretax_margin_note": "FY21 income (loss) before income taxes $3,675M (with the investee line) / net revenue $16,434M (Q4 2021 release)",
+    "gross_margin": 48.25,
+    "sales_growth": 68.3,
+    "tax_rate": 0.1396,
+    "tax_note": "FY21 income tax provision (benefit) $513M / pre-tax $3,675M"
+   }
+  },
+  {
+   "quarter": "Q1 2022",
+   "fy": 2022,
+   "q": 1,
+   "published": "2022-05-04",
+   "source": "AMD142",
+   "release": "May 3",
+   "release_time": "after the close on May 3: 8-K accepted 2022-05-03 16:11 ET; public before the open of the next trading day",
+   "period_end": "2022-03-26",
+   "raw": {
+    "sales_m": 5887.0,
+    "sales_prior_m": 3445.0,
+    "sales_prev_q_m": 4826.0,
+    "gross_profit_m": 2818.0,
+    "gross_profit_prior_m": 1587.0,
+    "rd_m": 1060.0,
+    "rd_prior_m": 610.0,
+    "sga_m": 597.0,
+    "sga_prior_m": 319.0,
+    "op_income_m": 951.0,
+    "op_income_prior_m": 662.0,
+    "inventory_m": 2431.0,
+    "inventory_prior_m": 1653.0
+   },
+   "rows": {
+    "sales": "Net revenue | 5,887 | 4,826 | 3,445",
+    "gp": "Gross profit | 2,818 | 2,426 | 1,587",
+    "rd": "Research and development | 1,060 | 811 | 610",
+    "sga": "Marketing, general and administrative | 597 | 412 | 319",
+    "op": "Operating income | 951 | 1,207 | 662",
+    "eps": "Diluted | 0.56 | 0.80 | 0.45",
+    "shares": "Diluted | 1,410 | 1,222 | 1,231",
+    "cash": "Cash and cash equivalents | 4,740 | 2,535",
+    "Short-term investments": "Short-term investments | 1,792 | 1,073",
+    "inv": "Inventories | 2,431 | 1,955",
+    "cur_debt": "Short-term debt | 312 | 312",
+    "ltd": "Long-term debt, net | 1,475 | 1"
+   },
+   "inventory_prior_row": {
+    "source": "AMD143",
+    "row": "Inventories | 1,653 | 1,399"
+   },
+   "extra_sources": [
+    "AMD143"
+   ],
+   "sales_b": 5.887,
+   "sales_pct": 70.9,
+   "seq_pct": 22.0,
+   "gross_margin": 47.87,
+   "gross_margin_bp": 180.1,
+   "op_margin": 16.15,
+   "op_margin_bp": -306.2,
+   "opex_pct": 78.4,
+   "opex_gap_pp": 7.5,
+   "inventory_b": 2.431,
+   "inventory_pct": 47.1,
+   "inventory_gap_pp": -23.8,
+   "eps_q": 0.56,
+   "eps_q_prior": 0.45,
+   "diluted_shares_m": 1410.0,
+   "cash_b": 6.532,
+   "ltd_b": 1.475,
+   "debt_note": "long-term debt $1,475M and short-term debt or the current portion $312M (Long-term debt, net; Short-term debt)",
+   "sales_note": "net revenue $5,887M vs $3,445M a year earlier, $4,826M the quarter before",
+   "inventory_note": "inventories $2,431M (2022-03-26) vs $1,653M a year earlier (the Q1 2021 10-Q)",
+   "eps_note": "GAAP diluted EPS $0.56 vs $0.45",
+   "shares_note": "shares used in the per-share calculation 1,410M",
+   "next_print": "Q2 2022 print (early August)",
+   "cash_return_text": "no dividend; 'AMD announced that its board of directors approved a new $8 billion share repurchase program.' (Q1 2022 release; display only, the repurchases reach the share counts)",
+   "note": "'First quarter 2022 results include partial quarter financial results from the recently completed acquisition of Xilinx which closed February 14, 2022.' (Xilinx in the figures as published; its amortization of acquisition-related intangibles in the gross margin and the operating income, outside the opex gap; the year-ago inventories from the Q1 2021 10-Q, without Xilinx)"
+  },
+  {
+   "quarter": "Q2 2022",
+   "fy": 2022,
+   "q": 2,
+   "published": "2022-08-03",
+   "source": "AMD144",
+   "release": "Aug 2",
+   "release_time": "after the close on Aug 2: 8-K accepted 2022-08-02 16:08 ET; public before the open of the next trading day",
+   "period_end": "2022-06-25",
+   "raw": {
+    "sales_m": 6550.0,
+    "sales_prior_m": 3850.0,
+    "sales_prev_q_m": 5887.0,
+    "gross_profit_m": 3028.0,
+    "gross_profit_prior_m": 1830.0,
+    "rd_m": 1300.0,
+    "rd_prior_m": 659.0,
+    "sga_m": 592.0,
+    "sga_prior_m": 341.0,
+    "op_income_m": 526.0,
+    "op_income_prior_m": 831.0,
+    "inventory_m": 2648.0,
+    "inventory_prior_m": 1765.0
+   },
+   "rows": {
+    "sales": "Net revenue | 6,550 | 3,850 | 12,437 | 7,295",
+    "gp": "Gross profit | 3,028 | 1,830 | 5,846 | 3,417",
+    "rd": "Research and development | 1,300 | 659 | 2,360 | 1,269",
+    "sga": "Marketing, general and administrative | 592 | 341 | 1,189 | 660",
+    "op": "Operating income | 526 | 831 | 1,477 | 1,493",
+    "eps": "Diluted | 0.27 | 0.58 | 0.81 | 1.03",
+    "shares": "Diluted | 1,632 | 1,232 | 1,521 | 1,231",
+    "cash": "Cash and cash equivalents | 4,964 | 2,535",
+    "Short-term investments": "Short-term investments | 1,028 | 1,073",
+    "inv": "Inventories | 2,648 | 1,955",
+    "cur_debt": "Short-term debt | 312 | 312",
+    "ltd": "Long-term debt, net | 2,465 | 1"
+   },
+   "inventory_prior_row": {
+    "source": "AMD145",
+    "row": "Inventories | 1,765 | 1,399"
+   },
+   "extra_sources": [
+    "AMD145",
+    "AMD142"
+   ],
+   "sales_b": 6.55,
+   "sales_pct": 70.1,
+   "seq_pct": 11.3,
+   "gross_margin": 46.23,
+   "gross_margin_bp": -130.3,
+   "op_margin": 8.03,
+   "op_margin_bp": -1355.4,
+   "opex_pct": 89.2,
+   "opex_gap_pp": 19.1,
+   "inventory_b": 2.648,
+   "inventory_pct": 50.0,
+   "inventory_gap_pp": -20.1,
+   "eps_q": 0.27,
+   "eps_q_prior": 0.58,
+   "diluted_shares_m": 1632.0,
+   "cash_b": 5.992,
+   "ltd_b": 2.465,
+   "debt_note": "long-term debt $2,465M and short-term debt or the current portion $312M (Long-term debt, net; Short-term debt)",
+   "sales_note": "net revenue $6,550M vs $3,850M a year earlier, $5,887M the quarter before (the Q1 2022 release)",
+   "inventory_note": "inventories $2,648M (2022-06-25) vs $1,765M a year earlier (the Q2 2021 10-Q)",
+   "eps_note": "GAAP diluted EPS $0.27 vs $0.58",
+   "shares_note": "shares used in the per-share calculation 1,632M",
+   "next_print": "Q3 2022 print (early November)",
+   "cash_return_text": "no dividend; 'AMD repurchased $920 million of common stock during the quarter.' (Q2 2022 release; display only, the repurchases reach the share counts)",
+   "note": "Xilinx and Pensando in the figures as published, the year-ago quarter without them; the new segments (Data Center, Client, Gaming, Embedded) display only"
+  },
+  {
+   "quarter": "Q3 2022",
+   "fy": 2022,
+   "q": 3,
+   "published": "2022-11-02",
+   "source": "AMD146",
+   "release": "Nov 1",
+   "release_time": "after the close on Nov 1: 8-K accepted 2022-11-01 16:17 ET; public before the open of the next trading day",
+   "period_end": "2022-09-24",
+   "raw": {
+    "sales_m": 5565.0,
+    "sales_prior_m": 4313.0,
+    "sales_prev_q_m": 6550.0,
+    "gross_profit_m": 2354.0,
+    "gross_profit_prior_m": 2086.0,
+    "rd_m": 1279.0,
+    "rd_prior_m": 765.0,
+    "sga_m": 557.0,
+    "sga_prior_m": 376.0,
+    "op_income_m": -64.0,
+    "op_income_prior_m": 948.0,
+    "inventory_m": 3369.0,
+    "inventory_prior_m": 1902.0
+   },
+   "rows": {
+    "sales": "Net revenue | 5,565 | 4,313 | 18,002 | 11,608",
+    "gp": "Gross profit | 2,354 | 2,086 | 8,200 | 5,503",
+    "rd": "Research and development | 1,279 | 765 | 3,639 | 2,034",
+    "sga": "Marketing, general and administrative | 557 | 376 | 1,746 | 1,036",
+    "op": "Operating income (loss) | (64) | 948 | 1,413 | 2,441",
+    "eps": "Diluted | 0.04 | 0.75 | 0.84 | 1.78",
+    "shares": "Diluted | 1,625 | 1,230 | 1,555 | 1,231",
+    "cash": "Cash and cash equivalents | 3,398 | 2,535",
+    "Short-term investments": "Short-term investments | 2,193 | 1,073",
+    "inv": "Inventories | 3,369 | 1,955",
+    "cur_debt": "Short-term debt | — | 312",
+    "ltd": "Long-term debt, net | 2,466 | 1"
+   },
+   "inventory_prior_row": {
+    "source": "AMD147",
+    "row": "Inventories | 1,902 | 1,399"
+   },
+   "extra_sources": [
+    "AMD147",
+    "AMD144"
+   ],
+   "sales_b": 5.565,
+   "sales_pct": 29.0,
+   "seq_pct": -15.0,
+   "gross_margin": 42.3,
+   "gross_margin_bp": -606.5,
+   "op_margin": -1.15,
+   "op_margin_bp": -2313.0,
+   "opex_pct": 60.9,
+   "opex_gap_pp": 31.9,
+   "inventory_b": 3.369,
+   "inventory_pct": 77.1,
+   "inventory_gap_pp": 48.1,
+   "eps_q": 0.04,
+   "eps_q_prior": 0.75,
+   "diluted_shares_m": 1625.0,
+   "cash_b": 5.591,
+   "ltd_b": 2.466,
+   "debt_note": "long-term debt $2,466M and short-term debt or the current portion $0M (Long-term debt, net; Short-term debt)",
+   "sales_note": "net revenue $5,565M vs $4,313M a year earlier, $6,550M the quarter before (the Q2 2022 release)",
+   "inventory_note": "inventories $3,369M (2022-09-24) vs $1,902M a year earlier (the Q3 2021 10-Q)",
+   "eps_note": "GAAP diluted EPS $0.04 vs $0.75",
+   "shares_note": "shares used in the per-share calculation 1,625M",
+   "next_print": "Q4 2022 print (late January)",
+   "cash_return_text": "no dividend; 'The company repaid the $312 million 7.50% Senior Notes that matured in August and repurchased $617 million of common stock during the quarter.' (Q3 2022 release; display only, the repurchases reach the share counts)",
+   "note": "'Gross margin and non-GAAP gross margin include $160 million of charges for inventory, pricing, and related reserves in the graphics and client businesses.' (as published)"
+  },
+  {
+   "quarter": "Q4 2022",
+   "fy": 2022,
+   "q": 4,
+   "published": "2023-02-01",
+   "source": "AMD148",
+   "release": "Jan 31",
+   "release_time": "after the close on Jan 31: 8-K accepted 2023-01-31 16:55 ET; public before the open of the next trading day",
+   "period_end": "2022-12-31",
+   "raw": {
+    "sales_m": 5599.0,
+    "sales_prior_m": 4826.0,
+    "sales_prev_q_m": 5565.0,
+    "gross_profit_m": 2403.0,
+    "gross_profit_prior_m": 2426.0,
+    "rd_m": 1366.0,
+    "rd_prior_m": 811.0,
+    "sga_m": 590.0,
+    "sga_prior_m": 412.0,
+    "op_income_m": -149.0,
+    "op_income_prior_m": 1207.0,
+    "inventory_m": 3771.0,
+    "inventory_prior_m": 1955.0
+   },
+   "rows": {
+    "sales": "Net revenue | 5,599 | 4,826 | 23,601 | 16,434",
+    "gp": "Gross profit | 2,403 | 2,426 | 10,603 | 7,929",
+    "rd": "Research and development | 1,366 | 811 | 5,005 | 2,845",
+    "sga": "Marketing, general and administrative | 590 | 412 | 2,336 | 1,448",
+    "op": "Operating income (loss) | (149) | 1,207 | 1,264 | 3,648",
+    "eps": "Diluted | 0.01 | 0.80 | 0.84 | 2.57",
+    "shares": "Diluted | 1,618 | 1,222 | 1,571 | 1,229",
+    "cash": "Cash and cash equivalents | 4,835 | 2,535",
+    "Short-term investments": "Short-term investments | 1,020 | 1,073",
+    "inv": "Inventories | 3,771 | 1,955",
+    "cur_debt": "Current portion of long-term debt, net | — | 312",
+    "ltd": "Long-term debt, net of current portion | 2,467 | 1",
+    "fy_sales": "Net revenue | 5,599 | 4,826 | 23,601 | 16,434",
+    "fy_gp": "Gross profit | 2,403 | 2,426 | 10,603 | 7,929",
+    "fy_op": "Operating income (loss) | (149) | 1,207 | 1,264 | 3,648",
+    "fy_pt": "Income (loss) before income taxes and equity income | (136) | 1,203 | 1,184 | 3,669",
+    "fy_eq": "Equity income in investee | 3 | — | 14 | 6",
+    "fy_tax": "Income tax provision (benefit) | (154) | 229 | (122) | 513",
+    "fy_eps": "Diluted | 0.01 | 0.80 | 0.84 | 2.57",
+    "fy_shares": "Diluted | 1,618 | 1,222 | 1,571 | 1,229"
+   },
+   "inventory_prior_row": {
+    "source": "AMD148",
+    "row": "Inventories | 3,771 | 1,955"
+   },
+   "extra_sources": [
+    "AMD146"
+   ],
+   "sales_b": 5.599,
+   "sales_pct": 16.0,
+   "seq_pct": 0.6,
+   "gross_margin": 42.92,
+   "gross_margin_bp": -735.1,
+   "op_margin": -2.66,
+   "op_margin_bp": -2767.2,
+   "opex_pct": 59.9,
+   "opex_gap_pp": 43.9,
+   "inventory_b": 3.771,
+   "inventory_pct": 92.9,
+   "inventory_gap_pp": 76.9,
+   "eps_q": 0.01,
+   "eps_q_prior": 0.8,
+   "diluted_shares_m": 1618.0,
+   "cash_b": 5.855,
+   "ltd_b": 2.467,
+   "debt_note": "long-term debt $2,467M and short-term debt or the current portion $0M (Long-term debt, net of current portion; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $5,599M vs $4,826M a year earlier, $5,565M the quarter before (the Q3 2022 release)",
+   "inventory_note": "inventories $3,771M (2022-12-31) vs $1,955M a year earlier (the release's prior year-end column)",
+   "eps_note": "GAAP diluted EPS $0.01 vs $0.80",
+   "shares_note": "shares used in the per-share calculation 1,618M",
+   "next_print": "Q1 2023 print (early May)",
+   "cash_return_text": "no dividend; 'The company returned $250 million to shareholders through share repurchases in the quarter.' (Q4 2022 release; display only, the repurchases reach the share counts)",
+   "note": "Xilinx in the quarter as published, the year-ago quarter without it",
+   "fy_actual": {
+    "fy": 2022,
+    "fy_label": "FY22",
+    "eps_normalized": 0.84,
+    "revenue_usd_b": 23.601,
+    "diluted_shares_m": 1571.0,
+    "excluded_note": null,
+    "normalization_note": "FY22 $0.84 GAAP diluted EPS from the Q4 2022 release, kept: the Q4 2022 release's listed one-off lines (Loss on debt redemption/conversion $0M; Acquisition-related costs $521M) net to $521M of charges against $1,841M of net income without them (GAAP $1,320M): neither the AAPL FY2002 test nor its mirror is met, every listed line summed (the AMD FY2011 rule); the company's non-GAAP $3.50 also removes stock-based compensation and the amortization of acquisition-related intangibles, which recur (the AVGO, PFE and V rule)",
+    "op_margin": 5.36,
+    "op_margin_note": "FY22 operating income (loss) $1,264M / net revenue $23,601M (Q4 2022 release)",
+    "pretax_margin": 5.08,
+    "pretax_margin_note": "FY22 income (loss) before income taxes $1,198M (with the investee line) / net revenue $23,601M (Q4 2022 release)",
+    "gross_margin": 44.93,
+    "sales_growth": 43.6,
+    "tax_rate": -0.1018,
+    "tax_note": "FY22 income tax provision (benefit) $-122M / pre-tax $1,198M"
+   }
+  },
+  {
+   "quarter": "Q1 2023",
+   "fy": 2023,
+   "q": 1,
+   "published": "2023-05-03",
+   "source": "AMD149",
+   "release": "May 2",
+   "release_time": "after the close on May 2: 8-K accepted 2023-05-02 16:17 ET; public before the open of the next trading day",
+   "period_end": "2023-04-01",
+   "raw": {
+    "sales_m": 5353.0,
+    "sales_prior_m": 5887.0,
+    "sales_prev_q_m": 5599.0,
+    "gross_profit_m": 2359.0,
+    "gross_profit_prior_m": 2818.0,
+    "rd_m": 1411.0,
+    "rd_prior_m": 1060.0,
+    "sga_m": 585.0,
+    "sga_prior_m": 597.0,
+    "op_income_m": -145.0,
+    "op_income_prior_m": 951.0,
+    "inventory_m": 4235.0,
+    "inventory_prior_m": 2431.0
+   },
+   "rows": {
+    "sales": "Net revenue | 5,353 | 5,887",
+    "gp": "Gross profit | 2,359 | 2,818",
+    "rd": "Research and development | 1,411 | 1,060",
+    "sga": "Marketing, general and administrative | 585 | 597",
+    "op": "Operating income (loss) | (145) | 951",
+    "eps": "Diluted | (0.09) | 0.56",
+    "shares": "Diluted | 1,611 | 1,410",
+    "cash": "Cash and cash equivalents | 3,825 | 4,835",
+    "Short-term investments": "Short-term investments | 2,114 | 1,020",
+    "inv": "Inventories | 4,235 | 3,771",
+    "cur_debt": "(no short-term debt line)",
+    "ltd": "Long-term debt | 2,467 | 2,467"
+   },
+   "inventory_prior_row": {
+    "source": "AMD150",
+    "row": "Inventories | 2,431 | 1,955"
+   },
+   "extra_sources": [
+    "AMD150",
+    "AMD148"
+   ],
+   "sales_b": 5.353,
+   "sales_pct": -9.1,
+   "seq_pct": -4.4,
+   "gross_margin": 44.07,
+   "gross_margin_bp": -379.9,
+   "op_margin": -2.71,
+   "op_margin_bp": -1886.3,
+   "opex_pct": 20.5,
+   "opex_gap_pp": 29.5,
+   "inventory_b": 4.235,
+   "inventory_pct": 74.2,
+   "inventory_gap_pp": 83.3,
+   "eps_q": -0.09,
+   "eps_q_prior": 0.56,
+   "diluted_shares_m": 1611.0,
+   "cash_b": 5.939,
+   "ltd_b": 2.467,
+   "debt_note": "long-term debt $2,467M and short-term debt or the current portion $0M (Long-term debt; (no short-term debt line))",
+   "sales_note": "net revenue $5,353M vs $5,887M a year earlier, $5,599M the quarter before (the Q4 2022 release)",
+   "inventory_note": "inventories $4,235M (2023-04-01) vs $2,431M a year earlier (the Q1 2022 10-Q)",
+   "eps_note": "GAAP diluted EPS $(0.09) vs $0.56",
+   "shares_note": "shares used in the per-share calculation 1,611M",
+   "next_print": "Q2 2023 print (early August)",
+   "cash_return_text": null,
+   "note": "the year-ago quarter with Xilinx from 2022-02-14 only, as published"
+  },
+  {
+   "quarter": "Q2 2023",
+   "fy": 2023,
+   "q": 2,
+   "published": "2023-08-02",
+   "source": "AMD151",
+   "release": "Aug 1",
+   "release_time": "after the close on Aug 1: 8-K accepted 2023-08-01 16:16 ET; public before the open of the next trading day",
+   "period_end": "2023-07-01",
+   "raw": {
+    "sales_m": 5359.0,
+    "sales_prior_m": 6550.0,
+    "sales_prev_q_m": 5353.0,
+    "gross_profit_m": 2443.0,
+    "gross_profit_prior_m": 3028.0,
+    "rd_m": 1443.0,
+    "rd_prior_m": 1300.0,
+    "sga_m": 547.0,
+    "sga_prior_m": 592.0,
+    "op_income_m": -20.0,
+    "op_income_prior_m": 526.0,
+    "inventory_m": 4567.0,
+    "inventory_prior_m": 2648.0
+   },
+   "rows": {
+    "sales": "Net revenue | 5,359 | 5,353 | 6,550 | 10,712 | 12,437",
+    "gp": "Gross profit | 2,443 | 2,359 | 3,028 | 4,802 | 5,846",
+    "rd": "Research and development | 1,443 | 1,411 | 1,300 | 2,854 | 2,360",
+    "sga": "Marketing, general and administrative | 547 | 585 | 592 | 1,132 | 1,189",
+    "op": "Operating income (loss) | (20) | (145) | 526 | (165) | 1,477",
+    "eps": "Diluted | 0.02 | (0.09) | 0.27 | (0.07) | 0.81",
+    "shares": "Diluted | 1,627 | 1,611 | 1,632 | 1,612 | 1,521",
+    "cash": "Cash and cash equivalents | 3,841 | 4,835",
+    "Short-term investments": "Short-term investments | 2,444 | 1,020",
+    "inv": "Inventories | 4,567 | 3,771",
+    "cur_debt": "Current portion of long-term debt, net | 753 | —",
+    "ltd": "Long-term debt, net of current portion | 1,714 | 2,467"
+   },
+   "inventory_prior_row": {
+    "source": "AMD152",
+    "row": "Inventories | 2,648 | 1,955"
+   },
+   "extra_sources": [
+    "AMD152"
+   ],
+   "sales_b": 5.359,
+   "sales_pct": -18.2,
+   "seq_pct": 0.1,
+   "gross_margin": 45.59,
+   "gross_margin_bp": -64.2,
+   "op_margin": -0.37,
+   "op_margin_bp": -840.4,
+   "opex_pct": 5.2,
+   "opex_gap_pp": 23.4,
+   "inventory_b": 4.567,
+   "inventory_pct": 72.5,
+   "inventory_gap_pp": 90.7,
+   "eps_q": 0.02,
+   "eps_q_prior": 0.27,
+   "diluted_shares_m": 1627.0,
+   "cash_b": 6.285,
+   "ltd_b": 1.714,
+   "debt_note": "long-term debt $1,714M and short-term debt or the current portion $753M (Long-term debt, net of current portion; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $5,359M vs $6,550M a year earlier, $5,353M the quarter before",
+   "inventory_note": "inventories $4,567M (2023-07-01) vs $2,648M a year earlier (the Q2 2022 10-Q)",
+   "eps_note": "GAAP diluted EPS $0.02 vs $0.27",
+   "shares_note": "shares used in the per-share calculation 1,627M",
+   "next_print": "Q3 2023 print (late October)",
+   "cash_return_text": null,
+   "note": null
+  },
+  {
+   "quarter": "Q3 2023",
+   "fy": 2023,
+   "q": 3,
+   "published": "2023-11-01",
+   "source": "AMD153",
+   "release": "Oct 31",
+   "release_time": "after the close on Oct 31: 8-K accepted 2023-10-31 16:16 ET; public before the open of the next trading day",
+   "period_end": "2023-09-30",
+   "raw": {
+    "sales_m": 5800.0,
+    "sales_prior_m": 5565.0,
+    "sales_prev_q_m": 5359.0,
+    "gross_profit_m": 2747.0,
+    "gross_profit_prior_m": 2354.0,
+    "rd_m": 1507.0,
+    "rd_prior_m": 1279.0,
+    "sga_m": 576.0,
+    "sga_prior_m": 557.0,
+    "op_income_m": 224.0,
+    "op_income_prior_m": -64.0,
+    "inventory_m": 4445.0,
+    "inventory_prior_m": 3369.0
+   },
+   "rows": {
+    "sales": "Net revenue | 5,800 | 5,359 | 5,565 | 16,512 | 18,002",
+    "gp": "Gross profit | 2,747 | 2,443 | 2,354 | 7,549 | 8,200",
+    "rd": "Research and development | 1,507 | 1,443 | 1,279 | 4,361 | 3,639",
+    "sga": "Marketing, general and administrative | 576 | 547 | 557 | 1,708 | 1,746",
+    "op": "Operating income (loss) | 224 | (20) | (64) | 59 | 1,413",
+    "eps": "Diluted | 0.18 | 0.02 | 0.04 | 0.11 | 0.84",
+    "shares": "Diluted | 1,629 | 1,627 | 1,625 | 1,625 | 1,555",
+    "cash": "Cash and cash equivalents | 3,561 | 4,835",
+    "Short-term investments": "Short-term investments | 2,224 | 1,020",
+    "inv": "Inventories | 4,445 | 3,771",
+    "cur_debt": "Current portion of long-term debt, net | 752 | —",
+    "ltd": "Long-term debt, net of current portion | 1,715 | 2,467"
+   },
+   "inventory_prior_row": {
+    "source": "AMD154",
+    "row": "Inventories | 3,369 | 1,955"
+   },
+   "extra_sources": [
+    "AMD154"
+   ],
+   "sales_b": 5.8,
+   "sales_pct": 4.2,
+   "seq_pct": 8.2,
+   "gross_margin": 47.36,
+   "gross_margin_bp": 506.2,
+   "op_margin": 3.86,
+   "op_margin_bp": 501.2,
+   "opex_pct": 13.5,
+   "opex_gap_pp": 9.2,
+   "inventory_b": 4.445,
+   "inventory_pct": 31.9,
+   "inventory_gap_pp": 27.7,
+   "eps_q": 0.18,
+   "eps_q_prior": 0.04,
+   "diluted_shares_m": 1629.0,
+   "cash_b": 5.785,
+   "ltd_b": 1.715,
+   "debt_note": "long-term debt $1,715M and short-term debt or the current portion $752M (Long-term debt, net of current portion; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $5,800M vs $5,565M a year earlier, $5,359M the quarter before",
+   "inventory_note": "inventories $4,445M (2023-09-30) vs $3,369M a year earlier (the Q3 2022 10-Q)",
+   "eps_note": "GAAP diluted EPS $0.18 vs $0.04",
+   "shares_note": "shares used in the per-share calculation 1,629M",
+   "next_print": "Q4 2023 print (late January)",
+   "cash_return_text": null,
+   "note": "the year-ago quarter with $160M of inventory, pricing and related charges, as published"
+  },
+  {
+   "quarter": "Q4 2023",
+   "fy": 2023,
+   "q": 4,
+   "published": "2024-01-31",
+   "source": "AMD155",
+   "release": "Jan 30",
+   "release_time": "after the close on Jan 30: 8-K accepted 2024-01-30 16:16 ET; public before the open of the next trading day",
+   "period_end": "2023-12-30",
+   "raw": {
+    "sales_m": 6168.0,
+    "sales_prior_m": 5599.0,
+    "sales_prev_q_m": 5800.0,
+    "gross_profit_m": 2911.0,
+    "gross_profit_prior_m": 2403.0,
+    "rd_m": 1511.0,
+    "rd_prior_m": 1366.0,
+    "sga_m": 644.0,
+    "sga_prior_m": 590.0,
+    "op_income_m": 342.0,
+    "op_income_prior_m": -149.0,
+    "inventory_m": 4351.0,
+    "inventory_prior_m": 3771.0
+   },
+   "rows": {
+    "sales": "Net revenue | 6,168 | 5,800 | 5,599 | 22,680 | 23,601",
+    "gp": "Gross profit | 2,911 | 2,747 | 2,403 | 10,460 | 10,603",
+    "rd": "Research and development | 1,511 | 1,507 | 1,366 | 5,872 | 5,005",
+    "sga": "Marketing, general and administrative | 644 | 576 | 590 | 2,352 | 2,336",
+    "op": "Operating income (loss) | 342 | 224 | (149) | 401 | 1,264",
+    "eps": "Diluted | 0.41 | 0.18 | 0.01 | 0.53 | 0.84",
+    "shares": "Diluted | 1,628 | 1,629 | 1,618 | 1,625 | 1,571",
+    "cash": "Cash and cash equivalents | 3,933 | 4,835",
+    "Short-term investments": "Short-term investments | 1,840 | 1,020",
+    "inv": "Inventories | 4,351 | 3,771",
+    "cur_debt": "Current portion of long-term debt, net | 751 | —",
+    "ltd": "Long-term debt, net of current portion | 1,717 | 2,467",
+    "fy_sales": "Net revenue | 6,168 | 5,800 | 5,599 | 22,680 | 23,601",
+    "fy_gp": "Gross profit | 2,911 | 2,747 | 2,403 | 10,460 | 10,603",
+    "fy_op": "Operating income (loss) | 342 | 224 | (149) | 401 | 1,264",
+    "fy_pt": "Income (loss) before income taxes and equity income | 364 | 257 | (136) | 492 | 1,184",
+    "fy_eq": "Equity income in investee | 6 | 3 | 3 | 16 | 14",
+    "fy_tax": "Income tax benefit | (297) | (39) | (154) | (346) | (122)",
+    "fy_eps": "Diluted | 0.41 | 0.18 | 0.01 | 0.53 | 0.84",
+    "fy_shares": "Diluted | 1,628 | 1,629 | 1,618 | 1,625 | 1,571"
+   },
+   "inventory_prior_row": {
+    "source": "AMD155",
+    "row": "Inventories | 4,351 | 3,771"
+   },
+   "extra_sources": [],
+   "sales_b": 6.168,
+   "sales_pct": 10.2,
+   "seq_pct": 6.3,
+   "gross_margin": 47.2,
+   "gross_margin_bp": 427.7,
+   "op_margin": 5.54,
+   "op_margin_bp": 820.6,
+   "opex_pct": 10.2,
+   "opex_gap_pp": 0.0,
+   "inventory_b": 4.351,
+   "inventory_pct": 15.4,
+   "inventory_gap_pp": 5.2,
+   "eps_q": 0.41,
+   "eps_q_prior": 0.01,
+   "diluted_shares_m": 1628.0,
+   "cash_b": 5.773,
+   "ltd_b": 1.717,
+   "debt_note": "long-term debt $1,717M and short-term debt or the current portion $751M (Long-term debt, net of current portion; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $6,168M vs $5,599M a year earlier, $5,800M the quarter before",
+   "inventory_note": "inventories $4,351M (2023-12-30) vs $3,771M a year earlier (the release's prior year-end column)",
+   "eps_note": "GAAP diluted EPS $0.41 vs $0.01",
+   "shares_note": "shares used in the per-share calculation 1,628M",
+   "next_print": "Q1 2024 print (late April)",
+   "cash_return_text": null,
+   "note": null,
+   "fy_actual": {
+    "fy": 2023,
+    "fy_label": "FY23",
+    "eps_normalized": 0.53,
+    "revenue_usd_b": 22.68,
+    "diluted_shares_m": 1625.0,
+    "excluded_note": null,
+    "normalization_note": "FY23 $0.53 GAAP diluted EPS from the Q4 2023 release, kept: the Q4 2023 release's listed one-off lines (Acquisition-related and other costs $262M) net to $262M of charges against $1,116M of net income without them (GAAP $854M): neither the AAPL FY2002 test nor its mirror is met, every listed line summed (the AMD FY2011 rule); the company's non-GAAP $2.65 also removes stock-based compensation and the amortization of acquisition-related intangibles, which recur (the AVGO, PFE and V rule)",
+    "op_margin": 1.77,
+    "op_margin_note": "FY23 operating income (loss) $401M / net revenue $22,680M (Q4 2023 release)",
+    "pretax_margin": 2.24,
+    "pretax_margin_note": "FY23 income (loss) before income taxes $508M (with the investee line) / net revenue $22,680M (Q4 2023 release)",
+    "gross_margin": 46.12,
+    "sales_growth": -3.9,
+    "tax_rate": -0.6811,
+    "tax_note": "FY23 income tax provision (benefit) $-346M / pre-tax $508M"
+   }
+  },
+  {
+   "quarter": "Q1 2024",
+   "fy": 2024,
+   "q": 1,
+   "published": "2024-05-01",
+   "source": "AMD156",
+   "release": "Apr 30",
+   "release_time": "after the close on Apr 30: 8-K accepted 2024-04-30 16:16 ET; public before the open of the next trading day",
+   "period_end": "2024-03-30",
+   "raw": {
+    "sales_m": 5473.0,
+    "sales_prior_m": 5353.0,
+    "sales_prev_q_m": 6168.0,
+    "gross_profit_m": 2560.0,
+    "gross_profit_prior_m": 2359.0,
+    "rd_m": 1525.0,
+    "rd_prior_m": 1411.0,
+    "sga_m": 620.0,
+    "sga_prior_m": 585.0,
+    "op_income_m": 36.0,
+    "op_income_prior_m": -145.0,
+    "inventory_m": 4652.0,
+    "inventory_prior_m": 4235.0
+   },
+   "rows": {
+    "sales": "Net revenue | 5,473 | 6,168 | 5,353",
+    "gp": "Gross profit | 2,560 | 2,911 | 2,359",
+    "rd": "Research and development | 1,525 | 1,511 | 1,411",
+    "sga": "Marketing, general and administrative | 620 | 644 | 585",
+    "op": "Operating income (loss) | 36 | 342 | (145)",
+    "eps": "Diluted | 0.07 | 0.41 | (0.09)",
+    "shares": "Diluted | 1,639 | 1,628 | 1,611",
+    "cash": "Cash and cash equivalents | 4,190 | 3,933",
+    "Short-term investments": "Short-term investments | 1,845 | 1,840",
+    "inv": "Inventories | 4,652 | 4,351",
+    "cur_debt": "Current portion of long-term debt, net | 750 | 751",
+    "ltd": "Long-term debt, net of current portion | 1,718 | 1,717"
+   },
+   "inventory_prior_row": {
+    "source": "AMD157",
+    "row": "Inventories | 4,235 | 3,771"
+   },
+   "extra_sources": [
+    "AMD157"
+   ],
+   "sales_b": 5.473,
+   "sales_pct": 2.2,
+   "seq_pct": -11.3,
+   "gross_margin": 46.78,
+   "gross_margin_bp": 270.6,
+   "op_margin": 0.66,
+   "op_margin_bp": 336.7,
+   "opex_pct": 7.5,
+   "opex_gap_pp": 5.2,
+   "inventory_b": 4.652,
+   "inventory_pct": 9.8,
+   "inventory_gap_pp": 7.6,
+   "eps_q": 0.07,
+   "eps_q_prior": -0.09,
+   "diluted_shares_m": 1639.0,
+   "cash_b": 6.035,
+   "ltd_b": 1.718,
+   "debt_note": "long-term debt $1,718M and short-term debt or the current portion $750M (Long-term debt, net of current portion; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $5,473M vs $5,353M a year earlier, $6,168M the quarter before",
+   "inventory_note": "inventories $4,652M (2024-03-30) vs $4,235M a year earlier (the Q1 2023 10-Q)",
+   "eps_note": "GAAP diluted EPS $0.07 vs $(0.09)",
+   "shares_note": "shares used in the per-share calculation 1,639M",
+   "next_print": "Q2 2024 print (late July)",
+   "cash_return_text": null,
+   "note": null
+  },
+  {
+   "quarter": "Q2 2024",
+   "fy": 2024,
+   "q": 2,
+   "published": "2024-07-31",
+   "source": "AMD158",
+   "release": "Jul 30",
+   "release_time": "after the close on Jul 30: 8-K accepted 2024-07-30 16:17 ET; public before the open of the next trading day",
+   "period_end": "2024-06-29",
+   "raw": {
+    "sales_m": 5835.0,
+    "sales_prior_m": 5359.0,
+    "sales_prev_q_m": 5473.0,
+    "gross_profit_m": 2864.0,
+    "gross_profit_prior_m": 2443.0,
+    "rd_m": 1583.0,
+    "rd_prior_m": 1443.0,
+    "sga_m": 650.0,
+    "sga_prior_m": 547.0,
+    "op_income_m": 269.0,
+    "op_income_prior_m": -20.0,
+    "inventory_m": 4991.0,
+    "inventory_prior_m": 4567.0
+   },
+   "rows": {
+    "sales": "Net revenue | 5,835 | 5,473 | 5,359 | 11,308 | 10,712",
+    "gp": "Gross profit | 2,864 | 2,560 | 2,443 | 5,424 | 4,802",
+    "rd": "Research and development | 1,583 | 1,525 | 1,443 | 3,108 | 2,854",
+    "sga": "Marketing, general and administrative | 650 | 620 | 547 | 1,270 | 1,132",
+    "op": "Operating income (loss) | 269 | 36 | (20) | 305 | (165)",
+    "eps": "Diluted | 0.16 | 0.07 | 0.02 | 0.24 | (0.07)",
+    "shares": "Diluted | 1,637 | 1,639 | 1,627 | 1,638 | 1,612",
+    "cash": "Cash and cash equivalents | 4,113 | 3,933",
+    "Short-term investments": "Short-term investments | 1,227 | 1,840",
+    "inv": "Inventories | 4,991 | 4,351",
+    "cur_debt": "Current portion of long-term debt, net | — | 751",
+    "ltd": "Long-term debt, net of current portion | 1,719 | 1,717"
+   },
+   "inventory_prior_row": {
+    "source": "AMD159",
+    "row": "Inventories | 4,567 | 3,771"
+   },
+   "extra_sources": [
+    "AMD159"
+   ],
+   "sales_b": 5.835,
+   "sales_pct": 8.9,
+   "seq_pct": 6.6,
+   "gross_margin": 49.08,
+   "gross_margin_bp": 349.6,
+   "op_margin": 4.61,
+   "op_margin_bp": 498.3,
+   "opex_pct": 12.2,
+   "opex_gap_pp": 3.3,
+   "inventory_b": 4.991,
+   "inventory_pct": 9.3,
+   "inventory_gap_pp": 0.4,
+   "eps_q": 0.16,
+   "eps_q_prior": 0.02,
+   "diluted_shares_m": 1637.0,
+   "cash_b": 5.34,
+   "ltd_b": 1.719,
+   "debt_note": "long-term debt $1,719M and short-term debt or the current portion $0M (Long-term debt, net of current portion; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $5,835M vs $5,359M a year earlier, $5,473M the quarter before",
+   "inventory_note": "inventories $4,991M (2024-06-29) vs $4,567M a year earlier (the Q2 2023 10-Q)",
+   "eps_note": "GAAP diluted EPS $0.16 vs $0.02",
+   "shares_note": "shares used in the per-share calculation 1,637M",
+   "next_print": "Q3 2024 print (late October)",
+   "cash_return_text": null,
+   "note": null
+  },
+  {
+   "quarter": "Q3 2024",
+   "fy": 2024,
+   "q": 3,
+   "published": "2024-10-30",
+   "source": "AMD160",
+   "release": "Oct 29",
+   "release_time": "after the close on Oct 29: 8-K accepted 2024-10-29 16:16 ET; public before the open of the next trading day",
+   "period_end": "2024-09-28",
+   "raw": {
+    "sales_m": 6819.0,
+    "sales_prior_m": 5800.0,
+    "sales_prev_q_m": 5835.0,
+    "gross_profit_m": 3419.0,
+    "gross_profit_prior_m": 2747.0,
+    "rd_m": 1636.0,
+    "rd_prior_m": 1507.0,
+    "sga_m": 721.0,
+    "sga_prior_m": 576.0,
+    "op_income_m": 724.0,
+    "op_income_prior_m": 224.0,
+    "inventory_m": 5374.0,
+    "inventory_prior_m": 4445.0
+   },
+   "rows": {
+    "sales": "Net revenue | 6,819 | 5,835 | 5,800 | 18,127 | 16,512",
+    "gp": "Gross profit | 3,419 | 2,864 | 2,747 | 8,843 | 7,549",
+    "rd": "Research and development | 1,636 | 1,583 | 1,507 | 4,744 | 4,361",
+    "sga": "Marketing, general and administrative | 721 | 650 | 576 | 1,991 | 1,708",
+    "op": "Operating income | 724 | 269 | 224 | 1,029 | 59",
+    "eps": "Diluted | 0.47 | 0.16 | 0.18 | 0.71 | 0.11",
+    "shares": "Diluted | 1,636 | 1,637 | 1,629 | 1,638 | 1,625",
+    "cash": "Cash and cash equivalents | 3,897 | 3,933",
+    "Short-term investments": "Short-term investments | 647 | 1,840",
+    "inv": "Inventories | 5,374 | 4,351",
+    "cur_debt": "Current portion of long-term debt, net | — | 751",
+    "ltd": "Long-term debt, net of current portion | 1,720 | 1,717"
+   },
+   "inventory_prior_row": {
+    "source": "AMD161",
+    "row": "Inventories | 4,445 | 3,771"
+   },
+   "extra_sources": [
+    "AMD161"
+   ],
+   "sales_b": 6.819,
+   "sales_pct": 17.6,
+   "seq_pct": 16.9,
+   "gross_margin": 50.14,
+   "gross_margin_bp": 277.7,
+   "op_margin": 10.62,
+   "op_margin_bp": 675.5,
+   "opex_pct": 13.2,
+   "opex_gap_pp": -4.4,
+   "inventory_b": 5.374,
+   "inventory_pct": 20.9,
+   "inventory_gap_pp": 3.3,
+   "eps_q": 0.47,
+   "eps_q_prior": 0.18,
+   "diluted_shares_m": 1636.0,
+   "cash_b": 4.544,
+   "ltd_b": 1.72,
+   "debt_note": "long-term debt $1,720M and short-term debt or the current portion $0M (Long-term debt, net of current portion; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $6,819M vs $5,800M a year earlier, $5,835M the quarter before",
+   "inventory_note": "inventories $5,374M (2024-09-28) vs $4,445M a year earlier (the Q3 2023 10-Q)",
+   "eps_note": "GAAP diluted EPS $0.47 vs $0.18",
+   "shares_note": "shares used in the per-share calculation 1,636M",
+   "next_print": "Q4 2024 print (early February)",
+   "cash_return_text": null,
+   "note": null
+  },
+  {
+   "quarter": "Q4 2024",
+   "fy": 2024,
+   "q": 4,
+   "published": "2025-02-05",
+   "source": "AMD162",
+   "release": "Feb 4",
+   "release_time": "after the close on Feb 4: 8-K accepted 2025-02-04 16:17 ET; public before the open of the next trading day",
+   "period_end": "2024-12-28",
+   "raw": {
+    "sales_m": 7658.0,
+    "sales_prior_m": 6168.0,
+    "sales_prev_q_m": 6819.0,
+    "gross_profit_m": 3882.0,
+    "gross_profit_prior_m": 2911.0,
+    "rd_m": 1712.0,
+    "rd_prior_m": 1511.0,
+    "sga_m": 792.0,
+    "sga_prior_m": 644.0,
+    "op_income_m": 871.0,
+    "op_income_prior_m": 342.0,
+    "inventory_m": 5734.0,
+    "inventory_prior_m": 4351.0
+   },
+   "rows": {
+    "sales": "Net revenue | 7,658 | 6,819 | 6,168 | 25,785 | 22,680",
+    "gp": "Gross profit | 3,882 | 3,419 | 2,911 | 12,725 | 10,460",
+    "rd": "Research and development | 1,712 | 1,636 | 1,511 | 6,456 | 5,872",
+    "sga": "Marketing, general and administrative | 792 | 721 | 644 | 2,783 | 2,352",
+    "op": "Operating income | 871 | 724 | 342 | 1,900 | 401",
+    "eps": "Diluted | 0.29 | 0.47 | 0.41 | 1.00 | 0.53",
+    "shares": "Diluted | 1,634 | 1,636 | 1,628 | 1,637 | 1,625",
+    "cash": "Cash and cash equivalents | 3,787 | 3,933",
+    "Short-term investments": "Short-term investments | 1,345 | 1,840",
+    "inv": "Inventories | 5,734 | 4,351",
+    "cur_debt": "Current portion of long-term debt, net | — | 751",
+    "ltd": "Long-term debt, net of current portion | 1,721 | 1,717",
+    "fy_sales": "Net revenue | 7,658 | 6,819 | 6,168 | 25,785 | 22,680",
+    "fy_gp": "Gross profit | 3,882 | 3,419 | 2,911 | 12,725 | 10,460",
+    "fy_op": "Operating income | 871 | 724 | 342 | 1,900 | 401",
+    "fy_pt": "Income before income taxes and equity income | 889 | 737 | 364 | 1,989 | 492",
+    "fy_eq": "Equity income in investee | 12 | 7 | 6 | 33 | 16",
+    "fy_tax": "Income tax provision (benefit) | 419 | (27) | (297) | 381 | (346)",
+    "fy_eps": "Diluted | 0.29 | 0.47 | 0.41 | 1.00 | 0.53",
+    "fy_shares": "Diluted | 1,634 | 1,636 | 1,628 | 1,637 | 1,625"
+   },
+   "inventory_prior_row": {
+    "source": "AMD162",
+    "row": "Inventories | 5,734 | 4,351"
+   },
+   "extra_sources": [],
+   "sales_b": 7.658,
+   "sales_pct": 24.2,
+   "seq_pct": 12.3,
+   "gross_margin": 50.69,
+   "gross_margin_bp": 349.7,
+   "op_margin": 11.37,
+   "op_margin_bp": 582.9,
+   "opex_pct": 16.2,
+   "opex_gap_pp": -8.0,
+   "inventory_b": 5.734,
+   "inventory_pct": 31.8,
+   "inventory_gap_pp": 7.6,
+   "eps_q": 0.29,
+   "eps_q_prior": 0.41,
+   "diluted_shares_m": 1634.0,
+   "cash_b": 5.132,
+   "ltd_b": 1.721,
+   "debt_note": "long-term debt $1,721M and short-term debt or the current portion $0M (Long-term debt, net of current portion; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $7,658M vs $6,168M a year earlier, $6,819M the quarter before",
+   "inventory_note": "inventories $5,734M (2024-12-28) vs $4,351M a year earlier (the release's prior year-end column)",
+   "eps_note": "GAAP diluted EPS $0.29 vs $0.41",
+   "shares_note": "shares used in the per-share calculation 1,634M",
+   "next_print": "Q1 2025 print (early May)",
+   "cash_return_text": null,
+   "note": "a $186M restructuring charge in the operating income, as published (outside the opex gap)",
+   "fy_actual": {
+    "fy": 2024,
+    "fy_label": "FY24",
+    "eps_normalized": 1.0,
+    "revenue_usd_b": 25.785,
+    "diluted_shares_m": 1637.0,
+    "excluded_note": null,
+    "normalization_note": "FY24 $1.00 GAAP diluted EPS from the Q4 2024 release, kept: the Q4 2024 release's listed one-off lines (Acquisition-related and other costs $187M; Inventory loss at contract manufacturer $65M; Restructuring charges $186M) net to $438M of charges against $2,079M of net income without them (GAAP $1,641M): neither the AAPL FY2002 test nor its mirror is met, every listed line summed (the AMD FY2011 rule); the company's non-GAAP $3.31 also removes stock-based compensation and the amortization of acquisition-related intangibles, which recur (the AVGO, PFE and V rule)",
+    "op_margin": 7.37,
+    "op_margin_note": "FY24 operating income (loss) $1,900M / net revenue $25,785M (Q4 2024 release)",
+    "pretax_margin": 7.84,
+    "pretax_margin_note": "FY24 income (loss) before income taxes $2,022M (with the investee line) / net revenue $25,785M (Q4 2024 release)",
+    "gross_margin": 49.35,
+    "sales_growth": 13.7,
+    "tax_rate": 0.1884,
+    "tax_note": "FY24 income tax provision (benefit) $381M / pre-tax $2,022M"
+   }
+  },
+  {
+   "quarter": "Q1 2025",
+   "fy": 2025,
+   "q": 1,
+   "published": "2025-05-07",
+   "source": "AMD163",
+   "release": "May 6",
+   "release_time": "after the close on May 6: 8-K accepted 2025-05-06 16:16 ET; public before the open of the next trading day",
+   "period_end": "2025-03-29",
+   "raw": {
+    "sales_m": 7438.0,
+    "sales_prior_m": 5473.0,
+    "sales_prev_q_m": 7658.0,
+    "gross_profit_m": 3736.0,
+    "gross_profit_prior_m": 2560.0,
+    "rd_m": 1728.0,
+    "rd_prior_m": 1525.0,
+    "sga_m": 886.0,
+    "sga_prior_m": 607.0,
+    "op_income_m": 806.0,
+    "op_income_prior_m": 36.0,
+    "inventory_m": 6416.0,
+    "inventory_prior_m": 4652.0
+   },
+   "rows": {
+    "sales": "Net revenue | 7,438 | 7,658 | 5,473",
+    "gp": "Gross profit | 3,736 | 3,882 | 2,560",
+    "rd": "Research and development | 1,728 | 1,712 | 1,525",
+    "sga": "Marketing, general and administrative | 886 | 781 | 607",
+    "op": "Operating income | 806 | 871 | 36",
+    "eps": "Diluted | 0.44 | 0.29 | 0.07",
+    "shares": "Diluted | 1,626 | 1,634 | 1,639",
+    "cash": "Cash and cash equivalents | 6,049 | 3,787",
+    "Short-term investments": "Short-term investments | 1,261 | 1,345",
+    "inv": "Inventories | 6,416 | 5,734",
+    "cur_debt": "(no short-term debt line)",
+    "ltd": "Long-term debt | 3,217 | 1,721"
+   },
+   "inventory_prior_row": {
+    "source": "AMD164",
+    "row": "Inventories | 4,652 | 4,351"
+   },
+   "extra_sources": [
+    "AMD164"
+   ],
+   "sales_b": 7.438,
+   "sales_pct": 35.9,
+   "seq_pct": -2.9,
+   "gross_margin": 50.23,
+   "gross_margin_bp": 345.3,
+   "op_margin": 10.84,
+   "op_margin_bp": 1017.8,
+   "opex_pct": 22.6,
+   "opex_gap_pp": -13.3,
+   "inventory_b": 6.416,
+   "inventory_pct": 37.9,
+   "inventory_gap_pp": 2.0,
+   "eps_q": 0.44,
+   "eps_q_prior": 0.07,
+   "diluted_shares_m": 1626.0,
+   "cash_b": 7.31,
+   "ltd_b": 3.217,
+   "debt_note": "long-term debt $3,217M and short-term debt or the current portion $0M (Long-term debt; (no short-term debt line))",
+   "sales_note": "net revenue $7,438M vs $5,473M a year earlier, $7,658M the quarter before",
+   "inventory_note": "inventories $6,416M (2025-03-29) vs $4,652M a year earlier (the Q1 2024 10-Q)",
+   "eps_note": "GAAP diluted EPS $0.44 vs $0.07",
+   "shares_note": "shares used in the per-share calculation 1,626M",
+   "next_print": "Q2 2025 print (early August)",
+   "cash_return_text": null,
+   "note": null
+  },
+  {
+   "quarter": "Q2 2025",
+   "fy": 2025,
+   "q": 2,
+   "published": "2025-08-06",
+   "source": "AMD165",
+   "release": "Aug 5",
+   "release_time": "after the close on Aug 5: 8-K accepted 2025-08-05 16:16 ET; public before the open of the next trading day",
+   "period_end": "2025-06-28",
+   "raw": {
+    "sales_m": 7685.0,
+    "sales_prior_m": 5835.0,
+    "sales_prev_q_m": 7438.0,
+    "gross_profit_m": 3059.0,
+    "gross_profit_prior_m": 2864.0,
+    "rd_m": 1894.0,
+    "rd_prior_m": 1583.0,
+    "sga_m": 991.0,
+    "sga_prior_m": 640.0,
+    "op_income_m": -134.0,
+    "op_income_prior_m": 269.0,
+    "inventory_m": 6677.0,
+    "inventory_prior_m": 4991.0
+   },
+   "rows": {
+    "sales": "Net revenue | 7,685 | 7,438 | 5,835 | 15,123 | 11,308",
+    "gp": "Gross profit | 3,059 | 3,736 | 2,864 | 6,795 | 5,424",
+    "rd": "Research and development | 1,894 | 1,728 | 1,583 | 3,622 | 3,108",
+    "sga": "Marketing, general and administrative | 991 | 886 | 640 | 1,877 | 1,247",
+    "op": "Operating income (loss) | (134) | 806 | 269 | 672 | 305",
+    "eps": "Earnings from continuing operations - diluted | 0.47 | 0.44 | 0.16 | 0.91 | 0.24",
+    "shares": "Diluted | 1,630 | 1,626 | 1,637 | 1,628 | 1,638",
+    "cash": "Cash and cash equivalents | 4,442 | 3,787",
+    "Short-term investments": "Short-term investments | 1,425 | 1,345",
+    "inv": "Inventories | 6,677 | 5,734",
+    "cur_debt": "(no short-term debt line)",
+    "ltd": "Long-term debt | 3,218 | 1,721"
+   },
+   "inventory_prior_row": {
+    "source": "AMD166",
+    "row": "Inventories | 4,991 | 4,351"
+   },
+   "extra_sources": [
+    "AMD166"
+   ],
+   "sales_b": 7.685,
+   "sales_pct": 31.7,
+   "seq_pct": 3.3,
+   "gross_margin": 39.8,
+   "gross_margin_bp": -927.8,
+   "op_margin": -1.74,
+   "op_margin_bp": -635.4,
+   "opex_pct": 29.8,
+   "opex_gap_pp": -1.9,
+   "inventory_b": 6.677,
+   "inventory_pct": 33.8,
+   "inventory_gap_pp": 2.1,
+   "eps_q": 0.47,
+   "eps_q_prior": 0.16,
+   "diluted_shares_m": 1630.0,
+   "cash_b": 5.867,
+   "ltd_b": 3.218,
+   "debt_note": "long-term debt $3,218M and short-term debt or the current portion $0M (Long-term debt; (no short-term debt line))",
+   "sales_note": "net revenue $7,685M vs $5,835M a year earlier, $7,438M the quarter before",
+   "inventory_note": "inventories $6,677M (2025-06-28) vs $4,991M a year earlier (the Q2 2024 10-Q)",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.47 vs $0.16",
+   "shares_note": "shares used in the per-share calculation 1,630M",
+   "next_print": "Q3 2025 print (early November)",
+   "cash_return_text": null,
+   "note": "'For the quarter, these restrictions led to approximately $800 million in inventory and related charges.' (the MI308 export control: in the gross margin, as published); ZT Systems' manufacturing business in discontinued operations (its sale agreed on 2025-05-18, the 8-K of 2025-05-19): EPS from continuing operations, as published"
+  },
+  {
+   "quarter": "Q3 2025",
+   "fy": 2025,
+   "q": 3,
+   "published": "2025-11-05",
+   "source": "AMD167",
+   "release": "Nov 4",
+   "release_time": "after the close on Nov 4: 8-K accepted 2025-11-04 16:16 ET; public before the open of the next trading day",
+   "period_end": "2025-09-27",
+   "raw": {
+    "sales_m": 9246.0,
+    "sales_prior_m": 6819.0,
+    "sales_prev_q_m": 7685.0,
+    "gross_profit_m": 4780.0,
+    "gross_profit_prior_m": 3419.0,
+    "rd_m": 2139.0,
+    "rd_prior_m": 1636.0,
+    "sga_m": 1069.0,
+    "sga_prior_m": 707.0,
+    "op_income_m": 1270.0,
+    "op_income_prior_m": 724.0,
+    "inventory_m": 7313.0,
+    "inventory_prior_m": 5374.0
+   },
+   "rows": {
+    "sales": "Net revenue | 9,246 | 7,685 | 6,819 | 24,369 | 18,127",
+    "gp": "Gross profit | 4,780 | 3,059 | 3,419 | 11,575 | 8,843",
+    "rd": "Research and development | 2,139 | 1,894 | 1,636 | 5,761 | 4,744",
+    "sga": "Marketing, general and administrative | 1,069 | 991 | 707 | 2,946 | 1,954",
+    "op": "Operating income (loss) | 1,270 | (134) | 724 | 1,942 | 1,029",
+    "eps": "Earnings from continuing operations - diluted | 0.71 | 0.47 | 0.47 | 1.62 | 0.71",
+    "shares": "Diluted | 1,641 | 1,630 | 1,636 | 1,632 | 1,638",
+    "cash": "Cash and cash equivalents | 4,808 | 3,787",
+    "Short-term investments": "Short-term investments | 2,435 | 1,345",
+    "inv": "Inventories | 7,313 | 5,734",
+    "cur_debt": "Current portion of long-term debt, net | 873 | —",
+    "ltd": "Long-term debt | 2,347 | 1,721"
+   },
+   "inventory_prior_row": {
+    "source": "AMD168",
+    "row": "Inventories | 5,374 | 4,351"
+   },
+   "extra_sources": [
+    "AMD168"
+   ],
+   "sales_b": 9.246,
+   "sales_pct": 35.6,
+   "seq_pct": 20.3,
+   "gross_margin": 51.7,
+   "gross_margin_bp": 155.9,
+   "op_margin": 13.74,
+   "op_margin_bp": 311.8,
+   "opex_pct": 36.9,
+   "opex_gap_pp": 1.3,
+   "inventory_b": 7.313,
+   "inventory_pct": 36.1,
+   "inventory_gap_pp": 0.5,
+   "eps_q": 0.71,
+   "eps_q_prior": 0.47,
+   "diluted_shares_m": 1641.0,
+   "cash_b": 7.243,
+   "ltd_b": 2.347,
+   "debt_note": "long-term debt $2,347M and short-term debt or the current portion $873M (Long-term debt; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $9,246M vs $6,819M a year earlier, $7,685M the quarter before",
+   "inventory_note": "inventories $7,313M (2025-09-27) vs $5,374M a year earlier (the Q3 2024 10-Q)",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.71 vs $0.47",
+   "shares_note": "shares used in the per-share calculation 1,641M",
+   "next_print": "Q4 2025 print (early February)",
+   "cash_return_text": null,
+   "note": "ZT Systems' manufacturing business in discontinued operations (sold 2025-10-27): EPS from continuing operations, as published"
+  },
+  {
+   "quarter": "Q4 2025",
+   "fy": 2025,
+   "q": 4,
+   "published": "2026-02-04",
+   "source": "AMD169",
+   "release": "Feb 3",
+   "release_time": "after the close on Feb 3: 8-K accepted 2026-02-03 16:16 ET; public before the open of the next trading day",
+   "period_end": "2025-12-27",
+   "raw": {
+    "sales_m": 10270.0,
+    "sales_prior_m": 7658.0,
+    "sales_prev_q_m": 9246.0,
+    "gross_profit_m": 5577.0,
+    "gross_profit_prior_m": 3882.0,
+    "rd_m": 2330.0,
+    "rd_prior_m": 1712.0,
+    "sga_m": 1198.0,
+    "sga_prior_m": 781.0,
+    "op_income_m": 1752.0,
+    "op_income_prior_m": 871.0,
+    "inventory_m": 7920.0,
+    "inventory_prior_m": 5734.0
+   },
+   "rows": {
+    "sales": "Net revenue | 10,270 | 9,246 | 7,658 | 34,639 | 25,785",
+    "gp": "Gross profit | 5,577 | 4,780 | 3,882 | 17,152 | 12,725",
+    "rd": "Research and development | 2,330 | 2,139 | 1,712 | 8,091 | 6,456",
+    "sga": "Marketing, general and administrative | 1,198 | 1,069 | 781 | 4,144 | 2,735",
+    "op": "Operating income | 1,752 | 1,270 | 871 | 3,694 | 1,900",
+    "eps": "Earnings from continuing operations - diluted | 0.99 | 0.71 | 0.29 | 2.61 | 1.00",
+    "shares": "Diluted | 1,649 | 1,641 | 1,634 | 1,636 | 1,637",
+    "cash": "Cash and cash equivalents | 5,539 | 3,787",
+    "Short-term investments": "Short-term investments | 5,013 | 1,345",
+    "inv": "Inventories | 7,920 | 5,734",
+    "cur_debt": "Current portion of long-term debt, net | 874 | —",
+    "ltd": "Long-term debt | 2,348 | 1,721",
+    "fy_sales": "Net revenue | 10,270 | 9,246 | 7,658 | 34,639 | 25,785",
+    "fy_gp": "Gross profit | 5,577 | 4,780 | 3,882 | 17,152 | 12,725",
+    "fy_op": "Operating income | 1,752 | 1,270 | 871 | 3,694 | 1,900",
+    "fy_pt": "Income from continuing operations before income taxes and equity income | 2,074 | 1,315 | 889 | 4,140 | 1,989",
+    "fy_eq": "Equity income in investee | 1 | 10 | 12 | 26 | 33",
+    "fy_tax": "Income tax provision (benefit) | 455 | 153 | 419 | (103) | 381",
+    "fy_eps": "Earnings from continuing operations - diluted | 0.99 | 0.71 | 0.29 | 2.61 | 1.00",
+    "fy_shares": "Diluted | 1,649 | 1,641 | 1,634 | 1,636 | 1,637"
+   },
+   "inventory_prior_row": {
+    "source": "AMD169",
+    "row": "Inventories | 7,920 | 5,734"
+   },
+   "extra_sources": [],
+   "sales_b": 10.27,
+   "sales_pct": 34.1,
+   "seq_pct": 11.1,
+   "gross_margin": 54.3,
+   "gross_margin_bp": 361.2,
+   "op_margin": 17.06,
+   "op_margin_bp": 568.6,
+   "opex_pct": 41.5,
+   "opex_gap_pp": 7.4,
+   "inventory_b": 7.92,
+   "inventory_pct": 38.1,
+   "inventory_gap_pp": 4.0,
+   "eps_q": 0.99,
+   "eps_q_prior": 0.29,
+   "diluted_shares_m": 1649.0,
+   "cash_b": 10.552,
+   "ltd_b": 2.348,
+   "debt_note": "long-term debt $2,348M and short-term debt or the current portion $874M (Long-term debt; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $10,270M vs $7,658M a year earlier, $9,246M the quarter before",
+   "inventory_note": "inventories $7,920M (2025-12-27) vs $5,734M a year earlier (the release's prior year-end column)",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.99 vs $0.29",
+   "shares_note": "shares used in the per-share calculation 1,649M",
+   "next_print": "Q1 2026 print (early May)",
+   "cash_return_text": null,
+   "note": "'In the fourth quarter, AMD benefited from an approximate $360 million release of previously reserved AMD Instinct™ MI308 inventory and related charges.' (as published); ZT Systems' manufacturing business in discontinued operations (sold 2025-10-27): EPS from continuing operations, as published",
+   "fy_actual": {
+    "fy": 2025,
+    "fy_label": "FY25",
+    "eps_normalized": 2.61,
+    "revenue_usd_b": 34.639,
+    "diluted_shares_m": 1636.0,
+    "excluded_note": null,
+    "normalization_note": "FY25 $2.61 GAAP diluted EPS from continuing operations from the Q4 2025 release, kept: the Q4 2025 release's listed one-off lines (Acquisition-related and other costs $231M; Inventory loss at (recovery from) contract manufacturer $(67)M; Loss contingency on legal matter $21M; Restructuring charges $0M; Release of reserves for uncertain tax positions $(853)M) net to $668M of benefits against $3,601M of income from continuing operations without them (GAAP $4,269M, net income $4,335M with $66M from discontinued operations): neither the AAPL FY2002 test nor its mirror is met, every listed line summed (the AMD FY2011 rule); the company's non-GAAP $4.17 also removes stock-based compensation and the amortization of acquisition-related intangibles, which recur (the AVGO, PFE and V rule)",
+    "op_margin": 10.66,
+    "op_margin_note": "FY25 operating income (loss) $3,694M / net revenue $34,639M (Q4 2025 release)",
+    "pretax_margin": 12.03,
+    "pretax_margin_note": "FY25 income (loss) from continuing operations before income taxes $4,166M (with the investee line) / net revenue $34,639M (Q4 2025 release)",
+    "gross_margin": 49.52,
+    "sales_growth": 34.3,
+    "tax_rate": -0.0247,
+    "tax_note": "FY25 income tax provision (benefit) $-103M / pre-tax $4,166M"
+   }
+  },
+  {
+   "quarter": "Q1 2026",
+   "fy": 2026,
+   "q": 1,
+   "published": "2026-05-06",
+   "source": "AMD170",
+   "release": "May 5",
+   "release_time": "after the close on May 5: 8-K accepted 2026-05-05 16:16 ET; public before the open of the next trading day",
+   "period_end": "2026-03-28",
+   "raw": {
+    "sales_m": 10253.0,
+    "sales_prior_m": 7438.0,
+    "sales_prev_q_m": 10270.0,
+    "gross_profit_m": 5416.0,
+    "gross_profit_prior_m": 3736.0,
+    "rd_m": 2397.0,
+    "rd_prior_m": 1728.0,
+    "sga_m": 1253.0,
+    "sga_prior_m": 886.0,
+    "op_income_m": 1476.0,
+    "op_income_prior_m": 806.0,
+    "inventory_m": 8045.0,
+    "inventory_prior_m": 6416.0
+   },
+   "rows": {
+    "sales": "Net revenue | 10,253 | 10,270 | 7,438",
+    "gp": "Gross profit | 5,416 | 5,577 | 3,736",
+    "rd": "Research and development | 2,397 | 2,330 | 1,728",
+    "sga": "Marketing, general and administrative | 1,253 | 1,198 | 886",
+    "op": "Operating income | 1,476 | 1,752 | 806",
+    "eps": "Diluted earnings from continuing operations | 0.83 | 0.99 | 0.44",
+    "shares": "Diluted | 1,650 | 1,649 | 1,626",
+    "cash": "Cash and cash equivalents | 5,585 | 5,539",
+    "Short-term investments": "Short-term investments | 6,762 | 5,013",
+    "inv": "Inventories | 8,045 | 7,920",
+    "cur_debt": "Current portion of long-term debt, net | 874 | 874",
+    "ltd": "Long-term debt | 2,350 | 2,348"
+   },
+   "inventory_prior_row": {
+    "source": "AMD171",
+    "row": "Inventories | 6,416 | 5,734"
+   },
+   "extra_sources": [
+    "AMD171"
+   ],
+   "sales_b": 10.253,
+   "sales_pct": 37.8,
+   "seq_pct": -0.2,
+   "gross_margin": 52.82,
+   "gross_margin_bp": 259.5,
+   "op_margin": 14.4,
+   "op_margin_bp": 356.0,
+   "opex_pct": 39.6,
+   "opex_gap_pp": 1.8,
+   "inventory_b": 8.045,
+   "inventory_pct": 25.4,
+   "inventory_gap_pp": -12.5,
+   "eps_q": 0.83,
+   "eps_q_prior": 0.44,
+   "diluted_shares_m": 1650.0,
+   "cash_b": 12.347,
+   "ltd_b": 2.35,
+   "debt_note": "long-term debt $2,350M and short-term debt or the current portion $874M (Long-term debt; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $10,253M vs $7,438M a year earlier, $10,270M the quarter before",
+   "inventory_note": "inventories $8,045M (2026-03-28) vs $6,416M a year earlier (the Q1 2025 10-Q)",
+   "eps_note": "GAAP diluted EPS from continuing operations $0.83 vs $0.44",
+   "shares_note": "shares used in the per-share calculation 1,650M",
+   "next_print": "Q2 2026 print (early August)",
+   "cash_return_text": null,
+   "note": "ZT Systems' manufacturing business in discontinued operations (sold 2025-10-27): EPS from continuing operations, as published"
+  },
+  {
+   "quarter": "Q2 2026",
+   "fy": 2026,
+   "q": 2,
+   "published": "2026-08-05",
+   "source": "AMD172",
+   "release": "Aug 4",
+   "release_time": "after the close on Aug 4: 8-K accepted 2026-08-04 16:16 ET; public before the open of the next trading day",
+   "period_end": "2026-06-27",
+   "raw": {
+    "sales_m": 11536.0,
+    "sales_prior_m": 7685.0,
+    "sales_prev_q_m": 10253.0,
+    "gross_profit_m": 6203.0,
+    "gross_profit_prior_m": 3059.0,
+    "rd_m": 2528.0,
+    "rd_prior_m": 1894.0,
+    "sga_m": 1401.0,
+    "sga_prior_m": 991.0,
+    "op_income_m": 1990.0,
+    "op_income_prior_m": -134.0,
+    "inventory_m": 8468.0,
+    "inventory_prior_m": 6677.0
+   },
+   "rows": {
+    "sales": "Net revenue | 11,536 | 10,253 | 7,685 | 21,789 | 15,123",
+    "gp": "Gross profit | 6,203 | 5,416 | 3,059 | 11,619 | 6,795",
+    "rd": "Research and development | 2,528 | 2,397 | 1,894 | 4,925 | 3,622",
+    "sga": "Marketing, general and administrative | 1,401 | 1,253 | 991 | 2,654 | 1,877",
+    "op": "Operating income (loss) | 1,990 | 1,476 | (134) | 3,466 | 672",
+    "eps": "Diluted earnings from continuing operations | 1.39 | 0.83 | 0.47 | 2.22 | 0.91",
+    "shares": "Diluted | 1,659 | 1,650 | 1,630 | 1,655 | 1,628",
+    "cash": "Cash and cash equivalents | 5,086 | 5,539",
+    "Short-term investments": "Short-term investments | 8,025 | 5,013",
+    "inv": "Inventories | 8,468 | 7,920",
+    "cur_debt": "Current portion of long-term debt, net | 875 | 874",
+    "ltd": "Long-term debt | 2,351 | 2,348"
+   },
+   "inventory_prior_row": {
+    "source": "AMD173",
+    "row": "Inventories | 6,677 | 5,734"
+   },
+   "extra_sources": [
+    "AMD173"
+   ],
+   "sales_b": 11.536,
+   "sales_pct": 50.1,
+   "seq_pct": 12.5,
+   "gross_margin": 53.77,
+   "gross_margin_bp": 1396.6,
+   "op_margin": 17.25,
+   "op_margin_bp": 1899.4,
+   "opex_pct": 36.2,
+   "opex_gap_pp": -13.9,
+   "inventory_b": 8.468,
+   "inventory_pct": 26.8,
+   "inventory_gap_pp": -23.3,
+   "eps_q": 1.39,
+   "eps_q_prior": 0.47,
+   "diluted_shares_m": 1659.0,
+   "cash_b": 13.111,
+   "ltd_b": 2.351,
+   "debt_note": "long-term debt $2,351M and short-term debt or the current portion $875M (Long-term debt; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $11,536M vs $7,685M a year earlier, $10,253M the quarter before",
+   "inventory_note": "inventories $8,468M (2026-06-27) vs $6,677M a year earlier (the Q2 2025 10-Q)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.39 vs $0.47",
+   "shares_note": "shares used in the per-share calculation 1,659M",
+   "next_print": "Q3 2026 print (early November)",
+   "cash_return_text": null,
+   "note": "the year-ago quarter with the $800M MI308 inventory and related charges, as published; ZT Systems' manufacturing business in discontinued operations (sold 2025-10-27): EPS from continuing operations, as published"
+  },
+  {
+   "quarter": "Q3 2026",
+   "fy": 2026,
+   "q": 3,
+   "published": "2026-11-04",
+   "source": "AMD174",
+   "release": "Nov 3",
+   "release_time": "after the close on Nov 3: 8-K accepted 2026-11-03 16:16 ET; public before the open of the next trading day",
+   "period_end": "2026-09-26",
+   "raw": {
+    "sales_m": 13377.0,
+    "sales_prior_m": 9246.0,
+    "sales_prev_q_m": 11536.0,
+    "gross_profit_m": 7210.0,
+    "gross_profit_prior_m": 4780.0,
+    "rd_m": 2803.0,
+    "rd_prior_m": 2139.0,
+    "sga_m": 1298.0,
+    "sga_prior_m": 1069.0,
+    "op_income_m": 2832.0,
+    "op_income_prior_m": 1270.0,
+    "inventory_m": 11463.0,
+    "inventory_prior_m": 7313.0
+   },
+   "rows": {
+    "sales": "Net revenue | 13,377 | 11,536 | 9,246 | 35,166 | 24,369",
+    "gp": "Gross profit | 7,210 | 6,203 | 4,780 | 18,829 | 11,575",
+    "rd": "Research and development | 2,803 | 2,528 | 2,139 | 7,728 | 5,761",
+    "sga": "Marketing, general and administrative | 1,298 | 1,401 | 1,069 | 3,952 | 2,946",
+    "op": "Operating income | 2,832 | 1,990 | 1,270 | 6,298 | 1,942",
+    "eps": "Diluted earnings from continuing operations | 1.46 | 1.39 | 0.71 | 3.69 | 1.62",
+    "shares": "Diluted | 1,661 | 1,659 | 1,641 | 1,657 | 1,632",
+    "cash": "Cash and cash equivalents | 7,404 | 5,539",
+    "Short-term investments": "Short-term investments | 8,372 | 5,013",
+    "inv": "Inventories | 11,463 | 7,920",
+    "cur_debt": "Current portion of long-term debt, net | — | 874",
+    "ltd": "Long-term debt | 7,079 | 2,348"
+   },
+   "inventory_prior_row": {
+    "source": "AMD175",
+    "row": "Inventories | 7,313 | 5,734"
+   },
+   "extra_sources": [
+    "AMD175"
+   ],
+   "sales_b": 13.377,
+   "sales_pct": 44.7,
+   "seq_pct": 16.0,
+   "gross_margin": 53.9,
+   "gross_margin_bp": 220.0,
+   "op_margin": 21.17,
+   "op_margin_bp": 743.5,
+   "opex_pct": 27.8,
+   "opex_gap_pp": -16.8,
+   "inventory_b": 11.463,
+   "inventory_pct": 56.7,
+   "inventory_gap_pp": 12.1,
+   "eps_q": 1.46,
+   "eps_q_prior": 0.71,
+   "diluted_shares_m": 1661.0,
+   "cash_b": 15.776,
+   "ltd_b": 7.079,
+   "debt_note": "long-term debt $7,079M and short-term debt or the current portion $0M (Long-term debt; Current portion of long-term debt, net)",
+   "sales_note": "net revenue $13,377M vs $9,246M a year earlier, $11,536M the quarter before",
+   "inventory_note": "inventories $11,463M (2026-09-26) vs $7,313M a year earlier (the Q3 2025 10-Q)",
+   "eps_note": "GAAP diluted EPS from continuing operations $1.46 vs $0.71",
+   "shares_note": "shares used in the per-share calculation 1,661M",
+   "next_print": "Q4 2026 print (early February)",
+   "cash_return_text": null,
+   "note": "ZT Systems' manufacturing business in discontinued operations (sold 2025-10-27): EPS from continuing operations, as published"
   }
  ],
  "guides": [
@@ -8872,6 +11550,484 @@
     ],
     "reading": "the fiscal-year revenue growth guide sets the segment bridge's total only (display; the r2 order puts the next quarter first, the ADBE rule)"
    }
+  },
+  {
+   "fy": 2022,
+   "published": "2022-02-02",
+   "source": "AMD141",
+   "doc": "Q4 2021 release",
+   "quarter": "Q1 2022",
+   "level_stated": true,
+   "level_m": [
+    4900.0,
+    5100.0
+   ],
+   "prior_label": "Q1 2021",
+   "prior_sales_m": 3445.0,
+   "prior_source": "AMD128",
+   "quote": "For the first quarter of 2022, AMD expects revenue to be approximately $5.0 billion, plus or minus $100 million, an increase of approximately 45 percent year-over-year and approximately 4 percent quarter-over-quarter.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    42.2,
+    48.0
+   ],
+   "fy_revenue": {
+    "fy": 2022,
+    "quote": "For the full year 2022, AMD expects revenue to be approximately $21.5 billion, an increase of approximately 31 percent over 2021 driven by growth across all businesses.",
+    "growth_pct": [
+     31.0,
+     31.0
+    ],
+    "reading": "the fiscal-year revenue guide's stated growth sets the segment bridge's total only (display; the r2 order puts the next quarter first, the ADBE rule)"
+   }
+  },
+  {
+   "fy": 2022,
+   "published": "2022-05-04",
+   "source": "AMD142",
+   "doc": "Q1 2022 release",
+   "quarter": "Q2 2022",
+   "level_stated": true,
+   "level_m": [
+    6300.0,
+    6700.0
+   ],
+   "prior_label": "Q2 2021",
+   "prior_sales_m": 3850.0,
+   "prior_source": "AMD130",
+   "quote": "For the second quarter of 2022, AMD expects revenue to be approximately $6.5 billion, plus or minus $200 million, an increase of approximately 69% year-over-year and approximately 10% quarter-over-quarter.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    63.6,
+    74.0
+   ],
+   "fy_revenue": {
+    "fy": 2022,
+    "quote": "For the full year 2022, AMD now expects revenue to be approximately $26.3 billion, an increase of approximately 60% over 2021, up from prior guidance of approximately 31%, driven by the addition of Xilinx and higher server and semi-custom revenue.",
+    "growth_pct": [
+     60.0,
+     60.0
+    ],
+    "reading": "the fiscal-year revenue guide's stated growth sets the segment bridge's total only (display; the r2 order puts the next quarter first, the ADBE rule)"
+   }
+  },
+  {
+   "fy": 2022,
+   "published": "2022-08-03",
+   "source": "AMD144",
+   "doc": "Q2 2022 release",
+   "quarter": "Q3 2022",
+   "level_stated": true,
+   "level_m": [
+    6500.0,
+    6900.0
+   ],
+   "prior_label": "Q3 2021",
+   "prior_sales_m": 4313.0,
+   "prior_source": "AMD132",
+   "quote": "For the third quarter of 2022, AMD expects revenue to be approximately $6.7 billion, plus or minus $200 million, an increase of approximately 55% year-over-year led by growth in the Data Center and Embedded segments.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    50.7,
+    60.0
+   ],
+   "fy_revenue": {
+    "fy": 2022,
+    "quote": "For the full year 2022, AMD continues to expect revenue to be approximately $26.3 billion, plus or minus $300 million, an increase of approximately 60% over 2021 led by growth in the Data Center and Embedded segments.",
+    "growth_pct": [
+     60.0,
+     60.0
+    ],
+    "reading": "the fiscal-year revenue guide's stated growth sets the segment bridge's total only (display; the r2 order puts the next quarter first, the ADBE rule)"
+   }
+  },
+  {
+   "fy": 2022,
+   "published": "2022-10-07",
+   "source": "AMD176",
+   "doc": "8-K of 2022-10-06",
+   "quarter": "Q3 2022",
+   "level_stated": true,
+   "level_m": [
+    5600.0,
+    5600.0
+   ],
+   "prior_label": "Q3 2021",
+   "prior_sales_m": 4313.0,
+   "prior_source": "AMD132",
+   "quote": "Preliminary third quarter revenue of approximately $5.6 billion, lower than prior outlook of $6.7 billion plus or minus $200 million, primarily due to weaker Client segment revenue",
+   "display": "'Third quarter operating expenses are expected to be approximately $2.4 billion and non- GAAP operating expenses are expected to be approximately $1.5 billion.' (a cost component, display only); the gross margin words display only",
+   "estimate_after_end": "an estimate for the quarter that ended on September 24, 2022, made before its print: read as that quarter's guide (the TMO rule for an estimate of a quarter just ended, as the 8-Ks of 2011-01-10 and 2012-10-11)",
+   "yoy_pct": [
+    29.8,
+    29.8
+   ]
+  },
+  {
+   "fy": 2022,
+   "published": "2022-11-02",
+   "source": "AMD146",
+   "doc": "Q3 2022 release",
+   "quarter": "Q4 2022",
+   "level_stated": true,
+   "level_m": [
+    5200.0,
+    5800.0
+   ],
+   "prior_label": "Q4 2021",
+   "prior_sales_m": 4826.0,
+   "prior_source": "AMD141",
+   "quote": "For the fourth quarter of 2022, AMD expects revenue to be approximately $5.5 billion, plus or minus $300 million, an increase of approximately 14% year-over-year and flat sequentially.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide); 'AMD's fourth quarter is a 14-week quarter.' (display only: the level is read against the 13-week year-ago quarter as published)",
+   "yoy_pct": [
+    7.7,
+    20.2
+   ],
+   "fy_revenue": {
+    "fy": 2022,
+    "quote": "For the full year 2022, AMD expects revenue to be approximately $23.5 billion, plus or minus $300 million, an increase of approximately 43% over 2021 led by growth in the Embedded and Data Center segments.",
+    "growth_pct": [
+     43.0,
+     43.0
+    ],
+    "reading": "the fiscal-year revenue guide's stated growth sets the segment bridge's total only (display; the r2 order puts the next quarter first, the ADBE rule)"
+   }
+  },
+  {
+   "fy": 2023,
+   "published": "2023-02-01",
+   "source": "AMD148",
+   "doc": "Q4 2022 release",
+   "quarter": "Q1 2023",
+   "level_stated": true,
+   "level_m": [
+    5000.0,
+    5600.0
+   ],
+   "prior_label": "Q1 2022",
+   "prior_sales_m": 5887.0,
+   "prior_source": "AMD142",
+   "quote": "For the first quarter of 2023, AMD expects revenue to be approximately $5.3 billion, plus or minus $300 million, a decrease of approximately 10% year-over-year.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    -15.1,
+    -4.9
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2023-05-03",
+   "source": "AMD149",
+   "doc": "Q1 2023 release",
+   "quarter": "Q2 2023",
+   "level_stated": true,
+   "level_m": [
+    5000.0,
+    5600.0
+   ],
+   "prior_label": "Q2 2022",
+   "prior_sales_m": 6550.0,
+   "prior_source": "AMD144",
+   "quote": "For the second quarter of 2023, AMD expects revenue to be approximately $5.3 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    -23.7,
+    -14.5
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2023-08-02",
+   "source": "AMD151",
+   "doc": "Q2 2023 release",
+   "quarter": "Q3 2023",
+   "level_stated": true,
+   "level_m": [
+    5400.0,
+    6000.0
+   ],
+   "prior_label": "Q3 2022",
+   "prior_sales_m": 5565.0,
+   "prior_source": "AMD146",
+   "quote": "For the third quarter of 2023, AMD expects revenue to be approximately $5.7 billion, plus or minus $300 million, and expects non-GAAP gross margin to be approximately 51%.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    -3.0,
+    7.8
+   ]
+  },
+  {
+   "fy": 2023,
+   "published": "2023-11-01",
+   "source": "AMD153",
+   "doc": "Q3 2023 release",
+   "quarter": "Q4 2023",
+   "level_stated": true,
+   "level_m": [
+    5800.0,
+    6400.0
+   ],
+   "prior_label": "Q4 2022",
+   "prior_sales_m": 5599.0,
+   "prior_source": "AMD148",
+   "quote": "For the fourth quarter of 2023, AMD expects revenue to be approximately $6.1 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    3.6,
+    14.3
+   ]
+  },
+  {
+   "fy": 2024,
+   "published": "2024-01-31",
+   "source": "AMD155",
+   "doc": "Q4 2023 release",
+   "quarter": "Q1 2024",
+   "level_stated": true,
+   "level_m": [
+    5100.0,
+    5700.0
+   ],
+   "prior_label": "Q1 2023",
+   "prior_sales_m": 5353.0,
+   "prior_source": "AMD149",
+   "quote": "For the first quarter of 2024, AMD expects revenue to be approximately $5.4 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    -4.7,
+    6.5
+   ]
+  },
+  {
+   "fy": 2024,
+   "published": "2024-05-01",
+   "source": "AMD156",
+   "doc": "Q1 2024 release",
+   "quarter": "Q2 2024",
+   "level_stated": true,
+   "level_m": [
+    5400.0,
+    6000.0
+   ],
+   "prior_label": "Q2 2023",
+   "prior_sales_m": 5359.0,
+   "prior_source": "AMD151",
+   "quote": "For the second quarter of 2024, AMD expects revenue to be approximately $5.7 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    0.8,
+    12.0
+   ]
+  },
+  {
+   "fy": 2024,
+   "published": "2024-07-31",
+   "source": "AMD158",
+   "doc": "Q2 2024 release",
+   "quarter": "Q3 2024",
+   "level_stated": true,
+   "level_m": [
+    6400.0,
+    7000.0
+   ],
+   "prior_label": "Q3 2023",
+   "prior_sales_m": 5800.0,
+   "prior_source": "AMD153",
+   "quote": "For the third quarter of 2024, AMD expects revenue to be approximately $6.7 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    10.3,
+    20.7
+   ]
+  },
+  {
+   "fy": 2024,
+   "published": "2024-10-30",
+   "source": "AMD160",
+   "doc": "Q3 2024 release",
+   "quarter": "Q4 2024",
+   "level_stated": true,
+   "level_m": [
+    7200.0,
+    7800.0
+   ],
+   "prior_label": "Q4 2023",
+   "prior_sales_m": 6168.0,
+   "prior_source": "AMD155",
+   "quote": "For the fourth quarter of 2024, AMD expects revenue to be approximately $7.5 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    16.7,
+    26.5
+   ]
+  },
+  {
+   "fy": 2025,
+   "published": "2025-02-05",
+   "source": "AMD162",
+   "doc": "Q4 2024 release",
+   "quarter": "Q1 2025",
+   "level_stated": true,
+   "level_m": [
+    6800.0,
+    7400.0
+   ],
+   "prior_label": "Q1 2024",
+   "prior_sales_m": 5473.0,
+   "prior_source": "AMD156",
+   "quote": "For the first quarter of 2025, AMD expects revenue to be approximately $7.1 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    24.2,
+    35.2
+   ]
+  },
+  {
+   "fy": 2025,
+   "published": "2025-05-07",
+   "source": "AMD163",
+   "doc": "Q1 2025 release",
+   "quarter": "Q2 2025",
+   "level_stated": true,
+   "level_m": [
+    7100.0,
+    7700.0
+   ],
+   "prior_label": "Q2 2024",
+   "prior_sales_m": 5835.0,
+   "prior_source": "AMD158",
+   "quote": "For the second quarter of 2025, AMD expects revenue to be approximately $7.4 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    21.7,
+    32.0
+   ]
+  },
+  {
+   "fy": 2025,
+   "published": "2025-08-06",
+   "source": "AMD165",
+   "doc": "Q2 2025 release",
+   "quarter": "Q3 2025",
+   "level_stated": true,
+   "level_m": [
+    8400.0,
+    9000.0
+   ],
+   "prior_label": "Q3 2024",
+   "prior_sales_m": 6819.0,
+   "prior_source": "AMD160",
+   "quote": "For the third quarter of 2025, AMD expects revenue to be approximately $8.7 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide); 'Our current outlook does not include any revenue from AMD Instinct MI308 shipments to China as our license applications are currently under review by the U.S. Government.' (display only)",
+   "yoy_pct": [
+    23.2,
+    32.0
+   ]
+  },
+  {
+   "fy": 2025,
+   "published": "2025-11-05",
+   "source": "AMD167",
+   "doc": "Q3 2025 release",
+   "quarter": "Q4 2025",
+   "level_stated": true,
+   "level_m": [
+    9300.0,
+    9900.0
+   ],
+   "prior_label": "Q4 2024",
+   "prior_sales_m": 7658.0,
+   "prior_source": "AMD162",
+   "quote": "For the fourth quarter of 2025, AMD expects revenue to be approximately $9.6 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    21.4,
+    29.3
+   ]
+  },
+  {
+   "fy": 2026,
+   "published": "2026-02-04",
+   "source": "AMD169",
+   "doc": "Q4 2025 release",
+   "quarter": "Q1 2026",
+   "level_stated": true,
+   "level_m": [
+    9500.0,
+    10100.0
+   ],
+   "prior_label": "Q1 2025",
+   "prior_sales_m": 7438.0,
+   "prior_source": "AMD163",
+   "quote": "For the first quarter of 2026, AMD expects revenue to be approximately $9.8 billion, plus or minus $300 million, including approximately $100 million of AMD Instinct MI308 sales to China.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide); the MI308 sales to China the sentence includes are in the level as stated",
+   "yoy_pct": [
+    27.7,
+    35.8
+   ]
+  },
+  {
+   "fy": 2026,
+   "published": "2026-05-06",
+   "source": "AMD170",
+   "doc": "Q1 2026 release",
+   "quarter": "Q2 2026",
+   "level_stated": true,
+   "level_m": [
+    10900.0,
+    11500.0
+   ],
+   "prior_label": "Q2 2025",
+   "prior_sales_m": 7685.0,
+   "prior_source": "AMD165",
+   "quote": "For the second quarter of 2026, AMD expects revenue to be approximately $11.2 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    41.8,
+    49.6
+   ]
+  },
+  {
+   "fy": 2026,
+   "published": "2026-08-05",
+   "source": "AMD172",
+   "doc": "Q2 2026 release",
+   "quarter": "Q3 2026",
+   "level_stated": true,
+   "level_m": [
+    12700.0,
+    13300.0
+   ],
+   "prior_label": "Q3 2025",
+   "prior_sales_m": 9246.0,
+   "prior_source": "AMD167",
+   "quote": "For the third quarter of 2026, AMD expects revenue to be approximately $13 billion, plus or minus $300 million.",
+   "display": "a stated dollar level plus or minus a stated amount (the NVDA level rule); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    37.4,
+    43.8
+   ]
+  },
+  {
+   "fy": 2026,
+   "published": "2026-11-04",
+   "source": "AMD174",
+   "doc": "Q3 2026 release",
+   "quarter": "Q4 2026",
+   "level_stated": true,
+   "level_m": [
+    16490.0,
+    17510.0
+   ],
+   "prior_label": "Q4 2025",
+   "prior_sales_m": 10270.0,
+   "prior_source": "AMD169",
+   "quote": "For the fourth quarter of 2026, AMD expects revenue to be approximately $17 billion, plus or minus 3%.",
+   "display": "a stated dollar level plus or minus a stated 3% ($510M; the NVDA level rule, as NVIDIA's 'plus or minus 2%'); the year-over-year and sequential changes the sentence states are display only; the non-GAAP gross margin outlook is a component (display only: no operating margin guide)",
+   "yoy_pct": [
+    60.6,
+    70.5
+   ]
   }
  ],
  "dividends": [],

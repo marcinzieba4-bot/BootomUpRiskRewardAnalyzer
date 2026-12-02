@@ -45,6 +45,13 @@ dollar level plus or minus a stated amount ('level_stated'), and from Q4 2019 th
 the next-quarter guide of the same release) sets the segment bridge's total only (display: the r2 order puts the next quarter first,
 the ADBE rule); EV (2020-01-01) and CRYPTO (2020-10-21) are read on each 10-K's own words and are out of scope.
 
+2022-2026 (retro/README.md, "AMD 2022-2026"): the FY2021-FY2025 10-Ks reserve Item 6, so each vintage holds three statement years and
+the earlier years carried (the fact sheet's work; the builder reads the vintage as before); FY2021-FY2025 are profits kept at GAAP by
+the one-off tests, FY2025 from continuing operations (ZT Systems' manufacturing business discontinued); the next-quarter revenue guide
+is a dollar level in every release (from Q3 2026 plus or minus a stated percent, as a dollar band) and the 8-K of 2022-10-06's
+preliminary Q3 2022 revenue an estimate for a quarter just ended (the TMO rule); GENAI (2022-11-30) and GLP1 (2023-08-08) are read on
+each 10-K's own words ('theme_reading') and are out of scope.
+
 Usage
   python3 retro/build_amd.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_amd.py --weekly 2009-01-05 2009-12-31
@@ -408,7 +415,8 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     # (AMD 2014-2017) ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are read on the vintage's
     # own 10-K words ('theme_reading'): none names AMD's business, so each is out of scope and the watch list stays empty
-    later = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")   # (AMD 2018-2021) EV and CRYPTO read alike
+    later = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO",   # (AMD 2018-2021) EV and CRYPTO read alike
+             "GENAI", "GLP1")                                                # (AMD 2022-2026) GENAI and GLP1 read alike
     assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD", *later}, (as_of, "a live theme needs its scope reading for AMD first", live)
     if [k for _, k, _ in live] != ["OFFSHORE"]:
         assert h.get("cloud_quote"), (as_of, "CLOUD is live: the vintage needs its cloud reading")
