@@ -102,3 +102,41 @@ Hypotheses (hindsight; not inputs):
 - The RICH dates of mid-2014 (after the price ran to $35-37 on FY13's $1.89) were the weakest group (-4.4); valuation against the stock's
   own ten-year window carried most of the signal in this range, as the sensitivity's window and signal variants (107 and 144 classes)
   would suggest.
+
+## 2018-2021 (HINDSIGHT: hypotheses, never inputs)
+
+Written after the 209 models of 2018-01-05 to 2021-12-31 were built, validated, committed and firewalled (retro/README.md,
+"INTC 2018-2021"), from their `outcome.json` labels only. The session did not open this file or the 2008-2017 outcomes before every
+model and the firewall were committed; it saw the end of the 2014-2017 section only when appending this one. Tables from
+`retro/generators/intc/findings_tables_1821.py`. Nothing here may become a rule, an encoding or a parameter of any model (CLAUDE.md,
+"Outcomes").
+
+| cls | n | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | call_check hit |
+|---|---|---|---|---|---|---|---|---|
+| CHEAP | 134 | -17.4 | -39.8 | -0.2 | 2 | 2 | -0.3 | 4 |
+| FAIR | 50 | -25.5 | -31.6 | -10.2 | 17 | 7 | -7.1 | 13 |
+| RICH | 25 | -19.8 | -42.0 | -38.4 | 8 | 1 | -44.8 | 16 |
+
+| tier | n | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | call_check hit |
+|---|---|---|---|---|---|---|---|---|
+| ACCUMULATE | 45 | -28.9 | -56.7 | -9.0 | 11 | 3 | -6.2 | 8 |
+| AVOID | 25 | -19.8 | -42.0 | -38.4 | 8 | 1 | -44.8 | 16 |
+| BUY | 113 | -12.3 | -35.5 | +6.2 | 1 | 2 | +4.5 | 3 |
+| WATCHLIST | 26 | -26.6 | -29.3 | -27.6 | 7 | 4 | -43.2 | 6 |
+
+By year: 2018 median 2y excess +0.2 (landings BASE 22, BEAR 21, BULL 9); 2019 -32.4 (BASE 49, BEAR 3); 2020 -55.6 (BEAR 50, BASE 3);
+2021 -41.1 (BEAR 49, BASE 3). By current-FY anchor, median 2y excess per class: FY17E FAIR 3 +18.0; FY18E CHEAP 27 -17.5, FAIR 16 +3.3,
+RICH 9 +9.9; FY19E CHEAP 45 -30.2, FAIR 7 -56.7; FY20E CHEAP 48 -55.2, FAIR 4 -58.0; FY21E CHEAP 14 -13.2, FAIR 20 -33.9, RICH 16 -45.2.
+
+Hypotheses (hindsight; not inputs):
+- The classes did not order by outcome in this range. CHEAP beat SPY over two years on 2 of 134 dates. RICH, with a median 2y total
+  return of -38.4%, had the worst absolute result, but every class trailed the market (median 2y excess -31.6% to -42.0%). The stock
+  lost ground to the index through 2019-2023 whatever its multiple. A cheap multiple against Intel's own ten-year window, plus guided
+  margins near the last year's, gave no protection when the earnings themselves fell.
+- Most CHEAP dates (2019-2020) landed in BEAR. The models' BEAR is the worst year of the window (-11.3%/yr), so the scenarios capped
+  the downside the market priced. Whether the frozen BEAR and the signals' rule-T thresholds (151 classes at BEAR in the sensitivity)
+  understate a share-loss case is a question for a later method version, decided without these labels, not a fix here.
+- The 13 withdrawal dates of 2020 (FY19's $4.71, no margin step) did no better or worse than their neighbours (median 2y excess -61.9).
+  The reading moved no class, so the outcome says nothing about it.
+- One stock, one correlated stretch: 2018's mixed classes did best (+0.2 median). No encoding read in this batch (the stated margin
+  step, the GAAP point guides, FY2017 at GAAP) should be kept or dropped on this result.

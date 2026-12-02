@@ -527,3 +527,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $44.56 | Intel third-quarter 2017 results | 2.30 | -0.08 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.2% | +12.7pp | +14.1% | ✓ |
 | 2017-12-22 | $46.70 | Intel third-quarter 2017 results | 2.30 | -0.23 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.5% | +7.6pp | +9.4% | ✓ |
 | 2017-12-29 | $46.16 | Intel third-quarter 2017 results | 2.30 | -0.20 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.5% | +10.5pp | +11.1% | ✓ |
+| 2018-01-05 | $44.74 | Intel third-quarter 2017 results | 2.30 | -0.10 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +39.8% | +18.0pp | +15.1% | ✗ |
+| 2018-01-12 | $43.24 | Intel third-quarter 2017 results | 2.30 | +0.03 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +42.0% | +20.9pp | +19.6% | ✗ |
+| 2018-01-19 | $44.82 | Intel third-quarter 2017 results | 2.30 | -0.11 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.5% | +16.3pp | +15.9% | ✗ |
+| 2018-01-26 | $50.08 | Intel fourth-quarter 2017 results | 2.50 | -0.44 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.6% | +23.2pp | +4.2% | ✗ |
+| 2018-02-02 | $46.15 | Intel fourth-quarter 2017 results | 2.50 | -0.08 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +43.9% | +23.2pp | +13.9% | ✗ |
+| 2018-02-09 | $43.95 | Intel fourth-quarter 2017 results | 2.50 | +0.07 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +55.9% | +24.7pp | +20.4% | ✗ |
+| 2018-02-16 | $45.56 | Intel fourth-quarter 2017 results | 2.50 | -0.05 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +53.1% | +25.6pp | +16.8% | ✗ |
+| 2018-02-23 | $47.73 | Intel fourth-quarter 2017 results | 2.50 | -0.31 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.0% | +14.7pp | +12.0% | ✓ |
+| 2018-03-02 | $48.98 | Intel fourth-quarter 2017 results | 2.50 | -0.41 | 1.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +23.9% | +5.0pp | +9.4% | ✗ |
+| 2018-03-09 | $52.19 | Intel fourth-quarter 2017 results | 2.50 | -0.58 | 2.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +2.2% | +0.0pp | +2.8% | ✗ |
+| 2018-03-16 | $51.17 | Intel fourth-quarter 2017 results | 2.50 | -0.55 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -8.0% | +1.1pp | +4.7% | ✗ |
+| 2018-03-23 | $49.36 | Intel fourth-quarter 2017 results | 2.50 | -0.45 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +5.5% | +14.8pp | +8.3% | ✗ |
+| 2018-03-29 | $52.08 | Intel fourth-quarter 2017 results | 2.50 | -0.59 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.3% | +4.8pp | +2.6% | ✗ |
+| 2018-04-06 | $48.79 | Intel fourth-quarter 2017 results | 2.50 | -0.42 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.9% | +18.6pp | +9.5% | ✗ |
+| 2018-04-13 | $51.86 | Intel fourth-quarter 2017 results | 2.50 | -0.58 | 3.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.0% | +9.9pp | +3.1% | ✗ |
+| 2018-04-20 | $51.53 | Intel fourth-quarter 2017 results | 2.50 | -0.58 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +19.7% | +9.9pp | +3.9% | ✗ |
+| 2018-04-27 | $52.73 | Intel first-quarter 2018 results | 2.30 | +0.15 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +17.5% | +5.7pp | +1.6% | ✓ |
+| 2018-05-04 | $52.78 | Intel first-quarter 2018 results | 2.30 | +0.15 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.0% | +3.3pp | +1.8% | ✓ |
+| 2018-05-11 | $54.67 | Intel first-quarter 2018 results | 2.30 | -0.07 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.6% | +3.4pp | -1.4% | ✓ |
+| 2018-05-18 | $53.50 | Intel first-quarter 2018 results | 2.30 | -0.02 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +16.7% | +3.9pp | +1.3% | ✓ |
+| 2018-05-25 | $55.44 | Intel first-quarter 2018 results | 2.30 | -0.13 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +16.8% | +4.2pp | -1.7% | ✓ |
+| 2018-06-01 | $57.08 | Intel first-quarter 2018 results | 2.30 | -0.26 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +12.8% | -2.9pp | -3.9% | ✓ |
+| 2018-06-08 | $55.05 | Intel first-quarter 2018 results | 2.30 | -0.13 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.2% | +0.1pp | +0.3% | ✓ |
+| 2018-06-15 | $55.11 | Intel first-quarter 2018 results | 2.30 | -0.13 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +13.6% | -0.7pp | +0.7% | ✓ |
+| 2018-06-22 | $52.50 | Intel first-quarter 2018 results | 2.30 | +0.14 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +19.3% | +2.1pp | +6.2% | ✓ |
+| 2018-06-29 | $49.71 | Intel first-quarter 2018 results | 2.30 | +0.32 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +22.3% | +5.9pp | +12.6% | ✓ |
+| 2018-07-06 | $51.37 | Intel first-quarter 2018 results | 2.30 | +0.19 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.8% | +1.6pp | +9.3% | ✓ |
+| 2018-07-13 | $52.22 | Intel first-quarter 2018 results | 2.30 | +0.13 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +17.0% | +0.4pp | +7.9% | ✓ |
+| 2018-07-20 | $51.91 | Intel first-quarter 2018 results | 2.30 | +0.15 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +22.7% | +2.7pp | +8.9% | ✓ |
+| 2018-07-27 | $47.68 | Intel second-quarter 2018 results | 2.80 | +1.40 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.2% | -9.6pp | +18.8% | ✗ |
+| 2018-08-03 | $49.63 | Intel second-quarter 2018 results | 2.80 | +1.31 | 0.46x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +2.4% | -17.5pp | +14.0% | ✗ |
+| 2018-08-10 | $48.85 | Intel second-quarter 2018 results | 2.80 | +1.35 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.0% | -16.5pp | +15.9% | ✗ |
+| 2018-08-17 | $47.10 | Intel second-quarter 2018 results | 2.80 | +1.43 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.3% | -13.2pp | +20.3% | ✗ |
+| 2018-08-24 | $47.66 | Intel second-quarter 2018 results | 2.80 | +1.40 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +8.5% | -14.7pp | +19.0% | ✗ |
+| 2018-08-31 | $48.43 | Intel second-quarter 2018 results | 2.80 | +1.37 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.4% | -15.2pp | +17.3% | ✗ |
+| 2018-09-07 | $46.45 | Intel second-quarter 2018 results | 2.80 | +1.45 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +13.3% | -9.7pp | +22.3% | ✗ |
+| 2018-09-14 | $45.54 | Intel second-quarter 2018 results | 2.80 | +1.50 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.1% | -6.1pp | +24.6% | ✗ |
+| 2018-09-21 | $46.66 | Intel second-quarter 2018 results | 2.80 | +1.44 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +12.0% | -3.8pp | +21.6% | ✗ |
+| 2018-09-28 | $47.29 | Intel second-quarter 2018 results | 2.80 | +1.41 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.1% | -4.6pp | +19.9% | ✗ |
+| 2018-10-05 | $47.03 | Intel second-quarter 2018 results | 2.80 | +1.42 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +15.3% | -6.6pp | +20.6% | ✗ |
+| 2018-10-12 | $44.88 | Intel second-quarter 2018 results | 2.80 | +1.51 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.7% | -6.0pp | +26.5% | ✗ |
+| 2018-10-19 | $44.00 | Intel second-quarter 2018 results | 2.80 | +1.55 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.8% | +2.0pp | +29.1% | ✓ |
+| 2018-10-26 | $45.69 | Intel third-quarter 2018 results | 3.00 | +1.92 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +7.8% | -24.3pp | +24.3% | ✗ |
+| 2018-11-02 | $47.11 | Intel third-quarter 2018 results | 3.00 | +1.88 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -0.2% | -25.8pp | +20.0% | ✗ |
+| 2018-11-09 | $48.11 | Intel third-quarter 2018 results | 3.00 | +1.84 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +0.1% | -31.5pp | +17.0% | ✗ |
+| 2018-11-16 | $48.83 | Intel third-quarter 2018 results | 3.00 | +1.80 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -0.1% | -36.7pp | +14.8% | ✗ |
+| 2018-11-23 | $46.54 | Intel third-quarter 2018 results | 3.00 | +1.89 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.5% | -35.5pp | +19.9% | ✗ |
+| 2018-11-30 | $49.31 | Intel third-quarter 2018 results | 3.00 | +1.78 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +3.3% | -32.1pp | +12.8% | ✗ |
+| 2018-12-07 | $46.24 | Intel third-quarter 2018 results | 3.00 | +1.90 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +14.1% | -30.1pp | +20.0% | ✗ |
+| 2018-12-14 | $47.86 | Intel third-quarter 2018 results | 3.00 | +1.84 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.8% | -33.4pp | +15.7% | ✗ |
+| 2018-12-21 | $44.84 | Intel third-quarter 2018 results | 3.00 | +2.14 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.1% | -48.4pp | +23.1% | ✗ |
+| 2018-12-28 | $46.75 | Intel third-quarter 2018 results | 3.00 | +1.89 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.2% | -48.6pp | +17.6% | ✗ |
+| 2019-01-04 | $47.22 | Intel third-quarter 2018 results | 3.00 | +1.88 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.7% | -39.9pp | +16.1% | ✗ |
+| 2019-01-11 | $48.93 | Intel third-quarter 2018 results | 3.00 | +1.80 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.6% | -40.0pp | +11.7% | ✗ |
+| 2019-01-18 | $49.19 | Intel third-quarter 2018 results | 3.00 | +1.79 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +22.3% | -22.9pp | +11.0% | ✗ |
+| 2019-01-25 | $47.04 | Intel fourth-quarter 2018 results | 2.45 | +0.47 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.3% | -25.5pp | +15.9% | ✗ |
+| 2019-02-01 | $48.73 | Intel fourth-quarter 2018 results | 2.45 | +0.37 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +21.6% | -21.9pp | +11.5% | ✗ |
+| 2019-02-08 | $48.84 | Intel fourth-quarter 2018 results | 2.45 | +0.37 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.5% | -22.1pp | +10.9% | ✗ |
+| 2019-02-15 | $51.66 | Intel fourth-quarter 2018 results | 2.45 | +0.24 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.7% | -20.9pp | +4.5% | ✗ |
+| 2019-02-22 | $52.49 | Intel fourth-quarter 2018 results | 2.45 | +0.21 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.6% | -22.1pp | +2.8% | ✗ |
+| 2019-03-01 | $53.30 | Intel fourth-quarter 2018 results | 2.45 | +0.17 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.9% | -20.1pp | +1.4% | ✗ |
+| 2019-03-08 | $52.48 | Intel fourth-quarter 2018 results | 2.45 | +0.21 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.0% | -24.2pp | +3.1% | ✗ |
+| 2019-03-15 | $54.33 | Intel fourth-quarter 2018 results | 2.45 | +0.12 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.2% | -22.3pp | +0.0% | ✗ |
+| 2019-03-22 | $53.26 | Intel fourth-quarter 2018 results | 2.45 | +0.17 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.1% | -16.5pp | +2.7% | ✗ |
+| 2019-03-29 | $53.70 | Intel fourth-quarter 2018 results | 2.45 | +0.15 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.0% | -19.2pp | +2.3% | ✗ |
+| 2019-04-05 | $55.60 | Intel fourth-quarter 2018 results | 2.45 | +0.06 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +24.4% | -20.4pp | -0.9% | ✗ |
+| 2019-04-12 | $56.42 | Intel fourth-quarter 2018 results | 2.45 | +0.02 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +20.6% | -25.2pp | -2.1% | ✗ |
+| 2019-04-18 | $58.49 | Intel fourth-quarter 2018 results | 2.45 | -0.07 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +15.2% | -32.6pp | -5.4% | ✗ |
+| 2019-04-26 | $52.43 | Intel first-quarter 2019 results | 2.15 | -0.33 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +17.1% | -29.1pp | +5.7% | ✗ |
+| 2019-05-03 | $51.75 | Intel first-quarter 2019 results | 2.15 | -0.30 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +15.7% | -30.4pp | +7.0% | ✗ |
+| 2019-05-10 | $46.20 | Intel first-quarter 2019 results | 2.15 | -0.07 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +26.9% | -22.1pp | +19.8% | ✗ |
+| 2019-05-17 | $44.89 | Intel first-quarter 2019 results | 2.15 | -0.01 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.2% | -20.2pp | +23.1% | ✗ |
+| 2019-05-24 | $44.57 | Intel first-quarter 2019 results | 2.15 | -0.01 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.7% | -18.5pp | +23.7% | ✓ |
+| 2019-05-31 | $44.04 | Intel first-quarter 2019 results | 2.15 | +0.02 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.7% | -21.0pp | +25.0% | ✓ |
+| 2019-06-07 | $46.03 | Intel first-quarter 2019 results | 2.15 | -0.07 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +29.8% | -20.9pp | +19.4% | ✗ |
+| 2019-06-14 | $46.19 | Intel first-quarter 2019 results | 2.15 | -0.07 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +31.7% | -19.2pp | +18.7% | ✗ |
+| 2019-06-21 | $47.46 | Intel first-quarter 2019 results | 2.15 | -0.13 | 0.45x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.3% | -23.7pp | +15.4% | ✗ |
+| 2019-06-28 | $47.87 | Intel first-quarter 2019 results | 2.15 | -0.15 | 0.47x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +25.6% | -24.1pp | +14.3% | ✗ |
+| 2019-07-05 | $48.08 | Intel first-quarter 2019 results | 2.15 | -0.15 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.6% | -25.5pp | +13.7% | ✗ |
+| 2019-07-12 | $49.92 | Intel first-quarter 2019 results | 2.15 | -0.23 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +18.9% | -30.2pp | +9.4% | ✗ |
+| 2019-07-19 | $50.27 | Intel first-quarter 2019 results | 2.15 | -0.24 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +14.0% | -32.9pp | +8.5% | ✗ |
+| 2019-07-26 | $51.59 | Intel second-quarter 2019 results | 2.15 | -0.31 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.4% | -39.4pp | +5.6% | ✗ |
+| 2019-08-02 | $48.68 | Intel second-quarter 2019 results | 2.15 | -0.19 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +15.7% | -37.7pp | +12.1% | ✗ |
+| 2019-08-09 | $45.98 | Intel second-quarter 2019 results | 2.15 | -0.06 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +23.4% | -32.1pp | +18.9% | ✗ |
+| 2019-08-16 | $46.50 | Intel second-quarter 2019 results | 2.15 | -0.09 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +20.8% | -37.9pp | +17.8% | ✗ |
+| 2019-08-23 | $44.96 | Intel second-quarter 2019 results | 2.15 | -0.03 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +24.4% | -36.6pp | +22.0% | ✗ |
+| 2019-08-30 | $47.41 | Intel second-quarter 2019 results | 2.15 | -0.14 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.4% | -39.1pp | +15.9% | ✗ |
+| 2019-09-06 | $50.92 | Intel second-quarter 2019 results | 2.15 | -0.29 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.3% | -45.5pp | +8.0% | ✗ |
+| 2019-09-13 | $52.54 | Intel second-quarter 2019 results | 2.15 | -0.37 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.8% | -42.3pp | +4.8% | ✗ |
+| 2019-09-20 | $50.72 | Intel second-quarter 2019 results | 2.15 | -0.29 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.7% | -39.6pp | +8.8% | ✗ |
+| 2019-09-27 | $50.78 | Intel second-quarter 2019 results | 2.15 | -0.29 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.9% | -40.8pp | +8.8% | ✗ |
+| 2019-10-04 | $50.92 | Intel second-quarter 2019 results | 2.15 | -0.30 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +10.3% | -39.2pp | +8.6% | ✗ |
+| 2019-10-11 | $52.09 | Intel second-quarter 2019 results | 2.15 | -0.35 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.7% | -42.8pp | +6.2% | ✗ |
+| 2019-10-18 | $51.36 | Intel second-quarter 2019 results | 2.15 | -0.32 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +11.3% | -42.6pp | +7.7% | ✗ |
+| 2019-10-25 | $56.46 | Intel third-quarter 2019 results | 2.15 | -0.28 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -7.7% | -62.5pp | -2.0% | ✗ |
+| 2019-11-01 | $56.51 | Intel third-quarter 2019 results | 2.15 | -0.29 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -7.6% | -61.6pp | -2.0% | ✗ |
+| 2019-11-08 | $58.27 | Intel third-quarter 2019 results | 2.15 | -0.36 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -6.9% | -62.3pp | -4.8% | ✗ |
+| 2019-11-15 | $57.96 | Intel third-quarter 2019 results | 2.15 | -0.35 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -8.5% | -62.1pp | -4.1% | ✗ |
+| 2019-11-22 | $57.61 | Intel third-quarter 2019 results | 2.15 | -0.33 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -8.8% | -62.8pp | -3.3% | ✗ |
+| 2019-11-29 | $58.05 | Intel third-quarter 2019 results | 2.15 | -0.35 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -9.2% | -60.6pp | -4.0% | ✗ |
+| 2019-12-06 | $56.81 | Intel third-quarter 2019 results | 2.15 | -0.31 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -5.5% | -54.8pp | -1.9% | ✗ |
+| 2019-12-13 | $57.79 | Intel third-quarter 2019 results | 2.15 | -0.35 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -8.8% | -59.4pp | -3.6% | ✗ |
+| 2019-12-20 | $58.95 | Intel third-quarter 2019 results | 2.15 | -0.40 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -11.3% | -56.7pp | -5.5% | ✗ |
+| 2019-12-27 | $60.08 | Intel third-quarter 2019 results | 2.15 | -0.45 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -9.0% | -60.4pp | -7.1% | ✗ |
+| 2020-01-03 | $60.10 | Intel third-quarter 2019 results | 2.15 | -0.45 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -7.0% | -58.7pp | -7.1% | ✗ |
+| 2020-01-10 | $58.94 | Intel third-quarter 2019 results | 2.15 | -0.41 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -1.7% | -48.2pp | -5.2% | ✗ |
+| 2020-01-17 | $59.60 | Intel third-quarter 2019 results | 2.15 | -0.43 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -2.0% | -45.4pp | -6.2% | ✗ |
+| 2020-01-24 | $68.47 | Intel fourth-quarter 2019 results | 2.15 | -0.10 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -20.2% | -57.4pp | -18.5% | ✗ |
+| 2020-01-31 | $63.93 | Intel fourth-quarter 2019 results | 2.15 | +0.23 | 0.74x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -21.1% | -62.0pp | -12.9% | ✗ |
+| 2020-02-07 | $66.02 | Intel fourth-quarter 2019 results | 2.15 | +0.03 | 0.84x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -22.9% | -60.9pp | -15.9% | ✗ |
+| 2020-02-14 | $67.27 | Intel fourth-quarter 2019 results | 2.15 | -0.04 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -25.2% | -58.6pp | -17.8% | ✗ |
+| 2020-02-21 | $64.34 | Intel fourth-quarter 2019 results | 2.15 | +0.21 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -25.7% | -59.4pp | -14.5% | ✗ |
+| 2020-02-28 | $55.52 | Intel fourth-quarter 2019 results | 2.15 | +0.66 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -9.1% | -60.4pp | -1.4% | ✗ |
+| 2020-03-06 | $55.77 | Intel fourth-quarter 2019 results | 2.15 | +0.65 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -8.9% | -58.0pp | -2.3% | ✗ |
+| 2020-03-13 | $54.43 | Intel fourth-quarter 2019 results | 2.15 | +0.71 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -10.8% | -71.0pp | -0.4% | ✗ |
+| 2020-03-20 | $45.83 | Intel fourth-quarter 2019 results | 2.15 | +1.04 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +9.5% | -89.7pp | +17.5% | ✗ |
+| 2020-03-27 | $52.37 | Intel fourth-quarter 2019 results | 2.15 | +0.80 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +4.2% | -78.9pp | +2.3% | ✗ |
+| 2020-04-03 | $54.13 | Intel fourth-quarter 2019 results | 2.15 | +0.72 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -6.0% | -93.1pp | -1.5% | ✗ |
+| 2020-04-09 | $57.14 | Intel fourth-quarter 2019 results | 2.15 | +0.59 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -12.9% | -77.9pp | -7.3% | ✗ |
+| 2020-04-17 | $60.36 | Intel fourth-quarter 2019 results | 2.15 | +0.34 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -19.8% | -76.5pp | -12.8% | ✗ |
+| 2020-04-24 | $59.26 | Intel first-quarter 2020 results | 3.35 | +1.41 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -16.8% | -71.4pp | -11.7% | ✗ |
+| 2020-05-01 | $57.47 | Intel first-quarter 2020 results | 3.35 | +1.54 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -19.4% | -69.1pp | -9.4% | ✗ |
+| 2020-05-08 | $59.67 | Intel first-quarter 2020 results | 3.35 | +1.28 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -21.1% | -65.6pp | -13.1% | ✗ |
+| 2020-05-15 | $58.28 | Intel first-quarter 2020 results | 3.35 | +1.48 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.4% | -64.7pp | -11.4% | ✗ |
+| 2020-05-22 | $62.26 | Intel first-quarter 2020 results | 3.35 | +1.14 | 0.96x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -28.6% | -64.4pp | -17.5% | ✗ |
+| 2020-05-29 | $62.93 | Intel first-quarter 2020 results | 3.35 | +1.11 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -24.8% | -65.0pp | -18.8% | ✗ |
+| 2020-06-05 | $64.34 | Intel first-quarter 2020 results | 3.35 | +1.04 | 1.12x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -28.2% | -60.4pp | -20.9% | ✗ |
+| 2020-06-12 | $59.33 | Intel first-quarter 2020 results | 3.35 | +1.42 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -29.3% | -61.1pp | -14.8% | ✗ |
+| 2020-06-19 | $59.62 | Intel first-quarter 2020 results | 3.35 | +1.30 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -33.3% | -55.6pp | -15.8% | ✗ |
+| 2020-06-26 | $57.50 | Intel first-quarter 2020 results | 3.35 | +1.56 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -28.0% | -61.9pp | -13.3% | ✗ |
+| 2020-07-02 | $59.13 | Intel first-quarter 2020 results | 3.35 | +1.44 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -33.8% | -59.6pp | -16.3% | ✗ |
+| 2020-07-10 | $59.53 | Intel first-quarter 2020 results | 3.35 | +1.31 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -31.5% | -57.5pp | -17.4% | ✗ |
+| 2020-07-17 | $60.00 | Intel first-quarter 2020 results | 3.35 | +1.28 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -31.0% | -54.3pp | -18.6% | ✗ |
+| 2020-07-24 | $50.59 | Intel second-quarter 2020 results | 2.65 | +0.46 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -17.0% | -43.8pp | -4.1% | ✗ |
+| 2020-07-31 | $47.73 | Intel second-quarter 2020 results | 2.65 | +0.61 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -18.1% | -47.8pp | +1.0% | ✗ |
+| 2020-08-07 | $48.03 | Intel second-quarter 2020 results | 2.65 | +0.59 | 0.44x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -20.5% | -47.5pp | -0.3% | ✗ |
+| 2020-08-14 | $48.89 | Intel second-quarter 2020 results | 2.65 | +0.55 | 0.48x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -20.4% | -50.6pp | -2.8% | ✗ |
+| 2020-08-21 | $49.28 | Intel second-quarter 2020 results | 2.65 | +0.53 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -22.5% | -50.2pp | -4.3% | ✗ |
+| 2020-08-28 | $50.43 | Intel second-quarter 2020 results | 2.65 | +0.48 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -28.3% | -47.2pp | -7.2% | ✗ |
+| 2020-09-04 | $50.08 | Intel second-quarter 2020 results | 2.65 | +0.49 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -32.0% | -49.9pp | -7.4% | ✗ |
+| 2020-09-11 | $49.28 | Intel second-quarter 2020 results | 2.65 | +0.53 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -30.4% | -55.6pp | -6.7% | ✗ |
+| 2020-09-18 | $49.89 | Intel second-quarter 2020 results | 2.65 | +0.50 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -35.7% | -55.9pp | -8.8% | ✗ |
+| 2020-09-25 | $49.94 | Intel second-quarter 2020 results | 2.65 | +0.50 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -39.3% | -54.8pp | -9.9% | ✗ |
+| 2020-10-02 | $51.01 | Intel second-quarter 2020 results | 2.65 | +0.45 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -44.0% | -54.5pp | -12.9% | ✗ |
+| 2020-10-09 | $52.82 | Intel second-quarter 2020 results | 2.65 | +0.36 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -46.0% | -54.0pp | -16.9% | ✗ |
+| 2020-10-16 | $54.16 | Intel second-quarter 2020 results | 2.65 | +0.30 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -47.0% | -53.3pp | -19.9% | ✗ |
+| 2020-10-23 | $48.20 | Intel third-quarter 2020 results | 2.15 | -0.02 | 0.43x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -38.2% | -49.9pp | -11.2% | ✗ |
+| 2020-10-30 | $44.28 | Intel third-quarter 2020 results | 2.15 | +0.11 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -28.0% | -50.7pp | -4.3% | ✗ |
+| 2020-11-06 | $45.39 | Intel third-quarter 2020 results | 2.15 | +0.07 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -31.6% | -42.4pp | -7.6% | ✗ |
+| 2020-11-13 | $45.46 | Intel third-quarter 2020 results | 2.15 | +0.07 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -26.8% | -41.4pp | -8.7% | ✗ |
+| 2020-11-20 | $45.39 | Intel third-quarter 2020 results | 2.15 | +0.07 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -27.9% | -42.7pp | -9.4% | ✗ |
+| 2020-11-27 | $47.45 | Intel third-quarter 2020 results | 2.15 | +0.01 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -32.2% | -46.0pp | -14.0% | ✗ |
+| 2020-12-04 | $51.99 | Intel third-quarter 2020 results | 2.15 | -0.18 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -37.9% | -51.2pp | -22.3% | ✗ |
+| 2020-12-11 | $49.73 | Intel third-quarter 2020 results | 2.15 | -0.09 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -37.5% | -48.1pp | -19.7% | ✗ |
+| 2020-12-18 | $47.46 | Intel third-quarter 2020 results | 2.15 | +0.01 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -37.3% | -44.3pp | -16.8% | ✗ |
+| 2020-12-24 | $47.07 | Intel third-quarter 2020 results | 2.15 | +0.02 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | -38.5% | -45.5pp | -17.0% | ✗ |
+| 2020-12-31 | $49.82 | Intel third-quarter 2020 results | 2.15 | -0.09 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -41.2% | -46.7pp | -22.4% | ✗ |
+| 2021-01-08 | $51.65 | Intel third-quarter 2020 results | 2.15 | -0.17 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -38.9% | -43.8pp | -26.2% | ✗ |
+| 2021-01-15 | $57.58 | Intel third-quarter 2020 results | 2.15 | -0.42 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -42.8% | -52.0pp | -34.7% | ✗ |
+| 2021-01-22 | $56.66 | Intel fourth-quarter 2020 results | 2.15 | -0.12 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -43.4% | -49.9pp | -34.3% | ✗ |
+| 2021-01-29 | $55.51 | Intel fourth-quarter 2020 results | 2.15 | -0.06 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -44.1% | -57.0pp | -33.7% | ✗ |
+| 2021-02-05 | $58.18 | Intel fourth-quarter 2020 results | 2.15 | -0.17 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | -43.6% | -53.0pp | -37.4% | ✗ |
+| 2021-02-12 | $61.81 | Intel fourth-quarter 2020 results | 2.15 | -0.35 | 1.08x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -50.4% | -57.4pp | -41.7% | ✗ |
+| 2021-02-19 | $63.01 | Intel fourth-quarter 2020 results | 2.15 | -0.41 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -51.6% | -59.1pp | -43.4% | ✗ |
+| 2021-02-26 | $60.78 | Intel fourth-quarter 2020 results | 2.15 | -0.29 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -53.9% | -61.3pp | -41.9% | ✗ |
+| 2021-03-05 | $60.74 | Intel fourth-quarter 2020 results | 2.15 | -0.29 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -51.8% | -60.3pp | -42.6% | ✗ |
+| 2021-03-12 | $62.90 | Intel fourth-quarter 2020 results | 2.15 | -0.40 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -52.2% | -53.1pp | -45.2% | ✗ |
+| 2021-03-19 | $63.76 | Intel fourth-quarter 2020 results | 2.15 | -0.44 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -48.7% | -52.0pp | -46.5% | ✗ |
+| 2021-03-26 | $64.87 | Intel fourth-quarter 2020 results | 2.15 | -1.04 | 9.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -50.3% | -53.4pp | -48.1% | ✓ |
+| 2021-04-01 | $64.55 | Intel fourth-quarter 2020 results | 2.15 | -1.03 | 7.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -44.9% | -50.2pp | -48.4% | ✓ |
+| 2021-04-09 | $68.26 | Intel fourth-quarter 2020 results | 2.15 | -1.10 | 45.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -47.7% | -50.2pp | -51.7% | ✓ |
+| 2021-04-16 | $64.75 | Intel fourth-quarter 2020 results | 2.15 | -1.03 | 7.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -46.3% | -48.1pp | -49.4% | ✓ |
+| 2021-04-23 | $59.24 | Intel first-quarter 2021 results | 2.30 | -0.72 | 2.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -44.0% | -45.9pp | -45.2% | ✓ |
+| 2021-04-30 | $57.53 | Intel first-quarter 2021 results | 2.30 | -0.65 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -41.0% | -43.6pp | -44.2% | ✓ |
+| 2021-05-07 | $57.67 | Intel first-quarter 2021 results | 2.30 | -0.66 | 2.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -41.7% | -42.3pp | -44.8% | ✓ |
+| 2021-05-14 | $55.35 | Intel first-quarter 2021 results | 2.30 | -0.43 | 1.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -42.9% | -44.7pp | -43.0% | ✓ |
+| 2021-05-21 | $56.08 | Intel first-quarter 2021 results | 2.30 | -0.58 | 1.91x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -41.9% | -45.8pp | -44.2% | ✓ |
+| 2021-05-28 | $57.12 | Intel first-quarter 2021 results | 2.30 | -0.63 | 2.17x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -44.6% | -47.5pp | -45.7% | ✓ |
+| 2021-06-04 | $57.37 | Intel first-quarter 2021 results | 2.30 | -0.64 | 2.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -40.8% | -45.0pp | -46.3% | ✓ |
+| 2021-06-11 | $57.85 | Intel first-quarter 2021 results | 2.30 | -0.66 | 2.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -41.3% | -45.5pp | -47.1% | ✓ |
+| 2021-06-18 | $55.67 | Intel first-quarter 2021 results | 2.30 | -0.45 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -29.9% | -38.8pp | -45.1% | ✓ |
+| 2021-06-25 | $55.91 | Intel first-quarter 2021 results | 2.30 | -0.46 | 1.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -36.2% | -40.7pp | -45.5% | ✓ |
+| 2021-07-02 | $56.76 | Intel first-quarter 2021 results | 2.30 | -0.62 | 2.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | -36.4% | -41.5pp | -46.5% | ✓ |
+| 2021-07-09 | $55.99 | Intel first-quarter 2021 results | 2.30 | -0.47 | 1.87x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | -38.4% | -42.0pp | -45.9% | ✓ |
+| 2021-07-16 | $54.97 | Intel first-quarter 2021 results | 2.30 | -0.40 | 1.66x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -34.9% | -41.9pp | -45.0% | ✗ |
+| 2021-07-23 | $53.00 | Intel second-quarter 2021 results | 2.35 | -0.01 | 1.17x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -30.8% | -36.4pp | -43.2% | ✗ |
+| 2021-07-30 | $53.72 | Intel second-quarter 2021 results | 2.35 | -0.06 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -26.5% | -33.6pp | -44.1% | ✗ |
+| 2021-08-06 | $53.92 | Intel second-quarter 2021 results | 2.35 | -0.07 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -30.3% | -34.1pp | -44.3% | ✗ |
+| 2021-08-13 | $53.49 | Intel second-quarter 2021 results | 2.35 | -0.04 | 1.24x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -30.2% | -33.0pp | -43.9% | ✗ |
+| 2021-08-20 | $52.01 | Intel second-quarter 2021 results | 2.35 | +0.05 | 1.06x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -32.4% | -33.7pp | -42.4% | ✗ |
+| 2021-08-27 | $53.89 | Intel second-quarter 2021 results | 2.35 | -0.06 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -33.8% | -34.3pp | -44.4% | ✗ |
+| 2021-09-03 | $53.51 | Intel second-quarter 2021 results | 2.35 | -0.04 | 1.22x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -27.1% | -29.4pp | -43.9% | ✗ |
+| 2021-09-10 | $53.84 | Intel second-quarter 2021 results | 2.35 | -0.06 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -24.9% | -27.7pp | -44.1% | ✗ |
+| 2021-09-17 | $54.26 | Intel second-quarter 2021 results | 2.35 | -0.08 | 1.32x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -25.7% | -29.0pp | -44.2% | ✗ |
+| 2021-09-24 | $54.22 | Intel second-quarter 2021 results | 2.35 | -0.08 | 1.32x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -32.5% | -32.3pp | -43.9% | ✗ |
+| 2021-10-01 | $53.86 | Intel second-quarter 2021 results | 2.35 | -0.06 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -29.5% | -30.9pp | -43.2% | ✗ |
+| 2021-10-08 | $53.81 | Intel second-quarter 2021 results | 2.35 | -0.04 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -28.2% | -29.2pp | -42.8% | ✗ |
+| 2021-10-15 | $54.46 | Intel second-quarter 2021 results | 2.35 | -0.08 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | -29.5% | -29.1pp | -43.1% | ✗ |
+| 2021-10-22 | $49.46 | Intel third-quarter 2021 results | 2.35 | +0.29 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -24.5% | -20.3pp | -37.0% | ✗ |
+| 2021-10-29 | $49.00 | Intel third-quarter 2021 results | 2.35 | +0.31 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -22.5% | -14.7pp | -36.1% | ✗ |
+| 2021-11-05 | $50.92 | Intel third-quarter 2021 results | 2.35 | +0.21 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -21.0% | -16.5pp | -38.2% | ✗ |
+| 2021-11-12 | $50.31 | Intel third-quarter 2021 results | 2.35 | +0.23 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -18.4% | -15.4pp | -37.1% | ✗ |
+| 2021-11-19 | $49.52 | Intel third-quarter 2021 results | 2.35 | +0.28 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -7.1% | -5.9pp | -35.6% | ✗ |
+| 2021-11-26 | $48.78 | Intel third-quarter 2021 results | 2.35 | +0.32 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | -5.4% | -7.3pp | -34.1% | ✗ |
+| 2021-12-03 | $49.25 | Intel third-quarter 2021 results | 2.35 | +0.29 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -6.7% | -10.8pp | -34.2% | ✗ |
+| 2021-12-10 | $50.59 | Intel third-quarter 2021 results | 2.35 | +0.22 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -11.2% | -11.7pp | -35.4% | ✗ |
+| 2021-12-17 | $50.62 | Intel third-quarter 2021 results | 2.35 | +0.22 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -4.5% | -9.3pp | -34.7% | ✗ |
+| 2021-12-23 | $51.31 | Intel third-quarter 2021 results | 2.35 | +0.18 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.2% | -5.6pp | -34.8% | ✗ |
+| 2021-12-31 | $51.50 | Intel third-quarter 2021 results | 2.35 | +0.18 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.8% | -1.0pp | -34.3% | ✗ |
