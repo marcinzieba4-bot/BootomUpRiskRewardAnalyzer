@@ -46939,6 +46939,185 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ADBE/FINDINGS.md`: hypotheses, never inputs.
 
+### ADBE 2018-2021
+
+The owner asked for 2018-2021 ("same rules as before"); the code is branch `claude/happy-thompson-r1il85` at 249006cc (ADBE 2008-2017
+merged and re-checked), built on `claude/adbe-retro-2018-2021` in a new session without opening the 2008-2017 outcomes, SERIES.md or
+FINDINGS.md. A full-data batch: on 2026-12-02 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name
+("BottomUpRetro research-bot"), and EDGAR full-text search (`efts.sec.gov`) answered too. The fact sheet only gains facts:
+`gen_adbe_1821.py` appends to the 2008-2017 sheet that `gen_adbe.py`, `gen_adbe_1013.py` and `gen_adbe_1417.py` regenerate byte for
+byte, and asserts every earlier source, vintage, print, guide, split, one-off test and the rule-T block unchanged. 209 weekly dates,
+2018-01-05 to 2021-12-31, none refused (2019's and 2020's first ISO weeks are 2018-12-31's and 2019-12-31's, already built, so those
+years start on the Monday after, as in 2014).
+
+```bash
+python3 retro/tools/edgar.py fetch 796343 DIR --from 2006-09-01 --to 2022-01-31 --forms 8-K 10-K 10-Q 10-K/A 8-K/A
+python3 -I retro/generators/adbe/gen_adbe.py DIR                # the 2008-2009 sheet
+python3 -I retro/generators/adbe/gen_adbe_1013.py DIR           # appends 2010-2013
+python3 -I retro/generators/adbe/gen_adbe_1417.py DIR           # appends 2014-2017
+python3 -I retro/generators/adbe/gen_adbe_1821.py DIR           # appends 2018-2021; --check compares with the committed sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_adbe_1821.json  # 543/543
+python3 retro/build_adbe.py --weekly 2018-01-01 2018-12-31      # 53 dates
+python3 retro/build_adbe.py --weekly 2019-01-07 2019-12-31      # 52
+python3 retro/build_adbe.py --weekly 2020-01-06 2020-12-31      # 52
+python3 retro/build_adbe.py --weekly 2021-01-04 2021-12-31      # 52
+python3 retro/generators/adbe/controls_adbe.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 --built
+python3 retro/generators/adbe/sens_adbe_1821.py SCRATCH
+for c in 2018-01-05 2018-01-23 2018-03-16 2018-10-10 2018-12-14 2019-01-25 2019-03-15 2020-01-21 2020-06-12 2020-12-10 \
+         2021-01-19 2021-12-16 2022-01-01; do python3 retro/tools/firewall.py $c ADBE; done
+```
+
+Read, by the session's model directly: the FY2017-FY2020 10-Ks (Item 6 five-year data, statements of income, balance sheets, cash
+flows, the equity statements' treasury rows, segment tables, the reconciliations of the provision for income taxes, the Item 1,
+competition, listing, dividend, cloud, commerce, video and climate sentences, each 10-K searched for "cyclical", "e-commerce",
+"streaming", "greenhouse", "oil", "natural gas", "electric vehicle", "battery", "crypto", "blockchain" and "digital currenc"); the sixteen
+earnings releases Q1 FY18 to Q4 FY21 (statements of income, balance sheets, the highlights, the targets tables and their words, the
+reconciliations of GAAP to non-GAAP results and targets); and every other 8-K of January 2018 to December 2021 by its item text (the $8
+billion repurchase program of 2018-05-21, the Marketo share purchase agreement of 2018-09-21 and its completion 8-K of 2018-11-05, the
+name change of 2018-10-09, the credit and term loan agreements of 2018-10-19, the Marketo 8-K/A of 2019-01-14 with its pro forma
+information, the notes of 2020-01-24 and 2020-02-03, the mini-tender notice of 2021-05-28, the officer, director, annual-meeting and
+performance-share 8-Ks: the plans' measure is relative total stockholder return, no figure). **Not read:** the 10-Qs (each release
+prints the quarter; one was opened only through EDGAR full-text search, to date an anachronism name), the proxy statements, the prepared
+remarks, slides and investor datasheets posted on Adobe's website (not filed), the Financial Analyst Meeting of October 15, 2018 and its
+preliminary FY2019 targets (not filed), the FY2021 10-K (2022-01-21, after the range). Sources `AD78`-`AD105`. Decided before any
+2018-2021 model was built:
+
+- **The company and the listing.** Adobe Systems Incorporated to the 8-K of 2018-10-09: "On October 8, 2018, Adobe Systems Incorporated
+  (the “Company”) filed with the Secretary of State of the State of Delaware an amendment to the Company’s Restated Certificate of
+  Incorporation to change the legal name of the Company from Adobe Systems Incorporated to Adobe Inc." (accepted 16:04 ET, counted from
+  2018-10-10), so the models print Adobe Inc. from 2018-10-10 (`company_names`, the META encoding, new in `build_adbe.py`; the FY2018 10-K
+  then opens "Founded in 1982, Adobe Inc. (formerly Adobe Systems Incorporated) ..."). NASDAQ: ADBE on every date (each 10-K's listing
+  sentence). No split (Yahoo books none after 2005-05-24, so every close is the price as traded), no dividend ("We do not anticipate
+  paying any cash dividends in the foreseeable future." from the FY2018 10-K), no distribution.
+- **The fiscal calendar** gains the year ends of FY2018-FY2021 (2018-11-30, 2019-11-29, 2020-11-27, 2021-12-03 for the 53-week fiscal
+  2021), each from the Q4 release that first prints it (the 2010-2013 firewall rule); the earlier ends are asserted unchanged. The Q1 FY21
+  quarter had 14 weeks (asserted from its period end, 2021-03-05).
+- **Release timing.** Fourteen earnings 8-Ks were accepted after the close (16:06-16:09 ET), so each print counts from the next trading
+  day; nine of those are Fridays (2018-03-16, 2018-06-15, 2018-09-14, 2018-12-14, 2019-03-15, 2019-12-13, 2020-03-13, 2020-06-12,
+  2021-06-18), which date their own week (the SCHW and LYB rule). The Q4 FY20 and Q4 FY21 releases were accepted before the open (08:04
+  and 08:06 ET on 2020-12-10 and 2021-12-16), dated that day. The 10-Ks: FY2017 accepted 2018-01-22 16:07 ET (dated 2018-01-23), FY2018
+  2019-01-25 06:24 ET and FY2019 2020-01-21 06:06 ET (before the open, dated that day), FY2020 2021-01-15 16:03 ET (a Friday after the
+  close; 2021-01-18 a market holiday, so dated 2021-01-19).
+- **History: GAAP diluted EPS, each year from the latest filing that reports it,** ten fiscal years to the latest one: each 10-K's
+  five-year data, the years before carried from the previous vintage. ASC 606 from fiscal 2019 by the modified retrospective method
+  ("Prior period information has not been restated"), so no 10-K restates an earlier year (each pair asserted equal). The FY2020 10-K
+  prints millions: its rounded revenue and diluted shares for 2016-2020 replace the earlier filings' exact figures (the OKE and LLY rule;
+  each pair asserted equal to the rounding; EPS is to the cent in both). FY17 $3.38, FY18 $5.20, FY19 $6.00, FY20 $10.83; FY2021's
+  $10.02 from the Q4 FY21 release extends the history on the last 3 dates (its 10-K is after the range). Each Q4 release's year is asserted
+  equal to the 10-K that follows.
+  - **No year is distorted.** The one-off tests on the statements' investment gains (losses) line with the items the FY2020 10-K's
+    reconciliation of the provision for income taxes lists, after tax, against the year's net income without them: FY2018 6.6% (the U.S.
+    Tax Act's $186 million of charges), FY2019 -1.7%, FY2020 -35.3% (the $1,360 million of "non-recurring tax benefits resulting from the
+    intra-entity transfers of certain intellectual property rights"; the mirror test is not met, as the benefits are under half of the
+    $3,887 million of net income without them), FY2021 -0.3% (the Q4 FY21 release, investment gains only); the generator asserts each
+    under half (`one_off_tests`). Each vintage's note names only the items its own 10-K lists (a first draft's FY2017-FY2019 notes named
+    the fiscal 2020 benefits; `forward_refs.py` caught it before any commit and the notes were reworded).
+  - **GAAP, not the company's non-GAAP figures,** which still exclude stock-based compensation and amortization of purchased intangibles.
+- **The targets are filed again from the Q4 FY18 release (2018-12-14).** The Q1-Q3 FY18 releases file no target ("Earnings documents,
+  including Adobe management’s prepared conference call remarks with slides, financial targets and an investor datasheet are posted to
+  Adobe’s investor relations website ..."): guides with `outlook_elsewhere`, no field (the 2014-2017 reading), so BASE is the latest
+  quarter's revenue growth to the Q4 FY18 print and FY17's $3.38 stands through FY2018 (the rollover rule). From the Q4 FY18 release every
+  release carries a targets table in the filed exhibit:
+  - **Current-FY EPS: the fiscal-year GAAP EPS target** (a point, '~'): FY2019 ~$5.54 (Q4 FY18, "The financial targets Adobe is providing
+    today remain based on ASC 605 ...", used as published) then ~$5.59 (Q1 FY19, "updating these targets to be based on ASC 606"); FY2020
+    ~$7.40 (Q4 FY19); FY2021 ~$8.57 (Q4 FY20) then ~$9.13 (Q1 FY21); FY2022 ~$10.25 (Q4 FY21), each checked against its reconciliation
+    table's 'GAAP diluted net income per share' row. The non-GAAP figures are display only.
+  - **The withdrawal (`withdrawn`, new in `build_adbe.py`).** The Q2 FY20 release: "In light of the macroeconomic environment and the
+    strategic shifts for Advertising Cloud, Adobe is withdrawing the annual fiscal 2020 targets provided in December 2019." A withdrawal
+    voids every earlier field of its fiscal year (the SPGI, UNH and MMM encoding), so FY19's $6.00 stands from 2020-06-12 to the Q4 FY20
+    print (26 dates); the Q1 FY20 release's COVID-19 words left the FY2020 targets standing, as published.
+  - **Forward revenue growth: the next quarter's revenue target** (a point) against the year-ago quarter from its own release: Q1 FY19
+    +22.2% (the ASC 605 target against the ASC 605 quarter), Q2 FY19 +23.0%, Q3 FY19 +22.2%, Q4 FY19 +20.5%, Q1 FY20 +16.9%, Q2 FY20 +15.7%
+    (the COVID-19 target), Q3 FY20 +11.1%, Q4 FY20 +12.0%, Q1 FY21 +21.3% (Workfront and the 14-week quarter in, as published), Q2 FY21
+    +18.9%, Q3 FY21 +20.3%, Q4 FY21 +18.9%, Q1 FY22 +8.3% (against the 14-week Q1 FY21, as published).
+  - **Words give no field:** the Q4 FY18 release's "after the first quarter Adobe expects revenue in each quarter to grow by approximately
+    the same year-over- year growth percentage implied in its targeted revenue for the year" and the Q1 FY19 release's words on Q3 and
+    Q4 growth (each later release files the quarter's number anyway); the fiscal-year revenue targets (~$11.150, ~$13.15, ~$15.15 then
+    ~$15.45 and ~$17.90 billion) set the segment bridge only (display, the ADBE rule); the Q4 FY18 release's FY2018 targets of December
+    14, 2017 and Q4 FY18 targets, stated after the year, are a comparison table (no field).
+- **No guided margin step** in the range (no GAAP operating margin target in numbers in any filing); the signal uses the latest quarter's
+  change.
+- **Signals and rule T** unchanged (the frozen 1997-2006 thresholds); each quarter against the year-ago quarter as its release prints it,
+  the year-ago revenue, EPS and operating income columns asserted equal to the year-ago release's (to the rounding where a release in
+  millions, from Q1 FY20, meets one in thousands). Seams as published: ASC 606 from Q1 FY19 against ASC 605 year-ago quarters and
+  quarter ends (the release's footnote quoted in the Q1 FY19 print's note); the Q4 FY20 segment change ("Financial information for fiscal
+  years 2018, 2019 and 2020 has been revised to maintain comparability.") moves the year-ago quarter's cost of revenue, so that print's
+  year-ago gross profit is the release's own; Magento (from Q3 FY18), Marketo (2018-10-31), Workfront (2020-12-07) and Frame.io
+  (2021-10-07) in the figures as published, the Marketo 8-K/A's pro forma unused, the pending Marketo deal text until its close.
+- **Durability: DURABLE.** No 10-K of FY2017-FY2020 uses the word cyclical (asserted). The "why" quotes each 10-K's Item 1 opening,
+  competition sentence and competitor sentence ("Our competition includes offerings from companies such as Apple, Autodesk, Avid, ...").
+- **Themes.** EV (live 2020-01-01) and CRYPTO (2020-10-21) join OFFSHORE, CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION, none scoped
+  to Adobe's business, each read on the vintage 10-K's own words (`theme_words`, text only): no 10-K of the range says electric vehicle,
+  battery, crypto, blockchain, bitcoin, digital currency or distributed ledger (asserted), and the one "oil" is a paint medium (Adobe
+  Fresco's live brushes, asserted); the commerce words are Adobe's own commerce platform sold to merchants from the FY2018 10-K
+  ("Magento Commerce Cloud—offers digital commerce enablement and order orchestration ...", then "digital commerce" among the solutions;
+  the FY2017 10-K has none but an officer's former employer), a supplier to the theme's market; the video words are Adobe Primetime, its
+  tools for TV distributors ("Adobe Primetime is a multiscreen TV platform that helps broadcasters, cable networks, and ..." in the FY2017
+  and FY2018 10-Ks, an offering named in a list in the FY2019 and FY2020 10-Ks); the climate words are its offices' exposure ("Our major
+  sites in California, Utah and India are vulnerable to ..."). The CLOUD words stay Adobe's own delivery model. The watch list stays empty.
+- **Adds nothing:** the $8 billion repurchase program (text only; repurchases reach BASE through the diluted shares), the credit and term
+  loan agreements, the 2020 notes (in the balance sheets as published), the mini-tender notice, the officer and director 8-Ks.
+- **Anachronism list:** Adobe Scan (2018-01-23), Adobe Inc. (2018-10-10), Premiere Rush (2019-01-25), Adobe Fresco, Adobe Aero and
+  Photoshop Camera (2020-01-21), Journey Optimizer (2021-07-01), Substance 3D and Creative Cloud Express (2022-01-24) join
+  `taxonomy_eras.json`, each from the earliest EDGAR full-text hit under CIK 796343 (after-close filings from the next trading day). No
+  model under archive/ or staging/ contained any of them before this batch.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** 60 year warnings, all false: FY2019's Digital Experience segment revenue of $3.2062B on
+  the 52 dates of the FY2019 vintage, and the Q4 FY18 and Q4 FY19 releases' own "fiscal year 2019" and "fiscal year 2020" target words on
+  the 8 dates after those years began.
+- **Generator:** 543/543 strings word for word; `--check` and the regeneration chain (`gen_adbe.py`, `gen_adbe_1013.py`,
+  `gen_adbe_1417.py`, then `gen_adbe_1821.py`) byte for byte.
+- **Regression:** the 522 dates of 2008-2017 rebuild byte-identical with the new builder and sheet.
+- **Controls** (`controls_adbe.py --built`): 51 controls (each print, each Q4 year, each vintage, each next-quarter revenue point, each
+  FY EPS point and revenue target, the withdrawal undone, the company name altered), 51 change dates on or after their publication, 0
+  inert, 0 change an earlier date.
+- **Leak scan:** 0 hits in 138,265 (model, later token) pairs; positive control 209 of 209. `forward_refs.py`: 2 hits in 65 facts, both
+  the Q4 releases' own target rows ("Adobe total fiscal year 2019 revenue | ~$11.150 billion", "Adobe fiscal year 2020 revenue | ~$13.15
+  billion", published after those fiscal years began). `selftext.py`: 3 misses in 868 tokens against 225 dated filings, all the
+  generator's own sums of current and long-term deferred revenue in the print notes ($3,053.6M at Q4 FY18, twice; $4,385.0M at Q3 FY21),
+  each component in the release itself.
+- **Firewall:** 0 files changed and no planted text at all 13 cutoffs (the first built date, every vintage date, the prints of
+  2018-03-16, 2018-12-14, 2019-03-15, 2020-06-12 (the withdrawal), 2020-12-10 and 2021-12-16, the name change of 2018-10-10, and
+  2022-01-01: 522 to 731 dates each), on its first run. The plants add to the 2008-2017 set a later withdrawal of every fiscal year guided
+  before the cutoff and a later company name.
+
+Seen in the build (method behaviour, not tuned). CHEAP 41, FAIR 74, RICH 94 of 209 dates (2018: RICH 42, FAIR 7, CHEAP 4; 2019: FAIR
+35, CHEAP 17; 2020: RICH 26, CHEAP 15, FAIR 11; 2021: RICH 26, FAIR 21, CHEAP 5); tiers AVOID 88, WATCHLIST 69, ACCUMULATE 47, BUY 5. The
+class follows the fiscal-year EPS the method may use: through FY2018, with no filed target, FY17's $3.38 puts the price at 55-81x (RICH
+from 2018-02-23 against a ten-year median of 39-43x); FY2019's ~$5.54 and ~$5.59 points put it at 38-56x (CHEAP or FAIR to the Q4 FY19
+print, as BASE runs +18% to +24%/yr on the quarter targets); FY2020's ~$7.40 keeps it CHEAP or FAIR to 2020-06-05; the withdrawal of
+2020-06-12 brings back FY19's $6.00, and the price at 68-86x is RICH on all 26 dates to the Q4 FY20 print; FY2021's ~$8.57 and ~$9.13
+put it at 49-59x (FAIR, CHEAP in March and May 2021), then RICH from 2021-06-18 at 62-75x; FY2022's ~$10.25 sets the last 3 dates
+(FAIR). BEAR is FY2013's -66.3%/yr fall on every date (still in the ten years), XBULL the +109.2%/yr run of FY2014-FY2016; BASE runs
++23% to +26%/yr in 2018, +18% to +24% in 2019, +12% to +22% in 2020 (+11.1% and +12.0% on the COVID-19 quarter targets), +9% to +22% in
+2021 (+8.3% on the Q1 FY22 target against the 14-week Q1 FY21).
+
+How far each call moves the classes (`sens_adbe_1821.py`, no outcome consulted): FY2020 at a derived $8.04 without the IP-transfer tax
+benefits 7 classes (2021-03-05 to 2021-06-18); the FY2020 withdrawal unread 1 (2020-06-12, RICH to FAIR: the price is RICH on either
+EPS); the 2018 unfiled-target weeks at 0% BASE 7 (FAIR to RICH, January-February 2018); no fiscal-year EPS target (the FY2019-FY2022
+points unused) 73; no next-quarter revenue target (BASE on the latest quarter's growth) 62; the company's non-GAAP EPS targets as the
+fiscal-year EPS 93 (FAIR to CHEAP 67: GAAP is the rule, as in every earlier ADBE range); a five-year P/E window 127 (both ways, the
+largest call); every data signal at BEAR 109 (FAIR to RICH 74, CHEAP to RICH 32), at XBULL 43 (FAIR to CHEAP).
+
+Judgement calls that could carry hindsight:
+- the targets read as filed from the Q4 FY18 release and as unfiled before it (the filings rule, as in 2013-2017): the filed fiscal-year
+  EPS points move 73 classes and the next-quarter points 62, so the classes of 2019-2021 rest on them; the 2018 website targets were not
+  read, so their effect is unknown (the unfiled weeks at 0% BASE move 7);
+- the FY2020 withdrawal read as voiding the FY2020 target (the encoding of SPGI, UNH and MMM; 1 class either way);
+- FY2020 kept at GAAP $10.83 with its $1,360 million of "non-recurring" tax benefits, under half of the year's income without them (a
+  derived $8.04 moves 7 classes), and the ASC 605 FY2019 target used as published until the ASC 606 update;
+- GAAP EPS and GAAP targets rather than the company's non-GAAP figures, which also remove recurring stock-based compensation and
+  amortization (the CRM rule; the non-GAAP targets move 93 classes);
+- the signals (CRM's set, frozen in 2008-2009, read by a builder who knows Adobe's later results: at BEAR 109 classes, at XBULL 43);
+- the ten-year P/E window, which holds the subscription transition's low-EPS, high-multiple years (a five-year window moves 127 classes,
+  the batch's largest call);
+- EV and CRYPTO, with ECOMMERCE (Magento read as a supplier to the theme's market), STREAMING, ENERGY_TRANSITION and CLOUD, read as out
+  of scope for Adobe; DURABLE kept;
+- the parts listed as not read.
+
+The hindsight results are in `staging/retrospective/ADBE/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

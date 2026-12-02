@@ -12,6 +12,8 @@ Q4 print's full-year EPS by $0.10, each vintage's last-year EPS and revenue, eac
 each fiscal-year GAAP EPS range by $0.10, each fiscal-year operating margin target by 1 point and each revenue growth target by 5; from
 2014 each restated print's revised quarter EPS by $0.01 (from the revising filing's date).
     python3 retro/generators/adbe/controls_adbe.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31 --built
+From 2018 each withdrawal is undone (the guide's 'withdrawn' dropped) and each company name altered:
+    python3 retro/generators/adbe/controls_adbe.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 --built
 """
 import argparse
 import contextlib
@@ -97,9 +99,16 @@ for i, g in enumerate(facts0["guides"]):
     if g.get("op_margin_guide_pct") is not None:
         cs.append((f"FY{g['fy']} GAAP operating margin target of {g['published']} ({g['doc']}), +1 point", g["published"],
                    lambda f, i=i: f["guides"][i].update(op_margin_guide_pct=[x + 1 for x in f["guides"][i]["op_margin_guide_pct"]])))
+    if g.get("withdrawn"):     # (ADBE 2018-2021) the withdrawal undone
+        cs.append((f"FY{g['fy']} withdrawal of {g['published']} ({g['doc']}), undone", g["published"],
+                   lambda f, i=i: f["guides"][i].pop("withdrawn")))
     if g.get("rev_guide_pct") is not None:
         cs.append((f"FY{g['fy']} revenue growth target of {g['published']} ({g['doc']}), +5 points", g["published"],
                    lambda f, i=i: f["guides"][i].update(rev_guide_pct=[x + 5 for x in f["guides"][i]["rev_guide_pct"]])))
+for i, n in enumerate(facts0.get("company_names", [])):     # (ADBE 2018-2021) the name of the date
+    if inside(n):
+        cs.append((f"company name of {n['published']}, altered", n["published"],
+                   lambda f, i=i: f["company_names"][i].update(company="Adobe Control Inc.")))
 try:
     base = build_all(facts0)
     bad = live = 0

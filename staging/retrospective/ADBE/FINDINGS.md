@@ -145,3 +145,57 @@ By class and year (2-year total return median, against SPY, call hits, 2-year la
 ## Not concluded
 
 Four more years of one stock through one business-model transition (seven with 2013); none of the above is a rule.
+
+# ADBE retrospective, 2018-2021: findings (HINDSIGHT)
+
+Everything below reads the outcome.json files of the 209 dates built in `claude/adbe-retro-2018-2021` (labels, never inputs). The
+models were built, validated (retro_tool run, controls, leak, forward-reference and self-text scans) and firewalled before any outcome
+was computed, in a session that did not open the 2008-2017 outcomes, SERIES.md or the findings above. Nothing here may feed a rule,
+a parameter or a later range; a change of rule would be a new method version and a full re-run.
+
+## The numbers
+
+Median outcomes by class and half-year (`python3 retro/generators/adbe/findings_tables.py --from 2018-01-01 --to 2021-12-31`; excess
+is against SPY; the 3-year column of the 2020-2021 dates reaches into 2023-2024):
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 41 | +45.1 | +15.7 | +65.3 | +21.5 | +8.8 | -25.7 | +71.0 | -25.6 | 32/41 |
+| FAIR | 74 | +27.8 | +22.6 | +75.3 | +29.9 | +27.1 | -9.7 | +51.5 | -25.6 | 5/74 |
+| RICH | 94 | +16.6 | +2.6 | -6.5 | -9.7 | +21.2 | -15.2 | +21.4 | -47.6 | 52/94 |
+| 2018 H1 | 26 | +21.8 | +13.2 | +58.2 | +45.4 | +123.9 | +67.7 | +36.4 | -25.6 | 0/26 |
+| 2018 H2 | 27 | +17.0 | +7.4 | +88.6 | +62.2 | +152.7 | +83.2 | +41.0 | -25.6 | 4/27 |
+| 2019 H1 | 25 | +40.2 | +23.1 | +83.8 | +37.8 | +64.0 | +5.5 | +67.8 | -25.6 | 6/25 |
+| 2019 H2 | 27 | +57.8 | +41.1 | +117.5 | +62.9 | +13.7 | -17.6 | +79.9 | -25.6 | 11/27 |
+| 2020 H1 | 25 | +33.2 | +0.0 | +24.1 | -31.0 | +4.8 | -37.5 | +60.7 | -40.2 | 16/25 |
+| 2020 H2 | 27 | +35.5 | +2.7 | -28.5 | -42.6 | +17.8 | -21.7 | -1.3 | -60.0 | 23/27 |
+| 2021 H1 | 25 | -7.6 | -18.5 | -24.5 | -28.6 | +3.9 | -26.3 | -24.5 | -60.0 | 2/25 |
+| 2021 H2 | 27 | -44.6 | -33.5 | -15.0 | -14.1 | -16.3 | -49.3 | -36.8 | -60.0 | 27/27 |
+| all | 209 | +25.0 | +6.6 | +47.6 | +21.5 | +21.4 | -13.8 | +35.9 | -25.6 | 89/209 |
+
+2-year scenario landing by class: CHEAP BASE 22, CHEAP BULL 19, FAIR BASE 33, FAIR BULL 41, RICH BASE 51, RICH BULL 43
+
+By tier (median excess over SPY, 1 and 2 years): BUY 5 dates +15.1% and +67.2%; ACCUMULATE 47 +28.2% and +36.7%; WATCHLIST 69 -8.0%
+and -17.7%; AVOID 88 +2.6% and -10.1%.
+
+The three RICH runs differ: the 42 RICH dates of 2018 (FY17's $3.38 standing, no target filed) beat SPY by a median +9.3% in a year and
++55.8% in two; the 26 RICH dates of the FY2020 withdrawal (FY19's $6.00 standing) by +2.2% in a year, then trailed it by -43.0% in two;
+the 26 RICH dates from 2021-06-18 (FY2021's ~$9.13) trailed it by -33.9% in a year and -18.3% in two.
+
+## What the series suggests (hypotheses)
+
+- **A stale EPS is a weak RICH call for a fast grower.** In 2018 the rollover rule priced Adobe on FY17's $3.38 while FY2018 came in at
+  $5.20; the class said RICH and the stock beat SPY by a wide margin. The RICH calls that preceded underperformance came in 2020 and
+  2021, when the EPS in use was the last full year's (after the withdrawal) or a filed target. Hypothesis only: the 2-year windows of
+  the later dates contain the 2022 drawdown of software multiples, which no model could see.
+- **The classes ranked the two-year outcomes in the right order on the medians** (FAIR +29.9%, CHEAP +21.5%, RICH -9.7% excess), but
+  CHEAP did not beat FAIR, and the 3-year medians are negative for every class.
+- **The filed targets set the classes.** The sensitivity (no outcome read) showed the fiscal-year EPS points and the next-quarter
+  revenue points move 73 and 62 classes; the outcomes do not show whether reading them helped, since the same years carry the
+  macro swings of 2020 and 2022.
+
+## Not concluded
+
+Whether GAAP or non-GAAP EPS would have served better (93 classes move between them), whether a five-year P/E window would (127 move),
+and whether the withdrawal reading mattered (1 class) are not answered by 209 overlapping weekly dates of one stock; nor is any rule
+changed by them.

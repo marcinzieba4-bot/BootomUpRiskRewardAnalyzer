@@ -50,6 +50,17 @@ join OFFSHORE and CLOUD as live themes, none scoped to Adobe's business: the "wh
 each (online commerce its customers do, Adobe Primetime's pay-TV and online video tools, its offices' climate exposure), or says which
 words the 10-K lacks, and the watch list stays empty (text only).
 
+From 2018 (retro/README.md, "ADBE 2018-2021"): the same rules on the FY2017-FY2020 10-Ks and the Q1 FY18 to Q4 FY21 releases. The Q1-Q3
+FY18 releases file no target ('outlook_elsewhere'); from the Q4 FY18 release every release files the next quarter's revenue target (a
+point, BASE against the year-ago quarter) and the Q4 releases and the Q1 FY19 and Q1 FY21 updates the fiscal year's GAAP EPS (a point)
+and revenue (the segment bridge only). A guide with 'withdrawn' (the Q2 FY20 release's "Adobe is withdrawing the annual fiscal 2020
+targets provided in December 2019") voids every earlier field of its fiscal year, so the last full year's EPS stands (the SPGI, UNH and
+MMM encoding). 'company_names': Adobe Inc. from the 8-K of 2018-10-09 (counted from 2018-10-10), the name of the date (the META
+encoding); the symbol stays ADBE. EV (2020-01-01) and CRYPTO (2020-10-21) join the live themes, out of scope on the vintage 10-K's own
+words (none of their words in any 10-K of the range); the ECOMMERCE words are Adobe's own commerce platform from the FY2018 10-K
+(Magento, sold to merchants: a supplier to the theme's market), and the STREAMING words name Adobe Primetime only as an offering from the
+FY2019 10-K (text only).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Adobe released after the close, so a print is dated the next trading day.
 
@@ -89,7 +100,8 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "le
               "op_margin_guide_pct", "margin_quote", "margin_row",       # the fiscal-year GAAP operating margin target (a guided step)
               "eps_guide", "eps_quote", "eps_guide_note", "eps_non_gaap",  # the fiscal-year GAAP EPS target range
               "eps_row",                                                 # the reconciliation table's row for that range (checked)
-              "outlook_elsewhere"}                                       # targets posted on the website, not filed: no field
+              "outlook_elsewhere",                                       # targets posted on the website, not filed: no field
+              "withdrawn", "withdrawn_quote"}                            # (2018-2021) the fiscal year's targets withdrawn
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"rev": (-25, -5, 15, 31), "deferred": (-49, -11, 27, 141), "gross_margin": (-1240, -560, 120, 410),
                      "opex_gap": (29, 15, 1, -12), "op_margin": (-3440, -1560, 310, 1160)}
@@ -238,7 +250,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if any(last_enc < d <= as_of for d in yahoo_splits):
         sys.exit(f"{as_of}: the price data has a split the fact sheet does not encode; encode it first")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
-    for kind in ("events", "company_names", "distributions", "dividends"):
+    for kind in ("events", "distributions", "dividends"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the ADBE builder has no encoding for {kind}; decide one first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:      # a guide public on AS_OF may carry only encoded fields
@@ -296,6 +308,11 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── guides for the current fiscal year: each field from the latest guide public on AS_OF that states it ──
     fy_guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    # (ADBE 2018-2021) a withdrawal voids every earlier field of its fiscal year (the SPGI, UNH and MMM encoding)
+    wd = [i for i, g in enumerate(fy_guides) if g.get("withdrawn")]
+    g_wd = fy_guides[wd[-1]] if wd else None
+    if wd:
+        fy_guides = fy_guides[wd[-1]:]
     stated = lambda k: next((g for g in reversed(fy_guides) if g.get(k) is not None), None)
     ge = stated("eps_guide")
     gr = stated("rev_guide_pct")
@@ -309,6 +326,7 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = eps_hist[last_fy]
         ew_fy = next((g for g in reversed(fy_guides) if g.get("outlook_elsewhere")), None)
         why = (f"the EPS target (${_eps_rng(ge['eps_guide'])}, {ge['doc']}) is not positive, which has no P/E" if loss_guide
+               else f"the {fy_now} targets were withdrawn ('{g_wd['withdrawn_quote']}', {g_wd['doc']})" if g_wd
                else f"no fiscal-year EPS target in a filing (the {ew_fy['doc']} says the targets were posted on the company's website, "
                     "not filed)" if ew_fy
                else "no fiscal-year EPS target in numbers yet (the quarterly EPS targets are display only)")
@@ -348,6 +366,7 @@ def build(as_of, facts, raw, spx, engine, out):
     bits = ([f"GAAP EPS ${_eps_rng(ge['eps_guide'])} ('{ge['eps_quote']}', {ge['doc']})"
              + (" (not positive: no P/E, so not used)" if loss_guide else "")
              + (f"; non-GAAP, display only: '{ge['eps_non_gaap']}'" if ge.get("eps_non_gaap") else "")] if ge
+            else [f"no {fy_now} EPS target in numbers (withdrawn: '{g_wd['withdrawn_quote']}', {g_wd['doc']})"] if g_wd
             else [f"no {fy_now} EPS target in numbers yet"])
     bits += ([f"revenue growth {pct_rng(gr['rev_guide_pct'])} ('{gr['rev_quote']}', {gr['doc']}; the segment bridge only)"] if gr
              else [f"no {fy_now} revenue target in numbers"])
@@ -402,7 +421,9 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
     assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
         (as_of, live, "a theme with no encoding is live: decide its encoding first")
     if len(live) == 1:
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a software company on this date (OFFSHORE, the one "
@@ -420,10 +441,22 @@ def build(as_of, facts, raw, spx, engine, out):
         scopes = "; ".join(f"{k}: '{sc}'" for _, k, sc in live)
         reads = []
         for _, k, _sc in live[2:]:
-            if k == "ECOMMERCE":
+            if k == "ECOMMERCE" and tw.get("ECOMMERCE_OWN"):     # (ADBE 2018-2021) Magento: Adobe's own commerce platform
+                reads.append(f"ECOMMERCE: Adobe sells software, not goods in stores; the {doc10k}'s commerce words are its own commerce "
+                             f"platform, sold to merchants, a supplier to the theme's market ('{tw['ECOMMERCE']}')")
+            elif k == "ECOMMERCE":
                 reads.append(f"ECOMMERCE: Adobe sells software, not goods in stores; the {doc10k}'s commerce words are its customers' online "
                              f"commerce ('{tw['ECOMMERCE']}')" if tw["ECOMMERCE"] else
                              f"ECOMMERCE: Adobe sells software, not goods in stores, and the {doc10k} has no e-commerce words")
+            elif k == "STREAMING" and tw.get("STREAMING_LIST"):     # (ADBE 2018-2021) Primetime named only as an offering
+                reads.append(f"STREAMING: Adobe owns no TV network or pay-TV bundle; the {doc10k} names Adobe Primetime, its tools for TV "
+                             f"distributors, only as one of its offerings ('{tw['STREAMING']}')")
+            elif k == "EV":
+                reads.append(f"EV: Adobe makes no vehicles, powertrains or parts and sells no fuel, and the {doc10k} has no electric-vehicle "
+                             "or battery words")
+            elif k == "CRYPTO":
+                reads.append(f"CRYPTO: Adobe runs no payments network, bank, exchange or remittance business, and the {doc10k} has no "
+                             "crypto, blockchain or digital-currency words")
             elif k == "STREAMING":
                 reads.append(f"STREAMING: Adobe owns no TV network or pay-TV bundle; the {doc10k}'s video words are Adobe Primetime, tools it "
                              f"sells to content programmers and distributors ('{tw['STREAMING']}'"
@@ -449,8 +482,12 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company, exchange = h["company"], h["exchange"]
+    names = [x for x in facts.get("company_names", []) if x["published"] <= as_of]
+    if names:     # (ADBE 2018-2021) the name of the date (the 8-K of 2018-10-09: Adobe Inc.); the symbol stays ADBE (the META encoding)
+        company = names[-1].get("company", company)
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + guide_ids + guide_src + split_ids + (latest.get("restated_sources") or []))
+           + [public[i - 1]["source"]] + guide_ids + guide_src + split_ids + (latest.get("restated_sources") or [])
+           + [x["source"] for x in names[-1:] if x.get("company")])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, ADBE and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/ADBE/history",

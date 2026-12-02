@@ -61,6 +61,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 WMB          # the WMB series, 2018-2021 too (retro/README.md, "WMB 2018-2021")
     python3 retro/tools/firewall.py 2009-01-01 ADBE         # the ADBE series (Adobe Systems Incorporated) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 ADBE         # the ADBE series, 2010-2017 too (retro/README.md, "ADBE 2010-2013", "ADBE 2014-2017")
+    python3 retro/tools/firewall.py 2022-01-01 ADBE         # the ADBE series, 2018-2021 too (retro/README.md, "ADBE 2018-2021")
     python3 retro/tools/firewall.py 2026-11-28 WMB          # the WMB series, 2022-2026 too (retro/README.md, "WMB 2022-2026")
     python3 retro/tools/firewall.py 2010-01-01 IBM          # the IBM series (International Business Machines) in staging/retrospective
     python3 retro/tools/firewall.py 2010-01-01 CHTR         # the CHTR gate, and from 2019-02-01 its models (retro/README.md, "CHTR 2008-2009" to "CHTR 2018-2021")
@@ -2193,6 +2194,12 @@ try:
                              "op_margin": round(-99.0 / r0["sales_k"] * 100 + 0.0, 2),
                              "op_margin_bp": round((-99.0 / r0["sales_k"] * 100 - om0) * 100 + 0.0, 1),
                              "opex_pct": 999.0, "opex_gap_pp": 999.0, "note": "PLANTED", "rows": ["PLANTED"]}
+        # (ADBE 2018-2021) a later withdrawal of every fiscal year guided before CUTOFF, and a later company name
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "withdrawn": True,
+                                "withdrawn_quote": "PLANTED", "note": "PLANTED"})
+        f["company_names"].append({"published": later, "source": last["source"], "company": "PLANTED", "quote": "PLANTED",
+                                   "symbol_note": "PLANTED"})
         # (ADBE 2010-2013) every fiscal year end whose source is published on or after CUTOFF moved two weeks earlier
         fc = f["fiscal_calendar"]
         for y, e in list(fc["fy_ends"].items()):
