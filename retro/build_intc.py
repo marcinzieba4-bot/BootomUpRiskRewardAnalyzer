@@ -83,14 +83,19 @@ RULE_T_KEYS = {"revenue": (1, False), "gross_margin": (10, False), "opex_gap": (
 # the guide fields this builder has an encoding for (the MU and NVDA level fields: a range as stated, or a figure plus or minus a
 # dollar amount, 'level_pm_m'; or words, display only); any other field needs its encoding decided first
 GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "level_m", "level_center_m", "level_pm_m", "level_pm_pct",
-              "prior_label", "prior_sales_m", "prior_source", "yoy_pct", "quote", "display", "words"}
+              "prior_label", "prior_sales_m", "prior_source", "yoy_pct", "quote", "display", "words",
+              "level_point"}              # (INTC 2018-2021) 'Approximately' a figure: a point
 # (INTC 2014-2017) the fiscal-year guide fields: the GAAP EPS outlook (a figure plus or minus cents or a percent) and the GAAP operating
 # income on the year's guided revenue; any other field needs its encoding decided first
 FY_GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_center", "eps_pm", "eps_pm_pct", "eps_range", "eps_row", "op_income_m",
-                 "op_income_row", "revenue_m", "revenue_row", "revenue_basis", "op_margin", "pending"}
+                 "op_income_row", "revenue_m", "revenue_row", "revenue_basis", "op_margin", "pending",
+                 # (INTC 2018-2021) an 'Approximately' EPS point, the GAAP operating margin as stated, a gross margin instead (display
+                 # only, no step), a one-off the guide's own words say it includes, and a release that gives no full-year guidance
+                 "eps_point", "op_margin_row", "op_margin_stated", "gross_margin_row", "one_off_in", "withdrawn"}
 # (INTC 2014-2017) the live themes this builder has a reading for (OFFSHORE scoped to IT services; CLOUD from 2012-10-30; ECOMMERCE,
 # STREAMING and ENERGY_TRANSITION from 2015, read on each vintage's own words); any other needs its reading decided first
-THEME_READINGS = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+THEME_READINGS = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",
+                  "EV", "CRYPTO"}           # (INTC 2018-2021) EV from 2020-01-01, CRYPTO from 2020-10-21
 
 
 def fiscal_year_end(n):
@@ -168,7 +173,10 @@ def check_guide(g):
         return
     assert g.get("level_stated"), (g["doc"], "a numeric guide must be a stated dollar level")
     c, pm, pmp = g.get("level_center_m"), g.get("level_pm_m"), g.get("level_pm_pct")
-    if c is not None and pm is not None:
+    if g.get("level_point"):      # (INTC 2018-2021) 'Approximately' a figure: a point
+        assert pm is None and pmp is None, g["doc"]
+        lv = [round(c, 2), round(c, 2)]
+    elif c is not None and pm is not None:
         lv = [round(c - pm, 2), round(c + pm, 2)]
     elif c is not None:
         lv = [round(c * (1 - pmp / 100), 2), round(c * (1 + pmp / 100), 2)]
@@ -181,10 +189,22 @@ def check_guide(g):
 def check_fy_guide(g):
     """(INTC 2014-2017) a fiscal-year guide: the EPS range re-derived from its center and band, the margin from its figures."""
     assert set(g) <= FY_GUIDE_KEYS, (g["doc"], "a fiscal-year guide field with no encoding yet; decide one first")
+    if "withdrawn" in g:          # (INTC 2018-2021) no full-year guidance given: the record carries no figure
+        assert set(g) == {"fy", "published", "source", "doc", "withdrawn"}, g["doc"]
+        return
     c, pm, pmp = g["eps_center"], g.get("eps_pm"), g.get("eps_pm_pct")
-    lo, hi = (c - pm, c + pm) if pm is not None else (c * (1 - pmp / 100), c * (1 + pmp / 100))
+    if g.get("eps_point"):
+        assert pm is None and pmp is None, g["doc"]
+        lo = hi = c
+    else:
+        lo, hi = (c - pm, c + pm) if pm is not None else (c * (1 - pmp / 100), c * (1 + pmp / 100))
     assert [round(lo, 4), round(hi, 4)] == g["eps_range"] and lo > 0, (g["doc"], "eps range")
-    assert round(g["op_income_m"] / g["revenue_m"] * 100, 3) == g["op_margin"], (g["doc"], "margin")
+    if g.get("op_margin_stated"):   # (INTC 2018-2021) the GAAP operating margin as stated
+        assert g["op_margin_row"] and g["op_margin"] > 0, g["doc"]
+    elif g.get("op_margin") is None:  # (INTC 2018-2021) a gross margin guide only: no step
+        assert g["gross_margin_row"], g["doc"]
+    else:
+        assert round(g["op_income_m"] / g["revenue_m"] * 100, 3) == g["op_margin"], (g["doc"], "margin")
 
 
 def _range(v):
@@ -328,13 +348,22 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── current-FY EPS: the latest fiscal-year GAAP EPS guide's midpoint (INTC 2014-2017: from the Q4 2016 release); with none, the last
     # full year's EPS stands (the rollover rule) ──
     fyg = [g for g in facts.get("fy_guides", []) if g["published"] <= as_of and g["fy"] == cur_fy]
+    wd = None
+    if fyg and "withdrawn" in fyg[-1]:   # (INTC 2018-2021) the latest release gives no full-year guidance: every earlier guide of the
+        wd = fyg[-1]                     # year is void (the PYPL, UPS, SYK and MMM 'withdrawn' encoding)
+    fyg = [g for g in fyg if "withdrawn" not in g and not any(w["published"] >= g["published"] for w in fyg if "withdrawn" in w)]
     fg = fyg[-1] if fyg else None
     eps_now = fg["eps_center"] if fg else eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands" + "".join(
         f" (FY{y % 100:02d} is excluded: {excluded[y]})" for y in range(last_fy + 1, cur_fy))
     eps_label_short = (f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands (FY" +
                        ", FY".join(f"{y % 100:02d}" for y in range(last_fy + 1, cur_fy)) + " excluded)") if cur_fy > last_fy + 1 else eps_label
-    if fg:
+    if wd:
+        eps_label = eps_label_short = (f"{fy_e}: the {wd['doc']} gives no full-year guidance ('{wd['withdrawn']}'), so the earlier guide "
+                                       f"is void and FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
+    if fg and fg.get("eps_point"):
+        eps_label = eps_label_short = f"{fy_e}: GAAP EPS guide approximately ${money(fg['eps_center'])}, a point ({fg['doc']})"
+    elif fg:
         band = f"±${fg['eps_pm']:.2f}" if fg.get("eps_pm") is not None else f"±{fg['eps_pm_pct']:g}%"
         eps_label = eps_label_short = (f"{fy_e}: GAAP EPS guide ${money(fg['eps_center'])} {band} "
                                        f"(${money(fg['eps_range'][0])}-${money(fg['eps_range'][1])}), the midpoint ({fg['doc']})")
@@ -349,7 +378,8 @@ def build(as_of, facts, raw, spx, engine, out):
         g = qg[-1]
         fwd = list(g["yoy_pct"])
         lvl = f"${g['level_m'][0]:,.1f}M" if g["level_m"][0] == g["level_m"][1] else f"${g['level_m'][0]:,.1f}M-${g['level_m'][1]:,.1f}M"
-        stated = (f"${g['level_center_m']:,.1f}M ±${g['level_pm_m']:,.1f}M, i.e. {lvl}" if g.get("level_pm_m") is not None else
+        stated = (f"approximately ${g['level_center_m']:,.1f}M, a point" if g.get("level_point") else
+                  f"${g['level_center_m']:,.1f}M ±${g['level_pm_m']:,.1f}M, i.e. {lvl}" if g.get("level_pm_m") is not None else
                   f"${g['level_center_m']:,.1f}M ±{g['level_pm_pct']:g}%, i.e. {lvl}" if g.get("level_center_m") is not None else lvl)
         later_words = (f"; restated in words in the {w['doc']}: '{w['words']}' (the last numeric range stands, the ACN rule)"
                        if w and w["published"] > g["published"] else "")
@@ -357,7 +387,7 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_short, fwd_period = f"{next_q} guide YoY", next_q
         guide_text = (f"{next_q} outlook ({g['doc']}): revenue {stated} ('{g['quote']}') against {g['prior_label']}'s "
                       f"${g['prior_sales_m']:,.1f}M: {_range(fwd)} YoY; display only: {g['display']}{later_words}; "
-                      + ("no fiscal-year revenue, EPS or margin guide" if not fg else "{FYG}"))
+                      + ("no fiscal-year revenue, EPS or margin guide" if not fg and not wd else "{FYG}"))
         cat3 = f"(3) The {next_q} guide — revenue {stated} ({_range(fwd)} YoY): Intel guides one quarter at a time, in revenue"
         guide_ids = [g["source"], g["prior_source"]] + ([w["source"]] if later_words else [])
     else:
@@ -368,12 +398,32 @@ def build(as_of, facts, raw, spx, engine, out):
                       + (f"; the {w['doc']}'s outlook gives none: '{w['words']}' (the plan 'is not a part of Outlook', its own words: "
                          "display only, no field)" if w else "")
                       + "; the latest quarter's revenue growth stands in (the UNP rule); "
-                      + ("no fiscal-year revenue, EPS or margin guide" if not fg else "{FYG}"))
+                      + ("no fiscal-year revenue, EPS or margin guide" if not fg and not wd else "{FYG}"))
         cat3 = (f"(3) A {next_q} revenue guide — none in any filing" + (f"; the {w['doc']} says '{w['words']}'" if w else ""))
         guide_ids = [w["source"]] if w else []
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter
     fy_margin_base = h["prev_fy_op_margin"]
-    if fg:   # (INTC 2014-2017) the fiscal-year outlook: GAAP EPS (above) and the guided operating margin, the GAAP operating income guide
+    if wd and not fg:   # (INTC 2018-2021) the year's guidance not provided
+        guide_text = guide_text.replace("{FYG}", f"{fy_now}: the {wd['doc']} gives no full-year guidance ('{wd['withdrawn']}'): the "
+                                        "earlier fiscal-year guide is void (no EPS guide, no guided margin step)")
+    if fg and fg.get("op_margin_stated"):   # (INTC 2018-2021) the GAAP operating margin as stated, the guided step
+        margin_guided, fy_margin_base = True, fg["op_margin"]
+        pend = f"; it includes the then pending deal, as published ('{fg['pending']}')" if fg.get("pending") else ""
+        guide_text = guide_text.replace("{FYG}", (
+            f"{fy_now} outlook ({fg['doc']}), the GAAP column: '{fg['eps_row']}' ("
+            + (f"a point, {fy_e}" if fg.get("eps_point") else f"the midpoint ${money(fg['eps_center'])} is {fy_e}") + "); "
+            f"'{fg['op_margin_row']}' is a {fg['op_margin']:g}% GAAP operating margin, the guided step from {h['fy_label']}'s "
+            f"{h['prev_fy_op_margin']:.2f}%{pend}; the non-GAAP columns display only (they remove the amortization of "
+            f"acquisition-related intangibles, which recurs); the fiscal-year revenue outlook ('{fg['revenue_row']}') display only (the "
+            "next-quarter guide is BASE)"))
+    elif fg and fg.get("op_margin") is None:   # (INTC 2018-2021) a gross margin guide: no step
+        one = f"; the guide includes a one-off, as published ('{fg['one_off_in']}')" if fg.get("one_off_in") else ""
+        guide_text = guide_text.replace("{FYG}", (
+            f"{fy_now} outlook ({fg['doc']}), the GAAP column: '{fg['eps_row']}' (a point, {fy_e}){one}; '{fg['gross_margin_row']}' is "
+            "a gross margin, not an operating margin: no guided step (the AAPL gross-margin rule); the non-GAAP columns display only "
+            f"(they exclude the NAND business and remove recurring amortization); the fiscal-year revenue outlook ('{fg['revenue_row']}') "
+            "display only (the next-quarter guide is BASE)"))
+    elif fg:   # (INTC 2014-2017) the fiscal-year outlook: GAAP EPS (above) and the guided operating margin, the GAAP operating income guide
              # over the year's guided revenue (the UNH derived-margin rule), stepped from the last full year's GAAP operating margin
         margin_guided, fy_margin_base = True, fg["op_margin"]
         pend = f"; it includes the then pending deal, as published ('{fg['pending']}')" if fg.get("pending") else ""
@@ -449,7 +499,14 @@ def build(as_of, facts, raw, spx, engine, out):
     company = h["company"]
     why = h["why"]
     cloud = json.load(open(TAXONOMY, encoding="utf-8"))["themes"]["CLOUD"]
-    if as_of >= cloud["live_from"]:   # (INTC 2010-2013) CLOUD is live: its scope and the vintage's own cloud words, out of scope
+    if as_of >= cloud["live_from"] and h.get("cloud_market"):   # (INTC 2018-2021) the vintage's words on the shift to the cloud
+        assert NO_THEME in why, as_of
+        why = why.replace(NO_THEME, f"the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (live "
+                          f"from {cloud['live_from']}, scoped to '{cloud['scope']}'), read as out of scope: the FY20{vintages[-1]['fy_label'][2:]} "
+                          f"10-K names the move of workloads to the cloud ('{h['cloud_quote']}') and the cloud service providers among its "
+                          f"own data center customers ('{h['cloud_market']}'): a shift between Intel's own customers, not a substitute for "
+                          "its products (the AVGO FY2012 and NVDA FY2013 reading)")
+    elif as_of >= cloud["live_from"]:   # (INTC 2010-2013) CLOUD is live: its scope and the vintage's own cloud words, out of scope
         assert NO_THEME in why and h.get("cloud_quote"), (as_of, "the vintage needs its cloud words")
         why = why.replace(NO_THEME, f"the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (live "
                           f"from {cloud['live_from']}, scoped to '{cloud['scope']}'), read as out of scope: the FY20{vintages[-1]['fy_label'][2:]} 10-K "
@@ -458,24 +515,40 @@ def build(as_of, facts, raw, spx, engine, out):
     taxo = json.load(open(TAXONOMY, encoding="utf-8"))["themes"]
     live = sorted((t["live_from"], k, t["scope"]) for k, t in taxo.items() if t["live_from"] <= as_of)
     assert {k for _, k, _ in live} <= THEME_READINGS, (as_of, "a live theme needs its reading for Intel first", live)
-    more = [(d, k, sc) for d, k, sc in live if k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")]
+    more = [(d, k, sc) for d, k, sc in live if k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")]
     if more:   # (INTC 2014-2017) the themes live from 2015, read on the vintage's own words
         tw = h["theme_words"]
         named = [f"{k} (live from {d}, scoped to '{sc}')" for d, k, sc in more]
         named = named[0] if len(named) == 1 else ", ".join(named[:-1]) + " and " + named[-1]
-        absent = [w for w, k in (("e-commerce", "ECOMMERCE"), ("streaming", "STREAMING")) if k in {k_ for _, k_, _ in more}]
+        ks = {k_ for _, k_, _ in more}
+        absent = [w for w, k in (("e-commerce", "ECOMMERCE"), ("streaming", "STREAMING")) if k in ks and not tw.get(k)]
         assert set(absent) <= set(tw["absent"]), (as_of, absent)
-        bits = ([f"no Intel 10-K to this date names {' or '.join(absent)}"] if absent else [])
+        new = "STREAMING" in tw      # (INTC 2018-2021) the vintage's own words only
+        fyv = f"the FY20{vintages[-1]['fy_label'][2:]} 10-K"
+        bits = ([f"no Intel 10-K to this date names {' or '.join(absent)}"] if absent and not new else
+                [f"{fyv} does not name {' or '.join(absent)}"] if absent else [])
+        if "STREAMING" in ks and tw.get("STREAMING"):   # (INTC 2018-2021) the FY2017 10-K's streaming words
+            bits.append(f"the FY20{vintages[-1]['fy_label'][2:]} 10-K's streaming words are a use of the PCs Intel's processors go into "
+                        f"('{tw['STREAMING']}'), not a pay-TV business it holds")
         if "ENERGY_TRANSITION" in {k for _, k, _ in more}:
             bits.append(f"the FY20{vintages[-1]['fy_label'][2:]} 10-K's climate words are a regulatory cost of Intel's own manufacturing "
                         f"('{tw['ENERGY_TRANSITION']}'), not reserves or refining it holds (the TRGP and WMB reading)")
+        if "EV" in ks:   # (INTC 2018-2021) EV from 2020-01-01, on the vintage's own words
+            assert "electric vehicles" in tw["absent"] and tw.get("EV"), as_of
+            bits.append(f"{fyv} does not name electric vehicles, and its automotive words are Mobileye's driver assistance and "
+                        f"autonomous driving ('{tw['EV']}'), sold to automakers whatever the powertrain, not an ICE powertrain, parts or "
+                        "fuel business")
+        if "CRYPTO" in ks:   # (INTC 2018-2021) CRYPTO from 2020-10-21
+            assert {"cryptocurrency", "blockchain"} <= set(tw["absent"]), as_of
+            bits.append(f"{fyv} does not name cryptocurrency or blockchain (Intel's 'cryptography' is a processor feature), and Intel "
+                        "is no payments network, bank, exchange or remittance business")
         one = "the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD"
         assert one in why, as_of
         why = why.replace(one, "of the themes in taxonomy_eras.json live besides OFFSHORE (scoped to IT services), CLOUD")
         why += f"; {named} {'is' if len(more) == 1 else 'are'} read as out of scope too: " + ", and ".join(bits)
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
            + [public[i - 1]["source"]] + guide_ids + ([dividend_src] if dividend_src else []) + split_ids + listing_ids
-           + (latest.get("restated_sources") or []) + ([fg["source"]] if fg else []))
+           + (latest.get("restated_sources") or []) + ([fg["source"]] if fg else []) + ([wd["source"]] if wd and not fg else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, INTC and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/INTC/history",
@@ -564,7 +637,7 @@ EPS_LABEL       = {R(eps_label_short)}
 FWD_GUIDE       = {R(tuple(fwd))}   # {"the next-quarter revenue guide as growth on the year-ago quarter (the NVDA level rule)" if qg else "no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)"}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # {"True: the GAAP operating income guide over the guided revenue, stepped from the last full year's (the UNH rule)" if margin_guided else "False: no margin guide, so no guided step; the signal uses the latest quarter's change"}
+MARGIN_GUIDED   = {margin_guided}   # {"True: the GAAP operating margin guide as stated, stepped from the last full year's (method r2's guided step)" if margin_guided and fg.get("op_margin_stated") else "True: the GAAP operating income guide over the guided revenue, stepped from the last full year's (the UNH rule)" if margin_guided else "False: no margin guide, so no guided step; the signal uses the latest quarter's change"}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.4f}
 FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
