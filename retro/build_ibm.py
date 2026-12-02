@@ -1,0 +1,512 @@
+#!/usr/bin/env python3
+"""
+Build IBM retrospective models from the dated fact sheet (retro/facts/IBM.json).
+
+International Business Machines Corporation, NYSE: IBM (CIK 51143). The WMB sibling for an IT services, software and systems company:
+the same frozen rules (retro method r2), the same weekly dates and the same market statistics, with IBM's own signals and rule-T
+thresholds (retro/templates/ibm_engine.py.tmpl). For each as-of date the builder
+  1. selects only the history vintage, restatements, prints, EPS guides, bounds and dividends whose 'published' date is <= AS_OF,
+  2. computes every market statistic from daily prices truncated at AS_OF (Yahoo's IBM series times its factors after AS_OF, which
+     gives the close as traded; the 1999-05-27 split inside the window is on one basis with every per-share fact, all published after it),
+  3. writes <OUT>/<AS_OF>/model.py = those facts + the frozen engine, which derives every scenario input by rule.
+
+The method r2 inputs map as follows (retro/README.md, "IBM"; decided before any IBM model was built or scored):
+  - EPS: GAAP diluted EPS from continuing operations, each year from the latest filing that reports it, the ten fiscal years to the
+    latest one; no year meets the AAPL FY2002 test or its mirror, and no filing publishes a year's EPS excluding only its one-offs;
+    the 8-K of 2009-03-20 (Item 7.01) revises FY2007 and FY2008 for FSP EITF 03-6-1 from its date ('restatements', until a 10-K);
+  - a Q4 print's full year ('fy_actual') extends the history from its release until the year's 10-K (the ACN rollover rule);
+  - current-FY EPS: the midpoint of the latest numeric EPS range for the year, a growth range converted on the last full year's EPS
+    (the UPS eps_growth rule), else the last full year's EPS (the rollover rule); IBM's 'at least $X' expectations are one-sided bounds
+    (the UNH, AXP, SYK and MMM reading): shown only ('bound_guides'), the last numeric range standing (the ACN words rule);
+  - forward revenue growth: no filing guides revenue, so the latest quarter's revenue growth adjusting for currency as the release
+    states it (the LLY and MMM rule) stands in; no margin guide, so no guided step;
+  - dividend: the latest quarterly rate, from the first filing that states it.
+The kind is CYCLICAL on the 10-Ks' own words (label only). OFFSHORE is the only theme live on these dates and IBM's services are in its
+scope: it is on the watch list, company-acknowledged from the FY2008 10-K (its Indian competitors named), with a factor pair that nets
+to zero (the ACN encoding); the builder refuses events, a change of name and any other live theme until an encoding is decided.
+
+Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
+is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted after the close and counts from the next trading day.
+
+Output goes to staging/retrospective/IBM until the series is added to the archive (--out archive/retrospective/IBM).
+
+Usage
+  python3 retro/build_ibm.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_ibm.py 2008-04-18
+Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/IBM/<AS_OF>
+"""
+import argparse
+import copy
+import datetime as dt
+import json
+import math
+import os
+import re
+import sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, ".."))
+sys.path.insert(0, HERE)
+import retro_tool  # noqa: E402
+from build_acn import MONTHS, load_series, minus_years, weekly_dates  # noqa: E402
+from build_unp import money  # noqa: E402
+
+FACTS = os.path.join(HERE, "facts", "IBM.json")
+ENGINE = os.path.join(HERE, "templates", "ibm_engine.py.tmpl")
+OUT = os.path.join(ROOT, "staging", "retrospective", "IBM")
+SYMBOL = "IBM"
+# rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
+ENGINE_THRESHOLDS = {"gs": (-3, 2, 7, 17), "sw": (-9, -2, 5, 9), "revenue": (-13, -5, 2, 10), "gross_margin": (-260, -130, 0, 310),
+                     "pretax_margin": (-950, -450, 40, 290)}
+RULE_T_KEYS = {"gs": (1, False), "sw": (1, False), "revenue": (1, False), "gross_margin": (10, False), "pretax_margin": (10, False)}
+PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "rev_sentence", "sales_b",
+              "sales_pct", "sales_cc_pct", "gs_pct", "sw_pct", "gm", "gm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior",
+              "diluted_shares_m", "next_print", "sales_note", "seg_note", "margin_note", "eps_note", "fy_actual"}
+RAW_KEYS = {"rev_m", "rev_prior_m", "gs_m", "gs_prior_m", "sw_m", "sw_prior_m", "gp_m", "gp_prior_m", "pti_m", "pti_prior_m", "eps_q",
+            "eps_q_prior", "dil_sh_m", "rev_cc_pct", "rev_pct_stated"}
+FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "revenue_usd_b", "diluted_shares_m", "margin", "margin_note", "gross_margin", "tax_rate",
+                  "tax_note", "sales_growth", "note"}
+GUIDE_KEYS = {"fy", "published", "source", "doc", "kind", "eps_guide", "quote"}
+GUIDE_EXTRA = {"growth_pct", "base_fy", "base_eps"}
+BOUND_KEYS = {"fy", "published", "source", "doc", "bound", "quote"}
+# Yahoo's factors: the 2:1 splits of 1997-05-28 and 1999-05-27 ('splits' records) and the 1046:1000 factor of 2021-11-04 (the Kyndryl
+# distribution, after every built date, not yet encoded: dates from it are refused)
+YAHOO_FACTORS = {"1997-05-28": 2.0, "1999-05-27": 2.0, "2021-11-04": 1.046}
+
+
+def fiscal_year_end(n):
+    return dt.date(n, 12, 31)
+
+
+def fiscal_year(day):
+    return dt.date.fromisoformat(day).year
+
+
+def rule_t_value(k, r):
+    """One annual rule-T value from its raw figures ((prior, current), millions of dollars)."""
+    pct = lambda a, b: round((b / a - 1) * 100 + 0.0, 2)
+    if k == "revenue":
+        return pct(*r["revenue_m"])
+    if k in ("gs", "sw"):
+        return pct(*r[f"{k}_m"])
+    (x0, x1), (s0, s1) = (r["gp_m"] if k == "gross_margin" else r["pti_m"]), r["revenue_m"]
+    return round((x1 / s1 - x0 / s0) * 10000 + 0.0, 1)
+
+
+def rule_t(rt, keys=RULE_T_KEYS):
+    """Rule T thresholds from the annual values (re-derived from the raw figures): XBULL best, BULL median, BASE worst, BEAR one
+    median-to-worst step beyond the worst; rounded half up to whole percent and to 10 bp."""
+    out = {}
+    for k, (unit, lower) in keys.items():
+        assert (rt[k]["unit"], rt[k]["lower_is_better"]) == (unit, lower), (k, "the fact sheet's unit or direction differs")
+        for y, r in rt[k]["raw"].items():
+            assert rule_t_value(k, r) == rt[k]["values"][y], (k, y, "a rule-T value differs from its raw figures")
+        v = sorted(rt[k]["values"].values())
+        assert len(v) == 10, (k, "rule T reads the ten years 1997-2006")
+        n = len(v)
+        med = v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2
+        worst, best = (v[-1], v[0]) if lower else (v[0], v[-1])
+        r = lambda x: math.floor(x / unit + 0.5) * unit
+        out[k] = (r(worst + (worst - med)), r(worst), r(med), r(best))
+        assert tuple(rt[k]["thresholds"][s] for s in ("BEAR", "BASE", "BULL", "XBULL")) == out[k], (k, "stored thresholds differ")
+    return out
+
+
+def check_print(p):
+    """Re-derive a print's growth rates and margins from its raw published figures (they must match the fact sheet)."""
+    assert set(p) <= PRINT_KEYS, (p["quarter"], sorted(set(p) - PRINT_KEYS), "a print field with no encoding yet; decide one first")
+    r = p["raw"]
+    assert set(r) == RAW_KEYS, (p["quarter"], sorted(set(r) ^ RAW_KEYS), "a raw field with no encoding yet")
+    g = lambda a, b: round((b / a - 1) * 100 + 0.0, 1)
+    mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
+    want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_prior_m"], r["rev_m"]), "sales_cc_pct": float(r["rev_cc_pct"]),
+            "gs_pct": g(r["gs_prior_m"], r["gs_m"]), "sw_pct": g(r["sw_prior_m"], r["sw_m"]),
+            "gm": mg(r["gp_m"], r["rev_m"]), "gm_bp": round((mg(r["gp_m"], r["rev_m"]) - mg(r["gp_prior_m"], r["rev_prior_m"])) * 100, 1),
+            "ptm": mg(r["pti_m"], r["rev_m"]), "ptm_bp": round((mg(r["pti_m"], r["rev_m"]) - mg(r["pti_prior_m"], r["rev_prior_m"])) * 100, 1),
+            "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "diluted_shares_m": r["dil_sh_m"]}
+    for k, v in want.items():
+        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+    assert round(r["rev_m"] / r["rev_prior_m"] * 100 - 100) == r["rev_pct_stated"], (p["quarter"], "stated growth and the table differ")
+    assert f"{abs(r['rev_cc_pct'])} percent, adjusting for currency" in p["rev_sentence"], (p["quarter"], "the currency-adjusted growth")
+    a = p.get("fy_actual")
+    if a:
+        assert set(a) == FY_ACTUAL_KEYS and p["q"] == 4 and a["fy"] == p["fy"] and a["eps"] > 0, (p["quarter"], "full-year actuals")
+
+
+def shares_lit(x):
+    """repr(x), with a digit separator where its four decimals would read as a calendar year (0.2092 is written 0.209_2), so the
+    validator's year scan sees no false later year; the value is unchanged."""
+    t = repr(x)
+    return t[:-1] + "_" + t[-1] if re.fullmatch(r"0\.(19|20)\d\d", t) else t
+
+
+def num_lit(x, as_of):
+    """repr(x), with a digit separator where a number reads as a calendar year after AS_OF's (2095.0 is written 2_095.0), so the
+    validator's year scan sees no false later year; the value is unchanged."""
+    t = repr(x)
+    m = re.fullmatch(r"()((?:19|20)\d\d)(\.\d+)?", t) if isinstance(x, (int, float)) and not isinstance(x, bool) else None
+    return f"{m.group(1)}{m.group(2)[0]}_{m.group(2)[1:]}{m.group(3) or ''}" if m and m.group(2) > as_of[:4] else t
+
+
+def pct_txt(lo, hi):
+    return f"{lo:g}%" if lo == hi else f"{lo:g}-{hi:g}%"
+
+
+def build(as_of, facts, raw, spx, engine, out):
+    if as_of not in raw:
+        sys.exit(f"{as_of} is not a trading day")
+    chart = retro_tool.chart(SYMBOL)
+    off = chart["meta"]["gmtoffset"]
+    yahoo = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
+             for v in chart.get("events", {}).get("splits", {}).values()}
+    assert {d: round(x, 4) for d, x in yahoo.items()} == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones")
+    # a split record is in scope once public (the two records of the 1990s carry no date: they precede every filing the sheet reads)
+    splits = {s["effective"]: s for s in facts["splits"] if s.get("published", "") <= as_of}
+    encoded = set(splits) | {x["effective"] for x in facts.get("distributions", [])}
+    assert not facts.get("distributions"), "a distribution needs its encoding first"
+    unencoded = sorted(d for d in yahoo if d not in encoded)
+    if unencoded and as_of >= unencoded[0]:
+        sys.exit(f"{as_of}: Yahoo's factor of {unencoded[0]} needs its encoding first")
+    for d, s in splits.items():
+        assert round(yahoo[d], 4) == s["ratio"], (d, "a split's ratio differs from Yahoo's")
+    fx = retro_tool.split_factor(chart, as_of)
+    px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the price as traded on AS_OF
+    facts = copy.deepcopy(facts)
+    vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
+    if not vintages:
+        sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
+    last_split = max(d for d in splits if d <= as_of)
+    for v in vintages:                                 # the fiscal calendar the vintages state must match the rule
+        for y, end in v.get("fiscal_year_ends", {}).items():
+            assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
+        # every per-share fact is on the share basis of the last split: each was published after it
+        for y, sid in list(v["eps_sources"].items()) + list(v["shares_sources"].items()):
+            assert facts["sources"][sid]["published"] > last_split, (y, sid, "a per-share fact on a pre-split basis")
+    for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
+        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_EXTRA, (g["doc"], "a guide field with no encoding yet; decide one first")
+        if g["kind"] == "growth":
+            assert g["eps_guide"] == [round(g["base_eps"] * (1 + x / 100), 4) for x in g["growth_pct"]], (g["doc"], "growth conversion")
+    for g in [g for g in facts["bound_guides"] if g["published"] <= as_of]:
+        assert set(g) == BOUND_KEYS and "at least" in g["quote"].lower(), (g["doc"], "a bound with no encoding yet")
+    assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
+    assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
+    assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
+    public = [p for p in facts["prints"] if p["published"] <= as_of]
+    for p in public:                                   # a print public on AS_OF must match its raw (as published) figures
+        check_print(p)
+    h = copy.deepcopy(vintages[-1])                    # latest annual history public on AS_OF
+    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    # a Q4 print's full-year actuals extend the annual history from its release until the year's 10-K (the ACN rollover rule)
+    fy_ids = []
+    for p in public:
+        a = p.get("fy_actual")
+        if not a or a["fy"] in reported(h) or a["fy"] < max(reported(h)):
+            continue
+        y = str(a["fy"])
+        h["eps_normalized"][y] = h["eps_gaap"][y] = a["eps"]
+        h["revenue_usd_b"][y], h["diluted_shares_m"][y] = a["revenue_usd_b"], a["diluted_shares_m"]
+        h["eps_sources"][y] = h["revenue_sources"][y] = h["shares_sources"][y] = p["source"]
+        h["fiscal_year_ends"][y] = f"{y}-12-31"
+        h.update(fy_label=a["fy_label"], prev_fy_op_margin=a["margin"], prev_fy_op_margin_note=a["margin_note"],
+                 check_pretax_margin=a["margin"], check_pretax_note=a["margin_note"], tax_rate=a["tax_rate"], tax_note=a["tax_note"],
+                 prev_fy_sales_growth=a["sales_growth"], gross_margin=a["gross_margin"],
+                 normalization=f'{h["normalization"]}; FY{y[2:]} from {p["source"]} ({p["published"]}): {a["note"]}')
+        fy_ids.append(p["source"])
+        for d in ("eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m"):     # the ten fiscal years to the latest one
+            for k in [k for k in h[d] if int(k) <= a["fy"] - 10]:
+                del h[d][k]
+    # a filing after the vintage that revises earlier years' EPS and shares (the EITF 03-6-1 8-K of 2009-03-20), until a 10-K
+    rs_ids = []
+    for r in [r for r in facts["restatements"] if h["published"] < r["published"] <= as_of]:
+        for y, e in r["eps"].items():
+            if y in h["eps_normalized"]:
+                h["eps_normalized"][y] = e
+                h["eps_sources"][y] = r["source"]
+        for y, n in r["diluted_shares_m"].items():
+            if y in h["diluted_shares_m"]:
+                h["diluted_shares_m"][y] = n
+                h["shares_sources"][y] = r["source"]
+        h["normalization"] += (f"; " + ", ".join(f"FY{y[2:]} ${e:.2f}" for y, e in sorted(r["eps"].items()))
+                               + f" and their diluted shares as the 8-K of {r['published']} revises them for FSP EITF 03-6-1 "
+                               "(earlier years as published, a seam)")
+        rs_ids.append(r["source"])
+    first_fy = max(reported(h)) + 1
+    guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
+    prints = [p for p in public if guide_fy(p) >= first_fy]
+    for p in prints:                                   # a Q4 print in scope has its year in the history (its own or the 10-K's)
+        assert p["q"] != 4 or p["fy"] in reported(h), (as_of, p["quarter"], "a Q4 print ahead of its 10-K needs full-year actuals")
+    events = [e for e in facts["events"] if e["published"] <= as_of]
+    if events:
+        sys.exit(f"{as_of}: the IBM builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
+    if not prints:
+        sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is in the fact sheet for this date")
+    latest = prints[-1]
+    i = public.index(latest)
+    assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
+    prev_seg = (public[i - 1]["gs_pct"], public[i - 1]["quarter"])
+    eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
+    cur_fy = max(reported(h)) + 1
+    last_fy = max(eps_hist)
+    fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
+    nq = latest["q"]
+    next_q = f"Q{nq % 4 + 1} {latest['fy'] + (1 if nq == 4 else 0)}"
+
+    # ── current-FY EPS: the latest numeric range for the year (midpoint; a growth range converted on the last full year), else the
+    # last full year's EPS; the 'at least' bounds are shown only ──
+    egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    bgs = [g for g in facts["bound_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    guide_ids = []
+    if egs:
+        eg = egs[-1]
+        lo, hi = eg["eps_guide"]
+        eps_now = round((lo + hi) / 2, 3)
+        if eg["kind"] == "growth":
+            how = (f"the {eg['doc']}'s EPS growth of {pct_txt(*eg['growth_pct'])} on FY{eg['base_fy'] % 100:02d}'s ${money(eg['base_eps'])} "
+                   f"(the UPS eps_growth rule), ${lo:.2f}-{hi:.2f}, midpoint")
+        else:
+            how = f"the {eg['doc']}'s ${money(lo)}-{money(hi)}, midpoint"
+        eps_label = f"{fy_e}: GAAP EPS guide, {how} = ${money(eps_now)}"
+        guide_ids.append(eg["source"])
+    else:
+        eg, how = None, None
+        eps_now = eps_hist[last_fy]
+        eps_label = f"{fy_e}: no numeric EPS range for the year in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} stands (the rollover rule)"
+    if bgs:       # 'at least $X': a one-sided bound, shown only (the UNH, AXP, SYK and MMM reading)
+        bg = bgs[-1]
+        eps_label += (f"; the {bg['doc']}'s 'at least ${money(bg['bound'])}' is a one-sided bound, shown only"
+                      + (" (the last numeric range stands)" if eg and eg["published"] < bg["published"] else ""))
+        guide_ids.append(bg["source"])
+    fwd = [latest["sales_cc_pct"]] * 2
+    fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide, {latest['quarter']} revenue growth adjusting for currency",
+                                        f"{latest['quarter'][:2]} revenue @CC", latest["quarter"])
+    guide_text = (f"{fy_now}: no revenue or margin guide (BASE takes {latest['quarter']} revenue growth adjusting for currency, "
+                  f"{latest['sales_cc_pct']:+.0f}%: '{latest['rev_sentence']}'); "
+                  + (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" if eg else
+                     f"no numeric EPS range for the year (FY{last_fy % 100:02d}'s ${money(eps_now)} stands)")
+                  + (f"; shown only: '{bgs[-1]['quote']}' ({bgs[-1]['doc']}, a one-sided bound)" if bgs else ""))
+    margin_guided = False                          # no margin guide: no guided step
+    fy_margin_base = h["prev_fy_op_margin"]
+
+    # ── dividend: the latest quarterly rate ──
+    dv = [d for d in facts["dividends"] if d["published"] <= as_of]
+    assert dv, (as_of, "no dividend in scope")
+    dividend, dividend_note, dividend_src = dv[-1]["quarterly"] * 4, dv[-1]["note"], dv[-1]["source"]
+
+    # ── listing (display): NYSE: IBM ──
+    listing = [x for x in facts["listings"] if x["published"] <= as_of and x["effective"] <= as_of]
+    assert listing, (as_of, "no listing in scope")
+    exchange, listed = listing[-1]["exchange"], listing[-1]["symbol"]
+
+    # ── market statistics, prices truncated at AS_OF ──
+    days = sorted(d for d in px if d <= as_of)
+    close = px[as_of][2]
+    yr = [d for d in days if d > minus_years(as_of, 1)]
+    low52, high52 = min(px[d][1] for d in yr), max(px[d][0] for d in yr)
+    common = [d for d in yr if d in spx]
+    ra = [math.log(px[common[i]][2] / px[common[i - 1]][2]) for i in range(1, len(common))]
+    rm = [math.log(spx[common[i]][2] / spx[common[i - 1]][2]) for i in range(1, len(common))]
+    ma, mm = sum(ra) / len(ra), sum(rm) / len(rm)
+    vol = (sum((x - ma) ** 2 for x in ra) / len(ra)) ** 0.5 * 252 ** 0.5
+    beta = (sum((x - ma) * (y - mm) for x, y in zip(ra, rm)) / len(ra)) / (sum((y - mm) ** 2 for y in rm) / len(rm))
+    eps = {**eps_hist, cur_fy: eps_now}                                # + current-FY EPS, for the P/E series
+    fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
+    window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]
+    assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
+    years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
+    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    pe = {d: px[d][2] / eps[fy(d)] for d in window}
+    srt = sorted(pe.values())
+    qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
+    pctl = {"p5": qtl(.05), "p10": qtl(.10), "p25": qtl(.25), "median": qtl(.5), "p75": qtl(.75), "p90": qtl(.9), "max": round(srt[-1], 1)}
+    pe_now_pctl = round(sum(v <= close / eps_now for v in srt) / len(srt) * 100)
+    yearly = []
+    for y in sorted({d[:4] for d in window}):
+        dd = min((d for d in window if d.startswith(y)), key=lambda d: pe[d])
+        yearly.append((y, round(pe[dd], 1), dd))
+    ref = min(yr, key=lambda d: px[d][2])
+
+    # ── era-dependent text, from facts only: OFFSHORE is the one live theme on these dates, and its scope (Western consulting,
+    # systems integration and outsourcing) covers IBM's Global Services; the 10-K's own words decide whether the company acknowledges it ──
+    live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
+    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for IBM first", live)
+    off = h["offshore"]
+    why = h["why"]
+    if "competitors" in off:     # the FY2008 10-K names Indian service providers among GTS's and GBS's competitors (the ACN encoding)
+        watch = [{"theme": "OFFSHORE", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: IBM's own {h['fy_label'].replace('FY', 'FY20')} 10-K names Indian service providers among its "
+                             f"services competitors: '{off['competitors']}' IBM runs its own global delivery ('{off['own_delivery']}'). "
+                             "Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore "
+                             "substitution for IBM specifically.")}]
+        factors = [("Global Delivery Framework: IBM runs global delivery itself", 0.2, 0.1),
+                   ("Indian service providers moving to offer managed infrastructure services, targeting GTS's segments", -0.2, 0.1)]
+        sig_name, trigger = "Offshore: net effect on services", "Indian providers take infrastructure share faster than IBM's own delivery"
+        theme_summary = "offshore competition is live and company-acknowledged; no dated evidence ties the multiple to it"
+        stage = "company-acknowledged"
+    else:
+        watch = [{"theme": "OFFSHORE", "status": "live, in scope; not company-acknowledged; no market read",
+                  "reason": (f"Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers "
+                             f"IBM's Global Services; {off['absent']}. No dated evidence shows the market pricing offshore substitution "
+                             "for IBM.")}]
+        factors = []
+        sig_name, trigger = "Offshore: in scope, not acknowledged", "The 10-K names offshore competitors and pricing pressure"
+        theme_summary = "offshore delivery is live and in scope for IBM's services, but its 10-K names no offshore competitor; no dated evidence"
+        stage = "in scope"
+    key_tail = ("Services and software annuities carry most of the profit, hardware and\n"
+                "  transactional software the cycle; the bear needs both to give way.")
+    kind, pit_risk = h["kind"], 2
+    assert kind == "CYCLICAL", (as_of, kind)
+    cat3 = (f"(3) The {fy_now} outlook — GAAP EPS ${money(eps_now)} ({how}); no revenue or margin guide" if eg else
+            f"(3) The {fy_now} outlook — IBM guides EPS as 'at least' a figure, a one-sided bound: FY{last_fy % 100:02d}'s "
+            f"${money(eps_now)} stands; no revenue or margin guide")
+    cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
+
+    after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
+    tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
+    same_day = [p for p in prints if p["published"] == as_of]
+    if same_day:
+        rt = same_day[-1].get("release_time", "")
+        assert f"after the close: counts from {as_of}" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+        tag = f"(day after the {same_day[-1]['quarter']} release, public before the open)"
+
+    company = h["company"]
+    ids = (list(h["sources"]) + fy_ids + rs_ids + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
+           + [dividend_src, listing[-1]["source"]])
+    sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
+    sources.append({"id": "Y0", "published": as_of,
+                    "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
+                    "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
+                    "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
+                                f"distribution from {window[0]} (on today's share basis, after the 1999 two-for-one split, as every "
+                                "per-share fact is)"})
+    for s in sources:
+        assert s["published"] <= as_of, (as_of, s["id"])
+
+    latest_keys = ("quarter", "release", "sales_b", "sales_pct", "sales_cc_pct", "gm", "gm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior",
+                   "gs_pct", "sw_pct")
+    rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
+    shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
+    activity = f"Activity: {latest['sales_note']}; {latest['seg_note']}; {latest['margin_note']}; EPS {latest['eps_note']}"
+    fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
+    fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
+    franchise_q = (f"{latest['quarter'].split()[0]} Global Services revenue {latest['gs_pct']:+.1f}%, Software {latest['sw_pct']:+.1f}%, "
+                   f"gross margin {latest['gm']:.2f}% ({latest['gm_bp']:+.0f}bp)")
+    fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
+    LATEST = {k: latest.get(k) for k in latest_keys}
+    R = repr
+    head = f'''#!/usr/bin/env python3
+"""
+{listed} Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
+──────────────────────────────────────────────────────────────────────
+{company} ({exchange}: {listed})  ·  {h["business_line"]}
+Generated by retro/build_ibm.py from retro/facts/IBM.json: the constants below are the facts public on
+AS_OF; the engine underneath derives every scenario input from them by frozen rules. Do not edit by hand.
+
+Format: segment bridge → signal dashboard → bear anatomy → updated EPP →
+        conservative growth → volatility context → probability → robustness
+"""
+
+# ── RETROSPECTIVE FRAME ───────────────────────────────────────────────────────
+TICKER      = "{SYMBOL}"
+LISTED_SYMBOL = "{listed}"   # the listing on AS_OF
+COMPANY     = {R(company)}
+AS_OF       = "{as_of}"
+PRICE_DATE  = "{as_of}"
+METHODOLOGY = ("house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs "
+               "derived from dated facts by frozen rules (retro/README.md); IT services, software "
+               "and systems signals with IBM's rule-T thresholds")
+SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
+
+# Durability as judged on AS_OF from the dated facts above.
+PIT_PROFILE = {{
+    "kind": "{kind}",
+    "risk": {pit_risk},
+    "why": {R(why)},
+    "theme_watch": {R(watch)},
+    "evidence": [],
+}}
+
+# ── FACTS: market (prices truncated at AS_OF, as traded on each day) ──────────
+EXCHANGE        = {R(exchange)}   # display only; {listing[-1]["note"]}
+CURRENT_PRICE   = {close:.2f}   # USD, {exchange} close {as_of}, as traded
+REQUIRED_RETURN = 0.15
+HORIZON_YEARS   = 2
+PE_PCTL         = {R(pctl)}   # current-FY P/E over the window below
+PE_NOW_PCTL     = {pe_now_pctl}    # share of those daily P/Es at or below the AS_OF one
+WINDOW_LABEL    = {R(window_label)}   # P/E window: {window[0]} .. AS_OF
+YEARLY_MIN_PE   = {R(yearly)}   # (calendar year, lowest P/E, date)
+VOL_ANNUAL_PCT  = {vol:.3f}   # 1-yr realized, daily log returns
+VOL_BETA        = {beta:.2f}    # 1-yr beta vs S&P 500
+VOL_52W_LOW     = {low52:.2f}
+VOL_52W_HIGH    = {high52:.2f}
+REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
+REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
+
+# ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}) ──
+EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
+EPS_FIRST_EXCLUDED = ''
+REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # revenue, USD bn
+SHARES_HIST   = {"{" + ", ".join(f"{y}: {num_lit(round(v, 3), as_of)}" for y, v in shares.items()) + "}"}   # {h["shares_note"]}
+FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
+PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # {h["prev_fy_op_margin_note"]}
+CHECK_PRETAX_MARGIN = {h["check_pretax_margin"]}   # {h["check_pretax_note"]}
+TAX_RATE      = {shares_lit(h["tax_rate"])}   # {h["tax_note"]}
+CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
+VOL_DIVIDEND  = CONS_DIVIDEND
+MARGIN_SIGNAL_NAME = {R(h["margin_signal_name"])}
+KIND_TEXT     = {R(h["kind_text"])}
+
+# ── FACTS: latest print ({latest["source"]}, published {latest["published"]}) and {fy_now} outlook ──
+LATEST          = {"{" + ", ".join(f"{k!r}: {num_lit(v, as_of)}" for k, v in LATEST.items()) + "}"}
+PREV_SEG        = {R(prev_seg)}   # the previous print's Global Services revenue growth
+EPP_TODAY_EPS   = {eps_now}   # {eps_label}
+EPS_LABEL       = {R(eps_label)}
+FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide: the latest quarter's revenue growth adjusting for currency, as stated
+FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
+GUIDE_TEXT      = {R(guide_text)}
+MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
+FY_MARGIN_BASE  = {fy_margin_base}
+FY_REVENUE_B    = {fy_rev:.2f}
+FY_REVENUE_LABEL = {R(fy_rev_label)}
+SHARES_DIL_B    = {shares_lit(round(latest["diluted_shares_m"] / 1000, 4))}   # diluted shares, bn
+GROUPS          = {R([tuple(g) for g in h["groups"]])}
+GROUPS_BASIS    = {R(h["groups_basis"])}
+NEXT_PRINT      = {R(latest["next_print"])}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%; {franchise_q}")}
+BALANCE_TEXT    = {R(f"{h['fcf_label']} free cash flow {fcf_text}, dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
+ACTIVITY_TEXT   = {R(activity)}
+CAPITAL_RETURN  = {R(h["cash_return_text"])}
+THEME_FACTORS   = {R(factors)}
+THEME_SIGNAL_NAME    = {R(sig_name)}
+THEME_SIGNAL_TRIGGER = {R(trigger)}
+THEME_SUMMARY        = {R(theme_summary)}
+KEY_TRIGGER_TAIL     = {R(key_tail)}
+CATALYST_3      = {R(cat3)}
+CATALYST_4      = {R(cat4)}
+'''
+    os.makedirs(os.path.join(out, as_of), exist_ok=True)
+    with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
+        fh.write(head + engine)
+    return tag, latest["quarter"], stage
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("dates", nargs="*")
+    ap.add_argument("--weekly", nargs=2, metavar=("START", "END"))
+    ap.add_argument("--out", default=OUT, help="output folder (default staging/retrospective/IBM)")
+    a = ap.parse_args()
+    with open(FACTS, encoding="utf-8") as fh:
+        facts = json.load(fh)
+    with open(ENGINE, encoding="utf-8") as fh:
+        engine = fh.read()
+    raw, spx = load_series(SYMBOL), load_series("^GSPC")
+    dates = list(a.dates)
+    if a.weekly:
+        dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
+    for d in sorted(set(dates)):
+        tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out))
+        print(f"{d}  {tag:<38}  latest print {q:<8}  OFFSHORE: {stage}")
+
+
+if __name__ == "__main__":
+    main()

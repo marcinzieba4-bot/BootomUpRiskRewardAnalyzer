@@ -3300,6 +3300,30 @@
     "first_seen": "2025-10-29",
     "approx": true,
     "note": "the clinical trial endpoint data company Thermo Fisher agreed to acquire (TMO 2022-2026); earliest hit of EDGAR full-text search (10-K, 10-Q and 8-K under CIK 97745, 12 hits): the 8-K 0000097745-25-000156 filed 2025-10-29; read as a filing of this batch; no model of any ticker dated before it contains the word"
+   },
+   {
+    "term": "Kyndryl",
+    "first_seen": "2021-04-20",
+    "approx": true,
+    "note": "the managed infrastructure services company IBM separated in 2021 (IBM 2008-2009); earliest hit of EDGAR full-text search under CIK 51143 (178 hits): a filing of 2021-04-20; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Smarter Planet",
+    "first_seen": "2009-01-20",
+    "approx": true,
+    "note": "IBM's marketing initiative (IBM 2008-2009); earliest hit of EDGAR full-text search under CIK 51143 (88 hits): the Q4 2008 release's 8-K, accepted 2009-01-20 16:13 ET (after the close, so dated 2009-01-21); no model of any ticker contains it"
+   },
+   {
+    "term": "Watson Health",
+    "first_seen": "2015-04-21",
+    "approx": true,
+    "note": "the IBM business unit (IBM 2008-2009); earliest hit of EDGAR full-text search under CIK 51143 (57 hits): a filing of 2015-04-21; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Red Hat OpenShift",
+    "first_seen": "2019-08-02",
+    "approx": true,
+    "note": "the hybrid cloud platform of Red Hat, which IBM acquired in 2019 (IBM 2008-2009); earliest hit of EDGAR full-text search under CIK 51143 (52 hits): a filing of 2019-08-02; not read beyond the search result; no model of any ticker contains it"
    }
   ]
  }
