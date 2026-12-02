@@ -1681,7 +1681,7 @@ touching either directory.
   RICH 37 of 256 dates (CHEAP on all 110 to 2024-02-09); a five-year window moves 151 classes, the signals at BEAR 121, GAAP EPS
   throughout 94, no EPS guide 51; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
   "WMB 2022-2026").
-  IBM (International Business Machines Corporation, NYSE: IBM, CIK 51143), the fifty-seventh ticker, sits in `staging/retrospective/IBM` (2008-01-04 to 2009-12-31 so far),
+  IBM (International Business Machines Corporation, NYSE: IBM, CIK 51143), the fifty-seventh ticker, sits in `staging/retrospective/IBM` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-02): the WMB machinery (`build_ibm.py`,
   `ibm_engine.py.tmpl`, `retro/generators/ibm/`); Yahoo's 1999 two-for-one split falls inside the ten-year window, every per-share fact
   coming from a filing after it (one basis, asserted), and its 1046:1000 Kyndryl factor of 2021-11-04 follows every date and is undone
@@ -1698,6 +1698,20 @@ touching either directory.
   competitors with a factor pair netting to zero (the ACN encoding); dividends $0.40 to $0.55 a quarter; Kyndryl, Smarter Planet, Watson
   Health and Red Hat OpenShift join the anachronism list; any IBM profile in `data/business_profiles.json`, `scripts/quality_classify.py`
   and `reports/*.json` is a 2026 analysis, never an input; CHEAP and BUY on all 105 dates; a five-year window moves 30 classes, the
-  signals at BEAR 9, no guide reading any (retro/README.md, "IBM").
+  signals at BEAR 9, no guide reading any (retro/README.md, "IBM"). From 2010 (a full-data batch, `gen_ibm_1013.py` appending to
+  the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused, no Yahoo factor; the
+  FY2009-FY2012 10-Ks are four more vintages (the FY2009 10-K restates 2005-2008 for FSP EITF 03-6-1, shares from each statement, a
+  seam), GAAP every year (FY09 $10.01, FY10 $11.52, FY11 $13.06, FY12 $14.37; the reconciliations' items outside the segments under a
+  tenth of pre-tax income), the operating (non-GAAP) EPS from 2011 never used (it removes recurring amortization and retirement
+  costs); every expectation of 2010-2013 is 'at least' a figure (bounds, display only), so the one numeric figure, the 2010 roadmap's
+  $10 to $11 (the Q3 2009 release, 2009-10-16), is the FY2010 range (FY10E $10.50, no class either way) and FY2011-FY2013 rest on the
+  last full year's EPS; BASE the latest quarter's revenue growth adjusting for currency ('flat' is 0) plus the buyback; dividends
+  $0.65 to $0.95 a quarter from the Q1 10-Qs; DURABLE from the FY2009 10-K, which no longer calls a business cyclical (label only);
+  OFFSHORE company-acknowledged on every date (the 10-Ks' India-based service providers); CLOUD (live 2012-10-30) in scope and on the
+  watch list, not acknowledged on the FY2011 10-K (cloud only as IBM's offering), company-acknowledged from the FY2012 10-K ('new
+  delivery models may unfavorably impact demand for our other products or services', Amazon.com among the services competitors),
+  no factor (the ACN encoding); "Bluemix" joins the anachronism list; CHEAP 191, FAIR 9, RICH 9 of 209 dates; a five-year window
+  moves 197 classes, the signals at BEAR 151, the bounds as points 18; built in a new session without opening the 2008-2009 outcomes
+  or findings (retro/README.md, "IBM 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

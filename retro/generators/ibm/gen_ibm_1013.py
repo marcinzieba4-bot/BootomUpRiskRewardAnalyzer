@@ -213,9 +213,9 @@ def one_off_note(vfy):
         if fy <= vfy and int(y) >= vfy - 9 and (y not in best or best[y][0] < fy):
             best[y] = (fy, items, pti)
     return (f"no year of {vfy - 9}-{vfy} meets the AAPL FY2002 test or its mirror: the items each 10-K's segment reconciliation "
-            "shows outside the segments (unallocated corporate amounts and named items: the 1999 Global Network sale and actions; "
-            + ("from the FY2011 10-K the amortization of acquired intangible assets, acquisition-related charges and non-operating "
-               "retirement-related costs or income" if vfy >= 2011 else "no other named item") + "), net, are at most a sixth of the "
+            "shows outside the segments (unallocated corporate amounts"
+            + (", and from the FY2011 10-K the amortization of acquired intangible assets, acquisition-related charges and "
+               "non-operating retirement-related costs or income" if vfy >= 2011 else "") + "), net, are at most a sixth of the "
             "year's pre-tax income (" + "; ".join(f"{y} {usd(best[y][1])} of {usd(best[y][2])}" for y in sorted(best)) + ")")
 
 

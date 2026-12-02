@@ -44863,6 +44863,148 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/IBM/FINDINGS.md`: hypotheses, never inputs.
 
+### IBM 2010-2013
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for IBM, 2010-2013. same rules as before"); the code is
+the branch `claude/happy-thompson-r1il85` (2cea8122, "Merge IBM 2008-2009"), as the coordinating session named it; nothing else was
+merged in. Built in a new session without opening the 2008-2009 outcomes or findings (`staging/retrospective/IBM/FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); no IBM profile in `data/business_profiles.json`, `scripts/quality_classify.py` or
+`reports/*.json` was opened, and nothing of ADBE, INTC or AMD (set up beside it) was read. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py fetch 51143 <dir> --from 2009-01-01 --to 2013-12-31 --forms 8-K 10-K 10-K/A 8-K/A 10-Q
+python3 -I retro/generators/ibm/gen_ibm_1013.py --filings <dir> --facts-in <the 2008-2009 sheet>   # -> retro/facts/IBM.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ibm_1013.json                                    # 302/302
+python3 retro/build_ibm.py --weekly 2010-01-01 2013-12-31                                          # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/ibm/controls_ibm.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/ibm/sens_ibm_1013.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-02 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address), and `efts.sec.gov` answered the same client for the
+anachronism date.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Item
+2.02: the comparative financial results, the revenue sentence with its growth adjusting for currency, each release's full-year EPS
+expectation and, for Q4, the twelve-month columns); Exhibit 13 (the statement of earnings, the five-year comparison, the segment
+reconciliation, the segment revenue table, the statement of cash flows) and Items 1 and 1A (the competitors, the risk factors, the
+cloud words) of the FY2009-FY2012 10-Ks; the Subsequent Events notes of the Q1 10-Qs of 2010-2013 (the dividend rates); and, for
+the 2010 roadmap, the Q3 2009 release (already in the sheet). Every other 8-K of 2010-2013 was read by its items and the sentences
+that state an EPS, revenue, margin or dividend figure (the CFO remarks the day after each release, the investor briefings of
+2010-05-12, 2011-03-08, 2012-05-09 and 2013-02-28, the 8-K of 2010-08-31 recasting 2008-2009 operating (non-GAAP) EPS, the
+divestiture 8-Ks of 2012-04-18 and 2012-08-01, the UK pension 8-K of 2012-10-12, the 8-K of 2013-09-10, officers, bylaws and debt):
+none states a numeric EPS figure, revenue guide or margin guide for a year the models use beyond those encoded below. **Not read:**
+the 10-Qs beyond their Subsequent Events notes, the proxy statements, and the presentations and supplements the releases point to on
+the website (not filed). The source ids are `IB31`-`IB54`. Decided on 2026-12-02, before any 2010-2013 model was built or any
+outcome of the range computed:
+
+- **Every earlier fact unchanged:** the generator appends to the 2008-2009 sheet and asserts every earlier source, vintage, print,
+  guide, bound and dividend unchanged; the 105 models of 2008-2009 rebuild byte for byte from the extended sheet and builder.
+- **Release timing.** Every earnings 8-K of 2010-2013 was accepted after the close (16:07-17:29 ET), so each print counts from the
+  next trading day and the week's date is the trading day after that, as in 2008-2009 (a print counting from a Friday meets that
+  Friday's close: Q4 2011 on 2012-01-20 and Q1 2013 on 2013-04-19). The 10-Ks and 10-Qs were accepted during the session and keep
+  their day. Each Q4 release's full year extends the history from its release until the 10-K (`fy_actual`), and each equals the
+  10-K's figure (asserted).
+- **Four more vintages,** the FY2009-FY2012 10-Ks (2010-02-23, 2011-02-22, 2012-02-28, 2013-02-26), each year from the latest filing
+  that reports it, the ten fiscal years to the latest one, the years before the 10-K's five-year comparison from the latest earlier
+  vintage. The FY2009 10-K restates 2005-2008 for the participating securities guidance (FSP EITF 03-6-1): 2005 $4.90 and 2006 $6.05
+  (the FY2008 vintage's $4.91 and $6.06), 2007 $7.15 and 2008 $8.89 as the 8-K of 2009-03-20 already gave them; diluted shares come
+  from each statement of earnings (three years), so 2005-2006 keep the pre-revision counts, a seam. No discontinued operations in
+  2008-2012 (the FY2010 10-K's row, asserted), so the FY2011 and FY2012 10-Ks' 'Assuming dilution' EPS is from continuing operations;
+  each overlapping year equals the earlier 10-K's (asserted).
+- **EPS: GAAP diluted EPS, every year kept:** 2009 $10.01, 2010 $11.52, 2011 $13.06, 2012 $14.37. The one-off test reads the items
+  each 10-K's segment reconciliation shows outside the segments, net (unallocated corporate amounts, and from the FY2011 10-K the
+  amortization of acquired intangible assets, acquisition-related charges and non-operating retirement-related costs or income; the
+  elimination of internal transactions left out, as in 2008-2009): at most a tenth of pre-tax income in every year of 2000-2012
+  (2002's $(748)M of $7,524M), at most 4.2% in 2009-2012 (2012's $(916)M of $21,902M). From 2011 IBM states an operating (non-GAAP) EPS beside GAAP; it also removes the recurring amortization of acquired
+  intangibles and retirement-related costs, so it is never used (the AVGO, PFE, V and TMO rule).
+- **Current-FY EPS: the latest numeric EPS figure for the year, else the last full year's** (the 2008-2009 rule). Every expectation
+  of 2010-2013 is "at least" a figure: 2010 $11.00 to $11.40, 2011 $12.56 to $12.95, 2012 $14.16 to $14.40 then $14.29, 2013 $15.53
+  to $15.01 (the GAAP figures; the operating ones shown in the quote): one-sided bounds, display only (`bound_guides`). The one numeric
+  figure is the **2010 roadmap**, "$10 to $11 per share" for 2010, in the releases from the Q4 2008 one and last before 2010 in the Q3
+  2009 release ("we remain well ahead of pace for our 2010 roadmap of $10 to $11 per share", 2009-10-16): read as the FY2010 EPS range
+  (FY10E $10.50 on the 52 dates from the Q4 2009 print to the Q4 2010 print), the 'at least' bounds above it shown only (the last
+  numeric range stands, the ACN words rule, as for 2008); **the batch's guide call**, which moves no class (below). FY2011-FY2013 have
+  no numeric figure, so the last full year's EPS stands (FY11E $11.52, FY12E $13.06, FY13E $14.37); the two dates before the Q4 2009
+  print keep FY09E at FY08's $8.89 (the 2008-2009 rule).
+- **No revenue or margin guide,** so BASE is the latest quarter's revenue growth adjusting for currency as each release states it,
+  plus the buyback; a release's "flat" is 0 (the "flat is 0" rule; Q1 2010 and Q4 2012). The BASE term runs -5% (Q4 2009) to +7%
+  (Q4 2010) against reported growth of -5.4% to +12.4%.
+- **Dividends:** the quarterly rate from the first filing that states it, each Q1 10-Q's Subsequent Events note: $0.65 (2010-04-27),
+  $0.75 (2011-04-26), $0.85 (2012-04-24), $0.95 (2013-04-30).
+- **Signals and rule T unchanged** (the five signals of 2008-2009 and their 1997-2006 thresholds). One release's converted table
+  splits the pre-tax row's label over two lines (Q3 2012, "INCOME BEFORE" / "INCOME TAXES"), read as one row (asserted).
+- **Durability: DURABLE from the FY2009 10-K (label only; the HON and UPS rule).** No 10-K of FY2009-FY2012 calls a business
+  cyclical (searched, asserted): the FY2008 10-K's "less dependence on commoditizing and cyclical businesses" becomes "continues to
+  divest commoditizing businesses" (FY2009-FY2010), then "divest certain businesses" (FY2011-FY2012); each vintage's 'why' quotes
+  that sentence and its economic-environment risk factor. The risk stays 2.
+- **OFFSHORE stays company-acknowledged** on every date: each 10-K names "India-based service providers" among the services
+  competitors (by name in FY2009-FY2010: HCL, Infosys, Tata Consulting Services, Wipro, then Cognizant), and its own delivery
+  ("ITD operates a globally integrated delivery model", FY2009; "global delivery model" among its services advantages from FY2010).
+  The factor pair still nets to zero, its wording from the vintage (`own_factor`, `rival_factor`).
+- **CLOUD (live 2012-10-30) is in scope for IBM** (its registered scope, "public cloud displaces on-premise hardware, storage, legacy
+  databases and data-center outsourcing", covers IBM's servers, storage, software and outsourcing) and joins the watch list from its
+  live date. On the FY2011 10-K (2012-10-30 to 2013-02-22) it is "live, in scope; not company-acknowledged": that 10-K names cloud only
+  as IBM's own offering and growth initiative ("GTS competes in strategic outsourcing, business process outsourcing, cloud services,
+  ..."). From the FY2012 10-K (2013-02-26) it is "live, company-acknowledged; no market read": its growth risk factor names cloud
+  computing and adds "new delivery models may unfavorably impact demand for our other products or services", and its competitor
+  sentence names Amazon.com, Inc. among the services competitors. No dated evidence shows the market pricing cloud substitution for
+  IBM, so no date is re-filed. The theme signal and factors stay with OFFSHORE (the ACN encoding); the 'why' lists each live theme
+  with its scope from 2012-11-02. **The batch's theme call** (label only).
+- **Anachronism list:** Bluemix (2014-04-03, the earliest hit of EDGAR full-text search under CIK 51143, approximate) joins
+  `taxonomy_eras.json`; no model of any ticker contains it. SoftLayer first appears in the Q2 2013 release (2013-07-17), inside the
+  range, so it is not added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates**, with no warning. Its first run warned on 13 dates that a figure read as a later
+  calendar year (`SHARES_DIL_B = 1.2049`, the Q3 2011 print's diluted shares): the builder's digit-separator rule (`shares_lit`) now
+  covers a leading digit other than 0 (1.204_9, the value unchanged); text only, the 105 earlier models unchanged.
+- **A text fix before any outcome:** the first draft's one-off note named the 1999 Global Network items on vintages whose ten years
+  start after 1999; the note now names only the items of the years it covers (one comment line in 204 models), and the models were
+  validated again.
+- **Controls** (`controls_ibm.py`, in memory): each print's revenues +10% (a Q4 print's full-year EPS +0.01), each vintage's last-year
+  EPS and revenue, the roadmap range and each 'at least' bound +$0.10, and each dividend $0.99 a quarter: 43 controls (the Q3 2009
+  print and bound, read by the first two dates, included), none changes a model dated before its publication, and all 43 change dates
+  from their publication (the roadmap from the Q4 2009 print, when 2010 becomes the current year).
+- **Leak scan:** 0 hits in 86,534 (model, later token) pairs; positive control: the latest print's tokens in 209 of 209 models.
+  **Forward references:** 0 in 64 facts. **Self-text scan:** 21 tokens of 770, all benign: "An IT" (the kind text) and the Global
+  Services sums in millions (computed, not printed by the releases).
+- **Regression:** the 105 models of 2008-2009 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
+  firewall tool gains IBM plants, `taxonomy_eras.json` one term).
+
+Seen in the build (method behaviour, not tuned). The window holds ten years of IBM's own P/E, its median falling from 19.1x to 13.6x
+as 2000-2003's multiples leave it:
+- **CHEAP 191, FAIR 9, RICH 9 of 209 dates;** legacy tiers BUY 170, ACCUMULATE 27, WATCHLIST 12.
+- **FY10E $10.50** (the roadmap, 2010-01-21 to 2011-01-14, 52 dates): 11.6-14.3x, the 8th-41st percentile of a 15.8-19.1x median:
+  CHEAP on all.
+- **FY11E $11.52** (2011-01-20 to 2012-01-13, 52 dates): 13.5-16.9x against 15.0-15.8x: CHEAP 47, FAIR 5 (July and December 2011).
+- **FY12E $13.06** (2012-01-20 to 2013-01-18, 53 dates): 14.2-16.1x against 14.3x: CHEAP on all.
+- **FY13E $14.37** (2013-01-24 to 2013-12-31, 50 dates): 12.0-15.0x against 13.6-13.8x: CHEAP 37, FAIR 4, RICH 9 (2013-03-15 to
+  2013-07-12; RICH from 2013-05-03, with BASE at -3% after the Q1 2013 print).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s
+classifier; `sens_ibm_1013.py`; no outcome consulted):
+- **a five-year P/E window:** **197 classes** (CHEAP to RICH 151, CHEAP to FAIR 37, FAIR to RICH 9), 174 tiers: the largest call;
+- **every signal at its BEAR value:** 151 classes (CHEAP to RICH 140), no tier; **at its XBULL value:** 15 classes (all the FAIR and
+  RICH dates of 2011 and 2013 move toward CHEAP);
+- **the 'at least' bounds read as point guides:** 18 classes, 35 tiers (the same 2011 and 2013 dates, to CHEAP or FAIR);
+- **BASE on revenue growth as reported** instead of adjusting for currency: 12 classes, 4 tiers;
+- **the 2010 roadmap unused** (FY09's $10.01 for 2010): no class, 11 tiers; **no EPS guide at all:** no class, 11 tiers;
+- **the kind kept CYCLICAL:** no class, no tier.
+The classes rest on the ten-year window, which still holds 2000-2003's 20-50x multiples and falls with them (a five-year window,
+2005-2013, moves 197), and on the signals' rule-T bands; the guide readings move at most 18.
+
+Judgement calls that could carry hindsight:
+- the ten-year window (197 classes on a five-year one) and the frozen signals and their 1997-2006 bands (151 at BEAR);
+- the guide reading: the 2010 roadmap, an objective first set before the year, as the FY2010 range (no class either way), and the 'at
+  least' expectations as one-sided bounds (18 classes as points);
+- BASE on revenue growth adjusting for currency rather than as reported (12 classes);
+- CLOUD read as in scope for IBM from its live date and company-acknowledged from the FY2012 10-K on its growth risk factor and the
+  Amazon.com competitor, by a builder who knows what followed (label only; no factor);
+- DURABLE from the FY2009 10-K on the absence of the word cyclical (label only);
+- the one-off test read on the segment reconciliations' items outside the segments, net;
+- the parts of the filings listed as not read.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
