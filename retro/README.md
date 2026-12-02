@@ -45115,7 +45115,7 @@ Controls and checks (before any outcome):
   and revenue, each EPS range and growth range, each bound +$0.10 (a `$X+` bound's quote moving with it; a control fix), each
   restatement's EPS +0.01 and each dividend $0.99 a quarter: 44 controls (the Q3 2013 print and bound, read by the first dates, included),
   none changes a model dated before its publication, and all 44 change dates from their publication.
-- **Leak scan:** SEE_LEAK. **Forward references:** 0 in 67 facts. **Self-text scan:** 19 tokens of 833, all benign: "An IT" (the kind
+- **Leak scan:** 0 hits in 76,756 (model, later token) pairs; positive control: the latest print's tokens in 209 of 209 models. **Forward references:** 0 in 67 facts. **Self-text scan:** 19 tokens of 833, all benign: "An IT" (the kind
   text), "TV" (the out-of-scope wording) and the Global Services sums in millions (computed, not printed by the releases).
 - **Regression:** the 314 models of 2008-2013 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
   firewall tool gains IBM plants: a later vintage's theme words and cloud competitor name, a print's growth basis, a restatement's revenue
