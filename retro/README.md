@@ -44815,7 +44815,13 @@ Controls and checks (before any outcome):
   **Self-text scan:** 0 misses in 533 tokens.
 - **Regression:** the shared code is untouched (the firewall tool gains an INTC entry, `taxonomy_eras.json` eleven terms that no existing
   model contains).
-- **Firewall:** FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 17 cutoffs above (2008-01-10, every print, guide 8-K, vintage and dividend date of the range, and 2010-01-01: 1 to 105 dates each),
+  0 files changed and no planted text. The plants: a print with absurd revenue, margins, inventories, EPS and notes; a later guide for
+  every guided quarter in both numeric forms and in words; absurd full-year actuals for the year after the latest vintage and a later
+  Q4 print excluding its own year; a later vintage of the other kind excluding a year, with planted texts, figures and window start; a
+  later dividend and company name; and prices from the cutoff multiplied by 10. The controls are the positive check. A full rebuild
+  after the firewall runs is byte-identical.
 
 Seen in the build (method behaviour, not tuned). The window holds 1998-2009 days on Intel's own earnings, a median of 23.0-27.3x, with
 2001's days at 68x and more on its $0.19:
