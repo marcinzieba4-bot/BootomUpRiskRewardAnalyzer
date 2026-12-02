@@ -45372,7 +45372,11 @@ Controls and checks (before any outcome):
   **Forward references:** 0 in 72 facts. **Self-text scan:** 0 misses in 1,089 tokens (99 filings).
 - **Regression:** the 314 dates of 2008-2013 rebuild byte for byte; the shared code changed only by INTC's own firewall plants and nine
   anachronism terms that no model contains.
-- **Firewall:** FIREWALL.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 30 cutoffs above (every print, guide 8-K, vintage and dividend date of the range, the three themes' live dates, and 2018-01-01: 316
+  to 523 dates each), 0 files changed and no planted text, with the earlier plants (the 2010-2013 ones restored to INTC's block) and this
+  range's (a later fiscal-year guide for every year guided and the planted years, planted theme words). The controls are the positive
+  check. A full rebuild after the firewall runs is byte-identical.
 
 Seen in the build (method behaviour, not tuned). The window holds 2004-2017 days on Intel's own earnings, its median falling from 16.2x
 to 12.6x:
