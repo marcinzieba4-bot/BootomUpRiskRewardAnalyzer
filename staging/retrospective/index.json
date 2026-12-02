@@ -57520,7 +57520,20 @@
    "cons_return_2yr": 5.3,
    "path": "staging/retrospective/AMD/2018-01-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.5,
+    "tr_1y": 59.9,
+    "tr_2y": 309.1,
+    "tr_3y": 680.9,
+    "excess_6m": 29.7,
+    "excess_1y": 65.8,
+    "excess_2y": 287.3,
+    "excess_3y": 639.1,
+    "avg_m12_m24": 154.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -57539,7 +57552,20 @@
    "cons_return_2yr": 12.1,
    "path": "staging/retrospective/AMD/2018-01-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.8,
+    "tr_1y": 68.6,
+    "tr_2y": 300.7,
+    "tr_3y": 693.3,
+    "excess_6m": 36.4,
+    "excess_1y": 73.6,
+    "excess_2y": 279.7,
+    "excess_3y": 651.2,
+    "avg_m12_m24": 156.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -57558,7 +57584,20 @@
    "cons_return_2yr": 7.1,
    "path": "staging/retrospective/AMD/2018-01-19",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.7,
+    "tr_1y": 65.0,
+    "tr_2y": 304.5,
+    "tr_3y": 610.5,
+    "excess_6m": 32.0,
+    "excess_1y": 68.1,
+    "excess_2y": 282.3,
+    "excess_3y": 569.6,
+    "avg_m12_m24": 149.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -57577,7 +57616,20 @@
    "cons_return_2yr": 4.1,
    "path": "staging/retrospective/AMD/2018-01-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 41.7,
+    "tr_1y": 69.3,
+    "tr_2y": 288.8,
+    "tr_3y": 631.4,
+    "excess_6m": 42.0,
+    "excess_1y": 74.8,
+    "excess_2y": 270.3,
+    "excess_3y": 591.7,
+    "avg_m12_m24": 146.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57596,7 +57648,20 @@
    "cons_return_2yr": 67.8,
    "path": "staging/retrospective/AMD/2018-02-01",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.5,
+    "tr_1y": 85.0,
+    "tr_2y": 254.7,
+    "tr_3y": 561.6,
+    "excess_6m": 38.9,
+    "excess_1y": 87.3,
+    "excess_2y": 236.7,
+    "excess_3y": 522.1,
+    "avg_m12_m24": 144.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57615,7 +57680,20 @@
    "cons_return_2yr": 98.9,
    "path": "staging/retrospective/AMD/2018-02-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 68.9,
+    "tr_1y": 103.8,
+    "tr_2y": 339.7,
+    "tr_3y": 703.8,
+    "excess_6m": 59.0,
+    "excess_1y": 98.4,
+    "excess_2y": 308.6,
+    "excess_3y": 648.3,
+    "avg_m12_m24": 190.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57634,7 +57712,20 @@
    "cons_return_2yr": 91.1,
    "path": "staging/retrospective/AMD/2018-02-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 63.5,
+    "tr_1y": 100.3,
+    "tr_2y": 367.9,
+    "tr_3y": 673.8,
+    "excess_6m": 58.7,
+    "excess_1y": 96.9,
+    "excess_2y": 340.4,
+    "excess_3y": 624.1,
+    "avg_m12_m24": 183.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57653,7 +57744,20 @@
    "cons_return_2yr": 88.6,
    "path": "staging/retrospective/AMD/2018-02-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 84.7,
+    "tr_1y": 101.8,
+    "tr_2y": 341.4,
+    "tr_3y": 602.1,
+    "excess_6m": 79.8,
+    "excess_1y": 98.4,
+    "excess_2y": 316.1,
+    "excess_3y": 555.0,
+    "avg_m12_m24": 181.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57672,7 +57776,20 @@
    "cons_return_2yr": 92.8,
    "path": "staging/retrospective/AMD/2018-03-02",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 113.1,
+    "tr_1y": 100.5,
+    "tr_2y": 301.9,
+    "tr_3y": 612.4,
+    "excess_6m": 104.4,
+    "excess_1y": 94.4,
+    "excess_2y": 283.0,
+    "excess_3y": 562.6,
+    "avg_m12_m24": 192.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57691,7 +57808,20 @@
    "cons_return_2yr": 97.7,
    "path": "staging/retrospective/AMD/2018-03-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 134.0,
+    "tr_1y": 88.1,
+    "tr_2y": 269.8,
+    "tr_3y": 571.2,
+    "excess_6m": 130.0,
+    "excess_1y": 87.9,
+    "excess_2y": 267.6,
+    "excess_3y": 526.5,
+    "avg_m12_m24": 199.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57710,7 +57840,20 @@
    "cons_return_2yr": 102.4,
    "path": "staging/retrospective/AMD/2018-03-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 185.3,
+    "tr_1y": 103.1,
+    "tr_2y": 237.5,
+    "tr_3y": 621.4,
+    "excess_6m": 178.7,
+    "excess_1y": 98.5,
+    "excess_2y": 246.5,
+    "excess_3y": 571.5,
+    "avg_m12_m24": 208.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57729,7 +57872,20 @@
    "cons_return_2yr": 120.1,
    "path": "staging/retrospective/AMD/2018-03-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 191.8,
+    "tr_1y": 148.1,
+    "tr_2y": 291.7,
+    "tr_3y": 637.3,
+    "excess_6m": 177.7,
+    "excess_1y": 137.8,
+    "excess_2y": 301.0,
+    "excess_3y": 580.0,
+    "avg_m12_m24": 235.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57748,7 +57904,20 @@
    "cons_return_2yr": 132.8,
    "path": "staging/retrospective/AMD/2018-03-29",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 207.4,
+    "tr_1y": 153.9,
+    "tr_2y": 363.5,
+    "tr_3y": 667.6,
+    "excess_6m": 195.9,
+    "excess_1y": 144.6,
+    "excess_2y": 363.0,
+    "excess_3y": 610.9,
+    "avg_m12_m24": 258.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -57767,7 +57936,20 @@
    "cons_return_2yr": 140.7,
    "path": "staging/retrospective/AMD/2018-04-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 184.6,
+    "tr_1y": 201.6,
+    "tr_2y": 394.5,
+    "tr_3y": 747.5,
+    "excess_6m": 172.8,
+    "excess_1y": 188.4,
+    "excess_2y": 388.3,
+    "excess_3y": 684.7,
+    "avg_m12_m24": 279.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -57786,7 +57968,20 @@
    "cons_return_2yr": 132.0,
    "path": "staging/retrospective/AMD/2018-04-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 165.3,
+    "tr_1y": 180.5,
+    "tr_2y": 413.0,
+    "tr_3y": 707.6,
+    "excess_6m": 160.2,
+    "excess_1y": 169.1,
+    "excess_2y": 404.9,
+    "excess_3y": 645.6,
+    "avg_m12_m24": 270.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -57805,7 +58000,20 @@
    "cons_return_2yr": 130.6,
    "path": "staging/retrospective/AMD/2018-04-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 136.8,
+    "tr_1y": 177.1,
+    "tr_2y": 470.3,
+    "tr_3y": 693.5,
+    "excess_6m": 132.3,
+    "excess_1y": 166.3,
+    "excess_2y": 460.5,
+    "excess_3y": 632.7,
+    "avg_m12_m24": 273.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -57824,7 +58032,20 @@
    "cons_return_2yr": 64.7,
    "path": "staging/retrospective/AMD/2018-04-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 58.7,
+    "tr_1y": 150.9,
+    "tr_2y": 408.5,
+    "tr_3y": 667.0,
+    "excess_6m": 58.2,
+    "excess_1y": 138.9,
+    "excess_2y": 396.6,
+    "excess_3y": 604.1,
+    "avg_m12_m24": 241.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57843,7 +58064,20 @@
    "cons_return_2yr": 62.8,
    "path": "staging/retrospective/AMD/2018-05-04",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 79.3,
+    "tr_1y": 150.2,
+    "tr_2y": 366.0,
+    "tr_3y": 596.9,
+    "excess_6m": 76.2,
+    "excess_1y": 137.7,
+    "excess_2y": 355.2,
+    "excess_3y": 534.4,
+    "avg_m12_m24": 240.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57862,7 +58096,20 @@
    "cons_return_2yr": 54.3,
    "path": "staging/retrospective/AMD/2018-05-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 76.0,
+    "tr_1y": 134.0,
+    "tr_2y": 366.4,
+    "tr_3y": 542.9,
+    "excess_6m": 73.2,
+    "excess_1y": 126.5,
+    "excess_2y": 355.2,
+    "excess_3y": 485.0,
+    "avg_m12_m24": 225.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57881,7 +58128,20 @@
    "cons_return_2yr": 42.9,
    "path": "staging/retrospective/AMD/2018-05-18",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 58.9,
+    "tr_1y": 111.5,
+    "tr_2y": 319.9,
+    "tr_3y": 472.6,
+    "excess_6m": 57.1,
+    "excess_1y": 104.3,
+    "excess_2y": 307.1,
+    "excess_3y": 414.7,
+    "avg_m12_m24": 203.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57900,7 +58160,20 @@
    "cons_return_2yr": 38.3,
    "path": "staging/retrospective/AMD/2018-05-25",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 43.1,
+    "tr_1y": 95.3,
+    "tr_2y": 307.5,
+    "tr_3y": 475.0,
+    "excess_6m": 45.5,
+    "excess_1y": 89.4,
+    "excess_2y": 294.8,
+    "excess_3y": 415.3,
+    "avg_m12_m24": 194.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57919,7 +58192,20 @@
    "cons_return_2yr": 30.0,
    "path": "staging/retrospective/AMD/2018-06-01",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 47.9,
+    "tr_1y": 90.3,
+    "tr_2y": 272.4,
+    "tr_3y": 461.2,
+    "excess_6m": 46.2,
+    "excess_1y": 87.8,
+    "excess_2y": 256.7,
+    "excess_3y": 401.7,
+    "avg_m12_m24": 180.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57938,7 +58224,20 @@
    "cons_return_2yr": 22.8,
    "path": "staging/retrospective/AMD/2018-06-08",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.6,
+    "tr_1y": 112.5,
+    "tr_2y": 247.3,
+    "tr_3y": 430.4,
+    "excess_6m": 31.9,
+    "excess_1y": 107.2,
+    "excess_2y": 227.2,
+    "excess_3y": 372.7,
+    "avg_m12_m24": 167.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57957,7 +58256,20 @@
    "cons_return_2yr": 15.4,
    "path": "staging/retrospective/AMD/2018-06-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.8,
+    "tr_1y": 85.8,
+    "tr_2y": 234.6,
+    "tr_3y": 392.5,
+    "excess_6m": 27.3,
+    "excess_1y": 80.0,
+    "excess_2y": 220.3,
+    "excess_3y": 333.8,
+    "avg_m12_m24": 152.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57976,7 +58288,20 @@
    "cons_return_2yr": 20.7,
    "path": "staging/retrospective/AMD/2018-06-22",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.2,
+    "tr_1y": 84.2,
+    "tr_2y": 246.6,
+    "tr_3y": 429.0,
+    "excess_6m": 18.5,
+    "excess_1y": 75.2,
+    "excess_2y": 229.5,
+    "excess_3y": 368.9,
+    "avg_m12_m24": 164.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -57995,7 +58320,20 @@
    "cons_return_2yr": 28.2,
    "path": "staging/retrospective/AMD/2018-06-29",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.9,
+    "tr_1y": 102.6,
+    "tr_2y": 235.4,
+    "tr_3y": 497.2,
+    "excess_6m": 26.5,
+    "excess_1y": 92.6,
+    "excess_2y": 219.1,
+    "excess_3y": 433.4,
+    "avg_m12_m24": 181.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58014,7 +58352,20 @@
    "cons_return_2yr": 17.9,
    "path": "staging/retrospective/AMD/2018-07-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.1,
+    "tr_1y": 92.5,
+    "tr_2y": 226.4,
+    "tr_3y": 477.4,
+    "excess_6m": 23.5,
+    "excess_1y": 82.2,
+    "excess_2y": 207.2,
+    "excess_3y": 414.2,
+    "avg_m12_m24": 160.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58033,7 +58384,20 @@
    "cons_return_2yr": 19.0,
    "path": "staging/retrospective/AMD/2018-07-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.6,
+    "tr_1y": 104.1,
+    "tr_2y": 229.4,
+    "tr_3y": 454.8,
+    "excess_6m": 31.0,
+    "excess_1y": 94.6,
+    "excess_2y": 212.8,
+    "excess_3y": 393.0,
+    "avg_m12_m24": 164.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58052,7 +58416,20 @@
    "cons_return_2yr": 17.3,
    "path": "staging/retrospective/AMD/2018-07-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.9,
+    "tr_1y": 97.0,
+    "tr_2y": 248.2,
+    "tr_3y": 427.9,
+    "excess_6m": 29.6,
+    "excess_1y": 88.8,
+    "excess_2y": 228.3,
+    "excess_3y": 367.8,
+    "avg_m12_m24": 163.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58071,7 +58448,20 @@
    "cons_return_2yr": -42.6,
    "path": "staging/retrospective/AMD/2018-07-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.8,
+    "tr_1y": 79.6,
+    "tr_2y": 264.1,
+    "tr_3y": 380.6,
+    "excess_6m": 20.4,
+    "excess_1y": 70.4,
+    "excess_2y": 245.3,
+    "excess_3y": 318.7,
+    "avg_m12_m24": 132.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58090,7 +58480,20 @@
    "cons_return_2yr": -40.9,
    "path": "staging/retrospective/AMD/2018-08-03",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.6,
+    "tr_1y": 59.2,
+    "tr_2y": 320.1,
+    "tr_3y": 508.8,
+    "excess_6m": 36.4,
+    "excess_1y": 54.1,
+    "excess_2y": 300.2,
+    "excess_3y": 447.3,
+    "avg_m12_m24": 142.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58109,7 +58512,20 @@
    "cons_return_2yr": -42.5,
    "path": "staging/retrospective/AMD/2018-08-10",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.9,
+    "tr_1y": 79.4,
+    "tr_2y": 331.5,
+    "tr_3y": 458.7,
+    "excess_6m": 24.4,
+    "excess_1y": 74.5,
+    "excess_2y": 309.0,
+    "excess_3y": 396.4,
+    "avg_m12_m24": 141.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58128,7 +58544,20 @@
    "cons_return_2yr": -44.6,
    "path": "staging/retrospective/AMD/2018-08-17",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.8,
+    "tr_1y": 57.7,
+    "tr_2y": 316.9,
+    "tr_3y": 444.1,
+    "excess_6m": 21.5,
+    "excess_1y": 54.5,
+    "excess_2y": 294.4,
+    "excess_3y": 382.4,
+    "avg_m12_m24": 137.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58147,7 +58576,20 @@
    "cons_return_2yr": -54.3,
    "path": "staging/retrospective/AMD/2018-08-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.6,
+    "tr_1y": 23.2,
+    "tr_2y": 246.5,
+    "tr_3y": 348.9,
+    "excess_6m": 3.5,
+    "excess_1y": 22.2,
+    "excess_2y": 223.3,
+    "excess_3y": 287.3,
+    "avg_m12_m24": 100.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58166,7 +58608,20 @@
    "cons_return_2yr": -56.1,
    "path": "staging/retrospective/AMD/2018-08-31",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.5,
+    "tr_1y": 25.0,
+    "tr_2y": 239.9,
+    "tr_3y": 342.3,
+    "excess_6m": -3.5,
+    "excess_1y": 22.3,
+    "excess_2y": 215.3,
+    "excess_3y": 280.7,
+    "avg_m12_m24": 94.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58185,7 +58640,20 @@
    "cons_return_2yr": -59.7,
    "path": "staging/retrospective/AMD/2018-09-07",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.4,
+    "tr_1y": 11.6,
+    "tr_2y": 199.5,
+    "tr_3y": 298.6,
+    "excess_6m": -15.9,
+    "excess_1y": 6.1,
+    "excess_2y": 176.5,
+    "excess_3y": 235.9,
+    "avg_m12_m24": 82.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58204,7 +58672,20 @@
    "cons_return_2yr": -66.1,
    "path": "staging/retrospective/AMD/2018-09-14",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -30.3,
+    "tr_1y": -6.2,
+    "tr_2y": 138.1,
+    "tr_3y": 223.1,
+    "excess_6m": -27.9,
+    "excess_1y": -11.6,
+    "excess_2y": 117.9,
+    "excess_3y": 164.7,
+    "avg_m12_m24": 55.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58223,7 +58704,20 @@
    "cons_return_2yr": -64.2,
    "path": "staging/retrospective/AMD/2018-09-21",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.1,
+    "tr_1y": -3.1,
+    "tr_2y": 151.3,
+    "tr_3y": 231.5,
+    "excess_6m": -8.5,
+    "excess_1y": -7.2,
+    "excess_2y": 135.5,
+    "excess_3y": 177.2,
+    "avg_m12_m24": 67.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58242,7 +58736,20 @@
    "cons_return_2yr": -64.0,
    "path": "staging/retrospective/AMD/2018-09-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -18.9,
+    "tr_1y": -7.0,
+    "tr_2y": 157.3,
+    "tr_3y": 228.7,
+    "excess_6m": -16.3,
+    "excess_1y": -10.5,
+    "excess_2y": 138.5,
+    "excess_3y": 173.7,
+    "avg_m12_m24": 70.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58261,7 +58768,20 @@
    "cons_return_2yr": -59.2,
    "path": "staging/retrospective/AMD/2018-10-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.0,
+    "tr_1y": 6.1,
+    "tr_2y": 215.0,
+    "tr_3y": 272.2,
+    "excess_6m": 4.8,
+    "excess_1y": 1.9,
+    "excess_2y": 193.1,
+    "excess_3y": 215.9,
+    "avg_m12_m24": 96.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58280,7 +58800,20 @@
    "cons_return_2yr": -57.5,
    "path": "staging/retrospective/AMD/2018-10-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.7,
+    "tr_1y": 12.9,
+    "tr_2y": 220.0,
+    "tr_3y": 298.8,
+    "excess_6m": -0.4,
+    "excess_1y": 3.6,
+    "excess_2y": 188.2,
+    "excess_3y": 235.6,
+    "avg_m12_m24": 108.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58299,7 +58832,20 @@
    "cons_return_2yr": -52.5,
    "path": "staging/retrospective/AMD/2018-10-19",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.0,
+    "tr_1y": 30.9,
+    "tr_2y": 246.6,
+    "tr_3y": 391.7,
+    "excess_6m": 11.0,
+    "excess_1y": 21.0,
+    "excess_2y": 218.7,
+    "excess_3y": 322.5,
+    "avg_m12_m24": 136.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58318,7 +58864,20 @@
    "cons_return_2yr": -36.2,
    "path": "staging/retrospective/AMD/2018-10-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 58.1,
+    "tr_1y": 85.5,
+    "tr_2y": 366.4,
+    "tr_3y": 597.3,
+    "excess_6m": 46.6,
+    "excess_1y": 69.8,
+    "excess_2y": 334.3,
+    "excess_3y": 519.1,
+    "avg_m12_m24": 223.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58337,7 +58896,20 @@
    "cons_return_2yr": -44.2,
    "path": "staging/retrospective/AMD/2018-11-02",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.8,
+    "tr_1y": 72.5,
+    "tr_2y": 269.3,
+    "tr_3y": 530.9,
+    "excess_6m": 31.8,
+    "excess_1y": 57.9,
+    "excess_2y": 243.7,
+    "excess_3y": 454.8,
+    "avg_m12_m24": 185.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58356,7 +58928,20 @@
    "cons_return_2yr": -46.4,
    "path": "staging/retrospective/AMD/2018-11-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.4,
+    "tr_1y": 72.6,
+    "tr_2y": 295.2,
+    "tr_3y": 608.1,
+    "excess_6m": 25.2,
+    "excess_1y": 59.4,
+    "excess_2y": 263.6,
+    "excess_3y": 533.8,
+    "avg_m12_m24": 179.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58375,7 +58960,20 @@
    "cons_return_2yr": -45.0,
    "path": "staging/retrospective/AMD/2018-11-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.6,
+    "tr_1y": 86.6,
+    "tr_2y": 305.3,
+    "tr_3y": 637.9,
+    "excess_6m": 29.5,
+    "excess_1y": 70.7,
+    "excess_2y": 268.7,
+    "excess_3y": 560.3,
+    "avg_m12_m24": 188.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58394,7 +58992,20 @@
    "cons_return_2yr": -41.4,
    "path": "staging/retrospective/AMD/2018-11-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.0,
+    "tr_1y": 102.0,
+    "tr_2y": 340.2,
+    "tr_3y": 673.6,
+    "excess_6m": 27.8,
+    "excess_1y": 81.8,
+    "excess_2y": 300.2,
+    "excess_3y": 589.3,
+    "avg_m12_m24": 212.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58413,7 +59024,20 @@
    "cons_return_2yr": -46.5,
    "path": "staging/retrospective/AMD/2018-11-30",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.6,
+    "tr_1y": 83.8,
+    "tr_2y": 335.0,
+    "tr_3y": 643.5,
+    "excess_6m": 29.4,
+    "excess_1y": 67.8,
+    "excess_2y": 299.6,
+    "excess_3y": 572.1,
+    "avg_m12_m24": 187.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58432,7 +59056,20 @@
    "cons_return_2yr": -41.4,
    "path": "staging/retrospective/AMD/2018-12-07",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 66.5,
+    "tr_1y": 103.6,
+    "tr_2y": 383.4,
+    "tr_3y": 644.3,
+    "excess_6m": 56.4,
+    "excess_1y": 82.1,
+    "excess_2y": 339.1,
+    "excess_3y": 560.3,
+    "avg_m12_m24": 220.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58451,7 +59088,20 @@
    "cons_return_2yr": -42.7,
    "path": "staging/retrospective/AMD/2018-12-14",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 52.6,
+    "tr_1y": 106.8,
+    "tr_2y": 376.3,
+    "tr_3y": 581.4,
+    "excess_6m": 40.5,
+    "excess_1y": 82.9,
+    "excess_2y": 332.0,
+    "excess_3y": 497.1,
+    "avg_m12_m24": 218.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58470,7 +59120,20 @@
    "cons_return_2yr": -32.4,
    "path": "staging/retrospective/AMD/2018-12-21",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 71.9,
+    "tr_1y": 160.8,
+    "tr_2y": 450.7,
+    "tr_3y": 752.0,
+    "excess_6m": 48.6,
+    "excess_1y": 125.2,
+    "excess_2y": 393.2,
+    "excess_3y": 652.6,
+    "avg_m12_m24": 280.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58489,7 +59152,20 @@
    "cons_return_2yr": -35.8,
    "path": "staging/retrospective/AMD/2018-12-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 70.4,
+    "tr_1y": 159.1,
+    "tr_2y": 414.0,
+    "tr_3y": 759.4,
+    "excess_6m": 51.1,
+    "excess_1y": 126.6,
+    "excess_2y": 359.2,
+    "excess_3y": 660.1,
+    "avg_m12_m24": 265.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58508,7 +59184,20 @@
    "cons_return_2yr": -39.6,
    "path": "staging/retrospective/AMD/2019-01-04",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 64.2,
+    "tr_1y": 155.8,
+    "tr_2y": 385.8,
+    "tr_3y": 660.1,
+    "excess_6m": 44.7,
+    "excess_1y": 125.8,
+    "excess_2y": 335.2,
+    "excess_3y": 564.1,
+    "avg_m12_m24": 246.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58527,7 +59216,20 @@
    "cons_return_2yr": -43.2,
    "path": "staging/retrospective/AMD/2019-01-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 63.1,
+    "tr_1y": 137.6,
+    "tr_2y": 379.8,
+    "tr_3y": 577.4,
+    "excess_6m": 46.5,
+    "excess_1y": 109.7,
+    "excess_2y": 329.2,
+    "excess_3y": 489.4,
+    "avg_m12_m24": 229.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58546,7 +59248,20 @@
    "cons_return_2yr": -44.3,
    "path": "staging/retrospective/AMD/2019-01-18",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 58.9,
+    "tr_1y": 145.2,
+    "tr_2y": 324.7,
+    "tr_3y": 535.2,
+    "excess_6m": 45.7,
+    "excess_1y": 118.5,
+    "excess_2y": 279.5,
+    "excess_3y": 457.5,
+    "avg_m12_m24": 225.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58565,7 +59280,20 @@
    "cons_return_2yr": -47.1,
    "path": "staging/retrospective/AMD/2019-01-25",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 53.5,
+    "tr_1y": 129.6,
+    "tr_2y": 329.2,
+    "tr_3y": 406.7,
+    "excess_6m": 39.7,
+    "excess_1y": 103.8,
+    "excess_2y": 280.3,
+    "excess_3y": 336.9,
+    "avg_m12_m24": 211.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58584,7 +59312,20 @@
    "cons_return_2yr": -60.7,
    "path": "staging/retrospective/AMD/2019-01-31",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.8,
+    "tr_1y": 99.8,
+    "tr_2y": 250.8,
+    "tr_3y": 331.1,
+    "excess_6m": 26.4,
+    "excess_1y": 76.4,
+    "excess_2y": 209.6,
+    "excess_3y": 261.1,
+    "avg_m12_m24": 182.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58603,7 +59344,20 @@
    "cons_return_2yr": -57.0,
    "path": "staging/retrospective/AMD/2019-02-08",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 47.2,
+    "tr_1y": 115.7,
+    "tr_2y": 296.8,
+    "tr_3y": 456.3,
+    "excess_6m": 37.6,
+    "excess_1y": 90.8,
+    "excess_2y": 248.3,
+    "excess_3y": 383.3,
+    "avg_m12_m24": 202.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58622,7 +59376,20 @@
    "cons_return_2yr": -58.1,
    "path": "staging/retrospective/AMD/2019-02-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.3,
+    "tr_1y": 133.6,
+    "tr_2y": 296.0,
+    "tr_3y": 413.0,
+    "excess_6m": 21.7,
+    "excess_1y": 109.8,
+    "excess_2y": 250.4,
+    "excess_3y": 346.0,
+    "avg_m12_m24": 197.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58641,7 +59408,20 @@
    "cons_return_2yr": -59.3,
    "path": "staging/retrospective/AMD/2019-02-22",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.0,
+    "tr_1y": 118.7,
+    "tr_2y": 250.5,
+    "tr_3y": 374.8,
+    "excess_6m": 25.3,
+    "excess_1y": 97.2,
+    "excess_2y": 207.7,
+    "excess_3y": 314.8,
+    "avg_m12_m24": 191.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58660,7 +59440,20 @@
    "cons_return_2yr": -58.1,
    "path": "staging/retrospective/AMD/2019-03-01",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.8,
+    "tr_1y": 92.1,
+    "tr_2y": 264.8,
+    "tr_3y": 380.7,
+    "excess_6m": 27.6,
+    "excess_1y": 84.4,
+    "excess_2y": 221.9,
+    "excess_3y": 321.3,
+    "avg_m12_m24": 203.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58679,7 +59472,20 @@
    "cons_return_2yr": -53.5,
    "path": "staging/retrospective/AMD/2019-03-08",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.8,
+    "tr_1y": 120.8,
+    "tr_2y": 236.0,
+    "tr_3y": 379.5,
+    "excess_6m": 29.3,
+    "excess_1y": 110.3,
+    "excess_2y": 192.8,
+    "excess_3y": 321.6,
+    "avg_m12_m24": 229.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58698,7 +59504,20 @@
    "cons_return_2yr": -54.7,
    "path": "staging/retrospective/AMD/2019-03-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.8,
+    "tr_1y": 88.5,
+    "tr_2y": 254.2,
+    "tr_3y": 369.4,
+    "excess_6m": 24.2,
+    "excess_1y": 91.2,
+    "excess_2y": 209.7,
+    "excess_3y": 312.3,
+    "avg_m12_m24": 214.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58717,7 +59536,20 @@
    "cons_return_2yr": -58.7,
    "path": "staging/retrospective/AMD/2019-03-22",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.0,
+    "tr_1y": 50.2,
+    "tr_2y": 204.5,
+    "tr_3y": 335.3,
+    "excess_6m": 6.1,
+    "excess_1y": 66.2,
+    "excess_2y": 159.9,
+    "excess_3y": 268.1,
+    "avg_m12_m24": 180.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58736,7 +59568,20 @@
    "cons_return_2yr": -57.4,
    "path": "staging/retrospective/AMD/2019-03-29",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.5,
+    "tr_1y": 82.5,
+    "tr_2y": 202.3,
+    "tr_3y": 382.9,
+    "excess_6m": 7.0,
+    "excess_1y": 90.8,
+    "excess_2y": 158.1,
+    "excess_3y": 313.4,
+    "avg_m12_m24": 192.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58755,7 +59600,20 @@
    "cons_return_2yr": -62.5,
    "path": "staging/retrospective/AMD/2019-04-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.1,
+    "tr_1y": 47.0,
+    "tr_2y": 181.0,
+    "tr_3y": 268.6,
+    "excess_6m": -2.9,
+    "excess_1y": 58.9,
+    "excess_2y": 136.2,
+    "excess_3y": 206.4,
+    "avg_m12_m24": 159.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58774,7 +59632,20 @@
    "cons_return_2yr": -59.8,
    "path": "staging/retrospective/AMD/2019-04-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.8,
+    "tr_1y": 73.7,
+    "tr_2y": 182.2,
+    "tr_3y": 241.5,
+    "excess_6m": 3.7,
+    "excess_1y": 75.8,
+    "excess_2y": 136.4,
+    "excess_3y": 184.5,
+    "avg_m12_m24": 172.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58793,7 +59664,20 @@
    "cons_return_2yr": -59.5,
    "path": "staging/retrospective/AMD/2019-04-18",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.9,
+    "tr_1y": 104.5,
+    "tr_2y": 196.8,
+    "tr_3y": 239.2,
+    "excess_6m": 8.2,
+    "excess_1y": 103.6,
+    "excess_2y": 149.0,
+    "excess_3y": 182.3,
+    "avg_m12_m24": 175.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58812,7 +59696,20 @@
    "cons_return_2yr": -59.8,
    "path": "staging/retrospective/AMD/2019-04-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.3,
+    "tr_1y": 101.5,
+    "tr_2y": 206.3,
+    "tr_3y": 205.5,
+    "excess_6m": 13.6,
+    "excess_1y": 103.1,
+    "excess_2y": 160.1,
+    "excess_3y": 157.8,
+    "avg_m12_m24": 175.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58831,7 +59728,20 @@
    "cons_return_2yr": -60.4,
    "path": "staging/retrospective/AMD/2019-05-02",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.3,
+    "tr_1y": 76.3,
+    "tr_2y": 188.5,
+    "tr_3y": 217.6,
+    "excess_6m": 17.2,
+    "excess_1y": 77.2,
+    "excess_2y": 141.3,
+    "excess_3y": 169.3,
+    "avg_m12_m24": 173.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58850,7 +59760,20 @@
    "cons_return_2yr": -58.8,
    "path": "staging/retrospective/AMD/2019-05-10",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.8,
+    "tr_1y": 90.2,
+    "tr_2y": 171.8,
+    "tr_3y": 217.3,
+    "excess_6m": 21.6,
+    "excess_1y": 86.7,
+    "excess_2y": 122.8,
+    "excess_3y": 172.9,
+    "avg_m12_m24": 178.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58869,7 +59792,20 @@
    "cons_return_2yr": -58.1,
    "path": "staging/retrospective/AMD/2019-05-17",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.2,
+    "tr_1y": 97.1,
+    "tr_2y": 171.5,
+    "tr_3y": 272.6,
+    "excess_6m": 30.2,
+    "excess_1y": 94.9,
+    "excess_2y": 122.1,
+    "excess_3y": 223.8,
+    "avg_m12_m24": 185.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58888,7 +59824,20 @@
    "cons_return_2yr": -56.4,
    "path": "staging/retrospective/AMD/2019-05-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 48.1,
+    "tr_1y": 108.7,
+    "tr_2y": 192.9,
+    "tr_3y": 244.8,
+    "excess_6m": 37.1,
+    "excess_1y": 102.1,
+    "excess_2y": 140.6,
+    "excess_3y": 199.4,
+    "avg_m12_m24": 198.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58907,7 +59856,20 @@
    "cons_return_2yr": -58.0,
    "path": "staging/retrospective/AMD/2019-05-31",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 42.8,
+    "tr_1y": 96.3,
+    "tr_2y": 192.2,
+    "tr_3y": 273.1,
+    "excess_6m": 27.6,
+    "excess_1y": 83.6,
+    "excess_2y": 135.4,
+    "excess_3y": 216.0,
+    "avg_m12_m24": 189.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58926,7 +59888,20 @@
    "cons_return_2yr": -64.5,
    "path": "staging/retrospective/AMD/2019-06-07",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.3,
+    "tr_1y": 63.8,
+    "tr_2y": 151.0,
+    "tr_3y": 224.8,
+    "excess_6m": 11.8,
+    "excess_1y": 50.8,
+    "excess_2y": 100.3,
+    "excess_3y": 174.3,
+    "avg_m12_m24": 146.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58945,7 +59920,20 @@
    "cons_return_2yr": -62.1,
    "path": "staging/retrospective/AMD/2019-06-14",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.5,
+    "tr_1y": 76.2,
+    "tr_2y": 168.6,
+    "tr_3y": 186.5,
+    "excess_6m": 24.9,
+    "excess_1y": 69.0,
+    "excess_2y": 117.7,
+    "excess_3y": 151.3,
+    "avg_m12_m24": 164.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58964,7 +59952,20 @@
    "cons_return_2yr": -59.3,
    "path": "staging/retrospective/AMD/2019-06-21",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 51.7,
+    "tr_1y": 86.4,
+    "tr_2y": 183.8,
+    "tr_3y": 187.9,
+    "excess_6m": 41.6,
+    "excess_1y": 79.4,
+    "excess_2y": 136.8,
+    "excess_3y": 154.5,
+    "avg_m12_m24": 177.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -58983,7 +59984,20 @@
    "cons_return_2yr": -61.0,
    "path": "staging/retrospective/AMD/2019-06-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 52.1,
+    "tr_1y": 65.0,
+    "tr_2y": 186.7,
+    "tr_3y": 166.0,
+    "excess_6m": 40.9,
+    "excess_1y": 60.6,
+    "excess_2y": 137.0,
+    "excess_3y": 130.2,
+    "avg_m12_m24": 168.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59002,7 +60016,20 @@
    "cons_return_2yr": -62.4,
    "path": "staging/retrospective/AMD/2019-07-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 54.3,
+    "tr_1y": 66.2,
+    "tr_2y": 200.6,
+    "tr_3y": 138.7,
+    "excess_6m": 45.3,
+    "excess_1y": 59.6,
+    "excess_2y": 151.5,
+    "excess_3y": 105.0,
+    "avg_m12_m24": 160.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59021,7 +60048,20 @@
    "cons_return_2yr": -64.3,
    "path": "staging/retrospective/AMD/2019-07-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 45.0,
+    "tr_1y": 68.3,
+    "tr_2y": 173.4,
+    "tr_3y": 129.9,
+    "excess_6m": 35.7,
+    "excess_1y": 60.7,
+    "excess_2y": 124.3,
+    "excess_3y": 97.5,
+    "avg_m12_m24": 149.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59040,7 +60080,20 @@
    "cons_return_2yr": -63.6,
    "path": "staging/retrospective/AMD/2019-07-19",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 56.7,
+    "tr_1y": 69.3,
+    "tr_2y": 166.3,
+    "tr_3y": 164.2,
+    "excess_6m": 44.0,
+    "excess_1y": 59.1,
+    "excess_2y": 119.5,
+    "excess_3y": 126.3,
+    "avg_m12_m24": 156.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59059,7 +60112,20 @@
    "cons_return_2yr": -65.2,
    "path": "staging/retrospective/AMD/2019-07-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 48.0,
+    "tr_1y": 104.0,
+    "tr_2y": 169.9,
+    "tr_3y": 150.6,
+    "excess_6m": 38.2,
+    "excess_1y": 95.9,
+    "excess_2y": 120.1,
+    "excess_3y": 115.4,
+    "avg_m12_m24": 147.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59078,7 +60144,20 @@
    "cons_return_2yr": -58.7,
    "path": "staging/retrospective/AMD/2019-08-01",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 57.4,
+    "tr_1y": 159.3,
+    "tr_2y": 255.6,
+    "tr_3y": 224.1,
+    "excess_6m": 47.3,
+    "excess_1y": 146.6,
+    "excess_2y": 203.1,
+    "excess_3y": 178.9,
+    "avg_m12_m24": 183.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59097,7 +60176,20 @@
    "cons_return_2yr": -63.0,
    "path": "staging/retrospective/AMD/2019-08-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 45.5,
+    "tr_1y": 148.2,
+    "tr_2y": 214.7,
+    "tr_3y": 179.4,
+    "excess_6m": 30.5,
+    "excess_1y": 131.5,
+    "excess_2y": 159.2,
+    "excess_3y": 132.4,
+    "avg_m12_m24": 149.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59116,7 +60208,20 @@
    "cons_return_2yr": -59.4,
    "path": "staging/retrospective/AMD/2019-08-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 77.4,
+    "tr_1y": 160.7,
+    "tr_2y": 244.7,
+    "tr_3y": 221.4,
+    "excess_6m": 59.5,
+    "excess_1y": 142.1,
+    "excess_2y": 186.1,
+    "excess_3y": 166.6,
+    "avg_m12_m24": 175.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59135,7 +60240,20 @@
    "cons_return_2yr": -57.2,
    "path": "staging/retrospective/AMD/2019-08-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 80.4,
+    "tr_1y": 183.7,
+    "tr_2y": 268.2,
+    "tr_3y": 213.1,
+    "excess_6m": 62.3,
+    "excess_1y": 162.5,
+    "excess_2y": 207.2,
+    "excess_3y": 162.3,
+    "avg_m12_m24": 191.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59154,7 +60272,20 @@
    "cons_return_2yr": -59.8,
    "path": "staging/retrospective/AMD/2019-08-30",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 44.6,
+    "tr_1y": 172.0,
+    "tr_2y": 254.0,
+    "tr_3y": 176.4,
+    "excess_6m": 42.3,
+    "excess_1y": 150.2,
+    "excess_2y": 195.5,
+    "excess_3y": 134.4,
+    "avg_m12_m24": 175.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59173,7 +60304,20 @@
    "cons_return_2yr": -57.5,
    "path": "staging/retrospective/AMD/2019-09-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 59.0,
+    "tr_1y": 168.4,
+    "tr_2y": 259.7,
+    "tr_3y": 157.6,
+    "excess_6m": 58.2,
+    "excess_1y": 151.5,
+    "excess_2y": 203.9,
+    "excess_3y": 120.7,
+    "avg_m12_m24": 184.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59192,7 +60336,20 @@
    "cons_return_2yr": -57.7,
    "path": "staging/retrospective/AMD/2019-09-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 43.0,
+    "tr_1y": 148.7,
+    "tr_2y": 241.5,
+    "tr_3y": 151.0,
+    "excess_6m": 52.6,
+    "excess_1y": 135.9,
+    "excess_2y": 189.4,
+    "excess_3y": 114.7,
+    "avg_m12_m24": 185.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59211,7 +60368,20 @@
    "cons_return_2yr": -55.7,
    "path": "staging/retrospective/AMD/2019-09-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.8,
+    "tr_1y": 149.4,
+    "tr_2y": 237.9,
+    "tr_3y": 150.4,
+    "excess_6m": 54.1,
+    "excess_1y": 136.6,
+    "excess_2y": 188.6,
+    "excess_3y": 115.8,
+    "avg_m12_m24": 193.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59230,7 +60400,20 @@
    "cons_return_2yr": -53.6,
    "path": "staging/retrospective/AMD/2019-09-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 62.2,
+    "tr_1y": 171.8,
+    "tr_2y": 276.6,
+    "tr_3y": 133.9,
+    "excess_6m": 75.4,
+    "excess_1y": 158.6,
+    "excess_2y": 222.9,
+    "excess_3y": 104.9,
+    "avg_m12_m24": 208.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59249,7 +60432,20 @@
    "cons_return_2yr": -54.1,
    "path": "staging/retrospective/AMD/2019-10-04",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 46.8,
+    "tr_1y": 182.0,
+    "tr_2y": 245.9,
+    "tr_3y": 134.1,
+    "excess_6m": 61.5,
+    "excess_1y": 166.6,
+    "excess_2y": 196.4,
+    "excess_3y": 99.7,
+    "avg_m12_m24": 207.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59268,7 +60464,20 @@
    "cons_return_2yr": -55.2,
    "path": "staging/retrospective/AMD/2019-10-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 62.6,
+    "tr_1y": 179.3,
+    "tr_2y": 251.9,
+    "tr_3y": 93.7,
+    "excess_6m": 67.7,
+    "excess_1y": 160.3,
+    "excess_2y": 201.3,
+    "excess_3y": 67.1,
+    "avg_m12_m24": 200.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59287,7 +60496,20 @@
    "cons_return_2yr": -55.9,
    "path": "staging/retrospective/AMD/2019-10-18",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 82.8,
+    "tr_1y": 168.6,
+    "tr_2y": 275.9,
+    "tr_3y": 87.0,
+    "excess_6m": 85.6,
+    "excess_1y": 150.1,
+    "excess_2y": 222.1,
+    "excess_3y": 56.6,
+    "avg_m12_m24": 190.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59306,7 +60528,20 @@
    "cons_return_2yr": -57.2,
    "path": "staging/retrospective/AMD/2019-10-25",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 71.8,
+    "tr_1y": 150.6,
+    "tr_2y": 274.1,
+    "tr_3y": 87.9,
+    "excess_6m": 76.9,
+    "excess_1y": 134.0,
+    "excess_2y": 219.3,
+    "excess_3y": 54.5,
+    "avg_m12_m24": 177.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59325,7 +60560,20 @@
    "cons_return_2yr": -21.1,
    "path": "staging/retrospective/AMD/2019-10-31",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 54.4,
+    "tr_1y": 121.9,
+    "tr_2y": 254.3,
+    "tr_3y": 82.8,
+    "excess_6m": 57.7,
+    "excess_1y": 112.4,
+    "excess_2y": 199.2,
+    "excess_3y": 48.7,
+    "avg_m12_m24": 169.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59344,7 +60592,20 @@
    "cons_return_2yr": -19.2,
    "path": "staging/retrospective/AMD/2019-11-08",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 46.6,
+    "tr_1y": 136.6,
+    "tr_2y": 313.8,
+    "tr_3y": 75.9,
+    "excess_6m": 50.9,
+    "excess_1y": 121.5,
+    "excess_2y": 258.3,
+    "excess_3y": 46.6,
+    "avg_m12_m24": 155.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59363,7 +60624,20 @@
    "cons_return_2yr": -24.0,
    "path": "staging/retrospective/AMD/2019-11-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.6,
+    "tr_1y": 111.2,
+    "tr_2y": 279.9,
+    "tr_3y": 98.1,
+    "excess_6m": 47.8,
+    "excess_1y": 94.5,
+    "excess_2y": 226.3,
+    "excess_3y": 64.6,
+    "avg_m12_m24": 143.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59382,7 +60656,20 @@
    "cons_return_2yr": -25.1,
    "path": "staging/retrospective/AMD/2019-11-22",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.9,
+    "tr_1y": 116.2,
+    "tr_2y": 289.6,
+    "tr_3y": 92.2,
+    "excess_6m": 45.0,
+    "excess_1y": 100.1,
+    "excess_2y": 235.6,
+    "excess_3y": 58.0,
+    "avg_m12_m24": 143.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59401,7 +60688,20 @@
    "cons_return_2yr": -23.5,
    "path": "staging/retrospective/AMD/2019-11-29",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.4,
+    "tr_1y": 122.7,
+    "tr_2y": 313.6,
+    "tr_3y": 87.5,
+    "excess_6m": 39.7,
+    "excess_1y": 105.2,
+    "excess_2y": 262.1,
+    "excess_3y": 56.1,
+    "avg_m12_m24": 146.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59420,7 +60720,20 @@
    "cons_return_2yr": -24.4,
    "path": "staging/retrospective/AMD/2019-12-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.0,
+    "tr_1y": 137.3,
+    "tr_2y": 250.9,
+    "tr_3y": 77.3,
+    "excess_6m": 31.6,
+    "excess_1y": 118.0,
+    "excess_2y": 201.6,
+    "excess_3y": 46.7,
+    "avg_m12_m24": 146.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59439,7 +60752,20 @@
    "cons_return_2yr": -25.7,
    "path": "staging/retrospective/AMD/2019-12-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.0,
+    "tr_1y": 122.7,
+    "tr_2y": 225.2,
+    "tr_3y": 74.1,
+    "excess_6m": 33.2,
+    "excess_1y": 105.5,
+    "excess_2y": 174.5,
+    "excess_3y": 41.9,
+    "avg_m12_m24": 139.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59458,7 +60784,20 @@
    "cons_return_2yr": -29.3,
    "path": "staging/retrospective/AMD/2019-12-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.8,
+    "tr_1y": 117.3,
+    "tr_2y": 207.6,
+    "tr_3y": 47.3,
+    "excess_6m": 25.7,
+    "excess_1y": 100.4,
+    "excess_2y": 162.2,
+    "excess_3y": 23.2,
+    "avg_m12_m24": 125.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59477,7 +60816,20 @@
    "cons_return_2yr": -32.4,
    "path": "staging/retrospective/AMD/2019-12-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.5,
+    "tr_1y": 98.8,
+    "tr_2y": 234.3,
+    "tr_3y": 37.0,
+    "excess_6m": 14.7,
+    "excess_1y": 82.8,
+    "excess_2y": 182.9,
+    "excess_3y": 13.4,
+    "avg_m12_m24": 117.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59496,7 +60848,20 @@
    "cons_return_2yr": -34.4,
    "path": "staging/retrospective/AMD/2020-01-03",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.7,
+    "tr_1y": 88.7,
+    "tr_2y": 209.1,
+    "tr_3y": 31.7,
+    "excess_6m": 10.0,
+    "excess_1y": 71.0,
+    "excess_2y": 157.4,
+    "excess_3y": 8.1,
+    "avg_m12_m24": 108.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59515,7 +60880,20 @@
    "cons_return_2yr": -33.9,
    "path": "staging/retrospective/AMD/2020-01-10",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.0,
+    "tr_1y": 96.3,
+    "tr_2y": 174.0,
+    "tr_3y": 41.3,
+    "excess_6m": 17.6,
+    "excess_1y": 77.5,
+    "excess_2y": 127.6,
+    "excess_3y": 15.9,
+    "avg_m12_m24": 112.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59534,7 +60912,20 @@
    "cons_return_2yr": -36.2,
    "path": "staging/retrospective/AMD/2020-01-17",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.1,
+    "tr_1y": 73.2,
+    "tr_2y": 168.8,
+    "tr_3y": 40.6,
+    "excess_6m": 10.3,
+    "excess_1y": 58.3,
+    "excess_2y": 125.3,
+    "excess_3y": 15.4,
+    "avg_m12_m24": 102.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59553,7 +60944,20 @@
    "cons_return_2yr": -35.5,
    "path": "staging/retrospective/AMD/2020-01-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.8,
+    "tr_1y": 84.3,
+    "tr_2y": 131.4,
+    "tr_3y": 48.4,
+    "excess_6m": 39.4,
+    "excess_1y": 66.1,
+    "excess_2y": 94.2,
+    "excess_3y": 21.2,
+    "avg_m12_m24": 105.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59572,7 +60976,20 @@
    "cons_return_2yr": -42.9,
    "path": "staging/retrospective/AMD/2020-01-30",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 60.3,
+    "tr_1y": 75.6,
+    "tr_2y": 115.7,
+    "tr_3y": 48.5,
+    "excess_6m": 60.6,
+    "excess_1y": 60.9,
+    "excess_2y": 77.4,
+    "excess_3y": 20.9,
+    "avg_m12_m24": 112.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59591,7 +61008,20 @@
    "cons_return_2yr": -44.0,
    "path": "staging/retrospective/AMD/2020-02-07",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 70.6,
+    "tr_1y": 76.8,
+    "tr_2y": 148.7,
+    "tr_3y": 72.8,
+    "excess_6m": 69.1,
+    "excess_1y": 58.3,
+    "excess_2y": 110.6,
+    "excess_3y": 42.4,
+    "avg_m12_m24": 110.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59610,7 +61040,20 @@
    "cons_return_2yr": -48.7,
    "path": "staging/retrospective/AMD/2020-02-14",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 47.0,
+    "tr_1y": 69.5,
+    "tr_2y": 106.6,
+    "tr_3y": 55.4,
+    "excess_6m": 46.4,
+    "excess_1y": 51.5,
+    "excess_2y": 73.2,
+    "excess_3y": 27.9,
+    "avg_m12_m24": 90.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59629,7 +61072,20 @@
    "cons_return_2yr": -46.7,
    "path": "staging/retrospective/AMD/2020-02-21",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 57.3,
+    "tr_1y": 68.1,
+    "tr_2y": 113.6,
+    "tr_3y": 44.1,
+    "excess_6m": 54.7,
+    "excess_1y": 49.5,
+    "excess_2y": 80.0,
+    "excess_3y": 19.1,
+    "avg_m12_m24": 98.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59648,7 +61104,20 @@
    "cons_return_2yr": -37.6,
    "path": "staging/retrospective/AMD/2020-02-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 88.1,
+    "tr_1y": 85.8,
+    "tr_2y": 171.2,
+    "tr_3y": 72.8,
+    "excess_6m": 68.8,
+    "excess_1y": 55.5,
+    "excess_2y": 120.0,
+    "excess_3y": 33.0,
+    "avg_m12_m24": 133.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59667,7 +61136,20 @@
    "cons_return_2yr": -40.5,
    "path": "staging/retrospective/AMD/2020-03-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 68.8,
+    "tr_1y": 61.6,
+    "tr_2y": 123.1,
+    "tr_3y": 67.0,
+    "excess_6m": 52.7,
+    "excess_1y": 30.7,
+    "excess_2y": 74.0,
+    "excess_3y": 25.1,
+    "avg_m12_m24": 119.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59686,7 +61168,20 @@
    "cons_return_2yr": -31.6,
    "path": "staging/retrospective/AMD/2020-03-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 73.9,
+    "tr_1y": 84.6,
+    "tr_2y": 137.6,
+    "tr_3y": 86.8,
+    "excess_6m": 48.8,
+    "excess_1y": 36.2,
+    "excess_2y": 77.4,
+    "excess_3y": 37.1,
+    "avg_m12_m24": 144.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59705,7 +61200,20 @@
    "cons_return_2yr": -22.8,
    "path": "staging/retrospective/AMD/2020-03-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 89.2,
+    "tr_1y": 99.6,
+    "tr_2y": 186.4,
+    "tr_3y": 144.4,
+    "excess_6m": 43.5,
+    "excess_1y": 26.9,
+    "excess_2y": 87.2,
+    "excess_3y": 64.5,
+    "avg_m12_m24": 172.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59724,7 +61232,20 @@
    "cons_return_2yr": -34.4,
    "path": "staging/retrospective/AMD/2020-03-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 67.6,
+    "tr_1y": 66.2,
+    "tr_2y": 156.9,
+    "tr_3y": 107.4,
+    "excess_6m": 36.8,
+    "excess_1y": 7.7,
+    "excess_2y": 73.8,
+    "excess_3y": 43.9,
+    "avg_m12_m24": 133.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59743,7 +61264,20 @@
    "cons_return_2yr": -26.9,
    "path": "staging/retrospective/AMD/2020-04-03",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 92.1,
+    "tr_1y": 90.4,
+    "tr_2y": 154.0,
+    "tr_3y": 126.7,
+    "excess_6m": 56.5,
+    "excess_1y": 26.7,
+    "excess_2y": 67.0,
+    "excess_3y": 54.0,
+    "avg_m12_m24": 156.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59762,7 +61296,20 @@
    "cons_return_2yr": -35.7,
    "path": "staging/retrospective/AMD/2020-04-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 71.8,
+    "tr_1y": 71.1,
+    "tr_2y": 108.8,
+    "tr_3y": 91.1,
+    "excess_6m": 46.1,
+    "excess_1y": 21.2,
+    "excess_2y": 43.8,
+    "excess_3y": 37.6,
+    "avg_m12_m24": 127.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59781,7 +61328,20 @@
    "cons_return_2yr": -44.1,
    "path": "staging/retrospective/AMD/2020-04-17",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 46.9,
+    "tr_1y": 45.1,
+    "tr_2y": 64.4,
+    "tr_3y": 58.8,
+    "excess_6m": 24.8,
+    "excess_1y": -2.4,
+    "excess_2y": 7.7,
+    "excess_3y": 8.2,
+    "avg_m12_m24": 94.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59800,7 +61360,20 @@
    "cons_return_2yr": -42.7,
    "path": "staging/retrospective/AMD/2020-04-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 45.9,
+    "tr_1y": 47.3,
+    "tr_2y": 56.9,
+    "tr_3y": 55.9,
+    "excess_6m": 22.7,
+    "excess_1y": -1.9,
+    "excess_2y": 2.3,
+    "excess_3y": 3.8,
+    "avg_m12_m24": 96.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59819,7 +61392,20 @@
    "cons_return_2yr": -55.9,
    "path": "staging/retrospective/AMD/2020-04-30",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 43.7,
+    "tr_1y": 55.8,
+    "tr_2y": 63.2,
+    "tr_3y": 70.6,
+    "excess_6m": 30.4,
+    "excess_1y": 10.2,
+    "excess_2y": 17.5,
+    "excess_3y": 21.3,
+    "avg_m12_m24": 110.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59838,7 +61424,20 @@
    "cons_return_2yr": -55.8,
    "path": "staging/retrospective/AMD/2020-05-08",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 61.5,
+    "tr_1y": 48.2,
+    "tr_2y": 79.2,
+    "tr_3y": 78.7,
+    "excess_6m": 40.8,
+    "excess_1y": 1.9,
+    "excess_2y": 34.7,
+    "excess_3y": 31.4,
+    "avg_m12_m24": 108.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59857,7 +61456,20 @@
    "cons_return_2yr": -56.7,
    "path": "staging/retrospective/AMD/2020-05-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 50.2,
+    "tr_1y": 37.6,
+    "tr_2y": 75.5,
+    "tr_3y": 79.7,
+    "excess_6m": 24.2,
+    "excess_1y": -9.8,
+    "excess_2y": 31.2,
+    "excess_3y": 29.2,
+    "avg_m12_m24": 104.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59876,7 +61488,20 @@
    "cons_return_2yr": -57.4,
    "path": "staging/retrospective/AMD/2020-05-22",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 53.4,
+    "tr_1y": 39.9,
+    "tr_2y": 69.5,
+    "tr_3y": 95.8,
+    "excess_6m": 32.2,
+    "excess_1y": -2.5,
+    "excess_2y": 33.7,
+    "excess_3y": 48.0,
+    "avg_m12_m24": 102.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59895,7 +61520,20 @@
    "cons_return_2yr": -55.6,
    "path": "staging/retrospective/AMD/2020-05-29",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 62.1,
+    "tr_1y": 48.8,
+    "tr_2y": 90.1,
+    "tr_3y": 136.1,
+    "excess_6m": 41.7,
+    "excess_1y": 9.0,
+    "excess_2y": 49.9,
+    "excess_3y": 92.2,
+    "avg_m12_m24": 107.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59914,7 +61552,20 @@
    "cons_return_2yr": -55.0,
    "path": "staging/retrospective/AMD/2020-06-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 77.1,
+    "tr_1y": 53.6,
+    "tr_2y": 100.2,
+    "tr_3y": 122.1,
+    "excess_6m": 60.4,
+    "excess_1y": 19.6,
+    "excess_2y": 68.1,
+    "excess_3y": 82.8,
+    "avg_m12_m24": 111.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59933,7 +61584,20 @@
    "cons_return_2yr": -55.4,
    "path": "staging/retrospective/AMD/2020-06-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 71.3,
+    "tr_1y": 52.0,
+    "tr_2y": 77.2,
+    "tr_3y": 141.5,
+    "excess_6m": 50.0,
+    "excess_1y": 10.7,
+    "excess_2y": 45.4,
+    "excess_3y": 93.0,
+    "avg_m12_m24": 110.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59952,7 +61616,20 @@
    "cons_return_2yr": -55.2,
    "path": "staging/retrospective/AMD/2020-06-19",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 76.9,
+    "tr_1y": 56.1,
+    "tr_2y": 50.4,
+    "tr_3y": 121.4,
+    "excess_6m": 56.3,
+    "excess_1y": 19.9,
+    "excess_2y": 28.1,
+    "excess_3y": 73.2,
+    "avg_m12_m24": 107.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59971,7 +61648,20 @@
    "cons_return_2yr": -51.5,
    "path": "staging/retrospective/AMD/2020-06-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 83.3,
+    "tr_1y": 70.9,
+    "tr_2y": 73.8,
+    "tr_3y": 114.6,
+    "excess_6m": 59.3,
+    "excess_1y": 26.9,
+    "excess_2y": 39.9,
+    "excess_3y": 64.8,
+    "avg_m12_m24": 125.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -59990,7 +61680,20 @@
    "cons_return_2yr": -53.6,
    "path": "staging/retrospective/AMD/2020-07-02",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 75.2,
+    "tr_1y": 80.9,
+    "tr_2y": 40.8,
+    "tr_3y": 117.6,
+    "excess_6m": 54.5,
+    "excess_1y": 40.2,
+    "excess_2y": 14.9,
+    "excess_3y": 69.9,
+    "avg_m12_m24": 114.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60009,7 +61712,20 @@
    "cons_return_2yr": -56.6,
    "path": "staging/retrospective/AMD/2020-07-10",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 69.3,
+    "tr_1y": 62.7,
+    "tr_2y": 42.0,
+    "tr_3y": 103.3,
+    "excess_6m": 48.3,
+    "excess_1y": 23.8,
+    "excess_2y": 16.0,
+    "excess_3y": 59.1,
+    "avg_m12_m24": 100.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60028,7 +61744,20 @@
    "cons_return_2yr": -55.2,
    "path": "staging/retrospective/AMD/2020-07-17",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 60.3,
+    "tr_1y": 56.1,
+    "tr_2y": 47.4,
+    "tr_3y": 115.0,
+    "excess_6m": 42.6,
+    "excess_1y": 20.2,
+    "excess_2y": 24.1,
+    "excess_3y": 69.2,
+    "avg_m12_m24": 103.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60047,7 +61776,20 @@
    "cons_return_2yr": -64.5,
    "path": "staging/retrospective/AMD/2020-07-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 33.7,
+    "tr_1y": 32.8,
+    "tr_2y": 26.9,
+    "tr_3y": 59.4,
+    "excess_6m": 13.5,
+    "excess_1y": -6.1,
+    "excess_2y": 0.2,
+    "excess_3y": 12.2,
+    "avg_m12_m24": 61.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60066,7 +61808,20 @@
    "cons_return_2yr": -55.3,
    "path": "staging/retrospective/AMD/2020-07-30",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.5,
+    "tr_1y": 35.8,
+    "tr_2y": 20.8,
+    "tr_3y": 44.5,
+    "excess_6m": -5.6,
+    "excess_1y": -1.3,
+    "excess_2y": -9.9,
+    "excess_3y": -2.2,
+    "avg_m12_m24": 43.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60085,7 +61840,20 @@
    "cons_return_2yr": -58.1,
    "path": "staging/retrospective/AMD/2020-08-07",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.6,
+    "tr_1y": 29.8,
+    "tr_2y": 20.6,
+    "tr_3y": 37.7,
+    "excess_6m": -13.2,
+    "excess_1y": -4.2,
+    "excess_2y": -6.5,
+    "excess_3y": -2.5,
+    "avg_m12_m24": 31.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60104,7 +61872,20 @@
    "cons_return_2yr": -56.3,
    "path": "staging/retrospective/AMD/2020-08-14",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.3,
+    "tr_1y": 36.0,
+    "tr_2y": 24.0,
+    "tr_3y": 37.7,
+    "excess_6m": -2.1,
+    "excess_1y": 1.9,
+    "excess_2y": -6.2,
+    "excess_3y": -0.7,
+    "avg_m12_m24": 37.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60123,7 +61904,20 @@
    "cons_return_2yr": -57.6,
    "path": "staging/retrospective/AMD/2020-08-21",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.9,
+    "tr_1y": 24.9,
+    "tr_2y": 14.5,
+    "tr_3y": 29.1,
+    "excess_6m": -8.9,
+    "excess_1y": -7.4,
+    "excess_2y": -13.3,
+    "excess_3y": -5.6,
+    "avg_m12_m24": 32.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60142,7 +61936,20 @@
    "cons_return_2yr": -57.9,
    "path": "staging/retrospective/AMD/2020-08-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.2,
+    "tr_1y": 30.2,
+    "tr_2y": 6.6,
+    "tr_3y": 19.9,
+    "excess_6m": -10.5,
+    "excess_1y": 0.2,
+    "excess_2y": -12.3,
+    "excess_3y": -11.5,
+    "avg_m12_m24": 29.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60161,7 +61968,20 @@
    "cons_return_2yr": -56.0,
    "path": "staging/retrospective/AMD/2020-09-04",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.2,
+    "tr_1y": 34.0,
+    "tr_2y": -2.2,
+    "tr_3y": 33.5,
+    "excess_6m": -16.0,
+    "excess_1y": 0.1,
+    "excess_2y": -20.0,
+    "excess_3y": -3.5,
+    "avg_m12_m24": 34.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60180,7 +62000,20 @@
    "cons_return_2yr": -52.8,
    "path": "staging/retrospective/AMD/2020-09-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.4,
+    "tr_1y": 37.8,
+    "tr_2y": 11.9,
+    "tr_3y": 38.0,
+    "excess_6m": -12.3,
+    "excess_1y": 2.8,
+    "excess_2y": -13.2,
+    "excess_3y": -1.7,
+    "avg_m12_m24": 44.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60199,7 +62032,20 @@
    "cons_return_2yr": -51.1,
    "path": "staging/retrospective/AMD/2020-09-18",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.3,
+    "tr_1y": 38.6,
+    "tr_2y": 2.1,
+    "tr_3y": 36.6,
+    "excess_6m": -14.6,
+    "excess_1y": 3.4,
+    "excess_2y": -18.1,
+    "excess_3y": -3.1,
+    "avg_m12_m24": 46.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60218,7 +62064,20 @@
    "cons_return_2yr": -53.1,
    "path": "staging/retrospective/AMD/2020-09-25",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.4,
+    "tr_1y": 35.5,
+    "tr_2y": -12.9,
+    "tr_3y": 24.8,
+    "excess_6m": -21.8,
+    "excess_1y": -1.2,
+    "excess_2y": -28.5,
+    "excess_3y": -12.3,
+    "avg_m12_m24": 39.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60237,7 +62096,20 @@
    "cons_return_2yr": -55.3,
    "path": "staging/retrospective/AMD/2020-10-02",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.9,
+    "tr_1y": 25.2,
+    "tr_2y": -22.5,
+    "tr_3y": 26.2,
+    "excess_6m": -21.7,
+    "excess_1y": -6.5,
+    "excess_2y": -33.1,
+    "excess_3y": -7.2,
+    "avg_m12_m24": 32.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60256,7 +62128,20 @@
    "cons_return_2yr": -55.3,
    "path": "staging/retrospective/AMD/2020-10-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.4,
+    "tr_1y": 26.4,
+    "tr_2y": -29.7,
+    "tr_3y": 28.7,
+    "excess_6m": -19.9,
+    "excess_1y": -1.4,
+    "excess_2y": -37.7,
+    "excess_3y": -1.2,
+    "avg_m12_m24": 29.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60275,7 +62160,20 @@
    "cons_return_2yr": -54.7,
    "path": "staging/retrospective/AMD/2020-10-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.2,
+    "tr_1y": 34.8,
+    "tr_2y": -32.7,
+    "tr_3y": 28.0,
+    "excess_6m": -22.2,
+    "excess_1y": 4.8,
+    "excess_2y": -39.1,
+    "excess_3y": -2.8,
+    "avg_m12_m24": 28.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60294,7 +62192,20 @@
    "cons_return_2yr": -52.7,
    "path": "staging/retrospective/AMD/2020-10-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.0,
+    "tr_1y": 46.2,
+    "tr_2y": -28.2,
+    "tr_3y": 22.0,
+    "excess_6m": -20.4,
+    "excess_1y": 13.5,
+    "excess_2y": -39.9,
+    "excess_3y": -4.9,
+    "avg_m12_m24": 28.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60313,7 +62224,20 @@
    "cons_return_2yr": -48.2,
    "path": "staging/retrospective/AMD/2020-10-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.0,
+    "tr_1y": 58.6,
+    "tr_2y": -18.8,
+    "tr_3y": 26.2,
+    "excess_6m": -18.7,
+    "excess_1y": 16.5,
+    "excess_2y": -41.5,
+    "excess_3y": -5.1,
+    "avg_m12_m24": 36.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60332,7 +62256,20 @@
    "cons_return_2yr": -53.3,
    "path": "staging/retrospective/AMD/2020-11-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.3,
+    "tr_1y": 58.8,
+    "tr_2y": -27.6,
+    "tr_3y": 30.1,
+    "excess_6m": -29.8,
+    "excess_1y": 23.3,
+    "excess_2y": -38.4,
+    "excess_3y": 0.5,
+    "avg_m12_m24": 19.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60351,7 +62288,20 @@
    "cons_return_2yr": -50.1,
    "path": "staging/retrospective/AMD/2020-11-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.2,
+    "tr_1y": 81.6,
+    "tr_2y": -11.1,
+    "tr_3y": 43.4,
+    "excess_6m": -25.6,
+    "excess_1y": 49.5,
+    "excess_2y": -25.7,
+    "excess_3y": 15.4,
+    "avg_m12_m24": 24.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60370,7 +62320,20 @@
    "cons_return_2yr": -51.3,
    "path": "staging/retrospective/AMD/2020-11-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.8,
+    "tr_1y": 83.6,
+    "tr_2y": -13.1,
+    "tr_3y": 43.6,
+    "excess_6m": -25.5,
+    "excess_1y": 50.1,
+    "excess_2y": -27.9,
+    "excess_3y": 10.6,
+    "avg_m12_m24": 17.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60389,7 +62352,20 @@
    "cons_return_2yr": -52.8,
    "path": "staging/retrospective/AMD/2020-11-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.1,
+    "tr_1y": 77.6,
+    "tr_2y": -13.8,
+    "tr_3y": 40.7,
+    "excess_6m": -26.1,
+    "excess_1y": 49.8,
+    "excess_2y": -27.7,
+    "excess_3y": 10.7,
+    "avg_m12_m24": 12.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60408,7 +62384,20 @@
    "cons_return_2yr": -55.6,
    "path": "staging/retrospective/AMD/2020-12-04",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.2,
+    "tr_1y": 53.1,
+    "tr_2y": -20.3,
+    "tr_3y": 26.1,
+    "excess_6m": -28.3,
+    "excess_1y": 29.0,
+    "excess_2y": -33.5,
+    "excess_3y": -2.4,
+    "avg_m12_m24": 2.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60427,7 +62416,20 @@
    "cons_return_2yr": -54.5,
    "path": "staging/retrospective/AMD/2020-12-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.3,
+    "tr_1y": 51.2,
+    "tr_2y": -25.2,
+    "tr_3y": 46.7,
+    "excess_6m": -27.9,
+    "excess_1y": 21.1,
+    "excess_2y": -35.8,
+    "excess_3y": 15.5,
+    "avg_m12_m24": 3.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60446,7 +62448,20 @@
    "cons_return_2yr": -56.5,
    "path": "staging/retrospective/AMD/2020-12-18",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.7,
+    "tr_1y": 43.6,
+    "tr_2y": -31.8,
+    "tr_3y": 44.8,
+    "excess_6m": -24.9,
+    "excess_1y": 17.5,
+    "excess_2y": -38.9,
+    "excess_3y": 11.9,
+    "avg_m12_m24": -2.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60465,7 +62480,20 @@
    "cons_return_2yr": -54.6,
    "path": "staging/retrospective/AMD/2020-12-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.2,
+    "tr_1y": 59.2,
+    "tr_2y": -29.7,
+    "tr_3y": 52.1,
+    "excess_6m": -22.1,
+    "excess_1y": 30.1,
+    "excess_2y": -36.8,
+    "excess_3y": 18.6,
+    "avg_m12_m24": 0.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60484,7 +62512,20 @@
    "cons_return_2yr": -53.9,
    "path": "staging/retrospective/AMD/2020-12-31",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.4,
+    "tr_1y": 58.3,
+    "tr_2y": -29.4,
+    "tr_3y": 60.7,
+    "excess_6m": -12.8,
+    "excess_1y": 29.4,
+    "excess_2y": -34.9,
+    "excess_3y": 28.6,
+    "avg_m12_m24": -0.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60503,7 +62544,20 @@
    "cons_return_2yr": -55.3,
    "path": "staging/retrospective/AMD/2021-01-08",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.1,
+    "tr_1y": 39.6,
+    "tr_2y": -32.4,
+    "tr_3y": 54.6,
+    "excess_6m": -18.8,
+    "excess_1y": 15.8,
+    "excess_2y": -37.3,
+    "excess_3y": 25.2,
+    "avg_m12_m24": -5.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60522,7 +62576,20 @@
    "cons_return_2yr": -52.1,
    "path": "staging/retrospective/AMD/2021-01-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.5,
+    "tr_1y": 55.2,
+    "tr_2y": -19.5,
+    "tr_3y": 66.1,
+    "excess_6m": -17.9,
+    "excess_1y": 30.0,
+    "excess_2y": -28.8,
+    "excess_3y": 34.3,
+    "avg_m12_m24": -0.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60541,7 +62608,20 @@
    "cons_return_2yr": -53.9,
    "path": "staging/retrospective/AMD/2021-01-22",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.7,
+    "tr_1y": 28.0,
+    "tr_2y": -24.5,
+    "tr_3y": 81.2,
+    "excess_6m": -16.1,
+    "excess_1y": 12.2,
+    "excess_2y": -31.0,
+    "excess_3y": 50.1,
+    "avg_m12_m24": -5.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60560,7 +62640,20 @@
    "cons_return_2yr": 171.4,
    "path": "staging/retrospective/AMD/2021-01-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.9,
+    "tr_1y": 20.2,
+    "tr_2y": -13.8,
+    "tr_3y": 102.5,
+    "excess_6m": -5.0,
+    "excess_1y": 1.7,
+    "excess_2y": -24.5,
+    "excess_3y": 68.5,
+    "avg_m12_m24": -1.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60579,7 +62672,20 @@
    "cons_return_2yr": 170.2,
    "path": "staging/retrospective/AMD/2021-02-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.8,
+    "tr_1y": 40.6,
+    "tr_2y": -2.1,
+    "tr_3y": 98.2,
+    "excess_6m": 13.2,
+    "excess_1y": 23.4,
+    "excess_2y": -11.5,
+    "excess_3y": 66.4,
+    "avg_m12_m24": -2.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60598,7 +62704,20 @@
    "cons_return_2yr": 159.8,
    "path": "staging/retrospective/AMD/2021-02-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.6,
+    "tr_1y": 20.7,
+    "tr_2y": -13.1,
+    "tr_3y": 83.3,
+    "excess_6m": -0.5,
+    "excess_1y": 7.1,
+    "excess_2y": -20.1,
+    "excess_3y": 51.0,
+    "avg_m12_m24": -9.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60617,7 +62736,20 @@
    "cons_return_2yr": 171.9,
    "path": "staging/retrospective/AMD/2021-02-19",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.8,
+    "tr_1y": 27.1,
+    "tr_2y": -12.4,
+    "tr_3y": 94.1,
+    "excess_6m": 2.3,
+    "excess_1y": 14.3,
+    "excess_2y": -19.9,
+    "excess_3y": 61.2,
+    "avg_m12_m24": -5.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60636,7 +62768,20 @@
    "cons_return_2yr": 188.2,
    "path": "staging/retrospective/AMD/2021-02-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.9,
+    "tr_1y": 43.2,
+    "tr_2y": -7.6,
+    "tr_3y": 108.3,
+    "excess_6m": 8.9,
+    "excess_1y": 26.7,
+    "excess_2y": -15.0,
+    "excess_3y": 70.3,
+    "avg_m12_m24": -0.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60655,7 +62800,20 @@
    "cons_return_2yr": 210.2,
    "path": "staging/retrospective/AMD/2021-03-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.0,
+    "tr_1y": 38.1,
+    "tr_2y": 3.8,
+    "tr_3y": 161.2,
+    "excess_6m": 21.2,
+    "excess_1y": 23.9,
+    "excess_2y": -4.7,
+    "excess_3y": 124.2,
+    "avg_m12_m24": 5.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60674,7 +62832,20 @@
    "cons_return_2yr": 200.5,
    "path": "staging/retrospective/AMD/2021-03-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.8,
+    "tr_1y": 28.7,
+    "tr_2y": 2.0,
+    "tr_3y": 150.2,
+    "excess_6m": 16.1,
+    "excess_1y": 20.6,
+    "excess_2y": 1.0,
+    "excess_3y": 114.3,
+    "avg_m12_m24": 1.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60693,7 +62864,20 @@
    "cons_return_2yr": 208.1,
    "path": "staging/retrospective/AMD/2021-03-19",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.4,
+    "tr_1y": 43.5,
+    "tr_2y": 23.8,
+    "tr_3y": 129.5,
+    "excess_6m": 17.3,
+    "excess_1y": 27.9,
+    "excess_2y": 20.5,
+    "excess_3y": 92.2,
+    "avg_m12_m24": 3.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60712,7 +62896,20 @@
    "cons_return_2yr": 214.7,
    "path": "staging/retrospective/AMD/2021-03-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.7,
+    "tr_1y": 54.6,
+    "tr_2y": 26.5,
+    "tr_3y": 129.8,
+    "excess_6m": 23.9,
+    "excess_1y": 38.8,
+    "excess_2y": 23.5,
+    "excess_3y": 94.0,
+    "avg_m12_m24": 5.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60731,7 +62928,20 @@
    "cons_return_2yr": 200.4,
    "path": "staging/retrospective/AMD/2021-04-01",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.3,
+    "tr_1y": 33.4,
+    "tr_2y": 20.9,
+    "tr_3y": 126.1,
+    "excess_6m": 17.2,
+    "excess_1y": 18.9,
+    "excess_2y": 15.6,
+    "excess_3y": 91.0,
+    "avg_m12_m24": 0.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60750,7 +62960,20 @@
    "cons_return_2yr": 194.3,
    "path": "staging/retrospective/AMD/2021-04-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.9,
+    "tr_1y": 22.0,
+    "tr_2y": 11.7,
+    "tr_3y": 106.4,
+    "excess_6m": 19.9,
+    "excess_1y": 11.9,
+    "excess_2y": 9.3,
+    "excess_3y": 75.5,
+    "avg_m12_m24": -2.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60769,7 +62992,20 @@
    "cons_return_2yr": 196.5,
    "path": "staging/retrospective/AMD/2021-04-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.5,
+    "tr_1y": 13.3,
+    "tr_2y": 11.7,
+    "tr_3y": 99.0,
+    "excess_6m": 29.0,
+    "excess_1y": 7.0,
+    "excess_2y": 9.9,
+    "excess_3y": 73.8,
+    "avg_m12_m24": -1.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60788,7 +63024,20 @@
    "cons_return_2yr": 194.3,
    "path": "staging/retrospective/AMD/2021-04-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 44.8,
+    "tr_1y": 6.5,
+    "tr_2y": 6.9,
+    "tr_3y": 84.0,
+    "excess_6m": 35.4,
+    "excess_1y": 2.9,
+    "excess_2y": 5.0,
+    "excess_3y": 58.1,
+    "avg_m12_m24": -2.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60807,7 +63056,20 @@
    "cons_return_2yr": 215.0,
    "path": "staging/retrospective/AMD/2021-04-29",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 43.3,
+    "tr_1y": 1.9,
+    "tr_2y": 6.5,
+    "tr_3y": 90.9,
+    "excess_6m": 33.3,
+    "excess_1y": 2.5,
+    "excess_2y": 4.6,
+    "excess_3y": 65.0,
+    "avg_m12_m24": -3.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60826,7 +63088,20 @@
    "cons_return_2yr": 235.3,
    "path": "staging/retrospective/AMD/2021-05-07",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 73.0,
+    "tr_1y": 21.0,
+    "tr_2y": 14.0,
+    "tr_3y": 96.0,
+    "excess_6m": 61.3,
+    "excess_1y": 22.2,
+    "excess_2y": 13.3,
+    "excess_3y": 68.9,
+    "avg_m12_m24": 2.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60845,7 +63120,20 @@
    "cons_return_2yr": 254.3,
    "path": "staging/retrospective/AMD/2021-05-14",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 98.3,
+    "tr_1y": 27.5,
+    "tr_2y": 27.7,
+    "tr_3y": 105.3,
+    "excess_6m": 85.4,
+    "excess_1y": 29.7,
+    "excess_2y": 26.0,
+    "excess_3y": 75.2,
+    "avg_m12_m24": 8.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60864,7 +63152,20 @@
    "cons_return_2yr": 242.5,
    "path": "staging/retrospective/AMD/2021-05-21",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 101.4,
+    "tr_1y": 21.2,
+    "tr_2y": 37.1,
+    "tr_3y": 113.4,
+    "excess_6m": 87.7,
+    "excess_1y": 25.9,
+    "excess_2y": 33.3,
+    "excess_3y": 80.7,
+    "avg_m12_m24": 5.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60883,7 +63184,20 @@
    "cons_return_2yr": 230.0,
    "path": "staging/retrospective/AMD/2021-05-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 93.3,
+    "tr_1y": 27.7,
+    "tr_2y": 58.6,
+    "tr_3y": 114.3,
+    "excess_6m": 83.4,
+    "excess_1y": 27.5,
+    "excess_2y": 55.7,
+    "excess_3y": 83.6,
+    "avg_m12_m24": 1.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60902,7 +63216,20 @@
    "cons_return_2yr": 223.9,
    "path": "staging/retrospective/AMD/2021-06-04",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 76.5,
+    "tr_1y": 30.3,
+    "tr_2y": 44.5,
+    "tr_3y": 96.1,
+    "excess_6m": 68.6,
+    "excess_1y": 31.8,
+    "excess_2y": 40.3,
+    "excess_3y": 66.6,
+    "avg_m12_m24": 0.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60921,7 +63248,20 @@
    "cons_return_2yr": 225.0,
    "path": "staging/retrospective/AMD/2021-06-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 70.4,
+    "tr_1y": 16.6,
+    "tr_2y": 53.6,
+    "tr_3y": 95.5,
+    "excess_6m": 58.8,
+    "excess_1y": 23.4,
+    "excess_2y": 49.4,
+    "excess_3y": 64.5,
+    "avg_m12_m24": 1.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60940,7 +63280,20 @@
    "cons_return_2yr": 212.2,
    "path": "staging/retrospective/AMD/2021-06-18",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 62.7,
+    "tr_1y": -3.6,
+    "tr_2y": 41.9,
+    "tr_3y": 82.7,
+    "excess_6m": 51.2,
+    "excess_1y": 6.7,
+    "excess_2y": 32.9,
+    "excess_3y": 46.2,
+    "avg_m12_m24": -1.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60959,7 +63312,20 @@
    "cons_return_2yr": 208.7,
    "path": "staging/retrospective/AMD/2021-06-25",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 70.7,
+    "tr_1y": 1.7,
+    "tr_2y": 28.5,
+    "tr_3y": 87.2,
+    "excess_6m": 59.7,
+    "excess_1y": 8.9,
+    "excess_2y": 24.0,
+    "excess_3y": 54.9,
+    "avg_m12_m24": -2.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -60978,7 +63344,20 @@
    "cons_return_2yr": 179.1,
    "path": "staging/retrospective/AMD/2021-07-02",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 52.0,
+    "tr_1y": -22.2,
+    "tr_2y": 20.3,
+    "tr_3y": 73.5,
+    "excess_6m": 41.7,
+    "excess_1y": -11.5,
+    "excess_2y": 15.2,
+    "excess_3y": 42.5,
+    "avg_m12_m24": -11.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -60997,7 +63376,20 @@
    "cons_return_2yr": 190.7,
    "path": "staging/retrospective/AMD/2021-07-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 45.2,
+    "tr_1y": -12.7,
+    "tr_2y": 24.5,
+    "tr_3y": 94.8,
+    "excess_6m": 37.5,
+    "excess_1y": -3.3,
+    "excess_2y": 20.9,
+    "excess_3y": 62.8,
+    "avg_m12_m24": -6.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -61016,7 +63408,20 @@
    "cons_return_2yr": 215.4,
    "path": "staging/retrospective/AMD/2021-07-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 59.4,
+    "tr_1y": -5.6,
+    "tr_2y": 35.0,
+    "tr_3y": 106.7,
+    "excess_6m": 50.9,
+    "excess_1y": 3.8,
+    "excess_2y": 27.9,
+    "excess_3y": 71.3,
+    "avg_m12_m24": -0.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61035,7 +63440,20 @@
    "cons_return_2yr": 194.0,
    "path": "staging/retrospective/AMD/2021-07-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.9,
+    "tr_1y": -4.4,
+    "tr_2y": 20.4,
+    "tr_3y": 67.1,
+    "excess_6m": 28.7,
+    "excess_1y": 4.4,
+    "excess_2y": 14.8,
+    "excess_3y": 36.8,
+    "avg_m12_m24": -6.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61054,7 +63472,20 @@
    "cons_return_2yr": 58.7,
    "path": "staging/retrospective/AMD/2021-07-29",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.2,
+    "tr_1y": -8.2,
+    "tr_2y": 9.7,
+    "tr_3y": 35.7,
+    "excess_6m": 1.2,
+    "excess_1y": -3.1,
+    "excess_2y": 3.2,
+    "excess_3y": 7.7,
+    "avg_m12_m24": -16.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61073,7 +63504,20 @@
    "cons_return_2yr": 48.4,
    "path": "staging/retrospective/AMD/2021-08-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.3,
+    "tr_1y": -7.1,
+    "tr_2y": 5.2,
+    "tr_3y": 18.2,
+    "excess_6m": 10.2,
+    "excess_1y": -1.9,
+    "excess_2y": 1.4,
+    "excess_3y": -4.2,
+    "avg_m12_m24": -21.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61092,7 +63536,20 @@
    "cons_return_2yr": 47.8,
    "path": "staging/retrospective/AMD/2021-08-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.4,
+    "tr_1y": -8.8,
+    "tr_2y": -2.7,
+    "tr_3y": 27.7,
+    "excess_6m": 2.9,
+    "excess_1y": -5.9,
+    "excess_2y": -5.4,
+    "excess_3y": 1.8,
+    "avg_m12_m24": -21.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61111,7 +63568,20 @@
    "cons_return_2yr": 56.1,
    "path": "staging/retrospective/AMD/2021-08-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.8,
+    "tr_1y": -8.3,
+    "tr_2y": 0.8,
+    "tr_3y": 49.5,
+    "excess_6m": 10.1,
+    "excess_1y": -4.9,
+    "excess_2y": -0.5,
+    "excess_3y": 19.1,
+    "avg_m12_m24": -16.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61130,7 +63600,20 @@
    "cons_return_2yr": 50.2,
    "path": "staging/retrospective/AMD/2021-08-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.7,
+    "tr_1y": -18.2,
+    "tr_2y": -8.2,
+    "tr_3y": 35.1,
+    "excess_6m": 10.8,
+    "excess_1y": -9.5,
+    "excess_2y": -8.7,
+    "excess_3y": 6.1,
+    "avg_m12_m24": -21.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61149,7 +63632,20 @@
    "cons_return_2yr": 52.3,
    "path": "staging/retrospective/AMD/2021-09-03",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.9,
+    "tr_1y": -27.0,
+    "tr_2y": -0.4,
+    "tr_3y": 24.6,
+    "excess_6m": 5.0,
+    "excess_1y": -14.9,
+    "excess_2y": -2.8,
+    "excess_3y": -1.5,
+    "avg_m12_m24": -20.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61168,7 +63664,20 @@
    "cons_return_2yr": 59.1,
    "path": "staging/retrospective/AMD/2021-09-10",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.2,
+    "tr_1y": -18.8,
+    "tr_2y": 0.8,
+    "tr_3y": 35.8,
+    "excess_6m": 5.0,
+    "excess_1y": -11.4,
+    "excess_2y": -2.0,
+    "excess_3y": 8.2,
+    "avg_m12_m24": -16.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61187,7 +63696,20 @@
    "cons_return_2yr": 61.1,
    "path": "staging/retrospective/AMD/2021-09-17",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.5,
+    "tr_1y": -26.3,
+    "tr_2y": -2.3,
+    "tr_3y": 45.2,
+    "excess_6m": 7.2,
+    "excess_1y": -15.1,
+    "excess_2y": -5.6,
+    "excess_3y": 13.6,
+    "avg_m12_m24": -14.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61206,7 +63728,20 @@
    "cons_return_2yr": 62.0,
    "path": "staging/retrospective/AMD/2021-09-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.9,
+    "tr_1y": -35.8,
+    "tr_2y": -9.1,
+    "tr_3y": 49.6,
+    "excess_6m": 11.8,
+    "excess_1y": -20.0,
+    "excess_2y": -8.9,
+    "excess_3y": 16.5,
+    "avg_m12_m24": -15.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61225,7 +63760,20 @@
    "cons_return_2yr": 67.3,
    "path": "staging/retrospective/AMD/2021-10-01",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.6,
+    "tr_1y": -38.2,
+    "tr_2y": 0.4,
+    "tr_3y": 55.9,
+    "excess_6m": 0.6,
+    "excess_1y": -21.8,
+    "excess_2y": -1.0,
+    "excess_3y": 20.5,
+    "avg_m12_m24": -12.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61244,7 +63792,20 @@
    "cons_return_2yr": 63.1,
    "path": "staging/retrospective/AMD/2021-10-08",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.9,
+    "tr_1y": -44.4,
+    "tr_2y": 2.1,
+    "tr_3y": 64.5,
+    "excess_6m": -6.8,
+    "excess_1y": -28.6,
+    "excess_2y": 1.1,
+    "excess_3y": 29.1,
+    "avg_m12_m24": -13.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61263,7 +63824,20 @@
    "cons_return_2yr": 56.4,
    "path": "staging/retrospective/AMD/2021-10-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.0,
+    "tr_1y": -50.1,
+    "tr_2y": -6.3,
+    "tr_3y": 39.7,
+    "excess_6m": -15.9,
+    "excess_1y": -31.7,
+    "excess_2y": -5.9,
+    "excess_3y": 5.3,
+    "avg_m12_m24": -18.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61282,7 +63856,20 @@
    "cons_return_2yr": 46.3,
    "path": "staging/retrospective/AMD/2021-10-22",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -26.4,
+    "tr_1y": -50.9,
+    "tr_2y": -15.0,
+    "tr_3y": 28.6,
+    "excess_6m": -21.1,
+    "excess_1y": -34.9,
+    "excess_2y": -10.8,
+    "excess_3y": -4.5,
+    "avg_m12_m24": -22.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61301,7 +63888,20 @@
    "cons_return_2yr": 29.2,
    "path": "staging/retrospective/AMD/2021-10-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -26.0,
+    "tr_1y": -48.8,
+    "tr_2y": -20.4,
+    "tr_3y": 32.0,
+    "excess_6m": -20.0,
+    "excess_1y": -35.0,
+    "excess_2y": -12.8,
+    "excess_3y": 1.0,
+    "avg_m12_m24": -22.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61320,7 +63920,20 @@
    "cons_return_2yr": 14.9,
    "path": "staging/retrospective/AMD/2021-11-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -31.2,
+    "tr_1y": -54.4,
+    "tr_2y": -17.7,
+    "tr_3y": 3.9,
+    "excess_6m": -20.1,
+    "excess_1y": -36.0,
+    "excess_2y": -13.2,
+    "excess_3y": -23.4,
+    "avg_m12_m24": -30.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61339,7 +63952,20 @@
    "cons_return_2yr": 5.9,
    "path": "staging/retrospective/AMD/2021-11-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -41.1,
+    "tr_1y": -51.1,
+    "tr_2y": -19.8,
+    "tr_3y": -2.9,
+    "excess_6m": -25.7,
+    "excess_1y": -37.7,
+    "excess_2y": -16.8,
+    "excess_3y": -34.8,
+    "avg_m12_m24": -35.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -61358,7 +63984,20 @@
    "cons_return_2yr": 3.0,
    "path": "staging/retrospective/AMD/2021-11-19",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -37.8,
+    "tr_1y": -52.7,
+    "tr_2y": -22.4,
+    "tr_3y": -10.3,
+    "excess_6m": -21.5,
+    "excess_1y": -38.4,
+    "excess_2y": -21.2,
+    "excess_3y": -40.4,
+    "avg_m12_m24": -38.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -61377,7 +64016,20 @@
    "cons_return_2yr": 3.4,
    "path": "staging/retrospective/AMD/2021-11-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -36.2,
+    "tr_1y": -51.5,
+    "tr_2y": -21.0,
+    "tr_3y": -11.0,
+    "excess_6m": -25.2,
+    "excess_1y": -40.5,
+    "excess_2y": -23.0,
+    "excess_3y": -46.2,
+    "avg_m12_m24": -37.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -61396,7 +64048,20 @@
    "cons_return_2yr": 11.2,
    "path": "staging/retrospective/AMD/2021-12-03",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -26.2,
+    "tr_1y": -47.9,
+    "tr_2y": -15.7,
+    "tr_3y": -1.4,
+    "excess_6m": -17.4,
+    "excess_1y": -39.0,
+    "excess_2y": -19.8,
+    "excess_3y": -38.9,
+    "avg_m12_m24": -32.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "AMD",
@@ -61415,7 +64080,20 @@
    "cons_return_2yr": 15.6,
    "path": "staging/retrospective/AMD/2021-12-10",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -31.6,
+    "tr_1y": -50.5,
+    "tr_2y": -7.0,
+    "tr_3y": -7.8,
+    "excess_6m": -15.0,
+    "excess_1y": -35.4,
+    "excess_2y": -7.4,
+    "excess_3y": -40.0,
+    "avg_m12_m24": -28.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61434,7 +64112,20 @@
    "cons_return_2yr": 18.8,
    "path": "staging/retrospective/AMD/2021-12-17",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -40.8,
+    "tr_1y": -52.5,
+    "tr_2y": 1.0,
+    "tr_3y": -9.2,
+    "excess_6m": -21.0,
+    "excess_1y": -37.2,
+    "excess_2y": -3.9,
+    "excess_3y": -44.6,
+    "avg_m12_m24": -27.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61453,7 +64144,20 @@
    "cons_return_2yr": 12.0,
    "path": "staging/retrospective/AMD/2021-12-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -43.6,
+    "tr_1y": -55.9,
+    "tr_2y": -4.5,
+    "tr_3y": -14.7,
+    "excess_6m": -24.6,
+    "excess_1y": -38.6,
+    "excess_2y": -7.9,
+    "excess_3y": -45.4,
+    "avg_m12_m24": -30.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMD",
@@ -61472,7 +64176,20 @@
    "cons_return_2yr": 13.8,
    "path": "staging/retrospective/AMD/2021-12-31",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -46.9,
+    "tr_1y": -55.0,
+    "tr_2y": 2.4,
+    "tr_3y": -14.9,
+    "excess_6m": -26.9,
+    "excess_1y": -36.8,
+    "excess_2y": -0.4,
+    "excess_3y": -43.0,
+    "avg_m12_m24": -28.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "AMGN",
