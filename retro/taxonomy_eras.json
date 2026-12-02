@@ -3390,6 +3390,41 @@
     "first_seen": "2021-03-23",
     "approx": true,
     "note": "Intel's foundry business (INTC 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the 8-K 0001193125-21-091374; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "GLOBALFOUNDRIES",
+    "first_seen": "2009-03-05",
+    "note": "AMD's manufacturing joint venture with ATIC (formed as The Foundry Company); first in an AMD filing in its 8-K of 2009-03-05 (Items 1.01, 2.01, 3.02, accepted 15:33 ET, during the session), EDGAR full-text search under CIK 2488 (later hits: the Q1 2009 release of 2009-04-21); no model of any other ticker contains the word"
+   },
+   {
+    "term": "Ryzen",
+    "first_seen": "2017-02-01",
+    "note": "AMD's desktop processor brand; first in an AMD filing in its 8-K of 2017-01-31 (the Q4 2016 release, accepted 16:16 ET, after the close), EDGAR full-text search under CIK 2488"
+   },
+   {
+    "term": "Radeon Instinct",
+    "first_seen": "2017-02-01",
+    "note": "AMD's data-center accelerator brand; first in an AMD filing in its 8-K of 2017-01-31 (the Q4 2016 release, accepted 16:16 ET, after the close), EDGAR full-text search under CIK 2488"
+   },
+   {
+    "term": "EPYC",
+    "first_seen": "2017-07-26",
+    "note": "AMD's server processor brand; first in an AMD filing in its 8-K of 2017-07-25 (the Q2 2017 release, accepted 16:19 ET, after the close), EDGAR full-text search under CIK 2488"
+   },
+   {
+    "term": "Threadripper",
+    "first_seen": "2017-07-26",
+    "note": "AMD's high-end desktop processor brand; first in an AMD filing in its 8-K of 2017-07-25 (the Q2 2017 release, accepted 16:19 ET, after the close), EDGAR full-text search under CIK 2488"
+   },
+   {
+    "term": "Infinity Fabric",
+    "first_seen": "2019-01-30",
+    "note": "AMD's chip interconnect; first in an AMD filing in its 8-K of 2019-01-29 (the Q4 2018 release, accepted 16:19 ET, after the close), EDGAR full-text search under CIK 2488"
+   },
+   {
+    "term": "RDNA",
+    "first_seen": "2019-07-31",
+    "note": "AMD's graphics architecture; first in an AMD filing in its 8-K of 2019-07-30 (the Q2 2019 release, accepted 16:21 ET, after the close), EDGAR full-text search under CIK 2488"
    }
   ]
  }
