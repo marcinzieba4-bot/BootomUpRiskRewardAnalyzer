@@ -45563,6 +45563,195 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/INTC/FINDINGS.md`: hypotheses, never inputs.
 
+### INTC 2018-2021: the GAAP operating margin guides as stated, the Q1 2020 withdrawal, FY2017 at GAAP with the tax reform, CYCLICAL from the FY2020 10-K
+
+209 weekly dates, 2018-01-05 to 2021-12-31, on the same method, frozen rule-T thresholds and engine. Built on 2026-12-02 at the owner's
+request ("find newest code. do retrospective analysis for INTC, 2018-2021. same rules as before") on the branch
+`claude/happy-thompson-r1il85` (05042a42, "Merge INTC 2014-2017"), as the coordinating session named it; nothing else was merged in. It
+was built in a new session that did not open the 2008-2017 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files),
+and no INTC profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json`. The fact sheet only gains facts:
+`retro/generators/intc/gen_intc_1821.py` reads the 2008-2017 sheet (`--facts-in`), asserts every earlier fact unchanged and appends
+this range's (source ids `IC87`-`IC108`); the 522 earlier models rebuild byte for byte with the new sheet and builder.
+
+```bash
+python3 -I retro/generators/intc/gen_intc_1821.py --filings <dir> --facts-in <2008-2017 sheet>   # -> retro/facts/INTC.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_intc_1821.json                              # 534/534
+python3 retro/build_intc.py --weekly 2018-01-01 2021-12-31                                     # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/intc/controls_intc_1821.py; python3 retro/generators/intc/sens_intc_1821.py <scratch>
+for c in 2018-01-26 2018-02-16 2018-04-27 2018-07-27 2018-10-26 2019-01-25 2019-02-01 2019-04-26 2019-07-26 2019-10-25 2020-01-01 \
+         2020-01-24 2020-04-24 2020-07-24 2020-10-21 2020-10-23 2021-01-15 2021-01-22 2021-03-24 2021-04-23 2021-07-23 2021-10-22 \
+         2022-01-01; do python3 retro/tools/firewall.py $c INTC; done
+```
+
+**A full-data batch.** On 2026-12-02 `www.sec.gov`, `data.sec.gov` and `efts.sec.gov` served every request to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address). Read, by the session's model directly with no delegated
+transcription: the 16 earnings releases of Q4 2017 to Q3 2021 (8-K exhibit 99.1: the statements of income, the balance sheets, the
+supplemental information, the Business Outlook with its GAAP and non-GAAP columns, and the reconciliations); Items 1, 1A, 5, 6, 7 and 8
+of the FY2017-FY2020 10-Ks (Item 6, the statements of income and cash flows, the segment note); and every other 8-K of November 2017 to
+December 2021 by its items and exhibit's first paragraphs: the 8-K of 2021-03-23 (exhibit 99.2, "Intel Provides Financial Update and
+Full-year Business Outlook": the FY2021 outlook, below; exhibit 99.1 is the IDM 2.0 webcast release, adds nothing), the 8-K of
+2021-01-14 (the CEO succession, with "Intel expects its fourth-quarter 2020 revenue and EPS to exceed its prior guidance": words), the
+8-K of 2019-11-20 (the customer letter on supply, "reaffirming its previous guidance for the fourth quarter": adds nothing), the
+investor-meeting slides of 2019-05-09 (their FY2019 GAAP figures repeat the Q1 2019 release's $4.14 and 30%; the three-year figures are
+non-GAAP aspirations: display only), the repurchase authorization of 2018-11-15 and the accelerated share repurchase of 2020-08-19
+(text: the buybacks reach BASE through the diluted shares), the NAND sale agreement with SK hynix (2020-10-20) and its first closing
+(2021-12-29, after the last print of the range), the Mobileye IPO plan (2021-12-07), the debt offerings, the CEO and officer changes
+(2018-06-21: Item 5.02 only, with no exhibit; the preliminary quarter figures the press reported were not filed, unused), the bylaws
+and the votes. **Not read:** the 10-Qs (not downloaded; the releases carry every figure the models use), the proxy statements, the
+earnings presentations and webcasts the releases point to (not filed), and the IDM 2.0 and Intel Accelerated webcast slides (2021-03-23,
+2021-07-26) beyond their first paragraphs. The Q4 2009 and Q1-Q3 2017 releases (`IC33`, `IC84`-`IC86`) were fetched again for the
+self-text scan only; their facts come from the 2008-2017 sheet. Decided on 2026-12-02, before any 2018-2021 model was built or any
+2018-2021 outcome computed:
+
+- **Release timing.** Every earnings 8-K was accepted after the close (16:04-16:10 ET) on a Thursday and counts from the Friday after it,
+  the week's last trading day, so each meets its own close (the AVGO rule): 2018-01-26, 2018-04-27, 2018-07-27, 2018-10-26, 2019-01-25,
+  2019-04-26, 2019-07-26, 2019-10-25, 2020-01-24, 2020-04-24, 2020-07-24, 2020-10-23, 2021-01-22, 2021-04-23, 2021-07-23, 2021-10-22.
+  The FY2017 and FY2018 10-Ks were accepted before the open (2018-02-16, 2019-02-01); the FY2019 and FY2020 10-Ks after the close on
+  their releases' own day, so each counts from the same Friday as its Q4 print (2020-01-24, 2021-01-22). The 8-Ks of 2021-01-14 (17:10 ET)
+  and 2021-03-23 (17:20 ET) count from 2021-01-15 and 2021-03-24.
+- **Four more vintages,** the FY2017-FY2020 10-Ks, each holding the ten fiscal years to its latest one (Item 6 gives five years, the FY2017
+  10-K's columns in ascending order, read by the header's dates; the rest carried; revenue, shares and GAAP EPS asserted equal where the
+  filings overlap). The pension standard (ASU 2017-07, from Q1 2018) and the FY2020 10-K's reclassification restate gross margin, R&D,
+  MG&A and operating income of earlier years, never revenue or EPS, so no history figure moves. FY2008 ($1.03) and FY2009 ($1.17) stay
+  at the company's figures from the Q4 2009 release while in the ten years (FY2008 leaves with the FY2018 10-K, FY2009 with the FY2019
+  10-K). Fiscal 2017-2020 are 52-week years; the builder checks each year end the Item 6 headers state.
+- **EPS: GAAP diluted EPS every new year** (FY17 $1.99, FY18 $4.48, FY19 $4.71, FY20 $4.94). **FY2017 keeps the tax reform:** the Q4
+  2017 release lists its one-off, "Income tax reform | 5,444" (the transition tax and the remeasurement of deferred taxes), against the
+  year's $9,601M net income, so the year is not distorted (the AAPL FY2002 test), and no filing prints its EPS excluding only it: the
+  reconciliation gives per-share effects ($1.13) and a non-GAAP $3.46 that also removes the recurring amortization of acquisition-related
+  intangibles (the JPM, SCHW and META reading; a derived $3.12 moves 48 classes, the batch's EPS call). No other year meets the test or
+  its mirror (the restructuring and other charges are each year under half its operating income, asserted; the divestiture gains of
+  Wind River, the modem business and IM Flash are small against each year's income). The non-GAAP figures remove the amortization of
+  acquisition-related intangibles, divestiture gains, the mark-to-market on equity investments and, from 2021, the NAND business, so
+  every print and year is GAAP. BEAR is FY2008's -12.7%/yr (on FY2007's $1.18) to the FY2017 10-K, then FY2013's -11.3%/yr on every
+  later date (FY2017's -6.1% is never the worst year of the ten).
+- **Prints,** from each release's statements, the quarter's column against the year-ago quarter's (located by the header's dates; every
+  release of the range prints the year-ago quarter second). Twenty year-ago lines differ from their own release, used as each later
+  release prints them (asserted): the 2018 releases restate 2017's operating lines for ASU 2017-07, and the 2020 releases print each 2019
+  quarter's MG&A $50M higher ("We have reclassified certain prior period amounts to conform to current period presentation", the
+  FY2020 10-K). Q4 2017's GAAP EPS is a loss, $(0.15), on the tax reform, as published. The restructuring and other charges stay in
+  operating income, as published, Q1 2021's $2,209M (the VLSI verdict among them) included; Wind River (sold 2018), the smartphone modem
+  business and the IM Flash interest (2019) and the NAND business (agreed to be sold 2020-10-20, still in the GAAP figures) are in the
+  figures as published, with assets held for sale on the balance sheets from Q4 2020 as each release shows them.
+  Cash and short-term investments are the balance sheet's two lines (equal to the supplemental table's row where the release prints it,
+  asserted).
+- **Guides: the next quarter's revenue, the Business Outlook's GAAP column,** read against the year-ago quarter from its own release (the
+  NVDA and MU level rule): "+/- $500 million" ranges for Q1-Q3 2018 (+-2.0% to +4.8% on Q1 2018), then "Approximately" points from the
+  Q3 2018 release (`level_point`, new: a point, the OKE and WMB 'a point' rule), Q4 2018 $19.0B (+11.4%) to Q4 2021 $19.2B (-3.9%), 16
+  release guides. The non-GAAP revenue column is display only (from the Q4 2020 release it excludes the NAND business). The 8-Ks of
+  2021-01-14 (Q4 2020: "to exceed its prior guidance") and 2021-03-23 (Q1 2021: "expects to exceed its previously communicated
+  first-quarter 2021 non-GAAP revenue and earnings-per-share (EPS) guidance") are words, bounds with no figure: the last numeric guide
+  stands (the ACN words rule, the IBM 'at least' reading), shown in the guide line.
+- **Fiscal-year guides: the GAAP EPS and the GAAP operating margin as stated** (the 2014-2017 `fy_guides`, extended). Current-FY EPS is
+  the GAAP EPS guide, the midpoint of "+/- 5%" (FY2018 $3.30, $3.79, $4.10) or an "Approximately" figure, a point (`eps_point`, new):
+  FY2018 $4.52, FY2019 $4.35, $4.14, $4.10, $4.42, FY2020 $4.71, $4.53, $4.55, FY2021 $4.00, $4.00, $4.09, $4.50. The GAAP operating
+  margin the outlook states (2018-2020: 28%, 29%, 30.5%, 33%; 32%, 30%, 30%, 30.0%; 31%, 30%, 29.5%) is method r2's guided step from the
+  last full year's GAAP operating margin (`op_margin_stated`, new; in 2017 it was derived from the operating income guide over the guided
+  revenue). The FY2021 outlooks give a gross margin, not an operating margin (54.5%, 54.5%, 54.2%, 55%): no step (the AAPL gross-margin
+  rule), so the margin signal is the latest quarter's change again. The non-GAAP columns are display only (they remove amortization, and
+  in 2021 the NAND business), and so are the fiscal-year revenue figures (the next-quarter guide is BASE, as since 2010).
+  - **The Q1 2020 release gives no full-year guidance** ("Given the significant economic uncertainty, Intel is not providing full-year
+    guidance."), in the release whose place it is to update the year: read as a withdrawal of the January FY2020 guide (`withdrawn`,
+    new in `build_intc.py`, the PYPL, UPS, SYK and MMM encoding; decided here), so FY19's $4.71 stands and no margin step applies for the
+    13 dates to the Q2 2020 release, which guides the year again. The January guide's $4.71 equals FY19's $4.71, so only the step
+    differs (unread, no class moves; 6 tiers).
+  - **FY2021 has no guide until 2021-03-24:** the Q4 2020 release guides the first quarter only (asserted), so FY20's $4.94 stands for 9
+    dates (the rollover rule); the 8-K of 2021-03-23 then gives the FY2021 GAAP EPS, "Approximately" $4.00, which its own words say
+    includes a charge for the VLSI verdict (quoted; used as published, one-offs in, the LLY and UNH reading).
+  - The Q3 2019 guide includes the then pending modem divestiture and IM Flash sale, with no figure without them: used as published (the
+    WMB pending-deal reading; 13 classes if unused). The Q2 2019 guide excludes the modem sale it announces, as published.
+- **Dividends:** the quarterly rate the board declared, from the Q4 release that first states it: $0.30 (2018-01-26), $0.315
+  (2019-01-25), $0.33 (2020-01-24), $0.3475 (2021-01-22); each 10-K's declared first-quarter rate otherwise (the FY2020 10-K states none).
+- **Durability: DURABLE to the FY2019 vintage, CYCLICAL from the FY2020 10-K (2021-01-22; label only).** The FY2017 and FY2018 10-Ks do not
+  use the word "cyclical"; the FY2019 10-K's one use is the market conditions behind its inventory valuation ("Additionally, inventory
+  valuation is impacted by cyclical changes in market conditions and the associated pricing environment."), read as the market, not
+  its business (the INTC FY2007 Micron and AMD industry readings); the FY2020 10-K adds "The on-premises enterprise business experienced
+  cyclical declines due to sustained COVID-19 workplace trends and macroeconomic uncertainty; ...", a business of its own in a cyclical
+  decline, read as CYCLICAL (the TMO FY2019 rule; decided here). Each use is asserted, so a new one fails the generator. The "why"
+  quotes each 10-K's business, demand and competitor sentences (FY2018 on: AMD, NVIDIA, ARM licensees and "internally developed
+  solutions by cloud service providers"; FY2020: "customers who internally develop their own semiconductors, which now include Apple
+  Inc. (Apple)"), a competitive field no theme in the registry covers (the NVDA reading).
+- **Themes, each read on the vintage's own words and out of scope; the watch list stays empty:**
+  - **CLOUD:** from the FY2017 10-K Intel names the move of workloads to the public cloud and its effect on its enterprise sales (FY2019,
+    FY2020: "The shift of data center workloads to the cloud has also adversely affected, and may continue to affect, sales to enterprise
+    and government market segment customers when end users have elected to migrate workloads."), beside the cloud service providers
+    among its own data center customers ("Cloud revenue grew in 2020, driven by rapidly expanding hyperscaler demand for capacity, ...").
+    Read as a shift between Intel's own customers, not a substitute for its products (the AVGO FY2012 and NVDA FY2013 reading; decided
+    here, the batch's theme call; the engine has no theme factor to test it with). The builder quotes both sentences (`cloud_quote`,
+    `cloud_market`, text only).
+  - **STREAMING:** the FY2017 10-K's "video streaming" is a use of the PCs Intel's processors go into ("Today, CCG spans ... and video
+    streaming."), not a pay-TV business; the FY2018-FY2020 10-Ks do not use the word (asserted). **ECOMMERCE:** no 10-K names it.
+    **ENERGY_TRANSITION:** each 10-K's climate words are a regulatory cost of its own manufacturing ("Regulations in response to climate
+    change could result in increased manufacturing costs ...").
+  - **EV** (live from 2020-01-01) and **CRYPTO** (from 2020-10-21), new in `build_intc.py`'s readings: no FY2017-FY2020 10-K names
+    electric vehicles, cryptocurrency, blockchain or bitcoin (asserted); the automotive words are Mobileye's driver assistance and
+    autonomous driving ("Our 5th Gen EyeQ5 SoC is designed to act as the central computer for fully autonomous driving vehicles.", FY2020),
+    sold to automakers whatever the powertrain, and the 10-Ks' "cryptography" is a processor feature (`theme_words`, text only).
+- **Segment bridge** (display only): each 10-K's operating segments (from FY2020: Data Center Group, Internet of Things with IOTG and
+  Mobileye, the Non-Volatile Memory Solutions Group, the Programmable Solutions Group and the Client Computing Group), subtotals asserted.
+- **Anachronism list:** Granite Rapids and Intel 20A (2021-07-26), Intel Arc (2021-10-21), Raptor Lake, Lunar Lake, Arrow Lake, Emerald
+  Rapids and Sierra Forest (2022-02-18), Semiconductor Co-Investment Program (2022-08-23), Clearwater Forest (2023-04-27) and Falcon Shores
+  (2025-01-31) join `taxonomy_eras.json`, each the earliest file date on the first page of EDGAR full-text search results under CIK 50863
+  (approximate); no model of any ticker contains them.
+- **Shared code:** INTC's firewall block gains this range's plants (a later "Approximately" fiscal-year guide with a stated operating
+  margin, a later gross-margin-only guide with a planted one-off, a later withdrawal for every guided year, a later point guide for every
+  guided quarter, and the later vintage's planted cloud-market, streaming, electric-vehicle and crypto readings); the INTC 2010-2013
+  plants in AMD's block are left for the coordinator.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Its only warning, on the 3 dates of 2018-01-05 to 2018-01-19, is the false calendar-year
+  warning of 2017, "2025" in the tax rate 0.2025 (FY2016's $2,620M over $12,936M, the FY2016 vintage's).
+- **Controls** (`controls_intc_1821.py`, the 731 weekly dates of 2008-2021 rebuilt in memory with one real fact altered at a time):
+  CONTROLS
+- **Leak scan:** 3 hits in 122,245 (model, later token) pairs, none a leak: each is a close ($57.08 on 2018-06-01, $53.26 on 2019-03-22,
+  $55.99 on 2021-07-09) equal to a later quarter's gross margin in percent; positive control: the latest print's tokens in 209 of 209
+  models. **Forward references:** 0 in 80 facts. **Self-text scan:** 0 misses in 1,230 tokens (77 filings; the first pass's 4 misses were
+  the carried FY2008-FY2009 row and two year-ago inventories, whose filings, the Q4 2009 and Q1-Q2 2017 releases, were then fetched).
+- **Regression:** the 522 dates of 2008-2017 rebuild byte for byte; the shared code changed only by INTC's own firewall plants and eleven
+  anachronism terms that no model contains.
+- FIREWALL
+
+Seen in the build (method behaviour, not tuned). The window holds 2008-2021 days on Intel's own earnings, its median 12.0x-13.2x:
+- **CHEAP 134, FAIR 50, RICH 25 of 209 dates;** legacy tiers BUY 113, ACCUMULATE 45, WATCHLIST 26, AVOID 25.
+- **FY17E on the Q3 2017 guide's $2.93** (2018-01-05 to 2018-01-19, 3 dates): 14.8-15.3x around 12.6x: FAIR.
+- **FY18E on the GAAP guides** ($3.30 to $4.52, 2018-01-26 to 2019-01-18, 52 dates): the guided margin step from FY2017's 28.58% (to 28%,
+  29%, 30.5%, 33%); RICH on 9 dates of February-April 2018 at 14.8-15.8x on $3.30, FAIR 16 as the guide rises to $3.79, CHEAP 27 from
+  2018-07-27 ($4.10, then $4.52: 9.9-12.1x).
+- **FY19E** ($4.35 to $4.42, 2019-01-25 to 2020-01-17, 52 dates): 10.6-13.6x around 12.1-12.5x, the guided margins (30-32%) under FY2018's
+  32.91%: CHEAP 45, FAIR 7.
+- **FY20E** (2020-01-24 to 2021-01-15, 52 dates): $4.71 (CHEAP 10, FAIR 3), the 13 withdrawal dates on FY19's $4.71 with no step (CHEAP
+  13), then $4.53 and $4.55 (CHEAP 25, FAIR 1 on 2021-01-15).
+- **FY21E** (2021-01-22 to 2021-12-31, 50 dates): FY20's $4.94 rolls over for 9 dates (FAIR 6, CHEAP 3); the GAAP $4.00 with the VLSI
+  charge makes $55-68 14.0-17.1x, RICH on 16 dates to 2021-07-09, FAIR 14 from 2021-07-16 ($4.09), CHEAP on the 11 from the Q3 2021
+  release ($4.50: 10.8-11.4x).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_intc_1821.py`; no outcome consulted):
+- **every signal at its BEAR value:** 151 classes (CHEAP to RICH 101, FAIR to RICH 50), no tier; **at XBULL:** 32 (FAIR to CHEAP 25,
+  RICH to FAIR 7);
+- **the 2018-2021 fiscal-year outlooks unused** (the last full year's EPS rolls over, no margin step): 74 classes, 77 tiers; **the GAAP EPS
+  guides read without the margin step:** 1 class, 5 tiers;
+- **a five-year P/E window:** 50 classes (FAIR to CHEAP 33, RICH to FAIR 17), 86 tiers;
+- **FY2017 at a derived $3.12** (without the tax reform; no filing prints it): 48 classes (CHEAP to FAIR 23, FAIR to RICH 18, CHEAP to
+  RICH 7), 58 tiers: the batch's EPS call;
+- **the non-GAAP EPS guides:** 40 classes (FAIR to CHEAP 23, RICH to FAIR 16, RICH to CHEAP 1), 48 tiers;
+- **the Q3 2019 guide with the pending deals unused:** 13 classes, 12 tiers; **the fiscal-year revenue guides as BASE:** 10 classes;
+  **no revenue guide used:** 7 classes, 24 tiers; **FY2008 and FY2009 at GAAP:** 6 classes, 20 tiers; **the 8-K of 2021-03-23's FY2021
+  guide unused:** 3 classes; **the Q1 2020 withdrawal unread:** no class, 6 tiers.
+
+Judgement calls that could carry hindsight:
+- the GAAP operating margin guides read as method r2's guided step and the GAAP EPS guides as current-FY EPS (74 classes if neither is
+  used; the step alone 1), the non-GAAP columns left out (40 classes);
+- FY2017 at GAAP $1.99 with the tax reform's $5,444M (48 classes at a derived $3.12);
+- the Q1 2020 "not providing full-year guidance" read as a withdrawal (no class, 6 tiers);
+- the Q3 2019 guide with the then pending deals used as published (13 classes);
+- the signals, the AVGO, NVDA and MU set reused by a builder who knows Intel's 2018-2021 (151 classes at BEAR);
+- CLOUD read as out of scope on the FY2017-FY2020 10-Ks' shift of workloads to the cloud (untested: the engine has no theme factor), EV
+  and CRYPTO out of scope, and CYCLICAL from the FY2020 10-K's enterprise sentence (label only);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/INTC/FINDINGS.md`: hypotheses, never inputs.
+
 ## AMD (Advanced Micro Devices, Inc.): the fifty-ninth ticker, in staging, 2008-2009
 
 The AMD series is built apart from the other fifty-eight and shares nothing with them but the machinery: its own fact sheet
