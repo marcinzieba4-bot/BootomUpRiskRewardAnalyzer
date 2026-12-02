@@ -93,3 +93,55 @@ CHEAP 26 +16.7% (-9.4), 4 of 26; 2011 CHEAP 52 +47.5% (+21.5), 39 of 52; 2012 CH
 ## Not concluded
 
 Four years of one stock, through one business-model transition; none of the above is a rule.
+
+# ADBE retrospective, 2014-2017: findings (HINDSIGHT)
+
+Computed from `outcome.json` after all 208 models of 2014-01-10 to 2017-12-29 were built, validated, committed and firewall-tested
+(retro/README.md, "ADBE 2014-2017"). Hypotheses for the live model, never inputs: no rule, parameter or encoding changes because of them.
+
+## The numbers
+
+Medians by class and half-year (`retro/generators/adbe/findings_tables.py --from 2014-01-01 --to 2017-12-31`):
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 28 | +72.1 | +55.8 | +110.6 | +85.6 | +194.4 | +156.6 | +93.0 | -25.5 | 28/28 |
+| FAIR | 12 | +72.5 | +55.0 | +96.5 | +73.7 | +199.8 | +161.6 | +77.8 | -25.5 | 0/12 |
+| RICH | 168 | +25.4 | +20.6 | +76.2 | +54.8 | +170.1 | +130.1 | +46.5 | -22.7 | 0/168 |
+| 2014 H1 | 25 | +17.9 | +5.7 | +47.6 | +35.7 | +98.0 | +64.6 | +32.3 | -22.7 | 0/25 |
+| 2014 H2 | 27 | +22.6 | +21.3 | +41.8 | +28.9 | +127.0 | +88.1 | +30.7 | -22.7 | 0/27 |
+| 2015 H1 | 25 | +21.6 | +23.1 | +71.9 | +53.5 | +188.0 | +153.9 | +38.1 | -22.7 | 0/25 |
+| 2015 H2 | 27 | +19.8 | +14.5 | +86.5 | +57.4 | +197.3 | +155.1 | +50.0 | -22.7 | 0/27 |
+| 2016 H1 | 25 | +40.8 | +21.5 | +142.3 | +103.3 | +186.1 | +140.8 | +82.8 | -10.2 | 0/25 |
+| 2016 H2 | 27 | +52.5 | +36.7 | +144.9 | +109.8 | +185.7 | +143.5 | +105.2 | -10.2 | 3/27 |
+| 2017 H1 | 26 | +73.0 | +56.2 | +108.6 | +83.0 | +181.1 | +148.0 | +91.6 | -25.5 | 24/26 |
+| 2017 H2 | 26 | +67.0 | +50.0 | +83.5 | +61.8 | +196.9 | +156.9 | +71.3 | -25.5 | 1/26 |
+| all | 208 | +29.5 | +23.2 | +85.8 | +61.0 | +175.3 | +135.2 | +53.3 | -22.7 | 28/208 |
+
+2-year scenario landing by class: CHEAP BULL 28, FAIR BULL 12, RICH BULL 26, RICH XBULL 142
+
+By class and year (2-year total return median, against SPY, call hits, 2-year landing): 2014 RICH 52 dates +43.7% (+30.9 points), 0 of
+52, all XBULL; 2015 RICH 52 +76.9% (+55.0), 0 of 52 (XBULL 48, BULL 4); 2016 RICH 49 +143.4% (+105.5), 0 of 49; 2016 CHEAP 3 +116.7%
+(+101.5), 3 of 3; 2017 CHEAP 25 +110.4% (+83.3), 25 of 25; 2017 FAIR 12 +96.5% (+73.7), 0 of 12; 2017 RICH 15 +76.4% (+53.9), 0 of 15.
+
+## What the series suggests (hypotheses)
+
+- **GAAP EPS through the subscription transition called RICH on 168 dates, and every one missed.** The models priced Adobe at 132-273x
+  FY2014's $0.27 point and FY14's $0.53, then 62-88x FY15's $1.24, against a ten-year median of 26-35x; over the next two years the stock
+  returned a median +76.2% (+54.8 points against SPY), and 142 of the 168 landed above XBULL. It is the 2013 pattern again, longer: the
+  ratable model depressed GAAP EPS for three years while deferred revenue grew 23-39% a year. A recurring-revenue or deferred-revenue
+  reading during a disclosed business-model change is a hypothesis for a later method version, to be tested on other tickers'
+  transitions, never fitted on ADBE.
+- **The one filed target was the turning point of the class.** From the Q4 FY16 release's exhibit 99.2 (FY2017 GAAP EPS ~$2.85) the
+  multiple fell to 36x on the print, against a median the transition years had lifted to 35-40x, and the CHEAP dates that followed hit 28 of 28
+  (+110.6% over two years). Without the exhibit, 30 of those classes would have been RICH (`sens_adbe_1417.py`). Whether Adobe's unfiled
+  website targets of 2014-2016 would have turned the class earlier is unknown: they were not read.
+- **The window's own transition years made the median rise.** A five-year P/E window moves 74 classes, all from 2015-12-31, 62 of them away
+  from RICH; in hindsight that is the better side, but the five-year window has moved other tickers the other way. Not a rule.
+- **BEAR was never close.** FY2013's -66.3%/yr fall set BEAR on every date; no date landed on BEAR or BASE at two years (BULL 66, XBULL
+  142). The worst-year rule reads a transition year as a downside scenario; a hypothesis only.
+- **The revised Q4 FY14 print and FY2014's standing point changed no class**: 2014-2015 were RICH on any of the EPS figures in reach.
+
+## Not concluded
+
+Four more years of one stock through one business-model transition (seven with 2013); none of the above is a rule.

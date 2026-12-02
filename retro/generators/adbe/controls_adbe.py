@@ -9,7 +9,9 @@ after it changes (a fact that changes nothing is 'inert').
 
 Each print's deferred revenue is raised (its raw figure, the derived fields re-derived) and its quarter EPS raised by $0.01, each
 Q4 print's full-year EPS by $0.10, each vintage's last-year EPS and revenue, each next-quarter revenue range by $50M (re-derived),
-each fiscal-year GAAP EPS range by $0.10, each fiscal-year operating margin target by 1 point and each revenue growth target by 5.
+each fiscal-year GAAP EPS range by $0.10, each fiscal-year operating margin target by 1 point and each revenue growth target by 5; from
+2014 each restated print's revised quarter EPS by $0.01 (from the revising filing's date).
+    python3 retro/generators/adbe/controls_adbe.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31 --built
 """
 import argparse
 import contextlib
@@ -74,6 +76,9 @@ for i, p in enumerate(facts0["prints"]):
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(
                            eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
+    if p.get("restated") and inside(p["restated"]):     # (ADBE 2014-2017) a print its own later filing revises
+        cs.append((f"{p['quarter']} restatement of {p['restated']['published']}, quarter EPS +$0.01", p["restated"]["published"],
+                   lambda f, i=i: f["prints"][i]["restated"].update(eps_q=round(f["prints"][i]["restated"]["eps_q"] + 0.01, 2))))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         y = max(v["eps_normalized"])

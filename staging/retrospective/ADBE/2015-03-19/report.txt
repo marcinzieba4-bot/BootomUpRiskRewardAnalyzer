@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ADBE  ·  Adobe Systems Incorporated  ·  $77.14  ·  RETROSPECTIVE as of 2015-03-19
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.34  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2015-03-19; latest print Q1 FY15 (March 17)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Digital Media                 $  2.89  $ 2.89  $ 3.41    +0.00    +0.52
+    -0.9% revenue in FY14
+  Digital Marketing             $  1.50  $ 1.50  $ 1.77    +0.00    +0.27
+    +10.3% revenue in FY14
+  Print and Publishing          $  0.21  $ 0.21  $ 0.25    +0.00    +0.04
+    -5.9% revenue in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4.60  $ 4.60  $ 5.43    +0.00    +0.83
+  FY2015E = FY14 $4.147B × (1 + 10.9%: the Q1 FY15 revenue growth (no Q2 FY15 target in a filing), YoY, applied to the year (no FY15 revenue target in numbers)); split pro rata to FY14 segment revenue (FY2014 10-K)
+  Q1 FY15 (March 17): revenue $1.109B +10.9% YoY (+3.3% QoQ); deferred revenue $1.183B +34.3%; R&D + S&M + G&A -0.7%;
+  gross margin 84.96% (-18.9bp); operating margin 15.60% (+772.6bp); EPS $0.17 vs $0.09
+  Revenue: revenue $1,109.2M vs $1,000.1M a year earlier, $1,073.3M the quarter before; deferred revenue $1,183.3M (2015-02-27) vs $881.1M a year earlier, current and long-term (the balance sheets); GAAP diluted EPS $0.17 vs $0.09; diluted shares 507.5M
+  Q2 FY15 outlook: Q2 FY15: no revenue target in a filing ('Earnings documents, including Adobe management’s prepared conference call remarks with slides, financial targets and an investor datasheet are posted to Adobe’s investor relations website in advance of the conference call for reference.', Q1 FY15 release: the targets are on the company's website, not filed, so unused); the latest quarter's revenue growth stands in (the UNP rule); FY15 targets (Q4 FY14 release, Q1 FY15 release): no FY15 EPS target in numbers yet; no FY15 revenue target in numbers; the release files no target: the Q2 FY15 targets are on the company's website, not in a filing, so they give no field (the V 'outlook_elsewhere' reading); no FY15 margin target in numbers, so no guided step
+
+  FY2015E EPS check:  $4.600B × 8.7% pre-tax × (1−25.7%) ÷ 0.507B  =  $0.59  (FY2015E: no fiscal-year EPS target in a filing (the Q1 FY15 release says the targets were posted on the company's website, not filed), FY14's $0.53 stands)
+  FY2017E BEAR check: $4.600B × 8.7% ÷ 0.508B  =  $0.59  (scenario $0.06)
+  FY2017E BULL check: $5.430B × 9.1% ÷ 0.508B  =  $0.72  (scenario $0.65)
+  Every 1pp of pre-tax margin ≈ $0.067 EPS ≈ $2.07/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-5.0%    ≥15.0%    ≥31.0%    +10.9%  ◦ BASE  ██░░
+  Deferred revenue growth               -49.0%   ≥-11.0%    ≥27.0%   ≥141.0%    +34.3%  ▲ BULL  ███░
+  Gross margin change                 -1240.0bp  ≥-560.0bp  ≥120.0bp  ≥410.0bp   -18.9bp  ◦ BASE  ██░░
+  Opex growth less revenue             +29.0pp   ≤15.0pp    ≤1.0pp  ≤-12.0pp   -11.6pp  ▲ BULL  ███░
+  Operating margin change             -3440.0bp  ≥-1560.0bp  ≥310.0bp  ≥1160.0bp  +772.6bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.54 / 4.00  (back-solved from $77.14 + 15% hurdle)
+  SCA adjustment:    -0.00  ·  EPP-distance adj -0.30  →  Adj composite 2.20  →  Gap -1.34  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue +2.3%, gross margin 85.0%; Q1 deferred revenue +34.3% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 145.5x FY15E vs a 30.7x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 FY15 revenue growth (no Q2 FY15 target in a filing) +10.9% vs a 11.0% 9-yr median  (-0.01 × 20%  =  -0.002)
+    +  Cash, cash equivalents and short-term investments $3.177B (Q1 FY15), debt $1,901.6M (the balance sheet's long-term 'Debt' line), FY14 free cash flow $1.139B (net cash provided by operating activities $1,287.5M less purchases of property and equipment $148.3M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +10.9%    -25.0%  -35.9%  Creative and document software sales …
+  Deferred revenue growth               +34.3%    -49.0%  -83.3%  Maintenance and upgrade plans stop gr…
+  Gross margin change                  -18.9bp  -1240.0bp  -1221.1bp  Hosted services, OEM royalties or amo…
+  Opex growth less revenue             -11.6pp   +29.0pp  +40.6pp  R&D, sales and marketing and G&A do n…
+  Operating margin change             +772.6bp  -3440.0bp  -4212.6bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$8.36  (model)  /  $1.13 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: revenue went from +3.0% (Q4 FY14) to +10.9% YoY (Q1 FY15), +3.3% on the quarter before;
+  the bear case needs deferred revenue (+34.3% YoY now) and the operating
+  margin (+772.6bp now) giving way. A slowdown shows up in the next quarter's revenue target first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.53  (FY2015E: no fiscal-year EPS target in a filing (the Q1 FY15 release says the targets were posted on the company's website, not filed), FY14's $0.53 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2005 21.8x, 2006 31.2x, 2007 25.7x, 2008 13.1x, 2009 21.9x, 2010 16.8x, 2011 13.8x, 2012 17.0x, 2013 67.4x, 2014 109.6x, 2015 132.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $11.13/share
+  Current $77.14 vs Updated EPP $11.13:  +593%  ⚠ far above floor — large drawdown room
+  Bear $1.13 vs Updated EPP $11.13:  -90%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -5.0      -15.9   BASE floor (vs +11 now)
+  Deferred revenue growth                      -11.0      -45.3   BASE floor (vs +34 now)
+  Gross margin change                         -560.0     -541.1   BASE floor (vs -19 now)
+  Opex growth less revenue                      15.0      +26.6   BASE floor (vs -12 now)
+  Operating margin change                    -1560.0    -2332.6   BASE floor (vs +773 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.53 × (1+8.9%)² = $0.63
+  At 30x P/E (conservative):  $18.85/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $18.85  (▼58.29 from $77.14)
+  Conservative total return:  -76% over 2yr  = -38%/yr
+
+  8.9% EPS growth is what is left once the premium multiple (145.5x)
+  mean-reverts to 30x. Breakeven at 30x needs FY2017E EPS of $2.57,
+  i.e. 120.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $57.15  –  $80.30  (at 86th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         25% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.19
+  1-sigma range (1yr):  $57.55  –  $96.73  ($77.14 ± 25%)
+  2-sigma range (1yr):  $37.95  –  $116.33
+  ────────────────────────────────────────────────────────────
+  Bear $1.13 requires:  ~3.9σ price move  (unusual — requires fundamental break)
+  A software company priced on its growth: the stock is +32% off its May
+  low (52 weeks) while revenue went from +3.0% (Q4 FY14) to +10.9% YoY (Q1 FY15), +3.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.06   18.8x  $   1.13     9.3%      2.1%    +7.2pp  EPS -66.3%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE        0.65   30.7x  $  19.96    32.4%      7.2%   +25.2pp  EPS +10.9%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        0.65   47.5x  $  30.88    49.1%     25.0%   +24.1pp  EPS +10.9%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.20  117.8x  $ 141.36     9.3%     65.8%   -56.5pp  EPS +50.3%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $34.83  /  Market EV: $102.14  /  Current: $77.14
+  Conservative EV (2yr, ④): $18.85 + $0.00 divs = $18.85 total value
+  Downside (→ Bear $1.13): 98.5%   Upside (→ Bull $30.88): -60.0%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $77.14 the market needs $102.02 in two years —
+  above the BULL case. That is a market composite of 3.54 against a model
+  read of 2.20: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +593%    -1.34  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +593%    -0.94  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +593%    -1.57  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +593%    -1.30  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +593%    -1.38  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +593%    -1.04  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +506%    -1.34  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +593%    -1.24  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY15 print (June) — revenue against the Q1 FY15 revenue growth (no Q2 FY15 target in a filing): +10.9% YoY
+  (2) Deferred revenue — +34.3% YoY in Q1 FY15: maintenance and upgrade plans billed ahead of revenue
+  (3) A numeric FY15 EPS target — none yet (quarterly targets only)
+  (4) Operating expenses — R&D, sales and marketing and G&A -0.7% against revenue +10.9% in Q1 FY15 (-11.6pp)
+  (5) Capital structure at 146x — repurchases $0.60B in FY14 (purchases of treasury stock); no dividend
+  ✕ AVOID  |  EPP floor $11.13  |  ADD below ~$16.97  |  TRIM above $30.88
+════════════════════════════════════════════════════════════════════════
+

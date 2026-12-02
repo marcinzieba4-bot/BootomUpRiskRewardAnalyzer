@@ -40,6 +40,16 @@ themes are live, neither scoped to Adobe's business (OFFSHORE: IT services; CLOU
 data-center outsourcing); the "why" quotes each scope and the 10-K's own cloud words (Adobe's own SaaS delivery model), and the watch
 list stays empty (the CRM reading; text only).
 
+From 2014 (retro/README.md, "ADBE 2014-2017"): the same rules on the FY2013-FY2016 10-Ks and the Q1 FY14 to Q4 FY17 releases. Every
+release of the range but one files no target (the targets were posted on the website: 'outlook_elsewhere', no field); the Q4 FY16
+release's exhibit 99.2 files the FY2017 GAAP EPS point (~$2.85), the FY2017 revenue (~$6.950 billion, the segment bridge only) and the Q1
+FY17 revenue point (~$1.625 billion, BASE against the year-ago quarter). A print its own later filing revises takes the revised figures
+from that filing's date (the JPM, SCHW, NFLX and INTC 'restated' encoding): the FY2014 10-K's Q4 FY14 sales and marketing ($19.5 million
+lower than the release), operating income and EPS. ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12)
+join OFFSHORE and CLOUD as live themes, none scoped to Adobe's business: the "why" quotes each scope and the vintage 10-K's own words on
+each (online commerce its customers do, Adobe Primetime's pay-TV and online video tools, its offices' climate exposure), or says which
+words the 10-K lacks, and the watch list stays empty (text only).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Adobe released after the close, so a print is dated the next trading day.
 
@@ -157,6 +167,20 @@ def check_guide(g):
         assert g["eps_guide"][0] <= g["eps_guide"][1], g["doc"]
 
 
+def as_restated(p, as_of):
+    """(ADBE 2014-2017) a print its own later filing revises takes the revised figures from that filing's date (the JPM, SCHW, NFLX
+    and INTC 'restated' encoding): Q4 FY14, the FY2014 10-K's sales and marketing, operating income and EPS."""
+    r = p.get("restated")
+    if not r or r["published"] > as_of:
+        return p
+    q = {**p, "raw": {**p["raw"], **r["raw"]}, "eps_q": r["eps_q"], "restated_note": r["note"], "restated_sources": r["sources"]}
+    for k in ("op_margin", "op_margin_bp", "opex_pct", "opex_gap_pp"):
+        q[k] = r[k]
+    q["eps_note"] = f"GAAP diluted EPS ${r['eps_q']:.2f} vs ${p['eps_q_prior']:.2f}"
+    check_print(q)
+    return q
+
+
 def on_basis(facts, as_of):
     """The fact sheet with every per-share fact on the AS_OF share basis: a split effective on or before AS_OF divides per-share values
     whose share basis predates it and multiplies share counts by it (the NVDA and CRM helper). A figure's basis is its filing's date: a
@@ -222,6 +246,7 @@ def build(as_of, facts, raw, spx, engine, out):
         check_guide(g)
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
+    facts = {**facts, "prints": [as_restated(p, as_of) if p["published"] <= as_of else p for p in facts["prints"]]}
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for v in facts["history_vintages"]:
         assert v["fiscal_year"] == "ends on the Friday closest to November 30"
@@ -375,7 +400,10 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  deferred revenue and the operating margin.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+        (as_of, live, "a theme with no encoding is live: decide its encoding first")
     if len(live) == 1:
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a software company on this date (OFFSHORE, the one "
                "theme live, is scoped to IT services; Adobe sells software licenses, not delivery hours), so the watch list is empty and "
@@ -387,6 +415,30 @@ def build(as_of, facts, raw, spx, engine, out):
                f"Adobe sells creative, document and marketing software, not delivery hours, hardware, storage, databases or data-center "
                f"outsourcing, and the {h['published_note']}'s own cloud words are its own delivery model ('{h['cloud_quote']}' "
                f"'... {h['cloud_trend_quote']}'), so the watch list is empty and these words stay here (the CRM reading)")
+    if len(live) > 2:   # (ADBE 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION: out of scope, the 10-K's own words quoted (text only)
+        tw, doc10k = h["theme_words"], h["published_note"]
+        scopes = "; ".join(f"{k}: '{sc}'" for _, k, sc in live)
+        reads = []
+        for _, k, _sc in live[2:]:
+            if k == "ECOMMERCE":
+                reads.append(f"ECOMMERCE: Adobe sells software, not goods in stores; the {doc10k}'s commerce words are its customers' online "
+                             f"commerce ('{tw['ECOMMERCE']}')" if tw["ECOMMERCE"] else
+                             f"ECOMMERCE: Adobe sells software, not goods in stores, and the {doc10k} has no e-commerce words")
+            elif k == "STREAMING":
+                reads.append(f"STREAMING: Adobe owns no TV network or pay-TV bundle; the {doc10k}'s video words are Adobe Primetime, tools it "
+                             f"sells to content programmers and distributors ('{tw['STREAMING']}'"
+                             + (f" '{tw['STREAMING_PAYTV']}'" if tw.get("STREAMING_PAYTV") else "") + ")")
+            else:
+                reads.append(f"ENERGY_TRANSITION: Adobe holds no oil, gas or coal reserves and refines nothing; the {doc10k}'s climate words "
+                             f"are its own offices' exposure ('{tw['ENERGY_TRANSITION']}' '{tw['ENERGY_TRANSITION_2']}')"
+                             if tw["ENERGY_TRANSITION"] else
+                             f"ENERGY_TRANSITION: Adobe holds no oil, gas or coal reserves and refines nothing, and the {doc10k} has no "
+                             "climate, greenhouse, oil or gas words")
+        why = (h["why"] + f"; {len(live)} disruption themes in taxonomy_eras.json are live on this date, none scoped to Adobe's business "
+               f"({scopes}): Adobe sells creative, document and marketing software, not delivery hours, hardware, storage, databases or "
+               f"data-center outsourcing, and the {doc10k}'s own cloud words are its own delivery model ('{h['cloud_quote']}' "
+               f"'... {h['cloud_trend_quote']}'); " + "; ".join(reads) + "; so the watch list is empty and these words stay here (the CRM "
+               "reading, text only)")
     cat4 = (f"(4) Operating expenses — R&D, sales and marketing and G&A {latest['opex_pct']:+.1f}% against revenue "
             f"{latest['sales_pct']:+.1f}% in {latest['quarter']} ({latest['opex_gap_pp']:+.1f}pp)")
 
@@ -398,7 +450,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company, exchange = h["company"], h["exchange"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + guide_ids + guide_src + split_ids)
+           + [public[i - 1]["source"]] + guide_ids + guide_src + split_ids + (latest.get("restated_sources") or []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, ADBE and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/ADBE/history",
@@ -411,7 +463,8 @@ def build(as_of, facts, raw, spx, engine, out):
                    "gross_margin_bp", "op_margin", "op_margin_bp", "opex_pct", "opex_gap_pp", "eps_q", "eps_q_prior")
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['deferred_note']}; {latest['eps_note']}; {latest['shares_note']}"
-                + (f"; {latest['note']}" if latest.get("note") else ""))
+                + (f"; {latest['note']}" if latest.get("note") else "")
+                + (f"; {latest['restated_note']}" if latest.get("restated_note") else ""))
     R = repr
     head = f'''#!/usr/bin/env python3
 """
