@@ -45573,7 +45573,10 @@ Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 208 dates**, with no warning.
 - **Regression:** the 314 dates of 2008-2013 rebuild byte for byte; the shared code touched is `firewall.py` (AMD's plant) and
   `taxonomy_eras.json` (four terms in no earlier model).
-- **Firewall** (run after the build was committed, before any outcome): pending (FIREWALL)
+- **Firewall** (run after the build was committed, before any outcome): passes at the 26 cutoffs above (every print, vintage, guide,
+  the listing notice and its effective day, the July 2015 estimate, ECOMMERCE's, STREAMING's and ENERGY_TRANSITION's live dates and
+  2018-01-01), 0 files changed and no planted text (316 to 522 dates each), with the earlier plants (a planted later listing among them)
+  and planted readings for the 2015 themes. A full rebuild is byte-identical.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP 137, RICH 62, FAIR 9 of 208 dates** (legacy tier BUY 133, ACCUMULATE 7, WATCHLIST 9, AVOID 59): CHEAP on every date from
