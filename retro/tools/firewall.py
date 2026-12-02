@@ -1649,15 +1649,6 @@ try:
         for y in sorted(yrs) if pl else []:
             f["guides"].append({**copy.deepcopy(pl[-1]), "fy_revenue": {"fy": y, "quote": "PLANTED", "growth_pct": [-50.0, -40.0],
                                                                          "reading": "PLANTED"}})
-        # (INTC 2010-2013) the planted full year restates the year before ('prior_eps'), and every print public before CUTOFF gets a
-        # later restatement ('restated') with absurd figures; a restatement already public stays
-        fa["prior_eps"] = {"fy": y0 - 1, "eps": 9.99, "was": v0["eps_normalized"].get(str(y0 - 1)), "source": last["source"],
-                           "note": "PLANTED"}
-        for p in [p for p in f["prints"] if p["published"] < cutoff and not (p.get("restated") or {}).get("published", "9") <= cutoff]:
-            p["restated"] = {"published": later, "source": p["source"], "raw": {"gross_profit_m": 1.0, "op_income_m": -99.0,
-                             "inventory_m": 99.0}, "eps_q": 9.99, "gross_margin": 1.0, "gross_margin_bp": -999.0, "op_margin": -50.0,
-                             "op_margin_bp": -999.0, "inventory_b": 0.099, "inventory_pct": 99.0, "inventory_gap_pp": 99.0,
-                             "note": "PLANTED", "sources": [p["source"]], "rows": ["PLANTED"]}
     if TICKER == "CMCSA":  # absurd full-year actuals on the planted print, for the year after the latest vintage before CUTOFF
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in v0["eps_normalized"]) + 1
