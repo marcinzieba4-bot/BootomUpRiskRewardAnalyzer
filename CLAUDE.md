@@ -1743,7 +1743,7 @@ touching either directory.
   data center products serve (`cloud_quote`, quoted by the builder from the live date, text only); Skylake, Kaby Lake and Mobileye join
   the anachronism list; CHEAP on all 209 dates (BUY 196); a five-year window moves 61 classes, the signals at BEAR 38, FY2008-FY2009 at
   GAAP 20; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "INTC 2010-2013").
-  AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2017-12-29 so far),
+  AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery
   (`build_amd.py`, `amd_engine.py.tmpl`, `retro/generators/amd/`) with AMD's fiscal calendar (the last Sunday in December to FY2006, the
   last Saturday from FY2007) and calendar-quarter labels; NYSE: AMD and its name on every date; prices as traded (Yahoo's one factor, the
@@ -1789,7 +1789,24 @@ touching either directory.
   ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's own words and out of scope (`theme_reading`, text only), CLOUD as before,
   DURABLE; FreeSync, Carrizo, Radeon Technologies Group and THATIC join the anachronism list; CHEAP 137, RICH 62, FAIR 9 of 208 dates; a
   five-year window and the signals at BEAR move 31 classes each; built in a new session without opening the 2008-2013 outcomes or
-  findings (retro/README.md, "AMD 2014-2017").
+  findings (retro/README.md, "AMD 2014-2017"). From 2018 (a full-data batch, `gen_amd_1821.py` appending to the 2008-2017 sheet, every
+  earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the FY2017-FY2020 10-Ks are four
+  more vintages (the ten fiscal years to the latest one; 2016-2017 on ASC 606 from the FY2018 10-K, earlier years as first published, a
+  seam; the 8-K of 2018-02-27's ASC 606 tables are images, text only); GAAP diluted EPS, the one-off tests on each Q4 release's listed
+  reconciliation lines summed: FY2017 ($0.04; the THATIC licensing gain read as recurring), FY2018 ($0.32), FY2019 ($0.30) and FY2020
+  ($2.06, with the $1,301M valuation allowance release: $1,233M of net benefits against $1,257M without them, kept by $24M, the AMD
+  FY2011 rule; the batch's largest call, 49 classes if excluded on the tax benefit alone) are kept; the Q4 2018 release republishes FY2017
+  on ASC 606 as a loss ($(0.03)), a gap from that print (`fy_actual.restates`, new in `build_amd.py`); so FY11's $0.67, then FY17's $0.04
+  (from 2018-01-31), FY18's $0.32, FY19's $0.30 and FY20's $2.06 anchor (the rollover rule: no EPS guide); every release guides the next
+  quarter's revenue as "approximately $X billion, plus or minus $Y million" (`level_stated`, the NVDA level rule, against the year-ago
+  quarter from its own release: the 2018 guides' stated ASC 606 rates display only, a seam, 11 classes), the Q3 2020 release before the
+  open; the fiscal-year revenue growth guides (from Q4 2019 in numbers) set the segment bridge only (`fy_revenue`, the ADBE rule); no
+  dividend, the 2021 repurchase program text; DURABLE, every live theme out of scope on the 10-Ks' own words, EV (autonomous driving an
+  application of AMD's GPUs) and CRYPTO (cryptocurrency mining a source of GPU demand, the NVDA reading) included (`theme_reading`, text
+  only); the Xilinx merger (agreed 2020-10-26) text only; Radeon VII, CDNA, AMD Instinct, Infinity Cache, Smart Access Memory, FidelityFX
+  and 3D V-Cache join the anachronism list; CHEAP 29, FAIR 36, RICH 144 of 209 dates (RICH on every date from 2018-04-27 to 2021-01-22,
+  CHEAP or FAIR on FY20's $2.06 after); FY2020 at a derived $0.99 moves 38 classes, a five-year window 29, the signals at BEAR 28, FY2017
+  excluded 12; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "AMD 2018-2021").
   ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the CRM machinery (`build_adbe.py`,
   `adbe_engine.py.tmpl`, `retro/generators/adbe/`) with Adobe's fiscal calendar (the year ends on the Friday closest to November 30, each
