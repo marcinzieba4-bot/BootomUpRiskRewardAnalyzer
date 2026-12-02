@@ -1715,7 +1715,7 @@ touching either directory.
   10-K calls the business cyclical), no live theme; Intel Atom, Core i7 and nine later names join the anachronism list; CHEAP 84, FAIR 21 of
   105 dates (BUY 60); a five-year window moves 83 classes, the signals at BEAR 29; any INTC profile in `data/business_profiles.json`,
   `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "INTC").
-  AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2009-12-31 so far),
+  AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery
   (`build_amd.py`, `amd_engine.py.tmpl`, `retro/generators/amd/`) with AMD's fiscal calendar (the last Sunday in December to FY2006, the
   last Saturday from FY2007) and calendar-quarter labels; NYSE: AMD and its name on every date; prices as traded (Yahoo's one factor, the
@@ -1735,6 +1735,20 @@ touching either directory.
   Radeon Instinct, EPYC, Threadripper, Infinity Fabric and RDNA join the anachronism list; CHEAP and BUY on all 105 dates, robustness 8
   of 8; FY2003 a gap only with FY2000's $2.95 kept moves 30 classes (the largest call), no other tested encoding any; any AMD profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input; the INTC, IBM
-  and ADBE batches are separate (retro/README.md, "AMD").
+  and ADBE batches are separate (retro/README.md, "AMD"). From 2010 (a full-data batch, `gen_amd_1013.py` appending to the 2008-2009
+  sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused; the FY2009-FY2012 10-Ks are four
+  more vintages (years their five-year data no longer print carried); GAAP diluted EPS from continuing operations, the one-off tests on
+  each Q4 release's listed lines summed: FY2009 ($0.45, the $1,242M Intel settlement) and FY2010 ($0.64, the $325M GLOBALFOUNDRIES
+  deconsolidation gain and the $283M Samsung settlement; GLOBALFOUNDRIES' $462M share of results read as recurring) are excluded by the
+  mirror test, FY2011 ($0.67; the $492M dilution gain against the impairment and charges, $150M net against $345M) is kept, FY2012
+  ($(1.60)) is a loss; FY2006-FY2010 stay gaps (the MU 2010-2013 encoding), so FY05's $0.37 anchors to 2012-01-20 and FY11's $0.67 from
+  the Q4 2011 print; GLOBALFOUNDRIES consolidated in 2009, equity method in 2010, cost method from 2011, as published; the next-quarter
+  revenue outlook is words to the Q1 2011 release (the Q3 2010 'approximately flat' read as 0%), then a sequential change plus or minus
+  an amount read as a range (the NVDA level rule), and the preliminary-results 8-Ks of 2011-01-10 and 2012-10-11 estimate quarters just
+  ended (the TMO rule); the unfiled CFO commentary and Analyst Day guidance unused; no dividend; DURABLE, CLOUD (live 2012-10-30) out of
+  scope on the FY2011-FY2012 10-Ks' cloud words (AMD's own server market; the builder's theme clause, `cloud_quote`, text only); no
+  anachronism added; CHEAP and BUY on all 209 dates; FY2004-FY2005 taken out with the gap years once FY2011 returns moves 54 classes, a
+  five-year window 24, no other tested call any; built in a new session without opening the 2008-2009 outcomes or findings
+  (retro/README.md, "AMD 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
