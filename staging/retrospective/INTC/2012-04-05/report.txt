@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  INTC  ·  Intel Corporation  ·  $28.07  ·  RETROSPECTIVE as of 2012-04-05
+  Signal: ◉ BUY   Ratio B: 0.38x   Adj gap: +1.29  [UNDERVALUED]
+  Point-in-time: 11 sources, latest published 2012-04-05; latest print Q4 2011 (Jan 19)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenue, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2012E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  PC Client Group               $ 35.26  $35.26  $41.22    +0.00    +5.96
+    +16.7% revenue in FY11
+  Data Center Group             $ 10.09  $10.09  $11.79    +0.00    +1.70
+    +16.5% revenue in FY11
+  Other Intel architecture ope  $  4.98  $ 4.98  $ 5.83    +0.00    +0.85
+    +63.8% revenue in FY11
+  Software and services operat  $  1.86  $ 1.86  $ 2.18    +0.00    +0.32
+    +608.3% revenue in FY11
+  All other                     $  1.58  $ 1.58  $ 1.85    +0.00    +0.27
+    +23.8% revenue in FY11
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 53.77  $53.77  $62.87    +0.00    +9.10
+  FY2012E = FY11 $53.999B × (1 − 0.4%: the Q1 2012 revenue guide (Q4 2011 release), YoY, applied to the year (no FY12 revenue guide)); split pro rata to FY11 operating segment net revenue (FY2011 10-K)
+  Q4 2011 (Jan 19): revenue $13.887B +21.2% YoY (-2.4% QoQ); inventories +9.0%; R&D + SG&A +26.8%;
+  gross margin 64.46% (-17.9bp); operating margin 33.12% (-199.7bp); EPS $0.64 vs $0.56
+  Revenue: net revenue $13,887M vs $11,457M a year earlier, $14,233M the quarter before; inventories $4,096M (2011-12-31) vs $3,757M a year earlier (the release's prior year-end column); GAAP diluted EPS $0.64 vs $0.56; diluted shares 5,242M; the release's non-GAAP figures exclude 'certain acquisition accounting impacts and expenses related to acquisitions' (the deferred revenue write-down, inventory valuation adjustments and the amortization of acquisition-related intangibles, which recurs), so the figures are GAAP (the AVGO and PFE rule)
+  Q1 2012 outlook (Q4 2011 release): revenue $12,800.0M ±$500.0M, i.e. $12,300.0M-$13,300.0M ('Revenue: $12.8 billion, plus or minus $500 million.') against Q1 2011's $12,847.0M: -4.3% to +3.5% YoY; display only: none; no fiscal-year revenue, EPS or margin guide
+
+  FY2012E EPS check:  $53.770B × 32.9% pre-tax × (1−27.2%) ÷ 5.242B  =  $2.46  (FY2012E: no EPS guide in numbers, FY11's $2.39 stands)
+  FY2014E BEAR check: $53.770B × 32.9% ÷ 4.983B  =  $2.59  (scenario $0.90)
+  FY2014E BULL check: $62.870B × 33.3% ÷ 4.983B  =  $3.06  (scenario $3.45)
+  Every 1pp of pre-tax margin ≈ $0.075 EPS ≈ $1.41/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -55.0%   ≥-21.0%    ≥12.0%    ≥20.0%    +21.2%  ★ XBULL  ████
+  Gross margin change                 -2790.0bp  ≥-1330.0bp  ≥130.0bp  ≥700.0bp   -17.9bp  ◦ BASE  ██░░
+  Opex growth less revenue             +35.0pp   ≤19.0pp    ≤4.0pp   ≤-9.0pp    +5.6pp  ◦ BASE  ██░░
+  Inventory growth less revenue        +91.0pp   ≤47.0pp    ≤3.0pp  ≤-18.0pp   -12.2pp  ▲ BULL  ███░
+  Operating margin change             -4610.0bp  ≥-2230.0bp  ≥140.0bp  ≥860.0bp  -199.7bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   1.60 / 4.00  (back-solved from $28.07 + 15% hurdle)
+  SCA adjustment:    +0.14  ·  EPP-distance adj +0.20  →  Adj composite 2.89  →  Gap +1.29  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 net revenue +23.8%, gross margin 62.5%; Q4 gross margin 64.46% (-18bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 11.7x FY12E vs a 18.9x 10-yr median (23rd percentile of its own range)  (+0.45 × 25%  =  +0.113)
+    -  Growth vs own history: Q1 2012 revenue guide (Q4 2011 release) -4.3% to +3.5% vs a 12.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and short-term investments $10.246B, short-term and long-term debt $7.331B (Q4 2011), FY11 free cash flow $10.199B (net cash provided by operating activities $20,963M less additions to property, plant and equipment $10,764M), dividend $0.84 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +21.2%    -55.0%  -76.2%  PC builds and channel destocking cut …
+  Gross margin change                  -17.9bp  -2790.0bp  -2772.1bp  Underloaded factories, start-up costs…
+  Opex growth less revenue              +5.6pp   +35.0pp  +29.4pp  R&D and MG&A do not come down with re…
+  Inventory growth less revenue        -12.2pp   +91.0pp  +103.2pp  Inventory builds ahead of demand: wri…
+  Operating margin change             -199.7bp  -4610.0bp  -4410.3bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$22.90  (model)  /  $8.73 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: revenue went from +28.2% (Q3 2011) to +21.2% YoY (Q4 2011), -2.4% on the quarter before;
+  the bear case needs a downturn in gross margin (-17.9bp now)
+  and inventories (-12.2pp against revenue) giving way. A PC downturn shows up in the next quarter's revenue outlook and in
+  inventories first; the bear needs it in gross margin as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.39  (FY2012E: no EPS guide in numbers, FY11's $2.39 stands)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2002 18.3x, 2003 17.7x, 2004 16.6x, 2005 15.7x, 2006 19.6x, 2007 16.0x, 2008 11.9x, 2009 10.1x, 2010 8.7x, 2011 8.0x, 2012 10.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $35.85/share
+  Current $28.07 vs Updated EPP $35.85:  -22%  ✓ BELOW panic floor — deep-value zone
+  Bear $8.73 vs Updated EPP $35.85:  -76%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -21.0      -42.2   BASE floor (vs +21 now)
+  Gross margin change                        -1330.0    -1312.1   BASE floor (vs -18 now)
+  Opex growth less revenue                      19.0      +13.4   BASE floor (vs +6 now)
+  Inventory growth less revenue                 47.0      +59.2   BASE floor (vs -12 now)
+  Operating margin change                    -2230.0    -2030.3   BASE floor (vs -200 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.39 × (1+0.1%)² = $2.39
+  At 18x P/E (conservative):  $43.11/share
+  + Cumul. dividends (2yr):  +$1.73/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $43.11  (▲15.04 from $28.07)
+  Conservative total return:  +60% over 2yr  = +30%/yr
+
+  At 11.7x the multiple is already near its 18x median, so the conservative
+  case is a growth question: breakeven at 18x needs FY2014E EPS of $1.46,
+  i.e. -21.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $19.16  –  $28.45  (at 96th pct of range)
+  Annual dividend:      $0.84/share  (yield 3.0%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.85
+  1-sigma range (1yr):  $20.66  –  $35.48  ($28.07 ± 26%)
+  2-sigma range (1yr):  $13.25  –  $42.89
+  ────────────────────────────────────────────────────────────
+  Bear $8.73 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A microprocessor maker whose volumes follow PC builds: the stock is +46% off its August
+  low (52 weeks) while revenue went from +28.2% (Q3 2011) to +21.2% YoY (Q4 2011), -2.4% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.90    9.7x  $   8.73     8.4%     44.8%   -36.4pp  EPS -38.6%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct
+  BASE        2.49   18.9x  $  47.06    29.3%     41.2%   -11.9pp  EPS +2.1%/yr (Q1 2012 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        3.45   22.8x  $  78.66    52.4%     11.8%   +40.6pp  EPS +20.1%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.03   32.4x  $ 195.37     9.9%      2.2%    +7.7pp  EPS +58.8%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $75.11  /  Market EV: $36.93  /  Current: $28.07
+  Conservative EV (2yr, ④): $43.11 + $1.73 divs = $44.84 total value
+  Downside (→ Bear $8.73): 68.9%   Upside (→ Bull $78.66): 180.2%   Ratio B 0.38x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $28.07 the market needs $37.12 in two years —
+  at or below the BASE case. That is a market composite of 1.60 against a model
+  read of 2.89: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.38x     -22%    +1.29  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.20x     -22%    +1.52  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.54x     -22%    +0.88  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.36x     -22%    +1.31  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.41x     -22%    +1.26  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.38x     -22%    +1.59  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.38x     -35%    +1.29  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.38x     -22%    +1.36  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2012 print (April) — revenue against the Q1 2012 revenue guide (Q4 2011 release): -4.3% to +3.5% YoY
+  (2) Gross margin — -17.9bp in Q4 2011: factory loading, unit costs and start-up costs, what must hold if revenue does not
+  (3) The Q1 2012 guide — revenue $12,800.0M ±$500.0M, i.e. $12,300.0M-$13,300.0M (-4.3% to +3.5% YoY): Intel guides one quarter at a time, in revenue
+  (4) Inventories — +9.0% against revenue +21.2% in Q4 2011 (-12.2pp): factory loading and write-offs follow if orders slow
+  (5) Capital structure at 12x — 'During 2011, we repurchased 642.3 million shares of common stock at a cost of $14.1 billion.' (FY2011 10-K)
+  ◉ BUY  |  EPP floor $35.85  |  ADD below ~$40.00  |  TRIM above $78.66
+════════════════════════════════════════════════════════════════════════
+

@@ -29,6 +29,12 @@ follows (retro/README.md, "INTC"; decided before any INTC model was built or sco
 The kind is DURABLE: no Intel 10-K of FY2006-FY2008 calls its own business cyclical (the MU rule). No disruption theme in
 taxonomy_eras.json is live for a microprocessor maker in 2008-2009, so the builder refuses events until a theme encoding is decided.
 
+From 2010 (retro/README.md, "INTC 2010-2013"): FY2008 and FY2009 are the company's figures excluding only their listed one-offs from the
+Q4 2009 release (a Q4 print's 'prior_eps' restates the year before from its date, the UPS encoding; the later vintages carry both); a
+print its own later filing restates takes the restated figures from that filing's date (the JPM, SCHW and NFLX 'restated' encoding:
+Q4 2010, the FY2010 10-K's chipset charge); from CLOUD's live date in taxonomy_eras.json the "why" quotes its scope and the vintage's own
+cloud words (out of scope: the cloud is a market Intel's data center products serve, the AVGO FY2012 and NVDA FY2013 reading).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Intel released after the close, so a print is dated the next trading day; on a Friday that is
 the week's last trading day, and the print meets its close (public before the open; the AVGO rule).
@@ -56,6 +62,8 @@ from build_acn import MONTHS, load_series, minus_years, weekly_dates  # noqa: E4
 from build_unp import money  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "INTC.json")
+TAXONOMY = os.path.join(HERE, "taxonomy_eras.json")
+NO_THEME = "no theme in taxonomy_eras.json is live for a microprocessor maker (OFFSHORE is scoped to IT services)"
 ENGINE = os.path.join(HERE, "templates", "intc_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "INTC")
 # Yahoo's INTC split factors (all two-for-one, before every per-share figure the fact sheet reads); any other factor needs its encoding
@@ -194,6 +202,22 @@ def on_basis(facts, as_of):
     return f, [s["source"] for s in splits]
 
 
+def as_restated(p, as_of):
+    """(INTC 2010-2013) a print its own later filing restates takes the restated figures from that filing's date (the JPM, SCHW and
+    NFLX 'restated' encoding): Q4 2010, the FY2010 10-K's chipset charge."""
+    r = p.get("restated")
+    if not r or r["published"] > as_of:
+        return p
+    q = {**p, "raw": {**p["raw"], **r["raw"]}, "eps_q": r["eps_q"], "restated_note": r["note"], "restated_sources": r["sources"]}
+    for k in ("gross_margin", "gross_margin_bp", "op_margin", "op_margin_bp", "inventory_b", "inventory_pct", "inventory_gap_pp"):
+        if k in r:
+            q[k] = r[k]
+    if "inventory_m" in r["raw"]:
+        q["inventory_note"] = q["inventory_note"].replace(f"inventories ${p['raw']['inventory_m']:,.0f}M", f"inventories ${r['raw']['inventory_m']:,.0f}M")
+    check_print(q)
+    return q
+
+
 def _usd_b(x):
     return f"${x:.3f}B" if x >= 0 else f"$({-x:.3f})B"
 
@@ -218,6 +242,7 @@ def build(as_of, facts, raw, spx, engine, out):
         check_guide(g)
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
+    facts = {**facts, "prints": [as_restated(p, as_of) if p["published"] <= as_of else p for p in facts["prints"]]}
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     facts, split_ids = on_basis(facts, as_of)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -255,6 +280,12 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_gross_margin=a["gross_margin"], prev_fy_sales_growth=a["sales_growth"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            if "prior_eps" in a:     # (INTC 2010-2013) the year before, as the Q4 release first prints it (from the release's date)
+                b = a["prior_eps"]
+                yb = str(b["fy"])
+                assert b["fy"] == a["fy"] - 1 and h["eps_normalized"][yb] == b["was"], (as_of, p["quarter"], "prior_eps")
+                h.update(eps_normalized={**h["eps_normalized"], yb: b["eps"]},
+                         normalization=f'{h["normalization"]}; FY{yb[2:]} ${b["eps"]:.2f} from {p["source"]} ({p["published"]}): {b["note"]}')
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -372,8 +403,17 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
+    why = h["why"]
+    cloud = json.load(open(TAXONOMY, encoding="utf-8"))["themes"]["CLOUD"]
+    if as_of >= cloud["live_from"]:   # (INTC 2010-2013) CLOUD is live: its scope and the vintage's own cloud words, out of scope
+        assert NO_THEME in why and h.get("cloud_quote"), (as_of, "the vintage needs its cloud words")
+        why = why.replace(NO_THEME, f"the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (live "
+                          f"from {cloud['live_from']}, scoped to '{cloud['scope']}'), read as out of scope: the FY20{vintages[-1]['fy_label'][2:]} 10-K "
+                          f"names the cloud as a market Intel's own data center products serve ('{h['cloud_quote']}'), not a substitute "
+                          "for them (the AVGO FY2012 and NVDA FY2013 reading)")
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + guide_ids + ([dividend_src] if dividend_src else []) + split_ids + listing_ids)
+           + [public[i - 1]["source"]] + guide_ids + ([dividend_src] if dividend_src else []) + split_ids + listing_ids
+           + (latest.get("restated_sources") or []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, INTC and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/INTC/history",
@@ -388,7 +428,8 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['inventory_note']}; {latest['eps_note']}; {latest['shares_note']}"
-                + (f"; {latest['note']}" if latest.get("note") else ""))
+                + (f"; {latest['note']}" if latest.get("note") else "")
+                + (f"; {latest['restated_note']}" if latest.get("restated_note") else ""))
     cash_return = latest["cash_return_text"] or h["cash_return_text"]
     listing_note = f"; {listing[-1]['note']}" if listing else ""
     R = repr
@@ -418,7 +459,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 PIT_PROFILE = {{
     "kind": {R(h["kind"])},
     "risk": 2,
-    "why": {R(h["why"])},
+    "why": {R(why)},
     "theme_watch": {R(watch)},
     "evidence": [],
 }}

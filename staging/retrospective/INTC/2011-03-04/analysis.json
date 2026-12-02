@@ -1,0 +1,254 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "INTC",
+ "company": "Intel Corporation",
+ "as_of": "2011-03-04",
+ "price_date": "2011-03-04",
+ "price": 21.56,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Intel's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are the world’s largest semiconductor chip maker, based on revenue.' 'At the same time, demand for our products is highly variable and there have been downturns, often in connection with maturing product cycles and general economic market conditions.' 'The life cycle of our products is very short, sometimes less than a year.' (FY2010 10-K); DURABLE: no Intel 10-K of FY2006-FY2010 calls its own business cyclical (the MU rule; the word appears in none of FY2009-FY2010); no theme in taxonomy_eras.json is live for a microprocessor maker (OFFSHORE is scoped to IT services), so the watch list is empty and the downturn words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are the world’s largest semiconductor chip maker, based on revenue.' 'At the same time, demand for our products is highly variable and there have been downturns, often in connection with maturing product cycles and general economic market conditions.' 'The life cycle of our products is very short, sometimes less than a year.' (FY2010 10-K); DURABLE: no Intel 10-K of FY2006-FY2010 calls its own business cyclical (the MU rule; the word appears in none of FY2009-FY2010); no theme in taxonomy_eras.json is live for a microprocessor maker (OFFSHORE is scoped to IT services), so the watch list is empty and the downturn words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.20x; -33% to EPP floor; model-vs-market gap +1.53; conservative 2yr +148%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.2,
+  "ratio_b_fmt": "0.20x",
+  "epp": 32.16,
+  "epp_gap_pct": -33.0,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.35,
+  "adj_composite": 2.7,
+  "market_composite": 1.17,
+  "adj_gap": 1.53,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 148.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.76,
+    "pe": 10.8,
+    "price": 8.21,
+    "desc": "EPS -38.6%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.69,
+    "pe": 20.5,
+    "price": 55.14,
+    "desc": "EPS +15.7%/yr (Q1 2011 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.4,
+    "pe": 25.9,
+    "price": 88.06,
+    "desc": "EPS +30.0%/yr (FY01-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.99,
+    "pe": 67.8,
+    "price": 609.52,
+    "desc": "EPS +111.5%/yr (best 2-yr run FY01-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -33.0,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 148.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -33.0,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 148.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.28,
+   "epp_gap_pct": -33.0,
+   "adj_gap": 1.27,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 148.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.19,
+   "epp_gap_pct": -33.0,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 148.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.21,
+   "epp_gap_pct": -33.0,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 148.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -33.0,
+   "adj_gap": 1.83,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 148.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -43.5,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 148.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.2,
+   "epp_gap_pct": -33.0,
+   "adj_gap": 1.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 148.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "INTC (retrospective, 2011-03-04) ◉ BUY — Ratio B 0.20x (61.9% downside to Bear $8.21 / +308.4% upside to Bull $88.06) | Adj composite 2.70 vs market 1.17: gap +1.53 [UNDERVALUED] | -33% above the EPP floor $32.16 (16x FY11E $2.01) | Conservative 2-yr case: +148.0% total (+74.0%/yr) | At 10.7x FY11E the 15% hurdle price $28.51 sits at or below the BASE case; revenue +8.4% YoY in Q4 2010, forward revenues +9.7-17.5% (Q1 2011 revenue guide (8-K of 2011-01-31)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IC9",
+   "published": "2006-02-27",
+   "filed": "accepted 2006-02-24 17:40 ET, after the close: counts from 2006-02-27",
+   "title": "Intel FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000089161806000089/0000891618-06-000089.txt",
+   "supports": "Item 6, ten years: the history's 1997-2001 EPS, revenue and diluted shares; rule T: 1997-2002 revenue, gross margin and operating income, 2004 R&D and MG&A, 2005 year-end inventories"
+  },
+  {
+   "id": "IC10",
+   "published": "2007-02-26",
+   "filed": "accepted 2007-02-23 17:40 ET, after the close: counts from 2007-02-26",
+   "title": "Intel FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000089161807000111/0000891618-07-000111.txt",
+   "supports": "history vintage FY2006 (Item 6: 2002-2006); the 'why'; rule T: 2003-2006 revenue, gross margin and operating income, 2005 and 2006 R&D and MG&A, 2006 year-end inventories"
+  },
+  {
+   "id": "IC11",
+   "published": "2008-02-20",
+   "filed": "accepted 2008-02-19 19:50 ET, after the close: counts from 2008-02-20",
+   "title": "Intel FY2007 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000089161808000106/0000891618-08-000106.txt",
+   "supports": "history vintage FY2007 (Item 6: 2003-2007); the 'why'"
+  },
+  {
+   "id": "IC12",
+   "published": "2009-02-23",
+   "filed": "accepted 2009-02-20 17:44 ET, after the close: counts from 2009-02-23",
+   "title": "Intel FY2008 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000089161809000047/0000891618-09-000047.txt",
+   "supports": "history vintage FY2008 (Item 6: 2004-2008); the 'why'"
+  },
+  {
+   "id": "IC33",
+   "published": "2010-01-15",
+   "filed": "accepted 2010-01-14 16:23 ET, after the close: counts from 2010-01-15",
+   "title": "Intel fourth-quarter 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752310000165/0001157523-10-000165.txt",
+   "supports": "the Q4 2009 print, FY2009 and the Q1 2010 outlook; FY2009 and FY2008 EPS excluding the EC fine, the AMD settlement and the Clearwire impairment (the company's figures)"
+  },
+  {
+   "id": "IC34",
+   "published": "2010-02-23",
+   "filed": "accepted 2010-02-22 17:14 ET, after the close: counts from 2010-02-23",
+   "title": "Intel FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000095012310015237/0000950123-10-015237.txt",
+   "supports": "history vintage FY2009 (Item 6: 2005-2009); the 'why'"
+  },
+  {
+   "id": "IC43",
+   "published": "2011-02-22",
+   "filed": "accepted 2011-02-18 17:20 ET, after the close: counts from 2011-02-22",
+   "title": "Intel FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000095012311015783/0000950123-11-015783.txt",
+   "supports": "history vintage FY2010 (Item 6: 2006-2010); the 'why'; the Q4 2010 print as restated (the quarterly data)"
+  },
+  {
+   "id": "IC40",
+   "published": "2011-01-14",
+   "filed": "accepted 2011-01-13 16:29 ET, after the close: counts from 2011-01-14",
+   "title": "Intel fourth-quarter 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752311000178/0001157523-11-000178.txt",
+   "supports": "the Q4 2010 print (its year-ago quarter excluding the AMD settlement), FY2010 and the Q1 2011 outlook"
+  },
+  {
+   "id": "IC38",
+   "published": "2010-10-13",
+   "filed": "accepted 2010-10-12 16:36 ET, after the close: counts from 2010-10-13",
+   "title": "Intel third-quarter 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752310005787/0001157523-10-005787.txt",
+   "supports": "the Q3 2010 print and the Q4 2010 outlook"
+  },
+  {
+   "id": "IC42",
+   "published": "2011-01-31",
+   "filed": "accepted 2011-01-31 10:08 ET, during the session",
+   "title": "Intel 8-K: 'Intel Identifies Chipset Design Error, Implementing Solution' (Items 2.02 and 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086311000020/0000050863-11-000020.txt",
+   "supports": "the Q1 2011 revenue outlook, updated"
+  },
+  {
+   "id": "IC35",
+   "published": "2010-04-14",
+   "filed": "accepted 2010-04-13 16:20 ET, after the close: counts from 2010-04-14",
+   "title": "Intel first-quarter 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752310002015/0001157523-10-002015.txt",
+   "supports": "the Q1 2010 print and the Q2 2010 outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2011-03-04",
+   "title": "Yahoo Finance daily prices, INTC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/INTC/history",
+   "supports": "close $21.56 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2001-03-05"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

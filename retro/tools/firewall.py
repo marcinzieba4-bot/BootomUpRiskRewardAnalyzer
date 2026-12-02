@@ -1614,6 +1614,15 @@ try:
         q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
         q4["fy_actual"] = {**fa, "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
         f["prints"].append(q4)
+        # (INTC 2010-2013) the planted full year restates the year before ('prior_eps'), and every print public before CUTOFF gets a
+        # later restatement ('restated') with absurd figures; a restatement already public stays
+        fa["prior_eps"] = {"fy": y0 - 1, "eps": 9.99, "was": v0["eps_normalized"].get(str(y0 - 1)), "source": last["source"],
+                           "note": "PLANTED"}
+        for p in [p for p in f["prints"] if p["published"] < cutoff and not (p.get("restated") or {}).get("published", "9") <= cutoff]:
+            p["restated"] = {"published": later, "source": p["source"], "raw": {"gross_profit_m": 1.0, "op_income_m": -99.0,
+                             "inventory_m": 99.0}, "eps_q": 9.99, "gross_margin": 1.0, "gross_margin_bp": -999.0, "op_margin": -50.0,
+                             "op_margin_bp": -999.0, "inventory_b": 0.099, "inventory_pct": 99.0, "inventory_gap_pp": 99.0,
+                             "note": "PLANTED", "sources": [p["source"]], "rows": ["PLANTED"]}
     if TICKER == "CMCSA":  # absurd full-year actuals on the planted print, for the year after the latest vintage before CUTOFF
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         y0 = max(int(y) for y in v0["eps_normalized"]) + 1
@@ -2207,7 +2216,7 @@ try:
                  prev_fy_sales_growth=-99.0, tax_rate=0.99, tax_note="PLANTED", fcf_b=-99.0, fcf_note="PLANTED",
                  dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02",
-                 kind="DURABLE" if v.get("kind") == "CYCLICAL" else "CYCLICAL")
+                 kind="DURABLE" if v.get("kind") == "CYCLICAL" else "CYCLICAL", cloud_quote="PLANTED")   # (INTC 2010-2013) cloud
     if TICKER == "AMD":    # (the MU plants) a later vintage excluding a year and readmitting none, with planted texts, figures, kind
                            # and window start
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
