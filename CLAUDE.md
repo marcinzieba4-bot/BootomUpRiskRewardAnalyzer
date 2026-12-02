@@ -1681,7 +1681,7 @@ touching either directory.
   RICH 37 of 256 dates (CHEAP on all 110 to 2024-02-09); a five-year window moves 151 classes, the signals at BEAR 121, GAAP EPS
   throughout 94, no EPS guide 51; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
   "WMB 2022-2026").
-  IBM (International Business Machines Corporation, NYSE: IBM, CIK 51143), the fifty-seventh ticker, sits in `staging/retrospective/IBM` (2008-01-04 to 2026-11-27),
+  IBM (International Business Machines Corporation, NYSE: IBM, CIK 51143), the fifty-seventh ticker, sits in `staging/retrospective/IBM` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-02): the WMB machinery (`build_ibm.py`,
   `ibm_engine.py.tmpl`, `retro/generators/ibm/`); Yahoo's 1999 two-for-one split falls inside the ten-year window, every per-share fact
   coming from a filing after it (one basis, asserted), and its 1046:1000 Kyndryl factor of 2021-11-04 follows every date and is undone
@@ -1924,7 +1924,7 @@ touching either directory.
   $0.84 and FY23's $0.53); FY2021-FY2025 at the non-GAAP EPS moves 106 classes, FY2022 excluded 58, a five-year window 34, the signals at
   BEAR 20; a first-draft forward reference (the ZT sale's closing date in the Q2 2025 print's note) was caught by `forward_refs.py` and
   fixed before any outcome; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "AMD 2022-2026").
-  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2026-11-27),
+  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the CRM machinery (`build_adbe.py`,
   `adbe_engine.py.tmpl`, `retro/generators/adbe/`) with Adobe's fiscal calendar (the year ends on the Friday closest to November 30, each
   end from the 10-Ks' headers in `fiscal_calendar.fy_ends`); prices as traded (Yahoo books no split after 2005-05-24), the 2000 and 2005
