@@ -45702,7 +45702,10 @@ Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 209 dates.** Its only warning, on the 3 dates of 2018-01-05 to 2018-01-19, is the false calendar-year
   warning of 2017, "2025" in the tax rate 0.2025 (FY2016's $2,620M over $12,936M, the FY2016 vintage's).
 - **Controls** (`controls_intc_1821.py`, the 731 weekly dates of 2008-2021 rebuilt in memory with one real fact altered at a time):
-  CONTROLS
+  73 controls (each 2018-2021 print's quarter EPS and each Q4 print's full-year revenue, each vintage's latest EPS, each dividend, each
+  guide in numbers or words, each fiscal-year guide's GAAP EPS and stated operating margin, and the withdrawal removed): none changes a
+  model dated before its publication; 71 change from the first weekly date on or after it, and 2 are inert by design (the Q4 2019 and
+  Q4 2020 prints' full-year revenue: each 10-K is public the same day as its Q4 print, and the vintage wins).
 - **Leak scan:** 3 hits in 122,245 (model, later token) pairs, none a leak: each is a close ($57.08 on 2018-06-01, $53.26 on 2019-03-22,
   $55.99 on 2021-07-09) equal to a later quarter's gross margin in percent; positive control: the latest print's tokens in 209 of 209
   models. **Forward references:** 0 in 80 facts. **Self-text scan:** 0 misses in 1,230 tokens (77 filings; the first pass's 4 misses were
