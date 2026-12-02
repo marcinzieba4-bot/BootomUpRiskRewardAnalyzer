@@ -46072,6 +46072,150 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/INTC/FINDINGS.md`: hypotheses, never inputs.
 
+### INTC 2022-2026: FY2024 and FY2025 losses excluded, so FY23's $0.40 anchors 2024-2026; the 2022 GAAP EPS points; ranges as BASE; every theme read on the 10-Ks' words
+
+256 weekly dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches), none refused, on the same method, frozen
+rule-T thresholds and engine. INTC's last range (987 dates in all). Built on 2026-12-02 at the owner's request ("find newest code. do
+retrospective analysis for INTC, 2022-2026. same rules as before") on the branch `claude/happy-thompson-r1il85` (cf739456, "Merge INTC
+2018-2021"), as the coordinating session named it; nothing else was merged in. It was built in a new session that did not open the
+2008-2021 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files), and no INTC profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json`; the ADBE, IBM and AMD batches built at the same time
+were not read. The fact sheet only gains facts: `retro/generators/intc/gen_intc_2226.py` reads the 2008-2021 sheet (`--facts-in`),
+asserts every earlier fact unchanged and appends this range's (source ids `IC109`-`IC136`); the 731 earlier models rebuild byte for byte
+with the new sheet and builder.
+
+```bash
+python3 retro/tools/edgar.py fetch 50863 <dir> --from 2021-10-01 --to 2026-11-27 --forms 8-K 8-K/A 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 50863 <dir> --from 2023-04-01 --to 2023-05-30 --forms 10-Q      # the Q1 2023 10-Q (the dividend)
+python3 -I retro/generators/intc/gen_intc_2226.py --filings <dir> --facts-in <2008-2021 sheet>   # -> retro/facts/INTC.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_intc_2226.json                              # 574/574
+python3 retro/build_intc.py --weekly 2022-01-01 2026-11-27                                     # 256 dates, 2022-01-07 .. 2026-11-27
+python3 retro/generators/intc/controls_intc_2226.py; python3 retro/generators/intc/sens_intc_2226.py <scratch>
+for c in 2022-01-27 2022-02-18 2022-04-29 2022-07-29 2022-10-28 2022-11-30 2023-01-27 2023-04-28 2023-07-28 2023-08-08 2023-10-27 \
+         2024-01-26 2024-04-26 2024-05-08 2024-08-02 2024-11-01 2025-01-31 2025-02-03 2025-04-25 2025-07-25 2025-10-24 2026-01-23 \
+         2026-04-24 2026-07-24 2026-10-30 2026-11-28; do python3 retro/tools/firewall.py $c INTC; done
+```
+
+**A full-data batch.** On 2026-12-02 `www.sec.gov`, `data.sec.gov` and `efts.sec.gov` served every request to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address). Read, by the session's model directly with no delegated
+transcription: the 20 earnings releases of Q4 2021 to Q3 2026 (8-K exhibit 99.1: the statements of income or operations, the balance
+sheets, the Business Outlook and the reconciliations); the FY2021-FY2025 10-Ks (the statements of income or operations and cash flows,
+the segment note, Items 1, 1A and 5 for the "why" and the theme words); the Investor Meeting 8-K of 2022-02-17 (exhibit 99.1, the
+FY2022 outlook; the slides 99.2-99.5 beyond their first lines not read); the Q1 2023 10-Q's statement of stockholders' equity and its
+dividend sentence; and every other 8-K of January 2022 to November 2026 by its items and exhibit's first paragraphs (Tower
+Semiconductor, agreed 2022-02-15 and terminated 2023-08-16: text; the Brookfield and Apollo co-investments (2022-08-23, 2024-06-04,
+the 2026-04-08 repurchase): text; the CHIPS Act direct funding agreement (2024-11-27) and the U.S. government's shares (2025-08-22),
+SoftBank's (2025-08-18) and NVIDIA's (2025-09-18) purchases and the $15 billion offering of 2026-08-10: shares, which reach BASE through
+the diluted shares; the NAND second closing (2025-03-27) and the Altera sale (agreed 2025-04-14, closed 2025-09-12, the 8-K's expense
+targets display only); the CEO and director changes; the debt offerings; the internal foundry segment recast of 2024-04-02, segments
+only, no vintage). **Not read:** the other 10-Qs, the proxy statements, and the earnings presentations and webcasts the releases point
+to (not filed). The Q1 and Q2 2021 releases were fetched for the self-text scan only. Decided on 2026-12-02, before any outcome:
+
+- **Release timing.** Every earnings 8-K was accepted after the close (16:04-16:13 ET) and counts from the next trading day: a Thursday
+  for the Q4 2021 release (Wednesday 2022-01-26), a Friday for the others. The 10-Ks count from the same day as their Q4 prints, except
+  the FY2024 10-K (accepted 2025-01-31 17:13 ET, so from 2025-02-03, after the Q4 2024 print of 2025-01-31). The 8-K of 2022-02-17 was
+  accepted before the open on 2022-02-18 and the 8-K of 2024-05-08 before the open that day.
+- **Five more vintages, the FY2021-FY2025 10-Ks.** Item 6 is "[Reserved]", so each takes three years from its statements of income or
+  operations, the earlier years carried, the ten fiscal years to the latest one (revenue, shares and GAAP EPS asserted equal where the
+  filings overlap; no restatement). EPS is GAAP diluted EPS, attributable to Intel from FY2022 (Mobileye's IPO, 2022-10-26, put
+  non-controlling interests outside it). Fiscal 2022 is a 53-week year, the extra week in Q1 2022 (as published); the year ends the
+  builder checks are the statements' headers.
+- **The one-off tests, on each Q4 release's net-income reconciliation** (the AMD rule: the lines it lists as one-offs, each year's figure,
+  summed, against GAAP net income; the lines it lists that recur left out: acquisition-related amortization, share-based compensation,
+  the gains and losses on equity investments, the NAND business's results, the 2022 tax law change on R&D capitalization, the tax
+  effects). FY2021 ($4.86; $2,626M of restructuring and other charges with the VLSI verdict against $19,868M) and FY2022 ($1.94; the
+  patent settlement, the Optane impairment and the NAND divestiture gain, net $(237)M against $8,017M) and FY2023 ($0.40; net $(215)M
+  against $1,689M) are kept. **FY2024 ($(4.38)) and FY2025 ($(0.06)) are losses**, each excluded as the latest year from its Q4 print
+  and then a gap (the MU loss rule; "ex-FY24", "ex-FY25": their own days leave the P/E window). So FY23's $0.40 anchors every date
+  from the Q4 2023 print (2024-01-26) to the last one, 149 dates: the batch's deciding fact. **FY2022's McAfee gain:** the FY2022
+  10-K names a $4.6 billion gain on the sale of the remaining McAfee share, inside "(Gains) losses on equity investments, net", a line
+  the 2018-2021 batch read as recurring and which Intel's non-GAAP measure widened in 2022 from the ongoing marks to all equity gains
+  and losses; it stays recurring here (decided; counted as a one-off, FY2022 meets the mirror test and is excluded: 52 classes, the
+  batch's largest call). The non-GAAP EPS also removes share-based compensation from 2022, which recurs, so every print and year is GAAP.
+- **Prints,** from each release's statements, the quarter's column against the year-ago quarter's (located by the header's dates); every
+  year-ago line equals its own release (asserted). The NAND deconsolidation in Q1 2022, the restructuring charges and benefits (the
+  annulled EC fine's benefit in Q1 2022, the 2024 restructuring and impairments) and the Altera deconsolidation of 2025-09-12 are in the
+  figures as published.
+- **Guides: the next quarter's revenue, the Business Outlook's GAAP column,** against the year-ago quarter from its own release (the
+  NVDA level rule): "Approximately" points for Q1 and Q2 2022 ($18.3B, $18.0B), then ranges as stated (Q3 2022 "$15-16 billion" to Q4
+  2026 "$15.0 - $16.0"), 20 release guides; the 8-K of 2024-05-08's "remain in the original range ... but below the midpoint" is words,
+  so the Q1 2024 range stands (shown in the guide line). The Q4 2025 guide excludes Altera, which the year-ago Q4 2024 holds: read as
+  published (no figure without Altera for the year-ago quarter).
+- **Fiscal-year guides only for 2022:** the GAAP EPS, "Approximately" a point (`eps_point`): $3.55 (the Investor Meeting 8-K), $4.19,
+  $2.57, $2.00 (the Q1-Q3 2022 releases), each with a gross margin, not an operating margin (no step, the AAPL gross-margin rule); the
+  non-GAAP columns display only, with their own reason (`nongaap_why`, new in `build_intc.py`). The Q4 2021 release guides the first
+  quarter only (FY21's $4.86 stands for 3 dates), and from the Q4 2022 release every outlook gives the next quarter only (asserted), so
+  the last full year's EPS stands (the rollover rule): FY22's $1.94 for 2023, FY23's $0.40 from 2024-01-26.
+- **Dividends:** $0.365 a quarter from the Q4 2021 release; **$0.125 from the Q1 2023 10-Q (2023-04-28), derived:** its "Cash dividends
+  declared ($0.49 per share)" less the $0.365 the Q4 2022 release declared, the 10-Q saying "In Q1 2023, we declared a reduced quarterly
+  dividend" (decided here; the first release to state $0.125 is Q2 2023's: no class either way); **$0 from the Q2 2024 release
+  (2024-08-02)**, "suspending the dividend starting in the fourth quarter" (the forward rate; from the FY2024 10-K instead: no class).
+- **Durability: CYCLICAL on every vintage (label only):** the FY2021 10-K says the PC industry, its largest business's market, "has been
+  highly cyclical in the past", and the FY2022-FY2025 10-Ks add "The semiconductor industry is a cyclical business and our revenue,
+  cash flows, and outlook often fluctuate in accordance with this cycle" (the TMO FY2019 rule, the FY2020 reading continued; DURABLE
+  moves no class). Each 10-K's uses are counted and asserted.
+- **Themes, each read on the vintage's own words and out of scope (`theme_reading`, new in `build_intc.py`: the builder names every theme
+  live on the date with its scope and the reading); the watch list stays empty.** CLOUD: the shift of workloads to the cloud and the
+  hyperscalers among Intel's own customers. ECOMMERCE and GLP1 (live 2023-08-08): no 10-K names them. STREAMING: the FY2022-FY2023
+  10-Ks' "gaming, streaming, and recording" is a use of the PCs Intel's processors go into. ENERGY_TRANSITION: the climate words are a
+  regulatory cost of Intel's own manufacturing (FY2025: its operations' and products' energy efficiency). EV: the FY2021 10-K's one
+  electric vehicle is Mobileye's own robotaxi; the automotive words are Mobileye's driver assistance, sold whatever the powertrain.
+  CRYPTO: the FY2022 10-K's "custom accelerators with blockchain acceleration" are Intel's own product; the other "crypto" words are
+  cryptographic acceleration. **GENAI (live 2022-11-30), the batch's theme call:** the FY2023 10-K names generative AI only in its
+  glossary, the FY2024 10-K as a workload its OpenVINO toolkit serves, and the FY2025 10-K says organizations prioritized "GPU systems
+  offered by certain of our competitors to handle compute-heavy generative AI workloads, often at the expense of CPU investment": read
+  as competition among chip makers in a market Intel's own chips serve (the NVDA and AVGO reading), not AI substituting software seats,
+  IT services, information, search, education or mobility (untested: the engine has no theme factor).
+- **Segment bridge** (display only): each 10-K's operating segments (FY2022 with the intersegment revenue line, FY2024-FY2025 Intel
+  Products' CCG, DCAI and NEX, Intel Foundry, all other and the intersegment eliminations, negative), totals asserted.
+- **Anachronism list:** Data Center and AI and Mobileye Robotaxi (2022-01-27), 13th Gen Intel (2022-10-27), Core Ultra (2023-10-26),
+  14th Gen Intel (2024-01-26) and Panther Lake (2024-03-28) join `taxonomy_eras.json`, each the earliest file date on the first page of
+  EDGAR full-text search results under CIK 50863 (approximate); no model of any ticker dated before it contains them.
+- **Shared code:** INTC's firewall block gains this range's plants (a later gross-margin-only fiscal-year guide with a planted
+  `nongaap_why`, a later range as stated for every guided quarter, and a later vintage's planted `theme_reading` for every theme).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates,** with no warning.
+- **Verbatim** 574/574. **Controls** (`controls_intc_2226.py`, the 987 weekly dates of 2008-2026 rebuilt in memory with one real fact
+  altered at a time): 58 controls (each print's quarter EPS and each Q4 print's full-year revenue, each vintage's latest EPS, each dividend, each guide in numbers or words, each fiscal-year guide's GAAP EPS): none changes a model dated before its publication; 54 change from the first weekly date on or after it, and 4 are inert by design (the Q4 2021, 2022, 2023 and 2025 prints' full-year revenue: each 10-K is public the same day as its Q4 print, and the vintage wins; the Q4 2024 one changes the two dates before the FY2024 10-K).
+- **Leak scan:** 12 hits in 173,162 (model, later token) pairs, none a leak: each is a price (a close or the 52-week low: $47.87,
+  $29.73, $39.38) equal to a later figure; positive control: the latest print's tokens in 256 of 256 models. **Forward references:** 0
+  in 81 facts. **Self-text scan:** 3 misses in 1,614 tokens (94 filings, with "GLP", "ICE", "TV" and "PCs Intel" allowed as method
+  words): each is FY2024's derived $16,179M, the sum of the Q4 2024 release's own one-off lines (the first pass's two misses were the
+  year-ago inventories of Q1 and Q2 2021, whose releases were then fetched).
+- **Regression:** the 731 dates of 2008-2021 rebuild byte for byte.
+- **Firewall:** {{FIREWALL}}
+
+Seen in the build (method behaviour, not tuned). The window holds ten years of Intel's own earnings, its median 12.1x-14.9x:
+- **RICH 237, CHEAP 18, FAIR 1 of 256 dates;** legacy tiers AVOID 209, BUY 25, WATCHLIST 14, ACCUMULATE 8.
+- **January 2022** (6 dates): FY21E $4.50 (the Q3 2021 point), then FY21's $4.86 rolled over at 9.8-12.4x: CHEAP 5, FAIR 1.
+- **FY22E on the 2022 GAAP points** (49 dates): $3.55 (12.7-14.6x, RICH 10), $4.19 (8.7-10.6x, CHEAP 13), $2.57 and $2.00 (10.0-15.2x,
+  RICH 26).
+- **FY23E, FY22's $1.94 rolled over** (52 dates, 2023): 13.0-25.9x against a 12.7-13.6x median: RICH.
+- **FY23's $0.40 from 2024-01-26** (149 dates to 2026-11-27, through the FY2024 and FY2025 losses): 47-335x: RICH and AVOID on every date.
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_intc_2226.py`; no outcome consulted):
+- **FY2022 excluded (the McAfee gain counted as a one-off):** 52 classes (RICH to CHEAP, 2023-01-27 to 2024-01-19), 52 tiers: the
+  batch's largest call;
+- **the 2022 fiscal-year outlooks unused** (FY21's $4.86 rolls over): 36 classes (RICH to CHEAP), 28 tiers; **the non-GAAP 2022 EPS
+  guides:** 5 classes, 17 tiers;
+- **every signal at its XBULL value:** 33 classes; **at BEAR:** 17;
+- **no revenue guide used:** 5 classes; **a five-year P/E window:** 2 classes, 26 tiers;
+- **the $0.125 dividend from the Q2 2023 release, the suspension from the FY2024 10-K, DURABLE in place of CYCLICAL:** no class, no tier.
+
+Judgement calls that could carry hindsight:
+- the FY2024 and FY2025 losses excluded by the MU loss rule, so FY23's $0.40 anchors 149 dates (the rule, not a call, but it decides
+  every 2024-2026 class);
+- the McAfee gain read as part of a recurring line (52 classes if counted, FY2022 then excluded);
+- the 2022 GAAP EPS points read as current-FY EPS (36 classes if unused);
+- the derived $0.125 dividend and the suspension's date (no class);
+- CYCLICAL on the 10-Ks' PC and semiconductor cycle words (label only), and every theme, GENAI above all, read as out of scope;
+- the signals, the AVGO, NVDA and MU set reused by a builder who knows Intel's 2022-2026 (17 classes at BEAR, 33 at XBULL);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/INTC/FINDINGS.md`: hypotheses, never inputs.
+
 ## AMD (Advanced Micro Devices, Inc.): the fifty-ninth ticker, in staging, 2008-2009
 
 The AMD series is built apart from the other fifty-eight and shares nothing with them but the machinery: its own fact sheet

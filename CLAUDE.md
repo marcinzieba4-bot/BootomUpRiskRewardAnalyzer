@@ -1745,7 +1745,7 @@ touching either directory.
   only); "Cloud & Cognitive Software" and "Cloud Pak" join the anachronism list; RICH 205, FAIR 3, CHEAP 1 of 209 dates (FAIR and CHEAP
   in March-April 2020); a five-year window moves 25 classes, the bounds as points 4, the signals at BEAR 3; built in a new session
   without opening the 2008-2017 outcomes or findings (retro/README.md, "IBM 2018-2021").
-  INTC (Intel Corporation, Nasdaq: INTC, CIK 50863), the fifty-eighth ticker, sits in `staging/retrospective/INTC` (2008-01-04 to 2021-12-31 so far),
+  INTC (Intel Corporation, Nasdaq: INTC, CIK 50863), the fifty-eighth ticker, sits in `staging/retrospective/INTC` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery (`build_intc.py`,
   `intc_engine.py.tmpl`, `retro/generators/intc/`) with Intel's fiscal year (the last Saturday in December); prices as traded (Yahoo's last
   split factor is 2000-07-31; the builder refuses any other); EPS is GAAP diluted EPS, each year from the latest filing that reports it
@@ -1807,7 +1807,24 @@ touching either directory.
   scope (no 10-K names electric vehicles or cryptocurrency; Mobileye's autonomous driving words quoted); eleven later Intel names (Raptor
   Lake, Sierra Forest and others) join the anachronism list; CHEAP 134, FAIR 50, RICH 25 of 209 dates; the signals at BEAR move 151
   classes, the fiscal-year outlooks unused 74, a five-year window 50; built in a new session without opening the 2008-2017 outcomes or
-  findings (retro/README.md, "INTC 2018-2021").
+  findings (retro/README.md, "INTC 2018-2021"). From 2022 (a full-data batch, `gen_intc_2226.py` appending to the 2008-2021 sheet, every
+  earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the last-date rule), none refused, no Yahoo factor; INTC's last
+  range (987 dates in all); the FY2021-FY2025 10-Ks are five more vintages, Item 6 reserved, so three statement years each, the rest
+  carried (no restatement); GAAP diluted EPS (attributable to Intel from FY2022, Mobileye listed 2022-10-26): FY21 $4.86, FY22 $1.94 and
+  FY23 $0.40 kept by the one-off tests on each Q4 release's listed lines (the AMD rule; the equity investments' gains, the McAfee sale
+  among them, read as recurring: counted as a one-off, FY2022 is excluded and 52 classes move, the batch's largest call); FY2024
+  ($(4.38)) and FY2025 ($(0.06)) are losses, excluded as the latest year and then gaps ("ex-FY24 ex-FY25"), so FY23's $0.40 anchors all
+  149 dates from 2024-01-26; current-FY EPS the 2022 GAAP "Approximately" points ($3.55 from the Investor Meeting 8-K, $4.19, $2.57,
+  $2.00; gross margin only, no step; `nongaap_why`, new), then the rollover rule, as from the Q4 2022 release the outlook gives the next
+  quarter only; BASE every release's next-quarter GAAP revenue guide, points to Q2 2022, then ranges as stated (the 8-K of 2024-05-08's
+  "below the midpoint" words; the Q4 2025 guide without Altera against a year-ago quarter with it, as published); the NAND and Altera
+  deconsolidations, the U.S. government, SoftBank and NVIDIA share purchases and the 2026 offering as published; dividends $0.365, then
+  $0.125 derived from the Q1 2023 10-Q, $0 from the Q2 2024 release's suspension; CYCLICAL on every vintage (the 10-Ks' PC and
+  semiconductor cycle words, label only); every live theme read on each 10-K's own words and out of scope (`theme_reading`, new), GENAI
+  (the FY2025 10-K's customers prioritizing competitors' GPU systems for generative AI) as competition among chip makers, the batch's
+  theme call; six later Intel names join the anachronism list; RICH 237, CHEAP 18, FAIR 1 of 256 dates; the 2022 outlooks unused move
+  36 classes, the signals at XBULL 33; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
+  "INTC 2022-2026").
   AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery
   (`build_amd.py`, `amd_engine.py.tmpl`, `retro/generators/amd/`) with AMD's fiscal calendar (the last Sunday in December to FY2006, the
