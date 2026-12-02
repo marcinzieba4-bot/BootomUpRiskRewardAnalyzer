@@ -1713,7 +1713,7 @@ touching either directory.
   no factor (the ACN encoding); "Bluemix" joins the anachronism list; CHEAP 191, FAIR 9, RICH 9 of 209 dates; a five-year window
   moves 197 classes, the signals at BEAR 151, the bounds as points 18; built in a new session without opening the 2008-2009 outcomes
   or findings (retro/README.md, "IBM 2010-2013").
-  INTC (Intel Corporation, Nasdaq: INTC, CIK 50863), the fifty-eighth ticker, sits in `staging/retrospective/INTC` (2008-01-04 to 2017-12-31 so far),
+  INTC (Intel Corporation, Nasdaq: INTC, CIK 50863), the fifty-eighth ticker, sits in `staging/retrospective/INTC` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery (`build_intc.py`,
   `intc_engine.py.tmpl`, `retro/generators/intc/`) with Intel's fiscal year (the last Saturday in December); prices as traded (Yahoo's last
   split factor is 2000-07-31; the builder refuses any other); EPS is GAAP diluted EPS, each year from the latest filing that reports it
@@ -1759,7 +1759,23 @@ touching either directory.
   the INTC 2010-2013 firewall plants, which a merge had placed in the AMD block, are restored to INTC's; CHEAP 63, FAIR 93, RICH 53 of
   209 dates (CHEAP on 36 of 2017 on the guided margin step); the signals at BEAR move 144 classes, a five-year window 107,
   FY2008-FY2009 at GAAP 74, no margin step 48 (the batch's own largest call); built in a new session without opening the 2008-2013 outcomes or
-  findings (retro/README.md, "INTC 2014-2017").
+  findings (retro/README.md, "INTC 2014-2017"). From 2018 (a full-data batch, `gen_intc_1821.py` appending to the 2008-2017 sheet, every
+  earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the FY2017-FY2020 10-Ks are four
+  more vintages (Item 6's five years read by the header's dates, the rest carried; no history figure restated); GAAP every year (FY17
+  $1.99 with the tax reform's $5,444M, under the year's $9,601M net income and no figure excluding only it: the batch's EPS call, 48
+  classes at a derived $3.12; FY18 $4.48, FY19 $4.71, FY20 $4.94); current-FY EPS the GAAP EPS guide, "+/- 5%" midpoints and from the Q3
+  2018 release "Approximately" points (`eps_point`, new), and the GAAP operating margin the 2018-2020 outlooks state is method r2's
+  guided step (`op_margin_stated`, new); the FY2021 outlooks give a gross margin only (no step); the Q1 2020 release's "Intel is not
+  providing full-year guidance" read as a withdrawal (`withdrawn`, new in `build_intc.py`), so FY19's $4.71 stands for 13 dates; FY2021 has
+  no guide until the 8-K of 2021-03-23 ($4.00 with the VLSI charge, as published); BASE every release's next-quarter GAAP revenue guide,
+  points from Q3 2018 (`level_point`, new), the 2021 'to exceed' 8-Ks words; the Q3 2019 guide with the pending modem and IM Flash deals
+  used as published; the NAND business in the GAAP figures as published; dividends $0.30 to $0.3475 from the Q4 releases; CYCLICAL from
+  the FY2020 10-K's "The on-premises enterprise business experienced cyclical declines" (the TMO rule, label only); CLOUD out of scope on
+  the 10-Ks' shift of workloads to the cloud, a shift between Intel's own customers (`cloud_market`, text only), EV and CRYPTO out of
+  scope (no 10-K names electric vehicles or cryptocurrency; Mobileye's autonomous driving words quoted); eleven later Intel names (Raptor
+  Lake, Sierra Forest and others) join the anachronism list; CHEAP 134, FAIR 50, RICH 25 of 209 dates; the signals at BEAR move 151
+  classes, the fiscal-year outlooks unused 74, a five-year window 50; built in a new session without opening the 2008-2017 outcomes or
+  findings (retro/README.md, "INTC 2018-2021").
   AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery
   (`build_amd.py`, `amd_engine.py.tmpl`, `retro/generators/amd/`) with AMD's fiscal calendar (the last Sunday in December to FY2006, the
