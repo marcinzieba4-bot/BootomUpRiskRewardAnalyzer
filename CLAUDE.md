@@ -1681,5 +1681,23 @@ touching either directory.
   RICH 37 of 256 dates (CHEAP on all 110 to 2024-02-09); a five-year window moves 151 classes, the signals at BEAR 121, GAAP EPS
   throughout 94, no EPS guide 51; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
   "WMB 2022-2026").
+  IBM (International Business Machines Corporation, NYSE: IBM, CIK 51143), the fifty-seventh ticker, sits in `staging/retrospective/IBM` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov served edgar.py's generic client name on 2026-12-02): the WMB machinery (`build_ibm.py`,
+  `ibm_engine.py.tmpl`, `retro/generators/ibm/`); Yahoo's 1999 two-for-one split falls inside the ten-year window, every per-share fact
+  coming from a filing after it (one basis, asserted), and its 1046:1000 Kyndryl factor of 2021-11-04 follows every date and is undone
+  (the price as traded), the builder refusing dates from it until encoded; EPS is GAAP diluted from continuing operations, each year from
+  the latest filing that reports it (1997 with the disk drive business, 1998-2000 without stock-based compensation, 2001 on restated for
+  SFAS 123(R): seams as published), no year meeting the one-off tests on the segment reconciliations' items outside the segments, and the
+  8-K of 2009-03-20 revising FY2007-FY2008 for EITF 03-6-1 from its date ($7.15, $8.89); every earnings 8-K after the close, so each print
+  counts from the next trading day; current-FY EPS is the latest numeric figure (the Q2 2007 remarks' 14-15% growth converted on FY06's
+  $6.06, the Q4 2007 slides' $8.20-8.30), IBM's 'at least $X' expectations being one-sided bounds, display only (the UNH, AXP, SYK and MMM
+  reading), so FY08's $8.93, then $8.89, stands for 2009; no revenue or margin guide, so BASE is the latest quarter's revenue growth
+  adjusting for currency as stated (the LLY and MMM rule) plus the buyback; signals Global Services and Software revenue growth, revenue
+  and two margins under rule T over 1997-2006 on the 10-Ks' statements of earnings; CYCLICAL on the 10-Ks' "cyclical transaction-based
+  sales" (label only); OFFSHORE (IT services) on the watch list on every date, company-acknowledged from the FY2008 10-K's Indian
+  competitors with a factor pair netting to zero (the ACN encoding); dividends $0.40 to $0.55 a quarter; Kyndryl, Smarter Planet, Watson
+  Health and Red Hat OpenShift join the anachronism list; any IBM profile in `data/business_profiles.json`, `scripts/quality_classify.py`
+  and `reports/*.json` is a 2026 analysis, never an input; CHEAP and BUY on all 105 dates; a five-year window moves 30 classes, the
+  signals at BEAR 9, no guide reading any (retro/README.md, "IBM").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
