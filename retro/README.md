@@ -45064,6 +45064,187 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/INTC/FINDINGS.md`: hypotheses, never inputs.
 
+### INTC 2010-2013: FY2009 at the company's $1.17, the Q4 2010 restatement, the next-quarter guides as BASE, CLOUD out of scope
+
+209 weekly dates, 2010-01-08 to 2013-12-31, on the same method, frozen rule-T thresholds and engine. Built on 2026-12-02 at the owner's
+request ("find newest code. do retrospective analysis for INTC, 2010-2013. same rules as before") on the branch
+`claude/happy-thompson-r1il85` (e3289ded, "Merge INTC 2008-2009"), as the coordinating session named it; nothing else was merged in. It
+was built in a new session that did not open the 2008-2009 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files),
+and no INTC profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json`. The fact sheet only gains facts:
+`retro/generators/intc/gen_intc_1013.py` reads the 2008-2009 sheet (`--facts-in`), asserts every earlier fact unchanged and appends
+this range's (source ids `IC33`-`IC60`); the 105 earlier models rebuild byte for byte with the new sheet and builder.
+
+```bash
+python3 -I retro/generators/intc/gen_intc_1013.py --filings <dir> --facts-in <2008-2009 sheet>   # -> retro/facts/INTC.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_intc_1013.json                              # 400/400
+python3 retro/build_intc.py --weekly 2010-01-04 2013-12-31                                     # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/intc/controls_intc_1013.py; python3 retro/generators/intc/sens_intc_1013.py <scratch>
+for c in 2010-01-15 2010-02-23 2010-04-14 2010-07-14 2010-08-27 2010-10-13 2010-11-12 2011-01-14 2011-01-24 2011-01-31 2011-02-22 \
+         2011-04-20 2011-05-11 2011-07-21 2011-10-19 2011-12-12 2012-01-20 2012-02-24 2012-04-18 2012-05-07 2012-07-18 2012-09-07 \
+         2012-10-17 2012-10-30 2013-01-18 2013-02-20 2013-04-17 2013-07-18 2013-10-16 2014-01-01; do python3 retro/tools/firewall.py $c INTC; done
+```
+
+**A full-data batch.** On 2026-12-02 `www.sec.gov`, `data.sec.gov` and `efts.sec.gov` served every request to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address). Read, by the session's model directly with no delegated
+transcription: the 16 earnings releases of Q4 2009 to Q3 2013 (8-K exhibit 99.1: the summary statements of operations or income, the
+balance sheet data, the supplemental information, the reconciliations of GAAP to non-GAAP results and the Business Outlook); Items 1, 1A,
+5, 6, 7 and 8 of the FY2009-FY2012 10-Ks (Item 8's statements, segment note and quarterly data); and every other 8-K of December 2009 to
+January 2014 by its items and exhibit's first paragraphs: the next-morning CFO commentaries (each repeats its release's outlook in the
+same figures; the Q4 2011 and Q4 2012 ones add the year's revenue in words, "high single digits", "low single digits"), the outlook
+updates (2010-05-07 and 2010-07-16: equity investment gains and the tax rate only, "All other expectations are unchanged"; 2010-08-27,
+2011-01-31, 2011-12-12 and 2012-09-07: revenue, below), the dividend 8-Ks, the 2011-03-21 McAfee figures (a component), the segment
+reorganization 8-Ks (2010-01-12, 2011-04-13, 2011-05-09: "does not in any way restate or revise" the statements), the four investor
+meeting slide decks (2010-05-12, 2011-05-17, 2012-05-10, 2013-11-21: consensus figures "Not an Intel forecast", segment growth
+aspirations and 2013 segment forecasts, no consolidated revenue, EPS or margin guide for a year in scope), the FTC, NVIDIA, New York
+Attorney General and Micron/Numonyx 8-Ks, the McAfee and Infineon Wireless Solutions acquisitions (agreements 2010-08-19, closings
+2011-01-31 and 2011-02-28), the senior notes of 2011 and 2012, the ASML agreements (2012-07-09, 2012-09-12), and the officer, director,
+CEO succession and vote 8-Ks. **Not read:** the 10-Qs (listed only; the releases carry every figure the models use), the proxy
+statements, and the webcasts the releases point to (not filed). The three 2009 releases whose year-ago figures the 2010 prints use
+(`IC28`, `IC29`, `IC31`) were fetched again for the self-text scan only; their facts come from the 2008-2009 sheet. Decided on
+2026-12-02, before any 2010-2013 model was built or any 2010-2013 outcome computed:
+
+- **Release timing.** Every earnings 8-K was accepted after the close (16:04-16:36 ET) and counts from the next trading day: 2010-01-15,
+  2010-04-14, 2010-07-14, 2010-10-13, 2011-01-14, 2011-04-20, 2011-07-21, 2011-10-19, 2012-01-20, 2012-04-18, 2012-07-18, 2012-10-17,
+  2013-01-18, 2013-04-17, 2013-07-18, 2013-10-16. The four Q4 releases count from a Friday that is the week's last trading day, so each
+  meets its own close (public before the open; the AVGO rule, as 2009-01-16); the others date their week on the trading day after. The
+  10-Ks were accepted after the close (FY2009 2010-02-23, FY2010 2011-02-22 after the Presidents' Day holiday, FY2011 2012-02-24, FY2012
+  2013-02-20). The outlook 8-Ks of 2010-08-27 (09:59 ET) and 2011-01-31 (10:08 ET) were accepted during the session and those of
+  2011-12-12 (09:02 ET) and 2012-09-07 (08:06 ET) before the open: each counts from its own day.
+- **Four more vintages,** the FY2009-FY2012 10-Ks, each holding the ten fiscal years to its latest one, each year from the latest filing
+  that reports it: Item 6 gives five years, the earlier years carried from the 2008-2009 sheet's vintages (2000-2001 from the FY2005 10-K
+  and so on), the filings agreeing where they overlap (revenue and shares asserted; EPS but FY2008-FY2010, below). The FY2009 10-K
+  adjusts 2005-2008 for the convertible-debt standard ("As adjusted"), changing no figure the models read. Fiscal years end on the last
+  Saturday of December (FY2011 is the 53-week year to 2011-12-31; the builder checks every year end each 10-K's Item 6 header states).
+  A Q4 print extends the history from its release until the 10-K, as before (5 or 6 dates a year, the history then eleven years, as in
+  2008-2009).
+- **EPS: GAAP diluted EPS, except FY2008 and FY2009 at the company's figures excluding only their listed one-offs** (the ACN rule, as
+  the 2008-2009 batch read Q2 2009). The Q4 2009 release's "Supplemental Reconciliations of GAAP to Non-GAAP Results" prints FY2009 at
+  $1.17 excluding the $1,447M EC fine and the $1,250M AMD settlement (GAAP $0.77) and FY2008 at $1.03 excluding the $938M Clearwire
+  impairment (GAAP $0.92): "2009 Non-GAAP results exclude the European Commission fine of $1.45 billion and the settlement agreement with
+  AMD of $1.25 billion", "Results for 2008 exclude a $938 million impairment of our investments in Clearwire Corp.". FY2009 enters with
+  the Q4 2009 print (2010-01-15) and FY2008 changes from that date (`prior_eps` on the print's full year, the UPS and AXP encoding, new in
+  `build_intc.py`), and both stay at those figures in every later vintage that holds them (the JPM FY2017 encoding; `eps_sources` IC33),
+  though the 10-Ks print GAAP. The 2008-2009 batch's FY2008 at GAAP was right for its dates: no figure excluding the impairment was
+  published before 2010-01-14. Every later year is GAAP: FY10 $2.05 in the Q4 2010 release, $2.01 in the FY2010 10-K; FY11 $2.39; FY12
+  $2.13; the non-GAAP figures of Q1 2011 to Q4 2012 exclude the McAfee and Infineon acquisition accounting, the amortization of
+  acquisition-related intangibles above all, which recurs (the AVGO and PFE rule), and 2013's releases print none. No year meets the AAPL
+  FY2002 test or its mirror, and FY2001 stays kept, as decided in 2008-2009. So the anchor (no EPS guide in any filing: the rollover rule)
+  is FY08's $0.92 on 2010-01-08, FY09's $1.17 from 2010-01-15, FY10's $2.05 from 2011-01-14 and $2.01 from 2011-02-22, FY11's $2.39
+  from 2012-01-20 and FY12's $2.13 from 2013-01-18. BEAR is 2001's -87.4%/yr to 2011-02-18, then 2006's -38.6% once 2000 leaves the
+  ten years (FY2010 10-K); XBULL is 2001-2003's +111.5%/yr until the FY2011 10-K, then +58.8% and +42.9%.
+- **The quarters with a listed one-off at the company's figures where the release prints them** (the 2008-2009 Q2 2009 encoding): Q4
+  2009 at operating income $3,747M and EPS $0.55 excluding the AMD settlement (GAAP $2,497M, $0.40), its year-ago Q4 2008 EPS $0.15
+  excluding the Clearwire impairment (below operating income); the Q2 2010 print's year-ago Q2 2009 at $1,435M and $0.18 excluding the
+  EC fine; the Q4 2010 print's year-ago Q4 2009 at $3,747M and $0.55. The fine and the settlement are separate operating-expense lines,
+  so the opex gap leaves them out either way. Every other charge stays in, as published (the Q3 2013 restructuring and asset impairment
+  charges, $124M, a separate line).
+- **Q4 2010 restated by the FY2010 10-K** (the JPM, SCHW and NFLX `restated` encoding, new in `build_intc.py`): the 8-K of 2011-01-31
+  announced the Cougar Point chipset design issue and a charge to fourth-quarter cost of goods sold that "is expected to reduce the fourth
+  quarter gross margin percentage by approximately 4 percentage points from the previously reported 67.5 percent" (text only: an
+  approximation, no figure); the 10-K (2011-02-22) prints Q4 2010's gross margin at $7,406M (the release's $7,730M), EPS $0.56 ($0.59)
+  and year-end inventories at $3,757M ($3,824M), and operating income is the 10-K's year less the Q3 2010 release's nine months
+  ($4,023M against $4,347M). From that date the Q4 2010 print carries those figures, and FY2010's $2.01 replaces the release's $2.05.
+- **Signals,** from each release's statements as before, against the year-ago quarter in the same release; the Q1 releases from 2011
+  print the quarter before between them, so the year-ago column is the third (asserted against the year-ago quarter's own release).
+  Seven year-ago lines differ from their own release, as each later release prints them: Q4 2008 MG&A ($1,261M against $1,263M), Q1
+  2009 gross margin and operating income ($3,238M and $647M against $3,261M and $670M; the convertible-debt adjustment) and MG&A, Q2
+  2009 MG&A, and Q4 2010's restated gross margin and operating income in the Q4 2011 release. Inventories against the year-ago quarter's
+  end from that quarter's release (a Q4's from the release's prior year-end column, so Q4 2011's year-ago inventories are the restated
+  $3,757M).
+- **Guides: the next quarter's revenue, "$X billion, plus or minus $Y million", read against the year-ago quarter from its own release**
+  (the NVDA and MU level rule; the year-ago Q1-Q3 2009 revenues from the 2008-2009 sheet's prints): Q1 2010 $9.7B ±$400M (+30.2% to
+  +41.4%), Q2 2010 $10.2B, Q3 2010 $11.6B, Q4 2010 $11.4B, Q1 2011 $11.5B, Q2 2011 $12.8B, Q3 2011 $14.0B, Q4 2011 $14.7B (all ±$400M
+  or ±$500M), Q1 2012 $12.8B (-4.3% to +3.5%), Q2 2012 $13.6B, Q3 2012 $14.3B, Q4 2012 $13.6B, Q1 2013 $12.7B, Q2 2013 $12.9B (-8.2%
+  to -0.7%), Q3 2013 $13.5B, Q4 2013 $13.7B (-2.1% to +5.4%). The four 8-K updates are guides of their own (the NVDA 2019-01-28 rule):
+  2010-08-27 Q3 2010 $11.0B ±$200M, 2011-01-31 Q1 2011 $11.7B ±$400M (with the chipset issue, Infineon's Wireless Solutions business and
+  the expected McAfee closing, "incorporated into the company’s revised outlook"), 2011-12-12 Q4 2011 $13.7B ±$300M (the hard disk drive
+  shortages), 2012-09-07 Q3 2012 $13.2B ±$300M. From Q2 2011 the releases also give a non-GAAP revenue range (McAfee's deferred revenue
+  write-down added back): the GAAP range is used, the non-GAAP one display only. **The fiscal-year revenue outlooks are display only:**
+  Intel guides the next quarter in dollars on every date, method r2's first BASE input (the TMO, MMM and NFLX order), and the year's
+  outlooks are words ("mid-to high teens", "high single-digit", "low single-digit percentage increase", "Approximately flat") but one,
+  the Q2 2012 release's FY2012 "up between 3 percent and 5 percent", which the 8-K of 2012-09-07 withdraws ("All other quarterly and
+  full-year expectations have been withdrawn"); read as BASE where given in numbers (FY2013's flat as 0%), they move no class. The gross
+  margin, spending, tax, depreciation and capital spending outlooks stay display only (no margin step, the AAPL gross-margin rule).
+- **Dividends:** the quarterly rate the board approved or declared, from the filing that first states it: $0.18 from the 8-K of
+  2010-11-12 ("beginning with the dividend that will be declared in the first quarter of 2011"), $0.1812 from the 8-K of 2011-01-24 (the
+  declared rate: "an 18.12 cents per share quarterly dividend"), $0.21 from the 8-K of 2011-05-11 and $0.225 from the 8-K of 2012-05-07
+  (each "beginning with the dividend that will be declared in the third quarter"); each 10-K's declared first-quarter rate otherwise
+  ($0.1575, $0.1812, $0.21, $0.225). The buybacks are text (each 10-K's sentence) and reach BASE through the diluted shares.
+- **Durability: DURABLE, risk 2, unchanged;** no FY2009-FY2012 10-K uses the word "cyclical" (asserted). The "why" quotes each 10-K's
+  business sentence ("We are the world’s largest semiconductor chip maker, based on revenue." to FY2010, "We design and manufacture
+  advanced integrated digital technology platforms." from FY2011), its demand sentence ("At the same time, demand for our products is
+  highly variable" with its downturn clause to FY2010), the product-life sentence (FY2009-FY2010) and its competitor sentence (FY2012:
+  AMD, IBM, Oracle and "ARM* architecture licensees from ARM Limited, such as QUALCOMM Incorporated, NVIDIA Corporation, Samsung
+  Electronics Co., Ltd. and Texas Instruments Incorporated", a competitive field no theme in the registry covers: the NVDA reading).
+- **CLOUD, live from 2012-10-30, read as out of scope:** its scope is public cloud displacing on-premise hardware, and every Intel 10-K
+  of the period names the cloud as a market its own server products serve ("Our data center business is benefiting as the increasing
+  number of devices that compute and connect to the Internet drives the build-out of the cloud infrastructure.", FY2011; "Our server
+  business benefited from growth in the number of devices that compute and connect to the Internet, driving the build-out of the cloud
+  infrastructure.", FY2012), not as a substitute for them: the AVGO FY2012 and NVDA FY2013 reading. From 2012-11-02 the builder
+  replaces the "why"'s "no theme ... is live" with CLOUD's scope and the vintage's own cloud sentence (`cloud_quote`, text only; read
+  from `taxonomy_eras.json`, so the dates before 2012-10-30 name no later date); the watch list stays empty and the builder still
+  refuses events.
+- **Segment bridge** (display only): each 10-K's operating segment revenues (PC Client Group, Data Center Group, other Intel
+  architecture, other operating segments or software and services, corporate or all other), the subtotalled groups asserted.
+- **Adds nothing:** the McAfee and Infineon acquisitions (in the figures as published from their closings; the 2011-01-31 guide includes
+  them), the NVIDIA patent cross-license ($100M expensed in Q4 2010, in the figures), the FTC and New York settlements, the Micron NAND
+  joint-venture changes, the ASML investment, the senior notes, the segment recasts and the investor meetings.
+- **Anachronism list:** Skylake (2014-11-21), Kaby Lake (2015-07-27) and Mobileye (2017-03-13) join `taxonomy_eras.json`, each the
+  earliest file date on the first page of EDGAR full-text search results under CIK 50863 (approximate); no model of any ticker contains
+  them. Broadwell, Bay Trail and Quark are left out: the 10-Qs of 2013 already name them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Its only warning, on the 8 dates of 2010-11-12 to 2010-12-31, is "2011" in the dividend
+  8-K's own words ("beginning with the dividend that will be declared in the first quarter of 2011"), a forward date in a filing of its
+  day, not a leak.
+- **Controls** (`controls_intc_1013.py`, all 314 dates rebuilt in memory with one real fact altered at a time): 50 controls (each 2010-2013 print's quarter EPS and each Q4 print's
+  full-year revenue, each vintage's latest EPS, each dividend, each guide, the Q4 2010 restatement's EPS and the Q4 2009 print's
+  `prior_eps`): none changes a model dated before its publication, all 50 change from the first weekly date on or after it (the
+  `prior_eps` exactly to the FY2009 10-K, the restatement exactly to the Q1 2011 print).
+- **Leak scan:** 47 hits in 117,319 (model, later token) pairs, none a leak: 41 are the P/E window comment's trading-day counts
+  (2513, 2516, 2519) equal to a later quarter's R&D or operating income in millions, 6 are prices (a close or a 52-week high or low)
+  equal to a later operating or pre-tax margin; positive control: the latest print's tokens in 209 of 209 models. **Forward references:** 0 in 73 facts. **Self-text scan:** 0 misses in 958 tokens (105 filings).
+- **Regression:** the 105 dates of 2008-2009 rebuild byte for byte; the shared code changed only by INTC's own firewall plants (a later
+  restatement of every print, a later `prior_eps`, a later vintage's cloud words) and three anachronism terms that no model contains.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): `FIREWALL`.
+
+Seen in the build (method behaviour, not tuned). The window holds 2000-2013 days on Intel's own earnings, its median falling from 22.9x
+to 16.2x as 2000-2003's high multiples leave it:
+- **CHEAP on all 209 dates;** legacy tiers BUY 196, ACCUMULATE 7, WATCHLIST 6 (2010).
+- **2010-01-08** (FY09E on FY08's GAAP $0.92, the last date before the Q4 2009 print): 22.6x, the 48th percentile, BASE +17.9% to +27.6%
+  on the Q4 2009 guide.
+- **FY10E on FY09's $1.17** (2010-01-15 to 2011-01-07, 52 dates): $17.97-24.22 is 15.4-20.7x, the 7th-42nd percentile of a 20.8-22.4x
+  median; BASE on the guides' ranges, from +30.2% to +41.4% (Q1 2010) to +4.1% to +11.6% (Q4 2010).
+- **FY11E on FY10's $2.05, then $2.01** (2011-01-14 to 2012-01-13, 53 dates): 9.5-12.6x, the 1st-22nd percentile of a 19.2-20.7x median;
+  BASE on the 2011 guides' ranges (+7.8% to +32.7%).
+- **FY12E on FY11's $2.39** (2012-01-20 to 2013-01-11, 52 dates): $19.57-28.38 is 8.2-11.9x, the 0th-24th percentile of a 17.6-19.2x
+  median; BASE on the 2012 guides' ranges (-9.4% to +8.2%).
+- **FY13E on FY12's $2.13** (2013-01-18 to 2013-12-31, 51 dates): $20.42-25.96 is 9.6-12.2x, the 10th-37th percentile of a 16.2-17.6x
+  median; BASE on the 2013 guides' ranges (-8.2% to +5.4%).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_intc_1013.py`; no outcome consulted):
+- **a five-year P/E window:** 61 classes (CHEAP to FAIR 37, CHEAP to RICH 24), 92 tiers: the classes rest on the ten-year window, which
+  holds 2000-2003's high multiples;
+- **every signal at its BEAR value:** 38 classes (CHEAP to FAIR 19, CHEAP to RICH 19), no tier; **at XBULL:** none;
+- **FY2008 and FY2009 at GAAP** ($0.92 and $0.77): 20 classes (CHEAP to RICH 13, CHEAP to FAIR 7; 2010-07-15 to 2011-01-07), 40 tiers:
+  the batch's EPS call; **FY2008 alone at GAAP:** none;
+- **FY2001 excluded** (the 2008-2009 batch's call): no class, 8 tiers; **no revenue guide used:** no class, 9 tiers;
+- **the 2009-2010 one-off quarters at GAAP**, **Q4 2010 as released**, **the 8-K updates unused** and **the fiscal-year revenue guides in
+  numbers as BASE:** no class, no tier.
+
+Judgement calls that could carry hindsight:
+- FY2009 and FY2008 at the company's figures excluding the EC fine, the AMD settlement and the Clearwire impairment, from the release
+  that first prints them (20 classes and 40 tiers if GAAP); the fine and the settlement read as one-offs, as the 2008-2009 batch read
+  the fine;
+- the signals, the AVGO, NVDA and MU set reused by a builder who knows Intel's 2010-2013 (38 classes at BEAR);
+- the next-quarter guide preferred to the fiscal-year revenue outlook as BASE (no class either way here);
+- the Q4 2010 restatement read back from the 10-K's date, the chipset 8-K's approximate effect left as text (no class either way);
+- CLOUD read as out of scope for a maker of the servers the cloud runs on, and DURABLE rather than CYCLICAL (label only);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/INTC/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

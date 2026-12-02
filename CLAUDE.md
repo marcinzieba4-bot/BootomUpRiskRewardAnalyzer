@@ -1699,7 +1699,7 @@ touching either directory.
   Health and Red Hat OpenShift join the anachronism list; any IBM profile in `data/business_profiles.json`, `scripts/quality_classify.py`
   and `reports/*.json` is a 2026 analysis, never an input; CHEAP and BUY on all 105 dates; a five-year window moves 30 classes, the
   signals at BEAR 9, no guide reading any (retro/README.md, "IBM").
-  INTC (Intel Corporation, Nasdaq: INTC, CIK 50863), the fifty-eighth ticker, sits in `staging/retrospective/INTC` (2008-01-04 to 2009-12-31 so far),
+  INTC (Intel Corporation, Nasdaq: INTC, CIK 50863), the fifty-eighth ticker, sits in `staging/retrospective/INTC` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery (`build_intc.py`,
   `intc_engine.py.tmpl`, `retro/generators/intc/`) with Intel's fiscal year (the last Saturday in December); prices as traded (Yahoo's last
   split factor is 2000-07-31; the builder refuses any other); EPS is GAAP diluted EPS, each year from the latest filing that reports it
@@ -1714,6 +1714,20 @@ touching either directory.
   approved rates ($0.1275, $0.14, $0.1575); signals the AVGO, NVDA and MU set with Intel's own rule-T thresholds over 1997-2006; DURABLE (no
   10-K calls the business cyclical), no live theme; Intel Atom, Core i7 and nine later names join the anachronism list; CHEAP 84, FAIR 21 of
   105 dates (BUY 60); a five-year window moves 83 classes, the signals at BEAR 29; any INTC profile in `data/business_profiles.json`,
-  `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "INTC").
+  `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "INTC"). From 2010 (a full-data
+  batch, `gen_intc_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31,
+  none refused; the FY2009-FY2012 10-Ks are four more vintages (Item 6's five years, the rest carried); FY2009 is the Q4 2009 release's
+  $1.17 excluding the EC fine and the AMD settlement and FY2008 its $1.03 excluding the Clearwire impairment (GAAP $0.77, $0.92; the ACN
+  rule, from that release's date, `prior_eps`, new in `build_intc.py`, and in every later vintage), FY10 $2.01 ($2.05 in the release), FY11
+  $2.39 and FY12 $2.13 GAAP (the 2011-2012 non-GAAP figures also remove recurring acquisition-related amortization); the FY2010 10-K
+  restates Q4 2010 for the chipset design issue's charge (gross margin, operating income, EPS and inventories from its date; `restated`,
+  new in `build_intc.py`), the 8-K of 2011-01-31's approximate effect text only; the Q4 2009, Q2 2010 and Q4 2010 prints carry the
+  release's figures excluding the AMD settlement or the EC fine; BASE is every release's next-quarter revenue range ("$X billion, plus or
+  minus $Y million") and the four 8-K updates (2010-08-27, 2011-01-31, 2011-12-12, 2012-09-07), the GAAP range where a non-GAAP one is
+  given; the fiscal-year revenue outlooks display only (words but the withdrawn FY2012 3-5%); dividends $0.18, $0.1812, $0.21 and $0.225
+  from the 8-Ks that first state them; DURABLE; CLOUD (live 2012-10-30) out of scope, the 10-Ks naming the cloud as a market Intel's own
+  data center products serve (`cloud_quote`, quoted by the builder from the live date, text only); Skylake, Kaby Lake and Mobileye join
+  the anachronism list; CHEAP on all 209 dates (BUY 196); a five-year window moves 61 classes, the signals at BEAR 38, FY2008-FY2009 at
+  GAAP 20; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "INTC 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
