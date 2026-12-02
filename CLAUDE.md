@@ -1764,7 +1764,7 @@ touching either directory.
   anachronism added; CHEAP and BUY on all 209 dates; FY2004-FY2005 taken out with the gap years once FY2011 returns moves 54 classes, a
   five-year window 24, no other tested call any; built in a new session without opening the 2008-2009 outcomes or findings
   (retro/README.md, "AMD 2010-2013").
-  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2013-12-31 so far),
+  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the CRM machinery (`build_adbe.py`,
   `adbe_engine.py.tmpl`, `retro/generators/adbe/`) with Adobe's fiscal calendar (the year ends on the Friday closest to November 30, each
   end from the 10-Ks' headers in `fiscal_calendar.fy_ends`); prices as traded (Yahoo books no split after 2005-05-24), the 2000 and 2005
@@ -1794,6 +1794,21 @@ touching either directory.
   firewall finding, corrected before any outcome); CLOUD (live 2012-10-30) out of scope, the 10-Ks' own SaaS and cloud-delivery words
   quoted (`cloud_quote`, text only), DURABLE; Digital Publishing Suite, Creative Suite 5.5, CS5.5, Creative Suite 6, Acrobat XI and
   Photoshop CC join the anachronism list; CHEAP 127, FAIR 22, RICH 60 of 209 dates; the signals at BEAR move 69 classes, a five-year
-  window 40; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "ADBE 2010-2013").
+  window 40; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "ADBE 2010-2013"). From 2014 (a
+  full-data batch, `gen_adbe_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to
+  2017-12-29, none refused; the FY2013-FY2016 10-Ks are four more vintages (no restatement), GAAP every year (FY13 $0.56, FY14 $0.53, FY15
+  $1.24, FY16 $2.32, FY17 $3.38 from the Q4 FY17 release; no year near the one-off tests), so BEAR is FY2013's -66.3%/yr on every date;
+  the FY2014 10-K revises the Q4 FY14 release ($19.5 million less sales and marketing: FY14 $0.50 to $0.53), and the quarter takes the
+  10-K's figures from its date (`restated`, new in `build_adbe.py`; the year less the release's nine months, Note 19's EPS); every release
+  of the range but one files no target (`outlook_elsewhere`, no field: BASE the latest quarter's revenue growth, the last full year's EPS),
+  FY2014's ~$0.27 of the Q4 FY13 release standing through FY2014, and the Q4 FY16 release's exhibit 99.2 files the FY2017 targets (GAAP EPS
+  ~$2.85, a point; Q1 FY17 revenue ~$1.625 billion against the 14-week Q1 FY16; FY2017 revenue ~$6.950 billion, the bridge only); no
+  margin step; seven Friday prints date their own week; ECOMMERCE, STREAMING and ENERGY_TRANSITION join OFFSHORE and CLOUD out of scope,
+  each read on the vintage 10-K's own words (online commerce its customers do, Adobe Primetime's tools for TV distributors, its offices'
+  climate exposure; `theme_words`, text only), DURABLE; Adobe Primetime, Creative Cloud Libraries, Audience Manager, CreativeSync, Adobe
+  Portfolio, Adobe Sign, Adobe Spark, Advertising Cloud, Adobe XD, Lightroom CC and Adobe Dimension join the anachronism list; RICH 168,
+  CHEAP 28, FAIR 12 of 208 dates (RICH and AVOID on every date to the Q4 FY16 print, on FY14E $0.27 and the low FY14-FY15 EPS); a five-year
+  window moves 74 classes, the signals at BEAR 40, the exhibit 99.2 targets unused 30; built in a new session without opening the
+  2008-2013 outcomes or findings (retro/README.md, "ADBE 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

@@ -45958,6 +45958,176 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ADBE/FINDINGS.md`: hypotheses, never inputs.
 
+### ADBE 2014-2017
+
+The owner asked for 2014-2017 ("same rules as before"); the code is branch `claude/happy-thompson-r1il85` at 98c1cbf3 (ADBE 2008-2013
+merged and re-checked), built on `claude/adbe-retro-2014-2017` in a new session without opening the 2008-2013 outcomes, SERIES.md or
+FINDINGS.md. A full-data batch: on 2026-12-02 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name
+("BottomUpRetro research-bot"), and EDGAR full-text search (`efts.sec.gov`) answered too (one download failed once and succeeded on the
+retry). The fact sheet only gains facts: `gen_adbe_1417.py` appends to the 2008-2013 sheet that `gen_adbe.py` and `gen_adbe_1013.py`
+regenerate byte for byte, and asserts every earlier source, vintage, print, guide, split, one-off test and the rule-T block unchanged. 208
+weekly dates, 2014-01-10 to 2017-12-29, none refused (2014's first ISO week is 2013-12-31's, already built, as the README's "start on the
+Monday after the last built week" has it).
+
+```bash
+python3 retro/tools/edgar.py fetch 796343 DIR --from 2006-09-01 --to 2018-01-31 --forms 8-K 10-K 10-Q 10-K/A 8-K/A
+python3 -I retro/generators/adbe/gen_adbe.py DIR                # the 2008-2009 sheet
+python3 -I retro/generators/adbe/gen_adbe_1013.py DIR           # appends 2010-2013
+python3 -I retro/generators/adbe/gen_adbe_1417.py DIR           # appends 2014-2017; --check compares with the committed sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_adbe_1417.json  # 498/498
+python3 retro/build_adbe.py --weekly 2014-01-06 2014-12-31      # 52 dates
+python3 retro/build_adbe.py --weekly 2015-01-05 2015-12-31      # 52
+python3 retro/build_adbe.py --weekly 2016-01-04 2016-12-31      # 52
+python3 retro/build_adbe.py --weekly 2017-01-02 2017-12-31      # 52
+python3 retro/generators/adbe/controls_adbe.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31 --built
+python3 retro/generators/adbe/sens_adbe_1417.py SCRATCH
+for c in 2014-01-10 2014-01-22 2014-03-19 2014-12-12 2015-01-20 2015-12-11 2016-01-19 2016-12-16 2017-01-23 2017-03-17 \
+         2017-12-15 2018-01-01; do python3 retro/tools/firewall.py $c ADBE; done
+```
+
+Read, by the session's model directly: the FY2013-FY2016 10-Ks (Item 6 five-year data, statements of income, balance sheets, cash flows,
+the equity statements' treasury rows, segment tables, Note 19's selected quarterly data in the FY2014 10-K, the Item 1, competition,
+listing, dividend, cloud, commerce, video and climate sentences, each 10-K searched for "cyclical", "e-commerce", "streaming",
+"greenhouse", "oil" and "natural gas"); the sixteen earnings releases Q1 FY14 to Q4 FY17 (statements of income, balance sheets, the
+highlights, the CFO's quotations, the conference-call paragraph and the reconciliations) and the Q4 FY16 release's exhibit 99.2 (the
+financial targets); and every other 8-K of January 2014 to December 2017 by its item text (the $1.0 billion notes of 2015-01-26, the credit
+agreement amendment of 2015-07-30, the $2.5 billion repurchase program of 2017-01-17, the chairman 8-K of 2017-02-01, the bylaw 8-K of
+2016-09-02, the officer, director, annual-meeting and incentive-plan 8-Ks: the plans name GAAP revenue targets as percentages of an
+unpublished operating plan, no figure). **Not read:** the 10-Qs (each release prints the quarter; four were opened only through EDGAR
+full-text search, to date anachronism names), the proxy statements, the prepared remarks, slides, investor datasheets and targets posted
+on Adobe's website (not filed), the November 2, 2016 preliminary FY2017 targets (not filed), the FY2017 10-K (2018-01-22, after the range).
+Sources `AD55`-`AD77`. Decided before any 2014-2017 model was built:
+
+- **The company and the listing** are unchanged: Adobe Systems Incorporated, NASDAQ: ADBE, on every date (each 10-K's listing sentence).
+  No split (Yahoo books none after 2005-05-24, so every close is the price as traded), no dividend ("We did not declare or pay any cash
+  dividends ..." in every 10-K), no distribution or name change (no `company_names`).
+- **The fiscal calendar** gains the year ends of FY2014-FY2017 (2014-11-28, 2015-11-27, 2016-12-02 for the 53-week fiscal 2016,
+  2017-12-01), each from the Q4 release that first prints it in its statements' header (the 2010-2013 firewall rule); the earlier ends are
+  asserted unchanged. The Q1 FY16 quarter had 14 weeks (asserted from its period end), and the Q1 FY17 target's own words say so.
+- **Release timing.** Every earnings 8-K was accepted after the close (16:04-16:24 ET), so each print counts from the next trading day;
+  seven of those are Fridays (Q4 FY14 2014-12-12, Q3 FY15 2015-09-18, Q4 FY15 2015-12-11, Q1 FY16 2016-03-18, Q4 FY16 2016-12-16, Q1 FY17
+  2017-03-17, Q4 FY17 2017-12-15), which date their own week (the SCHW and LYB rule). The 10-Ks: FY2013 accepted 2014-01-21 16:15 ET (dated
+  2014-01-22), FY2014 2015-01-20 06:42 ET and FY2015 2016-01-19 08:05 ET (before the open, dated that day), FY2016 2017-01-20 16:14 ET (a
+  Friday after the close, dated 2017-01-23).
+- **History: GAAP diluted EPS, each year from the latest filing that reports it,** ten fiscal years to the latest one: each 10-K's
+  five-year data (EPS, revenue and, as printed from the FY2011 10-K, diluted shares), the years before carried from the previous vintage.
+  No 10-K restates an earlier 10-K's year (each pair asserted equal, statements and five-year data). FY13 $0.56, FY14 $0.53, FY15 $1.24,
+  FY16 $2.32; FY2017's $3.38 from the Q4 FY17 release extends the history on the last 3 dates. Each Q4 release's year is asserted equal to
+  the 10-K that follows, except FY2014 (below).
+  - **No year is distorted.** The one-off tests on the statements' restructuring and investment lines with the items the Q4 releases'
+    reconciliations list besides (FY2014's $10.0 million loss contingency, FY2015's $21.4 million gain on sale of property assets and the
+    contingency's $10.0 million reversal), against the year's pre-tax income without them: FY2014 7.4%, FY2015 -3.7%, FY2016 0.0% (the
+    FY2016 10-K's statements), FY2017 -0.5% of net income (the Q4 FY17 release); the generator asserts each under half (`one_off_tests`).
+    FY2017's provision carries the early-adopted ASU 2016-09 excess tax benefits, as published (the release's footnote).
+  - **GAAP, not the company's non-GAAP figures,** which still exclude stock-based compensation and amortization of purchased intangibles.
+- **The revised Q4 FY14 print (`restated`, new in `build_adbe.py`).** The FY2014 10-K: "Sales and marketing expenses for fiscal 2014 are
+  lower than what was reported in our December 11, 2014 earnings press release by $19.5 million reflecting an update to our sales
+  commission expense based on information received following the date of our press release." So FY2014's EPS is the release's $0.50
+  from 2014-12-12 and the 10-K's $0.53 from 2015-01-20 (the vintage wins, as the builder already had it), and the Q4 FY14 print takes the
+  10-K's figures from its date (the JPM, SCHW, NFLX and INTC encoding): sales and marketing $408.9M and operating income $124.5M (the
+  10-K's year less the release's nine months, the method of NEM and OKE for a quarter a filing prints only in its year) and diluted EPS
+  $0.17 (Note 19's selected quarterly data, which also print the release's revenue and gross profit unchanged, asserted). It moves the
+  opex gap and the operating margin change of the 8 dates from 2015-01-23 to the Q1 FY15 print. The FY15 releases' year-ago columns agree
+  (a check only; they are later).
+- **Current-FY EPS: the fiscal-year GAAP EPS target's midpoint,** else the last full year's (the rollover rule). FY2014's "approximately
+  $0.27" (the Q4 FY13 release, a point) stands on every FY2014 date to the Q4 FY14 print, as no filing withdraws or restates it (the
+  later targets are on the website; the WMB 2014-2017 and MSFT `guide_on_call` reading); FY2015 and FY2016 have none in a filing, so FY14's
+  $0.50 then $0.53 and FY15's $1.24 stand; FY2017's "~$2.85" GAAP (the Q4 FY16 release's exhibit 99.2, a point; "These targets do not
+  reflect Adobe’s pending acquisition of TubeMogul.") from 2016-12-16 to the Q4 FY17 print; FY2018 none, so FY17's $3.38 on the last 3
+  dates.
+- **The unfiled targets (the batch's deciding call, as in 2013).** From the Q1 FY14 release every release but one files no target:
+  "A copy of Adobe management’s prepared remarks, including financial targets and conference call slides, has been posted to Adobe’s
+  investor relations website ..." (Q1 FY14), then "Earnings documents, including Adobe management’s prepared conference call remarks with
+  slides, financial targets and an investor datasheet are posted to Adobe’s investor relations website ..." Each is a guide with
+  `outlook_elsewhere` and no field (the V and CRM reading, the 2013 encoding), so BASE is the latest quarter's revenue growth on 185 of the
+  208 dates. The CFO's words on targets ("we are increasing our annual revenue and earnings targets for the year", Q1 FY16; "our increase
+  to earnings targets for the year", Q3 FY16; "a 20% revenue CAGR through fiscal 2018", Q4 FY15; "We are raising our fiscal 2018 revenue
+  target", Q4 FY17) are words, no field, quoted in the guide's note. The one exception is the Q4 FY16 release, whose 8-K files the targets
+  as exhibit 99.2 ("Adobe Financial Targets", dated December 15, 2016): read as filed.
+- **Forward revenue growth: the next quarter's revenue target** against the year-ago quarter, where filed: Q1 FY14 $950M-1B (-5.7% to
+  -0.8%, the Q4 FY13 release) to the Q1 FY14 print, and Q1 FY17 "~$1.625 billion" (+17.5% against the 14-week Q1 FY16, as published; the
+  exhibit's "year-ago first quarter FY2016 results contained an extra week" is in the note) to the Q1 FY17 print. The FY2017 revenue target
+  ("~$6.950 billion", +18.7% on FY2016's $5.854B) sets the segment bridge only (display, the ADBE rule); the exhibit's FY2015-FY2018 CAGR
+  targets are words and non-GAAP (no field).
+- **No guided margin step** in the range (no GAAP operating margin target in numbers in any filing); the signal uses the latest quarter's
+  change.
+- **Signals and rule T** unchanged (the frozen 1997-2006 thresholds); each quarter against the year-ago quarter as its release prints it,
+  the year-ago revenue and gross profit columns asserted equal to the year-ago release's (EPS and operating income too, but for the revised
+  Q4 FY14). Fotolia (agreed in the Q4 FY14 release) and TubeMogul ("We acquired TubeMogul in December 2016 following the end of our fiscal
+  year.", the FY2016 10-K) are in the figures as published from their closes, the pending TubeMogul deal out of the FY2017 targets as
+  published; the subscription revenue line leads the statement from Q4 FY15, the same total; ASU 2015-17 (Q4 FY15) moves
+  deferred taxes, not deferred revenue. The long-term debt line is read after the current liabilities (the 2015 notes were current in FY14).
+- **Durability: DURABLE.** No 10-K of FY2013-FY2016 uses the word cyclical (asserted). The "why" quotes each 10-K's Item 1 opening,
+  competition sentence and competitor sentence ("Our competitors include offerings from companies such as Apple, Autodesk, Avid, Corel,
+  Microsoft, Quark ...", Getty Images and Shutterstock added from the FY2015 10-K; the rows keep a page break inside it, verbatim).
+- **Themes.** ECOMMERCE (live 2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) join OFFSHORE and CLOUD, none
+  scoped to Adobe's business, each read on the vintage 10-K's own words (`theme_words`, text only; the builder's encoding is new): the
+  commerce words are its customers' ("Dreamweaver provides a broad range of capabilities for web publishing, enabling online commerce,
+  ..." in the FY2013 and FY2014 10-Ks; "e-commerce" as a data source for Adobe Marketing Cloud in the FY2016 10-K; none in the FY2015 10-K);
+  the video words are Adobe Primetime, tools Adobe sells to content programmers and distributors ("Adobe Primetime is a modular platform for
+  video publishing, advertising, and analytics, ..."; "PayTV Pass, a universal system for validating access to pay TV content"), a supplier
+  to the theme's market, not a substitute for its business; the climate words (from the FY2015 10-K) are its offices' exposure ("Climate
+  change may have a long-term impact on our business." "Our major sites in California and India are vulnerable to prolonged droughts due to
+  climate change."), and the FY2014 10-K has none. No 10-K says streaming, cord-cutting, greenhouse, oil or natural gas (asserted). The
+  CLOUD words stay Adobe's own delivery model; the FY2016 10-K's trend sentence is its cloud-based functionality ("focusing future
+  innovation ... on delivering cloud-based functionality, such as Creative Cloud Libraries and Adobe CreativeSync, ..."). The watch list
+  stays empty.
+- **Adds nothing:** the $1.0 billion notes (8-K of 2015-01-26, in the balance sheets as published), the credit agreement amendment, the
+  $2.0 billion (FY2014 10-K's subsequent event; its press release was not filed) and $2.5 billion (8-K of 2017-01-17) repurchase programs
+  (text only; repurchases reach BASE through the diluted shares), the board chair 8-K, the release footnotes on ASU 2015-17 and ASU 2016-09.
+- **Anachronism list:** Adobe Primetime (2014-01-22), Creative Cloud Libraries (2015-01-20), Audience Manager (2015-03-26), CreativeSync and
+  Adobe Portfolio (2016-01-19), Adobe Sign (2016-06-30), Adobe Spark (2017-01-23), Advertising Cloud (2017-06-29), Adobe XD, Lightroom CC and
+  Adobe Dimension (2018-01-23) join `taxonomy_eras.json`, each from the earliest EDGAR full-text hit under CIK 796343 (after-close filings
+  from the next trading day); "Adobe Stock" is left out (proxies from 2001 match the string). No model under archive/ or staging/ contains
+  any of them before its date (51,544 models searched).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates.** 39 year warnings, all false: the Q4 FY13 release's FY2015-FY2016 words (2014-03-14), the
+  Q4 FY15 CFO's "through fiscal 2018" (2015-12-11 to 2016-03-11), deferred revenue of $2.2049B (2017-09-21 to 2017-12-08) and the Q4 FY17
+  release's "fiscal 2018" (the last 3 dates).
+- **Generator:** 498/498 strings word for word; `--check` and the regeneration chain (`gen_adbe.py`, `gen_adbe_1013.py`, then
+  `gen_adbe_1417.py`) byte for byte.
+- **Regression:** the 314 dates of 2008-2013 rebuild byte-identical with the new builder and sheet.
+- **Controls** (`controls_adbe.py --built`): 28 controls (each print, each Q4 year, the Q4 FY14 restatement, each vintage, the Q1 FY17
+  revenue point, the FY2017 EPS point and revenue target), 28 change dates on or after their publication, 0 inert, 0 change an earlier
+  date.
+- **Leak scan:** 0 hits in 118,748 (model, later token) pairs; positive control 208 of 208. `forward_refs.py`: 0 forward references in 60
+  facts. `selftext.py`: 0 misses in 694 tokens against 150 dated filings.
+- **Firewall:** 0 files changed and no planted text at all 12 cutoffs (the first built date, every vintage date, the restatement's, the
+  prints of 2014-03-19, 2014-12-12, 2015-12-11, 2016-12-16, 2017-03-17 and 2017-12-15, and 2018-01-01: 314 to 522 dates each), on its first
+  run. The plants add to the 2008-2013 set the later vintage's theme words and a restatement of every print public before the cutoff with
+  absurd figures (the FY2014 10-K's real one, where not yet public, keeps its date and is made absurd).
+
+Seen in the build (method behaviour, not tuned). CHEAP 28, FAIR 12, RICH 168 of 208 dates (2014: RICH 52; 2015: RICH 52; 2016: RICH 49,
+CHEAP 3; 2017: CHEAP 25, RICH 15, FAIR 12); tiers AVOID 151, ACCUMULATE 41, WATCHLIST 10, BUY 6. GAAP EPS through the subscription
+transition sets the classes: in 2014 the price is 219-273x FY2014's ~$0.27 point (the 94th-100th percentile of a ten-year window whose
+median is 26-28x), in 2015 132-175x FY14's $0.50 and $0.53, in 2016 62-88x FY15's $1.24 (the 72nd-88th percentile, median 34-35x), all
+RICH and AVOID; from the Q4 FY16 print FY2017's filed ~$2.85 puts it at 36-65x against a median that the transition years' multiples have
+lifted to 35-40x, so CHEAP to May 2017, then FAIR and RICH as the price rises; FY17's $3.38 sets the last three dates (FAIR 2, RICH 1).
+BEAR is FY2013's -66.3%/yr fall ($1.66 to $0.56) on every date; BASE runs -3.6% to +5.3%/yr EPS growth in 2014 (the Q1 FY14 range, then
+the quarters' revenue growth of -0.8% to +5.7%), +3.0% to +21.1% in 2015, +19.4% to +28.6% in 2016-2017.
+
+How far each call moves the classes (`sens_adbe_1417.py`, no outcome consulted): the Q4 FY14 print unrevised 0 classes (0 tiers);
+FY2014's point dropped from the Q1 FY14 print on 0; every fiscal-year EPS target unused (FY2014's and FY2017's points) 30 (2017, CHEAP or
+FAIR to RICH); the Q4 FY16 exhibit 99.2 unused 30 (2017); the unfiled-target weeks at 0% BASE 27 (2017); a five-year P/E window 74
+(2015-12-31 to 2017-12-29, RICH to CHEAP 34 and to FAIR 28: the largest call); every data signal at BEAR 40 (2016-12-16 on), at XBULL 2.
+
+Judgement calls that could carry hindsight:
+- the unfiled website targets of Q1 FY14 to Q4 FY17 (but Q4 FY16) left unused, as in 2013: the filings rule, and the one filed exhibit read
+  (the exhibit unused moves 30 classes of 2017, the unfiled weeks at 0% BASE 27; the targets themselves were not read, so their
+  effect is unknown);
+- FY2014's ~$0.27 point standing through FY2014 while the later targets sat on the website (no class either way: 2014 is RICH on any of these EPS figures);
+- the revised Q4 FY14 quarter derived as the 10-K's year less the release's nine months (no class either way);
+- the signals (CRM's set, frozen in 2008-2009, read by a builder who knows the subscription transition: at BEAR 40 classes, at XBULL 2);
+- GAAP EPS through the transition, so BEAR is FY2013's -66.3%/yr on every date;
+- ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope for Adobe (Primetime as a supplier to TV distributors), with CLOUD,
+  DURABLE kept;
+- the ten-year P/E window over a transition whose own years lift the median (a five-year window moves 74 classes, the batch's largest
+  call);
+- the parts listed as not read.
+
+The hindsight results are in `staging/retrospective/ADBE/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
