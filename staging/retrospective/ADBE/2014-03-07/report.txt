@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ADBE  ·  Adobe Systems Incorporated  ·  $68.52  ·  RETROSPECTIVE as of 2014-03-07
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.47  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2014-03-07; latest print Q4 FY13 (December 12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenue, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2014E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Digital Media                 $  2.63  $ 2.63  $ 3.20    +0.00    +0.57
+    -15.3% revenue in FY13
+  Digital Marketing             $  1.23  $ 1.23  $ 1.50    +0.00    +0.27
+    +13.3% revenue in FY13
+  Print and Publishing          $  0.20  $ 0.20  $ 0.24    +0.00    +0.04
+    -7.5% revenue in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4.06  $ 4.06  $ 4.94    +0.00    +0.88
+  FY2014E = FY13 $4.055B × (1 − 0.0%: FY14 revenue growth target (0% on FY13's $4.055B, Q4 FY13 release)); split pro rata to FY13 segment revenue (FY2013 10-K)
+  Q4 FY13 (December 12): revenue $1.042B -9.7% YoY (+4.7% QoQ); deferred revenue $0.829B +33.8%; R&D + S&M + G&A +9.4%;
+  gross margin 85.84% (-332.6bp); operating margin 9.87% (-1681.1bp); EPS $0.13 vs $0.44
+  Revenue: revenue $1,041.7M vs $1,153.4M a year earlier, $995.1M the quarter before; deferred revenue $828.8M (2013-11-29) vs $619.6M a year earlier, current and long-term (the balance sheets); GAAP diluted EPS $0.13 vs $0.44; diluted shares 511.1M
+  Q1 FY14 outlook: Q1 FY14 revenue $950-1,000M ('For the first quarter of fiscal 2014, Adobe is targeting revenue of $950 million to $1 billion.') against Q1 FY13's $1,007.9M: -5.7% to -0.8% YoY; display only: 'On a diluted earnings per share basis, the company is targeting a range of $0.02 to $0.08 on a GAAP basis, and $0.22 to $0.28 on a non-GAAP basis.'; FY14 targets (Q4 FY13 release): GAAP EPS $0.27 ('On a diluted earnings per share basis, the company is targeting approximately $0.27 on a GAAP-basis, and approximately $1.10 on a non-GAAP basis.', Q4 FY13 release); revenue growth 0% ('For fiscal year 2014, Adobe is targeting total revenue to be essentially flat with revenue achieved in fiscal year 2013.', Q4 FY13 release; the segment bridge only); 'The company expects to achieve a 20 percent compound annual growth rate (“CAGR”) between fiscal year 2014 and fiscal year 2016.' (Q4 FY13 release): a multi-year aspiration, words (no field); its non-GAAP EPS figures for fiscal 2015 and 2016 are display only; 'essentially flat' revenue is 0% (the 'flat is 0' rule); no FY2014 operating margin target in numbers; no FY14 margin target in numbers, so no guided step
+
+  FY2014E EPS check:  $4.060B × 8.8% pre-tax × (1−18.6%) ÷ 0.511B  =  $0.57  (FY2014E EPS, guide midpoint ($0.27, Q4 FY13 release))
+  FY2016E BEAR check: $4.060B × 8.8% ÷ 0.515B  =  $0.56  (scenario $0.03)
+  FY2016E BULL check: $4.940B × 9.2% ÷ 0.515B  =  $0.72  (scenario $0.25)
+  Every 1pp of pre-tax margin ≈ $0.065 EPS ≈ $1.70/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-5.0%    ≥15.0%    ≥31.0%     -9.7%  ⚠ BEAR  █░░░
+  Deferred revenue growth               -49.0%   ≥-11.0%    ≥27.0%   ≥141.0%    +33.8%  ▲ BULL  ███░
+  Gross margin change                 -1240.0bp  ≥-560.0bp  ≥120.0bp  ≥410.0bp  -332.6bp  ◦ BASE  ██░░
+  Opex growth less revenue             +29.0pp   ≤15.0pp    ≤1.0pp  ≤-12.0pp   +19.1pp  ⚠ BEAR  █░░░
+  Operating margin change             -3440.0bp  ≥-1560.0bp  ≥310.0bp  ≥1160.0bp  -1681.1bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $68.52 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.30  →  Gap -2.47  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenue -7.9%, gross margin 85.5%; Q4 deferred revenue +33.8% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 253.8x FY14E vs a 26.3x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 FY14 revenue target (Q4 FY13 release) -5.7% to -0.8% vs a 13.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $3.174B (Q4 FY13), debt $1,499.3M (the balance sheet's long-term 'Debt and capital lease obligations' line), FY13 free cash flow $0.963B (net cash provided by operating activities $1,151.7M less purchases of property and equipment $188.4M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -9.7%    -25.0%  -15.3%  Creative and document software sales …
+  Deferred revenue growth               +33.8%    -49.0%  -82.8%  Maintenance and upgrade plans stop gr…
+  Gross margin change                 -332.6bp  -1240.0bp  -907.4bp  Hosted services, OEM royalties or amo…
+  Opex growth less revenue             +19.1pp   +29.0pp  +9.9pp  R&D, sales and marketing and G&A do n…
+  Operating margin change             -1681.1bp  -3440.0bp  -1758.9bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$2.85  (model)  /  $0.56 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: revenue went from -7.9% (Q3 FY13) to -9.7% YoY (Q4 FY13), +4.7% on the quarter before;
+  the bear case needs deferred revenue (+33.8% YoY now) and the operating
+  margin (-1681.1bp now) giving way. A slowdown shows up in the next quarter's revenue target first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.27  (FY2014E EPS, guide midpoint ($0.27, Q4 FY13 release))
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2004 18.9x, 2005 21.8x, 2006 31.2x, 2007 25.7x, 2008 13.1x, 2009 21.9x, 2010 16.8x, 2011 13.8x, 2012 17.0x, 2013 67.4x, 2014 215.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $5.67/share
+  Current $68.52 vs Updated EPP $5.67:  +1108%  ⚠ far above floor — large drawdown room
+  Bear $0.56 vs Updated EPP $5.67:  -90%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -5.0       +4.7   BASE floor (vs -10 now)
+  Deferred revenue growth                      -11.0      -44.8   BASE floor (vs +34 now)
+  Gross margin change                         -560.0     -227.4   BASE floor (vs -333 now)
+  Opex growth less revenue                      15.0       -4.1   BASE floor (vs +19 now)
+  Operating margin change                    -1560.0     +121.1   BASE floor (vs -1681 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.27 × (1+0.0%)² = $0.27
+  At 26x P/E (conservative):  $7.02/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $7.02  (▼61.50 from $68.52)
+  Conservative total return:  -90% over 2yr  = -45%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (253.8x)
+  mean-reverts to 26x. Breakeven at 26x needs FY2016E EPS of $2.64,
+  i.e. 212.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $40.21  –  $71.11  (at 92th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.20
+  1-sigma range (1yr):  $50.98  –  $86.06  ($68.52 ± 26%)
+  2-sigma range (1yr):  $33.44  –  $103.60
+  ────────────────────────────────────────────────────────────
+  Bear $0.56 requires:  ~3.9σ price move  (unusual — requires fundamental break)
+  A software company priced on its growth: the stock is +68% off its March
+  low (52 weeks) while revenue went from -7.9% (Q3 FY13) to -9.7% YoY (Q4 FY13), +4.7% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.03   18.8x  $   0.56    36.7%      1.2%   +35.5pp  EPS -66.3%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        0.25   26.3x  $   6.58    47.2%      4.3%   +42.9pp  EPS -3.6%/yr (Q1 FY14 target YoY + margin + buyback); P/E at its 10-yr median
+  BULL        0.25   38.8x  $   9.70    13.5%     15.0%    -1.5pp  EPS -3.6%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.61   73.7x  $  44.96     2.6%     79.5%   -76.9pp  EPS +50.3%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $5.77  /  Market EV: $37.47  /  Current: $68.52
+  Conservative EV (2yr, ④): $7.02 + $0.00 divs = $7.02 total value
+  Downside (→ Bear $0.56): 99.2%   Upside (→ Bull $9.70): -85.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $68.52 the market needs $90.62 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 1.30: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx   +1108%    -2.47  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx   +1108%    -2.08  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx   +1108%    -2.47  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx   +1108%    -2.47  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx   +1108%    -2.47  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx   +1108%    -2.17  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +957%    -2.47  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx   +1108%    -2.47  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY14 print (March) — revenue against the Q1 FY14 revenue target (Q4 FY13 release): -5.7% to -0.8% YoY
+  (2) Deferred revenue — +33.8% YoY in Q4 FY13: maintenance and upgrade plans billed ahead of revenue
+  (3) The FY14 EPS target — $0.27 GAAP (Q4 FY13 release)
+  (4) Operating expenses — R&D, sales and marketing and G&A +9.4% against revenue -9.7% in Q4 FY13 (+19.1pp)
+  (5) Capital structure at 254x — repurchases $1.10B in FY13 (purchases of treasury stock); no dividend
+  ✕ AVOID  |  EPP floor $5.67  |  ADD below ~$5.59  |  TRIM above $9.70
+════════════════════════════════════════════════════════════════════════
+

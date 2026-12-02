@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  ADBE  ·  Adobe Systems Incorporated  ·  $79.10  ·  RETROSPECTIVE as of 2015-02-27
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.65  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2015-02-27; latest print Q4 FY14 (December 11)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2015E revenue, USD bn  →  FY2017E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2015E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Digital Media                 $  2.68  $ 2.68  $ 3.16    +0.00    +0.48
+    -0.9% revenue in FY14
+  Digital Marketing             $  1.40  $ 1.40  $ 1.65    +0.00    +0.25
+    +10.3% revenue in FY14
+  Print and Publishing          $  0.19  $ 0.19  $ 0.23    +0.00    +0.04
+    -5.9% revenue in FY14
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4.27  $ 4.27  $ 5.04    +0.00    +0.77
+  FY2015E = FY14 $4.147B × (1 + 3.0%: the Q4 FY14 revenue growth (no Q1 FY15 target in a filing), YoY, applied to the year (no FY15 revenue target in numbers)); split pro rata to FY14 segment revenue (FY2014 10-K)
+  Q4 FY14 (December 11): revenue $1.073B +3.0% YoY (+6.8% QoQ); deferred revenue $1.155B +39.4%; R&D + S&M + G&A -2.5%;
+  gross margin 85.01% (-83.4bp); operating margin 11.60% (+172.8bp); EPS $0.17 vs $0.13
+  Revenue: revenue $1,073.3M vs $1,041.7M a year earlier, $1,005.4M the quarter before; deferred revenue $1,155.3M (2014-11-28) vs $828.8M a year earlier, current and long-term (the balance sheets); GAAP diluted EPS $0.17 vs $0.13; diluted shares 507.5M; restated by the FY2014 10-K (2015-01-20): 'Sales and marketing expenses for fiscal 2014 are lower than what was reported in our December 11, 2014 earnings press release by $19.5 million reflecting an update to our sales commission expense based on information received following the date of our press release.' Q4 FY14 sales and marketing $408.9M and operating income $124.5M (the 10-K's year less the release's nine months), diluted EPS $0.17 (Note 19)
+  Q1 FY15 outlook: Q1 FY15: no revenue target in a filing ('Earnings documents, including Adobe management’s prepared conference call remarks with slides, financial targets and an investor datasheet are posted to Adobe’s investor relations website in advance of the conference call for reference.', Q4 FY14 release: the targets are on the company's website, not filed, so unused); the latest quarter's revenue growth stands in (the UNP rule); FY15 targets (Q4 FY14 release): no FY15 EPS target in numbers yet; no FY15 revenue target in numbers; the release files no target: the Q1 FY15 and FY2015 targets are on the company's website, not in a filing, so they give no field (the V 'outlook_elsewhere' reading); no FY15 margin target in numbers, so no guided step
+
+  FY2015E EPS check:  $4.270B × 8.7% pre-tax × (1−25.7%) ÷ 0.507B  =  $0.54  (FY2015E: no fiscal-year EPS target in a filing (the Q4 FY14 release says the targets were posted on the company's website, not filed), FY14's $0.53 stands)
+  FY2017E BEAR check: $4.270B × 8.7% ÷ 0.508B  =  $0.54  (scenario $0.06)
+  FY2017E BULL check: $5.040B × 9.1% ÷ 0.508B  =  $0.67  (scenario $0.56)
+  Every 1pp of pre-tax margin ≈ $0.063 EPS ≈ $1.83/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-5.0%    ≥15.0%    ≥31.0%     +3.0%  ◦ BASE  ██░░
+  Deferred revenue growth               -49.0%   ≥-11.0%    ≥27.0%   ≥141.0%    +39.4%  ▲ BULL  ███░
+  Gross margin change                 -1240.0bp  ≥-560.0bp  ≥120.0bp  ≥410.0bp   -83.4bp  ◦ BASE  ██░░
+  Opex growth less revenue             +29.0pp   ≤15.0pp    ≤1.0pp  ≤-12.0pp    -5.5pp  ▲ BULL  ███░
+  Operating margin change             -3440.0bp  ≥-1560.0bp  ≥310.0bp  ≥1160.0bp  +172.8bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   3.60 / 4.00  (back-solved from $79.10 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.95  →  Gap -1.65  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY14 revenue +2.3%, gross margin 85.0%; Q4 deferred revenue +39.4% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 149.2x FY15E vs a 29.3x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q4 FY14 revenue growth (no Q1 FY15 target in a filing) +3% vs a 11.0% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $3.740B (Q4 FY14), debt $911.1M (the balance sheet's long-term 'Debt and capital lease obligations' line), FY14 free cash flow $1.139B (net cash provided by operating activities $1,287.5M less purchases of property and equipment $148.3M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         +3.0%    -25.0%  -28.0%  Creative and document software sales …
+  Deferred revenue growth               +39.4%    -49.0%  -88.4%  Maintenance and upgrade plans stop gr…
+  Gross margin change                  -83.4bp  -1240.0bp  -1156.6bp  Hosted services, OEM royalties or amo…
+  Opex growth less revenue              -5.5pp   +29.0pp  +34.5pp  R&D, sales and marketing and G&A do n…
+  Operating margin change             +172.8bp  -3440.0bp  -3612.8bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$7.34  (model)  /  $1.13 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: revenue went from +1.0% (Q3 FY14) to +3.0% YoY (Q4 FY14), +6.8% on the quarter before;
+  the bear case needs deferred revenue (+39.4% YoY now) and the operating
+  margin (+172.8bp now) giving way. A slowdown shows up in the next quarter's revenue target first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.53  (FY2015E: no fiscal-year EPS target in a filing (the Q4 FY14 release says the targets were posted on the company's website, not filed), FY14's $0.53 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2005 21.8x, 2006 31.2x, 2007 25.7x, 2008 13.1x, 2009 21.9x, 2010 16.8x, 2011 13.8x, 2012 17.0x, 2013 67.4x, 2014 109.6x, 2015 132.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $11.13/share
+  Current $79.10 vs Updated EPP $11.13:  +611%  ⚠ far above floor — large drawdown room
+  Bear $1.13 vs Updated EPP $11.13:  -90%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -5.0       -8.0   BASE floor (vs +3 now)
+  Deferred revenue growth                      -11.0      -50.4   BASE floor (vs +39 now)
+  Gross margin change                         -560.0     -476.6   BASE floor (vs -83 now)
+  Opex growth less revenue                      15.0      +20.5   BASE floor (vs -6 now)
+  Operating margin change                    -1560.0    -1732.8   BASE floor (vs +173 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.53 × (1+1.0%)² = $0.54
+  At 29x P/E (conservative):  $15.68/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $15.68  (▼63.42 from $79.10)
+  Conservative total return:  -80% over 2yr  = -40%/yr
+
+  1.0% EPS growth is what is left once the premium multiple (149.2x)
+  mean-reverts to 29x. Breakeven at 29x needs FY2017E EPS of $2.73,
+  i.e. 126.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $57.15  –  $80.30  (at 95th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         25% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.24
+  1-sigma range (1yr):  $59.40  –  $98.80  ($79.10 ± 25%)
+  2-sigma range (1yr):  $39.71  –  $118.49
+  ────────────────────────────────────────────────────────────
+  Bear $1.13 requires:  ~4.0σ price move  (unusual — requires fundamental break)
+  A software company priced on its growth: the stock is +35% off its May
+  low (52 weeks) while revenue went from +1.0% (Q3 FY14) to +3.0% YoY (Q4 FY14), +6.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.06   18.8x  $   1.13    12.0%      1.8%   +10.2pp  EPS -66.3%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct
+  BASE        0.56   29.3x  $  16.41    42.0%      6.3%   +35.8pp  EPS +3.0%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        0.56   47.1x  $  26.38    38.7%     21.8%   +16.8pp  EPS +3.0%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.20  116.0x  $ 139.20     7.3%     70.1%   -62.8pp  EPS +50.3%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $27.39  /  Market EV: $104.41  /  Current: $79.10
+  Conservative EV (2yr, ④): $15.68 + $0.00 divs = $15.68 total value
+  Downside (→ Bear $1.13): 98.6%   Upside (→ Bull $26.38): -66.6%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $79.10 the market needs $104.61 in two years —
+  above the BULL case. That is a market composite of 3.60 against a model
+  read of 1.95: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +611%    -1.65  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +611%    -1.28  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +611%    -1.82  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +611%    -1.62  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +611%    -1.69  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +611%    -1.35  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +522%    -1.65  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +611%    -1.55  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY15 print (March) — revenue against the Q4 FY14 revenue growth (no Q1 FY15 target in a filing): +3% YoY
+  (2) Deferred revenue — +39.4% YoY in Q4 FY14: maintenance and upgrade plans billed ahead of revenue
+  (3) A numeric FY15 EPS target — none yet (quarterly targets only)
+  (4) Operating expenses — R&D, sales and marketing and G&A -2.5% against revenue +3.0% in Q4 FY14 (-5.5pp)
+  (5) Capital structure at 149x — repurchases $0.60B in FY14 (purchases of treasury stock); no dividend
+  ✕ AVOID  |  EPP floor $11.13  |  ADD below ~$13.95  |  TRIM above $26.38
+════════════════════════════════════════════════════════════════════════
+
