@@ -45360,7 +45360,7 @@ read:** the 10-Qs beyond their dividend sentences, the proxy statements, and the
 are `IB108`-`IB148`. Decided on 2026-12-02, before any 2022-2026 model was built or any outcome of the range computed:
 
 - **Every earlier fact unchanged:** the generator appends to the 2008-2021 sheet and asserts every earlier list and source unchanged;
-  the 734 models of 2008-2021 rebuild byte for byte from the extended sheet and builder.
+  the 732 models of 2008-2021 rebuild byte for byte from the extended sheet and builder.
 - **Release timing.** Every earnings 8-K of the range was accepted after the close (16:10-16:19 ET), so each print counts from the next
   trading day and its weekly date is the day after; each next-day presentation 8-K (16:10-16:17 ET) counts from that weekly date. Each Q4
   release's full year extends the history until the 10-K (`fy_actual`), each equal to the 10-K's figure (asserted). The letter of
@@ -45451,10 +45451,12 @@ Controls and checks (before any outcome):
   all 65 change the first weekly date on or after it.
 - **Leak scan:** 0 hits in 123,213 (model, later token) pairs; positive control: the latest print's tokens in 256 of 256 models. **Forward references:** 0 in 105 facts. **Self-text scan:** 17 tokens of 1,175, all benign: "An IT" (the
   kind text), "TV" and "GLP" (the out-of-scope wording), "April" (the next-print label) and "Global Services" (the n/r wording).
-- **Regression:** the 734 models of 2008-2021 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
+- **Regression:** the 732 models of 2008-2021 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
   firewall tool gains IBM plants: a later vintage's GENAI and GLP1 readings and pre-tax margins, and later revenue ranges, words, bounds,
   margin steps and bounds for each year and next-quarter ranges for each quarter).
-- **Firewall** FIREWALL_LINE
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome):
+  it passes at all 45 cutoffs (2022-01-01, every print, vintage, presentation, dividend and restatement date of the range, the live
+  dates of GENAI and GLP1, and 2026-11-28: 732 to 988 dates each), 0 files changed and no planted text.
 
 Seen in the build (method behaviour, not tuned). The window holds ten years of IBM's own P/E (median 13.3x in January 2022, rising to
 23.3x by 2026 as the 2016-2021 lows leave it and the window's days before 2021-11-04 carry Kyndryl):
