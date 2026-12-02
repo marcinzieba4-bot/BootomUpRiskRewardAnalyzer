@@ -3390,6 +3390,24 @@
     "first_seen": "2021-03-23",
     "approx": true,
     "note": "Intel's foundry business (INTC 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the 8-K 0001193125-21-091374; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Skylake",
+    "first_seen": "2014-11-21",
+    "approx": true,
+    "note": "an Intel processor code name (INTC 2010-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the 8-K 0000050863-14-000081; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Kaby Lake",
+    "first_seen": "2015-07-27",
+    "approx": true,
+    "note": "an Intel processor code name (INTC 2010-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the 10-Q 0000050863-15-000055; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Mobileye",
+    "first_seen": "2017-03-13",
+    "approx": true,
+    "note": "the automotive vision company Intel agreed to acquire in 2017 (INTC 2010-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the 8-K 0001193125-17-079586; not read beyond the search result; no model of any ticker contains it"
    }
   ]
  }
