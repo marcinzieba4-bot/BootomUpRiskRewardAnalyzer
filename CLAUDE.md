@@ -1681,5 +1681,24 @@ touching either directory.
   RICH 37 of 256 dates (CHEAP on all 110 to 2024-02-09); a five-year window moves 151 classes, the signals at BEAR 121, GAAP EPS
   throughout 94, no EPS guide 51; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
   "WMB 2022-2026").
+  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the CRM machinery (`build_adbe.py`,
+  `adbe_engine.py.tmpl`, `retro/generators/adbe/`) with Adobe's fiscal calendar (the year ends on the Friday closest to November 30, each
+  end from the 10-Ks' headers in `fiscal_calendar.fy_ends`); prices as traded (Yahoo books no split after 2005-05-24), the 2000 and 2005
+  two-for-one splits the `splits` records (each history year's EPS on the basis of its own filing); EPS is GAAP diluted EPS, each year from
+  the latest filing that reports it, the ten fiscal years to the latest one (a Q4 print's year keeps it at ten), as no year of 1997-2009 is
+  near the AAPL FY2002 test or its mirror (at most 25.6% of a year's pre-tax income, 2001) and the non-GAAP figures also remove stock-based
+  compensation and the amortization of purchased intangibles, which recur (the CRM rule); FY2009's $0.73 keeps its fourth-quarter tax
+  provision, which the release lists only as a non-GAAP reconciling line; current-FY EPS is the fiscal-year GAAP EPS target's midpoint (FY2008
+  $1.45-1.51 from the Q1 FY08 release), else the last full year's (no FY2009 or FY2010 EPS target; quarterly EPS targets display only);
+  BASE is the next quarter's revenue target in dollars against the year-ago quarter (the CRM level rule), plus the buyback; the fiscal-year
+  GAAP operating margin target is the guided step (FY2008 "approximately 30 percent", FY2010 24.0%; the ACN rule), quarterly margin targets
+  display only; the preliminary-results 8-Ks of 2008-12-03 and 2009-03-04 are no print (the WM rule), their targets guides; the Omniture
+  deal is text until its 2009-10-23 close, then in the figures as published; signals revenue, deferred revenue, the gross margin, the opex
+  gap and the operating margin under rule T over 1997-2006; DURABLE, no live theme; no dividend; 14 Adobe product names (Creative Suite 4,
+  CS4, CS5, Creative Cloud, Document Cloud, Adobe Firefly and others) join the anachronism list; CHEAP and BUY on 102 dates, RICH and
+  AVOID on the 3 of FY2010 (FY09's $0.73 at 50x); robustness 8 of 8 on 93; the signals at BEAR move 42 classes, no other tested call
+  any; any ADBE profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never
+  inputs (retro/README.md, "ADBE").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
