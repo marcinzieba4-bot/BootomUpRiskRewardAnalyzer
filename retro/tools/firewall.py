@@ -65,6 +65,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-11-28 WMB          # the WMB series, 2022-2026 too (retro/README.md, "WMB 2022-2026")
     python3 retro/tools/firewall.py 2010-01-01 IBM          # the IBM series (International Business Machines) in staging/retrospective
     python3 retro/tools/firewall.py 2022-01-01 IBM          # the IBM series, 2018-2021 too (retro/README.md, "IBM 2018-2021")
+    python3 retro/tools/firewall.py 2026-11-28 IBM          # the IBM series, 2022-2026 too (retro/README.md, "IBM 2022-2026")
     python3 retro/tools/firewall.py 2010-01-01 CHTR         # the CHTR gate, and from 2019-02-01 its models (retro/README.md, "CHTR 2008-2009" to "CHTR 2018-2021")
     python3 retro/tools/firewall.py 2009-01-01 UPS          # the UPS series (United Parcel Service, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 NFLX         # the NFLX series (Netflix, Inc.) in staging/retrospective
@@ -2664,7 +2665,10 @@ try:
                         "competitor_name": "PLANTED"},
                  # (IBM 2014-2017) the later vintage's reading of the themes live from 2015 (out of scope, text only)
                  # (IBM 2018-2021) EV and CRYPTO read on the later vintage too
-                 theme_words={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
+                 # (IBM 2022-2026) GLP1 too, the later vintage's GENAI reading and its pre-tax margins by year
+                 theme_words={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GLP1")},
+                 genai={"doc": "PLANTED", "offering": "PLANTED", "risk_words": "PLANTED", "absent": "PLANTED"},
+                 pretax_margins={y: -50.0 for y in v["eps_gaap"]},
                  kind=("CYCLICAL" if v.get("kind") == "DURABLE" else "DURABLE"), why="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
@@ -2684,6 +2688,18 @@ try:
                                                           "quote": "PLANTED"})
             f.setdefault("revenue_words", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
                                                       "quote": "PLANTED"})
+        # (IBM 2022-2026) later revenue and margin guides for every year guided before CUTOFF and the cutoff's year and the next: a
+        # revenue growth range, words, a bound, a margin step and a margin bound; and a later next-quarter revenue range for every
+        # quarter of those years
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff and g.get("doc") != "PLANTED"}
+                        | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            base = {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"}
+            f["guides"] += [{**base, "kind": "rev_growth", "rev_growth_pct": [-99.0, -98.0]}, {**base, "kind": "rev_words"},
+                            {**base, "kind": "rev_bound"}, {**base, "kind": "margin_step", "step_bp": -9900, "step_how": "point"},
+                            {**base, "kind": "margin_bound"}]
+            for q in (1, 2, 3, 4):
+                f["guides"].append({**base, "kind": "q_rev_level", "quarter": f"Q{q} {y}", "rev_usd_b": [0.01, 0.02],
+                                    "base_quarter": "PLANTED", "base_rev_m": 1.0, "growth_pct": [-99.0, -98.0]})
         # (IBM 2018-2021) a later distribution (a spin-off on a date after CUTOFF)
         f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "source": last["source"], "kind": "spin-off",
                                                   "note": "PLANTED"})

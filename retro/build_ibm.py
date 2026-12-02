@@ -46,6 +46,16 @@ Global Business Services again, so Global Services is read on them (Software sta
 percent. No filing gives a numeric GAAP EPS figure for 2018-2021: every expectation is a bound, two are withdrawn ('bound_withdrawals':
 the 8-K of 2019-08-02 for 2019, the Q1 2020 release for 2020), and 2021's revenue growth is words ('revenue_words', display only). EV
 and CRYPTO are read as out of scope on each 10-K's words ('theme_words').
+(IBM 2022-2026) Kyndryl is a discontinued operation from the Q4 2021 release: the release's FY2020 from continuing operations is a
+'restatements' record until the FY2021 10-K, whose 2019-2021 are from continuing operations (2018 and before keep Kyndryl, a seam).
+From Q4 2021 the segments are Software, Consulting, Infrastructure and Financing: the Software signal is read on the Software segment
+by its label, Global Services is n/r. FY2022 is distorted by its pension settlement charge (the AAPL FY2002 test): 'eps_excluded'
+(a Q4 print's 'excluded_note' from its release), out of the EPS history and its own days out of the P/E window ('ex-FY22'). New
+'guides': a fiscal-year revenue growth range at constant currency ('rev_growth', BASE), a next-quarter revenue range in dollars against
+the year-ago quarter ('q_rev_level', BASE first), words and bounds ('rev_words', 'rev_bound', shown only), and the full-year GAAP
+pre-tax margin change of the earnings presentation's reconciliation ('margin_step': a point or 'Flat', method r2's guided step, measured
+from the margin of the year whose EPS stands to the guided level; 'margin_bound': shown only). GENAI (live 2022-11-30) is in scope and
+on the watch list, not company-acknowledged (each 10-K names AI only as IBM's own offering); GLP1 is read as out of scope.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted after the close and counts from the next trading day.
@@ -57,6 +67,7 @@ Usage
   python3 retro/build_ibm.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_ibm.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_ibm.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_ibm.py --weekly 2022-01-01 2026-11-27
   python3 retro/build_ibm.py 2008-04-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/IBM/<AS_OF>
 """
@@ -89,10 +100,15 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "diluted_shares_m", "next_print", "sales_note", "seg_note", "margin_note", "eps_note", "fy_actual",
               "cc_basis"}      # (IBM 2014-2017) the basis of the stated growth: currency, or currency and the divested businesses
 GS_RETURNS = (2019, 1)    # (IBM 2018-2021) the releases report Global Technology Services and Global Business Services again
+GS_ENDS = SW_RETURNS = (2021, 4)   # (IBM 2022-2026) the segments are Software, Consulting, Infrastructure and Financing
+GUIDE_KINDS = {"rev_growth": {"rev_growth_pct"}, "rev_words": set(), "rev_bound": set(),
+               "q_rev_level": {"quarter", "rev_usd_b", "base_quarter", "base_rev_m", "growth_pct"},
+               "margin_step": {"step_bp", "step_how", "note"}, "margin_bound": set()}
 RAW_KEYS = {"rev_m", "rev_prior_m", "gs_m", "gs_prior_m", "sw_m", "sw_prior_m", "gp_m", "gp_prior_m", "pti_m", "pti_prior_m", "eps_q",
             "eps_q_prior", "dil_sh_m", "rev_cc_pct", "rev_pct_stated"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "revenue_usd_b", "diluted_shares_m", "margin", "margin_note", "gross_margin", "tax_rate",
                   "tax_note", "sales_growth", "note"}
+FY_ACTUAL_OPT = {"excluded_note"}      # (IBM 2022-2026) a distorted year: reported, out of the EPS history
 GUIDE_KEYS = {"fy", "published", "source", "doc", "kind", "eps_guide", "quote"}
 GUIDE_EXTRA = {"growth_pct", "base_fy", "base_eps"}
 BOUND_KEYS = {"fy", "published", "source", "doc", "bound", "quote"}
@@ -154,22 +170,27 @@ def check_print(p):
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
         assert p[k] == v or (v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
-    assert (r["sw_m"] is None) == (p["fy"] >= 2016), (p["quarter"], "Software n/r from 2016")
-    assert (r["gs_m"] is None) == (2016 <= p["fy"] and (p["fy"], p["q"]) < GS_RETURNS), (p["quarter"], "Global Services n/r 2016-2018")
+    fq = (p["fy"], p["q"])
+    assert (r["sw_m"] is None) == (p["fy"] >= 2016 and fq < SW_RETURNS), (p["quarter"], "Software n/r 2016 to Q3 2021")
+    assert (r["gs_m"] is None) == ((2016 <= p["fy"] and fq < GS_RETURNS) or fq >= GS_ENDS), \
+        (p["quarter"], "Global Services n/r 2016-2018 and from Q4 2021")
     nd = 0 if float(r["rev_pct_stated"]).is_integer() else 1     # (IBM 2018-2021) stated to a tenth of a percent from Q1 2019
     assert round(r["rev_m"] / r["rev_prior_m"] * 100 - 100, nd) == r["rev_pct_stated"], (p["quarter"], "stated growth and the table differ")
     if "cc_basis" in p:      # (IBM 2014-2017) the figure as the release states it (sentence, table row or attached presentation)
-        assert p["cc_basis"] in ("currency", "currency and the divested businesses"), (p["quarter"], p["cc_basis"])
+        assert p["cc_basis"] in ("currency", "currency and the divested businesses", "reported"), (p["quarter"], p["cc_basis"])
         ccs = re.escape(f"{abs(r['rev_cc_pct']):g}")     # (IBM 2018-2021) '0.9 percent' as well as '2 percent'
         assert ((r["rev_cc_pct"] == 0 and "flat" in p["rev_sentence"])
                 or re.search(rf"(?<![\d.]){ccs}( percent|%|\))", p["rev_sentence"])), (p["quarter"], "cc growth")
+        # (IBM 2022-2026, Q2 2026) no total growth at constant currency stated: the reported growth as the release prints it
+        assert p["cc_basis"] != "reported" or r["rev_cc_pct"] == r["rev_pct_stated"], (p["quarter"], "reported basis")
     else:
         assert (f"{abs(r['rev_cc_pct'])} percent, adjusting for currency" in p["rev_sentence"]
                 or (r["rev_cc_pct"] == 0 and re.search(r"\(flat,? adjusting for currency\)", p["rev_sentence"]))), \
             (p["quarter"], "the currency-adjusted growth")      # (IBM 2010-2013) 'flat' is 0
     a = p.get("fy_actual")
     if a:
-        assert set(a) == FY_ACTUAL_KEYS and p["q"] == 4 and a["fy"] == p["fy"] and a["eps"] > 0, (p["quarter"], "full-year actuals")
+        assert FY_ACTUAL_KEYS <= set(a) <= FY_ACTUAL_KEYS | FY_ACTUAL_OPT and p["q"] == 4 and a["fy"] == p["fy"] and a["eps"] > 0, \
+            (p["quarter"], "full-year actuals")
 
 
 def shares_lit(x):
@@ -238,14 +259,20 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in [g for g in facts["bound_guides"] if g["published"] <= as_of]:
         assert set(g) == BOUND_KEYS and ("at least" in g["quote"].lower() or f"${g['bound']:.2f}+" in g["quote"]), \
             (g["doc"], "a bound with no encoding yet")       # (IBM 2014-2017) the CFO's '$12.45+' for 2016
-    assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
+    for g in [g for g in facts["guides"] if g["published"] <= as_of]:      # (IBM 2022-2026) revenue and margin guides
+        assert g["kind"] in GUIDE_KINDS and set(g) - {"fy", "published", "source", "doc", "kind", "quote"} <= GUIDE_KINDS[g["kind"]], \
+            (g["doc"], "a guide field with no encoding yet; decide one first")
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     for p in public:                                   # a print public on AS_OF must match its raw (as published) figures
         check_print(p)
     h = copy.deepcopy(vintages[-1])                    # latest annual history public on AS_OF
-    reported = lambda h: {int(k) for k in h["eps_normalized"]}
+    h.setdefault("eps_excluded", {})
+    # (IBM 2022-2026) a year excluded from the EPS history (FY2022, distorted) is still reported
+    reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h["eps_excluded"]}
+    margins = {int(k): v for k, v in h.get("pretax_margins", {}).items()}
+    margins.setdefault(max(reported(h)), h["prev_fy_op_margin"])
     # a Q4 print's full-year actuals extend the annual history from its release until the year's 10-K (the ACN rollover rule)
     fy_ids = []
     for p in public:
@@ -253,7 +280,12 @@ def build(as_of, facts, raw, spx, engine, out):
         if not a or a["fy"] in reported(h) or a["fy"] < max(reported(h)):
             continue
         y = str(a["fy"])
-        h["eps_normalized"][y] = h["eps_gaap"][y] = a["eps"]
+        h["eps_gaap"][y] = a["eps"]
+        if "excluded_note" in a:       # (IBM 2022-2026) reported, out of the EPS history
+            h["eps_excluded"][y] = a["excluded_note"]
+        else:
+            h["eps_normalized"][y] = a["eps"]
+        margins[a["fy"]] = a["margin"]
         h["revenue_usd_b"][y], h["diluted_shares_m"][y] = a["revenue_usd_b"], a["diluted_shares_m"]
         h["eps_sources"][y] = h["revenue_sources"][y] = h["shares_sources"][y] = p["source"]
         h["fiscal_year_ends"][y] = f"{y}-12-31"
@@ -262,7 +294,7 @@ def build(as_of, facts, raw, spx, engine, out):
                  prev_fy_sales_growth=a["sales_growth"], gross_margin=a["gross_margin"],
                  normalization=f'{h["normalization"]}; FY{y[2:]} from {p["source"]} ({p["published"]}): {a["note"]}')
         fy_ids.append(p["source"])
-        for d in ("eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m"):     # the ten fiscal years to the latest one
+        for d in ("eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "eps_excluded"):   # the ten fiscal years to the latest one
             for k in [k for k in h[d] if int(k) <= a["fy"] - 10]:
                 del h[d][k]
     # a filing after the vintage that revises earlier years' EPS and shares (the EITF 03-6-1 8-K of 2009-03-20), until a 10-K
@@ -346,6 +378,8 @@ def build(as_of, facts, raw, spx, engine, out):
         guide_ids.append(bg["source"])
     if wd:        # (IBM 2018-2021) the year's expectation withdrawn: no bound shown from before it
         eps_label += f"; the {wd['doc']} withdraws the year's expectation"
+    if not eg and last_fy != cur_fy - 1:     # (IBM 2022-2026) the latest reported year is excluded (FY2022)
+        eps_label += f" (FY{(cur_fy - 1) % 100:02d} excluded as distorted)"
     fwd = [latest["sales_cc_pct"]] * 2
     basis = latest.get("cc_basis", "currency")     # (IBM 2014-2017) or currency and the divested businesses, as the release states it
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide, {latest['quarter']} revenue growth adjusting for {basis}",
@@ -359,7 +393,68 @@ def build(as_of, facts, raw, spx, engine, out):
                   + (f"; shown only: '{rws[-1]['quote']}' ({rws[-1]['doc']}, words: no number)" if rws else ""))
     guide_ids += [w["source"] for w in rws[-1:]]
     margin_guided = False                          # no margin guide: no guided step
-    fy_margin_base = h["prev_fy_op_margin"]
+    fy_margin_base = prev_margin = h["prev_fy_op_margin"]
+    prev_margin_note, margin_comment = h["prev_fy_op_margin_note"], "False: no margin guide, so no guided step; the signal uses the latest quarter's change"
+    fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
+    # (IBM 2022-2026) revenue and margin guides: the next quarter's revenue range in dollars first (against the year-ago quarter),
+    # else the fiscal-year revenue growth range at constant currency (a range once given stands through later words and bounds, the
+    # ACN words rule), else the latest quarter's growth; the full-year GAAP pre-tax margin change is the guided step, measured from the
+    # margin of the year whose EPS stands to the guided level (the latest reported year's margin plus the stated change)
+    gl = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    qg = [g for g in facts["guides"] if g["published"] <= as_of and g["kind"] == "q_rev_level" and g["quarter"] == next_q]
+    if gl or qg:
+        rg = [g for g in gl if g["kind"] == "rev_growth"]
+        rwb = [g for g in gl if g["kind"] in ("rev_words", "rev_bound")]
+        ms = [g for g in gl if g["kind"] == "margin_step"]
+        mb = [g for g in gl if g["kind"] == "margin_bound"]
+        cc_txt = f"{latest['sales_cc_pct']:+g}% at constant currency" if basis == "currency" else f"{latest['sales_cc_pct']:+g}% as reported"
+        if qg:
+            q = qg[-1]
+            fwd = list(q["growth_pct"])
+            fwd_label = (f"{q['quarter']} revenue guide ${q['rev_usd_b'][0]:.2f}-{q['rev_usd_b'][1]:.2f}B against {q['base_quarter']}'s "
+                         f"${q['base_rev_m']:,.0f}M")
+            fwd_short, fwd_period = f"{q['quarter'][:2]} revenue guide", q["quarter"]
+            rev_txt = f"BASE takes the {q['doc']}'s next-quarter revenue range: '{q['quote']}' ({pct_txt(*fwd)} on {q['base_quarter']})"
+            guide_ids.append(q["source"])
+        elif rg:
+            g = rg[-1]
+            fwd = list(g["rev_growth_pct"])
+            fwd_label = f"{fy_now} revenue growth guide at constant currency"
+            fwd_short, fwd_period = f"{fy_now} revenue guide @CC", fy_now
+            rev_txt = f"BASE takes the {g['doc']}'s revenue growth range: '{g['quote']}'"
+            guide_ids.append(g["source"])
+        else:
+            fwd_label = (f"no {fy_now} revenue guide in numbers, {latest['quarter']} revenue growth "
+                         + ("at constant currency" if basis == "currency" else "as reported (no constant-currency figure stated)"))
+            fwd_short = f"{latest['quarter'][:2]} revenue @CC" if basis == "currency" else f"{latest['quarter'][:2]} revenue"
+            rev_txt = f"no revenue guide in numbers (BASE takes {latest['quarter']} revenue growth, {cc_txt}: '{latest['rev_sentence']}')"
+        if rwb and not (rg and rg[-1]["published"] >= rwb[-1]["published"]):
+            rev_txt += (f"; shown only: '{rwb[-1]['quote']}' ({rwb[-1]['doc']}, "
+                        + ("a one-sided bound" if rwb[-1]["kind"] == "rev_bound" else "words: no number") + ")")
+            guide_ids.append(rwb[-1]["source"])
+        fy_rev_label = f"{fwd_label}, applied to the year" + ("" if rg else f" (no {fy_now} revenue range)")
+        if ms:
+            m = ms[-1]
+            base_y = cur_fy - 1
+            fy_margin_base = round(margins[base_y] + m["step_bp"] / 100, 2)
+            prev_margin = margins[last_fy]
+            margin_guided = True
+            prev_margin_note = (f"FY{last_fy % 100:02d} pre-tax margin, the year whose EPS stands" + (
+                f" (FY{base_y % 100:02d}, excluded, {margins[base_y]:.2f}%)" if last_fy != base_y else ""))
+            step_txt = "flat" if m["step_bp"] == 0 else f"{m['step_bp'] / 100:+g} points"
+            margin_comment = (f"True: the {m['doc']}'s full-year GAAP pre-tax margin change, {step_txt} on FY{base_y % 100:02d}'s "
+                              f"{margins[base_y]:.2f}% = {fy_margin_base:.2f}%, the guided step from FY{last_fy % 100:02d}'s {prev_margin:.2f}%")
+            mtxt = (f"margin: the {m['doc']}'s full-year GAAP pre-tax income margin change, '{m['quote']}' ({step_txt}"
+                    + (f"; {m['note']}" if m.get("note") else "") + f"), a guided step to {fy_margin_base:.2f}% from FY{last_fy % 100:02d}'s "
+                    f"{prev_margin:.2f}%")
+            guide_ids.append(m["source"])
+        elif mb:
+            mtxt = f"margin: shown only, '{mb[-1]['quote']}' ({mb[-1]['doc']}, the GAAP pre-tax margin change as a one-sided bound: no step)"
+            guide_ids.append(mb[-1]["source"])
+        else:
+            mtxt = "no margin guide"
+        guide_text = (f"{fy_now}: {rev_txt}; {mtxt}; "
+                      + f"no EPS figure or bound for the year in any filing (FY{last_fy % 100:02d}'s ${money(eps_now)} stands)")
 
     # ── dividend: the latest quarterly rate ──
     dv = [d for d in facts["dividends"] if d["published"] <= as_of]
@@ -385,9 +480,13 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}                                # + current-FY EPS, for the P/E series
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
     window = [d for d in days if d > minus_years(as_of, 10) and d >= h["pe_window_start"]]
+    # (IBM 2022-2026) an excluded year's own days leave the window ('10-yr ex-FY22')
+    excl = {int(k) for k in h["eps_excluded"]}
+    gone = sorted({fy(d) for d in window} & excl)
+    window = [d for d in window if fy(d) not in excl]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in gone)
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -402,9 +501,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: OFFSHORE is the one live theme on these dates, and its scope (Western consulting,
     # systems integration and outsourcing) covers IBM's Global Services; the 10-K's own words decide whether the company acknowledges it ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    out_of_scope = [k for _, k, _ in live if k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")]  # (IBM 2014-2017,
+    out_of_scope = [k for _, k, _ in live if k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GLP1")]  # (IBM 2014-2017,
     # 2018-2021: EV from 2020-01-01 and CRYPTO from 2020-10-21, each read on the vintage's 10-K)
-    assert [k for _, k, _ in live if k not in out_of_scope] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), \
+    assert [k for _, k, _ in live if k not in out_of_scope] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "GENAI"]), \
         (as_of, "a live theme needs its scope reading for IBM first", live)                    # (IBM 2010-2013) CLOUD
     assert all(k in vintages[-1].get("theme_words", {}) for k in out_of_scope), (as_of, "an out-of-scope theme needs its 10-K reading")
     off = h["offshore"]
@@ -440,7 +539,7 @@ def build(as_of, facts, raw, spx, engine, out):
             watch.append({"theme": "CLOUD", "status": "live, company-acknowledged; no market read",
                           "reason": (f"Live from 2012-10-30 and scoped to '{scope}', which covers IBM's servers, storage, software and "
                                      f"outsourcing. IBM's own {cl['doc']} says '{cl['risk_quote']}' and names {cl.get('competitor_name', 'Amazon.com')} among its "
-                                     f"services competitors: '{cl['competitor_quote']}' At the same time it sells cloud itself: "
+                                     f"{cl.get('competitor_role', 'services competitors')}: '{cl['competitor_quote']}' At the same time it sells cloud itself: "
                                      f"'{cl['offering']}' Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market "
                                      "pricing cloud substitution for IBM specifically.")})
         else:
@@ -449,11 +548,21 @@ def build(as_of, facts, raw, spx, engine, out):
                                      f"outsourcing; IBM's {cl['doc']} names cloud only as its own offering and growth initiative "
                                      f"('{cl['offering']}'), never as a substitute for its other products. No dated evidence shows the "
                                      "market pricing cloud substitution for IBM.")})
+        if "GENAI" in [k for _, k, _ in live]:    # (IBM 2022-2026) GENAI, live from 2022-11-30: in scope (software seats, IT services)
+            gn = h["genai"]
+            gscope = dict((k, sc) for _, k, sc in live)["GENAI"]
+            watch.append({"theme": "GENAI", "status": "live, in scope; not company-acknowledged; no market read",
+                          "reason": (f"Live from 2022-11-30 and scoped to '{gscope}', which covers IBM's software and consulting; "
+                                     f"{gn['absent']}. No dated evidence shows the market pricing AI substitution for IBM specifically.")})
+            theme_summary_genai = "; generative AI is live, in scope and on the watch list, not acknowledged, with no dated evidence"
+        else:
+            theme_summary_genai = ""
         why = why + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
         if out_of_scope:     # (IBM 2014-2017) each read on the vintage's own 10-K: out of scope for IBM (text only)
             why += "; " + "; ".join(f"{k} read as out of scope for IBM: {vintages[-1]['theme_words'][k]}" for k in out_of_scope)
         theme_summary += "; cloud is live and on the watch list, " + (
             "company-acknowledged" if "risk_quote" in cl else "in scope but not acknowledged") + ", with no dated evidence"
+        theme_summary += theme_summary_genai
     key_tail = ("Services and software annuities carry most of the profit, hardware and\n"
                 "  transactional software the cycle; the bear needs both to give way.")
     kind, pit_risk = h["kind"], 2
@@ -464,6 +573,10 @@ def build(as_of, facts, raw, spx, engine, out):
             f"${money(eps_now)} stands; no revenue or margin guide" if bgs or cur_fy < 2018 else
             f"(3) The {fy_now} outlook — " + ("the year's expectation is withdrawn" if wd else "IBM gives no EPS expectation")
             + f": FY{last_fy % 100:02d}'s ${money(eps_now)} stands; no revenue or margin guide in numbers")   # (IBM 2018-2021)
+    if gl or qg:      # (IBM 2022-2026) no EPS figure; revenue and margin as guided
+        cat3 = (f"(3) The {fy_now} outlook — no EPS figure: FY{last_fy % 100:02d}'s ${money(eps_now)} stands; revenue: "
+                + (f"{fwd_label}, {pct_txt(*fwd)}" if (qg or rg) else "no range in numbers")
+                + ("; margin: GAAP pre-tax margin to {:.2f}%".format(fy_margin_base) if margin_guided else "; no margin step"))
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -494,7 +607,6 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     activity = f"Activity: {latest['sales_note']}; {latest['seg_note']}; {latest['margin_note']}; EPS {latest['eps_note']}"
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
-    fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
     nr = lambda x: "n/r" if x is None else f"{x:+.1f}%"     # (IBM 2014-2017) not reported from Q1 2016
     franchise_q = (f"{latest['quarter'].split()[0]} Global Services revenue {nr(latest['gs_pct'])}, Software {nr(latest['sw_pct'])}, "
                    f"gross margin {latest['gm']:.2f}% ({latest['gm_bp']:+.0f}bp)")
@@ -555,7 +667,7 @@ EPS_FIRST_EXCLUDED = ''
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # revenue, USD bn
 SHARES_HIST   = {"{" + ", ".join(f"{y}: {num_lit(round(v, 3), as_of)}" for y, v in shares.items()) + "}"}   # {h["shares_note"]}
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
-PREV_FY_MARGIN = {h["prev_fy_op_margin"]}   # {h["prev_fy_op_margin_note"]}
+PREV_FY_MARGIN = {prev_margin}   # {prev_margin_note}
 CHECK_PRETAX_MARGIN = {h["check_pretax_margin"]}   # {h["check_pretax_note"]}
 TAX_RATE      = {shares_lit(h["tax_rate"])}   # {h["tax_note"]}
 CONS_DIVIDEND = {dividend:.2f}   # {dividend_note}
@@ -568,10 +680,10 @@ LATEST          = {"{" + ", ".join(f"{k!r}: {num_lit(v, as_of)}" for k, v in LAT
 PREV_SEG        = {R(prev_seg)}   # the previous print's Global Services revenue growth
 EPP_TODAY_EPS   = {eps_now}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide: the latest quarter's revenue growth adjusting for currency, as stated
+FWD_GUIDE       = {R(tuple(fwd))}   # {"no revenue guide: the latest quarter's revenue growth adjusting for currency, as stated" if not (gl or qg) else fwd_label}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
-MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
+MARGIN_GUIDED   = {margin_guided}   # {margin_comment}
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev:.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
