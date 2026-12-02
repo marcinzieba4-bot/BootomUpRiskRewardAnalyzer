@@ -140,3 +140,44 @@ Hypotheses (hindsight; not inputs):
   The reading moved no class, so the outcome says nothing about it.
 - One stock, one correlated stretch: 2018's mixed classes did best (+0.2 median). No encoding read in this batch (the stated margin
   step, the GAAP point guides, FY2017 at GAAP) should be kept or dropped on this result.
+
+## 2022-2026 (HINDSIGHT: hypotheses, never inputs)
+
+Computed on 2026-12-02 from `outcome.json` after all 256 models were built, validated (`retro_tool run`, 58 controls, leak,
+forward-reference and self-text scans) and fire-walled at 26 cutoffs, and after the README section was committed. Horizons not yet
+reached are left out of each count (no 2-year outcome from 2024-12-06 on, no 1-year outcome from 2025-12-05 on). Nothing here may feed
+back into the INTC fact sheet, builder, engine or any other ticker. Tables: `python3 retro/generators/intc/findings_tables_2226.py`.
+
+| cls | n | n with 1y | median 1y excess | 1y beat SPY | n with 2y | median 2y excess | 2y beat SPY |
+|---|---|---|---|---|---|---|---|
+| CHEAP | 18 | 18 | -29.0 | 0 | 18 | -55.3 | 0 |
+| FAIR | 1 | 1 | -30.4 | 0 | 1 | -16.8 | 0 |
+| RICH | 237 | 185 | +8.5 | 98 | 133 | -58.8 | 35 |
+
+| tier | n | n with 1y | median 1y excess | 1y beat SPY | n with 2y | median 2y excess | 2y beat SPY |
+|---|---|---|---|---|---|---|---|
+| ACCUMULATE | 8 | 8 | -25.4 | 2 | 8 | -29.9 | 0 |
+| AVOID | 209 | 157 | +12.3 | 84 | 105 | -56.4 | 35 |
+| BUY | 25 | 25 | -27.5 | 8 | 25 | -58.0 | 0 |
+| WATCHLIST | 14 | 14 | -8.7 | 4 | 14 | -56.8 | 0 |
+
+2022: 52 dates, classes {'CHEAP': 18, 'FAIR': 1, 'RICH': 33}, median 1y excess -21.8 (n=52), median 2y excess -58.1 (n=52)
+2023: 52 dates, classes {'RICH': 52}, median 1y excess -28.1 (n=52), median 2y excess -71.5 (n=52)
+2024: 52 dates, classes {'RICH': 52}, median 1y excess -43.8 (n=52), median 2y excess +167.9 (n=48)
+2025: 52 dates, classes {'RICH': 52}, median 1y excess +216.8 (n=48), median 2y excess n/a (n=0)
+2026: 48 dates, classes {'RICH': 48}, median 1y excess n/a (n=0), median 2y excess n/a (n=0)
+
+What the tables suggest (hypotheses to test on other tickers and periods, never rules for this archive):
+- **The 18 CHEAP dates of 2022 all lost to SPY** (median -29pp at one year, -55pp at two): they rest on the January FY21 rollover and
+  the Q1 2022 GAAP point ($4.19), a guide that held the McAfee and NAND gains while revenue was turning down; the next two guides fell
+  to $2.57 and $2.00 and the year printed $1.94. A GAAP point guide that includes large one-time gains carried the CHEAP calls.
+- **RICH from mid-2022 through 2023 was right** (2022-2023 RICH dates: median 2y excess about -58pp to -72pp): the rollover of a falling
+  EPS (FY22's $1.94, then FY23's $0.40) priced the stock above its window while earnings kept falling.
+- **RICH on FY23's $0.40 split by horizon:** the 2024 dates lost to SPY at one year (median -44pp, the FY2024 loss and the dividend
+  suspension), yet the same dates gained a median +168pp at two years, and the 2025 dates gained a median +217pp at one year (the U.S.
+  government, SoftBank and NVIDIA share purchases and the 2026 rally). The model saw a stock at 50-300x a collapsed earnings base with
+  two loss years excluded; what drove 2025-2026 was capital and strategy events outside earnings, which the method has no input for.
+- `outcome.json`'s profile drift records today's profile as TURNAROUND (risk 4) against CYCLICAL then: the label the method gives a
+  2024-2026 Intel and the one a 2026 analysis gives it differ in kind.
+- The largest tested call, FY2022 excluded for the McAfee gain, would have made the 52 dates of 2023 CHEAP (median 2y excess -71.5pp for
+  2023): with hindsight the kept reading was the better one. That is a label, not a reason to change the rule.
