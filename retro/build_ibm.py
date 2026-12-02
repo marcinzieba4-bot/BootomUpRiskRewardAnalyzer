@@ -160,7 +160,8 @@ def build(as_of, facts, raw, spx, engine, out):
     yahoo = {dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat(): v["numerator"] / v["denominator"]
              for v in chart.get("events", {}).get("splits", {}).values()}
     assert {d: round(x, 4) for d, x in yahoo.items()} == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones")
-    splits = {s["effective"]: s for s in facts["splits"]}
+    # a split record is in scope once public (the two records of the 1990s carry no date: they precede every filing the sheet reads)
+    splits = {s["effective"]: s for s in facts["splits"] if s.get("published", "") <= as_of}
     encoded = set(splits) | {x["effective"] for x in facts.get("distributions", [])}
     assert not facts.get("distributions"), "a distribution needs its encoding first"
     unencoded = sorted(d for d in yahoo if d not in encoded)
