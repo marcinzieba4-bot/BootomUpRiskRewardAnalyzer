@@ -46082,7 +46082,12 @@ Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 209 dates**, with no warning.
 - **Regression:** the 522 dates of 2008-2017 rebuild byte for byte; the shared code touched is `firewall.py` (AMD's plants) and
   `taxonomy_eras.json` (seven terms in no model).
-- **Firewall** (run after the build was committed, before any outcome): FIREWALL_RESULT
+- **Firewall** (run after the build was committed, before any outcome): passes at the 24 cutoffs above (every print, guide and vintage
+  date of the range, EV's and CRYPTO's live dates, 2018-01-01 and 2022-01-01), 0 files changed and no planted text (522 to 731 dates
+  each), with the earlier plants and this batch's: a planted restatement of the year before on the planted full year, a later
+  fiscal-year revenue guide for every year guided before the cutoff and for the cutoff's year and the next, planted fiscal-year figures
+  on the planted copies of real guides, and planted EV and CRYPTO readings. A full rebuild of the 731 dates is byte-identical, and the
+  price caches parse after the runs.
 
 Seen in the build (method behaviour, not tuned):
 - **CHEAP 29, FAIR 36, RICH 144 of 209 dates** (legacy tier BUY 58, ACCUMULATE 7, WATCHLIST 6, AVOID 138):
