@@ -318,3 +318,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $25.06 | Intel third-quarter 2013 results | 2.30 | +0.59 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.6% | +28.0pp | +28.6% | ✓ |
 | 2013-12-27 | $25.60 | Intel third-quarter 2013 results | 2.30 | +0.54 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +43.9% | +27.7pp | +25.7% | ✓ |
 | 2013-12-31 | $25.96 | Intel third-quarter 2013 results | 2.30 | +0.52 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +41.9% | +26.1pp | +24.0% | ✓ |
+| 2014-01-03 | $25.78 | Intel third-quarter 2013 results | 2.30 | +0.53 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +40.8% | +25.0pp | +24.8% | ✓ |
+| 2014-01-10 | $25.53 | Intel third-quarter 2013 results | 2.30 | +0.54 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +30.7% | +22.1pp | +25.7% | ✓ |
+| 2014-01-17 | $25.85 | Intel fourth-quarter 2013 results | 2.65 | +0.65 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +22.3% | +15.7pp | +23.8% | ✓ |
+| 2014-01-24 | $24.81 | Intel fourth-quarter 2013 results | 2.65 | +0.75 | 0.90x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.1% | +17.1pp | +28.6% | ✓ |
+| 2014-01-31 | $24.54 | Intel fourth-quarter 2013 results | 2.65 | +0.78 | 0.87x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.0% | +20.8pp | +29.6% | ✓ |
+| 2014-02-07 | $24.21 | Intel fourth-quarter 2013 results | 2.65 | +0.81 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +27.8% | +18.7pp | +31.1% | ✓ |
+| 2014-02-14 | $24.76 | Intel fourth-quarter 2013 results | 2.65 | +0.81 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +23.3% | +17.5pp | +27.8% | ✓ |
+| 2014-02-21 | $24.42 | Intel fourth-quarter 2013 results | 2.65 | +0.85 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.3% | +16.5pp | +29.2% | ✓ |
+| 2014-02-28 | $24.76 | Intel fourth-quarter 2013 results | 2.65 | +0.79 | 1.02x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.0% | +19.0pp | +27.1% | ✓ |
+| 2014-03-07 | $24.64 | Intel fourth-quarter 2013 results | 2.65 | +0.81 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +33.3% | +22.4pp | +27.4% | ✓ |
+| 2014-03-14 | $24.50 | Intel fourth-quarter 2013 results | 2.65 | +0.81 | 1.00x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.0% | +22.0pp | +28.1% | ✓ |
+| 2014-03-21 | $25.17 | Intel fourth-quarter 2013 results | 2.65 | +0.73 | 1.08x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +36.0% | +21.7pp | +24.8% | ✓ |
+| 2014-03-28 | $25.62 | Intel fourth-quarter 2013 results | 2.65 | +0.67 | 1.15x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +31.9% | +17.9pp | +22.7% | ✓ |
+| 2014-04-04 | $26.16 | Intel fourth-quarter 2013 results | 2.65 | +0.61 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +29.6% | +14.5pp | +20.2% | ✓ |
+| 2014-04-11 | $26.18 | Intel fourth-quarter 2013 results | 2.65 | +0.58 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +28.2% | +11.3pp | +20.2% | ✓ |
+| 2014-04-17 | $27.04 | Intel first-quarter 2014 results | 2.35 | +0.19 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +23.4% | +7.4pp | +16.3% | ✓ |
+| 2014-04-25 | $26.26 | Intel first-quarter 2014 results | 2.35 | +0.23 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +26.8% | +10.3pp | +19.7% | ✓ |
+| 2014-05-02 | $26.41 | Intel first-quarter 2014 results | 2.35 | +0.21 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.1% | +8.1pp | +18.9% | ✓ |
+| 2014-05-09 | $26.30 | Intel first-quarter 2014 results | 2.35 | +0.21 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +20.6% | +6.7pp | +19.2% | ✓ |
+| 2014-05-16 | $25.82 | Intel first-quarter 2014 results | 2.35 | +0.25 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +25.2% | +10.8pp | +21.2% | ✓ |
+| 2014-05-23 | $26.29 | Intel first-quarter 2014 results | 2.35 | +0.21 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.3% | +10.2pp | +18.8% | ✓ |
+| 2014-05-30 | $27.32 | Intel first-quarter 2014 results | 2.35 | +0.13 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +22.6% | +9.2pp | +14.1% | ✓ |
+| 2014-06-06 | $28.17 | Intel first-quarter 2014 results | 2.35 | +0.07 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.3% | +6.9pp | +10.6% | ✓ |
+| 2014-06-13 | $29.87 | Intel first-quarter 2014 results | 2.35 | +0.04 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +14.2% | +2.5pp | +4.4% | ✓ |
+| 2014-06-20 | $30.20 | Intel first-quarter 2014 results | 2.35 | +0.00 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.9% | +2.5pp | +3.2% | ✓ |
+| 2014-06-27 | $30.93 | Intel first-quarter 2014 results | 2.35 | -0.06 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +5.6% | -0.7pp | +0.8% | ✓ |
+| 2014-07-03 | $31.14 | Intel first-quarter 2014 results | 2.35 | -0.08 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +11.4% | +1.2pp | +0.2% | ✗ |
+| 2014-07-11 | $31.25 | Intel first-quarter 2014 results | 2.35 | -0.10 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +16.2% | +3.4pp | +0.1% | ✗ |
+| 2014-07-17 | $33.70 | Intel second-quarter 2014 results | 2.80 | +0.14 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.8% | -4.8pp | -6.9% | ✓ |
+| 2014-07-25 | $34.25 | Intel second-quarter 2014 results | 2.80 | +0.08 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.9% | -6.9pp | -8.0% | ✓ |
+| 2014-08-01 | $33.74 | Intel second-quarter 2014 results | 2.80 | +0.13 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.0% | -8.1pp | -6.3% | ✓ |
+| 2014-08-08 | $32.60 | Intel second-quarter 2014 results | 2.80 | +0.23 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +13.5% | -3.7pp | -2.6% | ✓ |
+| 2014-08-15 | $34.17 | Intel second-quarter 2014 results | 2.80 | +0.08 | 2.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.9% | -8.3pp | -6.8% | ✓ |
+| 2014-08-22 | $34.94 | Intel second-quarter 2014 results | 2.80 | +0.01 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.8% | -7.1pp | -8.4% | ✓ |
+| 2014-08-29 | $34.92 | Intel second-quarter 2014 results | 2.80 | +0.02 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.4% | -5.6pp | -7.9% | ✓ |
+| 2014-09-05 | $35.00 | Intel second-quarter 2014 results | 2.80 | +0.01 | 3.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.7% | -4.1pp | -7.7% | ✓ |
+| 2014-09-12 | $34.62 | Intel second-quarter 2014 results | 2.80 | +0.04 | 3.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.9% | -3.0pp | -6.4% | ✓ |
+| 2014-09-19 | $34.82 | Intel second-quarter 2014 results | 2.80 | +0.02 | 3.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.4% | +1.8pp | -6.5% | ✗ |
+| 2014-09-26 | $34.26 | Intel second-quarter 2014 results | 2.80 | +0.07 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.7% | +0.1pp | -4.5% | ✗ |
+| 2014-10-03 | $34.03 | Intel second-quarter 2014 results | 2.80 | +0.10 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.4% | +2.3pp | -3.4% | ✗ |
+| 2014-10-10 | $31.91 | Intel second-quarter 2014 results | 2.80 | +0.29 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +25.3% | +7.4pp | +3.4% | ✗ |
+| 2014-10-16 | $30.85 | Intel third-quarter 2014 results | 2.65 | +0.21 | 1.94x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.8% | +8.8pp | +7.2% | ✓ |
+| 2014-10-24 | $33.18 | Intel third-quarter 2014 results | 2.65 | -0.01 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.2% | -1.6pp | -0.2% | ✓ |
+| 2014-10-31 | $34.01 | Intel third-quarter 2014 results | 2.65 | -0.08 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.9% | -1.7pp | -2.6% | ✓ |
+| 2014-11-07 | $33.58 | Intel third-quarter 2014 results | 2.65 | -0.04 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.3% | +0.2pp | -1.3% | ✗ |
+| 2014-11-14 | $33.95 | Intel third-quarter 2014 results | 2.65 | -0.09 | 2.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +7.5% | -2.8pp | -2.3% | ✓ |
+| 2014-11-21 | $35.59 | Intel third-quarter 2014 results | 2.65 | -0.22 | 3.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +3.9% | -6.7pp | -6.7% | ✓ |
+| 2014-11-28 | $37.25 | Intel third-quarter 2014 results | 2.65 | -0.32 | 5.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.7% | -9.8pp | -10.8% | ✓ |
+| 2014-12-05 | $37.67 | Intel third-quarter 2014 results | 2.65 | -0.35 | 5.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.4% | -13.8pp | -11.8% | ✓ |
+| 2014-12-12 | $36.23 | Intel third-quarter 2014 results | 2.65 | -0.26 | 4.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.8% | -12.1pp | -8.3% | ✓ |
+| 2014-12-19 | $36.37 | Intel third-quarter 2014 results | 2.65 | -0.26 | 4.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.9% | -6.5pp | -8.5% | ✓ |
+| 2014-12-26 | $37.55 | Intel third-quarter 2014 results | 2.65 | -0.34 | 5.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.8% | -8.7pp | -11.3% | ✓ |
+| 2015-01-02 | $36.36 | Intel third-quarter 2014 results | 2.65 | -0.26 | 4.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.3% | -7.8pp | -8.3% | ✓ |
+| 2015-01-09 | $36.76 | Intel third-quarter 2014 results | 2.65 | -0.29 | 4.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.0% | -10.1pp | -9.1% | ✓ |
+| 2015-01-16 | $36.45 | Intel fourth-quarter 2014 results | 2.65 | +0.27 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.4% | -10.5pp | -8.1% | ✓ |
+| 2015-01-23 | $36.45 | Intel fourth-quarter 2014 results | 2.65 | +0.27 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.4% | -8.2pp | -7.8% | ✓ |
+| 2015-01-30 | $33.04 | Intel fourth-quarter 2014 results | 2.65 | +0.47 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +19.3% | +0.8pp | +2.2% | ✓ |
+| 2015-02-06 | $33.30 | Intel fourth-quarter 2014 results | 2.65 | +0.45 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.0% | -0.6pp | +1.8% | ✓ |
+| 2015-02-13 | $34.36 | Intel fourth-quarter 2014 results | 2.65 | +0.38 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +10.1% | -5.1pp | -0.9% | ✓ |
+| 2015-02-20 | $34.41 | Intel fourth-quarter 2014 results | 2.65 | +0.37 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +11.9% | -3.5pp | -0.7% | ✓ |
+| 2015-02-27 | $33.25 | Intel fourth-quarter 2014 results | 2.65 | +0.45 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +15.9% | -0.8pp | +3.1% | ✓ |
+| 2015-03-06 | $33.19 | Intel fourth-quarter 2014 results | 2.65 | +0.45 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.3% | -5.5pp | +3.7% | ✓ |
+| 2015-03-13 | $30.93 | Intel fourth-quarter 2014 results | 2.65 | +0.48 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +20.2% | +0.4pp | +11.5% | ✓ |
+| 2015-03-20 | $31.31 | Intel fourth-quarter 2014 results | 2.65 | +0.45 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +19.6% | +2.9pp | +10.4% | ✓ |
+| 2015-03-27 | $32.00 | Intel fourth-quarter 2014 results | 2.65 | +0.41 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +16.9% | -0.9pp | +8.2% | ✓ |
+| 2015-04-02 | $30.81 | Intel fourth-quarter 2014 results | 2.65 | +0.49 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +23.6% | +5.2pp | +12.5% | ✓ |
+| 2015-04-10 | $31.93 | Intel fourth-quarter 2014 results | 2.65 | +0.42 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +18.4% | +2.2pp | +8.9% | ✓ |
+| 2015-04-16 | $32.87 | Intel first-quarter 2015 results | 2.15 | -0.38 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +13.4% | -1.3pp | +6.0% | ✓ |
+| 2015-04-24 | $32.08 | Intel first-quarter 2015 results | 2.15 | -0.24 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +20.9% | +4.6pp | +8.9% | ✓ |
+| 2015-05-01 | $33.42 | Intel first-quarter 2015 results | 2.15 | -0.41 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +14.7% | -2.8pp | +4.8% | ✓ |
+| 2015-05-08 | $32.80 | Intel first-quarter 2015 results | 2.15 | -0.38 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +17.7% | +0.2pp | +7.2% | ✓ |
+| 2015-05-15 | $32.99 | Intel first-quarter 2015 results | 2.15 | -0.39 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +14.2% | -3.1pp | +7.0% | ✓ |
+| 2015-05-22 | $33.45 | Intel first-quarter 2015 results | 2.15 | -0.41 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +13.1% | -3.5pp | +5.8% | ✓ |
+| 2015-05-29 | $34.46 | Intel first-quarter 2015 results | 2.15 | -0.49 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +11.2% | -7.5pp | +3.0% | ✓ |
+| 2015-06-05 | $31.84 | Intel first-quarter 2015 results | 2.15 | -0.22 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +20.6% | +0.1pp | +11.7% | ✓ |
+| 2015-06-12 | $31.32 | Intel first-quarter 2015 results | 2.15 | -0.20 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.6% | +0.5pp | +13.8% | ✓ |
+| 2015-06-19 | $32.07 | Intel first-quarter 2015 results | 2.15 | -0.25 | 1.44x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +17.1% | -3.2pp | +11.4% | ✓ |
+| 2015-06-26 | $31.02 | Intel first-quarter 2015 results | 2.15 | -0.18 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +16.5% | -3.8pp | +15.3% | ✓ |
+| 2015-07-02 | $30.56 | Intel first-quarter 2015 results | 2.15 | -0.16 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +17.1% | -3.9pp | +17.2% | ✓ |
+| 2015-07-10 | $29.17 | Intel first-quarter 2015 results | 2.15 | -0.06 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.4% | +1.2pp | +22.8% | ✓ |
+| 2015-07-17 | $29.47 | Intel second-quarter 2015 results | 2.00 | -0.15 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.9% | +4.1pp | +21.5% | ✓ |
+| 2015-07-24 | $28.06 | Intel second-quarter 2015 results | 2.00 | -0.05 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.3% | +7.3pp | +27.5% | ✓ |
+| 2015-07-31 | $28.95 | Intel second-quarter 2015 results | 2.00 | -0.11 | 1.08x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.1% | +7.5pp | +23.6% | ✓ |
+| 2015-08-07 | $28.88 | Intel second-quarter 2015 results | 2.00 | -0.10 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +33.4% | +9.8pp | +24.1% | ✓ |
+| 2015-08-14 | $29.02 | Intel second-quarter 2015 results | 2.00 | -0.13 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.4% | +10.4pp | +23.6% | ✓ |
+| 2015-08-21 | $26.56 | Intel second-quarter 2015 results | 2.00 | +0.06 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +39.3% | +12.0pp | +35.0% | ✓ |
+| 2015-08-28 | $28.42 | Intel second-quarter 2015 results | 2.00 | -0.08 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.3% | +2.0pp | +26.2% | ✓ |
+| 2015-09-04 | $28.52 | Intel second-quarter 2015 results | 2.00 | -0.10 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.4% | -3.0pp | +25.7% | ✓ |
+| 2015-09-11 | $29.47 | Intel second-quarter 2015 results | 2.00 | -0.17 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +28.5% | -2.8pp | +21.6% | ✓ |
+| 2015-09-18 | $29.02 | Intel second-quarter 2015 results | 2.00 | -0.14 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +34.7% | +2.2pp | +23.5% | ✓ |
+| 2015-09-25 | $28.81 | Intel second-quarter 2015 results | 2.00 | -0.12 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.2% | +2.4pp | +24.4% | ✓ |
+| 2015-10-02 | $30.51 | Intel second-quarter 2015 results | 2.00 | -0.26 | 1.31x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +34.8% | +0.7pp | +17.5% | ✓ |
+| 2015-10-09 | $32.14 | Intel second-quarter 2015 results | 2.00 | -0.36 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +30.5% | -0.2pp | +11.6% | ✓ |
+| 2015-10-15 | $32.75 | Intel third-quarter 2015 results | 2.15 | -0.28 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.5% | -3.0pp | +9.6% | ✓ |
+| 2015-10-23 | $34.90 | Intel third-quarter 2015 results | 2.15 | -0.43 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.0% | -4.9pp | +3.1% | ✓ |
+| 2015-10-30 | $33.86 | Intel third-quarter 2015 results | 2.15 | -0.36 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +37.2% | +9.3pp | +6.7% | ✗ |
+| 2015-11-06 | $33.84 | Intel third-quarter 2015 results | 2.15 | -0.36 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +44.3% | +16.6pp | +7.5% | ✗ |
+| 2015-11-13 | $32.11 | Intel third-quarter 2015 results | 2.15 | -0.15 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +49.1% | +17.0pp | +14.0% | ✗ |
+| 2015-11-20 | $34.66 | Intel third-quarter 2015 results | 2.15 | -0.42 | 2.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.8% | +7.0pp | +6.2% | ✗ |
+| 2015-11-27 | $34.46 | Intel third-quarter 2015 results | 2.15 | -0.42 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.3% | +6.7pp | +7.3% | ✗ |
+| 2015-12-04 | $34.94 | Intel third-quarter 2015 results | 2.15 | -0.45 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.4% | +3.0pp | +6.4% | ✗ |
+| 2015-12-11 | $34.27 | Intel third-quarter 2015 results | 2.15 | -0.41 | 2.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.6% | -2.9pp | +8.9% | ✗ |
+| 2015-12-18 | $33.87 | Intel third-quarter 2015 results | 2.15 | -0.38 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.8% | +4.1pp | +10.7% | ✗ |
+| 2015-12-24 | $34.98 | Intel third-quarter 2015 results | 2.15 | -0.46 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.6% | +5.0pp | +7.6% | ✗ |
+| 2015-12-31 | $34.45 | Intel third-quarter 2015 results | 2.15 | -0.43 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.1% | +4.7pp | +9.7% | ✗ |
+| 2016-01-08 | $31.51 | Intel third-quarter 2015 results | 2.15 | -0.13 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.7% | +1.1pp | +20.5% | ✓ |
+| 2016-01-15 | $29.76 | Intel fourth-quarter 2015 results | 2.15 | +0.31 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +52.4% | -0.5pp | +27.9% | ✓ |
+| 2016-01-22 | $29.93 | Intel fourth-quarter 2015 results | 2.15 | +0.29 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +59.9% | +6.7pp | +27.7% | ✓ |
+| 2016-01-29 | $31.02 | Intel fourth-quarter 2015 results | 2.15 | +0.18 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +68.0% | +16.2pp | +23.8% | ✗ |
+| 2016-02-05 | $29.04 | Intel fourth-quarter 2015 results | 2.15 | +0.37 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +59.7% | +14.3pp | +33.0% | ✓ |
+| 2016-02-12 | $28.64 | Intel fourth-quarter 2015 results | 2.15 | +0.49 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +64.1% | +16.9pp | +35.4% | ✓ |
+| 2016-02-19 | $28.71 | Intel fourth-quarter 2015 results | 2.15 | +0.48 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +66.2% | +19.1pp | +35.6% | ✓ |
+| 2016-02-26 | $29.80 | Intel fourth-quarter 2015 results | 2.15 | +0.35 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +72.0% | +24.8pp | +31.4% | ✓ |
+| 2016-03-04 | $30.63 | Intel fourth-quarter 2015 results | 2.15 | +0.26 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +67.0% | +28.0pp | +28.5% | ✓ |
+| 2016-03-11 | $31.76 | Intel fourth-quarter 2015 results | 2.15 | +0.15 | 0.80x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +71.1% | +29.0pp | +24.9% | ✓ |
+| 2016-03-18 | $32.68 | Intel fourth-quarter 2015 results | 2.15 | -0.03 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +63.2% | +24.4pp | +22.4% | ✗ |
+| 2016-03-24 | $31.88 | Intel fourth-quarter 2015 results | 2.15 | +0.12 | 0.84x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +61.6% | +29.9pp | +26.4% | ✓ |
+| 2016-04-01 | $32.45 | Intel fourth-quarter 2015 results | 2.15 | +0.08 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +67.1% | +35.4pp | +25.0% | ✗ |
+| 2016-04-08 | $31.63 | Intel fourth-quarter 2015 results | 2.15 | +0.14 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +61.1% | +29.5pp | +29.1% | ✓ |
+| 2016-04-15 | $31.46 | Intel fourth-quarter 2015 results | 2.15 | +0.15 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +71.7% | +39.6pp | +30.7% | ✓ |
+| 2016-04-21 | $31.97 | Intel first-quarter 2016 results | 2.15 | -0.03 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +67.9% | +35.9pp | +29.7% | ✗ |
+| 2016-04-29 | $30.28 | Intel first-quarter 2016 results | 2.15 | +0.10 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +81.3% | +47.5pp | +37.9% | ✓ |
+| 2016-05-06 | $30.04 | Intel first-quarter 2016 results | 2.15 | +0.11 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +83.0% | +49.1pp | +40.1% | ✓ |
+| 2016-05-13 | $29.91 | Intel first-quarter 2016 results | 2.15 | +0.12 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +90.1% | +52.3pp | +41.9% | ✓ |
+| 2016-05-20 | $30.15 | Intel first-quarter 2016 results | 2.15 | +0.09 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +84.7% | +48.1pp | +42.0% | ✓ |
+| 2016-05-27 | $31.57 | Intel first-quarter 2016 results | 2.15 | -0.02 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +82.6% | +48.7pp | +36.8% | ✗ |
+| 2016-06-03 | $31.62 | Intel first-quarter 2016 results | 2.15 | -0.03 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +87.5% | +52.9pp | +37.6% | ✗ |
+| 2016-06-10 | $32.04 | Intel first-quarter 2016 results | 2.15 | -0.06 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +78.7% | +41.8pp | +37.0% | ✗ |
+| 2016-06-17 | $31.76 | Intel first-quarter 2016 results | 2.15 | -0.04 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +80.4% | +41.6pp | +39.4% | ✗ |
+| 2016-06-24 | $31.55 | Intel first-quarter 2016 results | 2.15 | -0.03 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +73.4% | +33.5pp | +41.5% | ✗ |
+| 2016-07-01 | $32.75 | Intel first-quarter 2016 results | 2.15 | -0.23 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +58.5% | +24.7pp | +37.3% | ✗ |
+| 2016-07-08 | $34.00 | Intel first-quarter 2016 results | 2.15 | -0.32 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +57.6% | +23.5pp | +33.0% | ✗ |
+| 2016-07-15 | $35.07 | Intel first-quarter 2016 results | 2.15 | -0.40 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +55.2% | +21.2pp | +30.0% | ✗ |
+| 2016-07-22 | $34.66 | Intel second-quarter 2016 results | 2.15 | -0.35 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +56.1% | +23.0pp | +32.5% | ✗ |
+| 2016-07-29 | $34.86 | Intel second-quarter 2016 results | 2.15 | -0.37 | 1.41x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +43.1% | +9.1pp | +32.7% | ✓ |
+| 2016-08-05 | $34.98 | Intel second-quarter 2016 results | 2.15 | -0.39 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +47.4% | +13.1pp | +32.9% | ✓ |
+| 2016-08-12 | $34.57 | Intel second-quarter 2016 results | 2.15 | -0.35 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +47.8% | +13.8pp | +35.3% | ✓ |
+| 2016-08-19 | $35.24 | Intel second-quarter 2016 results | 2.15 | -0.41 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +40.0% | +5.2pp | +33.4% | ✓ |
+| 2016-08-26 | $35.26 | Intel second-quarter 2016 results | 2.15 | -0.42 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.5% | +4.8pp | +34.0% | ✓ |
+| 2016-09-02 | $36.08 | Intel second-quarter 2016 results | 2.15 | -0.49 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +40.4% | +3.1pp | +31.7% | ✗ |
+| 2016-09-09 | $35.44 | Intel second-quarter 2016 results | 2.15 | -0.44 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.4% | -1.9pp | +34.6% | ✓ |
+| 2016-09-16 | $37.67 | Intel second-quarter 2016 results | 2.15 | -0.57 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.8% | -13.5pp | +27.2% | ✓ |
+| 2016-09-23 | $37.19 | Intel second-quarter 2016 results | 2.15 | -0.54 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.5% | -8.2pp | +29.3% | ✓ |
+| 2016-09-30 | $37.75 | Intel second-quarter 2016 results | 2.15 | -0.59 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.2% | -7.7pp | +27.8% | ✓ |
+| 2016-10-07 | $38.10 | Intel second-quarter 2016 results | 2.15 | -0.62 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.3% | -9.1pp | +27.1% | ✓ |
+| 2016-10-14 | $37.45 | Intel second-quarter 2016 results | 2.15 | -0.58 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.8% | -8.3pp | +29.6% | ✓ |
+| 2016-10-20 | $35.43 | Intel third-quarter 2016 results | 2.15 | -0.42 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.5% | -3.2pp | +37.3% | ✓ |
+| 2016-10-28 | $34.74 | Intel third-quarter 2016 results | 2.15 | -0.37 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.0% | +8.5pp | +40.2% | ✓ |
+| 2016-11-04 | $33.61 | Intel third-quarter 2016 results | 2.15 | -0.28 | 1.30x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +46.1% | +11.0pp | +44.9% | ✓ |
+| 2016-11-11 | $34.61 | Intel third-quarter 2016 results | 2.15 | -0.38 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +45.6% | +12.7pp | +40.9% | ✓ |
+| 2016-11-18 | $34.95 | Intel third-quarter 2016 results | 2.15 | -0.40 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +46.2% | +16.5pp | +39.6% | ✗ |
+| 2016-11-25 | $35.44 | Intel third-quarter 2016 results | 2.15 | -0.46 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +37.8% | +14.5pp | +37.8% | ✗ |
+| 2016-12-02 | $34.16 | Intel third-quarter 2016 results | 2.15 | -0.35 | 1.48x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +51.0% | +21.1pp | +43.2% | ✗ |
+| 2016-12-09 | $35.76 | Intel third-quarter 2016 results | 2.15 | -0.51 | 1.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +35.7% | +15.0pp | +37.0% | ✗ |
+| 2016-12-16 | $36.31 | Intel third-quarter 2016 results | 2.15 | -0.57 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.1% | +18.6pp | +35.2% | ✗ |
+| 2016-12-23 | $36.97 | Intel third-quarter 2016 results | 2.15 | -0.61 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +27.5% | +16.4pp | +32.7% | ✗ |
+| 2016-12-30 | $36.27 | Intel third-quarter 2016 results | 2.15 | -0.57 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.2% | +19.9pp | +35.3% | ✗ |
+| 2017-01-06 | $36.48 | Intel third-quarter 2016 results | 2.15 | -0.59 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.7% | +20.2pp | +34.5% | ✗ |
+| 2017-01-13 | $36.79 | Intel third-quarter 2016 results | 2.15 | -0.61 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.2% | +20.8pp | +33.7% | ✗ |
+| 2017-01-20 | $36.94 | Intel third-quarter 2016 results | 2.15 | -0.63 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.3% | +17.4pp | +33.3% | ✗ |
+| 2017-01-27 | $37.98 | Intel fourth-quarter 2016 results | 2.45 | +0.59 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.9% | +9.5pp | +29.7% | ✓ |
+| 2017-02-03 | $36.52 | Intel fourth-quarter 2016 results | 2.45 | +0.68 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.0% | +16.9pp | +34.9% | ✓ |
+| 2017-02-10 | $35.34 | Intel fourth-quarter 2016 results | 2.45 | +0.86 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +44.8% | +23.7pp | +39.7% | ✓ |
+| 2017-02-17 | $36.48 | Intel fourth-quarter 2016 results | 2.45 | +0.69 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +48.0% | +25.8pp | +35.6% | ✓ |
+| 2017-02-24 | $36.53 | Intel fourth-quarter 2016 results | 2.45 | +0.69 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +50.1% | +28.0pp | +35.6% | ✓ |
+| 2017-03-03 | $35.90 | Intel fourth-quarter 2016 results | 2.45 | +0.73 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +55.0% | +33.2pp | +38.3% | ✓ |
+| 2017-03-10 | $35.91 | Intel fourth-quarter 2016 results | 2.45 | +0.73 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +52.6% | +33.0pp | +38.3% | ✓ |
+| 2017-03-17 | $35.27 | Intel fourth-quarter 2016 results | 2.45 | +0.87 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +60.7% | +37.7pp | +41.0% | ✓ |
+| 2017-03-24 | $35.16 | Intel fourth-quarter 2016 results | 2.45 | +0.87 | 0.53x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +58.1% | +34.4pp | +41.6% | ✓ |
+| 2017-03-31 | $36.07 | Intel fourth-quarter 2016 results | 2.45 | +0.71 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +55.3% | +31.2pp | +38.2% | ✓ |
+| 2017-04-07 | $36.03 | Intel fourth-quarter 2016 results | 2.45 | +0.72 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +60.8% | +33.8pp | +38.6% | ✓ |
+| 2017-04-13 | $35.25 | Intel fourth-quarter 2016 results | 2.45 | +0.86 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +66.7% | +37.5pp | +41.9% | ✓ |
+| 2017-04-21 | $36.32 | Intel fourth-quarter 2016 results | 2.45 | +0.69 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +67.5% | +39.5pp | +37.9% | ✓ |
+| 2017-04-28 | $36.15 | Intel first-quarter 2017 results | 2.65 | +0.92 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +51.5% | +24.0pp | +38.9% | ✓ |
+| 2017-05-05 | $36.82 | Intel first-quarter 2017 results | 2.65 | +0.88 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +46.1% | +19.3pp | +36.3% | ✓ |
+| 2017-05-12 | $35.53 | Intel first-quarter 2017 results | 2.65 | +1.06 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.7% | +11.9pp | +40.9% | ✓ |
+| 2017-05-19 | $35.40 | Intel first-quarter 2017 results | 2.65 | +1.06 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +33.5% | +9.3pp | +40.9% | ✓ |
+| 2017-05-26 | $36.26 | Intel first-quarter 2017 results | 2.65 | +0.90 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.5% | +8.3pp | +37.0% | ✓ |
+| 2017-06-02 | $36.32 | Intel first-quarter 2017 results | 2.65 | +0.90 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +27.8% | +10.9pp | +36.3% | ✓ |
+| 2017-06-09 | $35.71 | Intel first-quarter 2017 results | 2.65 | +1.04 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +35.6% | +13.2pp | +37.9% | ✓ |
+| 2017-06-16 | $35.21 | Intel first-quarter 2017 results | 2.65 | +1.08 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +37.9% | +15.0pp | +39.4% | ✓ |
+| 2017-06-23 | $34.19 | Intel first-quarter 2017 results | 2.65 | +1.14 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +45.8% | +20.6pp | +43.2% | ✓ |
+| 2017-06-30 | $33.74 | Intel first-quarter 2017 results | 2.65 | +1.17 | 0.50x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.9% | +23.5pp | +45.0% | ✓ |
+| 2017-07-07 | $33.88 | Intel first-quarter 2017 results | 2.65 | +1.15 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +48.9% | +21.4pp | +44.3% | ✓ |
+| 2017-07-14 | $34.68 | Intel first-quarter 2017 results | 2.65 | +1.10 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +50.8% | +24.1pp | +40.8% | ✓ |
+| 2017-07-21 | $34.73 | Intel first-quarter 2017 results | 2.65 | +1.09 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.6% | +27.0pp | +40.5% | ✓ |
+| 2017-07-28 | $35.31 | Intel second-quarter 2017 results | 2.80 | +1.01 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +52.8% | +26.3pp | +38.2% | ✓ |
+| 2017-08-04 | $36.30 | Intel second-quarter 2017 results | 2.80 | +0.92 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.9% | +17.4pp | +34.5% | ✓ |
+| 2017-08-11 | $35.87 | Intel second-quarter 2017 results | 2.80 | +0.96 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.9% | +11.2pp | +36.0% | ✓ |
+| 2017-08-18 | $35.01 | Intel second-quarter 2017 results | 2.80 | +1.04 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +39.7% | +16.5pp | +39.2% | ✓ |
+| 2017-08-25 | $34.67 | Intel second-quarter 2017 results | 2.80 | +1.07 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +36.7% | +15.9pp | +40.6% | ✓ |
+| 2017-09-01 | $35.09 | Intel second-quarter 2017 results | 2.80 | +1.03 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +42.0% | +19.8pp | +38.8% | ✓ |
+| 2017-09-08 | $35.19 | Intel second-quarter 2017 results | 2.80 | +1.02 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +51.6% | +26.5pp | +38.5% | ✓ |
+| 2017-09-15 | $37.00 | Intel second-quarter 2017 results | 2.80 | +0.82 | 0.83x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +48.5% | +24.0pp | +32.1% | ✓ |
+| 2017-09-22 | $37.18 | Intel second-quarter 2017 results | 2.80 | +0.78 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.9% | +19.1pp | +31.7% | ✓ |
+| 2017-09-29 | $38.08 | Intel second-quarter 2017 results | 2.80 | +0.59 | 0.93x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +39.7% | +17.9pp | +28.8% | ✓ |
+| 2017-10-06 | $39.63 | Intel second-quarter 2017 results | 2.80 | +0.42 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +34.6% | +14.7pp | +23.9% | ✓ |
+| 2017-10-13 | $39.67 | Intel second-quarter 2017 results | 2.80 | +0.42 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +37.4% | +17.1pp | +24.1% | ✗ |
+| 2017-10-20 | $40.43 | Intel second-quarter 2017 results | 2.80 | +0.35 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +33.0% | +13.0pp | +22.1% | ✓ |
+| 2017-10-27 | $44.40 | Intel third-quarter 2017 results | 2.30 | -0.06 | 1.01x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.6% | +11.5pp | +11.5% | ✓ |
+| 2017-11-03 | $46.34 | Intel third-quarter 2017 results | 2.30 | -0.20 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.2% | +4.6pp | +7.3% | ✓ |
+| 2017-11-10 | $45.58 | Intel third-quarter 2017 results | 2.30 | -0.15 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.2% | +9.5pp | +9.5% | ✓ |
+| 2017-11-17 | $44.63 | Intel third-quarter 2017 results | 2.30 | -0.08 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.4% | +10.4pp | +12.3% | ✓ |
+| 2017-11-24 | $44.75 | Intel third-quarter 2017 results | 2.30 | -0.09 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +34.2% | +10.8pp | +12.4% | ✓ |
+| 2017-12-01 | $44.68 | Intel third-quarter 2017 results | 2.30 | -0.08 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.4% | +12.6pp | +13.0% | ✓ |
+| 2017-12-08 | $43.35 | Intel third-quarter 2017 results | 2.30 | +0.03 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +36.7% | +14.2pp | +16.8% | ✓ |
+| 2017-12-15 | $44.56 | Intel third-quarter 2017 results | 2.30 | -0.08 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.2% | +12.7pp | +14.1% | ✓ |
+| 2017-12-22 | $46.70 | Intel third-quarter 2017 results | 2.30 | -0.23 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.5% | +7.6pp | +9.4% | ✓ |
+| 2017-12-29 | $46.16 | Intel third-quarter 2017 results | 2.30 | -0.20 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +35.5% | +10.5pp | +11.1% | ✓ |

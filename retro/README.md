@@ -45397,6 +45397,172 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/INTC/FINDINGS.md`: hypotheses, never inputs.
 
+### INTC 2014-2017: the FY2017 GAAP outlook (EPS midpoint and a derived margin step), Altera, Intel Security and Mobileye as published
+
+209 weekly dates, 2014-01-03 to 2017-12-29, on the same method, frozen rule-T thresholds and engine. Built on 2026-12-02 at the owner's
+request ("find newest code. do retrospective analysis for INTC, 2014-2017. same rules as before") on the branch
+`claude/happy-thompson-r1il85` (96975012, "Merge INTC 2010-2013"), as the coordinating session named it; nothing else was merged in. It
+was built in a new session that did not open the 2008-2013 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files),
+and no INTC profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json`. The fact sheet only gains facts:
+`retro/generators/intc/gen_intc_1417.py` reads the 2008-2013 sheet (`--facts-in`), asserts every earlier fact unchanged and appends
+this range's (source ids `IC61`-`IC86`); the 314 earlier models rebuild byte for byte with the new sheet and builder.
+
+```bash
+python3 -I retro/generators/intc/gen_intc_1417.py --filings <dir> --facts-in <2008-2013 sheet>   # -> retro/facts/INTC.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_intc_1417.json                              # 423/423
+python3 retro/build_intc.py --weekly 2014-01-01 2017-12-31                                     # 209 dates, 2014-01-03 .. 2017-12-29
+python3 retro/generators/intc/controls_intc_1417.py; python3 retro/generators/intc/sens_intc_1417.py <scratch>
+for c in 2014-01-17 2014-02-14 2014-04-16 2014-06-13 2014-07-16 2014-10-15 2014-11-20 2015-01-01 2015-01-16 2015-02-13 2015-03-12 \
+         2015-04-15 2015-07-16 2015-08-04 2015-10-14 2015-11-19 2015-12-12 2016-01-15 2016-02-12 2016-04-20 2016-07-21 2016-09-16 \
+         2016-10-19 2017-01-27 2017-02-17 2017-03-24 2017-04-28 2017-07-28 2017-10-27 2018-01-01; do python3 retro/tools/firewall.py $c INTC; done
+```
+
+**A full-data batch.** On 2026-12-02 `www.sec.gov`, `data.sec.gov` and `efts.sec.gov` served every request to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address). Read, by the session's model directly with no delegated
+transcription: the 16 earnings releases of Q4 2013 to Q3 2017 (8-K exhibit 99.1: the summary statements of income, the balance sheet
+data, the supplemental information, the Business Outlook and, from Q4 2015, its GAAP and non-GAAP columns); Items 1, 1A, 5, 6, 7 and 8
+of the FY2013-FY2016 10-Ks (Item 6, the statements of income and cash flows, the segment note); and every other 8-K of December 2013 to
+December 2017 by its items and exhibit's first paragraphs: the outlook updates (2014-06-12, 2015-03-12, 2016-09-16: revenue, below), the
+investor-meeting 8-Ks (2014-11-20 and 2015-11-19: the dividend increases and the next year's outlook in words, "Growth in the
+mid-single digits"; their slide decks of 2014-11-21 and 2015-11-20; the 2017-02-09 deck, whose 2017 figures are non-GAAP, "~$2.80", and
+revenue "LOW SINGLE DIGIT GROWTH" excluding Intel Security: display only), the 8-K of 2017-01-27 (a full-year equity-investment estimate,
+no EPS or revenue figure: adds nothing), the reporting-structure 8-Ks (2014-04-07, 2015-04-06, 2016-04-05), the 8-K of 2015-06-05
+re-filing the FY2014 10-K "solely to reflect the change to our organizational structure" (its Item 6 asserted equal to the 10-K's: no
+vintage, the TMO segment-recast reading), the Altera agreement and closing (2015-06-01, 2015-12-28), the Intel Security transaction
+(2016-09-08; closed 2017-04-03), the Mobileye agreement and tender offer (2017-03-13, 2017-08-08, 2017-08-22), the dividend 8-K of
+2017-03-24, the debt, convertible-debenture and note-exchange 8-Ks, the Tsinghua Unigroup investment, and the officer, director, vote
+and bylaw 8-Ks. **Not read:** the 10-Qs (downloaded, listed only; the releases carry every figure the models use), the proxy
+statements, the CFO commentaries beyond their outlook repeats, and the webcasts (not filed). The Q4 2009 release and the Q1-Q3 2013
+releases (`IC33`, `IC58`-`IC60`) were fetched again for the self-text scan only; their facts come from the 2008-2013 sheet. Decided on
+2026-12-02, before any 2014-2017 model was built or any 2014-2017 outcome computed:
+
+- **Release timing.** Every earnings 8-K was accepted after the close (16:03-16:46 ET) and counts from the next trading day: 2014-01-17,
+  2014-04-16, 2014-07-16, 2014-10-15, 2015-01-16, 2015-04-15, 2015-07-16, 2015-10-14, 2016-01-15, 2016-04-20, 2016-07-21, 2016-10-19,
+  2017-01-27, 2017-04-28, 2017-07-28, 2017-10-27. The Q4 releases and those of Q1-Q3 2017 count from a Friday, the week's last trading
+  day, so each meets its own close (the AVGO rule); the others date their week on the trading day after. The 10-Ks were accepted before
+  the open (2014-02-14, 2015-02-13, 2016-02-12, 2017-02-17). The outlook 8-Ks of 2015-03-12 and 2016-09-16 were accepted before the open
+  (their own day), that of 2014-06-12 after the close (2014-06-13); the dividend 8-Ks of 2014-11-20, 2015-11-19 and 2017-03-24 during
+  the session.
+- **Four more vintages,** the FY2013-FY2016 10-Ks, each holding the ten fiscal years to its latest one, each year from the latest filing
+  that reports it (Item 6 gives five years; the rest carried; revenue, shares and GAAP EPS asserted equal where the filings overlap).
+  FY2008 ($1.03) and FY2009 ($1.17) stay at the company's figures from the Q4 2009 release in every vintage that holds them, as decided in
+  2010-2013. Fiscal 2016 is a 53-week year to 2016-12-31 (Q1 2016 a 14-week quarter, as published); the builder checks each year end the
+  Item 6 headers state. A Q4 print extends the history from its release until the 10-K, as before.
+- **EPS: GAAP diluted EPS every new year** (FY13 $1.89, FY14 $2.31, FY15 $2.33, FY16 $2.12). No year meets the AAPL FY2002 test or its
+  mirror: the restructuring and asset impairment (from 2016 "and other") charges, the one item outside the operating lines, are each
+  year under half its operating income (asserted; 2016's $1,886M against $12,874M). The non-GAAP figures from Q4 2015 remove the
+  Altera acquisition accounting, the amortization of acquisition-related intangibles above all, which recurs, together with the
+  restructuring charges (the AVGO and PFE rule), so every print and year is GAAP. BEAR is 2006's -38.6%/yr to the FY2016 10-K
+  (2017-02-17), when 2006 leaves the ten years.
+- **Prints,** from each release's statements as before (the Q1 releases' year-ago column the third), against the year-ago quarter in
+  the same release; the Q1 2015 release prints Q1 2014's gross margin, MG&A and operating income differently from Q1 2014's own release
+  ($7,613M, $2,047M, $2,510M against $7,626M, $2,037M, $2,533M), used as printed (asserted). The restructuring charges stay in operating
+  income, as published (a separate line, outside the opex gap). Altera (2015-12-28), the Intel Security Group's divestiture (2017-04-03;
+  its gain below operating income) and Mobileye (2017-08-08) are in the figures as published.
+- **Guides: the next quarter's revenue,** "$X billion, plus or minus $Y million" or, from Q4 2015, the Business Outlook table's GAAP
+  column, read against the year-ago quarter from its own release (the NVDA and MU level rule): Q1 2014 $12.8B (-2.2% to +5.7%) to Q4
+  2017 $16.3B (-3.5% to +2.6%), 16 release guides, and the three 8-K updates as guides of their own (the NVDA 2019-01-28 rule):
+  2014-06-12 Q2 2014 $13.7B ±$300M, 2015-03-12 Q1 2015 $12.8B ±$300M, 2016-09-16 Q3 2016 $15.6B ±$300M. The Q4 2015 release's non-GAAP
+  revenue ($14.1B, Altera's deferred revenue write-down added back) is display only. The 2017 guides exclude the divested Intel Security
+  Group against year-ago quarters that include it, as published.
+- **New: the fiscal-year GAAP outlook (`fy_guides`).** From the Q4 2016 release each Business Outlook gives the year's GAAP EPS and
+  operating income beside non-GAAP columns (no earlier filing of the range gives a fiscal-year EPS or operating income figure; the
+  2014-2016 year outlooks are revenue words and gross-margin and spending figures):
+  - current-FY EPS is the GAAP EPS guide's midpoint (the CRM, LLY and HON rule): "$2.53 ... +/- 5%" (Q4 2016 release), $2.56 (Q1 2017),
+    $2.66 (Q2 2017), "$2.93 ... +/- 5 cents" (Q3 2017); the non-GAAP $2.80-$3.25 display only;
+  - the guided operating margin is the GAAP operating income guide over the year's guided revenue, method r2's guided step from the
+    last full year's GAAP operating margin (FY16's 21.68%), derived as the UNH 2008 and UPS FY2026 encodings derive it (decided here):
+    $15.7B on "Flat" revenue read as 0% on FY2016's $59,387M (the 'flat is 0' rule) is 26.44%; $16.1B on "$60 billion" 26.83%; $16.4B on
+    $61.3B 26.75%; $17.3B on $62.0B 27.90%;
+  - two of the four include a deal pending on their date, with no figure without it, so they are used as published (the WMB pending-deal
+    reading): the Q4 2016 release's "with the exception of our planned divestiture of the Intel Security Group" and the Q2 2017
+    release's Mobileye acquisition;
+  - the fiscal-year revenue figures stay display only for BASE: the next-quarter guide is BASE on every date, as in 2010-2013.
+- **Dividends:** the quarterly rate the board approved or declared, from the filing that first states it: $0.24 from the 8-K of
+  2014-11-20 (96 cents a year "beginning with the dividend that will be declared in the first quarter of 2015"), $0.26 from the 8-K of
+  2015-11-19, $0.2725 from the 8-K of 2017-03-24 ("a quarterly dividend of $0.2725 cents per share ($1.09 per share on an annual
+  basis)", the filing's own typography); each 10-K's declared first-quarter rate otherwise ($0.225, $0.24, $0.26, $0.26). The buybacks are
+  text (each 10-K's sentence) and reach BASE through the diluted shares.
+- **Durability: DURABLE, risk 2, unchanged;** no FY2013-FY2016 10-K uses the word "cyclical" (asserted). The "why" quotes each 10-K's
+  business sentence (FY2016: "We are a world leader in the design and manufacturing of essential products and technologies that power
+  the cloud and an increasingly smart, connected world."), its demand sentence and its data-center competition sentence ("... face
+  competition from companies using ARM architecture or other technologies").
+- **CLOUD** stays out of scope on each vintage's own cloud words (FY2016: "We design and optimize our products to deliver industry
+  leading performance and best in class total cost of ownership for cloud workloads."). **ECOMMERCE** (live 2015-01-01), **STREAMING**
+  (2015-08-04) and **ENERGY_TRANSITION** (2015-12-12) are read as out of scope from their live dates: no FY2013-FY2016 10-K contains
+  "e-commerce" or "streaming" (asserted), and their climate words are a regulatory cost of Intel's own manufacturing ("We also see the
+  potential for higher energy costs driven by climate change regulations ..."), not reserves or refining it holds (the TRGP and WMB
+  reading). The builder names every live theme with its scope and the vintage's words (`theme_words`, text only) and refuses a theme it
+  has no reading for; the watch list stays empty.
+- **Segment bridge** (display only): each 10-K's operating segments (from FY2015 Client Computing Group, Data Center Group, Internet of
+  Things, and from FY2016 the Non-Volatile Memory Solutions, Intel Security and Programmable Solutions Groups), subtotals asserted.
+- **Anachronism list:** Habana (2020-01-23), Gaudi (2020-01-24), Alder Lake, Sapphire Rapids and Moovit (2020-07-23), Ponte Vecchio
+  (2020-07-24), Meteor Lake (2021-03-23), Intel 18A (2021-07-26) and Tower Semiconductor (2022-02-15) join `taxonomy_eras.json`, each the
+  earliest file date on the first page of EDGAR full-text search results under CIK 50863 (approximate); no model of any ticker contains
+  them. Cannon Lake, Coffee Lake, Nervana and Movidius are left out (filings of 2015-2017 already name them).
+- **Shared code:** the firewall's INTC 2010-2013 plants ('prior_eps', 'restated'), which the merge of 2026-12-02 placed in the AMD block
+  (their context lines are identical), are restored to INTC's block; the copy in AMD's block is left for its own session (AMD's builder
+  reads neither field). INTC's block gains a later fiscal-year guide and planted theme words.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Its only warnings, on the 6 dates of 2014-11-21 to 2014-12-26 and the 7 of 2015-11-20 to
+  2015-12-31, are "2015" and "2016" in the dividend 8-Ks' own words ("beginning with the dividend that will be declared in the first
+  quarter of 2015"), forward dates in filings of their day, not leaks, and on the 49 dates from 2017-01-27 a false calendar-year
+  warning, "2025" in the tax rate 0.2025 (FY2016's $2,620M over $12,936M; the UNH and WM case). A first draft's FY2013-FY2014 vintage note named the non-GAAP
+  figures "from Q4 2015": the run's year warning caught it and the generator now names it only from the FY2015 10-K, before any outcome.
+- **Controls** (`controls_intc_1417.py`, the 522 weekly dates of 2008-2017 as one range rebuilt in memory with one real fact altered at
+  a time; 2013-12-31 and 2014-01-03 share an ISO week there): 54 controls (each 2014-2017 print's quarter EPS and each Q4 print's
+  full-year revenue, each vintage's latest EPS, each dividend, each guide, and each fiscal-year guide's GAAP EPS and operating income):
+  none changes a model dated before its publication, all 54 change from the first weekly date on or after it.
+- **Leak scan:** 0 hits in 120,956 (model, later token) pairs; positive control: the latest print's tokens in 209 of 209 models.
+  **Forward references:** 0 in 72 facts. **Self-text scan:** 0 misses in 1,089 tokens (99 filings).
+- **Regression:** the 314 dates of 2008-2013 rebuild byte for byte; the shared code changed only by INTC's own firewall plants and nine
+  anachronism terms that no model contains.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 30 cutoffs above (every print, guide 8-K, vintage and dividend date of the range, the three themes' live dates, and 2018-01-01: 316
+  to 523 dates each), 0 files changed and no planted text, with the earlier plants (the 2010-2013 ones restored to INTC's block) and this
+  range's (a later fiscal-year guide for every year guided and the planted years, planted theme words). The controls are the positive
+  check. A full rebuild after the firewall runs is byte-identical.
+
+Seen in the build (method behaviour, not tuned). The window holds 2004-2017 days on Intel's own earnings, its median falling from 16.2x
+to 12.6x:
+- **CHEAP 63, FAIR 93, RICH 53 of 209 dates;** legacy tiers BUY 42, ACCUMULATE 45, WATCHLIST 68, AVOID 54.
+- **FY14E on FY13's $1.89** (2014-01-17 to 2015-01-09, 52 dates): $24.21-37.67 is 12.8-19.9x around a 14.1-16.2x median; BASE on the
+  2014 guides (-2.4% to +9.3%): CHEAP to 2014-04-11, FAIR, then RICH on 28 of the 29 dates from 2014-06-27 as the price runs to $37.
+- **FY15E on FY14's $2.31** (2015-01-16 to 2016-01-08, 52 dates): 11.5-15.8x around 13.2-13.6x; BASE -8.2% to +11.3%: FAIR on 41, RICH 11.
+- **FY16E on FY15's $2.33** (2016-01-15 to 2017-01-20, 54 dates): 12.3-16.4x around 13.0-13.2x: CHEAP 12 (February-May 2016), FAIR 28,
+  RICH 14 (from September 2016, after the price passes $35).
+- **FY17E on the GAAP guides** ($2.53 to $2.93, 2017-01-27 to 2017-12-29, 49 dates): 13.0-15.9x around 12.6-13.2x, the guided margin step
+  (+476bp to +622bp) adding 18-22 points a year to BASE: CHEAP on all 36 to 2017-09-29, FAIR on the 13 from 2017-10-06 as the price
+  reaches $39.63-46.70.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_intc_1417.py`; no outcome consulted):
+- **every signal at its BEAR value:** 144 classes (FAIR to RICH 93, CHEAP to RICH 50, CHEAP to FAIR 1), no tier; **at XBULL:** 54
+  (FAIR to CHEAP 45, RICH to FAIR 9);
+- **a five-year P/E window:** 107 classes (FAIR to RICH 80, CHEAP to RICH 19, CHEAP to FAIR 8), 115 tiers, all to 2016-12-02;
+- **FY2008 and FY2009 at GAAP** ($0.92, $0.77; the 2010-2013 batch's EPS call, still in the ten years): 74 classes (FAIR to CHEAP 41,
+  RICH to FAIR 33), 91 tiers;
+- **the FY2017 outlook unused** (FY16's $2.12 rolls over, no margin step): 49 classes (CHEAP to RICH 36, FAIR to RICH 13), every 2017
+  date; **the EPS guide read without the margin step:** 48 (CHEAP to FAIR 32, FAIR to RICH 13, CHEAP to RICH 3): the batch's own
+  largest call;
+- **the guides with a pending deal unused:** 14 classes (CHEAP to RICH 13, CHEAP to FAIR 1); **the non-GAAP EPS guides:** 9 (FAIR to
+  CHEAP), 17 tiers;
+- **no revenue guide used:** 11 classes; **the 8-K updates unused:** 7; **the FY2017 revenue figures as BASE:** 6.
+
+Judgement calls that could carry hindsight:
+- the guided margin step derived from the GAAP operating income guide over the guided revenue (48 classes without it, every 2017 date
+  but one); it steps from FY2016's margin after $1,886M of restructuring charges, as published, so it adds 18-22 points a year to BASE;
+- the FY2017 GAAP EPS midpoints, two of them with a then pending deal in (14 classes if unused), and the non-GAAP columns left out
+  (9 classes);
+- FY2008 and FY2009 at the company's figures, carried from 2010-2013 (74 classes if GAAP);
+- the signals, the AVGO, NVDA and MU set reused by a builder who knows Intel's 2014-2017 (144 classes at BEAR);
+- the 8-K of 2015-06-05 read as no vintage (its Item 6 equal to the 10-K's);
+- ECOMMERCE, STREAMING, ENERGY_TRANSITION and CLOUD read as out of scope, and DURABLE rather than CYCLICAL (label only);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/INTC/FINDINGS.md`: hypotheses, never inputs.
+
 ## AMD (Advanced Micro Devices, Inc.): the fifty-ninth ticker, in staging, 2008-2009
 
 The AMD series is built apart from the other fifty-eight and shares nothing with them but the machinery: its own fact sheet

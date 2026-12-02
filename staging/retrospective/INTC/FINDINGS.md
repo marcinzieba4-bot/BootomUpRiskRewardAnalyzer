@@ -68,3 +68,37 @@ Hypotheses (hindsight; any rule change they suggest is a new method version with
    was 20-32% above the as-of price. A small sample in one year: no basis for a rule.
 4. **One stock, one call.** With CHEAP on every date the series cannot test stock selection; it tests "buy Intel on any date of
    2010-2013", which beat SPY over two years on 104 of 209 dates (median excess +0.0%).
+
+## 2014-2017 (HINDSIGHT: hypotheses, never inputs)
+
+Written after the 209 models of 2014-01-03 to 2017-12-29 were built, validated, committed and firewalled (retro/README.md,
+"INTC 2014-2017"), from their `outcome.json` labels only; the session did not open this file's earlier sections, `SERIES.md`'s earlier
+rows or the 2008-2013 outcomes. Tables from `retro/generators/intc/findings_tables_1417.py`. Nothing here may become a rule, an encoding or
+a parameter of any model (CLAUDE.md, "Outcomes").
+
+| cls | n | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | call_check hit |
+|---|---|---|---|---|---|---|---|---|
+| CHEAP | 63 | +22.5 | +22.0 | +45.8 | 63 | 50 | +36.0 | 63 |
+| FAIR | 93 | +3.4 | +7.3 | +31.5 | 71 | 46 | +19.2 | 76 |
+| RICH | 53 | -5.5 | -1.7 | +16.2 | 24 | 17 | +0.8 | 28 |
+
+| tier | n | median 1y excess | median 2y excess | median 2y total return | 2y beat SPY | cleared 2y hurdle | median to avg price m12-m24 | call_check hit |
+|---|---|---|---|---|---|---|---|---|
+| ACCUMULATE | 45 | +8.0 | +17.5 | +36.7 | 43 | 34 | +27.7 | 35 |
+| AVOID | 54 | -5.4 | -1.6 | +16.3 | 25 | 17 | +1.9 | 29 |
+| BUY | 42 | +27.6 | +24.1 | +50.5 | 42 | 38 | +38.4 | 42 |
+| WATCHLIST | 68 | +2.5 | +4.3 | +26.0 | 48 | 24 | +15.8 | 61 |
+
+By year: 2014 median 2y excess +3.0 (landings BASE 50, BULL 2); 2015 +0.4 (BASE 41, BULL 12); 2016 +17.8 (BULL 50, BASE 2); 2017 +17.6
+(BASE 49, BULL 3). By current-FY anchor, median 2y excess per class: FY14E CHEAP 13 +17.9, FAIR 11 +8.1, RICH 28 -4.4; FY15E FAIR 41
++0.2, RICH 11 +4.7; FY16E CHEAP 12 +29.7, FAIR 28 +16.4, RICH 14 +14.8; FY17E CHEAP 36 +22.4, FAIR 13 +11.5.
+
+Hypotheses (hindsight; not inputs):
+- The classes ordered by outcome in this range: CHEAP beat SPY over two years on all 63 dates, RICH on 24 of 53. The ordering held
+  within FY14E and FY16E; within FY15E the 11 RICH dates did slightly better than the 41 FAIR ones.
+- The 2017 CHEAP calls rest on the guided margin step derived from the GAAP operating income guide (the batch's largest call: 48 of the
+  49 dates move without it, 32 to FAIR and 16 to RICH). They did well (+22.4 median 2y excess), but one range, one stock and one
+  correlated stretch of 2018-2019 is no test of the encoding; the derived-step reading must not be kept or dropped on this result.
+- The RICH dates of mid-2014 (after the price ran to $35-37 on FY13's $1.89) were the weakest group (-4.4); valuation against the stock's
+  own ten-year window carried most of the signal in this range, as the sensitivity's window and signal variants (107 and 144 classes)
+  would suggest.
