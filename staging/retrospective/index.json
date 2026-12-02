@@ -437687,7 +437687,20 @@
    "cons_return_2yr": 32.3,
    "path": "staging/retrospective/INTC/2008-01-04",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -7.7,
+    "tr_1y": -30.5,
+    "tr_2y": -3.0,
+    "tr_3y": 1.0,
+    "excess_6m": 2.0,
+    "excess_1y": 1.8,
+    "excess_2y": 13.3,
+    "excess_3y": 6.0,
+    "avg_m12_m24": -24.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437706,7 +437719,20 @@
    "cons_return_2yr": 36.4,
    "path": "staging/retrospective/INTC/2008-01-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -4.9,
+    "tr_1y": -33.2,
+    "tr_2y": 0.3,
+    "tr_3y": 3.6,
+    "excess_6m": 5.8,
+    "excess_1y": 1.3,
+    "excess_2y": 15.0,
+    "excess_3y": 7.6,
+    "avg_m12_m24": -21.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437725,7 +437751,20 @@
    "cons_return_2yr": 88.5,
    "path": "staging/retrospective/INTC/2008-01-17",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.1,
+    "tr_1y": -26.1,
+    "tr_2y": 13.3,
+    "tr_3y": 18.1,
+    "excess_6m": 20.3,
+    "excess_1y": 8.1,
+    "excess_2y": 24.5,
+    "excess_3y": 15.8,
+    "avg_m12_m24": -10.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437744,7 +437783,20 @@
    "cons_return_2yr": 82.2,
    "path": "staging/retrospective/INTC/2008-01-25",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.4,
+    "tr_1y": -31.7,
+    "tr_2y": 7.1,
+    "tr_3y": 16.4,
+    "excess_6m": 16.1,
+    "excess_1y": 3.8,
+    "excess_2y": 20.9,
+    "excess_3y": 14.0,
+    "avg_m12_m24": -12.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437763,7 +437815,20 @@
    "cons_return_2yr": 67.4,
    "path": "staging/retrospective/INTC/2008-02-01",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.9,
+    "tr_1y": -38.2,
+    "tr_2y": -4.8,
+    "tr_3y": 6.7,
+    "excess_6m": 12.6,
+    "excess_1y": 0.5,
+    "excess_2y": 13.5,
+    "excess_3y": 7.9,
+    "avg_m12_m24": -19.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437782,7 +437847,20 @@
    "cons_return_2yr": 79.7,
    "path": "staging/retrospective/INTC/2008-02-08",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.9,
+    "tr_1y": -24.6,
+    "tr_2y": 1.1,
+    "tr_3y": 15.6,
+    "excess_6m": 22.7,
+    "excess_1y": 8.0,
+    "excess_2y": 17.8,
+    "excess_3y": 10.6,
+    "avg_m12_m24": -12.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437801,7 +437879,20 @@
    "cons_return_2yr": 81.2,
    "path": "staging/retrospective/INTC/2008-02-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.0,
+    "tr_1y": -28.2,
+    "tr_2y": 7.3,
+    "tr_3y": 15.6,
+    "excess_6m": 24.7,
+    "excess_1y": 8.6,
+    "excess_2y": 23.7,
+    "excess_3y": 11.9,
+    "avg_m12_m24": -11.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437820,7 +437911,20 @@
    "cons_return_2yr": 76.6,
    "path": "staging/retrospective/INTC/2008-02-22",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.9,
+    "tr_1y": -32.7,
+    "tr_2y": 11.0,
+    "tr_3y": 19.1,
+    "excess_6m": 23.4,
+    "excess_1y": 8.2,
+    "excess_2y": 25.5,
+    "excess_3y": 16.6,
+    "avg_m12_m24": -9.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437839,7 +437943,20 @@
    "cons_return_2yr": 75.3,
    "path": "staging/retrospective/INTC/2008-02-29",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.9,
+    "tr_1y": -33.4,
+    "tr_2y": 8.5,
+    "tr_3y": 16.5,
+    "excess_6m": 18.7,
+    "excess_1y": 9.3,
+    "excess_2y": 22.1,
+    "excess_3y": 11.6,
+    "avg_m12_m24": -9.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437858,7 +437975,20 @@
    "cons_return_2yr": 74.4,
    "path": "staging/retrospective/INTC/2008-03-07",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.1,
+    "tr_1y": -35.4,
+    "tr_2y": 9.3,
+    "tr_3y": 14.6,
+    "excess_6m": 7.2,
+    "excess_1y": 9.4,
+    "excess_2y": 17.4,
+    "excess_3y": 7.8,
+    "avg_m12_m24": -8.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437877,7 +438007,20 @@
    "cons_return_2yr": 69.5,
    "path": "staging/retrospective/INTC/2008-03-14",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.1,
+    "tr_1y": -26.1,
+    "tr_2y": 8.5,
+    "tr_3y": 9.5,
+    "excess_6m": 0.6,
+    "excess_1y": 13.1,
+    "excess_2y": 15.6,
+    "excess_3y": 3.7,
+    "avg_m12_m24": -10.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437896,7 +438039,20 @@
    "cons_return_2yr": 61.4,
    "path": "staging/retrospective/INTC/2008-03-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -10.3,
+    "tr_1y": -30.1,
+    "tr_2y": 6.3,
+    "tr_3y": -0.1,
+    "excess_6m": -5.3,
+    "excess_1y": 9.9,
+    "excess_2y": 14.9,
+    "excess_3y": -2.2,
+    "avg_m12_m24": -14.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437915,7 +438071,20 @@
    "cons_return_2yr": 68.9,
    "path": "staging/retrospective/INTC/2008-03-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.3,
+    "tr_1y": -23.1,
+    "tr_2y": 12.4,
+    "tr_3y": 6.5,
+    "excess_6m": 0.8,
+    "excess_1y": 12.8,
+    "excess_2y": 20.2,
+    "excess_3y": 1.5,
+    "avg_m12_m24": -9.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437934,7 +438103,20 @@
    "cons_return_2yr": 60.6,
    "path": "staging/retrospective/INTC/2008-04-04",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.6,
+    "tr_1y": -24.5,
+    "tr_2y": 7.6,
+    "tr_3y": -2.7,
+    "excess_6m": -1.2,
+    "excess_1y": 12.0,
+    "excess_2y": 18.1,
+    "excess_3y": -5.2,
+    "avg_m12_m24": -13.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437953,7 +438135,20 @@
    "cons_return_2yr": 65.3,
    "path": "staging/retrospective/INTC/2008-04-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -27.2,
+    "tr_1y": -22.1,
+    "tr_2y": 11.5,
+    "tr_3y": 3.2,
+    "excess_6m": 5.5,
+    "excess_1y": 11.6,
+    "excess_2y": 18.3,
+    "excess_3y": -1.4,
+    "avg_m12_m24": -10.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437972,7 +438167,20 @@
    "cons_return_2yr": 52.0,
    "path": "staging/retrospective/INTC/2008-04-17",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -28.6,
+    "tr_1y": -26.9,
+    "tr_2y": 13.3,
+    "tr_3y": -2.6,
+    "excess_6m": 2.4,
+    "excess_1y": 7.6,
+    "excess_2y": 22.8,
+    "excess_3y": -4.1,
+    "avg_m12_m24": -13.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -437991,7 +438199,20 @@
    "cons_return_2yr": 49.0,
    "path": "staging/retrospective/INTC/2008-04-25",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -35.5,
+    "tr_1y": -28.3,
+    "tr_2y": 11.6,
+    "tr_3y": 5.2,
+    "excess_6m": 1.2,
+    "excess_1y": 7.8,
+    "excess_2y": 21.0,
+    "excess_3y": 4.4,
+    "avg_m12_m24": -14.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438010,7 +438231,20 @@
    "cons_return_2yr": 42.5,
    "path": "staging/retrospective/INTC/2008-05-02",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -30.8,
+    "tr_1y": -30.6,
+    "tr_2y": 1.7,
+    "tr_3y": 4.8,
+    "excess_6m": -0.2,
+    "excess_1y": 5.4,
+    "excess_2y": 14.4,
+    "excess_3y": 3.5,
+    "avg_m12_m24": -17.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438029,7 +438263,20 @@
    "cons_return_2yr": 43.8,
    "path": "staging/retrospective/INTC/2008-05-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -36.2,
+    "tr_1y": -32.2,
+    "tr_2y": -3.9,
+    "tr_3y": 5.2,
+    "excess_6m": -4.8,
+    "excess_1y": -1.0,
+    "excess_2y": 12.6,
+    "excess_3y": 3.2,
+    "avg_m12_m24": -16.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438048,7 +438295,20 @@
    "cons_return_2yr": 34.4,
    "path": "staging/retrospective/INTC/2008-05-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -45.6,
+    "tr_1y": -37.0,
+    "tr_2y": -7.8,
+    "tr_3y": 1.9,
+    "excess_6m": -7.3,
+    "excess_1y": -1.0,
+    "excess_2y": 9.0,
+    "excess_3y": 3.6,
+    "avg_m12_m24": -21.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438067,7 +438327,20 @@
    "cons_return_2yr": 43.6,
    "path": "staging/retrospective/INTC/2008-05-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -42.8,
+    "tr_1y": -33.3,
+    "tr_2y": -5.7,
+    "tr_3y": 5.5,
+    "excess_6m": -1.6,
+    "excess_1y": 0.1,
+    "excess_2y": 11.5,
+    "excess_3y": 4.4,
+    "avg_m12_m24": -15.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438086,7 +438359,20 @@
    "cons_return_2yr": 45.0,
    "path": "staging/retrospective/INTC/2008-05-30",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -39.3,
+    "tr_1y": -29.8,
+    "tr_2y": -2.6,
+    "tr_3y": 3.7,
+    "excess_6m": -4.4,
+    "excess_1y": 2.4,
+    "excess_2y": 16.1,
+    "excess_3y": 3.6,
+    "avg_m12_m24": -14.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438105,7 +438391,20 @@
    "cons_return_2yr": 46.8,
    "path": "staging/retrospective/INTC/2008-06-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -40.7,
+    "tr_1y": -28.0,
+    "tr_2y": -3.5,
+    "tr_3y": 3.3,
+    "excess_6m": -6.3,
+    "excess_1y": 0.7,
+    "excess_2y": 14.7,
+    "excess_3y": 3.5,
+    "avg_m12_m24": -12.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438124,7 +438423,20 @@
    "cons_return_2yr": 48.3,
    "path": "staging/retrospective/INTC/2008-06-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -33.7,
+    "tr_1y": -25.6,
+    "tr_2y": -3.8,
+    "tr_3y": 2.5,
+    "excess_6m": -0.0,
+    "excess_1y": 2.7,
+    "excess_2y": 12.2,
+    "excess_3y": 3.5,
+    "avg_m12_m24": -11.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438143,7 +438455,20 @@
    "cons_return_2yr": 50.2,
    "path": "staging/retrospective/INTC/2008-06-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -34.2,
+    "tr_1y": -25.9,
+    "tr_2y": 0.8,
+    "tr_3y": 3.5,
+    "excess_6m": -2.3,
+    "excess_1y": 2.2,
+    "excess_2y": 12.4,
+    "excess_3y": 1.2,
+    "avg_m12_m24": -9.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438162,7 +438487,20 @@
    "cons_return_2yr": 56.4,
    "path": "staging/retrospective/INTC/2008-06-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -32.7,
+    "tr_1y": -21.6,
+    "tr_2y": -1.4,
+    "tr_3y": 7.8,
+    "excess_6m": -2.2,
+    "excess_1y": 4.4,
+    "excess_2y": 10.4,
+    "excess_3y": 2.0,
+    "avg_m12_m24": -5.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438181,7 +438519,20 @@
    "cons_return_2yr": 62.7,
    "path": "staging/retrospective/INTC/2008-07-03",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -25.1,
+    "tr_1y": -16.4,
+    "tr_2y": -1.5,
+    "tr_3y": 17.9,
+    "excess_6m": 0.2,
+    "excess_1y": 10.6,
+    "excess_2y": 14.0,
+    "excess_3y": 6.3,
+    "avg_m12_m24": -1.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438200,7 +438551,20 @@
    "cons_return_2yr": 62.8,
    "path": "staging/retrospective/INTC/2008-07-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -30.1,
+    "tr_1y": -19.6,
+    "tr_2y": 3.7,
+    "tr_3y": 19.6,
+    "excess_6m": -3.2,
+    "excess_1y": 7.4,
+    "excess_2y": 12.8,
+    "excess_3y": 7.3,
+    "avg_m12_m24": -1.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438219,7 +438583,20 @@
    "cons_return_2yr": 39.2,
    "path": "staging/retrospective/INTC/2008-07-17",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -36.2,
+    "tr_1y": -12.0,
+    "tr_2y": 0.8,
+    "tr_3y": 10.1,
+    "excess_6m": -5.3,
+    "excess_1y": 10.8,
+    "excess_2y": 12.0,
+    "excess_3y": -0.7,
+    "avg_m12_m24": -6.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438238,7 +438615,20 @@
    "cons_return_2yr": 39.1,
    "path": "staging/retrospective/INTC/2008-07-25",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -39.1,
+    "tr_1y": -9.5,
+    "tr_2y": 3.8,
+    "tr_3y": 13.0,
+    "excess_6m": -6.5,
+    "excess_1y": 10.4,
+    "excess_2y": 12.1,
+    "excess_3y": 0.7,
+    "avg_m12_m24": -6.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438257,7 +438647,20 @@
    "cons_return_2yr": 37.0,
    "path": "staging/retrospective/INTC/2008-08-01",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -41.0,
+    "tr_1y": -11.4,
+    "tr_2y": -2.7,
+    "tr_3y": 7.7,
+    "excess_6m": -7.8,
+    "excess_1y": 8.3,
+    "excess_2y": 6.3,
+    "excess_3y": 0.1,
+    "avg_m12_m24": -7.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438276,7 +438679,20 @@
    "cons_return_2yr": 26.4,
    "path": "staging/retrospective/INTC/2008-08-08",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -38.1,
+    "tr_1y": -21.3,
+    "tr_2y": -9.9,
+    "tr_3y": -9.1,
+    "excess_6m": -6.4,
+    "excess_1y": -1.5,
+    "excess_2y": -0.4,
+    "excess_3y": -1.4,
+    "avg_m12_m24": -14.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -438295,7 +438711,20 @@
    "cons_return_2yr": 26.2,
    "path": "staging/retrospective/INTC/2008-08-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -41.6,
+    "tr_1y": -20.3,
+    "tr_2y": -16.2,
+    "tr_3y": -6.0,
+    "excess_6m": -6.3,
+    "excess_1y": 0.3,
+    "excess_2y": -3.0,
+    "excess_3y": -4.1,
+    "avg_m12_m24": -14.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -438314,7 +438743,20 @@
    "cons_return_2yr": 30.4,
    "path": "staging/retrospective/INTC/2008-08-22",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -44.4,
+    "tr_1y": -17.2,
+    "tr_2y": -14.5,
+    "tr_3y": -9.4,
+    "excess_6m": -5.2,
+    "excess_1y": 1.5,
+    "excess_2y": -1.0,
+    "excess_3y": -1.8,
+    "avg_m12_m24": -12.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -438333,7 +438775,20 @@
    "cons_return_2yr": 33.9,
    "path": "staging/retrospective/INTC/2008-08-29",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -43.1,
+    "tr_1y": -9.0,
+    "tr_2y": -14.5,
+    "tr_3y": -2.9,
+    "excess_6m": -1.6,
+    "excess_1y": 8.8,
+    "excess_2y": -1.1,
+    "excess_3y": -2.6,
+    "avg_m12_m24": -9.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -438352,7 +438807,20 @@
    "cons_return_2yr": 48.6,
    "path": "staging/retrospective/INTC/2008-09-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -38.9,
+    "tr_1y": -2.0,
+    "tr_2y": -4.9,
+    "tr_3y": 4.5,
+    "excess_6m": 4.7,
+    "excess_1y": 14.0,
+    "excess_2y": 2.3,
+    "excess_3y": 4.2,
+    "avg_m12_m24": -0.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438371,7 +438839,20 @@
    "cons_return_2yr": 51.9,
    "path": "staging/retrospective/INTC/2008-09-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -26.6,
+    "tr_1y": -0.4,
+    "tr_2y": -5.0,
+    "tr_3y": 10.0,
+    "excess_6m": 12.4,
+    "excess_1y": 14.5,
+    "excess_2y": 2.9,
+    "excess_3y": 11.9,
+    "avg_m12_m24": 2.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438390,7 +438871,20 @@
    "cons_return_2yr": 59.2,
    "path": "staging/retrospective/INTC/2008-09-19",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.8,
+    "tr_1y": 4.6,
+    "tr_2y": 3.9,
+    "tr_3y": 23.9,
+    "excess_6m": 16.1,
+    "excess_1y": 16.8,
+    "excess_2y": 9.7,
+    "excess_3y": 21.4,
+    "avg_m12_m24": 6.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438409,7 +438903,20 @@
    "cons_return_2yr": 59.5,
    "path": "staging/retrospective/INTC/2008-09-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -16.1,
+    "tr_1y": 3.8,
+    "tr_2y": 7.3,
+    "tr_3y": 25.7,
+    "excess_6m": 14.0,
+    "excess_1y": 15.5,
+    "excess_2y": 8.5,
+    "excess_3y": 23.8,
+    "avg_m12_m24": 7.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438428,7 +438935,20 @@
    "cons_return_2yr": 76.9,
    "path": "staging/retrospective/INTC/2008-10-03",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.2,
+    "tr_1y": 12.8,
+    "tr_2y": 18.4,
+    "tr_3y": 30.1,
+    "excess_6m": 16.2,
+    "excess_1y": 17.8,
+    "excess_2y": 10.4,
+    "excess_3y": 24.2,
+    "avg_m12_m24": 18.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438447,7 +438967,20 @@
    "cons_return_2yr": 101.6,
    "path": "staging/retrospective/INTC/2008-10-10",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.0,
+    "tr_1y": 36.5,
+    "tr_2y": 36.2,
+    "tr_3y": 63.2,
+    "excess_6m": 8.6,
+    "excess_1y": 12.7,
+    "excess_2y": -0.5,
+    "excess_3y": 20.2,
+    "avg_m12_m24": 35.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438466,7 +438999,20 @@
    "cons_return_2yr": 85.6,
    "path": "staging/retrospective/INTC/2008-10-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.8,
+    "tr_1y": 30.6,
+    "tr_2y": 29.1,
+    "tr_3y": 60.0,
+    "excess_6m": 8.2,
+    "excess_1y": 12.0,
+    "excess_2y": -1.3,
+    "excess_3y": 21.8,
+    "avg_m12_m24": 29.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -438485,7 +439031,20 @@
    "cons_return_2yr": 106.4,
    "path": "staging/retrospective/INTC/2008-10-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.3,
+    "tr_1y": 42.4,
+    "tr_2y": 47.2,
+    "tr_3y": 85.5,
+    "excess_6m": 10.3,
+    "excess_1y": 15.6,
+    "excess_2y": 6.0,
+    "excess_3y": 33.4,
+    "avg_m12_m24": 43.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438504,7 +439063,20 @@
    "cons_return_2yr": 83.9,
    "path": "staging/retrospective/INTC/2008-10-31",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.2,
+    "tr_1y": 22.7,
+    "tr_2y": 32.4,
+    "tr_3y": 67.7,
+    "excess_6m": 8.6,
+    "excess_1y": 13.4,
+    "excess_2y": 5.4,
+    "excess_3y": 27.7,
+    "avg_m12_m24": 28.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438523,7 +439095,20 @@
    "cons_return_2yr": 101.5,
    "path": "staging/retrospective/INTC/2008-11-07",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.7,
+    "tr_1y": 33.2,
+    "tr_2y": 53.3,
+    "tr_3y": 79.5,
+    "excess_6m": 11.5,
+    "excess_1y": 16.6,
+    "excess_2y": 17.8,
+    "excess_3y": 37.5,
+    "avg_m12_m24": 40.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438542,7 +439127,20 @@
    "cons_return_2yr": 121.3,
    "path": "staging/retrospective/INTC/2008-11-14",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.8,
+    "tr_1y": 53.0,
+    "tr_2y": 70.6,
+    "tr_3y": 99.7,
+    "excess_6m": 14.0,
+    "excess_1y": 23.8,
+    "excess_2y": 26.6,
+    "excess_3y": 46.8,
+    "avg_m12_m24": 54.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438561,7 +439159,20 @@
    "cons_return_2yr": 124.8,
    "path": "staging/retrospective/INTC/2008-11-21",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.9,
+    "tr_1y": 51.0,
+    "tr_2y": 70.3,
+    "tr_3y": 94.8,
+    "excess_6m": 4.1,
+    "excess_1y": 10.5,
+    "excess_2y": 13.4,
+    "excess_3y": 35.6,
+    "avg_m12_m24": 57.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438580,7 +439191,20 @@
    "cons_return_2yr": 113.6,
    "path": "staging/retrospective/INTC/2008-11-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.9,
+    "tr_1y": 42.5,
+    "tr_2y": 63.3,
+    "tr_3y": 84.3,
+    "excess_6m": 13.6,
+    "excess_1y": 18.4,
+    "excess_2y": 26.4,
+    "excess_3y": 43.7,
+    "avg_m12_m24": 49.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438599,7 +439223,20 @@
    "cons_return_2yr": 121.8,
    "path": "staging/retrospective/INTC/2008-12-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.9,
+    "tr_1y": 58.2,
+    "tr_2y": 72.2,
+    "tr_3y": 103.0,
+    "excess_6m": 12.9,
+    "excess_1y": 29.3,
+    "excess_2y": 27.3,
+    "excess_3y": 51.6,
+    "avg_m12_m24": 55.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438618,7 +439255,20 @@
    "cons_return_2yr": 99.8,
    "path": "staging/retrospective/INTC/2008-12-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.5,
+    "tr_1y": 38.7,
+    "tr_2y": 56.6,
+    "tr_3y": 76.1,
+    "excess_6m": 4.2,
+    "excess_1y": 11.3,
+    "excess_2y": 11.7,
+    "excess_3y": 28.7,
+    "avg_m12_m24": 40.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438637,7 +439287,20 @@
    "cons_return_2yr": 104.1,
    "path": "staging/retrospective/INTC/2008-12-19",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.8,
+    "tr_1y": 39.8,
+    "tr_2y": 56.9,
+    "tr_3y": 73.6,
+    "excess_6m": 7.2,
+    "excess_1y": 12.4,
+    "excess_2y": 10.9,
+    "excess_3y": 29.3,
+    "avg_m12_m24": 43.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438656,7 +439319,20 @@
    "cons_return_2yr": 107.9,
    "path": "staging/retrospective/INTC/2008-12-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.9,
+    "tr_1y": 47.3,
+    "tr_2y": 55.4,
+    "tr_3y": 86.0,
+    "excess_6m": 10.2,
+    "excess_1y": 15.8,
+    "excess_2y": 6.2,
+    "excess_3y": 32.9,
+    "avg_m12_m24": 46.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438675,7 +439351,20 @@
    "cons_return_2yr": 93.9,
    "path": "staging/retrospective/INTC/2009-01-02",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.8,
+    "tr_1y": 37.9,
+    "tr_2y": 46.2,
+    "tr_3y": 72.5,
+    "excess_6m": 14.1,
+    "excess_1y": 15.7,
+    "excess_2y": 6.1,
+    "excess_3y": 30.0,
+    "avg_m12_m24": 36.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438694,7 +439383,20 @@
    "cons_return_2yr": 108.3,
    "path": "staging/retrospective/INTC/2009-01-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.2,
+    "tr_1y": 51.2,
+    "tr_2y": 54.4,
+    "tr_3y": 94.0,
+    "excess_6m": 15.0,
+    "excess_1y": 20.1,
+    "excess_2y": 6.7,
+    "excess_3y": 42.4,
+    "avg_m12_m24": 46.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438713,7 +439415,20 @@
    "cons_return_2yr": 69.1,
    "path": "staging/retrospective/INTC/2009-01-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.7,
+    "tr_1y": 55.5,
+    "tr_2y": 62.1,
+    "tr_3y": 97.3,
+    "excess_6m": 25.9,
+    "excess_1y": 19.3,
+    "excess_2y": 4.9,
+    "excess_3y": 37.6,
+    "avg_m12_m24": 51.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438732,7 +439447,20 @@
    "cons_return_2yr": 77.1,
    "path": "staging/retrospective/INTC/2009-01-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 50.6,
+    "tr_1y": 56.0,
+    "tr_2y": 67.8,
+    "tr_3y": 118.6,
+    "excess_6m": 31.8,
+    "excess_1y": 22.0,
+    "excess_2y": 8.0,
+    "excess_3y": 51.8,
+    "avg_m12_m24": 58.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438751,7 +439479,20 @@
    "cons_return_2yr": 80.1,
    "path": "staging/retrospective/INTC/2009-01-30",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 52.0,
+    "tr_1y": 54.7,
+    "tr_2y": 75.6,
+    "tr_3y": 122.6,
+    "excess_6m": 31.6,
+    "excess_1y": 22.4,
+    "excess_2y": 16.0,
+    "excess_3y": 55.5,
+    "avg_m12_m24": 61.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438770,7 +439511,20 @@
    "cons_return_2yr": 57.7,
    "path": "staging/retrospective/INTC/2009-02-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.9,
+    "tr_1y": 36.1,
+    "tr_2y": 55.6,
+    "tr_3y": 95.3,
+    "excess_6m": 12.8,
+    "excess_1y": 11.0,
+    "excess_2y": -0.3,
+    "excess_3y": 32.6,
+    "avg_m12_m24": 41.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438789,7 +439543,20 @@
    "cons_return_2yr": 67.4,
    "path": "staging/retrospective/INTC/2009-02-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.3,
+    "tr_1y": 51.4,
+    "tr_2y": 65.7,
+    "tr_3y": 107.1,
+    "excess_6m": 15.2,
+    "excess_1y": 18.2,
+    "excess_2y": -0.6,
+    "excess_3y": 35.1,
+    "avg_m12_m24": 50.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438808,7 +439575,20 @@
    "cons_return_2yr": 81.8,
    "path": "staging/retrospective/INTC/2009-02-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 48.6,
+    "tr_1y": 67.4,
+    "tr_2y": 82.9,
+    "tr_3y": 130.2,
+    "excess_6m": 16.8,
+    "excess_1y": 21.1,
+    "excess_2y": 3.4,
+    "excess_3y": 44.9,
+    "avg_m12_m24": 63.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438827,7 +439607,20 @@
    "cons_return_2yr": 82.4,
    "path": "staging/retrospective/INTC/2009-02-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 55.0,
+    "tr_1y": 65.7,
+    "tr_2y": 81.3,
+    "tr_3y": 127.1,
+    "excess_6m": 13.7,
+    "excess_1y": 12.9,
+    "excess_2y": -3.7,
+    "excess_3y": 32.1,
+    "avg_m12_m24": 64.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438846,7 +439639,20 @@
    "cons_return_2yr": 87.2,
    "path": "staging/retrospective/INTC/2009-03-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 60.5,
+    "tr_1y": 72.2,
+    "tr_2y": 83.7,
+    "tr_3y": 130.9,
+    "excess_6m": 10.9,
+    "excess_1y": 3.3,
+    "excess_2y": -15.0,
+    "excess_3y": 25.2,
+    "avg_m12_m24": 68.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438865,7 +439671,20 @@
    "cons_return_2yr": 58.1,
    "path": "staging/retrospective/INTC/2009-03-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.6,
+    "tr_1y": 48.6,
+    "tr_2y": 50.4,
+    "tr_3y": 100.9,
+    "excess_6m": -4.5,
+    "excess_1y": -6.0,
+    "excess_2y": -27.4,
+    "excess_3y": 7.6,
+    "avg_m12_m24": 42.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438884,7 +439703,20 @@
    "cons_return_2yr": 58.6,
    "path": "staging/retrospective/INTC/2009-03-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.4,
+    "tr_1y": 54.0,
+    "tr_2y": 44.5,
+    "tr_3y": 103.4,
+    "excess_6m": -5.0,
+    "excess_1y": 0.1,
+    "excess_2y": -27.9,
+    "excess_3y": 11.1,
+    "avg_m12_m24": 42.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438903,7 +439735,20 @@
    "cons_return_2yr": 50.7,
    "path": "staging/retrospective/INTC/2009-03-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.4,
+    "tr_1y": 48.0,
+    "tr_2y": 40.1,
+    "tr_3y": 96.1,
+    "excess_6m": -1.8,
+    "excess_1y": 2.6,
+    "excess_2y": -26.2,
+    "excess_3y": 14.4,
+    "avg_m12_m24": 35.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438922,7 +439767,20 @@
    "cons_return_2yr": 45.7,
    "path": "staging/retrospective/INTC/2009-04-03",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.7,
+    "tr_1y": 44.0,
+    "tr_2y": 31.4,
+    "tr_3y": 89.1,
+    "excess_6m": -2.2,
+    "excess_1y": 1.7,
+    "excess_2y": -31.9,
+    "excess_3y": 13.0,
+    "avg_m12_m24": 30.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -438941,7 +439799,20 @@
    "cons_return_2yr": 45.4,
    "path": "staging/retrospective/INTC/2009-04-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.0,
+    "tr_1y": 44.7,
+    "tr_2y": 33.0,
+    "tr_3y": 86.5,
+    "excess_6m": 1.8,
+    "excess_1y": 3.0,
+    "excess_2y": -27.0,
+    "excess_3y": 17.2,
+    "avg_m12_m24": 30.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -438960,7 +439831,20 @@
    "cons_return_2yr": 46.2,
    "path": "staging/retrospective/INTC/2009-04-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.8,
+    "tr_1y": 54.2,
+    "tr_2y": 32.1,
+    "tr_3y": 91.7,
+    "excess_6m": 1.7,
+    "excess_1y": 13.8,
+    "excess_2y": -25.7,
+    "excess_3y": 25.0,
+    "avg_m12_m24": 30.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -438979,7 +439863,20 @@
    "cons_return_2yr": 48.7,
    "path": "staging/retrospective/INTC/2009-04-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.4,
+    "tr_1y": 57.6,
+    "tr_2y": 45.3,
+    "tr_3y": 87.9,
+    "excess_6m": 2.5,
+    "excess_1y": 14.6,
+    "excess_2y": -14.2,
+    "excess_3y": 21.3,
+    "avg_m12_m24": 32.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -438998,7 +439895,20 @@
    "cons_return_2yr": 47.0,
    "path": "staging/retrospective/INTC/2009-05-01",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.6,
+    "tr_1y": 48.1,
+    "tr_2y": 54.2,
+    "tr_3y": 96.0,
+    "excess_6m": 3.6,
+    "excess_1y": 10.6,
+    "excess_2y": -6.0,
+    "excess_3y": 27.9,
+    "avg_m12_m24": 30.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439017,7 +439927,20 @@
    "cons_return_2yr": 52.0,
    "path": "staging/retrospective/INTC/2009-05-08",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.6,
+    "tr_1y": 43.3,
+    "tr_2y": 60.4,
+    "tr_3y": 92.8,
+    "excess_6m": 9.3,
+    "excess_1y": 21.4,
+    "excess_2y": 11.3,
+    "excess_3y": 38.4,
+    "avg_m12_m24": 35.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439036,7 +439959,20 @@
    "cons_return_2yr": 53.0,
    "path": "staging/retrospective/INTC/2009-05-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.3,
+    "tr_1y": 48.0,
+    "tr_2y": 62.5,
+    "tr_3y": 90.9,
+    "excess_6m": 7.6,
+    "excess_1y": 17.3,
+    "excess_2y": 6.4,
+    "excess_3y": 32.6,
+    "avg_m12_m24": 36.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439055,7 +439991,20 @@
    "cons_return_2yr": 54.4,
    "path": "staging/retrospective/INTC/2009-05-22",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.7,
+    "tr_1y": 42.9,
+    "tr_2y": 62.8,
+    "tr_3y": 87.0,
+    "excess_6m": 5.6,
+    "excess_1y": 18.0,
+    "excess_2y": 7.7,
+    "excess_3y": 30.6,
+    "avg_m12_m24": 37.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439074,7 +440023,20 @@
    "cons_return_2yr": 47.8,
    "path": "staging/retrospective/INTC/2009-05-29",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.3,
+    "tr_1y": 40.1,
+    "tr_2y": 49.4,
+    "tr_3y": 79.4,
+    "excess_6m": 3.8,
+    "excess_1y": 19.6,
+    "excess_2y": 0.3,
+    "excess_3y": 27.3,
+    "avg_m12_m24": 31.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439093,7 +440055,20 @@
    "cons_return_2yr": 45.9,
    "path": "staging/retrospective/INTC/2009-06-05",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.3,
+    "tr_1y": 35.3,
+    "tr_2y": 44.5,
+    "tr_3y": 73.0,
+    "excess_6m": 11.8,
+    "excess_1y": 20.1,
+    "excess_2y": 1.9,
+    "excess_3y": 29.0,
+    "avg_m12_m24": 30.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439112,7 +440087,20 @@
    "cons_return_2yr": 42.5,
    "path": "staging/retrospective/INTC/2009-06-12",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.7,
+    "tr_1y": 30.2,
+    "tr_2y": 38.9,
+    "tr_3y": 75.6,
+    "excess_6m": 5.8,
+    "excess_1y": 12.6,
+    "excess_2y": 0.0,
+    "excess_3y": 28.3,
+    "avg_m12_m24": 27.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439131,7 +440119,20 @@
    "cons_return_2yr": 45.1,
    "path": "staging/retrospective/INTC/2009-06-19",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.4,
+    "tr_1y": 37.4,
+    "tr_2y": 40.3,
+    "tr_3y": 85.0,
+    "excess_6m": 3.4,
+    "excess_1y": 13.7,
+    "excess_2y": -2.7,
+    "excess_3y": 29.7,
+    "avg_m12_m24": 29.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439150,7 +440151,20 @@
    "cons_return_2yr": 37.0,
    "path": "staging/retrospective/INTC/2009-06-26",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.5,
+    "tr_1y": 26.6,
+    "tr_2y": 38.0,
+    "tr_3y": 72.6,
+    "excess_6m": 2.8,
+    "excess_1y": 6.9,
+    "excess_2y": -5.1,
+    "excess_3y": 21.1,
+    "avg_m12_m24": 27.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439169,7 +440183,20 @@
    "cons_return_2yr": 33.5,
    "path": "staging/retrospective/INTC/2009-07-02",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.7,
+    "tr_1y": 18.4,
+    "tr_2y": 42.4,
+    "tr_3y": 72.2,
+    "excess_6m": -1.6,
+    "excess_1y": 2.3,
+    "excess_2y": -11.8,
+    "excess_3y": 12.1,
+    "avg_m12_m24": 24.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439188,7 +440215,20 @@
    "cons_return_2yr": 39.1,
    "path": "staging/retrospective/INTC/2009-07-10",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.6,
+    "tr_1y": 29.9,
+    "tr_2y": 51.9,
+    "tr_3y": 72.5,
+    "excess_6m": 0.1,
+    "excess_1y": 4.8,
+    "excess_2y": -6.1,
+    "excess_3y": 11.8,
+    "avg_m12_m24": 30.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439207,7 +440247,20 @@
    "cons_return_2yr": 20.6,
    "path": "staging/retrospective/INTC/2009-07-16",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.9,
+    "tr_1y": 16.8,
+    "tr_2y": 27.8,
+    "tr_3y": 47.3,
+    "excess_6m": -9.3,
+    "excess_1y": 0.0,
+    "excess_2y": -18.5,
+    "excess_3y": -6.0,
+    "avg_m12_m24": 13.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -439226,7 +440279,20 @@
    "cons_return_2yr": 15.3,
    "path": "staging/retrospective/INTC/2009-07-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.3,
+    "tr_1y": 15.1,
+    "tr_2y": 26.1,
+    "tr_3y": 40.1,
+    "excess_6m": -8.2,
+    "excess_1y": 0.4,
+    "excess_2y": -15.8,
+    "excess_3y": -3.9,
+    "avg_m12_m24": 8.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -439245,7 +440311,20 @@
    "cons_return_2yr": 15.9,
    "path": "staging/retrospective/INTC/2009-07-31",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.2,
+    "tr_1y": 10.1,
+    "tr_2y": 22.6,
+    "tr_3y": 44.8,
+    "excess_6m": -7.6,
+    "excess_1y": -3.6,
+    "excess_2y": -12.9,
+    "excess_3y": -2.9,
+    "avg_m12_m24": 8.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439264,7 +440343,20 @@
    "cons_return_2yr": 20.6,
    "path": "staging/retrospective/INTC/2009-08-07",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.9,
+    "tr_1y": 14.9,
+    "tr_2y": 19.6,
+    "tr_3y": 55.1,
+    "excess_6m": 0.4,
+    "excess_1y": 1.8,
+    "excess_2y": -3.5,
+    "excess_3y": 9.3,
+    "avg_m12_m24": 13.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "INTC",
@@ -439283,7 +440375,20 @@
    "cons_return_2yr": 18.9,
    "path": "staging/retrospective/INTC/2009-08-14",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.4,
+    "tr_1y": 5.3,
+    "tr_2y": 17.2,
+    "tr_3y": 52.8,
+    "excess_6m": 2.1,
+    "excess_1y": -4.3,
+    "excess_2y": -4.5,
+    "excess_3y": 5.9,
+    "avg_m12_m24": 11.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439302,7 +440407,20 @@
    "cons_return_2yr": 18.1,
    "path": "staging/retrospective/INTC/2009-08-21",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.8,
+    "tr_1y": 3.4,
+    "tr_2y": 8.7,
+    "tr_3y": 49.9,
+    "excess_6m": 2.8,
+    "excess_1y": -3.1,
+    "excess_2y": -5.1,
+    "excess_3y": 5.2,
+    "avg_m12_m24": 11.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439321,7 +440439,20 @@
    "cons_return_2yr": 10.2,
    "path": "staging/retrospective/INTC/2009-08-28",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.9,
+    "tr_1y": -6.3,
+    "tr_2y": 4.3,
+    "tr_3y": 34.3,
+    "excess_6m": -5.3,
+    "excess_1y": -11.7,
+    "excess_2y": -14.2,
+    "excess_3y": -9.5,
+    "avg_m12_m24": 3.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439340,7 +440471,20 @@
    "cons_return_2yr": 13.6,
    "path": "staging/retrospective/INTC/2009-09-04",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.0,
+    "tr_1y": -3.0,
+    "tr_2y": 6.8,
+    "tr_3y": 35.5,
+    "excess_6m": -5.4,
+    "excess_1y": -13.8,
+    "excess_2y": -13.1,
+    "excess_3y": -9.7,
+    "avg_m12_m24": 7.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439359,7 +440503,20 @@
    "cons_return_2yr": 14.4,
    "path": "staging/retrospective/INTC/2009-09-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.4,
+    "tr_1y": -4.7,
+    "tr_2y": 7.9,
+    "tr_3y": 30.9,
+    "excess_6m": -0.8,
+    "excess_1y": -13.2,
+    "excess_2y": -7.1,
+    "excess_3y": -13.4,
+    "avg_m12_m24": 8.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439378,7 +440535,20 @@
    "cons_return_2yr": 14.1,
    "path": "staging/retrospective/INTC/2009-09-18",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.0,
+    "tr_1y": -0.7,
+    "tr_2y": 19.2,
+    "tr_3y": 30.7,
+    "excess_6m": 4.8,
+    "excess_1y": -8.2,
+    "excess_2y": 1.0,
+    "excess_3y": -13.0,
+    "avg_m12_m24": 8.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439397,7 +440567,20 @@
    "cons_return_2yr": 15.2,
    "path": "staging/retrospective/INTC/2009-09-25",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.9,
+    "tr_1y": 3.4,
+    "tr_2y": 21.3,
+    "tr_3y": 27.7,
+    "excess_6m": 4.2,
+    "excess_1y": -8.6,
+    "excess_2y": 8.2,
+    "excess_3y": -17.4,
+    "avg_m12_m24": 9.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439416,7 +440599,20 @@
    "cons_return_2yr": 17.6,
    "path": "staging/retrospective/INTC/2009-10-02",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.6,
+    "tr_1y": 5.1,
+    "tr_2y": 19.6,
+    "tr_3y": 32.0,
+    "excess_6m": 3.6,
+    "excess_1y": -8.9,
+    "excess_2y": 4.6,
+    "excess_3y": -16.3,
+    "avg_m12_m24": 12.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439435,7 +440631,20 @@
    "cons_return_2yr": 10.6,
    "path": "staging/retrospective/INTC/2009-10-09",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.3,
+    "tr_1y": -0.2,
+    "tr_2y": 17.2,
+    "tr_3y": 19.5,
+    "excess_6m": 0.8,
+    "excess_1y": -10.9,
+    "excess_2y": 4.9,
+    "excess_3y": -22.0,
+    "avg_m12_m24": 5.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439454,7 +440663,20 @@
    "cons_return_2yr": 60.1,
    "path": "staging/retrospective/INTC/2009-10-15",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.6,
+    "tr_1y": -3.6,
+    "tr_2y": 20.2,
+    "tr_3y": 15.8,
+    "excess_6m": 7.1,
+    "excess_1y": -12.9,
+    "excess_2y": 4.2,
+    "excess_3y": -22.4,
+    "avg_m12_m24": 3.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439473,7 +440695,20 @@
    "cons_return_2yr": 67.3,
    "path": "staging/retrospective/INTC/2009-10-23",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.0,
+    "tr_1y": 3.4,
+    "tr_2y": 28.3,
+    "tr_3y": 20.3,
+    "excess_6m": 9.3,
+    "excess_1y": -8.1,
+    "excess_2y": 9.3,
+    "excess_3y": -17.5,
+    "avg_m12_m24": 8.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439492,7 +440727,20 @@
    "cons_return_2yr": 73.2,
    "path": "staging/retrospective/INTC/2009-10-30",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.1,
+    "tr_1y": 8.1,
+    "tr_2y": 37.7,
+    "tr_3y": 26.4,
+    "excess_6m": 5.3,
+    "excess_1y": -8.4,
+    "excess_2y": 9.1,
+    "excess_3y": -17.4,
+    "avg_m12_m24": 12.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439511,7 +440759,20 @@
    "cons_return_2yr": 74.8,
    "path": "staging/retrospective/INTC/2009-11-06",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.3,
+    "tr_1y": 15.5,
+    "tr_2y": 32.9,
+    "tr_3y": 26.9,
+    "excess_6m": 8.9,
+    "excess_1y": -1.1,
+    "excess_2y": 11.4,
+    "excess_3y": -13.6,
+    "avg_m12_m24": 14.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439530,7 +440791,20 @@
    "cons_return_2yr": 67.0,
    "path": "staging/retrospective/INTC/2009-11-13",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.1,
+    "tr_1y": 11.8,
+    "tr_2y": 32.5,
+    "tr_3y": 13.8,
+    "excess_6m": 8.3,
+    "excess_1y": 0.2,
+    "excess_2y": 12.7,
+    "excess_3y": -18.7,
+    "avg_m12_m24": 9.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439549,7 +440823,20 @@
    "cons_return_2yr": 72.8,
    "path": "staging/retrospective/INTC/2009-11-20",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.7,
+    "tr_1y": 13.2,
+    "tr_2y": 33.6,
+    "tr_3y": 13.3,
+    "excess_6m": 10.4,
+    "excess_1y": 1.2,
+    "excess_2y": 17.9,
+    "excess_3y": -20.8,
+    "avg_m12_m24": 13.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439568,7 +440855,20 @@
    "cons_return_2yr": 73.9,
    "path": "staging/retrospective/INTC/2009-11-27",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.5,
+    "tr_1y": 15.0,
+    "tr_2y": 26.3,
+    "tr_3y": 16.2,
+    "excess_6m": 13.5,
+    "excess_1y": 4.5,
+    "excess_2y": 15.9,
+    "excess_3y": -18.7,
+    "avg_m12_m24": 14.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439587,7 +440887,20 @@
    "cons_return_2yr": 62.5,
    "path": "staging/retrospective/INTC/2009-12-04",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.9,
+    "tr_1y": 9.1,
+    "tr_2y": 27.3,
+    "tr_3y": 8.8,
+    "excess_6m": 6.7,
+    "excess_1y": -3.6,
+    "excess_2y": 10.7,
+    "excess_3y": -25.2,
+    "avg_m12_m24": 6.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439606,7 +440919,20 @@
    "cons_return_2yr": 67.0,
    "path": "staging/retrospective/INTC/2009-12-11",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.3,
+    "tr_1y": 13.3,
+    "tr_2y": 32.8,
+    "tr_3y": 15.2,
+    "excess_6m": 5.6,
+    "excess_1y": -0.7,
+    "excess_2y": 15.1,
+    "excess_3y": -20.6,
+    "avg_m12_m24": 10.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439625,7 +440951,20 @@
    "cons_return_2yr": 69.3,
    "path": "staging/retrospective/INTC/2009-12-18",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.6,
+    "tr_1y": 12.5,
+    "tr_2y": 25.5,
+    "tr_3y": 18.4,
+    "excess_6m": 8.3,
+    "excess_1y": -2.3,
+    "excess_2y": 10.8,
+    "excess_3y": -19.8,
+    "avg_m12_m24": 11.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439644,7 +440983,20 @@
    "cons_return_2yr": 63.5,
    "path": "staging/retrospective/INTC/2009-12-24",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.5,
+    "tr_1y": 5.6,
+    "tr_2y": 27.0,
+    "tr_3y": 12.8,
+    "excess_6m": 5.1,
+    "excess_1y": -8.1,
+    "excess_2y": 10.3,
+    "excess_3y": -20.9,
+    "avg_m12_m24": 8.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "INTC",
@@ -439663,7 +441015,20 @@
    "cons_return_2yr": 62.9,
    "path": "staging/retrospective/INTC/2009-12-31",
    "generated": "2026-12-02",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.1,
+    "tr_1y": 6.1,
+    "tr_2y": 25.8,
+    "tr_3y": 10.4,
+    "excess_6m": 3.4,
+    "excess_1y": -8.7,
+    "excess_2y": 8.8,
+    "excess_3y": -22.4,
+    "avg_m12_m24": 8.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "JPM",
