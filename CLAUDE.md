@@ -1736,7 +1736,7 @@ touching either directory.
   of 8; FY2003 a gap only with FY2000's $2.95 kept moves 30 classes (the largest call), no other tested encoding any; any AMD profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input; the INTC, IBM
   and ADBE batches are separate (retro/README.md, "AMD").
-  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2009-12-31 so far),
+  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the CRM machinery (`build_adbe.py`,
   `adbe_engine.py.tmpl`, `retro/generators/adbe/`) with Adobe's fiscal calendar (the year ends on the Friday closest to November 30, each
   end from the 10-Ks' headers in `fiscal_calendar.fy_ends`); prices as traded (Yahoo books no split after 2005-05-24), the 2000 and 2005
@@ -1754,6 +1754,18 @@ touching either directory.
   CS4, CS5, Creative Cloud, Document Cloud, Adobe Firefly and others) join the anachronism list; CHEAP and BUY on 102 dates, RICH and
   AVOID on the 3 of FY2010 (FY09's $0.73 at 50x); robustness 8 of 8 on 93; the signals at BEAR move 42 classes, no other tested call
   any; any ADBE profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never
-  inputs (retro/README.md, "ADBE").
+  inputs (retro/README.md, "ADBE"). From 2010 (a full-data batch, `gen_adbe_1013.py` appending to the 2008-2009 sheet,
+  every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused; the FY2009-FY2012 10-Ks are four more
+  vintages (no restatement; the years before each 10-K's five-year data carried), GAAP every year (FY09 $0.73, FY10 $1.47, FY11 $1.65,
+  FY12 $1.66, FY13 $0.56 from the Q4 FY13 release; no year near the one-off tests, the Creative Cloud transition an operating result);
+  the fiscal-year GAAP EPS targets' midpoints (FY2012 $1.70-1.83 to $1.69-1.76, FY2014 "approximately $0.27", a point), none for FY2010,
+  FY2011 or FY2013 (the rollover rule); the Q4 FY12 to Q3 FY13 releases file no target, the targets being posted on Adobe's website
+  with the prepared remarks (`outlook_elsewhere`, no field: BASE the latest quarter's revenue growth, FY12's $1.66 standing; the batch's
+  deciding call), the other releases' next-quarter dollar ranges BASE as before; FY2011's "approximately 27.5 percent" GAAP operating
+  margin a guided step; the fiscal calendar gains FY2009-FY2013's year ends, each dated from the Q4 release that first prints it (a
+  firewall finding, corrected before any outcome); CLOUD (live 2012-10-30) out of scope, the 10-Ks' own SaaS and cloud-delivery words
+  quoted (`cloud_quote`, text only), DURABLE; Digital Publishing Suite, Creative Suite 5.5, CS5.5, Creative Suite 6, Acrobat XI and
+  Photoshop CC join the anachronism list; CHEAP 127, FAIR 22, RICH 60 of 209 dates; the signals at BEAR move 69 classes, a five-year
+  window 40; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "ADBE 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

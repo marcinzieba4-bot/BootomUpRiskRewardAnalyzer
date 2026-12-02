@@ -45485,6 +45485,137 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ADBE/FINDINGS.md`: hypotheses, never inputs.
 
+### ADBE 2010-2013
+
+The owner asked for 2010-2013 ("same rules as before"); the code is branch `claude/happy-thompson-r1il85` at 7dbf8c43 (ADBE 2008-2009
+merged and re-checked), built on `claude/adbe-retro-2010-2013` in a new session without opening the 2008-2009 outcomes, SERIES.md or
+FINDINGS.md. A full-data batch: on 2026-12-02 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name
+("BottomUpRetro research-bot"), and EDGAR full-text search (`efts.sec.gov`) answered too. The fact sheet only gains facts:
+`gen_adbe_1013.py` appends to the 2008-2009 sheet that `gen_adbe.py` regenerates byte for byte, and asserts every earlier source, vintage,
+print, guide, split, one-off test and the rule-T block unchanged. 209 weekly dates, 2010-01-08 to 2013-12-31, none refused (2013's first
+ISO week is 2012-12-31's, as in the other series).
+
+```bash
+python3 retro/tools/edgar.py fetch 796343 DIR --from 2006-09-01 --to 2013-12-31 --forms 8-K 10-K 10-Q 10-K/A 8-K/A
+python3 -I retro/generators/adbe/gen_adbe.py DIR                # the 2008-2009 sheet (byte for byte)
+python3 -I retro/generators/adbe/gen_adbe_1013.py DIR           # appends 2010-2013; --check compares with the committed sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_adbe_1013.json  # 499/499
+python3 retro/build_adbe.py --weekly 2010-01-04 2010-12-31      # 52 dates
+python3 retro/build_adbe.py --weekly 2011-01-03 2011-12-31      # 52
+python3 retro/build_adbe.py --weekly 2012-01-02 2012-12-31      # 53
+python3 retro/build_adbe.py --weekly 2013-01-07 2013-12-31      # 52
+python3 retro/generators/adbe/controls_adbe.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 --built
+python3 retro/generators/adbe/sens_adbe_1013.py SCRATCH
+```
+
+Read, by the session's model directly: the FY2009-FY2012 10-Ks (Item 6 five-year data, statements of income, balance sheets' deferred
+revenue, cash flows, the equity statements' treasury rows, segment tables, the Item 1, competition, listing, dividend and cloud
+sentences); the sixteen earnings releases Q1 FY10 to Q4 FY13 (statements of income, balance sheets, targets paragraphs and the
+reconciliation tables); the 8-K of 2011-11-08 (the fourth-quarter business update, the restructuring and its two press releases); and
+every other 8-K of January 2010 to December 2013 by its item text (the $1.5 billion notes, the 2012 credit agreement, the repurchase
+authorities, the Omniture financial statements 8-K/A, the officer, director, bylaw, annual-meeting and performance-share 8-Ks: the
+compensation plans name GAAP revenue targets as percentages of an unpublished operating plan, no figure). **Not read:** the 10-Qs (each
+release prints the quarter), the proxy statements, the prepared remarks, slides and targets posted on Adobe's website (not filed), the
+FY2013 10-K (2014-01-21, after the range). Sources `AD31`-`AD54`. Decided before any 2010-2013 model was built:
+
+- **The company and the listing** are unchanged: Adobe Systems Incorporated, NASDAQ: ADBE, on every date (each 10-K's listing sentence).
+  No split (Yahoo books none after 2005-05-24, so every close is the price as traded), no dividend ("We did not declare or pay any cash
+  dividends ..." in every 10-K), no distribution or name change.
+- **The fiscal calendar** gains the year ends of FY2009-FY2013 (2009-11-27, 2010-12-03 for the 53-week fiscal 2010, 2011-12-02,
+  2012-11-30, 2013-11-29), each from its 10-K's statement header (FY2013's from the Q4 FY13 release); the earlier ends are asserted
+  unchanged. The builder only maps days at or before AS_OF to fiscal years and caps them at the current year, so a year end not yet
+  published cannot change a model (the firewall moves every end published after the cutoff two weeks and sees no change; the 105 earlier
+  models rebuild byte-identical with the longer calendar).
+- **Release timing.** Every earnings 8-K was accepted after the close, so each print counts from the next trading day; three of those are
+  Fridays (Q4 FY11 2011-12-16, Q4 FY12 2012-12-14, Q4 FY13 2013-12-13), which date their own week (the SCHW and LYB rule). The 10-Ks:
+  FY2009 2010-01-22 and FY2010 2011-01-27 during the session; FY2011 (2012-01-27) and FY2012 (2013-01-23) after the close. The 8-K of
+  2011-11-08 counts from 2011-11-09.
+- **History: GAAP diluted EPS, each year from the latest filing that reports it,** ten fiscal years to the latest one: each 10-K's
+  five-year data, the years before carried from the previous vintage with their sources and publication dates (so 2000's figure from the
+  FY2004 10-K is still halved for the 2005 split by `on_basis`); diluted shares from the statements (FY2009-FY2010 vintages) or the selected
+  data, which print them from the FY2011 10-K (asserted equal to the statements and to the carried figures). No year is restated (each
+  pair of 10-Ks asserted equal). FY09 $0.73, FY10 $1.47, FY11 $1.65, FY12 $1.66; FY2013's $0.56 from the Q4 FY13 release extends the history
+  on the last 3 dates (its 10-K is after the range). Each Q4 release's year asserted equal to the 10-K that follows.
+  - **No year is distorted.** The one-off tests on the statements' restructuring and investment lines (and the releases' tax-audit
+    resolutions, FY2010's $39.6 million benefit, FY2013's $5.8 million charge) are at most a few percent of each year's income
+    (`one_off_tests`, asserted under half). FY2013's fall to $0.56 is the Creative Cloud transition (perpetual licenses becoming ratable
+    subscriptions) with restructuring of $26.5 million: an operating result, not a listed one-off.
+  - **GAAP, not the company's non-GAAP figures,** which still exclude stock-based compensation and amortization of purchased intangibles.
+- **Current-FY EPS: the fiscal-year GAAP EPS target's midpoint,** else the last full year's (the rollover rule): FY2010 and FY2011 none
+  (FY09's $0.73 stands on every 2010 date to the Q4 FY10 print, FY10's $1.47 through 2011; the Q2 FY11 release's FY2011 targets give
+  revenue growth and an operating margin, no EPS; the Q3 FY11 CFO's "earnings growth of 20 percent" is words on a condition); FY2012
+  $1.70-1.83 (Q4 FY11), $1.63-1.73 (Q1 FY12, Efficient Frontier in from its close; the Q4 FY11 range excluded the pending deal, as
+  published), $1.69-1.76 (Q2 FY12, standing through Q3 FY12, which restates no fiscal-year figure); FY2013 none in a filing, so FY12's $1.66
+  stands; FY2014 "approximately $0.27" (Q4 FY13), a point.
+- **The unfiled targets (the batch's deciding call).** The Q4 FY12 to Q3 FY13 releases file no target: "A copy of Adobe management's
+  prepared remarks, including financial targets and conference call slides, has been posted to Adobe's investor relations website", and
+  the Q4 FY12 release adds that the Q1 FY13 and FY2013 targets will be discussed on the call. Those targets were never filed (each later
+  release only states the range it beat or met), so they are unused (the V `outlook_elsewhere` and CRM unfiled-guidance reading): from
+  2012-12-14 to 2013-12-06 BASE is the latest quarter's revenue growth (+0.1%, then -3.6%, -10.1%, -7.9%) and current-FY EPS FY12's $1.66.
+  The builder records each such release as a guide with `outlook_elsewhere` and no field and says so in the model; the Q4 FY13 release files
+  targets again. Reading the targets would mean reading the website's documents of the day, outside the filings rule.
+- **Forward revenue growth: the next quarter's revenue target** against the year-ago quarter, from every filed release: +24.2% to +31.3%
+  (Q2 FY10), +36.2% to +43.4%, +25.4% to +32.1%, +16.5% to +22.3% (Q1 FY11), +2.9% to +8.2%, +1.0% to +6.0%, +6.7% to +11.6% (Q4 FY11, the
+  8-K of 2011-11-08 restating it in the same numbers), -0.3% to +4.6% (Q1 FY12), +6.5% to +11.4%, +6.1% to +11.0%, -6.7% to -2.4% (Q4 FY12,
+  "the effect of higher migration of customers to Creative Cloud"), -5.7% to -0.8% (Q1 FY14). The fiscal-year revenue growth targets
+  (FY2011 ~10%, FY2012 4-6% then 6-8% then 6-7%, FY2014 "essentially flat", 0%) set the segment bridge only (display, the ADBE rule).
+- **The guided margin step:** FY2010's 24.0% (the Q4 FY09 table) through 2010, and FY2011's "approximately 27.5 percent on a GAAP basis"
+  (Q2 FY11 release, also its reconciliation's 'Fiscal 2011' column) from FY10's 26.13%; none for FY2012-FY2014 (no GAAP margin target in
+  numbers; the 8-K of 2011-11-08's FY2012 margin words are non-GAAP).
+- **Signals and rule T** unchanged (the frozen 1997-2006 thresholds); each quarter against the year-ago quarter as its release prints it,
+  the year-ago revenue and EPS columns asserted equal to the year-ago release's. Omniture (from Q4 FY09) and the later acquisitions (Efficient Frontier and
+  Neolane among them, as the releases state) are in the figures as published; the subscription revenue line (from FY2012) is in total revenue as published.
+- **Durability: DURABLE.** No 10-K of FY2009-FY2012 uses the word cyclical (asserted). The "why" quotes each 10-K's Item 1 opening,
+  competition sentence and Creative Suite competitor sentence (Aviary from the FY2010 10-K, "lower-end offerings available on touch-enabled devices via
+  app stores" from the FY2011 10-K).
+- **Themes.** From CLOUD's live date (2012-10-30) two registry themes are live, neither scoped to Adobe: OFFSHORE (IT services) and CLOUD
+  ("public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing"). Adobe's 10-Ks use cloud for
+  their own delivery model ("We offer some of our products via a Software-as-a-Service (“SaaS”) model (also known as a hosted or
+  “cloud-based” model) ..."; "software delivery transitioning from prior PC delivery models to cloud-based services"), quoted in the
+  "why" (`cloud_quote`, `cloud_trend_quote`, text only), so the watch list stays empty (the CRM reading).
+- **Adds nothing:** the notes issuance (8-K of 2010-01-26), the 2012 credit agreement, the $1.6 billion (Q2 FY10 release) and $2.0 billion
+  (8-K of 2012-04-13) repurchase authorities (text only; repurchases reach BASE through the diluted shares), the restructurings, the
+  Q4 FY11 business update's revised quarter EPS (display only), the long-term targets of the Q4 FY13 release (a 20% revenue CAGR for
+  fiscal 2014-2016 and non-GAAP EPS for fiscal 2015 and 2016: words and non-GAAP, display only).
+- **Anachronism list:** Digital Publishing Suite (2011-01-27), Creative Suite 5.5 (2011-06-22), CS5.5 (2011-06-30), Creative Suite 6
+  (2012-03-30), Acrobat XI (2013-01-23) and Photoshop CC (2014-01-22) join `taxonomy_eras.json`, each from the earliest EDGAR full-text
+  hit under CIK 796343 (after-close filings from the next trading day); "CS6" is left out (a 2009 tender-offer document matches the
+  string). No model under archive/ or staging/ contains any of them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** 26 year warnings, all false: the releases' own "fiscal 2011" and "fiscal 2012" target
+  quotes on dates after those fiscal years began, the Q2 FY10 release's "through the end of fiscal 2012" repurchase authority, the Q4 FY12
+  release's "fiscal 2013" words and the Q4 FY13 release's FY2014-FY2016 targets.
+- **Generator:** 499/499 strings word for word; `--check` and the regeneration chain (`gen_adbe.py` then `gen_adbe_1013.py`) byte for byte.
+- **Regression:** the 105 dates of 2008-2009 rebuild byte-identical with the new builder and sheet.
+- **Controls** (`controls_adbe.py --built`): 47 controls (each print, Q4 year, vintage, revenue range, EPS range, margin and growth
+  target of the range), 47 change dates on or after their publication, 0 inert, 0 change an earlier date.
+- **Leak scan:** 0 hits in 125,192 (model, later token) pairs; positive control 209 of 209. `forward_refs.py`: 7 hits in 61 facts, all the
+  filings' own fiscal-year words (FY2012 targets in the Q4 FY11 release, FY2013 words in the Q4 FY12 release, FY2014-FY2016 targets in the
+  Q4 FY13 release) and one note describing the last. `selftext.py`: 0 misses in 776 tokens against 114 dated filings.
+- **Firewall:** 0 files changed and no planted text at all 13 cutoffs (the first built date, every vintage date, the prints of 2010-03-24, 2010-12-21, 2011-06-22, 2011-12-16, 2012-12-14 and 2013-12-13, the 8-K of 2011-11-08 and 2014-01-01: 105 to 314 dates each). The plants add to the 2008-2009 set a later copy of every unfiled-target guide with a planted dollar range for its quarter, the later vintage's cloud words, and every fiscal year end whose source is published after the cutoff moved two weeks earlier. Its first run found one change: at the 2012-01-27 cutoff the 2011-12-16 model's P/E percentile moved, because FY2011's year end had been sourced from the FY2011 10-K (2012-01-27) while the model, dated the day of the Q4 FY11 print, already used it. The year end was public from that release's statement header, so each new year end is now dated from the Q4 release that first prints it (FY2009 from the Q4 FY09 release); no model changed, and the second run is clean at every cutoff.
+
+Seen in the build (method behaviour, not tuned). CHEAP 127, FAIR 22, RICH 60 of 209 dates (2010: RICH 24, CHEAP 26, FAIR 2; 2011: CHEAP
+52; 2012: CHEAP 49, FAIR 4; 2013: RICH 36, FAIR 16); tiers BUY 111, ACCUMULATE 30, WATCHLIST 38, AVOID 30. 2010 to the Q2 FY10 print is
+RICH on FY09's $0.73 (the rollover rule; no FY2010 EPS target), then CHEAP once FY10's growth shows in the next-quarter ranges and on FY10's
+$1.47 and FY12's targets against a ten-year median of 25-34x; 2013 is RICH or FAIR as the unfiled-target weeks put BASE on the quarters'
+falling revenue (-10% to -4% EPS growth) and FY2014's $0.27 point sets the last three dates.
+
+How far each call moves the classes (`sens_adbe_1013.py`, no outcome consulted): no margin step 0 classes (14 tiers); no next-quarter
+range 2 (2010-09); the fiscal-year revenue growth target as BASE 0; no fiscal-year EPS target 0; the unfiled-target weeks at 0% BASE 2
+(2013); a five-year P/E window 40; every data signal at BEAR 69, at XBULL 36 (the largest calls, as in 2008-2009).
+
+Judgement calls that could carry hindsight:
+- the unfiled website targets of Q4 FY12 to Q3 FY13 left unused (the filings rule; 0% BASE instead moves only 2 classes, but the targets
+  themselves were not read, so their effect is unknown);
+- the signals (CRM's set, frozen in 2008-2009, read by a builder who knows the subscription transition: at BEAR 69 classes, at XBULL 36);
+- GAAP EPS through the Creative Cloud transition (FY2013's $0.56 and FY2014's $0.27 point are GAAP, not distorted by a listed one-off);
+- the Q3 FY11 "earnings growth of 20 percent" words and the 8-K's FY2012 non-GAAP margin words read as no field;
+- CLOUD read as out of scope for Adobe (the CRM reading), DURABLE kept;
+- the parts listed as not read.
+
+The hindsight results are in `staging/retrospective/ADBE/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
