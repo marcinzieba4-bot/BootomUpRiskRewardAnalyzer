@@ -1,0 +1,239 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "INTC",
+ "company": "Intel Corporation",
+ "as_of": "2008-01-04",
+ "price_date": "2008-01-04",
+ "price": 22.67,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Intel's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'We are the world’s largest semiconductor chip maker, based on revenue.' 'At the same time, demand for our products is highly variable and there have been downturns, often in connection with maturing product cycles as well as downturns in general economic market conditions.' 'The life cycle of our products is very short, sometimes less than a year.' 'Many of our competitors, including Advanced Micro Devices, Inc. (AMD), our primary microprocessor competitor, market software-compatible products that compete with our processors.' (FY2006 10-K); DURABLE: no Intel 10-K of FY2006-FY2006 calls its own business cyclical (the MU rule; the word appears in none); no theme in taxonomy_eras.json is live for a microprocessor maker on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and the downturn words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We are the world’s largest semiconductor chip maker, based on revenue.' 'At the same time, demand for our products is highly variable and there have been downturns, often in connection with maturing product cycles as well as downturns in general economic market conditions.' 'The life cycle of our products is very short, sometimes less than a year.' 'Many of our competitors, including Advanced Micro Devices, Inc. (AMD), our primary microprocessor competitor, market software-compatible products that compete with our processors.' (FY2006 10-K); DURABLE: no Intel 10-K of FY2006-FY2006 calls its own business cyclical (the MU rule; the word appears in none); no theme in taxonomy_eras.json is live for a microprocessor maker on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and the downturn words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 1.15x; +39% to EPP floor; model-vs-market gap +1.50; conservative 2yr +32%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.15,
+  "ratio_b_fmt": "1.15x",
+  "epp": 16.34,
+  "epp_gap_pct": 38.7,
+  "epp_adj": 0.0,
+  "proxy_composite": 3.15,
+  "sca": 0.123,
+  "adj_composite": 3.272,
+  "market_composite": 1.77,
+  "adj_gap": 1.5,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 32.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.01,
+    "pe": 18.8,
+    "price": 0.19,
+    "desc": "EPS -87.4%/yr (worst year FY97-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.11,
+    "pe": 27.3,
+    "price": 30.3,
+    "desc": "EPS +13.6%/yr (Q4 2007 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 1.11,
+    "pe": 38.1,
+    "price": 42.29,
+    "desc": "EPS +13.6%/yr (FY97-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.85,
+    "pe": 76.2,
+    "price": 293.37,
+    "desc": "EPS +111.5%/yr (best 2-yr run FY97-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 38.7,
+   "adj_gap": 1.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 32.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 38.7,
+   "adj_gap": 1.89,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 32.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.95,
+   "epp_gap_pct": 38.7,
+   "adj_gap": 1.04,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 32.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.08,
+   "epp_gap_pct": 38.7,
+   "adj_gap": 1.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 32.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.22,
+   "epp_gap_pct": 38.7,
+   "adj_gap": 1.47,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 32.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 38.7,
+   "adj_gap": 1.8,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 32.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 19.8,
+   "adj_gap": 1.5,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 32.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.15,
+   "epp_gap_pct": 38.7,
+   "adj_gap": 1.57,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 32.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "INTC (retrospective, 2008-01-04) ◐ WATCHLIST — Ratio B 1.15x (99.2% downside to Bear $0.19 / +86.5% upside to Bull $42.29) | Adj composite 3.27 vs market 1.77: gap +1.50 [UNDERVALUED] | +39% above the EPP floor $16.34 (19x FY07E $0.86) | Conservative 2-yr case: +32.3% total (+16.1%/yr) | At 26.4x FY07E the 15% hurdle price $29.98 sits at or below the BASE case; revenue +15.5% YoY in Q3 2007, forward revenues +8.3-14.5% (Q4 2007 revenue guide (Q3 2007 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IC9",
+   "published": "2006-02-27",
+   "filed": "accepted 2006-02-24 17:40 ET, after the close: counts from 2006-02-27",
+   "title": "Intel FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000089161806000089/0000891618-06-000089.txt",
+   "supports": "Item 6, ten years: the history's 1997-2001 EPS, revenue and diluted shares; rule T: 1997-2002 revenue, gross margin and operating income, 2004 R&D and MG&A, 2005 year-end inventories"
+  },
+  {
+   "id": "IC10",
+   "published": "2007-02-26",
+   "filed": "accepted 2007-02-23 17:40 ET, after the close: counts from 2007-02-26",
+   "title": "Intel FY2006 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000089161807000111/0000891618-07-000111.txt",
+   "supports": "history vintage FY2006 (Item 6: 2002-2006); the 'why'; rule T: 2003-2006 revenue, gross margin and operating income, 2005 and 2006 R&D and MG&A, 2006 year-end inventories"
+  },
+  {
+   "id": "IC17",
+   "published": "2007-07-18",
+   "filed": "accepted 2007-07-17 16:28 ET, after the close: counts from 2007-07-18",
+   "title": "Intel second-quarter 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752307006928/0001157523-07-006928.txt",
+   "supports": "the Q2 2007 print"
+  },
+  {
+   "id": "IC13",
+   "published": "2006-07-20",
+   "filed": "accepted 2006-07-19 16:50 ET, after the close: counts from 2006-07-20",
+   "title": "Intel second-quarter 2006 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752306007032/0001157523-06-007032.txt",
+   "supports": "the year-ago inventories of the Q2 2007 print (July 1, 2006)"
+  },
+  {
+   "id": "IC16",
+   "published": "2007-04-18",
+   "filed": "accepted 2007-04-17 16:23 ET, after the close: counts from 2007-04-18",
+   "title": "Intel first-quarter 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752307003674/0001157523-07-003674.txt",
+   "supports": "Q1 2007 net revenue (the Q1 2008 guide's year-ago quarter; the quarter before Q2 2007) and inventories (Mar. 31, 2007)"
+  },
+  {
+   "id": "IC18",
+   "published": "2007-10-17",
+   "filed": "accepted 2007-10-16 16:20 ET, after the close: counts from 2007-10-17",
+   "title": "Intel third-quarter 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752307009869/0001157523-07-009869.txt",
+   "supports": "the Q3 2007 print and the Q4 2007 outlook"
+  },
+  {
+   "id": "IC14",
+   "published": "2006-10-18",
+   "filed": "accepted 2006-10-17 17:00 ET, after the close: counts from 2006-10-18",
+   "title": "Intel third-quarter 2006 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752306009975/0001157523-06-009975.txt",
+   "supports": "the year-ago inventories of the Q3 2007 print (Sept. 30, 2006)"
+  },
+  {
+   "id": "IC15",
+   "published": "2007-01-17",
+   "filed": "accepted 2007-01-16 16:42 ET, after the close: counts from 2007-01-17",
+   "title": "Intel fourth-quarter 2006 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000115752307000289/0001157523-07-000289.txt",
+   "supports": "Q4 2006 net revenue: the year-ago quarter of the Q4 2007 guide"
+  },
+  {
+   "id": "IC19",
+   "published": "2007-11-15",
+   "filed": "accepted 2007-11-15 10:17 ET, during the session",
+   "title": "Intel 8-K: 'Intel Announces 13 Percent Increase in Cash Dividend' (Item 7.01)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086307000402/0000050863-07-000402.txt",
+   "supports": "the quarterly dividend rate the board approved"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-01-04",
+   "title": "Yahoo Finance daily prices, INTC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/INTC/history",
+   "supports": "close $22.67 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 1998-01-05"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}
