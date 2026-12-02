@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMD  ·  Advanced Micro Devices, Inc.  ·  $7.05  ·  RETROSPECTIVE as of 2010-10-08
+  Signal: ◉ BUY   Ratio B: -0.01x   Adj gap: +2.40  [UNDERVALUED]
+  Point-in-time: 7 sources, latest published 2010-10-08; latest print Q2 2010 (Jul 15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenue, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2010E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Computing Solutions           $  5.77  $ 5.77  $ 5.95    +0.00    +0.18
+    -9.4% revenue in FY09
+  Graphics                      $  1.68  $ 1.68  $ 1.74    +0.00    +0.06
+    +3.5% revenue in FY09
+  All Other                     $  0.09  $ 0.09  $ 0.10    +0.00    +0.01
+    -21.4% revenue in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  7.54  $ 7.54  $ 7.79    +0.00    +0.25
+  FY2010E = FY09 $5.403B × (1 + 39.6%: the Q2 2010 revenue growth (no Q3 2010 guide in numbers), YoY, applied to the year (no FY10 revenue guide)); split pro rata to FY09 segment net revenue (FY2009 10-K); the Foundry segment's $1,101M and its equal intersegment elimination net to zero
+  Q2 2010 (Jul 15): revenue $1.653B +39.6% YoY (+5.0% QoQ); inventories +17.8%; R&D + MG&A -10.7%;
+  gross margin 44.65% (+739.9bp); operating margin 7.56% (+2859.2bp); EPS $(0.06) vs $(0.49)
+  Revenue: net revenue $1,653M vs $1,184M a year earlier, $1,574M the quarter before; inventories $581M (2010-06-26) vs $493M a year earlier (the Q2 2009 10-Q); GAAP diluted EPS $(0.06) vs $(0.49); shares used in the per-share calculation 709M; GLOBALFOUNDRIES under the equity method, its share of results below the operating line; the year-ago quarter with GLOBALFOUNDRIES consolidated, as the release shows it
+  Q3 2010: no revenue guide in numbers in any filing; in words only (Q2 2010 release): 'AMD expects revenue to be up seasonally for the third quarter of 2010.' (display only: words are not figures, the NVDA rule); the latest quarter's revenue growth stands in (the UNP rule); no fiscal-year revenue, EPS or margin guide
+
+  FY2010E EPS check:  $7.540B × 7.5% pre-tax × (1−27.5%) ÷ 0.709B  =  $0.58  (FY2010E: no EPS guide in numbers, FY05's $0.37 stands (FY06, FY07, FY08, FY09 excluded))
+  FY2012E BEAR check: $7.540B × 7.5% ÷ 0.879B  =  $0.47  (scenario $0.37)
+  FY2012E BULL check: $7.790B × 8.0% ÷ 0.879B  =  $0.51  (scenario $0.81)
+  Every 1pp of pre-tax margin ≈ $0.077 EPS ≈ $3.77/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -76.0%   ≥-31.0%    ≥15.0%    ≥63.0%    +39.6%  ▲ BULL  ███░
+  Gross margin change                 -2830.0bp  ≥-1240.0bp  ≥350.0bp  ≥1460.0bp  +739.9bp  ▲ BULL  ███░
+  Opex growth less revenue             +89.0pp   ≤48.0pp    ≤6.0pp  ≤-57.0pp   -50.3pp  ▲ BULL  ███░
+  Inventory growth less revenue       +220.0pp  ≤113.0pp    ≤6.0pp  ≤-72.0pp   -21.8pp  ▲ BULL  ███░
+  Operating margin change             -8630.0bp  ≥-4390.0bp  ≥-150.0bp  ≥3880.0bp  +2859.2bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.85 / 4.00
+  Market composite:   1.00 / 4.00  (back-solved from $7.05 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.40  →  Gap +2.40  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 net revenue -7.0%, gross margin 42.0%; Q2 gross margin 44.65% (+740bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 19.1x FY10E vs a 48.9x 6.8-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 median (6th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q2 2010 revenue growth (no Q3 2010 guide in numbers) +39.6% vs a -0.9% 5-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash, cash equivalents and marketable securities $1.896B, long-term debt and capital lease obligations $2,418M and their current portion $3M (Q2 2010), FY09 free cash flow $0.007B (net cash provided by (used in) operating activities $473M less purchases of property, plant and equipment $466M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +39.6%    -76.0%  -115.6%  Price competition and a weak PC marke…
+  Gross margin change                 +739.9bp  -2830.0bp  -3569.9bp  Average selling prices fall faster th…
+  Opex growth less revenue             -50.3pp   +89.0pp  +139.3pp  R&D and MG&A do not come down with re…
+  Inventory growth less revenue        -21.8pp  +220.0pp  +241.8pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +2859.2bp  -8630.0bp  -11489.2bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$15.22  (model)  /  $7.62 (defined)
+  Bear probability (proxy model):  5.0%
+
+  KEY TRIGGER: revenue went from +33.7% (Q1 2010) to +39.6% YoY (Q2 2010), +5.0% on the quarter before;
+  the bear case needs a downturn in gross margin (+739.9bp now)
+  and inventories (-21.8pp against revenue) giving way. A microprocessor price war shows up in average selling prices and
+  gross margin first; the bear needs it in inventories as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.37  (FY2010E: no EPS guide in numbers, FY05's $0.37 stands (FY06, FY07, FY08, FY09 excluded))
+  Min viable P/E at panic:          38x  [median of calendar-year P/E lows: 2003 59.6x, 2004 43.4x, 2005 38.3x, 2009 26.2x, 2010 15.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $14.06/share
+  Current $7.05 vs Updated EPP $14.06:  -50%  ✓ BELOW panic floor — deep-value zone
+  Bear $7.62 vs Updated EPP $14.06:  -46%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0      -70.6   BASE floor (vs +40 now)
+  Gross margin change                        -1240.0    -1979.9   BASE floor (vs +740 now)
+  Opex growth less revenue                      48.0      +98.3   BASE floor (vs -50 now)
+  Inventory growth less revenue                113.0     +134.8   BASE floor (vs -22 now)
+  Operating margin change                    -4390.0    -7249.2   BASE floor (vs +2859 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.37 × (1+26.2%)² = $0.59
+  At 48x P/E (conservative):  $28.30/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $28.30  (▲21.25 from $7.05)
+  Conservative total return:  +301% over 2yr  = +151%/yr
+
+  At 19.1x the multiple is already near its 48x median, so the conservative
+  case is a growth question: breakeven at 48x needs FY2012E EPS of $0.15,
+  i.e. -37.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $4.33  –  $10.24  (at 46th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         54% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.74
+  1-sigma range (1yr):  $3.24  –  $10.86  ($7.05 ± 54%)
+  2-sigma range (1yr):  $-0.56  –  $14.66
+  ────────────────────────────────────────────────────────────
+  Bear $7.62 requires:  ~-0.1σ price move  (within normal vol range)
+  A microprocessor and graphics maker priced against one dominant rival: the stock is +53% off its October
+  low (52 weeks) while revenue went from +33.7% (Q1 2010) to +39.6% YoY (Q2 2010), +5.0% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.37   20.6x  $   7.62     5.0%     72.2%   -67.2pp  EPS +0.0%/yr (worst year FY04-FY05, capped at 0%); P/E to its 10th pct
+  BASE        0.61   48.9x  $  29.83    17.6%     20.7%    -3.1pp  EPS +28.2%/yr (Q2 revenue YoY + margin + buyback); P/E at its 6.8-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 median
+  BULL        0.81   60.8x  $  49.25    61.3%      5.9%   +55.3pp  EPS +48.0%/yr (FY04-FY05 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.81   68.4x  $  55.40    16.1%      1.1%   +15.0pp  EPS +48.0%/yr (no 2-yr run in FY04-FY05: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $44.74  /  Market EV: $15.22  /  Current: $7.05
+  Conservative EV (2yr, ④): $28.30 + $0.00 divs = $28.30 total value
+  Downside (→ Bear $7.62): -8.1%   Upside (→ Bull $49.25): 598.6%   Ratio B -0.01x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $7.05 the market needs $9.32 in two years —
+  at or below the BASE case. That is a market composite of 1.00 against a model
+  read of 3.40: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.01x     -50%    +2.40  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.05x     -50%    +2.40  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.00x     -50%    +2.40  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.02x     -50%    +2.18  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.01x     -50%    +2.18  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.01x     -50%    +2.70  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.01x     -54%    +2.40  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.01x     -50%    +2.40  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2010 print (mid-October) — revenue against the Q2 2010 revenue growth (no Q3 2010 guide in numbers): +39.6% YoY
+  (2) Gross margin — +739.9bp in Q2 2010: selling prices against unit cost, what must hold if revenue does not
+  (3) A Q3 2010 revenue guide — none in numbers; the Q2 2010 release says 'AMD expects revenue to be up seasonally for the third quarter of 2010.'
+  (4) Inventories — +17.8% against revenue +39.6% in Q2 2010 (-21.8pp): write-downs follow if selling prices fall below cost
+  (5) Capital structure at 19x — no dividend ('We have never paid any cash dividends on our common stock and have no present plans to do so.', FY2009 10-K) and no repurchase program
+  ◉ BUY  |  EPP floor $14.06  |  ADD below ~$25.36  |  TRIM above $49.25
+════════════════════════════════════════════════════════════════════════
+

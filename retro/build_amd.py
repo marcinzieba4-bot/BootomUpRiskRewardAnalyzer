@@ -356,6 +356,22 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("A microprocessor price war shows up in average selling prices and\n"
                 "  gross margin first; the bear needs it in inventories as well.")
     theme_summary = "no disruption theme has dated evidence"
+    # the theme clause of the 'why': the 2008-2009 vintages carry it in their own text; from the FY2009 10-K the builder adds it, and
+    # from CLOUD's live date (2012-10-30) it names every live theme with its registered scope and the 10-K's own cloud words (AMD
+    # 2010-2013: cloud computing is a market AMD's server processors serve, not a substitute for them, the NVDA FY2013 and AVGO
+    # FY2012 reading, so CLOUD is out of scope and the watch list stays empty)
+    why = h["why"]
+    live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
+    assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD"}, (as_of, "a live theme needs its scope reading for AMD first", live)
+    if [k for _, k, _ in live] != ["OFFSHORE"]:
+        assert h.get("cloud_quote"), (as_of, "CLOUD is live: the vintage needs its cloud reading")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += ("; no disruption theme in the registry is live for a microprocessor and graphics maker on this date (of the live "
+                f"themes, {scopes}; the {h['cloud_doc']} names cloud computing only as a market AMD's server processors serve: "
+                f"'{h['cloud_quote']}', the NVDA FY2013 and AVGO FY2012 reading), so the watch list is empty")
+    elif "no disruption theme" not in why:
+        why += ("; no disruption theme in taxonomy_eras.json is live for a microprocessor and graphics maker on this date (OFFSHORE "
+                "is scoped to IT services)")
     cat4 = (f"(4) Inventories — {latest['inventory_pct']:+.1f}% against revenue {latest['sales_pct']:+.1f}% in {latest['quarter']} "
             f"({latest['inventory_gap_pp']:+.1f}pp): write-downs follow if selling prices fall below cost")
 
@@ -415,7 +431,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 PIT_PROFILE = {{
     "kind": {R(h["kind"])},
     "risk": 2,
-    "why": {R(h["why"])},
+    "why": {R(why)},
     "theme_watch": {R(watch)},
     "evidence": [],
 }}
