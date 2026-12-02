@@ -374,7 +374,7 @@ What the labels say (hypotheses):
   +84% over two years (+27.5% to +195.4%); 53 of 54 cleared the 15%/yr hurdle and beat SPY, though the one-year returns ran from -51.5%
   and the drawdowns within two years reached -59%. The method bought a falling stock on the last full year's earnings, and it worked
   because the earnings power had not gone away, only the GAAP figure had (the Xilinx amortization).
-- **RICH on FY22's $0.84 and FY23's $0.53 was mostly wrong.** Of the 48 RICH dates of 2023, 24 cleared the hurdle (median +46%); of the
+- **RICH on FY22's $0.84 and FY23's $0.53 was mostly wrong.** Of the 48 RICH dates of 2023, 27 cleared the hurdle (median +42.7%); of the
   48 RICH dates of 2024 with a two-year horizon, 39 cleared it (median +205%), and every 2025 RICH date returned +75% to +366% over one
   year. The call held on 21 of the 2023 dates (mostly the first half, before the 2023-2024 rally) and 9 of 2024. This is the batch's
   largest call measured before any outcome: the non-GAAP reading (which also removes the recurring Xilinx amortization) would have
