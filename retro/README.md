@@ -45206,7 +45206,13 @@ Controls and checks (before any outcome):
   equal to a later operating or pre-tax margin; positive control: the latest print's tokens in 209 of 209 models. **Forward references:** 0 in 73 facts. **Self-text scan:** 0 misses in 958 tokens (105 filings).
 - **Regression:** the 105 dates of 2008-2009 rebuild byte for byte; the shared code changed only by INTC's own firewall plants (a later
   restatement of every print, a later `prior_eps`, a later vintage's cloud words) and three anachronism terms that no model contains.
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): `FIREWALL`.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at all 30 cutoffs above (every print, guide 8-K, vintage and dividend date of the range, CLOUD's live
+  date 2012-10-30, and 2014-01-01: 106 to 314 dates each), 0 files changed and no planted text, with the 2008-2009 plants and this range's
+  (a later restatement of every print public before the cutoff, a later `prior_eps`, a later vintage's cloud words). The first run
+  stopped at the 2011-04-20 cutoff: the planted print copied Q4 2010's restatement, already public, and the builder applied a public
+  restatement to a print that was not public yet. The builder now restates only prints public on the date (no model changed: the 314
+  dates rebuild byte for byte), and all 30 cutoffs were run again. The controls are the positive check. A full rebuild after the firewall
+  runs is byte-identical.
 
 Seen in the build (method behaviour, not tuned). The window holds 2000-2013 days on Intel's own earnings, its median falling from 22.9x
 to 16.2x as 2000-2003's high multiples leave it:
