@@ -24,6 +24,14 @@ The method r2 inputs map as follows (retro/README.md, "IBM"; decided before any 
 The kind is CYCLICAL on the 10-Ks' own words (label only). OFFSHORE is the only theme live on these dates and IBM's services are in its
 scope: it is on the watch list, company-acknowledged from the FY2008 10-K (its Indian competitors named), with a factor pair that nets
 to zero (the ACN encoding); the builder refuses events, a change of name and any other live theme until an encoding is decided.
+(IBM 2010-2013) The FY2009-FY2012 10-Ks no longer call a business cyclical, so their vintages are DURABLE (label only; the HON and UPS
+rule); each names India-based service providers among its services competitors, so OFFSHORE stays company-acknowledged, its factor
+wording from the vintage. CLOUD (live from 2012-10-30) is scoped to on-premise hardware, storage, legacy databases and data-center
+outsourcing, which covers IBM: it joins the watch list, not acknowledged on the FY2011 10-K (cloud only as IBM's own offering),
+company-acknowledged from the FY2012 10-K (its growth risk factor's 'new delivery models may unfavorably impact demand for our other
+products or services', Amazon.com among its services competitors); the theme signal and factors stay with OFFSHORE (the ACN encoding).
+The 2010 roadmap ($10 to $11 a share, in the releases from 2009) is the only numeric EPS figure for 2010-2013; every later
+expectation is 'at least' a figure. A release's currency-adjusted growth stated as 'flat' is 0.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted after the close and counts from the next trading day.
@@ -32,6 +40,7 @@ Output goes to staging/retrospective/IBM until the series is added to the archiv
 
 Usage
   python3 retro/build_ibm.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_ibm.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_ibm.py 2008-04-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/IBM/<AS_OF>
 """
@@ -127,7 +136,9 @@ def check_print(p):
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     assert round(r["rev_m"] / r["rev_prior_m"] * 100 - 100) == r["rev_pct_stated"], (p["quarter"], "stated growth and the table differ")
-    assert f"{abs(r['rev_cc_pct'])} percent, adjusting for currency" in p["rev_sentence"], (p["quarter"], "the currency-adjusted growth")
+    assert (f"{abs(r['rev_cc_pct'])} percent, adjusting for currency" in p["rev_sentence"]
+            or (r["rev_cc_pct"] == 0 and re.search(r"\(flat,? adjusting for currency\)", p["rev_sentence"]))), \
+        (p["quarter"], "the currency-adjusted growth")      # (IBM 2010-2013) 'flat' is 0
     a = p.get("fy_actual")
     if a:
         assert set(a) == FY_ACTUAL_KEYS and p["q"] == 4 and a["fy"] == p["fy"] and a["eps"] > 0, (p["quarter"], "full-year actuals")
@@ -137,7 +148,7 @@ def shares_lit(x):
     """repr(x), with a digit separator where its four decimals would read as a calendar year (0.2092 is written 0.209_2), so the
     validator's year scan sees no false later year; the value is unchanged."""
     t = repr(x)
-    return t[:-1] + "_" + t[-1] if re.fullmatch(r"0\.(19|20)\d\d", t) else t
+    return t[:-1] + "_" + t[-1] if re.fullmatch(r"\d\.(19|20)\d\d", t) else t     # (IBM 2010-2013) 1.2049 too
 
 
 def num_lit(x, as_of):
@@ -328,7 +339,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: OFFSHORE is the one live theme on these dates, and its scope (Western consulting,
     # systems integration and outsourcing) covers IBM's Global Services; the 10-K's own words decide whether the company acknowledges it ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for IBM first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), \
+        (as_of, "a live theme needs its scope reading for IBM first", live)                    # (IBM 2010-2013) CLOUD
     off = h["offshore"]
     why = h["why"]
     if "competitors" in off:     # the FY2008 10-K names Indian service providers among GTS's and GBS's competitors (the ACN encoding)
@@ -337,8 +349,9 @@ def build(as_of, facts, raw, spx, engine, out):
                              f"services competitors: '{off['competitors']}' IBM runs its own global delivery ('{off['own_delivery']}'). "
                              "Re-file as DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore "
                              "substitution for IBM specifically.")}]
-        factors = [("Global Delivery Framework: IBM runs global delivery itself", 0.2, 0.1),
-                   ("Indian service providers moving to offer managed infrastructure services, targeting GTS's segments", -0.2, 0.1)]
+        factors = [(off.get("own_factor", "Global Delivery Framework: IBM runs global delivery itself"), 0.2, 0.1),
+                   (off.get("rival_factor", "Indian service providers moving to offer managed infrastructure services, targeting GTS's "
+                                            "segments"), -0.2, 0.1)]
         sig_name, trigger = "Offshore: net effect on services", "Indian providers take infrastructure share faster than IBM's own delivery"
         theme_summary = "offshore competition is live and company-acknowledged; no dated evidence ties the multiple to it"
         stage = "company-acknowledged"
@@ -351,10 +364,33 @@ def build(as_of, facts, raw, spx, engine, out):
         sig_name, trigger = "Offshore: in scope, not acknowledged", "The 10-K names offshore competitors and pricing pressure"
         theme_summary = "offshore delivery is live and in scope for IBM's services, but its 10-K names no offshore competitor; no dated evidence"
         stage = "in scope"
+    # (IBM 2010-2013) CLOUD, live from 2012-10-30: its scope (on-premise hardware, storage, legacy databases and data-center
+    # outsourcing) covers IBM's Systems and Technology, Software and GTS; the vintage's 10-K decides whether IBM acknowledges it. It
+    # joins the watch list; the theme signal and factors stay with OFFSHORE (the ACN encoding)
+    if len(live) > 1:
+        cl = h["cloud"]
+        scope = dict((k, sc) for _, k, sc in live)["CLOUD"]
+        if "risk_quote" in cl:
+            watch.append({"theme": "CLOUD", "status": "live, company-acknowledged; no market read",
+                          "reason": (f"Live from 2012-10-30 and scoped to '{scope}', which covers IBM's servers, storage, software and "
+                                     f"outsourcing. IBM's own {cl['doc']} says '{cl['risk_quote']}' and names Amazon.com among its "
+                                     f"services competitors: '{cl['competitor_quote']}' At the same time it sells cloud itself: "
+                                     f"'{cl['offering']}' Re-file as DISRUPTION_EXPOSED (CLOUD) only if dated evidence shows the market "
+                                     "pricing cloud substitution for IBM specifically.")})
+        else:
+            watch.append({"theme": "CLOUD", "status": "live, in scope; not company-acknowledged; no market read",
+                          "reason": (f"Live from 2012-10-30 and scoped to '{scope}', which covers IBM's servers, storage, software and "
+                                     f"outsourcing; IBM's {cl['doc']} names cloud only as its own offering and growth initiative "
+                                     f"('{cl['offering']}'), never as a substitute for its other products. No dated evidence shows the "
+                                     "market pricing cloud substitution for IBM.")})
+        why = why + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
+        theme_summary += "; cloud is live and on the watch list, " + (
+            "company-acknowledged" if "risk_quote" in cl else "in scope but not acknowledged") + ", with no dated evidence"
     key_tail = ("Services and software annuities carry most of the profit, hardware and\n"
                 "  transactional software the cycle; the bear needs both to give way.")
     kind, pit_risk = h["kind"], 2
-    assert kind == "CYCLICAL", (as_of, kind)
+    assert kind == "CYCLICAL" or (kind == "DURABLE" and h["published"] >= "2010-02-23"), (as_of, kind)   # (IBM 2010-2013) DURABLE
+    # from the FY2009 10-K, which no longer calls a business cyclical (label only; the HON and UPS rule)
     cat3 = (f"(3) The {fy_now} outlook — GAAP EPS ${money(eps_now)} ({how}); no revenue or margin guide" if eg else
             f"(3) The {fy_now} outlook — IBM guides EPS as 'at least' a figure, a one-sided bound: FY{last_fy % 100:02d}'s "
             f"${money(eps_now)} stands; no revenue or margin guide")

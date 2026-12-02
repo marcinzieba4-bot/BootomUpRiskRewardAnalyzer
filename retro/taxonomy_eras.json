@@ -3314,6 +3314,12 @@
     "note": "IBM's marketing initiative (IBM 2008-2009); earliest hit of EDGAR full-text search under CIK 51143 (88 hits): the Q4 2008 release's 8-K, accepted 2009-01-20 16:13 ET (after the close, so dated 2009-01-21); no model of any ticker contains it"
    },
    {
+    "term": "Bluemix",
+    "first_seen": "2014-04-03",
+    "approx": true,
+    "note": "IBM's cloud platform-as-a-service (IBM 2010-2013); earliest hit of EDGAR full-text search under CIK 51143 (46 hits): the filing 0001104659-14-025583 of 2014-04-03; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
     "term": "Watson Health",
     "first_seen": "2015-04-21",
     "approx": true,
