@@ -2605,7 +2605,11 @@ try:
                  tax_note="PLANTED", prev_fy_sales_growth=-60.0, gross_margin=1.0, fcf_b=99.0, fcf_label="PLANTED", fcf_note="PLANTED",
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", margin_signal_name="PLANTED",
                  kind_text="PLANTED", pe_window_start="2099-01-01",
-                 offshore={"competitors": "PLANTED", "own_delivery": "PLANTED"},
+                 offshore={"competitors": "PLANTED", "own_delivery": "PLANTED", "own_factor": "PLANTED", "rival_factor": "PLANTED",
+                           "doc": "PLANTED"},
+                 # (IBM 2010-2013) the later vintage's cloud reading (acknowledged, every quote planted) and its kind flipped (label)
+                 cloud={"risk_quote": "PLANTED", "competitor_quote": "PLANTED", "offering": "PLANTED", "doc": "PLANTED"},
+                 kind=("CYCLICAL" if v.get("kind") == "DURABLE" else "DURABLE"), why="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
                  eps_sources={**v["eps_sources"], "2099": last["source"]}, revenue_sources={**v["revenue_sources"], "2099": last["source"]},
