@@ -44818,7 +44818,14 @@ Controls and checks (before any outcome):
   Global Services sums in millions (Global Technology Services plus Global Business Services, computed, not printed by the releases).
 - **Regression:** the shared code is untouched (the firewall tool gains an IBM entry, `taxonomy_eras.json` four terms); no other
   ticker's builder, engine or fact sheet changed.
-- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at all 18 cutoffs above (2008-01-11, every print, vintage, guide, bound, restatement and dividend
+  date of the range, and 2010-01-01: 1 to 105 dates each), 0 files changed and no planted text. The plants: a print with absurd revenue,
+  segment revenues, margins, EPS, notes and raw figures; a later vintage whose texts, figures, offshore words and window start are
+  planted; a later EPS range, growth range and 'at least' bound for every guided year and for the cutoff's year and the next; a later
+  restatement of every year; a later Q4 print with absurd full-year actuals; a later dividend, listing, company name and split; and
+  prices from the cutoff multiplied by 10. Its first run stopped on the planted later split: the builder checked every split record
+  whatever its date; a record now counts from its publication (the two records of the 1990s carry none), and the 105 models rebuilt
+  byte for byte. The controls above are the positive check that each kind of fact does reach the dates after its publication.
 
 Seen in the build (method behaviour, not tuned). The window holds ten years of IBM's own P/E, 1998-2009, a median of 19.2-22.0x that
 carries the 1998-2001 multiples:
