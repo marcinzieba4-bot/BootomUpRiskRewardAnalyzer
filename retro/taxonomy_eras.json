@@ -3488,6 +3488,56 @@
     "note": "AMD's stacked cache technology; first in an AMD filing in its 8-K of 2022-02-01 (the Q4 2021 release, accepted 16:17 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2018-2021); no model of any ticker contains it"
    },
    {
+    "term": "Ryzen 7000",
+    "first_seen": "2022-02-02",
+    "note": "an AMD desktop processor series; first in an AMD filing in its 8-K of 2022-02-01 (the Q4 2021 release, accepted 16:17 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2022-2026); no model of any ticker contains it"
+   },
+   {
+    "term": "Zen 4",
+    "first_seen": "2022-02-02",
+    "note": "an AMD CPU core architecture; first in an AMD filing in its 8-K of 2022-02-01 (the Q4 2021 release, accepted 16:17 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2022-2026); no model of any ticker contains it"
+   },
+   {
+    "term": "Instinct MI300",
+    "first_seen": "2022-08-03",
+    "note": "an AMD data-center accelerator series; first in an AMD filing in its 8-K of 2022-08-02 (the Q2 2022 release, accepted 16:08 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2022-2026); no model of any ticker contains it"
+   },
+   {
+    "term": "Zen 5",
+    "first_seen": "2022-08-03",
+    "note": "an AMD CPU core architecture; first in an AMD filing in its 8-K of 2022-08-02 (the Q2 2022 release, accepted 16:08 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2022-2026); no model of any ticker contains it"
+   },
+   {
+    "term": "Ryzen AI",
+    "first_seen": "2023-02-01",
+    "note": "AMD's PC AI engine and processor brand; first in an AMD filing in its 8-K of 2023-01-31 (the Q4 2022 release, accepted 16:55 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2022-2026); no model of any ticker contains it"
+   },
+   {
+    "term": "MI300X",
+    "first_seen": "2023-08-02",
+    "note": "an AMD data-center GPU; first in an AMD filing in its 8-K of 2023-08-01 (the Q2 2023 release, accepted 16:16 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2022-2026); no model of any ticker contains it"
+   },
+   {
+    "term": "MI325X",
+    "first_seen": "2024-07-31",
+    "note": "an AMD data-center GPU; first in an AMD filing in its 8-K of 2024-07-30 (the Q2 2024 release, accepted 16:17 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2022-2026); no model of any ticker contains it"
+   },
+   {
+    "term": "MI355X",
+    "first_seen": "2025-05-07",
+    "note": "an AMD data-center GPU; first in an AMD filing in its 8-K of 2025-05-06 (the Q1 2025 release, accepted 16:16 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2022-2026); no model of any ticker contains it"
+   },
+   {
+    "term": "MI450",
+    "first_seen": "2025-10-06",
+    "note": "an AMD data-center GPU series; first in an AMD filing in its 8-K of 2025-10-06 (the OpenAI warrant, accepted 07:04 ET, before the open), EDGAR full-text search under CIK 2488 (AMD 2022-2026); no model of any ticker contains it"
+   },
+   {
+    "term": "AMD Helios",
+    "first_seen": "2025-11-05",
+    "note": "AMD's rack-scale AI platform; first in an AMD filing in its 8-K of 2025-11-04 (the Q3 2025 release, accepted 16:16 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2022-2026); no model of any ticker contains it"
+   },
+   {
     "term": "Creative Suite 4",
     "first_seen": "2008-09-17",
     "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 16 hits): the Q3 FY08 release, 8-K 0001104659-08-058994 accepted 2008-09-16 16:16 ET (after the close)"

@@ -1774,7 +1774,7 @@ touching either directory.
   209 dates (CHEAP on 36 of 2017 on the guided margin step); the signals at BEAR move 144 classes, a five-year window 107,
   FY2008-FY2009 at GAAP 74, no margin step 48 (the batch's own largest call); built in a new session without opening the 2008-2013 outcomes or
   findings (retro/README.md, "INTC 2014-2017").
-  AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2021-12-31 so far),
+  AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery
   (`build_amd.py`, `amd_engine.py.tmpl`, `retro/generators/amd/`) with AMD's fiscal calendar (the last Sunday in December to FY2006, the
   last Saturday from FY2007) and calendar-quarter labels; NYSE: AMD and its name on every date; prices as traded (Yahoo's one factor, the
@@ -1837,7 +1837,26 @@ touching either directory.
   only); the Xilinx merger (agreed 2020-10-26) text only; Radeon VII, CDNA, AMD Instinct, Infinity Cache, Smart Access Memory, FidelityFX
   and 3D V-Cache join the anachronism list; CHEAP 29, FAIR 36, RICH 144 of 209 dates (RICH on every date from 2018-04-27 to 2021-01-22,
   CHEAP or FAIR on FY20's $2.06 after); FY2020 at a derived $0.99 moves 38 classes, a five-year window 29, the signals at BEAR 28, FY2017
-  excluded 12; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "AMD 2018-2021").
+  excluded 12; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "AMD 2018-2021"). From 2022
+  (a full-data batch, `gen_amd_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged): 256 dates, 2022-01-07 to
+  2026-11-27 (the last-date rule), none refused, no Yahoo factor; AMD's last range (987 dates in all); the FY2021-FY2025 10-Ks reserve
+  Item 6, so three statement years per vintage, the earlier years carried (no restatement), the ten fiscal years to the latest one;
+  GAAP diluted EPS from continuing operations where reported, every year kept by the one-off tests on each Q4 release's listed lines
+  (FY21 $2.57, FY22 $0.84 with $521M of Xilinx acquisition costs, FY23 $0.53, FY24 $1.00, FY25 $2.61 with the $853M tax reserve release;
+  the non-GAAP figures also remove stock-based compensation and the Xilinx amortization, which recur), so FY20's $2.06, then FY21's to
+  FY25's own years anchor (the rollover rule: no EPS guide); the releases' three- to five-column statements read by their header dates;
+  Xilinx (2022-02-14), Pensando and ZT Systems (2025-03-31) in the figures as published, ZT Systems' manufacturing business discontinued
+  from the Q2 2025 release (sold 2025-10-27); the MI308 export-control charges (~$800M, Q2 2025) and release (~$360M, Q4 2025) stay in, as
+  published; every release's next-quarter revenue "approximately $X billion, plus or minus $Y million" is BASE against the year-ago
+  quarter (the NVDA level rule; Q3 2026's "plus or minus 3%" the same band in dollars), the 8-K of 2022-10-06's preliminary Q3 2022
+  revenue an estimate for a quarter just ended (the TMO rule), the 2022 fiscal-year revenue guides the segment bridge only; the
+  repurchases, Xilinx and ZT shares and the OpenAI and Meta warrants reach BASE through the diluted shares only; no dividend; DURABLE;
+  GENAI (AMD's own market, the NVDA and AVGO reading) and GLP1 out of scope with the other live themes, each 10-K's words quoted
+  (`theme_reading`, text only); Ryzen 7000, Zen 4, Instinct MI300, Zen 5, Ryzen AI, MI300X, MI325X, MI355X, MI450 and AMD Helios join
+  the anachronism list; CHEAP 57, FAIR 24, RICH 175 of 256 dates (CHEAP and BUY on all 52 of FY21's $2.57, RICH on all 105 of FY22's
+  $0.84 and FY23's $0.53); FY2021-FY2025 at the non-GAAP EPS moves 106 classes, FY2022 excluded 58, a five-year window 34, the signals at
+  BEAR 20; a first-draft forward reference (the ZT sale's closing date in the Q2 2025 print's note) was caught by `forward_refs.py` and
+  fixed before any outcome; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "AMD 2022-2026").
   ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the CRM machinery (`build_adbe.py`,
   `adbe_engine.py.tmpl`, `retro/generators/adbe/`) with Adobe's fiscal calendar (the year ends on the Friday closest to November 30, each
