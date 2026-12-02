@@ -101,6 +101,10 @@ V["no guided margin step (the reconciliations' GAAP operating margins unused)"] 
 # 4. GENAI off the watch list (no company-acknowledged event)
 f = copy.deepcopy(facts0)
 f["events"] = []
+aw = next(v["ai_words"] for v in f["history_vintages"] if v.get("ai_words") and v["fy_label"] == "FY22")
+for v in f["history_vintages"]:      # the later vintages name AI competitors; with no event the "why" quotes the FY2022 10-K's AI words
+    if NEW(v) and not v.get("ai_words"):
+        v["ai_words"] = aw
 V["GENAI off the watch list (no event)"] = (f, engine0, B)
 # 5. every fiscal-year EPS target of the range unused: the last full year's EPS
 f = copy.deepcopy(facts0)
