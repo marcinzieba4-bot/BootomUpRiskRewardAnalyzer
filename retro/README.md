@@ -45009,6 +45009,157 @@ Judgement calls that could carry hindsight:
 - the one-off test read on the segment reconciliations' items outside the segments, net;
 - the parts of the filings listed as not read.
 
+### IBM 2014-2017
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for IBM, 2014-2017. same rules as before"); the code is
+the branch `claude/happy-thompson-r1il85` (364637c7, "Merge IBM 2010-2013"), as the coordinating session named it; nothing else was
+merged in. Built in a new session without opening the 2008-2013 outcomes or findings (`staging/retrospective/IBM/FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); no IBM profile in `data/business_profiles.json`, `scripts/quality_classify.py` or
+`reports/*.json` was opened, and nothing of ADBE, INTC or AMD (set up beside it) was read. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py fetch 51143 <dir> --from 2014-01-01 --to 2017-12-31 --forms 8-K 10-K 10-K/A 8-K/A
+python3 retro/tools/edgar.py fetch 51143 <dir> --from 2004-01-01 --to 2013-12-31 --forms 10-K       # the one-off notes' years
+python3 retro/tools/edgar.py fetch 51143 <dir> --from 2015-04-28 --to 2015-04-28 --forms 10-Q       # and the other Q1 10-Qs
+python3 -I retro/generators/ibm/gen_ibm_1417.py --filings <dir> --facts-in <the 2008-2013 sheet>   # -> retro/facts/IBM.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ibm_1417.json                                    # 316/316
+python3 retro/build_ibm.py --weekly 2014-01-01 2017-12-31                                          # 209 dates, 2014-01-03 .. 2017-12-29
+python3 retro/generators/ibm/controls_ibm.py --from 2013-10-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+python3 retro/generators/ibm/sens_ibm_1417.py <scratch> <dir>
+```
+
+**A full-data batch.** On 2026-12-02 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K Item
+2.02: the comparative financial results, the revenue sentence or, from Q1 2016, the release's revenue table, each release's full-year EPS
+expectation and its attached presentation's EPS reconciliation; for Q4 the twelve-month columns); the CFO's prepared remarks filed beside
+the releases where they state a GAAP figure (the 8-K of 2016-01-20); Exhibit 13 (the statement of earnings, the five-year comparison, the
+segment reconciliation, the segment revenue table, the statement of cash flows) and Items 1 and 1A (the business model, the competitors,
+the risk factors, the cloud words, and the e-commerce, streaming, climate and oil words) of the FY2013-FY2016 10-Ks; the segment
+reconciliations of the FY2004-FY2012 10-Ks for the one-off notes; and the Subsequent Events notes of the Q1 10-Qs of 2014-2017. Every other
+8-K of 2014-2017 was read by its items and the sentences that state an EPS, revenue, margin or dividend figure (the CFO remarks after each
+release, the 7.01 investor briefings of 2014-05-14, 2015-02-26, 2016-02-25 and 2017-03-07, the divestiture 8-Ks of 2014-10-20,
+officers, bylaws and debt): none states a GAAP EPS figure, revenue guide or margin guide for a year the models use beyond those encoded
+below. **Not read:** the 10-Qs beyond their Subsequent Events notes, the proxy statements, and the presentations the releases point to on
+the website (not filed). The source ids are `IB55`-`IB79`. Decided on 2026-12-02, before any 2014-2017 model was built or any outcome of
+the range computed:
+
+- **Every earlier fact unchanged:** the generator appends to the 2008-2013 sheet and asserts every earlier source, vintage, print,
+  restatement, guide, bound and dividend unchanged; the 314 models of 2008-2013 rebuild byte for byte from the extended sheet and builder.
+- **Release timing.** Every earnings 8-K was accepted after the close (16:06-16:15 ET), so each print counts from the next trading day,
+  except the **Q3 2014 release, accepted 2014-10-20 07:10 ET, before the open** (with the Microelectronics divestiture), which keeps its
+  day; its week's date is the next trading day, 2014-10-21. A print counting from a Friday or before a market holiday meets that day's
+  close (Q1 2014 on 2014-04-17, before Good Friday; Q2 2014 on 2014-07-18; Q4 2016 on 2017-01-20). The FY2015 and FY2016 10-Ks were
+  accepted after the close and count from 2016-02-24 and 2017-03-01. Each Q4 release's full year extends the history until the 10-K
+  (`fy_actual`), each equal to the 10-K's figure (asserted).
+- **Four more vintages,** the FY2013-FY2016 10-Ks (2014-02-25, 2015-02-24, 2016-02-24, 2017-03-01), each year from the latest filing
+  that reports it, the ten fiscal years to the latest one, the years before the 10-K's five-year comparison from the latest earlier vintage.
+- **Discontinued operations.** The Q3 2014 release presents the Microelectronics business (to be acquired by GLOBALFOUNDRIES) as a
+  discontinued operation, prior periods reclassified; from then the prints read income from continuing operations before income taxes and
+  diluted EPS from continuing operations as each release prints them (the year-ago columns of Q3 2014-Q2 2015 are the reclassified ones,
+  as published). The FY2014 10-K restates 2010-2014 from continuing operations; **2005-2009 keep the earlier vintages' figures with the
+  business, a seam as published** (2010 $11.71 against $11.52 before). Before the FY2014 10-K, FY2013 from continuing operations enters
+  the history from the first filing that prints it (`restatements`, the CB and LMT reading): **$15.30 from the Q3 2014 release's attached
+  reconciliation** (2014-10-20; the base of its 2014 expectation), then with its revenue ($98,367M) and shares from the Q4 2014 release's
+  twelve-month columns (2015-01-21). The builder gains a restatement's own words (`why`) and revenue (`revenue_usd_b`); the 2009 one keeps
+  its text. No class moves either way (below).
+- **EPS: GAAP diluted EPS from continuing operations, every year kept:** 2013 $14.94 (then $15.30), 2014 $15.59, 2015 $13.60, 2016
+  $12.39. The one-off test reads, as before, the items each 10-K's segment reconciliation shows outside the segments, net: at most a sixth
+  of pre-tax income in every year of 2004-2016; **2016's $(1,891)M of $12,330M (15.3%) and 2015's $(1,983)M of $15,945M (12.4%) are the
+  closest**. The operating (non-GAAP) EPS still removes the recurring amortization of acquired intangibles and retirement-related costs,
+  and is never used.
+- **Current-FY EPS: the latest numeric GAAP figure for the year, else the last full year's** (the 2008-2013 rule). The numeric figures:
+  **2014: the Q3 2014 presentation's "IBM Continuing Operations EPS (GAAP) ... 2014 Expectations vs. 2013 0% to -2%"** on "$15.30 Full
+  Year 2013", a growth range converted on FY2013's $15.30 (the UPS `eps_growth` rule: FY14E $14.99-15.30, $15.147); **2015: the GAAP
+  ranges** of the Q4 2014 release's attached reconciliation ($14.35-15.10, filed with the release) and of the Q1-Q3 2015 releases
+  ($14.17-14.92, $14.25-15.00, $13.25-14.25). Every other GAAP expectation is a one-sided bound, display only (`bound_guides`): 2014 "at
+  least $17.00" (Q4 2013-Q2 2014, on the consolidated basis before the divestiture), 2016 the CFO's "$12.45+" (the 8-K of 2016-01-20,
+  before the open: a bound by its own sign; the builder now accepts a `$X+` quote) then "at least" $12.35 and $12.23, 2017 "at least
+  $11.95". So FY14E is FY13's $14.94 until the Q3 2014 print, FY16E FY15's $13.60 and FY17E FY16's $12.39 on every date. A numeric guide
+  published after a bound replaces it in the text (new: the 2014 bound is no longer shown once the growth range is out; no earlier model
+  changes). The operating ranges and points (the 2015 roadmap's "at least $20", 2014's "-4% to -2%" on $16.64) are never used.
+- **No revenue or margin guide,** so BASE is the latest quarter's currency-adjusted revenue growth as the release states it, plus the
+  buyback. New: **where a release states it only together with the divested businesses** (customer care, System x: Q2 2014 to Q3 2015)
+  **that figure is BASE, as stated** (`cc_basis`, "currency and the divested businesses"; its label says so); Q1 2014 states both, and the
+  currency-only figure is used. From Q1 2016 the figure is the release's revenue table row ("Year/Year adjusting for currency"), and for
+  Q2 2016, whose table has no such row, the attached presentation's "Revenue @ CC (3%)" (filed with the release). The BASE term runs -3% to
+  0% (Q4 2013 -3%; 2014 -2%, -1%, -2%, -2%; 2015 0%, -1%, -1%, -2%; 2016 -2%, -3%, -1%, -1%; 2017 -2%, -3%, -1%) against reported
+  growth of -0.3% to -13.9%. **The batch's BASE call** (below).
+- **Signals and rule T unchanged** (the five signals of 2008-2009 and their 1997-2006 thresholds). **From Q1 2016 the releases report
+  new segments** (Cognitive Solutions, Global Business Services, Technology Services & Cloud Platforms, Systems, Global Financing), the
+  year-ago quarter recast; Global Technology Services and Software are not reported, so **Global Services and Software revenue growth are
+  n/r and score at BASE** (the BKR, SPGI and SCHW reading; the engine already tolerates n/r). The successor segments are not mapped onto
+  the frozen signals (Integration Software moved into Technology Services & Cloud Platforms; Cognitive Solutions is not Software): 9
+  classes if they were (below). Two converted tables split the pre-tax label over two lines (read as one row, asserted).
+- **Dividends:** the quarterly rate from each Q1 10-Q's Subsequent Events note: $1.10 (2014-04-29), $1.30 (2015-04-28), $1.40
+  (2016-04-27, accepted after the close) and $1.50 (2017-04-26).
+- **Durability: DURABLE** (label only): no 10-K of FY2013-FY2016 calls a business cyclical (asserted); each vintage's "why" quotes its
+  business-model sentence and its economic-environment risk factor.
+- **OFFSHORE stays company-acknowledged** on every date: each 10-K names "India-based service providers" among the services competitors
+  and the "global delivery model" among its own advantages; the factor pair nets to zero.
+- **CLOUD stays company-acknowledged:** each 10-K keeps "new delivery models may unfavorably impact demand (and profitability) for our
+  other products or services" and names Amazon among the services competitors (Amazon.com, Inc. to FY2015; "Amazon" in the FY2016 10-K's
+  Technology Services & Cloud Platforms sentence, `competitor_name`), and each quotes its own cloud offering. No dated evidence shows the
+  market pricing cloud substitution for IBM, so no date is re-filed (label only).
+- **ECOMMERCE (live 2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are read as out of scope** on each 10-K's own
+  words (`theme_words`, text only, in the "why"): no FY2013-FY2016 10-K uses e-commerce, streaming, climate change, fossil or oil and gas
+  (asserted); the FY2013 10-K's one greenhouse sentence is a client's ("Jet Airways ... reduce greenhouse emissions"); IBM sells no goods
+  through physical retail, owns no linear TV network and holds no reserves or refining. The builder refuses any other live theme.
+- **Anachronism list:** no term added. Bluemix (2014-04-03) and Watson Health (2015-04-21) fall inside the range; `retro_tool run` checks
+  no model dated before them contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates**, with no warning.
+- **Controls** (`controls_ibm.py`, in memory): each print's revenues +10% (a Q4 print's full-year EPS +0.01), each vintage's last-year EPS
+  and revenue, each EPS range and growth range, each bound +$0.10 (a `$X+` bound's quote moving with it; a control fix), each
+  restatement's EPS +0.01 and each dividend $0.99 a quarter: 44 controls (the Q3 2013 print and bound, read by the first dates, included),
+  none changes a model dated before its publication, and all 44 change dates from their publication.
+- **Leak scan:** SEE_LEAK. **Forward references:** 0 in 67 facts. **Self-text scan:** 19 tokens of 833, all benign: "An IT" (the kind
+  text), "TV" (the out-of-scope wording) and the Global Services sums in millions (computed, not printed by the releases).
+- **Regression:** the 314 models of 2008-2013 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
+  firewall tool gains IBM plants: a later vintage's theme words and cloud competitor name, a print's growth basis, a restatement's revenue
+  and words).
+- **Firewall:** SEE_FIREWALL
+
+Seen in the build (method behaviour, not tuned). The window holds ten years of IBM's own P/E, its median falling from 13.5x to 12.2x:
+- **CHEAP 114, FAIR 3, RICH 92 of 209 dates;** legacy tiers BUY 135, ACCUMULATE 20, WATCHLIST 26, AVOID 28.
+- **FY13E $14.37** (3 dates of January 2014) and **FY14E $14.94** (FY13's, 2014-01-23 to 2014-10-17, 39 dates): 11.8-13.2x against 13.2-13.5x:
+  CHEAP 35, FAIR 2, RICH 5.
+- **FY14E $15.147** (the Q3 2014 growth range, 13 dates) and **FY15E $13.75-14.73** (the 2015 GAAP ranges, 52 dates): 9.5-11.9x, the
+  3rd-29th percentile of a 12.5-13.1x median: CHEAP 64, FAIR 1.
+- **FY16E $13.60** (FY15's, 2016-01-21 to 2017-01-13, 52 dates): 8.9-12.5x against 12.2-12.5x: CHEAP 15 (2016-01-21 to 2016-02-26, six dates
+  of April-May, 2016-06-24 and three of October-November), RICH 37 as the price recovers from $121 to $170 with BASE at -1% to -3% and Global Services and Software n/r.
+- **FY17E $12.39** (FY16's, 2017-01-20 to 2017-12-29, 50 dates): 11.3-14.6x against 12.3x: RICH on all 50.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_ibm_1417.py`; no outcome consulted):
+- **every signal at its XBULL value:** **77 classes** (RICH to CHEAP 50, RICH to FAIR 24, FAIR to CHEAP 3); **at its BEAR value:** 69
+  classes (CHEAP to RICH 65): the largest;
+- **a five-year P/E window:** 36 classes (CHEAP to RICH 25, CHEAP to FAIR 8, FAIR to RICH 3), 7 tiers;
+- **BASE on revenue growth as reported** instead of adjusting for currency (and the divested businesses): 35 classes (CHEAP to RICH 29),
+  2014-01-23 to 2016-06-24: the batch's largest reading call;
+- **the bounds read as point guides:** 20 classes (CHEAP to RICH 13), 56 tiers;
+- **the n/r signals read on the successor segments from Q1 2016** (Global Services as Global Business Services plus Technology Services &
+  Cloud Platforms, Software as Cognitive Solutions): 9 classes (CHEAP to RICH);
+- **no EPS guide at all:** 1 class; **the Q3 2014 growth range unused:** none; **FY2013 not restated before the FY2014 10-K:** none.
+The classes rest on the signals' rule-T bands (the 1997-2006 decade's), on BASE's revenue reading and on the ten-year window; the EPS
+readings move at most 20.
+
+Judgement calls that could carry hindsight:
+- the frozen signals and their 1997-2006 bands (77 classes at XBULL, 69 at BEAR), with Global Services and Software n/r from Q1 2016
+  rather than mapped onto the new segments (9 classes);
+- BASE on the currency-adjusted growth as stated, with the divested businesses adjusted out where the release states it only so (35
+  classes as reported);
+- the guide reading: the Q3 2014 GAAP growth range and the 2015 GAAP ranges (attached reconciliations filed with the releases) as numeric
+  guides, every other expectation, the CFO's "$12.45+" included, as a one-sided bound (20 classes as points);
+- the ten-year window (36 classes on a five-year one) and the history's seam (2005-2009 with the Microelectronics business);
+- FY2013 from continuing operations from the Q3 2014 reconciliation (no class);
+- the one-off test read on the segment reconciliations' items outside the segments, net (2016 at 15.3% of pre-tax income, the closest);
+- CLOUD kept company-acknowledged and ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope, by a builder who knows what
+  followed (label and text only);
+- the parts of the filings listed as not read.
+
 ## INTC (Intel Corporation): the fifty-eighth ticker, in staging, 2008-2009
 
 The INTC series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
