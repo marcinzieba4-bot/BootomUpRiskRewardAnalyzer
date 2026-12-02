@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  ADBE  ·  Adobe Systems Incorporated  ·  $34.38  ·  RETROSPECTIVE as of 2010-01-22
+  Signal: ✕ AVOID   Ratio B: 12.13x   Adj gap: -1.51  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2010-01-22; latest print Q4 FY09 (December 15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenue, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2010E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Creative Solutions            $  1.79  $ 1.79  $ 2.15    +0.00    +0.36
+    -17.9% revenue in FY09
+  Knowledge Worker              $  0.65  $ 0.65  $ 0.79    +0.00    +0.14
+    -23.2% revenue in FY09
+  Enterprise                    $  0.25  $ 0.25  $ 0.30    +0.00    +0.05
+    -6.9% revenue in FY09
+  Platform                      $  0.19  $ 0.19  $ 0.23    +0.00    +0.04
+    -21.8% revenue in FY09
+  Print and Publishing          $  0.19  $ 0.19  $ 0.23    +0.00    +0.04
+    -15.9% revenue in FY09
+  Omniture                      $  0.03  $ 0.03  $ 0.03    +0.00    +0.00
+    new in FY09, no prior-year revenue
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  3.10  $ 3.10  $ 3.73    +0.00    +0.63
+  FY2010E = FY09 $2.946B × (1 + 4.9%: the Q1 FY10 revenue target (Q4 FY09 release), YoY, applied to the year (no FY10 revenue target in numbers)); split pro rata to FY09 segment revenue (FY2009 10-K)
+  Q4 FY09 (December 15): revenue $0.757B -17.3% YoY (+8.6% QoQ); deferred revenue $0.318B +15.6%; R&D + S&M + G&A -7.7%;
+  gross margin 89.13% (-142.7bp); operating margin 20.29% (-955.9bp); EPS $(0.06) vs $0.46
+  Revenue: revenue $757.3M vs $915.3M a year earlier, $697.5M the quarter before; deferred revenue $318.3M (2009-11-27) vs $275.3M a year earlier, current and long-term (the balance sheets); GAAP diluted EPS $(0.06) vs $0.46; diluted shares 532.0M
+  Q1 FY10 outlook: Q1 FY10 revenue $800-850M ('For the first quarter of fiscal 2010, Adobe is targeting revenue of $800 million to $850 million.') against Q1 FY09's $786.4M: +1.7% to +8.1% YoY; display only: 'These targets lead to a first quarter diluted earnings per share target range of $0.21 to $0.25 on a GAAP basis, and an earnings per share target range of $0.34 to $0.39 on a non-GAAP basis.'; FY10 targets (Q4 FY09 release): no FY10 EPS target in numbers yet; no FY10 revenue target in numbers; the first quarter's range 'includes estimated revenue of approximately $78 million to $83 million from the Company’s Omniture Business Unit' (Omniture in, as published); the FY2010 GAAP operating margin of 24.0% is the reconciliation table's 'Fiscal 2010' row (no FY2010 revenue or EPS target in numbers); GAAP operating margin 24% (the reconciliation row 'GAAP operating margin | 24.0%', Q4 FY09 release), a guided step from FY09's 23.44%
+
+  FY2010E EPS check:  $3.100B × 23.8% pre-tax × (1−44.9%) ÷ 0.532B  =  $0.76  (FY2010E: no fiscal-year EPS target in numbers yet (the quarterly EPS targets are display only), FY09's $0.73 stands)
+  FY2012E BEAR check: $3.100B × 23.8% ÷ 0.536B  =  $0.76  (scenario $0.15)
+  FY2012E BULL check: $3.730B × 24.2% ÷ 0.536B  =  $0.93  (scenario $0.83)
+  Every 1pp of pre-tax margin ≈ $0.032 EPS ≈ $1.09/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -25.0%    ≥-5.0%    ≥15.0%    ≥31.0%    -17.3%  ⚠ BEAR  █░░░
+  Deferred revenue growth               -49.0%   ≥-11.0%    ≥27.0%   ≥141.0%    +15.6%  ◦ BASE  ██░░
+  Gross margin change                 -1240.0bp  ≥-560.0bp  ≥120.0bp  ≥410.0bp  -142.7bp  ◦ BASE  ██░░
+  Opex growth less revenue             +29.0pp   ≤15.0pp    ≤1.0pp  ≤-12.0pp    +9.6pp  ◦ BASE  ██░░
+  Operating margin change             -3440.0bp  ≥-1560.0bp  ≥310.0bp  ≥1160.0bp   +56.0bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.01 / 4.00  (back-solved from $34.38 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.20  →  Adj composite 1.50  →  Gap -1.51  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY09 revenue -17.7%, gross margin 89.9%; Q4 deferred revenue +15.6% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 47.1x FY10E vs a 33.8x 10-yr median (83rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q1 FY10 revenue target (Q4 FY09 release) +1.7-8.1% vs a 13.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash, cash equivalents and short-term investments $1.905B (Q4 FY09), debt $1,000.0M (the balance sheet's long-term 'Debt' line), FY09 free cash flow $0.998B (net cash provided by operating activities $1,117.8M less purchases of property and equipment $119.6M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -17.3%    -25.0%   -7.7%  Creative and document software sales …
+  Deferred revenue growth               +15.6%    -49.0%  -64.6%  Maintenance and upgrade plans stop gr…
+  Gross margin change                 -142.7bp  -1240.0bp  -1097.3bp  Hosted services, OEM royalties or amo…
+  Opex growth less revenue              +9.6pp   +29.0pp  +19.4pp  R&D, sales and marketing and G&A do n…
+  Operating margin change              +56.0bp  -3440.0bp  -3496.0bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$11.43  (model)  /  $3.45 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: revenue went from -21.4% (Q3 FY09) to -17.3% YoY (Q4 FY09), +8.6% on the quarter before;
+  the bear case needs deferred revenue (+15.6% YoY now) and the operating
+  margin (-955.9bp now) giving way. A slowdown shows up in the next quarter's revenue target first, then in
+  deferred revenue and the operating margin.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.73  (FY2010E: no fiscal-year EPS target in numbers yet (the quarterly EPS targets are display only), FY09's $0.73 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2000 24.4x, 2001 27.2x, 2002 20.9x, 2003 20.7x, 2004 18.9x, 2005 21.8x, 2006 31.2x, 2007 25.7x, 2008 13.1x, 2009 21.9x, 2010 47.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $15.33/share
+  Current $34.38 vs Updated EPP $15.33:  +124%  ⚠ far above floor — large drawdown room
+  Bear $3.45 vs Updated EPP $15.33:  -77%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -5.0      +12.3   BASE floor (vs -17 now)
+  Deferred revenue growth                      -11.0      -26.6   BASE floor (vs +16 now)
+  Gross margin change                         -560.0     -417.3   BASE floor (vs -143 now)
+  Opex growth less revenue                      15.0       +5.4   BASE floor (vs +10 now)
+  Operating margin change                    -1560.0    -1616.0   BASE floor (vs +56 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.73 × (1+4.8%)² = $0.80
+  At 33x P/E (conservative):  $26.47/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $26.47  (▼7.91 from $34.38)
+  Conservative total return:  -23% over 2yr  = -12%/yr
+
+  4.8% EPS growth is what is left once the premium multiple (47.1x)
+  mean-reverts to 33x. Breakeven at 33x needs FY2012E EPS of $1.04,
+  i.e. 19.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $15.70  –  $38.20  (at 83th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         43% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.20
+  1-sigma range (1yr):  $19.73  –  $49.03  ($34.38 ± 43%)
+  2-sigma range (1yr):  $5.09  –  $63.67
+  ────────────────────────────────────────────────────────────
+  Bear $3.45 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  A software company priced on its growth: the stock is +115% off its March
+  low (52 weeks) while revenue went from -21.4% (Q3 FY09) to -17.3% YoY (Q4 FY09), +8.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.15   23.0x  $   3.45    29.4%      4.5%   +24.9pp  EPS -54.1%/yr (worst year FY00-FY09, capped at 0%); P/E to its 10th pct
+  BASE        0.83   33.8x  $  28.05    52.7%     15.8%   +36.9pp  EPS +6.8%/yr (Q1 FY10 target YoY + margin + buyback); P/E at its 10-yr median
+  BULL        0.83   44.5x  $  36.93    15.1%     55.0%   -39.9pp  EPS +6.8%/yr (FY00-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.66   50.4x  $  83.66     2.9%     24.7%   -21.9pp  EPS +50.8%/yr (best 2-yr run FY00-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $23.74  /  Market EV: $45.57  /  Current: $34.38
+  Conservative EV (2yr, ④): $26.47 + $0.00 divs = $26.47 total value
+  Downside (→ Bear $3.45): 90.0%   Upside (→ Bull $36.93): 7.4%   Ratio B 12.13x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $34.38 the market needs $45.47 in two years —
+  above the BULL case. That is a market composite of 3.01 against a model
+  read of 1.50: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      12.13x    +124%    -1.51  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     4.10x    +124%    -0.94  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +124%    -1.74  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          8.40x    +124%    -1.46  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         21.25x    +124%    -1.55  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            12.13x    +124%    -1.21  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                12.13x     +96%    -1.41  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   12.13x    +124%    -1.37  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 FY10 print (March) — revenue against the Q1 FY10 revenue target (Q4 FY09 release): +1.7-8.1% YoY
+  (2) Deferred revenue — +15.6% YoY in Q4 FY09: maintenance and upgrade plans billed ahead of revenue
+  (3) A numeric FY10 EPS target — none yet (quarterly targets only)
+  (4) Operating expenses — R&D, sales and marketing and G&A -7.7% against revenue -17.3% in Q4 FY09 (+9.6pp)
+  (5) Capital structure at 47x — repurchases $0.35B in FY09 (purchases of treasury stock); no dividend
+  ✕ AVOID  |  EPP floor $15.33  |  ADD below ~$23.84  |  TRIM above $36.93
+════════════════════════════════════════════════════════════════════════
+

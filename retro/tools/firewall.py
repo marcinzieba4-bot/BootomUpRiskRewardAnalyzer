@@ -2119,7 +2119,13 @@ try:
             if g.get("level_stated"):
                 x.update(level_m=[0.5, 0.6], yoy_pct=[-99, -98], quote="PLANTED", display="PLANTED", prior_label="PLANTED")
             if g.get("eps_guide") is not None:
-                x.update(eps_guide=[0.01, 0.02], eps_quote="PLANTED", eps_guide_note="PLANTED", eps_non_gaap="PLANTED")
+                x.update(eps_guide=[0.01, 0.02], eps_quote="PLANTED", eps_guide_note="PLANTED", eps_non_gaap="PLANTED", eps_row="PLANTED")
+            if g.get("outlook_elsewhere"):      # (ADBE 2010-2013) targets posted on the website, not filed
+                x.update(outlook_elsewhere="PLANTED")
+                f["guides"].append({"fy": g["fy"], "published": later, "source": g["source"], "doc": "PLANTED", "quarter": g["quarter"],
+                                    "level_stated": True, "level_m": [0.5, 0.6], "prior_label": "PLANTED", "prior_sales_m": 1.0,
+                                    "prior_source": g["source"], "prior_row": "PLANTED", "yoy_pct": [-50.0, -40.0], "quote": "PLANTED",
+                                    "display": "PLANTED", "note": "PLANTED"})
             if g.get("rev_guide_pct") is not None:
                 x.update(rev_guide_pct=[-99, -98], rev_quote="PLANTED")
             if g.get("op_margin_guide_pct") is not None:
@@ -2143,6 +2149,14 @@ try:
         v["eps_normalized"] = {y: 0.01 for y in v["eps_normalized"]}
         v["revenue_usd_b"] = {**{y: 0.01 for y in v["revenue_usd_b"]}, "2099": 0.01}
         v["diluted_shares_m"] = {**{y: 1.0 for y in v["diluted_shares_m"]}, "2099": 1.0}
+        for k in ("cloud_quote", "cloud_trend_quote", "published_note"):       # (ADBE 2010-2013) the 10-K's cloud words
+            if k in v:
+                v[k] = "PLANTED"
+        # (ADBE 2010-2013) every fiscal year end whose source is published on or after CUTOFF moved two weeks earlier
+        fc = f["fiscal_calendar"]
+        for y, e in list(fc["fy_ends"].items()):
+            if f["sources"][fc["fy_end_sources"][y]]["published"] >= cutoff:
+                fc["fy_ends"][y] = (dt.date.fromisoformat(e) - dt.timedelta(days=14)).isoformat()
     if TICKER == "NFLX":   # a later guide for every quarter and fiscal year guided before CUTOFF (the latest guide for a field wins) with
                            # absurd values, then a later loss range for every guided year; absurd full-year actuals on the planted print
                            # for the year after the latest vintage (or Q4 print) before CUTOFF; a later vintage excluding a year, with

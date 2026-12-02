@@ -32,6 +32,14 @@ The kind is DURABLE: no 10-K of the range calls the business cyclical. No disrup
 company in 2008-2009 (OFFSHORE, the one theme live, is scoped to IT services), so the builder refuses events until a theme encoding is
 decided; it also refuses a dividend, a change of company name and a distribution, none of which occurs.
 
+From 2010 (retro/README.md, "ADBE 2010-2013"): the same rules on the FY2009-FY2012 10-Ks and the Q1 FY10 to Q4 FY13 releases. A release
+that files no target and says the targets were posted on the company's website with the prepared remarks (the Q4 FY12 to Q3 FY13
+releases) is a guide with 'outlook_elsewhere' and no field: the next quarter takes the latest quarter's revenue growth and the fiscal year
+the last full year's EPS (the V outlook_elsewhere and CRM unfiled-guidance reading). From CLOUD's live date (2012-10-30) two registry
+themes are live, neither scoped to Adobe's business (OFFSHORE: IT services; CLOUD: on-premise hardware, storage, legacy databases and
+data-center outsourcing); the "why" quotes each scope and the 10-K's own cloud words (Adobe's own SaaS delivery model), and the watch
+list stays empty (the CRM reading; text only).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Adobe released after the close, so a print is dated the next trading day.
 
@@ -69,7 +77,9 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "quarter", "level_stated", "le
               "prior_row", "yoy_pct", "quote", "display", "note",
               "rev_guide_pct", "rev_quote",                              # the fiscal-year revenue growth target (the segment bridge)
               "op_margin_guide_pct", "margin_quote", "margin_row",       # the fiscal-year GAAP operating margin target (a guided step)
-              "eps_guide", "eps_quote", "eps_guide_note", "eps_non_gaap"}  # the fiscal-year GAAP EPS target range
+              "eps_guide", "eps_quote", "eps_guide_note", "eps_non_gaap",  # the fiscal-year GAAP EPS target range
+              "eps_row",                                                 # the reconciliation table's row for that range (checked)
+              "outlook_elsewhere"}                                       # targets posted on the website, not filed: no field
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"rev": (-25, -5, 15, 31), "deferred": (-49, -11, 27, 141), "gross_margin": (-1240, -560, 120, 410),
                      "opex_gap": (29, 15, 1, -12), "op_margin": (-3440, -1560, 310, 1160)}
@@ -272,7 +282,10 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label_short = f"{fy_e} EPS, guide midpoint (${_eps_rng(ge['eps_guide'])}, {ge['doc']})"
     else:      # no fiscal-year EPS target yet (the quarterly targets are display only): the last full year's EPS stands
         eps_now = eps_hist[last_fy]
+        ew_fy = next((g for g in reversed(fy_guides) if g.get("outlook_elsewhere")), None)
         why = (f"the EPS target (${_eps_rng(ge['eps_guide'])}, {ge['doc']}) is not positive, which has no P/E" if loss_guide
+               else f"no fiscal-year EPS target in a filing (the {ew_fy['doc']} says the targets were posted on the company's website, "
+                    "not filed)" if ew_fy
                else "no fiscal-year EPS target in numbers yet (the quarterly EPS targets are display only)")
         eps_label = eps_label_short = f"{fy_e}: {why}, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
     # ── forward revenue growth: the latest numeric target for the quarter after the latest print, as growth on the year-ago quarter;
@@ -288,11 +301,15 @@ def build(as_of, facts, raw, spx, engine, out):
                   f"{_range(fwd)} YoY; display only: '{g['display']}'" + (f"; {g['note']}" if g.get("note") and g["fy"] != cur_fy else ""))
         guide_ids = [g["source"], g["prior_source"]]
     else:
+        ew = [g for g in facts["guides"] if g["published"] <= as_of and g.get("quarter") == next_q and g.get("outlook_elsewhere")]
         fwd = [latest["sales_pct"]] * 2
-        fwd_label = f"{latest['quarter']} revenue growth (no {next_q} target in numbers)"
+        fwd_label = (f"{latest['quarter']} revenue growth (no {next_q} target in a filing)" if ew
+                     else f"{latest['quarter']} revenue growth (no {next_q} target in numbers)")
         fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
-        q_text = f"{next_q}: no revenue target in numbers; the latest quarter's revenue growth stands in (the UNP rule)"
-        guide_ids = []
+        q_text = (f"{next_q}: no revenue target in a filing ('{ew[-1]['outlook_elsewhere']}', {ew[-1]['doc']}: the targets are on the "
+                  "company's website, not filed, so unused); the latest quarter's revenue growth stands in (the UNP rule)" if ew
+                  else f"{next_q}: no revenue target in numbers; the latest quarter's revenue growth stands in (the UNP rule)")
+        guide_ids = [ew[-1]["source"]] if ew else []
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     last_rev = rev[max(rev)]
     fy_prev = f"FY{max(rev) % 100:02d}"
@@ -358,10 +375,18 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  deferred revenue and the operating margin.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, live, "a theme with no encoding is live: decide its encoding first")
-    why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a software company on this date (OFFSHORE, the one "
-           "theme live, is scoped to IT services; Adobe sells software licenses, not delivery hours), so the watch list is empty and "
-           "these words stay here (the PEP obesity rule)")
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, live, "a theme with no encoding is live: decide its encoding first")
+    if len(live) == 1:
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a software company on this date (OFFSHORE, the one "
+               "theme live, is scoped to IT services; Adobe sells software licenses, not delivery hours), so the watch list is empty and "
+               "these words stay here (the PEP obesity rule)")
+    else:      # CLOUD live (2012-10-30): out of scope, Adobe's own cloud words quoted (text only)
+        assert h.get("cloud_quote"), (as_of, "CLOUD is live: the vintage needs its 10-K's cloud words")
+        scopes = "; ".join(f"{k}: '{sc}'" for _, k, sc in live)
+        why = (h["why"] + f"; two disruption themes in taxonomy_eras.json are live on this date, neither scoped to Adobe's business ({scopes}): "
+               f"Adobe sells creative, document and marketing software, not delivery hours, hardware, storage, databases or data-center "
+               f"outsourcing, and the {h['published_note']}'s own cloud words are its own delivery model ('{h['cloud_quote']}' "
+               f"'... {h['cloud_trend_quote']}'), so the watch list is empty and these words stay here (the CRM reading)")
     cat4 = (f"(4) Operating expenses — R&D, sales and marketing and G&A {latest['opex_pct']:+.1f}% against revenue "
             f"{latest['sales_pct']:+.1f}% in {latest['quarter']} ({latest['opex_gap_pp']:+.1f}pp)")
 

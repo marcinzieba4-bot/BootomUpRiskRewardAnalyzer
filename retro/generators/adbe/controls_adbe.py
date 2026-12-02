@@ -4,6 +4,8 @@ of the range, and require that no model dated before the fact's publication chan
 after it changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/adbe/controls_adbe.py [--from 2006-09-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
+    python3 retro/generators/adbe/controls_adbe.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 --built
+      (--built: the weekly dates built in staging/retrospective/ADBE between START and END, as the yearly ranges chose them)
 
 Each print's deferred revenue is raised (its raw figure, the derived fields re-derived) and its quarter EPS raised by $0.01, each
 Q4 print's full-year EPS by $0.10, each vintage's last-year EPS and revenue, each next-quarter revenue range by $50M (re-derived),
@@ -29,11 +31,13 @@ ap.add_argument("--from", dest="frm", default="2006-09-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--built", action="store_true")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = B.load_series("ADBE"), B.load_series("^GSPC")
-dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
+dates = (sorted(d for d in os.listdir(B.OUT) if a.start <= d <= a.end) if a.built
+         else B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"]))
 tmp = tempfile.mkdtemp()
 
 
@@ -79,8 +83,9 @@ for i, v in enumerate(facts0["history_vintages"]):
 for i, g in enumerate(facts0["guides"]):
     if not inside(g):
         continue
-    cs.append((f"{g['quarter']} revenue range of {g['published']} ({g['doc']}), +$50M", g["published"],
-               lambda f, i=i: bump_range(f["guides"][i])))
+    if g.get("level_m"):     # a guide with 'outlook_elsewhere' has no range (no field)
+        cs.append((f"{g['quarter']} revenue range of {g['published']} ({g['doc']}), +$50M", g["published"],
+                   lambda f, i=i: bump_range(f["guides"][i])))
     if g.get("eps_guide") is not None:
         cs.append((f"FY{g['fy']} GAAP EPS range of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["guides"][i].update(eps_guide=[round(x + 0.10, 2) for x in f["guides"][i]["eps_guide"]])))

@@ -42,3 +42,54 @@ met the class's expectation (CHEAP: clear the 15%/yr hurdle or beat the benchmar
 ## Not concluded
 
 Two years of one stock mostly test "buy lower" (retro/README.md, "Scoring a single stock"); none of the above is a rule.
+
+# ADBE retrospective, 2010-2013: findings (HINDSIGHT)
+
+Computed from `outcome.json` after all 209 models of 2010-01-08 to 2013-12-31 were built, validated, committed and firewall-tested
+(retro/README.md, "ADBE 2010-2013"). Hypotheses for the live model, never inputs: no rule, parameter or encoding changes because of them.
+
+## The numbers
+
+Medians by class and half-year (`retro/generators/adbe/findings_tables.py --from 2010-01-01 --to 2013-12-31`):
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 127 | +20.1 | +4.9 | +85.9 | +44.4 | +131.6 | +72.7 | +52.8 | -17.2 | 92/127 |
+| FAIR | 22 | +57.5 | +34.3 | +88.1 | +48.2 | +124.2 | +87.9 | +74.6 | -17.2 | 0/22 |
+| RICH | 60 | +25.1 | +10.1 | +59.5 | +38.0 | +83.7 | +54.7 | +39.7 | -17.2 | 24/60 |
+| 2010 H1 | 25 | -0.1 | -19.4 | -3.6 | -27.5 | +23.7 | -23.9 | -12.2 | -37.4 | 24/25 |
+| 2010 H2 | 27 | -5.8 | -10.7 | +15.9 | -10.1 | +84.9 | +33.4 | +8.3 | -36.7 | 4/27 |
+| 2011 H1 | 25 | -3.9 | -8.9 | +25.4 | -0.9 | +90.3 | +39.9 | +2.4 | -36.7 | 12/25 |
+| 2011 H2 | 27 | +27.7 | +5.8 | +95.9 | +47.6 | +160.8 | +89.7 | +62.8 | -15.1 | 27/27 |
+| 2012 H1 | 26 | +31.9 | +13.2 | +100.7 | +56.7 | +133.5 | +73.7 | +61.0 | -14.1 | 26/26 |
+| 2012 H2 | 27 | +57.9 | +28.0 | +110.7 | +64.8 | +156.2 | +100.9 | +88.9 | -16.1 | 23/27 |
+| 2013 H1 | 25 | +54.4 | +33.7 | +83.4 | +46.1 | +117.4 | +79.8 | +67.1 | -17.2 | 0/25 |
+| 2013 H2 | 27 | +30.6 | +13.3 | +64.0 | +42.5 | +102.4 | +69.3 | +46.1 | -17.2 | 0/27 |
+| all | 209 | +25.5 | +7.8 | +70.0 | +41.9 | +112.3 | +70.3 | +52.1 | -17.2 | 116/209 |
+
+2-year scenario landing by class: CHEAP BASE 94, CHEAP BULL 33, FAIR BASE 2, FAIR BULL 20, RICH BASE 19, RICH BULL 37, RICH XBULL 4
+
+By class and year (2-year total return median, against SPY, call hits): 2010 RICH 24 dates -3.8% (-27.6 points), 24 of 24 hits; 2010
+CHEAP 26 +16.7% (-9.4), 4 of 26; 2011 CHEAP 52 +47.5% (+21.5), 39 of 52; 2012 CHEAP 49 +104.1% (+62.1), 49 of 49; 2012 FAIR 4 +99.9%;
+2013 FAIR 16 +87.2% (+49.7), 0 of 16; 2013 RICH 36 +66.2% (+42.2), 0 of 36 (32 landed on BULL, 4 on XBULL).
+
+## What the series suggests (hypotheses)
+
+- **The rollover rule was right in 2010 and wrong in 2013.** In 2010 FY09's depressed $0.73 stood with no FY2010 EPS target and called
+  RICH on 24 dates, all correct (the stock went nowhere). In 2013 the unfiled-target weeks left FY12's $1.66 and the quarters' falling
+  revenue (Creative Cloud moving perpetual revenue to ratable subscriptions) as the inputs, and every RICH and FAIR date of 2013 missed:
+  the stock rose 66-87% over two years. GAAP EPS and reported revenue both fell during a business-model transition that the market priced
+  on subscriptions and deferred revenue. Hypothesis: a model shift to ratable revenue depresses every input the method reads at once;
+  whether a deferred-revenue or recurring-revenue override belongs in a later method version must be tested on other tickers' transitions,
+  never fitted on ADBE.
+- **The deferred revenue signal saw it but carried little weight.** Deferred revenue grew 16-34% through 2013 while revenue fell; the
+  signal sat at BASE under the 1997-2006 thresholds (a 141% XBULL from the Macromedia year). Every signal at XBULL moves 36 classes, all in
+  2012-12 to 2013-09, toward the right side.
+- **CHEAP paid from 2011.** The 101 CHEAP dates of 2011-2012 returned a median +47.5% and +104.1% over two years, 88 of 101 hits; the CHEAP
+  dates of 2010 (on FY10's growth ranges) only +16.7%, under SPY.
+- **The unfiled targets cost nothing measurable here,** but they were not read, so the comparison is open (0% BASE in those weeks moves 2
+  classes).
+
+## Not concluded
+
+Four years of one stock, through one business-model transition; none of the above is a rule.
