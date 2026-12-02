@@ -44971,6 +44971,10 @@ Controls and checks (before any outcome):
   Services sums in millions (computed, not printed by the releases).
 - **Regression:** the 105 models of 2008-2009 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
   firewall tool gains IBM plants, `taxonomy_eras.json` one term).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes
+  at all 26 cutoffs (every print, vintage, bound and dividend date of the range, CLOUD's 2012-10-30 and 2014-01-01: 107 to 314
+  dates each), 0 files changed and no planted text. Its IBM plants now also cover a later vintage's cloud reading (acknowledged,
+  every quote planted), its offshore factor wording and a flipped kind.
 
 Seen in the build (method behaviour, not tuned). The window holds ten years of IBM's own P/E, its median falling from 19.1x to 13.6x
 as 2000-2003's multiples leave it:
