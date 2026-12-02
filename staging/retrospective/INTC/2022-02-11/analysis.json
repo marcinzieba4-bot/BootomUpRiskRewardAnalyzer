@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "INTC",
+ "company": "Intel Corporation",
+ "as_of": "2022-02-11",
+ "price_date": "2022-02-11",
+ "price": 47.63,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); semiconductor signals with Intel's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Our product offerings provide end-to-end solutions, scaling from edge computing to 5G networks, the cloud, and the emerging fields of AI and autonomous driving, to serve an increasingly smart and connected world.' 'Our products are used in different market segments, and demand for our products varies within or among them.' 'We face intense competition across our product portfolio from companies offering platform products, such as AMD and Qualcomm; accelerator products such as GPUs, including those offered by NVIDIA; other accelerator products such as ASICs, application-specific standard products, and FPGAs; memory and storage products; connectivity and networking products; and other semiconductor products.' (FY2021 10-K); CYCLICAL: the FY2021 10-K says of the PC industry its largest business sells into, 'however, the PC industry has been highly cyclical in the past, and these growth expectations may not materialize or we may fail to capitalize on them.' (read as its own business's cycle, the TMO FY2019 rule and the FY2020 10-K's reading continued; label only); its other 'cyclical' words are the market conditions behind its inventory valuation (the INTC FY2019 reading); of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and the others are read on the FY2021 10-K's own words, each out of scope, so the watch list is empty: CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): the FY2021 10-K names the shift of workloads to the cloud ('The shift of data center workloads to the cloud has also adversely affected, and may continue to affect, sales to enterprise and government market segment customers when end users have elected to migrate workloads.') and the cloud service providers among Intel's own customers ('Market segments include cloud service providers, enterprise and government, and communications service providers.'): a shift between Intel's own customers, not a substitute for its products (the AVGO FY2012 and NVDA FY2013 reading); ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): the FY2021 10-K does not name e-commerce; STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): the FY2021 10-K does not name streaming; ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): the FY2021 10-K's climate words are a regulatory cost of Intel's own manufacturing ('Regulations in response to climate change could result in increased manufacturing costs associated with air pollution requirements.'), not reserves or refining it holds (the TRGP and WMB reading); EV (live from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'): the FY2021 10-K's one electric vehicle is Mobileye's own robotaxi ('We unveiled the Mobileye Robotaxi, a production-grade self-driving electric vehicle, with mobility rider services and MaaS platform, as well as mobility intelligence, tele-operations and data services by Moovit.'), and its automotive words are Mobileye's driver assistance and autonomous driving ('Mobileye is a global leader in driving assistance and self-driving solutions.'), sold to automakers whatever the powertrain, not an ICE powertrain, parts or fuel business; CRYPTO (live from 2020-10-21, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): the FY2021 10-K does not name cryptocurrency, bitcoin or blockchain (its 'crypto' words are a processor feature, cryptographic acceleration), and Intel is no payments network, bank, exchange or remittance business",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Our product offerings provide end-to-end solutions, scaling from edge computing to 5G networks, the cloud, and the emerging fields of AI and autonomous driving, to serve an increasingly smart and connected world.' 'Our products are used in different market segments, and demand for our products varies within or among them.' 'We face intense competition across our product portfolio from companies offering platform products, such as AMD and Qualcomm; accelerator products such as GPUs, including those offered by NVIDIA; other accelerator products such as ASICs, application-specific standard products, and FPGAs; memory and storage products; connectivity and networking products; and other semiconductor products.' (FY2021 10-K); CYCLICAL: the FY2021 10-K says of the PC industry its largest business sells into, 'however, the PC industry has been highly cyclical in the past, and these growth expectations may not materialize or we may fail to capitalize on them.' (read as its own business's cycle, the TMO FY2019 rule and the FY2020 10-K's reading continued; label only); its other 'cyclical' words are the market conditions behind its inventory valuation (the INTC FY2019 reading); of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and the others are read on the FY2021 10-K's own words, each out of scope, so the watch list is empty: CLOUD (live from 2012-10-30, scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'): the FY2021 10-K names the shift of workloads to the cloud ('The shift of data center workloads to the cloud has also adversely affected, and may continue to affect, sales to enterprise and government market segment customers when end users have elected to migrate workloads.') and the cloud service providers among Intel's own customers ('Market segments include cloud service providers, enterprise and government, and communications service providers.'): a shift between Intel's own customers, not a substitute for its products (the AVGO FY2012 and NVDA FY2013 reading); ECOMMERCE (live from 2015-01-01, scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'): the FY2021 10-K does not name e-commerce; STREAMING (live from 2015-08-04, scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'): the FY2021 10-K does not name streaming; ENERGY_TRANSITION (live from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): the FY2021 10-K's climate words are a regulatory cost of Intel's own manufacturing ('Regulations in response to climate change could result in increased manufacturing costs associated with air pollution requirements.'), not reserves or refining it holds (the TRGP and WMB reading); EV (live from 2020-01-01, scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'): the FY2021 10-K's one electric vehicle is Mobileye's own robotaxi ('We unveiled the Mobileye Robotaxi, a production-grade self-driving electric vehicle, with mobility rider services and MaaS platform, as well as mobility intelligence, tele-operations and data services by Moovit.'), and its automotive words are Mobileye's driver assistance and autonomous driving ('Mobileye is a global leader in driving assistance and self-driving solutions.'), sold to automakers whatever the powertrain, not an ICE powertrain, parts or fuel business; CRYPTO (live from 2020-10-21, scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'): the FY2021 10-K does not name cryptocurrency, bitcoin or blockchain (its 'crypto' words are a processor feature, cryptographic acceleration), and Intel is no payments network, bank, exchange or remittance business. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.23x; +9% to EPP floor; model-vs-market gap +0.10; conservative 2yr +29%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.23,
+  "ratio_b_fmt": "0.23x",
+  "epp": 43.74,
+  "epp_gap_pct": 8.9,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.0,
+  "sca": 0.15,
+  "adj_composite": 2.15,
+  "market_composite": 2.05,
+  "adj_gap": 0.1,
+  "valuation": "FAIRLY VALUED",
+  "cons_return_2yr": 28.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.83,
+    "pe": 10.2,
+    "price": 39.07,
+    "desc": "EPS -11.3%/yr (worst year FY12-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.44,
+    "pe": 12.2,
+    "price": 54.17,
+    "desc": "EPS -4.4%/yr (Q1 2022 guide YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.84,
+    "pe": 14.4,
+    "price": 84.1,
+    "desc": "EPS +9.6%/yr (FY12-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 11.5,
+    "pe": 17.4,
+    "price": 200.1,
+    "desc": "EPS +53.8%/yr (best 2-yr run FY12-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.1,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.1,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.41,
+   "epp_gap_pct": 8.9,
+   "adj_gap": -0.15,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.19,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.29,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.23,
+   "epp_gap_pct": -18.3,
+   "adj_gap": 0.3,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 8.9,
+   "adj_gap": 0.39,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 28.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "INTC (retrospective, 2022-02-11) ◉ BUY — Ratio B 0.23x (18.0% downside to Bear $39.07 / +76.6% upside to Bull $84.10) | Adj composite 2.15 vs market 2.05: gap +0.10 [FAIRLY VALUED] | +9% above the EPP floor $43.74 (9x FY22E $4.86) | Conservative 2-yr case: +28.8% total (+14.4%/yr) | At 9.8x FY22E the 15% hurdle price $62.99 sits between the BASE and BULL cases; revenue +2.8% YoY in Q4 2021, forward revenues -7% (Q1 2022 revenue guide (Q4 2021 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "IC82",
+   "published": "2017-02-17",
+   "filed": "accepted 2017-02-17 08:37 ET, before the open",
+   "title": "Intel FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086317000012/0000050863-17-000012.txt",
+   "supports": "history vintage FY2016 (Item 6: 2012-2016); the 'why'"
+  },
+  {
+   "id": "IC88",
+   "published": "2018-02-16",
+   "filed": "accepted 2018-02-16 08:31 ET, before the open",
+   "title": "Intel FY2017 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086318000007/0000050863-18-000007.txt",
+   "supports": "history vintage FY2017 (Item 6: 2013-2017); the 'why'"
+  },
+  {
+   "id": "IC93",
+   "published": "2019-02-01",
+   "filed": "accepted 2019-02-01 09:00 ET, before the open",
+   "title": "Intel FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086319000007/0000050863-19-000007.txt",
+   "supports": "history vintage FY2018 (Item 6: 2014-2018); the 'why'"
+  },
+  {
+   "id": "IC98",
+   "published": "2020-01-24",
+   "filed": "accepted 2020-01-23 18:39 ET, after the close: counts from 2020-01-24",
+   "title": "Intel FY2019 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086320000011/0000050863-20-000011.txt",
+   "supports": "history vintage FY2019 (Item 6: 2015-2019); the 'why'"
+  },
+  {
+   "id": "IC104",
+   "published": "2021-01-22",
+   "filed": "accepted 2021-01-21 19:06 ET, after the close: counts from 2021-01-22",
+   "title": "Intel FY2020 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086321000010/0000050863-21-000010.txt",
+   "supports": "history vintage FY2020 (Item 6: 2016-2020); the 'why'"
+  },
+  {
+   "id": "IC110",
+   "published": "2022-01-27",
+   "filed": "accepted 2022-01-26 18:34 ET, after the close: counts from 2022-01-27",
+   "title": "Intel FY2021 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086322000007/0000050863-22-000007.txt",
+   "supports": "history vintage FY2021 (statements of income: 2019-2021); the 'why'"
+  },
+  {
+   "id": "IC109",
+   "published": "2022-01-27",
+   "filed": "accepted 2022-01-26 16:08 ET, after the close: counts from 2022-01-27",
+   "title": "Intel fourth-quarter 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086322000006/0000050863-22-000006.txt",
+   "supports": "the Q4 2021 print, FY2021, the Q1 2022 outlook and the quarterly dividend the board declared"
+  },
+  {
+   "id": "IC108",
+   "published": "2021-10-22",
+   "filed": "accepted 2021-10-21 16:09 ET, after the close: counts from 2021-10-22",
+   "title": "Intel third-quarter 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086321000037/0000050863-21-000037.txt",
+   "supports": "the Q3 2021 print, the Q4 2021 and full-year 2021 outlook"
+  },
+  {
+   "id": "IC106",
+   "published": "2021-04-23",
+   "filed": "accepted 2021-04-22 16:05 ET, after the close: counts from 2021-04-23",
+   "title": "Intel first-quarter 2021 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/50863/000005086321000017/0000050863-21-000017.txt",
+   "supports": "the Q1 2021 print, the Q2 2021 and full-year 2021 outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-02-11",
+   "title": "Yahoo Finance daily prices, INTC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/INTC/history",
+   "supports": "close $47.63 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2012-02-13"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}

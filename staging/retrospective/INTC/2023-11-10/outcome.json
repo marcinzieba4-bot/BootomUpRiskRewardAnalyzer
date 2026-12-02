@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "INTC",
+ "as_of": "2023-11-10",
+ "computed": "2026-12-02",
+ "data_source": "Yahoo Finance daily closes + dividends (INTC, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2024-05-10",
+   "price": 29.85,
+   "dividends": 0.25,
+   "total_return_pct": -22.5,
+   "benchmark_total_return_pct": 19.0,
+   "excess_pct": -41.5,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2024-11-08",
+   "price": 26.2,
+   "dividends": 0.38,
+   "total_return_pct": -31.6,
+   "benchmark_total_return_pct": 37.4,
+   "excess_pct": -69.0,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2025-11-10",
+   "price": 38.45,
+   "dividends": 0.38,
+   "total_return_pct": -0.1,
+   "benchmark_total_return_pct": 57.9,
+   "excess_pct": -58.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2026-11-10",
+   "price": 58.13,
+   "dividends": 0.38,
+   "total_return_pct": 50.6,
+   "benchmark_total_return_pct": 75.2,
+   "excess_pct": -24.6,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2023-12-27",
+   "price": 50.76
+  },
+  "low": {
+   "date": "2025-04-08",
+   "price": 18.13
+  },
+  "max_drawdown_pct": -64.3,
+  "return_to_avg_price_m12_m24_pct": -38.0
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "TURNAROUND",
+   "risk": 4,
+   "why": "Intel: foundry turnaround with government stake; execution unproven, 5x run",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

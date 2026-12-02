@@ -91,11 +91,14 @@ FY_GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_center", "eps_pm", "ep
                  "op_income_row", "revenue_m", "revenue_row", "revenue_basis", "op_margin", "pending",
                  # (INTC 2018-2021) an 'Approximately' EPS point, the GAAP operating margin as stated, a gross margin instead (display
                  # only, no step), a one-off the guide's own words say it includes, and a release that gives no full-year guidance
-                 "eps_point", "op_margin_row", "op_margin_stated", "gross_margin_row", "one_off_in", "withdrawn"}
+                 "eps_point", "op_margin_row", "op_margin_stated", "gross_margin_row", "one_off_in", "withdrawn",
+                 "nongaap_why"}             # (INTC 2022-2026) what the guide's non-GAAP columns remove, in the guide's own year
 # (INTC 2014-2017) the live themes this builder has a reading for (OFFSHORE scoped to IT services; CLOUD from 2012-10-30; ECOMMERCE,
 # STREAMING and ENERGY_TRANSITION from 2015, read on each vintage's own words); any other needs its reading decided first
 THEME_READINGS = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",
-                  "EV", "CRYPTO"}           # (INTC 2018-2021) EV from 2020-01-01, CRYPTO from 2020-10-21
+                  "EV", "CRYPTO",           # (INTC 2018-2021) EV from 2020-01-01, CRYPTO from 2020-10-21
+                  "GENAI", "GLP1"}          # (INTC 2022-2026) GENAI from 2022-11-30, GLP1 from 2023-08-08: only on a vintage with its
+                                            # 'theme_reading' (every live theme read on its own 10-K's words)
 
 
 def fiscal_year_end(n):
@@ -418,11 +421,16 @@ def build(as_of, facts, raw, spx, engine, out):
             "next-quarter guide is BASE)"))
     elif fg and fg.get("op_margin") is None:   # (INTC 2018-2021) a gross margin guide: no step
         one = f"; the guide includes a one-off, as published ('{fg['one_off_in']}')" if fg.get("one_off_in") else ""
-        guide_text = guide_text.replace("{FYG}", (
-            f"{fy_now} outlook ({fg['doc']}), the GAAP column: '{fg['eps_row']}' (a point, {fy_e}){one}; '{fg['gross_margin_row']}' is "
-            "a gross margin, not an operating margin: no guided step (the AAPL gross-margin rule); the non-GAAP columns display only "
-            f"(they exclude the NAND business and remove recurring amortization); the fiscal-year revenue outlook ('{fg['revenue_row']}') "
-            "display only (the next-quarter guide is BASE)"))
+        head_ = (f"{fy_now} outlook ({fg['doc']}), the GAAP column: '{fg['eps_row']}' (a point, {fy_e}){one}; '{fg['gross_margin_row']}' is "
+                 "a gross margin, not an operating margin: no guided step (the AAPL gross-margin rule); ")
+        if fg.get("nongaap_why"):   # (INTC 2022-2026) the guide's own non-GAAP basis, and the revenue outlook's basis
+            tail_ = (f"{fg['nongaap_why']}; the fiscal-year revenue outlook ('{fg['revenue_row']}', {fg['revenue_basis']}) display only "
+                     "(the next-quarter guide is BASE)")
+        else:
+            tail_ = ("the non-GAAP columns display only "
+                     f"(they exclude the NAND business and remove recurring amortization); the fiscal-year revenue outlook ('{fg['revenue_row']}') "
+                     "display only (the next-quarter guide is BASE)")
+        guide_text = guide_text.replace("{FYG}", head_ + tail_)
     elif fg:   # (INTC 2014-2017) the fiscal-year outlook: GAAP EPS (above) and the guided operating margin, the GAAP operating income guide
              # over the year's guided revenue (the UNH derived-margin rule), stepped from the last full year's GAAP operating margin
         margin_guided, fy_margin_base = True, fg["op_margin"]
@@ -499,7 +507,15 @@ def build(as_of, facts, raw, spx, engine, out):
     company = h["company"]
     why = h["why"]
     cloud = json.load(open(TAXONOMY, encoding="utf-8"))["themes"]["CLOUD"]
-    if as_of >= cloud["live_from"] and h.get("cloud_market"):   # (INTC 2018-2021) the vintage's words on the shift to the cloud
+    taxo0 = json.load(open(TAXONOMY, encoding="utf-8"))["themes"]
+    if h.get("theme_reading"):   # (INTC 2022-2026) every live theme read on the vintage's own 10-K words, each out of scope
+        tr = h["theme_reading"]
+        live0 = sorted((t["live_from"], k, t["scope"]) for k, t in taxo0.items() if t["live_from"] <= as_of and k != "OFFSHORE")
+        assert all(k in tr for _, k, _ in live0), (as_of, "a live theme needs the vintage's reading", live0)
+        why = (f"{why}; of the themes in taxonomy_eras.json live on this date, OFFSHORE is scoped to IT services and the others are read "
+               f"on the FY20{vintages[-1]['fy_label'][2:]} 10-K's own words, each out of scope, so the watch list is empty: "
+               + "; ".join(f"{k} (live from {d}, scoped to '{sc}'): {tr[k]}" for d, k, sc in live0))
+    elif as_of >= cloud["live_from"] and h.get("cloud_market"):   # (INTC 2018-2021) the vintage's words on the shift to the cloud
         assert NO_THEME in why, as_of
         why = why.replace(NO_THEME, f"the one theme in taxonomy_eras.json live besides OFFSHORE (scoped to IT services) is CLOUD (live "
                           f"from {cloud['live_from']}, scoped to '{cloud['scope']}'), read as out of scope: the FY20{vintages[-1]['fy_label'][2:]} "
@@ -516,7 +532,8 @@ def build(as_of, facts, raw, spx, engine, out):
     live = sorted((t["live_from"], k, t["scope"]) for k, t in taxo.items() if t["live_from"] <= as_of)
     assert {k for _, k, _ in live} <= THEME_READINGS, (as_of, "a live theme needs its reading for Intel first", live)
     more = [(d, k, sc) for d, k, sc in live if k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")]
-    if more:   # (INTC 2014-2017) the themes live from 2015, read on the vintage's own words
+    assert h.get("theme_reading") or not {k for _, k, _ in live} & {"GENAI", "GLP1"}, (as_of, "GENAI and GLP1 need a theme_reading")
+    if more and not h.get("theme_reading"):   # (INTC 2014-2017) the themes live from 2015, read on the vintage's own words
         tw = h["theme_words"]
         named = [f"{k} (live from {d}, scoped to '{sc}')" for d, k, sc in more]
         named = named[0] if len(named) == 1 else ", ".join(named[:-1]) + " and " + named[-1]
