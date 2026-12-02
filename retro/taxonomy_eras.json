@@ -3425,6 +3425,76 @@
     "term": "RDNA",
     "first_seen": "2019-07-31",
     "note": "AMD's graphics architecture; first in an AMD filing in its 8-K of 2019-07-30 (the Q2 2019 release, accepted 16:21 ET, after the close), EDGAR full-text search under CIK 2488"
+   },
+   {
+    "term": "Creative Suite 4",
+    "first_seen": "2008-09-17",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 16 hits): the Q3 FY08 release, 8-K 0001104659-08-058994 accepted 2008-09-16 16:16 ET (after the close)"
+   },
+   {
+    "term": "CS4",
+    "first_seen": "2009-01-23",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 26 hits): the FY2008 10-K, 0000796343-09-000007 accepted 2009-01-23 15:10 ET (during the session)"
+   },
+   {
+    "term": "CS5",
+    "first_seen": "2009-09-17",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 19 hits): the SC TO-C 0001104659-09-054803 (the Omniture tender offer) accepted 2009-09-16 17:30 ET (after the close)"
+   },
+   {
+    "term": "Creative Suite 5",
+    "first_seen": "2010-06-23",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 24 hits): the Q2 FY10 release, 8-K 0001104659-10-034962 accepted 2010-06-22 16:15 ET (after the close)"
+   },
+   {
+    "term": "Creative Cloud",
+    "first_seen": "2011-11-09",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 247 hits): the 8-K 0001104659-11-062200 accepted 2011-11-08 17:03 ET (after the close)"
+   },
+   {
+    "term": "Adobe Analytics",
+    "first_seen": "2013-01-23",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 92 hits): the FY2012 10-K, 0000796343-13-000008 accepted 2013-01-22 17:31 ET (after the close)"
+   },
+   {
+    "term": "Experience Manager",
+    "first_seen": "2013-01-23",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 95 hits): the FY2012 10-K, 0000796343-13-000008 accepted 2013-01-22 17:31 ET (after the close)"
+   },
+   {
+    "term": "Document Cloud",
+    "first_seen": "2015-03-18",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 159 hits): the Q1 FY15 release, 8-K 0000796343-15-000077 accepted 2015-03-17 16:05 ET (after the close)"
+   },
+   {
+    "term": "Acrobat DC",
+    "first_seen": "2015-03-26",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 59 hits): the Q1 FY15 10-Q, 0000796343-15-000084 accepted 2015-03-25 16:02 ET (after the close)"
+   },
+   {
+    "term": "Adobe Sensei",
+    "first_seen": "2017-01-23",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 27 hits): the FY2016 10-K, 0000796343-17-000031 accepted 2017-01-20 16:14 ET (after the close)"
+   },
+   {
+    "term": "Experience Cloud",
+    "first_seen": "2017-06-21",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 106 hits): the Q2 FY17 release, 8-K 0000796343-17-000123 accepted 2017-06-20 16:06 ET (after the close)"
+   },
+   {
+    "term": "Experience Platform",
+    "first_seen": "2019-01-25",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 60 hits): the FY2018 10-K, 0000796343-19-000019 accepted 2019-01-25 06:24 ET (before the open)"
+   },
+   {
+    "term": "Adobe Express",
+    "first_seen": "2022-06-30",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 37 hits): the Q2 FY22 10-Q, 0000796343-22-000157 accepted 2022-06-29 16:12 ET (after the close)"
+   },
+   {
+    "term": "Adobe Firefly",
+    "first_seen": "2023-03-30",
+    "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 23 hits): the Q1 FY23 10-Q, 0000796343-23-000055 accepted 2023-03-29 17:15 ET (after the close)"
    }
   ]
  }
