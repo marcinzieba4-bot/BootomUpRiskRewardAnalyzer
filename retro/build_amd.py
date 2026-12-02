@@ -33,6 +33,11 @@ the week's last trading day, and the print meets its close (public before the op
 
 Output goes to staging/retrospective/AMD until the series is added to the archive (--out archive/retrospective/AMD).
 
+2014-2017 (retro/README.md, "AMD 2014-2017"): the history holds the ten fiscal years to the latest one, so a Q4 print's year drops the
+first year still in it (FY2004 from the Q4 2014 print, FY2005 from Q4 2015, FY2006 from Q4 2016; the 10-K vintages cut alike);
+ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on each 10-K's own words ('theme_reading') and are out of scope; the
+listing moves to NASDAQ on 2015-01-02 (the 'listings' record from the 8-K of 2014-12-09; display only).
+
 Usage
   python3 retro/build_amd.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_amd.py --weekly 2009-01-05 2009-12-31
@@ -249,6 +254,14 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_gross_margin=a["gross_margin"], prev_fy_sales_growth=a["sales_growth"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            old = sorted(k for k in h["revenue_usd_b"] if int(k) <= a["fy"] - 10)
+            if old:     # (AMD 2014-2017) the ten fiscal years to the latest one: the Q4 print's year drops the first (the HON,
+                        # UPS, WM and TMO rule; no 2008-2013 date holds more than ten)
+                for d in ("eps_normalized", "eps_excluded", "revenue_usd_b", "diluted_shares_m", "fiscal_year_ends"):
+                    h[d] = {k: v for k, v in h.get(d, {}).items() if int(k) > a["fy"] - 10}
+                h["eps_first_excluded"] = {k: v for k, v in h.get("eps_first_excluded", {}).items()   # an excluded year's note
+                                           if int(k) + 1 > a["fy"] - 10}                           # leaves with the year after it
+                h["extended"] += f'; FY{old[-1][2:]} leaves (the ten fiscal years to the latest one)'
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -362,13 +375,17 @@ def build(as_of, facts, raw, spx, engine, out):
     # FY2012 reading, so CLOUD is out of scope and the watch list stays empty)
     why = h["why"]
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD"}, (as_of, "a live theme needs its scope reading for AMD first", live)
+    # (AMD 2014-2017) ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) are read on the vintage's
+    # own 10-K words ('theme_reading'): none names AMD's business, so each is out of scope and the watch list stays empty
+    later = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")
+    assert {k for _, k, _ in live} <= {"OFFSHORE", "CLOUD", *later}, (as_of, "a live theme needs its scope reading for AMD first", live)
     if [k for _, k, _ in live] != ["OFFSHORE"]:
         assert h.get("cloud_quote"), (as_of, "CLOUD is live: the vintage needs its cloud reading")
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        readings = "".join(f"; {k}: {h['theme_reading'][k]}" for _, k, _ in live if k in later)
         why += ("; no disruption theme in the registry is live for a microprocessor and graphics maker on this date (of the live "
                 f"themes, {scopes}; the {h['cloud_doc']} names cloud computing only as a market AMD's server processors serve: "
-                f"'{h['cloud_quote']}', the NVDA FY2013 and AVGO FY2012 reading), so the watch list is empty")
+                f"'{h['cloud_quote']}', the NVDA FY2013 and AVGO FY2012 reading{readings}), so the watch list is empty")
     elif "no disruption theme" not in why:
         why += ("; no disruption theme in taxonomy_eras.json is live for a microprocessor and graphics maker on this date (OFFSHORE "
                 "is scoped to IT services)")
