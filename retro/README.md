@@ -45164,6 +45164,163 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/IBM/FINDINGS.md` ("2014-2017"): hypotheses, never inputs.
 
+### IBM 2018-2021
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for IBM, 2018-2021. same rules as before"); the code is
+the branch `claude/happy-thompson-r1il85` (fc3dea05, "Merge IBM 2014-2017"), as the coordinating session named it; nothing else was
+merged in. Built in a new session without opening the 2008-2017 outcomes or findings (`staging/retrospective/IBM/FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); no IBM profile in `data/business_profiles.json`, `scripts/quality_classify.py` or
+`reports/*.json` was opened, and nothing of ADBE, INTC or AMD (built beside it) was read. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py fetch 51143 <dir> --from 2018-01-01 --to 2021-12-31 --forms 8-K 10-K 10-K/A 8-K/A 10-Q
+python3 -I retro/generators/ibm/gen_ibm_1821.py --filings <dir> --facts-in <the 2008-2017 sheet>   # -> retro/facts/IBM.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ibm_1821.json                                    # 311/311
+python3 retro/build_ibm.py --weekly 2018-01-01 2021-12-31                                          # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/ibm/controls_ibm.py --from 2017-10-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/ibm/sens_ibm_1821.py <scratch>
+```
+
+**A full-data batch.** On 2026-12-02 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K Item
+2.02: the comparative financial results, the revenue sentence of the highlights, the full-year expectations; for Q4 the twelve-month
+columns); the CFO's prepared remarks and 2018 expectations (the 8-K of 2018-01-19); Exhibit 13 (the five-year comparison to FY2019, the
+statement of earnings, the segment reconciliation, the segment revenue table, the statement of cash flows, the tax reform and structural
+actions notes) and Items 1 and 1A (the business model, the competitors, the risk factors, the cloud words, and the e-commerce, streaming,
+climate, oil, electric vehicle, crypto and blockchain words) of the FY2017-FY2020 10-Ks; the dividend notes of the Q1 10-Qs of 2018-2021;
+and the Kyndryl 8-Ks (2020-10-08, 2021-10-04, 2021-10-12, 2021-11-04, 2021-12-27). Every other 8-K of 2018-2021 was read by its items and
+the sentences that state an EPS, revenue, margin or dividend figure (the next-day 7.01 slides and remarks after each release, the 7.01
+investor briefings, the Red Hat 8-Ks of 2018-10-29 and 2019-07-09, debt, officers, bylaws and votes): none states a GAAP EPS figure,
+revenue guide or margin guide for a year the models use beyond those encoded below. **Not read:** the 10-Qs beyond their dividend notes,
+the proxy statements, and the presentations and articles the releases point to on the website (not filed). The source ids are
+`IB80`-`IB107`. Decided on 2026-12-02, before any 2018-2021 model was built or any outcome of the range computed:
+
+- **Every earlier fact unchanged:** the generator appends to the 2008-2017 sheet and asserts every earlier source, vintage, print,
+  restatement, guide, bound and dividend unchanged (only the `price_basis` text gains a sentence on the Kyndryl record); the 523 models
+  of 2008-2017 rebuild byte for byte from the extended sheet and builder.
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:10-16:54 ET), so each print counts from the next
+  trading day; the CFO's 2018 expectations (accepted 2018-01-19 16:16 ET, a Friday) count from 2018-01-22. Each Q4 release's full year
+  extends the history until the 10-K (`fy_actual`), each equal to the 10-K's figure (asserted). The 8-K of 2020-10-08 (before the open,
+  with the Kyndryl announcement) gives preliminary third-quarter results ("approximate figures and are subject to revision"): no print
+  (the WM and ADBE rule), text only.
+- **Four more vintages,** the FY2017-FY2020 10-Ks (2018-02-28, 2019-02-27, 2020-02-26, 2021-02-24, each accepted after the close), each
+  year from the latest filing that reports it, the ten fiscal years to the latest one. **The FY2020 10-K has no five-year comparison,**
+  so 2018-2020 come from its statement of earnings (the WMB and TMO rule) and the years before from the FY2019 vintage; its 2018-2019
+  equal the FY2019 10-K's (asserted). The 2018 revenue recognition standard is applied without restating 2017 (a seam as published).
+  From the FY2019 10-K and the Q3 2019 release the converted tables carry empty zero-width cells; rows are matched without them and
+  recorded as printed.
+- **EPS: GAAP diluted EPS from continuing operations, every year kept:** 2017 $6.14, 2018 $9.51, 2019 $10.57, 2020 $6.13. The one-off
+  test now reads the items the filings list as one-time, after tax, against income from continuing operations: **2017's U.S. tax
+  reform charge, $5,475M ($5.84 a share), against $5,758M: $283M short of the AAPL FY2002 test** (reported $6.14 is 51% of the $11.98
+  without it, a figure no filing prints: the FY2017 10-K gives the per-share effect only, the UNH, LYB and SCHW reading); 2018's $2,037M
+  ($2.23) against $8,723M; 2019's $146M; **2020's $2.0 billion pre-tax charge for structural actions, $1.84 a share, against $6.13**
+  (77% of the $7.97 without it; the charge sits inside the segments and in the operating EPS too), with $(110)M of tax reform impacts.
+  The 2008-2017 reading (every item the segment reconciliation shows outside the segments, net) is kept as a bound: from 2017 those items
+  run to a quarter of pre-tax income (2017 $(2,850)M of $11,400M) and in 2020 to $(4,021)M of $4,637M (86.7%: the amortization of
+  acquired intangibles, Red Hat's above all, and non-operating retirement costs recur every year), so the earlier "a sixth" assertion no
+  longer holds and none of them exceeds its year's pre-tax income (asserted). **FY2017 kept at GAAP is the batch's largest EPS call**
+  (below). The operating (non-GAAP) EPS still removes the recurring amortization and retirement-related costs and is never used.
+- **Current-FY EPS: no numeric GAAP figure for any year of 2018-2021 in any filing,** so the last full year's EPS stands on every date
+  (the rollover rule): FY18E $6.14, FY19E $9.51, FY20E $10.57, FY21E $6.13. Every GAAP expectation is 'at least' a figure, a one-sided
+  bound, display only (`bound_guides`): 2018 $11.70 (the CFO, 2018-01-22), $11.58, $11.60, $11.60; 2019 $12.45 (Q4 2018 to Q2 2019) and
+  $10.58 (Q3 2019, with Red Hat); 2020 $10.57 (Q4 2019). New: **two filings withdraw the year's expectation** (`bound_withdrawals`; the
+  builder drops the year's earlier bounds and quotes the withdrawal): the 7.01 8-K of 2019-08-02 (the Red Hat briefing: "unable to
+  provide ... diluted earnings per share"), until the Q3 2019 bound; and the Q1 2020 release ("IBM is withdrawing its full-year 2020
+  guidance in light of the current COVID-19 crisis"), for the rest of 2020. 2021 has no EPS expectation at all; its "expects to grow
+  revenue for the full year 2021" (Q4 2020 to Q2 2021) is words, shown only (`revenue_words`, new).
+- **No revenue or margin guide in numbers,** so BASE is still the latest quarter's revenue growth adjusting for currency as the release's
+  highlights state it, plus the buyback; **from Q1 2019 to a tenth of a percent** (the builder now reads decimals). Where a release states
+  it only together with the divested businesses (Q3 2019, Q1 2020 to Q4 2020, Q2-Q3 2021) that figure is BASE, as stated (`cc_basis`);
+  Q4 2019 states both, and the currency-only "+1 percent" is used (the Q1 2014 reading; "+3 percent" with the divested businesses).
+  The BASE term: Q4 2017 +1%, 2018 0%, +2%, 0%, -1%, 2019 -0.9%, -1.6%, -0.6%, +1%, 2020 +0.1%, -1.9%, -3.1%, -8%, 2021 -2%, 0%, -0.2%.
+  The Q3 2021 release's growth "normalized to exclude Kyndryl" (+1.9%) is a pro forma figure, unused.
+- **Signals and rule T unchanged.** New: **from Q1 2019 the releases report Global Technology Services and Global Business Services
+  again** (Cloud & Cognitive Software, GBS, GTS, Systems, Global Financing; the year-ago quarter recast), so **Global Services (GTS plus
+  GBS) is read on them** by its own labels (Q4 2017-Q4 2018 n/r, as 2016-2017); Software stays n/r (Cloud & Cognitive Software is not
+  the Software segment). The builder's n/r assertion follows (`GS_RETURNS`). 0 classes either way (below).
+- **Dividends:** the quarterly rate from each Q1 10-Q's note: $1.57 (2018-04-25), $1.62 (2019-05-01), $1.63 (2020-04-29) and $1.64
+  (2021-04-28); the releases state none first.
+- **The Kyndryl spin-off is the `distributions` record** (new in `build_ibm.py`): "one share of Kyndryl common stock for every five shares
+  of IBM common stock held on October 25, 2021", "after close of market on November 3, 2021" (the 8-K of 2021-10-12, before the open);
+  Yahoo books it as a 1046:1000 split on 2021-11-04, the first day IBM traded without Kyndryl, so from that date the factor is undone
+  for the days before it and every price stays as traded (the SO, OKE, HON and WMB rule); the builder still refuses any later factor.
+  Per-share facts are not restated and the history keeps Kyndryl, as no filing by 2021-12-31 restates it: the 8-K of 2021-12-27 (Items
+  2.02 and 7.01, furnished) posts an investor relations article with unaudited 2019-2021 results "as adjusted for discontinued
+  operations", which is not a 10-K update and not a vintage (text only; it could reach only 2021-12-31). The 8-K of 2021-11-04's pro forma
+  statements are unused. Red Hat (closed 2019-07-09) and the divestitures are in the figures as published.
+- **Durability: DURABLE** (label only): no 10-K of FY2017-FY2020 calls a business cyclical (asserted).
+- **OFFSHORE stays company-acknowledged** on every date: each 10-K names "India-based service providers" among GBS's competitors, and
+  the FY2020 10-K names Infosys, Tata Consulting Services, Wipro and HCL among GTS's; the own-side words are each vintage's services
+  advantages (the global delivery model in FY2017, integrated hybrid cloud solutions in FY2018-FY2019, "GTS the share leader" in FY2020).
+- **CLOUD stays company-acknowledged:** the FY2017 10-K keeps "new delivery models may unfavorably impact demand and profitability for
+  our other products or services", the FY2018-FY2020 10-Ks "Additionally, emerging business and delivery models may unfavorably impact
+  demand and profitability for our other products or services"; each names Amazon among the alternative as-a-service providers to its
+  server and storage systems ("These alternative providers include Amazon, Google, Microsoft, and IBM's own cloud-based services"), and
+  each quotes its own cloud offering. No date is re-filed (label only).
+- **ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV (live 2020-01-01) and CRYPTO (live 2020-10-21) are read as out of scope** on each
+  10-K's own words (`theme_words`, text only): no FY2017-FY2020 10-K uses e-commerce, streaming, fossil, oil and gas, greenhouse,
+  electric vehicle, digital currency or cryptocurrency (asserted); the FY2018-FY2020 10-Ks' one "climate change" is a disruption to IBM's
+  own operations, the FY2019-FY2020 10-Ks' one "crypto" is "crypto mining" as a means of attack, and the blockchain words are IBM's own
+  offering. IBM holds no reserves, makes no powertrains and runs no payments network, bank or exchange.
+- **Anachronism list:** "Cloud & Cognitive Software" (2019-04-17) and "Cloud Pak" (2019-08-02) are added; Kyndryl (2021-04-20) and Red
+  Hat OpenShift (2019-08-02) fall inside the range; `retro_tool run` checks no model dated before them contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates**, with no warning.
+- **Controls** (`controls_ibm.py`, in memory; it gains the withdrawals and revenue words, and a print's stated growth to a tenth):
+  each print's revenues +10% (a Q4 print's full-year EPS +0.01), each vintage's last-year EPS and revenue, each bound +$0.10, each
+  withdrawal's and revenue-words quote marked and each dividend $0.99 a quarter: 40 controls (the Q3 2017 print and bound, read by the
+  first dates, included), none changes a model dated before its publication, and all 40 change dates from their publication. The
+  Kyndryl record has no control of its own (its factor is Yahoo's); the firewall plants a later distribution.
+- **Leak scan:** 0 hits in 78,177 (model, later token) pairs; positive control: the latest print's tokens in 209 of 209 models.
+  **Forward references:** 0 in 66 facts. **Self-text scan:** 33 tokens of 864, all benign: "An IT" (the kind text), "TV" (the
+  out-of-scope wording), "Every" (the one-off note), "April" (the next-print label) and the Global Services sums in millions (computed,
+  not printed by the releases).
+- **Regression:** the 523 models of 2008-2017 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
+  firewall tool gains IBM plants: a later vintage's EV and CRYPTO readings, a later withdrawal and revenue words for each year, a later
+  distribution).
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome):
+  (run after this commit; its result follows in the next commit).
+
+Seen in the build (method behaviour, not tuned). The window holds ten years of IBM's own P/E (median 12.3x to 13.3x):
+- **RICH 205, FAIR 3, CHEAP 1 of 209 dates;** legacy tiers AVOID 205, WATCHLIST 3, ACCUMULATE 1.
+- **FY17E $12.39** (FY16's, the 2 dates before the Q4 2017 print): 13.1-13.2x against 12.3x: RICH.
+- **FY18E $6.14** (FY17's GAAP, with the tax reform charge, 53 dates): 18.1-27.3x against 12.4-12.5x: RICH on all.
+- **FY19E $9.51** (FY18's, with its $2.23 tax reform charge, 52 dates): 13.4-15.9x against 12.5-12.8x: RICH on all.
+- **FY20E $10.57** (52 dates): 9.0-14.5x against 12.7x: RICH 48, FAIR 3 and CHEAP 1 (2020-03-13 to 2020-04-03, the March 2020 lows).
+- **FY21E $6.13** (FY20's, with the structural actions, 50 dates): 18.9-24.7x against 13.0-13.3x: RICH on all.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier;
+`sens_ibm_1821.py`; no outcome consulted):
+- **a five-year P/E window:** **25 classes** (RICH to FAIR), 2020-03-06 to 2020-11-20: the largest;
+- **FY2017 at $11.98 without the tax reform charge** (no filing prints it): **20 classes** (RICH to CHEAP 14, RICH to FAIR 3, FAIR to
+  CHEAP 3), 47 tiers, 2018-10-18 to 2020-11-06: **the batch's largest reading call** (it lifts the window's 2017 EPS, so the 2018-2020
+  P/E percentiles fall);
+- **the bounds read as point guides:** 4 classes (RICH to FAIR), 2018-11-02 to 2019-05-31;
+- **every signal at its BEAR value:** 3 classes (FAIR to RICH); **at its XBULL value:** none;
+- **FY2020 at $7.97 without the structural actions, Global Services n/r from Q1 2019, BASE on growth as reported, the Kyndryl factor
+  read as a split:** none.
+The classes rest on the GAAP EPS the history and the rollover hold (2017's and 2020's charges in) against the ten-year window; the
+signals, BASE and the Global Services reading move almost nothing.
+
+Judgement calls that could carry hindsight:
+- FY2017 kept at GAAP $6.14, its tax reform charge $283M short of the AAPL FY2002 test, with the one-off test read from 2017 on the items
+  the filings list as one-time rather than every item outside the segments (20 classes at $11.98); FY2020 kept with its structural actions;
+- the ten-year window (25 classes on a five-year one);
+- every 'at least' expectation as a bound and the two withdrawals (4 classes as points);
+- Global Services read again on GTS plus GBS from Q1 2019 (no class), Software n/r;
+- BASE on the currency-adjusted growth as stated, with the divested businesses where the release states it only so, the
+  Kyndryl-normalized figure unused (no class as reported);
+- the Kyndryl spin-off as a distribution with the history keeping Kyndryl, and the 8-K of 2021-12-27 not a vintage (no class read as a
+  split; the recast could reach one date);
+- CLOUD and OFFSHORE kept company-acknowledged and the other live themes read as out of scope, by a builder who knows what followed
+  (label and text only);
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/IBM/FINDINGS.md` ("2018-2021"): hypotheses, never inputs.
+
 ## INTC (Intel Corporation): the fifty-eighth ticker, in staging, 2008-2009
 
 The INTC series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

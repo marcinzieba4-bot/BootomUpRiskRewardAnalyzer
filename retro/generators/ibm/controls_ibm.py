@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_ibm.py's check that every print matches its raw
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived (and a Q4 print's full-year EPS
 +0.01), each vintage's last-year EPS and revenue are raised, each restatement's EPS +0.01, each EPS range and each 'at least' bound
-raised by $0.10 (a growth range by one point, converted again), and each dividend set to $0.99 a quarter.
+raised by $0.10 (a growth range by one point, converted again), and each dividend set to $0.99 a quarter. (IBM 2018-2021) Each
+withdrawal's and each revenue-words fact's quote gains a marker; the Kyndryl distribution is checked by the firewall's planted one.
 """
 import argparse
 import contextlib
@@ -53,7 +54,8 @@ def bump_print(p):
         p["fy_actual"]["eps"] = round(p["fy_actual"]["eps"] + 0.01, 4)
     r = p["raw"]
     r["rev_m"] = round(r["rev_m"] * 1.1, 6)
-    r["rev_pct_stated"] = round(r["rev_m"] / r["rev_prior_m"] * 100 - 100)
+    nd = 0 if float(r["rev_pct_stated"]).is_integer() else 1      # (IBM 2018-2021) a tenth of a percent from Q1 2019
+    r["rev_pct_stated"] = round(r["rev_m"] / r["rev_prior_m"] * 100 - 100, nd) if nd else round(r["rev_m"] / r["rev_prior_m"] * 100 - 100)
     g = lambda x, y: round((y / x - 1) * 100 + 0.0, 1)
     mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
     p.update(sales_b=round(r["rev_m"] / 1000, 3), sales_pct=g(r["rev_prior_m"], r["rev_m"]), gm=mg(r["gp_m"], r["rev_m"]),
@@ -99,6 +101,11 @@ for i, r in enumerate(facts0["restatements"]):
     if inside(r):
         cs.append((f"restatement of {r['published']}, its EPS +0.01", r["published"],
                    lambda f, i=i: f["restatements"][i]["eps"].update({y: e + 0.01 for y, e in f["restatements"][i]["eps"].items()})))
+for key in ("bound_withdrawals", "revenue_words"):     # (IBM 2018-2021)
+    for i, w in enumerate(facts0.get(key, [])):
+        if inside(w):
+            cs.append((f"{key} of {w['published']} ({w['doc']}), its quote marked", w["published"],
+                       lambda f, i=i, key=key: f[key][i].update(quote=f[key][i]["quote"] + " CONTROL")))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))

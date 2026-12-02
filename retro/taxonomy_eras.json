@@ -3332,6 +3332,18 @@
     "note": "the hybrid cloud platform of Red Hat, which IBM acquired in 2019 (IBM 2008-2009); earliest hit of EDGAR full-text search under CIK 51143 (52 hits): a filing of 2019-08-02; not read beyond the search result; no model of any ticker contains it"
    },
    {
+    "term": "Cloud & Cognitive Software",
+    "first_seen": "2019-04-17",
+    "approx": true,
+    "note": "IBM's software segment from 2019 (IBM 2018-2021); earliest in the 2018-2021 8-Ks, 10-Qs and 10-Ks this batch read (37 filings): the Q1 2019 release's 8-K 0001104659-19-021671, accepted 2019-04-16 16:21 ET (after the close, so dated 2019-04-17); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Cloud Pak",
+    "first_seen": "2019-08-02",
+    "approx": true,
+    "note": "IBM's containerized software offerings (IBM 2018-2021); earliest in the 2018-2021 8-Ks, 10-Qs and 10-Ks this batch read (29 filings): the 8-K 0001558370-19-006902 of 2019-08-02 (Item 7.01, the Red Hat investor briefing, during the session); no model of any ticker dated before it contains it"
+   },
+   {
     "term": "Intel Atom",
     "first_seen": "2008-04-16",
     "approx": true,
