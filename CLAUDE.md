@@ -1838,7 +1838,7 @@ touching either directory.
   and 3D V-Cache join the anachronism list; CHEAP 29, FAIR 36, RICH 144 of 209 dates (RICH on every date from 2018-04-27 to 2021-01-22,
   CHEAP or FAIR on FY20's $2.06 after); FY2020 at a derived $0.99 moves 38 classes, a five-year window 29, the signals at BEAR 28, FY2017
   excluded 12; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "AMD 2018-2021").
-  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2021-12-31 so far),
+  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2026-11-27),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the CRM machinery (`build_adbe.py`,
   `adbe_engine.py.tmpl`, `retro/generators/adbe/`) with Adobe's fiscal calendar (the year ends on the Friday closest to November 30, each
   end from the 10-Ks' headers in `fiscal_calendar.fy_ends`); prices as traded (Yahoo books no split after 2005-05-24), the 2000 and 2005
@@ -1900,6 +1900,22 @@ touching either directory.
   FAIR 74, CHEAP 41 of 209 dates (RICH through FY2018 on FY17's $3.38, on the withdrawal's 26 dates and from 2021-06-18); a five-year
   window moves 127 classes, the signals at BEAR 109, the non-GAAP targets 93, no EPS target 73; a first-draft text leak (the fiscal 2020
   tax benefits in the FY2017-FY2019 vintages' notes) was caught by `forward_refs.py` and fixed before any commit; built in a new session
-  without opening the 2008-2017 outcomes or findings (retro/README.md, "ADBE 2018-2021").
+  without opening the 2008-2017 outcomes or findings (retro/README.md, "ADBE 2018-2021"). From 2022 (a full-data batch, `gen_adbe_2226.py` appending to the 2008-2021
+  sheet, every earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the last-date rule), none refused, no Yahoo factor;
+  ADBE's last range (987 dates in all); the FY2021-FY2025 10-Ks reserve Item 6, so three statement years per vintage, the rest carried (no
+  restatement); GAAP every year (FY21 $10.02, FY22 $10.10, FY23 $11.82, FY24 $12.36 with the $1,000 million Figma termination fee, 14.8% of
+  the year's income without it, FY25 $16.70); the fiscal-year GAAP EPS ranges' midpoints, the FY2024 targets given before the 2023-12-18
+  termination standing until the Q2 FY24 update; the next quarter's revenue ranges BASE; new: the fiscal year's GAAP operating margin in
+  the filed reconciliation of the targets (FY2025 36.0%, FY2026 36.0% then 35.0%) is the guided margin step (`margin_row`, the ACN rule);
+  targets without the pending Figma and Semrush deals used as published, Semrush in the figures from Q2 FY26; GENAI (scoped to software
+  seats) on the watch list from the FY2023 10-K (2024-01-17), whose competition risk factor names "companies offering text-to-image
+  generative AI technology that may compete directly with our own creative offerings", company-acknowledged with a net-zero factor pair
+  (the MSFT, GOOG and CRM rule, new in `build_adbe.py`), off it before (the FY2021-FY2022 10-Ks' AI words are Adobe's own offerings);
+  GLP1 and the other live themes out of scope on each 10-K's words (text only); DURABLE; GenStudio, Generative Fill, Generative Expand,
+  Generative Credits, Content Credentials, Firefly Video, Acrobat AI Assistant, Firefly Image 3, Semrush and Creative Cloud Pro join the
+  anachronism list; CHEAP 249, FAIR 7 of 256 dates; the signals at BEAR move 73 classes, a five-year window 49, the batch's own calls
+  (the fee, the margin step, GENAI) 0; a first-draft text leak (the Figma termination in the Q4 FY23 guide's note) was caught by
+  `forward_refs.py` and fixed before any commit; built in a new session without opening the 2008-2021 outcomes or findings
+  (retro/README.md, "ADBE 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
