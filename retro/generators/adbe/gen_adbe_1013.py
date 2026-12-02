@@ -203,8 +203,10 @@ KID = {fy: TENK[fy][0] for fy in TENK}
 KID.update({2008: "AD12"})
 
 # ── the fiscal calendar: each new year's end as its own statement header prints it ──────────────────────────────────────────────────
-NEW_ENDS = {2009: ("2009-11-27", K[2009], "AD31"), 2010: ("2010-12-03", K[2010], "AD32"), 2011: ("2011-12-02", K[2011], "AD33"),
-            2012: ("2012-11-30", K[2012], "AD34"), 2013: ("2013-11-29", R["Q4 FY13"], "AD50")}
+# each from the filing that first prints it: the Q4 release (its statements' column header), public before the 10-K (the firewall's
+# two-week shift of an end sourced from the later 10-K moved a model dated between the two: the end was public from the release)
+NEW_ENDS = {2009: ("2009-11-27", R["Q4 FY09"], "AD28"), 2010: ("2010-12-03", R["Q4 FY10"], "AD38"), 2011: ("2011-12-02", R["Q4 FY11"], "AD42"),
+            2012: ("2012-11-30", R["Q4 FY12"], "AD46"), 2013: ("2013-11-29", R["Q4 FY13"], "AD50")}
 FY_ENDS, FY_END_SRC = dict(BASE["fiscal_calendar"]["fy_ends"]), dict(BASE["fiscal_calendar"]["fy_end_sources"])
 for fy, (iso, path, sid) in NEW_ENDS.items():
     assert long_date(iso) in text(path), (fy, iso)
