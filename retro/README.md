@@ -45446,7 +45446,9 @@ are `IB108`-`IB148`. Decided on 2026-12-02, before any 2022-2026 model was built
 Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 256 dates**, with no warning.
 - **Controls** (`controls_ibm.py`, in memory; it gains the guides, each quote marked and each number moved, and the excluded year's
-  note): CONTROLS_LINE.
+  note): each print's revenues +10% (a Q4 print's full-year EPS +0.01), each vintage's last-year EPS and revenue, the FY2020
+  restatement's EPS, each guide and each dividend $0.99 a quarter: 65 controls, none changes a model dated before its publication, and
+  all 65 change the first weekly date on or after it.
 - **Leak scan:** 0 hits in 123,213 (model, later token) pairs; positive control: the latest print's tokens in 256 of 256 models. **Forward references:** 0 in 105 facts. **Self-text scan:** 17 tokens of 1,175, all benign: "An IT" (the
   kind text), "TV" and "GLP" (the out-of-scope wording), "April" (the next-print label) and "Global Services" (the n/r wording).
 - **Regression:** the 734 models of 2008-2021 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
