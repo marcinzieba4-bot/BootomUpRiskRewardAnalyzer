@@ -69,6 +69,13 @@ def bump_guide(g):
         g["eps_guide"] = [round(x + 0.10, 4) for x in g["eps_guide"]]
 
 
+def bump_bound(g):
+    """+$0.10; a '$X+' bound's quote states the figure itself, so the quote moves with it (IBM 2014-2017)."""
+    new = round(g["bound"] + 0.10, 2)
+    g["quote"] = g["quote"].replace(f"${g['bound']:.2f}+", f"${new:.2f}+")
+    g["bound"] = new
+
+
 inside = lambda x: a.frm <= x["published"] <= a.to
 cs = []
 for i, p in enumerate(facts0["prints"]):
@@ -87,7 +94,7 @@ for i, g in enumerate(facts0["eps_guides"]):
 for i, g in enumerate(facts0["bound_guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} bound of {g['published']} ({g['doc']}), +$0.10", g["published"],
-                   lambda f, i=i: f["bound_guides"][i].update(bound=round(f["bound_guides"][i]["bound"] + 0.10, 2))))
+                   lambda f, i=i: bump_bound(f["bound_guides"][i])))
 for i, r in enumerate(facts0["restatements"]):
     if inside(r):
         cs.append((f"restatement of {r['published']}, its EPS +0.01", r["published"],
