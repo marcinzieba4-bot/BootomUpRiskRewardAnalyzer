@@ -57,9 +57,10 @@ By year of the as-of date:
 Hypotheses (hindsight; any rule change they suggest is a new method version with a full re-run, the owner's call):
 1. **A low multiple of a peak-ish year was not enough in 2011-2012.** The CHEAP calls of 2011-2012 rest on 8-12x the last full year's
    EPS against a ten-year median of 17-21x that still holds 2000-2003's very high multiples; Intel's earnings stalled (FY12 $2.13
-   below FY11's $2.39) and the stock lagged the market by a median 18-26% over two years, though it still rose in absolute terms from
-   most of those dates. The 2013 dates, on FY12's lower EPS and the same kind of discount, did well. The signal set (gross-margin and
-   operating-margin changes turned negative from Q1 2011 and Q4 2012) did not move the class: at its BEAR value it would have moved 38.
+   below FY11's $2.39) and the stock lagged the market by a median 18-26% over two years, its average price of months 12-24 a median
+   +4.9% (2011) and -4.0% (2012) from the as-of price. The 2013 dates, on FY12's lower EPS and the same kind of discount, did well. The
+   operating-margin change was negative on every print from Q1 2011 (the gross margin's on all but Q1-Q2 2012), yet the signals did not
+   move the class: at their BEAR values they would have moved 38.
 2. **The five-year window would have been worse here.** It moves 61 dates from CHEAP to FAIR (37) or RICH (24); those dates went on to
    a median 2y excess of +10.9% (FAIR) and +16.2% (RICH): the ten-year CHEAP reading was the better one on exactly the dates it decides.
 3. **The FY2008-FY2009 company figures cut both ways only slightly.** At GAAP the 20 dates of 2010-07-15 to 2011-01-07 would have been
