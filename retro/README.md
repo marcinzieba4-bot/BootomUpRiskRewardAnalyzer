@@ -45120,7 +45120,9 @@ Controls and checks (before any outcome):
 - **Regression:** the 314 models of 2008-2013 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
   firewall tool gains IBM plants: a later vintage's theme words and cloud competitor name, a print's growth basis, a restatement's revenue
   and words).
-- **Firewall:** SEE_FIREWALL
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes
+  at all 29 cutoffs (2014-01-10, every print, vintage, guide, bound, restatement and dividend date of the range, the live dates of
+  ECOMMERCE, STREAMING and ENERGY_TRANSITION, and 2018-01-01: 315 to 523 dates each), 0 files changed and no planted text.
 
 Seen in the build (method behaviour, not tuned). The window holds ten years of IBM's own P/E, its median falling from 13.5x to 12.2x:
 - **CHEAP 114, FAIR 3, RICH 92 of 209 dates;** legacy tiers BUY 135, ACCUMULATE 20, WATCHLIST 26, AVOID 28.
