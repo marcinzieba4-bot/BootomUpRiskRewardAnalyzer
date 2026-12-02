@@ -1715,7 +1715,7 @@ touching either directory.
   10-K calls the business cyclical), no live theme; Intel Atom, Core i7 and nine later names join the anachronism list; CHEAP 84, FAIR 21 of
   105 dates (BUY 60); a five-year window moves 83 classes, the signals at BEAR 29; any INTC profile in `data/business_profiles.json`,
   `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "INTC").
-  AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2013-12-31 so far),
+  AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery
   (`build_amd.py`, `amd_engine.py.tmpl`, `retro/generators/amd/`) with AMD's fiscal calendar (the last Sunday in December to FY2006, the
   last Saturday from FY2007) and calendar-quarter labels; NYSE: AMD and its name on every date; prices as traded (Yahoo's one factor, the
@@ -1749,7 +1749,19 @@ touching either directory.
   scope on the FY2011-FY2012 10-Ks' cloud words (AMD's own server market; the builder's theme clause, `cloud_quote`, text only); no
   anachronism added; CHEAP and BUY on all 209 dates; FY2004-FY2005 taken out with the gap years once FY2011 returns moves 54 classes, a
   five-year window 24, no other tested call any; built in a new session without opening the 2008-2009 outcomes or findings
-  (retro/README.md, "AMD 2010-2013").
+  (retro/README.md, "AMD 2010-2013"). From 2014 (a full-data batch, `gen_amd_1417.py` appending to the 2008-2013 sheet, every earlier
+  fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none refused; the FY2013-FY2016 10-Ks are four more vintages, the ten
+  fiscal years to the latest one (FY2004, FY2005 and FY2006 leave one by one), and the builder now cuts a Q4 print's extension the same
+  way (the HON, UPS, WM and TMO rule; no earlier model moves); FY2013 ($(0.11)), FY2014 ($(0.53)), FY2015 ($(0.84)) and FY2016 ($(0.60))
+  are losses, each excluded as the latest year and then a gap (FY2014's non-GAAP $0.06 also removes recurring amortization: the batch's
+  largest call, 92 classes), so FY11's $0.67 anchors every date and stands alone in the history from the Q4 2015 print (the bounds rule);
+  every release guides the next quarter's revenue as a sequential change plus or minus an amount (the NVDA level rule), the 8-K of
+  2015-07-06's estimate for the quarter just ended a guide (the TMO rule); the CFO commentary, now a filed exhibit 99.2, adds components and
+  fiscal-year revenue words and bounds, display only; NASDAQ: AMD from 2015-01-02 (`listings`, the 8-K of 2014-12-09); no dividend;
+  ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's own words and out of scope (`theme_reading`, text only), CLOUD as before,
+  DURABLE; FreeSync, Carrizo, Radeon Technologies Group and THATIC join the anachronism list; CHEAP 137, RICH 62, FAIR 9 of 208 dates; a
+  five-year window and the signals at BEAR move 31 classes each; built in a new session without opening the 2008-2013 outcomes or
+  findings (retro/README.md, "AMD 2014-2017").
   ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the CRM machinery (`build_adbe.py`,
   `adbe_engine.py.tmpl`, `retro/generators/adbe/`) with Adobe's fiscal calendar (the year ends on the Friday closest to November 30, each

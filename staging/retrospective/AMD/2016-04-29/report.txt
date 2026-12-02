@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AMD  ·  Advanced Micro Devices, Inc.  ·  $3.55  ·  RETROSPECTIVE as of 2016-04-29
+  Signal: ◉ BUY   Ratio B: 0.31x   Adj gap: +0.79  [UNDERVALUED]
+  Point-in-time: 7 sources, latest published 2016-04-29; latest print Q1 2016 (Apr 21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2016E revenue, USD bn  →  FY2018E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2016E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Computing and Graphics        $  1.83  $ 1.83  $ 1.70    +0.00    -0.13
+    -42.4% revenue in FY15
+  Enterprise, Embedded and Sem  $  2.22  $ 2.22  $ 2.06    +0.00    -0.16
+    -7.9% revenue in FY15
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4.05  $ 4.05  $ 3.76    +0.00    -0.29
+  FY2016E = FY15 $3.991B × (1 + 1.6%: the Q2 2016 revenue guide (Q1 2016 release), YoY, applied to the year (no FY16 revenue guide)); split pro rata to FY15 segment net revenue (FY2015 10-K)
+  Q1 2016 (Apr 21): revenue $0.832B -19.2% YoY (-13.2% QoQ); inventories -1.9%; R&D + MG&A -7.0%;
+  gross margin 32.33% (+68.1bp); operating margin -8.17% (+512.8bp); EPS $(0.14) vs $(0.23)
+  Revenue: net revenue $832M vs $1,030M a year earlier, $958M the quarter before; inventories $675M (2016-03-26) vs $688M a year earlier (the Q1 2015 10-Q); GAAP diluted EPS $(0.14) vs $(0.23); shares used in the per-share calculation 793M; a $7M licensing gain in the operating loss, as published; the year-ago quarter with $87M of restructuring
+  Q2 2016 outlook (Q1 2016 release): revenue +12% to +18% on Q1 2016 of $832.0M, i.e. $931.84M-$981.76M ('For Q2 2016, AMD expects revenue to increase 15 percent, plus or minus 3 percent, sequentially.') against Q2 2015's $942.0M: -1.1% to +4.2% YoY; display only: a stated sequential change plus or minus a stated amount, read as a range on the latest quarter's revenue (the MU plus-or-minus form); the CFO commentary is filed with the release as its exhibit 99.2: its revenue line repeats the release's, and its gross margin, operating expense, interest, tax and inventory outlooks are components (display only: no operating margin guide); no fiscal-year revenue, EPS or margin guide
+
+  FY2016E EPS check:  $4.050B × -16.2% pre-tax × (1−-2.2%) ÷ 0.793B  =  $-0.84  (FY2016E: no EPS guide in numbers, FY11's $0.67 stands (FY12, FY13, FY14, FY15 excluded))
+  FY2018E BEAR check: $4.050B × -16.2% ÷ 0.875B  =  $-0.77  (scenario $0.67)
+  FY2018E BULL check: $3.760B × -15.8% ÷ 0.875B  =  $-0.69  (scenario $0.62)
+  Every 1pp of pre-tax margin ≈ $0.052 EPS ≈ $0.50/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -76.0%   ≥-31.0%    ≥15.0%    ≥63.0%    -19.2%  ◦ BASE  ██░░
+  Gross margin change                 -2830.0bp  ≥-1240.0bp  ≥350.0bp  ≥1460.0bp   +68.1bp  ◦ BASE  ██░░
+  Opex growth less revenue             +89.0pp   ≤48.0pp    ≤6.0pp  ≤-57.0pp   +12.3pp  ◦ BASE  ██░░
+  Inventory growth less revenue       +220.0pp  ≤113.0pp    ≤6.0pp  ≤-72.0pp   +17.3pp  ◦ BASE  ██░░
+  Operating margin change             -8630.0bp  ≥-4390.0bp  ≥-150.0bp  ≥3880.0bp  +512.8bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   1.64 / 4.00  (back-solved from $3.55 + 15% hurdle)
+  SCA adjustment:    +0.28  ·  EPP-distance adj +0.00  →  Adj composite 2.43  →  Gap +0.79  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY15 net revenue -27.5%, gross margin 27.1%; Q1 gross margin 32.33% (+68bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 5.3x FY16E vs a 9.6x 5.3-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY14 ex-FY15 median (24th percentile of its own range)  (+0.43 × 25%  =  +0.107)
+    +  Growth vs own history: Q2 2016 revenue guide (Q1 2016 release) -1.1% to +4.2% vs a -0.9% 9-yr median  (+0.24 × 20%  =  +0.048)
+    +  Cash, cash equivalents and marketable securities $0.716B, long-term debt $2,006M and short-term debt or the current portion $230M (Long-term debt; Short-term debt) (Q1 2016), FY15 free cash flow $(0.322)B (net cash provided by (used in) operating activities $-226M less purchases of property, plant and equipment $96M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -19.2%    -76.0%  -56.8%  Price competition and a weak PC marke…
+  Gross margin change                  +68.1bp  -2830.0bp  -2898.1bp  Average selling prices fall faster th…
+  Opex growth less revenue             +12.3pp   +89.0pp  +76.7pp  R&D and MG&A do not come down with re…
+  Inventory growth less revenue        +17.3pp  +220.0pp  +202.7pp  Inventory builds ahead of demand: wri…
+  Operating margin change             +512.8bp  -8630.0bp  -9142.8bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$3.42  (model)  /  $2.28 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: revenue went from -22.7% (Q4 2015) to -19.2% YoY (Q1 2016), -13.2% on the quarter before;
+  the bear case needs a downturn in gross margin (+68.1bp now)
+  and inventories (+17.3pp against revenue) giving way. A microprocessor price war shows up in average selling prices and
+  gross margin first; the bear needs it in inventories as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.67  (FY2016E: no EPS guide in numbers, FY11's $0.67 stands (FY12, FY13, FY14, FY15 excluded))
+  Min viable P/E at panic:          5x  [median of calendar-year P/E lows: 2010 12.0x, 2011 6.8x, 2015 4.3x, 2016 2.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $3.35/share
+  Current $3.55 vs Updated EPP $3.35:  +6%  moderate distance to floor
+  Bear $2.28 vs Updated EPP $3.35:  -32%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                               -31.0      -11.8   BASE floor (vs -19 now)
+  Gross margin change                        -1240.0    -1308.1   BASE floor (vs +68 now)
+  Opex growth less revenue                      48.0      +35.7   BASE floor (vs +12 now)
+  Inventory growth less revenue                113.0      +95.7   BASE floor (vs +17 now)
+  Operating margin change                    -4390.0    -4902.8   BASE floor (vs +513 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.67 × (1+0.0%)² = $0.67
+  At 9x P/E (conservative):  $6.03/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $6.03  (▲2.48 from $3.55)
+  Conservative total return:  +70% over 2yr  = +35%/yr
+
+  At 5.3x the multiple is already near its 9x median, so the conservative
+  case is a growth question: breakeven at 9x needs FY2018E EPS of $0.39,
+  i.e. -23.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $1.61  –  $3.99  (at 82th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         76% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.51
+  1-sigma range (1yr):  $0.84  –  $6.26  ($3.55 ± 76%)
+  2-sigma range (1yr):  $-1.87  –  $8.97
+  ────────────────────────────────────────────────────────────
+  Bear $2.28 requires:  ~0.5σ price move  (within normal vol range)
+  A microprocessor and graphics maker priced against one dominant rival: the stock is +119% off its July
+  low (52 weeks) while revenue went from -22.7% (Q4 2015) to -19.2% YoY (Q1 2016), -13.2% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.67    3.4x  $   2.28    15.5%     41.5%   -26.0pp  Flat EPS (no EPS change in FY11-FY11 to measure: the 0% cap); P/E to its 10th pct
+  BASE        0.62    9.6x  $   5.95    54.1%     43.6%   +10.5pp  EPS -3.5%/yr (Q2 2016 guide YoY + margin + buyback); P/E at its 5.3-yr ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10 ex-FY12 ex-FY13 ex-FY14 ex-FY15 median
+  BULL        0.62   12.3x  $   7.63    25.6%     12.5%   +13.1pp  EPS -3.5%/yr (no FY11-FY11 CAGR to measure: BASE's rate); P/E holds its 75th pct
+  XBULL       0.62   13.0x  $   8.06     4.8%      2.4%    +2.5pp  EPS -3.5%/yr (no 2-yr run in FY11-FY11: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $5.91  /  Market EV: $4.69  /  Current: $3.55
+  Conservative EV (2yr, ④): $6.03 + $0.00 divs = $6.03 total value
+  Downside (→ Bear $2.28): 35.8%   Upside (→ Bull $7.63): 114.9%   Ratio B 0.31x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $3.55 the market needs $4.69 in two years —
+  at or below the BASE case. That is a market composite of 1.64 against a model
+  read of 2.43: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.31x      +6%    +0.79  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.10x      +6%    +1.32  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.64x      +6%    +0.07  FAIRLY VALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.28x      +6%    +0.83  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.35x      +6%    +0.74  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.31x      +6%    +1.09  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.31x     -34%    +0.99  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.31x      +6%    +0.91  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2016 print (mid-July) — revenue against the Q2 2016 revenue guide (Q1 2016 release): -1.1% to +4.2% YoY
+  (2) Gross margin — +68.1bp in Q1 2016: selling prices against unit cost, what must hold if revenue does not
+  (3) The Q2 2016 guide — revenue +12% to +18% on Q1 2016 of $832.0M, i.e. $931.84M-$981.76M (-1.1% to +4.2% YoY): AMD guides one quarter at a time, mostly in words
+  (4) Inventories — -1.9% against revenue -19.2% in Q1 2016 (+17.3pp): write-downs follow if selling prices fall below cost
+  (5) Capital structure at 5x — no dividend ('Currently, we do not have any plans to pay dividends on our common stock.', FY2015 10-K) and no repurchase program
+  ◉ BUY  |  EPP floor $3.35  |  ADD below ~$5.06  |  TRIM above $7.63
+════════════════════════════════════════════════════════════════════════
+

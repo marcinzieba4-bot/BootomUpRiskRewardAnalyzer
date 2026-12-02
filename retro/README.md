@@ -45451,6 +45451,164 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/AMD/FINDINGS.md`: hypotheses, never inputs.
 
+### AMD 2014-2017: FY2013-FY2016 losses, FY11's $0.67 on every date, NASDAQ from 2015-01-02, the ten-year cut
+
+208 weekly dates, 2014-01-10 to 2017-12-29, on the same method, engine and AMD's 2008-2009 rule-T thresholds. The range starts on Monday
+2014-01-06, as 2013-12-31, the last date built, already holds ISO week 2014-W01. The fact sheet only gains facts:
+`retro/generators/amd/gen_amd_1417.py` appends to the sheet `gen_amd_1013.py` writes (every earlier source, vintage, print, guide and the
+rule-T block asserted unchanged; `--check` cuts the committed sheet back to 2013 and reproduces it byte for byte), and the 314 earlier
+models rebuild byte for byte after the builder changes below. Built on 2026-12-02 at the owner's request ("do retrospective analysis for
+AMD, 2014-2017. same rules as before"), on the newest code (`claude/happy-thompson-r1il85`, a3d80ce1), in a new session that did not open
+the 2008-2013 outcomes, `SERIES.md` or `FINDINGS.md`; any AMD profile in `data/business_profiles.json`, `scripts/quality_classify.py` and
+`reports/*.json` is a 2026 analysis, not read; the INTC, IBM and ADBE batches are separate.
+
+```bash
+python3 retro/tools/edgar.py index 2488 DIR
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2013-04-01 --to 2017-12-31 --forms 10-Q
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2014-01-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2003-01-01 --to 2007-12-31 --forms 10-K   # selftext.py's carried 2008-2009 words only
+python3 -I retro/generators/amd/gen_amd_1417.py DIR                        # on the committed 2008-2013 sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_amd_1417.json              # 327/327
+python3 retro/build_amd.py --weekly 2014-01-06 2017-12-31                   # 208 dates, 2014-01-10 .. 2017-12-29
+python3 retro/generators/amd/controls_amd.py --from 2014-01-01 --to 2017-12-31 --start 2013-10-01 --end 2017-12-31
+python3 retro/generators/amd/sens_amd_1417.py SCRATCH                        # the calls below, classified offline
+for c in 2014-01-22 2014-02-19 2014-04-21 2014-07-18 2014-10-17 2014-12-10 2015-01-02 2015-01-21 2015-02-20 2015-04-17 2015-07-07 \
+         2015-07-17 2015-08-04 2015-10-16 2015-12-12 2016-01-20 2016-02-19 2016-04-22 2016-07-22 2016-10-21 2017-02-01 2017-02-22 \
+         2017-05-02 2017-07-26 2017-10-25 2018-01-01; do
+  python3 retro/tools/firewall.py $c AMD; done
+```
+
+**Data.** A full-data batch: on 2026-12-02 `www.sec.gov`, `data.sec.gov` and `efts.sec.gov` served `retro/tools/edgar.py`'s generic client
+name ("BottomUpRetro research-bot", no contact address), so every figure was read from the filings themselves, by the session's model
+directly, with no delegated transcription: the 16 earnings releases of Q4 2013 to Q3 2017 (8-K exhibit 99.1: statements of operations,
+balance sheets, the non-GAAP reconciliations, Current Outlook) and their CFO commentaries (exhibit 99.2, filed with each release from the
+Q4 2013 release on), the preliminary-results 8-K of 2015-07-06, the FY2013-FY2016 10-Ks (Items 1, 1A, 5 and 6, the statements of
+operations, the segment tables, the cash flow statements, the balance sheets), the 10-Qs of Q1 2013 to Q3 2016 for the year-ago quarters'
+inventories, and every other 8-K of 2014-2017 by its items (below). The source ids are `AMD70`-`AMD105`; 327 quoted strings (every row
+behind a print or a vintage, every quoted sentence) were checked with `verbatim.py` (327/327). Decided on 2026-12-02, before any 2014-2017
+model was built or any outcome computed:
+
+- **Listing, name, prices.** Advanced Micro Devices, Inc. on every date. The 8-K of 2014-12-09 (Item 3.01, accepted 21:24 ET, dated
+  2014-12-10) announces the move from the NYSE "at the close of trading on December 31, 2014" to NASDAQ "to commence trading on the next
+  business day, January 2, 2015": a `listings` record (published 2014-12-10, effective 2015-01-02, display only, the PEP encoding), so the
+  models print NYSE: AMD to 2014-12-26 and NASDAQ: AMD from 2015-01-02; the FY2014-FY2016 vintages carry NASDAQ and their Item 5
+  sentence. Yahoo's series has no factor in or after the range's window but the 2000 split, so the close is the price as traded; no
+  `distributions`, `splits` or `company_names` record. No dividend ("Currently, we do not have any plans to pay dividends on our common
+  stock.", each 10-K's Item 5); no repurchase program. The 2014 note offerings and tender offers, the 2016 offering of 100 million shares
+  and the 2.125% convertible notes, and the WCH warrant shares reach the prints through the share counts
+  and the debt lines, as published.
+- **Release timing.** Every earnings 8-K was accepted after the close (16:16-16:30 ET) and is dated the next trading day; none falls on
+  a Friday on seven (2014-07-18, 2014-10-17, 2015-04-17, 2015-07-17, 2015-10-16, 2016-04-22, 2016-07-22), which meet their own close
+  (public before the open; the AVGO rule); the Q1 2014 release came on the Thursday before Good Friday and is dated Monday 2014-04-21, and
+  the other weeks are dated the first trading day after the print. The FY2013-FY2016 10-Ks were accepted after the close (dated 2014-02-19, 2015-02-20, 2016-02-19, 2017-02-22). A Q4 print's year
+  extends the history from its release to the 10-K, as before.
+- **History vintages: the FY2013-FY2016 10-Ks**, each year from the latest filing that reports it, **the ten fiscal years to the latest
+  one** (the rule every batch applies; it first binds for AMD here): FY2004 leaves with the FY2014 10-K, FY2005 with the FY2015 10-K and
+  FY2006 with the FY2016 10-K, and **the builder now cuts a Q4 print's extension the same way** (the HON, UPS, WM and TMO rule: FY2004
+  leaves at the Q4 2014 print, FY2005 at Q4 2015, FY2006 at Q4 2016; the FY2003 note leaves with FY2004). No 2008-2013 date held more than
+  ten years, so no earlier model moves. The FY2016 10-K's selected data print EPS on net loss only (no discontinued operations in its five
+  years), FY2011 being carried from the FY2015 10-K. No 8-K recasts a 10-K in the range.
+- **EPS: GAAP diluted EPS (from continuing operations where reported), as before.** The releases' non-GAAP figures also remove the
+  recurring amortization of acquired intangible assets and, from Q1 2015, stock-based compensation (the AVGO, PFE and V rule):
+  - **FY2013 ($(0.11)), FY2014 ($(0.53)), FY2015 ($(0.84)) and FY2016 ($(0.60)) are losses**, each excluded as the latest year from its
+    Q4 print (2014-01-22, 2015-01-21, 2016-01-20, 2017-02-01) and a gap after (the AMD 2008-2013 encoding). The company's non-GAAP figures
+    are losses too, except FY2014's $0.06 (the Q4 2014 release; $0.16 in the Q4 2015 release, which also excludes stock-based
+    compensation), which removes the goodwill impairment, restructuring, the inventory adjustment, severance and the debt redemption loss
+    but also $14M of acquired-intangible amortization, so it is not a figure excluding only one-offs: GAAP stands (measured below; the
+    batch's largest call).
+  - FY2009 and FY2010 stay excluded (the mirror test, as decided in 2010-2013), FY2012 a loss, FY2011 kept.
+  - So **FY11's $0.67 is the anchor on all 208 dates** (the rollover rule: no EPS guide in any filing). The history is FY2004, FY2005 and
+    FY2011 to the Q4 2014 print, FY2005 and FY2011 to the Q4 2015 print, and FY2011 alone after (the bounds rule: BEAR's 0% cap, BULL
+    and XBULL at BASE's rate). The window drops each excluded year's own days; once FY2005's days pass ten years (from 2015-12-24) it holds
+    FY2011's days and the current year's ("5.0-yr" to "7.0-yr ex-FY.." by its first day).
+- **Revenue and shares,** each year from the latest filing that reports it, the ten years to the latest (FY2013 $5,299M to FY2016
+  $4,272M; diluted shares 754M to 835M); the net-issuance term follows the share counts.
+- **Guides: the next quarter's revenue, in numbers in every release.** Each Current Outlook states a sequential change plus or minus an
+  amount ("For Q4 2014, AMD expects revenue to decrease 13 percent, plus or minus 3 percent, sequentially."; from Q1 2017 "approximately"),
+  read as a range on the latest quarter's revenue and then against the year-ago quarter from its own release (the NVDA level rule; MU's
+  plus-or-minus form). The 8-K of 2015-07-06 (after the close, dated 2015-07-07) estimates Q2 2015, which had ended on June 27: "decrease
+  approximately 8 percent sequentially", read as that quarter's guide (the TMO rule, as for 2008, 2011 and 2012). The CFO commentary is
+  now a filed exhibit (in 2010-2013 a web page): its revenue line repeats the release's, and its gross margin, operating expense,
+  interest, tax, inventory and cash outlooks are components, display only (no operating margin guide, so no margin step). Its fiscal-year
+  revenue words ("To grow revenue for the year", "Revenue to increase low double digit percentage y/y,", "Revenue to increase by a mid to
+  high teens percentage year-over-year,") and the Q3 2017 release's "greater than 20 percent" bound give no field (the words and bounds
+  rules; the builder has no fiscal-year revenue encoding and none was needed); the stated year-over-year midpoints (Q3 2016 to Q3 2017)
+  are the range's own arithmetic, shown only. The guides read +18.3% to +27.5% YoY in early 2014 and -24.5% to -19.1% by its end,
+  -34.2% (the July estimate) to -20.4% in 2015, -22.8% to +17.1% in 2016 and +9.2% to +30.7% in 2017; BASE is each midpoint less the
+  dilution.
+- **Signals,** from each release's statement against the year-ago quarter in the same release, inventories against the year-ago
+  quarter's end from its 10-Q (a Q4's from the release's prior year-end column), as before. Charges and gains stay in, as published: the
+  Q4 2014 goodwill impairment ($233M), restructuring and $58M inventory adjustment, Q2 2015's $33M technology node charge, Q3 2015's $65M
+  inventory write-down, Q3 2016's $340M wafer supply agreement charge (gross margin 5%), the 2016-2017 licensing gains in the operating
+  line, the $150M ATMP gain below it; Q4 2016 is a 14-week quarter against 13. Two segments from Q3 2014 (Computing and Graphics;
+  Enterprise, Embedded and Semi-Custom; the bridge only).
+- **Durability: DURABLE, risk 2, unchanged.** Each 10-K repeats "The semiconductor industry is highly cyclical ..." (the industry) and
+  "Intel Corporation’s dominance of the microprocessor market ...". CLOUD stays out of scope on each 10-K's "Servers are also used in
+  cloud computing ..." (AMD's own server market). The themes live from 2015 are read on the vintage's own words (`theme_reading`, a new
+  builder clause; the firewall plants planted readings): ECOMMERCE (2015-01-01): no FY2013-FY2016 10-K mentions e-commerce, and AMD is a
+  chip supplier, not a physical retailer; STREAMING (2015-08-04): the FY2014 10-K does not use the word, the FY2015 and FY2016 10-Ks name
+  video and content streaming only as workloads AMD's chips serve (quoted), and AMD sells no pay-TV; ENERGY_TRANSITION (2015-12-12): no
+  10-K names climate change, greenhouse gas or fossil fuel (its one "climate" is the business climate of the goodwill test), and AMD holds
+  no reserves. All out of scope; the watch list stays empty.
+- **Adds nothing:** the note offerings, tender offers, indentures and the credit facility amendments (2014-02-20 to 2014-06-23,
+  2014-12-17, 2016-09-14, 2017-03-21), the WCH warrant exercise (2014-03-10), the wafer supply agreement amendments (2014-04-01, the Q1
+  2015 release's 8-K, 2016-08-31: their charges reach the prints), the restructuring 8-Ks (the Q3 2014 release's Item 2.05, 2015-10-01),
+  the ATMP joint venture agreement and close (the Q3 2015 release's 8-K, 2016-04-29: in the prints as published, the JV under the equity
+  method), the derivative-suit notice (2017-03-13) and the director, officer, compensation and vote 8-Ks. None changes a guided number;
+  none states a dividend.
+- **Anachronism list:** FreeSync and Carrizo (2015-01-21), Radeon Technologies Group (2015-10-16) and THATIC (2016-04-22) join
+  `taxonomy_eras.json`, each from the first filing under AMD's CIK that uses it (EDGAR full-text search); Polaris (a common name) is left
+  out. No earlier model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_amd.py` over the 222 dates from 2013-10-04 with the facts of 2014-2017): 41 of 41 alterations (each print's
+  quarter EPS and Q4 full-year revenue, each vintage's last EPS and revenue, each guide's quote) change the models from the first weekly
+  date on or after their publication; none changes an earlier date, none is inert.
+- **Scans:** `leak_scan.py` 0 hits in 83,425 (model, later token) pairs (5,410 later tokens dropped as carried; the latest print shows a
+  token of its own in all 208 models); `forward_refs.py` 0 forward references in 71 dated facts; `selftext.py` 0 misses in 860 tokens
+  against 85 dated filings. A first draft's listing note named the effective date in the author's words ("NASDAQ: AMD from 2015-01-02", in
+  a fact dated 2014-12-10); `forward_refs.py` caught it and the note now quotes the 8-K only, before any model was committed. The first
+  `selftext.py` pass missed one carried 2008-2009 token ("1999", the FY2003 note) only because the older 10-Ks were not in this batch's
+  download; fetching them cleared it.
+- **`retro_tool run` passes on all 208 dates**, with no warning.
+- **Regression:** the 314 dates of 2008-2013 rebuild byte for byte; the shared code touched is `firewall.py` (AMD's plant) and
+  `taxonomy_eras.json` (four terms in no earlier model).
+- **Firewall** (run after the build was committed, before any outcome): pending (FIREWALL)
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 137, RICH 62, FAIR 9 of 208 dates** (legacy tier BUY 133, ACCUMULATE 7, WATCHLIST 9, AVOID 59): CHEAP on every date from
+  2014-01-10 to 2016-06-10 (127), then FAIR or RICH as the price passes $5-7 (2016-06-17 to 2016-09-23, 15 dates), RICH from 2016-09-30
+  to 2017-10-20 (56), and CHEAP on the 10 dates after the Q3 2017 print (the Q4 2017 guide, +21.8% to +30.7% YoY).
+- **On FY11's $0.67:** $2.52-4.37 is 3.8-6.5x in 2014 (the window's median 10.8-46.6x: FY2004-FY2005's days at 40-60x leave it in
+  turn), $1.67-3.15 is 2.5-4.7x in 2015, $1.83-11.58 is 2.7-17.3x in 2016 and $9.75-14.55 is 14.6-21.7x in 2017; once FY2005's days pass
+  ten years (2015-12-24) the window holds only FY2011's days (6-13x) and the current year's on the same EPS, its median 4.7-13.8x.
+- **BEAR is flat EPS** (the FY2004 to FY2005 change only, then no change to measure) at the window's 10th percentile; **BULL** is the
+  FY2004-FY2011 CAGR, then FY2005-FY2011, then BASE's rate once FY2011 stands alone (from the Q4 2015 print); XBULL is BULL's rate.
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed and classified offline, `sens_amd_1417.py`; no
+outcome consulted):
+- FY2014 kept at the company's non-GAAP $0.06 (a figure that also removes $14M of recurring amortization): 92 classes (83 CHEAP and 9
+  FAIR to RICH, 2015-01-22 to 2017-12-29), 95 tiers; the batch's largest call, as $0.06 would anchor every date from the Q4 2014 print;
+- a five-year P/E window: 31 classes (14 RICH to CHEAP, 9 FAIR to RICH and others, 2015-12-31 to 2017-09-15), 55 tiers;
+- every signal at its BEAR value: 31 classes (21 CHEAP to RICH, 2015-12-24 to 2017-12-29), no tier; at XBULL 10 classes (2016), no tier;
+- no numeric guide (the latest quarter's growth on every date): 17 classes (2016-04-22 to 2016-11-11), 25 tiers;
+- FY2004-FY2005 taken out with the gap years (the literal PFE 2003 reading measured in 2010-2013; the window from 2010-12-26): 13
+  classes (CHEAP to RICH or FAIR, 2014-10-31 to 2015-12-31), 2 tiers;
+- no ten-year cut (FY2004-FY2005 kept in the history): 10 classes (2016-06-17 to 2016-11-11), 19 tiers;
+- the 8-K of 2015-07-06 not read as a guide: no class, no tier.
+
+Judgement calls that could carry hindsight:
+- FY2014 at GAAP, a loss and a gap, rather than the company's non-GAAP $0.06 (92 classes the other way), as the non-GAAP figure also
+  removes recurring amortization (the rule every AMD batch has applied);
+- the anchor still FY11's $0.67, a year three to six years old against the losses of FY2012-FY2016 (the rollover rule; no EPS guide);
+- the ten-year cut now binding on the history and on a Q4 print's extension (10 classes without it), FY2004-FY2005 kept until it binds
+  (13 classes the other way);
+- the CFO commentary's components and the fiscal-year revenue words and bounds as display only; the July 2015 estimate as a guide (no class);
+- the signals and DURABLE as before, and the 2015 themes read as out of scope on AMD's own 10-K words, by a builder who knows how AMD's
+  stock moved from 2016.
+
+The hindsight results are in `staging/retrospective/AMD/FINDINGS.md`: hypotheses, never inputs.
+
 ## ADBE (Adobe Systems Incorporated): the fifty-sixth ticker, in staging, 2008-2009
 
 The ADBE series is built apart from the other fifty-five and shares nothing with them but the machinery: its own fact sheet
