@@ -62,6 +62,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 ADBE         # the ADBE series (Adobe Systems Incorporated) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 ADBE         # the ADBE series, 2010-2017 too (retro/README.md, "ADBE 2010-2013", "ADBE 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 ADBE         # the ADBE series, 2018-2021 too (retro/README.md, "ADBE 2018-2021")
+    python3 retro/tools/firewall.py 2026-11-28 ADBE         # the ADBE series, 2022-2026 too (retro/README.md, "ADBE 2022-2026")
     python3 retro/tools/firewall.py 2026-11-28 WMB          # the WMB series, 2022-2026 too (retro/README.md, "WMB 2022-2026")
     python3 retro/tools/firewall.py 2010-01-01 IBM          # the IBM series (International Business Machines) in staging/retrospective
     python3 retro/tools/firewall.py 2010-01-01 CHTR         # the CHTR gate, and from 2019-02-01 its models (retro/README.md, "CHTR 2008-2009" to "CHTR 2018-2021")
@@ -2200,6 +2201,15 @@ try:
                                 "withdrawn_quote": "PLANTED", "note": "PLANTED"})
         f["company_names"].append({"published": later, "source": last["source"], "company": "PLANTED", "quote": "PLANTED",
                                    "symbol_note": "PLANTED"})
+        # (ADBE 2022-2026) a later GENAI reading (a 10-K naming AI competitors) and the planted vintage's own AI words
+        if "ai_words" in v:
+            v["ai_words"] = "PLANTED"
+        e0 = next((e for e in f.get("events", []) if e["theme"] == "GENAI"), None)
+        if e0:
+            e = copy.deepcopy(e0)
+            e.update(published=later, doc="PLANTED", heading="PLANTED", risk_quote="PLANTED", rival_quote="PLANTED", offering="PLANTED",
+                     offering_short="PLANTED", risk_short="PLANTED")
+            f["events"].append(e)
         # (ADBE 2010-2013) every fiscal year end whose source is published on or after CUTOFF moved two weeks earlier
         fc = f["fiscal_calendar"]
         for y, e in list(fc["fy_ends"].items()):

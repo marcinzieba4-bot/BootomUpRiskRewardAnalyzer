@@ -3758,6 +3758,56 @@
     "term": "Creative Cloud Express",
     "first_seen": "2022-01-24",
     "note": "an Adobe product or brand name (ADBE 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 796343, 5 hits): the FY2021 10-K, 0000796343-22-000032 accepted 2022-01-21 16:03 ET (after the close, a Friday)"
+   },
+   {
+    "term": "GenStudio",
+    "first_seen": "2023-09-15",
+    "note": "an Adobe product or brand name (ADBE 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 796343, 22 hits): the Q3 FY23 release, 8-K 0000796343-23-000198 accepted 2023-09-14 16:06 ET (after the close)"
+   },
+   {
+    "term": "Generative Fill",
+    "first_seen": "2024-01-17",
+    "note": "an Adobe product or brand name (ADBE 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 796343, 5 hits): the FY2023 10-K, 0000796343-24-000006 accepted 2024-01-16 20:01 ET (after the close)"
+   },
+   {
+    "term": "Generative Expand",
+    "first_seen": "2024-01-17",
+    "note": "an Adobe product or brand name (ADBE 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 796343, 3 hits): the FY2023 10-K, 0000796343-24-000006 accepted 2024-01-16 20:01 ET (after the close)"
+   },
+   {
+    "term": "Generative Credits",
+    "first_seen": "2024-01-17",
+    "note": "an Adobe product or brand name (ADBE 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 796343, 5 hits): the FY2023 10-K, 0000796343-24-000006 accepted 2024-01-16 20:01 ET (after the close)"
+   },
+   {
+    "term": "Content Credentials",
+    "first_seen": "2024-01-17",
+    "note": "an Adobe product or brand name (ADBE 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 796343, 9 hits): the FY2023 10-K, 0000796343-24-000006 accepted 2024-01-16 20:01 ET (after the close)"
+   },
+   {
+    "term": "Firefly Video",
+    "first_seen": "2024-03-04",
+    "note": "an Adobe product or brand name (ADBE 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 796343, 4 hits): the DEF 14A 0000796343-24-000051 accepted 2024-03-01 16:21 ET (after the close, a Friday)"
+   },
+   {
+    "term": "Acrobat AI Assistant",
+    "first_seen": "2024-06-27",
+    "note": "an Adobe product or brand name (ADBE 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 796343, 16 hits): the Q2 FY24 10-Q, 0000796343-24-000150 accepted 2024-06-26 16:03 ET (after the close)"
+   },
+   {
+    "term": "Firefly Image 3",
+    "first_seen": "2025-01-14",
+    "note": "an Adobe product or brand name (ADBE 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 796343, 2 hits): the FY2024 10-K, 0000796343-25-000004 accepted 2025-01-13 16:02 ET (after the close)"
+   },
+   {
+    "term": "Semrush",
+    "first_seen": "2025-12-11",
+    "note": "an Adobe product or brand name (ADBE 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 796343, 12 hits): the Q4 FY25 release, 8-K 0000796343-25-000135 accepted 2025-12-10 16:05 ET (after the close); the company Adobe agreed to acquire, in its filings from that release"
+   },
+   {
+    "term": "Creative Cloud Pro",
+    "first_seen": "2026-01-16",
+    "note": "an Adobe product or brand name (ADBE 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 796343, 4 hits): the FY2025 10-K, 0000796343-26-000003 accepted 2026-01-15 17:01 ET (after the close)"
    }
   ]
  }

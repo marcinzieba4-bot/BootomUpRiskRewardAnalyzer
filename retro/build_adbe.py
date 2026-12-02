@@ -61,6 +61,16 @@ words (none of their words in any 10-K of the range); the ECOMMERCE words are Ad
 (Magento, sold to merchants: a supplier to the theme's market), and the STREAMING words name Adobe Primetime only as an offering from the
 FY2019 10-K (text only).
 
+From 2022 (retro/README.md, "ADBE 2022-2026"): the same rules on the FY2021-FY2025 10-Ks (each reserving Item 6, so three statement
+years per vintage, the rest carried) and the Q1 FY22 to Q3 FY26 releases. From the Q4 FY22 release the targets are ranges: the next
+quarter's revenue range is BASE against the year-ago quarter, the fiscal-year GAAP EPS range's midpoint the current-FY EPS, and from the Q4
+FY24 release the fiscal year's GAAP operating margin in the filed reconciliation of the non-GAAP operating margin target is the guided
+margin step (the ACN rule; 'margin_row'). GENAI (live 2022-11-30, scoped to software seats among other things) joins the watch list from
+the first 10-K whose competition risk factor names generative-AI companies among the competitors (the FY2023 10-K, 2024-01-17; an event
+with a 'doc'), company-acknowledged with no market read and a factor pair that nets to zero (the MSFT, GOOG and CRM rule; text only);
+before it the "why" quotes the 10-K's own AI words (Adobe's own offerings). GLP1 (2023-08-08) names no software business. The STREAMING
+words of the FY2022-FY2025 10-Ks are a data source ('streaming web data'), not a video business (text only).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Adobe released after the close, so a print is dated the next trading day.
 
@@ -251,7 +261,8 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: the price data has a split the fact sheet does not encode; encode it first")
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
     for kind in ("events", "distributions", "dividends"):
-        if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
+        if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of
+                and not (kind == "events" and x.get("kind") == "genai_company_acknowledged")]:
             sys.exit(f"{as_of}: the ADBE builder has no encoding for {kind}; decide one first")
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:      # a guide public on AS_OF may carry only encoded fields
         assert set(g) <= GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first", set(g) - GUIDE_KEYS)
@@ -423,7 +434,10 @@ def build(as_of, facts, raw, spx, engine, out):
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI",
+                                        "GLP1"]), \
         (as_of, live, "a theme with no encoding is live: decide its encoding first")
     if len(live) == 1:
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a software company on this date (OFFSHORE, the one "
@@ -457,6 +471,17 @@ def build(as_of, facts, raw, spx, engine, out):
             elif k == "CRYPTO":
                 reads.append(f"CRYPTO: Adobe runs no payments network, bank, exchange or remittance business, and the {doc10k} has no "
                              "crypto, blockchain or digital-currency words")
+            elif k == "STREAMING" and tw.get("STREAMING_DATA"):     # (ADBE 2022-2026) 'streaming web data', a data source
+                reads.append(f"STREAMING: Adobe owns no TV network or pay-TV bundle; the {doc10k}'s one streaming word is a data source its "
+                             f"analytics read ('{tw['STREAMING']}')")
+            elif k == "STREAMING" and not tw["STREAMING"]:          # (ADBE 2022-2026) the FY2021 10-K
+                reads.append(f"STREAMING: Adobe owns no TV network or pay-TV bundle, and the {doc10k} has no streaming, pay-TV or "
+                             "cord-cutting words")
+            elif k == "GLP1":
+                reads.append(f"GLP1: Adobe sells no snacks, beverages or medical devices, and the {doc10k} has no GLP-1, obesity or "
+                             "weight-loss words")
+            elif k == "GENAI":
+                continue
             elif k == "STREAMING":
                 reads.append(f"STREAMING: Adobe owns no TV network or pay-TV bundle; the {doc10k}'s video words are Adobe Primetime, tools it "
                              f"sells to content programmers and distributors ('{tw['STREAMING']}'"
@@ -472,6 +497,38 @@ def build(as_of, facts, raw, spx, engine, out):
                f"data-center outsourcing, and the {doc10k}'s own cloud words are its own delivery model ('{h['cloud_quote']}' "
                f"'... {h['cloud_trend_quote']}'); " + "; ".join(reads) + "; so the watch list is empty and these words stay here (the CRM "
                "reading, text only)")
+    genai = [t for t in live if t[1] == "GENAI"]
+    if genai:            # (ADBE 2022-2026) GENAI: scoped to software seats, which Adobe sells; on the watch list only from a 10-K naming it
+        events = [e for e in facts.get("events", []) if e["published"] <= as_of and e["theme"] == "GENAI"
+                  and h["published"] <= e["published"]]
+        if events:       # company-acknowledged, no market read, a factor pair that nets to zero (the MSFT, GOOG and CRM rule)
+            e = events[-1]
+            why = why.replace("; so the watch list is empty and these words stay here (the CRM reading, text only)",
+                              f"; and GENAI, scoped to '{genai[0][2]}', is on the watch list: Adobe sells software seats, and the {e['doc']} "
+                              f"names generative-AI companies among its competitors, company-acknowledged with no market read (the MSFT, "
+                              "GOOG and CRM rule); the other themes' words stay here (text only)")
+            why = why.replace(" none scoped to Adobe's business (", " all but GENAI out of Adobe's scope (")
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            stage = "genai"
+            watch = [{"theme": "GENAI", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: Adobe's own {e['doc']}, under '{e['heading']}', says '{e['risk_quote']}' and lists among its "
+                                 f"competitors '{e['rival_quote']}'. It builds generative AI of its own: '{e['offering']}' The stock trades "
+                                 f"at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (GENAI) only if dated "
+                                 "evidence shows the market pricing generative-AI substitution of Adobe's software seats specifically.")}]
+            factors = [(f"Generative AI: {e['offering_short']}", 0.2, 0.10),
+                       (f"AI competition ({e['doc']}): {e['risk_short']}", -0.2, 0.10)]
+            sig_name = "Generative AI: net effect on subscription seats"
+            trigger = "Customers move creative and document work to generative-AI tools faster than Adobe's own models keep it"
+            theme_summary = "generative AI is live and company-acknowledged; no dated evidence ties the multiple to it"
+        else:            # live, but the 10-K in force names AI only in Adobe's own offerings: not on the watch list (text only)
+            why = why.replace("; so the watch list is empty and these words stay here (the CRM reading, text only)",
+                              f"; GENAI is scoped to '{genai[0][2]}': the scope names software seats, which Adobe sells, but a theme joins "
+                              "the watch list only from a company filing that names it as a competitive risk (the PEP GLP1 rule, as MSFT, "
+                              f"GOOG and CRM apply it), and the {h['published_note']} names AI only in Adobe's own offerings and the costs "
+                              f"of building it ('{h['ai_words']}'); so the watch list is empty and these words stay here (the CRM reading, "
+                              "text only)")
+            why = why.replace(" none scoped to Adobe's business (", " none on the watch list (")
+        assert "the watch list" in why
     cat4 = (f"(4) Operating expenses — R&D, sales and marketing and G&A {latest['opex_pct']:+.1f}% against revenue "
             f"{latest['sales_pct']:+.1f}% in {latest['quarter']} ({latest['opex_gap_pp']:+.1f}pp)")
 

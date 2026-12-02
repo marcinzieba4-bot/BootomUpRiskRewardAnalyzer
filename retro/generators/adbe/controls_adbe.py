@@ -14,6 +14,8 @@ each fiscal-year GAAP EPS range by $0.10, each fiscal-year operating margin targ
     python3 retro/generators/adbe/controls_adbe.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31 --built
 From 2018 each withdrawal is undone (the guide's 'withdrawn' dropped) and each company name altered:
     python3 retro/generators/adbe/controls_adbe.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 --built
+From 2022 each GENAI event's competition wording is altered:
+    python3 retro/generators/adbe/controls_adbe.py --from 2022-01-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27 --built
 """
 import argparse
 import contextlib
@@ -109,6 +111,10 @@ for i, n in enumerate(facts0.get("company_names", [])):     # (ADBE 2018-2021) t
     if inside(n):
         cs.append((f"company name of {n['published']}, altered", n["published"],
                    lambda f, i=i: f["company_names"][i].update(company="Adobe Control Inc.")))
+for i, e in enumerate(facts0.get("events", [])):     # (ADBE 2022-2026) a GENAI reading of a 10-K
+    if inside(e):
+        cs.append((f"{e['theme']} event of {e['published']} ({e['doc']}), altered", e["published"],
+                   lambda f, i=i: f["events"][i].update(risk_short="a control wording")))
 try:
     base = build_all(facts0)
     bad = live = 0
