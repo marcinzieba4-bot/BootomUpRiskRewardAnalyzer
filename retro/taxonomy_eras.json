@@ -3836,6 +3836,42 @@
     "first_seen": "2025-01-31",
     "approx": true,
     "note": "an Intel data center GPU code name (INTC 2018-2021); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-25-000009; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Data Center and AI",
+    "first_seen": "2022-01-27",
+    "approx": true,
+    "note": "an Intel operating segment from 2022 (DCAI) (INTC 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-22-000007; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Mobileye Robotaxi",
+    "first_seen": "2022-01-27",
+    "approx": true,
+    "note": "Mobileye's robotaxi vehicle (named in the FY2021 10-K) (INTC 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-22-000007; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "13th Gen Intel",
+    "first_seen": "2022-10-27",
+    "approx": true,
+    "note": "an Intel Core processor generation (INTC 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-22-000037; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Core Ultra",
+    "first_seen": "2023-10-26",
+    "approx": true,
+    "note": "an Intel processor brand (INTC 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-23-000100; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "14th Gen Intel",
+    "first_seen": "2024-01-26",
+    "approx": true,
+    "note": "an Intel Core processor generation (INTC 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-24-000010; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Panther Lake",
+    "first_seen": "2024-03-28",
+    "approx": true,
+    "note": "an Intel processor code name (INTC 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-24-000055; not read beyond the search result; no model of any ticker dated before it contains it"
    }
   ]
  }

@@ -1632,6 +1632,20 @@ try:
             f["guides"].append({**{k: v for k, v in copy.deepcopy(g).items() if k not in ("level_pm_m", "level_pm_pct")},
                                 "published": later, "doc": "PLANTED", "level_point": True, "level_center_m": 0.5, "level_m": [0.5, 0.5],
                                 "prior_sales_m": 1.0, "yoy_pct": [-50.0, -50.0], "quote": "PLANTED", "display": "PLANTED"})
+        # (INTC 2022-2026) for every fiscal year guided before CUTOFF and the planted years: a later 'Approximately' guide with a gross
+        # margin only and its own planted non-GAAP basis ('nongaap_why'); and a later range as stated (no center) for every quarter
+        # guided before CUTOFF, valid so it would reach a model
+        for y in sorted({g["fy"] for g in f.get("fy_guides", []) if g["published"] < cutoff} | {y0, 2098}):
+            f["fy_guides"].append({
+                "fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_center": 0.04, "eps_pm": None,
+                "eps_pm_pct": None, "eps_point": True, "eps_range": [0.04, 0.04], "eps_row": "PLANTED", "revenue_m": 100.0,
+                "revenue_row": "PLANTED", "revenue_basis": "PLANTED", "op_margin": None, "gross_margin_row": "PLANTED",
+                "nongaap_why": "PLANTED"})
+        for g in [g for g in f["guides"] if g["published"] < cutoff and "words" not in g]:
+            f["guides"].append({**{k: v for k, v in copy.deepcopy(g).items() if k not in ("level_pm_m", "level_pm_pct", "level_center_m",
+                                                                                            "level_point")},
+                                "published": later, "doc": "PLANTED", "level_m": [0.7, 0.8], "prior_sales_m": 1.0,
+                                "yoy_pct": [-30.0, -20.0], "quote": "PLANTED", "display": "PLANTED"})
     if TICKER == "AMD":    # (the MU plants) a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins),
                            # as a valid stated level (so it would reach a model) and in words, and planted words for every guided quarter
         for g in [g for g in f["guides"] if g["published"] < cutoff]:
@@ -2304,6 +2318,9 @@ try:
         v.update(cloud_market="PLANTED")
         v["theme_words"].update(STREAMING="PLANTED", EV="PLANTED", absent=["e-commerce", "electric vehicles", "cryptocurrency",
                                                                            "blockchain"])
+        # (INTC 2022-2026) the later vintage reads every theme on its own words ('theme_reading', planted for each theme in the registry)
+        v["theme_reading"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI",
+                                                      "GLP1", "OFFSHORE")}
     if TICKER == "AMD":    # (the MU plants) a later vintage excluding a year and readmitting none, with planted texts, figures, kind
                            # and window start
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
