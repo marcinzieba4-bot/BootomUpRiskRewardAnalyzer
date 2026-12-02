@@ -1681,5 +1681,21 @@ touching either directory.
   RICH 37 of 256 dates (CHEAP on all 110 to 2024-02-09); a five-year window moves 151 classes, the signals at BEAR 121, GAAP EPS
   throughout 94, no EPS guide 51; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
   "WMB 2022-2026").
+  INTC (Intel Corporation, Nasdaq: INTC, CIK 50863), the fifty-eighth ticker, sits in `staging/retrospective/INTC` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery (`build_intc.py`,
+  `intc_engine.py.tmpl`, `retro/generators/intc/`) with Intel's fiscal year (the last Saturday in December); prices as traded (Yahoo's last
+  split factor is 2000-07-31; the builder refuses any other); EPS is GAAP diluted EPS, each year from the latest filing that reports it
+  (1997-2001 from the FY2005 10-K's ten-year Item 6), and no year meets the AAPL FY2002 test or its mirror: 2001's goodwill and
+  acquisition-related amortization and purchased IPR&D recur in 1998-2003, so 2001 ($0.19) is kept and sets BEAR (-87.4%/yr) and XBULL
+  (+111.5%/yr) on every date (excluded: 12 classes, 35 tiers, the batch's EPS call); Q2 2009 at the company's figure excluding only the EC
+  fine ($0.18; the ACN rule); no EPS guide, so the last full year's EPS stands (FY06 $0.86, FY07 $1.18, FY08 $0.92); BASE is the next
+  quarter's revenue outlook, a dollar range or a figure plus or minus a dollar amount, against the year-ago quarter (the NVDA and MU level
+  rule), the 8-Ks of 2008-11-12 and 2009-08-28 and the preliminary Q4 2008 revenue of 2009-01-07 guides of their own; the Q4 2008 and Q1
+  2009 releases give no revenue outlook and their internal plans are "not a part of Outlook" (words, display only; no class either way),
+  so BASE is the latest quarter's growth there; gross-margin and spending outlooks display only (no margin step); dividends from the board's
+  approved rates ($0.1275, $0.14, $0.1575); signals the AVGO, NVDA and MU set with Intel's own rule-T thresholds over 1997-2006; DURABLE (no
+  10-K calls the business cyclical), no live theme; Intel Atom, Core i7 and nine later names join the anachronism list; CHEAP 84, FAIR 21 of
+  105 dates (BUY 60); a five-year window moves 83 classes, the signals at BEAR 29; any INTC profile in `data/business_profiles.json`,
+  `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "INTC").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
