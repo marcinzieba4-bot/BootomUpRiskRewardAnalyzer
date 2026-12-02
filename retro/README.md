@@ -45162,6 +45162,8 @@ Judgement calls that could carry hindsight:
   followed (label and text only);
 - the parts of the filings listed as not read.
 
+The hindsight results are in `staging/retrospective/IBM/FINDINGS.md` ("2014-2017"): hypotheses, never inputs.
+
 ## INTC (Intel Corporation): the fifty-eighth ticker, in staging, 2008-2009
 
 The INTC series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
