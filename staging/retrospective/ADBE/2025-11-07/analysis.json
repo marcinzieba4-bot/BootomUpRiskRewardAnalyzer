@@ -1,0 +1,292 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ADBE",
+ "company": "Adobe Inc.",
+ "as_of": "2025-11-07",
+ "price_date": "2025-11-07",
+ "price": 326.95,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged-software signals with Adobe's rule-T thresholds; fiscal years ending on the Friday closest to November 30",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Adobe is a global technology company with a mission to change the world through personalized digital experiences.' 'The markets for our products, services and solutions are rapidly evolving and intensely competitive.' 'We compete in a rapidly evolving and growing market and face significant direct or indirect competition from: •software companies and AI companies;' (FY2024 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); 9 disruption themes in taxonomy_eras.json are live on this date, all but GENAI out of Adobe's scope (OFFSHORE: 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD: 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE: 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING: 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION: 'decarbonisation strands oil, gas and coal reserves and refining'; EV: 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO: 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; GENAI: 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility'; GLP1: 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'): Adobe sells creative, document and marketing software, not delivery hours, hardware, storage, databases or data-center outsourcing, and the FY2024 10-K's own cloud words are its own delivery model ('We offer many of our products via a SaaS model or a managed services model (both of which are referred to as hosted or cloud-based) as well as through term subscription and pay-per-use models.' '... Our Digital Media segment includes our Adobe Document Cloud business, a unified, cloud-based document services platform that integrates Adobe’s pioneering PDF technology with our Adobe Acrobat, Adobe Scan and Adobe Acrobat Sign Apps to deliver fully digital document workflows across all surfaces.'); ECOMMERCE: Adobe sells software, not goods in stores; the FY2024 10-K's commerce words are its own commerce platform, sold to merchants, a supplier to the theme's market ('Adobe Commerce offers a highly customizable, end-to-end e-commerce platform to manage, personalize and optimize the commerce experience for physical and digital goods across every touchpoint by bringing together digital commerce, order management and predictive intelligence to enable engaging shopping experiences across B2B, B2C and direct-to-consumer.'); STREAMING: Adobe owns no TV network or pay-TV bundle; the FY2024 10-K's one streaming word is a data source its analytics read ('Driven by AI and machine learning, Adobe Analytics collects, organizes and structures vast streams of data from virtually any channel, including streaming web data, to deliver real-time insights that are easy for our customers to process, analyze and share to quickly identify problems and opportunities and to drive conversion and relevant customer experiences.'); ENERGY_TRANSITION: Adobe holds no oil, gas or coal reserves and refines nothing; the FY2024 10-K's climate words are its own offices' exposure ('Catastrophic events, including events associated with climate change, may disrupt our business and adversely affect our financial condition and results of operations.' 'A disruption, infiltration or failure of our systems, data centers or operations, or those of our third-party service providers due to a major earthquake, other natural disasters, including climate-related events (such as drought, water security, heat waves, cold waves, wildfires and poor air quality), power shutoff or loss, telecommunications failure, epidemic, pandemic, war, terrorist attack or other catastrophic event, could cause interruptions to our systems and business operations, damage to critical infrastructure, loss of intellectual property, data security breaches and data loss.'); EV: Adobe makes no vehicles, powertrains or parts and sells no fuel, and the FY2024 10-K has no electric-vehicle or battery words; CRYPTO: Adobe runs no payments network, bank, exchange or remittance business, and the FY2024 10-K has no crypto, blockchain or digital-currency words; GLP1: Adobe sells no snacks, beverages or medical devices, and the FY2024 10-K has no GLP-1, obesity or weight-loss words; and GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is on the watch list: Adobe sells software seats, and the FY2024 10-K names generative-AI companies among its competitors, company-acknowledged with no market read (the MSFT, GOOG and CRM rule); the other themes' words stay here (text only)",
+  "theme_watch": [
+   {
+    "theme": "GENAI",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Adobe's own FY2024 10-K, under 'We participate in rapidly evolving and intensely competitive markets, and, if we do not compete effectively, our operating results could suffer.', says 'For example, we face increasing competition from companies offering generative AI capabilities, including text-to-image, text-to-video and multi-modal offerings that compete directly with our creative offerings.' and lists among its competitors 'We compete in a rapidly evolving and growing market and face significant direct or indirect competition from: •software companies and AI companies;'. It builds generative AI of its own: 'For example, with Adobe Firefly, we believe we compete well by offering generative AI models designed to be safe for commercial use and AI capabilities that are natively integrated into our products' The stock trades at 19.7x FY25E — a discount to its own history. Re-file as DISRUPTION_EXPOSED (GENAI) only if dated evidence shows the market pricing generative-AI substitution of Adobe's software seats specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Adobe is a global technology company with a mission to change the world through personalized digital experiences.' 'The markets for our products, services and solutions are rapidly evolving and intensely competitive.' 'We compete in a rapidly evolving and growing market and face significant direct or indirect competition from: •software companies and AI companies;' (FY2024 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); 9 disruption themes in taxonomy_eras.json are live on this date, all but GENAI out of Adobe's scope (OFFSHORE: 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD: 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE: 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING: 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION: 'decarbonisation strands oil, gas and coal reserves and refining'; EV: 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO: 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; GENAI: 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility'; GLP1: 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'): Adobe sells creative, document and marketing software, not delivery hours, hardware, storage, databases or data-center outsourcing, and the FY2024 10-K's own cloud words are its own delivery model ('We offer many of our products via a SaaS model or a managed services model (both of which are referred to as hosted or cloud-based) as well as through term subscription and pay-per-use models.' '... Our Digital Media segment includes our Adobe Document Cloud business, a unified, cloud-based document services platform that integrates Adobe’s pioneering PDF technology with our Adobe Acrobat, Adobe Scan and Adobe Acrobat Sign Apps to deliver fully digital document workflows across all surfaces.'); ECOMMERCE: Adobe sells software, not goods in stores; the FY2024 10-K's commerce words are its own commerce platform, sold to merchants, a supplier to the theme's market ('Adobe Commerce offers a highly customizable, end-to-end e-commerce platform to manage, personalize and optimize the commerce experience for physical and digital goods across every touchpoint by bringing together digital commerce, order management and predictive intelligence to enable engaging shopping experiences across B2B, B2C and direct-to-consumer.'); STREAMING: Adobe owns no TV network or pay-TV bundle; the FY2024 10-K's one streaming word is a data source its analytics read ('Driven by AI and machine learning, Adobe Analytics collects, organizes and structures vast streams of data from virtually any channel, including streaming web data, to deliver real-time insights that are easy for our customers to process, analyze and share to quickly identify problems and opportunities and to drive conversion and relevant customer experiences.'); ENERGY_TRANSITION: Adobe holds no oil, gas or coal reserves and refines nothing; the FY2024 10-K's climate words are its own offices' exposure ('Catastrophic events, including events associated with climate change, may disrupt our business and adversely affect our financial condition and results of operations.' 'A disruption, infiltration or failure of our systems, data centers or operations, or those of our third-party service providers due to a major earthquake, other natural disasters, including climate-related events (such as drought, water security, heat waves, cold waves, wildfires and poor air quality), power shutoff or loss, telecommunications failure, epidemic, pandemic, war, terrorist attack or other catastrophic event, could cause interruptions to our systems and business operations, damage to critical infrastructure, loss of intellectual property, data security breaches and data loss.'); EV: Adobe makes no vehicles, powertrains or parts and sells no fuel, and the FY2024 10-K has no electric-vehicle or battery words; CRYPTO: Adobe runs no payments network, bank, exchange or remittance business, and the FY2024 10-K has no crypto, blockchain or digital-currency words; GLP1: Adobe sells no snacks, beverages or medical devices, and the FY2024 10-K has no GLP-1, obesity or weight-loss words; and GENAI, scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', is on the watch list: Adobe sells software seats, and the FY2024 10-K names generative-AI companies among its competitors, company-acknowledged with no market read (the MSFT, GOOG and CRM rule); the other themes' words stay here (text only). durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.07x; -27% to EPP floor; model-vs-market gap +1.65; conservative 2yr +212%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.07,
+  "ratio_b_fmt": "-0.07x",
+  "epp": 446.99,
+  "epp_gap_pct": -26.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.3,
+  "sca": 0.15,
+  "adj_composite": 2.65,
+  "market_composite": 1.0,
+  "adj_gap": 1.65,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 211.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 14.17,
+    "pe": 28.0,
+    "price": 396.76,
+    "desc": "EPS -7.5%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 25.09,
+    "pe": 42.4,
+    "price": 1063.82,
+    "desc": "EPS +23.1%/yr (Q4 FY25 target YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 27.6,
+    "pe": 46.7,
+    "price": 1288.92,
+    "desc": "EPS +29.1%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 45.13,
+    "pe": 51.1,
+    "price": 2306.14,
+    "desc": "EPS +65.1%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -26.9,
+   "adj_gap": 1.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 211.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.16,
+   "epp_gap_pct": -26.9,
+   "adj_gap": 1.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 211.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": -0.0,
+   "epp_gap_pct": -26.9,
+   "adj_gap": 1.43,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 211.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.08,
+   "epp_gap_pct": -26.9,
+   "adj_gap": 1.43,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 211.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.06,
+   "epp_gap_pct": -26.9,
+   "adj_gap": 1.43,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 211.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -26.9,
+   "adj_gap": 1.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 211.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -34.2,
+   "adj_gap": 1.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 211.9,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -26.9,
+   "adj_gap": 1.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 211.9,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "ADBE (retrospective, 2025-11-07) ◉ BUY — Ratio B -0.07x (-21.4% downside to Bear $396.76 / +294.2% upside to Bull $1288.92) | Adj composite 2.65 vs market 1.00: gap +1.65 [UNDERVALUED] | -27% above the EPP floor $446.99 (27x FY25E $16.55) | Conservative 2-yr case: +211.9% total (+106.0%/yr) | At 19.7x FY25E the 15% hurdle price $432.39 sits at or below the BASE case; revenue +10.7% YoY in Q3 FY25, forward revenues +8.4-9.3% (Q4 FY25 revenue target (Q3 FY25 release)); generative AI is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "AD109",
+   "published": "2025-01-14",
+   "filed": "accepted 2025-01-13 16:02 ET (after the close); public before the open of 2025-01-14",
+   "title": "Adobe Inc. 10-K for fiscal 2024",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000004/0000796343-25-000004.txt",
+   "supports": "the fiscal 2024 history vintage (statements 2022-2024; Item 6 reserved), segments, the Item 1, competition, listing, dividend, cloud and theme sentences, the one-off tests (the reconciliation of the provision for income taxes); GENAI company-acknowledged (the competition risk factor)"
+  },
+  {
+   "id": "AD80",
+   "published": "2020-01-21",
+   "filed": "accepted 2020-01-21 06:06 ET (before the open)",
+   "title": "Adobe Inc. 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634320000013/0000796343-20-000013.txt",
+   "supports": "the fiscal 2019 history vintage (five-year data 2015-2019, statements 2017-2019), segments, the Item 1, competition, listing, dividend, cloud and theme sentences"
+  },
+  {
+   "id": "AD81",
+   "published": "2021-01-19",
+   "filed": "accepted 2021-01-15 16:03 ET (after the close, a Friday; 2021-01-18 was a market holiday); public before the open of 2021-01-19",
+   "title": "Adobe Inc. 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634321000004/0000796343-21-000004.txt",
+   "supports": "the fiscal 2020 history vintage (five-year data 2016-2020, statements 2018-2020), segments, the Item 1, competition, listing, dividend, cloud and theme sentences; the one-off tests of 2018-2020 (the reconciliation of the provision for income taxes)"
+  },
+  {
+   "id": "AD106",
+   "published": "2022-01-24",
+   "filed": "accepted 2022-01-21 16:03 ET (after the close, a Friday); public before the open of 2022-01-24",
+   "title": "Adobe Inc. 10-K for fiscal 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634322000032/0000796343-22-000032.txt",
+   "supports": "the fiscal 2021 history vintage (statements 2019-2021; Item 6 reserved), segments, the Item 1, competition, listing, dividend, cloud and theme sentences, the one-off tests (the reconciliation of the provision for income taxes)"
+  },
+  {
+   "id": "AD107",
+   "published": "2023-01-18",
+   "filed": "accepted 2023-01-17 16:34 ET (after the close); public before the open of 2023-01-18",
+   "title": "Adobe Inc. 10-K for fiscal 2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634323000007/0000796343-23-000007.txt",
+   "supports": "the fiscal 2022 history vintage (statements 2020-2022; Item 6 reserved), segments, the Item 1, competition, listing, dividend, cloud and theme sentences, the one-off tests (the reconciliation of the provision for income taxes)"
+  },
+  {
+   "id": "AD108",
+   "published": "2024-01-17",
+   "filed": "accepted 2024-01-16 20:01 ET (after the close); public before the open of 2024-01-17",
+   "title": "Adobe Inc. 10-K for fiscal 2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000006/0000796343-24-000006.txt",
+   "supports": "the fiscal 2023 history vintage (statements 2021-2023; Item 6 reserved), segments, the Item 1, competition, listing, dividend, cloud and theme sentences, the one-off tests (the reconciliation of the provision for income taxes); GENAI company-acknowledged (the competition risk factor)"
+  },
+  {
+   "id": "AD122",
+   "published": "2024-12-12",
+   "filed": "accepted 2024-12-11 16:06 ET (after the close); public before the open of 2024-12-12",
+   "title": "Adobe Q4 FY24 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000250/0000796343-24-000250.txt",
+   "supports": "the Q4 FY24 statement of income and balance sheet; the next quarter's targets; the fiscal year's targets"
+  },
+  {
+   "id": "AD121",
+   "published": "2024-09-13",
+   "filed": "accepted 2024-09-12 16:06 ET (after the close); public before the open of 2024-09-13",
+   "title": "Adobe Q3 FY24 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000200/0000796343-24-000200.txt",
+   "supports": "the Q3 FY24 statement of income and balance sheet; the next quarter's targets"
+  },
+  {
+   "id": "AD123",
+   "published": "2025-03-13",
+   "filed": "accepted 2025-03-12 16:06 ET (after the close); public before the open of 2025-03-13",
+   "title": "Adobe Q1 FY25 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000052/0000796343-25-000052.txt",
+   "supports": "the Q1 FY25 statement of income and balance sheet; the next quarter's targets; the fiscal year's targets"
+  },
+  {
+   "id": "AD119",
+   "published": "2024-03-15",
+   "filed": "accepted 2024-03-14 16:07 ET (after the close); public before the open of 2024-03-15",
+   "title": "Adobe Q1 FY24 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000057/0000796343-24-000057.txt",
+   "supports": "the Q1 FY24 statement of income and balance sheet; the next quarter's targets"
+  },
+  {
+   "id": "AD124",
+   "published": "2025-06-13",
+   "filed": "accepted 2025-06-12 16:19 ET (after the close); public before the open of 2025-06-13",
+   "title": "Adobe Q2 FY25 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000064/0000796343-25-000064.txt",
+   "supports": "the Q2 FY25 statement of income and balance sheet; the next quarter's targets; the fiscal year's targets"
+  },
+  {
+   "id": "AD120",
+   "published": "2024-06-14",
+   "filed": "accepted 2024-06-13 16:06 ET (after the close); public before the open of 2024-06-14",
+   "title": "Adobe Q2 FY24 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634324000140/0000796343-24-000140.txt",
+   "supports": "the Q2 FY24 statement of income and balance sheet; the next quarter's targets; the fiscal year's targets"
+  },
+  {
+   "id": "AD125",
+   "published": "2025-09-12",
+   "filed": "accepted 2025-09-11 16:06 ET (after the close); public before the open of 2025-09-12",
+   "title": "Adobe Q3 FY25 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634325000102/0000796343-25-000102.txt",
+   "supports": "the Q3 FY25 statement of income and balance sheet; the next quarter's targets; the fiscal year's targets"
+  },
+  {
+   "id": "AD9",
+   "published": "2006-02-09",
+   "filed": "accepted 2006-02-08 16:29 ET (after the close); public before the open of 2006-02-09",
+   "title": "Adobe Systems 10-K for fiscal 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000104746906001601/0001047469-06-001601.txt",
+   "supports": "five-year data 2001-2005 on the 2005 split basis, statements 2003-2005"
+  },
+  {
+   "id": "AD100",
+   "published": "2018-10-10",
+   "filed": "accepted 2018-10-09 16:04 ET (after the close); public before the open of 2018-10-10",
+   "title": "Adobe 8-K (Items 5.03, 9.01), 2018-10-09: the change of the legal name to Adobe Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634318000168/0000796343-18-000168.txt",
+   "supports": "the company name Adobe Inc. from 2018-10-08 ('company_names')"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-11-07",
+   "title": "Yahoo Finance daily prices, ADBE and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ADBE/history",
+   "supports": "close $326.95 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-02"
+}
