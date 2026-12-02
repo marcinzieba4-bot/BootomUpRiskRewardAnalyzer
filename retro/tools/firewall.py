@@ -287,7 +287,8 @@ vintage reads); AMD: the MU plants (a print whose net revenue, margins, opex and
 raw figures are absurd, with absurd full-year actuals for the year after the latest vintage or Q4 print before CUTOFF, a later Q4
 print whose full-year actuals exclude its own year, a later guide for every quarter guided before CUTOFF, as a stated level and in
 words, planted words for every guided quarter, and a later vintage excluding a year with planted texts, figures, kind and window
-start; from AMD 2010-2013 also planted cloud words on the later vintage). Run it on a clean working tree (commit first). Exit code 0 means no model
+start; from AMD 2010-2013 also planted cloud words on the later vintage; from AMD 2014-2017 planted readings for the themes live
+from 2015 on the later vintage). Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -2219,6 +2220,8 @@ try:
                  eps_first_excluded={"1990": "PLANTED"})
         v.update(kind="DURABLE" if v.get("kind") == "CYCLICAL" else "CYCLICAL")
         v.update(cloud_quote="PLANTED", cloud_doc="PLANTED")   # (AMD 2010-2013) planted cloud words, read from CLOUD's live date
+        # (AMD 2014-2017) planted readings for the themes live from 2015 (ECOMMERCE, STREAMING, ENERGY_TRANSITION)
+        v.update(theme_reading={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")})
     if TICKER == "NVDA":   # a later vintage excluding a year, with every per-share figure on a planted share basis before every split
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
         v["share_basis"] = {y: "1990-01-01" for y in v["eps_normalized"]}

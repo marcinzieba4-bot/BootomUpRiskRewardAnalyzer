@@ -3427,6 +3427,26 @@
     "note": "AMD's graphics architecture; first in an AMD filing in its 8-K of 2019-07-30 (the Q2 2019 release, accepted 16:21 ET, after the close), EDGAR full-text search under CIK 2488"
    },
    {
+    "term": "FreeSync",
+    "first_seen": "2015-01-21",
+    "note": "AMD's display synchronization technology; first in an AMD filing in its 8-K of 2015-01-20 (the Q4 2014 release, accepted 16:20 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2014-2017)"
+   },
+   {
+    "term": "Carrizo",
+    "first_seen": "2015-01-21",
+    "note": "an AMD APU codename; first in an AMD filing in its 8-K of 2015-01-20 (the Q4 2014 release, accepted 16:20 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2014-2017)"
+   },
+   {
+    "term": "Radeon Technologies Group",
+    "first_seen": "2015-10-16",
+    "note": "AMD's graphics business group; first in an AMD filing in its 8-K of 2015-10-15 (the Q3 2015 release, accepted 16:16 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2014-2017)"
+   },
+   {
+    "term": "THATIC",
+    "first_seen": "2016-04-22",
+    "note": "AMD's licensing joint venture partner (Tianjin Haiguang Advanced Technology Investment Co.); first in an AMD filing in its 8-K of 2016-04-21 (the Q1 2016 release, accepted 16:16 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2014-2017)"
+   },
+   {
     "term": "Creative Suite 4",
     "first_seen": "2008-09-17",
     "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 16 hits): the Q3 FY08 release, 8-K 0001104659-08-058994 accepted 2008-09-16 16:16 ET (after the close)"
