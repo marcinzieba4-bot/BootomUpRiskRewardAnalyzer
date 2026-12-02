@@ -47663,6 +47663,179 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ADBE/FINDINGS.md`: hypotheses, never inputs.
 
+### ADBE 2022-2026
+
+The owner asked for 2022-2026 ("same rules as before"), ADBE's last range; the code is branch `claude/happy-thompson-r1il85` at 2aec719e
+(ADBE 2008-2021 merged and re-checked), built on `claude/adbe-retro-2022-2026` in a new session without opening the 2008-2021 outcomes,
+SERIES.md or FINDINGS.md. A full-data batch: on 2026-12-02 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot"), and EDGAR full-text search (`efts.sec.gov`) answered too. The fact sheet only gains facts:
+`gen_adbe_2226.py` appends to the 2008-2021 sheet that `gen_adbe.py`, `gen_adbe_1013.py`, `gen_adbe_1417.py` and `gen_adbe_1821.py`
+regenerate byte for byte, and asserts every earlier source, vintage, print, guide, one-off test, the fiscal calendar's earlier ends and the
+rule-T block unchanged. 256 weekly dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches), none refused; no
+Yahoo factor in the range (no split, no distribution), so every close is the price as traded.
+
+```bash
+python3 retro/tools/edgar.py fetch 796343 DIR --from 2021-01-01 --to 2026-12-02 --forms 8-K 10-K 8-K/A 10-K/A
+python3 -I retro/generators/adbe/gen_adbe.py DIR      # then gen_adbe_1013.py, gen_adbe_1417.py, gen_adbe_1821.py (the 2008-2021 sheet)
+python3 -I retro/generators/adbe/gen_adbe_2226.py DIR           # appends 2022-2026; --check compares with the committed sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_adbe_2226.json  # 723/723
+python3 retro/build_adbe.py --weekly 2022-01-03 2022-12-31      # 52 dates
+python3 retro/build_adbe.py --weekly 2023-01-02 2023-12-31      # 52
+python3 retro/build_adbe.py --weekly 2024-01-01 2024-12-29      # 52 (2024-12-30 starts 2025's first ISO week)
+python3 retro/build_adbe.py --weekly 2024-12-30 2025-12-28      # 52
+python3 retro/build_adbe.py --weekly 2025-12-29 2026-11-27      # 48
+python3 retro/generators/adbe/controls_adbe.py --from 2022-01-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27 --built
+python3 retro/generators/adbe/sens_adbe_2226.py SCRATCH
+python3 retro/tools/firewall.py 2026-11-28 ADBE      # and the other cutoffs below, one at a time
+```
+
+(A first build ran the yearly ranges to December 31 and so also made 2024-12-31 and 2025-12-31, partial ISO weeks whose weeks
+2025-01-03 and 2026-01-02 complete; both were deleted before any validation or outcome, the earlier batches' rule.)
+
+Read, by the session's model directly: the FY2021-FY2025 10-Ks (statements of income, cash flows, the segment tables, the
+reconciliations of the provision for income taxes, Item 1's opening, competition and competitor sentences, the listing, dividend, cloud,
+commerce, video, climate and AI sentences; each 10-K searched for "cyclical", "e-commerce", "streaming", "cord-cutting", "pay-tv",
+"primetime", "greenhouse", "natural gas", "fossil", "oil", "petroleum", "refinery", "coal", "electric vehicle", "battery", "crypto",
+"blockchain", "bitcoin", "digital currenc", "distributed ledger", "stablecoin", "GLP-1", "obesity", "semaglutide", "tirzepatide", "weight
+loss" and "generative"); the nineteen earnings releases Q1 FY22 to Q3 FY26 (statements of income, balance sheets, the targets tables,
+their words and footnotes, the reconciliations of GAAP to non-GAAP targets); and every other 8-K of January 2022 to November 2026 by its
+item text (the Tutanota mini-tender notice of 2022-03-17, the revolving credit agreement of 2022-06-30, the Figma merger agreement of
+2022-09-15 and its term loan of 2023-01-19, the commercial paper program in the Q3 FY23 8-K, the FTC words in the Q4 FY23 8-K, the
+Figma termination of 2023-12-18, the $25 billion repurchase programs of 2024-03-14 and 2026-04-21, the notes of 2024-04-04 and
+2025-01-17, the chief executive officer transition 8-Ks of 2026-03-12 and 2026-09-08, the officer, director and annual-meeting 8-Ks).
+**Not read:** the 10-Qs (each release prints the quarter; three were found only through EDGAR full-text search, to date anachronism
+names), the proxy statements, the prepared remarks, slides and investor datasheets posted on Adobe's website (not filed), the
+earnings calls, the Semrush merger documents (Semrush's own filings; Adobe filed no 8-K for the agreement), and the Q4 FY26 release and
+FY2026 10-K (after the range). Sources `AD106`-`AD138`. Decided before any 2022-2026 model was built:
+
+- **The company and the listing.** Adobe Inc., "Nasdaq Global Select Market under the symbol “ADBE.”" in every 10-K of the range; no
+  name change, no split, no dividend ("We do not anticipate paying any cash dividends in the foreseeable future." in every 10-K), no
+  distribution. The chief executive officer transition (8-Ks of 2026-03-12 and 2026-09-08) is text only.
+- **The fiscal calendar** gains the year ends of FY2022-FY2025 (2022-12-02, 2023-12-01, 2024-11-29, 2025-11-28), each from the Q4
+  release that first prints it; FY2026's days fall in the next fiscal year after the last end (the builder's rule).
+- **Release timing.** Eighteen earnings 8-Ks were accepted after the close (16:05-16:19 ET), so each print counts from the next trading
+  day; twelve of those are Fridays (2022-06-17, 2022-12-16, 2023-06-16, 2023-09-15, 2024-03-15, 2024-06-14, 2024-09-13, 2025-06-13,
+  2025-09-12, 2026-03-13, 2026-06-12, 2026-09-11 are the Friday prints), which date their own week (the SCHW and LYB rule). The Q3 FY22
+  release was accepted before the open (08:03 ET on 2022-09-15, the morning the Figma agreement was announced), dated that day. The
+  10-Ks: FY2021 accepted 2022-01-21 16:03 ET (a Friday; dated 2022-01-24), FY2022 2023-01-17 16:34 ET, FY2023 2024-01-16 20:01 ET,
+  FY2024 2025-01-13 16:02 ET, FY2025 2026-01-15 17:01 ET, each dated the next trading day.
+- **History: GAAP diluted EPS, each year from the latest filing that reports it,** ten fiscal years to the latest one. Every 10-K of the
+  range reserves Item 6 ("ITEM 6. [RESERVED]"), so each vintage takes three years from its statement of income (`statement_years`) and
+  carries the earlier years from the previous vintage (`carried_from`); every year two 10-Ks print is asserted equal in both (no
+  restatement in the range), and the FY2021 10-K's 2019-2020 equal the FY2020 vintage. FY21 $10.02, FY22 $10.10, FY23 $11.82, FY24 $12.36,
+  FY25 $16.70; each Q4 release's year (FY2022-FY2025) extends the history from its print until the 10-K, each asserted equal to the 10-K
+  that follows.
+  - **No year is distorted.** The one-off tests on the items the statements and the reconciliations of the provision for income taxes
+    list (the acquisition termination fee and investment gains (losses)), after tax, against the year's net income without them: FY2021
+    -0.3%, FY2022 0.3%, FY2023 -0.2%, FY2024 14.8% (the $1,000 million Figma termination fee, "not deductible for financial statement
+    purposes", its own line in the statement of income; under half, so FY2024 stands at GAAP $12.36), FY2025 -0.5%; the generator
+    asserts each under half (`one_off_tests`; FY2021's test from its Q4 release, in the base sheet, is kept).
+  - **GAAP, not the company's non-GAAP figures,** which still exclude stock-based compensation and the amortization of intangibles.
+- **The targets** (every release files them; the CRM, LLY and HON rules as before):
+  - **Current-FY EPS: the fiscal-year GAAP EPS target's midpoint**, checked against the reconciliation's 'GAAP diluted net income per
+    share' row: FY2022 ~$10.25 (Q4 FY21, in the base sheet), then ~$9.95 (Q2 FY22); FY2023 $10.75-11.05 (Q4 FY22), $10.85-11.15 (Q1 FY23,
+    an update of EPS and net new ARR only: "Adobe is providing second quarter targets and updated fiscal year 2023 targets for Digital
+    Media net new ARR and earnings per share.", so the Q4 FY22 revenue target stands), $11.15-11.25 (Q2 FY23); FY2024 $13.45-13.85 (Q4
+    FY23), $11.80-12.00 (Q2 FY24); FY2025 $15.80-16.10 (Q4 FY24, restated unchanged in Q1 FY25), $16.30-16.50, $16.53-16.58; FY2026
+    $17.90-18.10 (Q4 FY25), $17.90-18.00 (Q2 FY26), $18.12-18.17 (Q3 FY26). The non-GAAP figures are display only.
+  - **The Figma termination fee.** The FY2024 targets of the Q4 FY23 release (2023-12-13) were given before the 2023-12-18 termination
+    of the merger agreement and its $1 billion fee; the Q1 FY24 release books the fee and files no fiscal-year target, so the
+    $13.45-13.85 range stands as published until the Q2 FY24 release's $11.80-12.00 (13 dates, 2024-03-15 to 2024-06-07). Decided: a
+    fiscal-year target stands until a filing revises it (the rollover and 'latest guide that states the field' rules); a derived range
+    without the fee is a figure no filing prints. A first draft put the termination in the Q4 FY23 guide's own note, dated
+    2023-12-14; `forward_refs.py` caught it before any commit and the note moved to the Q1 FY24 guide.
+  - **Pending deals** are text until they close, and targets that leave them out are used as published (the pending-deal rule): the
+    FY2023 and FY2024 targets "do not reflect the planned acquisition of Figma" (it never closed), the Q4 FY25 and Q1 FY26 targets leave
+    out Semrush, and the Q2 FY26 targets "factor in the acquisition of Semrush Holdings, Inc." (Semrush in the Q2 FY26 print as
+    published, "including approximately $40 million from Semrush").
+  - **Forward revenue growth: the next quarter's total revenue target** against the year-ago quarter from its own release, a point to the
+    Q3 FY22 release (~$4.34, ~$4.43, ~$4.52 billion), a range from the Q4 FY22 release ($4.60-4.64 billion to $6.80-6.85 billion): +7.9% to
+    +13.2% across the range (the Q2 FY22 target against the 13-week Q2 FY21; the Q1 FY22 one, in the base sheet, against the 14-week Q1
+    FY21).
+  - **The guided margin step (new in the range): the fiscal year's GAAP operating margin** printed in the filed "Reconciliation of GAAP
+    to Non-GAAP Financial Targets and Assumptions" beside the non-GAAP operating margin target, from the Q4 FY24 release: FY2025 36.0%
+    (from FY2024's 31.35%, which carries the termination fee: +465 basis points), FY2026 36.0% then 35.0% (from FY2025's 36.63%). Read as
+    the fiscal-year GAAP operating margin target (the ACN rule, ADBE's FY2008 and FY2010 encoding, `margin_row`); the quarters' margins
+    are display only. FY2022-FY2024 have none.
+  - **The fiscal-year revenue targets** (dollar points, then ranges) set the segment bridge only, read as growth on the last full year.
+- **Signals and rule T** unchanged (the frozen 1997-2006 thresholds); each quarter against the year-ago quarter as its release prints
+  it, the year-ago revenue, gross profit, expense lines, operating income and EPS asserted equal to the year-ago release's (no recast in
+  the range). As published: the Q1 FY24 operating margin carries the $1,000 million fee (-1,657 basis points; the opex signal's R&D,
+  sales and marketing and G&A exclude it), and Q1 FY25 rebounds against it (+2,035 basis points); Semrush from Q2 FY26.
+- **Durability: DURABLE.** No 10-K of FY2021-FY2025 uses the word cyclical (asserted). The "why" quotes each 10-K's Item 1 opening, its
+  competition sentence and its competitor sentence.
+- **Themes.** GENAI (live 2022-11-30) is scoped to "software seats", which Adobe sells, so it is the first registry theme in Adobe's
+  scope. Read by the rule MSFT, GOOG and CRM apply (a theme joins the watch list only from a company filing that names it as a
+  competitive risk; text only): the FY2021 10-K names AI only in Adobe's own offerings ("Adobe Experience Cloud offers domain-specific AI
+  services powered by Adobe Sensei ...") and the FY2022 10-K adds the costs and ethics of building it ("We are increasingly building AI
+  into many of our offerings." "Uncertainty around new and emerging AI applications such as generative AI content creation may require
+  additional investment ..."), so GENAI is live but off the watch list from 2022-11-30 to 2024-01-16 (the "why" quotes those words); the
+  FY2023 10-K (2024-01-17) names "software companies and AI companies" among its competitors and says "For example, we face increasing
+  competition from companies offering text-to-image generative AI technology that may compete directly with our own creative
+  offerings.", so GENAI is on the watch list from 2024-01-17 (`events`, kind `genai_company_acknowledged`, re-read on the FY2024 and
+  FY2025 10-Ks' wider words: text-to-video and multi-modal, then "generative and agentic AI solutions"), company-acknowledged with no
+  market read and a factor pair that nets to zero (Adobe Firefly, its own generative AI, +0.2; the AI competition, -0.2; the CRM
+  encoding, new in `build_adbe.py`). GLP1 (2023-08-08) names no software business, and no 10-K has its words (asserted). ECOMMERCE: the
+  commerce words are Adobe Commerce, its own platform sold to merchants (a supplier to the theme's market, the 2018-2021 reading);
+  STREAMING: no 10-K names Adobe Primetime any more, the FY2022-FY2025 10-Ks' one streaming word is a data source ("including streaming
+  web data", Adobe Analytics; the FY2025 10-K's other is a director's former employer, asserted) and the FY2021 10-K has none;
+  ENERGY_TRANSITION: the climate words are its own offices' and data centers' exposure; EV and CRYPTO: none of their words (asserted);
+  OFFSHORE and CLOUD as before (Adobe's own SaaS delivery). Only GENAI is on the watch list.
+- **Adds nothing:** the repurchase programs (repurchases reach BASE through the diluted shares), the notes, credit agreements, term loan
+  and commercial paper program (in the balance sheets as published), the FTC words, the mini-tender notice, the officer and director 8-Ks.
+- **Anachronism list:** GenStudio (2023-09-15), Generative Fill, Generative Expand, Generative Credits and Content Credentials
+  (2024-01-17), Firefly Video (2024-03-04), Acrobat AI Assistant (2024-06-27), Firefly Image 3 (2025-01-14), Semrush (2025-12-11) and
+  Creative Cloud Pro (2026-01-16) join `taxonomy_eras.json`, each from the earliest EDGAR full-text hit under CIK 796343 (after-close
+  filings from the next trading day). The 2010-2021 batches had already listed Adobe Express (2022-06-30) and Adobe Firefly (2023-03-30).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates.** 16 year warnings, all false: Q1 FY25's operating margin change of +2,035.1 basis points
+  (against Q1 FY24's termination fee) on its 13 dates, and the Q4 FY22 release's own "fiscal year 2023 targets" words on the 3 dates
+  after fiscal 2023 began.
+- **Generator:** 723/723 strings word for word; `--check` and the regeneration chain (`gen_adbe.py`, `gen_adbe_1013.py`,
+  `gen_adbe_1417.py`, `gen_adbe_1821.py`, then `gen_adbe_2226.py`) byte for byte.
+- **Regression:** the 731 dates of 2008-2021 rebuild byte-identical with the new builder and sheet.
+- **Controls** (`controls_adbe.py --built`): 82 controls (each print, each Q4 year, each vintage, each next-quarter revenue range, each
+  FY EPS range, revenue target and GAAP operating margin target, each GENAI reading), 82 change dates on or after their publication, 0
+  inert, 0 change an earlier date.
+- **Leak scan:** 0 hits in 182,757 (model, later token) pairs; positive control 256 of 256. `forward_refs.py`: 0 in 79 facts after the
+  fix above (the Figma termination in the Q4 FY23 guide's note). `selftext.py`: 7 misses in 1,323 tokens against 267 dated filings, all
+  the generator's own figures (four fiscal-year revenue ranges' low ends and one range written in $ millions, the Q3 FY21 deferred revenue
+  sum, the note's "G&A"), each component in the filing itself.
+- **Firewall:** 0 files changed and no planted text at all 13 cutoffs (the first built date 2022-01-01, every vintage date (2022-01-24, 2023-01-18, 2024-01-17, 2025-01-14, 2026-01-16), the prints of 2022-09-15 (before the open), 2023-12-14, 2024-03-15 (the termination fee), 2024-12-12 (the first margin target) and 2026-06-12 (Semrush), GENAI's live date 2022-11-30, and 2026-11-28: 731 to 987 dates each), on its first run. The plants add to the 2008-2021 set a later GENAI reading (a 10-K naming AI competitors) and the planted
+  vintage's own AI words.
+
+Seen in the build (method behaviour, not tuned). CHEAP 249, FAIR 7 of 256 dates (FAIR on 2022-01-07 to 2022-02-04, four dates on
+FY22E ~$10.25 at 50x, and 2023-11-24 to 2023-12-08, three dates at 54-55x FY23E's $11.20); tiers BUY 242, ACCUMULATE 14. The ten-year window's
+median current-FY P/E falls from 46.6x (2022) to 41.1x (2026-11-27) as the subscription transition's low-EPS years (FY2013-FY2015) stay
+in it, while the price on the guided EPS runs from 55x (November 2023) down to 11x (June 2026), so the price sits under the window's median
+on all but 7 dates. BEAR is FY2013's -66.3%/yr fall until the FY2022 10-K (2023-01-18) takes FY2013 out of the ten years, then FY2021's
+-7.5%/yr; XBULL is the +109.2%/yr run of FY2014-FY2016 to the FY2024 10-K, then +65.1% and +49.7%; BASE runs +7% to +23%/yr (the
+next-quarter targets +8% to +13%, the FY2025 guided margin step +465 basis points from FY2024's fee-depressed 31.35%). GENAI is on the
+watch list on the 150 dates from 2024-01-17, with no factor effect (the pair nets to zero).
+
+How far each call moves the classes (`sens_adbe_2226.py`, no outcome consulted): the FY2024 targets less the termination fee from the Q1
+FY24 print (a derived $11.24-11.64) 0; FY2024 without the fee (a derived $14.58) 0; no guided margin step 0; GENAI off the watch list 0;
+no fiscal-year EPS target (the last full year's EPS) 9 (CHEAP to FAIR, 2023-09-01 to 2024-02-09); the non-GAAP EPS targets 3 (FAIR to
+CHEAP, November-December 2023); no next-quarter revenue target 9 (CHEAP to FAIR, the same dates); a five-year P/E window 49 (CHEAP to
+FAIR 44, to RICH 5; 2022-01-07 to 2024-08-30); every data signal at BEAR 73 (CHEAP to RICH 58), at XBULL 7 (FAIR to CHEAP).
+
+Judgement calls that could carry hindsight:
+- GENAI read as in scope (software seats) and on the watch list from the FY2023 10-K's AI-competitor words, off it before (the MSFT, GOOG
+  and CRM rule; text and a net-zero factor pair, 0 classes either way); the reading of each 10-K's AI words was made by a builder who
+  knows how the theme went for software stocks after 2023;
+- the FY2024 targets given before the Figma termination left standing until the Q2 FY24 update, and FY2024 kept at GAAP with its $1
+  billion fee (0 classes either way);
+- the targets' reconciliations' GAAP operating margins read as fiscal-year margin targets (a guided step, new in the range; 0 classes);
+- targets that leave out a pending acquisition (Figma, Semrush) used as published;
+- GAAP EPS and GAAP targets rather than the company's non-GAAP figures (the CRM rule; 3 classes);
+- the signals (CRM's set, frozen in 2008-2009, read by a builder who knows Adobe's later results: at BEAR 73 classes, the batch's largest
+  call), and the ten-year P/E window, which still holds the subscription transition's low-EPS years (a five-year window moves 49);
+- CLOUD, ECOMMERCE (Adobe Commerce as a supplier), STREAMING, ENERGY_TRANSITION, EV, CRYPTO and GLP1 read as out of scope; DURABLE kept;
+- the parts listed as not read (the posted prepared remarks and slides above all).
+
+The hindsight results are in `staging/retrospective/ADBE/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

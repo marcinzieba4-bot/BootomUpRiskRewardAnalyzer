@@ -199,3 +199,61 @@ the 26 RICH dates from 2021-06-18 (FY2021's ~$9.13) trailed it by -33.9% in a ye
 Whether GAAP or non-GAAP EPS would have served better (93 classes move between them), whether a five-year P/E window would (127 move),
 and whether the withdrawal reading mattered (1 class) are not answered by 209 overlapping weekly dates of one stock; nor is any rule
 changed by them.
+
+# ADBE retrospective, 2022-2026: findings (HINDSIGHT)
+
+Everything below reads the outcome.json files of the 256 dates built in `claude/adbe-retro-2022-2026` (labels, never inputs). The
+models were built, validated (retro_tool run, controls, leak, forward-reference and self-text scans) and firewalled before any outcome
+was computed, in a session that did not open the 2008-2021 outcomes, SERIES.md or the findings above. Nothing here may feed a rule,
+a parameter or a later range; a change of rule would be a new method version and a full re-run. The outcomes are truncated: the 1-year
+horizon ends with the dates of late 2025, the 2-year with those of late 2024, the 3-year with those of late 2023 (prices to 2026-12-01).
+
+## The numbers
+
+Median outcomes by class and half-year (`python3 retro/generators/adbe/findings_tables.py --from 2022-01-01 --to 2026-11-27`; excess
+is against SPY):
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 249 | -20.4 | -32.8 | -20.9 | -63.3 | -16.5 | -80.7 | -28.9 | -46.4 | 31/145 |
+| FAIR | 7 | -26.1 | -21.7 | +10.6 | +5.3 | -18.9 | -54.4 | -8.9 | -48.7 | 4/7 |
+| 2022 H1 | 25 | -15.9 | -12.8 | +18.9 | -5.0 | -4.8 | -45.8 | +19.6 | -41.3 | 11/25 |
+| 2022 H2 | 27 | +75.1 | +51.3 | +48.9 | +1.4 | -1.8 | -71.6 | +56.4 | -30.8 | 23/27 |
+| 2023 H1 | 26 | +35.4 | +3.9 | +10.4 | -34.5 | -30.1 | -106.3 | +32.9 | -42.8 | 1/26 |
+| 2023 H2 | 26 | -1.9 | -36.5 | -35.9 | -87.8 | -54.2 | -129.3 | -22.2 | -47.4 | 0/26 |
+| 2024 H1 | 26 | -23.4 | -33.3 | -50.1 | -91.9 | n/a | n/a | -33.1 | -60.0 | 0/26 |
+| 2024 H2 | 26 | -33.9 | -49.5 | -52.3 | -89.8 | n/a | n/a | -46.2 | -65.0 | 0/22 |
+| 2025 H1 | 26 | -36.8 | -59.8 | n/a | n/a | n/a | n/a | -39.5 | -54.0 | 0/0 |
+| 2025 H2 | 26 | -27.3 | -45.0 | n/a | n/a | n/a | n/a | -30.9 | -46.3 | 0/0 |
+| 2026 H1 | 26 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -29.4 | 0/0 |
+| 2026 H2 | 22 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -19.5 | 0/0 |
+| all | 256 | -20.4 | -32.8 | -19.9 | -61.0 | -16.9 | -79.8 | -28.8 | -46.4 | 35/152 |
+
+2-year scenario landing by class: CHEAP BASE 45, CHEAP BEAR 100, CHEAP None 104, FAIR BASE 4, FAIR BEAR 3
+
+By tier (median excess over SPY, 1 and 2 years): BUY 242 dates -37.5% and -76.4%; ACCUMULATE 14 -17.4% and +4.7%. The price as traded
+went from $510.70 (2022-01-07) to $288.77 (2022-10-07), back to $612.47 (2023-12-01), then down to $204.02 (2026-06-12) and $234.79 on
+the last date.
+
+## What the series suggests (hypotheses)
+
+- **CHEAP against its own history failed when the history's multiple was the subscription transition's.** The class rests on the
+  ten-year window's median P/E (47x in 2022, 41x in 2026), which still holds FY2014-FY2016's low earnings; the price fell from about 50x
+  to about 11-13x the guided EPS while the window kept calling it cheap. The CHEAP dates of 2022 H2 (after the Figma drawdown) beat SPY
+  by a median +51.3% in a year; the half-years from 2023 H2 (almost all CHEAP) trailed it by a median -36.5% to -59.8% in a year and up to
+  -91.9% in two, and no 2-year call check from 2023 H2 on was a hit (0 of 100). The
+  sensitivity (no outcome read) showed a five-year window moves 49 classes, mostly to FAIR, all before 2024-09; it would not have
+  changed a class in 2025-2026, when the multiple fell under every window's range.
+- **The earnings did not fall; the multiple did.** GAAP EPS rose every year (FY22 $10.10 to FY25 $16.70) and the targets were met or
+  raised, so the BASE growth inputs were close to the prints; the loss came from the P/E, which the method holds to its own window's
+  percentiles. A theme the market priced (GENAI on the watch list from 2024-01-17, its 150 dates trailing SPY by a median -48.3% in a
+  year) is the obvious candidate, but the method's own rule (re-file only on dated evidence of market pricing) was not met by anything
+  in Adobe's filings, and the factor pair nets to zero by design.
+- **The few FAIR dates did better than CHEAP** (2-year excess +5.3% against -63.3%), but there are 7 of them, all in early 2022 and late
+  2023, and the comparison mostly separates years, not classes.
+
+## Not concluded
+
+Whether a theme reading with a market-pricing step (GENAI as DISRUPTION_EXPOSED from some dated market evidence) would have served,
+whether a shorter P/E window would (it moves only the 2022-2024 dates), and whether GAAP or non-GAAP targets matter (3 classes) are not
+answered by 256 overlapping weekly dates of one stock with truncated horizons; nor is any rule changed by them.
