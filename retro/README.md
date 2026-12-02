@@ -45712,7 +45712,10 @@ Controls and checks (before any outcome):
   the carried FY2008-FY2009 row and two year-ago inventories, whose filings, the Q4 2009 and Q1-Q2 2017 releases, were then fetched).
 - **Regression:** the 522 dates of 2008-2017 rebuild byte for byte; the shared code changed only by INTC's own firewall plants and eleven
   anachronism terms that no model contains.
-- FIREWALL
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 23 cutoffs above (every print, vintage, guide 8-K and dividend date of the range, EV's and CRYPTO's live dates, and 2022-01-01: 526
+  to 732 dates each), 0 files changed and no planted text, with the earlier plants and this range's. The controls are the positive check.
+  A full rebuild after the firewall runs is byte-identical (731 dates).
 
 Seen in the build (method behaviour, not tuned). The window holds 2008-2021 days on Intel's own earnings, its median 12.0x-13.2x:
 - **CHEAP 134, FAIR 50, RICH 25 of 209 dates;** legacy tiers BUY 113, ACCUMULATE 45, WATCHLIST 26, AVOID 25.
