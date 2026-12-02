@@ -1790,7 +1790,7 @@ touching either directory.
   DURABLE; FreeSync, Carrizo, Radeon Technologies Group and THATIC join the anachronism list; CHEAP 137, RICH 62, FAIR 9 of 208 dates; a
   five-year window and the signals at BEAR move 31 classes each; built in a new session without opening the 2008-2013 outcomes or
   findings (retro/README.md, "AMD 2014-2017").
-  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2017-12-29 so far),
+  ADBE (Adobe Systems Incorporated, Nasdaq: ADBE, CIK 796343), the fifty-sixth ticker, sits in `staging/retrospective/ADBE` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the CRM machinery (`build_adbe.py`,
   `adbe_engine.py.tmpl`, `retro/generators/adbe/`) with Adobe's fiscal calendar (the year ends on the Friday closest to November 30, each
   end from the 10-Ks' headers in `fiscal_calendar.fy_ends`); prices as traded (Yahoo books no split after 2005-05-24), the 2000 and 2005
@@ -1835,6 +1835,23 @@ touching either directory.
   Portfolio, Adobe Sign, Adobe Spark, Advertising Cloud, Adobe XD, Lightroom CC and Adobe Dimension join the anachronism list; RICH 168,
   CHEAP 28, FAIR 12 of 208 dates (RICH and AVOID on every date to the Q4 FY16 print, on FY14E $0.27 and the low FY14-FY15 EPS); a five-year
   window moves 74 classes, the signals at BEAR 40, the exhibit 99.2 targets unused 30; built in a new session without opening the
-  2008-2013 outcomes or findings (retro/README.md, "ADBE 2014-2017").
+  2008-2013 outcomes or findings (retro/README.md, "ADBE 2014-2017"). From 2018 (a full-data batch, `gen_adbe_1821.py` appending to the 2008-2017
+  sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused; the FY2017-FY2020 10-Ks are four more
+  vintages (ASC 606 from fiscal 2019 by the modified retrospective method, no year restated; the FY2020 10-K's rounded millions replace
+  the exact figures, the OKE and LLY rule), GAAP every year (FY17 $3.38, FY18 $5.20, FY19 $6.00, FY20 $10.83 with the $1,360 million of
+  non-recurring tax benefits of the intra-entity IP transfers, under half of the year's income without them, FY21 $10.02 from the Q4
+  FY21 release); Adobe Inc. from the 8-K of 2018-10-09 (`company_names`, the META encoding, new in `build_adbe.py`), NASDAQ: ADBE
+  throughout; the Q1-Q3 FY18 releases file no target (`outlook_elsewhere`, FY17's $3.38 standing), and from the Q4 FY18 release every
+  release files its targets: the next quarter's revenue point is BASE (+8.3% to +23.0%), the fiscal-year GAAP EPS points the current-FY
+  EPS (FY2019 ~$5.54 on ASC 605, then ~$5.59; FY2020 ~$7.40; FY2021 ~$8.57, then ~$9.13; FY2022 ~$10.25), the revenue targets the bridge
+  only; the Q2 FY20 release withdraws the FY2020 targets (`withdrawn`, new in `build_adbe.py`, the SPGI, UNH and MMM encoding), so FY19's
+  $6.00 stands on 26 dates; no margin step; nine Friday prints date their own week, the Q4 FY20 and Q4 FY21 releases came before the
+  open; Magento, Marketo, Workfront and Frame.io as published; DURABLE; EV and CRYPTO join the live themes, out of scope (no 10-K names
+  their words), the Magento commerce words read as a supplier's (`theme_words`, text only); Adobe Scan, Adobe Inc., Premiere Rush, Adobe
+  Fresco, Adobe Aero, Photoshop Camera, Journey Optimizer, Substance 3D and Creative Cloud Express join the anachronism list; RICH 94,
+  FAIR 74, CHEAP 41 of 209 dates (RICH through FY2018 on FY17's $3.38, on the withdrawal's 26 dates and from 2021-06-18); a five-year
+  window moves 127 classes, the signals at BEAR 109, the non-GAAP targets 93, no EPS target 73; a first-draft text leak (the fiscal 2020
+  tax benefits in the FY2017-FY2019 vintages' notes) was caught by `forward_refs.py` and fixed before any commit; built in a new session
+  without opening the 2008-2017 outcomes or findings (retro/README.md, "ADBE 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
