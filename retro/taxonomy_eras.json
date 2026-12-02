@@ -3513,6 +3513,60 @@
     "first_seen": "2017-03-13",
     "approx": true,
     "note": "the automotive vision company Intel agreed to acquire in 2017 (INTC 2010-2013); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the 8-K 0001193125-17-079586; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Habana",
+    "first_seen": "2020-01-23",
+    "approx": true,
+    "note": "the AI accelerator company Intel acquired in 2019 (INTC 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-20-000007; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Gaudi",
+    "first_seen": "2020-01-24",
+    "approx": true,
+    "note": "Habana's AI training processor (INTC 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-20-000011; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Alder Lake",
+    "first_seen": "2020-07-23",
+    "approx": true,
+    "note": "an Intel processor code name (INTC 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-20-000025; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Sapphire Rapids",
+    "first_seen": "2020-07-23",
+    "approx": true,
+    "note": "an Intel processor code name (INTC 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-20-000025; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Ponte Vecchio",
+    "first_seen": "2020-07-24",
+    "approx": true,
+    "note": "an Intel data center GPU code name (INTC 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-20-000026; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Moovit",
+    "first_seen": "2020-07-23",
+    "approx": true,
+    "note": "the mobility company Intel acquired in 2020 (INTC 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-20-000025; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Meteor Lake",
+    "first_seen": "2021-03-23",
+    "approx": true,
+    "note": "an Intel processor code name (INTC 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0001193125-21-091374; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Intel 18A",
+    "first_seen": "2021-07-26",
+    "approx": true,
+    "note": "an Intel process node name (INTC 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0001193125-21-224438; not read beyond the search result; no model of any ticker contains it"
+   },
+   {
+    "term": "Tower Semiconductor",
+    "first_seen": "2022-02-15",
+    "approx": true,
+    "note": "the foundry Intel agreed to acquire in 2022 (terminated 2023) (INTC 2014-2017); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0001193125-22-043022; not read beyond the search result; no model of any ticker contains it"
    }
   ]
  }

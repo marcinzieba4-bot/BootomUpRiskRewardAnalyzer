@@ -1699,7 +1699,7 @@ touching either directory.
   Health and Red Hat OpenShift join the anachronism list; any IBM profile in `data/business_profiles.json`, `scripts/quality_classify.py`
   and `reports/*.json` is a 2026 analysis, never an input; CHEAP and BUY on all 105 dates; a five-year window moves 30 classes, the
   signals at BEAR 9, no guide reading any (retro/README.md, "IBM").
-  INTC (Intel Corporation, Nasdaq: INTC, CIK 50863), the fifty-eighth ticker, sits in `staging/retrospective/INTC` (2008-01-04 to 2013-12-31 so far),
+  INTC (Intel Corporation, Nasdaq: INTC, CIK 50863), the fifty-eighth ticker, sits in `staging/retrospective/INTC` (2008-01-04 to 2017-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery (`build_intc.py`,
   `intc_engine.py.tmpl`, `retro/generators/intc/`) with Intel's fiscal year (the last Saturday in December); prices as traded (Yahoo's last
   split factor is 2000-07-31; the builder refuses any other); EPS is GAAP diluted EPS, each year from the latest filing that reports it
@@ -1728,7 +1728,24 @@ touching either directory.
   from the 8-Ks that first state them; DURABLE; CLOUD (live 2012-10-30) out of scope, the 10-Ks naming the cloud as a market Intel's own
   data center products serve (`cloud_quote`, quoted by the builder from the live date, text only); Skylake, Kaby Lake and Mobileye join
   the anachronism list; CHEAP on all 209 dates (BUY 196); a five-year window moves 61 classes, the signals at BEAR 38, FY2008-FY2009 at
-  GAAP 20; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "INTC 2010-2013").
+  GAAP 20; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "INTC 2010-2013"). From 2014
+  (a full-data batch, `gen_intc_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 209 dates, 2014-01-03
+  to 2017-12-29, none refused, no Yahoo factor; the FY2013-FY2016 10-Ks are four more vintages (Item 6's five years, the rest carried; the
+  8-K of 2015-06-05 re-filing the FY2014 10-K for new segments only, its Item 6 asserted equal, is no vintage); GAAP every year (FY13
+  $1.89, FY14 $2.31, FY15 $2.33, FY16 $2.12 with the 2016 restructuring; each year's restructuring under half its operating income),
+  FY2008-FY2009 kept at the company's figures; Altera (2015-12-28), the Intel Security divestiture (2017-04-03) and Mobileye (2017-08-08)
+  as published; BASE every release's next-quarter revenue range and three 8-K updates (2014-06-12, 2015-03-12, 2016-09-16), the GAAP
+  column where both are given; new: from the Q4 2016 release the fiscal-year GAAP outlook (`fy_guides`), so FY17E is the GAAP EPS guide's
+  midpoint ($2.53, $2.56, $2.66, $2.93; the CRM, LLY and HON rule) and the GAAP operating income over the guided revenue ('Flat' as 0%,
+  $60B, $61.3B, $62.0B) is method r2's guided margin step (26.4-27.9% from FY16's 21.68%; the UNH derived-margin rule), the guides with
+  the then pending Intel Security and Mobileye deals used as published, the non-GAAP columns display only; dividends $0.24, $0.26 and
+  $0.2725 from the 8-Ks that first state them; DURABLE; ECOMMERCE, STREAMING and ENERGY_TRANSITION out of scope on the 10-Ks' own words
+  (no e-commerce or streaming; climate change as a regulatory cost of Intel's own manufacturing; `theme_words`, text only); Habana,
+  Gaudi, Alder Lake, Sapphire Rapids, Ponte Vecchio, Moovit, Meteor Lake, Intel 18A and Tower Semiconductor join the anachronism list;
+  the INTC 2010-2013 firewall plants, which a merge had placed in the AMD block, are restored to INTC's; CHEAP 63, FAIR 93, RICH 53 of
+  209 dates (CHEAP on 36 of 2017 on the guided margin step); the signals at BEAR move 144 classes, a five-year window 107,
+  FY2008-FY2009 at GAAP 74, no margin step 48 (the batch's own largest call); built in a new session without opening the 2008-2013 outcomes or
+  findings (retro/README.md, "INTC 2014-2017").
   AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery
   (`build_amd.py`, `amd_engine.py.tmpl`, `retro/generators/amd/`) with AMD's fiscal calendar (the last Sunday in December to FY2006, the

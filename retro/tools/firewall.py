@@ -1589,6 +1589,24 @@ try:
         q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
         q4["fy_actual"] = {**fa, "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
         f["prints"].append(q4)
+        # (INTC 2010-2013) the planted full year restates the year before ('prior_eps'), and every print public before CUTOFF gets a
+        # later restatement ('restated') with absurd figures; a restatement already public stays (these lines were written into this
+        # block by the INTC 2010-2013 batch and landed in the AMD block below on the merge; restored here by INTC 2014-2017)
+        fa["prior_eps"] = {"fy": y0 - 1, "eps": 9.99, "was": v0["eps_normalized"].get(str(y0 - 1)), "source": last["source"],
+                           "note": "PLANTED"}
+        for p in [p for p in f["prints"] if p["published"] < cutoff and not (p.get("restated") or {}).get("published", "9") <= cutoff]:
+            p["restated"] = {"published": later, "source": p["source"], "raw": {"gross_profit_m": 1.0, "op_income_m": -99.0,
+                             "inventory_m": 99.0}, "eps_q": 9.99, "gross_margin": 1.0, "gross_margin_bp": -999.0, "op_margin": -50.0,
+                             "op_margin_bp": -999.0, "inventory_b": 0.099, "inventory_pct": 99.0, "inventory_gap_pp": 99.0,
+                             "note": "PLANTED", "sources": [p["source"]], "rows": ["PLANTED"]}
+        # (INTC 2014-2017) a later fiscal-year guide (GAAP EPS and operating income on revenue) for every fiscal year guided before
+        # CUTOFF and for the planted years, valid so it would reach a model, with planted rows and a planted pending deal
+        for y in sorted({g["fy"] for g in f.get("fy_guides", []) if g["published"] < cutoff} | {y0, 2098}):
+            f.setdefault("fy_guides", []).append({
+                "fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_center": 0.01, "eps_pm": None,
+                "eps_pm_pct": 1.0, "eps_range": [round(0.01 * 0.99, 4), round(0.01 * 1.01, 4)], "eps_row": "PLANTED",
+                "op_income_m": 1.0, "op_income_row": "PLANTED", "revenue_m": 100.0, "revenue_row": "PLANTED",
+                "revenue_basis": "PLANTED", "op_margin": 1.0, "pending": "PLANTED"})
     if TICKER == "AMD":    # (the MU plants) a later guide for every quarter guided before CUTOFF (the latest guide for a quarter wins),
                            # as a valid stated level (so it would reach a model) and in words, and planted words for every guided quarter
         for g in [g for g in f["guides"] if g["published"] < cutoff]:
@@ -2217,6 +2235,7 @@ try:
                  dividend_annual=9.99, dividend_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02",
                  kind="DURABLE" if v.get("kind") == "CYCLICAL" else "CYCLICAL", cloud_quote="PLANTED")   # (INTC 2010-2013) cloud
+        v["theme_words"] = {"ENERGY_TRANSITION": "PLANTED", "absent": ["e-commerce", "streaming"]}   # (INTC 2014-2017) theme words
     if TICKER == "AMD":    # (the MU plants) a later vintage excluding a year and readmitting none, with planted texts, figures, kind
                            # and window start
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
