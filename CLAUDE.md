@@ -1681,5 +1681,26 @@ touching either directory.
   RICH 37 of 256 dates (CHEAP on all 110 to 2024-02-09); a five-year window moves 151 classes, the signals at BEAR 121, GAAP EPS
   throughout 94, no EPS guide 51; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
   "WMB 2022-2026").
+  AMD (Advanced Micro Devices, Inc., NYSE: AMD, CIK 2488), the fifty-ninth ticker, sits in `staging/retrospective/AMD` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-02): the MU machinery
+  (`build_amd.py`, `amd_engine.py.tmpl`, `retro/generators/amd/`) with AMD's fiscal calendar (the last Sunday in December to FY2006, the
+  last Saturday from FY2007) and calendar-quarter labels; NYSE: AMD and its name on every date; prices as traded (Yahoo's one factor, the
+  2000-08-22 split, precedes the window; no dividend); four vintages (the FY2006 and FY2007 10-Ks, the 8-K of 2009-01-09 recasting the
+  FY2007 10-K for the Digital Television and Handheld businesses, a vintage of its own, and the FY2008 10-K). EPS is GAAP diluted (from
+  continuing operations where reported; the non-GAAP figures also remove recurring ATI amortization, unused); FY2003 is a loss and takes
+  the years before it (the MU FY2003 rule), so the history and the P/E window start with FY2004 (2003-12-29); FY2004 $0.25 and FY2005
+  $0.40 (then $0.37 as the FY2008 10-K prints it, unexplained, used as published) are kept; FY2006, FY2007 and FY2008 are losses, each
+  excluded as the latest year and then a gap, so FY05's EPS anchors all 105 dates (the rollover rule: no EPS guide in any filing); the
+  releases guide the next quarter's revenue in words (display only), so BASE is the latest quarter's revenue growth plus the buyback (net
+  issuance), except three numeric guides read as dollar levels against the year-ago quarter from its own release (the NVDA level rule):
+  the 8-K of 2008-04-07's $1.5 billion estimate for the quarter just ended (the TMO rule), the Q3 2008 release's "roughly flat" (0%, the
+  'flat is 0' rule) and the 8-K of 2008-12-04's "approximately 25 percent lower"; no margin guide, no dividend; signals the AVGO, NVDA
+  and MU set (revenue, gross margin, the opex and inventory gaps, the operating margin) with AMD's rule-T thresholds over 1997-2006 as
+  published (the Spansion and ATI seams in); DURABLE (the 10-Ks' "The semiconductor industry is highly cyclical" is the industry), no
+  live theme; GLOBALFOUNDRIES (consolidated from 2009-03-02) and the ATI impairments in the figures as published; GLOBALFOUNDRIES, Ryzen,
+  Radeon Instinct, EPYC, Threadripper, Infinity Fabric and RDNA join the anachronism list; CHEAP and BUY on all 105 dates, robustness 8
+  of 8; FY2003 a gap only with FY2000's $2.95 kept moves 30 classes (the largest call), no other tested encoding any; any AMD profile in
+  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input; the INTC, IBM
+  and ADBE batches are separate (retro/README.md, "AMD").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
