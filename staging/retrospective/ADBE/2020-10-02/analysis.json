@@ -1,0 +1,288 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ADBE",
+ "company": "Adobe Inc.",
+ "as_of": "2020-10-02",
+ "price_date": "2020-10-02",
+ "price": 478.99,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); packaged-software signals with Adobe's rule-T thresholds; fiscal years ending on the Friday closest to November 30",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Founded in 1982, Adobe Inc. is one of the largest and most diversified software companies in the world.' 'The markets for our products and services are characterized by intense competition, new industry standards, evolving distribution models, disruptive technology developments, frequent product introductions, short product life cycles, price cutting with resulting downward pressure on gross margins and price sensitivity on the part of consumers.' 'Our competition includes offerings from companies such as Apple, Autodesk, Avid, Corel, Microsoft, Affinity and others, as well as from many lower-end offerings.' (FY2019 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); 6 disruption themes in taxonomy_eras.json are live on this date, none scoped to Adobe's business (OFFSHORE: 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD: 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE: 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING: 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION: 'decarbonisation strands oil, gas and coal reserves and refining'; EV: 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'): Adobe sells creative, document and marketing software, not delivery hours, hardware, storage, databases or data-center outsourcing, and the FY2019 10-K's own cloud words are its own delivery model ('We offer many of our products via a Software-as-a-Service (“SaaS”) model or a managed services model (both of which are referred to as hosted or cloud-based) as well as through term subscription and pay-per-use models.' '... Adobe is in a strong position to capitalize on this opportunity with innovation that will accelerate the creative process across all platforms and devices, deepen engagement with communities and accelerate long-term revenue growth by focusing on cloud-based offerings, which are licensed on a subscription basis.'); ECOMMERCE: Adobe sells software, not goods in stores; the FY2019 10-K's commerce words are its own commerce platform, sold to merchants, a supplier to the theme's market ('Our solutions address analytics, targeting, advertising optimization, digital experience management, marketing automation and engagement, cross-channel campaign management, content management, creative asset management, audience management, digital commerce enablement, order management, predictive intelligence and monetization.'); STREAMING: Adobe owns no TV network or pay-TV bundle; the FY2019 10-K names Adobe Primetime, its tools for TV distributors, only as one of its offerings ('Adobe Marketing Cloud—provides an integrated set of solutions to help marketers differentiate their brands and engage their customers, helping businesses manage, personalize, and orchestrate campaigns and customer journeys; includes Adobe Experience Manager (“AEM”), Adobe Campaign, Adobe Target, Marketo Engage and Adobe Primetime.'); ENERGY_TRANSITION: Adobe holds no oil, gas or coal reserves and refines nothing; the FY2019 10-K's climate words are its own offices' exposure ('Climate change may have a long-term impact on our business.' 'Our major sites in California, Utah and India are vulnerable to climate change effects.'); EV: Adobe makes no vehicles, powertrains or parts and sells no fuel, and the FY2019 10-K has no electric-vehicle or battery words; so the watch list is empty and these words stay here (the CRM reading, text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Founded in 1982, Adobe Inc. is one of the largest and most diversified software companies in the world.' 'The markets for our products and services are characterized by intense competition, new industry standards, evolving distribution models, disruptive technology developments, frequent product introductions, short product life cycles, price cutting with resulting downward pressure on gross margins and price sensitivity on the part of consumers.' 'Our competition includes offerings from companies such as Apple, Autodesk, Avid, Corel, Microsoft, Affinity and others, as well as from many lower-end offerings.' (FY2019 10-K); DURABLE: the 10-K does not call the business cyclical (the word does not appear in it); 6 disruption themes in taxonomy_eras.json are live on this date, none scoped to Adobe's business (OFFSHORE: 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD: 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE: 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING: 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION: 'decarbonisation strands oil, gas and coal reserves and refining'; EV: 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'): Adobe sells creative, document and marketing software, not delivery hours, hardware, storage, databases or data-center outsourcing, and the FY2019 10-K's own cloud words are its own delivery model ('We offer many of our products via a Software-as-a-Service (“SaaS”) model or a managed services model (both of which are referred to as hosted or cloud-based) as well as through term subscription and pay-per-use models.' '... Adobe is in a strong position to capitalize on this opportunity with innovation that will accelerate the creative process across all platforms and devices, deepen engagement with communities and accelerate long-term revenue growth by focusing on cloud-based offerings, which are licensed on a subscription basis.'); ECOMMERCE: Adobe sells software, not goods in stores; the FY2019 10-K's commerce words are its own commerce platform, sold to merchants, a supplier to the theme's market ('Our solutions address analytics, targeting, advertising optimization, digital experience management, marketing automation and engagement, cross-channel campaign management, content management, creative asset management, audience management, digital commerce enablement, order management, predictive intelligence and monetization.'); STREAMING: Adobe owns no TV network or pay-TV bundle; the FY2019 10-K names Adobe Primetime, its tools for TV distributors, only as one of its offerings ('Adobe Marketing Cloud—provides an integrated set of solutions to help marketers differentiate their brands and engage their customers, helping businesses manage, personalize, and orchestrate campaigns and customer journeys; includes Adobe Experience Manager (“AEM”), Adobe Campaign, Adobe Target, Marketo Engage and Adobe Primetime.'); ENERGY_TRANSITION: Adobe holds no oil, gas or coal reserves and refines nothing; the FY2019 10-K's climate words are its own offices' exposure ('Climate change may have a long-term impact on our business.' 'Our major sites in California, Utah and India are vulnerable to climate change effects.'); EV: Adobe makes no vehicles, powertrains or parts and sells no fuel, and the FY2019 10-K has no electric-vehicle or battery words; so the watch list is empty and these words stay here (the CRM reading, text only). durable franchise (obsolescence risk 2/5); price rich; Ratio B 6.94x; +135% to EPP floor; model-vs-market gap -0.47; conservative 2yr -29%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 6.94,
+  "ratio_b_fmt": "6.94x",
+  "epp": 204.0,
+  "epp_gap_pct": 134.8,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.3,
+  "sca": -0.072,
+  "adj_composite": 2.028,
+  "market_composite": 2.5,
+  "adj_gap": -0.47,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -29.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.68,
+    "pe": 19.2,
+    "price": 13.06,
+    "desc": "EPS -66.3%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 7.63,
+    "pe": 46.2,
+    "price": 352.51,
+    "desc": "EPS +12.8%/yr (Q4 FY20 target YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.2,
+    "pe": 66.6,
+    "price": 546.12,
+    "desc": "EPS +16.9%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 26.26,
+    "pe": 102.1,
+    "price": 2681.15,
+    "desc": "EPS +109.2%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 6.94,
+   "epp_gap_pct": 134.8,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.27,
+   "epp_gap_pct": 134.8,
+   "adj_gap": -0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 134.8,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 5.57,
+   "epp_gap_pct": 134.8,
+   "adj_gap": -0.44,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 9.17,
+   "epp_gap_pct": 134.8,
+   "adj_gap": -0.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 6.94,
+   "epp_gap_pct": 134.8,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 6.94,
+   "epp_gap_pct": 115.8,
+   "adj_gap": -0.47,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 6.94,
+   "epp_gap_pct": 134.8,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -29.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "ADBE (retrospective, 2020-10-02) ✕ AVOID — Ratio B 6.94x (97.3% downside to Bear $13.06 / +14.0% upside to Bull $546.12) | Adj composite 2.03 vs market 2.50: gap -0.47 [MODESTLY OVERVALUED] | +135% above the EPP floor $204.00 (34x FY20E $6.00) | Conservative 2-yr case: -29.3% total (-14.7%/yr) | At 79.8x FY20E the 15% hurdle price $633.46 sits above the BULL case; revenue +13.8% YoY in Q3 FY20, forward revenues +12% (Q4 FY20 revenue target (Q3 FY20 release)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "AD80",
+   "published": "2020-01-21",
+   "filed": "accepted 2020-01-21 06:06 ET (before the open)",
+   "title": "Adobe Inc. 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634320000013/0000796343-20-000013.txt",
+   "supports": "the fiscal 2019 history vintage (five-year data 2015-2019, statements 2017-2019), segments, the Item 1, competition, listing, dividend, cloud and theme sentences"
+  },
+  {
+   "id": "AD56",
+   "published": "2015-01-20",
+   "filed": "accepted 2015-01-20 06:42 ET (before the open)",
+   "title": "Adobe Systems 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634315000022/0000796343-15-000022.txt",
+   "supports": "the fiscal 2014 history vintage (five-year data 2010-2014, statements 2012-2014), segments, the Item 1, competition, listing, dividend, cloud and theme sentences; the revision of the Q4 FY14 release (Note 19 and the sales and marketing sentence)"
+  },
+  {
+   "id": "AD57",
+   "published": "2016-01-19",
+   "filed": "accepted 2016-01-19 08:05 ET (before the open)",
+   "title": "Adobe Systems 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634316000224/0000796343-16-000224.txt",
+   "supports": "the fiscal 2015 history vintage (five-year data 2011-2015, statements 2013-2015), segments, the Item 1, competition, listing, dividend, cloud and theme sentences"
+  },
+  {
+   "id": "AD58",
+   "published": "2017-01-23",
+   "filed": "accepted 2017-01-20 16:14 ET (after the close, a Friday); public before the open of 2017-01-23",
+   "title": "Adobe Systems 10-K for fiscal 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634317000031/0000796343-17-000031.txt",
+   "supports": "the fiscal 2016 history vintage (five-year data 2012-2016, statements 2014-2016), segments, the Item 1, competition, listing, dividend, cloud and theme sentences"
+  },
+  {
+   "id": "AD78",
+   "published": "2018-01-23",
+   "filed": "accepted 2018-01-22 16:07 ET (after the close); public before the open of 2018-01-23",
+   "title": "Adobe Systems Incorporated 10-K for fiscal 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634318000015/0000796343-18-000015.txt",
+   "supports": "the fiscal 2017 history vintage (five-year data 2013-2017, statements 2015-2017), segments, the Item 1, competition, listing, dividend, cloud and theme sentences"
+  },
+  {
+   "id": "AD79",
+   "published": "2019-01-25",
+   "filed": "accepted 2019-01-25 06:24 ET (before the open)",
+   "title": "Adobe Inc. 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634319000019/0000796343-19-000019.txt",
+   "supports": "the fiscal 2018 history vintage (five-year data 2014-2018, statements 2016-2018), segments, the Item 1, competition, listing, dividend, cloud and theme sentences"
+  },
+  {
+   "id": "AD89",
+   "published": "2019-12-13",
+   "filed": "accepted 2019-12-12 16:08 ET (after the close); public before the open of 2019-12-13",
+   "title": "Adobe Q4 FY19 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634319000185/0000796343-19-000185.txt",
+   "supports": "the Q4 FY19 statement of income and balance sheet; the next quarter's targets; the fiscal year's targets"
+  },
+  {
+   "id": "AD88",
+   "published": "2019-09-18",
+   "filed": "accepted 2019-09-17 16:08 ET (after the close); public before the open of 2019-09-18",
+   "title": "Adobe Q3 FY19 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634319000159/0000796343-19-000159.txt",
+   "supports": "the Q3 FY19 statement of income and balance sheet; the next quarter's targets"
+  },
+  {
+   "id": "AD90",
+   "published": "2020-03-13",
+   "filed": "accepted 2020-03-12 16:07 ET (after the close); public before the open of 2020-03-13",
+   "title": "Adobe Q1 FY20 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634320000054/0000796343-20-000054.txt",
+   "supports": "the Q1 FY20 statement of income and balance sheet; the next quarter's targets"
+  },
+  {
+   "id": "AD86",
+   "published": "2019-03-15",
+   "filed": "accepted 2019-03-14 16:07 ET (after the close); public before the open of 2019-03-15",
+   "title": "Adobe Q1 FY19 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634319000066/0000796343-19-000066.txt",
+   "supports": "the Q1 FY19 statement of income and balance sheet; the next quarter's targets; the fiscal year's targets"
+  },
+  {
+   "id": "AD91",
+   "published": "2020-06-12",
+   "filed": "accepted 2020-06-11 16:07 ET (after the close); public before the open of 2020-06-12",
+   "title": "Adobe Q2 FY20 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634320000129/0000796343-20-000129.txt",
+   "supports": "the Q2 FY20 statement of income and balance sheet; the next quarter's targets; the withdrawal of the FY2020 targets"
+  },
+  {
+   "id": "AD87",
+   "published": "2019-06-19",
+   "filed": "accepted 2019-06-18 16:07 ET (after the close); public before the open of 2019-06-19",
+   "title": "Adobe Q2 FY19 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634319000132/0000796343-19-000132.txt",
+   "supports": "the Q2 FY19 statement of income and balance sheet; the next quarter's targets"
+  },
+  {
+   "id": "AD92",
+   "published": "2020-09-16",
+   "filed": "accepted 2020-09-15 16:07 ET (after the close); public before the open of 2020-09-16",
+   "title": "Adobe Q3 FY20 earnings release (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634320000197/0000796343-20-000197.txt",
+   "supports": "the Q3 FY20 statement of income and balance sheet; the next quarter's targets"
+  },
+  {
+   "id": "AD9",
+   "published": "2006-02-09",
+   "filed": "accepted 2006-02-08 16:29 ET (after the close); public before the open of 2006-02-09",
+   "title": "Adobe Systems 10-K for fiscal 2005",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000104746906001601/0001047469-06-001601.txt",
+   "supports": "five-year data 2001-2005 on the 2005 split basis, statements 2003-2005"
+  },
+  {
+   "id": "AD100",
+   "published": "2018-10-10",
+   "filed": "accepted 2018-10-09 16:04 ET (after the close); public before the open of 2018-10-10",
+   "title": "Adobe 8-K (Items 5.03, 9.01), 2018-10-09: the change of the legal name to Adobe Inc.",
+   "url": "https://www.sec.gov/Archives/edgar/data/796343/000079634318000168/0000796343-18-000168.txt",
+   "supports": "the company name Adobe Inc. from 2018-10-08 ('company_names')"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-10-02",
+   "title": "Yahoo Finance daily prices, ADBE and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ADBE/history",
+   "supports": "close $478.99 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2062 after 2020 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-02"
+}
