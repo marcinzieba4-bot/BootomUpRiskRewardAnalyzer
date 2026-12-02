@@ -47,8 +47,8 @@ print("| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y to
 print("|---|---|---|---|---|---|---|---|---|---|---|")
 for cls in sorted({r["cls"] for r in rows}):
     print(summary(f"{cls}", [r for r in rows if r["cls"] == cls]))
-for lab, lo, hi in (("2008 H1", "2008-01-01", "2008-06-30"), ("2008 H2", "2008-07-01", "2008-12-31"), ("2009 H1", "2009-01-01", "2009-06-30"),
-                    ("2009 H2", "2009-07-01", "2009-12-31")):
+for lab, lo, hi in [(f"{y} H{h}", f"{y}-{'01' if h == 1 else '07'}-01", f"{y}-{'06-30' if h == 1 else '12-31'}")
+                    for y in range(int(a.frm[:4]), int(a.to[:4]) + 1) for h in (1, 2)]:
     print(summary(lab, [r for r in rows if lo <= r["d"] <= hi]))
 print(summary("all", rows))
 print()
