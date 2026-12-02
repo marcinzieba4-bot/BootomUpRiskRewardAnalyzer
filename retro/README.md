@@ -45296,6 +45296,161 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/AMD/FINDINGS.md`: hypotheses, never inputs.
 
+### AMD 2010-2013: FY2009 and FY2010 excluded by the mirror test, FY11's $0.67 from the Q4 2011 print, numeric guides from Q2 2011
+
+209 weekly dates, 2010-01-08 to 2013-12-31, on the same method, builder and engine and AMD's 2008-2009 rule-T thresholds. The fact sheet
+only gains facts: `retro/generators/amd/gen_amd_1013.py` appends to the sheet `gen_amd.py` writes (every earlier source, vintage, print,
+guide and the rule-T block asserted unchanged; `--check` cuts the committed sheet back to 2009 and reproduces it byte for byte), and the
+105 earlier models rebuild byte for byte. The one builder change: from the FY2009 10-K the builder adds the "why"'s theme clause (the
+2008-2009 vintages carry it in their own text), and from CLOUD's live date it names every live theme with its registered scope and the
+vintage's own cloud words (`cloud_quote`, `cloud_doc`; the firewall plants planted cloud words on its later vintage). Built on
+2026-12-02 at the owner's request ("do retrospective analysis for AMD, 2010-2013. same rules as before"), in a new session that did not
+open the 2008-2009 outcomes, `SERIES.md` or `FINDINGS.md`; any AMD profile in `data/business_profiles.json`, `scripts/quality_classify.py`
+and `reports/*.json` is a 2026 analysis, not read; the INTC, IBM and ADBE batches are separate.
+
+```bash
+python3 retro/tools/edgar.py fetch 2488 DIR --from 2010-03-01 --to 2013-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A   # plus gen_amd.py's two fetches
+python3 -I retro/generators/amd/gen_amd.py DIR && python3 -I retro/generators/amd/gen_amd_1013.py DIR
+python3 -I retro/tools/verbatim.py DIR/checklist_amd_1013.json              # 311/311
+python3 retro/build_amd.py --weekly 2010-01-04 2013-12-31                   # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/amd/controls_amd.py --from 2010-01-01 --to 2013-12-31 --start 2009-10-01 --end 2013-12-31   # 42 controls
+python3 retro/generators/amd/sens_amd_1013.py SCRATCH                        # the calls below, classified offline
+for c in 2010-01-22 2010-02-22 2010-04-09 2010-04-16 2010-05-05 2010-07-16 2010-08-05 2010-10-15 2010-11-04 2011-01-11 2011-01-21 \
+         2011-02-22 2011-04-25 2011-05-11 2011-07-22 2011-08-11 2011-10-28 2011-11-10 2012-01-25 2012-02-24 2012-04-20 2012-05-10 \
+         2012-07-20 2012-08-03 2012-10-12 2012-10-19 2012-10-31 2012-11-02 2013-01-23 2013-02-22 2013-04-19 2013-07-19 2013-10-18 2014-01-01; do
+  python3 retro/tools/firewall.py $c AMD; done
+```
+
+**Data.** A full-data batch: on 2026-12-02 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name
+("BottomUpRetro research-bot", no contact address), so every figure was read from the filings themselves, by the session's model
+directly, with no delegated transcription: the 16 earnings releases of Q4 2009 to Q3 2013 (8-K exhibit 99.1: statements of operations,
+balance sheets, reconciliations, Current Outlook), the two preliminary-results 8-Ks (2011-01-10, 2012-10-11), the FY2009-FY2012 10-Ks
+(Items 1, 1A, 5 and 6, the statements of operations, the segment tables, the cash flow statements, the balance sheets), the 10-Qs of Q1
+2009 to Q3 2012 for the year-ago quarters' inventories, and every other 8-K of 2010-2013 by its items (below). The source ids are
+`AMD35`-`AMD69`; 311 quoted strings were checked with `verbatim.py` (311/311). Decided on 2026-12-02, before any 2010-2013 model was built
+or any outcome computed:
+
+- **Listing, name, prices.** NYSE: AMD and Advanced Micro Devices, Inc. on every date ("Our common stock (symbol “AMD”) is listed on the
+  New York Stock Exchange.", each 10-K's Item 5); Yahoo's series has no factor in or after the range's window but the 2000 split, so
+  the close is the price as traded; no `distributions`, `splits`, `listings` or `company_names` record. No dividend ("We have never paid
+  any cash dividends ..." in the FY2009 10-K, "Currently, we do not have any plans to pay dividends on our common stock." from the FY2010
+  10-K); no repurchase program.
+- **Release timing.** Every earnings 8-K of the period was accepted after the close (16:21-16:57 ET, the Q4 2010 one at 21:37 ET) and is
+  dated the next trading day. Thirteen of those days are Fridays and meet their own close (the AVGO rule: 2010-01-22, 2010-04-16, 2010-07-16,
+  2010-10-15, 2011-01-21, 2011-07-22, 2011-10-28, 2012-04-20, 2012-07-20, 2012-10-19, 2013-04-19, 2013-07-19, 2013-10-18); the Q1 2011
+  release came on the Thursday before Good Friday and is dated 2011-04-25. The FY2009-FY2012 10-Ks were accepted after the close (dated
+  2010-02-22, 2011-02-22 after Presidents' Day, 2012-02-24, 2013-02-22). A Q4 print's year extends the history from its release to the
+  10-K, as before.
+- **History vintages: the FY2009-FY2012 10-Ks**, each year from the latest filing that reports it; the years their five-year data no
+  longer print are carried from the vintage before (FY2004 from the FY2008 10-K, FY2005 from the FY2009 10-K, which prints the same
+  $0.37). No 8-K recasts a 10-K in the range. GLOBALFOUNDRIES is consolidated in 2009 and under the equity method from the start of
+  2010 (then the cost method from 2011), as published; no year is restated for it.
+- **EPS: GAAP diluted EPS from continuing operations, as before** (the company's non-GAAP figures also remove recurring amortization of
+  acquired intangibles and, in 2009-2010, the Foundry segment's or GLOBALFOUNDRIES' results). The one-off tests run on the items each Q4
+  release lists, every listed line summed (the CB FY2005, TMO FY2001 and NEM FY2018 rule), recurring lines left out:
+  - **FY2009 ($0.45) is excluded**, a year distorted by a one-off benefit (the mirror of the AAPL FY2002 test): the Intel legal
+    settlement ($1,242M in operating income; $1,267M, $1.87 a share, in the release's net income reconciliation) exceeds its $307M of
+    continuing income, so the year is a loss without it. Excluded as the latest year from the Q4 2009 print (2010-01-22), a gap after.
+  - **FY2010 ($0.64) is excluded** by the same test: the Q4 2010 release lists the $325M "one-time, non-cash" deconsolidation gain, the
+    $69M gross margin benefit from the deconsolidation, the $283M Samsung settlement (less $47M of tax), a $24M investment gain, a $24M
+    debt loss and a $4M restructuring reversal: $634M of net benefits against $(163)M of income without them. The $462M "share of GF's
+    operating results" (the FY2010 10-K's words) is read as recurring, an equity investee's results in every quarter of 2010; counted as
+    a listed item, the benefits ($172M) would fall under the $299M without them and the year would be kept (measured below, no class).
+  - **FY2011 ($0.67 from continuing operations, $0.66 in total) is kept**: the $492M dilution gain on the change to the cost method, the
+    $209M impairment of the investment in GLOBALFOUNDRIES, the $24M payment to it, a $5M legal settlement, a $6M debt loss and $98M of
+    restructuring net to $150M of benefits against $345M without them. The dilution gain alone would exceed the $3M without it; every
+    line summed, neither test is met. It enters the history with the Q4 2011 print (2012-01-25).
+  - **FY2012 ($(1.60)) is a loss**, excluded from the Q4 2012 print (2013-01-23), a gap after.
+  - **FY2006-FY2010 stay gaps once FY2011 returns** (the MU 2010-2013 encoding: a year excluded as a gap stays one, so FY2004-FY2005 stay
+    in; the literal PFE 2003 reading is measured below). FY2003 still takes the years before it (`pe_window_start` 2003-12-29); from
+    2013-12-31 the ten-year limit binds first.
+  - So **the anchor is FY05's $0.37 to 2012-01-20 and FY11's $0.67 from 2012-01-25 to the end of 2013** (the rollover rule: no EPS guide
+    in any filing). The window drops each excluded year's own days ("ex-FY06 ex-FY07 ex-FY08 ex-FY09 ex-FY10", "ex-FY12" from 2013).
+- **Revenue and shares** from FY2004, each year from the latest filing that reports it (FY2009 $5,403M with GLOBALFOUNDRIES, FY2010
+  $6,494M, FY2011 $6,568M, FY2012 $5,422M; diluted shares 678M to 742M), so the net-issuance term is -11.4%/yr (to FY2009) to -8.3%/yr (to FY2012).
+- **Guides: the next quarter's revenue.** The releases' Current Outlook is words through the Q1 2011 release ("down seasonally", "up
+  seasonally", "flat to slightly down sequentially": display only, the NVDA rule), except the Q3 2010 release's "approximately flat
+  sequentially", read as 0% on Q3 2010's revenue (the 'flat is 0' rule, as the Q3 2008 release's 'roughly flat'). From the Q2 2011 release
+  each states a sequential change plus or minus an amount ("AMD expects revenue to increase 10 percent, plus or minus 2 percent,
+  sequentially for the third quarter of 2011."), read as a range on the latest quarter's revenue and then against the year-ago quarter
+  from its own release (the NVDA level rule; MU's plus-or-minus form). Two 8-Ks estimate a quarter that had ended before its print, read
+  as its guide (the TMO rule, as for the 8-K of 2008-04-07): 2011-01-10 ("Fourth quarter revenue increased 2 percent sequentially to
+  approximately $1.65 billion"; its reaffirmed 2011 Financial Analyst Day guidance is in no filing, unused) and 2012-10-11 ("expected to
+  decrease approximately 10 percent sequentially"). The CFO commentary the releases point to from Q4 2010 is a web page, not a filing,
+  unused. No filing guides EPS, a fiscal year's revenue or a margin, so there is no margin step; gross margin words are display only.
+- **Signals,** from each release's statement against the year-ago quarter in the same release, inventories against the year-ago quarter's
+  end from its 10-Q (a Q4's from the release's prior year-end column), as before. The 2010 releases' year-ago quarters carry
+  GLOBALFOUNDRIES consolidated, as published (Q4 2009 to Q2 2010 read gross margin +366bp to +2,125bp and the opex gap -50pp to -60pp on
+  it). Charges and gains stay in: the Intel and Samsung settlements, the Q1 2010 deconsolidation benefit, Q1 2012's $703M limited
+  waiver charge in cost of sales (gross margin 2%), Q3 2012's inventory write-down, Q4 2012's $273M take-or-pay charge, the
+  restructuring charges.
+- **Durability: DURABLE, risk 2, unchanged.** Each 10-K repeats "The semiconductor industry is highly cyclical ..." (the industry, not
+  AMD's business) and "Intel Corporation’s dominance of the microprocessor market ...". CLOUD is live from 2012-10-30, scoped to public
+  cloud displacing on-premise hardware; AMD's FY2011 10-K names cloud computing only among the servers its processors serve ("Examples
+  of servers include web servers, e-mail servers, print servers and cloud computing servers.") and the FY2012 10-K as a market it targets
+  (SeaMicro; "64-bit ARM® technology-based processors ... starting with cloud and data center servers"): AMD's own market, not a
+  substitute (the NVDA FY2013 and AVGO FY2012 reading), so it is out of scope and the watch list stays empty; from 2012-11-02 the "why"
+  quotes every live theme's scope and those words.
+- **Segment bridge** (display only): Computing Solutions, Graphics and All Other from each 10-K (FY2009's Foundry segment and its equal
+  elimination net to zero).
+- **Adds nothing:** the 8-K of 2010-04-08 (the $325M deconsolidation gain the Q1 2010 print includes), the note offerings, tender
+  offers and indentures (2010-07-26, 2010-08-04, 2012-08-06, 2012-08-15, 2013-11-12), the GLOBALFOUNDRIES agreements and amendments
+  (2010-12-27, 2011-04-04, 2012-03-05, 2012-12-06, 2013-03-12, 2013-03-26: their charges reach the prints), the Item 2.05 restructuring
+  8-K of 2011-11-03 (its charge reaches the Q4 2011 print), the CEO and CFO transitions (2011-01-10, 2012-09-17) and the other director,
+  officer, compensation and vote 8-Ks. None changes a guided number; none states a dividend. No anachronism is added (the 2008-2009
+  list's later AMD names cover the range; SeaMicro is a company AMD bought, the NVDA Mellanox reading).
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_amd.py` over the 223 dates from 2009-10-02 with the facts of 2010-2013): 42 of 42 alterations (each print's
+  quarter EPS and Q4 full-year revenue, each vintage's last EPS and revenue, each guide's quote or words) change the models from the
+  first weekly date on or after their publication; none changes an earlier date, none is inert.
+- **Scans:** `leak_scan.py` 0 hits in 81,322 (model, later token) pairs (5,393 later tokens dropped as carried; the latest print shows a
+  token of its own in all 209 models); `forward_refs.py` 0 forward references in 70 dated facts; `selftext.py` 0 misses in 791 tokens
+  against 197 dated filings. A first draft quoted the Q1 2012 release's sentence on Q1 2011's 14 weeks in the Q1 2011 print's note; the
+  generator's own quote check against the Q1 2011 release caught it, and it was removed before any model was built.
+- **`retro_tool run` passes on all 209 dates**, with no warning.
+- **Regression:** the 105 dates of 2008-2009 rebuild byte for byte; the shared code touched is `firewall.py` (AMD's plant) only.
+- **Firewall** (run after the build was committed, before any outcome): passes at the 34 cutoffs above (every print, vintage, guide, preliminary estimate and year-ago
+  10-Q date of the range, CLOUD's live week and 2014-01-01), 0 files changed and no planted text (107 to 314 dates each), with the
+  2008-2009 plants and the planted cloud words. A full rebuild is byte-identical.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP on all 209 dates, legacy tier BUY on all 209.**
+- **To the Q4 2011 print (107 dates), on FY05's $0.37:** $4.72-9.81 is 12.8-26.5x, the 0th-33rd percentile of a 6.0-8.1-year window
+  whose median is 47-57x (FY2004-FY2005's days and the current year's on the same small EPS); the floor is 30-38x ($11.10-14.06).
+- **From the Q4 2011 print (102 dates), on FY11's $0.67:** $1.86-8.20 is 2.8-12.2x, the 0th-27th percentile; the window turns
+  bimodal (the old days at 40-60x, the days from 2011 at 3-12x), its median 47x falling to 14x by the end of 2013 as the new days
+  accumulate, the floor $16.75 (25x) in 2012 and $6.03-8.04 (9-12x) in 2013.
+- **BEAR is flat EPS** (FY2004 to FY2005 the only one-year change) at the 10th percentile, above the price on 144 dates (Ratio B
+  negative). **BULL** is the FY2004-FY2005 CAGR (+48.0%/yr) to 2012-01-20 and the FY2004-FY2011 CAGR (+15.1%/yr) from the Q4 2011 print, at least BASE (+24.5% on the Q4 2013 guide); XBULL is BULL's rate (no two-year run).
+- **BASE follows the quarters and the guides:** +41.7% (Q4 2009, on a year-ago quarter in the 2008 trough), +33.7% and +39.6% (Q1, Q2
+  2010), -1.7% ('approximately flat' for Q4 2010), +0.2% (the 2011-01-10 estimate), +2.5% (Q1 2011), +5.1% to +9.0% (the Q3 2011
+  guide), -6.7% to -0.4% (Q1 2012), -24.8% (the 2012-10-11 estimate), -35.9% to -31.5% (Q1 2013), +29.0% to +36.6% (Q4 2013), each
+  less the dilution.
+- **The proxy composite** runs from 3.20 (Q4 2009) through 2.00-2.45 (2011-2012) to 1.60 (Q4 2012) and 2.70 (Q3 2013).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline, `sens_amd_1013.py`; no
+outcome consulted):
+- FY2004-FY2005 taken out with the gap years once FY2011 returns (the literal PFE 2003 reading; history FY2011 alone, the window from
+  2010-12-26): 54 classes (CHEAP to RICH, 2012-01-26 to 2013-07-12), 29 tiers; the batch's largest call;
+- a five-year P/E window: 24 classes (15 CHEAP to FAIR, 9 to RICH, 2010-12-31 to 2012-04-27), 6 tiers;
+- FY2010 kept at GAAP $0.64 (GLOBALFOUNDRIES' share a listed item); FY2011 excluded on its dilution gain alone; FY2009 kept at GAAP
+  $0.45: no class, no tier, each;
+- no numeric guide in 2010-2013; the two preliminary estimates not guides; 'approximately flat' as words: no class, no tier, each;
+- every signal at its BEAR or XBULL value: no class, no tier.
+The CHEAP calls rest on a small old anchor against the stock's own window of multiples on FY2004-FY2005's earnings; only readings that
+remove those years from the window move them.
+
+Judgement calls that could carry hindsight:
+- FY2006-FY2010 kept as gaps, so FY2004-FY2005 stay in the history and window once FY2011 returns (54 classes the other way);
+- FY2010 excluded with GLOBALFOUNDRIES' share of results read as recurring, FY2011 kept with every listed line summed, FY2009 excluded on
+  the Intel settlement (no class either way, each);
+- 'approximately flat' as 0%, 'flat to slightly down' as words, the two preliminary estimates as guides (no class either way);
+- the year-ago quarters with GLOBALFOUNDRIES consolidated in the 2010 signals, as published;
+- the signals and DURABLE as before, and CLOUD read as AMD's own market, out of scope.
+
+The hindsight results are in `staging/retrospective/AMD/FINDINGS.md`: hypotheses, never inputs.
+
 ## ADBE (Adobe Systems Incorporated): the fifty-sixth ticker, in staging, 2008-2009
 
 The ADBE series is built apart from the other fifty-five and shares nothing with them but the machinery: its own fact sheet

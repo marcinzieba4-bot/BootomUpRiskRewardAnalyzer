@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AMD",
+ "as_of": "2012-05-11",
+ "computed": "2026-12-02",
+ "data_source": "Yahoo Finance daily closes + dividends (AMD, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2012-11-09",
+   "price": 2.03,
+   "dividends": 0,
+   "total_return_pct": -70.1,
+   "benchmark_total_return_pct": 3.0,
+   "excess_pct": -73.0,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2013-05-10",
+   "price": 3.95,
+   "dividends": 0,
+   "total_return_pct": -41.7,
+   "benchmark_total_return_pct": 22.8,
+   "excess_pct": -64.6,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2014-05-09",
+   "price": 3.87,
+   "dividends": 0,
+   "total_return_pct": -42.9,
+   "benchmark_total_return_pct": 43.5,
+   "excess_pct": -86.4,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2015-05-11",
+   "price": 2.32,
+   "dividends": 0,
+   "total_return_pct": -65.8,
+   "benchmark_total_return_pct": 63.1,
+   "excess_pct": -128.9,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2012-05-14",
+   "price": 6.75
+  },
+  "low": {
+   "date": "2012-11-16",
+   "price": 1.86
+  },
+  "max_drawdown_pct": -72.6,
+  "return_to_avg_price_m12_m24_pct": -43.9
+ },
+ "scenario_landing_2y": "BEAR",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 2,
+   "why": "AMD: AI/data-center GPU ramp; semis cycle and valuation risk",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
