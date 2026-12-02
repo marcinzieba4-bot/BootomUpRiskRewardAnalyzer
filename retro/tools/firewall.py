@@ -64,6 +64,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 ADBE         # the ADBE series, 2018-2021 too (retro/README.md, "ADBE 2018-2021")
     python3 retro/tools/firewall.py 2026-11-28 WMB          # the WMB series, 2022-2026 too (retro/README.md, "WMB 2022-2026")
     python3 retro/tools/firewall.py 2010-01-01 IBM          # the IBM series (International Business Machines) in staging/retrospective
+    python3 retro/tools/firewall.py 2022-01-01 IBM          # the IBM series, 2018-2021 too (retro/README.md, "IBM 2018-2021")
     python3 retro/tools/firewall.py 2010-01-01 CHTR         # the CHTR gate, and from 2019-02-01 its models (retro/README.md, "CHTR 2008-2009" to "CHTR 2018-2021")
     python3 retro/tools/firewall.py 2009-01-01 UPS          # the UPS series (United Parcel Service, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 NFLX         # the NFLX series (Netflix, Inc.) in staging/retrospective
@@ -2662,7 +2663,8 @@ try:
                  cloud={"risk_quote": "PLANTED", "competitor_quote": "PLANTED", "offering": "PLANTED", "doc": "PLANTED",
                         "competitor_name": "PLANTED"},
                  # (IBM 2014-2017) the later vintage's reading of the themes live from 2015 (out of scope, text only)
-                 theme_words={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
+                 # (IBM 2018-2021) EV and CRYPTO read on the later vintage too
+                 theme_words={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
                  kind=("CYCLICAL" if v.get("kind") == "DURABLE" else "DURABLE"), why="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
@@ -2677,6 +2679,14 @@ try:
                                     "quote": "PLANTED"})
             f["bound_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "bound": 0.01,
                                       "quote": "PLANTED at least"})
+            # (IBM 2018-2021) a later withdrawal of the year's expectation and later revenue words for it
+            f.setdefault("bound_withdrawals", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                                          "quote": "PLANTED"})
+            f.setdefault("revenue_words", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                                      "quote": "PLANTED"})
+        # (IBM 2018-2021) a later distribution (a spin-off on a date after CUTOFF)
+        f.setdefault("distributions", []).append({"effective": later, "yahoo_factor": 9.99, "source": last["source"], "kind": "spin-off",
+                                                  "note": "PLANTED"})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         f["restatements"].append({"published": later, "source": last["source"], "eps": {y: 0.01 for y in v0["eps_normalized"]},
                                   "diluted_shares_m": {y: 1.0 for y in v0["diluted_shares_m"]}, "rows": ["PLANTED"], "note": "PLANTED",

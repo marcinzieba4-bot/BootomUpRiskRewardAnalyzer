@@ -39,6 +39,13 @@ release ('restatements' with 'why' and 'revenue_usd_b'), until the FY2014 10-K; 
 after a bound replaces it in the text. BASE is the currency-adjusted growth the release states, adjusting for the divested businesses too
 where it states it only so ('cc_basis'). From Q1 2016 the releases report new segments: Global Services and Software are n/r (BASE).
 ECOMMERCE, STREAMING and ENERGY_TRANSITION are read as out of scope on each 10-K's own words ('theme_words', text only).
+(IBM 2018-2021) The Kyndryl spin-off (one Kyndryl share for every five IBM shares, distributed after the close on 2021-11-03; Yahoo's
+1046:1000 factor of 2021-11-04) is the 'distributions' record: from that date the factor is undone for the days before it, prices as
+traded, per-share facts not restated (the SO, OKE, HON and WMB rule). From Q1 2019 the releases report Global Technology Services and
+Global Business Services again, so Global Services is read on them (Software stays n/r). Revenue growth may be stated to a tenth of a
+percent. No filing gives a numeric GAAP EPS figure for 2018-2021: every expectation is a bound, two are withdrawn ('bound_withdrawals':
+the 8-K of 2019-08-02 for 2019, the Q1 2020 release for 2020), and 2021's revenue growth is words ('revenue_words', display only). EV
+and CRYPTO are read as out of scope on each 10-K's words ('theme_words').
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted after the close and counts from the next trading day.
@@ -49,6 +56,7 @@ Usage
   python3 retro/build_ibm.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_ibm.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_ibm.py --weekly 2014-01-01 2017-12-31
+  python3 retro/build_ibm.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_ibm.py 2008-04-18
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/IBM/<AS_OF>
 """
@@ -80,6 +88,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "sales_pct", "sales_cc_pct", "gs_pct", "sw_pct", "gm", "gm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior",
               "diluted_shares_m", "next_print", "sales_note", "seg_note", "margin_note", "eps_note", "fy_actual",
               "cc_basis"}      # (IBM 2014-2017) the basis of the stated growth: currency, or currency and the divested businesses
+GS_RETURNS = (2019, 1)    # (IBM 2018-2021) the releases report Global Technology Services and Global Business Services again
 RAW_KEYS = {"rev_m", "rev_prior_m", "gs_m", "gs_prior_m", "sw_m", "sw_prior_m", "gp_m", "gp_prior_m", "pti_m", "pti_prior_m", "eps_q",
             "eps_q_prior", "dil_sh_m", "rev_cc_pct", "rev_pct_stated"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "revenue_usd_b", "diluted_shares_m", "margin", "margin_note", "gross_margin", "tax_rate",
@@ -89,6 +98,7 @@ GUIDE_EXTRA = {"growth_pct", "base_fy", "base_eps"}
 BOUND_KEYS = {"fy", "published", "source", "doc", "bound", "quote"}
 # Yahoo's factors: the 2:1 splits of 1997-05-28 and 1999-05-27 ('splits' records) and the 1046:1000 factor of 2021-11-04 (the Kyndryl
 # distribution, after every built date, not yet encoded: dates from it are refused)
+# (IBM 2018-2021) the 2021-11-04 factor is the 'distributions' record (the Kyndryl spin-off); any later factor refuses the dates from it
 YAHOO_FACTORS = {"1997-05-28": 2.0, "1999-05-27": 2.0, "2021-11-04": 1.046}
 
 
@@ -144,12 +154,15 @@ def check_print(p):
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
         assert p[k] == v or (v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
-    assert (r["gs_m"] is None) == (r["sw_m"] is None) == (p["fy"] >= 2016), (p["quarter"], "Global Services and Software n/r from 2016")
-    assert round(r["rev_m"] / r["rev_prior_m"] * 100 - 100) == r["rev_pct_stated"], (p["quarter"], "stated growth and the table differ")
+    assert (r["sw_m"] is None) == (p["fy"] >= 2016), (p["quarter"], "Software n/r from 2016")
+    assert (r["gs_m"] is None) == (2016 <= p["fy"] and (p["fy"], p["q"]) < GS_RETURNS), (p["quarter"], "Global Services n/r 2016-2018")
+    nd = 0 if float(r["rev_pct_stated"]).is_integer() else 1     # (IBM 2018-2021) stated to a tenth of a percent from Q1 2019
+    assert round(r["rev_m"] / r["rev_prior_m"] * 100 - 100, nd) == r["rev_pct_stated"], (p["quarter"], "stated growth and the table differ")
     if "cc_basis" in p:      # (IBM 2014-2017) the figure as the release states it (sentence, table row or attached presentation)
         assert p["cc_basis"] in ("currency", "currency and the divested businesses"), (p["quarter"], p["cc_basis"])
+        ccs = re.escape(f"{abs(r['rev_cc_pct']):g}")     # (IBM 2018-2021) '0.9 percent' as well as '2 percent'
         assert ((r["rev_cc_pct"] == 0 and "flat" in p["rev_sentence"])
-                or re.search(rf"(?<![\d.]){abs(int(r['rev_cc_pct']))}( percent|%|\))", p["rev_sentence"])), (p["quarter"], "cc growth")
+                or re.search(rf"(?<![\d.]){ccs}( percent|%|\))", p["rev_sentence"])), (p["quarter"], "cc growth")
     else:
         assert (f"{abs(r['rev_cc_pct'])} percent, adjusting for currency" in p["rev_sentence"]
                 or (r["rev_cc_pct"] == 0 and re.search(r"\(flat,? adjusting for currency\)", p["rev_sentence"]))), \
@@ -190,8 +203,8 @@ def build(as_of, facts, raw, spx, engine, out):
     assert {d: round(x, 4) for d, x in yahoo.items()} == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones")
     # a split record is in scope once public (the two records of the 1990s carry no date: they precede every filing the sheet reads)
     splits = {s["effective"]: s for s in facts["splits"] if s.get("published", "") <= as_of}
-    encoded = set(splits) | {x["effective"] for x in facts.get("distributions", [])}
-    assert not facts.get("distributions"), "a distribution needs its encoding first"
+    dists = facts.get("distributions", [])
+    encoded = set(splits) | {x["effective"] for x in dists}
     unencoded = sorted(d for d in yahoo if d not in encoded)
     if unencoded and as_of >= unencoded[0]:
         sys.exit(f"{as_of}: Yahoo's factor of {unencoded[0]} needs its encoding first")
@@ -199,6 +212,14 @@ def build(as_of, facts, raw, spx, engine, out):
         assert round(yahoo[d], 4) == s["ratio"], (d, "a split's ratio differs from Yahoo's")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the price as traded on AS_OF
+    # (IBM 2018-2021) a distribution (the Kyndryl spin-off, one Kyndryl share for every five IBM shares) is not a split: Yahoo books it
+    # as a 1046:1000 split on 2021-11-04, so from that date its factor is undone for the days before it and every price stays as traded
+    # (the SO, OKE, HON and WMB 'distributions' rule; the drop stays in the series); per-share facts are not restated
+    dist_now = [x for x in dists if x["effective"] <= as_of]
+    for x in dist_now:
+        assert x["kind"] == "spin-off" and round(yahoo.get(x["effective"], 0), 4) == x["yahoo_factor"], (x["effective"], "Yahoo's factor")
+        assert facts["sources"][x["source"]]["published"] <= x["effective"], (x["effective"], "a distribution before its filing")
+        px = {d: (tuple(v * yahoo[x["effective"]] for v in hlc) if d < x["effective"] else hlc) for d, hlc in px.items()}
     facts = copy.deepcopy(facts)
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -292,6 +313,15 @@ def build(as_of, facts, raw, spx, engine, out):
     egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     bgs = [g for g in facts["bound_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
     guide_ids = []
+    # (IBM 2018-2021) a filing that withdraws the year's expectation voids every bound for it published before it (text only)
+    wds = [w for w in facts.get("bound_withdrawals", []) if w["published"] <= as_of and w["fy"] == cur_fy]
+    assert all(set(w) == {"fy", "published", "source", "doc", "quote"} for w in wds), (as_of, "a withdrawal field with no encoding")
+    wd = wds[-1] if wds else None
+    if wd:
+        bgs = [g for g in bgs if g["published"] > wd["published"]]
+        guide_ids.append(wd["source"])
+    rws = [w for w in facts.get("revenue_words", []) if w["published"] <= as_of and w["fy"] == cur_fy]
+    assert all(set(w) == {"fy", "published", "source", "doc", "quote"} for w in rws), (as_of, "a revenue-words field with no encoding")
     if egs:
         eg = egs[-1]
         lo, hi = eg["eps_guide"]
@@ -314,15 +344,20 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label += (f"; the {bg['doc']}'s 'at least ${money(bg['bound'])}' is a one-sided bound, shown only"
                       + (" (the last numeric range stands)" if eg and eg["published"] < bg["published"] else ""))
         guide_ids.append(bg["source"])
+    if wd:        # (IBM 2018-2021) the year's expectation withdrawn: no bound shown from before it
+        eps_label += f"; the {wd['doc']} withdraws the year's expectation"
     fwd = [latest["sales_cc_pct"]] * 2
     basis = latest.get("cc_basis", "currency")     # (IBM 2014-2017) or currency and the divested businesses, as the release states it
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide, {latest['quarter']} revenue growth adjusting for {basis}",
                                         f"{latest['quarter'][:2]} revenue @CC", latest["quarter"])
     guide_text = (f"{fy_now}: no revenue or margin guide (BASE takes {latest['quarter']} revenue growth adjusting for {basis}, "
-                  f"{latest['sales_cc_pct']:+.0f}%: '{latest['rev_sentence']}'); "
+                  f"{latest['sales_cc_pct']:+g}%: '{latest['rev_sentence']}'); "
                   + (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" if eg else
                      f"no numeric EPS range for the year (FY{last_fy % 100:02d}'s ${money(eps_now)} stands)")
-                  + (f"; shown only: '{bgs[-1]['quote']}' ({bgs[-1]['doc']}, a one-sided bound)" if bgs else ""))
+                  + (f"; shown only: '{bgs[-1]['quote']}' ({bgs[-1]['doc']}, a one-sided bound)" if bgs else "")
+                  + (f"; withdrawn: '{wd['quote']}' ({wd['doc']})" if wd else "")                   # (IBM 2018-2021)
+                  + (f"; shown only: '{rws[-1]['quote']}' ({rws[-1]['doc']}, words: no number)" if rws else ""))
+    guide_ids += [w["source"] for w in rws[-1:]]
     margin_guided = False                          # no margin guide: no guided step
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -367,7 +402,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: OFFSHORE is the one live theme on these dates, and its scope (Western consulting,
     # systems integration and outsourcing) covers IBM's Global Services; the 10-K's own words decide whether the company acknowledges it ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    out_of_scope = [k for _, k, _ in live if k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")]    # (IBM 2014-2017)
+    out_of_scope = [k for _, k, _ in live if k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")]  # (IBM 2014-2017,
+    # 2018-2021: EV from 2020-01-01 and CRYPTO from 2020-10-21, each read on the vintage's 10-K)
     assert [k for _, k, _ in live if k not in out_of_scope] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), \
         (as_of, "a live theme needs its scope reading for IBM first", live)                    # (IBM 2010-2013) CLOUD
     assert all(k in vintages[-1].get("theme_words", {}) for k in out_of_scope), (as_of, "an out-of-scope theme needs its 10-K reading")
@@ -425,7 +461,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # from the FY2009 10-K, which no longer calls a business cyclical (label only; the HON and UPS rule)
     cat3 = (f"(3) The {fy_now} outlook — GAAP EPS ${money(eps_now)} ({how}); no revenue or margin guide" if eg else
             f"(3) The {fy_now} outlook — IBM guides EPS as 'at least' a figure, a one-sided bound: FY{last_fy % 100:02d}'s "
-            f"${money(eps_now)} stands; no revenue or margin guide")
+            f"${money(eps_now)} stands; no revenue or margin guide" if bgs or cur_fy < 2018 else
+            f"(3) The {fy_now} outlook — " + ("the year's expectation is withdrawn" if wd else "IBM gives no EPS expectation")
+            + f": FY{last_fy % 100:02d}'s ${money(eps_now)} stands; no revenue or margin guide in numbers")   # (IBM 2018-2021)
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -438,14 +476,15 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + fy_ids + rs_ids + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
-           + [dividend_src, listing[-1]["source"]])
+           + [dividend_src, listing[-1]["source"]] + [x["source"] for x in dist_now])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
                                 f"distribution from {window[0]} (on today's share basis, after the 1999 two-for-one split, as every "
-                                "per-share fact is)"})
+                                "per-share fact is)" + "".join(f"; the days before {x['effective']} as traded, with Kyndryl (the "
+                                                                 "spin-off is a distribution, not a split)" for x in dist_now)})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 
