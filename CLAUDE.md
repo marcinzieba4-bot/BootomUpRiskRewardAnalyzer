@@ -1809,7 +1809,7 @@ touching either directory.
   classes, the fiscal-year outlooks unused 74, a five-year window 50; built in a new session without opening the 2008-2017 outcomes or
   findings (retro/README.md, "INTC 2018-2021"). From 2022 (a full-data batch, `gen_intc_2226.py` appending to the 2008-2021 sheet, every
   earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the last-date rule), none refused, no Yahoo factor; INTC's last
-  range (987 dates in all); the FY2021-FY2025 10-Ks are five more vintages, Item 6 reserved, so three statement years each, the rest
+  range (988 dates in all); the FY2021-FY2025 10-Ks are five more vintages, Item 6 reserved, so three statement years each, the rest
   carried (no restatement); GAAP diluted EPS (attributable to Intel from FY2022, Mobileye listed 2022-10-26): FY21 $4.86, FY22 $1.94 and
   FY23 $0.40 kept by the one-off tests on each Q4 release's listed lines (the AMD rule; the equity investments' gains, the McAfee sale
   among them, read as recurring: counted as a one-off, FY2022 is excluded and 52 classes move, the batch's largest call); FY2024

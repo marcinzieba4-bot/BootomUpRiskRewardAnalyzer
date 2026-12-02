@@ -46075,7 +46075,7 @@ The hindsight results are in `staging/retrospective/INTC/FINDINGS.md`: hypothese
 ### INTC 2022-2026: FY2024 and FY2025 losses excluded, so FY23's $0.40 anchors 2024-2026; the 2022 GAAP EPS points; ranges as BASE; every theme read on the 10-Ks' words
 
 256 weekly dates, 2022-01-07 to 2026-11-27 (the last-date rule of the other 2022-2026 batches), none refused, on the same method, frozen
-rule-T thresholds and engine. INTC's last range (987 dates in all). Built on 2026-12-02 at the owner's request ("find newest code. do
+rule-T thresholds and engine. INTC's last range (988 dates in all). Built on 2026-12-02 at the owner's request ("find newest code. do
 retrospective analysis for INTC, 2022-2026. same rules as before") on the branch `claude/happy-thompson-r1il85` (cf739456, "Merge INTC
 2018-2021"), as the coordinating session named it; nothing else was merged in. It was built in a new session that did not open the
 2008-2021 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files), and no INTC profile in
@@ -46184,7 +46184,9 @@ Controls and checks (before any outcome):
   words): each is FY2024's derived $16,179M, the sum of the Q4 2024 release's own one-off lines (the first pass's two misses were the
   year-ago inventories of Q1 and Q2 2021, whose releases were then fetched).
 - **Regression:** the 731 dates of 2008-2021 rebuild byte for byte.
-- **Firewall:** {{FIREWALL}}
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 26 cutoffs above (every print, vintage, guide 8-K and dividend date of the range, GENAI's and GLP1's live dates, and 2026-11-28: 735
+  to 988 dates each), 0 files changed and no planted text, with the earlier plants and this range's. The controls are the positive check.
 
 Seen in the build (method behaviour, not tuned). The window holds ten years of Intel's own earnings, its median 12.1x-14.9x:
 - **RICH 237, CHEAP 18, FAIR 1 of 256 dates;** legacy tiers AVOID 209, BUY 25, WATCHLIST 14, ACCUMULATE 8.
