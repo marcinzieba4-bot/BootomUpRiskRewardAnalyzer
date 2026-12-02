@@ -3453,6 +3453,41 @@
     "note": "AMD's licensing joint venture partner (Tianjin Haiguang Advanced Technology Investment Co.); first in an AMD filing in its 8-K of 2016-04-21 (the Q1 2016 release, accepted 16:16 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2014-2017)"
    },
    {
+    "term": "Radeon VII",
+    "first_seen": "2019-01-30",
+    "note": "an AMD graphics card; first in an AMD filing in its 8-K of 2019-01-29 (the Q4 2018 release, accepted 16:19 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2018-2021); no model of any ticker contains it"
+   },
+   {
+    "term": "CDNA",
+    "first_seen": "2020-07-29",
+    "note": "AMD's data-center GPU architecture; first in an AMD filing in its 8-K of 2020-07-28 (the Q2 2020 release, accepted 16:20 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2018-2021); no model of any ticker contains it"
+   },
+   {
+    "term": "AMD Instinct",
+    "first_seen": "2021-01-27",
+    "note": "AMD's data-center accelerator brand as renamed from Radeon Instinct; first in an AMD filing in its 8-K of 2021-01-26 (the Q4 2020 release, accepted 16:14 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2018-2021); no model of any ticker contains it"
+   },
+   {
+    "term": "Infinity Cache",
+    "first_seen": "2021-02-01",
+    "note": "an AMD GPU cache technology; first in an AMD filing in its FY2020 10-K (accepted 2021-01-29 17:24 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2018-2021); no model of any ticker contains it"
+   },
+   {
+    "term": "Smart Access Memory",
+    "first_seen": "2021-02-01",
+    "note": "an AMD CPU-GPU technology; first in an AMD filing in its FY2020 10-K (accepted 2021-01-29 17:24 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2018-2021); no model of any ticker contains it"
+   },
+   {
+    "term": "FidelityFX",
+    "first_seen": "2021-07-28",
+    "note": "AMD's graphics software suite; first in an AMD filing in its 8-K of 2021-07-27 (the Q2 2021 release, accepted 16:39 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2018-2021); no model of any ticker contains it"
+   },
+   {
+    "term": "3D V-Cache",
+    "first_seen": "2022-02-02",
+    "note": "AMD's stacked cache technology; first in an AMD filing in its 8-K of 2022-02-01 (the Q4 2021 release, accepted 16:17 ET, after the close), EDGAR full-text search under CIK 2488 (AMD 2018-2021); no model of any ticker contains it"
+   },
+   {
     "term": "Creative Suite 4",
     "first_seen": "2008-09-17",
     "note": "an Adobe product or brand name (ADBE 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 796343, 16 hits): the Q3 FY08 release, 8-K 0001104659-08-058994 accepted 2008-09-16 16:16 ET (after the close)"
