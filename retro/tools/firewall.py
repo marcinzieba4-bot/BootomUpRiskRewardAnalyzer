@@ -679,6 +679,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_q_prior=9.99, diluted_shares_m=1.0, sales_note="PLANTED", seg_note="PLANTED", margin_note="PLANTED",
                      eps_note="PLANTED", next_print="PLANTED", rev_sentence="PLANTED 99 percent, adjusting for currency",
                      rows={"PLANTED": "PLANTED"},
+                     cc_basis="PLANTED",   # (IBM 2014-2017) the basis of the stated growth
                      raw=dict(rev_m=4, rev_prior_m=10, gs_m=4, gs_prior_m=10, sw_m=4, sw_prior_m=10, gp_m=1, gp_prior_m=5, pti_m=-2,
                               pti_prior_m=5, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0, rev_cc_pct=-99, rev_pct_stated=-60)),
          "UPS": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
@@ -2608,7 +2609,10 @@ try:
                  offshore={"competitors": "PLANTED", "own_delivery": "PLANTED", "own_factor": "PLANTED", "rival_factor": "PLANTED",
                            "doc": "PLANTED"},
                  # (IBM 2010-2013) the later vintage's cloud reading (acknowledged, every quote planted) and its kind flipped (label)
-                 cloud={"risk_quote": "PLANTED", "competitor_quote": "PLANTED", "offering": "PLANTED", "doc": "PLANTED"},
+                 cloud={"risk_quote": "PLANTED", "competitor_quote": "PLANTED", "offering": "PLANTED", "doc": "PLANTED",
+                        "competitor_name": "PLANTED"},
+                 # (IBM 2014-2017) the later vintage's reading of the themes live from 2015 (out of scope, text only)
+                 theme_words={k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
                  kind=("CYCLICAL" if v.get("kind") == "DURABLE" else "DURABLE"), why="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
@@ -2625,7 +2629,9 @@ try:
                                       "quote": "PLANTED at least"})
         v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
         f["restatements"].append({"published": later, "source": last["source"], "eps": {y: 0.01 for y in v0["eps_normalized"]},
-                                  "diluted_shares_m": {y: 1.0 for y in v0["diluted_shares_m"]}, "rows": ["PLANTED"], "note": "PLANTED"})
+                                  "diluted_shares_m": {y: 1.0 for y in v0["diluted_shares_m"]}, "rows": ["PLANTED"], "note": "PLANTED",
+                                  # (IBM 2014-2017) a later restatement's revenue and its words
+                                  "revenue_usd_b": {y: 0.01 for y in v0["revenue_usd_b"]}, "why": "PLANTED"})
         q4 = copy.deepcopy(last)
         q4.update(quarter="Q4 2098", fy=max(int(y) for y in v0["eps_normalized"]) + 1, q=4,
                   published=(dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat())
