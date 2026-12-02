@@ -45282,7 +45282,9 @@ Controls and checks (before any outcome):
   firewall tool gains IBM plants: a later vintage's EV and CRYPTO readings, a later withdrawal and revenue words for each year, a later
   distribution).
 - **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome):
-  (run after this commit; its result follows in the next commit).
+  it passes at all 32 cutoffs (2018-01-08, every print, vintage, bound, withdrawal, revenue-words and dividend date of the range, the
+  Kyndryl 8-K of 2021-10-12 and the distribution date 2021-11-04, the live dates of EV and CRYPTO, and 2022-01-01: 524 to 732 dates
+  each), 0 files changed and no planted text.
 
 Seen in the build (method behaviour, not tuned). The window holds ten years of IBM's own P/E (median 12.3x to 13.3x):
 - **RICH 205, FAIR 3, CHEAP 1 of 209 dates;** legacy tiers AVOID 205, WATCHLIST 3, ACCUMULATE 1.
