@@ -986,7 +986,7 @@
     "quotes": [
      "PMI raises its forecast for adjusted diluted earnings per share, reflecting strong business momentum and favorable currency, to a range of $3.32 to $3.38 for the full-year 2008"
     ],
-    "note": "adjusted: excluding asset impairment and exit costs, the RBH equity loss and tax items, the items the releases list as one-offs (the ACN rule)"
+    "note": "adjusted: excluding the special items the release lists (asset impairment and exit costs), one-offs (the ACN rule)"
    },
    "restated": [
     {
@@ -1083,7 +1083,7 @@
     "quotes": [
      "PMI reaffirms its forecast for adjusted diluted earnings per share, reflecting strong business momentum, to a range of $3.32 to $3.38 for the full-year 2008"
     ],
-    "note": "adjusted: excluding asset impairment and exit costs, the RBH equity loss and tax items, the items the releases list as one-offs (the ACN rule)"
+    "note": "adjusted: excluding the special items the release lists (asset impairment and exit costs, tax items, the equity loss from the RBH legal settlement), one-offs (the ACN rule)"
    }
   },
   {
@@ -1489,7 +1489,7 @@
    "accession": "0001193125-09-133979",
    "published": "2009-06-19",
    "filed": "2009-06-19 14:21 ET (during the session)",
-   "why": "the Colombian Investment and Cooperation Agreement (Item 8.01): no guided number in it"
+   "why": "the investment and cooperation agreement with the Republic of Colombia (Item 8.01): no guided number in it"
   },
   {
    "accession": "0001193125-09-138421",

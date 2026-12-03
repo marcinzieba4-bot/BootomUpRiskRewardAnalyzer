@@ -518,9 +518,12 @@ for pr in prints:
     if pr["quarter"] in ("Q2 2009", "Q3 2009"):
         pr["guide"]["note"] = ("includes the Colombian Investment and Cooperation Agreement charge ($0.04 a share), as published: no range "
                                "without it is given")
-    if pr["quarter"] in ("Q2 2008", "Q3 2008"):
-        pr["guide"]["note"] = ("adjusted: excluding asset impairment and exit costs, the RBH equity loss and tax items, the items the releases "
-                               "list as one-offs (the ACN rule)")
+    if pr["quarter"] == "Q2 2008":
+        pr["guide"]["note"] = ("adjusted: excluding the special items the release lists (asset impairment and exit costs), one-offs "
+                               "(the ACN rule)")
+    if pr["quarter"] == "Q3 2008":
+        pr["guide"]["note"] = ("adjusted: excluding the special items the release lists (asset impairment and exit costs, tax items, the "
+                               "equity loss from the RBH legal settlement), one-offs (the ACN rule)")
 q108 = path("0001193125-08-087416", "EX-99.1__*.rows.txt")
 quote(q108, "This compares to a previously disclosed range of $3.11 to $3.17 for the full-year 2008.")
 quote(q108, "Following the completion of the spin-off, historical basic and diluted earnings per share amounts have been recalculated based on "
@@ -664,7 +667,7 @@ for acc, why in [("0001193125-08-071267", "the distribution's completion: agreem
                  ("0001193125-09-024183", "officers' compensation (Item 5.02)"),
                  ("0000950123-09-004988", "a debt offering (Item 2.03)"),
                  ("0000950123-09-005584", "a debt offering (Item 2.03)"),
-                 ("0001193125-09-133979", "the Colombian Investment and Cooperation Agreement (Item 8.01): no guided number in it"),
+                 ("0001193125-09-133979", "the investment and cooperation agreement with the Republic of Colombia (Item 8.01): no guided number in it"),
                  ("0001193125-09-138421", "Item 7.01 remarks of 2009-06-26: 'I will not be discussing today the subject of our 2009 earnings guidance.'"),
                  ("0001193125-09-147265", "the agreement to acquire Protabaco (Item 8.01): a pending deal is text until it closes"),
                  ("0001193125-09-194024", "directors' and officers' indemnification agreements (Item 1.01)")]:
