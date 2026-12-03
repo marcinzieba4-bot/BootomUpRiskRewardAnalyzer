@@ -73,8 +73,8 @@ FACTS = os.path.join(HERE, "facts", "PM.json")
 ENGINE = os.path.join(HERE, "templates", "pm_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PM")
 SYMBOL = "PM"
-GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31")]
-LAST_BUILT = "2017-12-31"   # the facts were read to the end of 2013: later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+LAST_BUILT = "2021-12-31"   # the facts were read to the end of 2021: later dates need the next batch's facts first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"volume": (1, 2, 3, 6), "gross_margin": (-250, -100, 50, 180), "revenue": (-2, 4, 10, 14),
                      "opex_gap": (23, 11, -1, -3), "op_margin": (-410, -200, 10, 180)}
@@ -82,9 +82,10 @@ RULE_T_KEYS = {"volume": (1, False), "gross_margin": (10, False), "revenue": (1,
 DERIVED = ("sales_b", "sales_pct", "sales_xc_pct", "vol_pct", "gross_margin", "gross_margin_bp", "opex_gap_pp", "op_margin", "op_margin_bp")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "figures_source", "release", "release_time", "period_note", "raw", "xc_note",
               "shares_note", "next_print", "guide", "restated", "guide_words", "fy_actual", *DERIVED}
-GUIDE_KEYS = {"fy", "eps", "eps_growth", "eps_base", "basis", "quotes", "long_term_quote", "note", "revenue_words"}
-# the themes read for PM on these dates (every theme live by 2017-12-31; all but OFFSHORE on the 10-Ks' words)
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+GUIDE_KEYS = {"fy", "eps", "eps_growth", "eps_base", "basis", "quotes", "long_term_quote", "note", "revenue_words",
+              "eps_point", "eps_bound", "withdrawn", "rev_growth", "rev_quote"}   # the last five from PM 2018-2021
+# the themes read for PM on these dates (every theme live by 2021-12-31; all but OFFSHORE on the 10-Ks' words)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}
 
 
 def trading_days(symbol):
@@ -188,7 +189,12 @@ def check_print(p):
     if g.get("eps_growth"):   # a growth guide must convert on its stated base exactly
         b = g["eps_base"][1]
         assert g["eps"] == [round(b * (1 + x / 100), 4) for x in g["eps_growth"]], p["quarter"]
-    assert g["eps"] and g["eps"][0] <= g["eps"][1], (p["quarter"], "every PM guide of 2008-2009 is a numeric range")
+    if g.get("eps_bound") or g.get("withdrawn"):   # (PM 2018-2021) a one-sided bound or a withdrawal: no EPS field
+        assert g["eps"] is None, p["quarter"]
+    else:
+        assert g["eps"] and g["eps"][0] <= g["eps"][1], (p["quarter"], "every PM guide of 2008-2017 is a numeric range")
+    if g.get("rev_growth"):
+        assert g["rev_growth"][0] <= g["rev_growth"][1] and not g.get("revenue_words"), p["quarter"]
     for x in [p] + p.get("restated", []):
         d = derived(x["raw"])
         for k in DERIVED:
@@ -233,6 +239,9 @@ def history(as_of, facts):
         a = next(p["fy_actual"] for p in public if p["source"] == src)
         assert t["kept"]
         h["eps_normalized"] = {**h["eps_normalized"], y: e}
+        if int(y) >= 2017:   # (PM 2018-2021) the ten fiscal years to the latest one: the vintage's oldest year leaves with the Q4 print
+            for k in ("eps_normalized", "revenue_usd_b", "diluted_shares_m"):
+                h[k] = {k_: v_ for k_, v_ in h[k].items() if int(k_) > int(y) - 10}
         h["revenue_usd_b"] = {**h["revenue_usd_b"], y: a["revenue_usd_b"]}
         h["diluted_shares_m"] = {**h["diluted_shares_m"], y: a["diluted_shares_m"]}
         py = a["prior_year"]   # the release prints the prior year on the distributed shares (revised for the closing date)
@@ -242,8 +251,9 @@ def history(as_of, facts):
                  prev_fy_sales_growth=a["sales_growth"], fy_label=f"FY{int(y) % 100:02d}")
         h["extended"] += (f"; extended by the {q} release ({src}, {pub}): FY{int(y) % 100:02d} GAAP ${e:.2f}, FY{py['fy'] % 100:02d} "
                           f"${py['eps_gaap']:.2f} as it reprints it")
-        h["shares_note"] = ("diluted weighted shares from 2008 (the Q4 2008 release; the years before carry the shares Altria distributed, "
-                            "not a count, so no net buyback until a second year)")
+        if y == "2008":
+            h["shares_note"] = ("diluted weighted shares from 2008 (the Q4 2008 release; the years before carry the shares Altria distributed, "
+                                "not a count, so no net buyback until a second year)")
     assert h["eps_normalized"], (as_of, "the gate passed with no year in the EPS history")
     return h, public
 
@@ -281,43 +291,73 @@ def build(as_of, facts, raw, spx, engine, out):
     rev8 = [x for x in facts.get("guides", []) if latest["published"] < x["published"] <= as_of and x["fy"] == cur_fy]
     g_src = rev8[-1] if rev8 else None
     if g_src:
-        g = {k: g_src[k] for k in ("fy", "eps", "basis", "quotes")}
+        g = {k: g_src[k] for k in ("fy", "eps", "basis", "quotes", "eps_point", "eps_bound") if k in g_src}
     g_date = g_src["published"] if g_src else latest["published"]
+    # (PM 2018-2021) the net revenue assumption: the latest print's, replaced by a later 8-K that states one; a range or a point is
+    # method r2's BASE input, a bound or words is text
+    rev_doc = (latest["guide"], latest["source"], latest["published"], f"{latest['quarter']} release")
+    for x in rev8:
+        if x.get("rev_growth") or x.get("revenue_words"):
+            rev_doc = (x, x["source"], x["published"], f"8-K of {x['published']}")
     last_fy = max(eps_hist)
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
 
     # ── current-FY EPS: the latest fiscal-year EPS guide's midpoint (a growth guide converted on its stated base); words keep the range ──
     _d = lambda v: f"${v[0]:.2f}" if v[0] == v[1] else f"${v[0]:.2f}-{v[1]:.2f}"
-    eps_now = round(sum(g["eps"]) / 2, 4)
+    _pct = lambda v: f"{v[0]:g}%" if v[0] == v[1] else f"{v[0]:g}%-{v[1]:g}%"
     basis = {"growth": "diluted EPS", "diluted": "diluted EPS", "adjusted": "adjusted diluted EPS", "reported": "reported diluted EPS"}[g["basis"]]
-    if g.get("eps_growth"):
+    no_field = g["eps"] is None
+    if no_field:   # (PM 2018-2021) a one-sided bound or a withdrawal gives no field: the last full year's EPS stands (the rollover rule)
+        eps_now = eps_hist[last_fy]
+        why_nf = (f"'{g['eps_bound']}' (a one-sided bound: no field)" if g.get("eps_bound") else
+                  f"withdrawn: '{latest['guide']['withdrawn']}'")
+        eps_label = (f"{fy_e}: no numeric {basis} guide ("
+                     + (f"8-K of {g_src['published']}, {g_src['source']}" if g_src else f"{latest['quarter']} release")
+                     + f": {why_nf}), so FY{last_fy % 100:02d}'s GAAP ${money(eps_now)} stands (the rollover rule)")
+    else:
+        eps_now = round(sum(g["eps"]) / 2, 4)
+    if no_field:
+        pass
+    elif g.get("eps_growth"):
         eps_label = (f"{fy_e}: {basis} guide {g['eps_growth'][0]:g}-{g['eps_growth'][1]:g}% growth on the {g['eps_base'][0]} "
                      f"${g['eps_base'][1]:.2f} ({latest['quarter']} outlook, 8-K of 2008-03-11), ${g['eps'][0]:.2f}-{g['eps'][1]:.2f}, "
                      f"midpoint ${money(eps_now)}")
     else:
         eps_label = (f"{fy_e}: {basis} guide {_d(g['eps'])} ("
                      + (f"8-K of {g_src['published']}, {g_src['source']}" if g_src else f"{latest['quarter']} release")
-                     + f"), midpoint ${money(eps_now)}")
+                     + (f"), a point" if g.get("eps_point") else f"), midpoint ${money(eps_now)}"))
     words = [w for w in latest.get("guide_words", []) + facts["guide_words"]
              if g_date < w["published"] <= as_of and w.get("fy", cur_fy) == cur_fy]
     xc = latest["sales_xc_pct"]
     fwd = [xc, xc]
     per = "FY2007" if latest["quarter"] == "FY2007" else latest["quarter"]
-    fwd_label, fwd_short, fwd_period = (f"{per} net revenue growth excluding excise taxes and currency ({latest['xc_note']})",
-                                        f"{per[:2] if per != 'FY2007' else 'FY07'} growth (excl. FX)",
-                                        latest["next_print"].split(" results")[0])
-    fwd_comment = ("no revenue guide in numbers: the latest period's net revenue growth excluding excise taxes and currency (method "
-                   "r2's local-currency fallback)")
+    rg = rev_doc[0]
+    if rg.get("rev_growth"):   # (PM 2018-2021) the fiscal-year net revenue growth guide, as stated (excluding currency, like-for-like or organic)
+        fwd = list(rg["rev_growth"])
+        fwd_label, fwd_short, fwd_period = (f"{fy_now} net revenue growth guide ({rev_doc[3]}, {rev_doc[1]}: '{rg['rev_quote']}')",
+                                            "FY guide", fy_now)
+        fwd_comment = "the fiscal-year net revenue growth guide as stated (method r2's BASE input)"
+    else:
+        fwd_label, fwd_short, fwd_period = (f"{per} net revenue growth excluding excise taxes and currency ({latest['xc_note']})",
+                                            f"{per[:2] if per != 'FY2007' else 'FY07'} growth (excl. FX)",
+                                            latest["next_print"].split(" results")[0])
+        fwd_comment = ("no revenue guide in numbers: the latest period's net revenue growth excluding excise taxes and currency (method "
+                       "r2's local-currency fallback)")
     guide_text = (f"{fy_now} outlook ({latest['quarter'] if latest['quarter'] != 'FY2007' else 'the 8-K of 2008-03-11'}"
                   + (f"; revised by the 8-K of {g_src['published']} ({g_src['source']}): '{g_src['quotes'][0]}'" if g_src else "")
                   + f"): {basis} "
                   + (f"{g['eps_growth'][0]:g}-{g['eps_growth'][1]:g}% on the {g['eps_base'][0]} ${g['eps_base'][1]:.2f}" if g.get("eps_growth")
-                     else _d(g["eps"]))
+                     else f"none in numbers ({why_nf})" if no_field else _d(g["eps"]))
                   + (f" ({g['note']})" if g.get("note") else "")
-                  + "; no revenue or margin guide in numbers (the long-term targets are multi-year averages, display only)"
-                  + (f"; '{latest['guide']['revenue_words']}' (a one-sided bound: words, no field)"
-                     if latest["guide"].get("revenue_words") else "")
-                  + "".join(f"; {w['published']} ({w['source']}): '{w['quote']}' (words: the range stands)" for w in words))
+                  + ("; no revenue or margin guide in numbers (the long-term targets are multi-year averages, display only)"
+                     + (f"; '{rg['revenue_words']}' (a one-sided bound: words, no field)" if rg.get("revenue_words") else "")
+                     if as_of < "2018-01-01" else
+                     (f"; net revenue growth {_pct(rg['rev_growth'])} ({rev_doc[3]}: '{rg['rev_quote']}')" if rg.get("rev_growth") else
+                      f"; net revenue: '{rg['revenue_words']}' ({rev_doc[3]}; a one-sided bound or words: no field)" if rg.get("revenue_words")
+                      else "; no net revenue guide in numbers") + "; no margin guide in numbers")
+                  + "".join(f"; {w['published']} ({w['source']}): '{w['quote']}' ("
+                            + (w["note"] if w.get("note") else "words: the range stands" if not no_field else "words: no field") + ")"
+                            for w in words))
 
     # ── market statistics, prices truncated at AS_OF, from the listing (the listing rule) ──
     days = sorted(d for d in px if d <= as_of)
@@ -374,7 +414,7 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  volume and pricing to give way together, not one quarter's currency.")
     cat3 = (f"(3) The {fy_now} outlook — {basis} "
             + (f"{g['eps_growth'][0]:g}-{g['eps_growth'][1]:g}% growth on the {g['eps_base'][0]} ${g['eps_base'][1]:.2f}" if g.get("eps_growth")
-               else _d(g["eps"])) + " (currency moves it most)")
+               else ("none in numbers" if no_field else _d(g["eps"]))) + " (currency moves it most)")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} ${h['fcf_b']:.2f}B: operating cash flow less capital expenditures"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -405,6 +445,7 @@ def build(as_of, facts, raw, spx, engine, out):
     ids = [vint_src] + rest_src + [x for p in prints for x in [p["source"]] + ([p["figures_source"]] if p.get("figures_source") else [])
                                    + ([p["revised"]["source"]] if p.get("revised") else [])] + [w["source"] for w in words]
     ids += [g_src["source"]] if g_src else []
+    ids += [rev_doc[1]]
     ids += [x["source"] for x in facts.get("buyback_programs", []) if x["published"] <= as_of][-1:] if div else []
     ids += [r["source"] for r in facts.get("theme_reads", []) if r["published"] <= as_of and r["theme"] in live_k][-1:]
     if i > 0:
@@ -431,9 +472,14 @@ def build(as_of, facts, raw, spx, engine, out):
                    "units (display: the volume signal is the cigarettes' row)" if r_.get("vol_cig_htu_m") else "")
                 + ("; the figures as revised by the 8-K of 2008-07-31 (the RBH settlement charge)" if latest.get("revised") else ""))
     last_rev_y = max(rev)
-    fy_rev = rev[last_rev_y] * (1 + xc / 100)
-    fy_rev_label = (f"no {fy_now} revenue guide in numbers: the {per} growth excluding currency ({xc:+.1f}%) on "
-                    f"FY{last_rev_y % 100:02d} (display)")
+    if rg.get("rev_growth"):
+        _m = sum(rg["rev_growth"]) / 2
+        fy_rev = rev[last_rev_y] * (1 + _m / 100)
+        fy_rev_label = f"the {fy_now} net revenue growth guide's midpoint ({_m:+.2f}%) on FY{last_rev_y % 100:02d} (display)"
+    else:
+        fy_rev = rev[last_rev_y] * (1 + xc / 100)
+        fy_rev_label = (f"no {fy_now} revenue guide in numbers: the {per} growth excluding currency ({xc:+.1f}%) on "
+                        f"FY{last_rev_y % 100:02d} (display)")
     sh_now = r_["dil_sh_m"]
     if sh_now is None:   # the Q1 2009 release prints no share count: the previous print's diluted count, carried (display only)
         sh_now = next(p["raw"]["dil_sh_m"] for p in reversed(public[:i]) if p["raw"]["dil_sh_m"])
