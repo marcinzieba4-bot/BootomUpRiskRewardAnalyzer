@@ -48160,6 +48160,214 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ADBE/FINDINGS.md`: hypotheses, never inputs.
 
+## PM (Philip Morris International Inc.): the sixtieth ticker, in staging, 2008-2009 (from its 2008 listing)
+
+The PM series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/PM.json`, generated from the filings by `retro/generators/pm/gen_pm.py`), builder (`retro/build_pm.py`, the PYPL
+new-listing builder with its gate) and engine (`retro/templates/pm_engine.py.tmpl`, the PYPL engine with international tobacco
+signals). The method is still r2. No fact, parameter, outcome or finding of another ticker enters a PM model: Altria Group, Inc.'s own
+history and prices are never substituted, and the other tickers set up beside it (MNST, PG, SBUX, BMW, DOW) are separate. The live
+`pm_signal_model.py` at the repository root, any PM profile in `data/business_profiles.json`, `scripts/quality_classify.py` and
+`reports/*.json` are 2026 analyses and were not read. Outputs go to `staging/retrospective/PM/`.
+
+```bash
+python3 retro/tools/edgar.py index 1413329 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1413329 <dir> --from 2007-09-01 --to 2010-02-28 --forms 10-12B 10-12B/A 8-K 10-Q 10-K
+python3 -I retro/generators/pm/gen_pm.py --filings <dir>                    # retro/facts/PM.json and <dir>/checklist_pm.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_pm.json                  # 250/250
+python3 retro/build_pm.py --weekly 2008-01-01 2009-12-31                    # 13 refused (2008-01-04 .. 2008-03-28), 92 built
+python3 retro/build_pm.py --gate-md                                         # staging/retrospective/PM/GATE.md: 105 dates, 13 refused
+for d in staging/retrospective/PM/20*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series PM
+python3 retro/generators/pm/controls_pm.py                                  # 32 controls
+python3 retro/generators/pm/sens_pm.py <scratch>                            # the sensitivity below
+for c in 2008-03-12 2008-04-23 2008-07-23 2008-07-31 2008-10-22 2008-11-18 2009-02-04 2009-02-09 2009-02-26 2009-04-23 2009-07-23 \
+         2009-10-22 2009-11-19 2010-01-01; do python3 retro/tools/firewall.py $c PM; done
+```
+
+**What the owner asked for and what could be built.** On 2026-12-03 the coordinating session asked, for the owner, for PM 2008-2009
+"from its 2008 listing" on the same rules. Under method r2 **the first date that can be built is 2008-04-04**, the first week of
+regular-way trading; this batch builds the 92 weekly dates to 2009-12-31. The 13 earlier weekly dates (2008-01-04 to 2008-03-28) are
+refused, each with its reason in `GATE.md`; nothing was invented to fill them (the CTVA, KMI and PYPL precedents):
+
+- **2008-01-04 to 2008-03-28 (13 dates): no PM share traded regular way.** "On March 28, 2008, 100% of the shares of PMI were distributed
+  to Altria shareholders of record as of 5:00 p.m. New York City Time on March 19, 2008" and "PMI shares began regular way trading on the
+  New York Stock Exchange (NYSE) under the symbol “PM”, as well as the NYSE Euronext Paris and SWX Swiss exchanges, on March 31, 2008."
+  (the Q1 2008 release). Yahoo's PM series starts on 2008-03-17 with the when-issued days, which are not read (the CTVA and PYPL rule; two
+  weekly dates, 2008-03-20 and 2008-03-28). Before them PMI was a wholly owned subsidiary of Altria: Altria's prices are never substituted.
+- **The history PMI published at the spin-off counts (the batch's deciding call, decided here).** The Form 10/A No. 3 (accepted
+  2008-03-05 08:30 ET) prints PMI's earnings per share on the 150 shares Altria held ($40.17 for 2007: meaningless for the traded
+  shares) and, beside it, its "Adjusted Diluted EPS" for 2003-2007 ($1.95, $2.22, $2.69, $2.92, $2.85): "In order to present our
+  historical diluted earnings per share on a basis consistent with our anticipated capital structure following the Distribution, we
+  have shown Adjusted EPS, which represents our net earnings divided by the number of shares used by Altria in its calculation of diluted
+  earnings per share for the period presented." That is historical net earnings, not pro forma (the Form 10 prints its pro forma 2007
+  EPS, $2.75 with the special dividends' interest, separately: unused), on the share basis the later filings use for the same years
+  (the Q1 2008 release recalculates 2007 on the 2,109 million shares actually distributed, $2.86; the FY2008 10-K restates 2004-2007 on
+  them): the PYPL reading of a company's own pre-separation years on its distributed shares, where PYPL's Form 10 had printed none
+  ("not presented") and so had to wait for its first release. Counting the Form 10's figure lets the first regular-way week pass the gate;
+  counting EPS only from the Q1 2008 release's recalculation refuses the 3 dates of 2008-04-04 to 2008-04-18 (`--from-q1`). Altria's own
+  EPS is never used.
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to the plain client name of `edgar.py` ("BottomUpRetro
+research-bot") on 2026-12-03 (no contact address; the owner's email was not used). Read, by the session's model directly with no
+delegated transcription: the Form 10/A No. 3 information statement (selected data 2003-2007, the MD&A's segment tables and items
+affecting comparability, the EPS notes, the risk factor headings), the 8-K of 2008-03-11 (the investor day remarks and slides: the
+2008 outlook and the dividend intention), the seven earnings releases from Q1 2008 to Q3 2009 (each statement of earnings, segment
+schedule with its currency reconciliation, shipment volume table, EPS reconciliation and forecast), the 8-K of 2008-07-31 revising
+Q2 2008, the 8-K of 2009-02-09 (the audited 2006-2008 statements), the FY2008 10-K and its exhibit 13 (the five-year review), and every
+other 8-K of 2008-2009 by its item text and exhibits. The 10-Qs were read only for the dividend and share-program sentences. The fact
+sheet is generated by a script from the filings' converted rows: each figure is read from its labelled row, every growth rate, margin,
+currency-neutral rate, one-off test and rule-T value is computed, not typed, and 250 strings were checked with `verbatim.py`, each
+against its own filing (250/250). Source ids: `PM1` (the Form 10), `PM2` (the 8-K of 2008-03-11), `PM10`-`PM14` and `PM20`-`PM22` (the
+releases), `PM12` (the Q2 2008 revision), `PM15`, `PM16`, `PM23` (the conference 8-Ks), `PM17` (the 8-K of 2009-02-09), `PM18` (the
+FY2008 10-K). Decided on 2026-12-03, before any PM model was built or any PM outcome computed:
+
+- **The listing and prices.** The P/E window runs from 2008-03-31 (the listing rule), up to ten years (5 trading days on the first date,
+  1.8 years on the last); while the stock has traded under a year the range, realized volatility and beta are those since the listing
+  (the AVGO rule; the label says so). Yahoo records no split or distribution for PM to the last date, so its close is the price as traded.
+- **Release timing.** Every earnings release of the range was filed before the open (07:17-09:18 ET, the calls at 9:00 a.m.) except the
+  Q4 2008 release (12:56 ET, during the session, the call at 1:00 p.m.), so each print is dated its release day and the week's date is
+  the next trading day. The Form 10/A (08:30 ET) and the 8-Ks of 2008-03-11 and 2009-02-09 came before the open, the FY2008 10-K
+  (13:41 ET) and the 8-K of 2008-07-31 (11:55 ET) during the session.
+- **EPS: GAAP diluted EPS, each year from the latest filing that reports it.** 2003-2007 the Form 10's Adjusted Diluted EPS; FY2007
+  $2.86 from the Q1 2008 release's recalculation (`restatements`, from 2008-04-23); the Q4 2008 release's FY2008 $3.32 and its reprinted
+  FY2007 (revised for the subsidiaries' move to a December 31 closing date) until the next vintage; the 8-K of 2009-02-09 (2006-2008)
+  and the FY2008 10-K (2004-2008: $2.18, $2.66, $2.91, $2.86, $3.32) as vintages of their own, 2003 carried from the Form 10 (a seam:
+  Altria's share counts for 2003, the distributed shares after). The company's figures excluding one-offs are its 2007 "pro-forma
+  adjusted" EPS ($2.79, then $2.80: pro forma, with the special dividends' interest and stand-alone costs, unused) and its 2008 adjusted
+  EPS, equal to GAAP ($3.32), so GAAP stands every year. Every year passes the AAPL FY2002 test and its mirror on the items the filings
+  list (charges at most $294M against 2004's $4,570M of net earnings; 2006's benefits, the IRS audit reimbursement, tax reserve
+  reversals and the Dominican Republic beer business gain, $907M against $5,239M without them; 2008's $178M against $6,890M).
+- **Current-FY EPS: the latest fiscal-year EPS guide's midpoint.** The 8-K of 2008-03-11: "PMI forecasts full-year 2008 diluted
+  earnings per share from continuing operations will grow approximately 12% to 14% at prevailing January exchange rates, from a 2007
+  pro-forma adjusted base of $2.78.", converted on its stated base ($3.11-3.17; the Q1 2008 release confirms "a previously disclosed range
+  of $3.11 to $3.17"): a stated growth over a pro forma base (the TMO FY2007 reading), the pro forma figure used only to convert the guide,
+  never as a year of the history. Then $3.18-3.24 (Q1 2008), the adjusted $3.32-3.38 (Q2 and Q3 2008: excluding the special items the
+  releases list, asset impairment and exit costs, tax items and, from the 8-K of 2008-07-31, the RBH settlement's equity loss: one-offs,
+  the ACN rule), $2.85-3.00 (Q4 2008 and Q1 2009, reported "at current exchange rates", excluding "asset impairment and exit cost charges,
+  and any unusual events"), $3.10-3.20 and $3.20-3.25 (Q2 and Q3 2009, with the Colombian agreement's $0.04 charge, as published: no
+  range without it). The 8-Ks of 2008-07-31, 2008-11-18 ("expects to meet the low end"), 2009-02-17 (CAGNY) and 2009-11-19 ("expects to
+  be at the high end") restate the range in words or reaffirm it: the last numeric range stands, the words in the guide line
+  (`guide_words`). Reading the asset impairment and exit costs, which PMI books every year, as recurring would leave the 2008 adjusted
+  guides without a field: the sensitivity below (no class).
+- **The first dates' print.** PMI filed no earnings release of its own before its Q1 2008 results, so on 2008-04-04 to 2008-04-18 the
+  latest reported period public is the Form 10's 2007 (each signal the year against 2006), with the 2008 outlook of the 8-K of
+  2008-03-11 (the "FY2007" print; `period_note`), and its previous period is the Form 10's 2006.
+- **BASE.** No filing guides revenue or a margin for a fiscal year in numbers: the targets "net revenue growth, net of excise taxes, of 4
+  to 6% a year on average" and the like are multi-year averages (display only, the LLY mid-term floors and LYB mid-cycle rule). So BASE
+  is the latest period's net revenue growth excluding excise taxes and currency (method r2's local-currency fallback, the NKE and PEP
+  rule), derived from each release's own currency reconciliation (net revenues' currency less the currency it states on excise taxes in
+  2008, the "Variance | Currency" row of net revenues excluding excise taxes in 2009) and checked against the growth each release states
+  (Q1 2008 5.4%, Q2 4.0%, Q4 8.5%, Q1-Q3 2009 6.3%, 8.8%, 6.9%); Q3 2008 states only "Excluding currency of $590 million and
+  acquisitions" (7.2%), so its rate excluding currency alone is derived from that $590 million (7.6%), and the Form 10's 2007 from the
+  MD&A's "favorable currency ($1.2 billion)" (3.9%). Plus the net buyback: none, as PMI's first share count of its own is FY2008's 2,078
+  million; the years before carry the 2,109 million shares Altria distributed (not a count, the PYPL and TRGP reading) or, in the Form
+  10, Altria's own counts. No margin step.
+- **Signals.** Five, with the house weights, each against the year-ago period as the release shows it: cigarette shipment volume growth
+  (0.20; the releases' "Total PMI" shipment volume), the gross margin change (0.20; gross profit on net revenues excluding excise taxes),
+  revenue growth (0.15; net revenues excluding excise taxes, as reported), marketing, administration and research costs with general
+  corporate expenses, growth less revenue growth (0.15; lower is better), the GAAP operating margin change on net revenues excluding
+  excise taxes (0.15), the theme slot at 2/4. The Q2 2008 print takes the figures of the 8-K of 2008-07-31 from that date (`restated`).
+- **Thresholds by rule T over the years the filings public on 2008-04-04 report** (the Form 10's selected data, 2003-2007; the bounds
+  rule):
+
+  | Signal | Annual values 2004-2007 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | cigarette volume | 3.4, 5.65, 3.36, 2.29 % | 1 / 2 / 3 / 6 % |
+  | gross margin change | 182.2, 2.4, -100.8, 95.9 bp | -250 / -100 / 50 / 180 bp |
+  | revenue (excl. excise taxes) | 10.18, 13.82, 3.9, 9.64 % | -2 / 4 / 10 / 14 % |
+  | opex gap | 10.82, -2.91, -3.33, 0.69 pp | 23 / 11 / -1 / -3 pp |
+  | operating margin change | -195.9, 178.5, 159.3, -132.2 bp | -410 / -200 / 10 / 180 bp |
+
+- **Durability: DURABLE, risk 2.** No PMI filing of the range calls the business cyclical (asserted on the Form 10 and the FY2008
+  10-K). The "why" quotes the filing's own sentences: "Our products are sold in approximately 160 countries and, in many of these
+  countries, they hold the number one or number two market share position.", "Our business is subject to competitive challenges,
+  including changing consumer preferences and low price competitors.", and the risk factors "We face intense competition and our
+  failure to compete effectively could have a material adverse effect on our profitability and results of operations." and "Our
+  business faces significant governmental action aimed at increasing regulatory requirements with the goal of preventing the use of
+  tobacco products." The only theme live by 2009-12-31 is OFFSHORE, scoped to IT services; no theme in the registry covers smoking
+  restrictions, excise taxes or tobacco regulation, so the watch list is empty and the "why" quotes the live theme's scope.
+- **Dividends,** each rate from the first filing that states it as declared: none to 2008-07-18 (the 8-K of 2008-03-11's "The initial
+  quarterly dividend rate has been set at $0.46 per share." and the Q1 2008 release's "intention" are intentions, unused: the JPM and UNH
+  rule), $0.46 a quarter from the Q2 2008 release ("Declared its inaugural regular quarterly dividend of $0.46 during the quarter"),
+  $0.54 from the Q3 2008 release, $0.58 from the Q3 2009 release.
+- **Adds nothing:** the distribution's completion 8-K, the notes offerings (May, September and November 2008, March 2009), the PDF
+  re-presentations of two releases, the Rothmans take-up 8-K (Rothmans is in the figures from its acquisition, as published), the
+  Colombian agreement 8-K of 2009-06-19, the Item 7.01 remarks of 2009-06-26 ("I will not be discussing today the subject of our 2009
+  earnings guidance."), the Protabaco agreement (a pending deal, text), the XBRL test filing and the officer and compensation 8-Ks.
+- **Names:** "IQOS", "HeatSticks", "HEETS", "TEREA", "VEEV", "ZYN", "Vectura", "Fertin" and "smoke-free future" join the anachronism
+  list (dated by EDGAR full-text search of PMI's filings, the first page of results, not read beyond the result); no model of any ticker
+  contains any. "Swedish Match" is not one: the Q4 2008 release names its joint venture with PMI.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_pm.py`): raising each print's cigarette volume (its growth re-derived) and fiscal-year EPS guide (the first
+  print's growth guide on its base), the Q2 2008 revision's volume, the FY2007 restatement, the Q4 2008 full-year EPS, each guide in
+  words, each declared dividend and each vintage's last EPS and revenue changes no model dated before its publication: 32 of 32, each
+  changing the first weekly date on or after it (the Q2 2008 release's own volume reaches only 2008-07-24, as the revision replaces it
+  from 2008-08-01).
+- **Leak scans:** `leak_scan.py`: 19,737 (model, later token) pairs, 1 hit, read: '22.81' on 2009-02-05 is FY2007's net revenues
+  excluding excise taxes as the Q4 2008 release (2009-02-04) reprints them, the same figure the later 8-K vintage carries (no leak;
+  positive control: the print in force shows in 92 of 92). `forward_refs.py` found 3 forward references in the first draft's own words
+  (a note that named the Q1 2008 release on the FY2007 print, a no-dividend note that named the Q2 2008 release, an 8-K note that named
+  the Q2 2009 release), and `selftext.py` 2 more (the Q2 2008 guide's note named the RBH equity loss, booked by the later revision, and an
+  8-K note used the Q2 2009 release's name for the Colombian agreement); all 5 were reworded before any outcome (the dividend note was
+  printed in the models to 2008-07-18), and both tools now report 0 (`selftext.py` with "MD&A" allowed as a method word).
+- **Years after the as-of date:** none in the 92 models and reports other than FY labels; `retro_tool run` passes on all 92, with a
+  false calendar-year warning on the 48 dates from 2009-02-05 (the 2,078 million FY2008 diluted share count read as a year; the UNH and
+  AXP precedent).
+- **Firewall** (run after the build was committed, before any outcome): passes at the 14 cutoffs above, with 0 files changed and no
+  planted text (0 to 92 models each), and the gate test changes no refusal before any cutoff while the planted later vintage changes every
+  date after it (at 2008-03-12, before the listing, the planted vintage cannot move a refusal whose reason is the price: 0 of 8, as
+  expected).
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 51, CHEAP 41, no FAIR.** 2008: CHEAP 23, RICH 16; 2009: RICH 35, CHEAP 18. Legacy tiers: BUY 65, ACCUMULATE 20,
+  WATCHLIST 7. Robustness: one class across all eight variants on 72 dates.
+- **The multiple.** The window is the stock's own short history: 5 trading days on 2008-04-04, one year on 2009-04-03, 1.8 years at the
+  end; its median falls from 16.3x to 13.6-15.1x as the late-2008 prices enter it, on the guide midpoints ($3.14, $3.21, $3.35 for 2008;
+  $2.925, $3.15, $3.225 for 2009). The class follows the price around that median: RICH on the first dates and in the summer of 2008
+  (15.2-16.6x), CHEAP from 2008-10-03 to 2009-05-01 (11.1-13.2x, the low $33.34 on 2009-03-06 against the $2.85-3.00 currency-hit
+  guide), RICH from 2009-05-08 (14.1-16.2x) as the stock recovers to $50 and the window's median sits at 13.6-14.5x.
+- **BASE follows the growth excluding currency:** +3.9% (FY2007), +5.4%, +4.0%, +7.6%, +8.5%, +6.3%, +8.8%, +6.9%/yr, with no buyback
+  term. BEAR is the history's one falling year, 2006 to 2007: -2.4%/yr on the Form 10, -2.1% from the Q1 2008 recalculation,
+  -1.7% from the 8-K of 2009-02-09 ($2.91 to $2.86).
+
+Sensitivity (each call changed alone, the 92 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_pm.py`):
+- **the Form 10's Adjusted Diluted EPS not counted** (EPS only from the Q1 2008 release's recalculation): the 3 dates of 2008-04-04 to
+  2008-04-18 refused, the batch's deciding call;
+- **every signal at its BEAR value:** 33 classes (CHEAP to RICH 30, to FAIR 3), no tier; **at its XBULL value:** 51 classes (RICH to
+  CHEAP 28, to FAIR 23), no tier: the classes rest on the signals more than on any EPS reading, as the window's percentile is invariant to
+  the year's EPS level;
+- **BASE on the reported growth** (currency in) instead of the growth excluding currency: 10 classes and 3 tiers;
+- **FY2007 at the company's pro forma adjusted $2.79/$2.80** instead of GAAP $2.86: 2 classes and 25 tiers;
+- **the 2,109 million distributed shares read as a 2007 count** (+1.5%/yr of buyback from the 8-K of 2009-02-09): no class, no tier;
+- **the 2008 adjusted guides unused** (the Q1 2008 range standing for the rest of 2008): no class, no tier (every 2008 day is priced on
+  the same year's EPS, so the percentile does not move).
+
+Judgement calls that could carry hindsight:
+- the Form 10's Adjusted Diluted EPS counted as PMI's own historical EPS (3 dates), by a builder who knows how the stock traded;
+- the Form 10's 2007 with the 8-K's 2008 outlook as the first dates' print (no release of PMI's own yet);
+- the 2008 growth guide converted on its stated pro forma base, and the adjusted 2008 guides read as excluding only one-offs (asset
+  impairment and exit costs recur every year; no class either way);
+- BASE on the growth excluding currency, derived from each release's own currency figures (10 classes at reported growth);
+- the signals, chosen by a builder who knows 2008-2009: shipment volume, the gross margin, revenue excluding excise taxes, the opex gap
+  and the operating margin (rule T then sets the thresholds mechanically from four years as Altria's subsidiary);
+- no net buyback before a second PMI share count (the distributed shares not a count; no class either way);
+- DURABLE, with no registry theme covering tobacco regulation;
+- the non-earnings 8-Ks read by their item text and exhibits for guided numbers only, the 10-Qs only for dividends and the program.
+
+**Ready to extend.** The fact sheet's lists are in date order and hold every key the builder reads (`restatements`, `guide_words`,
+`dividends`, `events`, `splits`, `distributions`, `company_names`); the builder refuses a print or guide field, an event, a change of name,
+a split or distribution and a live theme it has no encoding for, and any date after 2009-12-31 (`LAST_BUILT`). A 2010-2013 batch starts
+with the Q4 2009 release of 2010-02-11 and the FY2009 10-K (2010-02-26; from 2009 EPS on the two-class method, which the Q3 2009 release
+already footnotes), appended by a `gen_pm_1013.py` that asserts this sheet unchanged.
+
+The hindsight results are in `staging/retrospective/PM/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
