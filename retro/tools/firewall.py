@@ -84,6 +84,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
     python3 retro/tools/firewall.py 2010-01-01 MNST         # the MNST series (Hansen Natural Corporation, HANS) in staging/retrospective (retro/README.md, "MNST")
     python3 retro/tools/firewall.py 2010-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -368,7 +369,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "DOW": "staging/retrospective/DOW",
           "PG": "staging/retrospective/PG",
           "MNST": "staging/retrospective/MNST",
-          "SBUX": "staging/retrospective/SBUX"}[TICKER]
+          "SBUX": "staging/retrospective/SBUX",
+          "BMW": "staging/retrospective/BMW"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
 # absurd values for every field the builder reads from a print
@@ -1044,6 +1046,87 @@ if TICKER == "DOW":    # (retro/README.md, "DOW") the gate's test (the MRNA enco
         f["guides"].append({"published": later, "source": last["source"], "fy": int(later[:4]), "field": False, "quote": "PLANTED",
                             "why": "PLANTED"})
         f["company_names"].append({"published": later, "source": last["source"], "company": "PLANTED", "quote": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            r = d["chart"]["result"][0]
+            for blk in r["indicators"].get("quote", []) + r["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(r["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *built], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if gate_bad or mchanged or mplanted else 0)
+
+if TICKER == "BMW":   # the gate's test and the models' (the FANG encoding; retro/README.md, "BMW"): BMW's price cache is Yahoo's BMW.DE.
+                      # Gate: in memory, a later annual report vintage; every weekly date before CUTOFF must keep its exact refusal or
+                      # pass, and where CUTOFF precedes the first reachable report the planted vintage must make the dates after it pass.
+                      # Models: on disk, a later print (absurd figures and outlook), a later vintage (absurd history, texts and
+                      # dividend) and every BMW.DE and S&P 500 price from CUTOFF on times 10; every model before CUTOFF must rebuild
+                      # byte for byte with no planted text
+    sys.path.insert(0, os.path.join(ROOT, "retro"))
+    import build_bmw
+    CACHE = [os.path.join(ROOT, "retro", ".cache", n) for n in ("BMW.DE.json", "_GSPC.json")]
+    with open(FACTS, encoding="utf-8") as fh:
+        f0 = json.load(fh)
+    f1 = copy.deepcopy(f0)
+    bmw = build_bmw.trading_days("BMW.DE")
+    g = lambda d, f: build_bmw.gate(d, f, {k: c for k, c in bmw.items() if k <= d})
+    pv = copy.deepcopy(f0["history_vintages"][0])
+    pv.update(published=later, fy_label="FY99", eps_normalized={"2099": 99.99})
+    f1["history_vintages"].append(pv)
+    f1["prints"].append({"quarter": "Q9 2099", "published": later, "source": "BM1"})
+    wk = lambda a, b: build_bmw.weekly_dates(a, b, sorted(bmw), f0["prints"])
+    before = wk("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat())
+    first = min(v["published"] for v in f0["history_vintages"])
+    after = [d for d in wk(later, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat()) if d < first]
+    changed = [d for d in before if g(d, f0) != g(d, f1)]
+    moved = [d for d in after if g(d, f0) != g(d, f1)]
+    print(f"{len(before)} weekly dates before {cutoff}: {len(changed)} gate results changed by the planted later facts; "
+          f"control: {len(moved)} of {len(after)} refused dates after {later} changed")
+    gate_bad = bool(changed) or len(moved) != len(after)
+    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(1 if gate_bad else 0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        f = copy.deepcopy(f0)
+        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
+        last.update(published=later, release=later, release_time="PLANTED", quarter="Q9 2099", fy=2099, q=4, sales_b=0.01,
+                    sales_pct=-60.0, deliveries_pct=-60.0, fs_pbt_pct=-60.0, auto_ebit_margin=-50.0, auto_ebit_margin_bp=-999.0,
+                    pretax_margin=-50.0, pretax_margin_bp=-999.0, next_print="PLANTED", derived="PLANTED",
+                    raw={k: 1.0 for k in last["raw"]},
+                    outlook={"fy": 2100, "auto_ebit_margin_range": [-9.0, -8.0], "auto_ebit_margin_quote": "PLANTED",
+                             "words": {"pbt": "PLANTED", "deliveries": "PLANTED", "revenues": "PLANTED"}, "margin_words": "PLANTED"})
+        f["prints"].append(last)
+        v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"]))
+        v.update(published=later, source=last["source"], fy_label="FY99",
+                 eps_normalized={k: 0.01 for k in v["eps_normalized"]}, revenue_eur_b={k: 0.01 for k in v["revenue_eur_b"]},
+                 diluted_shares_m={k: 1.0 for k in v["diluted_shares_m"]}, groups=[["PLANTED", 1, -99]],
+                 dividend={"annual": 99.99, "year": 2099, "note": "PLANTED"},
+                 **{k: "PLANTED" for k in ("normalization", "revenue_note", "shares_note", "business_quote", "cyclical_note",
+                                            "fcf_note", "groups_basis", "eps_basis")},
+                 **{k: -99.0 for k in ("prev_fy_pretax_margin", "prev_fy_auto_ebit_margin", "check_pretax_margin", "tax_rate",
+                                        "fcf_b", "prev_fy_sales_growth")})
+        f["history_vintages"].append(v)
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
         ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()

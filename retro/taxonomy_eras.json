@@ -4142,6 +4142,36 @@
     "first_seen": "2015-01-22",
     "approx": true,
     "note": "a Starbucks store format (SBUX 2008-2009); earliest file date of EDGAR full-text search (filings under CIK 829224, 18 hits, every page read): the 8-K 0000829224-15-000003 filed 2015-01-22, its acceptance time not read; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "iX3",
+    "first_seen": "2019-03-20",
+    "approx": true,
+    "note": "a BMW electric model (BMW 2008-2017); the earliest BMW report reached by the BMW 2008-2017 session that names it is the BMW Group Annual Report 2018 (released 20 March 2019, the Quarterly Report to 30 September 2018's financial calendar) (no 2015-2018 quarterly or annual report names it); an upper bound, so approx"
+   },
+   {
+    "term": "BMW i4",
+    "first_seen": "2020-03-18",
+    "approx": true,
+    "note": "a BMW electric model (BMW 2008-2017); the earliest BMW report reached by the BMW 2008-2017 session that names it is the BMW Group Annual Report 2019 (released 18 March 2020, the Annual Report 2018's financial calendar); an upper bound, so approx"
+   },
+   {
+    "term": "BMW iX",
+    "first_seen": "2020-03-18",
+    "approx": true,
+    "note": "a BMW electric model (BMW 2008-2017); the earliest BMW report reached by the BMW 2008-2017 session that names it is the BMW Group Annual Report 2019 (released 18 March 2020, the Annual Report 2018's financial calendar); an upper bound, so approx"
+   },
+   {
+    "term": "YOUR NOW",
+    "first_seen": "2020-03-18",
+    "approx": true,
+    "note": "the BMW and Daimler mobility services joint venture (BMW 2008-2017); the earliest BMW report reached by the BMW 2008-2017 session that names it is the BMW Group Annual Report 2019 (released 18 March 2020, the Annual Report 2018's financial calendar); an upper bound, so approx"
+   },
+   {
+    "term": "SHARE NOW",
+    "first_seen": "2020-03-18",
+    "approx": true,
+    "note": "the BMW and Daimler car sharing service (BMW 2008-2017); the earliest BMW report reached by the BMW 2008-2017 session that names it is the BMW Group Annual Report 2019 (released 18 March 2020, the Annual Report 2018's financial calendar); an upper bound, so approx"
    }
   ]
  }
