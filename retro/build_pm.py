@@ -3,6 +3,7 @@
 PM (Philip Morris International Inc.) retrospective builder: the buildability gate, then the models of the dates that pass it.
 
     python3 retro/build_pm.py --weekly 2008-01-01 2009-12-31        # 13 refused (2008-01-04 .. 2008-03-28), 92 built (2008-04-04 .. 2009-12-31)
+    python3 retro/build_pm.py --weekly 2010-01-01 2013-12-31        # 209 built (2010-01-08 .. 2013-12-31), none refused
     python3 retro/build_pm.py --gate-md                             # rewrite staging/retrospective/PM/GATE.md (every range)
     python3 retro/build_pm.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's PM gate test)
     python3 retro/build_pm.py --from-q1 --weekly START END          # sensitivity only: the Form 10's Adjusted Diluted EPS not counted (writes nothing)
@@ -42,6 +43,10 @@ the 2007 pro forma adjusted $2.78, the TMO stated-growth and UPS conversion rule
 or a margin in numbers (the long-term targets are multi-year averages, display only), so BASE is the latest quarter's net revenue growth
 excluding excise taxes and currency (method r2's local-currency fallback, the NKE and PEP rule) plus the net buyback, and there is no
 margin step.
+From 2010 (retro/README.md, "PM 2010-2013"): each Q4 release's year is extended the same afternoon by the 8-K of audited statements (a
+vintage of its own), then the 10-K; EPS is GAAP diluted EPS on the two-class method from 2009 (2008 restated to $3.31); a numeric revision
+of the year's range filed by 8-K after the latest print ('guides') replaces the print's range; the repurchase programs are text; CLOUD
+(live 2012-10-30) is read on the 10-Ks' words ('theme_reads').
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading
 day after its 'published' date (every release was filed before the open, except Q4 2008's, during the session).
 """
@@ -63,8 +68,8 @@ FACTS = os.path.join(HERE, "facts", "PM.json")
 ENGINE = os.path.join(HERE, "templates", "pm_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PM")
 SYMBOL = "PM"
-GATE_RANGES = [("2008-01-01", "2009-12-31")]
-LAST_BUILT = "2009-12-31"   # the facts were read to the end of 2009: later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31")]
+LAST_BUILT = "2013-12-31"   # the facts were read to the end of 2013: later dates need the next batch's facts first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"volume": (1, 2, 3, 6), "gross_margin": (-250, -100, 50, 180), "revenue": (-2, 4, 10, 14),
                      "opex_gap": (23, 11, -1, -3), "op_margin": (-410, -200, 10, 180)}
@@ -73,7 +78,7 @@ DERIVED = ("sales_b", "sales_pct", "sales_xc_pct", "vol_pct", "gross_margin", "g
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "figures_source", "release", "release_time", "period_note", "raw", "xc_note",
               "shares_note", "next_print", "guide", "restated", "guide_words", "fy_actual", *DERIVED}
 GUIDE_KEYS = {"fy", "eps", "eps_growth", "eps_base", "basis", "quotes", "long_term_quote", "note"}
-LIVE_READ = {"OFFSHORE"}   # the themes read for PM on these dates (every theme live by 2009-12-31)
+LIVE_READ = {"OFFSHORE", "CLOUD"}   # the themes read for PM on these dates (every theme live by 2013-12-31; CLOUD on the 10-Ks' words)
 
 
 def trading_days(symbol):
@@ -240,7 +245,7 @@ def history(as_of, facts):
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
-    assert as_of <= LAST_BUILT, (as_of, "the fact sheet was read to 2009-12-31: extend it before building later dates")
+    assert as_of <= LAST_BUILT, (as_of, f"the fact sheet was read to {LAST_BUILT}: extend it before building later dates")
     listing = facts["listing"]["first_trading_day"]
     chart = retro_tool.chart(SYMBOL)
     assert not chart.get("events", {}).get("splits") and not facts["splits"] and not facts["distributions"], \
@@ -266,6 +271,12 @@ def build(as_of, facts, raw, spx, engine, out):
         prev_seg = (facts["rule_t"]["volume"]["values"]["2006"], "FY2006 (Form 10)")
     g = latest["guide"]
     assert g["fy"] == cur_fy, (as_of, latest["quarter"], "the latest print must guide the current year")
+    # a numeric revision of the year's range filed by 8-K after the latest print (PM 2010-2013) replaces the print's range
+    rev8 = [x for x in facts.get("guides", []) if latest["published"] < x["published"] <= as_of and x["fy"] == cur_fy]
+    g_src = rev8[-1] if rev8 else None
+    if g_src:
+        g = {k: g_src[k] for k in ("fy", "eps", "basis", "quotes")}
+    g_date = g_src["published"] if g_src else latest["published"]
     last_fy = max(eps_hist)
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
 
@@ -278,9 +289,11 @@ def build(as_of, facts, raw, spx, engine, out):
                      f"${g['eps_base'][1]:.2f} ({latest['quarter']} outlook, 8-K of 2008-03-11), ${g['eps'][0]:.2f}-{g['eps'][1]:.2f}, "
                      f"midpoint ${money(eps_now)}")
     else:
-        eps_label = f"{fy_e}: {basis} guide {_d(g['eps'])} ({latest['quarter']} release), midpoint ${money(eps_now)}"
+        eps_label = (f"{fy_e}: {basis} guide {_d(g['eps'])} ("
+                     + (f"8-K of {g_src['published']}, {g_src['source']}" if g_src else f"{latest['quarter']} release")
+                     + f"), midpoint ${money(eps_now)}")
     words = [w for w in latest.get("guide_words", []) + facts["guide_words"]
-             if latest["published"] < w["published"] <= as_of and w.get("fy", cur_fy) == cur_fy]
+             if g_date < w["published"] <= as_of and w.get("fy", cur_fy) == cur_fy]
     xc = latest["sales_xc_pct"]
     fwd = [xc, xc]
     per = "FY2007" if latest["quarter"] == "FY2007" else latest["quarter"]
@@ -289,7 +302,9 @@ def build(as_of, facts, raw, spx, engine, out):
                                         latest["next_print"].split(" results")[0])
     fwd_comment = ("no revenue guide in numbers: the latest period's net revenue growth excluding excise taxes and currency (method "
                    "r2's local-currency fallback)")
-    guide_text = (f"{fy_now} outlook ({latest['quarter'] if latest['quarter'] != 'FY2007' else 'the 8-K of 2008-03-11'}): {basis} "
+    guide_text = (f"{fy_now} outlook ({latest['quarter'] if latest['quarter'] != 'FY2007' else 'the 8-K of 2008-03-11'}"
+                  + (f"; revised by the 8-K of {g_src['published']} ({g_src['source']}): '{g_src['quotes'][0]}'" if g_src else "")
+                  + f"): {basis} "
                   + (f"{g['eps_growth'][0]:g}-{g['eps_growth'][1]:g}% on the {g['eps_base'][0]} ${g['eps_base'][1]:.2f}" if g.get("eps_growth")
                      else _d(g["eps"]))
                   + (f" ({g['note']})" if g.get("note") else "")
@@ -339,6 +354,11 @@ def build(as_of, facts, raw, spx, engine, out):
     scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
     why += (f"; of the live disruption themes, {scopes}: none names a tobacco business, and no theme in the registry covers smoking "
             "restrictions, excise taxes or the regulation the risk factors name, so the watch list is empty")
+    reads = [r for r in facts.get("theme_reads", []) if r["published"] <= as_of and r["theme"] in live_k]
+    for k in sorted({r["theme"] for r in reads}):
+        r = [x for x in reads if x["theme"] == k][-1]
+        why += f"; {k} read on the filings ({r['source']}, {r['published']}): {r['reading']}"
+    assert all(k == "OFFSHORE" or any(r["theme"] == k for r in reads) for k in live_k), (as_of, "a live theme with no reading")
     watch, factors, stage = [], [], "none"
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers an international tobacco company"
     theme_summary = "no theme in the registry is live for an international tobacco company on this date; none has dated evidence"
@@ -361,8 +381,10 @@ def build(as_of, facts, raw, spx, engine, out):
     if div:   # the latest declared quarterly rate, annualized (method r2's dividend rule)
         div_line = (f"CONS_DIVIDEND = {div['annual']:.2f}   # ${div['quarterly']:.2f} a quarter: '{div['quote']}' ({div['source']}, "
                     f"{div['published']}; {div['note']})")
-        capital_return = (f"a dividend of ${div['annual']:.2f} a year (${div['quarterly']:.2f} a quarter) and the $13.0 billion two-year "
-                          "share repurchase program begun in May 2008")
+        progs = [x for x in facts.get("buyback_programs", []) if x["published"] <= as_of]
+        capital_return = (f"a dividend of ${div['annual']:.2f} a year (${div['quarterly']:.2f} a quarter) and "
+                          + (f"{progs[-1]['text']} ({progs[-1]['source']}, {progs[-1]['published']})" if progs else
+                             "the $13.0 billion two-year share repurchase program begun in May 2008"))
     else:
         div_line = f"CONS_DIVIDEND = 0.00   # no dividend declared yet: '{nd['quote']}' ({nd['source']}, {nd['published']}; {nd['note']})"
         capital_return = "no dividend declared yet (an initial rate of $0.46 a quarter announced as an intention) and a $13.0 billion two-year share repurchase program to begin in May 2008"
@@ -374,6 +396,9 @@ def build(as_of, facts, raw, spx, engine, out):
     rest_src = [r["source"] for r in facts["restatements"] if h["published"] < r["published"] <= as_of]
     ids = [vint_src] + rest_src + [x for p in prints for x in [p["source"]] + ([p["figures_source"]] if p.get("figures_source") else [])
                                    + ([p["revised"]["source"]] if p.get("revised") else [])] + [w["source"] for w in words]
+    ids += [g_src["source"]] if g_src else []
+    ids += [x["source"] for x in facts.get("buyback_programs", []) if x["published"] <= as_of][-1:] if div else []
+    ids += [r["source"] for r in facts.get("theme_reads", []) if r["published"] <= as_of and r["theme"] in live_k][-1:]
     if i > 0:
         ids += [public[i - 1]["source"]] + ([public[i - 1]["figures_source"]] if public[i - 1].get("figures_source") else [])
     ids += [facts["listing"]["source"] if facts["listing"]["published"] <= as_of else "PM1", div["source"] if div else nd["source"]]
