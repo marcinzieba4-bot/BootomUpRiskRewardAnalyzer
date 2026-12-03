@@ -3,9 +3,11 @@
 BMW's print controls (retro/tools/controls.py covers the vintages; BMW's prints keep their quarter EPS inside 'raw', and every rate
 is re-derived from the raw figures, so a control must move a raw figure and its rates together). For each print published from
 START to END: its Group revenues +€100M (sales_b, sales_pct and the pre-tax margins re-derived), and for a print with an outlook its
-Automotive EBIT margin range's top +0.5pt. Every weekly date is rebuilt in memory; no date before the fact's publication may change.
+Automotive EBIT margin range's top +0.5pt (a one-sided bound: 7.5 for 7); from 2018 also the EV event's risk words and each CRYPTO
+reading. Every weekly date is rebuilt in memory; no date before the fact's publication may change.
 
     python3 retro/generators/bmw/controls_bmw.py 2016-03-14 2017-12-31
+    python3 retro/generators/bmw/controls_bmw.py 2018-01-01 2021-12-31
 """
 import contextlib
 import copy
@@ -53,9 +55,21 @@ def main():
         if not start <= p["published"] <= end:
             continue
         cs.append((f"{p['quarter']} Group revenues", p["published"], lambda f, i=i: bump_revenue(f["prints"][i])))
-        if p.get("outlook"):
+        if p.get("outlook") and p["outlook"]["auto_ebit_margin_range"]:
             cs.append((f"{p['quarter']} outlook's EBIT margin range", p["published"],
-                       lambda f, i=i: f["prints"][i]["outlook"]["auto_ebit_margin_range"].__setitem__(1, 10.5)))
+                       lambda f, i=i: f["prints"][i]["outlook"]["auto_ebit_margin_range"].__setitem__(
+                           1, f["prints"][i]["outlook"]["auto_ebit_margin_range"][1] + 0.5)))
+        elif p.get("outlook"):                 # a one-sided bound ('at least 7'): its figure
+            cs.append((f"{p['quarter']} outlook's EBIT margin bound", p["published"],
+                       lambda f, i=i: f["prints"][i]["outlook"].__setitem__("auto_ebit_margin_bound", 7.5)))
+    for i, e in enumerate(facts0.get("events", [])):         # the EV event (2018-2021): its risk words
+        if start <= e["published"] <= end:
+            cs.append((f"{e['id']} risk words", e["published"],
+                       lambda f, i=i: f["events"][i].__setitem__("risk_short", f["events"][i]["risk_short"] + " (control)")))
+    for i, r in enumerate(facts0.get("theme_readings", {}).get("CRYPTO", [])):      # the CRYPTO readings (2018-2021)
+        if start <= r["published"] <= end:
+            cs.append((f"CRYPTO reading ({r['source']})", r["published"],
+                       lambda f, i=i: f["theme_readings"]["CRYPTO"][i].__setitem__("reading", "control")))
     bad = live = 0
     try:
         base = build_all(facts0)
