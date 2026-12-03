@@ -48753,7 +48753,13 @@ Controls and checks (before any outcome):
   (the FY2008 diluted share count, 2,076 million, read as a year, while 2008 is in the share history; the earlier batches' precedent).
   The runs were made with the index rebuilt once at the end rather than after each date (the same `cmd_run`, its point-in-time and
   price checks; a 54,000-entry staging index made each rebuild take half a minute).
-- **Firewall** (see below; run after this section was committed, before any outcome).
+- **Firewall** (run after this section was committed, before any outcome; the PM block now also plants an 8-K forecast with a one-sided
+  bound and a net revenue growth guide, and the EV and CRYPTO readings): at the 18 cutoffs 2018-02-09, 2018-02-14, 2018-04-20,
+  2018-09-28, 2019-02-08, 2019-03-05, 2019-03-26, 2019-12-04, 2020-02-07, 2020-04-22, 2020-07-22, 2020-12-03, 2021-02-05, 2021-02-11,
+  2021-06-12, 2021-10-20, 2021-12-02 and 2022-01-01, 0 refusals changed and 0 model files changed, no planted text (515 to 719 models
+  each). 17 exit 0; at 2020-12-03 the gate control moves 7 of its 8 dates (the 8th, 2021-02-05, passes the gate on the Q4 2020
+  release's own year whatever the planted vintage says, the same vacuity as 2014-2017's Q4 cutoffs), so the firewall exits 1 on its
+  control only.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 77, CHEAP 76, FAIR 56 of 209 dates** (2018: FAIR 22, CHEAP 17, RICH 13; 2019: RICH 34, CHEAP 12, FAIR 6; 2020: RICH 29,
