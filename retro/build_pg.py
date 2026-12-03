@@ -32,6 +32,12 @@ watch list is empty; the builder refuses events, a change of name and any other 
 From 2010 (retro/README.md, "PG 2010-2013"): core EPS from each 10-K's three-year table on the vintage's basis (the pharmaceuticals business
 out from the 8-K of 2010-01-29, the Snacks business out from the FY2012 10-K), the earlier years carried; the FY2014 core EPS growth
 range converted on FY13's $4.05; Q1 FY12's statements from its 10-Q (the release prints none).
+From 2014 (retro/README.md, "PG 2014-2017"): the Pet Care, Batteries and Beauty Brands businesses discontinued, each year restated from
+the first filing that prints it on the new basis ('restatements', revenue only where no core EPS is printed) and the 8-K of 2015-10-26
+recasting the FY2015 10-K a vintage of its own; core EPS and organic sales guided in words for FY2015-FY2016 (display only, no field), so a
+numeric diluted (all-in GAAP) EPS growth range is the year's EPS guide as published ('basis' GAAP with 'eps_growth', the 2008 rule: one-offs
+and discontinued operations in), converted on the base it names; organic sales words ('fy_org_words') keep BASE on the latest quarter;
+ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, read on each vintage's 10-K ('theme_reads', printed only once live).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. Every earnings 8-K of 2008-2009 was accepted before the open, except Q2 FY08's (2008-01-31 19:44 ET, after the
@@ -78,11 +84,12 @@ FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "eps_gaap", "revenue_usd_b", "diluted
 FY_ACTUAL_OPT = {"core_rows"}
 GUIDE_BASE = {"kind", "fy", "published", "source", "doc", "quote"}
 GUIDE_KINDS = {"eps": {"eps_guide", "basis", "note", "gaap_guide", "gaap_quote", "eps_growth", "growth_base", "gaap_growth", "gaap_base",
-                       "growth_note"},
+                       "growth_note"}, "fy_org_words": {"why"},
                "fy_org": {"org_pct"}, "fy_sales": {"sales_pct"}, "margin": {"step_bp", "note"}, "margin_words": {"why"},
-               "q_org": {"quarter", "org_pct"}, "q_words": {"quarter", "why"}, "eps_words": {"why"}}
-# the registry themes live by 2013-12-31 and P&G's reading of each (retro/README.md, "PG", "PG 2010-2013"): none covers its business
-THEMES_READ = ["OFFSHORE", "CLOUD"]
+               "q_org": {"quarter", "org_pct"}, "q_words": {"quarter", "why"}, "eps_words": {"why", "gaap_words"}}
+# the registry themes live by 2017-12-31 and P&G's reading of each (retro/README.md, "PG", "PG 2010-2013", "PG 2014-2017"): none covers its
+# business
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
 # Yahoo's factors: the 2:1 splits of 1992-06-15, 1997-09-22 and 2004-06-21 (the 'splits' records); any later factor refuses the dates from it
 YAHOO_FACTORS = {"1992-06-15": 2.0, "1997-09-22": 2.0, "2004-06-21": 2.0}
 
@@ -143,7 +150,9 @@ def check_print(p):
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     assert round(r["sales_m"] / r["sales_prior_m"] * 100 - 100) == r["sales_pct_stated"], (p["quarter"], "stated growth and the table differ")
-    assert f"{r['org_pct']}%" in p["rows"]["organic"] and f"{r['vol_pct']}%" in p["rows"]["volume"], (p["quarter"], "organic rows")
+    pc = lambda n: {f"{n}%", f"({-n})%" if n < 0 else f"{n}%", "—%" if n == 0 else f"{n}%", "-%" if n == 0 else f"{n}%"}
+    assert (any(x in p["rows"]["organic"] for x in pc(r["org_pct"])) or (r["org_pct"] == 0 and "unchanged" in p["rows"]["organic"])) \
+        and any(x in p["rows"]["volume"] for x in pc(r["vol_pct"])), (p["quarter"], "organic rows")
     a = p.get("fy_actual")
     if a:
         assert FY_ACTUAL_KEYS <= set(a) <= FY_ACTUAL_KEYS | FY_ACTUAL_OPT and p["q"] == 4 and a["fy"] == p["fy"] and a["eps"] > 0, \
@@ -218,8 +227,11 @@ def build(as_of, facts, raw, spx, engine, out):
         if "eps_growth" in g:      # a growth range on the last full year's EPS, converted (the UPS 'eps_growth' rule)
             lo, hi = g["eps_growth"]
             assert g["eps_guide"] == [round(g["growth_base"] * (1 + lo / 100), 4), round(g["growth_base"] * (1 + hi / 100), 4)], g["doc"]
-            glo, ghi = g["gaap_growth"]
-            assert g["gaap_guide"] == [round(g["gaap_base"] * (1 + glo / 100), 4), round(g["gaap_base"] * (1 + ghi / 100), 4)], g["doc"]
+            if "gaap_growth" in g:
+                glo, ghi = g["gaap_growth"]
+                assert g["gaap_guide"] == [round(g["gaap_base"] * (1 + glo / 100), 4), round(g["gaap_base"] * (1 + ghi / 100), 4)], g["doc"]
+            else:              # a diluted (all-in GAAP) growth range alone: the only numeric EPS figure in its filing (PG 2014-2017)
+                assert g["basis"] == "GAAP" and "gaap_guide" not in g, g["doc"]
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -299,10 +311,14 @@ def build(as_of, facts, raw, spx, engine, out):
         basis = {"GAAP": "diluted EPS", "adjusted": "adjusted EPS", "core": "core EPS", "continuing": "EPS from continuing operations",
                  "ex_gain": "diluted EPS excluding the Snacks gain"}[eg["basis"]]
         how = f"the {eg['doc']}'s {basis} ${money(lo)}-{money(hi)}, midpoint"
-        if "eps_growth" in eg:
-            how = (f"the {eg['doc']}'s {basis} growth of {eg['eps_growth'][0]}-{eg['eps_growth'][1]}% on {eg['growth_note'].split(' and ')[0]}"
-                   f" = ${lo:.4f}-{hi:.4f}, midpoint (converted, the UPS 'eps_growth' rule; reported EPS growth {eg['gaap_growth'][0]}-"
-                   f"{eg['gaap_growth'][1]}% on ${eg['gaap_base']:.2f})")
+        if "eps_growth" in eg and eg["basis"] == "GAAP":
+            how = (f"the {eg['doc']}'s all-in {basis} growth of {pct_txt(*eg['eps_growth'])} on {eg['growth_note']} = ${lo:.4f}-{hi:.4f}, "
+                   "midpoint (converted, the UPS 'eps_growth' rule; as published, one-offs and discontinued operations in: the only "
+                   "numeric EPS figure in that filing, its core outlook words)")
+        elif "eps_growth" in eg:
+            how = (f"the {eg['doc']}'s {basis} growth of {pct_txt(*eg['eps_growth'])} on {eg['growth_note'].split(' and ')[0]}"
+                   f" = ${lo:.4f}-{hi:.4f}, midpoint (converted, the UPS 'eps_growth' rule; reported EPS growth "
+                   f"{pct_txt(*eg['gaap_growth'])} on ${eg['gaap_base']:.2f})")
         elif "gaap_guide" in eg:
             how += (f" (the figure excluding the announced one-offs, the ACN rule; diluted ${money(eg['gaap_guide'][0])}-"
                     f"{money(eg['gaap_guide'][1])})")
@@ -318,13 +334,15 @@ def build(as_of, facts, raw, spx, engine, out):
                + (f" ('{eg['note']}')" if "note" in eg else "")) if eg else f"no EPS range for the year (FY{last_fy % 100:02d}'s ${money(eps_now)} stands)"
     ews = [g for g in gl if g["kind"] == "eps_words" and g["fy"] == cur_fy]
     if ews and (not eg or ews[-1]["published"] > eg["published"]):
-        eps_txt += f"; shown only: '{ews[-1]['quote']}' ({ews[-1]['doc']}, {ews[-1]['why']})"
+        eps_txt += (f"; shown only: '{ews[-1]['quote']}'" + (f" and '{ews[-1]['gaap_words']}'" if "gaap_words" in ews[-1] else "")
+                    + f" ({ews[-1]['doc']}, {ews[-1]['why']})")
         guide_ids.append(ews[-1]["source"])
 
     # ── forward revenue growth: the next quarter's organic sales range, else the fiscal year's, else the latest quarter's ──
     qg = [g for g in gl if g["kind"] == "q_org" and g["quarter"] == next_q]
     qw = [g for g in gl if g["kind"] == "q_words" and g["quarter"] == next_q]
     fg = [g for g in gl if g["kind"] == "fy_org" and g["fy"] == cur_fy]
+    fw = [g for g in gl if g["kind"] == "fy_org_words" and g["fy"] == cur_fy]
     sg = [g for g in gl if g["kind"] == "fy_sales" and g["fy"] == cur_fy]
     if qg:
         q = qg[-1]
@@ -346,6 +364,10 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_label, fwd_short, fwd_period = (f"no organic sales guide, {latest['quarter']} organic sales growth", f"{latest['quarter'][:2]} organic",
                                             latest["quarter"])
         rev_txt = f"no organic sales guide (BASE takes {latest['quarter']}'s organic sales growth, {latest['org_pct']:+g}%)"
+        if fw:
+            rev_txt = (f"no numeric organic sales guide (BASE takes {latest['quarter']}'s organic sales growth, {latest['org_pct']:+g}%); "
+                       f"shown only: '{fw[-1]['quote']}' ({fw[-1]['doc']}, {fw[-1]['why']})")
+            guide_ids.append(fw[-1]["source"])
     if qg and fg:
         rev_txt += f"; fiscal year: '{fg[-1]['quote']}' ({fg[-1]['doc']})"
         guide_ids.append(fg[-1]["source"])
@@ -428,7 +450,9 @@ def build(as_of, facts, raw, spx, engine, out):
     assert [k for _, k, _ in live] == THEMES_READ[:len(live)], (as_of, "a live theme needs its scope reading for PG first", live)
     why = (h["why"] + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
            + ": not P&G's business (a consumer products company), so the watch list is empty"
-           + (f"; {h['theme_note']}" if "theme_note" in h and len(live) > 1 else ""))
+           + (f"; {h['theme_note']}" if "theme_note" in h and len(live) > 1 else "")
+           + "".join(f"; {k} read on the vintage's 10-K: {h['theme_reads'][k]}" for _, k, _ in live if k in h.get("theme_reads", {})))
+    assert "theme_reads" not in h or all(k in h["theme_reads"] for _, k, _ in live if k != "OFFSHORE"), (as_of, "a live theme unread")
     watch, factors = [], []
     sig_name, trigger = "Disruption: none live in scope", "A registry theme comes to cover consumer products"
     theme_summary = "no disruption theme in the registry is live for a consumer products company on this date"
