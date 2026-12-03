@@ -93,3 +93,38 @@ Medians. Legacy tiers, median 2-year excess over SPY: BUY (66) +42.7pp, ACCUMULA
   signals (69-100 classes at BEAR or XBULL) and the buyback term (36) are the levers, and both point in the direction the outcomes went
   only by coincidence of period, not by design.
 - One stock over four years mostly tests "buy lower"; these are hypotheses for the cross-ticker study, never rules.
+
+## PM 2014-2017 (HINDSIGHT: hypotheses, never inputs)
+
+Written after the 2014-2017 build, its controls, scans and firewall were committed (retro/README.md, "PM 2014-2017"), from the 209
+`outcome.json` files of 2014-01-03 to 2017-12-29 (computed 2026-12-03, serially, one price refresh). The 2008-2013 sections above were
+not opened while building this range. Tables from `python3 retro/generators/pm/findings_tables.py --from 2014-01-01 --to 2017-12-31`
+(medians; "vs SPY" is the excess over SPY's total return; horizons past the last price are left out).
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| RICH | 209 | +9.5 | -2.7 | +19.2 | -7.4 | +8.9 | -39.1 | +5.5 | -17.5 | 110/209 |
+| 2014 H1 | 26 | +3.0 | -11.5 | +25.1 | +12.2 | +48.2 | +14.9 | +3.6 | -17.5 | 1/26 |
+| 2014 H2 | 26 | +4.1 | -1.8 | +24.9 | +10.3 | +49.4 | +13.6 | +10.0 | -16.2 | 1/26 |
+| 2015 H1 | 26 | +22.4 | +22.8 | +45.0 | +27.8 | +39.0 | +0.9 | +20.1 | -15.7 | 0/26 |
+| 2015 H2 | 27 | +21.1 | +13.9 | +45.8 | +14.9 | +14.4 | -28.7 | +25.7 | -15.7 | 5/27 |
+| 2016 H1 | 25 | +17.5 | -0.4 | +8.5 | -24.9 | -1.0 | -47.6 | +12.0 | -22.2 | 24/25 |
+| 2016 H2 | 27 | +20.1 | +2.3 | -6.4 | -40.1 | -2.3 | -47.8 | -1.6 | -37.5 | 27/27 |
+| 2017 H1 | 26 | -7.8 | -22.4 | -15.5 | -39.7 | -22.6 | -48.9 | -26.2 | -46.3 | 26/26 |
+| 2017 H2 | 26 | -22.6 | -36.4 | -18.8 | -41.6 | -19.6 | -59.3 | -27.1 | -42.7 | 26/26 |
+| all | 209 | +9.5 | -2.7 | +19.2 | -7.4 | +8.9 | -39.1 | +5.5 | -17.5 | 110/209 |
+
+2-year scenario landing: BASE 101, BULL 59, XBULL 42, BEAR 7. Legacy tiers, median 2-year excess over SPY: AVOID (176 dates, 2014-05-30
+to 2017-12-29) -23.4%, WATCHLIST (20) +10.3%, ACCUMULATE (11, 2014 Q1) +14.8%, BUY (2) +8.7%.
+
+What the outcomes suggest (hypotheses only):
+- **RICH on every date was right late and wrong early.** From 2014 to mid-2015 the stock rose with SPY or ahead of it (2-year excess
+  +10% to +28%) although the price sat at the 43rd-100th percentile of its own window: the window from the 2008 listing held the
+  crisis-era multiples (yearly lows 10-12x), so a median of 15-16x may have understated what the market was then willing to pay for a
+  currency-hit but defensive earnings stream. From 2016 H1 the RICH call hit on 103 of 104 dates (2-year excess -25% to -42%).
+- **The class never moved** (every tested encoding but the signals at XBULL leaves all 209 RICH), so the hit rate here is the window's
+  verdict, not the signals' or the guides'. The legacy tiers did separate: AVOID's 176 dates trailed SPY by a median 23% over two years,
+  the 33 non-AVOID dates of 2014 led it.
+- **A hypothesis to test on other ranges, never to fold back:** a window that starts at a crisis-era listing biases the percentile
+  toward RICH for years after; whether a stock's own short window misprices a defensive franchise is a question for a new method
+  version, with the reason recorded, not a change to this one.
