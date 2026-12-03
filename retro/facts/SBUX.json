@@ -151,7 +151,7 @@
   },
   "SB22": {
    "published": "2009-11-06",
-   "filed": "accepted 2009-11-05 17:24 ET (after the close); public before the open of 2009-11-06",
+   "filed": "accepted 2009-11-05 16:24 ET (after the close); public before the open of 2009-11-06",
    "title": "Starbucks Q4 FY09 earnings release (8-K exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/829224/000095012309058425/0000950123-09-058425.txt",
    "supports": "the Q4 FY09 statement of earnings, store data, balance sheet and outlook"
@@ -1467,7 +1467,7 @@
    "published": "2009-11-06",
    "source": "SB22",
    "release": "November 5, 2009",
-   "release_time": "after the close on November 5, 2009: 8-K accepted 2009-11-05 17:24 ET; public before the open of the next trading day 2009-11-06",
+   "release_time": "after the close on November 5, 2009: 8-K accepted 2009-11-05 16:24 ET; public before the open of the next trading day 2009-11-06",
    "period_end": "2009-09-27",
    "raw": {
     "sales_k": 2422200.0,
