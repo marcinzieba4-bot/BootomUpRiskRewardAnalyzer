@@ -48301,7 +48301,8 @@ sales growth (CHEAP on 2008-08-01 and 2008-08-08 and on 2008-10-17 to 2008-11-21
 RICH on every date from 2008-11-28 to 2009-12-31 (tiers WATCHLIST 25, ACCUMULATE 16, BUY 12, AVOID 5), on FY07's $1.51 and then FY08's
 $1.11 with BASE falling to Q4 2008's +3.1% and 2009's +15.1%, +6.4% and +8.1%. Validation: `retro_tool run` passes on all 105 dates; verbatim 381/381; controls 20 of 20 change dates only from their publication
 (0 inert, 0 earlier); `leak_scan.py` 1 hit, read (2009-07-02: the close $30.17 equals Q3 2009's 30.17% operating margin, a
-coincidence), `forward_refs.py` 0, `selftext.py` 0 misses (with `--allow MN`, the source ids' prefix); firewall FIREWALL_RESULT.
+coincidence), `forward_refs.py` 0, `selftext.py` 0 misses (with `--allow MN`, the source ids' prefix); firewall 0 changes and 0 planted texts at 15 cutoffs (2008-01-04 to 2010-01-01, each print, vintage, repurchase and no-guide
+fact of the range).
 
 **How far each call moves the classes** (`sens_mnst.py`, in memory, classified offline; no outcome read):
 
