@@ -48606,6 +48606,8 @@ Controls and checks (before any outcome):
   model files changed, no planted text (306 to 510 models each). At the four Q4-release cutoffs the firewall exits 1 only because its gate
   control is vacuous (the plant lands ten days later and the real 10-K vintage follows before any weekly date: 0 of 0); the cutoffs after
   each 10-K exit 0 with 9 or 10 of their control dates moved, and 2018-01-01 exits 0 (10 of 10).
+  Re-run at 2018-01-01 after the README commit (the fact sheet unchanged since the build): 522 weekly dates, 0 refusals changed, 510
+  models, 0 files changed, exit 0.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH on all 209 dates.** Legacy tiers AVOID 176, WATCHLIST 20, ACCUMULATE 11, BUY 2. Robustness: one class across all eight
