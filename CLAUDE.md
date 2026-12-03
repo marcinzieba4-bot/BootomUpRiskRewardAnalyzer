@@ -2016,5 +2016,26 @@ touching either directory.
   (the fee, the margin step, GENAI) 0; a first-draft text leak (the Figma termination in the Q4 FY23 guide's note) was caught by
   `forward_refs.py` and fixed before any commit; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "ADBE 2022-2026").
+  PM (Philip Morris International Inc., NYSE: PM, CIK 1413329), the sixtieth ticker, sits in `staging/retrospective/PM` (from its 2008 listing: 2008-04-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the PYPL machinery (`build_pm.py`
+  with its gate, `pm_engine.py.tmpl`, `retro/generators/pm/`); Altria distributed PMI on 2008-03-28 and the stock traded regular way from
+  2008-03-31 (Yahoo's when-issued days from 2008-03-17 unread), so the 13 weekly dates of 2008-01-04 to 2008-03-28 are refused with their
+  reason (`staging/retrospective/PM/GATE.md`) and Altria's history and prices are never substituted; the Form 10/A No. 3's "Adjusted
+  Diluted EPS" for 2003-2007 (historical net earnings over the shares Altria used for its diluted EPS, not pro forma; its pro forma $2.75
+  unused) counts as PMI's own history (the PYPL reading of pre-separation years on the distributed shares), so the first date is
+  2008-04-04 (decided here, the batch's deciding call: counting EPS only from the Q1 2008 release refuses 3 dates); EPS is GAAP diluted
+  every year (FY2007 $2.86 recalculated on the distributed shares from the Q1 2008 release, `restatements`; the 2007 adjusted figure is
+  pro forma and the 2008 adjusted equals GAAP $3.32), each year from the latest filing that reports it, the 8-K of 2009-02-09 and the
+  FY2008 10-K vintages of their own, every year kept by the one-off tests; the first dates' print is the Form 10's 2007 with the 8-K of
+  2008-03-11's outlook (12-14% growth on the pro forma $2.78, converted: the TMO stated-growth reading); then each release's EPS range
+  (the adjusted 2008 ranges excluding the listed special items, the 2009 ranges with the Colombian charge as published; words keep the
+  range, `guide_words`); no revenue or margin guide in numbers (the long-term targets display only), so BASE is the latest period's net
+  revenue growth excluding excise taxes and currency, from each release's own currency figures (the NKE and PEP rule), with no buyback
+  (PMI's first count of its own is FY2008's); the Q2 2008 print is revised by the 8-K of 2008-07-31 (`restated`); signals shipment
+  volume, the gross margin, revenue, the opex gap and the operating margin, rule T over the Form 10's 2003-2007; DURABLE, no live theme
+  (OFFSHORE is IT services); dividends $0.46 from the Q2 2008 release (the March intention unused), $0.54, $0.58; IQOS, HeatSticks, HEETS,
+  TEREA, VEEV, ZYN, Vectura, Fertin and "smoke-free future" join the anachronism list; RICH 51, CHEAP 41 of 92 dates; the signals at XBULL
+  move 51 classes, at BEAR 33, BASE at reported growth 10; the live `pm_signal_model.py`, any PM profile in `data/business_profiles.json`,
+  `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "PM").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
