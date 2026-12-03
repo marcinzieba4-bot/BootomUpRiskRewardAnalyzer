@@ -2016,5 +2016,24 @@ touching either directory.
   (the fee, the margin step, GENAI) 0; a first-draft text leak (the Figma termination in the Q4 FY23 guide's note) was caught by
   `forward_refs.py` and fixed before any commit; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "ADBE 2022-2026").
+  BMW (Bayerische Motoren Werke Aktiengesellschaft, Xetra: BMW, Yahoo BMW.DE), the sixty-fourth ticker, sits in `staging/retrospective/BMW` (2016-03-18 to 2017-12-29 so far; 2008-2017 requested),
+  the first ticker without SEC filings: its facts come only from the reports BMW Group's Company Reports page lists, downloaded with a
+  headless browser, converted with `retro/tools/pdf2text.py` (new) and checked word for word (153/153); each report is dated by BMW's
+  own financial calendar and counted from the next Xetra trading day (no report states its time). The page lists nothing before 2015
+  and the BMW Group Archive and PressClub cannot be reached here (the 2008-2009 session's BLOCKED.md, folded into the README section),
+  so the earliest report with a full year of EPS is the Annual Report 2015 (released 2016-03-16), and the gate refuses all 428 weekly
+  dates of 2008-01-04 to 2016-03-11 for data reachability, not method (`GATE.md`); 94 are built. EPS is IFRS EPS of common stock from
+  each annual report's in-figures table (2011 €7.45 to 2016 €10.45; 2012 at €7.75, the stock table's €7.77 moves 1 class), no one-off
+  listed, so the history and the P/E window start with 2011 and BEAR is the 0% cap (no reachable 2008-2010 EPS: the series' largest
+  limit); a Q4 is the annual report's year less the Q3 report's nine months; the outlooks are words except the Automotive EBIT margin
+  'between 8 and 10' %, whose midpoint is the guided step (the HON segment-margin rule; no step moves 5 classes, its ends 27-28), so
+  the last full year's EPS stands and BASE is the latest quarter's Group revenue growth plus the net share change; signals automobile
+  deliveries, Financial Services profit before tax, revenue, the Automotive EBIT margin and the Group pre-tax margin, rule T over the
+  Annual Report 2015 (2006-2015 and 2011-2015); weekly dates on Xetra's days, beta vs the S&P 500; DURABLE (no report calls the business
+  cyclical), no live theme names a carmaker; the dividend is the annual report's proposal; outcomes stay vs SPY (a euro stock against a
+  dollar benchmark: a question for the owner, recorded, the shared method unchanged); `retro/tools/docs_corpus.py` (new) lets
+  `selftext.py` read the reports; iX3, BMW i4, BMW iX, YOUR NOW and SHARE NOW join the anachronism list; CHEAP 66, RICH 25, FAIR 3 of 94
+  dates; the signals at BEAR move 65 classes; the live `bmw_signal_model.py`, the other European models and any BMW profile are 2026
+  analyses, never inputs (retro/README.md, "BMW").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

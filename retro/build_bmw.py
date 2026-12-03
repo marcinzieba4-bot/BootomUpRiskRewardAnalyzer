@@ -95,8 +95,8 @@ def gate(as_of, facts, px):
                    f"is the {facts['sources'][fr['source']]['title'].replace('BMW Group ', '')} (released "
                    f"{facts['sources'][fr['source']]['released']}, counted from {fr['published']}); BMW's Company Reports page lists "
                    "nothing older and the BMW Group Archive and PressClub cannot be reached here (data reachability, not method)"
-                   + (f"; the {', '.join(facts['sources'][p['source']]['title'].replace('BMW Group ', '') for p in early)} print "
-                      "quarters and nine months only" if early else ""))
+                   + (f"; the {', '.join(facts['sources'][p['source']]['title'].replace('BMW Group ', '') for p in early)} print"
+                      f"{'s' if len(early) == 1 else ''} quarters and nine months only" if early else ""))
     return why
 
 

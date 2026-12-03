@@ -404,12 +404,8 @@ def main():
         print_rec("Q3 2017", "BM9", None, "BM9", nxt["AR17"]),
     ]
     prints[0]["next_print"] = "Annual Report 2015 (scheduled for 16 March 2016 in the financial calendar)"
-    # the words that leave the numeric range standing (the ACN rule: a guide restated only in words)
-    words_note = {"Q2 2017": "the upper half of the 8 to 10 % target range", "Q1 2016": "in the upper half of the target range of between 8 and"}
-    for p in prints:
-        if p["quarter"] in words_note:
-            p["outlook"]["margin_words"] = words_note[p["quarter"]]
-            check(T[p["source"]][0], words_note[p["quarter"]])
+    # (the reports' 'upper half of the target range' sentences, Q1 2016 and Q2 2017, describe the quarter's own margin, not the
+    # outlook: the outlook tables keep 'between 8 and 10' in every report, so no words note is recorded)
 
     # ── the history vintages (an annual report: the five-year EPS, the ten-year revenues) ──
     def vintage(sid, A, X, prev=None):

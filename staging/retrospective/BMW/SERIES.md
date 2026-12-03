@@ -1,0 +1,100 @@
+# BMW retrospective series
+
+Point-in-time columns use only information public on the as-of date. The last four columns are hindsight: 2-year total return incl. dividends, its excess vs SPY, the return to the average price over months 12-24 (endpoint-robust), and whether the price-state call held.
+
+| as of | price | latest results known | proxy | adj gap | Ratio B | model tier | class | robustness | 2y TR | vs SPY | m12-24 avg | call |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 2016-03-18 | $81.58 | - | 2.55 | +0.18 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-03-24 | $79.58 | - | 2.55 | +0.37 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-04-01 | $78.00 | - | 2.55 | +0.52 | 0.14x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-04-08 | $74.30 | - | 2.55 | +0.88 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-04-15 | $78.37 | - | 2.55 | +0.48 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-04-22 | $82.78 | - | 2.55 | +0.06 | 0.31x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-04-29 | $80.50 | - | 2.55 | +0.28 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-05-05 | $75.53 | - | 2.30 | -0.07 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-05-13 | $73.77 | - | 2.30 | -0.00 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-05-20 | $71.70 | - | 2.30 | +0.11 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-05-27 | $75.16 | - | 2.30 | -0.07 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-06-03 | $72.27 | - | 2.30 | +0.08 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-06-10 | $70.70 | - | 2.30 | +0.16 | -0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-06-17 | $68.97 | - | 2.30 | +0.25 | -0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-06-24 | $68.66 | - | 2.30 | +0.27 | -0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-07-01 | $67.79 | - | 2.30 | +0.52 | -0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-07-08 | $68.44 | - | 2.30 | +0.28 | -0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-07-15 | $74.66 | - | 2.30 | -0.05 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-07-22 | $75.50 | - | 2.30 | -0.10 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-07-29 | $77.05 | - | 2.30 | -0.21 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2016-08-04 | $75.84 | - | 2.30 | -0.01 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-08-12 | $79.63 | - | 2.30 | -0.33 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2016-08-19 | $77.32 | - | 2.30 | -0.12 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-08-26 | $77.23 | - | 2.30 | -0.12 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-09-02 | $78.57 | - | 2.30 | -0.22 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2016-09-09 | $76.93 | - | 2.30 | -0.09 | 0.15x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-09-16 | $73.42 | - | 2.30 | +0.16 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2016-09-23 | $75.59 | - | 2.30 | +0.01 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-09-30 | $74.81 | - | 2.30 | +0.02 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-10-07 | $77.41 | - | 2.30 | -0.21 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2016-10-14 | $76.84 | - | 2.30 | -0.15 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-10-21 | $78.63 | - | 2.30 | -0.32 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2016-10-28 | $80.17 | - | 2.30 | -0.56 | 0.29x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2016-11-04 | $75.46 | - | 2.30 | -0.04 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-11-08 | $77.31 | - | 2.70 | +0.20 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-11-18 | $81.00 | - | 2.70 | -0.27 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2016-11-25 | $82.79 | - | 2.70 | -0.46 | 0.39x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | - | - | - | - |
+| 2016-12-02 | $79.82 | - | 2.70 | -0.11 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2016-12-09 | $88.77 | - | 2.70 | -1.09 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2016-12-16 | $90.00 | - | 2.70 | -1.11 | 0.94x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2016-12-23 | $89.96 | - | 2.70 | -1.10 | 0.94x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2016-12-30 | $88.75 | - | 2.70 | -1.09 | 0.82x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2017-01-06 | $90.51 | - | 2.70 | -1.11 | 1.00x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2017-01-13 | $87.81 | - | 2.70 | -0.96 | 0.73x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2017-01-20 | $87.15 | - | 2.70 | -0.88 | 0.68x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2017-01-27 | $87.41 | - | 2.70 | -0.92 | 0.70x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2017-02-03 | $84.03 | - | 2.70 | -0.58 | 0.46x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2017-02-10 | $85.07 | - | 2.70 | -0.67 | 0.53x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2017-02-17 | $85.03 | - | 2.70 | -0.67 | 0.52x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2017-02-24 | $84.25 | - | 2.70 | -0.59 | 0.47x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2017-03-03 | $87.00 | - | 2.70 | -0.88 | 0.70x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2017-03-10 | $83.54 | - | 2.70 | -0.55 | 0.45x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2017-03-17 | $82.89 | - | 2.70 | -0.49 | 0.41x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | - | - | - | - |
+| 2017-03-23 | $83.08 | - | 2.35 | -0.23 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2017-03-31 | $85.51 | - | 2.35 | -0.50 | 0.34x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2017-04-07 | $82.79 | - | 2.35 | -0.21 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2017-04-13 | $82.83 | - | 2.35 | -0.21 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2017-04-21 | $84.93 | - | 2.35 | -0.44 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2017-04-28 | $87.65 | - | 2.35 | -0.74 | 0.45x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2017-05-05 | $89.10 | - | 2.45 | +0.36 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2017-05-12 | $87.24 | - | 2.45 | +0.49 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-05-19 | $86.18 | - | 2.45 | +0.59 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-05-26 | $84.31 | - | 2.45 | +0.77 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-06-02 | $85.93 | - | 2.45 | +0.62 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-06-09 | $84.43 | - | 2.45 | +0.77 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-06-16 | $83.36 | - | 2.45 | +0.84 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-06-23 | $83.60 | - | 2.45 | +0.81 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-06-30 | $81.28 | - | 2.45 | +0.95 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-07-07 | $81.38 | - | 2.45 | +0.95 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-07-14 | $83.74 | - | 2.45 | +0.80 | 0.17x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-07-21 | $81.19 | - | 2.45 | +0.97 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-07-28 | $77.85 | - | 2.45 | +1.12 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-08-04 | $81.35 | - | 2.70 | +0.36 | 0.16x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-08-11 | $79.95 | - | 2.70 | +0.47 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-08-18 | $79.54 | - | 2.70 | +0.51 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-08-25 | $79.29 | - | 2.70 | +0.52 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-09-01 | $79.00 | - | 2.70 | +0.50 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2017-09-08 | $82.52 | - | 2.70 | +0.23 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2017-09-15 | $84.83 | - | 2.70 | -0.02 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2017-09-22 | $85.09 | - | 2.70 | -0.05 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2017-09-29 | $85.83 | - | 2.70 | -0.15 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2017-10-06 | $89.05 | - | 2.70 | -0.46 | 0.50x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | - | - | - | - |
+| 2017-10-13 | $87.27 | - | 2.70 | -0.30 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2017-10-20 | $86.30 | - | 2.70 | -0.21 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2017-10-27 | $87.22 | - | 2.70 | -0.30 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2017-11-03 | $89.57 | - | 2.70 | -0.50 | 0.53x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2017-11-09 | $86.93 | - | 2.35 | -0.75 | 0.39x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2017-11-17 | $84.93 | - | 2.35 | -0.54 | 0.30x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2017-11-24 | $86.38 | - | 2.35 | -0.70 | 0.36x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2017-12-01 | $83.57 | - | 2.35 | -0.35 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2017-12-08 | $85.48 | - | 2.35 | -0.61 | 0.32x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2017-12-15 | $85.95 | - | 2.35 | -0.65 | 0.34x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2017-12-22 | $87.52 | - | 2.35 | -0.82 | 0.42x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2017-12-29 | $86.83 | - | 2.35 | -0.75 | 0.38x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
