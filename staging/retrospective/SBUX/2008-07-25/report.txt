@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  SBUX  ·  Starbucks Corporation  ·  $14.42  ·  RETROSPECTIVE as of 2008-07-25
+  Signal: ◉ BUY   Ratio B: -0.13x   Adj gap: +0.48  [MODESTLY UNDERVALUED]
+  Point-in-time: 14 sources, latest published 2008-07-25; latest print Q2 FY08 (April 30, 2008)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenue, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2008E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  United States                 $  8.34  $ 8.34  $12.93    +0.00    +4.59
+    +18.9% revenue in FY07
+  International                 $  1.93  $ 1.93  $ 2.98    +0.00    +1.05
+    +30.2% revenue in FY07
+  Global Consumer Products      $  0.42  $ 0.42  $ 0.64    +0.00    +0.22
+    +19.9% revenue in FY07
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 10.69  $10.69  $16.55    +0.00    +5.86
+  FY2008E = FY07 $9.411B × (1 + 13.5%: FY08 revenue growth guide (13-14% on FY07's $9.411B, Q2 FY08 release)); split pro rata to FY07 segment revenue (FY2007 10-K)
+  Q2 FY08 (April 30, 2008): revenue $2.526B +12.0% YoY (-8.7% QoQ); comparable store sales n/r; stores 16,226 (+18.2% YoY);
+  operating margin 7.05% (-363.0bp); EPS $0.15 vs $0.19 (-21.1%; GAAP)
+  Revenue: total net revenues $2,526.0M vs $2,255.6M a year earlier, $2,767.6M the quarter before; consolidated comparable store sales not reported in numbers ('Lower than expected revenue was driven by a mid-single-digit decline in U.S. comparable store sales, driven by decreased traffic.'): n/r, scored at BASE; stores open 16,226 vs 13,728 a year earlier (the release's store data); operating margin 7.05% vs 10.68% (GAAP); diluted EPS $0.15 vs $0.19 (GAAP); diluted shares 739.3M; 'The company estimates that costs associated with the implementation of its transformation agenda and charges related to the rationalization of its store portfolio negatively impacted EPS by approximately $0.03 per share.' (an effect, not a figure excluding the items: the quarter stays GAAP)
+  Q3 FY08 outlook: Q3 FY08: no revenue guide for the quarter; the FY08 revenue growth guide stands in (method r2's fallback); FY08 guides (Q4 FY07 release, FY2007 10-K, Q1 FY08 release, the 8-K of 2008-04-24, Q2 FY08 release): no FY08 EPS figure in numbers (withdrawn: 'the company now expects full-year fiscal 2008 EPS to be somewhat lower than the $0.87 reported in fiscal 2007. At this time, the company is not providing a more precise expectation due to lack of visibility into near-term economic conditions', the 8-K of 2008-04-24); EPS words, no field: 'it expects low double digit EPS expansion for this fiscal year' (Q1 FY08 release); EPS words, no field: 'Starbucks expects full-year fiscal 2008 EPS to be somewhat lower than the $0.87 reported in fiscal 2007' (Q2 FY08 release); revenue growth 13-14% ('In line with this revised view, Starbucks anticipates total net revenue growth of 13 percent to 14 percent in fiscal year 2008.', Q2 FY08 release); margin, no guided step: 'Total company operating margin to expand slightly year-over-year, with improvement expected to be in the second half of fiscal 2008;' (Q4 FY07 release); no FY08 consolidated operating margin guide in numbers, so no guided step
+
+  FY2008E EPS check:  $10.690B × 11.2% pre-tax × (1−36.3%) ÷ 0.739B  =  $1.03  (FY2008E: the FY08 EPS guide was withdrawn ('the company now expects full-year fiscal 2008 EPS to be somewhat lower than the $0.87 reported in fiscal 2007. At this time, the company is not providing a more precise expectation due to lack of visibility into near-term economic conditions', the 8-K of 2008-04-24), FY07's $0.87 stands)
+  FY2010E BEAR check: $10.690B × 11.2% ÷ 0.747B  =  $1.02  (scenario $0.69)
+  FY2010E BULL check: $16.550B × 11.6% ÷ 0.747B  =  $1.64  (scenario $1.42)
+  Every 1pp of pre-tax margin ≈ $0.092 EPS ≈ $3.89/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        +17.0%    ≥20.0%    ≥24.0%    ≥34.0%    +12.0%  ⚠ BEAR  █░░░
+  Comparable store sales                 +4.0%     ≥5.0%     ≥7.0%    ≥10.0%       n/r  ◦ BASE  ██░░
+  Store count growth                    +13.0%    ≥19.0%    ≥24.0%    ≥40.0%    +18.2%  ⚠ BEAR  █░░░
+  EPS growth                            -46.0%   ≥-11.0%    ≥23.0%    ≥88.0%    -21.1%  ⚠ BEAR  █░░░
+  Operating margin change             -250.0bp  ≥-100.0bp   ≥60.0bp  ≥110.0bp  -363.0bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $14.42 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.70  →  Gap +0.48  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 revenue +20.9%, comparable store sales +5%, stores open 15,011 (+20.7%)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.6x FY08E vs a 42.2x 10-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY08 revenue growth guide (Q2 FY08 release) +13-14% vs a 23.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and short-term investments $0.371B (Q2 FY08), commercial paper and short-term borrowings plus long-term debt $1.252B, FY07 free cash flow $0.251B (net cash provided by operating activities $1,331.2M less additions to property, plant and equipment $1,080.3M), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +12.0%    +17.0%   +5.0%  Traffic falls and new stores stop add…
+  Comparable store sales                   n/r     +4.0%     n/r  Fewer transactions in stores open 13 …
+  Store count growth                    +18.2%    +13.0%   -5.2%  Net new store openings slow or closur…
+  EPS growth                            -21.1%    -46.0%  -24.9%  Fixed store costs deleverage on softe…
+  Operating margin change             -363.0bp  -250.0bp  +113.0bp  Occupancy and store labour outgrow re…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$30.35  (model)  /  $21.32 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: revenue went from +17.5% (Q1 FY08) to +12.0% YoY (Q2 FY08), -8.7% on the quarter before;
+  the bear case needs comparable store sales (n/r now) and the operating
+  margin (-363.0bp now) giving way. A slowdown shows up in comparable store sales first, then in
+  the operating margin as fixed store costs deleverage.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.87  (FY2008E: the FY08 EPS guide was withdrawn ('the company now expects full-year fiscal 2008 EPS to be somewhat lower than the $0.87 reported in fiscal 2007. At this time, the company is not providing a more precise expectation due to lack of visibility into near-term economic conditions', the 8-K of 2008-04-24), FY07's $0.87 stands)
+  Min viable P/E at panic:          30x  [median of calendar-year P/E lows: 1998 30.6x, 1999 37.2x, 2000 41.6x, 2001 28.0x, 2002 30.8x, 2003 30.0x, 2004 35.0x, 2005 34.1x, 2006 38.6x, 2007 23.0x, 2008 15.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $26.10/share
+  Current $14.42 vs Updated EPP $26.10:  -45%  ✓ BELOW panic floor — deep-value zone
+  Bear $21.32 vs Updated EPP $26.10:  -18%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                20.0       +8.0   BASE floor (vs +12 now)
+  Comparable store sales                         5.0        n/r   BASE floor (n/r now)
+  Store count growth                            19.0       +0.8   BASE floor (vs +18 now)
+  EPS growth                                   -11.0      +10.1   BASE floor (vs -21 now)
+  Operating margin change                     -100.0     +263.0   BASE floor (vs -363 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.87 × (1+11.0%)² = $1.07
+  At 42x P/E (conservative):  $45.01/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $45.01  (▲30.59 from $14.42)
+  Conservative total return:  +212% over 2yr  = +106%/yr
+
+  At 16.6x the multiple is already near its 42x median, so the conservative
+  case is a growth question: breakeven at 42x needs FY2010E EPS of $0.34,
+  i.e. -37.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $13.33  –  $28.60  (at 7th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         38% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.13
+  1-sigma range (1yr):  $9.00  –  $19.84  ($14.42 ± 38%)
+  2-sigma range (1yr):  $3.58  –  $25.26
+  ────────────────────────────────────────────────────────────
+  Bear $21.32 requires:  ~-1.3σ price move  (within normal vol range)
+  A coffee retailer priced on its growth: the stock is +6% off its July
+  low (52 weeks) while revenue went from +17.5% (Q1 FY08) to +12.0% YoY (Q2 FY08), -8.7% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.69   30.9x  $  21.32    65.1%     72.2%    -7.1pp  EPS -11.1%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        1.11   42.2x  $  46.84    26.0%     20.7%    +5.3pp  EPS +13.0%/yr (FY08 guide YoY + margin + buyback); P/E at its 10-yr median
+  BULL        1.42   48.0x  $  68.16     7.5%      5.9%    +1.5pp  EPS +27.9%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.89   56.9x  $ 107.54     1.4%      1.1%    +0.3pp  EPS +47.2%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $32.67  /  Market EV: $30.35  /  Current: $14.42
+  Conservative EV (2yr, ④): $45.01 + $0.00 divs = $45.01 total value
+  Downside (→ Bear $21.32): -47.9%   Upside (→ Bull $68.16): 372.7%   Ratio B -0.13x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $14.42 the market needs $19.07 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 1.70: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      -0.13x     -45%    +0.48  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.16x     -45%    +0.48  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)    -0.02x     -45%    +0.70  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                         -0.14x     -45%    +0.70  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                         -0.12x     -45%    +0.59  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)            -0.13x     -45%    +0.78  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                -0.13x     -50%    +0.48  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                   -0.13x     -45%    +0.48  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY08 print (July) — revenue against the FY08 revenue growth guide (Q2 FY08 release): +13-14% YoY
+  (2) Comparable store sales — n/r in Q2 FY08: traffic and ticket in stores open 13 months or longer
+  (3) A numeric FY08 EPS guide — none in force
+  (4) Net new stores — 16,226 open, +18.2% YoY in Q2 FY08 (FY07: +20.7%)
+  (5) Capital structure at 17x — repurchases $1.00B in FY07 (the cash flow statement's repurchase of common stock); no dividend ever paid
+  ◉ BUY  |  EPP floor $26.10  |  ADD below ~$39.81  |  TRIM above $68.16
+════════════════════════════════════════════════════════════════════════
+
