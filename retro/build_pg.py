@@ -26,9 +26,12 @@ The method r2 inputs map as follows (retro/README.md, "PG"; decided before any P
   - the fiscal-year operating margin change in basis points is method r2's guided step ('flat' and 'consistent' are 0), measured from the
     last full year's operating margin; a one-sided bound or words keep the last numeric step;
   - dividend: the latest quarterly rate, from the first filing that states it.
-The kind is DURABLE (no 10-K of FY2007-FY2009 calls the business cyclical; label only). OFFSHORE is the only theme in the registry live on
-these dates, scoped to IT services: out of P&G's scope, so the watch list is empty; the builder refuses events, a change of name and any
-other live theme until an encoding is decided.
+The kind is DURABLE (no 10-K of FY2007-FY2013 calls the business cyclical; label only). OFFSHORE (scoped to IT services) and, from
+2012-10-30, CLOUD (on-premise hardware and data centers) are the themes in the registry live on these dates: out of P&G's scope, so the
+watch list is empty; the builder refuses events, a change of name and any other live theme until an encoding is decided.
+From 2010 (retro/README.md, "PG 2010-2013"): core EPS from each 10-K's three-year table on the vintage's basis (the pharmaceuticals business
+out from the 8-K of 2010-01-29, the Snacks business out from the FY2012 10-K), the earlier years carried; the FY2014 core EPS growth
+range converted on FY13's $4.05; Q1 FY12's statements from its 10-Q (the release prints none).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. Every earnings 8-K of 2008-2009 was accepted before the open, except Q2 FY08's (2008-01-31 19:44 ET, after the
@@ -67,15 +70,19 @@ ENGINE_THRESHOLDS = {"org": (3, 5, 8, 8), "vol": (3, 5, 7, 10), "sales": (-10, -
 RULE_T_KEYS = {"org": (1, False), "vol": (1, False), "sales": (1, False), "gross_margin": (10, False), "op_margin": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "period", "release_time", "raw", "rows", "sales_b", "sales_pct",
               "org_pct", "vol_pct", "gm", "gm_bp", "opm", "opm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "next_print",
-              "sales_note", "org_note", "margin_note", "eps_note", "fy_actual"}
+              "sales_note", "org_note", "margin_note", "eps_note", "fy_actual", "figures_source"}
 RAW_KEYS = {"sales_m", "sales_prior_m", "gm_m", "gm_prior_m", "oi_m", "oi_prior_m", "eps_q", "eps_q_prior", "dil_sh_m", "org_pct",
             "vol_pct", "sales_pct_stated"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "margin", "margin_note", "pretax_margin",
                   "pretax_note", "gross_margin", "tax_rate", "tax_note", "sales_growth", "note"}
 FY_ACTUAL_OPT = {"core_rows"}
 GUIDE_BASE = {"kind", "fy", "published", "source", "doc", "quote"}
-GUIDE_KINDS = {"eps": {"eps_guide", "basis", "note", "gaap_guide", "gaap_quote"}, "fy_org": {"org_pct"}, "fy_sales": {"sales_pct"},
-               "margin": {"step_bp", "note"}, "margin_words": {"why"}, "q_org": {"quarter", "org_pct"}, "q_words": {"quarter", "why"}}
+GUIDE_KINDS = {"eps": {"eps_guide", "basis", "note", "gaap_guide", "gaap_quote", "eps_growth", "growth_base", "gaap_growth", "gaap_base",
+                       "growth_note"},
+               "fy_org": {"org_pct"}, "fy_sales": {"sales_pct"}, "margin": {"step_bp", "note"}, "margin_words": {"why"},
+               "q_org": {"quarter", "org_pct"}, "q_words": {"quarter", "why"}, "eps_words": {"why"}}
+# the registry themes live by 2013-12-31 and P&G's reading of each (retro/README.md, "PG", "PG 2010-2013"): none covers its business
+THEMES_READ = ["OFFSHORE", "CLOUD"]
 # Yahoo's factors: the 2:1 splits of 1992-06-15, 1997-09-22 and 2004-06-21 (the 'splits' records); any later factor refuses the dates from it
 YAHOO_FACTORS = {"1992-06-15": 2.0, "1997-09-22": 2.0, "2004-06-21": 2.0}
 
@@ -208,6 +215,11 @@ def build(as_of, facts, raw, spx, engine, out):
         assert g.get("kind") in GUIDE_KINDS and GUIDE_BASE <= set(g) <= GUIDE_BASE | GUIDE_KINDS[g["kind"]], \
             (g.get("doc"), "a guide field with no encoding yet; decide one first")
         assert src_pub(g["source"]) <= g["published"], (g["doc"], "a guide before its source")
+        if "eps_growth" in g:      # a growth range on the last full year's EPS, converted (the UPS 'eps_growth' rule)
+            lo, hi = g["eps_growth"]
+            assert g["eps_guide"] == [round(g["growth_base"] * (1 + lo / 100), 4), round(g["growth_base"] * (1 + hi / 100), 4)], g["doc"]
+            glo, ghi = g["gaap_growth"]
+            assert g["gaap_guide"] == [round(g["gaap_base"] * (1 + glo / 100), 4), round(g["gaap_base"] * (1 + ghi / 100), 4)], g["doc"]
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -284,9 +296,14 @@ def build(as_of, facts, raw, spx, engine, out):
         eg = egs[-1]
         lo, hi = eg["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
-        basis = {"GAAP": "diluted EPS", "adjusted": "adjusted EPS", "core": "core EPS", "continuing": "EPS from continuing operations"}[eg["basis"]]
+        basis = {"GAAP": "diluted EPS", "adjusted": "adjusted EPS", "core": "core EPS", "continuing": "EPS from continuing operations",
+                 "ex_gain": "diluted EPS excluding the Snacks gain"}[eg["basis"]]
         how = f"the {eg['doc']}'s {basis} ${money(lo)}-{money(hi)}, midpoint"
-        if "gaap_guide" in eg:
+        if "eps_growth" in eg:
+            how = (f"the {eg['doc']}'s {basis} growth of {eg['eps_growth'][0]}-{eg['eps_growth'][1]}% on {eg['growth_note'].split(' and ')[0]}"
+                   f" = ${lo:.4f}-{hi:.4f}, midpoint (converted, the UPS 'eps_growth' rule; reported EPS growth {eg['gaap_growth'][0]}-"
+                   f"{eg['gaap_growth'][1]}% on ${eg['gaap_base']:.2f})")
+        elif "gaap_guide" in eg:
             how += (f" (the figure excluding the announced one-offs, the ACN rule; diluted ${money(eg['gaap_guide'][0])}-"
                     f"{money(eg['gaap_guide'][1])})")
         elif eg["basis"] == "GAAP" and "note" in eg:
@@ -299,6 +316,10 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = f"{fy_e}: no EPS range for the year in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} stands (the rollover rule)"
     eps_txt = (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" + (f" (diluted: '{eg['gaap_quote']}')" if "gaap_quote" in eg else "")
                + (f" ('{eg['note']}')" if "note" in eg else "")) if eg else f"no EPS range for the year (FY{last_fy % 100:02d}'s ${money(eps_now)} stands)"
+    ews = [g for g in gl if g["kind"] == "eps_words" and g["fy"] == cur_fy]
+    if ews and (not eg or ews[-1]["published"] > eg["published"]):
+        eps_txt += f"; shown only: '{ews[-1]['quote']}' ({ews[-1]['doc']}, {ews[-1]['why']})"
+        guide_ids.append(ews[-1]["source"])
 
     # ── forward revenue growth: the next quarter's organic sales range, else the fiscal year's, else the latest quarter's ──
     qg = [g for g in gl if g["kind"] == "q_org" and g["quarter"] == next_q]
@@ -404,9 +425,10 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text, from facts only: OFFSHORE is the one theme live on these dates, scoped to IT services ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for PG first", live)
+    assert [k for _, k, _ in live] == THEMES_READ[:len(live)], (as_of, "a live theme needs its scope reading for PG first", live)
     why = (h["why"] + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
-           + ": not P&G's business (a consumer products company), so the watch list is empty")
+           + ": not P&G's business (a consumer products company), so the watch list is empty"
+           + (f"; {h['theme_note']}" if "theme_note" in h and len(live) > 1 else ""))
     watch, factors = [], []
     sig_name, trigger = "Disruption: none live in scope", "A registry theme comes to cover consumer products"
     theme_summary = "no disruption theme in the registry is live for a consumer products company on this date"
