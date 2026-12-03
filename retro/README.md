@@ -49068,7 +49068,8 @@ publication, 1 inert (the Q4 2012 release's full-year EPS: the FY2012 10-K wins 
 split helper, equal the FY2011 10-K's later post-split counts by construction; 2012-11-30: the close $52.05 equals Q1 2013's 52.05% gross
 margin, a coincidence); `forward_refs.py` 3 (the split 8-K's own record and distribution dates, 2012-02-06 and 2012-02-15, and Yahoo's
 split date 2012-02-16, in the split fact, which reaches no model before 2012-02-16); `selftext.py` 0 misses (with `--allow MN`); firewall
-FIREWALL_RESULT.
+0 changes and 0 planted texts at 36 cutoffs (2010-01-08 to 2014-01-01: each print, vintage, name, listing, split, repurchase, no-guide
+fact and CLOUD's live date).
 
 **How far each call moves the classes** (`sens_mnst_1013.py`, in memory, classified offline; no outcome read):
 
