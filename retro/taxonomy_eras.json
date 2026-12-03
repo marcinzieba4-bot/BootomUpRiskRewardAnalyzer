@@ -3996,6 +3996,60 @@
     "first_seen": "2024-03-28",
     "approx": true,
     "note": "an Intel processor code name (INTC 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-24-000055; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "IQOS",
+    "first_seen": "2014-10-16",
+    "approx": true,
+    "note": "a PMI heated tobacco product (PM 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1413329 (from 2001): the filing 0001413329-14-000044; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "HeatSticks",
+    "first_seen": "2014-07-31",
+    "approx": true,
+    "note": "a PMI heated tobacco consumable (first page also holds 'Marlboro HeatSticks') (PM 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1413329 (from 2001): the filing 0001413329-14-000039; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "HEETS",
+    "first_seen": "2016-10-18",
+    "approx": true,
+    "note": "a PMI heated tobacco consumable (PM 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1413329 (from 2001): the filing 0001413329-16-000102; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "TEREA",
+    "first_seen": "2021-10-19",
+    "approx": true,
+    "note": "a PMI heated tobacco consumable (PM 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1413329 (from 2001): the filing 0001413329-21-000086; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "ZYN",
+    "first_seen": "2022-05-11",
+    "approx": true,
+    "note": "a nicotine pouch brand PMI acquired with Swedish Match (PM 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1413329 (from 2001): the filing 0001413329-22-000047; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Vectura",
+    "first_seen": "2021-07-09",
+    "approx": true,
+    "note": "an inhaled therapeutics company PMI acquired (PM 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1413329 (from 2001): the filing 0001413329-21-000053; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Fertin",
+    "first_seen": "2021-07-07",
+    "approx": true,
+    "note": "a pharmaceutical company PMI acquired (PM 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1413329 (from 2001): the filing 0001413329-21-000051; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "VEEV",
+    "first_seen": "2020-04-21",
+    "approx": true,
+    "note": "a PMI e-vapor product (PM 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1413329 (from 2001): the filing 0001413329-20-000029; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "smoke-free future",
+    "first_seen": "2017-10-19",
+    "approx": true,
+    "note": "a PMI strategy phrase (PM 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1413329 (from 2001): the filing 0001413329-17-000050; not read beyond the search result; no model of any ticker dated before it contains it"
    }
   ]
  }
