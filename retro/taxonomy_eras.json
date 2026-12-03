@@ -3996,6 +3996,11 @@
     "first_seen": "2024-03-28",
     "approx": true,
     "note": "an Intel processor code name (INTC 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-24-000055; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Decarbonize and Grow",
+    "first_seen": "2021-10-06",
+    "note": "Dow's carbon-reduction growth plan (DOW 2008-2021): first named in a Dow Inc. filing in the Investor Day presentation, 8-K of 2021-10-06 (0001193125-21-292570, accepted 06:33 ET, before the open); no model of any ticker dated before it contains it"
    }
   ]
  }
