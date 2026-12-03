@@ -1,0 +1,211 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "DOW",
+ "company": "Dow Inc.",
+ "as_of": "2021-10-01",
+ "price_date": "2021-10-01",
+ "price": 58.58,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); materials science signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY20 history (DW13): no 10-K or recast 8-K of the range uses the word 'cyclical', so the kind is DURABLE (label only; the LLY and AMD rule); the FY2020 10-K names the industry's cycle, not the business's: 'The Company enters 2021 with sequential momentum and is well-positioned for continued profitable growth in the ongoing economic recovery and improving industry cycle.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a materials science and chemicals producer; Dow holds no reserves and no refinery, its feedstocks are bought: 'The Company's primary source of these raw materials are natural gas liquids (\"NGLs\"), which are derived from shale gas and crude oil production and naphtha, which is produced during the processing and refining of crude oil.', and its climate words are a regulatory and physical risk: 'Climate change matters for the Company are likely to be driven by several categories of risks related to the transition to a lower-carbon economy (“Transition Risks”) and risks related to the physical impacts of climate change (“Physical Risks”).' (text only); e-commerce is Dow's own sales channel: 'further enhancing the e-commerce buying and fulfillment experience for Dow's customers' (text only); no 10-K of the range names electric vehicles or cryptocurrency",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY20 history (DW13): no 10-K or recast 8-K of the range uses the word 'cyclical', so the kind is DURABLE (label only; the LLY and AMD rule); the FY2020 10-K names the industry's cycle, not the business's: 'The Company enters 2021 with sequential momentum and is well-positioned for continued profitable growth in the ongoing economic recovery and improving industry cycle.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': none names a materials science and chemicals producer; Dow holds no reserves and no refinery, its feedstocks are bought: 'The Company's primary source of these raw materials are natural gas liquids (\"NGLs\"), which are derived from shale gas and crude oil production and naphtha, which is produced during the processing and refining of crude oil.', and its climate words are a regulatory and physical risk: 'Climate change matters for the Company are likely to be driven by several categories of risks related to the transition to a lower-carbon economy (“Transition Risks”) and risks related to the physical impacts of climate change (“Physical Risks”).' (text only); e-commerce is Dow's own sales channel: 'further enhancing the e-commerce buying and fulfillment experience for Dow's customers' (text only); no 10-K of the range names electric vehicles or cryptocurrency. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.21x; +62% to EPP floor; model-vs-market gap +2.40; conservative 2yr +152%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.21,
+  "ratio_b_fmt": "0.21x",
+  "epp": 36.08,
+  "epp_gap_pct": 62.4,
+  "epp_adj": -0.1,
+  "proxy_composite": 3.7,
+  "sca": 0.163,
+  "adj_composite": 3.763,
+  "market_composite": 1.36,
+  "adj_gap": 2.4,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 152.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.64,
+    "pe": 21.6,
+    "price": 35,
+    "desc": "Flat EPS (no EPS change in FY18-FY20 ex-FY19 to measure: the 0% cap); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.55,
+    "pe": 32.3,
+    "price": 147,
+    "desc": "EPS +66.5%/yr (Q2 net sales + margin + buyback); P/E at its 1.7-yr ex-FY19 median"
+   },
+   "BULL": {
+    "eps": 4.55,
+    "pe": 37.8,
+    "price": 172,
+    "desc": "EPS +66.5%/yr (FY18-FY20 ex-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.55,
+    "pe": 39.2,
+    "price": 178,
+    "desc": "EPS +66.5%/yr (best 2-yr run FY18-FY20 ex-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 62.4,
+   "adj_gap": 2.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 152.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": 62.4,
+   "adj_gap": 2.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 152.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.31,
+   "epp_gap_pct": 62.4,
+   "adj_gap": 2.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 152.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 62.4,
+   "adj_gap": 2.42,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 152.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.23,
+   "epp_gap_pct": 62.4,
+   "adj_gap": 2.37,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 152.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 62.4,
+   "adj_gap": 2.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 152.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 42.9,
+   "adj_gap": 2.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 152.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.21,
+   "epp_gap_pct": 62.4,
+   "adj_gap": 2.47,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 152.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "DOW (retrospective, 2021-10-01) ◉ BUY — Ratio B 0.21x (40.3% downside to Bear $35 / +193.6% upside to Bull $172) | Adj composite 3.76 vs market 1.36: gap +2.40 [UNDERVALUED] | +62% above the EPP floor $36 (22x FY21E $1.64) | Conservative 2-yr case: +152.4% total (+76.2%/yr) | At 35.7x FY21E the 15% hurdle price $77 sits at or below the BASE case; net sales +66.2% and local price +53.0% in Q2 2021, forward revenues +66.2% (no FY21 revenue guide in numbers, Q2 2021 net sales as reported); no theme in the registry is live for a chemicals producer on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "DW13",
+   "published": "2021-02-05",
+   "filed": "2021-02-05 08:26 ET (before the open)",
+   "accession": "0001751788-21-000010",
+   "title": "Dow Inc. and The Dow Chemical Company Form 10-K for the year ended December 31, 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178821000010/dow-20201231",
+   "supports": "Item 6's Dow Inc. selected financial data 2016-2020, the statements of income 2018-2020, the segment net sales, the risk factors"
+  },
+  {
+   "id": "DW12",
+   "published": "2021-01-28",
+   "filed": "2021-01-28 07:09 ET (before the open)",
+   "accession": "0001751788-21-000007",
+   "title": "Dow fourth quarter 2020 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178821000007/exhibit991enrschedules4q20",
+   "supports": "Q4 2020 net sales, cost of sales, R&D, SG&A, income before income taxes, EPS and shares (Consolidated Statements of Income, the year-ago quarter as reported), the net sales variance, cash and cash equivalents"
+  },
+  {
+   "id": "DW14",
+   "published": "2021-04-22",
+   "filed": "2021-04-22 07:10 ET (before the open)",
+   "accession": "0001751788-21-000102",
+   "title": "Dow first quarter 2021 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178821000102/exhibit991enrschedules1q21",
+   "supports": "Q1 2021 net sales, cost of sales, R&D, SG&A, income before income taxes, EPS and shares (Consolidated Statements of Income, the year-ago quarter as reported), the net sales variance, cash and cash equivalents"
+  },
+  {
+   "id": "DW15",
+   "published": "2021-07-22",
+   "filed": "2021-07-22 07:03 ET (before the open)",
+   "accession": "0001751788-21-000120",
+   "title": "Dow second quarter 2021 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178821000120/exhibit991enrschedules2q21",
+   "supports": "Q2 2021 net sales, cost of sales, R&D, SG&A, income before income taxes, EPS and shares (Consolidated Statements of Income, the year-ago quarter as reported), the net sales variance, cash and cash equivalents"
+  },
+  {
+   "id": "DW2",
+   "published": "2019-05-02",
+   "filed": "2019-05-02 06:35 ET (before the open)",
+   "accession": "0001751788-19-000006",
+   "title": "Dow first quarter 2019 results for the Materials Science Division of DowDuPont (8-K, Item 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1751788/000175178819000006/exhibit991enrschedules1q19",
+   "supports": "the first quarterly dividend of $0.70 a share; DowDuPont's division measures only (no GAAP statement of Dow Inc.: not a print)"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-10-01",
+   "title": "Yahoo Finance daily prices, Dow Inc. common stock (NYSE: DOW) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/DOW/history",
+   "supports": "close $58.58 as traded on AS_OF, 52-week range, realized vol, beta, the 1.7-yr ex-FY19 P/E distribution from the listing (2020-01-02)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-03"
+}
