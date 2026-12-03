@@ -48957,6 +48957,142 @@ Judgement calls that could carry hindsight, all made before any MNST outcome was
 - **The rule-T pairs** taken from the latest 10-K reporting both years of each signal's figures, each on its own filing's basis (the EITF
   and stock option seams in, as published).
 
+### MNST 2010-2013
+
+The owner asked for 2010-2013 ("same rules as before"). The code is branch `claude/admiring-rubin-al3jjp` at 9f9b84a8 (the coordinating
+session's merge of MNST 2008-2009 with the earlier tickers); built in a new session without opening the 2008-2009 outcomes or findings
+(`staging/retrospective/MNST/FINDINGS.md`, `SERIES.md`, the `outcome.json` files), and no MNST or Hansen profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read. A full-data batch: on 2026-12-03
+`www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot"). The sheet is
+extended by `retro/generators/mnst/gen_mnst_1013.py`, which appends to the 2008-2009 sheet and asserts every earlier fact unchanged; the
+regenerated sheet is byte-identical to the committed one.
+
+```bash
+python3 retro/tools/edgar.py index 865752 DIR
+python3 retro/tools/edgar.py fetch 865752 DIR --from 2006-01-01 --to 2013-12-31 --forms 8-K 10-K 10-Q 10-K/A 8-K/A 10-Q/A
+python3 retro/tools/edgar.py fetch 865752 DIR --from 1997-01-01 --to 2006-01-01 --forms 10-K 10-K405 10-K/A
+python3 -I retro/generators/mnst/gen_mnst.py --filings DIR --out DIR/base0809.json        # the 2008-2009 sheet, the base
+python3 -I retro/generators/mnst/gen_mnst_1013.py --filings DIR --base DIR/base0809.json  # appends 2010-2013 (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_mnst_1013.json                          # 390/390
+python3 retro/build_mnst.py --weekly 2008-01-01 2008-12-31; python3 retro/build_mnst.py --weekly 2009-01-05 2009-12-31   # regression
+python3 retro/build_mnst.py --weekly 2010-01-04 2013-12-31                                 # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/MNST/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/mnst/controls_mnst.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/mnst/sens_mnst_1013.py SCRATCH
+python3 retro/tools/firewall.py 2014-01-01 MNST    # and the cutoffs below
+```
+
+Read, by the session's model directly with no delegated transcription: the FY2009-FY2012 10-Ks (Item 6, the statements of income, cash
+flows and balance sheets, the segment note, the openings of Item 1, the Competition section, the risk factor on energy drinks, Item 5);
+the sixteen earnings releases of Q4 2009 to Q3 2013 (statements of income, balance sheets, the sentences on identified items); and every
+other 8-K of January 2010 to December 2013 by its item text: the name and symbol (2012-01-06), the split (2012-01-11), five repurchase
+authorizations (2010-03-12, 2011-10-12, 2012-08-13, 2012-11-13, 2013-04-08), three investor meeting slide decks (Item 7.01: 2010-12-20,
+2011-12-15, 2012-12-11), the annual meeting webcast notices (2012-06-07, 2013-06-03), the annual meeting votes (2010-06-15, 2011-05-24,
+2012-06-12, 2013-06-05), the 2011 incentive plan 8-K (2011-05-06), the bylaws (2013-08-02) and the officer 8-Ks (2010-04-06, 2013-10-31,
+2013-11-13). **Not read:** the 10-Qs (each release prints the quarter's statements and share count), the proxy statements, the conference
+calls and webcasts (not filed), and the Q4 2013 release and FY2013 10-K (2014, after the range). Sources `MN36`-`MN66`. Decided on
+2026-12-03, before any 2010-2013 model was built or any outcome computed:
+
+- **The name and the symbol.** "On January 5, 2012, Hansen Natural Corporation (the “Company”) filed a Certificate of Amendment to its
+  Certificate of Incorporation to change its name to “Monster Beverage Corporation.”" and "Effective January 9, 2012, the Company’s
+  common stock, which previously traded under the ticker symbol “HANS” on The Nasdaq Global Select Market, will begin trading under the
+  new ticker symbol “MNST”." (the 8-K of 2012-01-06, accepted during the session). The name is a `company_names` record from that 8-K's
+  date (2012-01-06) and the symbol a `listings` record from its stated effective date, once published (2012-01-09; the SPGI, NEE and META
+  encoding, new in `build_mnst.py`): Hansen Natural Corporation and HANS to 2011-12-30, Monster Beverage Corporation and HANS on
+  2012-01-06, Monster Beverage Corporation and MNST from 2012-01-13; the FY2011 10-K (2012-03-01) carries both. "Monster Beverage" was
+  already on the anachronism list from 2012-01-05 (the 2008-2009 batch), so no model before it holds the name.
+- **The 2012 split.** "On January 11, 2012, Monster Beverage Corporation announced that its Board of Directors approved a 2-for-1 stock
+  split of its common stock to be effected in the form of a 100% stock dividend." (8-K of 2012-01-11, after the close: 2012-01-12). The
+  third `splits` record, effective on Yahoo's split date, 2012-02-16 (the distribution was on 2012-02-15). Prices as traded (Yahoo's
+  close x24 to 2012-02-15, x12 from 2012-02-16), and the builder still refuses a date on or after an unencoded factor (2016-11-10 next).
+  Per-share facts published before 2012-02-16 are divided by 2 and share counts multiplied by 2 from that date; new in `build_mnst.py`,
+  on_basis applies this to the quarterly prints too (each print's EPS, year-ago EPS, diluted shares and full-year actuals on its own
+  release's basis, the note saying so), as the Q3 2011 print is still the latest on 2012-02-17 and the carried history years stand on every
+  later date. The FY2011 10-K reprints 2007-2011 on the new basis (FY2010's $2.28 is $1.14; asserted), as published.
+- **Release timing.** Every release of the range came after the close (8-Ks accepted 16:21-16:57 ET; each "will host an investor
+  conference call today ... at 2:00 p.m. Pacific Time (5:00 p.m. Eastern Time)."), so each print is dated the next trading day; eleven of the
+  sixteen fall on a Friday and meet that Friday's close (the AVGO, CRM and NFLX rule), and the five on a Thursday (Q1 2012 to Q1 2013)
+  count from that week's Friday. The 10-Ks: FY2009 accepted 2010-03-01 16:57 ET (dated 2010-03-02), FY2010 2011-03-01 15:05 ET (during the session,
+  dated that day), FY2011 2012-02-29 16:12 ET (2012-03-01), FY2012 2013-03-01 14:49 ET (that day). A Q4 print's year extends the history
+  until its 10-K: FY2009 on 2010-02-26, FY2010 on 2011-02-25, FY2011 on 2012-02-24 (one date each); the Q4 2012 release (dated
+  2013-02-28) and the FY2012 10-K (2013-03-01) reach the same weekly date, where the vintage wins, so FY2012's release figure reaches no
+  model (its control is inert, as it should be).
+- **History: GAAP diluted EPS, each year from the latest filing that reports it,** the ten fiscal years to the latest one: each 10-K's
+  Item 6 gives five years, its statements of income three years of diluted shares, and the earlier years are carried from the latest
+  earlier vintage with their own sources (`carried_from`), so each keeps its own filing's share basis for the split helper. As published:
+  2009 $2.21, 2010 $2.28, then on the post-split basis 2011 $1.53 and 2012 $1.86 (FY2009 $1.10 and FY2010 $1.14 in the FY2011 and FY2012
+  10-Ks). No year is restated otherwise (the generator compares each Item 6 year with the earlier filing on the same basis; none differs
+  by more than rounding).
+  - **No year is distorted.** Each 10-K's Item 6 footnotes list the year's distributor termination costs and the deferred revenue
+    recognized from the new distributors' contributions (2009 $1.9M and $8.2M; 2010 $0.3M and $10.0M; 2011 $1.1M and $13.0M; 2012 $1.5M
+    and $13.2M): net benefits of 1.9%-2.9% of a year's pre-tax income without them (the AAPL FY2002 test and its mirror; asserted,
+    `one_off_test`). The 2013 releases list foreign currency transaction losses, termination obligations and legal costs on regulatory
+    matters and litigation, but give no figure excluding them, so the 2013 quarters are as reported (the 2008-2009 reading of Q1-Q3 2008).
+- **No guide in any filing.** No release or 8-K of 2010-2013 gives a revenue, EPS or margin outlook in numbers: the investor meeting slides
+  (2010-12-20, 2011-12-15, 2012-12-11) give results to date and Nielsen data, and the 8-K of 2013-06-03 announces that an unfiled webcast
+  "will include preliminary consolidated gross sales for April and May 2013" (months, not a quarter's guide: no field, the MMM monthly
+  sales rule); each is quoted in the guide line from its date (`no_guide`). So current-FY EPS is the last full year's (the rollover rule)
+  and BASE is the latest quarter's net sales growth plus the net buyback (the UNP rule); the quarters' net sales growth runs from -2.5%
+  (Q1 2010, against Q4 2009's advance purchases) to +49.7% (Q1 2011, against that weak quarter). No margin guide, no guided step.
+- **The identified items.** The Q4 2009 release states the year-ago quarter's figures excluding the termination obligations ("Excluding
+  the termination obligations, operating profit for the 2008 fourth quarter would have been $79.0 million." and operating expenses $59.5
+  million) and none for its own quarter, whose obligations are $0.02 million: the quarter as reported against the year-ago quarter on the
+  company's own definition (the Q4 2008 print's own figures from its release's table, asserted against both stated figures; the ACN rule
+  as the 2008-2009 batch applied it). The call moves no class (below). The release's estimate of the advance purchases ("approximately 4
+  percent to 6 percent" of the quarter's gross sales) is shown in the print's note only. No other release of the range states a figure
+  excluding its items.
+- **Signals and rule T** unchanged (frozen: rule T over 1997-2006, the FY2006 10-K's decade), each quarter against the year-ago quarter as
+  its own release prints it; case sales display only.
+- **DURABLE, no live theme.** No 10-K of FY2009-FY2012 contains "cyclical" (asserted). CLOUD goes live on 2012-10-30, scoped to public
+  cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing; no 10-K of the range contains the word
+  cloud (asserted, `cloud_note`), and Monster sells beverages and holds no such business: out of scope, text only. From 2012-10-30 the
+  "why" quotes every live theme's scope (the CB, UNH, CRM and NFLX wording); the builder refuses any other live theme until its reading is
+  decided. The 10-Ks' competition words stay in the "why" (the PEP obesity rule).
+- **Repurchases** display only (the five authorizations above, each quoted from its 8-K's date), the shares they retire reaching BASE
+  through the diluted counts. No dividend ("We have not paid cash dividends to our stockholders since our inception", each 10-K).
+- **No anachronism added:** the models of 2010-2013 quote no later product or company name ("Monster Rehab" stays dated 2011-02-24,
+  "Monster Energy Company" 2012-02-29; neither appears in a model). The 8-K12B of 2015-06-18 and the 2016, 2023 and 2026 splits are left
+  for the later ranges (`later_ranges`).
+
+**Result (point in time, 209 dates):** RICH 137, FAIR 65, CHEAP 7; legacy tiers BUY 123, WATCHLIST 49, ACCUMULATE 35, AVOID 2. RICH on
+the 7 dates of 2010-01-08 to 2010-02-19 (35-37x FY08's $1.11, the last full year before the Q4 2009 print, against a ten-year median of
+15x); from that print FY09's $2.21 put the price at 17-24x, FAIR on 35 dates of 2010 and RICH on the others as BASE swung (Q1 2010's
+-2.5%, then +21.8% and +23.9%); RICH on FY10's $2.28 from the Q4 2010 print (24-29x), FAIR from the Q1 2011 print's +49.7% to 2011-06-24,
+then RICH on nearly every date from 2011-08-05 to 2012-10-12 (33-51x against a median rising from
+17x to 20x); CHEAP on 2012-10-26 and 2012-11-02 (29-30x FY11's $1.53 with Q2 2012's +28.2%) and RICH again on Q3 2012's
++14.2%; CHEAP on 2013-03-08 to 2013-04-05 (25-27x FY12's $1.86 with Q4 2012's +15.0%), FAIR to 2013-05-03, RICH from the Q1 2013 print's
++6.5% with FAIR on 2013-09-27 to 2013-10-11 and on the Q3 2013 print's +8.9% (2013-11-08 to 2013-11-29), RICH to 2013-12-31 (36x).
+Validation: `retro_tool run` passes on all 209 dates; verbatim 390/390; controls 38, 37 changing dates only from their
+publication, 1 inert (the Q4 2012 release's full-year EPS: the FY2012 10-K wins on the one weekly date it reaches), 0 earlier;
+`leak_scan.py` 5 hits, read (2012-02-17 and 2012-02-24: SHARES_HIST's 2009-2010 diluted shares, the FY2010 10-K's counts doubled by the
+split helper, equal the FY2011 10-K's later post-split counts by construction; 2012-11-30: the close $52.05 equals Q1 2013's 52.05% gross
+margin, a coincidence); `forward_refs.py` 3 (the split 8-K's own record and distribution dates, 2012-02-06 and 2012-02-15, and Yahoo's
+split date 2012-02-16, in the split fact, which reaches no model before 2012-02-16); `selftext.py` 0 misses (with `--allow MN`); firewall
+FIREWALL_RESULT.
+
+**How far each call moves the classes** (`sens_mnst_1013.py`, in memory, classified offline; no outcome read):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| a five-year P/E window | 124 (FAIR to CHEAP 54, RICH to FAIR 36, RICH to CHEAP 33, FAIR to RICH 1) | 65 |
+| every data signal at its XBULL value | 78 (RICH to FAIR 77, FAIR to CHEAP 1) | 0 |
+| every data signal at its BEAR value | 72 (FAIR to RICH 65, CHEAP to RICH 7) | 0 |
+| FY2008 at a derived $1.86 without the termination obligations (the 2008-2009 call, in the 2010-2013 windows) | 28 (FAIR to RICH 21, CHEAP to FAIR 7) | 44 |
+| Q4 2009's year-ago quarter at GAAP (the termination obligations in) | 0 | 0 |
+
+Judgement calls that could carry hindsight, all made before any 2010-2013 outcome was computed:
+- **The ten-year window** (the frozen r2 rule) still holds 2002-2005, when Hansen traded at single-digit and low-teens multiples of its
+  small earnings: a five-year window moves 124 classes, the batch's largest call, though it is the rule, not a reading.
+- **No guide** read in the investor meeting slides and the 2013 webcast notice (none states an outlook in numbers): BASE is the latest
+  quarter every week, so its swing (Q1 2010's -2.5% against the advance purchases of Q4 2009, Q1 2011's +49.7% against that weak quarter)
+  carries straight into the class.
+- **FY2008 kept at GAAP $1.11** (the 2008-2009 call), which stays in every 2010-2013 window: a derived $1.86 moves 28 classes.
+- **The signal set** (chosen in 2008-2009), at BEAR or XBULL 72-78 classes.
+- **The 2013 quarters as reported** with their listed foreign currency losses, termination obligations and legal costs (no figure
+  excluding them is published), and Q4 2009 against the year-ago quarter excluding the termination obligations (no class either way).
+- **The CLOUD reading** (out of scope on the 10-Ks' silence) and the name and symbol dates (from the 8-K's publication and stated
+  effective date): text only.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
