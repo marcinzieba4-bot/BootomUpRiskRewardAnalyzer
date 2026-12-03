@@ -48457,6 +48457,14 @@ Controls and checks (before any outcome):
   (936 tokens).
 - **Years after the as-of date:** none other than FY labels; `retro_tool run` passes on all 209, each with a false calendar-year warning
   (the FY2008 diluted share count, 2,076 or 2,078 million, read as a year; the 2008-2009 precedent).
+- **Firewall** (run after the build was committed, before any outcome; the PM block now also plants an 8-K guide revision, a repurchase
+  program's text and a theme reading): at the 22 cutoffs 2010-02-11, 2010-02-26, 2010-03-01, 2010-04-22, 2010-06-23, 2010-07-22,
+  2010-10-21, 2011-02-10, 2011-02-28, 2011-04-21, 2011-10-20, 2012-02-09, 2012-02-27, 2012-06-21, 2012-10-18, 2012-10-30, 2013-02-07,
+  2013-02-25, 2013-04-18, 2013-10-17, 2013-11-20 and 2014-01-01, 0 refusals changed and 0 model files changed, no planted text (97 to 301
+  models each). At the four Q4-release cutoffs (2010-02-11, 2011-02-10, 2012-02-09, 2013-02-07) the firewall exits 1 only because its gate
+  control is vacuous: the plant lands ten days later and the real 10-K vintage follows before any weekly date, so 0 of 0 dates can move;
+  the cutoffs the day after each 10-K (2010-03-01, 2011-02-28, 2012-02-27, 2013-02-25) exit 0 with 10 of 10 control dates moved.
+  Re-run at 2014-01-01 after the README commit: 314 weekly dates, 0 refusals changed, 301 models, 0 files changed, exit 0.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 132, CHEAP 68, FAIR 9.** 2010: CHEAP 35, RICH 16, FAIR 1; 2011: CHEAP 28, RICH 18, FAIR 6; 2012: RICH 45, CHEAP 5, FAIR 2;
