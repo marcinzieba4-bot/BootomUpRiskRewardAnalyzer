@@ -4,7 +4,8 @@ folder, and require that no model dated before the fact's publication changes an
 
     python3 retro/generators/pm/controls_pm.py [--from 2008-01-01] [--to 2013-12-31] [--facts-after DATE]
 
-One control per fact (PM 2010-2013 adds each 8-K guide revision, each repurchase program's text and each theme reading, the latter
+One control per fact (PM 2014-2017 adds each Q1-Q3 2017 print's cigarettes-and-heated-tobacco volume, a display figure, and each
+forecast's revenue words; PM 2010-2013 adds each 8-K guide revision, each repurchase program's text and each theme reading, the latter
 effective from the theme's live date): each print's cigarette volume (raw and its growth re-derived), each print's fiscal-year EPS guide (+0.10 on both
 ends; the first print's growth guide on its base), the Q2 2008 revision's volume, each restatement's EPS (+0.10), each Q4 print's
 full-year EPS (+0.10, its one-off test kept), each guide in words (its quote), each declared dividend (+$0.10 a year), each vintage's
@@ -39,7 +40,7 @@ def models(facts, dates, raw, spx, engine):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from", dest="start", default="2008-01-01")
-    ap.add_argument("--to", dest="end", default="2013-12-31")
+    ap.add_argument("--to", dest="end", default="2017-12-31")
     ap.add_argument("--facts-after", default="0000-00-00")
     a = ap.parse_args()
     facts = json.load(open(B.FACTS, encoding="utf-8"))
@@ -58,6 +59,12 @@ def main():
 
     for i, p in enumerate(facts["prints"]):
         ctl.append((f"{p['quarter']} cigarette volume", p["published"], lambda f, i=i: bump_vol(f["prints"][i])))
+        if "vol_cig_htu_m" in p["raw"]:
+            ctl.append((f"{p['quarter']} cigarettes and HTU", p["published"],
+                        lambda f, i=i: f["prints"][i]["raw"].update(vol_cig_htu_m=f["prints"][i]["raw"]["vol_cig_htu_m"] + 1000)))
+        if p["guide"].get("revenue_words"):
+            ctl.append((f"{p['quarter']} revenue words", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(revenue_words="CONTROL")))
         if p["guide"].get("eps_growth"):
             def gg(f, i=i):
                 g = f["prints"][i]["guide"]
@@ -99,8 +106,9 @@ def main():
     for k, b in enumerate(facts.get("buyback_programs", [])):
         ctl.append((f"repurchase program of {b['published']}", b["published"],
                     lambda f, k=k: f["buyback_programs"][k].update(text="CONTROL")))
-    for k, r in enumerate(facts.get("theme_reads", [])):
-        ctl.append((f"{r['theme']} reading of {r['published']}", max(r["published"], "2012-10-30"),
+    live = {k: t["live_from"] for k, t in B.retro_tool.load_taxonomy()["themes"].items()}
+    for k, r in enumerate(facts.get("theme_reads", [])):   # effective from the theme's live date (PM 2014-2017: each theme's own)
+        ctl.append((f"{r['theme']} reading of {r['published']}", max(r["published"], live[r["theme"]]),
                     lambda f, k=k: f["theme_reads"][k].update(reading="CONTROL")))
     ctl = [c for c in ctl if c[1] > a.facts_after]
     bad = 0
