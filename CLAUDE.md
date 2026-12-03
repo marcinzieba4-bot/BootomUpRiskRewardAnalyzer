@@ -2016,5 +2016,29 @@ touching either directory.
   (the fee, the margin step, GENAI) 0; a first-draft text leak (the Figma termination in the Q4 FY23 guide's note) was caught by
   `forward_refs.py` and fixed before any commit; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "ADBE 2022-2026").
+  PG (The Procter & Gamble Company, NYSE: PG, CIK 80424), the sixty-second ticker, sits in `staging/retrospective/PG` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the IBM machinery (`build_pg.py`,
+  `pg_engine.py.tmpl`, `retro/generators/pg/`) with P&G's fiscal year (it ends on June 30: a day from July 1 belongs to the next fiscal
+  year, the MSFT mapping); prices as traded (Yahoo's last factor is the 2004-06-21 two-for-one split, inside the window: every EPS figure
+  was published after it, and the FY1998-FY2001 diluted share counts of the pre-split 10-Ks are doubled by the builder; the Folgers
+  split-off of November 2008 was an exchange offer, no factor; the builder refuses any new factor); three vintages, each the ten fiscal
+  years of its 10-K's eleven-year summary (FY2007, FY2008, and FY2009 from continuing operations, the coffee business out of every year).
+  EPS is diluted EPS (from continuing operations once a business is discontinued) at the company's core EPS where a filing on the same
+  basis prints it (the ACN rule: core excludes FY2008's significant tax reserve adjustments and the Folgers results, gain and incremental
+  restructuring): FY2008 $3.64, then $3.41 from the Q4 FY09 release; FY2009 $3.67, then $3.47 without the pharmaceuticals business from
+  the 8-K of 2009-09-10 (`restatements`, the first filing that prints each); the years to FY2007 GAAP (the FY1999-FY2003 core figures
+  predate the stock option restatement: the UNP and PEP rule); no year meets the AAPL FY2002 test (FY2001's restructuring is 61% of its
+  net earnings), so BEAR is 2001's -21.4%/yr and XBULL the 2001-2003 run; each Q4 release's fiscal year extends the history until its
+  10-K (`fy_actual`); current-FY EPS the latest range's midpoint, the figure excluding announced one-offs where a filing gives both (FY2009
+  adjusted $3.80-3.87, then core $3.62-3.67; FY2010 core $3.44-3.59 and $3.47-3.59), else as published, one-offs in (the GAAP-only
+  FY2009 ranges of 2008-10-29 to 2009-04-30, $4.15-4.38, with the Folgers gain: the batch's largest call, no class either way); BASE
+  the next quarter's organic sales growth range (4-6% to Q2 FY09, 2-5%, -3% to 0%, 2-5%), the fiscal year's 2-3% where none (Q3 FY09), the
+  8-K of 2008-12-11's "below the four to six percent" words keeping 4-6%; the fiscal-year operating margin change the guided step (FY2008
+  +70-100bp to +20-50bp, "20 or more" a bound; FY2009 "flat"; none for FY2010); dividends $0.35, $0.40 (2008-04-09), $0.44 (2009-04-15)
+  from the 8-Ks; signals organic sales and organic volume growth (rule T over FY2004-FY2007, the years the 10-Ks state), net sales and the
+  gross and operating margins (FY1998-FY2007 from the FY2007 10-K's summary); DURABLE (no 10-K says cyclical), no live theme in scope
+  (OFFSHORE is IT services); Dry Max, ProGlide, Tide Pods and Unstopables join the anachronism list; CHEAP and BUY on all 105 dates, robustness 8 of 8, no tested call moving a class but a five-year window (13) and the signals at BEAR (3); any PG
+  profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input
+  (retro/README.md, "PG").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
