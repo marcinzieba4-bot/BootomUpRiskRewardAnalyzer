@@ -48497,6 +48497,153 @@ Judgement calls that could carry hindsight:
 batch starts with the Q4 2013 release (2014-02-06) and its audited-statements 8-K, then the FY2013 10-K (2014-02-21), appended by a
 `gen_pm_1417.py` that asserts this sheet unchanged.
 
+### PM 2014-2017: four more audited-statements 8-Ks and 10-Ks, Item 6 in the 10-K from FY2014, four numeric 8-K guide revisions, no repurchases from 2015, heated tobacco units beside the cigarette volume, the 2015 themes read on the filings
+
+On 2026-12-03 the coordinating session asked, for the owner, for PM's weekly dates from 2014-01-01 to 2017-12-31 on the same rules.
+**All 209 are built (2014-01-03 to 2017-12-29), none refused**; the 2008-2013 regression rebuild leaves `git status` clean.
+Built in a new session without opening the 2008-2013 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files);
+the live `pm_signal_model.py`, any PM profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json`
+were not read; no other ticker's facts entered (the other tickers of this batch, MNST, PG, SBUX, BMW and DOW, are separate, and
+Altria, named in PMI's filings for the 2013 e-cigarette and reduced-risk product framework, is never a source).
+
+```bash
+python3 retro/tools/edgar.py fetch 1413329 <dir> --from 2014-01-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K
+python3 -I retro/generators/pm/gen_pm_1417.py --filings <dir>                       # appends 2014-2017 (--check compares)
+python3 -I retro/generators/pm/gen_pm_1013.py --filings <dir> --check               # still byte for byte (its check now cuts the sheet at 2013)
+python3 -I retro/tools/verbatim.py <dir>/checklist_pm_1417.json                     # 538/538
+python3 retro/build_pm.py --weekly 2014-01-01 2017-12-31                            # 209 built
+python3 retro/build_pm.py --gate-md                                                 # GATE.md: 523 dates, 13 refused (all 2008)
+python3 retro/generators/pm/controls_pm.py --from 2013-10-01 --facts-after 2013-12-31   # 92 controls on 222 dates
+python3 retro/generators/pm/sens_pm_1417.py <scratch>
+```
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-03 (no contact address; the owner's email was not used). Read by the session's model directly, no delegated
+transcription: the sixteen earnings releases from Q4 2013 to Q3 2017 (each statement of earnings, the currency schedule, the shipment
+volume table, the EPS footnote's share counts, the Q4 releases' special items and segment table, the full-year forecast), the four
+8-Ks of audited statements filed (Item 8.01) the same day as each Q4 release, the FY2013-FY2016 10-Ks (FY2013's exhibit 13; from FY2014
+the 10-K's own Item 6, statements and EPS note; the business words, risk factor headings and the words the live themes name), and every
+other 8-K of 2014-2017 by its item text and exhibits. The 10-Qs were not read (the releases print every figure used). The fact sheet is
+appended by `gen_pm_1417.py`, which reads each figure from its labelled row, computes every rate, margin and test, asserts every identity
+and quotation, and asserts every 2008-2013 fact unchanged. Source ids `PM64`-`PM96`. Decided on 2026-12-03, before any 2014-2017
+outcome was computed:
+
+- **Release timing.** The Q4 2013 and Q4 2014 releases were filed during the session (13:01 ET, the calls at 1:00 p.m.); every other
+  release before the open (09:00-09:06 ET, the calls at 9:00 a.m.), so each print is dated its release day and the week's date is the
+  next trading day. The audited-statements 8-Ks came the same afternoon or late morning (14:27, 15:00, 11:28 and 11:58 ET), each a
+  vintage of its own the same day as its release (the PM17 pattern), so the Q4 extension never applies; the 10-Ks 2014-02-21 08:40,
+  2015-02-20 08:39, 2016-02-17 10:25 and 2017-02-14 08:22 ET.
+- **Vintages.** FY2013's 10-K still carries exhibit 13's five-year review; from FY2014 the 10-K holds Item 6 ("Selected Financial Data",
+  five years) and the statements itself, read the same way. Earlier years carried, the ten fiscal years to the latest one (the FY2016
+  vintages hold 2007-2016). No year is restated.
+- **EPS: GAAP diluted EPS (two-class method), each year from the latest filing that reports it:** FY13 $5.26, FY14 $4.76, FY15 $4.42,
+  FY16 $4.48. Every year passes the AAPL FY2002 test and its mirror on the special items each Q4 release lists (per share, converted at the
+  year's diluted shares, `items_basis`): 2013 asset impairment and exit costs $195M and tax items $32M against $8,576M; 2014 $407M of
+  asset impairment and exit costs (the Australia and Netherlands factory closures) against $7,493M; 2015 $47M of charges and $47M of tax
+  benefits against $6,873M; 2016 none. The company's adjusted EPS removes these items ($5.40 for 2013, $5.02 for 2014; 2015 and 2016 equal
+  GAAP), which PMI books in most years, so GAAP stands (sensitivity below).
+- **Current-FY EPS: the latest fiscal-year reported diluted EPS range's midpoint**, as published "at prevailing exchange rates" with what
+  the release says it includes (2014's Australia and Netherlands restructuring charges, 2017's $0.04 favorable discrete tax item; no range
+  without them is given): FY2014 $5.02-5.12, $5.09-5.19, $4.87-4.97 (8-K of 2014-06-26, the Investor Day, "revises ... for estimated
+  restructuring costs in the Netherlands"), $4.87-4.97, $4.76-4.81; FY2015 $4.27-4.37, $4.32-4.42, $4.32-4.42, $4.35-4.40; FY2016
+  $4.25-4.35, $4.40-4.50, $4.45-4.55, $4.53-4.58 (8-K of 2016-09-29, the Investor Day), $4.53-4.58, $4.46-4.51 (8-K of 2016-11-16, the
+  Morgan Stanley conference); FY2017 $4.70-4.85, $4.80-4.95 (8-K of 2017-02-22, CAGNY), $4.84-4.99, $4.78-4.93, $4.75-4.80. The four
+  numeric 8-K revisions replace the print's range (`guides`, the 2010-2013 rule); five 8-Ks reaffirm the range in force in words (the
+  2014 and 2015 annual meetings, the Morgan Stanley conferences of 2014 and 2015, CAGNY 2015; each asserted to restate that range):
+  words, the range stands (`guide_words`). The Q4 2015 and Q4 2014 releases print no "Full-Year Forecast" heading; their opening bullet
+  ("Forecasts 2016 full-year reported diluted earnings per share ...") is the forecast.
+- **BASE.** Still no revenue or margin guide in numbers: the 2017 forecasts' "net revenue growth, excluding excise taxes, in excess of
+  the company's current annual growth target range of 4% to 6%" (Q4 2016, Q1 2017) and "of over 7%" (Q2 and Q3 2017), excluding currency
+  and acquisitions, are one-sided bounds: words in the guide line (`revenue_words`, new), no field (the UNH, SYK and MMM bound rule).
+  So BASE is the latest quarter's net revenue growth excluding excise taxes and currency, from each release's currency schedule (checked
+  against its stated "Variance excluding Currency (%)"; Q2 2015's 4.553% prints 4.6% and the house rounding gives 4.5%, the check now
+  allowing for it): -1.6% (Q1 2014) to +10.5% (Q4 2016), plus the net buyback from the diluted share counts (1,622M for 2013 to 1,551M
+  for 2016). No margin step.
+- **Statements.** From the Q4 2013 release general corporate expenses are inside "Marketing, administration and research costs" (a
+  footnote says so, asserted) and equity income is a line of its own; both columns of each release are on the new presentation, so the
+  opex signal (marketing, administration and research costs with general corporate expenses) reads the one row. From Q1 2016 the
+  statements capitalize their labels ("Net Revenues", "Operating Income"), read without regard to case.
+- **Signals and rule T unchanged** (frozen from 2008-04-04). From Q1 2017 the volume table is "PMI Shipment Volume by Region" with
+  cigarettes, heated tobacco units and both together: the frozen volume signal stays the cigarettes' "Total PMI" row, and the row of
+  both together is display only in the activity line (`vol_cig_htu_m`; sensitivity below). The cigarette volume falls in every quarter
+  but Q1 2015 (-0.4% to -11.5%).
+- **Dividends** from the Q3 release that first states each September increase: $1.00 (2014-10-16), $1.02 (2015-10-15), $1.04
+  (2016-10-18), $1.07 (2017-10-19). **Repurchases** are text (`buyback_programs`): the Q4 2013 release's 2014 repurchase target of $4.0
+  billion under the $18 billion program, then "This forecast does not include any share repurchases in 2015" (in 2016, in 2017) from each
+  Q4 release; the share counts carry their effect.
+- **Names and deals.** Philip Morris International Inc., NYSE: PM on every date; Yahoo records no split or distribution to 2017, so the
+  close is as traded. Acquisitions (Nicocigs, 2014) and the e-vapor agreements with Altria are in the figures as published. The product
+  names PMI's filings introduce in the range (IQOS, first in the Q3 2014 release; HeatSticks; HEETS) are already on the anachronism
+  list from the 2008-2009 batch, with those first-seen dates; no model quotes them. No anachronism added.
+- **Durability: DURABLE, risk 2.** No 10-K of FY2013-FY2016 contains "cyclical" (asserted). The FY2014-FY2016 10-Ks' business sentence
+  adds "other nicotine-containing products"; the "why" quotes each vintage's own. **The live themes are read on each 10-K's words**
+  (`theme_reads`, text only): CLOUD and STREAMING out of scope, no 10-K of the range containing "cloud" or "streaming" (asserted);
+  ECOMMERCE (live 2015-01-01) out of scope, a tobacco manufacturer, the FY2013-FY2015 10-Ks not containing "e-commerce" and the FY2016
+  10-K naming it only among PMI's own marketing programs ("Such programs include, ... in-store display incentives, e-commerce, mobile and
+  other digital platforms, ..."); ENERGY_TRANSITION (live 2015-12-12) out of scope, PMI holding no reserves or refining, the 10-Ks'
+  climate words being its own leaf costs ("... the impact of climate change may increase the cost or reduce the quality of the tobacco
+  and other agricultural products used to manufacture our products.") and footprint. OFFSHORE as before. The watch list stays empty.
+- **Adds nothing:** 35 other 8-Ks (officers, directors, votes, by-laws, notes offerings, credit agreements, an 8-K/A), each listed with
+  its reason in `adds_nothing`.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_pm.py`, extended with each 2017 print's cigarettes-and-heated-tobacco volume and each forecast's revenue words;
+  theme readings now effective from each theme's own live date): 92 of 92 on the 222 dates from 2013-10-04, none changing a model before
+  its fact; six are inert by design (the four Q4 releases' full years, carried the same day by the audited-statements 8-K, and the FY2013
+  10-K's STREAMING and ENERGY_TRANSITION readings, superseded by the FY2014 10-K before either theme went live).
+- **Leak scans** from 2014-01-01: `leak_scan.py` 84,762 pairs, 5 hits, read: each is the P/E window's trading-day count (1496, 1530,
+  1550, 1554, 1781 trading days) coinciding with a later figure (no leak; positive control 209 of 209). `forward_refs.py` 0 forward
+  references (125 facts); `selftext.py` 0 misses (1,040 tokens) with "MD&A", "TV" and "ENERGY" allowed as method words (the theme
+  registry's "pay-TV" and the ENERGY_TRANSITION key in the readings).
+- **Years after the as-of date:** none other than FY labels; `retro_tool run` passes on all 209, each with a false calendar-year warning
+  (the FY2008 diluted share count, 2,076 million, read as a year; the earlier batches' precedent), and 16 dates of 2016-2017 also on the
+  P/E window's trading-day count (2017 to 2093 trading days).
+- **Firewall** (run after the build was committed, before any outcome; the PM block now also plants a forecast's revenue words, heated
+  tobacco units in the volume table and the 2015 themes' readings): at the 24 cutoffs 2014-02-06, 2014-02-24, 2014-04-17, 2014-06-26,
+  2014-10-16, 2014-11-19, 2015-01-01, 2015-02-05, 2015-02-23, 2015-04-16, 2015-08-04, 2015-10-15, 2015-12-14, 2016-02-04, 2016-02-18,
+  2016-09-29, 2016-10-18, 2016-11-16, 2017-02-02, 2017-02-15, 2017-02-22, 2017-04-20, 2017-10-19 and 2018-01-01, 0 refusals changed and 0
+  model files changed, no planted text (306 to 510 models each). At the four Q4-release cutoffs the firewall exits 1 only because its gate
+  control is vacuous (the plant lands ten days later and the real 10-K vintage follows before any weekly date: 0 of 0); the cutoffs after
+  each 10-K exit 0 with 9 or 10 of their control dates moved, and 2018-01-01 exits 0 (10 of 10).
+  Re-run at 2018-01-01 after the README commit (the fact sheet unchanged since the build): 522 weekly dates, 0 refusals changed, 510
+  models, 0 files changed, exit 0.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH on all 209 dates.** Legacy tiers AVOID 176, WATCHLIST 20, ACCUMULATE 11, BUY 2. Robustness: one class across all eight
+  variants on 207 dates.
+- **The multiple against the stock's own window.** The window still runs from the 2008-03-31 listing (5.8 to 9.7 years) and holds the
+  low multiples of 2008-2011 (yearly lows 10.0x to 11.6x), so its median is 14.9x to 16.9x while the price over the guide midpoints is
+  14.5x to 18.6x in 2014, 16.8x to 20.5x in 2015, 19.5x to 23.5x in 2016 and 20.2x to 24.8x in 2017 (the 43rd to 100th percentile of the
+  window in 2014, the 86th to 100th from 2016), as the guided EPS falls from $5.07 (FY14E, the first range; FY13E $5.395 on the first five dates) to $4.30-4.56 for 2015-2016
+  with currency and the price rises. BASE runs -1.6% to +10.5%, so the bull case seldom reaches the price.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline; no outcome consulted; `sens_pm_1417.py`):
+- **every signal at its XBULL value:** 34 classes (RICH to FAIR 24, to CHEAP 10, 2014-01-03 to 2015-06-05), no tier; **at BEAR:** none;
+- **a five-year P/E window** (instead of ten, here the window from the listing): no class;
+- **the guides without their stated one-off items** (approximately: $0.03, $0.25 and $0.27 of 2014 restructuring added back, 2017's $0.04
+  tax item taken out): no class, 20 tiers;
+- **FY2013-FY2014 at the company's adjusted EPS** ($5.40, $5.02): no class, 5 tiers; **the 8-K numeric guide revisions unused:** no
+  class, 3 tiers;
+- **BASE on reported growth** (currency in), **no buyback term**, **the volume signal on cigarettes and heated tobacco units together**
+  (Q1-Q3 2017): no class, no tier.
+
+Judgement calls that could carry hindsight:
+- the signals and their 2004-2007 rule-T thresholds, frozen in 2008 by a builder who knew the period, and the volume signal kept on
+  cigarettes when the releases add heated tobacco units (no class either way);
+- the reported ranges used as published, with the restructuring charges and the 2017 tax item they include (20 tiers, no class);
+- GAAP EPS while the company's adjusted EPS removes asset impairment and exit costs (5 tiers, no class);
+- the 2017 revenue words read as one-sided bounds (no field);
+- the audited-statements 8-Ks read as vintages of their own; the 8-K numeric revisions used as the current guide (3 tiers);
+- BASE on growth excluding currency from each release's schedule, with the buyback term (no class either way);
+- the live themes out of scope on each 10-K's words (ECOMMERCE on the FY2016 10-K's marketing sentence, ENERGY_TRANSITION on its climate
+  words), DURABLE with no registry theme covering tobacco regulation or heated tobacco;
+- the non-earnings 8-Ks read by their item text and exhibits for guided numbers only; the 10-Qs not read.
+
+**Ready to extend.** `LAST_BUILT` is 2017-12-31 and the builder refuses later dates; the sheet's lists stay in date order. A 2018-2021
+batch starts with the Q4 2017 release and its audited-statements 8-K, then the FY2017 10-K, appended by a `gen_pm_1821.py` that asserts
+this sheet unchanged; `gen_pm_1417.py`'s anchors (the statement labels without regard to case, the forecast heading or bullet, the volume
+table's cigarettes row) are the place to start if the layout changes again.
+
 ## DOW (Dow Inc.): the sixty-fifth ticker, in staging, built from 2019-07-26 (to 2021-12-31 so far)
 
 The DOW series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

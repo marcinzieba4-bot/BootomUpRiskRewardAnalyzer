@@ -629,8 +629,13 @@ for k in ("history_vintages", "prints", "guide_words", "dividends", "guides", "b
     assert [x["published"] for x in F[k]] == sorted(x["published"] for x in F[k]), k
 assert base_of(F) == BASE0, "an earlier fact changed"
 out = json.dumps(F, indent=1, ensure_ascii=False) + "\n"
-if A.check:
-    assert out == json.dumps(COMMITTED, indent=1, ensure_ascii=False) + "\n", "the committed sheet differs from the regenerated one"
+if A.check:   # the committed sheet cut back to 2013 (later ranges append after it: PM 2014-2017 on)
+    _c = copy.deepcopy(COMMITTED)
+    _c["sources"] = {k: v for k, v in _c["sources"].items() if v["published"] <= CUT}
+    for k in ("history_vintages", "restatements", "prints", "guide_words", "dividends", "no_dividend", "adds_nothing", *NEW_KEYS):
+        _c[k] = [x for x in _c[k] if x["published"] <= CUT]
+    _c["_doc"] = _c["_doc"].split(" Extended to 2017")[0]
+    assert out == json.dumps(_c, indent=1, ensure_ascii=False) + "\n", "the committed sheet differs from the regenerated one"
     print("--check: the committed sheet is reproduced byte for byte")
 else:
     with open(OUT, "w", encoding="utf-8") as fh:

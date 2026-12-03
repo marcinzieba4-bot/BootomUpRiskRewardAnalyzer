@@ -4,6 +4,7 @@ PM (Philip Morris International Inc.) retrospective builder: the buildability ga
 
     python3 retro/build_pm.py --weekly 2008-01-01 2009-12-31        # 13 refused (2008-01-04 .. 2008-03-28), 92 built (2008-04-04 .. 2009-12-31)
     python3 retro/build_pm.py --weekly 2010-01-01 2013-12-31        # 209 built (2010-01-08 .. 2013-12-31), none refused
+    python3 retro/build_pm.py --weekly 2014-01-01 2017-12-31        # 2014-2017 (retro/README.md, "PM 2014-2017")
     python3 retro/build_pm.py --gate-md                             # rewrite staging/retrospective/PM/GATE.md (every range)
     python3 retro/build_pm.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's PM gate test)
     python3 retro/build_pm.py --from-q1 --weekly START END          # sensitivity only: the Form 10's Adjusted Diluted EPS not counted (writes nothing)
@@ -47,6 +48,10 @@ From 2010 (retro/README.md, "PM 2010-2013"): each Q4 release's year is extended 
 vintage of its own), then the 10-K; EPS is GAAP diluted EPS on the two-class method from 2009 (2008 restated to $3.31); a numeric revision
 of the year's range filed by 8-K after the latest print ('guides') replaces the print's range; the repurchase programs are text; CLOUD
 (live 2012-10-30) is read on the 10-Ks' words ('theme_reads').
+From 2014 (retro/README.md, "PM 2014-2017"): the same encodings; from FY2014 the 10-K carries Item 6 and the statements itself (no exhibit
+13); ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on each 10-K's words like CLOUD ('theme_reads'); a forecast's
+net revenue growth stated as a one-sided bound ('in excess of', 'over') is text in the guide line ('revenue_words'), no field; from Q1
+2017 the shipment volume table adds heated tobacco units, and the frozen volume signal stays the cigarettes' 'Total PMI' row.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading
 day after its 'published' date (every release was filed before the open, except Q4 2008's, during the session).
 """
@@ -68,8 +73,8 @@ FACTS = os.path.join(HERE, "facts", "PM.json")
 ENGINE = os.path.join(HERE, "templates", "pm_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "PM")
 SYMBOL = "PM"
-GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31")]
-LAST_BUILT = "2013-12-31"   # the facts were read to the end of 2013: later dates need the next batch's facts first
+GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31")]
+LAST_BUILT = "2017-12-31"   # the facts were read to the end of 2013: later dates need the next batch's facts first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"volume": (1, 2, 3, 6), "gross_margin": (-250, -100, 50, 180), "revenue": (-2, 4, 10, 14),
                      "opex_gap": (23, 11, -1, -3), "op_margin": (-410, -200, 10, 180)}
@@ -77,8 +82,9 @@ RULE_T_KEYS = {"volume": (1, False), "gross_margin": (10, False), "revenue": (1,
 DERIVED = ("sales_b", "sales_pct", "sales_xc_pct", "vol_pct", "gross_margin", "gross_margin_bp", "opex_gap_pp", "op_margin", "op_margin_bp")
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "figures_source", "release", "release_time", "period_note", "raw", "xc_note",
               "shares_note", "next_print", "guide", "restated", "guide_words", "fy_actual", *DERIVED}
-GUIDE_KEYS = {"fy", "eps", "eps_growth", "eps_base", "basis", "quotes", "long_term_quote", "note"}
-LIVE_READ = {"OFFSHORE", "CLOUD"}   # the themes read for PM on these dates (every theme live by 2013-12-31; CLOUD on the 10-Ks' words)
+GUIDE_KEYS = {"fy", "eps", "eps_growth", "eps_base", "basis", "quotes", "long_term_quote", "note", "revenue_words"}
+# the themes read for PM on these dates (every theme live by 2017-12-31; all but OFFSHORE on the 10-Ks' words)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 
 
 def trading_days(symbol):
@@ -309,6 +315,8 @@ def build(as_of, facts, raw, spx, engine, out):
                      else _d(g["eps"]))
                   + (f" ({g['note']})" if g.get("note") else "")
                   + "; no revenue or margin guide in numbers (the long-term targets are multi-year averages, display only)"
+                  + (f"; '{latest['guide']['revenue_words']}' (a one-sided bound: words, no field)"
+                     if latest["guide"].get("revenue_words") else "")
                   + "".join(f"; {w['published']} ({w['source']}): '{w['quote']}' (words: the range stands)" for w in words))
 
     # ── market statistics, prices truncated at AS_OF, from the listing (the listing rule) ──
@@ -419,6 +427,8 @@ def build(as_of, facts, raw, spx, engine, out):
     activity = (f"Activity: cigarette shipment volume {r_['vol_m']:,.0f} vs {r_['vol_prior_m']:,.0f} million units; net revenues "
                 f"${r_['nr_m']:,.0f}M less excise taxes ${r_['ex_m']:,.0f}M; currency {'+' if r_['fx_m'] >= 0 else '-'}${abs(r_['fx_m']):,.0f}M "
                 "on net revenues excluding excise taxes; EPS GAAP, diluted"
+                + (f"; cigarettes and heated tobacco units together {r_['vol_cig_htu_m']:,.0f} vs {r_['vol_cig_htu_prior_m']:,.0f} million "
+                   "units (display: the volume signal is the cigarettes' row)" if r_.get("vol_cig_htu_m") else "")
                 + ("; the figures as revised by the 8-K of 2008-07-31 (the RBH settlement charge)" if latest.get("revised") else ""))
     last_rev_y = max(rev)
     fy_rev = rev[last_rev_y] * (1 + xc / 100)

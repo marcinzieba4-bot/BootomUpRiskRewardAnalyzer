@@ -80,6 +80,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
     python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
+    python3 retro/tools/firewall.py 2018-01-01 PM           # PM 2014-2017: also planted revenue words, heated tobacco units and the 2015 themes' readings
     python3 retro/tools/firewall.py 2019-07-26 DOW          # the DOW gate, and from 2019-07-26 its models (retro/README.md, "DOW")
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
     python3 retro/tools/firewall.py 2010-01-01 MNST         # the MNST series (Hansen Natural Corporation, HANS) in staging/retrospective (retro/README.md, "MNST")
@@ -1428,6 +1429,11 @@ if TICKER == "PM":   # the gate's test and the models' (the PYPL encoding; retro
                                            "basis": "reported", "quotes": ["PLANTED"]})
         f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
         f.setdefault("theme_reads", []).append({"theme": "CLOUD", "published": later, "source": last["source"], "reading": "PLANTED"})
+        # (PM 2014-2017) a forecast's revenue words, heated tobacco units in the volume table and the readings of the 2015 themes
+        last["guide"]["revenue_words"] = "PLANTED"
+        last["raw"] = dict(last["raw"], vol_cig_htu_m=1.0, vol_cig_htu_prior_m=100.0)
+        for th in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"):
+            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
         ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
