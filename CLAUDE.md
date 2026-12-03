@@ -2065,7 +2065,7 @@ touching either directory.
   RICH on all 209 dates, AVOID on 176 (the window from the 2008 listing, median 14.9-16.9x, against 14.5-24.8x), robustness 207 of 209;
   only the signals at XBULL move a class (34), a five-year window none; built in a new session without opening the 2008-2013 outcomes or
   findings (retro/README.md, "PM 2014-2017").
-  DOW (Dow Inc., NYSE: DOW, CIK 1751788; EDGAR's former name Dow Holdings Inc.), the sixty-fifth ticker, sits in `staging/retrospective/DOW` (2019-07-26 to 2021-12-31 so far; 2008-01-04 to 2019-07-19 refused),
+  DOW (Dow Inc., NYSE: DOW, CIK 1751788; EDGAR's former name Dow Holdings Inc.), the sixty-fifth ticker, sits in `staging/retrospective/DOW` (2019-07-26 to 2026-11-27 so far; 2008-01-04 to 2019-07-19 refused),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the MRNA gate-and-model machinery
   (`build_dow.py`, `dow_engine.py.tmpl`, `retro/generators/dow/`); The Dow Chemical Company (CIK 29915, NYSE: DOW until its 2017-08-31
   merger) is a different issuer and its stock, like DowDuPont's, is never substituted (the CTVA rule), so the gate refuses 603 of the 731
@@ -2084,7 +2084,22 @@ touching either directory.
   2015-2018 changes; DURABLE (no filing says cyclical), every live theme out of scope (no reserves or refinery; e-commerce Dow's own
   channel; climate words text only); "Decarbonize and Grow" joins the anachronism list; RICH 98, CHEAP 25, FAIR 5 of 128 dates; FY2019 at
   its pro forma Operating EPS moves 32 classes, the signals at BEAR 29; any DOW profile in `data/business_profiles.json`,
-  `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "DOW").
+  `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "DOW"). From 2022 (a full-data batch,
+  `gen_dow_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the
+  last-date rule), none refused, no Yahoo factor; DOW's last range (384 dates built in all); the FY2021-FY2025 10-Ks have no Item 6, so
+  three statement years per vintage, the rest carried (no restatement); GAAP diluted EPS, and from FY2021 each year faces the AAPL
+  FY2002 test and its mirror on the Q4 release's twelve-month significant items summed after tax (new for DOW): FY21 $8.38, FY22 $6.28
+  and FY24 $1.57 kept, FY2023 ($0.82; $1,014M of listed items net against $589M) excluded as distorted and FY2025 ($(3.70)) as a loss
+  ("ex-FY23 ex-FY25"), so FY22's $6.28 anchors 2024 and FY24's $1.57 2025-2026 (FY2023 kept on the earlier statement-line test moves 63
+  classes, the batch's own largest call; Operating EPS 79); the 8-K of 2024-09-12's "third quarter revenue to be approximately $10.6
+  billion" is BASE against the year-ago quarter to the Q3 2024 print (the NVDA level rule, `q_revenue_level`, new; no class either
+  way), every other outlook words or cost, cash and 2030 targets (`OUTLOOK_READ`); the dividend $0.35 a quarter from the Q2 2025 10-Q
+  (the release says only "adjusting our dividend"); CYCLICAL from the FY2025 10-K's "subject to the cyclical nature of the supply-demand
+  balance in the chemical industry" (label only); GENAI (AI as Dow's own tools and as demand for its materials) and GLP1 (no words) out
+  of scope with the other live themes, each 10-K's words quoted (`theme_quotes`, text only); "Transform the Waste", "Path2Zero",
+  "Decarbia", "Diamond Infrastructure Solutions" and "Transform to Outperform" join the anachronism list; CHEAP 150, FAIR 52, RICH 54 of
+  256 dates; the signals at BEAR move 105 classes; built in a new session without opening the 2019-2021 outcomes or findings
+  (retro/README.md, "DOW 2022-2026").
   PG (The Procter & Gamble Company, NYSE: PG, CIK 80424), the sixty-second ticker, sits in `staging/retrospective/PG` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the IBM machinery (`build_pg.py`,
   `pg_engine.py.tmpl`, `retro/generators/pg/`) with P&G's fiscal year (it ends on June 30: a day from July 1 belongs to the next fiscal

@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  DOW  ·  Dow Inc.  ·  $38.50  ·  RETROSPECTIVE as of 2025-01-10
+  Signal: ◉ BUY   Ratio B: 0.26x   Adj gap: +0.63  [UNDERVALUED]
+  Point-in-time: 8 sources, latest published 2025-01-10; latest print Q3 2024 (2024-10-24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Packaging & Specialty Pl  $  23.470  $23.470  $22.497    +0.000    -0.973
+    -20.9% revenues in FY2023
+  Industrial Intermediates  $  12.713  $12.713  $12.186    +0.000    -0.527
+    -24.5% revenues in FY2023
+  Performance Materials &   $   8.617  $ 8.617  $ 8.260    +0.000    -0.357
+    -21.1% revenues in FY2023
+  Corporate                 $   0.446  $ 0.446  $ 0.428    +0.000    -0.018
+    +61.0% revenues in FY2023
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  45.246  $45.246  $43.371    +0.000    -1.875
+  FY2024E = FY23 $44.622B × (1 + 1.4%: no FY24 revenue guide in numbers, Q3 2024 net sales as reported, applied to the year); split pro rata to FY2023 net sales by segment (the MD&A's segment results, Corporate included)
+  Q3 2024 (2024-10-24): net sales $10.879B +1.4%; local price +0.0%, volume +1.0%;
+  gross margin 9.84% (-77.0bp); pre-tax margin 2.98% (-90.8bp); EPS $0.30 vs $0.42
+  Activity: net sales $10,879M vs $10,730M; cost of sales $9,809M vs $9,592M; R&D and SG&A $604M vs $577M; income (loss) before income taxes $324M vs $417M; EPS GAAP, diluted; the release's own words: 'GAAP earnings per share was $0.30; operating earnings per share (EPS)1 was $0.47, compared to $0.48 in the year-ago period and $0.68 in the prior quarter. Op. EPS excludes significant items totaling $0.17 per share, including restructuring and efficiency costs and charges related to a previously divested business.'
+  FY24: no revenue, EPS or margin guide in numbers (BASE takes Q3 2024 net sales growth as reported); the release's outlook is words: '“Looking forward, we continue to operate with discipline as we capitalize on areas of demand strength and leverage our global scale and advantaged cost position...'
+
+  FY2024E EPS check:  $45.246B × 10.7% pre-tax × (1−23.8%) ÷ 0.704B  =  $5.24  (FY2024E: no EPS guide, FY22's GAAP $6.28 stands (FY23 is excluded: distorted by the AAPL FY2002 test: the Q4 release's listed significant items (DW28) net $1,014M after tax against $589M of net income available for Dow Inc. common stockholders (GAAP $0.82, DW29), and no figure excluding only them on the reported basis (Operating EPS also removes recurring restructuring charges)))
+  FY2026E BEAR check: $45.246B × 10.7% ÷ 0.689B  =  $5.35  (scenario $3.53)
+  FY2026E BULL check: $43.371B × 11.1% ÷ 0.689B  =  $5.32  (scenario $8.07)
+  Every 1pp of pre-tax margin ≈ $0.49 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                   -42.0%  ≥-18.0%    ≥6.0%   ≥21.0%     +1.4%  ◦ BASE  ██░░
+  Local price and product mix        -20.0%   ≥-8.0%    ≥4.0%    ≥9.0%     +0.0%  ◦ BASE  ██░░
+  Volume                              +4.0%    ≥5.0%    ≥6.0%    ≥6.0%     +1.0%  ⚠ BEAR  █░░░
+  Gross margin change               -50.0bp  ≥-30.0bp   ≥0.0bp  ≥30.0bp   -77.0bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -3860.0bp  ≥-1830.0bp  ≥210.0bp  ≥1340.0bp   -90.8bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.70 / 4.00
+  Market composite:   1.42 / 4.00  (back-solved from $38 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.00  →  Adj composite 2.05  →  Gap +0.63  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 net sales -21.6%; Q3 net sales +1.4%, gross margin 9.8%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.1x FY24E vs a 8.6x 5.0-yr ex-FY19 ex-FY23 median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY24 revenue guide in numbers, Q3 2024 net sales as reported +1.4% vs a -10.3% 5-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $2.9B (Q3 2024 release), dividend $2.80 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Net sales growth                     +1.4%    -42.0%  -43.4%  Prices and volumes fall with oil and …
+  Local price and product mix          +0.0%    -20.0%  -20.0%  Polyethylene and intermediates prices…
+  Volume                               +1.0%     +4.0%   +3.0%  Demand and new capacity volumes stall
+  Gross margin change                -77.0bp   -50.0bp  +27.0bp  Feedstock costs outrun product prices
+  Pre-tax margin change              -90.8bp  -3860.0bp  -3769.2bp  Equity losses and charges as margins …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a mat…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$43  (model)  /  $25 (defined)
+  Bear probability (proxy model):  36.7%
+
+  KEY TRIGGER: net sales growth went from -4.4% (Q2 2024) to +1.4% (Q3 2024);
+  the bear case needs local price (+0.0% now) and the
+  pre-tax margin (-91bp now) to give way as well. Prices follow oil, feedstock and supply additions, and Dow's
+  equity affiliates (Sadara, the Kuwait joint ventures) swing with them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.28  (FY2024E: no EPS guide, FY22's GAAP $6.28 stands (FY23 is excluded: distorted by the AAPL FY2002 test: the Q4 release's listed significant items (DW28) net $1,014M after tax against $589M of net income available for Dow Inc. common stockholders (GAAP $0.82, DW29), and no figure excluding only them on the reported basis (Operating EPS also removes recurring restructuring charges)))
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2020 13.4x, 2021 6.2x, 2022 6.9x, 2024 6.2x, 2025 6.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $38/share
+  Current $38 vs Updated EPP $38:  +2%  moderate distance to floor
+  Bear $25 vs Updated EPP $38:  -34%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Net sales growth                           -18.0      -19.4   BASE floor (vs +1 now)
+  Local price and product mix                 -8.0       -8.0   BASE floor (vs +0 now)
+  Volume                                       5.0       +4.0   BASE floor (vs +1 now)
+  Gross margin change                        -30.0      +47.0   BASE floor (vs -77 now)
+  Pre-tax margin change                    -1830.0    -1739.2   BASE floor (vs -91 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.28 × (1+0.5%)² = $6.34
+  At 8x P/E (conservative):  $51/share
+  + Cumul. dividends (2yr):  +$5.77/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $51  (▲12 from $38)
+  Conservative total return:  +47% over 2yr  = +23%/yr
+
+  At 6.1x the multiple is already near its 8x median, so the conservative
+  case is a growth question: breakeven at 8x needs FY2026E EPS of $4.09,
+  i.e. -19.3%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $38.33  –  $60.69  (at 1th pct of range)
+  Annual dividend:      $2.80/share  (yield 7.3%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.60
+  1-sigma range (1yr):  $31  –  $46  ($38 ± 20%)
+  2-sigma range (1yr):  $23  –  $54
+  ────────────────────────────────────────────────────────────
+  Bear $25 requires:  ~1.7σ price move  (unusual — requires fundamental break)
+  A materials science and chemicals producer with a 0.6 beta: the stock is +0% off its January
+  low while net sales growth went from -4.4% (Q2 2024) to +1.4% (Q3 2024).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.53   7.0x  $     25    36.7%     59.6%   -22.9pp  EPS -25.1%/yr (worst year FY18-FY22 ex-FY19, capped at 0%); P/E to its 10th pct
+  BASE        6.59   8.6x  $     57    47.2%     30.1%   +17.1pp  EPS +2.5%/yr (Q3 net sales + margin + buyback); P/E at its 5.0-yr ex-FY19 ex-FY23 median
+  BULL        8.07  11.1x  $     90    13.5%      8.6%    +4.9pp  EPS +13.4%/yr (FY18-FY22 ex-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      24.05  28.8x  $    693     2.6%      1.6%    +0.9pp  EPS +95.7%/yr (best 2-yr run FY18-FY22 ex-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $66  /  Market EV: $51  /  Current: $38
+  Conservative EV (2yr, ④): $51 + $5.77 divs = $56 total value
+  Downside (→ Bear $25): 35.1%   Upside (→ Bull $90): 133.8%   Ratio B 0.26x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $38 the market needs $51 in two years —
+  at or below the BASE case. That is a market composite of 1.42 against a model
+  read of 2.05: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.26x      +2%    +0.63  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.06x      +2%    +0.83  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.48x      +2%    +0.25  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.25x      +2%    +0.65  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.30x      +2%    +0.60  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.26x      +2%    +0.93  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.26x     -32%    +0.83  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.26x      +2%    +0.72  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q4 2024 release — the next read on net sales (+1.4% now) and local price (+0.0% now)
+  (2) Margins — gross -77.0bp and pre-tax -90.8bp in Q3 2024: feedstock costs, product prices, equity earnings and charges
+  (3) The FY24 outlook — no FY24 revenue guide in numbers, Q3 2024 net sales as reported
+  (4) Volume and price — volume +1% and local price +0% in Q3 2024: demand against the price cycle
+  (5) Capital return at 6x — a $2.80 dividend a year; share repurchases reach BASE through the diluted share count: management's own read of the multiple
+  ◉ BUY  |  EPP floor $38  |  ADD below ~$48  |  TRIM above $90
+════════════════════════════════════════════════════════════════════════
+

@@ -3,6 +3,7 @@
 DOW (Dow Inc.) retrospective builder: the buildability gate, then the models of the dates that pass it (retro/README.md, "DOW").
 
     python3 retro/build_dow.py --weekly 2008-01-01 2021-12-31        # 2008-01-04 .. 2019-07-19 refused with their reasons, 2019-07-26 .. built
+    python3 retro/build_dow.py --weekly 2022-01-01 2026-11-27        # DOW 2022-2026: all 256 built
     python3 retro/build_dow.py --gate-md                             # rewrite staging/retrospective/DOW/GATE.md (every range)
     python3 retro/build_dow.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's DOW gate test)
     python3 retro/build_dow.py 2020-03-20                            # one date
@@ -33,7 +34,13 @@ EPS is GAAP diluted EPS from continuing operations (Dow's Operating EPS also rem
 and is published for 2018 and 2019 only pro forma): FY2017 $(1.88) is a loss and takes 2014-2016 with it, so the history starts with
 FY2018 $3.80; FY2019 $(2.42) is a loss, excluded as the latest year and then a gap; FY2020 $1.64 is kept. Dow guides no EPS, revenue or
 margin in numbers, so the last full year's EPS stands (the rollover rule), BASE is the latest quarter's net sales growth plus the net
-buyback, and there is no guided margin step. The dividend is the latest declared rate ($0.70 a quarter). Weekly dates: one per ISO week,
+buyback, and there is no guided margin step. The dividend is the latest declared rate ($0.70 a quarter).
+From 2022 (retro/README.md, "DOW 2022-2026"): the FY2021-FY2025 10-Ks (no Item 6: three statement years each, the rest carried) and
+the Q4 releases' years face the AAPL FY2002 test and its mirror on the release's twelve-month significant items, so FY2023 ($0.82,
+$1,014M of listed items net after tax against $589M) is excluded as distorted and FY2025 ($(3.70)) as a loss; the one numeric guide
+(the 8-K of 2024-09-12: third quarter revenue of approximately $10.6 billion) is BASE against the year-ago quarter until the Q3 2024
+print (the NVDA level rule); the dividend is $0.35 a quarter from the Q2 2025 10-Q; the FY2025 10-K's own "cyclical nature" makes the
+kind CYCLICAL (label only); GENAI and GLP1 are read on each 10-K's words (text only). Weekly dates: one per ISO week,
 the week's last trading day, except in a week with an earnings release, where it is the first trading day after its 'published' date
 (2008-01-04 .. 2019-07-19: the gate's ISO-week dates).
 """
@@ -55,7 +62,8 @@ FACTS = os.path.join(HERE, "facts", "DOW.json")
 ENGINE = os.path.join(HERE, "templates", "dow_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "DOW")
 SYMBOL = "DOW"
-GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
+               ("2022-01-01", "2026-11-27")]
 MODEL_FROM = "2019-07-22"   # from the week of the first print the dates are the builder's (the earnings-week rule)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sales": (-42, -18, 6, 21), "price": (-20, -8, 4, 9), "volume": (4, 5, 6, 6), "gm": (-50, -30, 0, 30),
@@ -190,17 +198,33 @@ def history(as_of, facts):
                 h["check_year"] = a["fy"]
                 h["check_pretax_margin"] = a["pretax_margin"]
                 h["tax_rate"] = round(a["tax_m"] / a["pretax_m"], 4)
-            else:
+            elif p["published"] < "2022-01-01":
                 assert t["loss"]
                 h["eps_excluded"] = {**h["eps_excluded"], y: (f"a GAAP loss, $({-a['eps_gaap']:.2f}) diluted from continuing "
                                                               f"operations, in the {p['quarter']} release (the 10-K's figures replace "
                                                               "it); the company's figure excluding significant items is published "
                                                               "only pro forma (not used), and the reported EPS is a loss")}
+            elif t["loss"]:
+                h["eps_excluded"] = {**h["eps_excluded"], y: (f"a GAAP loss, $({-a['eps_gaap']:.2f}) diluted, in the {p['quarter']} "
+                                                              "release (the 10-K's figures replace it); the company's Operating EPS "
+                                                              "also removes recurring restructuring and asset related charges (not "
+                                                              "used), and the reported EPS is a loss")}
+            else:
+                assert t["distorted"]
+                h["eps_excluded"] = {**h["eps_excluded"], y: (f"distorted by the AAPL FY2002 test: the {p['quarter']} release's listed "
+                                                              f"significant items net ${-t['net_after_tax_m']:,.0f}M after tax against "
+                                                              f"${t['income_m']:,.0f}M of net income available for Dow Inc. common "
+                                                              f"stockholders (GAAP ${a['eps_gaap']:.2f}; the 10-K's figures replace "
+                                                              "it), and no figure excluding only them on the reported basis "
+                                                              "(Operating EPS also removes recurring restructuring charges)")}
             h["revenue_usd_b"] = {**h["revenue_usd_b"], y: a["revenue_usd_b"]}
             h["diluted_shares_m"] = {**h["diluted_shares_m"], y: a["diluted_shares_m"]}
             h["prev_fy_pretax_margin"] = a["pretax_margin"]
-            h["groups_basis"] = h["groups_basis"] + f" (the {p['quarter']} release's segment years are pro forma or carry pro forma " \
-                                                    "comparatives, so the vintage's split stands until the 10-K)"
+            h["groups_basis"] = h["groups_basis"] + (f" (the {p['quarter']} release's segment years are pro forma or carry pro forma "
+                                                     "comparatives, so the vintage's split stands until the 10-K)"
+                                                     if p["published"] < "2022-01-01" else
+                                                     f" (the vintage's split stands until the 10-K that follows the {p['quarter']} "
+                                                     "release)")
             h["fy_label"] = f"FY{a['fy'] % 100:02d}"
             h["extended"] += f", FY{y[2:]} from {p['source']} ({p['published']})"
     return h, public, prints
@@ -210,9 +234,21 @@ def forward(as_of, facts, latest, cur_fy):
     """BASE's revenue input: no numeric revenue guide in any filing of the range, so the latest quarter's net sales growth as reported.
     Returns (lo, hi, label, short, period, guide line)."""
     gs = [g for g in facts["guides"] if g["published"] <= as_of]
-    assert not [g for g in gs if g["field"]], (as_of, "a numeric guide needs its encoding first")
+    qk = lambda q: (int(q.split()[1]), int(q[1]))
     fy_now = f"FY{cur_fy % 100:02d}"
-    words = [g for g in gs if g["fy"] == cur_fy]
+    for g in [g for g in gs if g["field"]]:
+        assert g["kind"] == "q_revenue_level", (as_of, g["source"], "a numeric guide needs its encoding first")
+        ya = [p for p in facts["prints"] if p["quarter"] == g["year_ago_quarter"]]
+        assert len(ya) == 1 and ya[0]["raw"]["rev_m"] == g["year_ago_m"] and ya[0]["source"] == g["year_ago_source"], g["source"]
+    live = [g for g in gs if g["field"] and qk(g["quarter"]) > qk(latest["quarter"])]
+    if live:     # a next-quarter revenue level, against the year-ago quarter from its own release (the NVDA level rule)
+        g = live[-1]
+        lo = hi = round((g["level_b"] * 1000 / g["year_ago_m"] - 1) * 100, 1)
+        return lo, hi, (f"{g['quarter']} revenue guide ~${g['level_b']:.1f}B ({g['source']}) vs {g['year_ago_quarter']}'s "
+                        f"${g['year_ago_m'] / 1000:.2f}B"), f"{g['quarter'][:2]} revenue guide", g["quarter"], (
+            f"{fy_now}: '{g['quote']}' ({g['source']}, {g['published']}): {g['why']}; no fiscal-year revenue, EPS or margin guide "
+            f"in numbers; the latest release's outlook is words: '{latest['outlook_words']}...'")
+    words = [g for g in gs if g["fy"] == cur_fy and not g["field"]]
     tail = "".join(f"; '{g['quote']}' ({g['source']}: {g['why']})" for g in words)
     lo = hi = latest["sales_pct"]
     return lo, hi, f"no {fy_now} revenue guide in numbers, {latest['quarter']} net sales as reported", \
@@ -287,19 +323,35 @@ def build(as_of, facts, raw, spx, engine, out):
     ref = min(yr, key=lambda d: px[d][2])
 
     # ── durability and themes, from the vintage's own words ──
-    why = (f"{h['fy_label']} history ({h['source']}): {h['no_cyclical']}, so the kind is DURABLE (label only; the LLY and AMD rule)"
-           + (f"; the FY2020 10-K names the industry's cycle, not the business's: '{h['cycle_quote']}'" if h.get("cycle_quote") else ""))
+    kind = h.get("durability", "DURABLE")
+    if kind == "CYCLICAL":
+        why = (f"{h['fy_label']} history ({h['source']}): {h['no_cyclical']}: '{h['cyclical_quote']}', so the kind is CYCLICAL "
+               "(label only; the LYB, CB and TMO rule)")
+    else:
+        why = (f"{h['fy_label']} history ({h['source']}): {h['no_cyclical']}, so the kind is DURABLE (label only; the LLY and AMD rule)"
+               + (f"; the FY2020 10-K names the industry's cycle, not the business's: '{h['cycle_quote']}'" if h.get("cycle_quote") else ""))
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
     live_k = [k for _, k, _ in live]
-    assert set(live_k) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}, \
+    assert set(live_k) <= {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}, \
         (as_of, "a live theme the DOW 10-Ks were not read for", live_k)
+    assert "theme_quotes" in h or not {"GENAI", "GLP1"} & set(live_k), (as_of, "GENAI and GLP1 are read on the 2022-2026 vintages")
     scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
     why += (f"; of the live disruption themes, {scopes}: none names a materials science and chemicals producer; Dow holds no "
             f"reserves and no refinery, its feedstocks are bought: '{h['feedstock_quote']}', and its climate words are a "
             f"regulatory and physical risk: '{h['climate_quote']}' (text only)")
     if "ECOMMERCE" in live_k and h.get("ecommerce_quote"):
         why += f"; e-commerce is Dow's own sales channel: '{h['ecommerce_quote']}' (text only)"
-    if "EV" in live_k or "CRYPTO" in live_k:
+    if "theme_quotes" in h:      # the 2022-2026 vintages: each live theme read on the 10-K's own words (text only)
+        tq = h["theme_quotes"]
+        reading = {"ECOMMERCE": "e-commerce is Dow's own sales channel", "EV": "electric vehicles are an application Dow's "
+                   "materials serve, not its own product", "CLOUD": "the cloud appears only as a market for a Dow product",
+                   "GENAI": "artificial intelligence appears only as Dow's own information systems and tools or as a source of demand "
+                            "for its materials"}
+        for k in [k for k in live_k if k in tq]:
+            why += f"; {reading[k]}: '{tq[k]}' (text only)"
+        gone = [w for w in h["theme_absent"]]
+        why += f"; the FY20{h['fy_label'][2:]} 10-K uses none of the words " + ", ".join(f"'{w}'" for w in gone) + " (text only)"
+    elif "EV" in live_k or "CRYPTO" in live_k:
         why += "; no 10-K of the range names electric vehicles or cryptocurrency"
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a materials science and chemicals producer"
@@ -380,7 +432,7 @@ SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
 
 # Durability as judged on AS_OF from the dated facts above.
 PIT_PROFILE = {{
-    "kind": "DURABLE",
+    "kind": "{kind}",
     "risk": 2,
     "why": {R(why)},
     "theme_watch": {R(watch)},

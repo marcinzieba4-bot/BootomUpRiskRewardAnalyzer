@@ -229,3 +229,270 @@ no 2-year horizon yet: 0 [] []
 1y 2021 FAIR: 5 dates, median -12.8%, beat SPY 1
 1y 2021 RICH: 23 dates, median +5.0%, beat SPY 9
 ```
+
+# DOW 2022-01-07 to 2026-11-27: findings (HINDSIGHT)
+
+Computed on 2026-12-03 from Yahoo closes and dividends (DOW, benchmark SPY) after the build, validation, README section and firewall
+were committed (retro/README.md, "DOW 2022-2026"). These are labels and hypotheses, never inputs: nothing here may change a fact sheet,
+a builder, a threshold or a reading, for DOW or any other ticker. Two-year outcomes exist for the 152 dates to 2024-11-29; the 2025
+dates have one-year outcomes only, the 2026 dates none.
+
+## What the series says
+
+- **2022, CHEAP on all 52 dates, on FY21's peak $8.38 at 5-8x:** median two-year total return +2.7%, 2 of 52 cleared the 15%/yr hurdle,
+  0 beat SPY; the scenario landing was BEAR on every 2022 date. The low multiple was a peak-earnings multiple: FY22 fell to $6.28 and
+  FY23 to $0.82.
+- **2023:** CHEAP 26 (median -32.3% over two years), FAIR 10 (-35.9%), RICH 16 (-46.0%; the RICH call held on all 16). The RICH dates
+  came with BASE at -24% to -27% (the Q2 and Q3 2023 net sales declines), the same mechanism as 2020.
+- **2024, CHEAP on 42 dates on FY22's $6.28** (FY2023 excluded as distorted): median -33.5% over two years, none cleared the hurdle or beat
+  SPY. Kept at GAAP $0.82 (the statement-line test), 50 of these CHEAP dates would have been RICH (`sens_dow_2226.py`): in hindsight the
+  exclusion held an older, higher year as the anchor through the downturn.
+- **2025 (one year only):** FAIR 32 dates, median +31.0% over one year (from the April 2025 lows), 22 beat SPY; CHEAP 7, -26.2%; RICH 9,
+  -10.6%.
+- Across 2022-2024 the scenario landing was BEAR on 126 of 152 dates and BASE on 26.
+
+## Hypotheses (to test on other tickers and periods, never to fold back here)
+
+- For a business that calls itself cyclical (as Dow's FY2025 10-K finally did), the last full year's EPS at a cycle peak makes the class
+  CHEAP when the earnings are about to fall; the rollover rule has no cycle adjustment.
+- Excluding a trough year as distorted (here on the AAPL FY2002 test of the release's significant items) keeps an earlier, higher year as
+  the anchor, which deepens that effect in a downturn; the statement-line test would have kept the trough year.
+- The RICH calls that come from a negative BASE (the latest quarter's sales decline) held in 2023 as they did in 2020.
+
+## Tables
+
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2022-01-07 to 2022-12-30) | 52 | +2.7% | -10.6% to +37.1% | 2 | 0 | -0.6% | 2 |
+| FY21E $1.64 (FY20's) (2022-01-07 to 2022-01-21) | 3 | +2.2% | -2.9% to +3.0% | 0 | 0 | -9.4% | 0 |
+| FY22E $8.38 (FY21's) (2022-01-28 to 2022-12-30) | 49 | +2.7% | -10.6% to +37.1% | 2 | 0 | +2.0% | 2 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-21) | 3 | +2.2% | -2.9% to +3.0% | 0 | 0 | -9.4% | 0 |
+| latest print Q4 2021 (2022-01-28 to 2022-04-14) | 12 | -0.1% | -3.4% to +6.4% | 0 | 0 | -13.0% | 0 |
+| latest print Q1 2022 (2022-04-22 to 2022-07-15) | 13 | -3.8% | -9.3% to +18.8% | 0 | 0 | -19.3% | 0 |
+| latest print Q2 2022 (2022-07-22 to 2022-10-14) | 13 | +18.0% | +3.4% to +37.1% | 2 | 0 | +7.0% | 2 |
+| latest print Q3 2022 (2022-10-21 to 2022-12-30) | 11 | -2.4% | -10.6% to +23.3% | 0 | 0 | +7.0% | 0 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -47.0% to -11.9%
+1y range -24.1 23.7 excess 2y -69.6 -0.9
+drawdown -38.5 -21.4
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-11-10) | 26 | -32.3% | -46.4% to -13.8% | 0 | 0 | -13.0% | 0 |
+| class FAIR, legacy tier BUY (2023-01-27 to 2023-10-06) | 10 | -35.9% | -43.0% to -19.4% | 0 | 0 | -19.4% | 0 |
+| class RICH, legacy tier BUY (2023-07-26 to 2023-12-29) | 16 | -46.0% | -52.3% to -42.1% | 0 | 0 | -33.0% | 16 |
+| FY22E $8.38 (FY21's) (2023-01-06 to 2023-01-20) | 3 | -18.8% | -22.9% to -17.6% | 0 | 0 | -9.0% | 0 |
+| FY23E $6.28 (FY22's) (2023-01-27 to 2023-12-29) | 49 | -38.5% | -52.3% to -13.8% | 0 | 0 | -22.5% | 16 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-20) | 3 | -18.8% | -22.9% to -17.6% | 0 | 0 | -9.0% | 0 |
+| latest print Q4 2022 (2023-01-27 to 2023-04-21) | 13 | -26.2% | -39.0% to -13.8% | 0 | 0 | -12.0% | 0 |
+| latest print Q1 2023 (2023-04-26 to 2023-07-21) | 13 | -35.9% | -39.8% to -30.1% | 0 | 0 | -16.2% | 0 |
+| latest print Q2 2023 (2023-07-26 to 2023-10-20) | 13 | -45.4% | -52.3% to -42.1% | 0 | 0 | -31.9% | 9 |
+| latest print Q3 2023 (2023-10-25 to 2023-12-29) | 10 | -45.5% | -48.6% to -36.8% | 0 | 0 | -40.9% | 7 |
+3y (48 dates with one): 0 of 52 cleared, 0 beat SPY; range -41.6% to -10.2%
+1y range -22.5 20.3 excess 2y -107.9 -62.4
+drawdown -65.6 -35.4
+
+## 2024 (48 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier ACCUMULATE (2024-01-05 to 2024-01-19) | 3 | -41.2% | -45.6% to -38.5% | 0 | 0 | -46.9% | 3 |
+| class CHEAP, legacy tier BUY (2024-01-26 to 2024-11-29) | 42 | -33.5% | -42.5% to -16.2% | 0 | 0 | -45.5% | 0 |
+| class FAIR, legacy tier BUY (2024-04-05 to 2024-05-17) | 3 | -26.8% | -30.3% to -23.0% | 0 | 0 | -52.6% | 0 |
+| FY23E $6.28 (FY22's) (2024-01-05 to 2024-01-19) | 3 | -41.2% | -45.6% to -38.5% | 0 | 0 | -46.9% | 3 |
+| FY24E $6.28 (FY22's) (2024-01-26 to 2024-11-29) | 45 | -33.2% | -42.5% to -16.2% | 0 | 0 | -46.4% | 0 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-19) | 3 | -41.2% | -45.6% to -38.5% | 0 | 0 | -46.9% | 3 |
+| latest print Q4 2023 (2024-01-26 to 2024-04-19) | 13 | -31.5% | -38.8% to -21.7% | 0 | 0 | -51.7% | 0 |
+| latest print Q1 2024 (2024-04-26 to 2024-07-19) | 13 | -31.5% | -38.9% to -21.4% | 0 | 0 | -48.5% | 0 |
+| latest print Q2 2024 (2024-07-26 to 2024-10-18) | 13 | -36.3% | -42.5% to -31.7% | 0 | 0 | -44.5% | 0 |
+| latest print Q3 2024 (2024-10-25 to 2024-11-29) | 6 | -24.2% | -27.7% to -16.2% | 0 | 0 | -31.0% | 0 |
+3y: none yet
+1y range -57.0 -17.0 excess 2y -95.7 -45.7
+drawdown -65.6 -53.5
+
+## 2025 (0 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+
+## 2026 (0 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+
+```
+landing {'BEAR': 126, 'BASE': 26}
+2022-01-07 59.1 FY21E $1.64 (FY20's) Q3 2021 2.2 -0.9 32.2 -19.1 -9.4 -38.5 False BEAR
+2022-01-14 60.74 FY21E $1.64 (FY20's) Q3 2021 -2.9 -8.3 32.2 -20.2 -11.9 -38.5 False BEAR
+2022-01-21 56.72 FY21E $1.64 (FY20's) Q3 2021 3.0 -10.1 32.2 -11.9 -5.8 -38.5 False BEAR
+2022-01-28 60.04 FY22E $8.38 (FY21's) Q4 2021 -0.6 -13.9 32.2 -17.0 -11.2 -38.5 False BEAR
+2022-02-04 60.6 FY22E $8.38 (FY21's) Q4 2021 -2.6 -15.7 32.2 -22.5 -12.2 -38.5 False BEAR
+2022-02-11 61.09 FY22E $8.38 (FY21's) Q4 2021 -2.5 -19.2 32.2 -23.0 -13.1 -38.5 False BEAR
+2022-02-18 60.59 FY22E $8.38 (FY21's) Q4 2021 0.8 -17.2 32.2 -20.6 -12.5 -38.5 False BEAR
+2022-02-25 59.65 FY22E $8.38 (FY21's) Q4 2021 2.7 -16.2 32.2 -21.3 -11.2 -38.5 False BEAR
+2022-03-04 58.83 FY22E $8.38 (FY21's) Q4 2021 6.4 -15.1 32.2 -25.2 -10.0 -38.5 False BEAR
+2022-03-11 60.91 FY22E $8.38 (FY21's) Q4 2021 3.5 -21.3 32.2 -26.0 -13.0 -38.5 False BEAR
+2022-03-18 62.39 FY22E $8.38 (FY21's) Q4 2021 -0.1 -18.4 32.2 -26.3 -14.9 -38.5 False BEAR
+2022-03-25 64.7 FY22E $8.38 (FY21's) Q4 2021 -2.6 -20.4 32.2 -32.4 -17.7 -38.5 False BEAR
+2022-04-01 64.18 FY22E $8.38 (FY21's) Q4 2021 -0.5 -18.7 32.2 -33.0 -16.9 -38.5 False BEAR
+2022-04-08 61.68 FY22E $8.38 (FY21's) Q4 2021 5.6 -13.3 32.2 -44.5 -13.4 -38.5 False BEAR
+2022-04-14 65.49 FY22E $8.38 (FY21's) Q4 2021 -3.4 -23.1 32.2 -43.1 -18.4 -38.5 False BEAR
+2022-04-22 68.5 FY22E $8.38 (FY21's) Q1 2022 -8.6 -29.0 32.2 -45.4 -22.0 -38.5 False BEAR
+2022-04-29 66.5 FY22E $8.38 (FY21's) Q1 2022 -4.7 -31.7 32.2 -41.3 -19.5 -38.5 False BEAR
+2022-05-06 67.93 FY22E $8.38 (FY21's) Q1 2022 -7.3 -36.1 32.2 -45.2 -21.1 -38.0 False BEAR
+2022-05-13 67.56 FY22E $8.38 (FY21's) Q1 2022 -3.8 -36.8 32.2 -42.0 -20.5 -38.0 False BEAR
+2022-05-20 68.11 FY22E $8.38 (FY21's) Q1 2022 -4.8 -44.2 32.2 -43.9 -20.9 -37.2 False BEAR
+2022-05-27 69.06 FY22E $8.38 (FY21's) Q1 2022 -9.3 -39.9 32.2 -47.0 -21.8 -37.2 False BEAR
+2022-06-03 67.03 FY22E $8.38 (FY21's) Q1 2022 -8.0 -39.8 32.2 -46.0 -19.3 -35.6 False BEAR
+2022-06-10 61.87 FY22E $8.38 (FY21's) Q1 2022 -0.4 -41.2 32.2 -36.8 -12.4 -29.9 False BEAR
+2022-06-17 54.77 FY22E $8.38 (FY21's) Q1 2022 11.1 -41.6 32.2 -30.9 -1.0 -22.7 False BEAR
+2022-06-24 53.14 FY22E $8.38 (FY21's) Q1 2022 13.3 -29.2 32.2 -32.4 2.1 -22.7 False BEAR
+2022-07-01 51.69 FY22E $8.38 (FY21's) Q1 2022 12.7 -33.9 32.2 -29.9 5.0 -22.7 False BEAR
+2022-07-08 51.38 FY22E $8.38 (FY21's) Q1 2022 13.7 -32.6 32.2 -27.1 5.6 -22.7 False BEAR
+2022-07-15 49.55 FY22E $8.38 (FY21's) Q1 2022 18.8 -30.5 32.2 -26.6 9.5 -22.7 False BEAR
+2022-07-22 50.85 FY22E $8.38 (FY21's) Q2 2022 18.0 -25.7 32.2 -25.2 6.7 -22.7 False BEAR
+2022-07-29 53.21 FY22E $8.38 (FY21's) Q2 2022 9.9 -25.6 32.2 -36.9 2.0 -22.7 False BEAR
+2022-08-05 51.49 FY22E $8.38 (FY21's) Q2 2022 9.9 -18.4 32.2 -40.2 5.3 -22.7 False BEAR
+2022-08-12 55.93 FY22E $8.38 (FY21's) Q2 2022 3.4 -24.6 32.2 -46.2 -3.2 -22.7 False BEAR
+2022-08-19 55.49 FY22E $8.38 (FY21's) Q2 2022 6.8 -29.0 32.2 -42.5 -2.4 -22.2 False BEAR
+2022-08-26 54.46 FY22E $8.38 (FY21's) Q2 2022 9.5 -32.2 32.2 -39.1 -0.6 -21.4 False BEAR
+2022-09-02 49.31 FY22E $8.38 (FY21's) Q2 2022 20.0 -27.1 32.2 -34.2 9.7 -21.4 False BEAR
+2022-09-09 50.51 FY22E $8.38 (FY21's) Q2 2022 12.7 -25.0 32.2 -36.3 7.0 -21.4 False BEAR
+2022-09-16 46.42 FY22E $8.38 (FY21's) Q2 2022 21.2 -27.8 32.2 -29.9 16.3 -21.4 False BEAR
+2022-09-23 43.9 FY22E $8.38 (FY21's) Q2 2022 31.3 -27.2 32.2 -29.6 23.0 -21.4 False BEAR
+2022-09-30 43.93 FY22E $8.38 (FY21's) Q2 2022 37.1 -27.3 32.2 -29.5 23.0 -21.4 True BEAR
+2022-10-07 44.41 FY22E $8.38 (FY21's) Q2 2022 35.6 -24.6 32.2 -31.2 21.9 -21.4 True BEAR
+2022-10-14 45.12 FY22E $8.38 (FY21's) Q2 2022 31.1 -36.1 32.2 -33.6 20.1 -21.4 False BEAR
+2022-10-21 46.87 FY22E $8.38 (FY21's) Q3 2022 23.3 -36.2 32.2 -36.4 15.7 -21.4 False BEAR
+2022-10-28 47.48 FY22E $8.38 (FY21's) Q3 2022 17.3 -35.4 32.2 -29.6 14.4 -21.4 False BEAR
+2022-11-04 49.03 FY22E $8.38 (FY21's) Q3 2022 9.2 -45.8 32.2 -37.5 10.8 -21.4 False BEAR
+2022-11-11 53.14 FY22E $8.38 (FY21's) Q3 2022 -2.4 -56.0 32.2 -42.9 2.2 -23.5 False BEAR
+2022-11-18 50.07 FY22E $8.38 (FY21's) Q3 2022 -0.5 -52.4 32.2 -40.3 8.2 -27.2 False BEAR
+2022-11-25 51.56 FY22E $8.38 (FY21's) Q3 2022 -0.2 -52.1 32.2 -39.4 4.7 -27.9 False BEAR
+2022-12-02 51.55 FY22E $8.38 (FY21's) Q3 2022 -3.0 -54.7 32.2 -38.8 4.6 -27.9 False BEAR
+2022-12-09 50.2 FY22E $8.38 (FY21's) Q3 2022 -3.7 -60.9 32.2 -38.6 7.0 -30.6 False BEAR
+2022-12-16 49.8 FY22E $8.38 (FY21's) Q3 2022 -8.2 -69.6 32.2 -38.7 7.4 -33.7 False BEAR
+2022-12-23 50.86 FY22E $8.38 (FY21's) Q3 2022 -10.4 -69.3 32.2 -39.8 4.6 -35.4 False BEAR
+2022-12-30 50.39 FY22E $8.38 (FY21's) Q3 2022 -10.6 -68.0 32.2 -38.1 5.1 -35.4 False BEAR
+2023-01-06 55.02 FY22E $8.38 (FY21's) Q3 2022 -17.6 -74.5 32.2 -39.6 -4.2 -35.4 False BEAR
+2023-01-13 58.68 FY22E $8.38 (FY21's) Q3 2022 -22.9 -72.2 32.2 -41.6 -10.6 -36.4 False BEAR
+2023-01-20 57.44 FY22E $8.38 (FY21's) Q3 2022 -18.8 -73.2 32.2 -40.3 -9.0 -36.4 False BEAR
+2023-01-27 58.97 FY23E $6.28 (FY22's) Q4 2022 -19.4 -70.5 32.2 -39.8 -11.7 -36.4 False BASE
+2023-02-03 60.0 FY23E $6.28 (FY22's) Q4 2022 -28.4 -76.7 32.2 -36.4 -13.7 -38.2 False BASE
+2023-02-10 59.82 FY23E $6.28 (FY22's) Q4 2022 -26.2 -77.8 32.2 -31.0 -14.0 -38.0 False BASE
+2023-02-17 58.13 FY23E $6.28 (FY22's) Q4 2022 -23.8 -76.9 32.2 -32.7 -12.0 -37.7 False BASE
+2023-02-24 57.79 FY23E $6.28 (FY22's) Q4 2022 -22.7 -76.9 32.2 -32.9 -12.0 -37.7 False BASE
+2023-03-03 58.32 FY23E $6.28 (FY22's) Q4 2022 -28.6 -76.4 32.2 -34.7 -13.4 -39.9 False BASE
+2023-03-10 53.88 FY23E $6.28 (FY22's) Q4 2022 -20.2 -69.0 32.2 -23.5 -7.0 -40.6 False BASE
+2023-03-17 50.02 FY23E $6.28 (FY22's) Q4 2022 -13.8 -62.4 32.2 -11.5 -0.6 -40.6 False BASE
+2023-03-24 51.78 FY23E $6.28 (FY22's) Q4 2022 -19.1 -67.7 32.2 -11.8 -4.8 -40.6 False BASE
+2023-03-31 54.82 FY23E $6.28 (FY22's) Q4 2022 -27.1 -66.2 32.2 -10.2 -10.7 -42.7 False BASE
+2023-04-06 54.66 FY23E $6.28 (FY22's) Q4 2022 -38.2 -65.0 32.2 -12.3 -11.5 -53.0 False BEAR
+2023-04-14 56.5 FY23E $6.28 (FY22's) Q4 2022 -39.0 -73.0 32.2 -17.7 -15.6 -57.0 False BEAR
+2023-04-21 54.87 FY23E $6.28 (FY22's) Q4 2022 -38.5 -66.6 32.2 -16.8 -14.0 -57.0 False BEAR
+2023-04-26 52.58 FY23E $6.28 (FY22's) Q1 2023 -32.3 -71.9 32.2 -12.5 -11.1 -57.0 False BASE
+2023-05-05 54.41 FY23E $6.28 (FY22's) Q1 2023 -36.5 -76.4 32.2 -11.5 -15.2 -57.0 False BEAR
+2023-05-12 52.31 FY23E $6.28 (FY22's) Q1 2023 -30.1 -75.1 32.2 -10.6 -13.0 -57.0 False BASE
+2023-05-19 51.95 FY23E $6.28 (FY22's) Q1 2023 -31.3 -76.7 32.2 -13.2 -13.5 -57.0 False BASE
+2023-05-26 50.34 FY23E $6.28 (FY22's) Q1 2023 -32.6 -73.8 32.2 -15.3 -11.7 -57.0 False BEAR
+2023-06-02 51.61 FY23E $6.28 (FY22's) Q1 2023 -36.4 -78.2 32.2 -19.2 -14.9 -57.0 False BEAR
+2023-06-09 51.74 FY23E $6.28 (FY22's) Q1 2023 -32.4 -75.1 32.2 -22.3 -16.2 -57.0 False BASE
+2023-06-16 53.16 FY23E $6.28 (FY22's) Q1 2023 -32.0 -71.9 32.2 -24.8 -19.4 -57.0 False BASE
+2023-06-23 51.36 FY23E $6.28 (FY22's) Q1 2023 -36.8 -78.5 32.2 -27.3 -17.4 -57.0 False BEAR
+2023-06-30 53.26 FY23E $6.28 (FY22's) Q1 2023 -39.8 -82.3 32.2 -35.5 -21.4 -57.0 False BEAR
+2023-07-07 53.1 FY23E $6.28 (FY22's) Q1 2023 -37.7 -82.4 32.2 -32.9 -21.9 -57.0 False BEAR
+2023-07-14 52.92 FY23E $6.28 (FY22's) Q1 2023 -36.0 -78.2 32.2 -29.5 -22.5 -57.0 False BEAR
+2023-07-21 53.05 FY23E $6.28 (FY22's) Q1 2023 -35.9 -78.1 32.2 -29.4 -23.6 -57.0 False BEAR
+2023-07-26 53.7 FY23E $6.28 (FY22's) Q2 2023 -42.1 -85.0 32.2 -31.4 -25.4 -58.2 True BEAR
+2023-08-04 54.51 FY23E $6.28 (FY22's) Q2 2023 -50.1 -94.5 32.2 -31.5 -27.7 -64.0 True BEAR
+2023-08-11 55.45 FY23E $6.28 (FY22's) Q2 2023 -52.3 -98.1 32.2 -31.0 -30.1 -65.2 True BEAR
+2023-08-18 54.02 FY23E $6.28 (FY22's) Q2 2023 -46.6 -97.2 32.2 -29.3 -29.3 -65.2 True BEAR
+2023-08-25 53.98 FY23E $6.28 (FY22's) Q2 2023 -43.5 -92.7 32.2 -31.2 -30.4 -65.2 True BEAR
+2023-09-01 55.29 FY23E $6.28 (FY22's) Q2 2023 -46.0 -92.0 32.2 -32.9 -33.0 -65.2 True BEAR
+2023-09-08 53.71 FY23E $6.28 (FY22's) Q2 2023 -45.6 -94.4 32.2 -32.6 -31.9 -65.2 True BEAR
+2023-09-15 53.84 FY23E $6.28 (FY22's) Q2 2023 -45.4 -97.2 32.2 -32.2 -33.0 -65.2 True BEAR
+2023-09-22 50.25 FY23E $6.28 (FY22's) Q2 2023 -43.4 -101.7 32.2 -30.6 -29.4 -65.2 False BEAR
+2023-09-29 51.56 FY23E $6.28 (FY22's) Q2 2023 -45.4 -104.0 32.2 -33.6 -32.4 -65.2 True BEAR
+2023-10-06 50.28 FY23E $6.28 (FY22's) Q2 2023 -43.0 -102.7 32.2 -30.8 -31.9 -65.2 False BEAR
+2023-10-13 49.73 FY23E $6.28 (FY22's) Q2 2023 -46.4 -103.3 32.2 -29.3 -32.4 -65.6 False BEAR
+2023-10-20 48.99 FY23E $6.28 (FY22's) Q2 2023 -45.1 -107.9 32.2 -23.8 -32.7 -65.6 False BEAR
+2023-10-25 47.54 FY23E $6.28 (FY22's) Q3 2023 -36.8 -102.4 32.2 -17.4 -31.7 -65.6 False BEAR
+2023-11-03 49.73 FY23E $6.28 (FY22's) Q3 2023 -42.7 -103.2 32.2 -18.7 -35.8 -65.6 False BEAR
+2023-11-10 49.48 FY23E $6.28 (FY22's) Q3 2023 -44.7 -102.6 32.2 -22.9 -36.5 -65.6 False BEAR
+2023-11-17 51.7 FY23E $6.28 (FY22's) Q3 2023 -47.9 -98.8 32.2 -26.5 -40.1 -65.6 True BEAR
+2023-11-24 51.67 FY23E $6.28 (FY22's) Q3 2023 -46.2 -96.2 32.2 -31.1 -40.9 -65.6 True BEAR
+2023-12-01 52.3 FY23E $6.28 (FY22's) Q3 2023 -45.0 -96.3 32.2 -31.3 -42.3 -65.6 True BEAR
+2023-12-08 50.92 FY23E $6.28 (FY22's) Q3 2023 -45.5 -97.1 32.2 None -41.5 -65.6 True BEAR
+2023-12-15 54.24 FY23E $6.28 (FY22's) Q3 2023 -47.7 -95.4 32.2 None -45.7 -65.6 True BEAR
+2023-12-22 55.12 FY23E $6.28 (FY22's) Q3 2023 -48.6 -96.2 32.2 None -47.2 -65.6 True BEAR
+2023-12-29 54.84 FY23E $6.28 (FY22's) Q3 2023 -48.5 -96.2 32.2 None -47.4 -65.6 True BEAR
+2024-01-05 54.82 FY23E $6.28 (FY22's) Q3 2023 -45.6 -95.7 32.2 None -47.9 -65.6 True BEAR
+2024-01-12 53.37 FY23E $6.28 (FY22's) Q3 2023 -41.2 -90.0 32.2 None -46.9 -65.6 True BEAR
+2024-01-19 52.81 FY23E $6.28 (FY22's) Q3 2023 -38.5 -84.9 32.2 None -46.8 -65.6 True BEAR
+2024-01-26 54.06 FY24E $6.28 (FY22's) Q4 2023 -38.8 -83.9 32.2 None -48.4 -65.6 False BEAR
+2024-02-02 53.42 FY24E $6.28 (FY22's) Q4 2023 -36.8 -80.3 32.2 None -48.3 -65.6 False BEAR
+2024-02-09 53.99 FY24E $6.28 (FY22's) Q4 2023 -31.5 -72.8 32.2 None -49.1 -65.6 False BEAR
+2024-02-16 55.48 FY24E $6.28 (FY22's) Q4 2023 -32.6 -72.0 32.2 None -50.7 -65.6 False BEAR
+2024-02-23 56.39 FY24E $6.28 (FY22's) Q4 2023 -37.6 -74.8 32.2 None -51.7 -65.6 False BEAR
+2024-03-01 55.77 FY24E $6.28 (FY22's) Q4 2023 -36.7 -73.3 32.2 None -51.5 -65.6 False BEAR
+2024-03-08 56.61 FY24E $6.28 (FY22's) Q4 2023 -33.2 -67.4 32.2 None -52.3 -65.6 False BEAR
+2024-03-15 57.04 FY24E $6.28 (FY22's) Q4 2023 -27.8 -60.2 32.2 None -52.7 -65.6 False BASE
+2024-03-22 57.68 FY24E $6.28 (FY22's) Q4 2023 -28.6 -55.8 32.2 None -53.3 -65.6 False BASE
+2024-03-28 57.93 FY24E $6.28 (FY22's) Q4 2023 -21.7 -45.7 32.2 None -53.4 -65.6 False BASE
+2024-04-05 59.69 FY24E $6.28 (FY22's) Q4 2023 -23.0 -52.3 32.2 None -54.5 -65.5 False BASE
+2024-04-12 57.69 FY24E $6.28 (FY22's) Q4 2023 -24.5 -60.3 32.2 None -52.5 -65.4 False BASE
+2024-04-19 56.66 FY24E $6.28 (FY22's) Q4 2023 -29.1 -75.5 32.2 None -51.3 -65.4 False BASE
+2024-04-26 57.29 FY24E $6.28 (FY22's) Q1 2024 -24.6 -67.9 32.2 None -51.5 -65.4 False BASE
+2024-05-03 57.04 FY24E $6.28 (FY22's) Q1 2024 -21.4 -65.2 32.2 None -51.0 -65.4 False BASE
+2024-05-10 59.41 FY24E $6.28 (FY22's) Q1 2024 -30.3 -74.7 32.2 None -52.6 -65.4 False BASE
+2024-05-17 59.19 FY24E $6.28 (FY22's) Q1 2024 -26.8 -69.2 32.2 None -52.2 -65.1 False BASE
+2024-05-24 57.76 FY24E $6.28 (FY22's) Q1 2024 -29.8 -73.4 32.2 None -50.7 -64.4 False BASE
+2024-05-31 57.63 FY24E $6.28 (FY22's) Q1 2024 -34.1 -80.4 32.2 None -50.4 -64.2 False BEAR
+2024-06-07 55.73 FY24E $6.28 (FY22's) Q1 2024 -31.5 -72.3 32.2 None -48.5 -63.3 False BEAR
+2024-06-14 55.02 FY24E $6.28 (FY22's) Q1 2024 -30.8 -70.2 32.2 None -47.7 -62.8 False BEAR
+2024-06-21 53.99 FY24E $6.28 (FY22's) Q1 2024 -33.5 -73.3 32.2 None -46.6 -62.7 False BEAR
+2024-06-28 53.05 FY24E $6.28 (FY22's) Q1 2024 -37.3 -74.0 32.2 None -45.5 -62.7 False BEAR
+2024-07-05 52.23 FY24E $6.28 (FY22's) Q1 2024 -38.9 -75.8 32.2 None -44.7 -62.7 False BEAR
+2024-07-12 52.91 FY24E $6.28 (FY22's) Q1 2024 -37.2 -74.6 32.2 None -45.4 -62.7 False BEAR
+2024-07-19 53.9 FY24E $6.28 (FY22's) Q1 2024 -36.7 -74.8 32.2 None -46.4 -62.7 False BEAR
+2024-07-26 52.86 FY24E $6.28 (FY22's) Q2 2024 -35.6 -74.0 32.2 None -45.2 -62.7 False BEAR
+2024-08-02 52.01 FY24E $6.28 (FY22's) Q2 2024 -33.7 -76.6 32.2 None -44.1 -62.7 False BEAR
+2024-08-09 52.66 FY24E $6.28 (FY22's) Q2 2024 -36.3 -84.1 32.2 None -44.5 -62.7 False BEAR
+2024-08-16 53.91 FY24E $6.28 (FY22's) Q2 2024 -34.6 -77.3 32.2 None -45.5 -62.7 False BEAR
+2024-08-23 53.53 FY24E $6.28 (FY22's) Q2 2024 -31.7 -70.6 32.2 None -44.8 -62.7 False BEAR
+2024-08-30 53.58 FY24E $6.28 (FY22's) Q2 2024 -36.5 -75.6 32.2 None -44.6 -62.7 False BEAR
+2024-09-06 50.68 FY24E $6.28 (FY22's) Q2 2024 -34.3 -79.6 32.2 None -41.2 -62.7 False BEAR
+2024-09-13 50.15 FY24E $6.28 (FY22's) Q2 2024 -34.4 -73.0 32.2 None -40.4 -62.7 False BEAR
+2024-09-20 51.71 FY24E $6.28 (FY22's) Q2 2024 -37.0 -73.6 32.2 None -42.0 -62.7 False BEAR
+2024-09-27 55.08 FY24E $6.28 (FY22's) Q2 2024 -42.1 -79.7 32.2 None -45.4 -62.7 False BEAR
+2024-10-04 55.34 FY24E $6.28 (FY22's) Q2 2024 -42.5 -79.4 32.2 None -45.5 -62.7 False BEAR
+2024-10-11 53.78 FY24E $6.28 (FY22's) Q2 2024 -40.0 -76.9 32.2 None -43.6 -61.6 False BEAR
+2024-10-18 53.11 FY24E $6.28 (FY22's) Q2 2024 -36.4 -69.5 32.2 None -42.7 -61.1 False BEAR
+2024-10-25 49.7 FY24E $6.28 (FY22's) Q3 2024 -26.6 -60.4 32.2 None -38.4 -58.8 False BEAR
+2024-11-01 48.97 FY24E $6.28 (FY22's) Q3 2024 -21.3 -56.2 32.2 None -37.1 -57.8 False BEAR
+2024-11-08 46.49 FY24E $6.28 (FY22's) Q3 2024 -24.2 -49.6 32.2 None -33.3 -55.6 False BEAR
+2024-11-15 44.04 FY24E $6.28 (FY22's) Q3 2024 -16.2 -47.6 32.2 None -29.2 -55.0 False BEAR
+2024-11-22 45.46 FY24E $6.28 (FY22's) Q3 2024 -27.7 -46.0 32.2 None -31.0 -55.0 False BEAR
+2024-11-29 44.21 FY24E $6.28 (FY22's) Q3 2024 -24.6 -47.9 32.2 None -28.8 -53.5 False BEAR
+no 2-year horizon yet: 104 ['2024-12-06'] ['2026-11-27']
+1y 2019 RICH: 23 dates, median +7.0%, beat SPY 1
+1y 2020 CHEAP: 1 dates, median +161.3%, beat SPY 1
+1y 2020 RICH: 52 dates, median +43.8%, beat SPY 30
+1y 2021 CHEAP: 24 dates, median -10.2%, beat SPY 11
+1y 2021 FAIR: 5 dates, median -12.8%, beat SPY 1
+1y 2021 RICH: 23 dates, median +5.0%, beat SPY 9
+1y 2022 CHEAP: 52 dates, median +4.1%, beat SPY 16
+1y 2023 CHEAP: 26 dates, median +10.6%, beat SPY 0
+1y 2023 FAIR: 10 dates, median +5.3%, beat SPY 0
+1y 2023 RICH: 16 dates, median -0.4%, beat SPY 0
+1y 2024 CHEAP: 46 dates, median -43.4%, beat SPY 0
+1y 2024 FAIR: 3 dates, median -45.7%, beat SPY 0
+1y 2024 RICH: 3 dates, median -22.6%, beat SPY 0
+1y 2025 CHEAP: 7 dates, median -26.2%, beat SPY 3
+1y 2025 FAIR: 32 dates, median +31.0%, beat SPY 22
+1y 2025 RICH: 9 dates, median -10.6%, beat SPY 1
+```

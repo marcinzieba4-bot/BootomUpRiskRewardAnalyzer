@@ -132,3 +132,259 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $54.10 | Dow third quarter 2021 results | 3.25 | +2.00 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.6% | +5.7pp | -1.4% | ✓ |
 | 2021-12-23 | $55.14 | Dow third quarter 2021 results | 3.25 | +1.96 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +10.1% | +6.7pp | -3.0% | ✓ |
 | 2021-12-31 | $56.72 | Dow third quarter 2021 results | 3.25 | +1.92 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +6.6% | +3.8pp | -5.6% | ✓ |
+| 2022-01-07 | $59.10 | Dow third quarter 2021 results | 3.25 | +1.94 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-01-14 | $60.74 | Dow third quarter 2021 results | 3.25 | +1.89 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-01-21 | $56.72 | Dow third quarter 2021 results | 3.25 | +2.04 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-01-28 | $60.04 | Dow fourth quarter 2021 results | 2.95 | +2.28 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-02-04 | $60.60 | Dow fourth quarter 2021 results | 2.95 | +2.28 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-02-11 | $61.09 | Dow fourth quarter 2021 results | 2.95 | +2.27 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-02-18 | $60.59 | Dow fourth quarter 2021 results | 2.95 | +2.28 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-02-25 | $59.65 | Dow fourth quarter 2021 results | 2.95 | +2.29 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-03-04 | $58.83 | Dow fourth quarter 2021 results | 2.95 | +2.30 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-03-11 | $60.91 | Dow fourth quarter 2021 results | 2.95 | +2.26 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-03-18 | $62.39 | Dow fourth quarter 2021 results | 2.95 | +2.23 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-03-25 | $64.70 | Dow fourth quarter 2021 results | 2.95 | +1.96 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-04-01 | $64.18 | Dow fourth quarter 2021 results | 2.95 | +1.97 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-04-08 | $61.68 | Dow fourth quarter 2021 results | 2.95 | +2.25 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-04-14 | $65.49 | Dow fourth quarter 2021 results | 2.95 | +2.17 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-04-22 | $68.50 | Dow first quarter 2022 results | 3.10 | +2.09 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-04-29 | $66.50 | Dow first quarter 2022 results | 3.10 | +2.32 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-05-06 | $67.93 | Dow first quarter 2022 results | 3.10 | +2.22 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-05-13 | $67.56 | Dow first quarter 2022 results | 3.10 | +2.22 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-05-20 | $68.11 | Dow first quarter 2022 results | 3.10 | +2.21 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-05-27 | $69.06 | Dow first quarter 2022 results | 3.10 | +2.20 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-06-03 | $67.03 | Dow first quarter 2022 results | 3.10 | +2.23 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-06-10 | $61.87 | Dow first quarter 2022 results | 3.10 | +2.31 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-06-17 | $54.77 | Dow first quarter 2022 results | 3.10 | +2.23 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-06-24 | $53.14 | Dow first quarter 2022 results | 3.10 | +2.23 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-07-01 | $51.69 | Dow first quarter 2022 results | 3.10 | +2.23 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-07-08 | $51.38 | Dow first quarter 2022 results | 3.10 | +2.45 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-07-15 | $49.55 | Dow first quarter 2022 results | 3.10 | +2.65 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-07-22 | $50.85 | Dow second quarter 2022 results | 2.30 | +1.43 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-07-29 | $53.21 | Dow second quarter 2022 results | 2.30 | +1.43 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-08-05 | $51.49 | Dow second quarter 2022 results | 2.30 | +1.43 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-08-12 | $55.93 | Dow second quarter 2022 results | 2.30 | +1.43 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-08-19 | $55.49 | Dow second quarter 2022 results | 2.30 | +1.43 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-08-26 | $54.46 | Dow second quarter 2022 results | 2.30 | +1.43 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-09-02 | $49.31 | Dow second quarter 2022 results | 2.30 | +1.85 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-09-09 | $50.51 | Dow second quarter 2022 results | 2.30 | +1.43 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-09-16 | $46.42 | Dow second quarter 2022 results | 2.30 | +1.63 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-09-23 | $43.90 | Dow second quarter 2022 results | 2.30 | +1.63 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-09-30 | $43.93 | Dow second quarter 2022 results | 2.30 | +1.75 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-10-07 | $44.41 | Dow second quarter 2022 results | 2.30 | +1.75 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-10-14 | $45.12 | Dow second quarter 2022 results | 2.30 | +1.68 | -0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-10-21 | $46.87 | Dow third quarter 2022 results | 1.70 | +1.03 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-10-28 | $47.48 | Dow third quarter 2022 results | 1.70 | +1.03 | -0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-11-04 | $49.03 | Dow third quarter 2022 results | 1.70 | +1.03 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-11-11 | $53.14 | Dow third quarter 2022 results | 1.70 | +0.83 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-11-18 | $50.07 | Dow third quarter 2022 results | 1.70 | +1.03 | -0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-11-25 | $51.56 | Dow third quarter 2022 results | 1.70 | +0.83 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-12-02 | $51.55 | Dow third quarter 2022 results | 1.70 | +1.05 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-12-09 | $50.20 | Dow third quarter 2022 results | 1.70 | +1.25 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-12-16 | $49.80 | Dow third quarter 2022 results | 1.70 | +1.25 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-12-23 | $50.86 | Dow third quarter 2022 results | 1.70 | +0.83 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2022-12-30 | $50.39 | Dow third quarter 2022 results | 1.70 | +1.05 | -0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2023-01-06 | $55.02 | Dow third quarter 2022 results | 1.70 | +1.05 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2023-01-13 | $58.68 | Dow third quarter 2022 results | 1.70 | +0.68 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2023-01-20 | $57.44 | Dow third quarter 2022 results | 1.70 | +0.73 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2023-01-27 | $58.97 | Dow fourth quarter 2022 results | 1.70 | -0.12 | 0.26x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2023-02-03 | $60.00 | Dow fourth quarter 2022 results | 1.70 | -0.16 | 0.27x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2023-02-10 | $59.82 | Dow fourth quarter 2022 results | 1.70 | -0.15 | 0.27x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2023-02-17 | $58.13 | Dow fourth quarter 2022 results | 1.70 | -0.09 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-02-24 | $57.79 | Dow fourth quarter 2022 results | 1.70 | -0.07 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-03-03 | $58.32 | Dow fourth quarter 2022 results | 1.70 | -0.11 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-03-10 | $53.88 | Dow fourth quarter 2022 results | 1.70 | +0.02 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-03-17 | $50.02 | Dow fourth quarter 2022 results | 1.70 | +0.16 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-03-24 | $51.78 | Dow fourth quarter 2022 results | 1.70 | +0.07 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-03-31 | $54.82 | Dow fourth quarter 2022 results | 1.70 | -0.02 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-04-06 | $54.66 | Dow fourth quarter 2022 results | 1.70 | -0.02 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-04-14 | $56.50 | Dow fourth quarter 2022 results | 1.70 | -0.08 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-04-21 | $54.87 | Dow fourth quarter 2022 results | 1.70 | -0.03 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-04-26 | $52.58 | Dow first quarter 2023 results | 1.30 | -0.41 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2023-05-05 | $54.41 | Dow first quarter 2023 results | 1.30 | -0.49 | 0.26x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2023-05-12 | $52.31 | Dow first quarter 2023 results | 1.30 | -0.41 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2023-05-19 | $51.95 | Dow first quarter 2023 results | 1.30 | -0.40 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-05-26 | $50.34 | Dow first quarter 2023 results | 1.30 | -0.32 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-06-02 | $51.61 | Dow first quarter 2023 results | 1.30 | -0.39 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-06-09 | $51.74 | Dow first quarter 2023 results | 1.30 | -0.41 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2023-06-16 | $53.16 | Dow first quarter 2023 results | 1.30 | -0.47 | 0.25x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | - | - | - | - |
+| 2023-06-23 | $51.36 | Dow first quarter 2023 results | 1.30 | -0.39 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-06-30 | $53.26 | Dow first quarter 2023 results | 1.30 | -0.49 | 0.26x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | - | - | - | - |
+| 2023-07-07 | $53.10 | Dow first quarter 2023 results | 1.30 | -0.48 | 0.26x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | - | - | - | - |
+| 2023-07-14 | $52.92 | Dow first quarter 2023 results | 1.30 | -0.48 | 0.26x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | - | - | - | - |
+| 2023-07-21 | $53.05 | Dow first quarter 2023 results | 1.30 | -0.49 | 0.26x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | - | - | - | - |
+| 2023-07-26 | $53.70 | Dow second quarter 2023 results | 1.30 | -0.58 | 0.27x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2023-08-04 | $54.51 | Dow second quarter 2023 results | 1.30 | -0.63 | 0.28x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2023-08-11 | $55.45 | Dow second quarter 2023 results | 1.30 | -0.69 | 0.30x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2023-08-18 | $54.02 | Dow second quarter 2023 results | 1.30 | -0.61 | 0.28x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2023-08-25 | $53.98 | Dow second quarter 2023 results | 1.30 | -0.62 | 0.29x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2023-09-01 | $55.29 | Dow second quarter 2023 results | 1.30 | -0.69 | 0.31x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | - | - | - | - |
+| 2023-09-08 | $53.71 | Dow second quarter 2023 results | 1.30 | -0.63 | 0.29x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2023-09-15 | $53.84 | Dow second quarter 2023 results | 1.30 | -0.64 | 0.30x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2023-09-22 | $50.25 | Dow second quarter 2023 results | 1.30 | -0.44 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2023-09-29 | $51.56 | Dow second quarter 2023 results | 1.30 | -0.52 | 0.28x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2023-10-06 | $50.28 | Dow second quarter 2023 results | 1.30 | -0.46 | 0.27x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 1/8 FAIR | - | - | - | - |
+| 2023-10-13 | $49.73 | Dow second quarter 2023 results | 1.30 | -0.44 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2023-10-20 | $48.99 | Dow second quarter 2023 results | 1.30 | -0.41 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2023-10-25 | $47.54 | Dow third quarter 2023 results | 1.30 | -0.30 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2023-11-03 | $49.73 | Dow third quarter 2023 results | 1.30 | -0.42 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2023-11-10 | $49.48 | Dow third quarter 2023 results | 1.30 | -0.42 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2023-11-17 | $51.70 | Dow third quarter 2023 results | 1.30 | -0.57 | 0.32x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2023-11-24 | $51.67 | Dow third quarter 2023 results | 1.30 | -0.58 | 0.33x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2023-12-01 | $52.30 | Dow third quarter 2023 results | 1.30 | -0.64 | 0.35x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | - | - | - | - |
+| 2023-12-08 | $50.92 | Dow third quarter 2023 results | 1.30 | -0.53 | 0.32x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
+| 2023-12-15 | $54.24 | Dow third quarter 2023 results | 1.30 | -0.71 | 0.39x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2023-12-22 | $55.12 | Dow third quarter 2023 results | 1.30 | -0.76 | 0.49x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2023-12-29 | $54.84 | Dow third quarter 2023 results | 1.30 | -0.76 | 0.56x | BUY | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2024-01-05 | $54.82 | Dow third quarter 2023 results | 1.30 | -0.80 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2024-01-12 | $53.37 | Dow third quarter 2023 results | 1.30 | -0.76 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2024-01-19 | $52.81 | Dow third quarter 2023 results | 1.30 | -0.74 | 0.75x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2024-01-26 | $54.06 | Dow fourth quarter 2023 results | 1.50 | -0.04 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-02-02 | $53.42 | Dow fourth quarter 2023 results | 1.50 | -0.02 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-02-09 | $53.99 | Dow fourth quarter 2023 results | 1.50 | -0.04 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-02-16 | $55.48 | Dow fourth quarter 2023 results | 1.50 | -0.08 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-02-23 | $56.39 | Dow fourth quarter 2023 results | 1.50 | -0.11 | 0.24x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-03-01 | $55.77 | Dow fourth quarter 2023 results | 1.50 | -0.11 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-03-08 | $56.61 | Dow fourth quarter 2023 results | 1.50 | -0.12 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-03-15 | $57.04 | Dow fourth quarter 2023 results | 1.50 | -0.13 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-03-22 | $57.68 | Dow fourth quarter 2023 results | 1.50 | -0.16 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-03-28 | $57.93 | Dow fourth quarter 2023 results | 1.50 | -0.17 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-04-05 | $59.69 | Dow fourth quarter 2023 results | 1.50 | -0.23 | 0.30x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2024-04-12 | $57.69 | Dow fourth quarter 2023 results | 1.50 | -0.17 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-04-19 | $56.66 | Dow fourth quarter 2023 results | 1.50 | -0.13 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-04-26 | $57.29 | Dow first quarter 2024 results | 2.10 | +0.48 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-05-03 | $57.04 | Dow first quarter 2024 results | 2.10 | +0.47 | 0.29x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-05-10 | $59.41 | Dow first quarter 2024 results | 2.10 | +0.40 | 0.31x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2024-05-17 | $59.19 | Dow first quarter 2024 results | 2.10 | +0.39 | 0.32x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2024-05-24 | $57.76 | Dow first quarter 2024 results | 2.10 | +0.45 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-05-31 | $57.63 | Dow first quarter 2024 results | 2.10 | +0.46 | 0.30x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-06-07 | $55.73 | Dow first quarter 2024 results | 2.10 | +0.52 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-06-14 | $55.02 | Dow first quarter 2024 results | 2.10 | +0.54 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-06-21 | $53.99 | Dow first quarter 2024 results | 2.10 | +0.57 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-06-28 | $53.05 | Dow first quarter 2024 results | 2.10 | +0.60 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-07-05 | $52.23 | Dow first quarter 2024 results | 2.10 | +0.63 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-07-12 | $52.91 | Dow first quarter 2024 results | 2.10 | +0.60 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-07-19 | $53.90 | Dow first quarter 2024 results | 2.10 | +0.56 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-07-26 | $52.86 | Dow second quarter 2024 results | 1.70 | +0.32 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-08-02 | $52.01 | Dow second quarter 2024 results | 1.70 | +0.34 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-08-09 | $52.66 | Dow second quarter 2024 results | 1.70 | +0.32 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-08-16 | $53.91 | Dow second quarter 2024 results | 1.70 | +0.27 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-08-23 | $53.53 | Dow second quarter 2024 results | 1.70 | +0.28 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-08-30 | $53.58 | Dow second quarter 2024 results | 1.70 | +0.28 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-09-06 | $50.68 | Dow second quarter 2024 results | 1.70 | +0.39 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-09-13 | $50.15 | Dow second quarter 2024 results | 1.70 | +0.42 | 0.25x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-09-20 | $51.71 | Dow second quarter 2024 results | 1.70 | +0.35 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-09-27 | $55.08 | Dow second quarter 2024 results | 1.70 | +0.21 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-10-04 | $55.34 | Dow second quarter 2024 results | 1.70 | +0.20 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-10-11 | $53.78 | Dow second quarter 2024 results | 1.70 | +0.25 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-10-18 | $53.11 | Dow second quarter 2024 results | 1.70 | +0.27 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-10-25 | $49.70 | Dow third quarter 2024 results | 1.70 | +0.42 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-11-01 | $48.97 | Dow third quarter 2024 results | 1.70 | +0.45 | 0.27x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-11-08 | $46.49 | Dow third quarter 2024 results | 1.70 | +0.53 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-11-15 | $44.04 | Dow third quarter 2024 results | 1.70 | +0.58 | 0.21x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2024-11-22 | $45.46 | Dow third quarter 2024 results | 1.70 | +0.54 | 0.23x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2024-11-29 | $44.21 | Dow third quarter 2024 results | 1.70 | +0.57 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2024-12-06 | $41.99 | Dow third quarter 2024 results | 1.70 | +0.62 | 0.19x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2024-12-13 | $40.86 | Dow third quarter 2024 results | 1.70 | +0.64 | 0.18x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2024-12-20 | $39.94 | Dow third quarter 2024 results | 1.70 | +0.64 | 0.20x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2024-12-27 | $40.03 | Dow third quarter 2024 results | 1.70 | +0.63 | 0.22x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2025-01-03 | $39.40 | Dow third quarter 2024 results | 1.70 | +0.61 | 0.28x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2025-01-10 | $38.50 | Dow third quarter 2024 results | 1.70 | +0.63 | 0.26x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2025-01-17 | $41.04 | Dow third quarter 2024 results | 1.70 | +0.56 | 0.33x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2025-01-24 | $41.37 | Dow third quarter 2024 results | 1.70 | +0.54 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2025-01-31 | $39.05 | Dow fourth quarter 2024 results | 2.00 | -0.39 | 3.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-02-07 | $38.58 | Dow fourth quarter 2024 results | 2.00 | -0.37 | 3.46x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-02-14 | $38.67 | Dow fourth quarter 2024 results | 2.00 | -0.37 | 3.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-02-21 | $39.51 | Dow fourth quarter 2024 results | 2.00 | -0.40 | 3.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-02-28 | $38.11 | Dow fourth quarter 2024 results | 2.00 | -0.33 | 3.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-03-07 | $37.45 | Dow fourth quarter 2024 results | 2.00 | -0.30 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-03-14 | $36.97 | Dow fourth quarter 2024 results | 2.00 | -0.28 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
+| 2025-03-21 | $36.17 | Dow fourth quarter 2024 results | 2.00 | -0.27 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2025-03-28 | $34.36 | Dow fourth quarter 2024 results | 2.00 | -0.19 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2025-04-04 | $28.20 | Dow fourth quarter 2024 results | 2.00 | +0.16 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2025-04-11 | $28.43 | Dow fourth quarter 2024 results | 2.00 | +0.15 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2025-04-17 | $28.15 | Dow fourth quarter 2024 results | 2.00 | +0.14 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2025-04-25 | $30.02 | Dow first quarter 2025 results | 1.70 | -0.39 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-05-02 | $30.42 | Dow first quarter 2025 results | 1.70 | -0.41 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2025-05-09 | $29.48 | Dow first quarter 2025 results | 1.70 | -0.37 | 1.51x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-05-16 | $30.19 | Dow first quarter 2025 results | 1.70 | -0.40 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2025-05-23 | $28.32 | Dow first quarter 2025 results | 1.70 | -0.22 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-05-30 | $27.74 | Dow first quarter 2025 results | 1.70 | -0.19 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2025-06-06 | $28.55 | Dow first quarter 2025 results | 1.70 | -0.23 | 1.37x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-06-13 | $29.90 | Dow first quarter 2025 results | 1.70 | -0.39 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-06-20 | $27.76 | Dow first quarter 2025 results | 1.70 | -0.20 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-06-27 | $27.00 | Dow first quarter 2025 results | 1.70 | -0.17 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2025-07-03 | $28.46 | Dow first quarter 2025 results | 1.70 | -0.24 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-07-11 | $29.55 | Dow first quarter 2025 results | 1.70 | -0.39 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-07-18 | $28.34 | Dow first quarter 2025 results | 1.70 | -0.24 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-07-25 | $25.51 | Dow second quarter 2025 results | 1.70 | -0.25 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2025-08-01 | $21.79 | Dow second quarter 2025 results | 1.70 | -0.05 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2025-08-08 | $21.22 | Dow second quarter 2025 results | 1.70 | -0.01 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2025-08-15 | $23.36 | Dow second quarter 2025 results | 1.70 | -0.17 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-08-22 | $25.11 | Dow second quarter 2025 results | 1.70 | -0.26 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-08-29 | $24.63 | Dow second quarter 2025 results | 1.70 | -0.23 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-09-05 | $24.50 | Dow second quarter 2025 results | 1.70 | -0.23 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-09-12 | $25.04 | Dow second quarter 2025 results | 1.70 | -0.25 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-09-19 | $23.49 | Dow second quarter 2025 results | 1.70 | -0.18 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-09-26 | $22.96 | Dow second quarter 2025 results | 1.70 | -0.14 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2025-10-03 | $23.82 | Dow second quarter 2025 results | 1.70 | -0.20 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-10-10 | $20.65 | Dow second quarter 2025 results | 1.70 | +0.03 | 0.72x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2025-10-17 | $21.89 | Dow second quarter 2025 results | 1.70 | -0.06 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2025-10-24 | $24.81 | Dow third quarter 2025 results | 1.70 | -0.30 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-10-31 | $23.85 | Dow third quarter 2025 results | 1.70 | -0.25 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-11-07 | $22.29 | Dow third quarter 2025 results | 1.70 | -0.15 | 0.92x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2025-11-14 | $22.93 | Dow third quarter 2025 results | 1.70 | -0.20 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-11-21 | $22.20 | Dow third quarter 2025 results | 1.70 | -0.15 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | - | - | - | - |
+| 2025-11-28 | $23.85 | Dow third quarter 2025 results | 1.70 | -0.25 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-12-05 | $22.96 | Dow third quarter 2025 results | 1.70 | -0.21 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-12-12 | $23.97 | Dow third quarter 2025 results | 1.70 | -0.28 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-12-19 | $23.26 | Dow third quarter 2025 results | 1.70 | -0.25 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2025-12-26 | $23.29 | Dow third quarter 2025 results | 1.70 | -0.25 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-02 | $24.27 | Dow third quarter 2025 results | 1.70 | -0.30 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-09 | $26.33 | Dow third quarter 2025 results | 1.70 | -0.40 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-01-16 | $27.57 | Dow third quarter 2025 results | 1.70 | -0.45 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-01-23 | $28.25 | Dow third quarter 2025 results | 1.70 | -0.48 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-01-30 | $27.55 | Dow fourth quarter 2025 results | 1.55 | -0.60 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-02-06 | $31.78 | Dow fourth quarter 2025 results | 1.55 | -0.85 | 2.80x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-13 | $32.49 | Dow fourth quarter 2025 results | 1.55 | -0.89 | 3.11x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-20 | $30.52 | Dow fourth quarter 2025 results | 1.55 | -0.80 | 2.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-02-27 | $30.73 | Dow fourth quarter 2025 results | 1.55 | -0.81 | 2.41x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-03-06 | $33.28 | Dow fourth quarter 2025 results | 1.55 | -0.90 | 3.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-13 | $36.62 | Dow fourth quarter 2025 results | 1.55 | -1.02 | 6.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-20 | $36.65 | Dow fourth quarter 2025 results | 1.55 | -1.02 | 7.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-27 | $40.82 | Dow fourth quarter 2025 results | 1.55 | -1.20 | 193.44x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-02 | $41.40 | Dow fourth quarter 2025 results | 1.55 | -1.34 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-10 | $39.01 | Dow fourth quarter 2025 results | 1.55 | -1.12 | 33.34x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-17 | $35.60 | Dow fourth quarter 2025 results | 1.55 | -0.99 | 6.73x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-04-24 | $38.66 | Dow first quarter 2026 results | 2.00 | -0.54 | 7.53x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-01 | $40.29 | Dow first quarter 2026 results | 2.00 | -0.61 | 12.65x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-08 | $36.87 | Dow first quarter 2026 results | 2.00 | -0.46 | 5.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-15 | $38.75 | Dow first quarter 2026 results | 2.00 | -0.53 | 7.71x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-22 | $36.01 | Dow first quarter 2026 results | 2.00 | -0.44 | 5.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-05-29 | $33.75 | Dow first quarter 2026 results | 2.00 | -0.35 | 3.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-05 | $33.97 | Dow first quarter 2026 results | 2.00 | -0.35 | 3.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-12 | $33.85 | Dow first quarter 2026 results | 2.00 | -0.34 | 3.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-06-18 | $31.73 | Dow first quarter 2026 results | 2.00 | -0.26 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-06-26 | $29.04 | Dow first quarter 2026 results | 2.00 | -0.15 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-02 | $27.71 | Dow first quarter 2026 results | 2.00 | +0.02 | 1.52x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2026-07-10 | $29.03 | Dow first quarter 2026 results | 2.00 | -0.16 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-07-17 | $29.92 | Dow first quarter 2026 results | 2.00 | -0.20 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-07-24 | $29.84 | Dow second quarter 2026 results | 3.05 | +1.43 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-31 | $30.29 | Dow second quarter 2026 results | 3.05 | +1.41 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $29.34 | Dow second quarter 2026 results | 3.05 | +1.44 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $31.07 | Dow second quarter 2026 results | 3.05 | +1.37 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $32.35 | Dow second quarter 2026 results | 3.05 | +1.31 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $30.51 | Dow second quarter 2026 results | 3.05 | +1.40 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $29.44 | Dow second quarter 2026 results | 3.05 | +1.44 | 0.62x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $29.03 | Dow second quarter 2026 results | 3.05 | +1.46 | 0.61x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $28.73 | Dow second quarter 2026 results | 3.05 | +1.47 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $28.02 | Dow second quarter 2026 results | 3.05 | +1.61 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $27.97 | Dow second quarter 2026 results | 3.05 | +1.61 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $28.42 | Dow second quarter 2026 results | 3.05 | +1.58 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $29.93 | Dow second quarter 2026 results | 3.05 | +1.42 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $32.61 | Dow third quarter 2026 results | 2.90 | +0.98 | 0.97x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $34.70 | Dow third quarter 2026 results | 2.90 | +0.88 | 1.13x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-06 | $31.40 | Dow third quarter 2026 results | 2.90 | +1.05 | 0.89x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $33.04 | Dow third quarter 2026 results | 2.90 | +0.96 | 1.00x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $29.03 | Dow third quarter 2026 results | 2.90 | +1.20 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $30.20 | Dow third quarter 2026 results | 2.90 | +1.13 | 0.84x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |

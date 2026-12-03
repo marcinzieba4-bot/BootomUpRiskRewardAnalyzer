@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  DOW  ·  Dow Inc.  ·  $68.50  ·  RETROSPECTIVE as of 2022-04-22
+  Signal: ◉ BUY   Ratio B: 0.03x   Adj gap: +2.09  [UNDERVALUED]
+  Point-in-time: 5 sources, latest published 2022-04-22; latest print Q1 2022 (2022-04-21)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2022E revenues, USD bn  →  FY2024E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2022E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Packaging & Specialty Pl  $  36.146  $36.146  $38.707    +0.000    +2.561
+    +53.7% revenues in FY2021
+  Industrial Intermediates  $  21.651  $21.651  $23.185    +0.000    +1.534
+    +40.2% revenues in FY2021
+  Performance Materials &   $  12.426  $12.426  $13.306    +0.000    +0.880
+    +21.6% revenues in FY2021
+  Corporate                 $   0.411  $ 0.411  $ 0.440    +0.000    +0.029
+    +17.8% revenues in FY2021
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  70.634  $70.634  $75.638    +0.000    +5.004
+  FY2022E = FY21 $54.968B × (1 + 28.5%: no FY22 revenue guide in numbers, Q1 2022 net sales as reported, applied to the year); split pro rata to FY2021 net sales by segment (the MD&A's segment results, Corporate included)
+  Q1 2022 (2022-04-21): net sales $15.264B +28.5%; local price +28.0%, volume +3.0%;
+  gross margin 18.75% (+343.3bp); pre-tax margin 13.46% (+232.9bp); EPS $2.11 vs $1.32
+  Activity: net sales $15,264M vs $11,882M; cost of sales $12,402M vs $10,062M; R&D and SG&A $716M vs $560M; income (loss) before income taxes $2,055M vs $1,323M; EPS GAAP, diluted; the release's own words: 'GAAP earnings per share (EPS) was $2.11; Operating EPS1 was $2.34, compared to $1.36 in the year-ago period. Operating EPS excludes certain items in the quarter, totaling $0.23 per share, primarily due to asset-related charges.'
+  FY22: no revenue, EPS or margin guide in numbers (BASE takes Q1 2022 net sales growth as reported); the release's outlook is words: '“Looking ahead, we see strong demand across our end-markets,” said Fitterling. “While the geopolitical environment remains dynamic, our global scale, cost-advan...'
+
+  FY2022E EPS check:  $70.634B × 14.8% pre-tax × (1−21.4%) ÷ 0.740B  =  $11.13  (FY2022E: no EPS guide, FY21's GAAP $8.38 stands)
+  FY2024E BEAR check: $70.634B × 14.8% ÷ 0.741B  =  $11.11  (scenario $8.38)
+  FY2024E BULL check: $75.638B × 15.2% ÷ 0.741B  =  $12.22  (scenario $14.20)
+  Every 1pp of pre-tax margin ≈ $0.75 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                   -42.0%  ≥-18.0%    ≥6.0%   ≥21.0%    +28.5%  ★ XBULL  ████
+  Local price and product mix        -20.0%   ≥-8.0%    ≥4.0%    ≥9.0%    +28.0%  ★ XBULL  ████
+  Volume                              +4.0%    ≥5.0%    ≥6.0%    ≥6.0%     +3.0%  ⚠ BEAR  █░░░
+  Gross margin change               -50.0bp  ≥-30.0bp   ≥0.0bp  ≥30.0bp  +343.3bp  ★ XBULL  ████
+  Pre-tax margin change             -3860.0bp  ≥-1830.0bp  ≥210.0bp  ≥1340.0bp  +232.9bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.10 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $68 + 15% hurdle)
+  SCA adjustment:    +0.21  ·  EPP-distance adj +0.00  →  Adj composite 3.31  →  Gap +2.09  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY21 net sales +42.6%; Q1 net sales +28.5%, gross margin 18.8%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 8.2x FY22E vs a 7.8x 2.3-yr ex-FY19 median (53rd percentile of its own range)  (-0.05 × 25%  =  -0.013)
+    +  Growth vs own history: no FY22 revenue guide in numbers, Q1 2022 net sales as reported +28.5% vs a -10.3% 3-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $3.1B (Q1 2022 release), dividend $2.80 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Net sales growth                    +28.5%    -42.0%  -70.5%  Prices and volumes fall with oil and …
+  Local price and product mix         +28.0%    -20.0%  -48.0%  Polyethylene and intermediates prices…
+  Volume                               +3.0%     +4.0%   +1.0%  Demand and new capacity volumes stall
+  Gross margin change               +343.3bp   -50.0bp  -393.3bp  Feedstock costs outrun product prices
+  Pre-tax margin change             +232.9bp  -3860.0bp  -4092.9bp  Equity losses and charges as margins …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a mat…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$91  (model)  /  $58 (defined)
+  Bear probability (proxy model):  4.2%
+
+  KEY TRIGGER: net sales growth went from +34.2% (Q4 2021) to +28.5% (Q1 2022);
+  the bear case needs local price (+28.0% now) and the
+  pre-tax margin (+233bp now) to give way as well. Prices follow oil, feedstock and supply additions, and Dow's
+  equity affiliates (Sadara, the Kuwait joint ventures) swing with them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $8.38  (FY2022E: no EPS guide, FY21's GAAP $8.38 stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2020 13.4x, 2021 6.2x, 2022 6.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $50/share
+  Current $68 vs Updated EPP $50:  +36%  moderate distance to floor
+  Bear $58 vs Updated EPP $50:  +15%  ✓ bear stays above the floor
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Net sales growth                           -18.0      -46.5   BASE floor (vs +28 now)
+  Local price and product mix                 -8.0      -36.0   BASE floor (vs +28 now)
+  Volume                                       5.0       +2.0   BASE floor (vs +3 now)
+  Gross margin change                        -30.0     -373.3   BASE floor (vs +343 now)
+  Pre-tax margin change                    -1830.0    -2062.9   BASE floor (vs +233 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $8.38 × (1+26.4%)² = $13.39
+  At 7x P/E (conservative):  $94/share
+  + Cumul. dividends (2yr):  +$5.77/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $94  (▲25 from $68)
+  Conservative total return:  +45% over 2yr  = +23%/yr
+
+  26.4% EPS growth is what is left once the premium multiple (8.2x)
+  mean-reverts to 7x. Breakeven at 7x needs FY2024E EPS of $8.96,
+  i.e. 3.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $52.07  –  $71.86  (at 83th pct of range)
+  Annual dividend:      $2.80/share  (yield 4.1%)
+  Realized vol (1yr):   26% annualized
+  Beta vs broad market: 0.70
+  1-sigma range (1yr):  $51  –  $86  ($68 ± 26%)
+  2-sigma range (1yr):  $33  –  $104
+  ────────────────────────────────────────────────────────────
+  Bear $58 requires:  ~0.6σ price move  (within normal vol range)
+  A materials science and chemicals producer with a 0.7 beta: the stock is +30% off its December
+  low while net sales growth went from +34.2% (Q4 2021) to +28.5% (Q1 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        8.38   6.9x  $     58     4.2%     72.2%   -68.1pp  EPS +0.0%/yr (worst year FY18-FY21 ex-FY19, capped at 0%); P/E to its 10th pct
+  BASE       13.82   7.8x  $    108    14.5%     20.7%    -6.2pp  EPS +28.4%/yr (Q1 net sales + margin + buyback); P/E at its 2.3-yr ex-FY19 median
+  BULL       14.20  26.5x  $    376    50.6%      5.9%   +44.7pp  EPS +30.2%/yr (FY18-FY21 ex-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      14.20  30.3x  $    430    30.7%      1.1%   +29.6pp  EPS +30.2%/yr (best 2-yr run FY18-FY21 ex-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $340  /  Market EV: $91  /  Current: $68
+  Conservative EV (2yr, ④): $94 + $5.77 divs = $100 total value
+  Downside (→ Bear $58): 15.3%   Upside (→ Bull $376): 448.9%   Ratio B 0.03x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $68 the market needs $91 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 3.31: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.03x     +36%    +2.09  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.02x     +36%    +2.27  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.29x     +36%    +1.65  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.03x     +36%    +2.09  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.04x     +36%    +2.03  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.03x     +36%    +2.39  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.03x      -9%    +2.29  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.03x     +36%    +2.09  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q2 2022 release — the next read on net sales (+28.5% now) and local price (+28.0% now)
+  (2) Margins — gross +343.3bp and pre-tax +232.9bp in Q1 2022: feedstock costs, product prices, equity earnings and charges
+  (3) The FY22 outlook — no FY22 revenue guide in numbers, Q1 2022 net sales as reported
+  (4) Volume and price — volume +3% and local price +28% in Q1 2022: demand against the price cycle
+  (5) Capital return at 8x — a $2.80 dividend a year; share repurchases reach BASE through the diluted share count: management's own read of the multiple
+  ◉ BUY  |  EPP floor $50  |  ADD below ~$92  |  TRIM above $376
+════════════════════════════════════════════════════════════════════════
+

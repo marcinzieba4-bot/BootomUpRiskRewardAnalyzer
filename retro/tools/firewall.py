@@ -82,6 +82,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
     python3 retro/tools/firewall.py 2018-01-01 PM           # PM 2014-2017: also planted revenue words, heated tobacco units and the 2015 themes' readings
     python3 retro/tools/firewall.py 2019-07-26 DOW          # the DOW gate, and from 2019-07-26 its models (retro/README.md, "DOW")
+    python3 retro/tools/firewall.py 2024-09-12 DOW          # DOW 2022-2026: also a planted revenue level and the vintages' theme words
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
     python3 retro/tools/firewall.py 2010-01-01 MNST         # the MNST series (Hansen Natural Corporation, HANS) in staging/retrospective (retro/README.md, "MNST")
     python3 retro/tools/firewall.py 2010-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective
@@ -1043,10 +1044,17 @@ if TICKER == "DOW":    # (retro/README.md, "DOW") the gate's test (the MRNA enco
                  **{k: "PLANTED" for k in ("normalization", "revenue_note", "shares_note", "climate_quote", "feedstock_quote",
                                             "groups_basis", "history_start_note", "no_cyclical")},
                  **{k: -99.0 for k in ("prev_fy_pretax_margin", "check_pretax_margin", "tax_rate")})
+        if "theme_quotes" in v:     # the 2022-2026 vintages' own words (DOW 2022-2026): planted too
+            v.update(theme_quotes={k: "PLANTED" for k in ("ECOMMERCE", "EV", "CLOUD", "GENAI")}, theme_absent=["PLANTED"],
+                     durability="CYCLICAL", cyclical_quote="PLANTED")
         f["history_vintages"].append(v)
         f["dividends"].append({"published": later, "source": last["source"], "per_share_q": 9.99, "quote": "PLANTED"})
         f["guides"].append({"published": later, "source": last["source"], "fy": int(later[:4]), "field": False, "quote": "PLANTED",
                             "why": "PLANTED"})
+        ya = max((p for p in f0["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
+        f["guides"].append({"published": later, "source": last["source"], "fy": 2099, "field": True, "kind": "q_revenue_level",
+                            "quarter": "Q4 2099", "level_b": 99.9, "year_ago_quarter": ya["quarter"], "year_ago_m": ya["raw"]["rev_m"],
+                            "year_ago_source": ya["source"], "quote": "PLANTED", "why": "PLANTED"})   # a numeric revenue level (DOW 2022-2026)
         f["company_names"].append({"published": later, "source": last["source"], "company": "PLANTED", "quote": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)

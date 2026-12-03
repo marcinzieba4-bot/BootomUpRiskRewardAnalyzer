@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  DOW  ·  Dow Inc.  ·  $29.03  ·  RETROSPECTIVE as of 2026-07-10
+  Signal: ✕ AVOID   Ratio B: 1.78x   Adj gap: -0.16  [FAIRLY VALUED]
+  Point-in-time: 5 sources, latest published 2026-07-10; latest print Q1 2026 (2026-04-23)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Packaging & Specialty Pl  $  18.756  $18.756  $17.633    +0.000    -1.123
+    -8.3% revenues in FY2025
+  Industrial Intermediates  $  10.481  $10.481  $ 9.854    +0.000    -0.627
+    -5.9% revenues in FY2025
+  Performance Materials &   $   7.636  $ 7.636  $ 7.179    +0.000    -0.457
+    -5.1% revenues in FY2025
+  Corporate                 $   0.657  $ 0.657  $ 0.618    +0.000    -0.039
+    -5.9% revenues in FY2025
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  37.530  $37.530  $35.284    +0.000    -2.246
+  FY2026E = FY25 $39.968B × (1 − 6.1%: no FY26 revenue guide in numbers, Q1 2026 net sales as reported, applied to the year); split pro rata to FY2025 net sales by segment (the MD&A's segment results, Corporate included)
+  Q1 2026 (2026-04-23): net sales $9.794B -6.1%; local price -7.0%, volume -2.0%;
+  gross margin 6.53% (+10.2bp); pre-tax margin -3.98% (-39.7bp); EPS $(0.74) vs $(0.44)
+  Activity: net sales $9,794M vs $10,431M; cost of sales $9,154M vs $9,760M; R&D and SG&A $598M vs $566M; income (loss) before income taxes $(390)M vs $(374)M; EPS GAAP, diluted; the release's own words: 'GAAP net loss was $445 million. Op. EBIT1 was $154 million, down $76 million year-over-year. This was primarily driven by lower prices, which were partly offset by tailwinds from the Company’s cost reduction program.'
+  FY26: no revenue, EPS or margin guide in numbers (BASE takes Q1 2026 net sales growth as reported); the release's outlook is words: '“We are already seeing rapid positive momentum from our announced pricing actions in every business and every region, as well as constructive impacts to our ope...'
+
+  FY2026E EPS check:  $37.530B × 3.7% pre-tax × (1−24.9%) ÷ 0.721B  =  $1.45  (FY2026E: no EPS guide, FY24's GAAP $1.57 stands (FY25 is excluded: a GAAP loss, $(3.70) diluted (DW41, its statement of income; DW40, the Q4 release's significant items); the company's Operating EPS also removes recurring restructuring and asset related charges (not used), and the reported EPS is a loss))
+  FY2028E BEAR check: $37.530B × 3.7% ÷ 0.711B  =  $1.47  (scenario $0.88)
+  FY2028E BULL check: $35.284B × 4.1% ÷ 0.711B  =  $1.53  (scenario $1.41)
+  Every 1pp of pre-tax margin ≈ $0.39 EPS ≈ $8/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                   -42.0%  ≥-18.0%    ≥6.0%   ≥21.0%     -6.1%  ◦ BASE  ██░░
+  Local price and product mix        -20.0%   ≥-8.0%    ≥4.0%    ≥9.0%     -7.0%  ◦ BASE  ██░░
+  Volume                              +4.0%    ≥5.0%    ≥6.0%    ≥6.0%     -2.0%  ⚠ BEAR  █░░░
+  Gross margin change               -50.0bp  ≥-30.0bp   ≥0.0bp  ≥30.0bp   +10.2bp  ▲ BULL  ███░
+  Pre-tax margin change             -3860.0bp  ≥-1830.0bp  ≥210.0bp  ≥1340.0bp   -39.7bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.21 / 4.00  (back-solved from $29 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj -0.10  →  Adj composite 2.05  →  Gap -0.16  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY25 net sales -7.0%; Q1 net sales -6.1%, gross margin 6.5%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 18.5x FY26E vs a 19.5x 6.5-yr ex-FY19 ex-FY23 ex-FY25 median (48th percentile of its own range)  (+0.03 × 25%  =  +0.007)
+    +  Growth vs own history: no FY26 revenue guide in numbers, Q1 2026 net sales as reported -6.1% vs a -7.0% 7-yr median  (+0.09 × 20%  =  +0.018)
+    +  Cash and cash equivalents $4.1B (Q1 2026 release), dividend $1.40 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Net sales growth                     -6.1%    -42.0%  -35.9%  Prices and volumes fall with oil and …
+  Local price and product mix          -7.0%    -20.0%  -13.0%  Polyethylene and intermediates prices…
+  Volume                               -2.0%     +4.0%   +6.0%  Demand and new capacity volumes stall
+  Gross margin change                +10.2bp   -50.0bp  -60.2bp  Feedstock costs outrun product prices
+  Pre-tax margin change              -39.7bp  -3860.0bp  -3820.3bp  Equity losses and charges as margins …
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a mat…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$15  (model)  /  $6 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: net sales growth went from -9.1% (Q4 2025) to -6.1% (Q1 2026);
+  the bear case needs local price (-7.0% now) and the
+  pre-tax margin (-40bp now) to give way as well. Prices follow oil, feedstock and supply additions, and Dow's
+  equity affiliates (Sadara, the Kuwait joint ventures) swing with them.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.57  (FY2026E: no EPS guide, FY24's GAAP $1.57 stands (FY25 is excluded: a GAAP loss, $(3.70) diluted (DW41, its statement of income; DW40, the Q4 release's significant items); the company's Operating EPS also removes recurring restructuring and asset related charges (not used), and the reported EPS is a loss))
+  Min viable P/E at panic:          13x  [median of calendar-year P/E lows: 2020 13.4x, 2021 6.2x, 2022 6.9x, 2024 24.9x, 2026 15.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $20/share
+  Current $29 vs Updated EPP $20:  +42%  ⚠ far above floor — large drawdown room
+  Bear $6 vs Updated EPP $20:  -71%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Net sales growth                           -18.0      -11.9   BASE floor (vs -6 now)
+  Local price and product mix                 -8.0       -1.0   BASE floor (vs -7 now)
+  Volume                                       5.0       +7.0   BASE floor (vs -2 now)
+  Gross margin change                        -30.0      -40.2   BASE floor (vs +10 now)
+  Pre-tax margin change                    -1830.0    -1790.3   BASE floor (vs -40 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.57 × (1+0.0%)² = $1.57
+  At 19x P/E (conservative):  $30/share
+  + Cumul. dividends (2yr):  +$2.88/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $30  (▲1 from $29)
+  Conservative total return:  +13% over 2yr  = +6%/yr
+
+  At 18.5x the multiple is already near its 19x median, so the conservative
+  case is a growth question: breakeven at 19x needs FY2028E EPS of $1.38,
+  i.e. -6.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $20.40  –  $42.74  (at 39th pct of range)
+  Annual dividend:      $1.40/share  (yield 4.8%)
+  Realized vol (1yr):   49% annualized
+  Beta vs broad market: 0.30
+  1-sigma range (1yr):  $15  –  $43  ($29 ± 49%)
+  2-sigma range (1yr):  $1  –  $58
+  ────────────────────────────────────────────────────────────
+  Bear $6 requires:  ~1.6σ price move  (unusual — requires fundamental break)
+  A materials science and chemicals producer with a 0.3 beta: the stock is +41% off its October
+  low while net sales growth went from -9.1% (Q4 2025) to -6.1% (Q1 2026).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.88   7.1x  $      6    17.6%     14.5%    +3.1pp  EPS -25.1%/yr (worst year FY18-FY24 ex-FY19 ex-FY23, capped at 0%); P/E to its 10th pct
+  BASE        1.41  19.5x  $     27    61.5%     50.7%   +10.8pp  EPS -5.4%/yr (Q1 net sales + margin + buyback); P/E at its 6.5-yr ex-FY19 ex-FY23 ex-FY25 median
+  BULL        1.41  29.9x  $     42    17.6%     29.3%   -11.6pp  EPS -5.4%/yr (FY18-FY24 ex-FY19 ex-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.01  34.4x  $    207     3.3%      5.5%    -2.2pp  EPS +95.7%/yr (best 2-yr run FY18-FY24 ex-FY19 ex-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $32  /  Market EV: $38  /  Current: $29
+  Conservative EV (2yr, ④): $30 + $2.88 divs = $33 total value
+  Downside (→ Bear $6): 79.3%   Upside (→ Bull $42): 44.7%   Ratio B 1.78x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $29 the market needs $38 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.21 against a model
+  read of 2.05: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.78x     +42%    -0.16  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.10x     +42%    +0.24  MODESTLY UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +42%    -0.59  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.65x     +42%    -0.13  FAIRLY VALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.92x     +42%    -0.18  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.78x     +42%    +0.14  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.78x     +16%    -0.06  FAIRLY VALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.78x     +42%    -0.06  FAIRLY VALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q2 2026 release — the next read on net sales (-6.1% now) and local price (-7.0% now)
+  (2) Margins — gross +10.2bp and pre-tax -39.7bp in Q1 2026: feedstock costs, product prices, equity earnings and charges
+  (3) The FY26 outlook — no FY26 revenue guide in numbers, Q1 2026 net sales as reported
+  (4) Volume and price — volume -2% and local price -7% in Q1 2026: demand against the price cycle
+  (5) Capital return at 18x — a $1.40 dividend a year; share repurchases reach BASE through the diluted share count: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $20  |  ADD below ~$23  |  TRIM above $42
+════════════════════════════════════════════════════════════════════════
+
