@@ -2136,7 +2136,7 @@ touching either directory.
   9.7-27.9x; no other tested call (a five-year window and the signals at BEAR or XBULL included) moves a class; any SBUX profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input; the PM, MNST, PG,
   BMW and DOW batches are separate (retro/README.md, "SBUX").
-  BMW (Bayerische Motoren Werke Aktiengesellschaft, Xetra: BMW, Yahoo BMW.DE), the sixty-fourth ticker, sits in `staging/retrospective/BMW` (2016-03-18 to 2017-12-29 so far; 2008-2017 requested),
+  BMW (Bayerische Motoren Werke Aktiengesellschaft, Xetra: BMW, Yahoo BMW.DE), the sixty-fourth ticker, sits in `staging/retrospective/BMW` (2016-03-18 to 2021-12-30 so far; 2008-2017 requested, then 2018-2021),
   the first ticker without SEC filings: its facts come only from the reports BMW Group's Company Reports page lists, downloaded with a
   headless browser, converted with `retro/tools/pdf2text.py` (new) and checked word for word (153/153); each report is dated by BMW's
   own financial calendar and counted from the next Xetra trading day (no report states its time). The page lists nothing before 2015
@@ -2154,6 +2154,20 @@ touching either directory.
   dollar benchmark: a question for the owner, recorded, the shared method unchanged); `retro/tools/docs_corpus.py` (new) lets
   `selftext.py` read the reports; iX3, BMW i4, BMW iX, YOUR NOW and SHARE NOW join the anachronism list; CHEAP 66, RICH 25, FAIR 3 of 94
   dates; the signals at BEAR move 65 classes; the live `bmw_signal_model.py`, the other European models and any BMW profile are 2026
-  analyses, never inputs (retro/README.md, "BMW").
+  analyses, never inputs (retro/README.md, "BMW"). From 2018 (209 dates, 2018-01-05 to 2021-12-30, none refused): the Annual Reports
+  2017-2019, the BMW Group Report 2020 and the twelve quarterly reports of 2018-2021, all listed on the Company Reports page, appended to
+  the fact sheet (every earlier fact asserted unchanged; verbatim 500/500), each dated by the latest calendar public before it (from 2019
+  the annual report's: the quarterly statements carry none), the calendar's own label in the "next print" line; new label-tolerant
+  readers for the 2018-2021 layouts; IFRS EPS of common stock throughout (2017 €13.12, then €13.07 restated for IFRS 15, 2018 €10.82,
+  then €10.60, 2019 €7.47, 2020 €5.73; the US tax benefit, DriveNow and the €1.4 billion antitrust provision far from the one-off tests),
+  so BEAR leaves the 0% cap for 2018's -17.2% (2019-03-21) and 2019's -29.5% (2020-03-19); the guided margin step from the outlook
+  table's '2017 adjusted' base (9.2%) in 2018, no step after the Q3 2018 bound 'at least 7' (the MMM rule), the 2021 revised columns
+  (7-9%, 9.5-10.5%) as the latest field; the frozen step formula gives BASE about -250%/yr on 2020's 0-3% guide and +65-78%/yr in 2021,
+  recorded, not changed (no step moves 53 classes); EV in scope for a carmaker, on the watch list from the BMW Group Report 2020's
+  "supply and demand distortions in the transition from conventionally powered vehicles to alternative drivetrain concepts"
+  (company-acknowledged, the F encoding, text only), the 2018-2019 reports' conventional-drivetrain regulation words quoted before;
+  CRYPTO out of scope; ad hoc announcements are not on the page and unread; YOUR NOW and SHARE NOW re-dated to 2019-05-07; CHEAP 97,
+  FAIR 50, RICH 62; the signals at BEAR move 102 classes, no margin step 53, FY2019 without the provision 47; built in a new session
+  without opening the 2016-2017 outcomes or findings (retro/README.md, "BMW 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

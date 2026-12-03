@@ -49476,6 +49476,133 @@ calendar entries, prints and vintages; the parser reads each report's tables by 
 change fails loudly. EV goes live on
 2020-01-01 and must be read on BMW's own words.
 
+### BMW 2018-2021: four more annual reports and twelve quarterly reports, the IFRS 15 base, a bound, three revisions, EV on the watch list from the Report 2020
+
+Built in a new session (branch `claude/bmw-retro-2018-2021`, from the newest code, `claude/admiring-rubin-al3jjp` at d5acded4) without
+opening the 2016-2017 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files). The owner asked for 2018-2021 "same
+rules as before". Everything above still applies; this section records what is new.
+
+```bash
+# DIR: the 2015-2021 reports, downloaded with a headless browser from the URLs in the fact sheet's sources (the 2015-2017 ones again)
+python3 -I retro/tools/pdf2text.py DIR
+python3 -I retro/generators/bmw/gen_bmw.py DIR                           # 25 prints, 6 vintages; every 2015-2017 fact unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist.json                   # 500/500
+python3 retro/build_bmw.py --weekly 2008-01-01 2017-12-31               # regression: the 94 models of 2016-2017 byte for byte
+python3 retro/build_bmw.py --weekly 2018-01-01 2021-12-31               # 209 built (2018-01-05 .. 2021-12-30), none refused
+python3 retro/build_bmw.py --gate-md
+python3 retro/tools/controls.py BMW 2018-01-01 2021-12-31                # the four vintages: 0 change an earlier date
+python3 retro/generators/bmw/controls_bmw.py 2018-01-01 2021-12-31      # print, bound, EV event and CRYPTO controls: 0 earlier
+python3 retro/generators/bmw/sens_bmw_1821.py SCRATCH                   # the calls below, classified offline
+python3 -I retro/tools/docs_corpus.py BMW DIR CORPUS && python3 -I retro/tools/selftext.py BMW --filings CORPUS \
+    --allow Xetra "BMW Group Archive" "Company Reports" GATE.md PressClub
+```
+
+**Sources.** Sixteen more reports, each listed on the Company Reports page (read 2026-12-03 with a headless browser) and cited by its PDF
+URL: the Annual Reports 2017, 2018 and 2019, the BMW Group Report 2020 (listed as "Annual Report 2020"), and the quarterly reports of
+Q1 2018 to Q3 2021 (from 2019 the first and third quarters are "Quarterly Statements", from 2021 the second a "Half-Year Report"). Every
+needed report could be reached; nothing was taken from a secondary copy and no file name was guessed. BMW's ad hoc announcements and press
+releases are not on that page and were not read (the earlier batch's source rule), so a guidance change they carried enters with the next
+report: no profit warning between reports is a fact here. The generator appends (`docs18`, `cal18`, `QSID`, `SPEC`); the 2015-2017 part
+is unchanged and the earlier facts are asserted equal to the committed sheet.
+
+**Dates.** Each report's date is the one the financial calendar public before it gives: the previous report's to 2018, and from 2019,
+when the quarterly statements and half-year reports carry no calendar, the latest annual report's (each label as that calendar prints it,
+"Quarterly Report to 31 March 2019" for what was published as a Quarterly Statement; the "next print" line uses the calendar's label, a
+self-text finding corrected before any outcome). Each counts from the next Xetra trading day, as before. As a sanity check (not a
+source) every PDF's creation date is on or before its calendar date except the Annual Report 2017's hosted file (created 2018-03-26,
+after the 2018-03-21 press conference: a later re-render, used as hosted and disclosed here).
+
+**Layouts.** From 2018 the "BMW Group in figures" rows are "Deliveries", "Group revenues", "Group profit / loss before tax (EBT)";
+from 2021 EPS of common and preferred stock have rows of their own; the annual reports of 2018-2020 move the five-year table and the
+ten-year comparison (one ten-column table in the Report 2020). New label-tolerant readers (`row2`, `figures2`, `annual2`, `ten_year2`,
+`calendar2`, `outlook2`) take each row by its label; each quarter's published Automotive EBIT margin, each annual report's five-year
+margins, the five-year and ten-year revenues and pre-tax profit, and each half-year or nine-month column against the sum of its quarters
+are asserted.
+
+**Encodings (decided before any outcome was computed).**
+
+- **EPS** stays IFRS EPS of common stock from each report's five-year table, the years it no longer prints carried from the latest
+  earlier vintage: 2017 €13.12 (Annual Report 2017), restated to €13.07 by the Annual Report 2018 (IFRS 15), 2018 €10.82, restated to
+  €10.60 by the Annual Report 2019, 2019 €7.47, 2020 €5.73. The one-off items the reports list are far from the AAPL FY2002 test and its
+  mirror: the US tax reform's €977 million benefit in 2017 (net profit €8,706 million), the DriveNow revaluation in 2018, the €1.4
+  billion EU antitrust provision of Q1 2019 (net profit €5,022 million); no report prints an EPS without them, so none is adjusted or
+  excluded. The ten-year comparisons still print no EPS before 2011 (net profit only), so the history starts with 2011 and BEAR, the 0%
+  cap to 2019-03-15, becomes 2018's -17.2% from 2019-03-21 and 2019's -29.5% from 2020-03-19.
+- **A fourth quarter** is still the annual report's year less the third quarter's nine months. Later reports restate years (IFRS 15,
+  the 2019 accounting policy change, the 2021 revision of delivery data after BMW's review of its sales reporting), so a Q4 print's
+  year-ago column can differ from the Q4 print of the year before; each is used as its own report shows it (`q4_restated` lists the
+  differences: Q4 2017 revenues €26,007 million against €24,958 million in the Q4 2018 print's year-ago column, and others).
+- **The guided margin step.** Every outlook table still gives words for profit before tax and deliveries (and, to the 2018 outlook,
+  Automotive revenues), and a range for the Automotive EBIT margin; its midpoint is the guided step, as before. New: (a) the 2018
+  tables print last year's margin restated ('2017 adjusted', IFRS 15: 9.2% against 8.9% reported), so the step's base is that column
+  (`auto_ebit_margin_base`; the reported 8.88% moves no class); (b) the Quarterly Report to 30 September 2018 replaces the 8-10% range
+  with 'at least 7', a one-sided bound, so it gives no step and the margin signal reads the latest quarter's change (the MMM "to exceed"
+  rule; read as a 7% point, no class moves); (c) the 2021 tables add a revised column, 'between 7 and 9' (Half-Year Report) and 'between
+  9.5 and 10.5' (Q3 statement), which is the latest field (`auto_ebit_margin_was` keeps the original for the text; unused, 3 classes).
+  The ranges: 2019 6-8%, then 4.5-6.5% from Q1 2019 (the antitrust provision); 2020 2-4%, then 0-3% from Q1 2020 (COVID-19); 2021 6-8%,
+  7-9%, 9.5-10.5%.
+- **The step's arithmetic at low margins (recorded, not changed).** Method r2's frozen engine carries the step as EPS growth of
+  (guided midpoint - last year's margin) / guided midpoint. With 2020's 0-3% (midpoint 1.5%) against 2019's 4.91% that is -227%, so BASE
+  runs about -250%/yr from 2020-05-08 to 2021-03-12; with 2021's 7.0-10.0% midpoints against 2020's 2.67% it is +62% to +73%, so BASE
+  (and BULL and XBULL at their floors) runs +65-78%/yr in 2021. Both are the frozen formula's output on BMW's own numbers; no step at
+  all moves 53 classes (the batch's largest encoding call). A rule for a guided margin near zero would be a new method version, the
+  owner's call.
+- **BASE** is still the latest quarter's Group revenue growth as reported plus the net share change (no revenue guide in numbers).
+- **Signals and rule T** unchanged (the Annual Report 2015's values). Q2 2020's Group pre-tax loss (€-300 million) and Q1 2019's and
+  Q2 2020's negative Automotive EBIT enter the margins as published; Financial Services profit before tax stays positive throughout.
+- **Dividend** the annual report's proposal: €4.00 (2017), €3.50, €2.50, €1.90 (2020).
+- **Kind DURABLE**: no annual report of 2017-2020 contains "cyclical" (asserted).
+- **Themes.** **EV** (live 2020-01-01, scoped to "battery-electric vehicles displace ICE powertrains, ...") is in scope for a carmaker
+  and read on each annual report's risk words (the F reading). The Annual Reports 2018 and 2019 name "increasingly restrictive vehicle
+  emissions regulations, particularly for conventional drivetrain systems" and answer them with BMW's own electrified models: they name
+  no shift of demand away from BMW's combustion-engine vehicles, so the "why" quotes them with an empty watch list (2020-01-03 to
+  2021-03-12). The BMW Group Report 2020 (2021-03-18 on) says "the BMW Group could be confronted with supply and demand distortions in
+  the transition from conventionally powered vehicles to alternative drivetrain concepts" under competition that "could put pressure on
+  sales volumes, selling prices and margins": EV is on the watch list, company-acknowledged, with no market read (event
+  `ev_company_acknowledged`, the F encoding: a factor pair netting to zero, text only; 0 classes). **CRYPTO** (live 2020-10-21, scoped
+  to payments networks, banks, exchanges and remittance) is out of scope: no annual report names crypto assets or digital currencies, and
+  the Report 2020 names blockchain only as BMW's own pilot tool (`theme_readings`, text only). The rest name no carmaker.
+- **Not encoded**: the Report 2020's "The BMW Group intends to increase its stake in the BMW Brilliance joint venture from 50 % to
+  75 %" (a pending deal: text until it closes, in no figure here). Anachronisms: "YOUR NOW" and "SHARE NOW" are re-dated to the Quarterly
+  Statement to 31 March 2019 (released 2019-05-07), the earliest report read that names them; BMW i4 and BMW iX stay at the Annual
+  Report 2019 (no 2018-2019 quarterly report names them); no new term was added.
+- **Currency and the benchmark**: the euro-against-SPY question stays recorded for the owner; the shared method is unchanged.
+
+**Results.** CHEAP 97, FAIR 50, RICH 62 of 209 dates (2018: CHEAP 41, RICH 10, FAIR 1; 2019: CHEAP 42, RICH 6, FAIR 4; 2020: RICH
+32, CHEAP 14, FAIR 7; 2021: FAIR 38, RICH 14); legacy tiers BUY 134, AVOID 42, ACCUMULATE 24, WATCHLIST 9. The stock traded at 4.2-10.0x
+the last full year's EPS in 2018-2020 against a window median of 7.9-8.5x, and at 9.3-16.5x FY20's €5.73 in 2021 (median 8.4-9.0x). The
+RICH dates of 2020 are the 0-3% margin guide's BASE (above); the FAIR dates of 2021 sit between the high multiple of the depressed FY20
+EPS and the +62-73% guided step.
+
+How far each call moves the classes (`sens_bmw_1821.py`, classified offline before any outcome): the signals at BEAR 102 (CHEAP to RICH
+69, FAIR to RICH 33), at XBULL 25; no margin step 53; FY2019 without the antitrust provision (a derived €9.55) 47; a five-year P/E window
+25; FY2017 without the US tax benefit (a derived €11.60) 5; the 2021 revisions unused 3; the 2018 step from the reported 8.88% 0; 'at
+least 7' as a point 0; EV not acknowledged 0.
+
+**Validation.** Verbatim 500/500 (the 153 earlier strings included); `retro_tool run` on all 209 (point-in-time checks
+passed; run per folder with the index rebuilt once at the end, the same checks); regression: the 94 models of 2016-2017 rebuild byte for
+byte; controls: the four vintages (`controls.py`) and 35 print controls (each print's revenues, each outlook's range or bound, the EV
+event's words, each CRYPTO reading) change only dates on or after their publication (0 earlier); scans: `leak_scan` 0 hits (positive
+control 303/303), `forward_refs` 0, `selftext` 0 misses (2 first-draft misses, the calendar-label fix above).
+
+**Firewall.** The BMW block now also plants an outlook with a restated base, a bound and a revision, the vintage's EV words, a later
+EV event and a later CRYPTO reading. At the 19 cutoffs 2018-03-21, 2018-05-04, 2018-08-02, 2018-11-07, 2019-03-20, 2019-05-07,
+2019-08-01, 2019-11-06, 2020-01-01 (EV live), 2020-03-18, 2020-05-06, 2020-08-05, 2020-10-21 (CRYPTO live), 2020-11-04, 2021-03-17,
+2021-05-07, 2021-08-03, 2021-11-03 and 2022-01-01: 0 gate results changed on the 534-731 weekly dates before each, and 105 to 303 models
+rebuilt byte for byte with no planted text; every price cache parses after the runs.
+
+**Judgement calls that could carry hindsight.** The session knew what BMW did after 2017 (the 2018 profit warning, the 2019 antitrust
+provision, COVID-19, the 2021 recovery). Each call was made by the existing rules before any outcome: the restated '2017 adjusted' base
+(no class), the bound read as no step (no class), the 2021 revised columns as the latest field (3 classes), the EV reading (no class:
+regulation words before the Report 2020, acknowledgement in it), keeping 2017 and 2019 at IFRS EPS (5 and 47 classes); the source rule
+that leaves ad hoc announcements unread (a reader with hindsight knows the 2018 guidance cut came by ad hoc release weeks before the Q3
+report; the models carry the 8-10% range until 2018-11-08). The frozen step formula's extremes in 2020-2021 are recorded,
+not tuned.
+
+**Extending to 2022 and later.** Append the BMW Group Reports 2021-2025 and the quarterly reports of 2022-2026 to `docs18`-style
+tables (the readers take the new labels; the outlook tables' revised columns are read by `outlook2`). BMW Brilliance is fully
+consolidated from 2022 (in the figures as published); GENAI and GLP1 go live and must be read on BMW's own words.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
