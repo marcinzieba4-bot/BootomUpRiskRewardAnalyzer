@@ -1,0 +1,194 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BMW",
+ "company": "Bayerische Motoren Werke Aktiengesellschaft",
+ "as_of": "2021-04-16",
+ "price_date": "2021-04-16",
+ "price": 88.38,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); automaker signals, BMW Group's own reports",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY20 annual report: 'The BMW Group is one of the most successful manufacturers of automobiles and motorcycles in the premium segment worldwide.' The kind is DURABLE: no BMW report public by the date calls its business cyclical (the Annual Report 2020 has no 'cyclical') (the MU, MMM and AXP rule: a kind from the company's own words); the 2008-2009 deliveries and revenues in the ten-year comparison are in rule T; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a carmaker or its financial services; CRYPTO is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': the BMW Group Report 2020 names no crypto asset or digital currency, and blockchain technology only as BMW's own tool ('in pilot processes, including blockchain technology'): the theme's scope names no carmaker or captive car financier, so it is out of scope (text only); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail' and the BMW Group Report 2020's risk report puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for BMW (the F encoding: a factor pair netting to zero, text only)",
+  "theme_watch": [
+   {
+    "theme": "EV",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: BMW's own BMW Group Report 2020, in its 'Report on Outlook, Risks and Opportunities', says 'A potential further intensification in terms of competition could put pressure on sales volumes, selling prices and margins. For instance, the BMW Group could be confronted with supply and demand distortions in the transition from conventionally powered vehicles to alternative drivetrain concepts, despite complying with legal requirements.' Its business: 'The BMW Group is one of the most successful manufacturers of automobiles and motorcycles in the premium segment worldwide.' The stock trades at 15.4x FY21E — a premium. Re-file as DISRUPTION_EXPOSED (EV) only if dated evidence shows the market pricing electric-vehicle substitution of BMW's combustion-engine profits specifically."
+   }
+  ],
+  "evidence": [
+   "BM22"
+  ]
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY20 annual report: 'The BMW Group is one of the most successful manufacturers of automobiles and motorcycles in the premium segment worldwide.' The kind is DURABLE: no BMW report public by the date calls its business cyclical (the Annual Report 2020 has no 'cyclical') (the MU, MMM and AXP rule: a kind from the company's own words); the 2008-2009 deliveries and revenues in the ten-year comparison are in rule T; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a carmaker or its financial services; CRYPTO is scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance': the BMW Group Report 2020 names no crypto asset or digital currency, and blockchain technology only as BMW's own tool ('in pilot processes, including blockchain technology'): the theme's scope names no carmaker or captive car financier, so it is out of scope (text only); EV is scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail' and the BMW Group Report 2020's risk report puts it on the watch list: company-acknowledged, with no dated evidence that the market prices it for BMW (the F encoding: a factor pair netting to zero, text only). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.14x; +157% to EPP floor; model-vs-market gap +0.52; conservative 2yr +38%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.14,
+  "ratio_b_fmt": "1.14x",
+  "epp": 34.38,
+  "epp_gap_pct": 157.1,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.85,
+  "sca": -0.08,
+  "adj_composite": 2.57,
+  "market_composite": 2.05,
+  "adj_gap": 0.52,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 37.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.85,
+    "pe": 6.7,
+    "price": 19,
+    "desc": "EPS -29.5%/yr (worst year FY11-FY20, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 15.07,
+    "pe": 8.7,
+    "price": 131,
+    "desc": "EPS +62.2%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 15.07,
+    "pe": 9.9,
+    "price": 149,
+    "desc": "EPS +62.2%/yr (FY11-FY20 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 15.07,
+    "pe": 10.8,
+    "price": 163,
+    "desc": "EPS +62.2%/yr (best 2-yr run FY11-FY20, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 157.1,
+   "adj_gap": 0.52,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.89,
+   "epp_gap_pct": 157.1,
+   "adj_gap": 0.76,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.63,
+   "epp_gap_pct": 157.1,
+   "adj_gap": 0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.04,
+   "epp_gap_pct": 157.1,
+   "adj_gap": 0.61,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 37.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.23,
+   "epp_gap_pct": 157.1,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 157.1,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 71.4,
+   "adj_gap": 0.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.5,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 157.1,
+   "adj_gap": 0.7,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 37.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "BMW (retrospective, 2021-04-16) ◐ WATCHLIST — Ratio B 1.14x (78.5% downside to Bear €19 / +68.6% upside to Bull €149) | Adj composite 2.57 vs market 2.05: gap +0.52 [UNDERVALUED] | +157% above the EPP floor €34 (6x FY21E €5.73) | Conservative 2-yr case: +37.5% total (+18.8%/yr) | At 15.4x FY21E the 15% hurdle price €117 sits at or below the BASE case; automobile deliveries +3.3% and Financial Services pre-tax +44.4% in Q4 2020, forward revenues +0.4% (no FY21 revenue guide in numbers, Q4 2020 Group revenues as reported); EV is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "BM22",
+   "published": "2021-03-18",
+   "released": "2021-03-17",
+   "release_time": "released 2021-03-17 ('17 March 2021 Annual Report 2020', the financial calendar of the Annual Report 2019); no BMW document states the time of day, so it counts from the next Xetra trading day, 2021-03-18",
+   "title": "BMW Group Report 2020",
+   "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2021/bericht/BMW-Group-Bericht-2020-EN.pdf",
+   "supports": "the FY20 history vintage, the Q4 2020 year less the nine months, the 2021 outlook table, the dividend proposal, the risk report's words on the transition from conventionally powered vehicles"
+  },
+  {
+   "id": "BM21",
+   "published": "2020-11-05",
+   "released": "2020-11-04",
+   "release_time": "released 2020-11-04 ('4 November 2020 Quarterly Statement to 30 September 2020', the financial calendar of the Annual Report 2019); no BMW document states the time of day, so it counts from the next Xetra trading day, 2020-11-05",
+   "title": "BMW Group Quarterly Statement to 30 September 2020",
+   "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2020/q3/Q3_2020_BMW_Group_EN_Online.pdf",
+   "supports": "the Q3 2020 quarter and the nine months (for the Q4 2020 figures), the outlook table"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-04-16",
+   "title": "Yahoo Finance daily prices, BMW AG common stock (Xetra, BMW.DE, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BMW.DE/history",
+   "supports": "close €88.38 as traded on AS_OF, 52-week range, realized vol, beta (vs the S&P 500 on the days both trade), the 10-yr P/E distribution from 2011-04-18"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-03"
+}

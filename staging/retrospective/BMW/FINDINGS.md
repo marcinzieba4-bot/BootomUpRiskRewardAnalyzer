@@ -46,3 +46,51 @@ A euro benchmark, for the owner's question only (not the method): against the DA
 
 94 dates of one stock over 21 months mostly test "buy lower" (retro/README.md, "Scoring a single stock"); none of the above is a
 rule. Whether BMW should be scored against a euro benchmark stays the owner's question (retro/README.md, "BMW").
+
+
+# BMW retrospective, 2018-01-05 to 2021-12-30: findings (HINDSIGHT)
+
+Written after the 209 models were built, validated and firewalled (retro/README.md, "BMW 2018-2021"); the outcomes below are labels,
+never inputs, and nothing here changes a rule, a parameter or a model. Returns are in euros on Xetra; "vs SPY" mixes the stock with
+EUR/USD (the benchmark question recorded for the owner). Tables: `python3 retro/generators/bmw/findings_tables.py --from 2018-01-01
+--to 2021-12-31`.
+
+## The numbers
+
+| group | dates | 1y total % | 1y vs SPY (USD) | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 97 | -6.1 | -20.9 | +11.1 | -31.3 | +28.3 | -37.0 | -15.7 | -51.6 | 30/97 |
+| FAIR | 50 | -2.6 | +7.4 | +37.0 | +28.4 | +23.2 | -8.3 | +11.2 | -30.4 | 5/50 |
+| RICH | 62 | +29.5 | -0.8 | +33.4 | +16.7 | +62.3 | +29.1 | +14.4 | -30.4 | 12/62 |
+| 2018 H1 | 26 | -14.8 | -22.2 | -29.5 | -42.2 | +5.2 | -52.5 | -25.6 | -56.2 | 10/26 |
+| 2018 H2 | 26 | -11.8 | -21.5 | -14.1 | -38.3 | +19.3 | -49.8 | -21.7 | -51.9 | 0/26 |
+| 2019 H1 | 26 | -13.6 | -24.5 | +21.6 | -24.4 | +34.4 | -33.8 | -13.0 | -51.6 | 9/26 |
+| 2019 H2 | 26 | -0.4 | -16.8 | +33.7 | -20.3 | +29.4 | -4.0 | +15.4 | -50.4 | 13/26 |
+| 2020 H1 | 26 | +65.3 | +26.0 | +53.9 | +8.2 | +116.3 | +67.3 | +52.0 | -29.0 | 15/26 |
+| 2020 H2 | 27 | +37.0 | +4.6 | +33.2 | +16.7 | +77.3 | +44.2 | +29.9 | -30.4 | 0/27 |
+| 2021 H1 | 25 | -3.2 | -2.0 | +37.1 | +30.9 | +46.5 | +16.9 | +1.0 | -30.4 | 0/25 |
+| 2021 H2 | 27 | -0.2 | +10.3 | +35.0 | +30.7 | +14.0 | -15.6 | +12.4 | -30.4 | 0/27 |
+| all | 209 | -1.9 | -11.9 | +29.9 | -4.8 | +31.0 | -6.1 | +9.2 | -39.0 | 47/209 |
+
+2-year scenario landing by class: CHEAP BASE 9, CHEAP BEAR 55, CHEAP BULL 33, FAIR BASE 25, FAIR BEAR 14, FAIR BULL 11, RICH BASE 4, RICH BEAR 10, RICH BULL 38, RICH XBULL 10
+
+## What the series suggests (hypotheses)
+
+- **The classes ran backwards again.** CHEAP (97 dates, mostly 2018-2019 at 5-7x the last full year's EPS) returned a median +11% over
+  two years and trailed SPY by 31 points, with a median drawdown of -52%; RICH (62) returned +33% and beat SPY by 17. The 2018-2019
+  CHEAP dates bought earnings that were about to fall (EPS €13.07 to €7.47 to €5.73): a low multiple of a peak year, which the history,
+  holding no crisis year before 2018, could not flag until the decline was itself in the history.
+- **The 2020 RICH dates are an artefact of the frozen step formula.** 32 of the 2020 dates read RICH because the 0-3% margin guide
+  (midpoint 1.5% against 4.91%) set BASE near -250%/yr; bought at the COVID-19 trough they returned a median +35% over two years (the 14
+  CHEAP dates of 2020 +49%). A rule for a guided margin near zero (a growth cap, or the step as new/old - 1) would change these, but is a
+  method question for the owner, not something to fit to these outcomes.
+- **The guided margin was the information.** Each cut of the margin range (8-10% to 'at least 7', 6-8% to 4.5-6.5%, 2-4% to 0-3%) and
+  each raise in 2021 preceded the earnings it described; the revenue-growth BASE and the frozen signals carried little of it.
+- **One cycle, one stock.** 209 overlapping weekly dates are about four independent two-year observations; none of this is evidence for
+  a rule.
+
+## Not concluded
+
+Whether BMW should be scored against a euro benchmark; whether the step formula needs a floor; whether the missing 2008-2010 EPS (no
+reachable report) would have kept the 2018-2019 dates off CHEAP. Each is the owner's question, and each would need a new method version
+and a full re-run, with the reason recorded.
