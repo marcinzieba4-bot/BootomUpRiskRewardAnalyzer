@@ -2037,5 +2037,25 @@ touching either directory.
   TEREA, VEEV, ZYN, Vectura, Fertin and "smoke-free future" join the anachronism list; RICH 51, CHEAP 41 of 92 dates; the signals at XBULL
   move 51 classes, at BEAR 33, BASE at reported growth 10; the live `pm_signal_model.py`, any PM profile in `data/business_profiles.json`,
   `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "PM").
+  DOW (Dow Inc., NYSE: DOW, CIK 1751788; EDGAR's former name Dow Holdings Inc.), the sixty-fifth ticker, sits in `staging/retrospective/DOW` (2019-07-26 to 2021-12-31 so far; 2008-01-04 to 2019-07-19 refused),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the MRNA gate-and-model machinery
+  (`build_dow.py`, `dow_engine.py.tmpl`, `retro/generators/dow/`); The Dow Chemical Company (CIK 29915, NYSE: DOW until its 2017-08-31
+  merger) is a different issuer and its stock, like DowDuPont's, is never substituted (the CTVA rule), so the gate refuses 603 of the 731
+  weekly dates of 2008-2021 with their reasons (`staging/retrospective/DOW/GATE.md`): 586 have no DOW close (Yahoo's series starts with
+  when-issued trading on 2019-03-20), 2 are when-issued only (regular-way trading began 2019-04-02, the listing and the window's start),
+  and 16 have no full year of Dow Inc.'s own EPS (the Form 10's pro forma figures unused, Historical Dow's per-TDCC-share EPS another
+  issuer's, the Q1 2019 10-Q none); the first is the 8-K of 2019-07-25 recasting the FY2018 10-K for Dow Inc. (after the close, dated
+  2019-07-26), so 128 dates are built from 2019-07-26 (the owner's to revisit). EPS is GAAP diluted from continuing operations (Operating
+  EPS removes restructuring and asset charges, which recur, and is pro forma for 2018-2019): FY2017 $(1.88) is a loss and takes 2014-2016
+  with it, so the history starts with FY2018 $3.80 (kept); FY2019 $(2.42) is a loss, excluded as the latest year and then a gap
+  ("ex-FY19", its days out of the window); FY2020 $1.64 is kept (significant items net $(8)M after tax); three vintages (the recast 8-K,
+  the FY2019 and FY2020 10-Ks), each Q4 release's year until its 10-K (`fy_actual`); no guide in numbers (each outlook is words, the
+  investor day's Operating EBITDA ambitions no field), so the last full year's EPS stands and BASE is the latest quarter's net sales
+  growth plus the net buyback; dividend $0.70 a quarter; signals net sales growth, local price, volume (n/r where a release compares with
+  a pro forma year-ago quarter, Q2 2019 to Q1 2020), the gross margin and the pre-tax margin, rule T over the recast 8-K's as-reported
+  2015-2018 changes; DURABLE (no filing says cyclical), every live theme out of scope (no reserves or refinery; e-commerce Dow's own
+  channel; climate words text only); "Decarbonize and Grow" joins the anachronism list; RICH 98, CHEAP 25, FAIR 5 of 128 dates; FY2019 at
+  its pro forma Operating EPS moves 32 classes, the signals at BEAR 29; any DOW profile in `data/business_profiles.json`,
+  `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "DOW").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
