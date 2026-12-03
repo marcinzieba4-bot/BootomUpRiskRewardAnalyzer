@@ -3996,6 +3996,30 @@
     "first_seen": "2024-03-28",
     "approx": true,
     "note": "an Intel processor code name (INTC 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-24-000055; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Dry Max",
+    "first_seen": "2010-04-29",
+    "approx": true,
+    "note": "a P&G product name (Pampers) (PG 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 80424 (from 2001): the filing 0000080424-10-000028; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "ProGlide",
+    "first_seen": "2010-08-03",
+    "approx": true,
+    "note": "a P&G product name (Gillette Fusion) (PG 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 80424 (from 2001): the filing 0000080424-10-000036; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Tide Pods",
+    "first_seen": "2012-06-20",
+    "approx": true,
+    "note": "a P&G product name (Tide) (PG 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 80424 (from 2001): the filing 0000080424-12-000046; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Unstopables",
+    "first_seen": "2012-06-20",
+    "approx": true,
+    "note": "a P&G product name (Downy) (PG 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 80424 (from 2001): the filing 0000080424-12-000046; not read beyond the search result; no model of any ticker dated before it contains it"
    }
   ]
  }
