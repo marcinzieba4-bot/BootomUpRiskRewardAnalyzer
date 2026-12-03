@@ -3996,6 +3996,35 @@
     "first_seen": "2024-03-28",
     "approx": true,
     "note": "an Intel processor code name (INTC 2022-2026); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 50863 (from 2001): the filing 0000050863-24-000055; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Monster Beverage",
+    "first_seen": "2012-01-05",
+    "note": "Hansen Natural Corporation's later name (MNST): 'On January 5, 2012, Hansen Natural Corporation (the “Company”) filed a Certificate of Amendment to its Certificate of Incorporation to change its name to “Monster Beverage Corporation.”' (the 8-K of 2012-01-06, Items 5.03, 5.07, 8.01); the symbol MNST from 2012-01-09 (the same 8-K); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Monster Energy Company",
+    "first_seen": "2012-02-29",
+    "approx": true,
+    "note": "Hansen Beverage Company's later name (MNST); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 865752 (from 2001): the filing 0001104659-12-014573; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Monster Rehab",
+    "first_seen": "2011-02-24",
+    "approx": true,
+    "note": "a Monster Energy line (MNST); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 865752 (from 2001): the filing 0000865752-11-000002; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Monster Hydro",
+    "first_seen": "2017-08-08",
+    "approx": true,
+    "note": "a Monster Energy line (MNST); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 865752 (from 2001): the filing 0001104659-17-050265; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Reign Total Body Fuel",
+    "first_seen": "2019-02-27",
+    "approx": true,
+    "note": "a Monster Beverage brand (MNST); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 865752 (from 2001): the filing 0001104659-19-011114; not read beyond the search result; no model of any ticker dated before it contains it"
    }
   ]
  }
