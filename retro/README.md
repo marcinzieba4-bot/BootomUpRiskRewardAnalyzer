@@ -48296,6 +48296,13 @@ controls (each print's revenues and outlook range) change only dates on or after
 0 hits (positive control 94/94), `forward_refs` 0, `selftext` 0 misses (the reachability words allowed); firewall at every report's
 cutoff (below, "Firewall").
 
+**Firewall.** `firewall.py` has a BMW block (BMW's price cache is `BMW.DE.json`): in memory a later annual report vintage for the
+gate, and on disk a later print with absurd figures and outlook, a later vintage with absurd history, texts and dividend, and every
+BMW.DE and S&P 500 price from the cutoff on times ten. At the 11 cutoffs 2015-06-01, 2016-03-01, 2016-04-01, 2016-05-04, 2016-08-01,
+2016-11-07, 2017-03-20, 2017-05-04, 2017-08-03, 2017-11-07 and 2018-01-01: 0 gate results changed on the 387-522 weekly dates before
+each, the planted vintage made every refused date after it pass where the cutoff precedes the Annual Report 2015 (10 of 10, 1 of 1),
+and 2, 7, 20, 34, 53, 59, 72, 86 and 94 models rebuilt byte for byte with no planted text.
+
 **Judgement calls that could carry hindsight.** The session knew what BMW did after 2017. Each call was made by the existing rules
 before any outcome was computed: the guided-step reading of the 8-10% range (the HON rule) and its midpoint; DURABLE from BMW's own
 words for a carmaker; the choice of signals (deliveries, Financial Services profit, revenue, two margins: the F and CAT pattern) and of
