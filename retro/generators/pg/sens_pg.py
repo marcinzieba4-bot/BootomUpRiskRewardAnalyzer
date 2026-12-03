@@ -72,7 +72,7 @@ f = copy.deepcopy(facts0)
 for g in f["guides"]:
     if g["kind"] == "eps" and "gaap_guide" in g:
         g["eps_guide"], g["basis"] = g["gaap_guide"], "GAAP"
-        del g["gaap_guide"], g["gaap_quote"]
+        g.pop("gaap_guide"); g.pop("gaap_quote", None)
 V["every EPS range on its diluted figure"] = (f, engine0, B)
 # 3. no EPS guide: the last full year's EPS on every date
 f = copy.deepcopy(facts0)
