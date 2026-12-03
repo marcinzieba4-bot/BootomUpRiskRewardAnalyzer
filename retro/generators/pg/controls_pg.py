@@ -31,6 +31,7 @@ ap.add_argument("--from", dest="frm", default="2007-06-01")
 ap.add_argument("--to", default="2009-12-31")
 ap.add_argument("--start", default="2008-01-01")
 ap.add_argument("--end", default="2009-12-31")
+ap.add_argument("--shard", default="0/1", help="k/n: run every n-th control from the k-th (parallel runs; the summary is per shard)")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
@@ -98,6 +99,8 @@ for i, r in enumerate(facts0["restatements"]):
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
+k_, n_ = map(int, a.shard.split("/"))
+cs = cs[k_::n_]
 try:
     base = build_all(facts0)
     bad = live = 0
