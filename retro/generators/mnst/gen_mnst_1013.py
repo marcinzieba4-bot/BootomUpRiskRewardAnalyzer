@@ -151,7 +151,7 @@ NAME = lambda day: "Hansen Natural Corporation" if day < "2012-01-06" else "Mons
 # ── the name, the symbol and the 2012 split (8-Ks of 2012-01-06 and 2012-01-11) ──────────────────────────────────────────────────
 ACC_NAME, ACC_SPLIT = "0001104659-12-000837", "0001104659-12-001617"
 S_NAME = src(ACC_NAME, "Monster Beverage Corporation 8-K of 2012-01-06 (Items 5.03, 5.07, 8.01): the name Monster Beverage Corporation "
-                       "and the symbol MNST", "the company's name from its publication; the symbol MNST from 2012-01-09")
+                       "and the symbol MNST", "the company's name from its publication; the symbol MNST from the effective date the 8-K states")
 S_SPLIT = src(ACC_SPLIT, "Monster Beverage Corporation 8-K of 2012-01-11 (Item 8.01): the two-for-one stock split",
               "the two-for-one split, effective on Yahoo's split date 2012-02-16")
 pn = path(ACC_NAME, "8-K__*.rows.txt")
