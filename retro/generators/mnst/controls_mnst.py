@@ -8,7 +8,9 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_mnst.py's check that every print matches its raw
 figures refuses; here each print's gross and net sales are raised 10% with every derived field re-derived (build_mnst.derived),
 each Q4 print's full-year EPS is raised by $0.10, each vintage's last-year EPS and net sales are raised, and each split's label,
-repurchase program and no-guide fact's text are changed.
+repurchase program and no-guide fact's text are changed (2010-2013: and each company name and listed symbol).
+
+    python3 retro/generators/mnst/controls_mnst.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31   # 2010-2013
 """
 import argparse
 import contextlib
@@ -75,7 +77,8 @@ for i, v in enumerate(facts0["history_vintages"]):
         cs.append((f"{v['fy_label']} vintage, its {y} EPS +0.01 and net sales +0.5", v["published"],
                    lambda f, i=i, y=y: (f["history_vintages"][i]["eps_normalized"].update({y: f["history_vintages"][i]["eps_normalized"][y] + 0.01}),
                                         f["history_vintages"][i]["revenue_usd_b"].update({y: f["history_vintages"][i]["revenue_usd_b"][y] + 0.5}))))
-for kind, field in (("splits", "label"), ("buyback_programs", "note"), ("no_guide", "quote")):
+for kind, field in (("splits", "label"), ("buyback_programs", "note"), ("no_guide", "quote"),
+                    ("company_names", "company"), ("listings", "symbol")):      # (2010-2013) the name and the symbol
     for i, x in enumerate(facts0.get(kind, [])):
         if inside(x):
             cs.append((f"{kind} fact of {x['published']}, {field} changed", x["published"],
