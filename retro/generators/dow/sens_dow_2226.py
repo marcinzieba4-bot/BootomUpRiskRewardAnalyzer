@@ -68,7 +68,8 @@ def keep_year(f, y, eps):
         a = p.get("fy_actual")
         if a and a["fy"] == y:
             a["eps_gaap"] = eps
-            a["one_off_test"].update(loss=False, distorted=False, kept=True, eps_gaap=eps)
+            a["one_off_test"].update(loss=False, distorted=False, kept=True, eps_gaap=eps, net_after_tax_m=0.0,
+                                     listed_charges_after_tax_m=0.0, listed_benefits_after_tax_m=0.0)
     for v in f["history_vintages"]:
         ys = str(y)
         if ys in v["eps_excluded"] or ys in v["eps_normalized"]:
