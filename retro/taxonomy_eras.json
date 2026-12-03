@@ -4138,6 +4138,21 @@
     "note": "a Starbucks ordering service (SBUX 2008-2009); earliest file date of EDGAR full-text search (filings under CIK 829224, 10 hits, every page read): the 8-K 0000829224-15-000026 filed 2015-07-23, its acceptance time not read; no model of any ticker dated before it contains it"
    },
    {
+    "term": "Verismo",
+    "first_seen": "2012-04-27",
+    "note": "a Starbucks single-serve brewer (SBUX 2010-2013); earliest hit of EDGAR full-text search (filings under CIK 829224, 23 hits, every hit read): the Q2 FY12 release, 8-K 0001157523-12-002168 accepted 2012-04-26 16:16 ET (after the close)"
+   },
+   {
+    "term": "Starbucks Refreshers",
+    "first_seen": "2012-04-27",
+    "note": "a Starbucks beverage (SBUX 2010-2013); earliest hit of EDGAR full-text search (filings under CIK 829224, 26 hits, every hit read): the Q2 FY12 release, 8-K 0001157523-12-002168 accepted 2012-04-26 16:16 ET (after the close)"
+   },
+   {
+    "term": "Blonde Roast",
+    "first_seen": "2012-01-27",
+    "note": "a Starbucks coffee (SBUX 2010-2013); earliest hit of EDGAR full-text search (filings under CIK 829224, 3 hits): the Q1 FY12 release, 8-K 0001157523-12-000323 accepted 2012-01-26 16:04 ET (after the close)"
+   },
+   {
     "term": "Reserve Roastery",
     "first_seen": "2015-01-22",
     "approx": true,

@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 
 Each print's total net revenues are raised by $50M (its raw figure, the derived fields re-derived) and its quarter EPS by $0.01, each
 Q4 print's full-year EPS by $0.10, each vintage's last-year EPS and revenue, each fiscal-year EPS range by $0.10, each fiscal-year
-revenue growth guide and each quarter's revenue guide by 5 points, and each withdrawal is undone.
+revenue growth guide and each quarter's revenue guide by 5 points, and each withdrawal is undone; from 2010 each operating margin
+target by one point (a level) or 100bp (a step) and each dividend rate by $0.05 a quarter.
 """
 import argparse
 import contextlib
@@ -91,9 +92,18 @@ for i, g in enumerate(facts0["guides"]):
     if g.get("q_rev_growth") is not None:
         cs.append((f"{g['quarter']} revenue guide of {g['published']} ({g['doc']}), +5 points", g["published"],
                    lambda f, i=i: f["guides"][i].update(q_rev_growth=[x + 5 for x in f["guides"][i]["q_rev_growth"]])))
+    for mk in ("op_margin_guide_pct", "op_margin_step_bp"):       # (SBUX 2010-2013) the guided margin step: +1 point or +100bp
+        if g.get(mk) is not None:
+            cs.append((f"FY{g['fy']} operating margin guide of {g['published']} ({g['doc']}), +{1 if mk.endswith('pct') else 100}", g["published"],
+                       lambda f, i=i, mk=mk: f["guides"][i].update({mk: [x + (1 if mk.endswith("pct") else 100) for x in f["guides"][i][mk]]})))
     if g.get("withdrawn"):
         cs.append((f"FY{g['fy']} withdrawal of {g['published']} ({g['doc']}), undone", g["published"],
                    lambda f, i=i: f["guides"][i].pop("withdrawn")))
+for i, dv in enumerate(facts0.get("dividends", [])):              # (SBUX 2010-2013) each dividend rate +$0.05 a quarter
+    if inside(dv):
+        cs.append((f"dividend of {dv['published']}, +$0.05 a quarter", dv["published"],
+                   lambda f, i=i: f["dividends"][i].update(quarterly=round(f["dividends"][i]["quarterly"] + 0.05, 2),
+                                                           annual=round((f["dividends"][i]["quarterly"] + 0.05) * 4, 2))))
 try:
     base = build_all(facts0)
     bad = live = 0
