@@ -48368,6 +48368,7 @@ with the Q4 2009 release of 2010-02-11 and the FY2009 10-K (2010-02-26; from 200
 already footnotes), appended by a `gen_pm_1013.py` that asserts this sheet unchanged.
 
 The hindsight results are in `staging/retrospective/PM/FINDINGS.md`: hypotheses, never inputs.
+
 ### PM 2010-2013: four audited-statements 8-Ks and four 10-Ks as vintages, the two-class method, three numeric 8-K guide revisions, the repurchase programs, CLOUD read on the filings
 
 On 2026-12-03 the coordinating session asked, for the owner, for PM's weekly dates from 2010-01-01 to 2013-12-31 on the same rules.
@@ -48717,6 +48718,7 @@ Judgement calls that could carry hindsight:
 - the when-issued days left out of the P/E window, and the non-earnings 8-Ks read by their items and exhibits for guided numbers only.
 
 The hindsight results are in `staging/retrospective/DOW/FINDINGS.md`: hypotheses, never inputs.
+
 ## PG (The Procter & Gamble Company): the sixty-second ticker, in staging, 2008-2009
 
 The PG series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
@@ -48918,6 +48920,7 @@ Judgement calls that could carry hindsight:
 - the 8-K of 2008-12-11's "below the four to six percent" read as words, keeping 4-6% for the October-December quarter (one date's BASE);
 - GAAP for FY1998-FY2007 (the earlier core figures predate the option restatement), which sets BEAR at 2001's -21.4%/yr;
 - DURABLE (the class label only) and no live theme in scope.
+
 ## MNST (Hansen Natural Corporation): the sixty-first ticker, in staging, 2008-2009
 
 The MNST series is built apart from the other sixty and shares nothing with them but the machinery: its own fact sheet
@@ -49084,6 +49087,7 @@ Judgement calls that could carry hindsight, all made before any MNST outcome was
   quarter's figure derived on the same definition from the release's own table.
 - **The rule-T pairs** taken from the latest 10-K reporting both years of each signal's figures, each on its own filing's basis (the EITF
   and stock option seams in, as published).
+
 ## SBUX (Starbucks Corporation): the sixty-third ticker, in staging, 2008-2009
 
 The SBUX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
