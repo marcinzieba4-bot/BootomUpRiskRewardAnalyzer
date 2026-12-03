@@ -79,6 +79,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
+    python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
     python3 retro/tools/firewall.py 2019-07-26 DOW          # the DOW gate, and from 2019-07-26 its models (retro/README.md, "DOW")
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
     python3 retro/tools/firewall.py 2010-01-01 MNST         # the MNST series (Hansen Natural Corporation, HANS) in staging/retrospective (retro/README.md, "MNST")
@@ -1339,6 +1340,11 @@ if TICKER == "PM":   # the gate's test and the models' (the PYPL encoding; retro
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED",
                                "note": "PLANTED"})
         f["no_dividend"].append({"published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
+        # (PM 2010-2013) a numeric 8-K revision of the year's range, a repurchase program's text and a theme reading
+        f.setdefault("guides", []).append({"published": later, "source": last["source"], "fy": int(later[:4]), "eps": [0.01, 0.02],
+                                           "basis": "reported", "quotes": ["PLANTED"]})
+        f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "text": "PLANTED", "quote": "PLANTED"})
+        f.setdefault("theme_reads", []).append({"theme": "CLOUD", "published": later, "source": last["source"], "reading": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
         ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()

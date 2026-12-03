@@ -51,3 +51,45 @@ WATCHLIST (7) +34.0 / +30.8.
 
 Caveats: 92 dates of one stock, overlapping 2-year windows, one regime (the 2008-2009 crash and recovery). Nothing here is evidence
 about the method's skill at selection; it is a record of how its rules read one spin-off's first 21 months.
+
+# PM retrospective, 2010-2013: findings (HINDSIGHT)
+
+Everything below uses `outcome.json` (prices after each as-of date). These are labels and hypotheses, never inputs: no rule, parameter
+or fact sheet entry was changed because of them. The 209 models were built, validated, controlled and firewalled before any 2010-2013
+outcome was computed (retro/README.md, "PM 2010-2013"). Tables: `python3 retro/generators/pm/findings_tables.py --from 2010-01-01 --to 2013-12-31`.
+
+## The numbers
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 68 | +34.8 | +18.5 | +72.8 | +41.0 | +68.2 | +12.1 | +40.5 | -14.6 | 56/68 |
+| FAIR | 9 | +19.7 | +13.5 | +48.5 | +26.0 | +37.3 | -11.7 | +33.7 | -14.6 | 0/9 |
+| RICH | 132 | +3.5 | -17.0 | +4.3 | -33.9 | +19.2 | -16.1 | -3.4 | -19.4 | 98/132 |
+| 2010 H1 | 25 | +32.1 | +16.4 | +79.3 | +55.7 | +103.0 | +60.6 | +43.9 | -18.5 | 20/25 |
+| 2010 H2 | 27 | +31.2 | +21.8 | +73.1 | +42.2 | +69.5 | +13.8 | +47.7 | -14.6 | 15/27 |
+| 2011 H1 | 25 | +36.4 | +30.5 | +51.4 | +27.8 | +42.5 | -8.4 | +36.7 | -14.6 | 6/25 |
+| 2011 H2 | 27 | +33.3 | +13.2 | +33.5 | -10.2 | +37.0 | -35.8 | +29.9 | -14.0 | 15/27 |
+| 2012 H1 | 26 | +12.0 | -5.6 | +5.7 | -37.5 | +9.0 | -54.0 | +1.8 | -21.8 | 19/26 |
+| 2012 H2 | 26 | +0.6 | -23.4 | +3.2 | -44.2 | +5.4 | -45.0 | -5.2 | -21.8 | 26/26 |
+| 2013 H1 | 26 | -6.0 | -27.5 | -1.8 | -41.3 | +17.1 | -18.6 | -7.6 | -21.8 | 26/26 |
+| 2013 H2 | 27 | +2.2 | -17.1 | +5.6 | -18.7 | +24.3 | -8.8 | -4.8 | -17.8 | 27/27 |
+| all | 209 | +18.3 | +2.1 | +18.1 | -14.7 | +29.8 | -13.8 | +16.0 | -17.8 | 154/209 |
+
+Medians. Legacy tiers, median 2-year excess over SPY: BUY (66) +42.7pp, ACCUMULATE (43) -6.5pp, WATCHLIST (64) -26.4pp, AVOID (36)
+-42.5pp. 2-year scenario landing: CHEAP XBULL 41, BASE 26, BEAR 1; RICH BASE 87, XBULL 30, BEAR 11, BULL 4; FAIR BASE 4, XBULL 5.
+
+## What the series suggests (hypotheses)
+
+- **The classes separated cleanly.** CHEAP dates (2010-2011, 12-13x the guide midpoint) beat SPY by a median 41pp over two years;
+  RICH dates (mostly 2012-2013, about 16x, the 71st-95th percentile of the stock's own window) lagged it by 34pp, though their absolute
+  two-year return stayed positive (+4.3%): RICH here meant "no further rerating and slowing currency-neutral growth", not a loss.
+- **The tiers ranked the same way, monotonically** (BUY +43pp to AVOID -43pp), the clearest ordering of any PM period so far.
+- **The window is still short and young** (1.8-5.8 years, all after the 2008 listing, its median 13.6-14.9x). A stock that rerated from
+  its spin-off low reads RICH as soon as it trades above that short history; the 2012-2013 RICH call was right in relative terms, but it
+  rests on a window that holds only one cycle. A hypothesis for later ranges: whether RICH persists once the window reaches ten years.
+- **BASE slowing to +0.5% to +3.5% in 2012-2013** (currency-neutral revenue) came before the relative underperformance; whether the
+  signal or the multiple did the work cannot be separated on one stock.
+- **The 8-K guide revisions, the reported ranges' one-off items and the FY2008 two-class restatement moved almost nothing**; the frozen
+  signals (69-100 classes at BEAR or XBULL) and the buyback term (36) are the levers, and both point in the direction the outcomes went
+  only by coincidence of period, not by design.
+- One stock over four years mostly tests "buy lower"; these are hypotheses for the cross-ticker study, never rules.

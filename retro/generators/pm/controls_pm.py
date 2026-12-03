@@ -2,9 +2,10 @@
 """Controls for the PM models (retro/README.md, "PM"): alter one value of each dated fact, rebuild every built date into a scratch
 folder, and require that no model dated before the fact's publication changes and that the first weekly date on or after it does.
 
-    python3 retro/generators/pm/controls_pm.py [--from 2008-01-01] [--to 2009-12-31] [--facts-after DATE]
+    python3 retro/generators/pm/controls_pm.py [--from 2008-01-01] [--to 2013-12-31] [--facts-after DATE]
 
-One control per fact: each print's cigarette volume (raw and its growth re-derived), each print's fiscal-year EPS guide (+0.10 on both
+One control per fact (PM 2010-2013 adds each 8-K guide revision, each repurchase program's text and each theme reading, the latter
+effective from the theme's live date): each print's cigarette volume (raw and its growth re-derived), each print's fiscal-year EPS guide (+0.10 on both
 ends; the first print's growth guide on its base), the Q2 2008 revision's volume, each restatement's EPS (+0.10), each Q4 print's
 full-year EPS (+0.10, its one-off test kept), each guide in words (its quote), each declared dividend (+$0.10 a year), each vintage's
 last EPS (+0.10) and its last revenue (+0.5B). Nothing on disk changes; the fact sheet is altered in memory only.
@@ -38,7 +39,7 @@ def models(facts, dates, raw, spx, engine):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from", dest="start", default="2008-01-01")
-    ap.add_argument("--to", dest="end", default="2009-12-31")
+    ap.add_argument("--to", dest="end", default="2013-12-31")
     ap.add_argument("--facts-after", default="0000-00-00")
     a = ap.parse_args()
     facts = json.load(open(B.FACTS, encoding="utf-8"))
@@ -92,6 +93,15 @@ def main():
         y = max(v["revenue_usd_b"], key=int)
         ctl.append((f"{v['source']} vintage FY{y} revenue", v["published"],
                     lambda f, k=k, y=y: f["history_vintages"][k]["revenue_usd_b"].update({y: f["history_vintages"][k]["revenue_usd_b"][y] + 0.5})))
+    for k, g in enumerate(facts.get("guides", [])):   # PM 2010-2013: the numeric 8-K revisions of the year's range
+        ctl.append((f"8-K guide of {g['published']}", g["published"],
+                    lambda f, k=k: f["guides"][k].update(eps=[x + 0.10 for x in f["guides"][k]["eps"]])))
+    for k, b in enumerate(facts.get("buyback_programs", [])):
+        ctl.append((f"repurchase program of {b['published']}", b["published"],
+                    lambda f, k=k: f["buyback_programs"][k].update(text="CONTROL")))
+    for k, r in enumerate(facts.get("theme_reads", [])):
+        ctl.append((f"{r['theme']} reading of {r['published']}", max(r["published"], "2012-10-30"),
+                    lambda f, k=k: f["theme_reads"][k].update(reading="CONTROL")))
     ctl = [c for c in ctl if c[1] > a.facts_after]
     bad = 0
     for name, pub, fn in ctl:

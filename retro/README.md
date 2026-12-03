@@ -49189,6 +49189,134 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md`: hypotheses, never inputs.
 
+### PM 2010-2013: four audited-statements 8-Ks and four 10-Ks as vintages, the two-class method, three numeric 8-K guide revisions, the repurchase programs, CLOUD read on the filings
+
+On 2026-12-03 the coordinating session asked, for the owner, for PM's weekly dates from 2010-01-01 to 2013-12-31 on the same rules.
+**All 209 are built (2010-01-08 to 2013-12-31), none refused**; the 2008-2009 regression rebuild leaves `git status` clean.
+Built in a new session without opening the 2008-2009 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files);
+the live `pm_signal_model.py`, any PM profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json`
+were not read; no other ticker's facts entered (the other tickers of this batch, MNST, PG, SBUX, BMW and DOW, are separate).
+
+```bash
+python3 retro/tools/edgar.py fetch 1413329 <dir> --from 2007-09-01 --to 2013-12-31 --forms 10-12B 10-12B/A 8-K 8-K/A 10-Q 10-K
+python3 -I retro/generators/pm/gen_pm.py --filings <dir> --out <dir>/PM_base.json  # the 2008-2009 sheet, byte for byte
+python3 -I retro/generators/pm/gen_pm_1013.py --filings <dir>                       # appends 2010-2013 (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_pm_1013.json                     # 502/502
+python3 retro/build_pm.py --weekly 2010-01-01 2013-12-31                            # 209 built
+python3 retro/build_pm.py --gate-md                                                 # GATE.md: 314 dates, 13 refused (all 2008)
+python3 retro/generators/pm/controls_pm.py                                          # 102 controls on 301 dates
+python3 retro/generators/pm/sens_pm_1013.py <scratch>
+```
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-03 (no contact address; the owner's email was not used). Read by the session's model directly, no delegated
+transcription: the sixteen earnings releases from Q4 2009 to Q3 2013 (each statement of earnings, the currency schedule, the shipment
+volume table, the EPS footnote's share counts, the Q4 releases' special items and segment table, the full-year forecast paragraph), the
+four 8-Ks of audited statements filed (Item 8.01) the same afternoon as each Q4 release, the FY2009-FY2012 10-Ks (exhibit 13's five-year
+review, cash flow statement and EPS note; the 10-K's business words and risk factor headings), and every other 8-K of 2010-2013 by its
+item text and exhibits. The 10-Qs were not read (the releases print every figure used). The fact sheet is appended by
+`gen_pm_1013.py`, which reads each figure from its labelled row, computes every rate, margin and test, asserts every identity and
+quotation, and asserts every 2008-2009 fact unchanged (the sheet's 2008-2009 part also equals `gen_pm.py`'s output, checked). Source ids
+`PM30`-`PM63`. Decided on 2026-12-03, before any 2010-2013 outcome was computed:
+
+- **Vintages.** Each year PMI filed its audited 2007-2009 (then 2008-2010, ...) statements by 8-K beside the Q4 release (14:07, 15:33,
+  14:37 and 15:47 ET, during the session, the release itself at 13:01-13:15 ET): each is a vintage of its own (the PM17 pattern), the
+  same day as the release, so the Q4 extension of the history never applies; then the 10-K (exhibit 13's five-year review: 2010-02-26
+  and 2012-02-24 before the open, 2011-02-25 and 2013-02-22 during the session). Earlier years are carried from the previous vintage; the
+  ten fiscal years to the latest one (the FY2012 vintages hold 2003-2012, 2003 still the Form 10's).
+- **EPS: GAAP diluted EPS, each year from the latest filing that reports it.** From 2009 on the two-class method (FASB guidance adopted
+  2009-01-01, unvested share-based awards with dividend rights as participating securities), which restates FY2008 from $3.32 to $3.31 (the
+  Q4 2009 release and every later vintage); FY09 $3.24, FY10 $3.92, FY11 $4.85, FY12 $5.17. Every year passes the AAPL FY2002 test and its
+  mirror on the special items each Q4 release lists (after tax; from the Q4 2011 release the reconciliation is per share only, so its
+  items are converted at the year's diluted shares, `items_basis`): 2009 $112M of charges (the Colombian agreement $93M, asset impairment
+  and exit costs $19M) against $6,342M; 2010 $24M of charges and $121M of tax benefits against $7,259M; 2011 $88M and $35M against $8,591M;
+  2012 $85M of charges against $8,800M. The company's adjusted EPS removes only these items, so GAAP stands (every year under 2% apart).
+- **Current-FY EPS: the latest fiscal-year reported diluted EPS range's midpoint**, as published "at prevailing exchange rates" (the
+  ranges include what the release says they include: Q2 2010's $0.07 tax provision reversal, Q3 2013's $0.01 tax item and ~$0.03
+  restructuring charge; no range without them is given). FY2010 $3.75-3.85, then $3.70-3.80 (8-K of 2010-06-23), $3.75-3.85, $3.90-3.95;
+  FY2011 $4.35-4.45 to $4.75-4.80; FY2012 $5.25-5.35, $5.20-5.30, $5.10-5.20 (8-K of 2012-06-21), $5.10-5.20, $5.12-5.18; FY2013 $5.68-5.78,
+  $5.55-5.65, $5.43-5.53, $5.35-5.40, $5.37-5.42 (8-K of 2013-11-20). **New: a numeric revision of the current year's range filed by 8-K
+  after the latest print replaces the print's range (`guides`)**; the three 8-Ks are the 2010 and 2012 Investor Days and the Morgan
+  Stanley conference of 2013-11-20 (sensitivity: no class). Seven 8-Ks reaffirm the range in words (CAGNY 2010, 2012 and 2013, the
+  Morgan Stanley conferences of 2010 and 2012, the 2013 annual meeting and the Goldman Sachs conference of 2013-05-14): the last numeric
+  range stands, the words in the guide line (`guide_words`). The 2013-11-20 8-K's 2014 words ("6% to 8%" currency-neutral adjusted growth)
+  and the 8-K of 2013-11-25 (the 2014 guidance date) give no field.
+- **BASE.** Still no revenue or margin guide in numbers, so BASE is the latest quarter's net revenue growth excluding excise taxes and
+  currency, from each release's currency schedule ("Variance | Currency", checked against its stated "Variance excluding Currency (%)"
+  row: +7.9% Q4 2009 to +15.9% Q3 2011 and +0.5% Q2 2013), plus the net buyback, which enters now that PMI's own diluted share counts span
+  two or more years (2008 2,076M as restated, 2009 1,950M, 2010 1,842M, 2011 1,762M, 2012 1,692M; the shares Altria distributed are still
+  not a count). No margin step.
+- **Signals and rule T unchanged** (the five international tobacco signals, thresholds frozen from 2008-04-04). From Q1 2013 the volume
+  table is titled "PMI Cigarette Shipment Volume (Million Units)" (read by its "Total PMI" row as before); the Q4 releases' tables put the
+  quarter or the year first, read by each header.
+- **Dividends** from the Q3 release that first states each September increase: $0.64 (2010-10-21), $0.77 (2011-10-20), $0.85
+  (2012-10-18), $0.94 (2013-10-17). **Repurchase programs** are text (`buyback_programs`): the $12 billion program from the Q4 2009 release,
+  the $18 billion program from the Q2 2012 release (the first filing that states it); the share counts carry their effect.
+- **Deals and names.** PMFTC (Philippines, 2010) and other consolidations are in the figures as published; the Protabaco acquisition
+  was pending (8-K of 2010-06-15) and then abandoned (8-K of 2011-01-06), text only; Grupo Carso's sale of its 20% of Philip Morris Mexico
+  (8-K of 2013-05-21) is a pending transaction, text. Philip Morris International Inc., NYSE: PM on every date; Yahoo records no split or
+  distribution to 2013, so the close is as traded.
+- **Durability: DURABLE, risk 2.** No 10-K of FY2009-FY2012 contains "cyclical" (asserted). The 10-K vintages' "why" quotes their own
+  words: "Our subsidiaries and affiliates and their licensees are engaged in the manufacture and sale of cigarettes and other tobacco
+  products in markets outside of the United States of America.", "We may be unable to anticipate changes in consumer preferences or to
+  respond to consumer behavior influenced by economic downturns.", "We face intense competition, and our failure to compete effectively
+  ..." and the governmental-action risk factor (from the FY2012 10-K "with the goal of reducing or preventing the use of tobacco
+  products"). **CLOUD** (live 2012-10-30) is read on the filings: out of scope, and no PMI 10-K of FY2009-FY2012 contains the word
+  "cloud" (asserted; `theme_reads`, text only); OFFSHORE as before. No anachronism added ("reduced risk" products are already in the FY2008
+  10-K).
+- **Adds nothing:** 33 other 8-Ks (officers, directors, votes, notes offerings, credit agreements, the Protabaco and Mexico 8-Ks, the
+  2011-11-16 conference webcast with no fiscal-year figure), each listed with its reason in `adds_nothing`.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_pm.py`, extended with each 8-K guide revision, program text and theme reading): 102 of 102 on the 301 built
+  dates, none changing a model before its fact; the four Q4 releases' full-year EPS controls are inert by design (the audited-statements
+  8-K vintage of the same afternoon carries the year).
+- **Leak scans** from 2010-01-01: `leak_scan.py` 85,203 pairs, 1 hit, read: '66.02' on 2011-04-01 is that date's 52-week high price,
+  coinciding with a Q4 2012 figure (no leak; positive control 209 of 209). `forward_refs.py` found 1 forward reference in the first draft
+  (an `adds_nothing` reason that named the 2014 guidance outside a quotation; reworded before any outcome), now 0; `selftext.py` 0 misses
+  (936 tokens).
+- **Years after the as-of date:** none other than FY labels; `retro_tool run` passes on all 209, each with a false calendar-year warning
+  (the FY2008 diluted share count, 2,076 or 2,078 million, read as a year; the 2008-2009 precedent).
+- **Firewall** (run after the build was committed, before any outcome; the PM block now also plants an 8-K guide revision, a repurchase
+  program's text and a theme reading): at the 22 cutoffs 2010-02-11, 2010-02-26, 2010-03-01, 2010-04-22, 2010-06-23, 2010-07-22,
+  2010-10-21, 2011-02-10, 2011-02-28, 2011-04-21, 2011-10-20, 2012-02-09, 2012-02-27, 2012-06-21, 2012-10-18, 2012-10-30, 2013-02-07,
+  2013-02-25, 2013-04-18, 2013-10-17, 2013-11-20 and 2014-01-01, 0 refusals changed and 0 model files changed, no planted text (97 to 301
+  models each). At the four Q4-release cutoffs (2010-02-11, 2011-02-10, 2012-02-09, 2013-02-07) the firewall exits 1 only because its gate
+  control is vacuous: the plant lands ten days later and the real 10-K vintage follows before any weekly date, so 0 of 0 dates can move;
+  the cutoffs the day after each 10-K (2010-03-01, 2011-02-28, 2012-02-27, 2013-02-25) exit 0 with 10 of 10 control dates moved.
+  Re-run at 2014-01-01 after the README commit: 314 weekly dates, 0 refusals changed, 301 models, 0 files changed, exit 0.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 132, CHEAP 68, FAIR 9.** 2010: CHEAP 35, RICH 16, FAIR 1; 2011: CHEAP 28, RICH 18, FAIR 6; 2012: RICH 45, CHEAP 5, FAIR 2;
+  2013: RICH 53. Legacy tiers BUY 66, WATCHLIST 64, ACCUMULATE 43, AVOID 36. Robustness: one class across all eight variants on 130 dates.
+- **The window is still the stock's own short history** (1.8 to 5.8 years from the 2008-03-31 listing, its low prices of late 2008 and
+  early 2009 inside it; its median 13.6x to 14.9x), so the class follows the price against the guide midpoints: CHEAP at 12-13x in
+  2010 (e.g. 12.2x on 2010-06-25), mixed at 14x in 2011, RICH at about 16x from 2012 (the 71st-95th percentile of the window), with BASE
+  slowing to +0.5% to +3.5% in 2012-2013.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline; no outcome consulted; `sens_pm_1013.py`):
+- **every signal at its BEAR value:** 69 classes (CHEAP to RICH 59); **at XBULL:** 100 (RICH to FAIR 80, to CHEAP 16): the signals are
+  still the largest lever;
+- **no buyback term** (one share count): 36 classes and 45 tiers, the batch's largest encoding call;
+- **BASE on reported growth** (currency in): 6 classes, 15 tiers;
+- **the guides without their stated one-off items**: 1 class; **FY2008 at $3.32** (no two-class restatement): 1 class;
+- **the 8-K numeric guide revisions unused**: no class, 3 tiers.
+
+Judgement calls that could carry hindsight:
+- the audited-statements 8-Ks read as vintages of their own (as in 2009), the same afternoon as each Q4 release;
+- the 8-K numeric revisions of the year's range used as the current guide (no class), the reaffirmations as words;
+- the reported ranges used as published, with the items they include (1 class);
+- the buyback term entering with PMI's second share count, and the restated 2,076M as the 2008 base (36 classes without it);
+- the one-off tests' 2011-2012 items converted from per-share figures at the year's diluted shares (no year near the test);
+- BASE on growth excluding currency from each release's schedule (6 classes at reported growth);
+- the signals and their 2004-2007 rule-T thresholds, frozen in 2008 by a builder who knew the period;
+- CLOUD out of scope; DURABLE with no registry theme covering tobacco regulation;
+- the non-earnings 8-Ks read by their item text and exhibits for guided numbers only; the 10-Qs not read.
+
+**Ready to extend.** `LAST_BUILT` is 2013-12-31 and the builder refuses later dates; the sheet's lists stay in date order. A 2014-2017
+batch starts with the Q4 2013 release (2014-02-06) and its audited-statements 8-K, then the FY2013 10-K (2014-02-21), appended by a
+`gen_pm_1417.py` that asserts this sheet unchanged.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
