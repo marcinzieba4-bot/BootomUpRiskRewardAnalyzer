@@ -2085,7 +2085,7 @@ touching either directory.
   channel; climate words text only); "Decarbonize and Grow" joins the anachronism list; RICH 98, CHEAP 25, FAIR 5 of 128 dates; FY2019 at
   its pro forma Operating EPS moves 32 classes, the signals at BEAR 29; any DOW profile in `data/business_profiles.json`,
   `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "DOW").
-  PG (The Procter & Gamble Company, NYSE: PG, CIK 80424), the sixty-second ticker, sits in `staging/retrospective/PG` (2008-01-04 to 2009-12-31 so far),
+  PG (The Procter & Gamble Company, NYSE: PG, CIK 80424), the sixty-second ticker, sits in `staging/retrospective/PG` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the IBM machinery (`build_pg.py`,
   `pg_engine.py.tmpl`, `retro/generators/pg/`) with P&G's fiscal year (it ends on June 30: a day from July 1 belongs to the next fiscal
   year, the MSFT mapping); prices as traded (Yahoo's last factor is the 2004-06-21 two-for-one split, inside the window: every EPS figure
@@ -2108,7 +2108,21 @@ touching either directory.
   gross and operating margins (FY1998-FY2007 from the FY2007 10-K's summary); DURABLE (no 10-K says cyclical), no live theme in scope
   (OFFSHORE is IT services); Dry Max, ProGlide, Tide Pods and Unstopables join the anachronism list; CHEAP and BUY on all 105 dates, robustness 8 of 8, no tested call moving a class but a five-year window (13) and the signals at BEAR (3); any PG
   profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input
-  (retro/README.md, "PG").
+  (retro/README.md, "PG") From 2010 (a full-data batch, `gen_pg_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused, no Yahoo factor; five more vintages (the 8-K of 2010-01-29 recasting the
+  FY2009 10-K for the pharmaceuticals sale, a vintage of its own, and the FY2010-FY2013 10-Ks), each 10-K's six-year summary with the
+  earlier years carried (seams: the pharmaceuticals business in FY2000-FY2003, the Snacks business in the years before each Snacks-free
+  summary); core EPS from each 10-K's three-year core EPS table on its own basis (FY08 $3.26, FY09 $3.47, FY10 $3.67, FY11 $3.95, then
+  without Snacks FY10 $3.61, FY11 $3.87, FY12 $3.85, FY13 $4.05), a year with no core figure on the vintage's basis at GAAP from
+  continuing operations (FY2008-FY2009 without Snacks, FY2009's $3.43 from the 8-K of 2013-09-04: `restatements`), the European legal,
+  impairment and incremental restructuring charges read as the company lists them; current-FY EPS the core range's midpoint (the 8-K of
+  2012-02-15's range excluding only the Snacks gain on one date, 2012-02-17), FY2014's 5-7% core growth converted on FY13's $4.05 (the UPS
+  `eps_growth` rule); BASE the next quarter's organic range, FY2014's 3-4% from 2013-08-02; no margin guide; the quarter's margins GAAP as
+  printed (Q2 FY12's impairment at the -760bp BEAR; the core margins a sensitivity, 1 class); Q1 FY12's statements from its 10-Q (the
+  release prints none, `figures_source`); six Friday releases meet their own Friday; dividends $0.4818 to $0.6015 from the April 8-Ks;
+  DURABLE; CLOUD out of scope (no 10-K names cloud, `theme_note`, text only); CHEAP 149, RICH 59, FAIR 1 of 209 dates (CHEAP to
+  2012-11-02, RICH from 2013-02-01); the signals at XBULL move 60 classes, a five-year window 43, the signals at BEAR 17, the batch's own
+  EPS calls 1-12; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "PG 2010-2013").
   MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the NFLX machinery (`build_mnst.py`,
   `mnst_engine.py.tmpl`, `retro/generators/mnst/`) with a calendar fiscal year; MNST is the series key and Yahoo's symbol, the models print

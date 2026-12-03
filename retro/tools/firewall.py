@@ -3109,7 +3109,8 @@ try:
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-06-30"},
                  eps_sources={**v["eps_sources"], "2099": last["source"]}, revenue_sources={**v["revenue_sources"], "2099": last["source"]},
-                 shares_sources={**v["shares_sources"], "2099": last["source"]})
+                 shares_sources={**v["shares_sources"], "2099": last["source"]},
+                 theme_note="PLANTED")      # (PG 2010-2013) the later vintage's reading of the live themes
         fys = sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1})
         for y in fys:
             base = {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"}
@@ -3117,7 +3118,13 @@ try:
                              "gaap_quote": "PLANTED", "note": "PLANTED"},
                             {**base, "kind": "fy_org", "org_pct": [-99, -98]}, {**base, "kind": "fy_sales", "sales_pct": [-99, -98]},
                             {**base, "kind": "margin", "step_bp": [-9900, -9800], "note": "PLANTED"},
-                            {**base, "kind": "margin_words", "why": "PLANTED"}]
+                            {**base, "kind": "margin_words", "why": "PLANTED"},
+                            # (PG 2010-2013) a range excluding a gain, EPS words and a growth range on a planted base, the last one read
+                            {**base, "kind": "eps", "eps_guide": [0.05, 0.06], "basis": "ex_gain", "gaap_guide": [0.07, 0.08]},
+                            {**base, "kind": "eps_words", "why": "PLANTED"},
+                            {**base, "kind": "eps", "eps_guide": [0.0105, 0.0107], "basis": "core", "eps_growth": [5, 7],
+                             "growth_base": 0.01, "gaap_guide": [0.0214, 0.0218], "gaap_growth": [7, 9], "gaap_base": 0.02,
+                             "growth_note": "PLANTED and PLANTED"}]
             for q in (1, 2, 3, 4):
                 qq = f"Q{q} FY{y % 100:02d}"
                 f["guides"] += [{**base, "kind": "q_org", "quarter": qq, "org_pct": [-99, -98]},

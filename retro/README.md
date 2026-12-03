@@ -49068,6 +49068,170 @@ Judgement calls that could carry hindsight:
 - GAAP for FY1998-FY2007 (the earlier core figures predate the option restatement), which sets BEAR at 2001's -21.4%/yr;
 - DURABLE (the class label only) and no live theme in scope.
 
+### PG 2010-2013: five vintages with each 10-K's core EPS table, the pharmaceuticals recast and the Snacks seam, Q1 FY12 from its 10-Q, the FY2014 growth guide, CLOUD out of scope
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for PG, 2010-2013. same rules as before"); the code is branch
+`claude/admiring-rubin-al3jjp` at bc3dff67 (PG 2008-2009, PM 2008-2009, DOW 2019-2021 and the fifty-nine earlier tickers); nothing else was
+merged in. Built in a new session without opening the 2008-2009 outcomes, `SERIES.md` or `FINDINGS.md`; no PG profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read, and no other ticker's facts, outcomes or
+findings (PM, MNST, SBUX, BMW and DOW were being built in parallel sessions). A full-data batch: on 2026-12-03 `www.sec.gov` and
+`data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address).
+
+```bash
+python3 retro/tools/edgar.py index 80424 DIR
+python3 retro/tools/edgar.py fetch 80424 DIR --from 2007-01-01 --to 2014-01-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 retro/tools/edgar.py fetch 80424 DIR --from 1997-01-01 --to 2006-12-31 --forms 10-K 10-K405
+python3 -I retro/generators/pg/gen_pg.py --filings DIR --out DIR/PG_0809.json                 # byte-identical to the 2008-2009 sheet
+python3 -I retro/generators/pg/gen_pg_1013.py --filings DIR --facts-in DIR/PG_0809.json        # writes retro/facts/PG.json
+python3 -I retro/tools/verbatim.py DIR/checklist_pg_1013.json                                   # 412/412
+python3 retro/build_pg.py --weekly 2008-01-01 2009-12-31                                        # regression: git status clean
+python3 retro/build_pg.py --weekly 2010-01-01 2013-12-31                                        # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/pg/controls_pg.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 [--shard k/n]
+python3 retro/generators/pg/sens_pg_1013.py SCRATCH
+```
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q2 FY10 to Q1 FY14 (8-K Item
+2.02, Exhibit 99: the consolidated earnings information, the organic sales reconciliation, the net sales information table, the core EPS
+reconciliation, the core operating margin tables from Q2 FY12 and the guidance paragraphs); the Q1 FY12 10-Q's statements and net sales
+change drivers table (the Q1 FY12 release of 2011-10-27 prints no statements); the 8-K of 2010-01-29 (Item 8.01: the FY2009 10-K's MD&A
+and financial statements revised for the pharmaceuticals business as a discontinued operation, its six-year financial summary and EPS
+note); the FY2010-FY2013 10-Ks (the six-year financial summary, the statements of earnings and cash flows, the EPS note, the segment
+results, the core EPS table, Items 1 and 1A, and each searched for "cloud" and "cyclical"); the guidance 8-Ks (Item 7.01) of 2010-02-18
+(CAGNY), 2011-11-03 (the fiscal 2012 guidance update), 2012-02-15 (the Snacks sale to Kellogg), 2012-02-23 (CAGNY), 2012-06-20 (Deutsche
+Bank, the preliminary fiscal 2013 outlook), 2012-11-15 (the analyst meeting), 2013-02-14 (the Venezuela devaluation), 2013-02-21 (CAGNY),
+2013-05-14 (Goldman Sachs), 2013-06-12 (Deutsche Bank) and 2013-09-04 (Barclays); the April dividend 8-Ks. Every other 8-K of 2010 to
+January 2014 was read by its items and first paragraph and searched for EPS, organic sales and guidance words: the 8-K of 2010-01-08
+(pro forma results of the December 2008 quarter, unused), the 8-Ks of 2012-02-10 and 2013-10-28 recasting the FY2011 and FY2013 10-Ks for
+segment changes (and, in 2012, the noncontrolling interests' presentation: net earnings attributable to P&G, EPS, net sales and
+operating income unchanged, so neither is a vintage, the TMO and NEM rule), the pro forma 8-K of 2012-05-04 (unused), the Teva joint
+venture, Diamond Foods and Pringles delay 8-Ks (their EPS effects are components or Diamond's own figures), the earnings slides 8-Ks (they
+repeat the releases' figures), the conference 8-Ks of 2012-05-23 and 2012-09-06 and the shareholder meeting, officer, director, debt and
+dividend 8-Ks: none states a number for a year the models use that is not encoded below. **Not read:** the 10-Qs other than Q1 FY12's
+(the releases carry every figure the models use), the proxy statements and the presentations the releases point to on the website (not
+filed). Each source's date is EDGAR's acceptance time; the source ids are `PG28`-`PG64`. Decided on 2026-12-03, before any PG model of
+2010-2013 was built or any outcome computed:
+
+- **The company, its listing and its prices** are unchanged: The Procter & Gamble Company, NYSE: PG on every date; Yahoo's series records no
+  factor after 2004-06-21 (the Snacks sale to Kellogg was for cash and the earlier Diamond Foods Reverse Morris Trust was terminated, so no
+  exchange or distribution), so its close is the close as traded and the builder still refuses dates after any new factor.
+- **Release timing.** Every earnings 8-K of 2010-2013 was accepted before the open (07:02-08:25 ET). Six came on a Friday (Q4 FY11
+  2011-08-05, Q2 FY12 2012-01-27, Q3 FY12 2012-04-27, Q4 FY12 2012-08-03, Q2 FY13 2013-01-25, Q1 FY14 2013-10-25) and meet their own
+  Friday's close (the week has no later day); the others count from the next trading day. Q1 FY12's release (2011-10-27 07:59 ET) prints
+  only its organic sales reconciliation and words; its statements, shares and the net sales change drivers table come from the 10-Q
+  accepted the same day at 16:01 ET, so the print counts from 2011-10-28 (`figures_source`), the week's date either way. The FY2010 and
+  FY2012 10-Ks were accepted after the close (counting from 2010-08-16 and 2012-08-09), the FY2011 and FY2013 10-Ks before the open
+  (2011-08-10, 2013-08-08). A Q4 release's fiscal year extends the history until its 10-K (`fy_actual`, as before), at the release's core
+  EPS (FY10 $3.67, FY11 $3.95, FY12 $3.85, FY13 $4.05), each asserted equal to the figure the next 10-K prints.
+- **Five more history vintages,** each the ten fiscal years to its latest one. From FY2010 the 10-Ks print a six-year financial summary,
+  not the eleven-year one, so each vintage takes the summary's six years and carries the earlier years from the latest earlier vintage
+  that reports them, as that vintage read them (the IBM, NEM and WMB carrying rule): the 8-K of 2010-01-29 (FY2004-FY2009 without the
+  pharmaceuticals business, FY2000-FY2003 from the FY2009 10-K with it: a seam; the MSFT recast rule, a vintage of its own from
+  2010-02-01), the FY2010 10-K (2010-08-16; FY2005-FY2010), the FY2011 10-K (2011-08-10; FY2006-FY2011), the FY2012 10-K (2012-08-09;
+  FY2007-FY2012 without the Snacks business, discontinued from the Q3 FY12 release; FY2003-FY2006 carried with it: a seam) and the FY2013
+  10-K (2013-08-08; FY2008-FY2013, FY2004-FY2007 carried). Diluted shares from each EPS note (three years; earlier years carried, the
+  pre-2004 counts doubled by the builder as before), the vintage's statement figures for the margin, tax and cash-flow display fields.
+- **EPS: core EPS where a filing on the vintage's basis prints it, as decided in 2008** (the ACN rule). From the FY2010 10-K each 10-K
+  prints a three-year core EPS table on its own basis (FY2010 10-K: 2010 $3.67, 2009 $3.47, 2008 $3.26; FY2011: $3.95, $3.67, $3.47;
+  FY2012, Snacks out: $3.85, $3.87, $3.61; FY2013: $4.05, $3.85, $3.87), and the recast vintage takes the 8-K of 2009-09-10's FY2009
+  $3.47 (pharmaceuticals out). A year with no core figure on the vintage's basis stays at diluted EPS from continuing operations: FY2008
+  in the recast vintage ($3.40, until the FY2010 10-K's $3.26) and FY2008-FY2009 in the Snacks-free vintages ($3.36, $3.35, then FY2009
+  $3.43 from the 8-K of 2013-09-04, the first filing that prints it: `restatements`). Two more restatements: FY2011 core $3.87 without
+  Snacks from the Q3 FY12 release (2012-04-27) and, with its net sales from continuing operations ($81,104M), from the Q4 FY12 release
+  (2012-08-03). What core EPS removes in 2010-2013, each listed by the company as not part of its sustainable results: charges for pending
+  European (competition law) legal matters (FY2010-FY2013, $0.03-$0.10 a year), the retiree healthcare subsidy tax charge (FY2010), a tax
+  litigation settlement (FY2011), the Appliances and Salon Professional impairments (FY2012-FY2013), incremental restructuring beyond the
+  company's ongoing level (the productivity program from FY2012; the ongoing level stays in core), the Iberian joint venture holding gain
+  and the Venezuela balance sheet devaluation (FY2013). The European legal charges recur over four years, small; they are read as the
+  company lists them (the legal-settlement reading of V and AXP). No year meets the AAPL FY2002 test or its mirror (core and GAAP differ by
+  at most 23% of GAAP EPS, FY2012's impairments and restructuring; asserted per vintage).
+- **Current-FY EPS: the midpoint of the latest numeric range for the year, the core figure where a filing gives both** (unchanged). The
+  ranges: FY2010 core $3.53-3.63 (Q2 FY10, confirmed at CAGNY), $3.62-3.68; FY2011 $3.91-4.01 (continuing and core the same), $3.91-3.96;
+  FY2012 $4.17-4.33, core $4.15-4.33 (the 8-K of 2011-11-03, with Pringles dilution), $4.00-4.10 (Q2 FY12), then the 8-K of 2012-02-15's
+  diluted EPS excluding the Snacks gain, $3.30-3.43 beside $3.77-3.93 with it (the only figure without an announced one-off in that
+  filing, which says core guidance will follow at CAGNY; used by the rule as written, one date, 2012-02-17), core $3.93-4.03 (CAGNY,
+  2012-02-23, Snacks out), $3.82-3.88 (Q3 FY12); FY2013 core $3.80-4.00 (Q4 FY12, Q1 FY13, the analyst meeting), $3.97-4.07, $3.94-4.04
+  (the Venezuela 8-K, after the close: 2013-02-15; confirmed at CAGNY), $3.96-4.04 (Q3 FY13, confirmed at two conferences). The Deutsche
+  Bank 8-K of 2012-06-20's FY2013 core EPS "in-line to up mid-single digits" is words, no field (`eps_words`, inert: the Q4 FY12 range
+  comes before FY2013 is current). **FY2014 is guided as growth only:** "Core earnings per share are expected to grow in the range of five
+  percent to seven percent" (Q4 FY13, reiterated in Q1 FY14), converted on FY13's core $4.05 to $4.2525-4.3335, midpoint $4.293 (the UPS
+  `eps_growth` rule; the reported 7-9% on $3.86 shown beside it).
+- **Forward revenue growth: the next quarter's organic sales range, else the fiscal year's** (unchanged): Q3 FY10 4-6%, Q4 FY10 4-5%, Q1-Q2
+  FY11 3-5%, Q3-Q4 FY11 4-6%, Q1 FY12 2-4%, Q2-Q3 FY12 3-5%, Q4 FY12 4-5% then 2-3% (the Deutsche Bank 8-K of 2012-06-20), Q1 FY13 0-2%
+  ("in-line to up two percent"; in line is 0), Q2 FY13 1-3%, Q3-Q4 FY13 3-4%. The Q4 FY13 and Q1 FY14 releases give no quarter range, so
+  from 2013-08-02 BASE takes FY2014's 3-4% (the ACN fallback, as for Q3 FY09). The CAGNY 8-K of 2012-02-23's April-June 4-6% (two quarters
+  ahead) is replaced by the Q3 FY12 release before it is in scope. The fiscal-year net sales ranges set the segment bridge only.
+- **No margin step:** no filing of 2010-2013 guides a fiscal-year operating margin change, so the margin signal takes the latest quarter's
+  change. **The quarter's margins stay GAAP, as the statements print them** (the 2008-2009 basis): the releases' core operating margin
+  tables (from Q2 FY12) reconcile the quarter and its year-ago quarter only in Q2 FY12 and Q2 FY13-Q1 FY14 (Q3-Q4 FY12 give core operating
+  profit growth only, Q1 FY13 the current quarter only), so they are display text. Q2 FY12's -759bp (the $1,554M impairment charge) sits at
+  the signal's BEAR of -760bp and Q2 FY13's +793bp is its base effect (the sensitivity below). Gross margin is net sales less cost of
+  products sold (Q3 FY12's statement prints no gross profit line; elsewhere asserted equal).
+- **Dividends:** $0.4818 (8-K accepted 2010-04-19 after the close: 2010-04-20), $0.525 (2011-04-12), $0.562 (2012-04-16), $0.6015
+  (2013-04-15), each from the 8-K that first states it.
+- **Signals and rule T** are unchanged (the engine and its FY1998-FY2007 thresholds; no value re-derived).
+- **Durability and themes.** DURABLE, risk 2: no 10-K of FY2010-FY2013 (nor the recast 8-K) uses the word cyclical (asserted). The "why"
+  quotes each 10-K's "We are a consumer products company and rely on continued global demand for our brands and products." and its
+  competition sentence ("The markets in which our products are sold are highly competitive." in FY2010-FY2011, "The consumer products
+  industry is highly competitive." from FY2012; the recast vintage keeps the FY2009 10-K's words). CLOUD is live from 2012-10-30, scoped to
+  on-premise hardware, storage, databases and data centers; the FY2012 and FY2013 10-Ks contain no "cloud" (asserted), so it is read as out
+  of scope (text only, `theme_note`), with OFFSHORE as before; no other theme is live by 2013-12-31. The watch list stays empty.
+- **Adds nothing:** the pending Diamond Foods merger (terminated), the Kellogg sale (Snacks in the figures as published, discontinued from
+  the Q3 FY12 release), the PGT Healthcare joint venture with Teva and the Iberian joint venture buyout (in the figures as published), the
+  pro forma 8-Ks, the segment recasts, the 2012 and 2014 business unit changes, the CEO transition of 2013-05-23 (words confirming
+  guidance) and the share repurchase outlooks (through the diluted shares only).
+- **Anachronism list:** no name added. The CAGNY 8-K of 2010-02-18 names "DryMax" and "Fusion Pro-Glide", earlier than the 2008-2009
+  batch's "Dry Max" (2010-04-29) and "ProGlide" (2010-08-03) dates, in other spellings: no model quotes either sentence.
+
+Controls and checks (before any outcome):
+- **Regression:** `gen_pg.py` regenerates the 2008-2009 sheet byte for byte from the downloads, `gen_pg_1013.py` asserts every earlier
+  fact unchanged, and the 105 models of 2008-2009 rebuild byte for byte (`git status` clean).
+- **`retro_tool run` passes on all 209 dates.** Its year check warns on 28, all false: the fiscal year named in the company's own quoted
+  guidance ("in fiscal 2012" and "fiscal year 2012" on 2011-10-28 to 2011-12-30, "fiscal year 2014" and "FY 2014 (Estimate)" from
+  2013-08-02) or the 8-K of 2012-06-20's title ("preliminary fiscal 2013 outlook", 2012-06-22 to 2012-07-27), each fiscal year already
+  begun or guided by its date.
+- **Generator:** every figure from its own row, the quarter's organic table net sales growth and the volume table's net sales growth
+  asserted against the statements, each Q4 core EPS against the next 10-K's, each 10-K core table's GAAP row against its summary, each
+  range's figures in its own quotation, the FY2014 conversion re-derived by the builder; 412 strings checked word for word (412/412).
+- **Controls** (`controls_pg.py`, now with `--shard` and `--skip`; a growth range's control raises its base by $0.10 and re-derives it, as
+  the builder checks the conversion): 103 controls, none changes an earlier date; 88 change the first weekly date on or after their
+  publication, 15 are inert (13 fiscal-year organic ranges, which reach BASE only where no quarter range is in scope and are otherwise
+  quoted in the guide line; the CAGNY 8-K of 2012-02-23's April-June range, replaced before it is the next quarter; the 8-K of
+  2012-06-20's FY2013 EPS words, before FY2013 is current).
+- **Firewall** (`firewall.py` at 2010-01-28, 2010-02-01, 2010-02-18, 2010-04-20, 2010-04-29, 2010-08-03, 2010-08-16, 2010-10-27,
+  2011-01-27, 2011-04-12, 2011-04-28, 2011-08-05, 2011-08-10, 2011-10-27, 2011-10-28, 2011-11-03, 2012-01-27, 2012-02-15, 2012-02-23,
+  2012-04-27, 2012-06-20, 2012-08-03, 2012-08-09, 2012-10-25, 2012-10-30, 2012-11-15, 2013-01-25, 2013-02-15, 2013-04-24, 2013-08-01,
+  2013-08-08, 2013-09-04, 2013-10-25 and 2014-01-01): 0 files changed and 0 models with planted text at every cutoff (the PG plants now add
+  a later vintage's theme reading, a later range excluding a gain, later EPS words and a later growth range).
+- **Scans:** `leak_scan.py` 0 hits in 106,631 (model, later token) pairs (positive control 209 of 209). `forward_refs.py`: 2 hits in 140
+  facts, both a fiscal year in the company's quoted guidance (the 8-K of 2011-11-03's "fiscal year 2012", the Q4 FY13 release's "fiscal
+  year 2014"). `selftext.py`: 0 misses in 894 tokens against 214 dated filings (a first draft's "10-Ks" token in a restatement note was
+  reworded before any outcome).
+
+Seen in the build (method behaviour, not tuned). **CHEAP 149, RICH 59, FAIR 1 of 209 dates; BUY on all 209.** CHEAP on every date to
+2012-11-02 but one (2012-02-17, RICH on the ex-gain $3.365), then mixed to January 2013 and RICH from 2013-02-01 (FAIR on 2013-10-04).
+The current-FY P/E runs 14-18x on the guided core EPS through 2012 (8th-40th percentile of the window) against a ten-year median that falls
+from 22-23x to 19x as the late 1990s' 25-38x leave the window; as the price rose to $76-85 in 2013 the P/E reached 18-20.5x, at the median,
+and the price moved above the EPP floor (gap -24% to +23%). BEAR is FY2001's -23.9%/yr to 2010-07-30; from 2010-08-04 (FY2010 in, FY2000
+out) no worst year is left below 0 and BEAR is the 0% cap, then FY2012's -0.5%/yr from 2012-08-03. BASE runs +0.5%/yr (Q1 FY13's 0-2%)
+to +3.9%/yr. The signals: organic sales at BASE to BULL (2-5%), organic volume from 8% (Q4 FY10) to 0% (Q3 FY12-Q1 FY13), gross margin
+negative from Q1 FY11 to Q4 FY12 (commodity costs), the operating margin at BEAR in Q2 FY12 (the impairment).
+
+How far each call moves the classes (`sens_pg_1013.py`, no outcome consulted): the 8-K of 2012-02-15's ex-gain range unused 1 class (2012-02-17 to
+CHEAP); every EPS range on its diluted figure 12 classes, 4 tiers; no EPS guide 7 classes, 14 tiers; core EPS unused (continuing
+operations throughout) 5 classes (CHEAP to FAIR or RICH, October 2012 to January 2013), 67 tiers; the FY2014 growth range unused 1 class
+(2013-10-04), 9 tiers; BASE on the fiscal-year organic range 1 class; the core operating margin change where reconciled 1 class
+(2013-01-25); a five-year P/E window 43 classes (CHEAP to RICH, 2012-01-27 to 2013-10-04), 68 tiers; every data signal at its BEAR value
+17 classes (CHEAP to RICH, from 2012-08-03); at its XBULL value 60 classes (RICH to CHEAP, nearly every RICH date).
+
+Judgement calls that could carry hindsight:
+- core EPS through 2010-2013, including charges the company lists as non-core in four successive years (the European legal matters) and
+  the incremental restructuring of a multi-year productivity program;
+- the GAAP quarter margins with the 2012 impairment in (the core margins as a sensitivity);
+- the 8-K of 2012-02-15's range excluding only the Snacks gain used by the rule as written (one date);
+- the FY2014 growth range converted on FY13's core EPS;
+- FY2008-FY2009 at GAAP in the Snacks-free vintages until a filing prints their core figure (the seam rule);
+- the signals and rule-T thresholds chosen in the 2008-2009 batch, and DURABLE with no live theme in scope.
+
 ## MNST (Hansen Natural Corporation): the sixty-first ticker, in staging, 2008-2009
 
 The MNST series is built apart from the other sixty and shares nothing with them but the machinery: its own fact sheet
