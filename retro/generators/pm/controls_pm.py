@@ -4,7 +4,8 @@ folder, and require that no model dated before the fact's publication changes an
 
     python3 retro/generators/pm/controls_pm.py [--from 2008-01-01] [--to 2013-12-31] [--facts-after DATE]
 
-One control per fact (PM 2014-2017 adds each Q1-Q3 2017 print's cigarettes-and-heated-tobacco volume, a display figure, and each
+One control per fact (PM 2018-2021 adds each guide's net revenue growth range or point (+1 point on both ends) and, where a guide
+gives no EPS field, its bound's or withdrawal's words; PM 2014-2017 adds each Q1-Q3 2017 print's cigarettes-and-heated-tobacco volume, a display figure, and each
 forecast's revenue words; PM 2010-2013 adds each 8-K guide revision, each repurchase program's text and each theme reading, the latter
 effective from the theme's live date): each print's cigarette volume (raw and its growth re-derived), each print's fiscal-year EPS guide (+0.10 on both
 ends; the first print's growth guide on its base), the Q2 2008 revision's volume, each restatement's EPS (+0.10), each Q4 print's
@@ -40,7 +41,7 @@ def models(facts, dates, raw, spx, engine):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from", dest="start", default="2008-01-01")
-    ap.add_argument("--to", dest="end", default="2017-12-31")
+    ap.add_argument("--to", dest="end", default="2021-12-31")
     ap.add_argument("--facts-after", default="0000-00-00")
     a = ap.parse_args()
     facts = json.load(open(B.FACTS, encoding="utf-8"))
@@ -71,9 +72,16 @@ def main():
                 g["eps_base"][1] += 0.10
                 g["eps"] = [round(g["eps_base"][1] * (1 + x / 100), 4) for x in g["eps_growth"]]
             ctl.append((f"{p['quarter']} EPS growth guide's base", p["published"], gg))
+        elif p["guide"]["eps"] is None:   # (PM 2018-2021) a bound or a withdrawal: its words
+            key = "eps_bound" if p["guide"].get("eps_bound") else "withdrawn"
+            ctl.append((f"{p['quarter']} EPS {key.replace('eps_', '')} words", p["published"],
+                        lambda f, i=i, key=key: f["prints"][i]["guide"].update({key: "CONTROL"})))
         else:
             ctl.append((f"{p['quarter']} EPS guide", p["published"],
                         lambda f, i=i: f["prints"][i]["guide"].update(eps=[x + 0.10 for x in f["prints"][i]["guide"]["eps"]])))
+        if p["guide"].get("rev_growth"):
+            ctl.append((f"{p['quarter']} revenue growth guide", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(rev_growth=[x + 1 for x in f["prints"][i]["guide"]["rev_growth"]])))
         for k, r in enumerate(p.get("restated", [])):
             ctl.append((f"{p['quarter']} revision volume", r["published"], lambda f, i=i, k=k: bump_vol(f["prints"][i]["restated"][k])))
         for k, w in enumerate(p.get("guide_words", [])):
@@ -101,8 +109,14 @@ def main():
         ctl.append((f"{v['source']} vintage FY{y} revenue", v["published"],
                     lambda f, k=k, y=y: f["history_vintages"][k]["revenue_usd_b"].update({y: f["history_vintages"][k]["revenue_usd_b"][y] + 0.5})))
     for k, g in enumerate(facts.get("guides", [])):   # PM 2010-2013: the numeric 8-K revisions of the year's range
-        ctl.append((f"8-K guide of {g['published']}", g["published"],
-                    lambda f, k=k: f["guides"][k].update(eps=[x + 0.10 for x in f["guides"][k]["eps"]])))
+        if g["eps"] is None:   # (PM 2018-2021) a bound: its words
+            ctl.append((f"8-K bound of {g['published']}", g["published"], lambda f, k=k: f["guides"][k].update(eps_bound="CONTROL")))
+        else:
+            ctl.append((f"8-K guide of {g['published']}", g["published"],
+                        lambda f, k=k: f["guides"][k].update(eps=[x + 0.10 for x in f["guides"][k]["eps"]])))
+        if g.get("rev_growth"):
+            ctl.append((f"8-K revenue guide of {g['published']}", g["published"],
+                        lambda f, k=k: f["guides"][k].update(rev_growth=[x + 1 for x in f["guides"][k]["rev_growth"]])))
     for k, b in enumerate(facts.get("buyback_programs", [])):
         ctl.append((f"repurchase program of {b['published']}", b["published"],
                     lambda f, k=k: f["buyback_programs"][k].update(text="CONTROL")))

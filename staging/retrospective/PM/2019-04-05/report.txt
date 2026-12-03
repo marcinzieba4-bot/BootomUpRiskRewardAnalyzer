@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  PM  ·  Philip Morris International Inc.  ·  $85.44  ·  RETROSPECTIVE as of 2019-04-05
+  Signal: ◐ WATCHLIST   Ratio B: 1.57x   Adj gap: -1.48  [OVERVALUED]
+  Point-in-time: 6 sources, latest published 2019-04-05; latest print Q4 2018 (2019-02-07)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  European Union            $   8.917  $ 8.917  $ 9.257    +0.000    +0.340
+    +11.8% revenues in 2018
+  Eastern Europe            $   2.801  $ 2.801  $ 2.908    +0.000    +0.107
+    +7.8% revenues in 2018
+  Middle East & Africa      $   3.945  $ 3.945  $ 4.096    +0.000    +0.151
+    +3.2% revenues in 2018
+  South & Southeast Asia    $   4.465  $ 4.465  $ 4.635    +0.000    +0.170
+    +5.4% revenues in 2018
+  East Asia & Australia     $   5.351  $ 5.351  $ 5.555    +0.000    +0.204
+    -12.4% revenues in 2018
+  Latin America & Canada    $   2.931  $ 2.931  $ 3.042    +0.000    +0.111
+    +3.9% revenues in 2018
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  28.410  $28.410  $29.493    +0.000    +1.083
+  FY2019E = FY18 $29.625B × (1 − 4.1%: no FY19 revenue guide in numbers: the Q4 2018 growth excluding currency (-4.1%) on FY18 (display)); split pro rata to 2018 net revenues excluding excise taxes by segment (the Q4 2018 release)
+  Q4 2018 (2019-02-07): net revenues excl. excise $7.499B -9.6% (-4.1% excl. currency); cigarette volume -3.1%;
+  gross margin 62.92% (-90.2bp); operating margin 36.03% (-423.9bp); EPS $1.23 vs $0.44
+  Activity: cigarette shipment volume 190,246 vs 196,369 million units; net revenues $19,858M less excise taxes $12,359M; currency -$454M on net revenues excluding excise taxes; EPS GAAP, diluted; cigarettes and heated tobacco units together 202,413 vs 212,085 million units (display: the volume signal is the cigarettes' row)
+  FY19 outlook (Q4 2018; revised by the 8-K of 2019-03-25 (PM119): 'As a result of the deconsolidation of RBH, PMI today revises its full-year 2019 reported diluted earnings per share forecast to be at least $4.90'): reported diluted EPS none in numbers ('As a result of the deconsolidation of RBH, PMI today revises its full-year 2019 reported diluted earnings per share forecast to be at least $4.90' (a one-sided bound: no field)); net revenue: 'Currency-neutral net revenue growth of at least 5.0%, which includes an adverse impact of approximately 0.6 points related to the move to highly inflationary accounting in Argentina resulting in the treatment of the U.S. dollar as the functional currency of the company’s Argentinian affiliates, described below.' (Q4 2018 release; a one-sided bound or words: no field); no margin guide in numbers
+
+  FY2019E EPS check:  $28.410B × 36.0% pre-tax × (1−22.9%) ÷ 1.555B  =  $5.07  (FY2019E: no numeric reported diluted EPS guide (8-K of 2019-03-25, PM119: 'As a result of the deconsolidation of RBH, PMI today revises its full-year 2019 reported diluted earnings per share forecast to be at least $4.90' (a one-sided bound: no field)), so FY18's GAAP $5.08 stands (the rollover rule))
+  FY2021E BEAR check: $28.410B × 36.0% ÷ 1.477B  =  $5.34  (scenario $3.81)
+  FY2021E BULL check: $29.493B × 36.4% ÷ 1.477B  =  $5.61  (scenario $5.61)
+  Every 1pp of pre-tax margin ≈ $0.14 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Cigarette shipment volume           +1.0%    ≥2.0%    ≥3.0%    ≥6.0%     -3.1%  ⚠ BEAR  █░░░
+  Gross margin change               -250.0bp  ≥-100.0bp  ≥50.0bp  ≥180.0bp   -90.2bp  ◦ BASE  ██░░
+  Revenue growth                      -2.0%    ≥4.0%   ≥10.0%   ≥14.0%     -9.6%  ⚠ BEAR  █░░░
+  Opex growth less revenue          +23.0pp  ≤11.0pp  ≤-1.0pp  ≤-3.0pp   +13.1pp  ⚠ BEAR  █░░░
+  Operating margin change           -410.0bp  ≥-200.0bp  ≥10.0bp  ≥180.0bp  -423.9bp  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.35 / 4.00
+  Market composite:   2.88 / 4.00  (back-solved from $85 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 1.40  →  Gap -1.48  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 net revenues excl. excise +3.0%; Q4 cigarette volume -3.1%, revenues -4.1% excluding currency  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 16.8x FY19E vs a 17.2x 10-yr median (44th percentile of its own range)  (+0.10 × 25%  =  +0.025)
+    -  Growth vs own history: Q4 2018 net revenue growth excluding excise taxes and currency (excluding currency as the release's currency schedule states it (-4.1%)) -4.1% vs a 0.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY18 free cash flow $8.04B, dividend $4.56 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Cigarette shipment volume            -3.1%     +1.0%   +4.1%  Excise-driven price rises and smoking…
+  Gross margin change                -90.2bp  -250.0bp  -159.8bp  Pricing stops covering leaf, material…
+  Revenue growth                       -9.6%     -2.0%   +7.6%  Net revenues excluding excise taxes s…
+  Opex growth less revenue           +13.1pp   +23.0pp  +9.9pp  Marketing, administration and researc…
+  Operating margin change           -423.9bp  -410.0bp  +13.9bp  Operating leverage works in reverse
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers an in…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$62  (model)  /  $50 (defined)
+  Bear probability (proxy model):  65.1%
+
+  KEY TRIGGER: cigarette shipment volume growth went from -1.7% (Q3 2018) to -3.1% (Q4 2018);
+  the bear case needs pricing (revenues -4.1% excluding currency now) and the
+  gross margin (-90.2bp now) to give way as well. Regulation and excise taxes are the company's own named risks; the bear needs
+  volume and pricing to give way together, not one quarter's currency.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.08  (FY2019E: no numeric reported diluted EPS guide (8-K of 2019-03-25, PM119: 'As a result of the deconsolidation of RBH, PMI today revises its full-year 2019 reported diluted earnings per share forecast to be at least $4.90' (a one-sided bound: no field)), so FY18's GAAP $5.08 stands (the rollover rule))
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2009 11.2x, 2010 11.0x, 2011 11.6x, 2012 14.2x, 2013 15.8x, 2014 15.8x, 2015 17.0x, 2016 19.2x, 2017 23.3x, 2018 13.0x, 2019 13.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $71/share
+  Current $85 vs Updated EPP $71:  +20%  moderate distance to floor
+  Bear $50 vs Updated EPP $71:  -30%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Cigarette shipment volume                    2.0       +5.1   BASE floor (vs -3 now)
+  Gross margin change                       -100.0       -9.8   BASE floor (vs -90 now)
+  Revenue growth                               4.0      +13.6   BASE floor (vs -10 now)
+  Opex growth less revenue                    11.0       -2.1   BASE floor (vs +13 now)
+  Operating margin change                   -200.0     +223.9   BASE floor (vs -424 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.08 × (1+0.0%)² = $5.08
+  At 17x P/E (conservative):  $86/share
+  + Cumul. dividends (2yr):  +$9.39/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $86  (▲1 from $85)
+  Conservative total return:  +12% over 2yr  = +6%/yr
+
+  At 16.8x the multiple is already near its 17x median, so the conservative
+  case is a growth question: breakeven at 17x needs FY2021E EPS of $4.47,
+  i.e. -6.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $64.67  –  $103.55  (at 53th pct of range)
+  Annual dividend:      $4.56/share  (yield 5.3%)
+  Realized vol:         29% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 0.52
+  1-sigma range (1yr):  $61  –  $110  ($85 ± 29%)
+  2-sigma range (1yr):  $36  –  $135
+  ────────────────────────────────────────────────────────────
+  Bear $50 requires:  ~1.4σ price move  (within normal vol range)
+  An international tobacco company with a 0.5 beta: the stock is +30% off its December
+  low while cigarette shipment volume growth went from -1.7% (Q3 2018) to -3.1% (Q4 2018).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.81  13.2x  $     50    65.1%      4.9%   +60.2pp  EPS -13.4%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        4.92  17.2x  $     85    26.0%     17.3%    +8.8pp  EPS -1.6%/yr (Q4 growth (excl. FX) + margin + buyback); P/E at its 10-yr median
+  BULL        5.61  19.3x  $    108     7.5%     60.2%   -52.8pp  EPS +5.1%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.60  23.1x  $    176     1.4%     17.6%   -16.1pp  EPS +22.3%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $65  /  Market EV: $113  /  Current: $85
+  Conservative EV (2yr, ④): $86 + $9.39 divs = $96 total value
+  Downside (→ Bear $50): 41.5%   Upside (→ Bull $108): 26.4%   Ratio B 1.57x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $85 the market needs $113 in two years —
+  above the BULL case. That is a market composite of 2.88 against a model
+  read of 1.40: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.57x     +20%    -1.48  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.64x     +20%    -0.92  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     3.55x     +20%    -1.85  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.26x     +20%    -1.36  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          1.86x     +20%    -1.57  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.57x     +20%    -1.18  OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.57x      -1%    -1.28  OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.57x     +20%    -1.16  OVERVALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2019 results (the release date was not yet public) — the next read on shipment volume (-3.1% now) and pricing (-4.1% revenues excl. currency now)
+  (2) Currency — revenues -9.6% as reported against -4.1% excluding currency in Q4 2018: the dollar moves EPS
+  (3) The FY19 outlook — reported diluted EPS none in numbers (currency moves it most)
+  (4) Free cash flow — FY18 $8.04B: operating cash flow less capital expenditures
+  (5) Capital return at 17x — a dividend of $4.56 a year ($1.14 a quarter) and no share repurchases in the 2019 forecast (PM101, 2019-02-07): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $71  |  ADD below ~$72  |  TRIM above $108
+════════════════════════════════════════════════════════════════════════
+

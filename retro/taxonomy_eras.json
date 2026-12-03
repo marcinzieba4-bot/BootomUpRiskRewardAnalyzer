@@ -4052,6 +4052,42 @@
     "note": "a PMI strategy phrase (PM 2008-2009); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1413329 (from 2001): the filing 0001413329-17-000050; not read beyond the search result; no model of any ticker dated before it contains it"
    },
    {
+    "term": "IQOS 3",
+    "first_seen": "2018-10-18",
+    "approx": true,
+    "note": "a PMI heated tobacco device generation (PM 2018-2021); the earliest of the PMI filings of 2018-2021 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-18-000050; filings before 2018 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "HEETS Creations",
+    "first_seen": "2020-04-21",
+    "approx": true,
+    "note": "a PMI heated tobacco consumable line (PM 2018-2021); the earliest of the PMI filings of 2018-2021 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-20-000029; filings before 2018 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "lil SOLID",
+    "first_seen": "2020-10-20",
+    "approx": true,
+    "note": "a heated tobacco device PMI distributes (PM 2018-2021); the earliest of the PMI filings of 2018-2021 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-20-000059; filings before 2018 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "HEETS Dimensions",
+    "first_seen": "2020-10-20",
+    "approx": true,
+    "note": "a PMI heated tobacco consumable line (PM 2018-2021); the earliest of the PMI filings of 2018-2021 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-20-000059; filings before 2018 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "IQOS ILUMA",
+    "first_seen": "2021-02-10",
+    "approx": true,
+    "note": "a PMI heated tobacco device (PM 2018-2021); the earliest of the PMI filings of 2018-2021 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-21-000012; filings before 2018 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "OtiTopic",
+    "first_seen": "2021-08-10",
+    "approx": true,
+    "note": "a respiratory drug developer PMI acquired (PM 2018-2021); the earliest of the PMI filings of 2018-2021 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-21-000060; filings before 2018 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
     "term": "Decarbonize and Grow",
     "first_seen": "2021-10-06",
     "note": "Dow's carbon-reduction growth plan (DOW 2008-2021): first named in a Dow Inc. filing in the Investor Day presentation, 8-K of 2021-10-06 (0001193125-21-292570, accepted 06:33 ET, before the open); no model of any ticker dated before it contains it"

@@ -1,0 +1,210 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PM",
+ "company": "Philip Morris International Inc.",
+ "as_of": "2020-08-07",
+ "price_date": "2020-08-07",
+ "price": 77.5,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); international tobacco signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY19 filing (PM133): 'We are a leading international tobacco company engaged in the manufacture and sale of cigarettes, smoke-free products and associated electronic devices and accessories, and other nicotine-containing products in markets outside the United States of America.' 'We may be unable to anticipate changes in adult consumer preferences.' Risk factors: 'We face intense competition, and our failure to compete effectively could have a material adverse effect on our profitability and results of operations.' 'Our business faces significant governmental action aimed at increasing regulatory requirements with the goal of reducing or preventing the use of tobacco products.' The kind is DURABLE: no PMI filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a tobacco business, and no theme in the registry covers smoking restrictions, excise taxes or the regulation the risk factors name, so the watch list is empty; CLOUD read on the filings (PM133, 2020-02-07): out of scope: an international tobacco company; the FY2019 10-K names the cloud only in an accounting standard it adopted: 'Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract'; ECOMMERCE read on the filings (PM133, 2020-02-07): out of scope: a tobacco manufacturer, not a retailer or distributor, and the FY2019 10-K names e-commerce only as its own channel and marketing program: 'Our own brand retail and e-commerce infrastructures for our RRP products and accessories'; 'Such programs include, but are not limited to, discounts, rebates, in-store display incentives, e-commerce, mobile and other digital platforms'; ENERGY_TRANSITION read on the filings (PM133, 2020-02-07): out of scope: PMI holds no oil, gas or coal reserves and no refining; the FY2019 10-K's climate words are its own leaf costs and footprint: 'Government mandated prices, production control programs, shifts in crops driven by economic conditions and the impact of climate change may increase the cost or reduce the quality of the tobacco and other agricultural products used to manufacture our products.'; EV read on the filings (PM133, 2020-02-07): out of scope: no powertrain, auto parts or fuel retail business, and the FY2019 10-K does not contain 'electric vehicle' (asserted; its 'electronic devices' are its own heated tobacco and e-vapor products); STREAMING read on the filings (PM133, 2020-02-07): out of scope: no pay-TV or media business, and the FY2019 10-K does not contain the word 'streaming' (asserted)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY19 filing (PM133): 'We are a leading international tobacco company engaged in the manufacture and sale of cigarettes, smoke-free products and associated electronic devices and accessories, and other nicotine-containing products in markets outside the United States of America.' 'We may be unable to anticipate changes in adult consumer preferences.' Risk factors: 'We face intense competition, and our failure to compete effectively could have a material adverse effect on our profitability and results of operations.' 'Our business faces significant governmental action aimed at increasing regulatory requirements with the goal of reducing or preventing the use of tobacco products.' The kind is DURABLE: no PMI filing calls the business cyclical; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a tobacco business, and no theme in the registry covers smoking restrictions, excise taxes or the regulation the risk factors name, so the watch list is empty; CLOUD read on the filings (PM133, 2020-02-07): out of scope: an international tobacco company; the FY2019 10-K names the cloud only in an accounting standard it adopted: 'Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That Is a Service Contract'; ECOMMERCE read on the filings (PM133, 2020-02-07): out of scope: a tobacco manufacturer, not a retailer or distributor, and the FY2019 10-K names e-commerce only as its own channel and marketing program: 'Our own brand retail and e-commerce infrastructures for our RRP products and accessories'; 'Such programs include, but are not limited to, discounts, rebates, in-store display incentives, e-commerce, mobile and other digital platforms'; ENERGY_TRANSITION read on the filings (PM133, 2020-02-07): out of scope: PMI holds no oil, gas or coal reserves and no refining; the FY2019 10-K's climate words are its own leaf costs and footprint: 'Government mandated prices, production control programs, shifts in crops driven by economic conditions and the impact of climate change may increase the cost or reduce the quality of the tobacco and other agricultural products used to manufacture our products.'; EV read on the filings (PM133, 2020-02-07): out of scope: no powertrain, auto parts or fuel retail business, and the FY2019 10-K does not contain 'electric vehicle' (asserted; its 'electronic devices' are its own heated tobacco and e-vapor products); STREAMING read on the filings (PM133, 2020-02-07): out of scope: no pay-TV or media business, and the FY2019 10-K does not contain the word 'streaming' (asserted). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.14x; +13% to EPP floor; model-vs-market gap -0.73; conservative 2yr +20%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.14,
+  "ratio_b_fmt": "1.14x",
+  "epp": 68.81,
+  "epp_gap_pct": 12.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.05,
+  "sca": 0.145,
+  "adj_composite": 2.195,
+  "market_composite": 2.92,
+  "adj_gap": -0.73,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 20.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.69,
+    "pe": 14.3,
+    "price": 53,
+    "desc": "EPS -13.4%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.2,
+    "pe": 17.5,
+    "price": 74,
+    "desc": "EPS -7.6%/yr (Q2 growth (excl. FX) + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 5.1,
+    "pe": 19.4,
+    "price": 99,
+    "desc": "EPS +1.8%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.48,
+    "pe": 23.1,
+    "price": 150,
+    "desc": "EPS +14.8%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 12.6,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.46,
+   "epp_gap_pct": 12.6,
+   "adj_gap": -0.18,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 20.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.39,
+   "epp_gap_pct": 12.6,
+   "adj_gap": -1.1,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.96,
+   "epp_gap_pct": 12.6,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.43,
+   "epp_gap_pct": 12.6,
+   "adj_gap": -0.83,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 12.6,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.14,
+   "epp_gap_pct": -7.2,
+   "adj_gap": -0.52,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.14,
+   "epp_gap_pct": 12.6,
+   "adj_gap": -0.39,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 20.3,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "PM (retrospective, 2020-08-07) ◐ WATCHLIST — Ratio B 1.14x (31.6% downside to Bear $53 / +27.7% upside to Bull $99) | Adj composite 2.19 vs market 2.92: gap -0.73 [OVERVALUED] | +13% above the EPP floor $69 (14x FY20E $4.92) | Conservative 2-yr case: +20.3% total (+10.1%/yr) | At 15.8x FY20E the 15% hurdle price $102 sits above the BULL case; cigarette shipment volume -17.6% and revenues -9.5% excluding currency in Q2 2020, forward revenues -9.5% (Q2 2020 net revenue growth excluding excise taxes and currency (excluding currency as the release's currency schedule states it (-9.5%))); no theme in the registry is live for an international tobacco company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "PM133",
+   "published": "2020-02-07",
+   "filed": "2020-02-07 06:47 ET (before the open)",
+   "title": "Philip Morris International Inc. Form 10-K for fiscal 2019 (Item 6. Selected Financial Data; Item 8)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332920000007/pm123119form10kwrapinc.htm"
+  },
+  {
+   "id": "PM105",
+   "published": "2020-02-06",
+   "filed": "2020-02-06 09:06 ET (before the open)",
+   "title": "Philip Morris International Inc. Q4 2019 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332920000004/earningsreleasepm-ex99.htm"
+  },
+  {
+   "id": "PM106",
+   "published": "2020-04-21",
+   "filed": "2020-04-21 09:13 ET (before the open)",
+   "title": "Philip Morris International Inc. Q1 2020 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332920000029/earningsreleasepm-ex99.htm"
+  },
+  {
+   "id": "PM107",
+   "published": "2020-07-21",
+   "filed": "2020-07-21 09:02 ET (before the open)",
+   "title": "Philip Morris International Inc. Q2 2020 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332920000049/earningsreleasepm-ex99.htm"
+  },
+  {
+   "id": "PM10",
+   "published": "2008-04-23",
+   "filed": "2008-04-23 08:10 ET (before the open)",
+   "title": "Philip Morris International Inc. Q1 2008 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000119312508087416/dex991.htm"
+  },
+  {
+   "id": "PM104",
+   "published": "2019-10-17",
+   "filed": "2019-10-17 09:03 ET (before the open)",
+   "title": "Philip Morris International Inc. Q3 2019 earnings release (8-K, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1413329/000141332919000066/earningsreleasepm-ex99.htm"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-08-07",
+   "title": "Yahoo Finance daily prices, Philip Morris International Inc. common stock (NYSE: PM) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PM/history",
+   "supports": "close $77.50 as traded on AS_OF, the 52-week range, realized vol, beta, the 10-yr P/E distribution from the listing (2008-03-31; the when-issued days before it not read)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-03"
+}

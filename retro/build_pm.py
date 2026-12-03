@@ -5,6 +5,7 @@ PM (Philip Morris International Inc.) retrospective builder: the buildability ga
     python3 retro/build_pm.py --weekly 2008-01-01 2009-12-31        # 13 refused (2008-01-04 .. 2008-03-28), 92 built (2008-04-04 .. 2009-12-31)
     python3 retro/build_pm.py --weekly 2010-01-01 2013-12-31        # 209 built (2010-01-08 .. 2013-12-31), none refused
     python3 retro/build_pm.py --weekly 2014-01-01 2017-12-31        # 2014-2017 (retro/README.md, "PM 2014-2017")
+    python3 retro/build_pm.py --weekly 2018-01-01 2021-12-31        # 2018-2021 (retro/README.md, "PM 2018-2021")
     python3 retro/build_pm.py --gate-md                             # rewrite staging/retrospective/PM/GATE.md (every range)
     python3 retro/build_pm.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's PM gate test)
     python3 retro/build_pm.py --from-q1 --weekly START END          # sensitivity only: the Form 10's Adjusted Diluted EPS not counted (writes nothing)
@@ -52,6 +53,12 @@ From 2014 (retro/README.md, "PM 2014-2017"): the same encodings; from FY2014 the
 13); ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are read on each 10-K's words like CLOUD ('theme_reads'); a forecast's
 net revenue growth stated as a one-sided bound ('in excess of', 'over') is text in the guide line ('revenue_words'), no field; from Q1
 2017 the shipment volume table adds heated tobacco units, and the frozen volume signal stays the cigarettes' 'Total PMI' row.
+From 2018 (retro/README.md, "PM 2018-2021"): no audited-statements 8-K accompanies the Q4 releases, so each Q4 release's year extends
+the vintage until the 10-K (the 2008 encoding), the history cut to the ten fiscal years to the latest one; a forecast stated as a
+one-sided bound ('at least $X', 'eps_bound') or withdrawn ('withdrawn', the Q1 2020 release) gives no EPS field, so the last full year's
+EPS stands (the rollover rule), and a point ('approximately $X', 'around $X') is a one-value range; the forecast's net revenue growth
+assumption, where a range or a point ('rev_growth'), is method r2's BASE input as stated (excluding currency, like-for-like or organic),
+replaced by a later 8-K that states one; a bound or words stays text; EV and CRYPTO are read on the 10-Ks' words like the other themes.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading
 day after its 'published' date (every release was filed before the open, except Q4 2008's, during the session).
 """
