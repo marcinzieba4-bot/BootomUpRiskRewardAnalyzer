@@ -48321,7 +48321,8 @@ Controls and checks (before any outcome):
 - **Firewall** (run after the build was committed, before any outcome): passes at the 14 cutoffs above, with 0 files changed and no
   planted text (0 to 92 models each), and the gate test changes no refusal before any cutoff while the planted later vintage changes every
   date after it (at 2008-03-12, before the listing, the planted vintage cannot move a refusal whose reason is the price: 0 of 8, as
-  expected).
+  expected). Re-run at 2010-01-01 after the README commit (the fact sheet unchanged since the build): 105 weekly dates, 0 refusals changed,
+  92 models, 0 files changed, exit 0.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 51, CHEAP 41, no FAIR.** 2008: CHEAP 23, RICH 16; 2009: RICH 35, CHEAP 18. Legacy tiers: BUY 65, ACCUMULATE 20,
