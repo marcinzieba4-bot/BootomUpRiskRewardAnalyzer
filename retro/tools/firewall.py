@@ -78,6 +78,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2019-03-14 MRNA         # the MRNA gate, and from 2022-02-25 its models (retro/README.md, "MRNA", "MRNA 2022-2026")
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
+    python3 retro/tools/firewall.py 2010-01-01 MNST         # the MNST series (Hansen Natural Corporation, HANS) in staging/retrospective (retro/README.md, "MNST")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -295,7 +296,11 @@ words, planted words for every guided quarter, and a later vintage excluding a y
 start; from AMD 2010-2013 also planted cloud words on the later vintage; from AMD 2014-2017 planted readings for the themes live
 from 2015 on the later vintage; from AMD 2018-2021 a planted restatement of the year before on the planted full year, a later
 fiscal-year revenue guide for every year guided before CUTOFF and the cutoff's year and the next, and planted EV and CRYPTO readings;
-from AMD 2022-2026 planted GENAI and GLP1 readings). Run it on a clean working tree (commit first). Exit code 0 means no model
+from AMD 2022-2026 planted GENAI and GLP1 readings); MNST: the NFLX plants (a print whose net and gross sales, promotional allowances,
+margins, operating expense gap, quarter EPS, cash, investments, notes and raw figures are absurd, with absurd full-year actuals for the
+year after the latest vintage or Q4 print before CUTOFF, a later vintage of the other kind with every text and figure the models quote
+planted, a later repurchase fact and a later no-guide fact; the generic guide and dividend, which its builder refuses from their
+dates). Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -350,7 +355,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "AMD": "staging/retrospective/AMD",
           "WMB": "staging/retrospective/WMB",
           "IBM": "staging/retrospective/IBM",
-          "ADBE": "staging/retrospective/ADBE"}[TICKER]
+          "ADBE": "staging/retrospective/ADBE",
+          "MNST": "staging/retrospective/MNST"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
 # absurd values for every field the builder reads from a print
@@ -727,6 +733,14 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_pct=-99.9, diluted_shares_m=1.0, note="PLANTED", next_print="PLANTED", rows=["PLANTED"],
                      raw=dict(rev_m=4, rev_prior_m=10, gp_m=0.04, gp_prior_m=5, cc_pct=-60.0, ortho_cc_pct=-60.0, eps_q=0.01,
                               eps_q_prior=9.99, dil_sh_m=1.0)),
+         "MNST": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
+                      sales_pct=-60.0, seq_pct=-60.0, gross_sales_pct=-60.0, promo_share=99.0, promo_bp=999.0, gross_margin=1.0,
+                      gross_margin_bp=-999.0, opex_pct=999.0, opex_gap_pp=999.0, op_margin=-50.0, op_margin_bp=-999.0, eps_q=0.01,
+                      eps_q_prior=9.99, diluted_shares_m=1.0, cash_b=99.0, investments_b=99.0, sales_note="PLANTED", eps_note="PLANTED",
+                      shares_note="PLANTED", next_print="PLANTED", note="PLANTED", rows={"ns": "PLANTED"}, header="PLANTED",
+                      raw=dict(gross_sales_k=1, gross_sales_prior_k=99, sales_k=1, sales_prior_k=99, sales_prev_q_k=99, gross_profit_k=1,
+                               gross_profit_prior_k=1, opex_k=100, opex_prior_k=1, op_income_k=-99, op_income_prior_k=0, pretax_k=-99,
+                               cash_k=1, sti_k=1, investments_k=1)),
          "NFLX": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
                       sales_pct=-60.0, seq_pct=-60.0, subs_m=0.01, subs_pct=-60.0, churn_pct=99.0, churn_bp=999.0, sac_usd=999.0,
                       sac_pct=999.0, gross_margin=1.0, gross_margin_bp=-999.0, op_margin=-50.0, op_margin_bp=-999.0, eps_q=0.01,
@@ -2308,6 +2322,27 @@ try:
         f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "quote": "PLANTED",
                                                      "note": "PLANTED"})                          # (NFLX 2018-2021) a later repurchase fact
         f.setdefault("debt", []).append({"published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
+    if TICKER == "MNST":   # (the NFLX plants) absurd full-year actuals on the planted print for the year after the latest vintage (or
+                           # Q4 print) before CUTOFF; a later vintage of the other kind with every text and figure the models quote
+                           # planted; a later repurchase fact and a later no-guide fact
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        q4s = [p for p in f["prints"] if p.get("fy_actual") and p["published"] < cutoff]
+        y0 = max([int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]] + [p["fy_actual"]["fy"] for p in q4s]) + 1
+        last["fy_actual"] = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+                             "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
+                             "pretax_margin_note": "PLANTED", "gross_margin": 1.0, "sales_growth": -99.0, "gross_sales_growth": -99.0,
+                             "tax_rate": 0.99, "tax_note": "PLANTED"}
+        v.update(normalization="PLANTED", business_line="PLANTED", prev_fy_op_margin=-99.0, prev_fy_op_margin_note="PLANTED",
+                 prev_fy_pretax_margin=-99.0, prev_fy_pretax_margin_note="PLANTED", prev_fy_gross_margin=1.0, prev_fy_sales_growth=-99.0,
+                 prev_fy_gross_sales_growth=-99.0, tax_rate=0.99, tax_note="PLANTED", fcf_b=-99.0, fcf_note="PLANTED",
+                 fcf_label="PLANTED", cash_b=99.0, dividend_note="PLANTED", cash_return_text="PLANTED",
+                 groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED", symbol="PLANTED",
+                 pe_window_start="1990-01-02", kind="DURABLE" if v.get("kind") == "CYCLICAL" else "CYCLICAL",
+                 margin_signal_name="PLANTED", fy_label="PLANTED")
+        f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "quote": "PLANTED",
+                                                     "note": "PLANTED"})
+        f.setdefault("no_guide", []).append({"published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED",
+                                             "reading": "PLANTED"})
     if TICKER == "MU":     # a later vintage excluding a year and readmitting none, with planted texts and figures
         v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
         v.update(normalization="PLANTED", business_line="PLANTED", prev_fy_op_margin=-99.0, prev_fy_op_margin_note="PLANTED",
