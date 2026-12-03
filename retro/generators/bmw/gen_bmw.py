@@ -466,6 +466,333 @@ def outlook2(path, L, spec):
     return m, mm, words
 
 
+
+# ── 2022-2026 (appended by the BMW 2022-2026 session; the functions above and every 2015-2021 fact are unchanged) ────────────
+# From the Quarterly Statement to 31 March 2022 the quarter and period tables change layout three times (separate quarter and
+# six- or nine-month tables to 2023; from 2024 one table with the quarter and the period side by side; from 2026 'Earnings per
+# ordinary share'), and the annual reports' 'BMW Group in Figures' split its five-year rows over one or two tables. The readers
+# below take every figure by its label and its column: a figure belongs to the header column its right edge aligns with (the
+# tables are right-aligned), so a footnote marker or a neighbouring column's text never enters a figure. Each quarter's
+# published Automotive EBIT margin, each annual report's five-year margins and each period's sum of its quarters are asserted.
+
+QH = re.compile(r"(1st|2nd|3rd|4th) quarter (20\d\d)")
+YH = re.compile(r"(?:1 January to )?(\d{1,2} (?:March|June|September) (20\d\d))")
+NUMP = re.compile(r"(?<![\w.,/])(?:[–-]\s?)?\d{1,3}(?:,\d{3})*(?:\.\d+)?(?![\w,/])")
+
+def headers(L, lo=0, hi=None):
+    """table header lines: (line, [(kind, year, end_col)]): a line with 'Nth quarter YYYY' headings, or with two or more
+    closing dates under '1 January to'; the year-to-date columns' end is the closing date's"""
+    out = []
+    hi = len(L) if hi is None else hi
+    for i in range(max(lo, 1), hi):
+        qs = [("q", int(m.group(2)), m.end()) for m in QH.finditer(L[i])]
+        jan = "January to" in L[i - 1] or "January to" in L[i]
+        ys = [("ytd", int(m.group(2)), m.end()) for m in YH.finditer(L[i])] if jan else []
+        if not qs and len(ys) < 2:
+            continue
+        cols = qs + ys + [("chg", None, m.end()) for m in re.finditer(r"Change in %", L[i])]
+        out.append((i, sorted(set(cols), key=lambda c: c[2])))
+    return out
+
+
+def values(L, i, cols, tol=9):
+    """numbers on line i mapped to the nearest column end (right-aligned), within TOL characters"""
+    out = {}
+    for m in NUMP.finditer(L[i]):
+        e = m.end()
+        best = min(cols, key=lambda c: abs(c[2] - e))
+        if abs(best[2] - e) <= tol:
+            v = float(m.group(0).replace("–", "-").replace(" ", "").replace(",", ""))
+            out.setdefault((best[0], best[1]), v)
+    return out
+
+
+def tables(L):
+    hs = headers(L)
+    return [(h, cols, hs[k + 1][0] if k + 1 < len(hs) else len(L)) for k, (h, cols) in enumerate(hs)]
+
+
+def lab(label):
+    return re.compile(r"(?:^\s*|\s{2,})" + label + r"(?=[\s¹²³⁴⁵\d,]|$)")
+
+
+CONT = re.compile(r"^(?:\s|and taxes|result|\(EBIT\)|\(EBT\)|€ million|units|€|%|\*|[¹²³⁴⁵]|\d{1,2}(?:,\s?\d{1,2})*(?=\s{2}))*")
+
+
+def rowv(L, label, lo, hi, cols, need):
+    """(line, value line, {col: value}) of the first line in LO..HI labelled LABEL whose values include every column in NEED:
+    on the label's own line, or, where the label line holds nothing after the label, on one of the two lines below (a wrapped
+    label) whose text before its figures is only units, '(EBIT)', '(EBT)', 'result' or a footnote marker"""
+    pat = lab(label)
+    for i in range(lo, hi):
+        m = pat.search(L[i])
+        if not m:
+            continue
+        v = values(L, i, cols)
+        first = NUMP.search(L[i], m.end())
+        if v and first and re.sub(r"\s+", "", CONT.sub("", L[i][m.end():first.start()])):
+            continue                                   # another column's text after the label (a footnote beside a row)
+        if all(c in v for c in need):
+            return i, i, v
+        if v or not re.fullmatch(r"[\s\d,¹²³⁴⁵]*", L[i][m.end():]):
+            continue
+        for k in (i + 1, i + 2):
+            first = NUMP.search(L[k])
+            if not first:
+                continue
+            left = L[k][:first.start()]
+            text = left[m.start():] if len(left) > m.start() else ""
+            if re.sub(r"\s+", "", CONT.sub("", text)):
+                break
+            v = values(L, k, cols)
+            if all(c in v for c in need):
+                return i, k, v
+            break
+    return None
+
+
+def fig3(path, L, period, fy):
+    """the quarter ('q') or period ('ytd') figures of fiscal year FY and the year before, from the first table holding each"""
+    need = [(period, fy), (period, fy - 1)]
+    f, used = {}, []
+    T = [t for t in tables(L) if all(any(c[:2] == n for c in t[1]) for n in need)]
+    def get(key, label, after=None, sub=None):
+        for h, cols, nxt in T:
+            lo = h + 1
+            if after:
+                a = rowv(L, after, lo, nxt, cols, need)
+                if not a:
+                    continue
+                lo = a[1] + 1
+            r = rowv(L, label, lo, nxt, cols, need)
+            if r:
+                f[key] = [r[2][need[0]], r[2][need[1]]]
+                used.append(r[1])
+                return r
+        raise KeyError((path, period, fy, key))
+    get("rev", r"Group revenues")
+    get("rev_auto", r"Automotive", after=r"Group revenues")
+    get("ebit_auto", r"Automotive", after=r"Group profit(?: ?/ ?loss)? before financial(?: result)?")
+    get("pbt", r"Group profit(?: ?/ ?loss)? before tax")
+    get("pbt_auto", r"Automotive", after=r"Group profit(?: ?/ ?loss)? before tax")
+    get("pbt_financial", r"Financial Services", after=r"Group profit(?: ?/ ?loss)? before tax")
+    get("net_profit", r"Group net profit(?: ?/ ?loss)?")
+    get("eps", r"Earnings per (?:share of common stock|ordinary share)")
+    # deliveries: the Automotive segment's deliveries (the row itself, or its 'Total' line)
+    for h, cols, nxt in T:
+        a = next((i for i in range(h + 1, nxt) if re.search(r"AUTOMOTIVE SEGMENT", L[i])), None)
+        if a is None:
+            continue
+        d = next((i for i in range(a + 1, min(a + 6, nxt)) if lab(r"Deliveries").search(L[i])), None)
+        if d is None:
+            continue
+        r = rowv(L, r"Deliveries", d, d + 1, cols, need) or rowv(L, r"Total", d + 1, min(d + 8, nxt), cols, need)
+        if r:
+            f["deliveries"] = [r[2][need[0]], r[2][need[1]]]
+            used.append(r[1])
+            m = rowv(L, r"EBIT margin", a + 1, min(a + 12, nxt), cols, need)
+            if m:
+                f["ebit_margin_pub"] = [m[2][need[0]], m[2][need[1]]]
+                used.append(m[1])
+            break
+    if "ebit_margin_pub" not in f:
+        for h, cols, nxt in T:
+            a = next((i for i in range(h + 1, nxt) if re.search(r"AUTOMOTIVE SEGMENT", L[i])), None)
+            m = a is not None and rowv(L, r"EBIT margin", a + 1, min(a + 12, nxt), cols, need)
+            if m:
+                f["ebit_margin_pub"] = [m[2][need[0]], m[2][need[1]]]
+                used.append(m[1])
+                break
+    assert "deliveries" in f and "ebit_margin_pub" in f, (path, period, fy, f)
+    for k in (0, 1):
+        assert round(f["ebit_auto"][k] / f["rev_auto"][k] * 100 + 1e-9, 1) == f["ebit_margin_pub"][k], (path, period, f)
+    return f, used
+
+
+YRS = re.compile(r"(?<![0-9])(20[0-9]{2})(?![0-9])")
+
+
+def year_header(L, i, k=4):
+    """the nearest line above I that is a year header (K or more years, no other words but 'in € million' / 'Change in %')"""
+    for j in range(i - 1, max(i - 60, 0), -1):
+        m = YRS.search(L[j])
+        if not m:
+            continue
+        ys = [int(y) for y in YRS.findall(L[j])]
+        rest = re.sub(r"in € million|Change in %|Change|in %|20\d\d|[\s¹²³⁴⁵\d]", "", L[j][m.start():])
+        if len(ys) >= k and not rest:
+            return j, ys
+    raise KeyError(("year header", i))
+
+
+def trow(path, L, label, start, stop=None, pairs=False):
+    """(line, {year: value}) of the first row labelled LABEL from START (the 'BMW Group in Figures' tables)"""
+    i, _ = row2(L, label, start, n=0, stop=stop)
+    h, ys = year_header(L, i)
+    n = len(ys) * (2 if pairs else 1)
+    _, v = row2(L, label, i, n=n, stop=i + 1 if stop is None else stop)
+    if pairs:
+        v = v[0:n:2]
+    check(path, raw_line(L, i))
+    return i, dict(zip(ys, v[:len(ys)]))
+
+
+def annual3(path, L):
+    """an annual report's 'BMW Group in Figures' (the 2021-2025 layouts: 'Further' or 'Other financial performance figures',
+    one table or two) and its BMW AG stock table"""
+    a = {}
+    s = next(i for i, l in enumerate(L) if re.search(r"^\s*BMW GROUP IN FIGURES\s*$", l))
+    g_, a["rev"] = trow(path, L, r"Group revenues", s)
+    k = g_
+    for sname in SEGS:
+        k, a["rev_" + sname] = trow(path, L, sname, k + 1)
+    e, _ = row2(L, GROUP_EBIT.replace(" / ", " ?/ ?"), k, n=0)
+    k, a["ebit_auto"] = trow(path, L, "Automotive", e + 1)
+    p, a["pbt"] = trow(path, L, r"Group profit ?/ ?loss before tax", k)
+    k = p
+    for sname in SEGS[:3]:
+        k, a["pbt_" + sname.split()[0].lower()] = trow(path, L, sname, k + 1)
+    t, tx = trow(path, L, r"Group income taxes", k)
+    a["taxes"] = {y: -x for y, x in tx.items()}
+    n, a["net_profit"] = trow(path, L, r"Group net profit ?/ ?loss", t)
+    try:
+        q, a["eps"] = trow(path, L, r"Earnings in € per share of common stock ?/ ?preferred stock", s, pairs=True)
+    except KeyError:                                   # 2025: a row of its own for the ordinary share
+        q, a["eps"] = trow(path, L, r"Earnings in € per ordinary share", s)
+    i, a["fcf"] = trow(path, L, r"Free cash flow(?: Automotive segment)?", s)
+    # the Automotive EBIT margin of the key performance indicators (one decimal) against EBIT / revenues
+    au = next(i for i in range(s, len(L)) if re.search(r"^\s*AUTOMOTIVE SEGMENT\s*$", L[i]))
+    m, pub = trow(path, L, r"EBIT margin in %", au)
+    for y in a["rev"]:
+        if y in pub:
+            assert round(a["ebit_auto"][y] / a["rev_Automotive"][y] * 100 + 1e-9, 1) == pub[y], (path, y, pub)
+    # the BMW AG stock table: issued shares and shares bought back (in 1,000), the dividend per common (ordinary) share
+    st = next(i for i in range(len(L)) if re.search(r"(?:^\s*|\s{2,})(?:COMMON STOCK|ORDINARY SHARE)\s*$", L[i])
+              and any(re.search(r"Number of (?:issued )?shares in 1,000", L[j]) for j in range(i + 1, i + 3)))
+    h, ys = year_header(L, st, k=3)
+    def srow(label, frm):
+        i, v = row2(L, label, frm, n=0)
+        tail = L[i][re.search(label, L[i]).end():]
+        if not re.search(r"\d|[–-]", tail):          # 'in' / '1,000' wrapped (2022), a line of the next column between
+            k = next(k for k in (i + 1, i + 2) if re.search(r"(?:^|\s{2,})1,000\s", L[k]))
+            check(path, raw_line(L, i))
+            i, tail = k, re.split(r"(?:^|\s{2,})1,000(?=\s)", L[k], maxsplit=1)[1]
+        toks = re.findall(r"\d[\d,]*(?:\.\d+)?|(?<=\s)[–-](?=\s|$)", tail)
+        toks = [x for x in toks if not re.fullmatch(r"\d", x)]          # footnote markers ('8.50 3')
+        vals = [float(x.replace(",", "")) if x not in ("–", "-") else 0.0 for x in toks]
+        check(path, raw_line(L, i))
+        return i, dict(zip(ys, vals))
+
+    shares = {}
+    i, c_iss = srow(r"Number of (?:issued )?shares in 1,000", st)
+    c_bb = {}
+    b = next((j for j in range(i + 1, i + 4) if re.search(r"Shares bought back", L[j])), None)
+    if b is not None:
+        i, c_bb = srow(r"Shares bought back as of reporting date in(?: 1,000)?", b)
+    pr = next(j for j in range(i, i + 30) if re.search(r"(?:^\s*|\s{2,})(?:PREFERRED STOCK|PREFERRED SHARE)\s*$", L[j]))
+    i, p_iss = srow(r"Number of (?:issued )?shares in 1,000", pr)
+    p_bb = {}
+    b = next((j for j in range(i + 1, i + 4) if re.search(r"Shares bought back", L[j])), None)
+    if b is not None:
+        i, p_bb = srow(r"Shares bought back as of reporting date in(?: 1,000)?", b)
+    a["shares_issued_k"] = {y: c_iss[y] + p_iss[y] for y in c_iss if y in p_iss}
+    a["shares_bought_back_k"] = {y: c_bb.get(y, 0.0) + p_bb.get(y, 0.0) for y in a["shares_issued_k"]}
+    a["shares_k"] = {y: a["shares_issued_k"][y] - a["shares_bought_back_k"][y] for y in a["shares_issued_k"]}
+    d = next(j for j in range(i, i + 40) if re.search(r"^\s*(?:\S.*\s{2,})?Dividend\s*$", L[j]))
+    i, dv = srow(r"(?:Common stock|Ordinary share)", d)
+    last = max(a["rev"])
+    col = re.search(r"(?:COMMON STOCK|ORDINARY SHARE)", L[st]).start()     # the proposal paragraph: the column left of the table
+    frags = [L[k][:col].strip() for k in range(max(st - 25, 0), st + 25) if L[k][:col].strip()]
+    txt = ""
+    for f in frags:
+        txt = (txt[:-1] + f) if txt.endswith("-") else (txt + " " + f).strip()
+    m = re.search(r"pay a dividend of € ?(\d+\.\d\d) (?:per share of common stock|for each share of common stock entitled to "
+                  r"receive a dividend|for each ordinary share entitled to receive a dividend)", txt)
+    assert m, (path, "the dividend proposal sentence")
+    prop = float(m.group(1))
+    assert abs(dv[last] - prop) < 1e-9 or f"{dv[last]:.3f}".startswith(m.group(1)), (path, dv[last], prop)  # '6.002': 6.00 and footnote 2
+    dv[last] = prop
+    a["dividend"] = dv
+    a["dividend_quote"] = m.group(0)
+    pos, used = 0, []                                  # the column fragments the proposal sentence spans, each checked
+    for f in frags:
+        k = txt.find(f.rstrip("-"), pos)
+        if k < 0:
+            continue
+        if k < m.end() and k + len(f) > m.start():
+            used.append(f)
+        pos = max(pos, k)
+    for f in used:
+        check(path, f)
+    return a
+
+
+def ten_year3(path, L):
+    """the ten-year comparison (one ten-column table): automobile deliveries, revenues and profit before tax"""
+    s, h = next((i, j) for i, l in enumerate(L) if re.sub(r"[\s­]", "", l) == "BMWGROUPTEN-YEARCOMPARISON"
+                for j in range(i + 1, i + 8) if len(YRS.findall(L[j])) >= 10)
+    ys = [int(y) for y in YRS.findall(L[h])][:10]
+    out = {}
+    for key, lab, frm in (("deliveries", r"(?:Automobiles|Automotive)", find_after(L, h, r"^\s*DELIVERIES\s*$")),
+                          ("rev", r"Revenues", h), ("pbt", r"(?:Profit|Earnings) before tax", h)):
+        i, v = row2(L, lab, frm, n=10)
+        assert len(v) >= 10, (path, key, v)
+        out[key] = dict(zip(ys, v[:10]))
+        check(path, raw_line(L, i))
+    return out
+
+
+def find_after(L, i, pat):
+    return next(j for j in range(i, len(L)) if re.search(pat, L[j]))
+
+
+def segments(line):
+    """(start column, text) of each run of text separated by three or more spaces"""
+    return [(m.start(), m.group(0)) for m in re.finditer(r"\S(?:.*?\S)?(?=\s{3,}|\s*$)", line)]
+
+
+def phrase(path, L, rx, start=0, n=2):
+    """the column text holding RX: a run of segments in one column on up to N successive lines (a wrapped phrase or sentence;
+    a line ending in a hyphen or a soft hyphen joined without a space); every segment the match spans is added to the checklist
+    (verbatim.py checks each word for word)"""
+    rx = re.compile(rx)
+    for i in range(start, len(L)):
+        for c, s0 in segments(L[i]):
+            parts, spans, text, last = [s0], [], "", i
+            def add(seg):
+                nonlocal text
+                clean = seg.replace("\u00ad", "")
+                if not text:
+                    a0 = 0
+                    text = clean
+                elif parts_end[0]:
+                    text = text[:-1] + clean if text.endswith("-") else text + clean
+                    a0 = len(text) - len(clean)
+                else:
+                    text = text + " " + clean
+                    a0 = len(text) - len(clean)
+                spans.append((a0, len(text)))
+                parts_end[0] = seg.endswith(("-", "\u00ad"))
+            parts_end = [False]
+            add(s0)
+            for _ in range(n):
+                m = rx.search(text)
+                if m:
+                    for p, (x, y) in zip(parts, spans):
+                        if x < m.end() and y > m.start():
+                            check(path, re.sub(r"\s+", " ", p).strip())
+                    return i, m, text
+                k = next((k for k in range(last + 1, min(last + 4, len(L)))
+                          if any(abs(c2 - c) <= 4 for c2, _ in segments(L[k]))), None)
+                if k is None:
+                    break
+                s2 = next(t for c2, t in segments(L[k]) if abs(c2 - c) <= 4)
+                parts.append(s2)
+                add(s2)
+                last = k
+    raise KeyError((path, rx.pattern))
+
+
 # ── the fact sheet ───────────────────────────────────────────────────────────────────────────────────────────────────────
 def next_trading_day(d, days):
     return min(x for x in days if x > d)
@@ -972,6 +1299,291 @@ def main():
         restated_q4[qb] = {k: (q[qa]["q"][k][0], q[qb]["q"][k][1]) for k in ("rev", "pbt", "deliveries", "eps")
                            if q[qa]["q"][k][0] != q[qb]["q"][k][1]}
 
+    # ── 2022-2026 (appended by the BMW 2022-2026 session; every source, print and vintage above is unchanged) ─────────────────
+    D3 = f"{IR}/downloads/en"
+    docs22 = {
+        "BM26": ("BMW-Group-Report-2021-en.txt", "BMW Group Report 2021", f"{D3}/2022/bericht/BMW-Group-Report-2021-en.pdf"),
+        "BM27": ("BMW-Group-Q1-2022-en.txt", "BMW Group Quarterly Statement to 31 March 2022", f"{D3}/2022/q1/BMW-Group-Q1-2022-en.pdf"),
+        "BM28": ("BMW_Q2-2022_EN.txt", "BMW Group Half-Year Report to 30 June 2022", f"{D3}/2022/q2/BMW_Q2-2022_EN.pdf"),
+        "BM29": ("BMW_Q3-2022_EN.txt", "BMW Group Quarterly Statement to 30 September 2022", f"{D3}/2022/q3/BMW_Q3-2022_EN.pdf"),
+        "BM30": ("BMW-Group-Report-2022-en.txt", "BMW Group Report 2022", f"{D3}/2023/bericht/BMW-Group-Report-2022-en.pdf"),
+        "BM31": ("BMW_Q1-2023_EN.txt", "BMW Group Quarterly Statement to 31 March 2023", f"{D3}/2023/q1/BMW_Q1-2023_EN.pdf"),
+        "BM32": ("BMW_Q2-2023_EN.txt", "BMW Group Half-Year Report to 30 June 2023", f"{D3}/2023/q2/BMW_Q2-2023_EN.pdf"),
+        "BM33": ("BMW_Q3-2023_EN.txt", "BMW Group Quarterly Statement to 30 September 2023", f"{D3}/2023/q3/BMW_Q3-2023_EN.pdf"),
+        "BM34": ("BMW-Group-Report-2023-en.txt", "BMW Group Report 2023", f"{D3}/2024/bericht/BMW-Group-Report-2023-en.pdf"),
+        "BM35": ("BMW_Q1-2024_EN.txt", "BMW Group Quarterly Statement to 31 March 2024", f"{D3}/2024/q1/BMW_Q1-2024_EN.pdf"),
+        "BM36": ("BMW_Q2-2024_EN.txt", "BMW Group Half-Year Report to 30 June 2024", f"{D3}/2024/q2/BMW_Q2-2024_EN.pdf"),
+        "BM37": ("BMW_Q3-2024_EN.txt", "BMW Group Quarterly Statement to 30 September 2024", f"{D3}/2024/q3/BMW_Q3-2024_EN.pdf"),
+        "BM38": ("BMW-Group-Report-2024-en.txt", "BMW Group Report 2024", f"{D3}/2025/bericht/BMW-Group-Report-2024-en.pdf"),
+        "BM39": ("BMW_Q1-2025_EN.txt", "BMW Group Quarterly Statement to 31 March 2025", f"{D3}/2025/q1/BMW_Q1-2025_EN.pdf"),
+        "BM40": ("BMW_Q2-2025_EN.txt", "BMW Group Half-Year Report to 30 June 2025", f"{D3}/2025/q2/BMW_Q2-2025_EN.pdf"),
+        "BM41": ("BMW_Q3-2025_EN.txt", "BMW Group Quarterly Statement to 30 September 2025", f"{D3}/2025/q3/BMW_Q3-2025_EN.pdf"),
+        "BM42": ("BMW-Group-Report-2025-en.txt", "BMW Group Report 2025", f"{D3}/2026/bericht/BMW-Group-Report-2025-en.pdf"),
+        "BM43": ("BMW_Q1-2026-EN.txt", "BMW Group Quarterly Statement to 31 March 2026", f"{D3}/2026/q1/BMW_Q1-2026-EN.pdf"),
+        "BM44": ("BMW_Q2-2026-EN.txt", "BMW Group Half-Year Report to 30 June 2026", f"{D3}/2026/q2/BMW_Q2-2026-EN.pdf"),
+        "BM45": ("BMW_Q3-2026-EN.txt", "BMW Group Quarterly Statement to 30 September 2026", f"{D3}/2026/q3/BMW_Q3-2026-EN.pdf"),
+    }
+    docs.update(docs22)
+    T.update({k: load(D, v[0]) for k, v in docs22.items()})
+    # publication dates: the latest annual report's financial calendar (each label as that calendar prints it); the BMW Group
+    # Report 2021 by the BMW Group Report 2020's calendar (as the 2018-2021 session's 'next print' read it). No calendar published
+    # before the BMW Group Report 2025 lists it (the Report 2024's covers 2025 only), so its own calendar's Annual Conference dates it
+    def calendar3(L, label):
+        h = max(i for i, l in enumerate(L) if re.sub(r"\s", "", l).upper() == "FINANCIALCALENDAR")
+        return calendar2(L[h:], label)
+    cal22 = {"BM26": ("BM22", "BMW Group Report 2021"),
+             "BM27": ("BM26", "Quarterly Statement to 31 March 2022"), "BM28": ("BM26", "Half-Year Report to 30 June 2022"),
+             "BM29": ("BM26", "Quarterly Statement to 30 September 2022"), "BM30": ("BM26", "BMW Group Report 2022"),
+             "BM31": ("BM30", "Quarterly Statement to 31 March 2023"), "BM32": ("BM30", "Half-Year Report to 30 June 2023"),
+             "BM33": ("BM30", "Quarterly Statement to 30 September 2023"), "BM34": ("BM30", "BMW Group Report 2023"),
+             "BM35": ("BM34", "Quarterly Statement to 31 March 2024"), "BM36": ("BM34", "Half-Year Report to 30 June 2024"),
+             "BM37": ("BM34", "Quarterly Statement to 30 September 2024"), "BM38": ("BM34", "BMW Group Report 2024"),
+             "BM39": ("BM38", "Quarterly Statement to 31 March 2025"), "BM40": ("BM38", "Half-Year Report to 30 June 2025"),
+             "BM41": ("BM38", "Quarterly Statement to 30 September 2025"), "BM42": ("BM42", "BMW Group Annual Conference"),
+             "BM43": ("BM42", "Quarterly Statement to 31 March 2026"), "BM44": ("BM42", "Half-Year Report to 30 June 2026"),
+             "BM45": ("BM42", "Quarterly Statement to 30 September 2026")}
+    prev_d = released["BM25"]
+    for sid, (cid, label) in cal22.items():
+        path, L = T[cid]
+        d, quote, parts = (calendar2 if sid == "BM26" else calendar3)(L, label)
+        check(path, *parts)
+        assert d > prev_d, (sid, d, prev_d)
+        prev_d = released[sid] = d
+        pub = next_trading_day(d, days)
+        own = (" (no financial calendar published before it lists the report: the BMW Group Report 2024's covers 2025 only; the "
+               "report's own calendar opens with its Annual Conference)") if sid == "BM42" else ""
+        sources[sid] = {"published": pub, "released": d,
+                        "release_time": (f"released {d} ('{quote}', the financial calendar of the {docs[cid][1].replace('BMW Group ', '')})"
+                                         f"{own}; no BMW document states the time of day, so it counts from the next Xetra trading day, {pub}"),
+                        "title": docs[sid][1], "url": docs[sid][2], "listed_on": CR_PAGE}
+    assert released["BM26"] == "2022-03-16" and nxt["AR21"].startswith("BMW Group Report 2021 (scheduled for 16 March 2022")
+    # the Report 2024's own calendar gives its Annual Conference an earlier day than the Report 2023's calendar gave the report:
+    # the earlier-public calendar's (later) date stands, the conservative reading
+    d38, q38, parts38 = calendar3(T["BM38"][1], "BMW Group Annual Conference")
+    check(T["BM38"][0], *parts38)
+    assert d38 == "2025-03-14" and released["BM38"] == "2025-03-20", (d38, released["BM38"])
+    sources["BM38"]["release_time"] = sources["BM38"]["release_time"].replace(
+        "; no BMW document", f"; the report's own calendar gives its Annual Conference as '{q38}', six days earlier: the date the calendar "
+                             "published before it gives is used, the later and conservative one; no BMW document")
+
+    # ── the quarters (from 2024 the quarter and the period stand side by side in one table) ──
+    QSID22 = {"Q1 2022": "BM27", "Q2 2022": "BM28", "Q3 2022": "BM29", "Q1 2023": "BM31", "Q2 2023": "BM32", "Q3 2023": "BM33",
+              "Q1 2024": "BM35", "Q2 2024": "BM36", "Q3 2024": "BM37", "Q1 2025": "BM39", "Q2 2025": "BM40", "Q3 2025": "BM41",
+              "Q1 2026": "BM43", "Q2 2026": "BM44", "Q3 2026": "BM45"}
+    for qlab, sid in QSID22.items():
+        path, L = T[sid]
+        fy = int(qlab[-4:])
+        f, used = fig3(path, L, "q", fy)
+        for line in used:
+            check(path, raw_line(L, line))
+        q[qlab] = {"q": f}
+        if not qlab.startswith("Q1"):
+            f9, used = fig3(path, L, "ytd", fy)
+            for line in used:
+                check(path, raw_line(L, line))
+            q[qlab]["ytd"] = f9
+            prior = [x for x in QSID22 if x[-4:] == qlab[-4:] and x < qlab]
+            for key in ("rev", "pbt", "net_profit", "deliveries", "rev_auto", "ebit_auto"):   # the period is the sum of its quarters
+                for k in (0, 1):
+                    tot = q[qlab]["q"][key][k] + sum(q[x]["q"][key][k] for x in prior) if k == 0 or prior else None
+                    if k == 0 or prior:
+                        assert abs(tot - f9[key][k]) <= 1, (qlab, key, k, tot, f9[key][k])
+        if qlab != "Q1 2022":                   # each year-ago column against the year-ago report's own (equal unless restated)
+            ya = f"Q{qlab[1]} {fy - 1}"
+            if ya in q:
+                for key in ("rev", "pbt", "deliveries"):
+                    assert q[ya]["q"][key][0] == f[key][1], (qlab, key, q[ya]["q"][key][0], f[key][1])
+    # ── the annual reports ──
+    A21, A22, A23, A24, A25 = (annual3(*T[s]) for s in ("BM26", "BM30", "BM34", "BM38", "BM42"))
+    X21, X22, X23, X24, X25 = (ten_year3(*T[s]) for s in ("BM26", "BM30", "BM34", "BM38", "BM42"))
+    for A, X in ((A21, X21), (A22, X22), (A23, X23), (A24, X24), (A25, X25)):
+        for yy in A["rev"]:
+            assert A["rev"][yy] == X["rev"][yy] and A["pbt"][yy] == X["pbt"][yy], (yy, "five-year vs ten-year")
+    for fy, A, X in ((2021, A21, X21), (2022, A22, X22), (2023, A23, X23), (2024, A24, X24), (2025, A25, X25)):
+        q[f"Q4 {fy}"] = {"q": q4(A, X, q[f"Q3 {fy}"]["ytd"], fy), "derived": True}
+    # ── the outlook: the Automotive EBIT margin, in each report's own words (from the Report 2023 in prose only) ──
+    SPEC22 = {"BM26": (r"EBIT margin of between 7 and 9 % is now", (7.0, 9.0)),
+              "BM27": (r"EBIT margin of between 7 and 9 % is now", (7.0, 9.0)),
+              "BM28": (r"within a range between 7 and 9 %", (7.0, 9.0)),
+              "BM29": (r"within a range between 7 and 9 %", (7.0, 9.0)),
+              "BM30": (r"EBIT margin of between 8 and 10 % is forecast", (8.0, 10.0)),
+              "BM31": (r"EBIT margin of between 8 and 10 % is forecast", (8.0, 10.0)),
+              "BM32": (r"EBIT margin of between 9\.0 and 10\.5 % is now forecast", (9.0, 10.5)),
+              "BM33": (r"within a range between 9\.0 and 10\.5 %", (9.0, 10.5)),
+              "BM34": (r"EBIT margin of between 8 and 10% is forecast", (8.0, 10.0)),
+              "BM35": (r"EBIT margin of between 8 and 10% is forecast", (8.0, 10.0)),
+              "BM36": (r"EBIT margin ranging between 8 and 10% is forecast", (8.0, 10.0)),
+              "BM37": (r"EBIT margin ranging between 6 and 7% is forecast", (6.0, 7.0)),
+              "BM38": (r"EBIT margin is expected to be in the range of 5% to 7%", (5.0, 7.0)),
+              "BM39": (r"EBIT margin is expected to be in the range of 5% to 7%", (5.0, 7.0)),
+              "BM40": (r"EBIT margin is expected to be in the range of 5% to 7%", (5.0, 7.0)),
+              "BM41": (r"EBIT margin is now expected to be between 5% and 6%", (5.0, 6.0)),
+              "BM42": (r"EBIT margin for the Automotive segment is expected to be in the range of 4% to 6%", (4.0, 6.0)),
+              "BM43": (r"EBIT margin for the Automotive segment is expected to be in the range of 4% to 6%", (4.0, 6.0)),
+              "BM44": (r"EBIT margin for the Automotive segment is expected to be in the range of 1% to 3%", (1.0, 3.0)),
+              "BM45": (r"EBIT margin in the Automotive segment is now expected to be in a range of –0\.5% to 0\.5%", (-0.5, 0.5))}
+    for sid, (rx, rng) in SPEC22.items():
+        path, L = T[sid]
+        _, m, _ = phrase(path, L, rx.replace(" ", r"\s?"))
+        O[sid] = {"margin_range": list(rng), "margin_quote": m.group(0), "words": {}}
+    nxt.update({sid: f"{cal22[sid][1]} (scheduled for {dt.date.fromisoformat(released[sid]).day} "
+                     f"{dt.date.fromisoformat(released[sid]):%B %Y} in the financial calendar)" for sid in docs22 if sid != "BM42"})
+    nxt["BM42"] = (f"BMW Group Report 2025 (its Annual Conference scheduled for {dt.date.fromisoformat(released['BM42']).day} "
+                   f"{dt.date.fromisoformat(released['BM42']):%B %Y} in its own financial calendar; no earlier calendar lists it)")
+    nxt["AR26"] = "BMW Group Report 2026 (not in the BMW Group Report 2025's financial calendar, which lists 2026's events to the Quarterly Statement to 30 September 2026)"
+    order22 = [("Q4 2021", "BM26", "BM25")] + [(x, QSID22[x], None) for x in ("Q1 2022", "Q2 2022", "Q3 2022")] + \
+              [("Q4 2022", "BM30", "BM29")] + [(x, QSID22[x], None) for x in ("Q1 2023", "Q2 2023", "Q3 2023")] + \
+              [("Q4 2023", "BM34", "BM33")] + [(x, QSID22[x], None) for x in ("Q1 2024", "Q2 2024", "Q3 2024")] + \
+              [("Q4 2024", "BM38", "BM37")] + [(x, QSID22[x], None) for x in ("Q1 2025", "Q2 2025", "Q3 2025")] + \
+              [("Q4 2025", "BM42", "BM41")] + [(x, QSID22[x], None) for x in ("Q1 2026", "Q2 2026", "Q3 2026")]
+    for k, (qlab, sid, extra) in enumerate(order22):
+        nx = nxt[order22[k + 1][1]] if k + 1 < len(order22) else nxt["AR26"]
+        p = print_rec(qlab, sid, extra, sid, nx)
+        p["outlook"].pop("words")
+        prints.append(p)
+
+    # ── the history vintages of 2022-2026 (the BMW Group Reports 2021-2025) ──
+    # FY2022: the remeasurement gain on BMW's 50% interest in BMW Brilliance held before its full consolidation, tax-neutral, in
+    # the financial result; no report prints an EPS without it. The mirror of the AAPL FY2002 test (a one-off benefit above half of
+    # the year's profit without it) excludes the year as distorted, as the latest year and then a gap (the NEM FY2019 reading)
+    p22, L22 = T["BM30"]
+    _, mg, _ = phrase(p22, L22, r"remeasurement gain of\s?€ 7,649 million was recognised", n=3)
+    _, mt, _ = phrase(p22, L22, r"The tax-neutral gain recognised in conjunction with the remeas\s?urement", n=3)
+    _, mc, _ = phrase(p22, L22, r"first-time consolidation of BMW Brilliance as of 11 February", n=3)
+    gain, np22 = 7649.0, A22["net_profit"][2022]
+    assert gain > (np22 - gain) / 2, (gain, np22)
+    why22 = (f"distorted: the €{gain:,.0f} million gain on the remeasurement of BMW's 50% interest in BMW Brilliance held before its "
+             "full consolidation ('remeasurement gain of € 7,649 million was recognised', 'The tax-neutral gain recognised in "
+             f"conjunction with the remeasurement'; the {mc.group(0)} 2022) against €{np22 - gain:,.0f} million of the year's "
+             f"€{np22:,.0f} million net profit without it: the mirror of the AAPL FY2002 test is met and no BMW report prints an EPS "
+             "without it, so the year is excluded (the NEM FY2019 and CHTR FY2016 reading), as the latest year and then a gap, its "
+             "days out of the P/E window")
+
+    def vintage3(sid, A, X, prev):
+        p, L = T[sid]
+        ys = sorted(A["eps"])
+        last = ys[-1]
+        eps = {str(y): A["eps"][y] for y in ys}
+        shares = {str(y): round(A["shares_k"][y] / 1000, 3) for y in ys}
+        carried = []
+        for y, v in list(prev["eps_normalized"].items()) + [(y, e["eps"]) for y, e in prev["eps_excluded"].items()]:
+            if y not in eps and int(y) > last - 10:
+                eps[y], shares[y] = v, prev["diluted_shares_m"][y]
+                carried.append(y)
+        excluded = {}
+        if "2022" in eps:
+            excluded["2022"] = {"eps": eps.pop("2022"), "why": why22}
+        eps, shares = dict(sorted(eps.items())), dict(sorted(shares.items()))
+        rev = {str(y): round(X["rev"][y] / 1000, 3) for y in sorted(X["rev"]) if y > last - 10}
+        old = {**prev["eps_normalized"], **{y: e["eps"] for y, e in prev["eps_excluded"].items()}}
+        restated = [y for y in ys if str(y) in old and old[str(y)] != A["eps"][y]]
+        assert not restated, (sid, restated)
+        grp = [[s, round(A["rev_" + s][last] / 1000, 3), pct(A["rev_" + s][last - 1], A["rev_" + s][last])] for s in SEGS]
+        bb = A["shares_bought_back_k"]
+        v = {"published": sources[sid]["published"], "source": sid, "kind": "annual report", "fy_label": f"FY{last % 100:02d}",
+             "eps_normalized": eps, "eps_excluded": excluded,
+             "eps_basis": ("earnings per share of common stock (from the BMW Group Report 2025, 'ordinary share') as the report's 'BMW "
+                           "Group in Figures' prints it (basic, which the notes state equals diluted)"),
+             "revenue_eur_b": rev, "diluted_shares_m": shares,
+             "normalization": (f"IFRS earnings per share of common stock, {ys[0]}-{last} from the {last} report's five-year table"
+                               + (f"; {', '.join(carried)} carried from the {prev['fy_label']} vintage ({prev['source']}), which the "
+                                  f"{last} report's tables no longer print" if carried else "")
+                               + "; no year's listed one-off items reach half of its profit (the AAPL FY2002 test and its mirror) but "
+                               + ("FY2022's, which is excluded" if excluded else "none is adjusted or excluded")),
+             "revenue_note": f"Group revenues as the {last} report's ten-year comparison prints them ({min(rev)}-{last}), € bn",
+             "shares_note": ("shares of common and preferred stock at year-end, issued less those bought back as of the reporting date "
+                             "(BMW AG stock table, in 1,000), M; from 2022 BMW repurchases its own shares (the share buyback "
+                             f"programmes: {', '.join(f'{y} {bb[y] / 1000:.3f}M' for y in sorted(bb) if bb[y])} held at year-end), "
+                             "so the count falls"),
+             "prev_fy_pretax_margin": round(A["pbt"][last] / A["rev"][last] * 100, 2),
+             "prev_fy_auto_ebit_margin": round(A["ebit_auto"][last] / A["rev_Automotive"][last] * 100, 2),
+             "prev_fy_sales_growth": pct(A["rev"][last - 1], A["rev"][last]),
+             "check_year": last, "check_pretax_margin": round(A["pbt"][last] / A["rev"][last] * 100, 2),
+             "tax_rate": round(A["taxes"][last] / A["pbt"][last], 4),
+             "groups": grp, "groups_basis": f"{last} segment revenues (Automotive, Motorcycles, Financial Services, Other Entities, "
+                                            "Eliminations), € bn",
+             "dividend": {"annual": A["dividend"][last], "year": last,
+                          "note": (f"the dividend per share of common stock for {last} the report proposes ('{A['dividend_quote']}'; the "
+                                   "annual general meeting decides it in May)")},
+             "fcf_label": f"FY{last % 100:02d}", "fcf_b": round(A["fcf"][last] / 1000, 3),
+             "fcf_note": "(the Automotive segment's free cash flow as the report states it)"}
+        txt = open(p, encoding="utf-8").read()
+        assert not re.search(r"(?i)\bcyclical", txt), (sid, "a 'cyclical' word needs reading first")
+        v["cyclical_note"] = (f"no BMW report public by the date calls its business cyclical (the BMW Group Report {last} has no "
+                              "'cyclical'" + ("; 'Cyclic Materials' is a company BMW invests in" if "Cyclic Materials" in txt else "") + ")")
+        return v
+
+    V21 = vintage3("BM26", A21, X21, V20)
+    V22 = vintage3("BM30", A22, X22, V21)
+    V23 = vintage3("BM34", A23, X23, V22)
+    V24 = vintage3("BM38", A24, X24, V23)
+    V25 = vintage3("BM42", A25, X25, V24)
+    vintages22 = [V21, V22, V23, V24, V25]
+    BQ = {"BM26": r"The BMW Group aims to be the most successful and sustainable premium provider of individual mobility\.",
+          "BM30": r"The BMW Group aims to be the most successful and sustainable premium provider of individual mobility\.",
+          "BM34": r"The BMW Group aims to be the most successful and sustainable premium provider of individual mobility\.",
+          "BM38": r"The BMW Group occupies leading market positions in both the premium segment and the financial services sector\.",
+          "BM42": r"The BMW Group develops, manufactures and sells premium automobiles and motorcycles\."}
+    for v in vintages22:
+        p, L = T[v["source"]]
+        v["business_quote"] = phrase(p, L, BQ[v["source"]].replace(" ", r"\s?"), n=4)[1].group(0)
+    # EV (live 2020-01-01): each report's risk report keeps the Report 2020's acknowledgement in its own words
+    for v in vintages22:
+        sid = v["source"]
+        p, L = T[sid]
+        _, m, _ = phrase(p, L, r"For instance, the BMW Group could[^.]*?transition from conventionally powered vehicles to "
+                               r"alternative drive[^.]*\.", n=8)
+        events.append({"id": f"{sid}-EV", "published": sources[sid]["published"], "source": sid, "theme": "EV",
+                       "kind": "ev_company_acknowledged", "doc": docs[sid][1], "heading": "Risks and Opportunities",
+                       "risk_quote": m.group(0), "offering": v["business_quote"],
+                       "risk_short": "'" + m.group(0)[m.group(0).index("short-term"):].rstrip(".") + "'"})
+        check(p, "Risks and Opportunities")
+    # CRYPTO, GENAI and GLP1: each annual report's own words
+    for v in vintages22:
+        sid = v["source"]
+        txt = open(T[sid][0], encoding="utf-8").read()
+        assert not re.search(r"(?i)crypto|bitcoin|digital currenc|blockchain", txt), (sid, "crypto words need reading first")
+        assert not re.search(r"(?i)GLP-1|obesity|weight-loss", txt), (sid, "GLP-1 words need reading first")
+        crypto.append({"published": sources[sid]["published"], "source": sid,
+                       "reading": (f"the {docs[sid][1]} names no crypto asset, digital currency or blockchain: the theme's scope names no "
+                                   "carmaker or captive car financier, so it is out of scope (text only)")})
+    genai, glp1 = [], []
+    GQ = {"BM34": r"The development of generative AI is still in its infancy and industrialisation has only just begun\.",
+          "BM38": r"The Company is committed to integrating and industrialising generative AI in its own business processes\.",
+          "BM42": r"One key topic in relation to digitalisation is the systematic use of generative artificial intelligence \(GenAI\)\."}
+    for v in vintages22:
+        sid = v["source"]
+        p, L = T[sid]
+        txt = open(p, encoding="utf-8").read()
+        if sid in GQ:
+            gq = phrase(p, L, GQ[sid].replace(" ", r"\s?"), n=4)[1].group(0)
+            rd = (f"the {docs[sid][1]} names generative AI only as BMW's own tool ('{gq}'): the theme's scope names no carmaker or "
+                  "captive car financier, so it is out of scope (text only)")
+        else:
+            assert not re.search(r"(?i)generative", txt), (sid, "generative AI words need reading first")
+            rd = (f"the {docs[sid][1]} names no generative AI (its words on artificial intelligence are BMW's own tools and vehicle "
+                  "functions): the theme's scope names no carmaker or captive car financier, so it is out of scope (text only)")
+        genai.append({"published": sources[sid]["published"], "source": sid, "reading": rd})
+        glp1.append({"published": sources[sid]["published"], "source": sid,
+                     "reading": (f"the {docs[sid][1]} names no GLP-1 drug, obesity or weight loss: the theme's scope names no carmaker, "
+                                 "so it is out of scope (text only)")})
+    for sid in docs22:
+        sources[sid]["supports"] = {
+            "BM26": "the FY21 history vintage, the Q4 2021 year less the nine months, the 2022 outlook, the dividend proposal, the risk report's words on the transition from conventionally powered vehicles, the dates of the 2022 reports",
+            "BM30": "the FY22 history vintage (FY2022 excluded: the BMW Brilliance remeasurement gain), the Q4 2022 year less the nine months, the 2023 outlook, the dividend proposal, the risk report's words, the dates of the 2023 reports",
+            "BM34": "the FY23 history vintage, the Q4 2023 year less the nine months, the 2024 outlook, the dividend proposal, the risk report's words, the dates of the 2024 reports",
+            "BM38": "the FY24 history vintage, the Q4 2024 year less the nine months, the 2025 outlook, the dividend proposal, the risk report's words, the dates of the 2025 reports",
+            "BM42": "the FY25 history vintage, the Q4 2025 year less the nine months, the 2026 outlook, the dividend proposal, the risk report's words, its own date and those of the 2026 reports",
+            "BM25": "the Q3 2021 quarter and the nine months (for the Q4 2021 figures)",
+            "BM29": "the Q3 2022 quarter and the nine months (for the Q4 2022 figures), the outlook",
+            "BM33": "the Q3 2023 quarter and the nine months (for the Q4 2023 figures), the outlook",
+            "BM37": "the Q3 2024 quarter and the nine months (for the Q4 2024 figures), the outlook",
+            "BM41": "the Q3 2025 quarter and the nine months (for the Q4 2025 figures), the outlook",
+        }.get(sid, "the quarter's 'BMW Group in Figures' tables and the outlook's Automotive EBIT margin")
+    for qa, qb in (("Q4 2020", "Q4 2021"), ("Q4 2021", "Q4 2022"), ("Q4 2022", "Q4 2023"), ("Q4 2023", "Q4 2024"), ("Q4 2024", "Q4 2025")):
+        restated_q4[qb] = {k: (q[qa]["q"][k][0], q[qb]["q"][k][1]) for k in ("rev", "pbt", "deliveries", "eps")
+                           if q[qa]["q"][k][0] != q[qb]["q"][k][1]}
+
     facts = {
         "_doc": ("Point-in-time fact sheet for BMW (Bayerische Motoren Werke Aktiengesellschaft, the ordinary shares of common stock), "
                  "generated by retro/generators/bmw/gen_bmw.py from BMW Group's own reports (the first ticker without SEC filings: "
@@ -989,11 +1601,11 @@ def main():
                                     "EPS); the older reports (the BMW Group Archive, the PressClub) cannot be reached here "
                                     "(staging/retrospective/BMW/GATE.md)")},
         "sources": sources,
-        "history_vintages": [V15, V16] + vintages18,
+        "history_vintages": [V15, V16] + vintages18 + vintages22,
         "prints": prints,
         "guides": [], "events": events, "dividends": [], "splits": [], "distributions": [], "listings": [], "company_names": [],
         "rule_t": rule_t,
-        "theme_readings": {"CRYPTO": crypto},
+        "theme_readings": {"CRYPTO": crypto, "GENAI": genai, "GLP1": glp1},
         "q4_restated": restated_q4,
     }
     with open(a.out, "w", encoding="utf-8") as fh:

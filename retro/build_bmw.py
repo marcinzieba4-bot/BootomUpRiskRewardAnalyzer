@@ -4,6 +4,7 @@ BMW (Bayerische Motoren Werke Aktiengesellschaft, common stock, Xetra: BMW) retr
 
     python3 retro/build_bmw.py --weekly 2008-01-01 2017-12-31        # 428 refused (2008-01-04 .. 2016-03-11), 94 built (2016-03-18 .. 2017-12-29)
     python3 retro/build_bmw.py --weekly 2018-01-01 2021-12-31        # 2018-01-05 .. 2021-12-31, none refused
+    python3 retro/build_bmw.py --weekly 2022-01-01 2026-11-27        # 2022-01-07 .. 2026-11-27, none refused
     python3 retro/build_bmw.py --gate-md                             # rewrite staging/retrospective/BMW/GATE.md (every range)
     python3 retro/build_bmw.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's BMW gate test)
     python3 retro/build_bmw.py 2016-03-18                            # one date
@@ -52,7 +53,7 @@ FACTS = os.path.join(HERE, "facts", "BMW.json")
 ENGINE = os.path.join(HERE, "templates", "bmw_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "BMW")
 SYMBOL = "BMW.DE"                     # Yahoo's symbol (retro_tool reads YAHOO_SYMBOL from each model)
-GATE_RANGES = [("2008-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+GATE_RANGES = [("2008-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-11-27")]
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"deliveries": (-29, -10, 8, 14), "fs_pbt": (-31, -13, 5, 15), "revenue": (-22, -5, 12, 19),
                      "auto_ebit_margin": (-210, -140, -70, 20), "pretax_margin": (-1270, -630, 20, 720)}
@@ -62,7 +63,8 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
               "deliveries_pct", "fs_pbt_pct", "auto_ebit_margin", "auto_ebit_margin_bp", "pretax_margin", "pretax_margin_bp",
               "next_print", "outlook", "derived", "sources_also"}
 THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",   # live by 2017-12-31
-               "EV", "CRYPTO"]                     # live from 2020-01-01 and 2020-10-21, read on BMW's annual reports (2018-2021)
+               "EV", "CRYPTO",                     # live from 2020-01-01 and 2020-10-21, read on BMW's annual reports (2018-2021)
+               "GENAI", "GLP1"]                    # live from 2022-11-30 and 2023-08-08, read on BMW's annual reports (2022-2026)
 
 
 def trading_days(symbol):
@@ -157,7 +159,7 @@ def history(as_of, facts):
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     for p in public:
         check_print(p)
-    first_fy = max(int(k) for k in h["eps_normalized"]) + 1
+    first_fy = int(h["check_year"]) + 1          # the vintage's last reported year (an excluded latest year counts)
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
     prints = [p for p in public if guide_fy(p) >= first_fy]
     return h, public, prints
@@ -182,8 +184,11 @@ def build(as_of, facts, raw, spx, engine, out):
     i = public.index(latest)
     prev_seg = (public[i - 1]["deliveries_pct"], public[i - 1]["quarter"])
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
-    assert not h["eps_excluded"], "an excluded year needs its encoding first"
-    cur_fy = max(eps_hist) + 1
+    # 2022-2026: a distorted year (FY2022, the BMW Brilliance remeasurement gain) is excluded as the latest year and then a gap,
+    # its days out of the P/E window; the last full year kept stands for the current year (the NEM, WFC and NKE FY2018 rule)
+    excluded = {int(k): e for k, e in h["eps_excluded"].items()}
+    assert set(excluded) <= {2022}, (as_of, "an excluded year with no encoding", sorted(excluded))
+    cur_fy = int(h["check_year"]) + 1
     last_fy = max(eps_hist)
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     nq = latest["q"]
@@ -192,29 +197,42 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── current-FY EPS: no guide in numbers, so the last full year's EPS stands ──
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide, FY{last_fy % 100:02d}'s €{money(eps_now)} (common stock) stands"
+    if cur_fy - 1 in excluded:
+        eps_label = (f"{fy_e}: no EPS guide; FY{(cur_fy - 1) % 100:02d} (€{money(excluded[cur_fy - 1]['eps'])}) is excluded as distorted, "
+                     f"so FY{last_fy % 100:02d}'s €{money(eps_now)} (common stock) stands")
     fwd = [latest["sales_pct"]] * 2
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide in numbers, {latest['quarter']} Group revenues as reported",
                                         f"{latest['quarter'][:2]} revenues", latest["quarter"])
     # the outlook: words, and the Automotive EBIT margin range (the guided step); the latest print's outlook is the current year's
     o = latest.get("outlook")
     assert o and o["fy"] == cur_fy, (as_of, latest["quarter"], "the latest print's outlook must be the current year's")
-    wd = o["words"]
+    wd = o.get("words", {})
     # 2018-2021: an outlook table that restates last year's margin ('2017 adjusted', IFRS 15) states the step's base; a one-sided
     # bound ('at least 7') replaces the range and gives no step (the MMM 'to exceed' rule); a revised range is the latest column's
     base = o.get("auto_ebit_margin_base", h["prev_fy_auto_ebit_margin"])
     base_note = (f" ({o['auto_ebit_margin_base_note']})" if "auto_ebit_margin_base" in o else "")
     revs = f", Automotive revenues '{wd['revenues']}'" if "revenues" in wd else ""
+    words_text = (f"Group profit before tax '{wd['pbt']}', deliveries '{wd['deliveries']}'{revs} (words, no field)" if wd else
+                  "Group profit before tax and deliveries in words (no field)")
     was = f" (revised from '{o['auto_ebit_margin_was']}')" if o.get("auto_ebit_margin_was") else ""
-    if o["auto_ebit_margin_range"]:
+    if o["auto_ebit_margin_range"] and sum(o["auto_ebit_margin_range"]) / 2 <= 0:
+        # 2026: a range whose midpoint is not positive gives the step (midpoint - last) / midpoint no meaning: read as no numeric
+        # guide, no step (the LLY 2008 and CRM 2012 loss-guide rule; decided in the 2022-2026 session and disclosed)
+        lo, hi = o["auto_ebit_margin_range"]
+        fy_margin, guided = (lo + hi) / 2, False
+        step_text = (f"a range whose midpoint is not positive, so the step (midpoint less last year's margin, over the midpoint) has no "
+                     f"meaning: no guided step (the LLY 2008 loss-guide rule; the margin signal reads the latest quarter's change; "
+                     f"FY{h['check_year'] % 100:02d}'s {base:.2f}%)")
+    elif o["auto_ebit_margin_range"]:
         lo, hi = o["auto_ebit_margin_range"]
         fy_margin, guided = (lo + hi) / 2, True
-        step_text = (f"the guided step from FY{last_fy % 100:02d}'s {base:.2f}%{base_note} to the {fy_margin:.1f}% midpoint")
+        step_text = (f"the guided step from FY{h['check_year'] % 100:02d}'s {base:.2f}%{base_note} to the {fy_margin:.1f}% midpoint")
     else:
         fy_margin, guided = o["auto_ebit_margin_bound"], False
         step_text = (f"a one-sided bound, no guided step (the margin signal reads the latest quarter's change; FY{last_fy % 100:02d}'s "
                      f"{base:.2f}%{base_note})")
-    guide_text = (f"{fy_now} outlook ({latest['source']}): Group profit before tax '{wd['pbt']}', deliveries '{wd['deliveries']}'"
-                  f"{revs} (words, no field); Automotive EBIT margin '{o['auto_ebit_margin_quote']}' %{was}: {step_text}"
+    pct_sign = "" if "%" in o["auto_ebit_margin_quote"] else " %"
+    guide_text = (f"{fy_now} outlook ({latest['source']}): {words_text}; Automotive EBIT margin '{o['auto_ebit_margin_quote']}'{pct_sign}{was}: {step_text}"
                   + (f" (the report's words '{o['margin_words']}' leave the range standing)" if o.get("margin_words") else ""))
 
     # ── market statistics, prices truncated at AS_OF ──
@@ -231,10 +249,10 @@ def build(as_of, facts, raw, spx, engine, out):
     eps = {**eps_hist, cur_fy: eps_now}
     fy = lambda d: min(int(d[:4]), cur_fy)          # a day past the last reported year keeps the current year's EPS
     first_day = f"{min(eps_hist)}-01-01"           # the window starts with the history's first year (no EPS before it)
-    window = [d for d in days if d > minus_years(as_of, 10) and d >= first_day]
+    window = [d for d in days if d > minus_years(as_of, 10) and d >= first_day and fy(d) not in excluded]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
-    window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label = ("10-yr" if years > 9.9 else f"{years:.1f}-yr") + "".join(f" ex-FY{y % 100:02d}" for y in sorted(excluded))
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -262,12 +280,16 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         # 2020 on: EV is in scope for a carmaker and read on each annual report's own risk words (the F reading); CRYPTO on the
         # report's own words; the rest name no carmaker
-        other = [x for x in live if x[1] not in ("EV", "CRYPTO")]
+        other = [x for x in live if x[1] not in ("EV", "CRYPTO", "GENAI", "GLP1")]
         scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(other))
         why += f"; of the live disruption themes, {scopes}: none names a carmaker or its financial services"
         if "CRYPTO" in live_k:
             cr = [r for r in facts["theme_readings"]["CRYPTO"] if r["published"] <= as_of][-1]
             why += f"; CRYPTO is scoped to '{dict((k, sc) for _, k, sc in live)['CRYPTO']}': {cr['reading']}"
+        for t in ("GENAI", "GLP1"):          # 2022-2026: each annual report's own words, text only
+            if t in live_k:
+                rd = [r for r in facts["theme_readings"][t] if r["published"] <= as_of][-1]
+                why += f"; {t} is scoped to '{dict((k, sc) for _, k, sc in live)[t]}': {rd['reading']}"
         ev_scope = dict((k, sc) for _, k, sc in live)["EV"]
         if not events:
             why += (f"; EV is scoped to '{ev_scope}', so it is in scope for a carmaker, but not on the watch list: the {h['fy_label']} "
@@ -290,8 +312,8 @@ def build(as_of, facts, raw, spx, engine, out):
                     "with no dated evidence that the market prices it for BMW (the F encoding: a factor pair netting to zero, text only)")
     key_tail = ("BMW's reports do not call the business cyclical; the bear needs\n"
                 "  the 2008-2009 order of decline (deliveries -10%, revenues -5%), not one quarter's.")
-    cat3 = (f"(3) The {fy_now} outlook — Automotive EBIT margin '{o['auto_ebit_margin_quote']}' %, the rest in words "
-            f"(profit before tax '{wd['pbt']}')")
+    cat3 = (f"(3) The {fy_now} outlook — Automotive EBIT margin '{o['auto_ebit_margin_quote']}'{pct_sign}, the rest in words"
+            + (f" (profit before tax '{wd['pbt']}')" if wd else ""))
     cat4 = (f"(4) Free cash flow — {h['fcf_label']} Automotive segment €{h['fcf_b']:.2f}B {h['fcf_note']}: "
             + ("the car business funds its investment and the dividend" if h["fcf_b"] >= 0 else "the car business outspends its cash flow"))
 
@@ -310,11 +332,17 @@ def build(as_of, facts, raw, spx, engine, out):
                    f'{h["prev_fy_auto_ebit_margin"]}%)')
     guided_line = (f"MARGIN_GUIDED   = True    # the Automotive EBIT margin range 'between {lo:g} and {hi:g}' %: its midpoint is the guided step"
                    if guided else
-                   f"MARGIN_GUIDED   = False   # the Automotive EBIT margin outlook '{o['auto_ebit_margin_quote']}' %: a one-sided bound, no guided step")
+                   f"MARGIN_GUIDED   = False   # the Automotive EBIT margin outlook '{o['auto_ebit_margin_quote']}' %: a one-sided bound, no guided step"
+                   if not o["auto_ebit_margin_range"] else
+                   f"MARGIN_GUIDED   = False   # the Automotive EBIT margin outlook '{o['auto_ebit_margin_quote']}': its midpoint is not positive, no guided step")
     div_line = (f"CONS_DIVIDEND = {div['annual']:.2f}   # {div['note']} ({h['source']})")
     balance_tail = (f", dividend €{div['annual']:.2f} a share of common stock (proposed for {div['year']}); no repurchases, the preferred "
                     "employee shares in BASE as dilution")
     capital_return = f"a dividend of €{div['annual']:.2f} a share proposed for {div['year']}; no share repurchases"
+    if "bought back" in h["shares_note"]:     # 2022-2026: the share buyback programmes, in BASE through the share count
+        balance_tail = (f", dividend €{div['annual']:.2f} a share of common stock (proposed for {div['year']}); shares bought back held at "
+                        "year-end leave the count (in BASE as the net share change)")
+        capital_return = f"a dividend of €{div['annual']:.2f} a share proposed for {div['year']}; share buybacks (the count falls)"
     ids = [h["source"]] + [p["source"] for p in prints] + [x for p in prints for x in p.get("sources_also", [])] + [public[i - 1]["source"]]
     sources = [dict(id=x, **{k: v for k, v in facts["sources"][x].items() if k != "listed_on"}) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
