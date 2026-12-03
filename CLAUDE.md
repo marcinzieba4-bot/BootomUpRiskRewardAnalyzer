@@ -2016,5 +2016,25 @@ touching either directory.
   (the fee, the margin step, GENAI) 0; a first-draft text leak (the Figma termination in the Q4 FY23 guide's note) was caught by
   `forward_refs.py` and fixed before any commit; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "ADBE 2022-2026").
+  MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the NFLX machinery (`build_mnst.py`,
+  `mnst_engine.py.tmpl`, `retro/generators/mnst/`) with a calendar fiscal year; MNST is the series key and Yahoo's symbol, the models print
+  Hansen Natural Corporation and HANS (`LISTED_SYMBOL`, the BKR encoding; Nasdaq Global Select Market from 2007-07-05); prices as traded
+  (Yahoo's 2012, 2016, 2023 and 2026 splits undone, x24; the builder refuses a date on or after a factor it does not encode), the 2005
+  two-for-one and 2006 four-for-one splits the `splits` records (each history year's per-share figures on the basis of its own filing); EPS
+  is GAAP diluted, each year from the latest filing that reports it, the ten fiscal years to the latest one (1997 $0.016 to 2008 $1.11), the
+  FY2006 10-K's stock option restatement of 2002-2005 and the EITF 01-9 net sales revision (1998 on) as published (seams); no year meets the
+  one-off test (FY2008's distributor termination obligations, net of recognized deferred revenue, 37.4% of its pre-tax income without
+  them, kept at GAAP $1.11: no per-share figure without them is published); no release or 8-K gives a revenue, EPS or margin outlook, so the
+  last full year's EPS stands (the rollover rule) and BASE is the latest quarter's net sales growth plus the net buyback (dilution); where a
+  release states the quarter's operating income excluding its identified items (Q2-Q4 2007, Q4 2008), the print's operating income and
+  expenses exclude them (the ACN rule), the year-ago quarter on the same definition; signals net sales growth, the promotional and other
+  allowances' share of gross sales, the gross margin, the operating expense gap and the operating margin under rule T over 1997-2006 (each
+  change from the latest 10-K reporting both years); case sales display only; the Q2 releases print no share count (carried); DURABLE, no
+  live theme; no dividend, the $200 million repurchase program of 2008-04-25 display only; "Monster Beverage", "Monster Energy Company",
+  "Monster Rehab", "Monster Hydro" and "Reign Total Body Fuel" join the anachronism list; the 8-K12B of 2015-06-18 (a possible successor
+  issuer) and the 2012 name and split are left for later ranges; RICH 74, FAIR 23, CHEAP 8 of 105 dates; a five-year window moves 75 classes,
+  the signals at BEAR 30, FY2008 at a derived $1.86 15, the identified items 0; any MNST or Hansen profile in `data/business_profiles.json`,
+  `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "MNST").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
