@@ -109,6 +109,12 @@ def rule_t(rt):
 
 def check_print(p):
     """Re-derive a print's growth rates, margins and changes from its raw published figures ($ thousands; they must match)."""
+    for k, v in derived(p).items():
+        assert p[k] == v, (p["quarter"], k, p[k], v)
+
+
+def derived(p):
+    """A print's growth rates, margins and changes, from its raw figures."""
     r = p["raw"]
     pct = lambda a, b: (b / a - 1) * 100
     r1 = lambda x: round(x + 0.0, 1)
@@ -124,8 +130,7 @@ def check_print(p):
                 opex_pct=r1(pct(ox0, ox)), opex_gap_pp=r1(round(pct(ox0, ox), 2) - round(pct(ns0, ns), 2)),
                 op_margin=round(oi / ns * 100 + 0.0, 2), op_margin_bp=r1((oi / ns - oi0 / ns0) * 10000),
                 cash_b=round((r["cash_k"] + r["sti_k"]) / 1e6, 4))
-    for k, v in want.items():
-        assert p[k] == v, (p["quarter"], k, p[k], v)
+    return want
 
 
 def on_basis(facts, as_of):
