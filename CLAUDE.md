@@ -2016,7 +2016,7 @@ touching either directory.
   (the fee, the margin step, GENAI) 0; a first-draft text leak (the Figma termination in the Q4 FY23 guide's note) was caught by
   `forward_refs.py` and fixed before any commit; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "ADBE 2022-2026").
-  PM (Philip Morris International Inc., NYSE: PM, CIK 1413329), the sixtieth ticker, sits in `staging/retrospective/PM` (from its 2008 listing: 2008-04-04 to 2009-12-31 so far),
+  PM (Philip Morris International Inc., NYSE: PM, CIK 1413329), the sixtieth ticker, sits in `staging/retrospective/PM` (from its 2008 listing: 2008-04-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the PYPL machinery (`build_pm.py`
   with its gate, `pm_engine.py.tmpl`, `retro/generators/pm/`); Altria distributed PMI on 2008-03-28 and the stock traded regular way from
   2008-03-31 (Yahoo's when-issued days from 2008-03-17 unread), so the 13 weekly dates of 2008-01-04 to 2008-03-28 are refused with their
@@ -2036,6 +2036,18 @@ touching either directory.
   (OFFSHORE is IT services); dividends $0.46 from the Q2 2008 release (the March intention unused), $0.54, $0.58; IQOS, HeatSticks, HEETS,
   TEREA, VEEV, ZYN, Vectura, Fertin and "smoke-free future" join the anachronism list; RICH 51, CHEAP 41 of 92 dates; the signals at XBULL
   move 51 classes, at BEAR 33, BASE at reported growth 10; the live `pm_signal_model.py`, any PM profile in `data/business_profiles.json`,
-  `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "PM").
+  `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs (retro/README.md, "PM"). From 2010 (a full-data batch,
+  `gen_pm_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none
+  refused, no Yahoo factor; the audited-statements 8-K filed the afternoon of each Q4 release is a vintage of its own, then the FY2009-FY2012
+  10-Ks (ten fiscal years to the latest); GAAP diluted EPS on the two-class method from 2009 (FY08 restated to $3.31; FY09 $3.24, FY10
+  $3.92, FY11 $4.85, FY12 $5.17), every year passing the one-off tests on each Q4 release's special items (per-share items from 2011
+  converted at the year's diluted shares); current-FY EPS the latest reported range's midpoint as published, and new: a numeric 8-K
+  revision of the year's range after the latest print replaces it (`guides`: the 8-Ks of 2010-06-23, 2012-06-21 and 2013-11-20; no class),
+  seven reaffirmations in words; BASE the latest quarter's growth excluding currency from each release's schedule plus the net buyback, now
+  that PMI's own share counts span years (without it 36 classes move, the batch's largest encoding call); dividends $0.64 to $0.94 from
+  the Q3 releases; the $12 billion and $18 billion repurchase programs text (`buyback_programs`); Protabaco (abandoned) and the Mexico
+  buy-in (pending) text; DURABLE, CLOUD out of scope on the 10-Ks' words (no "cloud" in any; `theme_reads`, text only), no anachronism
+  added; RICH 132, CHEAP 68, FAIR 9 of 209 dates; the signals at XBULL move 100 classes, at BEAR 69; built in a new session without
+  opening the 2008-2009 outcomes or findings (retro/README.md, "PM 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
