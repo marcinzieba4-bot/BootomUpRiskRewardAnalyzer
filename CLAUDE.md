@@ -2138,7 +2138,7 @@ touching either directory.
   DURABLE; CLOUD out of scope (no 10-K names cloud, `theme_note`, text only); CHEAP 149, RICH 59, FAIR 1 of 209 dates (CHEAP to
   2012-11-02, RICH from 2013-02-01); the signals at XBULL move 60 classes, a five-year window 43, the signals at BEAR 17, the batch's own
   EPS calls 1-12; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "PG 2010-2013").
-  MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2009-12-31 so far),
+  MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the NFLX machinery (`build_mnst.py`,
   `mnst_engine.py.tmpl`, `retro/generators/mnst/`) with a calendar fiscal year; MNST is the series key and Yahoo's symbol, the models print
   Hansen Natural Corporation and HANS (`LISTED_SYMBOL`, the BKR encoding; Nasdaq Global Select Market from 2007-07-05); prices as traded
@@ -2158,6 +2158,20 @@ touching either directory.
   issuer) and the 2012 name and split are left for later ranges; RICH 74, FAIR 23, CHEAP 8 of 105 dates; a five-year window moves 75 classes,
   the signals at BEAR 30, FY2008 at a derived $1.86 15, the identified items 0; any MNST or Hansen profile in `data/business_profiles.json`,
   `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "MNST").
+  From 2010 (a full-data batch, `gen_mnst_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates,
+  2010-01-08 to 2013-12-31, none refused; the FY2009-FY2012 10-Ks are four more vintages (Item 6's five years, the rest carried with
+  their own sources, `carried_from`); GAAP every year (FY09 $2.21, FY10 $2.28, then on the post-split basis FY11 $1.53, FY12 $1.86),
+  each 10-K's listed termination costs and recognized deferred revenue a net 1.9-2.9% of pre-tax income; Monster Beverage Corporation
+  from the 8-K of 2012-01-06 (`company_names`) and Nasdaq: MNST from 2012-01-09 (`listings`, the SPGI, NEE and META encoding, new in
+  `build_mnst.py`); the two-for-one split is the third `splits` record, effective on Yahoo's date, 2012-02-16 (x12 from it; on_basis now
+  restates the quarterly prints too); every release after the close (dated the next trading day; a Thursday print counts from its
+  Friday); still no guide in any filing (the investor meeting slides and the 2013 webcast notice no field, `no_guide`), so the last full
+  year's EPS stands and BASE is the latest quarter's net sales growth plus the net buyback; Q4 2009 against the year-ago quarter excluding
+  the termination obligations as its release states it (no class either way), the 2013 quarters as reported with their listed currency,
+  termination and legal items (no figure without them); five repurchase authorizations display only; DURABLE, CLOUD (live 2012-10-30) out
+  of scope as no 10-K contains the word cloud (`cloud_note`, text only); no anachronism added; RICH 137, FAIR 65, CHEAP 7 of 209 dates; a
+  five-year window moves 124 classes, the signals at XBULL 78 and at BEAR 72, FY2008 at a derived $1.86 28; built in a new session
+  without opening the 2008-2009 outcomes or findings (retro/README.md, "MNST 2010-2013").
   SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
   machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to

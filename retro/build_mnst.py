@@ -31,6 +31,12 @@ is the first trading day after it. From Q4 2007 Hansen released after the close 
 dated the next trading day (on a Friday, the week's last trading day, the print meets its close: public before the open; the AVGO,
 CRM and NFLX rule); the Q2 and Q3 2007 releases were filed during the session.
 
+2010-2013 (retro/README.md, "MNST 2010-2013"): the company's name from the 8-K of 2012-01-06 ('company_names', Monster Beverage
+Corporation) and its symbol from the effective date that 8-K states ('listings', Nasdaq: MNST from 2012-01-09; the SPGI, NEE and META
+encoding); the 2012-02-16 two-for-one split is the third `splits` record, which on_basis now applies to the quarterly prints too (each
+print's per-share figures and share counts on the basis of its own release's date); CLOUD (live 2012-10-30) is read on the 10-Ks' own
+words (none names cloud computing: out of scope, text only), every live theme's scope quoted from its live date.
+
 Output goes to staging/retrospective/MNST until the series is added to the archive (--out archive/retrospective/MNST).
 
 Usage
@@ -142,8 +148,17 @@ def on_basis(facts, as_of):
     splits = [s for s in f.get("splits", []) if s["effective"] <= as_of]
     k = lambda basis: math.prod(s["ratio"] for s in splits if basis < s["effective"])
     pub = lambda v, kind, y: (f["sources"][v[kind][y]]["published"] if y in v.get(kind, {}) else v["published"])
-    for x in f["prints"]:      # no print predates the splits
-        assert k(x["published"]) == 1, (x["quarter"], "a print predates a split")
+    for x in f["prints"]:      # (2010-2013) a print released before a split: per-share figures divided, share counts multiplied
+        r = k(x["published"])
+        if r != 1:
+            x["eps_q"], x["eps_q_prior"] = x["eps_q"] / r, x["eps_q_prior"] / r
+            x["diluted_shares_m"] = x["diluted_shares_m"] * r
+            x["eps_note"] += f" (as released; ÷{r:g} for the later split in the figures)"
+            x["shares_note"] += f" (as released; ×{r:g} for the later split in the figures)"
+            a = x.get("fy_actual")
+            if a:
+                a["eps_normalized"], a["diluted_shares_m"] = a["eps_normalized"] / r, a["diluted_shares_m"] * r
+                a["normalization_note"] += f" (÷{r:g} for the later split)"
     for v in f["history_vintages"]:
         notes = []
         for kind, op in (("eps_normalized", lambda x, r: x / r), ("diluted_shares_m", lambda x, r: x * r)):
@@ -178,7 +193,7 @@ def build(as_of, facts, raw, spx, engine, out):
     encoded = {s["effective"] for s in facts.get("splits", [])}
     if any(d <= as_of and d not in encoded for d in yahoo_splits):
         sys.exit(f"{as_of}: the price data has a split on or before AS_OF that the fact sheet does not encode; encode it first")
-    for kind in ("events", "company_names", "distributions", "dividends", "guides"):
+    for kind in ("events", "distributions", "dividends", "guides"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the MNST builder has no encoding for {kind}; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
@@ -242,7 +257,15 @@ def build(as_of, facts, raw, spx, engine, out):
     guide_text = (f"{next_q} and {fy_now} outlook: none in numbers (no release or 8-K of the range gives a revenue, EPS or margin outlook); "
                   "the latest quarter's net sales growth stands in (the UNP rule) and the last full year's EPS stands (the rollover rule); "
                   "no margin guide" + "".join(f"; {x['doc']}: '{x['quote']}' ({x['reading']})" for x in ng[-1:]))
-    cat3 = f"(3) A numeric {fy_now} guide — none: Hansen gives no revenue, EPS or margin outlook"
+    company, exchange, symbol = h["company"], h["exchange"], h["symbol"]
+    # (2010-2013) a name changed since the vintage applies from its publication; a listing from its effective date, once published
+    renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]
+    if renames:
+        company = renames[-1].get("company") or renames[-1]["name"]
+    moved = [x for x in facts.get("listings", []) if x["published"] <= as_of and x["effective"] <= as_of]
+    if moved:
+        exchange, symbol = moved[-1]["exchange"], moved[-1].get("symbol", symbol)
+    cat3 = f"(3) A numeric {fy_now} guide — none: {company.split()[0]} gives no revenue, EPS or margin outlook"
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     last_rev = rev[max(rev)]
     fy_rev_b = last_rev * (1 + sum(fwd) / 2 / 100)
@@ -289,11 +312,19 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  and the gross margin first, then in net sales a quarter or two later.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    if [k for _, k, _ in live] != ["OFFSHORE"]:
-        sys.exit(f"{as_of}: a disruption theme other than OFFSHORE is live ({[k for _, k, _ in live]}): decide its reading first")
-    why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (OFFSHORE, the one "
-           "theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP "
-           "obesity rule)")
+    keys = [k for _, k, _ in live]
+    if keys == ["OFFSHORE"]:
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (OFFSHORE, the one "
+               "theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP "
+               "obesity rule)")
+    else:      # (2010-2013) from CLOUD's live date: every live theme with its registered scope (the CB, UNH, CRM and NFLX wording)
+        if keys != ["OFFSHORE", "CLOUD"]:
+            sys.exit(f"{as_of}: a disruption theme with no MNST reading is live ({keys}): decide its reading first")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        assert h.get("cloud_note"), (as_of, "the vintage needs its CLOUD reading")
+        why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (of the live themes, "
+               f"{scopes}: {h['cloud_note']}, and Monster sells beverages, holding no on-premise hardware, storage, database or "
+               "data-center business), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.0f}bp YoY): "
             "what the energy drinks' growth leaves after selling, marketing and distribution")
 
@@ -306,11 +337,12 @@ def build(as_of, facts, raw, spx, engine, out):
         assert "before the open" in same_day[-1].get("release_time", ""), (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
-    company, exchange, symbol = h["company"], h["exchange"], h["symbol"]
     ids = (list(h["sources"]) + [facts["listing"]["source"]] + [p["source"] for p in prints]
-           + [public[i - 1]["source"]] + ng_ids + split_ids + [x["source"] for x in bb])
+           + [public[i - 1]["source"]] + ng_ids + split_ids + [x["source"] for x in bb]
+           + [n["source"] for n in renames] + [x["source"] for x in moved])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
-    sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, MNST (the HANS history) and S&P 500, truncated at AS_OF",
+    sources.append({"id": "Y0", "published": as_of, "title": ("Yahoo Finance daily prices, MNST (the HANS history) and S&P 500, truncated at AS_OF"
+                                                              if symbol == "HANS" else "Yahoo Finance daily prices, MNST and S&P 500, truncated at AS_OF"),
                     "url": "https://finance.yahoo.com/quote/MNST/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF (Yahoo's split-adjusted close x{fx:g}), 52-week range, realized vol, "
                                 f"beta, the {window_label} P/E distribution from {window[0]}"})
