@@ -1033,7 +1033,7 @@
     "2009": "SB27",
     "2010": "SB27"
    },
-   "normalization": "diluted EPS before the cumulative effect of the FIN 47 accounting change (fiscal 2006), each year from the latest filing that reports it (the five-year selected data), on the AS_OF share basis; FY08 and FY09 and FY10 at the company's figures excluding listed one-offs (the ACN rule: restructuring and other transformation charges in 2008-2010, the non-routine gains of 2011), GAAP otherwise; fiscal 2010 is a 53-week year, as published",
+   "normalization": "diluted EPS before the cumulative effect of the FIN 47 accounting change (fiscal 2006), each year from the latest filing that reports it (the five-year selected data), on the AS_OF share basis; FY08 and FY09 and FY10 at the company's figures excluding listed one-offs (the ACN rule: restructuring and other transformation charges in 2008-2010), GAAP otherwise; fiscal 2010 is a 53-week year, as published",
    "margin_signal_name": "Operating margin change",
    "prev_fy_op_margin": 13.75,
    "prev_fy_op_margin_note": "FY10 operating income excluding restructuring charges $1,472.4M / revenue $10,707.4M (Q4 FY10's reconciliation; GAAP 13.26%)",
@@ -3696,15 +3696,15 @@
      "Income taxes | 832.3 | 674.4 | 23.4 | 5.6 | 5.1",
      "Net earnings per common share - diluted | 2.26 | 1.79 | 26.3%",
      "Weighted avg. shares outstanding - diluted | 762.3 | 773.0"
-    ],
-    "later_notes": [
-     {
-      "published": "2013-11-13",
-      "source": "SB48",
-      "note": "restated by the 8-K of 2013-11-13 ('Full year fiscal 2013 operating loss and operating margin were $325.4 million and -2.2%, respectively, and full year fiscal 2013 net earnings and earnings per share were $8.3 million and $0.01, respectively.'): FY13 stays $2.26, the company's figure excluding the litigation charge ('Full year fiscal 2013 non-GAAP operating income and non-GAAP operating margin were $2,458.7 million and 16.5%, respectively, and full year fiscal 2013 non-GAAP net earnings and non-GAAP earnings per share were $1,721.4 million and $2.26, respectively.'; the ACN rule: GAAP $0.01 would fail the AAPL FY2002 test)"
-     }
     ]
-   }
+   },
+   "fy_actual_later": [
+    {
+     "published": "2013-11-13",
+     "source": "SB48",
+     "note": "restated by the 8-K of 2013-11-13 ('Full year fiscal 2013 operating loss and operating margin were $325.4 million and -2.2%, respectively, and full year fiscal 2013 net earnings and earnings per share were $8.3 million and $0.01, respectively.'): FY13 stays $2.26, the company's figure excluding the litigation charge ('Full year fiscal 2013 non-GAAP operating income and non-GAAP operating margin were $2,458.7 million and 16.5%, respectively, and full year fiscal 2013 non-GAAP net earnings and non-GAAP earnings per share were $1,721.4 million and $2.26, respectively.'; the ACN rule: GAAP $0.01 would fail the AAPL FY2002 test)"
+    }
+   ]
   }
  ],
  "guides": [

@@ -44,7 +44,7 @@ without the Kraft arbitration charge; the ACN rule, in every vintage that holds 
 margin targets in numbers are method r2's guided step (a level, 'op_margin_guide_pct', for fiscal 2010's non-GAAP range; an improvement
 in basis points over the last full year's margin, 'op_margin_step_bp', from fiscal 2011); the dividend from the first filing that states
 each rate ('dividends', the TMO encoding; the first, $0.10 a quarter, from the 8-K of 2010-03-24); a later filing's restatement of a
-print or a Q4 year is text ('later_notes': the 8-K of 2013-11-13, the Kraft award, whose figures excluding the charge equal the
+print or a Q4 year is text ('later_notes', 'fy_actual_later': the 8-K of 2013-11-13, the Kraft award, whose figures excluding the charge equal the
 release's); CLOUD, live from 2012-10-30, is out of scope, read on the vintage 10-K (no FY2010-FY2013 10-K contains the word cloud).
 
 Output goes to staging/retrospective/SBUX until the series is added to the archive (--out archive/retrospective/SBUX).
@@ -256,7 +256,7 @@ def build(as_of, facts, raw, spx, engine, out):
         a = p.get("fy_actual")
         if a and a["fy"] not in reported(h):          # the 10-K vintage, once out, wins
             y = str(a["fy"])
-            later = [n for n in a.get("later_notes", []) if n["published"] <= as_of]     # (SBUX 2010-2013) a later restatement's words
+            later = [n for n in p.get("fy_actual_later", []) if n["published"] <= as_of]  # (SBUX 2010-2013) a later restatement's words
             if later:
                 a = {**a, "normalization_note": a["normalization_note"] + "; " + "; ".join(f'{n["note"]} ({n["source"]})' for n in later)}
             h.update(fy_label=a["fy_label"], eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
@@ -449,8 +449,7 @@ def build(as_of, facts, raw, spx, engine, out):
     company, exchange = h["company"], h["exchange"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
            + [public[i - 1]["source"]] + guide_ids + guide_src + split_ids + [d["source"] for d in divs[-1:]]
-           + [n["source"] for p in prints for n in p.get("later_notes", []) + p.get("fy_actual", {}).get("later_notes", [])
-              if n["published"] <= as_of])
+           + [n["source"] for p in prints for n in p.get("later_notes", []) + p.get("fy_actual_later", []) if n["published"] <= as_of])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, SBUX and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/SBUX/history",

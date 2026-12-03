@@ -501,7 +501,8 @@ def vintage(fy, prev):
              normalization=("diluted EPS before the cumulative effect of the FIN 47 accounting change (fiscal 2006), each year from the "
                             "latest filing that reports it (the five-year selected data), on the AS_OF share basis; "
                             + " and ".join(f"FY{y % 100:02d}" for y in adj) + " at the company's figures excluding listed one-offs (the "
-                            "ACN rule: restructuring and other transformation charges in 2008-2010, the non-routine gains of 2011"
+                            "ACN rule: restructuring and other transformation charges in 2008-2010"
+                            + (", the non-routine gains of 2011" if fy >= 2011 else "")
                             + (", the Kraft arbitration charge of 2013" if fy >= 2013 else "") + "), GAAP otherwise"
                             + ("; fiscal 2010 is a 53-week year, as published" if fy >= 2010 else "")),
              margin_signal_name="Operating margin change",
@@ -745,7 +746,7 @@ for q, fy in (("Q4 FY10", 2010), ("Q4 FY11", 2011), ("Q4 FY12", 2012), ("Q4 FY13
         assert FIVE[fy][fy]["eps"] == d["eps"][1][0] and FIVE[fy][fy]["op_k"] == d["op"][1][0] * 1000, (fy, "Q4 vs 10-K")
     else:
         assert d["eps"][1][0] == FY_ADJ[2013]["eps"] and d["op"][1][0] * 1000 == FY_ADJ[2013]["oi_k"]
-PRINTS[-1]["fy_actual"]["later_notes"] = [dict(published=OTHER["SB48"][2], source="SB48",
+PRINTS[-1]["fy_actual_later"] = [dict(published=OTHER["SB48"][2], source="SB48",
                                                note=(f"restated by the 8-K of 2013-11-13 ('{KRAFT_GAAP_Q}'): FY13 stays "
                                                      f"${FY_ADJ[2013]['eps']:.2f}, the company's figure excluding the litigation charge "
                                                      f"('{FY_ADJ_Q[2013]}'; the ACN rule: GAAP $0.01 would fail the AAPL FY2002 test)"))]
