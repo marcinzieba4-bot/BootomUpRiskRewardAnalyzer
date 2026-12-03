@@ -2101,5 +2101,28 @@ touching either directory.
   issuer) and the 2012 name and split are left for later ranges; RICH 74, FAIR 23, CHEAP 8 of 105 dates; a five-year window moves 75 classes,
   the signals at BEAR 30, FY2008 at a derived $1.86 15, the identified items 0; any MNST or Hansen profile in `data/business_profiles.json`,
   `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "MNST").
+  SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
+  machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to
+  September 30, each year end from the 10-Ks' own words; 53-week fiscal 1999 and 2004 as published); prices as traded (Yahoo's 2015
+  split undone, x2; the 2001 and 2005 two-for-one splits are the `splits` records, each history year on its own filing's basis; no
+  dividend before 2010); EPS is diluted EPS before the FIN 47 cumulative effect, each year from the latest filing that reports it (the
+  FY2004 10-K/A's lease restatement for 2000-2004, 1999 as first reported, a seam), FY2008 and FY2009 at the company's figures excluding
+  restructuring and other transformation charges ($0.71 and $0.80 against GAAP $0.43 and $0.52; the ACN rule, the UPS transformation
+  reading; GAAP throughout moves 37 classes of 2009, the batch's largest call), no other year near the one-off tests (fiscal 2000's
+  Internet-related losses the near case, kept at GAAP); current-FY EPS is the latest fiscal-year EPS range's midpoint after the last
+  withdrawal of the field (FY2008 $1.02-1.05, words in January, withdrawn by the preliminary 8-K of 2008-04-24 so FY07's $0.87 stands;
+  FY2009 the Q4 FY08 release's comparable store sales scenarios read as a conditional range, $0.71-0.90, withdrawn by the Q1 FY09 release
+  so FY08's $0.71 stands, then $0.74-0.75 from Q3 FY09; FY2010 15-20% growth on the stated $0.80); BASE is the fiscal-year revenue growth
+  guide (17-18%, 13-14%, ~11%; FY2009 'relatively flat' from the FY2008 10-K, then withdrawn), the 8-K of 2008-04-24's estimate for the
+  quarter just ended (the TMO rule) and else the latest quarter's growth; no guided margin step (words, segment components, bounds);
+  signals the four growth rates the FY2007 10-K's risk factors name (comparable store sales, n/r where the release gives only "a
+  mid-single-digit decline in U.S. comparable store sales"; net revenues; EPS; net new stores) and the operating margin, at the
+  company's figures where a release reconciles both quarters, rule T over fiscal 1998-2007; DURABLE (no 10-K says cyclical), no live
+  theme; Pike Place Roast, Starbucks Gold Card, Starbucks VIA, My Starbucks Rewards, Reserve Roastery and Mobile Order & Pay join the
+  anachronism list; CHEAP and BUY on all 105 dates, robustness 8 of 8, the stock's own 1998-2007 multiples (median 40-43x) far above its
+  9.7-27.9x; no other tested call (a five-year window and the signals at BEAR or XBULL included) moves a class; any SBUX profile in
+  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input; the PM, MNST, PG,
+  BMW and DOW batches are separate (retro/README.md, "SBUX").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

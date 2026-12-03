@@ -4108,6 +4108,40 @@
     "first_seen": "2019-02-27",
     "approx": true,
     "note": "a Monster Beverage brand (MNST); the earliest file date on the first page of EDGAR full-text search results for filings under CIK 865752 (from 2001): the filing 0001104659-19-011114; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Pike Place Roast",
+    "first_seen": "2008-04-25",
+    "note": "a Starbucks coffee (SBUX 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 829224, 12 hits): the preliminary-results 8-K 0000950134-08-007317 accepted 2008-04-24 16:47 ET (after the close)"
+   },
+   {
+    "term": "Starbucks Gold Card",
+    "first_seen": "2008-11-11",
+    "note": "a Starbucks loyalty card (SBUX 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 829224, 2 hits): the Q4 FY08 release, 8-K 0000950134-08-020062 accepted 2008-11-10 16:20 ET (after the close)"
+   },
+   {
+    "term": "Starbucks VIA",
+    "first_seen": "2009-03-18",
+    "approx": true,
+    "note": "a Starbucks soluble coffee (SBUX 2008-2009); earliest file date of EDGAR full-text search (filings under CIK 829224, 48 hits, every page read): the SC TO-C 0000950134-09-005630 filed 2009-03-18, its acceptance time not read; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "My Starbucks Rewards",
+    "first_seen": "2010-11-22",
+    "approx": true,
+    "note": "a Starbucks loyalty program (SBUX 2008-2009); earliest file date of EDGAR full-text search (filings under CIK 829224, 18 hits, every page read): the FY2010 10-K 0001193125-10-266333 filed 2010-11-22, its acceptance time not read; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Mobile Order & Pay",
+    "first_seen": "2015-07-23",
+    "approx": true,
+    "note": "a Starbucks ordering service (SBUX 2008-2009); earliest file date of EDGAR full-text search (filings under CIK 829224, 10 hits, every page read): the 8-K 0000829224-15-000026 filed 2015-07-23, its acceptance time not read; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Reserve Roastery",
+    "first_seen": "2015-01-22",
+    "approx": true,
+    "note": "a Starbucks store format (SBUX 2008-2009); earliest file date of EDGAR full-text search (filings under CIK 829224, 18 hits, every page read): the 8-K 0000829224-15-000003 filed 2015-01-22, its acceptance time not read; no model of any ticker dated before it contains it"
    }
   ]
  }
