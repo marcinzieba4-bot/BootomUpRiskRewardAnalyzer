@@ -1,0 +1,202 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BMW",
+ "company": "Bayerische Motoren Werke Aktiengesellschaft",
+ "as_of": "2018-11-02",
+ "price_date": "2018-11-02",
+ "price": 77.74,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); automaker signals, BMW Group's own reports",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY17 annual report: 'It is the only manufacturer that focuses exclusively on the premium segment with all its brands.' The kind is DURABLE: no BMW report public by the date calls its business cyclical (the Annual Report 2017 has no 'cyclical') (the MU, MMM and AXP rule: a kind from the company's own words); the 2008-2009 deliveries and revenues in the ten-year comparison are in rule T; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a carmaker or its financial services (EV, scoped to ICE powertrains, is not live on this date)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY17 annual report: 'It is the only manufacturer that focuses exclusively on the premium segment with all its brands.' The kind is DURABLE: no BMW report public by the date calls its business cyclical (the Annual Report 2017 has no 'cyclical') (the MU, MMM and AXP rule: a kind from the company's own words); the 2008-2009 deliveries and revenues in the ten-year comparison are in rule T; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': none names a carmaker or its financial services (EV, scoped to ICE powertrains, is not live on this date). durable franchise (obsolescence risk 2/5); price cheap; Ratio B -0.09x; -1% to EPP floor; model-vs-market gap +0.65; conservative 2yr +46%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": -0.09,
+  "ratio_b_fmt": "-0.09x",
+  "epp": 78.72,
+  "epp_gap_pct": -1.2,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.15,
+  "adj_composite": 2.5,
+  "market_composite": 1.85,
+  "adj_gap": 0.65,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 45.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 13.12,
+    "pe": 6.4,
+    "price": 84,
+    "desc": "EPS +0.0%/yr (worst year FY11-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 11.8,
+    "pe": 8.0,
+    "price": 94,
+    "desc": "EPS -5.2%/yr (Q2 revenues + margin + buyback); P/E at its 7.8-yr median"
+   },
+   "BULL": {
+    "eps": 15.84,
+    "pe": 9.4,
+    "price": 149,
+    "desc": "EPS +9.9%/yr (FY11-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 17.75,
+    "pe": 10.3,
+    "price": 183,
+    "desc": "EPS +16.3%/yr (best 2-yr run FY11-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -1.2,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": -0.16,
+   "epp_gap_pct": -1.2,
+   "adj_gap": 1.17,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": -0.07,
+   "epp_gap_pct": -1.2,
+   "adj_gap": 0.2,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": -0.12,
+   "epp_gap_pct": -1.2,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": -0.05,
+   "epp_gap_pct": -1.2,
+   "adj_gap": 0.48,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -1.2,
+   "adj_gap": 0.95,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -34.2,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.6,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": -0.09,
+   "epp_gap_pct": -1.2,
+   "adj_gap": 1.09,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 45.6,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BMW (retrospective, 2018-11-02) ◉ BUY — Ratio B -0.09x (-8.1% downside to Bear €84 / +91.7% upside to Bull €149) | Adj composite 2.50 vs market 1.85: gap +0.65 [UNDERVALUED] | -1% above the EPP floor €79 (6x FY18E €13.12) | Conservative 2-yr case: +45.6% total (+22.8%/yr) | At 5.9x FY18E the 15% hurdle price €103 sits between the BASE and BULL cases; automobile deliveries +0.7% and Financial Services pre-tax +2.7% in Q2 2018, forward revenues -2.9% (no FY18 revenue guide in numbers, Q2 2018 Group revenues as reported); no theme in the registry is live for a carmaker on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "BM10",
+   "published": "2018-03-22",
+   "released": "2018-03-21",
+   "release_time": "released 2018-03-21 ('21 March 2018 Annual Report 2017', the financial calendar of the Quarterly Report to 30 September 2017); no BMW document states the time of day, so it counts from the next Xetra trading day, 2018-03-22",
+   "title": "BMW Group Annual Report 2017",
+   "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2018/gb/BMW-GB17_en_Finanzbericht_ONLINE.pdf",
+   "supports": "the FY17 history vintage, the Q4 2017 year less the nine months, the 2018 outlook table, the dividend proposal"
+  },
+  {
+   "id": "BM11",
+   "published": "2018-05-07",
+   "released": "2018-05-04",
+   "release_time": "released 2018-05-04 ('4 May 2018 Quarterly Report to 31 March 2018', the financial calendar of the Annual Report 2017); no BMW document states the time of day, so it counts from the next Xetra trading day, 2018-05-07",
+   "title": "BMW Group Quarterly Report to 31 March 2018",
+   "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2018/Quartalsbericht/Q1_2018_BMW_Group_EN_Online.pdf",
+   "supports": "the quarter's 'BMW Group in figures' table and the outlook table"
+  },
+  {
+   "id": "BM12",
+   "published": "2018-08-03",
+   "released": "2018-08-02",
+   "release_time": "released 2018-08-02 ('2 August 2018 Quarterly Report to 30 June 2018', the financial calendar of the Quarterly Report to 31 March 2018); no BMW document states the time of day, so it counts from the next Xetra trading day, 2018-08-03",
+   "title": "BMW Group Quarterly Report to 30 June 2018",
+   "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2018/Quartalsbericht/Q2_2018_BMW_Group_EN_Online.pdf",
+   "supports": "the quarter's 'BMW Group in figures' table and the outlook table"
+  },
+  {
+   "id": "BM9",
+   "published": "2017-11-08",
+   "released": "2017-11-07",
+   "release_time": "released 2017-11-07 ('7 November 2017 Quarterly Report to 30 September 2017', the financial calendar of the Quarterly Report to 30 June 2017); no BMW document states the time of day, so it counts from the next Xetra trading day, 2017-11-08",
+   "title": "BMW Group Quarterly Report to 30 September 2017",
+   "url": "https://www.bmwgroup.com/content/dam/grpw/websites/bmwgroup_com/ir/downloads/en/2017/QB/2017-Q3-BMW-Group-Quaterly-Report.pdf",
+   "supports": "the quarter's 'BMW Group in figures' table and the outlook table"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-11-02",
+   "title": "Yahoo Finance daily prices, BMW AG common stock (Xetra, BMW.DE, euros) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BMW.DE/history",
+   "supports": "close €77.74 as traded on AS_OF, 52-week range, realized vol, beta (vs the S&P 500 on the days both trade), the 7.8-yr P/E distribution from 2011-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-03"
+}
