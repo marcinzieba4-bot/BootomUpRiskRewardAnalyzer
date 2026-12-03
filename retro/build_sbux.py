@@ -197,7 +197,9 @@ def _eps_rng(v):
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
-    fy_ends = facts["fiscal_calendar"]["fy_ends"]
+    # the fiscal year ends public on AS_OF (each dated by its source); a day after the last of them is in the next fiscal year
+    fc = facts["fiscal_calendar"]
+    fy_ends = {y: e for y, e in fc["fy_ends"].items() if facts["sources"][fc["fy_end_sources"][y]]["published"] <= as_of}
     # Yahoo's series is split-adjusted; its splits after AS_OF (the 2015 split, for 2008-2009) put it on the AS_OF share basis
     chart = retro_tool.chart(SYMBOL)
     fx = retro_tool.split_factor(chart, as_of)

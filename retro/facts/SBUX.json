@@ -223,8 +223,8 @@
    "2005": "SB8",
    "2006": "SB8",
    "2007": "SB8",
-   "2008": "SB10",
-   "2009": "SB10"
+   "2008": "SB18",
+   "2009": "SB22"
   }
  },
  "price_basis": "Yahoo's SBUX series is adjusted for the two-for-one splits of 1993, 1995, 1999-03-22, 2001-04-30, 2005-10-24 and 2015-04-09, so every 2008-2009 close is Yahoo's times 2 (the 2015 split, after every date) and is the price as traded; per-share facts published before the 2001 and 2005 splits are put on the AS_OF basis by the builder (splits)",

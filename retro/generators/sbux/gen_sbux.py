@@ -219,15 +219,18 @@ FY_ENDS = {  # each fiscal year's end as a 10-K prints it (the plain-text select
     2005: (2007, "The fiscal years ended on September 30, 2007, October 1, 2006 and October 2, 2005, all included 52 weeks.", "2005-10-02"),
     2006: (2007, "The fiscal years ended on September 30, 2007, October 1, 2006 and October 2, 2005, all included 52 weeks.", "2006-10-01"),
     2007: (2007, "The fiscal years ended on September 30, 2007, October 1, 2006 and October 2, 2005, all included 52 weeks.", "2007-09-30"),
-    2008: (2009, "The fiscal years ended on September 27, 2009, September 28, 2008 and September 30, 2007 all included 52 weeks.", "2008-09-28"),
-    2009: (2009, "The fiscal years ended on September 27, 2009, September 28, 2008 and September 30, 2007 all included 52 weeks.", "2009-09-27"),
+    2008: ("Q4 FY08", "for its fourth quarter ended September 28, 2008", "2008-09-28"),
+    2009: ("Q4 FY09", "fourth quarter and fiscal year ended September 27, 2009", "2009-09-27"),
 }
+# each year's end from the earliest filing in this sheet that states it: the Q4 release for fiscal 2008 and 2009 (the 10-K that
+# repeats it comes later; a firewall run caught a first draft that dated both from the FY2009 10-K)
 fy_ends, fy_end_src = {}, {}
 for fy, (kfy, words, iso) in FY_ENDS.items():
-    assert words in text(K[kfy]), (fy, words)
-    note(K[kfy], words)
+    path, sid = (R[kfy], REL[kfy][0]) if kfy in REL else (K[kfy], KID[kfy])
+    assert words in text(path), (fy, words)
+    note(path, words)
     fy_ends[str(fy)] = iso
-    fy_end_src[str(fy)] = KID[kfy]
+    fy_end_src[str(fy)] = sid
 
 # ── five-year selected data: revenue, operating income, diluted EPS, consolidated comparable store sales, stores open at year end ──
 FIVE = {}   # 10-K fiscal year -> {year: dict(revenue_k, op_k, eps, comps, stores, rows)}
