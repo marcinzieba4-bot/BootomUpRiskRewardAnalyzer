@@ -2,7 +2,7 @@
 """HINDSIGHT tables for staging/retrospective/PM/FINDINGS.md: each class's and period's outcomes, read from the outcome.json files
 (labels, never inputs) and the analysis.json files. Prints Markdown.
 
-    python3 retro/generators/adbe/findings_tables.py [--from 2008-01-01] [--to 2009-12-31]
+    python3 retro/generators/pm/findings_tables.py [--from 2018-01-01] [--to 2021-12-31]
 """
 import argparse
 import glob
@@ -14,7 +14,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 ap = argparse.ArgumentParser()
 ap.add_argument("--from", dest="frm", default="2008-01-01")
-ap.add_argument("--to", default="2009-12-31")
+ap.add_argument("--to", default="2021-12-31")
 a = ap.parse_args()
 rows = []
 for d in sorted(glob.glob(os.path.join(ROOT, "staging", "retrospective", "PM", "20*"))):
