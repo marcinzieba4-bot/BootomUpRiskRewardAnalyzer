@@ -13,6 +13,8 @@ successor issuer's text).
 
     python3 retro/generators/mnst/controls_mnst.py --from 2009-10-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31   # 2010-2013
     python3 retro/generators/mnst/controls_mnst.py --from 2013-10-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31   # 2014-2017
+    python3 retro/generators/mnst/controls_mnst.py --from 2017-10-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31   # 2018-2021
+                                                     (and each print's later 10-Q or 10-K gross sales, from that filing's date)
 """
 import argparse
 import contextlib
@@ -56,7 +58,8 @@ def bump_print(f, i):
     p = f["prints"][i]
     r = p["raw"]
     r["sales_k"] = round(r["sales_k"] * 1.1, 3)
-    r["gross_sales_k"] = round(r["gross_sales_k"] * 1.1, 3)
+    if r["gross_sales_k"] is not None:      # (2018-2021) a release with no gross sales keeps none
+        r["gross_sales_k"] = round(r["gross_sales_k"] * 1.1, 3)
     p.update(B.derived(p))
     if i + 1 < len(f["prints"]):      # the next print's quarter-before sales are this print's
         q = f["prints"][i + 1]
@@ -69,6 +72,10 @@ cs = []
 for i, p in enumerate(facts0["prints"]):
     if inside(p):
         cs.append((f"{p['quarter']} print, gross and net sales +10%", p["published"], lambda f, i=i: bump_print(f, i)))
+        if p.get("gross_later"):      # (2018-2021) the 10-Q or 10-K's exact gross sales, from its own date
+            cs.append((f"{p['quarter']} print, its later gross sales +10%", p["gross_later"]["published"],
+                       lambda f, i=i: f["prints"][i]["gross_later"].update(
+                           gross_sales_k=round(f["prints"][i]["gross_later"]["gross_sales_k"] * 1.1, 3))))
         if p.get("fy_actual"):
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(

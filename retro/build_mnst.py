@@ -37,6 +37,12 @@ encoding); the 2012-02-16 two-for-one split is the third `splits` record, which 
 print's per-share figures and share counts on the basis of its own release's date); CLOUD (live 2012-10-30) is read on the 10-Ks' own
 words (none names cloud computing: out of scope, text only), every live theme's scope quoted from its live date.
 
+2018-2021 (retro/README.md, "MNST 2018-2021"): gross sales on a print's date are the release's own (to $0.1 million, or rounded to
+$0.01 billion, or none from Q4 2020: the promotional allowances' signal n/r, through retro/templates/mnst2_engine.py.tmpl, the
+None-tolerant copy), replaced from the 10-Q or 10-K's own date by its exact figures (`gross_later` on the print, re-derived here);
+FY2020's EPS is the company's figure excluding its listed one-offs (the fact sheet); EV and CRYPTO are read on the 10-Ks' own words
+like the other live themes (each vintage's `theme_notes`).
+
 Output goes to staging/retrospective/MNST until the series is added to the archive (--out archive/retrospective/MNST).
 
 Usage
@@ -62,6 +68,8 @@ FACTS = os.path.join(HERE, "facts", "MNST.json")
 with open(os.path.join(HERE, "taxonomy_eras.json"), encoding="utf-8") as _fh:
     TAXO = json.load(_fh)
 ENGINE = os.path.join(HERE, "templates", "mnst_engine.py.tmpl")
+ENGINE2 = os.path.join(HERE, "templates", "mnst2_engine.py.tmpl")     # (2018-2021) the None-tolerant copy
+ENGINE2_TEXT = None      # read on first use; a sensitivity script may set its own variant
 OUT = os.path.join(ROOT, "staging", "retrospective", "MNST")
 SYMBOL = "MNST"
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -125,14 +133,15 @@ def derived(p):
     pct = lambda a, b: (b / a - 1) * 100
     r1 = lambda x: round(x + 0.0, 1)
     gs, gs0, ns, ns0 = r["gross_sales_k"], r["gross_sales_prior_k"], r["sales_k"], r["sales_prior_k"]
+    nr = gs is None      # (2018-2021) a release that states no gross sales: the promotional signal n/r until the 10-Q or 10-K
     oi, oi0 = r.get("op_income_excl_k", r["op_income_k"]), r.get("op_income_prior_excl_k", r["op_income_prior_k"])
     ox, ox0 = r.get("opex_excl_k", r["opex_k"]), r.get("opex_prior_excl_k", r["opex_prior_k"])
     # (2014-2017) the 2015 gain on sale of the non-energy business sits between operating expenses and operating income
     assert r["gross_profit_k"] - r["opex_k"] + r.get("op_gain_k", 0) == r["op_income_k"]
     assert r["gross_profit_prior_k"] - r["opex_prior_k"] + r.get("op_gain_prior_k", 0) == r["op_income_prior_k"]
     want = dict(sales_b=round(ns / 1e6, 4), sales_pct=r1(pct(ns0, ns)), seq_pct=r1(pct(r["sales_prev_q_k"], ns)),
-                gross_sales_pct=r1(pct(gs0, gs)), promo_share=round((gs - ns) / gs * 100 + 0.0, 2),
-                promo_bp=r1(((gs - ns) / gs - (gs0 - ns0) / gs0) * 10000),
+                gross_sales_pct=None if nr else r1(pct(gs0, gs)), promo_share=None if nr else round((gs - ns) / gs * 100 + 0.0, 2),
+                promo_bp=None if nr else r1(((gs - ns) / gs - (gs0 - ns0) / gs0) * 10000),
                 gross_margin=round(r["gross_profit_k"] / ns * 100 + 0.0, 2),
                 gross_margin_bp=r1((r["gross_profit_k"] / ns - r["gross_profit_prior_k"] / ns0) * 10000),
                 opex_pct=r1(pct(ox0, ox)), opex_gap_pp=r1(round(pct(ox0, ox), 2) - round(pct(ns0, ns), 2)),
@@ -198,6 +207,15 @@ def build(as_of, facts, raw, spx, engine, out):
     for kind in ("events", "distributions", "dividends", "guides"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the MNST builder has no encoding for {kind}; decide one first")
+    # (2018-2021) a print's gross sales from the 10-Q or 10-K's own date: its exact figures replace the release's, every field re-derived
+    if any(p.get("gross_later") and p["gross_later"]["published"] <= as_of for p in facts["prints"]):
+        facts = copy.deepcopy(facts)
+        for p in facts["prints"]:
+            gl = p.get("gross_later")
+            if gl and gl["published"] <= as_of:
+                check_print(p)
+                p["raw"].update(gross_sales_k=gl["gross_sales_k"], gross_sales_prior_k=gl["gross_sales_prior_k"])
+                p.update(derived(p), sales_note=gl["sales_note"], gross_later_applied=True)
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -332,7 +350,7 @@ def build(as_of, facts, raw, spx, engine, out):
                f"{scopes}: {h['cloud_note']}, and Monster sells beverages, holding no on-premise hardware, storage, database or "
                "data-center business), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
     else:      # (2014-2017) from ECOMMERCE's live date: each live theme read on the vintage 10-K's own words (its `theme_notes`)
-        read = {"CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+        read = {"CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}      # (2018-2021) EV and CRYPTO
         if keys[0] != "OFFSHORE" or not set(keys[1:]) <= read or not h.get("theme_notes"):
             sys.exit(f"{as_of}: a disruption theme with no MNST reading is live ({keys}): decide its reading first")
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
@@ -354,7 +372,8 @@ def build(as_of, facts, raw, spx, engine, out):
     ids = (list(h["sources"]) + [facts["listing"]["source"]] + [p["source"] for p in prints]
            + [public[i - 1]["source"]] + ng_ids + split_ids + [x["source"] for x in bb]
            + [n["source"] for n in renames] + [x["source"] for x in moved]
-           + [x for p in prints for x in p.get("extra_sources", [])] + [x["source"] for x in succ])
+           + [x for p in prints for x in p.get("extra_sources", [])] + [x["source"] for x in succ]
+           + [p["gross_later"]["source"] for p in prints if p.get("gross_later_applied")])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": ("Yahoo Finance daily prices, MNST (the HANS history) and S&P 500, truncated at AS_OF"
                                                               if symbol == "HANS" else "Yahoo Finance daily prices, MNST and S&P 500, truncated at AS_OF"),
@@ -473,6 +492,12 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 ''' + (f"ISSUER_NOTE     = {R(issuer_note)}\n" if issuer_note else "")
+    if latest["promo_bp"] is None:      # (2018-2021) the promotional signal n/r: the None-tolerant copy of the engine
+        global ENGINE2_TEXT
+        if ENGINE2_TEXT is None:
+            with open(ENGINE2, encoding="utf-8") as fh:
+                ENGINE2_TEXT = fh.read()
+        engine = ENGINE2_TEXT
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
