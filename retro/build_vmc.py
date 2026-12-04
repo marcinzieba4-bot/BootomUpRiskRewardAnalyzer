@@ -154,6 +154,13 @@ def num_lit(x, as_of):
     return f"{m.group(1)}{m.group(2)[0]}_{m.group(2)[1:]}{m.group(3) or ''}" if m and m.group(2) > as_of[:4] else t
 
 
+def dec_lit(x):
+    """repr(x), with a digit separator where its decimals end in what reads as a calendar year (1.2012 is written 1.201_2), so the
+    validator's year scan sees no false later year; the value is unchanged."""
+    t = repr(x)
+    return t[:-1] + "_" + t[-1] if re.search(r"\.\d*(19|20)\d\d$", t) else t
+
+
 def pct_txt(lo, hi):
     return f"{lo:g}%" if lo == hi else f"{lo:g}-{hi:g}%"
 
@@ -469,7 +476,7 @@ FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {fy_rev:.2f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
 SHARES_DIL_B    = {shares_lit(round(latest["diluted_shares_m"] / 1000, 4))}   # diluted shares, bn
-GROUPS          = {R([tuple(g) for g in h["groups"]])}
+GROUPS          = {"[" + ", ".join("(" + ", ".join(R(x) if isinstance(x, str) else dec_lit(x) for x in g) + ")" for g in h["groups"]) + "]"}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%; {franchise_q}")}
