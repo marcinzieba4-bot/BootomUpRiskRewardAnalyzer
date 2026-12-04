@@ -38,6 +38,10 @@ recasting the FY2015 10-K a vintage of its own; core EPS and organic sales guide
 numeric diluted (all-in GAAP) EPS growth range is the year's EPS guide as published ('basis' GAAP with 'eps_growth', the 2008 rule: one-offs
 and discontinued operations in), converted on the base it names; organic sales words ('fy_org_words') keep BASE on the latest quarter;
 ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, read on each vintage's 10-K ('theme_reads', printed only once live).
+From 2018 (retro/README.md, "PG 2018-2021"): no new encoding; the 8-K of 2018-10-22 recasting the FY2018 10-K for ASU 2017-07 a vintage of
+its own; FY2019 at the company's core EPS ($4.52) beside its GAAP $1.43 (the Shave Care impairment); the FY2021 10-K omits Item 6, so its
+vintage takes the statements' three years and carries the rest; every fiscal year's core EPS growth range converted on the base it names;
+EV (from 2020-01-01) and CRYPTO (from 2020-10-21) read on each vintage's 10-K like the earlier themes.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. Every earnings 8-K of 2008-2009 was accepted before the open, except Q2 FY08's (2008-01-31 19:44 ET, after the
@@ -47,6 +51,7 @@ Output goes to staging/retrospective/PG until the series is added to the archive
 
 Usage
   python3 retro/build_pg.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_pg.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_pg.py 2008-05-01
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PG/<AS_OF>
 """
@@ -87,9 +92,9 @@ GUIDE_KINDS = {"eps": {"eps_guide", "basis", "note", "gaap_guide", "gaap_quote",
                        "growth_note"}, "fy_org_words": {"why"},
                "fy_org": {"org_pct"}, "fy_sales": {"sales_pct"}, "margin": {"step_bp", "note"}, "margin_words": {"why"},
                "q_org": {"quarter", "org_pct"}, "q_words": {"quarter", "why"}, "eps_words": {"why", "gaap_words"}}
-# the registry themes live by 2017-12-31 and P&G's reading of each (retro/README.md, "PG", "PG 2010-2013", "PG 2014-2017"): none covers its
-# business
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+# the registry themes live by 2021-12-31 and P&G's reading of each (retro/README.md, "PG", "PG 2010-2013", "PG 2014-2017", "PG 2018-2021"):
+# none covers its business
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
 # Yahoo's factors: the 2:1 splits of 1992-06-15, 1997-09-22 and 2004-06-21 (the 'splits' records); any later factor refuses the dates from it
 YAHOO_FACTORS = {"1992-06-15": 2.0, "1997-09-22": 2.0, "2004-06-21": 2.0}
 
