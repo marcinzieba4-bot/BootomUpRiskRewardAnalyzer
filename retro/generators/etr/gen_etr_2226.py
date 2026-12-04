@@ -721,9 +721,18 @@ for V in sorted(TENK):
     ev_extra = [full(p)[full(p).rfind(".", 0, m.start()) + 1:full(p).find(".", m.end()) + 1] for m in re.finditer("electric vehicle", full(p))]
     assert ev_extra or V == 2021, V
     ev_q = quote(p, ev[0]) if ev else quote(p, ev_extra[0].strip())
-    ai = [full(p)[full(p).rfind(".", 0, m.start()) + 1:full(p).find(".", m.end()) + 1].strip()
-          for m in re.finditer("artificial intelligence", full(p))]
-    ai_q = [quote(p, s) for s in ai[:2]]
+    AI_FRAGMENTS = ("the emergence of artificial intelligence (including machine learning), which may present ethical, security, legal, "
+                    "operational, or regulatory challenges",
+                    "the emergence of artificial intelligence (including machine learning), which may present increased electricity demand, "
+                    "as well as ethical, security, legal, operational, or regulatory challenges",
+                    "advances in artificial intelligence (including machine learning) technologies that could reduce the expected "
+                    "electricity demand for these technologies and data centers",
+                    "to provide power for new data centers being constructed to support artificial intelligence and other technology "
+                    "capabilities",
+                    "including threats fueled by artificial intelligence")
+    ai_q = [quote(p, x) for x in AI_FRAGMENTS if x in full(p)]          # clauses, quoted as fragments ('...')
+    n_ai = full(p).count("artificial intelligence")
+    assert bool(ai_q) == bool(n_ai), (V, "an artificial intelligence mention without a read clause")
     theme_reads = {
         "CLOUD": f"the FY{V} 10-K does not contain the word 'cloud' (asserted)",
         "ECOMMERCE": f"the FY{V} 10-K contains neither 'e-commerce' nor 'ecommerce' (asserted)",
@@ -737,8 +746,11 @@ for V in sorted(TENK):
         "CRYPTO": (f"the FY{V} 10-K contains none of 'crypto', 'bitcoin', 'blockchain' or 'digital currenc' (asserted): a scope of payments "
                    f"networks, banks, exchanges and remittance does not name an electric utility"),
         "GENAI": ((f"the FY{V} 10-K contains neither 'generative' nor 'artificial intelligence' (asserted)" if not ai_q else
-                   f"the FY{V} 10-K's artificial intelligence words are about others' data centers as new load for the Utility or about "
-                   f"technology risks ('" + "'; '".join(ai_q) + "'); 'generative' is absent (asserted)")
+                   f"the FY{V} 10-K uses 'artificial intelligence' {n_ai} times, about technology and cyber risks"
+                   + (" and about others' data centers as new load for the Utility" if V >= 2024 else "")
+                   + " ('... " + " ...'; '... ".join(ai_q) + f" ...'); 'generative' "
+                   f"is absent (asserted): AI is " + ("demand for Entergy's power and " if V >= 2024 else "") + "a risk to its own systems, "
+                   "not a substitute for its product")
                   + ": a scope of software seats, IT services and BPO hours does not name an electric utility"),
         "GLP1": (f"the FY{V} 10-K contains none of 'GLP-1', 'weight-loss', 'weight loss' or 'obesity' (asserted): a scope of snacks, "
                  f"beverages and sleep-apnea, diabetes and cardio devices does not name an electric utility")}
