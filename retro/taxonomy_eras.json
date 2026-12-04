@@ -4425,6 +4425,36 @@
     "first_seen": "2025-03-20",
     "approx": true,
     "note": "a BMW display and operating system (BMW 2022-2026); the earliest BMW report reached by the BMW sessions that names it is the BMW Group Report 2024 (released 20 March 2025 by the BMW Group Report 2023's financial calendar); an upper bound, so approx"
+   },
+   {
+    "term": "Edison Energy Group",
+    "first_seen": "2014-09-17",
+    "approx": true,
+    "note": "Edison International's later commercial energy services business (EIX); the earliest file date in EDGAR full-text search results for filings under CIK 827052 (from 2001; none before it in a search ending the day before); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Pathway 2045",
+    "first_seen": "2019-10-29",
+    "approx": true,
+    "note": "Edison International's later decarbonization analysis (EIX); the earliest file date in EDGAR full-text search results for filings under CIK 827052 (from 2001; none before it in a search ending the day before); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Thomas Fire",
+    "first_seen": "2018-02-22",
+    "approx": true,
+    "note": "the December 2017 Southern California wildfire (EIX); the earliest file date in EDGAR full-text search results for filings under CIK 827052 (from 2001; none before it in a search ending the day before); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Woolsey Fire",
+    "first_seen": "2019-02-28",
+    "approx": true,
+    "note": "the November 2018 Southern California wildfire (EIX); the earliest file date in EDGAR full-text search results for filings under CIK 827052 (from 2001; none before it in a search ending the day before); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Wildfire Fund",
+    "first_seen": "2019-04-30",
+    "approx": true,
+    "note": "California's 2019 wildfire fund (EIX); the earliest file date in EDGAR full-text search results for filings under CIK 827052 (from 2001; none before it in a search ending the day before); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }
