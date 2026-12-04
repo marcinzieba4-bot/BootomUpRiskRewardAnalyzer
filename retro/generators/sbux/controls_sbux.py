@@ -9,7 +9,8 @@ after it changes (a fact that changes nothing is 'inert').
 Each print's total net revenues are raised by $50M (its raw figure, the derived fields re-derived) and its quarter EPS by $0.01, each
 Q4 print's full-year EPS by $0.10, each vintage's last-year EPS and revenue, each fiscal-year EPS range by $0.10, each fiscal-year
 revenue growth guide and each quarter's revenue guide by 5 points, and each withdrawal is undone; from 2010 each operating margin
-target by one point (a level) or 100bp (a step) and each dividend rate by $0.05 a quarter.
+target by one point (a level) or 100bp (a step) and each dividend rate by $0.05 a quarter; from 2018 each fiscal-year revenue guide in
+dollars by $1 billion.
 """
 import argparse
 import contextlib
@@ -89,6 +90,9 @@ for i, g in enumerate(facts0["guides"]):
     if g.get("rev_guide_pct") is not None:
         cs.append((f"FY{g['fy']} revenue growth guide of {g['published']} ({g['doc']}), +5 points", g["published"],
                    lambda f, i=i: f["guides"][i].update(rev_guide_pct=[x + 5 for x in f["guides"][i]["rev_guide_pct"]])))
+    if g.get("rev_guide_usd_b") is not None:                     # (SBUX 2018-2021) a dollar revenue range: +$1 billion
+        cs.append((f"FY{g['fy']} revenue guide in dollars of {g['published']} ({g['doc']}), +$1B", g["published"],
+                   lambda f, i=i: f["guides"][i].update(rev_guide_usd_b=[x + 1.0 for x in f["guides"][i]["rev_guide_usd_b"]])))
     if g.get("q_rev_growth") is not None:
         cs.append((f"{g['quarter']} revenue guide of {g['published']} ({g['doc']}), +5 points", g["published"],
                    lambda f, i=i: f["guides"][i].update(q_rev_growth=[x + 5 for x in f["guides"][i]["q_rev_growth"]])))

@@ -4283,6 +4283,26 @@
     "note": "a Starbucks original series (SBUX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 829224, 1 hit): the Q4 FY16 release, 8-K 0000829224-16-000078 accepted 2016-11-03 16:06 ET (after the close)"
    },
    {
+    "term": "Global Coffee Alliance",
+    "first_seen": "2018-05-08",
+    "note": "Starbucks' licensing alliance with Nestlé (SBUX 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 829224, 47 hits, sorted by filing date): the 8-K 0001193125-18-154644 accepted 2018-05-07 17:02 ET (after the close); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Growth at Scale",
+    "first_seen": "2018-07-27",
+    "note": "a Starbucks strategy name (SBUX 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 829224, 34 hits, sorted by filing date): the Q3 FY18 release, 8-K 0000829224-18-000033 accepted 2018-07-26 16:07 ET (after the close); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Starbucks Pickup",
+    "first_seen": "2020-01-29",
+    "note": "a Starbucks store format (SBUX 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 829224, 6 hits, sorted by filing date): the Q1 FY20 release, 8-K 0000829224-20-000008 accepted 2020-01-28 16:12 ET (after the close); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Trade Area Transformation",
+    "first_seen": "2021-04-28",
+    "note": "a Starbucks store-portfolio program (SBUX 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 829224, 3 hits, sorted by filing date): the Q2 FY21 release, 8-K 0000829224-21-000051 accepted 2021-04-27 16:08 ET (after the close); no model of any ticker dated before it contains it"
+   },
+   {
     "term": "iX3",
     "first_seen": "2019-03-20",
     "approx": true,

@@ -51389,6 +51389,178 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md` (the 2014-2017 section): hypotheses, never inputs.
 
+### SBUX 2018-2021
+
+The owner asked for 2018-2021 ("same rules as before"); the code is branch `claude/admiring-rubin-al3jjp` at 7f9da282 (SBUX 2008-2017
+merged and re-checked), built on `claude/sbux-retro-2018-2021` in a new session without opening the 2008-2017 outcomes, SERIES.md or
+FINDINGS.md. A full-data batch: on 2026-12-04 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name
+("BottomUpRetro research-bot"), and EDGAR full-text search (`efts.sec.gov`) answered too. The fact sheet only gains facts:
+`gen_sbux_1821.py` appends to the 2008-2017 sheet and asserts every earlier source, vintage, print, guide, dividend, split, one-off test,
+the rule-T block and every other earlier key unchanged (this range's readings go to keys of their own ending in `_1821`; `--check`
+reproduces the committed sheet byte for byte; it reads only the 2018-2021 filings and takes the 2008-2017 part from the committed sheet).
+209 weekly dates, 2018-01-05 to 2021-12-31, none refused; the 524 models of 2008-2017 rebuild byte-identical. Yahoo's SBUX series has no
+split or other factor from 2016 to the build date (the 2015 split is its last), so nothing new is encoded for prices.
+
+```bash
+python3 retro/tools/edgar.py fetch 829224 DIR --from 2017-12-01 --to 2021-12-31 --forms 8-K 10-K 10-Q 10-K/A 8-K/A
+python3 -I retro/generators/sbux/gen_sbux_1821.py DIR           # appends 2018-2021; --check compares with the committed sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_sbux_1821.json  # 435/435
+python3 retro/build_sbux.py --weekly 2018-01-01 2018-12-31      # 53 dates
+python3 retro/build_sbux.py --weekly 2019-01-07 2019-12-31      # 52 (the week of 2018-12-31 is 2018's)
+python3 retro/build_sbux.py --weekly 2020-01-06 2020-12-31      # 52 (the week of 2019-12-31 is 2019's)
+python3 retro/build_sbux.py --weekly 2021-01-04 2021-12-31      # 52
+python3 retro/generators/sbux/controls_sbux.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 --built
+python3 retro/generators/sbux/sens_sbux_1821.py SCRATCH
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c SBUX; done
+```
+
+Read, by the session's model directly with no delegated transcription: the five-year selected data of the FY2018-FY2020 10-Ks and the
+FY2021 10-K's statement of earnings (its Item 6 is "[Reserved]"), the four 10-Ks' statements of earnings, segment notes, cash flow
+statements, Item 1 openings and store summaries, competition and information-technology risk sentences, Item 5 dividend sentences and
+MD&A outlook paragraphs; the sixteen earnings releases of Q1 FY18 to Q4 FY21 (statements of earnings, comparable store sales (the table
+to Q4 FY18, the highlights from Q1 FY19), store data, balance sheets, the targets and guidance sections, the reconciliations of GAAP to
+non-GAAP measures); the MD&A 'Fiscal 2018 — Financial Outlook for the Year' of the three FY2018 10-Qs (the 10-Qs of Q1 FY19 to Q3 FY21
+have no outlook section, asserted); the 8-Ks of 2018-01-03 (the East China closing), 2018-05-07 (the Nestlé agreement), 2018-06-19 (the
+dividend increase and the Q3 FY18 comparable store sales estimate), 2018-08-28 (the Nestlé closing), 2020-03-05 (China), 2020-04-08 (the
+preliminary Q2 FY20 EPS and the withdrawal), 2020-06-10 (the preliminary fiscal 2020 estimates) and 2021-01-07 (the reaffirmation); and
+every other 8-K of December 2017 to December 2021 by its item text (officer, director, meeting, debt and credit-agreement 8-Ks).
+**Not read:** the investor presentations and investor days (June 2018, December 2018, December 2020: not filed), the conference calls
+and the targets the releases point to on the website, the 10-Qs' statements (each release prints the quarter), the proxy statements.
+Each source's date comes from EDGAR's acceptance time (every release, 10-K and 10-Q after 16:00 ET, so the next trading day; the 8-Ks of
+2018-08-28 and 2020-06-10 before the open, their own day); the source ids are `SB88`-`SB118`. Decided on 2026-12-04, before any 2018-2021
+model was built or any outcome computed:
+
+- **The company and the calendar.** Starbucks Corporation, NASDAQ: SBUX, on every date (each 10-K: "Formed in 1985, Starbucks
+  Corporation’s common stock trades on the NASDAQ Global Select Market (“NASDAQ”) under the symbol “SBUX.”", "Nasdaq" from the FY2021
+  10-K; no `company_names`). Fiscal 2021 is a 53-week year ending 2021-10-03 ("Fiscal year 2021 included 53 weeks, with the 53rd week
+  falling in the fourth fiscal quarter."), as published: the Q4 FY21 print is a 14-week quarter against a 13-week one (+31.3%; the
+  release's "22% on a 13-week basis" in its note); the year ends of fiscal 2018-2021 are dated from the Q4 releases that first state them.
+- **History: GAAP every year** (FY18 $3.24, FY19 $2.92, FY20 $0.79, FY21 $3.54), as the releases' non-GAAP EPS still removes the
+  acquisition-related items, which include the "ongoing amortization expense of acquired intangible assets" of East China and Starbucks
+  Japan, an expense that recurs (the reading of fiscal 2015-2017; the non-GAAP $2.42, $2.83, $1.17 and $3.24 shown only); each year from
+  the latest filing that reports it, the ten fiscal years to the latest one; FY2009-FY2011, FY2013 and FY2014 keep the company's figures
+  decided in 2008-2017 (FY2014's $2.66 asserted against the FY2018 10-K's GAAP $1.35, i.e. $2.71 before the split). No year of the range is
+  restated (the 10-Ks agree on every year two of them print, asserted). **One-off tests** on each Q4 release's listed per-share items (the
+  acquisition-related transaction and integration line, which holds the recurring amortization, left out, as in 2014-2017; each
+  reconciliation asserted to add up): **fiscal 2018 is the closest case**: the East China acquisition gain $(0.99), the Taiwan and Tazo
+  sales $(0.36), restructuring, the Tax Act, the U.S. stock award and the Nestlé costs net to $(0.99), 44.0% of the year's $2.25 without
+  them, under the half the mirror of the AAPL FY2002 test needs, so FY2018 is kept at GAAP $3.24 (no filing prints its EPS excluding only
+  these items); fiscal 2019 $(0.30) (11.5%: the gain on the sale of certain retail operations), 2020 $0.17 of charges (17.7%; the
+  COVID-19 effects are operating results the releases list as no item), 2021 $(0.51) (16.8%: the $0.73 South Korea JV gain): no other
+  year near the tests.
+- **Quarters** GAAP throughout (the releases' non-GAAP quarters also remove the recurring amortization): Q1 FY18's $1.57 with the East
+  China gain against $0.51, Q3 FY20's $(0.58) loss, Q3 FY21's $0.97 against it (EPS growth on the year-ago loss's absolute value, the CAT
+  rule), Q4 FY21 a 14-week quarter, as published. Consolidated comparable store sales from each release's comparable store sales table to
+  Q4 FY18 and, as the releases from Q1 FY19 print no consolidated table, from the highlights' own sentence ("Global comparable store sales
+  increased 4%", "declined 40%"; the full-year figures asserted against the 10-Ks). East China in the figures from the Q1 FY18 release
+  (closed 2017-12-31), the Nestlé Global Coffee Alliance from the Q4 FY18 release (closed 2018-08-26; the up-front payment amortized as
+  revenue as the company accounts for it), the Taiwan, Tazo, Brazil, Thailand, France, Netherlands and South Korea sales and the Teavana
+  closures as published; the 2018 Nestlé agreement was text until it closed.
+- **Current-FY EPS: the latest fiscal-year GAAP EPS range's midpoint** after the last withdrawal of the field (the earnings releases
+  print targets again from Q1 FY18). FY2018: $3.32-3.36 with the East China gain (Q1 FY18 release, the Q1 and Q2 10-Qs, Q2 FY18), then
+  $3.26-3.28 (Q3 FY18 release and 10-Q); the 8-K of 2018-08-28's "negatively impact both fiscal year 2018 GAAP and non-GAAP EPS guidance
+  ranges by $0.02 to $0.03 each" is an effect, not a range (the CRM Jigsaw reading), so $3.26-3.28 stands. FY2019: $2.32-2.37 (Q4 FY18,
+  Q1 FY19), $2.40-2.44, $2.86-2.88 (with the retail-sale gains, as published); the FY2018 10-K's "GAAP full-year diluted earnings per
+  share is expected to decrease" is words. FY2020: $2.84-2.89 (Q4 FY19; the Q1 FY20 release's "unchanged ... which excludes any impact of
+  the coronavirus" words), **withdrawn by the 8-K of 2020-04-08** ("we are withdrawing our guidance for fiscal 2020": `withdrawn`, the
+  existing rule), so FY19's $2.92 stands on 9 dates, then $0.33-0.73 (the 8-K of 2020-06-10's projected reconciliation, its fiscal-year
+  column) and $0.50-0.65 (Q3 FY20). FY2021: $2.34-2.54, $2.42-2.62, $2.65-2.75, $2.97-3.02, each with the 53rd week's $0.10, as
+  published (the 8-K of 2021-01-07's reaffirmation words; the December 16, 2020 investor day not filed). FY2022: the Q4 FY21 release
+  points to the call ("will introduce fiscal year 2022 financial targets during its Q4 FY21 earnings conference call"), so FY21's $3.54
+  stands on the last 10 dates (the rollover rule). The non-GAAP ranges are shown only.
+- **Forward revenue growth.** The next quarter's revenue guide where one is given: the Q3 FY20 release's "Consolidated revenue decline of
+  10% to 15% for Q4" (BASE -15% to -10% on the 13 dates to the Q4 FY20 print). Else the fiscal-year guide: fiscal 2018 "approximately
+  9-11%" with East China and the streamlining (Q1 FY18 release, Q1 and Q2 FY18 10-Qs; "high single digits" words keep it); fiscal 2019
+  5% to 7%, then "approximately 7%"; fiscal 2020 6% to 8% until the withdrawal; **fiscal 2021's dollar ranges** ($28.0-29.0B, $28.5-29.3B,
+  $29.1-29.3B, each "inclusive of a $500 million impact attributable to the 53rd week") read as growth on fiscal 2020's $23,518.0M, the
+  figure the Q4 FY20 release prints (`rev_guide_usd_b`, `rev_base_usd_b`, new in `build_sbux.py`, which derives the growth: +19.1% to
+  +23.3%, then +21.2% to +24.6%, +23.7% to +24.6%; the UNH, LLY and HON rule), as published, 53 weeks against 52. Else the latest quarter's
+  revenue growth (fiscal 2020 after the withdrawal; fiscal 2022: Q4 FY21's +31.3%, 14 weeks against 13, as published). BASE adds the
+  vintage's net buyback.
+- **The guided margin step:** none to fiscal 2020 (the margin outlooks are words: "decline moderately", "down moderately", "improving
+  modestly"; the Q4 FY19 release's "Consolidated operating income growth of 8% to 10%" is measured against fiscal 2019's non-GAAP
+  operating income, a non-GAAP component, display only); fiscal 2021's "Consolidated GAAP operating margin of 14% to 15%", then 15% to 16%
+  and "approximately 17%" are levels (`op_margin_guide_pct`, the fiscal 2010 encoding).
+- **Dividends** from the filing that first states each rate as declared: $0.36 a quarter (the 8-K of 2018-06-19, dated 2018-06-20),
+  $0.41 (Q4 FY19 release), $0.45 (Q4 FY20 release; declared September 30, 2020, first stated there), $0.49 (Q4 FY21 release).
+- **Signals and thresholds unchanged:** the FY2007 10-K's four growth rates and the operating margin, rule T over fiscal 1998-2007
+  (frozen).
+- **Durability: DURABLE.** No FY2018-FY2021 10-K uses the word cyclical (asserted).
+- **Live themes, each read on the vintage 10-K's own words (`theme_reads`), all out of scope:** CLOUD: from the FY2018 10-K each 10-K
+  contains one "cloud" ("whether cloud-based or hosted in proprietary servers"), about Starbucks' own and its partners' information
+  technology systems: a user of cloud services, not the on-premise hardware, storage or outsourcing the scope names (new: the builder
+  reads a 10-K's CLOUD reading where the 10-K names the cloud); ECOMMERCE: the FY2018-FY2019 10-Ks' one "e-commerce" is the closure of
+  Starbucks' own e-commerce business, the FY2019-FY2020 10-Ks' one "Amazon" a Starbucks officer's seat on Amazon.com, Inc.'s board;
+  STREAMING: no 10-K contains the word; ENERGY_TRANSITION: no reserves or refinery, the climate words about the coffee supply and (FY2021)
+  greenhouse gas regulation costs; **EV** (live 2020-01-01) and **CRYPTO** (live 2020-10-21): no 10-K contains "electric vehicle",
+  crypto, bitcoin, blockchain or digital currency (asserted), and a coffee retailer is none of the businesses their scopes name. The
+  watch list stays empty.
+- **Anachronism list:** Global Coffee Alliance (2018-05-08), Growth at Scale (2018-07-27), Starbucks Pickup (2020-01-29) and Trade Area
+  Transformation (2021-04-28) join `taxonomy_eras.json`, each dated from the earliest EDGAR full-text search hit under CIK 829224 (sorted
+  by filing date); no model of any ticker contains any of them.
+- **Adds nothing:** the store, comparable store sales, capital expenditure, tax-rate, interest, segment margin and Channel Development
+  targets, the quarterly EPS targets (Q1 FY21, Q2 FY21, Q4 FY20) and the preliminary Q2 FY20 EPS (display only), the 8-K of 2020-03-05's
+  China estimates, the long-term G&A target, the repurchase authorizations and the 2021 $20 billion capital-return commitment, the debt
+  and credit-agreement 8-Ks, the officer and director 8-Ks.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Its year check warns on 87 dates, all false: decimal digits of a figure (FY_REVENUE_B
+  26.2027, 25.2097, SHARES_DIL_B 1.2056, a sales_b of 6.2031) and the quoted 'fiscal 2022' of the Q4 FY21 release and the FY2021 10-K on
+  the 10 dates from 2021-10-29.
+- **Generator:** every figure is read from its own labelled row (each identity asserted: the four 10-Ks agree on every year two of them
+  print, each statement's revenue, operating income and EPS against its five-year data, each Q4 release's year against the 10-K that
+  follows, each year-ago revenue and EPS against the year-ago release, each release's full-year comparable store sales against the 10-K,
+  each one-off reconciliation adding up); 435 strings checked word for word against their own filings (435/435); `--check` regenerates
+  the sheet byte for byte.
+- **Controls** (`controls_sbux.py`, now with a $1 billion bump of each dollar revenue guide): each print's revenue and quarter EPS, each
+  Q4 print's full-year EPS, each vintage's last year, each fiscal-year EPS range, revenue guide (in percent, in dollars, the Q4 FY20
+  quarter guide), margin level, the withdrawal and each dividend rate: 63 controls, none changes an earlier date, all 63 change dates
+  from their publication on (none inert).
+- **Scans:** `leak_scan.py`: 0 hits in 109,743 (model, later token) pairs; the positive control finds the latest print's own token in all
+  209 models. `forward_refs.py`: 8 hits in 86 facts, each a guide's own fiscal-year label (fiscal 2019 in the FY2018 10-K's outlook,
+  fiscal 2022 in the Q4 FY21 release and the FY2021 10-K). `selftext.py` (with `--allow SB "CRM Jigsaw"`, a source prefix and a method reference): 6 misses in 1,098 tokens against 67 dated filings, none a leak: the Q1 FY18 print's previous-quarter revenue $5,698.3M and its next-print month 'April' (both from the 2017 filings of an earlier batch, not in this download) and 'Kraft' in the four vintages' carried note on FY2013 (the 2013 filings). A first draft's Q4 FY21 note said "South
+  Korea JV" (`selftext.py`, reworded to the release's "South Korea joint venture") before any outcome.
+- **Regression:** the 524 models of 2008-2017 rebuild byte-identical after every builder change.
+- **Firewall** (after the build was committed, before any outcome): 0 files changed and no planted text at all 35 cutoffs (524 to 733 dates each). The SBUX plants gain, for this range, a planted
+  dollar revenue range and base note on every copied dollar guide, and the later vintage's CLOUD, EV and CRYPTO readings (`firewall.py`,
+  the SBUX block only). The cutoffs are: `2018-01-04 2018-01-05 2018-01-26 2018-02-01 2018-04-27 2018-05-02 2018-05-08 2018-06-20
+  2018-07-27 2018-08-01 2018-08-28 2018-11-02 2018-11-19 2019-01-25 2019-04-26 2019-07-26 2019-10-31 2019-11-18 2020-01-01 2020-01-29
+  2020-03-06 2020-04-09 2020-04-29 2020-06-10 2020-07-29 2020-10-21 2020-10-30 2020-11-13 2021-01-08 2021-01-27 2021-04-28 2021-07-28
+  2021-10-29 2021-11-22 2022-01-01` (every print, 10-K, 10-Q and 8-K date of the range, the two themes' live dates and the range's ends).
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 98, CHEAP 74, FAIR 37 of 209 dates; BUY 109, ACCUMULATE 38, WATCHLIST 37, AVOID 25.** RICH on the 3 dates of January 2018
+  (FY17's $1.97 standing), CHEAP from the Q1 FY18 print to 2018-10-26 (FY18E $3.34 with the East China gain), RICH from the Q4 FY18 print
+  to 2020-02-21 (FY19E $2.345 to $2.87, FY20E $2.865), FAIR on 2020-02-28 and CHEAP on the 8 dates of March-April 2020 (the price falling
+  on FY20E $2.865, then on FY19's $2.92 after the withdrawal), RICH on the 26 dates from the Q2 FY20 print to 2020-10-23 (FY20E $0.53 and
+  $0.575), then FAIR from the Q4 FY20 print to 2021-05-07 and CHEAP and FAIR alternating to the year's end (FY21E $2.44 to $2.995 with the
+  guided margin level, then FY21's $3.54).
+- **BEAR** is the 0% cap to the Q4 FY19 print, then fiscal 2019's -9.9%/yr, and from the Q4 FY20 print fiscal 2020's -72.9%/yr ($2.92 to
+  $0.79), the worst year in every ten-year history after it.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline; no outcome consulted;
+`sens_sbux_1821.py`): **the frozen signals are the largest calls:** every data signal at its XBULL value moves 86 classes, at its BEAR
+value 61. Of this batch's own readings, **fiscal 2021's GAAP operating margin ranges as a guided level** move 52 classes (without them
+33 FAIR and 19 CHEAP dates of 2020-10-30 to 2021-10-22 become RICH), the largest; the non-GAAP EPS from fiscal 2018 18 classes and 61
+tiers; a five-year P/E window 16; **FY2018 at a derived $2.25** (the mirror test's closest case, its ranges less the East China gain) 14
+classes and 45 tiers (12 of 2018's CHEAP dates to RICH); Q4 FY21's revenue growth at the 13-week 22% 9; the fiscal 2020 withdrawal unread
+1; the 8-K of 2020-06-10's range unused 0 (7 tiers); the fiscal 2021 dollar ranges on a 52-week basis 0 (9 tiers); no dividend increase 0.
+
+Judgement calls that could carry hindsight:
+- FY2018 kept at GAAP $3.24 with the East China, Tazo and Taiwan gains (44.0% of the year without them, under the mirror test's half; a
+  derived $2.25 moves 14 classes), and GAAP every year as the non-GAAP measure removes the recurring amortization (non-GAAP moves 18);
+- fiscal 2021's GAAP operating margin ranges read as a guided level (52 classes), its dollar revenue ranges as growth on fiscal 2020,
+  53 weeks against 52 (0 classes), and the Q4 FY21 print's 14-week growth used as published for BASE (9 classes);
+- the 8-K of 2018-08-28's stated $0.02-0.03 effect on the fiscal 2018 ranges read as words, not a range; the Q4 FY19 release's non-GAAP
+  operating income growth not turned into a margin step; the 8-K of 2020-06-10's projected fiscal-year column read as a guide (0 classes);
+- consolidated comparable store sales from the highlights' sentence from Q1 FY19 (the releases print no consolidated table);
+- ECOMMERCE, CLOUD, EV and CRYPTO read as out of scope for a coffee retailer (untested: the SBUX engine has no theme factor);
+- the signals, still the FY2007 10-K's risk-factor growth rates, chosen in 2008 by a builder who knows the decade that followed;
+- the parts of the filings listed above as not read (a guide given only on a call or at an investor day would be missed: the fiscal 2022
+  targets, the June 2018 investor presentation's fiscal 2018 details, the December 2020 investor day).
+
+The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md` (the 2018-2021 section): hypotheses, never inputs.
+
 ## BMW (Bayerische Motoren Werke Aktiengesellschaft): the sixty-fourth ticker, in staging, built from 2016-03-18 (2008-2017 requested; every date before refused: data reachability)
 
 The BMW series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

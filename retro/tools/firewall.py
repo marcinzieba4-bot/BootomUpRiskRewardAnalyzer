@@ -96,6 +96,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2010-2013: margin targets, dividends, later notes planted too)
     python3 retro/tools/firewall.py 2018-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2014-2017: the split-adjusted guide, outlook-elsewhere words and theme readings planted too)
+    python3 retro/tools/firewall.py 2022-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2018-2021: the dollar revenue guides, the CLOUD, EV and CRYPTO readings planted too)
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
     python3 retro/tools/firewall.py 2021-03-01 BMW          # BMW 2018-2021: also a planted outlook base, bound and revision, EV event, EV words and CRYPTO reading
     python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
@@ -2641,6 +2642,8 @@ try:
                 x.update(op_margin_guide_pct=[-99.0, -98.0])
             if g.get("op_margin_step_bp") is not None:
                 x.update(op_margin_step_bp=[-999.0, -998.0])
+            if g.get("rev_guide_usd_b") is not None:          # (SBUX 2018-2021) a dollar revenue range on its stated base
+                x.update(rev_guide_usd_b=[0.01, 0.02], rev_base_note="PLANTED")
             for k in ("eps_words", "eps_bound", "rev_words", "margin_words", "display", "outlook_elsewhere"):   # (2014-2017: outlook_elsewhere)
                 if k in x:
                     x[k] = "PLANTED"
@@ -2684,7 +2687,7 @@ try:
                  listing_quote="PLANTED", published_note="PLANTED", eps_notes={"2099": "PLANTED"},
                  eps_published={**v["eps_published"], "2099": later})
         if "theme_reads" in v:     # (SBUX 2014-2017) the live themes' readings and the reclassification note of the later vintage
-            v["theme_reads"] = {k: "PLANTED" for k in v["theme_reads"]}
+            v["theme_reads"] = {k: "PLANTED" for k in v["theme_reads"]}   # (SBUX 2018-2021: CLOUD, EV and CRYPTO too)
         v["reclass_note"] = "PLANTED"
         v["eps_normalized"] = {y: 0.01 for y in v["eps_normalized"]}
         v["revenue_usd_b"] = {**{y: 0.01 for y in v["revenue_usd_b"]}, "2099": 0.01}

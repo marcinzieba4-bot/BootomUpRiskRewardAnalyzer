@@ -57,6 +57,14 @@ from it and share counts multiplied by 2, and a guide stated on the split-adjust
 Q2 FY17 release) gives no field and withdraws nothing (the ADBE reading); ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are
 read on the vintage 10-K's own words ('theme_reads'), all out of scope.
 
+From 2018 (retro/README.md, "SBUX 2018-2021"; decided before any 2018-2021 model was built or scored): GAAP every year still (the
+releases' non-GAAP measures remove the recurring amortization of the acquired intangibles), fiscal 2018 at $3.24 with the East China,
+Tazo and Taiwan gains (its listed items 44% of the year's EPS without them, under the mirror test's half); a fiscal-year revenue guide in
+dollars ('rev_guide_usd_b', fiscal 2021) is read as growth on the last full year's revenue the guide's own release prints
+('rev_base_usd_b'; the UNH, LLY and HON rule), the builder deriving the growth range; the fiscal 2020 withdrawal (the 8-K of 2020-04-08)
+is the existing 'withdrawn' rule; EV and CRYPTO, live from 2020, and CLOUD (from the FY2018 10-K, whose IT-system words name the cloud)
+are read on the vintage 10-K's own words ('theme_reads'), all out of scope.
+
 Output goes to staging/retrospective/SBUX until the series is added to the archive (--out archive/retrospective/SBUX).
 
 Usage
@@ -100,7 +108,9 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "note", "display", "display_qu
               # 2010 non-GAAP range) or an improvement in basis points over the last full year's margin (fiscal 2011 on)
               "op_margin_guide_pct", "op_margin_step_bp", "margin_quote",
               # (SBUX 2014-2017) a range stated on a later split's basis before it is effective; targets given only on the call
-              "split_basis", "outlook_elsewhere", "outlook_elsewhere_quote"}
+              "split_basis", "outlook_elsewhere", "outlook_elsewhere_quote",
+              # (SBUX 2018-2021) a fiscal-year revenue guide in dollars, read as growth on the stated last full year's revenue
+              "rev_guide_usd_b", "rev_base_usd_b", "rev_base_note", "rev_usd_quote"}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"rev": (17, 20, 24, 34), "comps": (4, 5, 7, 10), "stores": (13, 19, 24, 40), "eps": (-46, -11, 23, 88),
                      "op_margin": (-250, -100, 60, 110)}
@@ -177,6 +187,9 @@ def check_guide(g):
             assert g[k][0] <= g[k][1], (g["doc"], k)
     if g.get("q_rev_growth") is not None:
         assert g.get("quarter"), g["doc"]
+    if g.get("rev_guide_usd_b") is not None:      # (SBUX 2018-2021) a dollar range on a stated base; the builder derives the growth
+        assert g["rev_guide_usd_b"][0] <= g["rev_guide_usd_b"][1] and g["rev_base_usd_b"] > 0 and g.get("rev_usd_quote"), g["doc"]
+        assert g.get("rev_guide_pct") is None, (g["doc"], "a dollar guide's growth is derived, not stated")
     for f in g.get("withdrawn", []):
         assert f in ("eps_guide", "rev_guide_pct"), (g["doc"], f)
     assert not ("op_margin_guide_pct" in g and "op_margin_step_bp" in g), (g["doc"], "a level or a step, not both")
@@ -275,6 +288,10 @@ def build(as_of, facts, raw, spx, engine, out):
         assert v["fiscal_year"] == "ends on the Sunday closest to September 30"
         assert "eps_excluded" not in v and "eps_first_excluded" not in v, "an excluded year needs its encoding first"
     facts, split_ids = on_basis(facts, as_of)
+    for g in facts["guides"]:      # (SBUX 2018-2021) a dollar revenue guide as growth on its stated base (on the deep copy on_basis made)
+        if g.get("rev_guide_usd_b") is not None:
+            g["rev_guide_pct"] = [round((x / g["rev_base_usd_b"] - 1) * 100, 2) for x in g["rev_guide_usd_b"]]
+            g["rev_quote"] = g["rev_usd_quote"]
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -387,7 +404,9 @@ def build(as_of, facts, raw, spx, engine, out):
             else [f"no {fy_now} EPS figure in numbers (withdrawn: '{ge_wd['withdrawn_quote']}', {ge_wd['doc']})"] if ge_wd
             else [f"no {fy_now} EPS guide in numbers yet"])
     bits += [f"EPS words, no field: '{g.get('eps_words') or g.get('eps_bound')}' ({g['doc']})" for g in words]
-    bits += ([f"revenue growth {pct_rng(gr['rev_guide_pct'])} ('{gr['rev_quote']}', {gr['doc']})"] if gr
+    bits += ([f"revenue growth {pct_rng(gr['rev_guide_pct'])} ('{gr['rev_quote']}', {gr['doc']}"
+              + (f"; ${gr['rev_guide_usd_b'][0]:g}-{gr['rev_guide_usd_b'][1]:g}B read as growth on {gr['rev_base_note']}, the UNH, LLY "
+                 "and HON rule" if gr.get("rev_guide_usd_b") else "") + ")"] if gr
              else [f"no {fy_now} revenue figure (withdrawn: '{gr_wd['withdrawn_quote']}', {gr_wd['doc']})"] if gr_wd
              else [f"no {fy_now} revenue guide in numbers"])
     bits += [f"revenue words, no field: '{g['rev_words']}' ({g['doc']})" for g in fy_guides if g.get("rev_words")]
@@ -462,7 +481,8 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  the operating margin as fixed store costs deleverage.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    read = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]     # (SBUX 2014-2017) the last three read in 2014-2017
+    read = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",     # (SBUX 2014-2017) the last three read in 2014-2017
+            "EV", "CRYPTO"]                                                         # (SBUX 2018-2021) read in 2018-2021
     if [k for _, k, _ in live] != read[:len(live)]:
         sys.exit(f"{as_of}: {[k for _, k, _ in live]} live: the SBUX builder has an encoding for {read} alone; decide the others first")
     if len(live) == 1:
@@ -476,10 +496,14 @@ def build(as_of, facts, raw, spx, engine, out):
                f"{h['published_note']} does not contain the word cloud), so the watch list is empty and these words stay here (the PEP "
                "obesity rule)")
     else:      # (SBUX 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION live from 2015: each read on the vintage 10-K's own words
-        assert h.get("cloud_absent") and all(k in h.get("theme_reads", {}) for _, k, _ in live[2:]), (as_of, "a live theme unread")
+        assert (h.get("cloud_absent") or "CLOUD" in h.get("theme_reads", {})) and all(k in h.get("theme_reads", {}) for _, k, _ in live[2:]), \
+            (as_of, "a live theme unread")
+        cloud_txt = (f"; Starbucks sells coffee in its own and licensed stores, and the {h['published_note']} does not contain the word cloud; "
+                     if h.get("cloud_absent") else      # (SBUX 2018-2021) the 10-K's cloud words, read like the other themes
+                     f"; Starbucks sells coffee in its own and licensed stores; CLOUD read on the {h['published_note']}: {h['theme_reads']['CLOUD']}; ")
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a coffee retailer on this date: "
                + "; ".join(f"{k} (from {lf}) is scoped to '{sc}'" for lf, k, sc in live)
-               + f"; Starbucks sells coffee in its own and licensed stores, and the {h['published_note']} does not contain the word cloud; "
+               + cloud_txt
                + "; ".join(f"{k} read on the {h['published_note']}: {h['theme_reads'][k]}" for _, k, _ in live[2:])
                + "; so the watch list is empty and these words stay here (the PEP obesity rule)")
     cat4 = (f"(4) Net new stores — {latest['stores']:,} open, {latest['stores_pct']:+.1f}% YoY in {latest['quarter']} "
