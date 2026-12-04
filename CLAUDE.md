@@ -2496,7 +2496,7 @@ touching either directory.
   2009-12-04); the signals at BEAR move 42 classes, a five-year window 18, no EPS guide 13, GAAP throughout 7, the dis-synergies reading 4,
   FY1997 kept 0; any ETR profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and the root's live models
   is a 2026 analysis, never an input; the VMC, AWK and EIX batches are separate (retro/README.md, "ETR").
-  EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2009-12-31 so far),
+  EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-04): the WMB
   machinery (`build_eix.py`, `eix_engine.py.tmpl`, `retro/generators/eix/`) for the holding company of Southern California Edison (a
   regulated electric utility) and Edison Mission Group (competitive generation and Edison Capital); SCE's own securities are never priced,
@@ -2512,6 +2512,20 @@ touching either directory.
   EMG's two FY2006 10-K values); DURABLE, no live theme; dividends $0.29 to $0.31 a quarter; "Edison Energy Group", "Thomas Fire", "Woolsey
   Fire", "Wildfire Fund" and "Pathway 2045" join the anachronism list; RICH 40, CHEAP 40, FAIR 25 of 105 dates; the signals at BEAR move 42
   classes, a five-year window 39, GAAP EPS 35; any EIX profile in `data/business_profiles.json`, `scripts/quality_classify.py` and
-  `reports/*.json` and any live EIX model are 2026 analyses, never inputs; the VMC, ETR and AWK batches are separate (retro/README.md, "EIX").
+  `reports/*.json` and any live EIX model are 2026 analyses, never inputs; the VMC, ETR and AWK batches are separate (retro/README.md, "EIX"). From 2010 (a full-data batch,
+  `gen_eix_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none
+  refused, no Yahoo factor; the FY2009-FY2012 10-Ks are four more vintages (integrated 10-Ks, Item 6's five years, the ten fiscal years to
+  the latest one: FY2002 and the FY2000-FY2001 notes leave with the FY2012 10-K); core EPS as decided in 2008 (2009 $3.25, 2010 $3.48,
+  2011 $3.22 with a GAAP continuing loss from EME's impairments, 2012 $3.92); Edison Mission Energy is deconsolidated from its 2012-12-17
+  Chapter 11 filing (the 8-K's sentence shown as text from its date, `notes`; pro forma unused) and a discontinued operation from the Q4
+  2012 release, which restates FY2011's core to $3.31: the FY2012 vintage holds 2011-2012 without EME and 2003-2010 with it, its 2008-2012
+  revenue without it (a seam, as published), and EMG's signal is n/r (BASE) from that print; the core ranges' midpoints (FY2010 $3.15-3.45
+  then $3.45-3.60, FY2011 $2.60-2.90 then $2.90-3.00, FY2013 $3.45-3.65, $3.25-3.45 from the San Onofre 8-K of 2013-06-07, $3.60-3.70),
+  FY2012 withheld in words until the general rate case decision (`guide_words`, text only), so FY11's $3.22 stands on 52 dates; the Q3
+  2011 print from its same-morning 10-Q and the Q4 2010 quarter from the FY2010 10-K's quarterly data (`figures_source`); releases after
+  the close from Q4 2011; dividends $0.315 to $0.3375; DURABLE, the FY2011-FY2012 10-Ks' distributed-generation sentences quoted (text
+  only), CLOUD out of scope (no 10-K names the cloud); no anachronism added; RICH 138, FAIR 70, CHEAP 1 of 209 dates; no EPS guide moves
+  84 classes, the signals at BEAR 71, GAAP throughout 49, the EME seam the other way 19; built in a new session without opening the
+  2008-2009 outcomes or findings (retro/README.md, "EIX 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
