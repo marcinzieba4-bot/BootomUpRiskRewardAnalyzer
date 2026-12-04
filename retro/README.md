@@ -53394,7 +53394,12 @@ Controls and checks (before any outcome):
 - **Regression:** the shared code is untouched but for `build_eix.py` (the three later themes' readings, guide words superseded by a
   later guide, `key_tail`) and `firewall.py`'s EIX plant; the 314 2008-2013 EIX models rebuild byte-identically and no other ticker's
   model changes.
-- **Firewall** FIREWALL_RESULT
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 22 cutoffs (2014-01-10, 2014-02-26, 2014-04-30, 2014-08-01, 2014-10-29, 2015-01-01 at ECOMMERCE's live date, 2015-02-25,
+  2015-04-29, 2015-07-31, 2015-08-04 at STREAMING's, 2015-10-28, 2015-11-09, 2015-12-12 at ENERGY_TRANSITION's, 2016-02-24, 2016-05-03,
+  2016-07-29, 2016-11-02, 2017-02-22, 2017-05-02, 2017-07-28, 2017-10-31 and 2018-01-01: 315 to 523 dates each, the 2008-2013 dates
+  included), 0 files changed and no planted text. The EIX plant now adds the later vintage's ECOMMERCE, STREAMING and ENERGY_TRANSITION
+  readings and its key-trigger tail.
 
 Seen in the build (method behaviour, not tuned). RICH and AVOID on all 209 dates (the offline classifier); the ten-year window's median
 is 12.0-12.4x on every date and the EPP floor 10x.
