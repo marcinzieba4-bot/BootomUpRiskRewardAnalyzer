@@ -318,3 +318,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $57.34 | Vulcan Q3 2013 results | 2.60 | -1.10 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +64.7% | +50.1pp | +53.3% | ✗ |
 | 2013-12-27 | $58.64 | Vulcan Q3 2013 results | 2.60 | -1.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +66.2% | +49.9pp | +50.7% | ✗ |
 | 2013-12-31 | $59.42 | Vulcan Q3 2013 results | 2.60 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +61.9% | +46.1pp | +49.2% | ✗ |
+| 2014-01-03 | $58.59 | Vulcan Q3 2013 results | 2.60 | -1.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +63.2% | +47.3pp | +51.6% | ✗ |
+| 2014-01-10 | $59.42 | Vulcan Q3 2013 results | 2.60 | -1.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.2% | +37.6pp | +50.3% | ✗ |
+| 2014-01-17 | $59.65 | Vulcan Q3 2013 results | 2.60 | -1.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.6% | +34.9pp | +50.3% | ✗ |
+| 2014-01-24 | $59.57 | Vulcan Q3 2013 results | 2.60 | -1.14 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.4% | +33.4pp | +50.9% | ✗ |
+| 2014-01-31 | $61.73 | Vulcan Q3 2013 results | 2.60 | -1.18 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.9% | +30.6pp | +46.1% | ✗ |
+| 2014-02-07 | $64.76 | Vulcan Q4 2013 results | 3.00 | -0.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.6% | +36.5pp | +39.8% | ✗ |
+| 2014-02-14 | $66.33 | Vulcan Q4 2013 results | 3.00 | -0.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.7% | +33.9pp | +36.8% | ✗ |
+| 2014-02-21 | $65.73 | Vulcan Q4 2013 results | 3.00 | -0.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.2% | +36.4pp | +38.4% | ✗ |
+| 2014-02-28 | $67.93 | Vulcan Q4 2013 results | 3.00 | -0.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.5% | +37.4pp | +34.4% | ✗ |
+| 2014-03-07 | $68.85 | Vulcan Q4 2013 results | 3.00 | -0.97 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +50.7% | +39.9pp | +33.1% | ✗ |
+| 2014-03-14 | $66.23 | Vulcan Q4 2013 results | 3.00 | -0.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +57.8% | +43.8pp | +39.0% | ✗ |
+| 2014-03-21 | $66.11 | Vulcan Q4 2013 results | 3.00 | -0.89 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.9% | +45.5pp | +39.8% | ✗ |
+| 2014-03-28 | $66.39 | Vulcan Q4 2013 results | 3.00 | -0.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +60.2% | +46.2pp | +39.8% | ✗ |
+| 2014-04-04 | $66.33 | Vulcan Q4 2013 results | 3.00 | -0.87 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +61.0% | +45.9pp | +40.5% | ✗ |
+| 2014-04-11 | $63.72 | Vulcan Q4 2013 results | 3.00 | -0.78 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +68.4% | +51.5pp | +47.0% | ✗ |
+| 2014-04-17 | $64.75 | Vulcan Q4 2013 results | 3.00 | -0.82 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +66.4% | +50.5pp | +45.3% | ✗ |
+| 2014-04-25 | $64.07 | Vulcan Q4 2013 results | 3.00 | -0.80 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +71.4% | +55.0pp | +47.7% | ✗ |
+| 2014-05-02 | $65.15 | Vulcan Q4 2013 results | 3.00 | -0.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +68.6% | +53.6pp | +46.0% | ✗ |
+| 2014-05-07 | $62.23 | Vulcan Q1 2014 results | 2.60 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.1% | +71.2pp | +53.5% | ✗ |
+| 2014-05-16 | $60.43 | Vulcan Q1 2014 results | 2.60 | -1.10 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.5% | +79.1pp | +59.1% | ✗ |
+| 2014-05-23 | $61.19 | Vulcan Q1 2014 results | 2.60 | -1.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.3% | +81.2pp | +57.9% | ✗ |
+| 2014-05-30 | $60.97 | Vulcan Q1 2014 results | 2.60 | -1.12 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +95.2% | +81.8pp | +59.2% | ✗ |
+| 2014-06-06 | $63.53 | Vulcan Q1 2014 results | 2.60 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +84.7% | +72.2pp | +53.6% | ✗ |
+| 2014-06-13 | $64.75 | Vulcan Q1 2014 results | 2.60 | -1.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +77.9% | +66.3pp | +51.6% | ✗ |
+| 2014-06-20 | $65.24 | Vulcan Q1 2014 results | 2.60 | -1.21 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +78.0% | +67.7pp | +51.2% | ✗ |
+| 2014-06-27 | $63.90 | Vulcan Q1 2014 results | 2.60 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +79.6% | +73.4pp | +55.3% | ✗ |
+| 2014-07-03 | $64.36 | Vulcan Q1 2014 results | 2.60 | -1.17 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +87.7% | +77.5pp | +55.0% | ✗ |
+| 2014-07-11 | $65.16 | Vulcan Q1 2014 results | 2.60 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +91.7% | +78.9pp | +54.2% | ✗ |
+| 2014-07-18 | $64.05 | Vulcan Q1 2014 results | 2.60 | -1.16 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +96.6% | +82.9pp | +57.9% | ✗ |
+| 2014-07-25 | $65.20 | Vulcan Q1 2014 results | 2.60 | -1.19 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.3% | +79.5pp | +56.1% | ✗ |
+| 2014-08-01 | $63.34 | Vulcan Q1 2014 results | 2.60 | -1.13 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.1% | +68.0pp | +61.8% | ✗ |
+| 2014-08-06 | $62.41 | Vulcan Q2 2014 results | 3.00 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +92.1% | +74.1pp | +64.8% | ✗ |
+| 2014-08-15 | $61.47 | Vulcan Q2 2014 results | 3.00 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +96.3% | +80.1pp | +68.2% | ✗ |
+| 2014-08-22 | $62.67 | Vulcan Q2 2014 results | 3.00 | -0.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +91.5% | +77.6pp | +65.7% | ✗ |
+| 2014-08-29 | $63.38 | Vulcan Q2 2014 results | 3.00 | -0.68 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +86.0% | +73.1pp | +64.7% | ✗ |
+| 2014-09-05 | $62.72 | Vulcan Q2 2014 results | 3.00 | -0.67 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +84.2% | +71.5pp | +67.0% | ✗ |
+| 2014-09-12 | $62.62 | Vulcan Q2 2014 results | 3.00 | -0.66 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +80.7% | +67.9pp | +67.7% | ✗ |
+| 2014-09-19 | $62.25 | Vulcan Q2 2014 results | 3.00 | -0.64 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +74.5% | +63.9pp | +68.9% | ✗ |
+| 2014-09-26 | $61.33 | Vulcan Q2 2014 results | 3.00 | -0.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +86.7% | +74.1pp | +72.0% | ✗ |
+| 2014-10-03 | $59.16 | Vulcan Q2 2014 results | 3.00 | -0.56 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +88.9% | +74.8pp | +79.1% | ✗ |
+| 2014-10-10 | $56.52 | Vulcan Q2 2014 results | 3.00 | -0.50 | 117.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +91.6% | +73.7pp | +88.0% | ✗ |
+| 2014-10-17 | $59.09 | Vulcan Q2 2014 results | 3.00 | -0.56 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +92.3% | +75.1pp | +80.4% | ✗ |
+| 2014-10-24 | $61.25 | Vulcan Q2 2014 results | 3.00 | -0.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +85.4% | +71.6pp | +74.7% | ✗ |
+| 2014-10-31 | $61.71 | Vulcan Q2 2014 results | 3.00 | -0.61 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +84.1% | +74.5pp | +73.9% | ✗ |
+| 2014-11-05 | $64.17 | Vulcan Q3 2014 results | 2.75 | -0.91 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +83.6% | +76.3pp | +67.7% | ✗ |
+| 2014-11-14 | $66.31 | Vulcan Q3 2014 results | 2.75 | -0.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +104.9% | +94.7pp | +63.3% | ✗ |
+| 2014-11-21 | $68.61 | Vulcan Q3 2014 results | 2.75 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +88.5% | +77.9pp | +58.6% | ✗ |
+| 2014-11-28 | $66.10 | Vulcan Q3 2014 results | 2.75 | -0.93 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +90.3% | +79.8pp | +65.2% | ✗ |
+| 2014-12-05 | $66.67 | Vulcan Q3 2014 results | 2.75 | -0.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +93.0% | +82.7pp | +64.6% | ✗ |
+| 2014-12-12 | $62.39 | Vulcan Q3 2014 results | 2.75 | -0.84 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +102.4% | +85.5pp | +76.9% | ✗ |
+| 2014-12-19 | $66.78 | Vulcan Q3 2014 results | 2.75 | -0.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +87.8% | +74.3pp | +66.1% | ✗ |
+| 2014-12-26 | $66.35 | Vulcan Q3 2014 results | 2.75 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +91.1% | +78.6pp | +67.9% | ✗ |
+| 2015-01-02 | $66.98 | Vulcan Q3 2014 results | 2.75 | -0.94 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +88.6% | +75.6pp | +67.0% | ✗ |
+| 2015-01-09 | $68.29 | Vulcan Q3 2014 results | 2.75 | -0.96 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +81.5% | +66.3pp | +64.9% | ✗ |
+| 2015-01-16 | $66.89 | Vulcan Q3 2014 results | 2.75 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +87.8% | +70.8pp | +69.4% | ✗ |
+| 2015-01-23 | $69.74 | Vulcan Q3 2014 results | 2.75 | -0.99 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +87.5% | +72.9pp | +63.6% | ✗ |
+| 2015-01-30 | $70.51 | Vulcan Q3 2014 results | 2.75 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +87.1% | +68.6pp | +63.2% | ✗ |
+| 2015-02-06 | $75.23 | Vulcan Q4 2014 results | 2.75 | +1.20 | 0.18x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +71.8% | +56.2pp | +53.9% | ✗ |
+| 2015-02-13 | $79.87 | Vulcan Q4 2014 results | 2.75 | +1.16 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +54.8% | +39.7pp | +45.7% | ✗ |
+| 2015-02-20 | $80.98 | Vulcan Q4 2014 results | 2.75 | +1.15 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +48.8% | +33.4pp | +44.3% | ✗ |
+| 2015-02-27 | $83.00 | Vulcan Q4 2014 results | 2.75 | +1.13 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +46.9% | +30.2pp | +41.3% | ✗ |
+| 2015-03-06 | $84.75 | Vulcan Q4 2014 results | 2.75 | +1.02 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +43.4% | +24.7pp | +38.9% | ✗ |
+| 2015-03-13 | $84.61 | Vulcan Q4 2014 results | 2.75 | +1.02 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +42.9% | +23.2pp | +39.5% | ✗ |
+| 2015-03-20 | $84.05 | Vulcan Q4 2014 results | 2.75 | +1.13 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +38.5% | +21.8pp | +40.7% | ✗ |
+| 2015-03-27 | $84.17 | Vulcan Q4 2014 results | 2.75 | +1.13 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +35.3% | +17.4pp | +40.6% | ✗ |
+| 2015-04-02 | $84.31 | Vulcan Q4 2014 results | 2.75 | +1.02 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +44.5% | +26.0pp | +40.7% | ✗ |
+| 2015-04-10 | $83.34 | Vulcan Q4 2014 results | 2.75 | +1.13 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +47.2% | +31.0pp | +42.7% | ✗ |
+| 2015-04-17 | $81.93 | Vulcan Q4 2014 results | 2.75 | +1.16 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +45.9% | +28.8pp | +45.4% | ✗ |
+| 2015-04-24 | $83.47 | Vulcan Q4 2014 results | 2.75 | +1.14 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +47.8% | +31.6pp | +43.0% | ✗ |
+| 2015-05-01 | $88.33 | Vulcan Q4 2014 results | 2.75 | +0.99 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +41.2% | +23.7pp | +35.4% | ✗ |
+| 2015-05-07 | $89.50 | Vulcan Q4 2014 results | 2.70 | +0.92 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +44.2% | +25.2pp | +33.9% | ✗ |
+| 2015-05-15 | $91.99 | Vulcan Q4 2014 results | 2.70 | +0.89 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +43.6% | +26.3pp | +30.6% | ✗ |
+| 2015-05-22 | $91.58 | Vulcan Q4 2014 results | 2.70 | +0.90 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +40.2% | +23.6pp | +31.4% | ✗ |
+| 2015-05-29 | $89.93 | Vulcan Q4 2014 results | 2.70 | +0.92 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +42.3% | +23.6pp | +34.0% | ✗ |
+| 2015-06-05 | $89.12 | Vulcan Q4 2014 results | 2.70 | +0.93 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +43.0% | +22.4pp | +35.4% | ✗ |
+| 2015-06-12 | $88.89 | Vulcan Q4 2014 results | 2.70 | +0.93 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +47.8% | +27.7pp | +36.0% | ✗ |
+| 2015-06-19 | $89.29 | Vulcan Q4 2014 results | 2.70 | +0.93 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +47.5% | +27.2pp | +35.7% | ✗ |
+| 2015-06-26 | $86.48 | Vulcan Q4 2014 results | 2.70 | +0.97 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +56.1% | +35.8pp | +40.5% | ✗ |
+| 2015-07-02 | $85.37 | Vulcan Q4 2014 results | 2.70 | +0.98 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +50.1% | +29.2pp | +42.5% | ✗ |
+| 2015-07-10 | $90.36 | Vulcan Q4 2014 results | 2.70 | +0.92 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +41.0% | +19.9pp | +34.8% | ✗ |
+| 2015-07-17 | $91.67 | Vulcan Q4 2014 results | 2.70 | +0.91 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +37.6% | +17.9pp | +32.9% | ✗ |
+| 2015-07-24 | $89.79 | Vulcan Q4 2014 results | 2.70 | +0.93 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +42.6% | +19.6pp | +35.7% | ✗ |
+| 2015-07-31 | $91.02 | Vulcan Q4 2014 results | 2.70 | +0.92 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +37.9% | +16.3pp | +33.8% | ✗ |
+| 2015-08-06 | $95.30 | Vulcan Q2 2015 results | 3.00 | +1.22 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +29.4% | +6.4pp | +27.9% | ✓ |
+| 2015-08-14 | $97.77 | Vulcan Q2 2015 results | 3.00 | +1.20 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +19.3% | -2.7pp | +24.6% | ✓ |
+| 2015-08-21 | $91.66 | Vulcan Q2 2015 results | 3.00 | +1.26 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +24.6% | -2.7pp | +32.8% | ✓ |
+| 2015-08-28 | $92.42 | Vulcan Q2 2015 results | 3.00 | +1.25 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +27.2% | -0.0pp | +31.6% | ✓ |
+| 2015-09-04 | $95.31 | Vulcan Q2 2015 results | 3.00 | +1.23 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +28.9% | -4.5pp | +27.7% | ✓ |
+| 2015-09-11 | $99.13 | Vulcan Q2 2015 results | 3.00 | +1.19 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +19.7% | -11.6pp | +22.9% | ✓ |
+| 2015-09-18 | $98.95 | Vulcan Q2 2015 results | 3.00 | +1.20 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +18.5% | -14.0pp | +23.3% | ✓ |
+| 2015-09-25 | $92.02 | Vulcan Q2 2015 results | 3.00 | +1.26 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +27.6% | -6.3pp | +32.7% | ✓ |
+| 2015-10-02 | $95.61 | Vulcan Q2 2015 results | 3.00 | +1.23 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +26.1% | -8.0pp | +27.8% | ✓ |
+| 2015-10-09 | $94.90 | Vulcan Q2 2015 results | 3.00 | +1.23 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +28.4% | -2.3pp | +29.0% | ✓ |
+| 2015-10-16 | $91.42 | Vulcan Q2 2015 results | 3.00 | +1.27 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +30.1% | +0.0pp | +34.1% | ✓ |
+| 2015-10-23 | $94.50 | Vulcan Q2 2015 results | 3.00 | +1.24 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +29.9% | +2.0pp | +29.9% | ✓ |
+| 2015-10-30 | $96.58 | Vulcan Q2 2015 results | 3.00 | +1.22 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +28.0% | +0.1pp | +27.3% | ✓ |
+| 2015-11-04 | $97.04 | Vulcan Q3 2015 results | 3.15 | +1.44 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +32.0% | +4.8pp | +26.9% | ✓ |
+| 2015-11-13 | $99.18 | Vulcan Q3 2015 results | 3.15 | +1.42 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +26.7% | -5.4pp | +24.1% | ✓ |
+| 2015-11-20 | $105.70 | Vulcan Q3 2015 results | 3.15 | +1.37 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +18.7% | -9.1pp | +16.3% | ✓ |
+| 2015-11-27 | $103.99 | Vulcan Q3 2015 results | 3.15 | +1.39 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +16.8% | -11.8pp | +18.1% | ✓ |
+| 2015-12-04 | $99.54 | Vulcan Q3 2015 results | 3.15 | +1.42 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +27.6% | -2.8pp | +23.3% | ✓ |
+| 2015-12-11 | $94.28 | Vulcan Q3 2015 results | 3.15 | +1.47 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +32.3% | -4.2pp | +30.1% | ✓ |
+| 2015-12-18 | $93.84 | Vulcan Q3 2015 results | 3.15 | +1.48 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +32.3% | -6.5pp | +30.6% | ✓ |
+| 2015-12-24 | $96.82 | Vulcan Q3 2015 results | 3.15 | +1.45 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +30.2% | -4.4pp | +26.5% | ✓ |
+| 2015-12-31 | $94.97 | Vulcan Q3 2015 results | 3.15 | +1.57 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +37.1% | +1.6pp | +29.0% | ✓ |
+| 2016-01-08 | $86.25 | Vulcan Q3 2015 results | 3.15 | +1.65 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +57.4% | +9.8pp | +42.2% | ✓ |
+| 2016-01-15 | $83.84 | Vulcan Q3 2015 results | 3.15 | +1.68 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +61.9% | +9.0pp | +46.5% | ✓ |
+| 2016-01-22 | $85.37 | Vulcan Q3 2015 results | 3.15 | +1.66 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +57.9% | +4.6pp | +44.1% | ✓ |
+| 2016-01-29 | $88.20 | Vulcan Q3 2015 results | 3.15 | +1.64 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +59.5% | +7.8pp | +39.6% | ✓ |
+| 2016-02-05 | $93.64 | Vulcan Q4 2015 results | 3.15 | +1.94 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +35.6% | -9.8pp | +31.5% | ✓ |
+| 2016-02-12 | $92.02 | Vulcan Q4 2015 results | 3.15 | +1.95 | 0.19x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +40.1% | -7.0pp | +33.9% | ✓ |
+| 2016-02-19 | $94.88 | Vulcan Q4 2015 results | 3.15 | +1.93 | 0.20x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +35.3% | -11.8pp | +30.0% | ✓ |
+| 2016-02-26 | $98.73 | Vulcan Q4 2015 results | 3.15 | +1.90 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +25.2% | -22.0pp | +25.0% | ✗ |
+| 2016-03-04 | $101.76 | Vulcan Q4 2015 results | 3.15 | +1.89 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +17.6% | -21.4pp | +21.2% | ✗ |
+| 2016-03-11 | $104.13 | Vulcan Q4 2015 results | 3.15 | +1.88 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +18.2% | -23.9pp | +18.5% | ✗ |
+| 2016-03-18 | $105.42 | Vulcan Q4 2015 results | 3.15 | +1.88 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +12.9% | -25.9pp | +17.1% | ✗ |
+| 2016-03-24 | $105.11 | Vulcan Q4 2015 results | 3.15 | +1.88 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +11.8% | -19.9pp | +17.4% | ✗ |
+| 2016-04-01 | $107.21 | Vulcan Q4 2015 results | 3.15 | +1.87 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +8.2% | -23.5pp | +15.1% | ✗ |
+| 2016-04-08 | $108.00 | Vulcan Q4 2015 results | 3.15 | +1.87 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +6.9% | -24.7pp | +14.2% | ✗ |
+| 2016-04-15 | $107.00 | Vulcan Q4 2015 results | 3.15 | +1.87 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +7.2% | -24.9pp | +15.1% | ✗ |
+| 2016-04-22 | $108.89 | Vulcan Q4 2015 results | 3.15 | +1.86 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +6.2% | -25.9pp | +13.1% | ✗ |
+| 2016-04-29 | $107.63 | Vulcan Q4 2015 results | 3.15 | +1.87 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +6.2% | -27.6pp | +14.2% | ✗ |
+| 2016-05-04 | $112.26 | Vulcan Q1 2016 results | 3.15 | +1.87 | 0.21x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +11.0% | -23.4pp | +9.3% | ✗ |
+| 2016-05-13 | $115.64 | Vulcan Q1 2016 results | 3.15 | +1.86 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +11.8% | -26.1pp | +6.1% | ✗ |
+| 2016-05-20 | $115.75 | Vulcan Q1 2016 results | 3.15 | +1.86 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +13.2% | -23.4pp | +6.0% | ✗ |
+| 2016-05-27 | $118.12 | Vulcan Q1 2016 results | 3.15 | +1.85 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +9.5% | -24.4pp | +3.9% | ✗ |
+| 2016-06-03 | $115.70 | Vulcan Q1 2016 results | 3.15 | +1.86 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +13.5% | -21.1pp | +6.1% | ✗ |
+| 2016-06-10 | $115.49 | Vulcan Q1 2016 results | 3.15 | +1.86 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +14.3% | -22.6pp | +6.3% | ✗ |
+| 2016-06-17 | $113.99 | Vulcan Q1 2016 results | 3.15 | +1.86 | 0.22x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +17.6% | -21.2pp | +7.8% | ✗ |
+| 2016-06-24 | $118.60 | Vulcan Q1 2016 results | 3.15 | +1.85 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +12.6% | -27.3pp | +3.6% | ✗ |
+| 2016-07-01 | $119.88 | Vulcan Q1 2016 results | 3.15 | +1.84 | 0.23x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +9.3% | -24.5pp | +2.5% | ✗ |
+| 2016-07-08 | $123.61 | Vulcan Q1 2016 results | 3.15 | +1.83 | 0.24x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +7.1% | -26.9pp | -0.6% | ✗ |
+| 2016-07-15 | $124.80 | Vulcan Q1 2016 results | 3.15 | +1.72 | 0.24x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +2.7% | -31.3pp | -1.5% | ✗ |
+| 2016-07-22 | $126.40 | Vulcan Q1 2016 results | 3.15 | +1.72 | 0.25x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -0.4% | -33.6pp | -2.8% | ✗ |
+| 2016-07-29 | $123.98 | Vulcan Q1 2016 results | 3.15 | +1.73 | 0.24x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -2.9% | -37.0pp | -1.0% | ✗ |
+| 2016-08-03 | $117.61 | Vulcan Q2 2016 results | 2.80 | +1.46 | 0.30x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -1.0% | -36.6pp | +4.3% | ✗ |
+| 2016-08-12 | $118.92 | Vulcan Q2 2016 results | 2.80 | +1.45 | 0.30x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -5.4% | -39.4pp | +3.0% | ✗ |
+| 2016-08-19 | $116.70 | Vulcan Q2 2016 results | 2.80 | +1.46 | 0.30x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -3.8% | -38.6pp | +4.9% | ✗ |
+| 2016-08-26 | $116.08 | Vulcan Q2 2016 results | 2.80 | +1.48 | 0.29x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -2.1% | -38.8pp | +5.4% | ✗ |
+| 2016-09-02 | $114.48 | Vulcan Q2 2016 results | 2.80 | +1.49 | 0.29x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -1.4% | -38.8pp | +6.8% | ✗ |
+| 2016-09-09 | $107.87 | Vulcan Q2 2016 results | 2.80 | +1.52 | 0.27x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +4.6% | -34.7pp | +13.2% | ✗ |
+| 2016-09-16 | $108.34 | Vulcan Q2 2016 results | 2.80 | +1.52 | 0.27x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +4.5% | -35.8pp | +12.6% | ✗ |
+| 2016-09-23 | $112.05 | Vulcan Q2 2016 results | 2.80 | +1.51 | 0.28x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +4.9% | -34.8pp | +8.8% | ✗ |
+| 2016-09-30 | $113.73 | Vulcan Q2 2016 results | 2.80 | +1.49 | 0.29x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -0.4% | -39.4pp | +7.1% | ✗ |
+| 2016-10-07 | $106.47 | Vulcan Q2 2016 results | 2.80 | +1.54 | 0.26x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +5.8% | -32.6pp | +14.3% | ✗ |
+| 2016-10-14 | $109.77 | Vulcan Q2 2016 results | 2.80 | +1.52 | 0.27x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -6.1% | -40.2pp | +10.6% | ✗ |
+| 2016-10-21 | $111.53 | Vulcan Q2 2016 results | 2.80 | +1.51 | 0.28x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -14.9% | -48.6pp | +8.5% | ✗ |
+| 2016-10-28 | $112.57 | Vulcan Q2 2016 results | 2.80 | +1.50 | 0.28x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -19.7% | -49.1pp | +6.9% | ✗ |
+| 2016-11-04 | $116.75 | Vulcan Q3 2016 results | 2.50 | +0.95 | 0.39x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -11.1% | -46.2pp | +2.6% | ✗ |
+| 2016-11-11 | $134.18 | Vulcan Q3 2016 results | 2.50 | +0.77 | 0.48x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -19.7% | -52.5pp | -11.0% | ✗ |
+| 2016-11-18 | $128.20 | Vulcan Q3 2016 results | 2.50 | +0.79 | 0.45x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -15.3% | -45.1pp | -7.1% | ✗ |
+| 2016-11-25 | $132.07 | Vulcan Q3 2016 results | 2.50 | +0.78 | 0.47x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -20.3% | -43.6pp | -10.0% | ✗ |
+| 2016-12-02 | $127.06 | Vulcan Q3 2016 results | 2.50 | +0.80 | 0.44x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -15.1% | -45.1pp | -6.7% | ✗ |
+| 2016-12-09 | $128.51 | Vulcan Q3 2016 results | 2.50 | +0.79 | 0.45x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -19.5% | -40.2pp | -8.1% | ✗ |
+| 2016-12-16 | $123.45 | Vulcan Q3 2016 results | 2.50 | +0.92 | 0.42x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -17.6% | -37.1pp | -4.7% | ✗ |
+| 2016-12-23 | $125.59 | Vulcan Q3 2016 results | 2.50 | +0.80 | 0.43x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -24.0% | -35.1pp | -6.7% | ✗ |
+| 2016-12-30 | $125.15 | Vulcan Q3 2016 results | 2.50 | +0.92 | 0.43x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -20.7% | -36.0pp | -6.8% | ✗ |
+| 2017-01-06 | $123.80 | Vulcan Q3 2016 results | 2.50 | +0.92 | 0.42x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -16.3% | -31.7pp | -6.2% | ✗ |
+| 2017-01-13 | $124.40 | Vulcan Q3 2016 results | 2.50 | +0.92 | 0.43x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -16.6% | -35.0pp | -7.1% | ✗ |
+| 2017-01-20 | $129.87 | Vulcan Q3 2016 results | 2.50 | +0.89 | 0.45x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -18.6% | -40.5pp | -11.5% | ✗ |
+| 2017-01-27 | $134.36 | Vulcan Q3 2016 results | 2.50 | +0.87 | 0.48x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -23.4% | -43.8pp | -15.0% | ✗ |
+| 2017-02-03 | $128.88 | Vulcan Q3 2016 results | 2.50 | +0.89 | 0.45x | BUY | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -17.3% | -39.4pp | -11.9% | ✗ |
+| 2017-02-09 | $120.50 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -12.4% | -34.0pp | -6.1% | ✗ |
+| 2017-02-17 | $119.33 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -3.4% | -25.6pp | -5.5% | ✗ |
+| 2017-02-24 | $117.82 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.5% | -24.6pp | -4.4% | ✗ |
+| 2017-03-03 | $121.47 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -5.2% | -26.9pp | -7.4% | ✗ |
+| 2017-03-10 | $118.75 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.6% | -22.2pp | -5.4% | ✗ |
+| 2017-03-17 | $116.47 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.5% | -24.4pp | -3.7% | ✗ |
+| 2017-03-24 | $112.74 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +2.6% | -21.2pp | -0.5% | ✗ |
+| 2017-03-31 | $120.48 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.1% | -24.0pp | -6.8% | ✗ |
+| 2017-04-07 | $123.99 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -1.3% | -28.3pp | -9.4% | ✗ |
+| 2017-04-13 | $117.28 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +6.0% | -23.1pp | -4.1% | ✗ |
+| 2017-04-21 | $120.97 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +3.3% | -24.6pp | -6.9% | ✗ |
+| 2017-04-28 | $120.88 | Vulcan Q4 2016 results | 2.35 | +1.52 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +3.5% | -24.0pp | -6.7% | ✗ |
+| 2017-05-05 | $127.74 | Vulcan Q4 2016 results | 2.35 | +1.31 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +2.3% | -24.6pp | -11.5% | ✗ |
+| 2017-05-11 | $129.04 | Vulcan Q4 2016 results | 2.35 | +1.35 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.6% | -23.0pp | -12.4% | ✗ |
+| 2017-05-19 | $125.95 | Vulcan Q4 2016 results | 2.35 | +1.36 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.9% | -19.3pp | -10.2% | ✗ |
+| 2017-05-26 | $126.43 | Vulcan Q4 2016 results | 2.35 | +1.36 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +1.6% | -19.5pp | -10.6% | ✗ |
+| 2017-06-02 | $126.26 | Vulcan Q4 2016 results | 2.35 | +1.36 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.7% | -16.2pp | -10.5% | ✗ |
+| 2017-06-09 | $130.33 | Vulcan Q4 2016 results | 2.35 | +1.35 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.8% | -17.5pp | -13.2% | ✗ |
+| 2017-06-16 | $129.38 | Vulcan Q4 2016 results | 2.35 | +1.35 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.2% | -18.7pp | -12.6% | ✗ |
+| 2017-06-23 | $132.23 | Vulcan Q4 2016 results | 2.35 | +1.34 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +3.7% | -21.5pp | -14.4% | ✗ |
+| 2017-06-30 | $126.68 | Vulcan Q4 2016 results | 2.35 | +1.37 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.2% | -15.3pp | -10.6% | ✗ |
+| 2017-07-07 | $128.17 | Vulcan Q4 2016 results | 2.35 | +1.36 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.8% | -16.8pp | -11.5% | ✗ |
+| 2017-07-14 | $124.96 | Vulcan Q4 2016 results | 2.35 | +1.57 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +10.5% | -16.2pp | -9.0% | ✗ |
+| 2017-07-21 | $126.19 | Vulcan Q4 2016 results | 2.35 | +1.37 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +9.6% | -15.0pp | -9.7% | ✗ |
+| 2017-07-28 | $124.00 | Vulcan Q4 2016 results | 2.35 | +1.57 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +12.1% | -14.4pp | -7.9% | ✗ |
+| 2017-08-04 | $121.84 | Vulcan Q2 2017 results | 2.35 | +1.37 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +14.9% | -7.6pp | -5.9% | ✗ |
+| 2017-08-11 | $114.20 | Vulcan Q2 2017 results | 2.35 | +1.42 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +24.6% | +0.9pp | +0.9% | ✓ |
+| 2017-08-18 | $113.97 | Vulcan Q2 2017 results | 2.35 | +1.42 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +26.3% | +3.0pp | +1.6% | ✓ |
+| 2017-08-25 | $113.13 | Vulcan Q2 2017 results | 2.35 | +1.42 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +25.5% | +4.8pp | +2.9% | ✓ |
+| 2017-09-01 | $121.20 | Vulcan Q2 2017 results | 2.35 | +1.38 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +18.4% | -3.7pp | -3.5% | ✗ |
+| 2017-09-08 | $121.52 | Vulcan Q2 2017 results | 2.35 | +1.38 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +21.2% | -3.8pp | -3.3% | ✗ |
+| 2017-09-15 | $113.21 | Vulcan Q2 2017 results | 2.35 | +1.43 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +32.4% | +7.9pp | +4.4% | ✓ |
+| 2017-09-22 | $116.67 | Vulcan Q2 2017 results | 2.35 | +1.41 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +30.4% | +6.6pp | +1.9% | ✓ |
+| 2017-09-29 | $119.60 | Vulcan Q2 2017 results | 2.35 | +1.39 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +26.5% | +4.8pp | +0.0% | ✓ |
+| 2017-10-06 | $120.25 | Vulcan Q2 2017 results | 2.35 | +1.38 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +24.2% | +4.4pp | +0.1% | ✓ |
+| 2017-10-13 | $116.28 | Vulcan Q2 2017 results | 2.35 | +1.41 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +28.8% | +8.4pp | +4.2% | ✓ |
+| 2017-10-20 | $121.61 | Vulcan Q2 2017 results | 2.35 | +1.38 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +22.0% | +2.0pp | +0.5% | ✓ |
+| 2017-10-27 | $122.45 | Vulcan Q2 2017 results | 2.35 | +1.37 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +22.0% | +0.9pp | +0.7% | ✓ |
+| 2017-11-03 | $126.43 | Vulcan Q3 2017 results | 1.95 | +0.90 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.4% | -7.1pp | -1.7% | ✗ |
+| 2017-11-10 | $124.09 | Vulcan Q3 2017 results | 1.95 | +0.91 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +11.8% | -12.0pp | +0.6% | ✗ |
+| 2017-11-17 | $123.04 | Vulcan Q3 2017 results | 1.95 | +0.92 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +16.1% | -8.9pp | +2.0% | ✗ |
+| 2017-11-24 | $122.32 | Vulcan Q3 2017 results | 1.95 | +0.92 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.1% | -8.3pp | +3.2% | ✗ |
+| 2017-12-01 | $121.21 | Vulcan Q3 2017 results | 1.95 | +0.93 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +19.0% | -3.8pp | +4.6% | ✗ |
+| 2017-12-08 | $125.88 | Vulcan Q3 2017 results | 1.95 | +0.91 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +15.9% | -6.7pp | +1.3% | ✗ |
+| 2017-12-15 | $120.82 | Vulcan Q3 2017 results | 1.95 | +0.93 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +20.3% | -2.2pp | +6.3% | ✗ |
+| 2017-12-22 | $124.23 | Vulcan Q3 2017 results | 1.95 | +0.91 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +16.0% | -7.9pp | +4.1% | ✗ |
+| 2017-12-29 | $128.37 | Vulcan Q3 2017 results | 1.95 | +0.90 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +13.9% | -11.1pp | +1.3% | ✗ |
