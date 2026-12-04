@@ -52298,6 +52298,184 @@ announcements unread (a reader with hindsight knows the September 2024 and Octob
 before the quarterly reports; the models carry the earlier ranges until those reports). The frozen step formula's extremes in 2024-2026
 are recorded, not tuned.
 
+## AWK (American Water Works Company, Inc.): the sixty-eighth ticker, in staging, built from 2009-02-27 (2008-2009 requested, from its 2008 listing)
+
+The AWK series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/AWK.json`, generated from the filings by `retro/generators/awk/gen_awk.py`), builder (`retro/build_awk.py`, the DOW
+gate-and-model builder) and engine (`retro/templates/awk_engine.py.tmpl`, the DOW engine with regulated water utility signals). The
+method is still r2. No fact, parameter, outcome or finding of another ticker enters an AWK model: RWE AG's own history and prices (RWE
+owned American Water from 2003 and sold it through public offerings) are never substituted, and the other tickers set up beside it
+(VMC, ETR, EIX) are separate. Any AWK profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and the
+repository root's live models are 2026 analyses and were not read. Outputs go to `staging/retrospective/AWK/`.
+
+```bash
+python3 retro/tools/edgar.py index 1410636 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1410636 <dir> --from 2008-03-01 --to 2010-03-02 --forms S-1/A 424B4 8-K 10-Q 10-K 8-A12B
+python3 -I retro/generators/awk/gen_awk.py --filings <dir>                  # retro/facts/AWK.json and <dir>/checklist_awk.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_awk.json                 # 138/138
+python3 retro/build_awk.py --weekly 2008-01-01 2009-12-31                   # 60 refused (2008-01-04 .. 2009-02-20), 45 built
+python3 retro/build_awk.py --gate-md                                        # staging/retrospective/AWK/GATE.md: 105 dates, 60 refused
+for d in staging/retrospective/AWK/20*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series AWK
+python3 retro/generators/awk/controls_awk.py                                # 14 controls
+python3 retro/generators/awk/sens_awk.py <scratch>                          # the sensitivity below
+for c in 2008-04-24 2008-05-14 2008-08-12 2008-11-06 2009-02-26 2009-02-27 2009-05-06 2009-08-06 2009-11-09 2010-01-01; do
+  python3 retro/tools/firewall.py $c AWK; done
+```
+
+**What the owner asked for and what could be built.** On 2026-12-04 the coordinating session asked, for the owner, for AWK 2008-2009
+"from its 2008 listing" on the same rules. Under method r2 **the first date that can be built is 2009-02-27**; this batch builds the 45
+weekly dates to 2009-12-31. The 60 earlier weekly dates are refused, each with its reason in `GATE.md`; nothing was invented to fill them
+(the CTVA, KMI, PYPL, PM and DOW precedents):
+
+- **2008-01-04 to 2008-04-18 (16 dates): no AWK share traded.** RWE Aqua Holdings GmbH sold 58,000,000 shares in an initial public
+  offering priced on 2008-04-22 ("The selling stockholder is selling all of the shares in the offering. We will not receive any of the
+  proceeds from the sale of shares by the selling stockholder."; "Our common stock has been approved for listing on the New York Stock
+  Exchange under the symbol “AWK.”", the prospectus); the stock first traded on 2008-04-23, the first day of Yahoo's AWK series (no
+  when-issued days). Before it RWE held all of American Water ("In 2003, we were acquired by RWE and became a private company.").
+- **2008-04-25 to 2009-02-20 (44 dates): no full year of positive EPS remains.** The prospectus's per-share history counts as American
+  Water's own (decided here, the PM reading of a company's own pre-listing years): its selected data print income (loss) from continuing
+  operations per diluted share for 2003-2007 on the 160.0 million shares the 160,000-for-1 split of 2007-11-07 created, the same shares
+  that trade (the company issued none in the offering): $0.26, $0.37, $(1.72), $(0.97), $(2.14). 2005-2007 are losses with the goodwill
+  impairment charges in ($385.4M, $221.7M, $509.3M pre-tax), and the prospectus states their effect only on net income in dollars ("As a
+  result of these impairments, net income was reduced by $388.6 million, $223.6 million and $501.5 million in 2005, 2006 and 2007,
+  respectively."), not per share, so nothing is derived (the XOM 1997 and SCHW rule). So 2006's loss, not the latest year, takes the years
+  before it (the MU FY2003, NEM, AMD and DOW rule) and 2007, the latest, is excluded: no year remains. The Q1-Q3 2008 releases print the
+  company's EPS excluding the impairment charge for quarters only; the two prospectuses of RWE's secondary offerings (2008-11-24 and
+  2009-02-02) reprint the same 2003-2007 data (asserted) and add nine months, not a year.
+- **The first anchor.** The Q4 2008 release (8-K accepted 2009-02-25 20:29 ET, after the close, so dated 2009-02-26) is the first filing
+  that prints full years excluding the charge: "Excluding goodwill impairment charges, net income for 2008 would have been $176.1
+  million, or $1.10 per basic and diluted common share, compared with $158.7 million, or $0.99 per basic and diluted share in 2007, an 11
+  percent year-over-year increase." The first weekly date after it is 2009-02-27 (the FY2008 10-K was accepted that day at 13:40 ET,
+  during the session, so it is the vintage from that date).
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-04 (no contact address; the owner's email was not used). Read, by the session's model directly with no
+delegated transcription: the IPO prospectus (424B4 of 2008-04-24: selected data 2003-2007, the MD&A's history, impairment, segment and
+rate-case sections, the dividend policy, the risk factors), the two secondary-offering prospectuses (their selected data, asserted equal),
+the FY2008 10-K (Item 6, the segment table, the risk factors), the seven earnings releases from Q1 2008 to Q3 2009 (each statement of
+operations, the reconciliations of operating expenses and net income excluding the impairment charge, the dividend sentences), the Q2
+2008 10-Q (the first declared dividend) and every other 8-K of 2008-2009 by its items and exhibits (`adds_nothing`, each with its
+reason). Source ids `AW1`-`AW4` and `AW10`-`AW17`; 138 strings were checked with `verbatim.py`, each against its own filing (138/138).
+Decided on 2026-12-04, before any AWK model was built or any AWK outcome computed:
+
+- **EPS: diluted EPS from continuing operations, at the company's figure excluding the goodwill impairment charge where a filing prints
+  it per share, GAAP otherwise (the ACN rule; the batch's deciding call).** The releases call the charge a listed one-off ("For the
+  quarter, which includes a nonrecurring, noncash impairment charge, ..." Q1 2008; "impairment charges, which have been triggered
+  principally by market factors that are largely out of the control of management and do not reflect the day-to-day operations of the
+  company", Q4 2008), and their "Net income excluding impairment charge" removes that one line and its tax benefit. Goodwill
+  impairments recurred at American Water in every year of 2005-2008 ("Since our acquisition by RWE in 2003, our results of operations
+  have also been significantly influenced by goodwill impairments."), and the NEM, LYB and DOW precedents read a company measure that
+  removes items recurring in every period it tabulates as not excluding only one-offs. They are not followed here: those measures also
+  removed operating items (closure obligations, securities and asset write-downs, restructuring), while a goodwill impairment alone has
+  been read as a listed one-off in every earlier test (NEM FY2007's Exploration write-down and FY2011's Hope Bay, INTC 2001, SYK 2022 and
+  2024); and the Q4 2008 quarter, which the measure tabulates, carries none ("The company did not report a goodwill impairment charge in
+  the fourth quarter of 2008."). Read as recurring, GAAP would stand, every year 2005-2008 would be a loss and **no date of 2008-2009
+  could be built** (sensitivity below). So FY2007 is $0.99 and FY2008 $1.10 from 2009-02-26 (GAAP $(2.14) and $(3.52)), in every vintage
+  that holds them (`company_eps`); 2005 and 2006 stay GAAP losses (no per-share figure without the charge), and 2006 takes the years
+  before it: **the history is FY2007-FY2008 on every built date** (revenue and shares cut the same way, the DOW and MRNA cut).
+- **No guide in any filing.** No release, prospectus, 10-K or 8-K of 2008-2009 guides revenue, EPS or a margin in numbers (the word
+  "guidance" absent from every release and from each 8-K and its press releases, asserted; the prospectus's 2007-2011 capital investment
+  estimate is a cost component). So the last full year's EPS stands (the rollover rule: FY08's $1.10 for FY2009E on every date), BASE is
+  the latest quarter's operating revenue growth as reported plus the net buyback (none: 160.0M and 159.967M diluted shares; the June 2009
+  offering's new shares reach the quarters' counts only, as published), and there is no guided margin step.
+- **The listing and prices.** The P/E window runs from 2008-04-23 (the listing rule): 215 trading days on 2009-02-27, 1.7 years on
+  2009-12-31; the range, realized volatility and beta are those since the listing while under a year (the AVGO rule). Yahoo records no
+  split or distribution for AWK, so its close is the price as traded; the builder refuses a Yahoo split factor or a split or
+  distribution record it has no encoding for, from its date.
+- **Release timing.** Every release of 2008 to Q2 2009 was filed after the close (17:04-20:29 ET), so each print is dated the next
+  trading day and its week's date is the trading day after that; the Q3 2009 release came before the open (2009-11-09 07:01 ET), its
+  week's date 2009-11-10.
+- **Signals.** Five, with the house weights, each against the year-ago quarter as the release's Consolidated Statements of Operations
+  show it: operating revenue growth (0.20); operation and maintenance expense growth less operating revenue growth (0.20, lower is
+  better: the regulatory lag); the operating margin excluding the impairment charge, change (0.15); interest, net growth less operating
+  revenue growth (0.15, lower is better: debt-funded capital spending against rate relief); the pre-tax margin excluding the impairment
+  charge, change (0.15); the theme slot at 2/4. The two margins add back the statement's impairment line (the release's own "excluding
+  impairment charge" reading). Water sales volume is stated in most releases but not in the Q1 2009 one, and the prospectus states it on
+  two different bases, so it is display only (not a signal); the segment split is in the 10-Qs and 10-K, not the releases.
+- **Thresholds by rule T over the annual changes the prospectus reports** (2004-2007 against 2003-2006, the first vintage; the
+  bounds rule; "Interest" in the prospectus, "Interest, net" in the 10-K, the same amounts):
+
+  | Signal | Annual values 2004-2007 | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | operating revenue growth | 6.75, 5.89, -2.04, 5.79 % | -10 / -2 / 6 / 7 % |
+  | O&M growth less revenue growth (lower is better) | -3.73, 1.20, -0.20, 0.34 pp | 2 / 1 / 0 / -4 pp |
+  | operating margin ex impairment change | 180.8, -196.9, -60.4, 103.1 bp | -420 / -200 / 20 / 180 bp |
+  | interest growth less revenue growth (lower is better) | 5.89, 3.39, 8.04, -28.41 pp | 11 / 8 / 5 / -28 pp |
+  | pre-tax margin ex impairment change | 451.0, -256.7, -216.1, 607.7 bp | -630 / -260 / 120 / 610 bp |
+
+  2007's interest fall follows the redemption of the preferred stock RWE held and its refinancing, as published.
+- **Durability: DURABLE, risk 2.** Neither the prospectus nor the FY2008 10-K uses the word "cyclical" (asserted). The "why" quotes the
+  vintage's own words: "Our Regulated Businesses that provide these services are generally subject to economic regulation by state PUCs
+  in the states in which they operate.", the usage sentence ("... rates we charge to our residential customers for the volume of water
+  they use.", the 10-K "... to our customers ...") and the weather sentence ("Summer weather that is cooler and wetter than average
+  generally serves to suppress customer water demand and can have a downward effect on water operating revenue and operating income.").
+  The only theme live by 2009-12-31 is OFFSHORE, scoped to IT services; it names no water utility, and neither filing uses "offshore" or
+  "outsourcing" (asserted), so the watch list is empty.
+- **Dividends,** each rate from the first filing that states it as declared: $0.20 a quarter from the Q2 2008 10-Q (2008-08-12; "On
+  July 28, 2008, the Company’s Board of Directors declared a quarterly cash dividend payment of $0.20 per share ..."; the prospectus's
+  "we will declare an initial quarterly dividend of $0.20" is an intention, unused: the JPM, UNH and PM rule), $0.21 from the Q2 2009
+  release (2009-08-06).
+- **Adds nothing:** 14 non-earnings 8-Ks (notes of American Water Capital Corp., the over-allotment, officers and directors, the
+  compensation plans, the underwriting agreements of the June 2009 offering and RWE's August and November 2009 secondary offerings),
+  each listed with its reason in `adds_nothing`. American Water Works Company, Inc., NYSE: AWK on every date.
+- **Names:** "Keystone Clearwater" and "Pivotal Home Solutions", later American Water businesses, join the anachronism list (dated by
+  EDGAR full-text search of American Water's filings, the first page of results, not read beyond the result); no model of any ticker
+  contains either. "Homeowner Services Group" and "Military Services Group" are not anachronisms: the 2008 filings name them.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_awk.py`): each print's operation and maintenance expense (the O&M gap re-derived; the Q4 print also its
+  full-year shares and pre-tax income), the FY2008 vintage's revenue and durability words, each company figure and each dividend: 14
+  of 14 change no model dated before their publication; 10 change the first weekly date on or after it, and 4 are inert by design (the
+  Q1-Q3 2008 prints and the prospectus vintage reach no built date: the gate's own test is the firewall's).
+- **Leak scans:** `leak_scan.py` 2,280 (model, later token) pairs, 0 hits (positive control 45 of 45); `forward_refs.py` 0 forward
+  references (46 facts); `selftext.py` 0 misses (140 tokens, 43 dated filings).
+- **Years after the as-of date:** none in the 45 models and reports other than FY labels; `retro_tool run` passes on all 45, with no
+  warning.
+- **Firewall** (run after the build was committed, before any outcome): at the 10 cutoffs above, 0 refusals changed by the planted later
+  facts, and the planted vintage makes the refused dates after each 2008 cutoff pass (9 of 9, 9 of 9, 10 of 10, 9 of 9; vacuous, 0 of 0,
+  from 2009-02-26, when no later date is refused); from 2009-05-06 the planted print, vintage, company figures, dividend, guide, split,
+  company name and impairment words and the tenfold prices change 0 of the 10 to 45 earlier models, with no planted text.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 28, RICH 17, no FAIR.** Legacy tiers BUY 39, ACCUMULATE 3, WATCHLIST 3.
+- **The multiple against the stock's own short window.** Every date prices FY2009E at FY08's $1.10, so the class follows the price
+  against a window median of 18.0-18.9x (the EPP floor at 16x, then 15x, from the yearly lows 15.6x of October 2008 and 16.8x, then
+  15.0x, of 2009): CHEAP on all 23 dates from 2009-02-27 to 2009-07-31 (15.3-17.9x, the 0th-48th percentile), then RICH and CHEAP
+  alternate within a turn of the median (17.2-18.4x) from August to early November, and RICH on all 8 from 2009-11-10 to 2009-12-31
+  (18.3-20.4x, the 60th-96th percentile). BEAR is the 0% cap (FY07 to FY08 rose), BULL and
+  XBULL FY07-FY08's +11.1%/yr; BASE runs +1.1% to +8.6%.
+
+Sensitivity (each call changed alone, the 45 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_awk.py`):
+- **the impairment charge read as recurring (GAAP throughout):** 0 of the 105 dates pass the gate, the batch's deciding call;
+- **FY2007 derived per share from the prospectus's dollar effect** ($501.5M back on $(342.8)M, over 160.0 million shares, $0.99): 89 of
+  105 dates pass (every date with a close), a derivation no rule allows;
+- **every signal at its BEAR value:** 24 classes (CHEAP to RICH), no tier; **at its XBULL value:** 17 (RICH to CHEAP 11, to FAIR 6), no
+  tier: the signals are the largest lever on the built dates;
+- **no net share change in BASE**, **the quarters' margins with the impairment charges in:** no class, no tier.
+
+Judgement calls that could carry hindsight:
+- the goodwill impairment charge read as a one-off and the company's "excluding impairment charge" EPS used (the deciding call: GAAP
+  builds nothing), by a builder who knows how the stock traded;
+- the prospectus's per-share history counted as American Water's own (no date turns on it, as its 2005-2007 are losses either way);
+- nothing derived from the prospectus's dollar effects (89 dates would pass with the 2007 figure derived);
+- the signals, chosen by a builder who knows 2008-2009: revenue, the O&M and interest gaps and the two margins excluding the charge
+  (rule T then sets the thresholds mechanically from four years under RWE's ownership); water volume left out as not comparable;
+- DURABLE, with no registry theme covering a water utility; the non-earnings 8-Ks read by their items and exhibits for guided numbers
+  only, the 10-Qs only for the dividend.
+
+**Ready to extend.** The fact sheet's lists are in date order and hold every key the builder reads (`company_eps`, `dividends`,
+`guides`, `splits`, `distributions`, `company_names`); the builder refuses a print field, a guide, a live theme the filings were not read
+for, a split or distribution with no encoding and any date after 2009-12-31 (`LAST_BUILT`). A 2010-2013 batch starts with the Q4 2009
+release (2010-03-01, before the open) and the FY2009 10-K (2010-03-01), appended by a `gen_awk_1013.py` that asserts this sheet unchanged;
+FY2009 carries the Q1 2009 $450.0 million charge, whose company figure the Q4 2009 release prints.
+
+The hindsight results are in `staging/retrospective/AWK/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
