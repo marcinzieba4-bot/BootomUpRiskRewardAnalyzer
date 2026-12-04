@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  EIX  ·  Edison International  ·  $32.36  ·  RETROSPECTIVE as of 2010-05-28
+  Signal: ◎ ACCUMULATE   Ratio B: 1.03x   Adj gap: +0.09  [FAIRLY VALUED]
+  Point-in-time: 13 sources, latest published 2010-05-28; latest print Q1 2010 (May 7)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2010E revenues, USD bn  →  FY2012E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2010E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric utility (SCE)    $    10.0  $  10.0  $  10.4      +0.0      +0.4
+    -11.4% revenues in FY09
+  Competitive power genera  $     2.4  $   2.4  $   2.5      +0.0      +0.1
+    -15.5% revenues in FY09
+  Financial services and o  $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    -51.7% revenues in FY09
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.4  $  12.4  $  12.9      +0.0      +0.5
+  FY2010E = FY09 $12.36B × (1 − 0.1%: no FY10 revenue guide in numbers, Q1 2010 revenue as reported, applied to the year (no FY10 revenue guide)); split pro rata to FY09 operating revenue by line (the statement of income)
+  Q1 2010 (May 7): revenues $2.81B -0.1%; SCE core earnings -2.4%, EMG core earnings +26.8%;
+  operating margin 17.72% (-195.0bp); pre-tax margin 13.99% (+19.0bp); core EPS $0.82 vs $0.79
+  Activity: total operating revenue $2,810M vs $2,812M a year earlier; SCE core earnings $203M vs $208M; EMG core earnings $71M vs $56M; operating income $498M, income from continuing operations before income taxes $393M; cash and cash equivalents $1,418M at the quarter's end (consolidated); EPS core $0.82 vs $0.79 (GAAP basic $0.72 vs $0.76)
+  FY10: no revenue or margin guide in numbers (BASE takes Q1 2010 revenue growth as reported); core EPS $3.30 from the Q1 2010 release: 'Previously announced annual core earnings guidance of $3.15 - $3.45 per share is reaffirmed.'; shown only: 'EIX basic earnings | 3.15 – $3.45 | 3.05 – $3.35' (Q1 2010 release, GAAP basic EPS, with the non-core items)
+
+  FY2010E EPS check:  $12.4B × 6.9% pre-tax × (1−-11.5%) ÷ 0.328B  =  $2.91  (FY2010E: core EPS guide, the Q1 2010 release's core EPS range $3.15-3.45, midpoint = $3.30; the Q1 2010 release's $3.05-3.35 is GAAP basic EPS, with the non-core items, so it is shown only)
+  FY2012E BEAR check: $12.4B × 6.9% ÷ 0.328B  =  $2.91  (scenario $1.51)
+  FY2012E BULL check: $12.9B × 7.3% ÷ 0.328B  =  $3.21  (scenario $3.78)
+  Every 1pp of pre-tax margin ≈ $0.42 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  SCE core earnings growth          -1036.0%  ≥-524.0%  ≥-11.0%  ≥216.0%     -2.4%  ▲ BULL  ███░
+  EMG core earnings growth          -113.0%  ≥-19.0%   ≥75.0%  ≥168.0%    +26.8%  ◦ BASE  ██░░
+  Revenue growth                     -14.0%   ≥-5.0%    ≥4.0%   ≥17.0%     -0.1%  ◦ BASE  ██░░
+  Operating margin change           -7320.0bp  ≥-3750.0bp  ≥-190.0bp  ≥7110.0bp  -195.0bp  ◦ BASE  ██░░
+  EPS growth (core)                  -69.0%  ≥-32.0%    ≥4.0%  ≥109.0%     +3.8%  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   2.21 / 4.00  (back-solved from $32 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj +0.00  →  Adj composite 2.30  →  Gap +0.09  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY09 revenues -12.4%; Q1 SCE core earnings -2.4%, operating margin 17.72% (-195bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.8x FY10E vs a 11.9x 8.4-yr median (33rd percentile of its own range)  (+0.28 × 25%  =  +0.070)
+    -  Growth vs own history: no FY10 revenue guide in numbers, Q1 2010 revenue as reported -0.1% vs a 5.7% 7-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY09 free cash flow $(0.24)B (consolidated), dividend $1.26 a year, dividends paid $404M in 2009, no repurchase program (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  SCE core earnings growth             -2.4%  -1036.0%  -1033.6%  Rate cases and cost recovery go again…
+  EMG core earnings growth            +26.8%   -113.0%  -139.8%  Wholesale power prices and margins fall
+  Revenue growth                       -0.1%    -14.0%  -13.9%  Fuel, power prices and volumes fall
+  Operating margin change           -195.0bp  -7320.0bp  -7125.0bp  Costs and charges outrun revenues
+  EPS growth (core)                    +3.8%    -69.0%  -72.8%  Core earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$20  (model)  /  $10 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: SCE core earnings growth went from +18.4% (Q4 2009) to -2.4% (Q1 2010);
+  the bear case needs EMG (+26.8% now) and revenues
+  (-0.1% now) to give way as well. SCE's rate-regulated earnings carry most of the cash, EMG's merchant power margins
+  the rest; the bear needs both to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.30  (FY2010E: core EPS guide, the Q1 2010 release's core EPS range $3.15-3.45, midpoint = $3.30; the Q1 2010 release's $3.05-3.35 is GAAP basic EPS, with the non-core items, so it is shown only)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2002 3.9x, 2003 5.0x, 2004 14.4x, 2005 9.8x, 2006 12.5x, 2007 11.6x, 2008 7.7x, 2009 7.3x, 2010 9.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $30/share
+  Current $32 vs Updated EPP $30:  +9%  moderate distance to floor
+  Bear $10 vs Updated EPP $30:  -66%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  SCE core earnings growth                  -524.0     -521.6   BASE floor (vs -2 now)
+  EMG core earnings growth                   -19.0      -45.8   BASE floor (vs +27 now)
+  Revenue growth                              -5.0       -4.9   BASE floor (vs -0 now)
+  Operating margin change                  -3750.0    -3555.0   BASE floor (vs -195 now)
+  EPS growth (core)                          -32.0      -35.8   BASE floor (vs +4 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.30 × (1+0.0%)² = $3.30
+  At 11x P/E (conservative):  $36/share
+  + Cumul. dividends (2yr):  +$2.60/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $36  (▲4 from $32)
+  Conservative total return:  +20% over 2yr  = +10%/yr
+
+  At 9.8x the multiple is already near its 11x median, so the conservative
+  case is a growth question: breakeven at 11x needs FY2012E EPS of $2.71,
+  i.e. -9.4%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $28.84  –  $36.72  (at 45th pct of range)
+  Annual dividend:      $1.26/share  (yield 3.9%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.77
+  1-sigma range (1yr):  $26  –  $39  ($32 ± 21%)
+  2-sigma range (1yr):  $19  –  $46
+  ────────────────────────────────────────────────────────────
+  Bear $10 requires:  ~3.3σ price move  (unusual — requires fundamental break)
+  An electric utility holding company with a competitive generation business with a 0.8 beta: the stock is +11% off its May
+  low while SCE core earnings growth went from +18.4% (Q4 2009) to -2.4% (Q1 2010).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.51   6.9x  $     10    14.7%     14.5%    +0.2pp  EPS -32.4%/yr (worst year FY02-FY09, capped at 0%); P/E to its 10th pct
+  BASE        3.29  11.9x  $     39    51.3%     50.7%    +0.6pp  EPS -0.1%/yr (Q1 revenue + margin + buyback); P/E at its 8.4-yr median
+  BULL        3.78  14.4x  $     54    28.6%     29.3%    -0.6pp  EPS +7.0%/yr (FY02-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.75  15.6x  $    105     5.4%      5.5%    -0.1pp  EPS +43.1%/yr (best 2-yr run FY02-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $43  /  Market EV: $43  /  Current: $32
+  Conservative EV (2yr, ④): $36 + $2.60 divs = $39 total value
+  Downside (→ Bear $10): 69.1%   Upside (→ Bull $54): 66.9%   Ratio B 1.03x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $32 the market needs $43 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.21 against a model
+  read of 2.30: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.03x      +9%    +0.09  FAIRLY VALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.69x      +9%    +0.47  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.85x      +9%    -0.25  MODESTLY OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          0.90x      +9%    +0.15  FAIRLY VALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.08x      +9%    +0.05  FAIRLY VALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             1.03x      +9%    +0.39  MODESTLY UNDERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 1.03x     -18%    +0.29  MODESTLY UNDERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    1.03x      +9%    +0.27  MODESTLY UNDERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (early August) — the next read on SCE (-2.4% now) and EMG (+26.8% now) core earnings
+  (2) Margins — operating -195.0bp and pre-tax +19.0bp in Q1 2010: rate cases, power prices and charges
+  (3) The FY10 outlook — core EPS $3.30 (the Q1 2010 release's core EPS range $3.15-3.45, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY09 net cash provided by operating activities $3,045M less capital expenditures $3,282M (consolidated: SCE's utility investment above all)
+  (5) Capital return at 10x — dividends paid $404M in 2009, no repurchase program (the statement of cash flows): management's own read of the multiple
+  ◎ ACCUMULATE  |  EPP floor $30  |  ADD below ~$33  |  TRIM above $54
+════════════════════════════════════════════════════════════════════════
+
