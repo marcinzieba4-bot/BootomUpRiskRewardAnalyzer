@@ -142,3 +142,60 @@ Two-year scenario landing by class: CHEAP BASE 68, FAIR BASE 22, RICH BASE 82, R
 - Whether the RICH calls of 2017 fail because of the window, the GAAP basis, the missing fiscal 2018 target or the market's 2018-2019
   rally: the outcomes cannot separate them, and none of them may be tuned on this evidence.
 - 2017 H2's two-year window ends in late 2019; the three-year columns of 2017 reach into 2020's drawdown and are not read here.
+
+# SBUX retrospective, 2018-2021: findings (HINDSIGHT)
+
+Everything below reads the `outcome.json` files of the 209 weekly dates of 2018-01-05 to 2021-12-31: labels, never inputs. Nothing here
+changes a rule, a fact or a model; a change of rule would be a new method version and a full re-run (CLAUDE.md). The batch was built,
+validated and firewalled before any of these outcomes was computed (retro/README.md, "SBUX 2018-2021").
+
+## The numbers
+
+Medians by class and half-year (`retro/generators/sbux/findings_tables.py --from 2018-01-01 --to 2021-12-31`; total returns include
+dividends, "vs SPY" is the excess over SPY's total return; the call is the price-state call's own two-year check):
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 74 | +31.4 | +20.1 | +27.9 | +16.4 | +90.2 | +39.4 | +44.1 | -43.2 | 45/74 |
+| FAIR | 37 | -11.1 | -21.4 | -0.6 | -7.7 | -7.5 | -39.3 | -15.8 | -44.6 | 30/37 |
+| RICH | 98 | +19.0 | +1.3 | +34.5 | -12.9 | +23.2 | -16.8 | +23.8 | -43.2 | 43/98 |
+| 2018 H1 | 26 | +30.9 | +23.8 | +41.5 | +26.9 | +102.1 | +45.5 | +46.4 | -43.2 | 23/26 |
+| 2018 H2 | 27 | +56.7 | +52.5 | +56.4 | +30.5 | +105.3 | +49.6 | +41.2 | -43.2 | 17/27 |
+| 2019 H1 | 25 | +1.5 | +0.4 | +52.7 | +7.1 | +19.0 | -39.8 | +19.2 | -43.2 | 0/25 |
+| 2019 H2 | 27 | +2.7 | -13.7 | +33.7 | -17.8 | +6.8 | -25.1 | +25.4 | -39.9 | 10/27 |
+| 2020 H1 | 25 | +48.3 | +6.3 | +10.7 | -32.7 | +42.7 | -2.4 | +36.0 | -38.2 | 19/25 |
+| 2020 H2 | 27 | +32.5 | +0.4 | +4.9 | -9.9 | +17.0 | -18.4 | +6.6 | -44.6 | 26/27 |
+| 2021 H1 | 25 | -21.5 | -27.4 | -2.3 | -6.5 | -12.2 | -45.8 | -16.2 | -44.6 | 19/25 |
+| 2021 H2 | 27 | -20.9 | -6.5 | -12.1 | -14.1 | -11.5 | -43.5 | -13.5 | -40.2 | 4/27 |
+| all | 209 | +17.7 | +1.6 | +23.5 | -8.3 | +20.8 | -18.9 | +21.7 | -43.2 | 118/209 |
+
+Two-year scenario landing by class: CHEAP BASE 32, CHEAP BEAR 42, FAIR BASE 4, FAIR BEAR 33, RICH BASE 14, RICH BULL 64, RICH XBULL 20
+
+By run of consecutive classes (median two-year excess over SPY; calls held): RICH 2018-01-05 to 01-19 (3; +32.9; 0), CHEAP 2018-01-26
+to 10-26 (40; +31.4; 40 of 40), RICH 2018-11-02 to 2020-02-21 (69; -11.9; 17), CHEAP 2020-03-06 to 04-24 (8; -42.2; 3), RICH
+2020-04-30 to 10-23 (26; -14.9; 26 of 26), FAIR 2020-10-30 to 2021-05-07 (28; -6.7; 27), then CHEAP and FAIR alternating to 2021-12-31
+(34 dates, -2.6 to -18.2; 5 calls held).
+
+## What the series suggests (hypotheses)
+
+- **CHEAP in 2018 was right:** all 40 calls held, +31.4 points over SPY over two years. Those dates rest on FY18E $3.34, the GAAP range
+  with the East China gain, the batch's closest EPS call (14 classes at a derived $2.25, 12 of them these CHEAP dates turning RICH). The
+  gain flattered the year's EPS, yet the stock still outran SPY: the hindsight question, not concluded, is whether the call was right
+  for the wrong reason.
+- **RICH from late 2018 to February 2020 was mixed:** -11.9 points over two years at the median, 17 of 69 calls held; 2019 H1's dates
+  (0 of 25) had the 2019 rerating ahead of them, 2019 H2's had the 2020 drawdown inside their window.
+- **The COVID dates split:** CHEAP in March-April 2020 (on FY20E $2.865, then FY19's $2.92 after the withdrawal) trailed SPY's rebound
+  by 42 points over two years, while RICH on FY20E $0.53-0.575 (April-October 2020) held all 26 calls. A depressed-year EPS made the
+  stock look rich exactly when it later lagged; whether that is the method or the period cannot be told from 34 dates.
+- **2021 failed in both directions:** FAIR (on the guided GAAP margin level, the batch's largest own call at 52 classes) and the CHEAP
+  dates after the Q3 FY21 print all trailed SPY over two years (-3 to -18 points). The margin level kept these dates off RICH; without
+  it they would have been RICH, which the two-year outcomes would have favoured. That is a hindsight observation about one reading, not a
+  reason to change it.
+- **The frozen parts still dominate:** the signals at XBULL (86 classes) and BEAR (61) move more than any of the batch's readings; a
+  five-year window moves 16.
+
+## Not concluded
+
+- Whether the 2018 CHEAP calls rest on the East China gain or on the 2018-2019 rerating: the outcomes cannot separate them.
+- The 2020-2021 dates' two- and three-year windows include the pandemic rebound and the 2022 drawdown; one regime cannot support a rule.
+- The three-year columns of 2021 reach into 2024 and are not read here.
