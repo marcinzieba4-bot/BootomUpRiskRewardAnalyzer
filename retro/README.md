@@ -52881,7 +52881,11 @@ Controls and checks (before any outcome):
 - **Years after the as-of date:** `retro_tool run` passes on all 209, with no warning; its first pass warned on the 150 dates
   of 2019-2021 for a later year in the greenhouse gas quotes of the ENERGY_TRANSITION reading (the 10-Ks' emission goals "by 2025"), so
   the quotes now end before the target year (the AWK 2010-2013 rule), the 150 were rebuilt and re-run clean.
-- **Firewall** (run after the build was committed, before any outcome): FIREWALL_RESULT
+- **Firewall** (run after the build was committed, before any outcome): at the 15 cutoffs above, 0 refusals changed by the planted later
+  facts (the gate's control is vacuous, 0 of 0, as no date after 2009 is refused), and the planted print (now with an impairment
+  charge), vintage (with every theme read, EV and CRYPTO among them), company figures naming what they exclude, dividend, EPS guides of
+  every year to 2022 with their words, split, company name and impairment words and the tenfold prices change 0 of the 463 to 672
+  earlier models, with no planted text.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 209.** Legacy tiers AVOID 208, WATCHLIST 1 (2020-03-20, the COVID-19 low).
