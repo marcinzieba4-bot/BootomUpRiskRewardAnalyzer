@@ -92,3 +92,53 @@ Medians per group; total returns include the dividends paid from April 2010.
 
 Four years of one stock in a long bull market mostly test "buy lower" (retro/README.md, "Scoring a single stock"); 192 of 198 is not
 evidence of a rule.
+
+# SBUX retrospective, 2014-2017: findings (HINDSIGHT)
+
+Everything below reads the `outcome.json` files of the 210 weekly dates of 2014-01-03 to 2017-12-29: labels, never inputs. Nothing here
+changes a rule, a fact or a model; a change of rule would be a new method version and a full re-run (CLAUDE.md). The batch was built,
+validated and firewalled before any of these outcomes was computed (retro/README.md, "SBUX 2014-2017").
+
+## The numbers
+
+Medians by class and half-year (`retro/generators/sbux/findings_tables.py --from 2014-01-01 --to 2017-12-31`; total returns include
+dividends, "vs SPY" is the excess over SPY's total return; the call is the price-state call's own two-year check):
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 68 | +42.1 | +32.5 | +47.7 | +35.1 | +52.9 | +18.4 | +48.5 | -15.5 | 67/68 |
+| FAIR | 22 | +6.2 | -1.8 | +20.2 | +0.4 | +27.5 | -6.6 | +6.8 | -18.5 | 21/22 |
+| RICH | 120 | +1.1 | -15.4 | +8.5 | -25.2 | +37.5 | +3.1 | +2.8 | -21.3 | 71/120 |
+| 2014 H1 | 26 | +33.5 | +19.4 | +60.8 | +48.1 | +63.9 | +31.0 | +53.2 | -14.8 | 26/26 |
+| 2014 H2 | 27 | +50.1 | +48.4 | +46.8 | +34.0 | +49.6 | +16.6 | +49.2 | -16.5 | 27/27 |
+| 2015 H1 | 26 | +24.2 | +25.7 | +25.2 | +7.6 | +26.3 | -9.4 | +18.1 | -18.5 | 26/26 |
+| 2015 H2 | 27 | -4.0 | -14.8 | -1.8 | -33.1 | +2.3 | -43.4 | -1.9 | -18.5 | 26/27 |
+| 2016 H1 | 25 | +2.2 | -18.5 | +4.0 | -33.6 | +30.9 | -17.6 | -0.1 | -18.4 | 25/25 |
+| 2016 H2 | 27 | +2.9 | -16.2 | +9.2 | -29.9 | +64.4 | +18.7 | +0.9 | -24.8 | 26/27 |
+| 2017 H1 | 26 | +0.0 | -18.0 | +31.1 | +6.7 | +34.9 | +6.2 | +3.0 | -24.8 | 3/26 |
+| 2017 H2 | 26 | +5.8 | -10.7 | +60.0 | +37.6 | +66.9 | +26.6 | +37.8 | -21.3 | 0/26 |
+| all | 210 | +6.2 | -9.1 | +27.8 | +7.0 | +48.2 | +11.1 | +8.1 | -18.5 | 159/210 |
+
+Two-year scenario landing by class: CHEAP BASE 68, FAIR BASE 22, RICH BASE 82, RICH BULL 38.
+
+## What the series suggests (hypotheses)
+
+- **CHEAP (2014 to March 2015) was right, and by a wide margin:** +47.7% over two years, +35.1 points over SPY, 67 of 68 calls held.
+  The CHEAP dates are those where BASE still carried the 16-18% revenue guides (the Starbucks Japan consolidation in them) and the
+  margin steps, at 29-30x the current year's EPS.
+- **RICH from mid-2015 to 2016 was right for two years and wrong at three:** the RICH dates of 2015 H2 to 2016 H2 trailed SPY by 30-34
+  points over two years, then the three-year column turns (2016 H2 +18.7 points), as the stock's 2018-2019 rerating arrives inside a
+  third year the method does not score.
+- **RICH in 2017 failed:** 3 of 26 and 0 of 26 calls held, two-year excess +6.7 and +37.6 points. On those dates the ten-year window had
+  lost the 2000s' 40x multiples, so 29-33x the current year's EPS sat at the window's 74th-88th percentile; and from the Q4 FY17 print the
+  current-year EPS was FY17's GAAP $1.97 (no fiscal 2018 figure in a filing, BEAR at the 0% cap). The hindsight question, not concluded,
+  is whether a window that has lost a growth decade reads a business at its own steady multiple as rich; the five-year window (72
+  classes in the sensitivity) would have moved the opposite way for some of these dates.
+- **The batch's own readings matter little next to the frozen parts:** non-GAAP EPS from fiscal 2015 moves 25 classes (2015-2016), the
+  other readings 0-1; the signals at BEAR or XBULL (74 and 132) and the window (72) dominate, as in 2010-2013.
+
+## Not concluded
+
+- Whether the RICH calls of 2017 fail because of the window, the GAAP basis, the missing fiscal 2018 target or the market's 2018-2019
+  rally: the outcomes cannot separate them, and none of them may be tuned on this evidence.
+- 2017 H2's two-year window ends in late 2019; the three-year columns of 2017 reach into 2020's drawdown and are not read here.

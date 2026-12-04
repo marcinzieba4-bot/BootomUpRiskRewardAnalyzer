@@ -2251,7 +2251,7 @@ touching either directory.
   2014-08-08); a five-year window moves 23 classes, the signals at XBULL 20 and at BEAR 14, FY2008 at a derived $1.86 13, the batch's own
   readings 0; verbatim 432/432, controls 44 of 45 (1 inert), firewall 0 changes at 39 cutoffs; built in a new session without opening the
   2008-2013 outcomes or findings (retro/README.md, "MNST 2014-2017").
-  SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2013-12-31 so far),
+  SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
   machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to
   September 30, each year end from the 10-Ks' own words; 53-week fiscal 1999 and 2004 as published); prices as traded (Yahoo's 2015
@@ -2291,6 +2291,26 @@ touching either directory.
   BEAR 69, GAAP throughout 9, no reading of the 2010-2013 filings more; a first-draft forward reference (2011's gains named in the FY2010
   vintage note) was caught by `forward_refs.py` and fixed before any outcome; built in a new session without opening the 2008-2009
   outcomes or findings (retro/README.md, "SBUX 2010-2013").
+  From 2014 (a full-data batch, `gen_sbux_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 210 dates,
+  2014-01-03 to 2017-12-29, none refused; the FY2014-FY2017 10-Ks are four more vintages (the FY2014 10-K's foodservice fee
+  reclassification of fiscal 2012-2013 revenues as published); FY2014 at the company's $2.66 excluding the litigation credit and the Q4
+  transactions (the ACN rule, as decided in 2008), GAAP from FY2015 (FY15 $1.82 with the $0.26 Japan gain, FY16 $1.90, FY17 $1.97), as
+  the releases' non-GAAP measures then also remove the recurring amortization of the Starbucks Japan intangibles (the AVGO, PFE, V and SYK
+  rule; the batch's largest EPS call, 25 classes), no year near the one-off tests; the two-for-one split effective 2015-04-09 (Yahoo's
+  date) is the third `splits` record, on_basis now restating prints, Q4 years, guides and dividend rates, and the 8-K of 2015-03-19's
+  split-adjusted FY2015 range read x2 before the split (`split_basis`, new); the fiscal-year EPS ranges from the releases, the 10-Ks'
+  'View Ahead' and, new, the 10-Qs' outlook sentences, GAAP from FY2015 (FY2017's $2.06-2.10 and $1.96-1.97 come from the 10-Qs, as the
+  releases from Q2 FY17 contain no targets: `outlook_elsewhere`, no field, no withdrawal); FY2018 none (a bound), so FY17's $1.97 stands;
+  revenue guides as before ('10% or greater', '10%+', 'in excess of' bounds; the 52-week figures for fiscal 2016 and 2017; the FY2015
+  range with the then pending Japan deal as published); fiscal 2014's margin steps and fiscal 2015's 'flat' (0bp) the guided step;
+  dividends $0.32 (then $0.16 after the split), $0.20, $0.25, $0.30; Starbucks Japan in the figures from Q1 FY15, fiscal 2016 a 53-week
+  year, East China and Tazo text; DURABLE; ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's words and out of scope
+  (`theme_reads`; the FY2015 10-K's one e-commerce word is Starbucks' own online sales); the releases' "per share now" whitelists BMW's
+  SHARE NOW term in 40 models (`LINT_ALLOW`); Teavana Oprah Chai, Starbucks College Achievement Plan, Green Apron Delivery, Princi, Siren
+  Retail, Nitro Cold Brew and Upstanders join the anachronism list; CHEAP 68, FAIR 22, RICH 120 of 210 dates (CHEAP to 2015-03, RICH from
+  2015-06 but for late 2016); the signals at XBULL move 132 classes, at BEAR 74, a five-year window 72; verbatim 383/383, controls 69/69,
+  firewall 0 changes at 32 cutoffs; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
+  "SBUX 2014-2017").
   BMW (Bayerische Motoren Werke Aktiengesellschaft, Xetra: BMW, Yahoo BMW.DE), the sixty-fourth ticker, sits in `staging/retrospective/BMW` (2016-03-18 to 2026-11-27; 2008-2017 requested, then 2018-2021 and 2022-2026),
   the first ticker without SEC filings: its facts come only from the reports BMW Group's Company Reports page lists, downloaded with a
   headless browser, converted with `retro/tools/pdf2text.py` (new) and checked word for word (153/153); each report is dated by BMW's
