@@ -157,3 +157,50 @@ The call held on 124 of 208 dates; ETR beat SPY over two years on 102. Scenario 
   did better than the RICH calls on the guides without them, but that is two years of one stock.
 - The CHEAP calls of 2014 held only half the time, with the merchant price swings (+54% in Q1 2014, then -26% a year later) the likely
   reason the BULL case did not arrive.
+
+# ETR 2018-2021: hindsight findings (labels, never inputs)
+
+Computed after the build, validation outputs, README section ("ETR 2018-2021") and firewall result were committed and pushed, with
+`retro_tool.py outcome` run serially on the 209 dates (every one has a 2-year horizon; the price caches checked to parse afterwards). Built
+in a session that did not open the 2008-2017 outcomes or findings above until this step. Tables from
+`retro/generators/etr/findings_tables.py 2018,2019,2020,2021`. Nothing here may feed a fact sheet, a builder or a rule; changing a rule
+means a new method version and a full re-run.
+
+## Totals (209 dates)
+
+| Class | Dates | Median 2-yr total return | Beat SPY | Cleared 15%/yr hurdle | Call held | Median m12-24 avg price |
+|---|---|---|---|---|---|---|
+| RICH | 209 | +15.4% | 90 | 33 | 111 | +7.0% |
+
+Legacy tiers: AVOID 202, WATCHLIST 7. Scenario landing at two years: XBULL 117, BULL 55, BASE 37, BEAR 0.
+
+| Year | Dates | Median 2-yr total return | Range | Beat SPY | Cleared hurdle | Call held |
+|---|---|---|---|---|---|---|
+| 2018 | 52 | +33.5% (AVOID +31.3%, WATCHLIST +82.6%) | +10.5% to +86.6% | 46 | 27 | 4 |
+| 2019 | 52 | +7.3% | -9.0% to +24.3% | 0 | 0 | 52 |
+| 2020 | 53 | +20.1% | -16.4% to +53.2% | 13 | 6 | 35 |
+| 2021 | 52 | +3.7% | -9.3% to +31.1% | 31 | 0 | 20 |
+
+## What the outcomes say
+
+- **2018 (RICH on all 52, held on 4):** the calls on FY17E $7.10 (January to mid-February, +58% to +87% over two years) and on FY18E $6.55
+  (+31.3% median, every one of 36 beating SPY) failed: the stock kept re-rating through 2018-2019 as Entergy moved toward a pure utility,
+  the pattern the 2014-2017 findings saw in 2017. Only the last nine dates, on the revised $7.00, held on four.
+- **2019 (RICH on all 52, held on all 52):** on FY18's $7.31 the stock at 12-17x returned +7.3% median over two years, none beat SPY or
+  cleared the hurdle; the two years include the 2020 crash (a -42% drawdown on every date) and a flat 2021.
+- **2020 (held on 35 of 53):** the January-February dates (on FY18's $7.31, then FY19's GAAP $6.30) returned -16% to 0% and held; the
+  dates bought in or after the March 2020 crash returned +14% to +53% and the call failed on many of them, though only 13 beat SPY.
+- **2021 (held on 20 of 52):** on FY20's GAAP $6.90 the returns faded through the year (+21% for January-February, about +3% median after the
+  Q1 2021 print); the dates beat SPY 31 times, as SPY fell in 2022.
+- **The deciding call did not decide anything here.** The EWC adjustment read as recurring (2019-2020 at GAAP, the adjusted guides display
+  only) moved no class in the sensitivity runs, so these outcomes do not grade that reading.
+
+## Hypotheses (not rules)
+
+- The ten-year window's median (11.2-11.9x), set while merchant nuclear earnings were a large share of Entergy's, kept the stock RICH on every
+  date; in 2018 the market priced the move to a regulated utility at a higher multiple (the 2017 hypothesis again), from 2019 the RICH calls
+  held as returns slowed. Two regimes of one stock, not evidence for a rule.
+- RICH calls held when the two years held a market drawdown (2019 dates) and failed when they started from one (spring 2020): the class
+  says little about timing against the market.
+- The XBULL landing on 117 dates says the scenario range was set too low for a utility whose multiple was changing; it rests on the frozen
+  1997-2006 thresholds and window, carried-over calls the README lists.

@@ -53696,6 +53696,190 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ETR/FINDINGS.md`: hypotheses, never inputs.
 
+### ETR 2018-2021: the FY2017-FY2020 vintages, the exit from merchant nuclear, adjusted EPS without the EWC business, the EV and CRYPTO readings
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for ETR, 2018-2021. same rules as before"); the code is branch
+`claude/admiring-rubin-al3jjp` at eda1d435, the coordinating session's merge with ETR 2014-2017; nothing else was merged in. Built in a new
+session without opening the 2008-2017 outcomes or findings (`staging/retrospective/ETR/FINDINGS.md`, `SERIES.md`, the `outcome.json`
+files); no ETR profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read, and VMC, AWK and EIX
+(built in parallel sessions) are separate. A full-data batch: on 2026-12-04 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address). `retro/generators/etr/gen_etr_1821.py` reads the 2008-2017 sheet,
+asserts every earlier fact unchanged (the sheet must hold no fact published in 2018 or later) and appends; a later batch extends it the same
+way. 209 weekly dates, 2018-01-05 to 2021-12-31 (52, 52, 53, 52); none is refused.
+
+```bash
+python3 retro/tools/edgar.py index 65984 DIR
+python3 retro/tools/edgar.py fetch 65984 DIR --from 2018-01-01 --to 2021-12-31 --forms 10-K 10-K/A 8-K 8-K/A
+for m in 2018-11 2019-11 2020-11 2021-11; do python3 retro/tools/edgar.py fetch 65984 DIR --from $m-01 --to $m-30 --forms 10-Q; done
+python3 -I retro/generators/etr/gen_etr_1821.py --filings DIR        # appends ET101-ET125; writes retro/facts/ETR.json
+python3 -I retro/tools/verbatim.py DIR/checklist_etr_1821.json      # 614/614
+python3 retro/build_etr.py --weekly 2008-01-01 2009-12-31; python3 retro/build_etr.py --weekly 2010-01-01 2013-12-31
+python3 retro/build_etr.py --weekly 2014-01-06 2017-12-31            # regression: clean
+python3 retro/build_etr.py --weekly 2018-01-01 2021-12-31            # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/ETR/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/etr/controls_etr_1821.py; python3 retro/generators/etr/sens_etr_1821.py SCRATCH
+python3 retro/tools/leak_scan.py ETR --from 2018-01-01; python3 retro/tools/forward_refs.py ETR --from 2018-01-01
+python3 -I retro/tools/selftext.py ETR --filings DIR --from 2018-01-01
+```
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K Items 2.02
+and 7.01, exhibit 99 or 99.1: the summary per-share table, Appendix A-1 and A-3's special items (to the Q4 2018 release) or adjustments (from
+the Q1 2019 release) by driver, A-4's EWC lines in the Q4 releases, Appendix C's Utility, Parent & Other tax items and GWh billed, Appendix D's
+"EWC Nuclear Fleet" measures, the earnings guidance section and the consolidating income statements); the 8-K of 2018-01-29 (Item 7.01, the
+Tax Act's preliminary effects); the Hurricane Laura and Hurricane Ida 8-Ks of 2020-09-22 and 2021-09-21 (Item 7.01, each affirming the year's
+adjusted range); the FY2017-FY2020 10-Ks' Item 6, consolidated statements of operations (income statements from the FY2019 10-K) and cash
+flows, the business segment note, the merchant nuclear fleet's MD&A table and Items 1, 1A and 5 (each searched for "cyclical", "cloud",
+"e-commerce", "streaming", "electric vehicle", "vehicle", "crypto", "bitcoin", "blockchain", "digital currenc" and reserves); the
+third-quarter 10-Qs of 2018-2021, only for the dividend declarations. Every other 8-K of the range was read by its items and first
+paragraph: the Vermont Yankee sale's completion (Item 2.02, 2019-01-11: a fourth-quarter charge "considered a special item", no figure),
+the forward sale agreements and their settlements (2018-06-11, 2018-12-12, 2019-05-30), the notes, credit agreement, officer and vote 8-Ks,
+the Arkansas FRP legislation (2021-03-23), the equity distribution agreement (2021-01-11), Hurricane Zeta (2020-11-06) and the Statistical
+Report and Investor Guide 8-Ks (2018-06-27, 2019-06-28, 2020-06-30, 2021-06-28): none states an EPS range or a revenue or margin guide in
+numbers. **Not read:** the investor slides of 2020-09-22 (exhibit 99.2), 2021-04-08 and 2021-09-29 (filed as slide images: no text), the
+other 10-Qs, the proxy statements, and the webcast slides and calls the releases point to ("See webcast presentation slides for additional
+details": not filed). The source ids are `ET101`-`ET125` (ET101-ET104 the 10-Ks, ET105-ET120 the releases, ET121-ET122 the hurricane 8-Ks,
+ET123-ET125 the 10-Qs). Decided on 2026-12-04, before any 2018-2021 outcome was computed:
+
+- **The company and its listing.** Entergy Corporation, NYSE: ETR on every date (each 10-K's Item 5). Yahoo's series records no event in the
+  range (its one factor is still the 2-for-1 split of 2024-12-13). The sales of Vermont Yankee (2019-01-11), Pilgrim (2019) and Indian Point
+  (2021), the plants' shutdowns, the Choctaw, Montgomery County and Washington Parish plants and the 2018-2019 forward sales of common stock
+  are in the figures as the filings publish them; the pending Palisades sale is text only. No pro forma figure is used.
+- **Vintages.** The FY2017-FY2020 10-Ks (accepted 2018-02-26 before the open, 2019-02-26, 2020-02-21 and 2021-02-26 during the session),
+  each the ten fiscal years to the latest one; a year the vintage's own 10-Ks no longer print is carried from the FY2016 vintage as
+  published there (`eps_sources`, `revenue_sources`, `shares_sources`). The FY2020 10-K still prints Item 6. No year's revenue or EPS is
+  restated; the FY2018 10-K restates 2016-2017 operating income for the pension cost presentation (ASU 2017-07: FY2017 $1,260M to $1,360M),
+  used as published in each vintage's own year only. From the FY2018 10-K the merchant fleet's MD&A table prints the energy price and the
+  capacity price apart, so a vintage's displayed price is "Average energy price ($/MWh)" (display only; the frozen signal reads the
+  releases' "Average energy/capacity revenue per MWh"). The FY2018-FY2020 10-Ks state no dividend paid in Item 5; their "At its January
+  meeting, the Board declared a dividend of $0.91 (0.93, 0.95) per share." is the vintage's rate.
+- **Release timing.** Nine earnings 8-Ks were accepted before the open and seven during the session (Q1, Q3 and Q4 2018, Q2, Q3 and Q4
+  2019, Q1 2020; each week dated the next trading day, as the Q2 2017 print was). A Q4 print extends the history until the 10-K
+  (`fy_actual`), as before.
+- **EPS: the 2008-2017 rule, applied to the items each release lists.**
+  - **2017 operational $7.20 and 2018 operational $7.31** (GAAP $2.28 and $4.63): every special item is a one-off, the 2017 tax reform's
+    remeasurement of deferred taxes ($(1.00) Utility, $0.29 Parent & Other, $(2.20) EWC; its 2018 reversal $0.21), the impairments and
+    costs of the decisions to close or sell the merchant nuclear plants ("Items associated with the strategic decision to exit the EWC
+    business" from the Q4 2018 release; the 2014-2017 reading), the FitzPatrick sale's gain and tax benefit. 2016 stays $7.11 (the Q4 2017
+    release reprints it, asserted equal).
+  - **The income tax items the company keeps in both bases stay in, each year tested** (`tax_tests`, the 2011, 2015 and 2016 reading):
+    2017's EWC tax items of the second quarter ($2.07, "which increased EPS $2.07 in second quarter 2017", the Q4 2017 release) are under half
+    of the $5.13 without them; Utility, Parent & Other's "Other income tax items, net of customer sharing" were $(0.17), a charge. 2018's
+    Utility, Parent & Other "Difference between effective and statutory income tax rates" ($1.27, the Q4 2018 release's Appendix C-1) is under
+    half of the $6.04 without it; EWC's 2018 tax items are words only ("less favorable income tax items").
+  - **2019 GAAP $6.30 and 2020 GAAP $6.90. The batch's deciding call.** From the Q1 2019 release ("Beginning with first quarter 2019
+    financial results, Entergy intends to report earnings using the non-GAAP measure of Entergy adjusted earnings", the Q4 2018 release) the
+    company's only non-GAAP measure is adjusted EPS, which leaves out the whole Entergy Wholesale Commodities business: its "Adjustments by
+    Driver" print one line, "Total EWC" ($0.74 in 2019, $(0.32) in 2020), and Appendix A-4 shows it is the business's operating revenues,
+    fuel, O&M, decommissioning, trust earnings and taxes as well as its impairments. That removes a business's own recurring results while it
+    operates, the 2004 Entergy-Koch Trading and Gulf South and the 2006 ENOI reading (the WM 'Further Adjusted' and PEP 2008 core rules), so
+    adjusted EPS ($5.40, $5.66) is not the company's figure excluding only one-offs and no operational figure is printed for these years:
+    GAAP stands. Each year's listed items face the AAPL FY2002 test and its mirror (`one_off_tests`): 2019's valuation allowance items (+$0.21,
+    $(0.05)) and the EWC impairments ($290M before tax, $1.47 a share as an upper bound) and 2020's IRS settlement of the E-LA business
+    combination ($1.96 Utility, $(0.31) Parent & Other), the SERI refund provision ($(0.09)) and EWC's $27M of impairments meet neither.
+  - The history is thus a seam, as published: 2008-2018 operational with EWC's operating results in, 2019-2020 GAAP with EWC's results and
+    impairments in. On these figures the history from the FY2020 10-K is 2011 $7.62, 2012 $6.23, 2013 $5.36, 2014 $5.83, 2015 $6.00, 2016
+    $7.11, 2017 $7.20, 2018 $7.31, 2019 $6.30, 2020 $6.90.
+- **The prints' EPS signal:** operational to the Q4 2018 print (no special item removes a recurring cost), as reported from the Q1 2019
+  print (the adjustments remove the EWC business: `recurring_items`), each against the year-ago quarter as its own release prints it. The
+  Q4 2019 print's year-ago quarter is a loss ($(0.36)), so its EPS growth is measured on the loss's absolute value (+633.3%, the CAT rule; new
+  in `build_etr.py`'s check, identical for a positive year-ago figure). Revenue and the operating margin as reported, the EWC impairments in
+  (Q4 2017 +10,621bp against Q4 2016's impairments, Q3 2018 -1,467bp, Q4 2018 -1,815bp, Q4 2019 +1,921bp, Q2 2021 -1,225bp).
+- **The guides** (18, each with its basis; still no revenue or margin guide in numbers, so BASE stays the latest quarter's revenue growth plus
+  the buyback):
+  - FY2018 $6.25-6.85 consolidated operational (the Q4 2017 release; affirmed in the Q1 and Q2 2018 releases), excluding only the special
+    items, all one-offs (the release estimates the plant-decision costs at $(2.35), then $(2.55), $(2.75), $(2.95)): used; updated to
+    $6.75-7.25 by the Q3 2018 release with "higher-than-planned income tax items, including a potential item in the fourth quarter of 2018"
+    in (used as published, the tax items' reading). The Utility, Parent & Other adjusted range ($4.50-4.90) is a component, display only (the
+    MSFT segment rule), as are the 8-K of 2018-01-29's 2018-2020 Utility, Parent & Other outlooks.
+  - **FY2019-FY2021: every guide is adjusted EPS** (FY2019 $5.10-5.50 to $5.25-5.45, FY2020 $5.45-5.75 to $5.60-5.70, FY2021 $5.80-6.10 to
+    $5.90-6.10; the releases and the two hurricane 8-Ks), which leaves out the EWC business's own results, so each is display only
+    (`unused`, new in `build_etr.py`: the guide line quotes it, no field) and the last full year's EPS stands (the rollover rule): FY18's $7.31
+    for FY2019E, FY19's $6.30 for FY2020E, FY20's $6.90 for FY2021E. Each release also estimates "the contribution of EWC to Entergy's
+    as-reported EPS" ($(1.25), $(1.20), $(0.95), $(0.70) for 2019; $(0.40), $(1.25), $(0.55), $(0.30) for 2020; $(1.45), $(1.70), $(1.10),
+    $(0.80) for 2021): words beside a non-GAAP range with other adjustments unforecast, so no GAAP range is derived (quoted in the guide line;
+    tested below). The Q2 2019 release's 2020-2021 adjusted outlooks are not encoded (each year's own guide supersedes them before it is
+    current).
+- **The merchant nuclear price.** "Average energy/capacity revenue per MWh" under "EWC Nuclear Fleet" on every print, as each release labels
+  it, each quarter against the year-ago column its own release prints. **The Q4 2018 release's row repeats the Q3 2018 release's row exactly**
+  ($48.97 against $48.82, year to date $49.13 against $51.82), while its other EWC rows changed; the Q4 2019 release prints the same
+  $48.97 for Q4 2018. Used as published (no filing corrects it; noticing it needs only the two releases side by side, disclosed).
+- **Dividends:** $0.91 from the Q3 2018 10-Q (accepted 2018-11-05 after the close, dated 2018-11-06), $0.93 from the Q3 2019 10-Q
+  (2019-11-05), $0.95 from the Q3 2020 10-Q (2020-11-05), each "On October .., Entergy Corporation's Board of Directors declared a common
+  stock dividend of ..."; $1.01 from the Q3 2021 release ("Entergy's Board of Directors declared a quarterly dividend of $1.01 per share, a
+  six percent increase.", before the open on 2021-11-03, two days before its 10-Q). The Q4 releases' "raised its dividend" are words.
+- **Signals and rule T** unchanged (the 1997-2006 thresholds); the segment bridge reads the business segment note as before.
+- **Themes.** DURABLE, risk 2: each 10-K's one "cyclical" is still "Some of these factors are inherently cyclical or temporary in nature,
+  such as the weather or economic conditions, and rarely have a long-lasting effect on Entergy's operating results." (quoted). EV (live
+  2020-01-01) and CRYPTO (2020-10-21) join the live themes; every vintage carries its own 10-K's reading of all six (`theme_reads`; the
+  builder's READ_THEMES gains EV and CRYPTO): no FY2017-FY2020 10-K contains "e-commerce", "streaming", "electric vehicle", "crypto",
+  "bitcoin", "blockchain" or "digital currenc" (asserted); the FY2018 and FY2019 10-Ks' cloud words are an accounting standard for cloud
+  computing arrangements and (FY2018) "cloud-service providers supporting business operations" among Entergy's own IT suppliers, quoted and
+  read as a user of cloud services, out of scope; EV's scope (ICE powertrains, auto parts, fuel retail) names no electric utility, the
+  10-Ks' one vehicle sentence on emissions (the EPA's greenhouse gas rules "from certain vehicles") quoted; CRYPTO's scope names payments
+  networks, banks, exchanges and remittance; ENERGY_TRANSITION as in 2014-2017 (no reserves or refinery of Entergy's own; the CO2-intensity
+  sentence, "low-emitting generation technologies" in the FY2020 10-K, quoted). The watch list stays empty.
+- **No anachronism added:** the plant, storm and transaction names of the range are dated by their own filings.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** 19 carry a false calendar-year warning, each from a filing's own words in the guide line:
+  the Q2 2019 release's EWC estimate "in 2019, 2020 and 2021" (13 dates, 2019-08-01 to 2019-10-25) and the Hurricane Ida 8-K's "2022 and
+  2023 adjusted earnings per share outlooks" (6 dates, 2021-09-24 to 2021-10-29).
+- **Verbatim:** 614 of 614 strings are in their own filings.
+- **Regression:** `build_etr.py --weekly 2008-01-01 2009-12-31`, `2010-01-01 2013-12-31` and `2014-01-06 2017-12-31` leave the 522 earlier
+  models byte-identical (git status clean): the builder's changes are an optional guide field (`unused`), EV and CRYPTO in READ_THEMES (live
+  only from 2020), the EPS growth formula on a year-ago loss (identical for a positive one) and the GWh table's name for releases from 2018.
+- **Controls** (`controls_etr_1821.py`, in memory, the 2014-2017 encoding): 46 controls (each print's retail GWh, each Q4 print's full-year
+  revenue, each vintage's last-year revenue, each guide's lower bound, display-only ones included, each dividend); none changes a model
+  dated before its publication; all 46 change the first weekly date on or after it; none is inert.
+- **Leak scan:** 0 hits in 65,610 (model, later token) pairs; positive control 209 of 209.
+- **Forward references:** 0 over 67 dated facts. Its first run found one, fixed before any outcome: the FY2017 and FY2018 vintages'
+  normalization note named the "2019 on" reading of adjusted EPS; the clause is now written only into the FY2019 and FY2020 vintages.
+- **Self-text scan:** 61 misses of 1,279 tokens over 67 facts, all read and kept: "ENOI" and "Koch Trading" in the reading of the EWC
+  adjustment (the 2004 and 2006 precedents, named in Entergy's own earlier filings, a method reference), "2002" (the AAPL FY2002 test), the
+  hurricane 8-Ks' source titles ("Entergy Hurricane Laura", "Entergy Hurricane Ida", the author's), and figures rounded to millions from the
+  filings' thousands ($1,260M, $3,608M, $10,114M).
+- **Firewall** (`retro/tools/firewall.py`, serially, after the build and validation outputs were committed and pushed, before this section
+  and any outcome): it passes at all 29 cutoffs (2018-01-08, then every print, vintage, guide and dividend date of the range, EV's 2020-01-01,
+  CRYPTO's 2020-10-21 and 2022-01-01: 523 to 731 dates each), 0 files changed and no planted text. The ETR plant now also carries planted
+  EV and CRYPTO readings and a display-only (`unused`) guide for every year; the price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned). The window's median stays 11.2-11.9x on every date:
+- **Totals: RICH on all 209 dates.** Legacy tiers: AVOID 202, WATCHLIST 7 (six in 2018, one in 2021).
+- **2018** rests on the FY2018 operational guides ($6.55, then $7.00 from the Q3 2018 revision; the four January dates on FY17E $7.10):
+  10.4-13.0x, the 19th-90th percentile; RICH with revenue falling (-0.9% on Q4 2017, -4.3% on Q3 2018) and the merchant price drops 19.2% in
+  Q2 2018.
+- **2019** on FY18's operational $7.31 (no usable guide): $84.80-121.48 is 12.1-16.6x, the 75th-100th percentile.
+- **2020** on FY19's GAAP $6.30 from the Q4 2019 print: 12.7-20.9x, the 76th-100th percentile; BASE follows revenue down (-7.0% to -9.5%).
+- **2021** on FY20's GAAP $6.90: 12.8-16.6x, the 68th-93rd percentile, though revenue rises 15-17% in Q1-Q3 2021.
+- So the class follows the multiple: from 2019 the price sits above three quarters or more of the window's daily multiples.
+
+How far each call moves the classes (`sens_etr_1821.py`; no outcome consulted; base RICH 209):
+- a five-year P/E window: 22 classes (RICH to FAIR; 2018-02-09 to 2021-12-03) and 21 tiers, the largest;
+- 2017 and 2018 at GAAP ($2.28, $4.63: the exit decision's costs and the tax reform read as recurring): 13 classes (RICH to FAIR, 2021);
+- every data signal at its XBULL value: 10 classes (RICH to FAIR 9, RICH to CHEAP 1); at BEAR: none;
+- no EPS guide (the FY2018 operational ranges unused too): 7 classes (RICH to FAIR, May-June 2018) and 7 tiers;
+- the 2017-2018 tax items read as one-offs (2017 $5.30, 2018 $6.04, the Q3 2018 revision undone): 2 classes;
+- the margin change at 0bp in the quarters with large special items or EWC adjustments: 1 class;
+- **the deciding call, read the other way** (the adjusted EPS, the EWC business out, as 2019 $5.40, 2020 $5.66 and every adjusted guide
+  as the year's field): no class, 1 tier; the adjusted guides plus each release's estimate of EWC's as-reported contribution (a derived
+  GAAP range): no class, 1 tier;
+- the Q4 2019 EPS growth by the plain formula on its year-ago loss (-633.3%): no class, no tier.
+
+Judgement calls that could carry hindsight:
+- the EWC adjustment of 2019-2021 read as a business's own recurring results, so 2019-2020 are GAAP and the adjusted guides display only,
+  by a builder who knows Entergy completed its exit from merchant nuclear: it moves no class either way here, but it sets the seam between
+  2018's operational and 2019's GAAP figures that later batches inherit;
+- the exit decision's impairments and costs and the 2017 tax reform kept as one-offs in 2017-2018 (13 classes the other way), and the tax
+  items kept in both bases (2 classes);
+- the Q4 2018 release's price row, identical to the Q3 2018 release's, used as published;
+- "cyclical" read as not describing the business (DURABLE, risk 2), EV and CRYPTO as out of scope for an electric utility that sells the
+  power and holds no crypto business, ENERGY_TRANSITION as before;
+- every carried-over 2008-2017 call (the signals and their 1997-2006 thresholds, the ten-year window): a five-year window moves 22 classes;
+- the parts of the filings listed as not read (the slide-image investor materials, the webcast slides, the 10-Qs beyond the dividend
+  sentences): a number guided only there would be missed.
+
+The hindsight results are in `staging/retrospective/ETR/FINDINGS.md`: hypotheses, never inputs.
+
 ## EIX (Edison International): the sixty-ninth ticker, in staging, 2008-2009
 
 The EIX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

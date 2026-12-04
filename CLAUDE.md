@@ -2541,7 +2541,7 @@ touching either directory.
   a ten-year median of 27-28x); the signals at BEAR move 86 classes, no EPS guide 23; verbatim 372/372, controls 58/58, leak scan 0,
   forward references 0, self-text 0 misses, 13 false calendar-year warnings (5.2039); built in a new session without opening the
   2008-2021 outcomes or findings (retro/README.md, "AWK 2022-2026").
-  ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2017-12-29 so far),
+  ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the NEE machinery (`build_etr.py`,
   `etr_engine.py.tmpl`, `retro/generators/etr/`) with EPS guides that carry a field, an excluded first year and the ten-year roll at a Q4
   print; an electric utility holding company with a merchant nuclear business (Non-Utility Nuclear, Entergy Nuclear in the releases); prices
@@ -2596,7 +2596,19 @@ touching either directory.
   reserves or refinery of Entergy's own; the CO2-intensity sentence quoted, text only); no anachronism added; RICH 124, CHEAP 43, FAIR 41
   of 208 dates; the signals at BEAR move 72 classes, a five-year window 56, no EPS guide 54, the tax items as one-offs 38, 2013-2014 at GAAP
   29 (2015-2016 at GAAP, losses, untested); built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
-  "ETR 2014-2017").
+  "ETR 2014-2017"). From 2018 (a full-data batch, `gen_etr_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209
+  dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the FY2017-FY2020 10-Ks are four more vintages (no year's revenue or EPS
+  restated); 2017 $7.20 and 2018 $7.31 are the operational EPS (GAAP $2.28, $4.63: the tax reform remeasurement and the exit decision's
+  impairments and costs one-offs; the tax items in both bases tested, `tax_tests`); from the Q1 2019 release the only non-GAAP measure,
+  adjusted EPS, leaves out the whole EWC business ("Total EWC", its own results), the 2004 and 2006 reading, so 2019 $6.30 and 2020 $6.90 are
+  GAAP (each year's listed items under the one-off tests, `one_off_tests`; a seam with 2018's operational figure), the prints' EPS as
+  reported, and every FY2019-FY2021 guide (adjusted, $5.10-5.50 to $5.90-6.10) display only (`unused`, new in `build_etr.py`), so FY18's
+  $7.31, FY19's $6.30 and FY20's $6.90 stand (the rollover rule); the FY2018 operational ranges ($6.25-6.85, then $6.75-7.25 with tax items)
+  used; a year-ago loss measures EPS growth on its absolute value (Q4 2019, the CAT rule); the Q4 2018 release's price row repeats the Q3
+  2018 release's, used as published; dividends $0.91, $0.93, $0.95 from the Q3 10-Qs and $1.01 from the Q3 2021 release; DURABLE; EV and
+  CRYPTO join the themes read on each 10-K's words, all out of scope (`theme_reads`, text only); no anachronism added; RICH on all 209 dates
+  (AVOID 202); a five-year window moves 22 classes, 2017-2018 at GAAP 13, the adjusted EPS reading none; built in a new session without
+  opening the 2008-2017 outcomes or findings (retro/README.md, "ETR 2018-2021").
   EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2026-11-27),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-04): the WMB
   machinery (`build_eix.py`, `eix_engine.py.tmpl`, `retro/generators/eix/`) for the holding company of Southern California Edison (a
