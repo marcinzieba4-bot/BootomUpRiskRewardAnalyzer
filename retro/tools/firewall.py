@@ -57,6 +57,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 WFC          # the WFC series (Wells Fargo & Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 WMB          # the WMB series (The Williams Companies, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 EIX          # the EIX series (Edison International) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 EIX          # the EIX series, 2010-2013 too (retro/README.md, "EIX 2010-2013")
     python3 retro/tools/firewall.py 2014-01-01 WMB          # the WMB series, 2010-2013 too (retro/README.md, "WMB 2010-2013")
     python3 retro/tools/firewall.py 2018-01-01 WMB          # the WMB series, 2014-2017 too (retro/README.md, "WMB 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 WMB          # the WMB series, 2018-2021 too (retro/README.md, "WMB 2018-2021")
@@ -745,7 +746,8 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      rows={"PLANTED": "PLANTED"},
                      raw=dict(rev_m=4, rev_prior_m=10, oi_m=-2, oi_prior_m=5, pti_m=-2, pti_prior_m=5, sce_m=-99, sce_prior_m=99,
                               emg_m=-99, emg_prior_m=99, eps_q=0.01, eps_q_prior=9.99, eps_gaap_q=0.01, eps_gaap_q_prior=9.99,
-                              dil_sh_m=1.0, dividend_q=9.99)),
+                              dil_sh_m=1.0, dividend_q=9.99),
+                     figures_source="PLANTED", figures_sources=["EI1"]),   # (EIX 2010-2013) statements from another filing
          "PG": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period="PLANTED", sales_b=0.01,
                     sales_pct=-60.0, org_pct=-60.0, vol_pct=-60.0, gm=1.0, gm_bp=-999.0, opm=-50.0, opm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
                     diluted_shares_m=1.0, sales_note="PLANTED", org_note="PLANTED", margin_note="PLANTED", eps_note="PLANTED",
@@ -3350,6 +3352,12 @@ try:
                                     "quote": "PLANTED"})
             f["display_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
                                         "quote": "PLANTED", "basis_note": "PLANTED"})
+        # (EIX 2010-2013) the later vintage's reading of the cloud words; later guide words for the
+        # cutoff's year and the next; a later text note
+        v["theme_quotes"] = {"CLOUD_absent": "PLANTED"}
+        for y in (int(cutoff[:4]), int(cutoff[:4]) + 1):
+            f.setdefault("guide_words", []).append({"fy": y, "published": later, "source": last["source"], "quote": "PLANTED"})
+        f.setdefault("notes", []).append({"published": later, "source": last["source"], "until_vintage": "EI0", "text": "PLANTED"})
     if TICKER == "PG":     # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every
                            # fiscal year and quarter guided before CUTOFF and for the cutoff's fiscal year and the next; a later restatement
                            # of every year; a later Q4 print with absurd fiscal-year actuals for the year after the latest vintage (PG 2008-2009)

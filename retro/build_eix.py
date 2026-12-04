@@ -35,10 +35,19 @@ Weekly dates (--weekly START END): one per ISO week, the week's last trading day
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open; the five released on a Friday
 (2008-08-08, 2008-11-07, 2009-05-08, 2009-08-07, 2009-11-06) date their own week (the ACN Good Friday and AVGO rule).
 
+2010-2013 (retro/README.md, "EIX 2010-2013"): the same rules on the FY2009-FY2012 10-Ks and the sixteen releases of Q4 2009 to Q3
+2013. The Q3 2011 release prints no statements (its 10-Q of the same morning gives them) and the Q4 2010 release's give years only (the
+FY2010 10-K's quarterly data and the year less the nine months give the quarter): 'figures_source'. Edison Mission Energy is
+deconsolidated from 2012-12-17 (its Chapter 11 filing) and a discontinued operation from the Q4 2012 release, which restates FY2011's core
+EPS without it: EMG's signal is n/r (BASE) from that print, and the 8-K of 2012-12-17 is text from its date ('notes'). FY2012 has no
+guide in numbers ('guide_words', text: the company waited for SCE's 2012 general rate case decision), so FY11's core EPS stands. From
+CLOUD's 2012-10-30 the 'why' quotes every live theme's scope; no Edison International 10-K names the cloud, so CLOUD is out of scope.
+
 Output goes to staging/retrospective/EIX until the series is added to the archive (--out archive/retrospective/EIX).
 
 Usage
   python3 retro/build_eix.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_eix.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_eix.py 2008-02-28
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EIX/<AS_OF>
 """
@@ -68,7 +77,8 @@ ENGINE_THRESHOLDS = {"sce": (-1036, -524, -11, 216), "emg": (-113, -19, 75, 168)
 RULE_T_KEYS = {"sce": (1, False), "emg": (1, False), "revenue": (1, False), "op_margin": (10, False), "eps": (1, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct",
               "sce_pct", "emg_pct", "opm", "opm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m",
-              "sales_note", "sce_note", "emg_note", "margin_note", "eps_note", "cash_note", "next_print", "source_title"}
+              "sales_note", "sce_note", "emg_note", "margin_note", "eps_note", "cash_note", "next_print", "source_title",
+              "figures_source", "figures_sources"}   # (EIX 2010-2013) a print whose statements come from another filing of the same day
 RAW_KEYS = {"rev_m", "rev_prior_m", "oi_m", "oi_prior_m", "pti_m", "pti_prior_m", "sce_m", "sce_prior_m", "emg_m", "emg_prior_m",
             "eps_q", "eps_q_prior", "eps_gaap_q", "eps_gaap_q_prior", "dil_sh_m", "dividend_q"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
@@ -125,8 +135,11 @@ def check_print(p):
     assert set(r) <= RAW_KEYS, (p["quarter"], sorted(set(r) - RAW_KEYS), "a raw field with no encoding yet")
     g = lambda a, b: round((b / a - 1) * 100 + 0.0, 1) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1)   # over a loss's |value|
     mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
+    assert ("figures_source" in p) == ("figures_sources" in p), (p["quarter"], "a figures note names its sources")
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_prior_m"], r["rev_m"]),
-            "sce_pct": g(r["sce_prior_m"], r["sce_m"]), "emg_pct": g(r["emg_prior_m"], r["emg_m"]),
+            "sce_pct": g(r["sce_prior_m"], r["sce_m"]),
+            # (EIX 2010-2013) EMG n/r from the Q4 2012 release: Edison Mission Energy deconsolidated from 2012-12-17
+            "emg_pct": None if r["emg_m"] is None else g(r["emg_prior_m"], r["emg_m"]),
             "opm": mg(r["oi_m"], r["rev_m"]), "opm_bp": round((mg(r["oi_m"], r["rev_m"]) - mg(r["oi_prior_m"], r["rev_prior_m"])) * 100, 1),
             "ptm": mg(r["pti_m"], r["rev_m"]), "ptm_bp": round((mg(r["pti_m"], r["rev_m"]) - mg(r["pti_prior_m"], r["rev_prior_m"])) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": g(r["eps_q_prior"], r["eps_q"]),
@@ -229,6 +242,11 @@ def build(as_of, facts, raw, spx, engine, out):
         how = None
         eps_label = f"{fy_e}: no core EPS guide for the year in scope, FY{last_fy % 100:02d}'s core ${money(eps_now)} stands"
         guide_ids = []
+    # (EIX 2010-2013) a year whose guide the company withholds in words: the latest such words, text only (FY2012)
+    gws = [g for g in facts.get("guide_words", []) if g["published"] <= as_of and g["fy"] == cur_fy]
+    if gws:
+        assert not egs, (as_of, "guide words and a numeric guide for the same year need an encoding first")
+        guide_ids.append(gws[-1]["source"])
     if dgs:       # the GAAP ranges, with the non-core items: shown only
         dg = dgs[-1]
         eps_label += (f"; the {dg['doc']}'s ${money(dg['eps_guide'][0])}-{money(dg['eps_guide'][1])} is {dg['basis_note']}, so it is "
@@ -238,7 +256,8 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide in numbers, {latest['quarter']} revenue as reported",
                                         f"{latest['quarter'][:2]} revenue", latest["quarter"])
     guide_text = (f"{fy_now}: no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth as reported); "
-                  + (f"core EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" if eg else "no core EPS guide for the year")
+                  + (f"core EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" if eg else "no core EPS guide for the year"
+                     + (f": '{gws[-1]['quote']}' (words, no field)" if gws else ""))
                   + (f"; shown only: '{dgs[-1]['quote']}' ({dgs[-1]['doc']}, {dgs[-1]['basis_note']})" if dgs else ""))
     margin_guided = False                          # no margin guide: no guided step
     fy_margin_base = h["prev_fy_op_margin"]
@@ -287,19 +306,34 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for an electric utility on these dates
     # (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for EIX first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for EIX first",
+                                                                              live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric utility holding company on this date; none has dated evidence"
     key_tail = ("SCE's rate-regulated earnings carry most of the cash, EMG's merchant power margins\n"
                 "  the rest; the bear needs both to give way.")
     why = h["why"]
+    if len(live) > 1:   # (EIX 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB, NEE, OKE and
+        # WMB wording); no Edison International 10-K names the cloud (the generator asserts it), so CLOUD is out of scope
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no disruption theme in the registry is live for an electric utility holding company on this date (of the live "
+                f"themes, {scopes}: none names electric utilities or power generation, and {h['theme_quotes']['CLOUD_absent']}), so "
+                "the watch list is empty")
+        theme_summary = ("no theme in the registry is live for an electric utility holding company on this date (CLOUD and OFFSHORE are "
+                         "scoped to IT)")
+    if "Edison Mission Group" not in h["business_line"]:     # (EIX 2010-2013) the FY2012 vintage: EME deconsolidated
+        key_tail = ("SCE's rate-regulated earnings carry the cash; EME, deconsolidated in\n"
+                    "  its Chapter 11, no longer reports (EMG n/r).")
+    notes = [n for n in facts.get("notes", []) if n["published"] <= as_of
+             and not any(n["until_vintage"] in v["sources"] for v in vintages)]
     spun = []
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — core EPS "
             f"${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no core EPS guide for the year in scope: Edison International guides core and GAAP EPS, "
-            "not revenue or a margin (FY2009's waited for SCE's general rate case decision)")
+            "not revenue or a margin (FY2009's waited for SCE's general rate case decision)" if not gws else
+            f"(3) The {fy_now} outlook — no core EPS guide for the year in scope: '{gws[-1]['quote']}' ({facts['sources'][gws[-1]['source']]['title']})")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -313,8 +347,9 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
-    ids = (list(h["sources"]) + fy_ids + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids
-           + [dividend_src, listing[-1]["source"]] + [x["source"] for x in spun])
+    ids = (list(h["sources"]) + fy_ids + [p["source"] for p in prints] + [public[i - 1]["source"]]
+           + [x for p in prints + [public[i - 1]] for x in p.get("figures_sources", [])] + guide_ids
+           + [dividend_src, listing[-1]["source"]] + [x["source"] for x in spun] + [n["source"] for n in notes])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
@@ -331,7 +366,9 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     gaap_note = ", ".join(f"{y} ${v:.2f}" if v >= 0 else f"{y} $({-v:.2f})" for y, v in sorted(h["eps_gaap"].items()))
     activity = (f"Activity: {latest['sales_note']}; {latest['sce_note']}; {latest['emg_note']}; {latest['margin_note']}; "
-                f"{latest['cash_note']}; EPS {latest['eps_note']}")
+                f"{latest['cash_note']}; EPS {latest['eps_note']}"
+                + (f" ({latest['figures_source']})" if latest.get("figures_source") else "")
+                + "".join(f"; {facts['sources'][n['source']]['title']}: '{n['text']}' (text only)" for n in notes))
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
     bp_txt = f"{latest['opm_bp']:+.0f}"

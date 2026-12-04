@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_eix.py's check that every print matches its raw
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived, each vintage's last-year EPS and
 revenue are raised, each core EPS guide and each GAAP display guide is raised by $0.10, each dividend is set to $0.99 a quarter and
-the listing's exchange is set to CTRL.
+the listing's exchange is set to CTRL; from 2010 (EIX 2010-2013) each guide-words quote and each note's text is set to CTRL.
+For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31.
 """
 import argparse
 import contextlib
@@ -83,6 +84,13 @@ for i, d in enumerate(facts0["dividends"]):
 for i, x in enumerate(facts0["listings"]):
     if inside(x):
         cs.append((f"listing of {x['published']}, exchange CTRL", x["published"], lambda f, i=i: f["listings"][i].update(exchange="CTRL")))
+for i, g in enumerate(facts0.get("guide_words", [])):      # (EIX 2010-2013) the FY2012 guide words, text only
+    if inside(g):
+        cs.append((f"FY{g['fy']} guide words of {g['published']}, CTRL", g["published"],
+                   lambda f, i=i: f["guide_words"][i].update(quote="CTRL")))
+for i, n in enumerate(facts0.get("notes", [])):            # (EIX 2010-2013) the 8-K of 2012-12-17, text only
+    if inside(n):
+        cs.append((f"note of {n['published']}, CTRL", n["published"], lambda f, i=i: f["notes"][i].update(text="CTRL")))
 try:
     base = build_all(facts0)
     bad = live = 0
