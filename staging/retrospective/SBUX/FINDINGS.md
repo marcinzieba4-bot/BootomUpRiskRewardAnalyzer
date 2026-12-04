@@ -199,3 +199,63 @@ to 10-26 (40; +31.4; 40 of 40), RICH 2018-11-02 to 2020-02-21 (69; -11.9; 17), C
 - Whether the 2018 CHEAP calls rest on the East China gain or on the 2018-2019 rerating: the outcomes cannot separate them.
 - The 2020-2021 dates' two- and three-year windows include the pandemic rebound and the 2022 drawdown; one regime cannot support a rule.
 - The three-year columns of 2021 reach into 2024 and are not read here.
+
+# SBUX retrospective, 2022-2026: findings (HINDSIGHT)
+
+Everything below reads the `outcome.json` files of the 256 weekly dates of 2022-01-07 to 2026-11-27: labels, never inputs. Nothing here
+changes a rule, a fact or a model; a change of rule would be a new method version and a full re-run (CLAUDE.md). The batch was built,
+validated and firewalled before any of these outcomes was computed (retro/README.md, "SBUX 2022-2026"). Outcomes run to the price data of
+2026-12-03, so two-year results exist only to late 2024 and one-year results to late 2025.
+
+## The numbers
+
+Medians by class and half-year (`retro/generators/sbux/findings_tables.py --from 2022-01-01 --to 2026-12-31`; total returns include
+dividends, "vs SPY" is the excess over SPY's total return; the call is the price-state call's own two-year check):
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 19 | +16.9 | +23.2 | +8.3 | -11.1 | +17.1 | -16.1 | +9.8 | -25.9 | 1/19 |
+| FAIR | 34 | +17.5 | +4.0 | +8.0 | -27.0 | +23.5 | -33.6 | +15.6 | -32.3 | 9/32 |
+| RICH | 203 | +3.2 | -21.6 | +2.5 | -43.7 | +6.8 | -73.9 | -0.6 | -32.3 | 98/101 |
+| 2022 H1 | 25 | +22.6 | +23.2 | +7.9 | -12.9 | +19.5 | -18.8 | +18.8 | -28.0 | 1/25 |
+| 2022 H2 | 27 | +10.0 | -3.2 | +7.0 | -44.8 | +4.7 | -76.2 | +2.8 | -36.7 | 22/27 |
+| 2023 H1 | 26 | -13.8 | -40.0 | -3.9 | -46.0 | -0.1 | -75.5 | -12.7 | -36.7 | 26/26 |
+| 2023 H2 | 26 | -0.7 | -29.6 | -5.7 | -57.5 | +11.6 | -63.8 | -5.0 | -32.4 | 22/26 |
+| 2024 H1 | 26 | +10.8 | -0.6 | +14.7 | -20.0 | n/a | n/a | +0.1 | -32.3 | 16/26 |
+| 2024 H2 | 26 | -8.5 | -24.0 | +13.1 | -19.8 | n/a | n/a | -0.1 | -32.3 | 21/22 |
+| 2025 H1 | 26 | +6.3 | -15.8 | n/a | n/a | n/a | n/a | +9.7 | -20.1 | 0/0 |
+| 2025 H2 | 26 | +20.8 | +2.0 | n/a | n/a | n/a | n/a | +19.6 | -16.4 | 0/0 |
+| 2026 H1 | 26 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -16.4 | 0/0 |
+| 2026 H2 | 22 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -7.3 | 0/0 |
+| all | 256 | +8.5 | -11.6 | +5.1 | -37.5 | +9.1 | -64.9 | +1.9 | -32.3 | 108/152 |
+
+Two-year scenario landing by class: CHEAP BASE 15, CHEAP BEAR 4, FAIR BASE 31, FAIR BEAR 1, RICH BASE 94, RICH BULL 7 (102 RICH, 2 FAIR
+dates too recent).
+
+By run of consecutive classes (median two-year excess over SPY; calls held): CHEAP and FAIR alternating 2022-01-07 to 07-29 (30 dates,
+-9 to -45; 1 call held), RICH 2022-08-04 to 2023-12-01 (70; -49.8; 70 of 70), FAIR 2023-12-08 to 2024-01-26 (8; -52.0; 0), RICH, FAIR and
+one CHEAP date alternating 2024-02-01 to 08-09 (28 dates, -26 to +8; 21 held), RICH 2024-08-16 to 2026-10-23 (115; -25.1 on the 16 with a
+two-year result, all held; one-year -14.3 at the median of those with one), and the last four dates on FY2027E $3.20 with no outcome yet.
+
+## What the series suggests (hypotheses)
+
+- **RICH was right where it could be scored:** the 70 RICH dates of August 2022 to December 2023 trailed SPY by about 50 points over two
+  years and every call held; the 16 scored RICH dates of late 2024 also held. Those dates rest on the last full year's EPS standing in
+  for the fiscal 2023 and 2024 targets, which were given only on calls (unread), so the class came from the rollover rule rather than
+  from a guide.
+- **CHEAP and FAIR in 2022 beat SPY over one year (+20 to +39 points) and trailed it over two (-9 to -45):** the dates sat on FY21's
+  $3.54 standing for fiscal 2022 after the guidance was suspended. Which horizon the method's call should be judged on decides whether
+  these were right; not concluded.
+- **The EPS-basis switch barely mattered:** GAAP throughout moves 13 of 256 classes (sensitivity, before outcomes), as most dates were
+  RICH on either basis. The batch's outcomes cannot test the switch in a meaningful way.
+- **GLP1 on the watch list (106 dates from 2024-11-21)** is text only by construction; the stock trailed SPY by 8 points over one year at
+  the median of the 54 dates with a result, a number that says nothing about weight-loss drugs.
+- **The frozen parts still dominate:** a five-year window (70 classes) and the signals at XBULL (50) and BEAR (37) move more than any of
+  the batch's own readings.
+
+## Not concluded
+
+- Whether the RICH run of 2022-2023 reflects the method or the period: SBUX's two-year windows of 2022-2025 include its own derating
+  and a strong SPY.
+- The 2025-2026 dates (the Back to Starbucks turnaround, the fiscal 2026 non-GAAP guides and the China joint venture) have one-year
+  results at most; their two-year checks are not available.
