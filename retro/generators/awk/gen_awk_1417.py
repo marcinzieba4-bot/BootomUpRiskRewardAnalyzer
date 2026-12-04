@@ -183,25 +183,25 @@ REL = [  # sid, accession, fy, q (None: not a print), title
     ("AW53", "0001193125-14-187516", 2014, 1, None),
     ("AW54", "0001193125-14-298226", 2014, 2, None),
     ("AW55", "0001564590-14-005035", 2014, 3, None),
-    ("AW56", "0001193125-14-453386", None, None, "American Water announces 2015 earnings guidance (8-K of 2014-12-24, Item 7.01, exhibits "
+    ("AW56", "0001193125-14-453386", None, None, "American Water announces next year's earnings guidance (8-K of 2014-12-24, Item 7.01, exhibits "
                                                  "99.1 and 99.2: the press release and slides of 2014-12-15)"),
     ("AW57", "0001564590-15-000893", 2014, 4, None),
     ("AW59", "0001564590-15-003442", 2015, 1, None),
     ("AW60", "0001564590-15-006256", 2015, 2, None),
     ("AW61", "0001564590-15-009508", 2015, 3, None),
-    ("AW62", "0001193125-15-402615", None, None, "American Water issues 2016 earnings guidance, reaffirms 2015 guidance (8-K of "
+    ("AW62", "0001193125-15-402615", None, None, "American Water issues next year's earnings guidance, reaffirms the current year's (8-K of "
                                                  "2015-12-14, Item 7.01, exhibits 99.1 and 99.2)"),
     ("AW64", "0001564590-16-013286", 2015, 4, None),
     ("AW65", "0001564590-16-017702", 2016, 1, None),
     ("AW66", "0001564590-16-022389", 2016, 2, None),
     ("AW67", "0001564590-16-027036", 2016, 3, None),
-    ("AW68", "0001193125-16-793684", None, None, "American Water announces 2017 earnings guidance (8-K of 2016-12-15, Item 7.01, "
+    ("AW68", "0001193125-16-793684", None, None, "American Water announces next year's earnings guidance, reaffirms the current year's (8-K of 2016-12-15, Item 7.01, "
                                                  "exhibits 99.1 and 99.2)"),
     ("AW70", "0001564590-17-001903", 2016, 4, None),
     ("AW71", "0001564590-17-008434", 2017, 1, None),
     ("AW72", "0001564590-17-014971", 2017, 2, None),
     ("AW73", "0001410636-17-000012", 2017, 3, None),
-    ("AW74", "0001193125-17-365541", None, None, "American Water announces 2018 earnings guidance (8-K of 2017-12-11, Item 7.01, "
+    ("AW74", "0001193125-17-365541", None, None, "American Water announces next year's earnings guidance, affirms the current year's (8-K of 2017-12-11, Item 7.01, "
                                                  "exhibits 99.1 and 99.2)"),
 ]
 QN = ["first", "second", "third", "fourth"]

@@ -87,7 +87,7 @@ SOURCES = [
         "published": "2015-12-15",
         "filed": "2015-12-14 16:49 ET (after the close)",
         "accession": "0001193125-15-402615",
-        "title": "American Water issues 2016 earnings guidance, reaffirms 2015 guidance (8-K of 2015-12-14, Item 7.01, exhibits 99.1 and 99.2)",
+        "title": "American Water issues next year's earnings guidance, reaffirms the current year's (8-K of 2015-12-14, Item 7.01, exhibits 99.1 and 99.2)",
         "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312515402615/d78858dex991",
         "supports": "the EPS guide (a numeric range or words; no revenue or margin guide in numbers)"
     },

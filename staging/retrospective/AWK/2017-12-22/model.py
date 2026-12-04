@@ -96,7 +96,7 @@ SOURCES = [
         "published": "2017-12-11",
         "filed": "2017-12-11 07:34 ET (before the open)",
         "accession": "0001193125-17-365541",
-        "title": "American Water announces 2018 earnings guidance (8-K of 2017-12-11, Item 7.01, exhibits 99.1 and 99.2)",
+        "title": "American Water announces next year's earnings guidance, affirms the current year's (8-K of 2017-12-11, Item 7.01, exhibits 99.1 and 99.2)",
         "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312517365541/d507444dex991",
         "supports": "the EPS guide (a numeric range or words; no revenue or margin guide in numbers)"
     },

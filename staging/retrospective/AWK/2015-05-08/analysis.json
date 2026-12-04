@@ -1,0 +1,212 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AWK",
+ "company": "American Water Works Company, Inc.",
+ "as_of": "2015-05-08",
+ "price_date": "2015-05-08",
+ "price": 52.98,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); regulated water utility signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY14 history (AW58, the 10-K): the 10-K does not use the word 'cyclical' (asserted), so the kind is DURABLE (label only; the LLY, AMD and DOW rule): a regulated water and wastewater utility, 'Our subsidiaries that provide these services are generally subject to economic regulation by certain state commissions or other entities engaged in economic regulation, hereafter referred to as Public Utility Commissions, or “PUCs,” of the states in which we operate.' Its revenue rests on usage and rates: 'In addition, billings permitted by state PUCs typically are, to a considerable extent, based on the volume of water usage in addition to a minimum base rate.' and weather: 'Summer weather that is cooler and/or wetter than average generally serves to suppress customer water demand and can reduce water operating revenues and operating income.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': none names a water utility (the 10-K: OFFSHORE: the 10-K does not use the words 'offshore' or 'outsourcing' (asserted); CLOUD: the 10-K does not use the word 'cloud' (asserted); ECOMMERCE: the 10-K does not use the words 'e-commerce' or 'ecommerce' (asserted): out of scope)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY14 history (AW58, the 10-K): the 10-K does not use the word 'cyclical' (asserted), so the kind is DURABLE (label only; the LLY, AMD and DOW rule): a regulated water and wastewater utility, 'Our subsidiaries that provide these services are generally subject to economic regulation by certain state commissions or other entities engaged in economic regulation, hereafter referred to as Public Utility Commissions, or “PUCs,” of the states in which we operate.' Its revenue rests on usage and rates: 'In addition, billings permitted by state PUCs typically are, to a considerable extent, based on the volume of water usage in addition to a minimum base rate.' and weather: 'Summer weather that is cooler and/or wetter than average generally serves to suppress customer water demand and can reduce water operating revenues and operating income.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': none names a water utility (the 10-K: OFFSHORE: the 10-K does not use the words 'offshore' or 'outsourcing' (asserted); CLOUD: the 10-K does not use the word 'cloud' (asserted); ECOMMERCE: the 10-K does not use the words 'e-commerce' or 'ecommerce' (asserted): out of scope). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.36x; +36% to EPP floor; model-vs-market gap -0.92; conservative 2yr -11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.36,
+  "ratio_b_fmt": "1.36x",
+  "epp": 39.0,
+  "epp_gap_pct": 35.8,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.65,
+  "sca": -0.034,
+  "adj_composite": 2.616,
+  "market_composite": 3.54,
+  "adj_gap": -0.92,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -11.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.6,
+    "pe": 14.8,
+    "price": 38,
+    "desc": "EPS +0.0%/yr (worst year FY08-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.65,
+    "pe": 17.4,
+    "price": 46,
+    "desc": "EPS +0.9%/yr (Q1 operating revenues + margin + buyback); P/E at its 7.0-yr median"
+   },
+   "BULL": {
+    "eps": 3.39,
+    "pe": 18.9,
+    "price": 64,
+    "desc": "EPS +14.1%/yr (FY08-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.74,
+    "pe": 20.3,
+    "price": 76,
+    "desc": "EPS +19.9%/yr (best 2-yr run FY08-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.36,
+   "epp_gap_pct": 35.8,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.69,
+   "epp_gap_pct": 35.8,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -11.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 2.49,
+   "epp_gap_pct": 35.8,
+   "adj_gap": -1.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.0,
+   "epp_gap_pct": 35.8,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.77,
+   "epp_gap_pct": 35.8,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.36,
+   "epp_gap_pct": 35.8,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.36,
+   "epp_gap_pct": 13.2,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -11.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.36,
+   "epp_gap_pct": 35.8,
+   "adj_gap": -0.49,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": -11.3,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "AWK (retrospective, 2015-05-08) ◐ WATCHLIST — Ratio B 1.36x (28.3% downside to Bear $38 / +20.8% upside to Bull $64) | Adj composite 2.62 vs market 3.54: gap -0.92 [OVERVALUED] | +36% above the EPP floor $39 (15x FY15E $2.60) | Conservative 2-yr case: -11.3% total (-5.6%/yr) | At 20.4x FY15E the 15% hurdle price $70 sits above the BULL case; operating revenues +2.8% and the O&M gap -3.2pp in Q1 2015, forward revenues +2.8% (no FY15 revenue guide in numbers, Q1 2015 operating revenues as reported); no theme in the registry is live for a water utility on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "AW58",
+   "published": "2015-02-25",
+   "filed": "2015-02-24 18:40 ET (after the close)",
+   "accession": "0001564590-15-000905",
+   "title": "American Water Works Company, Inc. Form 10-K for the year ended December 31, 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000156459015000905/awk-10k_20141231",
+   "supports": "Item 6's selected financial data 2010-2014, the statements of operations 2012-2014, the segment revenues, the business and risk-factor words"
+  },
+  {
+   "id": "AW13",
+   "published": "2009-02-26",
+   "filed": "2009-02-25 20:29 ET (after the close)",
+   "accession": "0001193125-09-037732",
+   "title": "American Water fourth quarter 2008 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509037732/dex991",
+   "supports": "Q4 2008 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the company's EPS excluding the impairment charge, cash and cash equivalents"
+  },
+  {
+   "id": "AW20",
+   "published": "2010-03-01",
+   "filed": "2010-03-01 07:01 ET (before the open)",
+   "accession": "0001193125-10-043731",
+   "title": "American Water fourth quarter 2009 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312510043731/dex991",
+   "supports": "Q4 2009 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  {
+   "id": "AW57",
+   "published": "2015-02-25",
+   "filed": "2015-02-24 16:30 ET (after the close)",
+   "accession": "0001564590-15-000893",
+   "title": "American Water fourth quarter 2014 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000156459015000893/awk-ex991_201502247",
+   "supports": "Q4 2014 operating revenues, operation and maintenance, operating income, interest, income before income taxes, EPS and shares (the consolidated statement of operations, the year-ago quarter as the release shows it), the EPS guide, the dividend"
+  },
+  {
+   "id": "AW59",
+   "published": "2015-05-07",
+   "filed": "2015-05-06 17:00 ET (after the close)",
+   "accession": "0001564590-15-003442",
+   "title": "American Water first quarter 2015 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000156459015003442/awk-ex991_201505066",
+   "supports": "Q1 2015 operating revenues, operation and maintenance, operating income, interest, income before income taxes, EPS and shares (the consolidated statement of operations, the year-ago quarter as the release shows it), the EPS guide, the dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-05-08",
+   "title": "Yahoo Finance daily prices, American Water Works Company, Inc. (NYSE: AWK) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AWK/history",
+   "supports": "close $52.98 as traded on AS_OF, 52-week range, realized vol, beta, the 7.0-yr P/E distribution from the listing (2008-04-23)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}
