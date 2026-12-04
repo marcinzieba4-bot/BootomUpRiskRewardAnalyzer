@@ -12,6 +12,8 @@ the listing's exchange is set to CTRL; from 2010 (EIX 2010-2013) each guide-word
 For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31.
 For 2018-2021 (EIX 2018-2021): --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 (the ranges with no field are
 raised like the others).
+For 2022-2026 (EIX 2022-2026): --from 2022-01-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27 (each vintage's latest kept year is
+the one altered, so an excluded FY2021 or FY2022 leaves FY2020's EPS as the altered year).
 """
 import argparse
 import contextlib

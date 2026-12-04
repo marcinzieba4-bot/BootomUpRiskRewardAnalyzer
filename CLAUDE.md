@@ -2597,7 +2597,7 @@ touching either directory.
   of 208 dates; the signals at BEAR move 72 classes, a five-year window 56, no EPS guide 54, the tax items as one-offs 38, 2013-2014 at GAAP
   29 (2015-2016 at GAAP, losses, untested); built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
   "ETR 2014-2017").
-  EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2021-12-31 so far),
+  EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2026-11-27),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-04): the WMB
   machinery (`build_eix.py`, `eix_engine.py.tmpl`, `retro/generators/eix/`) for the holding company of Southern California Edison (a
   regulated electric utility) and Edison Mission Group (competitive generation and Edison Capital); SCE's own securities are never priced,
@@ -2659,7 +2659,21 @@ touching either directory.
   crypto), ENERGY_TRANSITION, ECOMMERCE, STREAMING and CLOUD as before (`theme_quotes`, text only); no anachronism added; RICH 157, FAIR 32,
   CHEAP 20 of 209 dates (RICH on all 45 of 2021 on FY20's $1.98); core EPS throughout moves 78 classes, a five-year window 60, the signals at
   BEAR 51, the basic ranges as guides 39; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md,
-  "EIX 2018-2021").
+  "EIX 2018-2021"). From 2022 (a full-data batch, `gen_eix_2226.py` appending to the 2008-2021
+  sheet, every earlier fact asserted unchanged; EIX's last range): 256 dates, 2022-01-07 to 2026-11-27 (the last-date rule), none refused,
+  no Yahoo factor; the FY2021-FY2025 10-Ks reserve Item 6, so three statement years per vintage, the rest carried (no restatement); the
+  Wildfire Insurance Fund amortization stays non-core in every release, so GAAP basic EPS stands and no range gives a field (`no_field`);
+  each year faces the AAPL FY2002 test and its mirror on its Q4 release's non-core items less the amortization, all lines summed: FY2021
+  ($2.00; $827M of listed one-offs, the 2017/2018 wildfire charges above all, against $759M) and FY2022 ($1.61; $999M against $612M) are
+  distorted and excluded (`eps_excluded`, "ex-FY21 ex-FY22", their reasons printed in each model), FY23 $3.12 and FY24 $3.33 kept, FY25
+  $11.58 kept by the mirror test (its $2,043M of TKM and Woolsey recoveries net of charges under the $2,416M without them), so FY20's $1.98
+  stands for FY2021E-FY2023E (111 dates), then each kept year; no revenue or margin guide (BASE the latest quarter's revenue growth plus the
+  net share change); from Q4 2022 the Q4 releases print years only, so those quarters are the year less the Q3 release's nine months
+  (`figures_source`); dividends $0.70 to $0.8775 from the Q4 releases' declarations; DURABLE; GENAI (AI named only among cybersecurity
+  risks, data centers as grid demand) and GLP1 (no words) out of scope with the other live themes (`theme_quotes`, text only); "Eaton
+  Fire" and "Wildfire Recovery Compensation Program" join the anachronism list; RICH 189, CHEAP 43 (all 41 of 2026 on FY25's $11.58), FAIR
+  24 of 256 dates; core EPS throughout moves 94 classes, the basic ranges as guides 81, FY2021-FY2022 kept 54, a five-year window 52, FY2025
+  excluded 31; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "EIX 2022-2026").
   VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the IBM 2008-2009 machinery
   (`build_vmc.py`, `vmc_engine.py.tmpl`, `retro/generators/vmc/`); the Florida Rock acquisition of 2007-11-16 was made through a new

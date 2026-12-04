@@ -59,6 +59,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 EIX          # the EIX series (Edison International) in staging/retrospective
     python3 retro/tools/firewall.py 2018-01-01 EIX          # the EIX series, 2010-2017 too (retro/README.md, "EIX 2010-2013", "EIX 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 EIX          # the EIX series, 2018-2021 too (retro/README.md, "EIX 2018-2021")
+    python3 retro/tools/firewall.py 2026-11-28 EIX          # the EIX series, 2022-2026 too (retro/README.md, "EIX 2022-2026")
     python3 retro/tools/firewall.py 2014-01-01 WMB          # the WMB series, 2010-2013 too (retro/README.md, "WMB 2010-2013")
     python3 retro/tools/firewall.py 2018-01-01 WMB          # the WMB series, 2014-2017 too (retro/README.md, "WMB 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 WMB          # the WMB series, 2018-2021 too (retro/README.md, "WMB 2018-2021")
@@ -3400,6 +3401,9 @@ try:
         for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.03, 0.04],
                                     "quote": "PLANTED", "no_field": "PLANTED"})
+        # (EIX 2022-2026) the later vintage's GENAI and GLP1 readings and a later excluded year with its reason
+        v["theme_quotes"].update(GENAI_text="PLANTED", GLP1_absent="PLANTED")
+        v["eps_excluded"] = {**{k: "PLANTED" for k in v["eps_excluded"]}, "2096": "PLANTED"}
     if TICKER == "PG":     # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every
                            # fiscal year and quarter guided before CUTOFF and for the cutoff's fiscal year and the next; a later restatement
                            # of every year; a later Q4 print with absurd fiscal-year actuals for the year after the latest vintage (PG 2008-2009)
