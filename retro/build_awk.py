@@ -6,6 +6,7 @@ AWK (American Water Works Company, Inc.) retrospective builder: the buildability
     python3 retro/build_awk.py --weekly 2008-01-01 2009-12-31        # 2008-01-04 .. 2009-02-20 refused with their reasons, 2009-02-27 .. built
     python3 retro/build_awk.py --weekly 2010-01-01 2013-12-31        # every date built (retro/README.md, "AWK 2010-2013")
     python3 retro/build_awk.py --weekly 2014-01-01 2017-12-31        # every date built (retro/README.md, "AWK 2014-2017")
+    python3 retro/build_awk.py --weekly 2018-01-01 2021-12-31        # every date built (retro/README.md, "AWK 2018-2021")
     python3 retro/build_awk.py --gate-md                             # rewrite staging/retrospective/AWK/GATE.md (every range)
     python3 retro/build_awk.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's AWK gate test)
     python3 retro/build_awk.py 2009-06-26                            # one date
@@ -38,6 +39,9 @@ operating revenue growth plus the net buyback and there is no guided margin step
 From 2014 (retro/README.md, "AWK 2014-2017") the company's figures excluding only listed one-offs (`company_eps` with `excluding`: the
 debt tender offer charge, the Freedom Industries chemical spill costs and settlement) are the history's EPS where a filing prints them,
 the guides are on the same basis, and each 10-K vintage carries its own reading of every live theme (`theme_reads`).
+From 2018 (retro/README.md, "AWK 2018-2021") the history holds the ten fiscal years to the latest one (each vintage's own ten, and a Q4
+print's year cuts the earliest), EV and CRYPTO are among the themes read, and a statement's impairment line (Keystone, Q3 2018) is the
+frozen definition's impairment charge.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading
 day after its 'published' date.
 """
@@ -59,8 +63,8 @@ FACTS = os.path.join(HERE, "facts", "AWK.json")
 ENGINE = os.path.join(HERE, "templates", "awk_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "AWK")
 SYMBOL = "AWK"
-GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31")]
-LAST_BUILT = "2017-12-31"     # the fact sheet holds the filings to 2017-12-31: later dates need its extension first
+GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+LAST_BUILT = "2021-12-31"     # the fact sheet holds the filings to 2021-12-31: later dates need its extension first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sales": (-10, -2, 6, 7), "om_gap": (2, 1, 0, -4), "opm": (-420, -200, 20, 180), "int_gap": (11, 8, 5, -28),
                      "ptm": (-630, -260, 120, 610)}
@@ -68,8 +72,9 @@ RULE_T_KEYS = {"sales": (1, False), "om_gap": (1, True), "opm": (10, False), "in
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "om_gap_pp",
               "int_gap_pp", "op_margin_x", "op_margin_x_bp", "pretax_margin_x", "pretax_margin_x_bp", "eps_basis", "next_print",
               "fy_actual"}
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # the live themes the filings to 2017-12-31 were
-                                       # read for (CLOUD from 2012-10-30; the 2015 themes on the 10-Ks from FY2013, `theme_reads`)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # the live themes the filings to
+                                       # 2021-12-31 were read for (CLOUD from 2012-10-30; the 2015 themes on the 10-Ks from FY2013, EV and
+                                       # CRYPTO on the 10-Ks from FY2017, `theme_reads`)
 GUIDE_KINDS = {"eps_range", "eps_point", "eps_words"}
 
 
@@ -169,7 +174,8 @@ def compose(as_of, facts):
             status[y] = (q["eps_gaap"], why is None, why, "GAAP " + (f"${q['eps_gaap']:.2f}" if q["eps_gaap"] >= 0 else f"$({-q['eps_gaap']:.2f})"))
     last = max(per)
     cut = max([y for y, s in status.items() if not s[1] and y < last], default=None)
-    years = [y for y in sorted(per) if cut is None or y > cut]
+    years = [y for y in sorted(per) if (cut is None or y > cut) and y > last - 10]   # the ten fiscal years to the latest one (AWK
+                                       # 2018-2021: no earlier date's history reaches eleven years, so no earlier model moves)
     kept = {y: status[y][0] for y in years if status[y][1]}
     excluded = {y: status[y][2] for y in years if not status[y][1]}
     cut_note = (f"FY{cut} is excluded ({status[cut][2]}) and is not the latest year, so it takes the years before it (the MU FY2003, "
@@ -369,7 +375,8 @@ def build(as_of, facts, raw, spx, engine, out):
     divs = [d for d in facts["dividends"] if d["published"] <= as_of]
     div = divs[-1]
     dividend = round(div["per_share_q"] * 4, 2)
-    dq_ = f"{div['per_share_q']:.3f}" if f"{div['per_share_q']:.3f}"[-1] != "0" else f"{div['per_share_q']:.2f}"
+    dq_ = f"{div['per_share_q']:.4f}".rstrip("0")         # $0.20, $0.455, $0.6025: the rate as declared, at least two decimals
+    dq_ += "0" * max(0, 2 - len(dq_.split(".")[1]))
     div_line = (f"CONS_DIVIDEND = {dividend:.2f}   # ${dq_} a quarter, the latest declared rate: '{div['quote']}' "
                 f"({div['source']})")
     ids = [V["source"]] + [c["source"] for c in h["company"].values()] + [p["source"] for p in prints] + \

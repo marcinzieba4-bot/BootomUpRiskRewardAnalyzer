@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "AWK",
+ "as_of": "2018-12-28",
+ "computed": "2026-12-04",
+ "data_source": "Yahoo Finance daily closes + dividends (AWK, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2019-06-28",
+   "price": 116.0,
+   "dividends": 0.96,
+   "total_return_pct": 29.9,
+   "benchmark_total_return_pct": 19.3,
+   "excess_pct": 10.6,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2019-12-27",
+   "price": 122.96,
+   "dividends": 1.96,
+   "total_return_pct": 38.8,
+   "benchmark_total_return_pct": 32.6,
+   "excess_pct": 6.2,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2020-12-28",
+   "price": 149.65,
+   "dividends": 4.11,
+   "total_return_pct": 70.8,
+   "benchmark_total_return_pct": 54.8,
+   "excess_pct": 16.0,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2021-12-28",
+   "price": 186.14,
+   "dividends": 6.46,
+   "total_return_pct": 114.0,
+   "benchmark_total_return_pct": 99.4,
+   "excess_pct": 14.6,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2020-11-16",
+   "price": 165.55
+  },
+  "low": {
+   "date": "2019-01-02",
+   "price": 88.77
+  },
+  "max_drawdown_pct": -31.2,
+  "return_to_avg_price_m12_m24_pct": 52.4
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Regulated water utility, bond proxy",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

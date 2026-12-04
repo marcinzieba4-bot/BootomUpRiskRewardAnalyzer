@@ -1149,7 +1149,9 @@ if TICKER == "AWK":    # (retro/README.md, "AWK") the gate's test (the MRNA and 
                        # split, a company name, the impairment words) and every price of AWK and the S&P 500 from the cutoff on times 10;
                        # every model dated before the cutoff must rebuild byte for byte with no planted text. (AWK 2014-2017) The planted
                        # vintage also reads every live theme (`theme_reads`), the planted company figures name what they exclude, and
-                       # the planted guides and company figures cover every year to 2018
+                       # the planted guides and company figures cover every year to 2018. (AWK 2018-2021) The planted vintage
+                       # also reads EV and CRYPTO, the planted print carries an impairment charge, and the planted guides and company
+                       # figures cover every year to 2022
     sys.path.insert(0, os.path.join(ROOT, "retro"))
     import build_awk
     with open(FACTS, encoding="utf-8") as fh:
@@ -1164,7 +1166,7 @@ if TICKER == "AWK":    # (retro/README.md, "AWK") the gate's test (the MRNA and 
                                      "one_off_test": {"loss": False, "distorted": False, "kept": True}}})
     f1["history_vintages"].append(v_plant)
     f1["company_eps"] += [{"fy": y, "eps": 99.99, "eps_gaap": 99.99, "published": later, "source": "PLANTED", "quote": "PLANTED",
-                           "excluding": "PLANTED"} for y in range(2003, 2019)]
+                           "excluding": "PLANTED"} for y in range(2003, 2023)]
     before = wk("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat())
     after = [d for d in wk(later, min(build_awk.LAST_BUILT, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat()))
              if d in awkp and g(d, f0)]       # dates the real facts refuse (with a close: only for want of a year of EPS)
@@ -1187,7 +1189,7 @@ if TICKER == "AWK":    # (retro/README.md, "AWK") the gate's test (the MRNA and 
         last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
         raw = {k: (1.0 if v is not None else None) for k, v in last["raw"].items()}
         raw.update(rev_m=1.0, rev_prior_m=2.0, om_m=4.0, om_prior_m=1.0, int_m=4.0, int_prior_m=1.0, oi_m=-1.0, oi_prior_m=1.0,
-                   imp_m=0.0, imp_prior_m=0.0, pti_m=-1.0, pti_prior_m=1.0, eps_q=0.01, eps_q_prior=9.99, eps_x=0.01,
+                   imp_m=9.0, imp_prior_m=0.0, pti_m=-1.0, pti_prior_m=1.0, eps_q=0.01, eps_q_prior=9.99, eps_x=0.01,
                    eps_x_prior=9.99, dil_sh_m=1.0, cash_m=99.0)
         last.update(published=later, release=later, release_time="PLANTED (before the open)", quarter="Q4 2099", fy=2099, q=4,
                     sales_b=0.000001, sales_pct=-50.0, om_gap_pp=350.0, int_gap_pp=350.0, op_margin_x=-100.0, op_margin_x_bp=-15000.0,
@@ -1202,16 +1204,16 @@ if TICKER == "AWK":    # (retro/README.md, "AWK") the gate's test (the MRNA and 
         v.update(published=later, source=last["source"], kind="PLANTED", fy_label="FY99", groups=[["PLANTED", 1, -99]],
                  periods={y: {**p, "eps_gaap": 0.01, "revenue_m": 0.01, "diluted_shares_m": 1.0} for y, p in v["periods"].items()},
                  durability_quotes=["PLANTED", "PLANTED", "PLANTED"],
-                 theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
+                 theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
                  **{k: "PLANTED" for k in ("eps_basis", "groups_basis", "revenue_note", "shares_note", "no_cyclical")})
         f["history_vintages"].append(v)
         f["company_eps"] += [{"fy": y, "eps": 0.01, "eps_gaap": 0.01, "published": later, "source": last["source"], "quote": "PLANTED",
-                              "excluding": "PLANTED"} for y in range(2003, 2019)]
+                              "excluding": "PLANTED"} for y in range(2003, 2023)]
         f["dividends"].append({"published": later, "source": last["source"], "per_share_q": 9.99, "quote": "PLANTED"})
         f["guides"].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED", "why": "PLANTED"})
         # (AWK 2010-2013) an EPS guide of every year the range builds, with absurd values, and words restating it
         f["guides"] += [{"published": later, "source": last["source"], "fy": y, "kind": k, "field": k != "eps_words",
-                         "lo": 0.01, "hi": 0.02, "quote": "PLANTED", "why": "PLANTED"} for y in range(2009, 2019)
+                         "lo": 0.01, "hi": 0.02, "quote": "PLANTED", "why": "PLANTED"} for y in range(2009, 2023)
                         for k in ("eps_range", "eps_words")]
         f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 99, "quote": "PLANTED"})
         f["company_names"].append({"published": later, "source": last["source"], "company": "PLANTED", "quote": "PLANTED"})
