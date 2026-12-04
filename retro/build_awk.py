@@ -5,6 +5,7 @@ AWK (American Water Works Company, Inc.) retrospective builder: the buildability
 
     python3 retro/build_awk.py --weekly 2008-01-01 2009-12-31        # 2008-01-04 .. 2009-02-20 refused with their reasons, 2009-02-27 .. built
     python3 retro/build_awk.py --weekly 2010-01-01 2013-12-31        # every date built (retro/README.md, "AWK 2010-2013")
+    python3 retro/build_awk.py --weekly 2014-01-01 2017-12-31        # every date built (retro/README.md, "AWK 2014-2017")
     python3 retro/build_awk.py --gate-md                             # rewrite staging/retrospective/AWK/GATE.md (every range)
     python3 retro/build_awk.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's AWK gate test)
     python3 retro/build_awk.py 2009-06-26                            # one date
@@ -34,6 +35,9 @@ No filing of 2008-2009 guides revenue, EPS or a margin, so the last full year's 
 (2010-03-01) every year has an EPS guide in numbers: the current year's EPS is the latest numeric range's midpoint (or point) for it
 (words keep the last range; the CRM, LLY and HON rule). No filing guides revenue or a margin in numbers, so BASE is the latest quarter's
 operating revenue growth plus the net buyback and there is no guided margin step. The dividend is the latest declared rate.
+From 2014 (retro/README.md, "AWK 2014-2017") the company's figures excluding only listed one-offs (`company_eps` with `excluding`: the
+debt tender offer charge, the Freedom Industries chemical spill costs and settlement) are the history's EPS where a filing prints them,
+the guides are on the same basis, and each 10-K vintage carries its own reading of every live theme (`theme_reads`).
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading
 day after its 'published' date.
 """
@@ -55,8 +59,8 @@ FACTS = os.path.join(HERE, "facts", "AWK.json")
 ENGINE = os.path.join(HERE, "templates", "awk_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "AWK")
 SYMBOL = "AWK"
-GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31")]
-LAST_BUILT = "2013-12-31"     # the fact sheet holds the filings to 2013-12-31: later dates need its extension first
+GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31")]
+LAST_BUILT = "2017-12-31"     # the fact sheet holds the filings to 2017-12-31: later dates need its extension first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sales": (-10, -2, 6, 7), "om_gap": (2, 1, 0, -4), "opm": (-420, -200, 20, 180), "int_gap": (11, 8, 5, -28),
                      "ptm": (-630, -260, 120, 610)}
@@ -64,7 +68,8 @@ RULE_T_KEYS = {"sales": (1, False), "om_gap": (1, True), "opm": (10, False), "in
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "om_gap_pp",
               "int_gap_pp", "op_margin_x", "op_margin_x_bp", "pretax_margin_x", "pretax_margin_x_bp", "eps_basis", "next_print",
               "fy_actual"}
-LIVE_READ = {"OFFSHORE", "CLOUD"}      # the live themes the filings to 2013-12-31 were read for (CLOUD from 2012-10-30)
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # the live themes the filings to 2017-12-31 were
+                                       # read for (CLOUD from 2012-10-30; the 2015 themes on the 10-Ks from FY2013, `theme_reads`)
 GUIDE_KINDS = {"eps_range", "eps_point", "eps_words"}
 
 
@@ -138,7 +143,7 @@ def compose(as_of, facts):
     extended = ""
     for p in public:
         a = p.get("fy_actual")
-        if a and a["fy"] not in per:                      # the 10-K vintage, once out, wins
+        if a and a["fy"] > max(per):      # the 10-K vintage, once out, wins; an old Q4 print never re-enters (AWK 2014-2017)
             per[a["fy"]] = {"revenue_m": a["revenue_m"], "pretax_m": a["pretax_m"], "impairment_m": a["impairment_m"],
                             "eps_gaap": a["eps_gaap"], "diluted_shares_m": a["diluted_shares_m"],
                             "one_off_test": {"loss": a["eps_gaap"] <= 0, "distorted": False, "kept": a["eps_gaap"] > 0}}
@@ -150,7 +155,8 @@ def compose(as_of, facts):
             c = company[y]
             ok = c["eps"] > 0
             status[y] = (c["eps"], ok, None if ok else f"a loss even on the company's figure (${c['eps']:.2f})",
-                         f"the company's ${c['eps']:.2f} excluding the impairment charge ({c['source']}, {c['published']}; GAAP "
+                         f"the company's ${c['eps']:.2f} excluding {c.get('excluding', 'the impairment charge')} ({c['source']}, "
+                         f"{c['published']}; GAAP "
                          f"{'$' if c['eps_gaap'] >= 0 else '$('}{abs(c['eps_gaap']):.2f}{')' if c['eps_gaap'] < 0 else ''})")
         else:
             t = q["one_off_test"]
@@ -229,7 +235,7 @@ def eps_guide(as_of, facts, cur_fy):
 
 
 def forward(as_of, facts, latest, cur_fy, g=None, words=()):
-    """BASE's revenue input: no numeric revenue guide in any filing to 2013-12-31, so the latest quarter's operating revenue growth as
+    """BASE's revenue input: no numeric revenue guide in any filing to 2017-12-31, so the latest quarter's operating revenue growth as
     reported. Returns (lo, hi, label, short, period, guide line)."""
     fy_now = f"FY{cur_fy % 100:02d}"
     lo = hi = latest["sales_pct"]
@@ -332,10 +338,16 @@ def build(as_of, facts, raw, spx, engine, out):
     live_k = [k for _, k, _ in live]
     assert set(live_k) <= LIVE_READ, (as_of, "a live theme the AWK filings were not read for", live_k)
     scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
-    words = ["offshore", "outsourcing"] + (["cloud"] if "CLOUD" in live_k else [])
-    assert set(words) <= set(V.get("absent_words", ["offshore", "outsourcing"])), (as_of, "the vintage was not read for", words)
-    why += (f"; of the live disruption themes, {scopes}: none names a water utility (the {V['kind']} does not use the words "
-            + ", ".join(f"'{w}'" for w in words[:-1]) + f" or '{words[-1]}', asserted)")
+    if "theme_reads" in V:      # from the FY2013 10-K: each live theme read on the vintage's own words (AWK 2014-2017)
+        assert set(live_k) <= set(V["theme_reads"]), (as_of, "the vintage was not read for", live_k)
+        why += (f"; of the live disruption themes, {scopes}: none names a water utility (the {V['kind']}: "
+                + "; ".join(f"{k}: {V['theme_reads'][k]}" for k in live_k) + ")")
+    else:
+        assert set(live_k) <= {"OFFSHORE", "CLOUD"}, (as_of, "a 2015 theme needs a vintage with `theme_reads`", live_k)
+        words = ["offshore", "outsourcing"] + (["cloud"] if "CLOUD" in live_k else [])
+        assert set(words) <= set(V.get("absent_words", ["offshore", "outsourcing"])), (as_of, "the vintage was not read for", words)
+        why += (f"; of the live disruption themes, {scopes}: none names a water utility (the {V['kind']} does not use the words "
+                + ", ".join(f"'{w}'" for w in words[:-1]) + f" or '{words[-1]}', asserted)")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a regulated water utility"
     theme_summary = "no theme in the registry is live for a water utility on this date; none has dated evidence"
@@ -357,7 +369,8 @@ def build(as_of, facts, raw, spx, engine, out):
     divs = [d for d in facts["dividends"] if d["published"] <= as_of]
     div = divs[-1]
     dividend = round(div["per_share_q"] * 4, 2)
-    div_line = (f"CONS_DIVIDEND = {dividend:.2f}   # ${div['per_share_q']:.2f} a quarter, the latest declared rate: '{div['quote']}' "
+    dq_ = f"{div['per_share_q']:.3f}" if f"{div['per_share_q']:.3f}"[-1] != "0" else f"{div['per_share_q']:.2f}"
+    div_line = (f"CONS_DIVIDEND = {dividend:.2f}   # ${dq_} a quarter, the latest declared rate: '{div['quote']}' "
                 f"({div['source']})")
     ids = [V["source"]] + [c["source"] for c in h["company"].values()] + [p["source"] for p in prints] + \
         ([prev_p["source"]] if prev_p else []) + [div["source"]] + ([g["source"]] + [w["source"] for w in g_words] if g else [])
