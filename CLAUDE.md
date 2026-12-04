@@ -2085,7 +2085,7 @@ touching either directory.
   channel; climate words text only); "Decarbonize and Grow" joins the anachronism list; RICH 98, CHEAP 25, FAIR 5 of 128 dates; FY2019 at
   its pro forma Operating EPS moves 32 classes, the signals at BEAR 29; any DOW profile in `data/business_profiles.json`,
   `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "DOW").
-  PG (The Procter & Gamble Company, NYSE: PG, CIK 80424), the sixty-second ticker, sits in `staging/retrospective/PG` (2008-01-04 to 2013-12-31 so far),
+  PG (The Procter & Gamble Company, NYSE: PG, CIK 80424), the sixty-second ticker, sits in `staging/retrospective/PG` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the IBM machinery (`build_pg.py`,
   `pg_engine.py.tmpl`, `retro/generators/pg/`) with P&G's fiscal year (it ends on June 30: a day from July 1 belongs to the next fiscal
   year, the MSFT mapping); prices as traded (Yahoo's last factor is the 2004-06-21 two-for-one split, inside the window: every EPS figure
@@ -2122,7 +2122,24 @@ touching either directory.
   release prints none, `figures_source`); six Friday releases meet their own Friday; dividends $0.4818 to $0.6015 from the April 8-Ks;
   DURABLE; CLOUD out of scope (no 10-K names cloud, `theme_note`, text only); CHEAP 149, RICH 59, FAIR 1 of 209 dates (CHEAP to
   2012-11-02, RICH from 2013-02-01); the signals at XBULL move 60 classes, a five-year window 43, the signals at BEAR 17, the batch's own
-  EPS calls 1-12; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "PG 2010-2013").
+  EPS calls 1-12; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "PG 2010-2013"). From 2014
+  (a full-data batch, `gen_pg_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 209 dates, 2014-01-03 to
+  2017-12-29, none refused, no Yahoo factor (the Duracell transfer to Berkshire Hathaway and the Coty split-off were exchanges, the Folgers
+  rule); five more vintages (the FY2014-FY2017 10-Ks and the 8-K of 2015-10-26 recasting the FY2015 10-K for the Beauty Brands, a vintage of
+  its own), core EPS from each vintage's own core table (FY14 $4.22, FY15 $4.02, then $3.76 without Beauty, FY16 $3.67, FY17 $3.92), a year
+  with no core figure on the vintage's basis at GAAP (FY2010-FY2012 from the FY2015 10-K, FY2012 with its impairments; 15 classes); the
+  Pet Care, Batteries and Beauty Brands discontinuations restated from the first filing that prints each year on the new basis (the Q3 FY14
+  release's table, the 8-Ks of 2014-06-11, 2014-12-22 and 2015-09-08, the Q2 FY15 release; `restatements`); FY2015-FY2016 core EPS and
+  organic sales guided in words (no field; `fy_org_words`, new, display only), so the filings' one numeric EPS figure, the all-in diluted
+  growth range, is the year's guide as published (`basis` GAAP with `eps_growth`, new: the 2008 Folgers rule), FY2015's with the Batteries
+  impairments, FY2017's 45-55% to 48-50% on $3.69 with the $1.95 Coty gain; core growth converted where numeric (FY2014 5-7% then 3-5%,
+  FY2016 down 3-8% then 3-6% on $3.76, FY2018 5-7% on $3.92); BASE the fiscal-year organic range (3-4%, ~2%, 2-3%) or the latest quarter's
+  organic growth under the words; no margin step; Q4 FY15's quarter organic sales from its words; dividends $0.6436 to $0.6896; DURABLE;
+  ECOMMERCE (the FY2016-FY2017 10-Ks' "compete in growing sales channels and business models, particularly e-commerce"), STREAMING and
+  ENERGY_TRANSITION (oil-derived materials an input) read as out of scope on each 10-K's words (`theme_reads`, new, printed once live); no
+  anachronism added; RICH 158, CHEAP 51 (fiscal 2017, every one resting on the diluted range with the Coty gain: honouring the core words
+  moves all 51, the batch's largest call); verbatim 396/396, controls 79 (0 earlier changes), firewall 0 changes at 35 cutoffs; built in a
+  new session without opening the 2008-2013 outcomes or findings (retro/README.md, "PG 2014-2017").
   MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the NFLX machinery (`build_mnst.py`,
   `mnst_engine.py.tmpl`, `retro/generators/mnst/`) with a calendar fiscal year; MNST is the series key and Yahoo's symbol, the models print

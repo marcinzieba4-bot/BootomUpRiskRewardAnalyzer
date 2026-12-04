@@ -49232,6 +49232,180 @@ Judgement calls that could carry hindsight:
 - FY2008-FY2009 at GAAP in the Snacks-free vintages until a filing prints their core figure (the seam rule);
 - the signals and rule-T thresholds chosen in the 2008-2009 batch, and DURABLE with no live theme in scope.
 
+### PG 2014-2017: the Pet Care, Batteries and Beauty Brands discontinuations restated from the first filing that prints them, a recast vintage, words for FY2015-FY2016 core EPS and organic sales, the diluted EPS ranges with the Coty gain as published, the 2015 themes out of scope
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for PG, 2014-2017. same rules as before"); the code is branch
+`claude/admiring-rubin-al3jjp` at cda478b1 (PG 2008-2013, PM to 2017, the first ranges of MNST, SBUX, BMW and DOW and the fifty-nine earlier
+tickers); nothing else was merged in. Built in a new session without opening the 2008-2013 outcomes, `SERIES.md` or `FINDINGS.md`; no PG
+profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read, and no other ticker's facts, outcomes
+or findings (PM, MNST, SBUX, BMW and DOW were being built in parallel sessions; the filings' own words about Coty, Berkshire Hathaway and
+Mars are P&G's). A full-data batch: on 2026-12-03 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name
+("BottomUpRetro research-bot", no contact address).
+
+```bash
+python3 retro/tools/edgar.py index 80424 DIR
+python3 retro/tools/edgar.py fetch 80424 DIR --from 2007-01-01 --to 2018-01-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 retro/tools/edgar.py fetch 80424 DIR --from 1997-01-01 --to 2006-12-31 --forms 10-K 10-K405
+python3 -I retro/generators/pg/gen_pg.py --filings DIR --out DIR/PG_0809.json                         # byte-identical to the 2008-2009 sheet
+python3 -I retro/generators/pg/gen_pg_1013.py --filings DIR --facts-in DIR/PG_0809.json --out DIR/PG_0813.json   # byte-identical to the 2008-2013 sheet
+python3 -I retro/generators/pg/gen_pg_1417.py --filings DIR --facts-in DIR/PG_0813.json                # writes retro/facts/PG.json
+python3 -I retro/tools/verbatim.py DIR/checklist_pg_1417.json                                           # 396/396
+python3 retro/build_pg.py --weekly 2008-01-01 2013-12-31                                                # regression: git status clean
+python3 retro/build_pg.py --weekly 2014-01-01 2017-12-31                                                # 209 dates, 2014-01-03 .. 2017-12-29
+python3 retro/generators/pg/controls_pg.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31 [--shard k/n]
+python3 retro/generators/pg/sens_pg_1417.py SCRATCH
+```
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q2 FY14 to Q1 FY18 (8-K Item
+2.02, Exhibit 99: the consolidated earnings information, the organic sales reconciliation, the net sales change drivers table, the core EPS
+reconciliations, the tables restated for each discontinued business, and the guidance paragraphs and tables); the FY2014-FY2017 10-Ks
+(the six-year financial summary, the statements of earnings and cash flows, the EPS note, the segment results, the core EPS reconciliation,
+Items 1 and 1A, each searched for "cloud", "streaming", "climate", "greenhouse", "oil", "e-commerce" and "cyclical"); the 8-K of
+2015-10-26 (Item 8.01: the FY2015 10-K's selected financial data, MD&A and statements revised for the Beauty Brands as discontinued
+operations, Exhibits 99.1-99.5); the guidance and restatement 8-Ks (Item 7.01) of 2014-02-11 (the currency update), 2014-04-09 (the Pet
+Care sale to Mars), 2014-06-11 (revised earnings information for Pet Care), 2014-11-13 (the analyst meeting and the Duracell agreement),
+2014-12-22 (revised earnings information for Batteries), 2015-02-19 (CAGNY), 2015-07-09 (the Coty transaction) and 2015-09-08 (revised
+information for the Beauty Brands); the April dividend 8-Ks. The earnings slides 8-Ks filed the same mornings were read for their
+guidance pages: they repeat the releases' numbers and words. Every other 8-K of 2014 to 2017 was read by its items and searched for EPS,
+organic sales and guidance words (the dividend, officer, director, regulations, shareholder meeting, Argentina, debt and tender offer, Coty
+exchange offer and Duracell closing 8-Ks, and the 2017 proxy contest 8-Ks): none states a number for a year the models use that is not
+encoded below. **Not read:** the 10-Qs (the releases carry every figure the models use), the proxy statements, the Coty S-4/425 filings
+and the presentations the releases point to on the website (not filed). Each source's date is EDGAR's acceptance time; the source ids are
+`PG65`-`PG95`. Decided on 2026-12-03, before any PG model of 2014-2017 was built or any outcome computed:
+
+- **The company, its listing and its prices** are unchanged: The Procter & Gamble Company, NYSE: PG on every date. Yahoo's series records
+  no factor after 2004-06-21: the Duracell transfer to Berkshire Hathaway (2016-02-29) exchanged a recapitalized Duracell for Berkshire's
+  P&G shares, and the Beauty Brands transaction with Coty (2016-10-01) was a split-off by exchange offer (P&G shareholders tendered P&G
+  shares for Coty shares), so neither is a distribution and Yahoo records no factor for either (the Folgers rule of 2008); the shares
+  retired reach the models through the diluted share counts only. The builder still refuses dates after any new factor.
+- **Release timing.** Every earnings 8-K of 2014-2017 was accepted before the open (07:01-07:17 ET). Six came on a Friday (Q2 FY14
+  2014-01-24, Q4 FY14 2014-08-01, Q1 FY15 2014-10-24, Q1 FY16 2015-10-23, Q2 FY17 2017-01-20, Q1 FY18 2017-10-20) and meet their own
+  Friday's close; the others count from the next trading day. The four 10-Ks and the recast 8-K were accepted after the close and count
+  from the next trading day (2014-08-11, 2015-08-10, 2015-10-27, 2016-08-10, 2017-08-08). A Q4 release's fiscal year extends the history
+  until its 10-K (`fy_actual`, as before), at the release's core EPS (FY14 $4.22, FY15 $4.02, FY16 $3.67, FY17 $3.92), each asserted equal
+  to the figure the next 10-K prints. Q4 FY15's release reconciles the fiscal year only, so the quarter's organic sales are its own words
+  ("Organic sales were unchanged for the quarter": 0, the 'flat is 0' rule).
+- **Three discontinued businesses, each restated from the first filing that prints a year on the new basis** (the 2010-2013 rule that used
+  the conference 8-K of 2013-09-04 for FY2009 without Snacks): Pet Care (the Mars sale; discontinued from the April - June 2014 quarter):
+  FY13 core EPS $4.02 from the Q3 FY14 release's table of the expected impact (2014-04-23) and FY13 net sales $82,581M from the 8-K of
+  2014-06-11 (revenue only: that 8-K prints no core EPS); Batteries (the Duracell exchange; discontinued from the October - December 2014
+  quarter): FY14 core EPS $4.09 and net sales $80,510M from the 8-K of 2014-12-22, FY13 $3.89 and $80,116M from the Q2 FY15 release; the
+  Beauty Brands (the Coty transaction; discontinued from fiscal 2016): FY15 $3.76 and $70,749M, FY14 $3.85 and $74,401M from the 8-K of
+  2015-09-08 (accepted after the close: 2015-09-09). The Q4 FY15 release's "approximately $3.77" is an estimate, not a printed figure (no
+  record). Each applies until the next vintage.
+- **Five more history vintages,** each the ten fiscal years to its latest one: each 10-K's six-year summary, the earlier years carried from
+  the latest earlier vintage as it read them: the FY2014 10-K (Pet Care out; FY2005-FY2008 carried with it), the FY2015 10-K (Pet Care and
+  Batteries out), the 8-K of 2015-10-26 (the FY2015 10-K revised for the Beauty Brands: a vintage of its own, the MSFT recast rule, as the
+  8-K of 2010-01-29 was), the FY2016 and FY2017 10-Ks (the Beauty Brands out). Seams as published, listed in each vintage's normalization.
+  From the FY2015 10-K the EPS note prints continuing, discontinued and net columns per year; the builder reads one count per year (the
+  three asserted equal). The recast 8-K has no Item 1A, so its "why" keeps the FY2015 10-K's words.
+- **EPS: core EPS where a filing on the vintage's basis prints it, as decided in 2008** (the ACN rule): FY2014 10-K 2014 $4.22, 2013 $4.02,
+  2012 $3.79; FY2015 10-K $4.02, $4.09, $3.89; the recast 8-K $3.76, $3.85, $3.65; FY2016 10-K $3.67, $3.76, $3.85; FY2017 10-K (one
+  reconciliation per year) $3.92, $3.67, $3.76. What core EPS removes in 2014-2017, each listed by the company as not part of its
+  sustainable results: incremental restructuring beyond the ongoing level (every year), the Venezuela balance sheet remeasurement and
+  devaluation (FY2014-FY2015) and the deconsolidation charge ($2,028M before tax, $0.71 a share, Q4 FY15), the European legal matters
+  (FY2014-FY2016), the early debt extinguishment (FY2017) and the discontinued businesses' results and gains (the $1.95 Coty gain, FY2017).
+  **A year with no core figure on the vintage's basis stays at diluted EPS from continuing operations** (the 2010-2013 seam rule): in the
+  Batteries-free and Beauty-free vintages that is FY2010-FY2012 (FY2012 $2.97 with the Appliances and Salon Professional impairments, against
+  $3.79 core in the FY2014 vintage), so from 2015-08-10 the P/E window and BEAR read the impairment year at GAAP (the sensitivity below).
+  No year meets the AAPL FY2002 test or its mirror (core and GAAP differ by at most 32% of GAAP EPS, FY2015's Venezuela charge; asserted).
+- **Current-FY EPS: the midpoint of the latest numeric EPS range for the year, the core figure where a filing gives both, else the range as
+  published** (unchanged). FY2014: core growth of 5-7% on FY13's $4.05 (Q2 FY14), 3-5% (the 8-K of 2014-02-11, accepted after the close:
+  2014-02-12), 3-5% on the restated $4.02 (Q3 FY14, its own table; the 8-K of 2014-04-09 says the restatement leaves the growth guidance
+  unchanged), each converted (the UPS `eps_growth` rule), the diluted growth ranges beside them. **FY2015 and FY2016 core EPS are guided in
+  words** ("mid-single digits", "in-line to down low-single digits", "slightly below to up mid-single digits": no field, the ACN words
+  rule), and the filings' one numeric EPS figure is the all-in diluted EPS growth range: FY2015 down 2-5% (Q1 FY15), down 12-15% (the 8-K of
+  2014-11-13), down 21-22% (Q3 FY15), each on FY14's diluted $4.01, "down in the mid-teens" (Q2 FY15) words that keep the last range;
+  FY2016 up 53-63% on FY15's diluted $2.44 (Q4 FY15, Q1 FY16), until the Q2 FY16 release gives core numbers (down 3-8%, then 3-6%, on the
+  restated $3.76). FY2017 core is words again ("mid-single digits"), so the diluted ranges stand: up 45-55%, 45-50%, 48-50% on FY16's $3.69,
+  which include the gain on the Beauty Brands divestiture to Coty ($1.95 a share from the Q2 FY17 release). FY2018: core growth 5-7% on
+  FY17's $3.92. A diluted-only range is used by the rule as written ("else the range as published": the GAAP-only FY2009 ranges with the
+  Folgers gain in 2008), converted on the base its sentence names (`basis` GAAP with `eps_growth`, new in `build_pg.py`; no figure is
+  derived from the per-share effects a release lists, the PEP rule): **the batch's largest call** (below).
+- **Forward revenue growth: the next quarter's organic sales range, else the fiscal year's, else the latest quarter's** (unchanged). No
+  release of 2014-2017 guides a quarter. The fiscal-year organic ranges: FY2014 3-4%, FY2017 "approximately 2%" (a point), then 2-3%, FY2018
+  2-3%; FY2015 ("low-to-mid single digit", "low single digits") and FY2016 ("in-line to up low-single digits") are words, recorded as
+  `fy_org_words` (new: display only), so BASE takes the latest quarter's organic growth (+2% to -1%) on those dates. The all-in net sales
+  ranges set the segment bridge only ("in-line to up two percent" is 0-2%, "in line" 0).
+- **No margin step:** no filing guides an operating margin change in numbers (the slides' "core operating income growth" is words). **The
+  quarter's margins stay GAAP**, as the statements print them: Q1 FY15's -564bp (the Batteries impairment, then in continuing operations)
+  and Q4 FY15's -1,091bp (the Venezuela deconsolidation) sit at the signal's BEAR of -760bp or below, Q4 FY16's +1,063bp is its base
+  effect.
+- **Dividends:** $0.6436 (8-K of 2014-04-07, before the open), $0.6629 (2015-04-17 after the close: 2015-04-20), $0.6695 (2016-04-08
+  after the close: 2016-04-11), $0.6896 (2017-04-11 after the close: 2017-04-12).
+- **Signals and rule T** are unchanged (the engine and its FY1998-FY2007 thresholds). The new releases print percents as "(2)%" and "—%";
+  the builder's organic-row check reads both (no earlier model changes).
+- **Durability and themes.** DURABLE, risk 2: no 10-K of FY2014-FY2017 (nor the recast 8-K) uses the word cyclical (asserted). The "why"
+  quotes each 10-K's "We are a consumer products company ..." (from FY2015 "that relies on continued global demand") and "The consumer
+  products industry is highly competitive." Three registry themes become live: ECOMMERCE (2015-01-01, scoped to physical retail, malls,
+  grocery and distribution), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12), with CLOUD and OFFSHORE as before. Each vintage
+  records its 10-K's reading of every theme (`theme_reads`, new; the builder prints a theme's reading only once it is live): CLOUD,
+  STREAMING and the climate words absent (asserted); ECOMMERCE out of scope, as P&G is a manufacturer that sells through retailers,
+  e-commerce among them, with each 10-K's words quoted (FY2014-FY2015 the channel list; FY2016-FY2017 the risk factor "Failure to
+  successfully respond to competitive factors and effectively compete in growing sales channels and business models, particularly
+  e-commerce, could negatively impact our results.": a channel P&G sells through, not a displacement of its business; **the batch's theme
+  call**); ENERGY_TRANSITION out of scope, oil only as an input P&G buys ("certain oil-derived materials like resins"). The watch list stays
+  empty.
+- **Adds nothing:** the pending Pet Care, Duracell and Coty transactions until they close (text; their earnings in the figures as
+  published, discontinued as the releases report), the informational pro forma columns of the restatement 8-Ks beyond the years above, the
+  2014-11-13 8-K's estimated restated FY14 core EPS range ($4.08-4.10, an estimate), the currency-neutral core EPS outlooks (a component),
+  the adjusted free cash flow productivity and share repurchase outlooks (through the diluted shares only), the CEO transitions of 2015
+  and the 2017 proxy contest.
+- **Anachronism list:** no name added; no model of 2014-2017 quotes a product name.
+
+Controls and checks (before any outcome):
+- **Regression:** `gen_pg.py` and `gen_pg_1013.py` regenerate the 2008-2013 sheet byte for byte from the downloads, `gen_pg_1417.py`
+  asserts every earlier fact unchanged, and the 314 models of 2008-2013 rebuild byte for byte (`git status` clean).
+- **`retro_tool run` passes on all 209 dates.** Its year check warns on 64, all false: the fiscal year named in the company's own quoted
+  guidance words ("in fiscal year 2015" from 2014-08-01 to 2014-12-26, "fiscal 2017" from 2016-08-03 to 2016-12-30, "fiscal 2018" from
+  2017-07-28 to 2017-12-29), each year already begun by its date. (The run's index rebuild was moved to one call at the end, the outputs
+  unchanged.)
+- **Generator:** every figure from its own row, each quarter's reconciliation and drivers-table net sales growth asserted against its
+  statements and the summary drivers table's organic volume and sales against them, each Q4 core EPS against the next 10-K's, each 10-K core
+  table's GAAP row against its summary, each range's figures in its own sentence (read from the filing, so verbatim), the sign of each growth
+  range against its words ("down", "decrease"), each growth base in its note; 396 strings checked word for word (396/396).
+- **Controls** (`controls_pg.py`, unchanged): 79 controls, none changes an earlier date; 78 change the first weekly date on or after their
+  publication, 1 is inert (the 8-K of 2014-06-11's restatement, revenue only, whose EPS control has nothing to move).
+- **Firewall** (`firewall.py` at 2014-01-24, 2014-02-12, 2014-04-07, 2014-04-23, 2014-06-11, 2014-08-01, 2014-08-11, 2014-10-24,
+  2014-11-13, 2014-12-22, 2015-01-01, 2015-01-27, 2015-02-19, 2015-04-20, 2015-04-23, 2015-07-30, 2015-08-04, 2015-08-10, 2015-09-09,
+  2015-10-23, 2015-10-27, 2015-12-12, 2016-01-26, 2016-04-11, 2016-04-26, 2016-08-02, 2016-08-10, 2016-10-25, 2017-01-20, 2017-04-12,
+  2017-04-26, 2017-07-27, 2017-08-08, 2017-10-20 and 2018-01-01): 0 files changed and 0 models with planted text at every cutoff (the PG
+  plants now add a later vintage's readings of every registry theme, a diluted-only growth range, organic sales words and EPS words with
+  diluted words beside them).
+- **Scans:** `leak_scan.py` 12 hits in 106,361 (model, later token) pairs, all read and false: the FY2017 guide's own midpoint, $5.535
+  (45-55% on $3.69), equals the upper end of the Q1 FY17 release's 45-50% range on the dates 2016-08-03 to 2016-10-21 (positive control 209
+  of 209). `forward_refs.py`: 0 hits in 110 facts. `selftext.py`: 0 misses in 993 tokens against 329 dated filings.
+
+Seen in the build (method behaviour, not tuned). **RICH 158, CHEAP 51 of 209 dates; BUY 84, AVOID 100, WATCHLIST 14, ACCUMULATE 11.**
+RICH on every date to 2016-07-29, CHEAP on the 51 dates of 2016-08-03 to 2017-07-21 (fiscal 2017) and RICH again from 2017-07-28. The
+ten-year window's median runs 19.0x to 20.9x. In 2014 the current-FY P/E is 18.7-20.1x on the converted core guides (at the median, the
+price 12-18% above the EPP floor); from 2014-10-24 the diluted-only FY2015 ranges, which carry the Batteries impairments, lift it to 24-26x
+($3.87, then $3.47, then $3.15 on $80-90 prices); from 2015-07-31 the FY2016 diluted ranges and then the core ranges (FY16E $3.55-3.59)
+give 18-23x; on the FY2017 diluted ranges with the Coty gain (FY17E $5.44-5.54) it falls to 15-16.5x, under the median, and the price sits
+3-11% below the EPP floor; FY18E core $4.155 gives 20.8-22.3x. The signals: organic sales +3% to -1%, organic volume +3% to -4% (negative
+from Q3 FY15 to Q2 FY16), net sales down 4-12% on the dollar from Q2 FY15 to Q3 FY16 (at BEAR in Q1 FY16), the gross margin +253bp in Q1 FY16
+and positive from Q4 FY15, the operating margin at BEAR in Q1 FY15 and Q4 FY15 (the impairment and the Venezuela charge) and at XBULL in Q4
+FY16 (the base effect).
+
+How far each call moves the classes (`sens_pg_1417.py`, no outcome consulted): the diluted-only growth ranges unused (core words honoured)
+**51 classes** (every CHEAP date, CHEAP to RICH, 2016-08-03 to 2017-07-21), 95 tiers; no EPS guide at all the same 51 classes and 95 tiers;
+FY2010-FY2012 at the FY2014 vintage's core figures instead of GAAP 15 classes (CHEAP to RICH or FAIR, 2017-02-17 to 2017-07-21), 18 tiers;
+every EPS range on its diluted figure 0 classes, 15 tiers; core EPS unused 0 classes, 69 tiers; the restatements unused 0 classes, 1 tier; the
+recast 8-K not a vintage 0 classes, 7 tiers; a five-year P/E window 0 classes, 47 tiers; every data signal at its BEAR value 21 classes
+(CHEAP to RICH or FAIR, 2016-09-30 to 2017-07-21), at its XBULL value 65 classes (RICH to CHEAP or FAIR, 2014-01-03 to 2016-01-22).
+
+Judgement calls that could carry hindsight:
+- **the diluted-only EPS ranges used as published** where the core outlook is words: for FY2015 they carry the Batteries impairments and
+  for FY2017 the Coty gain ($1.95), so every CHEAP date of the batch rests on a range that includes a one-time divestiture gain booked in
+  discontinued operations (the rule as written in 2008, with the Folgers precedent; the owner may prefer to honour the core words);
+- the restatements dated from the first filing that prints each year on the new basis, the Q3 FY14 release's "expected impact" table and
+  the furnished 8-Ks of 2014-06-11, 2014-12-22 and 2015-09-08 included (no class either way);
+- FY2010-FY2012 at diluted EPS from continuing operations in the Batteries-free and Beauty-free vintages, FY2012 with its impairments (the
+  2010-2013 seam rule; 15 classes);
+- the recast 8-K of 2015-10-26 as a vintage of its own; the Q4 FY15 quarter's organic sales from its words;
+- ECOMMERCE read as out of scope although the FY2016-FY2017 10-Ks name e-commerce as a channel P&G must compete in (the theme call);
+- the signals and rule-T thresholds chosen in the 2008-2009 batch, and DURABLE.
+
 ## MNST (Hansen Natural Corporation): the sixty-first ticker, in staging, 2008-2009
 
 The MNST series is built apart from the other sixty and shares nothing with them but the machinery: its own fact sheet
