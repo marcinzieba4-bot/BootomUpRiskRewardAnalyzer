@@ -49802,7 +49802,7 @@ verbatim 432/432; controls 45, 44 changing dates only from their publication, 1 
 diluted shares, the FY2015 10-K's counts tripled by the split helper, equal the FY2016 10-K's later post-split counts by construction);
 `forward_refs.py` 3 (the split 8-K's own record and distribution dates and Yahoo's split date, in the split fact, which reaches no model
 before 2016-11-10; a first draft's two later-year words in the FY2013-FY2014 vintages' notes and two closing dates in no-guide readings
-were caught here and removed before any outcome); `selftext.py` 0 misses (with `--allow MN`); firewall: recorded with the firewall commit (running).
+were caught here and removed before any outcome); `selftext.py` 0 misses (with `--allow MN`); firewall 0 changes and 0 planted texts at 39 cutoffs (2014-02-28 to 2018-01-01: each print, vintage, split, successor issuer, repurchase and no-guide fact, the three themes' live dates and the split's effective date).
 
 **How far each call moves the classes** (`sens_mnst_1417.py`, in memory, classified offline; no outcome read):
 

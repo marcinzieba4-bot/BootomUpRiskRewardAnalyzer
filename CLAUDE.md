@@ -2188,7 +2188,8 @@ touching either directory.
   (dated its own day); ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope on each 10-K's words (`theme_notes`, text only),
   DURABLE; five repurchase authorizations display only; no anachronism added; RICH 194, FAIR 14 of 208 dates (RICH on every date from
   2014-08-08); a five-year window moves 23 classes, the signals at XBULL 20 and at BEAR 14, FY2008 at a derived $1.86 13, the batch's own
-  readings 0; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "MNST 2014-2017").
+  readings 0; verbatim 432/432, controls 44 of 45 (1 inert), firewall 0 changes at 39 cutoffs; built in a new session without opening the
+  2008-2013 outcomes or findings (retro/README.md, "MNST 2014-2017").
   SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
   machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to
