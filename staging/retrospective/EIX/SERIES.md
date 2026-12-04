@@ -527,3 +527,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $69.71 | Edison International Q3 2017 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.3% | -11.2pp | -6.1% | ✓ |
 | 2017-12-22 | $65.23 | Edison International Q3 2017 results | 2.35 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.7% | -1.2pp | +0.9% | ✓ |
 | 2017-12-29 | $63.24 | Edison International Q3 2017 results | 2.35 | -1.49 | 18.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.7% | +0.7pp | +4.5% | ✗ |
+| 2018-01-05 | $62.98 | Edison International Q3 2017 results | 2.35 | -1.46 | 16.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.5% | +4.7pp | +5.4% | ✗ |
+| 2018-01-12 | $61.42 | Edison International Q3 2017 results | 2.35 | -1.36 | 8.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | +9.9pp | +8.6% | ✗ |
+| 2018-01-19 | $62.12 | Edison International Q3 2017 results | 2.35 | -1.41 | 11.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.8% | +9.6pp | +8.1% | ✗ |
+| 2018-01-26 | $62.46 | Edison International Q3 2017 results | 2.35 | -1.43 | 12.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.0% | +12.5pp | +8.1% | ✗ |
+| 2018-02-02 | $61.60 | Edison International Q3 2017 results | 2.35 | -1.37 | 9.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.2% | +11.5pp | +10.3% | ✗ |
+| 2018-02-09 | $58.94 | Edison International Q3 2017 results | 2.35 | -1.11 | 4.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.0% | +7.8pp | +15.9% | ✗ |
+| 2018-02-16 | $61.05 | Edison International Q3 2017 results | 2.35 | -1.34 | 7.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.4% | +6.9pp | +12.5% | ✗ |
+| 2018-02-23 | $62.17 | Edison International Q4 2017 results | 2.50 | -0.36 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.7% | +7.4pp | +10.8% | ✓ |
+| 2018-03-02 | $59.59 | Edison International Q4 2017 results | 2.50 | -0.04 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +26.4% | +7.6pp | +16.1% | ✓ |
+| 2018-03-09 | $59.38 | Edison International Q4 2017 results | 2.50 | -0.02 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +12.3% | +10.1pp | +16.6% | ✓ |
+| 2018-03-16 | $65.15 | Edison International Q4 2017 results | 2.50 | -0.72 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -21.6% | -12.6pp | +6.0% | ✓ |
+| 2018-03-23 | $62.16 | Edison International Q4 2017 results | 2.50 | -0.36 | 1.50x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -20.6% | -11.2pp | +10.6% | ✓ |
+| 2018-03-29 | $63.66 | Edison International Q4 2017 results | 2.50 | -0.60 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | -6.3% | -6.8pp | +7.8% | ✓ |
+| 2018-04-06 | $63.38 | Edison International Q4 2017 results | 2.50 | -0.58 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -8.3% | -14.5pp | +7.9% | ✓ |
+| 2018-04-13 | $63.44 | Edison International Q4 2017 results | 2.50 | -0.58 | 1.66x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | +1.4% | -6.7pp | +7.7% | ✓ |
+| 2018-04-20 | $64.12 | Edison International Q4 2017 results | 2.50 | -0.63 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +1.3% | -8.5pp | +6.4% | ✓ |
+| 2018-04-27 | $65.79 | Edison International Q4 2017 results | 2.50 | -0.77 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -0.2% | -12.0pp | +3.5% | ✓ |
+| 2018-05-03 | $63.22 | Edison International Q1 2018 results | 2.15 | -1.41 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.1% | -16.0pp | +7.7% | ✓ |
+| 2018-05-11 | $62.29 | Edison International Q1 2018 results | 2.15 | -1.24 | 3.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.9% | -12.1pp | +9.1% | ✓ |
+| 2018-05-18 | $61.25 | Edison International Q1 2018 results | 2.15 | -1.17 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.4% | -11.4pp | +10.9% | ✓ |
+| 2018-05-25 | $62.98 | Edison International Q1 2018 results | 2.15 | -1.30 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.6% | -15.2pp | +7.8% | ✓ |
+| 2018-06-01 | $60.84 | Edison International Q1 2018 results | 2.15 | -1.14 | 2.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.5% | -10.2pp | +11.4% | ✓ |
+| 2018-06-08 | $59.61 | Edison International Q1 2018 results | 2.15 | -1.06 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +16.9% | -3.2pp | +13.7% | ✓ |
+| 2018-06-15 | $60.44 | Edison International Q1 2018 results | 2.15 | -1.12 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.5% | -7.8pp | +12.1% | ✓ |
+| 2018-06-22 | $61.70 | Edison International Q1 2018 results | 2.15 | -1.21 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -1.6% | -18.7pp | +9.7% | ✓ |
+| 2018-06-29 | $63.27 | Edison International Q1 2018 results | 2.15 | -1.42 | 3.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.7% | -22.0pp | +6.6% | ✓ |
+| 2018-07-06 | $66.26 | Edison International Q1 2018 results | 2.15 | -1.67 | 6.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.9% | -27.1pp | +1.5% | ✓ |
+| 2018-07-13 | $65.64 | Edison International Q1 2018 results | 2.15 | -1.60 | 5.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.1% | -23.7pp | +2.0% | ✓ |
+| 2018-07-20 | $65.06 | Edison International Q1 2018 results | 2.15 | -1.56 | 4.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.0% | -27.9pp | +2.5% | ✓ |
+| 2018-07-27 | $66.51 | Edison International Q2 2018 results | 2.20 | -1.73 | 14.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.6% | -31.4pp | -0.2% | ✓ |
+| 2018-08-03 | $67.02 | Edison International Q2 2018 results | 2.20 | -1.73 | 18.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.1% | -32.0pp | -1.5% | ✓ |
+| 2018-08-10 | $66.63 | Edison International Q2 2018 results | 2.20 | -1.73 | 15.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.1% | -33.6pp | -1.5% | ✓ |
+| 2018-08-17 | $69.88 | Edison International Q2 2018 results | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.8% | -41.2pp | -6.6% | ✓ |
+| 2018-08-24 | $67.44 | Edison International Q2 2018 results | 2.20 | -1.73 | 23.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.0% | -38.2pp | -3.8% | ✓ |
+| 2018-08-31 | $65.73 | Edison International Q2 2018 results | 2.20 | -1.72 | 10.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.1% | -37.7pp | -1.9% | ✓ |
+| 2018-09-07 | $66.66 | Edison International Q2 2018 results | 2.20 | -1.73 | 15.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.1% | -37.1pp | -3.8% | ✓ |
+| 2018-09-14 | $68.33 | Edison International Q2 2018 results | 2.20 | -1.74 | 55.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.1% | -37.3pp | -6.8% | ✓ |
+| 2018-09-21 | $68.36 | Edison International Q2 2018 results | 2.20 | -1.74 | 58.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -20.0% | -35.8pp | -7.4% | ✓ |
+| 2018-09-28 | $67.68 | Edison International Q2 2018 results | 2.20 | -1.73 | 27.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.9% | -35.7pp | -7.2% | ✓ |
+| 2018-10-05 | $69.30 | Edison International Q2 2018 results | 2.20 | -1.74 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.9% | -38.8pp | -10.0% | ✓ |
+| 2018-10-12 | $68.65 | Edison International Q2 2018 results | 2.20 | -1.74 | 27.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.7% | -42.5pp | -9.7% | ✓ |
+| 2018-10-19 | $70.31 | Edison International Q2 2018 results | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.0% | -37.9pp | -12.2% | ✓ |
+| 2018-10-26 | $68.17 | Edison International Q2 2018 results | 2.20 | -1.73 | 20.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.3% | -39.4pp | -9.8% | ✓ |
+| 2018-11-01 | $68.19 | Edison International Q3 2018 results | 2.65 | -0.35 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | -10.5% | -34.0pp | -10.0% | ✗ |
+| 2018-11-09 | $61.00 | Edison International Q3 2018 results | 2.65 | +0.38 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +7.8% | -23.9pp | +0.4% | ✗ |
+| 2018-11-16 | $54.45 | Edison International Q3 2018 results | 2.65 | +0.85 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +28.9% | -7.7pp | +12.3% | ✗ |
+| 2018-11-23 | $53.25 | Edison International Q3 2018 results | 2.65 | +0.96 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +29.9% | -10.2pp | +14.6% | ✗ |
+| 2018-11-30 | $55.32 | Edison International Q3 2018 results | 2.65 | +0.77 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +20.0% | -15.4pp | +10.1% | ✗ |
+| 2018-12-07 | $58.51 | Edison International Q3 2018 results | 2.65 | +0.53 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +14.4% | -29.9pp | +3.8% | ✗ |
+| 2018-12-14 | $59.64 | Edison International Q3 2018 results | 2.65 | +0.47 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +12.8% | -31.5pp | +1.5% | ✗ |
+| 2018-12-21 | $56.18 | Edison International Q3 2018 results | 2.65 | +0.73 | 0.69x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +19.1% | -38.5pp | +7.4% | ✗ |
+| 2018-12-28 | $57.23 | Edison International Q3 2018 results | 2.65 | +0.65 | 0.75x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.8% | -38.0pp | +5.0% | ✗ |
+| 2019-01-04 | $58.42 | Edison International Q3 2018 results | 2.65 | +0.57 | 0.81x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +12.2% | -38.4pp | +2.5% | ✗ |
+| 2019-01-11 | $59.32 | Edison International Q3 2018 results | 2.65 | +0.51 | 0.86x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +12.5% | -38.1pp | +0.5% | ✗ |
+| 2019-01-18 | $54.88 | Edison International Q3 2018 results | 2.65 | +0.85 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +21.9% | -23.3pp | +8.1% | ✗ |
+| 2019-01-25 | $55.43 | Edison International Q3 2018 results | 2.65 | +0.80 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +16.3% | -32.6pp | +6.6% | ✗ |
+| 2019-02-01 | $56.59 | Edison International Q3 2018 results | 2.65 | +0.70 | 0.71x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +11.4% | -32.1pp | +3.7% | ✗ |
+| 2019-02-08 | $58.08 | Edison International Q3 2018 results | 2.65 | +0.59 | 0.79x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +8.1% | -40.5pp | +0.4% | ✗ |
+| 2019-02-15 | $60.50 | Edison International Q3 2018 results | 2.65 | +0.43 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +4.1% | -41.6pp | -4.2% | ✗ |
+| 2019-02-22 | $61.41 | Edison International Q3 2018 results | 2.65 | +0.38 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -1.6% | -44.3pp | -6.2% | ✗ |
+| 2019-03-01 | $61.31 | Edison International Q4 2018 results | 1.70 | -2.12 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.2% | -45.2pp | -6.6% | ✓ |
+| 2019-03-08 | $62.05 | Edison International Q4 2018 results | 1.70 | -2.13 | 4.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.6% | -42.6pp | -8.1% | ✓ |
+| 2019-03-15 | $63.92 | Edison International Q4 2018 results | 1.70 | -2.25 | 7.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.1% | -43.4pp | -10.8% | ✓ |
+| 2019-03-22 | $64.69 | Edison International Q4 2018 results | 1.70 | -2.25 | 9.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.7% | -45.4pp | -11.5% | ✓ |
+| 2019-03-29 | $61.92 | Edison International Q4 2018 results | 1.70 | -2.12 | 4.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.7% | -39.4pp | -7.3% | ✓ |
+| 2019-04-05 | $63.83 | Edison International Q4 2018 results | 1.70 | -2.15 | 7.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.7% | -43.1pp | -9.9% | ✓ |
+| 2019-04-12 | $67.13 | Edison International Q4 2018 results | 1.70 | -2.27 | 39.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.3% | -49.0pp | -14.2% | ✓ |
+| 2019-04-18 | $63.09 | Edison International Q4 2018 results | 1.70 | -2.14 | 6.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.3% | -42.4pp | -8.7% | ✓ |
+| 2019-04-26 | $63.56 | Edison International Q4 2018 results | 1.70 | -2.14 | 6.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.7% | -45.5pp | -9.3% | ✓ |
+| 2019-05-02 | $59.70 | Edison International Q1 2019 results | 2.30 | -0.75 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +8.1% | -39.1pp | -3.5% | ✓ |
+| 2019-05-10 | $59.19 | Edison International Q1 2019 results | 2.30 | -0.69 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +8.3% | -40.7pp | -2.6% | ✓ |
+| 2019-05-17 | $59.96 | Edison International Q1 2019 results | 2.30 | -0.77 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +4.9% | -44.5pp | -3.8% | ✓ |
+| 2019-05-24 | $60.89 | Edison International Q1 2019 results | 2.30 | -0.87 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +4.2% | -48.0pp | -5.2% | ✓ |
+| 2019-05-31 | $59.37 | Edison International Q1 2019 results | 2.30 | +0.18 | 0.68x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +2.7% | -54.0pp | -2.8% | ✗ |
+| 2019-06-07 | $62.64 | Edison International Q1 2019 results | 2.30 | -0.04 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -2.1% | -52.8pp | -8.0% | ✗ |
+| 2019-06-14 | $59.44 | Edison International Q1 2019 results | 2.30 | +0.18 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +7.3% | -43.6pp | -3.2% | ✗ |
+| 2019-06-21 | $65.41 | Edison International Q1 2019 results | 2.30 | -0.25 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | -6.4% | -53.4pp | -12.1% | ✗ |
+| 2019-06-28 | $67.41 | Edison International Q1 2019 results | 2.30 | -0.55 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -6.9% | -56.7pp | -14.6% | ✓ |
+| 2019-07-05 | $67.18 | Edison International Q1 2019 results | 2.30 | -0.52 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | -7.4% | -56.5pp | -14.3% | ✓ |
+| 2019-07-12 | $70.64 | Edison International Q1 2019 results | 2.30 | -0.88 | 1.55x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -10.3% | -59.5pp | -18.4% | ✓ |
+| 2019-07-19 | $70.17 | Edison International Q1 2019 results | 2.30 | -0.83 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | -12.6% | -59.4pp | -17.8% | ✓ |
+| 2019-07-26 | $70.95 | Edison International Q2 2019 results | 2.65 | -1.06 | 3.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.5% | -64.3pp | -18.7% | ✓ |
+| 2019-08-02 | $73.75 | Edison International Q2 2019 results | 2.65 | -1.18 | 5.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.3% | -71.7pp | -21.8% | ✓ |
+| 2019-08-09 | $74.38 | Edison International Q2 2019 results | 2.65 | -1.19 | 5.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.5% | -74.0pp | -22.4% | ✓ |
+| 2019-08-16 | $72.50 | Edison International Q2 2019 results | 2.65 | -1.10 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.9% | -72.5pp | -20.3% | ✓ |
+| 2019-08-23 | $72.11 | Edison International Q2 2019 results | 2.65 | -1.10 | 3.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.8% | -71.8pp | -19.7% | ✓ |
+| 2019-08-30 | $72.27 | Edison International Q2 2019 results | 2.65 | -1.10 | 3.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.3% | -71.8pp | -19.7% | ✓ |
+| 2019-09-06 | $70.98 | Edison International Q2 2019 results | 2.65 | -1.06 | 3.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.1% | -65.9pp | -18.1% | ✓ |
+| 2019-09-13 | $71.93 | Edison International Q2 2019 results | 2.65 | -1.07 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.7% | -62.8pp | -19.0% | ✓ |
+| 2019-09-20 | $72.74 | Edison International Q2 2019 results | 2.65 | -1.18 | 4.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.7% | -63.1pp | -19.7% | ✓ |
+| 2019-09-27 | $75.88 | Edison International Q2 2019 results | 2.65 | -1.20 | 7.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.0% | -71.7pp | -22.8% | ✓ |
+| 2019-10-04 | $75.59 | Edison International Q2 2019 results | 2.65 | -1.20 | 6.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.7% | -68.2pp | -22.4% | ✓ |
+| 2019-10-11 | $71.33 | Edison International Q2 2019 results | 2.65 | -1.06 | 3.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.1% | -64.6pp | -17.7% | ✓ |
+| 2019-10-18 | $70.52 | Edison International Q2 2019 results | 2.65 | -1.02 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -11.6% | -65.5pp | -16.8% | ✓ |
+| 2019-10-25 | $66.05 | Edison International Q2 2019 results | 2.65 | -0.61 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +0.4% | -54.4pp | -11.1% | ✓ |
+| 2019-10-31 | $62.90 | Edison International Q3 2019 results | 2.20 | -1.74 | 4.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.3% | -46.8pp | -6.5% | ✓ |
+| 2019-11-08 | $66.30 | Edison International Q3 2019 results | 2.20 | -1.88 | 8.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.5% | -51.0pp | -11.2% | ✓ |
+| 2019-11-15 | $70.10 | Edison International Q3 2019 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.5% | -54.0pp | -15.9% | ✓ |
+| 2019-11-22 | $71.25 | Edison International Q3 2019 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -1.6% | -55.6pp | -17.3% | ✓ |
+| 2019-11-29 | $69.10 | Edison International Q3 2019 results | 2.20 | -1.90 | 39.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.1% | -48.3pp | -14.7% | ✓ |
+| 2019-12-06 | $71.37 | Edison International Q3 2019 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.8% | -46.5pp | -17.2% | ✓ |
+| 2019-12-13 | $72.69 | Edison International Q3 2019 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.8% | -51.4pp | -18.6% | ✓ |
+| 2019-12-20 | $75.19 | Edison International Q3 2019 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.8% | -49.2pp | -21.2% | ✓ |
+| 2019-12-27 | $75.22 | Edison International Q3 2019 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.2% | -54.5pp | -21.1% | ✓ |
+| 2020-01-03 | $74.78 | Edison International Q3 2019 results | 2.20 | -1.90 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.7% | -54.4pp | -20.5% | ✓ |
+| 2020-01-10 | $75.50 | Edison International Q3 2019 results | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.1% | -52.5pp | -21.2% | ✓ |
+| 2020-01-17 | $76.96 | Edison International Q3 2019 results | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.3% | -53.8pp | -22.6% | ✓ |
+| 2020-01-24 | $76.92 | Edison International Q3 2019 results | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.2% | -49.5pp | -22.5% | ✓ |
+| 2020-01-31 | $76.55 | Edison International Q3 2019 results | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.1% | -53.0pp | -22.1% | ✓ |
+| 2020-02-07 | $77.00 | Edison International Q3 2019 results | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.2% | -51.3pp | -22.4% | ✓ |
+| 2020-02-14 | $77.14 | Edison International Q3 2019 results | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.3% | -48.7pp | -22.5% | ✓ |
+| 2020-02-21 | $77.57 | Edison International Q3 2019 results | 2.20 | -1.75 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.9% | -49.6pp | -22.8% | ✓ |
+| 2020-02-28 | $67.19 | Edison International Q4 2019 results | 2.65 | -1.30 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.2% | -49.0pp | -10.8% | ✓ |
+| 2020-03-06 | $67.59 | Edison International Q4 2019 results | 2.65 | -1.32 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.8% | -44.3pp | -11.1% | ✓ |
+| 2020-03-13 | $53.25 | Edison International Q4 2019 results | 2.65 | -0.67 | 1.72x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +31.6% | -28.6pp | +13.2% | ✓ |
+| 2020-03-20 | $46.86 | Edison International Q4 2019 results | 2.65 | +0.02 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +49.2% | -50.0pp | +28.9% | ✓ |
+| 2020-03-27 | $55.36 | Edison International Q4 2019 results | 2.65 | -0.85 | 2.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.8% | -49.3pp | +9.3% | ✗ |
+| 2020-04-03 | $49.36 | Edison International Q4 2019 results | 2.65 | -0.31 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +54.7% | -32.4pp | +23.0% | ✗ |
+| 2020-04-09 | $60.27 | Edison International Q4 2019 results | 2.65 | -1.27 | 5.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.2% | -36.7pp | +1.1% | ✓ |
+| 2020-04-17 | $62.06 | Edison International Q4 2019 results | 2.65 | -1.45 | 9.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.3% | -32.4pp | -1.5% | ✓ |
+| 2020-04-24 | $59.25 | Edison International Q4 2019 results | 2.65 | -1.42 | 4.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.9% | -24.7pp | +3.6% | ✓ |
+| 2020-05-01 | $55.69 | Edison International Q1 2020 results | 2.00 | -1.52 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.1% | -16.6pp | +10.6% | ✗ |
+| 2020-05-08 | $57.05 | Edison International Q1 2020 results | 2.00 | -1.66 | 3.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.6% | -12.0pp | +8.3% | ✗ |
+| 2020-05-15 | $55.95 | Edison International Q1 2020 results | 2.00 | -1.54 | 2.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.5% | -17.8pp | +10.8% | ✓ |
+| 2020-05-22 | $56.43 | Edison International Q1 2020 results | 2.00 | -1.60 | 2.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.1% | -9.6pp | +10.1% | ✓ |
+| 2020-05-29 | $58.11 | Edison International Q1 2020 results | 2.00 | -1.96 | 3.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.7% | -10.5pp | +7.3% | ✓ |
+| 2020-06-05 | $60.88 | Edison International Q1 2020 results | 2.00 | -2.09 | 6.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | -8.7pp | +2.8% | ✓ |
+| 2020-06-12 | $57.57 | Edison International Q1 2020 results | 2.00 | -1.71 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.6% | -6.3pp | +9.1% | ✓ |
+| 2020-06-19 | $55.66 | Edison International Q1 2020 results | 2.00 | -1.50 | 2.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.4% | -6.9pp | +13.0% | ✓ |
+| 2020-06-26 | $54.82 | Edison International Q1 2020 results | 2.00 | -1.43 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.3% | -9.6pp | +14.9% | ✓ |
+| 2020-07-02 | $55.54 | Edison International Q1 2020 results | 2.00 | -1.49 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.5% | -1.3pp | +13.6% | ✓ |
+| 2020-07-10 | $55.33 | Edison International Q1 2020 results | 2.00 | -1.48 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.6% | -3.4pp | +14.2% | ✓ |
+| 2020-07-17 | $56.36 | Edison International Q1 2020 results | 2.00 | -1.58 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.8% | -4.5pp | +12.2% | ✓ |
+| 2020-07-24 | $56.02 | Edison International Q1 2020 results | 2.00 | -1.54 | 2.45x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.1% | -7.6pp | +13.1% | ✓ |
+| 2020-07-30 | $54.87 | Edison International Q2 2020 results | 2.50 | -0.57 | 1.29x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +33.3% | +2.6pp | +15.8% | ✗ |
+| 2020-08-07 | $54.61 | Edison International Q2 2020 results | 2.50 | -0.54 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +34.9% | +7.8pp | +16.8% | ✗ |
+| 2020-08-14 | $52.69 | Edison International Q2 2020 results | 2.50 | -0.26 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +44.5% | +14.3pp | +21.5% | ✓ |
+| 2020-08-21 | $51.26 | Edison International Q2 2020 results | 2.50 | +0.02 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +50.1% | +22.3pp | +25.4% | ✗ |
+| 2020-08-28 | $52.17 | Edison International Q2 2020 results | 2.50 | -0.15 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +43.1% | +24.2pp | +23.7% | ✗ |
+| 2020-09-04 | $52.26 | Edison International Q2 2020 results | 2.50 | -0.17 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +40.4% | +22.5pp | +23.9% | ✗ |
+| 2020-09-11 | $50.63 | Edison International Q2 2020 results | 2.50 | +0.09 | 0.82x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +47.1% | +21.9pp | +28.1% | ✓ |
+| 2020-09-18 | $51.42 | Edison International Q2 2020 results | 2.50 | -0.00 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +41.8% | +21.6pp | +26.6% | ✗ |
+| 2020-09-25 | $51.65 | Edison International Q2 2020 results | 2.50 | -0.04 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +36.0% | +20.5pp | +26.4% | ✗ |
+| 2020-10-02 | $51.50 | Edison International Q2 2020 results | 2.50 | -0.01 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +20.5% | +9.9pp | +26.9% | ✓ |
+| 2020-10-09 | $56.09 | Edison International Q2 2020 results | 2.50 | -0.72 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +14.2% | +6.2pp | +16.6% | ✗ |
+| 2020-10-16 | $58.11 | Edison International Q2 2020 results | 2.50 | -0.99 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.1% | -2.3pp | +12.5% | ✓ |
+| 2020-10-23 | $60.49 | Edison International Q2 2020 results | 2.50 | -1.30 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.0% | -10.7pp | +8.0% | ✓ |
+| 2020-10-29 | $56.07 | Edison International Q3 2020 results | 2.15 | +0.49 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +17.1% | -4.3pp | +16.4% | ✗ |
+| 2020-11-06 | $58.32 | Edison International Q3 2020 results | 2.15 | +0.26 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +10.6% | -0.3pp | +11.8% | ✓ |
+| 2020-11-13 | $64.06 | Edison International Q3 2020 results | 2.15 | -0.19 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +2.0% | -12.6pp | +1.6% | ✓ |
+| 2020-11-20 | $63.38 | Edison International Q3 2020 results | 2.15 | -0.15 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +6.0% | -8.8pp | +2.5% | ✓ |
+| 2020-11-27 | $62.79 | Edison International Q3 2020 results | 2.15 | -0.10 | 0.84x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +11.0% | -2.9pp | +3.4% | ✓ |
+| 2020-12-04 | $61.83 | Edison International Q3 2020 results | 2.15 | -0.02 | 0.79x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +14.5% | +1.3pp | +5.0% | ✓ |
+| 2020-12-11 | $62.80 | Edison International Q3 2020 results | 2.15 | -0.10 | 0.84x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.4% | +2.8pp | +3.3% | ✓ |
+| 2020-12-18 | $62.54 | Edison International Q3 2020 results | 2.15 | -0.08 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +12.8% | +5.7pp | +3.8% | ✓ |
+| 2020-12-24 | $62.19 | Edison International Q3 2020 results | 2.15 | -0.05 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +13.6% | +6.5pp | +4.3% | ✓ |
+| 2020-12-31 | $62.82 | Edison International Q3 2020 results | 2.15 | -0.10 | 0.84x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +10.1% | +4.6pp | +3.2% | ✓ |
+| 2021-01-08 | $62.30 | Edison International Q3 2020 results | 2.15 | -0.04 | 0.82x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +16.2% | +11.3pp | +4.0% | ✓ |
+| 2021-01-15 | $61.87 | Edison International Q3 2020 results | 2.15 | +0.00 | 0.79x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +19.2% | +9.9pp | +4.8% | ✓ |
+| 2021-01-22 | $59.30 | Edison International Q3 2020 results | 2.15 | +0.23 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +21.8% | +15.3pp | +9.5% | ✗ |
+| 2021-01-29 | $58.16 | Edison International Q3 2020 results | 2.15 | +0.41 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +27.7% | +14.8pp | +11.8% | ✓ |
+| 2021-02-05 | $58.65 | Edison International Q3 2020 results | 2.15 | +0.27 | 0.64x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +23.4% | +14.0pp | +11.1% | ✓ |
+| 2021-02-12 | $57.91 | Edison International Q3 2020 results | 2.15 | +0.42 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +25.3% | +18.3pp | +12.7% | ✓ |
+| 2021-02-19 | $55.22 | Edison International Q3 2020 results | 2.15 | +0.56 | 0.51x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | +32.4% | +24.9pp | +18.5% | ✓ |
+| 2021-02-26 | $53.99 | Edison International Q4 2020 results | 2.80 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.4% | +30.0pp | +21.4% | ✗ |
+| 2021-03-05 | $57.70 | Edison International Q4 2020 results | 2.80 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.2% | +17.7pp | +13.7% | ✗ |
+| 2021-03-12 | $58.22 | Edison International Q4 2020 results | 2.80 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.3% | +22.3pp | +12.7% | ✗ |
+| 2021-03-19 | $59.47 | Edison International Q4 2020 results | 2.80 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.2% | +20.0pp | +10.4% | ✗ |
+| 2021-03-26 | $60.68 | Edison International Q4 2020 results | 2.80 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.8% | +18.8pp | +8.3% | ✗ |
+| 2021-04-01 | $58.29 | Edison International Q4 2020 results | 2.80 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.7% | +25.5pp | +12.7% | ✗ |
+| 2021-04-09 | $59.71 | Edison International Q4 2020 results | 2.80 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | +28.5pp | +10.0% | ✗ |
+| 2021-04-16 | $61.36 | Edison International Q4 2020 results | 2.80 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.8% | +24.0pp | +7.1% | ✗ |
+| 2021-04-23 | $59.19 | Edison International Q4 2020 results | 2.80 | -1.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.7% | +30.8pp | +11.0% | ✗ |
+| 2021-04-29 | $58.86 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.6% | +32.6pp | +11.8% | ✗ |
+| 2021-05-07 | $58.58 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.1% | +34.5pp | +12.4% | ✗ |
+| 2021-05-14 | $58.39 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.8% | +34.0pp | +13.0% | ✗ |
+| 2021-05-21 | $58.17 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.9% | +23.1pp | +13.6% | ✗ |
+| 2021-05-28 | $55.87 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.5% | +24.6pp | +18.2% | ✗ |
+| 2021-06-04 | $56.47 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | +23.8pp | +16.8% | ✗ |
+| 2021-06-11 | $57.97 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.5% | +22.3pp | +13.8% | ✗ |
+| 2021-06-18 | $55.58 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.3% | +27.4pp | +18.9% | ✗ |
+| 2021-06-25 | $57.00 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.7% | +24.2pp | +16.2% | ✗ |
+| 2021-07-02 | $57.05 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | +25.3pp | +16.3% | ✗ |
+| 2021-07-09 | $58.28 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | +24.3pp | +14.0% | ✗ |
+| 2021-07-16 | $57.99 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.3% | +24.2pp | +14.9% | ✗ |
+| 2021-07-23 | $56.23 | Edison International Q1 2021 results | 2.65 | -1.43 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.9% | +33.2pp | +18.8% | ✗ |
+| 2021-07-30 | $54.50 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.3% | +37.2pp | +22.9% | ✗ |
+| 2021-08-06 | $55.07 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.0% | +32.2pp | +21.7% | ✗ |
+| 2021-08-13 | $57.00 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.7% | +30.9pp | +17.6% | ✗ |
+| 2021-08-20 | $59.53 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.5% | +24.2pp | +12.5% | ✗ |
+| 2021-08-27 | $57.53 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.4% | +30.9pp | +16.5% | ✗ |
+| 2021-09-03 | $58.65 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | +24.0pp | +14.3% | ✗ |
+| 2021-09-10 | $58.13 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.8% | +27.0pp | +15.3% | ✗ |
+| 2021-09-17 | $57.75 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.7% | +30.4pp | +16.1% | ✗ |
+| 2021-09-24 | $57.57 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.1% | +28.3pp | +16.6% | ✗ |
+| 2021-10-01 | $55.04 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.4% | +24.1pp | +22.1% | ✗ |
+| 2021-10-08 | $57.14 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | +17.7pp | +17.7% | ✗ |
+| 2021-10-15 | $57.35 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.6% | +25.0pp | +17.5% | ✗ |
+| 2021-10-22 | $60.45 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.3% | +17.5pp | +11.8% | ✗ |
+| 2021-10-29 | $62.93 | Edison International Q2 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.6% | +15.4pp | +7.6% | ✗ |
+| 2021-11-04 | $63.04 | Edison International Q3 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.7% | +14.9pp | +7.5% | ✗ |
+| 2021-11-12 | $64.24 | Edison International Q3 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.1% | +11.1pp | +5.6% | ✗ |
+| 2021-11-19 | $64.90 | Edison International Q3 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.4% | +11.6pp | +4.7% | ✗ |
+| 2021-11-26 | $64.94 | Edison International Q3 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.3% | +8.3pp | +4.7% | ✗ |
+| 2021-12-03 | $66.61 | Edison International Q3 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.9% | +5.9pp | +2.1% | ✗ |
+| 2021-12-10 | $67.06 | Edison International Q3 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.2% | +8.7pp | +1.5% | ✗ |
+| 2021-12-17 | $66.70 | Edison International Q3 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.6% | +8.8pp | +2.1% | ✗ |
+| 2021-12-23 | $67.67 | Edison International Q3 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.2% | +7.8pp | +0.8% | ✗ |
+| 2021-12-31 | $68.25 | Edison International Q3 2021 results | 2.50 | -1.37 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.3% | +10.5pp | +0.1% | ✗ |
