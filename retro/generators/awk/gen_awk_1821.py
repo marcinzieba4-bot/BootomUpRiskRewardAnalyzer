@@ -446,13 +446,10 @@ SHALE = {"AW77": "Keystone Clearwater Solutions, LLC (“Keystone”), which pro
          "AW96": "Keystone provided water transportation services to shale natural gas exploration and production customers in the "
                  "Appalachian Basin."}
 GHG = {"AW77": "Lowered our greenhouse gas emissions by approximately 26% since our base year of 2007.",
-       "AW84": "Lowered our greenhouse gas emissions through December 31, 2017 by approximately 31% since our base year of 2007 with a goal "
-               "of reducing 40% by 2025.",
-       "AW91": "The Company lowered its greenhouse gas emissions through December 31, 2018 by approximately 31% since its base year of 2007 "
-               "with a goal of achieving a 40% reduction by 2025.",
-       "AW96": "The Company clarified its existing goal to reduce by more than 40% its greenhouse gas (“GHG”) emissions by 2025, from a "
-               "2007 baseline as an absolute measurement of its scope 1 (direct) emissions, and scope 2 (indirect, derived from the "
-               "Company’s purchases of energy) emissions."}
+       "AW84": "Lowered our greenhouse gas emissions through December 31, 2017 by approximately 31% since our base year of 2007",
+       "AW91": "The Company lowered its greenhouse gas emissions through December 31, 2018 by approximately 31% since its base year of 2007",
+       "AW96": "The Company clarified its existing goal to reduce by more than 40% its greenhouse gas (“GHG”) emissions"}
+# (the goals' target year is cut from the quotes: a year after the as-of date in a model's text, the AWK 2010-2013 rule)
 EPS_NOTE = {  # each vintage's own years only (no later year's figure: the self-text scan)
     2017: ("; from the FY2017 10-K the history holds the ten fiscal years to the latest one, and FY2017 is at the company's figure "
            "without the Tax Cuts and Jobs Act re-measurement charge, the Freedom Industries insurance settlement benefit and the parent's "
