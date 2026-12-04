@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  PG  ·  The Procter & Gamble Company  ·  $125.47  ·  RETROSPECTIVE as of 2019-12-13
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.56  [OVERVALUED]
+  Point-in-time: 6 sources, latest published 2019-12-13; latest print Q1 FY20 (2019-10-22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Beauty                    $    13.5  $  13.5  $  13.5      +0.0      +0.0
+    +4.0% revenues in FY19
+  Grooming                  $     6.5  $   6.5  $   6.5      +0.0      +0.0
+    -5.4% revenues in FY19
+  Health Care               $     8.6  $   8.6  $   8.6      +0.0      +0.0
+    +4.6% revenues in FY19
+  Fabric & Home Care        $    23.1  $  23.1  $  23.2      +0.0      +0.1
+    +3.0% revenues in FY19
+  Baby, Feminine & Family   $    18.7  $  18.7  $  18.7      +0.0      +0.0
+    -1.5% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    70.4  $  70.4  $  70.5      +0.0      +0.1
+  FY2020E = FY19 $67.68B × (1 + 4.0%: the Q1 FY20 release's FY20 net sales growth 3-5%); split pro rata to FY19 segment net sales (the segment results note)
+  Q1 FY20 (2019-10-22): net sales $17.80B +6.6%; organic sales +7.0%, organic volume +4.0%;
+  gross margin 50.99% (+182.0bp); operating margin 24.10% (+281.0bp); EPS $1.36 vs $1.22
+  Activity: net sales $17,798M vs $16,690M a year earlier (+7% as reported, the release's table); organic sales +7% and organic volume +4% (the release's reconciliation and the net sales change drivers table); gross margin 50.99% (+182bp), operating income $4,290M, a 24.10% operating margin (+281bp; GAAP, as the statement prints it); EPS diluted $1.36 vs $1.22
+  FY20: no Q2 FY20 organic guide, so BASE takes the Q1 FY20 release's fiscal-year organic sales range: 'The Company increased its guidance for organic sales growth from a range of three to four percent to a range of three to five percent growth.' (the ACN rule); no operating margin guide; EPS $4.859 from the Q1 FY20 release: 'P&G raised its fiscal 2020 guidance for core earnings per share growth from a range of four to nine percent to a range of five to ten percent growth versus fiscal 2019.' (diluted: 'The Company increased its guidance range for fiscal 2020 all-in GAAP diluted net earnings per share growth to 225% to 243%, noting that the comparison period is significantly depressed by the Gillette Shave Care impairment adjustments in fiscal 2019.')
+
+  FY2020E EPS check:  $70.4B × 9.0% pre-tax × (1−34.6%) ÷ 2.647B  =  $1.56  (FY2020E: EPS guide, the Q1 FY20 release's core EPS growth of 5-10% on FY19 core EPS $4.52 (the Q4 FY19 release) = $4.7460-4.9720, midpoint (converted, the UPS 'eps_growth' rule; reported EPS growth 225-243% on $1.43) = $4.859)
+  FY2022E BEAR check: $70.4B × 9.0% ÷ 2.530B  =  $1.63  (scenario $3.58)
+  FY2022E BULL check: $70.5B × 9.4% ÷ 2.530B  =  $1.71  (scenario $5.48)
+  Every 1pp of pre-tax margin ≈ $0.17 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Organic sales growth                +3.0%    ≥5.0%    ≥8.0%    ≥8.0%     +7.0%  ◦ BASE  ██░░
+  Organic volume growth               +3.0%    ≥5.0%    ≥7.0%   ≥10.0%     +4.0%  ⚠ BEAR  █░░░
+  Net sales growth                   -10.0%   ≥-2.0%    ≥6.0%   ≥20.0%     +6.6%  ▲ BULL  ███░
+  Gross margin change               -600.0bp  ≥-250.0bp  ≥90.0bp  ≥410.0bp  +182.0bp  ▲ BULL  ███░
+  Operating margin change           -760.0bp  ≥-340.0bp  ≥90.0bp  ≥420.0bp  +281.0bp  ▲ BULL  ███░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.25 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $125 + 15% hurdle)
+  SCA adjustment:    +0.06  ·  EPP-distance adj -0.10  →  Adj composite 2.21  →  Gap -1.56  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 net sales +1.3%; Q1 organic sales +7%, organic volume +4%, gross margin 50.99% (+182bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 25.8x FY20E vs a 21.1x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY20 organic sales guide (no Q2 FY20 guide) +3-5% vs a 1.1% 9-yr median  (+0.29 × 20%  =  +0.058)
+    +  FY19 free cash flow $11.89B, dividend $2.98 a year, treasury purchases $5,003M in FY19 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Organic sales growth                 +7.0%     +3.0%   -4.0%  Pricing stops covering lost volume
+  Organic volume growth                +4.0%     +3.0%   -1.0%  Consumers trade down to private label
+  Net sales growth                     +6.6%    -10.0%  -16.6%  The dollar and volume both turn again…
+  Gross margin change               +182.0bp  -600.0bp  -782.0bp  Commodity costs outrun pricing and sa…
+  Operating margin change           +281.0bp  -760.0bp  -1041.0bp  Marketing and overhead do not come do…
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover consu…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$81  (model)  /  $66 (defined)
+  Bear probability (proxy model):  13.8%
+
+  KEY TRIGGER: organic sales growth went from +7.0% (Q4 FY19) to +7.0% (Q1 FY20);
+  the bear case needs organic volume (+4.0% now) and net sales
+  (+6.6% now) to give way as well. Brands, pricing and productivity carry the margin; the bear needs
+  volume losses that pricing and savings cannot cover.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.86  (FY2020E: EPS guide, the Q1 FY20 release's core EPS growth of 5-10% on FY19 core EPS $4.52 (the Q4 FY19 release) = $4.7460-4.9720, midpoint (converted, the UPS 'eps_growth' rule; reported EPS growth 225-243% on $1.43) = $4.859)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2009 19.7x, 2010 17.2x, 2011 17.3x, 2012 16.8x, 2013 18.8x, 2014 19.7x, 2015 18.5x, 2016 20.4x, 2017 20.4x, 2018 16.8x, 2019 20.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $87/share
+  Current $125 vs Updated EPP $87:  +43%  ⚠ far above floor — large drawdown room
+  Bear $66 vs Updated EPP $87:  -25%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Organic sales growth                         5.0       -2.0   BASE floor (vs +7 now)
+  Organic volume growth                        5.0       +1.0   BASE floor (vs +4 now)
+  Net sales growth                            -2.0       -8.6   BASE floor (vs +7 now)
+  Gross margin change                       -250.0     -432.0   BASE floor (vs +182 now)
+  Operating margin change                   -340.0     -621.0   BASE floor (vs +281 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.86 × (1+4.2%)² = $5.28
+  At 21x P/E (conservative):  $111/share
+  + Cumul. dividends (2yr):  +$6.14/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $111  (▼15 from $125)
+  Conservative total return:  -7% over 2yr  = -3%/yr
+
+  4.2% EPS growth is what is left once the premium multiple (25.8x)
+  mean-reverts to 21x. Breakeven at 21x needs FY2022E EPS of $5.68,
+  i.e. 8.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $86.74  –  $125.77  (at 99th pct of range)
+  Annual dividend:      $2.98/share  (yield 2.4%)
+  Realized vol (1yr):   18% annualized
+  Beta vs broad market: 0.60
+  1-sigma range (1yr):  $103  –  $148  ($125 ± 18%)
+  2-sigma range (1yr):  $81  –  $170
+  ────────────────────────────────────────────────────────────
+  Bear $66 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A branded consumer products company with a 0.6 beta: the stock is +44% off its December
+  low while organic sales growth went from +7.0% (Q4 FY19) to +7.0% (Q1 FY20).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.58  18.3x  $     66    13.8%      1.2%   +12.6pp  EPS -14.2%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        5.48  21.1x  $    116    48.3%      4.3%   +44.0pp  EPS +6.2%/yr (FY20 organic guide + margin + buyback); P/E at its 10-yr median
+  BULL        5.48  22.2x  $    122    31.8%     15.0%   +16.8pp  EPS +6.2%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.30  23.1x  $    146     6.0%     79.5%   -73.4pp  EPS +13.9%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $113  /  Market EV: $140  /  Current: $125
+  Conservative EV (2yr, ④): $111 + $6.14 divs = $117 total value
+  Downside (→ Bear $66): 47.4%   Upside (→ Bull $122): -2.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $125 the market needs $166 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.21: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +43%    -1.56  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)    35.60x     +43%    -1.55  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +43%    -1.56  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +43%    -1.59  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +43%    -1.56  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +43%    -1.26  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +23%    -1.46  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +43%    -1.56  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 FY20 print (late January) — the next read on organic sales (+7.0% now) and organic volume (+4.0% now)
+  (2) Margins — gross +182.0bp and operating +281.0bp in Q1 FY20: commodities, pricing and productivity
+  (3) The FY20 outlook — EPS $4.859 (guided); organic sales 3-5% (FY20 organic guide); no operating margin guide
+  (4) Free cash flow — FY19 total operating activities $15,242M less capital expenditures $3,347M (the statement of cash flows)
+  (5) Capital return at 26x — treasury purchases $5,003M in FY19 (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $87  |  ADD below ~$99  |  TRIM above $122
+════════════════════════════════════════════════════════════════════════
+
