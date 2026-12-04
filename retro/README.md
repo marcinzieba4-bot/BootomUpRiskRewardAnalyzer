@@ -49695,6 +49695,170 @@ Judgement calls that could carry hindsight:
 - ECOMMERCE read as out of scope although the FY2016-FY2017 10-Ks name e-commerce as a channel P&G must compete in (the theme call);
 - the signals and rule-T thresholds chosen in the 2008-2009 batch, and DURABLE.
 
+### PG 2018-2021: the ASU 2017-07 recast as a vintage, FY2019 at core beside the Shave Care impairment, a 10-K without Item 6, a core EPS growth range for every year, EV and CRYPTO out of scope
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for PG, 2018-2021. same rules as before"); the code is branch
+`claude/admiring-rubin-al3jjp` at 8951dc66 (PG 2008-2017, PM to 2021, DOW complete, the first ranges of MNST, SBUX and BMW and the
+fifty-nine earlier tickers); nothing else was merged in. Built in a new session without opening the 2008-2017 outcomes, `SERIES.md` or
+`FINDINGS.md`; no PG profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read, and no other
+ticker's facts, outcomes or findings (PM, MNST, SBUX, BMW and DOW were being built in parallel sessions; the filings' own words about Merck
+KGaA and Teva are P&G's). A full-data batch: on 2026-12-04 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client
+name ("BottomUpRetro research-bot", no contact address).
+
+```bash
+python3 retro/tools/edgar.py index 80424 DIR
+python3 retro/tools/edgar.py fetch 80424 DIR --from 2007-01-01 --to 2022-01-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 retro/tools/edgar.py fetch 80424 DIR --from 1997-01-01 --to 2006-12-31 --forms 10-K 10-K405
+python3 -I retro/generators/pg/gen_pg.py --filings DIR --out DIR/PG_0809.json                                   # byte-identical to the 2008-2009 sheet
+python3 -I retro/generators/pg/gen_pg_1013.py --filings DIR --facts-in DIR/PG_0809.json --out DIR/PG_0813.json
+python3 -I retro/generators/pg/gen_pg_1417.py --filings DIR --facts-in DIR/PG_0813.json --out DIR/PG_0817.json  # byte-identical to the 2008-2017 sheet
+python3 -I retro/generators/pg/gen_pg_1821.py --filings DIR --facts-in DIR/PG_0817.json                         # writes retro/facts/PG.json
+python3 -I retro/tools/verbatim.py DIR/checklist_pg_1821.json                                                     # 393/393
+python3 retro/build_pg.py --weekly 2008-01-01 2017-12-31                                                          # regression: git status clean
+python3 retro/build_pg.py --weekly 2018-01-01 2021-12-31                                                          # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/pg/controls_pg.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 [--shard k/n]
+python3 retro/generators/pg/sens_pg_1821.py SCRATCH [name filter ...]
+```
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q2 FY18 to Q1 FY22 (8-K Item 2.02,
+Exhibit 99: the consolidated earnings information, the net sales drivers tables, the organic sales reconciliation, the core EPS
+reconciliations and the guidance paragraphs and estimate tables); the FY2018-FY2021 10-Ks (the financial summary, the statements of
+earnings and cash flows, the EPS note, the segment results, the core EPS reconciliation, Items 1 and 1A, each searched for "cloud",
+"streaming", "climate", "greenhouse", "oil", "e-commerce", "electric vehicle", "crypto", "blockchain", "bitcoin", "digital currenc" and
+"cyclical"); the FY2020 10-K/A of 2020-08-07 (its explanatory note: a formatting correction, "this Form 10-K/A does not change any
+previously reported financial results"; the rows the vintage reads asserted equal); the 8-K of 2018-10-22 (Item 8.01: the FY2018 10-K's
+selected financial data, MD&A and financial statements revised for ASU 2017-07, Exhibits 99.1-99.4); the informational 8-K of 2018-10-10
+(Item 7.01: the FY2017-FY2018 quarters' operating income revised for ASU 2017-07); the 8-Ks of 2018-04-19 (the Merck KGaA consumer health
+agreement), 2018-11-08 (the investor update), 2019-06-13 (the Deutsche Bank slide) and 2020-02-20 (the CAGNY remarks on the coronavirus);
+the April dividend 8-Ks. The earnings slides 8-Ks filed the same mornings repeat the releases' numbers. Every other 8-K of 2018 to 2021 was
+read by its items and searched for EPS, organic sales, guidance and outlook words (the dividend, officer, director, CEO transition, forestry
+report, shareholder meeting and the underwriters' debt 8-Ks): none states a number for a year the models use that is not encoded below.
+**Not read:** the 10-Qs (the releases carry every figure the models use), the proxy statements and the presentations the releases point to
+on the website (not filed). Each source's date is EDGAR's acceptance time; the source ids are `PG96`-`PG120`. Decided on 2026-12-04, before
+any PG model of 2018-2021 was built or any outcome computed:
+
+- **The company, its listing and its prices** are unchanged: The Procter & Gamble Company, NYSE: PG on every date. Yahoo's series records
+  no factor after 2004-06-21 (the builder asserts its factors on every build): the Merck KGaA consumer health business was bought for cash
+  (closed in fiscal 2019) and the PGT Healthcare partnership with Teva dissolved (a gain), so no exchange or distribution; the builder still
+  refuses dates after any new factor.
+- **Release timing.** Every earnings 8-K of 2018-2021 was accepted before the open (07:03-07:09 ET). Three came on a Friday (Q1 FY19
+  2018-10-19, Q3 FY20 2020-04-17, Q4 FY21 2021-07-30) and meet their own Friday's close; the others count from the next trading day. The four
+  10-Ks and the recast 8-K were accepted after the close and count from the next trading day (2018-08-08, 2018-10-23, 2019-08-07, 2020-08-07,
+  2021-08-09). A Q4 release's fiscal year extends the history until its 10-K (`fy_actual`, as before), at the release's core EPS (FY18
+  $4.22, FY19 $4.52, FY20 $5.12, FY21 $5.66), each asserted equal to the figure the next 10-K prints.
+- **Five more history vintages,** each the ten fiscal years to its latest one, the earlier years carried from the latest earlier vintage as
+  it read them: the FY2018 10-K (its six-year summary, FY2013-FY2018 as first reported); the 8-K of 2018-10-22 (the FY2018 10-K revised for
+  ASU 2017-07, adopted retrospectively on 2018-07-01: the non-service components of pension cost leave operating income for other
+  non-operating income, so every summary year's operating income and gross profit move while EPS and net sales do not; a vintage of its own,
+  the MSFT recast rule and the WMB 2018-05-03 precedent, as operating income changes); the FY2019 10-K (six years); the FY2020 10-K (a
+  five-year summary); the FY2021 10-K, which omits Item 6 ("Intentionally Omitted"), so FY2019-FY2021 come from its statement of earnings
+  and FY2012-FY2018 are carried (the IBM, NEM and WMB carrying rule). Seams as published, listed in each vintage's normalization: FY2012
+  with the Beauty Brands in, and the carried years' operating income before ASU 2017-07. Diluted shares from each EPS note (one count per
+  year; the FY2018 note's continuing, discontinued and net columns for 2017 and 2016 asserted equal).
+- **EPS: core EPS where a filing on the vintage's basis prints it, as decided in 2008** (the ACN rule). No business is discontinued in
+  2018-2021, so the basis is the one of the 8-K of 2015-10-26 and the FY2016-FY2017 10-Ks (continuing operations, the Beauty Brands out),
+  and a year of a new summary keeps the core figure an earlier filing on that basis printed (FY13 $3.65, FY14 $3.85, FY15 $3.76; each 10-K
+  prints two or three years of core EPS: FY2018 10-K 2018 $4.22, 2017 $3.92, 2016 $3.67; FY2019 10-K $4.52, $4.22; FY2020 10-K $5.12,
+  $4.52; FY2021 10-K $5.66, $5.12). What core EPS removes in 2018-2021, each listed by the company as not part of its sustainable results:
+  incremental restructuring beyond the ongoing level (every year), the transitional impacts of the U.S. Tax Act (FY2018, a net $602
+  million charge), early debt extinguishment (FY2018, FY2021), the Gillette Shave Care impairment ($8,345 million before tax, FY2019 Q4),
+  the gain on the dissolution of the PGT Healthcare partnership (FY2019) and FY2019's anti-dilutive share impact (the preferred conversion
+  left out of the GAAP loss quarter). **FY2019's core $4.52 stands against a GAAP $1.43** (216% above it): the company's figure excluding
+  the one-offs it lists, so the AAPL FY2002 test, which reads a year with no such figure, does not apply (as UPS FY2007's $4.11 against
+  $0.36); every other year's core and GAAP differ by at most 32% of GAAP EPS (asserted per vintage).
+- **Current-FY EPS: the midpoint of the latest numeric EPS range for the year, the core figure where a filing gives both** (unchanged).
+  Every year of the batch is guided as core EPS growth on the base the release names, converted (the UPS `eps_growth` rule), the all-in
+  diluted growth range beside it (display): FY2018 5-8% (Q2 FY18), then 6-8% on FY17's $3.92; FY2019 3-8% on FY18's $4.22 in every release
+  (the Q4 FY18 release's "At the midpoint of the range, fiscal 2019 Core EPS guidance is $4.45" agrees); FY2020 4-9%, 5-10%, 8-11% on FY19's
+  $4.52 (the diluted ranges +222% to +245% on $1.43); FY2021 3-7%, 5-8%, 8-10% on FY20's $5.12; FY2022 3-6% on FY21's $5.66. No filing
+  withdraws a range: the Q3 FY20 release (2020-04-17) maintains FY2020's, and the CAGNY 8-K of 2020-02-20 says the ranges "remain the right
+  ones" (words, no field).
+- **Forward revenue growth: the next quarter's organic sales range, else the fiscal year's, else the latest quarter's** (unchanged). No
+  release of 2018-2021 guides a quarter in numbers (the Q4 FY18 release's stronger second half is words), so BASE takes the fiscal-year
+  organic range: FY2018 2-3% (the Q3 FY18 release adds "expects to be at the low end of this range": words, the range stands), FY2019 2-3%,
+  2-4%, then "a solid four percent" (a point, Q3 FY19), FY2020 3-4%, 3-5%, 4-5%, FY2021 2-4%, 4-5%, 5-6%, FY2022 2-4%. The all-in sales
+  ranges set the segment bridge only ("in-line" is 0, "down two percent to in-line" -2% to 0%).
+- **No margin step:** no filing guides an operating margin change in numbers. **The quarter's margins stay GAAP**, as the statements print
+  them: Q4 FY19's -4,605bp (the Shave Care impairment inside operating income, a -30.4% margin) sits far below the signal's BEAR of -760bp,
+  and Q4 FY20's +5,004bp is its base effect (XBULL). From Q1 FY19 each release prints the year-ago quarter revised for ASU 2017-07, and the
+  change is measured against it; the informational 8-K of 2018-10-10 (operating income only, EPS and net sales unchanged) adds nothing.
+- **Dividends:** $0.7172 (8-K of 2018-04-10, after the close: 2018-04-11), $0.7459 (2019-04-10), $0.7907 (2020-04-15), $0.8698
+  (2021-04-14), each from the 8-K that first states it.
+- **Signals and rule T** are unchanged (the engine and its FY1998-FY2007 thresholds). The releases' layouts move, each read by its own
+  labels and asserted against the statements and the summary drivers table: diluted EPS on a single "Diluted" row from Q1 FY19 (no period
+  shown has a discontinued operation; asserted), "OPERATING INCOME/(LOSS)" in the Q4 FY19 and Q4 FY20 statements, the volume table's second
+  column "Organic Volume" from Q1 FY20 (formerly "Volume Excluding Acquisitions & Divestitures"), and the organic reconciliation's total
+  "Total Company" from Q4 FY21.
+- **Durability and themes.** DURABLE, risk 2: no 10-K of FY2018-FY2021 (nor the recast 8-K) uses the word cyclical (asserted). The "why"
+  quotes each 10-K's "We are a consumer products company that relies on continued global demand for our brands and products." and "The
+  consumer products industry is highly competitive." (the recast 8-K has no Item 1A, so its vintage keeps the FY2018 10-K's words). Two
+  registry themes become live: EV (2020-01-01, scoped to ICE powertrains, auto parts and fuel retail) and CRYPTO (2020-10-21, payments
+  networks, banks, exchanges and remittance); no 10-K of the range names electric vehicles, crypto, blockchain, bitcoin or digital
+  currency (asserted), so both are out of scope (`theme_reads`, text only), with CLOUD and STREAMING (no "cloud" or "streaming", asserted)
+  and OFFSHORE as before. ECOMMERCE stays out of scope with each 10-K's risk factor quoted ("... particularly e-commerce and mobile commerce
+  applications", from FY2021 "mobile or social commerce applications": a channel P&G sells through, the 2014-2017 reading).
+  ENERGY_TRANSITION stays out of scope: P&G holds no reserves or refining; the 10-Ks name climate change as a cause of supply disruption
+  and climate among the subjects of the laws P&G must comply with (from FY2020 "increasing focus on the climate, water, and waste impacts of
+  consumer packaged goods companies' operations and products"; FY2021 also "policies related to environmental and climate change
+  matters"), and oil only as an input ("certain oil-derived materials like resins and paper-based materials like pulp"), each quoted. The
+  watch list stays empty.
+- **Adds nothing:** the pending Merck KGaA acquisition (text until it closed; then in the figures as published, with the PGT dissolution),
+  the investor update of 2018-11-08 (organization changes, no number), the Deutsche Bank slide of 2019-06-13 (fiscal 2019's current guidance
+  as the Q3 FY19 release gave it), the CAGNY 8-K of 2020-02-20 (words), the share repurchase and dividend outlooks (through the diluted
+  shares only), the CEO transitions of 2021 and the debt offerings.
+- **Anachronism list:** no name added; the models quote no product name (Gillette and Merck KGaA, in the FY2019 notes, are older names).
+
+Controls and checks (before any outcome):
+- **Regression:** `gen_pg.py`, `gen_pg_1013.py` and `gen_pg_1417.py` regenerate the 2008-2017 sheet byte for byte from the downloads,
+  `gen_pg_1821.py` asserts every earlier fact unchanged, and the 523 models of 2008-2017 rebuild byte for byte (`git status` clean).
+- **`retro_tool run` passes on all 209 dates.** Its year check warns on 78, all false: the fiscal year named in the company's own quoted
+  guidance ("fiscal 2019" from 2018-08-01 to 2018-12-28, "fiscal 2020" from 2019-10-23 to 2019-12-27, "fiscal 2021" from 2020-07-31 to
+  2020-12-31, "fiscal 2022" from 2021-07-30 to 2021-12-31), each fiscal year already begun by its date. (The index rebuild ran once at the
+  end, the outputs unchanged.)
+- **Generator:** every figure from its own row, each quarter's reconciliation and drivers-table net sales growth asserted against its
+  statements and the summary drivers table's organic volume and sales against them, each Q4 core EPS against the next 10-K's, each 10-K core
+  row's GAAP figure against its summary, the statements against the summary, each range's figures in its own sentence and the sign of each
+  range against its words; 393 strings checked word for word (393/393).
+- **Controls** (`controls_pg.py`, unchanged): 73 controls, none changes an earlier date; all 73 change the first weekly date on or after
+  their publication.
+- **Firewall** (`firewall.py` at 2018-01-23, 2018-04-11, 2018-04-19, 2018-07-31, 2018-08-08, 2018-10-19, 2018-10-23, 2019-01-23,
+  2019-04-10, 2019-04-23, 2019-07-30, 2019-08-07, 2019-10-22, 2020-01-01, 2020-01-23, 2020-04-15, 2020-04-17, 2020-07-30, 2020-08-07,
+  2020-10-20, 2020-10-21, 2021-01-20, 2021-04-14, 2021-04-20, 2021-07-30, 2021-08-09, 2021-10-19 and 2022-01-01): 0 files changed and 0
+  models with planted text at every cutoff (the PG plants now add the later vintage's EV and CRYPTO readings).
+- **Scans:** `leak_scan.py` 12 hits in 95,291 (model, later token) pairs, all read and false: FY2021's guide midpoint on 2020-07-31 to
+  2020-10-16, $5.376 (3-7% on $5.12), equals the low end of the Q1 FY21 release's 5-8% range (positive control 209 of 209).
+  `forward_refs.py`: 5 hits in 98 facts, each a fiscal year in the company's own quoted guidance (the diluted ranges' "fiscal 2020",
+  "fiscal 2021" and "fiscal 2022"), not later facts. `selftext.py`: 0 misses in 986 tokens against 436 dated filings.
+
+Seen in the build (method behaviour, not tuned). **RICH on all 209 dates; AVOID 170, WATCHLIST 18, ACCUMULATE 14, BUY 7;** robustness 8 of
+8 on 189 dates. The ten-year window's median runs 20.8x to 21.9x. Through 2018 the current-FY P/E is 17.3-22.0x on the converted FY2018
+and FY2019 core guides ($4.12-4.55), at the 6th to 76th percentile, yet the price ($72-97) sits 1-25% above the EPP floor (the median of
+the calendar-year P/E lows), which keeps every date RICH; from February 2019 the price rose from $97 to $164 while the guided core EPS rose
+from $4.45 to $5.92, so the P/E reached 20.7-27.7x (the 37th to 100th percentile) and the gap to the floor 15-49%. BEAR is FY2012's -14.2%/yr (FY2012 at diluted EPS with its
+impairments in the Beauty-free vintages, the 2014-2017 seam) to 2021-08-06, then FY2016's -2.4%/yr once FY2012 is the window's first year;
+BASE runs +4.4%/yr to +7.0%/yr (the organic ranges, no margin step, a net buyback). The signals: organic sales +1% to +9% (+4% to +9% from
+Q1 FY19), organic volume 0% to +7%, net sales +0.2% to +8.5%, the gross margin -364bp to +267bp (negative from Q2 FY18 to Q2 FY19, the
+commodity costs, and again in Q4 FY21-Q1 FY22), and the operating margin at BEAR in Q4 FY19 and XBULL in Q4 FY20.
+
+How far each call moves the classes (`sens_pg_1821.py`, no outcome consulted): FY2019 at GAAP $1.43 (core unused for that year) 0 classes, 1
+tier; core EPS unused throughout 7 classes (RICH to FAIR or CHEAP, 2018-04-20 to 2018-06-01), 16 tiers; every EPS range on its diluted
+figure 0 classes, 28 tiers; no EPS guide at all 0 classes, 15 tiers; no organic guide (BASE on the latest quarter) 0 classes, 5 tiers; the
+recast 8-K not a vintage 0 classes, 0 tiers; the Q4 FY19 and Q4 FY20 operating margins at the releases' core figures 0 classes, 0 tiers;
+FY2010-FY2012 at the FY2014 10-K's core figures (the 2014-2017 seam call, which sets BEAR here) 0 classes, 30 tiers; a five-year P/E window
+8 classes (RICH to CHEAP or FAIR, 2018-03-23 to 2018-06-01), 28 tiers; every data signal at its BEAR value 0 classes; at its XBULL value 41
+classes (RICH to CHEAP or FAIR, 2018-02-02 to 2020-03-20), 0 tiers.
+
+Judgement calls that could carry hindsight:
+- **FY2019 at the company's core $4.52** beside a GAAP $1.43 (the Shave Care impairment): the ACN rule as written, the AAPL test reading
+  only years with no company figure (no class either way, 1 tier);
+- the core EPS growth ranges converted on the base each names and used over the diluted ranges beside them (the 2008 rule; 28 tiers);
+- the 8-K of 2018-10-22 as a vintage of its own (no class or tier);
+- the earlier filings' core figures kept for FY2013-FY2015 in the new summaries (the same basis; no new filing prints them), and FY2012 at
+  GAAP with its impairments (the 2014-2017 seam; it sets BEAR at -14.2%/yr on 186 dates, 30 tiers);
+- the GAAP quarter margins with the impairment quarter in (no class);
+- EV, CRYPTO, ECOMMERCE and ENERGY_TRANSITION read as out of scope on the 10-Ks' words (the theme calls);
+- the signals and rule-T thresholds chosen in the 2008-2009 batch, and DURABLE.
+
 ## MNST (Hansen Natural Corporation): the sixty-first ticker, in staging, 2008-2009
 
 The MNST series is built apart from the other sixty and shares nothing with them but the machinery: its own fact sheet

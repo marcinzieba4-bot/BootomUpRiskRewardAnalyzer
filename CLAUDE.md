@@ -2117,7 +2117,7 @@ touching either directory.
   "Decarbia", "Diamond Infrastructure Solutions" and "Transform to Outperform" join the anachronism list; CHEAP 150, FAIR 52, RICH 54 of
   256 dates; the signals at BEAR move 105 classes; built in a new session without opening the 2019-2021 outcomes or findings
   (retro/README.md, "DOW 2022-2026").
-  PG (The Procter & Gamble Company, NYSE: PG, CIK 80424), the sixty-second ticker, sits in `staging/retrospective/PG` (2008-01-04 to 2017-12-29 so far),
+  PG (The Procter & Gamble Company, NYSE: PG, CIK 80424), the sixty-second ticker, sits in `staging/retrospective/PG` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the IBM machinery (`build_pg.py`,
   `pg_engine.py.tmpl`, `retro/generators/pg/`) with P&G's fiscal year (it ends on June 30: a day from July 1 belongs to the next fiscal
   year, the MSFT mapping); prices as traded (Yahoo's last factor is the 2004-06-21 two-for-one split, inside the window: every EPS figure
@@ -2171,7 +2171,21 @@ touching either directory.
   ENERGY_TRANSITION (oil-derived materials an input) read as out of scope on each 10-K's words (`theme_reads`, new, printed once live); no
   anachronism added; RICH 158, CHEAP 51 (fiscal 2017, every one resting on the diluted range with the Coty gain: honouring the core words
   moves all 51, the batch's largest call); verbatim 396/396, controls 79 (0 earlier changes), firewall 0 changes at 35 cutoffs; built in a
-  new session without opening the 2008-2013 outcomes or findings (retro/README.md, "PG 2014-2017").
+  new session without opening the 2008-2013 outcomes or findings (retro/README.md, "PG 2014-2017"). From 2018 (a full-data batch,
+  `gen_pg_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none
+  refused, no Yahoo factor (the Merck KGaA consumer health purchase was for cash); five more vintages (the FY2018 10-K, the 8-K of
+  2018-10-22 recasting it for ASU 2017-07, a vintage of its own as operating income moves, the FY2019 and FY2020 10-Ks, and the FY2021 10-K,
+  which omits Item 6, so three statement years and the rest carried); core EPS from each 10-K's reconciliation on the unchanged basis (FY18
+  $4.22, FY19 $4.52, FY20 $5.12, FY21 $5.66), FY2013-FY2015 keeping the earlier filings' core figures; FY2019's core $4.52 stands beside a
+  GAAP $1.43 (the $8,345 million Gillette Shave Care impairment), the company's figure, so the AAPL FY2002 test does not apply (no class
+  either way); every year guided as core EPS growth on the base each release names, converted (FY2018 5-8% then 6-8% on $3.92, FY2019 3-8%
+  on $4.22, FY2020 4-9% to 8-11% on $4.52, FY2021 3-7% to 8-10% on $5.12, FY2022 3-6% on $5.66), the diluted ranges beside them; no
+  range withdrawn in 2020; BASE the fiscal-year organic ranges ("a solid four percent" a point); no margin step; the quarter margins GAAP
+  (Q4 FY19 -4,605bp, Q4 FY20 +5,004bp); dividends $0.7172 to $0.8698 from the April 8-Ks; three Friday releases meet their own Friday;
+  DURABLE; EV and CRYPTO join the themes read on each 10-K's words, all out of scope (no 10-K names electric vehicles or crypto; the
+  climate words quoted as supply and regulation risks, `theme_reads`, text only); no anachronism added; RICH on all 209 dates (AVOID 170),
+  the price 1-49% above the EPP floor; the signals at XBULL move 41 classes, a five-year window 8, core EPS unused 7, FY2019 at GAAP 0;
+  built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "PG 2018-2021").
   MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the NFLX machinery (`build_mnst.py`,
   `mnst_engine.py.tmpl`, `retro/generators/mnst/`) with a calendar fiscal year; MNST is the series key and Yahoo's symbol, the models print
