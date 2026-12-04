@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  PM  ·  Philip Morris International Inc.  ·  $128.59  ·  RETROSPECTIVE as of 2024-11-15
+  Signal: ✕ AVOID   Ratio B: 2.92x   Adj gap: -1.61  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2024-11-15; latest print Q3 2024 (2024-10-22)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Europe                    $  14.890  $14.890  $15.452    +0.000    +0.562
+    +5.7% revenues in 2023
+  SSEA, CIS & MEA           $  11.639  $11.639  $12.079    +0.000    +0.440
+    +1.6% revenues in 2023
+  EA, AU & PMI DF           $   6.790  $ 6.790  $ 7.047    +0.000    +0.257
+    +4.5% revenues in 2023
+  Americas                  $   2.129  $ 2.129  $ 2.209    +0.000    +0.080
+    +2.1% revenues in 2023
+  Swedish Match             $   2.733  $ 2.733  $ 2.836    +0.000    +0.103
+    +689.9% revenues in 2023
+  Wellness and Healthcare   $   0.335  $ 0.335  $ 0.348    +0.000    +0.013
+    +12.9% revenues in 2023
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  38.516  $38.516  $39.971    +0.000    +1.455
+  FY2024E = FY23 $35.174B × (1 + 9.5%: the FY24 net revenue growth guide's midpoint (+9.50%) on FY23 (display)); split pro rata to 2023 net revenues by segment (the Q4 2023 release's currency schedule)
+  Q3 2024 (2024-10-22): net revenues excl. excise $9.911B +8.4% (+11.6% excl. currency); cigarette volume +1.3%;
+  gross margin 66.04% (+66.2bp); operating margin 36.87% (+0.1bp); EPS $1.97 vs $1.32
+  Activity: cigarette shipment volume 163,238 vs 161,137 million units; net revenues $9,911M (the statement of earnings opens with net revenues, net of excise taxes, and shows no excise row (excise taxes 0 in the raw figures)); currency -$289M on net revenues excluding excise taxes; EPS GAAP, diluted; cigarettes and heated tobacco units together 198,585 vs 193,608 million units (display: the volume signal is the cigarettes' row)
+  FY24 outlook (Q3 2024): reported diluted EPS $6.20-6.26; net revenue growth 9.5% (Q3 2024 release: 'Net revenue growth of around 9.5% on an organic basis'); no margin guide in numbers
+
+  FY2024E EPS check:  $38.516B × 29.7% pre-tax × (1−22.4%) ÷ 1.556B  =  $5.71  (FY2024E: reported diluted EPS guide $6.20-6.26 (Q3 2024 release), midpoint $6.23)
+  FY2026E BEAR check: $38.516B × 29.7% ÷ 1.553B  =  $5.72  (scenario $4.65)
+  FY2026E BULL check: $39.971B × 30.1% ÷ 1.553B  =  $6.01  (scenario $7.48)
+  Every 1pp of pre-tax margin ≈ $0.19 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Cigarette shipment volume           +1.0%    ≥2.0%    ≥3.0%    ≥6.0%     +1.3%  ⚠ BEAR  █░░░
+  Gross margin change               -250.0bp  ≥-100.0bp  ≥50.0bp  ≥180.0bp   +66.2bp  ▲ BULL  ███░
+  Revenue growth                      -2.0%    ≥4.0%   ≥10.0%   ≥14.0%     +8.4%  ◦ BASE  ██░░
+  Opex growth less revenue          +23.0pp  ≤11.0pp  ≤-1.0pp  ≤-3.0pp    +2.5pp  ◦ BASE  ██░░
+  Operating margin change           -410.0bp  ≥-200.0bp  ≥10.0bp  ≥180.0bp    +0.1bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.61 / 4.00  (back-solved from $129 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.00  →  Gap -1.61  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 net revenues excl. excise +10.7%; Q3 cigarette volume +1.3%, revenues +11.6% excluding currency  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 20.6x FY24E vs a 18.0x 10-yr median (81st percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: FY24 net revenue growth guide (Q3 2024 release, PM146: 'Net revenue growth of around 9.5% on an organic basis') +9.5% vs a 1.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY23 free cash flow $7.88B, dividend $5.40 a year; net share change in BASE  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Cigarette shipment volume            +1.3%     +1.0%   -0.3%  Excise-driven price rises and smoking…
+  Gross margin change                +66.2bp  -250.0bp  -316.2bp  Pricing stops covering leaf, material…
+  Revenue growth                       +8.4%     -2.0%  -10.4%  Net revenues excluding excise taxes s…
+  Opex growth less revenue            +2.5pp   +23.0pp  +20.5pp  Marketing, administration and researc…
+  Operating margin change             +0.1bp  -410.0bp  -410.1bp  Operating leverage works in reverse
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers an in…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$89  (model)  /  $69 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: cigarette shipment volume growth went from +0.4% (Q2 2024) to +1.3% (Q3 2024);
+  the bear case needs pricing (revenues +11.6% excluding currency now) and the
+  gross margin (+66.2bp now) to give way as well. Regulation and excise taxes are the company's own named risks; the bear needs
+  volume and pricing to give way together, not one quarter's currency.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.23  (FY2024E: reported diluted EPS guide $6.20-6.26 (Q3 2024 release), midpoint $6.23)
+  Min viable P/E at panic:          14x  [median of calendar-year P/E lows: 2014 17.1x, 2015 17.0x, 2016 19.2x, 2017 23.3x, 2018 13.0x, 2019 14.4x, 2020 11.6x, 2021 13.6x, 2022 14.3x, 2023 17.4x, 2024 14.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $87/share
+  Current $129 vs Updated EPP $87:  +47%  ⚠ far above floor — large drawdown room
+  Bear $69 vs Updated EPP $87:  -21%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Cigarette shipment volume                    2.0       +0.7   BASE floor (vs +1 now)
+  Gross margin change                       -100.0     -166.2   BASE floor (vs +66 now)
+  Revenue growth                               4.0       -4.4   BASE floor (vs +8 now)
+  Opex growth less revenue                    11.0       +8.5   BASE floor (vs +2 now)
+  Operating margin change                   -200.0     -200.1   BASE floor (vs +0 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.23 × (1+7.6%)² = $7.21
+  At 18x P/E (conservative):  $130/share
+  + Cumul. dividends (2yr):  +$11.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $130  (▲1 from $129)
+  Conservative total return:  +10% over 2yr  = +5%/yr
+
+  7.6% EPS growth is what is left once the premium multiple (20.6x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2026E EPS of $6.53,
+  i.e. 2.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $87.82  –  $134.15  (at 88th pct of range)
+  Annual dividend:      $5.40/share  (yield 4.2%)
+  Realized vol:         20% annualized (52-week, 251 daily returns)
+  Beta vs broad market: 0.10
+  1-sigma range (1yr):  $103  –  $154  ($129 ± 20%)
+  2-sigma range (1yr):  $78  –  $179
+  ────────────────────────────────────────────────────────────
+  Bear $69 requires:  ~2.4σ price move  (unusual — requires fundamental break)
+  An international tobacco company with a 0.1 beta: the stock is +45% off its April
+  low while cigarette shipment volume growth went from +0.4% (Q2 2024) to +1.3% (Q3 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.65  14.9x  $     69    17.6%      1.8%   +15.9pp  EPS -13.6%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        7.48  18.0x  $    135    61.5%      6.1%   +55.3pp  EPS +9.6%/yr (FY guide + margin + buyback); P/E at its 10-yr median
+  BULL        7.48  19.9x  $    149    17.6%     21.3%    -3.7pp  EPS +9.6%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       7.88  23.1x  $    182     3.3%     70.8%   -67.5pp  EPS +12.5%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $127  /  Market EV: $170  /  Current: $129
+  Conservative EV (2yr, ④): $130 + $11.12 divs = $141 total value
+  Downside (→ Bear $69): 46.3%   Upside (→ Bull $149): 15.9%   Ratio B 2.92x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $129 the market needs $170 in two years —
+  above the BULL case. That is a market composite of 3.61 against a model
+  read of 2.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.92x     +47%    -1.61  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.21x     +47%    -0.67  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     9.61x     +47%    -1.77  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.36x     +47%    -1.44  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.00x     +47%    -1.77  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.92x     +47%    -1.31  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.92x     +21%    -1.51  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.92x     +47%    -1.16  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2024 results (the release date was not yet public) — the next read on shipment volume (+1.3% now) and pricing (+11.6% revenues excl. currency now)
+  (2) Currency — revenues +8.4% as reported against +11.6% excluding currency in Q3 2024: the dollar moves EPS
+  (3) The FY24 outlook — reported diluted EPS $6.20-6.26 (currency moves it most)
+  (4) Free cash flow — FY23 $7.88B: operating cash flow less capital expenditures
+  (5) Capital return at 21x — a dividend of $5.40 a year ($1.35 a quarter) and no share repurchases in the 2024 forecast (PM143, 2024-02-08): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $87  |  ADD below ~$115  |  TRIM above $149
+════════════════════════════════════════════════════════════════════════
+
