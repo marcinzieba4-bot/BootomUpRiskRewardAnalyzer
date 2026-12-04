@@ -2212,7 +2212,7 @@ touching either directory.
   (`theme_reads`, text only); no anachronism added; RICH on all 256 dates (AVOID 108, WATCHLIST 51, ACCUMULATE 27, BUY 70), the price 2-47%
   above the EPP floor; the signals at XBULL move 148 classes, a five-year window 17, no batch call more than 1; built in a new session
   without opening the 2008-2021 outcomes or findings (retro/README.md, "PG 2022-2026").
-  MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2021-12-31 so far),
+  MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2026-11-27),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the NFLX machinery (`build_mnst.py`,
   `mnst_engine.py.tmpl`, `retro/generators/mnst/`) with a calendar fiscal year; MNST is the series key and Yahoo's symbol, the models print
   Hansen Natural Corporation and HANS (`LISTED_SYMBOL`, the BKR encoding; Nasdaq Global Select Market from 2007-07-05); prices as traded
@@ -2283,7 +2283,26 @@ touching either directory.
   CHEAP 41 of 209 dates (RICH on all 29 from the Q2 2020 print to 2021-02-19, CHEAP on the 13 from the Q2 2021 print); the signals at
   XBULL or BEAR move 127-130 classes, a five-year window 119, FY2020 at GAAP 24, FY2008 at a derived $1.86 20, ASC 606 unadopted 6;
   verbatim 456/456, controls 47 (3 inert, 0 earlier), forward references 0, self-text 0 misses, firewall 0 changes at 38 cutoffs;
-  built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "MNST 2018-2021").
+  built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "MNST 2018-2021"). From 2022 (a full-data batch, `gen_mnst_2226.py` appending to the
+  2008-2021 sheet, every earlier fact asserted unchanged; MNST's last range): 256 dates, 2022-01-07 to 2026-11-27 (the last-date rule),
+  none refused; the 2023-03-28 and 2026-08-11 two-for-one splits are the fifth and sixth `splits` records, effective on Yahoo's dates (the
+  days the 8-Ks of 2023-02-28 and 2026-07-08 name; per-share facts published before each divided by 2, prices as traded); the FY2021-FY2025
+  10-Ks reserve Item 6, so three statement years per vintage, the rest carried; GAAP EPS (FY21 $2.57 and FY22 $2.23 before the 2023 split, FY25 $1.94 after it), except FY2023 and FY2024 at the company's $1.56 and $1.62 excluding only their listed one-offs (the Q4 2024 release, the first to
+  print full years without them: the Alcohol Brands impairments and inventory reserves, the Hansen Litigation, the Bang transaction items;
+  GAAP $1.54, $1.49; the ACN rule), FY2023 restated from that release's date (`fy_actual.restates`, new in `build_mnst.py`; 3 classes, 27
+  tiers at GAAP), while FY2025 stays GAAP as the 2025 non-GAAP basis also removes the Alcohol Brands segment's results and retirement-clause
+  stock-based compensation, which recur (a seam; the adjusted $2.06 moves 7 classes); the Q3 and Q4 2024 prints' operating income and
+  expenses exclude their identified items (the releases' adjusted statements), the 2025-2026 prints as reported; no guide in any filing
+  (the slides' GlobalData forecasts and the Q1 2025 year-to-date gross billings estimate no field), so the last full year's EPS stands and
+  BASE is the latest quarter's net sales growth plus the net buyback; the Q4 2023 release read from its same-evening 8-K/A (a corrected
+  gross profit); gross sales from the 10-Q or 10-K's gross billings table from its own date (`gross_later`, n/r before); CANarchy
+  (2022-02-17) and the Bang assets (2023-07-31) as published, the $3.0 billion tender offer (2024) and repurchases text, no dividend;
+  DURABLE; GENAI out of scope (the FY2025 10-K's AI shopping agents a channel, its AI tools Monster's own), GLP1 in scope (its scope
+  names beverages) but off the watch list as no Monster filing names GLP-1 or weight-loss drugs (the PEP GLP1 rule; text only), the other
+  themes as before (`theme_notes`); "The Beast Unleashed", "Reign Storm" and "Monster Tour Water" join the anachronism list; RICH 166, CHEAP
+  64, FAIR 26 of 256 dates (CHEAP on 36 of 2022, RICH on all of 2023); the signals at BEAR or XBULL move 82-85 classes, a five-year window
+  30; verbatim 557/557, controls 56 (3 inert, 0 earlier), firewall 0 changes at 46 cutoffs; built in a new session without opening the 2008-2021 outcomes or findings
+  (retro/README.md, "MNST 2022-2026").
   SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
   machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to
