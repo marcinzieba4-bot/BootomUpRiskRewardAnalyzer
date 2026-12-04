@@ -65,6 +65,15 @@ dollars ('rev_guide_usd_b', fiscal 2021) is read as growth on the last full year
 is the existing 'withdrawn' rule; EV and CRYPTO, live from 2020, and CLOUD (from the FY2018 10-K, whose IT-system words name the cloud)
 are read on the vintage 10-K's own words ('theme_reads'), all out of scope.
 
+From 2022 (retro/README.md, "SBUX 2022-2026"; decided before any 2022-2026 model was built or scored): fiscal 2022 GAAP still; from
+fiscal 2023, when the East China amortization has ended and every line of the releases' reconciliations is an item the company lists as
+non-recurring, the company's non-GAAP figures are its figures excluding listed one-offs, so the ACN rule decided in 2008 applies again
+(the history, the prints from Q1 FY23 and the EPS guides; the fiscal 2027 non-GAAP operating margin range is the guided step, a level, as
+fiscal 2010's); comparable store sales stated to a tenth from Q2 FY26 (a number, not only a whole percent); GENAI (live 2022-11-30) and
+GLP1 (live 2023-08-08) are read on the vintage 10-K's own words ('theme_reads'), and GLP1 joins the watch list, company-acknowledged with
+no market read, from the first 10-K whose risk factors name weight-loss drugs ('glp1_acknowledged', the FY2024 10-K; the PEP GLP1 rule:
+text only, as the SBUX engine has no theme factor).
+
 Output goes to staging/retrospective/SBUX until the series is added to the archive (--out archive/retrospective/SBUX).
 
 Usage
@@ -173,7 +182,9 @@ def check_print(p):
                 eps_pct=r1((r["eps"] - r["eps_prior"]) / abs(r["eps_prior"]) * 100))
     for k, v in want.items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
-    assert p["comps_pct"] is None or isinstance(p["comps_pct"], int), (p["quarter"], "comps")
+    # (SBUX 2022-2026) stated to a tenth from Q2 FY26
+    assert p["comps_pct"] is None or isinstance(p["comps_pct"], int) or (isinstance(p["comps_pct"], float) and p["published"] >= "2022-01-01"), \
+        (p["quarter"], "comps")
 
 
 def check_guide(g):
@@ -482,7 +493,8 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
     read = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",     # (SBUX 2014-2017) the last three read in 2014-2017
-            "EV", "CRYPTO"]                                                         # (SBUX 2018-2021) read in 2018-2021
+            "EV", "CRYPTO",                                                         # (SBUX 2018-2021) read in 2018-2021
+            "GENAI", "GLP1"]                                                        # (SBUX 2022-2026) read in 2022-2026
     if [k for _, k, _ in live] != read[:len(live)]:
         sys.exit(f"{as_of}: {[k for _, k, _ in live]} live: the SBUX builder has an encoding for {read} alone; decide the others first")
     if len(live) == 1:
@@ -506,6 +518,17 @@ def build(as_of, facts, raw, spx, engine, out):
                + cloud_txt
                + "; ".join(f"{k} read on the {h['published_note']}: {h['theme_reads'][k]}" for _, k, _ in live[2:])
                + "; so the watch list is empty and these words stay here (the PEP obesity rule)")
+    # (SBUX 2022-2026) GLP1 (live from 2023-08-08; GLP-1 obesity drugs reduce demand for snacks and beverages): from the first 10-K whose
+    # risk factors name weight-loss drugs, company-acknowledged with no market read (the PEP GLP1 rule), so the watch list; text only
+    if "GLP1" in [k for _, k, _ in live] and h.get("glp1_acknowledged"):
+        e = h["glp1_acknowledged"]
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        watch = [{"theme": "GLP1", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Starbucks' own {e['doc']} names among the shifts in diet that can reduce demand for its offerings "
+                             f"'{e['risk_quote']}' The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as "
+                             "DISRUPTION_EXPOSED (GLP1) only if dated evidence shows the market pricing lower demand from weight-loss drugs "
+                             "into Starbucks' own multiple.")}]
+        stage = "glp1"
     cat4 = (f"(4) Net new stores — {latest['stores']:,} open, {latest['stores_pct']:+.1f}% YoY in {latest['quarter']} "
             f"(FY{h['fy_label'][2:]}: {h['prev_fy_stores_growth']:+.1f}%)")
 

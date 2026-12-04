@@ -97,6 +97,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2010-2013: margin targets, dividends, later notes planted too)
     python3 retro/tools/firewall.py 2018-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2014-2017: the split-adjusted guide, outlook-elsewhere words and theme readings planted too)
     python3 retro/tools/firewall.py 2022-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2018-2021: the dollar revenue guides, the CLOUD, EV and CRYPTO readings planted too)
+    python3 retro/tools/firewall.py 2026-11-28 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2022-2026: the GENAI and GLP1 readings and a later GLP1 watch planted too)
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
     python3 retro/tools/firewall.py 2021-03-01 BMW          # BMW 2018-2021: also a planted outlook base, bound and revision, EV event, EV words and CRYPTO reading
     python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
@@ -2687,7 +2688,8 @@ try:
                  listing_quote="PLANTED", published_note="PLANTED", eps_notes={"2099": "PLANTED"},
                  eps_published={**v["eps_published"], "2099": later})
         if "theme_reads" in v:     # (SBUX 2014-2017) the live themes' readings and the reclassification note of the later vintage
-            v["theme_reads"] = {k: "PLANTED" for k in v["theme_reads"]}   # (SBUX 2018-2021: CLOUD, EV and CRYPTO too)
+            v["theme_reads"] = {k: "PLANTED" for k in v["theme_reads"]}   # (SBUX 2018-2021: CLOUD, EV and CRYPTO too; 2022-2026: GENAI, GLP1)
+        v["glp1_acknowledged"] = {"doc": "PLANTED", "risk_quote": "PLANTED", "heading": "PLANTED"}   # (SBUX 2022-2026) the GLP1 watch
         v["reclass_note"] = "PLANTED"
         v["eps_normalized"] = {y: 0.01 for y in v["eps_normalized"]}
         v["revenue_usd_b"] = {**{y: 0.01 for y in v["revenue_usd_b"]}, "2099": 0.01}
