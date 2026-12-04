@@ -50633,7 +50633,7 @@ median rising from 29x to 33x. Validation: `retro_tool run` passes on all 209 da
 later print's or vintage's gross margin); `forward_refs.py` 0; `selftext.py` 0 misses (with `--allow MN`; a first draft's rounded
 billions restated as millions and a derived 2021 gross sales sum were flagged and rewritten to the filings' own figures, and a first
 draft's print-date note that named the later 10-K's date and source was caught on reading the 2021-02-26 model; all before any outcome);
-the firewall result follows in its own commit.
+firewall 0 changes and 0 planted texts at 38 cutoffs (2018-01-16 to 2022-01-01: each print, its later gross sales, vintage, repurchase and no-guide fact, and EV's and CRYPTO's live dates; 731 models before the last).
 
 **How far each call moves the classes** (`sens_mnst_1821.py`, in memory, classified offline; no outcome read):
 

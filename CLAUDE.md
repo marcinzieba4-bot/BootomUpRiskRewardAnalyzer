@@ -2269,8 +2269,8 @@ touching either directory.
   Monster's own IT providers (`theme_notes`, text only); "Caffé Monster" and "Monster MAXX" join the anachronism list; RICH 75, FAIR 93,
   CHEAP 41 of 209 dates (RICH on all 29 from the Q2 2020 print to 2021-02-19, CHEAP on the 13 from the Q2 2021 print); the signals at
   XBULL or BEAR move 127-130 classes, a five-year window 119, FY2020 at GAAP 24, FY2008 at a derived $1.86 20, ASC 606 unadopted 6;
-  verbatim 456/456, controls 47 (3 inert, 0 earlier), forward references 0, self-text 0 misses; built in a new session without opening
-  the 2008-2017 outcomes or findings (retro/README.md, "MNST 2018-2021").
+  verbatim 456/456, controls 47 (3 inert, 0 earlier), forward references 0, self-text 0 misses, firewall 0 changes at 38 cutoffs;
+  built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "MNST 2018-2021").
   SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
   machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to
