@@ -100,6 +100,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2018-2021: the dollar revenue guides, the CLOUD, EV and CRYPTO readings planted too)
     python3 retro/tools/firewall.py 2026-11-28 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2022-2026: the GENAI and GLP1 readings and a later GLP1 watch planted too)
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
+    python3 retro/tools/firewall.py 2009-02-26 AWK          # the AWK gate, and from 2009-02-27 its models (American Water Works Company, Inc.; retro/README.md, "AWK")
     python3 retro/tools/firewall.py 2021-03-01 BMW          # BMW 2018-2021: also a planted outlook base, bound and revision, EV event, EV words and CRYPTO reading
     python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
 
@@ -394,7 +395,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "PG": "staging/retrospective/PG",
           "MNST": "staging/retrospective/MNST",
           "SBUX": "staging/retrospective/SBUX",
-          "BMW": "staging/retrospective/BMW"}[TICKER]
+          "BMW": "staging/retrospective/BMW",
+          "AWK": "staging/retrospective/AWK"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
 # absurd values for every field the builder reads from a print
@@ -1077,6 +1079,99 @@ if TICKER == "DOW":    # (retro/README.md, "DOW") the gate's test (the MRNA enco
                             "quarter": "Q4 2099", "level_b": 99.9, "year_ago_quarter": ya["quarter"], "year_ago_m": ya["raw"]["rev_m"],
                             "year_ago_source": ya["source"], "quote": "PLANTED", "why": "PLANTED"})   # a numeric revenue level (DOW 2022-2026)
         f["company_names"].append({"published": later, "source": last["source"], "company": "PLANTED", "quote": "PLANTED"})
+        with open(FACTS, "w", encoding="utf-8") as fh:
+            json.dump(f, fh, indent=1)
+        ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()
+        for c in CACHE:
+            with open(c) as fh:
+                d = json.load(fh)
+            r = d["chart"]["result"][0]
+            for blk in r["indicators"].get("quote", []) + r["indicators"].get("adjclose", []):
+                for arr in blk.values():
+                    if isinstance(arr, list):
+                        for i, t in enumerate(r["timestamp"]):
+                            if t >= ts_cut and arr[i] is not None:
+                                arr[i] *= 10
+            with open(c, "w") as fh:
+                json.dump(d, fh)
+        subprocess.run([sys.executable, BUILDER, *built], check=True, capture_output=True)
+        mchanged = [l for l in git("status", "--porcelain", OUTDIR).splitlines() if l.strip()]
+        mplanted = [d for d in built if "PLANTED" in open(os.path.join(ARCHIVE, d, "model.py"), encoding="utf-8").read()]
+        print(f"{len(built)} models before {cutoff}: {len(mchanged)} files changed, {len(mplanted)} models contain planted text")
+    finally:
+        for p, b in saved.items():
+            shutil.copy(b, p)
+        git("checkout", "--", OUTDIR)
+    sys.exit(1 if gate_bad or mchanged or mplanted else 0)
+
+if TICKER == "AWK":    # (retro/README.md, "AWK") the gate's test (the MRNA and DOW encoding): in memory, a later history vintage with a
+                       # positive kept year and a later company figure for every year; every weekly date before CUTOFF must keep its exact
+                       # refusal or pass, and the planted vintage must make the dates after it pass where the real facts refuse them only
+                       # for want of a year of EPS. Models: on disk, every kind of fact the builder reads planted after the cutoff with
+                       # absurd values (a print with a full year and a restated year, a vintage, a company figure, a dividend, a guide, a
+                       # split, a company name, the impairment words) and every price of AWK and the S&P 500 from the cutoff on times 10;
+                       # every model dated before the cutoff must rebuild byte for byte with no planted text
+    sys.path.insert(0, os.path.join(ROOT, "retro"))
+    import build_awk
+    with open(FACTS, encoding="utf-8") as fh:
+        f0 = json.load(fh)
+    awkp, spx = build_awk.trading_days("AWK"), build_awk.trading_days("^GSPC")
+    g = lambda d, f: build_awk.gate(d, f, {k: c for k, c in awkp.items() if k <= d})
+    wk = lambda a, b: build_awk.earnings_weeks(a, b, sorted(spx), f0["prints"])
+    f1 = copy.deepcopy(f0)
+    v_plant = copy.deepcopy(f0["history_vintages"][0])
+    v_plant.update(published=later, source="PLANTED", kind="PLANTED", fy_label="FY99",
+                   periods={"2099": {**v_plant["periods"]["2007"], "eps_gaap": 99.99,
+                                     "one_off_test": {"loss": False, "distorted": False, "kept": True}}})
+    f1["history_vintages"].append(v_plant)
+    f1["company_eps"] += [{"fy": y, "eps": 99.99, "eps_gaap": 99.99, "published": later, "source": "PLANTED", "quote": "PLANTED"}
+                          for y in range(2003, 2010)]
+    before = wk("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat())
+    after = [d for d in wk(later, min(build_awk.LAST_BUILT, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat()))
+             if d in awkp and g(d, f0)]       # dates the real facts refuse (with a close: only for want of a year of EPS)
+    changed = [d for d in before if g(d, f0) != g(d, f1)]
+    moved = [d for d in after if not g(d, f1)]
+    print(f"{len(before)} weekly dates before {cutoff}: {len(changed)} refusals changed by the planted later facts; "
+          f"control: {len(moved)} of {len(after)} refused dates after {later} pass with them")
+    gate_bad = bool(changed) or len(moved) != len(after)
+    built = sorted(os.path.basename(d) for d in glob.glob(os.path.join(ARCHIVE, "20*")) if os.path.basename(d) < cutoff)
+    if not built:
+        print(f"0 models before {cutoff}: the model test does not apply")
+        sys.exit(1 if gate_bad else 0)
+    backup = tempfile.mkdtemp()
+    saved = {p: os.path.join(backup, f"{i}.json") for i, p in enumerate([FACTS] + CACHE)}
+    for p, b in saved.items():
+        shutil.copy(p, b)
+    mchanged = mplanted = ["not run"]
+    try:
+        f = copy.deepcopy(f0)
+        last = copy.deepcopy(max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"]))
+        raw = {k: (1.0 if v is not None else None) for k, v in last["raw"].items()}
+        raw.update(rev_m=1.0, rev_prior_m=2.0, om_m=4.0, om_prior_m=1.0, int_m=4.0, int_prior_m=1.0, oi_m=-1.0, oi_prior_m=1.0,
+                   imp_m=0.0, imp_prior_m=0.0, pti_m=-1.0, pti_prior_m=1.0, eps_q=0.01, eps_q_prior=9.99, eps_x=0.01,
+                   eps_x_prior=9.99, dil_sh_m=1.0, cash_m=99.0)
+        last.update(published=later, release=later, release_time="PLANTED (before the open)", quarter="Q4 2099", fy=2099, q=4,
+                    sales_b=0.000001, sales_pct=-50.0, om_gap_pp=350.0, int_gap_pp=350.0, op_margin_x=-100.0, op_margin_x_bp=-15000.0,
+                    pretax_margin_x=-100.0, pretax_margin_x_bp=-15000.0, eps_basis="PLANTED", next_print="PLANTED",
+                    fy_actual={"fy": 2099, "eps_gaap": 9.99, "eps_company": 9.99, "revenue_m": 0.01, "revenue_usd_b": 0.0,
+                               "pretax_m": 0.01, "impairment_m": 0.0, "pretax_x_m": 0.01, "tax_x_m": 0.009, "net_income_x_m": 0.001,
+                               "diluted_shares_m": 1.0, "pretax_margin_x": 100.0, "company_basis": "PLANTED", "headline": "PLANTED",
+                               "gaap_line": "PLANTED", "restates": {"fy": 2098, "eps_company": 9.99, "eps_gaap": 9.99,
+                                                                     "quote": "PLANTED"}})
+        f["prints"].append(last)
+        v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"]))
+        v.update(published=later, source=last["source"], kind="PLANTED", fy_label="FY99", groups=[["PLANTED", 1, -99]],
+                 periods={y: {**p, "eps_gaap": 0.01, "revenue_m": 0.01, "diluted_shares_m": 1.0} for y, p in v["periods"].items()},
+                 durability_quotes=["PLANTED", "PLANTED", "PLANTED"],
+                 **{k: "PLANTED" for k in ("eps_basis", "groups_basis", "revenue_note", "shares_note", "no_cyclical")})
+        f["history_vintages"].append(v)
+        f["company_eps"] += [{"fy": y, "eps": 0.01, "eps_gaap": 0.01, "published": later, "source": last["source"], "quote": "PLANTED"}
+                             for y in range(2003, 2010)]
+        f["dividends"].append({"published": later, "source": last["source"], "per_share_q": 9.99, "quote": "PLANTED"})
+        f["guides"].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED", "why": "PLANTED"})
+        f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 99, "quote": "PLANTED"})
+        f["company_names"].append({"published": later, "source": last["source"], "company": "PLANTED", "quote": "PLANTED"})
+        f["impairment_words"]["PLANTED"] = {"source": last["source"], "published": later, "quote": "PLANTED"}
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
         ts_cut = dt.datetime.fromisoformat(cutoff).timestamp()

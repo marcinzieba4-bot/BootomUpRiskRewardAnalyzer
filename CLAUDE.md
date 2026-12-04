@@ -2449,5 +2449,27 @@ touching either directory.
   tool), GLP1 and CRYPTO out of scope (text only); NEUE KLASSE, BMW i5, iX2 and Panoramic iDrive join the anachronism list; CHEAP 163,
   RICH 73, FAIR 20; the signals at BEAR move 51 classes; built in a new session without opening the 2016-2021 outcomes or findings
   (retro/README.md, "BMW 2022-2026").
+  AWK (American Water Works Company, Inc., NYSE: AWK, CIK 1410636), the sixty-eighth ticker, sits in `staging/retrospective/AWK` (2009-02-27 to 2009-12-31 so far; 2008-01-04 to 2009-02-20 refused),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the DOW gate-and-model machinery
+  (`build_awk.py`, `awk_engine.py.tmpl`, `retro/generators/awk/`); RWE Aqua Holdings GmbH's initial public offering was priced on
+  2008-04-22 (the company sold no shares) and the stock first traded on 2008-04-23, the first day of Yahoo's AWK series, so the 16 weekly
+  dates before have no close; RWE AG's history and prices are never substituted. The IPO prospectus's per-share history counts as American
+  Water's own (2003-2007 on the 160.0 million shares the 2007 split created: $0.26, $0.37, $(1.72), $(0.97), $(2.14)), but 2005-2007 are
+  losses with the goodwill impairment charges in and the prospectus states their effect only in dollars (nothing derived), so 2006 takes
+  the years before it and 2007 is excluded: no year remains, and the 44 dates of 2008-04-25 to 2009-02-20 are refused
+  (`staging/retrospective/AWK/GATE.md`). EPS is diluted EPS from continuing operations at the company's figure excluding the goodwill
+  impairment charge where a filing prints it per share (the ACN rule: the releases call it "nonrecurring, noncash"; a goodwill impairment
+  alone a listed one-off as in NEM, INTC and SYK, the NEM, LYB and DOW recurring-measure precedents not followed as their measures also
+  removed operating items), so the Q4 2008 release (2009-02-25 after the close) gives FY2007 $0.99 and FY2008 $1.10 (GAAP $(2.14),
+  $(3.52)) and the first built date is 2009-02-27; read as recurring, GAAP would build no date (the batch's deciding call). No filing
+  guides revenue, EPS or a margin, so FY08's $1.10 stands for FY2009E and BASE is the latest quarter's operating revenue growth plus the
+  net buyback (none); signals operating revenue growth, the O&M and interest gaps against revenue growth and the operating and pre-tax
+  margins excluding the impairment charge, rule T over the prospectus's 2004-2007 changes; dividends $0.20 a quarter from the Q2 2008 10-Q
+  (the prospectus's intention unused), $0.21 from the Q2 2009 release; DURABLE (no filing says cyclical), OFFSHORE out of scope; Keystone
+  Clearwater and Pivotal Home Solutions join the anachronism list; CHEAP 28, RICH 17 of 45 dates (CHEAP to 2009-07-31, RICH from
+  2009-11-10, the price against an 18x window median on FY08's $1.10); the signals at BEAR move 24 classes, at XBULL 17; verbatim
+  138/138, controls 14/14, forward references 0, self-text 0 misses, firewall 0 changes at 10 cutoffs; any AWK profile in
+  `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and the root's live models is a 2026 analysis, never an
+  input; the VMC, ETR and EIX batches are separate (retro/README.md, "AWK").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
