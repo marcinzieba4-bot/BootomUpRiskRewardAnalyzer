@@ -2449,7 +2449,7 @@ touching either directory.
   tool), GLP1 and CRYPTO out of scope (text only); NEUE KLASSE, BMW i5, iX2 and Panoramic iDrive join the anachronism list; CHEAP 163,
   RICH 73, FAIR 20; the signals at BEAR move 51 classes; built in a new session without opening the 2016-2021 outcomes or findings
   (retro/README.md, "BMW 2022-2026").
-  AWK (American Water Works Company, Inc., NYSE: AWK, CIK 1410636), the sixty-eighth ticker, sits in `staging/retrospective/AWK` (2009-02-27 to 2009-12-31 so far; 2008-01-04 to 2009-02-20 refused),
+  AWK (American Water Works Company, Inc., NYSE: AWK, CIK 1410636), the sixty-eighth ticker, sits in `staging/retrospective/AWK` (2009-02-27 to 2013-12-31 so far; 2008-01-04 to 2009-02-20 refused),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the DOW gate-and-model machinery
   (`build_awk.py`, `awk_engine.py.tmpl`, `retro/generators/awk/`); RWE Aqua Holdings GmbH's initial public offering was priced on
   2008-04-22 (the company sold no shares) and the stock first traded on 2008-04-23, the first day of Yahoo's AWK series, so the 16 weekly
@@ -2470,7 +2470,24 @@ touching either directory.
   2009-11-10, the price against an 18x window median on FY08's $1.10); the signals at BEAR move 24 classes, at XBULL 17; verbatim
   138/138, controls 14/14, forward references 0, self-text 0 misses, firewall 0 changes at 10 cutoffs; any AWK profile in
   `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and the root's live models is a 2026 analysis, never an
-  input; the VMC, ETR and EIX batches are separate (retro/README.md, "AWK").
+  input; the VMC, ETR and EIX batches are separate (retro/README.md, "AWK"). From 2010 (a full-data batch, `gen_awk_1013.py` appending
+  to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused, no Yahoo factor; the
+  FY2009-FY2012 10-Ks are four more vintages, their abbreviated Item 6 (five years of revenue, impairment, operating income and
+  continuing EPS) completed by each statement of operations' three years, diluted shares carried from the latest earlier vintage
+  (`shares_from`); from the FY2011 10-K the years are on continuing operations without the Arizona, New Mexico, Texas, Ohio and Applied
+  Water Management businesses, as published; EPS as decided in 2008: FY2009 the Q4 2009 release's $1.25 excluding the goodwill impairment
+  charge (GAAP $(1.39)), FY10 $1.53 (then $1.46 continuing), FY11 $1.73, FY12 $2.11 GAAP, the company's 2007-2009 figures kept as first
+  printed beside the restated years (a seam; 3 classes), the 2013 slide's adjusted figures (they also remove weather) unused; new: the
+  EPS guides, from the company's first (the Q4 2009 release) on, the current year's EPS being the latest numeric range's midpoint
+  (`eps_guide`, the CRM, LLY and HON rule; words keep the range): FY2010 $1.30-1.40 to $1.42-1.52 and the 8-K of 2011-02-15's preliminary
+  $1.53 (a point, the UPS and WM rule), FY2011 $1.65-1.75 and $1.75-1.82 as published on net income per share without the cessation of
+  depreciation, FY2012 $1.90-2.00 "ongoing" and $2.12-2.22 continuing, FY2013 $2.15-2.25 and the adjusted $2.17-2.22 without the
+  tender offer charge (GAAP $2.03-2.08 beside it; the ACN, PG and AXP rule); no revenue or margin guide in numbers, so BASE is the
+  latest quarter's revenue growth plus the net share change; the Thursday-evening Q2 2012 release dates its own Friday (the AVGO rule,
+  now in `build_awk.py`); dividends $0.22 to $0.28 a quarter, the $0.23 from the 8-K slides of 2011-07-18; DURABLE; CLOUD (live
+  2012-10-30) out of scope with OFFSHORE, no 10-K naming offshore, outsourcing or cloud (asserted); no anachronism added; CHEAP 119, RICH
+  82, FAIR 8 of 209 dates; no EPS guide read moves 109 classes, the signals at BEAR 127, the FY2011 guides unused 29; built in a new
+  session without opening the 2008-2009 outcomes or findings (retro/README.md, "AWK 2010-2013").
   ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the NEE machinery (`build_etr.py`,
   `etr_engine.py.tmpl`, `retro/generators/etr/`) with EPS guides that carry a field, an excluded first year and the ten-year roll at a Q4

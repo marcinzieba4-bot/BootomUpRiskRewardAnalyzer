@@ -52476,6 +52476,149 @@ FY2009 carries the Q1 2009 $450.0 million charge, whose company figure the Q4 20
 
 The hindsight results are in `staging/retrospective/AWK/FINDINGS.md`: hypotheses, never inputs.
 
+### AWK 2010-2013
+
+The coordinating session asked, for the owner, for AWK 2010-2013 on the same rules. **All 209 weekly dates from 2010-01-08 to
+2013-12-31 are built**, none refused. Built in a new session without opening the 2008-2009 outcomes or findings (`FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); any AWK profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json`
+and the root's live models is a 2026 analysis and was not read; the VMC, ETR and EIX batches are separate.
+
+```bash
+python3 retro/tools/edgar.py index 1410636 <dir>
+python3 retro/tools/edgar.py fetch 1410636 <dir> --from 2009-12-02 --to 2013-12-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A
+python3 -I retro/generators/awk/gen_awk_1013.py --filings <dir>        # on the 2008-2009 sheet; appends, asserting it unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_awk_1013.json       # 290/290
+python3 retro/build_awk.py --weekly 2008-01-01 2009-12-31              # regression: the 45 earlier models byte for byte
+python3 retro/build_awk.py --weekly 2010-01-01 2013-12-31              # 209 built
+python3 retro/build_awk.py --gate-md
+python3 retro/generators/awk/controls_awk.py 2009-12-02 2013-12-31     # 55 controls
+python3 retro/generators/awk/sens_awk_1013.py <scratch>                # the sensitivity below
+for c in 2010-03-01 2010-08-05 2011-02-15 2011-02-28 2011-09-20 2012-01-18 2012-02-28 2012-08-03 2012-10-30 2013-01-25 \
+         2013-03-01 2013-09-30 2013-11-07 2013-12-17 2014-01-01; do python3 retro/tools/firewall.py $c AWK; done
+```
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-04 (no contact address; the owner's email was not used). Read, by the session's model directly with no
+delegated transcription: the FY2009-FY2012 10-Ks (Item 6, the statements of operations, the segment tables and notes, the business and
+risk-factor words), the 16 earnings releases from Q4 2009 to Q3 2013 (each statement of operations, the reconciliations, the guidance
+and dividend paragraphs), every other 8-K of the range by its items and exhibits (11 with guidance words, 25 without), the 10-K/A of
+2010-06-07 (certifications and two exhibits: no figure, no vintage) and the 10-Qs where a dividend sentence was sought. Source ids
+`AW20`-`AW50`; 290 strings checked with `verbatim.py`, each against its own filing (290/290). Decided before any 2010-2013 outcome was
+computed:
+
+- **The vintages.** The FY2009-FY2012 10-Ks are four more vintages. Their Item 6 prints five years of operating revenues, the goodwill
+  impairment charges (from the FY2010 10-K), operating income, income from continuing operations and its diluted EPS, and no longer
+  the expense, pre-tax or share rows, so each vintage takes those from its statement of operations (three years) and a year Item 6
+  prints but the statements do not carries its diluted shares from the latest earlier vintage that prints them (`shares_from`; the
+  share count does not move with discontinued operations); every year Item 6 and the statements both print agrees (asserted). From the
+  FY2011 10-K the years are restated to continuing operations without the Arizona, New Mexico, Texas, Ohio and Applied Water Management
+  businesses ("Therefore, the financial results of these entities have been presented as discontinued operations for all periods,
+  unless otherwise noted."), as published: 2009 $(1.31), 2010 $1.46 against the earlier $(1.39) and $1.53.
+- **EPS: diluted EPS from continuing operations, at the company's figure excluding the goodwill impairment charge where a filing
+  prints it per share, GAAP otherwise (as decided in 2008).** FY2009 is the Q4 2009 release's $1.25 ("Net Income totaled $209.9
+  million, or $1.25 per share for 2009, excluding goodwill impairment charge"; GAAP $(1.39)), its only impairment charge being the Q1
+  2009 one; FY2010 $1.53 (then $1.46 continuing), FY2011 $1.73 and FY2012 $2.11 are GAAP (no impairment charge in continuing
+  operations; the Q4 2011 release's adjusted $1.81 is net income per share without the cessation of depreciation and the write-down of
+  the businesses held for sale, which the continuing figure does not contain). **The company's 2007-2009 figures stay as first
+  printed in every vintage that holds the year**, though from the FY2011 10-K the GAAP years beside them are on continuing operations
+  (a seam: no filing prints them per share on the new basis; the 8-K slide of 2013-09-30's "Adjusted EPS from Continuing Operations"
+  of $1.20 for 2009 sits in a measure that also removes the weather's effect and the charitable foundation's contributions, which
+  recur, and its 2011 continuing figure, $1.76, differs from the 10-Ks' $1.73: text only, `slide_note_2013`). No year of the range
+  meets the one-off tests, so the history runs FY2007 to the latest year on every date, 2006 taking the years before it while a
+  vintage prints it (to the FY2010 10-K).
+- **The EPS guides (new for AWK; the deciding call).** The Q4 2009 release (2010-03-01) announced the company's first earnings
+  guidance ("In order to enhance transparency for its investors"), and every later year had one: the current year's EPS is the
+  midpoint of the latest numeric range for it in a release or a guidance 8-K (the CRM, LLY and HON rule), words that restate a range
+  ("upper end", "middle of the range", "low-end ... prior to ... donation") keep it (`eps_words`, no field). FY2010 $1.30-1.40, $1.33-1.40,
+  $1.42-1.52, then the 8-K of 2011-02-15's preliminary $1.53 for the year just ended, a point guide for 1 date (the UPS and WM rule; the
+  preliminary release is no print, the Q4 release is); FY2011 $1.65-1.75, then $1.75-1.82 from the 8-K of 2011-09-19, used as published
+  though from Q1 2011 the company states it as net income per share without the cessation of depreciation on the businesses held for
+  sale (no filing guides EPS from continuing operations; about $0.08-0.09 apart); FY2012 $1.90-2.00 "from ongoing operations" (its
+  slides: "2011 Range excludes the impact from discontinued operations"), then $2.12-2.22 "for continuing operations" from the Q2 2012
+  release (2012-08-03); FY2013 $2.15-2.25, the 8-K slide of 2013-09-30 footnoting it as excluding the tender offer charges, then the
+  Q3 2013 release's adjusted $2.17-2.22, "excludes an approximate $0.14 per share one-time charge related to the recently completed
+  tender offer", the only range it gives; the 8-K of 2013-12-17 reaffirms it beside exhibit 99.2's GAAP $2.03-2.08, and the figure
+  excluding the announced one-off is used (the ACN, PG and AXP rule). Its FY2014 range ($2.35-2.45 "ongoing") is recorded but no field
+  before FY2013 enters the history. The 7-10% long-term EPS growth of the investor slides is a target, words.
+- **No revenue or margin guide in numbers** in any filing of the range (asserted on the words), so BASE is the latest quarter's
+  operating revenue growth as reported plus the net share change (dilution: 160.0M to 179.2M diluted shares), and there is no guided
+  margin step.
+- **Prints.** Each release's statement of operations, the year-ago quarter as it shows it (the Q4 2010 release's reclassified 2009
+  operation and maintenance; from Q1 2011 both quarters on continuing operations); from Q2 2011 the statements print no impairment
+  line (0). Every release came after the close but Q4 2009 and Q4 2011 (before the open); the Q2 2012 release (2012-08-02, a Thursday,
+  16:21 ET) dates its own Friday, so the builder now accepts a print dated AS_OF that was released after the previous close (the AVGO
+  rule; it asserted before-the-open only). Each Q4 release's year extends the history until its 10-K (two or three days later).
+- **Dividends,** each rate from the first filing that states it as declared or raised: $0.22 a quarter from the Q2 2010 release
+  (2010-08-05), $0.23 from the investor slides of the 8-K of 2011-07-18 ("Board of Directors increased dividend 5% to $0.23 or $0.92
+  annualized", 2011-07-19; no 8-K announced the June 17 declaration), $0.25 from the Q2 2012 release, $0.28 from the Q1 2013 release.
+- **Durability: DURABLE, risk 2.** No 10-K of the range uses "cyclical" (asserted); the "why" quotes each vintage's own regulation,
+  usage and weather sentences (the FY2012 10-K: "billings permitted by state PUCs typically are, to a considerable extent, based on the
+  volume of water usage in addition to a minimum base rate."). **Themes:** OFFSHORE (IT services) and, from 2012-10-30, CLOUD (on-premise
+  hardware and data-center outsourcing) are live; neither scope names a water utility, and no 10-K of the range uses "offshore",
+  "outsourcing" or "cloud" (asserted), so the watch list stays empty and the "why" names the three words from CLOUD's live date.
+- **Adds nothing:** 25 non-earnings 8-Ks (officers and directors, annual meetings, notes and the credit agreement of American Water
+  Capital Corp., the Arizona and New Mexico sale agreement, the 2013 tender offer, a county health department's letter), each listed
+  with its reason in `adds_nothing`, and the 10-K/A of 2010-06-07 (`tenk_amendments`). American Water Works Company, Inc., NYSE: AWK on
+  every date; Yahoo records no split or distribution (asserted by the builder on every date).
+- **Builder changes** (`build_awk.py`; the 45 earlier models rebuild byte for byte): the EPS guide (`eps_guide`, the guide line names
+  it and any later words), CLOUD among the themes read (`LIVE_READ`, the vintage's `absent_words`), the after-close Friday print, a cut
+  year's own days leaving the P/E window (no built date has one), `LAST_BUILT` 2013-12-31.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_awk.py 2009-12-02 2013-12-31`, now with each numeric guide moved by $0.05): 55 of 55 change no model dated
+  before their publication; 51 change the first weekly date on or after it, and 4 are inert by design (the FY2011, FY2012, FY2013 and
+  FY2014 ranges of the guidance 8-Ks of 2011-02-15, 2012-01-18, 2013-01-25 and 2013-12-17, published before their year is current and
+  restated by the next release before it becomes so).
+- **Leak scans:** `leak_scan.py --from 2010-01-01` 88,374 (model, later token) pairs, 20 hits, each read and each a coincidence of
+  printed forms (the close of 2010-02-26, $22.26, against the Q4 2009 release's cash of $22.256 million; the 52-week high of
+  2010-12-31 and 2011-01-07, $25.82, against a later quarter's pre-tax margin; the Q3 2010 print's own +328.0bp operating margin change
+  against the Q4 2010 release's restated year-ago O&M of $327.973 million), positive control 209 of 209; `forward_refs.py` 0 forward
+  references (113 facts; a first draft's two, a later date in the FY2014 guide's note and the tender offer's later uses in an
+  `adds_nothing` note, were caught and rewritten before any build was committed); `selftext.py` 0 misses (378 tokens, 69 filings).
+- **Years after the as-of date:** `retro_tool run` passes on all 209, with no warning; its first pass warned on 8 dates for later years in filing words (the 2013-09-30 slide's footnote naming the notes' maturity, quoted in the guide's note on 5 dates, and the 2014 in the title given to the 8-K of 2013-12-17 on 3), which were cut from the text, the 8 rebuilt and re-run clean.
+- **Firewall** (run after the build was committed, before any outcome): at the 15 cutoffs above, 0 refusals changed by the planted later facts (the gate's control is vacuous, 0 of 0, as no date after 2009 is refused), and the planted print, vintage, company figures, dividend, EPS guides of every year with their words, split, company name and impairment words and the tenfold prices change 0 of the 53 to 254 earlier models, with no planted text.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 119, RICH 82, FAIR 8.** Legacy tiers BUY 162, ACCUMULATE 38, WATCHLIST 9.
+- **The class follows the guided multiple against the stock's own short window.** RICH on the 8 dates of January-February 2010 (FY09E
+  still FY08's $1.10, 20.9x against an 18.2x median); CHEAP on all 48 dates from the first guide (2010-03-02: 15.4x on the $1.35
+  midpoint against 16.6x) to 2011-01-28, FAIR on the 4 to 2011-02-25; CHEAP and RICH alternate through 2011 as the price moves within a
+  turn of a 15.6-16.0x median; RICH on 18 of the 19 dates from 2011-10-21 to 2012-02-24 (FY2011's $1.785 at 17-18x); CHEAP again on
+  the FY2012 $1.95 midpoint to April 2012, mixed in May-June, RICH from 2012-06-29, CHEAP on all 30 dates from the raised FY2012 range
+  (2012-08-03) to 2013-02-22, and RICH on all 45 dates of FY2013 (17.9-19.7x against 16.4-16.9x, the 75th-97th percentile). BEAR is
+  the 0% cap on every date (no year of the history falls), XBULL the best two-year run (+17.6%/yr on FY07-FY11 in 2012), BASE the
+  latest quarter's revenue growth less dilution.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_awk_1013.py`):
+- **no EPS guide read (the last full year's EPS stands, as in 2008-2009):** 109 classes (CHEAP to RICH 68, to FAIR 33, FAIR to RICH 8),
+  159 tiers: the batch's deciding call;
+- **every signal at its BEAR value:** 127 classes (every CHEAP and FAIR date to RICH); **at its XBULL value:** 86 (RICH to FAIR 61, to
+  CHEAP 21, FAIR to CHEAP 4), no tier;
+- **the FY2011 guides unused** (their net-income basis): 29 classes (CHEAP to RICH 22, to FAIR 6, FAIR to RICH 1), 49 tiers;
+- **no net share change in BASE:** 10 classes, 4 tiers;
+- **the company's 2007-2009 figures dropped from the FY2011 10-K** (the restated GAAP losses, 2009 taking the years before it): 3
+  classes, 13 tiers;
+- **FY2013 at the GAAP range $2.03-2.08:** 0 classes, 9 tiers; **the preliminary FY2010 $1.53 unused:** 0 classes, 1 tier; **FY2009 at
+  the slide's $1.20 from 2013-09-30:** 0 classes, 0 tiers.
+
+Judgement calls that could carry hindsight:
+- the EPS guides read as published, each on its own basis (2011's net income per share without the cessation of depreciation; 2012's
+  "ongoing" read as continuing operations; 2013's adjusted range without the tender offer charge), by a builder who knows how the year
+  turned out: the deciding call (109 classes without them);
+- the company's 2007-2009 figures kept beside the continuing-operations GAAP years from the FY2011 10-K (a seam; 3 classes);
+- the preliminary FY2010 figure read as a point guide (1 tier), the 2013 investor slide's adjusted figures left unused;
+- the signals and their rule-T thresholds, frozen from 2008 (the signals at BEAR move 127 classes, the largest lever after the guides);
+- DURABLE, with no registry theme covering a water utility, CLOUD read on the 10-Ks' absence of the word.
+
+**Ready to extend.** The fact sheet's lists stay in date order; the builder refuses a guide kind, a print field, a live theme the
+filings were not read for, a split or distribution with no encoding and any date after 2013-12-31 (`LAST_BUILT`). A 2014-2017 batch
+starts with the Q4 2013 release (2014-02-26, after the close) and the FY2013 10-K (2014-02-27), appended by a `gen_awk_1417.py` that
+asserts this sheet unchanged; FY2013's EPS faces the tender offer charge (the 2013 guides' adjusted basis), and ECOMMERCE, STREAMING and
+ENERGY_TRANSITION become live (`LIVE_READ`).
+
+The hindsight results are in `staging/retrospective/AWK/FINDINGS.md` ("2010-2013"): hypotheses, never inputs.
+
 ## ETR (Entergy Corporation): the sixty-seventh ticker, in staging, 2008-2009
 
 The ETR series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

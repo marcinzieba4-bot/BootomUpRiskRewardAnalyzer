@@ -4,6 +4,7 @@ AWK (American Water Works Company, Inc.) retrospective builder: the buildability
 (retro/README.md, "AWK").
 
     python3 retro/build_awk.py --weekly 2008-01-01 2009-12-31        # 2008-01-04 .. 2009-02-20 refused with their reasons, 2009-02-27 .. built
+    python3 retro/build_awk.py --weekly 2010-01-01 2013-12-31        # every date built (retro/README.md, "AWK 2010-2013")
     python3 retro/build_awk.py --gate-md                             # rewrite staging/retrospective/AWK/GATE.md (every range)
     python3 retro/build_awk.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's AWK gate test)
     python3 retro/build_awk.py 2009-06-26                            # one date
@@ -29,8 +30,10 @@ The model (method r2, the LYB, MRNA and DOW new-listing code path; retro/README.
   2. every market statistic from Yahoo's daily prices truncated at AS_OF (no split or distribution: the close is the price as traded);
      the P/E window runs from the listing (2008-04-23), up to ten years, and an excluded year's own days leave it;
   3. <OUT>/<AS_OF>/model.py = those facts + the frozen engine (retro/templates/awk_engine.py.tmpl).
-No filing of the range guides revenue, EPS or a margin, so the last full year's EPS stands (the rollover rule), BASE is the latest
-quarter's operating revenue growth plus the net buyback, and there is no guided margin step. The dividend is the latest declared rate.
+No filing of 2008-2009 guides revenue, EPS or a margin, so the last full year's EPS stands (the rollover rule). From the Q4 2009 release
+(2010-03-01) every year has an EPS guide in numbers: the current year's EPS is the latest numeric range's midpoint (or point) for it
+(words keep the last range; the CRM, LLY and HON rule). No filing guides revenue or a margin in numbers, so BASE is the latest quarter's
+operating revenue growth plus the net buyback and there is no guided margin step. The dividend is the latest declared rate.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading
 day after its 'published' date.
 """
@@ -52,8 +55,8 @@ FACTS = os.path.join(HERE, "facts", "AWK.json")
 ENGINE = os.path.join(HERE, "templates", "awk_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "AWK")
 SYMBOL = "AWK"
-GATE_RANGES = [("2008-01-01", "2009-12-31")]
-LAST_BUILT = "2009-12-31"     # the fact sheet holds the filings to 2009-12-31: later dates need its extension first
+GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31")]
+LAST_BUILT = "2013-12-31"     # the fact sheet holds the filings to 2013-12-31: later dates need its extension first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sales": (-10, -2, 6, 7), "om_gap": (2, 1, 0, -4), "opm": (-420, -200, 20, 180), "int_gap": (11, 8, 5, -28),
                      "ptm": (-630, -260, 120, 610)}
@@ -61,7 +64,8 @@ RULE_T_KEYS = {"sales": (1, False), "om_gap": (1, True), "opm": (10, False), "in
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "om_gap_pp",
               "int_gap_pp", "op_margin_x", "op_margin_x_bp", "pretax_margin_x", "pretax_margin_x_bp", "eps_basis", "next_print",
               "fy_actual"}
-LIVE_READ = {"OFFSHORE"}      # the live themes the 2008-2009 filings were read for
+LIVE_READ = {"OFFSHORE", "CLOUD"}      # the live themes the filings to 2013-12-31 were read for (CLOUD from 2012-10-30)
+GUIDE_KINDS = {"eps_range", "eps_point", "eps_words"}
 
 
 def trading_days(symbol):
@@ -210,16 +214,35 @@ def write_gate_md(secs, path):
         fh.write("```\n")
 
 
-def forward(as_of, facts, latest, cur_fy):
-    """BASE's revenue input: no numeric revenue guide in any filing of the range, so the latest quarter's operating revenue growth as
+def eps_guide(as_of, facts, cur_fy):
+    """The current year's EPS guide: the latest public numeric range or point for CUR_FY (its midpoint), and the words published
+    after it that restate it (no field: words keep the last range). Every public guide must be an EPS guide (no revenue or margin
+    guide is encoded). Returns (guide or None, [words])."""
+    pub = [g for g in facts["guides"] if g["published"] <= as_of]
+    assert all(g.get("kind") in GUIDE_KINDS for g in pub), (as_of, "a guide needs its encoding first")
+    cur = [g for g in pub if g["fy"] == cur_fy]
+    fld = [g for g in cur if g["field"]]
+    if not fld:
+        return None, []
+    g = fld[-1]
+    return g, [w for w in cur[cur.index(g) + 1:] if not w["field"]]
+
+
+def forward(as_of, facts, latest, cur_fy, g=None, words=()):
+    """BASE's revenue input: no numeric revenue guide in any filing to 2013-12-31, so the latest quarter's operating revenue growth as
     reported. Returns (lo, hi, label, short, period, guide line)."""
-    assert not [g for g in facts["guides"] if g["published"] <= as_of], (as_of, "a guide needs its encoding first")
     fy_now = f"FY{cur_fy % 100:02d}"
     lo = hi = latest["sales_pct"]
+    if g is None:
+        line = (f"{fy_now}: no revenue, EPS or margin guide in numbers (BASE takes {latest['quarter']} operating revenue growth as "
+                f"reported): {facts['no_guide_note']}")
+    else:
+        rng = f"${money(g['lo'])}" if g["kind"] == "eps_point" else f"${money(g['lo'])}-${money(g['hi'])}"
+        line = (f"{fy_now}: EPS guide {rng} ({g['source']}, {g['published']}: '{g['quote']}'; {g['why']})"
+                + "".join(f"; then words, the range standing: '{w['quote']}' ({w['source']}, {w['published']})" for w in words)
+                + f"; no revenue or margin guide in numbers (BASE takes {latest['quarter']} operating revenue growth as reported)")
     return lo, hi, f"no {fy_now} revenue guide in numbers, {latest['quarter']} operating revenues as reported", \
-        f"{latest['quarter'][:2]} operating revenues", latest["quarter"], (
-            f"{fy_now}: no revenue, EPS or margin guide in numbers (BASE takes {latest['quarter']} operating revenue growth as "
-            f"reported): {facts['no_guide_note']}")
+        f"{latest['quarter'][:2]} operating revenues", latest["quarter"], line
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -253,11 +276,18 @@ def build(as_of, facts, raw, spx, engine, out):
     nq = latest["q"]
     next_q = f"Q{nq % 4 + 1} {latest['fy'] + (1 if nq == 4 else 0)}"
 
-    # ── current-FY EPS: no EPS guide in any filing, so the last full year's EPS stands ──
+    # ── current-FY EPS: the latest numeric EPS guide for the year (its midpoint), else the last full year's EPS stands ──
     excluded_tail = "".join(f" (FY{y % 100:02d} is excluded: {excluded[y]})" for y in range(last_fy + 1, cur_fy) if y in excluded)
-    eps_now = eps_hist[last_fy]
-    eps_label = f"{fy_e}: no EPS guide, FY{last_fy % 100:02d}'s ${money(eps_now)} ({h['status'][last_fy][3]}) stands" + excluded_tail
-    lo, hi, fwd_label, fwd_short, fwd_period, guide_text = forward(as_of, facts, latest, cur_fy)
+    g, g_words = eps_guide(as_of, facts, cur_fy)
+    if g is None:
+        eps_now = eps_hist[last_fy]
+        eps_label = f"{fy_e}: no EPS guide, FY{last_fy % 100:02d}'s ${money(eps_now)} ({h['status'][last_fy][3]}) stands" + excluded_tail
+    else:
+        eps_now = round((g["lo"] + g["hi"]) / 2, 4)
+        eps_label = (f"{fy_e}: the point guide ${money(eps_now)} ({g['source']}, {g['published']})" if g["kind"] == "eps_point" else
+                     f"{fy_e}: the guide's midpoint ${money(eps_now)} (${money(g['lo'])}-${money(g['hi'])}, {g['source']}, "
+                     f"{g['published']})") + (" (later words keep the range)" if g_words else "")
+    lo, hi, fwd_label, fwd_short, fwd_period, guide_text = forward(as_of, facts, latest, cur_fy, g, g_words)
     fwd = [lo, hi]
 
     # ── market statistics, prices truncated at AS_OF, from the listing (the listing rule) ──
@@ -274,7 +304,7 @@ def build(as_of, facts, raw, spx, engine, out):
     beta = (sum((x - ma) * (y - mm) for x, y in zip(ra, rm)) / len(ra)) / (sum((y - mm) ** 2 for y in rm) / len(rm))
     eps = {**eps_hist, cur_fy: eps_now}
     fy = lambda d: min(int(d[:4]), cur_fy)
-    window = [d for d in days if d > minus_years(as_of, 10)]
+    window = [d for d in days if d > minus_years(as_of, 10) and (h["cut"] is None or fy(d) > h["cut"])]   # a cut year takes its days
     gone = sorted({fy(d) for d in window} & set(excluded))
     window = [d for d in window if fy(d) not in excluded]
     assert window, (as_of, "an empty P/E window")
@@ -302,8 +332,10 @@ def build(as_of, facts, raw, spx, engine, out):
     live_k = [k for _, k, _ in live]
     assert set(live_k) <= LIVE_READ, (as_of, "a live theme the AWK filings were not read for", live_k)
     scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
+    words = ["offshore", "outsourcing"] + (["cloud"] if "CLOUD" in live_k else [])
+    assert set(words) <= set(V.get("absent_words", ["offshore", "outsourcing"])), (as_of, "the vintage was not read for", words)
     why += (f"; of the live disruption themes, {scopes}: none names a water utility (the {V['kind']} does not use the words "
-            "'offshore' or 'outsourcing', asserted)")
+            + ", ".join(f"'{w}'" for w in words[:-1]) + f" or '{words[-1]}', asserted)")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers a regulated water utility"
     theme_summary = "no theme in the registry is live for a water utility on this date; none has dated evidence"
@@ -316,8 +348,9 @@ def build(as_of, facts, raw, spx, engine, out):
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
     same_day = [p for p in prints if p["published"] == as_of]
-    if same_day:   # a print dated AS_OF: public before that close only if released before the open
-        assert "(before the open)" in same_day[-1]["release_time"], (as_of, same_day[-1]["quarter"])
+    if same_day:   # a print dated AS_OF: released before that open, or after the previous close (a Thursday evening's Friday: AVGO)
+        rt = same_day[-1]["release_time"]
+        assert "(before the open)" in rt or rt[:10] < as_of, (as_of, same_day[-1]["quarter"])
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the close)"
 
     company = facts["company"]
@@ -327,7 +360,7 @@ def build(as_of, facts, raw, spx, engine, out):
     div_line = (f"CONS_DIVIDEND = {dividend:.2f}   # ${div['per_share_q']:.2f} a quarter, the latest declared rate: '{div['quote']}' "
                 f"({div['source']})")
     ids = [V["source"]] + [c["source"] for c in h["company"].values()] + [p["source"] for p in prints] + \
-        ([prev_p["source"]] if prev_p else []) + [div["source"]]
+        ([prev_p["source"]] if prev_p else []) + [div["source"]] + ([g["source"]] + [w["source"] for w in g_words] if g else [])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": "Yahoo Finance daily prices, American Water Works Company, Inc. (NYSE: AWK) and S&P 500, truncated at AS_OF",
