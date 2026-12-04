@@ -2471,5 +2471,30 @@ touching either directory.
   138/138, controls 14/14, forward references 0, self-text 0 misses, firewall 0 changes at 10 cutoffs; any AWK profile in
   `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and the root's live models is a 2026 analysis, never an
   input; the VMC, ETR and EIX batches are separate (retro/README.md, "AWK").
+  ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the NEE machinery (`build_etr.py`,
+  `etr_engine.py.tmpl`, `retro/generators/etr/`) with EPS guides that carry a field, an excluded first year and the ten-year roll at a Q4
+  print; an electric utility holding company with a merchant nuclear business (Non-Utility Nuclear, Entergy Nuclear in the releases); prices
+  as traded (Yahoo's 2024-12-13 two-for-one split undone, x2; the builder refuses a split or distribution on or before a date). EPS is the
+  company's operational EPS (as-reported less its 'special items') where every special item of the year is a one-off (the ACN rule: 1999
+  $2.17, 2000 $3.12, 2001 $3.23, 2002 $3.81, 2003 $4.25, 2005 $4.40, 2007 $5.76, 2008 $6.51, each from the latest Q4 release that prints it),
+  GAAP where the operational figure also removes a business's own recurring results (2004 $3.93: Entergy-Koch Trading's and Gulf South's
+  earnings; 2006 $5.36: Entergy New Orleans's results in bankruptcy; the WM and PEP 2008 core rules), 1998 GAAP $3.00 (no operational figure
+  printed; its sale gains under the mirror test); FY1997 ($1.03) is excluded by the AAPL FY2002 test on earnings applicable to common stock
+  (the UK windfall profits tax, the Gulf States reserve and the other listed items, $257.4 million net, against $247.7 million), the first
+  year, so the history and the P/E window start with FY1998 (4 dates); current-FY EPS is the latest EPS range's midpoint on a usable basis:
+  FY2007 $5.40-5.70 and FY2008 $6.50-6.90 as published (both bases, the announced spin-off expenses left out), FY2009 the as-reported
+  $6.56-7.16 (it keeps the spin-off dis-synergies, operating expenses every quarter; the operational range also removes them), then the
+  preliminary 8-K of 2009-07-20's $6.00-6.60 with $0.06 of year-to-date spin-off expenses in (no figure without only them published); no
+  revenue or margin guide in numbers, so BASE is the latest quarter's operating revenue growth plus the buyback; the quarterly EPS signal
+  operational where both quarters' special items are one-offs, as reported otherwise; signals the Utility's retail GWh, Entergy Nuclear's
+  average realized price per MWh (the releases' own "most significant" drivers), revenue, EPS and the operating margin under rule T over
+  1997-2006 (the price on 2003-2006, the years the 10-Ks print); dividend $0.75 a quarter from the Q2 2007 release's 8-K; the pending
+  non-utility nuclear spin-off text only; DURABLE (no 10-K says cyclical), no live theme (the RGGI words stay in the "why"); "Enexus",
+  "EquaGen" and "Entergy Wholesale Commodities" join the anachronism list; CHEAP 67, RICH 33, FAIR 5 of 105 dates (RICH and AVOID on all 30
+  to 2008-07-25, on FY07E's and FY08E's guidance midpoints at 15-22x against a 12.9-13.4x median; CHEAP on every date from 2008-09-19 to
+  2009-12-04); the signals at BEAR move 42 classes, a five-year window 18, no EPS guide 13, GAAP throughout 7, the dis-synergies reading 4,
+  FY1997 kept 0; any ETR profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and the root's live models
+  is a 2026 analysis, never an input; the VMC, AWK and EIX batches are separate (retro/README.md, "ETR").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

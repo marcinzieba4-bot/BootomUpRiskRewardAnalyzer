@@ -103,6 +103,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-02-26 AWK          # the AWK gate, and from 2009-02-27 its models (American Water Works Company, Inc.; retro/README.md, "AWK")
     python3 retro/tools/firewall.py 2021-03-01 BMW          # BMW 2018-2021: also a planted outlook base, bound and revision, EV event, EV words and CRYPTO reading
     python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
+    python3 retro/tools/firewall.py 2010-01-01 ETR          # the ETR series (Entergy Corporation) in staging/retrospective (retro/README.md, "ETR")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -396,7 +397,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "MNST": "staging/retrospective/MNST",
           "SBUX": "staging/retrospective/SBUX",
           "BMW": "staging/retrospective/BMW",
-          "AWK": "staging/retrospective/AWK"}[TICKER]
+          "AWK": "staging/retrospective/AWK",
+          "ETR": "staging/retrospective/ETR"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
 # absurd values for every field the builder reads from a print
@@ -707,6 +709,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_note="PLANTED", diluted_shares_m=1.0, next_print="PLANTED", resources_name="PLANTED",
                      raw=dict(rev_m=4, rev_prior_m=10, opinc_m=-2, opinc_prior_m=5, seg_m=4, seg_prior_m=10, kwh_m=4, kwh_prior_m=10,
                               ni_m=1, ni_prior_m=99, fple_m=1, fple_prior_m=99, cust_k=1, cust_prior_k=99)),
+         "ETR": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                     kwh_pct=-60.0, seg_pct=-60.0, margin=-50.0, margin_prior=50.0, margin_bp=-10000.0, eps_q=0.01, eps_q_prior=9.99,
+                     eps_pct=-99.9, eps_basis="operational", eps_gaap=0.01, eps_gaap_prior=9.99, eps_op=0.01, eps_op_prior=9.99,
+                     special_items=[["PLANTED", -9.99, 0.0]], eps_note="PLANTED", diluted_shares_m=1.0, next_print="PLANTED",
+                     raw=dict(rev_m=4, rev_prior_m=10, opinc_m=-2, opinc_prior_m=5, gwh=4, gwh_prior=10, price=0.01, price_prior=99,
+                              up_eps=-9.99, up_eps_prior=9.99, en_eps=-9.99, en_eps_prior=9.99)),
          "NEM": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      oz_pct=-60.0, cas_pct=99.0, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0, eps_q=0.01,
                      eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, cash_b=99.0, debt_note="PLANTED", rev_note="PLANTED",
@@ -819,6 +827,7 @@ GUIDE_PLANT = {"LOW": dict(comps_guide=[-50, -40], op_margin_guide_bp=[-999, -99
                "PEP": dict(display="PLANTED", unused="PLANTED"),
                "NEE": dict(display="PLANTED", unused="PLANTED"),
                "NEM": dict(display="PLANTED", unused="PLANTED"),
+               "ETR": dict(eps_lo=0.01, eps_hi=0.02, display="PLANTED", basis="PLANTED"),
                "KMI": dict(display="PLANTED", rev_none=True),
                "XOM": dict(production_quote="PLANTED", note="PLANTED"),
                "F": dict(quote="PLANTED", note="PLANTED"),
@@ -3125,6 +3134,31 @@ try:
                 for k in ("eps_guide", "rev_guide", "rev_guide_label", "volume_guide"):
                     g.pop(k, None)
         for x in f.get("listings", []):    # the planted later listing names a symbol, as the encoded one does
+            if x.get("note") == "PLANTED":
+                x["symbol"] = "PLANTED"
+    if TICKER == "ETR":    # (retro/README.md, "ETR") absurd full-year actuals on the planted print, for the year after the latest vintage
+                           # before CUTOFF; a later vintage whose every text and figure the models quote is planted, excluding a year; a
+                           # later EPS guide with the builder's own fields for every year guided before CUTOFF, the cutoff's year and the
+                           # next; the generic plant's guide carries fields the builder refuses, so they are dropped; the planted listing
+                           # names a symbol, as the encoded one does
+        last["fy_actual"] = {"fy": int(max(k for k in v["eps_normalized"] if k != "2099")) + 1, "fy_label": "FY99", "eps_normalized": 0.01,
+                             "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "margin": -50.0,
+                             "margin_note": "PLANTED", "check_pretax_margin": -50.0, "check_pretax_note": "PLANTED", "tax_rate": 0.99,
+                             "tax_note": "PLANTED", "sales_growth": -60.0, "kwh_pct": -60.0, "seg_pct": -60.0, "price": 0.01, "gwh": 1.0}
+        v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_margin_note="PLANTED",
+                 check_pretax_note="PLANTED", tax_note="PLANTED", dividend_note="PLANTED", fcf_note="PLANTED", cash_return_text="PLANTED",
+                 groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", prev_fy_margin=-50.0, dividend_annual=9.99, prev_fy_price=0.01,
+                 prev_fy_gwh=1.0, prev_fy_kwh_pct=-60.0, prev_fy_seg_pct=-60.0, prev_fy_sales_growth=-60.0, cash_b=99.0, fcf_b=99.0,
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, pe_window_start="2099-01-01")
+        for g in f["guides"]:
+            if g.get("doc") == "PLANTED":
+                for k in ("eps_guide", "rev_guide", "rev_guide_label", "volume_guide"):
+                    g.pop(k, None)
+        for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_lo": 0.03, "eps_hi": 0.04,
+                                "display": "PLANTED", "basis": "PLANTED", "words": "PLANTED"})
+        for x in f.get("listings", []):
             if x.get("note") == "PLANTED":
                 x["symbol"] = "PLANTED"
     if TICKER == "NEM":    # a later vintage whose every text and figure the models quote is planted, excluding a year, and a later
