@@ -63,10 +63,11 @@ The 2008-2009 sections of this file were not opened in this session. Nothing her
 median 2-year total return +52.6% (+32.8% to +82.1%), all 119 cleared the hurdle, 91 beat SPY, median excess +22.4 points, the call held
 on all 119. FAIR (8): median +48.7%, all cleared, 4 beat SPY. RICH (82): median +38.9% (+23.9% to +65.6%), 70 cleared, 44 beat SPY,
 median excess +0.2 points, the call (a fall or a lag) held on 10. The call held on 133 of 209. The scenario landing was BULL on 112
-dates and XBULL on 97, never BASE or below: the stock compounded at roughly 20%/yr through 2015 while BEAR sat at the 0% cap.
+dates and XBULL on 97, never BASE or below: the 2-year returns imply about 11-35%/yr while BEAR sat at the 0% cap.
 
 **What looks like signal, as hypotheses:** the EPS guides moved the class (without them, 109 classes move, mostly CHEAP to RICH; the
-sensitivity was run before any outcome) and the CHEAP dates that rest on them returned more than the RICH ones in every year; the RICH
+sensitivity was run before any outcome) and the CHEAP dates' median return beat every RICH group's in 2010,
+2011 and 2013 (in 2012 the four RICH dates of May-July, a median +46.1%, beat CHEAP's +43.3%); the RICH
 dates of 2011-2013, priced at 17-20x the guide against a 16-17x window median, still cleared the hurdle on most dates, so the
 multiple's position in the stock's own short window said more about relative than absolute return. 2010's eight RICH dates (FY08's
 $1.10 still current before the first guide) returned +46% to +66%: the rollover anchor, not the price, made them RICH.
