@@ -2543,7 +2543,7 @@ touching either directory.
   ITC transaction text only; CHEAP 133, RICH 57, FAIR 19 of 209 dates (RICH on 42 of 2012 as revenue and the merchant price fall); the
   signals at BEAR move 104 classes, no EPS guide 75, GAAP throughout 54, a five-year window 45, 2009-2010 operational 8, the as-reported
   2012-2013 ranges 6; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "ETR 2010-2013").
-  EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2017-12-29 so far),
+  EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-04): the WMB
   machinery (`build_eix.py`, `eix_engine.py.tmpl`, `retro/generators/eix/`) for the holding company of Southern California Edison (a
   regulated electric utility) and Edison Mission Group (competitive generation and Edison Capital); SCE's own securities are never priced,
@@ -2588,7 +2588,24 @@ touching either directory.
   refinery; SCE's coal-fired Four Corners interest sold in December 2013; the greenhouse gas risk factor quoted, text only), CLOUD only in
   an accounting standard (FY2015-FY2016); no anachronism added; RICH and AVOID on all 209 dates (14-20x against a 12x ten-year median);
   GAAP EPS throughout moves 34 classes, no other tested call more than 4; built in a new session without opening the 2008-2013 outcomes
-  or findings (retro/README.md, "EIX 2014-2017").
+  or findings (retro/README.md, "EIX 2014-2017"). From 2018 (a full-data batch, `gen_eix_1821.py` appending to the
+  2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the
+  FY2017-FY2020 10-Ks are four more vintages (the ten fiscal years to the latest one); from the Q3 2019 release the company's core earnings
+  also exclude the amortization of SCE's Wildfire Insurance Fund contributions, an expense of each year of the fund's estimated ten-year
+  life, which recurs, so from that release GAAP basic EPS stands (the AVGO, PFE, V, SPGI, HON and SBUX rule; `basis_change`): the history
+  keeps core to FY2018 (FY17 $4.50, FY18 $4.15, the 2017/2018 Wildfire/Mudslide Events charges, the San Onofre and Tax Act items listed
+  one-offs) and is GAAP from FY2019 (FY19 $3.78, FY20 $1.98, kept by the AAPL FY2002 test with every line summed: $705M of listed one-offs
+  against $739M), a seam as published; the prints' SCE earnings and EPS signals are GAAP from Q3 2019 (`basis`, through
+  `eix2_engine.py.tmpl`, which names them); the Q3 2019 print's statements are its same-evening 10-Q's (`figures_source`); FY2018 has no
+  guide (words, `guide_words`, so FY17's $4.50 stands 53 dates), FY2019's core ranges of the 8-K of 2019-05-28 and the Q2 2019 release are
+  fields, and from the Q3 2019 release no range gives one (`no_field`, new: the core range removes the amortization, the basic range "only
+  incorporates non-core items" to date), so FY18's $4.15, FY19's $3.78 and FY20's $1.98 stand (the rollover rule); no revenue or margin
+  guide (BASE the latest quarter's revenue growth less the 2019-2020 equity issues' dilution); dividends $0.605 to $0.6625, the Q4 rates from
+  the 10-Ks' quarterly data from 2019; DURABLE; EV and CRYPTO out of scope (an electric utility serves electric vehicles; no 10-K names
+  crypto), ENERGY_TRANSITION, ECOMMERCE, STREAMING and CLOUD as before (`theme_quotes`, text only); no anachronism added; RICH 157, FAIR 32,
+  CHEAP 20 of 209 dates (RICH on all 45 of 2021 on FY20's $1.98); core EPS throughout moves 78 classes, a five-year window 60, the signals at
+  BEAR 51, the basic ranges as guides 39; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md,
+  "EIX 2018-2021").
   VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the IBM 2008-2009 machinery
   (`build_vmc.py`, `vmc_engine.py.tmpl`, `retro/generators/vmc/`); the Florida Rock acquisition of 2007-11-16 was made through a new
