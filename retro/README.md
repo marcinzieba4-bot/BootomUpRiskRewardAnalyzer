@@ -49667,6 +49667,169 @@ Judgement calls that could carry hindsight, all made before any 2010-2013 outcom
 - **The CLOUD reading** (out of scope on the 10-Ks' silence) and the name and symbol dates (from the 8-K's publication and stated
   effective date): text only.
 
+### MNST 2014-2017
+
+The owner asked for 2014-2017 ("same rules as before"). The code is branch `claude/admiring-rubin-al3jjp` at a5700268 (the
+coordinating session's merge of MNST 2010-2013 with the earlier tickers); built in a new session without opening the 2008-2013 outcomes
+or findings (`staging/retrospective/MNST/FINDINGS.md`, `SERIES.md`, the `outcome.json` files), and no MNST or Hansen profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read. A full-data batch: on 2026-12-03/04
+`www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot"). The sheet is
+extended by `retro/generators/mnst/gen_mnst_1417.py`, which appends to the 2010-2013 sheet and asserts every earlier fact unchanged; the
+chain `gen_mnst.py` → `gen_mnst_1013.py` regenerates the committed 2008-2013 sheet byte for byte, and the rebuilt 314 models of
+2008-2013 are byte-identical (git status clean).
+
+```bash
+python3 retro/tools/edgar.py index 865752 DIR
+python3 retro/tools/edgar.py fetch 865752 DIR --from 2014-01-01 --to 2017-12-31 --forms 8-K 10-K 10-Q 10-K/A 8-K/A 10-Q/A 8-K12B
+python3 retro/tools/edgar.py fetch 865752 DIR --from 2006-01-01 --to 2013-12-31 --forms 8-K 10-K 10-Q 10-K/A 8-K/A 10-Q/A
+python3 retro/tools/edgar.py fetch 865752 DIR --from 1997-01-01 --to 2006-01-01 --forms 10-K 10-K405 10-K/A
+python3 -I retro/generators/mnst/gen_mnst.py --filings DIR --out DIR/base0809.json
+python3 -I retro/generators/mnst/gen_mnst_1013.py --filings DIR --base DIR/base0809.json --out DIR/base1013.json
+python3 -I retro/generators/mnst/gen_mnst_1417.py --filings DIR --base DIR/base1013.json      # appends 2014-2017 (--check compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_mnst_1417.json                             # 432/432
+python3 retro/build_mnst.py --weekly 2008-01-01 2008-12-31; python3 retro/build_mnst.py --weekly 2009-01-05 2009-12-31
+python3 retro/build_mnst.py --weekly 2010-01-04 2013-12-31                                  # regression: byte-identical
+python3 retro/build_mnst.py --weekly 2014-01-06 2017-12-31                                  # 208 dates, 2014-01-10 .. 2017-12-29
+for d in staging/retrospective/MNST/201[4-7]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/mnst/controls_mnst.py --from 2013-10-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31
+python3 retro/generators/mnst/sens_mnst_1417.py SCRATCH
+python3 retro/tools/firewall.py 2018-01-01 MNST    # and the cutoffs below
+```
+
+The range starts on 2014-01-10: 2013-12-31, the 2010-2013 batch's last date, is the last trading day of ISO week 2014-01, so a build
+from 2014-01-01 would date that week twice (the ADBE and AMD reading). Read, by the session's model directly with no delegated
+transcription: the FY2013-FY2016 10-Ks (Item 6 and its footnotes, the statements of income, cash flows and balance sheets, the segment
+note, the openings of Item 1, the Competition section, the risk factor on energy drinks, the climate risk factor, Item 5); the sixteen
+earnings releases of Q4 2013 to Q3 2017 (statements of income, the adjusted statements and reconciliations of 2015-2016, the items tables,
+the gross sales sentences, balance sheets); the Q2 and Q3 2017 10-Qs' MD&A sales table (below); the 8-K12B of 2015-06-18; and every other
+8-K of January 2014 to December 2017 by its item text: the investor meeting slides (2014-01-07, 2015-01-13, 2016-01-12, 2017-01-12), the
+annual meeting webcasts and votes, the Coca-Cola transaction (the 7.01 presentation of 2014-08-15, the 1.01 agreements of 2014-08-18, the
+distributor terminations of 2015-02-13, the CCR distribution agreement of 2015-03-24, the closing of 2015-06-12), the American Fruits &
+Flavors agreement (2016-02-24) and closing (2016-04-01), five repurchase authorizations, the split (2016-10-14), the selling-days
+correction (2016-11-04), the Beverage Forum notice (2017-04-25), the meeting-date 8-K and 8-K/A of December 2015 and the officer 8-Ks.
+The two 10-K/As change no figure (Part III, 2015-04-06; the auditor's consent date, 2017-04-13: each quoted), so neither is a vintage.
+**Not read:** the other 10-Qs (each release prints the quarter's statements and share count), the proxy statements, the tender offer
+filings (SC TO-I), the conference calls and webcasts (not filed), the slide decks beyond a check that none contains guidance, outlook
+or forecast (asserted), and the Q4 2017 release and FY2017 10-K (2018, after the range). Sources `MN67`-`MN108`. Decided on 2026-12-04,
+before any 2014-2017 model was built or any outcome computed:
+
+- **The successor issuer (the 8-K12B of 2015-06-18).** The filing itself settles the question the 2010-2013 batch left open: "In
+  connection with the Holding Company Reorganization and by operation of Rule 12g-3(a) promulgated under the Exchange Act, the Company is
+  the successor issuer to Old Monster and has succeeded to the attributes of Old Monster as the registrant, including Old Monster’s
+  Commission file number and CIK number."; the new holding company (formerly New Laser Corporation) took the name Monster Beverage
+  Corporation; each Old Monster share "was converted automatically into the right to receive one Company common share"; and "The
+  outstanding Company common shares are listed on Nasdaq under the symbol “MNST,” the same symbol under which Old Monster common shares
+  were listed." So the series carries on in the same filings with no change of name, symbol or share basis (no `company_names`, `listings`
+  or `splits` record; Yahoo records no factor), the GOOG/Alphabet case without its name change. It is a `successor_issuers` record (new in
+  `build_mnst.py`, text only: an `ISSUER_NOTE` line in each model from the 8-K12B's date, 2015-06-19, after the close of 2015-06-18).
+  The shares issued to The Coca-Cola Company (about 16.7%) reach BASE through the diluted counts, as published.
+- **The 2016 split.** "On October 14, 2016, the Company announced that its Board of Directors approved a 3-for-1 stock split of its
+  Common Stock to be effected in the form of a 200% stock dividend." (8-K of 2016-10-14, before the open). The fourth `splits` record,
+  effective on Yahoo's split date, 2016-11-10 (distributed 2016-11-09): prices as traded (Yahoo's close x12 to 2016-11-09, x4 from
+  2016-11-10), per-share facts published before it divided by 3 and share counts multiplied by 3 (the shared on_basis helper, prints
+  included). The FY2016 10-K reprints 2012-2016 on the new basis (FY2015's $2.84 is $0.95; asserted), as published. The builder still
+  refuses a date on or after an unencoded factor (2023-03-28 next).
+- **The Coca-Cola transaction and AFF, as published.** Pending deals are text until they close (the 8-Ks of 2014-08-15, 2015-02-13 and
+  2016-02-24 are `no_guide` facts quoted from their dates). From the 2015-06-12 closing the figures are as the releases publish them: the
+  non-energy brands leave (an Other segment to the closing), the energy brands acquired from The Coca-Cola Company arrive (Concentrate,
+  then Strategic Brands), the gain on the sale of the non-energy business ($161.5 million) sits in operating income where the statement
+  puts it (Q2 2015, and Q2 2016's year-ago quarter: `op_gain_k`, the builder's raw identity now allowing it), and American Fruits &
+  Flavors (2016-04-01) is in from the Q2 2016 print. The 8-K of 2015-02-13's "estimated to be $280.0 million" of transition costs is a cost
+  estimate for one item, not an outlook: no field.
+- **Release timing.** Every release came after the close (the call at "2:00 p.m. Pacific Time (5:00 p.m. Eastern Time)"), dated the next
+  trading day, except Q1 2016: its 8-K was accepted 2016-04-29 09:16 ET with the call "at 8:00 a.m. Pacific Time (11:00 a.m. Eastern
+  Time)", so it is public before the open and dated its own Friday (the builder's before-the-open branch, first used here). The 10-Ks:
+  FY2013 accepted 2014-03-03 15:11 ET (that day), FY2014 2015-03-02 14:30 ET, FY2015 2016-02-29 15:09 ET, FY2016 2017-03-01 16:19 ET
+  (2017-03-02). Q4 prints extend the history until the 10-K (FY2013 on 2014-02-28, FY2014 on 2015-02-27, FY2015 on 2016-02-26); the Q4
+  2016 release and the FY2016 10-K reach the same date, where the vintage wins (its control is inert, as it should be).
+- **History: GAAP diluted EPS, each year from the latest filing that reports it,** the ten fiscal years to the latest one (each 10-K's
+  Item 6 five years, its statements three years of diluted shares, the rest carried with their sources). As published: 2013 $1.95, 2014
+  $2.77, 2015 $2.84, then on the post-split basis 2016 $1.19 (2015 $0.95). No year is otherwise restated (the generator compares each Item
+  6 year with the earlier filing on the same basis; asserted).
+  - **No year is distorted.** The one-off test sums Item 6's footnotes (the distributor termination costs, a $0.2 million reversal in
+    2014, and the deferred revenue recognized, the 2015 acceleration included) and, for 2015 and 2016, the other items each Q4 release's
+    table lists for the twelve months (the Coca-Cola transaction expenses and the $161.5 million gain; the AFF and "modified Dutch auction"
+    expenses); the regulatory and litigation expenses the 2016 tables also list recur every year and stay in. Net, 0.7% (2013), 2.1%
+    (2014), 1.7% (2015) and 4.0% (2016) of a year's pre-tax income without them; charges and benefits each far under half (asserted,
+    `one_off_test`). FY2015's charges alone ($224.0 million and $15.5 million) are 26% of its pre-tax income without the items.
+- **No guide in any filing.** No release, slide deck or 8-K of 2014-2017 gives a revenue, EPS or margin outlook in numbers (each slide
+  deck asserted to contain no "guidance", "outlook" or "forecast"; the 8-K of 2016-11-04 corrects October's selling days, a month: no
+  field). So current-FY EPS is the last full year's (the rollover rule) and BASE is the latest quarter's net sales growth plus the net
+  buyback (the UNP rule): Q4 2013's +14.7% to Q2 2015's +0.9% and Q3 2015's +19.0%. No margin guide, no guided step.
+- **The identified items** (the frozen rule): where a release states the quarter's operating income excluding its identified items, the
+  print's operating income and operating expenses exclude them and the year-ago quarter is on the release's own definition; net sales and
+  the gross margin stay as reported. That is Q1 2015, Q2 2015, Q4 2015 and Q1 2016 (each release's "Reconciliation of GAAP and Non-GAAP
+  Information", checked against its items table's net impact) and Q2 2016 (its words, "Operating income, excluding acceleration of
+  deferred revenue, the gain on the sale of Monster Non-Energy, distributor termination costs and the specific expenses referred to in
+  the table above, was $313.9 million for the 2016 second quarter, compared with $228.4 million in the 2015 second quarter.", the
+  thousands from its items table, asserted against both rounded figures and against the Q2 2015 print's own figures). Q3 2015, Q3 2016,
+  Q4 2016 and the 2017 quarters tabulate items but state no figure excluding them: as reported (Q4 2016's $46.3 million of distributor
+  termination costs in). Q1 2015's net sales keep the $39.8 million of accelerated deferred revenue the adjusted statement removes (the
+  2008 rule "net sales stay as reported"), so its operating margin is the company's excluded operating income over reported net sales.
+- **Gross sales** (for the promotional share). From Q1 2015 the statements no longer print gross sales (a non-GAAP measure, as the
+  releases say), and from the FY2015 10-K neither does Item 6 (`gross_sales_note`; the vintage's gross sales growth is n/r in the
+  franchise line). The signal keeps its rule-T definition on gross sales as reported = net sales as reported + promotional and other
+  allowances: the allowances from the release's adjusted statement where it prints them (Q1, Q2, Q4 2015, Q1 2016); else the release's
+  stated gross sales ("Gross sales for the 2016 second quarter increased 19.7 percent to $945.8 million from $789.9 million in the same
+  period last year.", to $0.1 million: Q3 2015, Q2-Q4 2016, Q1 2017); else, where the release states them only to $0.01 billion (Q2 and
+  Q3 2017, "$1.04 billion"), the quarter's 10-Q MD&A table, accepted the same evening and so public on the print's own date (the LYB
+  `oi_source` rule; its source in the model, `extra_sources`, new in `build_mnst.py`). The rounded release figure moves no class (below).
+- **Signals and rule T** unchanged (frozen: rule T over 1997-2006), case sales display only. The segments change with the transaction
+  (DSD and Warehouse to FY2014; Finished Products, Concentrate and Other in the FY2015 10-K; Monster Energy® Drinks, Strategic Brands and
+  Other in the FY2016 10-K), display only in the segment bridge (a segment new that year shows no growth).
+- **DURABLE, no live theme.** No 10-K of FY2013-FY2016 contains "cyclical" (asserted). ECOMMERCE (live 2015-01-01), STREAMING
+  (2015-08-04) and ENERGY_TRANSITION (2015-12-12) go live; each is read on the vintage 10-K's own words (`theme_notes`, asserted; the
+  builder quotes every live theme's scope with its reading and refuses any other theme): CLOUD out of scope as before (no 10-K contains
+  cloud); ECOMMERCE out of scope (Monster owns brands it sells through bottlers and distributors, and is no physical retailer, mall,
+  grocer or distributor; no 10-K contains e-commerce, and the one "online" is trademark enforcement: "...retailers, online auction site
+  sellers and website operators."); STREAMING out of scope (no "stream" in any 10-K, no TV business); ENERGY_TRANSITION out of scope
+  (no reserves or refining; the climate risk factor names Monster a bearer of costs: "In addition, public expectations for reductions in
+  greenhouse gas emissions could result in increased energy, transportation and raw material costs and may require us to make additional
+  investments in facilities and equipment."). The watch list stays empty and the 10-Ks' competition words stay in the "why".
+- **Repurchases** display only: $500 million (2015-09-11), $1.75 billion (2016-02-25), the intended $2.0 billion "modified Dutch auction"
+  tender offer (2016-04-29), $250.0 million (2016-08-02, in the Q2 2016 8-K) and $500 million (2017-02-28, in the Q4 2016 8-K), each quoted
+  from its 8-K's date, the shares retired reaching BASE through the diluted counts. No dividend.
+- **No anachronism added:** the models of 2014-2017 quote no later product or company name ("Monster Hydro" stays dated 2017-08-08; the
+  2016 annual meeting 8-K's sentence naming the new products is not quoted).
+
+**Result (point in time, 208 dates):** RICH 194, FAIR 14; legacy tiers AVOID 177, WATCHLIST 21, ACCUMULATE 10. RICH on the 9 dates of
+2014-01-10 to 2014-03-07 (38x FY12's $1.86, then 36x FY13's $1.95, against a ten-year median of 25x); FAIR on 14 dates between 2014-03-14
+and 2014-08-01 as BASE ran on Q4 2013's +14.7% and Q1 2014's +10.7%; RICH on every date from 2014-08-08 to 2017-12-29 (178), at 35-55x the
+last full year's EPS (FY14's $2.77 at 45-54x in 2015, FY15's $0.95 after the split at 40-45x, FY16's $1.19 at 40-53x in 2017) against a
+median rising from 25x to 29x as the earlier years leave the window. Validation: `retro_tool run` passes on all 208 dates;
+verbatim 432/432; controls 45, 44 changing dates only from their publication, 1 inert (the Q4 2016 release's full-year EPS: the FY2016
+10-K wins on the one weekly date it reaches), 0 earlier; `leak_scan.py` 32 hits, read (2016-11-11 to 2017-02-24: SHARES_HIST's 2014-2015
+diluted shares, the FY2015 10-K's counts tripled by the split helper, equal the FY2016 10-K's later post-split counts by construction);
+`forward_refs.py` 3 (the split 8-K's own record and distribution dates and Yahoo's split date, in the split fact, which reaches no model
+before 2016-11-10; a first draft's two later-year words in the FY2013-FY2014 vintages' notes and two closing dates in no-guide readings
+were caught here and removed before any outcome); `selftext.py` 0 misses (with `--allow MN`); firewall: recorded with the firewall commit (running).
+
+**How far each call moves the classes** (`sens_mnst_1417.py`, in memory, classified offline; no outcome read):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| a five-year P/E window | 23 (RICH to FAIR) | 39 |
+| every data signal at its XBULL value | 20 (RICH to FAIR 18, FAIR to CHEAP 2) | 0 |
+| every data signal at its BEAR value | 14 (FAIR to RICH) | 0 |
+| FY2008 at a derived $1.86 without the termination obligations (the 2008-2009 call, in the 2014-2017 windows) | 13 (FAIR to RICH 10, RICH to FAIR 3) | 23 |
+| the identified items left in (GAAP operating income and expenses in every quarter) | 0 | 0 |
+| the accelerated deferred revenue out of net sales and gross profit too (Q1 2015, Q2 2016 and their year-ago uses) | 0 | 0 |
+| Q2 and Q3 2017 gross sales at the release's rounded $1.04 billion (not the 10-Q) | 0 | 0 |
+
+Judgement calls that could carry hindsight, all made before any 2014-2017 outcome was computed:
+- **The successor issuer read as a continuation** (the filing's own Rule 12g-3(a) words, one share for one, the same name, symbol and
+  CIK): no number moves, but a reading that started a new series at 2015-06-12 would have refused the later dates for want of history.
+- **No guide** in the slide decks and 8-Ks: BASE is the latest quarter every week, so Q2 2015's +0.9% (the transition quarter) and Q3
+  2015's +19.0% (with advance purchases before a price increase) carry straight into the class.
+- **The identified items** excluded only where a release states the figure, and net sales kept as reported (the 2008 rule): neither
+  reading moves a class here.
+- **The 2015-2016 one-off test** adding each Q4 release's other listed items to Item 6's footnotes, the recurring regulatory and
+  litigation expenses left in: no year is near the test either way.
+- **The ten-year window** (the frozen rule; a five-year one moves 23 classes) and the signal set (chosen in 2008-2009; 14-20 classes at
+  BEAR or XBULL); FY2008 kept at GAAP (the 2008-2009 call; 13 classes).
+- **The theme readings** (ECOMMERCE, STREAMING, ENERGY_TRANSITION out of scope on the 10-Ks' words) and the gross sales sources: text and
+  display, no class.
+
 ## SBUX (Starbucks Corporation): the sixty-third ticker, in staging, 2008-2009
 
 The SBUX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

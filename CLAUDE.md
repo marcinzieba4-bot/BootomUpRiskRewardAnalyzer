@@ -2138,7 +2138,7 @@ touching either directory.
   DURABLE; CLOUD out of scope (no 10-K names cloud, `theme_note`, text only); CHEAP 149, RICH 59, FAIR 1 of 209 dates (CHEAP to
   2012-11-02, RICH from 2013-02-01); the signals at XBULL move 60 classes, a five-year window 43, the signals at BEAR 17, the batch's own
   EPS calls 1-12; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "PG 2010-2013").
-  MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2013-12-31 so far),
+  MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the NFLX machinery (`build_mnst.py`,
   `mnst_engine.py.tmpl`, `retro/generators/mnst/`) with a calendar fiscal year; MNST is the series key and Yahoo's symbol, the models print
   Hansen Natural Corporation and HANS (`LISTED_SYMBOL`, the BKR encoding; Nasdaq Global Select Market from 2007-07-05); prices as traded
@@ -2171,7 +2171,24 @@ touching either directory.
   termination and legal items (no figure without them); five repurchase authorizations display only; DURABLE, CLOUD (live 2012-10-30) out
   of scope as no 10-K contains the word cloud (`cloud_note`, text only); no anachronism added; RICH 137, FAIR 65, CHEAP 7 of 209 dates; a
   five-year window moves 124 classes, the signals at XBULL 78 and at BEAR 72, FY2008 at a derived $1.86 28; built in a new session
-  without opening the 2008-2009 outcomes or findings (retro/README.md, "MNST 2010-2013").
+  without opening the 2008-2009 outcomes or findings (retro/README.md, "MNST 2010-2013"). From 2014 (a full-data batch, `gen_mnst_1417.py`
+  appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none refused; the
+  FY2013-FY2016 10-Ks are four more vintages (the 10-K/As of 2015-04-06 and 2017-04-13 change no figure); GAAP every year (FY13 $1.95,
+  FY14 $2.77, FY15 $2.84, FY16 $1.19 after the split; the one-off test on Item 6's footnotes plus each Q4 release's other listed items,
+  the Coca-Cola transaction's expenses and $161.5 million gain among them, at most 4.0% net); the 8-K12B of 2015-06-18 makes the holding
+  company of the Coca-Cola transaction (formerly New Laser Corporation) the successor issuer under Rule 12g-3(a), with the same name,
+  symbol, CIK and file number and one new share for each old share, so the series carries on unchanged (`successor_issuers`, new in
+  `build_mnst.py`, text only); the three-for-one split is the fourth `splits` record, effective on Yahoo's date, 2016-11-10 (x4 from it);
+  the Coca-Cola transaction (2015-06-12) and American Fruits & Flavors (2016-04-01) in the figures as published, pending deals text, the
+  gain on sale inside operating income where the statement puts it (`op_gain_k`); still no guide in any filing, so the last full year's
+  EPS stands and BASE is the latest quarter's net sales growth plus the net buyback; the identified items excluded only where a release
+  states the operating income without them (Q1, Q2, Q4 2015, Q1, Q2 2016), net sales as reported; gross sales leave the statements from
+  Q1 2015 and Item 6 from the FY2015 10-K, so the promotional share reads the adjusted statement's allowances, else the release's stated
+  gross sales, else (Q2, Q3 2017, "$1.04 billion") the same-evening 10-Q (`extra_sources`); the Q1 2016 release came before the open
+  (dated its own day); ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope on each 10-K's words (`theme_notes`, text only),
+  DURABLE; five repurchase authorizations display only; no anachronism added; RICH 194, FAIR 14 of 208 dates (RICH on every date from
+  2014-08-08); a five-year window moves 23 classes, the signals at XBULL 20 and at BEAR 14, FY2008 at a derived $1.86 13, the batch's own
+  readings 0; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "MNST 2014-2017").
   SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
   machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to
