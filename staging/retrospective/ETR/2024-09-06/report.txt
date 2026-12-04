@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  ETR  ·  Entergy Corporation  ·  $121.90  ·  RETROSPECTIVE as of 2024-09-06
+  Signal: ✕ AVOID   Ratio B: 14.29x   Adj gap: -1.31  [OVERVALUED]
+  Point-in-time: 17 sources, latest published 2024-09-06; latest print Q2 2024 (2024-08-01)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Utility                   $    12.5  $  12.5  $  12.4      +0.0      -0.1
+    -10.4% revenues in FY23
+  Parent & Other            $     0.1  $   0.1  $   0.1      +0.0      +0.0
+    -63.8% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    12.6  $  12.6  $  12.5      +0.0      -0.1
+  FY2024E = FY23 $12.15B × (1 + 3.8%: no Q3 2024 revenue guide, Q2 2024 revenue as reported, applied to the year (no FY24 revenue guide)); split pro rata to FY23 operating revenues by segment (ET128, the business segment note; Parent & Other the consolidated total less the Utility segment)
+  Q2 2024 (2024-08-01): total revenues $2.95B +3.8%; Utility retail GWh +5.0%; Entergy Nuclear realized price n/r;
+  operating margin 20.91% (-565.0bp); EPS $1.92 vs $1.84 (adjusted)
+  Utility retail GWh billed +5.0% (29,905 to 31,392 GWh, Appendix C's total retail sales); merchant nuclear fleet price n/r (n/r: from the Q1 2023 release the earnings materials carry no EWC table (the business's wind down was completed in 2022 and its remaining activity is in Parent & Other)); as-reported EPS by business: Utility $2.42 to $2.06, Parent & Other $-0.58 to $-1.83 (display only); revenue +3.8% as reported ($2,846M to $2,954M); operating income $756M to $618M; EPS: adjusted EPS $1.92 vs $1.84, the company's figure excluding only its adjustments (Parent & Other: 2Q24 pension lift out: the settlement charge of the 2024 pension lift-out (a group annuity purchase; a one-off); Utility: 2Q24 E-LA global agreement to resolve its FRP extension filing and other retail matters: a regulatory charge or credit from a listed settlement, decision or securitization (a one-off): one-offs); diluted EPS as reported $0.23 vs $1.84
+  FY24: EPS guidance $7.05-7.35 (Entergy Q2 2024 earnings release, 2024-08-01): 'Entergy affirmed its 2024 adjusted EPS guidance range of $7.05 to $7.35.' — basis: the company's adjusted EPS, which from 2023 excludes only listed adjustments, each a one-off (the release's own words on the potential adjustments quoted below; the EWC business's wind down was completed in 2022, so no business's results are removed): used (the ACN rule, as the operational ranges of 2007-2008 and 2012-2018); 'Potential adjustments include the exclusion of regulatory charges related to outstanding regulatory complaints and significant income tax items.'; no revenue or margin guide in numbers (BASE takes Q2 2024 revenue growth)
+
+  FY2024E EPS check:  $12.6B × 13.8% pre-tax × (1−-41.3%) ÷ 0.214B  =  $11.43  (FY2024E guide midpoint $7.05-7.35 (Entergy Q2 2024 earnings release, 2024-08-01))
+  FY2026E BEAR check: $12.6B × 13.8% ÷ 0.222B  =  $11.02  (scenario $4.64)
+  FY2026E BULL check: $12.5B × 14.2% ÷ 0.222B  =  $11.26  (scenario $7.49)
+  Every 1pp of pre-tax margin ≈ $0.83 EPS ≈ $12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility retail sales (GWh)         -15.0%   ≥-7.0%    ≥1.0%    ≥3.0%     +5.0%  ★ XBULL  ████
+  Entergy Nuclear realized price      -7.0%   ≥-2.0%    ≥4.0%    ≥5.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -55.0%  ≥-24.0%    ≥8.0%   ≥33.0%     +3.8%  ◦ BASE  ██░░
+  EPS growth                         -67.0%  ≥-28.0%   ≥12.0%   ≥44.0%     +4.3%  ◦ BASE  ██░░
+  Operating margin change           -1270.0bp  ≥-610.0bp  ≥50.0bp  ≥240.0bp  -565.0bp  ◦ BASE  ██░░
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.40 / 4.00
+  Market composite:   3.73 / 4.00  (back-solved from $122 + 15% hurdle)
+  SCA adjustment:    +0.12  ·  EPP-distance adj -0.10  →  Adj composite 2.42  →  Gap -1.31  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue -11.8%, Utility retail GWh -0.2% (119,858 GWh), Entergy Wholesale Commodities' nuclear fleet price (n/r: the 10-K prints no merchant nuclear fleet from FY2023) n/r; Q2 2024 operating margin 20.9% (-565.0bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.9x FY24E vs a 14.3x 10-yr median (75th percentile of its own range)  (-0.42 × 25%  =  -0.105)
+    +  Growth vs own history: no Q3 2024 revenue guide, Q2 2024 revenue as reported +3.8% vs a -1.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY23 year-end cash $0.133B, FY23 free cash flow $-0.32B (net cash flow provided by operating activities $4,294M less construction/capital expenditures $4,441M (net of the allowance for equity funds used during construction, $98M) and nuclear fuel purchases $271M (ET128)), dividend $4.52 a year, no repurchases of common stock, common stock issued $131M and common dividends $918M in 2023 (ET128 cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility retail sales (GWh)           +5.0%    -15.0%  -20.0%  Weather, recession and lost customers…
+  Entergy Nuclear realized price         n/r     -7.0%     n/r  Contracts roll off into lower power p…
+  Revenue growth                       +3.8%    -55.0%  -58.8%  Fuel recovery, sales and power prices…
+  EPS growth                           +4.3%    -67.0%  -71.3%  Outages, costs and lower prices outru…
+  Operating margin change           -565.0bp  -1270.0bp  -705.0bp  Fuel, O&M and nuclear outages outrun …
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$67  (model)  /  $49 (defined)
+  Bear probability (proxy model):  11.1%
+
+  KEY TRIGGER: the Utility's retail GWh billed went from +1.4% (Q1 2024) to +5.0% (Q2 2024);
+  the bear case needs a demand and cost squeeze that the operating margin (-565.0bp now)
+  and Entergy Nuclear's realized price (n/r now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.20  (FY2024E guide midpoint $7.05-7.35 (Entergy Q2 2024 earnings release, 2024-08-01))
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2014 12.9x, 2015 10.3x, 2016 9.4x, 2017 9.8x, 2018 9.9x, 2019 13.3x, 2020 11.3x, 2021 15.7x, 2022 18.0x, 2023 13.1x, 2024 13.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $86/share
+  Current $122 vs Updated EPP $86:  +41%  ⚠ far above floor — large drawdown room
+  Bear $49 vs Updated EPP $86:  -43%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility retail sales (GWh)                  -7.0      -12.0   BASE floor (vs +5 now)
+  Entergy Nuclear realized price              -2.0        n/r   BASE floor (not reported now)
+  Revenue growth                             -24.0      -27.8   BASE floor (vs +4 now)
+  EPS growth                                 -28.0      -32.3   BASE floor (vs +4 now)
+  Operating margin change                   -610.0      -45.0   BASE floor (vs -565 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.20 × (1+0.0%)² = $7.20
+  At 14x P/E (conservative):  $101/share
+  + Cumul. dividends (2yr):  +$9.31/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $101  (▼21 from $122)
+  Conservative total return:  -10% over 2yr  = -5%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (16.9x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2026E EPS of $8.04,
+  i.e. 5.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $87.10  –  $123.73  (at 95th pct of range)
+  Annual dividend:      $4.52/share  (yield 3.7%)
+  Realized vol (1yr):   19% annualized
+  Beta vs broad market: 0.32
+  1-sigma range (1yr):  $99  –  $145  ($122 ± 19%)
+  2-sigma range (1yr):  $77  –  $167
+  ────────────────────────────────────────────────────────────
+  Bear $49 requires:  ~3.2σ price move  (unusual — requires fundamental break)
+  A utility holding company with a 0.3 beta: the stock is +37% off its October
+  low while the Utility's retail GWh billed went from +1.4% (Q1 2024) to +5.0% (Q2 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.64  10.5x  $     49    11.1%      1.3%    +9.8pp  EPS -19.7%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        7.49  14.3x  $    107    38.8%      4.5%   +34.2pp  EPS +2.0%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        7.49  17.0x  $    127    42.1%     15.8%   +26.3pp  EPS +2.0%/yr (FY14-FY23 CAGR); P/E holds its 75th pct
+  XBULL       8.80  19.7x  $    173     8.0%     78.4%   -70.4pp  EPS +10.5%/yr (best 2-yr run FY14-FY23); P/E at its 90th pct
+
+  Proxy EV (2yr): $114  /  Market EV: $161  /  Current: $122
+  Conservative EV (2yr, ④): $101 + $9.31 divs = $110 total value
+  Downside (→ Bear $49): 59.8%   Upside (→ Bull $127): 4.2%   Ratio B 14.29x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $122 the market needs $161 in two years —
+  above the BULL case. That is a market composite of 3.73 against a model
+  read of 2.42: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      14.29x     +41%    -1.31  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.68x     +41%    -0.73  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +41%    -1.51  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          7.90x     +41%    -1.16  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         35.67x     +41%    -1.35  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            14.29x     +41%    -1.01  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                14.29x     +13%    -1.21  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   14.29x     +41%    -0.97  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 2024 print (late October or early November) — the next read on the Utility's retail sales (+5.0% now); no revenue guide in numbers to read it against
+  (2) Operating margin — -565.0bp in Q2 2024: fuel and purchased power, O&M, nuclear refueling outages and depreciation against revenue
+  (3) The FY24 EPS guidance ($7.05-7.35, Entergy Q2 2024 earnings release) — midpoint $7.20 anchors the multiple
+  (4) Entergy Wholesale Commodities' nuclear fleet's realized price — n/r in Q2 2024 (n/r: from the Q1 2023 release the earnings materials carry no EWC table (the business's wind down was completed in 2022 and its remaining activity is in Parent & Other)): the merchant nuclear business is gone, so the Utility's own load growth and rate cases carry the earnings
+  (5) Capital return at 17x — no repurchases of common stock, common stock issued $131M and common dividends $918M in 2023 (ET128 cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $86  |  ADD below ~$91  |  TRIM above $127
+════════════════════════════════════════════════════════════════════════
+

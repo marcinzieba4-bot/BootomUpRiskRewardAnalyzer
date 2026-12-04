@@ -4267,7 +4267,7 @@
    ],
    "groups_basis": "FY21 operating revenues by segment (ET126, the business segment note; Parent & Other the consolidated total less the two segments)",
    "margin_signal_name": "Operating margin change",
-   "why": "Entergy Corporation: 'Entergy operates primarily through two business segments: Utility and Entergy Wholesale Commodities.'; among its risk factors, 'Weather, economic conditions, technological developments, and other factors may have a material impact on electricity and gas usage and otherwise materially affect the Utility operating companies’ results of operations.' (its own FY2021 10-K, whose one use of 'cyclical' is about weather and economic conditions: 'Some of these factors are inherently cyclical or temporary in nature, such as the weather or economic conditions, and rarely have a long-lasting effect on Entergy’s operating results.'; read as not calling the business cyclical, so DURABLE stands)",
+   "why": "Entergy Corporation: 'Entergy operates primarily through two business segments:'; among its risk factors, 'Weather, economic conditions, technological developments, and other factors may have a material impact on electricity and gas usage and otherwise materially affect the Utility operating companies’ results of operations.' (its own FY2021 10-K, whose one use of 'cyclical' is about weather and economic conditions: 'Some of these factors are inherently cyclical or temporary in nature, such as the weather or economic conditions, and rarely have a long-lasting effect on Entergy’s operating results.'; read as not calling the business cyclical, so DURABLE stands)",
    "theme_note": "the FY2021 10-K does not contain the word 'cloud' (asserted)",
    "theme_reads": {
     "CLOUD": "the FY2021 10-K does not contain the word 'cloud' (asserted)",
@@ -4514,7 +4514,7 @@
    ],
    "groups_basis": "FY22 operating revenues by segment (ET127, the business segment note; Parent & Other the consolidated total less the two segments)",
    "margin_signal_name": "Operating margin change",
-   "why": "Entergy Corporation: 'Entergy operates primarily through two business segments: Utility and Entergy Wholesale Commodities.'; among its risk factors, 'Weather, economic conditions, technological developments, and other factors may have a material impact on electricity and gas usage and otherwise materially affect the Utility operating companies’ results of operations.' (its own FY2022 10-K, whose one use of 'cyclical' is about weather and economic conditions: 'Some of these factors are inherently cyclical or temporary in nature, such as the weather or economic conditions, and rarely have a long-lasting effect on Entergy’s operating results.'; read as not calling the business cyclical, so DURABLE stands)",
+   "why": "Entergy Corporation: 'Entergy operates primarily through two business segments:'; among its risk factors, 'Weather, economic conditions, technological developments, and other factors may have a material impact on electricity and gas usage and otherwise materially affect the Utility operating companies’ results of operations.' (its own FY2022 10-K, whose one use of 'cyclical' is about weather and economic conditions: 'Some of these factors are inherently cyclical or temporary in nature, such as the weather or economic conditions, and rarely have a long-lasting effect on Entergy’s operating results.'; read as not calling the business cyclical, so DURABLE stands)",
    "theme_note": "the FY2022 10-K does not contain the word 'cloud' (asserted)",
    "theme_reads": {
     "CLOUD": "the FY2022 10-K does not contain the word 'cloud' (asserted)",
@@ -12500,7 +12500,7 @@
    "doc": "Entergy UPSA complaint initial decision update",
    "eps_lo": 6.55,
    "eps_hi": 6.85,
-   "display": "'Based on this assumption, Entergy affirms its guidance and outlooks, as follows: •2023 adjusted earnings per share guidance range of $6.55 to $6.85; •adjusted earnings per share outlook ranges of $7.05 to $7.35 for 2024 and $7.50 to $7.90 for 2025; and •credit metrics, by December 31, 2023, within agency expectations or better for Moody’s CFO pre-working capital to debt and Standard & Poor’s FFO to debt.' '•2023 adjusted earnings per share guidance range of $6.55 to $6.85;'",
+   "display": "'Based on this assumption, Entergy affirms its guidance and outlooks, as follows:' '•2023 adjusted earnings per share guidance range of $6.55 to $6.85;'",
    "basis": "the company's adjusted EPS, which from 2023 excludes only listed adjustments, each a one-off (the release's own words on the potential adjustments quoted below; the EWC business's wind down was completed in 2022, so no business's results are removed): used (the ACN rule, as the operational ranges of 2007-2008 and 2012-2018); the 8-K affirms the range of the Q4 2022 release"
   },
   {

@@ -112,7 +112,7 @@ def quote(p, s):
 def sent(p, start):
     """The sentence of the filing that begins with `start` (a decimal point does not end it), quoted."""
     t = full(p)
-    if start.endswith((".", ";")):           # a whole sentence given
+    if start.endswith((".", ";", ":")):      # a whole sentence (or a list's lead-in) given
         return quote(p, start)
     m = re.search(re.escape(start) + r"(?:[^.]|\.(?=\d))*\.", t)
     assert m, (p, start)

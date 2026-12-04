@@ -108,8 +108,7 @@ NR_EDITS = [
     ("# and the report wording differ.\n",
      "# and the report wording differ.\n"
      "# This copy is the one used when the latest release does not report the merchant nuclear fleet's price\n"
-     "# (from the Q3 2022 release: Palisades, the last plant, shut down on 2022-05-20 and was sold in June 2022,\n"
-     "# and from the Q1 2023 release the earnings materials carry no EWC table): a figure the release does not\n"
+     "# (a dash for the quarter, or no fleet table): a figure the release does not\n"
      "# report stays None, scores BASE and prints \"n/r\" (not reported). Rules, thresholds and weights are those\n"
      "# of etr_engine.py.tmpl, line for line (the BKR bkr3, SPGI spgi2, SCHW schw2 and NEE nee2 encoding;\n"
      "# retro/README.md, \"ETR 2022-2026\").\n"),
