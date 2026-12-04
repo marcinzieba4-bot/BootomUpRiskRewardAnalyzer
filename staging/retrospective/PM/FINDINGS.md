@@ -170,3 +170,50 @@ What the outcomes suggest (hypotheses only):
   "at least", were RICH on 34 of 52 and trailed SPY by 28 points; the CHEAP calls of 2020 that came on FY19's .61 after the
   withdrawal and on the depressed Q2 2020 price rebounded strongly. A hypothesis for other tickers with one-sided guidance, never a
   rule change here.
+
+## PM 2022-2026 (HINDSIGHT: hypotheses, never inputs)
+
+Written after the 2022-2026 build, its validation, controls, scans and firewall were committed (retro/README.md, "PM 2022-2026"), from
+the 256 `outcome.json` files of 2022-01-07 to 2026-11-27 (computed 2026-12-04, serially, after the firewall, every price file checked to
+parse; Yahoo's prices end on 2026-12-03, so two-year horizons reach only the dates of 2022-2024 and one-year horizons those to late 2025).
+The 2008-2021 sections above were not opened while building this range. Tables from
+`python3 retro/generators/pm/findings_tables.py --from 2022-01-01 --to 2026-11-27` (medians; "vs SPY" is the excess over SPY's total
+return; horizons past the last price are left out).
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 31 | +9.0 | +11.1 | +53.0 | -5.4 | +87.8 | +24.9 | +18.4 | -22.0 | 22/31 |
+| FAIR | 13 | +75.8 | +64.2 | +82.7 | +38.3 | +101.1 | +39.2 | +67.5 | -22.0 | 1/11 |
+| RICH | 212 | +17.4 | -0.1 | +68.8 | +26.5 | +93.5 | +27.6 | +23.4 | -19.3 | 25/110 |
+| 2022 H1 | 25 | +2.5 | +6.5 | +4.9 | -20.8 | +75.0 | +32.7 | -7.5 | -23.5 | 16/25 |
+| 2022 H2 | 27 | +3.7 | -9.4 | +36.2 | -8.3 | +85.7 | +11.2 | +5.1 | -17.0 | 15/27 |
+| 2023 H1 | 26 | -0.1 | -25.5 | +72.9 | +33.0 | +95.0 | +22.2 | +23.9 | -13.8 | 6/26 |
+| 2023 H2 | 26 | +35.7 | +7.4 | +83.1 | +27.8 | +117.3 | +42.1 | +64.8 | -15.9 | 0/26 |
+| 2024 H1 | 26 | +75.4 | +64.5 | +91.5 | +57.0 | n/a | n/a | +74.9 | -22.0 | 11/26 |
+| 2024 H2 | 26 | +36.9 | +20.6 | +66.6 | +29.5 | n/a | n/a | +43.0 | -22.0 | 0/22 |
+| 2025 H1 | 26 | +10.4 | -8.7 | n/a | n/a | n/a | n/a | +19.0 | -22.0 | 0/0 |
+| 2025 H2 | 26 | +19.5 | +1.8 | n/a | n/a | n/a | n/a | +18.6 | -19.3 | 0/0 |
+| 2026 H1 | 26 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -14.9 | 0/0 |
+| 2026 H2 | 22 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -14.9 | 0/0 |
+| all | 256 | +17.0 | +2.1 | +69.0 | +26.5 | +91.0 | +27.1 | +23.4 | -19.3 | 48/152 |
+
+2-year scenario landing by class (dates with a 2-year horizon): CHEAP XBULL 11, BASE 9, BEAR 7, BULL 4; FAIR XBULL 8, BASE 2, BEAR 1;
+RICH XBULL 68, BULL 20, BASE 18, BEAR 4. Legacy tiers, median 2-year excess over SPY: BUY (29 dates) +33.8%, WATCHLIST (41) +18.6%,
+ACCUMULATE (37) +15.0%, AVOID (45) +26.5%. By year, median 2-year excess: 2022 CHEAP -7.5%, RICH -20.5%, FAIR -21.4% (3 dates); 2023
+RICH +32.9%, CHEAP +30.0% (3 dates); 2024 CHEAP +64.5%, FAIR +48.5%, RICH +33.0%.
+
+What the outcomes suggest (hypotheses only):
+- **A re-rating the window could not see.** From 2023 the stock outran the market by 28 to 57 points at two years while the method,
+  measuring the price against a ten-year window of 2012-2021 multiples (median 17.5x to 18.7x), called it RICH on 212 of 256 dates; RICH
+  hit its two-year call on 25 of 110 and landed in XBULL on 68. The re-rating came with the smoke-free mix (IQOS, then ZYN after the
+  Swedish Match acquisition), which none of the frozen 2004-2007 cigarette signals measures. A hypothesis about a mix shift the signal
+  set cannot represent, never a reason to retune this series.
+- **The ordering held within a year more than across years.** In 2022 CHEAP led RICH by 13 points at two years and in 2024 by 31, with
+  FAIR between; in 2023 the three CHEAP dates and the RICH dates were level. The level was the period's, as in 2018-2021: every class of
+  2022 trailed SPY, every class of 2023-2024 led it.
+- **The tiers did not rank.** BUY led (+33.8%), but AVOID (+26.5%) beat WATCHLIST and ACCUMULATE: the tier adds the EPP floor and
+  scenario spread to the class, and in a re-rating both read the same rising price as overvaluation.
+- **The 2023 margin guide marked a trough, not a trend.** The 2023 dates carried the forecast's 50-150 basis point margin decline as a
+  -2.7%/yr step in BASE (new in this batch) and were RICH on 48 of 52; they trailed SPY by 8.5 points at one year and led it by 33 at two.
+  Whether a guided step that annualises a one-year decline over the two-year horizon misreads troughs is testable only offline (no
+  margin step moves 17 classes, all in 2022-2023); not to be folded back.

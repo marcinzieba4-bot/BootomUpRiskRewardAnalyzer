@@ -82,6 +82,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 PM           # PM 2010-2013: also a planted 8-K guide revision, repurchase program and theme reading
     python3 retro/tools/firewall.py 2018-01-01 PM           # PM 2014-2017: also planted revenue words, heated tobacco units and the 2015 themes' readings
     python3 retro/tools/firewall.py 2022-01-01 PM           # PM 2018-2021: also a planted 8-K bound with a net revenue growth guide and the EV and CRYPTO readings
+    python3 retro/tools/firewall.py 2026-11-28 PM           # PM 2022-2026: also a planted margin step guide, volume and excise notes and the GENAI and GLP1 readings
     python3 retro/tools/firewall.py 2019-07-26 DOW          # the DOW gate, and from 2019-07-26 its models (retro/README.md, "DOW")
     python3 retro/tools/firewall.py 2024-09-12 DOW          # DOW 2022-2026: also a planted revenue level and the vintages' theme words
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
@@ -1467,6 +1468,11 @@ if TICKER == "PM":   # the gate's test and the models' (the PYPL encoding; retro
         f["guides"].append({"published": later, "source": last["source"], "fy": int(later[:4]), "eps": None, "eps_bound": "PLANTED",
                             "basis": "reported", "quotes": ["PLANTED"], "rev_growth": [-40.0, -30.0], "rev_quote": "PLANTED"})
         for th in ("EV", "CRYPTO"):
+            f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
+        # (PM 2022-2026) an adjusted operating income margin step guide, the volume and excise notes and the readings of GENAI and GLP1
+        last["guide"].update(margin_step_bp=[-900, -800], margin_quote="PLANTED")
+        last.update(vol_note="PLANTED", excise_note="PLANTED")
+        for th in ("GENAI", "GLP1"):
             f["theme_reads"].append({"theme": th, "published": later, "source": last["source"], "reading": "PLANTED"})
         with open(FACTS, "w", encoding="utf-8") as fh:
             json.dump(f, fh, indent=1)
