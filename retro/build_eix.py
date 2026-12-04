@@ -60,6 +60,13 @@ through templates/eix2_engine.py.tmpl, which names them) and the guides are GAAP
 full year's EPS stands (FY2018 also had none: 'guide_words'). The Q3 2019 release prints the nine months only, so its quarter is the
 same-evening 10-Q's ('figures_source'). EV (2020-01-01) and CRYPTO (2020-10-21) are read on each 10-K's words, out of scope.
 
+2022-2026 (retro/README.md, "EIX 2022-2026"): the same rules on the FY2021-FY2025 10-Ks (Item 6 reserved: three statement years each, the
+rest carried), the twenty releases of Q4 2021 to Q3 2026 and the 8-K of 2025-12-18. The amortization stays non-core, so GAAP basic EPS
+stands and no range gives a field. Each year faces the one-off tests on its Q4 release's non-core items less the amortization: FY2021
+and FY2022 are distorted ('eps_excluded', their reasons printed beside EPS_FIRST_EXCLUDED, their days out of the window), so FY20's EPS
+stands to the FY2023 10-K. From Q4 2022 the Q4 releases print years only: the quarter is the year less the Q3 release's nine months
+('figures_source'). GENAI (2022-11-30) and GLP1 (2023-08-08) are read on each 10-K's words, out of scope.
+
 Output goes to staging/retrospective/EIX until the series is added to the archive (--out archive/retrospective/EIX).
 
 Usage
@@ -350,7 +357,11 @@ def build(as_of, facts, raw, spx, engine, out):
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"],
                                        ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV"],    # (EIX 2018-2021)
-                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]), \
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO",    # (EIX 2022-2026)
+                                        "GENAI"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI",
+                                        "GLP1"]), \
         (as_of, "a live theme needs its scope reading for EIX first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
@@ -383,12 +394,18 @@ def build(as_of, facts, raw, spx, engine, out):
                     f"10-K names electric vehicles among the technologies the utility's grid serves ('{tq['EV_words']}') (text only)")
         if "CRYPTO" in keys:  # (EIX 2018-2021) CRYPTO's payments networks, banks and exchanges
             why += f"; CRYPTO's payments networks, banks and exchanges are out of scope ({tq['CRYPTO_absent']})"
+        if "GENAI" in keys:   # (EIX 2022-2026) GENAI's software seats, IT services and content: an electric utility sells none
+            why += f"; GENAI's software seats, IT services, BPO hours and content are out of scope ({tq['GENAI_text']}; text only)"
+        if "GLP1" in keys:    # (EIX 2022-2026) GLP1's snacks, beverages and devices
+            why += f"; GLP1's snacks, beverages and medical devices are out of scope ({tq['GLP1_absent']})"
         theme_summary = ("no theme in the registry is live for an electric utility holding company on this date (CLOUD and OFFSHORE are "
                          "scoped to IT" + (", ECOMMERCE to retail" if len(live) > 2 else "")
                          + (", STREAMING to TV" if "STREAMING" in keys else "")
                          + (", ENERGY_TRANSITION to reserves and refining" if "ENERGY_TRANSITION" in keys else "")
                          + (", EV to ICE powertrains and fuel retail" if "EV" in keys else "")
-                         + (", CRYPTO to payments and banks" if "CRYPTO" in keys else "") + ")")
+                         + (", CRYPTO to payments and banks" if "CRYPTO" in keys else "")
+                         + (", GENAI to software, IT services and content" if "GENAI" in keys else "")      # (EIX 2022-2026)
+                         + (", GLP1 to snacks, beverages and devices" if "GLP1" in keys else "") + ")")
     if "Edison Mission Group" not in h["business_line"]:     # (EIX 2010-2013) the FY2012 vintage: EME deconsolidated
         key_tail = ("SCE's rate-regulated earnings carry the cash; EME, deconsolidated in\n"
                     "  its Chapter 11, no longer reports (EMG n/r).")
@@ -435,6 +452,8 @@ def build(as_of, facts, raw, spx, engine, out):
     rev = {int(k): v for k, v in h["revenue_usd_b"].items()}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
+    # (EIX 2022-2026) a year excluded by the one-off tests (FY2021, FY2022): its reason, beside the first excluded year's
+    first_excl = "; ".join([x for x in [first_excl] if x] + [f"excluded {t}" for _, t in sorted(h.get("eps_excluded", {}).items())])
     gaap_note = ", ".join(f"{y} ${v:.2f}" if v >= 0 else f"{y} $({-v:.2f})" for y, v in sorted(h["eps_gaap"].items()))
     activity = (f"Activity: {latest['sales_note']}; {latest['sce_note']}; {latest['emg_note']}; {latest['margin_note']}; "
                 f"{latest['cash_note']}; EPS {latest['eps_note']}"

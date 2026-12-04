@@ -4484,6 +4484,18 @@
     "note": "California's 2019 wildfire fund (EIX); the earliest file date in EDGAR full-text search results for filings under CIK 827052 (from 2001; none before it in a search ending the day before); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
    },
    {
+    "term": "Eaton Fire",
+    "first_seen": "2025-02-27",
+    "approx": true,
+    "note": "the January 2025 Southern California wildfire (EIX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 827052 (from 2001; 39 hits, none before it in a search to 2026-12-03); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Wildfire Recovery Compensation Program",
+    "first_seen": "2025-07-31",
+    "approx": true,
+    "note": "SCE's 2025 direct compensation program for the Eaton Fire (EIX 2022-2026); the earliest file date in EDGAR full-text search results for filings under CIK 827052 (from 2001; 26 hits, none before it in a search to 2026-12-03); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
     "term": "Vulcan Way of Selling",
     "first_seen": "2019-09-17",
     "approx": true,
