@@ -1,0 +1,267 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AWK",
+ "company": "American Water Works Company, Inc.",
+ "as_of": "2020-01-17",
+ "price_date": "2020-01-17",
+ "price": 130.44,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); regulated water utility signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY18 history (AW84, the 10-K): the 10-K does not use the word 'cyclical' (asserted), so the kind is DURABLE (label only; the LLY, AMD and DOW rule): a regulated water and wastewater utility, 'The operations of our Regulated Businesses are generally subject to economic regulation by PUCs in the state in which they operate, with the primary responsibility of the PUCs to promote the overall public interest by balancing the interest of customers and utility investors.' Its revenue rests on usage and rates: 'In addition, billings permitted by state PUCs typically are, to a considerable extent, based on the volume of water usage in addition to a minimum base rate.' and weather: 'Weather that is hotter and drier than average generally increases operating revenues, whereas, weather that is cooler and/or wetter than average generally serves to suppress customer water demand and can reduce water operating revenues.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a water utility (the 10-K: OFFSHORE: the 10-K's one 'outsource' is American Water's own use of vendors: 'In many cases, we outsource administration of certain functions to vendors that could be targets of cyber attacks.' (no 'offshore', asserted): out of scope; CLOUD: the 10-K's cloud words are an accounting standard it lists, 'Implementation Costs Incurred in a Cloud Computing Arrangement that is a Service Contract': out of scope; ECOMMERCE: the 10-K does not use the words 'e-commerce' or 'ecommerce' (asserted): out of scope; STREAMING: the 10-K does not use the word 'streaming' (asserted): out of scope; ENERGY_TRANSITION: American Water holds no oil, gas or coal reserves and no refinery; its exposure is water services for gas producers, 'Keystone Clearwater Solutions, LLC (“Keystone”), which provides customized water transfer services for shale natural gas exploration and production companies.', a service provider's (the BKR, TRGP and OKE reading), and its greenhouse gas words are its own emissions: 'Lowered our greenhouse gas emissions through December 31, 2017 by approximately 31% since our base year of 2007 with a goal of reducing 40% by 2025.': out of scope; EV: the 10-K does not use the words 'electric vehicle' (asserted): out of scope (no fuel, car or parts business))",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY18 history (AW84, the 10-K): the 10-K does not use the word 'cyclical' (asserted), so the kind is DURABLE (label only; the LLY, AMD and DOW rule): a regulated water and wastewater utility, 'The operations of our Regulated Businesses are generally subject to economic regulation by PUCs in the state in which they operate, with the primary responsibility of the PUCs to promote the overall public interest by balancing the interest of customers and utility investors.' Its revenue rests on usage and rates: 'In addition, billings permitted by state PUCs typically are, to a considerable extent, based on the volume of water usage in addition to a minimum base rate.' and weather: 'Weather that is hotter and drier than average generally increases operating revenues, whereas, weather that is cooler and/or wetter than average generally serves to suppress customer water demand and can reduce water operating revenues.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail': none names a water utility (the 10-K: OFFSHORE: the 10-K's one 'outsource' is American Water's own use of vendors: 'In many cases, we outsource administration of certain functions to vendors that could be targets of cyber attacks.' (no 'offshore', asserted): out of scope; CLOUD: the 10-K's cloud words are an accounting standard it lists, 'Implementation Costs Incurred in a Cloud Computing Arrangement that is a Service Contract': out of scope; ECOMMERCE: the 10-K does not use the words 'e-commerce' or 'ecommerce' (asserted): out of scope; STREAMING: the 10-K does not use the word 'streaming' (asserted): out of scope; ENERGY_TRANSITION: American Water holds no oil, gas or coal reserves and no refinery; its exposure is water services for gas producers, 'Keystone Clearwater Solutions, LLC (“Keystone”), which provides customized water transfer services for shale natural gas exploration and production companies.', a service provider's (the BKR, TRGP and OKE reading), and its greenhouse gas words are its own emissions: 'Lowered our greenhouse gas emissions through December 31, 2017 by approximately 31% since our base year of 2007 with a goal of reducing 40% by 2025.': out of scope; EV: the 10-K does not use the words 'electric vehicle' (asserted): out of scope (no fuel, car or parts business)). durable franchise (obsolescence risk 2/5); price rich; +101% to EPP floor; model-vs-market gap -1.78; conservative 2yr -40%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 64.8,
+  "epp_gap_pct": 101.3,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.2,
+  "sca": -0.014,
+  "adj_composite": 1.986,
+  "market_composite": 3.77,
+  "adj_gap": -1.78,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -40.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.6,
+    "pe": 15.9,
+    "price": 57,
+    "desc": "EPS +0.0%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.82,
+    "pe": 20.2,
+    "price": 77,
+    "desc": "EPS +3.0%/yr (Q3 operating revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.47,
+    "pe": 26.0,
+    "price": 116,
+    "desc": "EPS +11.4%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.18,
+    "pe": 29.1,
+    "price": 151,
+    "desc": "EPS +19.9%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.72,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.48,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 72.5,
+   "adj_gap": -1.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 101.3,
+   "adj_gap": -1.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -40.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AWK (retrospective, 2020-01-17) ✕ AVOID — Ratio B infx (56.3% downside to Bear $57 / +-11.1% upside to Bull $116) | Adj composite 1.99 vs market 3.77: gap -1.78 [OVERVALUED] | +101% above the EPP floor $65 (18x FY19E $3.60) | Conservative 2-yr case: -40.5% total (-20.2%/yr) | At 36.2x FY19E the 15% hurdle price $173 sits above the BULL case; operating revenues +3.8% and the O&M gap -2.5pp in Q3 2019, forward revenues +3.8% (no FY19 revenue guide in numbers, Q3 2019 operating revenues as reported); no theme in the registry is live for a water utility on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "AW84",
+   "published": "2019-02-20",
+   "filed": "2019-02-19 16:32 ET (after the close)",
+   "accession": "0001410636-19-000041",
+   "title": "American Water Works Company, Inc. Form 10-K for the year ended December 31, 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000141063619000041/a12312018-awkx10kdocument",
+   "supports": "Item 6's selected financial data 2014-2018, the statements of operations 2016-2018, the segment revenues, the business and risk-factor words"
+  },
+  {
+   "id": "AW13",
+   "published": "2009-02-26",
+   "filed": "2009-02-25 20:29 ET (after the close)",
+   "accession": "0001193125-09-037732",
+   "title": "American Water fourth quarter 2008 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509037732/dex991",
+   "supports": "Q4 2008 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the company's EPS excluding the impairment charge, cash and cash equivalents"
+  },
+  {
+   "id": "AW20",
+   "published": "2010-03-01",
+   "filed": "2010-03-01 07:01 ET (before the open)",
+   "accession": "0001193125-10-043731",
+   "title": "American Water fourth quarter 2009 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312510043731/dex991",
+   "supports": "Q4 2009 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  {
+   "id": "AW57",
+   "published": "2015-02-25",
+   "filed": "2015-02-24 16:30 ET (after the close)",
+   "accession": "0001564590-15-000893",
+   "title": "American Water fourth quarter 2014 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000156459015000893/awk-ex991_201502247",
+   "supports": "Q4 2014 operating revenues, operation and maintenance, operating income, interest, income before income taxes, EPS and shares (the consolidated statement of operations, the year-ago quarter as the release shows it), the EPS guide, the dividend"
+  },
+  {
+   "id": "AW70",
+   "published": "2017-02-22",
+   "filed": "2017-02-21 16:50 ET (after the close)",
+   "accession": "0001564590-17-001903",
+   "title": "American Water fourth quarter 2016 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000156459017001903/awk-ex991_6",
+   "supports": "Q4 2016 operating revenues, operation and maintenance, operating income, interest, income before income taxes, EPS and shares (the consolidated statement of operations, the year-ago quarter as the release shows it), the EPS guide, the dividend"
+  },
+  {
+   "id": "AW78",
+   "published": "2018-02-21",
+   "filed": "2018-02-20 16:44 ET (after the close)",
+   "accession": "0001410636-18-000077",
+   "title": "American Water fourth quarter 2017 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000141063618000077/ex991-12312017q4pressrelea",
+   "supports": "Q4 2017 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (the consolidated statement of operations, the year-ago quarter as the release shows it), the EPS guide, the dividend"
+  },
+  {
+   "id": "AW85",
+   "published": "2019-02-20",
+   "filed": "2019-02-19 16:43 ET (after the close)",
+   "accession": "0001410636-19-000047",
+   "title": "American Water fourth quarter 2018 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000141063619000047/ex991-12312018q4pressrelea",
+   "supports": "Q4 2018 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (the consolidated statement of operations, the year-ago quarter as the release shows it), the EPS guide, the dividend"
+  },
+  {
+   "id": "AW87",
+   "published": "2019-05-02",
+   "filed": "2019-05-01 16:09 ET (after the close)",
+   "accession": "0001410636-19-000081",
+   "title": "American Water first quarter 2019 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000141063619000081/ex991-3312019q1pressrelease",
+   "supports": "Q1 2019 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (the consolidated statement of operations, the year-ago quarter as the release shows it), the EPS guide, the dividend"
+  },
+  {
+   "id": "AW88",
+   "published": "2019-08-01",
+   "filed": "2019-07-31 16:38 ET (after the close)",
+   "accession": "0001410636-19-000148",
+   "title": "American Water second quarter 2019 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000141063619000148/ex991-6302019q2pressre",
+   "supports": "Q2 2019 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (the consolidated statement of operations, the year-ago quarter as the release shows it), the EPS guide, the dividend"
+  },
+  {
+   "id": "AW89",
+   "published": "2019-10-31",
+   "filed": "2019-10-30 16:39 ET (after the close)",
+   "accession": "0001410636-19-000160",
+   "title": "American Water third quarter 2019 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000141063619000160/ex991-9302019q3pressre",
+   "supports": "Q3 2019 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (the consolidated statement of operations, the year-ago quarter as the release shows it), the EPS guide, the dividend"
+  },
+  {
+   "id": "AW90",
+   "published": "2019-12-11",
+   "filed": "2019-12-10 16:08 ET (after the close)",
+   "accession": "0001193125-19-310224",
+   "title": "American Water announces next year's earnings guidance and its investor day, affirms the current year's (8-K of 2019-12-10 after the close, Items 7.01 and 8.01, exhibit 99.3, the press release, and 99.2, the slides)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312519310224/d832900dex993",
+   "supports": "the EPS guide (a numeric range or words; no revenue or margin guide in numbers)"
+  },
+  {
+   "id": "Y0",
+   "published": "2020-01-17",
+   "title": "Yahoo Finance daily prices, American Water Works Company, Inc. (NYSE: AWK) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AWK/history",
+   "supports": "close $130.44 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from the listing (2010-01-19)"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2025 after 2020 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-04"
+}

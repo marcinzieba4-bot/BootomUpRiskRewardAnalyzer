@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AWK  ·  American Water Works Company, Inc.  ·  $115.09  ·  RETROSPECTIVE as of 2019-07-26
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.38  [OVERVALUED]
+  Point-in-time: 9 sources, latest published 2019-07-26; latest print Q1 2019 (2019-05-02)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Regulated Businesses      $   3.164  $ 3.164  $ 3.464    +0.000    +0.300
+    +0.9% revenues in FY2018
+  Market-Based Businesses   $   0.510  $ 0.510  $ 0.558    +0.000    +0.048
+    +12.8% revenues in FY2018
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   3.674  $ 3.674  $ 4.022    +0.000    +0.348
+  FY2019E = FY18 $3.440B × (1 + 6.8%: no FY19 revenue guide in numbers, Q1 2019 operating revenues as reported, applied to the year); split pro rata to FY2018 operating revenues by segment (AW84; before inter-segment eliminations)
+  Q1 2019 (2019-05-02): operating revenues $0.813B +6.8%; O&M gap -1.6pp, interest gap +3.9pp;
+  operating margin ex impairment 29.27% (+75.9bp); pre-tax margin ex impairment 18.70% (+29.9bp); EPS $0.61 vs $0.59 (the company's adjusted diluted EPS, excluding only listed one-offs (its reconciliation))
+  Activity: operating revenues $813.0M vs $761.0M; operation and maintenance $365.0M vs $347.0M; impairment charge $0.0M vs $0.0M; interest, net $93.0M vs $84.0M; income (loss) before income taxes $152.0M vs $140.0M; GAAP diluted EPS 0.62 vs 0.59
+  FY19: EPS guide $3.54-$3.64 (AW87, 2019-05-02: 'Excluding the benefit noted the EPS table above, the company's 2019 adjusted (non-GAAP) earnings guidance range is $3.54 - $3.64 per diluted share.'; adjusted: without the Freedom Industries liability reduction, beside the GAAP $3.55-$3.65 with them (the figure excluding the announced one-offs where a filing gives both: the ACN, PG and AXP rule)); no revenue or margin guide in numbers (BASE takes Q1 2019 operating revenue growth as reported)
+
+  FY2019E EPS check:  $3.674B × 24.5% pre-tax × (1−28.1%) ÷ 0.181B  =  $3.58  (FY2019E: the guide's midpoint $3.59 ($3.54-$3.64, AW87, 2019-05-02))
+  FY2021E BEAR check: $3.674B × 24.5% ÷ 0.184B  =  $3.53  (scenario $3.59)
+  FY2021E BULL check: $4.022B × 24.9% ÷ 0.184B  =  $3.92  (scenario $4.45)
+  Every 1pp of pre-tax margin ≈ $0.15 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Operating revenue growth           -10.0%   ≥-2.0%    ≥6.0%    ≥7.0%     +6.8%  ▲ BULL  ███░
+  O&M growth less revenue growth     +2.0pp   ≤1.0pp   ≤0.0pp  ≤-4.0pp    -1.6pp  ▲ BULL  ███░
+  Op. margin ex impairment change   -420.0bp  ≥-200.0bp  ≥20.0bp  ≥180.0bp   +75.9bp  ▲ BULL  ███░
+  Interest growth less revenue      +11.0pp   ≤8.0pp   ≤5.0pp  ≤-28.0pp    +3.9pp  ▲ BULL  ███░
+  Pre-tax margin ex imp. change     -630.0bp  ≥-260.0bp  ≥120.0bp  ≥610.0bp   +29.9bp  ◦ BASE  ██░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.70 / 4.00
+  Market composite:   3.93 / 4.00  (back-solved from $115 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj -0.20  →  Adj composite 2.55  →  Gap -1.38  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 operating revenues +2.5%; Q1 operating revenues +6.8%, operating margin ex impairment 29.3%  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 32.1x FY19E vs a 19.5x 10-yr median (99th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY19 revenue guide in numbers, Q1 2019 operating revenues as reported +6.8% vs a 4.5% 9-yr median  (+0.23 × 20%  =  +0.046)
+    +  Cash and cash equivalents $0.063B (Q1 2019 release), dividend $2.00 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Operating revenue growth             +6.8%    -10.0%  -16.8%  Rate relief stalls and wet weather cu…
+  O&M growth less revenue growth      -1.6pp    +2.0pp  +3.6pp  Costs outrun rates: regulatory lag
+  Op. margin ex impairment change    +75.9bp  -420.0bp  -495.9bp  Rate cases fall short of costs
+  Interest growth less revenue        +3.9pp   +11.0pp  +7.1pp  Debt-funded capex outruns rate base r…
+  Pre-tax margin ex imp. change      +29.9bp  -630.0bp  -659.9bp  Costs and interest outrun rate relief
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a reg…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$66  (model)  /  $57 (defined)
+  Bear probability (proxy model):  6.0%
+
+  KEY TRIGGER: operating revenue growth went from +3.5% (Q4 2018) to +6.8% (Q1 2019);
+  the bear case needs the O&M gap (-1.6pp now) and the pre-tax
+  margin ex impairment (+30bp now) to give way as well. Rate cases set revenue, weather sets usage, and the goodwill
+  left from RWE's 2003 purchase can be written down again.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.59  (FY2019E: the guide's midpoint $3.59 ($3.54-$3.64, AW87, 2019-05-02))
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2009 15.2x, 2010 13.6x, 2011 14.7x, 2012 14.9x, 2013 16.9x, 2014 16.9x, 2015 18.4x, 2016 20.9x, 2017 23.3x, 2018 23.0x, 2019 24.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $57/share
+  Current $115 vs Updated EPP $57:  +100%  ⚠ far above floor — large drawdown room
+  Bear $57 vs Updated EPP $57:  -1%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Operating revenue growth                    -2.0       -8.8   BASE floor (vs +7 now)
+  O&M growth less revenue growth               1.0       +2.6   BASE floor (vs -2 now)
+  Op. margin ex impairment change           -200.0     -275.9   BASE floor (vs +76 now)
+  Interest growth less revenue                 8.0       +4.1   BASE floor (vs +4 now)
+  Pre-tax margin ex imp. change             -260.0     -289.9   BASE floor (vs +30 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.59 × (1+4.0%)² = $3.89
+  At 19x P/E (conservative):  $74/share
+  + Cumul. dividends (2yr):  +$4.12/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $74  (▼41 from $115)
+  Conservative total return:  -32% over 2yr  = -16%/yr
+
+  4.0% EPS growth is what is left once the premium multiple (32.1x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2021E EPS of $5.84,
+  i.e. 27.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $85.88  –  $119.30  (at 87th pct of range)
+  Annual dividend:      $2.00/share  (yield 1.7%)
+  Realized vol (1yr):   17% annualized
+  Beta vs broad market: 0.27
+  1-sigma range (1yr):  $96  –  $134  ($115 ± 17%)
+  2-sigma range (1yr):  $77  –  $154
+  ────────────────────────────────────────────────────────────
+  Bear $57 requires:  ~3.0σ price move  (unusual — requires fundamental break)
+  A regulated water and wastewater utility with a 0.3 beta: the stock is +34% off its September
+  low while operating revenue growth went from +3.5% (Q4 2018) to +6.8% (Q1 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.59  15.8x  $     57     6.0%      1.2%    +4.7pp  EPS +0.0%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        4.04  19.5x  $     79    20.8%      4.3%   +16.5pp  EPS +6.0%/yr (Q1 operating revenues + margin + buyback); P/E at its 10-yr median
+  BULL        4.45  25.4x  $    113    61.6%     15.0%   +46.6pp  EPS +11.4%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.16  27.3x  $    141    11.6%     79.5%   -67.8pp  EPS +19.9%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $106  /  Market EV: $133  /  Current: $115
+  Conservative EV (2yr, ④): $74 + $4.12 divs = $78 total value
+  Downside (→ Bear $57): 50.5%   Upside (→ Bull $113): -1.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $115 the market needs $152 in two years —
+  above the BULL case. That is a market composite of 3.93 against a model
+  read of 2.55: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +100%    -1.38  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     9.15x    +100%    -1.01  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +100%    -1.22  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                         62.74x    +100%    -1.20  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +100%    -1.20  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +100%    -1.08  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +69%    -1.28  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +100%    -1.38  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q2 2019 release — the next read on operating revenues (+6.8% now) and the O&M gap (-1.6pp now)
+  (2) Margins ex impairment — operating +75.9bp and pre-tax +29.9bp in Q1 2019: rate relief, weather, costs and interest
+  (3) The FY19 outlook — no FY19 revenue guide in numbers, Q1 2019 operating revenues as reported
+  (4) Rate relief against costs — O&M -1.6pp and interest +3.9pp against revenue growth in Q1 2019: the regulatory lag
+  (5) Capital return at 32x — a $2.00 dividend a year; no share repurchases; new shares reach BASE through the diluted share count: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $57  |  ADD below ~$67  |  TRIM above $113
+════════════════════════════════════════════════════════════════════════
+
