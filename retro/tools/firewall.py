@@ -87,6 +87,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 PG           # the PG series (The Procter & Gamble Company) in staging/retrospective (retro/README.md, "PG")
     python3 retro/tools/firewall.py 2018-01-01 PG           # PG 2014-2017: also planted theme readings, a diluted-only growth range and organic sales words
     python3 retro/tools/firewall.py 2022-01-01 PG           # PG 2018-2021: also planted EV and CRYPTO readings on the later vintage
+    python3 retro/tools/firewall.py 2026-11-28 PG           # PG 2022-2026: also planted GENAI and GLP1 readings and a diluted-only range's reading
     python3 retro/tools/firewall.py 2010-01-01 MNST         # the MNST series (Hansen Natural Corporation, HANS) in staging/retrospective (retro/README.md, "MNST")
     python3 retro/tools/firewall.py 2014-01-01 MNST         # MNST 2010-2013 (Monster Beverage Corporation, MNST, from 2012; retro/README.md, "MNST 2010-2013")
     python3 retro/tools/firewall.py 2010-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective
@@ -316,7 +317,8 @@ EPS range (with a diluted range beside it), organic sales range, net sales range
 words for every fiscal year and quarter guided before CUTOFF and the cutoff's and the next, a later restatement of every year, and a later
 Q4 print with absurd fiscal-year actuals for the year after the latest vintage (PG 2008-2009), and a later vintage's planted readings of
 every registry theme, a diluted-only EPS growth range, organic sales words and EPS words with diluted words beside them (PG 2014-2017), and
-the later vintage's planted EV and CRYPTO readings (PG 2018-2021); MNST: the NFLX plants (a print whose net and gross sales, promotional allowances,
+the later vintage's planted EV and CRYPTO readings (PG 2018-2021), and its planted GENAI and GLP1 readings and a diluted-only growth
+range with a planted reading (PG 2022-2026); MNST: the NFLX plants (a print whose net and gross sales, promotional allowances,
 margins, operating expense gap, quarter EPS, cash, investments, notes and raw figures are absurd, with absurd full-year actuals for the
 year after the latest vintage or Q4 print before CUTOFF, a later vintage of the other kind with every text and figure the models quote
 planted, a later repurchase fact and a later no-guide fact; the generic guide and dividend, which its builder refuses from their
@@ -3168,8 +3170,10 @@ try:
                  eps_sources={**v["eps_sources"], "2099": last["source"]}, revenue_sources={**v["revenue_sources"], "2099": last["source"]},
                  shares_sources={**v["shares_sources"], "2099": last["source"]},
                  theme_note="PLANTED",      # (PG 2010-2013) the later vintage's reading of the live themes
-                 # (PG 2014-2017) the later vintage's reading of every registry theme, printed once live; (PG 2018-2021) EV and CRYPTO too
-                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")})
+                 # (PG 2014-2017) the later vintage's reading of every registry theme, printed once live; (PG 2018-2021) EV and CRYPTO too;
+                 # (PG 2022-2026) GENAI and GLP1 too
+                 theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI",
+                                                     "GLP1")})
         fys = sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1})
         for y in fys:
             base = {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED"}
@@ -3188,6 +3192,9 @@ try:
                             # diluted words beside them
                             {**base, "kind": "eps", "eps_guide": [0.0095, 0.0098], "basis": "GAAP", "eps_growth": [-5, -2],
                              "growth_base": 0.01, "growth_note": "PLANTED", "note": "PLANTED"},
+                            # (PG 2022-2026) a diluted-only growth range on a planted base with its planted reading
+                            {**base, "kind": "eps", "eps_guide": [0.0092, 0.0093], "basis": "GAAP", "eps_growth": [-8, -7],
+                             "growth_base": 0.01, "growth_note": "PLANTED", "basis_why": "PLANTED"},
                             {**base, "kind": "fy_org_words", "why": "PLANTED"},
                             {**base, "kind": "eps_words", "why": "PLANTED", "gaap_words": "PLANTED"}]
             for q in (1, 2, 3, 4):
