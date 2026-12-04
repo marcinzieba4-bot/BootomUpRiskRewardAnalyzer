@@ -52446,7 +52446,12 @@ Controls and checks (before any outcome):
   its first run found the listing note (dated 2007-07-31) naming the 8-K12B of 2007-11-16, a text leak, fixed before any validation
   output was kept or any outcome computed; then 0 in 53 facts. `selftext.py`: 1 miss in 328 tokens, "CIK" (a method word in the
   successor note).
-- **Firewall** FIREWALL_PLACEHOLDER
+- **Firewall** (`firewall.py` at 2008-01-11, 2008-02-14, 2008-02-29, 2008-05-06, 2008-08-06, 2008-11-06, 2009-02-10, 2009-03-02,
+  2009-05-05, 2009-06-11, 2009-08-04, 2009-11-03 and 2010-01-01, run after the build, validation outputs and README section were
+  committed and pushed, before any outcome): 0 files changed and 0 models with planted text at every cutoff (1 to 105 dates each). The
+  plants: a print with absurd figures and notes; a later vintage whose every text and figure is planted, excluding a year; a later EPS
+  range, withdrawal and words for every year guided before the cutoff and the cutoff's year and the next; a later Q4 print with absurd
+  full-year actuals; a later split, listing, successor issuer, company name and dividend; and prices from the cutoff multiplied by 10.
 
 Seen in the build (method behaviour, not tuned). **CHEAP 36, RICH 68, FAIR 1 of 105 dates** (BUY 36, AVOID 65, WATCHLIST 3, ACCUMULATE 1).
 The ten-year window holds 1998-2007's own P/E (median 18.6x on 2008-01-04, 19.8x by 2009-12-31). CHEAP and BUY on every date to
