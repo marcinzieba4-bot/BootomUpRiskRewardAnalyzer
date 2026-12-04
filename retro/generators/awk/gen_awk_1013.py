@@ -186,8 +186,8 @@ REL = [  # sid, accession, fy, q (None: not a print), title
     ("AW48", "0001193125-13-383923", None, None, "Form 8-K of 2013-09-30 (Item 7.01, exhibit 99.1): slide 'Earnings Per Share "
                                                  "Reconciliation & Guidance'"),
     ("AW49", "0001193125-13-430157", 2013, 3, None),
-    ("AW50", "0001193125-13-475415", None, None, "American Water announces 2014 earnings guidance (8-K of 2013-12-17, Items 2.02 and 7.01, "
-                                                 "exhibits 99.1 and 99.2)"),
+    ("AW50", "0001193125-13-475415", None, None, "American Water earnings guidance press release and investor day slides (8-K of "
+                                                 "2013-12-17, Items 2.02 and 7.01, exhibits 99.1 and 99.2)"),
 ]
 QN = ["first", "second", "third", "fourth"]
 P = {}
@@ -536,7 +536,7 @@ G = [  # sid, fy, kind, lo, hi, quote, basis/why
     ("AW48", 2013, "range", 2.15, 2.25, "2013E (1) EPS from Continuing Operations $(1.31) $1.46 $1.76 $2.11 $2.15-$2.25",
      "the slide's 2013E with its footnote, '(1) Excludes premium paid over par and other charges related to the recently announced "
      "tender offer by American Water’s finance subsidiary, American Water Capital Corp., for up to $300 million of its 6.085% Senior "
-     "Notes due 2017.': the range now excludes the tender offer charges (the 8-K of 2013-09-10)"),
+     "Notes': the range now excludes the tender offer charges (the 8-K of 2013-09-10)"),
     ("AW49", 2013, "range", 2.17, 2.22, "American Water estimates its 2013 adjusted earnings per share (EPS) will be in the range of $2.17 to "
                                        "$2.22, based on the company’s performance year-to-date.",
      "adjusted: without the approximate $0.14 one-time tender offer charge, the only range the release gives (the figure excluding an "

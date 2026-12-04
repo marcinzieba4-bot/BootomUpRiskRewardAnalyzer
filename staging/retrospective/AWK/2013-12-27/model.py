@@ -87,7 +87,7 @@ SOURCES = [
         "published": "2013-12-17",
         "filed": "2013-12-17 09:11 ET (before the open)",
         "accession": "0001193125-13-475415",
-        "title": "American Water announces 2014 earnings guidance (8-K of 2013-12-17, Items 2.02 and 7.01, exhibits 99.1 and 99.2)",
+        "title": "American Water earnings guidance press release and investor day slides (8-K of 2013-12-17, Items 2.02 and 7.01, exhibits 99.1 and 99.2)",
         "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312513475415/d645010dex991",
         "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
     },

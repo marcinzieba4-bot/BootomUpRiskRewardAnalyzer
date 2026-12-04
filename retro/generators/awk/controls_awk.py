@@ -8,7 +8,8 @@ repository changes. (The gate's own test is firewall.py's AWK block.)
 build_awk.py's check_print re-derives every rate from a print's raw figures, so a print's control raises its operation and maintenance
 expense by $1 million and re-derives the O&M gap (a Q4 print: also its full-year diluted shares and its pre-tax income excluding the
 charge); a vintage's control raises its last year's operating revenues and alters its durability sentence; a company figure's control
-raises its EPS by $0.01; a dividend's control alters its quarterly rate. Only the facts published from START to END are controlled.
+raises its EPS by $0.01; a numeric EPS guide's control moves its range by $0.05 (AWK 2010-2013); a dividend's control alters its quarterly
+rate. Only the facts published from START to END are controlled.
 """
 import contextlib
 import copy
@@ -75,6 +76,10 @@ for i, c in enumerate(facts0["company_eps"]):
     if inrange(c["published"]):
         C.append((f"company figure for FY{c['fy']} ({c['source']})", c["published"],
                   lambda f, i=i: f["company_eps"][i].update(eps=f["company_eps"][i]["eps"] + 0.01)))
+for i, g in enumerate(facts0["guides"]):      # (AWK 2010-2013) each numeric EPS guide: its range moved by $0.05
+    if inrange(g["published"]) and g.get("field"):
+        C.append((f"FY{g['fy']} EPS guide of {g['published']} ({g['source']})", g["published"],
+                  lambda f, i=i: f["guides"][i].update(lo=f["guides"][i]["lo"] + 0.05, hi=f["guides"][i]["hi"] + 0.05)))
 for i, d in enumerate(facts0["dividends"]):
     if inrange(d["published"]):
         C.append((f"dividend of {d['published']} ({d['source']})", d["published"],
