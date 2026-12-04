@@ -656,11 +656,10 @@ def main():
                              t.quote("The Vulcan Common Stock will trade on the NYSE under the ticker symbol “VMC”.")],
                   "note": "Vulcan Materials Company (CIK 1396009, formerly Virginia Holdco, Inc.) became the successor issuer of Legacy Vulcan "
                           "Corp. (CIK 103973, formerly Vulcan Materials Company), one share for one, NYSE: VMC unchanged: the series "
-                          "carries on with no price factor, and the successor's 10-Ks report Legacy Vulcan's years as its own (text only)"}]
+                          "carries on with no price factor, and the successor's annual reports carry Legacy Vulcan's years as its own (text only)"}]
     F("0001157523-08-001380", "EX-99*").quote("Vulcan Materials Company (NYSE:VMC)")
     listings = [{"symbol": "VMC", "exchange": "NYSE", "published": "2007-07-31", "effective": "1956-01-01",
-                 "source": sid[("rel", "Q2 2007")], "note": "Vulcan Materials Company (NYSE:VMC), each release; the 8-K12B of 2007-11-16 "
-                 "keeps NYSE: VMC for the successor issuer"}]
+                 "source": sid[("rel", "Q2 2007")], "note": "Vulcan Materials Company (NYSE:VMC), each release"}]
     F("0000103973-07-000205", "8-K__*.rows.txt").quote("Vulcan Materials Company (NYSE:VMC)")
     t = F(TENK[1998][0])
     t.quote("All share and per share data have been restated to reflect the three-for-one split of the Company's common stock, approved by "
