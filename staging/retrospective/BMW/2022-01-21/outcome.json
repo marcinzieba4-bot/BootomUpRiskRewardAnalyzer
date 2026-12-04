@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BMW",
+ "as_of": "2022-01-21",
+ "computed": "2026-12-04",
+ "data_source": "Yahoo Finance daily closes + dividends (BMW, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2022-07-21",
+   "price": 76.89,
+   "dividends": 5.8,
+   "total_return_pct": -13.5,
+   "benchmark_total_return_pct": -8.3,
+   "excess_pct": -5.2,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2023-01-20",
+   "price": 89.97,
+   "dividends": 5.8,
+   "total_return_pct": 0.2,
+   "benchmark_total_return_pct": -8.2,
+   "excess_pct": 8.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2024-01-19",
+   "price": 92.3,
+   "dividends": 14.3,
+   "total_return_pct": 11.6,
+   "benchmark_total_return_pct": 13.1,
+   "excess_pct": -1.6,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2025-01-21",
+   "price": 77.84,
+   "dividends": 20.3,
+   "total_return_pct": 2.7,
+   "benchmark_total_return_pct": 42.3,
+   "excess_pct": -39.6,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2023-06-14",
+   "price": 112.9
+  },
+  "low": {
+   "date": "2022-09-29",
+   "price": 69.13
+  },
+  "max_drawdown_pct": -28.0,
+  "return_to_avg_price_m12_m24_pct": 4.6
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "CYCLICAL",
+   "risk": 3,
+   "why": "BMW: premium autos; EV transition and Chinese competition, 2.3% auto margin",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
