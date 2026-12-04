@@ -435,3 +435,101 @@ drawdown -43.1 -18.5
 3y (52 dates with one): 13 of 52 cleared, 41 beat SPY; range +23.0% to +74.1%
 1y range -3.3 30.3 excess 2y 5.9 37.2
 drawdown -24.5 -24.5
+
+## 2022-2026 (256 dates): HINDSIGHT, hypotheses only
+
+Computed after the 2022-2026 build, validation outputs, README section ("EIX 2022-2026") and firewall result were committed and
+pushed. Nothing here may feed the fact sheet, the builder or a rule. Returns are `retro_tool outcome`'s (Yahoo's adjusted series,
+dividends in), the hurdle 15%/yr (+32.2% over two years). Two-year outcomes exist for the 152 dates to 2024-11-29; the 2025 dates have
+one-year (48) or six-month outcomes, the 2026 dates six-month outcomes at most (22) or none. The tables come from
+`findings_tables.py 2022,2023,2024` (the later years have no two-year outcome yet).
+
+### What happened, in one paragraph
+
+The method called RICH on 189 of the 256 dates, CHEAP on 43 and FAIR on 24. The stock traded at $55-74 through 2022-2023 ($63.62 at the
+end of 2022, $71.49 at the end of 2023), rose to about $88 in late 2024, fell to about $50 in January-February 2025 after the Eaton Fire,
+and traded at $48-80 in 2025-2026 ($59.51 at the end of 2025, $63.53 on 2026-11-27). The 111 RICH dates of 2022-2023, resting on FY2020's
+$1.98 at 28-37x, held on 79 of 104 with a two-year outcome: the 2022 dates still returned a median +24.7% (SPY beaten on 8 of 52, the
+hurdle cleared on 18, the call held on 27), the 2023 dates a median -9.3% (SPY beaten on none, the call held on all 52). The 2024 RICH
+dates on FY2023's $3.12 returned a median +0.9% over two years (none beat SPY; held on all 48) and -23.9% over one year, through the
+Eaton Fire fall. The 2025 dates on FY2024's $3.33 (RICH 29, FAIR 17, CHEAP 2 with a one-year outcome) returned a median +21.6% to +42.0%
+over one year, the RICH dates +29.2% (SPY beaten on 16 of 29): a wrong RICH call over one year on most of 2025. The 41 CHEAP dates of
+2026, on FY2025's $11.58 (4.5-6.9x), have six-month outcomes on 15: a median -14.2%, none beating SPY.
+
+### Observations (hypotheses)
+
+- **The excluded years made the 2022-2023 RICH calls, and they mostly held.** With FY2021 and FY2022 distorted by the one-off test, FY2020's
+  GAAP $1.98 stood for three years and every date of 2022-2023 was RICH at 28-37x against a 16-17x median. On two-year outcomes the call
+  held on 79 of 104 and SPY beat the stock on 96; the build's sensitivities put FY2021-FY2022 kept at GAAP at 54 classes, all from 2025,
+  and the core reading (94 classes) would have moved most of these dates to CHEAP. Here the outcomes side with the GAAP anchor, as in 2021;
+  whether three-year-old earnings should anchor a P/E is a method question for the owner (the rollover rule applied as written).
+- **The 2025 RICH calls on FY2024's $3.33 mostly failed over one year** (median +29.2%, SPY beaten on 16 of 29, the hurdle cleared on 20):
+  the fall after the Eaton Fire and the recovery as the TKM and Woolsey settlements and SB 254 came through drove the return, not the
+  multiple. The FAIR and CHEAP dates of early 2025 (the post-fire lows) did best (+21.6% to +49.5%).
+- **The 2026 CHEAP calls rest on settlement recoveries.** FY2025's $11.58 includes $2,043M of net recoveries the mirror test kept by $373M;
+  the stock fell after the first calls (from $73.74 on 2026-02-20; six-month median -14.2%). Early evidence only (15 six-month outcomes, no
+  one-year outcome); FY2025 excluded would make the same 31 dates RICH. A mirror test kept by a narrow margin produced a 3x anchor here, as
+  FY2020's narrow pass produced a low one in 2021; both are frozen rules applied as written.
+- **The wildfire tail is again in no signal.** DURABLE, risk 2 throughout; the Eaton Fire (January 2025) reached the models only through
+  the price and, later, the reported charges. The 2026 profile (kind SPECIAL, risk 3) is hindsight (`profile_drift`), never an input.
+- **Landing:** of the 152 dates with a two-year outcome, the scenario landed XBULL on 76, BULL on 60, BASE on 16 and BEAR on none.
+
+### Tables
+
+
+### 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-12-30) | 52 | +24.9% | +3.8% to +64.7% | 18 | 8 | +8.8% | 27 |
+| FY21E $1.98 (last full year, FY20; the Q3 2021 release's range no field) (2022-01-07 to 2022-02-18) | 7 | +18.9% | +17.1% to +21.1% | 0 | 7 | +10.5% | 0 |
+| FY22E $1.98 (last full year, FY20; the Q4 2021 release's range no field) (2022-02-25 to 2022-04-29) | 10 | +11.7% | +3.8% to +18.8% | 0 | 0 | -0.4% | 10 |
+| FY22E $1.98 (last full year, FY20; the Q1 2022 release's range no field) (2022-05-05 to 2022-07-22) | 12 | +24.2% | +13.7% to +32.4% | 1 | 0 | +8.3% | 11 |
+| FY22E $1.98 (last full year, FY20; the Q2 2022 release's range no field) (2022-07-29 to 2022-10-28) | 14 | +36.9% | +24.2% to +64.7% | 9 | 1 | +5.6% | 5 |
+| FY22E $1.98 (last full year, FY20; the Q3 2022 release's range no field) (2022-11-03 to 2022-12-30) | 9 | +40.5% | +31.6% to +49.7% | 8 | 0 | +17.2% | 1 |
+| latest print Q3 2021 (2022-01-07 to 2022-02-18) | 7 | +18.9% | +17.1% to +21.1% | 0 | 7 | +10.5% | 0 |
+| latest print Q4 2021 (2022-02-25 to 2022-04-29) | 10 | +11.7% | +3.8% to +18.8% | 0 | 0 | -0.4% | 10 |
+| latest print Q1 2022 (2022-05-05 to 2022-07-22) | 12 | +24.2% | +13.7% to +32.4% | 1 | 0 | +8.3% | 11 |
+| latest print Q2 2022 (2022-07-29 to 2022-10-28) | 14 | +36.9% | +24.2% to +64.7% | 9 | 1 | +5.6% | 5 |
+| latest print Q3 2022 (2022-11-03 to 2022-12-30) | 9 | +40.5% | +31.6% to +49.7% | 8 | 0 | +17.2% | 1 |
+3y (52 dates with one): 0 of 52 cleared, 1 beat SPY; range -14.3% to +32.9%
+1y range -2.2 24.7 excess 2y -27.4 17.4
+drawdown -24.5 -18.2
+
+### 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2023-01-06 to 2023-12-29) | 52 | -8.7% | -22.2% to +25.3% | 0 | 0 | +0.0% | 52 |
+| FY22E $1.98 (last full year, FY20; the Q3 2022 release's range no field) (2023-01-06 to 2023-02-17) | 7 | -7.0% | -16.8% to +25.3% | 0 | 0 | +13.0% | 7 |
+| FY23E $1.98 (last full year, FY20; the Q4 2022 release's range no field) (2023-02-24 to 2023-04-28) | 10 | -9.9% | -17.1% to -3.9% | 0 | 0 | +8.5% | 10 |
+| FY23E $1.98 (last full year, FY20; the Q1 2023 release's range no field) (2023-05-04 to 2023-07-21) | 12 | -16.7% | -22.2% to -4.2% | 0 | 0 | +0.6% | 12 |
+| FY23E $1.98 (last full year, FY20; the Q2 2023 release's range no field) (2023-07-28 to 2023-10-27) | 14 | -10.2% | -19.7% to +2.3% | 0 | 0 | -4.8% | 14 |
+| FY23E $1.98 (last full year, FY20; the Q3 2023 release's range no field) (2023-11-03 to 2023-12-29) | 9 | -4.3% | -8.0% to +0.1% | 0 | 0 | -14.4% | 9 |
+| latest print Q3 2022 (2023-01-06 to 2023-02-17) | 7 | -7.0% | -16.8% to +25.3% | 0 | 0 | +13.0% | 7 |
+| latest print Q4 2022 (2023-02-24 to 2023-04-28) | 10 | -9.9% | -17.1% to -3.9% | 0 | 0 | +8.5% | 10 |
+| latest print Q1 2023 (2023-05-04 to 2023-07-21) | 12 | -16.7% | -22.2% to -4.2% | 0 | 0 | +0.6% | 12 |
+| latest print Q2 2023 (2023-07-28 to 2023-10-27) | 14 | -10.2% | -19.7% to +2.3% | 0 | 0 | -4.8% | 14 |
+| latest print Q3 2023 (2023-11-03 to 2023-12-29) | 9 | -4.3% | -8.0% to +0.1% | 0 | 0 | -14.4% | 9 |
+3y (48 dates with one): 0 of 52 cleared, 0 beat SPY; range -10.1% to +24.2%
+1y range -0.6 42.6 excess 2y -69.9 -31.7
+drawdown -45.3 -18.2
+
+### 2024 (48 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-11-29) | 48 | +0.9% | -31.6% to +22.1% | 0 | 0 | -18.6% | 48 |
+| FY23E $1.98 (last full year, FY20; the Q3 2023 release's range no field) (2024-01-05 to 2024-02-16) | 7 | +0.9% | -8.7% to +17.6% | 0 | 0 | -17.6% | 7 |
+| FY24E $3.12 (last full year, FY23; the Q4 2023 release's range no field) (2024-02-23 to 2024-04-26) | 10 | +13.0% | +7.5% to +22.1% | 0 | 0 | -16.2% | 10 |
+| FY24E $3.12 (last full year, FY23; the Q1 2024 release's range no field) (2024-05-02 to 2024-07-19) | 12 | +8.7% | -0.7% to +14.6% | 0 | 0 | -16.1% | 12 |
+| FY24E $3.12 (last full year, FY23; the Q2 2024 release's range no field) (2024-07-26 to 2024-10-25) | 14 | -23.5% | -31.6% to +10.1% | 0 | 0 | -22.6% | 14 |
+| FY24E $3.12 (last full year, FY23; the Q3 2024 release's range no field) (2024-10-31 to 2024-11-29) | 5 | -20.1% | -20.4% to -19.8% | 0 | 0 | -21.0% | 5 |
+| latest print Q3 2023 (2024-01-05 to 2024-02-16) | 7 | +0.9% | -8.7% to +17.6% | 0 | 0 | -17.6% | 7 |
+| latest print Q4 2023 (2024-02-23 to 2024-04-26) | 10 | +13.0% | +7.5% to +22.1% | 0 | 0 | -16.2% | 10 |
+| latest print Q1 2024 (2024-05-02 to 2024-07-19) | 12 | +8.7% | -0.7% to +14.6% | 0 | 0 | -16.1% | 12 |
+| latest print Q2 2024 (2024-07-26 to 2024-10-25) | 14 | -23.5% | -31.6% to +10.1% | 0 | 0 | -22.6% | 14 |
+| latest print Q3 2024 (2024-10-31 to 2024-11-29) | 5 | -20.1% | -20.4% to -19.8% | 0 | 0 | -21.0% | 5 |
+3y: none yet
+1y range -33.7 13.2 excess 2y -72.0 -14.4
+drawdown -45.3 -44.9
