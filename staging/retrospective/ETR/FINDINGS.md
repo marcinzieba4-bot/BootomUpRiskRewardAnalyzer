@@ -79,3 +79,42 @@ the last date of the calendar year.
   merchant nuclear arm priced against its own decade can read CHEAP while its merchant earnings are about to fall with power prices.
 - **The worst date is 2008-07-03** (-36.3% over two years); the best 2009-03-13 (+32.2%).
 - **Profile drift:** the build read DURABLE with risk 2; today's profile reads DURABLE with risk 1 ("Regulated Gulf-coast utility").
+
+# ETR 2010-2013: hindsight findings (labels, never inputs)
+
+HINDSIGHT. These are from `outcome.json`, written by `retro_tool.py outcome` after the build, validation outputs, README section and
+firewall result were committed and pushed. They are hypotheses about the method, never inputs to any fact sheet, builder or rule. The
+2008-2009 findings above were not opened in the session that built and scored 2010-2013. Tables: `python3
+retro/generators/etr/findings_tables.py 2010,2011,2012,2013`.
+
+## Totals (209 dates, every one with a 2-year horizon)
+
+| Class | Dates | Call held (2y) | Cleared 15%/yr | Beat SPY | Median 2-yr total return |
+|---|---|---|---|---|---|
+| CHEAP | 133 | 6 | 2 | 5 | +1.5% |
+| FAIR | 19 | 13 | 6 | 2 | +17.5% |
+| RICH | 57 | 48 | 9 | 4 | +21.6% |
+
+Scenario landing at 2 years: BEAR 84, BASE 98, BULL 27.
+
+## What the outcomes say
+
+- **2010-2011: CHEAP and BUY on 103 of 104 dates, and the call failed on every one.** The 2-year total return ran -12.2% to +18.2%
+  (median -2.3% in 2010, +7.3% in 2011); none cleared the 15%/yr hurdle and none beat SPY (2-yr excess -57% to -8%). Each date sat at
+  9-13x the guide midpoints against Entergy's own 13x median; the merchant nuclear price kept falling (every 2011 print -2% to -10%) and
+  the FY2012 guide came in about 20% below FY2011's. The cheapness on Entergy's own 1999-2011 multiple was the earnings about to fall.
+- **2012: RICH on 42 dates, and 40 of the RICH calls held** (the stock did not clear the hurdle; median 2-yr return about +20%, no RICH
+  date beat SPY). The class turned on revenue and the merchant price falling, not on the multiple (11-12.5x, below the median). The few
+  FAIR and CHEAP dates of late 2012 bought near the low and returned +31% to +55%.
+- **2013: mixed classes, modest returns.** The January dates (RICH) returned +45% to +50% over two years; the FY13E $5.00 dates +8% to
+  +40% (median +17%), the CHEAP dates from the Q1 2013 print +8% to +24%. Five of 53 cleared the hurdle; 13 beat SPY over three years.
+- **The drawdowns within two years** were -16% to -33% on every date: no class protected against them.
+- **Profile drift:** today's profile (DURABLE, risk 1) against the dates' DURABLE, risk 2: the kind held.
+
+## Hypotheses (not rules)
+
+- For a utility with a merchant arm, the cheapness against its own history in 2010-2011 tracked falling wholesale power prices that the
+  guide midpoints did not yet show; the revenue-led signals turned only in 2012, after most of the decline.
+- The guide midpoint anchor matters most here (no EPS guide moves 75 classes): the 2012 RICH calls, which held, rest on the cut operational
+  range ($5.25) rather than the last full year's $7.62.
+- None of this changes a rule: a change would need a new method version and a full re-run (CLAUDE.md, "Outcomes").

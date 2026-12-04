@@ -26,6 +26,11 @@ Entergy Nuclear in the releases). Its fiscal year is the calendar year (retro/RE
   - No filing guides revenue or a margin in numbers: BASE is the latest quarter's operating revenue growth as reported plus the
     buyback (the UNP and NEE rule), and the margin signal uses the latest quarter's change in the operating margin.
   - The quarterly EPS signal is the operational EPS where every special item of both quarters is a one-off, as reported otherwise.
+From 2010 (retro/README.md, "ETR 2010-2013"): from the Q1 2010 release the 'Non-utility nuclear spin-off expenses' include the
+dis-synergies, so a print names them in 'recurring_items' and 2009-2010 stay GAAP; the 2012-2013 guides use the operational range where it
+excludes only one-offs (the Vermont Yankee impairments, the ITC spin-merge and human capital management costs); the prints carry Table 2's
+businesses and the merchant nuclear fleet's price as each release labels them (Entergy Wholesale Commodities from the Q4 2010 release); from
+CLOUD's live date (2012-10-30) the 'why' quotes every live theme's scope and the vintage's own reading of its 10-K.
 A Q4 release comes weeks before its 10-K, so a Q4 print carries its year's actuals (fy_actual) until the 10-K, the history kept at the
 ten fiscal years to the latest one (the HON, UPS and WM rule). No disruption theme in taxonomy_eras.json is live for an electric utility
 in 2008-2009 (OFFSHORE is scoped to IT services), so the watch list is empty; the builder refuses events, a change of company name, a
@@ -39,6 +44,7 @@ Output goes to staging/retrospective/ETR until the series is added to the archiv
 
 Usage
   python3 retro/build_etr.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_etr.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_etr.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ETR/<AS_OF>
 """
@@ -120,7 +126,9 @@ def check_print(p):
             "eps_pct": pct(p["eps_q_prior"], p["eps_q"])}
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
-    rec = [n for n, a, b in p["special_items"] if n in RECURRING]
+    # a print may name items that remove a recurring cost under a name of their own (from the Q1 2010 release the 'Non-utility nuclear
+    # spin-off expenses' include the dis-synergies; retro/README.md, "ETR 2010-2013")
+    rec = [n for n, a, b in p["special_items"] if n in RECURRING or n in p.get("recurring_items", [])]
     basis = "as-reported" if rec else "operational"
     assert p["eps_basis"] == basis, (p["quarter"], "EPS basis")
     assert (p["eps_q"], p["eps_q_prior"]) == ((p["eps_op"], p["eps_op_prior"]) if basis == "operational" else
@@ -185,7 +193,7 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_margin=a["margin"], prev_fy_margin_note=a["margin_note"],
                      check_pretax_margin=a["check_pretax_margin"], check_pretax_note=a["check_pretax_note"],
                      prev_fy_sales_growth=a["sales_growth"], prev_fy_kwh_pct=a["kwh_pct"], prev_fy_seg_pct=a["seg_pct"],
-                     prev_fy_price=a["price"], prev_fy_gwh=a["gwh"],
+                     prev_fy_price=a["price"], prev_fy_gwh=a["gwh"], **({"price_label": a["price_label"]} if "price_label" in a else {}),
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      sources=h["sources"] + [p["source"]], extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
     latest = prints[-1]
@@ -274,8 +282,16 @@ def build(as_of, facts, raw, spx, engine, out):
         why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to '"
                           + live[0][2] + "'), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here "
                           "(the PEP obesity rule)")
+    elif [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"]:
+        # from CLOUD's 2012-10-30: every live theme with its registered scope (the NEE 2010-2013 wording), and the vintage's own reading
+        # of the 10-K (retro/README.md, "ETR 2010-2013")
+        assert h.get("theme_note"), (as_of, "the vintage needs its own reading of the CLOUD theme")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (of the live themes, "
+                          f"{scopes}: none names an electric utility, and {h['theme_note']}), so the watch list is empty and the "
+                          "10-K's words on greenhouse gas rules stay here (the PEP obesity rule)")
     else:
-        sys.exit(f"{as_of}: a theme other than OFFSHORE is live ({[k for _, k, _ in live]}); decide its reading on Entergy's own words first")
+        sys.exit(f"{as_of}: a theme other than OFFSHORE and CLOUD is live ({[k for _, k, _ in live]}); decide its reading on Entergy's own words first")
     kind, pit_risk = "DURABLE", 2
     if g:
         cat3 = (f"(3) The {fy_now} EPS guidance (${money(g['eps_lo'])}-{money(g['eps_hi'])}, {g['doc']}) — midpoint "
@@ -283,7 +299,10 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         cat3 = f"(3) A {fy_now} EPS guidance range — none in scope"
     rw = latest["raw"]
-    cat4 = (f"(4) Entergy Nuclear's realized price — {latest['seg_pct']:+.1f}% in {latest['quarter']} (${rw['price']:.2f} vs "
+    # from the Q4 2010 release the merchant nuclear fleet is Entergy Wholesale Commodities' (the release's own label; the frozen signal
+    # keeps its name)
+    who = "Entergy Wholesale Commodities' nuclear fleet's" if "Wholesale" in rw.get("price_label", "") else "Entergy Nuclear's"
+    cat4 = (f"(4) {who} realized price — {latest['seg_pct']:+.1f}% in {latest['quarter']} (${rw['price']:.2f} vs "
             f"${rw['price_prior']:.2f}/MWh): contract roll-offs against Northeast power prices")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -307,10 +326,16 @@ def build(as_of, facts, raw, spx, engine, out):
 
     latest_keys = ("quarter", "release", "sales_b", "sales_pct", "margin", "margin_bp", "kwh_pct", "seg_pct",
                    "eps_q", "eps_q_prior", "eps_pct", "eps_basis")
+    if "biz" in rw:      # the prints from Q4 2009: Table 2's businesses and the price row as each release labels them
+        by_biz = ", ".join(f"{n} ${b:.2f} to ${a:.2f}" for n, a, b in rw["biz"])
+        price_txt = f"{rw['price_label']} {latest['seg_pct']:+.1f}% (${rw['price_prior']:.2f} to ${rw['price']:.2f}/MWh)"
+    else:
+        by_biz = (f"Utility, Parent & Other ${rw['up_eps_prior']:.2f} to ${rw['up_eps']:.2f}, Entergy Nuclear ${rw['en_eps_prior']:.2f} to "
+                  f"${rw['en_eps']:.2f}")
+        price_txt = (f"Entergy Nuclear average realized price {latest['seg_pct']:+.1f}% (${rw['price_prior']:.2f} to "
+                     f"${rw['price']:.2f}/MWh, Table 5)")
     volumes = (f"Utility retail GWh billed {latest['kwh_pct']:+.1f}% ({rw['gwh_prior']:,.0f} to {rw['gwh']:,.0f} GWh, Table 4's total "
-               f"retail sales); Entergy Nuclear average realized price {latest['seg_pct']:+.1f}% (${rw['price_prior']:.2f} to "
-               f"${rw['price']:.2f}/MWh, Table 5); as-reported EPS by business: Utility, Parent & Other ${rw['up_eps_prior']:.2f} to "
-               f"${rw['up_eps']:.2f}, Entergy Nuclear ${rw['en_eps_prior']:.2f} to ${rw['en_eps']:.2f} (display only); revenue "
+               f"retail sales); {price_txt}; as-reported EPS by business: {by_biz} (display only); revenue "
                f"{latest['sales_pct']:+.1f}% as reported (${rw['rev_prior_m']:,.0f}M to ${rw['rev_m']:,.0f}M); operating income "
                f"${rw['opinc_prior_m']:,.0f}M to ${rw['opinc_m']:,.0f}M; EPS: {latest['eps_note']}")
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
@@ -392,7 +417,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}   # {dil_note}
 GROUPS          = {R([tuple(g_) for g_ in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, Utility retail GWh {h['prev_fy_kwh_pct']:+.1f}% ({h['prev_fy_gwh']:,.0f} GWh), Entergy Nuclear realized price {h['prev_fy_seg_pct']:+.1f}% (${h['prev_fy_price']:.2f}/MWh); {latest['quarter']} operating margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, Utility retail GWh {h['prev_fy_kwh_pct']:+.1f}% ({h['prev_fy_gwh']:,.0f} GWh), {h.get('price_label', 'Entergy Nuclear realized price')} {h['prev_fy_seg_pct']:+.1f}% (${h['prev_fy_price']:.2f}/MWh); {latest['quarter']} operating margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fy_label']} year-end cash ${h['cash_b']:.3f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}

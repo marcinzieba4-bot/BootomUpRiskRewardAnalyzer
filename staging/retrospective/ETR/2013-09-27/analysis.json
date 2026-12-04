@@ -1,0 +1,288 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "ETR",
+ "company": "Entergy Corporation",
+ "as_of": "2013-09-27",
+ "price_date": "2013-09-27",
+ "price": 63.32,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric utility signals on Entergy's own lines",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Entergy Corporation: 'Entergy operates primarily through two business segments: Utility and Entergy Wholesale Commodities.'; among its risk factors, 'The effects of weather and economic conditions, and the related impact on electricity and gas usage, may materially affect the Utility operating companies’ results of operations.' and 'Entergy Wholesale Commodities’ nuclear power plants are exposed to price risk.', and among the factors in its markets 'changes in Federal and state energy and environmental laws and regulations and other initiatives, including but not limited to, the price impacts of proposed emission controls such as the Regional Greenhouse Gas Initiative (RGGI);' (its own FY2012 10-K, which does not call the business cyclical); 'As discussed in more detail in “Plan to Spin Off the Utility’s Transmission Business,” in December 2011, Entergy entered into an agreement to spin off its transmission business and merge it with a newly-formed subsidiary of ITC Holdings Corp.' (a pending transaction: text only); no disruption theme in the registry is live for an electric utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an electric utility, and the FY2012 10-K does not contain the word 'cloud' (asserted)), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Entergy Corporation: 'Entergy operates primarily through two business segments: Utility and Entergy Wholesale Commodities.'; among its risk factors, 'The effects of weather and economic conditions, and the related impact on electricity and gas usage, may materially affect the Utility operating companies’ results of operations.' and 'Entergy Wholesale Commodities’ nuclear power plants are exposed to price risk.', and among the factors in its markets 'changes in Federal and state energy and environmental laws and regulations and other initiatives, including but not limited to, the price impacts of proposed emission controls such as the Regional Greenhouse Gas Initiative (RGGI);' (its own FY2012 10-K, which does not call the business cyclical); 'As discussed in more detail in “Plan to Spin Off the Utility’s Transmission Business,” in December 2011, Entergy entered into an agreement to spin off its transmission business and merge it with a newly-formed subsidiary of ITC Holdings Corp.' (a pending transaction: text only); no disruption theme in the registry is live for an electric utility on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an electric utility, and the FY2012 10-K does not contain the word 'cloud' (asserted)), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.85x; +6% to EPP floor; model-vs-market gap -0.25; conservative 2yr +34%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.85,
+  "ratio_b_fmt": "0.85x",
+  "epp": 60.0,
+  "epp_gap_pct": 5.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": 0.232,
+  "adj_composite": 2.031,
+  "market_composite": 2.28,
+  "adj_gap": -0.25,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 34.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.34,
+    "pe": 9.7,
+    "price": 32,
+    "desc": "EPS -18.2%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 6.23,
+    "pe": 13.1,
+    "price": 82,
+    "desc": "EPS +11.7%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 6.23,
+    "pe": 16.0,
+    "price": 100,
+    "desc": "EPS +11.7%/yr (FY03-FY12 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.82,
+    "pe": 17.6,
+    "price": 120,
+    "desc": "EPS +16.8%/yr (best 2-yr run FY03-FY12); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -0.25,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 34.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.54,
+   "epp_gap_pct": 5.5,
+   "adj_gap": 0.25,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 34.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.78,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -0.93,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 34.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 34.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.96,
+   "epp_gap_pct": 5.5,
+   "adj_gap": -0.35,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 34.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 5.5,
+   "adj_gap": 0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 34.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.85,
+   "epp_gap_pct": -15.6,
+   "adj_gap": -0.05,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 34.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.85,
+   "epp_gap_pct": 5.5,
+   "adj_gap": 0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 34.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "ETR (retrospective, 2013-09-27) ◎ ACCUMULATE — Ratio B 0.85x (49.5% downside to Bear $32 / +57.9% upside to Bull $100) | Adj composite 2.03 vs market 2.28: gap -0.25 [MODESTLY OVERVALUED] | +6% above the EPP floor $60 (12x FY13E $5.00) | Conservative 2-yr case: +34.3% total (+17.1%/yr) | At 12.7x FY13E the 15% hurdle price $84 sits between the BASE and BULL cases; Utility retail GWh -4.2% in Q2 2013, forward revenues +8.7% (no Q3 2013 revenue guide, Q2 2013 revenue as reported); no disruption theme is live for an electric utility on this date.",
+ "sources": [
+  {
+   "id": "ET9",
+   "published": "2006-03-10",
+   "filed": "2006-03-10 09:07 ET (before the open)",
+   "title": "Entergy Corporation FY2005 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/0000065984-06-000119.txt",
+   "supports": "FY2005 annual report (combined filing with the System's utility operating companies): Entergy Corporation's selected financial data, consolidated statements of income and cash flows, segment information and Item 1"
+  },
+  {
+   "id": "ET10",
+   "published": "2007-03-01",
+   "filed": "2007-03-01 15:08 ET (during the session)",
+   "title": "Entergy Corporation FY2006 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/0000065984-07-000057.txt",
+   "supports": "FY2006 annual report (combined filing with the System's utility operating companies): Entergy Corporation's selected financial data, consolidated statements of income and cash flows, segment information and Item 1"
+  },
+  {
+   "id": "ET11",
+   "published": "2008-02-29",
+   "filed": "2008-02-29 12:26 ET (during the session)",
+   "title": "Entergy Corporation FY2007 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/0000065984-08-000052.txt",
+   "supports": "FY2007 annual report (combined filing with the System's utility operating companies): Entergy Corporation's selected financial data, consolidated statements of income and cash flows, segment information and Item 1"
+  },
+  {
+   "id": "ET12",
+   "published": "2009-03-02",
+   "filed": "2009-03-02 14:42 ET (during the session)",
+   "title": "Entergy Corporation FY2008 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/0000065984-09-000062.txt",
+   "supports": "FY2008 annual report (combined filing with the System's utility operating companies): Entergy Corporation's selected financial data, consolidated statements of income and cash flows, segment information and Item 1"
+  },
+  {
+   "id": "ET17",
+   "published": "2005-01-31",
+   "filed": "2005-01-31 07:52 ET (before the open)",
+   "title": "Entergy Q4 2004 earnings release (8-K, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/0000065984-05-000085.txt",
+   "supports": "2004 and 2003: as-reported and operational earnings per share and the special items of each year"
+  },
+  {
+   "id": "ET19",
+   "published": "2007-01-30",
+   "filed": "2007-01-30 07:32 ET (before the open)",
+   "title": "Entergy Q4 2006 earnings release (8-K, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/0000065984-07-000052.txt",
+   "supports": "2006 and 2005: as-reported and operational earnings per share and the special items of each year"
+  },
+  {
+   "id": "ET26",
+   "published": "2009-02-03",
+   "filed": "2009-02-03 07:32 ET (before the open)",
+   "title": "Entergy Q4 2008 earnings release (8-K, Items 2.02 and 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/0000065984-09-000056.txt",
+   "supports": "Q4 2008: the consolidating income statements, Table 2's as-reported and operational earnings, the special items (Appendix B-3), the Utility's GWh billed (Table 4) and Entergy Nuclear's average realized price (Table 5)"
+  },
+  {
+   "id": "ET34",
+   "published": "2010-02-26",
+   "filed": "2010-02-26 09:06 ET (before the open)",
+   "title": "Entergy Corporation FY2009 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598410000035/a10-k.htm",
+   "supports": "FY2009 annual report (combined filing with the System's utility operating companies): Entergy Corporation's selected financial data, consolidated statements of income and cash flows, segment information and Item 1"
+  },
+  {
+   "id": "ET35",
+   "published": "2011-02-28",
+   "filed": "2011-02-28 12:15 ET (during the session)",
+   "title": "Entergy Corporation FY2010 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598411000033/a10-k.htm",
+   "supports": "FY2010 annual report (combined filing with the System's utility operating companies): Entergy Corporation's selected financial data, consolidated statements of income and cash flows, segment information and Item 1"
+  },
+  {
+   "id": "ET36",
+   "published": "2012-02-29",
+   "filed": "2012-02-28 16:06 ET (after the close)",
+   "title": "Entergy Corporation FY2011 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598412000067/a10-k.htm",
+   "supports": "FY2011 annual report (combined filing with the System's utility operating companies): Entergy Corporation's selected financial data, consolidated statements of income and cash flows, segment information and Item 1"
+  },
+  {
+   "id": "ET37",
+   "published": "2013-02-28",
+   "filed": "2013-02-27 16:44 ET (after the close)",
+   "title": "Entergy Corporation FY2012 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598413000050/a10-k.htm",
+   "supports": "FY2012 annual report (combined filing with the System's utility operating companies): Entergy Corporation's selected financial data, consolidated statements of income and cash flows, segment information and Item 1"
+  },
+  {
+   "id": "ET38",
+   "published": "2010-02-02",
+   "filed": "2010-02-02 07:29 ET (before the open)",
+   "title": "Entergy Q4 2009 earnings release (8-K, Items 2.02 and 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598410000023/a00210991.htm",
+   "supports": "Q4 2009: the consolidating income statements, Table 2's as-reported and operational earnings by business, the special items appendix, the Utility's GWh billed and the merchant nuclear fleet's average realized price"
+  },
+  {
+   "id": "ET50",
+   "published": "2013-02-08",
+   "filed": "2013-02-08 07:15 ET (before the open)",
+   "title": "Entergy Q4 2012 earnings release (8-K, Items 2.02 and 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598413000043/a00313991.htm",
+   "supports": "Q4 2012: the consolidating income statements, Table 2's as-reported and operational earnings by business, the special items appendix, the Utility's GWh billed and the merchant nuclear fleet's average realized price"
+  },
+  {
+   "id": "ET51",
+   "published": "2013-04-25",
+   "filed": "2013-04-25 07:15 ET (before the open)",
+   "title": "Entergy Q1 2013 earnings release (8-K, Items 2.02 and 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598413000075/a01413991.htm",
+   "supports": "Q1 2013: the consolidating income statements, Table 2's as-reported and operational earnings by business, the special items appendix, the Utility's GWh billed and the merchant nuclear fleet's average realized price"
+  },
+  {
+   "id": "ET52",
+   "published": "2013-07-30",
+   "filed": "2013-07-30 07:22 ET (before the open)",
+   "title": "Entergy Q2 2013 earnings release (8-K, Items 2.02 and 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/65984/000006598413000178/a05113991.htm",
+   "supports": "Q2 2013: the consolidating income statements, Table 2's as-reported and operational earnings by business, the special items appendix, the Utility's GWh billed and the merchant nuclear fleet's average realized price"
+  },
+  {
+   "id": "W0",
+   "published": "2013-09-27",
+   "title": "Yahoo Finance daily prices, ETR and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/ETR/history",
+   "supports": "close $63.32 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}
