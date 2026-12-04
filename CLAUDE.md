@@ -2559,7 +2559,7 @@ touching either directory.
   only), CLOUD out of scope (no 10-K names the cloud); no anachronism added; RICH 138, FAIR 70, CHEAP 1 of 209 dates; no EPS guide moves
   84 classes, the signals at BEAR 71, GAAP throughout 49, the EME seam the other way 19; built in a new session without opening the
   2008-2009 outcomes or findings (retro/README.md, "EIX 2010-2013").
-  VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2013-12-31 so far),
+  VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the IBM 2008-2009 machinery
   (`build_vmc.py`, `vmc_engine.py.tmpl`, `retro/generators/vmc/`); the Florida Rock acquisition of 2007-11-16 was made through a new
   holding company (formerly Virginia Holdco, Inc.) that became the successor issuer of the old Vulcan Materials Company (now Legacy
@@ -2591,6 +2591,23 @@ touching either directory.
   exchange offer and proxy contest text only; no anachronism added; RICH and AVOID on all 209 dates (172-371x FY09's $0.16), robustness 8
   of 8, and no other tested call (a five-year window, the signals at BEAR or XBULL) moves a class; verbatim 240/240, controls 22/22,
   leak scan 0, forward references 0, self-text 0 misses; built in a new session without opening the 2008-2009 outcomes or findings
-  (retro/README.md, "VMC 2010-2013").
+  (retro/README.md, "VMC 2010-2013"). From 2014 (a full-data batch, `gen_vmc_1417.py` appending to the 2008-2013 sheet, every earlier
+  fact asserted unchanged): 209 dates, 2014-01-03 to 2017-12-29, none refused, no Yahoo factor; the FY2013-FY2016 10-Ks are four more
+  vintages; GAAP diluted EPS from continuing operations every year, all kept (FY13 $0.16, its gains on sale read as a recurring statement
+  line as 2009's were, the batch's deciding and largest call: excluded by the mirror test, 152 classes move; FY14 $1.56 with the Florida
+  cement and concrete sale's gain, its listed items' net $0.65 under the $0.91 without them; FY15 $1.72; FY16 $3.11), as the adjusted EPS
+  of the Q4 2015 and Q4 2016 releases also removes real estate gains, business development costs and ASU 2016-09 excess tax benefits,
+  which recur (34 classes); no Q1 2015 or Q1 2017 release was filed, so those 10-Qs are the prints (the price as the stated change);
+  from the Q3 2014 release the statements print total revenues (net sales plus delivery revenues) and no net sales line, so those prints
+  carry `rev_label` and run on `vmc2_engine.py.tmpl` (the line named, nothing else changed), the history's 2010 on at total revenues from
+  the FY2014 10-K and 2009 and earlier at net sales (a seam); no EPS figure for a year ahead in 2014-2016 (the rollover rule), and new:
+  the 2017 net earnings in each Projected EBITDA midpoint reconciliation ($530M, $430M, $380M) is a GAAP earnings guide over the
+  release's diluted shares for the quarter (`ni_guides`, the KMI and TRGP rule; FY17E $3.915, $3.191, $2.82; no class either way); no
+  revenue or margin guide (the EBITDA, shipments and price outlooks display only), so BASE is the latest quarter's revenue growth plus
+  the buyback; dividends $0.05 to $0.25 a quarter, each from the first filing that states it; CYCLICAL on every vintage; ECOMMERCE,
+  STREAMING and ENERGY_TRANSITION read on each 10-K's words and out of scope (no reserves or refining; the climate risk factor quoted,
+  `theme_notes`, text only); Aggregates USA (closed after the range) and Polaris (terminated) text only; no anachronism added; FAIR 101,
+  RICH 57, CHEAP 51 of 209 dates; a five-year window moves 101 classes, the signals at BEAR 100; built in a new session without opening
+  the 2008-2013 outcomes or findings (retro/README.md, "VMC 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

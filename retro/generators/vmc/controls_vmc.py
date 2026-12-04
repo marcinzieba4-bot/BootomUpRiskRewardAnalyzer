@@ -5,11 +5,13 @@ after it changes (a fact that changes nothing is 'inert').
 
     python3 retro/generators/vmc/controls_vmc.py [--from 2007-06-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/vmc/controls_vmc.py --from 2009-12-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31   # VMC 2010-2013
+    python3 retro/generators/vmc/controls_vmc.py --from 2013-12-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31   # VMC 2014-2017
 
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_vmc.py's check that every print matches its raw
 figures refuses; here each print's net sales are raised 10% with every derived field re-derived (and a Q4 print's full-year EPS
 +0.01), each vintage's last-year EPS and revenue are raised, each EPS range raised by $0.10 (its quotation's figures with it), each
-withdrawal moved out of the sheet, each set of words with no number removed (VMC 2010-2013), and each dividend set to $0.99 a quarter.
+withdrawal moved out of the sheet, each set of words with no number removed (VMC 2010-2013), each net earnings guide raised by $10M
+(its quotation's figure with it; VMC 2014-2017), and each dividend set to $0.99 a quarter.
 """
 import argparse
 import contextlib
@@ -95,6 +97,14 @@ for i, r in enumerate(facts0["restatements"]):
 for i, w in enumerate(facts0["guide_words"]):    # (VMC 2010-2013) words with no number, shown in the EPS label and guide line
     if inside(w):
         cs.append((f"FY{w['fy']} words of {w['published']} removed", w["published"], lambda f, i=i: f["guide_words"].pop(i)))
+for i, g in enumerate(facts0.get("ni_guides", [])):    # (VMC 2014-2017) net earnings at the Projected EBITDA midpoint
+    if inside(g):
+        def bump_ni(f, i=i):
+            g_ = f["ni_guides"][i]
+            new = g_["ni_m"] + 10
+            g_["quote"] = g_["quote"].replace(f"| {g_['ni_m']:g}'", f"| {new:g}'")
+            g_["ni_m"] = new
+        cs.append((f"FY{g['fy']} net earnings guide of {g['published']} ({g['doc']}), +$10M", g["published"], bump_ni))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))
