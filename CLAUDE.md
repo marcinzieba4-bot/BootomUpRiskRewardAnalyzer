@@ -2541,7 +2541,7 @@ touching either directory.
   a ten-year median of 27-28x); the signals at BEAR move 86 classes, no EPS guide 23; verbatim 372/372, controls 58/58, leak scan 0,
   forward references 0, self-text 0 misses, 13 false calendar-year warnings (5.2039); built in a new session without opening the
   2008-2021 outcomes or findings (retro/README.md, "AWK 2022-2026").
-  ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2021-12-31 so far),
+  ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2026-11-27),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the NEE machinery (`build_etr.py`,
   `etr_engine.py.tmpl`, `retro/generators/etr/`) with EPS guides that carry a field, an excluded first year and the ten-year roll at a Q4
   print; an electric utility holding company with a merchant nuclear business (Non-Utility Nuclear, Entergy Nuclear in the releases); prices
@@ -2608,7 +2608,21 @@ touching either directory.
   2018 release's, used as published; dividends $0.91, $0.93, $0.95 from the Q3 10-Qs and $1.01 from the Q3 2021 release; DURABLE; EV and
   CRYPTO join the themes read on each 10-K's words, all out of scope (`theme_reads`, text only); no anachronism added; RICH on all 209 dates
   (AVOID 202); a five-year window moves 22 classes, 2017-2018 at GAAP 13, the adjusted EPS reading none; built in a new session without
-  opening the 2008-2017 outcomes or findings (retro/README.md, "ETR 2018-2021").
+  opening the 2008-2017 outcomes or findings (retro/README.md, "ETR 2018-2021"). From 2022 (a full-data batch, `gen_etr_2226.py` appending
+  to the 2008-2021 sheet, every earlier fact asserted unchanged; ETR's last range): 256 dates, 2022-01-07 to 2026-11-27 (the last-date
+  rule), none refused; the FY2021-FY2025 10-Ks reserve Item 6, so three statement years per vintage, the rest carried (no restatement);
+  2021 GAAP $5.54 and 2022 GAAP $5.37, as their adjusted EPS still removes the EWC business's own results (the 2019-2021 reading), each
+  kept by the one-off tests on its listed lines summed with the EWC write-off line (the AMD FY2011, NEM and EIX rule; read gross, 2022's
+  benefits would meet the mirror test: not run, disclosed); from 2023, the EWC wind down completed, every adjustment is a listed one-off,
+  so each year is the company's adjusted EPS (2023 $6.77, then $3.39 post-split, 2024 $3.65, 2025 $3.91; the ACN rule) and the 2023-2026
+  adjusted guides are fields, 2022's display only (`unused`; the batch's deciding call: GAAP from 2023 moves 56 classes); the prints as
+  reported where either quarter carries EWC (to Q4 2023, its +809.8% on the IRS audit benefits), adjusted from Q1 2024 (`eps_basis`
+  "adjusted", new in `check_print`); the 2-for-1 split effective 2024-12-13 is the `splits` record (the shared on_basis, the guides'
+  ranges halved by the builder; prices as traded); the merchant nuclear price n/r from the Q3 2022 print through `etr2_engine.py.tmpl`,
+  which must equal `nr_engine(etr_engine.py.tmpl)` (the NEE encoding); dividends $1.07 to $1.20, then $0.64 and $0.68 post-split; DURABLE;
+  GENAI (AI as data-center load and a technology risk) and GLP1 (no words) out of scope with the other live themes on each 10-K's words
+  (`theme_reads`, text only); no anachronism added; RICH 244, FAIR 12 of 256 dates; a five-year window moves 71 classes, 2021-2022 at the
+  adjusted EPS 16; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "ETR 2022-2026").
   EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2026-11-27),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-04): the WMB
   machinery (`build_eix.py`, `eix_engine.py.tmpl`, `retro/generators/eix/`) for the holding company of Southern California Edison (a

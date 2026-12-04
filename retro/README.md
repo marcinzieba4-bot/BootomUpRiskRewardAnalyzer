@@ -53880,6 +53880,209 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ETR/FINDINGS.md`: hypotheses, never inputs.
 
+### ETR 2022-2026: the FY2021-FY2025 vintages, the end of the EWC adjustment, the adjusted EPS again from 2023, the 2-for-1 split, the GENAI and GLP1 readings
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for ETR, 2022-2026. same rules as before"); the code is branch
+`claude/admiring-rubin-al3jjp` at b508dd65, the coordinating session's merge with ETR 2018-2021; nothing else was merged in. This is ETR's
+last range. Built in a new session without opening the 2008-2021 outcomes or findings (`staging/retrospective/ETR/FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); no ETR profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json`
+was read, and VMC, AWK and EIX (built in parallel sessions) are separate. A full-data batch: on 2026-12-04 `www.sec.gov` and
+`data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact address).
+`retro/generators/etr/gen_etr_2226.py` reads the 2008-2021 sheet, asserts every earlier fact unchanged (the sheet must hold no fact
+published in 2022 or later) and appends. 256 weekly dates, 2022-01-07 to 2026-11-27 (52, 52, 52, 52, 48; the last-date rule of the other
+2022-2026 batches); none is refused.
+
+```bash
+python3 retro/tools/edgar.py index 65984 DIR
+python3 retro/tools/edgar.py fetch 65984 DIR --from 2022-01-01 --to 2026-11-30 --forms 10-K 10-K/A 8-K 8-K/A
+for m in 2022-11 2023-11 2024-11 2026-11; do python3 retro/tools/edgar.py fetch 65984 DIR --from $m-01 --to $m-30 --forms 10-Q; done
+python3 retro/tools/edgar.py fetch 65984 DIR --from 2025-10-31 --to 2025-10-31 --forms 10-Q
+python3 -I retro/generators/etr/gen_etr_2226.py --filings DIR        # appends ET126-ET153; writes retro/facts/ETR.json
+python3 -I retro/tools/verbatim.py DIR/checklist_etr_2226.json      # 791/791
+for r in "2008-01-01 2009-12-31" "2010-01-01 2013-12-31" "2014-01-06 2017-12-31" "2018-01-01 2021-12-31"; do python3 retro/build_etr.py --weekly $r; done   # regression: clean
+python3 retro/build_etr.py --weekly 2022-01-01 2026-11-27            # 256 dates, 2022-01-07 .. 2026-11-27
+for d in staging/retrospective/ETR/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/etr/controls_etr_2226.py; python3 retro/generators/etr/sens_etr_2226.py SCRATCH
+python3 retro/tools/leak_scan.py ETR --from 2022-01-01; python3 retro/tools/forward_refs.py ETR --from 2022-01-01
+python3 -I retro/tools/selftext.py ETR --filings DIR --from 2022-01-01
+```
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Items 2.02
+and 7.01, exhibit 99 or 99.1: the summary per-share table, Appendix A-1's reconciliation, Appendix A-2's adjustments by driver, Appendix
+A-3's EWC lines in the Q4 2021 and Q4 2022 releases, Appendix C's Utility retail GWh, Appendix D-1's "EWC Nuclear Fleet" measures in the 2022
+releases, the earnings guidance section with its words on the measure's adjustments, the dividend sentence and the consolidating income
+statements); the FY2021-FY2025 10-Ks' consolidated income statements and cash flows, the business segment note, the MD&A's electric energy
+sales table, the merchant nuclear fleet's table (FY2021, FY2022) and Items 1, 1A and 5 (each searched for "cyclical", "cloud",
+"e-commerce", "streaming", "electric vehicle", "crypto", "bitcoin", "blockchain", "digital currenc", "generative", "artificial
+intelligence", "GLP-1", "weight-loss", "weight loss", "obesity" and reserves); the third-quarter 10-Q of 2025, only for the dividend
+declaration. Every other 8-K of the range was read by its items and first paragraphs: two Item 7.01 8-Ks restate a year's range in numbers
+and are guides (2022-06-23, the SERI settlement: "Entergy affirms its previously disclosed adjusted earnings per share guidance range of
+$6.15 to $6.45 for 2022"; 2023-05-16, the UPSA complaint decision: "2023 adjusted earnings per share guidance range of $6.55 to $6.85;");
+the others affirm outlooks in words or state no figure (the ANO stator and SERI settlements of 2023-10-27, the gas distribution sale
+announcement of 2023-10-30 and its closing on 2025-07-01, the E-AR impairment 8-K of 2024-03-12, the E-NO settlement 8-Ks of 2024-04-18,
+the pension lift-out 8-K of 2024-05-24, the SERI settlement of 2024-12-20, the stock split charter 8-K of 2024-12-12, the notes, credit
+agreement, equity distribution, officer and vote 8-Ks, and the Statistical Report and Investor Guide 8-Ks of 2022-07-08 and 2023-08-22).
+**Not read:** the webcast and earnings call presentations the releases point to ("See webcast presentation for additional details": not
+filed), the other 10-Qs and the proxy statements. The source ids are `ET126`-`ET153` (ET126-ET130 the 10-Ks, ET131-ET150 the releases,
+ET151-ET152 the two guidance 8-Ks, ET153 the Q3 2025 10-Q). Decided on 2026-12-04, before any 2022-2026 outcome was computed:
+
+- **The company and its listing.** Entergy Corporation, NYSE: ETR on every date (each 10-K's Item 5). The sale of Palisades (June 2022,
+  after its shutdown on 2022-05-20; "With the sale of Palisades in June 2022, Entergy completed its multi-year strategy to exit the
+  merchant nuclear power business", the FY2022 10-K), the RS Cogen sale, the securitizations, the SERI settlements, the 2024 pension
+  lift-out, the gas distribution businesses' sale (closed 2025-07-01) and the 2026 Independence interest sale are in the figures as the
+  filings publish them. No pro forma figure is used.
+- **The split.** Yahoo's one factor, 2:1 on 2024-12-13, is the `splits` record from the Q3 2024 release ("Entergy’s Board of Directors
+  approved a two-for-one stock split of Entergy’s common stock, effective with trading starting December 13, 2024."). `build_etr.py` now
+  takes the shared `on_basis` of `build_unp.py` (the NEE encoding): per-share facts published before the split are halved from that day,
+  each history year on the basis of its own filing (`eps_published`, `shares_published`), and so are the guides' ranges (on_basis knows
+  only `eps_guide`, so the builder halves `eps_lo`/`eps_hi` itself, the text carrying "before the split"); prices as traded. The Q3 2024
+  guide's "$7.15 to $7.35 (pre-split)" is $3.575-3.675 from 2024-12-13. The P/E percentiles are continuous across the split (2024-12-06
+  median 14.4x, 2024-12-13 14.4x).
+- **Vintages.** The FY2021-FY2025 10-Ks (accepted during the session on 2022-02-25, 2023-02-24, 2024-02-23, 2025-02-18 and 2026-02-19).
+  Item 6 is reserved in all five, so each takes the three years of its consolidated income statements (revenue, operating and pre-tax
+  income, taxes, diluted shares and diluted EPS) and carries the years before from the latest earlier vintage, the ten fiscal years to the
+  latest one. No year's revenue or EPS is restated (asserted for every year two statements print, the post-split figures at half). The
+  FY2024 10-K came the same afternoon as the Q4 2024 release (15:59 ET), so the Q4 2024 print's full year is never the history (its control
+  is inert). The vintage's retail GWh is the MD&A's table, "Billed electric energy sales for Utility" in the FY2021 10-K and "Total electric
+  energy sales for Utility" from the FY2022 10-K (which prints 2021 at 114,322 against the FY2021 10-K's billed 114,744: each vintage reads
+  its own two years). The segment note's Utility and EWC (FY2021-FY2022), Utility and Parent & Other (FY2023), and from the FY2024 10-K the
+  single-segment reconciliation (Utility operating revenues, other revenues, eliminations) set the segment bridge.
+- **Release timing.** All twenty earnings 8-Ks were accepted before the open, each dated its own day (the existing weekly-date rule).
+- **EPS. The batch's deciding call: the end of the EWC adjustment.**
+  - **2021 GAAP $5.54 and 2022 GAAP $5.37.** The Q4 2021 and Q4 2022 releases' adjusted EPS ($6.02, $6.42) still removes "Total EWC", the
+    Entergy Wholesale Commodities business's own results (Palisades' revenues and costs to its shutdown, decommissioning and trust
+    earnings, the sale's gain), the 2019-2021 reading, so GAAP stands. Each year faces the AAPL FY2002 test and its mirror on the items its
+    Q4 release lists besides EWC, plus Appendix A-3's pre-tax EWC "Asset write-off(s) and impairments" line as an upper bound on its
+    after-tax effect, **every line summed** (the AMD FY2011, NEM and EIX rule; `one_off_tests`): 2021 nets to a charge of $1.18 (the EWC
+    write-offs' -$264M, $1.31 a share, against $0.13 of Utility items), $5.54 above half of the $6.72 without them; 2022 nets to a charge
+    of $0.57 (the SERI settlement's $(2.01), the securitization's customer sharing $(0.81) and LURC contribution $(0.15) against its tax
+    benefit $1.38 and the storm true-up $0.17, the SERI items, and the EWC line's +$163M, the Palisades gain, +$0.79), $5.37 above half of
+    the $5.94 without them. Read gross, 2022's benefits ($2.46) exceed half of the $2.91 without them, so the mirror test on benefits alone
+    (the 2019-2020 generator's form, where both readings agreed) would exclude 2022; the summed reading is the cross-ticker rule and the
+    securitization's tax benefit and customer sharing are one event; the builder has no encoding of an excluded year inside the history,
+    so the gross reading was not run (disclosed, untested).
+  - **From 2023 the company's adjusted EPS**: "In 2022, the wind down of EWC was completed and that business is no longer a reportable
+    segment. Starting in 2023, the remaining activity from EWC is included in Parent & Other." (the Q4 2023 release). From the 2023 releases
+    every adjustment is a listed one-off (the 2016-2018 IRS audit resolution and its customer sharing, the securitizations, the ANO stator
+    and opportunity sales write-offs, the E-LA FRP settlement, the Hurricane Isaac liability reversal, the Louisiana tax rate change, the
+    2024 pension lift-out, the DOE spent fuel awards for earlier years, the 2026 Independence interest impairment; each name read by the
+    generator's `ONE_OFF_RULES`, every name required to match one), so each year is the company's adjusted EPS, its figure excluding only
+    one-offs: the ACN rule decided in 2008 and used for the operational EPS of 2008-2018. 2023 $6.77 (GAAP $11.10 with the $2.67 and $1.29
+    IRS audit benefits), then $3.39 from the Q4 2024 release (post-split), 2024 $3.65 (GAAP $2.45), 2025 $3.91 (no adjustment).
+  - The history is thus two seams, as published: 2008-2018 operational, 2019-2022 GAAP (EWC's results and impairments in), 2023 on
+    adjusted. From the FY2025 10-K it is 2016 $7.11, 2017 $7.20, 2018 $7.31, 2019 $6.30, 2020 $6.90, 2021 $5.54 (each pre-split, halved by
+    the builder), 2022 $2.68, 2023 $3.39, 2024 $3.65, 2025 $3.91.
+- **The prints' EPS signal**: as reported where either quarter's adjustments remove the EWC business (Q4 2021 to Q4 2023: the 2023 prints'
+  year-ago 2022 quarters carry "2022 EWC Earnings"), the adjusted EPS of both quarters from Q1 2024 (`eps_basis` "adjusted", new in
+  `check_print`). So the Q4 2023 print reads GAAP $4.64 against $0.51 (+809.8%, with the IRS audit benefits) on its 9 dates; the 2023 prints
+  at the adjusted EPS of both quarters are a sensitivity below. The Q2 2022 print's year-ago quarter is a loss ($(0.03)), so its growth is
+  on the loss's absolute value (+2,700.0%, the CAT rule). Revenue and the operating margin as reported.
+- **The merchant nuclear price** is read as before on Q4 2021 to Q2 2022 (+8.9%, +13.8%, -37.6% after Palisades' shutdown); the Q3 2022 and
+  Q4 2022 releases print a dash for the quarter, and from the Q1 2023 release the materials carry no EWC table, so the signal is n/r
+  (scored BASE) through `etr2_engine.py.tmpl`, the None-tolerant copy, which must equal `nr_engine(etr_engine.py.tmpl)` (asserted; the NEE
+  encoding, so the sensitivity variants of the engine carry over). The vintages' displayed price is n/r from the FY2023 10-K.
+- **The guides** (22, each with its basis; still no revenue or margin guide in numbers, so BASE stays the latest quarter's revenue growth plus
+  the buyback):
+  - **FY2022: display only** (`unused`): $6.15-6.45 (Q4 2021 release, Q1 2022 release, the 8-K of 2022-06-23, the Q2 2022 release with "top
+    half of the range" words), $6.25-6.45 (Q3 2022): adjusted EPS that still leaves out the EWC business ("One such adjustment will be the
+    exclusion of EWC earnings from Entergy adjusted EPS. We currently estimate that the contribution of EWC to Entergy’s as-reported EPS will
+    be approximately 15 cents in 2022.", the Q4 2021 release), so FY21's $5.54 stands for FY2022E (the rollover rule), as in 2019-2021.
+  - **FY2023-FY2026: used**, each the adjusted range whose release says only one-offs may be adjusted ("Potential adjustments include the
+    exclusion of regulatory charges related to outstanding regulatory complaints and significant income tax items.", from 2025 "...
+    significant income tax items, certain items recorded as a result of regulatory settlements or decisions, and certain unusual costs or
+    expenses."): FY2023 $6.55-6.85 (with the 8-K of 2023-05-16), then $6.65-6.85; FY2024 $7.05-7.35, then $7.15-7.35 (pre-split, $3.575-3.675
+    from the split); FY2025 $3.75-3.95, then $3.85-3.95; FY2026 $4.25-4.45, then $4.35-4.45. The 8-K of 2022-06-23's outlook ranges for
+    2023-2026 are quoted only to the 2022 range ('...'): each year's own guide supersedes them before it is current, as in 2018-2021.
+- **Dividends:** $1.07, $1.13 and $1.20 (pre-split; $0.60 after) from the Q3 2022, Q3 2023 and Q3 2024 releases ("Entergy’s Board of
+  Directors declared a quarterly dividend of $1.07 per share, a six percent increase."); $0.64 from the Q3 2025 10-Q (2025-10-31, during
+  the session; the Q3 2025 release states none, asserted); 68 cents from the Q3 2026 release. The vintages' rates are the 10-Ks' January
+  declarations ($1.01, $1.07, $1.13, $0.60, $0.64).
+- **Signals and rule T** unchanged (the 1997-2006 thresholds); the retail GWh row is Appendix C's "Total retail sales", "Total retail" from
+  the Q1 2025 release.
+- **Themes.** DURABLE, risk 2: each 10-K's one "cyclical" is still "Some of these factors are inherently cyclical or temporary in nature,
+  such as the weather or economic conditions, ..." (quoted). GENAI (live 2022-11-30) and GLP1 (2023-08-08) join the live themes; every vintage
+  carries its own 10-K's reading of all eight (`theme_reads`; READ_THEMES gains GENAI and GLP1): no FY2021-FY2025 10-K contains "cloud",
+  "e-commerce", "streaming", "crypto", "bitcoin", "blockchain", "digital currenc", "generative", "GLP-1", "weight-loss", "weight loss" or
+  "obesity" (asserted). GENAI: the FY2021-FY2022 10-Ks do not contain "artificial intelligence"; the FY2023 10-K uses it twice as a
+  technology and cyber risk, and the FY2024-FY2025 10-Ks also about others' data centers as Entergy's new load ("... to provide power for
+  new data centers being constructed to support artificial intelligence and other technology capabilities ..."), quoted by clause: AI is
+  demand for Entergy's power and a risk to its own systems, not a substitute for its product, so a scope of software seats, IT services and
+  BPO hours does not name it (the batch's theme call). EV: the 10-Ks name electric vehicles only as load the Utility serves (rate-case
+  tariffs, charging infrastructure, a behavioral charging offering), quoted; ENERGY_TRANSITION as before (no reserves or refinery of
+  Entergy's own; the CO2-intensity clause quoted, its opening words split by a page break in two 10-Ks). The watch list stays empty.
+- **No anachronism added:** the plant, storm, settlement and transaction names of the range are dated by their own filings.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates.** 61 carry a false calendar-year warning, each the release's diluted shares in billions
+  (`SHARES_DIL_B = 0.2028` and the like, 2022-2023). Its first pass found two text leaks, fixed before any outcome: the None-tolerant
+  engine's header named a later release's layout (in the models from 2022-11-03), and the 8-K of 2023-05-16's guide quote ran on into its
+  2024-2025 outlooks (now cut at the 2023 range). The validation ran `cmd_run` per date in one process with the index rebuilt once at the
+  end (`retro_tool.py --archive staging/retrospective index`), the same outputs without re-indexing every ticker per date.
+- **Verbatim:** 791 of 791 strings are in their own filings.
+- **Regression:** `build_etr.py --weekly` over 2008-2009, 2010-2013, 2014-2017 and 2018-2021 leaves the 731 earlier models byte-identical
+  (git status clean): the builder's changes are the split encoding (no split before 2024-12-13), GENAI and GLP1 in READ_THEMES (live only
+  from 2022-11-30), the n/r path (no price is missing before 2022) and the "adjusted" basis (only for prints published from 2022).
+- **Controls** (`controls_etr_2226.py`, in memory, the 2014-2017 encoding): 57 controls (each print's retail GWh, each Q4 print's full-year
+  revenue, each vintage's last-year revenue, each guide's lower bound, display-only ones included, each dividend); none changes a model
+  dated before its publication; 55 change the first weekly date on or after it; 2 are inert, the Q4 2023 and Q4 2024 full-year revenues,
+  as each year's 10-K is public by the first weekly date after its release (2024-02-23 the next day; 2025-02-18 the same afternoon). The
+  split record has no control (a planted ratio or date fails the builder's check against Yahoo's factor).
+- **Leak scan:** 24 hits in 104,671 (model, later token) pairs, all read and kept: "11.88" (14 dates of 2022, a computed FY2022 revenue
+  estimate, $11.74B times the latest quarter's growth, that equals FY2024's later revenue to the cent) and "424.8" (10 dates from the split,
+  2023's 212.4M diluted shares doubled by on_basis, the figure the FY2024 10-K later prints); positive control 256 of 256.
+- **Forward references:** 0 over 81 dated facts. The first runs found four, fixed before any outcome: the FY2021-FY2022 vintages'
+  normalization named the "from 2023" adjusted reading; the Q3 2024 guide and dividend notes named the split's effective date (stated in
+  the same release, reworded to "the split the release announces"); the FY2023 vintage's GENAI reading named the FY2024 10-K's data centers.
+- **Self-text scan:** 50 misses of 1,803 tokens over 81 facts, all read and kept: "ENOI" and "Koch Trading" in the reading of the EWC
+  adjustment (the 2004 and 2006 precedents), "2002", "2004", "2006" and "2011" (the AAPL FY2002 test, the precedents and the AMD FY2011
+  rule), the guidance 8-Ks' source titles ("Entergy SERI", "Entergy UPSA", the author's), and figures rounded to millions ($1,846M,
+  $11,743M, $7,685M).
+- **Firewall** (`retro/tools/firewall.py`, serially, after the build and validation outputs were committed and pushed, before any outcome):
+  it passes at all 10 cutoffs (2022-02-23, GENAI's 2022-11-30, 2023-02-16, GLP1's 2023-08-08, 2024-02-22, 2024-10-31, the split's
+  2024-12-13, 2025-02-18, 2026-02-12 and 2026-11-28: 738 to 987 dates each), 0 files changed and no planted text. The ETR plant now also
+  carries planted GENAI and GLP1 readings and, from 2022, a later print with no merchant price (the n/r path); the price caches parse
+  after the runs.
+
+Seen in the build (method behaviour, not tuned). The window's median rises from 11.9x to 16.2x across the range:
+- **Totals: RICH 244, FAIR 12 of 256 dates.** Legacy tiers: AVOID 244, WATCHLIST 9, ACCUMULATE 3.
+- **2022** (RICH on all 52): no usable guide (the 2022 adjusted ranges leave out EWC), so FY20's $6.90, then FY21's GAAP $5.54 from the Q4
+  2021 print, anchor: 15.2-22.4x against an 11.9-12.8x median, the 81st-100th percentile.
+- **2023** (FAIR on the 12 dates of 2023-01-13 to 2023-04-21, RICH on 40): the FY2023 guide's $6.70, then $6.75, against a median rising to
+  13.9x: 13.6-19.6x, the 50th-90th percentile; the FAIR dates sit at the 66th-88th percentile (19.1-19.2x FY21's $5.54 on the two
+  January dates, 15.0-16.6x the guide after it).
+- **2024** (RICH on all 52): FY24E $7.20 then $7.25 ($3.62 after the split), 14.0-21.5x against 13.9-14.4x.
+- **2025** (RICH on all 52) and **2026** (RICH on all 48): the adjusted guides ($3.85-3.90, $4.35-4.40) at 20.5-27.1x against a median of
+  14.4-16.2x, the 89th-100th percentile: the stock's rise outruns the guided EPS.
+
+How far each call moves the classes (`sens_etr_2226.py`; no outcome consulted; base RICH 244, FAIR 12):
+- a five-year P/E window: 71 classes (RICH to FAIR 59, FAIR to CHEAP 10, RICH to CHEAP 2; 2022-02-11 to 2024-04-12) and 93 tiers, the
+  largest of the carried-over calls;
+- **the deciding call, read the other way from 2023** (GAAP every year: 2023 $11.10, 2024 $2.45, 2025 $3.91, and every adjusted guide
+  unused): 56 classes (RICH to CHEAP 36, RICH to FAIR 10, FAIR to RICH 10; 2023-02-17 to 2025-01-10) and 58 tiers, the batch's largest
+  call: the IRS audit benefits make 2023's GAAP $11.10 the anchor of 2024;
+- 2021-2022 at the adjusted EPS ($6.02, $6.42: the EWC business out) and the 2022 adjusted guides as fields: 16 classes (RICH to FAIR 15,
+  FAIR to RICH 1; 2022-09-30 to 2023-04-06) and 18 tiers;
+- every data signal but the merchant price (n/r, BASE) at its BEAR value: 12 classes (FAIR to RICH, every FAIR date); at XBULL: 11
+  (RICH to FAIR 4, FAIR to CHEAP 7), no tier;
+- no EPS guide (the last full year's EPS on every date): 10 classes (FAIR to RICH, 2023-02-17 to 2023-04-21) and 10 tiers;
+- the 2023 prints at the adjusted EPS of both quarters (the Q4 2023 print +2.0% instead of +809.8%): no class, no tier;
+- the margin change at 0bp in the ten quarters with adjustments over $0.40 a share: no class, no tier.
+
+Judgement calls that could carry hindsight:
+- the end of the EWC adjustment read as the end of a business's recurring results, so 2023 on are the company's adjusted EPS and the
+  2023-2026 adjusted guides fields, by a builder who knows Entergy is now a pure regulated utility; the other way moves 56 classes;
+- 2021-2022 kept at GAAP (the EWC reading of 2019-2021 carried on) and the one-off tests read on every line summed, under which 2022 is
+  kept; the gross reading, under which 2022's benefits exceed half its EPS without them, was not run;
+- the 2023 prints read as reported because their year-ago quarters carry EWC (the Q4 2023 print's +809.8% EPS growth on the IRS audit
+  benefits), the existing both-quarters rule;
+- AI read as demand for Entergy's power and a risk to its systems (GENAI out of scope), EV as load the Utility serves, "cyclical" as
+  weather and economy (DURABLE), ENERGY_TRANSITION as before;
+- every carried-over call (the signals and their 1997-2006 thresholds, the ten-year window): a five-year window moves 71 classes;
+- the parts of the filings listed as not read (the webcast and earnings call presentations, the other 10-Qs): a number guided only there
+  would be missed.
+
+The hindsight results are in `staging/retrospective/ETR/FINDINGS.md`: hypotheses, never inputs.
+
 ## EIX (Edison International): the sixty-ninth ticker, in staging, 2008-2009
 
 The EIX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
