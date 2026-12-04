@@ -47,6 +47,16 @@ each rate ('dividends', the TMO encoding; the first, $0.10 a quarter, from the 8
 print or a Q4 year is text ('later_notes', 'fy_actual_later': the 8-K of 2013-11-13, the Kraft award, whose figures excluding the charge equal the
 release's); CLOUD, live from 2012-10-30, is out of scope, read on the vintage 10-K (no FY2010-FY2013 10-K contains the word cloud).
 
+From 2014 (retro/README.md, "SBUX 2014-2017"; decided before any 2014-2017 model was built or scored): fiscal 2014 at the company's
+figure excluding listed one-offs ($2.66 without the Q1 litigation credit and the Q4 transactions; the ACN rule), GAAP from fiscal 2015, as
+the releases' non-GAAP measures then also remove the recurring amortization of the Starbucks Japan acquired intangibles (the AVGO, PFE,
+V and SYK rule), the fiscal-year EPS guides GAAP likewise; the two-for-one split effective 2015-04-09 (Yahoo's date) is the third
+`splits` record: per-share facts published before it (vintage years, prints, Q4 years, guides, dividend rates) are divided by 2 on dates
+from it and share counts multiplied by 2, and a guide stated on the split-adjusted basis before the split ('split_basis', the 8-K of
+2015-03-19) is multiplied by 2 on the dates before it; a release that points to targets given on its call ('outlook_elsewhere', from the
+Q2 FY17 release) gives no field and withdraws nothing (the ADBE reading); ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, are
+read on the vintage 10-K's own words ('theme_reads'), all out of scope.
+
 Output goes to staging/retrospective/SBUX until the series is added to the archive (--out archive/retrospective/SBUX).
 
 Usage
@@ -60,6 +70,7 @@ import datetime as dt
 import json
 import math
 import os
+import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -87,7 +98,9 @@ GUIDE_KEYS = {"fy", "published", "source", "doc", "note", "display", "display_qu
               "withdrawn", "withdrawn_quote",                                # the fields a guide withdraws for its fiscal year
               # (SBUX 2010-2013) the consolidated operating margin target in numbers, method r2's guided step: a level (the fiscal
               # 2010 non-GAAP range) or an improvement in basis points over the last full year's margin (fiscal 2011 on)
-              "op_margin_guide_pct", "op_margin_step_bp", "margin_quote"}
+              "op_margin_guide_pct", "op_margin_step_bp", "margin_quote",
+              # (SBUX 2014-2017) a range stated on a later split's basis before it is effective; targets given only on the call
+              "split_basis", "outlook_elsewhere", "outlook_elsewhere_quote"}
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"rev": (17, 20, 24, 34), "comps": (4, 5, 7, 10), "stores": (13, 19, 24, 40), "eps": (-46, -11, 23, 88),
                      "op_margin": (-250, -100, 60, 110)}
@@ -173,10 +186,14 @@ def check_guide(g):
 def on_basis(facts, as_of):
     """The fact sheet with every per-share fact on the AS_OF share basis: a split effective on or before AS_OF divides per-share values
     whose share basis predates it and multiplies share counts by it (the NVDA, CRM and ADBE helper). A figure's basis is its filing's
-    date: a vintage year's the date of the filing it comes from ('eps_published'; diluted shares from 'shares_sources')."""
+    date: a vintage year's the date of the filing it comes from ('eps_published'; diluted shares from 'shares_sources'). (SBUX 2014-2017)
+    The prints, their Q4 years, the guides and the dividend rates published before a split are restated too, and a guide stated on a
+    split's basis before that split is effective ('split_basis') is put back on the AS_OF basis (multiplied by the split's ratio)."""
     f = copy.deepcopy(facts)
-    splits = [s for s in f.get("splits", []) if s["effective"] <= as_of]
+    allsp = f.get("splits", [])
+    splits = [s for s in allsp if s["effective"] <= as_of]
     k = lambda basis: math.prod(s["ratio"] for s in splits if basis < s["effective"])
+    ahead = lambda basis: math.prod(s["ratio"] for s in allsp if as_of < s["effective"] <= basis)
     for v in f["history_vintages"]:
         eb = lambda y: v.get("eps_published", {}).get(y, v["published"])
         sb = lambda y: f["sources"][v["shares_sources"][y]]["published"] if y in v.get("shares_sources", {}) else v["published"]
@@ -189,11 +206,29 @@ def on_basis(facts, as_of):
         v["eps_normalized"] = {y: e / k(eb(y)) for y, e in v["eps_normalized"].items()}
         v["diluted_shares_m"] = {y: n * k(sb(y)) for y, n in v["diluted_shares_m"].items()}
         v["split_note"] = "; ".join(notes)
-    for p in f["prints"]:
+    for p in f["prints"]:          # (SBUX 2014-2017) a print released before a split
         r = k(p["published"])
-        assert r == 1, "no print of the range predates a split"
-    for g in f["guides"]:
-        assert k(g["published"]) == 1, "no guide of the range predates a split"
+        if r != 1:
+            p["eps_q"], p["eps_q_prior"] = p["eps_q"] / r, p["eps_q_prior"] / r
+            p["diluted_shares_m"] = p["diluted_shares_m"] * r
+            p["eps_note"] += f" (as released; ÷{r:g} for the later split in the figures)"
+            p["shares_note"] += f" (as released; ×{r:g} for the later split in the figures)"
+            a = p.get("fy_actual")
+            if a:
+                a["eps_normalized"], a["diluted_shares_m"] = a["eps_normalized"] / r, a["diluted_shares_m"] * r
+                a["normalization_note"] += f" (÷{r:g} for the later split)"
+    for g in f["guides"]:          # (SBUX 2014-2017) a guide released before a split, or stated on a split's basis before it
+        r = k(g.get("split_basis", g["published"])) / ahead(g.get("split_basis", g["published"]))
+        if r != 1 and g.get("eps_guide") is not None:
+            g["eps_guide"] = [x / r for x in g["eps_guide"]]
+            if g.get("eps_growth_base") is not None:
+                g["eps_growth_base"] = g["eps_growth_base"] / r
+            g["eps_basis"] += (f" (×{1 / r:g} on the share basis before the split)" if r < 1 else f" (÷{r:g} for the later split)")
+    for d in f.get("dividends", []):   # (SBUX 2014-2017) a dividend rate declared before a split
+        r = k(d["published"])
+        if r != 1:
+            d["quarterly"], d["annual"] = d["quarterly"] / r, d["annual"] / r
+            d["split_note"] = f"÷{r:g} for the later split"
     return f, [s["source"] for s in splits if any(eb < s["effective"] for v in facts["history_vintages"] if v["published"] <= as_of
                                                    for eb in v.get("eps_published", {}).values())]
 
@@ -366,6 +401,8 @@ def build(as_of, facts, raw, spx, engine, out):
                  f"{h['prev_fy_op_margin']:.2f}%"]
         bits += [f"margin words, the step stands: '{g['margin_words']}' ({g['doc']})" for g in fy_guides if g.get("margin_words")
                  and g["published"] >= gm["published"]]
+    bits += [f"targets not in the release, no field: {g['outlook_elsewhere']} ('{g['outlook_elsewhere_quote']}', {g['doc']})"
+             for g in fy_guides if g.get("outlook_elsewhere")]      # (SBUX 2014-2017) given on the call, which is not a filing
     bits += [g["note"] for g in fy_guides[-1:] if g.get("note")]
     guide_text = (f"{next_q} outlook: {q_text}; {fy_now} guides"
                   + (f" ({', '.join(dict.fromkeys(g['doc'] for g in fy_guides))})" if fy_guides else "") + ": " + "; ".join(bits)
@@ -387,7 +424,7 @@ def build(as_of, facts, raw, spx, engine, out):
         d = divs[-1]
         dividend = d["annual"]
         dividend_note = (f"${d['quarterly']:.2f} a quarter x4, the rate the {facts['sources'][d['source']]['title']} first states "
-                         f"('{d['quote']}', {d['source']})")
+                         f"('{d['quote']}', {d['source']}" + (f"; {d['split_note']}" if d.get("split_note") else "") + ")")
     else:
         dividend, dividend_note = h["dividend_annual"], h["dividend_note"]
 
@@ -425,18 +462,26 @@ def build(as_of, facts, raw, spx, engine, out):
                 "  the operating margin as fixed store costs deleverage.")
     theme_summary = "no disruption theme has dated evidence"
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of))
-    if [k for _, k, _ in live] not in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]):
-        sys.exit(f"{as_of}: {[k for _, k, _ in live]} live: the SBUX builder has an encoding for OFFSHORE and CLOUD alone; decide the others first")
+    read = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]     # (SBUX 2014-2017) the last three read in 2014-2017
+    if [k for _, k, _ in live] != read[:len(live)]:
+        sys.exit(f"{as_of}: {[k for _, k, _ in live]} live: the SBUX builder has an encoding for {read} alone; decide the others first")
     if len(live) == 1:
         why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a coffee retailer on this date (OFFSHORE, the one theme "
                f"live, is scoped to '{live[0][2]}'; Starbucks sells coffee in its own and licensed stores, not delivery hours), so the watch "
                "list is empty and these words stay here (the PEP obesity rule)")
-    else:      # (SBUX 2010-2013) CLOUD live from 2012-10-30: out of scope, read on the vintage 10-K's own words
+    elif len(live) == 2:      # (SBUX 2010-2013) CLOUD live from 2012-10-30: out of scope, read on the vintage 10-K's own words
         assert h.get("cloud_absent"), (as_of, "CLOUD is live: the vintage needs its 10-K's cloud reading")
         why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a coffee retailer on this date (OFFSHORE is scoped to "
                f"'{live[0][2]}'; CLOUD to '{live[1][2]}'; Starbucks sells coffee in its own and licensed stores, and the "
                f"{h['published_note']} does not contain the word cloud), so the watch list is empty and these words stay here (the PEP "
                "obesity rule)")
+    else:      # (SBUX 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION live from 2015: each read on the vintage 10-K's own words
+        assert h.get("cloud_absent") and all(k in h.get("theme_reads", {}) for _, k, _ in live[2:]), (as_of, "a live theme unread")
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a coffee retailer on this date: "
+               + "; ".join(f"{k} (from {lf}) is scoped to '{sc}'" for lf, k, sc in live)
+               + f"; Starbucks sells coffee in its own and licensed stores, and the {h['published_note']} does not contain the word cloud; "
+               + "; ".join(f"{k} read on the {h['published_note']}: {h['theme_reads'][k]}" for _, k, _ in live[2:])
+               + "; so the watch list is empty and these words stay here (the PEP obesity rule)")
     cat4 = (f"(4) Net new stores — {latest['stores']:,} open, {latest['stores_pct']:+.1f}% YoY in {latest['quarter']} "
             f"(FY{h['fy_label'][2:]}: {h['prev_fy_stores_growth']:+.1f}%)")
 
@@ -552,6 +597,13 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    # (SBUX 2014-2017) the releases' verbatim 'Earnings per share now expected ...' matches the anachronism term 'SHARE NOW' (BMW's
+    # car-sharing brand, first seen 2019) case-insensitively; only that phrase is whitelisted, and only where every match is it
+    hits = [m.start() for m in re.finditer(r"(?<![\w-])share now(?![\w-])", head + engine, re.I)]
+    if hits:
+        assert all((head + engine)[i - 4:i].lower() == "per " for i in hits), (as_of, "'share now' outside 'per share now'")
+        head = head.replace('TICKER      = "SBUX"\n', 'TICKER      = "SBUX"\nLINT_ALLOW  = ["SHARE NOW"]   # the quoted guides\' '
+                            '"per share now expected": the releases\' words, not the anachronism term\n', 1)
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)

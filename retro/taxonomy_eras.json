@@ -4195,6 +4195,41 @@
     "note": "a Starbucks store format (SBUX 2008-2009); earliest file date of EDGAR full-text search (filings under CIK 829224, 18 hits, every page read): the 8-K 0000829224-15-000003 filed 2015-01-22, its acceptance time not read; no model of any ticker dated before it contains it"
    },
    {
+    "term": "Teavana Oprah Chai",
+    "first_seen": "2014-04-25",
+    "note": "a Starbucks tea (SBUX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 829224, 1 hit): the Q2 FY14 release, 8-K 0000829224-14-000016 accepted 2014-04-24 16:14 ET (after the close)"
+   },
+   {
+    "term": "Starbucks College Achievement Plan",
+    "first_seen": "2014-07-25",
+    "note": "a Starbucks employee benefit (SBUX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 829224, 34 hits, every hit read): the Q3 FY14 release, 8-K 0000829224-14-000026 accepted 2014-07-24 16:08 ET (after the close)"
+   },
+   {
+    "term": "Green Apron Delivery",
+    "first_seen": "2015-10-30",
+    "note": "a Starbucks delivery pilot (SBUX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 829224, 1 hit): the Q4 FY15 release, 8-K 0000829224-15-000034 accepted 2015-10-29 16:05 ET (after the close)"
+   },
+   {
+    "term": "Princi",
+    "first_seen": "2016-07-22",
+    "note": "an Italian bakery Starbucks licensed and invested in (SBUX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 829224, 45 hits, every hit read): the Q3 FY16 release, 8-K 0000829224-16-000070 accepted 2016-07-21 16:06 ET (after the close)"
+   },
+   {
+    "term": "Siren Retail",
+    "first_seen": "2016-07-25",
+    "note": "a Starbucks premium retail unit (SBUX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 829224, 86 hits, every hit read): the 8-K 0001193125-16-656403 accepted 2016-07-25 14:35 ET (during the session)"
+   },
+   {
+    "term": "Nitro Cold Brew",
+    "first_seen": "2016-11-04",
+    "note": "a Starbucks beverage (SBUX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 829224, 4 hits): the Q4 FY16 release, 8-K 0000829224-16-000078 accepted 2016-11-03 16:06 ET (after the close)"
+   },
+   {
+    "term": "Upstanders",
+    "first_seen": "2016-11-04",
+    "note": "a Starbucks original series (SBUX 2014-2017); earliest hit of EDGAR full-text search (filings under CIK 829224, 1 hit): the Q4 FY16 release, 8-K 0000829224-16-000078 accepted 2016-11-03 16:06 ET (after the close)"
+   },
+   {
     "term": "iX3",
     "first_seen": "2019-03-20",
     "approx": true,
