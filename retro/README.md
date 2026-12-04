@@ -52446,8 +52446,12 @@ Controls and checks (before any outcome):
 - **Regression:** the shared code is untouched but for the firewall tool's EIX entries and `taxonomy_eras.json`'s five terms; no other
   ticker's model changes (the new terms appear in none). Adding the GAAP subsidiary rows to the prints (display) left the 105 models
   byte-identical.
-- **Firewall:** see the firewall commit below (run after the build, validation outputs and this section were committed, before any
-  outcome).
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 11
+  cutoffs above (the first week after the first built date, every print, vintage, guide and dividend date of the range, and 2010-01-01: 1 to
+  105 dates each), 0 files changed and no planted text. The plant: a print with absurd revenue, SCE and EMG earnings, margins, EPS, notes and
+  raw figures, a later vintage whose texts, figures, groups, share counts, window start and excluded years are planted, a later core and GAAP
+  guide for every year guided before the cutoff and for the cutoff's year and the next, a dividend, a listing and prices from the cutoff
+  multiplied by 10.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 40, CHEAP 40, FAIR 25.** Legacy tiers: WATCHLIST 28, BUY 27, AVOID 25, ACCUMULATE 25. Robustness: all eight
