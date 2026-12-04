@@ -109,3 +109,421 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $35.36 | Edison International Q3 2009 results | 2.00 | -0.58 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +18.3% | +3.6pp | +7.5% | ✗ |
 | 2009-12-24 | $35.67 | Edison International Q3 2009 results | 2.00 | -0.60 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +22.6% | +5.9pp | +6.7% | ✗ |
 | 2009-12-31 | $34.78 | Edison International Q3 2009 results | 2.00 | -0.55 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +26.4% | +9.4pp | +9.5% | ✗ |
+| 2010-01-08 | $34.50 | Edison International Q3 2009 results | 2.00 | -0.44 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.5% | +8.8pp | +10.5% | ✓ |
+| 2010-01-15 | $35.24 | Edison International Q3 2009 results | 2.00 | -0.48 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.4% | +4.7pp | +8.3% | ✓ |
+| 2010-01-22 | $33.87 | Edison International Q3 2009 results | 2.00 | -0.42 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.1% | +1.8pp | +12.8% | ✓ |
+| 2010-01-29 | $33.32 | Edison International Q3 2009 results | 2.00 | -0.41 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +30.9% | +3.6pp | +14.9% | ✓ |
+| 2010-02-05 | $32.46 | Edison International Q3 2009 results | 2.00 | -0.35 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +34.4% | +3.7pp | +18.2% | ✓ |
+| 2010-02-12 | $32.59 | Edison International Q3 2009 results | 2.00 | -0.36 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +33.9% | +5.1pp | +18.0% | ✓ |
+| 2010-02-19 | $34.24 | Edison International Q3 2009 results | 2.00 | -0.45 | 1.28x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.7% | +0.6pp | +12.5% | ✓ |
+| 2010-02-26 | $32.63 | Edison International Q3 2009 results | 2.00 | -0.36 | 1.11x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +37.2% | +9.2pp | +18.4% | ✓ |
+| 2010-03-02 | $33.23 | Edison International Q4 2009 results | 2.00 | -0.24 | 1.12x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.5% | +9.8pp | +16.5% | ✓ |
+| 2010-03-12 | $33.79 | Edison International Q4 2009 results | 2.00 | -0.27 | 1.18x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.6% | +13.3pp | +15.0% | ✓ |
+| 2010-03-19 | $34.41 | Edison International Q4 2009 results | 2.00 | -0.31 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.2% | +4.4pp | +13.3% | ✓ |
+| 2010-03-26 | $34.02 | Edison International Q4 2009 results | 2.00 | -0.28 | 1.20x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +33.3% | +7.6pp | +15.0% | ✓ |
+| 2010-04-01 | $34.30 | Edison International Q4 2009 results | 2.00 | -0.31 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.4% | +7.6pp | +14.3% | ✓ |
+| 2010-04-09 | $34.22 | Edison International Q4 2009 results | 2.00 | -0.31 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.5% | +12.7pp | +14.9% | ✓ |
+| 2010-04-16 | $33.93 | Edison International Q4 2009 results | 2.00 | -0.30 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.6% | +13.6pp | +16.1% | ✓ |
+| 2010-04-23 | $34.37 | Edison International Q4 2009 results | 2.00 | -0.33 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.8% | +14.4pp | +14.9% | ✓ |
+| 2010-04-30 | $34.37 | Edison International Q4 2009 results | 2.00 | -0.33 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.5% | +13.6pp | +15.2% | ✓ |
+| 2010-05-07 | $33.03 | Edison International Q1 2010 results | 2.20 | +0.04 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.7% | +12.0pp | +20.1% | ✓ |
+| 2010-05-14 | $33.66 | Edison International Q1 2010 results | 2.20 | -0.00 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.2% | +17.1pp | +18.1% | ✗ |
+| 2010-05-21 | $31.71 | Edison International Q1 2010 results | 2.20 | +0.14 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.3% | +22.8pp | +25.7% | ✗ |
+| 2010-05-28 | $32.36 | Edison International Q1 2010 results | 2.20 | +0.09 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.0% | +21.6pp | +23.4% | ✗ |
+| 2010-06-04 | $31.88 | Edison International Q1 2010 results | 2.20 | +0.12 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +49.0% | +24.4pp | +25.6% | ✗ |
+| 2010-06-11 | $32.77 | Edison International Q1 2010 results | 2.20 | +0.06 | 1.07x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.2% | +23.8pp | +22.6% | ✗ |
+| 2010-06-18 | $34.35 | Edison International Q1 2010 results | 2.20 | -0.06 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +41.8% | +16.9pp | +17.4% | ✗ |
+| 2010-06-25 | $32.68 | Edison International Q1 2010 results | 2.20 | +0.07 | 1.02x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +44.5% | +18.0pp | +23.8% | ✗ |
+| 2010-07-02 | $31.13 | Edison International Q1 2010 results | 2.20 | +0.19 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +57.8% | +19.2pp | +30.4% | ✗ |
+| 2010-07-09 | $33.06 | Edison International Q1 2010 results | 2.20 | +0.04 | 1.05x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.5% | +16.4pp | +23.1% | ✗ |
+| 2010-07-16 | $32.55 | Edison International Q1 2010 results | 2.20 | +0.05 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.0% | +16.2pp | +25.5% | ✗ |
+| 2010-07-23 | $32.91 | Edison International Q1 2010 results | 2.20 | +0.03 | 1.04x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.5% | +19.5pp | +24.6% | ✗ |
+| 2010-07-30 | $33.15 | Edison International Q1 2010 results | 2.20 | +0.01 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +48.7% | +18.3pp | +24.1% | ✗ |
+| 2010-08-06 | $34.00 | Edison International Q2 2010 results | 2.15 | -0.14 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.6% | +11.9pp | +21.5% | ✓ |
+| 2010-08-13 | $33.94 | Edison International Q2 2010 results | 2.15 | -0.13 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.5% | +4.8pp | +22.4% | ✓ |
+| 2010-08-20 | $33.86 | Edison International Q2 2010 results | 2.15 | -0.12 | 1.14x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.0% | +3.0pp | +23.2% | ✓ |
+| 2010-08-27 | $33.98 | Edison International Q2 2010 results | 2.15 | -0.14 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.8% | -1.4pp | +23.2% | ✓ |
+| 2010-09-03 | $34.88 | Edison International Q2 2010 results | 2.15 | -0.20 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.9% | +1.0pp | +20.4% | ✓ |
+| 2010-09-10 | $34.39 | Edison International Q2 2010 results | 2.15 | -0.17 | 1.19x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.4% | +3.1pp | +22.5% | ✓ |
+| 2010-09-17 | $33.85 | Edison International Q2 2010 results | 2.15 | -0.12 | 1.13x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.8% | +5.3pp | +24.9% | ✓ |
+| 2010-09-24 | $34.69 | Edison International Q2 2010 results | 2.15 | -0.19 | 1.23x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.0% | +8.5pp | +22.4% | ✓ |
+| 2010-10-01 | $34.63 | Edison International Q2 2010 results | 2.15 | -0.19 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.2% | +9.6pp | +23.0% | ✓ |
+| 2010-10-08 | $35.20 | Edison International Q2 2010 results | 2.15 | -0.22 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.0% | +11.5pp | +21.6% | ✓ |
+| 2010-10-15 | $35.62 | Edison International Q2 2010 results | 2.15 | -0.26 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +39.3% | +12.4pp | +20.6% | ✓ |
+| 2010-10-22 | $35.99 | Edison International Q2 2010 results | 2.15 | -0.28 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +39.1% | +13.4pp | +19.9% | ✓ |
+| 2010-10-29 | $36.90 | Edison International Q3 2010 results | 2.70 | +0.48 | 1.24x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +33.2% | +9.4pp | +17.2% | ✓ |
+| 2010-11-05 | $38.22 | Edison International Q3 2010 results | 2.70 | +0.40 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.2% | +7.2pp | +13.5% | ✓ |
+| 2010-11-12 | $37.57 | Edison International Q3 2010 results | 2.70 | +0.42 | 1.32x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +23.7% | +4.3pp | +15.7% | ✓ |
+| 2010-11-19 | $37.85 | Edison International Q3 2010 results | 2.70 | +0.41 | 1.35x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.4% | +3.3pp | +15.0% | ✓ |
+| 2010-11-26 | $37.06 | Edison International Q3 2010 results | 2.70 | +0.45 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +26.8% | +3.6pp | +17.7% | ✓ |
+| 2010-12-03 | $38.07 | Edison International Q3 2010 results | 2.70 | +0.39 | 1.38x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.3% | +5.9pp | +14.9% | ✓ |
+| 2010-12-10 | $38.18 | Edison International Q3 2010 results | 2.70 | +0.37 | 1.39x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.7% | +5.0pp | +14.9% | ✓ |
+| 2010-12-17 | $38.68 | Edison International Q3 2010 results | 2.70 | +0.34 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +23.0% | +3.6pp | +13.7% | ✓ |
+| 2010-12-23 | $38.70 | Edison International Q3 2010 results | 2.70 | +0.34 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.1% | +6.9pp | +13.9% | ✓ |
+| 2010-12-31 | $38.60 | Edison International Q3 2010 results | 2.70 | +0.35 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +22.7% | +6.8pp | +14.3% | ✓ |
+| 2011-01-07 | $38.74 | Edison International Q3 2010 results | 2.70 | +0.34 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.8% | +6.6pp | +14.2% | ✓ |
+| 2011-01-14 | $37.78 | Edison International Q3 2010 results | 2.70 | +0.40 | 1.34x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +28.8% | +10.8pp | +17.4% | ✓ |
+| 2011-01-21 | $37.39 | Edison International Q3 2010 results | 2.70 | +0.42 | 1.29x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.4% | +11.5pp | +18.8% | ✓ |
+| 2011-01-28 | $36.31 | Edison International Q3 2010 results | 2.70 | +0.48 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +36.0% | +14.0pp | +22.7% | ✓ |
+| 2011-02-04 | $36.75 | Edison International Q3 2010 results | 2.70 | +0.46 | 1.22x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +36.6% | +18.3pp | +21.6% | ✗ |
+| 2011-02-11 | $37.02 | Edison International Q3 2010 results | 2.70 | +0.44 | 1.25x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +36.6% | +18.3pp | +21.1% | ✗ |
+| 2011-02-18 | $36.68 | Edison International Q3 2010 results | 2.70 | +0.46 | 1.21x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | +34.3% | +17.1pp | +22.5% | ✗ |
+| 2011-02-25 | $36.01 | Edison International Q3 2010 results | 2.70 | +0.51 | 1.14x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +34.8% | +17.9pp | +25.0% | ✓ |
+| 2011-03-01 | $37.21 | Edison International Q4 2010 results | 2.35 | -0.72 | 4.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.3% | +16.8pp | +21.2% | ✗ |
+| 2011-03-11 | $37.76 | Edison International Q4 2010 results | 2.35 | -0.75 | 4.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.1% | +17.5pp | +19.9% | ✗ |
+| 2011-03-18 | $35.71 | Edison International Q4 2010 results | 2.35 | -0.59 | 3.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.7% | +22.8pp | +27.2% | ✗ |
+| 2011-03-25 | $36.62 | Edison International Q4 2010 results | 2.35 | -0.66 | 3.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.6% | +23.2pp | +24.5% | ✗ |
+| 2011-04-01 | $37.05 | Edison International Q4 2010 results | 2.35 | -0.69 | 4.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.3% | +21.7pp | +23.4% | ✗ |
+| 2011-04-08 | $37.27 | Edison International Q4 2010 results | 2.35 | -0.71 | 4.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.8% | +21.8pp | +23.1% | ✗ |
+| 2011-04-15 | $38.72 | Edison International Q4 2010 results | 2.35 | -0.81 | 5.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.8% | +17.9pp | +19.0% | ✗ |
+| 2011-04-21 | $38.62 | Edison International Q4 2010 results | 2.35 | -0.81 | 5.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.6% | +22.1pp | +19.7% | ✗ |
+| 2011-04-29 | $39.27 | Edison International Q4 2010 results | 2.35 | -0.84 | 6.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.1% | +23.1pp | +18.3% | ✗ |
+| 2011-05-03 | $39.29 | Edison International Q1 2011 results | 2.15 | -1.08 | 6.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.6% | +16.4pp | +18.6% | ✗ |
+| 2011-05-13 | $39.55 | Edison International Q1 2011 results | 2.15 | -1.09 | 6.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.6% | +6.3pp | +18.2% | ✗ |
+| 2011-05-20 | $39.72 | Edison International Q1 2011 results | 2.15 | -1.09 | 7.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.6% | -0.7pp | +18.0% | ✓ |
+| 2011-05-27 | $39.32 | Edison International Q1 2011 results | 2.15 | -1.06 | 5.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | -0.2pp | +19.3% | ✓ |
+| 2011-06-03 | $38.91 | Edison International Q1 2011 results | 2.15 | -1.03 | 4.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | -5.6pp | +20.6% | ✓ |
+| 2011-06-10 | $39.00 | Edison International Q1 2011 results | 2.15 | -1.04 | 5.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.4% | -6.3pp | +20.4% | ✓ |
+| 2011-06-17 | $39.24 | Edison International Q1 2011 results | 2.15 | -1.05 | 5.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.6% | -6.0pp | +19.7% | ✓ |
+| 2011-06-24 | $38.70 | Edison International Q1 2011 results | 2.15 | -1.01 | 4.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.1% | -2.5pp | +21.4% | ✓ |
+| 2011-07-01 | $38.87 | Edison International Q1 2011 results | 2.15 | -1.03 | 4.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | +2.9pp | +21.0% | ✗ |
+| 2011-07-08 | $39.05 | Edison International Q1 2011 results | 2.15 | -1.04 | 5.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.8% | +0.3pp | +20.5% | ✗ |
+| 2011-07-15 | $38.57 | Edison International Q1 2011 results | 2.15 | -1.01 | 4.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.5% | +2.3pp | +22.1% | ✗ |
+| 2011-07-22 | $39.23 | Edison International Q1 2011 results | 2.15 | -1.05 | 5.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.5% | +3.0pp | +20.2% | ✗ |
+| 2011-07-29 | $38.07 | Edison International Q1 2011 results | 2.15 | -0.97 | 4.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.7% | +2.7pp | +24.1% | ✗ |
+| 2011-08-05 | $35.05 | Edison International Q2 2011 results | 2.30 | -0.25 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.6% | -0.6pp | +35.0% | ✗ |
+| 2011-08-12 | $34.78 | Edison International Q2 2011 results | 2.30 | -0.22 | 2.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.8% | -1.4pp | +36.3% | ✗ |
+| 2011-08-19 | $35.86 | Edison International Q2 2011 results | 2.30 | -0.35 | 2.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.3% | -14.4pp | +32.3% | ✗ |
+| 2011-08-26 | $35.98 | Edison International Q2 2011 results | 2.30 | -0.36 | 2.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.4% | -10.4pp | +32.0% | ✗ |
+| 2011-09-02 | $36.19 | Edison International Q2 2011 results | 2.30 | -0.38 | 2.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.1% | -9.9pp | +31.3% | ✗ |
+| 2011-09-09 | $35.36 | Edison International Q2 2011 results | 2.30 | -0.28 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.0% | -13.8pp | +34.4% | ✗ |
+| 2011-09-16 | $37.76 | Edison International Q2 2011 results | 2.30 | -0.53 | 3.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.1% | -18.5pp | +25.9% | ✓ |
+| 2011-09-23 | $37.11 | Edison International Q2 2011 results | 2.30 | -0.47 | 3.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.9% | -21.3pp | +28.2% | ✗ |
+| 2011-09-30 | $38.25 | Edison International Q2 2011 results | 2.30 | -0.58 | 3.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.4% | -26.7pp | +24.4% | ✓ |
+| 2011-10-07 | $37.74 | Edison International Q2 2011 results | 2.30 | -0.53 | 3.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.0% | -21.1pp | +26.0% | ✓ |
+| 2011-10-14 | $38.25 | Edison International Q2 2011 results | 2.30 | -0.58 | 3.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.9% | -13.6pp | +24.4% | ✓ |
+| 2011-10-21 | $39.56 | Edison International Q2 2011 results | 2.30 | -0.67 | 4.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.8% | -16.9pp | +20.3% | ✓ |
+| 2011-10-28 | $40.72 | Edison International Q2 2011 results | 2.30 | -0.73 | 6.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.4% | -14.5pp | +17.0% | ✓ |
+| 2011-11-03 | $41.13 | Edison International Q3 2011 results | 2.15 | -0.89 | 5.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.7% | -17.8pp | +15.9% | ✓ |
+| 2011-11-11 | $40.77 | Edison International Q3 2011 results | 2.15 | -0.87 | 4.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.6% | -18.3pp | +17.1% | ✓ |
+| 2011-11-18 | $39.61 | Edison International Q3 2011 results | 2.15 | -0.79 | 4.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.1% | -22.1pp | +20.8% | ✓ |
+| 2011-11-25 | $37.85 | Edison International Q3 2011 results | 2.15 | -0.64 | 3.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.3% | -33.3pp | +26.5% | ✓ |
+| 2011-12-02 | $38.46 | Edison International Q3 2011 results | 2.15 | -0.69 | 3.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.8% | -22.8pp | +24.6% | ✓ |
+| 2011-12-09 | $39.05 | Edison International Q3 2011 results | 2.15 | -0.74 | 3.65x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.2% | -23.7pp | +22.8% | ✓ |
+| 2011-12-16 | $39.30 | Edison International Q3 2011 results | 2.15 | -0.75 | 3.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.7% | -28.2pp | +22.0% | ✓ |
+| 2011-12-23 | $41.19 | Edison International Q3 2011 results | 2.15 | -0.89 | 5.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.5% | -31.1pp | +16.4% | ✓ |
+| 2011-12-30 | $41.40 | Edison International Q3 2011 results | 2.15 | -0.90 | 5.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.3% | -33.3pp | +15.9% | ✓ |
+| 2012-01-06 | $40.39 | Edison International Q3 2011 results | 2.15 | -0.83 | 4.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.1% | -28.8pp | +18.8% | ✓ |
+| 2012-01-13 | $40.57 | Edison International Q3 2011 results | 2.15 | -0.85 | 4.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.7% | -27.3pp | +18.2% | ✓ |
+| 2012-01-20 | $40.49 | Edison International Q3 2011 results | 2.15 | -0.84 | 4.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.5% | -21.6pp | +18.5% | ✓ |
+| 2012-01-27 | $41.06 | Edison International Q3 2011 results | 2.15 | -0.88 | 5.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.5% | -18.5pp | +16.9% | ✓ |
+| 2012-02-03 | $41.08 | Edison International Q3 2011 results | 2.15 | -0.89 | 5.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.8% | -10.4pp | +16.8% | ✓ |
+| 2012-02-10 | $41.09 | Edison International Q3 2011 results | 2.15 | -0.89 | 5.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.3% | -13.5pp | +16.8% | ✓ |
+| 2012-02-17 | $41.16 | Edison International Q3 2011 results | 2.15 | -0.89 | 5.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | -10.3pp | +16.7% | ✓ |
+| 2012-02-24 | $42.23 | Edison International Q3 2011 results | 2.15 | -0.96 | 6.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.3% | -11.5pp | +14.0% | ✓ |
+| 2012-03-02 | $42.81 | Edison International Q4 2011 results | 2.00 | -1.08 | 4.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.6% | -11.8pp | +12.6% | ✓ |
+| 2012-03-09 | $42.82 | Edison International Q4 2011 results | 2.00 | -1.08 | 4.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | -15.2pp | +12.7% | ✓ |
+| 2012-03-16 | $42.64 | Edison International Q4 2011 results | 2.00 | -1.08 | 4.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.4% | -7.4pp | +13.2% | ✓ |
+| 2012-03-23 | $42.67 | Edison International Q4 2011 results | 2.00 | -1.08 | 4.32x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.5% | -5.6pp | +13.2% | ✗ |
+| 2012-03-30 | $42.51 | Edison International Q4 2011 results | 2.00 | -1.06 | 4.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.4% | -0.0pp | +13.8% | ✗ |
+| 2012-04-05 | $42.79 | Edison International Q4 2011 results | 2.00 | -1.08 | 4.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.0% | -1.1pp | +13.3% | ✗ |
+| 2012-04-13 | $41.57 | Edison International Q4 2011 results | 2.00 | -1.01 | 3.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.0% | +4.8pp | +16.9% | ✗ |
+| 2012-04-20 | $42.89 | Edison International Q4 2011 results | 2.00 | -1.09 | 4.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.8% | -2.2pp | +13.4% | ✗ |
+| 2012-04-27 | $43.81 | Edison International Q4 2011 results | 2.00 | -1.13 | 5.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.1% | -1.3pp | +11.2% | ✗ |
+| 2012-05-04 | $43.76 | Edison International Q1 2012 results | 1.65 | -1.38 | 5.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.7% | -9.5pp | +11.5% | ✗ |
+| 2012-05-11 | $44.39 | Edison International Q1 2012 results | 1.65 | -1.41 | 5.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.7% | -12.9pp | +10.2% | ✓ |
+| 2012-05-18 | $43.82 | Edison International Q1 2012 results | 1.65 | -1.38 | 5.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.3% | -17.7pp | +11.9% | ✗ |
+| 2012-05-25 | $45.00 | Edison International Q1 2012 results | 1.65 | -1.44 | 6.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.1% | -23.1pp | +9.2% | ✓ |
+| 2012-06-01 | $44.37 | Edison International Q1 2012 results | 1.65 | -1.41 | 5.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | -25.2pp | +11.0% | ✓ |
+| 2012-06-08 | $46.04 | Edison International Q1 2012 results | 1.65 | -1.49 | 8.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.7% | -24.1pp | +7.4% | ✓ |
+| 2012-06-15 | $46.14 | Edison International Q1 2012 results | 1.65 | -1.50 | 9.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.8% | -24.3pp | +7.5% | ✓ |
+| 2012-06-22 | $44.59 | Edison International Q1 2012 results | 1.65 | -1.42 | 6.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.2% | -16.8pp | +11.7% | ✗ |
+| 2012-06-29 | $46.20 | Edison International Q1 2012 results | 1.65 | -1.51 | 9.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.1% | -18.8pp | +8.3% | ✓ |
+| 2012-07-06 | $45.65 | Edison International Q1 2012 results | 1.65 | -1.48 | 7.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.3% | -23.1pp | +10.0% | ✓ |
+| 2012-07-13 | $46.41 | Edison International Q1 2012 results | 1.65 | -1.51 | 9.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | -22.0pp | +8.5% | ✓ |
+| 2012-07-20 | $46.01 | Edison International Q1 2012 results | 1.65 | -1.49 | 8.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.1% | -19.9pp | +9.8% | ✓ |
+| 2012-07-27 | $46.36 | Edison International Q1 2012 results | 1.65 | -1.51 | 9.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | -19.5pp | +9.3% | ✓ |
+| 2012-08-02 | $45.01 | Edison International Q2 2012 results | 1.85 | -1.24 | 6.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | -15.6pp | +12.9% | ✓ |
+| 2012-08-10 | $44.98 | Edison International Q2 2012 results | 1.85 | -1.24 | 6.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.6% | -9.5pp | +13.2% | ✗ |
+| 2012-08-17 | $44.76 | Edison International Q2 2012 results | 1.85 | -1.23 | 6.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.3% | -8.3pp | +14.2% | ✗ |
+| 2012-08-24 | $43.87 | Edison International Q2 2012 results | 1.85 | -1.18 | 5.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.6% | -6.1pp | +17.0% | ✗ |
+| 2012-08-31 | $43.79 | Edison International Q2 2012 results | 1.85 | -1.17 | 5.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.3% | -5.8pp | +17.8% | ✗ |
+| 2012-09-07 | $44.31 | Edison International Q2 2012 results | 1.85 | -1.19 | 5.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.4% | -3.7pp | +16.9% | ✗ |
+| 2012-09-14 | $45.17 | Edison International Q2 2012 results | 1.85 | -1.26 | 6.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.0% | -7.9pp | +15.3% | ✓ |
+| 2012-09-21 | $45.39 | Edison International Q2 2012 results | 1.85 | -1.27 | 7.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.6% | -8.8pp | +15.2% | ✗ |
+| 2012-09-28 | $45.69 | Edison International Q2 2012 results | 1.85 | -1.28 | 7.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.2% | -14.2pp | +14.9% | ✓ |
+| 2012-10-05 | $47.25 | Edison International Q2 2012 results | 1.85 | -1.35 | 12.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.7% | -13.7pp | +11.6% | ✓ |
+| 2012-10-12 | $46.59 | Edison International Q2 2012 results | 1.85 | -1.33 | 10.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.8% | -8.5pp | +13.6% | ✓ |
+| 2012-10-19 | $47.40 | Edison International Q2 2012 results | 1.85 | -1.35 | 13.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.8% | -6.6pp | +12.1% | ✓ |
+| 2012-10-26 | $46.57 | Edison International Q2 2012 results | 1.85 | -1.31 | 10.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | -7.8pp | +14.6% | ✗ |
+| 2012-11-02 | $46.69 | Edison International Q3 2012 results | 2.00 | -1.07 | 8.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.0% | -7.5pp | +14.8% | ✗ |
+| 2012-11-09 | $44.17 | Edison International Q3 2012 results | 2.00 | -0.90 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.5% | -4.8pp | +22.0% | ✗ |
+| 2012-11-16 | $44.46 | Edison International Q3 2012 results | 2.00 | -0.91 | 4.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.1% | -9.8pp | +21.8% | ✗ |
+| 2012-11-23 | $43.49 | Edison International Q3 2012 results | 2.00 | -0.84 | 3.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +50.0% | -1.3pp | +25.2% | ✗ |
+| 2012-11-30 | $45.48 | Edison International Q3 2012 results | 2.00 | -0.99 | 5.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.8% | -4.9pp | +20.3% | ✗ |
+| 2012-12-07 | $44.98 | Edison International Q3 2012 results | 2.00 | -0.94 | 4.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.6% | -3.4pp | +22.5% | ✗ |
+| 2012-12-14 | $44.81 | Edison International Q3 2012 results | 2.00 | -0.93 | 4.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.0% | +2.7pp | +23.8% | ✗ |
+| 2012-12-21 | $45.82 | Edison International Q3 2012 results | 2.00 | -0.99 | 5.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.5% | -2.2pp | +21.8% | ✗ |
+| 2012-12-28 | $44.77 | Edison International Q3 2012 results | 2.00 | -0.93 | 4.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.3% | +2.3pp | +25.4% | ✗ |
+| 2013-01-04 | $47.00 | Edison International Q3 2012 results | 2.00 | -1.06 | 6.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.4% | +0.2pp | +20.1% | ✗ |
+| 2013-01-11 | $45.80 | Edison International Q3 2012 results | 2.00 | -0.99 | 5.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.3% | +9.6pp | +24.2% | ✗ |
+| 2013-01-18 | $46.55 | Edison International Q3 2012 results | 2.00 | -1.03 | 6.16x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.2% | +11.4pp | +23.1% | ✗ |
+| 2013-01-25 | $47.03 | Edison International Q3 2012 results | 2.00 | -1.06 | 6.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.5% | +10.3pp | +22.5% | ✗ |
+| 2013-02-01 | $48.19 | Edison International Q3 2012 results | 2.00 | -1.11 | 9.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.3% | +10.7pp | +20.5% | ✗ |
+| 2013-02-08 | $47.84 | Edison International Q3 2012 results | 2.00 | -1.09 | 8.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.5% | +0.4pp | +22.1% | ✗ |
+| 2013-02-15 | $46.68 | Edison International Q3 2012 results | 2.00 | -1.04 | 6.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.9% | -1.8pp | +25.8% | ✗ |
+| 2013-02-22 | $46.86 | Edison International Q3 2012 results | 2.00 | -1.06 | 6.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.9% | -1.0pp | +25.8% | ✗ |
+| 2013-02-28 | $48.03 | Edison International Q4 2012 results | 2.95 | +0.74 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.7% | -4.0pp | +23.2% | ✓ |
+| 2013-03-08 | $50.72 | Edison International Q4 2012 results | 2.95 | +0.46 | 1.65x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +26.5% | -11.6pp | +17.1% | ✓ |
+| 2013-03-15 | $50.94 | Edison International Q4 2012 results | 2.95 | +0.45 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.9% | -7.3pp | +17.1% | ✓ |
+| 2013-03-22 | $50.41 | Edison International Q4 2012 results | 2.95 | +0.50 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.0% | -7.0pp | +18.8% | ✓ |
+| 2013-03-28 | $50.32 | Edison International Q4 2012 results | 2.95 | +0.51 | 1.49x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +29.4% | -6.7pp | +19.3% | ✓ |
+| 2013-04-05 | $50.88 | Edison International Q4 2012 results | 2.95 | +0.48 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +29.7% | -8.2pp | +18.2% | ✓ |
+| 2013-04-12 | $51.95 | Edison International Q4 2012 results | 2.95 | +0.42 | 1.68x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.4% | -8.5pp | +16.1% | ✓ |
+| 2013-04-19 | $52.47 | Edison International Q4 2012 results | 2.95 | +0.39 | 1.74x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +22.0% | -16.5pp | +15.1% | ✗ |
+| 2013-04-26 | $53.35 | Edison International Q4 2012 results | 2.95 | +0.34 | 1.86x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +20.9% | -17.5pp | +13.4% | ✗ |
+| 2013-05-02 | $52.53 | Edison International Q1 2013 results | 2.65 | -0.40 | 5.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.7% | -13.8pp | +15.3% | ✓ |
+| 2013-05-10 | $50.01 | Edison International Q1 2013 results | 2.65 | -0.28 | 3.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.2% | -6.9pp | +21.3% | ✓ |
+| 2013-05-17 | $48.80 | Edison International Q1 2013 results | 2.65 | -0.11 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +29.9% | -1.8pp | +24.5% | ✓ |
+| 2013-05-24 | $47.71 | Edison International Q1 2013 results | 2.65 | -0.03 | 2.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.5% | +0.1pp | +27.7% | ✗ |
+| 2013-05-31 | $45.94 | Edison International Q1 2013 results | 2.65 | +0.12 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.7% | +5.0pp | +32.8% | ✗ |
+| 2013-06-07 | $47.61 | Edison International Q1 2013 results | 2.65 | -0.28 | 3.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.3% | -4.5pp | +28.3% | ✓ |
+| 2013-06-14 | $47.15 | Edison International Q1 2013 results | 2.65 | -0.26 | 3.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.5% | -5.7pp | +29.6% | ✓ |
+| 2013-06-21 | $46.06 | Edison International Q1 2013 results | 2.65 | -0.09 | 2.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.6% | -3.7pp | +32.7% | ✗ |
+| 2013-06-28 | $48.16 | Edison International Q1 2013 results | 2.65 | -0.32 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.0% | -12.5pp | +26.9% | ✓ |
+| 2013-07-05 | $46.06 | Edison International Q1 2013 results | 2.65 | -0.08 | 2.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.5% | -0.4pp | +32.7% | ✓ |
+| 2013-07-12 | $48.47 | Edison International Q1 2013 results | 2.65 | -0.34 | 4.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.8% | -2.6pp | +26.1% | ✓ |
+| 2013-07-19 | $49.71 | Edison International Q1 2013 results | 2.65 | -0.39 | 4.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.8% | -6.3pp | +23.1% | ✓ |
+| 2013-07-26 | $49.09 | Edison International Q1 2013 results | 2.65 | -0.37 | 4.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.6% | -3.9pp | +24.7% | ✓ |
+| 2013-08-02 | $49.37 | Edison International Q2 2013 results | 2.50 | -0.34 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.6% | +0.1pp | +24.1% | ✗ |
+| 2013-08-09 | $49.08 | Edison International Q2 2013 results | 2.50 | -0.31 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | +3.1pp | +25.0% | ✗ |
+| 2013-08-16 | $46.98 | Edison International Q2 2013 results | 2.50 | -0.13 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.5% | +5.7pp | +30.7% | ✗ |
+| 2013-08-23 | $46.48 | Edison International Q2 2013 results | 2.50 | +0.04 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +40.2% | +16.9pp | +32.3% | ✗ |
+| 2013-08-30 | $45.89 | Edison International Q2 2013 results | 2.50 | +0.09 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +36.5% | +10.1pp | +34.0% | ✗ |
+| 2013-09-06 | $45.04 | Edison International Q2 2013 results | 2.50 | +0.17 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.3% | +12.8pp | +36.5% | ✓ |
+| 2013-09-13 | $44.94 | Edison International Q2 2013 results | 2.50 | +0.17 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +35.6% | +14.9pp | +36.8% | ✓ |
+| 2013-09-20 | $46.02 | Edison International Q2 2013 results | 2.50 | +0.08 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +39.7% | +20.7pp | +33.7% | ✗ |
+| 2013-09-27 | $45.81 | Edison International Q2 2013 results | 2.50 | +0.10 | 1.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +41.9% | +23.1pp | +34.5% | ✗ |
+| 2013-10-04 | $46.35 | Edison International Q2 2013 results | 2.50 | +0.05 | 1.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 4/8 RICH | +42.8% | +22.8pp | +33.2% | ✗ |
+| 2013-10-11 | $47.68 | Edison International Q2 2013 results | 2.50 | -0.18 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.9% | +16.1pp | +29.7% | ✗ |
+| 2013-10-18 | $48.38 | Edison International Q2 2013 results | 2.50 | -0.25 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +39.3% | +18.2pp | +28.1% | ✗ |
+| 2013-10-25 | $49.41 | Edison International Q2 2013 results | 2.50 | -0.33 | 2.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.9% | +14.5pp | +25.6% | ✗ |
+| 2013-10-31 | $49.03 | Edison International Q3 2013 results | 2.65 | -0.18 | 3.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.7% | +7.0pp | +26.6% | ✗ |
+| 2013-11-08 | $49.05 | Edison International Q3 2013 results | 2.65 | -0.18 | 3.69x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.7% | +3.8pp | +26.4% | ✗ |
+| 2013-11-15 | $49.17 | Edison International Q3 2013 results | 2.65 | -0.19 | 3.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.7% | +10.9pp | +26.0% | ✗ |
+| 2013-11-22 | $46.00 | Edison International Q3 2013 results | 2.65 | +0.05 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +38.4% | +18.3pp | +34.6% | ✗ |
+| 2013-11-29 | $46.21 | Edison International Q3 2013 results | 2.65 | +0.03 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.3% | +15.2pp | +33.9% | ✗ |
+| 2013-12-06 | $45.89 | Edison International Q3 2013 results | 2.65 | +0.07 | 2.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.9% | +17.8pp | +34.6% | ✗ |
+| 2013-12-13 | $45.68 | Edison International Q3 2013 results | 2.65 | +0.09 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.4% | +18.7pp | +35.0% | ✗ |
+| 2013-12-20 | $46.58 | Edison International Q3 2013 results | 2.65 | -0.00 | 2.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.7% | +20.1pp | +32.2% | ✗ |
+| 2013-12-27 | $45.97 | Edison International Q3 2013 results | 2.65 | +0.06 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.3% | +21.0pp | +33.8% | ✗ |
+| 2013-12-31 | $46.30 | Edison International Q3 2013 results | 2.65 | +0.02 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.2% | +21.3pp | +32.7% | ✗ |
+| 2014-01-03 | $45.44 | Edison International Q3 2013 results | 2.65 | +0.11 | 2.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +37.4% | +21.5pp | +35.1% | ✗ |
+| 2014-01-10 | $45.51 | Edison International Q3 2013 results | 2.65 | +0.10 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +35.1% | +26.5pp | +34.6% | ✗ |
+| 2014-01-17 | $46.90 | Edison International Q3 2013 results | 2.65 | -0.03 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.9% | +26.3pp | +30.2% | ✗ |
+| 2014-01-24 | $46.92 | Edison International Q3 2013 results | 2.65 | -0.03 | 2.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.2% | +23.2pp | +29.9% | ✗ |
+| 2014-01-31 | $48.16 | Edison International Q3 2013 results | 2.65 | -0.12 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.0% | +21.8pp | +26.2% | ✗ |
+| 2014-02-07 | $48.71 | Edison International Q3 2013 results | 2.65 | -0.16 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.5% | +27.5pp | +24.6% | ✗ |
+| 2014-02-14 | $50.54 | Edison International Q3 2013 results | 2.65 | -0.27 | 4.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.6% | +22.8pp | +20.1% | ✗ |
+| 2014-02-21 | $51.36 | Edison International Q3 2013 results | 2.65 | -0.41 | 5.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.7% | +19.9pp | +18.1% | ✗ |
+| 2014-02-27 | $52.07 | Edison International Q4 2013 results | 1.85 | -1.29 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.3% | +26.0pp | +16.5% | ✗ |
+| 2014-03-07 | $51.42 | Edison International Q4 2013 results | 1.85 | -1.15 | 2.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.6% | +28.8pp | +18.2% | ✗ |
+| 2014-03-14 | $52.06 | Edison International Q4 2013 results | 1.85 | -1.29 | 2.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.9% | +26.9pp | +17.1% | ✗ |
+| 2014-03-21 | $53.87 | Edison International Q4 2013 results | 1.85 | -1.37 | 3.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.5% | +24.1pp | +13.4% | ✗ |
+| 2014-03-28 | $55.29 | Edison International Q4 2013 results | 1.85 | -1.42 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.2% | +20.1pp | +10.7% | ✗ |
+| 2014-04-04 | $55.93 | Edison International Q4 2013 results | 1.85 | -1.44 | 4.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.4% | +19.3pp | +9.8% | ✗ |
+| 2014-04-11 | $56.32 | Edison International Q4 2013 results | 1.85 | -1.46 | 4.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.2% | +14.3pp | +9.2% | ✗ |
+| 2014-04-17 | $56.38 | Edison International Q4 2013 results | 1.85 | -1.46 | 4.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.0% | +16.1pp | +9.4% | ✗ |
+| 2014-04-25 | $56.93 | Edison International Q4 2013 results | 1.85 | -1.47 | 5.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.6% | +10.2pp | +8.7% | ✗ |
+| 2014-05-01 | $56.70 | Edison International Q1 2014 results | 2.50 | -0.57 | 4.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.6% | +16.7pp | +9.3% | ✗ |
+| 2014-05-09 | $55.29 | Edison International Q1 2014 results | 2.50 | -0.52 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.3% | +23.4pp | +12.6% | ✗ |
+| 2014-05-16 | $55.28 | Edison International Q1 2014 results | 2.50 | -0.52 | 3.79x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.2% | +20.9pp | +13.1% | ✗ |
+| 2014-05-23 | $54.02 | Edison International Q1 2014 results | 2.50 | -0.47 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +34.3% | +22.2pp | +16.0% | ✗ |
+| 2014-05-30 | $55.14 | Edison International Q1 2014 results | 2.50 | -0.51 | 3.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.4% | +21.0pp | +13.9% | ✗ |
+| 2014-06-06 | $56.06 | Edison International Q1 2014 results | 2.50 | -0.54 | 4.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.4% | +22.9pp | +12.5% | ✗ |
+| 2014-06-13 | $54.89 | Edison International Q1 2014 results | 2.50 | -0.51 | 3.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.7% | +29.0pp | +15.5% | ✗ |
+| 2014-06-20 | $57.59 | Edison International Q1 2014 results | 2.50 | -0.61 | 5.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.2% | +23.8pp | +10.6% | ✗ |
+| 2014-06-27 | $57.37 | Edison International Q1 2014 results | 2.50 | -0.60 | 5.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.5% | +32.2pp | +11.7% | ✗ |
+| 2014-07-03 | $55.82 | Edison International Q1 2014 results | 2.50 | -0.54 | 4.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.3% | +35.2pp | +15.4% | ✗ |
+| 2014-07-11 | $56.62 | Edison International Q1 2014 results | 2.50 | -0.57 | 4.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.9% | +31.0pp | +14.4% | ✗ |
+| 2014-07-18 | $57.11 | Edison International Q1 2014 results | 2.50 | -0.59 | 5.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.3% | +27.6pp | +14.1% | ✗ |
+| 2014-07-25 | $56.62 | Edison International Q1 2014 results | 2.50 | -0.57 | 4.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.8% | +29.0pp | +15.8% | ✗ |
+| 2014-08-01 | $55.94 | Edison International Q2 2014 results | 2.50 | -0.79 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.9% | +26.9pp | +17.8% | ✗ |
+| 2014-08-08 | $56.92 | Edison International Q2 2014 results | 2.50 | -0.82 | 5.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.8% | +20.6pp | +16.3% | ✗ |
+| 2014-08-15 | $57.35 | Edison International Q2 2014 results | 2.50 | -0.84 | 5.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.1% | +19.8pp | +15.9% | ✗ |
+| 2014-08-22 | $58.49 | Edison International Q2 2014 results | 2.50 | -0.87 | 7.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.1% | +19.2pp | +14.1% | ✗ |
+| 2014-08-29 | $59.14 | Edison International Q2 2014 results | 2.50 | -0.89 | 8.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.0% | +16.0pp | +13.3% | ✗ |
+| 2014-09-05 | $59.48 | Edison International Q2 2014 results | 2.50 | -0.90 | 9.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.7% | +17.0pp | +13.1% | ✗ |
+| 2014-09-12 | $56.88 | Edison International Q2 2014 results | 2.50 | -0.82 | 5.05x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.6% | +20.7pp | +18.8% | ✗ |
+| 2014-09-19 | $57.91 | Edison International Q2 2014 results | 2.50 | -0.85 | 6.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.9% | +22.3pp | +17.1% | ✗ |
+| 2014-09-26 | $55.79 | Edison International Q2 2014 results | 2.50 | -0.79 | 4.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.0% | +28.4pp | +22.0% | ✗ |
+| 2014-10-03 | $56.60 | Edison International Q2 2014 results | 2.50 | -0.81 | 4.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.5% | +18.3pp | +20.7% | ✗ |
+| 2014-10-10 | $57.72 | Edison International Q2 2014 results | 2.50 | -0.85 | 6.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | +10.0pp | +18.6% | ✗ |
+| 2014-10-17 | $58.76 | Edison International Q2 2014 results | 2.50 | -0.88 | 7.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.3% | +10.1pp | +16.7% | ✗ |
+| 2014-10-24 | $60.65 | Edison International Q2 2014 results | 2.50 | -0.93 | 14.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.4% | +9.7pp | +13.2% | ✗ |
+| 2014-10-30 | $62.56 | Edison International Q3 2014 results | 2.65 | -0.40 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.6% | +9.7pp | +10.1% | ✗ |
+| 2014-11-07 | $62.38 | Edison International Q3 2014 results | 2.65 | -0.39 | 3.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.5% | +11.5pp | +10.8% | ✗ |
+| 2014-11-14 | $61.76 | Edison International Q3 2014 results | 2.65 | -0.37 | 3.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.5% | +6.2pp | +12.2% | ✗ |
+| 2014-11-21 | $62.45 | Edison International Q3 2014 results | 2.65 | -0.40 | 3.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.7% | +6.0pp | +11.2% | ✗ |
+| 2014-11-28 | $63.56 | Edison International Q3 2014 results | 2.65 | -0.44 | 4.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.8% | +7.2pp | +9.5% | ✗ |
+| 2014-12-05 | $63.63 | Edison International Q3 2014 results | 2.65 | -0.44 | 4.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.2% | +4.9pp | +9.7% | ✗ |
+| 2014-12-12 | $64.00 | Edison International Q3 2014 results | 2.65 | -0.45 | 4.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.7% | -1.2pp | +9.4% | ✓ |
+| 2014-12-19 | $64.80 | Edison International Q3 2014 results | 2.65 | -0.47 | 5.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.0% | +2.6pp | +8.4% | ✗ |
+| 2014-12-26 | $67.54 | Edison International Q3 2014 results | 2.65 | -0.55 | 10.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.8% | -0.7pp | +4.3% | ✓ |
+| 2015-01-02 | $65.51 | Edison International Q3 2014 results | 2.65 | -0.50 | 6.47x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +15.6% | +2.5pp | +7.8% | ✗ |
+| 2015-01-09 | $67.38 | Edison International Q3 2014 results | 2.65 | -0.55 | 10.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.9% | -4.2pp | +5.2% | ✓ |
+| 2015-01-16 | $68.00 | Edison International Q3 2014 results | 2.65 | -0.56 | 12.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.5% | -5.5pp | +4.6% | ✓ |
+| 2015-01-23 | $68.39 | Edison International Q3 2014 results | 2.65 | -0.57 | 14.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.4% | -4.2pp | +4.3% | ✓ |
+| 2015-01-30 | $68.15 | Edison International Q3 2014 results | 2.65 | -0.56 | 13.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.0% | -7.5pp | +5.0% | ✓ |
+| 2015-02-06 | $64.37 | Edison International Q3 2014 results | 2.65 | -0.45 | 5.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.8% | +3.2pp | +11.5% | ✗ |
+| 2015-02-13 | $62.91 | Edison International Q3 2014 results | 2.65 | -0.40 | 4.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.0% | +10.9pp | +14.4% | ✗ |
+| 2015-02-20 | $64.09 | Edison International Q3 2014 results | 2.65 | -0.44 | 4.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | +9.5pp | +12.6% | ✗ |
+| 2015-02-26 | $64.10 | Edison International Q4 2014 results | 2.65 | -1.12 | 6.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.8% | +12.7pp | +12.9% | ✗ |
+| 2015-03-06 | $61.32 | Edison International Q4 2014 results | 2.65 | -1.10 | 3.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | +16.7pp | +18.5% | ✗ |
+| 2015-03-13 | $62.83 | Edison International Q4 2014 results | 2.65 | -1.11 | 5.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.8% | +12.0pp | +15.9% | ✗ |
+| 2015-03-20 | $64.17 | Edison International Q4 2014 results | 2.65 | -1.12 | 6.66x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.6% | +11.9pp | +13.8% | ✗ |
+| 2015-03-27 | $62.18 | Edison International Q4 2014 results | 2.65 | -1.10 | 4.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | +16.9pp | +17.7% | ✗ |
+| 2015-04-02 | $63.04 | Edison International Q4 2014 results | 2.65 | -1.12 | 5.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.4% | +13.9pp | +16.3% | ✗ |
+| 2015-04-10 | $63.79 | Edison International Q4 2014 results | 2.65 | -1.12 | 6.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.6% | +15.3pp | +15.3% | ✗ |
+| 2015-04-17 | $61.07 | Edison International Q4 2014 results | 2.65 | -1.09 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.4% | +21.3pp | +20.7% | ✗ |
+| 2015-04-24 | $61.58 | Edison International Q4 2014 results | 2.65 | -1.09 | 3.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.7% | +21.4pp | +20.0% | ✗ |
+| 2015-04-30 | $60.94 | Edison International Q1 2015 results | 2.20 | -1.79 | 4.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.5% | +19.1pp | +21.6% | ✗ |
+| 2015-05-08 | $60.67 | Edison International Q1 2015 results | 2.20 | -1.79 | 3.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.5% | +20.1pp | +22.4% | ✗ |
+| 2015-05-15 | $60.44 | Edison International Q1 2015 results | 2.20 | -1.79 | 3.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.6% | +19.3pp | +23.1% | ✗ |
+| 2015-05-22 | $60.74 | Edison International Q1 2015 results | 2.20 | -1.79 | 3.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.2% | +19.6pp | +22.8% | ✗ |
+| 2015-05-29 | $60.81 | Edison International Q1 2015 results | 2.20 | -1.79 | 4.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.8% | +19.1pp | +22.9% | ✗ |
+| 2015-06-05 | $57.68 | Edison International Q1 2015 results | 2.20 | -1.37 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.5% | +28.0pp | +29.9% | ✗ |
+| 2015-06-12 | $57.20 | Edison International Q1 2015 results | 2.20 | -1.33 | 2.33x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.3% | +27.2pp | +31.2% | ✗ |
+| 2015-06-19 | $58.61 | Edison International Q1 2015 results | 2.20 | -1.46 | 2.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +46.3% | +26.0pp | +28.3% | ✗ |
+| 2015-06-26 | $56.23 | Edison International Q1 2015 results | 2.20 | -1.24 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.2% | +29.0pp | +34.0% | ✗ |
+| 2015-07-02 | $57.55 | Edison International Q1 2015 results | 2.20 | -1.36 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.8% | +21.8pp | +31.0% | ✗ |
+| 2015-07-10 | $57.95 | Edison International Q1 2015 results | 2.20 | -1.40 | 2.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.8% | +17.6pp | +30.1% | ✗ |
+| 2015-07-17 | $58.54 | Edison International Q1 2015 results | 2.20 | -1.45 | 2.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.7% | +20.0pp | +28.7% | ✗ |
+| 2015-07-24 | $57.65 | Edison International Q1 2015 results | 2.20 | -1.37 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +43.0% | +20.0pp | +30.8% | ✗ |
+| 2015-07-31 | $60.01 | Edison International Q2 2015 results | 2.50 | -1.27 | 3.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.0% | +15.4pp | +25.7% | ✗ |
+| 2015-08-07 | $61.01 | Edison International Q2 2015 results | 2.50 | -1.36 | 4.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.7% | +13.2pp | +23.7% | ✗ |
+| 2015-08-14 | $61.14 | Edison International Q2 2015 results | 2.50 | -1.37 | 4.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.2% | +16.2pp | +23.6% | ✗ |
+| 2015-08-21 | $62.14 | Edison International Q2 2015 results | 2.50 | -1.38 | 5.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | +7.4pp | +21.8% | ✗ |
+| 2015-08-28 | $59.64 | Edison International Q2 2015 results | 2.50 | -1.23 | 3.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.2% | +15.0pp | +27.1% | ✗ |
+| 2015-09-04 | $57.05 | Edison International Q2 2015 results | 2.50 | -0.97 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.1% | +13.8pp | +33.1% | ✗ |
+| 2015-09-11 | $57.92 | Edison International Q2 2015 results | 2.50 | -1.06 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.5% | +16.3pp | +31.3% | ✗ |
+| 2015-09-18 | $61.29 | Edison International Q2 2015 results | 2.50 | -1.37 | 4.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.9% | +5.4pp | +24.4% | ✗ |
+| 2015-09-25 | $62.33 | Edison International Q2 2015 results | 2.50 | -1.39 | 5.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.5% | -0.3pp | +22.5% | ✗ |
+| 2015-10-02 | $63.12 | Edison International Q2 2015 results | 2.50 | -1.40 | 6.38x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.5% | -5.6pp | +21.1% | ✓ |
+| 2015-10-09 | $63.14 | Edison International Q2 2015 results | 2.50 | -1.40 | 6.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | -1.4pp | +21.3% | ✓ |
+| 2015-10-16 | $64.28 | Edison International Q2 2015 results | 2.50 | -1.50 | 8.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.1% | -3.0pp | +19.4% | ✓ |
+| 2015-10-23 | $64.55 | Edison International Q2 2015 results | 2.50 | -1.50 | 9.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.3% | +2.4pp | +19.1% | ✗ |
+| 2015-10-29 | $60.64 | Edison International Q3 2015 results | 1.85 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.8% | +10.0pp | +27.0% | ✗ |
+| 2015-11-06 | $59.06 | Edison International Q3 2015 results | 1.85 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.4% | +12.8pp | +30.7% | ✗ |
+| 2015-11-13 | $59.70 | Edison International Q3 2015 results | 1.85 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.7% | +10.6pp | +29.6% | ✗ |
+| 2015-11-20 | $60.58 | Edison International Q3 2015 results | 1.85 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.5% | +11.7pp | +28.1% | ✗ |
+| 2015-11-27 | $59.43 | Edison International Q3 2015 results | 1.85 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +42.9% | +14.3pp | +30.9% | ✗ |
+| 2015-12-04 | $60.21 | Edison International Q3 2015 results | 1.85 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.1% | +9.7pp | +29.6% | ✗ |
+| 2015-12-11 | $59.23 | Edison International Q3 2015 results | 1.85 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.1% | -6.3pp | +31.8% | ✓ |
+| 2015-12-18 | $59.66 | Edison International Q3 2015 results | 1.85 | -2.28 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.8% | -13.0pp | +30.8% | ✓ |
+| 2015-12-24 | $60.36 | Edison International Q3 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.8% | -19.8pp | +29.2% | ✓ |
+| 2015-12-31 | $59.21 | Edison International Q3 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.9% | -21.6pp | +31.5% | ✓ |
+| 2016-01-08 | $58.28 | Edison International Q3 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | -30.2pp | +33.2% | ✓ |
+| 2016-01-15 | $59.12 | Edison International Q3 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.0% | -41.9pp | +31.1% | ✓ |
+| 2016-01-22 | $59.73 | Edison International Q3 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.1% | -42.2pp | +29.4% | ✓ |
+| 2016-01-29 | $61.80 | Edison International Q3 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +7.8% | -44.0pp | +24.8% | ✓ |
+| 2016-02-05 | $63.29 | Edison International Q3 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.3% | -43.1pp | +21.5% | ✓ |
+| 2016-02-12 | $61.76 | Edison International Q3 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.1% | -43.1pp | +24.0% | ✓ |
+| 2016-02-19 | $62.89 | Edison International Q3 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.8% | -43.3pp | +21.4% | ✓ |
+| 2016-02-25 | $68.79 | Edison International Q4 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.5% | -48.8pp | +10.6% | ✓ |
+| 2016-03-04 | $67.71 | Edison International Q4 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.8% | -44.7pp | +11.8% | ✓ |
+| 2016-03-11 | $70.40 | Edison International Q4 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.7% | -51.8pp | +7.0% | ✓ |
+| 2016-03-18 | $71.43 | Edison International Q4 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.9% | -41.6pp | +5.0% | ✓ |
+| 2016-03-24 | $71.34 | Edison International Q4 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.0% | -38.6pp | +4.7% | ✓ |
+| 2016-04-01 | $71.94 | Edison International Q4 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.5% | -37.2pp | +3.4% | ✓ |
+| 2016-04-08 | $70.69 | Edison International Q4 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.2% | -35.8pp | +4.7% | ✓ |
+| 2016-04-15 | $71.06 | Edison International Q4 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.6% | -36.7pp | +3.7% | ✓ |
+| 2016-04-22 | $68.65 | Edison International Q4 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.3% | -32.3pp | +6.9% | ✓ |
+| 2016-04-29 | $70.71 | Edison International Q4 2015 results | 1.85 | -2.12 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.8% | -34.6pp | +3.4% | ✓ |
+| 2016-05-04 | $72.76 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.5% | -40.8pp | +0.1% | ✓ |
+| 2016-05-13 | $71.41 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.7% | -44.5pp | +1.5% | ✓ |
+| 2016-05-20 | $70.05 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.4% | -43.0pp | +3.0% | ✓ |
+| 2016-05-27 | $70.78 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.9% | -38.8pp | +1.4% | ✓ |
+| 2016-06-03 | $72.53 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.1% | -44.7pp | -1.5% | ✓ |
+| 2016-06-10 | $73.96 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.5% | -50.4pp | -4.0% | ✓ |
+| 2016-06-17 | $74.12 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.6% | -51.4pp | -4.7% | ✓ |
+| 2016-06-24 | $74.59 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.5% | -51.3pp | -5.9% | ✓ |
+| 2016-07-01 | $77.65 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.8% | -46.5pp | -10.0% | ✓ |
+| 2016-07-08 | $78.17 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.5% | -43.5pp | -10.8% | ✓ |
+| 2016-07-15 | $77.18 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.2% | -43.1pp | -10.0% | ✓ |
+| 2016-07-22 | $77.64 | Edison International Q1 2016 results | 2.20 | -1.77 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.4% | -43.6pp | -10.9% | ✓ |
+| 2016-07-29 | $77.38 | Edison International Q2 2016 results | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.3% | -42.3pp | -10.9% | ✓ |
+| 2016-08-05 | $74.99 | Edison International Q2 2016 results | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.7% | -39.0pp | -8.4% | ✓ |
+| 2016-08-12 | $75.84 | Edison International Q2 2016 results | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.3% | -40.2pp | -9.7% | ✓ |
+| 2016-08-19 | $74.21 | Edison International Q2 2016 results | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.2% | -34.6pp | -8.0% | ✓ |
+| 2016-08-26 | $71.90 | Edison International Q2 2016 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.0% | -36.7pp | -5.4% | ✓ |
+| 2016-09-02 | $73.70 | Edison International Q2 2016 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -42.1pp | -8.1% | ✓ |
+| 2016-09-09 | $71.40 | Edison International Q2 2016 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.4% | -39.7pp | -5.4% | ✓ |
+| 2016-09-16 | $73.08 | Edison International Q2 2016 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.4% | -40.7pp | -8.0% | ✓ |
+| 2016-09-23 | $75.62 | Edison International Q2 2016 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.7% | -43.4pp | -11.4% | ✓ |
+| 2016-09-30 | $72.25 | Edison International Q2 2016 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +0.0% | -38.9pp | -7.5% | ✓ |
+| 2016-10-07 | $69.89 | Edison International Q2 2016 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.7% | -32.7pp | -4.7% | ✓ |
+| 2016-10-14 | $70.85 | Edison International Q2 2016 results | 2.00 | -1.95 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.4% | -30.7pp | -6.2% | ✓ |
+| 2016-10-21 | $70.90 | Edison International Q2 2016 results | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +5.6% | -28.0pp | -6.5% | ✓ |
+| 2016-10-28 | $71.88 | Edison International Q2 2016 results | 2.00 | -2.00 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +1.2% | -28.2pp | -8.1% | ✓ |
+| 2016-11-03 | $71.05 | Edison International Q3 2016 results | 2.50 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +2.0% | -32.9pp | -7.3% | ✓ |
+| 2016-11-11 | $68.85 | Edison International Q3 2016 results | 2.50 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.7% | -37.6pp | -4.7% | ✓ |
+| 2016-11-18 | $68.45 | Edison International Q3 2016 results | 2.50 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.7% | -43.5pp | -5.0% | ✓ |
+| 2016-11-25 | $69.76 | Edison International Q3 2016 results | 2.50 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.1% | -40.3pp | -7.4% | ✓ |
+| 2016-12-02 | $69.40 | Edison International Q3 2016 results | 2.50 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -13.7% | -43.6pp | -7.6% | ✓ |
+| 2016-12-09 | $69.97 | Edison International Q3 2016 results | 2.50 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -9.8% | -30.5pp | -8.8% | ✓ |
+| 2016-12-16 | $71.72 | Edison International Q3 2016 results | 2.50 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.4% | -29.9pp | -11.3% | ✓ |
+| 2016-12-23 | $71.90 | Edison International Q3 2016 results | 2.50 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.5% | -26.5pp | -11.8% | ✓ |
+| 2016-12-30 | $71.99 | Edison International Q3 2016 results | 2.50 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.0% | -29.3pp | -12.1% | ✓ |
+| 2017-01-06 | $71.69 | Edison International Q3 2016 results | 2.50 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.0% | -27.4pp | -11.8% | ✓ |
+| 2017-01-13 | $72.10 | Edison International Q3 2016 results | 2.50 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.3% | -29.7pp | -12.5% | ✓ |
+| 2017-01-20 | $71.97 | Edison International Q3 2016 results | 2.50 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.3% | -39.2pp | -12.5% | ✓ |
+| 2017-01-27 | $72.00 | Edison International Q3 2016 results | 2.50 | -1.45 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.5% | -36.9pp | -12.7% | ✓ |
+| 2017-02-03 | $72.54 | Edison International Q3 2016 results | 2.50 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -15.6% | -37.6pp | -13.5% | ✓ |
+| 2017-02-10 | $75.21 | Edison International Q3 2016 results | 2.50 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -16.6% | -37.7pp | -16.6% | ✓ |
+| 2017-02-17 | $76.34 | Edison International Q3 2016 results | 2.50 | -1.50 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -14.6% | -36.8pp | -17.9% | ✓ |
+| 2017-02-23 | $77.90 | Edison International Q4 2016 results | 2.80 | -1.00 | 3.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.2% | -37.4pp | -19.5% | ✓ |
+| 2017-03-03 | $79.49 | Edison International Q4 2016 results | 2.80 | -1.00 | 4.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -17.0% | -38.8pp | -21.1% | ✓ |
+| 2017-03-10 | $78.81 | Edison International Q4 2016 results | 2.80 | -0.95 | 4.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.4% | -35.0pp | -20.4% | ✓ |
+| 2017-03-17 | $79.60 | Edison International Q4 2016 results | 2.80 | -1.00 | 4.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -13.8% | -36.8pp | -21.1% | ✓ |
+| 2017-03-24 | $80.71 | Edison International Q4 2016 results | 2.80 | -1.00 | 4.58x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.1% | -37.8pp | -22.2% | ✓ |
+| 2017-03-31 | $79.61 | Edison International Q4 2016 results | 2.80 | -1.00 | 4.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -16.3% | -40.4pp | -21.1% | ✓ |
+| 2017-04-07 | $80.25 | Edison International Q4 2016 results | 2.80 | -1.00 | 4.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.6% | -41.6pp | -21.7% | ✓ |
+| 2017-04-13 | $80.31 | Edison International Q4 2016 results | 2.80 | -1.00 | 4.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -10.5% | -39.7pp | -21.8% | ✓ |
+| 2017-04-21 | $80.60 | Edison International Q4 2016 results | 2.80 | -1.00 | 4.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -15.9% | -43.8pp | -22.1% | ✓ |
+| 2017-04-28 | $79.97 | Edison International Q4 2016 results | 2.80 | -0.95 | 4.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | -14.6% | -42.1pp | -21.5% | ✓ |
+| 2017-05-03 | $78.82 | Edison International Q1 2017 results | 2.50 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.1% | -44.7pp | -20.4% | ✓ |
+| 2017-05-12 | $78.78 | Edison International Q1 2017 results | 2.50 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -18.9% | -43.6pp | -20.4% | ✓ |
+| 2017-05-19 | $78.20 | Edison International Q1 2017 results | 2.50 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.3% | -41.5pp | -19.9% | ✓ |
+| 2017-05-26 | $79.96 | Edison International Q1 2017 results | 2.50 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.9% | -39.1pp | -21.7% | ✓ |
+| 2017-06-02 | $82.01 | Edison International Q1 2017 results | 2.50 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.8% | -38.7pp | -23.7% | ✓ |
+| 2017-06-09 | $81.29 | Edison International Q1 2017 results | 2.50 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -17.1% | -39.4pp | -22.9% | ✓ |
+| 2017-06-16 | $82.18 | Edison International Q1 2017 results | 2.50 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -21.9% | -44.8pp | -23.8% | ✓ |
+| 2017-06-23 | $80.03 | Edison International Q1 2017 results | 2.50 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -12.4% | -37.5pp | -21.7% | ✓ |
+| 2017-06-30 | $78.19 | Edison International Q1 2017 results | 2.50 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.4% | -33.9pp | -19.8% | ✓ |
+| 2017-07-07 | $76.83 | Edison International Q1 2017 results | 2.50 | -1.57 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.3% | -33.9pp | -18.3% | ✓ |
+| 2017-07-14 | $77.45 | Edison International Q1 2017 results | 2.50 | -1.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.6% | -29.2pp | -18.8% | ✓ |
+| 2017-07-21 | $78.98 | Edison International Q1 2017 results | 2.50 | -1.40 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.1% | -29.6pp | -20.3% | ✓ |
+| 2017-07-28 | $78.25 | Edison International Q2 2017 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.2% | -29.7pp | -19.4% | ✓ |
+| 2017-08-04 | $79.29 | Edison International Q2 2017 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.9% | -23.4pp | -20.3% | ✓ |
+| 2017-08-11 | $79.53 | Edison International Q2 2017 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.4% | -24.1pp | -20.4% | ✓ |
+| 2017-08-18 | $78.94 | Edison International Q2 2017 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.1% | -25.4pp | -19.7% | ✓ |
+| 2017-08-25 | $80.75 | Edison International Q2 2017 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -4.8% | -25.5pp | -21.4% | ✓ |
+| 2017-09-01 | $79.96 | Edison International Q2 2017 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -3.6% | -25.8pp | -20.5% | ✓ |
+| 2017-09-08 | $80.74 | Edison International Q2 2017 results | 2.50 | -1.27 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -6.1% | -31.2pp | -21.2% | ✓ |
+| 2017-09-15 | $81.20 | Edison International Q2 2017 results | 2.50 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.5% | -30.0pp | -21.5% | ✓ |
+| 2017-09-22 | $78.28 | Edison International Q2 2017 results | 2.50 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -0.9% | -24.7pp | -18.5% | ✓ |
+| 2017-09-29 | $77.17 | Edison International Q2 2017 results | 2.50 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +4.6% | -17.1pp | -17.1% | ✓ |
+| 2017-10-06 | $77.62 | Edison International Q2 2017 results | 2.50 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +3.7% | -16.2pp | -17.4% | ✓ |
+| 2017-10-13 | $77.99 | Edison International Q2 2017 results | 2.50 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -2.3% | -22.6pp | -17.7% | ✓ |
+| 2017-10-20 | $79.60 | Edison International Q2 2017 results | 2.50 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.3% | -25.3pp | -19.3% | ✓ |
+| 2017-10-27 | $79.47 | Edison International Q2 2017 results | 2.50 | -1.29 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.8% | -31.9pp | -19.2% | ✓ |
+| 2017-11-01 | $79.08 | Edison International Q3 2017 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -10.9% | -33.9pp | -18.9% | ✓ |
+| 2017-11-10 | $80.06 | Edison International Q3 2017 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -11.1% | -34.9pp | -19.9% | ✓ |
+| 2017-11-17 | $80.89 | Edison International Q3 2017 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -7.3% | -32.3pp | -20.4% | ✓ |
+| 2017-11-24 | $80.55 | Edison International Q3 2017 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -5.5% | -29.0pp | -19.7% | ✓ |
+| 2017-12-01 | $80.76 | Edison International Q3 2017 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -8.4% | -31.2pp | -19.5% | ✓ |
+| 2017-12-08 | $71.80 | Edison International Q3 2017 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +6.2% | -16.4pp | -9.2% | ✓ |
+| 2017-12-15 | $69.71 | Edison International Q3 2017 results | 2.35 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.3% | -11.2pp | -6.1% | ✓ |
+| 2017-12-22 | $65.23 | Edison International Q3 2017 results | 2.35 | -1.61 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.7% | -1.2pp | +0.9% | ✓ |
+| 2017-12-29 | $63.24 | Edison International Q3 2017 results | 2.35 | -1.49 | 18.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.7% | +0.7pp | +4.5% | ✗ |
