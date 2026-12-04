@@ -1151,7 +1151,9 @@ if TICKER == "AWK":    # (retro/README.md, "AWK") the gate's test (the MRNA and 
                        # vintage also reads every live theme (`theme_reads`), the planted company figures name what they exclude, and
                        # the planted guides and company figures cover every year to 2018. (AWK 2018-2021) The planted vintage
                        # also reads EV and CRYPTO, the planted print carries an impairment charge, and the planted guides and company
-                       # figures cover every year to 2022
+                       # figures cover every year to 2022. (AWK 2022-2026) The planted vintage also reads GENAI and GLP1, the planted
+                       # guides include adjusted-only ranges with no field, and the planted guides and company figures cover every year
+                       # to 2027
     sys.path.insert(0, os.path.join(ROOT, "retro"))
     import build_awk
     with open(FACTS, encoding="utf-8") as fh:
@@ -1166,7 +1168,7 @@ if TICKER == "AWK":    # (retro/README.md, "AWK") the gate's test (the MRNA and 
                                      "one_off_test": {"loss": False, "distorted": False, "kept": True}}})
     f1["history_vintages"].append(v_plant)
     f1["company_eps"] += [{"fy": y, "eps": 99.99, "eps_gaap": 99.99, "published": later, "source": "PLANTED", "quote": "PLANTED",
-                           "excluding": "PLANTED"} for y in range(2003, 2023)]
+                           "excluding": "PLANTED"} for y in range(2003, 2028)]
     before = wk("2008-01-01", (dt.date.fromisoformat(cutoff) - dt.timedelta(days=1)).isoformat())
     after = [d for d in wk(later, min(build_awk.LAST_BUILT, (dt.date.fromisoformat(later) + dt.timedelta(days=60)).isoformat()))
              if d in awkp and g(d, f0)]       # dates the real facts refuse (with a close: only for want of a year of EPS)
@@ -1204,17 +1206,18 @@ if TICKER == "AWK":    # (retro/README.md, "AWK") the gate's test (the MRNA and 
         v.update(published=later, source=last["source"], kind="PLANTED", fy_label="FY99", groups=[["PLANTED", 1, -99]],
                  periods={y: {**p, "eps_gaap": 0.01, "revenue_m": 0.01, "diluted_shares_m": 1.0} for y, p in v["periods"].items()},
                  durability_quotes=["PLANTED", "PLANTED", "PLANTED"],
-                 theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
+                 theme_reads={k: "PLANTED" for k in ("OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO",
+                                                     "GENAI", "GLP1")},
                  **{k: "PLANTED" for k in ("eps_basis", "groups_basis", "revenue_note", "shares_note", "no_cyclical")})
         f["history_vintages"].append(v)
         f["company_eps"] += [{"fy": y, "eps": 0.01, "eps_gaap": 0.01, "published": later, "source": last["source"], "quote": "PLANTED",
-                              "excluding": "PLANTED"} for y in range(2003, 2023)]
+                              "excluding": "PLANTED"} for y in range(2003, 2028)]
         f["dividends"].append({"published": later, "source": last["source"], "per_share_q": 9.99, "quote": "PLANTED"})
         f["guides"].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED", "why": "PLANTED"})
         # (AWK 2010-2013) an EPS guide of every year the range builds, with absurd values, and words restating it
         f["guides"] += [{"published": later, "source": last["source"], "fy": y, "kind": k, "field": k != "eps_words",
-                         "lo": 0.01, "hi": 0.02, "quote": "PLANTED", "why": "PLANTED"} for y in range(2009, 2023)
-                        for k in ("eps_range", "eps_words")]
+                         "lo": 0.01, "hi": 0.02, "quote": "PLANTED", "why": "PLANTED"} for y in range(2009, 2028)
+                        for k in ("eps_range", "eps_words", "eps_adjusted_only")]
         f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 99, "quote": "PLANTED"})
         f["company_names"].append({"published": later, "source": last["source"], "company": "PLANTED", "quote": "PLANTED"})
         f["impairment_words"]["PLANTED"] = {"source": last["source"], "published": later, "quote": "PLANTED"}

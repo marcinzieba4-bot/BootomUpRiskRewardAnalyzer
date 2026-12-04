@@ -379,3 +379,112 @@ drawdown -38.8 -33.3
 1y 2019 RICH: 52 dates, median +23.9%, beat SPY 49
 1y 2020 RICH: 53 dates, median +23.2%, beat SPY 6
 1y 2021 RICH: 52 dates, median -6.1%, beat SPY 19
+
+# AWK 2022-2026 (HINDSIGHT: labels, never inputs)
+
+Written after the 2022-2026 build, validation outputs, README section ("AWK 2022-2026") and firewall result were committed and pushed,
+from the 256 `outcome.json` files of 2022-01-07 to 2026-11-27 (`findings_tables.py 2022,2023,2024,2025,2026`, which reads only those
+years). The 2008-2021 sections of this file were not opened while building the range. Nothing here may feed a fact sheet, a builder or a
+rule. Only the 152 dates to 2024-11-29 have a 2-year horizon; the 104 from 2024-12-06 have 1-year or shorter ones.
+
+**The class said RICH on 65 dates (2022 to April 2023), FAIR on 15 and CHEAP on 176 (every date from 2023-07-28); the stock cleared
+the 15%/yr hurdle and beat SPY over two years on none of the 152 dates with a 2-year horizon.** So the RICH call held on all 65 (median
+2-year -11.6% for the 2022 AVOID dates, every one behind SPY by 21-73 points), and the CHEAP call failed on all 72 CHEAP dates with a
+horizon (2023: median +7.1%, 2024: +3.9%; best +30.9% from the October 2023 low, still under the hurdle and behind SPY). The 1-year
+record says the same: the 2024 CHEAP dates returned a median +4.8% (13 of 52 beat SPY), the 2025 dates -1.5% (5 of 48). The scenario
+landing was BASE on 99 dates, BEAR on 39 (most of the 2024 dates) and BULL on 14; XBULL never.
+
+**What looks like signal, as hypotheses:** the class turned from RICH to CHEAP because the stock's own ten-year median rose from 25x to
+28x (the 2012-2016 years at 18-20x leaving the window) while the price fell from 41x to 22-28x the guide; it was the window catching up
+with a re-rated stock, not the stock becoming cheap against its rates, which rose through 2023 (the multiple of a bond proxy follows
+them). The CHEAP dates sat at the 0th-51st percentile of a window built from 2016-2025 multiples, all set at lower rates; "cheap against
+its own history" carried no information here. The best 2-year returns within CHEAP came from the October 2023 and March-April 2024 lows
+(+19% to +31%), dates priced lowest against the guide, so the multiple ranked returns within the class while the class as a whole failed.
+
+**What the period may flatter or hide:** five overlapping years on one regulated water utility (about two independent 2-year
+observations); the 2022-2024 windows all span the rise in long rates, and none ends after 2026-12; the pending Essential Utilities merger
+(announced 2025-10-27) is in the price of every date from then. The batch's largest call (FY2021 at the company's $4.25 rather than GAAP
+$6.95) moves 87 classes in the sensitivity, all from 2022-10-21 on, mostly CHEAP to FAIR or RICH: with GAAP the CHEAP calls of 2023-2024
+would have been fewer, a hypothesis for other tickers, not a reason to change this one. The profile drift is DURABLE/2 then and DURABLE/1
+in the 2026 review ("Regulated water utility, bond proxy"), a label only.
+
+## Tables
+
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-12-30) | 46 | -11.6% | -26.6% to +8.7% | 0 | 0 | -13.9% | 46 |
+| class RICH, legacy tier WATCHLIST (2022-06-17 to 2022-11-02) | 3 | +2.5% | +1.9% to +10.5% | 0 | 0 | -1.8% | 3 |
+| class FAIR, legacy tier WATCHLIST (2022-09-30 to 2022-09-30) | 1 | +16.7% | +16.7% to +16.7% | 0 | 0 | -0.6% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2022-10-07 to 2022-10-14) | 2 | +13.7% | +11.9% to +13.7% | 0 | 0 | +1.9% | 0 |
+| FY21E $4.23 (guide) (2022-01-07 to 2022-02-11) | 6 | -17.2% | -20.9% to -14.6% | 0 | 0 | -12.4% | 6 |
+| FY22E $4.44 (guide) (2022-02-18 to 2022-12-30) | 46 | -6.9% | -26.6% to +16.7% | 0 | 0 | -13.5% | 43 |
+| latest print Q3 2021 (2022-01-07 to 2022-02-11) | 6 | -17.2% | -20.9% to -14.6% | 0 | 0 | -12.4% | 6 |
+| latest print Q4 2021 (2022-02-18 to 2022-04-22) | 10 | -22.7% | -26.6% to -13.5% | 0 | 0 | -15.7% | 10 |
+| latest print Q1 2022 (2022-04-29 to 2022-07-22) | 13 | -8.9% | -17.1% to +1.9% | 0 | 0 | -13.3% | 13 |
+| latest print Q2 2022 (2022-07-29 to 2022-10-28) | 14 | +0.5% | -6.9% to +16.7% | 0 | 0 | -13.2% | 11 |
+| latest print Q3 2022 (2022-11-02 to 2022-12-30) | 9 | -8.0% | -14.7% to +2.5% | 0 | 0 | -13.6% | 9 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range -25.1% to +18.8%
+1y range -18.4 15.0 excess 2y -73.0 -21.3
+drawdown -33.4 -29.5
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2023-01-06 to 2023-02-10) | 6 | -14.3% | -20.2% to -12.6% | 0 | 0 | -16.1% | 6 |
+| class RICH, legacy tier WATCHLIST (2023-02-17 to 2023-04-21) | 8 | +2.6% | -12.1% to +6.3% | 0 | 0 | -8.7% | 8 |
+| class RICH, legacy tier ACCUMULATE (2023-03-03 to 2023-03-10) | 2 | +16.1% | +4.1% to +16.1% | 0 | 0 | -0.9% | 2 |
+| class FAIR, legacy tier WATCHLIST (2023-04-28 to 2023-07-21) | 5 | +0.0% | -4.0% to +3.8% | 0 | 0 | -8.1% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2023-05-19 to 2023-07-14) | 7 | +2.2% | -0.6% to +5.8% | 0 | 0 | -5.4% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2023-07-07 to 2023-07-28) | 2 | +3.5% | -1.5% to +3.5% | 0 | 0 | -2.0% | 0 |
+| class CHEAP, legacy tier BUY (2023-08-04 to 2023-12-29) | 22 | +7.1% | +1.6% to +30.9% | 0 | 0 | +4.2% | 0 |
+| FY22E $4.44 (guide) (2023-01-06 to 2023-02-10) | 6 | -14.3% | -20.2% to -12.6% | 0 | 0 | -16.1% | 6 |
+| FY23E $4.77 (guide) (2023-02-17 to 2023-12-29) | 46 | +3.9% | -12.1% to +30.9% | 0 | 0 | -2.0% | 10 |
+| latest print Q3 2022 (2023-01-06 to 2023-02-10) | 6 | -14.3% | -20.2% to -12.6% | 0 | 0 | -16.1% | 6 |
+| latest print Q4 2022 (2023-02-17 to 2023-04-21) | 10 | +3.4% | -12.1% to +16.1% | 0 | 0 | -7.0% | 10 |
+| latest print Q1 2023 (2023-04-28 to 2023-07-21) | 13 | +1.8% | -4.0% to +5.8% | 0 | 0 | -5.9% | 0 |
+| latest print Q2 2023 (2023-07-28 to 2023-10-27) | 14 | +7.8% | -1.5% to +30.9% | 0 | 0 | +0.6% | 0 |
+| latest print Q3 2023 (2023-11-03 to 2023-12-29) | 9 | +4.3% | +1.6% to +9.4% | 0 | 0 | +4.2% | 0 |
+3y (48 dates with one): 0 of 52 cleared, 0 beat SPY; range -13.8% to +29.5%
+1y range -20.2 25.1 excess 2y -76.2 -26.1
+drawdown -29.5 -19.3
+
+## 2024 (48 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2024-01-05 to 2024-11-29) | 48 | +3.9% | -5.1% to +24.7% | 0 | 0 | +3.0% | 0 |
+| FY23E $4.77 (guide) (2024-01-05 to 2024-02-09) | 6 | +7.7% | +1.3% to +11.4% | 0 | 0 | +11.9% | 0 |
+| FY24E $5.25 (guide) (2024-02-16 to 2024-07-26) | 24 | +10.3% | -3.0% to +24.7% | 0 | 0 | +6.0% | 0 |
+| FY24E $5.275 (guide) (2024-08-02 to 2024-11-29) | 18 | +1.3% | -5.1% to +17.2% | 0 | 0 | -5.8% | 0 |
+| latest print Q3 2023 (2024-01-05 to 2024-02-09) | 6 | +7.7% | +1.3% to +11.4% | 0 | 0 | +11.9% | 0 |
+| latest print Q4 2023 (2024-02-16 to 2024-04-26) | 11 | +19.0% | +13.9% to +24.7% | 0 | 0 | +16.0% | 0 |
+| latest print Q1 2024 (2024-05-03 to 2024-07-26) | 13 | +0.8% | -3.0% to +10.3% | 0 | 0 | +3.0% | 0 |
+| latest print Q2 2024 (2024-08-02 to 2024-10-25) | 13 | -0.3% | -5.1% to +8.5% | 0 | 0 | -7.2% | 0 |
+| latest print Q3 2024 (2024-11-01 to 2024-11-29) | 5 | +15.3% | +11.0% to +17.2% | 0 | 0 | -2.7% | 0 |
+3y: none yet
+1y range -6.1 27.9 excess 2y -48.7 -4.5
+drawdown -20.3 -19.3
+
+## 2025 (0 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+
+## 2026 (0 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+landing {'BASE': 99, 'BULL': 14, 'BEAR': 39}
+drift {'{"then": {"kind": "DURABLE", "risk": 2}, "today": {"kind": "DURABLE", "reviewed": "2026-09-22", "risk": 1, "why": "Regulated water utility, bond proxy"}}'}
+no 2-year horizon yet: 104 ['2024-12-06'] ['2026-11-27']
+1y 2022 FAIR: 3 dates, median -4.6%, beat SPY 0
+1y 2022 RICH: 49 dates, median -5.6%, beat SPY 10
+1y 2023 CHEAP: 24 dates, median +6.0%, beat SPY 0
+1y 2023 FAIR: 12 dates, median -8.3%, beat SPY 0
+1y 2023 RICH: 16 dates, median -15.4%, beat SPY 0
+1y 2024 CHEAP: 52 dates, median +4.8%, beat SPY 13
+1y 2025 CHEAP: 48 dates, median -1.5%, beat SPY 5

@@ -7,6 +7,7 @@ AWK (American Water Works Company, Inc.) retrospective builder: the buildability
     python3 retro/build_awk.py --weekly 2010-01-01 2013-12-31        # every date built (retro/README.md, "AWK 2010-2013")
     python3 retro/build_awk.py --weekly 2014-01-01 2017-12-31        # every date built (retro/README.md, "AWK 2014-2017")
     python3 retro/build_awk.py --weekly 2018-01-01 2021-12-31        # every date built (retro/README.md, "AWK 2018-2021")
+    python3 retro/build_awk.py --weekly 2022-01-01 2026-11-27        # every date built (retro/README.md, "AWK 2022-2026")
     python3 retro/build_awk.py --gate-md                             # rewrite staging/retrospective/AWK/GATE.md (every range)
     python3 retro/build_awk.py --check START END --json              # the dates that pass the gate as JSON (firewall.py's AWK gate test)
     python3 retro/build_awk.py 2009-06-26                            # one date
@@ -42,6 +43,9 @@ the guides are on the same basis, and each 10-K vintage carries its own reading 
 From 2018 (retro/README.md, "AWK 2018-2021") the history holds the ten fiscal years to the latest one (each vintage's own ten, and a Q4
 print's year cuts the earliest), EV and CRYPTO are among the themes read, and a statement's impairment line (Keystone, Q3 2018) is the
 frozen definition's impairment charge.
+From 2022 (retro/README.md, "AWK 2022-2026") the 10-K vintages take their statements' three years (no selected financial data in Item 6)
+and carry the rest, GENAI and GLP1 are among the themes read, and an adjusted-only EPS range that also removes a recurring item gives no
+field (`eps_adjusted_only`: the last range on a usable basis stands, the later ranges shown).
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading
 day after its 'published' date.
 """
@@ -63,8 +67,9 @@ FACTS = os.path.join(HERE, "facts", "AWK.json")
 ENGINE = os.path.join(HERE, "templates", "awk_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "AWK")
 SYMBOL = "AWK"
-GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
-LAST_BUILT = "2021-12-31"     # the fact sheet holds the filings to 2021-12-31: later dates need its extension first
+GATE_RANGES = [("2008-01-01", "2009-12-31"), ("2010-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"),
+               ("2022-01-01", "2026-11-27")]
+LAST_BUILT = "2026-11-27"     # the fact sheet holds the filings to 2026-11-27 (AWK's last range): later dates need its extension first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"sales": (-10, -2, 6, 7), "om_gap": (2, 1, 0, -4), "opm": (-420, -200, 20, 180), "int_gap": (11, 8, 5, -28),
                      "ptm": (-630, -260, 120, 610)}
@@ -72,10 +77,12 @@ RULE_T_KEYS = {"sales": (1, False), "om_gap": (1, True), "opm": (10, False), "in
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "sales_b", "sales_pct", "om_gap_pp",
               "int_gap_pp", "op_margin_x", "op_margin_x_bp", "pretax_margin_x", "pretax_margin_x_bp", "eps_basis", "next_print",
               "fy_actual"}
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # the live themes the filings to
-                                       # 2021-12-31 were read for (CLOUD from 2012-10-30; the 2015 themes on the 10-Ks from FY2013, EV and
-                                       # CRYPTO on the 10-Ks from FY2017, `theme_reads`)
-GUIDE_KINDS = {"eps_range", "eps_point", "eps_words"}
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}   # the live themes
+                                       # the filings to 2026-11-27 were read for (CLOUD from 2012-10-30; the 2015 themes on the 10-Ks from
+                                       # FY2013, EV and CRYPTO on the 10-Ks from FY2017, GENAI and GLP1 on the 10-Ks from FY2021,
+                                       # `theme_reads`)
+GUIDE_KINDS = {"eps_range", "eps_point", "eps_words", "eps_adjusted_only"}   # (AWK 2022-2026) an adjusted-only range that also removes
+                                       # a recurring item gives no field (`field` False), shown in the guide line
 
 
 def trading_days(symbol):
@@ -235,6 +242,7 @@ def eps_guide(as_of, facts, cur_fy):
     cur = [g for g in pub if g["fy"] == cur_fy]
     fld = [g for g in cur if g["field"]]
     if not fld:
+        assert not [x for x in cur if x["kind"] == "eps_adjusted_only"], (as_of, "an adjusted-only range with no usable range before it")
         return None, []
     g = fld[-1]
     return g, [w for w in cur[cur.index(g) + 1:] if not w["field"]]
@@ -251,7 +259,10 @@ def forward(as_of, facts, latest, cur_fy, g=None, words=()):
     else:
         rng = f"${money(g['lo'])}" if g["kind"] == "eps_point" else f"${money(g['lo'])}-${money(g['hi'])}"
         line = (f"{fy_now}: EPS guide {rng} ({g['source']}, {g['published']}: '{g['quote']}'; {g['why']})"
-                + "".join(f"; then words, the range standing: '{w['quote']}' ({w['source']}, {w['published']})" for w in words)
+                + "".join(f"; then words, the range standing: '{w['quote']}' ({w['source']}, {w['published']})"
+                          if w["kind"] == "eps_words" else
+                          f"; then ${money(w['lo'])}-${money(w['hi'])}, the range standing: '{w['quote']}' ({w['source']}, "
+                          f"{w['published']}; {w['why']})" for w in words)
                 + f"; no revenue or margin guide in numbers (BASE takes {latest['quarter']} operating revenue growth as reported)")
     return lo, hi, f"no {fy_now} revenue guide in numbers, {latest['quarter']} operating revenues as reported", \
         f"{latest['quarter'][:2]} operating revenues", latest["quarter"], line
@@ -298,7 +309,8 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_now = round((g["lo"] + g["hi"]) / 2, 4)
         eps_label = (f"{fy_e}: the point guide ${money(eps_now)} ({g['source']}, {g['published']})" if g["kind"] == "eps_point" else
                      f"{fy_e}: the guide's midpoint ${money(eps_now)} (${money(g['lo'])}-${money(g['hi'])}, {g['source']}, "
-                     f"{g['published']})") + (" (later words keep the range)" if g_words else "")
+                     f"{g['published']})") + ((" (later words keep the range)" if all(w["kind"] == "eps_words" for w in g_words) else
+                        " (later words and adjusted-only ranges with no field keep the range)") if g_words else "")
     lo, hi, fwd_label, fwd_short, fwd_period, guide_text = forward(as_of, facts, latest, cur_fy, g, g_words)
     fwd = [lo, hi]
 
