@@ -54046,7 +54046,11 @@ Controls and checks (before any outcome):
   May)", the next-print schedule every batch writes).
 - **Regression:** the 523 models of 2008-2017 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
   firewall tool gains VMC plants).
-- **Firewall:** run after this section, the build and the validation outputs were committed and pushed, before any outcome; the result follows in the next commit.
+- **Firewall** (`firewall.py` at 2018-02-20, 2018-02-27, 2018-05-04, 2018-08-01, 2018-10-31, 2019-02-14, 2019-02-26, 2019-05-02,
+  2019-05-03, 2019-07-25, 2019-11-06, 2020-02-18, 2020-02-26, 2020-05-06, 2020-08-04, 2020-11-05, 2021-02-16, 2021-02-25, 2021-05-04,
+  2021-05-05, 2021-08-04, 2021-11-04 and 2022-01-01, run after the build, validation outputs and README section were committed and
+  pushed, before any outcome): 0 files changed and 0 models with planted text at every cutoff (530 to 732 dates each). Its VMC plants
+  now also cover later readings of the 2020 themes (EV, CRYPTO).
 
 Seen in the build (method behaviour, not tuned). **CHEAP 194, FAIR 15 of 209 dates, BUY on all 209.** The current year's EPS (the
 guide's midpoint or net earnings point, FY19's $4.67 after the 2020 withdrawal) puts the stock at 15-50x against a window median of 33-44x
