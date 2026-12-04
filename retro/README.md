@@ -53188,7 +53188,9 @@ Controls and checks (before any outcome):
 - **Self-text scan:** 8 misses of 1,011 tokens over 70 facts, all read and kept: six full-year revenues and one cash flow figure rounded
   to millions from the filings' thousands ($11,391M, $12,495M, $10,846M, $2,501M), and "April" in the Q4 2013 print's next-print estimate
   (the method's own words).
-- **Firewall:** FIREWALL_RESULT
+- **Firewall** (`retro/tools/firewall.py`, serially, after the build and validation outputs were committed and pushed, before any outcome): it passes at all 18 cutoffs (2014-01-13, then every print, vintage, guide revision and dividend date of the range that
+  starts a new reading, ECOMMERCE's 2015-01-01, ENERGY_TRANSITION's 2015-12-12 and 2018-01-01: 315 to 522 dates each), 0 files changed and
+  no planted text. The ETR plant now also carries a planted reading of every live theme (`theme_reads`).
 
 Seen in the build (method behaviour, not tuned). The window's median falls from 13.0x to 11.5x as the 2005-2007 multiples leave it:
 - **Totals: RICH 124, FAIR 41, CHEAP 43.** 2014: CHEAP 39, RICH 8, FAIR 4. 2015: RICH 45, FAIR 8. 2016: RICH 36, FAIR 12, CHEAP 4. 2017: RICH
