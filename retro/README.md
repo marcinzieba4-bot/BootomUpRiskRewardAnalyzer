@@ -53279,6 +53279,162 @@ Judgement calls that could carry hindsight:
   word in the 10-Ks;
 - the parts of the filings listed as not read.
 
+### VMC 2014-2017
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for VMC, 2014-2017. same rules as before"); the code is the
+branch `claude/admiring-rubin-al3jjp` (ed7b8358, "Merge VMC 2010-2013"), as the coordinating session named it; nothing else was merged
+in. Built in a new session without opening the 2008-2013 outcomes or findings (`staging/retrospective/VMC/FINDINGS.md`, `SERIES.md`,
+the `outcome.json` files); no VMC profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was
+opened, and nothing of ETR, AWK or EIX (built beside it) was read. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py index 1396009 <dir>
+python3 retro/tools/edgar.py fetch 1396009 <dir> --from 2013-12-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/vmc/gen_vmc_1417.py --filings <dir> --facts-in <the 2008-2013 sheet>   # -> retro/facts/VMC.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_vmc_1417.json                                    # 270/270
+python3 retro/build_vmc.py --weekly 2014-01-01 2017-12-31                                          # 209 dates, 2014-01-03 .. 2017-12-29
+python3 retro/generators/vmc/controls_vmc.py --from 2013-12-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+python3 retro/generators/vmc/sens_vmc_1417.py <scratch>
+python3 retro/tools/firewall.py 2018-01-01 VMC                                                     # and the cutoffs listed below
+```
+
+**A full-data batch.** On 2026-12-04 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address). Every filing of the range is Vulcan Materials Company's (CIK
+1396009); NYSE: VMC and the name unchanged on every date, the 2007 successor note text only, as before.
+
+Read, by the session's model directly with no delegated transcription: the fourteen earnings releases filed for Q4 2013 to Q3 2017
+(8-K Item 2.02, Exhibit 99.1: the statements of earnings, the unit shipments and price tables, the dividends-declared rows, the
+non-GAAP reconciliations, among them the 2017 Projected EBITDA reconciliations, and the outlook paragraphs); the Q1 2015 and Q1 2017
+10-Qs (no release was filed for either quarter: their statements of earnings, the MD&A shipments and price sentences and the outlook
+sentence); the Q2 2014 10-Q's dividend sentence; Items 1, 1A, 5 (the dividend sentence), 6 and 8 (the statements of earnings and cash
+flows and the segment note) of the FY2013-FY2016 10-Ks; the dividend 8-Ks of 2015-02-17 (with its 8-K/A, a corrected record date) and
+2017-02-10; and the 7.01 presentations of 2015-02-25 (Investor Day) and 2016-09-28 (Aggregates Day), whose outlooks are Adjusted
+EBITDA, shipments and long-range words (no EPS, revenue or margin figure). Every other 8-K of the range was read by its items and first
+paragraph: the Cementos Argos agreement (2014-01-23, its per-share effects of the sale and the tender offer) and closing (2014-03-11),
+credit agreements, note redemptions and offerings, mine safety orders, officer and director changes, the annual meetings, the
+Aggregates USA agreement (2017-05-25), the Polaris agreement and its termination with a C$10 million fee (2017-08-28, 2017-09-29), the
+DOJ agreement on Aggregates USA (2017-12-22), the 2017 tender offer and the Aggregates USA closing (2017-12-29, after the close: it
+counts from 2018-01-02, after the range). None states an EPS, revenue or margin figure for a year. **Not read:** the 10-Qs beyond the
+two prints and the dividend sentence, the proxy statements, and the presentations and webcasts the releases point to (not filed). Each
+source's date is EDGAR's acceptance time; the source ids are `VM47`-`VM69`. Decided on 2026-12-04, before any 2014-2017 model was
+built or any outcome of the range computed:
+
+- **Every earlier fact unchanged:** the generator appends to the 2008-2013 sheet and asserts every earlier source, vintage, print,
+  guide, withdrawal, word and dividend unchanged; the 314 models of 2008-2013 rebuild byte for byte from the extended sheet and builder.
+- **Release timing.** The Q4 2013 to Q4 2014, Q4 2015 and Q1 2016 8-Ks were accepted during the session and the Q3 2015 one before the
+  open, each keeping its day; the Q2 2015, Q2 2016, Q3 2016 (16:00 ET), Q4 2016, Q2 2017 and Q3 2017 ones after the close, counting from
+  the next trading day. Weekly dates after a print: 2014-02-07, 2014-05-07, 2014-08-06, 2014-11-05, 2015-02-06, 2015-05-07, 2015-08-06,
+  2015-11-04, 2016-02-05, 2016-05-04, 2016-08-03, 2016-11-04, 2017-02-09, 2017-05-11, 2017-08-04, 2017-11-03. Each Q4 release came before
+  its 10-K with weekly dates between, so the Q4 print's full year extends the history until the 10-K (`fy_actual`), each equal to the
+  10-K's figures (asserted).
+- **Two 10-Q prints.** No release was filed for Q1 2015 or Q1 2017 (EDGAR lists no 8-K between the Q4 release and the 10-Q), so each
+  10-Q is the quarter's print, dated by its own acceptance (the UPS Q3 2007 rule): revenues, gross profit, pre-tax earnings, EPS and
+  shares from its statement of earnings, aggregates shipments from its 'Unit shipments - tons' row (millions to one decimal), and the
+  price as the change the MD&A states ("increased 4%", "increased 5%"; `price_pct_stated`, the Q2 2007 encoding). Their year-ago
+  columns equal the year-ago releases' (asserted), but the Q1 2017 10-Q's Q1 2016 EPS ($0.31 against the release's $0.15), revised for
+  ASU 2016-09, adopted in the fourth quarter of 2016; each print against its own year-ago column, as published.
+- **Revenue: total revenues from the Q3 2014 release.** From the Q3 2014 release the statements print total revenues (net sales plus
+  delivery revenues, which equal the delivery costs) and no net sales line; the FY2014 10-K restates 2010-2014 the same way. So the
+  revenue signal, BASE and both margins read total revenues from the Q3 2014 print (each print against its own year-ago column on the
+  same basis), the history's 2010 on from the FY2014 10-K and 2009 and earlier at net sales as the earlier vintages carry them (a seam,
+  as published), and those prints carry `rev_label` and run on `retro/templates/vmc2_engine.py.tmpl`, the vmc engine with the line's name
+  in the revenue signal and report (no rule, threshold or number differs; the BKR, SPGI and SCHW copy encoding). The price row's
+  definition changes with the same release (freight-adjusted revenues over all aggregates tons), each print against its own column.
+- **Four more vintages,** the FY2013-FY2016 10-Ks, each year from the latest filing that reports it, the ten fiscal years to the latest
+  one: EPS and revenue from Item 6 (five years), diluted shares from each statement of earnings (three years), the earlier years carried;
+  each overlapping year equals the earlier filing's (asserted, the FY2014 10-K's 2011-2013 total revenues against the FY2013 10-K's
+  statement). FY2008 keeps the release's $2.08 while it is in the window (the FY2013 to FY2016 vintages: the FY2016 10-K's ten years
+  start with 2007), FY2010-FY2012 stay excluded losses ("10-yr ex-FY10 ex-FY11 ex-FY12" on every date).
+- **EPS: GAAP diluted EPS from continuing operations every year, all kept:** FY13 $0.16, FY14 $1.56, FY15 $1.72, FY16 $3.11.
+  - **FY2013 $0.16 is kept** (the batch's deciding call): its gains on sale (the Wisconsin businesses and reclaimed real estate, which
+    the 2014 releases state at $0.10 and $0.04 a share) are read, as the 2010-2013 batch read 2009's, as a line of every year's
+    statement; its pre-tax loss of $3.7 million and $24.5 million tax benefit are as published. Read as listed one-off benefits, the
+    mirror of the AAPL FY2002 test would exclude it ($0.14 against $0.02 without them).
+  - **FY2014 $1.56** carries the $211.4 million pre-tax gain on the Florida cement and concrete sale (the 10-Ks' footnote), the tender
+    offer's interest charges and business development costs; the Q4 2014 release states their net effect ("including $0.65 per diluted
+    share related to gains on sale of assets, debt tender offer costs, expenses related to business development activities and
+    restructuring charges") but no EPS without them, and $0.65 is under the $0.91 without them, so the mirror test is not met.
+  - **The adjusted EPS is unused** (the NKE FY2007, AVGO and PFE rule, as the 2008-2009 batch left the "as adjusted" EPS unused): the Q4
+    2015 release's "Excluding these items" FY15 $2.16 and FY14 $0.91 remove gains on sale of real estate (read as recurring since the
+    2010-2013 batch) and business development costs, which recur every quarter of 2014-2015 and which the company itself stops adjusting
+    in 2016; the Q4 2016 release's Adjusted Diluted EPS ($2.86) also removes "Certain discrete tax items (including ASU 2016-09)", the
+    excess tax benefits of share-based compensation, which recur (the MMM 2014-2017 reading). No year meets the AAPL FY2002 test or its
+    mirror on the items the releases list (FY2015's net charges $0.44 against $2.16; FY2016's net benefits $0.25 against $2.86).
+- **Current-FY EPS:** no release, 10-Q or 8-K of 2014-2016 gives an EPS figure for a year ahead (asserted on the releases' outlooks),
+  so the last full year's EPS stands (the rollover rule). **New for VMC: the 2017 net earnings in the reconciliation of the Projected
+  EBITDA midpoint is a GAAP earnings guide** (`ni_guides`, the KMI 2019-2022 and TRGP 2018-2021 rule, a point): the Q4 2016, Q2 2017 and
+  Q3 2017 releases reconcile "the mid-point of the range of 2017 Projected EBITDA" from "Net earnings" of $530M, $430M and $380M
+  (discontinued operations 0), read over the release's diluted shares for the quarter (135.362M, 134.735M, 134.765M): FY17E $3.915,
+  $3.191, $2.82; the reconciliations leave out future unusual items, and the Q3 2017 one keeps the third quarter's $46 million early debt
+  retirement charges, as published. The Q1 2017 10-Q reaffirms the EBITDA range in words, so the Q4 2016 figure stands.
+- **No revenue or margin guide,** so BASE is the latest quarter's revenue growth as reported (net sales to Q2 2014, total revenues
+  after: -2.9% on Q3 2016 to +19.6% on Q1 2016) plus the buyback (the share count rises: dilution). The Adjusted EBITDA ranges, shipments,
+  price, segment gross profit, SAG, interest, DDA&A and tax-rate assumptions are components, display only (the XOM production and MSFT
+  segment rules), quoted in each guide line; no guided margin step. A quotation that names a later year is cut before it (the Q3 2014
+  release's price words).
+- **Dividends,** each from the first filing that states it: $0.05 a quarter (the FY2013 10-K), $0.06 (the Q2 2014 10-Q), $0.10 (the
+  8-K of 2015-02-17), $0.20 (the FY2015 10-K) and $0.25 (the 8-K of 2017-02-10, after the close: from 2017-02-13); each release's
+  dividends-declared row agrees (asserted). The 2015-2016 repurchases are in the cash return text and the share count.
+- **Signals and rule T unchanged.** Each against the year-ago quarter as the print shows it: Q1 2014's pre-tax margin (+3,402bp) carries
+  the Florida sale gain, Q1 2015's (-2,152bp) the refinancing charges, as published; the Florida cement and concrete sale (2014-03-07),
+  the 2014 acquisitions and the 2017 bolt-ons are in the figures as published, Aggregates USA (closed after the range) text only. The
+  segment bridge reads the FY2013 10-K's four segments' net sales, then the FY2014-FY2016 10-Ks' total revenues by segment less the
+  Aggregates and Calcium intersegment sales (Aggregates, Asphalt Mix, Concrete and Calcium, the former Cement).
+- **Durability: CYCLICAL on every vintage,** on each 10-K's "Furthermore, our sales and earnings are sensitive to national, regional and
+  local economic conditions ... and particularly to cyclical swings in construction spending, primarily in the private sector."
+  (label only); risk 2.
+- **Themes.** OFFSHORE and CLOUD as before (no FY2013-FY2016 10-K contains "cloud"). **ECOMMERCE (live 2015-01-01), STREAMING
+  (2015-08-04) and ENERGY_TRANSITION (2015-12-12)** are read on each vintage 10-K's own words (`theme_notes`, text only; the builder
+  refuses a live theme without one): no 10-K contains "e-commerce" or "streaming"; Vulcan holds no oil, gas or coal reserves and no
+  refining, buys its energy ("Our principal sources of energy are electricity, diesel fuel, natural gas and coal.") and reads climate
+  change as a regulatory and energy-cost risk ("Climate change and climate change legislation or regulations may adversely impact our
+  business"; "There is also a potential for climate change legislation and regulation to adversely impact the cost of purchased energy
+  and electricity."). All out of scope: the watch list stays empty.
+- **Text only:** the Cementos Argos sale terms, the 2015 refinancing and the 2017 notes and tender offer, the Polaris agreement and
+  termination fee, the Aggregates USA agreement, DOJ settlement and closing. No Yahoo factor in the range.
+- **Anachronism list:** no term added ("Aggregates USA", first seen 2017-05-25, is in no model).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** with no warning.
+- **Generator:** every figure read from its own row, every rate and margin computed and re-derived by the builder; 270 strings checked
+  word for word against their own filings (270/270).
+- **Controls** (`controls_vmc.py`, in memory, now also raising each net earnings guide by $10M): 28 controls, none changes a model dated
+  before its publication, and all 28 change dates from their publication.
+- **Leak scan:** 0 hits in 76,010 (model, later token) pairs; positive control: the latest print's tokens in 209 of 209 models.
+  **Forward references:** its first run found the Q3 2014 component quote's "price growth in 2015" (the company's own words), cut before
+  any validation output was kept; then 0 in 51 facts. **Self-text scan:** 0 misses in 616 tokens (80 dated filings).
+- **Regression:** the 314 models of 2008-2013 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
+  firewall tool gains VMC plants).
+
+Seen in the build (method behaviour, not tuned). **FAIR 101, RICH 57, CHEAP 51 of 209 dates** (BUY 152, AVOID 57). RICH and AVOID on
+the 57 dates to the Q4 2014 print: 366-441x FY13's $0.16 (the 93rd-100th percentile of a 22-33x median). From 2015-02-06 FY14's $1.56,
+then FY15's $1.72 stand at 53-78x against a ten-year median of 35-52x, which holds 2009's and 2013's own 200-440x days (60th-71st
+percentile): FAIR or CHEAP, BUY. From the Q4 2016 print the 2017 net earnings guide ($3.915, $3.191, $2.82) puts the stock at 32-46x
+against a 41-43x median (21st-57th percentile). BASE runs -2.9% to +19.6% a year; BEAR is 2009's -92.3%/yr on every date.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s
+classifier; `sens_vmc_1417.py`; no outcome consulted):
+- **FY2013 excluded by the mirror of the AAPL FY2002 test** (its gains on sale read as listed one-off benefits; excluded as the latest
+  year from the Q4 2013 print, then a gap, its days out of the window): **152 classes** (FAIR to RICH 101, CHEAP to FAIR 33, CHEAP to
+  RICH 18, 2015-02-06 to 2017-12-29), 152 tiers: the batch's deciding call and its largest;
+- **a five-year P/E window:** 101 classes (FAIR to CHEAP 73, CHEAP to FAIR 13, CHEAP to RICH 9, FAIR to RICH 6), 53 tiers;
+- **every signal at its BEAR value:** 100 classes (FAIR to RICH 96, CHEAP to FAIR 4, 2015-2017); **at its XBULL value:** none;
+- **the adjusted EPS as the history** (FY14 $0.91 and FY15 $2.16 from the Q4 2015 release, FY16 $2.86): 34 classes (FAIR to CHEAP,
+  2016-02-05 to 2016-10-28), no tier;
+- **no 2017 net earnings guide** (FY16's $3.11 standing) and **the Q4 2016 guide over the year's 135.790M shares:** no class either way.
+
+Judgement calls that could carry hindsight:
+- FY2013 kept at GAAP $0.16 (152 classes if excluded): its gains on sale read as a recurring statement line, as 2009's were, by a
+  builder who knows the recovery that followed; the window's medians rest on 2009's and 2013's own 200-440x days;
+- the adjusted EPS unused because its exclusions also remove real estate gains, business development costs and ASU 2016-09 benefits
+  (34 classes);
+- the 2017 Projected EBITDA reconciliation's net earnings read as a GAAP earnings guide over the quarter's diluted shares (no class);
+- total revenues read from the Q3 2014 print, with the history's net sales to 2009 (a seam, as published);
+- the two 10-Qs as prints, their price as the stated percent;
+- the frozen signals (rule T then sets the thresholds mechanically), CYCLICAL (label only), and the 2015 themes read as out of scope on
+  the 10-Ks' words;
+- the parts of the filings listed as not read.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
