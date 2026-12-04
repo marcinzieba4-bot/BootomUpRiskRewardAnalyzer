@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  EIX  ·  Edison International  ·  $75.88  ·  RETROSPECTIVE as of 2019-09-27
+  Signal: ✕ AVOID   Ratio B: 7.20x   Adj gap: -1.20  [OVERVALUED]
+  Point-in-time: 19 sources, latest published 2019-09-27; latest print Q2 2019 (Jul 25)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenues, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2019E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric utility (SCE)    $    13.2  $  13.2  $  13.9      +0.0      +0.7
+    +2.9% revenues in FY18
+  Other (Edison Internatio  $     0.0  $   0.0  $   0.1      +0.0      +0.1
+    -30.3% revenues in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    13.2  $  13.2  $  14.0      +0.0      +0.8
+  FY2019E = FY18 $12.66B × (1 + 4.8%: no FY19 revenue guide in numbers, Q2 2019 revenue as reported, applied to the year (no FY19 revenue guide)); split pro rata to FY18 operating revenue, SCE and the rest (the selected financial data)
+  Q2 2019 (Jul 25): revenues $5.64B +4.8%; SCE core earnings +82.5%, EMG core earnings n/r;
+  operating margin 15.12% (+118.0bp); pre-tax margin 9.58% (+28.0bp); core EPS $1.58 vs $0.85
+  Activity: total operating revenue $5,636M vs $5,379M a year earlier; SCE core earnings $542M vs $297M; EMG core earnings n/r: Edison Mission Energy is deconsolidated from 2012-12-17 (its Chapter 11 filing) and its results are non-core discontinued operations, so the release reports SCE and EIX parent & other only; operating income $852M, income from continuing operations before income taxes $540M; cash and cash equivalents $257M at the quarter's end (consolidated); EPS core $1.58 vs $0.85 (GAAP basic $2.05 vs $1.52)
+  FY19: no revenue or margin guide in numbers (BASE takes Q2 2019 revenue growth as reported); core EPS $4.71 from the Q2 2019 release: 'The company lowered its earnings guidance for 2019 as summarized in the following chart due to the increased financing needs at both Edison International and SCE related to the initial contribution to the wildfire insurance fund.'; shown only: 'EIX Basic EPS | $4.57 | $4.67 | $4.77 | $4.46 | $4.56 | $4.66' (Q2 2019 release, GAAP basic EPS, with the non-core items)
+
+  FY2019E EPS check:  $13.2B × -8.6% pre-tax × (1−67.9%) ÷ 0.327B  =  $-1.12  (FY2019E: core EPS guide, the Q2 2019 release's core EPS range $4.61-4.81, midpoint = $4.71; the Q2 2019 release's $4.46-4.66 is GAAP basic EPS, with the non-core items, so it is shown only)
+  FY2021E BEAR check: $13.2B × -8.6% ÷ 0.327B  =  $-1.12  (scenario $3.76)
+  FY2021E BULL check: $14.0B × -8.2% ÷ 0.327B  =  $-1.13  (scenario $5.17)
+  Every 1pp of pre-tax margin ≈ $0.13 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  SCE core earnings growth          -1036.0%  ≥-524.0%  ≥-11.0%  ≥216.0%    +82.5%  ▲ BULL  ███░
+  EMG core earnings growth          -113.0%  ≥-19.0%   ≥75.0%  ≥168.0%       n/r  ◦ BASE  ██░░
+  Revenue growth                     -14.0%   ≥-5.0%    ≥4.0%   ≥17.0%     +4.8%  ▲ BULL  ███░
+  Operating margin change           -7320.0bp  ≥-3750.0bp  ≥-190.0bp  ≥7110.0bp  +118.0bp  ▲ BULL  ███░
+  EPS growth (core)                  -69.0%  ≥-32.0%    ≥4.0%  ≥109.0%    +85.9%  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $76 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.57  →  Gap -1.20  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 revenues +2.7%; Q2 SCE core earnings +82.5%, operating margin 15.12% (+118bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.1x FY19E vs a 12.9x 10-yr median (79th percentile of its own range)  (-0.48 × 25%  =  -0.120)
+    +  Growth vs own history: no FY19 revenue guide in numbers, Q2 2019 revenue as reported +4.8% vs a 3.8% 9-yr median  (+0.10 × 20%  =  +0.020)
+    +  FY18 free cash flow $(1.33)B (consolidated), dividend $2.45 a year, dividends paid $788M in 2018, no repurchase program (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  SCE core earnings growth            +82.5%  -1036.0%  -1118.5%  Rate cases and cost recovery go again…
+  EMG core earnings growth               n/r   -113.0%     n/r  Wholesale power prices and margins fall
+  Revenue growth                       +4.8%    -14.0%  -18.8%  Fuel, power prices and volumes fall
+  Operating margin change           +118.0bp  -7320.0bp  -7438.0bp  Costs and charges outrun revenues
+  EPS growth (core)                   +85.9%    -69.0%  -154.9%  Core earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$48  (model)  /  $39 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: SCE core earnings growth went from -22.7% (Q1 2019) to +82.5% (Q2 2019);
+  the bear case needs EMG (n/r now) and revenues
+  (+4.8% now) to give way as well. SCE's rate-regulated earnings carry the cash; EME emerged from Chapter 11
+  on 2014-04-01 under its plan, and EMG no longer reports (n/r).
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $4.71  (FY2019E: core EPS guide, the Q2 2019 release's core EPS range $4.61-4.81, midpoint = $4.71; the Q2 2019 release's $4.46-4.66 is GAAP basic EPS, with the non-core items, so it is shown only)
+  Min viable P/E at panic:          11x  [median of calendar-year P/E lows: 2009 9.7x, 2010 8.9x, 2011 10.1x, 2012 10.2x, 2013 11.7x, 2014 9.8x, 2015 13.6x, 2016 14.7x, 2017 14.1x, 2018 11.4x, 2019 11.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $52/share
+  Current $76 vs Updated EPP $52:  +46%  ⚠ far above floor — large drawdown room
+  Bear $39 vs Updated EPP $52:  -25%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  SCE core earnings growth                  -524.0     -606.5   BASE floor (vs +82 now)
+  EMG core earnings growth                   -19.0        n/r   BASE floor (not reported now)
+  Revenue growth                              -5.0       -9.8   BASE floor (vs +5 now)
+  Operating margin change                  -3750.0    -3868.0   BASE floor (vs +118 now)
+  EPS growth (core)                          -32.0     -117.9   BASE floor (vs +86 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $4.71 × (1+2.8%)² = $4.98
+  At 12x P/E (conservative):  $60/share
+  + Cumul. dividends (2yr):  +$5.05/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $60  (▼16 from $76)
+  Conservative total return:  -15% over 2yr  = -7%/yr
+
+  2.8% EPS growth is what is left once the premium multiple (16.1x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2021E EPS of $5.90,
+  i.e. 11.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $45.50  –  $76.45  (at 98th pct of range)
+  Annual dividend:      $2.45/share  (yield 3.2%)
+  Realized vol (1yr):   37% annualized
+  Beta vs broad market: 0.51
+  1-sigma range (1yr):  $48  –  $104  ($76 ± 37%)
+  2-sigma range (1yr):  $20  –  $132
+  ────────────────────────────────────────────────────────────
+  Bear $39 requires:  ~1.3σ price move  (within normal vol range)
+  An electric utility holding company with a 0.5 beta: the stock is +61% off its November
+  low while SCE core earnings growth went from -22.7% (Q1 2019) to +82.5% (Q2 2019).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        3.76  10.3x  $     39     6.7%      1.2%    +5.5pp  EPS -10.7%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        5.17  12.9x  $     67    23.5%      4.3%   +19.2pp  EPS +4.8%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        5.17  15.6x  $     81    58.7%     15.0%   +43.7pp  EPS +4.8%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.52  17.7x  $     98    11.1%     79.5%   -68.4pp  EPS +8.2%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $77  /  Market EV: $93  /  Current: $76
+  Conservative EV (2yr, ④): $60 + $5.05 divs = $65 total value
+  Downside (→ Bear $39): 48.6%   Upside (→ Bull $81): 6.7%   Ratio B 7.20x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $76 the market needs $100 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.57: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       7.20x     +46%    -1.20  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.04x     +46%    -0.91  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +46%    -1.23  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          5.04x     +46%    -1.20  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         17.87x     +46%    -1.34  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             7.20x     +46%    -0.90  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 7.20x     +15%    -1.10  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    7.20x     +46%    -1.06  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October or early November) — the next read on SCE (+82.5% now) and EMG (n/r now) core earnings
+  (2) Margins — operating +118.0bp and pre-tax +28.0bp in Q2 2019: rate cases, power prices and charges
+  (3) The FY19 outlook — core EPS $4.71 (the Q2 2019 release's core EPS range $4.61-4.81, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY18 net cash provided by operating activities $3,177M less capital expenditures $4,509M (consolidated: SCE's utility investment above all)
+  (5) Capital return at 16x — dividends paid $788M in 2018, no repurchase program (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $52  |  ADD below ~$57  |  TRIM above $81
+════════════════════════════════════════════════════════════════════════
+
