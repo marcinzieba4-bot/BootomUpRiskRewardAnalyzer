@@ -2471,7 +2471,7 @@ touching either directory.
   138/138, controls 14/14, forward references 0, self-text 0 misses, firewall 0 changes at 10 cutoffs; any AWK profile in
   `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and the root's live models is a 2026 analysis, never an
   input; the VMC, ETR and EIX batches are separate (retro/README.md, "AWK").
-  ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2009-12-31 so far),
+  ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the NEE machinery (`build_etr.py`,
   `etr_engine.py.tmpl`, `retro/generators/etr/`) with EPS guides that carry a field, an excluded first year and the ten-year roll at a Q4
   print; an electric utility holding company with a merchant nuclear business (Non-Utility Nuclear, Entergy Nuclear in the releases); prices
@@ -2495,6 +2495,21 @@ touching either directory.
   to 2008-07-25, on FY07E's and FY08E's guidance midpoints at 15-22x against a 12.9-13.4x median; CHEAP on every date from 2008-09-19 to
   2009-12-04); the signals at BEAR move 42 classes, a five-year window 18, no EPS guide 13, GAAP throughout 7, the dis-synergies reading 4,
   FY1997 kept 0; any ETR profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and the root's live models
-  is a 2026 analysis, never an input; the VMC, AWK and EIX batches are separate (retro/README.md, "ETR").
+  is a 2026 analysis, never an input; the VMC, AWK and EIX batches are separate (retro/README.md, "ETR"). From 2010 (a full-data batch,
+  `gen_etr_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none
+  refused, no Yahoo factor; four more vintages (the FY2009-FY2012 10-Ks, ten years each, years they no longer print carried from the FY2008
+  vintage; the 10-K/A of 2010-02-26 furnishes only XBRL, no vintage); from the Q1 2010 release the "Non-utility nuclear spin-off expenses"
+  include the dis-synergies (the release's footnote), so they too remove a recurring cost (`recurring_items`, read by `check_print`) and
+  2009 ($6.30) and 2010 ($6.66) stay GAAP in every vintage; 2011 $7.62 and 2012 $6.23 operational (the ITC spin-merge expenses and the
+  Vermont Yankee impairment one-offs; the 2011 IRS settlement, $0.80 by the company's table, in both bases, `fy2011_test`); the guides: FY2010
+  as reported ($6.15-6.95, then $5.95-6.80 with the unwind charge), FY2011 both bases ($6.35-6.85, then $7.15-7.65), and from 2012 the
+  operational ranges where they exclude only one-offs (FY12 $4.85-5.65 from 2012-04-19, FY13 $4.60-5.40; the as-reported ranges with the
+  impairment shown only; the ACN rule), the FY2014 range without the pending ITC deal reaching no date; the merchant price on the "EWC Nuclear
+  Fleet" row once Entergy Wholesale Commodities prints two (from Q4 2010), the frozen thresholds' basis, each filing's label in the text
+  (`price_label`, `biz`); dividend $0.83 from the 8-K of 2010-04-05; the Q1 2010 release during the session; DURABLE, CLOUD out of scope (no
+  FY2009-FY2012 10-K contains "cloud", `theme_note`; every live theme's scope quoted from 2012-11-02); the unwound nuclear spin-off and the
+  ITC transaction text only; CHEAP 133, RICH 57, FAIR 19 of 209 dates (RICH on 42 of 2012 as revenue and the merchant price fall); the
+  signals at BEAR move 104 classes, no EPS guide 75, GAAP throughout 54, a five-year window 45, 2009-2010 operational 8, the as-reported
+  2012-2013 ranges 6; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "ETR 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

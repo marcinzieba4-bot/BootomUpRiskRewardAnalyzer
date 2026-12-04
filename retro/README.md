@@ -52755,6 +52755,168 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ETR/FINDINGS.md`: hypotheses, never inputs.
 
+### ETR 2010-2013: the FY2009-FY2012 vintages, the dis-synergies inside the spin-off expenses, Entergy Wholesale Commodities, the operational guides of 2012-2013
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for ETR, 2010-2013. same rules as before"); the code is branch
+`claude/admiring-rubin-al3jjp` at de666cfd, the coordinating session's merge with ETR 2008-2009; nothing else was merged in. Built in a new
+session without opening the 2008-2009 outcomes or findings (`staging/retrospective/ETR/FINDINGS.md`, `SERIES.md`, the `outcome.json`
+files); no ETR profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read. A full-data batch: on
+2026-12-04 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot", no contact
+address). `retro/generators/etr/gen_etr_1013.py` reads the 2008-2009 sheet, asserts every earlier fact unchanged (the sheet must hold no fact
+published in 2010 or later) and appends; a later batch extends it the same way.
+
+```bash
+python3 retro/tools/edgar.py index 65984 DIR
+python3 retro/tools/edgar.py fetch 65984 DIR --from 2010-01-01 --to 2013-12-31 --forms 10-K 10-K/A 8-K 8-K/A
+python3 -I retro/generators/etr/gen_etr_1013.py --filings DIR --facts-in <the 2008-2009 sheet>   # writes retro/facts/ETR.json
+python3 -I retro/tools/verbatim.py DIR/checklist_etr_1013.json                                  # 608/608
+python3 retro/build_etr.py --weekly 2008-01-01 2009-12-31                                       # regression: git status clean
+python3 retro/build_etr.py --weekly 2010-01-01 2013-12-31                                       # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/ETR/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/etr/controls_etr_1013.py; python3 retro/generators/etr/sens_etr_1013.py SCRATCH
+python3 retro/tools/leak_scan.py ETR --from 2010-01-01; python3 retro/tools/forward_refs.py ETR --from 2010-01-01
+python3 -I retro/tools/selftext.py ETR --filings DIR --from 2010-01-01
+```
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Items 2.02
+and 7.01, exhibit 99.1: Table 2's as-reported and operational earnings by business, the special items appendix with its footnotes, Table 4's
+Utility measures, the merchant nuclear table, the earnings guidance section and the consolidating income statements); the preliminary-results
+8-Ks (Item 2.02) of every quarter of the range; the Item 7.01 8-Ks with next-year guidance (2010-10-29, 2010-12-06, 2011-11-04) and the 8-K of
+2010-04-05 (the dividend and the unwind of the spin-off infrastructure); the FY2009-FY2012 10-Ks' Item 6, consolidated statements of income
+and cash flows, segment tables, the merchant nuclear key measures, Items 1A and 5 (and each 10-K searched for "cloud" and "cyclical"); the
+10-K/A of 2010-02-26. Every other 8-K of the range was read by its items and first paragraph (officers, votes, financing, the Investor Guide
+8-Ks, the hurricane, ANO accident, DOJ, IRS settlement and NYPSC 8-Ks, the ITC merger agreement and its termination of 2013-12-16, the Vermont
+Yankee 8-Ks of 2013-08-27 and 2013-12-23, the investor conference and EEI decks of 2012-11-09, 2013-04-02 and 2013-11-08): none states an EPS
+range or a revenue or margin guide in numbers. **Not read:** the 10-Qs, the proxy statements, ITC's and Mid South TransCo's filings, and the
+presentations and calls the releases point to. The source ids are `ET34`-`ET73` (ET34-ET37 the 10-Ks, ET38-ET53 the releases, ET54-ET72 the
+guidance 8-Ks, ET73 the dividend 8-K). Decided on 2026-12-04, before any 2010-2013 outcome was computed:
+
+- **The company and its listing.** Entergy Corporation, NYSE: ETR on every date (each 10-K's Item 5). Yahoo's series records no event in the
+  range (its one factor is still the 2-for-1 split of 2024-12-13). The planned spin-off of the non-utility nuclear business was unwound (the
+  8-K of 2010-04-05) and the planned spin-off and merger of the transmission business with ITC Holdings (agreed 2011-12-05, terminated
+  2013-12-13) never closed: both text only, no pro forma figure used.
+- **Vintages.** The FY2009-FY2012 10-Ks (accepted 2010-02-26, 2011-02-28, 2012-02-29 and 2013-02-28; the FY2010 10-K after the close), each
+  the ten fiscal years to the latest one; a year a vintage's own 10-Ks no longer print (2000-2004 in the FY2009 vintage, and so on) is carried
+  from the FY2008 vintage as published there (`eps_sources`, `revenue_sources`, `shares_sources` name the filing). No year is restated. The
+  10-K/A of 2010-02-26 furnishes only the omitted XBRL exhibits ("for the sole purpose of furnishing the Interactive Data Files as Exhibit
+  101"), so it is no vintage (`amendment_note`). The ten-year window rolls (2000-2009 in the FY2009 vintage to 2003-2012 in the FY2012
+  vintage); no year is excluded.
+- **Release timing.** Every earnings 8-K of the range was accepted before the open except the Q1 2010 release (2010-04-29 09:51 ET, during
+  the session: the week is dated 2010-04-30); the Q4 2012 release came before the open on Friday 2013-02-08, which dates its own week. A Q4
+  print extends the history until the 10-K (`fy_actual`), as in 2008-2009.
+- **EPS: the 2008-2009 rule, applied to the items each release lists.** The operational EPS where every special item of the year is a
+  one-off, GAAP otherwise:
+  - **2009 GAAP $6.30 and 2010 GAAP $6.66.** The Q4 2009 release lists the spin-off dis-synergies apart (recurring operating expenses at
+    Entergy Nuclear, the 2008-2009 reading). From the Q1 2010 release the company folds them into one item, "Non-utility nuclear spin-off
+    expenses", whose footnote says it "Includes spin-off dis-synergies and previously contracted expenses for outside services to pursue the
+    spin-off in both periods and the charge in connection with the business unwind in 2010." So that item, in a release from Q1 2010 on,
+    also removes a recurring cost (the print's `recurring_items`; the builder's `check_print` reads them), and 2009 stays at GAAP in every
+    later vintage, though the Q4 2010 release names its items differently (decided here: the reading follows the footnote's content, not
+    the item's name). The operational 2009 $6.67 and 2010 $7.10 are shown only.
+  - **2011 operational $7.62** (its one special item, the ITC spin-merge expenses, a pending transaction's costs). The year's IRS settlement
+    is a tax item the company does not list as special (it is in both bases); the Q3 2011 guidance table puts the year-to-date income tax
+    adjustments above the original guidance at $0.80 a share, under half of the year without them, so neither one-off test is near
+    (`fy2011_test`).
+  - **2012 operational $6.23** (GAAP $4.76): the Vermont Yankee asset impairment ($1.26) and the ITC spin-merge expenses are one-offs.
+  - 2008 stays $6.51: the Q4 2009 release also lists a 2008 "Dilution effect – unsuccessful remarketing" (the equity units' remarketing, a
+    financing event: a one-off).
+  On these figures the history from the FY2012 10-K is 2003 $4.25, 2004 $3.93, 2005 $4.40, 2006 $5.36, 2007 $5.76, 2008 $6.51, 2009
+  $6.30, 2010 $6.66, 2011 $7.62, 2012 $6.23.
+- **The prints' EPS signal:** as reported where a special item of either quarter removes a recurring cost (Q4 2009 to Q4 2011: the
+  dis-synergies in the quarter or the year-ago quarter), operational otherwise (Q1 2012 to Q3 2013). Revenue and the operating margin as
+  reported, so the Vermont Yankee impairments sit in the margin: Q1 2012 -2,249bp, Q1 2013 +1,749bp against it, Q3 2013 -1,171bp.
+- **The guides** (39, each with its basis; no revenue or margin guide in numbers, so BASE stays the latest quarter's revenue growth plus the
+  buyback):
+  - FY2010: $6.15-6.95 as reported (the Q4 2009 release and the preliminary 8-K of 2010-01-21), the FY2010 reading of 2009-11-02 (the
+    dis-synergies in, the outside-services expenses out); from the preliminary 8-K of 2010-04-15 (after the close: 2010-04-16) $5.95-6.80,
+    which adds the potential charge for the business unwind of the Enexus and EquaGen organizations, a one-off with no company figure
+    excluding only it (the operational $6.40-7.20 also removes the dis-synergies): used as published (the July 2009 reading).
+  - FY2011: $6.35-6.85 "on both as-reported and operational bases" (the 8-K of 2010-10-29, after the close: 2010-11-01), revised to
+    $7.15-7.65 by the preliminary 8-K/A of 2011-10-18 for the IRS and LPSC settlements (the original 8-K, 44 minutes earlier, filed an
+    empty exhibit).
+  - FY2012: $5.40-6.20 on both bases (the 8-K of 2011-11-04, after the close: 2011-11-07; the as-reported range leaves out the potential
+    ITC costs, a pending transaction's), then from the preliminary 8-K of 2012-04-19 the operational $4.85-5.65. **The operational range is
+    used from 2012** (the ACN rule): it excludes only the special items, all one-offs, while the as-reported ranges the Q1-Q3 2012 releases
+    give ($3.55-4.35, $3.49-4.29, $3.44-4.24) include the Vermont Yankee impairment; unlike 2009-2010, no recurring cost is in the gap.
+  - FY2013: $4.60-5.40 on both bases (the Q3 2012 release), operational only from the Q2 2013 release (the as-reported $4.56-5.36 of April
+    shown only); "lower half" and "around the middle of the range" are words.
+  - FY2014: the operational $4.60-5.40 of the Q3 2013 release, without any effect of the then pending ITC transaction (the pending-deal
+    rule), reaches no built date.
+- **The merchant nuclear price.** From the Q4 2010 release Entergy Nuclear and the non-nuclear wholesale assets are one business, Entergy
+  Wholesale Commodities, whose table prints two rows; the frozen signal reads the one under "EWC Nuclear Fleet" ("average realized revenue
+  per MWh", then "price"), the measure the 1997-2006 thresholds were set on (the release's own definition: revenue per MWh billed for the
+  nuclear plants, excluding the Palisades below-market PPA amortization); the 10-Ks the same way (the row under "Entergy Wholesale
+  Commodities Nuclear Fleet" from the FY2011 10-K). The engine keeps the signal's name ("Entergy Nuclear realized price"); the prints' and
+  vintages' text uses each filing's own label (`price_label`). Table 2's businesses are read as printed (`biz`: Utility, Parent & Other and
+  Entergy Nuclear in Q4 2009; Utility, Entergy Nuclear or Entergy Wholesale Commodities, and Parent & Other after), display only.
+- **Dividend:** $0.83 a quarter from the 8-K of 2010-04-05 ("Further, this past weekend, the Board declared a quarterly dividend of $0.83 per
+  common share ..."), accepted before the open, unchanged to the last date.
+- **Signals and rule T** unchanged (the 1997-2006 thresholds); the segment bridge reads Item 1's FY2009 table and from the FY2010 10-K the
+  business segment note (Utility, Entergy Wholesale Commodities, Parent & Other as the total less the two).
+- **Themes.** DURABLE, risk 2: no FY2009-FY2012 10-K contains the word "cyclical" (asserted). CLOUD, live from 2012-10-30, is scoped to
+  on-premise IT and no FY2009-FY2012 10-K contains the word "cloud" (asserted; `theme_note`), so the watch list stays empty and from
+  2012-11-02 the "why" quotes every live theme's scope (the NEE 2010-2013 wording); the builder now refuses a date with any other live theme
+  but OFFSHORE and CLOUD. The RGGI and greenhouse gas words stay in the "why".
+- **No anachronism added:** "Entergy Wholesale Commodities" is already listed (first seen 2010-08-06; no model before then contains it).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** 12 dates (2010-12-10 to 2010-12-31 and 2011-11-11 to 2011-12-30) carry a false
+  calendar-year warning: the next year in the title of the guidance 8-K that guides it ("Entergy 2011 earnings guidance", "Entergy 2012
+  earnings guidance", the 8-K of 2010-12-06's "earnings guidance for 2010 and 2011").
+- **Verbatim:** 608 of 608 strings are in their own filings.
+- **Regression:** `build_etr.py --weekly 2008-01-01 2009-12-31` leaves the 105 earlier models byte-identical (git status clean); the
+  builder's changes are optional fields the 2008-2009 facts do not carry.
+- **Controls** (`controls_etr_1013.py`, in memory, the 2008-2009 encoding): 64 controls (each print's retail GWh, each Q4 print's full-year
+  revenue, each vintage's last-year revenue, each guide's lower bound, the dividend); none changes a model dated before its publication; 55
+  change the first weekly date on or after it; 9 are inert, each a next-year guide (FY2010 of 2010-01-21, FY2011 of 2010-11-01, 2010-12-06
+  and 2011-01-24, FY2012 of 2011-11-07 and 2012-01-23, FY2013 of 2012-11-05 and 2013-01-23, FY2014 of 2013-10-29) repeated by the Q4 release
+  before its year is current.
+- **Leak scan:** 20 hits in 67,294 (model, later token) pairs, all read and benign: "during the session" (the Q1 2010 print's release time;
+  the earlier models print the phrase for the preliminary 8-Ks' acceptance times) and "Utility, Parent & Other" (the Q4 2009 print's
+  business label; the 2009 prints' text names it too); positive control 209 of 209.
+- **Forward references:** 3, each a next-year guidance 8-K's own title naming the year it guides ("Entergy 2011 earnings guidance",
+  "Entergy 2012 earnings guidance"): reviewed and kept.
+- **Self-text scan:** 2 misses of 910 tokens over 100 facts, both the FY2009 full year's pre-tax and operating income rounded to millions
+  ($1,884M, $2,285M) from the Q4 2009 release's 1,883,790 and 2,284,526 thousand: kept.
+- **Firewall** (`retro/tools/firewall.py`, serially, after the build and validation outputs were committed and pushed, before this
+  section and any outcome): it passes at all 21 cutoffs (2010-01-11, then every print, vintage, guide revision and dividend date of the
+  range, CLOUD's 2012-10-30 and 2014-01-01: 106 to 314 dates each), 0 files changed and no planted text. The ETR plant now also carries
+  Table 2's business rows, the price labels of a print, a Q4 full year and a vintage, the vintage's CLOUD reading and its "why".
+
+Seen in the build (method behaviour, not tuned). The window's median stays 12.8-13.1x on every date:
+- **Totals: CHEAP 133, RICH 57, FAIR 19.** 2010: CHEAP 51, FAIR 1. 2011: CHEAP 52. 2012: RICH 42, CHEAP 6, FAIR 4. 2013: CHEAP 24, RICH 15,
+  FAIR 14. Legacy tiers: BUY 151, ACCUMULATE 32, WATCHLIST 23, AVOID 3.
+- **2010-2011 rest on the guide midpoints** (FY10E $6.55, then $6.38 from 2010-04-16; FY11E $6.60, then $7.40 from 2011-10-21): 11.0-13.0x,
+  CHEAP and BUY on every date but 2010-01-15 (FAIR); from the October 2011 revision $68.48 is 9.3x, the 5th percentile.
+- **2012 turns RICH** at 11.3-12.5x (the 22nd-42nd percentile) on FY12E $5.80, then the operational $5.25 from 2012-04-20: BASE follows
+  revenue down (-1.7% on Q4 2011, -6.2% on Q1 2012, -10.2% and -12.7% on Q2 and Q3 2012) and the merchant price falls 6.8-12.4% a quarter, so
+  the BULL case thins while the price sits near the EPP floor; FAIR and CHEAP return on a few dates of late 2012.
+- **2013** on FY13E $5.00 (12.3-14.2x, the 40th-60th percentile): mixed, CHEAP from the Q1 2013 print on revenue +9.4% and the merchant price
+  +14.9%, then FAIR and RICH as the Utility's sales fall (-4.2% in Q2 2013).
+
+How far each call moves the classes (`sens_etr_1013.py`; no outcome consulted):
+- every data signal at its BEAR value: 104 classes (CHEAP to RICH 81, FAIR to RICH 19, CHEAP to FAIR 4); at XBULL: 70 (RICH to CHEAP 50);
+- no EPS guide (the last full year's EPS on every date): 75 classes (RICH to CHEAP 57, FAIR to CHEAP 18; 2012-02-01 to 2013-10-25), 58
+  tiers: the batch's largest EPS call;
+- GAAP EPS for every history year (the operational 2011 and 2012 unused): 54 classes and 46 tiers (2012-02-01 to 2013-12-31);
+- a five-year P/E window: 45 classes (CHEAP to RICH 26, FAIR to RICH 18) and 86 tiers;
+- the operational quarterly EPS for the EPS signal on every print: 10 classes (RICH to CHEAP 9; 2012);
+- 2009 and 2010 at the operational $6.67 and $7.10 (the spin-off expenses read as one-offs): 8 classes and 5 tiers;
+- the 2012-2013 as-reported ranges where a release gives one (the Vermont Yankee impairment in): 6 classes and 42 tiers;
+- the 2010 operational range ($6.40-7.20) and the Vermont Yankee quarters' margin change at 0bp: no class.
+
+Judgement calls that could carry hindsight:
+- the 2009-2010 years kept at GAAP by reading the dis-synergies inside the Q1 2010 releases' combined "spin-off expenses" (the footnote's
+  content, not the name; 8 classes the other way), and the 2012-2013 operational guides used under the ACN rule (6 classes, 42 tiers);
+- the Vermont Yankee impairments read as one-offs in EPS and the guides, but left in the as-reported margin signal (no class either way);
+- the IRS settlement of 2011 kept in the year's EPS and guide as the company does (under half the year either way);
+- the merchant price read on the nuclear fleet's row once Entergy Wholesale Commodities prints two, so the frozen thresholds keep their
+  basis;
+- every carried-over 2008-2009 call (the signals, the thresholds, the window) still moves the most: the signals at BEAR 104 classes;
+- the parts of the filings listed as not read (the 10-Qs, the calls and presentations): a number guided only there would be missed.
+
+The hindsight results are in `staging/retrospective/ETR/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
