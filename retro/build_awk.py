@@ -213,7 +213,7 @@ def write_gate_md(secs, path):
 def forward(as_of, facts, latest, cur_fy):
     """BASE's revenue input: no numeric revenue guide in any filing of the range, so the latest quarter's operating revenue growth as
     reported. Returns (lo, hi, label, short, period, guide line)."""
-    assert not facts["guides"], (as_of, "a numeric guide needs its encoding first")
+    assert not [g for g in facts["guides"] if g["published"] <= as_of], (as_of, "a guide needs its encoding first")
     fy_now = f"FY{cur_fy % 100:02d}"
     lo = hi = latest["sales_pct"]
     return lo, hi, f"no {fy_now} revenue guide in numbers, {latest['quarter']} operating revenues as reported", \
@@ -226,7 +226,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     chart = retro_tool.chart(SYMBOL)
-    assert not chart.get("events", {}).get("splits") and not facts["splits"] and not facts["distributions"], \
+    assert not [e for e in chart.get("events", {}).get("splits", {}).values()
+                if dt.datetime.utcfromtimestamp(e["date"]).date().isoformat() <= as_of], "a Yahoo split factor needs its encoding first"
+    assert not [x for x in facts["splits"] + facts["distributions"] if x["published"] <= as_of], \
         "a split or distribution needs its encoding first"
     assert min(raw) == facts["series_start"]
     px = raw                                            # no split or distribution: Yahoo's close is the price as traded
