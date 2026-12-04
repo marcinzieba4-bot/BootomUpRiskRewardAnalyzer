@@ -53082,7 +53082,12 @@ Controls and checks (before any outcome):
   weekly date on or after their publication and none changes an earlier date.
 - **Regression:** the shared code is untouched but for `build_eix.py` (the n/r EMG check, `figures_source`, `guide_words`, `notes`, the
   CLOUD reading) and `firewall.py`'s EIX entries; the 105 2008-2009 EIX models rebuild byte-identically and no other ticker's model changes.
-- **Firewall** FIREWALL.
+- **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): it passes at
+  all 21 cutoffs (2010-01-15, 2010-03-02, 2010-05-07, 2010-08-06, 2010-10-29, 2011-03-01, 2011-05-03, 2011-08-05, 2011-11-03, 2012-03-02,
+  2012-05-04, 2012-08-02, 2012-10-31 after CLOUD's live date, 2012-11-02, 2012-12-18 after the EME 8-K, 2013-02-28, 2013-05-02,
+  2013-06-07, 2013-08-02, 2013-10-31 and 2014-01-01: 106 to 314 dates each, the 2008-2009 dates included), 0 files changed and no planted
+  text. The EIX plant now adds a print whose statements are named as coming from another filing (`figures_source`), the later vintage's
+  cloud reading, later guide words for the cutoff's year and the next, and a later text note.
 
 Seen in the build (method behaviour, not tuned). RICH 138, FAIR 70, CHEAP 1 of 209 dates (the offline classifier); legacy tiers AVOID 139,
 WATCHLIST 59, ACCUMULATE 11.
