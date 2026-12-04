@@ -2130,7 +2130,7 @@ touching either directory.
   "Decarbia", "Diamond Infrastructure Solutions" and "Transform to Outperform" join the anachronism list; CHEAP 150, FAIR 52, RICH 54 of
   256 dates; the signals at BEAR move 105 classes; built in a new session without opening the 2019-2021 outcomes or findings
   (retro/README.md, "DOW 2022-2026").
-  PG (The Procter & Gamble Company, NYSE: PG, CIK 80424), the sixty-second ticker, sits in `staging/retrospective/PG` (2008-01-04 to 2021-12-31 so far),
+  PG (The Procter & Gamble Company, NYSE: PG, CIK 80424), the sixty-second ticker, sits in `staging/retrospective/PG` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the IBM machinery (`build_pg.py`,
   `pg_engine.py.tmpl`, `retro/generators/pg/`) with P&G's fiscal year (it ends on June 30: a day from July 1 belongs to the next fiscal
   year, the MSFT mapping); prices as traded (Yahoo's last factor is the 2004-06-21 two-for-one split, inside the window: every EPS figure
@@ -2198,7 +2198,20 @@ touching either directory.
   DURABLE; EV and CRYPTO join the themes read on each 10-K's words, all out of scope (no 10-K names electric vehicles or crypto; the
   climate words quoted as supply and regulation risks, `theme_reads`, text only); no anachronism added; RICH on all 209 dates (AVOID 170),
   the price 1-49% above the EPP floor; the signals at XBULL move 41 classes, a five-year window 8, core EPS unused 7, FY2019 at GAAP 0;
-  built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "PG 2018-2021").
+  built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "PG 2018-2021") From 2022 (a full-data batch, `gen_pg_2226.py` appending to the 2008-2021
+  sheet, every earlier fact asserted unchanged): 256 dates, 2022-01-07 to 2026-11-27 (the last-date rule), none refused, no Yahoo factor;
+  PG's last range (988 dates in all); the FY2022-FY2026 10-Ks omit Item 6, so three statement years per vintage, the rest carried, no seam
+  left once FY2012 leaves; core EPS as decided in 2008 (FY22 $5.81 and FY23 $5.90 equal to diluted EPS, no reconciling items, as the
+  FY2023 10-K states; FY24 $6.59, FY25 $6.83, FY26 $6.89 without the restructuring, the Gillette impairment and the Glad gain); every core
+  growth range converted on the base it names, and new: a diluted-only growth range (FY2023 0-4% on $5.81, FY2024 6-9% on $5.90) is the
+  year's guide on a base whose core and diluted figures are equal (`basis_why`, new in `build_pg.py`), the Q3 FY22 "at three percent" a
+  point, the Q3 FY25 range stated in dollars ($6.72-6.82) used as stated; BASE the fiscal-year organic ranges ("approximately" a point); no
+  margin step, the quarter margins GAAP; organic volume from the summary drivers table where the release prints no other; dividends
+  $0.9133 to $1.0885 from the April 8-Ks; DURABLE; GENAI and GLP1 join the live themes, out of scope on each 10-K's words (AI as a technology
+  P&G adopts and a cyber risk; no GLP-1 words), STREAMING, ECOMMERCE and ENERGY_TRANSITION as before with the 10-Ks' words quoted
+  (`theme_reads`, text only); no anachronism added; RICH on all 256 dates (AVOID 108, WATCHLIST 51, ACCUMULATE 27, BUY 70), the price 2-47%
+  above the EPP floor; the signals at XBULL move 148 classes, a five-year window 17, no batch call more than 1; built in a new session
+  without opening the 2008-2021 outcomes or findings (retro/README.md, "PG 2022-2026").
   MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the NFLX machinery (`build_mnst.py`,
   `mnst_engine.py.tmpl`, `retro/generators/mnst/`) with a calendar fiscal year; MNST is the series key and Yahoo's symbol, the models print

@@ -50033,6 +50033,165 @@ Judgement calls that could carry hindsight:
 - EV, CRYPTO, ECOMMERCE and ENERGY_TRANSITION read as out of scope on the 10-Ks' words (the theme calls);
 - the signals and rule-T thresholds chosen in the 2008-2009 batch, and DURABLE.
 
+### PG 2022-2026: five 10-Ks without Item 6, core equal to diluted EPS in FY2022-FY2023, diluted-only growth ranges, a point at the low end, a dollar range as stated, GENAI and GLP1 out of scope
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for PG, 2022-2026. same rules as before"), PG's last range;
+the code is branch `claude/admiring-rubin-al3jjp` at 3bc944de (PG 2008-2021 and the other tickers merged so far); nothing else was merged
+in. Built in a new session without opening the 2008-2021 outcomes, `SERIES.md` or `FINDINGS.md`; no PG profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read, and no other ticker's facts, outcomes or
+findings (PM, MNST, SBUX, BMW and DOW were being built in parallel sessions; the filings' own words about Clorox and Thorne are P&G's). A
+full-data batch: on 2026-12-04 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro
+research-bot", no contact address).
+
+```bash
+python3 retro/tools/edgar.py index 80424 DIR
+python3 retro/tools/edgar.py fetch 80424 DIR --from 2021-07-01 --to 2026-12-03 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/pg/gen_pg_2226.py --filings DIR        # appends to the 2008-2021 sheet; writes retro/facts/PG.json
+python3 -I retro/tools/verbatim.py DIR/checklist_pg_2226.json      # 448/448
+python3 retro/build_pg.py --weekly 2008-01-01 2021-12-31           # regression: git status clean
+python3 retro/build_pg.py --weekly 2022-01-01 2026-11-27           # 256 dates, 2022-01-07 .. 2026-11-27
+python3 retro/generators/pg/controls_pg.py --from 2022-01-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27 [--shard k/2]
+python3 retro/generators/pg/sens_pg_2226.py SCRATCH [name filter ...]
+```
+
+The earlier generators were not re-run in this session (their downloads are the 1997-2021 filings): `gen_pg_2226.py` reads the committed
+2008-2021 sheet with `--facts-in` (default `retro/facts/PG.json`), asserts that every earlier fact is unchanged and appends.
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q2 FY22 to Q1 FY27 (8-K Item 2.02,
+Exhibit 99: the consolidated earnings information, the net sales drivers tables, the organic sales reconciliation, the fiscal-year headline
+table and the core EPS reconciliation of each Q4 release, and the guidance paragraphs); the FY2022-FY2026 10-Ks (the statements of
+earnings and cash flows, the EPS note, the segment results, the core EPS reconciliation or its statement that there is none, Items 1 and
+1A, each searched for "cloud", "streaming", "greenhouse", "oil-derived", "e-commerce", "digital commerce", "electric vehicle", "crypto",
+"blockchain", "bitcoin", "digital currenc", "artificial intelligence", "AI", "generative", "GLP-1", "obesity", "weight loss" and
+"cyclical"); the April dividend 8-Ks; the 8-K of 2023-12-05 (Items 2.06 and 7.01: the Enterprise Markets restructuring and the Gillette
+intangible impairment, $2.0-2.5 billion after tax in all, no EPS range); the 8-K of 2025-06-05 (Item 7.01: the two-year non-core
+restructuring program announced at the Deutsche Bank conference; its slide's "FY '25E ... Core EPS ... +2-4%" is the Q3 FY25 release's
+guide, no new number). Every other 8-K of 2022 to 2026-11-27 was read by its items and searched for EPS, organic sales, guidance and
+outlook words (the earnings slides filed the same mornings repeat the releases; the officer, director, CEO transition, shareholder meeting,
+code of regulations and the underwriters' debt 8-Ks): none states a number for a year the models use that is not encoded below. **Not
+read:** the 10-Qs (the releases carry every figure the models use), the proxy statements and the presentations the releases point to on
+the website (not filed). Each source's date is EDGAR's acceptance time; the source ids are `PG121`-`PG150`. Decided on 2026-12-04, before
+any PG model of 2022-2026 was built or any outcome computed:
+
+- **The company, its listing and its prices** are unchanged: The Procter & Gamble Company, NYSE: PG on every date. Yahoo's series records
+  no factor after 2004-06-21 (the builder asserts its factors on every build); the Glad joint venture's dissolution (fiscal 2026) and the
+  Thorne acquisition (2026-10-01) were no exchange or distribution, so prices are as traded on every date; the builder still refuses dates
+  after any new factor.
+- **Release timing.** Every earnings 8-K of 2022-2026 was accepted before the open (06:58-07:06 ET). Seven came on a Friday (2022-07-29,
+  2023-04-21, 2023-07-28, 2024-04-19, 2024-10-18, 2025-10-24, 2026-04-24) and meet their own Friday's close; the others count from the next
+  trading day. The five 10-Ks were accepted after the close and count from the next trading day (2022-08-08, 2023-08-07, 2024-08-06,
+  2025-08-05, 2026-08-05). A Q4 release's fiscal year extends the history until its 10-K (`fy_actual`, as before), at the core EPS of the
+  release's fiscal-year headline table (FY22 $5.81, FY23 $5.90, FY24 $6.59, FY25 $6.83, FY26 $6.89), each asserted equal to the figures
+  the next 10-K prints.
+- **Five more history vintages,** the FY2022-FY2026 10-Ks, each the ten fiscal years to its latest one. Every one omits Item 6 ("Item 6.
+  Intentionally Omitted.", asserted), so each takes three years from its statement of earnings and EPS note and carries the earlier years
+  from the latest earlier vintage as it read them (the FY2021 rule). FY2012, the last year with the Beauty Brands in and operating income
+  before ASU 2017-07, leaves with the FY2022 10-K, so no vintage of the range has a seam. Diluted shares from each EPS note (one count per
+  year).
+- **EPS: core EPS, as decided in 2008** (the ACN rule). Core EPS in 2022-2026 removes incremental restructuring (the Enterprise Markets
+  restructuring of fiscal 2024-2025, the two-year program announced 2025-06-05), the fiscal 2024 Gillette intangible impairment ($1.3
+  billion before tax) and the fiscal 2026 gain on the Glad joint venture's dissolution, each listed by the company as not part of its
+  sustainable results. **FY2022 and FY2023 have no reconciling items, so core equals diluted EPS** ($5.81, $5.90), as the company states
+  ("For the fiscal years ended June 30, 2023 and 2022, there were no adjustments to or reconciling items for diluted EPS.", the FY2023 10-K;
+  the FY2022 10-K's reconciliation shows FY2022 as reported; each Q4 release's table prints the same figure twice). FY2024 $6.59 (diluted
+  $6.02), FY2025 $6.83 ($6.51), FY2026 $6.89 ($6.62). No year meets the AAPL FY2002 test or its mirror (core and diluted EPS differ by at
+  most 9% of diluted EPS, asserted per vintage).
+- **Current-FY EPS: the midpoint of the latest numeric EPS range for the year, the core figure where a filing gives both** (unchanged),
+  each growth range converted on the base the release names (the UPS `eps_growth` rule), the diluted range beside it (display): FY2022
+  3-6% on FY21's $5.66 (Q2 and Q3 FY22); FY2025 5-7% on FY24's $6.59; FY2026 0-4% ("flat", "in-line") on FY25's $6.83; FY2027 0-3% on
+  FY26's $6.89; FY2024 8-9%, then 10-11%, on FY23's $5.90 (Q2 and Q3 FY24). Four readings are new and decided here:
+  - **a diluted EPS growth range alone** (FY2023 0-4% on FY22's $5.81 in the Q4 FY22 to Q3 FY23 releases; FY2024 6-9% on FY23's $5.90 in
+    the Q4 FY23 and Q1 FY24 releases): the only numeric EPS range in those releases, on a base whose core and diluted figures are equal, so
+    it is the year's guide as published (the 2014-2017 'basis' GAAP rule) on the base the history holds; the builder prints its reading
+    from the fact's new `basis_why` field instead of the 2014-2017 words (no earlier model changes);
+  - **the Q3 FY22 release's "it now expects to be at the low end of the fiscal year core EPS growth range at three percent"** is a number,
+    so a point (3% on $5.66, $5.83), the latest numeric figure (the 3-6% range in the same release inert, a control shows; no class or tier
+    either way);
+  - **the Q3 FY25 release states its core range in dollars first** ("$6.72 to $6.82 per share, which equates to two to four percent
+    growth"), so it is used as stated, while the other releases state growth first and a derived dollar range after it ("This outlook
+    equates to a range of ..."), which stay converted (the stated dollar ranges in their place: 0 classes, 3 tiers);
+  - "towards the low end" (Q1-Q3 FY23) and "toward the lower-end" (Q3 FY26) are words beside the range (its `note`, display only).
+- **Forward revenue growth: the next quarter's organic sales range, else the fiscal year's, else the latest quarter's** (unchanged). No
+  release guides a quarter, so BASE takes the fiscal-year organic range: FY2022 4-5% then 6-7%, FY2023 3-5%, 4-5% then "approximately six
+  percent" (a point), FY2024 4-5%, FY2025 3-5% then "approximately two percent", FY2026 0-4%, FY2027 1-3%. The all-in sales ranges set the
+  segment bridge only ("in-line" is 0; FY2023 down 3% to down 1%; FY2027 2-4% with Thorne from the Q1 FY27 release). The releases'
+  commodity, freight, tariff and currency headwinds are components, display only through the quotes.
+- **No margin step:** no filing guides an operating margin change in numbers. **The quarter's margins stay GAAP**, as the statements print
+  them (Q2 FY24 -235bp with the Gillette impairment, Q2 FY25 +556bp against it). Each print's gross profit is the statement's own row
+  (Q1 FY24 $11,371M against $11,370M computed, within a rounding unit; asserted).
+- **Organic volume:** the net sales change drivers table's 'Organic Volume' column (the Q4 FY22 table's 'Volume Excluding Acquisitions &
+  Divestitures'), else the summary drivers table's, which the Q4 FY24-FY26 releases print alone; the two agree wherever both are printed
+  (asserted). The Q1 FY27 release prints one decimal (organic sales +4.0%, organic volume +2.4%), read as printed.
+- **Dividends:** $0.9133 (8-K of 2022-04-12, after the close: 2022-04-13), $0.9407 (2023-04-12), $1.0065 (2024-04-10), $1.0568
+  (2025-04-09), $1.0885 (2026-04-15), each from the 8-K that first states it.
+- **Signals and rule T** are unchanged (the engine and its FY1998-FY2007 thresholds).
+- **Durability and themes.** DURABLE, risk 2: no 10-K of FY2022-FY2026 uses the word cyclical (asserted); the "why" quotes each 10-K's
+  "We are a consumer products company that relies on continued global demand for our brands and products" (FY2026 adds "and consumer
+  expectations and purchasing habits are evolving at an accelerating pace") and "The consumer products industry is highly competitive."
+  Two registry themes become live: **GENAI** (2022-11-30, scoped to software seats, IT services and BPO hours, professional information,
+  search and education content) and **GLP1** (2023-08-08, snacks, beverages and sleep-apnea, diabetes and cardio devices). Both are read as
+  out of scope on each 10-K's words (`theme_reads`, text only): the FY2022-FY2023 10-Ks contain no "artificial intelligence" or
+  "generative"; from the FY2024 10-K AI appears as a technology P&G and its suppliers adopt ("Periodically, we and/or our suppliers also
+  upgrade IT/OT systems or adopt new technologies, including those enabled by machine learning or artificial intelligence."), a
+  cybersecurity and regulatory risk and, from the FY2025 10-K, a technology to adopt against competitors ("... the timely, responsible and
+  effective adoption of emerging technologies such as artificial intelligence, could compromise our competitive position ..."), never as a
+  substitute for its products and never "generative" (asserted); no 10-K names GLP-1 drugs, obesity or weight loss (asserted; the PEP and
+  SYK GLP1 reading). STREAMING stays out of scope, the FY2026 10-K's one "streaming" quoted ("These market changes include evolving ways in
+  which consumers are engaging with our brands across social media platforms, streaming services or AI based search.": a marketing
+  channel). ECOMMERCE stays out of scope with each 10-K's risk factor quoted (from FY2026 "particularly digital commerce").
+  ENERGY_TRANSITION stays out of scope: P&G holds no reserves or refining; the 10-Ks now name greenhouse gas emissions, as its own
+  operations' (the 2040 net zero ambition and the Climate Transition Action Plan), beside climate change as a cause of supply disruption,
+  climate policies among the laws it must comply with and oil-derived materials as an input, each quoted. CLOUD, EV and CRYPTO: no words
+  (asserted). The watch list stays empty.
+- **Adds nothing:** the 8-K of 2023-12-05 (charge estimates, no range; the Q2 FY24 release's ranges carry them), the 8-K of 2025-06-05
+  (the restructuring program; its slide's FY2025 figure equals the Q3 FY25 guide), the Glad joint venture's dissolution and the Thorne
+  acquisition (in the figures as published from the filings that report them; the Q1 FY27 all-in range with Thorne is the bridge only),
+  the share repurchase and dividend outlooks (through the diluted shares only), the CEO transitions of 2021 and 2025 and the debt
+  offerings.
+- **Anachronism list:** no name added; the models quote no product name (Gillette, Glad, Clorox and Thorne, in the notes and quotes, are
+  older names).
+
+Controls and checks (before any outcome):
+- **Regression:** `gen_pg_2226.py` asserts every earlier fact of the 2008-2021 sheet unchanged, and the 732 models of 2008-2021 rebuild
+  byte for byte (`git status` clean).
+- **`retro_tool run` passes on all 256 dates.** Its year check warns on 138, all false: the fiscal year named in the company's own quoted
+  guidance, each already begun by its date, and the "2040 net zero ambition" quoted from the FY2023 and FY2024 10-Ks (a target date).
+- **Generator:** every figure from its own row, each print's reconciliation and drivers-table growth asserted against its statements, the
+  two drivers tables against each other, each Q4 core EPS and diluted EPS against the next 10-K's, each 10-K's core figures against its
+  statement, each range's figures in its own sentence (the "from a prior" range left out of the sign check) and each growth base named in
+  its release; 448 strings checked word for word (448/448).
+- **Controls** (`controls_pg.py`, unchanged): 91 controls, none changes an earlier date; 90 change the first weekly date on or after their
+  publication; 1 is inert (the Q3 FY22 3-6% range, replaced the same morning by its 3% point).
+- **Firewall** (`firewall.py` at 2022-01-01, 2022-01-19, 2022-04-13, 2022-04-20, 2022-07-29, 2022-08-08, 2022-10-19, 2022-11-30, 2023-01-19, 2023-04-12, 2023-04-21, 2023-07-28, 2023-08-07, 2023-08-08, 2023-10-18, 2024-01-23, 2024-04-10, 2024-04-19, 2024-07-30, 2024-08-06, 2024-10-18, 2025-01-22, 2025-04-09, 2025-04-24, 2025-07-29, 2025-08-05, 2025-10-24, 2026-01-22, 2026-04-15, 2026-04-24, 2026-07-29, 2026-08-05, 2026-10-22 and 2026-11-28): 0 files changed and 0 models with planted text at every cutoff (the PG plants now add the later
+  vintage's GENAI and GLP1 readings and a diluted-only growth range with a planted reading).
+- **Scans:** `leak_scan.py` 0 hits in 139,684 (model, later token) pairs (positive control 256 of 256). `forward_refs.py`: 6 hits in 121
+  facts, each a fiscal year in the company's own quoted guidance ("fiscal 2025", "fiscal 2026", "fiscal year 2027"), not later facts.
+  `selftext.py`: 0 misses in 1,141 tokens against 111 dated filings with `--allow TV` (the STREAMING reading's "pay-TV", a word of the
+  theme's scope, not of a filing; without it 5 misses, that word on each vintage).
+
+Seen in the build (method behaviour, not tuned). **RICH on all 256 dates; AVOID 108, WATCHLIST 51, ACCUMULATE 27, BUY 70.** The ten-year
+window's median runs 21.9x to 23.2x and the EPP floor (the median of the calendar-year P/E lows) 19x-20x; the current-FY P/E is 20.3x to
+27.9x (the 9th to 100th percentile), and the price sits 2% to 47% above the floor on every date, which keeps every date RICH. BEAR is
+FY2016's -2.4%/yr (the Beauty-free summary's one down year) to the Q4 FY25 print (2025-07-29), then the 0% cap once FY2016 is the window's first year;
+BASE runs +3.4%/yr to +7.9%/yr (the organic ranges, no margin step, a net buyback).
+
+How far each call moves the classes (`sens_pg_2226.py`, no outcome consulted): core EPS unused (diluted EPS throughout) 0 classes, 148
+tiers; every EPS range on its diluted figure 0 classes, 45 tiers; no EPS guide at all 0 classes, 68 tiers; the diluted-only ranges of
+FY2023-FY2024 unused 0 classes, 31 tiers; the Q3 FY22 point unused 0 classes, 0 tiers; the stated dollar ranges in place of the converted
+growth (and the Q3 FY25 range converted) 0 classes, 3 tiers; no organic guide (BASE on the latest quarter) 1 class (2026-05-15, RICH to
+FAIR), 39 tiers; a five-year P/E window 17 classes (RICH to CHEAP or FAIR, 2025-12-05 to 2026-08-28), 113 tiers; every data signal at its
+BEAR value 0 classes; at its XBULL value 148 classes (RICH to FAIR or CHEAP, 2022-06-17 to 2026-11-27), 0 tiers.
+
+Judgement calls that could carry hindsight:
+- the diluted-only growth ranges of FY2023 and early FY2024 read as the year's guide on a base whose core and diluted figures are equal
+  (no class, 31 tiers);
+- the Q3 FY22 "at three percent" read as a point (no class or tier);
+- the Q3 FY25 dollar range used as stated while the other ranges stay converted from growth (no class, 3 tiers);
+- core EPS for FY2024-FY2026, the company's figure without the restructuring, the Gillette impairment and the Glad gain (no class, 148
+  tiers);
+- GENAI, GLP1, STREAMING, ECOMMERCE and ENERGY_TRANSITION read as out of scope on the 10-Ks' words (the theme calls);
+- the signals and rule-T thresholds chosen in the 2008-2009 batch, and DURABLE.
+
 ## MNST (Hansen Natural Corporation): the sixty-first ticker, in staging, 2008-2009
 
 The MNST series is built apart from the other sixty and shares nothing with them but the machinery: its own fact sheet
