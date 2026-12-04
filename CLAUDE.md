@@ -2449,5 +2449,24 @@ touching either directory.
   tool), GLP1 and CRYPTO out of scope (text only); NEUE KLASSE, BMW i5, iX2 and Panoramic iDrive join the anachronism list; CHEAP 163,
   RICH 73, FAIR 20; the signals at BEAR move 51 classes; built in a new session without opening the 2016-2021 outcomes or findings
   (retro/README.md, "BMW 2022-2026").
+  VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the IBM 2008-2009 machinery
+  (`build_vmc.py`, `vmc_engine.py.tmpl`, `retro/generators/vmc/`); the Florida Rock acquisition of 2007-11-16 was made through a new
+  holding company (formerly Virginia Holdco, Inc.) that became the successor issuer of the old Vulcan Materials Company (now Legacy
+  Vulcan Corp., CIK 103973) under Rule 12g-3, one share for one, NYSE: VMC unchanged, so each date's filings are read from the
+  registrant that filed them and the successor's 10-Ks' history counts as Vulcan's own (decided here; `successor_issuers`, text only);
+  Florida Rock in the figures as published; Yahoo's one factor, the 1999 three-for-one split inside the window, is the `splits`
+  record; EPS is GAAP diluted from continuing operations before cumulative effects (to 2000 with the Chemicals business, a seam), the
+  releases' "as adjusted" EPS unused (it also removes the acquisition's interest and shares), and FY2008 is the Q4 2008 release's
+  $2.08, the year without only the cement goodwill impairment the FY2008 10-K books (GAAP $(0.02); the ACN rule; at GAAP, a loss
+  excluded, 13 classes move, the batch's deciding call); current-FY EPS the latest range's midpoint, the Q3 2007 release's "not
+  issuing specific earnings guidance" a withdrawal (`withdrawals`, new for VMC; no class either way), FY2009's ranges from the 8-K of
+  2009-06-10 and the Q2 2009 release; no revenue or margin guide (aggregates shipments, price, EBITDA and segment outlooks display
+  only), so BASE is the latest quarter's net sales growth plus the buyback; signals aggregates shipments and the freight-adjusted
+  aggregates price, net sales and the gross and pre-tax margins, rule T over 1997-2006 (the price on nine stated values); dividends
+  $0.46, $0.49, $0.25; CYCLICAL on the 10-Ks' "cyclical swings in construction spending", no live theme in scope; Vulcan Way of
+  Selling, Vulcan Way of Operating, Aggregates USA, Wake Stone and Superior Ready Mix join the anachronism list; CHEAP 36 (to
+  2008-08-01 and in October-November 2008), RICH 68, FAIR 1 of 105 dates; no EPS guide moves 22 classes; any VMC profile in
+  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "VMC").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
