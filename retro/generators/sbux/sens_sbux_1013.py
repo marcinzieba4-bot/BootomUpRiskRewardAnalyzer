@@ -132,8 +132,8 @@ p.update(sales_pct=round((r["sales_k"] / r["sales_prior_k"] - 1) * 100 + 0.0, 1)
 V["Q4 FY11 against the company's 52-week year-ago quarter"] = (f, engine0, B)
 # 6. revenue words read as numbers: 'low teens' 13%, '10% or greater' 10%; the FY2011 '~10%' point unused
 f = copy.deepcopy(facts0)
-guide_at(f, "2012-04-27", 2012)["rev_guide_pct"] = [13.0, 13.0]
-guide_at(f, "2013-10-31", 2014)["rev_guide_pct"] = [10.0, 10.0]
+guide_at(f, "2012-04-27", 2012).update(rev_guide_pct=[13.0, 13.0], rev_quote="revenue growth in the low teens")
+guide_at(f, "2013-10-31", 2014).update(rev_guide_pct=[10.0, 10.0], rev_quote="Revenue growth of 10% or greater")
 V["'low teens' as 13% and '10% or greater' as 10%"] = (f, engine0, B)
 f = copy.deepcopy(facts0)
 guide_at(f, "2011-07-29", 2011).pop("rev_guide_pct")
