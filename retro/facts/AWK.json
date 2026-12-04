@@ -30,13 +30,13 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509015555/d424b4",
    "supports": "the same 2003-2007 selected financial data as the IPO prospectus, with nine months of 2007 and 2008 (no new year)"
   },
-  "AW14": {
-   "published": "2009-02-27",
-   "filed": "2009-02-27 13:40 ET (during the session)",
-   "accession": "0001193125-09-040650",
-   "title": "American Water Works Company, Inc. Form 10-K for the year ended December 31, 2008",
-   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509040650/d10k",
-   "supports": "Item 6's selected financial data 2004-2008, the segment revenues, the risk factors"
+  "AW4": {
+   "published": "2008-08-12",
+   "filed": "2008-08-12 11:53 ET (during the session)",
+   "accession": "0001193125-08-174452",
+   "title": "American Water Works Company, Inc. Form 10-Q for the quarter ended June 30, 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312508174452/d10q",
+   "supports": "the first declared quarterly dividend, $0.20 a share (July 28, 2008)"
   },
   "AW10": {
    "published": "2008-05-14",
@@ -70,6 +70,14 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509037732/dex991",
    "supports": "Q4 2008 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the company's EPS excluding the impairment charge, cash and cash equivalents"
   },
+  "AW14": {
+   "published": "2009-02-27",
+   "filed": "2009-02-27 13:40 ET (during the session)",
+   "accession": "0001193125-09-040650",
+   "title": "American Water Works Company, Inc. Form 10-K for the year ended December 31, 2008",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509040650/d10k",
+   "supports": "Item 6's selected financial data 2004-2008, the segment revenues, the risk factors"
+  },
   "AW15": {
    "published": "2009-05-06",
    "filed": "2009-05-05 18:55 ET (after the close)",
@@ -94,13 +102,253 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312509228394/dex991",
    "supports": "Q3 2009 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the company's EPS excluding the impairment charge, cash and cash equivalents"
   },
-  "AW4": {
-   "published": "2008-08-12",
-   "filed": "2008-08-12 11:53 ET (during the session)",
-   "accession": "0001193125-08-174452",
-   "title": "American Water Works Company, Inc. Form 10-Q for the quarter ended June 30, 2008",
-   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312508174452/d10q",
-   "supports": "the first declared quarterly dividend, $0.20 a share (July 28, 2008)"
+  "AW20": {
+   "published": "2010-03-01",
+   "filed": "2010-03-01 07:01 ET (before the open)",
+   "accession": "0001193125-10-043731",
+   "title": "American Water fourth quarter 2009 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312510043731/dex991",
+   "supports": "Q4 2009 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW21": {
+   "published": "2010-03-01",
+   "filed": "2010-03-01 13:46 ET (during the session)",
+   "accession": "0001193125-10-044392",
+   "title": "American Water Works Company, Inc. Form 10-K for the year ended December 31, 2009",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312510044392/d10k",
+   "supports": "Item 6's selected financial data 2005-2009, the statements of operations 2007-2009, the segment revenues, the business and risk-factor words"
+  },
+  "AW22": {
+   "published": "2010-05-05",
+   "filed": "2010-05-04 16:21 ET (after the close)",
+   "accession": "0001193125-10-106559",
+   "title": "American Water first quarter 2010 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312510106559/dex991",
+   "supports": "Q1 2010 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW23": {
+   "published": "2010-08-05",
+   "filed": "2010-08-04 16:23 ET (after the close)",
+   "accession": "0001193125-10-177236",
+   "title": "American Water second quarter 2010 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312510177236/dex991",
+   "supports": "Q2 2010 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW24": {
+   "published": "2010-11-04",
+   "filed": "2010-11-03 16:24 ET (after the close)",
+   "accession": "0001193125-10-246171",
+   "title": "American Water third quarter 2010 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312510246171/dex991",
+   "supports": "Q3 2010 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW25": {
+   "published": "2011-02-15",
+   "filed": "2011-02-15 06:03 ET (before the open)",
+   "accession": "0001193125-11-036124",
+   "title": "American Water reports on preliminary fourth quarter and year-end 2010 results; announces 2011 earnings guidance (8-K, Items 2.02 and 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312511036124/dex991",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
+  },
+  "AW26": {
+   "published": "2011-02-28",
+   "filed": "2011-02-25 16:40 ET (after the close)",
+   "accession": "0001193125-11-047503",
+   "title": "American Water fourth quarter 2010 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312511047503/dex991",
+   "supports": "Q4 2010 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW27": {
+   "published": "2011-02-28",
+   "filed": "2011-02-25 20:58 ET (after the close)",
+   "accession": "0001193125-11-047938",
+   "title": "American Water Works Company, Inc. Form 10-K for the year ended December 31, 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312511047938/d10k",
+   "supports": "Item 6's selected financial data 2006-2010, the statements of operations 2008-2010, the segment revenues, the business and risk-factor words"
+  },
+  "AW28": {
+   "published": "2011-03-10",
+   "filed": "2011-03-09 16:37 ET (after the close)",
+   "accession": "0001193125-11-060921",
+   "title": "Form 8-K of 2011-03-09 (Item 7.01): the 2011 earnings guidance reaffirmed",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312511060921/d8k",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
+  },
+  "AW29": {
+   "published": "2011-05-05",
+   "filed": "2011-05-04 16:54 ET (after the close)",
+   "accession": "0001193125-11-126255",
+   "title": "American Water first quarter 2011 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312511126255/dex991",
+   "supports": "Q1 2011 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW30": {
+   "published": "2011-05-24",
+   "filed": "2011-05-23 17:10 ET (after the close)",
+   "accession": "0001193125-11-147948",
+   "title": "Form 8-K of 2011-05-23 (Item 7.01, exhibit 99.1): investor slide presentation",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312511147948/dex991",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
+  },
+  "AW31": {
+   "published": "2011-07-19",
+   "filed": "2011-07-18 16:46 ET (after the close)",
+   "accession": "0001193125-11-190238",
+   "title": "Form 8-K of 2011-07-18 (Item 7.01, exhibit 99.1): investor slide presentation",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312511190238/dex991",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
+  },
+  "AW32": {
+   "published": "2011-08-04",
+   "filed": "2011-08-03 16:57 ET (after the close)",
+   "accession": "0001193125-11-208350",
+   "title": "American Water second quarter 2011 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312511208350/dex991",
+   "supports": "Q2 2011 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW33": {
+   "published": "2011-09-20",
+   "filed": "2011-09-19 16:20 ET (after the close)",
+   "accession": "0001193125-11-251338",
+   "title": "American Water increases 2011 earnings guidance (8-K of 2011-09-19, Item 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312511251338/d233829dex991",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
+  },
+  "AW34": {
+   "published": "2011-11-03",
+   "filed": "2011-11-02 16:31 ET (after the close)",
+   "accession": "0001193125-11-292854",
+   "title": "American Water third quarter 2011 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312511292854/d251188dex991",
+   "supports": "Q3 2011 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW35": {
+   "published": "2012-01-18",
+   "filed": "2012-01-17 17:23 ET (after the close)",
+   "accession": "0001193125-12-014026",
+   "title": "American Water announces 2012 earnings guidance (8-K of 2012-01-17, Items 2.02 and 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312512014026/d284065dex991",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
+  },
+  "AW36": {
+   "published": "2012-02-27",
+   "filed": "2012-02-27 06:22 ET (before the open)",
+   "accession": "0001193125-12-079740",
+   "title": "American Water fourth quarter 2011 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312512079740/d306695dex991",
+   "supports": "Q4 2011 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW37": {
+   "published": "2012-02-28",
+   "filed": "2012-02-28 15:14 ET (during the session)",
+   "accession": "0001193125-12-084903",
+   "title": "American Water Works Company, Inc. Form 10-K for the year ended December 31, 2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312512084903/d265318d10k",
+   "supports": "Item 6's selected financial data 2007-2011, the statements of operations 2009-2011, the segment revenues, the business and risk-factor words"
+  },
+  "AW38": {
+   "published": "2012-05-03",
+   "filed": "2012-05-02 16:55 ET (after the close)",
+   "accession": "0001193125-12-204929",
+   "title": "American Water first quarter 2012 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312512204929/d344031dex991",
+   "supports": "Q1 2012 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW39": {
+   "published": "2012-05-31",
+   "filed": "2012-05-30 16:04 ET (after the close)",
+   "accession": "0001193125-12-253422",
+   "title": "Form 8-K of 2012-05-30 (Item 7.01): the 2012 earnings guidance reaffirmed",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312512253422/d361078d8k",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
+  },
+  "AW40": {
+   "published": "2012-08-03",
+   "filed": "2012-08-02 16:21 ET (after the close)",
+   "accession": "0001193125-12-331942",
+   "title": "American Water second quarter 2012 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312512331942/d387949dex991",
+   "supports": "Q2 2012 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW41": {
+   "published": "2012-09-05",
+   "filed": "2012-09-04 16:13 ET (after the close)",
+   "accession": "0001193125-12-379152",
+   "title": "Form 8-K of 2012-09-04 (Item 7.01): the 2012 earnings guidance reaffirmed",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312512379152/d406425d8k",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
+  },
+  "AW42": {
+   "published": "2012-11-08",
+   "filed": "2012-11-07 16:31 ET (after the close)",
+   "accession": "0001193125-12-457550",
+   "title": "American Water third quarter 2012 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312512457550/d432365dex991",
+   "supports": "Q3 2012 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW43": {
+   "published": "2013-01-25",
+   "filed": "2013-01-24 17:12 ET (after the close)",
+   "accession": "0001193125-13-022370",
+   "title": "American Water announces 2013 earnings guidance (8-K of 2013-01-24, Items 2.02 and 7.01, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312513022370/d472915dex991",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
+  },
+  "AW44": {
+   "published": "2013-02-27",
+   "filed": "2013-02-26 16:21 ET (after the close)",
+   "accession": "0001193125-13-076935",
+   "title": "American Water fourth quarter 2012 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312513076935/d491691dex991",
+   "supports": "Q4 2012 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW45": {
+   "published": "2013-03-01",
+   "filed": "2013-03-01 06:06 ET (before the open)",
+   "accession": "0001193125-13-085812",
+   "title": "American Water Works Company, Inc. Form 10-K for the year ended December 31, 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312513085812/d444550d10k",
+   "supports": "Item 6's selected financial data 2008-2012, the statements of operations 2010-2012, the segment revenues, the business and risk-factor words"
+  },
+  "AW46": {
+   "published": "2013-05-08",
+   "filed": "2013-05-07 16:26 ET (after the close)",
+   "accession": "0001193125-13-204517",
+   "title": "American Water first quarter 2013 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312513204517/d531605dex991",
+   "supports": "Q1 2013 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW47": {
+   "published": "2013-08-08",
+   "filed": "2013-08-07 16:19 ET (after the close)",
+   "accession": "0001193125-13-324229",
+   "title": "American Water second quarter 2013 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312513324229/d580970dex991",
+   "supports": "Q2 2013 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW48": {
+   "published": "2013-09-30",
+   "filed": "2013-09-30 10:23 ET (during the session)",
+   "accession": "0001193125-13-383923",
+   "title": "Form 8-K of 2013-09-30 (Item 7.01, exhibit 99.1): slide 'Earnings Per Share Reconciliation & Guidance'",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312513383923/d604385dex991",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
+  },
+  "AW49": {
+   "published": "2013-11-07",
+   "filed": "2013-11-06 16:26 ET (after the close)",
+   "accession": "0001193125-13-430157",
+   "title": "American Water third quarter 2013 results (8-K, Item 2.02, exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312513430157/d624230dex991",
+   "supports": "Q3 2013 operating revenues, operation and maintenance, the impairment charge, operating income, interest, income before income taxes, EPS and shares (Consolidated Statements of Operations, the year-ago quarter as reported), the EPS guide, the dividend"
+  },
+  "AW50": {
+   "published": "2013-12-17",
+   "filed": "2013-12-17 09:11 ET (before the open)",
+   "accession": "0001193125-13-475415",
+   "title": "American Water announces 2014 earnings guidance (8-K of 2013-12-17, Items 2.02 and 7.01, exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1410636/000119312513475415/d645010dex991",
+   "supports": "the EPS guide (a numeric range, a point or words; no revenue or margin guide in numbers)"
   }
  },
  "listings": [
@@ -450,6 +698,556 @@
    "carried": {
     "2003": "AW1"
    }
+  },
+  {
+   "published": "2010-03-01",
+   "source": "AW21",
+   "kind": "10-K",
+   "fy_label": "FY09",
+   "periods": {
+    "2005": {
+     "revenue_m": 2136.746,
+     "om_m": null,
+     "impairment_m": 385.434,
+     "operating_income_m": 111.575,
+     "interest_m": null,
+     "pretax_m": null,
+     "tax_m": null,
+     "income_cont_m": -275.13,
+     "eps_gaap": -1.72,
+     "diluted_shares_m": 160.0,
+     "one_off_test": {
+      "impairment_m": 385.43,
+      "pretax_m": null,
+      "pretax_without_m": null,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     },
+     "shares_from": "AW14"
+    },
+    "2006": {
+     "revenue_m": 2093.067,
+     "om_m": null,
+     "impairment_m": 221.685,
+     "operating_income_m": 252.513,
+     "interest_m": null,
+     "pretax_m": null,
+     "tax_m": null,
+     "income_cont_m": -155.85,
+     "eps_gaap": -0.97,
+     "diluted_shares_m": 160.0,
+     "one_off_test": {
+      "impairment_m": 221.69,
+      "pretax_m": null,
+      "pretax_without_m": null,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     },
+     "shares_from": "AW14"
+    },
+    "2007": {
+     "revenue_m": 2214.215,
+     "om_m": 1246.479,
+     "impairment_m": 509.345,
+     "operating_income_m": 15.129,
+     "interest_m": 283.165,
+     "pretax_m": -255.519,
+     "tax_m": 86.756,
+     "income_cont_m": -342.275,
+     "eps_gaap": -2.14,
+     "diluted_shares_m": 160.0,
+     "one_off_test": {
+      "impairment_m": 509.35,
+      "pretax_m": -255.52,
+      "pretax_without_m": 253.83,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     }
+    },
+    "2008": {
+     "revenue_m": 2336.928,
+     "om_m": 1303.798,
+     "impairment_m": 750.0,
+     "operating_income_m": -186.896,
+     "interest_m": 285.155,
+     "pretax_m": -450.594,
+     "tax_m": 111.827,
+     "income_cont_m": -562.421,
+     "eps_gaap": -3.52,
+     "diluted_shares_m": 159.967,
+     "one_off_test": {
+      "impairment_m": 750.0,
+      "pretax_m": -450.59,
+      "pretax_without_m": 299.41,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     }
+    },
+    "2009": {
+     "revenue_m": 2440.703,
+     "om_m": 1324.355,
+     "impairment_m": 450.0,
+     "operating_income_m": 173.609,
+     "interest_m": 296.545,
+     "pretax_m": -111.665,
+     "tax_m": 121.418,
+     "income_cont_m": -233.083,
+     "eps_gaap": -1.39,
+     "diluted_shares_m": 168.164,
+     "one_off_test": {
+      "impairment_m": 450.0,
+      "pretax_m": -111.67,
+      "pretax_without_m": 338.33,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     }
+    }
+   },
+   "eps_basis": "diluted EPS from continuing operations (income (loss) from continuing operations per diluted common share), at the company's figure excluding the goodwill impairment charge where a filing prints it per share (the ACN rule: FY2007 $0.99 and FY2008 $1.10 from the Q4 2008 release, FY2009 $1.25 from the Q4 2009 release, in every vintage that holds the year), GAAP otherwise",
+   "groups": [
+    [
+     "Regulated Businesses",
+     2.21,
+     6.0
+    ],
+    [
+     "Non-Regulated Businesses",
+     0.26,
+     -5.3
+    ]
+   ],
+   "groups_basis": "FY2009 operating revenues by segment (AW21; before inter-segment eliminations)",
+   "revenue_note": "operating revenues (AW21, Item 6)",
+   "shares_note": "diluted weighted average common shares (AW21's statements of operations for 2007-2009; earlier years carried from the latest earlier vintage that prints them)",
+   "durability_quotes": [
+    "Our Regulated Businesses are heavily dependent upon operating revenue generated from rates we charge to our customers for the volume of water they use.",
+    "Summer weather that is cooler and wetter than average generally serves to suppress customer water demand and can have a downward effect on water operating revenue and operating income.",
+    "Our Regulated Businesses that provide these services are generally subject to economic regulation by state PUCs in the states in which they operate."
+   ],
+   "no_cyclical": "the 10-K does not use the word 'cyclical' (asserted)",
+   "absent_words": [
+    "offshore",
+    "outsourcing",
+    "cloud"
+   ]
+  },
+  {
+   "published": "2011-02-28",
+   "source": "AW27",
+   "kind": "10-K",
+   "fy_label": "FY10",
+   "periods": {
+    "2006": {
+     "revenue_m": 2093.067,
+     "om_m": null,
+     "impairment_m": 221.685,
+     "operating_income_m": 252.513,
+     "interest_m": null,
+     "pretax_m": null,
+     "tax_m": null,
+     "income_cont_m": -155.85,
+     "eps_gaap": -0.97,
+     "diluted_shares_m": 160.0,
+     "one_off_test": {
+      "impairment_m": 221.69,
+      "pretax_m": null,
+      "pretax_without_m": null,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     },
+     "shares_from": "AW14"
+    },
+    "2007": {
+     "revenue_m": 2214.215,
+     "om_m": null,
+     "impairment_m": 509.345,
+     "operating_income_m": 15.129,
+     "interest_m": null,
+     "pretax_m": null,
+     "tax_m": null,
+     "income_cont_m": -342.275,
+     "eps_gaap": -2.14,
+     "diluted_shares_m": 160.0,
+     "one_off_test": {
+      "impairment_m": 509.35,
+      "pretax_m": null,
+      "pretax_without_m": null,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     },
+     "shares_from": "AW21"
+    },
+    "2008": {
+     "revenue_m": 2336.928,
+     "om_m": 1262.283,
+     "impairment_m": 750.0,
+     "operating_income_m": -186.896,
+     "interest_m": 285.155,
+     "pretax_m": -450.594,
+     "tax_m": 111.827,
+     "income_cont_m": -562.421,
+     "eps_gaap": -3.52,
+     "diluted_shares_m": 159.967,
+     "one_off_test": {
+      "impairment_m": 750.0,
+      "pretax_m": -450.59,
+      "pretax_without_m": 299.41,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     }
+    },
+    "2009": {
+     "revenue_m": 2440.703,
+     "om_m": 1283.417,
+     "impairment_m": 450.0,
+     "operating_income_m": 173.609,
+     "interest_m": 296.545,
+     "pretax_m": -111.665,
+     "tax_m": 121.418,
+     "income_cont_m": -233.083,
+     "eps_gaap": -1.39,
+     "diluted_shares_m": 168.164,
+     "one_off_test": {
+      "impairment_m": 450.0,
+      "pretax_m": -111.67,
+      "pretax_without_m": 338.33,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     }
+    },
+    "2010": {
+     "revenue_m": 2710.677,
+     "om_m": 1389.212,
+     "impairment_m": 0.0,
+     "operating_income_m": 748.091,
+     "interest_m": 315.043,
+     "pretax_m": 449.436,
+     "tax_m": 181.609,
+     "income_cont_m": 267.827,
+     "eps_gaap": 1.53,
+     "diluted_shares_m": 175.124,
+     "one_off_test": {
+      "impairment_m": 0.0,
+      "pretax_m": 449.44,
+      "pretax_without_m": 449.44,
+      "loss": false,
+      "distorted": false,
+      "kept": true
+     }
+    }
+   },
+   "eps_basis": "diluted EPS from continuing operations (income (loss) from continuing operations per diluted common share), at the company's figure excluding the goodwill impairment charge where a filing prints it per share (the ACN rule: FY2007 $0.99 and FY2008 $1.10 from the Q4 2008 release, FY2009 $1.25 from the Q4 2009 release, in every vintage that holds the year), GAAP otherwise",
+   "groups": [
+    [
+     "Regulated Businesses",
+     2.42,
+     9.8
+    ],
+    [
+     "Market-Based Operations",
+     0.31,
+     21.0
+    ]
+   ],
+   "groups_basis": "FY2010 operating revenues by segment (AW27; before inter-segment eliminations)",
+   "revenue_note": "operating revenues (AW27, Item 6)",
+   "shares_note": "diluted weighted average common shares (AW27's statements of operations for 2008-2010; earlier years carried from the latest earlier vintage that prints them)",
+   "durability_quotes": [
+    "Our Regulated Businesses are heavily dependent upon operating revenues generated from rates we charge to our customers for the volume of water they use.",
+    "Summer weather that is cooler and wetter than average generally serves to suppress customer water demand and can have a downward effect on water operating revenue and operating income.",
+    "Our subsidiaries that provide these services are generally subject to economic regulation by certain state commissions or other entities engaged in economic regulation, hereafter referred to as “PUCs” in the states in which they operate."
+   ],
+   "no_cyclical": "the 10-K does not use the word 'cyclical' (asserted)",
+   "absent_words": [
+    "offshore",
+    "outsourcing",
+    "cloud"
+   ]
+  },
+  {
+   "published": "2012-02-28",
+   "source": "AW37",
+   "kind": "10-K",
+   "fy_label": "FY11",
+   "periods": {
+    "2007": {
+     "revenue_m": 2067.124,
+     "om_m": null,
+     "impairment_m": 484.387,
+     "operating_income_m": 32.138,
+     "interest_m": null,
+     "pretax_m": null,
+     "tax_m": null,
+     "income_cont_m": -322.654,
+     "eps_gaap": -2.02,
+     "diluted_shares_m": 160.0,
+     "one_off_test": {
+      "impairment_m": 484.39,
+      "pretax_m": null,
+      "pretax_without_m": null,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     },
+     "shares_from": "AW21"
+    },
+    "2008": {
+     "revenue_m": 2193.157,
+     "om_m": null,
+     "impairment_m": 712.727,
+     "operating_income_m": -155.221,
+     "interest_m": null,
+     "pretax_m": null,
+     "tax_m": null,
+     "income_cont_m": -529.291,
+     "eps_gaap": -3.31,
+     "diluted_shares_m": 159.967,
+     "one_off_test": {
+      "impairment_m": 712.73,
+      "pretax_m": null,
+      "pretax_without_m": null,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     },
+     "shares_from": "AW27"
+    },
+    "2009": {
+     "revenue_m": 2290.446,
+     "om_m": 1182.376,
+     "impairment_m": 428.036,
+     "operating_income_m": 183.835,
+     "interest_m": 296.623,
+     "pretax_m": -106.206,
+     "tax_m": 113.792,
+     "income_cont_m": -219.998,
+     "eps_gaap": -1.31,
+     "diluted_shares_m": 168.164,
+     "one_off_test": {
+      "impairment_m": 428.04,
+      "pretax_m": -106.21,
+      "pretax_without_m": 321.83,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     }
+    },
+    "2010": {
+     "revenue_m": 2555.035,
+     "om_m": 1290.941,
+     "impairment_m": 0.0,
+     "operating_income_m": 728.122,
+     "interest_m": 313.765,
+     "pretax_m": 429.424,
+     "tax_m": 174.352,
+     "income_cont_m": 255.072,
+     "eps_gaap": 1.46,
+     "diluted_shares_m": 175.124,
+     "one_off_test": {
+      "impairment_m": 0.0,
+      "pretax_m": 429.42,
+      "pretax_without_m": 429.42,
+      "loss": false,
+      "distorted": false,
+      "kept": true
+     }
+    },
+    "2011": {
+     "revenue_m": 2666.236,
+     "om_m": 1301.794,
+     "impairment_m": 0.0,
+     "operating_income_m": 803.136,
+     "interest_m": 312.415,
+     "pretax_m": 503.68,
+     "tax_m": 198.751,
+     "income_cont_m": 304.929,
+     "eps_gaap": 1.73,
+     "diluted_shares_m": 176.531,
+     "one_off_test": {
+      "impairment_m": 0.0,
+      "pretax_m": 503.68,
+      "pretax_without_m": 503.68,
+      "loss": false,
+      "distorted": false,
+      "kept": true
+     }
+    }
+   },
+   "eps_basis": "diluted EPS from continuing operations (income (loss) from continuing operations per diluted common share), at the company's figure excluding the goodwill impairment charge where a filing prints it per share (the ACN rule: FY2007 $0.99 and FY2008 $1.10 from the Q4 2008 release, FY2009 $1.25 from the Q4 2009 release, in every vintage that holds the year), GAAP otherwise From the FY2011 10-K the years are restated to continuing operations without the businesses sold or held for sale (Arizona, New Mexico, Texas, Ohio, Applied Water Management), as published; the company's 2007-2009 figures stay as first printed, on the earlier basis (a seam: no filing prints them per share on the new one)",
+   "groups": [
+    [
+     "Regulated Businesses",
+     2.37,
+     3.6
+    ],
+    [
+     "Market-Based Operations",
+     0.33,
+     11.2
+    ]
+   ],
+   "groups_basis": "FY2011 operating revenues by segment (AW37; before inter-segment eliminations)",
+   "revenue_note": "operating revenues (AW37, Item 6, continuing operations)",
+   "shares_note": "diluted weighted average common shares (AW37's statements of operations for 2009-2011; earlier years carried from the latest earlier vintage that prints them)",
+   "durability_quotes": [
+    "Our Regulated Businesses are heavily dependent upon operating revenues generated from rates we charge to our customers for the volume of water they use.",
+    "Summer weather that is cooler and wetter than average generally serves to suppress customer water demand and can reduce water operating revenue and operating income.",
+    "Our Regulated Businesses are generally subject to extensive economic regulation by their respective PUCs."
+   ],
+   "no_cyclical": "the 10-K does not use the word 'cyclical' (asserted)",
+   "absent_words": [
+    "offshore",
+    "outsourcing",
+    "cloud"
+   ],
+   "discontinued_quote": "Therefore, the financial results of these entities have been presented as discontinued operations for all periods, unless otherwise noted."
+  },
+  {
+   "published": "2013-03-01",
+   "source": "AW45",
+   "kind": "10-K",
+   "fy_label": "FY12",
+   "periods": {
+    "2008": {
+     "revenue_m": 2193.157,
+     "om_m": null,
+     "impairment_m": 712.727,
+     "operating_income_m": -155.221,
+     "interest_m": null,
+     "pretax_m": null,
+     "tax_m": null,
+     "income_cont_m": -529.291,
+     "eps_gaap": -3.31,
+     "diluted_shares_m": 159.967,
+     "one_off_test": {
+      "impairment_m": 712.73,
+      "pretax_m": null,
+      "pretax_without_m": null,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     },
+     "shares_from": "AW27"
+    },
+    "2009": {
+     "revenue_m": 2290.446,
+     "om_m": null,
+     "impairment_m": 428.036,
+     "operating_income_m": 183.835,
+     "interest_m": null,
+     "pretax_m": null,
+     "tax_m": null,
+     "income_cont_m": -219.998,
+     "eps_gaap": -1.31,
+     "diluted_shares_m": 168.164,
+     "one_off_test": {
+      "impairment_m": 428.04,
+      "pretax_m": null,
+      "pretax_without_m": null,
+      "loss": true,
+      "distorted": false,
+      "kept": false
+     },
+     "shares_from": "AW37"
+    },
+    "2010": {
+     "revenue_m": 2555.035,
+     "om_m": 1290.941,
+     "impairment_m": 0.0,
+     "operating_income_m": 728.122,
+     "interest_m": 313.765,
+     "pretax_m": 429.424,
+     "tax_m": 174.352,
+     "income_cont_m": 255.072,
+     "eps_gaap": 1.46,
+     "diluted_shares_m": 175.124,
+     "one_off_test": {
+      "impairment_m": 0.0,
+      "pretax_m": 429.42,
+      "pretax_without_m": 429.42,
+      "loss": false,
+      "distorted": false,
+      "kept": true
+     }
+    },
+    "2011": {
+     "revenue_m": 2666.236,
+     "om_m": 1301.794,
+     "impairment_m": 0.0,
+     "operating_income_m": 803.136,
+     "interest_m": 312.415,
+     "pretax_m": 503.68,
+     "tax_m": 198.751,
+     "income_cont_m": 304.929,
+     "eps_gaap": 1.73,
+     "diluted_shares_m": 176.531,
+     "one_off_test": {
+      "impairment_m": 0.0,
+      "pretax_m": 503.68,
+      "pretax_without_m": 503.68,
+      "loss": false,
+      "distorted": false,
+      "kept": true
+     }
+    },
+    "2012": {
+     "revenue_m": 2876.889,
+     "om_m": 1350.04,
+     "impairment_m": 0.0,
+     "operating_income_m": 924.973,
+     "interest_m": 310.794,
+     "pretax_m": 631.258,
+     "tax_m": 257.008,
+     "income_cont_m": 374.25,
+     "eps_gaap": 2.11,
+     "diluted_shares_m": 177.671,
+     "one_off_test": {
+      "impairment_m": 0.0,
+      "pretax_m": 631.26,
+      "pretax_without_m": 631.26,
+      "loss": false,
+      "distorted": false,
+      "kept": true
+     }
+    }
+   },
+   "eps_basis": "diluted EPS from continuing operations (income (loss) from continuing operations per diluted common share), at the company's figure excluding the goodwill impairment charge where a filing prints it per share (the ACN rule: FY2007 $0.99 and FY2008 $1.10 from the Q4 2008 release, FY2009 $1.25 from the Q4 2009 release, in every vintage that holds the year), GAAP otherwise From the FY2011 10-K the years are restated to continuing operations without the businesses sold or held for sale (Arizona, New Mexico, Texas, Ohio, Applied Water Management), as published; the company's 2007-2009 figures stay as first printed, on the earlier basis (a seam: no filing prints them per share on the new one)",
+   "groups": [
+    [
+     "Regulated Businesses",
+     2.56,
+     8.3
+    ],
+    [
+     "Market-Based Operations",
+     0.33,
+     0.8
+    ]
+   ],
+   "groups_basis": "FY2012 operating revenues by segment (AW45; before inter-segment eliminations)",
+   "revenue_note": "operating revenues (AW45, Item 6, continuing operations)",
+   "shares_note": "diluted weighted average common shares (AW45's statements of operations for 2010-2012; earlier years carried from the latest earlier vintage that prints them)",
+   "durability_quotes": [
+    "In addition, billings permitted by state PUCs typically are, to a considerable extent, based on the volume of water usage in addition to a minimum base rate.",
+    "Summer weather that is cooler and wetter than average generally serves to suppress customer water demand and can reduce water operating revenue and operating income.",
+    "Our subsidiaries that provide these services are generally subject to economic regulation by certain state commissions or other entities engaged in economic regulation, hereafter referred to as “PUCs,” in the states in which they operate."
+   ],
+   "no_cyclical": "the 10-K does not use the word 'cyclical' (asserted)",
+   "absent_words": [
+    "offshore",
+    "outsourcing",
+    "cloud"
+   ],
+   "discontinued_quote": "Therefore, the financial results of all of these entities have been presented as discontinued operations for all periods, unless"
   }
  ],
  "company_eps": [
@@ -468,6 +1266,14 @@
    "published": "2009-02-26",
    "source": "AW13",
    "quote": "Net income growth of 11 percent year-over-year to $176.1 million or $1.10 per diluted share for 2008, excluding goodwill impairment charge (a non-GAAP financial measure)"
+  },
+  {
+   "fy": 2009,
+   "eps": 1.25,
+   "eps_gaap": -1.39,
+   "published": "2010-03-01",
+   "source": "AW20",
+   "quote": "Net Income totaled $209.9 million, or $1.25 per share for 2009, excluding goodwill impairment charge (a non-GAAP financial measure)"
   }
  ],
  "prints": [
@@ -766,9 +1572,1053 @@
    "pretax_margin_x_bp": -82.2,
    "eps_basis": "the company's diluted EPS excluding the impairment charge (its reconciliation)",
    "next_print": "the Q4 2009 release"
+  },
+  {
+   "quarter": "Q4 2009",
+   "fy": 2009,
+   "q": 4,
+   "published": "2010-03-01",
+   "source": "AW20",
+   "release": "2010-03-01",
+   "release_time": "2010-03-01 07:01 ET (before the open)",
+   "raw": {
+    "rev_m": 597.837,
+    "rev_prior_m": 568.551,
+    "om_m": 338.494,
+    "om_prior_m": 319.735,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 137.381,
+    "oi_prior_m": 129.05,
+    "int_m": 76.754,
+    "int_prior_m": 72.437,
+    "pti_m": 62.916,
+    "pti_prior_m": 64.622,
+    "eps_q": 0.21,
+    "eps_q_prior": 0.23,
+    "eps_x": 0.21,
+    "eps_x_prior": 0.23,
+    "dil_sh_m": 174.778,
+    "cash_m": 22.256
+   },
+   "sales_b": 0.5978,
+   "sales_pct": 5.2,
+   "om_gap_pp": 0.7,
+   "int_gap_pp": 0.8,
+   "op_margin_x": 22.98,
+   "op_margin_x_bp": 28.2,
+   "pretax_margin_x": 10.52,
+   "pretax_margin_x_bp": -84.2,
+   "eps_basis": "the company's diluted EPS excluding the impairment charge (its reconciliation)",
+   "next_print": "the Q1 2010 release",
+   "fy_actual": {
+    "fy": 2009,
+    "eps_gaap": -1.39,
+    "eps_company": 1.25,
+    "revenue_m": 2440.703,
+    "revenue_usd_b": 2.441,
+    "pretax_m": -111.665,
+    "impairment_m": 450.0,
+    "pretax_x_m": 338.335,
+    "tax_x_m": 128.394,
+    "net_income_x_m": 209.941,
+    "diluted_shares_m": 168.164,
+    "pretax_margin_x": 13.86,
+    "company_basis": "Diluted earnings per common share excluding impairment charge (a non-GAAP financial measure)",
+    "headline": "Net Income totaled $209.9 million, or $1.25 per share for 2009, excluding goodwill impairment charge (a non-GAAP financial measure)",
+    "gaap_line": "Net loss totaled $233.1 million or $1.39 per diluted share for 2009, including goodwill impairment charge",
+    "restates": {
+     "fy": 2008,
+     "eps_company": 1.1,
+     "eps_gaap": -3.52,
+     "quote": "Excluding goodwill impairment charges, net income for 2009 was $209.9 million, or $1.25 per basic and diluted common share, compared with $176.1 million, or $"
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2010",
+   "fy": 2010,
+   "q": 1,
+   "published": "2010-05-05",
+   "source": "AW22",
+   "release": "2010-05-05",
+   "release_time": "2010-05-04 16:21 ET (after the close)",
+   "raw": {
+    "rev_m": 588.053,
+    "rev_prior_m": 550.17,
+    "om_m": 330.423,
+    "om_prior_m": 314.402,
+    "imp_m": 0.0,
+    "imp_prior_m": 450.0,
+    "oi_m": 126.065,
+    "oi_prior_m": -335.37,
+    "int_m": 78.715,
+    "int_prior_m": 71.979,
+    "pti_m": 50.285,
+    "pti_prior_m": -402.508,
+    "eps_q": 0.18,
+    "eps_q_prior": -2.58,
+    "eps_x": 0.18,
+    "eps_x_prior": 0.19,
+    "dil_sh_m": 174.797,
+    "cash_m": 12.633
+   },
+   "sales_b": 0.5881,
+   "sales_pct": 6.9,
+   "om_gap_pp": -1.8,
+   "int_gap_pp": 2.5,
+   "op_margin_x": 21.44,
+   "op_margin_x_bp": 60.2,
+   "pretax_margin_x": 8.55,
+   "pretax_margin_x_bp": -8.1,
+   "eps_basis": "the company's diluted EPS excluding the impairment charge (its reconciliation)",
+   "next_print": "the Q2 2010 release"
+  },
+  {
+   "quarter": "Q2 2010",
+   "fy": 2010,
+   "q": 2,
+   "published": "2010-08-05",
+   "source": "AW23",
+   "release": "2010-08-05",
+   "release_time": "2010-08-04 16:23 ET (after the close)",
+   "raw": {
+    "rev_m": 671.223,
+    "rev_prior_m": 612.74,
+    "om_m": 344.863,
+    "om_prior_m": 330.597,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 195.983,
+    "oi_prior_m": 157.192,
+    "int_m": 78.734,
+    "int_prior_m": 73.688,
+    "pti_m": 121.572,
+    "pti_prior_m": 86.126,
+    "eps_q": 0.42,
+    "eps_q_prior": 0.32,
+    "eps_x": 0.42,
+    "eps_x_prior": 0.32,
+    "dil_sh_m": 174.85,
+    "cash_m": 20.61
+   },
+   "sales_b": 0.6712,
+   "sales_pct": 9.5,
+   "om_gap_pp": -5.2,
+   "int_gap_pp": -2.7,
+   "op_margin_x": 29.2,
+   "op_margin_x_bp": 354.4,
+   "pretax_margin_x": 18.11,
+   "pretax_margin_x_bp": 405.6,
+   "eps_basis": "the company's diluted EPS excluding the impairment charge (its reconciliation)",
+   "next_print": "the Q3 2010 release"
+  },
+  {
+   "quarter": "Q3 2010",
+   "fy": 2010,
+   "q": 3,
+   "published": "2010-11-04",
+   "source": "AW24",
+   "release": "2010-11-04",
+   "release_time": "2010-11-03 16:24 ET (after the close)",
+   "raw": {
+    "rev_m": 786.946,
+    "rev_prior_m": 679.956,
+    "om_m": 378.034,
+    "om_prior_m": 340.862,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 273.955,
+    "oi_prior_m": 214.406,
+    "int_m": 74.858,
+    "int_prior_m": 74.124,
+    "pti_m": 202.723,
+    "pti_prior_m": 141.801,
+    "eps_q": 0.71,
+    "eps_q_prior": 0.52,
+    "eps_x": 0.71,
+    "eps_x_prior": 0.52,
+    "dil_sh_m": 175.062,
+    "cash_m": 23.501
+   },
+   "sales_b": 0.7869,
+   "sales_pct": 15.7,
+   "om_gap_pp": -4.8,
+   "int_gap_pp": -14.7,
+   "op_margin_x": 34.81,
+   "op_margin_x_bp": 328.0,
+   "pretax_margin_x": 25.76,
+   "pretax_margin_x_bp": 490.6,
+   "eps_basis": "the company's diluted EPS excluding the impairment charge (its reconciliation)",
+   "next_print": "the Q4 2010 release"
+  },
+  {
+   "quarter": "Q4 2010",
+   "fy": 2010,
+   "q": 4,
+   "published": "2011-02-28",
+   "source": "AW26",
+   "release": "2011-02-28",
+   "release_time": "2011-02-25 16:40 ET (after the close)",
+   "raw": {
+    "rev_m": 664.455,
+    "rev_prior_m": 597.837,
+    "om_m": 368.117,
+    "om_prior_m": 327.973,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 152.088,
+    "oi_prior_m": 137.381,
+    "int_m": 82.736,
+    "int_prior_m": 76.754,
+    "pti_m": 74.856,
+    "pti_prior_m": 62.916,
+    "eps_q": 0.23,
+    "eps_q_prior": 0.21,
+    "eps_x": 0.23,
+    "eps_x_prior": 0.21,
+    "dil_sh_m": 175.57,
+    "cash_m": 13.112
+   },
+   "sales_b": 0.6645,
+   "sales_pct": 11.1,
+   "om_gap_pp": 1.1,
+   "int_gap_pp": -3.3,
+   "op_margin_x": 22.89,
+   "op_margin_x_bp": -9.1,
+   "pretax_margin_x": 11.27,
+   "pretax_margin_x_bp": 74.2,
+   "eps_basis": "the company's diluted EPS excluding the impairment charge (its reconciliation)",
+   "next_print": "the Q1 2011 release",
+   "fy_actual": {
+    "fy": 2010,
+    "eps_gaap": 1.53,
+    "eps_company": 1.53,
+    "revenue_m": 2710.677,
+    "revenue_usd_b": 2.711,
+    "pretax_m": 449.436,
+    "impairment_m": 0.0,
+    "pretax_x_m": 449.436,
+    "tax_x_m": 181.609,
+    "net_income_x_m": 267.827,
+    "diluted_shares_m": 175.124,
+    "pretax_margin_x": 16.58,
+    "company_basis": "diluted EPS (GAAP; no impairment charge in the year)",
+    "headline": "For the year, the company reported net income of $267.8 million, or $1.53 per basic and diluted common share, compared with a loss of $233.1 million",
+    "gaap_line": "",
+    "restates": {
+     "fy": 2009,
+     "eps_company": 1.25,
+     "eps_gaap": -1.39,
+     "quote": ""
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2011",
+   "fy": 2011,
+   "q": 1,
+   "published": "2011-05-05",
+   "source": "AW29",
+   "release": "2011-05-05",
+   "release_time": "2011-05-04 16:54 ET (after the close)",
+   "raw": {
+    "rev_m": 610.936,
+    "rev_prior_m": 566.762,
+    "om_m": 320.571,
+    "om_prior_m": 305.642,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 144.873,
+    "oi_prior_m": 124.649,
+    "int_m": 76.482,
+    "int_prior_m": 78.696,
+    "pti_m": 70.113,
+    "pti_prior_m": 48.349,
+    "eps_q": 0.24,
+    "eps_q_prior": 0.17,
+    "eps_x": 0.24,
+    "eps_x_prior": 0.17,
+    "dil_sh_m": 176.048,
+    "cash_m": 13.528
+   },
+   "sales_b": 0.6109,
+   "sales_pct": 7.8,
+   "om_gap_pp": -2.9,
+   "int_gap_pp": -10.6,
+   "op_margin_x": 23.71,
+   "op_margin_x_bp": 172.0,
+   "pretax_margin_x": 11.48,
+   "pretax_margin_x_bp": 294.6,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q2 2011 release"
+  },
+  {
+   "quarter": "Q2 2011",
+   "fy": 2011,
+   "q": 2,
+   "published": "2011-08-04",
+   "source": "AW32",
+   "release": "2011-08-04",
+   "release_time": "2011-08-03 16:57 ET (after the close)",
+   "raw": {
+    "rev_m": 674.248,
+    "rev_prior_m": 634.91,
+    "om_m": 332.31,
+    "om_prior_m": 314.016,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 201.16,
+    "oi_prior_m": 188.284,
+    "int_m": 78.504,
+    "int_prior_m": 78.444,
+    "pti_m": 125.813,
+    "pti_prior_m": 114.591,
+    "eps_q": 0.42,
+    "eps_q_prior": 0.39,
+    "eps_x": 0.42,
+    "eps_x_prior": 0.39,
+    "dil_sh_m": 176.419,
+    "cash_m": 13.466
+   },
+   "sales_b": 0.6742,
+   "sales_pct": 6.2,
+   "om_gap_pp": -0.4,
+   "int_gap_pp": -6.1,
+   "op_margin_x": 29.83,
+   "op_margin_x_bp": 17.9,
+   "pretax_margin_x": 18.66,
+   "pretax_margin_x_bp": 61.1,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q3 2011 release"
+  },
+  {
+   "quarter": "Q3 2011",
+   "fy": 2011,
+   "q": 3,
+   "published": "2011-11-03",
+   "source": "AW34",
+   "release": "2011-11-03",
+   "release_time": "2011-11-02 16:31 ET (after the close)",
+   "raw": {
+    "rev_m": 766.45,
+    "rev_prior_m": 748.953,
+    "om_m": 345.757,
+    "om_prior_m": 346.18,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 281.317,
+    "oi_prior_m": 266.528,
+    "int_m": 78.602,
+    "int_prior_m": 74.568,
+    "pti_m": 206.759,
+    "pti_prior_m": 195.119,
+    "eps_q": 0.73,
+    "eps_q_prior": 0.68,
+    "eps_x": 0.73,
+    "eps_x_prior": 0.68,
+    "dil_sh_m": 176.593,
+    "cash_m": 15.621
+   },
+   "sales_b": 0.7664,
+   "sales_pct": 2.3,
+   "om_gap_pp": -2.5,
+   "int_gap_pp": 3.1,
+   "op_margin_x": 36.7,
+   "op_margin_x_bp": 111.7,
+   "pretax_margin_x": 26.98,
+   "pretax_margin_x_bp": 92.4,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q4 2011 release"
+  },
+  {
+   "quarter": "Q4 2011",
+   "fy": 2011,
+   "q": 4,
+   "published": "2012-02-27",
+   "source": "AW36",
+   "release": "2012-02-27",
+   "release_time": "2012-02-27 06:22 ET (before the open)",
+   "raw": {
+    "rev_m": 639.779,
+    "rev_prior_m": 625.773,
+    "om_m": 323.476,
+    "om_prior_m": 342.197,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 177.083,
+    "oi_prior_m": 149.444,
+    "int_m": 79.193,
+    "int_prior_m": 82.309,
+    "pti_m": 102.062,
+    "pti_prior_m": 71.957,
+    "eps_q": 0.34,
+    "eps_q_prior": 0.22,
+    "eps_x": 0.34,
+    "eps_x_prior": 0.22,
+    "dil_sh_m": 176.838,
+    "cash_m": 14.207
+   },
+   "sales_b": 0.6398,
+   "sales_pct": 2.2,
+   "om_gap_pp": -7.7,
+   "int_gap_pp": -6.0,
+   "op_margin_x": 27.68,
+   "op_margin_x_bp": 379.7,
+   "pretax_margin_x": 15.95,
+   "pretax_margin_x_bp": 445.4,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q1 2012 release",
+   "fy_actual": {
+    "fy": 2011,
+    "eps_gaap": 1.73,
+    "eps_company": 1.73,
+    "revenue_m": 2666.236,
+    "revenue_usd_b": 2.666,
+    "pretax_m": 503.68,
+    "impairment_m": 0.0,
+    "pretax_x_m": 503.68,
+    "tax_x_m": 198.751,
+    "net_income_x_m": 304.929,
+    "diluted_shares_m": 176.531,
+    "pretax_margin_x": 18.89,
+    "company_basis": "diluted EPS from continuing operations (GAAP; no impairment charge in the year)",
+    "headline": "Net income totaled $309.6 million or $1.75 diluted earnings per share",
+    "gaap_line": "Adjusted net income totaled $319.6 million or $1.81 diluted earnings per share for 2011 (non-GAAP financial measures)",
+    "restates": {
+     "fy": 2010,
+     "eps_company": 1.46,
+     "eps_gaap": 1.46,
+     "quote": ""
+    },
+    "adjusted_unused": "the release's adjusted $1.81 is net income per share (continuing and discontinued operations) without the cessation of depreciation and the write-down of goodwill of the businesses held for sale; the history's measure is diluted EPS from continuing operations, which neither touches, so GAAP $1.73 stands"
+   }
+  },
+  {
+   "quarter": "Q1 2012",
+   "fy": 2012,
+   "q": 1,
+   "published": "2012-05-03",
+   "source": "AW38",
+   "release": "2012-05-03",
+   "release_time": "2012-05-02 16:55 ET (after the close)",
+   "raw": {
+    "rev_m": 618.554,
+    "rev_prior_m": 596.715,
+    "om_m": 310.004,
+    "om_prior_m": 310.821,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 159.738,
+    "oi_prior_m": 143.25,
+    "int_m": 79.654,
+    "int_prior_m": 76.191,
+    "pti_m": 84.645,
+    "pti_prior_m": 68.644,
+    "eps_q": 0.28,
+    "eps_q_prior": 0.23,
+    "eps_x": 0.28,
+    "eps_x_prior": 0.23,
+    "dil_sh_m": 177.028,
+    "cash_m": 9.502
+   },
+   "sales_b": 0.6186,
+   "sales_pct": 3.7,
+   "om_gap_pp": -3.9,
+   "int_gap_pp": 0.9,
+   "op_margin_x": 25.82,
+   "op_margin_x_bp": 181.8,
+   "pretax_margin_x": 13.68,
+   "pretax_margin_x_bp": 218.1,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q2 2012 release"
+  },
+  {
+   "quarter": "Q2 2012",
+   "fy": 2012,
+   "q": 2,
+   "published": "2012-08-03",
+   "source": "AW40",
+   "release": "2012-08-03",
+   "release_time": "2012-08-02 16:21 ET (after the close)",
+   "raw": {
+    "rev_m": 745.607,
+    "rev_prior_m": 668.873,
+    "om_m": 327.577,
+    "om_prior_m": 327.157,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 270.632,
+    "oi_prior_m": 201.395,
+    "int_m": 79.73,
+    "int_prior_m": 78.469,
+    "pti_m": 197.265,
+    "pti_prior_m": 126.084,
+    "eps_q": 0.66,
+    "eps_q_prior": 0.42,
+    "eps_x": 0.66,
+    "eps_x_prior": 0.42,
+    "dil_sh_m": 177.491,
+    "cash_m": 12.919
+   },
+   "sales_b": 0.7456,
+   "sales_pct": 11.5,
+   "om_gap_pp": -11.3,
+   "int_gap_pp": -9.9,
+   "op_margin_x": 36.3,
+   "op_margin_x_bp": 618.7,
+   "pretax_margin_x": 26.46,
+   "pretax_margin_x_bp": 760.7,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q3 2012 release"
+  },
+  {
+   "quarter": "Q3 2012",
+   "fy": 2012,
+   "q": 3,
+   "published": "2012-11-08",
+   "source": "AW42",
+   "release": "2012-11-08",
+   "release_time": "2012-11-07 16:31 ET (after the close)",
+   "raw": {
+    "rev_m": 831.815,
+    "rev_prior_m": 760.869,
+    "om_m": 355.126,
+    "om_prior_m": 340.339,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 327.64,
+    "oi_prior_m": 281.409,
+    "int_m": 76.616,
+    "int_prior_m": 78.562,
+    "pti_m": 255.024,
+    "pti_prior_m": 206.89,
+    "eps_q": 0.87,
+    "eps_q_prior": 0.73,
+    "eps_x": 0.87,
+    "eps_x_prior": 0.73,
+    "dil_sh_m": 177.841,
+    "cash_m": 18.531
+   },
+   "sales_b": 0.8318,
+   "sales_pct": 9.3,
+   "om_gap_pp": -5.0,
+   "int_gap_pp": -11.8,
+   "op_margin_x": 39.39,
+   "op_margin_x_bp": 240.3,
+   "pretax_margin_x": 30.66,
+   "pretax_margin_x_bp": 346.7,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q4 2012 release"
+  },
+  {
+   "quarter": "Q4 2012",
+   "fy": 2012,
+   "q": 4,
+   "published": "2013-02-27",
+   "source": "AW44",
+   "release": "2013-02-27",
+   "release_time": "2013-02-26 16:21 ET (after the close)",
+   "raw": {
+    "rev_m": 680.913,
+    "rev_prior_m": 639.779,
+    "om_m": 357.333,
+    "om_prior_m": 323.477,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 166.963,
+    "oi_prior_m": 177.082,
+    "int_m": 74.794,
+    "int_prior_m": 79.193,
+    "pti_m": 94.324,
+    "pti_prior_m": 102.062,
+    "eps_q": 0.3,
+    "eps_q_prior": 0.34,
+    "eps_x": 0.3,
+    "eps_x_prior": 0.34,
+    "dil_sh_m": 178.113,
+    "cash_m": 24.433
+   },
+   "sales_b": 0.6809,
+   "sales_pct": 6.4,
+   "om_gap_pp": 4.0,
+   "int_gap_pp": -12.0,
+   "op_margin_x": 24.52,
+   "op_margin_x_bp": -315.8,
+   "pretax_margin_x": 13.85,
+   "pretax_margin_x_bp": -210.0,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q1 2013 release",
+   "fy_actual": {
+    "fy": 2012,
+    "eps_gaap": 2.11,
+    "eps_company": 2.11,
+    "revenue_m": 2876.889,
+    "revenue_usd_b": 2.877,
+    "pretax_m": 631.258,
+    "impairment_m": 0.0,
+    "pretax_x_m": 631.258,
+    "tax_x_m": 257.008,
+    "net_income_x_m": 374.25,
+    "diluted_shares_m": 177.671,
+    "pretax_margin_x": 21.94,
+    "company_basis": "diluted EPS from continuing operations (GAAP; no impairment charge in the year)",
+    "headline": "For the year, the company reported net income from continuing operations of $374.3 million, or $2.11 per diluted common share, compared with $304.9 million, or $1.73 per diluted common share, in 2011.",
+    "gaap_line": "",
+    "restates": {
+     "fy": 2011,
+     "eps_company": 1.73,
+     "eps_gaap": 1.73,
+     "quote": ""
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2013",
+   "fy": 2013,
+   "q": 1,
+   "published": "2013-05-08",
+   "source": "AW46",
+   "release": "2013-05-08",
+   "release_time": "2013-05-07 16:26 ET (after the close)",
+   "raw": {
+    "rev_m": 636.137,
+    "rev_prior_m": 618.554,
+    "om_m": 312.203,
+    "om_prior_m": 310.004,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 164.233,
+    "oi_prior_m": 159.738,
+    "int_m": 78.114,
+    "int_prior_m": 79.654,
+    "pti_m": 88.811,
+    "pti_prior_m": 84.645,
+    "eps_q": 0.32,
+    "eps_q_prior": 0.28,
+    "eps_x": 0.32,
+    "eps_x_prior": 0.28,
+    "dil_sh_m": 178.465,
+    "cash_m": 21.181
+   },
+   "sales_b": 0.6361,
+   "sales_pct": 2.8,
+   "om_gap_pp": -2.1,
+   "int_gap_pp": -4.8,
+   "op_margin_x": 25.82,
+   "op_margin_x_bp": -0.7,
+   "pretax_margin_x": 13.96,
+   "pretax_margin_x_bp": 27.7,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q2 2013 release"
+  },
+  {
+   "quarter": "Q2 2013",
+   "fy": 2013,
+   "q": 2,
+   "published": "2013-08-08",
+   "source": "AW47",
+   "release": "2013-08-08",
+   "release_time": "2013-08-07 16:19 ET (after the close)",
+   "raw": {
+    "rev_m": 724.265,
+    "rev_prior_m": 745.607,
+    "om_m": 323.32,
+    "om_prior_m": 327.577,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 241.887,
+    "oi_prior_m": 270.632,
+    "int_m": 77.757,
+    "int_prior_m": 79.73,
+    "pti_m": 167.719,
+    "pti_prior_m": 197.265,
+    "eps_q": 0.57,
+    "eps_q_prior": 0.66,
+    "eps_x": 0.57,
+    "eps_x_prior": 0.66,
+    "dil_sh_m": 178.91,
+    "cash_m": 20.366
+   },
+   "sales_b": 0.7243,
+   "sales_pct": -2.9,
+   "om_gap_pp": 1.6,
+   "int_gap_pp": 0.4,
+   "op_margin_x": 33.4,
+   "op_margin_x_bp": -289.9,
+   "pretax_margin_x": 23.16,
+   "pretax_margin_x_bp": -330.0,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q3 2013 release"
+  },
+  {
+   "quarter": "Q3 2013",
+   "fy": 2013,
+   "q": 3,
+   "published": "2013-11-07",
+   "source": "AW49",
+   "release": "2013-11-07",
+   "release_time": "2013-11-06 16:26 ET (after the close)",
+   "raw": {
+    "rev_m": 829.196,
+    "rev_prior_m": 831.815,
+    "om_m": 343.61,
+    "om_prior_m": 355.126,
+    "imp_m": 0.0,
+    "imp_prior_m": 0.0,
+    "oi_m": 323.875,
+    "oi_prior_m": 327.64,
+    "int_m": 77.389,
+    "int_prior_m": 76.616,
+    "pti_m": 248.992,
+    "pti_prior_m": 255.024,
+    "eps_q": 0.84,
+    "eps_q_prior": 0.87,
+    "eps_x": 0.84,
+    "eps_x_prior": 0.87,
+    "dil_sh_m": 179.154,
+    "cash_m": 32.454
+   },
+   "sales_b": 0.8292,
+   "sales_pct": -0.3,
+   "om_gap_pp": -2.9,
+   "int_gap_pp": 1.3,
+   "op_margin_x": 39.06,
+   "op_margin_x_bp": -33.0,
+   "pretax_margin_x": 30.03,
+   "pretax_margin_x_bp": -63.1,
+   "eps_basis": "GAAP diluted EPS from continuing operations (the release's statement; both quarters restated to continuing operations)",
+   "next_print": "the Q4 2013 release"
   }
  ],
- "guides": [],
+ "guides": [
+  {
+   "published": "2010-03-01",
+   "source": "AW20",
+   "fy": 2010,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "2010 earnings are estimated to be in the range of $1.30 to $1.40 per share.",
+   "why": "the company's first earnings guidance ('In order to enhance transparency for its investors')",
+   "lo": 1.3,
+   "hi": 1.4
+  },
+  {
+   "published": "2010-05-05",
+   "source": "AW22",
+   "fy": 2010,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "The company now estimates that its 2010 earnings will be in the range of $1.33 to $1.40 per share.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 1.33,
+   "hi": 1.4
+  },
+  {
+   "published": "2010-08-05",
+   "source": "AW23",
+   "fy": 2010,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "The company now estimates that its 2010 earnings will be in the range of $1.42 to $1.52 per share.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 1.42,
+   "hi": 1.52
+  },
+  {
+   "published": "2010-11-04",
+   "source": "AW24",
+   "fy": 2010,
+   "kind": "eps_words",
+   "field": false,
+   "quote": "At this time there are no changes to the guidance, though the company anticipates being at the upper end of the guidance.",
+   "why": "words: the last numeric range stands"
+  },
+  {
+   "published": "2011-02-15",
+   "source": "AW25",
+   "fy": 2010,
+   "kind": "eps_point",
+   "field": true,
+   "quote": "For the year, the company anticipates net income to be $267.8 million, or $1.53 per basic and diluted common share,",
+   "why": "the preliminary figure for the year just ended, subject to the audit: a point guide (the UPS and WM rule; no print: the Q4 release is)",
+   "lo": 1.53,
+   "hi": 1.53
+  },
+  {
+   "published": "2011-02-15",
+   "source": "AW25",
+   "fy": 2011,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "2011 earnings are estimated to be in the range of $1.65 to $1.75 per share.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 1.65,
+   "hi": 1.75
+  },
+  {
+   "published": "2011-02-28",
+   "source": "AW26",
+   "fy": 2011,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "2011 earnings are estimated to be in the range of $1.65 to $1.75 per share.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 1.65,
+   "hi": 1.75
+  },
+  {
+   "published": "2011-03-10",
+   "source": "AW28",
+   "fy": 2011,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "The Company reaffirms its estimate that its 2011 earnings will be in the range of $1.65 to $1.75 per share.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 1.65,
+   "hi": 1.75
+  },
+  {
+   "published": "2011-05-05",
+   "source": "AW29",
+   "fy": 2011,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "2011 earnings are estimated to be in the range of $1.65 to $1.75 per share. The range does not recognize the impact on net income and earnings per share of the cessation of depreciation for discontinued operations, which is estimated to be around $0.08 for 2011.",
+   "why": "net income per share without the cessation of depreciation on the businesses held for sale (the company's measure), used as published: no filing guides EPS from continuing operations",
+   "lo": 1.65,
+   "hi": 1.75
+  },
+  {
+   "published": "2011-05-24",
+   "source": "AW30",
+   "fy": 2011,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "the Company is reaffirming previously announced guidance that its 2011 earnings per share are expected to be in the range of $1.65 to $1.75.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 1.65,
+   "hi": 1.75
+  },
+  {
+   "published": "2011-08-04",
+   "source": "AW32",
+   "fy": 2011,
+   "kind": "eps_words",
+   "field": false,
+   "quote": "American Water estimates its 2011 earnings per share, as adjusted, will be in the upper end of the guidance range of $1.65 to $1.75",
+   "why": "words: the last numeric range stands"
+  },
+  {
+   "published": "2011-09-20",
+   "source": "AW33",
+   "fy": 2011,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "we have adjusted the range of our 2011 earnings guidance to $1.75 to $1.82 per share.",
+   "why": "as adjusted: without the cessation of depreciation for discontinued operations, as before",
+   "lo": 1.75,
+   "hi": 1.82
+  },
+  {
+   "published": "2011-11-03",
+   "source": "AW34",
+   "fy": 2011,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "2011 earnings per share, as adjusted, are estimated to be in the range of $1.75 to $1.82 per share.",
+   "why": "as adjusted, as before",
+   "lo": 1.75,
+   "hi": 1.82
+  },
+  {
+   "published": "2012-01-18",
+   "source": "AW35",
+   "fy": 2011,
+   "kind": "eps_words",
+   "field": false,
+   "quote": "The company expects its 2011 adjusted earnings per share to be in the middle of the range of $1.75 to $1.82 (a non-GAAP financial measure), subject to the completion of the independent audit.",
+   "why": "words: the last numeric range stands"
+  },
+  {
+   "published": "2012-01-18",
+   "source": "AW35",
+   "fy": 2012,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "American Water estimates its 2012 ongoing earnings to be in the range of $1.90 to $2.00 per share.",
+   "why": "ongoing earnings: without discontinued operations (the release's slides: '2011 Range excludes the impact from discontinued operations'), read as continuing operations",
+   "lo": 1.9,
+   "hi": 2.0
+  },
+  {
+   "published": "2012-02-27",
+   "source": "AW36",
+   "fy": 2012,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "The company estimates its 2012 earnings from ongoing operations to be in the range of $1.90 to $2.00 per share.",
+   "why": "ongoing operations, as before",
+   "lo": 1.9,
+   "hi": 2.0
+  },
+  {
+   "published": "2012-05-03",
+   "source": "AW38",
+   "fy": 2012,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "2012 earnings from ongoing operations are estimated to be in the range of $1.90 to $2.00 per share.",
+   "why": "ongoing operations, as before",
+   "lo": 1.9,
+   "hi": 2.0
+  },
+  {
+   "published": "2012-05-31",
+   "source": "AW39",
+   "fy": 2012,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "to reaffirm previously disseminated guidance that 2012 earnings from ongoing operations are estimated to be in the range of $1.90 to $2.00 per share.",
+   "why": "ongoing operations, as before",
+   "lo": 1.9,
+   "hi": 2.0
+  },
+  {
+   "published": "2012-08-03",
+   "source": "AW40",
+   "fy": 2012,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "The company estimates its 2012 earnings will be in the range of $2.12 to $2.22 per share for continuing operations, assuming normal weather patterns for the balance of the year.",
+   "why": "continuing operations, the summer's weather in: 'The company has included in this range $0.13 to $0.16 per share driven by the increased pumpage experienced through the end of July.'",
+   "lo": 2.12,
+   "hi": 2.22
+  },
+  {
+   "published": "2012-09-05",
+   "source": "AW41",
+   "fy": 2012,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "to reaffirm previously disseminated guidance that 2012 earnings from continuing operations, assuming normal weather patterns for the balance of the year, are estimated to be in the range of $2.12 to $2.22 per share.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 2.12,
+   "hi": 2.22
+  },
+  {
+   "published": "2012-11-08",
+   "source": "AW42",
+   "fy": 2012,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "The company reaffirmed its 2012 earnings to be in the range of $2.12 to $2.22 per share for continuing operations, assuming normal weather patterns for the balance of the year.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 2.12,
+   "hi": 2.22
+  },
+  {
+   "published": "2013-01-25",
+   "source": "AW43",
+   "fy": 2012,
+   "kind": "eps_words",
+   "field": false,
+   "quote": "The company also announced that it expects 2012 earnings per share from continuing operations to be at the low-end of the previously announced range of $2.12 to $2.22, prior to taking into account its $7 million donation to the American Water Charitable Foundation.",
+   "why": "words: the last numeric range stands"
+  },
+  {
+   "published": "2013-01-25",
+   "source": "AW43",
+   "fy": 2013,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "American Water estimates its 2013 earnings to be in the range of $2.15 to $2.25 per share,",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 2.15,
+   "hi": 2.25
+  },
+  {
+   "published": "2013-02-27",
+   "source": "AW44",
+   "fy": 2013,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "2013 earnings are estimated to be in the range of $2.15 to $2.25 per share.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 2.15,
+   "hi": 2.25
+  },
+  {
+   "published": "2013-05-08",
+   "source": "AW46",
+   "fy": 2013,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "2013 earnings are estimated to be in the range of $2.15 to $2.25 per share.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 2.15,
+   "hi": 2.25
+  },
+  {
+   "published": "2013-08-08",
+   "source": "AW47",
+   "fy": 2013,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "2013 earnings are estimated to be in the range of $2.15 to $2.25 per share.",
+   "why": "a numeric range for the fiscal year (its midpoint, the CRM, LLY and HON rule)",
+   "lo": 2.15,
+   "hi": 2.25
+  },
+  {
+   "published": "2013-09-30",
+   "source": "AW48",
+   "fy": 2013,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "2013E (1) EPS from Continuing Operations $(1.31) $1.46 $1.76 $2.11 $2.15-$2.25",
+   "why": "the slide's 2013E with its footnote, '(1) Excludes premium paid over par and other charges related to the recently announced tender offer by American Water’s finance subsidiary, American Water Capital Corp., for up to $300 million of its 6.085% Senior Notes due 2017.': the range now excludes the tender offer charges (the 8-K of 2013-09-10)",
+   "lo": 2.15,
+   "hi": 2.25
+  },
+  {
+   "published": "2013-11-07",
+   "source": "AW49",
+   "fy": 2013,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "American Water estimates its 2013 adjusted earnings per share (EPS) will be in the range of $2.17 to $2.22, based on the company’s performance year-to-date.",
+   "why": "adjusted: without the approximate $0.14 one-time tender offer charge, the only range the release gives (the figure excluding an announced one-off, the ACN rule)",
+   "lo": 2.17,
+   "hi": 2.22
+  },
+  {
+   "published": "2013-12-17",
+   "source": "AW50",
+   "fy": 2013,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "Company reaffirms its 2013 adjusted earnings per share to be in the range of $2.17 to $2.22.",
+   "why": "adjusted, beside the exhibit 99.2's GAAP $2.03-$2.08 (the figure excluding the announced one-off where a filing gives both: the ACN, PG and AXP rule)",
+   "lo": 2.17,
+   "hi": 2.22,
+   "gaap_range": [
+    2.03,
+    2.08
+   ]
+  },
+  {
+   "published": "2013-12-17",
+   "source": "AW50",
+   "fy": 2014,
+   "kind": "eps_range",
+   "field": true,
+   "quote": "American Water estimates its 2014 ongoing earnings to be in the range of $2.35 to $2.45 per share.",
+   "why": "FY2014: the year after the current one (FY2013 stays current until its Q4 release adds it to the history): no field before then",
+   "lo": 2.35,
+   "hi": 2.45
+  }
+ ],
  "no_guide_note": "no release, 10-K, prospectus or 8-K of 2008-2009 guides revenue, EPS or a margin in numbers (the word 'guidance' absent from every release and 8-K, asserted)",
  "dividends": [
   {
@@ -782,6 +2632,30 @@
    "source": "AW16",
    "per_share_q": 0.21,
    "quote": "The Board of Directors increased American Water’s quarterly cash dividend payment by five percent from $0.20 to $0.21 per share on July 31, 2009."
+  },
+  {
+   "published": "2010-08-05",
+   "source": "AW23",
+   "per_share_q": 0.22,
+   "quote": "Post the second quarter’s end, American Water’s Board of Directors, in recognition of the Company’s financial performance, increased the dividend 5 percent and declared a quarterly cash dividend of $0.22 per common share on July 30, 2010"
+  },
+  {
+   "published": "2011-07-19",
+   "source": "AW31",
+   "per_share_q": 0.23,
+   "quote": "Dividend Growth – Board of Directors increased dividend 5% to $0.23 or $0.92 annualized"
+  },
+  {
+   "published": "2012-08-03",
+   "source": "AW40",
+   "per_share_q": 0.25,
+   "quote": "On May 11, 2012, American Water’s board of directors increased its quarterly cash dividend payment from $0.23 to $0.25"
+  },
+  {
+   "published": "2013-05-08",
+   "source": "AW46",
+   "per_share_q": 0.28,
+   "quote": "Quarterly dividend increased 12 percent to $0.28 per share"
   }
  ],
  "dividend_intention": {
@@ -874,6 +2748,156 @@
    "accession": "0000950157-09-000936",
    "filed": "2009-12-01 12:03 ET (during the session)",
    "why": "Item 8.01: notes of American Water Capital Corp. (a financing); no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2010-01-05",
+   "accession": "0001193125-10-001203",
+   "filed": "2010-01-05 15:24 ET (during the session)",
+   "why": "Item 5.03: the bylaws' majority vote standard for directors; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2010-03-15",
+   "accession": "0001193125-10-056949",
+   "filed": "2010-03-15 15:24 ET (during the session)",
+   "why": "Item 5.02: the appointment of the president of the regulated operations; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2010-05-11",
+   "accession": "0001193125-10-116065",
+   "filed": "2010-05-11 15:33 ET (during the session)",
+   "why": "Item 8.01: the results of the 2010 annual meeting; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2010-08-18",
+   "accession": "0001193125-10-191339",
+   "filed": "2010-08-17 16:46 ET (after the close)",
+   "why": "Item 5.02: the new chief executive officer and his compensation; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2010-09-29",
+   "accession": "0001193125-10-218761",
+   "filed": "2010-09-28 17:25 ET (after the close)",
+   "why": "Item 5.02: an officer's appointment as a court receiver and his intended retirement; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2010-11-22",
+   "accession": "0001181431-10-056915",
+   "filed": "2010-11-22 09:24 ET (before the open)",
+   "why": "Item 5.02 (8-K/A): the same officer's retirement terms; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2010-12-03",
+   "accession": "0001193125-10-273459",
+   "filed": "2010-12-03 10:53 ET (during the session)",
+   "why": "Item 8.01: the ratio of earnings to fixed charges and a notes indenture (a financing); no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2010-12-15",
+   "accession": "0001193125-10-280810",
+   "filed": "2010-12-15 09:49 ET (during the session)",
+   "why": "Item 8.01: $30 million of 6.00% Senior Monthly Notes of American Water Capital Corp.; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2011-01-05",
+   "accession": "0001193125-11-001747",
+   "filed": "2011-01-05 11:22 ET (during the session)",
+   "why": "Item 5.02 (8-K/A): the same officer's retirement agreement; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2011-01-26",
+   "accession": "0001193125-11-014709",
+   "filed": "2011-01-26 14:06 ET (during the session)",
+   "why": "Item 8.01: the agreement to sell the Arizona and New Mexico subsidiaries to EPCOR (a pending deal: text); no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2011-05-11",
+   "accession": "0001193125-11-135663",
+   "filed": "2011-05-11 13:51 ET (during the session)",
+   "why": "Item 5.07: the results of the 2011 annual meeting; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2011-10-07",
+   "accession": "0001193125-11-266506",
+   "filed": "2011-10-07 12:30 ET (during the session)",
+   "why": "Item 8.01: an officer's appointment; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2012-03-30",
+   "accession": "0001193125-12-142892",
+   "filed": "2012-03-30 13:37 ET (during the session)",
+   "why": "Item 5.02: the chief executive officer's employment agreement; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2012-05-17",
+   "accession": "0001193125-12-237782",
+   "filed": "2012-05-17 12:31 ET (during the session)",
+   "why": "Items 5.07, 8.01: the results of the 2012 annual meeting; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2012-11-01",
+   "accession": "0001193125-12-443778",
+   "filed": "2012-10-31 16:05 ET (after the close)",
+   "why": "Items 1.01, 1.02, 2.03: the credit agreement of American Water Capital Corp. (a financing); no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2012-12-18",
+   "accession": "0001193125-12-505064",
+   "filed": "2012-12-17 17:21 ET (after the close)",
+   "why": "Item 8.01: $300 million of 4.300% Senior Notes of American Water Capital Corp.; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2013-01-15",
+   "accession": "0001193125-13-012644",
+   "filed": "2013-01-15 10:24 ET (during the session)",
+   "why": "Item 5.02: the chief financial officer's intended retirement; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2013-02-26",
+   "accession": "0001193125-13-075815",
+   "filed": "2013-02-26 11:20 ET (during the session)",
+   "why": "Item 5.02: the new chief financial officer; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2013-03-26",
+   "accession": "0001193125-13-124566",
+   "filed": "2013-03-25 17:27 ET (after the close)",
+   "why": "Item 5.02: a new director; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2013-05-16",
+   "accession": "0001193125-13-223894",
+   "filed": "2013-05-16 13:19 ET (during the session)",
+   "why": "Item 5.07: the results of the 2013 annual meeting; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2013-09-10",
+   "accession": "0001193125-13-362229",
+   "filed": "2013-09-10 09:14 ET (before the open)",
+   "why": "Items 7.01, 8.01: a tender offer by American Water Capital Corp. for up to $300 million of its 6.085% Senior Notes (a financing); no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2013-11-07",
+   "accession": "0001193125-13-431868",
+   "filed": "2013-11-07 10:09 ET (during the session)",
+   "why": "Item 8.01: the ratio of earnings to fixed charges (a financing); no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2013-11-08",
+   "accession": "0001193125-13-433096",
+   "filed": "2013-11-07 17:03 ET (after the close)",
+   "why": "Item 8.01: a county health department's letter on Cal-Am's sludge (text); no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2013-11-20",
+   "accession": "0001193125-13-448115",
+   "filed": "2013-11-20 12:45 ET (during the session)",
+   "why": "Item 8.01: $400 million of 3.850% Senior Notes of American Water Capital Corp.; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
+  },
+  {
+   "published": "2013-12-16",
+   "accession": "0001193125-13-473311",
+   "filed": "2013-12-13 16:51 ET (after the close)",
+   "why": "Item 5.02: the chief executive officer succession plan; no revenue, EPS or margin guide (the words 'guidance' and 'outlook' absent from the 8-K and its press releases, asserted)"
   }
  ],
  "events": [],
@@ -969,6 +2993,29 @@
    },
    "source": "AW1",
    "basis": "income from continuing operations before income taxes plus the impairment charges, on operating revenues, change (2004-2007)"
+  }
+ },
+ "guides_1013_note": "from the Q4 2009 release (2010-03-01) every year has an EPS guide in numbers: a range in the releases and the guidance 8-Ks, its midpoint the current year's EPS; words keep the last range; no revenue or margin guide in numbers (the 7-10% long-term EPS growth of the investor slides is a target, words)",
+ "slide_note_2013": {
+  "published": "2013-09-30",
+  "source": "AW48",
+  "quote": "2013E (1) EPS from Continuing Operations $(1.31) $1.46 $1.76 $2.11 $2.15-$2.25",
+  "why": "the slide's 'Adjusted EPS from Continuing Operations' ($1.20, $1.48, $1.73, $1.99 for 2009-2012) also removes the weather's effect and the charitable foundation's contributions, which recur, and its 2011 continuing figure ($1.76) differs from the 10-K's $1.73: unused (text only); FY2009 stays at the Q4 2009 release's $1.25"
+ },
+ "tenk_amendments": [
+  {
+   "published": "2010-06-07",
+   "accession": "0001193125-10-133544",
+   "filed": "2010-06-07 09:38 ET (during the session)",
+   "quote": "American Water Works Company, Inc. is filing this amendment to its Form 10-K for the year ended December 31, 2009 (the “Form 10-K”) because it inadvertently omitted, from the certifications of its Chief Executive Officer and Chief Financial Officer",
+   "why": "certifications and exhibits only: no figure the models read, so no vintage"
+  }
+ ],
+ "impairment_words_1013": {
+  "AW20": {
+   "source": "AW20",
+   "published": "2010-03-01",
+   "quote": "Management believes that the presentation of these adjusted measures is useful to investors because it provides a means of evaluating the company’s operating performance without giving effect to an impairment charge, which has been triggered principally by market factors that are largely out of the control of management and do not reflect the day-to-day operations of the company."
   }
  }
 }
