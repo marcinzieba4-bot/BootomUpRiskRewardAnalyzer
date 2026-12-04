@@ -53271,6 +53271,171 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/EIX/FINDINGS.md` (2010-2013 section): hypotheses, never inputs.
 
+### EIX 2014-2017
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for EIX, 2014-2017. same rules as before"); the code is the
+coordinating session's branch `claude/admiring-rubin-al3jjp` (2dbb6a9a, "Merge EIX 2010-2013"); nothing else was merged in. Built in a
+new session without opening the 2008-2013 outcomes or findings (`staging/retrospective/EIX/FINDINGS.md`, `SERIES.md`, the `outcome.json`
+files); any EIX profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` and any live EIX model are
+2026 analyses and were not opened. The VMC, ETR and AWK batches built in parallel sessions are separate. Every judgement call below was
+decided before any 2014-2017 outcome was computed.
+
+```bash
+python3 retro/tools/edgar.py fetch 827052 <dir> --from 2013-10-29 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/eix/gen_eix_1417.py --filings <dir> --facts-in <scratch>/EIX0813.json  # -> retro/facts/EIX.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_eix_1417.json                                   # 374/374
+python3 retro/build_eix.py --weekly 2008-01-01 2013-12-31                                          # the 314 earlier models, byte-identical
+python3 retro/build_eix.py --weekly 2014-01-01 2017-12-31                                          # 209 dates, 2014-01-03 .. 2017-12-29
+python3 retro/generators/eix/controls_eix.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+python3 retro/generators/eix/sens_eix_1417.py <scratch>
+python3 retro/tools/firewall.py 2018-01-01 EIX      # and the cutoffs listed below
+```
+
+`<scratch>/EIX0813.json` is the 2008-2013 sheet (`gen_eix_1013.py`'s output, or `git show 2dbb6a9a:retro/facts/EIX.json`).
+
+**A full-data batch.** On 2026-12-04 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address); nothing here is reduced.
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K exhibit
+99.1: the consolidated statements of income and balance sheets, the reconciliations of core to basic earnings per share and in millions,
+the guidance paragraphs and tables); Items 1A, 5, 6 and 8 of the FY2013-FY2016 10-Ks (the selected financial data, the statements of
+income and cash flows, the quarterly financial data note, the risk factors) and their words for the live themes; the Item 7.01 8-K of
+2015-11-09 (SCE's 2015 General Rate Case final decision, its exhibit 99.1's guidance table). Every other 8-K of 2014 to 2017 was read by
+its items and searched for an EPS range: the business updates after each release, the investor conference presentations (2014-03-24,
+2015-05-26 and its 8-K/A, 2016-11-07 and its 8-K/A, 2017-04-11, 2017-09-18), the San Onofre settlement 8-Ks of 2014 (2014-03-27, 2014-09-24,
+2014-11-20), the EME settlement agreement 8-K of 2014-02-19 and the plan confirmation 8-K of 2014-03-11, the cost of capital, general rate
+case filing, notes, credit agreement, bylaw, officer, director and annual meeting 8-Ks: each table found restates a release's range
+(asserted for four of them), and none states a range not encoded below. **Not read:** the 10-Qs, the proxy statements, Southern
+California Edison's own filings, the slide images (their text layer was searched) and the call transcripts. The fact sheet is generated
+by `gen_eix_1417.py`, appending to the 2008-2013 sheet with every earlier fact asserted unchanged: each figure is read from its own
+labelled row of a named table, every rate, margin and change computed, every quotation asserted in its own filing; the 374 strings were
+checked with `verbatim.py` (374/374). Sources `EI48`-`EI68`. Decided on 2026-12-04, before any 2014-2017 outcome:
+
+- **The company and its listing.** Edison International, NYSE: EIX, on every date (each FY2013-FY2016 10-K: "Edison International Common
+  Stock is traded on the New York Stock Exchange under the symbol "EIX.""); no change of name. Yahoo's series has no factor after the 1993
+  split, so the close is the price as traded and the builder's refusal of a later factor never fires.
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:01-16:04 ET) and counts from the next trading day;
+  none is a Thursday's or a Friday's, so each print's week is dated its first trading day after the release (the weekly-date rule). Each
+  Q4 release and its 10-K count from the same day (2014-02-26, 2015-02-25, 2016-02-24, 2017-02-22; asserted), so still no Q4 print
+  extends a vintage.
+- **EPS: the company's core EPS (basic), each year from the latest filing that prints it, as decided in 2008** (2013 $3.80 from the Q4
+  2013 and Q4 2014 releases, 2014 $4.59, 2015 $4.10, 2016 $3.97 from the Q4 2016 release; GAAP basic EPS from continuing operations beside
+  them, $2.70, $4.38, $3.02, $3.99). Core excludes the items the releases list as non-core: the 2013 San Onofre impairment, the 2014 San
+  Onofre settlement charge and its revised estimate, the 2015 write-off of the tax repair regulatory asset ($382 million, $1.17 a share)
+  and the NEIL insurance recovery, the 2015-2016 HLBV and Edison Capital sale items, and discontinued operations (the EME settlement);
+  each is a one-off the company lists, so no year meets the one-off tests on core. FY2016's core is on the share-based payments standard
+  adopted in its fourth quarter, effective January 1, 2016, as the Q4 2016 release prints it, and the 2017 prints' year-ago quarters are
+  restated for it by their own releases (as published).
+  - **Edison Mission Energy** stays a discontinued operation; it emerged from Chapter 11 on 2014-04-01 ("On April 1, 2014, under the
+    Amended Plan of Reorganization, EME emerged from bankruptcy free of liabilities but remained an indirect wholly-owned subsidiary of
+    Edison International, which will continue to be consolidated with Edison International for income tax purposes.", the FY2014-FY2016
+    10-Ks), so from the FY2014 vintage the business line and the key-trigger tail say so (`key_tail`, new in `build_eix.py`). The EME
+    seam of 2010-2013 stays: 2003-2010 with EME as last printed, 2011 on without it, until 2010 leaves the history.
+  - **The ten fiscal years to the latest one:** FY2004-FY2013 in the FY2013 vintage, FY2007-FY2016 in the FY2016 vintage, each 10-K's
+    five years of selected data replacing the carried revenue, GAAP EPS and shares (2008-2012 without EME from the FY2012 10-K, as before);
+    the P/E window starts with the history's first year. With 2003 gone, BEAR moves from 2004's -32.4%/yr to 2009's -15.4%/yr (2008's core
+    $3.84 to 2009's $3.25) from 2014-02-27.
+- **Current-FY EPS: the midpoint of the latest core EPS range for the year** (the GAAP basic ranges shown only, as before). FY2014
+  $3.60-3.80 (the Q4 2013 release, "basic and core"; reaffirmed in Q1 2014; the Q2 2014 release's "Based on the company’s year-to-date
+  results, full-year earnings are expected to be above the high end of the guidance range due to several items not included in
+  guidance." keeps the range, its table restating it as of 4/29/14: the 2008 words rule), raised to $4.25-4.35 by the Q3 2014 release;
+  **FY2015: no guide in numbers until the Q3 2015 release** ("Edison International will provide 2015 earnings guidance after a final
+  decision has been issued by the California Public Utilities Commission on the Southern California Edison 2015 General Rate Case.", the
+  Q4 2014 release; repeated in Q1 and Q2 2015), so **FY14's core $4.59 stands for FY2015E** on the 35 dates of 2015-02-26 to 2015-10-23
+  (the rollover rule; the FY2009 and FY2012 reading), the words quoted (`guide_words`); then $3.77-3.87 (the Q3 2015 release, after the
+  proposed decision), kept by the **8-K of 2015-11-09** on the final decision (its table: core $3.77-3.87 unchanged, basic $2.79-2.89 with
+  the $1.17 write-off; a guide of its own, accepted 06:30 ET); new in `build_eix.py`: a numeric guide published after a year's guide words
+  supersedes them (the FY2012 words never met one). FY2016 $3.81-4.01 (the Q4 2015 release, core and basic), reaffirmed in Q1 and Q2
+  2016, narrowed to $3.86-3.96 by the Q3 2016 release; FY2017 $4.04-4.24 (the Q4 2016 release, basic and core), reaffirmed in Q1 2017,
+  raised to $4.13-4.33 (Q2) and $4.27-4.37 (Q3). The subsidiary midpoints (SCE, EIX parent & other) are components (the MSFT segment
+  rule): no field.
+- **No revenue or margin guide in numbers,** so BASE is the latest quarter's total operating revenue growth as reported plus the buyback
+  (326 million shares in every year: 0), as before: -24.8%/yr (Q4 2015, the 2015 GRC refunds) to +23.2%/yr (Q4 2016).
+- **Signals, thresholds unchanged.** EMG's core earnings are n/r on every print (EME deconsolidated, the release reporting SCE and EIX
+  parent & other), scored at BASE by the engine's n/r rule; SCE's core earnings (the in-millions reconciliation), revenue, the operating
+  margin and core EPS as before. Q2 2014's operating margin is +2,139bp against Q2 2013's San Onofre impairment quarter, as the statements
+  print it.
+- **Dividends,** each print's "Dividends declared per common share" for the quarter: $0.355 (Q4 2013-Q3 2014), $0.4175 (Q4 2014-Q3
+  2015), $0.48 (Q4 2015-Q3 2016), $0.5425 (Q4 2016 on). The Q4 2013 release prints "0.3350" for the quarter beside "1.3675" for the year
+  (the nine months' $1.0125 plus $0.355), so that quarter's rate is the FY2013 10-K's quarterly data ($0.3550, Note 19), public the same
+  afternoon (decided here; the print's raw row keeps the release's figure).
+- **Durability: DURABLE, risk 2**, as before: no FY2013-FY2016 10-K uses the word cyclical (asserted). The "why" quotes each vintage's
+  own sentences: the holding company sentence, SCE's cost recovery ("and to earn a reasonable rate of return on capital investments" from
+  FY2014), and the technology sentence ("self-generation, energy storage and distributed generation" in FY2013, "energy storage and
+  customer-owned generation" in FY2014, "customer-owned generation and energy storage" in FY2015, the deployment of distributed energy
+  resources in FY2016), which names no theme of the registry: text only.
+- **Live themes.** ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) go live in the range; each "why"
+  keeps quoting every live theme's registered scope, and reads the vintage 10-K's own words (`theme_quotes`, text only): no FY2013-FY2016
+  10-K contains e-commerce or streaming (asserted); **ENERGY_TRANSITION ("decarbonisation strands oil, gas and coal reserves and
+  refining") is read as out of scope**: no Edison International 10-K names oil, gas or coal reserves of its own or a refinery (asserted),
+  and SCE sold its interest in the coal-fired Four Corners Generating Station in December 2013 ("In December 2013, SCE completed the sale
+  of its ownership interest in Units 4 and 5 of the Four Corners Generating Station, a coal-fired electric generating facility in New
+  Mexico, to the operator of the facility", the FY2013 10-K; each later vintage quotes its own words on the sale); its greenhouse gas risk
+  factor is quoted ("Any climate change regulation or other legal obligation that would require substantial reductions in GHG emissions
+  ... could significantly increase the cost of generating electricity from fossil fuels, as well as the cost of purchased power.", every
+  vintage) - the batch's theme call, a builder who knows how utilities were later priced. CLOUD stays out of scope: the FY2013-FY2014
+  10-Ks do not contain the word, and the FY2015-FY2016 10-Ks name it only in an accounting standard update ("This new standard provides
+  guidance about whether a cloud computing arrangement includes a software license which may be capitalized in certain circumstances.").
+  The FY2015 10-K's "expansion of electric vehicles" is in a sentence the "why" does not quote; EV is not live before 2020.
+- **Anachronism list:** nothing added; the five later terms of the 2008-2009 batch appear in no model.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates, with no warning.**
+- **Verbatim** 374/374; **forward references** 0 in the 88 dated facts of 2014-2017; **self-text** 0 misses of 715 tokens over 88 facts
+  (the carried "SFAS No." is found once the FY2008 10-K is in the scan's folder); **leak scan** 13 hits in 58,974 (model, later token)
+  pairs, after dropping the 8,262 later tokens an earlier fact or the engine already carries, all one token: `FY_REVENUE_B = 11.52` on
+  the 13 dates of 2015-05-08 to 2015-07-24, the builder's own FY2014 revenue ($13.413B) times Q1 2015's -14.1%, which rounds to the
+  figure FY2015's revenue ($11.524B) later printed: a coincidence of arithmetic, not a later fact; the latest print's own token is in
+  each of the 209 models.
+- **Controls** (`controls_eix.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31`, in memory): each print's revenues +10% with every
+  derived field re-derived, each vintage's last-year EPS and revenue, each core and each GAAP guide +$0.10, each dividend $0.99 and each
+  guide-words quote set to CTRL: 67 controls, all 67 change the first weekly date on or after their publication and none changes an
+  earlier date.
+- **Regression:** the shared code is untouched but for `build_eix.py` (the three later themes' readings, guide words superseded by a
+  later guide, `key_tail`) and `firewall.py`'s EIX plant; the 314 2008-2013 EIX models rebuild byte-identically and no other ticker's
+  model changes.
+- **Firewall** FIREWALL_RESULT
+
+Seen in the build (method behaviour, not tuned). RICH and AVOID on all 209 dates (the offline classifier); the ten-year window's median
+is 12.0-12.4x on every date and the EPP floor 10x.
+- **FY13E $3.65** (2014-01-03 to 2014-02-21, 8 dates): $45.44-51.36 is 12.4-14.1x, the 50th-77th percentile.
+- **FY14E $3.70** (2014-02-27 to 2014-10-24, 35 dates): $51.42-60.65 is 13.9-16.4x (76th-98th); **$4.30** after the Q3 2014 raise
+  (17 dates): 14.4-15.9x (87th-100th).
+- **FY14's core $4.59 standing for FY2015E** (2015-02-26 to 2015-10-23, 35 dates): $56.23-64.55 is 12.3-14.1x (52nd-86th), BASE -14.1%
+  to +5.8%/yr; **FY15E $3.82** (2015-10-29 to 2016-02-19, 17 dates): 15.3-16.6x (89th-97th), BASE -13.6%/yr.
+- **FY16E $3.91** (52 dates) and **FY17E $4.14, $4.23, $4.32** (45 dates): $63.24-82.18 is 14.6-20.0x (74th-100th), BASE -24.8% to
+  +23.2%/yr.
+- **BEAR** -32.4%/yr on the 8 January-February 2014 dates (2004's core against 2003's), then -15.4%/yr (2009's against 2008's).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s classifier,
+`sens_eix_1417.py`; no outcome consulted):
+- **GAAP basic EPS from continuing operations throughout** (history and guides): **34 classes** (RICH to FAIR 30, RICH to CHEAP 4) and
+  26 tiers, from 2014-02-27 to 2017-04-28: the largest call;
+- **no EPS guide used** (the last full year's core EPS): 4 classes (RICH to FAIR, 2014-01-03 to 2014-01-24, FY12's $3.92 against the
+  FY2013 guide's $3.65) and 2 tiers;
+- **the EME seam closed the other way** (FY2008-FY2010 at the continuing GAAP EPS without EME in the FY2012-FY2016 vintages): 4 classes
+  (the same January 2014 dates), no tier;
+- the Q2 2014 words read as the high end ($3.80), the 8-K of 2015-11-09 unused, the subsidiary signals on GAAP earnings, EMG at its BEAR
+  value where n/r, every data signal at its BEAR or at its XBULL value: 0 classes each;
+- a five-year P/E window: 0 classes, 1 tier.
+
+The RICH calls rest on the price against the stock's own ten-year multiples (median 12.0-12.4x, held down by 2004-2012), not on any
+reading of this batch's filings: no tested encoding but GAAP EPS throughout moves more than 4 classes.
+
+Judgement calls that could carry hindsight:
+- the core EPS reading carried from 2008, now across the San Onofre settlement and the 2015 tax repair write-off (FY2015 core $4.10
+  against GAAP $3.02; GAAP throughout: 34 classes), decided by a builder who knows how Edison International's earnings ran;
+- FY2015's withheld guidance read as no guide, so FY14's $4.59 stands for 35 dates, and the Q2 2014 "above the high end" words keeping
+  the $3.60-3.80 range;
+- the Q4 2013 dividend taken from the 10-K's quarterly data over the release's misprint;
+- ENERGY_TRANSITION read as out of scope for a utility holding no reserves, with its greenhouse gas risk factor quoted (untested: the
+  builder has no watch-list encoding for it), and ECOMMERCE, STREAMING and CLOUD out of scope;
+- the EME seam carried (2003-2010 with EME) and EMG n/r scored at BASE on every print;
+- DURABLE, risk 2;
+- the parts of the filings listed as not read.
+
+The hindsight results are in `staging/retrospective/EIX/FINDINGS.md` (2014-2017 section): hypotheses, never inputs.
+
 ## VMC (Vulcan Materials Company): the sixty-sixth ticker, in staging, 2008-2009
 
 The VMC series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

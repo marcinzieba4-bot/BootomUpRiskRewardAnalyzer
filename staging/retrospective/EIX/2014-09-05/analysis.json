@@ -1,0 +1,310 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EIX",
+ "company": "Edison International",
+ "as_of": "2014-09-05",
+ "price_date": "2014-09-05",
+ "price": 59.48,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric utility and competitive generation signals with Edison International's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Edison International is a holding company and, as such, it has no operations of its own.' 'SCE's financial results depend upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'The entire electricity industry is undergoing extensive change, including technological advancements such as self-generation, energy storage and distributed generation that may change the nature of energy generation and delivery.' (the FY2013 10-K's own words; no Edison International 10-K of FY2006-FY2013 uses the word cyclical, so DURABLE, the MU rule; the technology sentence names no theme of the registry: text only); no disruption theme in the registry is live for an electric utility holding company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names electric utilities or power generation, and no Edison International 10-K of FY2009-FY2013 contains the word cloud), so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Edison International is a holding company and, as such, it has no operations of its own.' 'SCE's financial results depend upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'The entire electricity industry is undergoing extensive change, including technological advancements such as self-generation, energy storage and distributed generation that may change the nature of energy generation and delivery.' (the FY2013 10-K's own words; no Edison International 10-K of FY2006-FY2013 uses the word cyclical, so DURABLE, the MU rule; the technology sentence names no theme of the registry: text only); no disruption theme in the registry is live for an electric utility holding company on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names electric utilities or power generation, and no Edison International 10-K of FY2009-FY2013 contains the word cloud), so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 9.51x; +61% to EPP floor; model-vs-market gap -0.90; conservative 2yr -20%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 9.51,
+  "ratio_b_fmt": "9.51x",
+  "epp": 37.0,
+  "epp_gap_pct": 60.8,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.5,
+  "sca": -0.1,
+  "adj_composite": 2.3,
+  "market_composite": 3.2,
+  "adj_gap": -0.9,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -20.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.65,
+    "pe": 9.7,
+    "price": 26,
+    "desc": "EPS -15.4%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.63,
+    "pe": 12.1,
+    "price": 44,
+    "desc": "EPS -1.0%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.55,
+    "pe": 13.8,
+    "price": 63,
+    "desc": "EPS +10.9%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.57,
+    "pe": 15.1,
+    "price": 114,
+    "desc": "EPS +43.1%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 9.51,
+   "epp_gap_pct": 60.8,
+   "adj_gap": -0.9,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.2,
+   "epp_gap_pct": 60.8,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 60.8,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 6.07,
+   "epp_gap_pct": 60.8,
+   "adj_gap": -0.84,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 22.68,
+   "epp_gap_pct": 60.8,
+   "adj_gap": -0.95,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 9.51,
+   "epp_gap_pct": 60.8,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 9.51,
+   "epp_gap_pct": 23.7,
+   "adj_gap": -0.8,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 9.51,
+   "epp_gap_pct": 60.8,
+   "adj_gap": -0.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -20.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "EIX (retrospective, 2014-09-05) ✕ AVOID — Ratio B 9.51x (56.3% downside to Bear $26 / +5.9% upside to Bull $63) | Adj composite 2.30 vs market 3.20: gap -0.90 [OVERVALUED] | +61% above the EPP floor $37 (10x FY14E $3.70) | Conservative 2-yr case: -20.4% total (-10.2%/yr) | At 16.1x FY14E the 15% hurdle price $79 sits above the BULL case; SCE core earnings +32.1% and EMG core earnings n/r in Q2 2014, forward revenues -1% (no FY14 revenue guide in numbers, Q2 2014 revenue as reported); no theme in the registry is live for an electric utility holding company on this date (CLOUD and OFFSHORE are scoped to IT).",
+ "sources": [
+  {
+   "id": "EI9",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-03-02 09:23 ET, before the open",
+   "title": "Edison International FY2008 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000089256909000150/0000892569-09-000150.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "EI12",
+   "published": "2006-03-07",
+   "filed": "accepted 2006-03-07 08:56 ET, before the open",
+   "title": "Edison International financial results for 2005 (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705206000026/0000827052-06-000026.txt",
+   "supports": "the company's core EPS for 2004"
+  },
+  {
+   "id": "EI13",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-28 08:23 ET, before the open",
+   "title": "Edison International 2006 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705207000027/0000827052-07-000027.txt",
+   "supports": "the company's core EPS for 2005 and 2006"
+  },
+  {
+   "id": "EI16",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 09:27 ET, before the open",
+   "title": "Edison International Q4 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312508039567/0001193125-08-039567.txt",
+   "supports": "the Q4 2007 print and its EPS outlook"
+  },
+  {
+   "id": "EI20",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-03-02 08:59 ET, before the open",
+   "title": "Edison International Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312509041860/0001193125-09-041860.txt",
+   "supports": "the Q4 2008 print and its EPS outlook"
+  },
+  {
+   "id": "EI25",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-03-01 08:39 ET, before the open",
+   "title": "Edison International Q4 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312510043924/0001193125-10-043924.txt",
+   "supports": "the Q4 2009 print and its EPS outlook"
+  },
+  {
+   "id": "EI26",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-03-01 09:05 ET, before the open",
+   "title": "Edison International FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000104746910001604/0001047469-10-001604.txt",
+   "supports": "history vintage FY2009; the 'why'"
+  },
+  {
+   "id": "EI30",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-28 08:37 ET, before the open",
+   "title": "Edison International Q4 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312511048724/0001193125-11-048724.txt",
+   "supports": "the Q4 2010 print and its EPS outlook"
+  },
+  {
+   "id": "EI31",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-28 08:56 ET, before the open",
+   "title": "Edison International FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000104746911001484/0001047469-11-001484.txt",
+   "supports": "history vintage FY2010; the 'why'"
+  },
+  {
+   "id": "EI36",
+   "published": "2012-03-01",
+   "filed": "accepted 2012-02-29 16:03 ET, after the close: counts from 2012-03-01",
+   "title": "Edison International Q4 2011 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312512089065/0001193125-12-089065.txt",
+   "supports": "the Q4 2011 print and its EPS outlook"
+  },
+  {
+   "id": "EI37",
+   "published": "2012-03-01",
+   "filed": "accepted 2012-02-29 16:06 ET, after the close: counts from 2012-03-01",
+   "title": "Edison International FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705212000013/0000827052-12-000013.txt",
+   "supports": "history vintage FY2011; the 'why'"
+  },
+  {
+   "id": "EI41",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-26 16:01 ET, after the close: counts from 2013-02-27",
+   "title": "Edison International Q4 2012 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705213000023/0000827052-13-000023.txt",
+   "supports": "the Q4 2012 print and its EPS outlook"
+  },
+  {
+   "id": "EI42",
+   "published": "2013-02-27",
+   "filed": "accepted 2013-02-26 16:04 ET, after the close: counts from 2013-02-27",
+   "title": "Edison International FY2012 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705213000024/0000827052-13-000024.txt",
+   "supports": "history vintage FY2012; the 'why'"
+  },
+  {
+   "id": "EI48",
+   "published": "2014-02-26",
+   "filed": "accepted 2014-02-25 16:01 ET, after the close: counts from 2014-02-26",
+   "title": "Edison International Q4 2013 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705214000029/0000827052-14-000029.txt",
+   "supports": "the Q4 2013 print and its EPS outlook"
+  },
+  {
+   "id": "EI49",
+   "published": "2014-02-26",
+   "filed": "accepted 2014-02-25 16:03 ET, after the close: counts from 2014-02-26",
+   "title": "Edison International FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705214000030/0000827052-14-000030.txt",
+   "supports": "history vintage FY2013; the 'why'"
+  },
+  {
+   "id": "EI50",
+   "published": "2014-04-30",
+   "filed": "accepted 2014-04-29 16:02 ET, after the close: counts from 2014-04-30",
+   "title": "Edison International Q1 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705214000134/0000827052-14-000134.txt",
+   "supports": "the Q1 2014 print and its EPS outlook"
+  },
+  {
+   "id": "EI51",
+   "published": "2014-08-01",
+   "filed": "accepted 2014-07-31 16:01 ET, after the close: counts from 2014-08-01",
+   "title": "Edison International Q2 2014 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705214000153/0000827052-14-000153.txt",
+   "supports": "the Q2 2014 print and its EPS outlook"
+  },
+  {
+   "id": "EI7",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-28 10:10 ET, during the session",
+   "title": "Edison International FY2006 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312507042000/0001193125-07-042000.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Selected Financial Data: 2002-2006) and EMG's 2005-2006 (MD&A); the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-09-05",
+   "title": "Yahoo Finance daily prices, Edison International common stock (NYSE: EIX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EIX/history",
+   "supports": "close $59.48 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2004-09-07"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}
