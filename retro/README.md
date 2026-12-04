@@ -50394,6 +50394,176 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md` (the 2010-2013 section): hypotheses, never inputs.
 
+### SBUX 2014-2017
+
+The owner asked for 2014-2017 ("same rules as before"); the code is branch `claude/admiring-rubin-al3jjp` at b3f17932 (SBUX 2008-2013
+merged and re-checked), built on `claude/sbux-retro-2014-2017` in a new session without opening the 2008-2013 outcomes, SERIES.md or
+FINDINGS.md. A full-data batch: on 2026-12-04 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name
+("BottomUpRetro research-bot"), and EDGAR full-text search (`efts.sec.gov`) answered too. The fact sheet only gains facts:
+`gen_sbux_1417.py` appends to the 2008-2013 sheet that `gen_sbux.py` and `gen_sbux_1013.py` write, and asserts every earlier source,
+vintage, print, guide, dividend, split, one-off test, the rule-T block and every other earlier key unchanged (this range's readings go to
+keys of their own ending in `_1417`; `--check` reproduces the committed sheet byte for byte). 210 weekly dates, 2014-01-03 to 2017-12-29,
+none refused; the 314 models of 2008-2013 rebuild byte-identical.
+
+```bash
+python3 retro/tools/edgar.py fetch 829224 DIR --from 2013-12-01 --to 2017-12-31 --forms 8-K 10-K 10-Q 10-K/A 8-K/A
+python3 -I retro/generators/sbux/gen_sbux_1417.py DIR           # appends 2014-2017; --check compares with the committed sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_sbux_1417.json  # 383/383
+python3 retro/build_sbux.py --weekly 2014-01-01 2014-12-31      # 53 dates
+python3 retro/build_sbux.py --weekly 2015-01-01 2015-12-31      # 53
+python3 retro/build_sbux.py --weekly 2016-01-01 2016-12-31      # 52
+python3 retro/build_sbux.py --weekly 2017-01-01 2017-12-31      # 52
+python3 retro/generators/sbux/controls_sbux.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31 --built
+python3 retro/generators/sbux/sens_sbux_1417.py SCRATCH
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c SBUX; done
+```
+
+Read, by the session's model directly with no delegated transcription: the five-year selected data, statements of earnings, segment
+notes, cash flow statements, Item 1 openings, competition sections, Item 5 dividend sentences and MD&A 'View Ahead' paragraphs of the
+FY2014-FY2017 10-Ks; the sixteen earnings releases of Q1 FY14 to Q4 FY17 (statements of earnings, comparable store sales tables, store
+data, the Q4 balance sheets, the targets, the reconciliations of GAAP to non-GAAP measures); **the MD&A outlook paragraphs of the twelve
+10-Qs** of Q1 FY14 to Q3 FY17 (new for SBUX: the 2008-2013 batches did not read the 10-Qs, as each release printed the quarter and the
+targets; from the Q2 FY17 release the releases print no targets, and the 10-Qs state the fiscal 2017 EPS range in numbers, so the 10-Qs'
+outlook sentences were read for the whole range); the 8-K of 2015-03-19 (the split); the 8-Ks of 2014-09-23 (the Starbucks Japan
+agreement) and 2017-07-27 (the East China and Taiwan agreements); and every other 8-K of December 2013 to December 2017 by its item text
+(officer, director, meeting, bylaw, debt and repurchase 8-Ks; the mini-tender response of 2016-05-04). **Not read:** the 10-Qs' statements
+(each release prints the quarter's), the proxy statements, the conference calls, the Investor Day presentations and the targets the
+releases from Q2 FY17 point to (not filed). Each source's date comes from EDGAR's acceptance time (every release, 10-K and 10-Q after
+16:00 ET, so the next trading day; the East China 8-K at 07:31 ET, its own day); the source ids are `SB53`-`SB87`. Decided on 2026-12-04,
+before any 2014-2017 model was built or any outcome computed:
+
+- **The company and the calendar.** Starbucks Corporation, NASDAQ: SBUX, on every date (each 10-K: "Formed in 1985, Starbucks
+  Corporation’s common stock trades on the NASDAQ Global Select Market ("NASDAQ") under the symbol "SBUX.""; no `company_names`).
+  Fiscal 2016 is a 53-week year ending 2016-10-02 ("The fiscal year ended on October 2, 2016 included 53 weeks, with the extra week
+  falling in our fourth fiscal quarter."), as published: the Q4 FY16 print is a 14-week quarter against a 13-week one (+16.2%), Q4 FY17 a
+  13-week quarter against it (-0.2%); the year ends of fiscal 2014-2017 are dated from the Q4 releases that first state them.
+- **The 2015 two-for-one split** is the third `splits` record, effective on Yahoo's date, 2015-04-09 ("Starbucks common stock will begin
+  trading on a split-adjusted basis on April 9, 2015.", the 8-K of 2015-03-19, dated 2015-03-20): prices as traded (Yahoo's close x2
+  before 2015-04-09, x1 from it); per-share facts published before it are divided by 2 on dates from it and share counts multiplied by 2
+  by the shared on_basis helper, which now also restates the prints, their Q4 years, the guides and the dividend rates (new in
+  `build_sbux.py`); the 8-K of 2015-03-19 states its fiscal 2015 range on the split-adjusted basis ($1.77 to $1.79), so on its own date
+  and the two weeks to the split it is read on the pre-split basis, x2 (`split_basis`, new). The FY2015 10-K is the first filing that
+  prints the history on the new basis.
+- **History: diluted EPS before the cumulative effect**, each year from the latest filing that reports it, the ten fiscal years to the
+  latest one, years the new 10-K's five-year data no longer print carried. **FY2014 at the company's $2.66** ($1.33 after the split)
+  excluding the Q1 litigation credit and the net benefit of the Q4 transactions ("Non-GAAP EPS of $2.66 grew 21% over FY13 non-GAAP EPS",
+  the Q4 FY14 release; GAAP $2.71; the ACN rule, as decided for 2008-2013). **GAAP from FY2015:** from fiscal 2015 the releases' non-GAAP
+  EPS also removes the Starbucks Japan acquisition-related items, which include the "ongoing amortization expense of acquired intangible
+  assets" (Q4 FY15 to Q4 FY17 reconciliations), an expense that recurs, so fiscal 2015-2017 are GAAP (FY15 $1.82 with the $0.26 Japan
+  gain, FY16 $1.90, FY17 $1.97; the non-GAAP $1.58, $1.91 and $2.06 shown only), the AVGO, PFE, V and SYK rule; **the batch's largest
+  EPS call** (see below). The FY2014 10-K reclassifies certain foodservice fees into revenues for fiscal 2012 and 2013 ($22.7 million and
+  $25.4 million), as published: the latest filing that reports a year wins (the fiscal 2014 releases' year-ago revenues are $6.2-6.4
+  million below the year-ago releases', each print against the year-ago column as it prints it). FY2008-FY2011 and FY2013 keep the
+  company's figures decided in 2008-2013. **One-off tests** on each Q4 release's listed per-share items (the recurring Japan amortization
+  line left out): fiscal 2014 5 cents of benefits (1.9% of $2.66), 2015 27 cents (17.4% of $1.55: the Japan gain, the debt extinguishment
+  and the domestic manufacturing deduction), 2016 2 cents, 2017 3 cents of net charges (the Teavana restructuring and impairments, the
+  Singapore gain, the Foundation donation): no year near the AAPL FY2002 test or its mirror.
+- **Quarters** at the company's figures where a release reconciles both columns while that measure excludes only one-offs: Q4 FY14 only
+  ($0.74 against $0.60, 20.51% against 17.66%; the year-ago Kraft charge and joint-venture gain out). Q1-Q3 FY14 print no reconciliation
+  of the quarter (GAAP; Q1 FY14's $0.02 litigation credit and Q2 FY13's $0.03 Mexico gain in, as the releases say), and from Q1 FY15 the
+  quarters are GAAP like the years (Q1 FY15's $1.30 with the Japan gain against $0.71, +83%, and Q1 FY16's $0.46 against it, -29%, as
+  published). Starbucks Japan is in the figures from the Q1 FY15 release (the first tender step settled during the quarter), Germany's
+  and Singapore's retail operations out as sold.
+- **Current-FY EPS: the latest fiscal-year EPS range's midpoint** from the releases, the 10-Ks' 'View Ahead' paragraphs and, new, the
+  10-Qs' outlook sentences. FY2014: $2.55-2.65 (Q4 FY13), $2.59-2.67 and $2.62-2.68 (GAAP with the Q1 credit; no range without it), then
+  $2.65-2.67 excluding the estimated net benefit (Q3 FY14; GAAP $2.70-2.72 shown). FY2015: GAAP as published, $3.42-3.54 (Q4 FY14, the
+  Japan gain in; the non-GAAP $3.08-3.13 also removes the Japan amortization, shown), $3.53-3.58, $1.77-1.79 split-adjusted (the 8-K of
+  2015-03-19, read x2 before the split), $1.77-1.79, $1.77-1.78. FY2016: $1.84-1.86, $1.85-1.86, $1.88-1.89 (with the Germany sale's
+  gain), GAAP including the 53rd week. FY2017: $2.09-2.11 (Q4 FY16, the FY2016 10-K, Q1 FY17), then **the 10-Qs' $2.06-2.10 (Q2 FY17
+  10-Q) and $1.96-1.97 (Q3 FY17 10-Q, the $0.07 Teavana impairments in)**, as the releases from Q2 FY17 contain no targets ("The company's
+  earnings press release will no longer contain forward looking targets.": no field and no withdrawal, the ADBE outlook-elsewhere
+  reading, `outlook_elsewhere`, new). FY2018: the Q4 FY17 release points to the call, and the FY2017 10-K's "in excess of 40%" EPS growth
+  is a one-sided bound, so FY17's $1.97 stands on the 6 dates from 2017-11-03 (the rollover rule). The Q3 FY14 release's FY2015 "15%-20%"
+  growth has no published base yet (no field).
+- **Forward revenue growth.** No release guides the next quarter's revenue, so the fiscal-year revenue guide stands in (method r2's
+  fallback): fiscal 2014's "10% or greater" is a one-sided bound, so the Q3 FY13 release's 10% to 13% stands; 16% to 18% for fiscal 2015
+  (the Q4 FY14 release's range includes the then pending Starbucks Japan acquisition, the only range given: used as published); fiscal
+  2016's "10%+" and "in excess of 10%" are bounds (BASE the latest quarter's revenue growth) until the Q3 FY16 release's "approximately
+  10% on a 52 week basis ..., the 53rd week expected to add approximately 2%", read as 10% (the 52-week figure, the fiscal 2011 reading);
+  fiscal 2017 "in the double digits" (words) until the FY2016 10-K's "approximately 10% for fiscal 2017 based on a comparable 52-week year"
+  (its "approximately 8% ... when compared to our 53-week results" shown), then 8% to 10% (Q1 FY17 release and 10-Q; "at the lower end"
+  words keep it); fiscal 2018 none (words, a component and a bound), so the latest quarter's -0.2% (Q4 FY17 against the 14-week Q4 FY16,
+  as published) stands. BASE adds the vintage's net buyback.
+- **The guided margin step:** the fiscal 2014 improvement targets (150 to 200bp, 175 to 200bp, 200bp over FY13's non-GAAP margin, from the
+  releases and the 10-Qs) as in 2013; fiscal 2015 "GAAP operating margin is now expected to be flat to FY14" (Q2 and Q3 FY15 releases and
+  10-Qs) a step of 0bp on FY14's margin (the 'flat is 0' rule; "mildly dilutive", "decline slightly" and the non-GAAP "flat to up
+  slightly" words); fiscal 2016-2018 words only ("increase slightly"), so no step.
+- **Dividends** from the filing that first states each rate as declared: $0.32 a quarter (Q4 FY14 release; $0.16 after the split, which
+  the Q2 FY15 release declares), $0.20, $0.25 and $0.30 (Q4 FY15, FY16 and FY17 releases). Repurchase authorizations are text.
+- **Signals and thresholds unchanged:** the FY2007 10-K's four growth rates and the operating margin, rule T over fiscal 1998-2007
+  (frozen). Comparable store sales from each release's comparable store sales table's consolidated row (the 53rd week excluded from
+  fiscal 2016's, as the release says), Starbucks Japan's stores in the comparable base from December of fiscal 2016, as published; the store count is each release's
+  total company.
+- **Deals as published:** Starbucks Japan (agreement 2014-09-23, text until its first tender step in Q1 FY15, then in the figures); the
+  Germany (2016) and Singapore (2017) retail sales; the East China acquisition and the Taiwan sale (agreed 2017-07-27) and the Tazo sale
+  are text (pending at the range's end).
+- **Durability: DURABLE.** No FY2014-FY2017 10-K uses the word cyclical (asserted); the "why" quotes each 10-K's Item 1 opening and its
+  competition sentences (from the FY2015 10-K "specialty coffee shops and quick-service restaurants", the FY2017 10-K "specialty coffee
+  shops offering premium and artisanal products and experiences").
+- **Live themes, each read on the vintage 10-K's own words (`theme_reads`, printed once live), all out of scope:** ECOMMERCE (live
+  2015-01-01): no FY2014-FY2017 10-K contains "ecommerce" or "Amazon", the FY2015 10-K's one "e-commerce" is Starbucks' own online sales
+  ($8 million), "online" is Starbucks' own channel, and its competitors are coffee shops and quick-service restaurants: a coffee house's
+  handcrafted beverages are not the goods e-commerce displaces from physical retail (**the batch's theme call**; the Q1 FY14 release's
+  shift "to online shopping", which Starbucks names as a benefit, is a release, not the 10-K); STREAMING (2015-08-04): no 10-K contains
+  "streaming"; ENERGY_TRANSITION (2015-12-12): no reserves or refinery, the FY2017 10-K's two climate words about its coffee supply; CLOUD:
+  no 10-K contains "cloud". The watch list stays empty.
+- **Anachronism list:** Teavana Oprah Chai (2014-04-25), Starbucks College Achievement Plan (2014-07-25), Green Apron Delivery
+  (2015-10-30), Princi (2016-07-22), Siren Retail (2016-07-25), Nitro Cold Brew and Upstanders (2016-11-04) join `taxonomy_eras.json`,
+  each dated from EDGAR full-text search under CIK 829224 (every hit read); no model of any ticker contains any of them. The releases'
+  verbatim "Earnings per share now expected ..." matches BMW's anachronism term SHARE NOW case-insensitively: the builder whitelists that
+  term (`LINT_ALLOW`) only in a model where every match is "per share now" (the 40 models of 2014-01-24 to 2014-10-24), and the term's entry is left as it is.
+- **Adds nothing:** the store, capital expenditure, tax-rate and segment margin targets, the quarterly EPS targets and the Q4 FY17
+  comparable store sales range (components and display only), the long-term targets of the Q4 FY17 release (words and bounds), the debt
+  8-Ks, the repurchase authorizations, the officer and director 8-Ks.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 210 dates.** Its year check warns on 22 dates, all false: the current fiscal year's own label in the quoted 'View Ahead' words ("For fiscal 2015" on the 7 dates of 2014-11-21 to 2014-12-31, "fiscal 2017" on the 6 of 2016-11-25 to 2016-12-30, "fiscal 2018" on the 9 from 2017-11-03, each year having begun in the October before).
+- **Generator:** every figure is read from its own labelled row (each identity asserted: each statement's revenue against its own five-year
+  data, revenue, comparable store sales and stores alike in every 10-K that reports a year and EPS on each filing's share basis, the
+  reclassified fiscal 2012-2013 revenues against the FY2013 vintage, each year-ago revenue against the year-ago release, each Q4
+  release's year against the 10-K that follows, the Q4 FY14 reconciliation against the statement); 383 strings checked word for word
+  against their own filings (383/383); `--check` regenerates the sheet byte for byte.
+- **Controls** (`controls_sbux.py`): each print's revenue and quarter EPS, each Q4 print's full-year EPS, each vintage's last year, each fiscal-year EPS range (the 10-K's and 10-Qs' included), revenue growth guide, margin step and dividend rate: 69 controls, none changes an earlier date, all 69 change dates from their publication on (none inert).
+- **Scans:** `leak_scan.py`: 0 hits in 105,291 (model, later token) pairs; the positive control finds the latest print's own token in 207 of 210 models (the 3 others, 2014-01-03 to 2014-01-17, in force under the Q4 FY13 print's restatement note, which has no token of its own the models print alone). `forward_refs.py`: 20 hits in 97 facts, each a guide's own fiscal-year label (fiscal 2015-2018 in its own words) or
+  the split's own date in the split record and the 8-K that announces it. `selftext.py`: 2 misses in 1,130 tokens against 64 dated
+  filings, both in the Q1 FY14 print: the Q4 FY13 release's $3,795.0M (an earlier batch's filing, not in this batch's download) and
+  'April' (the next print's month). A first draft's STREAMING reading said "TV" (`selftext.py`, reworded) and a split note named the
+  split's date in the 8-K's own guide (`forward_refs.py`, reworded) before any outcome.
+- **Regression:** the 314 models of 2008-2013 rebuild byte-identical after every builder change.
+- **Firewall** (after the build was committed, before any outcome): 0 files changed and no planted text at all 32 cutoffs (the first built date, every print, 10-K and dividend date, the 10-Qs that move a guide, the Japan and East China 8-Ks, the split 8-K's date and the split day, the three themes' live dates and 2018-01-01: 314 to 524 dates each). The SBUX plants gain, for this range, the outlook-elsewhere words of every copied guide and the later vintage's theme readings (`firewall.py`, the SBUX block only); every split-adjusted and dividend fact public before a cutoff is copied into the later plants with absurd values as before. The cutoffs are: `2014-01-03 2014-01-24 2014-01-29 2014-04-25 2014-07-25 2014-09-24 2014-10-31 2014-11-17 2015-01-01 2015-01-23 2015-03-20 2015-04-09 2015-04-24 2015-07-24 2015-08-04 2015-10-30 2015-11-13 2015-12-12 2016-01-22 2016-04-22 2016-07-22 2016-11-04 2016-11-21 2017-01-27 2017-04-28 2017-05-03 2017-07-27 2017-07-28 2017-08-02 2017-11-03 2017-11-20 2018-01-01`.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 68, FAIR 22, RICH 120 of 210 dates; BUY 61, ACCUMULATE 31, WATCHLIST 92, AVOID 26.** CHEAP on every date of 2014 and to
+  2015-03-13, CHEAP and FAIR alternating around the split, FAIR from the Q2 FY15 print and RICH from 2015-06-26, RICH through fiscal 2016
+  but for the weeks after the Q4 FY16 print (CHEAP 2016-11-04, then FAIR to 2017-01-20 except RICH on 2016-12-09), and RICH on every date
+  from 2017-01-27. The price sits at 29-31x the current-year EPS across the range (29.6x FY14E on 2014-01-03, 30.7x FY15E on 2015-06-26,
+  29.4x FY16E on 2016-06-03, 29.2x FY17's EPS on 2017-12-29), while the ten-year window loses the 2000s' growth multiples year by year
+  (its 90th percentile 46x in 2014, 31x by late 2017; the price's percentile rising from 53 to 68-88).
+- **BEAR** is FY2008's -18.4%/yr ($0.87 to $0.71, the company's figures) to the Q4 FY17 print; from 2017-11-03, with FY2007 out of the ten
+  years, no year of FY08-FY17 falls, so BEAR is the 0% cap on the last 9 dates.
+
+How far each call moves the classes (the 210 dates rebuilt with one encoding changed and classified offline; no outcome consulted;
+`sens_sbux_1417.py`): **the frozen signals and the window are the largest calls:** every data signal at its XBULL value moves
+132 classes (RICH to FAIR 76, to CHEAP 36), at its BEAR value 74 (CHEAP to RICH 44); a five-year P/E window 72. Of this batch's own
+readings, **non-GAAP EPS from fiscal 2015** (the history, the Q4 years and the non-GAAP ranges) moves 25 classes and 51 tiers
+(2015-01-23 to 2016-12-09; CHEAP to FAIR 11, FAIR to RICH 10), the largest; FY2014 at GAAP moves 1 (2015-06-19); the FY2016 revenue guide
+with the 53rd week (12%), the Q2 FY17 words read as a withdrawal (1 tier), the bounds as points, no FY2015 margin step, the pending-deal
+revenue range unused and no dividend move none.
+
+Judgement calls that could carry hindsight:
+- GAAP from fiscal 2015 because the company's non-GAAP measure also removes the recurring Japan amortization (FY15 with its $0.26 Japan
+  gain); FY2014 at the company's figure (non-GAAP from FY2015 moves 25 classes; FY2014 at GAAP 1);
+- the FY2016 "approximately 10% on a 52 week basis" and the FY2017 "approximately 10% ... comparable 52-week year" read as the 52-week
+  figures rather than with or against the 53rd week (the 53rd week in, 0);
+- the releases' "no longer contain forward looking targets" read as no withdrawal, and the 10-Qs' outlook sentences read as guides (as a withdrawal, 0 classes and 1 tier);
+- "10% or greater", "10%+" and "in excess of" read as bounds (0); "flat to FY14" as a 0bp step (unused, 0); the pending Japan
+  deal in the FY2015 revenue range (unused, 0);
+- ECOMMERCE read as out of scope for a coffee retailer (untested: the SBUX engine has no theme factor);
+- the signals, still the FY2007 10-K's risk-factor growth rates, chosen in 2008 by a builder who knows the decade that followed;
+- the parts of the filings listed above as not read (a guide given only on a call or at an investor day would be missed).
+
+The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md` (the 2014-2017 section): hypotheses, never inputs.
+
 ## BMW (Bayerische Motoren Werke Aktiengesellschaft): the sixty-fourth ticker, in staging, built from 2016-03-18 (2008-2017 requested; every date before refused: data reachability)
 
 The BMW series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
