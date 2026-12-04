@@ -52925,6 +52925,155 @@ FY2022 range ($4.39-4.49) is already on the sheet, later 10-Ks may drop Item 6, 
 
 The hindsight results are in `staging/retrospective/AWK/FINDINGS.md` ("2018-2021"): hypotheses, never inputs.
 
+### AWK 2022-2026
+
+The coordinating session asked, for the owner, for AWK 2022-2026 on the same rules, AWK's last range. **All 256 weekly dates from
+2022-01-07 to 2026-11-27 are built** (the last complete week before the build, the other 2022-2026 batches' last date), none refused.
+Built in a new session without opening the 2008-2021 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files); any AWK
+profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and the root's live models is a 2026 analysis
+and was not read; the VMC, ETR and EIX batches are separate, and Essential Utilities, which the merger 8-Ks name, is another issuer.
+
+```bash
+python3 retro/tools/edgar.py index 1410636 <dir>
+python3 retro/tools/edgar.py fetch 1410636 <dir> --from 2022-01-01 --to 2026-11-27 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 retro/tools/edgar.py fetch 1410636 <dir> --from 2012-02-01 --to 2012-03-31 --forms 10-K   # for selftext.py's inherited words
+python3 retro/tools/edgar.py fetch 1410636 <dir> --from 2015-02-01 --to 2015-03-31 --forms 10-K   # (Terratec, Applied Water Management)
+python3 -I retro/generators/awk/gen_awk_2226.py --filings <dir>        # on the 2008-2021 sheet; appends, asserting it unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_awk_2226.json       # 372/372
+python3 retro/build_awk.py --weekly 2008-01-01 2009-12-31              # regression: the 672 earlier models byte for byte
+python3 retro/build_awk.py --weekly 2010-01-01 2013-12-31
+python3 retro/build_awk.py --weekly 2014-01-01 2017-12-31
+python3 retro/build_awk.py --weekly 2018-01-01 2021-12-31
+python3 retro/build_awk.py --weekly 2022-01-01 2026-11-27              # 256 built
+python3 retro/build_awk.py --gate-md
+python3 retro/generators/awk/controls_awk.py 2022-01-01 2023-08-31     # the controls, in three parts run side by side
+python3 retro/generators/awk/controls_awk.py 2023-09-01 2025-03-31
+python3 retro/generators/awk/controls_awk.py 2025-04-01 2026-11-27
+python3 retro/generators/awk/sens_awk_2226.py <scratch>                # the sensitivity below
+for c in 2022-01-01 2022-02-17 2022-11-01 2023-02-16 2023-11-02 2024-02-15 2024-10-31 2025-02-20 2025-10-30 2026-02-19 \
+         2026-10-29 2026-11-28; do python3 retro/tools/firewall.py $c AWK; done
+```
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-04 (no contact address; the owner's email was not used). Read, by the session's model directly with no
+delegated transcription: the FY2021-FY2025 10-Ks (the statements of operations, the MD&A's selected financial data and segment tables,
+the business and risk-factor words read for every live theme), the 20 earnings releases from Q4 2021 to Q3 2026 (each statement of
+operations, the guidance paragraphs, the 2026 adjusted-EPS reconciliations, the dividend sentences), the May 2022 investor presentation
+8-K, and every other 8-K of the range by its items and exhibits (97, `adds_nothing`); the 10-Qs only to confirm each Q1 10-Q shares its
+release's published day (the dividend's first statement). Source ids `AW102`-`AW127`; 372 strings checked with `verbatim.py`, each
+against its own filing (372/372). Decided before any 2022-2026 outcome was computed:
+
+- **The vintages.** The FY2021-FY2025 10-Ks print no Item 6 table ("ITEM 6. [RESERVED]" from the FY2022 10-K), so each vintage takes its
+  statements of operations' three years (operating revenues, operation and maintenance, operating income, interest, pre-tax income, the
+  provision, net income, diluted EPS and shares) and carries the seven earlier years from the latest earlier vintage (`carried_from`,
+  `statement_years`), the ten fiscal years to the latest one. The FY2021-FY2024 10-Ks' MD&A still prints a five-year "Selected Financial
+  Data" table (revenue, net income and EPS only): each of its years outside the statements is asserted equal to the carried figure.
+  The FY2021 10-K reclassifies the 2019 loss on the sale of Keystone from operating expenses to other income, so 2019's operating income
+  is $1,214M from that vintage, as published (`keystone_note`; no model reads 2019's operating income).
+- **Interest, net.** From Q4 2021 the statements print "Interest expense" and "Interest income" where they printed "Interest, net"; the
+  frozen interest line is their sum, the same netted figure (the FY2021 10-K's 2019-2020 asserted equal to the FY2020 10-K's "Interest, net"). The
+  interest income on the Homeowner Services Group seller note (from 2022 to its repayment on 2026-02-13) is in it as published, so the
+  interest gap runs -16.7pp to +6.8pp in 2022-2024 and +9.0pp to +20.9pp from 2025 as the note's interest ends and borrowing grows.
+- **EPS: diluted EPS at the company's figure excluding only listed one-offs where a filing prints it per share (the ACN rule, as decided
+  in 2008).** **FY2021 $4.25** before the gain on the sale of the Homeowner Services Group (closed 2021-12-09), net of the $0.19
+  contribution to the American Water Charitable Foundation from its proceeds (GAAP $6.95; the gain's $2.70 exceeds half the year without
+  it, so the GAAP year would fail the mirror of the AAPL FY2002 test: the company's figure is the year, in every vintage that holds it);
+  **FY2022 $4.51, FY2023 $4.90 and FY2024 $5.39 GAAP**, as the releases' other figures remove recurring items (the weather-normalized
+  EPS; from 2024 the figures also excluding the incremental interest on the amended HOS seller note, which recurs in each year of its
+  term: the 2020 reading of a measure that removes a recurring item); **FY2025 $5.74** without the transaction costs of the pending merger
+  with Essential Utilities ($0.05; GAAP $5.69; the release's adjusted $5.64 also removes the note's interest, unused). The 2022 gains on
+  the sales of the New York and Michigan operations ($19M) are in FY2022 as published (no figure without them). A print's EPS shown is
+  GAAP: the 2026 releases' reconciliations also remove the weather estimate and the note's interest (each line classified, asserted).
+- **The EPS guides** (the latest numeric range's midpoint), every year with a range: FY2022 $4.39-4.49 (on the sheet from the Q3 2021
+  release, affirmed by every release and the May 2022 investor presentation); FY2023 $4.72-4.82; FY2024 $5.10-5.20, raised to $5.20-5.30
+  by the Q4 2023 release for the amended seller note's interest (GAAP basis, used), narrowed to $5.25-5.30; FY2025 $5.65-5.75, narrowed
+  to $5.70-5.75 (the ranges excluding the note's interest, $5.15-5.20 and $5.55-5.65, shown only: `adjusted_range`). "On a weather-normalized
+  basis" is read as the normal-weather assumption every AWK range since 2010 has stated, not an item removed (decided here). **FY2026:**
+  the Q3 2025 release's $6.02-6.12 assumes the HOS note repaid around the year-end and excludes only the merger's transaction expenses (a
+  listed one-off: a field, the 2017 encoding); from the Q4 2025 release the company restates it as an adjusted, non-GAAP range that also
+  leaves out the note's incremental interest to its repayment on 2026-02-13 (an item read as recurring in 2024-2025), with no GAAP range,
+  so those ranges (affirmed $6.02-6.12, narrowed to $6.07-6.12 by the Q3 2026 release) give no field and the Q3 2025 range stands
+  (`eps_adjusted_only`, new in `build_awk.py`; the TMO, MMM and LLY adjusted-only rule; no class either way, below). The standalone
+  FY2027 range of the Q3 2026 release ($6.53-6.63) is on the sheet, no field. No filing withdrew a range.
+- **No revenue or margin guide in numbers** in any filing of the range (asserted on the words; the capital plans and long-term EPS growth
+  targets are components and words), so BASE is still the latest quarter's operating revenue growth as reported plus the net share
+  change (the 2023 offering of 12,650,000 shares and the equity forwards reach it through the diluted counts), and there is no guided
+  margin step.
+- **Prints.** Each release's statement of operations, the year-ago quarter as it shows it; millions; every release after the close. No
+  statement prints an impairment line; every other listed item stays in the margins and the O&M gap as published (the frozen
+  definition): the HOS gain ($747M) in Q4 2021's pre-tax income and Q4 2022's year-ago quarter (+7,440bp, then -7,489bp, each beyond
+  the thresholds), the $19M Q4 2022 gain, the merger's transaction costs from Q4 2025. Each Q4 release and its 10-K share their published
+  date (asserted), so no `fy_actual` extension shows; the displayed pre-tax margin check of FY2021 (2022-02-17 to 2023-02-16) is the
+  year's 41.7% with the gain, as the frozen definition reads it (display only).
+- **Dividends,** each rate from the Q1 release that first states it as declared: $0.655 (2022-04-28), $0.7075 (2023-04-27), $0.765
+  (2024-05-02), $0.8275 (2025-05-01), $0.895 (2026-04-30).
+- **Durability: DURABLE, risk 2.** No 10-K of the range uses "cyclical" (asserted); the "why" quotes each vintage's metering, weather and
+  regulation sentences.
+- **Themes.** GENAI (live 2022-11-30) and GLP1 (2023-08-08) join the seven earlier themes; every 10-K of the range is read for all nine
+  (`theme_reads`), all out of scope, the watch list empty: "offshore", "e-commerce", "streaming", "electric vehicle", "cryptocurrency",
+  "blockchain", "bitcoin", "digital currency", "climate change", "generative", "machine learning", "GLP-1", "obesity" and "weight loss"
+  absent and "AI" absent as a word (asserted); each 10-K's one "outsource" is American Water's own use of vendors; the FY2024-FY2025
+  10-Ks' cloud words are its own "cloud-based systems"; the FY2021 10-K's one "artificial intelligence" is among the technologies American
+  Water itself seeks to adopt (none from the FY2022 10-K); every "crypto" is cryptosporidium; ENERGY_TRANSITION as before (no reserves or
+  refinery; the greenhouse gas words its own emission goals). "Nexus Water Group" joins the anachronism list (2025-05-20).
+- **Pending and closed deals.** The New York (2022-01-01) and Michigan sales, the Butler Area Sewer Authority (2024), Granite City and
+  Nexus Water (2026-06-01) acquisitions are in the figures as published; the merger with Essential Utilities (agreed 2025-10-27, approved
+  by the shareholders on 2026-02-10, pending through the range) is text, the company's accretion words no field. American Water Works
+  Company, Inc., NYSE: AWK on every date; Yahoo records no split or distribution (asserted by the builder).
+- **Builder changes** (`build_awk.py`; the 672 earlier models rebuild byte for byte): `LAST_BUILT` 2026-11-27, GENAI and GLP1 in
+  `LIVE_READ`, the `eps_adjusted_only` guide kind and its words in the guide line and the EPS label.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_awk.py`, in three parts): 58 of 58 change no model dated before their publication; 54 change the first
+  weekly date on or after it, 3 are inert by design (the FY2023, FY2024 and FY2025 ranges given before their year is current and
+  affirmed by the next release before it becomes so), and the FY2026 range of the Q3 2025 release changes the 41 dates from the Q4 2025
+  print (when FY2026 becomes current), not the first date after its own publication.
+- **Leak scans:** `leak_scan.py --from 2022-01-01` 67,842 (model, later token) pairs, 0 hits, positive control 256 of 256;
+  `forward_refs.py` 0 forward references (181 facts; a first draft's one, a year in the merger 8-K's `adds_nothing` reason, was rewritten
+  before any build was committed); `selftext.py` 0 misses (890 tokens, 140 filings, "MD&A" allowed as a method word; the FY2011 and FY2014
+  10-Ks fetched for the notes' inherited names).
+- **Years after the as-of date:** `retro_tool run` passes on all 256; 13 dates (2025-08-01 to 2025-10-24) carry a false calendar-year
+  warning, the year's revenue estimate `FY_REVENUE_B = 5.2039` read as the year 2039 (no year after the as-of date in any text). The
+  256 runs were made in one process with the index rebuilt once at the end (`run` rebuilds `staging/retrospective/index.json` on every
+  call, which is slow and unsafe in parallel), so the per-date checks are `run`'s own.
+- **Firewall** (run after the build was committed, before any outcome): FIREWALL_RESULT.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 176, RICH 65, FAIR 15.** Legacy tiers BUY 174, AVOID 52, WATCHLIST 17, ACCUMULATE 13.
+- **The class follows the guided multiple against the stock's own ten-year window, whose median rises as 2012-2016 leave it.** The price
+  sits at 28.7-41.0x the guide's midpoint in 2022 (the window's median 25.3-26.7x, the 61st-97th percentile: RICH on 65 dates, FAIR on 3
+  in October 2022), 24.3-35.8x in 2023 (median 26.7-27.9x; FAIR from late April, CHEAP from 2023-07-28), and 22.2-28.1x, 22.4-26.0x and
+  20.3-25.3x in 2024-2026 against a median of 27.3-27.9x (the 0th-51st percentile): CHEAP on all 175 dates from 2023-07-28. BEAR is the
+  0% cap (no year of the history falls on the company's figures), XBULL the best two-year run, BASE the latest quarter's revenue growth
+  less dilution.
+
+Sensitivity (each call changed alone, the 256 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_awk_2226.py`):
+- **FY2021 at GAAP $6.95** (the HOS gain in): 87 classes (CHEAP to FAIR 51, to RICH 23; FAIR to RICH 12; RICH to FAIR 1), 191 tiers,
+  2022-10-21 to 2026-11-27: the batch's largest call (BEAR becomes FY2021-FY2022's fall);
+- **every signal at its BEAR value:** 86 classes (CHEAP to RICH 65, FAIR to RICH 15, CHEAP to FAIR 6), no tier; **at its XBULL value:** 25
+  (RICH or FAIR to FAIR or CHEAP, 2022-06 to 2023-07), no tier;
+- **no EPS guide for 2022-2026** (the last full year's EPS stands): 23 classes, 39 tiers (2023-05 to 2024-10);
+- **FY2025 at GAAP**, **the 2026 adjusted ranges as fields**, **no FY2026 guide at all**, **the 2024-2025 ranges excluding the note's
+  interest:** 0 classes, 0 tiers each;
+- **the Q4 2021-Q4 2023 prints without the gains on the sales of businesses:** 1 class; **no net share change in BASE:** 1 class.
+
+Judgement calls that could carry hindsight:
+- the HOS gain read as a one-off and the company's $4.25 used for FY2021 (87 classes at GAAP), by a builder who knows how the years
+  turned out;
+- the weather-normalized ranges read as normal-weather forecasts, and the HOS note's incremental interest read as recurring (the 2024
+  and 2025 figures without it unused, the GAAP-basis ranges used);
+- the Q3 2025 FY2026 range kept as the field while the later adjusted 2026 ranges give none (no class either way);
+- FY2025 at the company's figure without the merger costs (no class either way);
+- the prints' margins kept as published under the frozen definition, the HOS gain in Q4 2021 and Q4 2022;
+- DURABLE with no theme covering a water utility; GENAI and GLP1 read on the absence of their words;
+- the signals and their rule-T thresholds, frozen from 2008.
+
+**The series is complete** to 2026-11-27 (AWK's last range). The builder refuses any date after `LAST_BUILT`; the merger with Essential
+Utilities, if it closes, would change the company's scope from its closing date.
+
+The hindsight results are in `staging/retrospective/AWK/FINDINGS.md` ("2022-2026"): hypotheses, never inputs.
+
 ## ETR (Entergy Corporation): the sixty-seventh ticker, in staging, 2008-2009
 
 The ETR series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
