@@ -48644,6 +48644,164 @@ batch starts with the Q4 2017 release and its audited-statements 8-K, then the F
 this sheet unchanged; `gen_pm_1417.py`'s anchors (the statement labels without regard to case, the forecast heading or bullet, the volume
 table's cigarettes row) are the place to start if the layout changes again.
 
+### PM 2018-2021: each Q4 release's year until the 10-K, the 2018 release layout, one-sided EPS bounds and the 2020 withdrawal, the net revenue growth guides as BASE, the RBH deconsolidation as published, EV and CRYPTO read on the filings
+
+On 2026-12-03 the coordinating session asked, for the owner, for PM's weekly dates from 2018-01-01 to 2021-12-31 on the same rules.
+**All 209 are built (2018-01-05 to 2021-12-31), none refused**; the 2008-2017 regression rebuild leaves `git status` clean, and the
+three earlier generators' `--check` still reproduce their sheets byte for byte (`gen_pm_1417.py`'s check now cuts the sheet at 2017).
+Built in a new session without opening the 2008-2017 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files);
+the live `pm_signal_model.py`, any PM profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json`
+were not read; no other ticker's facts entered (the other tickers of this batch, MNST, PG, SBUX, BMW and DOW, are separate, and Altria,
+named in PMI's filings for the 2019 merger talks and the U.S. IQOS licence, is never a source).
+
+```bash
+python3 retro/tools/edgar.py fetch 1413329 <dir> --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K
+python3 -I retro/generators/pm/gen_pm_1821.py --filings <dir>                       # appends 2018-2021 (--check compares)
+python3 -I retro/generators/pm/gen_pm_1417.py --filings <dir> --check               # still byte for byte (its check now cuts the sheet at 2017)
+python3 -I retro/tools/verbatim.py <dir>/checklist_pm_1821.json                     # 446/446
+python3 retro/build_pm.py --weekly 2018-01-01 2021-12-31                            # 209 built
+python3 retro/build_pm.py --gate-md                                                 # GATE.md: 732 dates, 13 refused (all 2008)
+python3 retro/generators/pm/controls_pm.py --from 2017-10-01 --facts-after 2017-12-31   # 125 controls on 222 dates
+python3 retro/generators/pm/sens_pm_1821.py <scratch>
+```
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-03 (no contact address; the owner's email was not used). Read by the session's model directly, no delegated
+transcription: the sixteen earnings releases from Q4 2017 to Q3 2021 (each statement of earnings, the net revenues currency schedule,
+the shipment volume table, the EPS schedule's share counts, the Q4 releases' adjusted-EPS reconciliation of the year and segment net
+revenues, the full-year forecast and its assumptions), the FY2017-FY2020 10-Ks (Item 6, the statements, the EPS note; the business
+words, risk factor headings and the words the live themes name), and every other 8-K of 2018-2021 by its item text and exhibits. The
+10-Qs were not read (the releases print every figure used). The fact sheet is appended by `gen_pm_1821.py`, which reads each figure from
+its labelled row, computes every rate, margin and test, asserts every identity and quotation, and asserts every 2008-2017 fact
+unchanged. Source ids `PM97`-`PM134`. Decided on 2026-12-03, before any 2018-2021 outcome was computed:
+
+- **Release timing and vintages.** From the Q4 2017 release no 8-K of audited statements accompanies the Q4 release (2014-2017's
+  vintage of its own), so each Q4 release's full year extends the latest vintage until the 10-K (the 2008 encoding, `fy_actual`):
+  the Q4 2017 release (2018-02-08) until the FY2017 10-K (2018-02-13), one weekly date (2018-02-09); the Q4 2018 release and 10-K the
+  same day (2019-02-07, 13:03 and 15:09 ET, during the session); the Q4 2019 release (2020-02-06) and the 10-K before the next open; the
+  Q4 2020 release (2021-02-04, 10:32 ET, during the session) until the 10-K accepted after the close on 2021-02-09 (dated 2021-02-10),
+  one weekly date (2021-02-05). Every other release before the open (09:02-09:13 ET), so each print is dated its release day and its
+  week's date is the next trading day. With a Q4 print's year the history keeps the ten fiscal years to the latest one (new in
+  `build_pm.py`; no earlier model moves). The four 10-Ks keep Item 6's five years (FY2018-FY2020: revenues including excise taxes, net
+  revenues, operating income, net earnings and EPS only, so the latest year's pre-tax income and tax come from the statements); no year's
+  EPS or net revenues is restated (asserted against the earlier vintages), while the FY2018 10-K's operating income for 2014-2017 is on
+  ASU 2017-07 (pension costs other than service cost below operating income), as published.
+- **The 2018 release layout.** From the Q1 2018 release the statement of earnings is a schedule of its own, with revenues as
+  "Revenues including Excise Taxes" and "Net Revenues" net of them (ASC 606, applied retrospectively), the quarter's cells left of the
+  row label and the year to date's right of it (`mrow`); the currency is the "Total PMI" row of the net revenues currency schedule
+  (checked against its own total and its stated growth excluding currency), and the opex signal reads "Marketing, administration and
+  research costs" alone (general corporate expenses are inside it; the footnote that said so is gone). The year-ago columns are each
+  release's own (the 8-K of 2018-03-23's recast 2016-2017 schedules, "not a restatement", adds nothing).
+- **EPS: GAAP diluted EPS (two-class method), each year from the latest filing that reports it:** FY17 $3.88, FY18 $5.08, FY19 $4.61,
+  FY20 $5.16. Every year passes the AAPL FY2002 test and its mirror on the items each Q4 release's adjusted-EPS reconciliation lists
+  (per share times the year's diluted shares): 2017's tax items (the Tax Cuts and Jobs Act) $1,305M against $6,035M; 2018 $31M; 2019
+  $996M of charges (asset impairment and exit costs, the Canadian tobacco litigation-related expense, the loss on deconsolidation of RBH,
+  the Russia excise and VAT audit charge) and $93M of benefits against $7,185M; 2020 $187M and $171M against $8,056M. The company's
+  adjusted EPS ($4.72, $5.10, $5.19, $5.17) removes asset impairment and exit costs among its items, which PMI books in most years, so
+  GAAP stands as in 2010-2017 (FY2017's adjusted figure removes only the tax items, as that year booked no impairment: kept at GAAP on
+  the measure's definition, the batch's EPS call; sensitivity below).
+- **Current-FY EPS: the latest reported diluted EPS forecast, a range's midpoint or a point** ('approximately $X', 'around $X': the
+  8-Ks of 2019-12-03, $4.55, and 2020-12-02, $5.08), at prevailing exchange rates with what it includes, the 8-K revisions replacing the
+  print's (`guides`: 2018-05-09, 2018-09-27, 2019-12-03, 2020-09-10, 2020-12-02, 2021-12-01). **New: a forecast stated as a one-sided
+  bound gives no field** ('at least $5.37' for 2019 from the Q4 2018 release, then the 8-Ks of 2019-03-04 and 2019-03-25 and the Q1-Q3
+  2019 releases down to 'at least $4.53' on 2019-11-04; 'at least $5.50' for 2020 from the Q4 2019 release; `eps_bound`, the UNH, SYK,
+  MMM and IBM bound rule), and the Q1 2020 release's "PMI is therefore withdrawing its 2020 reported diluted EPS forecast" gives none
+  (`withdrawn`, the SPGI, UNH and MMM encoding, new in `build_pm.py`), so the last full year's EPS stands (the rollover rule): FY18's
+  $5.08 from 2019-02-08 to 2019-11-29 and FY19's $4.61 from 2020-02-07 to 2020-07-17. Eight 8-Ks reaffirm the forecast in force in words
+  (each asserted to restate it; the 8-K of 2021-06-08 restates the adjusted range, noted, and the reported range stands).
+- **BASE. New: the forecast's net revenue growth assumption feeds BASE where it is a range or a point** (`rev_growth`, method r2's
+  fiscal-year revenue guide, the AXP, WM and MMM growth-guide rule; until 2017 PMI's assumptions were one-sided bounds): FY2018
+  "Currency-neutral net revenue growth of approximately 8.0%" (Q1 2018), 3% to 4% (Q2 2018), approximately 3% (the 8-K of 2018-09-27
+  and Q3 2018); FY2020 approximately 5% on a like-for-like basis (Q4 2019, until the withdrawal); FY2021 4% to 7%, 5% to 7%, then
+  "Adjusted net revenue growth" of 6% to 7% and 6.5% to 7% on an organic basis (Q2 and Q3 2021: the adjusted figure leaves out the
+  Saudi Arabia customs assessment, the only figure given, used as published). Each growth is used as stated (like-for-like against the
+  2018-2019 base without RBH; organic excluding currency and acquisitions). Bounds ("over 8.0%", "at least 5.0%", "at least 6%") and
+  words ("a ... decline in the low single digits", 2020) are text (`revenue_words`); where no field is in force, BASE is the latest
+  quarter's net revenue growth excluding currency from the currency schedule (-9.5% to +8.3%), plus the net buyback from the diluted
+  share counts. No margin guide in numbers.
+- **Signals and rule T unchanged** (frozen from 2008-04-04); the volume signal stays the cigarettes' "Total PMI" row (-17.6% to +3.2%),
+  the cigarettes and heated tobacco units together display only.
+- **Deals.** Rothmans, Benson & Hedges, deconsolidated on 2019-03-22 under the CCAA, and the 2021 acquisitions (Fertin Pharma, OtiTopic;
+  the Vectura tender offer) are in the figures as each release publishes them; like-for-like and pro forma figures are unused except as
+  a guide states its growth; the Altria merger talks (8-Ks of 2019-08-27 and 2019-09-25) are text in `adds_nothing`.
+- **Dividends** from the Q3 release that first states each increase: $1.14 (2018-10-18), $1.17 (2019-10-17), $1.20 (2020-10-20), $1.25
+  (2021-10-19). **Repurchases** are text: "No share repurchases" in each forecast of 2018-2021, then the 8-K of 2021-06-11's program of
+  up to $7 billion over three years (`buyback_programs`).
+- **Names.** Philip Morris International Inc., NYSE: PM on every date; Yahoo records no split or distribution to 2021, so the close is as
+  traded. Product names of the range join the anachronism list with the first 2018-2021 filing that names them: IQOS 3 (2018-10-18),
+  HEETS Creations (2020-04-21), lil SOLID and HEETS Dimensions (2020-10-20), IQOS ILUMA (2021-02-10), OtiTopic (2021-08-10); the list's
+  VEEV, Fertin, Vectura and TEREA dates match the filings read. No model quotes them.
+- **Durability: DURABLE, risk 2.** No 10-K of FY2017-FY2020 contains "cyclical" (asserted). The business sentence is each vintage's own
+  (from the FY2018 10-K "We are a leading international tobacco company engaged in the manufacture and sale of cigarettes, smoke-free
+  products ..."). **The live themes are read on each 10-K's words** (`theme_reads`, text only): CLOUD out of scope (only the FY2019
+  10-K names the cloud, in an accounting standard it adopted); ECOMMERCE out of scope (e-commerce only as PMI's own channel, "Our own
+  brand retail and e-commerce infrastructures for our RRP products and accessories", and marketing program); STREAMING out of scope;
+  ENERGY_TRANSITION out of scope (its climate words are its own leaf costs); **EV** (live 2020-01-01) and **CRYPTO** (live 2020-10-21) out
+  of scope, no 10-K containing "electric vehicle", "crypto", "blockchain", "bitcoin" or "digital currency" (asserted; the 10-Ks'
+  "electronic devices" are PMI's own heated tobacco and e-vapor products). OFFSHORE as before. The watch list stays empty.
+- **Adds nothing:** 51 other 8-Ks (officers, directors, votes, by-laws, notes, credit agreements, the recast schedules, the merger
+  talks, the 2020 conference with a quarter's guide only, the acquisitions and tender-offer announcements), each with its reason.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_pm.py`, extended with each guide's net revenue range or point and each bound's or withdrawal's words, `--to`
+  now 2021-12-31): 125 of 125 on the 222 dates from 2017-10-06, none changing a model before its fact; five are inert by design
+  (the Q4 2018 and Q4 2019 releases' full years, carried by a 10-K public before the next weekly date, and the FY2017 and FY2018 10-Ks'
+  EV and CRYPTO readings, superseded before either theme went live).
+- **Leak scans** from 2018-01-01: `leak_scan.py` 93,901 pairs, 0 hits (positive control 209 of 209); `forward_refs.py` 0 forward
+  references (159 facts); `selftext.py` 0 misses (758 tokens) with "MD&A", "TV" and "ENERGY" allowed as method words.
+- **Years after the as-of date:** none other than FY labels; `retro_tool run` passes on all 209, 57 with a false calendar-year warning
+  (the FY2008 diluted share count, 2,076 million, read as a year, while 2008 is in the share history; the earlier batches' precedent).
+  The runs were made with the index rebuilt once at the end rather than after each date (the same `cmd_run`, its point-in-time and
+  price checks; a 54,000-entry staging index made each rebuild take half a minute).
+- **Firewall** (run after this section was committed, before any outcome; the PM block now also plants an 8-K forecast with a one-sided
+  bound and a net revenue growth guide, and the EV and CRYPTO readings): at the 18 cutoffs 2018-02-09, 2018-02-14, 2018-04-20,
+  2018-09-28, 2019-02-08, 2019-03-05, 2019-03-26, 2019-12-04, 2020-02-07, 2020-04-22, 2020-07-22, 2020-12-03, 2021-02-05, 2021-02-11,
+  2021-06-12, 2021-10-20, 2021-12-02 and 2022-01-01, 0 refusals changed and 0 model files changed, no planted text (515 to 719 models
+  each). 17 exit 0; at 2020-12-03 the gate control moves 7 of its 8 dates (the 8th, 2021-02-05, passes the gate on the Q4 2020
+  release's own year whatever the planted vintage says, the same vacuity as 2014-2017's Q4 cutoffs), so the firewall exits 1 on its
+  control only.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 77, CHEAP 76, FAIR 56 of 209 dates** (2018: FAIR 22, CHEAP 17, RICH 13; 2019: RICH 34, CHEAP 12, FAIR 6; 2020: RICH 29,
+  CHEAP 20, FAIR 4; 2021: CHEAP 27, FAIR 24, RICH 1). Legacy tiers WATCHLIST 66, ACCUMULATE 59, BUY 54, AVOID 30. Robustness: one class
+  across all eight variants on 49 dates only.
+- **The multiple sits near the window's median, so BASE and the signals decide.** The window now holds ten years (from 2018-02-23),
+  median 17.0x to 17.6x, while the price over the current-year EPS runs 13.3x to 23.1x (the 6th to 94th percentile). BEAR is FY2017's
+  -13.4%/yr on every date. BASE runs from -9.5% (Q2 2020's growth excluding currency, while the 2020 assumption was words) to +18.8%
+  (Q4 2017's, on the ten weekly dates before the first 2018 point), plus a net buyback term of +1.4% to +3.3%/yr drawn from the
+  ten-year share counts (2,076 million in 2008 to 1,558 million in 2020), though PMI bought back no shares in the range. BASE sorts the classes: of the 77 RICH dates 62 have
+  a forward revenue growth under 5% (25 at or under 0%), of the 76 CHEAP dates 63 have 5% or more.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline; no outcome consulted; `sens_pm_1821.py`):
+- **every signal at its BEAR value:** 123 classes (CHEAP to RICH 63, FAIR to RICH 56); **at XBULL:** 90 classes;
+- **no buyback term** (one share count): 37 classes, 42 tiers;
+- **FY2017 at the company's adjusted $4.72** (without the tax items): 20 classes, 70 tiers (the batch's largest EPS call); **FY2019 at
+  its adjusted $5.19:** 10 classes, 22 tiers; both: 25 classes;
+- **the net revenue growth guides unused** (BASE the latest quarter): 18 classes, 36 tiers (the batch's new encoding);
+- **the 'at least' bounds read as points:** 7 classes, 29 tiers; **volume on cigarettes and heated tobacco units:** 7 classes;
+- **BASE on reported growth** (currency in): 5 classes; **the 8-K revisions unused:** 2 classes, 11 tiers; **the Q1 2020 withdrawal
+  unread** (the Q4 2019 bound and 5% standing): 1 class, 5 tiers.
+- A five-year P/E window was not tested in this batch.
+
+Judgement calls that could carry hindsight:
+- the signals and their 2004-2007 rule-T thresholds, frozen in 2008 by a builder who knew the period (123 classes at BEAR, 90 at XBULL),
+  and the volume signal kept on cigarettes when heated tobacco units grow (7 classes);
+- GAAP EPS while the company's adjusted EPS removes asset impairment and exit costs, kept for FY2017 too, whose adjusted figure removes
+  only the Tax Cuts and Jobs Act items (20 classes);
+- the net revenue growth assumptions read as BASE where a range or point (new; 18 classes), as stated on their own bases (like-for-like,
+  organic, adjusted for the Saudi customs assessment);
+- the 'at least' EPS forecasts read as bounds with no field and the 2020 withdrawal read as voiding the year's fields (7 and 1 classes);
+- the points ('approximately', 'around') read as one-value ranges; the reaffirmations as words;
+- the buyback term from the 2008-2014 share counts in years with no repurchases (37 classes; the method's rule, not tuned);
+- the live themes out of scope on each 10-K's words (EV and CRYPTO on their absence), DURABLE with no registry theme covering tobacco
+  regulation or heated tobacco;
+- the non-earnings 8-Ks read by their item text and exhibits for guided numbers only; the 10-Qs not read.
+
+**Ready to extend.** `LAST_BUILT` is 2021-12-31 and the builder refuses later dates; the sheet's lists stay in date order. A 2022-2026
+batch starts with the Q4 2021 release (its year until the FY2021 10-K, which may reserve Item 6: three statement years, the rest
+carried), appended by a `gen_pm_2226.py` that asserts this sheet unchanged; `gen_pm_1821.py`'s `mrow`, `fx_schedule`, `guide` and
+`year_groups` are the place to start. Swedish Match (2022) and any distribution or split Yahoo records need their encodings first.
+
 ## DOW (Dow Inc.): the sixty-fifth ticker, in staging, built from 2019-07-26 (to 2026-11-27 so far)
 
 The DOW series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

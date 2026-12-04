@@ -128,3 +128,45 @@ What the outcomes suggest (hypotheses only):
 - **A hypothesis to test on other ranges, never to fold back:** a window that starts at a crisis-era listing biases the percentile
   toward RICH for years after; whether a stock's own short window misprices a defensive franchise is a question for a new method
   version, with the reason recorded, not a change to this one.
+
+## PM 2018-2021 (HINDSIGHT: hypotheses, never inputs)
+
+Written after the 2018-2021 build, its validation, controls, scans and firewall were committed (retro/README.md, "PM 2018-2021"), from
+the 209 `outcome.json` files of 2018-01-05 to 2021-12-31 (computed 2026-12-03, serially, after the firewall, every price file checked to
+parse). The 2008-2017 sections above were not opened while building this range. Tables from
+`python3 retro/generators/pm/findings_tables.py --from 2018-01-01 --to 2021-12-31` (medians; "vs SPY" is the excess over SPY's total
+return; horizons past the last price are left out).
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 76 | +16.1 | +2.5 | +22.9 | +6.7 | +43.8 | -6.6 | +10.3 | -25.8 | 56/76 |
+| FAIR | 56 | +2.1 | -1.1 | +6.6 | -4.4 | +32.1 | -12.5 | -3.5 | -29.5 | 27/56 |
+| RICH | 77 | +1.1 | -13.3 | +23.9 | -25.1 | +34.7 | -3.2 | +7.6 | -33.1 | 47/77 |
+| 2018 H1 | 26 | -7.2 | -13.9 | -6.7 | -18.4 | +4.2 | -50.9 | -17.6 | -39.3 | 7/26 |
+| 2018 H2 | 26 | +2.5 | -7.2 | +2.8 | -20.9 | +33.2 | -29.8 | -6.3 | -34.7 | 15/26 |
+| 2019 H1 | 26 | -2.5 | -8.6 | +22.4 | -25.6 | +42.0 | -18.9 | -5.8 | -33.1 | 16/26 |
+| 2019 H2 | 26 | +0.3 | -14.6 | +30.9 | -24.5 | +35.3 | +0.6 | +10.3 | -33.1 | 18/26 |
+| 2020 H1 | 26 | +26.8 | -16.0 | +45.4 | -6.3 | +45.6 | +2.7 | +29.9 | -20.6 | 19/26 |
+| 2020 H2 | 27 | +34.3 | +0.3 | +35.3 | +16.1 | +42.4 | +5.4 | +26.8 | -25.8 | 8/27 |
+| 2021 H1 | 25 | +15.3 | +11.5 | +17.8 | +16.1 | +21.1 | -11.2 | +8.0 | -25.8 | 21/25 |
+| 2021 H2 | 27 | +2.1 | +10.2 | +7.3 | +4.9 | +38.1 | +6.2 | -0.2 | -25.8 | 26/27 |
+| all | 209 | +5.1 | -4.5 | +19.6 | -9.9 | +35.5 | -7.7 | +3.8 | -33.1 | 130/209 |
+
+2-year scenario landing by class: CHEAP BASE 47, BEAR 21, BULL 8; FAIR BASE 36, BEAR 12, BULL 8; RICH BASE 51, BULL 24, BEAR 2. Legacy
+tiers, median 2-year excess over SPY: BUY (54 dates) +7.3%, ACCUMULATE (59) -0.2%, WATCHLIST (66) -19.0%, AVOID (30) -30.1%. By year,
+median 2-year excess: 2018 RICH -34.4%, FAIR -19.0%, CHEAP -15.8%; 2019 RICH -28.1%, FAIR -24.5%, CHEAP -15.4%; 2020 CHEAP +20.5%,
+RICH +6.4% (FAIR 4 dates); 2021 CHEAP +12.5%, FAIR +3.1%.
+
+What the outcomes suggest (hypotheses only):
+- **The ordering held within each year, not across them.** In every year CHEAP beat RICH over two years (by 12-19 points in 2018-2019,
+  14 in 2020), and the legacy tiers ranked in order (BUY +7.3% to AVOID -30.1%). But the level was the period's: every class of
+  2018-2019 trailed SPY, every class of 2020-2021 led it, so the hit rate (130 of 209) mixes a working ranking with a market regime the
+  classes did not see.
+- **BASE did most of the sorting.** With the multiple near the window's median, the classes followed the forward revenue term (the
+  2018 guides, the quarters' growth); RICH dates sat on weak or negative BASE and trailed SPY by 25 points at two years, CHEAP dates on
+  strong BASE led it by 7. Whether the forecasts' net revenue assumptions (new in this batch) carried that is testable only offline
+  (sensitivity: 18 classes move without them); not to be folded back.
+- **The bounds and the withdrawal produced the clearest misses.** 2019's dates, priced on FY18's .08 while every 2019 forecast was
+  "at least", were RICH on 34 of 52 and trailed SPY by 28 points; the CHEAP calls of 2020 that came on FY19's .61 after the
+  withdrawal and on the depressed Q2 2020 price rebounded strongly. A hypothesis for other tickers with one-sided guidance, never a
+  rule change here.

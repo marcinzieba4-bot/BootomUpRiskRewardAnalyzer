@@ -2016,7 +2016,7 @@ touching either directory.
   (the fee, the margin step, GENAI) 0; a first-draft text leak (the Figma termination in the Q4 FY23 guide's note) was caught by
   `forward_refs.py` and fixed before any commit; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "ADBE 2022-2026").
-  PM (Philip Morris International Inc., NYSE: PM, CIK 1413329), the sixtieth ticker, sits in `staging/retrospective/PM` (from its 2008 listing: 2008-04-04 to 2017-12-31 so far),
+  PM (Philip Morris International Inc., NYSE: PM, CIK 1413329), the sixtieth ticker, sits in `staging/retrospective/PM` (from its 2008 listing: 2008-04-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the PYPL machinery (`build_pm.py`
   with its gate, `pm_engine.py.tmpl`, `retro/generators/pm/`); Altria distributed PMI on 2008-03-28 and the stock traded regular way from
   2008-03-31 (Yahoo's when-issued days from 2008-03-17 unread), so the 13 weekly dates of 2008-01-04 to 2008-03-28 are refused with their
@@ -2064,7 +2064,24 @@ touching either directory.
   only: e-commerce only among PMI's own marketing programs in the FY2016 10-K, climate change as a leaf-cost risk); no anachronism added;
   RICH on all 209 dates, AVOID on 176 (the window from the 2008 listing, median 14.9-16.9x, against 14.5-24.8x), robustness 207 of 209;
   only the signals at XBULL move a class (34), a five-year window none; built in a new session without opening the 2008-2013 outcomes or
-  findings (retro/README.md, "PM 2014-2017").
+  findings (retro/README.md, "PM 2014-2017") From 2018 (a full-data batch, `gen_pm_1821.py` appending to the 2008-2017 sheet, every earlier fact
+  asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; no audited-statements 8-K accompanies the Q4
+  releases, so each Q4 release's year extends the vintage until its 10-K (the 2008 encoding; the history cut to ten years, new in
+  `build_pm.py`), the FY2017-FY2020 10-Ks four more vintages (no EPS or net revenues restated; operating income on ASU 2017-07 from the
+  FY2018 10-K); from Q1 2018 the releases' new layout read by row label (revenues including excise taxes, net revenues net of them, the
+  quarter left of the label, the currency from the net revenues currency schedule); GAAP every year (FY17 $3.88 with the Tax Cuts and
+  Jobs Act items, FY18 $5.08, FY19 $4.61 with the Canadian, RBH, Russia and restructuring charges, FY20 $5.16; each under the one-off
+  tests; the adjusted EPS still removes recurring asset impairment and exit costs, so GAAP stands, FY2017's $4.72 removing only the tax
+  items the batch's EPS call, 20 classes); the reported EPS forecasts' midpoints and points ('approximately $4.55', 'around $5.08'), the
+  8-K revisions replacing them, and new: 'at least' forecasts (all of 2019's, 2020's first) are one-sided bounds with no field
+  (`eps_bound`) and the Q1 2020 release withdraws the 2020 forecast (`withdrawn`), so FY18's $5.08 and FY19's $4.61 stand (the rollover
+  rule); new: the forecasts' net revenue growth assumptions are BASE where a range or point (`rev_growth`: FY2018 8%, 3-4%, 3%; FY2020
+  5% like-for-like; FY2021 4-7% to 6.5-7% organic, the Q2-Q3 2021 'adjusted' as published; 18 classes), bounds and words text; RBH
+  deconsolidated (2019-03-22), Fertin and OtiTopic as published, the Altria merger talks text; dividends $1.14 to $1.25 from the Q3
+  releases, the 2021 $7 billion repurchase program text; DURABLE; EV and CRYPTO join the themes read on the 10-Ks' words, all out of
+  scope; IQOS 3, HEETS Creations, lil SOLID, HEETS Dimensions, IQOS ILUMA and OtiTopic join the anachronism list; RICH 77, CHEAP 76,
+  FAIR 56 of 209 dates; the signals at BEAR move 123 classes, no buyback term 37; built in a new session without opening the 2008-2017
+  outcomes or findings (retro/README.md, "PM 2018-2021").
   DOW (Dow Inc., NYSE: DOW, CIK 1751788; EDGAR's former name Dow Holdings Inc.), the sixty-fifth ticker, sits in `staging/retrospective/DOW` (2019-07-26 to 2026-11-27 so far; 2008-01-04 to 2019-07-19 refused),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the MRNA gate-and-model machinery
   (`build_dow.py`, `dow_engine.py.tmpl`, `retro/generators/dow/`); The Dow Chemical Company (CIK 29915, NYSE: DOW until its 2017-08-31
