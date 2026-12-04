@@ -2288,7 +2288,7 @@ touching either directory.
   names beverages) but off the watch list as no Monster filing names GLP-1 or weight-loss drugs (the PEP GLP1 rule; text only), the other
   themes as before (`theme_notes`); "The Beast Unleashed", "Reign Storm" and "Monster Tour Water" join the anachronism list; RICH 166, CHEAP
   64, FAIR 26 of 256 dates (CHEAP on 36 of 2022, RICH on all of 2023); the signals at BEAR or XBULL move 82-85 classes, a five-year window
-  30; verbatim 557/557, controls 56 (3 inert, 0 earlier), firewall FWCLAUDE; built in a new session without opening the 2008-2021 outcomes or findings
+  30; verbatim 557/557, controls 56 (3 inert, 0 earlier), firewall 0 changes at 46 cutoffs; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "MNST 2022-2026").
   SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
