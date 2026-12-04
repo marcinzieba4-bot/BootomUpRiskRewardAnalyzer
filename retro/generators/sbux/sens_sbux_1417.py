@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""How far each SBUX 2014-2017 judgement call moves the classes: rebuild the 212 built dates of 2014-2017 with one encoding changed (in memory, into a
+"""How far each SBUX 2014-2017 judgement call moves the classes: rebuild the 210 built dates of 2014-2017 with one encoding changed (in memory, into a
 scratch folder) and classify offline with retro_tool's own classifier. No outcome is read.
 
     python3 retro/generators/sbux/sens_sbux_1417.py <scratch-out>
@@ -15,7 +15,7 @@ facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine0 = open(B.ENGINE, encoding="utf-8").read()
 raw, spx = load_series("SBUX"), load_series("^GSPC")
 dates = sorted(d for d in os.listdir(B.OUT) if "2014-01-01" <= d <= "2017-12-31")
-assert len(dates) == 212
+assert len(dates) == 210
 tax = T.load_taxonomy()
 SRC = open(B.__file__, encoding="utf-8").read()
 
