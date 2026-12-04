@@ -2622,7 +2622,7 @@ touching either directory.
   CHEAP 20 of 209 dates (RICH on all 45 of 2021 on FY20's $1.98); core EPS throughout moves 78 classes, a five-year window 60, the signals at
   BEAR 51, the basic ranges as guides 39; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md,
   "EIX 2018-2021").
-  VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2021-12-31 so far),
+  VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2026-11-27),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the IBM 2008-2009 machinery
   (`build_vmc.py`, `vmc_engine.py.tmpl`, `retro/generators/vmc/`); the Florida Rock acquisition of 2007-11-16 was made through a new
   holding company (formerly Virginia Holdco, Inc.) that became the successor issuer of the old Vulcan Materials Company (now Legacy
@@ -2689,6 +2689,21 @@ touching either directory.
   of scope (no 10-K names them; `theme_notes`, text only); no anachronism added; CHEAP 194, FAIR 15 of 209 dates, BUY on all; a five-year
   window moves 65 classes, FY2013 excluded 37, FY2017 at the adjusted EPS 14, the signals at BEAR 3; a first-draft forward reference (the
   Q3 2018 release's preliminary next-year outlook in a display quote) was caught by `forward_refs.py` and left out before any validation
-  output; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "VMC 2018-2021").
+  output; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "VMC 2018-2021") From 2022 (a full-data batch, `gen_vmc_2226.py` appending to
+  the 2008-2021 sheet, every earlier fact asserted unchanged; VMC's last range): 256 dates, 2022-01-07 to 2026-11-27 (the last-date
+  rule), none refused, no Yahoo factor; the FY2021-FY2025 10-Ks are five more vintages, Item 6 reserved, so three statement years each,
+  the rest carried (no restatement; three segments from the FY2024 10-K); GAAP diluted EPS from continuing operations every year, all
+  kept (FY21 $5.05, FY22 $4.45, FY23 $7.06, FY24 $6.91, FY25 $8.15), the Adjusted Diluted EPS unused as it also removes gains on sale (19
+  classes); no release states a per-share range or withdraws its outlook, and every one reconciles the year's net earnings attributable
+  to Vulcan at the Projected (Adjusted) EBITDA midpoint, read as a GAAP earnings guide over the release's diluted shares (`ni_guides`, the
+  KMI and TRGP rule as in 2014-2021; FY22E $6.325 to FY26E $8.649; the Q4 2025 reconciliation's $1,220M over its rounded stated range),
+  the batch's largest call (no guide moves 144 classes); from the Q4 2021 release the statements print millions, the shipments millions
+  of tons from Q2 2023; every release before the open, the Friday Q4 2023 release (2024-02-16) dating its own week (a third same-day
+  branch in `build_vmc.py`); no revenue or margin guide in numbers, so BASE is the latest quarter's total revenues growth plus the
+  buyback; dividends $0.40 to $0.52 a quarter from each year's Q1 10-Q; CYCLICAL on every vintage; GENAI and GLP1 join the themes read
+  on each 10-K's words, out of scope (no generative, GLP-1 or obesity words; the AI words a cybersecurity risk and Vulcan's own use,
+  data centers a demand source; `theme_notes`, text only); no anachronism added; CHEAP 205, FAIR 26, RICH 25 of 256 dates; the signals
+  at BEAR move 128 classes, a five-year window 30; built in a new session without opening the 2008-2021 outcomes or findings
+  (retro/README.md, "VMC 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

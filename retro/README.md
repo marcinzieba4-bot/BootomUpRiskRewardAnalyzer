@@ -54788,6 +54788,149 @@ Judgement calls that could carry hindsight:
 - the frozen signals (rule T then sets the thresholds mechanically), CYCLICAL (label only), the ten-year window's start once the
   excluded losses lead it, and the 2020 themes read as out of scope on the 10-Ks' words;
 - the parts of the filings listed as not read.
+
+### VMC 2022-2026
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for VMC, 2022-2026. same rules as before"); the code is the
+branch `claude/admiring-rubin-al3jjp` (549dbe8b, "Merge VMC 2018-2021"), as the coordinating session named it; nothing else was merged
+in. VMC's last range. Built in a new session without opening the 2008-2021 outcomes or findings (`staging/retrospective/VMC/FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); no VMC profile in `data/business_profiles.json`, `scripts/quality_classify.py` or
+`reports/*.json` was opened, and nothing of ETR, AWK or EIX (built beside it) was read. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py index 1396009 <dir>
+python3 retro/tools/edgar.py fetch 1396009 <dir> --from 2021-12-01 --to 2026-11-27 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/vmc/gen_vmc_2226.py --filings <dir> --facts-in <the 2008-2021 sheet>   # -> retro/facts/VMC.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_vmc_2226.json                                    # 381/381
+python3 retro/build_vmc.py --weekly 2022-01-01 2026-11-27                                          # 256 dates, 2022-01-07 .. 2026-11-27
+python3 retro/generators/vmc/controls_vmc.py --from 2021-12-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27
+python3 retro/generators/vmc/sens_vmc_2226.py <scratch>
+python3 retro/tools/firewall.py 2026-11-28 VMC                                                     # and the cutoffs listed below
+```
+
+**A full-data batch.** On 2026-12-04 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address). Every filing of the range is Vulcan Materials Company's (CIK
+1396009); NYSE: VMC and the name unchanged on every date (each 8-K cover names the New York Stock Exchange), the 2007 successor note
+text only, as before. No Yahoo factor in the range (the 1999 split is the only one).
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases for Q4 2021 to Q3 2026 (8-K Item
+2.02, Exhibit 99.1: the statements of earnings, the segment shipments and price table, the Adjusted Diluted EPS reconciliations, each
+'Projected EBITDA' or 'Projected Adjusted EBITDA' reconciliation, and the outlook paragraphs and bullet lists); the dividend sentences
+of every 10-Q of the range; Items 1, 1A, 5, 6 (reserved) and 8 (the statements of earnings and cash flows and the segment note) of the
+FY2021-FY2025 10-Ks; and every other 8-K by its items and first paragraphs: the Mexico 8-Ks of 2022-04-25, 2022-05-06 and 2022-05-13
+(the NAFTA arbitration and the shutdown of the SAC TUN operations, text only), the 7.01 presentations of 2022-09-29 and 2026-03-12
+(long-range words and EBITDA targets, no EPS, revenue or margin figure for a year), the NAFTA decision of 2026-07-27 (text only), the
+Wake Stone agreement (2024-09-26), the credit agreements and notes (2022-08-08, 2023-03-03, 2024-02-20, 2024-11-04, 2024-11-20, the
+redemption in the 8-K of 2025-02-18), the annual meetings, bylaw amendments and officer and director changes. None states an EPS,
+revenue or margin figure for a year. **Not read:** the 10-Qs beyond their dividend sentences, the proxy statements, and the webcasts and
+presentations the releases point to (not filed). Each source's date is EDGAR's acceptance time; the source ids are `VM93`-`VM122`.
+Decided on 2026-12-04, before any 2022-2026 model was built or any outcome of the range computed:
+
+- **Every earlier fact unchanged:** the generator appends to the 2008-2021 sheet and asserts every earlier source, vintage, print,
+  guide, withdrawal, word, net earnings guide and dividend unchanged; the 732 models of 2008-2021 rebuild byte for byte from the
+  extended sheet and builder.
+- **Release timing.** Every release of the range was accepted before the open (06:55-07:46 ET), so each keeps its day; weekly dates
+  after a print: 2022-02-17, 2022-05-05, 2022-08-05, 2022-11-03, 2023-02-17, 2023-05-05, 2023-08-04, 2023-10-27, 2024-02-16,
+  2024-05-03, 2024-08-07, 2024-10-31, 2025-02-19, 2025-05-01, 2025-08-01, 2025-10-31, 2026-02-18, 2026-04-30, 2026-07-30, 2026-10-30.
+  The Q4 2023 release came before the open on Friday 2024-02-16, the last trading day of its week, so that Friday's model holds it (the
+  AVGO, NEE and SCHW Friday rule; `build_vmc.py`'s same-day check knew only an after-close or in-session filing, so a third branch was
+  added: no earlier model reaches it). Each Q4 release came before its 10-K with weekly dates between, so the Q4 print's full year
+  extends the history until the 10-K (`fy_actual`), each equal to the 10-K's figures (asserted).
+- **The releases' new units.** From the Q4 2021 release the statements print millions to one decimal (thousands before), so the raw
+  figures are millions as printed and each print's year-ago columns equal the year-ago print's to the 0.05 million printed (asserted);
+  the shipments table prints thousands of tons to Q1 2023 and millions to one decimal from Q2 2023 (stored in thousands). The year-ago
+  freight-adjusted price of the Q1-Q4 2024 prints is $0.02 above the 2023 prints' own (a revision the releases do not explain), each
+  print against its own year-ago column, as published.
+- **Five more vintages,** the FY2021-FY2025 10-Ks, each reserving Item 6, so three years from each statement of earnings (EPS, total
+  revenues and diluted shares) and the rest carried from the latest earlier vintage; each overlapping year equals the earlier filing's
+  (asserted: no restatement), the 10-Ks' shares to 0.1 million replacing the exact earlier figures for the years they print (the OKE and
+  LLY rule). The ten fiscal years to the latest one: FY2012 (an excluded loss) leaves with the FY2022 10-K, FY2013 with the FY2023
+  10-K; the window label reads '9.0-yr' on 2022-01-07 and '10-yr' from 2022-12-02 on. From the FY2024 10-K three segments (Aggregates,
+  Asphalt, Concrete; the 10-K's "We have three reportable segments"), so the segment bridge drops Calcium.
+- **EPS: GAAP diluted EPS from continuing operations every year, all kept:** FY21 $5.05, FY22 $4.45, FY23 $7.06, FY24 $6.91, FY25
+  $8.15. The Q4 releases' Adjusted Diluted EPS (5.04, 5.11, 7.00, 7.53, 8.00) also removes gains on sale, read as recurring since
+  2010-2013, so it is unused; every year's listed items are far from the AAPL FY2002 test and its mirror (FY2022's, with the Mexico
+  impairment, $0.66 a share net against $5.11; FY2024's $0.62). BEAR stays FY2018's -12.0%/yr on every date.
+- **Current-FY EPS: net earnings guides.** No release of the range states the year's earnings per diluted share (asserted on each
+  release's text), and none withdraws its outlook (asserted). Every release reconciles the year's net earnings attributable to Vulcan
+  at the Projected EBITDA midpoint (from Q3 2023 'Projected Adjusted EBITDA'), and some also state the range in the outlook bullets
+  ("Net earnings attributable to Vulcan of between $800 to $890 million"): each is read as the 2014-2021 batches read it (`ni_guides`,
+  the KMI and TRGP rule: net earnings over the release's diluted shares for the quarter, a point), a Q4 release guiding the next year.
+  FY22E $6.325 (845/133.6), $6.325, $5.393, $5.165; FY23E $5.797, $6.395, $6.689, $6.657; FY24E $8.464, $8.490, $7.588, $6.353; FY25E
+  $8.195, $8.195, $8.503, $8.239; FY26E $9.235, $9.223, $9.325, $8.649. Where a release states a range the reconciliation's midpoint
+  equals it, except Q4 2025's "$1.1 to $1.3 billion" (rounded) against the reconciliation's 1,220: the reconciliation is read, as the
+  rule names it. The Projected Adjusted EBITDA reconciliations' net earnings include the items the year has already booked, as
+  published; the Q3 2026 reconciliation has no 'Mid-point' label (the outlook's "approximately $2.4 billion", a point).
+- **No revenue or margin guide in numbers,** so BASE is the latest quarter's total revenues growth as reported (-8.3% on Q3 2024 to
+  +44.2% on Q1 2022, U.S. Concrete in the 2022 quarters) plus the buyback; the Adjusted EBITDA ranges, shipments, price, segment cash
+  gross profit, SAG, interest, DDA&A, tax-rate and capital spending assumptions are components, display only (quoted in each guide line;
+  a quotation naming a later year is left out, as the 2018-2021 batch did).
+- **Dividends,** each from the first filing that states it, every year's Q1 10-Q: $0.40 (2022-05-05), $0.43 (2023-05-05), $0.46
+  (2024-05-02), $0.49 (2025-04-30), $0.52 (2026-04-29); no release, 10-K, 10-Q or 8-K of the range before each states the new rate
+  (asserted). The repurchases are in the cash return text and the share count.
+- **Signals and rule T unchanged,** each against the year-ago quarter as the print shows it, total revenues throughout
+  (`vmc2_engine.py.tmpl`). U.S. Concrete (from Q3 2021), the concrete divestitures, the Mexico shutdown and impairment (2022), Wake Stone,
+  the 2024-2025 acquisitions and the California ready-mixed concrete assets held for sale (2026) are in the figures as published; the
+  NAFTA arbitration is text.
+- **Durability: CYCLICAL on every vintage,** on each 10-K's "Furthermore, our sales and earnings are sensitive to national, regional and
+  local economic conditions, demographic and population fluctuations, and particularly to cyclical swings in construction spending,
+  primarily in the private sector." (label only); risk 2.
+- **Themes.** OFFSHORE, CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO as before, read on each vintage 10-K's own words
+  (`theme_notes`, `cloud_note`, text only): the FY2025 10-K's one cloud sentence is its cybersecurity program's monitoring of "critical
+  SaaS and Cloud providers" (Vulcan's own suppliers); every FY2021-FY2025 10-K names battery storage for its own plants' electricity, no
+  electric vehicle; the energy reading quotes the FY2021 risk factor heading and from the FY2022 10-K "In our production and distribution
+  processes, we consume significant amounts of electricity, diesel fuel, liquid asphalt and other petroleum-based resources.", with the
+  climate legislation heading. **GENAI (live 2022-11-30) and GLP1 (2023-08-08)** are read the same way (new in `THEMES_READ`): no 10-K
+  contains "generative", "GLP-1", "obesity" or "weight-loss" (asserted); the FY2023-FY2025 10-Ks' AI words are a cybersecurity risk
+  ("the rapid evolution and increased adoption of artificial intelligence technologies may intensify our cybersecurity risks") and, in
+  the FY2025 10-K, Vulcan's own use, and its data center words a source of demand. All out of scope: the watch list stays empty.
+- **Text only:** the Mexico and NAFTA 8-Ks, the credit agreements, notes and redemptions, the Wake Stone agreement, the 7.01
+  presentations and the officer and director changes (the 2026 CEO succession among them).
+- **Anachronism list:** no term added (Wake Stone and Superior Ready Mix were added by the 2008-2009 batch, each dated by EDGAR
+  full-text search; no model quotes either before its date).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates,** with no warning.
+- **Generator:** every figure read from its own row, every rate and margin computed and re-derived by the builder; 381 strings checked
+  word for word against their own filings (381/381).
+- **Controls** (`controls_vmc.py`, in memory, updated to the reconciliations' number formats): 50 controls (each print's revenues, each vintage's last year, each net earnings guide and each dividend), none changes a model dated before its publication, and all 50 change dates from their publication.
+- **Leak scan:** 5 hits in 118,605 (model, later token) pairs, all '294.9', a P/E statistic of the models' own windows (2013's lowest
+  daily P/E, a 90th percentile), not the Q3 2024 pre-tax earnings it matches. **Forward references:** 0 in 80 facts. **Self-text scan:**
+  0 misses in 844 tokens (73 dated filings) with three method words allowed: April and May (the next-print schedule, "Q1 print (late
+  April or early May)") and Ks ("10-Ks").
+- **Regression:** the 732 models of 2008-2021 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
+  firewall tool gains VMC plants for GENAI and GLP1).
+- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (result below).
+
+Seen in the build (method behaviour, not tuned). **CHEAP 205, FAIR 26, RICH 25 of 256 dates; BUY 188, ACCUMULATE 33, WATCHLIST 21,
+AVOID 14.** The net earnings guides put the stock at 23-46x against a window median of 32-35x (the window from 2013, then from 2014,
+2015 and 2016 as the ten years roll, their low earnings holding the upper percentiles), so CHEAP on most dates; RICH where a guide fell (the Q3 2024 guide's
+$6.353 after the weather-hit quarters: RICH and AVOID from 2024-10-31 to the Q4 2024 print) or the price rose (early 2026 and the last
+date). BASE runs -8.4% to +43.9% a year; BEAR is FY2018's -12.0%/yr on every date.
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s
+classifier; `sens_vmc_2226.py`; no outcome consulted):
+- **every signal at its BEAR value:** 128 classes (CHEAP to RICH 97, FAIR to RICH 26, CHEAP to FAIR 5), no tier; **at its XBULL
+  value:** 30 classes (to CHEAP or FAIR), no tier;
+- **no net earnings guide in 2022-2026** (the last full year's EPS on every date, the rollover rule): 144 classes (CHEAP to FAIR 81,
+  CHEAP to RICH 39, FAIR to RICH 24), 149 tiers, from 2023-05-05: the largest;
+- **a five-year P/E window:** 30 classes (20 FAIR to CHEAP), 37 tiers;
+- **FY2021-FY2025 at the Adjusted Diluted EPS** (5.04, 5.11, 7.00, 7.53, 8.00): 19 classes (CHEAP to FAIR 15, FAIR to RICH 4), 30
+  tiers, from 2024-02-09: the batch's EPS call;
+- **FY2013 excluded by the mirror test** (the 2014-2017 batch's deciding call, here moving the window's days until it leaves): 10
+  classes (CHEAP to FAIR), 19 tiers, to 2024-02-09;
+- **the Q4 2025 stated range's midpoint** ($1,200M for the reconciliation's $1,220M): no class, 1 tier.
+
+Judgement calls that could carry hindsight:
+- the net earnings at the Projected (Adjusted) EBITDA midpoint read as a GAAP earnings guide on every date (the 2014-2021 reading; no
+  guide moves 144 classes, the batch's largest call; the signals at BEAR 128);
+- GAAP EPS every year, the Adjusted Diluted EPS unused as it also removes gains on sale (19 classes);
+- the Q4 2025 reconciliation's $1,220M over its rounded stated range;
+- the Q4 2023 Friday release dated its own week;
+- the frozen signals (rule T then sets the thresholds mechanically), CYCLICAL (label only), the 2022-2023 themes read as out of scope on
+  the 10-Ks' words;
+- the parts of the filings listed as not read.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
