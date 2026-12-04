@@ -53137,6 +53137,148 @@ Judgement calls that could carry hindsight:
   the thresholds mechanically, the price on nine stated values that put BASE and BULL both at 3%);
 - CYCLICAL (label only) on the 10-Ks' "cyclical swings in construction spending".
 
+### VMC 2010-2013
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for VMC, 2010-2013. same rules as before"); the code is
+the branch `claude/admiring-rubin-al3jjp` (10a86345, "Merge VMC 2008-2009"), as the coordinating session named it; nothing else was
+merged in. Built in a new session without opening the 2008-2009 outcomes or findings (`staging/retrospective/VMC/FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); no VMC profile in `data/business_profiles.json`, `scripts/quality_classify.py` or
+`reports/*.json` was opened, and nothing of ETR, AWK or EIX (built beside it) was read. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py index 1396009 <dir>
+python3 retro/tools/edgar.py fetch 1396009 <dir> --from 2009-12-01 --to 2013-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/vmc/gen_vmc_1013.py --filings <dir> --facts-in <the 2008-2009 sheet>   # -> retro/facts/VMC.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_vmc_1013.json                                    # 240/240
+python3 retro/build_vmc.py --weekly 2010-01-01 2013-12-31                                          # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/vmc/controls_vmc.py --from 2009-12-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/vmc/sens_vmc_1013.py <scratch>
+python3 retro/tools/firewall.py 2014-01-01 VMC                                                     # and the cutoffs listed below
+```
+
+**A full-data batch.** On 2026-12-04 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address). Every filing of the range is Vulcan Materials Company's (CIK
+1396009), the successor issuer of 2007 (the 2008-2009 reading stands: one series, NYSE: VMC, the successor note text only).
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Item
+2.02, Exhibit 99.1: the statements of earnings, the segment and unit shipments tables with the freight-adjusted aggregates price, the
+dividends-declared row and the outlook paragraphs); Items 1, 1A, 6, 7 (the 2009 gains and income tax paragraphs) and 8 (the statements
+of earnings and cash flows, the segment note, Note 20's corrections) of the FY2009-FY2012 10-Ks; and the Q3 2011 10-Q's subsequent
+events sentence (the dividend). Every other 8-K of 2010-2013 was read by its items and first paragraph: the 7.01 releases of 2010-05-18
+(the $40 million Joliet Road settlement), 2011-01-05 (officer promotions), 2011-02-24 (two arbitration awards), 2011-05-05 (an answer
+on the call), 2011-06-16 (the bond issuance and tender offer: a pre-tax charge of about $26.5 million and 2011 net interest expense of
+about $213 million, a cost component), 2011-12-12 (Martin Marietta's unsolicited exchange offer) and 2011-12-20 (the credit
+facility); the 8.01 mine safety orders, the Department of Justice civil investigative demand of 2012-01-17 and the 2012 proxy contest
+letters; and the officer, bylaw, debt and meeting 8-Ks. None states an EPS, revenue or margin figure for a year. **Not read:** the
+10-Qs beyond the Q3 2011 subsequent events (the releases carry every figure the models use), the proxy statements, the Schedule
+14D-9 and the exchange offer documents (not 8-Ks), and the presentations and webcasts the releases point to (not filed). Each source's
+date is EDGAR's acceptance time; the source ids are `VM26`-`VM46`. Decided on 2026-12-04, before any 2010-2013 model was built or any
+outcome of the range computed:
+
+- **Every earlier fact unchanged:** the generator appends to the 2008-2009 sheet and asserts every earlier source, vintage, print,
+  guide, withdrawal, word and dividend unchanged; the 105 models of 2008-2009 rebuild byte for byte from the extended sheet and
+  builder.
+- **Release timing.** The Q4 2009 to Q3 2011 and the Q2 2012 8-Ks were accepted after the close and count from the next trading day;
+  the Q4 2011 (09:56 ET), Q1 2012, Q3 2012, Q4 2012, Q1 2013 and Q2 2013 (09:30 ET) 8-Ks during the session, and the Q3 2013 one before
+  the open (09:04 ET), each keeping its day. Weekly dates after a release: 2010-02-10, 2010-05-05, 2010-08-04, 2010-11-03, 2011-02-04,
+  2011-05-06, 2011-08-04, 2011-11-04, 2012-02-17, 2012-04-27, 2012-07-27 (the Q2 2012 release counts from that Friday and meets its
+  close), 2012-11-09, 2013-02-15, 2013-05-03, 2013-08-02, 2013-11-05. Each Q4 release came before its 10-K with weekly dates between
+  (2010-03-01, 2011-02-28, 2012-03-01, 2013-03-01), so the Q4 print's full year extends the history until the 10-K (`fy_actual`), each
+  equal to the 10-K's figure (asserted).
+- **Four more vintages,** the FY2009-FY2012 10-Ks, each year from the latest filing that reports it, the ten fiscal years to the latest
+  one: EPS and net sales from Item 6 (five years), diluted shares from each statement of earnings (three years), the earlier years
+  carried from the latest earlier vintage with their own sources; each overlapping year equals the earlier filing's (asserted). The
+  FY2009 10-K corrects deferred income taxes (Note 20: "improving earnings per diluted share by $0.05 for the year ended December 31,
+  2008"), restating 2008's continuing EPS from $(0.02) to $0.03 and its diluted shares to 110.954M; the FY2011 10-K's "As corrected"
+  figures are balance sheet items only (no EPS changes, asserted by the overlap).
+- **FY2008 stays the Q4 2008 release's $2.08** in every vintage (the 2008-2009 ACN reading): each 10-K's selected data state "an after
+  tax goodwill impairment charge of $227.6 million, or $2.05 per diluted share", so the restated $0.03 plus $2.05 is the release's
+  $2.08 (asserted); the GAAP $0.03 is kept in `eps_gaap`.
+- **EPS: GAAP diluted EPS from continuing operations.** **FY2009 is $0.16, kept** (the batch's deciding EPS call): no 2009 item is
+  listed as a one-off. Its $27.1 million of gains on sale ("primarily related to sales and donations of real estate, mostly in
+  California") are a line of every year's statement (2007 $58.7M, 2008 $94.2M with the DOJ divestiture gains the 2008 guides
+  included), no release states them per share, and its 197% tax benefit rate is worded as the effect of recurring items (statutory
+  depletion, foreign earnings, charitable contributions of property) on low earnings; read as listed one-off benefits, the mirror of
+  the AAPL FY2002 test would exclude the year (below). **FY2010 $(0.80), FY2011 $(0.58) and FY2012 $(0.42) are losses**, and no filing
+  prints a full year's EPS excluding only one-offs (the Q4 2011 release's figure excluding restructuring and exchange offer costs is a
+  quarter's; the legal settlement charge and recovery, restructuring, exchange offer costs and gains on sale stay in as published), so
+  each is excluded as the latest year (its own days leave the P/E window: "10-yr ex-FY10 ex-FY11 ex-FY12") and then a gap (the MU, NEM
+  and WMB rule): from its Q4 print (`fy_actual` with `excluded`, new in `build_vmc.py`) and in its 10-K vintage (`eps_excluded`). So
+  **FY09's $0.16 is the last full year on all 204 dates from the Q4 2009 print**, and BEAR is 2009's -92.3%/yr.
+- **Current-FY EPS: no numeric EPS range in any filing of the range** (every release's outlook read; the generator asserts no outlook
+  sentence pairs an expectation with a per-share figure), so the last full year's EPS stands (the rollover rule): the 5 dates of
+  2010-01-08 to 2010-02-05 keep FY2009E at the Q2 2009 range's $0.525 (the 2008-2009 reading), then FY09's $0.16. The Q4 2010
+  release's "we expect aggregates shipments and pricing to increase from the prior year, leading to earnings growth in 2011" is words,
+  no number (`guide_words`, the label only).
+- **No revenue or margin guide,** so BASE is the latest quarter's net sales growth as reported (-26.5% on Q4 2009 to +12.7% on Q3 2013)
+  plus the buyback (the diluted share count over the history, the 2009 equity offering in it). The aggregates shipments and price
+  outlooks and, from the Q4 2011 release, the EBITDA guidance ("approximately $500 million", then "Adjusted EBITDA of $435 to $455
+  million") are components, display only (the 2008-2009 XOM production and MSFT segment rules), quoted in each guide line; no guided
+  margin step.
+- **Dividends:** $0.25 a quarter stands from the Q3 2009 release; **$0.01 from the Q3 2011 10-Q** (2011-11-04: "On October 14, 2011, our
+  Board of Directors declared a quarterly dividend of one cent per share effective with the fourth quarter 2011 payment."), the first
+  filing that states it (no 8-K was filed for it; the Q3 2011 release's declared row is the quarter's $0.25).
+- **Signals and rule T unchanged** (the five signals of 2008-2009 and their 1997-2006 thresholds), each against the year-ago quarter as
+  the release shows it: Q4 2009's pre-tax margin change (+2,329bp) is against a Q4 2008 with the goodwill impairment in, as published;
+  the Indiana sale (2011), the Planned Asset Sales and the 2013 volumetric production payment are in the shipments and figures as
+  published. The segment bridge reads the segment note's net sales after eliminations (three segments in the FY2009 10-K; Aggregates,
+  Concrete, Asphalt mix and Cement from the FY2010 10-K).
+- **Durability: CYCLICAL on every vintage,** on each 10-K's own "Further(more), our sales and earnings are sensitive to national,
+  regional and local economic conditions and particularly to cyclical swings in construction spending, primarily in the private
+  sector." with its segment sentence (label only). The risk stays 2.
+- **Themes.** OFFSHORE as before (IT services). **CLOUD (live 2012-10-30)** is scoped to on-premise IT and out of scope for a
+  construction aggregates producer; read on the 10-K in force, neither the FY2011 nor the FY2012 10-K (text and exhibits) contains
+  the word "cloud" (`cloud_note`, asserted, text only), so the watch list stays empty; the builder quotes each live theme's scope.
+- **Text only:** Martin Marietta's unsolicited exchange offer (December 2011) and its proxy contest (its nominees withdrawn on
+  2012-05-14, the 8-K of 2012-05-15), the Profit
+  Enhancement Plan and the Planned Asset Sales (their costs and gains in the figures as published), the 2011 bond issuance and tender
+  offer, the DOJ civil investigative demand. No Yahoo factor in the range; the listing and name unchanged.
+- **Anachronism list:** no term added (the 2008-2009 batch's five Vulcan names stand; no later Vulcan term was found in a 2010-2013 model).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** with no warning.
+- **Generator:** every figure read from its own row, every rate and margin computed and re-derived by the builder; 240 strings checked
+  word for word against their own filings (240/240).
+- **Controls** (`controls_vmc.py`, in memory, now also removing each set of words): each print's net sales +10% (a Q4 print's full-year
+  EPS +0.01), each vintage's last-year EPS and revenue, the FY2011 words removed and the $0.01 dividend set to $0.99: 22 controls, none
+  changes a model dated before its publication, and all 22 change dates from their publication.
+- **Leak scan:** 0 hits in 67,665 (model, later token) pairs; positive control: the latest print's tokens in 209 of 209 models.
+  **Forward references:** 0 in 43 facts. **Self-text scan:** 0 misses in 540 tokens (88 dated filings).
+- **Regression:** the 105 models of 2008-2009 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
+  firewall tool gains VMC plants).
+- **Firewall** (`firewall.py` at 2010-02-09, 2010-03-01, 2010-05-04, 2010-08-03, 2010-11-02, 2011-02-03, 2011-02-28, 2011-05-05,
+  2011-08-03, 2011-11-03, 2011-11-04, 2012-02-16, 2012-03-01, 2012-04-26, 2012-07-27, 2012-10-30, 2012-11-08, 2013-02-14, 2013-03-01,
+  2013-05-02, 2013-08-01, 2013-11-04 and 2014-01-01, run after the build, validation outputs and README section were committed and
+  pushed, before any outcome): 0 files changed and 0 models with planted text at every cutoff (110 to 314 dates each). Its VMC plants
+  now also cover a later vintage's cloud reading and a later Q4 print whose full year is a loss, excluded.
+
+Seen in the build (method behaviour, not tuned). **RICH and AVOID on all 209 dates,** robustness 8 of 8 (RICH under every variant).
+The five dates of January 2010 price 83-100x FY09E's $0.525 (the 91st-98th percentile of a 19.8-19.9x median); the 204 dates from
+the Q4 2009 print price 172-371x FY09's $0.16 (the 79th-100th percentile of a 19.5-21.8x ten-year median, which holds 2000-2008's
+13-25x and, from 2010, 2009's and the current year's own 200-440x days). The signals run from near BEAR to above BULL (shipments -22.9% to
++10.5%, price -4.2% to +4.8%), BASE runs -26.5% to +12.7% a year, and BEAR is 2009's -92.3%/yr.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s
+classifier; `sens_vmc_1013.py`; no outcome consulted):
+- **FY2009 excluded by the mirror of the AAPL FY2002 test** (its gains on sale read as listed one-off benefits, so FY08's $2.08 is the
+  last full year from the Q4 2009 print): **12 classes** (RICH to CHEAP 6, RICH to FAIR 6, 2011-09-23 to 2012-06-22), 8 tiers: the
+  batch's deciding call and its largest;
+- **FY2008 at the restated GAAP $0.03** in the 2010-2013 vintages: no class, no tier;
+- **no FY2009 EPS guide** (FY08's $2.08 on the 5 dates of January 2010): no class;
+- **a five-year P/E window:** no class, 1 tier;
+- **every signal at its BEAR value**, and **at its XBULL value:** no class either way.
+The classes rest on FY09's $0.16 against the stock's own decade of multiples; no tested encoding but FY2009's exclusion moves one.
+
+Judgement calls that could carry hindsight:
+- FY2009 kept at GAAP $0.16 (12 classes if excluded): its gains on sale read as a recurring statement line, as 2008's were, and its tax
+  benefit as the effect of recurring items, by a builder who knows the recovery that followed;
+- FY2008 kept at the release's $2.08 in the new vintages on the 10-K's own $2.05 footnote (no class either way);
+- the EBITDA guidance of 2012 read as a component (display only), as the 2008-2009 batch read it;
+- the frozen signals (rule T then sets the thresholds mechanically);
+- CYCLICAL (label only) on the 10-Ks' "cyclical swings in construction spending", and CLOUD read as out of scope on the absence of the
+  word in the 10-Ks;
+- the parts of the filings listed as not read.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

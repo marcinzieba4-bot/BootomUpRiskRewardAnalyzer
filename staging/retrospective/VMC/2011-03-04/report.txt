@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  VMC  ·  Vulcan Materials Company  ·  $43.67  ·  RETROSPECTIVE as of 2011-03-04
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -2.20  [OVERVALUED]
+  Point-in-time: 13 sources, latest published 2011-03-04; latest print Q4 2010 (2011-02-03)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenues, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2011E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aggregates                $     1.6  $   1.6  $   1.6      +0.0      +0.0
+    -3.6% revenues in FY10
+  Concrete                  $     0.4  $   0.4  $   0.4      +0.0      +0.0
+    -12.8% revenues in FY10
+  Asphalt mix               $     0.4  $   0.4  $   0.4      +0.0      +0.0
+    -6.0% revenues in FY10
+  Cement                    $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    +7.2% revenues in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     2.4  $   2.4  $   2.4      +0.0      +0.0
+  FY2011E = FY10 $2.41B × (1 − 1.1%: no FY11 revenue guide, Q4 2010 net sales growth as reported, applied to the year (no FY11 revenue guide)); split pro rata to FY10 segment net sales after intersegment eliminations (the FY2010 10-K's segment note)
+  Q4 2010 (2011-02-03): net sales $0.55B -1.2%; aggregates shipments +0.5%, aggregates price -4.2%;
+  gross margin 9.25% (-299.0bp); pre-tax margin -13.54% (-619.0bp); EPS $(0.36) vs $(0.10)
+  Activity: net sales $548.8M vs $555.8M a year earlier (-1.2%); aggregates shipments 33.7M tons vs 33.5M (+0.5%), freight-adjusted aggregates price $9.95 vs $10.39 (-4.2%); gross margin 9.25% of net sales (-299bp), earnings (loss) from continuing operations before income taxes $(74.3)M, a -13.54% pre-tax margin (-619bp); EPS diluted from continuing operations $(0.36) vs $(0.10)
+  FY11: no revenue or margin guide (BASE takes Q4 2010 net sales growth as reported, -1.2%); no numeric EPS range for the year (FY09's $0.16 stands); words: 'While economic improvement and growth in construction activity across our footprint have not materialized equally, we expect aggregates shipments and pricing to increase from the prior year, leading to earnings growth in 2011.'; components, display only (the XOM production and MSFT segment rules): 'The mid-point of our estimated growth range in aggregates shipments is 2 percent above the prior year level, driven by low to mid-single digit volume growth in most markets outside of California and Florida, where shipments are expected to be in line with the prior year.' 'Assuming comparable geographic and product mix, we expect aggregates pricing in 2011 to increase 1 to 3 percent from the prior year’s level.'
+
+  FY2011E EPS check:  $2.4B × -8.0% pre-tax × (1−46.7%) ÷ 0.129B  =  $-0.79  (FY2011E: no numeric EPS range for the year in scope, FY09's $0.16 stands (the rollover rule); FY10 is a loss, excluded (no P/E); the 2011-02-03 words give no number)
+  FY2013E BEAR check: $2.4B × -8.0% ÷ 0.135B  =  $-0.76  (scenario $0.00)
+  FY2013E BULL check: $2.4B × -7.6% ÷ 0.135B  =  $-0.72  (scenario $0.15)
+  Every 1pp of pre-tax margin ≈ $0.10 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aggregates shipments growth        -23.0%   ≥-8.0%    ≥6.0%   ≥33.0%     +0.5%  ◦ BASE  ██░░
+  Aggregates price growth             +2.0%    ≥3.0%    ≥3.0%   ≥15.0%     -4.2%  ⚠ BEAR  █░░░
+  Net sales growth                   -22.0%   ≥-8.0%    ≥7.0%   ≥33.0%     -1.2%  ◦ BASE  ██░░
+  Gross margin change               -1180.0bp  ≥-600.0bp  ≥-30.0bp  ≥360.0bp  -299.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -1190.0bp  ≥-620.0bp  ≥-40.0bp  ≥480.0bp  -619.0bp  ◦ BASE  ██░░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.80 / 4.00
+  Market composite:   3.60 / 4.00  (back-solved from $44 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.40  →  Gap -2.20  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 revenue -5.4%; Q4 aggregates shipments +0.5%, aggregates price -4.2%, gross margin 9.25% (-299bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 272.9x FY11E vs a 20.1x 10-yr ex-FY10 median (91st percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY11 revenue guide, Q4 2010 net sales growth as reported -1.2% vs a 5.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY10 free cash flow $0.12B, dividend $1.00 a year, no purchases of common stock in 2010 (the statement of cash flows lists none); dividends paid $127.8M (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aggregates shipments growth          +0.5%    -23.0%  -23.5%  Construction volumes keep falling
+  Aggregates price growth              -4.2%     +2.0%   +6.2%  Pricing gives way to lower volumes
+  Net sales growth                     -1.2%    -22.0%  -20.8%  Volumes and prices both turn against it
+  Gross margin change               -299.0bp  -1180.0bp  -881.0bp  Fixed plant costs on lower volumes
+  Pre-tax margin change             -619.0bp  -1190.0bp  -571.0bp  Interest and charges as volumes fall
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover const…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$2  (model)  /  $0 (defined)
+  Bear probability (proxy model):  29.4%
+
+  KEY TRIGGER: Aggregates shipments growth went from -2.6% (Q3 2010) to +0.5% (Q4 2010);
+  the bear case needs the aggregates price (-4.2% now) and net sales
+  (-1.2% now) to give way as well. Aggregates pricing has held through volume declines before; the bear needs
+  price, volume and the fixed-cost margin to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.16  (FY2011E: no numeric EPS range for the year in scope, FY09's $0.16 stands (the rollover rule); FY10 is a loss, excluded (no P/E); the 2011-02-03 words give no number)
+  Min viable P/E at panic:          16x  [median of calendar-year P/E lows: 2001 16.9x, 2002 14.2x, 2003 12.6x, 2004 16.7x, 2005 15.8x, 2006 13.9x, 2007 16.6x, 2008 19.5x, 2009 215.9x, 2011 252.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $3/share
+  Current $44 vs Updated EPP $3:  +1606%  ⚠ far above floor — large drawdown room
+  Bear $0 vs Updated EPP $3:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aggregates shipments growth                 -8.0       -8.5   BASE floor (vs +0 now)
+  Aggregates price growth                      3.0       +7.2   BASE floor (vs -4 now)
+  Net sales growth                            -8.0       -6.8   BASE floor (vs -1 now)
+  Gross margin change                       -600.0     -301.0   BASE floor (vs -299 now)
+  Pre-tax margin change                     -620.0       -1.0   BASE floor (vs -619 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.16 × (1+0.0%)² = $0.16
+  At 20x P/E (conservative):  $3/share
+  + Cumul. dividends (2yr):  +$2.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $3  (▼40 from $44)
+  Conservative total return:  -88% over 2yr  = -44%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (272.9x)
+  mean-reverts to 20x. Breakeven at 20x needs FY2013E EPS of $2.08,
+  i.e. 260.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $35.40  –  $59.90  (at 34th pct of range)
+  Annual dividend:      $1.00/share  (yield 2.3%)
+  Realized vol (1yr):   36% annualized
+  Beta vs broad market: 1.44
+  1-sigma range (1yr):  $28  –  $59  ($44 ± 36%)
+  2-sigma range (1yr):  $12  –  $75
+  ────────────────────────────────────────────────────────────
+  Bear $0 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  A construction aggregates producer with a 1.4 beta: the stock is +22% off its September
+  low while Aggregates shipments growth went from -2.6% (Q3 2010) to +0.5% (Q4 2010).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.00  16.0x  $      0    29.4%      1.8%   +27.6pp  EPS -92.3%/yr (worst year FY01-FY09, capped at 0%); P/E to its 10th pct
+  BASE        0.15  20.1x  $      3    52.7%      6.3%   +46.4pp  EPS -3.6%/yr (Q4 net sales + margin + buyback); P/E at its 10-yr ex-FY10 median
+  BULL        0.15  25.3x  $      4    15.1%     21.8%    -6.7pp  EPS -3.6%/yr (FY01-FY09 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.30  269.3x  $     81     2.9%     70.1%   -67.3pp  EPS +37.9%/yr (best 2-yr run FY01-FY09, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $4  /  Market EV: $58  /  Current: $44
+  Conservative EV (2yr, ④): $3 + $2.06 divs = $5 total value
+  Downside (→ Bear $0): 100.0%   Upside (→ Bull $4): -90.8%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $44 the market needs $58 in two years —
+  above the BULL case. That is a market composite of 3.60 against a model
+  read of 1.40: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx   +1606%    -2.20  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx   +1606%    -1.65  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx   +1606%    -2.35  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx   +1606%    -2.17  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx   +1606%    -2.24  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx   +1606%    -1.90  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx   +1337%    -2.20  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx   +1606%    -2.11  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (early May) — the next read on aggregates shipments (+0.5% now) and price (-4.2% now)
+  (2) Margins — gross -299.0bp and pre-tax -619.0bp in Q4 2010: volumes against fixed plant costs, energy and interest
+  (3) The FY11 outlook — no numeric EPS range in scope: FY09's $0.16 stands; no revenue or margin guide
+  (4) Free cash flow — FY10 net cash provided by operating activities $202.7M less purchases of property, plant and equipment $86.3M (the statement of cash flows)
+  (5) Capital return at 273x — no purchases of common stock in 2010 (the statement of cash flows lists none); dividends paid $127.8M (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $3  |  ADD below ~$3  |  TRIM above $4
+════════════════════════════════════════════════════════════════════════
+

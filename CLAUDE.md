@@ -2513,7 +2513,7 @@ touching either directory.
   Fire", "Wildfire Fund" and "Pathway 2045" join the anachronism list; RICH 40, CHEAP 40, FAIR 25 of 105 dates; the signals at BEAR move 42
   classes, a five-year window 39, GAAP EPS 35; any EIX profile in `data/business_profiles.json`, `scripts/quality_classify.py` and
   `reports/*.json` and any live EIX model are 2026 analyses, never inputs; the VMC, ETR and AWK batches are separate (retro/README.md, "EIX").
-  VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2009-12-31 so far),
+  VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the IBM 2008-2009 machinery
   (`build_vmc.py`, `vmc_engine.py.tmpl`, `retro/generators/vmc/`); the Florida Rock acquisition of 2007-11-16 was made through a new
   holding company (formerly Virginia Holdco, Inc.) that became the successor issuer of the old Vulcan Materials Company (now Legacy
@@ -2532,5 +2532,19 @@ touching either directory.
   Selling, Vulcan Way of Operating, Aggregates USA, Wake Stone and Superior Ready Mix join the anachronism list; CHEAP 36 (to
   2008-08-01 and in October-November 2008), RICH 68, FAIR 1 of 105 dates; no EPS guide moves 22 classes; any VMC profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "VMC").
+  From 2010 (a full-data batch, `gen_vmc_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates,
+  2010-01-08 to 2013-12-31, none refused, no Yahoo factor; the FY2009-FY2012 10-Ks are four more vintages (the FY2009 10-K's deferred tax
+  correction restates 2008's continuing EPS to $0.03, and its "$2.05 per diluted share" impairment footnote keeps FY2008 at the release's
+  $2.08, asserted); GAAP diluted EPS from continuing operations: FY2009 $0.16 kept (its gains on sale a statement line every year, its tax
+  benefit from recurring items: no listed one-off; read as the mirror test's benefits, 12 classes, the batch's deciding and largest call),
+  FY2010 $(0.80), FY2011 $(0.58) and FY2012 $(0.42) losses with no figure excluding only one-offs, each excluded as the latest year and then
+  a gap ("10-yr ex-FY10 ex-FY11 ex-FY12"; `fy_actual` with `excluded`, new in `build_vmc.py`), so FY09's $0.16 stands on all 204 dates
+  from the Q4 2009 print; no numeric EPS, revenue or margin guide in any filing of the range (shipments, price and the 2012 EBITDA guidance
+  display only), so BASE is the latest quarter's net sales growth plus the buyback; the dividend $0.01 a quarter from the Q3 2011 10-Q;
+  CYCLICAL on every vintage; CLOUD out of scope, no FY2011 or FY2012 10-K containing "cloud" (`cloud_note`, text only); Martin Marietta's
+  exchange offer and proxy contest text only; no anachronism added; RICH and AVOID on all 209 dates (172-371x FY09's $0.16), robustness 8
+  of 8, and no other tested call (a five-year window, the signals at BEAR or XBULL) moves a class; verbatim 240/240, controls 22/22,
+  leak scan 0, forward references 0, self-text 0 misses; built in a new session without opening the 2008-2009 outcomes or findings
+  (retro/README.md, "VMC 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

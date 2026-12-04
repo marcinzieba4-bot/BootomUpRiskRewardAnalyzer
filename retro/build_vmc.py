@@ -25,6 +25,11 @@ The method r2 inputs map as follows (retro/README.md, "VMC"; decided before any 
 The kind is CYCLICAL on the 10-Ks' own words (label only). OFFSHORE is the only theme live on these dates, scoped to IT services: out
 of Vulcan's scope, so the watch list is empty; the builder refuses events, a change of name and any other live theme until an
 encoding is decided.
+VMC 2010-2013 (retro/README.md, "VMC 2010-2013"): four more vintages (the FY2009-FY2012 10-Ks); FY2010-FY2012 are losses per share
+with no figure excluding only one-offs, each excluded as the latest year (its own days leave the P/E window) and then a gap, from its
+Q4 print ('fy_actual' with 'excluded') and in its 10-K vintage ('eps_excluded'), so FY09's $0.16 is the last full year from the Q4 2009
+print on; no filing of the range guides EPS, revenue or a margin in numbers (shipments, price and EBITDA outlooks are components); CLOUD
+(live 2012-10-30, scoped to on-premise IT) is read on each 10-K's own words ('cloud_note': none contains the word) and is out of scope.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it.
@@ -69,6 +74,7 @@ RAW_KEYS = {"ns_m", "ns_prior_m", "gp_m", "gp_prior_m", "pti_m", "pti_prior_m", 
             "tons_prior_k", "price", "price_prior", "price_pct_stated"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "revenue_usd_b", "diluted_shares_m", "margin", "margin_note", "gross_margin", "tax_rate",
                   "tax_note", "sales_growth", "note"}
+FY_ACTUAL_EXTRA = {"excluded"}     # (VMC 2010-2013) a Q4 print's full year that is a loss: excluded (the MU, NEM and WMB rule)
 GUIDE_KEYS = {"fy", "published", "source", "doc", "kind", "eps_guide", "quote"}
 GUIDE_EXTRA = set()
 WITHDRAWAL_KEYS = {"fy", "published", "source", "doc", "quote"}
@@ -136,7 +142,8 @@ def check_print(p):
     assert (r["price"] is None) == (r["price_pct_stated"] is not None), (p["quarter"], "a price from the table or the words, not both")
     a = p.get("fy_actual")
     if a:
-        assert set(a) == FY_ACTUAL_KEYS and p["q"] == 4 and a["fy"] == p["fy"] and a["eps"] > 0, (p["quarter"], "full-year actuals")
+        assert FY_ACTUAL_KEYS <= set(a) <= FY_ACTUAL_KEYS | FY_ACTUAL_EXTRA and p["q"] == 4 and a["fy"] == p["fy"], (p["quarter"], "full-year actuals")
+        assert (a["eps"] > 0) == ("excluded" not in a), (p["quarter"], "a loss year is excluded, a positive one kept")
 
 
 def shares_lit(x):
@@ -219,6 +226,8 @@ def build(as_of, facts, raw, spx, engine, out):
             continue
         y = str(a["fy"])
         h["eps_normalized"][y] = h["eps_gaap"][y] = a["eps"]
+        if "excluded" in a:                            # (VMC 2010-2013) the year is a loss: excluded as the latest year, then a gap
+            h["eps_excluded"] = {**h.get("eps_excluded", {}), y: a["excluded"]}
         h["revenue_usd_b"][y], h["diluted_shares_m"][y] = a["revenue_usd_b"], a["diluted_shares_m"]
         h["eps_sources"][y] = h["revenue_sources"][y] = h["shares_sources"][y] = p["source"]
         h["fiscal_year_ends"][y] = f"{y}-12-31"
@@ -288,6 +297,10 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = (f"{fy_e}: no numeric EPS range for the year in scope"
                      + (f" (the {wds[-1]['doc']} withdrew the year's guidance)" if wds else "")
                      + f", FY{last_fy % 100:02d}'s ${money(eps_now)} stands (the rollover rule)")
+        later = sorted(y for y in excl if y > last_fy)
+        if later:                                      # (VMC 2010-2013) the years after it are losses, excluded
+            eps_label += (f"; {', '.join(f'FY{y % 100:02d}' for y in later)} "
+                          + ("is a loss" if len(later) == 1 else "are losses") + ", excluded (no P/E)")
         if wds:
             guide_ids.append(wds[-1]["source"])
     if words:      # words with no number: the last range stands (the ACN words rule)
@@ -349,12 +362,16 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text, from facts only: OFFSHORE is the one theme live on these dates, scoped to IT services ──
+    # ── era-dependent text, from facts only: OFFSHORE, scoped to IT services, and from 2012-10-30 CLOUD, scoped to on-premise IT (VMC
+    # 2010-2013), each read on the vintage 10-K's own words: neither is Vulcan's business ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for VMC first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for VMC first", live)
+    if "CLOUD" in [k for _, k, _ in live]:
+        assert h.get("cloud_note"), (as_of, "CLOUD is live: the vintage 10-K's cloud words need reading first")
     why = (h["why"] + "; " + succ[0]["note"] + "; live themes: "
            + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
-           + ": not Vulcan's business (a construction aggregates producer), so the watch list is empty")
+           + ": not Vulcan's business (a construction aggregates producer), so the watch list is empty"
+           + (f" ({h['cloud_note']})" if "CLOUD" in [k for _, k, _ in live] else ""))
     watch, factors = [], []
     sig_name, trigger = "Disruption: none live in scope", "A registry theme comes to cover construction materials"
     theme_summary = "no disruption theme in the registry is live for a construction aggregates producer on this date"
