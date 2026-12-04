@@ -54900,7 +54900,11 @@ Controls and checks (before any outcome):
   April or early May)") and Ks ("10-Ks").
 - **Regression:** the 732 models of 2008-2021 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
   firewall tool gains VMC plants for GENAI and GLP1).
-- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (result below).
+- **Firewall** (`firewall.py` at 2022-02-15, 2022-02-24, 2022-05-03, 2022-11-01, 2022-12-01, 2023-02-15, 2023-02-23, 2023-08-09,
+  2024-02-15, 2024-02-21, 2024-10-29, 2025-02-17, 2025-02-19, 2025-10-29, 2026-02-16, 2026-02-18, 2026-04-28, 2026-10-28 and 2026-11-28,
+  run after the build, validation outputs and this section were committed and pushed, before any outcome): 0 files changed and 0
+  models with planted text at every cutoff (738 to 988 dates each); the price caches parse after the runs. Its VMC plants now also
+  cover later readings of the 2022-2023 themes (GENAI, GLP1).
 
 Seen in the build (method behaviour, not tuned). **CHEAP 205, FAIR 26, RICH 25 of 256 dates; BUY 188, ACCUMULATE 33, WATCHLIST 21,
 AVOID 14.** The net earnings guides put the stock at 23-46x against a window median of 32-35x (the window from 2013, then from 2014,
