@@ -43,3 +43,52 @@ benchmark).
 
 Two years of one stock mostly test "buy lower" (retro/README.md, "Scoring a single stock"); a 105-of-105 hit rate in one recovery is not
 evidence of a rule.
+
+# SBUX retrospective, 2010-2013: findings (HINDSIGHT)
+
+Computed from `outcome.json` after every 2010-2013 model was built, validated, committed and firewall-tested (retro/README.md, "SBUX
+2010-2013"); the 2008-2009 findings above were not opened before then. Hypotheses only: no rule, parameter or encoding of SBUX (or any
+other ticker) changes because of them.
+
+## The numbers
+
+209 weekly dates, 2010-01-08 to 2013-12-31 (`python3 retro/generators/sbux/findings_tables.py --from 2010-01-01 --to 2013-12-31`).
+Medians per group; total returns include the dividends paid from April 2010.
+
+| group | dates | 1y total % | 1y vs SPY | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 198 | +37.5 | +17.1 | +68.3 | +39.5 | +114.7 | +68.1 | +47.3 | -21.7 | 192/198 |
+| FAIR | 11 | +1.2 | -17.1 | +54.1 | +33.0 | +45.2 | +13.0 | +23.7 | -16.2 | 0/11 |
+| 2010 H1 | 25 | +44.0 | +25.4 | +115.6 | +91.4 | +147.0 | +99.6 | +70.7 | -18.8 | 25/25 |
+| 2010 H2 | 27 | +49.6 | +41.1 | +91.6 | +62.1 | +185.9 | +129.1 | +85.5 | -30.0 | 27/27 |
+| 2011 H1 | 25 | +50.5 | +45.0 | +72.3 | +49.9 | +117.9 | +59.9 | +50.8 | -30.0 | 25/25 |
+| 2011 H2 | 27 | +24.4 | +5.1 | +88.8 | +46.3 | +98.1 | +25.3 | +50.1 | -30.0 | 27/27 |
+| 2012 H1 | 26 | +15.8 | -2.5 | +43.9 | -0.5 | +88.1 | +26.4 | +38.5 | -30.0 | 20/26 |
+| 2012 H2 | 27 | +51.4 | +30.2 | +59.6 | +10.2 | +137.0 | +88.8 | +48.5 | -16.2 | 27/27 |
+| 2013 H1 | 25 | +25.4 | +2.9 | +66.0 | +30.2 | +107.4 | +70.3 | +35.2 | -16.2 | 25/25 |
+| 2013 H2 | 27 | +5.0 | -12.9 | +57.4 | +34.2 | +48.9 | +19.6 | +25.4 | -16.2 | 16/27 |
+| all | 209 | +35.7 | +13.4 | +66.9 | +37.1 | +113.4 | +59.4 | +46.3 | -18.8 | 192/209 |
+
+2-year scenario landing by class: CHEAP BASE 179, CHEAP BEAR 12, CHEAP BULL 7, FAIR BASE 1, FAIR BULL 10.
+
+## What the series suggests (hypotheses)
+
+- **CHEAP kept paying, less than in 2008-2009.** 192 of 198 CHEAP dates met their 2-year expectation (median +68.3%, +39.5 points against
+  SPY); the six misses are 2012-04-05 to 2012-05-11 (+14% to +31% over two years, 10-23 points behind SPY), bought at 30-32x FY12E, the
+  top of the class's multiple range, just before the 2012 summer drawdown. The CHEAP call rested on the ten-year window still holding the
+  growth decade (median 40x falling to 28x); the sensitivity run (no outcome read) showed a five-year window would have called 93 of these
+  dates RICH and 21 FAIR, and those dates returned strongly. A hypothesis only: for a recovered compounder, the long window read its
+  multiple better than the short one here.
+- **FAIR missed by being too cautious.** All 11 FAIR dates (July-October 2013, 34-36x FY13E, the 64th-67th percentile of the window)
+  returned +50% to +60% over two years and beat SPY by 27-37 points, landing at BULL; their one-year return was flat (+1.2% median), so the
+  call looked right for a year. The engine's 2014 margin step (+150-200bp) was in the inputs; the price simply kept compounding.
+- **The guided margin step mattered little to classes** (no step moves 1 class) but every BASE from 2011 on carried it; the 2-year paths
+  landed at BASE on 179 of 198 CHEAP dates, so the guides plus the step read the near-term earnings path well.
+- **Company figures excluding one-offs:** GAAP throughout would have moved 9 dates from CHEAP to FAIR (2012-04-05, 2012-04-13,
+  2012-04-20 and six of July-September 2013); three of them are CHEAP misses of spring 2012, the six of 2013 then beat their hurdle as
+  CHEAP did. Mixed on one stock: not evidence for either basis.
+
+## Not concluded
+
+Four years of one stock in a long bull market mostly test "buy lower" (retro/README.md, "Scoring a single stock"); 192 of 198 is not
+evidence of a rule.

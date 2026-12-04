@@ -50232,6 +50232,168 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md`: hypotheses, never inputs.
 
+### SBUX 2010-2013
+
+The owner asked for 2010-2013 ("same rules as before"); the code is branch `claude/admiring-rubin-al3jjp` at 792da355 (SBUX 2008-2009
+merged and re-checked), built on `claude/sbux-retro-2010-2013` in a new session without opening the 2008-2009 outcomes, SERIES.md or
+FINDINGS.md. A full-data batch: on 2026-12-03 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name
+("BottomUpRetro research-bot"), and EDGAR full-text search (`efts.sec.gov`) answered too. The fact sheet only gains facts:
+`gen_sbux_1013.py` appends to the 2008-2009 sheet that `gen_sbux.py` regenerates byte for byte, and asserts every earlier source, vintage,
+print, guide, split, one-off test and the rule-T block unchanged (running `gen_sbux.py` then `gen_sbux_1013.py` reproduces the committed
+sheet byte for byte). 209 weekly dates, 2010-01-08 to 2013-12-31, none refused; the 105 models of 2008-2009 rebuild byte-identical.
+
+```bash
+python3 retro/tools/edgar.py fetch 829224 DIR --from 2009-11-01 --to 2014-01-31 --forms 8-K 10-K 10-Q 10-K/A 8-K/A
+python3 -I retro/generators/sbux/gen_sbux.py DIR                # the 2008-2009 sheet (byte for byte)
+python3 -I retro/generators/sbux/gen_sbux_1013.py DIR           # appends 2010-2013; --check compares with the committed sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_sbux_1013.json  # 362/362
+python3 retro/build_sbux.py --weekly 2010-01-04 2010-12-31      # 52 dates
+python3 retro/build_sbux.py --weekly 2011-01-03 2011-12-31      # 52
+python3 retro/build_sbux.py --weekly 2012-01-02 2012-12-31      # 53
+python3 retro/build_sbux.py --weekly 2013-01-07 2013-12-31      # 52
+python3 retro/generators/sbux/controls_sbux.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31 --built
+python3 retro/generators/sbux/sens_sbux_1013.py SCRATCH
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c SBUX; done
+```
+
+Read, by the session's model directly with no delegated transcription: the five-year selected data, statements of earnings, segment notes,
+cash flow statements, Item 1 openings, competition sections, Item 5 dividend sentences and MD&A 'View Ahead' paragraphs of the FY2010-FY2013
+10-Ks; the sixteen earnings releases of Q1 FY10 to Q4 FY13 (statements of earnings, store data, the Q4 balance sheets, the targets, the
+reconciliations of GAAP to non-GAAP measures); the 8-K of 2010-03-24 (the first dividend); the 8-K of 2013-11-12 (the Kraft arbitration
+award, its updated statements and reconciliation); and every other 8-K of November 2009 to January 2014 by its item text (the Teavana merger
+agreement of 2012-11-15, the segment recasts of 2012-01-12 and 2013-01-29, repurchase authorizations, officer, meeting, debt and Rule
+10b5-1 8-Ks). **Not read:** the 10-Qs (each release prints the quarter's statements and store data), the proxy statements, the
+conference calls and the investor-day presentations the releases point to (not filed). Each source's date comes from EDGAR's acceptance
+time (after 16:00 ET, the next trading day); the source ids are `SB27`-`SB52`. Decided on 2026-12-03, before any 2010-2013 model was built
+or any outcome computed:
+
+- **The company and the calendar.** Starbucks Corporation, NASDAQ: SBUX, on every date (each 10-K: "Formed in 1985, Starbucks
+  Corporation’s common stock trades on the NASDAQ Global Select Market (“NASDAQ”) under the symbol “SBUX.”"; no `company_names`). Fiscal
+  2010 is a 53-week year ending 2010-10-03 ("The fiscal year ended on October 3, 2010, included 53 weeks, with the 53rd week falling in
+  our fourth fiscal quarter."), as published: the Q4 FY10 print is a 14-week quarter against a 13-week one (+17.2%), and Q4 FY11 a
+  13-week quarter against it (+6.8%); the year ends of fiscal 2010-2013 are dated from the Q4 releases that first state them. Prices as
+  traded (Yahoo's close x2 for the 2015 split, after every date); no split or distribution in the range.
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:04-16:28 ET), so each print is dated the next
+  trading day (2010-01-21 ... 2013-10-31; the nine releases of Q3 FY11 to Q3 FY13 came on Thursdays, so those prints are dated a Friday,
+  which is then the week's date). The 10-Ks: FY2010 accepted 2010-11-22 15:48 ET (during the session, dated that day), FY2011 2011-11-21, FY2012
+  2012-11-19, FY2013 2013-11-19. Each Q4 print extends the history to its 10-K.
+- **History: diluted EPS before the cumulative effect** (as in 2008-2009), each year from the latest filing that reports it, the ten
+  fiscal years to the latest one, years the new 10-K's five-year data no longer print carried from the latest earlier vintage. **The
+  company's figures excluding listed one-offs (the ACN rule, as decided for fiscal 2008-2009):** FY2010 $1.28 without the restructuring
+  charges (Q4 FY10 release; GAAP $1.24; the release's "Non-GAAP Diluted EPS on a 52-week basis" $1.23 is unused, as the extra week is no
+  one-off and fiscal 1999 and 2004 stand as published); FY2011 $1.52 without the non-routine gains, the sale of properties and the
+  Switzerland and Austria transaction (Q4 FY11 release; GAAP $1.62); FY2012 GAAP $1.79 (no listed item); FY2013 **$2.26 without the
+  Kraft arbitration charge** (the 8-K of 2013-11-12, dated 2013-11-13: "Full year fiscal 2013 non-GAAP ... earnings per share were
+  $1,721.4 million and $2.26"; GAAP $0.01 after the $2,784.1 million pre-tax charge, which exceeds the year's $8.3 million of net
+  earnings, so GAAP would fail the AAPL FY2002 test). FY2013's $2.26 keeps the $0.06 of non-routine joint-venture gains, as no filing
+  prints the year without them (the FY2014 guide states its growth "excluding combined gains of $0.06", no figure). Each in every
+  vintage that holds the year; FY2008-FY2009 keep the company's $0.71 and $0.80.
+- **The Kraft award.** The Q4 FY13 release (2013-10-31) printed fiscal 2013 before the award ($2.26 GAAP); the 8-K of 2013-11-13 restates
+  the quarter and the year for it and prints the company's figures excluding it, which equal the release's ($0.63, $668.9M; $2.26,
+  $2,458.7M). The figures stay; the restatement is text from its date (`later_notes`, `fy_actual_later`, new in `build_sbux.py`). The
+  FY2013 vintage's pre-tax margin and tax rate (the EPS check, display only) are read without the charge: its pre-tax $2,554.2M (the
+  10-K's components table) and taxes plus the charge's $1,071.0M tax effect.
+- **Quarters at the company's figures where a release reconciles both columns** (as in 2008-2009): Q1 FY10-Q3 FY11 excluding restructuring
+  charges; Q4 FY11 excluding the gain on sale of properties against Q4 FY10 excluding restructuring only, from the Q4 FY10 release ($0.37
+  vs $0.37, 13.79% vs 14.30%; the Q4 FY11 release's year-ago column also removes the extra week, $0.32 and 13.2%, unused: no class either
+  way); Q4 FY12 GAAP against Q4 FY11 excluding its gain ($0.37, 13.8%, the release's reconciliation; the operating income from the Q4 FY11
+  release). Q2 FY13 and Q4 FY13 keep their $0.03 joint-venture gains (no figure without them is printed). Revenue as reported throughout.
+- **Current-FY EPS: the latest fiscal-year EPS range's midpoint**, as in 2008-2009. FY2010: the Q4 FY09 release's growth on $0.80, then
+  the non-GAAP ranges excluding the expected restructuring charges ($1.05-1.08, $1.19-1.22, $1.22-1.23; the Q1 and Q2 FY10 releases print
+  the GAAP range beside it, display only). FY2011 to FY2014: the ranges as published ($1.41-1.47 to $1.50-1.51; $1.75-1.82 to
+  $1.81-1.84; $2.04-2.14 to $2.22-2.23; $2.55-2.65), each a later year's until that year is current. The Q3 FY11 release's FY2012 "15% to
+  20%" growth has no published base yet (no field), and the Q3 FY12 release's lowered Q4 FY12 EPS is a quarter (display only: the
+  $1.81-1.84 range stands; the controls find it moves no date).
+- **Forward revenue growth.** Fiscal 2010 and fiscal 2011 to the Q2 FY11 release are guided in words ("mid-single digit", "mid-to-high
+  single-digit"; no field), so BASE is the latest quarter's revenue growth there; then "approximately 10%" for fiscal 2011 (Q3 FY11, on a
+  comparable 52-week basis, read as stated) and fiscal 2012 (Q3 FY11 to Q1 FY12; the Q2 FY12 "low teens" is words, so 10% stands), the
+  Q3 FY12 release's **Q4 FY12 range of 10% to 12%, the first next-quarter revenue guide of the series** (BASE first, method r2), and
+  10% to 13% for fiscal 2013 and 2014 (the Q4 FY13 release's "10% or greater" a one-sided bound, so 10% to 13% stands). BASE adds the
+  vintage's net buyback over the history.
+- **A guided margin step, new for SBUX.** From the Q1 FY10 release the targets state a consolidated operating margin in numbers: FY2010
+  "consolidated non-GAAP operating margin will be in the range of 11% to 12%" (then 12% to 13%; "at the high end" is words, so 12% to 13%
+  stands), a level on the last full year's margin excluding the charges (`op_margin_guide_pct`, the ADBE and ACN rule); from FY2011 an
+  improvement over the last full year's margin, read as a step from it (`op_margin_step_bp`: 50 to 100bp over FY10's non-GAAP 13.75%
+  and FY11's non-GAAP 14.51%, approximately 100bp over FY12's 15.02%, 150 to 200bp over FY13's 16.51% without the charge). The 2008-2009
+  batch had none in numbers ("expand slightly", segment targets, "double digits"), so the reading is the same rule meeting new facts.
+  The segment targets stay components (the MSFT segment rule); the Q3 FY13 release's Q4 margin target is a quarter (display only).
+- **Dividends, new for SBUX** (the TMO encoding): $0.10 a quarter from the 8-K of 2010-03-24 (dated 2010-03-25, "The quarterly dividend
+  of $0.10 per share will be paid on April 23, 2010"), $0.13 from the Q3 FY10 release (its statement row; no filing states the increase
+  earlier), $0.17, $0.21 and $0.26 from the Q4 FY11, Q4 FY12 and Q4 FY13 releases that declare them. Repurchase authorizations are text
+  (repurchases reach BASE through the diluted shares).
+- **Signals and thresholds unchanged:** the FY2007 10-K's four growth rates and the operating margin, with the rule-T thresholds over
+  fiscal 1998-2007 (frozen). Every release of the range states consolidated comparable store sales in numbers, so none is n/r. The store
+  counts are each release's total, Teavana's stores in from Q2 FY13 as published (the release's "All Other Segments").
+- **Acquisitions and deals as published:** Teavana (agreement 2012-11-15, text until its 2012-12-31 close, then in the figures); the
+  Switzerland and Austria, Maxim's (China) and Evolution Fresh transactions in the figures as published; the Kraft arbitration (above).
+  The segment recast 8-Ks change no consolidated figure (not vintages).
+- **Durability: DURABLE.** No FY2010-FY2013 10-K uses the word cyclical (asserted); the "why" quotes each 10-K's Item 1 opening and its
+  competition sentences ("Our primary competitors for coffee beverage sales are quick-service restaurants and specialty coffee shops.").
+- **Live themes: CLOUD (live 2012-10-30) out of scope,** read on the vintage 10-K: no FY2010-FY2013 10-K contains the word cloud
+  (asserted), and a coffee retailer is not the hardware, storage, database or data-center outsourcing business its scope names; the "why"
+  quotes both live scopes from that date. ECOMMERCE and the later themes go live after the range.
+- **Anachronism list:** Verismo (2012-04-27), Starbucks Refreshers (2012-04-27) and Blonde Roast (2012-01-27) join `taxonomy_eras.json`,
+  each dated from EDGAR full-text search under CIK 829224 (every hit read); no model of any ticker contains any of them. Names of
+  businesses Starbucks bought (Teavana, Evolution Fresh, La Boulange) are left out, as they were public before.
+- **Adds nothing:** the 10-Ks' 'View Ahead' paragraphs (words repeating the releases' targets), the store, capital expenditure, tax-rate,
+  commodity-cost and quarterly EPS targets (components and display only), the debt 8-Ks of 2013, the repurchase authorizations.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.** Its year check warns on none (no quoted guide words name a fiscal year after the current one on
+  its date).
+- **Generator:** every figure is read from its own labelled row (each identity asserted: each statement's revenue against its own five-year
+  data, revenue, EPS and comparable store sales alike in every 10-K that reports a year and against the 2008-2009 sheet's FY2009 vintage,
+  each year-ago revenue against the year-ago release, each reconciliation's GAAP operating income and EPS against the statement, each Q4
+  release's year against the 10-K that follows, the Kraft 8-K's figures excluding the charge against the release); 362 strings checked word
+  for word against their own filings (362/362); `--check` regenerates the sheet byte for byte.
+- **Controls** (`controls_sbux.py`, now also bumping each margin target and dividend rate): 72 controls, none changes an earlier date; 64
+  change dates from their publication on, 8 are inert (later years' targets superseded before that year is current: the Q3 FY10 FY2011
+  EPS range and margin step, the Q3 FY11 FY2012 revenue and margin targets, the Q3 FY12 FY2013 EPS and revenue targets, the Q3 FY13 FY2014
+  EPS range and margin step).
+- **Scans:** `leak_scan.py`: 0 hits that are facts: 89,431 (model, later token) pairs, 1 hit, the 2010-07-09 model's 52-week low of $13.30 (a
+  price) against a later margin's '13.30'; the positive control finds the latest print's own token in 202 of 209 models (the 7 others
+  dated after the Kraft 8-K, whose note has no token of its own the models print alone). `forward_refs.py`: 3 hits in 73 facts, each a guide note naming the guide's own fiscal year ("read
+  only once fiscal 2013 is the current year"). `selftext.py`: 0 misses in 906 tokens against 121 dated filings. **A first draft's FY2010
+  vintage note named "the non-routine gains of 2011"**: `forward_refs.py` caught it, each vintage now names only its own years' items,
+  and the Q4 FY13 year's restatement words moved to a dated field of their own; 52 models' text changed, no figure, before any outcome.
+- **Regression:** the 105 models of 2008-2009 rebuild byte-identical after every builder change.
+- **Firewall** (after the build was committed, before any outcome): 0 files changed and no planted text at all 25 cutoffs (the first
+  built date, every print, vintage and dividend date, CLOUD's live date 2012-10-30, the Kraft 8-K's date and 2014-01-01: 105 to 314
+  dates each). The SBUX plants gain, for this range, a later margin target for every guide that states one (a level of -99% or a step of
+  -999bp), a later dividend rate, and a later restatement note on every print and Q4 year public before the cutoff (`firewall.py`, the
+  SBUX block only). The commands block's cutoffs are:
+  `2010-01-08 2010-01-21 2010-03-25 2010-04-22 2010-07-22 2010-11-05 2010-11-22 2011-01-27 2011-04-28 2011-07-29 2011-11-04 2011-11-21
+  2012-01-27 2012-04-27 2012-07-27 2012-10-30 2012-11-02 2012-11-19 2013-01-25 2013-04-26 2013-07-26 2013-10-31 2013-11-13 2013-11-19
+  2014-01-01`.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 198, FAIR 11 of 209 dates; BUY 195, ACCUMULATE 14.** The ten-year window still holds Starbucks' growth decade (median 40x the
+  current-year EPS in January 2010, 28x by late 2013), so the price at 19-36x the current-year EPS sits at the 10th-67th percentile of it; the FAIR dates are
+  July to October 2013 (34-36x FY13E), ACCUMULATE also 2012-04-13 and 2013-07-12.
+- **BEAR** is FY2008's -18.4%/yr ($0.87 to $0.71, the company's figures) on every date; **BASE** runs from -3.3%/yr (January 2010, Q4
+  FY09's -3.7% revenue) to +15-22%/yr from 2011 on the revenue guides and the margin steps.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline; no outcome consulted;
+`sens_sbux_1013.py`): GAAP throughout (FY10 $1.24, FY11 $1.62 and FY13
+$0.01 in the history, the GAAP quarters and the FY2010 GAAP ranges) moves 9 classes (CHEAP to FAIR, 2012-04-05 to 2013-09-06) and 37
+tiers; FY2013 at GAAP alone 2 (2013-11-22, 2013-11-29); FY2010-FY2011 at GAAP alone none; no guided margin step 1 (2013-12-31); the Q4
+FY11 year-ago quarter on the 52-week basis, "low teens" as 13% and "10% or greater" as 10%, the FY2011 "~10%" unused, no dividend: none.
+**The batch's largest call is the frozen ten-year P/E window:** a five-year window moves 125 classes (CHEAP to RICH 93, to FAIR 21, FAIR to
+RICH 11, from 2011-07-01), as the window's growth decade is what makes 19-36x look cheap; every data signal at its BEAR value moves 69
+(CHEAP to RICH 55), at XBULL 11 (the FAIR dates of 2013 to CHEAP). No reading of the 2010-2013 filings moves more than 9.
+
+Judgement calls that could carry hindsight:
+- FY2010, FY2011 and FY2013 at the company's figures excluding listed one-offs, and the quarters on the same basis where a release
+  reconciles both columns (GAAP throughout moves 9 classes; FY2013 at GAAP alone 2);
+- the consolidated margin targets read as method r2's guided step (a level for FY2010, a step over the last full year from FY2011; no
+  step moves 1 class);
+- the Q4 FY11 year-ago quarter excluding restructuring only, not the extra week (no class);
+- "approximately 10% on a comparable 52-week basis" read as fiscal 2011's guide, "low teens" and "10% or greater" as words (no class);
+- the signals, still the FY2007 10-K's risk-factor growth rates, chosen in 2008 by a builder who knows the decade that followed;
+- the parts of the filings listed above as not read (a guide given only in a 10-Q or on a call would be missed).
+
+The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md` (the 2010-2013 section): hypotheses, never inputs.
+
 ## BMW (Bayerische Motoren Werke Aktiengesellschaft): the sixty-fourth ticker, in staging, built from 2016-03-18 (2008-2017 requested; every date before refused: data reachability)
 
 The BMW series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

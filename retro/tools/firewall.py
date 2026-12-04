@@ -89,6 +89,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 MNST         # the MNST series (Hansen Natural Corporation, HANS) in staging/retrospective (retro/README.md, "MNST")
     python3 retro/tools/firewall.py 2014-01-01 MNST         # MNST 2010-2013 (Monster Beverage Corporation, MNST, from 2012; retro/README.md, "MNST 2010-2013")
     python3 retro/tools/firewall.py 2010-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2014-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2010-2013: margin targets, dividends, later notes planted too)
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
     python3 retro/tools/firewall.py 2021-03-01 BMW          # BMW 2018-2021: also a planted outlook base, bound and revision, EV event, EV words and CRYPTO reading
     python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
@@ -2620,11 +2621,27 @@ try:
                 x.update(rev_guide_pct=[-99.0, -98.0])
             if g.get("q_rev_growth") is not None:
                 x.update(q_rev_growth=[-99.0, -98.0])
+            if g.get("op_margin_guide_pct") is not None:      # (SBUX 2010-2013) a margin target level or step
+                x.update(op_margin_guide_pct=[-99.0, -98.0])
+            if g.get("op_margin_step_bp") is not None:
+                x.update(op_margin_step_bp=[-999.0, -998.0])
             for k in ("eps_words", "eps_bound", "rev_words", "margin_words", "display"):
                 if k in x:
                     x[k] = "PLANTED"
             x.pop("withdrawn", None)
             f["guides"].append(x)
+        # (SBUX 2010-2013) a later dividend rate in SBUX's encoding, and a later restatement note on every print and Q4 year public
+        # before CUTOFF; the planted print drops the copied print's own notes
+        f["dividends"] = [d for d in f["dividends"] if d["published"] < cutoff]
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "annual": 39.96, "quote": "PLANTED"})
+        last.pop("later_notes", None)
+        last.pop("fy_actual_later", None)
+        for p in [p for p in f["prints"] if p["published"] < cutoff and p.get("quarter") != "Q1 FY99"]:
+            p["later_notes"] = [n for n in p.get("later_notes", []) if n["published"] < cutoff] + [
+                {"published": later, "source": last["source"], "note": "PLANTED"}]
+            if p.get("fy_actual"):
+                p["fy_actual_later"] = [n for n in p.get("fy_actual_later", []) if n["published"] < cutoff] + [
+                    {"published": later, "source": last["source"], "note": "PLANTED"}]
         for q in [p["quarter"] for p in f["prints"] if p["published"] < cutoff and p.get("quarter") != "Q1 FY99"]:   # next quarters
             n, y = int(q[1]), int(q[-2:])
             nq = f"Q{n % 4 + 1} FY{(y + (1 if n == 4 else 0)) % 100:02d}"
