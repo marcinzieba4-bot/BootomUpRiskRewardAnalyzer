@@ -49914,6 +49914,136 @@ not tuned.
 tables (the readers take the new labels; the outlook tables' revised columns are read by `outlook2`). BMW Brilliance is fully
 consolidated from 2022 (in the figures as published); GENAI and GLP1 go live and must be read on BMW's own words.
 
+### BMW 2022-2026: the BMW Group Reports 2021-2025 and fifteen quarterly reports, FY2022 excluded, the buyback, prose outlooks, a zero midpoint
+
+Built in a new session (branch `claude/bmw-retro-2022-2026`, from the newest code, `claude/admiring-rubin-al3jjp` at 269cf8b1) without
+opening the 2016-2021 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files). The owner asked for 2022-2026 "same
+rules as before"; this is BMW's last range, and its last date is 2026-11-27, the last-date rule of the ADBE, IBM, INTC and AMD batches.
+Everything above still applies; this section records what is new.
+
+```bash
+# DIR: the 2015-2026 reports, downloaded with a headless browser from the URLs in the fact sheet's sources (the 2015-2021 ones again)
+python3 -I retro/tools/pdf2text.py DIR
+python3 -I retro/generators/bmw/gen_bmw.py DIR                           # 45 prints, 11 vintages; every 2015-2021 fact unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist.json                   # 937/937
+python3 retro/build_bmw.py --weekly 2008-01-01 2017-12-31               # regression: the 94 models of 2016-2017 byte for byte
+python3 retro/build_bmw.py --weekly 2018-01-01 2021-12-31               # regression: the 209 models of 2018-2021 byte for byte
+python3 retro/build_bmw.py --weekly 2022-01-01 2026-11-27               # 256 built (2022-01-07 .. 2026-11-27), none refused
+python3 retro/build_bmw.py --gate-md
+python3 retro/tools/controls.py BMW 2022-01-01 2026-11-27                # the five vintages: 0 change an earlier date
+python3 retro/generators/bmw/controls_bmw.py 2022-01-01 2026-11-27      # print, EV, CRYPTO, GENAI, GLP1 and FY2022 controls: 0 earlier
+python3 retro/generators/bmw/sens_bmw_2226.py SCRATCH                   # the calls below, classified offline
+python3 -I retro/tools/docs_corpus.py BMW DIR CORPUS && python3 -I retro/tools/selftext.py BMW --filings CORPUS \
+    --allow Xetra "BMW Group Archive" "Company Reports" GATE.md PressClub
+```
+
+**Sources.** Twenty more reports, each listed on the Company Reports page (read 2026-12-03 with a headless browser) and cited by its
+PDF URL: the BMW Group Reports 2021-2025 and the quarterly reports of Q1 2022 to Q3 2026 (the first and third quarters "Quarterly
+Statements", the second "Half-Year Reports"). Every needed report could be reached; nothing was taken from a secondary copy and no file
+name was guessed. Ad hoc announcements and press releases are still not read (the source rule), so a guidance change they carried enters
+with the next report. The generator appends (`docs22`, `cal22`, `QSID22`, `SPEC22`, `vintage3`); the 2015-2021 part is unchanged and
+the earlier facts are asserted equal to the committed sheet.
+
+**Dates.** Each report's date is the one the latest annual report's financial calendar gives, as from 2019 (each label as that calendar
+prints it); each counts from the next Xetra trading day. Two cases are new and disclosed: (a) the BMW Group Report 2024's own calendar
+gives its Annual Conference as 14 March 2025, while the Report 2023's calendar, published before it, gave the report 20 March 2025: the
+earlier-public date, the later and conservative one, stands (`release_time` says so); (b) no calendar published before the BMW Group Report
+2025 lists it (the Report 2024's covers 2025 only), so its own calendar's Annual Conference, 12 March 2026, dates it (the Annual Report
+2015's own-calendar reading). As a sanity check every PDF's creation date is on or before its date. The Q3 2026 print's "next print"
+says that no calendar public by then dates the Report 2026.
+
+**Layouts and readers.** The quarterly tables change three times (separate quarter and period tables to 2023; from 2024 the quarter and
+the period side by side; from 2026 "Earnings per ordinary share"), and the annual reports' "BMW Group in Figures" splits its five-year
+rows over one or two tables (from the Report 2024 the revenue table holds four years). New readers (`fig3`, `annual3`, `ten_year3`,
+`phrase`) take every figure by its label and its column: a figure belongs to the header column its right edge aligns with, so a footnote
+marker or the neighbouring column's text never enters it. Each quarter's published Automotive EBIT margin, each period against the sum of
+its quarters, each year-ago column against the year-ago report, the five-year against the ten-year tables, and the Q4s (the year less the
+nine months) are asserted; no year-ago figure was restated in 2022-2026 (`q4_restated` empty).
+
+**Encodings (decided before any outcome was computed).**
+
+- **EPS** stays IFRS EPS of common stock (from the Report 2025 "ordinary share", the same class) from each report's five-year table, the
+  earlier years carried: FY21 €18.77, FY22 €27.31, FY23 €17.67, FY24 €11.62, FY25 €11.89; no year restated.
+- **FY2022 is excluded as distorted.** BMW Brilliance (the Chinese joint venture) is fully consolidated from 11 February 2022 (in the
+  figures as published, revenues +16% to +39% a quarter through Q4 2022), and the remeasurement of BMW's previously held 50% interest
+  yields a €7,649 million gain in the financial result, which the report calls "tax-neutral". Against the year's €18,582 million net
+  profit that leaves €10,933 million without it, so the one-off benefit exceeds half the profit without it: the mirror of the AAPL FY2002
+  test is met, and no BMW report prints an EPS without it, so FY2022 is excluded (the NEM FY2019, MU FY2011 and CHTR FY2016 reading), as
+  the latest year (FY21's €18.77 stands for FY23E, the label names the exclusion) and then a gap ("ex-FY22" in BEAR's and the window's
+  span), its days out of the P/E window (`eps_excluded`, new in `build_bmw.py`). The Q1 2022 and Q1 2023 prints keep the gain in their
+  quarter as published (pre-tax margin +2,523bp, then -2,535bp at the signals' BEAR and XBULL ends), as the 2019 and 2020 quarters kept
+  their one-offs. FY2021 (the €562 million pension changeover and the antitrust provision reversal against €12,463 million) and FY2023-
+  FY2025 (no listed one-off near the test) are kept.
+- **Shares and the buyback.** From 2022 BMW buys back its own shares; the stock table prints issued shares and "Shares bought back as
+  of reporting date", so the share history is issued less bought back (646.1M at 2022 to 607.1M at 2025; 661.4M at 2021 with none held),
+  and the net share change in BASE becomes a small buyback (the `shares_note` and the balance text say so). Removing it moves no class.
+- **The guided margin step.** No report gives a numeric revenue, EPS or profit guide (deliveries and profit before tax in words, display
+  only, no longer transcribed: "in words (no field)"); the Automotive EBIT margin range is the guided step from the last reported year's
+  margin, as before. From the Report 2023 the outlook is prose, not a table, so each range is read from its own sentence, checked word for
+  word (`phrase`): 2022 7-9% (the Report 2021's figure with the war in Ukraine, its pre-war 8-10% text only), 2023 8-10%, then 9.0-10.5%
+  from Q2 2023; 2024 8-10%, then 6-7% from Q3 2024; 2025 5-7%, then 5-6% from Q3 2025; 2026 4-6%, then 1-3% from Q2 2026 and -0.5% to
+  0.5% from Q3 2026.
+- **A non-positive midpoint (new, decided here).** Q3 2026's "-0.5% to 0.5%" has a midpoint of 0, where the frozen step,
+  (midpoint - last year's margin) / midpoint, divides by zero. A guide whose figure gives the rule no meaning is read as no numeric guide
+  (the LLY 2008 and CRM 2012 loss-guide rule), so the four dates from 2026-11-06 carry no guided step and the margin signal reads the
+  latest quarter's change; keeping Q2 2026's 1-3% instead moves no class.
+- **The step's arithmetic at low guides (recorded, not changed).** As in 2020, low guided margins against a higher last year make the
+  frozen step extreme: with 6-7% for 2024 against FY23's 9.81% BASE reaches -66%/yr; with 1-3% for 2026 against FY25's 5.32% it is
+  -173%/yr, which the two-year compounding turns into a positive EPS. A rule for guided margins near zero would be a new method version,
+  the owner's call.
+- **BASE** is still the latest quarter's Group revenue growth as reported plus the net share change.
+- **Signals and rule T** unchanged (the Annual Report 2015's values); Financial Services profit before tax stays positive throughout.
+- **Dividend** the annual report's proposal, checked against its own sentence: €5.80 (2021), €8.50, €6.00, €4.30, €4.40 (2025).
+- **Kind DURABLE**: no BMW Group Report 2021-2025 contains "cyclical" (asserted; "Cyclic Materials" in 2023-2025 is a company BMW
+  invests in).
+- **Themes**, each read on the annual report's own words. **EV** stays on the watch list, company-acknowledged: every report of 2021-2025
+  keeps the risk report's sentence on "short-term supply and demand distortions in the transition from conventionally powered vehicles
+  to alternative drive concepts" (2023 "disruptions in both supply and demand", 2024 "alternative drivetrain types", 2025 "fluctuations
+  in supply and demand"), one event per report (the F encoding, a factor pair netting to zero, text only). **GENAI** (live 2022-11-30) is
+  out of scope: the Reports 2021 and 2022 name no generative AI, and the Reports 2023-2025 name it only as BMW's own tool ("The development
+  of generative AI is still in its infancy and industrialisation has only just begun.", and the 2024 and 2025 equivalents); its scope
+  names no carmaker. **GLP1** (live 2023-08-08) is out of scope: no report names GLP-1 drugs, obesity or weight loss. **CRYPTO** stays out
+  of scope: no report names crypto assets, digital currencies or blockchain. The rest name no carmaker. Readings in `theme_readings`,
+  text only.
+- **Not encoded**: the 2026 tariff effects on the margin ("around 1.25 percentage points", then "around 2.5") are words inside the
+  range; the strategic targets (an Automotive EBIT margin of 8-10%, a Group EBT margin above 10%) are long-term ambitions, not a year's
+  guide. Anachronisms: NEUE KLASSE (2022-03-16), BMW i5 (2023-03-15), iX2 (2023-05-04) and Panoramic iDrive (2025-03-20) join the list,
+  each dated by the earliest BMW report read that names it.
+- **Currency and the benchmark**: the euro-against-SPY question stays recorded for the owner; the shared method is unchanged.
+
+**Results.** CHEAP 163, RICH 73, FAIR 20 of 256 dates (2022: CHEAP 44, FAIR 8; 2023: CHEAP 52; 2024: CHEAP 44, RICH 5, FAIR 3; 2025:
+RICH 46, FAIR 4, CHEAP 2; 2026: RICH 22, CHEAP 21, FAIR 5); legacy tiers BUY 172, AVOID 51, ACCUMULATE 21, WATCHLIST 12. The stock traded
+at 3.7-17.3x the standing EPS in 2022 (the high end in January-March 2022 on FY20's €5.73), 4.7-6.0x in 2023 and 3.8-6.4x in 2024 against
+a window median of 7.2-9.0x, and at 4.3-8.3x in 2025-2026 against 6.9-7.5x; the RICH dates of 2025-2026 rest on the guided step's
+negative BASE.
+
+How far each call moves the classes (`sens_bmw_2226.py`, classified offline before any outcome): the signals at BEAR 51 (CHEAP to RICH
+27, FAIR to RICH 20), at XBULL 38 (all from 2024-11-08); no margin step 36; a five-year P/E window 29; FY2022 kept at IFRS €27.31 (the
+gain in) 23, all from 2024-11-08, as the FY2023-FY2025 history then holds it; Q3 2026's range leaving 1-3% standing 0; no buyback term 0;
+EV not acknowledged 0.
+
+**Validation.** Verbatim 937/937 (the 500 earlier strings included); `retro_tool run` on all 256 (point-in-time checks passed; 78 false
+calendar-year warnings: the financial calendars' next-report dates and a 0.2096 tax rate); regression: the 303 models of 2016-2021
+rebuild byte for byte; controls: the five vintages (`controls.py`) and 64 print controls (each print's revenues and outlook range, each report's EV words, each CRYPTO,
+GENAI and GLP1 reading, each vintage's excluded FY2022) change only dates on or after their publication (0 earlier; 4 inert: the Report
+2021's GLP1 reading, superseded before GLP1 goes live, and the FY23-FY25 vintages' excluded FY2022 figure, shown only in the FY23E label); scans: `leak_scan` 0 hits (positive control
+256/256), `forward_refs` 0 (one first-draft forward reference, the Report 2025's "ordinary share" wording in the FY2021-FY2023 vintages'
+`eps_basis` text, never in a model, found and fixed before any outcome), `selftext` 0 misses over 45 reports.
+
+**Firewall.** The BMW block now also plants later GENAI and GLP1 readings and an excluded FY2022 in the planted vintage. At the 24
+cutoffs 2022-03-16, 2022-05-05, 2022-08-03, 2022-11-03, 2022-11-30 (GENAI live), 2023-03-15, 2023-05-04, 2023-08-03, 2023-08-08 (GLP1
+live), 2023-11-03, 2024-03-20, 2024-05-08, 2024-08-01, 2024-11-06, 2025-03-14, 2025-03-20, 2025-05-07, 2025-07-31, 2025-11-05,
+2026-03-12, 2026-05-06, 2026-07-30, 2026-11-04 and 2026-11-28: 0 gate results changed on the 742-987 weekly dates before each, and 313 to
+559 models rebuilt byte for byte with no planted text; every price cache parses after the runs (run one at a time).
+
+**Judgement calls that could carry hindsight.** The session knew what BMW did after 2021 (the record 2022-2023, the 2024 profit warning,
+the tariffs and China in 2025-2026). Each call was made by the existing rules before any outcome: FY2022 excluded by the mirror test
+(the batch's EPS call), the shares less those bought back, the prose ranges read from their own sentences, the zero midpoint read as no
+guide (no class), the Report 2024's conservative date, the Report 2025 dated by its own calendar, and the source rule that leaves ad hoc
+announcements unread (a reader with hindsight knows the September 2024 and October 2025 guidance cuts came by ad hoc release weeks
+before the quarterly reports; the models carry the earlier ranges until those reports). The frozen step formula's extremes in 2024-2026
+are recorded, not tuned.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
