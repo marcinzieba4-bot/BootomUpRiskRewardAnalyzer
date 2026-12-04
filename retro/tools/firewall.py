@@ -111,6 +111,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 ETR          # ETR 2010-2013: also planted business rows, price labels and the CLOUD reading
     python3 retro/tools/firewall.py 2018-01-01 VMC          # VMC 2014-2017: also a later net earnings guide, later theme readings and a later print's revenue label
     python3 retro/tools/firewall.py 2018-01-01 ETR          # ETR 2014-2017: also a planted reading of every live theme (theme_reads)
+    python3 retro/tools/firewall.py 2022-01-01 ETR          # ETR 2018-2021: also planted EV and CRYPTO readings and a display-only (unused) guide
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -3185,7 +3186,8 @@ try:
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, pe_window_start="2099-01-01",
                  theme_note="PLANTED", price_label="PLANTED", why="PLANTED")   # the CLOUD reading and price label (ETR 2010-2013)
-        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}   # each theme's reading (ETR 2014-2017)
+        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",   # each theme's reading (ETR 2014-2017)
+                                                   "EV", "CRYPTO")}                                            # EV and CRYPTO (ETR 2018-2021)
         for g in f["guides"]:
             if g.get("doc") == "PLANTED":
                 for k in ("eps_guide", "rev_guide", "rev_guide_label", "volume_guide"):
@@ -3193,6 +3195,8 @@ try:
         for y in sorted({g["fy"] for g in f["guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_lo": 0.03, "eps_hi": 0.04,
                                 "display": "PLANTED", "basis": "PLANTED", "words": "PLANTED"})
+            f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_lo": 0.05, "eps_hi": 0.06,
+                                "display": "PLANTED", "basis": "PLANTED", "unused": "PLANTED"})   # a display-only adjusted range (ETR 2018-2021)
         for x in f.get("listings", []):
             if x.get("note") == "PLANTED":
                 x["symbol"] = "PLANTED"

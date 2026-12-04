@@ -36,6 +36,11 @@ the merchant nuclear plants, impairments, sales, the DOE awards for earlier year
 operational EPS; the income tax items the company keeps in both bases stay in, each year tested; the guides are the consolidated
 operational ranges (the Utility, Parent & Other adjusted ranges a component, display only); from ECOMMERCE's live date (2015-01-01),
 STREAMING's and ENERGY_TRANSITION's, each vintage carries its own 10-K's reading of every live theme (theme_reads): none names Entergy.
+From 2018 (retro/README.md, "ETR 2018-2021"): 2017 and 2018 are the operational EPS (every special item a one-off, the 2017 tax
+reform's remeasurement among them); from the Q1 2019 release the company's only non-GAAP measure, adjusted EPS, leaves out the whole Entergy
+Wholesale Commodities business (its own results), so 2019 and 2020 are GAAP, the prints' EPS is as reported, and every guide of 2019-2021
+(adjusted EPS) is display only ('unused': the last full year's EPS stands, the rollover rule); a year-ago loss measures EPS growth on its
+absolute value (the CAT rule); EV (2020-01-01) and CRYPTO (2020-10-21) join the live themes each vintage reads on its 10-K's words.
 A Q4 release comes weeks before its 10-K, so a Q4 print carries its year's actuals (fy_actual) until the 10-K, the history kept at the
 ten fiscal years to the latest one (the HON, UPS and WM rule). No disruption theme in taxonomy_eras.json is live for an electric utility
 in 2008-2009 (OFFSHORE is scoped to IT services), so the watch list is empty; the builder refuses events, a change of company name, a
@@ -51,6 +56,7 @@ Usage
   python3 retro/build_etr.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_etr.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_etr.py --weekly 2014-01-01 2017-12-31
+  python3 retro/build_etr.py --weekly 2018-01-01 2021-12-31
   python3 retro/build_etr.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ETR/<AS_OF>
 """
@@ -79,7 +85,7 @@ ENGINE_THRESHOLDS = {"kwh": (-15, -7, 1, 3), "segment": (-7, -2, 4, 5), "revenue
 RULE_T_KEYS = {"kwh": (1, False), "segment": (1, False), "revenue": (1, False), "eps": (1, False),
                "margin": (10, False)}           # (rounding unit, lower is better)
 # the live themes whose reading a vintage carries on its own 10-K's words (theme_reads, from the FY2013 vintage; retro/README.md, "ETR 2014-2017")
-READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}     # EV, CRYPTO: ETR 2018-2021
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
 # items the company lists as special that are a business's own recurring results or costs (the fact sheet's EPS basis per print)
 RECURRING = {"ENOI results", "Non-utility nuclear spin-off dis-synergies", "Non-Utility Nuclear spin-off dis-synergies",
@@ -131,7 +137,8 @@ def check_print(p):
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]),
             "kwh_pct": pct(r["gwh_prior"], r["gwh"]), "seg_pct": pct(r["price_prior"], r["price"]),
             "margin": round(m, 2), "margin_prior": round(m0, 2), "margin_bp": round((m - m0) * 100, 1),
-            "eps_pct": pct(p["eps_q_prior"], p["eps_q"])}
+            "eps_pct": (pct(p["eps_q_prior"], p["eps_q"]) if p["eps_q_prior"] > 0 else      # a year-ago loss: on its absolute value
+                        round(round((p["eps_q"] - p["eps_q_prior"]) / abs(p["eps_q_prior"]) * 100, 2), 1))}
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     # a print may name items that remove a recurring cost under a name of their own (from the Q1 2010 release the 'Non-utility nuclear
@@ -163,7 +170,7 @@ def build(as_of, facts, raw, spx, engine, out):
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
     for g in [g for g in facts["guides"] if g["published"] <= as_of]:
-        assert set(g) - {"words"} == GUIDE_KEYS, (g["doc"], "a guide field the builder has no encoding for", set(g) ^ GUIDE_KEYS)
+        assert set(g) - {"words", "unused"} == GUIDE_KEYS, (g["doc"], "a guide field the builder has no encoding for", set(g) ^ GUIDE_KEYS)
         assert g["eps_lo"] <= g["eps_hi"] and g["eps_lo"] > 0, (g["doc"], "a guide must be a positive range")
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
@@ -222,13 +229,24 @@ def build(as_of, facts, raw, spx, engine, out):
     next_q = f"Q{nq % 4 + 1} {latest['fy'] + (1 if nq == 4 else 0)}"
 
     # ── current-FY EPS: the latest guidance range's midpoint on a usable basis, else the last full year's EPS ──
-    guides = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    allg = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    guides = [g for g in allg if "unused" not in g]     # an adjusted range that leaves out a business's own results gives no field
+    shown = [g for g in allg if "unused" in g]          # (ETR 2018-2021: display only)
+    assert not (guides and shown), (as_of, "a usable and an unused guide for the same year: decide which stands")
     if guides:
         g = guides[-1]
         eps_now = round((g["eps_lo"] + g["eps_hi"]) / 2, 2)
         eps_label = (f"{fy_e} guide midpoint ${money(g['eps_lo'])}-{money(g['eps_hi'])} ({g['doc']}, {g['published']})")
         guide_text = (f"{fy_now}: EPS guidance ${money(g['eps_lo'])}-{money(g['eps_hi'])} ({g['doc']}, {g['published']}): {g['display']} "
                       f"— basis: {g['basis']}" + (f"; {g['words']}" if g.get("words") else "")
+                      + f"; no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth)")
+    elif shown:
+        g, gs = None, shown[-1]
+        eps_now = eps_hist[last_fy]
+        eps_label = (f"{fy_e}: no EPS guide on a usable basis (the {gs['doc']}'s adjusted range leaves out the EWC business's own "
+                     f"results), FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
+        guide_text = (f"{fy_now}: adjusted EPS guidance ${money(gs['eps_lo'])}-{money(gs['eps_hi'])} ({gs['doc']}, {gs['published']}, "
+                      f"display only): {gs['display']} — {gs['unused']}" + (f"; {gs['words']}" if gs.get("words") else "")
                       + f"; no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth)")
     else:
         g = None
@@ -309,7 +327,11 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         sys.exit(f"{as_of}: a theme outside {sorted(READ_THEMES)} is live ({[k for _, k, _ in live]}); decide its reading on Entergy's own words first")
     kind, pit_risk = "DURABLE", 2
-    if g:
+    if not g and shown:
+        cat3 = (f"(3) The {fy_now} adjusted EPS guidance (${money(shown[-1]['eps_lo'])}-{money(shown[-1]['eps_hi'])}, {shown[-1]['doc']}) — "
+                f"display only: it leaves out the EWC business's own results, so FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the "
+                f"multiple")
+    elif g:
         cat3 = (f"(3) The {fy_now} EPS guidance (${money(g['eps_lo'])}-{money(g['eps_hi'])}, {g['doc']}) — midpoint "
                 f"${money(eps_now)} anchors the multiple")
     else:
@@ -350,7 +372,8 @@ def build(as_of, facts, raw, spx, engine, out):
                   f"${rw['en_eps']:.2f}")
         price_txt = (f"Entergy Nuclear average realized price {latest['seg_pct']:+.1f}% (${rw['price_prior']:.2f} to "
                      f"${rw['price']:.2f}/MWh, Table 5)")
-    volumes = (f"Utility retail GWh billed {latest['kwh_pct']:+.1f}% ({rw['gwh_prior']:,.0f} to {rw['gwh']:,.0f} GWh, Table 4's total "
+    table = "Appendix C's" if latest["published"] >= "2018-01-01" else "Table 4's"     # the releases' appendices from the Q4 2017 release
+    volumes = (f"Utility retail GWh billed {latest['kwh_pct']:+.1f}% ({rw['gwh_prior']:,.0f} to {rw['gwh']:,.0f} GWh, {table} total "
                f"retail sales); {price_txt}; as-reported EPS by business: {by_biz} (display only); revenue "
                f"{latest['sales_pct']:+.1f}% as reported (${rw['rev_prior_m']:,.0f}M to ${rw['rev_m']:,.0f}M); operating income "
                f"${rw['opinc_prior_m']:,.0f}M to ${rw['opinc_m']:,.0f}M; EPS: {latest['eps_note']}")
