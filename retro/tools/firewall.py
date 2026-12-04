@@ -87,6 +87,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
     python3 retro/tools/firewall.py 2021-03-01 BMW          # BMW 2018-2021: also a planted outlook base, bound and revision, EV event, EV words and CRYPTO reading
+    python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -1079,7 +1080,8 @@ if TICKER == "BMW":   # the gate's test and the models' (the FANG encoding; retr
                       # Models: on disk, a later print (absurd figures and outlook), a later vintage (absurd history, texts and
                       # dividend) and every BMW.DE and S&P 500 price from CUTOFF on times 10; every model before CUTOFF must rebuild
                       # byte for byte with no planted text. From BMW 2018-2021 the planted outlook also carries a restated base, a bound
-                      # and a revision, the planted vintage EV words, and a later EV event and CRYPTO reading are planted
+                      # and a revision, the planted vintage EV words, and a later EV event and CRYPTO reading are planted; from BMW
+                      # 2022-2026 also later GENAI and GLP1 readings and an excluded FY2022 in the planted vintage
     sys.path.insert(0, os.path.join(ROOT, "retro"))
     import build_bmw
     CACHE = [os.path.join(ROOT, "retro", ".cache", n) for n in ("BMW.DE.json", "_GSPC.json")]
@@ -1127,11 +1129,14 @@ if TICKER == "BMW":   # the gate's test and the models' (the FANG encoding; retr
                                                                                          "risk_short")}})
         f.setdefault("theme_readings", {}).setdefault("CRYPTO", []).append({"published": later, "source": last["source"],
                                                                             "reading": "PLANTED"})
+        for t in ("GENAI", "GLP1"):        # BMW 2022-2026
+            f["theme_readings"].setdefault(t, []).append({"published": later, "source": last["source"], "reading": "PLANTED"})
         v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"]))
         v.update(published=later, source=last["source"], fy_label="FY99",
                  eps_normalized={k: 0.01 for k in v["eps_normalized"]}, revenue_eur_b={k: 0.01 for k in v["revenue_eur_b"]},
                  diluted_shares_m={k: 1.0 for k in v["diluted_shares_m"]}, groups=[["PLANTED", 1, -99]],
                  dividend={"annual": 99.99, "year": 2099, "note": "PLANTED"},
+                 eps_excluded={"2022": {"eps": 99.99, "why": "PLANTED"}},
                  **{k: "PLANTED" for k in ("normalization", "revenue_note", "shares_note", "business_quote", "cyclical_note",
                                             "fcf_note", "groups_basis", "eps_basis", "ev_quote", "ev_reading")},
                  **{k: -99.0 for k in ("prev_fy_pretax_margin", "prev_fy_auto_ebit_margin", "check_pretax_margin", "tax_rate",
