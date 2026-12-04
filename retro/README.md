@@ -54628,6 +54628,166 @@ Judgement calls that could carry hindsight:
   the 10-Ks' words;
 - the parts of the filings listed as not read.
 
+
+### VMC 2018-2021
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for VMC, 2018-2021. same rules as before"); the code is the
+branch `claude/admiring-rubin-al3jjp` (371b601f, "Merge VMC 2014-2017"), as the coordinating session named it; nothing else was merged
+in. Built in a new session without opening the 2008-2017 outcomes or findings (`staging/retrospective/VMC/FINDINGS.md`, `SERIES.md`,
+the `outcome.json` files); no VMC profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was
+opened, and nothing of ETR, AWK or EIX (built beside it) was read. The method is still r2.
+
+```bash
+python3 retro/tools/edgar.py index 1396009 <dir>
+python3 retro/tools/edgar.py fetch 1396009 <dir> --from 2017-12-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/vmc/gen_vmc_1821.py --filings <dir> --facts-in <the 2008-2017 sheet>   # -> retro/facts/VMC.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_vmc_1821.json                                    # 259/259
+python3 retro/build_vmc.py --weekly 2018-01-01 2021-12-31                                          # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/vmc/controls_vmc.py --from 2017-12-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/vmc/sens_vmc_1821.py <scratch>
+python3 retro/tools/firewall.py 2022-01-01 VMC                                                     # and the cutoffs listed below
+```
+
+**A full-data batch.** On 2026-12-04 `www.sec.gov` and `data.sec.gov` served every filing document to `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address). Every filing of the range is Vulcan Materials Company's (CIK
+1396009); NYSE: VMC and the name unchanged on every date, the 2007 successor note text only, as before.
+
+Read, by the session's model directly with no delegated transcription: the fifteen earnings releases filed for Q4 2017 and Q2 2018 to
+Q3 2021 (8-K Item 2.02, Exhibit 99.1: the statements of earnings, the unit shipments and price tables, the 'Cash dividends per share'
+rows, the non-GAAP reconciliations, among them each 'Projected EBITDA' midpoint reconciliation, and the outlook paragraphs); the Q1 2018
+10-Q (no release was filed for the quarter: its statement of earnings, MD&A shipments and price table and outlook sentence); the dividend
+sentences of the Q1 2019, Q1 2020 and Q1 2021 10-Qs, and every 10-Q's outlook sentence (each repeats its release's range a day later);
+Items 1, 1A, 5, 6 (to FY2019) and 8 (the statements of earnings and cash flows and the segment note) of the FY2017-FY2020 10-Ks; and the
+7.01 presentation of 2019-09-17 (Aggregates Day: long-range words, a leverage target, no EPS, revenue or margin figure). Every other 8-K
+of the range was read by its items and first paragraph: the Aggregates USA closing (2017-12-29, after the close), the 2018 notes
+offerings, exchange offer and tender (2018-02-20, 2018-02-23, 2018-03-06), credit agreements (2018-02-26, 2020-04-13, 2020-09-11,
+2021-07-01), mine safety orders, officer and director changes, bylaw amendments, the annual meetings, the U.S. Concrete merger agreement
+(2021-06-07) and its completion (2021-08-26, after the close: from 2021-08-27). None states an EPS, revenue or margin figure for a year.
+**Not read:** the 10-Qs beyond the Q1 2018 print, the dividend sentences and the outlook sentences, the proxy statements, and the
+webcasts and presentations the releases point to (not filed). Each source's date is EDGAR's acceptance time; the source ids are
+`VM70`-`VM92`. Decided on 2026-12-04, before any 2018-2021 model was built or any outcome of the range computed:
+
+- **Every earlier fact unchanged:** the generator appends to the 2008-2017 sheet and asserts every earlier source, vintage, print,
+  guide, withdrawal, word, net earnings guide and dividend unchanged; the 523 models of 2008-2017 rebuild byte for byte from the
+  extended sheet and builder.
+- **Release timing.** The Q4 2017 8-K was accepted on Friday 2018-02-16 at 17:12 ET, after the close: it counts from Tuesday 2018-02-20
+  (Presidents' Day between); the Q2 and Q3 2018 ones after the close; from the Q4 2018 release every release before the open, keeping its
+  day. The Q1 2018 10-Q (no release filed: EDGAR lists no 8-K Item 2.02 between the Q4 2017 release and the 10-Q, the Q1 2015 and Q1 2017
+  encoding) was accepted on Friday 2018-05-04 at 10:18 ET, during the session, the last trading day of its week, so that Friday's model
+  holds it (the SCHW and LYB rule; new in `build_vmc.py`, whose same-day check accepted only an after-close filing). Weekly dates after a
+  print: 2018-02-21, 2018-05-04, 2018-08-02, 2018-11-01, 2019-02-15, 2019-05-03, 2019-07-26, 2019-11-07, 2020-02-19, 2020-05-07,
+  2020-08-05, 2020-11-06, 2021-02-17, 2021-05-05, 2021-08-05, 2021-11-05. Each Q4 release came before its 10-K with weekly dates between,
+  so the Q4 print's full year extends the history until the 10-K (`fy_actual`), each equal to the 10-K's figures (asserted).
+- **The Q1 2018 print** reads the 10-Q's statement of earnings and, unlike the Q1 2015 and Q1 2017 10-Qs, its MD&A table's 'Unit
+  shipments - tons' and 'Freight-adjusted sales price' rows (tons to one decimal; its year-ago 38.2M equals the Q1 2017 print's, itself a
+  10-Q, asserted to the tenth).
+- **The 2018 prints' year-ago gross profit is recast** (ASU 2017-07: the non-service pension cost leaves cost of revenues for other
+  nonoperating income, so gross profit moves and pre-tax earnings do not): the Q1-Q4 2018 prints' year-ago gross profit is $1.8 million
+  or less under the year-ago prints', and nothing else differs (asserted); each print against its own year-ago
+  column, as published.
+- **Four more vintages,** the FY2017-FY2020 10-Ks, each year from the latest filing that reports it, the ten fiscal years to the latest
+  one: EPS and total revenues from Item 6 (five years) to the FY2019 10-K, and from the FY2020 10-K, which has no selected financial data,
+  its statement of earnings' three years (the ACN FY21 rule), diluted shares from each statement of earnings, the earlier years carried;
+  each overlapping year equals the earlier filing's (asserted: no restatement of any year). FY2008 leaves with the FY2018 10-K, FY2009 with
+  the FY2019 10-K and FY2010 with the FY2020 10-K; FY2010-FY2012 stay excluded losses while in the ten years, and once FY2009 has left,
+  the ten-year window's days start with 2013 (its label then reads the years it holds: '7.0-yr' on 2020-01-03 to '9.0-yr' on 2021-12-31,
+  the frozen label rule).
+- **EPS: GAAP diluted EPS from continuing operations every year, all kept:** FY17 $4.40, FY18 $3.87, FY19 $4.67, FY20 $4.41.
+  - **FY2017 $4.40 is kept at GAAP** (the batch's EPS call): it carries the 2017 tax legislation's discrete benefits and the debt
+    purchase charges (the 10-Ks' footnote: "pretax interest changes of $148.0 million referable to debt purchases and $297.0 million of
+    discrete net tax benefits"). The Q4 2017 release lists, per diluted share, $1.99 of tax reform savings and $0.21 of an Alabama
+    valuation allowance release against $0.73 of debt purchase charges and $0.11 of other items: a net $1.36 of benefits under the $3.04
+    without them, so the mirror of the AAPL FY2002 test is not met, and no filing prints the year's EPS excluding only the tax items. The
+    release's Adjusted Diluted EPS ($3.04) also removes the real estate gains (read as recurring since 2010-2013), so it is unused, as
+    the 2014-2017 batch left the adjusted EPS unused.
+  - FY2018-FY2020 carry no item near the one-off tests (FY2020's pension settlement charge, $0.13, the largest).
+- **Current-FY EPS: the releases guide the year again** as "earnings from continuing operations of $X to $Y per diluted share", read as
+  the 2008-2009 batch read its ranges (`eps_guides`, the midpoint; every filing that states the range, a reiteration with the same
+  figures a guide of its own date): FY2018 $4.00-4.65 (the Q4 2017 release, the Q1 2018 10-Q, the Q2 2018 release), $3.85-3.95 (Q3
+  2018); FY2019 $4.55-5.05 (the Q4 2018 to Q3 2019 releases); FY2020 $5.20-5.80 (Q4 2019); FY2021 $4.80-5.40 (Q4 2020) and $4.85-5.30
+  "excluding land sale gain" (Q1 2021), used as published: the range excludes only a listed one-off (the $0.64 a share gain on the sale
+  of a reclaimed quarry), the ACN rule.
+  - **The 2020 withdrawal.** The Q1 2020 release: "Because of this uncertainty in aggregates demand, we are withdrawing our previous
+    financial guidance for 2020." (`withdrawals`, the 2007 encoding: the year's earlier range void), so FY19's $4.67 stands; the Q2 2020
+    release's "we are not reinstating earnings guidance at this time" is words (`guide_words`).
+  - **Net earnings at the Projected EBITDA midpoint** (`ni_guides`, the 2014-2017 reading of the KMI and TRGP rule, over the release's
+    diluted shares for the quarter, a point) is read only where the release states no per-share range: every release from Q4 2017 also
+    reconciles a net earnings midpoint, and where it states a range the per-share figure wins (the KMI rule: "the per-share figure where
+    stated"; `build_vmc.py` now refuses both on one date). So three releases give one: Q3 2020 ($607M over 133.268M, $4.555, the first
+    figure for 2020 after the withdrawal), Q2 2021 ($670M over 133.507M, $5.018) and Q3 2021 ($640M attributable to Vulcan over 133.544M,
+    $4.792, U.S. Concrete in). The reconciliations leave out future unusual items, as published.
+- **No revenue or margin guide in numbers,** so BASE is the latest quarter's total revenues growth as reported (-7.7% on Q3 2020 to
+  +16.6% on Q1 2019) plus the buyback; the Adjusted EBITDA ranges, shipments, price, segment gross profit, SAG, interest, DDA&A,
+  tax-rate and capital spending assumptions are components, display only (quoted in each guide line where a release states them). A
+  quotation that names a later year is left out (the Q3 2018 release's preliminary outlook for the next year: `forward_refs.py` caught
+  it in the first draft, before any validation output was kept).
+- **Dividends,** each from the first filing that states it: $0.28 a quarter (the FY2017 10-K), $0.31 (the Q1 2019 10-Q), $0.34 (the Q1
+  2020 10-Q) and $0.37 (the Q1 2021 10-Q); no release, 10-K or 8-K before each 10-Q states the new rate (asserted), and each release's
+  'Cash dividends per share' row agrees with the rate in force on its date (asserted). The repurchases are in the cash return text and the
+  share count.
+- **Signals and rule T unchanged,** each against the year-ago quarter as the print shows it, total revenues throughout
+  (`vmc2_engine.py.tmpl`): Q4 2017's pre-tax margin (-1,472bp) carries the debt purchase charges, Q4 2018's (+1,268bp) their absence, Q1
+  2021's (+1,393bp) the quarry sale gain, as published. Aggregates USA (closed 2017-12-29, after the close) is in the figures from Q1 2018
+  and U.S. Concrete (2021-08-26) from Q3 2021, as published; the June 2021 merger agreement is text until the close. The segment bridge
+  reads each 10-K's total revenues by segment less the Aggregates intersegment sales (Aggregates, Asphalt, Concrete, Calcium).
+- **Durability: CYCLICAL on every vintage,** on each 10-K's "Furthermore, our sales and earnings are sensitive to national, regional and
+  local economic conditions ... and particularly to cyclical swings in construction spending, primarily in the private sector." (label
+  only); risk 2.
+- **Themes.** OFFSHORE, CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION as before (no FY2017-FY2020 10-K contains "cloud",
+  "e-commerce" or "streaming"; the energy reading quotes "Our principal sources of energy are electricity, diesel fuel and natural gas."
+  to the FY2019 10-K, and the FY2020 10-K's risk factor heading "We use large amounts of electricity, diesel fuel, liquid asphalt and
+  other petroleum-based resources ..." after it drops that sentence). **EV (live 2020-01-01) and CRYPTO (2020-10-21)** are read on each
+  vintage 10-K's own words (`theme_notes`, text only; the builder refuses a live theme without one): no FY2017-FY2020 10-K contains
+  "electric vehicle", "battery", "crypto", "blockchain", "bitcoin", "digital currency" or "digital asset" (asserted); Vulcan makes no
+  vehicles or parts and sells no fuel, and runs no payments business. All out of scope: the watch list stays empty.
+- **Text only:** the 2018 notes, exchange offer and credit agreements, the 2020 credit facilities, and the U.S. Concrete merger agreement
+  and closing. No Yahoo factor in the range.
+- **Anachronism list:** no term added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates,** with no warning.
+- **Generator:** every figure read from its own row, every rate and margin computed and re-derived by the builder; 259 strings checked
+  word for word against their own filings (259/259).
+- **Controls** (`controls_vmc.py`, in memory): 40 controls (each print's revenues, each vintage's last year, each EPS range, the withdrawal, the words, each net earnings guide and each dividend), none changes a model dated before its publication, and all 40 change dates from their publication.
+- **Leak scan:** 0 hits in 75,980 (model, later token) pairs; positive control: the latest print's tokens in 209 of 209 models.
+  **Forward references:** 0 in 63 facts (after the Q3 2018 quotation above was left out). **Self-text scan:** 0 misses in 631 tokens
+  (68 dated filings) with three method words allowed: ENERGY (the theme key in the EV note), Ks ("10-Ks") and May ("Q1 print (early
+  May)", the next-print schedule every batch writes).
+- **Regression:** the 523 models of 2008-2017 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
+  firewall tool gains VMC plants).
+- **Firewall** (`firewall.py` at 2018-02-20, 2018-02-27, 2018-05-04, 2018-08-01, 2018-10-31, 2019-02-14, 2019-02-26, 2019-05-02,
+  2019-05-03, 2019-07-25, 2019-11-06, 2020-02-18, 2020-02-26, 2020-05-06, 2020-08-04, 2020-11-05, 2021-02-16, 2021-02-25, 2021-05-04,
+  2021-05-05, 2021-08-04, 2021-11-04 and 2022-01-01, run after the build, validation outputs and README section were committed and
+  pushed, before any outcome): 0 files changed and 0 models with planted text at every cutoff (530 to 732 dates each). Its VMC plants
+  now also cover later readings of the 2020 themes (EV, CRYPTO).
+
+Seen in the build (method behaviour, not tuned). **CHEAP 194, FAIR 15 of 209 dates, BUY on all 209.** The current year's EPS (the
+guide's midpoint or net earnings point, FY19's $4.67 after the 2020 withdrawal) puts the stock at 15-50x against a window median of 33-44x
+(the window holds 2009's and 2013's own 200-440x days to 2019, then 2013's from 2020): the 0th-78th percentile of its own window, CHEAP on
+most dates. The 15 FAIR dates are 2018-01-26 (50x the Q3 2017 net earnings guide's $2.82) and 14 of 2021 (2021-01-08 to 2021-10-29, at
+36-38x the guide against a 33-34x median). BASE runs -7.7% to +16.6% a year; BEAR is 2009's -92.3%/yr to the FY2018 10-K (58 dates),
+then 2018's -12.0%/yr (151 dates).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed, classified offline with `retro_tool`'s
+classifier; `sens_vmc_1821.py`; no outcome consulted):
+- **a five-year P/E window:** 65 classes (CHEAP to FAIR 37, FAIR to RICH 15, CHEAP to RICH 13), 44 tiers: the largest;
+- **FY2013 excluded by the mirror test** (the 2014-2017 batch's deciding call, here moving the window's days): 37 classes (CHEAP to
+  FAIR 26, CHEAP to RICH 8, FAIR to RICH 3), 43 tiers;
+- **every signal at its BEAR value:** 3 classes (CHEAP to FAIR, December 2021); **at its XBULL value:** none;
+- **FY2017 at the adjusted $3.04:** 14 classes (FAIR to CHEAP, 2021-01-08 to 2021-10-29), no tier: the batch's EPS call;
+- **the Q1 2021 range with the land sale gain** ($5.49-5.94): 6 classes (FAIR to CHEAP, 2021-05-05 to 2021-07-30), no tier;
+- **no net earnings guide in 2020-2021** (FY19's $4.67 after the withdrawal, the Q1 2021 range after Q2 2021): 3 classes (FAIR to
+  CHEAP), no tier;
+- **the 2020 withdrawal unread** (the Q4 2019 range standing to the Q3 2020 guide): no class.
+
+Judgement calls that could carry hindsight:
+- FY2017 kept at GAAP $4.40 with its tax legislation benefits (14 classes at the adjusted $3.04);
+- the Q1 2021 range "excluding land sale gain" used as published (6 classes), while the history keeps gains on sale as a recurring line;
+- the net earnings at the Projected EBITDA midpoint read as a GAAP earnings guide only where no per-share range is stated (3 classes);
+- the Q1 2018 10-Q as the print, dated its own Friday;
+- the frozen signals (rule T then sets the thresholds mechanically), CYCLICAL (label only), the ten-year window's start once the
+  excluded losses lead it, and the 2020 themes read as out of scope on the 10-Ks' words;
+- the parts of the filings listed as not read.
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

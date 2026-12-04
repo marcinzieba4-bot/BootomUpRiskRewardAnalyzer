@@ -2622,7 +2622,7 @@ touching either directory.
   CHEAP 20 of 209 dates (RICH on all 45 of 2021 on FY20's $1.98); core EPS throughout moves 78 classes, a five-year window 60, the signals at
   BEAR 51, the basic ranges as guides 39; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md,
   "EIX 2018-2021").
-  VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2017-12-29 so far),
+  VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the IBM 2008-2009 machinery
   (`build_vmc.py`, `vmc_engine.py.tmpl`, `retro/generators/vmc/`); the Florida Rock acquisition of 2007-11-16 was made through a new
   holding company (formerly Virginia Holdco, Inc.) that became the successor issuer of the old Vulcan Materials Company (now Legacy
@@ -2671,6 +2671,24 @@ touching either directory.
   STREAMING and ENERGY_TRANSITION read on each 10-K's words and out of scope (no reserves or refining; the climate risk factor quoted,
   `theme_notes`, text only); Aggregates USA (closed after the range) and Polaris (terminated) text only; no anachronism added; FAIR 101,
   RICH 57, CHEAP 51 of 209 dates; a five-year window moves 101 classes, the signals at BEAR 100; built in a new session without opening
-  the 2008-2013 outcomes or findings (retro/README.md, "VMC 2014-2017").
+  the 2008-2013 outcomes or findings (retro/README.md, "VMC 2014-2017"). From 2018 (a full-data batch, `gen_vmc_1821.py` appending to
+  the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the
+  FY2017-FY2020 10-Ks are four more vintages (the FY2020 10-K has no selected financial data, so three statement years, the rest carried;
+  no year restated); GAAP diluted EPS from continuing operations every year, all kept (FY17 $4.40 with the 2017 tax legislation's
+  discrete benefits, its listed net $1.36 under the $3.04 without them, as no filing prints the year without only the tax items: the
+  batch's EPS call, 14 classes at the adjusted $3.04; FY18 $3.87, FY19 $4.67, FY20 $4.41); the releases guide "earnings from continuing
+  operations of $X to $Y per diluted share" again, the midpoint (`eps_guides`, reiterations included; FY2021's Q1 range "excluding land
+  sale gain" as published, 6 classes), the Q1 2020 release withdraws the 2020 guidance (`withdrawals`, so FY19's $4.67 stands) and the
+  Q2 2020 words give no number; the net earnings at the Projected EBITDA midpoint over the quarter's diluted shares is read only where a
+  release states no per-share range (Q3 2020 $4.555, Q2 2021 $5.018, Q3 2021 $4.792; the per-share figure where stated, the KMI rule,
+  now refused together by `build_vmc.py`); the Q1 2018 10-Q is the print (no release filed), accepted during Friday's session, so that
+  Friday's model holds it (the SCHW and LYB rule, new in `build_vmc.py`); the 2018 prints' year-ago gross profit recast for ASU 2017-07,
+  as published; still no revenue or margin guide in numbers, so BASE is the latest quarter's total revenues growth plus the buyback;
+  dividends $0.28 (FY2017 10-K), $0.31, $0.34 and $0.37 (the Q1 10-Qs, the first filings that state them); Aggregates USA (from Q1 2018)
+  and U.S. Concrete (2021-08-26) in the figures as published; CYCLICAL on every vintage; EV and CRYPTO read on each 10-K's words and out
+  of scope (no 10-K names them; `theme_notes`, text only); no anachronism added; CHEAP 194, FAIR 15 of 209 dates, BUY on all; a five-year
+  window moves 65 classes, FY2013 excluded 37, FY2017 at the adjusted EPS 14, the signals at BEAR 3; a first-draft forward reference (the
+  Q3 2018 release's preliminary next-year outlook in a display quote) was caught by `forward_refs.py` and left out before any validation
+  output; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "VMC 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

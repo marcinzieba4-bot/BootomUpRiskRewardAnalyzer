@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "VMC",
+ "as_of": "2019-12-27",
+ "computed": "2026-12-04",
+ "data_source": "Yahoo Finance daily closes + dividends (VMC, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2020-06-26",
+   "price": 112.8,
+   "dividends": 0.68,
+   "total_return_pct": -21.1,
+   "benchmark_total_return_pct": -6.2,
+   "excess_pct": -14.9,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2020-12-24",
+   "price": 143.22,
+   "dividends": 1.36,
+   "total_return_pct": 0.5,
+   "benchmark_total_return_pct": 16.1,
+   "excess_pct": -15.6,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2021-12-27",
+   "price": 207.49,
+   "dividends": 2.84,
+   "total_return_pct": 46.2,
+   "benchmark_total_return_pct": 51.4,
+   "excess_pct": -5.2,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2022-12-27",
+   "price": 175.68,
+   "dividends": 4.44,
+   "total_return_pct": 25.2,
+   "benchmark_total_return_pct": 23.6,
+   "excess_pct": 1.6,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2021-12-27",
+   "price": 207.49
+  },
+  "low": {
+   "date": "2020-03-18",
+   "price": 76.61
+  },
+  "max_drawdown_pct": -48.4,
+  "return_to_avg_price_m12_m24_pct": 23.5
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Vulcan: aggregates quasi-monopoly; infrastructure funding",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
