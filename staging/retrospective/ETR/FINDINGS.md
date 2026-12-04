@@ -118,3 +118,42 @@ Scenario landing at 2 years: BEAR 84, BASE 98, BULL 27.
 - The guide midpoint anchor matters most here (no EPS guide moves 75 classes): the 2012 RICH calls, which held, rest on the cut operational
   range ($5.25) rather than the last full year's $7.62.
 - None of this changes a rule: a change would need a new method version and a full re-run (CLAUDE.md, "Outcomes").
+
+# ETR 2014-2017: hindsight findings (labels, never inputs)
+
+Computed after the build, validation outputs, README section ("ETR 2014-2017") and firewall result were committed and pushed, with
+`retro_tool.py outcome` run serially on the 208 dates (every one has a 2-year horizon). Built and scored in a session that did not open
+the 2008-2013 outcomes or findings above. Nothing here may feed a fact sheet, a builder or a rule; changing a rule means a new method
+version and a full re-run.
+
+## Totals (208 dates)
+
+| Class | Dates | Median 2-yr total return | Beat SPY | Cleared 15%/yr hurdle | Call held | Median m12-24 avg price |
+|---|---|---|---|---|---|---|
+| CHEAP | 43 | +14.7% | 24 | 4 | 24 | -3.0% |
+| FAIR | 41 | +32.4% | 30 | 21 | 25 | +14.0% |
+| RICH | 124 | +18.7% | 48 | 39 | 75 | +7.0% |
+
+The call held on 124 of 208 dates; ETR beat SPY over two years on 102. Scenario landing at two years: BULL 87, BASE 71, XBULL 37, BEAR 13.
+
+## What the outcomes say
+
+- **2014 (CHEAP 39 of 51):** the CHEAP calls of the FY2014 guides earned +12-14% medians over two years but cleared no hurdle and beat SPY
+  about half the time; the dates after the Q3 2014 print (RICH, AVOID) returned -7% to -12%: those RICH calls held.
+- **2015 (RICH 45 of 53):** the early-2015 RICH calls on FY14E $6.15 and FY15E $5.50 held on 27 of 39 FY15E dates (+16.3% median, few
+  hurdles cleared), while the late-2015 dates on the revised $5.80 returned +27% to +44% (7 of 9 cleared the hurdle): the stock bottomed
+  around the Pilgrim and FitzPatrick impairments.
+- **2016:** RICH and AVOID on every date of FY16E $5.35 held (24 of 24: +6.7% to +19.2%, none beat SPY); the CHEAP and FAIR dates on the
+  tax-inclusive FY16E $7.00 did better (+22.9% median; the four CHEAP dates +33% to +38%).
+- **2017:** every date returned +25% to +63% and beat SPY; the 35 RICH and AVOID calls failed on every date (0 held), most on FY17E $5.05
+  at 14.4-15.9x and on the tax-inclusive $7.10: the stock re-rated as Entergy exited the merchant business and became a pure utility,
+  which the frozen window (its median falling toward 11.5x on the merchant years' earnings) did not price.
+
+## Hypotheses (not rules)
+
+- A utility's own ten-year P/E window can mislead when the business mix changes: the 2017 RICH calls rest on a median set while a merchant
+  nuclear business made up a large share of earnings.
+- The tax items kept in the guides (2016, 2017) moved the multiple from the top of the window to its middle; the FAIR calls on those guides
+  did better than the RICH calls on the guides without them, but that is two years of one stock.
+- The CHEAP calls of 2014 held only half the time, with the merchant price swings (+54% in Q1 2014, then -26% a year later) the likely
+  reason the BULL case did not arrive.

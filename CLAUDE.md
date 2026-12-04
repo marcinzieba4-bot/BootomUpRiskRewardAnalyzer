@@ -2503,7 +2503,7 @@ touching either directory.
   the BKR and TRGP reading; the cloud words an accounting standard); RICH 206, FAIR 2, CHEAP 1 of 209 dates (19-30x the guide against a
   window median of 17-18x); the signals at XBULL move 68 classes, GAAP EPS throughout 15 (all FY2013's), the prints without their
   one-offs 8; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "AWK 2014-2017").
-  ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2013-12-31 so far),
+  ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the NEE machinery (`build_etr.py`,
   `etr_engine.py.tmpl`, `retro/generators/etr/`) with EPS guides that carry a field, an excluded first year and the ten-year roll at a Q4
   print; an electric utility holding company with a merchant nuclear business (Non-Utility Nuclear, Entergy Nuclear in the releases); prices
@@ -2543,6 +2543,22 @@ touching either directory.
   ITC transaction text only; CHEAP 133, RICH 57, FAIR 19 of 209 dates (RICH on 42 of 2012 as revenue and the merchant price fall); the
   signals at BEAR move 104 classes, no EPS guide 75, GAAP throughout 54, a five-year window 45, 2009-2010 operational 8, the as-reported
   2012-2013 ranges 6; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "ETR 2010-2013").
+  From 2014 (a full-data batch, `gen_etr_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates,
+  2014-01-10 to 2017-12-29 (the week of 2014-01-03 is 2013-12-31's ISO week), none refused, no Yahoo factor; four more vintages (the
+  FY2013-FY2016 10-Ks, no year restated); every special item of 2013-2016 read as a one-off, the merchant nuclear plants' closure
+  decisions' impairments and the following severance, retention and expensed capital among them (a listed decision's exit costs, the UPS
+  and SBUX reading, not the 2009-2010 dis-synergies'), so each year is the operational EPS (2013 $5.36, 2014 $5.83, 2015 $6.00, 2016 $7.11;
+  GAAP $3.99, $5.22, $(0.99), $(3.26)); the income tax items the company keeps in both bases stay in, each year tested (`tax_tests`: 2015's
+  stated $1.70 and 2016's $1.99 under half the year without them, the 2011 reading); the guides are the consolidated operational ranges
+  (FY2014 $4.60-5.40 then $5.55-6.75, FY2015 $5.10-5.90 then $5.50-6.10, FY2016 $4.95-5.75 then $6.60-7.40 and FY2017 $4.75-5.35 then
+  $6.80-7.40, the mid-year revisions with the tax items in as published), the Utility, Parent & Other adjusted ranges a component, display
+  only; the merchant price read on the "EWC Nuclear Fleet" row as each release labels it (two basis changes, each print against its own
+  year-ago column); dividends $0.85, $0.87, $0.89 from the third-quarter 10-Qs; DURABLE, the 10-Ks' one "cyclical" (weather and economic
+  conditions) quoted; ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's words (`theme_reads`, new) and out of scope (no
+  reserves or refinery of Entergy's own; the CO2-intensity sentence quoted, text only); no anachronism added; RICH 124, CHEAP 43, FAIR 41
+  of 208 dates; the signals at BEAR move 72 classes, a five-year window 56, no EPS guide 54, the tax items as one-offs 38, 2013-2014 at GAAP
+  29 (2015-2016 at GAAP, losses, untested); built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
+  "ETR 2014-2017").
   EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-04): the WMB
   machinery (`build_eix.py`, `eix_engine.py.tmpl`, `retro/generators/eix/`) for the holding company of Southern California Edison (a

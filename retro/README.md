@@ -53212,6 +53212,183 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/ETR/FINDINGS.md`: hypotheses, never inputs.
 
+### ETR 2014-2017: the FY2013-FY2016 vintages, the merchant nuclear plants' closure decisions as one-offs, the tax items in both bases, the theme readings
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for ETR, 2014-2017. same rules as before"); the code is branch
+`claude/admiring-rubin-al3jjp` at e5b465e4, the coordinating session's merge with ETR 2010-2013; nothing else was merged in. Built in a new
+session without opening the 2008-2013 outcomes or findings (`staging/retrospective/ETR/FINDINGS.md`, `SERIES.md`, the `outcome.json`
+files); no ETR profile in `data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read, and VMC, AWK and EIX
+(built in parallel sessions) are separate. A full-data batch: on 2026-12-04 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s
+generic client name ("BottomUpRetro research-bot", no contact address). `retro/generators/etr/gen_etr_1417.py` reads the 2008-2013 sheet,
+asserts every earlier fact unchanged (the sheet must hold no fact published in 2014 or later) and appends; a later batch extends it the same
+way. 208 weekly dates, 2014-01-10 to 2017-12-29 (51, 53, 52, 52): the week of 2014-01-03 is 2013-12-31's ISO week, already built, so the
+range starts on the Monday after it ("Adding dates", the NEE 2014-2017 reading); none is refused.
+
+```bash
+python3 retro/tools/edgar.py index 65984 DIR
+python3 retro/tools/edgar.py fetch 65984 DIR --from 2014-01-01 --to 2017-12-31 --forms 10-K 10-K/A 8-K 8-K/A
+for m in 2015-11 2016-11 2017-11; do python3 retro/tools/edgar.py fetch 65984 DIR --from $m-01 --to $m-30 --forms 10-Q; done
+python3 -I retro/generators/etr/gen_etr_1417.py --filings DIR        # appends ET74-ET100; writes retro/facts/ETR.json
+python3 -I retro/tools/verbatim.py DIR/checklist_etr_1417.json      # 574/574
+python3 retro/build_etr.py --weekly 2008-01-01 2009-12-31; python3 retro/build_etr.py --weekly 2010-01-01 2013-12-31   # regression: clean
+python3 retro/build_etr.py --weekly 2014-01-06 2017-12-31            # 208 dates, 2014-01-10 .. 2017-12-29
+for d in staging/retrospective/ETR/201[4-7]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/etr/controls_etr_1417.py; python3 retro/generators/etr/sens_etr_1417.py SCRATCH
+python3 retro/tools/leak_scan.py ETR --from 2014-01-01; python3 retro/tools/forward_refs.py ETR --from 2014-01-01
+python3 -I retro/tools/selftext.py ETR --filings DIR --from 2014-01-01
+```
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K Items 2.02
+and 7.01, exhibit 99.1 or 99: the summary and Table 2 earnings, the special items appendix (from the Q4 2016 release a dollar block before
+the per-share block), Appendix C-1's Utility, Parent & Other tax items, the Utility's GWh billed, the merchant nuclear fleet's measures,
+the earnings guidance section and the consolidating income statements); the preliminary-results 8-Ks of 2014-01-22, 2014-04-15, 2014-07-17
+and 2014-10-17 (Item 2.02; none after them); the FY2013-FY2016 10-Ks' Item 6, consolidated statements of income (of operations from the
+FY2015 10-K) and cash flows, the business segment note, the merchant nuclear fleet's MD&A table and Items 1, 1A and 5 (each searched for
+"cyclical", "cloud", "e-commerce", "streaming" and reserves); the third-quarter 10-Qs of 2015, 2016 and 2017, only for the dividend
+declarations. Every other 8-K of the range was read by its items and first paragraph: the impairment 8-Ks of 2015-10-16 (Pilgrim and
+FitzPatrick, $(5.93) a share), 2016-12-08 (Palisades) and 2017-01-09 (Indian Point), the Union Power Station purchase (8-Ks of 2016-03-01 and
+2016-03-03), the FitzPatrick sale agreement (2016-08-09), the Vermont Yankee sale agreement (2016-11-08), the notes, officer and vote
+8-Ks and the Statistical Report and Investor Guide 8-Ks (2014-07-07, 2015-07-08, 2016-07-27, 2017-06-13): none states an EPS range or a
+revenue or margin guide in numbers. **Not read:** the investor discussion materials of 2016-02-26 and 2016-04-11 (exhibits filed as slide
+images: no text), the other 10-Qs, the proxy statements, and the webcast slides and calls the releases point to ("See webcast presentation
+slides for additional details": not filed). The source ids are `ET74`-`ET100` (ET74-ET77 the 10-Ks, ET78-ET93 the releases, ET94-ET97 the
+preliminary 8-Ks, ET98-ET100 the 10-Qs). Decided on 2026-12-04, before any 2014-2017 outcome was computed:
+
+- **The company and its listing.** Entergy Corporation, NYSE: ETR on every date (each 10-K's Item 5). Yahoo's series records no event in the
+  range (its one factor is still the 2-for-1 split of 2024-12-13). Entergy Gulf States Louisiana and Entergy Louisiana's 2015 business
+  combination, the Union Power Station (bought 2016-03-03), the sales of the Rhode Island State Energy Center (December 2015) and FitzPatrick
+  (to Exelon, 2017-03-31) and the decisions to close or sell Vermont Yankee, Pilgrim, FitzPatrick, Palisades and Indian Point are in the
+  figures as the filings publish them; the pending Vermont Yankee sale (agreed 2016-11-08) is text only. No pro forma figure is used.
+- **Vintages.** The FY2013-FY2016 10-Ks (accepted 2014-02-27 and 2015-02-26 after the close, dated 2014-02-28 and 2015-02-27; 2016-02-25
+  19:51 ET, dated 2016-02-26; 2017-02-24 during the session), each the ten fiscal years to the latest one; a year a vintage's own 10-K no
+  longer prints is carried from the FY2012 vintage as published there (`eps_sources`, `revenue_sources`, `shares_sources`). No year is
+  restated: the GAAP 2009-2010 figures the new 10-Ks reprint equal the FY2012 vintage's (asserted), and each Q4 release's full year equals
+  the next 10-K's revenue and as-reported EPS (asserted). No year is excluded.
+- **Release timing.** Every earnings 8-K of the range was accepted before the open except the Q2 2017 release (2017-08-02 09:40 ET, during
+  the session: the week is dated 2017-08-03); the four preliminary 8-Ks of 2014 came during the session. A Q4 print extends the history
+  until the 10-K (`fy_actual`), as before.
+- **EPS: the 2008-2013 rule, applied to the items each release lists. Every special item of 2013-2017 is a one-off**, so each year is the
+  company's operational EPS: 2013 $5.36 (GAAP $3.99: the Vermont Yankee impairments, the ITC spin-merge and the human capital management
+  costs), 2014 $5.83 (GAAP $5.22: the decision to close Vermont Yankee, HCM), 2015 $6.00 (GAAP $(0.99): the Pilgrim, FitzPatrick and
+  Palisades impairments, the Top Deer impairment, the RISEC gain) and 2016 $7.11 (GAAP $(3.26): "EWC Nuclear plant impairments and costs
+  associated with decisions to close or sell plants", the DOE litigation awards); 2012 stays $6.23. **The judgement here:** from the Q1
+  2014 release the decision items carry, besides the impairments, each quarter's severance and retention costs and the spending at the
+  plants to be closed "that would have been capital except for the shutdown decision" (the Q4 2013 release's guidance assumptions), and
+  in 2017 they run $0.84 a share a quarter. They are read as a listed decision's exit costs, a one-off like the UPS transformation and
+  SBUX restructuring costs and the 2010-2013 reading of the Vermont Yankee impairments, not as the dis-synergies' recurring operating
+  expenses of 2009-2010: each item is tied to a dated decision to close or sell a named plant, and the plants' own operating results stay
+  in operational earnings. Read the other way, 2013-2014 fall to GAAP and 2015-2016 are losses (the builder has no gap encoding; the
+  2013-2014 half is tested below). On these figures the history from the FY2016 10-K is 2007 $5.76, 2008 $6.51, 2009 $6.30, 2010 $6.66, 2011
+  $7.62, 2012 $6.23, 2013 $5.36, 2014 $5.83, 2015 $6.00, 2016 $7.11.
+- **The income tax items the company keeps in both bases stay in, each year tested** (the 2011 IRS reading; `tax_tests`): 2015's (the ELL
+  business combination's tax item, net of customer sharing: Utility, Parent & Other $1.70 a share by the Q4 2015 release's Appendix C-1) is
+  under half of the $4.30 without it; 2016's ($0.66 at Utility, Parent & Other by the Q4 2016 release's Appendix C-1 and EWC's $1.33 of the
+  second quarter by the Q2 2016 release, $1.99) is under half of the $5.12 without them. 2015 is the closest: EWC's tax items of 2015 are
+  not stated as a per-share figure, and $0.45 more would meet the mirror test.
+- **The prints' EPS signal:** operational on every print (no special item of the range removes a recurring cost). Revenue and the
+  operating margin as reported, so the impairments sit in the margin signal: Q3 2015 -4,288bp, Q4 2015 -2,143bp, Q3 2016 +5,333bp against
+  them, Q4 2016 -8,799bp, Q1 and Q2 2017 -1,234bp and -1,248bp (all at BEAR or XBULL; tested below).
+- **The guides** (20, each with its basis; still no revenue or margin guide in numbers, so BASE stays the latest quarter's revenue growth
+  plus the buyback):
+  - FY2014 $4.60-5.40 operational (affirmed by the preliminary 8-K of 2014-01-22 and the Q4 2013 release, "near the upper end" words), raised
+    and widened to $5.55-6.75 by the preliminary 8-K of 2014-04-15 (Northeast power prices and weather), affirmed to the Q3 2014 release
+    ("below the midpoint" words).
+  - FY2015 $5.10-5.90 (the Q4 2014 release), updated to $5.50-6.10 by the Q3 2015 release with the year's expected tax benefits in (used as
+    published, the tax items' reading); its "Current expectations are around $6.00 per share." is words beside a range (the 2012-2013
+    "lower half" reading; tested below).
+  - FY2016 $4.95-5.75 (the Q4 2015 release), updated to $6.60-7.40 by the Q2 2016 release with that quarter's tax benefits in.
+  - FY2017 $4.75-5.35 (the Q4 2016 release), shifted up by $2.05 to $6.80-7.40 by the Q2 2017 release "to reflect the tax item recorded
+    in second quarter 2017": $2.05 is under half of the $5.05 midpoint without it, so it stays in (B17r).
+  - From 2016 every release also guides "Utility, Parent & Other Adjusted EPS" ($4.20-4.50, $4.25-4.55), which leaves out EWC and normalizes
+    taxes and weather: a component, display only (the MSFT segment rule). No filing of the range guides FY2018.
+- **The merchant nuclear price.** The row under "EWC Nuclear Fleet" is read as each release labels it: "Average realized revenue per MWh"
+  to Q4 2014, "As-reported average total revenue per MWh" from Q1 2015, "Average energy and capacity revenue per MWh" (Q1 2017) and "Average
+  energy/capacity revenue per MWh" (Q2-Q3 2017); each print reads its quarter against the year-ago column its own release prints, so the
+  basis seams (Q1 2015's year-ago $89.32 against the Q1 2014 release's own $88.86; FitzPatrick in the 2016 columns and out of 2017's after
+  its sale) stay as published. The 10-Ks the same way ("Average realized revenue per MWh", "Average revenue per MWh" from the FY2015 10-K).
+- **Dividends:** $0.85 from the Q3 2015 10-Q (accepted 2015-11-04 after the close, dated 2015-11-05: "On October 30, 2015, Entergy
+  Corporation's Board of Directors declared a common stock dividend of $0.85 per share ..."), $0.87 from the Q3 2016 10-Q (2016-11-04) and
+  $0.89 from the Q3 2017 10-Q (2017-11-03): no release or 8-K of the range states the new rates (the Q4 2016 release's "raised its dividend"
+  is words), so the first filings read that state them are these 10-Qs (the 2008-2009 dividend reading).
+- **Signals and rule T** unchanged (the 1997-2006 thresholds); the segment bridge reads the business segment note (Utility, Entergy Wholesale
+  Commodities, Parent & Other as the total less the two). Business EPS from the consolidating income statements' diluted rows (display).
+- **Themes.** DURABLE, risk 2. From the FY2013 10-K each 10-K has one "cyclical": "Some of these factors are inherently cyclical or temporary
+  in nature, such as the weather or economic conditions, and rarely have a long-lasting impact on Entergy's operating results." It is
+  quoted in the "why" and read as not calling the business cyclical (the CHTR and NFLX readings of a cyclical factor). ECOMMERCE (live
+  2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) go live in the range; each vintage carries its own 10-K's reading of
+  every live theme (`theme_reads`, new; the builder now refuses only a live theme outside them): no FY2013-FY2016 10-K contains "cloud",
+  "e-commerce" or "streaming" (asserted); ENERGY_TRANSITION, scoped to stranded oil, gas and coal reserves and refining, is read as out of
+  scope, as no 10-K names reserves of Entergy's own or a refinery of its own ("coal reserves", "gas reserves", "oil reserves" and "lignite
+  reserves" are absent, asserted; its refinery words are customers) and each says "By virtue of its proportionally large investment in
+  low-emitting gas-fired and nuclear generation technologies, Entergy has a low overall carbon dioxide emission "intensity," ..." (quoted,
+  text only; the TRGP, OKE and WMB "no reserves of its own" reading, not the SO and NEE reserves one). The watch list stays empty.
+- **No anachronism added:** the plant and transaction names of the range (Union Power Station, the plants' closure dates) are dated by
+  their own filings; "Entergy Wholesale Commodities" is already listed.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates**, with no warning.
+- **Verbatim:** 574 of 574 strings are in their own filings.
+- **Regression:** `build_etr.py --weekly 2008-01-01 2009-12-31` and `--weekly 2010-01-01 2013-12-31` leave the 314 earlier models
+  byte-identical (git status clean); the builder's changes are a branch the earlier dates do not reach (they have no live theme beyond
+  OFFSHORE and CLOUD) and a check of `theme_reads`, which only the new vintages carry.
+- **Controls** (`controls_etr_1417.py`, in memory, the 2010-2013 encoding): 47 controls (each print's retail GWh, each Q4 print's full-year
+  revenue, each vintage's last-year revenue, each guide's lower bound, each dividend); none changes a model dated before its publication;
+  46 change the first weekly date on or after it; 1 is inert, the preliminary 8-K of 2014-01-22's FY2014 guide, repeated by the Q4 2013
+  release before FY2014 is current.
+- **Leak scan:** 0 hits in 64,450 (model, later token) pairs; positive control 208 of 208.
+- **Forward references:** 0 over 70 dated facts.
+- **Self-text scan:** 8 misses of 1,011 tokens over 70 facts, all read and kept: six full-year revenues and one cash flow figure rounded
+  to millions from the filings' thousands ($11,391M, $12,495M, $10,846M, $2,501M), and "April" in the Q4 2013 print's next-print estimate
+  (the method's own words).
+- **Firewall** (`retro/tools/firewall.py`, serially, after the build and validation outputs were committed and pushed, before any outcome): it passes at all 18 cutoffs (2014-01-13, then every print, vintage, guide revision and dividend date of the range that
+  starts a new reading, ECOMMERCE's 2015-01-01, ENERGY_TRANSITION's 2015-12-12 and 2018-01-01: 315 to 522 dates each), 0 files changed and
+  no planted text. The ETR plant now also carries a planted reading of every live theme (`theme_reads`).
+
+Seen in the build (method behaviour, not tuned). The window's median falls from 13.0x to 11.5x as the 2005-2007 multiples leave it:
+- **Totals: RICH 124, FAIR 41, CHEAP 43.** 2014: CHEAP 39, RICH 8, FAIR 4. 2015: RICH 45, FAIR 8. 2016: RICH 36, FAIR 12, CHEAP 4. 2017: RICH
+  35, FAIR 17. Legacy tiers: AVOID 106, WATCHLIST 50, ACCUMULATE 27, BUY 25. Robustness: all eight variants agree on 84 dates, seven on 59,
+  six on 15, five or fewer on 50.
+- **2014 rests on the FY2014 guides:** $5.00 (2014-01-10 to 2014-04-11; 12.2-14.1x, CHEAP 10, FAIR 4), then $6.15 from the April raise (11.6-
+  14.7x; CHEAP 29, then RICH 13 as the price rose to $90 by January 2015). Revenue +23.0% and the merchant price +53.7% in Q1 2014 (the
+  winter's Northeast prices) carry BASE.
+- **2015 on FY15E $5.50, then $5.80:** RICH on 45 of 53 dates (11.2-15.0x), as revenue (-9.0% to -11.4%) and the merchant price (-26.4% on
+  Q1 2015) fall and the Q3 and Q4 2015 margins sit at BEAR with the impairments.
+- **2016:** RICH and AVOID on all 24 dates of FY16E $5.35 (13.4-15.3x, the 72nd-81st percentile); from the Q2 2016 revision with the tax
+  benefits, FY16E $7.00 is 9.6-11.6x and the class is FAIR 18, CHEAP 4, RICH 6.
+- **2017:** RICH and AVOID on all 24 dates of FY17E $5.05 (14.4-15.9x, the 82nd-88th percentile), then FAIR 11 and RICH 11 on the $7.10 of the
+  Q2 2017 shift.
+- So the classes follow the guides' tax items closely: each mid-year revision that adds a tax benefit (2016, 2017) moves the multiple from
+  the top of the window to its middle.
+
+How far each call moves the classes (`sens_etr_1417.py`; no outcome consulted; base CHEAP 43, FAIR 41, RICH 124):
+- every data signal at its BEAR value: 72 classes (FAIR to RICH 41, CHEAP to RICH 30, CHEAP to FAIR 1); at XBULL: 54 (RICH to FAIR 33, FAIR
+  to CHEAP 19, RICH to CHEAP 2);
+- a five-year P/E window: 56 classes (FAIR to RICH 31, CHEAP to RICH 22, CHEAP to FAIR 3) and 79 tiers;
+- no EPS guide (the last full year's EPS on every date): 54 classes and 99 tiers (2014-03-21 to 2017-04-21), the batch's largest EPS call;
+- the tax items read as one-offs (2015 at $4.30, 2016 at $5.12, the revised 2015-2017 guides back to the ranges without them): 38 classes
+  (FAIR to RICH 34, CHEAP to RICH 4; 2015-11-13 to 2017-10-13) and 39 tiers;
+- 2013 and 2014 at GAAP ($3.99, $5.22: the closure decision's costs, HCM and the spin-merge read as recurring): 29 classes and 43 tiers;
+  2015 and 2016 at GAAP are losses and are not built (the builder has no gap encoding): untested, and with them the operational guides
+  would lose their basis;
+- the margin change at 0bp in the impairment quarters (Q3 2014, Q3 2015, Q4 2015, Q3 2016, Q4 2016, Q1 2017, Q2 2017): 10 classes, no tier;
+- the Q3 2015 "around $6.00" as a point guide: 3 classes (RICH to FAIR), 5 tiers.
+
+Judgement calls that could carry hindsight:
+- the merchant nuclear plants' closure decisions read as one-offs, impairments and the following quarters' severance, retention and
+  expensed capital alike, by a builder who knows Entergy went on to exit the merchant business: it keeps 2013-2016 at the operational
+  figures (2013-2014 the other way move 29 classes; 2015-2016 the other way would be losses, untested);
+- the income tax items kept in the years and guides as the company keeps them (38 classes the other way), 2015's test resting on Utility,
+  Parent & Other's stated $1.70 with EWC's tax items not stated per share;
+- the price row read as each release labels it through two basis changes (2015, 2017), each print against its own year-ago column;
+- "cyclical" read as not describing the business (DURABLE, risk 2), and ENERGY_TRANSITION as out of scope for a utility with gas- and
+  coal-fired plants but no reserves of its own;
+- every carried-over 2008-2013 call (the signals, the 1997-2006 thresholds, the ten-year window) still moves the most: the signals at
+  BEAR 72 classes, a five-year window 56;
+- the parts of the filings listed as not read (the slide-image investor materials, the webcast slides, the 10-Qs beyond the dividend
+  sentences): a number guided only there would be missed.
+
+The hindsight results are in `staging/retrospective/ETR/FINDINGS.md`: hypotheses, never inputs.
+
 ## EIX (Edison International): the sixty-ninth ticker, in staging, 2008-2009
 
 The EIX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
