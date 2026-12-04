@@ -42,6 +42,10 @@ From 2018 (retro/README.md, "PG 2018-2021"): no new encoding; the 8-K of 2018-10
 its own; FY2019 at the company's core EPS ($4.52) beside its GAAP $1.43 (the Shave Care impairment); the FY2021 10-K omits Item 6, so its
 vintage takes the statements' three years and carries the rest; every fiscal year's core EPS growth range converted on the base it names;
 EV (from 2020-01-01) and CRYPTO (from 2020-10-21) read on each vintage's 10-K like the earlier themes.
+From 2022 (retro/README.md, "PG 2022-2026"): the FY2022-FY2026 10-Ks omit Item 6 (three statement years each, the rest carried); FY2022
+and FY2023 have no core reconciling items, so core equals diluted EPS; a diluted EPS growth range alone on such a base ('basis' GAAP with
+'basis_why', which names the reading in place of the 2014-2017 words); a core range stated in dollars used as stated; GENAI (from 2022-11-30)
+and GLP1 (from 2023-08-08) read on each vintage's 10-K like the earlier themes.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the
 first trading day after it. Every earnings 8-K of 2008-2009 was accepted before the open, except Q2 FY08's (2008-01-31 19:44 ET, after the
@@ -89,12 +93,12 @@ FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "eps_gaap", "revenue_usd_b", "diluted
 FY_ACTUAL_OPT = {"core_rows"}
 GUIDE_BASE = {"kind", "fy", "published", "source", "doc", "quote"}
 GUIDE_KINDS = {"eps": {"eps_guide", "basis", "note", "gaap_guide", "gaap_quote", "eps_growth", "growth_base", "gaap_growth", "gaap_base",
-                       "growth_note"}, "fy_org_words": {"why"},
+                       "growth_note", "basis_why"}, "fy_org_words": {"why"},
                "fy_org": {"org_pct"}, "fy_sales": {"sales_pct"}, "margin": {"step_bp", "note"}, "margin_words": {"why"},
                "q_org": {"quarter", "org_pct"}, "q_words": {"quarter", "why"}, "eps_words": {"why", "gaap_words"}}
-# the registry themes live by 2021-12-31 and P&G's reading of each (retro/README.md, "PG", "PG 2010-2013", "PG 2014-2017", "PG 2018-2021"):
-# none covers its business
-THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"]
+# the registry themes live by 2026-11-27 and P&G's reading of each (retro/README.md, "PG", "PG 2010-2013", "PG 2014-2017", "PG 2018-2021",
+# "PG 2022-2026"): none covers its business
+THEMES_READ = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"]
 # Yahoo's factors: the 2:1 splits of 1992-06-15, 1997-09-22 and 2004-06-21 (the 'splits' records); any later factor refuses the dates from it
 YAHOO_FACTORS = {"1992-06-15": 2.0, "1997-09-22": 2.0, "2004-06-21": 2.0}
 
@@ -318,8 +322,8 @@ def build(as_of, facts, raw, spx, engine, out):
         how = f"the {eg['doc']}'s {basis} ${money(lo)}-{money(hi)}, midpoint"
         if "eps_growth" in eg and eg["basis"] == "GAAP":
             how = (f"the {eg['doc']}'s all-in {basis} growth of {pct_txt(*eg['eps_growth'])} on {eg['growth_note']} = ${lo:.4f}-{hi:.4f}, "
-                   "midpoint (converted, the UPS 'eps_growth' rule; as published, one-offs and discontinued operations in: the only "
-                   "numeric EPS figure in that filing, its core outlook words)")
+                   "midpoint (converted, the UPS 'eps_growth' rule; as published, one-offs and discontinued operations in: "
+                   + eg.get("basis_why", "the only numeric EPS figure in that filing, its core outlook words") + ")")
         elif "eps_growth" in eg:
             how = (f"the {eg['doc']}'s {basis} growth of {pct_txt(*eg['eps_growth'])} on {eg['growth_note'].split(' and ')[0]}"
                    f" = ${lo:.4f}-{hi:.4f}, midpoint (converted, the UPS 'eps_growth' rule; reported EPS growth "
