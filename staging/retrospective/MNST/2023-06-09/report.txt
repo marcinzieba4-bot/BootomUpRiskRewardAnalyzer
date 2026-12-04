@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  MNST  ·  Monster Beverage Corporation  ·  $57.25  ·  RETROSPECTIVE as of 2023-06-09
+  Signal: ✕ AVOID   Ratio B: 14.12x   Adj gap: -1.19  [OVERVALUED]
+  Point-in-time: 31 sources, latest published 2023-06-09; latest print Q1 2023 (May 04)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Monster Energy® Drinks        $  6.53  $ 6.53  $ 8.21    +0.00    +1.68
+    +11.7% revenue in FY22
+  Strategic Brands              $  0.40  $ 0.40  $ 0.50    +0.00    +0.10
+    +19.9% revenue in FY22
+  Alcohol Brands                $  0.11  $ 0.11  $ 0.14    +0.00    +0.03
+    new in FY22, no prior-year revenue
+  Other                         $  0.03  $ 0.03  $ 0.03    +0.00    +0.00
+    -11.5% revenue in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  7.07  $ 7.07  $ 8.88    +0.00    +1.81
+  FY2023E = FY22 $6.311B × (1 + 11.9%: the Q1 2023 net sales growth (no Q2 2023 guide in numbers), YoY, applied to the year (no FY23 revenue guide)); split pro rata to FY22 net sales by segment (FY2022 10-K's segment note), growth on the year before
+  Q1 2023 (May 04): net sales $1.699B +11.9% YoY (+12.3% QoQ); gross sales +12.0%; promotional allowances 13.54% of gross sales (+12bp); opex +9.4%;
+  gross margin 52.85% (+170.3bp); operating margin 28.55% (+224.4bp); EPS $0.38 vs $0.27
+  Net sales: net sales $1,698.9M vs $1,518.6M a year earlier, $1,512.9M the quarter before; promotional allowances, commissions and other expenses $266.1M vs $235.4M (gross sales are net sales plus the allowances), promotional and other allowances 13.5% of gross sales vs 13.4% (the Q1 2023 10-Q's MD&A gross billings table (net sales plus the promotional allowances, commissions and other expenses), from 2023-05-08, MN180; on the print's date the release states no gross sales); GAAP diluted EPS $0.38 vs $0.27; diluted shares 1,059.1M; per-share figures and share counts on the basis after the 2023-03-28 two-for-one split, the year-ago quarter restated, as published; case sales 182.44M 192-ounce case equivalents vs 168.79M a year earlier (+8.1%; the release's table, display only)
+  Q2 2023 and FY23 outlook: none in numbers (no release or 8-K of the range gives a revenue, EPS or margin outlook); the latest quarter's net sales growth stands in (the UNP rule) and the last full year's EPS stands (the rollover rule); no margin guide; 8-K of 2023-01-17: 'A copy of the slides that will be used in the meeting is furnished as Exhibit 99.1 hereto.' (results to date and no outlook: no field)
+
+  FY2023E EPS check:  $7.070B × 24.9% pre-tax × (1−24.2%) ÷ 1.059B  =  $1.26  (FY2023E: no EPS guide in any filing, FY22's $1.115 stands (the rollover rule))
+  FY2025E BEAR check: $7.070B × 24.9% ÷ 1.065B  =  $1.25  (scenario $0.84)
+  FY2025E BULL check: $8.880B × 25.3% ÷ 1.065B  =  $1.60  (scenario $1.47)
+  Every 1pp of pre-tax margin ≈ $0.051 EPS ≈ $1.79/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net sales growth                       -6.0%     ≥8.0%    ≥23.0%    ≥93.0%    +11.9%  ◦ BASE  ██░░
+  Promotional allowances share        +430.0bp  ≤240.0bp   ≤50.0bp  ≤-350.0bp   +12.0bp  ▲ BULL  ███░
+  Gross margin change                 -1080.0bp  ≥-460.0bp  ≥170.0bp  ≥780.0bp  +170.3bp  ▲ BULL  ███░
+  Opex growth less net sales           +51.0pp   ≤26.0pp    ≤2.0pp  ≤-34.0pp    -2.4pp  ▲ BULL  ███░
+  Operating margin change             -780.0bp  ≥-350.0bp   ≥90.0bp  ≥1090.0bp  +224.4bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.65 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $57.25 + 15% hurdle)
+  SCA adjustment:    +0.03  ·  EPP-distance adj -0.10  →  Adj composite 2.58  →  Gap -1.19  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 net sales +13.9%, gross sales n/r (not in the 10-K, a non-GAAP measure), gross margin 50.3%; Monster Energy® Drinks 92% of FY22 net sales; Q1 net sales +11.9% YoY  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 51.3x FY23E vs a 35.3x 10-yr median (97th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q1 2023 net sales growth (no Q2 2023 guide in numbers) +11.9% vs a 10.5% 9-yr median  (+0.14 × 20%  =  +0.028)
+    +  Cash, cash equivalents and short-term investments $3.056B and long-term investments $0.041B (Q1 2023, the release's balance sheet), FY22 free cash flow $0.699B (net cash provided by operating activities $887.7M less purchases of property and equipment $188.7M (derived; the 10-K defines no free cash flow)), no dividend  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net sales growth                      +11.9%     -6.0%  -17.9%  Sell-in slows: distributors and retai…
+  Promotional allowances share         +12.0bp  +430.0bp  +418.0bp  More of each gross sales dollar goes …
+  Gross margin change                 +170.3bp  -1080.0bp  -1250.3bp  Can, ingredient and freight costs out…
+  Opex growth less net sales            -2.4pp   +51.0pp  +53.4pp  Selling, marketing and distribution c…
+  Operating margin change             +224.4bp  -780.0bp  -1004.4bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$31.13  (model)  /  $22.93 (defined)
+  Bear probability (proxy model):  6.7%
+
+  KEY TRIGGER: revenue went from +6.2% (Q4 2022) to +11.9% YoY (Q1 2023), +12.3% on the quarter before;
+  the bear case needs net sales growth (+11.9% YoY now) and the operating
+  margin (+224.4bp now) giving way. A sell-in slowdown shows up in the promotional allowances' share of gross sales
+  and the gross margin first, then in net sales a quarter or two later.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.11  (FY2023E: no EPS guide in any filing, FY22's $1.115 stands (the rollover rule))
+  Min viable P/E at panic:          29x  [median of calendar-year P/E lows: 2013 26.5x, 2014 22.9x, 2015 38.0x, 2016 32.7x, 2017 29.2x, 2018 27.2x, 2019 23.6x, 2020 21.5x, 2021 31.5x, 2022 32.5x, 2023 44.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $32.34/share
+  Current $57.25 vs Updated EPP $32.34:  +77%  ⚠ far above floor — large drawdown room
+  Bear $22.93 vs Updated EPP $32.34:  -29%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net sales growth                               8.0       -3.9   BASE floor (vs +12 now)
+  Promotional allowances share                 240.0     +228.0   BASE floor (vs +12 now)
+  Gross margin change                         -460.0     -630.3   BASE floor (vs +170 now)
+  Opex growth less net sales                    26.0      +28.4   BASE floor (vs -2 now)
+  Operating margin change                     -350.0     -574.4   BASE floor (vs +224 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.11 × (1+9.6%)² = $1.34
+  At 35x P/E (conservative):  $46.90/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $46.90  (▼10.35 from $57.25)
+  Conservative total return:  -18% over 2yr  = -9%/yr
+
+  9.6% EPS growth is what is left once the premium multiple (51.3x)
+  mean-reverts to 35x. Breakeven at 35x needs FY2025E EPS of $1.64,
+  i.e. 21.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $41.95  –  $60.47  (at 83th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol:         23% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.68
+  1-sigma range (1yr):  $44.20  –  $70.30  ($57.25 ± 23%)
+  2-sigma range (1yr):  $31.14  –  $83.36
+  ────────────────────────────────────────────────────────────
+  Bear $22.93 requires:  ~2.6σ price move  (unusual — requires fundamental break)
+  A beverage brand priced on its growth: the stock is +36% off its June
+  low (52 weeks) while revenue went from +6.2% (Q4 2022) to +11.9% YoY (Q1 2023), +12.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.84   27.3x  $  22.93     6.7%      1.2%    +5.5pp  EPS -13.2%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE        1.39   35.3x  $  49.07    23.5%      4.3%   +19.2pp  EPS +11.6%/yr (Q1 net sales YoY + margin + buyback); P/E at its 10-yr median
+  BULL        1.47   40.6x  $  59.68    58.7%     15.0%   +43.7pp  EPS +14.7%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.67   46.4x  $  77.49    11.1%     79.5%   -68.4pp  EPS +22.3%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $56.69  /  Market EV: $72.92  /  Current: $57.25
+  Conservative EV (2yr, ④): $46.90 + $0.00 divs = $46.90 total value
+  Downside (→ Bear $22.93): 59.9%   Upside (→ Bull $59.68): 4.2%   Ratio B 14.12x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $57.25 the market needs $75.71 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.58: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      14.12x     +77%    -1.19  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.88x     +77%    -0.68  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +77%    -1.19  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          7.93x     +77%    -1.19  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         53.85x     +77%    -1.19  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            14.12x     +77%    -0.89  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                14.12x     +60%    -1.19  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   14.12x     +77%    -0.92  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 2023 print (August) — revenue against the Q1 2023 net sales growth (no Q2 2023 guide in numbers): +11.9% YoY
+  (2) Promotional allowances — 13.54% of gross sales in Q1 2023 (+12bp YoY): promotions rise before net sales slow
+  (3) A numeric FY23 guide — none: Monster gives no revenue, EPS or margin outlook
+  (4) Operating margin — 28.55% in Q1 2023 (+224bp YoY): what the energy drinks' growth leaves after selling, marketing and distribution
+  (5) Capital structure at 51x — $500.0 million share repurchase program of 2022-11-03 (display only; the shares it retires reach BASE through the diluted counts) ('On November 3, 2022, the Company announced that its Board of Directors has authorized a new repurchase program for the repurchase of up to an additional $500.0 million of the Company’s outstanding shares of common stock.', 2022-11-04); no dividend
+  ✕ AVOID  |  EPP floor $32.34  |  ADD below ~$41.71  |  TRIM above $59.68
+════════════════════════════════════════════════════════════════════════
+

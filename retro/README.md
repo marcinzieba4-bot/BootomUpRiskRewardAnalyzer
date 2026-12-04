@@ -50665,6 +50665,156 @@ Judgement calls that could carry hindsight, all made before any 2018-2021 outcom
 - **The ten-year window** (the frozen rule; a five-year one moves 119 classes) and the signal set (chosen in 2008-2009; 127-130 classes at
   BEAR or XBULL); FY2008 kept at GAAP (the 2008-2009 call; 20 classes).
 
+### MNST 2022-2026
+
+The owner asked for 2022-2026 ("same rules as before"), MNST's last range. The code is branch `claude/admiring-rubin-al3jjp` at 5b71ae80
+(the coordinating session's merge of MNST 2018-2021 with the earlier tickers); built in a new session without opening the 2008-2021
+outcomes or findings (`staging/retrospective/MNST/FINDINGS.md`, `SERIES.md`, the `outcome.json` files), and no MNST or Hansen profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read. A full-data batch: on 2026-12-04
+`www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot"). The sheet is
+extended by `retro/generators/mnst/gen_mnst_2226.py`, which appends to the 2008-2021 sheet and asserts every earlier fact unchanged
+(with `--check` it takes the committed sheet's facts published before 2022 as the base, which equal the sheet `gen_mnst_1821.py` wrote,
+and compares the regeneration byte for byte); the rebuilt 731 models of 2008-2021 are byte-identical (git status clean).
+
+```bash
+python3 retro/tools/edgar.py index 865752 DIR
+python3 retro/tools/edgar.py fetch 865752 DIR --from 2022-01-01 --to 2026-11-27 --forms 8-K 10-K 10-Q 10-K/A 8-K/A 10-Q/A 8-K12B
+python3 -I retro/generators/mnst/gen_mnst_2226.py --filings DIR [--check]                   # appends 2022-2026 (or compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_mnst_2226.json                             # 557/557
+python3 retro/build_mnst.py --weekly 2008-01-01 2008-12-31; python3 retro/build_mnst.py --weekly 2009-01-05 2009-12-31
+python3 retro/build_mnst.py --weekly 2010-01-04 2013-12-31; python3 retro/build_mnst.py --weekly 2014-01-06 2017-12-31
+python3 retro/build_mnst.py --weekly 2018-01-01 2021-12-31                                  # regression
+python3 retro/build_mnst.py --weekly 2022-01-03 2026-11-27                                  # 256 dates, 2022-01-07 .. 2026-11-27
+for d in staging/retrospective/MNST/202[2-6]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/mnst/controls_mnst.py --from 2021-10-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27
+python3 retro/generators/mnst/sens_mnst_2226.py SCRATCH
+python3 retro/tools/firewall.py 2026-11-28 MNST    # and the cutoffs below
+```
+
+Read, by the session's model directly with no delegated transcription: the FY2021-FY2025 10-Ks (Item 6 is "[Reserved]" in every one, so
+the statements of income, cash flows and balance sheets, the segment note in both its layouts, the MD&A gross billings table, the
+openings of Item 1, the Competition section, the risk factors on energy drinks, obesity, e-commerce, gas chains, information technology,
+artificial intelligence and climate, Item 5); the twenty earnings releases of Q4 2021 to Q3 2026 (statements of income, balance sheets, the
+Q3 2024 to Q3 2026 non-GAAP reconciliations, the items each Q4 release lists, the exhibits 99.2 of scanner data from Q2 2025); the MD&A
+gross billings table of the fifteen 10-Qs of Q1 2022 to Q3 2026; and every other 8-K of January 2022 to November 2026 by its item text:
+the investor meeting slides (2022-01-13, with the CANarchy agreement; 2023-01-17; 2024-01-16; 2025-01-21; 2025-12-02), the two split
+announcements (2023-02-28, 2026-07-08), five repurchase authorizations and the 2024 tender offer intention, the credit agreement
+(2024-05-23), the auditor change (2023-01-13), the charter amendment (2023-06-27, authorized shares and officer exculpation), the meeting
+votes and the officer 8-Ks (the co-CEO transition of 2025-03-10 among them). The only amended filing of the range is the 8-K/A of the Q4
+2023 release (asserted on the index). **Not read:** the 10-Qs beyond their gross billings table (each release prints the quarter's
+statements and share count), the tender offer documents (SC TO-I), the proxy statements, the conference calls and webcasts (not filed),
+and anything accepted after 2026-11-27. Sources `MN152`-`MN202`. Decided on 2026-12-04, before any 2022-2026 model was built or any
+outcome computed:
+
+- **Release timing.** Every release came after the close (the call at "2:00 p.m. Pacific Time (5:00 p.m. Eastern Time)"), dated the next
+  trading day; the Q3 2026 release (Thursday 2026-11-05) meets the Friday close, the existing rule. Q4 2023 is read from the 8-K/A
+  accepted the same evening (both count from 2024-02-29), which corrects the release's quarter gross profit ("*Press release amended to
+  reflect a correction of the gross profit number for the three-months ended December 31, 2023 ..."; 983,372 to 938,372, the original's
+  figure failing gross profit less operating expenses = operating income). The 10-Ks: FY2021 accepted 2022-02-28 17:24 ET (2022-03-01),
+  FY2022 2023-03-01 during the session (the Q4 2022 print's own date: the vintage wins), FY2023 2024-02-29 16:55 ET (2024-03-01), FY2024
+  2025-02-28 17:19 ET (2025-03-03), FY2025 2026-02-26 20:14 ET (2026-02-27, the Q4 2025 print's own date); the Q4 2021, Q4 2023 and Q4
+  2024 prints extend the history until their 10-Ks.
+- **Two splits,** each a `splits` record effective on Yahoo's date, the day each 8-K names ("The Company anticipates its common stock to
+  begin trading at the split-adjusted price on March 28, 2023." and "... on August 11, 2026."), published from the 8-Ks of 2023-02-28 and
+  2026-07-08 (both after the close: 2023-03-01, 2026-07-09); per-share facts published before each are divided by 2 and share counts
+  multiplied (the shared on_basis helper, as for 2012 and 2016), prices as traded (Yahoo's close x2 to 2026-08-10, x1 after). The FY2023
+  10-K prints 2021-2022 on the post-split basis (asserted equal to the earlier vintages' halved figures). No other Yahoo factor; no name,
+  symbol or registrant change.
+- **History: GAAP diluted EPS, each year from the latest filing that reports it,** the ten fiscal years to the latest one (three statement
+  years per 10-K, the rest carried with their sources; no year restated but for the split), 2020 still the company's $2.37 (the 2018-2021
+  call), and two new readings:
+  - **FY2023 and FY2024 at the company's $1.56 and $1.62 excluding only their listed one-offs (the ACN rule; the batch's EPS call).** The
+    Q3 2024 release is the first of the range with non-GAAP figures, and the Q4 2024 release the first to print full years without them:
+    "Net income per diluted share, adjusted for these items net of tax (non-GAAP), was $1.62 per share for the 2024 full year compared
+    with $1.56 per share for the 2023 full year." (GAAP $1.49 and $1.54). The items it lists: the Alcohol Brands segment's impairment
+    charges and inventory reserves, the Hansen Litigation, and for 2023 the Bang transaction costs, the Bang inventory purchased at fair
+    value and the $45.4 million gain on the Bang transaction (the assets of Vital Pharmaceuticals, acquired 2023-07-31). As for FY2020 the
+    rule applies as written: FY2024 $1.62 from the Q4 2024 print (2025-02-28), and FY2023 $1.56 from the same release's date, which
+    restates it (`fy_actual.restates`, new in `build_mnst.py`, the UPS, AMD and MMM `prior_eps` reading; GAAP $1.54 before), in every
+    later vintage.
+  - **FY2025 at GAAP $1.94.** From Q1 2025 the company's adjusted figures also remove the Alcohol Brands segment's operating results ("the
+    Alcohol Brands Segment – Losses") and, from Q2 2025, the stock-based compensation of awards with a retirement clause, which recur, so
+    the FY2025 adjusted $2.06 (and the Q4 2025 release's FY2024 $1.66 on the same basis) is unused (the AVGO, PFE, V and SYK rule): a seam
+    between FY2024's company figure and FY2025's GAAP, disclosed.
+  - **No year is distorted.** The one-off test against net income without the items: 2021 and 2022 list none (no release prints a
+    figure excluding one, asserted), 2023 1.3%, 2024 8.1% (the adjusted net income less GAAP), 2025 2.9% (the listed impairments and
+    litigation provisions, net of tax) (`one_off_test`).
+- **No guide in any filing.** No release, exhibit 99.2 or slide deck of 2022-2026 gives a revenue, EPS or margin outlook (asserted on
+  their words; the slides' "forecast" is GlobalData's category forecast, a supply-chain diagram's label and, on 2025-12-02, China's energy
+  drink category "2025 latest forecast" in dollars, the market and not Monster's sales: no field). The Q1 2025 release's "The Company
+  estimates that year-to-date gross billings, excluding the Alcohol Brands segment, on a foreign currency adjusted basis (non-GAAP),
+  through April 30, 2025 were approximately 6.9 percent higher ..." is an estimate of a non-GAAP measure for a partly elapsed period, a
+  segment and currency left out, not a quarter's revenue outlook: no field (display, decided here). So current-FY EPS is the last full
+  year's (the rollover rule) and BASE is the latest quarter's net sales growth plus the net buyback (the UNP rule): from Q1 2025's -2.3%
+  to Q1 2026's +26.9%.
+- **The identified items** (the frozen rule): where a release states the quarter's operating income excluding only its listed one-offs,
+  the print's operating income and expenses exclude them: Q3 2024 and Q4 2024, from each release's "Adjusted Condensed Consolidated
+  Statements of Income" (Q3 2024 $508.4 million vs $526.8 million, Q4 2024 $517.9 million vs $480.1 million; net sales and the gross
+  margin as reported). From Q1 2025 the adjusted operating income also removes the Alcohol Brands segment's operations, so those prints
+  are as reported (the Q1 2025 headline quoted in the note). Leaving the 2024 items in moves 3 classes (below).
+- **Gross sales** (for the promotional share), the 2021 rule kept: no release of the range states gross sales (asserted), so on a print's
+  date the measure is net sales plus the promotional allowances, commissions and other expenses of the 10-Q's gross billings table where
+  the 10-Q is public that day (Q3 2022, Q3 2024 and every quarter from Q1 2025) or the 10-K's
+  year less the Q3 10-Q's nine months for a Q4 whose 10-K is public that day (Q4 2022, Q4 2025), else n/r on the print's date (the
+  promotional signal scores BASE through `mnst2_engine.py.tmpl`) and the exact figures from the 10-Q's or 10-K's own date (`gross_later`).
+- **Signals and rule T** unchanged (frozen: rule T over 1997-2006), case sales display only. Four segments from the FY2022 10-K (Alcohol
+  Brands added with CANarchy, acquired 2022-02-17, in the figures as published; the Bang assets in Monster Energy® Drinks from the
+  2023-07-31 close), display only; the FY2024-FY2025 10-Ks' segment note in its new layout (one table a year).
+- **DURABLE.** No 10-K of FY2021-FY2025 contains "cyclical" (asserted).
+- **Themes:** GENAI (live 2022-11-30) and GLP1 (2023-08-08) go live; every live theme is read on the vintage 10-K's own words
+  (`theme_notes`, asserted; the builder quotes every live theme's scope with its reading). CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION,
+  EV and CRYPTO as in 2018-2021 (the FY2021-FY2025 10-Ks keep the IT providers' cloud, the e-commerce channel and the gas-chain electric
+  vehicle sentences, read as channel risks a brand owner bears). GENAI out of scope: generative AI's scope names no beverage business; the
+  FY2021-FY2024 10-Ks contain no AI words and the FY2025 10-K's are a shopping channel ("Moreover, artificial intelligence shopping agents
+  may autonomously recommend products that are not ours and, in some cases, directly compete with our products.") and Monster's own
+  tools, read as ECOMMERCE was. **GLP1 is the batch's theme call:** its scope names beverages ("GLP-1 obesity drugs reduce demand for
+  snacks, beverages, ..."), so it is in scope for Monster, but a theme joins the watch list only from a company filing that names it (the
+  PEP GLP1 rule) and no Monster filing of 2022-2026 names GLP-1 drugs, weight-loss drugs or semaglutide (asserted on every filing read);
+  the 10-Ks' only obesity words are a regulatory and reputational risk, quoted. The watch list stays empty (text only: no factor pair, no
+  class could move), and the "why" says so from 2023-08-08.
+- **Repurchases and the tender offer** display only: $500.0 million (2022-06-14, 2022-11-03, 2023-11-07, 2024-08-19, 2026-05-14) and the
+  intended $3.0 billion modified "Dutch Auction" tender offer of 2024-05-02 (funded with the term loan of the 2024-05-23 credit agreement),
+  each quoted from its 8-K's date, the shares retired reaching BASE through the diluted counts. No dividend.
+- **Anachronisms:** "The Beast Unleashed" (the Q2 2022 release, 2022-08-04), "Reign Storm" and "Monster Tour Water" (the Q3 2022 release,
+  2022-11-03) join the list.
+
+**Result (point in time, 256 dates):** RICH 166, CHEAP 64, FAIR 26; legacy tiers BUY 78, ACCUMULATE 39, WATCHLIST 37, AVOID 102. CHEAP on
+36 dates of 2022 (FY21's $2.57 then $1.285 after the split, at 28-41x against a ten-year median of 33-34x, BASE on +13% to +22% quarters
+with the margins falling), RICH on all 52 of 2023 (FY22's $2.23, then $1.115, at 39-54x, as the margins recovered), RICH, CHEAP and FAIR by
+turns in 2024 (FY23's $1.54, the Q2 and Q3 2024 prints at +2.5% and +1.3%), RICH on 43 of 2025 (CHEAP on 9, 2025-01-10 to 2025-03-14,
+around the Q4 2024 print and its $1.56 and $1.62), RICH 36 and FAIR 12 in 2026 (FY25's GAAP $1.94, then $0.97, at 37-52x against a
+34-35x median). Validation: `retro_tool run` passes on all 256 dates; verbatim 557/557; controls 56, 53 changing dates only from their publication, 3 inert (the Q4 2022, Q4 2023 and Q4 2025 releases' full-year EPS, whose 10-Ks reach the same weekly date and win), 0 earlier; `leak_scan.py` 1 hit, read
+(2025-02-28: the closing price $54.65 equals the Q3 2026 print's 54.65% gross margin by chance); `forward_refs.py` 2, read (each split's
+effective date, which its own 8-K states, as for 2012 and 2016); `selftext.py` 11 misses with `--allow MN GLP`, read (each a filed figure in thousands shown rounded to millions: Q3 2021's net sales 1,410,557 as the quarter before Q4 2021, FY2022's pre-tax income 1,571,964, Q2 2023's net sales 1,854,961 and Q3 2024's 1,880,973; a first draft's "The Beast Unleashed FMBs" (the 10-K prints "The Beast UnleashedTM FMBs") was rewritten as "flavored malt beverages" before any outcome); firewall FIREWALL.
+
+**How far each call moves the classes** (`sens_mnst_2226.py`, in memory, classified offline; no outcome read):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| every data signal at its XBULL value | 85 (RICH to CHEAP 47, RICH to FAIR 24, FAIR to CHEAP 14) | 0 |
+| every data signal at its BEAR value | 82 (CHEAP to RICH 53, FAIR to RICH 26, CHEAP to FAIR 3) | 0 |
+| a five-year P/E window | 30 (FAIR to RICH 11, CHEAP to RICH 8, CHEAP to FAIR 8, other 3) | 39 |
+| gross sales n/r until the print (no later 10-Q or 10-K figures) | 13 (FAIR to RICH 7, CHEAP to RICH 4, CHEAP to FAIR 2) | 0 |
+| FY2020 at GAAP $2.64 (the 2018-2021 call, in the 2022-2025 windows) | 9 | 22 |
+| FY2025 at the adjusted $2.06 (and FY2024 at $1.66), the 2025 non-GAAP basis | 7 (RICH to FAIR 4, FAIR to CHEAP 3), 2026-03-20 to 2026-06-18 | 20 |
+| FY2023-FY2024 at GAAP ($1.54, $1.49) | 3 (CHEAP to RICH), 2025-02-28 to 2025-03-14 | 27 |
+| the Q3 and Q4 2024 identified items left in | 3 (CHEAP to RICH), 2025-02-28 to 2025-03-14 | 0 |
+| the exact gross sales from the print's own date | 1 | 0 |
+
+Judgement calls that could carry hindsight, all made before any 2022-2026 outcome was computed:
+- **FY2023 and FY2024 at the company's figures excluding only their listed one-offs** (the ACN rule as written; GAAP moves 3 classes and
+  27 tiers), FY2023 restated from the Q4 2024 release's date; the Alcohol Brands impairments of 2023 and 2024 read as one-offs although
+  the segment was impaired in both years (and again in 2025 and 2026).
+- **FY2025 at GAAP** because the 2025 non-GAAP basis also removes a whole segment's recurring results and recurring stock-based
+  compensation (the company's $2.06 moves 7 classes of 2026); the seam between FY2024's company figure and FY2025's GAAP.
+- **The Q1 2025-Q3 2026 prints as reported**, for the same reason; the litigation provisions and the 2026 property and equipment
+  impairment those releases list stay in operating income (untested: no release states an operating income excluding only them).
+- **The GLP1 reading** (in scope, off the watch list for want of a Monster filing naming GLP-1 drugs): text only, so it moves no class by
+  construction; a market-read encoding would be a new rule.
+- **No guide**, the Q1 2025 year-to-date gross billings estimate included: BASE is the latest quarter every week.
+- **The ten-year window** (the frozen rule; a five-year one moves 30 classes) and the signal set (chosen in 2008-2009; 82-85 classes at
+  BEAR or XBULL); FY2020 at the company's $2.37 (the 2018-2021 call; 9 classes).
+
 ## SBUX (Starbucks Corporation): the sixty-third ticker, in staging, 2008-2009
 
 The SBUX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

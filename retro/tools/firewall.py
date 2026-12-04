@@ -92,6 +92,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 MNST         # MNST 2010-2013 (Monster Beverage Corporation, MNST, from 2012; retro/README.md, "MNST 2010-2013")
     python3 retro/tools/firewall.py 2018-01-01 MNST         # MNST 2014-2017 (the 2015 successor issuer, the 2016 split; retro/README.md, "MNST 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 MNST         # MNST 2018-2021 (the later gross sales, FY2020 excluding its one-offs; retro/README.md, "MNST 2018-2021")
+    python3 retro/tools/firewall.py 2026-11-28 MNST         # MNST 2022-2026 (the 2023 and 2026 splits, FY2023 restated by the Q4 2024 release; retro/README.md, "MNST 2022-2026")
     python3 retro/tools/firewall.py 2010-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2010-2013: margin targets, dividends, later notes planted too)
     python3 retro/tools/firewall.py 2018-01-01 SBUX         # the SBUX series (Starbucks Corporation) in staging/retrospective (2014-2017: the split-adjusted guide, outlook-elsewhere words and theme readings planted too)
@@ -327,7 +328,8 @@ planted, a later repurchase fact and a later no-guide fact; the generic guide an
 dates; from MNST 2010-2013 the planted vintage's CLOUD reading, a later company name and a later listing with a symbol; from MNST
 2014-2017 the planted vintage's readings of every live theme, a later successor issuer and a later 10-Q source on the planted print;
 from MNST 2018-2021 the planted vintage's EV and CRYPTO readings and absurd later gross sales on the planted print, public from the planted
-date). Run it on a clean working tree (commit first). Exit code 0 means no model
+date; from MNST 2022-2026 the planted vintage's GENAI and GLP1 readings and the planted print's absurd restatement of the year before its
+full-year actuals). Run it on a clean working tree (commit first). Exit code 0 means no model
 before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -2778,8 +2780,11 @@ try:
                 x["symbol"] = "PLANTED"
         # (MNST 2014-2017) the planted vintage's readings of every live theme, a later successor issuer, a later 10-Q source on the
         # planted print
-        v.update(theme_notes={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")},
+        v.update(theme_notes={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO",
+                                                     "GENAI", "GLP1")},      # (MNST 2022-2026) GENAI and GLP1
                  gross_sales_note="PLANTED")      # (MNST 2018-2021) EV and CRYPTO
+        # (MNST 2022-2026) the planted print's absurd restatement of the year before its full-year actuals
+        last["fy_actual"].update(restates={str(y0 - 1): 0.01}, restates_note="PLANTED")
         f.setdefault("successor_issuers", []).append({"published": later, "source": last["source"], "effective": later,
                                                       "company": "PLANTED", "exchange": "PLANTED", "symbol": "PLANTED",
                                                       "quote": "PLANTED", "symbol_quote": "PLANTED", "note": "PLANTED"})
