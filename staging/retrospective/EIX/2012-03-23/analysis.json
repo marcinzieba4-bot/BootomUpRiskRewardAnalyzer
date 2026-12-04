@@ -1,0 +1,302 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EIX",
+ "company": "Edison International",
+ "as_of": "2012-03-23",
+ "price_date": "2012-03-23",
+ "price": 42.67,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric utility and competitive generation signals with Edison International's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Edison International is a holding company and, as such, it has no operations of its own.' 'SCE's financial results depend upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EMG has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices because they operate without long-term power purchase agreements.' 'Technological advancements such as energy storage or self generation via solar panels may adversely affect the economics of SCE's business as a regulated utility.' (the FY2011 10-K's own words; no Edison International 10-K of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU rule; the technology sentence names no theme of the registry: text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Edison International is a holding company and, as such, it has no operations of its own.' 'SCE's financial results depend upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EMG has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices because they operate without long-term power purchase agreements.' 'Technological advancements such as energy storage or self generation via solar panels may adversely affect the economics of SCE's business as a regulated utility.' (the FY2011 10-K's own words; no Edison International 10-K of FY2006-FY2011 uses the word cyclical, so DURABLE, the MU rule; the technology sentence names no theme of the registry: text only). durable franchise (obsolescence risk 2/5); price rich; Ratio B 4.32x; +47% to EPP floor; model-vs-market gap -1.08; conservative 2yr -11%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 4.32,
+  "ratio_b_fmt": "4.32x",
+  "epp": 28.98,
+  "epp_gap_pct": 47.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.0,
+  "sca": -0.037,
+  "adj_composite": 1.863,
+  "market_composite": 2.94,
+  "adj_gap": -1.08,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -10.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.47,
+    "pe": 7.4,
+    "price": 11,
+    "desc": "EPS -32.4%/yr (worst year FY02-FY11, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.11,
+    "pe": 11.8,
+    "price": 37,
+    "desc": "EPS -1.8%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.57,
+    "pe": 13.9,
+    "price": 50,
+    "desc": "EPS +5.3%/yr (FY02-FY11 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 6.59,
+    "pe": 15.3,
+    "price": 101,
+    "desc": "EPS +43.1%/yr (best 2-yr run FY02-FY11, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 4.32,
+   "epp_gap_pct": 47.2,
+   "adj_gap": -1.08,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 2.33,
+   "epp_gap_pct": 47.2,
+   "adj_gap": -0.68,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 47.2,
+   "adj_gap": -1.29,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.8,
+   "epp_gap_pct": 47.2,
+   "adj_gap": -1.03,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 5.94,
+   "epp_gap_pct": 47.2,
+   "adj_gap": -1.14,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 4.32,
+   "epp_gap_pct": 47.2,
+   "adj_gap": -0.78,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 4.32,
+   "epp_gap_pct": 10.4,
+   "adj_gap": -0.98,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 4.32,
+   "epp_gap_pct": 47.2,
+   "adj_gap": -0.88,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -10.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "EIX (retrospective, 2012-03-23) ✕ AVOID — Ratio B 4.32x (74.2% downside to Bear $11 / +17.2% upside to Bull $50) | Adj composite 1.86 vs market 2.94: gap -1.08 [OVERVALUED] | +47% above the EPP floor $29 (9x FY12E $3.22) | Conservative 2-yr case: -10.7% total (-5.4%/yr) | At 13.3x FY12E the 15% hurdle price $56 sits above the BULL case; SCE core earnings +36.5% and EMG core earnings -129.4% in Q4 2011, forward revenues -1.8% (no FY12 revenue guide in numbers, Q4 2011 revenue as reported); no theme in the registry is live for an electric utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "EI7",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-28 10:10 ET, during the session",
+   "title": "Edison International FY2006 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312507042000/0001193125-07-042000.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Selected Financial Data: 2002-2006) and EMG's 2005-2006 (MD&A); the 'why'"
+  },
+  {
+   "id": "EI8",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 09:40 ET, during the session",
+   "title": "Edison International FY2007 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000089256908000173/0000892569-08-000173.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "EI9",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-03-02 09:23 ET, before the open",
+   "title": "Edison International FY2008 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000089256909000150/0000892569-09-000150.txt",
+   "supports": "history vintage FY2008; the 'why'"
+  },
+  {
+   "id": "EI10",
+   "published": "2004-02-26",
+   "filed": "accepted 2004-02-26 10:58 ET, during the session",
+   "title": "Edison International 2003 financial results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705204000037/0000827052-04-000037.txt",
+   "supports": "the company's core EPS for 2002 (excluding the URG decision gain)"
+  },
+  {
+   "id": "EI11",
+   "published": "2005-03-11",
+   "filed": "accepted 2005-03-11 10:14 ET, during the session",
+   "title": "Edison International financial results for 2004 (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705205000044/0000827052-05-000044.txt",
+   "supports": "the company's core EPS for 2003"
+  },
+  {
+   "id": "EI12",
+   "published": "2006-03-07",
+   "filed": "accepted 2006-03-07 08:56 ET, before the open",
+   "title": "Edison International financial results for 2005 (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705206000026/0000827052-06-000026.txt",
+   "supports": "the company's core EPS for 2004"
+  },
+  {
+   "id": "EI13",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-28 08:23 ET, before the open",
+   "title": "Edison International 2006 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705207000027/0000827052-07-000027.txt",
+   "supports": "the company's core EPS for 2005 and 2006"
+  },
+  {
+   "id": "EI16",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 09:27 ET, before the open",
+   "title": "Edison International Q4 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312508039567/0001193125-08-039567.txt",
+   "supports": "the Q4 2007 print and its EPS outlook"
+  },
+  {
+   "id": "EI20",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-03-02 08:59 ET, before the open",
+   "title": "Edison International Q4 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312509041860/0001193125-09-041860.txt",
+   "supports": "the Q4 2008 print and its EPS outlook"
+  },
+  {
+   "id": "EI25",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-03-01 08:39 ET, before the open",
+   "title": "Edison International Q4 2009 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312510043924/0001193125-10-043924.txt",
+   "supports": "the Q4 2009 print and its EPS outlook"
+  },
+  {
+   "id": "EI26",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-03-01 09:05 ET, before the open",
+   "title": "Edison International FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000104746910001604/0001047469-10-001604.txt",
+   "supports": "history vintage FY2009; the 'why'"
+  },
+  {
+   "id": "EI30",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-28 08:37 ET, before the open",
+   "title": "Edison International Q4 2010 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312511048724/0001193125-11-048724.txt",
+   "supports": "the Q4 2010 print and its EPS outlook"
+  },
+  {
+   "id": "EI31",
+   "published": "2011-02-28",
+   "filed": "accepted 2011-02-28 08:56 ET, before the open",
+   "title": "Edison International FY2010 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000104746911001484/0001047469-11-001484.txt",
+   "supports": "history vintage FY2010; the 'why'"
+  },
+  {
+   "id": "EI36",
+   "published": "2012-03-01",
+   "filed": "accepted 2012-02-29 16:03 ET, after the close: counts from 2012-03-01",
+   "title": "Edison International Q4 2011 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312512089065/0001193125-12-089065.txt",
+   "supports": "the Q4 2011 print and its EPS outlook"
+  },
+  {
+   "id": "EI37",
+   "published": "2012-03-01",
+   "filed": "accepted 2012-02-29 16:06 ET, after the close: counts from 2012-03-01",
+   "title": "Edison International FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705212000013/0000827052-12-000013.txt",
+   "supports": "history vintage FY2011; the 'why'"
+  },
+  {
+   "id": "EI34",
+   "published": "2011-11-02",
+   "filed": "accepted 2011-11-02 09:04 ET, before the open",
+   "title": "Edison International Q3 2011 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312511291973/0001193125-11-291973.txt",
+   "supports": "the Q3 2011 print and its EPS outlook"
+  },
+  {
+   "id": "EI35",
+   "published": "2011-11-02",
+   "filed": "accepted 2011-11-02 09:33 ET, during the session",
+   "title": "Edison International Q3 2011 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000144530511003160/0001445305-11-003160.txt",
+   "supports": "the Q3 2011 print's statement of income and balance sheet (the release prints none)"
+  },
+  {
+   "id": "Y0",
+   "published": "2012-03-23",
+   "title": "Yahoo Finance daily prices, Edison International common stock (NYSE: EIX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EIX/history",
+   "supports": "close $42.67 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2002-03-25"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}
