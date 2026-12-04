@@ -50500,6 +50500,171 @@ Judgement calls that could carry hindsight, all made before any 2014-2017 outcom
 - **The theme readings** (ECOMMERCE, STREAMING, ENERGY_TRANSITION out of scope on the 10-Ks' words) and the gross sales sources: text and
   display, no class.
 
+### MNST 2018-2021
+
+The owner asked for 2018-2021 ("same rules as before"). The code is branch `claude/admiring-rubin-al3jjp` at fa84f7a2 (the
+coordinating session's merge of MNST 2014-2017 with the earlier tickers); built in a new session without opening the 2008-2017 outcomes
+or findings (`staging/retrospective/MNST/FINDINGS.md`, `SERIES.md`, the `outcome.json` files), and no MNST or Hansen profile in
+`data/business_profiles.json`, `scripts/quality_classify.py` or `reports/*.json` was read. A full-data batch: on 2026-12-04
+`www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name ("BottomUpRetro research-bot"). The sheet is
+extended by `retro/generators/mnst/gen_mnst_1821.py`, which appends to the 2008-2017 sheet and asserts every earlier fact unchanged
+(with `--check` it takes the committed sheet's facts published before 2018 as the base, which equal the sheet `gen_mnst_1417.py`
+wrote, and compares the regeneration byte for byte); the rebuilt 522 models of 2008-2017 are byte-identical (git status clean).
+
+```bash
+python3 retro/tools/edgar.py index 865752 DIR
+python3 retro/tools/edgar.py fetch 865752 DIR --from 2018-01-01 --to 2021-12-31 --forms 8-K 10-K 10-Q 10-K/A 8-K/A 10-Q/A 8-K12B
+python3 -I retro/generators/mnst/gen_mnst_1821.py --filings DIR [--check]                   # appends 2018-2021 (or compares)
+python3 -I retro/tools/verbatim.py DIR/checklist_mnst_1821.json                             # 456/456
+python3 retro/build_mnst.py --weekly 2008-01-01 2008-12-31; python3 retro/build_mnst.py --weekly 2009-01-05 2009-12-31
+python3 retro/build_mnst.py --weekly 2010-01-04 2013-12-31; python3 retro/build_mnst.py --weekly 2014-01-06 2017-12-31   # regression
+python3 retro/build_mnst.py --weekly 2018-01-01 2021-12-31                                  # 209 dates, 2018-01-05 .. 2021-12-31
+for d in staging/retrospective/MNST/20{18,19,20,21}-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/mnst/controls_mnst.py --from 2017-10-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/mnst/sens_mnst_1821.py SCRATCH
+python3 retro/tools/firewall.py 2022-01-01 MNST    # and the cutoffs below
+```
+
+Read, by the session's model directly with no delegated transcription: the FY2017-FY2020 10-Ks (Item 6 and its footnotes, the statements
+of income, cash flows and balance sheets, the segment note, the MD&A gross sales table, the openings of Item 1, the Competition section,
+the risk factors on energy drinks, e-commerce, gas chains, information technology and climate, Item 5); the sixteen earnings releases of
+Q4 2017 to Q3 2021 (statements of income, balance sheets, the gross sales sentences, the 2018 ASC 606 tables, the Q4 2020 items); the
+MD&A gross sales (gross billings) table of the twelve 10-Qs of Q1 2018 to Q3 2021; and every other 8-K of January 2018 to December 2021 by
+its item text: the Tax Act estimate (2018-01-16), the investor meeting slides (2018-01-18, 2019-01-17, 2020-01-09, 2021-01-14; the 2021
+deck is images with a text layer, read from it), the Transaction Agreement amendment (2018-03-20, a board nomination right), the bylaws
+(2018-04-16), five repurchase authorizations, the Bledsoe verdict (2018-12-07), the director nominations (2019-04-19), the annual meeting
+webcast (2019-06-06), the arbitration award (2019-07-01), the meeting votes and the officer 8-Ks (the co-CEO and CFO appointments of
+2021-01-14 among them). No 10-K/A, 10-Q/A, 8-K/A or 8-K12B was filed in the range (asserted on the index). **Not read:** the 10-Qs beyond
+their gross sales table (each release prints the quarter's statements and share count), the proxy statements, the conference calls and
+webcasts (not filed), and the Q4 2021 release and FY2021 10-K (2022, after the range). Sources `MN109`-`MN151`. Decided on 2026-12-04,
+before any 2018-2021 model was built or any outcome computed:
+
+- **Release timing.** Every release came after the close (the call at "2:00 p.m. Pacific Time (5:00 p.m. Eastern Time)"), dated the next
+  trading day. The 10-Ks: FY2017 accepted 2018-03-01 15:20 ET (that day, the Q4 2017 print's own date, so the vintage wins and the Q4
+  release's full-year control is inert, as Q4 2016's was), FY2018 2019-02-28 16:47 ET (2019-03-01), FY2019 2020-02-28 17:05 ET
+  (2020-03-02), FY2020 2021-03-01 15:46 ET (that day); Q4 2018, Q4 2019 and Q4 2020 extend the history from the print until the 10-K.
+  No name, symbol, share basis or registrant changes (Yahoo records no factor between 2016-11-10 and 2023-03-28; the builder still
+  refuses a date on or after an unencoded factor).
+- **History: GAAP diluted EPS, each year from the latest filing that reports it,** the ten fiscal years to the latest one (each 10-K's Item
+  6 five years, its statements three years of diluted shares, the rest carried with their sources; no year restated, asserted on every
+  overlapping Item 6 year): 2017 $1.42, 2018 $1.76, 2019 $2.03, and 2020 at the company's figure, below.
+  - **FY2020 at $2.37, the company's figure excluding only its listed one-offs (the ACN rule; the batch's EPS call).** The Q4 2020 release
+    is the first MNST filing that publishes a full year's EPS excluding one-offs: "Net income per diluted share for the twelve-months
+    ended December 31, 2020 (excluding the Non-Recurring Tax Benefit, the impact of the Product Returns, associated inventory provisions
+    and other related costs) increased 16.8 percent to $2.37, from $2.03 in the comparable period last year." (GAAP $2.64; the benefit is
+    "approximately $165.1 million" from an intra-entity transfer of intangible assets, the Product Returns a European formulation issue and
+    a Japanese labeling issue). The 2008-2017 batches read GAAP only because no such figure was published ("no filing publishes a full
+    year's EPS excluding one-offs"), so the rule applies as written: $2.37 from the Q4 2020 release in every vintage that holds the year
+    (the FY2020 10-K's Item 6 prints $2.64; `eps_sources` names the release). GAAP $2.64 moves 24 classes (below).
+  - **No year is distorted.** The one-off test sums Item 6's footnotes (the distributor termination costs against the deferred revenue
+    recognized; 2020 adds the Product Returns' $27.3 million, the release's $429.6 million operating income excluding them less the
+    statement's $402.3 million) against pre-tax income without them, and tests the after-tax items each Q4 release lists against net income
+    without them: the Tax Act's provisional $39.8 million and $2.1 million (2017, "as a result of the Tax Reform Act"), the $8.0 million
+    state tax benefit (2019) and the Non-Recurring Tax Benefit (2020). Net 0.7%, 1.4%, 2.5% and 0.9% of pre-tax income, and 4.9%, 0.7% and
+    13.3% of net income (asserted, `one_off_test`). FY2017 stays at GAAP $1.42 with the Tax Act charges (no filing prints the year
+    without them; the 8-K of 2018-01-16 had estimated "approximately $55 million").
+  - **ASC 606 from 2018** by the modified retrospective method, as published (a seam): commissions to The Coca-Cola Company's related
+    parties reduce net sales from Q1 2018 ("Net sales and gross profit were negatively impacted by approximately $42.2 million for the year
+    ended December 31, 2018 as a result of the adoption of ASC 606.", the FY2018 10-K), the 2017 year-ago quarters as first reported.
+    Each 2018 release's table of the quarter "Without the Adoption of ASC 606" is kept on the print (`asc606_without`, display only; 6
+    classes as the variant).
+- **No guide in any filing.** No release, slide deck or 8-K of 2018-2021 gives a revenue, EPS or margin outlook in numbers (each release
+  and deck asserted to contain no "guidance", "outlook" or "forecast" but the 2020-2021 releases' "guidance from public health
+  authorities"); the 8-K of 2018-01-16's "the Company estimates its future effective tax rate will be in the mid-twenties beginning in
+  the first quarter of 2018" is a tax rate in words, not a revenue, EPS or margin outlook (no field; the models' tax rate stays the last
+  full year's, display only). So current-FY EPS is the last full year's (the rollover rule) and BASE is the latest quarter's net sales
+  growth plus the net buyback (the UNP rule): Q2 2020's -0.9% (the COVID-19 quarter) to Q2 2021's +33.6%. No margin guide, no guided step.
+  COVID-19 changes no encoding: there was no guide to withdraw.
+- **The identified items** (the frozen rule): only the Q4 2020 release states an operating income excluding its items ("Operating income
+  for the 2020 fourth quarter (excluding the impact of the Product Returns, associated inventory provisions and other related costs)
+  increased to $429.6 million."), so that print's operating income is $429.6 million against the year-ago $317.0 million (no such items),
+  over reported net sales; it states no operating expenses excluding them, so they stay as reported. The 2018-2019 releases' per-share
+  effects of the distributor termination costs (Q1 2018's "approximately $0.01 per share", Q3 2018's quarter EPS "excluding distributor
+  termination expenses") are no operating figure: as reported, the Q3 2018 sentence quoted in the note. Leaving Q4 2020's items in moves
+  no class.
+- **Gross sales** (for the promotional share). The rule-T definition is kept: gross sales as reported = net sales as reported + the
+  promotional and other allowances. On a print's date the models use what is public: the release's stated gross sales where it states
+  them to $0.1 million (Q4 2017, Q1 2018: final); else the quarter's 10-Q MD&A table where the 10-Q is public on the print's own date
+  (Q2 2018, Q3 2018, Q1 2019, Q3 2019: the 2014-2017 `extra_sources` rule); else the release's own words, rounded to $0.01 billion (Q4 2018,
+  Q2 2019, Q4 2019, Q1-Q3 2020: "Gross sales for the 2019 fourth quarter increased 10.3 percent to $1.17 billion from $1.06 billion in the
+  same period last year."), or none where the release states none (Q4 2020 to Q3 2021, n/r on the print's date: the promotional signal
+  scores BASE through `retro/templates/mnst2_engine.py.tmpl`, the None-tolerant copy, on those 4 dates). From the 10-Q's or 10-K's own
+  date its exact figures replace them (`gross_later` on the print, new in `build_mnst.py`, every field re-derived; for a Q4 the 10-K's year
+  less the Q3 10-Q's nine months, which reproduce the release's net sales to within $1 thousand of rounding, asserted). The exact figures
+  round to the release's words wherever both exist (asserted). From the 2021 10-Qs the table calls the measure "gross billings", which
+  leaves out the deferred revenue recognized ("Gross Billings | Deferred Revenue | Less: Promotional allowances, commissions and other
+  expenses | Net Sales"); the allowances row is unchanged (the FY2020 10-K's 2018-2019 equal the earlier 10-Ks', asserted), so the
+  signal stays net sales plus the allowances. Reading the release's words throughout, or the exact figures from the print's own date,
+  moves the classes below.
+- **Signals and rule T** unchanged (frozen: rule T over 1997-2006), case sales display only. Three segments throughout (Monster Energy®
+  Drinks, Strategic Brands, Other; the affordable energy brands in Strategic Brands from the FY2019 10-K), display only in the segment
+  bridge.
+- **DURABLE, no live theme.** No 10-K of FY2017-FY2020 contains "cyclical" (asserted). EV (live 2020-01-01) and CRYPTO (2020-10-21) go
+  live; every live theme is read on the vintage 10-K's own words (`theme_notes`, asserted; the builder quotes every live theme's scope
+  with its reading and refuses any other theme): CLOUD out of scope (no cloud in the FY2017 10-K; from the FY2018 10-K an accounting
+  standard's title, "Customer’s Accounting for Implementation Costs Incurred in a Cloud Computing Arrangement That is a Service Contract",
+  and from the FY2019 10-K Monster's own IT providers, "cloud data storage and other information technology service providers");
+  ECOMMERCE out of scope (no e-commerce in the FY2017 10-K; from the FY2018 10-K a channel risk, "The rapid growth in sales through
+  e-commerce retailers, e-commerce websites, mobile commerce applications and subscription services, may result in a shift away from
+  physical retail operations to digital channels.": Monster owns brands it sells through bottlers and distributors and is no physical
+  retailer, mall, grocer or distributor, so the risk is a channel the brand owner bears, not the scope's displaced business, the PG
+  reading); STREAMING out of scope (no "stream"); ENERGY_TRANSITION out of scope (the climate risk factor as before); EV out of scope
+  (Monster makes no ICE powertrains or auto parts and runs no fuel retail; the FY2018 10-K has no "electric", and the FY2019-FY2020 10-Ks
+  name electric vehicles as a risk to one channel, "Sales in gas chains may also be affected by improvements in fuel efficiency and
+  increased consumer preferences for electric or alternative fuel-powered vehicles, which may result in fewer trips by consumers to gas
+  stations and a corresponding reduction in purchases by consumers in convenience gas retailers.": read as ECOMMERCE was, a channel risk,
+  not the displaced business; the batch's theme call); CRYPTO out of scope (no crypto, blockchain, bitcoin, digital currency or digital
+  asset in any 10-K, and no payments business). The watch list stays empty and the 10-Ks' competition words stay in the "why".
+- **Repurchases** display only: $500 million (2018-05-30), $500 million (2018-08-07, in the Q2 2018 8-K), $500.0 million (2019-02-26 and
+  2019-11-06, in the Q4 2018 and Q3 2019 8-Ks) and $500.0 million (2020-03-13), each quoted from its 8-K's date, the shares retired
+  reaching BASE through the diluted counts. No dividend ("We have not paid cash dividends to our stockholders since our inception").
+- **Anachronisms:** "Caffé Monster" (the Q4 2017 release, 2018-02-28) and "Monster MAXX" (the Q1 2018 release, 2018-05-08) join the list;
+  "Reign Total Body Fuel" (dated 2019-02-27) first reaches a model in the FY2019 vintage's business line and "why" (2020-03-02).
+
+**Result (point in time, 209 dates):** RICH 75, FAIR 93, CHEAP 41; legacy tiers BUY 69, ACCUMULATE 76, WATCHLIST 53, AVOID 11. RICH on
+the 18 dates of 2018-01-05 to 2018-05-04 (FY16's $1.19, then FY17's $1.42, at 37-58x against a ten-year median of 29.4x), then FAIR and
+RICH by turns through 2018 as BASE ran on +11.7% to +14.7% quarters; FAIR on most dates of 2019 (CHEAP on 11, in March-April, late August
+and October, at 30-32x FY18's $1.76 against a 31-32x median); CHEAP on the 10 dates of 2020-03-13 to 2020-05-15 (the March 2020 sell-off,
+25.7x at the low) and on 2 of June 2020; RICH on all 29 dates from the Q2 2020 print (2020-08-06, net sales -0.9%, the COVID-19 quarter)
+to 2021-02-19; FAIR and RICH by turns in early 2021; CHEAP on the 13 dates from the Q2 2021 print (+33.6%) to 2021-10-29 and on 4 of
+November-December 2021, RICH on the last 3. Current-FY P/E 34-58x in 2018, 30-41x in 2019, 26-46x in 2020, 35-47x in 2021, against a
+median rising from 29x to 33x. Validation: `retro_tool run` passes on all 209 dates; verbatim 456/456; controls 47, 44 changing dates only from their publication, 3 inert (the Q4 2017 and Q4 2018 releases' full-year EPS, whose 10-Ks reach the same weekly date and win; the 8-K of 2018-01-16's no-guide text, superseded by the slides of 2018-01-19 before any weekly date), 0 earlier;
+`leak_scan.py` 3 hits, read (2018-07-27, 2019-08-09, 2019-12-06: each a closing price, $60.63, $59.23, $60.04, equal by chance to a
+later print's or vintage's gross margin); `forward_refs.py` 0; `selftext.py` 0 misses (with `--allow MN`; a first draft's rounded
+billions restated as millions and a derived 2021 gross sales sum were flagged and rewritten to the filings' own figures, and a first
+draft's print-date note that named the later 10-K's date and source was caught on reading the 2021-02-26 model; all before any outcome);
+the firewall result follows in its own commit.
+
+**How far each call moves the classes** (`sens_mnst_1821.py`, in memory, classified offline; no outcome read):
+
+| Call | Classes moved | Tiers moved |
+|---|---|---|
+| every data signal at its XBULL value | 130 (FAIR to CHEAP 74, RICH to FAIR 41, RICH to CHEAP 15) | 0 |
+| every data signal at its BEAR value | 127 (FAIR to RICH 93, CHEAP to RICH 34) | 0 |
+| a five-year P/E window | 119 (FAIR to CHEAP 91, RICH to FAIR 13, RICH to CHEAP 12, other 3) | 104 |
+| FY2020 at GAAP $2.64 (not the company's $2.37) | 24 (RICH to FAIR 13, FAIR to CHEAP 7, RICH to CHEAP 4), all from 2021-02-26 | 25 |
+| FY2008 at a derived $1.86 without the termination obligations (the 2008-2009 call, in the 2018 windows) | 20 (FAIR to RICH) | 47 |
+| the 2018 prints without the adoption of ASC 606 (the releases' own tables) | 6 (FAIR to RICH 4, RICH to FAIR 2) | 0 |
+| gross sales as each release states them (the 10-Q or 10-K's figures never read) | 3 (CHEAP to RICH 2, CHEAP to FAIR 1) | 0 |
+| the exact gross sales from the print's own date | 0 | 0 |
+| Q4 2020's Product Returns left in operating income | 0 | 0 |
+
+Judgement calls that could carry hindsight, all made before any 2018-2021 outcome was computed:
+- **FY2020 at the company's $2.37** (the ACN rule as written, MNST's first published year excluding one-offs; GAAP $2.64 moves 24 classes
+  of 2021): the batch's largest EPS call. The Non-Recurring Tax Benefit is 13.3% of net income without it, so GAAP would pass the
+  one-off test too; the rule, not the test, picks the company's figure.
+- **No guide** in any release, deck or 8-K: BASE is the latest quarter every week, so Q2 2020's -0.9% carries RICH on all 29 dates to the
+  Q4 2020 print and Q2 2021's +33.6% CHEAP on 13. The 2018 tax-rate words give no field.
+- **The gross sales sources** (the release's words, rounded or none, on the print's date; the 10-Q or 10-K's exact figures from its own
+  date): 0-3 classes. **ASC 606 as published** (no restated 2017): 6 classes.
+- **The theme readings:** ECOMMERCE (FY2018-FY2020 10-Ks) and EV (FY2019-FY2020 10-Ks) read as channel risks a brand owner bears, out of
+  scope; a reading that put either on the watch list (company-acknowledged) was not tested, and would change the theme signal and the
+  "why" from 2019-03-01 (ECOMMERCE) or 2020-03-02 (EV).
+- **FY2017 at GAAP $1.42** with the Tax Act's $41.9 million (4.9% of net income without it; no filing prints the year without it): not
+  tested, far from the one-off test.
+- **The ten-year window** (the frozen rule; a five-year one moves 119 classes) and the signal set (chosen in 2008-2009; 127-130 classes at
+  BEAR or XBULL); FY2008 kept at GAAP (the 2008-2009 call; 20 classes).
+
 ## SBUX (Starbucks Corporation): the sixty-third ticker, in staging, 2008-2009
 
 The SBUX series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

@@ -2199,7 +2199,7 @@ touching either directory.
   climate words quoted as supply and regulation risks, `theme_reads`, text only); no anachronism added; RICH on all 209 dates (AVOID 170),
   the price 1-49% above the EPP floor; the signals at XBULL move 41 classes, a five-year window 8, core EPS unused 7, FY2019 at GAAP 0;
   built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "PG 2018-2021").
-  MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2017-12-29 so far),
+  MNST (Hansen Natural Corporation, Nasdaq: HANS, CIK 865752; Monster Beverage Corporation from 2012), the sixty-first ticker, sits in `staging/retrospective/MNST` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-03): the NFLX machinery (`build_mnst.py`,
   `mnst_engine.py.tmpl`, `retro/generators/mnst/`) with a calendar fiscal year; MNST is the series key and Yahoo's symbol, the models print
   Hansen Natural Corporation and HANS (`LISTED_SYMBOL`, the BKR encoding; Nasdaq Global Select Market from 2007-07-05); prices as traded
@@ -2250,7 +2250,27 @@ touching either directory.
   DURABLE; five repurchase authorizations display only; no anachronism added; RICH 194, FAIR 14 of 208 dates (RICH on every date from
   2014-08-08); a five-year window moves 23 classes, the signals at XBULL 20 and at BEAR 14, FY2008 at a derived $1.86 13, the batch's own
   readings 0; verbatim 432/432, controls 44 of 45 (1 inert), firewall 0 changes at 39 cutoffs; built in a new session without opening the
-  2008-2013 outcomes or findings (retro/README.md, "MNST 2014-2017").
+  2008-2013 outcomes or findings (retro/README.md, "MNST 2014-2017"). From 2018 (a full-data batch, `gen_mnst_1821.py`
+  appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo
+  factor; the FY2017-FY2020 10-Ks are four more vintages (no year restated; ASC 606 from 2018 without restating 2017, as published, each
+  2018 release's table without the adoption kept for display); GAAP EPS (FY17 $1.42 with the Tax Act's $41.9 million, FY18 $1.76, FY19
+  $2.03), except FY2020 at the company's $2.37 excluding the Non-Recurring Tax Benefit and the Product Returns (the Q4 2020 release, the
+  first MNST filing that prints a year excluding one-offs; GAAP $2.64; the ACN rule, in every vintage that holds the year; 24 classes, the
+  batch's EPS call); no year near the one-off tests; still no guide in any filing (the 8-K of 2018-01-16's "mid-twenties" tax rate words
+  no field), so the last full year's EPS stands and BASE is the latest quarter's net sales growth plus the net buyback (Q2 2020 -0.9% to
+  Q2 2021 +33.6%); Q4 2020's operating income excluding the Product Returns ($429.6 million, the release's words), operating expenses as
+  reported; gross sales on a print's date as the release states them (to $0.1 million, rounded to $0.01 billion, or none from Q4 2020: the
+  promotional signal n/r through `mnst2_engine.py.tmpl`, the None-tolerant copy, on 4 dates), or the 10-Q where it is public that day,
+  replaced by the 10-Q's or 10-K's exact figures from its own date (`gross_later`, new in `build_mnst.py`; a Q4 the 10-K's year less the
+  nine months; the 2021 10-Qs' "gross billings" leave out deferred revenue, so the signal stays net sales plus the allowances; 0-3
+  classes); five repurchase authorizations display only, no dividend; DURABLE; EV and CRYPTO join the live themes, every theme read on
+  each 10-K's words and out of scope, the FY2018-FY2020 10-Ks' e-commerce and the FY2019-FY2020 10-Ks' gas-chain electric-vehicle words
+  read as channel risks a brand owner bears (the PG reading; the batch's theme call, untested), the cloud words an accounting standard and
+  Monster's own IT providers (`theme_notes`, text only); "Caffé Monster" and "Monster MAXX" join the anachronism list; RICH 75, FAIR 93,
+  CHEAP 41 of 209 dates (RICH on all 29 from the Q2 2020 print to 2021-02-19, CHEAP on the 13 from the Q2 2021 print); the signals at
+  XBULL or BEAR move 127-130 classes, a five-year window 119, FY2020 at GAAP 24, FY2008 at a derived $1.86 20, ASC 606 unadopted 6;
+  verbatim 456/456, controls 47 (3 inert, 0 earlier), forward references 0, self-text 0 misses; built in a new session without opening
+  the 2008-2017 outcomes or findings (retro/README.md, "MNST 2018-2021").
   SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
   machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to
