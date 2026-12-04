@@ -48802,6 +48802,175 @@ batch starts with the Q4 2021 release (its year until the FY2021 10-K, which may
 carried), appended by a `gen_pm_2226.py` that asserts this sheet unchanged; `gen_pm_1821.py`'s `mrow`, `fx_schedule`, `guide` and
 `year_groups` are the place to start. Swedish Match (2022) and any distribution or split Yahoo records need their encodings first.
 
+### PM 2022-2026: the FY2021-FY2025 10-Ks without Item 6, Swedish Match as published, the 2022 pro forma guides, the operating margin guides as a step, the schedules in exhibit 99.2, the dividend 8-Ks, GENAI and GLP1 read on the filings, the last date 2026-11-27
+
+On 2026-12-03 the coordinating session asked, for the owner, for PM's weekly dates from 2022-01-01 to 2026-11-27 (the last date of the
+other tickers' 2022-2026 batches, the last complete week before the build) on the same rules; this is PM's last range. **All 256 are
+built (2022-01-07 to 2026-11-27), none refused**; the 2008-2021 regression rebuild leaves `git status` clean, and `gen_pm_2226.py`
+asserts the sheet's 2008-2021 part equal to the committed one before appending (the earlier generators' `--check` cut the sheet at their
+own range's end; they were not re-run, as the 2008-2021 filings were not downloaded again). Built in a new session without opening
+the 2008-2021 outcomes or findings (`FINDINGS.md`, `SERIES.md`, the `outcome.json` files); the live `pm_signal_model.py`, any PM profile
+in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` were not read; no other ticker's facts entered (the
+other tickers of this batch, MNST, PG, SBUX, BMW and DOW, are separate, and Altria, named in PMI's filings for the 2022 IQOS agreement and
+the 2026 contract manufacturing arrangement, is never a source). PM now runs 2008-04-04 to 2026-11-27, 975 built dates (988 weekly dates,
+13 refused before the listing).
+
+```bash
+python3 retro/tools/edgar.py index 1413329 <dir>
+python3 retro/tools/edgar.py fetch 1413329 <dir> --from 2022-01-01 --to 2026-12-03 --forms 8-K 8-K/A 10-K
+python3 -I retro/generators/pm/gen_pm_2226.py --filings <dir>                       # appends 2022-2026 (--check compares)
+python3 -I retro/tools/verbatim.py <dir>/checklist_pm_2226.json                     # 642/642
+python3 retro/build_pm.py --weekly 2022-01-01 2026-11-27                            # 256 built
+python3 retro/build_pm.py --gate-md                                                 # GATE.md: 988 dates, 13 refused (all 2008)
+python3 retro/generators/pm/controls_pm.py --from 2021-10-01 --facts-after 2021-12-31   # 174 controls on 270 dates
+python3 retro/generators/pm/sens_pm_2226.py <scratch>
+```
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-03 and 2026-12-04 (no contact address; the owner's email was not used). Read by the session's model directly,
+no delegated transcription: the twenty earnings releases from Q4 2021 to Q3 2026 (exhibit 99.1 and, from Q1 2023, the schedules of
+exhibit 99.2: each statement of earnings, the net revenues currency schedule, the shipment volume table, the EPS schedule's share counts,
+the Q4 releases' adjusted-EPS reconciliation of the year and segment net revenues, the full-year forecast with its assumptions), the
+FY2021-FY2025 10-Ks (the statements of earnings and cash flows, the EPS note; the business words, risk factor headings and the words the
+live themes name), and every other 8-K of 2022-2026 by its item text and exhibits. The 10-Qs were not read (the releases print every
+figure used). The fact sheet is appended by `gen_pm_2226.py`, which reads each figure from its labelled row, computes every rate, margin
+and test, asserts every identity and quotation, and asserts every 2008-2021 fact unchanged. Source ids `PM135`-`PM179`. Decided on
+2026-12-04, before any 2022-2026 outcome was computed:
+
+- **Release timing and vintages.** Every release of the range was filed before the open (07:01-09:05 ET), so each print is dated its
+  release day and its week's date is the next trading day. The FY2021 and FY2022 10-Ks came before the open the day after their Q4
+  releases (2022-02-11 08:29, 2023-02-10 08:20 ET) and the FY2023-FY2025 10-Ks before the open the same morning (07:10-07:16 ET), so the
+  Q4 release's year (`fy_actual`) is never alone on a weekly date. The Q4 2025 release came on a Friday (2026-02-06) and meets that
+  Friday's close (the builder's own rule since 2008: "day of the Q4 2025 print, public before the close"). **Item 6 is reserved in every 10-K of the range**, so each vintage
+  takes three years from its statement of earnings (net revenues, operating income, pre-tax income, tax, net earnings attributable to
+  PMI, diluted EPS), the EPS note's diluted shares and the cash flow statement, the earlier years carried from the latest earlier vintage
+  (`statement_years`, `carried_from`), the ten fiscal years to the latest one; no year's EPS, net revenues or share count is restated
+  (asserted against the earlier vintages; the FY2022 10-K moves 2021's amortization into marketing, administration and research costs,
+  operating income unchanged).
+- **The release layouts.** Q4 2021 to Q4 2022: the 2018-2021 layout (exhibit 99.1). From Q1 2023 the schedules move to exhibit 99.2;
+  from Q2 2023 the statement of earnings opens with "Net Revenues", net of excise taxes, and shows no excise row, so the raw excise
+  figures are 0 and the model says so (`excise_note`); net revenues excluding excise taxes, the signals' base, are the same figure. The
+  currency is the "Total PMI" row of each release's net revenues currency schedule, checked against its stated growth excluding currency.
+- **The volume signal** stays the cigarettes' total (frozen in 2008): "PMI Shipment Volume by Region" to Q4 2022, the "Consolidated
+  Shipment Volume" table's cigarettes row from Q1 2023, then the operating review's "HTU & Cigarettes Shipments" table from Q1 2025, which
+  prints the quarter and its change only, so the year-ago quarter is the year-ago release's own figure, asserted against the stated
+  change (`vol_note`; the LYB 2022-2026 encoding); from Q1 2026 the table prints billions to one decimal, the derived change checked
+  against the stated one within the print's rounding (Q1 2026 -5.2% derived against the stated -5.1%). Cigarettes and heated tobacco
+  units together stay display only.
+- **EPS: GAAP diluted EPS (two-class method), each year from the latest filing that reports it:** FY21 $5.83, FY22 $5.81, FY23 $5.02,
+  FY24 $4.52, FY25 $7.26. Every year passes the AAPL FY2002 test and its mirror on the items each Q4 release's adjusted-EPS
+  reconciliation lists (per share times the year's diluted shares): 2021 $452M of charges (the Saudi Arabia customs assessments, asset
+  impairment and exit costs, an asset acquisition cost) against $9,109M; 2022 $543M of charges and $279M of benefits against $9,048M;
+  2023 $1,351M (the $683M goodwill and intangibles impairment, the South Korea indirect tax charge, the Foundation termination, the
+  Russian tax items) against $7,813M; **2024 $3,034M, the $2,318M impairment of the RBH equity investment above all, against $7,057M**
+  (43% of the year's net earnings, the closest of the range: kept, a derived $6.01 without it moves 2 classes); 2025 $654M of charges and
+  $997M of benefits against $11,348M. **New: the company's adjusted EPS removes the amortization of intangibles from 2022** (its
+  reconciliations list it every year: $0.25 to $0.40 a share), which recurs, so the one-off tests leave it out (the AVGO, PFE and V
+  reading; the FY2022 reconciliation's combined "amortization and impairment of intangibles" line is counted, as listed), and GAAP
+  stands as in 2008-2021 (the adjusted $6.08, $5.98, $6.01, $6.57, $7.54 move 8 classes).
+- **Current-FY EPS: the latest reported diluted EPS forecast's midpoint**, at prevailing exchange rates with what it includes (the
+  Russia and Ukraine charges of 2022, 2023's Russian tax items and impairment, 2024's loss on the Vectura sale, 2026's RBH and Wellness
+  items): FY2022 $6.12-6.30 to $5.47-5.62; FY2023 $6.09-6.21 to $4.95-4.98, with the 8-K of 2023-09-28 (the Investor Day, $5.19-5.28);
+  FY2024 $5.90-6.02 to $6.20-6.26, with the 8-K of 2024-06-04 ($5.77-5.89); FY2025 $6.55-6.68 to $7.39-7.49; FY2026 $7.87-8.02 to
+  $7.11-7.26, with the 8-Ks of 2026-06-02 ($7.18-7.33) and 2026-09-08 ($7.28-7.43). The four numeric 8-K revisions replace the print's
+  range (`guides`, the 2010-2021 rule); nine 8-Ks reaffirm the range in force in words (each asserted to restate it), and the 8-K of
+  2023-01-11's preliminary words on 2022, on pro forma and adjusted measures, are words with a note (`guide_words`). No forecast of the
+  range is a bound or withdrawn.
+- **BASE: the forecast's net revenue growth assumption** where a range or a point (`rev_growth`, the 2018-2021 rule; "around 8.0%" and
+  "around 9.5%" points, "around 6% to 8%" a range), each as stated: 2022's on an organic basis and, from Q1 2022, "pro forma" without
+  Russia and Ukraine (the only figures given; a growth used as stated on its own basis, the like-for-like reading of 2020: 6 classes if
+  unused), 2023-2026's on an organic basis (Swedish Match out of 2023's organic growth, as stated). Every forecast of the range gives one,
+  so BASE never falls back to the latest quarter; plus the net buyback from the ten-year diluted share counts (+1.4% to -0.05%/yr as the
+  2012-2014 counts leave the window; PMI bought back no shares after the 2022 suspension). Unused: 58 classes, the batch's largest
+  encoding call.
+- **New: the operating margin guides as method r2's guided step.** The 2022 and 2023 forecasts state the year's adjusted operating income
+  margin change in basis points on an organic basis ("An increase ... of 50 to 150 basis points"; "flat to +100", "flat to +50", "-50 basis
+  points to flat" pro forma; "a decline of 50 to 150 basis points" for 2023, the Q2 and Q3 2023 words "likely toward the upper (150 basis
+  point) end of the range" kept in the quote); a range of stated basis points is a guided step (`margin_step_bp`, the HON
+  `seg_margin_step_bp` and SPGI `op_margin_step_bp` reading of a stated expansion), its midpoint added to the last full year's GAAP
+  operating margin (`MARGIN_GUIDED`; the engine, unchanged, takes the step as the margin signal and as EPS growth in BASE: +2.4%/yr for
+  2022's first guide, -2.7%/yr for 2023's). The 2021 forecasts' "at least 150 basis points" was a bound (no step, as read in 2018-2021),
+  and no forecast from Q4 2023 states a margin change. Unused: 17 classes.
+- **Deals as published.** Swedish Match AB (the offer completed 2022-11-07, 82.59%, then compulsory redemption) is in the figures from
+  the Q4 2022 release as published (BASE uses organic growth as stated, the reported quarterly growth includes it); the offer's 8-Ks are
+  text while pending; the 8-K of 2023-03-28's pro forma 2022 combined figures are unused. The Vectura sale (2024-12-31), RBH (deconsolidated
+  since 2019; the 2024 impairment and the 2025 plan implementation in the figures as published), the KT&G agreement, the IQOS U.S.
+  agreement with Altria and the 2026 contract manufacturing arrangement are in the figures as each filing publishes them or text. The
+  recast schedule 8-Ks of 2023-03-28, 2024-02-27, 2025-03-25 and 2026-03-13 change no reported consolidated figure: not vintages.
+- **Dividends:** from 2022 the Board declares each quarterly dividend by 8-K, so each increase comes from its September 8-K, the first
+  filing that states it: $1.27 (2022-09-14), $1.30 (2023-09-13), $1.35 (2024-09-12), $1.47 (2025-09-19), $1.60 (2026-09-18); the
+  fourteen declarations at the rate in force add nothing. **Repurchases** are text (`buyback_programs`): the 8-K of 2022-05-11's slides
+  ("3-year share repurchase program suspended", the first filing that states it), then "No share repurchases" in each forecast of
+  2023-2026.
+- **Names.** Philip Morris International Inc., NYSE: PM on every date; Yahoo records no split or distribution to 2026-11-27, so the close
+  is as traded. Product names first stated in the 2022-2026 filings read join the anachronism list with their first filing: VEEBA
+  (2022-06-14), SENTIA (2022-07-21), IQOS ORIGINALS (2023-02-22), LEVIA, DELIA and ZYN Ultra (2023-09-28), BONDS by IQOS (2025-02-06); no
+  model of any ticker contains them.
+- **Durability: DURABLE, risk 2.** No 10-K of FY2021-FY2025 contains "cyclical" (asserted). The business sentence is each vintage's own
+  ("We are a leading international tobacco company working to deliver a smoke-free future ...", from the FY2025 10-K "a leading
+  international consumer goods company"), the regulation risk factor from the FY2023 10-K "tobacco or nicotine-containing products".
+  **The live themes are read on each 10-K's words** (`theme_reads`, text only): CLOUD, STREAMING, EV and CRYPTO out of scope, no 10-K of
+  the range containing "cloud", "streaming", "electric vehicle", "crypto", "blockchain", "bitcoin" or "digital currency" (asserted);
+  ECOMMERCE out of scope ("Our own e-commerce infrastructure for product sales to trade partners and to consumers", its own channel);
+  ENERGY_TRANSITION out of scope (no reserves or refining; the climate words are its own leaf costs, in the FY2025 10-K only an
+  incentive metric); **GENAI** (live 2022-11-30) out of scope, no software, services or content business, each 10-K naming AI only in
+  its data-protection laws or its own information technology risk ("... privacy, data, artificial intelligence and information security
+  laws ..."); **GLP1** (live 2023-08-08) out of scope, no snacks, beverages or devices, no 10-K containing "GLP-1", "semaglutide" or
+  "obesity" (asserted). OFFSHORE as before. The watch list stays empty.
+- **Adds nothing:** 92 other 8-Ks (officers, directors, votes, by-laws, notes, credit agreements, the Swedish Match offer while pending,
+  the Russia and Ukraine announcements, the recast schedules, conference slides with no figure beyond the forecast in force, the 2022 and
+  2026 multi-year growth targets, the dividend declarations at the rate in force), each with its reason.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_pm.py`, extended with each guide's margin step and each print's volume note, `--to` now 2026-11-27):
+  174 of 174 on the 270 dates from 2021-10-08, none changing a model before its fact; six are inert by design (the five Q4 releases'
+  full years, carried by a 10-K public before or on the next weekly date, and the FY2021 10-K's GLP1 reading, superseded by the FY2022
+  10-K before the theme went live).
+- **Leak scans** from 2022-01-01: `leak_scan.py` 151,640 pairs, 0 hits (positive control 256 of 256); `forward_refs.py` 0 forward
+  references (226 facts); `selftext.py` 0 misses (1,070 tokens) with "MD&A", "TV", "ENERGY" and "GLP" allowed as method words (the theme
+  keys in the readings), after one first-draft miss was reworded before any outcome (an `adds_nothing` reason that said "the IQOS U.S.
+  commercialization", now the 8-K's own "commercial relationship covering IQOS in the U.S.").
+- **Years after the as-of date:** `retro_tool run` passes on all 256, with no warning (the 2008 share count has left the window).
+- **Firewall** (run after this section was committed, before any outcome): FIREWALL_LINE
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 212, CHEAP 31, FAIR 13 of 256 dates** (2022: RICH 32, CHEAP 17, FAIR 3; 2023: RICH 48, CHEAP 3, FAIR 1; 2024: RICH 34,
+  CHEAP 11, FAIR 7; 2025: RICH 50, FAIR 2; 2026: RICH 48). Legacy tiers AVOID 145, WATCHLIST 45, ACCUMULATE 37, BUY 29. Robustness: one
+  class across all eight variants on 98 dates.
+- **The multiple against a ten-year window of 2012-2026 days.** The window's median rises from 17.5x to 18.7x; the price over the
+  current-year guide runs 14.3x to 19.6x in 2022, 14.8x to 19.0x in 2023, 14.9x to 21.4x in 2024, 18.8x to 26.1x in 2025 and 19.9x to
+  29.1x in 2026 (the 55th to 95th percentile of the window from 2025). BASE runs +5.6% to +9.6%/yr (the organic revenue guides, the
+  margin steps of 2022-2023 and a buyback term falling to zero), BEAR the history's worst year, FY2016 to FY2017's -13.4%, then FY2022 to
+  FY2023's -13.6% from 2024-02-09, so the bull cases seldom reach the price once it passes 19x: CHEAP only in 2022-2024
+  (31 dates).
+
+Sensitivity (each call changed alone, the 256 dates rebuilt and reclassified offline; no outcome consulted; `sens_pm_2226.py`):
+- **every signal at its XBULL value:** 92 classes (RICH to FAIR 48, to CHEAP 34); **at BEAR:** 40 (CHEAP to RICH 27, FAIR to RICH 13):
+  the frozen 2004-2007 signals are still the largest lever;
+- **the net revenue growth guides unused** (BASE the latest quarter's growth excluding currency): 58 classes, 75 tiers; **BASE on reported
+  growth with no revenue guide:** 31 classes;
+- **a five-year P/E window:** 28 classes, 90 tiers;
+- **no margin step:** 17 classes, 38 tiers (the batch's new encoding); **the 2022 pro forma guides unused:** 6 classes;
+- **volume on cigarettes and heated tobacco units:** 9 classes; **FY2021-FY2025 at the company's adjusted EPS:** 8 classes, 12 tiers;
+  **no buyback term:** 5 classes; **FY2024 without the RBH impairment** (a derived $6.01): 2 classes; **the 8-K revisions unused:** 1 class.
+
+Judgement calls that could carry hindsight:
+- the signals and their 2004-2007 rule-T thresholds, frozen in 2008 by a builder who knew the period (92 classes at XBULL, 40 at BEAR),
+  and the volume signal kept on cigarettes while heated tobacco and oral products grow (9 classes);
+- the net revenue growth assumptions as BASE, as stated on their own bases (organic; 2022's pro forma without Russia and Ukraine: 6
+  classes; unused: 58);
+- the 2022-2023 adjusted operating income margin changes read as a guided step on the GAAP margin (new; 17 classes);
+- GAAP EPS while the company's adjusted EPS removes the recurring amortization of intangibles, and the amortization left out of the
+  one-off tests; FY2024 kept with the RBH impairment at 43% of its net earnings (2 classes);
+- the year-ago cigarette volume from the year-ago release from 2025, and the 2026 billions to one decimal;
+- the reported ranges used as published, with the items they include; the 8-K revisions as the current guide (1 class);
+- the live themes out of scope on each 10-K's words (GENAI on AI words that are laws and PMI's own systems, GLP1 on their absence),
+  DURABLE with no registry theme covering tobacco regulation, heated tobacco or nicotine pouches;
+- the non-earnings 8-Ks read by their item text and exhibits for guided numbers only; the 10-Qs not read.
+
+**The series is complete.** `LAST_BUILT` is 2026-11-27 and the builder refuses later dates; a later date would need its own facts
+first (the Q3 2026 release is the last print read).
+
 ## DOW (Dow Inc.): the sixty-fifth ticker, in staging, built from 2019-07-26 (to 2026-11-27 so far)
 
 The DOW series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

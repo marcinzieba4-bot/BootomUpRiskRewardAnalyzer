@@ -801,7 +801,7 @@ WHY = {
     "0001413329-22-000090": "a by-law amendment (Item 5.03)",
     "0001413329-22-000095": "a credit facility extended (Items 1.01, 2.03)",
     "0001413329-22-000099": "the acceptance period of the offer for Swedish Match AB further extended (Item 7.01): a pending deal is text",
-    "0001413329-22-000105": ("the agreement with Altria to end the IQOS U.S. commercialization and the revised offer price for Swedish "
+    "0001413329-22-000105": ("an agreement with Altria to end the companies' commercial relationship covering IQOS in the U.S. and the revised offer price for Swedish "
                              "Match AB (Items 1.01, 7.01): pending, text"),
     "0001413329-22-000111": "regulatory clearance of the offer for Swedish Match AB (Item 7.01): a pending deal is text",
     "0001413329-22-000117": "a supplement to the offer document for Swedish Match AB (Item 7.01)",

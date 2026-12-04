@@ -4088,6 +4088,48 @@
     "note": "a respiratory drug developer PMI acquired (PM 2018-2021); the earliest of the PMI filings of 2018-2021 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-21-000060; filings before 2018 not searched for it; no model of any ticker dated before it contains it"
    },
    {
+    "term": "VEEBA",
+    "first_seen": "2022-06-14",
+    "approx": true,
+    "note": "a PMI disposable e-vapor product (PM 2022-2026); the earliest of the PMI filings of 2022-2026 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-22-000058; filings before 2022 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "SENTIA",
+    "first_seen": "2022-07-21",
+    "approx": true,
+    "note": "a PMI heated tobacco consumable line (PM 2022-2026); the earliest of the PMI filings of 2022-2026 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-22-000070; filings before 2022 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "IQOS ORIGINALS",
+    "first_seen": "2023-02-22",
+    "approx": true,
+    "note": "a PMI heated tobacco device line (PM 2022-2026); the earliest of the PMI filings of 2022-2026 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-23-000089; filings before 2022 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "LEVIA",
+    "first_seen": "2023-09-28",
+    "approx": true,
+    "note": "a PMI heated tobacco consumable line (PM 2022-2026); the earliest of the PMI filings of 2022-2026 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-23-000191; filings before 2022 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "DELIA",
+    "first_seen": "2023-09-28",
+    "approx": true,
+    "note": "a PMI heated tobacco consumable line (PM 2022-2026); the earliest of the PMI filings of 2022-2026 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-23-000191; filings before 2022 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "ZYN Ultra",
+    "first_seen": "2023-09-28",
+    "approx": true,
+    "note": "a nicotine pouch product line (PM 2022-2026); the earliest of the PMI filings of 2022-2026 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-23-000191; filings before 2022 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "BONDS by IQOS",
+    "first_seen": "2025-02-06",
+    "approx": true,
+    "note": "a PMI heated tobacco device (PM 2022-2026); the earliest of the PMI filings of 2022-2026 read for the batch (8-Ks and 10-Ks, CIK 1413329): the filing 0001413329-25-000013; filings before 2022 not searched for it; no model of any ticker dated before it contains it"
+   },
+   {
     "term": "Decarbonize and Grow",
     "first_seen": "2021-10-06",
     "note": "Dow's carbon-reduction growth plan (DOW 2008-2021): first named in a Dow Inc. filing in the Investor Day presentation, 8-K of 2021-10-06 (0001193125-21-292570, accepted 06:33 ET, before the open); no model of any ticker dated before it contains it"

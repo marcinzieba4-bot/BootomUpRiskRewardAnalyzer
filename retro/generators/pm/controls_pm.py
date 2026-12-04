@@ -4,7 +4,8 @@ folder, and require that no model dated before the fact's publication changes an
 
     python3 retro/generators/pm/controls_pm.py [--from 2008-01-01] [--to 2013-12-31] [--facts-after DATE]
 
-One control per fact (PM 2018-2021 adds each guide's net revenue growth range or point (+1 point on both ends) and, where a guide
+One control per fact (PM 2022-2026 adds each guide's adjusted operating income margin step (+50 bp on both ends) and each print's
+volume note, a display text; PM 2018-2021 adds each guide's net revenue growth range or point (+1 point on both ends) and, where a guide
 gives no EPS field, its bound's or withdrawal's words; PM 2014-2017 adds each Q1-Q3 2017 print's cigarettes-and-heated-tobacco volume, a display figure, and each
 forecast's revenue words; PM 2010-2013 adds each 8-K guide revision, each repurchase program's text and each theme reading, the latter
 effective from the theme's live date): each print's cigarette volume (raw and its growth re-derived), each print's fiscal-year EPS guide (+0.10 on both
@@ -41,7 +42,7 @@ def models(facts, dates, raw, spx, engine):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--from", dest="start", default="2008-01-01")
-    ap.add_argument("--to", dest="end", default="2021-12-31")
+    ap.add_argument("--to", dest="end", default="2026-11-27")
     ap.add_argument("--facts-after", default="0000-00-00")
     a = ap.parse_args()
     facts = json.load(open(B.FACTS, encoding="utf-8"))
@@ -79,6 +80,11 @@ def main():
         else:
             ctl.append((f"{p['quarter']} EPS guide", p["published"],
                         lambda f, i=i: f["prints"][i]["guide"].update(eps=[x + 0.10 for x in f["prints"][i]["guide"]["eps"]])))
+        if p["guide"].get("margin_step_bp"):   # (PM 2022-2026) the guided margin step
+            ctl.append((f"{p['quarter']} margin step guide", p["published"],
+                        lambda f, i=i: f["prints"][i]["guide"].update(margin_step_bp=[x + 50 for x in f["prints"][i]["guide"]["margin_step_bp"]])))
+        if p.get("vol_note"):
+            ctl.append((f"{p['quarter']} volume note", p["published"], lambda f, i=i: f["prints"][i].update(vol_note="CONTROL")))
         if p["guide"].get("rev_growth"):
             ctl.append((f"{p['quarter']} revenue growth guide", p["published"],
                         lambda f, i=i: f["prints"][i]["guide"].update(rev_growth=[x + 1 for x in f["prints"][i]["guide"]["rev_growth"]])))
