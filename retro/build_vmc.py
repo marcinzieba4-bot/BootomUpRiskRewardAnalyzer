@@ -30,6 +30,12 @@ with no figure excluding only one-offs, each excluded as the latest year (its ow
 Q4 print ('fy_actual' with 'excluded') and in its 10-K vintage ('eps_excluded'), so FY09's $0.16 is the last full year from the Q4 2009
 print on; no filing of the range guides EPS, revenue or a margin in numbers (shipments, price and EBITDA outlooks are components); CLOUD
 (live 2012-10-30, scoped to on-premise IT) is read on each 10-K's own words ('cloud_note': none contains the word) and is out of scope.
+VMC 2014-2017 (retro/README.md, "VMC 2014-2017"): four more vintages (the FY2013-FY2016 10-Ks), GAAP every year, all kept; from the
+Q3 2014 release the statements print total revenues (net sales plus delivery revenues) and no net sales line, so those prints carry
+'rev_label' and run on retro/templates/vmc2_engine.py.tmpl, the same engine naming the line; Q1 2015 and Q1 2017 have no filed release,
+so their 10-Qs are the prints (the price as the stated change); the 2017 net earnings in the reconciliation of the Projected EBITDA
+midpoint ('ni_guides') is a GAAP earnings guide over the release's diluted shares (the KMI and TRGP rule), a point; ECOMMERCE,
+STREAMING and ENERGY_TRANSITION (live from 2015) are read on each 10-K's own words ('theme_notes') and are out of scope.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it.
@@ -59,6 +65,11 @@ from build_unp import money  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "VMC.json")
 ENGINE = os.path.join(HERE, "templates", "vmc_engine.py.tmpl")
+# (VMC 2014-2017) the same engine for a print whose statements report total revenues and no net sales line (from the Q3 2014 release):
+# the revenue signal and the report name the line
+ENGINE2 = os.path.join(HERE, "templates", "vmc2_engine.py.tmpl")
+NI_GUIDE_KEYS = {"fy", "published", "source", "doc", "kind", "ni_m", "shares_m", "shares_note", "quote"}
+THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")    # (VMC 2014-2017) each needs the vintage 10-K's reading
 OUT = os.path.join(ROOT, "staging", "retrospective", "VMC")
 SYMBOL = "VMC"
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -69,7 +80,8 @@ RULE_T_KEYS = {"agg_volume": (1, False), "agg_price": (1, False), "revenue": (1,
 RULE_T_COUNT = {"agg_price": 9}     # 2003's price change is in words only (left out); every other signal has the ten years
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct", "vol_pct",
               "price_pct", "gm", "gm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "diluted_shares_m", "next_print", "sales_note",
-              "seg_note", "margin_note", "eps_note", "fy_actual", "components"}
+              "seg_note", "margin_note", "eps_note", "fy_actual", "components",
+              "rev_label"}     # (VMC 2014-2017) the revenue line a print's statements report, where it is not net sales
 RAW_KEYS = {"ns_m", "ns_prior_m", "gp_m", "gp_prior_m", "pti_m", "pti_prior_m", "eps_q", "eps_q_prior", "dil_sh_m", "tons_k",
             "tons_prior_k", "price", "price_prior", "price_pct_stated"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "revenue_usd_b", "diluted_shares_m", "margin", "margin_note", "gross_margin", "tax_rate",
@@ -172,7 +184,7 @@ def pct_txt(lo, hi):
     return f"{lo:g}%" if lo == hi else f"{lo:g}-{hi:g}%"
 
 
-def build(as_of, facts, raw, spx, engine, out):
+def build(as_of, facts, raw, spx, engine, out, engine2=None):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     chart = retro_tool.chart(SYMBOL)
@@ -207,6 +219,9 @@ def build(as_of, facts, raw, spx, engine, out):
         assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_EXTRA, (g["doc"], "a guide field with no encoding yet; decide one first")
         assert g["kind"] == "range" and g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide kind with no encoding yet")
         assert all(f"${x:.2f}" in g["quote"] for x in g["eps_guide"]), (g["doc"], "the range is the quotation's")
+    for g in [g for g in facts.get("ni_guides", []) if g["published"] <= as_of]:
+        assert set(g) == NI_GUIDE_KEYS and g["kind"] == "ni_point", (g["doc"], "a net earnings guide with no encoding yet")
+        assert f"| {g['ni_m']:g}'" in g["quote"], (g["doc"], "the net earnings figure is the quotation's")
     for w in [w for w in facts["withdrawals"] if w["published"] <= as_of]:
         assert set(w) == WITHDRAWAL_KEYS, (w["doc"], "a withdrawal with no encoding yet")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
@@ -282,14 +297,23 @@ def build(as_of, facts, raw, spx, engine, out):
     wds = [w for w in facts["withdrawals"] if w["published"] <= as_of and w["fy"] == cur_fy]
     void_to = wds[-1]["published"] if wds else ""
     egs = [g for g in facts["eps_guides"] if void_to < g["published"] <= as_of and g["fy"] == cur_fy]
+    # (VMC 2014-2017) a net earnings guide (a point) over the release's diluted shares competes with the ranges by date (none overlap)
+    egs = sorted(egs + [g for g in facts.get("ni_guides", []) if void_to < g["published"] <= as_of and g["fy"] == cur_fy],
+                 key=lambda g: g["published"])
     words = [w for w in facts["guide_words"] if w["published"] <= as_of and w["fy"] == cur_fy and (not egs or w["published"] > egs[-1]["published"])]
     guide_ids = []
     if egs:
         eg = egs[-1]
-        lo, hi = eg["eps_guide"]
-        eps_now = round((lo + hi) / 2, 3)
-        how = f"the {eg['doc']}'s ${money(lo)}-{money(hi)}, midpoint"
-        eps_label = f"{fy_e}: EPS guide from continuing operations, {how} = ${money(eps_now)}"
+        if eg["kind"] == "ni_point":                   # (VMC 2014-2017) net earnings at the Projected EBITDA midpoint / diluted shares
+            eps_now = round(eg["ni_m"] / eg["shares_m"], 3)
+            how = (f"the {eg['doc']}'s projected net earnings of ${eg['ni_m']:,.0f}M at the Projected EBITDA midpoint / "
+                   f"{eg['shares_m']:,.3f}M diluted shares (a GAAP earnings guide, the KMI and TRGP rule)")
+            eps_label = f"{fy_e}: earnings guide, {how} = ${money(eps_now)}"
+        else:
+            lo, hi = eg["eps_guide"]
+            eps_now = round((lo + hi) / 2, 3)
+            how = f"the {eg['doc']}'s ${money(lo)}-{money(hi)}, midpoint"
+            eps_label = f"{fy_e}: EPS guide from continuing operations, {how} = ${money(eps_now)}"
         guide_ids.append(eg["source"])
     else:
         eg, how = None, None
@@ -307,12 +331,15 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label += f"; the {words[-1]['published']} words give no number" + (" (the last range stands)" if eg else "")
         guide_ids.append(words[-1]["source"])
     fwd = [latest["sales_pct"]] * 2
-    fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide, {latest['quarter']} net sales growth as reported",
-                                        f"{latest['quarter'][:2]} net sales", latest["quarter"])
+    rl = latest.get("rev_label", "net sales")         # (VMC 2014-2017) total revenues from the Q3 2014 release
+    fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide, {latest['quarter']} {rl} growth as reported",
+                                        f"{latest['quarter'][:2]} {rl}", latest["quarter"])
     comps = latest.get("components")
-    guide_text = (f"{fy_now}: no revenue or margin guide (BASE takes {latest['quarter']} net sales growth as reported, "
+    guide_text = (f"{fy_now}: no revenue or margin guide (BASE takes {latest['quarter']} {rl} growth as reported, "
                   f"{latest['sales_pct']:+.1f}%); "
-                  + (f"EPS from continuing operations ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" if eg else
+                  + (f"net earnings ${eg['ni_m']:,.0f}M over {eg['shares_m']:,.3f}M diluted shares, ${money(eps_now)}, from the "
+                     f"{eg['doc']}: {eg['quote']} ({eg['shares_note']})" if eg and eg["kind"] == "ni_point" else
+                     f"EPS from continuing operations ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" if eg else
                      (f"the {wds[-1]['doc']}: '{wds[-1]['quote']}' " if wds else "")
                      + f"no numeric EPS range for the year (FY{last_fy % 100:02d}'s ${money(eps_now)} stands)")
                   + (f"; words: '{words[-1]['quote']}'" if words else "")
@@ -365,13 +392,18 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: OFFSHORE, scoped to IT services, and from 2012-10-30 CLOUD, scoped to on-premise IT (VMC
     # 2010-2013), each read on the vintage 10-K's own words: neither is Vulcan's business ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for VMC first", live)
-    if "CLOUD" in [k for _, k, _ in live]:
+    lk = [k for _, k, _ in live]
+    assert all(k in ("OFFSHORE", "CLOUD") + THEMES_READ for k in lk), (as_of, "a live theme needs its scope reading for VMC first", live)
+    if "CLOUD" in lk:
         assert h.get("cloud_note"), (as_of, "CLOUD is live: the vintage 10-K's cloud words need reading first")
+    for k in THEMES_READ:                              # (VMC 2014-2017) each later theme read on the vintage 10-K's own words
+        if k in lk:
+            assert h.get("theme_notes", {}).get(k), (as_of, f"{k} is live: the vintage 10-K's words need reading first")
     why = (h["why"] + "; " + succ[0]["note"] + "; live themes: "
            + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
            + ": not Vulcan's business (a construction aggregates producer), so the watch list is empty"
-           + (f" ({h['cloud_note']})" if "CLOUD" in [k for _, k, _ in live] else ""))
+           + (f" ({h['cloud_note']})" if "CLOUD" in lk else "")
+           + "".join(f"; {k}: {h['theme_notes'][k]}" for k in THEMES_READ if k in lk))
     watch, factors = [], []
     sig_name, trigger = "Disruption: none live in scope", "A registry theme comes to cover construction materials"
     theme_summary = "no disruption theme in the registry is live for a construction aggregates producer on this date"
@@ -485,7 +517,7 @@ LATEST          = {"{" + ", ".join(f"{k!r}: {num_lit(v, as_of)}" for k, v in LAT
 PREV_SEG        = {R(prev_seg)}   # the previous print's aggregates shipments growth
 EPP_TODAY_EPS   = {eps_now}   # {eps_label}
 EPS_LABEL       = {R(eps_label)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide: the latest quarter's net sales growth, as reported
+FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide: the latest quarter's {rl} growth, as reported
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
@@ -508,6 +540,9 @@ KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
+    if latest.get("rev_label"):                        # (VMC 2014-2017) the vmc2 engine names the revenue line
+        head += f"REV_LABEL       = {R(latest['rev_label'])}   # the revenue line the latest print's statements report\n"
+        engine = engine2 if engine2 is not None else open(ENGINE2, encoding="utf-8").read()
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
@@ -524,12 +559,14 @@ def main():
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
+    with open(ENGINE2, encoding="utf-8") as fh:
+        engine2 = fh.read()
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:
         dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
     for d in sorted(set(dates)):
-        tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out))
+        tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out), engine2)
         print(f"{d}  {tag:<46}  latest print {q:<8}  themes: {stage}")
 
 
