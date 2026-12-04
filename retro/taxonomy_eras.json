@@ -4318,6 +4318,36 @@
     "note": "a Starbucks store-portfolio program (SBUX 2018-2021); earliest hit of EDGAR full-text search (filings under CIK 829224, 3 hits, sorted by filing date): the Q2 FY21 release, 8-K 0000829224-21-000051 accepted 2021-04-27 16:08 ET (after the close); no model of any ticker dated before it contains it"
    },
    {
+    "term": "Reinvention Plan",
+    "first_seen": "2022-06-06",
+    "note": "a Starbucks strategy name (SBUX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 829224, 36 hits, sorted by filing date): the 8-K of 2022-06-06 (Items 7.01, 9.01), 8-K 0000829224-22-000032 accepted 2022-06-06 08:45 ET (before the open); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Oleato",
+    "first_seen": "2023-05-03",
+    "note": "a Starbucks beverage platform (SBUX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 829224, 1 hits, sorted by filing date): the Q2 FY23 release, 8-K 0000829224-23-000035 accepted 2023-05-02 16:11 ET (after the close); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Triple Shot Reinvention",
+    "first_seen": "2024-01-11",
+    "note": "a Starbucks strategy name (SBUX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 829224, 16 hits, sorted by filing date): the preliminary proxy statement PREC14A 0001193125-24-006282 accepted 2024-01-11 07:11 ET (before the open); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Back to Starbucks",
+    "first_seen": "2024-10-23",
+    "note": "a Starbucks strategy name (SBUX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 829224, 40 hits, sorted by filing date): the preliminary results 8-K of 2024-10-22, 8-K 0000829224-24-000047 accepted 2024-10-22 16:06 ET (after the close); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Green Apron Service",
+    "first_seen": "2025-07-03",
+    "note": "a Starbucks store service model (SBUX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 829224, 10 hits, sorted by filing date): the 8-K of 2025-07-02 (Item 5.02), 8-K 0000829224-25-000048 accepted 2025-07-02 16:05 ET (after the close); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Boyu Capital",
+    "first_seen": "2025-11-04",
+    "note": "Starbucks' China joint venture partner (SBUX 2022-2026); earliest hit of EDGAR full-text search (filings under CIK 829224, 16 hits, sorted by filing date): the 8-K of 2025-11-03 (Items 7.01, 9.01), 8-K 0000829224-25-000079 accepted 2025-11-03 17:00 ET (after the close); no model of any ticker dated before it contains it"
+   },
+   {
     "term": "iX3",
     "first_seen": "2019-03-20",
     "approx": true,
