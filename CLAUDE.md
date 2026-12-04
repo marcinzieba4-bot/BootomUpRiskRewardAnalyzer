@@ -2496,5 +2496,22 @@ touching either directory.
   2009-12-04); the signals at BEAR move 42 classes, a five-year window 18, no EPS guide 13, GAAP throughout 7, the dis-synergies reading 4,
   FY1997 kept 0; any ETR profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and the root's live models
   is a 2026 analysis, never an input; the VMC, AWK and EIX batches are separate (retro/README.md, "ETR").
+  EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-04): the WMB
+  machinery (`build_eix.py`, `eix_engine.py.tmpl`, `retro/generators/eix/`) for the holding company of Southern California Edison (a
+  regulated electric utility) and Edison Mission Group (competitive generation and Edison Capital); SCE's own securities are never priced,
+  its consolidation in as published; prices as traded (Yahoo's one factor, the 1993 split, precedes every window). EPS is basic EPS, as the
+  company publishes and guides it, at its core EPS (excluding discontinued operations and the items it lists as non-core; core keeps the
+  SFAS No. 133 marks, so it excludes only one-offs: the ACN rule), each year from the latest release that prints it (2002 $2.02 to 2008
+  $3.84), GAAP otherwise; FY2000 is a loss and FY2001 fails the mirror of the AAPL FY2002 test (SCE's $6.07 PROACT benefit against $7.31),
+  so the history and the P/E window start with FY2002 (the largest call: FY2001 kept moves 42 classes); current-FY EPS is the latest core
+  range's midpoint (FY2007 $3.24-3.59, FY2008 $3.61-4.01, FY2009 none until the investor presentation 8-K of 2009-03-16, then $2.90-3.20
+  and $2.95-3.15), the GAAP ranges shown only; no revenue or margin guide, so BASE is the latest quarter's revenue growth (no buyback: 326
+  million shares every year); each Q4 release and its 10-K came the same morning; five Friday releases date their own week; signals SCE's and
+  EMG's core earnings, revenue, the operating margin and core EPS under rule T on the 1997-2006 selected data (the energy crisis years in;
+  EMG's two FY2006 10-K values); DURABLE, no live theme; dividends $0.29 to $0.31 a quarter; "Edison Energy Group", "Thomas Fire", "Woolsey
+  Fire", "Wildfire Fund" and "Pathway 2045" join the anachronism list; RICH 40, CHEAP 40, FAIR 25 of 105 dates; the signals at BEAR move 42
+  classes, a five-year window 39, GAAP EPS 35; any EIX profile in `data/business_profiles.json`, `scripts/quality_classify.py` and
+  `reports/*.json` and any live EIX model are 2026 analyses, never inputs; the VMC, ETR and AWK batches are separate (retro/README.md, "EIX").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

@@ -1,0 +1,238 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "EIX",
+ "company": "Edison International",
+ "as_of": "2008-10-17",
+ "price_date": "2008-10-17",
+ "price": 32.76,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric utility and competitive generation signals with Edison International's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2007 10-K's own words; no Edison International 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Edison International is a holding company and, as such, Edison International has no operations of its own.' 'SCE’s financial viability depends upon its ability to recover its costs in a timely manner from its customers through regulated rates.' 'EME has substantial interests in merchant energy power plants which are subject to market risks related to wholesale energy prices.' (the FY2007 10-K's own words; no Edison International 10-K of FY2006-FY2008 uses the word cyclical, so DURABLE, the MU rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.57x; -4% to EPP floor; model-vs-market gap +1.55; conservative 2yr +87%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.57,
+  "ratio_b_fmt": "0.57x",
+  "epp": 34.29,
+  "epp_gap_pct": -4.5,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.65,
+  "sca": 0.338,
+  "adj_composite": 3.188,
+  "market_composite": 1.64,
+  "adj_gap": 1.55,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 87.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.74,
+    "pe": 6.2,
+    "price": 11,
+    "desc": "EPS -32.4%/yr (worst year FY02-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.69,
+    "pe": 13.2,
+    "price": 62,
+    "desc": "EPS +11.0%/yr (Q2 revenue + margin + buyback); P/E at its 6.8-yr median"
+   },
+   "BULL": {
+    "eps": 4.85,
+    "pe": 14.7,
+    "price": 71,
+    "desc": "EPS +12.8%/yr (FY02-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 7.8,
+    "pe": 15.8,
+    "price": 123,
+    "desc": "EPS +43.1%/yr (best 2-yr run FY02-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.57,
+   "epp_gap_pct": -4.5,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.4,
+   "epp_gap_pct": -4.5,
+   "adj_gap": 1.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": -4.5,
+   "adj_gap": 1.16,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.54,
+   "epp_gap_pct": -4.5,
+   "adj_gap": 1.58,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.63,
+   "epp_gap_pct": -4.5,
+   "adj_gap": 1.51,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.57,
+   "epp_gap_pct": -4.5,
+   "adj_gap": 1.85,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.57,
+   "epp_gap_pct": -28.3,
+   "adj_gap": 1.55,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.57,
+   "epp_gap_pct": -4.5,
+   "adj_gap": 1.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 87.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "EIX (retrospective, 2008-10-17) ◉ BUY — Ratio B 0.57x (66.4% downside to Bear $11 / +116.7% upside to Bull $71) | Adj composite 3.19 vs market 1.64: gap +1.55 [UNDERVALUED] | -4% above the EPP floor $34 (9x FY08E $3.81) | Conservative 2-yr case: +87.3% total (+43.7%/yr) | At 8.6x FY08E the 15% hurdle price $43 sits at or below the BASE case; SCE core earnings +9.0% and EMG core earnings +13.1% in Q2 2008, forward revenues +11% (no FY08 revenue guide in numbers, Q2 2008 revenue as reported); no theme in the registry is live for an electric utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "EI7",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-28 10:10 ET, during the session",
+   "title": "Edison International FY2006 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312507042000/0001193125-07-042000.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Selected Financial Data: 2002-2006) and EMG's 2005-2006 (MD&A); the 'why'"
+  },
+  {
+   "id": "EI8",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 09:40 ET, during the session",
+   "title": "Edison International FY2007 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000089256908000173/0000892569-08-000173.txt",
+   "supports": "history vintage FY2007; the 'why'"
+  },
+  {
+   "id": "EI10",
+   "published": "2004-02-26",
+   "filed": "accepted 2004-02-26 10:58 ET, during the session",
+   "title": "Edison International 2003 financial results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705204000037/0000827052-04-000037.txt",
+   "supports": "the company's core EPS for 2002 (excluding the URG decision gain)"
+  },
+  {
+   "id": "EI11",
+   "published": "2005-03-11",
+   "filed": "accepted 2005-03-11 10:14 ET, during the session",
+   "title": "Edison International financial results for 2004 (8-K exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705205000044/0000827052-05-000044.txt",
+   "supports": "the company's core EPS for 2003"
+  },
+  {
+   "id": "EI12",
+   "published": "2006-03-07",
+   "filed": "accepted 2006-03-07 08:56 ET, before the open",
+   "title": "Edison International financial results for 2005 (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705206000026/0000827052-06-000026.txt",
+   "supports": "the company's core EPS for 2004"
+  },
+  {
+   "id": "EI13",
+   "published": "2007-02-28",
+   "filed": "accepted 2007-02-28 08:23 ET, before the open",
+   "title": "Edison International 2006 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000082705207000027/0000827052-07-000027.txt",
+   "supports": "the company's core EPS for 2005 and 2006"
+  },
+  {
+   "id": "EI16",
+   "published": "2008-02-27",
+   "filed": "accepted 2008-02-27 09:27 ET, before the open",
+   "title": "Edison International Q4 2007 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312508039567/0001193125-08-039567.txt",
+   "supports": "the Q4 2007 print and its EPS outlook"
+  },
+  {
+   "id": "EI17",
+   "published": "2008-05-08",
+   "filed": "accepted 2008-05-08 08:30 ET, before the open",
+   "title": "Edison International Q1 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312508106987/0001193125-08-106987.txt",
+   "supports": "the Q1 2008 print and its EPS outlook"
+  },
+  {
+   "id": "EI18",
+   "published": "2008-08-08",
+   "filed": "accepted 2008-08-08 08:32 ET, before the open",
+   "title": "Edison International Q2 2008 results (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/827052/000119312508171098/0001193125-08-171098.txt",
+   "supports": "the Q2 2008 print and its EPS outlook"
+  },
+  {
+   "id": "Y0",
+   "published": "2008-10-17",
+   "title": "Yahoo Finance daily prices, Edison International common stock (NYSE: EIX) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/EIX/history",
+   "supports": "close $32.76 as traded on AS_OF, 52-week range, realized vol, beta, the 6.8-yr P/E distribution from 2002-01-02"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}
