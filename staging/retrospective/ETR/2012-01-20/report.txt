@@ -1,0 +1,150 @@
+
+════════════════════════════════════════════════════════════════════════
+  ETR  ·  Entergy Corporation  ·  $69.93  ·  RETROSPECTIVE as of 2012-01-20
+  Signal: ◉ BUY   Ratio B: 0.11x   Adj gap: +0.84  [UNDERVALUED]
+  Point-in-time: 20 sources, latest published 2012-01-20; latest print Q3 2011 (2011-11-01)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2011E revenues, USD bn  →  FY2013E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Revenue line                 FY2011E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Utility                   $     9.1  $   9.1  $   9.5      +0.0      +0.4
+    +11.0% revenues in FY10
+  Entergy Wholesale Commod  $     2.6  $   2.6  $   2.7      +0.0      +0.1
+    -5.3% revenues in FY10
+  Parent & Other            $    -0.0  $  -0.0  $  -0.0      +0.0      +0.0
+    -4.2% revenues in FY10
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    11.7  $  11.7  $  12.2      +0.0      +0.5
+  FY2011E = FY10 $11.49B × (1 + 1.9%: no Q4 2011 revenue guide, Q3 2011 revenue as reported, applied to the year (no FY11 revenue guide)); split pro rata to FY10 operating revenues by segment (ET35, the business segment note; Parent & Other the consolidated total less the two segments)
+  Q3 2011 (2011-11-01): total revenues $3.40B +1.9%; Utility retail GWh +2.4%; Entergy Nuclear realized price -8.7%;
+  operating margin 17.70% (-543.0bp); EPS $3.53 vs $2.62 (as-reported)
+  Utility retail GWh billed +2.4% (31,982 to 32,744 GWh, Table 4's total retail sales); Entergy Wholesale Commodities' nuclear fleet average realized price per MWh -8.7% ($61.41 to $56.07/MWh); as-reported EPS by business: Utility $1.78 to $2.95, Entergy Wholesale Commodities $0.76 to $0.73, Parent & Other $0.08 to $-0.15 (display only); revenue +1.9% as reported ($3,332M to $3,396M); operating income $771M to $601M; EPS: diluted EPS as reported $3.53 vs $2.62; the release's operational $3.53 vs $2.76 also removes Non-utility nuclear spin-off expenses (in this release the spin-off expenses include the spin-off dis-synergies (the Q1 2010 release's footnote: 'Includes spin-off dis-synergies and previously contracted expenses for outside services to pursue the spin-off in both periods and the charge in connection with the business unwind in 2010.'), operating expenses incurred at Entergy Nuclear in every quarter (the 2008-2009 reading)), so the as-reported figure stands
+  FY11: EPS guidance $7.15-7.65 (Entergy 2012 earnings guidance, 2011-11-07): 'While Entergy affirms its updated 2011 earnings guidance range of $7.15 to $7.65 per share on as-reported and operational bases, the 2011 starting point by business segment was adjusted consistent with current indications.' — basis: stated for both bases; the revision reflects the IRS and LPSC settlements, which the company does not list as special items (they stay in both bases): used as published; no revenue or margin guide in numbers (BASE takes Q3 2011 revenue growth)
+
+  FY2011E EPS check:  $11.7B × 16.4% pre-tax × (1−32.7%) ÷ 0.178B  =  $7.28  (FY2011E guide midpoint $7.15-7.65 (Entergy 2012 earnings guidance, 2011-11-07))
+  FY2013E BEAR check: $11.7B × 16.4% ÷ 0.171B  =  $7.58  (scenario $6.33)
+  FY2013E BULL check: $12.2B × 16.8% ÷ 0.171B  =  $8.10  (scenario $8.69)
+  Every 1pp of pre-tax margin ≈ $0.44 EPS ≈ $6/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility retail sales (GWh)         -15.0%   ≥-7.0%    ≥1.0%    ≥3.0%     +2.4%  ▲ BULL  ███░
+  Entergy Nuclear realized price      -7.0%   ≥-2.0%    ≥4.0%    ≥5.0%     -8.7%  ⚠ BEAR  █░░░
+  Revenue growth                     -55.0%  ≥-24.0%    ≥8.0%   ≥33.0%     +1.9%  ◦ BASE  ██░░
+  EPS growth                         -67.0%  ≥-28.0%   ≥12.0%   ≥44.0%    +34.7%  ▲ BULL  ███░
+  Operating margin change           -1270.0bp  ≥-610.0bp  ≥50.0bp  ≥240.0bp  -543.0bp  ◦ BASE  ██░░
+  Disruption theme: none live for a utility   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.15 / 4.00
+  Market composite:   1.66 / 4.00  (back-solved from $70 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 2.50  →  Gap +0.84  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY10 revenue +6.9%, Utility retail GWh +8.4% (107,510 GWh), Entergy Wholesale Commodities' nuclear fleet realized price -3.1% ($59.16/MWh); Q3 2011 operating margin 17.7% (-543.0bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 9.5x FY11E vs a 12.8x 10-yr median (7th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: no Q4 2011 revenue guide, Q3 2011 revenue as reported +1.9% vs a 6.9% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY10 year-end cash $1.294B, FY10 free cash flow $1.60B (net cash flow provided by operating activities $3,926M less construction/capital expenditures $1,974M (net of the allowance for equity funds used during construction, $59M) and nuclear fuel purchases $408M (ET35)), dividend $3.32 a year, repurchases of common stock $879M and common dividends $604M in 2010 (ET35 cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility retail sales (GWh)           +2.4%    -15.0%  -17.4%  Weather, recession and lost customers…
+  Entergy Nuclear realized price       -8.7%     -7.0%   +1.7%  Contracts roll off into lower power p…
+  Revenue growth                       +1.9%    -55.0%  -56.9%  Fuel recovery, sales and power prices…
+  EPS growth                          +34.7%    -67.0%  -101.7%  Outages, costs and lower prices outru…
+  Operating margin change           -543.0bp  -1270.0bp  -727.0bp  Fuel, O&M and nuclear outages outrun …
+  Disruption theme: none live for a utility    +2.0/4    +1.0/4  -1.0/4  No disruption theme is live for an el…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$76  (model)  /  $62 (defined)
+  Bear probability (proxy model):  15.5%
+
+  KEY TRIGGER: the Utility's retail GWh billed went from +2.9% (Q2 2011) to +2.4% (Q3 2011);
+  the bear case needs a demand and cost squeeze that the operating margin (-543.0bp now)
+  and Entergy Nuclear's realized price (-8.7% now) no longer absorb.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $7.40  (FY2011E guide midpoint $7.15-7.65 (Entergy 2012 earnings guidance, 2011-11-07))
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2002 8.7x, 2003 10.1x, 2004 12.9x, 2005 14.7x, 2006 12.6x, 2007 15.7x, 2008 10.5x, 2009 9.6x, 2010 10.4x, 2011 8.0x, 2012 9.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $74/share
+  Current $70 vs Updated EPP $74:  -5%  ✓ BELOW panic floor — deep-value zone
+  Bear $62 vs Updated EPP $74:  -16%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility retail sales (GWh)                  -7.0       -9.4   BASE floor (vs +2 now)
+  Entergy Nuclear realized price              -2.0       +6.7   BASE floor (vs -9 now)
+  Revenue growth                             -24.0      -25.9   BASE floor (vs +2 now)
+  EPS growth                                 -28.0      -62.7   BASE floor (vs +35 now)
+  Operating margin change                   -610.0      -67.0   BASE floor (vs -543 now)
+  Disruption theme: none live for a utility             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $7.40 × (1+1.9%)² = $7.69
+  At 12x P/E (conservative):  $92/share
+  + Cumul. dividends (2yr):  +$6.84/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $92  (▲22 from $70)
+  Conservative total return:  +42% over 2yr  = +21%/yr
+
+  At 9.5x the multiple is already near its 12x median, so the conservative
+  case is a growth question: breakeven at 12x needs FY2013E EPS of $5.26,
+  i.e. -15.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $57.60  –  $74.50  (at 73th pct of range)
+  Annual dividend:      $3.32/share  (yield 4.7%)
+  Realized vol (1yr):   20% annualized
+  Beta vs broad market: 0.59
+  1-sigma range (1yr):  $56  –  $84  ($70 ± 20%)
+  2-sigma range (1yr):  $43  –  $97
+  ────────────────────────────────────────────────────────────
+  Bear $62 requires:  ~0.6σ price move  (within normal vol range)
+  A utility holding company with a 0.6 beta: the stock is +17% off its August
+  low while the Utility's retail GWh billed went from +2.9% (Q2 2011) to +2.4% (Q3 2011).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        6.33   9.8x  $     62    15.5%     39.9%   -24.4pp  EPS -7.5%/yr (worst year FY01-FY10, capped at 0%); P/E to its 10th pct
+  BASE        7.99  12.8x  $    102    54.1%     44.8%    +9.3pp  EPS +3.9%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        8.69  16.0x  $    139    25.6%     12.8%   +12.7pp  EPS +8.4%/yr (FY01-FY10 CAGR); P/E holds its 75th pct
+  XBULL      10.09  17.6x  $    178     4.8%      2.4%    +2.4pp  EPS +16.8%/yr (best 2-yr run FY01-FY10); P/E at its 90th pct
+
+  Proxy EV (2yr): $109  /  Market EV: $93  /  Current: $70
+  Conservative EV (2yr, ④): $92 + $6.84 divs = $99 total value
+  Downside (→ Bear $62): 11.3%   Upside (→ Bull $139): 98.8%   Ratio B 0.11x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $70 the market needs $92 in two years —
+  at or below the BASE case. That is a market composite of 1.66 against a model
+  read of 2.50: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.11x      -5%    +0.84  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.02x      -5%    +1.20  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.29x      -5%    +0.41  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.08x      -5%    +0.91  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.15x      -5%    +0.77  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.11x      -5%    +1.14  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.11x     -27%    +0.84  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.11x      -5%    +1.03  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 2011 print (late January or early February) — the next read on the Utility's retail sales (+2.4% now); no revenue guide in numbers to read it against
+  (2) Operating margin — -543.0bp in Q3 2011: fuel and purchased power, O&M, nuclear refueling outages and depreciation against revenue
+  (3) The FY11 EPS guidance ($7.15-7.65, Entergy 2012 earnings guidance) — midpoint $7.40 anchors the multiple
+  (4) Entergy Wholesale Commodities' nuclear fleet's realized price — -8.7% in Q3 2011 ($56.07 vs $61.41/MWh): contract roll-offs against Northeast power prices
+  (5) Capital return at 9x — repurchases of common stock $879M and common dividends $604M in 2010 (ET35 cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $74  |  ADD below ~$87  |  TRIM above $139
+════════════════════════════════════════════════════════════════════════
+
