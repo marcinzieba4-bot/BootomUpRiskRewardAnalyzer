@@ -36,6 +36,13 @@ Q3 2014 release the statements print total revenues (net sales plus delivery rev
 so their 10-Qs are the prints (the price as the stated change); the 2017 net earnings in the reconciliation of the Projected EBITDA
 midpoint ('ni_guides') is a GAAP earnings guide over the release's diluted shares (the KMI and TRGP rule), a point; ECOMMERCE,
 STREAMING and ENERGY_TRANSITION (live from 2015) are read on each 10-K's own words ('theme_notes') and are out of scope.
+VMC 2018-2021 (retro/README.md, "VMC 2018-2021"): four more vintages (the FY2017-FY2020 10-Ks; the FY2020 10-K has no selected
+financial data, so three statement years and the rest carried), GAAP every year, all kept; the releases guide the year's earnings from
+continuing operations per diluted share as a range again ('eps_guides', the 2008-2009 encoding), the Q1 2020 release withdraws the 2020
+guidance ('withdrawals') and the Q2 2020 release's words give no number ('guide_words'); a release's net earnings at the Projected EBITDA
+midpoint ('ni_guides') is read only where it states no per-share range (the per-share figure where stated, the KMI rule); Q1 2018 has no
+filed release, so its 10-Q is the print; EV (live 2020-01-01) and CRYPTO (2020-10-21) are read on each 10-K's own words ('theme_notes')
+and are out of scope.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it.
@@ -69,7 +76,8 @@ ENGINE = os.path.join(HERE, "templates", "vmc_engine.py.tmpl")
 # the revenue signal and the report name the line
 ENGINE2 = os.path.join(HERE, "templates", "vmc2_engine.py.tmpl")
 NI_GUIDE_KEYS = {"fy", "published", "source", "doc", "kind", "ni_m", "shares_m", "shares_note", "quote"}
-THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")    # (VMC 2014-2017) each needs the vintage 10-K's reading
+THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",   # (VMC 2014-2017) each needs the vintage 10-K's reading
+               "EV", "CRYPTO")                                 # (VMC 2018-2021) the themes live from 2020
 OUT = os.path.join(ROOT, "staging", "retrospective", "VMC")
 SYMBOL = "VMC"
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -222,6 +230,8 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
     for g in [g for g in facts.get("ni_guides", []) if g["published"] <= as_of]:
         assert set(g) == NI_GUIDE_KEYS and g["kind"] == "ni_point", (g["doc"], "a net earnings guide with no encoding yet")
         assert f"| {g['ni_m']:g}'" in g["quote"], (g["doc"], "the net earnings figure is the quotation's")
+        # (VMC 2018-2021) the per-share figure where stated: a filing that states a range for the year gives no net earnings guide
+        assert not [e for e in facts["eps_guides"] if e["published"] == g["published"] and e["fy"] == g["fy"]], (g["doc"], "both a range and a net earnings guide")
     for w in [w for w in facts["withdrawals"] if w["published"] <= as_of]:
         assert set(w) == WITHDRAWAL_KEYS, (w["doc"], "a withdrawal with no encoding yet")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
@@ -422,8 +432,13 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert f"after the close: counts from {as_of}" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
-        tag = f"(day after the {same_day[-1]['quarter']} release, public before the open)"
+        if f"accepted {as_of}" in rt and "during the session" in rt:
+            # (VMC 2018-2021) a filing accepted during AS_OF's session, the last trading day of its week (the Q1 2018 10-Q on a Friday):
+            # public before that day's close, so it dates its own week (the SCHW and LYB rule)
+            tag = f"(day of the {same_day[-1]['quarter']} print, filed during the session)"
+        else:
+            assert f"after the close: counts from {as_of}" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
+            tag = f"(day after the {same_day[-1]['quarter']} release, public before the open)"
 
     company = h["company"]
     ids = (list(h["sources"]) + [s for s in h["eps_sources"].values() if s not in h["sources"]] + fy_ids + rs_ids
