@@ -106,6 +106,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
     python3 retro/tools/firewall.py 2010-01-01 ETR          # the ETR series (Entergy Corporation) in staging/retrospective (retro/README.md, "ETR")
     python3 retro/tools/firewall.py 2010-01-01 VMC          # the VMC series (Vulcan Materials Company) in staging/retrospective (retro/README.md, "VMC")
+    python3 retro/tools/firewall.py 2014-01-01 VMC          # VMC 2010-2013: also a later cloud reading and a later Q4 print whose year is a loss, excluded
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -3483,12 +3484,13 @@ try:
     if TICKER == "VMC":    # a later vintage whose every text and figure the models quote is planted, excluding a year; a later EPS range,
                            # withdrawal and words for every year guided before CUTOFF and for the cutoff's year and the next; a later Q4
                            # print with absurd full-year actuals for the year after the latest vintage; a later split, listing and
-                           # successor issuer (VMC 2008-2009)
+                           # successor issuer (VMC 2008-2009); a later vintage's cloud reading and a later Q4 print whose year is a loss,
+                           # excluded (VMC 2010-2013)
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
                  tax_note="PLANTED", prev_fy_sales_growth=-60.0, gross_margin=1.0, fcf_b=99.0, fcf_label="PLANTED", fcf_note="PLANTED",
                  cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", margin_signal_name="PLANTED",
-                 kind_text="PLANTED", pe_window_start="2099-01-01", why="PLANTED",
+                 kind_text="PLANTED", pe_window_start="2099-01-01", why="PLANTED", cloud_note="PLANTED",
                  eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"},
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
@@ -3508,6 +3510,10 @@ try:
                            "margin_note": "PLANTED", "gross_margin": 1.0, "tax_rate": 0.99, "tax_note": "PLANTED", "sales_growth": -60.0,
                            "note": "PLANTED"}
         f["prints"].append(q4)
+        q4x = copy.deepcopy(q4)                    # (VMC 2010-2013) a later Q4 print whose full year is a loss, excluded
+        q4x.update(quarter="Q4 2097", published=(dt.date.fromisoformat(later) + dt.timedelta(days=2)).isoformat())
+        q4x["fy_actual"] = {**q4x["fy_actual"], "eps": -0.01, "excluded": "PLANTED"}
+        f["prints"].append(q4x)
         f["splits"].append({"effective": later, "published": later, "ratio": 9.0, "label": "PLANTED", "note": "PLANTED"})
         f["listings"].append({"symbol": "PLANTED", "exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
                               "note": "PLANTED"})
