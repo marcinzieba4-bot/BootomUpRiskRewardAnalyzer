@@ -736,3 +736,259 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $204.74 | Vulcan Q3 2021 results | 2.55 | +1.34 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.2% | +6.3pp | -3.3% | ✓ |
 | 2021-12-23 | $206.36 | Vulcan Q3 2021 results | 2.55 | +1.34 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.6% | +7.2pp | -3.6% | ✓ |
 | 2021-12-31 | $207.58 | Vulcan Q3 2021 results | 2.55 | +1.51 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.0% | +8.2pp | -3.8% | ✓ |
+| 2022-01-07 | $207.92 | Vulcan Q3 2021 results | 2.55 | +1.51 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.2% | +5.0pp | -3.6% | ✓ |
+| 2022-01-14 | $192.23 | Vulcan Q3 2021 results | 2.55 | +1.55 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.2% | +12.9pp | +4.7% | ✓ |
+| 2022-01-21 | $186.02 | Vulcan Q3 2021 results | 2.55 | +1.67 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.3% | +10.2pp | +8.6% | ✓ |
+| 2022-01-28 | $188.42 | Vulcan Q3 2021 results | 2.55 | +1.57 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.8% | +6.6pp | +7.7% | ✓ |
+| 2022-02-04 | $184.04 | Vulcan Q3 2021 results | 2.55 | +1.51 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +29.2% | +16.1pp | +10.8% | ✓ |
+| 2022-02-11 | $187.00 | Vulcan Q3 2021 results | 2.55 | +1.67 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.1% | +13.4pp | +9.6% | ✓ |
+| 2022-02-17 | $187.61 | Vulcan Q4 2021 results | 2.70 | +1.79 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.8% | +20.5pp | +9.8% | ✓ |
+| 2022-02-25 | $183.48 | Vulcan Q4 2021 results | 2.70 | +1.81 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.0% | +23.0pp | +12.9% | ✓ |
+| 2022-03-04 | $177.10 | Vulcan Q4 2021 results | 2.70 | +1.83 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.2% | +31.6pp | +18.0% | ✓ |
+| 2022-03-11 | $175.32 | Vulcan Q4 2021 results | 2.70 | +1.83 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.1% | +28.3pp | +20.3% | ✓ |
+| 2022-03-18 | $183.47 | Vulcan Q4 2021 results | 2.70 | +1.81 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.7% | +30.3pp | +16.1% | ✓ |
+| 2022-03-25 | $184.71 | Vulcan Q4 2021 results | 2.70 | +1.80 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.4% | +31.7pp | +16.5% | ✓ |
+| 2022-04-01 | $184.18 | Vulcan Q4 2021 results | 2.70 | +1.80 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.3% | +30.1pp | +17.8% | ✓ |
+| 2022-04-08 | $176.91 | Vulcan Q4 2021 results | 2.70 | +1.83 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.4% | +35.5pp | +23.6% | ✓ |
+| 2022-04-14 | $174.77 | Vulcan Q4 2021 results | 2.70 | +1.83 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.3% | +32.6pp | +26.2% | ✓ |
+| 2022-04-22 | $171.08 | Vulcan Q4 2021 results | 2.70 | +1.83 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.7% | +30.3pp | +29.9% | ✓ |
+| 2022-04-29 | $172.29 | Vulcan Q4 2021 results | 2.70 | +1.83 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.7% | +26.7pp | +30.1% | ✓ |
+| 2022-05-05 | $177.08 | Vulcan Q1 2022 results | 2.55 | +1.68 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +51.2% | +24.5pp | +27.3% | ✓ |
+| 2022-05-13 | $168.02 | Vulcan Q1 2022 results | 2.55 | +1.68 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +62.8% | +29.8pp | +35.2% | ✓ |
+| 2022-05-20 | $160.03 | Vulcan Q1 2022 results | 2.55 | +1.68 | 0.07x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.7% | +25.3pp | +42.8% | ✓ |
+| 2022-05-27 | $169.71 | Vulcan Q1 2022 results | 2.55 | +1.68 | 0.09x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.8% | +24.1pp | +35.3% | ✓ |
+| 2022-06-03 | $165.94 | Vulcan Q1 2022 results | 2.55 | +1.68 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.0% | +22.3pp | +39.0% | ✓ |
+| 2022-06-10 | $156.35 | Vulcan Q1 2022 results | 2.55 | +1.88 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.7% | +19.9pp | +48.1% | ✓ |
+| 2022-06-17 | $144.65 | Vulcan Q1 2022 results | 2.55 | +2.05 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +79.6% | +26.9pp | +60.7% | ✓ |
+| 2022-06-24 | $145.82 | Vulcan Q1 2022 results | 2.55 | +2.05 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.1% | +29.6pp | +59.8% | ✓ |
+| 2022-07-01 | $142.47 | Vulcan Q1 2022 results | 2.55 | +1.88 | 0.03x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.5% | +26.9pp | +63.9% | ✓ |
+| 2022-07-08 | $146.41 | Vulcan Q1 2022 results | 2.55 | +1.88 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.6% | +21.3pp | +59.7% | ✓ |
+| 2022-07-15 | $148.72 | Vulcan Q1 2022 results | 2.55 | +1.88 | 0.04x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.0% | +23.8pp | +57.6% | ✓ |
+| 2022-07-22 | $155.65 | Vulcan Q1 2022 results | 2.55 | +1.88 | 0.06x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.6% | +25.9pp | +51.1% | ✓ |
+| 2022-07-29 | $165.33 | Vulcan Q1 2022 results | 2.55 | +1.68 | 0.08x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +62.1% | +26.6pp | +42.7% | ✓ |
+| 2022-08-05 | $172.02 | Vulcan Q2 2022 results | 2.55 | +1.59 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +51.7% | +23.3pp | +37.6% | ✓ |
+| 2022-08-12 | $178.23 | Vulcan Q2 2022 results | 2.55 | +1.57 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.7% | +9.7pp | +33.0% | ✓ |
+| 2022-08-19 | $175.66 | Vulcan Q2 2022 results | 2.55 | +1.59 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.1% | +5.3pp | +35.3% | ✓ |
+| 2022-08-26 | $169.11 | Vulcan Q2 2022 results | 2.55 | +1.61 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.3% | +8.6pp | +40.9% | ✓ |
+| 2022-09-02 | $164.95 | Vulcan Q2 2022 results | 2.55 | +1.62 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.8% | +3.7pp | +44.7% | ✓ |
+| 2022-09-09 | $171.81 | Vulcan Q2 2022 results | 2.55 | +1.60 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.0% | -0.7pp | +39.1% | ✓ |
+| 2022-09-16 | $159.40 | Vulcan Q2 2022 results | 2.55 | +1.64 | 0.13x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.6% | +5.5pp | +50.2% | ✓ |
+| 2022-09-23 | $155.63 | Vulcan Q2 2022 results | 2.55 | +1.66 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.4% | +5.9pp | +54.4% | ✓ |
+| 2022-09-30 | $157.71 | Vulcan Q2 2022 results | 2.55 | +1.65 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +61.0% | -3.4pp | +53.0% | ✓ |
+| 2022-10-07 | $157.49 | Vulcan Q2 2022 results | 2.55 | +1.65 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.4% | -6.9pp | +53.6% | ✓ |
+| 2022-10-14 | $148.44 | Vulcan Q2 2022 results | 2.55 | +1.68 | 0.10x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.9% | +2.7pp | +63.4% | ✓ |
+| 2022-10-21 | $155.43 | Vulcan Q2 2022 results | 2.55 | +1.66 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.5% | +10.0pp | +56.7% | ✓ |
+| 2022-10-28 | $165.69 | Vulcan Q2 2022 results | 2.55 | +1.61 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +58.1% | +5.3pp | +47.7% | ✓ |
+| 2022-11-03 | $169.04 | Vulcan Q3 2022 results | 2.70 | +1.74 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +62.0% | +4.5pp | +45.5% | ✓ |
+| 2022-11-11 | $178.96 | Vulcan Q3 2022 results | 2.70 | +1.69 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +65.4% | +11.8pp | +38.4% | ✓ |
+| 2022-11-18 | $178.89 | Vulcan Q3 2022 results | 2.70 | +1.69 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.8% | +5.9pp | +39.2% | ✓ |
+| 2022-11-25 | $183.34 | Vulcan Q3 2022 results | 2.70 | +1.68 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.3% | +8.4pp | +36.5% | ✓ |
+| 2022-12-02 | $184.49 | Vulcan Q3 2022 results | 2.70 | +1.67 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.5% | +5.9pp | +36.4% | ✓ |
+| 2022-12-09 | $182.45 | Vulcan Q3 2022 results | 2.70 | +1.84 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.1% | -1.1pp | +38.7% | ✓ |
+| 2022-12-16 | $177.17 | Vulcan Q3 2022 results | 2.70 | +1.87 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +58.4% | -3.0pp | +43.5% | ✓ |
+| 2022-12-23 | $175.20 | Vulcan Q3 2022 results | 2.70 | +1.61 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.1% | -6.8pp | +45.6% | ✓ |
+| 2022-12-30 | $175.11 | Vulcan Q3 2022 results | 2.70 | +1.61 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.5% | -7.9pp | +46.0% | ✓ |
+| 2023-01-06 | $181.36 | Vulcan Q3 2022 results | 2.70 | +1.55 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +43.9% | -13.1pp | +41.2% | ✓ |
+| 2023-01-13 | $183.19 | Vulcan Q3 2022 results | 2.70 | +1.53 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.7% | -7.6pp | +40.2% | ✓ |
+| 2023-01-20 | $178.89 | Vulcan Q3 2022 results | 2.70 | +1.57 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.0% | -1.4pp | +43.9% | ✓ |
+| 2023-01-27 | $178.50 | Vulcan Q3 2022 results | 2.70 | +1.57 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.1% | +4.9pp | +44.8% | ✓ |
+| 2023-02-03 | $183.52 | Vulcan Q3 2022 results | 2.70 | +1.53 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.7% | +1.4pp | +41.3% | ✓ |
+| 2023-02-10 | $184.13 | Vulcan Q3 2022 results | 2.70 | +1.52 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.8% | -3.8pp | +41.3% | ✓ |
+| 2023-02-17 | $185.65 | Vulcan Q4 2022 results | 2.35 | +1.00 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.6% | -5.5pp | +40.4% | ✓ |
+| 2023-02-24 | $183.64 | Vulcan Q4 2022 results | 2.35 | +1.02 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.9% | -15.2pp | +42.0% | ✓ |
+| 2023-03-03 | $182.47 | Vulcan Q4 2022 results | 2.35 | +1.02 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.1% | -14.7pp | +42.7% | ✓ |
+| 2023-03-10 | $169.29 | Vulcan Q4 2022 results | 2.35 | +1.15 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.9% | -15.9pp | +53.3% | ✓ |
+| 2023-03-17 | $161.02 | Vulcan Q4 2022 results | 2.35 | +1.21 | 0.12x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.2% | -0.3pp | +60.7% | ✓ |
+| 2023-03-24 | $166.20 | Vulcan Q4 2022 results | 2.35 | +1.17 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +47.1% | -1.5pp | +55.3% | ✓ |
+| 2023-03-31 | $171.56 | Vulcan Q4 2022 results | 2.35 | +1.11 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.9% | -1.2pp | +50.1% | ✓ |
+| 2023-04-06 | $164.93 | Vulcan Q4 2022 results | 2.35 | +1.19 | 0.14x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.1% | +15.2pp | +55.8% | ✓ |
+| 2023-04-14 | $169.08 | Vulcan Q4 2022 results | 2.35 | +1.14 | 0.15x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.1% | +12.1pp | +51.5% | ✓ |
+| 2023-04-21 | $171.14 | Vulcan Q4 2022 results | 2.35 | +1.12 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.9% | +10.9pp | +49.6% | ✓ |
+| 2023-04-28 | $175.12 | Vulcan Q4 2022 results | 2.35 | +1.07 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.2% | +6.4pp | +46.0% | ✓ |
+| 2023-05-05 | $193.57 | Vulcan Q1 2023 results | 2.85 | +1.55 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.4% | +1.4pp | +32.1% | ✓ |
+| 2023-05-12 | $195.38 | Vulcan Q1 2023 results | 2.85 | +1.53 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.3% | -3.8pp | +30.9% | ✓ |
+| 2023-05-19 | $197.22 | Vulcan Q1 2023 results | 2.85 | +1.51 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.8% | -3.6pp | +29.7% | ✓ |
+| 2023-05-26 | $196.00 | Vulcan Q1 2023 results | 2.85 | +1.52 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.7% | -2.5pp | +30.6% | ✓ |
+| 2023-06-02 | $202.73 | Vulcan Q1 2023 results | 2.85 | +1.47 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.7% | -10.0pp | +26.4% | ✗ |
+| 2023-06-09 | $206.64 | Vulcan Q1 2023 results | 2.85 | +1.44 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.5% | -12.2pp | +24.1% | ✗ |
+| 2023-06-16 | $207.31 | Vulcan Q1 2023 results | 2.85 | +1.43 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.8% | -12.2pp | +23.9% | ✗ |
+| 2023-06-23 | $214.43 | Vulcan Q1 2023 results | 2.85 | +1.36 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.5% | -18.3pp | +19.8% | ✗ |
+| 2023-06-30 | $225.44 | Vulcan Q1 2023 results | 2.85 | +1.28 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.3% | -25.2pp | +14.1% | ✗ |
+| 2023-07-07 | $217.38 | Vulcan Q1 2023 results | 2.85 | +1.34 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.5% | -20.2pp | +18.4% | ✗ |
+| 2023-07-14 | $224.75 | Vulcan Q1 2023 results | 2.85 | +1.28 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.7% | -20.4pp | +14.8% | ✗ |
+| 2023-07-21 | $222.30 | Vulcan Q1 2023 results | 2.85 | +1.30 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.9% | -21.3pp | +16.1% | ✗ |
+| 2023-07-28 | $220.19 | Vulcan Q1 2023 results | 2.85 | +1.32 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.3% | -18.1pp | +17.3% | ✗ |
+| 2023-08-04 | $226.00 | Vulcan Q2 2023 results | 3.15 | +1.66 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.3% | -18.1pp | +14.3% | ✗ |
+| 2023-08-11 | $223.92 | Vulcan Q2 2023 results | 3.15 | +1.67 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +29.0% | -16.8pp | +15.7% | ✗ |
+| 2023-08-18 | $211.80 | Vulcan Q2 2023 results | 3.15 | +1.77 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.6% | -12.0pp | +22.8% | ✓ |
+| 2023-08-25 | $214.83 | Vulcan Q2 2023 results | 3.15 | +1.74 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.9% | -12.3pp | +21.5% | ✓ |
+| 2023-09-01 | $222.92 | Vulcan Q2 2023 results | 3.15 | +1.66 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.3% | -13.8pp | +17.4% | ✓ |
+| 2023-09-08 | $216.25 | Vulcan Q2 2023 results | 3.15 | +1.73 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.0% | -8.8pp | +21.6% | ✓ |
+| 2023-09-15 | $210.59 | Vulcan Q2 2023 results | 3.15 | +1.76 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.4% | -10.5pp | +25.4% | ✓ |
+| 2023-09-22 | $200.62 | Vulcan Q2 2023 results | 3.15 | +1.84 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.8% | -7.4pp | +32.1% | ✓ |
+| 2023-09-29 | $202.02 | Vulcan Q2 2023 results | 3.15 | +1.82 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +51.8% | -6.7pp | +31.7% | ✓ |
+| 2023-10-06 | $212.40 | Vulcan Q2 2023 results | 3.15 | +1.74 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +45.2% | -14.5pp | +25.8% | ✓ |
+| 2023-10-13 | $209.29 | Vulcan Q2 2023 results | 3.15 | +1.76 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +46.4% | -10.5pp | +28.3% | ✓ |
+| 2023-10-20 | $201.55 | Vulcan Q2 2023 results | 3.15 | +1.82 | 0.18x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.5% | -14.3pp | +33.6% | ✓ |
+| 2023-10-27 | $193.69 | Vulcan Q3 2023 results | 2.50 | +1.21 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.7% | -17.6pp | +39.4% | ✓ |
+| 2023-11-03 | $207.78 | Vulcan Q3 2023 results | 2.50 | +1.08 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.7% | -19.8pp | +30.2% | ✓ |
+| 2023-11-10 | $211.66 | Vulcan Q3 2023 results | 2.50 | +1.05 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +40.1% | -17.7pp | +27.9% | ✓ |
+| 2023-11-17 | $212.35 | Vulcan Q3 2023 results | 2.50 | +1.04 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.7% | -17.1pp | +27.5% | ✓ |
+| 2023-11-24 | $211.68 | Vulcan Q3 2023 results | 2.50 | +1.04 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.5% | -12.5pp | +27.9% | ✓ |
+| 2023-12-01 | $215.63 | Vulcan Q3 2023 results | 2.50 | +0.99 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.1% | -14.2pp | +25.6% | ✓ |
+| 2023-12-08 | $216.03 | Vulcan Q3 2023 results | 2.50 | +0.98 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.7% | -13.0pp | +25.4% | ✓ |
+| 2023-12-15 | $224.35 | Vulcan Q3 2023 results | 2.50 | +0.90 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.9% | -13.7pp | +21.0% | ✓ |
+| 2023-12-22 | $224.93 | Vulcan Q3 2023 results | 2.50 | +0.90 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.5% | -16.2pp | +20.8% | ✗ |
+| 2023-12-29 | $227.01 | Vulcan Q3 2023 results | 2.50 | +0.87 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.3% | -17.4pp | +19.9% | ✗ |
+| 2024-01-05 | $221.62 | Vulcan Q3 2023 results | 2.50 | +0.92 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.6% | -14.5pp | +23.1% | ✓ |
+| 2024-01-12 | $223.96 | Vulcan Q3 2023 results | 2.50 | +0.90 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.9% | -8.9pp | +22.2% | ✓ |
+| 2024-01-19 | $226.08 | Vulcan Q3 2023 results | 2.50 | +0.88 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.0% | -9.3pp | +21.4% | ✓ |
+| 2024-01-26 | $222.36 | Vulcan Q3 2023 results | 2.50 | +0.92 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.8% | -8.3pp | +23.6% | ✓ |
+| 2024-02-02 | $234.44 | Vulcan Q3 2023 results | 2.50 | +0.81 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.1% | -11.5pp | +17.5% | ✗ |
+| 2024-02-09 | $240.00 | Vulcan Q3 2023 results | 2.50 | +0.77 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.0% | -3.4pp | +15.1% | ✓ |
+| 2024-02-16 | $255.15 | Vulcan Q4 2023 results | 2.80 | +0.85 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +29.9% | -9.5pp | +8.6% | ✗ |
+| 2024-02-23 | $257.23 | Vulcan Q4 2023 results | 2.80 | +0.82 | 0.42x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +22.3% | -14.9pp | +8.1% | ✗ |
+| 2024-03-01 | $267.43 | Vulcan Q4 2023 results | 2.80 | +0.71 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +17.2% | -19.4pp | +4.4% | ✗ |
+| 2024-03-08 | $266.70 | Vulcan Q4 2023 results | 2.80 | +0.71 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +4.4% | -29.8pp | +5.1% | ✗ |
+| 2024-03-15 | $266.86 | Vulcan Q4 2023 results | 2.80 | +0.70 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.9% | -31.5pp | +5.3% | ✗ |
+| 2024-03-22 | $274.36 | Vulcan Q4 2023 results | 2.80 | +0.62 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -4.4% | -31.6pp | +2.6% | ✗ |
+| 2024-03-28 | $272.92 | Vulcan Q4 2023 results | 2.80 | +0.63 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.8% | -26.8pp | +3.4% | ✗ |
+| 2024-04-05 | $270.15 | Vulcan Q4 2023 results | 2.80 | +0.66 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +5.0% | -24.3pp | +4.7% | ✗ |
+| 2024-04-12 | $262.78 | Vulcan Q4 2023 results | 2.80 | +0.73 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +13.9% | -21.9pp | +8.1% | ✗ |
+| 2024-04-19 | $252.06 | Vulcan Q4 2023 results | 2.80 | +0.86 | 0.40x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.3% | -29.1pp | +13.0% | ✗ |
+| 2024-04-26 | $261.24 | Vulcan Q4 2023 results | 2.80 | +0.75 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.3% | -30.1pp | +9.4% | ✗ |
+| 2024-05-03 | $264.44 | Vulcan Q1 2024 results | 2.50 | +0.26 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +13.9% | -29.9pp | +8.4% | ✗ |
+| 2024-05-10 | $272.07 | Vulcan Q1 2024 results | 2.50 | +0.19 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +5.7% | -38.7pp | +5.5% | ✗ |
+| 2024-05-17 | $259.10 | Vulcan Q1 2024 results | 2.50 | +0.30 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +4.9% | -37.5pp | +10.8% | ✗ |
+| 2024-05-24 | $259.25 | Vulcan Q1 2024 results | 2.50 | +0.30 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.1% | -41.5pp | +10.7% | ✗ |
+| 2024-05-31 | $255.77 | Vulcan Q1 2024 results | 2.50 | +0.33 | 0.43x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.1% | -34.1pp | +12.3% | ✗ |
+| 2024-06-07 | $247.59 | Vulcan Q1 2024 results | 2.50 | +0.41 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.2% | -25.6pp | +16.1% | ✗ |
+| 2024-06-14 | $252.64 | Vulcan Q1 2024 results | 2.50 | +0.35 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.9% | -24.4pp | +13.9% | ✗ |
+| 2024-06-21 | $247.81 | Vulcan Q1 2024 results | 2.50 | +0.40 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.8% | -16.0pp | +16.4% | ✗ |
+| 2024-06-28 | $248.68 | Vulcan Q1 2024 results | 2.50 | +0.39 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.8% | -9.9pp | +16.3% | ✗ |
+| 2024-07-05 | $244.21 | Vulcan Q1 2024 results | 2.50 | +0.43 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.8% | -11.2pp | +18.7% | ✗ |
+| 2024-07-12 | $252.51 | Vulcan Q1 2024 results | 2.50 | +0.35 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.5% | -19.0pp | +15.0% | ✗ |
+| 2024-07-19 | $256.14 | Vulcan Q1 2024 results | 2.50 | +0.32 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.1% | -24.0pp | +13.6% | ✗ |
+| 2024-07-26 | $261.71 | Vulcan Q1 2024 results | 2.50 | +0.26 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +8.4% | -30.0pp | +11.2% | ✗ |
+| 2024-08-02 | $266.34 | Vulcan Q1 2024 results | 2.50 | +0.23 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +2.3% | -40.6pp | +9.3% | ✗ |
+| 2024-08-07 | $241.22 | Vulcan Q2 2024 results | 2.50 | +0.23 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +19.6% | -32.3pp | +20.7% | ✗ |
+| 2024-08-16 | $244.43 | Vulcan Q2 2024 results | 2.50 | +0.20 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +17.0% | -25.7pp | +19.1% | ✗ |
+| 2024-08-23 | $254.89 | Vulcan Q2 2024 results | 2.50 | +0.10 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +9.9% | -29.0pp | +14.1% | ✗ |
+| 2024-08-30 | $245.21 | Vulcan Q2 2024 results | 2.50 | +0.19 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +13.6% | -25.5pp | +18.4% | ✗ |
+| 2024-09-06 | $231.97 | Vulcan Q2 2024 results | 2.50 | +0.31 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.9% | -30.3pp | +25.0% | ✗ |
+| 2024-09-13 | $237.47 | Vulcan Q2 2024 results | 2.50 | +0.26 | 0.53x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +8.1% | -30.5pp | +21.8% | ✗ |
+| 2024-09-20 | $252.05 | Vulcan Q2 2024 results | 2.50 | +0.12 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -2.9% | -39.5pp | +14.3% | ✗ |
+| 2024-09-27 | $250.24 | Vulcan Q2 2024 results | 2.50 | +0.14 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | -0.5% | -38.1pp | +14.7% | ✗ |
+| 2024-10-04 | $241.43 | Vulcan Q2 2024 results | 2.50 | +0.22 | 0.58x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +2.3% | -34.6pp | +18.4% | ✗ |
+| 2024-10-11 | $247.51 | Vulcan Q2 2024 results | 2.50 | +0.16 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +0.4% | -36.5pp | +15.1% | ✗ |
+| 2024-10-18 | $261.72 | Vulcan Q2 2024 results | 2.50 | +0.02 | 0.82x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | -0.0% | -33.1pp | +8.4% | ✗ |
+| 2024-10-25 | $256.54 | Vulcan Q2 2024 results | 2.50 | +0.07 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +3.6% | -30.2pp | +10.4% | ✗ |
+| 2024-10-31 | $273.93 | Vulcan Q3 2024 results | 2.00 | -1.05 | 2.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +4.1% | -31.4pp | +3.2% | ✓ |
+| 2024-11-08 | $292.31 | Vulcan Q3 2024 results | 2.00 | -1.16 | 3.00x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -2.1% | -27.5pp | -3.3% | ✓ |
+| 2024-11-15 | $279.28 | Vulcan Q3 2024 results | 2.00 | -1.08 | 2.23x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +1.2% | -30.1pp | +1.2% | ✓ |
+| 2024-11-22 | $284.61 | Vulcan Q3 2024 results | 2.00 | -1.11 | 2.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | -3.4% | -21.7pp | -0.8% | ✓ |
+| 2024-11-29 | $288.13 | Vulcan Q3 2024 results | 2.00 | -1.13 | 2.72x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +3.8% | -19.5pp | -2.0% | ✓ |
+| 2024-12-06 | $286.86 | Vulcan Q3 2024 results | 2.00 | -1.11 | 2.64x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | -1.6% | - |
+| 2024-12-13 | $275.77 | Vulcan Q3 2024 results | 2.00 | -1.04 | 2.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +2.2% | - |
+| 2024-12-20 | $263.13 | Vulcan Q3 2024 results | 2.00 | -0.94 | 1.61x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +7.1% | - |
+| 2024-12-27 | $262.36 | Vulcan Q3 2024 results | 2.00 | -0.93 | 1.59x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +7.3% | - |
+| 2025-01-03 | $257.13 | Vulcan Q3 2024 results | 2.00 | -0.89 | 1.44x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +9.4% | - |
+| 2025-01-10 | $251.69 | Vulcan Q3 2024 results | 2.00 | -0.84 | 1.30x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +11.6% | - |
+| 2025-01-17 | $270.10 | Vulcan Q3 2024 results | 2.00 | -1.00 | 1.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +3.8% | - |
+| 2025-01-24 | $277.54 | Vulcan Q3 2024 results | 2.00 | -1.05 | 2.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +0.9% | - |
+| 2025-01-31 | $274.15 | Vulcan Q3 2024 results | 2.00 | -1.03 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +2.0% | - |
+| 2025-02-07 | $272.92 | Vulcan Q3 2024 results | 2.00 | -1.02 | 1.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +2.2% | - |
+| 2025-02-14 | $270.46 | Vulcan Q3 2024 results | 2.00 | -1.01 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | +2.7% | - |
+| 2025-02-19 | $264.97 | Vulcan Q4 2024 results | 2.50 | +0.24 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +4.7% | - |
+| 2025-02-28 | $247.31 | Vulcan Q4 2024 results | 2.50 | +0.40 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +11.7% | - |
+| 2025-03-07 | $220.90 | Vulcan Q4 2024 results | 2.50 | +0.73 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +24.9% | - |
+| 2025-03-14 | $231.32 | Vulcan Q4 2024 results | 2.50 | +0.59 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +19.3% | - |
+| 2025-03-21 | $234.08 | Vulcan Q4 2024 results | 2.50 | +0.55 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +18.1% | - |
+| 2025-03-28 | $232.94 | Vulcan Q4 2024 results | 2.50 | +0.56 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +18.8% | - |
+| 2025-04-04 | $230.74 | Vulcan Q4 2024 results | 2.50 | +0.59 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +20.0% | - |
+| 2025-04-11 | $242.30 | Vulcan Q4 2024 results | 2.50 | +0.44 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +14.1% | - |
+| 2025-04-17 | $241.93 | Vulcan Q4 2024 results | 2.50 | +0.45 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +14.1% | - |
+| 2025-04-25 | $247.04 | Vulcan Q4 2024 results | 2.50 | +0.39 | 0.49x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | +11.5% | - |
+| 2025-05-01 | $263.63 | Vulcan Q1 2025 results | 2.50 | +0.33 | 0.66x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +4.2% | - |
+| 2025-05-09 | $269.63 | Vulcan Q1 2025 results | 2.50 | +0.27 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +1.7% | - |
+| 2025-05-16 | $275.51 | Vulcan Q1 2025 results | 2.50 | +0.20 | 0.80x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | -0.5% | - |
+| 2025-05-23 | $268.19 | Vulcan Q1 2025 results | 2.50 | +0.28 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +2.4% | - |
+| 2025-05-30 | $265.07 | Vulcan Q1 2025 results | 2.50 | +0.31 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +3.6% | - |
+| 2025-06-06 | $264.81 | Vulcan Q1 2025 results | 2.50 | +0.31 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +3.6% | - |
+| 2025-06-13 | $260.77 | Vulcan Q1 2025 results | 2.50 | +0.35 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +5.1% | - |
+| 2025-06-20 | $255.94 | Vulcan Q1 2025 results | 2.50 | +0.40 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +6.8% | - |
+| 2025-06-27 | $262.18 | Vulcan Q1 2025 results | 2.50 | +0.33 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +3.7% | - |
+| 2025-07-03 | $266.24 | Vulcan Q1 2025 results | 2.50 | +0.28 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +1.7% | - |
+| 2025-07-11 | $269.00 | Vulcan Q1 2025 results | 2.50 | +0.26 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +0.2% | - |
+| 2025-07-18 | $266.60 | Vulcan Q1 2025 results | 2.50 | +0.28 | 0.71x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +0.7% | - |
+| 2025-07-25 | $274.83 | Vulcan Q1 2025 results | 2.50 | +0.18 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | -2.5% | - |
+| 2025-08-01 | $274.94 | Vulcan Q2 2025 results | 2.50 | +0.23 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | -2.8% | - |
+| 2025-08-08 | $286.52 | Vulcan Q2 2025 results | 2.50 | +0.12 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | -7.0% | - |
+| 2025-08-15 | $291.62 | Vulcan Q2 2025 results | 2.50 | +0.07 | 0.90x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -9.0% | - |
+| 2025-08-22 | $292.40 | Vulcan Q2 2025 results | 2.50 | +0.06 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -9.5% | - |
+| 2025-08-29 | $291.16 | Vulcan Q2 2025 results | 2.50 | +0.07 | 0.90x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -9.4% | - |
+| 2025-09-05 | $294.81 | Vulcan Q2 2025 results | 2.50 | +0.04 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -10.5% | - |
+| 2025-09-12 | $294.94 | Vulcan Q2 2025 results | 2.50 | +0.03 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -10.2% | - |
+| 2025-09-19 | $297.79 | Vulcan Q2 2025 results | 2.50 | -0.00 | 1.03x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -10.5% | - |
+| 2025-09-26 | $299.29 | Vulcan Q2 2025 results | 2.50 | -0.03 | 1.05x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -10.2% | - |
+| 2025-10-03 | $304.70 | Vulcan Q2 2025 results | 2.50 | -0.08 | 1.15x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -10.9% | - |
+| 2025-10-10 | $301.43 | Vulcan Q2 2025 results | 2.50 | -0.05 | 1.10x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -8.8% | - |
+| 2025-10-17 | $295.35 | Vulcan Q2 2025 results | 2.50 | +0.02 | 1.00x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | -5.5% | - |
+| 2025-10-24 | $292.74 | Vulcan Q2 2025 results | 2.50 | +0.04 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | -3.7% | - |
+| 2025-10-31 | $289.50 | Vulcan Q3 2025 results | 3.00 | +0.81 | 1.06x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | -1.7% | - |
+| 2025-11-07 | $287.30 | Vulcan Q3 2025 results | 3.00 | +0.84 | 1.02x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | -1.3% | - |
+| 2025-11-14 | $280.58 | Vulcan Q3 2025 results | 3.00 | +0.91 | 0.91x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +1.0% | - |
+| 2025-11-21 | $287.83 | Vulcan Q3 2025 results | 3.00 | +0.82 | 1.04x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | +0.2% | - |
+| 2025-11-28 | $297.24 | Vulcan Q3 2025 results | 3.00 | +0.70 | 1.22x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | -2.9% | - |
+| 2025-12-05 | $294.87 | Vulcan Q3 2025 results | 3.00 | +0.73 | 1.17x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2025-12-12 | $295.94 | Vulcan Q3 2025 results | 3.00 | +0.71 | 1.19x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2025-12-19 | $291.87 | Vulcan Q3 2025 results | 3.00 | +0.76 | 1.12x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2025-12-26 | $294.20 | Vulcan Q3 2025 results | 3.00 | +0.73 | 1.17x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-01-02 | $292.65 | Vulcan Q3 2025 results | 3.00 | +0.74 | 1.14x | WATCHLIST | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-01-09 | $311.62 | Vulcan Q3 2025 results | 3.00 | +0.43 | 1.58x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-01-16 | $305.97 | Vulcan Q3 2025 results | 3.00 | +0.48 | 1.43x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-23 | $300.07 | Vulcan Q3 2025 results | 3.00 | +0.55 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-01-30 | $300.54 | Vulcan Q3 2025 results | 3.00 | +0.55 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-06 | $323.72 | Vulcan Q3 2025 results | 3.00 | +0.29 | 1.94x | AVOID | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-02-13 | $327.65 | Vulcan Q3 2025 results | 3.00 | +0.25 | 2.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | - | - | - | - |
+| 2026-02-18 | $299.36 | Vulcan Q4 2025 results | 1.80 | -0.87 | 1.00x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-02-27 | $310.00 | Vulcan Q4 2025 results | 1.80 | -1.07 | 1.20x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | - | - | - | - |
+| 2026-03-06 | $274.99 | Vulcan Q4 2025 results | 1.80 | -0.51 | 0.64x | BUY | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | - | - | - | - |
+| 2026-03-13 | $265.42 | Vulcan Q4 2025 results | 1.80 | -0.37 | 0.54x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $258.40 | Vulcan Q4 2025 results | 1.80 | -0.28 | 0.47x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $261.46 | Vulcan Q4 2025 results | 1.80 | -0.32 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $279.88 | Vulcan Q4 2025 results | 1.80 | -0.58 | 0.71x | BUY | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-04-10 | $295.48 | Vulcan Q4 2025 results | 1.80 | -0.81 | 0.93x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | - | - | - | - |
+| 2026-04-17 | $291.71 | Vulcan Q4 2025 results | 1.80 | -0.76 | 0.87x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-04-24 | $292.07 | Vulcan Q4 2025 results | 1.80 | -0.76 | 0.88x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |
+| 2026-04-30 | $301.74 | Vulcan Q1 2026 results | 2.65 | +0.07 | 1.05x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-05-08 | $283.72 | Vulcan Q1 2026 results | 2.65 | +0.36 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-05-15 | $267.83 | Vulcan Q1 2026 results | 2.65 | +0.61 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $260.65 | Vulcan Q1 2026 results | 2.65 | +0.73 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-29 | $282.92 | Vulcan Q1 2026 results | 2.65 | +0.36 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-06-05 | $281.38 | Vulcan Q1 2026 results | 2.65 | +0.39 | 0.74x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-06-12 | $286.47 | Vulcan Q1 2026 results | 2.65 | +0.30 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-06-18 | $302.84 | Vulcan Q1 2026 results | 2.65 | +0.02 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-06-26 | $311.35 | Vulcan Q1 2026 results | 2.65 | -0.16 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-07-02 | $303.19 | Vulcan Q1 2026 results | 2.65 | +0.02 | 1.10x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-07-10 | $295.25 | Vulcan Q1 2026 results | 2.65 | +0.16 | 0.96x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-07-17 | $288.33 | Vulcan Q1 2026 results | 2.65 | +0.27 | 0.85x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-07-24 | $279.70 | Vulcan Q1 2026 results | 2.65 | +0.40 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-07-30 | $271.24 | Vulcan Q2 2026 results | 2.20 | -0.07 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $284.69 | Vulcan Q2 2026 results | 2.20 | -0.26 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $282.00 | Vulcan Q2 2026 results | 2.20 | -0.23 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $276.04 | Vulcan Q2 2026 results | 2.20 | -0.15 | 0.65x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $274.51 | Vulcan Q2 2026 results | 2.20 | -0.13 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $262.63 | Vulcan Q2 2026 results | 2.20 | +0.04 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $252.74 | Vulcan Q2 2026 results | 2.20 | +0.16 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $240.83 | Vulcan Q2 2026 results | 2.20 | +0.32 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $245.00 | Vulcan Q2 2026 results | 2.20 | +0.26 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $243.06 | Vulcan Q2 2026 results | 2.20 | +0.28 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $244.58 | Vulcan Q2 2026 results | 2.20 | +0.26 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $257.63 | Vulcan Q2 2026 results | 2.20 | +0.10 | 0.46x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $261.69 | Vulcan Q2 2026 results | 2.20 | +0.04 | 0.50x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $281.25 | Vulcan Q3 2026 results | 2.50 | -0.37 | 1.07x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-06 | $282.72 | Vulcan Q3 2026 results | 2.50 | -0.40 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-11-13 | $278.63 | Vulcan Q3 2026 results | 2.50 | -0.32 | 1.02x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
+| 2026-11-20 | $270.87 | Vulcan Q3 2026 results | 2.50 | -0.17 | 0.88x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
+| 2026-11-27 | $295.05 | Vulcan Q3 2026 results | 2.50 | -0.60 | 1.43x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | - | - | - | - |

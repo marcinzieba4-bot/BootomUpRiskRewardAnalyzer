@@ -1,0 +1,270 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "VMC",
+ "company": "Vulcan Materials Company",
+ "as_of": "2022-12-02",
+ "price_date": "2022-12-02",
+ "price": 184.49,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); construction aggregates signals with Vulcan's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'We have four operating segments organized around our principal product lines: Aggregates, Asphalt, Concrete and Calcium.' 'Furthermore, our sales and earnings are sensitive to national, regional and local economic conditions, demographic and population fluctuations, and particularly to cyclical swings in construction spending, primarily in the private sector.' (the FY2021 10-K's own words: CYCLICAL, the CAT, TMO and UPS rule; label only); Vulcan Materials Company (CIK 1396009, formerly Virginia Holdco, Inc.) became the successor issuer of Legacy Vulcan Corp. (CIK 103973, formerly Vulcan Materials Company), one share for one, NYSE: VMC unchanged: the series carries on with no price factor, and the successor's annual reports carry Legacy Vulcan's years as its own (text only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; GENAI (from 2022-11-30), scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': not Vulcan's business (a construction aggregates producer), so the watch list is empty (the FY2021 10-K contains no 'cloud' (its text and exhibits searched): cloud computing is no part of Vulcan's business or its stated risks); ECOMMERCE: the FY2021 10-K contains no 'e-commerce' (its text and exhibits searched): Vulcan sells aggregates, asphalt mix and concrete to construction customers, no retail or distribution business; STREAMING: the FY2021 10-K contains no 'streaming' (its text and exhibits searched): no media business; ENERGY_TRANSITION: Vulcan holds no oil, gas or coal reserves and no refining; it buys its energy ('We use large amounts of electricity, diesel fuel, liquid asphalt and other petroleum-based resources that are subject to potential supply constraints and significant price fluctuation, which could affect our operating results and profitability'), and the FY2021 10-K's climate words are a regulatory and energy-cost risk to an energy user: 'Climate change and climate change legislation or regulations may adversely impact our business'; EV: the FY2021 10-K contains no 'electric vehicle' (its text and exhibits searched); its battery words are storage for its own plants' electricity, 'An example of an additional opportunity that we are exploring is the installation of battery storage for electricity at multiple locations so that energy can be stored during off peak periods to run the plant equipment, thereby minimizing peak load usage.': Vulcan makes no vehicles, powertrains or auto parts and sells no fuel; CRYPTO: the FY2021 10-K contains no 'crypto', 'blockchain', 'bitcoin', 'digital currency' or 'digital asset' (its text and exhibits searched): no payments, banking or exchange business; GENAI: the FY2021 10-K contains no 'artificial intelligence' or 'generative' (its text and exhibits searched): Vulcan sells construction materials, no software, IT services, BPO hours, professional information, search or content",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, RISK PRICED IN",
+  "quality_label": "◎ CYCLICAL, RISK PRICED IN",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'We have four operating segments organized around our principal product lines: Aggregates, Asphalt, Concrete and Calcium.' 'Furthermore, our sales and earnings are sensitive to national, regional and local economic conditions, demographic and population fluctuations, and particularly to cyclical swings in construction spending, primarily in the private sector.' (the FY2021 10-K's own words: CYCLICAL, the CAT, TMO and UPS rule; label only); Vulcan Materials Company (CIK 1396009, formerly Virginia Holdco, Inc.) became the successor issuer of Legacy Vulcan Corp. (CIK 103973, formerly Vulcan Materials Company), one share for one, NYSE: VMC unchanged: the series carries on with no price factor, and the successor's annual reports carry Legacy Vulcan's years as its own (text only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; STREAMING (from 2015-08-04), scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; ENERGY_TRANSITION (from 2015-12-12), scoped to 'decarbonisation strands oil, gas and coal reserves and refining'; EV (from 2020-01-01), scoped to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail'; CRYPTO (from 2020-10-21), scoped to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance'; GENAI (from 2022-11-30), scoped to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility': not Vulcan's business (a construction aggregates producer), so the watch list is empty (the FY2021 10-K contains no 'cloud' (its text and exhibits searched): cloud computing is no part of Vulcan's business or its stated risks); ECOMMERCE: the FY2021 10-K contains no 'e-commerce' (its text and exhibits searched): Vulcan sells aggregates, asphalt mix and concrete to construction customers, no retail or distribution business; STREAMING: the FY2021 10-K contains no 'streaming' (its text and exhibits searched): no media business; ENERGY_TRANSITION: Vulcan holds no oil, gas or coal reserves and no refining; it buys its energy ('We use large amounts of electricity, diesel fuel, liquid asphalt and other petroleum-based resources that are subject to potential supply constraints and significant price fluctuation, which could affect our operating results and profitability'), and the FY2021 10-K's climate words are a regulatory and energy-cost risk to an energy user: 'Climate change and climate change legislation or regulations may adversely impact our business'; EV: the FY2021 10-K contains no 'electric vehicle' (its text and exhibits searched); its battery words are storage for its own plants' electricity, 'An example of an additional opportunity that we are exploring is the installation of battery storage for electricity at multiple locations so that energy can be stored during off peak periods to run the plant equipment, thereby minimizing peak load usage.': Vulcan makes no vehicles, powertrains or auto parts and sells no fuel; CRYPTO: the FY2021 10-K contains no 'crypto', 'blockchain', 'bitcoin', 'digital currency' or 'digital asset' (its text and exhibits searched): no payments, banking or exchange business; GENAI: the FY2021 10-K contains no 'artificial intelligence' or 'generative' (its text and exhibits searched): Vulcan sells construction materials, no software, IT services, BPO hours, professional information, search or content. cyclical (obsolescence risk 2/5); price cheap; Ratio B 0.24x; +37% to EPP floor; model-vs-market gap +1.67; conservative 2yr +76%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.24,
+  "ratio_b_fmt": "0.24x",
+  "epp": 134.29,
+  "epp_gap_pct": 37.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.7,
+  "sca": 0.193,
+  "adj_composite": 2.893,
+  "market_composite": 1.22,
+  "adj_gap": 1.67,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 76.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.0,
+    "pe": 26.8,
+    "price": 107,
+    "desc": "EPS -12.0%/yr (worst year FY13-FY21, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 9.75,
+    "pe": 34.0,
+    "price": 332,
+    "desc": "EPS +37.4%/yr (Q3 total revenues + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 12.24,
+    "pe": 41.0,
+    "price": 502,
+    "desc": "EPS +54.0%/yr (FY13-FY21 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 55.52,
+    "pe": 287.7,
+    "price": 15973,
+    "desc": "EPS +227.9%/yr (best 2-yr run FY13-FY21, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 37.4,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 37.4,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.36,
+   "epp_gap_pct": 37.4,
+   "adj_gap": 1.36,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.22,
+   "epp_gap_pct": 37.4,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.27,
+   "epp_gap_pct": 37.4,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 37.4,
+   "adj_gap": 1.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 23.2,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.24,
+   "epp_gap_pct": 37.4,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 76.3,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "VMC (retrospective, 2022-12-02) ◉ BUY — Ratio B 0.24x (42.0% downside to Bear $107 / +172.1% upside to Bull $502) | Adj composite 2.89 vs market 1.22: gap +1.67 [UNDERVALUED] | +37% above the EPP floor $134 (26x FY22E $5.17) | Conservative 2-yr case: +76.3% total (+38.1%/yr) | At 35.7x FY22E the 15% hurdle price $244 sits at or below the BASE case; aggregates shipments +8.6% and the aggregates price +12.5% in Q3 2022, forward revenues +37.7% (no FY22 revenue guide, Q3 2022 total revenues growth as reported); no disruption theme in the registry is live for a construction aggregates producer on this date.",
+ "sources": [
+  {
+   "id": "VM93",
+   "published": "2022-02-25",
+   "filed": "accepted 2022-02-25 09:37 ET, during the session: public before that day's close",
+   "title": "Vulcan FY2021 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000139600922000010/0001396009-22-000010.txt",
+   "supports": "the statements of earnings and cash flows, the segment note, the business and risk-factor words; history vintage"
+  },
+  {
+   "id": "VM50",
+   "published": "2017-02-24",
+   "filed": "accepted 2017-02-24 11:20 ET, during the session: public before that day's close",
+   "title": "Vulcan FY2016 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000139600917000005/0001396009-17-000005.txt",
+   "supports": "the selected financial data, the statements of earnings and cash flows, the segment note, the business and risk-factor words; history vintage"
+  },
+  {
+   "id": "VM70",
+   "published": "2018-02-27",
+   "filed": "accepted 2018-02-27 10:53 ET, during the session: public before that day's close",
+   "title": "Vulcan FY2017 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000139600918000011/0001396009-18-000011.txt",
+   "supports": "the selected financial data, the statements of earnings and cash flows, the segment note, the business and risk-factor words; history vintage; the quarterly dividend rate for 2018"
+  },
+  {
+   "id": "VM71",
+   "published": "2019-02-26",
+   "filed": "accepted 2019-02-26 10:27 ET, during the session: public before that day's close",
+   "title": "Vulcan FY2018 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000139600919000021/0001396009-19-000021.txt",
+   "supports": "the selected financial data, the statements of earnings and cash flows, the segment note, the business and risk-factor words; history vintage"
+  },
+  {
+   "id": "VM72",
+   "published": "2020-02-26",
+   "filed": "accepted 2020-02-26 10:00 ET, during the session: public before that day's close",
+   "title": "Vulcan FY2019 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000139600920000006/0001396009-20-000006.txt",
+   "supports": "the selected financial data, the statements of earnings and cash flows, the segment note, the business and risk-factor words; history vintage"
+  },
+  {
+   "id": "VM73",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 10:20 ET, during the session: public before that day's close",
+   "title": "Vulcan FY2020 10-K, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000139600921000009/0001396009-21-000009.txt",
+   "supports": "the statements of earnings and cash flows, the segment note, the business and risk-factor words; history vintage"
+  },
+  {
+   "id": "VM98",
+   "published": "2022-02-16",
+   "filed": "accepted 2022-02-16 07:46 ET, before the open",
+   "title": "Vulcan Q4 2021 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000110465922024089/0001104659-22-024089.txt",
+   "supports": "Q4 2021: total revenues, gross profit, earnings from continuing operations before income taxes, diluted EPS and shares, aggregates shipments and the freight-adjusted aggregates price, the full year, the year's outlook"
+  },
+  {
+   "id": "VM99",
+   "published": "2022-05-04",
+   "filed": "accepted 2022-05-04 07:46 ET, before the open",
+   "title": "Vulcan Q1 2022 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000110465922055545/0001104659-22-055545.txt",
+   "supports": "Q1 2022: total revenues, gross profit, earnings from continuing operations before income taxes, diluted EPS and shares, aggregates shipments and the freight-adjusted aggregates price, the year's outlook"
+  },
+  {
+   "id": "VM100",
+   "published": "2022-08-04",
+   "filed": "accepted 2022-08-04 07:10 ET, before the open",
+   "title": "Vulcan Q2 2022 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000110465922085870/0001104659-22-085870.txt",
+   "supports": "Q2 2022: total revenues, gross profit, earnings from continuing operations before income taxes, diluted EPS and shares, aggregates shipments and the freight-adjusted aggregates price, the year's outlook"
+  },
+  {
+   "id": "VM101",
+   "published": "2022-11-02",
+   "filed": "accepted 2022-11-02 07:15 ET, before the open",
+   "title": "Vulcan Q3 2022 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000114036122039456/0001140361-22-039456.txt",
+   "supports": "Q3 2022: total revenues, gross profit, earnings from continuing operations before income taxes, diluted EPS and shares, aggregates shipments and the freight-adjusted aggregates price, the year's outlook"
+  },
+  {
+   "id": "VM118",
+   "published": "2022-05-05",
+   "filed": "accepted 2022-05-05 09:54 ET, during the session: public before that day's close",
+   "title": "Vulcan Q1 2022 10-Q, Vulcan Materials Company (CIK 1396009)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000139600922000017/0001396009-22-000017.txt",
+   "supports": "the quarterly dividend of $0.40 a share (the first filing that states the rate)"
+  },
+  {
+   "id": "VM14",
+   "published": "2007-07-31",
+   "filed": "accepted 2007-07-30 18:34 ET, after the close: counts from 2007-07-31",
+   "title": "Vulcan Q2 2007 results (8-K Item 2.02, the release itself)",
+   "url": "https://www.sec.gov/Archives/edgar/data/103973/000010397307000205/0000103973-07-000205.txt",
+   "supports": "Q2 2007: net sales, gross profit, earnings from continuing operations before income taxes, diluted EPS and shares, aggregates shipments and the freight-adjusted aggregates price"
+  },
+  {
+   "id": "VM25",
+   "published": "2007-11-16",
+   "filed": "accepted 2007-11-16 13:12 ET, during the session",
+   "title": "Vulcan 8-K12B: completion of the Florida Rock mergers; Vulcan Materials Company (formerly Virginia Holdco, Inc.) the successor issuer under Rule 12g-3",
+   "url": "https://www.sec.gov/Archives/edgar/data/1396009/000095012307015677/0000950123-07-015677.txt",
+   "supports": "the holding company reorganization (one share for one), the NYSE: VMC listing and the $0.46 quarterly dividend"
+  },
+  {
+   "id": "Y0",
+   "published": "2022-12-02",
+   "title": "Yahoo Finance daily prices, Vulcan Materials Company common stock (NYSE: VMC) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/VMC/history",
+   "supports": "close $184.49 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2013-01-02 (on today's share basis, after the 1999 three-for-one split, as every per-share fact is)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-04"
+}

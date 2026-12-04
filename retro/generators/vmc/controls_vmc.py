@@ -6,6 +6,7 @@ after it changes (a fact that changes nothing is 'inert').
     python3 retro/generators/vmc/controls_vmc.py [--from 2007-06-01] [--to 2009-12-31] [--start 2008-01-01] [--end 2009-12-31]
     python3 retro/generators/vmc/controls_vmc.py --from 2009-12-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31   # VMC 2010-2013
     python3 retro/generators/vmc/controls_vmc.py --from 2013-12-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31   # VMC 2014-2017
+    python3 retro/generators/vmc/controls_vmc.py --from 2021-12-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27   # VMC 2022-2026
 
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_vmc.py's check that every print matches its raw
 figures refuses; here each print's net sales are raised 10% with every derived field re-derived (and a Q4 print's full-year EPS
@@ -36,6 +37,7 @@ ap.add_argument("--end", default="2009-12-31")
 a = ap.parse_args()
 facts0 = json.load(open(B.FACTS, encoding="utf-8"))
 engine = open(B.ENGINE, encoding="utf-8").read()
+engine2 = open(B.ENGINE2, encoding="utf-8").read()
 raw, spx = B.load_series(B.SYMBOL), B.load_series("^GSPC")
 dates = B.weekly_dates(a.start, a.end, sorted(raw), facts0["prints"])
 tmp = tempfile.mkdtemp()
@@ -45,7 +47,7 @@ def build_all(f):
     out = os.path.join(tmp, "m")
     with contextlib.redirect_stdout(io.StringIO()):
         for d in dates:
-            B.build(d, f, raw, spx, engine, out)
+            B.build(d, f, raw, spx, engine, out, engine2)
     res = {d: open(os.path.join(out, d, "model.py"), encoding="utf-8").read() for d in dates}
     shutil.rmtree(out)
     return res
@@ -102,7 +104,9 @@ for i, g in enumerate(facts0.get("ni_guides", [])):    # (VMC 2014-2017) net ear
         def bump_ni(f, i=i):
             g_ = f["ni_guides"][i]
             new = g_["ni_m"] + 10
-            g_["quote"] = g_["quote"].replace(f"| {g_['ni_m']:g}'", f"| {new:g}'")
+            # (VMC 2022-2026) the reconciliations print '845.0' or '1,130' from the Q4 2021 release
+            for a_, b_ in ((f"{g_['ni_m']:g}", f"{new:g}"), (f"{g_['ni_m']:.1f}", f"{new:.1f}"), (f"{g_['ni_m']:,.0f}", f"{new:,.0f}")):
+                g_["quote"] = g_["quote"].replace(f"| {a_}'", f"| {b_}'")
             g_["ni_m"] = new
         cs.append((f"FY{g['fy']} net earnings guide of {g['published']} ({g['doc']}), +$10M", g["published"], bump_ni))
 for i, d in enumerate(facts0["dividends"]):
