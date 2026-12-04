@@ -3,6 +3,7 @@
 class and legacy tier, by current-FY EPS and by latest print, per year, plus 3-year and drawdown lines.
 
     python3 retro/generators/eix/findings_tables.py 2008,2009
+    python3 retro/generators/eix/findings_tables.py 2018,2019,2020,2021
 
 Run it only after the batch's build, validation outputs, README section and firewall result are committed and pushed, and
 `retro_tool.py outcome` has written the outcomes (retro/README.md, "Adding dates"). Nothing it prints may feed a fact sheet,
@@ -29,8 +30,12 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     now = float(re.search(r'^EPP_TODAY_EPS\s+= ([\d.]+)', m, re.M).group(1))
     g = re.search(r"(FY\d{4}E): core EPS guide, the (.+?)'s core EPS range \$([\d.]+-[\d.]+)", eps)
     n = re.search(r"(FY\d{4}E): no core EPS guide for the year in scope, (FY\d\d)'s core \$([\d.]+) stands", eps)
-    src = f"the {g.group(2)}'s ${g.group(3)}" if g else f"last full year, {n.group(2)}"
-    fyl = (g or n).group(1)
+    # (EIX 2018-2021) a year whose ranges give no field: the last full year's core or GAAP basic EPS stands
+    nf = re.search(r"(FY\d{4}E): no GAAP EPS guide for the year in scope \(the (.+?)'s core range .*?, (FY\d\d)'s (?:core|GAAP basic) "
+                   r"\$([\d.]+) stands", eps)
+    src = (f"the {g.group(2)}'s ${g.group(3)}" if g else f"last full year, {n.group(2)}" if n else
+           f"last full year, {nf.group(3)}; the {nf.group(2)}'s range no field")
+    fyl = (g or n or nf).group(1)
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)
     lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d \d{4})'", m).group(1)
     h2, h3 = o["horizons"].get("2y"), o["horizons"].get("3y")

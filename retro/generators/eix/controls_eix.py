@@ -10,6 +10,8 @@ figures refuses; here each print's revenues are raised 10% with every derived fi
 revenue are raised, each core EPS guide and each GAAP display guide is raised by $0.10, each dividend is set to $0.99 a quarter and
 the listing's exchange is set to CTRL; from 2010 (EIX 2010-2013) each guide-words quote and each note's text is set to CTRL.
 For 2010-2013: --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31.
+For 2018-2021 (EIX 2018-2021): --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31 (the ranges with no field are
+raised like the others).
 """
 import argparse
 import contextlib
