@@ -2229,7 +2229,7 @@ touching either directory.
   9.7-27.9x; no other tested call (a five-year window and the signals at BEAR or XBULL included) moves a class; any SBUX profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input; the PM, MNST, PG,
   BMW and DOW batches are separate (retro/README.md, "SBUX").
-  BMW (Bayerische Motoren Werke Aktiengesellschaft, Xetra: BMW, Yahoo BMW.DE), the sixty-fourth ticker, sits in `staging/retrospective/BMW` (2016-03-18 to 2021-12-30 so far; 2008-2017 requested, then 2018-2021),
+  BMW (Bayerische Motoren Werke Aktiengesellschaft, Xetra: BMW, Yahoo BMW.DE), the sixty-fourth ticker, sits in `staging/retrospective/BMW` (2016-03-18 to 2026-11-27; 2008-2017 requested, then 2018-2021 and 2022-2026),
   the first ticker without SEC filings: its facts come only from the reports BMW Group's Company Reports page lists, downloaded with a
   headless browser, converted with `retro/tools/pdf2text.py` (new) and checked word for word (153/153); each report is dated by BMW's
   own financial calendar and counted from the next Xetra trading day (no report states its time). The page lists nothing before 2015
@@ -2261,6 +2261,21 @@ touching either directory.
   (company-acknowledged, the F encoding, text only), the 2018-2019 reports' conventional-drivetrain regulation words quoted before;
   CRYPTO out of scope; ad hoc announcements are not on the page and unread; YOUR NOW and SHARE NOW re-dated to 2019-05-07; CHEAP 97,
   FAIR 50, RICH 62; the signals at BEAR move 102 classes, no margin step 53, FY2019 without the provision 47; built in a new session
-  without opening the 2016-2017 outcomes or findings (retro/README.md, "BMW 2018-2021").
+  without opening the 2016-2017 outcomes or findings (retro/README.md, "BMW 2018-2021"). From 2022 (256 dates, 2022-01-07 to 2026-11-27,
+  the last-date rule, none refused; BMW's last range): the BMW Group Reports 2021-2025 and the fifteen quarterly reports of Q1 2022 to
+  Q3 2026, all listed on the Company Reports page, appended to the fact sheet (every earlier fact asserted unchanged; verbatim 937/937),
+  read by new column-aligned readers (`fig3`, `annual3`, `ten_year3`, `phrase`); each dated by the latest annual report's calendar, the
+  Report 2024 by the Report 2023's 20 March 2025 though its own calendar says 14 March (the conservative date) and the Report 2025 by its
+  own calendar (no earlier one lists it); IFRS EPS of common stock (FY21 €18.77 to FY25 €11.89), FY2022 (€27.31) excluded as distorted
+  by the mirror of the AAPL FY2002 test (the tax-neutral €7,649 million BMW Brilliance remeasurement gain against €10,933 million of
+  profit without it; no EPS without it published), as the latest year and then a gap, its days out of the window (`eps_excluded`, new;
+  23 classes if kept), BMW Brilliance in the figures as published from 2022-02-11; shares issued less those bought back (the 2022-2025
+  buybacks); the Automotive EBIT margin ranges read from their own sentences (prose from the Report 2023: 7-9%, 8-10% then 9.0-10.5%,
+  8-10% then 6-7%, 5-7% then 5-6%, 4-6% then 1-3%), Q3 2026's "-0.5% to 0.5%" read as no guide as its midpoint is zero (the LLY 2008
+  rule; no class), the frozen step's extremes (-66%/yr, -173%/yr) recorded, no step moving 36 classes; DURABLE (no report says
+  cyclical); EV stays company-acknowledged on every report's "transition from conventionally powered vehicles" sentence, GENAI (BMW's own
+  tool), GLP1 and CRYPTO out of scope (text only); NEUE KLASSE, BMW i5, iX2 and Panoramic iDrive join the anachronism list; CHEAP 163,
+  RICH 73, FAIR 20; the signals at BEAR move 51 classes; built in a new session without opening the 2016-2021 outcomes or findings
+  (retro/README.md, "BMW 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

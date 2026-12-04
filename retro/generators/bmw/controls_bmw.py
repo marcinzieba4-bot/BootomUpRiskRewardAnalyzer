@@ -8,6 +8,7 @@ reading. Every weekly date is rebuilt in memory; no date before the fact's publi
 
     python3 retro/generators/bmw/controls_bmw.py 2016-03-14 2017-12-31
     python3 retro/generators/bmw/controls_bmw.py 2018-01-01 2021-12-31
+    python3 retro/generators/bmw/controls_bmw.py 2022-01-01 2026-11-27      # also the GENAI and GLP1 readings and the excluded FY2022
 """
 import contextlib
 import copy
@@ -66,10 +67,16 @@ def main():
         if start <= e["published"] <= end:
             cs.append((f"{e['id']} risk words", e["published"],
                        lambda f, i=i: f["events"][i].__setitem__("risk_short", f["events"][i]["risk_short"] + " (control)")))
-    for i, r in enumerate(facts0.get("theme_readings", {}).get("CRYPTO", [])):      # the CRYPTO readings (2018-2021)
-        if start <= r["published"] <= end:
-            cs.append((f"CRYPTO reading ({r['source']})", r["published"],
-                       lambda f, i=i: f["theme_readings"]["CRYPTO"][i].__setitem__("reading", "control")))
+    for t in ("CRYPTO", "GENAI", "GLP1"):     # the theme readings (CRYPTO from 2018, GENAI and GLP1 from 2022), each live from its date
+        for i, r in enumerate(facts0.get("theme_readings", {}).get(t, [])):
+            if start <= r["published"] <= end:
+                cs.append((f"{t} reading ({r['source']})", r["published"],
+                           lambda f, i=i, t=t: f["theme_readings"][t][i].__setitem__("reading", "control")))
+    for i, v in enumerate(facts0["history_vintages"]):       # 2022-2026: the excluded FY2022's EPS (shown in the label)
+        if start <= v["published"] <= end and v.get("eps_excluded"):
+            cs.append((f"{v['fy_label']} vintage's excluded FY2022 EPS", v["published"],
+                       lambda f, i=i: f["history_vintages"][i]["eps_excluded"]["2022"].__setitem__(
+                           "eps", f["history_vintages"][i]["eps_excluded"]["2022"]["eps"] + 1)))
     bad = live = 0
     try:
         base = build_all(facts0)

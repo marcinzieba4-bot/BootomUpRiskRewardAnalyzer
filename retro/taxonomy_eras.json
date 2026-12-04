@@ -4233,6 +4233,30 @@
     "term": "Transform to Outperform",
     "first_seen": "2026-01-29",
     "note": "Dow's 2026 operating-model program (DOW 2022-2026): first named in the 8-K of 2026-01-29 (0001751788-26-000009, Items 2.05 and 8.01, accepted 06:02 ET, before the open); no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "NEUE KLASSE",
+    "first_seen": "2022-03-16",
+    "approx": true,
+    "note": "BMW's next vehicle generation (BMW 2022-2026); the earliest BMW report reached by the BMW sessions that names it is the BMW Group Report 2021 (released 16 March 2022, the BMW Group Report 2020's financial calendar; no 2015-2021 report names it); an upper bound, so approx"
+   },
+   {
+    "term": "BMW i5",
+    "first_seen": "2023-03-15",
+    "approx": true,
+    "note": "a BMW electric model (BMW 2022-2026); the earliest BMW report reached by the BMW sessions that names it is the BMW Group Report 2022 (released 15 March 2023, the BMW Group Report 2021's financial calendar); an upper bound, so approx"
+   },
+   {
+    "term": "iX2",
+    "first_seen": "2023-05-04",
+    "approx": true,
+    "note": "a BMW electric model (BMW 2022-2026); the earliest BMW report reached by the BMW sessions that names it is the BMW Group Quarterly Statement to 31 March 2023 (released 4 May 2023, the BMW Group Report 2022's financial calendar); an upper bound, so approx"
+   },
+   {
+    "term": "Panoramic iDrive",
+    "first_seen": "2025-03-20",
+    "approx": true,
+    "note": "a BMW display and operating system (BMW 2022-2026); the earliest BMW report reached by the BMW sessions that names it is the BMW Group Report 2024 (released 20 March 2025 by the BMW Group Report 2023's financial calendar); an upper bound, so approx"
    }
   ]
  }

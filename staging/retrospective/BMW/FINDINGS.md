@@ -94,3 +94,53 @@ EUR/USD (the benchmark question recorded for the owner). Tables: `python3 retro/
 Whether BMW should be scored against a euro benchmark; whether the step formula needs a floor; whether the missing 2008-2010 EPS (no
 reachable report) would have kept the 2018-2019 dates off CHEAP. Each is the owner's question, and each would need a new method version
 and a full re-run, with the reason recorded.
+
+# BMW retrospective, 2022-01-07 to 2026-11-27: findings (HINDSIGHT)
+
+Everything below is computed from `outcome.json` (market data after each date, to 2026-12-03). These are hypotheses for the live model,
+never inputs: no rule, parameter or encoding of the BMW series (or any other ticker's) changes because of them. The outcomes were
+computed after every model was built, validated, committed and firewall-tested, in a session that did not open the 2016-2021 outcomes
+or findings until then. Horizons are short at the end of the range: 1-year outcomes exist to late 2025, 2-year to late 2024, 3-year to
+late 2023.
+
+## The numbers
+
+256 weekly dates. Medians per group; total returns in euros (dividends included), "vs SPY" the excess over SPY's dollar total return
+(the shared benchmark, which mixes BMW with EUR/USD), "to avg m12-m24" the return to the average price of months 12-24, "call hit 2y"
+the share of dates with a 2-year outcome whose result met the class's expectation (`findings_tables.py --from 2022-01-01 --to 2026-11-30`).
+
+| group | dates | 1y total % | 1y vs SPY (USD) | 2y total % | 2y vs SPY | 3y total % | 3y vs SPY | to avg m12-m24 % | max drawdown % | call hit 2y |
+|---|---|---|---|---|---|---|---|---|---|---|
+| CHEAP | 163 | +11.9 | -11.9 | -1.1 | -48.5 | +14.9 | -61.8 | -8.9 | -42.1 | 21/140 |
+| FAIR | 20 | +8.7 | +14.6 | +18.0 | +5.3 | +5.5 | -33.4 | +5.0 | -28.0 | 6/11 |
+| RICH | 73 | -2.5 | -28.2 | -3.8 | -27.1 | n/a | n/a | -24.0 | -46.4 | 1/1 |
+| 2022 H1 | 25 | +35.6 | +34.9 | +39.0 | +12.2 | +18.9 | -26.9 | +28.6 | -22.4 | 21/25 |
+| 2022 H2 | 27 | +40.8 | +25.1 | +21.0 | -32.1 | +33.8 | -41.9 | +25.1 | -39.9 | 6/27 |
+| 2023 H1 | 26 | +12.9 | -12.2 | -10.4 | -53.6 | -0.9 | -74.0 | -16.2 | -42.5 | 0/26 |
+| 2023 H2 | 26 | -15.1 | -45.5 | +1.8 | -52.6 | -25.4 | -103.3 | -19.1 | -44.6 | 0/26 |
+| 2024 H1 | 26 | -16.0 | -32.8 | -11.8 | -49.8 | n/a | n/a | -18.2 | -44.6 | 0/26 |
+| 2024 H2 | 26 | +15.8 | -2.4 | -14.5 | -54.5 | n/a | n/a | -2.0 | -43.5 | 1/22 |
+| 2025 H1 | 26 | +9.8 | -12.5 | n/a | n/a | n/a | n/a | -18.9 | -46.4 | 0/0 |
+| 2025 H2 | 26 | -26.2 | -44.0 | n/a | n/a | n/a | n/a | -33.6 | -46.4 | 0/0 |
+| 2026 H1 | 26 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -38.0 | 0/0 |
+| 2026 H2 | 22 | n/a | n/a | n/a | n/a | n/a | n/a | n/a | -15.6 | 0/0 |
+| all | 256 | +7.5 | -13.7 | -0.3 | -46.5 | +10.4 | -57.5 | -12.5 | -42.5 | 28/152 |
+
+2-year scenario landing by class: CHEAP BASE 23, CHEAP BEAR 117, CHEAP None 23, FAIR BASE 8, FAIR BEAR 3, FAIR None 9, RICH BEAR 1,
+RICH None 72.
+
+## What the series suggests (hypotheses)
+
+- **CHEAP on a low trailing multiple was a value trap after 2022.** The 2022 CHEAP dates (on FY21's €18.77, then the 2022 prints) paid
+  off in euros (2022 H1 +39% over two years); from 2023 the CHEAP calls, at 3.8-6.4x the standing EPS against a 7-9x window median,
+  returned -10% to +2% over two years and lagged SPY by about 50pp, landing in BEAR 117 of 140 times. The EPS they priced (FY21-FY23's
+  €17.67-€18.77) halved by FY2024. A cyclical carmaker's multiple low at peak earnings is the classic trap; the series labels BMW
+  DURABLE from its own words, and its window holds no 2008-2009 year (the series' structural limit) to warn of the cycle.
+- **The guided margin step, not the multiple, drove the RICH calls of 2025-2026**, and those fell further (RICH -2.5% over one year, -24%
+  to the average of months 12-24), so the frozen step pointed the right way where it fired, even at its arithmetic extremes.
+- **The euro-against-SPY benchmark** colours every "vs SPY" column (EUR/USD moved over the range); the owner's question stands.
+
+## Not concluded
+
+- Whether FY2022's exclusion helped: keeping it moves 23 classes, all from 2024-11-08, too few with outcomes to say.
+- Anything about 2025-2026 beyond one year: most horizons are not yet complete.
