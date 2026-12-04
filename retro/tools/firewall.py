@@ -104,6 +104,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2021-03-01 BMW          # BMW 2018-2021: also a planted outlook base, bound and revision, EV event, EV words and CRYPTO reading
     python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
     python3 retro/tools/firewall.py 2010-01-01 ETR          # the ETR series (Entergy Corporation) in staging/retrospective (retro/README.md, "ETR")
+    python3 retro/tools/firewall.py 2014-01-01 ETR          # ETR 2010-2013: also planted business rows, price labels and the CLOUD reading
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -714,7 +715,8 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_pct=-99.9, eps_basis="operational", eps_gaap=0.01, eps_gaap_prior=9.99, eps_op=0.01, eps_op_prior=9.99,
                      special_items=[["PLANTED", -9.99, 0.0]], eps_note="PLANTED", diluted_shares_m=1.0, next_print="PLANTED",
                      raw=dict(rev_m=4, rev_prior_m=10, opinc_m=-2, opinc_prior_m=5, gwh=4, gwh_prior=10, price=0.01, price_prior=99,
-                              up_eps=-9.99, up_eps_prior=9.99, en_eps=-9.99, en_eps_prior=9.99)),
+                              up_eps=-9.99, up_eps_prior=9.99, en_eps=-9.99, en_eps_prior=9.99,
+                              biz=[["PLANTED", -9.99, 9.99]], price_label="PLANTED")),     # the business rows and price label (ETR 2010-2013)
          "NEM": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      oz_pct=-60.0, cas_pct=99.0, pretax_margin=-50.0, pretax_margin_prior=50.0, margin_bp=-10000.0, eps_q=0.01,
                      eps_q_prior=9.99, eps_pct=-99.9, diluted_shares_m=1.0, cash_b=99.0, debt_note="PLANTED", rev_note="PLANTED",
@@ -3144,13 +3146,15 @@ try:
         last["fy_actual"] = {"fy": int(max(k for k in v["eps_normalized"] if k != "2099")) + 1, "fy_label": "FY99", "eps_normalized": 0.01,
                              "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "normalization_note": "PLANTED", "margin": -50.0,
                              "margin_note": "PLANTED", "check_pretax_margin": -50.0, "check_pretax_note": "PLANTED", "tax_rate": 0.99,
-                             "tax_note": "PLANTED", "sales_growth": -60.0, "kwh_pct": -60.0, "seg_pct": -60.0, "price": 0.01, "gwh": 1.0}
+                             "tax_note": "PLANTED", "sales_growth": -60.0, "kwh_pct": -60.0, "seg_pct": -60.0, "price": 0.01, "gwh": 1.0,
+                             "price_label": "PLANTED"}           # the price label (ETR 2010-2013)
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_margin_note="PLANTED",
                  check_pretax_note="PLANTED", tax_note="PLANTED", dividend_note="PLANTED", fcf_note="PLANTED", cash_return_text="PLANTED",
                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", prev_fy_margin=-50.0, dividend_annual=9.99, prev_fy_price=0.01,
                  prev_fy_gwh=1.0, prev_fy_kwh_pct=-60.0, prev_fy_seg_pct=-60.0, prev_fy_sales_growth=-60.0, cash_b=99.0, fcf_b=99.0,
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
-                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, pe_window_start="2099-01-01")
+                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, pe_window_start="2099-01-01",
+                 theme_note="PLANTED", price_label="PLANTED", why="PLANTED")   # the CLOUD reading and price label (ETR 2010-2013)
         for g in f["guides"]:
             if g.get("doc") == "PLANTED":
                 for k in ("eps_guide", "rev_guide", "rev_guide_label", "volume_guide"):
