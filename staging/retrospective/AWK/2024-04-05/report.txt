@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  AWK  ·  American Water Works Company, Inc.  ·  $118.52  ·  RETROSPECTIVE as of 2024-04-05
+  Signal: ◉ BUY   Ratio B: 0.11x   Adj gap: +1.92  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2024-04-05; latest print Q4 2023 (2024-02-15)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Regulated Businesses      $   4.347  $ 4.347  $ 4.690    +0.000    +0.343
+    +11.8% revenues in FY2023
+  Other                     $   0.344  $ 0.344  $ 0.371    +0.000    +0.027
+    +9.4% revenues in FY2023
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   4.691  $ 4.691  $ 5.061    +0.000    +0.370
+  FY2024E = FY23 $4.234B × (1 + 10.8%: no FY24 revenue guide in numbers, Q4 2023 operating revenues as reported, applied to the year); split pro rata to FY2023 operating revenues by segment (AW113's MD&A tables; before inter-segment eliminations)
+  Q4 2023 (2024-02-15): operating revenues $1.032B +10.8%; O&M gap -1.8pp, interest gap -16.7pp;
+  operating margin ex impairment 28.97% (+93.8bp); pre-tax margin ex impairment 21.12% (+200.5bp); EPS $0.88 vs $0.81 (GAAP diluted EPS (the release's statement; no adjusted figure for the quarter))
+  Activity: operating revenues $1,032.0M vs $931.0M; operation and maintenance $472.0M vs $433.0M; impairment charge $0.0M vs $0.0M; interest, net $97.0M vs $103.0M; income (loss) before income taxes $218.0M vs $178.0M; GAAP diluted EPS 0.88 vs 0.81
+  FY24: EPS guide $5.20-$5.30 (AW114, 2024-02-15: '2024 earnings per share guidance range increased to $5.20 to $5.30 from $5.10 to $5.20 as a result of interest income on a legacy note restructuring'; as published: the increase is the interest income of the amended HOS seller note, which recurs in each year of its term); no revenue or margin guide in numbers (BASE takes Q4 2023 operating revenue growth as reported)
+
+  FY2024E EPS check:  $4.691B × 28.2% pre-tax × (1−21.1%) ÷ 0.195B  =  $5.36  (FY2024E: the guide's midpoint $5.25 ($5.20-$5.30, AW114, 2024-02-15))
+  FY2026E BEAR check: $4.691B × 28.2% ÷ 0.198B  =  $5.28  (scenario $5.25)
+  FY2026E BULL check: $5.061B × 28.6% ÷ 0.198B  =  $5.78  (scenario $6.36)
+  Every 1pp of pre-tax margin ≈ $0.19 EPS ≈ $5/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Operating revenue growth           -10.0%   ≥-2.0%    ≥6.0%    ≥7.0%    +10.8%  ★ XBULL  ████
+  O&M growth less revenue growth     +2.0pp   ≤1.0pp   ≤0.0pp  ≤-4.0pp    -1.8pp  ▲ BULL  ███░
+  Op. margin ex impairment change   -420.0bp  ≥-200.0bp  ≥20.0bp  ≥180.0bp   +93.8bp  ▲ BULL  ███░
+  Interest growth less revenue      +11.0pp   ≤8.0pp   ≤5.0pp  ≤-28.0pp   -16.7pp  ▲ BULL  ███░
+  Pre-tax margin ex imp. change     -630.0bp  ≥-260.0bp  ≥120.0bp  ≥610.0bp  +200.5bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.05 / 4.00
+  Market composite:   1.68 / 4.00  (back-solved from $119 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.60  →  Gap +1.92  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 operating revenues +11.7%; Q4 operating revenues +10.8%, operating margin ex impairment 29.0%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 22.6x FY24E vs a 27.8x 10-yr median (19th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY24 revenue guide in numbers, Q4 2023 operating revenues as reported +10.8% vs a 4.5% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  Cash and cash equivalents $0.330B (Q4 2023 release), dividend $2.83 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Operating revenue growth            +10.8%    -10.0%  -20.8%  Rate relief stalls and wet weather cu…
+  O&M growth less revenue growth      -1.8pp    +2.0pp  +3.8pp  Costs outrun rates: regulatory lag
+  Op. margin ex impairment change    +93.8bp  -420.0bp  -513.8bp  Rate cases fall short of costs
+  Interest growth less revenue       -16.7pp   +11.0pp  +27.7pp  Debt-funded capex outruns rate base r…
+  Pre-tax margin ex imp. change     +200.5bp  -630.0bp  -830.5bp  Costs and interest outrun rate relief
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers a reg…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$130  (model)  /  $108 (defined)
+  Bear probability (proxy model):  4.4%
+
+  KEY TRIGGER: operating revenue growth went from +7.9% (Q3 2023) to +10.8% (Q4 2023);
+  the bear case needs the O&M gap (-1.8pp now) and the pre-tax
+  margin ex impairment (+200bp now) to give way as well. Rate cases set revenue, weather sets usage, and the goodwill
+  left from RWE's 2003 purchase can be written down again.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.25  (FY2024E: the guide's midpoint $5.25 ($5.20-$5.30, AW114, 2024-02-15))
+  Min viable P/E at panic:          23x  [median of calendar-year P/E lows: 2014 18.7x, 2015 18.4x, 2016 20.9x, 2017 23.3x, 2018 23.0x, 2019 24.6x, 2020 24.8x, 2021 31.1x, 2022 27.9x, 2023 23.6x, 2024 22.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $121/share
+  Current $119 vs Updated EPP $121:  -2%  ✓ BELOW panic floor — deep-value zone
+  Bear $108 vs Updated EPP $121:  -11%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Operating revenue growth                    -2.0      -12.8   BASE floor (vs +11 now)
+  O&M growth less revenue growth               1.0       +2.8   BASE floor (vs -2 now)
+  Op. margin ex impairment change           -200.0     -293.8   BASE floor (vs +94 now)
+  Interest growth less revenue                 8.0      +24.7   BASE floor (vs -17 now)
+  Pre-tax margin ex imp. change             -260.0     -460.5   BASE floor (vs +200 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.25 × (1+8.0%)² = $6.13
+  At 27x P/E (conservative):  $165/share
+  + Cumul. dividends (2yr):  +$5.83/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $165  (▲47 from $119)
+  Conservative total return:  +44% over 2yr  = +22%/yr
+
+  At 22.6x the multiple is already near its 27x median, so the conservative
+  case is a growth question: breakeven at 27x needs FY2026E EPS of $4.17,
+  i.e. -10.8%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $114.25  –  $153.43  (at 11th pct of range)
+  Annual dividend:      $2.83/share  (yield 2.4%)
+  Realized vol (1yr):   21% annualized
+  Beta vs broad market: 0.68
+  1-sigma range (1yr):  $94  –  $143  ($119 ± 21%)
+  2-sigma range (1yr):  $69  –  $168
+  ────────────────────────────────────────────────────────────
+  Bear $108 requires:  ~0.4σ price move  (within normal vol range)
+  A regulated water and wastewater utility with a 0.7 beta: the stock is +3% off its October
+  low while operating revenue growth went from +7.9% (Q3 2023) to +10.8% (Q4 2023).
+  Near the low: the multiple has de-rated alongside the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.25  20.5x  $    108     4.4%     38.3%   -33.9pp  EPS +0.0%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        6.36  27.8x  $    177    15.2%     46.0%   -30.8pp  EPS +10.0%/yr (Q4 operating revenues + margin + buyback); P/E at its 10-yr median
+  BULL        6.36  33.4x  $    212    53.1%     13.2%   +40.0pp  EPS +10.0%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       6.36  37.3x  $    237    27.3%      2.5%   +24.8pp  EPS +10.0%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $209  /  Market EV: $157  /  Current: $119
+  Conservative EV (2yr, ④): $165 + $5.83 divs = $171 total value
+  Downside (→ Bear $108): 8.9%   Upside (→ Bull $212): 78.9%   Ratio B 0.11x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $119 the market needs $157 in two years —
+  at or below the BASE case. That is a market composite of 1.68 against a model
+  read of 3.60: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.11x      -2%    +1.92  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)    -0.08x      -2%    +2.30  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.25x      -2%    +1.40  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.07x      -2%    +1.99  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.17x      -2%    +1.84  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.11x      -2%    +2.22  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.11x     -13%    +1.92  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.11x      -2%    +2.12  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q1 2024 release — the next read on operating revenues (+10.8% now) and the O&M gap (-1.8pp now)
+  (2) Margins ex impairment — operating +93.8bp and pre-tax +200.5bp in Q4 2023: rate relief, weather, costs and interest
+  (3) The FY24 outlook — no FY24 revenue guide in numbers, Q4 2023 operating revenues as reported
+  (4) Rate relief against costs — O&M -1.8pp and interest -16.7pp against revenue growth in Q4 2023: the regulatory lag
+  (5) Capital return at 23x — a $2.83 dividend a year; no share repurchases; new shares reach BASE through the diluted share count: management's own read of the multiple
+  ◉ BUY  |  EPP floor $121  |  ADD below ~$150  |  TRIM above $212
+════════════════════════════════════════════════════════════════════════
+
