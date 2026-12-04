@@ -1,0 +1,81 @@
+# ETR retrospective findings (hindsight)
+
+Patterns seen in `outcome.json` for the ETR weekly dates: 105 from 2008-01-04 to 2009-12-31, all Entergy Corporation (NYSE: ETR). They are
+**labels and hypotheses**: never feed them back into the method or the fact sheet. The batch was scored only after its point-in-time build,
+validation outputs, README section and firewall result were committed and pushed (c37064e, 3f3f48a, 3c54bcb), on 2026-12-04. The one-line 2026
+profile that `retro_tool outcome` copies into each `outcome.json` (`profile_drift`, from `data/business_profiles.json`) was first seen there,
+after every model had been built, validated and committed. Every date has its 6-month, 1-, 2- and 3-year horizons (the last ends 2012-12-28).
+Total returns include the quarterly dividends ($5.25-6.56 a share over two years). Yahoo's 2024-12-13 two-for-one split falls after every
+horizon and is undone (x2), so every price is as traded. Medians of an even count take the upper middle value (`statistics.median_high`). The
+15%/yr hurdle is +32.2% over two years and +52.1% over three. "Call held" is `call_check_2y`: CHEAP should clear the hurdle or beat the
+benchmark (SPY), FAIR should land within ±15pp of the benchmark, and RICH should miss the hurdle and lag the benchmark. A year's table runs to
+the last date of the calendar year.
+
+## 2008 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2008-01-04 to 2008-07-25) | 30 | -22.0% | -36.3% to -17.9% | 0 | 0 | -30.8% | 30 |
+| class FAIR, legacy tier WATCHLIST (2008-07-30 to 2008-08-29) | 4 | -17.0% | -24.1% to -16.6% | 0 | 0 | -23.2% | 4 |
+| class CHEAP, legacy tier WATCHLIST (2008-08-15 to 2008-09-12) | 2 | -14.3% | -16.2% to -14.3% | 0 | 0 | -21.7% | 0 |
+| class CHEAP, legacy tier ACCUMULATE (2008-09-05 to 2008-09-26) | 3 | -9.2% | -11.1% to -8.1% | 0 | 0 | -13.7% | 0 |
+| class CHEAP, legacy tier BUY (2008-10-03 to 2008-12-26) | 13 | -3.8% | -7.7% to +20.6% | 0 | 0 | -4.8% | 0 |
+| FY07E $5.55 (2008-01-04 to 2008-01-25) | 4 | -21.0% | -30.0% to -20.3% | 0 | 0 | -32.1% | 4 |
+| FY08E $6.70 (2008-01-30 to 2008-12-26) | 48 | -19.2% | -36.3% to +20.6% | 0 | 0 | -27.0% | 30 |
+| latest print Q3 2007 (2008-01-04 to 2008-01-25) | 4 | -21.0% | -30.0% to -20.3% | 0 | 0 | -32.1% | 4 |
+| latest print Q4 2007 (2008-01-30 to 2008-04-18) | 12 | -20.2% | -24.3% to -17.9% | 0 | 0 | -27.9% | 12 |
+| latest print Q1 2008 (2008-04-25 to 2008-07-25) | 14 | -30.4% | -36.3% to -21.2% | 0 | 0 | -33.0% | 14 |
+| latest print Q2 2008 (2008-07-30 to 2008-10-24) | 13 | -11.1% | -24.1% to +20.6% | 0 | 0 | -18.7% | 4 |
+| latest print Q3 2008 (2008-10-29 to 2008-12-26) | 9 | -5.4% | -7.7% to +1.2% | 0 | 0 | -5.5% | 0 |
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2009-01-02 to 2009-12-04) | 49 | -1.5% | -16.4% to +32.2% | 1 | 0 | -4.2% | 1 |
+| class RICH, legacy tier BUY (2009-12-11 to 2009-12-24) | 3 | -5.8% | -6.3% to -4.5% | 0 | 0 | -17.8% | 3 |
+| class FAIR, legacy tier BUY (2009-12-31 to 2009-12-31) | 1 | -2.7% | -2.7% to -2.7% | 0 | 0 | -16.5% | 0 |
+| FY08E $6.70 (2009-01-02 to 2009-01-30) | 5 | +1.6% | -9.0% to +2.9% | 0 | 0 | -2.0% | 0 |
+| FY09E $6.86 (2009-02-04 to 2009-07-17) | 24 | +6.8% | -5.2% to +32.2% | 1 | 0 | +8.3% | 1 |
+| FY09E $6.30 (2009-07-24 to 2009-12-31) | 24 | -6.9% | -16.4% to -1.4% | 0 | 0 | -12.3% | 3 |
+| latest print Q3 2008 (2009-01-02 to 2009-01-30) | 5 | +1.6% | -9.0% to +2.9% | 0 | 0 | -2.0% | 0 |
+| latest print Q4 2008 (2009-02-04 to 2009-05-01) | 13 | +12.1% | +6.8% to +32.2% | 1 | 0 | +12.4% | 1 |
+| latest print Q1 2009 (2009-05-05 to 2009-07-31) | 13 | -1.5% | -8.9% to +4.5% | 0 | 0 | -2.7% | 0 |
+| latest print Q2 2009 (2009-08-05 to 2009-10-16) | 11 | -10.9% | -16.4% to -6.0% | 0 | 0 | -11.6% | 0 |
+| latest print Q3 2009 (2009-10-23 to 2009-12-31) | 11 | -4.5% | -6.9% to -1.4% | 0 | 0 | -13.3% | 3 |
+
+- **The RICH and AVOID calls held on all 30 dates** (2008-01-04 to 2008-07-25): -17.9% to -36.3% over two years against SPY's -18.7% to
+  -6.8%, 4.7-22.2pp behind it, with a 45-52% drawdown inside the two years. They rested on FY07E's and FY08E's guidance midpoints at 15-22x
+  against Entergy's own 1998-2008 median of about 13x; the four FAIR dates of July-August 2008 held as well (-16.6% to -24.1%).
+- **The CHEAP calls of 2008 all missed** (18 dates from 2008-08-15): -16.2% to +20.6%, none over the hurdle and none ahead of SPY, as the
+  market's 2009-2010 rebound outran the stock.
+- No 2008 date cleared the hurdle or beat SPY over three years either (range -36.1% to +11.6%).
+
+## 2009 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2009-01-02 to 2009-12-04) | 49 | -1.5% | -16.4% to +32.2% | 1 | 0 | -4.2% | 1 |
+| class RICH, legacy tier BUY (2009-12-11 to 2009-12-24) | 3 | -5.8% | -6.3% to -4.5% | 0 | 0 | -17.8% | 3 |
+| class FAIR, legacy tier BUY (2009-12-31 to 2009-12-31) | 1 | -2.7% | -2.7% to -2.7% | 0 | 0 | -16.5% | 0 |
+| FY08E $6.70 (2009-01-02 to 2009-01-30) | 5 | +1.6% | -9.0% to +2.9% | 0 | 0 | -2.0% | 0 |
+| FY09E $6.86 (2009-02-04 to 2009-07-17) | 24 | +6.8% | -5.2% to +32.2% | 1 | 0 | +8.3% | 1 |
+| FY09E $6.30 (2009-07-24 to 2009-12-31) | 24 | -6.9% | -16.4% to -1.4% | 0 | 0 | -12.3% | 3 |
+| latest print Q3 2008 (2009-01-02 to 2009-01-30) | 5 | +1.6% | -9.0% to +2.9% | 0 | 0 | -2.0% | 0 |
+| latest print Q4 2008 (2009-02-04 to 2009-05-01) | 13 | +12.1% | +6.8% to +32.2% | 1 | 0 | +12.4% | 1 |
+| latest print Q1 2009 (2009-05-05 to 2009-07-31) | 13 | -1.5% | -8.9% to +4.5% | 0 | 0 | -2.7% | 0 |
+| latest print Q2 2009 (2009-08-05 to 2009-10-16) | 11 | -10.9% | -16.4% to -6.0% | 0 | 0 | -11.6% | 0 |
+| latest print Q3 2009 (2009-10-23 to 2009-12-31) | 11 | -4.5% | -6.9% to -1.4% | 0 | 0 | -13.3% | 3 |
+
+- **The CHEAP and BUY calls of 2009 missed on 48 of 49 dates**: a median of -1.5% (-16.4% to +32.2%) against SPY's +10.4% to +98.7%; none
+  beat SPY. The one date over the hurdle is 2009-03-13 (+32.2%, the low of the two years at $60.53), its call held by the hurdle alone.
+- **The two FY2009 guides split the year**: the dates on the as-reported $6.56-7.16 range (FY09E $6.86, to 2009-07-17) returned a median of
+  +6.8%; those on the revised $6.00-6.60 (FY09E $6.30, from 2009-07-24) -6.9%, as Q2 and Q3 2009 revenue fell 23-26% with fuel recovery and
+  power prices.
+- The three RICH dates of December 2009 held (-4.5% to -6.3% against SPY's +14.7% to +17.6%); the last date, FAIR, did not (19.7pp behind).
+
+## Across both years
+
+- **Calls held: 37 of 105.** RICH 33 of 33 and FAIR 4 of 5 held; CHEAP 1 of 67. Scenario landing over two years: BEAR 75, BASE 30, BULL 0.
+- **Every CHEAP date lagged SPY** (by 2.9-75.0pp over two years): over 2008-2009 the method's cheapness on Entergy's own multiple history was
+  not enough to keep pace with a market recovering from its trough. A hypothesis for later ranges, not a rule: a regulated utility with a
+  merchant nuclear arm priced against its own decade can read CHEAP while its merchant earnings are about to fall with power prices.
+- **The worst date is 2008-07-03** (-36.3% over two years); the best 2009-03-13 (+32.2%).
+- **Profile drift:** the build read DURABLE with risk 2; today's profile reads DURABLE with risk 1 ("Regulated Gulf-coast utility").
