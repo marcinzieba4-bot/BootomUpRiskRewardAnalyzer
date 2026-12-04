@@ -113,6 +113,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2018-01-01 VMC          # VMC 2014-2017: also a later net earnings guide, later theme readings and a later print's revenue label
     python3 retro/tools/firewall.py 2018-01-01 ETR          # ETR 2014-2017: also a planted reading of every live theme (theme_reads)
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
+    python3 retro/tools/firewall.py 2026-11-28 VMC          # VMC 2022-2026: also later readings of the 2022-2023 themes (GENAI, GLP1)
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -3524,8 +3525,10 @@ try:
                            # excluded (VMC 2010-2013); a later net earnings guide for every guided year and the cutoff's year and
                            # the next, later readings of the 2015 themes and a later print naming its revenue line (VMC 2014-2017);
                            # later readings of the 2020 themes (EV, CRYPTO) and a later per-share range, withdrawal and words for the
-                           # cutoff's year and the next, from the existing range plants (VMC 2018-2021)
-        v["theme_notes"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}
+                           # cutoff's year and the next, from the existing range plants (VMC 2018-2021); later readings of the
+                           # 2022-2023 themes (GENAI, GLP1) and a later net earnings guide for the cutoff's year and the next, from the
+                           # existing plants (VMC 2022-2026)
+        v["theme_notes"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
         f.setdefault("ni_guides", [])
         for y in sorted({g["fy"] for g in f["ni_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["ni_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "kind": "ni_point",

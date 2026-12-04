@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  VMC  ·  Vulcan Materials Company  ·  $275.77  ·  RETROSPECTIVE as of 2024-12-13
+  Signal: ✕ AVOID   Ratio B: 2.07x   Adj gap: -1.04  [OVERVALUED]
+  Point-in-time: 14 sources, latest published 2024-12-13; latest print Q3 2024 (2024-10-30)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenues, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2024E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aggregates                $     4.9  $   4.9  $   6.1      +0.0      +1.2
+    +14.0% revenues in FY23
+  Asphalt                   $     1.0  $   1.0  $   1.3      +0.0      +0.3
+    +15.2% revenues in FY23
+  Concrete                  $     1.1  $   1.1  $   1.4      +0.0      +0.3
+    -21.6% revenues in FY23
+  Calcium                   $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    +15.4% revenues in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     7.0  $   7.0  $   8.8      +0.0      +1.8
+  FY2024E = FY23 $7.78B × (1 − 8.2%: no FY24 revenue guide, Q3 2024 total revenues growth as reported, applied to the year (no FY24 revenue guide)); split pro rata to FY23 segment total revenues less the Aggregates intersegment sales (the FY2023 10-K's segment note)
+  Q3 2024 (2024-10-30): total revenues $2.00B -8.3%; aggregates shipments -9.8%, aggregates price +10.2%;
+  gross margin 28.21% (+117.0bp); pre-tax margin 14.72% (-202.0bp); EPS $1.57 vs $2.09
+  Activity: total revenues $2,003.9M vs $2,185.8M a year earlier (-8.3%); aggregates shipments 57.7M tons vs 64.0M (-9.8%), freight-adjusted aggregates price $21.27 vs $19.31 (+10.2%); gross margin 28.21% of total revenues (+117bp), earnings from continuing operations before income taxes $294.9M, a 14.72% pre-tax margin (-202bp); EPS diluted from continuing operations $1.57 vs $2.09
+  FY24: no revenue or margin guide (BASE takes Q3 2024 total revenues growth as reported, -8.3%); net earnings $845M over 133.000M diluted shares, $6.353, from the Q3 2024 release: '2024 Projected Adjusted EBITDA' 'Mid-point' 'Net earnings attributable to Vulcan | 845' 'Projected EBITDA | 1,904' (the Q3 2024 release's diluted shares for the quarter, 133.0M ('Assuming dilution | 133.0 | 133.7 | 133.1 | 133.7')); components, display only (the XOM production and MSFT segment rules): 'Given the decline in shipments to date and continued weather events so far in the fourth quarter, we now expect full-year Adjusted EBITDA of approximately $2 billion.'
+
+  FY2024E EPS check:  $7.0B × 16.0% pre-tax × (1−24.1%) ÷ 0.133B  =  $6.40  (FY2024E: earnings guide, the Q3 2024 release's projected net earnings of $845M at the Projected EBITDA midpoint / 133.000M diluted shares (a GAAP earnings guide, the KMI and TRGP rule) = $6.353)
+  FY2026E BEAR check: $7.0B × 16.0% ÷ 0.133B  =  $6.39  (scenario $4.91)
+  FY2026E BULL check: $8.8B × 16.4% ÷ 0.133B  =  $8.23  (scenario $8.89)
+  Every 1pp of pre-tax margin ≈ $0.40 EPS ≈ $13/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aggregates shipments growth        -23.0%   ≥-8.0%    ≥6.0%   ≥33.0%     -9.8%  ⚠ BEAR  █░░░
+  Aggregates price growth             +2.0%    ≥3.0%    ≥3.0%   ≥15.0%    +10.2%  ▲ BULL  ███░
+  Total revenues growth              -22.0%   ≥-8.0%    ≥7.0%   ≥33.0%     -8.3%  ⚠ BEAR  █░░░
+  Gross margin change               -1180.0bp  ≥-600.0bp  ≥-30.0bp  ≥360.0bp  +117.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -1190.0bp  ≥-620.0bp  ≥-40.0bp  ≥480.0bp  -202.0bp  ◦ BASE  ██░░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   2.84 / 4.00  (back-solved from $276 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.80  →  Gap -1.04  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue +6.4%; Q3 aggregates shipments -9.8%, aggregates price +10.2%, gross margin 28.21% (+117bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 43.4x FY24E vs a 32.9x 10-yr median (89th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY24 revenue guide, Q3 2024 total revenues growth as reported -8.3% vs a 12.5% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY23 free cash flow $0.66B, dividend $1.84 a year, purchases of common stock $200.0M in 2023; dividends paid $228.4M (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aggregates shipments growth          -9.8%    -23.0%  -13.2%  Construction volumes keep falling
+  Aggregates price growth             +10.2%     +2.0%   -8.2%  Pricing gives way to lower volumes
+  Total revenues growth                -8.3%    -22.0%  -13.7%  Volumes and prices both turn against it
+  Gross margin change               +117.0bp  -1180.0bp  -1297.0bp  Fixed plant costs on lower volumes
+  Pre-tax margin change             -202.0bp  -1190.0bp  -988.0bp  Interest and charges as volumes fall
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover const…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$158  (model)  /  $128 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: Aggregates shipments growth went from -5.2% (Q2 2024) to -9.8% (Q3 2024);
+  the bear case needs the aggregates price (+10.2% now) and total revenues
+  (-8.3% now) to give way as well. Aggregates pricing has held through volume declines before; the bear needs
+  price, volume and the fixed-cost margin to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.35  (FY2024E: earnings guide, the Q3 2024 release's projected net earnings of $845M at the Projected EBITDA midpoint / 133.000M diluted shares (a GAAP earnings guide, the KMI and TRGP rule) = $6.353)
+  Min viable P/E at panic:          26x  [median of calendar-year P/E lows: 2014 39.4x, 2015 37.8x, 2016 26.2x, 2017 25.6x, 2018 21.8x, 2019 20.7x, 2020 17.4x, 2021 28.9x, 2022 31.8x, 2023 22.8x, 2024 34.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $165/share
+  Current $276 vs Updated EPP $165:  +67%  ⚠ far above floor — large drawdown room
+  Bear $128 vs Updated EPP $165:  -23%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aggregates shipments growth                 -8.0       +1.8   BASE floor (vs -10 now)
+  Aggregates price growth                      3.0       -7.2   BASE floor (vs +10 now)
+  Total revenues growth                       -8.0       +0.3   BASE floor (vs -8 now)
+  Gross margin change                       -600.0     -717.0   BASE floor (vs +117 now)
+  Pre-tax margin change                     -620.0     -418.0   BASE floor (vs -202 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.35 × (1+0.0%)² = $6.35
+  At 32x P/E (conservative):  $203/share
+  + Cumul. dividends (2yr):  +$3.79/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $203  (▼72 from $276)
+  Conservative total return:  -25% over 2yr  = -12%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (43.4x)
+  mean-reverts to 32x. Breakeven at 32x needs FY2026E EPS of $8.50,
+  i.e. 15.7%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $218.37  –  $298.31  (at 72th pct of range)
+  Annual dividend:      $1.84/share  (yield 0.7%)
+  Realized vol (1yr):   24% annualized
+  Beta vs broad market: 1.03
+  1-sigma range (1yr):  $211  –  $341  ($276 ± 24%)
+  2-sigma range (1yr):  $146  –  $405
+  ────────────────────────────────────────────────────────────
+  Bear $128 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A construction aggregates producer with a 1.0 beta: the stock is +26% off its January
+  low while Aggregates shipments growth went from -5.2% (Q2 2024) to -9.8% (Q3 2024).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.91  26.1x  $    128    17.6%      5.1%   +12.6pp  EPS -12.0%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        5.34  32.9x  $    176    61.5%     17.6%   +43.8pp  EPS -8.4%/yr (Q3 total revenues + margin + buyback); P/E at its 10-yr median
+  BULL        8.89  39.0x  $    347    17.6%     61.6%   -44.0pp  EPS +18.3%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      16.25  44.3x  $    720     3.3%     15.7%   -12.4pp  EPS +59.9%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $216  /  Market EV: $364  /  Current: $276
+  Conservative EV (2yr, ④): $203 + $3.79 divs = $207 total value
+  Downside (→ Bear $128): 53.6%   Upside (→ Bull $347): 25.8%   Ratio B 2.07x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $276 the market needs $365 in two years —
+  above the BULL case. That is a market composite of 2.84 against a model
+  read of 1.80: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.07x     +67%    -1.04  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.15x     +67%    -0.69  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     9.60x     +67%    -1.28  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.77x     +67%    -0.98  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.52x     +67%    -1.10  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.07x     +67%    -0.74  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.07x     +50%    -1.04  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.07x     +67%    -0.85  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (February) — the next read on aggregates shipments (-9.8% now) and price (+10.2% now)
+  (2) Margins — gross +117.0bp and pre-tax -202.0bp in Q3 2024: volumes against fixed plant costs, energy and interest
+  (3) The FY24 outlook — EPS from continuing operations $6.353 (the Q3 2024 release's projected net earnings of $845M at the Projected EBITDA midpoint / 133.000M diluted shares (a GAAP earnings guide, the KMI and TRGP rule)); no revenue or margin guide
+  (4) Free cash flow — FY23 net cash provided by operating activities $1,536.8M less purchases of property, plant and equipment $872.6M (the statement of cash flows)
+  (5) Capital return at 43x — purchases of common stock $200.0M in 2023; dividends paid $228.4M (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $165  |  ADD below ~$150  |  TRIM above $347
+════════════════════════════════════════════════════════════════════════
+

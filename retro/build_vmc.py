@@ -43,6 +43,11 @@ guidance ('withdrawals') and the Q2 2020 release's words give no number ('guide_
 midpoint ('ni_guides') is read only where it states no per-share range (the per-share figure where stated, the KMI rule); Q1 2018 has no
 filed release, so its 10-Q is the print; EV (live 2020-01-01) and CRYPTO (2020-10-21) are read on each 10-K's own words ('theme_notes')
 and are out of scope.
+VMC 2022-2026 (retro/README.md, "VMC 2022-2026"): five more vintages (the FY2021-FY2025 10-Ks, Item 6 reserved, so three statement years
+each and the rest carried), GAAP every year, all kept; from the Q4 2021 release the statements print millions to one decimal; no release
+states a per-share range, and every one reconciles the year's net earnings at the Projected (Adjusted) EBITDA midpoint ('ni_guides', a
+Q4 release guiding the next year); GENAI (live 2022-11-30) and GLP1 (2023-08-08) are read on each 10-K's own words ('theme_notes') and
+are out of scope. No builder rule changes: the themes join THEMES_READ and the net earnings check reads the new number formats.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it.
@@ -77,7 +82,8 @@ ENGINE = os.path.join(HERE, "templates", "vmc_engine.py.tmpl")
 ENGINE2 = os.path.join(HERE, "templates", "vmc2_engine.py.tmpl")
 NI_GUIDE_KEYS = {"fy", "published", "source", "doc", "kind", "ni_m", "shares_m", "shares_note", "quote"}
 THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",   # (VMC 2014-2017) each needs the vintage 10-K's reading
-               "EV", "CRYPTO")                                 # (VMC 2018-2021) the themes live from 2020
+               "EV", "CRYPTO",                                 # (VMC 2018-2021) the themes live from 2020
+               "GENAI", "GLP1")                                # (VMC 2022-2026) the themes live from 2022-11-30 and 2023-08-08
 OUT = os.path.join(ROOT, "staging", "retrospective", "VMC")
 SYMBOL = "VMC"
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -229,7 +235,9 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
         assert all(f"${x:.2f}" in g["quote"] for x in g["eps_guide"]), (g["doc"], "the range is the quotation's")
     for g in [g for g in facts.get("ni_guides", []) if g["published"] <= as_of]:
         assert set(g) == NI_GUIDE_KEYS and g["kind"] == "ni_point", (g["doc"], "a net earnings guide with no encoding yet")
-        assert f"| {g['ni_m']:g}'" in g["quote"], (g["doc"], "the net earnings figure is the quotation's")
+        # (VMC 2022-2026) from the Q4 2021 release the reconciliation prints millions as '845.0' or '1,130'
+        assert any(f"| {x}'" in g["quote"] for x in (f"{g['ni_m']:g}", f"{g['ni_m']:.1f}", f"{g['ni_m']:,.0f}")), \
+            (g["doc"], "the net earnings figure is the quotation's")
         # (VMC 2018-2021) the per-share figure where stated: a filing that states a range for the year gives no net earnings guide
         assert not [e for e in facts["eps_guides"] if e["published"] == g["published"] and e["fy"] == g["fy"]], (g["doc"], "both a range and a net earnings guide")
     for w in [w for w in facts["withdrawals"] if w["published"] <= as_of]:
@@ -436,6 +444,10 @@ def build(as_of, facts, raw, spx, engine, out, engine2=None):
             # (VMC 2018-2021) a filing accepted during AS_OF's session, the last trading day of its week (the Q1 2018 10-Q on a Friday):
             # public before that day's close, so it dates its own week (the SCHW and LYB rule)
             tag = f"(day of the {same_day[-1]['quarter']} print, filed during the session)"
+        elif f"accepted {as_of}" in rt and "before the open" in rt:
+            # (VMC 2022-2026) a release before the open on the last trading day of its week (Q4 2023 on Friday 2024-02-16): public that
+            # day, so it dates its own week (the AVGO, NEE and SCHW Friday rule)
+            tag = f"(day of the {same_day[-1]['quarter']} release, before the open)"
         else:
             assert f"after the close: counts from {as_of}" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
             tag = f"(day after the {same_day[-1]['quarter']} release, public before the open)"

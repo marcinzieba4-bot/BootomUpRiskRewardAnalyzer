@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  VMC  ·  Vulcan Materials Company  ·  $166.20  ·  RETROSPECTIVE as of 2023-03-24
+  Signal: ◉ BUY   Ratio B: 0.14x   Adj gap: +1.17  [UNDERVALUED]
+  Point-in-time: 12 sources, latest published 2023-03-24; latest print Q4 2022 (2023-02-16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenues, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2023E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aggregates                $     5.1  $   5.1  $   6.3      +0.0      +1.2
+    +18.1% revenues in FY22
+  Asphalt                   $     1.1  $   1.1  $   1.3      +0.0      +0.2
+    +27.3% revenues in FY22
+  Concrete                  $     1.7  $   1.7  $   2.1      +0.0      +0.4
+    +107.9% revenues in FY22
+  Calcium                   $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    +13.0% revenues in FY22
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     7.9  $   7.9  $   9.7      +0.0      +1.8
+  FY2023E = FY22 $7.32B × (1 + 7.9%: no FY23 revenue guide, Q4 2022 total revenues growth as reported, applied to the year (no FY23 revenue guide)); split pro rata to FY22 segment total revenues less the Aggregates intersegment sales (the FY2022 10-K's segment note)
+  Q4 2022 (2023-02-16): total revenues $1.73B +7.8%; aggregates shipments -6.2%, aggregates price +13.7%;
+  gross margin 20.20% (-170.0bp); pre-tax margin 8.71% (-179.0bp); EPS $0.91 vs $1.04
+  Activity: total revenues $1,731.9M vs $1,606.3M a year earlier (+7.8%); aggregates shipments 54.2M tons vs 57.7M (-6.2%), freight-adjusted aggregates price $16.96 vs $14.91 (+13.7%); gross margin 20.20% of total revenues (-170bp), earnings from continuing operations before income taxes $150.8M, a 8.71% pre-tax margin (-179bp); EPS diluted from continuing operations $0.91 vs $1.04
+  FY23: no revenue or margin guide (BASE takes Q4 2022 total revenues growth as reported, +7.8%); net earnings $775M over 133.700M diluted shares, $5.797, from the Q4 2022 release: '2023 Projected EBITDA' 'Mid-point' 'Net earnings attributable to Vulcan | 775' 'Projected EBITDA | 1,800' (the Q4 2022 release's diluted shares for the quarter, 133.7M ('Assuming dilution | 133.7 | 133.6 | 133.6 | 133.5')); components, display only (the XOM production and MSFT segment rules): 'Total shipments down 2 to 6 percent (236.3 million tons in 2022)' 'Freight-adjusted price growth of 11 to 13 percent ($16.40 in 2022)' 'Net earnings attributable to Vulcan of between $715 and $835 million'
+
+  FY2023E EPS check:  $7.9B × 10.8% pre-tax × (1−24.5%) ÷ 0.134B  =  $4.81  (FY2023E: earnings guide, the Q4 2022 release's projected net earnings of $775M at the Projected EBITDA midpoint / 133.700M diluted shares (a GAAP earnings guide, the KMI and TRGP rule) = $5.797)
+  FY2025E BEAR check: $7.9B × 10.8% ÷ 0.134B  =  $4.79  (scenario $4.48)
+  FY2025E BULL check: $9.7B × 11.2% ÷ 0.134B  =  $6.10  (scenario $12.14)
+  Every 1pp of pre-tax margin ≈ $0.45 EPS ≈ $15/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aggregates shipments growth        -23.0%   ≥-8.0%    ≥6.0%   ≥33.0%     -6.2%  ◦ BASE  ██░░
+  Aggregates price growth             +2.0%    ≥3.0%    ≥3.0%   ≥15.0%    +13.7%  ▲ BULL  ███░
+  Total revenues growth              -22.0%   ≥-8.0%    ≥7.0%   ≥33.0%     +7.8%  ▲ BULL  ███░
+  Gross margin change               -1180.0bp  ≥-600.0bp  ≥-30.0bp  ≥360.0bp  -170.0bp  ◦ BASE  ██░░
+  Pre-tax margin change             -1190.0bp  ≥-620.0bp  ≥-40.0bp  ≥480.0bp  -179.0bp  ◦ BASE  ██░░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.35 / 4.00
+  Market composite:   1.33 / 4.00  (back-solved from $166 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.00  →  Adj composite 2.50  →  Gap +1.17  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY22 revenue +31.8%; Q4 aggregates shipments -6.2%, aggregates price +13.7%, gross margin 20.20% (-170bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 28.7x FY23E vs a 34.6x 10-yr median (21st percentile of its own range)  (+0.48 × 25%  =  +0.120)
+    -  Growth vs own history: no FY23 revenue guide, Q4 2022 total revenues growth as reported +7.8% vs a 12.5% 9-yr median  (-0.47 × 20%  =  -0.094)
+    +  FY22 free cash flow $0.54B, dividend $1.60 a year, no purchases of common stock in 2022 (the statement of cash flows: 0.0); dividends paid $212.6M (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aggregates shipments growth          -6.2%    -23.0%  -16.8%  Construction volumes keep falling
+  Aggregates price growth             +13.7%     +2.0%  -11.7%  Pricing gives way to lower volumes
+  Total revenues growth                +7.8%    -22.0%  -29.8%  Volumes and prices both turn against it
+  Gross margin change               -170.0bp  -1180.0bp  -1010.0bp  Fixed plant costs on lower volumes
+  Pre-tax margin change             -179.0bp  -1190.0bp  -1011.0bp  Interest and charges as volumes fall
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover const…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$203  (model)  /  $120 (defined)
+  Bear probability (proxy model):  12.0%
+
+  KEY TRIGGER: Aggregates shipments growth went from +8.6% (Q3 2022) to -6.2% (Q4 2022);
+  the bear case needs the aggregates price (+13.7% now) and total revenues
+  (+7.8% now) to give way as well. Aggregates pricing has held through volume declines before; the bear needs
+  price, volume and the fixed-cost margin to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.80  (FY2023E: earnings guide, the Q4 2022 release's projected net earnings of $775M at the Projected EBITDA midpoint / 133.700M diluted shares (a GAAP earnings guide, the KMI and TRGP rule) = $5.797)
+  Min viable P/E at panic:          27x  [median of calendar-year P/E lows: 2013 284.9x, 2014 35.4x, 2015 37.8x, 2016 26.2x, 2017 25.6x, 2018 21.8x, 2019 20.7x, 2020 17.4x, 2021 28.9x, 2022 31.8x, 2023 27.8x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $157/share
+  Current $166 vs Updated EPP $157:  +6%  moderate distance to floor
+  Bear $120 vs Updated EPP $157:  -23%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aggregates shipments growth                 -8.0       -1.8   BASE floor (vs -6 now)
+  Aggregates price growth                      3.0      -10.7   BASE floor (vs +14 now)
+  Total revenues growth                       -8.0      -15.8   BASE floor (vs +8 now)
+  Gross margin change                       -600.0     -430.0   BASE floor (vs -170 now)
+  Pre-tax margin change                     -620.0     -441.0   BASE floor (vs -179 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.80 × (1+5.6%)² = $6.47
+  At 34x P/E (conservative):  $220/share
+  + Cumul. dividends (2yr):  +$3.30/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $220  (▲54 from $166)
+  Conservative total return:  +34% over 2yr  = +17%/yr
+
+  At 28.7x the multiple is already near its 34x median, so the conservative
+  case is a growth question: breakeven at 34x needs FY2025E EPS of $4.79,
+  i.e. -9.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $137.54  –  $197.76  (at 48th pct of range)
+  Annual dividend:      $1.60/share  (yield 1.0%)
+  Realized vol (1yr):   31% annualized
+  Beta vs broad market: 1.01
+  1-sigma range (1yr):  $115  –  $218  ($166 ± 31%)
+  2-sigma range (1yr):  $63  –  $269
+  ────────────────────────────────────────────────────────────
+  Bear $120 requires:  ~0.9σ price move  (within normal vol range)
+  A construction aggregates producer with a 1.0 beta: the stock is +17% off its June
+  low while Aggregates shipments growth went from +8.6% (Q3 2022) to -6.2% (Q4 2022).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        4.48  26.8x  $    120    12.0%     66.6%   -54.6pp  EPS -12.0%/yr (worst year FY13-FY22, capped at 0%); P/E to its 10th pct
+  BASE        6.71  34.6x  $    232    42.0%     24.9%   +17.1pp  EPS +7.6%/yr (Q4 total revenues + margin + buyback); P/E at its 10-yr median
+  BULL       12.14  41.0x  $    498    38.7%      7.1%   +31.5pp  EPS +44.7%/yr (FY13-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      62.32  55.6x  $  3,465     7.3%      1.3%    +6.0pp  EPS +227.9%/yr (best 2-yr run FY13-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $557  /  Market EV: $220  /  Current: $166
+  Conservative EV (2yr, ④): $220 + $3.30 divs = $223 total value
+  Downside (→ Bear $120): 27.8%   Upside (→ Bull $498): 199.6%   Ratio B 0.14x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $166 the market needs $220 in two years —
+  at or below the BASE case. That is a market composite of 1.33 against a model
+  read of 2.50: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.14x      +6%    +1.17  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.07x      +6%    +1.28  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.21x      +6%    +1.00  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.12x      +6%    +1.20  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.16x      +6%    +1.14  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.14x      +6%    +1.47  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.14x      -4%    +1.37  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.14x      +6%    +1.28  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 print (late April or early May) — the next read on aggregates shipments (-6.2% now) and price (+13.7% now)
+  (2) Margins — gross -170.0bp and pre-tax -179.0bp in Q4 2022: volumes against fixed plant costs, energy and interest
+  (3) The FY23 outlook — EPS from continuing operations $5.797 (the Q4 2022 release's projected net earnings of $775M at the Projected EBITDA midpoint / 133.700M diluted shares (a GAAP earnings guide, the KMI and TRGP rule)); no revenue or margin guide
+  (4) Free cash flow — FY22 net cash provided by operating activities $1,148.2M less purchases of property, plant and equipment $612.6M (the statement of cash flows)
+  (5) Capital return at 29x — no purchases of common stock in 2022 (the statement of cash flows: 0.0); dividends paid $212.6M (the statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $157  |  ADD below ~$197  |  TRIM above $498
+════════════════════════════════════════════════════════════════════════
+
