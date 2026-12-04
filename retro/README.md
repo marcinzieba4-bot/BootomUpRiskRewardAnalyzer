@@ -53405,6 +53405,12 @@ Controls and checks (before any outcome):
   any validation output was kept; then 0 in 51 facts. **Self-text scan:** 0 misses in 616 tokens (80 dated filings).
 - **Regression:** the 314 models of 2008-2013 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
   firewall tool gains VMC plants).
+- **Firewall** (`firewall.py` at 2014-02-06, 2014-02-27, 2014-05-06, 2014-08-05, 2014-08-06, 2014-11-04, 2015-02-05, 2015-02-17,
+  2015-02-27, 2015-05-06, 2015-08-05, 2015-11-03, 2016-02-04, 2016-02-25, 2016-05-03, 2016-08-02, 2016-11-03, 2017-02-08, 2017-02-13,
+  2017-02-24, 2017-05-10, 2017-08-03, 2017-11-02 and 2018-01-01, run after the build, validation outputs and README section were
+  committed and pushed, before any outcome): 0 files changed and 0 models with planted text at every cutoff (319 to 523 dates each). Its
+  VMC plants now also cover a later net earnings guide for every guided year and the cutoff's year and the next, later readings of the
+  2015 themes and a later print naming its revenue line.
 
 Seen in the build (method behaviour, not tuned). **FAIR 101, RICH 57, CHEAP 51 of 209 dates** (BUY 152, AVOID 57). RICH and AVOID on
 the 57 dates to the Q4 2014 print: 366-441x FY13's $0.16 (the 93rd-100th percentile of a 22-33x median). From 2015-02-06 FY14's $1.56,
