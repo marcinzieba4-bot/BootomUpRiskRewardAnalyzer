@@ -127,7 +127,9 @@ def derived(p):
     gs, gs0, ns, ns0 = r["gross_sales_k"], r["gross_sales_prior_k"], r["sales_k"], r["sales_prior_k"]
     oi, oi0 = r.get("op_income_excl_k", r["op_income_k"]), r.get("op_income_prior_excl_k", r["op_income_prior_k"])
     ox, ox0 = r.get("opex_excl_k", r["opex_k"]), r.get("opex_prior_excl_k", r["opex_prior_k"])
-    assert r["gross_profit_k"] - r["opex_k"] == r["op_income_k"] and r["gross_profit_prior_k"] - r["opex_prior_k"] == r["op_income_prior_k"]
+    # (2014-2017) the 2015 gain on sale of the non-energy business sits between operating expenses and operating income
+    assert r["gross_profit_k"] - r["opex_k"] + r.get("op_gain_k", 0) == r["op_income_k"]
+    assert r["gross_profit_prior_k"] - r["opex_prior_k"] + r.get("op_gain_prior_k", 0) == r["op_income_prior_k"]
     want = dict(sales_b=round(ns / 1e6, 4), sales_pct=r1(pct(ns0, ns)), seq_pct=r1(pct(r["sales_prev_q_k"], ns)),
                 gross_sales_pct=r1(pct(gs0, gs)), promo_share=round((gs - ns) / gs * 100 + 0.0, 2),
                 promo_bp=r1(((gs - ns) / gs - (gs0 - ns0) / gs0) * 10000),
@@ -258,6 +260,11 @@ def build(as_of, facts, raw, spx, engine, out):
                   "the latest quarter's net sales growth stands in (the UNP rule) and the last full year's EPS stands (the rollover rule); "
                   "no margin guide" + "".join(f"; {x['doc']}: '{x['quote']}' ({x['reading']})" for x in ng[-1:]))
     company, exchange, symbol = h["company"], h["exchange"], h["symbol"]
+    # (2014-2017) the successor issuer of the 2015 holding company reorganization: the same name, symbol, CIK and share basis (text only)
+    succ = [x for x in facts.get("successor_issuers", []) if x["published"] <= as_of]
+    issuer_note = (f"{succ[-1]['company']} ({succ[-1]['exchange']}: {succ[-1]['symbol']}) is the successor issuer from {succ[-1]['effective']} "
+                   f"('{succ[-1]['quote']}' '{succ[-1]['symbol_quote']}', {succ[-1]['source']}); one new share for each old share, so the "
+                   "price series, the per-share history and the filings carry on unchanged") if succ else ""
     # (2010-2013) a name changed since the vintage applies from its publication; a listing from its effective date, once published
     renames = [n for n in facts.get("company_names", []) if h["published"] < n["published"] <= as_of]
     if renames:
@@ -317,14 +324,21 @@ def build(as_of, facts, raw, spx, engine, out):
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (OFFSHORE, the one "
                "theme live, is scoped to IT services), so the watch list is empty and the 10-K's words on competition stay here (the PEP "
                "obesity rule)")
-    else:      # (2010-2013) from CLOUD's live date: every live theme with its registered scope (the CB, UNH, CRM and NFLX wording)
-        if keys != ["OFFSHORE", "CLOUD"]:
-            sys.exit(f"{as_of}: a disruption theme with no MNST reading is live ({keys}): decide its reading first")
+    elif keys == ["OFFSHORE", "CLOUD"]:      # (2010-2013) from CLOUD's live date: every live theme with its registered scope (the CB,
+                                              # UNH, CRM and NFLX wording)
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         assert h.get("cloud_note"), (as_of, "the vintage needs its CLOUD reading")
         why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (of the live themes, "
                f"{scopes}: {h['cloud_note']}, and Monster sells beverages, holding no on-premise hardware, storage, database or "
                "data-center business), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
+    else:      # (2014-2017) from ECOMMERCE's live date: each live theme read on the vintage 10-K's own words (its `theme_notes`)
+        read = {"CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+        if keys[0] != "OFFSHORE" or not set(keys[1:]) <= read or not h.get("theme_notes"):
+            sys.exit(f"{as_of}: a disruption theme with no MNST reading is live ({keys}): decide its reading first")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (of the live themes, "
+               f"{scopes}: " + "; ".join(h["theme_notes"][k] for k in keys[1:]) + "), so the watch list is empty and the 10-K's words "
+               "on competition stay here (the PEP obesity rule)")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.0f}bp YoY): "
             "what the energy drinks' growth leaves after selling, marketing and distribution")
 
@@ -339,7 +353,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     ids = (list(h["sources"]) + [facts["listing"]["source"]] + [p["source"] for p in prints]
            + [public[i - 1]["source"]] + ng_ids + split_ids + [x["source"] for x in bb]
-           + [n["source"] for n in renames] + [x["source"] for x in moved])
+           + [n["source"] for n in renames] + [x["source"] for x in moved]
+           + [x for p in prints for x in p.get("extra_sources", [])] + [x["source"] for x in succ])
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": ("Yahoo Finance daily prices, MNST (the HANS history) and S&P 500, truncated at AS_OF"
                                                               if symbol == "HANS" else "Yahoo Finance daily prices, MNST and S&P 500, truncated at AS_OF"),
@@ -355,7 +370,9 @@ def build(as_of, facts, raw, spx, engine, out):
     rev_text = (f"Net sales: {latest['sales_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
     seg = h["groups"]
-    share_gain = (f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, gross sales {h['prev_fy_gross_sales_growth']:+.1f}%, "
+    gsg = h["prev_fy_gross_sales_growth"]      # (2014-2017) None once the 10-K no longer prints gross sales
+    share_gain = (f"Franchise: {h['fy_label']} net sales {h['prev_fy_sales_growth']:+.1f}%, "
+                  + (f"gross sales {gsg:+.1f}%, " if gsg is not None else "gross sales n/r (not in the 10-K, a non-GAAP measure), ") +
                   f"gross margin {h['prev_fy_gross_margin']:.1f}%; {seg[0][0]} {seg[0][1] / sum(g[1] for g in seg) * 100:.0f}% of "
                   f"{h['groups_basis'].split()[0]} net sales; {latest['quarter'].split()[0]} net sales {latest['sales_pct']:+.1f}% YoY")
     cash_return = h["cash_return_text"]
@@ -455,7 +472,7 @@ THEME_SUMMARY        = {R(theme_summary)}
 KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
-'''
+''' + (f"ISSUER_NOTE     = {R(issuer_note)}\n" if issuer_note else "")
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
