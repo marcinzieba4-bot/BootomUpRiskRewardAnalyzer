@@ -51561,6 +51561,181 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md` (the 2018-2021 section): hypotheses, never inputs.
 
+### SBUX 2022-2026
+
+The owner asked for 2022-2026 ("same rules as before"), SBUX's last range; the code is branch `claude/admiring-rubin-al3jjp` at 46990731
+(SBUX 2008-2021 merged and re-checked), built on `claude/sbux-retro-2022-2026` in a new session without opening the 2008-2021 outcomes,
+SERIES.md or FINDINGS.md. A full-data batch: on 2026-12-04 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic
+client name ("BottomUpRetro research-bot"), and EDGAR full-text search (`efts.sec.gov`) answered too. The fact sheet only gains facts:
+`gen_sbux_2226.py` appends to the 2008-2021 sheet and asserts every earlier source, vintage, print, guide, dividend, split, one-off test,
+the rule-T block and every other earlier key unchanged (this range's readings go to keys of their own ending in `_2226`; `--check`
+reproduces the committed sheet byte for byte; it reads only the 2022-2026 filings and takes the 2008-2021 part from the committed sheet).
+256 weekly dates, 2022-01-07 to 2026-11-27 (the last date of the other 2022-2026 batches), none refused; the 733 models of 2008-2021
+rebuild byte-identical. Yahoo's SBUX series has no split or other factor from 2016 to the build date (the 2015 split is its last), so
+nothing new is encoded for prices.
+
+```bash
+python3 retro/tools/edgar.py fetch 829224 DIR --from 2022-01-01 --to 2026-11-27 --forms 8-K 10-K 10-Q 10-K/A 8-K/A
+python3 -I retro/generators/sbux/gen_sbux_2226.py DIR           # appends 2022-2026; --check compares with the committed sheet
+python3 -I retro/tools/verbatim.py DIR/checklist_sbux_2226.json  # 658/658
+python3 retro/build_sbux.py --weekly 2022-01-03 2026-11-27      # 256 dates (the week of 2021-12-31 is 2021's)
+python3 retro/generators/sbux/controls_sbux.py --from 2022-01-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27 --built
+python3 retro/generators/sbux/sens_sbux_2226.py SCRATCH
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c SBUX; done
+```
+
+Read, by the session's model directly with no delegated transcription: the five 10-Ks of FY2022-FY2026 (each reserves Item 6, so their
+statements of earnings, three years each; the MD&A's comparable store sales sentences and outlook paragraphs; Item 1's store summaries,
+the segment notes, cash flow statements, the equity statements' dividends, the competition, listing and dividend-policy sentences and
+every risk factor that names a live theme's words); the twenty earnings releases of Q1 FY22 to Q4 FY26 (statements of earnings, the
+quarter's and the year's reconciliations of GAAP to non-GAAP measures and their non-GAAP disclosure sections, the highlights'
+comparable store sales sentences, store data, balance sheets, every 'Financial Targets' and 'Guidance' section); the preliminary-results
+8-K of 2024-10-22; the 8-Ks of 2025-09-25, 2026-05-15 and 2026-09-24 (restructuring, Item 2.05), 2025-11-03 and 2026-04-02 (the Boyu
+Capital joint venture); every other 8-K of January 2022 to November 2026 by its item text (officer, director, meeting, debt offering,
+tender offer and credit-agreement 8-Ks: no target); the fifteen 10-Qs' MD&A (no outlook section, asserted). **Not read:** the conference
+calls and the targets they gave (fiscal 2022 to fiscal 2024), the 2022 Investor Day and the January 2026 Investor Day (not filed), the
+10-Qs' statements (each release prints the quarter), the proxy statements. Each source's date comes from EDGAR's acceptance time (every
+release after the close, so the next trading day, except Q4 FY23 (06:04 ET) and Q1 FY26 (07:46 ET), before the open, their own day;
+every 10-K after the close); the source ids are `SB119`-`SB149`. Decided on 2026-12-04, before any 2022-2026 model was built or any
+outcome computed:
+
+- **The company and the calendar.** Starbucks Corporation, Nasdaq: SBUX, on every date (each 10-K: "Formed in 1985, Starbucks
+  Corporation’s common stock trades on the Nasdaq Global Select Market (“Nasdaq”) under the symbol “SBUX.”"; no `company_names`). Every
+  fiscal year of the range has 52 weeks (the year ends of fiscal 2022-2026 dated from the Q4 releases that first state them); the Q4 FY22
+  print is a 13-week quarter against the 14-week Q4 FY21, as published (+3.3%; the release's "15% on a 13-week basis" for North America
+  in its note). The FY2026 10-K calls the stores "coffeehouses (previously referred to as “stores”)"; the Q4 FY26 release states
+  "comparable coffeehouse sales", read as the same measure.
+- **History: GAAP for fiscal 2022, the company's figures excluding listed one-offs from fiscal 2023** (the batch's deciding call). Fiscal
+  2022 stays GAAP ($2.83), as its non-GAAP measure ($2.96) still removes the "amortization expense of acquired intangible assets
+  associated with the acquisition of East China", the reading of fiscal 2015-2021. That amortization ends with fiscal 2022 (the Q1 FY23
+  release: "lapping amortization expenses"; Q4 FY23: "lapping prior year amortization expenses"), and from fiscal 2023 every line of every
+  release's reconciliation, quarter and year, is an item the company lists as non-recurring (restructuring and impairments, gains on sales
+  of assets and of the China retail operations, litigation settlements "not expected to recur", transaction, transition and transformation
+  costs, a discrete tax item from changes in indefinite reinvestment assertions; the transaction and integration line is zero or the
+  Seattle's Best Coffee sale's costs in fiscal 2023 and absent after: all asserted quarter by quarter). So the condition that made fiscal
+  2015-2022 GAAP is gone and the ACN rule decided in 2008 (the company's figure excluding listed one-offs, as for fiscal 2008-2014) applies
+  again: FY23 $3.54, FY24 $3.31, FY25 $2.13, FY26 $2.72 (GAAP $3.58, $3.31, $1.63, $2.21), each from the Q4 release that first prints it,
+  in every vintage that holds the year. Each year from the latest filing that reports it, the ten fiscal years to the latest one; each
+  10-K reserves Item 6, so its three statement years, the earlier years carried; no year of the range is restated (the five 10-Ks agree on
+  every year two of them print, and the FY2022 10-K's 2020-2021 equal the base FY2021 vintage, asserted). **One-off test** for fiscal 2022
+  (GAAP) on the Q4 FY22 release's listed items (the transaction and integration line, which holds the recurring amortization, left out,
+  as in 2014-2021): $(0.04) net, 1.4% of the year without them; no year near the tests.
+- **Quarters** on the same basis: GAAP to Q4 FY22, then the releases' non-GAAP operating income and EPS for both columns as each release
+  reconciles them (the 2008-2014 encoding, "where a release reconciles both columns"). The Q1-Q4 FY23 year-ago columns still remove the
+  East China amortization, as those releases reconcile them (noted on each print); Q1 FY25 reconciles nothing (no item listed, so GAAP).
+  Consolidated comparable store sales from each release's highlights sentence ("Global comparable store sales increased 13%", to a tenth
+  from Q2 FY26: "increased 6.2%"; the builder accepts a decimal from 2022, the only builder change to a check), the year's from the 10-K's
+  MD&A sentence, each Q4 release's full-year figure asserted against it. The Boyu Capital joint venture (agreed 2025-11-03, closed
+  2026-04-02: Starbucks China's retail operations a licensee from the Q3 FY26 release, its net gain excluded as a listed one-off) and the
+  2025-2026 restructurings are in the figures as published; the pending deal was text until it closed.
+- **Current-FY EPS: the latest fiscal-year EPS range's midpoint** after the last withdrawal of the field. Fiscal 2022-2024: every release
+  points to targets given on the call ("The company will discuss fiscal year 2022 financial targets during its Q1 FY22 earnings
+  conference call ...": `outlook_elsewhere`, no field, the existing reading), the Q3 FY22 release states "The company's guidance remains
+  suspended for the balance of this fiscal year." (`withdrawn`: nothing to void) and the Q1 FY23 release "Company Reaffirms 2023 Full
+  Year Guidance" (words of an unfiled guidance), so the last full year's EPS stands (FY21's $3.54, FY22's $2.83, FY23's $3.54); the
+  preliminary-results 8-K of 2024-10-22 is no print (the WM and WFC rule) but its fiscal 2024 EPS ("GAAP earnings per share is $3.31 ...
+  Non-GAAP earnings per share is also $3.31") is the year just ended's guide (the UPS rule) on the one date before the Q4 FY24 print, and
+  it suspends the fiscal 2025 guidance ("guidance will be suspended for the full fiscal year 2025": `withdrawn`, restated by the Q4 FY24
+  release), so FY24's $3.31 stands through fiscal 2025 and the Q4 FY25 release gives no fiscal 2026 target (FY25's $2.13 stands to
+  2026-01-23). Fiscal 2026: the non-GAAP ranges $2.15-2.40 (Q1 FY26, before the open of 2026-01-28), $2.25-2.45 and $2.55-2.65, the
+  company's figure excluding listed one-offs ("Certain projected non-GAAP financial measures cannot be reconciled to the most comparable
+  GAAP measure without unreasonable effort."; the first range assumes the China retail operations company-operated all year, as
+  published). Fiscal 2027 (a 53-week year): the Q4 FY26 release's projected reconciliation gives both, so the non-GAAP $3.15-3.25 (the
+  company's figure excluding restructuring and impairments, "slightly more than ten cents related to the 53rd week" in) is the guide and
+  the GAAP $3.07-3.17 is shown (`eps_gaap`).
+- **Forward revenue growth.** The next quarter's revenue guide where one is given: the 8-K of 2024-10-22's "consolidated net revenues
+  declined 3%" for the quarter just ended (the TMO rule, as for the 8-K of 2008-04-24; one date). Else the fiscal-year guide: fiscal 2026
+  "Consolidated net revenues roughly flat year over year" (Q2 FY26: 0%, the 'flat is 0' rule of SPGI, PG and AMD), its "growing at a
+  similar rate" to comparable sales "of 3% or greater" (Q1 FY26) a bound and "flat to slight growth" (Q3 FY26) words, so the 0% stands;
+  fiscal 2027 "decline by approximately 1%" (a point, 53 weeks with "approximately $700 million related to the 53rd week" in, as
+  published). Else the latest quarter's revenue growth (every date to 2026-04-28 but the one above). BASE adds the vintage's net buyback.
+- **The guided margin step:** only fiscal 2027's "Non-GAAP consolidated operating margin of 13.5% to 14.0%", a level (`op_margin_guide_pct`,
+  the fiscal 2010 encoding of a non-GAAP range), measured from the last full year's margin excluding listed one-offs (FY26 11.90%); fiscal
+  2026's "to slightly improve" is words and "greater than 11.0%" a bound. The vintages' last-year operating margin is GAAP for fiscal 2022
+  and excluding listed one-offs from fiscal 2023 (the Q4 releases' reconciliations), the pre-tax margin and tax rate GAAP.
+- **Dividends** from the filing that first states each rate: $0.53 a quarter (Q4 FY22 release), $0.57 (Q4 FY23), $0.61 (the 8-K of
+  2024-10-22: "approved an increase in the quarterly cash dividend from $0.57 to $0.61"), $0.62 (Q4 FY25), $0.63 (Q4 FY26); each
+  release's statement declares the rate first stated (asserted).
+- **Signals and thresholds unchanged:** the FY2007 10-K's four growth rates and the operating margin, rule T over fiscal 1998-2007
+  (frozen).
+- **Durability: DURABLE.** No FY2022-FY2026 10-K uses the word cyclical (asserted).
+- **Live themes, each read on the vintage 10-K's own words (`theme_reads`):** CLOUD: the FY2022-FY2024 10-Ks' one "cloud" is Starbucks'
+  own IT systems ("whether cloud-based or hosted in proprietary servers"), the FY2025-FY2026 10-Ks contain none; ECOMMERCE: the FY2023
+  10-K's one "e-commerce" is Starbucks' own channel; STREAMING, EV and CRYPTO: no 10-K contains their words; ENERGY_TRANSITION: the
+  greenhouse words are operating-cost regulation, no reserves or refinery; **GENAI** (live 2022-11-30): the FY2023-FY2026 10-Ks' artificial
+  intelligence words are Starbucks' own tools and its cyber, regulatory and reputational risks (the FY2024 10-K: "fictitious media content
+  (such as content produced by generative artificial intelligence or bad actors)"): a coffee retailer sells none of the products the
+  scope names, so out of scope. **GLP1** (live 2023-08-08; scoped to snacks and beverages): off the watch list on the FY2022 and FY2023
+  10-Ks, whose only health words are "there is increasing consumer awareness of health risks, including obesity" (a reputational risk,
+  not a weight-loss drug: the PEP GLP1 rule); **on the watch list, company-acknowledged with no market read, from the FY2024 10-K
+  (2024-11-21)**, under "Evolving consumer preferences and tastes, as well as adverse public or medical opinions about the health effects
+  of consuming our products, may adversely affect our business.": "Changes in diet (whether due to changes in consumer behavior and eating
+  habits, use of weight-loss drugs, or other factors) could also influence the demand for our offerings ...", each 10-K's wording replacing
+  the last (FY2025: "use of weight-loss drugs"; FY2026: "widespread use of targeted weight-loss medications"). New in `build_sbux.py`
+  (`glp1_acknowledged`, the PEP encoding): text only, as the SBUX engine has no theme factor; 106 dates carry it.
+- **Anachronism list:** Reinvention Plan (2022-06-06), Oleato (2023-05-03), Triple Shot Reinvention (2024-01-11), Back to Starbucks
+  (2024-10-23), Green Apron Service (2025-07-03) and Boyu Capital (2025-11-04) join `taxonomy_eras.json`, each dated from the earliest
+  EDGAR full-text search hit under CIK 829224 (sorted by filing date, by its acceptance time); no model of any ticker contains any of them.
+- **Adds nothing:** the store, comparable store sales, net new coffeehouse (the 8-K of 2026-09-24's ~440), capital expenditure and
+  restructuring-charge estimates, the 10-Ks' MD&A outlook sentences (words), the repurchase program's suspension and resumption, the
+  2026 tender offers and debt 8-Ks, the officer, director and meeting 8-Ks.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 256 dates.** Its year check warns on 28 dates, all false: the quoted fiscal-year labels of the outlook words in November and December (fiscal 2023 in the Q4 FY22 release on 9 dates, fiscal 2024 in the Q4 FY23 release and the FY2023 10-K on 9, fiscal 2025 in the 8-K of 2024-10-22 and the Q4 FY24 release on 10).
+- **Generator:** every figure is read from its own labelled row (each identity asserted: the five 10-Ks agree on every year two of them
+  print, the FY2022 10-K's 2020-2021 equal the base vintage, each Q4 release's year against the 10-K that follows, each year-ago revenue,
+  GAAP EPS and non-GAAP EPS and operating income against the year-ago release, each release's full-year comparable store sales against
+  the 10-K, every reconciling line from fiscal 2023 a listed one-off, the fiscal 2022 reconciliation adding up, each release's declared
+  dividend); 658 strings checked word for word against their own filings (658/658); `--check` regenerates the sheet byte for byte.
+- **Controls** (`controls_sbux.py`, unchanged): each print's revenue and quarter EPS, each Q4 print's full-year EPS, each vintage's last year, each fiscal-year EPS range (the 8-K of 2024-10-22's estimate among them), the fiscal 2026 and fiscal 2027 revenue guides, the Q4 FY24 quarter guide, the fiscal 2027 margin level, each withdrawal and each dividend rate: 47 controls, none changes an earlier date, 46 change dates from their publication on, 1 inert (the 8-K of 2024-10-22's fiscal 2025 suspension undone: the Q4 FY24 release restates it before any fiscal 2025 date, and no fiscal 2025 figure was ever filed).
+- **Scans:** `leak_scan.py`: 0 hits in 182,870 (model, later token) pairs; the positive control finds the latest print's own token in all
+  256 models. `forward_refs.py`: 11 hits in 91 facts, each a guide's own fiscal-year label (fiscal 2023 to fiscal 2027 in the releases',
+  the 8-K's and the 10-Ks' outlook words). A first draft's FY2022 vintage note carried the whole range's EPS-basis words (the fiscal 2023
+  releases' "lapping" sentences and the FY2023-FY2026 figures): `forward_refs.py` caught it, and each vintage now cites only what was
+  public by its 10-K, before any outcome. `selftext.py` (with `--allow GLP "PEP GLP"`, a theme name and a method reference): 3 misses in
+  1,275 tokens against 89 dated filings, none a leak: the Q1 FY22 print's previous-quarter revenue $8,146.7M and the Q2 FY22 print's
+  next-print month 'July' (both from the 2021 filings of an earlier batch, not in this download) and 'Kraft' in the FY2022 vintage's
+  carried note on FY2013 (the 2013 filings).
+- **Regression:** the 733 models of 2008-2021 rebuild byte-identical after every builder change.
+- **Firewall** (after the build was committed, before any outcome): @FIREWALL@ The SBUX plants gain, for this range, the later vintage's
+  GENAI and GLP1 readings and a planted GLP1 acknowledgement (`firewall.py`, the SBUX block only). The cutoffs are: `2022-01-01 2022-02-02
+  2022-05-04 2022-08-03 2022-11-04 2022-11-21 2022-11-30 2023-02-03 2023-05-03 2023-08-02 2023-08-08 2023-11-02 2023-11-20 2024-01-31
+  2024-05-01 2024-07-31 2024-10-23 2024-10-31 2024-11-21 2025-01-29 2025-04-30 2025-07-30 2025-09-25 2025-10-30 2025-11-04 2025-11-17
+  2026-01-28 2026-04-03 2026-04-29 2026-05-15 2026-07-30 2026-09-24 2026-10-30 2026-11-13 2026-11-28` (every print, 10-K and 8-K date of
+  the range, the two themes' live dates and the range's ends).
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 203, FAIR 34, CHEAP 19 of 256 dates; AVOID 188, WATCHLIST 47, ACCUMULATE 21.** CHEAP and FAIR through July 2022 (FY21's $3.54
+  standing as fiscal 2022's estimate), RICH on 70 dates from the Q3 FY22 print to 2023-12-01 (FY22's $2.83, then FY23's $3.54 standing),
+  FAIR and RICH alternating through fiscal 2024 (one CHEAP date, 2024-07-26), RICH on the 115 dates from 2024-08-16 to 2026-10-23 (FY24's
+  $3.31, then FY25's $2.13 and the fiscal 2026 non-GAAP ranges), then FAIR and
+  RICH on FY2027E's $3.20.
+- **The watch list** holds GLP1 (company-acknowledged, text only) on the 106 dates from 2024-11-21.
+
+How far each call moves the classes (the 256 dates rebuilt with one encoding changed and classified offline; no outcome consulted;
+`sens_sbux_2226.py`): **a five-year P/E window is the largest** (70 classes, 75 tiers); the frozen signals at XBULL move 50 classes, at
+BEAR 37. Of this batch's own readings, **GAAP throughout** (FY2023-FY2026 history, Q4 years and prints at GAAP, the non-GAAP-only fiscal
+2026 ranges unused, fiscal 2027 at its GAAP range with no margin level) moves 13 classes and 9 tiers, the history alone at GAAP 11, the
+prints alone at GAAP 8; FY2022 at its non-GAAP $2.96 2; no guided step for fiscal 2027 2; the fiscal 2026 non-GAAP ranges unused 0, the
+fiscal 2026 'roughly flat' unread 0, the preliminary 8-K of 2024-10-22 unused as a guide 0.
+
+Judgement calls that could carry hindsight:
+- the EPS basis switch: fiscal 2022 at GAAP, fiscal 2023-2026 at the company's non-GAAP figures because the recurring amortization ended
+  and every later reconciling line is a listed one-off (GAAP throughout moves 13 classes); the restructuring, transformation and
+  litigation lines read as one-offs, as the company lists them, through three restructuring plans in two years;
+- the FY2023 prints' year-ago non-GAAP columns as each release reconciles them (they still remove the amortization);
+- the fiscal 2026 non-GAAP EPS ranges and the fiscal 2027 non-GAAP range and margin level used as the company's figures excluding
+  one-offs (0 and 2 classes); 'roughly flat' read as 0%, 'flat to slight growth' as words;
+- the preliminary 8-K of 2024-10-22 read as guides for the quarter and the year just ended (0 classes), and the two suspensions read
+  by the existing `withdrawn` rule though no figure was ever filed to withdraw;
+- GLP1 on the watch list from the FY2024 10-K, GENAI, CLOUD, ECOMMERCE and the others out of scope for a coffee retailer (text only:
+  the SBUX engine has no theme factor);
+- the signals, still the FY2007 10-K's risk-factor growth rates, chosen in 2008 by a builder who knows the decade that followed;
+- the parts of the filings listed above as not read (every fiscal 2022-2024 target and the 2022 and 2026 investor days were given only
+  on calls or in unfiled presentations, so those years rest on the last full year's EPS).
+
+The hindsight results are in `staging/retrospective/SBUX/FINDINGS.md` (the 2022-2026 section): hypotheses, never inputs.
+
 ## BMW (Bayerische Motoren Werke Aktiengesellschaft): the sixty-fourth ticker, in staging, built from 2016-03-18 (2008-2017 requested; every date before refused: data reachability)
 
 The BMW series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

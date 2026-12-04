@@ -2284,7 +2284,7 @@ touching either directory.
   XBULL or BEAR move 127-130 classes, a five-year window 119, FY2020 at GAAP 24, FY2008 at a derived $1.86 20, ASC 606 unadopted 6;
   verbatim 456/456, controls 47 (3 inert, 0 earlier), forward references 0, self-text 0 misses, firewall 0 changes at 38 cutoffs;
   built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "MNST 2018-2021").
-  SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2021-12-31 so far),
+  SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2026-11-27 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
   machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to
   September 30, each year end from the 10-Ks' own words; 53-week fiscal 1999 and 2004 as published); prices as traded (Yahoo's 2015
@@ -2361,7 +2361,27 @@ touching either directory.
   STREAMING, ENERGY_TRANSITION, EV and CRYPTO read on each 10-K's words and out of scope (`theme_reads`, text only); Global Coffee Alliance,
   Growth at Scale, Starbucks Pickup and Trade Area Transformation join the anachronism list; RICH 98, CHEAP 74, FAIR 37 of 209 dates; the
   signals at XBULL move 86 classes, at BEAR 61; verbatim 435/435, controls 63/63 (0 earlier changes), firewall 0 changes at 35 cutoffs;
-  built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "SBUX 2018-2021").
+  built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "SBUX 2018-2021"). From 2022 (a full-data
+  batch, `gen_sbux_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged; SBUX's last range): 256 dates,
+  2022-01-07 to 2026-11-27 (the last-date rule), none refused, no Yahoo factor; the FY2022-FY2026 10-Ks reserve Item 6, so three statement
+  years per vintage, the rest carried (no restatement); fiscal 2022 at GAAP $2.83 (its non-GAAP measure still removes the East China
+  amortization), and from fiscal 2023, the amortization ended and every reconciling line a listed one-off (asserted quarter by quarter), the
+  company's non-GAAP figures, the ACN rule decided in 2008 applying again (FY23 $3.54, FY24 $3.31, FY25 $2.13, FY26 $2.72 against GAAP
+  $3.58, $3.31, $1.63, $2.21; the prints from Q1 FY23 and the EPS guides likewise; the batch's deciding call, GAAP throughout moving 13
+  classes); the fiscal 2022-2024 targets were given on calls only (`outlook_elsewhere`), the Q3 FY22 release's and the 8-K of 2024-10-22's
+  suspensions read by the existing `withdrawn` rule, that preliminary 8-K's Q4 FY24 revenue and fiscal 2024 EPS guides of the quarter and
+  year just ended (the TMO and UPS rules), so the last full year's EPS stands to the Q1 FY26 release's non-GAAP $2.15-2.40 (then $2.25-2.45,
+  $2.55-2.65), fiscal 2026 revenue 'roughly flat' (0%), and fiscal 2027's non-GAAP $3.15-3.25 (GAAP $3.07-3.17 shown), revenue down about
+  1% and a non-GAAP operating margin of 13.5% to 14.0% (a guided level); comparable sales to a tenth from Q2 FY26 (a builder check
+  widened); the Boyu Capital China joint venture (closed 2026-04-02) and three restructurings in the figures as published; dividends $0.53
+  to $0.63 a quarter from the filing that first states each; DURABLE; GENAI out of scope (the 10-Ks' AI words are Starbucks' own tools and
+  risks), GLP1 on the watch list, company-acknowledged, from the FY2024 10-K's "use of weight-loss drugs" (the PEP GLP1 rule,
+  `glp1_acknowledged`, text only), the other themes out of scope on each 10-K's words; Reinvention Plan, Oleato, Triple Shot Reinvention,
+  Back to Starbucks, Green Apron Service and Boyu Capital join the anachronism list; RICH 203, FAIR 34, CHEAP 19 of 256 dates; a
+  five-year window moves 70 classes, the signals at XBULL 50 and at BEAR 37; verbatim 658/658, controls 47 (1 inert, 0 earlier changes),
+  firewall @FW@; a first-draft text leak (the fiscal 2023-2026 basis words in the FY2022 vintage's note) was caught by `forward_refs.py`
+  and fixed before any outcome; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
+  "SBUX 2022-2026").
   BMW (Bayerische Motoren Werke Aktiengesellschaft, Xetra: BMW, Yahoo BMW.DE), the sixty-fourth ticker, sits in `staging/retrospective/BMW` (2016-03-18 to 2026-11-27; 2008-2017 requested, then 2018-2021 and 2022-2026),
   the first ticker without SEC filings: its facts come only from the reports BMW Group's Company Reports page lists, downloaded with a
   headless browser, converted with `retro/tools/pdf2text.py` (new) and checked word for word (153/153); each report is dated by BMW's
