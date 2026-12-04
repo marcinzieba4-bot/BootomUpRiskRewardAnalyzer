@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "VMC",
+ "as_of": "2009-07-24",
+ "computed": "2026-12-04",
+ "data_source": "Yahoo Finance daily closes + dividends (VMC, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2010-01-22",
+   "price": 47.06,
+   "dividends": 0.5,
+   "total_return_pct": 0.1,
+   "benchmark_total_return_pct": 12.5,
+   "excess_pct": -12.4,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2010-07-23",
+   "price": 46.21,
+   "dividends": 1.0,
+   "total_return_pct": -0.6,
+   "benchmark_total_return_pct": 14.7,
+   "excess_pct": -15.4,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2011-07-22",
+   "price": 35.85,
+   "dividends": 2.0,
+   "total_return_pct": -20.3,
+   "benchmark_total_return_pct": 41.9,
+   "excess_pct": -62.2,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2012-07-24",
+   "price": 42.73,
+   "dividends": 2.28,
+   "total_return_pct": -5.2,
+   "benchmark_total_return_pct": 44.0,
+   "excess_pct": -49.2,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2009-09-16",
+   "price": 60.65
+  },
+  "low": {
+   "date": "2011-07-18",
+   "price": 34.93
+  },
+  "max_drawdown_pct": -42.4,
+  "return_to_avg_price_m12_m24_pct": -14.0
+ },
+ "scenario_landing_2y": "BULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": true
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "CYCLICAL",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Vulcan: aggregates quasi-monopoly; infrastructure funding",
+   "reviewed": "2026-09-22"
+  }
+ }
+}

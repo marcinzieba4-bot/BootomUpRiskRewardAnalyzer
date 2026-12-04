@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  VMC  ·  Vulcan Materials Company  ·  $68.20  ·  RETROSPECTIVE as of 2008-08-07
+  Signal: ◐ WATCHLIST   Ratio B: 1.20x   Adj gap: -0.50  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2008-08-07; latest print Q2 2008 (2008-08-06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2008E revenues, USD bn  →  FY2010E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2008E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aggregates                $     2.8  $   2.8  $   3.1      +0.0      +0.3
+    +1.6% revenues in FY07
+  Asphalt mix and Concrete  $     0.9  $   0.9  $   1.0      +0.0      +0.1
+    +0.6% revenues in FY07
+  Cement                    $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    new in FY07 (no prior year)
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     3.7  $   3.7  $   4.1      +0.0      +0.4
+  FY2008E = FY07 $3.09B × (1 + 19.7%: no FY08 revenue guide, Q2 2008 net sales growth as reported, applied to the year (no FY08 revenue guide)); split pro rata to FY07 segment net sales before intersegment eliminations (the FY2007 10-K's segment note)
+  Q2 2008 (2008-08-06): net sales $0.97B +19.6%; aggregates shipments -6.1%, aggregates price +8.4%;
+  gross margin 25.39% (-992.0bp); pre-tax margin 21.19% (-482.0bp); EPS $1.27 vs $1.46
+  Activity: net sales $966.0M vs $807.8M a year earlier (+19.6%) (Florida Rock in from 2007-11-16, as published); aggregates shipments 59.2M tons vs 63.1M (-6.1%), freight-adjusted aggregates price $10.02 vs $9.24 (+8.4%); gross margin 25.39% of net sales (-992bp), earnings from continuing operations before income taxes $204.7M, a 21.19% pre-tax margin (-482bp); EPS diluted from continuing operations $1.27 vs $1.46
+  FY08: no revenue or margin guide (BASE takes Q2 2008 net sales growth as reported, +19.6%); EPS from continuing operations $3.05 from the Q2 2008 release: 'Consolidated earnings from continuing operations should be in the range of $2.85 to $3.25 per diluted share.'; components, display only (the XOM production and MSFT segment rules): 'We now estimate full year aggregates shipments, including Florida Rock operations for the full year, to be down 2 to 5 percent versus the prior year.'
+
+  FY2008E EPS check:  $3.7B × 21.6% pre-tax × (1−30.6%) ÷ 0.111B  =  $4.99  (FY2008E: EPS guide from continuing operations, the Q2 2008 release's $2.85-3.25, midpoint = $3.05)
+  FY2010E BEAR check: $3.7B × 21.6% ÷ 0.110B  =  $5.02  (scenario $2.65)
+  FY2010E BULL check: $4.1B × 22.0% ÷ 0.110B  =  $5.67  (scenario $4.39)
+  Every 1pp of pre-tax margin ≈ $0.23 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aggregates shipments growth        -23.0%   ≥-8.0%    ≥6.0%   ≥33.0%     -6.1%  ◦ BASE  ██░░
+  Aggregates price growth             +2.0%    ≥3.0%    ≥3.0%   ≥15.0%     +8.4%  ▲ BULL  ███░
+  Net sales growth                   -22.0%   ≥-8.0%    ≥7.0%   ≥33.0%    +19.6%  ▲ BULL  ███░
+  Gross margin change               -1180.0bp  ≥-600.0bp  ≥-30.0bp  ≥360.0bp  -992.0bp  ⚠ BEAR  █░░░
+  Pre-tax margin change             -1190.0bp  ≥-620.0bp  ≥-40.0bp  ≥480.0bp  -482.0bp  ◦ BASE  ██░░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   2.70 / 4.00  (back-solved from $68 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 2.20  →  Gap -0.50  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY07 revenue +1.6%; Q2 aggregates shipments -6.1%, aggregates price +8.4%, gross margin 25.39% (-992bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.4x FY08E vs a 19.0x 10-yr median (90th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY08 revenue guide, Q2 2008 net sales growth as reported +19.6% vs a 6.1% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY07 free cash flow $0.23B, dividend $1.96 a year, purchases of common stock $4.8M in 2007 (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aggregates shipments growth          -6.1%    -23.0%  -16.9%  Construction volumes keep falling
+  Aggregates price growth              +8.4%     +2.0%   -6.4%  Pricing gives way to lower volumes
+  Net sales growth                    +19.6%    -22.0%  -41.6%  Volumes and prices both turn against it
+  Gross margin change               -992.0bp  -1180.0bp  -188.0bp  Fixed plant costs on lower volumes
+  Pre-tax margin change             -482.0bp  -1190.0bp  -708.0bp  Interest and charges as volumes fall
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover const…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$54  (model)  /  $42 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: Aggregates shipments growth went from -4.3% (Q1 2008) to -6.1% (Q2 2008);
+  the bear case needs the aggregates price (+8.4% now) and net sales
+  (+19.6% now) to give way as well. Aggregates pricing has held through volume declines before; the bear needs
+  price, volume and the fixed-cost margin to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.05  (FY2008E: EPS guide from continuing operations, the Q2 2008 release's $2.85-3.25, midpoint = $3.05)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 1998 12.7x, 1999 15.0x, 2000 16.7x, 2001 16.9x, 2002 14.2x, 2003 12.6x, 2004 16.7x, 2005 15.8x, 2006 13.9x, 2007 16.6x, 2008 16.5x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $46/share
+  Current $68 vs Updated EPP $46:  +49%  ⚠ far above floor — large drawdown room
+  Bear $42 vs Updated EPP $46:  -8%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aggregates shipments growth                 -8.0       -1.9   BASE floor (vs -6 now)
+  Aggregates price growth                      3.0       -5.4   BASE floor (vs +8 now)
+  Net sales growth                            -8.0      -27.6   BASE floor (vs +20 now)
+  Gross margin change                       -600.0     +392.0   BASE floor (vs -992 now)
+  Pre-tax margin change                     -620.0     -138.0   BASE floor (vs -482 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.05 × (1+17.9%)² = $4.24
+  At 19x P/E (conservative):  $81/share
+  + Cumul. dividends (2yr):  +$4.04/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $81  (▲12 from $68)
+  Conservative total return:  +24% over 2yr  = +12%/yr
+
+  17.9% EPS growth is what is left once the premium multiple (22.4x)
+  mean-reverts to 19x. Breakeven at 19x needs FY2010E EPS of $3.38,
+  i.e. 5.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $49.39  –  $100.71  (at 37th pct of range)
+  Annual dividend:      $1.96/share  (yield 2.9%)
+  Realized vol (1yr):   44% annualized
+  Beta vs broad market: 1.51
+  1-sigma range (1yr):  $38  –  $98  ($68 ± 44%)
+  2-sigma range (1yr):  $8  –  $129
+  ────────────────────────────────────────────────────────────
+  Bear $42 requires:  ~0.9σ price move  (within normal vol range)
+  A construction aggregates producer with a 1.5 beta: the stock is +35% off its July
+  low while Aggregates shipments growth went from -4.3% (Q1 2008) to -6.1% (Q2 2008).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.65  15.7x  $     42    14.7%      6.0%    +8.7pp  EPS -6.8%/yr (worst year FY98-FY07, capped at 0%); P/E to its 10th pct
+  BASE        4.39  19.0x  $     83    51.3%     20.8%   +30.4pp  EPS +19.9%/yr (Q2 net sales + margin + buyback); P/E at its 10-yr median
+  BULL        4.39  20.6x  $     90    28.6%     61.6%   -32.9pp  EPS +19.9%/yr (FY98-FY07 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       5.80  22.3x  $    129     5.4%     11.6%    -6.2pp  EPS +37.9%/yr (best 2-yr run FY98-FY07, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $81  /  Market EV: $90  /  Current: $68
+  Conservative EV (2yr, ④): $81 + $4.04 divs = $85 total value
+  Downside (→ Bear $42): 38.4%   Upside (→ Bull $90): 32.0%   Ratio B 1.20x  →  ◐ WATCHLIST
+
+  To earn the 15%/yr hurdle from $68 the market needs $90 in two years —
+  above the BULL case. That is a market composite of 2.70 against a model
+  read of 2.20: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.20x     +49%    -0.50  OVERVALUED / WATCHLIST
+  Multiples one band richer (p25/p75/p90/max)     0.78x     +49%    -0.04  FAIRLY VALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     1.97x     +49%    -0.87  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.02x     +49%    -0.32  MODESTLY OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          1.42x     +49%    -0.64  OVERVALUED / WATCHLIST
+  Structural read +0.30 (bullish SCA)             1.20x     +49%    -0.20  MODESTLY OVERVALUED / WATCHLIST
+  EPP P/E +3 turns (softer floor)                 1.20x     +24%    -0.40  MODESTLY OVERVALUED / WATCHLIST
+  Hurdle 10%/yr instead of 15%                    1.20x     +49%    -0.06  FAIRLY VALUED / WATCHLIST
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (early November) — the next read on aggregates shipments (-6.1% now) and price (+8.4% now)
+  (2) Margins — gross -992.0bp and pre-tax -482.0bp in Q2 2008: volumes against fixed plant costs, energy and interest
+  (3) The FY08 outlook — EPS from continuing operations $3.05 (the Q2 2008 release's $2.85-3.25, midpoint); no revenue or margin guide
+  (4) Free cash flow — FY07 net cash provided by operating activities $708.1M less purchases of property, plant and equipment $483.3M (the statement of cash flows)
+  (5) Capital return at 22x — purchases of common stock $4.8M in 2007 (the statement of cash flows): management's own read of the multiple
+  ◐ WATCHLIST  |  EPP floor $46  |  ADD below ~$71  |  TRIM above $90
+════════════════════════════════════════════════════════════════════════
+

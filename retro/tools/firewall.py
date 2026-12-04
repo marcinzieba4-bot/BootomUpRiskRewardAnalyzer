@@ -105,6 +105,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2021-03-01 BMW          # BMW 2018-2021: also a planted outlook base, bound and revision, EV event, EV words and CRYPTO reading
     python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
     python3 retro/tools/firewall.py 2010-01-01 ETR          # the ETR series (Entergy Corporation) in staging/retrospective (retro/README.md, "ETR")
+    python3 retro/tools/firewall.py 2010-01-01 VMC          # the VMC series (Vulcan Materials Company) in staging/retrospective (retro/README.md, "VMC")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -400,7 +401,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "BMW": "staging/retrospective/BMW",
           "AWK": "staging/retrospective/AWK",
           "ETR": "staging/retrospective/ETR",
-          "EIX": "staging/retrospective/EIX"}[TICKER]
+          "EIX": "staging/retrospective/EIX",
+          "VMC": "staging/retrospective/VMC"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
 # absurd values for every field the builder reads from a print
@@ -752,6 +754,12 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                     next_print="PLANTED", rows={"organic": "PLANTED -60%", "volume": "PLANTED -60%"},
                     raw=dict(sales_m=4, sales_prior_m=10, gm_m=1, gm_prior_m=5, oi_m=-2, oi_prior_m=5, eps_q=0.01, eps_q_prior=9.99,
                              dil_sh_m=1.0, org_pct=-60, vol_pct=-60, sales_pct_stated=-60)),
+         "VMC": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                     vol_pct=-60.0, price_pct=-60.0, gm=1.0, gm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
+                     diluted_shares_m=1.0, sales_note="PLANTED", seg_note="PLANTED", margin_note="PLANTED", eps_note="PLANTED",
+                     next_print="PLANTED", rows={"PLANTED": "PLANTED"}, components=["PLANTED"],
+                     raw=dict(ns_m=4, ns_prior_m=10, gp_m=1, gp_prior_m=5, pti_m=-2, pti_prior_m=5, eps_q=0.01, eps_q_prior=9.99,
+                              dil_sh_m=1.0, tons_k=4, tons_prior_k=10, price=0.4, price_prior=1.0, price_pct_stated=None)),
          "IBM": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
                      sales_cc_pct=-60.0, gs_pct=-60.0, sw_pct=-60.0, gm=1.0, gm_bp=-999.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01,
                      eps_q_prior=9.99, diluted_shares_m=1.0, sales_note="PLANTED", seg_note="PLANTED", margin_note="PLANTED",
@@ -3472,6 +3480,38 @@ try:
                            "margin_note": "PLANTED", "gross_margin": 1.0, "tax_rate": 0.99, "tax_note": "PLANTED", "sales_growth": -60.0,
                            "note": "PLANTED"}
         f["prints"].append(q4)
+    if TICKER == "VMC":    # a later vintage whose every text and figure the models quote is planted, excluding a year; a later EPS range,
+                           # withdrawal and words for every year guided before CUTOFF and for the cutoff's year and the next; a later Q4
+                           # print with absurd full-year actuals for the year after the latest vintage; a later split, listing and
+                           # successor issuer (VMC 2008-2009)
+        v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_op_margin=-50.0,
+                 prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
+                 tax_note="PLANTED", prev_fy_sales_growth=-60.0, gross_margin=1.0, fcf_b=99.0, fcf_label="PLANTED", fcf_note="PLANTED",
+                 cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", margin_signal_name="PLANTED",
+                 kind_text="PLANTED", pe_window_start="2099-01-01", why="PLANTED",
+                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"},
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
+                 eps_sources={**v["eps_sources"], "2099": last["source"]}, revenue_sources={**v["revenue_sources"], "2099": last["source"]},
+                 shares_sources={**v["shares_sources"], "2099": last["source"]})
+        f["guides"] = []           # the generic plant's guide: fields this builder refuses (it is never read)
+        for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            base = {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "quote": "PLANTED $0.01 $0.02"}
+            f["eps_guides"].append({**base, "kind": "range", "eps_guide": [0.01, 0.02]})
+            f["withdrawals"].append(dict(base))
+            f["guide_words"].append({"fy": y, "published": later, "source": last["source"], "quote": "PLANTED"})
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=max(int(y) for y in v0["eps_normalized"]) + 1, q=4,
+                  published=(dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat())
+        q4["fy_actual"] = {"fy": q4["fy"], "fy_label": "FY99", "eps": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0, "margin": -50.0,
+                           "margin_note": "PLANTED", "gross_margin": 1.0, "tax_rate": 0.99, "tax_note": "PLANTED", "sales_growth": -60.0,
+                           "note": "PLANTED"}
+        f["prints"].append(q4)
+        f["splits"].append({"effective": later, "published": later, "ratio": 9.0, "label": "PLANTED", "note": "PLANTED"})
+        f["listings"].append({"symbol": "PLANTED", "exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
+                              "note": "PLANTED"})
+        f["successor_issuers"].append({"published": later, "source": last["source"], "quotes": ["PLANTED"], "note": "PLANTED"})
     if TICKER == "UPS":    # a later vintage whose every text and figure the models quote is planted, a later EPS guide (a range and words)
                            # for every year guided before CUTOFF and for the cutoff's year and the next, a later Q4 print with absurd
                            # full-year actuals for the year after the latest vintage, and a later restatement of the last print before
