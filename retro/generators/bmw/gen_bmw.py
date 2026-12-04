@@ -1482,8 +1482,8 @@ def main():
         bb = A["shares_bought_back_k"]
         v = {"published": sources[sid]["published"], "source": sid, "kind": "annual report", "fy_label": f"FY{last % 100:02d}",
              "eps_normalized": eps, "eps_excluded": excluded,
-             "eps_basis": ("earnings per share of common stock (from the BMW Group Report 2025, 'ordinary share') as the report's 'BMW "
-                           "Group in Figures' prints it (basic, which the notes state equals diluted)"),
+             "eps_basis": ("earnings per share of common stock" + (" (the report's 'ordinary share')" if last >= 2025 else "")
+                           + " as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)"),
              "revenue_eur_b": rev, "diluted_shares_m": shares,
              "normalization": (f"IFRS earnings per share of common stock, {ys[0]}-{last} from the {last} report's five-year table"
                                + (f"; {', '.join(carried)} carried from the {prev['fy_label']} vintage ({prev['source']}), which the "

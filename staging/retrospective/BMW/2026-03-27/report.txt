@@ -1,0 +1,157 @@
+
+════════════════════════════════════════════════════════════════════════
+  BMW  ·  Bayerische Motoren Werke Aktiengesellschaft  ·  €77.78  ·  RETROSPECTIVE as of 2026-03-27
+  Signal: ✕ AVOID   Ratio B: 2.01x   Adj gap: +0.11  [FAIRLY VALUED]
+  Point-in-time: 3 sources, latest published 2026-03-27; latest print Q4 2025 (2026-03-12)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, EUR bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Automotive                € 108.035  €108.035  €116.740    +0.000    +8.705
+    -5.9% revenues in 2025
+  Motorcycles               €   2.888  € 2.888  € 3.121    +0.000    +0.233
+    -2.4% revenues in 2025
+  Financial Services        €  36.582  €36.582  €39.529    +0.000    +2.947
+    +3.2% revenues in 2025
+  Other Entities            €   0.011  € 0.011  € 0.012    +0.000    +0.001
+    -14.3% revenues in 2025
+  Eliminations              € -24.873  €-24.873  €-26.877    +0.000    -2.004
+    +11.2% revenues in 2025
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     € 122.643  €122.643  €132.525    +0.000    +9.882
+  FY2026E = FY25 €133.453B × (1 − 8.1%: no FY26 revenue guide in numbers, Q4 2025 Group revenues as reported, applied to the year); split pro rata to 2025 segment revenues (Automotive, Motorcycles, Financial Services, Other Entities, Eliminations), € bn
+  Q4 2025 (2026-03-12): revenues €33.454B -8.1%; automobile deliveries -4.1%, Financial Services pre-tax +44.1%;
+  Automotive EBIT margin 3.75% (-172.9bp); pre-tax margin 6.52% (+72.2bp); EPS €2.92 vs €2.41 (common stock)
+  Activity: Group revenues €33,454M vs €36,416M; automobile deliveries 667,947 vs 696,697; Automotive EBIT €1,139M on €30,393M; Financial Services profit before tax €565M vs €392M; Group profit before tax €2,180M vs €2,110M (the year less the nine months: Report 2025 (the year and its prior year) less the Quarterly Statement to 30 September 2025's nine-month columns; quarter EPS the year's less the nine months' (display only))
+  FY26 outlook (BM42): Group profit before tax and deliveries in words (no field); Automotive EBIT margin 'EBIT margin for the Automotive segment is expected to be in the range of 4% to 6%': the guided step from FY25's 5.32% to the 5.0% midpoint
+
+  FY2026E EPS check:  €122.643B × 7.7% pre-tax × (1−27.2%) ÷ 0.607B  =  €11.28  (FY2026E: no EPS guide, FY25's €11.89 (common stock) stands)
+  FY2028E BEAR check: €122.643B × 7.7% ÷ 0.596B  =  €11.48  (scenario €5.14)
+  FY2028E BULL check: €132.525B × 8.1% ÷ 0.596B  =  €13.05  (scenario €12.24)
+  Every 1pp of pre-tax margin ≈ €1.47 EPS ≈ €10/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Automobile deliveries              -29.0%  ≥-10.0%    ≥8.0%   ≥14.0%     -4.1%  ◦ BASE  ██░░
+  Financial Services pre-tax profit   -31.0%  ≥-13.0%    ≥5.0%   ≥15.0%    +44.1%  ★ XBULL  ████
+  Revenue growth                     -22.0%   ≥-5.0%   ≥12.0%   ≥19.0%     -8.1%  ⚠ BEAR  █░░░
+  Automotive EBIT margin change     -210.0bp  ≥-140.0bp  ≥-70.0bp  ≥20.0bp   -32.0bp  ▲ BULL  ███░
+  Group pre-tax margin change       -1270.0bp  ≥-630.0bp  ≥20.0bp  ≥720.0bp   +72.2bp  ▲ BULL  ███░
+  EV shift: net effect on BMW's profit pool   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.55 / 4.00
+  Market composite:   2.53 / 4.00  (back-solved from €78 + 15% hurdle)
+  SCA adjustment:    +0.09  ·  EPP-distance adj +0.00  →  Adj composite 2.64  →  Gap +0.11  [FAIRLY VALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenues -6.3%; Q4 deliveries -4.1%, Automotive EBIT margin 3.8%  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 6.5x FY26E vs a 7.1x 10-yr ex-FY22 median (35th percentile of its own range)  (+0.25 × 25%  =  +0.062)
+    -  Growth vs own history: no FY26 revenue guide in numbers, Q4 2025 Group revenues as reported -8.1% vs a 4.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY25 Automotive free cash flow €3.24B, dividend €4.40 a share of common stock (proposed for 2025); shares bought back held at year-end leave the count (in BASE as the net share change)  (+0.30 × 15%  =  +0.045)
+    +  Electrified vehicles of its own: BMW sells them as well  (+0.20 × 10%  =  +0.020)
+    -  EV shift (BMW Group Report 2025): 'short-term fluctuations in supply and demand in the transition from conventionally powered vehicles to alternative drivetrains'  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Automobile deliveries                -4.1%    -29.0%  -24.9%  Deliveries fall as in 2009
+  Financial Services pre-tax profit    +44.1%    -31.0%  -75.1%  Credit losses and residual values
+  Revenue growth                       -8.1%    -22.0%  -13.9%  Volume and price fall together
+  Automotive EBIT margin change      -32.0bp  -210.0bp  -178.0bp  Mix, pricing and launch costs squeeze…
+  Group pre-tax margin change        +72.2bp  -1270.0bp  -1342.2bp  Group earnings fall as in 2008
+  EV shift: net effect on BMW's profit pool    +2.0/4    +1.0/4  -1.0/4  Demand moves from combustion-engine v…
+
+  Bear composite:  1.00  →  Bear scenario price: ~€41  (model)  /  €25 (defined)
+  Bear probability (proxy model):  8.4%
+
+  KEY TRIGGER: automobile delivery growth went from +8.7% (Q3 2025) to -4.1% (Q4 2025);
+  the bear case needs Financial Services profit (+44.1% now) and revenues
+  (-8.1% now) to give way as well. BMW's reports do not call the business cyclical; the bear needs
+  the 2008-2009 order of decline (deliveries -10%, revenues -5%), not one quarter's.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          €11.89  (FY2026E: no EPS guide, FY25's €11.89 (common stock) stands)
+  Min viable P/E at panic:          6x  [median of calendar-year P/E lows: 2016 6.2x, 2017 5.9x, 2018 6.6x, 2019 7.9x, 2020 6.6x, 2021 3.6x, 2023 4.9x, 2024 5.7x, 2025 5.3x, 2026 6.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     €71/share
+  Current €78 vs Updated EPP €71:  +9%  moderate distance to floor
+  Bear €25 vs Updated EPP €71:  -65%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Automobile deliveries                      -10.0       -5.9   BASE floor (vs -4 now)
+  Financial Services pre-tax profit           -13.0      -57.1   BASE floor (vs +44 now)
+  Revenue growth                              -5.0       +3.1   BASE floor (vs -8 now)
+  Automotive EBIT margin change             -140.0     -108.0   BASE floor (vs -32 now)
+  Group pre-tax margin change               -630.0     -702.2   BASE floor (vs +72 now)
+  EV shift: net effect on BMW's profit pool             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   €11.89 × (1+0.0%)² = €11.89
+  At 7x P/E (conservative):  €83/share
+  + Cumul. dividends (2yr):  +€9.06/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     €83  (▲5 from €78)
+  Conservative total return:  +19% over 2yr  = +9%/yr
+
+  At 6.5x the multiple is already near its 7x median, so the conservative
+  case is a growth question: breakeven at 7x needs FY2028E EPS of €9.82,
+  i.e. -9.1%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        €62.96  –  €97.92  (at 42th pct of range)
+  Annual dividend:      €4.40/share  (yield 5.7%)
+  Realized vol (1yr):   30% annualized
+  Beta vs broad market: 0.32
+  1-sigma range (1yr):  €55  –  €101  (€78 ± 30%)
+  2-sigma range (1yr):  €32  –  €124
+  ────────────────────────────────────────────────────────────
+  Bear €25 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A premium carmaker with a captive finance arm with a 0.3 beta: the stock is +22% off its April
+  low while automobile delivery growth went from +8.7% (Q3 2025) to -4.1% (Q4 2025).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        5.14   4.9x  €     25     8.4%      8.7%    -0.4pp  EPS -34.2%/yr (worst year FY16-FY25 ex-FY22, capped at 0%); P/E to its 10th pct
+  BASE        8.87   7.1x  €     63    29.3%     30.5%    -1.2pp  EPS -13.6%/yr (Q4 revenues + margin + buyback); P/E at its 10-yr ex-FY22 median
+  BULL       12.24   8.5x  €    104    52.4%     51.1%    +1.3pp  EPS +1.4%/yr (FY16-FY25 ex-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      29.88   9.9x  €    296     9.9%      9.7%    +0.3pp  EPS +58.5%/yr (best 2-yr run FY16-FY25 ex-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): €104  /  Market EV: €103  /  Current: €78
+  Conservative EV (2yr, ④): €83 + €9.06 divs = €92 total value
+  Downside (→ Bear €25): 67.9%   Upside (→ Bull €104): 33.7%   Ratio B 2.01x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from €78 the market needs €103 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.53 against a model
+  read of 2.64: price and numbers roughly agree.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       2.01x      +9%    +0.11  FAIRLY VALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.06x      +9%    +0.39  MODESTLY UNDERVALUED / ACCUMULATE
+  Multiples one band cheaper (p5/p25/med/p75)     5.94x      +9%    -0.18  FAIRLY VALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.77x      +9%    +0.16  FAIRLY VALUED / AVOID
+  Scenario EPS -1.5pp/yr                          2.32x      +9%    +0.06  FAIRLY VALUED / AVOID
+  Structural read +0.30 (bullish SCA)             2.01x      +9%    +0.41  MODESTLY UNDERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 2.01x     -27%    +0.31  MODESTLY UNDERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    2.01x      +9%    +0.25  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Quarterly Statement to 31 March 2026 (scheduled for 6 May 2026 in the financial calendar) — the next read on deliveries (-4.1% now) and Financial Services (+44.1% now)
+  (2) Automotive EBIT margin — -172.9bp in Q4 2025: mix and pricing against launch and technology costs
+  (3) The FY26 outlook — Automotive EBIT margin 'EBIT margin for the Automotive segment is expected to be in the range of 4% to 6%', the rest in words
+  (4) Free cash flow — FY25 Automotive segment €3.24B (the Automotive segment's free cash flow as the report states it): the car business funds its investment and the dividend
+  (5) Capital return at 7x — a dividend of €4.40 a share proposed for 2025; share buybacks (the count falls): management's own read of the multiple
+  ✕ AVOID  |  EPP floor €71  |  ADD below ~€54  |  TRIM above €104
+════════════════════════════════════════════════════════════════════════
+

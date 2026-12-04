@@ -958,7 +958,7 @@
     "2021": 18.77
    },
    "eps_excluded": {},
-   "eps_basis": "earnings per share of common stock (from the BMW Group Report 2025, 'ordinary share') as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)",
+   "eps_basis": "earnings per share of common stock as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)",
    "revenue_eur_b": {
     "2012": 76.848,
     "2013": 76.059,
@@ -1053,7 +1053,7 @@
      "why": "distorted: the €7,649 million gain on the remeasurement of BMW's 50% interest in BMW Brilliance held before its full consolidation ('remeasurement gain of € 7,649 million was recognised', 'The tax-neutral gain recognised in conjunction with the remeasurement'; the first-time consolidation of BMW Brilliance as of 11 February 2022) against €10,933 million of the year's €18,582 million net profit without it: the mirror of the AAPL FY2002 test is met and no BMW report prints an EPS without it, so the year is excluded (the NEM FY2019 and CHTR FY2016 reading), as the latest year and then a gap, its days out of the P/E window"
     }
    },
-   "eps_basis": "earnings per share of common stock (from the BMW Group Report 2025, 'ordinary share') as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)",
+   "eps_basis": "earnings per share of common stock as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)",
    "revenue_eur_b": {
     "2013": 76.059,
     "2014": 80.401,
@@ -1148,7 +1148,7 @@
      "why": "distorted: the €7,649 million gain on the remeasurement of BMW's 50% interest in BMW Brilliance held before its full consolidation ('remeasurement gain of € 7,649 million was recognised', 'The tax-neutral gain recognised in conjunction with the remeasurement'; the first-time consolidation of BMW Brilliance as of 11 February 2022) against €10,933 million of the year's €18,582 million net profit without it: the mirror of the AAPL FY2002 test is met and no BMW report prints an EPS without it, so the year is excluded (the NEM FY2019 and CHTR FY2016 reading), as the latest year and then a gap, its days out of the P/E window"
     }
    },
-   "eps_basis": "earnings per share of common stock (from the BMW Group Report 2025, 'ordinary share') as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)",
+   "eps_basis": "earnings per share of common stock as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)",
    "revenue_eur_b": {
     "2014": 80.401,
     "2015": 92.175,
@@ -1243,7 +1243,7 @@
      "why": "distorted: the €7,649 million gain on the remeasurement of BMW's 50% interest in BMW Brilliance held before its full consolidation ('remeasurement gain of € 7,649 million was recognised', 'The tax-neutral gain recognised in conjunction with the remeasurement'; the first-time consolidation of BMW Brilliance as of 11 February 2022) against €10,933 million of the year's €18,582 million net profit without it: the mirror of the AAPL FY2002 test is met and no BMW report prints an EPS without it, so the year is excluded (the NEM FY2019 and CHTR FY2016 reading), as the latest year and then a gap, its days out of the P/E window"
     }
    },
-   "eps_basis": "earnings per share of common stock (from the BMW Group Report 2025, 'ordinary share') as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)",
+   "eps_basis": "earnings per share of common stock as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)",
    "revenue_eur_b": {
     "2015": 92.175,
     "2016": 94.163,
@@ -1338,7 +1338,7 @@
      "why": "distorted: the €7,649 million gain on the remeasurement of BMW's 50% interest in BMW Brilliance held before its full consolidation ('remeasurement gain of € 7,649 million was recognised', 'The tax-neutral gain recognised in conjunction with the remeasurement'; the first-time consolidation of BMW Brilliance as of 11 February 2022) against €10,933 million of the year's €18,582 million net profit without it: the mirror of the AAPL FY2002 test is met and no BMW report prints an EPS without it, so the year is excluded (the NEM FY2019 and CHTR FY2016 reading), as the latest year and then a gap, its days out of the P/E window"
     }
    },
-   "eps_basis": "earnings per share of common stock (from the BMW Group Report 2025, 'ordinary share') as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)",
+   "eps_basis": "earnings per share of common stock (the report's 'ordinary share') as the report's 'BMW Group in Figures' prints it (basic, which the notes state equals diluted)",
    "revenue_eur_b": {
     "2016": 94.163,
     "2017": 98.282,
