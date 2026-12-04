@@ -31,10 +31,15 @@ dis-synergies, so a print names them in 'recurring_items' and 2009-2010 stay GAA
 excludes only one-offs (the Vermont Yankee impairments, the ITC spin-merge and human capital management costs); the prints carry Table 2's
 businesses and the merchant nuclear fleet's price as each release labels them (Entergy Wholesale Commodities from the Q4 2010 release); from
 CLOUD's live date (2012-10-30) the 'why' quotes every live theme's scope and the vintage's own reading of its 10-K.
+From 2014 (retro/README.md, "ETR 2014-2017"): every special item of 2013-2017 is a one-off (the costs of the decisions to close or sell
+the merchant nuclear plants, impairments, sales, the DOE awards for earlier years, a terminated deal's costs), so each year is the
+operational EPS; the income tax items the company keeps in both bases stay in, each year tested; the guides are the consolidated
+operational ranges (the Utility, Parent & Other adjusted ranges a component, display only); from ECOMMERCE's live date (2015-01-01),
+STREAMING's and ENERGY_TRANSITION's, each vintage carries its own 10-K's reading of every live theme (theme_reads): none names Entergy.
 A Q4 release comes weeks before its 10-K, so a Q4 print carries its year's actuals (fy_actual) until the 10-K, the history kept at the
 ten fiscal years to the latest one (the HON, UPS and WM rule). No disruption theme in taxonomy_eras.json is live for an electric utility
 in 2008-2009 (OFFSHORE is scoped to IT services), so the watch list is empty; the builder refuses events, a change of company name, a
-split or distribution on or before AS_OF and any date from ENERGY_TRANSITION's live date until an encoding is decided.
+split or distribution on or before AS_OF and any live theme without the vintage's own reading (READ_THEMES).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every release of the range came before the open; the Q1 2008 release came on a Friday
@@ -45,6 +50,7 @@ Output goes to staging/retrospective/ETR until the series is added to the archiv
 Usage
   python3 retro/build_etr.py --weekly 2008-01-01 2009-12-31
   python3 retro/build_etr.py --weekly 2010-01-01 2013-12-31
+  python3 retro/build_etr.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_etr.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ETR/<AS_OF>
 """
@@ -72,6 +78,8 @@ ENGINE_THRESHOLDS = {"kwh": (-15, -7, 1, 3), "segment": (-7, -2, 4, 5), "revenue
                      "margin": (-1270, -610, 50, 240)}
 RULE_T_KEYS = {"kwh": (1, False), "segment": (1, False), "revenue": (1, False), "eps": (1, False),
                "margin": (10, False)}           # (rounding unit, lower is better)
+# the live themes whose reading a vintage carries on its own 10-K's words (theme_reads, from the FY2013 vintage; retro/README.md, "ETR 2014-2017")
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
 # items the company lists as special that are a business's own recurring results or costs (the fact sheet's EPS basis per print)
 RECURRING = {"ENOI results", "Non-utility nuclear spin-off dis-synergies", "Non-Utility Nuclear spin-off dis-synergies",
@@ -139,8 +147,6 @@ def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     taxonomy = retro_tool.load_taxonomy()["themes"]
-    if taxonomy["ENERGY_TRANSITION"]["live_from"] <= as_of:
-        sys.exit(f"{as_of}: ENERGY_TRANSITION is live; decide Entergy's reading on its own 10-K words first")
     chart = retro_tool.chart(SYMBOL)
     off = chart["meta"]["gmtoffset"]
     ydate = lambda v: dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
@@ -290,8 +296,18 @@ def build(as_of, facts, raw, spx, engine, out):
         why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (of the live themes, "
                           f"{scopes}: none names an electric utility, and {h['theme_note']}), so the watch list is empty and the "
                           "10-K's words on greenhouse gas rules stay here (the PEP obesity rule)")
+    elif set(k for _, k, _ in live) <= READ_THEMES:
+        # from ECOMMERCE's 2015-01-01 (STREAMING 2015-08-04, ENERGY_TRANSITION 2015-12-12): every live theme with its registered scope and
+        # the vintage's own reading of its 10-K's words for each (retro/README.md, "ETR 2014-2017"); none names Entergy's business
+        reads = h.get("theme_reads") or {}
+        assert all(k in reads for _, k, _ in live if k != "OFFSHORE"), (as_of, "the vintage needs its own reading of every live theme")
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        readings = "; ".join(f"{k}: {reads[k]}" for _, k, _ in live if k != "OFFSHORE")
+        why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (of the live themes, "
+                          f"{scopes}; read on the vintage's own 10-K: {readings}), so the watch list is empty and the 10-K's words on "
+                          "greenhouse gas rules stay here (the PEP obesity rule)")
     else:
-        sys.exit(f"{as_of}: a theme other than OFFSHORE and CLOUD is live ({[k for _, k, _ in live]}); decide its reading on Entergy's own words first")
+        sys.exit(f"{as_of}: a theme outside {sorted(READ_THEMES)} is live ({[k for _, k, _ in live]}); decide its reading on Entergy's own words first")
     kind, pit_risk = "DURABLE", 2
     if g:
         cat3 = (f"(3) The {fy_now} EPS guidance (${money(g['eps_lo'])}-{money(g['eps_hi'])}, {g['doc']}) — midpoint "
