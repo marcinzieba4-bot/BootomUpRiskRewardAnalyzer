@@ -2251,7 +2251,7 @@ touching either directory.
   2014-08-08); a five-year window moves 23 classes, the signals at XBULL 20 and at BEAR 14, FY2008 at a derived $1.86 13, the batch's own
   readings 0; verbatim 432/432, controls 44 of 45 (1 inert), firewall 0 changes at 39 cutoffs; built in a new session without opening the
   2008-2013 outcomes or findings (retro/README.md, "MNST 2014-2017").
-  SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2017-12-29 so far),
+  SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
   machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to
   September 30, each year end from the 10-Ks' own words; 53-week fiscal 1999 and 2004 as published); prices as traded (Yahoo's 2015
@@ -2310,7 +2310,25 @@ touching either directory.
   Retail, Nitro Cold Brew and Upstanders join the anachronism list; CHEAP 68, FAIR 22, RICH 120 of 210 dates (CHEAP to 2015-03, RICH from
   2015-06 but for late 2016); the signals at XBULL move 132 classes, at BEAR 74, a five-year window 72; verbatim 383/383, controls 69/69,
   firewall 0 changes at 32 cutoffs; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
-  "SBUX 2014-2017").
+  "SBUX 2014-2017"). From 2018 (a full-data batch, `gen_sbux_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the FY2018-FY2021 10-Ks are four more vintages (the
+  FY2021 10-K reserves Item 6: its three statement years, the rest carried; no year restated); GAAP every year (FY18 $3.24, FY19 $2.92,
+  FY20 $0.79, FY21 $3.54), as the releases' non-GAAP EPS still removes the recurring amortization of the East China and Japan intangibles;
+  FY2018 kept with its East China, Tazo and Taiwan gains (its listed items 44.0% of the year without them, under the mirror test's half:
+  the batch's closest EPS call, 14 classes at a derived $2.25); the releases print targets again from Q1 FY18: the GAAP EPS ranges'
+  midpoints (FY2018's with the East China gain, FY2021's with the 53rd week's $0.10), the 8-K of 2018-08-28's $0.02-0.03 effect words; the
+  8-K of 2020-04-08 withdraws the fiscal 2020 guidance (`withdrawn`), so FY19's $2.92 stands on 9 dates, then the 8-K of 2020-06-10's
+  projected fiscal-year column ($0.33-0.73) and the Q3 FY20 range; the Q3 FY20 release's Q4 revenue decline of 10% to 15% is BASE (the
+  next-quarter rule); fiscal 2018-2020 revenue growth ranges, then fiscal 2021's dollar ranges read as growth on fiscal 2020's $23,518.0M
+  (`rev_guide_usd_b`, new in `build_sbux.py`; 53 weeks against 52, as published) and its GAAP operating margin ranges as a guided level
+  (14-15% to ~17%; the batch's largest own call, 52 classes); fiscal 2022's targets on the call only (FY21's $3.54 stands; BASE Q4 FY21's
+  14-week +31.3%, as published); consolidated comparable store sales from the highlights' sentence from Q1 FY19; East China (closed
+  2017-12-31), the Nestlé Global Coffee Alliance (closed 2018-08-26) and the retail and South Korea sales as published; dividends $0.36,
+  $0.41, $0.45, $0.49 from the filing that first states each; DURABLE; CLOUD (each 10-K's one word, Starbucks' own IT systems), ECOMMERCE,
+  STREAMING, ENERGY_TRANSITION, EV and CRYPTO read on each 10-K's words and out of scope (`theme_reads`, text only); Global Coffee Alliance,
+  Growth at Scale, Starbucks Pickup and Trade Area Transformation join the anachronism list; RICH 98, CHEAP 74, FAIR 37 of 209 dates; the
+  signals at XBULL move 86 classes, at BEAR 61; verbatim 435/435, controls 63/63 (0 earlier changes), firewall 0 changes at 35 cutoffs;
+  built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "SBUX 2018-2021").
   BMW (Bayerische Motoren Werke Aktiengesellschaft, Xetra: BMW, Yahoo BMW.DE), the sixty-fourth ticker, sits in `staging/retrospective/BMW` (2016-03-18 to 2026-11-27; 2008-2017 requested, then 2018-2021 and 2022-2026),
   the first ticker without SEC filings: its facts come only from the reports BMW Group's Company Reports page lists, downloaded with a
   headless browser, converted with `retro/tools/pdf2text.py` (new) and checked word for word (153/153); each report is dated by BMW's
