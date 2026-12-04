@@ -53914,7 +53914,8 @@ Controls and checks (before any outcome):
 - **Firewall** (run after the build, validation outputs and README section were committed and pushed, before any outcome): at the 23 cutoffs
   2018-01-10, 2018-02-23, 2018-05-02, 2018-07-27, 2018-10-31, 2019-03-01, 2019-05-01, 2019-05-29, 2019-07-26, 2019-10-30 (the basis
   change), 2020-01-01 (EV's live date), 2020-02-28, 2020-05-01, 2020-07-29, 2020-09-24, 2020-10-21 (CRYPTO's), 2020-10-28, 2021-02-26,
-  2021-04-28, 2021-07-30, 2021-09-17, 2021-11-03 and 2022-01-01 (the result is added below once run). The EIX plant now adds a GAAP-basis
+  2021-04-28, 2021-07-30, 2021-09-17, 2021-11-03 and 2022-01-01: it passes at all 23 (524 to 732 dates each, the 2008-2017
+  dates included), 0 files changed and no planted text. The EIX plant now adds a GAAP-basis
   print with its core figures, the later vintage's ENERGY_TRANSITION, EV and CRYPTO readings and one-off test, and a later range with no
   field for every year guided before the cutoff and for the cutoff's year and the next.
 
