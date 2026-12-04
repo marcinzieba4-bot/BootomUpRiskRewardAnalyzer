@@ -48931,7 +48931,12 @@ Controls and checks (before any outcome):
   keys in the readings), after one first-draft miss was reworded before any outcome (an `adds_nothing` reason that said "the IQOS U.S.
   commercialization", now the 8-K's own "commercial relationship covering IQOS in the U.S.").
 - **Years after the as-of date:** `retro_tool run` passes on all 256, with no warning (the 2008 share count has left the window).
-- **Firewall** (run after this section was committed, before any outcome): FIREWALL_LINE
+- **Firewall** (run after this section was committed, before any outcome; the PM block now also plants a margin step guide, the volume
+  and excise notes and the GENAI and GLP1 readings): at the 18 cutoffs 2022-02-10, 2022-02-12, 2022-04-21, 2022-05-11, 2022-09-14,
+  2023-01-12, 2023-02-09, 2023-02-11, 2023-09-28, 2024-02-08, 2024-06-04, 2024-09-12, 2025-02-06, 2025-09-19, 2026-02-06, 2026-06-02,
+  2026-09-08 and 2026-11-28, 0 refusals changed and 0 model files changed, no planted text (724 to 975 models each). 17 exit 0 with 2 to
+  10 of their control dates moved; at 2026-11-28 the gate control is vacuous (the plant lands on 2026-12-08, after the last price day
+  Yahoo serves, 2026-12-03: 0 of 0 dates), so the firewall exits 1 on its control only.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 212, CHEAP 31, FAIR 13 of 256 dates** (2022: RICH 32, CHEAP 17, FAIR 3; 2023: RICH 48, CHEAP 3, FAIR 1; 2024: RICH 34,
