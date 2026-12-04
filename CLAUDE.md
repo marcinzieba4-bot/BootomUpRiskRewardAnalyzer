@@ -2449,7 +2449,7 @@ touching either directory.
   tool), GLP1 and CRYPTO out of scope (text only); NEUE KLASSE, BMW i5, iX2 and Panoramic iDrive join the anachronism list; CHEAP 163,
   RICH 73, FAIR 20; the signals at BEAR move 51 classes; built in a new session without opening the 2016-2021 outcomes or findings
   (retro/README.md, "BMW 2022-2026").
-  AWK (American Water Works Company, Inc., NYSE: AWK, CIK 1410636), the sixty-eighth ticker, sits in `staging/retrospective/AWK` (2009-02-27 to 2013-12-31 so far; 2008-01-04 to 2009-02-20 refused),
+  AWK (American Water Works Company, Inc., NYSE: AWK, CIK 1410636), the sixty-eighth ticker, sits in `staging/retrospective/AWK` (2009-02-27 to 2017-12-29 so far; 2008-01-04 to 2009-02-20 refused),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the DOW gate-and-model machinery
   (`build_awk.py`, `awk_engine.py.tmpl`, `retro/generators/awk/`); RWE Aqua Holdings GmbH's initial public offering was priced on
   2008-04-22 (the company sold no shares) and the stock first traded on 2008-04-23, the first day of Yahoo's AWK series, so the 16 weekly
@@ -2487,7 +2487,22 @@ touching either directory.
   now in `build_awk.py`); dividends $0.22 to $0.28 a quarter, the $0.23 from the 8-K slides of 2011-07-18; DURABLE; CLOUD (live
   2012-10-30) out of scope with OFFSHORE, no 10-K naming offshore, outsourcing or cloud (asserted); no anachronism added; CHEAP 119, RICH
   82, FAIR 8 of 209 dates; no EPS guide read moves 109 classes, the signals at BEAR 127, the FY2011 guides unused 29; built in a new
-  session without opening the 2008-2009 outcomes or findings (retro/README.md, "AWK 2010-2013").
+  session without opening the 2008-2009 outcomes or findings (retro/README.md, "AWK 2010-2013"). From 2014 (a full-data batch,
+  `gen_awk_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 209 dates, 2014-01-03 to 2017-12-29, none
+  refused, no Yahoo factor; the FY2013-FY2016 10-Ks are four more vintages (Terratec discontinued from the FY2014 10-K, millions from the
+  FY2015 10-K, as published), each carrying the years back to 2008 that Item 6 no longer prints from the latest earlier vintage
+  (`carried_from`), and a Q4 print now extends the history only with a year after the vintage's latest (a builder fix: an old Q4
+  release's year had re-entered with stale figures in a first draft; the 254 earlier models rebuild byte for byte); EPS at the company's
+  figure excluding only listed one-offs as decided in 2008 (FY13 $2.20, then $2.21, without the debt tender offer charge; FY14 $2.43
+  without the Freedom Industries chemical spill costs; FY15 $2.64 GAAP; FY16 $2.84 without the Freedom Industries settlement; each
+  under half its year, `excluding`); the EPS guides' midpoints as before, the adjusted ranges where a filing gives both (2016 $2.81-2.86
+  beside GAAP $2.59-2.64, 2017 $3.00-3.06 beside $3.05-3.11); no revenue or margin guide, so BASE is the latest quarter's revenue growth
+  plus the net share change; the prints' margins and O&M as published (the settlement in Q3 2016, the insurance benefit in Q3 2017);
+  dividends $0.31 to $0.415 from the Q1 releases; DURABLE; ECOMMERCE, STREAMING and ENERGY_TRANSITION join OFFSHORE and CLOUD, each read
+  on the vintage's own words (`theme_reads`, new), all out of scope (Keystone's water services for gas producers a service provider's,
+  the BKR and TRGP reading; the cloud words an accounting standard); RICH 206, FAIR 2, CHEAP 1 of 209 dates (19-30x the guide against a
+  window median of 17-18x); the signals at XBULL move 68 classes, GAAP EPS throughout 15 (all FY2013's), the prints without their
+  one-offs 8; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "AWK 2014-2017").
   ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the NEE machinery (`build_etr.py`,
   `etr_engine.py.tmpl`, `retro/generators/etr/`) with EPS guides that carry a field, an excluded first year and the ten-year roll at a Q4

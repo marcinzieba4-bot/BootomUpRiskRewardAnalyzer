@@ -52619,6 +52619,158 @@ ENERGY_TRANSITION become live (`LIVE_READ`).
 
 The hindsight results are in `staging/retrospective/AWK/FINDINGS.md` ("2010-2013"): hypotheses, never inputs.
 
+### AWK 2014-2017
+
+The coordinating session asked, for the owner, for AWK 2014-2017 on the same rules. **All 209 weekly dates from 2014-01-03 to
+2017-12-29 are built**, none refused. Built in a new session without opening the 2008-2013 outcomes or findings (`FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); any AWK profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json`
+and the root's live models is a 2026 analysis and was not read; the VMC, ETR and EIX batches are separate.
+
+```bash
+python3 retro/tools/edgar.py index 1410636 <dir>
+python3 retro/tools/edgar.py fetch 1410636 <dir> --from 2014-01-01 --to 2017-12-31 --forms 8-K 8-K/A 10-K 10-K/A
+python3 retro/tools/edgar.py fetch 1410636 <dir> --from 2014-05-01 --to 2014-05-31 --forms 10-Q
+python3 -I retro/generators/awk/gen_awk_1417.py --filings <dir>        # on the 2008-2013 sheet; appends, asserting it unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_awk_1417.json       # 284/284
+python3 retro/build_awk.py --weekly 2008-01-01 2009-12-31              # regression: the 254 earlier models byte for byte
+python3 retro/build_awk.py --weekly 2010-01-01 2013-12-31
+python3 retro/build_awk.py --weekly 2014-01-01 2017-12-31              # 209 built
+python3 retro/build_awk.py --gate-md
+python3 retro/generators/awk/controls_awk.py 2014-01-01 2017-12-31     # 55 controls
+python3 retro/generators/awk/sens_awk_1417.py <scratch>                # the sensitivity below
+for c in 2014-02-27 2014-05-08 2014-11-06 2014-12-24 2015-02-25 2015-11-05 2015-12-15 2016-02-25 2016-11-03 2016-12-15 \
+         2017-02-22 2017-08-03 2017-11-02 2017-12-11 2018-01-01; do python3 retro/tools/firewall.py $c AWK; done
+```
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-04 (no contact address; the owner's email was not used). Read, by the session's model directly with no
+delegated transcription: the FY2013-FY2016 10-Ks (Item 6, the statements of operations, the segment note, the business and risk-factor
+words), the 16 earnings releases from Q4 2013 to Q3 2017 (each statement of operations, the adjusted-EPS reconciliations, the guidance
+and dividend paragraphs), the four December guidance 8-Ks (2014-12-24, 2015-12-14, 2016-12-15, 2017-12-11, the press releases and their
+slides' text), every other 8-K of the range by its items and exhibits (38, `adds_nothing`), and the Q1 2014 10-Q (only for the dividend
+sentence). Source ids `AW51`-`AW74`; 284 strings checked with `verbatim.py`, each against its own filing (284/284). Decided before any
+2014-2017 outcome was computed:
+
+- **The vintages.** The FY2013-FY2016 10-Ks are four more vintages, each Item 6's five years (operating revenues, income from continuing
+  operations and its diluted EPS; the impairment and operating income rows while Item 6 prints them, to the FY2013 and FY2014 10-Ks)
+  with its statements of operations' three years (operation and maintenance, operating income, interest, pre-tax income, the provision,
+  diluted shares); a year the statements do not print carries its diluted shares from the latest earlier vintage (`shares_from`). From
+  the FY2014 10-K the years are restated to continuing operations without Terratec ("In November 2014, the Company completed the sale of
+  Terratec, previously included in the Market-Based Operations segment."), as published (2013 $2.06 to $2.07, 2012 $2.11 to $2.10, 2011
+  $1.73 to $1.72); from the FY2015 10-K the figures are in millions and the diluted shares whole millions, the rounded figures replacing
+  the exact ones (the OKE, LLY and ADBE rule).
+- **The years back to the listing (new, a builder fix).** From the FY2013 10-K Item 6 no longer prints 2008, the listing's fiscal year,
+  which the P/E window (from the 2008-04-23 listing) needs, and the builder had been letting an old Q4 release's year re-enter a history
+  that had left it (the Q4 2008 release's 2008 revenues before the 2011 restatement, the Q4 2010 release's $1.53 beside the restated
+  $1.46): a first draft built so was caught in the model text before any validation and rebuilt. Now each vintage carries the years
+  from 2008 that Item 6 no longer prints from the latest earlier vintage that reports them (`carried_from`; each year from the latest
+  filing that reports it), and a Q4 print extends the history only with a year after the vintage's latest (the HON, UPS, WM and TMO
+  fix; the 254 earlier models rebuild byte for byte). So the history is 2008 to the latest year on every date, 2008 and 2009 at the
+  company's figures excluding the goodwill impairment charge ($1.10, $1.25, as decided in 2008).
+- **EPS: diluted EPS from continuing operations at the company's figure excluding only listed one-offs where a filing prints it per
+  share (the ACN rule, as decided in 2008 and applied to the 2013 guide).** Each one is a single event the company lists, and each is
+  under half of its year's EPS without it (the AAPL FY2002 test and its mirror not met; asserted): **FY2013 $2.20** without the debt
+  tender offer charge ("excluding an approximate $0.14 per share one-time charge associated with the completed debt tender offer"; GAAP
+  $2.06), then **$2.21** on the Terratec basis from the Q4 2014 release's reconciliation (GAAP $2.07); **FY2014 $2.43** without the
+  Freedom Industries chemical spill costs (GAAP $2.39); **FY2015 $2.64**, GAAP (no item; the adjusted figure equals it); **FY2016
+  $2.84** without the Freedom Industries settlement ($0.22, the $65 million binding global agreement in principle; GAAP $2.62). A
+  company figure now names what it excludes (`excluding`). The releases' adjusted quarterly EPS is shown where every reconciling line is
+  a listed one-off; the Q2 and Q3 2014 adjusted figures also remove the weather, which recurs, so GAAP stands there (display only).
+- **The EPS guides,** as in 2010-2013 (the latest numeric range's midpoint, words keeping it), every year with a range: FY2014
+  $2.35-2.45 "ongoing ... excluding the impact of the Freedom Industries chemical spill" (the history's basis), narrowed to the adjusted
+  $2.38-2.44 from the Q3 2014 release ("not adjusted for the adverse weather impact", as published), the Q2 2014 "trending toward the
+  upper end" words; FY2015 $2.55-2.65 (the 8-K of 2014-12-24, current from the Q4 2014 print), $2.60-2.65 from the Q3 2015 release;
+  FY2016 $2.75-2.85, then the adjusted $2.81-2.86 without the settlement from the Q3 2016 release, beside the GAAP $2.59-2.64 (the
+  figure excluding the announced one-off where a filing gives both: the ACN, PG and AXP rule); FY2017 $2.98-3.08, then the adjusted
+  $3.00-3.06 from the Q3 2017 release (without the $0.07 insurance settlement benefit and the parent's $0.02 early debt extinguishment
+  charge, beside the GAAP $3.05-3.11). The 8-K of 2017-12-11's FY2018 range ($3.22-3.32) is on the sheet, no field before 2018. The
+  7-10% long-term EPS growth and the adjusted O&M efficiency ratio (a cost ratio of the Regulated Businesses) are words.
+- **No revenue or margin guide in numbers** in any filing of the range (asserted on the words), so BASE is still the latest quarter's
+  operating revenue growth as reported plus the net share change, and there is no guided margin step.
+- **Prints.** Each release's statement of operations, the year-ago quarter as it shows it (Terratec out of both from Q3 2014); thousands
+  to Q3 2015, millions from Q4 2015; no impairment line in any. The margins and the O&M gap stay as published, the impairment charge being
+  the only item the frozen signal definition excludes: the tender offer loss (Q4 2013, other income), the settlement (Q3 2016, $65 million
+  in operation and maintenance: O&M +14.9pp against revenue, the operating margin -599bp) and the $22 million insurance benefit (Q3 2017:
+  O&M -25.6pp, +1,164bp, lapping the settlement) are in them. The Q3 2015 print is read from the 8-K/A of 2015-11-05 08:06 ET, which
+  replaces the release of the evening before (its only correction the quarter's year captions); both date to 2015-11-05. Every release
+  came after the close but Q4 2015's (before the open); each Q4 release and its 10-K share their published date, so no `fy_actual`
+  extension shows.
+- **Dividends,** each rate from the Q1 release that first states it: $0.31 (2014-05-08), $0.34 (2015-05-07), $0.375 (2016-05-05), $0.415
+  (2017-05-04); the model's comment now prints a three-decimal rate as such (the earlier two-decimal rates print as before).
+- **Durability: DURABLE, risk 2.** No 10-K of the range uses "cyclical" (asserted); the "why" quotes each vintage's usage, weather and
+  regulation sentences.
+- **Themes (the batch's theme call).** ECOMMERCE (from 2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) join
+  OFFSHORE and CLOUD; each 10-K vintage carries its own reading of every theme (`theme_reads`, new; the "why" prints it): no 10-K uses
+  "offshore", "e-commerce", "streaming" or "greenhouse" (asserted); the FY2016 10-K's one "outsource" is American Water's own use of
+  vendors; the FY2015 and FY2016 10-Ks' cloud words are an accounting standard ("Accounting for Fees Paid in a Cloud Computing
+  Arrangement"); ENERGY_TRANSITION is read as out of scope: American Water holds no oil, gas or coal reserves and no refinery, its exposure
+  being water services for natural gas producers (the unregulated shale arena, then Keystone from the 2015 acquisition), a service
+  provider's (the BKR, TRGP and OKE reading), and its climate change words a water utility's weather risk, quoted. The watch list stays
+  empty. Read the other way, Keystone's gas-producer customers would put a small Market-Based business on the watch list: untested.
+- **Adds nothing:** 38 non-earnings 8-Ks (officers and directors, annual meetings, financings, the Keystone, Scranton and McKeesport
+  agreements and closings, the Freedom Industries settlement and insurance 8-Ks, rate case settlements, and the Q3 2015 release the 8-K/A
+  replaced), each with its reason (`adds_nothing`; "earnings guidance" and "per diluted" absent, asserted; the nine whose only
+  "outlook" is the forward-looking statements' word list and the two whose "earnings per share" is a compensation measure say so).
+  American Water Works Company, Inc., NYSE: AWK on every date; Yahoo records no split or distribution (asserted by the builder).
+- **Builder changes** (`build_awk.py`; the 254 earlier models rebuild byte for byte): `LAST_BUILT` 2017-12-31, the 2015 themes in
+  `LIVE_READ` through `theme_reads`, `excluding` on a company figure, the Q4-print and carried-years fix above, the dividend's printed
+  rate.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_awk.py 2014-01-01 2017-12-31`): 55 of 55 change no model dated before their publication; 51 change
+  the first weekly date on or after it, and 4 are inert by design (the FY2015, FY2016, FY2017 and FY2018 ranges of the December guidance
+  8-Ks of 2014-12-24, 2015-12-14, 2016-12-15 and 2017-12-11, published before their year is current and restated by the next release
+  before it becomes so).
+- **Leak scans:** `leak_scan.py --from 2014-01-01` 53,249 (model, later token) pairs, 0 hits, positive control 209 of 209;
+  `forward_refs.py` 0 forward references (114 facts; a first draft's three, the guides' "no field before the Q4 2015 release" and "Q4
+  2016 release" and an `adds_nothing` note naming the Q3 2017 print, were rewritten before any validation); `selftext.py` 0 misses (539
+  tokens, 63 filings).
+- **Years after the as-of date:** `retro_tool run` passes on all 209, with no warning; its first pass warned on 9 dates (December 2015,
+  2016 and 2017) for a later year in the titles given to the December guidance 8-Ks ("2016 earnings guidance" in a source of a 2015
+  date), which now name "next year's" guidance; the 23 models citing those sources were rebuilt and re-run clean
+- **Firewall** (run after the build was committed, before any outcome): at the 15 cutoffs above, 0 refusals changed by the planted later facts (the gate's
+  control is vacuous, 0 of 0, as no date after 2009 is refused), and the planted print, vintage (with every theme read), company figures
+  naming what they exclude, dividend, EPS guides of every year to 2018 with their words, split, company name and impairment words and the
+  tenfold prices change 0 of the 262 to 463 earlier models, with no planted text.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 206, FAIR 2, CHEAP 1.** Legacy tiers BUY 3, ACCUMULATE 25, WATCHLIST 42, AVOID 139.
+- **The class follows the guided multiple against the stock's own window from the listing, which the 2009-2012 years hold low.** FAIR
+  on 2014-02-28 and 2014-05-09 and CHEAP on 2014-03-07 (18.5x the FY2014 midpoint against a 17.0x median, the 82nd percentile, just
+  after the Q4 2013 print); RICH on every other date, the multiple rising from 19x to 30x the guide's midpoint (22.4x at the end of
+  2014, 28.5x in June 2016, 30.2x on 2017-12-29) while the window's median moves only from 16.9x to 18.4x, so the price sits at the 77th
+  to 100th percentile of its own range. BEAR is the 0% cap (no year of 2008-2016 falls on the company's figures), XBULL the best two-year
+  run, BASE the latest quarter's revenue growth less dilution.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_awk_1417.py`):
+- **every signal at its XBULL value:** 68 classes (RICH to FAIR 65, to CHEAP 2, FAIR to CHEAP 1), 2014-01-03 to 2015-11-13; **at its
+  BEAR value:** 3 (the three non-RICH dates to RICH);
+- **GAAP EPS throughout** (no company figure from 2014, the GAAP ranges where a filing gives both): 15 classes (RICH to FAIR 14, CHEAP to
+  FAIR 1, all 2014-03-07 to 2015-09-11), 18 tiers; of it, **FY2013 at GAAP** (the tender offer charge in) 15 classes and 13 tiers alone,
+  and **the settlement in** (FY2016 GAAP $2.62, the 2016 GAAP ranges) 0 classes, 0 tiers: the batch's largest EPS call is FY2013's;
+- **the prints without the listed one-offs** (the tender offer loss, the settlement, the insurance benefit and the debt charge out of the
+  margins and O&M): 8 classes (RICH to FAIR 5, to CHEAP 2, FAIR to CHEAP 1; 2014-02-28 to 2014-04-25, the Q4 2013 print), 0 tiers;
+- **no net share change in BASE:** 2 classes; **no EPS guide in 2014-2017** (the last full year's EPS stands): 0 classes, 30 tiers.
+
+Judgement calls that could carry hindsight:
+- the company's figures excluding the tender offer charge, the chemical spill costs and the settlement read as excluding only one-offs
+  (one event, the Freedom Industries spill, has costs in 2014, a settlement in 2016 and an insurance benefit in 2017), by a builder who
+  knows how the years turned out (15 classes at GAAP, all from FY2013);
+- the prints' margins and O&M kept as published under the frozen definition (8 classes the other way);
+- the years back to 2008 carried from earlier vintages (the window from the listing needs them; a builder fix, decided before any
+  outcome of the range);
+- ENERGY_TRANSITION read as out of scope though Keystone serves gas producers (untested), DURABLE with no theme covering a water utility;
+- the signals and their rule-T thresholds, frozen from 2008 (at XBULL 68 classes move).
+
+**Ready to extend.** The fact sheet's lists stay in date order; the builder refuses a guide kind, a print field, a live theme a vintage
+was not read for, a split or distribution with no encoding and any date after 2017-12-31 (`LAST_BUILT`). A 2018-2021 batch starts with
+the 8-Ks of 2018-01-02 (the Tax Cuts and Jobs Act, Items 2.02 and 7.01) and 2018-01-16, then the FY2017 10-K and the Q4 2017 release
+(both 2018-02-20 after the close), appended by a `gen_awk_1821.py` that asserts this sheet unchanged; FY2017's EPS faces the tax act
+and the 2017 one-offs; EV and CRYPTO become live (`theme_reads`), and the ten-year history drops 2008 once FY2018 enters.
+
+The hindsight results are in `staging/retrospective/AWK/FINDINGS.md` ("2014-2017"): hypotheses, never inputs.
+
 ## ETR (Entergy Corporation): the sixty-seventh ticker, in staging, 2008-2009
 
 The ETR series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
