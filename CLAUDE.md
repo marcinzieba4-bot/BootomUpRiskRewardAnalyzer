@@ -2449,7 +2449,7 @@ touching either directory.
   tool), GLP1 and CRYPTO out of scope (text only); NEUE KLASSE, BMW i5, iX2 and Panoramic iDrive join the anachronism list; CHEAP 163,
   RICH 73, FAIR 20; the signals at BEAR move 51 classes; built in a new session without opening the 2016-2021 outcomes or findings
   (retro/README.md, "BMW 2022-2026").
-  AWK (American Water Works Company, Inc., NYSE: AWK, CIK 1410636), the sixty-eighth ticker, sits in `staging/retrospective/AWK` (2009-02-27 to 2017-12-29 so far; 2008-01-04 to 2009-02-20 refused),
+  AWK (American Water Works Company, Inc., NYSE: AWK, CIK 1410636), the sixty-eighth ticker, sits in `staging/retrospective/AWK` (2009-02-27 to 2021-12-31 so far; 2008-01-04 to 2009-02-20 refused),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the DOW gate-and-model machinery
   (`build_awk.py`, `awk_engine.py.tmpl`, `retro/generators/awk/`); RWE Aqua Holdings GmbH's initial public offering was priced on
   2008-04-22 (the company sold no shares) and the stock first traded on 2008-04-23, the first day of Yahoo's AWK series, so the 16 weekly
@@ -2502,7 +2502,26 @@ touching either directory.
   on the vintage's own words (`theme_reads`, new), all out of scope (Keystone's water services for gas producers a service provider's,
   the BKR and TRGP reading; the cloud words an accounting standard); RICH 206, FAIR 2, CHEAP 1 of 209 dates (19-30x the guide against a
   window median of 17-18x); the signals at XBULL move 68 classes, GAAP EPS throughout 15 (all FY2013's), the prints without their
-  one-offs 8; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "AWK 2014-2017").
+  one-offs 8; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "AWK 2014-2017"). From 2018
+  (a full-data batch, `gen_awk_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05
+  to 2021-12-31, none refused, no Yahoo factor; the FY2017-FY2020 10-Ks are four more vintages (Item 6's five years with the statements'
+  three, ASU 2017-07 from the FY2018 10-K as published), and new for AWK, the history holds the ten fiscal years to the latest one (each
+  vintage carries exactly ten, the builder cuts to ten; 2008 leaves with the FY2018 10-K; the 463 earlier models byte for byte); EPS at
+  the company's figure excluding only listed one-offs as decided in 2008 (FY17 $3.03 without the TCJA re-measurement, the Freedom
+  Industries insurance benefit and the parent's debt charge; FY18 $3.30 without the Keystone impairment, the Contract Services Group
+  gain, the Freedom recoveries and a TCJA true-up; FY19 $3.61 without the loss on the sale of Keystone; GAAP $2.38, $3.15, $3.43; FY20
+  GAAP $3.91, no adjusted figure printed); the EPS guides' midpoints, the adjusted range where every excluded item is a listed one-off
+  (2017-2019, beside the GAAP ones), the Q1 2020 release's GAAP $3.85-3.95 over its adjusted $3.79-3.89, which adds back the recurring
+  depreciation not recorded on the New York assets held for sale (decided here), FY2021 $4.18-4.28 without the then pending Homeowner
+  Services Group sale (the pending-deal rule); no revenue or margin guide, so BASE is the latest quarter's revenue growth plus the net
+  share change; the Q3 2018 statement's Keystone impairment line is the frozen definition's impairment charge (added back), every other
+  listed item in the prints as published; dividends $0.455 to $0.6025 a quarter from the Q1 releases; DURABLE; EV and CRYPTO join the
+  live themes, all seven read on each 10-K's words and out of scope (its only "crypto" is cryptosporidium; `theme_reads`, text only);
+  Pivotal and the Keystone sale as published, the New York sale pending; no anachronism added; RICH on all 209 dates (24-45x the guide
+  against a ten-year median of 18-25x), and no tested call moves more than 1 class (the signals at XBULL); a first-draft leak (later
+  years' company figures in the FY2017 vintage's note) was caught by `selftext.py` and the emission goals' target year by `retro_tool run`,
+  both fixed before any outcome; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "AWK
+  2018-2021").
   ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the NEE machinery (`build_etr.py`,
   `etr_engine.py.tmpl`, `retro/generators/etr/`) with EPS guides that carry a field, an excluded first year and the ten-year roll at a Q4

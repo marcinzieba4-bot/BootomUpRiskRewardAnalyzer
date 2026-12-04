@@ -52771,6 +52771,156 @@ and the 2017 one-offs; EV and CRYPTO become live (`theme_reads`), and the ten-ye
 
 The hindsight results are in `staging/retrospective/AWK/FINDINGS.md` ("2014-2017"): hypotheses, never inputs.
 
+### AWK 2018-2021
+
+The coordinating session asked, for the owner, for AWK 2018-2021 on the same rules. **All 209 weekly dates from 2018-01-05 to
+2021-12-31 are built**, none refused. Built in a new session without opening the 2008-2017 outcomes or findings (`FINDINGS.md`,
+`SERIES.md`, the `outcome.json` files); any AWK profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json`
+and the root's live models is a 2026 analysis and was not read; the VMC, ETR and EIX batches are separate.
+
+```bash
+python3 retro/tools/edgar.py index 1410636 <dir>
+python3 retro/tools/edgar.py fetch 1410636 <dir> --from 2018-01-01 --to 2021-12-31 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 retro/tools/edgar.py fetch 1410636 <dir> --from 2012-02-01 --to 2012-03-31 --forms 10-K   # for selftext.py's inherited words
+python3 -I retro/generators/awk/gen_awk_1821.py --filings <dir>        # on the 2008-2017 sheet; appends, asserting it unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_awk_1821.json       # 299/299
+python3 retro/build_awk.py --weekly 2008-01-01 2009-12-31              # regression: the 463 earlier models byte for byte
+python3 retro/build_awk.py --weekly 2010-01-01 2013-12-31
+python3 retro/build_awk.py --weekly 2014-01-01 2017-12-31
+python3 retro/build_awk.py --weekly 2018-01-01 2021-12-31              # 209 built
+python3 retro/build_awk.py --gate-md
+python3 retro/generators/awk/controls_awk.py 2018-01-01 2021-12-31     # 57 controls
+python3 retro/generators/awk/sens_awk_1821.py <scratch>                # the sensitivity below
+for c in 2018-01-02 2018-01-16 2018-02-21 2018-08-02 2018-11-01 2018-12-11 2019-02-20 2019-10-31 2019-12-11 2020-02-19 \
+         2020-05-07 2020-11-05 2021-02-25 2021-11-03 2022-01-01; do python3 retro/tools/firewall.py $c AWK; done
+```
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-04 (no contact address; the owner's email was not used). Read, by the session's model directly with no
+delegated transcription: the FY2017-FY2020 10-Ks (Item 6, the statements of operations, the segment note, the business and risk-factor
+words read for every live theme), the 16 earnings releases from Q4 2017 to Q3 2021 (each statement of operations, the adjusted-EPS
+reconciliations, the guidance and dividend paragraphs), the guidance 8-Ks (the Tax Cuts and Jobs Act statements of 2018-01-02 and
+2018-01-16, the Pivotal presentation of 2018-04-12, the December guidance 8-Ks of 2018-12-11 and 2019-12-10, the filed call transcript of
+2019-02-21, the affirmation of 2021-03-03), and every other 8-K of the range by its items and exhibits (40, `adds_nothing`); the 10-Qs were
+fetched but only to confirm they add no earlier dividend (each is filed minutes before its release, the same published date). Source ids
+`AW75`-`AW101`; 299 strings checked with `verbatim.py`, each against its own filing (299/299). Decided before any 2018-2021 outcome was
+computed:
+
+- **The vintages.** The FY2017-FY2020 10-Ks are four more vintages, each Item 6's five years (operating revenues, income from
+  continuing operations, then from the FY2018 10-K net income attributable to common shareholders, and its diluted EPS; American Water
+  has no discontinued operation in the range) with its statements of operations' three years (operation and maintenance, the
+  impairment charge, operating income, interest, pre-tax income, the provision, diluted shares); a year the statements do not print
+  carries its diluted shares, impairment and operating income from the latest earlier vintage. The FY2020 10-K still prints Item 6. From
+  the FY2018 10-K the statements are on ASU 2017-07 (non-operating benefit costs below operating income), so 2017's operation and
+  maintenance ($1,378M to $1,369M) and operating income move, as published (`asu_note`).
+- **The ten fiscal years to the latest one (new for AWK, the house rule).** From the FY2017 10-K each vintage holds exactly ten years,
+  those Item 6 no longer prints carried from the latest earlier vintage (`carried_from`), and the builder cuts the history to the ten
+  years to the latest one (a Q4 print's year would cut the earliest; none shows, as each Q4 release and its 10-K share a published date).
+  So 2008 leaves the history with the FY2018 10-K (2019-02-20), 2009 with the FY2019 10-K and 2010 with the FY2020 10-K. No earlier
+  date's history reaches eleven years, so the 463 earlier models rebuild byte for byte.
+- **EPS: diluted EPS at the company's figure excluding only listed one-offs where a filing prints it per share (the ACN rule, as decided
+  in 2008).** Each Q4 release's reconciliation lists its items, every one an event the company names, and each year's net effect is
+  under half of its EPS without them (the AAPL FY2002 test and its mirror not met; asserted): **FY2017 $3.03** without the Tax Cuts and
+  Jobs Act re-measurement of the parent's deferred taxes ($0.70), the Freedom Industries insurance settlement benefit and the parent's
+  early debt extinguishment charge (GAAP $2.38); **FY2018 $3.30** without the Keystone impairment charge ($57 million, $0.22 net), the
+  gain on the sale of Contract Services Group contracts, the Freedom Industries recoveries and a $0.07 TCJA true-up (GAAP $3.15);
+  **FY2019 $3.61** without the loss on the sale of Keystone ($44 million, $0.19 net) and the Freedom Industries liability reduction (GAAP
+  $3.43); **FY2020 $3.91**, GAAP (the Q4 2020 release prints no adjusted figure for the year). Each company figure names what it excludes.
+  A quarter's EPS shown is the release's adjusted figure where every reconciling line is a listed one-off (asserted line by line); the
+  Q1 2020 adjusted figure also adds back the depreciation not recorded on the New York assets held for sale, which recurs every quarter
+  they are held, so GAAP stands there (display only).
+- **The EPS guides** (the latest numeric range's midpoint, words keeping it), every year with a range: FY2017 the adjusted $3.00-3.06
+  (excluding the TCJA re-measurement among the listed items) affirmed by the 8-K of 2018-01-16 beside the GAAP $1.93-2.55, after the
+  8-K of 2018-01-02's words ("cannot currently estimate"); FY2018 $3.22-3.32 (GAAP, current from the Q4 2017 print), the adjusted
+  $3.22-3.32 without the insurance benefit from the Q2 2018 release (GAAP $3.30-3.40), the adjusted $3.27-3.32 from the Q3 2018 release
+  (GAAP $3.19-3.24); FY2019 $3.54-3.64, then the adjusted $3.56-3.64 (GAAP $3.55-3.65, $3.57-3.65), the filed call transcript of
+  2019-02-21 an affirmation; FY2020 $3.79-3.89, then **the Q1 2020 release's GAAP $3.85-3.95** (its adjusted $3.79-3.89 adds back the
+  held-for-sale depreciation, a recurring item, so the GAAP range is the one that excludes no recurring item: decided here, the NEM, LYB
+  and DOW reading), the Q2 2020 GAAP $3.79-3.89 with the COVID-19 effect and the held-for-sale depreciation in, $3.87-3.93 from the Q3
+  2020 release; FY2021 $4.18-4.28 throughout, the Q3 2021 release's affirmation "does not reflect any estimated impact from the sale of
+  HOS" (used as published: the pending-deal rule). The FY2022 range of the Q3 2021 release ($4.39-4.49) is on the sheet, no field before
+  2022. No filing withdrew a guide in 2020 (the 8-K of 2020-04-08 updates the risk factors only).
+- **No revenue or margin guide in numbers** in any filing of the range (asserted on the words), so BASE is still the latest quarter's
+  operating revenue growth as reported plus the net share change, and there is no guided margin step.
+- **Prints.** Each release's statement of operations, the year-ago quarter as it shows it (on ASU 2017-07 from Q1 2018); millions. The
+  Q3 2018 statement's "Impairment charge" line (Keystone, $57 million) is the frozen definition's impairment charge, added back in both
+  margins as in 2008-2009 (the Q4 2018 year's tax benefit on it, $15 million, from the Market-Based Businesses' reconciliation); every
+  other listed item stays in the margins and the O&M gap as published (the insurance recoveries, the Contract Services Group gain, the
+  loss on the sale of Keystone in operating income; the TCJA in the provision). Every release came after the close; each Q4 release and
+  its 10-K share their published date, so no `fy_actual` extension shows.
+- **Dividends,** each rate from the Q1 release that first states it as declared: $0.455 (2018-05-03), $0.50 (2019-05-02), $0.55
+  (2020-05-07), $0.6025 (2021-05-04); the model's comment now prints a four-decimal rate as declared (the earlier rates print as before).
+- **Durability: DURABLE, risk 2.** No 10-K of the range uses "cyclical" (asserted); the "why" quotes each vintage's usage, weather and
+  regulation sentences.
+- **Themes.** EV (live 2020-01-01) and CRYPTO (2020-10-21) join OFFSHORE, CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION; every 10-K of
+  the range is read for all seven (`theme_reads`), all out of scope, the watch list empty: "offshore", "e-commerce", "streaming",
+  "electric vehicle", "cryptocurrency", "blockchain", "bitcoin", "digital currency" and "climate change" absent (asserted); each 10-K's one
+  "outsource" is American Water's own use of vendors; the FY2018 10-K's cloud words are an accounting standard; its only "crypto" is
+  cryptosporidium, a pathogen (asserted: every "crypto" is part of that word); ENERGY_TRANSITION read as in 2014-2017 (Keystone's water
+  services for shale gas producers, a service provider's, sold in 2019; the greenhouse gas words American Water's own emissions goals).
+- **Adds nothing:** 40 non-earnings 8-Ks (officers and directors, annual meetings, financings, the Pivotal forward sale agreements,
+  rate cases, the New York sale agreement and its updates, the Homeowner Services Group sale and its closing, the COVID-19 risk factor
+  update), each with its reason (`adds_nothing`; "per diluted" absent, asserted, and "earnings guidance" and "earnings per share" absent
+  but where the reason names the exception). Pivotal Home Solutions (closed 2018-06-04) and the Keystone sale are in the figures as
+  published; the New York sale (agreed 2019-11-20) is pending through the range, its assets held for sale as published. American Water
+  Works Company, Inc., NYSE: AWK on every date; Yahoo records no split or distribution (asserted by the builder).
+- **Builder changes** (`build_awk.py`; the 463 earlier models rebuild byte for byte): `LAST_BUILT` 2021-12-31, EV and CRYPTO in
+  `LIVE_READ`, the ten-year cut, the dividend's printed rate.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_awk.py 2018-01-01 2021-12-31`): 57 of 57 change no model dated before their publication; 52 change
+  the first weekly date on or after it, and 5 are inert by design (the FY2018, FY2019, FY2020 and FY2022 ranges given before their year
+  is current and restated by the next release before it becomes so, and the Q4 2018 release's FY2019 range, which the filed call
+  transcript of the next morning affirms before the first weekly date after both).
+- **Leak scans:** `leak_scan.py --from 2018-01-01` 39,664 (model, later token) pairs, 0 hits, positive control 209 of 209;
+  `forward_refs.py` 0 forward references (121 facts; a first draft's two, the Homeowner Services Group sale's closing date in the FY2021
+  guide's note and an investor day's date in an `adds_nothing` note, were rewritten before any build was committed); `selftext.py` 0
+  misses (655 tokens, 80 filings); its first pass caught **a first-draft leak**: the FY2017 vintage's EPS note named the FY2018 and FY2019
+  company figures and their items, later facts, so each vintage's note now names only its own years (rewritten and rebuilt before any
+  validation was committed; the leak scan had not flagged it); the FY2011 10-K was fetched so the notes' inherited words could be checked.
+- **Years after the as-of date:** `retro_tool run` passes on all 209, with no warning; its first pass warned on the 150 dates
+  of 2019-2021 for a later year in the greenhouse gas quotes of the ENERGY_TRANSITION reading (the 10-Ks' emission goals "by 2025"), so
+  the quotes now end before the target year (the AWK 2010-2013 rule), the 150 were rebuilt and re-run clean.
+- **Firewall** (run after the build was committed, before any outcome): FIREWALL_RESULT
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 209.** Legacy tiers AVOID 208, WATCHLIST 1 (2020-03-20, the COVID-19 low).
+- **The class follows the guided multiple against the stock's own ten-year window, whose median the 2010-2015 years hold low.** The
+  price sits at 24.1-29.7x the guide's midpoint in 2018 (the window's median 18.4-18.9x, the 80th-99th percentile), 27.3-35.5x in 2019
+  (median 18.9-20.1x), 26.2-41.4x in 2020 (median 20.2-22.1x; 2020-03-20 at the 75th) and 32.2-44.6x in 2021 (median 22.3-25.3x), so no
+  date leaves RICH. BEAR is the 0% cap (no year of the history falls on the company's figures), XBULL the best two-year run, BASE the
+  latest quarter's revenue growth less dilution.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_awk_1821.py`):
+- **every signal at its XBULL value:** 1 class (RICH to FAIR on 2020-03-20), no tier; **at its BEAR value:** 0;
+- **no EPS guide for 2018-2021** (the last full year's EPS stands): 0 classes, 1 tier; **GAAP EPS throughout** (no company figure from
+  2018, the GAAP ranges where a filing gives both): 0 classes, 1 tier; of it, **FY2017 at GAAP** (the TCJA re-measurement in) 0 classes, 1
+  tier, **FY2018 at GAAP** (the Keystone impairment in) 0, 0, **FY2019 at GAAP** (the Keystone sale loss in) 0 classes, 1 tier;
+- **the Q1 2020 adjusted FY2020 range** ($3.79-3.89, the held-for-sale depreciation added back): 0 classes, 0 tiers;
+- **the prints without the listed operating one-offs** (the insurance recoveries, the Contract Services Group gain, the Keystone sale
+  loss out of the margins and O&M): 0 classes, 0 tiers;
+- **no net share change in BASE**, **no ten-year history cut** (every year back to 2008 kept): 0 classes, 0 tiers.
+  No call of the batch moves a class but one date at XBULL: every date rests on the price against the stock's own window.
+
+Judgement calls that could carry hindsight:
+- the company's figures excluding the TCJA re-measurement, the Keystone impairment and sale loss, the Contract Services Group gain and the
+  Freedom Industries recoveries read as excluding only one-offs, by a builder who knows how the years turned out;
+- the Q1 2020 GAAP FY2020 range used over the adjusted one, its held-for-sale depreciation read as recurring;
+- the FY2021 guide used without the then pending Homeowner Services Group sale (the pending-deal rule);
+- the ten-year history cut (the house rule, applied to AWK from this batch);
+- the prints' margins and O&M kept as published under the frozen definition, the Keystone impairment line added back;
+- DURABLE with no theme covering a water utility; EV and CRYPTO read on the absence of their words;
+- the signals and their rule-T thresholds, frozen from 2008.
+
+**Ready to extend.** The fact sheet's lists stay in date order; the builder refuses a guide kind, a print field, a live theme a vintage
+was not read for, a split or distribution with no encoding and any date after 2021-12-31 (`LAST_BUILT`). A 2022-2026 batch starts with
+the Q4 2021 release and the FY2021 10-K (both 2022-02-16, after the close), appended by a `gen_awk_2226.py` that asserts this sheet
+unchanged; FY2021 carries the gain on the Homeowner Services Group sale (closed 2021-12-09), the New York sale closes after the range, the
+FY2022 range ($4.39-4.49) is already on the sheet, later 10-Ks may drop Item 6, and GENAI and GLP1 become live (`theme_reads`).
+
+The hindsight results are in `staging/retrospective/AWK/FINDINGS.md` ("2018-2021"): hypotheses, never inputs.
+
 ## ETR (Entergy Corporation): the sixty-seventh ticker, in staging, 2008-2009
 
 The ETR series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
