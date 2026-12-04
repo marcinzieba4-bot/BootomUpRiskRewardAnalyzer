@@ -615,3 +615,104 @@ drawdown -24.6 -15.5
 3y (52 dates with one): 0 of 52 cleared, 9 beat SPY; range +9.1% to +38.5%
 1y range -10.9 30.9 excess 2y -8.8 20.1
 drawdown -24.6 -24.6
+
+# PG 2022-2026: HINDSIGHT (outcomes are labels, never inputs)
+
+Written after the 2022-2026 build, its validation, README section ("PG 2022-2026"), controls, firewall and scans were committed and
+pushed (commits up to 372dc6b0), in the session that built the batch, without opening the 2008-2021 outcomes or findings. Nothing here may
+feed a fact sheet, a builder or a rule; a pattern below is a hypothesis for the owner, never a method change. Returns are total returns
+(dividends in) from each date's close, the 15%/yr hurdle over two years 32.2%; SPY is the benchmark. Tables from
+`retro/generators/pg/findings_tables.py 2022,2023,2024,2025,2026`. Only the 152 dates to 2024-11-29 have a two-year horizon; the 104 from
+2024-12-06 to 2026-11-27 have none yet (their tables are empty).
+
+**Summary.** Every one of the 256 dates is RICH (AVOID 108, WATCHLIST 51, ACCUMULATE 27, BUY 70). Of the 152 dates with a two-year
+outcome, the RICH call held on 144 (2022 45 of 52, 2023 51 of 52, 2024 48 of 48). The stock cleared the 15%/yr two-year hurdle from 8
+dates (7 of 2022, around the September-October 2022 low, 1 of 2023, 2023-03-10) and beat SPY over two years from none: its two-year
+excess return over SPY runs -6 to -62 points. The two-year price landed at BEAR on 18 dates, BASE 58, BULL 60, XBULL 16. Profile drift:
+DURABLE risk 2 then, DURABLE risk 1 in today's profile.
+
+- **2022 (52 dates):** median two-year returns +16.5% (AVOID, 42 dates) to +43.2% (BUY, 4 dates of 2022-09-30 to 2022-10-20); the 7 dates
+  over the hurdle are those of the June and September-October 2022 lows; none ahead of SPY.
+- **2023 (52 dates):** median +7% to +13% by tier, 1 date over the hurdle (2023-03-10, +34.2%), none ahead of SPY.
+- **2024 (48 dates):** median -5.6% (AVOID) to +0.8%, every call held, none ahead of SPY.
+
+Hypotheses for the owner (hindsight, not rules):
+- The price sat 2-47% above the EPP floor (19-20x) on every date while the current-FY P/E (20.3-27.9x) was at or under the window's median
+  on many of them; in 2022-2024 that RICH call met flat to moderate absolute returns and a large shortfall against SPY, the opposite of 2018.
+- The legacy tiers ranked 2022 the right way round (BUY +43.2%, WATCHLIST +30.9%, AVOID +16.5% median), the classes could not, as all
+  were RICH.
+- The guided core EPS was met each year (FY22 $5.81 against the $5.83 point, FY23 $5.90 against $5.81-6.04, FY24 $6.59 against the last
+  $6.49-6.55, FY25 $6.83 against $6.72-6.82, FY26 $6.89 against $6.83-7.10, from the facts), so the outcomes came from the multiple, not
+  the earnings inputs.
+- No encoding call of the batch moves more than 1 class (sens_pg_2226.py); only the frozen signals at XBULL (148 classes) and a five-year
+  window (17, all from December 2025, no outcome yet) would have turned dates away from RICH.
+
+Tables (two-year horizons; "Call held" counts dates whose class was confirmed by the two-year outcome):
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-12-30) | 42 | +16.5% | -4.9% to +31.2% | 0 | 0 | +5.5% | 42 |
+| class RICH, legacy tier ACCUMULATE (2022-06-17 to 2022-06-17) | 1 | +32.2% | +32.2% to +32.2% | 1 | 0 | +16.9% | 0 |
+| class RICH, legacy tier WATCHLIST (2022-09-02 to 2022-11-04) | 5 | +30.9% | +28.5% to +33.8% | 2 | 0 | +17.4% | 3 |
+| class RICH, legacy tier BUY (2022-09-30 to 2022-10-20) | 4 | +43.2% | +40.6% to +44.0% | 4 | 0 | +28.4% | 0 |
+| FY22E $5.915 (core EPS guide) (2022-01-07 to 2022-04-14) | 15 | +3.1% | -4.9% to +18.0% | 0 | 0 | -4.9% | 15 |
+| FY22E $5.83 (core EPS guide) (2022-04-21 to 2022-07-22) | 14 | +18.6% | +1.9% to +32.2% | 1 | 0 | +7.2% | 13 |
+| FY23E $5.926 (diluted EPS guide) (2022-07-29 to 2022-12-30) | 23 | +26.2% | +15.2% to +44.0% | 6 | 0 | +13.1% | 17 |
+| latest print Q1 FY22 (2022-01-07 to 2022-01-14) | 2 | -1.2% | -4.9% to -1.2% | 0 | 0 | -7.0% | 2 |
+| latest print Q2 FY22 (2022-01-20 to 2022-04-14) | 13 | +5.5% | -4.3% to +18.0% | 0 | 0 | -4.3% | 13 |
+| latest print Q3 FY22 (2022-04-21 to 2022-07-22) | 14 | +18.6% | +1.9% to +32.2% | 1 | 0 | +7.2% | 13 |
+| latest print Q4 FY22 (2022-07-29 to 2022-10-14) | 12 | +31.2% | +17.6% to +44.0% | 5 | 0 | +14.8% | 7 |
+| latest print Q1 FY23 (2022-10-20 to 2022-12-30) | 11 | +24.4% | +15.2% to +40.9% | 1 | 0 | +11.0% | 10 |
+3y (52 dates with one): 0 of 52 cleared, 0 beat SPY; range +0.4% to +32.2%
+1y range -10.2 19.5 excess 2y -43.7 -6.0
+drawdown -24.6 -11.3
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2023-01-06 to 2023-09-01) | 26 | +12.7% | +2.3% to +24.2% | 0 | 0 | +10.5% | 26 |
+| class RICH, legacy tier WATCHLIST (2023-01-27 to 2023-12-01) | 16 | +7.4% | +1.5% to +30.1% | 0 | 0 | +8.7% | 16 |
+| class RICH, legacy tier ACCUMULATE (2023-03-10 to 2023-12-29) | 10 | +7.5% | +0.9% to +34.2% | 1 | 0 | +10.8% | 9 |
+| FY23E $5.926 (diluted EPS guide) (2023-01-06 to 2023-07-21) | 29 | +16.3% | +6.6% to +34.2% | 1 | 0 | +12.8% | 28 |
+| FY24E $6.342 (diluted EPS guide) (2023-07-28 to 2023-12-29) | 23 | +6.3% | +0.9% to +10.8% | 0 | 0 | +8.2% | 23 |
+| latest print Q1 FY23 (2023-01-06 to 2023-01-13) | 2 | +10.4% | +9.3% to +10.4% | 0 | 0 | +9.8% | 2 |
+| latest print Q2 FY23 (2023-01-20 to 2023-04-14) | 13 | +23.8% | +12.7% to +34.2% | 1 | 0 | +17.2% | 12 |
+| latest print Q3 FY23 (2023-04-21 to 2023-07-21) | 14 | +12.7% | +6.6% to +19.9% | 0 | 0 | +11.6% | 14 |
+| latest print Q4 FY23 (2023-07-28 to 2023-10-13) | 12 | +7.3% | +2.3% to +10.8% | 0 | 0 | +8.2% | 12 |
+| latest print Q1 FY24 (2023-10-19 to 2023-12-29) | 11 | +3.8% | +0.9% to +8.6% | 0 | 0 | +8.2% | 11 |
+3y (48 dates with one): 0 of 52 cleared, 0 beat SPY; range -1.7% to +27.3%
+1y range -1.8 22.5 excess 2y -61.7 -14.2
+drawdown -23.0 -11.3
+
+## 2024 (48 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier ACCUMULATE (2024-01-05 to 2024-07-31) | 3 | +0.7% | -5.2% to +2.8% | 0 | 0 | +6.8% | 3 |
+| class RICH, legacy tier WATCHLIST (2024-01-12 to 2024-11-15) | 10 | +0.8% | -9.5% to +5.2% | 0 | 0 | -11.2% | 10 |
+| class RICH, legacy tier AVOID (2024-02-02 to 2024-11-29) | 35 | -5.6% | -11.8% to +10.5% | 0 | 0 | -9.2% | 35 |
+| FY24E $6.342 (diluted EPS guide) (2024-01-05 to 2024-01-19) | 3 | +0.7% | +0.7% to +2.8% | 0 | 0 | +6.8% | 3 |
+| FY24E $6.402 (core EPS guide) (2024-01-24 to 2024-04-12) | 12 | +2.1% | -7.0% to +10.5% | 0 | 0 | -1.2% | 12 |
+| FY24E $6.52 (core EPS guide) (2024-04-19 to 2024-07-26) | 15 | -6.3% | -10.6% to -2.5% | 0 | 0 | -9.2% | 15 |
+| FY25E $6.985 (core EPS guide) (2024-07-31 to 2024-11-29) | 18 | -6.7% | -11.8% to +5.2% | 0 | 0 | -12.6% | 18 |
+| latest print Q1 FY24 (2024-01-05 to 2024-01-19) | 3 | +0.7% | +0.7% to +2.8% | 0 | 0 | +6.8% | 3 |
+| latest print Q2 FY24 (2024-01-24 to 2024-04-12) | 12 | +2.1% | -7.0% to +10.5% | 0 | 0 | -1.2% | 12 |
+| latest print Q3 FY24 (2024-04-19 to 2024-07-26) | 15 | -6.3% | -10.6% to -2.5% | 0 | 0 | -9.2% | 15 |
+| latest print Q4 FY24 (2024-07-31 to 2024-10-11) | 11 | -9.6% | -11.8% to -5.2% | 0 | 0 | -13.4% | 11 |
+| latest print Q1 FY25 (2024-10-18 to 2024-11-29) | 7 | +1.2% | -2.6% to +5.2% | 0 | 0 | -12.2% | 7 |
+3y: none yet
+1y range -15.0 14.7 excess 2y -57.4 -17.4
+drawdown -23.2 -23.0
+
+## 2025 (0 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+
+## 2026 (0 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
