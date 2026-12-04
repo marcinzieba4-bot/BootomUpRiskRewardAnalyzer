@@ -2101,7 +2101,7 @@ touching either directory.
   issuer) and the 2012 name and split are left for later ranges; RICH 74, FAIR 23, CHEAP 8 of 105 dates; a five-year window moves 75 classes,
   the signals at BEAR 30, FY2008 at a derived $1.86 15, the identified items 0; any MNST or Hansen profile in `data/business_profiles.json`,
   `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "MNST").
-  SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2009-12-31 so far),
+  SBUX (Starbucks Corporation, Nasdaq: SBUX, CIK 829224), the sixty-third ticker, sits in `staging/retrospective/SBUX` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-03): the ADBE
   machinery (`build_sbux.py`, `sbux_engine.py.tmpl`, `retro/generators/sbux/`) with Starbucks' fiscal calendar (the Sunday closest to
   September 30, each year end from the 10-Ks' own words; 53-week fiscal 1999 and 2004 as published); prices as traded (Yahoo's 2015
@@ -2123,6 +2123,23 @@ touching either directory.
   anachronism list; CHEAP and BUY on all 105 dates, robustness 8 of 8, the stock's own 1998-2007 multiples (median 40-43x) far above its
   9.7-27.9x; no other tested call (a five-year window and the signals at BEAR or XBULL included) moves a class; any SBUX profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input; the PM, MNST, PG,
-  BMW and DOW batches are separate (retro/README.md, "SBUX").
+  BMW and DOW batches are separate (retro/README.md, "SBUX"). From 2010 (a full-data batch, `gen_sbux_1013.py` appending to the 2008-2009
+  sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused, no Yahoo factor; the FY2010-FY2013
+  10-Ks are four more vintages (the earlier years carried); FY2010 $1.28, FY2011 $1.52 and FY2013 $2.26 are the company's figures
+  excluding listed one-offs (the restructuring charges; the non-routine gains; the $2,784.1 million Kraft arbitration charge, from the 8-K
+  of 2013-11-12, GAAP $0.01 failing the AAPL FY2002 test; the ACN rule, as for 2008-2009), FY2012 GAAP $1.79, and the quarters on that
+  basis where a release reconciles both columns; fiscal 2010's 53 weeks as published (the '52-week basis' figures unused); the Kraft
+  8-K's restatement is text from its date (`later_notes`, `fy_actual_later`, new in `build_sbux.py`), its figures excluding the charge
+  equalling the release's; the fiscal-year EPS ranges' midpoints (FY2010's non-GAAP excluding restructuring); revenue in words to the
+  Q2 FY11 release (BASE the latest quarter), then '~10%' and 10-13% ('low teens' and '10% or greater' words and a bound), the Q3 FY12
+  release's Q4 FY12 10-12% the first next-quarter guide; new: the consolidated operating margin targets are method r2's guided step
+  (`op_margin_guide_pct`, FY2010's non-GAAP 11-12% then 12-13%; `op_margin_step_bp`, +50-100bp, ~+100bp and +150-200bp over the last
+  full year from FY2011) and the dividend from the filing that first states each rate (`dividends`, the TMO encoding: $0.10 from the
+  8-K of 2010-03-24, $0.13, $0.17, $0.21, $0.26); Teavana in the figures from its 2012-12-31 close; DURABLE; CLOUD (live 2012-10-30)
+  out of scope, no FY2010-FY2013 10-K containing the word cloud (text only); Verismo, Starbucks Refreshers and Blonde Roast join the
+  anachronism list; CHEAP 198, FAIR 11 (July-October 2013) of 209 dates, BUY 195; a five-year window moves 125 classes, the signals at
+  BEAR 69, GAAP throughout 9, no reading of the 2010-2013 filings more; a first-draft forward reference (2011's gains named in the FY2010
+  vintage note) was caught by `forward_refs.py` and fixed before any outcome; built in a new session without opening the 2008-2009
+  outcomes or findings (retro/README.md, "SBUX 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
