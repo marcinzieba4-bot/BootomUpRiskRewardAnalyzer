@@ -15,6 +15,8 @@ successor issuer's text).
     python3 retro/generators/mnst/controls_mnst.py --from 2013-10-01 --to 2017-12-31 --start 2014-01-06 --end 2017-12-31   # 2014-2017
     python3 retro/generators/mnst/controls_mnst.py --from 2017-10-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31   # 2018-2021
                                                      (and each print's later 10-Q or 10-K gross sales, from that filing's date)
+    python3 retro/generators/mnst/controls_mnst.py --from 2021-10-01 --to 2026-11-27 --start 2022-01-01 --end 2026-11-27   # 2022-2026
+                                                     (and the Q4 2024 release's restated FY2023 EPS)
 """
 import argparse
 import contextlib
@@ -80,6 +82,10 @@ for i, p in enumerate(facts0["prints"]):
             cs.append((f"{p['quarter']} print, full-year EPS +$0.10", p["published"],
                        lambda f, i=i: f["prints"][i]["fy_actual"].update(
                            eps_normalized=round(f["prints"][i]["fy_actual"]["eps_normalized"] + 0.10, 2))))
+            if p["fy_actual"].get("restates"):      # (2022-2026) the earlier year the Q4 release restates
+                cs.append((f"{p['quarter']} print, restated earlier-year EPS +$0.10", p["published"],
+                           lambda f, i=i: f["prints"][i]["fy_actual"].update(
+                               restates={y: round(e + 0.10, 2) for y, e in f["prints"][i]["fy_actual"]["restates"].items()})))
 for i, v in enumerate(facts0["history_vintages"]):
     if inside(v):
         y = max(v["eps_normalized"])

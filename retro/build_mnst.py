@@ -170,6 +170,9 @@ def on_basis(facts, as_of):
             if a:
                 a["eps_normalized"], a["diluted_shares_m"] = a["eps_normalized"] / r, a["diluted_shares_m"] * r
                 a["normalization_note"] += f" (÷{r:g} for the later split)"
+                if a.get("restates"):      # (2022-2026) a year the release restates, on the release's own basis
+                    a["restates"] = {y: e / r for y, e in a["restates"].items()}
+                    a["restates_note"] += f" (÷{r:g} for the later split)"
     for v in f["history_vintages"]:
         notes = []
         for kind, op in (("eps_normalized", lambda x, r: x / r), ("diluted_shares_m", lambda x, r: x * r)):
@@ -253,6 +256,13 @@ def build(as_of, facts, raw, spx, engine, out):
                      prev_fy_gross_sales_growth=a["gross_sales_growth"],
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            # (2022-2026) a Q4 release that first prints an earlier year excluding only its listed one-offs restates that year from its
+            # date until the next 10-K vintage (the Q4 2024 release's FY2023 $1.56; the UPS, AMD and MMM `prior_eps` reading)
+            for ry, re_eps in a.get("restates", {}).items():
+                if ry in h["eps_normalized"]:
+                    h["eps_normalized"] = {**h["eps_normalized"], ry: re_eps}
+                    h["normalization"] = h["normalization"] + "; " + a["restates_note"]
+                    h["extended"] = h["extended"] + f", FY{ry[2:]} restated by {p['source']} ({p['published']})"
     latest = prints[-1]
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     public = [p for p in facts["prints"] if p["published"] <= as_of]
@@ -350,13 +360,21 @@ def build(as_of, facts, raw, spx, engine, out):
                f"{scopes}: {h['cloud_note']}, and Monster sells beverages, holding no on-premise hardware, storage, database or "
                "data-center business), so the watch list is empty and the 10-K's words on competition stay here (the PEP obesity rule)")
     else:      # (2014-2017) from ECOMMERCE's live date: each live theme read on the vintage 10-K's own words (its `theme_notes`)
-        read = {"CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}      # (2018-2021) EV and CRYPTO
+        read = {"CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO",      # (2018-2021) EV and CRYPTO
+                "GENAI", "GLP1"}                                                             # (2022-2026) GENAI and GLP1
         if keys[0] != "OFFSHORE" or not set(keys[1:]) <= read or not h.get("theme_notes"):
             sys.exit(f"{as_of}: a disruption theme with no MNST reading is live ({keys}): decide its reading first")
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
-        why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (of the live themes, "
-               f"{scopes}: " + "; ".join(h["theme_notes"][k] for k in keys[1:]) + "), so the watch list is empty and the 10-K's words "
-               "on competition stay here (the PEP obesity rule)")
+        if "GLP1" not in keys:
+            why = (h["why"] + f"; no disruption theme in taxonomy_eras.json is live for a beverage company on this date (of the live "
+                   f"themes, {scopes}: " + "; ".join(h["theme_notes"][k] for k in keys[1:]) + "), so the watch list is empty and the "
+                   "10-K's words on competition stay here (the PEP obesity rule)")
+        else:      # (2022-2026) GLP1 (live 2023-08-08) names beverages in its scope: in scope, off the watch list until a Monster
+                   # filing names GLP-1 drugs (the PEP GLP1 rule), and none does (the vintage's `theme_notes`, asserted by the generator)
+            why = (h["why"] + f"; of the live themes in taxonomy_eras.json ({scopes}), GLP1 alone names a beverage company's business: "
+                   + h["theme_notes"]["GLP1"] + "; the others are scoped to other industries ("
+                   + "; ".join(h["theme_notes"][k] for k in keys[1:] if k != "GLP1") + "), so the watch list is empty and the 10-K's "
+                   "words on competition stay here (the PEP obesity rule)")
     cat4 = (f"(4) Operating margin — {latest['op_margin']:.2f}% in {latest['quarter']} ({latest['op_margin_bp']:+.0f}bp YoY): "
             "what the energy drinks' growth leaves after selling, marketing and distribution")
 

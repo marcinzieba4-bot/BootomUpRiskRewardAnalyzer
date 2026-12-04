@@ -4199,6 +4199,21 @@
     "note": "a Monster Energy line (MNST 2018-2021): read in the Q1 2018 release (8-K accepted 2018-05-08 16:18 ET), 'we rebranded our Monster Extra Strength Nitrous Technology® line to the Monster MAXX™ line'; the earliest file date on the first page of EDGAR full-text search results for filings under CIK 865752 (from 2001): the same filing; no model of any ticker dated before it contains it"
    },
    {
+    "term": "The Beast Unleashed",
+    "first_seen": "2022-08-04",
+    "note": "a Monster alcohol line (MNST 2022-2026): read in the Q2 2022 release (8-K accepted 2022-08-04 16:21 ET, after the close), '‘The Beast Unleashed™’ will contain 6% alcohol by volume and will initially be available in four flavors.'; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Reign Storm",
+    "first_seen": "2022-11-03",
+    "note": "a Monster Energy line (MNST 2022-2026): read in the Q3 2022 release (8-K accepted 2022-11-03 16:23 ET, after the close), 'four flavors of Reign Storm™ in 12 oz slim aluminum cans'; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Monster Tour Water",
+    "first_seen": "2022-11-03",
+    "note": "a Monster water line (MNST 2022-2026): read in the Q3 2022 release (8-K accepted 2022-11-03 16:23 ET, after the close), 'In the first half of 2023, we are planning to introduce Monster Tour Water™, a pure unflavored water line'; no model of any ticker dated before it contains it"
+   },
+   {
     "term": "Pike Place Roast",
     "first_seen": "2008-04-25",
     "note": "a Starbucks coffee (SBUX 2008-2009); earliest hit of EDGAR full-text search (filings under CIK 829224, 12 hits): the preliminary-results 8-K 0000950134-08-007317 accepted 2008-04-24 16:47 ET (after the close)"
