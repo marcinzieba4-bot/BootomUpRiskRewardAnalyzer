@@ -357,6 +357,7 @@ IMP_WORDS = {
     "AW15": quote(P["AW15"], "However, accounting principles require us to recognize an impairment charge, primarily due to the weakness "
                              "of the market, which has driven our stock"),
 }
+Q4_NONE = quote(P["AW13"], "The company did not report a goodwill impairment charge in the fourth quarter of 2008.")
 OUTLOOK = {sid: absent(P[sid], "guidance") for sid in P}       # no release of the range uses the word (asserted)
 
 # ── dividends: each rate from the first filing that states it as declared (the prospectus's is an intention: unused) ─────────────
@@ -499,7 +500,8 @@ facts = {
                           {"published": SOURCES["AW1"]["published"], "source": "AW1", "quote": GW_HIST_Q}],
     "impairment_effects": {"published": SOURCES["AW1"]["published"], "source": "AW1", "quote": IMP_Q,
                            "why": "the effect on net income in dollars, no per-share figure: nothing is derived (the XOM 1997 and SCHW rule)"},
-    "impairment_words": {k: {"source": k, "published": SOURCES[k]["published"], "quote": v} for k, v in IMP_WORDS.items()},
+    "impairment_words": {**{k: {"source": k, "published": SOURCES[k]["published"], "quote": v} for k, v in IMP_WORDS.items()},
+                         "AW13_quarter": {"source": "AW13", "published": SOURCES["AW13"]["published"], "quote": Q4_NONE}},
     "history_vintages": vintages,
     "company_eps": company_eps,
     "prints": prints,
