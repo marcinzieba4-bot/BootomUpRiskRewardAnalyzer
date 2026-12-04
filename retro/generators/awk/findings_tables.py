@@ -5,6 +5,7 @@ class and legacy tier, by current-FY EPS and by latest print, per year, plus 3-y
     python3 retro/generators/awk/findings_tables.py 2009
     python3 retro/generators/awk/findings_tables.py 2010,2011,2012,2013     # (AWK 2010-2013; only the years asked are read)
     python3 retro/generators/awk/findings_tables.py 2014,2015,2016,2017     # (AWK 2014-2017)
+    python3 retro/generators/awk/findings_tables.py 2018,2019,2020,2021     # (AWK 2018-2021)
 
 Run it only after the batch's build, validation outputs, README section and firewall result are committed and pushed, and
 `retro_tool.py outcome` has written the outcomes (retro/README.md, "Adding dates"). Nothing it prints may feed a fact sheet,
