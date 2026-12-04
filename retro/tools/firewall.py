@@ -116,6 +116,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2022-01-01 ETR          # ETR 2018-2021: also planted EV and CRYPTO readings and a display-only (unused) guide
     python3 retro/tools/firewall.py 2026-11-28 VMC          # VMC 2022-2026: also later readings of the 2022-2023 themes (GENAI, GLP1)
+    python3 retro/tools/firewall.py 2026-11-28 ETR          # ETR 2022-2026: also planted GENAI and GLP1 readings and a later print with no merchant price (n/r)
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -3197,7 +3198,11 @@ try:
                  eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, pe_window_start="2099-01-01",
                  theme_note="PLANTED", price_label="PLANTED", why="PLANTED")   # the CLOUD reading and price label (ETR 2010-2013)
         v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",   # each theme's reading (ETR 2014-2017)
-                                                   "EV", "CRYPTO")}                                            # EV and CRYPTO (ETR 2018-2021)
+                                                   "EV", "CRYPTO",                                             # EV and CRYPTO (ETR 2018-2021)
+                                                   "GENAI", "GLP1")}                                           # GENAI and GLP1 (ETR 2022-2026)
+        if cutoff >= "2022-01-01":         # (ETR 2022-2026) a later print with no merchant price: the None-tolerant engine's path
+            last.update(seg_pct=None, seg_note="PLANTED")
+            last["raw"].update(price=None, price_prior=None)
         for g in f["guides"]:
             if g.get("doc") == "PLANTED":
                 for k in ("eps_guide", "rev_guide", "rev_guide_label", "volume_guide"):

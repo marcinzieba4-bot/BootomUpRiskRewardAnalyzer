@@ -204,3 +204,54 @@ Legacy tiers: AVOID 202, WATCHLIST 7. Scenario landing at two years: XBULL 117, 
   says little about timing against the market.
 - The XBULL landing on 117 dates says the scenario range was set too low for a utility whose multiple was changing; it rests on the frozen
   1997-2006 thresholds and window, carried-over calls the README lists.
+
+# ETR 2022-2026: hindsight findings (labels, never inputs)
+
+Computed after the build, validation outputs, README section ("ETR 2022-2026") and firewall result were committed and pushed, with
+`retro_tool.py outcome` run serially on the 256 dates (one process, the index rebuilt once at the end; the price caches checked to parse).
+Built in a session that did not open the 2008-2021 outcomes or findings above until this step. Tables from
+`retro/generators/etr/findings_tables.py 2022,2023,2024,2025,2026`. 152 dates (2022-01-07 to 2024-11-29) have a 2-year horizon, 52
+(2024-12-06 to 2025-11-28) a 1-year one only and 52 none yet. Nothing here may feed a fact sheet, a builder or a rule; changing a rule
+means a new method version and a full re-run.
+
+## Totals (152 dates with a 2-year horizon)
+
+| Class | Dates | Median 2-yr total return | Beat SPY | Cleared 15%/yr hurdle | Call held | Median m12-24 avg price |
+|---|---|---|---|---|---|---|
+| RICH | 140 | +69.2% | 87 | 102 | 38 | +47.4% |
+| FAIR | 12 | +65.1% | 12 | 12 | 4 | +23.6% |
+
+Legacy tiers: AVOID 140, WATCHLIST 9, ACCUMULATE 3. Scenario landing at two years: XBULL 101, BULL 44, BASE 7, BEAR 0.
+
+| Year | Dates | Median 2-yr total return | Range | Beat SPY | Cleared hurdle | Call held |
+|---|---|---|---|---|---|---|
+| 2022 | 52 | +4.9% | -10.2% to +42.9% | 0 | 14 | 38 |
+| 2023 | 52 | +77.1% (RICH +92.1%, FAIR +61.9% to +70.8%) | +48.1% to +123.3% | 51 | 52 | 4 |
+| 2024 | 48 | +103.0% | +44.7% to +135.7% | 48 | 48 | 0 |
+| 2025 (1 year only) | 52 | +25.6% at one year | +8.5% to +48.5% | 47 | | |
+
+## What the outcomes say
+
+- **2022 (RICH on all 52, held on 38):** on FY21's GAAP $5.54 at 15-22x, two-year returns were +4.9% median and none beat SPY (the rate rise
+  of 2022-2023 hit utilities); the call failed only on the dates after the Q2 and Q3 2022 prints, whose two years ran into the 2024 re-rating.
+- **2023 (RICH 40, FAIR 12; held on 4):** every date cleared the hurdle and 51 beat SPY: the RICH dates returned +92% median, the 12 FAIR
+  dates of January-April 2023 +62% to +71%. The FAIR call held on 4 (within 15pp of SPY); the RICH call failed on all 40.
+- **2024 (RICH on all 48, held on none):** +103% median over two years, every date beating SPY by 20-100pp, as the market priced Entergy's
+  data-center load growth (the FY2024-FY2025 10-Ks' new load, read here as out of scope for GENAI) at 20-27x guided EPS.
+- **2025 (one year only):** the RICH calls at 20-25x returned +25.6% median at one year, 47 of 52 beating SPY so far.
+- **The deciding call did not decide these results in the class.** GAAP from 2023 (the other reading) would have made 36 dates of 2023-2024
+  CHEAP, on the IRS audit benefits' $11.10, and those dates returned strongly; that is an outcome on one stock's re-rating, not a grade of
+  the adjusted-EPS reading, which rests on the ACN rule.
+
+## Hypotheses (not rules)
+
+- The ten-year window, still holding the merchant nuclear years' 10-13x multiples, called a pure regulated utility with accelerating load
+  growth RICH on 244 of 256 dates; the market re-rated it to 20-27x. The same pattern as 2017-2018: two regimes of one stock in one
+  window. A five-year window would have moved 71 classes (59 RICH to FAIR), all before mid-2024.
+- RICH calls held in 2022, when the two years held the rate-driven utility drawdown, and failed from 2023, when they started near its
+  trough: again the class says little about timing against rates and the market.
+- The XBULL landing on 101 of 152 dates repeats the 2018-2021 finding: the scenario range, set by the frozen 1997-2006 thresholds, sits too
+  low for a utility whose multiple and growth were changing.
+- The GENAI reading (AI as demand for Entergy's power, out of scope) is consistent with the scope as written, but the outcomes say the
+  data-center demand was the largest driver of the stock: a registry theme on AI as a source of utility load is a question for the owner,
+  not a rule here.
