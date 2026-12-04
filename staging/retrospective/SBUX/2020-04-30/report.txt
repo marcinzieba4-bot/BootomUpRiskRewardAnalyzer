@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  SBUX  ·  Starbucks Corporation  ·  $76.73  ·  RETROSPECTIVE as of 2020-04-30
+  Signal: ◎ ACCUMULATE   Ratio B: 0.76x   Adj gap: -1.30  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2020-04-30; latest print Q2 FY20 (April 28, 2020)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenue, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2020E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Americas                      $ 17.41  $17.41  $21.29    +0.00    +3.88
+    +9.0% revenue in FY19
+  International                 $  5.90  $ 5.90  $ 7.22    +0.00    +1.32
+    +11.5% revenue in FY19
+  Channel Development           $  1.90  $ 1.90  $ 2.32    +0.00    +0.42
+    -13.3% revenue in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 25.21  $25.21  $30.83    +0.00    +5.62
+  FY2020E = FY19 $26.509B × (1 − 4.9%: the Q2 FY20 revenue growth (no Q3 FY20 or FY20 revenue guide in numbers), YoY, applied to the year (no FY20 revenue guide in numbers)); split pro rata to FY19 segment revenue (FY2019 10-K)
+  Q2 FY20 (April 28, 2020): revenue $5.996B -4.9% YoY (-15.5% QoQ); comparable store sales -10.0%; stores 32,050 (+6.2% YoY);
+  operating margin 8.13% (-547.2bp); EPS $0.28 vs $0.53 (-47.2%; GAAP)
+  Revenue: total net revenues $5,995.7M vs $6,305.9M a year earlier, $7,097.1M the quarter before; consolidated comparable store sales -10% (the release's highlights: 'Global comparable store sales declined 10%'); stores open 32,050 vs 30,184 a year earlier (the release's store data); operating margin 8.13% vs 13.60% (GAAP); diluted EPS $0.28 vs $0.53 (GAAP); diluted shares 1,180.7M; 'we have temporarily closed approximately 50% of our company-operated stores in the U.S.' (the COVID-19 outbreak's effects in the figures as published)
+  Q3 FY20 outlook: Q3 FY20: no revenue guide in numbers for the quarter or the year; the latest quarter's revenue growth stands in (the UNP rule); FY20 guides (Q4 FY19 release, Q1 FY20 release, the 8-K of 2020-03-05, the 8-K of 2020-04-08, Q2 FY20 release): no FY20 EPS figure in numbers (withdrawn: 'we are withdrawing our guidance for fiscal 2020 that we introduced on October 30, 2019 in conjunction with our fourth quarter and fiscal year-end 2019 earnings conference call', the 8-K of 2020-04-08); EPS words, no field: 'the fiscal 2020 guidance unchanged, excluding any impact of the coronavirus (a reaffirmation in words)' (Q1 FY20 release); no FY20 revenue figure (withdrawn: 'we are withdrawing our guidance for fiscal 2020 that we introduced on October 30, 2019 in conjunction with our fourth quarter and fiscal year-end 2019 earnings conference call', the 8-K of 2020-04-08); margin, no guided step: 'consolidated operating margin improving modestly' (Q4 FY19 release); targets not in the release, no field: no consolidated revenue or EPS figure ('unable to estimate full company financial impacts') ('we are currently unable to estimate full company financial impacts with reasonable accuracy', Q2 FY20 release); no field: the withdrawal stands; no FY20 consolidated operating margin guide in numbers, so no guided step
+
+  FY2020E EPS check:  $25.210B × 16.9% pre-tax × (1−19.5%) ÷ 1.181B  =  $2.90  (FY2020E: the FY20 EPS guide was withdrawn ('we are withdrawing our guidance for fiscal 2020 that we introduced on October 30, 2019 in conjunction with our fourth quarter and fiscal year-end 2019 earnings conference call', the 8-K of 2020-04-08), FY19's $2.92 stands)
+  FY2022E BEAR check: $25.210B × 16.9% ÷ 1.124B  =  $3.04  (scenario $2.37)
+  FY2022E BULL check: $30.830B × 17.2% ÷ 1.124B  =  $3.81  (scenario $4.09)
+  Every 1pp of pre-tax margin ≈ $0.172 EPS ≈ $4.62/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        +17.0%    ≥20.0%    ≥24.0%    ≥34.0%     -4.9%  ⚠ BEAR  █░░░
+  Comparable store sales                 +4.0%     ≥5.0%     ≥7.0%    ≥10.0%    -10.0%  ⚠ BEAR  █░░░
+  Store count growth                    +13.0%    ≥19.0%    ≥24.0%    ≥40.0%     +6.2%  ⚠ BEAR  █░░░
+  EPS growth                            -46.0%   ≥-11.0%    ≥23.0%    ≥88.0%    -47.2%  ⚠ BEAR  █░░░
+  Operating margin change             -250.0bp  ≥-100.0bp   ≥60.0bp  ≥110.0bp  -547.2bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   2.49 / 4.00  (back-solved from $76.73 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj +0.00  →  Adj composite 1.19  →  Gap -1.30  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenue +7.2%, comparable store sales +5%, stores open 31,256 (+6.6%)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 26.3x FY20E vs a 26.9x 10-yr median (45th percentile of its own range)  (+0.08 × 25%  =  +0.020)
+    -  Growth vs own history: Q2 FY20 revenue growth (no Q3 FY20 or FY20 revenue guide in numbers) -4.9% vs a 10.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Cash and short-term investments $2.625B (Q2 FY20), debt $14.015B (long-term debt, its current portion and short-term debt in the balance sheet), FY19 free cash flow $3.240B (net cash provided by operating activities $5,047.0M less additions to property, plant and equipment $1,806.6M), dividend $0.41 a quarter  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -4.9%    +17.0%  +21.9%  Traffic falls and new stores stop add…
+  Comparable store sales                -10.0%     +4.0%  +14.0%  Fewer transactions in stores open 13 …
+  Store count growth                     +6.2%    +13.0%   +6.8%  Net new store openings slow or closur…
+  EPS growth                            -47.2%    -46.0%   +1.2%  Fixed store costs deleverage on softe…
+  Operating margin change             -547.2bp  -250.0bp  +297.2bp  Occupancy and store labour outgrow re…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$55.70  (model)  /  $43.37 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: revenue went from +7.0% (Q1 FY20) to -4.9% YoY (Q2 FY20), -15.5% on the quarter before;
+  the bear case needs comparable store sales (-10.0% now) and the operating
+  margin (-547.2bp now) giving way. A slowdown shows up in comparable store sales first, then in
+  the operating margin as fixed store costs deleverage.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $2.92  (FY2020E: the FY20 EPS guide was withdrawn ('we are withdrawing our guidance for fiscal 2020 that we introduced on October 30, 2019 in conjunction with our fourth quarter and fiscal year-end 2019 earnings conference call', the 8-K of 2020-04-08), FY19's $2.92 stands)
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2010 16.9x, 2011 20.1x, 2012 19.9x, 2013 23.5x, 2014 19.8x, 2015 21.8x, 2016 26.3x, 2017 16.6x, 2018 15.0x, 2019 21.1x, 2020 19.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $55.48/share
+  Current $76.73 vs Updated EPP $55.48:  +38%  moderate distance to floor
+  Bear $43.37 vs Updated EPP $55.48:  -22%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                20.0      +24.9   BASE floor (vs -5 now)
+  Comparable store sales                         5.0      +15.0   BASE floor (vs -10 now)
+  Store count growth                            19.0      +12.8   BASE floor (vs +6 now)
+  EPS growth                                   -11.0      +36.2   BASE floor (vs -47 now)
+  Operating margin change                     -100.0     +447.2   BASE floor (vs -547 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $2.92 × (1+0.0%)² = $2.92
+  At 26x P/E (conservative):  $75.92/share
+  + Cumul. dividends (2yr):  +$3.38/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $75.92  (▼0.81 from $76.73)
+  Conservative total return:  +3% over 2yr  = +2%/yr
+
+  At 26.3x the multiple is already near its 26x median, so the conservative
+  case is a growth question: breakeven at 26x needs FY2022E EPS of $2.82,
+  i.e. -1.7%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $50.02  –  $99.72  (at 54th pct of range)
+  Annual dividend:      $1.64/share  (yield 2.1%)
+  Realized vol:         42% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.11
+  1-sigma range (1yr):  $44.27  –  $109.19  ($76.73 ± 42%)
+  2-sigma range (1yr):  $11.82  –  $141.64
+  ────────────────────────────────────────────────────────────
+  Bear $43.37 requires:  ~1.0σ price move  (within normal vol range)
+  A coffee retailer priced on its growth: the stock is +36% off its March
+  low (52 weeks) while revenue went from +7.0% (Q1 FY20) to -4.9% YoY (Q2 FY20), -15.5% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        2.37   18.3x  $  43.37    72.2%      9.5%   +62.8pp  EPS -9.9%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        2.78   26.9x  $  74.78    20.7%     33.0%   -12.3pp  EPS -2.5%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        4.09   29.5x  $ 120.66     5.9%     48.4%   -42.5pp  EPS +18.4%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.98   31.1x  $ 154.88     1.1%      9.1%    -8.0pp  EPS +30.6%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $55.70  /  Market EV: $101.34  /  Current: $76.73
+  Conservative EV (2yr, ④): $75.92 + $3.38 divs = $79.30 total value
+  Downside (→ Bear $43.37): 43.5%   Upside (→ Bull $120.66): 57.3%   Ratio B 0.76x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $76.73 the market needs $101.48 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.49 against a model
+  read of 1.19: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.76x     +38%    -1.30  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.47x     +38%    -1.14  OVERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.06x     +38%    -1.54  OVERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.67x     +38%    -1.24  OVERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.86x     +38%    -1.37  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.76x     +38%    -1.00  OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.76x     +19%    -1.30  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.76x     +38%    -1.12  OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 FY20 print (July) — revenue against the Q2 FY20 revenue growth (no Q3 FY20 or FY20 revenue guide in numbers): -4.9% YoY
+  (2) Comparable store sales — -10.0% in Q2 FY20: traffic and ticket in stores open 13 months or longer
+  (3) A numeric FY20 EPS guide — none in force
+  (4) Net new stores — 32,050 open, +6.2% YoY in Q2 FY20 (FY19: +6.6%)
+  (5) Capital structure at 26x — repurchases $10.22B and dividends paid $1.76B in FY19 (the cash flow statement)
+  ◎ ACCUMULATE  |  EPP floor $55.48  |  ADD below ~$63.56  |  TRIM above $120.66
+════════════════════════════════════════════════════════════════════════
+
