@@ -1,0 +1,51 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "ETR",
+ "as_of": "2025-01-17",
+ "computed": "2026-12-04",
+ "data_source": "Yahoo Finance daily closes + dividends (ETR, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2025-07-17",
+   "price": 84.54,
+   "dividends": 1.2,
+   "total_return_pct": 4.6,
+   "benchmark_total_return_pct": 5.7,
+   "excess_pct": -1.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2026-01-16",
+   "price": 96.42,
+   "dividends": 2.44,
+   "total_return_pct": 20.6,
+   "benchmark_total_return_pct": 17.0,
+   "excess_pct": 3.6,
+   "hurdle_pct": 15.0
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-04-30",
+   "price": 117.91
+  },
+  "low": {
+   "date": "2025-01-28",
+   "price": 77.62
+  },
+  "max_drawdown_pct": -16.8,
+  "return_to_avg_price_m12_m24_pct": 31.5
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "DURABLE",
+   "risk": 1,
+   "why": "Regulated Gulf-coast utility; capex plan priced at ~24x",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
