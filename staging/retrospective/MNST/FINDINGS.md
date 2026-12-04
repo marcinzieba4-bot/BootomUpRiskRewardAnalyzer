@@ -167,3 +167,86 @@ first opened after that. Labels and hypotheses only: never inputs to the method,
 - **The 2008 termination-obligation call faded:** FY2008 at a derived $1.86 moved 28 classes in the sensitivity run, but FY2008 left the
   P/E anchor with the Q4 2009 print; only the window's history carried it.
 - Scenario landing over two years: BULL on 172 dates, BASE on 37 (none BEAR); the BASE dates fall between 2010-11-05 and 2012-08-10.
+
+# MNST 2014-2017 findings (hindsight)
+
+208 weekly dates, 2014-01-10 to 2017-12-29: Monster Beverage Corporation (MNST), from 2015-06-12 the successor issuer of the holding
+company reorganization (same name, symbol and CIK). Scored only after the build, validation outputs, README section and firewall result
+were committed and pushed, on 2026-12-04; the 2008-2013 findings above and the earlier outcomes were first opened after that. Labels and
+hypotheses only: never inputs to the method, the fact sheet or another ticker. Every date has its 2- and 3-year horizons; the 15%/yr
+hurdle is +32.2% over two years. Tables from `retro/generators/mnst/findings_tables.py 2014,2015,2016,2017`.
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier ACCUMULATE (2014-01-10 to 2014-02-21) | 7 | +98.9% | +70.6% to +113.4% | 7 | 7 | +99.2% | 0 |
+| class RICH, legacy tier WATCHLIST (2014-02-28 to 2014-08-08) | 10 | +116.9% | +74.4% to +128.9% | 10 | 10 | +99.6% | 0 |
+| class FAIR, legacy tier WATCHLIST (2014-03-14 to 2014-07-18) | 11 | +102.2% | +88.4% to +129.4% | 11 | 11 | +104.4% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2014-04-11 to 2014-08-01) | 3 | +138.9% | +106.5% to +147.0% | 3 | 3 | +118.5% | 0 |
+| class RICH, legacy tier AVOID (2014-08-15 to 2014-12-26) | 20 | +54.2% | +13.6% to +84.3% | 12 | 20 | +52.9% | 0 |
+| FY13E on FY12's $1.86 (no guide) (2014-01-10 to 2014-02-21) | 7 | +98.9% | +70.6% to +113.4% | 7 | 7 | +99.2% | 0 |
+| FY14E on FY13's $1.95 (no guide) (2014-02-28 to 2014-12-26) | 44 | +88.4% | +13.6% to +147.0% | 36 | 44 | +93.1% | 0 |
+| latest print Q3 2013 (2014-01-10 to 2014-02-21) | 7 | +98.9% | +70.6% to +113.4% | 7 | 7 | +99.2% | 0 |
+| latest print Q4 2013 (2014-02-28 to 2014-05-02) | 10 | +91.7% | +74.4% to +121.1% | 10 | 10 | +104.4% | 0 |
+| latest print Q1 2014 (2014-05-09 to 2014-08-01) | 13 | +123.6% | +112.9% to +147.0% | 13 | 13 | +103.2% | 0 |
+| latest print Q2 2014 (2014-08-08 to 2014-10-31) | 13 | +64.2% | +42.7% to +128.9% | 13 | 13 | +59.8% | 0 |
+| latest print Q3 2014 (2014-11-07 to 2014-12-26) | 8 | +22.6% | +13.6% to +26.4% | 0 | 8 | +34.5% | 0 |
+3y (51 dates with one): 51 of 51 cleared, 51 beat SPY; range +60.3% to +144.4%
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 53 | +13.2% | -10.5% to +31.7% | 0 | 3 | +5.0% | 50 |
+| FY14E on FY13's $1.95 (no guide) (2015-01-02 to 2015-02-20) | 8 | +10.6% | +7.9% to +23.0% | 0 | 1 | +21.3% | 7 |
+| FY15E on FY14's $2.77 (no guide) (2015-02-27 to 2015-12-31) | 45 | +14.9% | -10.5% to +31.7% | 0 | 2 | +4.1% | 43 |
+| latest print Q3 2014 (2015-01-02 to 2015-02-20) | 8 | +10.6% | +7.9% to +23.0% | 0 | 1 | +21.3% | 7 |
+| latest print Q4 2014 (2015-02-27 to 2015-05-01) | 10 | +2.0% | -10.5% to +3.2% | 0 | 0 | +3.9% | 10 |
+| latest print Q1 2015 (2015-05-08 to 2015-07-31) | 13 | +11.6% | +4.4% to +22.1% | 0 | 2 | +7.1% | 11 |
+| latest print Q2 2015 (2015-08-07 to 2015-10-30) | 13 | +21.5% | +6.3% to +28.0% | 0 | 0 | +5.8% | 13 |
+| latest print Q3 2015 (2015-11-06 to 2015-12-31) | 9 | +26.1% | +14.9% to +31.7% | 0 | 0 | +0.8% | 9 |
+3y (53 dates with one): 8 of 53 cleared, 8 beat SPY; range -3.3% to +74.2%
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +19.1% | -1.0% to +57.1% | 13 | 11 | +20.7% | 37 |
+| FY15E on FY14's $2.77 (no guide) (2016-01-08 to 2016-02-19) | 7 | +51.7% | +33.2% to +57.1% | 7 | 3 | +18.4% | 0 |
+| FY16E on FY15's $2.84 (no guide) (2016-02-26 to 2016-11-04) | 37 | +15.6% | -1.0% to +51.0% | 3 | 3 | +18.3% | 34 |
+| FY16E on FY15's $0.947 (no guide) (2016-11-11 to 2016-12-30) | 8 | +30.4% | +5.8% to +35.6% | 3 | 5 | +31.6% | 3 |
+| latest print Q3 2015 (2016-01-08 to 2016-02-19) | 7 | +51.7% | +33.2% to +57.1% | 7 | 3 | +18.4% | 0 |
+| latest print Q4 2015 (2016-02-26 to 2016-04-22) | 9 | +28.9% | +26.1% to +51.0% | 3 | 3 | +27.3% | 6 |
+| latest print Q1 2016 (2016-04-29 to 2016-07-29) | 14 | +8.5% | -1.0% to +16.9% | 0 | 0 | +12.1% | 14 |
+| latest print Q2 2016 (2016-08-05 to 2016-10-28) | 13 | +15.9% | +6.2% to +22.7% | 0 | 0 | +19.7% | 13 |
+| latest print Q3 2016 (2016-11-04 to 2016-12-30) | 9 | +27.8% | +5.8% to +35.6% | 3 | 5 | +30.8% | 4 |
+3y (52 dates with one): 0 of 52 cleared, 1 beat SPY; range +5.1% to +51.3%
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +18.4% | -5.7% to +35.9% | 7 | 19 | +12.2% | 33 |
+| FY16E on FY15's $0.947 (no guide) (2017-01-06 to 2017-02-24) | 8 | +32.0% | +9.1% to +35.9% | 3 | 7 | +29.1% | 1 |
+| FY17E on FY16's $1.19 (no guide) (2017-03-03 to 2017-12-29) | 44 | +15.3% | -5.7% to +34.8% | 4 | 12 | +10.8% | 32 |
+| latest print Q3 2016 (2017-01-06 to 2017-02-24) | 8 | +32.0% | +9.1% to +35.9% | 3 | 7 | +29.1% | 1 |
+| latest print Q4 2016 (2017-03-03 to 2017-04-28) | 9 | +21.6% | +14.0% to +34.8% | 1 | 4 | +22.0% | 5 |
+| latest print Q1 2017 (2017-05-05 to 2017-08-04) | 14 | +25.8% | +18.4% to +33.4% | 3 | 8 | +14.5% | 6 |
+| latest print Q2 2017 (2017-08-10 to 2017-11-03) | 13 | +2.2% | -2.5% to +12.8% | 0 | 0 | +4.0% | 13 |
+| latest print Q3 2017 (2017-11-10 to 2017-12-29) | 8 | -4.9% | -5.7% to +0.4% | 0 | 0 | -6.6% | 8 |
+3y (52 dates with one): 9 of 52 cleared, 41 beat SPY; range +14.5% to +60.1%
+
+## What the 2014-2017 outcomes say (hypotheses only)
+
+- **The calls held on 120 of 208 dates, none in 2014.** All 51 dates of 2014 (RICH 37, FAIR 14) cleared the hurdle and beat SPY, +14% to
+  +147% over two years; the 31 dates to 2014-08-08 returned +71% to +147%. The 2014-08-14 announcement of the Coca-Cola transaction
+  (close $69.45 on 2014-08-08, $93.49 on 2014-08-15) and the re-rating that followed are the event the models could not see: a pending
+  deal is text until it closes, and none of the 2014 inputs carried it. FAIR (+88% to +147%) did better than RICH, so the class order
+  held while the level failed.
+- **From 2015 RICH held on most dates** (50 of 53 in 2015, 37 of 52 in 2016, 33 of 52 in 2017): two-year returns of -11% to +57%,
+  medians +13% to +19%, at 40-55x the last full year's EPS. The failures cluster in January-February 2016 (0 of 7 held) and January-July
+  2017 (12 of 31 held), each at the low end of the series' P/E against its window; the 2010-2013 findings name the same price-to-history
+  pattern.
+- **The FAIR window of 2014 rested on BASE** (Q4 2013's +14.7%, Q1 2014's +10.7%): the signals at BEAR move it back to RICH (14 classes),
+  so the one call that ordered the outcomes correctly was the latest quarter's growth, not the multiple.
+- **The batch's own readings moved no class** (the identified items, the accelerated deferred revenue, the 10-Q gross sales), so none of
+  them can explain any outcome here.
+- Scenario landing over two years: BULL on 205 dates, BASE on 3 (none BEAR). Test the deal-blindness point on other tickers with a
+  transformative announced transaction before acting; any rule change would be a new method version.
