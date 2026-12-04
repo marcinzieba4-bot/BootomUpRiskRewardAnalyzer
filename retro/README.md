@@ -53036,7 +53036,11 @@ Controls and checks (before any outcome):
   warning, the year's revenue estimate `FY_REVENUE_B = 5.2039` read as the year 2039 (no year after the as-of date in any text). The
   256 runs were made in one process with the index rebuilt once at the end (`run` rebuilds `staging/retrospective/index.json` on every
   call, which is slow and unsafe in parallel), so the per-date checks are `run`'s own.
-- **Firewall** (run after the build was committed, before any outcome): FIREWALL_RESULT.
+- **Firewall** (run after the build was committed, before any outcome): at the 12 cutoffs above, 0 refusals changed by the planted
+  later facts (the gate's control vacuous, 0 of 0, as no date after 2009 is refused), and the planted print, vintage (with every theme
+  read, GENAI and GLP1 among them), company figures, dividend, EPS guides of every year to 2027 (ranges, words and adjusted-only
+  ranges), split, company name and impairment words and the tenfold prices change 0 of the 672 to 928 earlier models, with no
+  planted text.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: CHEAP 176, RICH 65, FAIR 15.** Legacy tiers BUY 174, AVOID 52, WATCHLIST 17, ACCUMULATE 13.

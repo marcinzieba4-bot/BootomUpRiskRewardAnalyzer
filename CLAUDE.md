@@ -2449,7 +2449,7 @@ touching either directory.
   tool), GLP1 and CRYPTO out of scope (text only); NEUE KLASSE, BMW i5, iX2 and Panoramic iDrive join the anachronism list; CHEAP 163,
   RICH 73, FAIR 20; the signals at BEAR move 51 classes; built in a new session without opening the 2016-2021 outcomes or findings
   (retro/README.md, "BMW 2022-2026").
-  AWK (American Water Works Company, Inc., NYSE: AWK, CIK 1410636), the sixty-eighth ticker, sits in `staging/retrospective/AWK` (2009-02-27 to 2021-12-31 so far; 2008-01-04 to 2009-02-20 refused),
+  AWK (American Water Works Company, Inc., NYSE: AWK, CIK 1410636), the sixty-eighth ticker, sits in `staging/retrospective/AWK` (2009-02-27 to 2026-11-27; 2008-01-04 to 2009-02-20 refused),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the DOW gate-and-model machinery
   (`build_awk.py`, `awk_engine.py.tmpl`, `retro/generators/awk/`); RWE Aqua Holdings GmbH's initial public offering was priced on
   2008-04-22 (the company sold no shares) and the stock first traded on 2008-04-23, the first day of Yahoo's AWK series, so the 16 weekly
@@ -2521,7 +2521,26 @@ touching either directory.
   against a ten-year median of 18-25x), and no tested call moves more than 1 class (the signals at XBULL); a first-draft leak (later
   years' company figures in the FY2017 vintage's note) was caught by `selftext.py` and the emission goals' target year by `retro_tool run`,
   both fixed before any outcome; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "AWK
-  2018-2021").
+  2018-2021"). From 2022 (a full-data batch, `gen_awk_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged;
+  AWK's last range): 256 dates, 2022-01-07 to 2026-11-27 (the last-date rule), none refused, no Yahoo factor; the FY2021-FY2025 10-Ks
+  print no Item 6 table, so each vintage takes its statements' three years and carries the rest (the MD&A's five-year selected data
+  asserted equal), the ten fiscal years to the latest one; from Q4 2021 the statements split "Interest, net" into interest expense and
+  interest income, summed back (the HOS seller note's interest in as published); EPS at the company's figure excluding only listed
+  one-offs as decided in 2008: FY21 $4.25 before the gain on the Homeowner Services Group sale (GAAP $6.95; the gain over half the year,
+  the batch's largest call: GAAP moves 87 classes), FY22 $4.51, FY23 $4.90, FY24 $5.39 GAAP (the weather-normalized figures and those
+  excluding the amended HOS note's incremental interest remove recurring items), FY25 $5.74 without the pending Essential Utilities
+  merger's transaction costs (GAAP $5.69); the EPS ranges' midpoints, "weather-normalized" read as the normal-weather assumption, the
+  2024-2025 ranges with the note's interest (GAAP basis), FY2026's Q3 2025 range ($6.02-6.12, merger costs out) kept, the later adjusted
+  2026 ranges, which also leave out the note's interest to its 2026-02-13 repayment, no field (`eps_adjusted_only`, new in
+  `build_awk.py`; 0 classes either way); no revenue or margin guide, so BASE is the latest quarter's revenue growth plus the net share
+  change; the HOS gain stays in the Q4 2021-Q4 2022 prints' pre-tax margins as published; dividends $0.655 to $0.895 a quarter from the
+  Q1 releases; DURABLE; GENAI and GLP1 join the live themes, all nine read on each 10-K's words and out of scope (the FY2021 10-K's one
+  "artificial intelligence" a technology American Water adopts, the FY2024-FY2025 cloud words its own systems; `theme_reads`, text only);
+  the Essential Utilities merger (agreed 2025-10-27) pending through the range, text only; "Nexus Water Group" joins the anachronism list;
+  CHEAP 176, RICH 65, FAIR 15 of 256 dates (RICH through 2022 at 29-41x the guide, CHEAP on every date from 2023-07-28 at 20-28x against
+  a ten-year median of 27-28x); the signals at BEAR move 86 classes, no EPS guide 23; verbatim 372/372, controls 58/58, leak scan 0,
+  forward references 0, self-text 0 misses, 13 false calendar-year warnings (5.2039); built in a new session without opening the
+  2008-2021 outcomes or findings (retro/README.md, "AWK 2022-2026").
   ETR (Entergy Corporation, NYSE: ETR, CIK 65984), the sixty-seventh ticker, sits in `staging/retrospective/ETR` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the NEE machinery (`build_etr.py`,
   `etr_engine.py.tmpl`, `retro/generators/etr/`) with EPS guides that carry a field, an excluded first year and the ten-year roll at a Q4
