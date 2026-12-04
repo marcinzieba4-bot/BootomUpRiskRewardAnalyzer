@@ -43,6 +43,14 @@ EPS without it: EMG's signal is n/r (BASE) from that print, and the 8-K of 2012-
 guide in numbers ('guide_words', text: the company waited for SCE's 2012 general rate case decision), so FY11's core EPS stands. From
 CLOUD's 2012-10-30 the 'why' quotes every live theme's scope; no Edison International 10-K names the cloud, so CLOUD is out of scope.
 
+2014-2017 (retro/README.md, "EIX 2014-2017"): the same rules on the FY2013-FY2016 10-Ks, the sixteen releases of Q4 2013 to Q3 2017
+and the 8-K of 2015-11-09. FY2015 had no guide in numbers until the Q3 2015 release ('guide_words', text), so FY14's core EPS stands to
+it; a numeric guide published after a year's guide words supersedes them. EME emerged from Chapter 11 on 2014-04-01: the vintages from
+FY2014 carry their own key-trigger tail ('key_tail'). ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12)
+are read on each 10-K's words: no 10-K names e-commerce or streaming, and Edison International holds no oil, gas or coal reserves and
+refines nothing (SCE sold its Four Corners coal plant interest in December 2013), so ENERGY_TRANSITION is out of scope, its greenhouse gas
+risk factor quoted ('theme_quotes', text only); the FY2015-FY2016 10-Ks name the cloud only in an accounting standard (quoted).
+
 Output goes to staging/retrospective/EIX until the series is added to the archive (--out archive/retrospective/EIX).
 
 Usage
@@ -245,8 +253,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # (EIX 2010-2013) a year whose guide the company withholds in words: the latest such words, text only (FY2012)
     gws = [g for g in facts.get("guide_words", []) if g["published"] <= as_of and g["fy"] == cur_fy]
     if gws:
-        assert not egs, (as_of, "guide words and a numeric guide for the same year need an encoding first")
-        guide_ids.append(gws[-1]["source"])
+        # (EIX 2014-2017) a numeric guide published after the year's guide words supersedes them (FY2015)
+        assert not egs or egs[-1]["published"] > gws[-1]["published"], (as_of, "guide words after a numeric guide need an encoding first")
+        if not egs:
+            guide_ids.append(gws[-1]["source"])
     if dgs:       # the GAAP ranges, with the non-core items: shown only
         dg = dgs[-1]
         eps_label += (f"; the {dg['doc']}'s ${money(dg['eps_guide'][0])}-{money(dg['eps_guide'][1])} is {dg['basis_note']}, so it is "
@@ -306,8 +316,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for an electric utility on these dates
     # (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for EIX first",
-                                                                              live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"], ["OFFSHORE", "CLOUD", "ECOMMERCE"],   # (EIX 2014-2017)
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING"],
+                                       ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]), \
+        (as_of, "a live theme needs its scope reading for EIX first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric utility holding company on this date; none has dated evidence"
@@ -317,14 +329,29 @@ def build(as_of, facts, raw, spx, engine, out):
     if len(live) > 1:   # (EIX 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB, NEE, OKE and
         # WMB wording); no Edison International 10-K names the cloud (the generator asserts it), so CLOUD is out of scope
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        tq = h["theme_quotes"]
+        cloud = (tq["CLOUD_absent"] if "CLOUD_absent" in tq else          # (EIX 2014-2017) the FY2015-FY2016 10-Ks' accounting standard
+                 f"the {h['fy_label'].replace('FY', 'FY20')} 10-K names the cloud only in an accounting standard update ('{tq['CLOUD_words']}')")
         why += (f"; no disruption theme in the registry is live for an electric utility holding company on this date (of the live "
-                f"themes, {scopes}: none names electric utilities or power generation, and {h['theme_quotes']['CLOUD_absent']}), so "
+                f"themes, {scopes}: none names electric utilities or power generation, and {cloud}), so "
                 "the watch list is empty")
+        keys = [k for _, k, _ in live]
+        if len(live) > 2:    # (EIX 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION read on the vintage 10-K's own words
+            why += f"; {tq['ECOMMERCE_STREAMING_absent']}"
+        if "ENERGY_TRANSITION" in keys:
+            why += ("; ENERGY_TRANSITION's reserves and refining are out of scope: no Edison International 10-K names oil, gas or coal "
+                    "reserves of its own or a refinery, and SCE sold its interest in the coal-fired Four Corners Generating Station in "
+                    f"December 2013 ('{tq['ENERGY_TRANSITION_coal']}'); its greenhouse gas risk factor: '{tq['ENERGY_TRANSITION_ghg']}' "
+                    "(text only)")
         theme_summary = ("no theme in the registry is live for an electric utility holding company on this date (CLOUD and OFFSHORE are "
-                         "scoped to IT)")
+                         "scoped to IT" + (", ECOMMERCE to retail" if len(live) > 2 else "")
+                         + (", STREAMING to TV" if "STREAMING" in keys else "")
+                         + (", ENERGY_TRANSITION to reserves and refining" if "ENERGY_TRANSITION" in keys else "") + ")")
     if "Edison Mission Group" not in h["business_line"]:     # (EIX 2010-2013) the FY2012 vintage: EME deconsolidated
         key_tail = ("SCE's rate-regulated earnings carry the cash; EME, deconsolidated in\n"
                     "  its Chapter 11, no longer reports (EMG n/r).")
+    if h.get("key_tail"):        # (EIX 2014-2017) from the FY2014 vintage: EME emerged from Chapter 11 on 2014-04-01
+        key_tail = h["key_tail"]
     notes = [n for n in facts.get("notes", []) if n["published"] <= as_of
              and not any(n["until_vintage"] in v["sources"] for v in vintages)]
     spun = []

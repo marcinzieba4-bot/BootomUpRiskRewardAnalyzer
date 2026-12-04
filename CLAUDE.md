@@ -2543,7 +2543,7 @@ touching either directory.
   ITC transaction text only; CHEAP 133, RICH 57, FAIR 19 of 209 dates (RICH on 42 of 2012 as revenue and the merchant price fall); the
   signals at BEAR move 104 classes, no EPS guide 75, GAAP throughout 54, a five-year window 45, 2009-2010 operational 8, the as-reported
   2012-2013 ranges 6; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "ETR 2010-2013").
-  EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2013-12-31 so far),
+  EIX (Edison International, NYSE: EIX, CIK 827052), the sixty-ninth ticker, sits in `staging/retrospective/EIX` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-04): the WMB
   machinery (`build_eix.py`, `eix_engine.py.tmpl`, `retro/generators/eix/`) for the holding company of Southern California Edison (a
   regulated electric utility) and Edison Mission Group (competitive generation and Edison Capital); SCE's own securities are never priced,
@@ -2573,7 +2573,22 @@ touching either directory.
   the close from Q4 2011; dividends $0.315 to $0.3375; DURABLE, the FY2011-FY2012 10-Ks' distributed-generation sentences quoted (text
   only), CLOUD out of scope (no 10-K names the cloud); no anachronism added; RICH 138, FAIR 70, CHEAP 1 of 209 dates; no EPS guide moves
   84 classes, the signals at BEAR 71, GAAP throughout 49, the EME seam the other way 19; built in a new session without opening the
-  2008-2009 outcomes or findings (retro/README.md, "EIX 2010-2013").
+  2008-2009 outcomes or findings (retro/README.md, "EIX 2010-2013"). From 2014 (a full-data batch, `gen_eix_1417.py` appending to the
+  2008-2013 sheet, every earlier fact asserted unchanged): 209 dates, 2014-01-03 to 2017-12-29, none refused, no Yahoo factor; the
+  FY2013-FY2016 10-Ks are four more vintages (the ten fiscal years to the latest one, so 2003 leaves and BEAR moves to 2009's -15.4%/yr);
+  core EPS as decided in 2008 (2013 $3.80, 2014 $4.59, 2015 $4.10, 2016 $3.97; GAAP $2.70, $4.38, $3.02 with the $382 million tax repair
+  write-off, $3.99), the San Onofre settlement, the write-off, the NEIL recovery and discontinued operations (the EME settlement; EME
+  emerged from Chapter 11 on 2014-04-01, `key_tail`) being non-core items the releases list; every release after the close; the core
+  ranges' midpoints (FY2014 $3.60-3.80, the Q2 2014 "above the high end" words keeping it, then $4.25-4.35; FY2016 $3.81-4.01 to
+  $3.86-3.96; FY2017 $4.04-4.24 to $4.27-4.37), FY2015 withheld in words until SCE's 2015 rate case decision, so FY14's $4.59 stands on 35
+  dates, then $3.77-3.87 from the Q3 2015 release, kept by the 8-K of 2015-11-09 (a guide; its basic range with the write-off shown only;
+  new: a later numeric guide supersedes a year's guide words); no revenue or margin guide (BASE the latest quarter's revenue growth);
+  EMG n/r on every print; dividends $0.355 to $0.5425 a quarter, the Q4 2013 rate from the FY2013 10-K's quarterly data over the
+  release's misprinted $0.3350; DURABLE; ECOMMERCE and STREAMING named by no 10-K, ENERGY_TRANSITION out of scope (no reserves or
+  refinery; SCE's coal-fired Four Corners interest sold in December 2013; the greenhouse gas risk factor quoted, text only), CLOUD only in
+  an accounting standard (FY2015-FY2016); no anachronism added; RICH and AVOID on all 209 dates (14-20x against a 12x ten-year median);
+  GAAP EPS throughout moves 34 classes, no other tested call more than 4; built in a new session without opening the 2008-2013 outcomes
+  or findings (retro/README.md, "EIX 2014-2017").
   VMC (Vulcan Materials Company, NYSE: VMC; CIK 1396009, the successor issuer of CIK 103973), the sixty-sixth ticker, sits in `staging/retrospective/VMC` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-04): the IBM 2008-2009 machinery
   (`build_vmc.py`, `vmc_engine.py.tmpl`, `retro/generators/vmc/`); the Florida Rock acquisition of 2007-11-16 was made through a new

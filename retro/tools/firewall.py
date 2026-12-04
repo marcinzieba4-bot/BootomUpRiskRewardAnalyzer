@@ -57,7 +57,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2009-01-01 WFC          # the WFC series (Wells Fargo & Company) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 WMB          # the WMB series (The Williams Companies, Inc.) in staging/retrospective
     python3 retro/tools/firewall.py 2009-01-01 EIX          # the EIX series (Edison International) in staging/retrospective
-    python3 retro/tools/firewall.py 2014-01-01 EIX          # the EIX series, 2010-2013 too (retro/README.md, "EIX 2010-2013")
+    python3 retro/tools/firewall.py 2018-01-01 EIX          # the EIX series, 2010-2017 too (retro/README.md, "EIX 2010-2013", "EIX 2014-2017")
     python3 retro/tools/firewall.py 2014-01-01 WMB          # the WMB series, 2010-2013 too (retro/README.md, "WMB 2010-2013")
     python3 retro/tools/firewall.py 2018-01-01 WMB          # the WMB series, 2014-2017 too (retro/README.md, "WMB 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 WMB          # the WMB series, 2018-2021 too (retro/README.md, "WMB 2018-2021")
@@ -3379,6 +3379,9 @@ try:
         for y in (int(cutoff[:4]), int(cutoff[:4]) + 1):
             f.setdefault("guide_words", []).append({"fy": y, "published": later, "source": last["source"], "quote": "PLANTED"})
         f.setdefault("notes", []).append({"published": later, "source": last["source"], "until_vintage": "EI0", "text": "PLANTED"})
+        # (EIX 2014-2017) the later vintage's reading of ECOMMERCE, STREAMING and ENERGY_TRANSITION, and its key-trigger tail
+        v["theme_quotes"].update(ECOMMERCE_STREAMING_absent="PLANTED", ENERGY_TRANSITION_ghg="PLANTED", ENERGY_TRANSITION_coal="PLANTED")
+        v["key_tail"] = "PLANTED"
     if TICKER == "PG":     # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every
                            # fiscal year and quarter guided before CUTOFF and for the cutoff's fiscal year and the next; a later restatement
                            # of every year; a later Q4 print with absurd fiscal-year actuals for the year after the latest vintage (PG 2008-2009)
