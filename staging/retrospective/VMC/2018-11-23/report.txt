@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  VMC  ·  Vulcan Materials Company  ·  $103.13  ·  RETROSPECTIVE as of 2018-11-23
+  Signal: ◉ BUY   Ratio B: 0.08x   Adj gap: +1.78  [UNDERVALUED]
+  Point-in-time: 13 sources, latest published 2018-11-23; latest print Q3 2018 (2018-10-31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2018E revenues, USD bn  →  FY2020E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2018E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Aggregates                $     3.2  $   3.2  $   3.3      +0.0      +0.1
+    +3.7% revenues in FY17
+  Asphalt                   $     0.7  $   0.7  $   0.7      +0.0      +0.0
+    +21.4% revenues in FY17
+  Concrete                  $     0.5  $   0.5  $   0.5      +0.0      +0.0
+    +26.5% revenues in FY17
+  Calcium                   $     0.0  $   0.0  $   0.0      +0.0      +0.0
+    -12.6% revenues in FY17
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     4.4  $   4.4  $   4.5      +0.0      +0.1
+  FY2018E = FY17 $3.89B × (1 + 13.4%: no FY18 revenue guide, Q3 2018 total revenues growth as reported, applied to the year (no FY18 revenue guide)); split pro rata to FY17 segment total revenues less the Aggregates intersegment sales (the FY2017 10-K's segment note)
+  Q3 2018 (2018-10-31): total revenues $1.24B +13.3%; aggregates shipments +10.3%, aggregates price +1.8%;
+  gross margin 27.67% (-8.0bp); pre-tax margin 17.78% (+415.0bp); EPS $1.34 vs $0.82
+  Activity: total revenues $1,240.2M vs $1,094.7M a year earlier (+13.3%); aggregates shipments 56.2M tons vs 50.9M (+10.3%), freight-adjusted aggregates price $13.35 vs $13.12 (+1.8%); gross margin 27.67% of total revenues (-8bp), earnings (loss) from continuing operations before income taxes $220.5M, a 17.78% pre-tax margin (+415bp); EPS diluted from continuing operations $1.34 vs $0.82
+  FY18: no revenue or margin guide (BASE takes Q3 2018 total revenues growth as reported, +13.3%); EPS from continuing operations $3.90 from the Q3 2018 release: 'We now expect full year 2018 Adjusted EBITDA between $1.125 and $1.135 billion and earnings from continuing operations of between $3.85 and $3.95 per diluted share.'
+
+  FY2018E EPS check:  $4.4B × 9.3% pre-tax × (1−-64.2%) ÷ 0.134B  =  $5.01  (FY2018E: EPS guide from continuing operations, the Q3 2018 release's $3.85-3.95, midpoint = $3.90)
+  FY2020E BEAR check: $4.4B × 9.3% ÷ 0.140B  =  $4.81  (scenario $0.02)
+  FY2020E BULL check: $4.5B × 9.7% ÷ 0.140B  =  $5.13  (scenario $4.82)
+  Every 1pp of pre-tax margin ≈ $0.54 EPS ≈ $22/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Aggregates shipments growth        -23.0%   ≥-8.0%    ≥6.0%   ≥33.0%    +10.3%  ▲ BULL  ███░
+  Aggregates price growth             +2.0%    ≥3.0%    ≥3.0%   ≥15.0%     +1.8%  ⚠ BEAR  █░░░
+  Total revenues growth              -22.0%   ≥-8.0%    ≥7.0%   ≥33.0%    +13.3%  ▲ BULL  ███░
+  Gross margin change               -1180.0bp  ≥-600.0bp  ≥-30.0bp  ≥360.0bp    -8.0bp  ▲ BULL  ███░
+  Pre-tax margin change             -1190.0bp  ≥-620.0bp  ≥-40.0bp  ≥480.0bp  +415.0bp  ▲ BULL  ███░
+  Disruption: none live in scope     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.45 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $103 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 3.00  →  Gap +1.78  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY17 revenue +8.3%; Q3 aggregates shipments +10.3%, aggregates price +1.8%, gross margin 27.67% (-8bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 26.4x FY18E vs a 40.8x 10-yr ex-FY10 ex-FY11 ex-FY12 median (3rd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: no FY18 revenue guide, Q3 2018 total revenues growth as reported +13.3% vs a 5.0% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY17 free cash flow $0.18B, dividend $1.12 a year, purchases of common stock $60.3M in 2017; dividends paid $132.3M (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Aggregates shipments growth         +10.3%    -23.0%  -33.3%  Construction volumes keep falling
+  Aggregates price growth              +1.8%     +2.0%   +0.2%  Pricing gives way to lower volumes
+  Total revenues growth               +13.3%    -22.0%  -35.3%  Volumes and prices both turn against it
+  Gross margin change                 -8.0bp  -1180.0bp  -1172.0bp  Fixed plant costs on lower volumes
+  Pre-tax margin change             +415.0bp  -1190.0bp  -1605.0bp  Interest and charges as volumes fall
+  Disruption: none live in scope      +2.0/4    +1.0/4  -1.0/4  A registry theme comes to cover const…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$274  (model)  /  $1 (defined)
+  Bear probability (proxy model):  10.2%
+
+  KEY TRIGGER: Aggregates shipments growth went from +14.6% (Q2 2018) to +10.3% (Q3 2018);
+  the bear case needs the aggregates price (+1.8% now) and total revenues
+  (+13.3% now) to give way as well. Aggregates pricing has held through volume declines before; the bear needs
+  price, volume and the fixed-cost margin to give way together.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.90  (FY2018E: EPS guide from continuing operations, the Q3 2018 release's $3.85-3.95, midpoint = $3.90)
+  Min viable P/E at panic:          30x  [median of calendar-year P/E lows: 2008 22.8x, 2009 215.9x, 2013 284.9x, 2014 35.4x, 2015 37.8x, 2016 26.2x, 2017 25.6x, 2018 21.6x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $117/share
+  Current $103 vs Updated EPP $117:  -12%  ✓ BELOW panic floor — deep-value zone
+  Bear $1 vs Updated EPP $117:  -99%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Aggregates shipments growth                 -8.0      -18.3   BASE floor (vs +10 now)
+  Aggregates price growth                      3.0       +1.2   BASE floor (vs +2 now)
+  Total revenues growth                       -8.0      -21.3   BASE floor (vs +13 now)
+  Gross margin change                       -600.0     -592.0   BASE floor (vs -8 now)
+  Pre-tax margin change                     -620.0    -1035.0   BASE floor (vs +415 now)
+  Disruption: none live in scope               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.90 × (1+9.2%)² = $4.65
+  At 40x P/E (conservative):  $186/share
+  + Cumul. dividends (2yr):  +$2.31/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $186  (▲83 from $103)
+  Conservative total return:  +82% over 2yr  = +41%/yr
+
+  At 26.4x the multiple is already near its 40x median, so the conservative
+  case is a growth question: breakeven at 40x needs FY2020E EPS of $2.52,
+  i.e. -19.6%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $82.52  –  $141.20  (at 35th pct of range)
+  Annual dividend:      $1.12/share  (yield 1.1%)
+  Realized vol (1yr):   32% annualized
+  Beta vs broad market: 1.05
+  1-sigma range (1yr):  $70  –  $136  ($103 ± 32%)
+  2-sigma range (1yr):  $37  –  $169
+  ────────────────────────────────────────────────────────────
+  Bear $1 requires:  ~3.1σ price move  (unusual — requires fundamental break)
+  A construction aggregates producer with a 1.1 beta: the stock is +22% off its October
+  low while Aggregates shipments growth went from +14.6% (Q2 2018) to +10.3% (Q3 2018).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.02  27.9x  $      1    10.2%     72.2%   -62.1pp  EPS -92.3%/yr (worst year FY08-FY17 ex-FY10 ex-FY11 ex-FY12, capped at 0%); P/E to its 10th pct
+  BASE        4.82  40.8x  $    197    35.5%     20.7%   +14.8pp  EPS +11.2%/yr (Q3 total revenues + margin + buyback); P/E at its 10-yr ex-FY10 ex-FY11 ex-FY12 median
+  BULL        4.82  275.7x  $  1,329    45.6%      5.9%   +39.7pp  EPS +11.2%/yr (FY08-FY17 ex-FY10 ex-FY11 ex-FY12 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      41.92  327.9x  $ 13,746     8.6%      1.1%    +7.5pp  EPS +227.9%/yr (best 2-yr run FY08-FY17 ex-FY10 ex-FY11 ex-FY12, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $1,862  /  Market EV: $274  /  Current: $103
+  Conservative EV (2yr, ④): $186 + $2.31 divs = $188 total value
+  Downside (→ Bear $1): 99.0%   Upside (→ Bull $1329): 1188.7%   Ratio B 0.08x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $103 the market needs $136 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 3.00: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.08x     -12%    +1.78  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.07x     -12%    +1.99  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.09x     -12%    +1.78  UNDERVALUED / ACCUMULATE
+  Scenario EPS +1.5pp/yr                          0.08x     -12%    +1.78  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.09x     -12%    +1.95  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.08x     -12%    +2.08  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.08x     -20%    +1.78  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.08x     -12%    +1.78  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (February) — the next read on aggregates shipments (+10.3% now) and price (+1.8% now)
+  (2) Margins — gross -8.0bp and pre-tax +415.0bp in Q3 2018: volumes against fixed plant costs, energy and interest
+  (3) The FY18 outlook — EPS from continuing operations $3.90 (the Q3 2018 release's $3.85-3.95, midpoint); no revenue or margin guide
+  (4) Free cash flow — FY17 net cash provided by operating activities $644.7M less purchases of property, plant and equipment $459.6M (the statement of cash flows)
+  (5) Capital return at 26x — purchases of common stock $60.3M in 2017; dividends paid $132.3M (the statement of cash flows): management's own read of the multiple
+  ◉ BUY  |  EPP floor $117  |  ADD below ~$167  |  TRIM above $1,329
+════════════════════════════════════════════════════════════════════════
+
