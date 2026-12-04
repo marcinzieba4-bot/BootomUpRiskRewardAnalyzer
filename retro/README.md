@@ -51697,7 +51697,7 @@ Controls and checks (before any outcome):
   next-print month 'July' (both from the 2021 filings of an earlier batch, not in this download) and 'Kraft' in the FY2022 vintage's
   carried note on FY2013 (the 2013 filings).
 - **Regression:** the 733 models of 2008-2021 rebuild byte-identical after every builder change.
-- **Firewall** (after the build was committed, before any outcome): @FIREWALL@ The SBUX plants gain, for this range, the later vintage's
+- **Firewall** (after the build was committed, before any outcome): 0 files changed and no planted text at all 35 cutoffs (733 to 989 dates each). The SBUX plants gain, for this range, the later vintage's
   GENAI and GLP1 readings and a planted GLP1 acknowledgement (`firewall.py`, the SBUX block only). The cutoffs are: `2022-01-01 2022-02-02
   2022-05-04 2022-08-03 2022-11-04 2022-11-21 2022-11-30 2023-02-03 2023-05-03 2023-08-02 2023-08-08 2023-11-02 2023-11-20 2024-01-31
   2024-05-01 2024-07-31 2024-10-23 2024-10-31 2024-11-21 2025-01-29 2025-04-30 2025-07-30 2025-09-25 2025-10-30 2025-11-04 2025-11-17

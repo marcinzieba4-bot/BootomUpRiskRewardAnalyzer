@@ -2379,7 +2379,7 @@ touching either directory.
   `glp1_acknowledged`, text only), the other themes out of scope on each 10-K's words; Reinvention Plan, Oleato, Triple Shot Reinvention,
   Back to Starbucks, Green Apron Service and Boyu Capital join the anachronism list; RICH 203, FAIR 34, CHEAP 19 of 256 dates; a
   five-year window moves 70 classes, the signals at XBULL 50 and at BEAR 37; verbatim 658/658, controls 47 (1 inert, 0 earlier changes),
-  firewall @FW@; a first-draft text leak (the fiscal 2023-2026 basis words in the FY2022 vintage's note) was caught by `forward_refs.py`
+  firewall 0 changes at 35 cutoffs; a first-draft text leak (the fiscal 2023-2026 basis words in the FY2022 vintage's note) was caught by `forward_refs.py`
   and fixed before any outcome; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
   "SBUX 2022-2026").
   BMW (Bayerische Motoren Werke Aktiengesellschaft, Xetra: BMW, Yahoo BMW.DE), the sixty-fourth ticker, sits in `staging/retrospective/BMW` (2016-03-18 to 2026-11-27; 2008-2017 requested, then 2018-2021 and 2022-2026),
