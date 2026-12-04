@@ -41,6 +41,13 @@ reform's remeasurement among them); from the Q1 2019 release the company's only 
 Wholesale Commodities business (its own results), so 2019 and 2020 are GAAP, the prints' EPS is as reported, and every guide of 2019-2021
 (adjusted EPS) is display only ('unused': the last full year's EPS stands, the rollover rule); a year-ago loss measures EPS growth on its
 absolute value (the CAT rule); EV (2020-01-01) and CRYPTO (2020-10-21) join the live themes each vintage reads on its 10-K's words.
+From 2022 (retro/README.md, "ETR 2022-2026"): 2021 and 2022 stay GAAP (their adjustments still remove the EWC business's own results;
+each tested on its listed lines summed, 'one_off_tests'); from 2023, the EWC wind down completed, every adjustment is a listed one-off,
+so each year is the company's adjusted EPS (the ACN rule of 2008-2018) and the 2023-2026 adjusted guides are fields (2022's display
+only, 'unused'); a print whose two quarters' adjustments are all one-offs takes the adjusted EPS ('adjusted'); the 2-for-1 split
+effective 2024-12-13 is the 'splits' record (the shared on_basis of build_unp.py halves the per-share facts published before it, the
+guides' ranges included; prices as traded); the merchant nuclear price is n/r from the Q3 2022 print, through etr2_engine.py.tmpl, the
+None-tolerant copy; GENAI (2022-11-30) and GLP1 (2023-08-08) join the live themes each vintage reads on its 10-K's words.
 A Q4 release comes weeks before its 10-K, so a Q4 print carries its year's actuals (fy_actual) until the 10-K, the history kept at the
 ten fiscal years to the latest one (the HON, UPS and WM rule). No disruption theme in taxonomy_eras.json is live for an electric utility
 in 2008-2009 (OFFSHORE is scoped to IT services), so the watch list is empty; the builder refuses events, a change of company name, a
@@ -57,6 +64,7 @@ Usage
   python3 retro/build_etr.py --weekly 2010-01-01 2013-12-31
   python3 retro/build_etr.py --weekly 2014-01-01 2017-12-31
   python3 retro/build_etr.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_etr.py --weekly 2022-01-01 2026-11-27
   python3 retro/build_etr.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/ETR/<AS_OF>
 """
@@ -72,10 +80,11 @@ ROOT = os.path.abspath(os.path.join(HERE, ".."))
 sys.path.insert(0, HERE)
 import retro_tool  # noqa: E402
 from build_acn import MONTHS, load_series, minus_years, weekly_dates  # noqa: E402
-from build_unp import money  # noqa: E402
+from build_unp import money, on_basis  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "ETR.json")
 ENGINE = os.path.join(HERE, "templates", "etr_engine.py.tmpl")
+ENGINE_NR = os.path.join(HERE, "templates", "etr2_engine.py.tmpl")   # (ETR 2022-2026) the None-tolerant copy: nr_engine(ENGINE)
 OUT = os.path.join(ROOT, "staging", "retrospective", "ETR")
 SYMBOL = "ETR"                     # the series key and Yahoo's symbol; the listing of each date comes from 'listings'
 # rule T, the engine's signal thresholds over 1997-2006 (the FY2006 10-K, the vintage public on 2008-01-04): (BEAR, BASE, BULL, XBULL);
@@ -85,11 +94,39 @@ ENGINE_THRESHOLDS = {"kwh": (-15, -7, 1, 3), "segment": (-7, -2, 4, 5), "revenue
 RULE_T_KEYS = {"kwh": (1, False), "segment": (1, False), "revenue": (1, False), "eps": (1, False),
                "margin": (10, False)}           # (rounding unit, lower is better)
 # the live themes whose reading a vintage carries on its own 10-K's words (theme_reads, from the FY2013 vintage; retro/README.md, "ETR 2014-2017")
-READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}     # EV, CRYPTO: ETR 2018-2021
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO",    # EV, CRYPTO: ETR 2018-2021
+               "GENAI", "GLP1"}                                                                       # GENAI, GLP1: ETR 2022-2026
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
 # items the company lists as special that are a business's own recurring results or costs (the fact sheet's EPS basis per print)
 RECURRING = {"ENOI results", "Non-utility nuclear spin-off dis-synergies", "Non-Utility Nuclear spin-off dis-synergies",
              "Entergy-Koch Trading earnings", "Gulf South Pipeline earnings"}
+
+
+# (ETR 2022-2026) the n/r edits of the None-tolerant copy, each asserted once (the NEE nr_engine encoding): the merchant nuclear price is
+# None from the Q3 2022 print, scores BASE and prints n/r
+NR_EDITS = [
+    ("# and the report wording differ.\n",
+     "# and the report wording differ.\n"
+     "# This copy is the one used when the latest release does not report the merchant nuclear fleet's price\n"
+     "# (from the Q3 2022 release: Palisades, the last plant, shut down on 2022-05-20 and was sold in June 2022,\n"
+     "# and from the Q1 2023 release the earnings materials carry no EWC table): a figure the release does not\n"
+     "# report stays None, scores BASE and prints \"n/r\" (not reported). Rules, thresholds and weights are those\n"
+     "# of etr_engine.py.tmpl, line for line (the BKR bkr3, SPGI spgi2, SCHW schw2 and NEE nee2 encoding;\n"
+     "# retro/README.md, \"ETR 2022-2026\").\n"),
+    ("def _now(v, u):", "def _f(v):\n    return None if v is None else float(v)              # a figure the release does not report stays None\n\n"
+                        "def _now(v, u):"),
+    ('float(LATEST["seg_pct"])', '_f(LATEST["seg_pct"])'),
+    ("realized price {L['seg_pct']:+.1f}%;", "realized price {_now(L['seg_pct'], '%')};"),
+    ("realized price ({L['seg_pct']:+.1f}% now)", "realized price ({_now(L['seg_pct'], '%')} now)"),
+]
+
+
+def nr_engine(engine):
+    """The None-tolerant engine: `engine` with the n/r edits (the sensitivity variants of an engine carry over)."""
+    for old, new in NR_EDITS:
+        assert engine.count(old) == 1, ("an n/r edit must match the engine once", old)
+        engine = engine.replace(old, new)
+    return engine
 
 
 def fiscal_year_end(n):
@@ -134,19 +171,22 @@ def check_print(p):
     r = p["raw"]
     pct = lambda a, b: round(round((b / a - 1) * 100, 2), 1)
     m, m0 = r["opinc_m"] / r["rev_m"] * 100, r["opinc_prior_m"] / r["rev_prior_m"] * 100
+    seg = pct(r["price_prior"], r["price"]) if r["price"] is not None and r["price_prior"] is not None else None   # n/r from Q3 2022
+    assert seg is not None or p["published"] >= "2022-01-01", (p["quarter"], "a missing price before 2022 needs its encoding")
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]),
-            "kwh_pct": pct(r["gwh_prior"], r["gwh"]), "seg_pct": pct(r["price_prior"], r["price"]),
+            "kwh_pct": pct(r["gwh_prior"], r["gwh"]), "seg_pct": seg,
             "margin": round(m, 2), "margin_prior": round(m0, 2), "margin_bp": round((m - m0) * 100, 1),
             "eps_pct": (pct(p["eps_q_prior"], p["eps_q"]) if p["eps_q_prior"] > 0 else      # a year-ago loss: on its absolute value
                         round(round((p["eps_q"] - p["eps_q_prior"]) / abs(p["eps_q_prior"]) * 100, 2), 1))}
     for k, v in want.items():
-        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or (v is not None and p[k] is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
     # a print may name items that remove a recurring cost under a name of their own (from the Q1 2010 release the 'Non-utility nuclear
     # spin-off expenses' include the dis-synergies; retro/README.md, "ETR 2010-2013")
     rec = [n for n, a, b in p["special_items"] if n in RECURRING or n in p.get("recurring_items", [])]
-    basis = "as-reported" if rec else "operational"
+    # from 2022 a print whose adjustments are all one-offs takes the company's adjusted EPS (retro/README.md, "ETR 2022-2026")
+    basis = "as-reported" if rec else ("adjusted" if p["published"] >= "2022-01-01" else "operational")
     assert p["eps_basis"] == basis, (p["quarter"], "EPS basis")
-    assert (p["eps_q"], p["eps_q_prior"]) == ((p["eps_op"], p["eps_op_prior"]) if basis == "operational" else
+    assert (p["eps_q"], p["eps_q_prior"]) == ((p["eps_op"], p["eps_op_prior"]) if basis != "as-reported" else
                                               (p["eps_gaap"], p["eps_gaap_prior"])), (p["quarter"], "EPS figures")
 
 
@@ -158,11 +198,14 @@ def build(as_of, facts, raw, spx, engine, out):
     off = chart["meta"]["gmtoffset"]
     ydate = lambda v: dt.datetime.fromtimestamp(v["date"] + off, dt.timezone.utc).date().isoformat()
     yahoo = {ydate(v): v["numerator"] / v["denominator"] for v in chart.get("events", {}).get("splits", {}).values()}
-    # every split of the price data on or before AS_OF needs an encoding first; the splits after AS_OF put the window on the AS_OF
-    # share basis (the price as traded)
-    assert not [d for d in yahoo if d <= as_of], (as_of, "a split on or before AS_OF needs its encoding first")
-    assert not [s for s in facts["splits"] + facts.get("distributions", []) if s["published"] <= as_of or s["effective"] <= as_of], \
-        (as_of, "the ETR builder has no split or distribution encoding yet")
+    # a split record must sit on a split date of the price data, and every split of the price data on or before AS_OF needs one
+    # (on_basis restates the per-share facts published before it); the splits after AS_OF put the window on the AS_OF share basis
+    # (the price as traded): the 2-for-1 split of 2024-12-13 (ETR 2022-2026, the NEE encoding)
+    assert all(s["effective"] in yahoo for s in facts["splits"]), "a split's effective date must match the price data"
+    assert all(yahoo[s["effective"]] == s["ratio"] for s in facts["splits"] if s["effective"] <= as_of), "a split's ratio must match"
+    assert {d for d in yahoo if d <= as_of} <= {s["effective"] for s in facts["splits"]}, (as_of, "an unencoded split")
+    assert not [s for s in facts.get("distributions", []) if s["published"] <= as_of or s["effective"] <= as_of], \
+        (as_of, "the ETR builder has no distribution encoding")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
     for v in facts["history_vintages"]:            # the fiscal calendar the filings state must match the rule above
@@ -180,6 +223,16 @@ def build(as_of, facts, raw, spx, engine, out):
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     for p in public:                               # a print public on AS_OF must match its raw figures
         check_print(p)
+    later_splits = [s for s in facts["splits"] if s["effective"] <= as_of]
+    basis_note = lambda pub: "".join(f" (per-share figures in this text before the {s['ratio']:g}-for-1 split effective {s['effective']})"
+                                     for s in later_splits if pub < s["effective"])
+    ratio = lambda pub: math.prod(s["ratio"] for s in later_splits if pub < s["effective"])
+    facts, split_ids = on_basis(facts, as_of)
+    for g in facts["guides"]:                      # the guides' ranges on the AS_OF share basis (on_basis knows 'eps_guide' only)
+        r_ = ratio(g["published"])
+        if r_ != 1:
+            g["eps_lo"], g["eps_hi"] = g["eps_lo"] / r_, g["eps_hi"] / r_
+    public = [p for p in facts["prints"] if p["published"] <= as_of]
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -236,9 +289,11 @@ def build(as_of, facts, raw, spx, engine, out):
     if guides:
         g = guides[-1]
         eps_now = round((g["eps_lo"] + g["eps_hi"]) / 2, 2)
-        eps_label = (f"{fy_e} guide midpoint ${money(g['eps_lo'])}-{money(g['eps_hi'])} ({g['doc']}, {g['published']})")
+        eps_label = (f"{fy_e} guide midpoint ${money(g['eps_lo'])}-{money(g['eps_hi'])} ({g['doc']}, {g['published']}"
+                     + (f"; ${money(g['eps_lo'] * ratio(g['published']))}-{money(g['eps_hi'] * ratio(g['published']))} before the split"
+                        if ratio(g["published"]) != 1 else "") + ")")
         guide_text = (f"{fy_now}: EPS guidance ${money(g['eps_lo'])}-{money(g['eps_hi'])} ({g['doc']}, {g['published']}): {g['display']} "
-                      f"— basis: {g['basis']}" + (f"; {g['words']}" if g.get("words") else "")
+                      f"— basis: {g['basis']}" + (f"; {g['words']}" if g.get("words") else "") + basis_note(g["published"])
                       + f"; no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth)")
     elif shown:
         g, gs = None, shown[-1]
@@ -263,6 +318,7 @@ def build(as_of, facts, raw, spx, engine, out):
     divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts["dividends"] if d["published"] <= as_of]
     divs.append((h["published"], h["dividend_annual"], h["dividend_note"], None))
     div_pub, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
+    dividend_note += basis_note(div_pub)
 
     # ── the listing of the date ──
     lst = [x for x in facts["listings"] if x["published"] <= as_of and x["effective"] <= as_of]
@@ -341,7 +397,9 @@ def build(as_of, facts, raw, spx, engine, out):
     # keeps its name)
     who = "Entergy Wholesale Commodities' nuclear fleet's" if "Wholesale" in rw.get("price_label", "") else "Entergy Nuclear's"
     cat4 = (f"(4) {who} realized price — {latest['seg_pct']:+.1f}% in {latest['quarter']} (${rw['price']:.2f} vs "
-            f"${rw['price_prior']:.2f}/MWh): contract roll-offs against Northeast power prices")
+            f"${rw['price_prior']:.2f}/MWh): contract roll-offs against Northeast power prices" if latest["seg_pct"] is not None else
+            f"(4) {who} realized price — n/r in {latest['quarter']} ({latest['seg_note']}): the merchant nuclear business is gone, "
+            f"so the Utility's own load growth and rate cases carry the earnings")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -354,7 +412,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else [])
-           + [lst[-1]["source"]] + ([g["source"]] if g else []))
+           + [lst[-1]["source"]] + split_ids + ([g["source"]] if g else []))
     sources = [dict(id=i, **{k: v for k, v in facts["sources"][i].items() if k != "accession"}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": f"Yahoo Finance daily prices, {listed} and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
@@ -366,7 +424,8 @@ def build(as_of, facts, raw, spx, engine, out):
                    "eps_q", "eps_q_prior", "eps_pct", "eps_basis")
     if "biz" in rw:      # the prints from Q4 2009: Table 2's businesses and the price row as each release labels them
         by_biz = ", ".join(f"{n} ${b:.2f} to ${a:.2f}" for n, a, b in rw["biz"])
-        price_txt = f"{rw['price_label']} {latest['seg_pct']:+.1f}% (${rw['price_prior']:.2f} to ${rw['price']:.2f}/MWh)"
+        price_txt = (f"{rw['price_label']} {latest['seg_pct']:+.1f}% (${rw['price_prior']:.2f} to ${rw['price']:.2f}/MWh)"
+                     if latest["seg_pct"] is not None else f"merchant nuclear fleet price n/r ({latest['seg_note']})")
     else:
         by_biz = (f"Utility, Parent & Other ${rw['up_eps_prior']:.2f} to ${rw['up_eps']:.2f}, Entergy Nuclear ${rw['en_eps_prior']:.2f} to "
                   f"${rw['en_eps']:.2f}")
@@ -376,7 +435,7 @@ def build(as_of, facts, raw, spx, engine, out):
     volumes = (f"Utility retail GWh billed {latest['kwh_pct']:+.1f}% ({rw['gwh_prior']:,.0f} to {rw['gwh']:,.0f} GWh, {table} total "
                f"retail sales); {price_txt}; as-reported EPS by business: {by_biz} (display only); revenue "
                f"{latest['sales_pct']:+.1f}% as reported (${rw['rev_prior_m']:,.0f}M to ${rw['rev_m']:,.0f}M); operating income "
-               f"${rw['opinc_prior_m']:,.0f}M to ${rw['opinc_m']:,.0f}M; EPS: {latest['eps_note']}")
+               f"${rw['opinc_prior_m']:,.0f}M to ${rw['opinc_m']:,.0f}M; EPS: {latest['eps_note']}" + basis_note(latest["published"]))
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
     dil_note = f"the release's weighted-average diluted shares ({latest['quarter']}; display only)"
@@ -429,7 +488,7 @@ REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
 REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({", ".join(dict.fromkeys(h["sources"]))}, vintage {h["published"]}{h["extended"]}) ──
-EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}{("; " + "; ".join(excluded.values())) if excluded else ""}
+EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}{("; " + "; ".join(excluded.values())) if excluded else ""}{("; " + h["split_note"]) if h.get("split_note") else ""}
 REVENUE_HIST  = {R(rev)}   # Entergy Corporation operating revenues, USD bn
 SHARES_HIST   = {R({y: round(v, 1) for y, v in shares.items()})}   # diluted, millions ({h["shares_note"]})
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
@@ -456,7 +515,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}   # {dil_note}
 GROUPS          = {R([tuple(g_) for g_ in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, Utility retail GWh {h['prev_fy_kwh_pct']:+.1f}% ({h['prev_fy_gwh']:,.0f} GWh), {h.get('price_label', 'Entergy Nuclear realized price')} {h['prev_fy_seg_pct']:+.1f}% (${h['prev_fy_price']:.2f}/MWh); {latest['quarter']} operating margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, Utility retail GWh {h['prev_fy_kwh_pct']:+.1f}% ({h['prev_fy_gwh']:,.0f} GWh), {h.get('price_label', 'Entergy Nuclear realized price')} " + (f"{h['prev_fy_seg_pct']:+.1f}% (${h['prev_fy_price']:.2f}/MWh)" if h['prev_fy_seg_pct'] is not None else "n/r") + f"; {latest['quarter']} operating margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fy_label']} year-end cash ${h['cash_b']:.3f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
@@ -468,6 +527,8 @@ CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
+    if latest["seg_pct"] is None:                  # the merchant nuclear price n/r: the None-tolerant copy (ETR 2022-2026)
+        engine = nr_engine(engine)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
     return tag, latest["quarter"], stage
@@ -483,6 +544,8 @@ def main():
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
+    with open(ENGINE_NR, encoding="utf-8") as fh:      # the committed None-tolerant copy must be nr_engine(ENGINE), line for line
+        assert fh.read() == nr_engine(engine), "etr2_engine.py.tmpl must equal nr_engine(etr_engine.py.tmpl)"
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:
