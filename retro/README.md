@@ -53246,6 +53246,11 @@ Controls and checks (before any outcome):
   **Forward references:** 0 in 43 facts. **Self-text scan:** 0 misses in 540 tokens (88 dated filings).
 - **Regression:** the 105 models of 2008-2009 rebuild byte for byte; no other ticker's builder, engine or fact sheet changed (the
   firewall tool gains VMC plants).
+- **Firewall** (`firewall.py` at 2010-02-09, 2010-03-01, 2010-05-04, 2010-08-03, 2010-11-02, 2011-02-03, 2011-02-28, 2011-05-05,
+  2011-08-03, 2011-11-03, 2011-11-04, 2012-02-16, 2012-03-01, 2012-04-26, 2012-07-27, 2012-10-30, 2012-11-08, 2013-02-14, 2013-03-01,
+  2013-05-02, 2013-08-01, 2013-11-04 and 2014-01-01, run after the build, validation outputs and README section were committed and
+  pushed, before any outcome): 0 files changed and 0 models with planted text at every cutoff (110 to 314 dates each). Its VMC plants
+  now also cover a later vintage's cloud reading and a later Q4 print whose full year is a loss, excluded.
 
 Seen in the build (method behaviour, not tuned). **RICH and AVOID on all 209 dates,** robustness 8 of 8 (RICH under every variant).
 The five dates of January 2010 price 83-100x FY09E's $0.525 (the 91st-98th percentile of a 19.8-19.9x median); the 204 dates from
