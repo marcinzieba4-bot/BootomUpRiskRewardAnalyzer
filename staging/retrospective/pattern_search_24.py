@@ -62,7 +62,7 @@ import re
 import statistics
 import sys
 
-os.environ["RETRO_UNIVERSE"] = "all"
+os.environ.setdefault("RETRO_UNIVERSE", "all")   # wide_backtest.py sets wide / wide_new
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 with contextlib.redirect_stdout(io.StringIO()):
@@ -70,7 +70,7 @@ with contextlib.redirect_stdout(io.StringIO()):
 X, rt = B.X, B.rt
 MONTHS, FIRST = B.MONTHS, B.FIRST
 ORIGINAL, NEW = X.DISCOVERY + X.TEST, X.LATER
-ALL = ORIGINAL + NEW
+ALL = X.ALL          # = ORIGINAL + NEW unless RETRO_UNIVERSE widens it
 HALF_A = [m for m in MONTHS if m <= "2016-12"]
 HALF_B = [m for m in MONTHS if m >= "2017-01"]
 DAYS = B.DAYS

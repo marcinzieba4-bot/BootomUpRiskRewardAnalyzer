@@ -45,7 +45,7 @@ import os
 import statistics
 import sys
 
-os.environ["RETRO_UNIVERSE"] = "all"
+os.environ.setdefault("RETRO_UNIVERSE", "all")   # wide_backtest.py sets wide / wide_new
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 with contextlib.redirect_stdout(io.StringIO()):

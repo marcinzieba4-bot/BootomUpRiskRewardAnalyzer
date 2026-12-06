@@ -36,11 +36,19 @@ TEST = ("AAPL", "AVGO", "MSFT", "NKE", "PEP", "SHW", "WMT", "XOM")
 # The thirteen tickers built after the Ratio B / EPS studies (November 2026). Off by default, so every script and
 # document written on the first eleven reproduces unchanged; RETRO_UNIVERSE=all adds them (ratio_b_eps_24.py sets it).
 LATER = ("BKR", "BMY", "CAT", "CMCSA", "CTVA", "F", "KMI", "LMT", "MAR", "NVDA", "PFE", "RCL", "SO")
-ALL = DISCOVERY + TEST + (LATER if os.environ.get("RETRO_UNIVERSE") == "all" else ())
+# The forty-four US-listed tickers built after that (to 2026-12-04), for wide_backtest.py. RETRO_UNIVERSE=wide adds them to
+# the twenty-four; RETRO_UNIVERSE=wide_new uses them alone. BMW is left out of both: its series is priced in euros on
+# Xetra (YAHOO_SYMBOL BMW.DE), and these books are in dollars with a SPY hedge.
+WIDE = ("ADBE", "AMD", "AMGN", "AWK", "AXP", "CB", "CHTR", "CRM", "DOW", "EIX", "ETR", "FANG", "GOOG", "HON", "IBM", "INTC",
+        "JPM", "LLY", "LYB", "META", "MMM", "MNST", "MRNA", "MU", "NEE", "NEM", "NFLX", "OKE", "PG", "PM", "PYPL", "SBUX",
+        "SCHW", "SPGI", "SYK", "TMO", "TRGP", "UNH", "UPS", "V", "VMC", "WFC", "WM", "WMB")
+UNIVERSE = os.environ.get("RETRO_UNIVERSE")
+ALL = {"all": DISCOVERY + TEST + LATER, "wide": DISCOVERY + TEST + LATER + WIDE, "wide_new": WIDE}.get(UNIVERSE, DISCOVERY + TEST)
 SERIES = {t: "archive/retrospective/ACN" if t == "ACN" else f"staging/retrospective/{t}" for t in ALL}
 SETS = (("discovery (ACN, UNP, LOW)", DISCOVERY), ("out of sample (the eight newer tickers)", TEST), ("all eleven", ALL))
 PE_NOW = re.compile(r"^PE_NOW_PCTL\s*=\s*(\d+)\s*(?:#.*)?$", re.M)
-RANGE_52W = re.compile(r"52-week range:\s+\$([\d,.]+)\s+–\s+\$([\d,.]+)")
+# "since the listing range" is the form for a date less than a year after a listing (PM 2008, PYPL 2016; wide_backtest.py)
+RANGE_52W = re.compile(r"(?:52-week range|since the listing range):\s*\$([\d,.]+)\s+–\s+\$([\d,.]+)")
 med = statistics.median_high
 
 # Frozen in cross_ticker.py on ACN, UNP and LOW; copied unchanged.

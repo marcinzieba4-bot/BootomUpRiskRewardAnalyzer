@@ -40,7 +40,7 @@ import random
 import statistics
 import sys
 
-os.environ["RETRO_UNIVERSE"] = "all"
+os.environ.setdefault("RETRO_UNIVERSE", "all")   # wide_backtest.py sets wide / wide_new
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 with contextlib.redirect_stdout(io.StringIO()):
@@ -50,7 +50,7 @@ DAYS, MONTHS = H.DAYS, B.MONTHS
 ENTRIES = [B.ENTRY[m] for m in MONTHS]
 DAY_POS = {d: j for j, d in enumerate(DAYS)}
 ORIGINAL, NEW = X.DISCOVERY + X.TEST, X.LATER
-ALL = ORIGINAL + NEW
+ALL = X.ALL          # = ORIGINAL + NEW unless RETRO_UNIVERSE widens it
 TECH = ("AAPL", "MSFT", "AVGO", "ACN", "NVDA")
 UNIVERSES = (("ALL twenty-four", ALL), ("ORIGINAL eleven", ORIGINAL), ("NEW thirteen", NEW),
              ("ALL without tech", tuple(t for t in ALL if t not in TECH)))
