@@ -55,6 +55,8 @@ a fact sheet, a builder or a method rule (retro/README.md, "The one rule"). Read
     python3 staging/retrospective/net_liquidity_smooth.py                  # every table
     python3 staging/retrospective/net_liquidity_smooth.py shape            # the shape tables only (fast)
     python3 staging/retrospective/net_liquidity_smooth.py --json out.json  # also the chart data
+
+ADDED AFTER THE FIRST RUN (labelled where printed): SPY's return by regime, descriptive only.
 """
 import bisect
 import contextlib
@@ -234,8 +236,28 @@ def print_shape():
     return ch, SH
 
 
+def spy_by_regime(names=("RAW", "BAND25")):
+    """ADDED AFTER THE FIRST RUN (descriptive, labelled): SPY's daily return by the state known at the previous close."""
+    import math
+    days, v = NLS.B.IDX["SPY"]
+    pos = {d: i for i, d in enumerate(SPYD)}
+    print("\n## 3. ADDED AFTER THE FIRST RUN (descriptive): SPY by regime, a year (days; volatility)\n")
+    print("| Regime rule | Period | UP | DOWN |\n|---|---|---|---|")
+    for name in names:
+        st = CANDS[name]
+        for lo, hi in (("2008-01-01", "2016-12-31"), ("2017-01-01", "2026-12-31")):
+            acc = {"UP": [], "DOWN": []}
+            for k in range(1, len(days)):
+                if lo <= days[k] <= hi and days[k] in pos and st[pos[days[k]] - 1]:
+                    acc[st[pos[days[k]] - 1]].append(math.log(v[k] / v[k - 1]))
+            cell = lambda r: (f"{(math.exp(statistics.fmean(r) * 252) - 1) * 100:+.1f}% ({len(r)}; "
+                              f"{statistics.stdev(r) * math.sqrt(252) * 100:.1f}%)")
+            print(f"| {name} | {lo[:4]}-{hi[:4]} | {cell(acc['UP'])} | {cell(acc['DOWN'])} |")
+
+
 def main(json_path=None, shape_only=False):
     ch, SH = print_shape()
+    spy_by_regime()
     if shape_only:
         return ch
     NLS.STATE_FN = state_fn(ch)
