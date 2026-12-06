@@ -31,6 +31,14 @@ THE CHOICE (shape only; no stock return is looked at)
   - the shortest whole stretch since 2017, the median whole stretch since 2008;
   - the mean lag, in trading days, from each target turn to the candidate's switch, and the turns it misses.
 
+CHANGED AFTER THE SHAPE TABLE, before any stock return was looked at (2026-12-06):
+- The agreement score above chose RAW: the few-day flips cost it little agreement, while every smoothing adds lag.
+- That does not answer the owner's request, which was a smoother regime.
+- So the choice is re-made on a second shape rule. Among the candidates that miss no target turn and whose shortest
+  whole stretch since 2017 is at least 30 trading days (about six weeks), the one with the lowest mean lag. Ties go
+  to more agreement.
+- Both choices are printed. The strategy test runs on the second.
+
 THE TEST. The chosen regime then goes through NET_LIQUIDITY_SWITCH.md's strategy test unchanged:
 - the six bull measures, the one with the best 2008-2016 switch-book Sharpe chosen;
 - UP the bull pick, DOWN the calmest third;
@@ -211,8 +219,12 @@ def print_shape():
         s = SH[n]
         print(f"| {n} | {s['agree'] * 100:.1f}% | {s['agree17'] * 100:.1f}% | {s['n08']} | {s['n17']} | {s['short17']} | "
               f"{s['med']:.0f} | {s['lag']:.1f} | {s['miss']} |")
-    ch = sorted(ORDER, key=lambda n: (-round(SH[n]["agree"], 6), SH[n]["n08"]))[0]
-    print(f"\nChosen on shape: **{ch}**.")
+    ch1 = sorted(ORDER, key=lambda n: (-round(SH[n]["agree"], 6), SH[n]["n08"]))[0]
+    print(f"\nChosen on the pre-declared agreement score: {ch1}.")
+    ok = [n for n in ORDER if SH[n]["miss"] == 0 and SH[n]["short17"] >= 30]
+    ch = sorted(ok, key=lambda n: (SH[n]["lag"], -SH[n]["agree"]))[0]
+    print(f"Chosen on the second shape rule (changed after the shape table, before any return; no turn missed, no whole "
+          f"stretch under 30 trading days since 2017, the lowest lag among {', '.join(ok)}): **{ch}**.")
     print(f"\n## 2. {ch}'s stretches since 2017 (newest first)\n")
     print("| Regime | From | To | Trading days | 100-day average ($T) | Raw stretches inside |\n|---|---|---|---|---|---|")
     raw_sp = spells(CANDS["RAW"])
