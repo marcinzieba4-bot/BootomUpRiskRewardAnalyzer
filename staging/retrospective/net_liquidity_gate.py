@@ -75,6 +75,12 @@ true test. Labels only: nothing here may enter a model, a fact sheet, a builder 
 
     python3 staging/retrospective/net_liquidity_gate.py                  # every table
     python3 staging/retrospective/net_liquidity_gate.py --json out.json  # also the chart data
+    python3 staging/retrospective/net_liquidity_gate.py posthoc          # POST-HOC, added after the first run
+
+ADDED AFTER THE FIRST RUN (labelled where printed). The verdict failed on (b): the worst drawdown since 2017, the
+2020 crash, came in an UP regime, so the gate kept it. The shown variant with the SPY trend filter cut it most. To see
+which half does the work: the bulls with the SPY trend filter alone (no liquidity gate), beside the gate alone and
+both, in every period and on every set of stocks.
 """
 import bisect
 import contextlib
@@ -161,12 +167,14 @@ def frac(kind):
         elif kind == "monthly":
             m = MONTH_J[j]
             f[j] = 1.0 if m and MSTATE[m] == "UP" else 0.0
+        elif kind == "trendonly":                  # post-hoc
+            f[j] = 1.0 if TREND[j - 1] else 0.0
         elif kind == "always":
             f[j] = 1.0
     return f
 
 
-FRAC = {k: frac(k) for k in ("daily", "half", "trend", "monthly", "always")}
+FRAC = {k: frac(k) for k in ("daily", "half", "trend", "monthly", "always", "trendonly")}
 
 
 def gate(r, kind="daily", cash=None):
@@ -432,6 +440,44 @@ def main(json_path=None):
             json.dump(out, fh, default=str)
 
 
+def posthoc():
+    print("## ADDED AFTER THE FIRST RUN: which half cuts the drawdowns, the liquidity gate or the SPY trend filter?\n")
+    print("The bulls with the 10% stop: always held; the liquidity gate alone; the SPY trend filter alone (SPY above its")
+    print("200-day average at the previous close); both. Cash at the federal funds rate.\n")
+    u68 = RS.ALL68
+    rb = RS.daily(bull_book(u68), "FIX10")
+    books = (("Bulls always", rb, "always"), ("Liquidity gate", gate(rb), "daily"),
+             ("SPY trend only", gate(rb, "trendonly"), "trendonly"), ("Both", gate(rb, "trend"), "trend"),
+             ("SPY", P.SPY, None), ("SPY, trend only", gate(P.SPY, "trendonly"), "trendonly"))
+    for title, lo, hi in PERIODS:
+        print(f"### {title} (all 68)\n")
+        print(HEAD)
+        for k, r, fk in books:
+            print(row(k, r, lo, hi, FRAC[fk] if fk else None)[0])
+        print()
+    print("### SPY's five worst drawdowns since 2017\n")
+    print("| SPY peak | SPY trough | SPY | " + " | ".join(k for k, _, _ in books[:4]) + " |\n|---|---|---|" + "---|" * 4)
+    for pk, tr, rec, depth in episodes(P.SPY):
+        print(f"| {pk} | {tr} | {depth * 100:.1f}% | " + " | ".join(f"{window_ret(r, pk, tr) * 100:+.1f}%" for _, r, _ in books[:4]) + " |")
+    print("\n### Every set of stocks, 2017-2026 and 2008-2016 (worst drawdown / Calmar / return)\n")
+    print("| Stocks | Period | Bulls always | Liquidity gate | SPY trend only | Both |\n|---|---|---|---|---|---|")
+    for un, u in UNIVERSES:
+        r0 = rb if un == "All 68" else RS.daily(bull_book(u), "FIX10")
+        rs_ = (r0, gate(r0), gate(r0, "trendonly"), gate(r0, "trend"))
+        for title, lo, hi in (("2017-2026", "2017", None), ("2008-2016", None, "2016")):
+            cells = []
+            for x in rs_:
+                s_ = dd_stats(x, lo, hi)
+                cells.append(f"{s_['mdd'] * 100:.0f}% / {s_['calmar']:.2f} / {s_['cagr'] * 100:+.1f}%")
+            print(f"| {un} | {title} | " + " | ".join(cells) + " |")
+    sw = {k: sum(1 for j in range(2, NDAYS) if DAYS[j] >= "2017" and FRAC[k][j] != FRAC[k][j - 1])
+          for k in ("daily", "trendonly", "trend")}
+    print(f"\nSwitches since 2017: liquidity gate {sw['daily']}, SPY trend only {sw['trendonly']}, both {sw['trend']}.")
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
+    if "posthoc" in args:
+        posthoc()
+        sys.exit()
     main(args[args.index("--json") + 1] if "--json" in args else None)
