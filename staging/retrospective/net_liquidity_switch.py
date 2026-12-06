@@ -71,6 +71,13 @@ a fact sheet, a builder or a method rule (retro/README.md, "The one rule"). Read
 
     python3 staging/retrospective/net_liquidity_switch.py                  # every table
     python3 staging/retrospective/net_liquidity_switch.py --json out.json  # also the chart data
+    python3 staging/retrospective/net_liquidity_switch.py posthoc          # POST-HOC, added after the first run
+
+POST-HOC (added after the first run, labelled where printed). The run failed the pass rule: the calm third lagged
+equal weight in DOWN months too, and NL SWITCH's excess correlated -0.19 with the gold sleeve's. On all 68, A, B and
+NEW44, with the stop:
+- BULL/EQUAL: UP the chosen measure's pick, DOWN equal weight; and the same on LABEL, the literal Bull/XBULL set;
+- NL + GOLD: half NL SWITCH, half the gold sleeve, against the gold sleeve alone and THREE.
 """
 import bisect
 import contextlib
@@ -188,6 +195,8 @@ def picks(u, measure, states, mode="SWITCH"):
             out[m] = None
         elif mode == "SWITCH":
             out[m] = bull if s == "UP" else calm
+        elif mode == "BULLEQ":                      # post-hoc: UP bulls, DOWN equal weight
+            out[m] = bull if s == "UP" else None
         else:  # FLIP
             out[m] = calm if s == "UP" else bull
     return out
@@ -404,9 +413,10 @@ def main(json_path=None):
             target[t] = target.get(t, 0) + x / 3
     i = bisect.bisect_left(SPYD, d_now) - 1
     avg = statistics.fmean(NLD[i - 99:i + 1])
-    i_w = bisect.bisect_left(NL_USE, d_now) - 1
-    LEVELS = {"level": NLD[i], "week": NL_DATES[i_w], "avg": avg, "dist": NLD[i] / avg - 1, "state": nl_state(d_now)}
-    print(f"- Net liquidity ${NLD[i] / 1e6:.3f} trillion (H.4.1 of {NL_DATES[i_w]}) against its 100-day average "
+    i_w = bisect.bisect_left(NL_USE, d_now) - 1                 # the newest level, usable from d_now
+    i_u = bisect.bisect_left(NL_USE, SPYD[i]) - 1               # the level the state uses (the last trading day before)
+    LEVELS = {"level": NLD[i], "week": NL_DATES[i_u], "avg": avg, "dist": NLD[i] / avg - 1, "state": nl_state(d_now)}
+    print(f"- Net liquidity ${NLD[i] / 1e6:.3f} trillion (H.4.1 of {NL_DATES[i_u]}) against its 100-day average "
           f"${avg / 1e6:.3f} trillion ({(NLD[i] / avg - 1) * 100:+.1f}%): {LEVELS['state']}")
     for j in range(i_w - 7, i_w + 1):
         print(f"  - {NL_DATES[j]}: total assets {TA[NL_DATES[j]] / 1e6:.3f}, TGA {TGA[NL_DATES[j]] / 1e6:.3f}, "
@@ -450,6 +460,28 @@ def main(json_path=None):
             json.dump(out, fh)
 
 
+def posthoc():
+    print("## POST-HOC (added after the first run): Sharpe with the stop, 2008-16 ; 2017-26 ; full result\n")
+    u68 = RS.ALL68
+    rank = sorted(MEASURES, key=lambda ms: (-st(RS.daily(book(u68, ms), "FIX10"), None, "2016")["sharpe"], MEASURES.index(ms)))
+    ch = rank[0]
+    print(f"(chosen measure as in the main run: {ch})\n")
+    print(f"| Stocks | EQUAL FIX10 | NL SWITCH ({ch}) | BULL/EQUAL ({ch}) | BULL/EQUAL (LABEL) | GOLD SLEEVE | NL + GOLD | THREE |\n|---|---|---|---|---|---|---|---|")
+    for un, u in UNIVERSES:
+        D, G, R, _, _ = TS.sleeves(u)
+        sw = book(u, ch)
+        books = [{m: RS.equal(m, u) for m in MONTHS}, sw, book(u, ch, mode="BULLEQ"), book(u, "LABEL", mode="BULLEQ"), G,
+                 mixw([(sw, 0.5), (G, 0.5)]), mixw([(D, 1 / 3), (G, 1 / 3), (R, 1 / 3)])]
+        cells = []
+        for Wk in books:
+            r = RS.daily(Wk, "FIX10")
+            cells.append(f"{st(r, None, '2016')['sharpe']:.2f} ; {st(r, '2017', None)['sharpe']:.2f} ; {fmt(st(r))}")
+        print(f"| {un} | " + " | ".join(cells) + " |")
+
+
 if __name__ == "__main__":
     args = sys.argv[1:]
-    main(args[args.index("--json") + 1] if "--json" in args else None)
+    if "posthoc" in args:
+        posthoc()
+    else:
+        main(args[args.index("--json") + 1] if "--json" in args else None)
