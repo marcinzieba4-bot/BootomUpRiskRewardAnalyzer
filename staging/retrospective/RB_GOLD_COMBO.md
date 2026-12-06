@@ -119,4 +119,4 @@ today. The gold half buys the calm third.
    - This is post-hoc and not better than momentum. It is a different route to the same result, consistent with
      the earlier finding that low Ratio B is the better entry.
 3. **Keep DOLLAR_GOLD_COMBO.md as the strategy.** Use Ratio B to choose entries within it, or as a third sleeve. A
-   three-sleeve version is untested here.
+   three-sleeve version is tested in THREE_SLEEVE_COMBO.md.
