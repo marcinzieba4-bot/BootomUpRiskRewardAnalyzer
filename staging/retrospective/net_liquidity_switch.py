@@ -178,7 +178,17 @@ def calm_pick(names, d):
     return DG.third(names, lambda t: RG.vol_of(t, d), False)
 
 
-STATE = {m: nl_state(DG.DEC[m]) for m in MONTHS}
+STATE_FN = nl_state          # the regime rule; net_liquidity_slope.py swaps it, with STATE and ROBUST_STATES
+
+
+def robust_states():
+    """(label, state function) for the robustness section."""
+    return ([(f"Average over {n} days", lambda d, n=n: nl_state(d, n)) for n in (50, 200)]
+            + [("20-week average of the weekly levels", nl_state_weekly)])
+
+
+ROBUST_STATES = robust_states
+STATE = {m: STATE_FN(DG.DEC[m]) for m in MONTHS}
 
 
 def picks(u, measure, states, mode="SWITCH"):
@@ -347,9 +357,8 @@ def main(json_path=None):
         ROB.append({"label": label, "full": st(r), "a": a, "b": b, "ok": a > e1 and b > e2})
         print(f"| {label} | {fmt(st(r))} | {a:.2f} ; {b:.2f} | {'yes' if a > e1 and b > e2 else 'no'} |")
     rob("As fixed", S[("All 68", "NL SWITCH FIX10")])
-    for n in (50, 200):
-        rob(f"Average over {n} days", RS.daily(book(u68, CH, {m: nl_state(DG.DEC[m], n) for m in MONTHS}), "FIX10"))
-    rob("20-week average of the weekly levels", RS.daily(book(u68, CH, {m: nl_state_weekly(DG.DEC[m]) for m in MONTHS}), "FIX10"))
+    for label, fn in ROBUST_STATES():
+        rob(label, RS.daily(book(u68, CH, {m: fn(DG.DEC[m]) for m in MONTHS}), "FIX10"))
     rob("One-month picks, no cohorts", RS.daily(book(u68, CH, H=1), "FIX10"))
     rob("Costs 0.20%", DG.daily_cost(W[("All 68", "SWITCH")], "FIX10", 0.002))
     rob("Stop at 15%", RS.daily(W[("All 68", "SWITCH")], "FIX15"))
@@ -405,7 +414,7 @@ def main(json_path=None):
         else:
             formed = max(r["as_of"] for r in B.FIRST[lab].values())
             d = RG.plus(next(x for x in SPYD if x > formed), -1)
-        s = nl_state(d)
+        s = STATE_FN(d)
         rows = rows_before(d, lab if back_m else "none")
         p = bull_pick(rows, names_now, CH) if s == "UP" else calm_pick(names_now, d)
         rows_out.append([lab, d, s, sorted(p or {}), {t: rows[t][CH if CH != "LABEL" else "FUND"] for t in (p or {}) if t in rows}])
@@ -415,9 +424,13 @@ def main(json_path=None):
     avg = statistics.fmean(NLD[i - 99:i + 1])
     i_w = bisect.bisect_left(NL_USE, d_now) - 1                 # the newest level, usable from d_now
     i_u = bisect.bisect_left(NL_USE, SPYD[i]) - 1               # the level the state uses (the last trading day before)
-    LEVELS = {"level": NLD[i], "week": NL_DATES[i_u], "avg": avg, "dist": NLD[i] / avg - 1, "state": nl_state(d_now)}
+    LEVELS = {"level": NLD[i], "week": NL_DATES[i_u], "avg": avg, "dist": NLD[i] / avg - 1, "state": STATE_FN(d_now),
+              "avg20": statistics.fmean(NLD[i - 119:i - 19])}
     print(f"- Net liquidity ${NLD[i] / 1e6:.3f} trillion (H.4.1 of {NL_DATES[i_u]}) against its 100-day average "
-          f"${avg / 1e6:.3f} trillion ({(NLD[i] / avg - 1) * 100:+.1f}%): {LEVELS['state']}")
+          f"${avg / 1e6:.3f} trillion ({(NLD[i] / avg - 1) * 100:+.1f}%): {'above' if NLD[i] > avg else 'below'} it")
+    print(f"- Its 100-day average ${avg / 1e6:.3f} trillion against ${LEVELS['avg20'] / 1e6:.3f} trillion twenty trading "
+          f"days earlier ({(avg / LEVELS['avg20'] - 1) * 100:+.2f}%): {'rising' if avg > LEVELS['avg20'] else 'falling'}")
+    print(f"- The regime the book reads: {LEVELS['state']}")
     for j in range(i_w - 7, i_w + 1):
         print(f"  - {NL_DATES[j]}: total assets {TA[NL_DATES[j]] / 1e6:.3f}, TGA {TGA[NL_DATES[j]] / 1e6:.3f}, "
               f"RRP {RRP[NL_DATES[j]] / 1e6:.3f}, net {NL[j] / 1e6:.3f} ($ trillion)")
@@ -460,8 +473,8 @@ def main(json_path=None):
             json.dump(out, fh)
 
 
-def posthoc():
-    print("## POST-HOC (added after the first run): Sharpe with the stop, 2008-16 ; 2017-26 ; full result\n")
+def posthoc(title="## POST-HOC (added after the first run)"):
+    print(f"{title}: Sharpe with the stop, 2008-16 ; 2017-26 ; full result\n")
     u68 = RS.ALL68
     rank = sorted(MEASURES, key=lambda ms: (-st(RS.daily(book(u68, ms), "FIX10"), None, "2016")["sharpe"], MEASURES.index(ms)))
     ch = rank[0]
