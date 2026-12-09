@@ -7535,7 +7535,7 @@
       "start": "2026-11-04",
       "end": "2026-12-08",
       "recovered_filing_rows": true,
-      "coverage": "From the Q3 10-Q through the last available close at the December 9 cutoff.",
+      "coverage": "From the Q3 10-Q through the December 9 cutoff. December 4 is the last full week. December 8 is the last available close in the in-progress ISO week.",
       "aum_corroboration": "https://github.com/shaoxyz/financial-reports-for-kids/blob/10137eddf28f87253f9cc84a2b39bb4271d75829/outputs/financial-reports/2026-10-18-BlackRock.html"
     }
   ]

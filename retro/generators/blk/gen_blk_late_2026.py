@@ -144,7 +144,8 @@ def append_facts(base, folder, days):
         facts['tranches'].append({
             'start': date, 'end': '2026-10-09' if quarter == 2 else '2026-12-08', 'recovered_filing_rows': True,
             'coverage': ('From the Q2 10-Q to the last week before October earnings.' if quarter == 2 else
-                         'From the Q3 10-Q through the last available close at the December 9 cutoff.'),
+                         'From the Q3 10-Q through the December 9 cutoff. December 4 is the last full week. '
+                         'December 8 is the last available close in the in-progress ISO week.'),
             'aum_corroboration': Q2_CROSS_CHECK if quarter == 2 else Q3_CROSS_CHECK,
         })
     facts['batch'] = 'BlackRock archive-limited weekly intervals through December 2026'
