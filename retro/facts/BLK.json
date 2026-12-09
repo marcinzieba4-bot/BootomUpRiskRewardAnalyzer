@@ -1,0 +1,758 @@
+{
+  "ticker": "BLK",
+  "batch": "2008-2009 reduced data (draft)",
+  "publication_rule": "First trading day strictly after filing; 8-K release inventory unavailable",
+  "sources": {
+    "BLK-2007-03-13": {
+      "published": "2007-03-14",
+      "filing_date": "2007-03-13",
+      "title": "BlackRock Form 10-K, filed 2007-03-13",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2007-03-13.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet"
+    },
+    "BLK-2007-08-10": {
+      "published": "2007-08-13",
+      "filing_date": "2007-08-10",
+      "title": "BlackRock Form 10-Q, filed 2007-08-10",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2007-08-10.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet"
+    },
+    "BLK-2007-11-08": {
+      "published": "2007-11-09",
+      "filing_date": "2007-11-08",
+      "title": "BlackRock Form 10-Q, filed 2007-11-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2007-11-08.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet"
+    },
+    "BLK-2008-02-28": {
+      "published": "2008-02-29",
+      "filing_date": "2008-02-28",
+      "title": "BlackRock Form 10-K, filed 2008-02-28",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2008-02-28.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312508041884/0001193125-08-041884-index.htm"
+    },
+    "BLK-2008-05-09": {
+      "published": "2008-05-12",
+      "filing_date": "2008-05-09",
+      "title": "BlackRock Form 10-Q, filed 2008-05-09",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2008-05-09.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312508109678/0001193125-08-109678-index.htm"
+    },
+    "BLK-2008-08-08": {
+      "published": "2008-08-11",
+      "filing_date": "2008-08-08",
+      "title": "BlackRock Form 10-Q, filed 2008-08-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2008-08-08.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312508171608/0001193125-08-171608-index.htm"
+    },
+    "BLK-2008-11-07": {
+      "published": "2008-11-10",
+      "filing_date": "2008-11-07",
+      "title": "BlackRock Form 10-Q, filed 2008-11-07",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2008-11-07.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312508230033/0001193125-08-230033-index.htm"
+    },
+    "BLK-2009-03-02": {
+      "published": "2009-03-03",
+      "filing_date": "2009-03-02",
+      "title": "BlackRock Form 10-K, filed 2009-03-02",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2009-03-02.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312509041298/0001193125-09-041298-index.htm"
+    },
+    "BLK-2009-05-08": {
+      "published": "2009-05-11",
+      "filing_date": "2009-05-08",
+      "title": "BlackRock Form 10-Q, filed 2009-05-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2009-05-08.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312509105532/0001193125-09-105532-index.htm"
+    },
+    "BLK-2009-08-07": {
+      "published": "2009-08-10",
+      "filing_date": "2009-08-07",
+      "title": "BlackRock Form 10-Q, filed 2009-08-07",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2009-08-07.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312509168969/0001193125-09-168969-index.htm"
+    },
+    "BLK-2009-11-06": {
+      "published": "2009-11-09",
+      "filing_date": "2009-11-06",
+      "title": "BlackRock Form 10-Q, filed 2009-11-06",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2009-11-06.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312509227485/0001193125-09-227485-index.htm"
+    }
+  },
+  "history_vintages": [
+    {
+      "published": "2007-03-14",
+      "source": "BLK-2007-03-13",
+      "year": 2006,
+      "tax_rate": 0.35867316127542204,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2004": {
+          "revenue": 725.311,
+          "expense": 559.513,
+          "op": 165.798,
+          "fee": 633.623,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2007-03-13",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.386,
+          "expense": 850.845,
+          "op": 340.541,
+          "fee": 1018.372,
+          "eps": 3.5,
+          "assets": 452682.0,
+          "source": "BLK-2007-03-13",
+          "shares": 66.875149,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2006": {
+          "revenue": 2097.976,
+          "expense": 1626.176,
+          "op": 471.8,
+          "fee": 1841.023,
+          "eps": 3.87,
+          "assets": 1124627.0,
+          "source": "BLK-2007-03-13",
+          "shares": 83.358394,
+          "shares_source": "BLK-2007-03-13"
+        }
+      }
+    },
+    {
+      "published": "2008-02-29",
+      "source": "BLK-2008-02-28",
+      "year": 2007,
+      "tax_rate": 0.2544725764091997,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.311,
+          "expense": 559.513,
+          "op": 165.798,
+          "fee": 633.623,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2008-02-28",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.386,
+          "expense": 850.845,
+          "op": 340.541,
+          "fee": 1018.372,
+          "eps": 3.5,
+          "assets": 452682.0,
+          "source": "BLK-2008-02-28",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2097.976,
+          "expense": 1626.176,
+          "op": 471.8,
+          "fee": 1841.023,
+          "eps": 3.87,
+          "assets": 1124627.0,
+          "source": "BLK-2008-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2007": {
+          "revenue": 4844.655,
+          "expense": 3550.991,
+          "op": 1293.664,
+          "fee": 4360.249,
+          "eps": 7.53,
+          "assets": 1356644.0,
+          "source": "BLK-2008-02-28",
+          "shares": 132.08881,
+          "shares_source": "BLK-2008-02-28"
+        }
+      }
+    },
+    {
+      "published": "2009-03-03",
+      "source": "BLK-2009-03-02",
+      "year": 2008,
+      "tax_rate": 0.380765456329735,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.5,
+          "assets": 452682.0,
+          "source": "BLK-2009-03-02",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.87,
+          "assets": 1124627.0,
+          "source": "BLK-2009-03-02",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4360.0,
+          "eps": 7.53,
+          "assets": 1356644.0,
+          "source": "BLK-2009-03-02",
+          "shares": 132.08881,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4409.0,
+          "eps": 5.91,
+          "assets": 1307151.0,
+          "source": "BLK-2009-03-02",
+          "shares": 132.996426,
+          "shares_source": "BLK-2009-03-02"
+        }
+      }
+    }
+  ],
+  "prints": [
+    {
+      "published": "2007-08-13",
+      "source": "BLK-2007-08-10",
+      "fy": 2007,
+      "q": 2,
+      "quarter": "Q2 2007",
+      "current": {
+        "revenue": 1097.023,
+        "expense": 815.022,
+        "op": 282.001,
+        "fee": 976.33,
+        "eps": 1.69,
+        "shares": 131.38347,
+        "assets": 1230086.0,
+        "source": "BLK-2007-08-10"
+      },
+      "prior": {
+        "revenue": 360.733,
+        "expense": 264.05,
+        "op": 96.683,
+        "fee": 313.928,
+        "eps": 0.95,
+        "shares": 66.653479,
+        "assets": 464070.0,
+        "source": "BLK-2007-08-10"
+      }
+    },
+    {
+      "published": "2007-11-09",
+      "source": "BLK-2007-11-08",
+      "fy": 2007,
+      "q": 3,
+      "quarter": "Q3 2007",
+      "current": {
+        "revenue": 1298.079,
+        "expense": 1026.361,
+        "op": 271.718,
+        "fee": 1175.812,
+        "eps": 1.94,
+        "shares": 131.316455,
+        "assets": 1299556.0,
+        "source": "BLK-2007-11-08"
+      },
+      "prior": {
+        "revenue": 323.058,
+        "expense": 294.05,
+        "op": 29.008,
+        "fee": 274.506,
+        "eps": 0.28,
+        "shares": 67.477536,
+        "assets": 1075016.0,
+        "source": "BLK-2007-11-08"
+      }
+    },
+    {
+      "published": "2008-02-29",
+      "source": "BLK-2008-02-28",
+      "fy": 2007,
+      "q": 4,
+      "quarter": "Q4 2007",
+      "current": {
+        "revenue": 1444.179,
+        "op": 467.716,
+        "expense": 976.4630000000001,
+        "assets": 1356644.0,
+        "fee": 1312.181,
+        "eps": 2.43,
+        "shares": 132.578679,
+        "source": "BLK-2008-02-28",
+        "fee_source": "BLK-2007-11-08"
+      },
+      "prior": {
+        "revenue": 1018.525,
+        "op": 246.082,
+        "expense": 772.443,
+        "assets": 1124627.0,
+        "fee": 902.88,
+        "eps": 1.28,
+        "shares": 131.853835,
+        "source": "BLK-2008-02-28",
+        "fee_source": "BLK-2007-11-08"
+      }
+    },
+    {
+      "published": "2008-05-12",
+      "source": "BLK-2008-05-09",
+      "fy": 2008,
+      "q": 1,
+      "quarter": "Q1 2008",
+      "current": {
+        "revenue": 1300.138,
+        "expense": 904.448,
+        "op": 395.69,
+        "fee": 1174.421,
+        "eps": 1.82,
+        "shares": 132.876553,
+        "assets": 1364436.0,
+        "source": "BLK-2008-05-09"
+      },
+      "prior": {
+        "revenue": 1005.374,
+        "expense": 733.143,
+        "op": 272.231,
+        "fee": 895.926,
+        "eps": 1.48,
+        "shares": 131.89557,
+        "assets": 1154164.0,
+        "source": "BLK-2008-05-09"
+      }
+    },
+    {
+      "published": "2008-08-11",
+      "source": "BLK-2008-08-08",
+      "fy": 2008,
+      "q": 2,
+      "quarter": "Q2 2008",
+      "current": {
+        "revenue": 1386.951,
+        "expense": 981.961,
+        "op": 404.99,
+        "fee": 1218.436,
+        "eps": 2.05,
+        "shares": 133.526713,
+        "assets": 1427543.0,
+        "source": "BLK-2008-08-08"
+      },
+      "prior": {
+        "revenue": 1097.023,
+        "expense": 815.022,
+        "op": 282.001,
+        "fee": 976.33,
+        "eps": 1.69,
+        "shares": 131.38347,
+        "assets": 1230086.0,
+        "source": "BLK-2008-08-08"
+      }
+    },
+    {
+      "published": "2008-11-10",
+      "source": "BLK-2008-11-07",
+      "fy": 2008,
+      "q": 3,
+      "quarter": "Q3 2008",
+      "current": {
+        "revenue": 1313.22,
+        "expense": 859.684,
+        "op": 453.536,
+        "fee": 1139.081,
+        "eps": 1.62,
+        "shares": 134.012819,
+        "assets": 1258598.0,
+        "source": "BLK-2008-11-07"
+      },
+      "prior": {
+        "revenue": 1298.079,
+        "expense": 1026.361,
+        "op": 271.718,
+        "fee": 1175.812,
+        "eps": 1.94,
+        "shares": 131.316455,
+        "assets": 1299556.0,
+        "source": "BLK-2008-11-07"
+      }
+    },
+    {
+      "published": "2009-03-03",
+      "source": "BLK-2009-03-02",
+      "fy": 2008,
+      "q": 4,
+      "quarter": "Q4 2008",
+      "current": {
+        "revenue": 1064.0,
+        "op": 338.0,
+        "expense": 726.0,
+        "assets": 1307151.0,
+        "fee": 877.0,
+        "eps": 0.4,
+        "shares": 133.403419,
+        "source": "BLK-2009-03-02",
+        "fee_source": "BLK-2008-11-07"
+      },
+      "prior": {
+        "revenue": 1444.0,
+        "op": 468.0,
+        "expense": 976.0,
+        "assets": 1356644.0,
+        "fee": 1312.0,
+        "eps": 2.43,
+        "shares": 132.578679,
+        "source": "BLK-2009-03-02",
+        "fee_source": "BLK-2008-11-07"
+      }
+    },
+    {
+      "published": "2009-05-11",
+      "source": "BLK-2009-05-08",
+      "fy": 2009,
+      "q": 1,
+      "quarter": "Q1 2009",
+      "current": {
+        "revenue": 987.0,
+        "expense": 716.0,
+        "op": 271.0,
+        "fee": 810.0,
+        "eps": 0.62,
+        "shares": 131.797189,
+        "assets": 1283355.0,
+        "source": "BLK-2009-05-08"
+      },
+      "prior": {
+        "revenue": 1300.0,
+        "expense": 904.0,
+        "op": 396.0,
+        "fee": 1174.0,
+        "eps": 1.77,
+        "shares": 131.620744,
+        "assets": 1364436.0,
+        "source": "BLK-2009-05-08"
+      }
+    },
+    {
+      "published": "2009-08-10",
+      "source": "BLK-2009-08-07",
+      "fy": 2009,
+      "q": 2,
+      "quarter": "Q2 2009",
+      "current": {
+        "revenue": 1029.0,
+        "expense": 768.0,
+        "op": 261.0,
+        "fee": 867.0,
+        "eps": 1.59,
+        "shares": 133.364611,
+        "assets": 1373160.0,
+        "source": "BLK-2009-08-07"
+      },
+      "prior": {
+        "revenue": 1387.0,
+        "expense": 982.0,
+        "op": 405.0,
+        "fee": 1218.0,
+        "eps": 2.0,
+        "shares": 132.032538,
+        "assets": 1427543.0,
+        "source": "BLK-2009-08-07"
+      }
+    },
+    {
+      "published": "2009-11-09",
+      "source": "BLK-2009-11-06",
+      "fy": 2009,
+      "q": 3,
+      "quarter": "Q3 2009",
+      "current": {
+        "revenue": 1140.0,
+        "expense": 783.0,
+        "op": 357.0,
+        "fee": 962.0,
+        "eps": 2.27,
+        "shares": 135.902241,
+        "assets": 1434769.0,
+        "source": "BLK-2009-11-06"
+      },
+      "prior": {
+        "revenue": 1313.0,
+        "expense": 859.0,
+        "op": 454.0,
+        "fee": 1139.0,
+        "eps": 1.59,
+        "shares": 132.270351,
+        "assets": 1258598.0,
+        "source": "BLK-2009-11-06"
+      }
+    }
+  ],
+  "dividends": [
+    {
+      "published": "2007-03-14",
+      "source": "BLK-2007-03-13",
+      "quarterly": 0.67
+    },
+    {
+      "published": "2008-02-29",
+      "source": "BLK-2008-02-28",
+      "quarterly": 0.78
+    }
+  ],
+  "rows": {
+    "BLK-2007-03-13": {
+      "fiscal period": "For the fiscal year ended December 31, 2006",
+      "annual revenue": "Total revenue | 2,097,976 | 1,191,386 | 725,311 | 598,212 | 576,977",
+      "annual expense": "Total expense | 1,626,176 | 850,845 | 559,513 | 369,936 | 361,838",
+      "annual operating income": "Operating income | 471,800 | 340,541 | 165,798 | 228,276 | 215,139",
+      "annual advisory fees": "Investment advisory and administration fees: | 1,841,023 | 1,018,372 | 633,623 | 528,692 | 519,165",
+      "annual EPS": "Diluted earnings | 3.87 | 3.50 | 2.17 | 2.36 | 2.04",
+      "annual assets under management": "Total assets under management | 1,124,627 | 452,682 | 341,760 | 309,356 | 272,841",
+      "annual diluted shares": "Diluted weighted average shares outstanding | 83,358,394 | 66,875,149 | 65,960,473",
+      "annual tax": "Income taxes | 189,463 | 138,558 | 52,264 | 95,247 | 90,699",
+      "annual pre-tax income": "Income before income taxes and minority interest | 528,233 | 375,755 | 200,438 | 250,902 | 223,948",
+      "FY01-06 revenue": "Revenue | 2,097,976 | 1,191,386 | 725,311 | 598,212 | 576,977 | 533,144 | 31.5%",
+      "FY01-06 operating income": "Operating income | 471,800 | 340,541 | 165,798 | 228,276 | 215,139 | 170,176 | 22.6%",
+      "FY01-06 EPS": "Diluted earnings per share | 3.87 | 3.50 | 2.17 | 2.36 | 2.04 | 1.65 | 18.7%",
+      "FY01-06 assets under management": "Total | 1,124,627 | 452,682 | 341,760 | 309,356 | 272,841 | 238,584 | 36.4%",
+      "declared quarterly dividend": "The Board of Directors has adopted a dividend policy establishing a targeted payout ratio of 40% of historical net income and reviews the dividend policy at least annually, subject in all cases to the Board of Directors’ exercise of its fiduciary duty to the Company. On February 27, 2007, the Board of Directors approved an increase of BlackRock’s quarterly dividend to $0.67 to be paid on March 23, 2007 to stockholders of record on March 7, 2007."
+    },
+    "BLK-2007-08-10": {
+      "fiscal period": "For the quarterly period ended June 30, 2007",
+      "quarterly revenue": "Total revenue | 1,097,023 | 360,733 | 2,102,397 | 756,393",
+      "quarterly expense": "Total expense | 815,022 | 264,050 | 1,548,165 | 559,683",
+      "quarterly operating income": "Operating income | 282,001 | 96,683 | 554,232 | 196,710",
+      "quarterly EPS": "Diluted | 1.69 | 0.95 | 3.17 | 2.02",
+      "quarterly diluted shares": "Diluted | 131,383,470 | 66,653,479 | 131,580,121 | 66,520,436",
+      "quarterly assets under management": "Assets under management ($ in millions) | 1,230,086 | 464,070 | 1,154,164 | 766,016 | 165.1% | 75,922 | 6.6%",
+      "quarterly advisory fees": "Total investment advisory and administration fees | 976,330 | 313,928 | 662,402 | 211.0%"
+    },
+    "BLK-2007-11-08": {
+      "fiscal period": "For the quarterly period ended September 30, 2007",
+      "quarterly revenue": "Total revenue | 1,298,079 | 323,058 | 3,400,476 | 1,079,451",
+      "quarterly expense": "Total expenses | 1,026,361 | 294,050 | 2,574,528 | 853,734",
+      "quarterly operating income": "Operating income | 271,718 | 29,008 | 825,948 | 225,717",
+      "quarterly EPS": "Diluted | 1.94 | 0.28 | 5.12 | 2.29",
+      "quarterly diluted shares": "Diluted | 131,316,455 | 67,477,536 | 131,534,188 | 66,903,553",
+      "quarterly assets under management": "Assets under management ($ in millions) | 1,299,556 | 1,075,016 | 1,230,086 | 224,540 | 20.9% | 69,470 | 5.6%",
+      "quarterly advisory fees": "Total investment advisory and administration fees | 1,175,812 | 274,506 | 901,306 | 328.3%",
+      "nine-month advisory fees": "Total investment advisory and administration fees | 3,048,068 | 938,143 | 2,109,925 | 224.9%"
+    },
+    "BLK-2008-02-28": {
+      "fiscal period": "For the fiscal year ended December 31, 2007",
+      "annual revenue": "Total revenue | 4,844,655 | 2,097,976 | 1,191,386 | 725,311 | 598,212",
+      "annual expense": "Total expenses | 3,550,991 | 1,626,176 | 850,845 | 559,513 | 369,936",
+      "annual operating income": "Operating income | 1,293,664 | 471,800 | 340,541 | 165,798 | 228,276",
+      "annual advisory fees": "Investment advisory and administration fees | 4,360,249 | 1,841,023 | 1,018,372 | 633,623 | 528,692",
+      "annual EPS": "Diluted earnings | 7.53 | 3.87 | 3.50 | 2.17 | 2.36",
+      "annual assets under management": "Total assets under management | 1,356,644 | 1,124,627 | 452,682 | 341,760 | 309,356",
+      "annual diluted shares": "Diluted weighted average shares outstanding (c) | 132,088,810 | 83,358,394 | 66,875,149",
+      "annual tax": "Income tax expense | 463,832 | 189,463 | 138,558 | 52,264 | 95,247",
+      "annual pre-tax income": "Income before income taxes and non-controlling interest | 1,822,719 | 528,233 | 375,755 | 200,438 | 250,902",
+      "declared quarterly dividend": "On February 15, 2008, the Board of Directors approved an increase of BlackRock’s quarterly dividend to $0.78 to be paid on March 24, 2008 to stockholders of record on March 7, 2008.",
+      "Q4 FY2007 revenue": "Revenue | 1,005,374 | 1,097,023 | 1,298,079 | 1,444,179",
+      "Q4 FY2007 operating income": "Operating income | 272,229 | 282,001 | 271,718 | 467,716",
+      "Q4 FY2007 EPS": "Diluted | 1.48 | 1.69 | 1.94 | 2.43",
+      "Q4 FY2007 diluted shares": "Diluted | 131,895,570 | 131,383,470 | 131,316,455 | 132,578,679",
+      "Q4 FY2006 revenue": "Revenue | 395,660 | 360,733 | 323,058 | 1,018,525",
+      "Q4 FY2006 operating income": "Operating income | 100,027 | 96,683 | 29,008 | 246,082",
+      "Q4 FY2006 EPS": "Diluted | 1.06 | 0.95 | 0.28 | 1.28",
+      "Q4 FY2006 diluted shares": "Diluted | 66,731,560 | 66,653,479 | 67,477,536 | 131,853,835"
+    },
+    "BLK-2008-05-09": {
+      "fiscal period": "For the quarterly period ended March 31, 2008",
+      "quarterly revenue": "Total revenue | 1,300,138 | 1,005,374",
+      "quarterly expense": "Total expenses | 904,448 | 733,143",
+      "quarterly operating income": "Operating income | 395,690 | 272,231",
+      "quarterly EPS": "Diluted | 1.82 | 1.48",
+      "quarterly diluted shares": "Diluted | 132,876,553 | 131,895,570",
+      "quarterly assets under management": "Assets under management ($ in millions) | 1,364,436 | 1,154,164 | 1,356,644 | 210,272 | 18.2% | 7,792 | 0.6%",
+      "quarterly advisory fees": "Investment advisory and administration fees | 1,174,421 | 895,926"
+    },
+    "BLK-2008-08-08": {
+      "fiscal period": "For the quarterly period ended June 30, 2008",
+      "quarterly revenue": "Total revenue | 1,386,951 | 1,097,023 | 2,687,089 | 2,102,397",
+      "quarterly expense": "Total expenses | 981,961 | 815,022 | 1,886,409 | 1,548,165",
+      "quarterly operating income": "Operating income | 404,990 | 282,001 | 800,680 | 554,232",
+      "quarterly EPS": "Diluted | 2.05 | 1.69 | 3.87 | 3.17",
+      "quarterly diluted shares": "Diluted | 133,526,713 | 131,383,470 | 133,189,957 | 131,580,121",
+      "quarterly assets under management": "Assets under management ($ in millions) | 1,427,543 | 1,230,086 | 1,364,436 | 197,457 | 16.1% | 63,107 | 4.6%",
+      "quarterly advisory fees": "Investment advisory and administration base and performance fees | 1,218,436 | 976,330 | 2,392,857 | 1,872,256"
+    },
+    "BLK-2008-11-07": {
+      "fiscal period": "For the quarterly period ended September 30, 2008",
+      "quarterly revenue": "Total revenue | 1,313,220 | 1,298,079 | 4,000,310 | 3,400,476",
+      "quarterly expense": "Total expenses | 859,684 | 1,026,361 | 2,746,094 | 2,574,528",
+      "quarterly operating income": "Operating income | 453,536 | 271,718 | 1,254,216 | 825,948",
+      "quarterly EPS": "Diluted | 1.62 | 1.94 | 5.49 | 5.12",
+      "quarterly diluted shares": "Diluted | 134,012,819 | 131,316,455 | 133,500,644 | 131,534,188",
+      "quarterly assets under management": "Assets under management ($ in millions) | 1,258,598 | 1,299,556 | 1,427,543 | (40,958) | (3 | )% | (168,945) | (12 | )%",
+      "quarterly advisory fees": "Investment advisory and administration base and performance fees | 1,139,081 | 1,175,812 | 3,531,938 | 3,048,068"
+    },
+    "BLK-2009-03-02": {
+      "fiscal period": "For the fiscal year ended December 31, 2008",
+      "annual revenue": "Total revenue | 5,064 | 4,845 | 2,098 | 1,191 | 725",
+      "annual expense": "Total expenses | 3,471 | 3,551 | 1,626 | 850 | 560",
+      "annual operating income": "Operating income | 1,593 | 1,294 | 472 | 341 | 165",
+      "annual advisory fees": "Investment advisory and administration fees | 4,409 | 4,360 | 1,841 | 1,018 | 634",
+      "annual EPS": "Diluted earnings | 5.91 | 7.53 | 3.87 | 3.50 | 2.17",
+      "annual assets under management": "Total assets under management | 1,307,151 | 1,356,644 | 1,124,627 | 452,682 | 341,760",
+      "annual diluted shares": "Diluted weighted average shares outstanding (e) | 132,996,426 | 132,088,810 | 83,358,394",
+      "annual tax": "Income tax expense | 388 | 464 | 189 | 139 | 52",
+      "annual pre-tax income": "Income before income taxes and non-controlling interests | 1,019 | 1,823 | 528 | 376 | 200",
+      "declared quarterly dividend": "On February 26, 2009, the Board of Directors approved BlackRock’s quarterly dividend of $0.78 to be paid on March 23, 2009 to stockholders of record on March 9, 2009.",
+      "Q4 FY2008 revenue": "Revenue | 1,300 | 1,387 | 1,313 | 1,064",
+      "Q4 FY2008 operating income": "Operating income | 396 | 405 | 454 | 338",
+      "Q4 FY2008 EPS": "Diluted | 1.82 | 2.05 | 1.62 | 0.40",
+      "Q4 FY2008 diluted shares": "Diluted | 132,876,553 | 133,526,713 | 134,012,819 | 133,403,419",
+      "Q4 FY2007 revenue": "Revenue | 1,005 | 1,097 | 1,298 | 1,444",
+      "Q4 FY2007 operating income": "Operating income | 272 | 282 | 272 | 468",
+      "Q4 FY2007 EPS": "Diluted | 1.48 | 1.69 | 1.94 | 2.43",
+      "Q4 FY2007 diluted shares": "Diluted | 131,895,570 | 131,383,470 | 131,316,455 | 132,578,679"
+    },
+    "BLK-2009-05-08": {
+      "fiscal period": "For the quarterly period ended March 31, 2009",
+      "quarterly revenue": "Total revenue | 987 | 1,300",
+      "quarterly expense": "Total expenses | 716 | 904",
+      "quarterly operating income": "Operating income | 271 | 396",
+      "quarterly EPS": "Diluted | 0.62 | 1.77",
+      "quarterly diluted shares": "Diluted | 131,797,189 | 131,620,744",
+      "quarterly assets under management": "Assets under management | 1,283,355 | 1,364,436 | 1,307,151 | (81,081) | (6 | )% | (23,796) | (2 | )%",
+      "quarterly advisory fees": "Investment advisory and administration base and performance fees | 810 | 1,174"
+    },
+    "BLK-2009-08-07": {
+      "fiscal period": "For the quarterly period ended June 30, 2009",
+      "quarterly revenue": "Total revenue | 1,029 | 1,387 | 2,016 | 2,687",
+      "quarterly expense": "Total expenses | 768 | 982 | 1,484 | 1,886",
+      "quarterly operating income": "Operating income | 261 | 405 | 532 | 801",
+      "quarterly EPS": "Diluted | 1.59 | 2.00 | 2.22 | 3.78",
+      "quarterly diluted shares": "Diluted | 133,364,611 | 132,032,538 | 132,668,695 | 131,812,500",
+      "quarterly assets under management": "Assets under management | 1,373,160 | 1,427,543 | 1,283,355 | (54,383) | (4 | )% | 89,805 | 7%",
+      "quarterly advisory fees": "Investment advisory and administration base and performance fees | 867 | 1,218 | 1,677 | 2,392"
+    },
+    "BLK-2009-11-06": {
+      "fiscal period": "For the quarterly period ended September 30, 2009",
+      "quarterly revenue": "Total revenue | 1,140 | 1,313 | 3,156 | 4,000",
+      "quarterly expense": "Total expenses | 783 | 859 | 2,267 | 2,745",
+      "quarterly operating income": "Operating income | 357 | 454 | 889 | 1,255",
+      "quarterly EPS": "Diluted | 2.27 | 1.59 | 4.50 | 5.36",
+      "quarterly diluted shares": "Diluted | 135,902,241 | 132,270,351 | 134,001,799 | 131,998,448",
+      "quarterly assets under management": "Assets under management | 1,434,769 | 1,258,598 | 1,373,160 | 176,171 | 14% | 61,609 | 4%",
+      "quarterly advisory fees": "Investment advisory and administration base and performance fees | 962 | 1,139 | 2,639 | 3,531"
+    }
+  }
+}
