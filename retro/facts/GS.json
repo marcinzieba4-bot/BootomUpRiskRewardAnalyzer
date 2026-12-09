@@ -1,7 +1,7 @@
 {
   "coverage": "provisional",
   "start": "2008-01-04",
-  "end": "2021-12-31",
+  "end": "2026-12-04",
   "sources": {
     "10-K-2000-02-14": {
       "published": "2000-02-15",
@@ -767,6 +767,270 @@
       "title": "Goldman Sachs issuer earnings call",
       "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4439066-goldman-sachs-group-inc-s-gs-ceo-david-solomon-on-q2-2021-results-earnings-call-transcript.txt",
       "supports": "Reflecting this confidence, our Board of Directors declared a 60% increase in our quarterly dividend to $2 a share."
+    },
+    "10-Q-2022-05-02": {
+      "published": "2022-05-02",
+      "title": "Goldman Sachs Form 10-Q filed 2022-05-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312522134459/d475438d10q.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2022/0001193125-22-134459.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0001193125-22-134459",
+      "accepted_utc": "2022-04-29T22:08:43.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2022-04-29 18:08 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-Q-2022-08-04": {
+      "published": "2022-08-04",
+      "title": "Goldman Sachs Form 10-Q filed 2022-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312522211433/d347183d10q.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2022/0001193125-22-211433.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0001193125-22-211433",
+      "accepted_utc": "2022-08-03T21:59:20.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2022-08-03 17:59 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-Q-2022-11-03": {
+      "published": "2022-11-03",
+      "title": "Goldman Sachs Form 10-Q filed 2022-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698222000002/gs-20220930.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2022/0000886982-22-000002.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-22-000002",
+      "accepted_utc": "2022-11-02T22:10:30.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2022-11-02 18:10 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-K-2023-02-24": {
+      "published": "2023-02-24",
+      "title": "Goldman Sachs Form 10-K filed 2023-02-24",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698223000003/gs-20221231.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2023/0000886982-23-000003.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-23-000003",
+      "accepted_utc": "2023-02-24T00:58:16.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2023-02-23 19:58 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision.",
+      "segment_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000886982/0000886982-23-000003/num.tsv.gz"
+    },
+    "GS-Q4-EPS-2022": {
+      "published": "2023-01-17",
+      "title": "Goldman Sachs FY2022 GAAP diluted EPS announcement evidence",
+      "url": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_23_01_17_2230.txt",
+      "mirror": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_23_01_17_2230.txt",
+      "supports": "Exact fourth-quarter GAAP diluted EPS from the dated archived announcement evidence; independently documented public event by the close on 2023-01-17. Full statement totals are gated separately to the original annual filing."
+    },
+    "10-Q-2023-05-04": {
+      "published": "2023-05-04",
+      "title": "Goldman Sachs Form 10-Q filed 2023-05-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698223000005/gs-20230331.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2023/0000886982-23-000005.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-23-000005",
+      "accepted_utc": "2023-05-03T22:05:18.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2023-05-03 18:05 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-Q-2023-08-03": {
+      "published": "2023-08-03",
+      "title": "Goldman Sachs Form 10-Q filed 2023-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698223000008/gs-20230630.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2023/0000886982-23-000008.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-23-000008",
+      "accepted_utc": "2023-08-02T22:05:50.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2023-08-02 18:05 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-Q-2023-11-03": {
+      "published": "2023-11-06",
+      "title": "Goldman Sachs Form 10-Q filed 2023-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698223000011/gs-20230930.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2023/0000886982-23-000011.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-23-000011",
+      "accepted_utc": "2023-11-03T20:35:10.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2023-11-03 16:35 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-K-2024-02-23": {
+      "published": "2024-02-23",
+      "title": "Goldman Sachs Form 10-K filed 2024-02-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000006/gs-20231231.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2024/0000886982-24-000006.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-24-000006",
+      "accepted_utc": "2024-02-23T01:39:25.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2024-02-22 20:39 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision.",
+      "segment_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000886982/0000886982-24-000006/num.tsv.gz"
+    },
+    "GS-Q4-EPS-2023": {
+      "published": "2024-01-16",
+      "title": "Goldman Sachs FY2023 GAAP diluted EPS announcement evidence",
+      "url": "https://github.com/heiditam/ai_sector_signal_research/blob/544c793b574ab7e069ef004a9e2a0e3de763636a/data/news_cache_eodhd/GS_2024.csv",
+      "mirror": "https://github.com/heiditam/ai_sector_signal_research/blob/544c793b574ab7e069ef004a9e2a0e3de763636a/data/news_cache_eodhd/GS_2024.csv",
+      "supports": "Exact fourth-quarter GAAP diluted EPS from the dated archived announcement evidence; article published 2024-01-16 09:08 ET (before the open). Full statement totals are gated separately to the original annual filing."
+    },
+    "10-Q-2024-05-03": {
+      "published": "2024-05-03",
+      "title": "Goldman Sachs Form 10-Q filed 2024-05-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000016/gs-20240331.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2024/0000886982-24-000016.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-24-000016",
+      "accepted_utc": "2024-05-02T23:05:40.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2024-05-02 19:05 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-Q-2024-08-02": {
+      "published": "2024-08-02",
+      "title": "Goldman Sachs Form 10-Q filed 2024-08-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000022/gs-20240630.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2024/0000886982-24-000022.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-24-000022",
+      "accepted_utc": "2024-08-01T22:38:11.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2024-08-01 18:38 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-Q-2024-11-04": {
+      "published": "2024-11-04",
+      "title": "Goldman Sachs Form 10-Q filed 2024-11-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698224000025/gs-20240930.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2024/0000886982-24-000025.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-24-000025",
+      "accepted_utc": "2024-11-01T22:04:43.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2024-11-01 18:04 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-K-2025-02-27": {
+      "published": "2025-02-27",
+      "title": "Goldman Sachs Form 10-K filed 2025-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000005/gs-20241231.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2025/0000886982-25-000005.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-25-000005",
+      "accepted_utc": "2025-02-27T13:50:25.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2025-02-27 08:50 ET (before the open). Net revenue shown after the separate credit-loss provision.",
+      "segment_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000886982/0000886982-25-000005/num.tsv.gz"
+    },
+    "GS-Q4-EPS-2024": {
+      "published": "2025-01-15",
+      "title": "Goldman Sachs FY2024 GAAP diluted EPS announcement evidence",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312525006554/d903229dex991.htm",
+      "mirror": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/GS/0001193125-25-006554.jsonl",
+      "supports": "Exact fourth-quarter GAAP diluted EPS from the dated archived announcement evidence; accepted 2025-01-15 07:39 ET (before the open). Full statement totals are gated separately to the original annual filing."
+    },
+    "10-Q-2025-05-02": {
+      "published": "2025-05-05",
+      "title": "Goldman Sachs Form 10-Q filed 2025-05-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000009/gs-20250331.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2025/0000886982-25-000009.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-25-000009",
+      "accepted_utc": "2025-05-02T20:53:13.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2025-05-02 16:53 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-Q-2025-08-01": {
+      "published": "2025-08-04",
+      "title": "Goldman Sachs Form 10-Q filed 2025-08-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225000022/gs-20250630.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2025/0000886982-25-000022.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-25-000022",
+      "accepted_utc": "2025-08-01T20:40:51.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2025-08-01 16:40 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-Q-2025-10-31": {
+      "published": "2025-11-03",
+      "title": "Goldman Sachs Form 10-Q filed 2025-10-31",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698225001411/gs-20250930.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2025/0000886982-25-001411.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-25-001411",
+      "accepted_utc": "2025-10-31T20:17:56.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2025-10-31 16:17 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-K-2026-02-25": {
+      "published": "2026-02-26",
+      "title": "Goldman Sachs Form 10-K filed 2026-02-25",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000091/gs-20251231.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2026/0000886982-26-000091.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-26-000091",
+      "accepted_utc": "2026-02-25T22:22:27.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2026-02-25 17:22 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision.",
+      "segment_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000886982/0000886982-26-000091/num.tsv.gz"
+    },
+    "GS-Q4-EPS-2025": {
+      "published": "2026-01-15",
+      "title": "Goldman Sachs FY2025 GAAP diluted EPS announcement evidence",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000008/a4q25gsearningsresults.htm",
+      "mirror": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/goldman_sachs/CY2025-Q4/a4q25gsearningsresults.txt",
+      "supports": "Exact fourth-quarter GAAP diluted EPS from the dated archived announcement evidence; accepted 2026-01-15 07:42 ET (before the open). Full statement totals are gated separately to the original annual filing."
+    },
+    "10-Q-2026-05-01": {
+      "published": "2026-05-04",
+      "title": "Goldman Sachs Form 10-Q filed 2026-05-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000118/gs-20260331.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2026/0000886982-26-000118.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-26-000118",
+      "accepted_utc": "2026-05-01T20:14:24.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2026-05-01 16:14 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-Q-2026-08-03": {
+      "published": "2026-08-04",
+      "title": "Goldman Sachs Form 10-Q filed 2026-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000297/gs-20260630.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2026/0000886982-26-000297.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-26-000297",
+      "accepted_utc": "2026-08-03T21:24:06.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2026-08-03 17:24 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "10-Q-2026-11-02": {
+      "published": "2026-11-03",
+      "title": "Goldman Sachs Form 10-Q filed 2026-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000532/gs-20260930.htm",
+      "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2026/0000886982-26-000532.tsv.gz",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "accession": "0000886982-26-000532",
+      "accepted_utc": "2026-11-02T21:35:36.000Z",
+      "supports": "Consolidated facts matched to this original accession, exact period and unit; accepted 2026-11-02 16:35 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+    },
+    "GS-DIV-2022-07-18": {
+      "published": "2022-07-18",
+      "title": "Goldman Sachs contemporaneous cash dividend announcement",
+      "url": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_22_07_18_2130.txt",
+      "mirror": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_22_07_18_2130.txt",
+      "supports": "That said, we will advance our efforts to improve the capital density of our businesses in order to reduce our capital requirements over time. Following the stress test results, our Board of Directors also declared a 25% increase in our quarterly dividend to $2.50 per share. This follows an increase of 60% in 2021 and over 50% in 2019. independently documented public event by the close on 2022-07-18."
+    },
+    "GS-DIV-2023-07-19": {
+      "published": "2023-07-19",
+      "title": "Goldman Sachs contemporaneous cash dividend announcement",
+      "url": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_23_07_19_2130.txt",
+      "mirror": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_23_07_19_2130.txt",
+      "supports": "In the quarter, we returned $1.6 billion to shareholders including common stock repurchases of $750 million and common stock dividends of $864 million. Our Board has also approved a 10% increase in our dividend to $2.75 per share beginning in the third quarter. This increase will enable us to pay our shareholders a sustainable growing dividend and maintain a competitive yield complemented by our previously-announced $30 billion share repurchase program, where we intend to step up the level of buybacks going forward. independently documented public event by the close on 2023-07-19."
+    },
+    "GS-DIV-2024-07-15": {
+      "published": "2024-07-15",
+      "title": "Goldman Sachs contemporaneous cash dividend announcement",
+      "url": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_24_07_15_2130.txt",
+      "mirror": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_24_07_15_2130.txt",
+      "supports": "Our Board also approved a 9% increase in our quarterly dividend to $3 per share beginning in the third quarter, a reflection of our priority to pay our shareholders a sustainable growing dividend and our confidence in the increasing durability of our franchise. independently documented public event by the close on 2024-07-15."
+    },
+    "GS-DIV-2025-07-16": {
+      "published": "2025-07-16",
+      "title": "Goldman Sachs contemporaneous cash dividend announcement",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312525159560/d41877dex991.htm",
+      "mirror": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/goldman_sachs/CY2025-Q2/d41877dex991.txt",
+      "supports": "Goldman Sachs Reports Second Quarter Earnings Per Common Share of $10.91 and Increases the Quarterly Dividend to $4.00 Per Common Share in the Third Quarter accepted 2025-07-16 07:35 ET (before the open)."
+    },
+    "GS-DIV-2026-01-15": {
+      "published": "2026-01-15",
+      "title": "Goldman Sachs contemporaneous cash dividend announcement",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000008/a4q25gsearningsresults.htm",
+      "mirror": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/goldman_sachs/CY2025-Q4/a4q25gsearningsresults.txt",
+      "supports": "Goldman Sachs Reports Earnings Per Common Share of $51.32 for 2025 and Increases the Quarterly Dividend to $4.50 Per Common Share in the First Quarter 2026 accepted 2026-01-15 07:42 ET (before the open)."
+    },
+    "GS-DIV-2026-07-14": {
+      "published": "2026-07-14",
+      "title": "Goldman Sachs contemporaneous cash dividend announcement",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000088698226000294/a2q26gsearningsresults.htm",
+      "mirror": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/goldman_sachs/CY2026-Q2/a2q26gsearningsresults.txt",
+      "supports": "Goldman Sachs Reports Second Quarter Earnings Per Common Share of $20.98 and Increases the Quarterly Dividend to $5.00 Per Common Share in the Third Quarter accepted 2026-07-14 07:30 ET (before the open)."
     }
   },
   "history_vintages": [
@@ -6343,6 +6607,2560 @@
           }
         }
       }
+    },
+    {
+      "source": "10-K-2023-02-24",
+      "published": "2023-02-24",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923022,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true
+        },
+        "2012": {
+          "net_revenue_m": 34163,
+          "compensation_m": 12944,
+          "pretax_income_m": 11207,
+          "diluted_eps": 14.13,
+          "diluted_shares_m": 516.1,
+          "total_assets_m": 938205,
+          "shareholders_equity_m": 75716,
+          "operating_expenses_m": 22956,
+          "fiscal_end": "2012-12-31",
+          "source": "10-K-2017-02-27",
+          "eps_eligible": true
+        },
+        "2013": {
+          "net_revenue_m": 34206,
+          "compensation_m": 12613,
+          "pretax_income_m": 11737,
+          "diluted_eps": 15.46,
+          "diluted_shares_m": 499.6,
+          "total_assets_m": 911124,
+          "shareholders_equity_m": 78467,
+          "operating_expenses_m": 22469,
+          "fiscal_end": "2013-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true
+        },
+        "2014": {
+          "net_revenue_m": 34528,
+          "compensation_m": 12691,
+          "pretax_income_m": 12357,
+          "diluted_eps": 17.07,
+          "diluted_shares_m": 473.2,
+          "total_assets_m": 855842,
+          "shareholders_equity_m": 82797,
+          "operating_expenses_m": 22171,
+          "fiscal_end": "2014-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true
+        },
+        "2015": {
+          "net_revenue_m": 33820,
+          "compensation_m": 12678,
+          "pretax_income_m": 8778,
+          "diluted_eps": 12.14,
+          "diluted_shares_m": 458.6,
+          "total_assets_m": 861395,
+          "shareholders_equity_m": 86728,
+          "operating_expenses_m": 25042,
+          "fiscal_end": "2015-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 2695
+        },
+        "2016": {
+          "net_revenue_m": 30608,
+          "compensation_m": 11647,
+          "pretax_income_m": 10304,
+          "diluted_eps": 16.29,
+          "diluted_shares_m": 435.1,
+          "total_assets_m": 860165,
+          "shareholders_equity_m": 86893,
+          "operating_expenses_m": 20304,
+          "fiscal_end": "2016-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 2906
+        },
+        "2017": {
+          "net_revenue_m": 32073,
+          "compensation_m": 11853,
+          "pretax_income_m": 11132,
+          "diluted_eps": 9.01,
+          "diluted_shares_m": 409.1,
+          "total_assets_m": 916776,
+          "shareholders_equity_m": 82243,
+          "operating_expenses_m": 20941,
+          "fiscal_end": "2017-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 6846,
+          "groups": [
+            [
+              "Investment banking",
+              7371
+            ],
+            [
+              "Investment management",
+              5803
+            ],
+            [
+              "Commissions and fees",
+              3051
+            ],
+            [
+              "Market making",
+              7660
+            ],
+            [
+              "Other principal transactions",
+              5256
+            ],
+            [
+              "Net interest income",
+              2932
+            ]
+          ]
+        },
+        "2018": {
+          "fiscal_end": "2018-12-31",
+          "source": "10-K-2019-02-26",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 674,
+          "tax_expense_m": 2022,
+          "compensation_m": 12328,
+          "diluted_eps": 25.27,
+          "pretax_income_m": 12481,
+          "gross_net_revenue_m": 36616,
+          "operating_expenses_m": 23461,
+          "dividends": 3.15,
+          "diluted_shares_m": 390.2,
+          "net_revenue_m": 35942,
+          "total_assets_m": 931796,
+          "shareholders_equity_m": 90185,
+          "groups": [
+            [
+              "Investment banking",
+              7862
+            ],
+            [
+              "Investment management",
+              6514
+            ],
+            [
+              "Commissions and fees",
+              3199
+            ],
+            [
+              "Market making",
+              9451
+            ],
+            [
+              "Other principal transactions",
+              5823
+            ],
+            [
+              "Net interest income",
+              3767
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -674
+            ]
+          ],
+          "group_growth": {
+            "Investment banking": 6.7,
+            "Investment management": 12.3,
+            "Commissions and fees": 4.9,
+            "Market making": 23.4,
+            "Other principal transactions": -1.5,
+            "Net interest income": 28.5,
+            "Credit-loss provision (deduction)": 2.6
+          }
+        },
+        "2019": {
+          "fiscal_end": "2019-12-31",
+          "source": "10-K-2020-02-21",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 1065,
+          "tax_expense_m": 2117,
+          "compensation_m": 12353,
+          "diluted_eps": 21.03,
+          "pretax_income_m": 10583,
+          "gross_net_revenue_m": 36546,
+          "operating_expenses_m": 24898,
+          "dividends": 4.15,
+          "diluted_shares_m": 375.5,
+          "net_revenue_m": 35481,
+          "total_assets_m": 992968,
+          "shareholders_equity_m": 90265,
+          "groups": [
+            [
+              "Asset Management",
+              8965
+            ],
+            [
+              "Consumer & Wealth Management",
+              5203
+            ],
+            [
+              "Global Markets",
+              14779
+            ],
+            [
+              "Investment Banking",
+              7599
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -1065
+            ]
+          ],
+          "group_growth": {
+            "Asset Management": 1.5,
+            "Consumer & Wealth Management": 0.7,
+            "Global Markets": 2.4,
+            "Investment Banking": -7.1,
+            "Credit-loss provision (deduction)": 58.0
+          }
+        },
+        "2020": {
+          "fiscal_end": "2020-12-31",
+          "source": "10-K-2021-02-22",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 3098,
+          "tax_expense_m": 3020,
+          "compensation_m": 13309,
+          "diluted_eps": 24.74,
+          "pretax_income_m": 12479,
+          "gross_net_revenue_m": 44560,
+          "operating_expenses_m": 28983,
+          "dividends": 5,
+          "diluted_shares_m": 360.3,
+          "net_revenue_m": 41462,
+          "total_assets_m": 1163028,
+          "shareholders_equity_m": 95932,
+          "groups": [
+            [
+              "Investment Banking",
+              9423
+            ],
+            [
+              "Asset Management",
+              7984
+            ],
+            [
+              "Consumer & Wealth Management",
+              5996
+            ],
+            [
+              "Global Markets",
+              21157
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -3098
+            ]
+          ],
+          "group_growth": {
+            "Investment Banking": 24.0,
+            "Asset Management": -10.9,
+            "Consumer & Wealth Management": 15.2,
+            "Global Markets": 43.2,
+            "Credit-loss provision (deduction)": 190.9
+          }
+        },
+        "2021": {
+          "fiscal_end": "2021-12-31",
+          "source": "10-K-2022-02-25",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 357,
+          "tax_expense_m": 5409,
+          "compensation_m": 17719,
+          "diluted_eps": 59.45,
+          "pretax_income_m": 27044,
+          "gross_net_revenue_m": 59339,
+          "operating_expenses_m": 31938,
+          "dividends": 6.5,
+          "diluted_shares_m": 355.8,
+          "net_revenue_m": 58982,
+          "total_assets_m": 1463988,
+          "shareholders_equity_m": 109926,
+          "groups": [
+            [
+              "Asset Management",
+              14916
+            ],
+            [
+              "Global Markets",
+              22077
+            ],
+            [
+              "Investment Banking",
+              14876
+            ],
+            [
+              "Consumer & Wealth Management",
+              7470
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -357
+            ]
+          ],
+          "group_growth": {
+            "Asset Management": 86.8,
+            "Global Markets": 4.3,
+            "Investment Banking": 57.9,
+            "Consumer & Wealth Management": 24.6,
+            "Credit-loss provision (deduction)": -88.5
+          }
+        },
+        "2022": {
+          "fiscal_end": "2022-12-31",
+          "source": "10-K-2023-02-24",
+          "eps_eligible": true,
+          "diluted_eps": 30.06,
+          "diluted_shares_m": 358.1,
+          "dividends": 9,
+          "operating_expenses_m": 31164,
+          "compensation_m": 15148,
+          "pretax_income_m": 13486,
+          "tax_expense_m": 2225,
+          "gross_net_revenue_m": 47365,
+          "provision_credit_losses_m": 2715,
+          "net_revenue_m": 44650,
+          "total_assets_m": 1441799,
+          "shareholders_equity_m": 117189,
+          "groups": [
+            [
+              "Global Banking & Markets",
+              32487
+            ],
+            [
+              "Asset & Wealth Management",
+              13376
+            ],
+            [
+              "Platform Solutions",
+              1502
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -2715
+            ]
+          ],
+          "group_growth": {
+            "Global Banking & Markets": -11.6,
+            "Asset & Wealth Management": -39.1,
+            "Platform Solutions": 134.7,
+            "Credit-loss provision (deduction)": 660.5
+          }
+        }
+      }
+    },
+    {
+      "source": "10-K-2024-02-23",
+      "published": "2024-02-23",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923022,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true
+        },
+        "2012": {
+          "net_revenue_m": 34163,
+          "compensation_m": 12944,
+          "pretax_income_m": 11207,
+          "diluted_eps": 14.13,
+          "diluted_shares_m": 516.1,
+          "total_assets_m": 938205,
+          "shareholders_equity_m": 75716,
+          "operating_expenses_m": 22956,
+          "fiscal_end": "2012-12-31",
+          "source": "10-K-2017-02-27",
+          "eps_eligible": true
+        },
+        "2013": {
+          "net_revenue_m": 34206,
+          "compensation_m": 12613,
+          "pretax_income_m": 11737,
+          "diluted_eps": 15.46,
+          "diluted_shares_m": 499.6,
+          "total_assets_m": 911124,
+          "shareholders_equity_m": 78467,
+          "operating_expenses_m": 22469,
+          "fiscal_end": "2013-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true
+        },
+        "2014": {
+          "net_revenue_m": 34528,
+          "compensation_m": 12691,
+          "pretax_income_m": 12357,
+          "diluted_eps": 17.07,
+          "diluted_shares_m": 473.2,
+          "total_assets_m": 855842,
+          "shareholders_equity_m": 82797,
+          "operating_expenses_m": 22171,
+          "fiscal_end": "2014-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true
+        },
+        "2015": {
+          "net_revenue_m": 33820,
+          "compensation_m": 12678,
+          "pretax_income_m": 8778,
+          "diluted_eps": 12.14,
+          "diluted_shares_m": 458.6,
+          "total_assets_m": 861395,
+          "shareholders_equity_m": 86728,
+          "operating_expenses_m": 25042,
+          "fiscal_end": "2015-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 2695
+        },
+        "2016": {
+          "net_revenue_m": 30608,
+          "compensation_m": 11647,
+          "pretax_income_m": 10304,
+          "diluted_eps": 16.29,
+          "diluted_shares_m": 435.1,
+          "total_assets_m": 860165,
+          "shareholders_equity_m": 86893,
+          "operating_expenses_m": 20304,
+          "fiscal_end": "2016-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 2906
+        },
+        "2017": {
+          "net_revenue_m": 32073,
+          "compensation_m": 11853,
+          "pretax_income_m": 11132,
+          "diluted_eps": 9.01,
+          "diluted_shares_m": 409.1,
+          "total_assets_m": 916776,
+          "shareholders_equity_m": 82243,
+          "operating_expenses_m": 20941,
+          "fiscal_end": "2017-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 6846,
+          "groups": [
+            [
+              "Investment banking",
+              7371
+            ],
+            [
+              "Investment management",
+              5803
+            ],
+            [
+              "Commissions and fees",
+              3051
+            ],
+            [
+              "Market making",
+              7660
+            ],
+            [
+              "Other principal transactions",
+              5256
+            ],
+            [
+              "Net interest income",
+              2932
+            ]
+          ]
+        },
+        "2018": {
+          "fiscal_end": "2018-12-31",
+          "source": "10-K-2019-02-26",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 674,
+          "tax_expense_m": 2022,
+          "compensation_m": 12328,
+          "diluted_eps": 25.27,
+          "pretax_income_m": 12481,
+          "gross_net_revenue_m": 36616,
+          "operating_expenses_m": 23461,
+          "dividends": 3.15,
+          "diluted_shares_m": 390.2,
+          "net_revenue_m": 35942,
+          "total_assets_m": 931796,
+          "shareholders_equity_m": 90185,
+          "groups": [
+            [
+              "Investment banking",
+              7862
+            ],
+            [
+              "Investment management",
+              6514
+            ],
+            [
+              "Commissions and fees",
+              3199
+            ],
+            [
+              "Market making",
+              9451
+            ],
+            [
+              "Other principal transactions",
+              5823
+            ],
+            [
+              "Net interest income",
+              3767
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -674
+            ]
+          ],
+          "group_growth": {
+            "Investment banking": 6.7,
+            "Investment management": 12.3,
+            "Commissions and fees": 4.9,
+            "Market making": 23.4,
+            "Other principal transactions": -1.5,
+            "Net interest income": 28.5,
+            "Credit-loss provision (deduction)": 2.6
+          }
+        },
+        "2019": {
+          "fiscal_end": "2019-12-31",
+          "source": "10-K-2020-02-21",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 1065,
+          "tax_expense_m": 2117,
+          "compensation_m": 12353,
+          "diluted_eps": 21.03,
+          "pretax_income_m": 10583,
+          "gross_net_revenue_m": 36546,
+          "operating_expenses_m": 24898,
+          "dividends": 4.15,
+          "diluted_shares_m": 375.5,
+          "net_revenue_m": 35481,
+          "total_assets_m": 992968,
+          "shareholders_equity_m": 90265,
+          "groups": [
+            [
+              "Asset Management",
+              8965
+            ],
+            [
+              "Consumer & Wealth Management",
+              5203
+            ],
+            [
+              "Global Markets",
+              14779
+            ],
+            [
+              "Investment Banking",
+              7599
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -1065
+            ]
+          ],
+          "group_growth": {
+            "Asset Management": 1.5,
+            "Consumer & Wealth Management": 0.7,
+            "Global Markets": 2.4,
+            "Investment Banking": -7.1,
+            "Credit-loss provision (deduction)": 58.0
+          }
+        },
+        "2020": {
+          "fiscal_end": "2020-12-31",
+          "source": "10-K-2021-02-22",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 3098,
+          "tax_expense_m": 3020,
+          "compensation_m": 13309,
+          "diluted_eps": 24.74,
+          "pretax_income_m": 12479,
+          "gross_net_revenue_m": 44560,
+          "operating_expenses_m": 28983,
+          "dividends": 5,
+          "diluted_shares_m": 360.3,
+          "net_revenue_m": 41462,
+          "total_assets_m": 1163028,
+          "shareholders_equity_m": 95932,
+          "groups": [
+            [
+              "Investment Banking",
+              9423
+            ],
+            [
+              "Asset Management",
+              7984
+            ],
+            [
+              "Consumer & Wealth Management",
+              5996
+            ],
+            [
+              "Global Markets",
+              21157
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -3098
+            ]
+          ],
+          "group_growth": {
+            "Investment Banking": 24.0,
+            "Asset Management": -10.9,
+            "Consumer & Wealth Management": 15.2,
+            "Global Markets": 43.2,
+            "Credit-loss provision (deduction)": 190.9
+          }
+        },
+        "2021": {
+          "fiscal_end": "2021-12-31",
+          "source": "10-K-2022-02-25",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 357,
+          "tax_expense_m": 5409,
+          "compensation_m": 17719,
+          "diluted_eps": 59.45,
+          "pretax_income_m": 27044,
+          "gross_net_revenue_m": 59339,
+          "operating_expenses_m": 31938,
+          "dividends": 6.5,
+          "diluted_shares_m": 355.8,
+          "net_revenue_m": 58982,
+          "total_assets_m": 1463988,
+          "shareholders_equity_m": 109926,
+          "groups": [
+            [
+              "Asset Management",
+              14916
+            ],
+            [
+              "Global Markets",
+              22077
+            ],
+            [
+              "Investment Banking",
+              14876
+            ],
+            [
+              "Consumer & Wealth Management",
+              7470
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -357
+            ]
+          ],
+          "group_growth": {
+            "Asset Management": 86.8,
+            "Global Markets": 4.3,
+            "Investment Banking": 57.9,
+            "Consumer & Wealth Management": 24.6,
+            "Credit-loss provision (deduction)": -88.5
+          }
+        },
+        "2022": {
+          "fiscal_end": "2022-12-31",
+          "source": "10-K-2023-02-24",
+          "eps_eligible": true,
+          "diluted_eps": 30.06,
+          "diluted_shares_m": 358.1,
+          "dividends": 9,
+          "operating_expenses_m": 31164,
+          "compensation_m": 15148,
+          "pretax_income_m": 13486,
+          "tax_expense_m": 2225,
+          "gross_net_revenue_m": 47365,
+          "provision_credit_losses_m": 2715,
+          "net_revenue_m": 44650,
+          "total_assets_m": 1441799,
+          "shareholders_equity_m": 117189,
+          "groups": [
+            [
+              "Global Banking & Markets",
+              32487
+            ],
+            [
+              "Asset & Wealth Management",
+              13376
+            ],
+            [
+              "Platform Solutions",
+              1502
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -2715
+            ]
+          ],
+          "group_growth": {
+            "Global Banking & Markets": -11.6,
+            "Asset & Wealth Management": -39.1,
+            "Platform Solutions": 134.7,
+            "Credit-loss provision (deduction)": 660.5
+          }
+        },
+        "2023": {
+          "fiscal_end": "2023-12-31",
+          "source": "10-K-2024-02-23",
+          "eps_eligible": true,
+          "diluted_eps": 22.87,
+          "diluted_shares_m": 345.8,
+          "dividends": 10.5,
+          "operating_expenses_m": 34487,
+          "compensation_m": 15499,
+          "pretax_income_m": 10739,
+          "tax_expense_m": 2223,
+          "gross_net_revenue_m": 46254,
+          "provision_credit_losses_m": 1028,
+          "net_revenue_m": 45226,
+          "total_assets_m": 1641594,
+          "shareholders_equity_m": 116905,
+          "groups": [
+            [
+              "Global Banking & Markets",
+              29996
+            ],
+            [
+              "Asset & Wealth Management",
+              13880
+            ],
+            [
+              "Platform Solutions",
+              2378
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -1028
+            ]
+          ],
+          "group_growth": {
+            "Global Banking & Markets": -7.7,
+            "Asset & Wealth Management": 3.8,
+            "Platform Solutions": 58.3,
+            "Credit-loss provision (deduction)": -62.1
+          }
+        }
+      }
+    },
+    {
+      "source": "10-K-2025-02-27",
+      "published": "2025-02-27",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923022,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true
+        },
+        "2012": {
+          "net_revenue_m": 34163,
+          "compensation_m": 12944,
+          "pretax_income_m": 11207,
+          "diluted_eps": 14.13,
+          "diluted_shares_m": 516.1,
+          "total_assets_m": 938205,
+          "shareholders_equity_m": 75716,
+          "operating_expenses_m": 22956,
+          "fiscal_end": "2012-12-31",
+          "source": "10-K-2017-02-27",
+          "eps_eligible": true
+        },
+        "2013": {
+          "net_revenue_m": 34206,
+          "compensation_m": 12613,
+          "pretax_income_m": 11737,
+          "diluted_eps": 15.46,
+          "diluted_shares_m": 499.6,
+          "total_assets_m": 911124,
+          "shareholders_equity_m": 78467,
+          "operating_expenses_m": 22469,
+          "fiscal_end": "2013-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true
+        },
+        "2014": {
+          "net_revenue_m": 34528,
+          "compensation_m": 12691,
+          "pretax_income_m": 12357,
+          "diluted_eps": 17.07,
+          "diluted_shares_m": 473.2,
+          "total_assets_m": 855842,
+          "shareholders_equity_m": 82797,
+          "operating_expenses_m": 22171,
+          "fiscal_end": "2014-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true
+        },
+        "2015": {
+          "net_revenue_m": 33820,
+          "compensation_m": 12678,
+          "pretax_income_m": 8778,
+          "diluted_eps": 12.14,
+          "diluted_shares_m": 458.6,
+          "total_assets_m": 861395,
+          "shareholders_equity_m": 86728,
+          "operating_expenses_m": 25042,
+          "fiscal_end": "2015-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 2695
+        },
+        "2016": {
+          "net_revenue_m": 30608,
+          "compensation_m": 11647,
+          "pretax_income_m": 10304,
+          "diluted_eps": 16.29,
+          "diluted_shares_m": 435.1,
+          "total_assets_m": 860165,
+          "shareholders_equity_m": 86893,
+          "operating_expenses_m": 20304,
+          "fiscal_end": "2016-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 2906
+        },
+        "2017": {
+          "net_revenue_m": 32073,
+          "compensation_m": 11853,
+          "pretax_income_m": 11132,
+          "diluted_eps": 9.01,
+          "diluted_shares_m": 409.1,
+          "total_assets_m": 916776,
+          "shareholders_equity_m": 82243,
+          "operating_expenses_m": 20941,
+          "fiscal_end": "2017-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 6846,
+          "groups": [
+            [
+              "Investment banking",
+              7371
+            ],
+            [
+              "Investment management",
+              5803
+            ],
+            [
+              "Commissions and fees",
+              3051
+            ],
+            [
+              "Market making",
+              7660
+            ],
+            [
+              "Other principal transactions",
+              5256
+            ],
+            [
+              "Net interest income",
+              2932
+            ]
+          ]
+        },
+        "2018": {
+          "fiscal_end": "2018-12-31",
+          "source": "10-K-2019-02-26",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 674,
+          "tax_expense_m": 2022,
+          "compensation_m": 12328,
+          "diluted_eps": 25.27,
+          "pretax_income_m": 12481,
+          "gross_net_revenue_m": 36616,
+          "operating_expenses_m": 23461,
+          "dividends": 3.15,
+          "diluted_shares_m": 390.2,
+          "net_revenue_m": 35942,
+          "total_assets_m": 931796,
+          "shareholders_equity_m": 90185,
+          "groups": [
+            [
+              "Investment banking",
+              7862
+            ],
+            [
+              "Investment management",
+              6514
+            ],
+            [
+              "Commissions and fees",
+              3199
+            ],
+            [
+              "Market making",
+              9451
+            ],
+            [
+              "Other principal transactions",
+              5823
+            ],
+            [
+              "Net interest income",
+              3767
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -674
+            ]
+          ],
+          "group_growth": {
+            "Investment banking": 6.7,
+            "Investment management": 12.3,
+            "Commissions and fees": 4.9,
+            "Market making": 23.4,
+            "Other principal transactions": -1.5,
+            "Net interest income": 28.5,
+            "Credit-loss provision (deduction)": 2.6
+          }
+        },
+        "2019": {
+          "fiscal_end": "2019-12-31",
+          "source": "10-K-2020-02-21",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 1065,
+          "tax_expense_m": 2117,
+          "compensation_m": 12353,
+          "diluted_eps": 21.03,
+          "pretax_income_m": 10583,
+          "gross_net_revenue_m": 36546,
+          "operating_expenses_m": 24898,
+          "dividends": 4.15,
+          "diluted_shares_m": 375.5,
+          "net_revenue_m": 35481,
+          "total_assets_m": 992968,
+          "shareholders_equity_m": 90265,
+          "groups": [
+            [
+              "Asset Management",
+              8965
+            ],
+            [
+              "Consumer & Wealth Management",
+              5203
+            ],
+            [
+              "Global Markets",
+              14779
+            ],
+            [
+              "Investment Banking",
+              7599
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -1065
+            ]
+          ],
+          "group_growth": {
+            "Asset Management": 1.5,
+            "Consumer & Wealth Management": 0.7,
+            "Global Markets": 2.4,
+            "Investment Banking": -7.1,
+            "Credit-loss provision (deduction)": 58.0
+          }
+        },
+        "2020": {
+          "fiscal_end": "2020-12-31",
+          "source": "10-K-2021-02-22",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 3098,
+          "tax_expense_m": 3020,
+          "compensation_m": 13309,
+          "diluted_eps": 24.74,
+          "pretax_income_m": 12479,
+          "gross_net_revenue_m": 44560,
+          "operating_expenses_m": 28983,
+          "dividends": 5,
+          "diluted_shares_m": 360.3,
+          "net_revenue_m": 41462,
+          "total_assets_m": 1163028,
+          "shareholders_equity_m": 95932,
+          "groups": [
+            [
+              "Investment Banking",
+              9423
+            ],
+            [
+              "Asset Management",
+              7984
+            ],
+            [
+              "Consumer & Wealth Management",
+              5996
+            ],
+            [
+              "Global Markets",
+              21157
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -3098
+            ]
+          ],
+          "group_growth": {
+            "Investment Banking": 24.0,
+            "Asset Management": -10.9,
+            "Consumer & Wealth Management": 15.2,
+            "Global Markets": 43.2,
+            "Credit-loss provision (deduction)": 190.9
+          }
+        },
+        "2021": {
+          "fiscal_end": "2021-12-31",
+          "source": "10-K-2022-02-25",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 357,
+          "tax_expense_m": 5409,
+          "compensation_m": 17719,
+          "diluted_eps": 59.45,
+          "pretax_income_m": 27044,
+          "gross_net_revenue_m": 59339,
+          "operating_expenses_m": 31938,
+          "dividends": 6.5,
+          "diluted_shares_m": 355.8,
+          "net_revenue_m": 58982,
+          "total_assets_m": 1463988,
+          "shareholders_equity_m": 109926,
+          "groups": [
+            [
+              "Asset Management",
+              14916
+            ],
+            [
+              "Global Markets",
+              22077
+            ],
+            [
+              "Investment Banking",
+              14876
+            ],
+            [
+              "Consumer & Wealth Management",
+              7470
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -357
+            ]
+          ],
+          "group_growth": {
+            "Asset Management": 86.8,
+            "Global Markets": 4.3,
+            "Investment Banking": 57.9,
+            "Consumer & Wealth Management": 24.6,
+            "Credit-loss provision (deduction)": -88.5
+          }
+        },
+        "2022": {
+          "fiscal_end": "2022-12-31",
+          "source": "10-K-2023-02-24",
+          "eps_eligible": true,
+          "diluted_eps": 30.06,
+          "diluted_shares_m": 358.1,
+          "dividends": 9,
+          "operating_expenses_m": 31164,
+          "compensation_m": 15148,
+          "pretax_income_m": 13486,
+          "tax_expense_m": 2225,
+          "gross_net_revenue_m": 47365,
+          "provision_credit_losses_m": 2715,
+          "net_revenue_m": 44650,
+          "total_assets_m": 1441799,
+          "shareholders_equity_m": 117189,
+          "groups": [
+            [
+              "Global Banking & Markets",
+              32487
+            ],
+            [
+              "Asset & Wealth Management",
+              13376
+            ],
+            [
+              "Platform Solutions",
+              1502
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -2715
+            ]
+          ],
+          "group_growth": {
+            "Global Banking & Markets": -11.6,
+            "Asset & Wealth Management": -39.1,
+            "Platform Solutions": 134.7,
+            "Credit-loss provision (deduction)": 660.5
+          }
+        },
+        "2023": {
+          "fiscal_end": "2023-12-31",
+          "source": "10-K-2024-02-23",
+          "eps_eligible": true,
+          "diluted_eps": 22.87,
+          "diluted_shares_m": 345.8,
+          "dividends": 10.5,
+          "operating_expenses_m": 34487,
+          "compensation_m": 15499,
+          "pretax_income_m": 10739,
+          "tax_expense_m": 2223,
+          "gross_net_revenue_m": 46254,
+          "provision_credit_losses_m": 1028,
+          "net_revenue_m": 45226,
+          "total_assets_m": 1641594,
+          "shareholders_equity_m": 116905,
+          "groups": [
+            [
+              "Global Banking & Markets",
+              29996
+            ],
+            [
+              "Asset & Wealth Management",
+              13880
+            ],
+            [
+              "Platform Solutions",
+              2378
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -1028
+            ]
+          ],
+          "group_growth": {
+            "Global Banking & Markets": -7.7,
+            "Asset & Wealth Management": 3.8,
+            "Platform Solutions": 58.3,
+            "Credit-loss provision (deduction)": -62.1
+          }
+        },
+        "2024": {
+          "fiscal_end": "2024-12-31",
+          "source": "10-K-2025-02-27",
+          "eps_eligible": true,
+          "diluted_eps": 40.54,
+          "diluted_shares_m": 333.6,
+          "dividends": 11.5,
+          "operating_expenses_m": 33767,
+          "compensation_m": 16706,
+          "pretax_income_m": 18397,
+          "tax_expense_m": 4121,
+          "gross_net_revenue_m": 53512,
+          "provision_credit_losses_m": 1348,
+          "net_revenue_m": 52164,
+          "total_assets_m": 1675972,
+          "shareholders_equity_m": 121996,
+          "groups": [
+            [
+              "Global Banking & Markets",
+              34943
+            ],
+            [
+              "Asset & Wealth Management",
+              16142
+            ],
+            [
+              "Platform Solutions",
+              2427
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -1348
+            ]
+          ],
+          "group_growth": {
+            "Global Banking & Markets": 16.5,
+            "Asset & Wealth Management": 16.3,
+            "Platform Solutions": 2.1,
+            "Credit-loss provision (deduction)": 31.1
+          }
+        }
+      }
+    },
+    {
+      "source": "10-K-2026-02-25",
+      "published": "2026-02-26",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923022,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true
+        },
+        "2012": {
+          "net_revenue_m": 34163,
+          "compensation_m": 12944,
+          "pretax_income_m": 11207,
+          "diluted_eps": 14.13,
+          "diluted_shares_m": 516.1,
+          "total_assets_m": 938205,
+          "shareholders_equity_m": 75716,
+          "operating_expenses_m": 22956,
+          "fiscal_end": "2012-12-31",
+          "source": "10-K-2017-02-27",
+          "eps_eligible": true
+        },
+        "2013": {
+          "net_revenue_m": 34206,
+          "compensation_m": 12613,
+          "pretax_income_m": 11737,
+          "diluted_eps": 15.46,
+          "diluted_shares_m": 499.6,
+          "total_assets_m": 911124,
+          "shareholders_equity_m": 78467,
+          "operating_expenses_m": 22469,
+          "fiscal_end": "2013-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true
+        },
+        "2014": {
+          "net_revenue_m": 34528,
+          "compensation_m": 12691,
+          "pretax_income_m": 12357,
+          "diluted_eps": 17.07,
+          "diluted_shares_m": 473.2,
+          "total_assets_m": 855842,
+          "shareholders_equity_m": 82797,
+          "operating_expenses_m": 22171,
+          "fiscal_end": "2014-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true
+        },
+        "2015": {
+          "net_revenue_m": 33820,
+          "compensation_m": 12678,
+          "pretax_income_m": 8778,
+          "diluted_eps": 12.14,
+          "diluted_shares_m": 458.6,
+          "total_assets_m": 861395,
+          "shareholders_equity_m": 86728,
+          "operating_expenses_m": 25042,
+          "fiscal_end": "2015-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 2695
+        },
+        "2016": {
+          "net_revenue_m": 30608,
+          "compensation_m": 11647,
+          "pretax_income_m": 10304,
+          "diluted_eps": 16.29,
+          "diluted_shares_m": 435.1,
+          "total_assets_m": 860165,
+          "shareholders_equity_m": 86893,
+          "operating_expenses_m": 20304,
+          "fiscal_end": "2016-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 2906
+        },
+        "2017": {
+          "net_revenue_m": 32073,
+          "compensation_m": 11853,
+          "pretax_income_m": 11132,
+          "diluted_eps": 9.01,
+          "diluted_shares_m": 409.1,
+          "total_assets_m": 916776,
+          "shareholders_equity_m": 82243,
+          "operating_expenses_m": 20941,
+          "fiscal_end": "2017-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 6846,
+          "groups": [
+            [
+              "Investment banking",
+              7371
+            ],
+            [
+              "Investment management",
+              5803
+            ],
+            [
+              "Commissions and fees",
+              3051
+            ],
+            [
+              "Market making",
+              7660
+            ],
+            [
+              "Other principal transactions",
+              5256
+            ],
+            [
+              "Net interest income",
+              2932
+            ]
+          ]
+        },
+        "2018": {
+          "fiscal_end": "2018-12-31",
+          "source": "10-K-2019-02-26",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 674,
+          "tax_expense_m": 2022,
+          "compensation_m": 12328,
+          "diluted_eps": 25.27,
+          "pretax_income_m": 12481,
+          "gross_net_revenue_m": 36616,
+          "operating_expenses_m": 23461,
+          "dividends": 3.15,
+          "diluted_shares_m": 390.2,
+          "net_revenue_m": 35942,
+          "total_assets_m": 931796,
+          "shareholders_equity_m": 90185,
+          "groups": [
+            [
+              "Investment banking",
+              7862
+            ],
+            [
+              "Investment management",
+              6514
+            ],
+            [
+              "Commissions and fees",
+              3199
+            ],
+            [
+              "Market making",
+              9451
+            ],
+            [
+              "Other principal transactions",
+              5823
+            ],
+            [
+              "Net interest income",
+              3767
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -674
+            ]
+          ],
+          "group_growth": {
+            "Investment banking": 6.7,
+            "Investment management": 12.3,
+            "Commissions and fees": 4.9,
+            "Market making": 23.4,
+            "Other principal transactions": -1.5,
+            "Net interest income": 28.5,
+            "Credit-loss provision (deduction)": 2.6
+          }
+        },
+        "2019": {
+          "fiscal_end": "2019-12-31",
+          "source": "10-K-2020-02-21",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 1065,
+          "tax_expense_m": 2117,
+          "compensation_m": 12353,
+          "diluted_eps": 21.03,
+          "pretax_income_m": 10583,
+          "gross_net_revenue_m": 36546,
+          "operating_expenses_m": 24898,
+          "dividends": 4.15,
+          "diluted_shares_m": 375.5,
+          "net_revenue_m": 35481,
+          "total_assets_m": 992968,
+          "shareholders_equity_m": 90265,
+          "groups": [
+            [
+              "Asset Management",
+              8965
+            ],
+            [
+              "Consumer & Wealth Management",
+              5203
+            ],
+            [
+              "Global Markets",
+              14779
+            ],
+            [
+              "Investment Banking",
+              7599
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -1065
+            ]
+          ],
+          "group_growth": {
+            "Asset Management": 1.5,
+            "Consumer & Wealth Management": 0.7,
+            "Global Markets": 2.4,
+            "Investment Banking": -7.1,
+            "Credit-loss provision (deduction)": 58.0
+          }
+        },
+        "2020": {
+          "fiscal_end": "2020-12-31",
+          "source": "10-K-2021-02-22",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 3098,
+          "tax_expense_m": 3020,
+          "compensation_m": 13309,
+          "diluted_eps": 24.74,
+          "pretax_income_m": 12479,
+          "gross_net_revenue_m": 44560,
+          "operating_expenses_m": 28983,
+          "dividends": 5,
+          "diluted_shares_m": 360.3,
+          "net_revenue_m": 41462,
+          "total_assets_m": 1163028,
+          "shareholders_equity_m": 95932,
+          "groups": [
+            [
+              "Investment Banking",
+              9423
+            ],
+            [
+              "Asset Management",
+              7984
+            ],
+            [
+              "Consumer & Wealth Management",
+              5996
+            ],
+            [
+              "Global Markets",
+              21157
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -3098
+            ]
+          ],
+          "group_growth": {
+            "Investment Banking": 24.0,
+            "Asset Management": -10.9,
+            "Consumer & Wealth Management": 15.2,
+            "Global Markets": 43.2,
+            "Credit-loss provision (deduction)": 190.9
+          }
+        },
+        "2021": {
+          "fiscal_end": "2021-12-31",
+          "source": "10-K-2022-02-25",
+          "eps_eligible": true,
+          "provision_credit_losses_m": 357,
+          "tax_expense_m": 5409,
+          "compensation_m": 17719,
+          "diluted_eps": 59.45,
+          "pretax_income_m": 27044,
+          "gross_net_revenue_m": 59339,
+          "operating_expenses_m": 31938,
+          "dividends": 6.5,
+          "diluted_shares_m": 355.8,
+          "net_revenue_m": 58982,
+          "total_assets_m": 1463988,
+          "shareholders_equity_m": 109926,
+          "groups": [
+            [
+              "Asset Management",
+              14916
+            ],
+            [
+              "Global Markets",
+              22077
+            ],
+            [
+              "Investment Banking",
+              14876
+            ],
+            [
+              "Consumer & Wealth Management",
+              7470
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -357
+            ]
+          ],
+          "group_growth": {
+            "Asset Management": 86.8,
+            "Global Markets": 4.3,
+            "Investment Banking": 57.9,
+            "Consumer & Wealth Management": 24.6,
+            "Credit-loss provision (deduction)": -88.5
+          }
+        },
+        "2022": {
+          "fiscal_end": "2022-12-31",
+          "source": "10-K-2023-02-24",
+          "eps_eligible": true,
+          "diluted_eps": 30.06,
+          "diluted_shares_m": 358.1,
+          "dividends": 9,
+          "operating_expenses_m": 31164,
+          "compensation_m": 15148,
+          "pretax_income_m": 13486,
+          "tax_expense_m": 2225,
+          "gross_net_revenue_m": 47365,
+          "provision_credit_losses_m": 2715,
+          "net_revenue_m": 44650,
+          "total_assets_m": 1441799,
+          "shareholders_equity_m": 117189,
+          "groups": [
+            [
+              "Global Banking & Markets",
+              32487
+            ],
+            [
+              "Asset & Wealth Management",
+              13376
+            ],
+            [
+              "Platform Solutions",
+              1502
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -2715
+            ]
+          ],
+          "group_growth": {
+            "Global Banking & Markets": -11.6,
+            "Asset & Wealth Management": -39.1,
+            "Platform Solutions": 134.7,
+            "Credit-loss provision (deduction)": 660.5
+          }
+        },
+        "2023": {
+          "fiscal_end": "2023-12-31",
+          "source": "10-K-2024-02-23",
+          "eps_eligible": true,
+          "diluted_eps": 22.87,
+          "diluted_shares_m": 345.8,
+          "dividends": 10.5,
+          "operating_expenses_m": 34487,
+          "compensation_m": 15499,
+          "pretax_income_m": 10739,
+          "tax_expense_m": 2223,
+          "gross_net_revenue_m": 46254,
+          "provision_credit_losses_m": 1028,
+          "net_revenue_m": 45226,
+          "total_assets_m": 1641594,
+          "shareholders_equity_m": 116905,
+          "groups": [
+            [
+              "Global Banking & Markets",
+              29996
+            ],
+            [
+              "Asset & Wealth Management",
+              13880
+            ],
+            [
+              "Platform Solutions",
+              2378
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -1028
+            ]
+          ],
+          "group_growth": {
+            "Global Banking & Markets": -7.7,
+            "Asset & Wealth Management": 3.8,
+            "Platform Solutions": 58.3,
+            "Credit-loss provision (deduction)": -62.1
+          }
+        },
+        "2024": {
+          "fiscal_end": "2024-12-31",
+          "source": "10-K-2025-02-27",
+          "eps_eligible": true,
+          "diluted_eps": 40.54,
+          "diluted_shares_m": 333.6,
+          "dividends": 11.5,
+          "operating_expenses_m": 33767,
+          "compensation_m": 16706,
+          "pretax_income_m": 18397,
+          "tax_expense_m": 4121,
+          "gross_net_revenue_m": 53512,
+          "provision_credit_losses_m": 1348,
+          "net_revenue_m": 52164,
+          "total_assets_m": 1675972,
+          "shareholders_equity_m": 121996,
+          "groups": [
+            [
+              "Global Banking & Markets",
+              34943
+            ],
+            [
+              "Asset & Wealth Management",
+              16142
+            ],
+            [
+              "Platform Solutions",
+              2427
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              -1348
+            ]
+          ],
+          "group_growth": {
+            "Global Banking & Markets": 16.5,
+            "Asset & Wealth Management": 16.3,
+            "Platform Solutions": 2.1,
+            "Credit-loss provision (deduction)": 31.1
+          }
+        },
+        "2025": {
+          "fiscal_end": "2025-12-31",
+          "source": "10-K-2026-02-25",
+          "eps_eligible": true,
+          "diluted_eps": 51.32,
+          "diluted_shares_m": 317.6,
+          "dividends": 14,
+          "operating_expenses_m": 37544,
+          "compensation_m": 18906,
+          "pretax_income_m": 21852,
+          "tax_expense_m": 4676,
+          "gross_net_revenue_m": 58283,
+          "provision_credit_losses_m": -1113,
+          "net_revenue_m": 59396,
+          "total_assets_m": 1809320,
+          "shareholders_equity_m": 124972,
+          "groups": [
+            [
+              "Global Banking & Markets",
+              41453
+            ],
+            [
+              "Asset & Wealth Management",
+              16679
+            ],
+            [
+              "Platform Solutions",
+              151
+            ],
+            [
+              "Credit-loss provision (deduction)",
+              1113
+            ]
+          ],
+          "group_growth": {
+            "Global Banking & Markets": 18.2,
+            "Asset & Wealth Management": 2.2,
+            "Platform Solutions": -92.9,
+            "Credit-loss provision (deduction)": -182.6
+          }
+        }
+      }
     }
   ],
   "prints": [
@@ -8713,6 +11531,834 @@
         58982,
         41462
       ]
+    },
+    {
+      "actual": {
+        "diluted_eps": 10.76,
+        "diluted_shares_m": 355.9,
+        "dividends": 2,
+        "operating_expenses_m": 7716,
+        "compensation_m": 4083,
+        "pretax_income_m": 4656,
+        "tax_expense_m": 717,
+        "gross_net_revenue_m": 12933,
+        "provision_credit_losses_m": 561,
+        "net_revenue_m": 12372,
+        "total_assets_m": 1589441,
+        "shareholders_equity_m": 115239
+      },
+      "year_ago": {
+        "diluted_eps": 18.6,
+        "diluted_shares_m": 360.9,
+        "dividends": 1.25,
+        "operating_expenses_m": 9437,
+        "compensation_m": 6043,
+        "pretax_income_m": 8337,
+        "tax_expense_m": 1501,
+        "gross_net_revenue_m": 17704,
+        "provision_credit_losses_m": -70,
+        "net_revenue_m": 17774,
+        "total_assets_m": 1301548,
+        "shareholders_equity_m": 97664
+      },
+      "ytd_revenue_m": [
+        12372,
+        17774
+      ],
+      "published": "2022-05-02",
+      "source": "10-Q-2022-05-02",
+      "fy": 2022,
+      "q": 1,
+      "quarter": "Q1 FY22",
+      "balance_comparison_source": "10-Q-2021-05-04"
+    },
+    {
+      "actual": {
+        "diluted_eps": 7.73,
+        "diluted_shares_m": 360.5,
+        "dividends": 2,
+        "operating_expenses_m": 7653,
+        "compensation_m": 3695,
+        "pretax_income_m": 3544,
+        "tax_expense_m": 617,
+        "gross_net_revenue_m": 11864,
+        "provision_credit_losses_m": 667,
+        "net_revenue_m": 11197,
+        "total_assets_m": 1601224,
+        "shareholders_equity_m": 117871
+      },
+      "year_ago": {
+        "diluted_eps": 15.02,
+        "diluted_shares_m": 356,
+        "dividends": 1.25,
+        "operating_expenses_m": 8640,
+        "compensation_m": 5263,
+        "pretax_income_m": 6840,
+        "tax_expense_m": 1354,
+        "gross_net_revenue_m": 15388,
+        "provision_credit_losses_m": -92,
+        "net_revenue_m": 15480,
+        "total_assets_m": 1387922,
+        "shareholders_equity_m": 101890
+      },
+      "ytd_revenue_m": [
+        23569,
+        33254
+      ],
+      "published": "2022-08-04",
+      "source": "10-Q-2022-08-04",
+      "fy": 2022,
+      "q": 2,
+      "quarter": "Q2 FY22",
+      "balance_comparison_source": "10-Q-2021-08-04"
+    },
+    {
+      "actual": {
+        "diluted_eps": 8.25,
+        "diluted_shares_m": 359.2,
+        "dividends": 2.5,
+        "operating_expenses_m": 7704,
+        "compensation_m": 3606,
+        "pretax_income_m": 3756,
+        "tax_expense_m": 687,
+        "gross_net_revenue_m": 11975,
+        "provision_credit_losses_m": 515,
+        "net_revenue_m": 11460,
+        "total_assets_m": 1555994,
+        "shareholders_equity_m": 119290
+      },
+      "year_ago": {
+        "diluted_eps": 14.93,
+        "diluted_shares_m": 353.9,
+        "dividends": 2,
+        "operating_expenses_m": 6591,
+        "compensation_m": 3167,
+        "pretax_income_m": 6842,
+        "tax_expense_m": 1464,
+        "gross_net_revenue_m": 13608,
+        "provision_credit_losses_m": 175,
+        "net_revenue_m": 13433,
+        "total_assets_m": 1443230,
+        "shareholders_equity_m": 106297
+      },
+      "ytd_revenue_m": [
+        35029,
+        46687
+      ],
+      "published": "2022-11-03",
+      "source": "10-Q-2022-11-03",
+      "fy": 2022,
+      "q": 3,
+      "quarter": "Q3 FY22",
+      "balance_comparison_source": "10-Q-2021-11-01"
+    },
+    {
+      "actual": {
+        "gross_net_revenue_m": 10593,
+        "provision_credit_losses_m": 972,
+        "net_revenue_m": 9621,
+        "operating_expenses_m": 8091,
+        "compensation_m": 3764,
+        "pretax_income_m": 1530,
+        "tax_expense_m": 204,
+        "total_assets_m": 1441799,
+        "shareholders_equity_m": 117189,
+        "diluted_eps": 3.32,
+        "diluted_shares_m": 358.1,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from preserved source tables (display only)"
+      },
+      "year_ago": {
+        "gross_net_revenue_m": 12639,
+        "provision_credit_losses_m": 344,
+        "net_revenue_m": 12295,
+        "operating_expenses_m": 7270,
+        "compensation_m": 3246,
+        "pretax_income_m": 5025,
+        "tax_expense_m": 1090,
+        "total_assets_m": 1463988,
+        "shareholders_equity_m": 109926,
+        "diluted_eps": 10.81,
+        "diluted_shares_m": 355.8,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from preserved source tables (display only)"
+      },
+      "supporting_sources": [
+        "10-Q-2022-11-03",
+        "GS-Q4-EPS-2022",
+        "10-Q-2021-11-01",
+        "GS-EX99-2022-01-18",
+        "10-Q-2020-11-02",
+        "GS-EX99-2021-01-19",
+        "10-Q-2019-11-01",
+        "GS-EX99-2020-01-15",
+        "10-Q-2018-11-02",
+        "GS-EX99-2019-01-16",
+        "10-Q-2017-11-03",
+        "10-Q-2016-11-03"
+      ],
+      "ytd_revenue_m": [
+        44650,
+        58982
+      ],
+      "published": "2023-02-24",
+      "source": "10-K-2023-02-24",
+      "fy": 2022,
+      "q": 4,
+      "quarter": "Q4 FY22",
+      "balance_comparison_source": "10-K-2022-02-25"
+    },
+    {
+      "actual": {
+        "diluted_eps": 8.79,
+        "diluted_shares_m": 351.3,
+        "dividends": 2.5,
+        "operating_expenses_m": 8402,
+        "compensation_m": 4090,
+        "pretax_income_m": 3993,
+        "tax_expense_m": 759,
+        "gross_net_revenue_m": 12224,
+        "provision_credit_losses_m": -171,
+        "net_revenue_m": 12395,
+        "total_assets_m": 1538349,
+        "shareholders_equity_m": 117509
+      },
+      "year_ago": {
+        "diluted_eps": 10.76,
+        "diluted_shares_m": 355.9,
+        "dividends": 2,
+        "operating_expenses_m": 7716,
+        "compensation_m": 4083,
+        "pretax_income_m": 4656,
+        "tax_expense_m": 717,
+        "gross_net_revenue_m": 12933,
+        "provision_credit_losses_m": 561,
+        "net_revenue_m": 12372,
+        "total_assets_m": 1589441,
+        "shareholders_equity_m": 115239
+      },
+      "ytd_revenue_m": [
+        12395,
+        12372
+      ],
+      "published": "2023-05-04",
+      "source": "10-Q-2023-05-04",
+      "fy": 2023,
+      "q": 1,
+      "quarter": "Q1 FY23",
+      "balance_comparison_source": "10-Q-2022-05-02"
+    },
+    {
+      "actual": {
+        "diluted_eps": 3.08,
+        "diluted_shares_m": 347.2,
+        "dividends": 2.5,
+        "operating_expenses_m": 8544,
+        "compensation_m": 3619,
+        "pretax_income_m": 1736,
+        "tax_expense_m": 520,
+        "gross_net_revenue_m": 10895,
+        "provision_credit_losses_m": 615,
+        "net_revenue_m": 10280,
+        "total_assets_m": 1571386,
+        "shareholders_equity_m": 116493
+      },
+      "year_ago": {
+        "diluted_eps": 7.73,
+        "diluted_shares_m": 360.5,
+        "dividends": 2,
+        "operating_expenses_m": 7653,
+        "compensation_m": 3695,
+        "pretax_income_m": 3544,
+        "tax_expense_m": 617,
+        "gross_net_revenue_m": 11864,
+        "provision_credit_losses_m": 667,
+        "net_revenue_m": 11197,
+        "total_assets_m": 1601224,
+        "shareholders_equity_m": 117871
+      },
+      "ytd_revenue_m": [
+        22675,
+        23569
+      ],
+      "published": "2023-08-03",
+      "source": "10-Q-2023-08-03",
+      "fy": 2023,
+      "q": 2,
+      "quarter": "Q2 FY23",
+      "balance_comparison_source": "10-Q-2022-08-04"
+    },
+    {
+      "actual": {
+        "diluted_eps": 5.47,
+        "diluted_shares_m": 343.9,
+        "dividends": 2.75,
+        "operating_expenses_m": 9054,
+        "compensation_m": 4188,
+        "pretax_income_m": 2756,
+        "tax_expense_m": 698,
+        "gross_net_revenue_m": 11817,
+        "provision_credit_losses_m": 7,
+        "net_revenue_m": 11810,
+        "total_assets_m": 1577153,
+        "shareholders_equity_m": 117277
+      },
+      "year_ago": {
+        "diluted_eps": 8.25,
+        "diluted_shares_m": 359.2,
+        "dividends": 2.5,
+        "operating_expenses_m": 7704,
+        "compensation_m": 3606,
+        "pretax_income_m": 3756,
+        "tax_expense_m": 687,
+        "gross_net_revenue_m": 11975,
+        "provision_credit_losses_m": 515,
+        "net_revenue_m": 11460,
+        "total_assets_m": 1555994,
+        "shareholders_equity_m": 119290
+      },
+      "ytd_revenue_m": [
+        34485,
+        35029
+      ],
+      "published": "2023-11-06",
+      "source": "10-Q-2023-11-03",
+      "fy": 2023,
+      "q": 3,
+      "quarter": "Q3 FY23",
+      "balance_comparison_source": "10-Q-2022-11-03"
+    },
+    {
+      "actual": {
+        "gross_net_revenue_m": 11318,
+        "provision_credit_losses_m": 577,
+        "net_revenue_m": 10741,
+        "operating_expenses_m": 8487,
+        "compensation_m": 3602,
+        "pretax_income_m": 2254,
+        "tax_expense_m": 246,
+        "total_assets_m": 1641594,
+        "shareholders_equity_m": 116905,
+        "diluted_eps": 5.48,
+        "diluted_shares_m": 345.8,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from preserved source tables (display only)"
+      },
+      "year_ago": {
+        "gross_net_revenue_m": 10593,
+        "provision_credit_losses_m": 972,
+        "net_revenue_m": 9621,
+        "operating_expenses_m": 8091,
+        "compensation_m": 3764,
+        "pretax_income_m": 1530,
+        "tax_expense_m": 204,
+        "total_assets_m": 1441799,
+        "shareholders_equity_m": 117189,
+        "diluted_eps": 3.32,
+        "diluted_shares_m": 358.1,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from preserved source tables (display only)"
+      },
+      "supporting_sources": [
+        "10-Q-2023-11-03",
+        "GS-Q4-EPS-2023",
+        "10-Q-2022-11-03",
+        "GS-Q4-EPS-2022",
+        "10-Q-2021-11-01",
+        "GS-EX99-2022-01-18",
+        "10-Q-2020-11-02",
+        "GS-EX99-2021-01-19",
+        "10-Q-2019-11-01",
+        "GS-EX99-2020-01-15",
+        "10-Q-2018-11-02",
+        "GS-EX99-2019-01-16",
+        "10-Q-2017-11-03",
+        "10-Q-2016-11-03"
+      ],
+      "ytd_revenue_m": [
+        45226,
+        44650
+      ],
+      "published": "2024-02-23",
+      "source": "10-K-2024-02-23",
+      "fy": 2023,
+      "q": 4,
+      "quarter": "Q4 FY23",
+      "balance_comparison_source": "10-K-2023-02-24"
+    },
+    {
+      "actual": {
+        "diluted_eps": 11.58,
+        "diluted_shares_m": 339.5,
+        "dividends": 2.75,
+        "operating_expenses_m": 8658,
+        "compensation_m": 4585,
+        "pretax_income_m": 5237,
+        "tax_expense_m": 1105,
+        "gross_net_revenue_m": 14213,
+        "provision_credit_losses_m": 318,
+        "net_revenue_m": 13895,
+        "total_assets_m": 1698440,
+        "shareholders_equity_m": 118546
+      },
+      "year_ago": {
+        "diluted_eps": 8.79,
+        "diluted_shares_m": 351.3,
+        "dividends": 2.5,
+        "operating_expenses_m": 8402,
+        "compensation_m": 4090,
+        "pretax_income_m": 3993,
+        "tax_expense_m": 759,
+        "gross_net_revenue_m": 12224,
+        "provision_credit_losses_m": -171,
+        "net_revenue_m": 12395,
+        "total_assets_m": 1538349,
+        "shareholders_equity_m": 117509
+      },
+      "ytd_revenue_m": [
+        13895,
+        12395
+      ],
+      "published": "2024-05-03",
+      "source": "10-Q-2024-05-03",
+      "fy": 2024,
+      "q": 1,
+      "quarter": "Q1 FY24",
+      "balance_comparison_source": "10-Q-2023-05-04"
+    },
+    {
+      "actual": {
+        "diluted_eps": 8.62,
+        "diluted_shares_m": 335.5,
+        "dividends": 2.75,
+        "operating_expenses_m": 8533,
+        "compensation_m": 4240,
+        "pretax_income_m": 3916,
+        "tax_expense_m": 873,
+        "gross_net_revenue_m": 12731,
+        "provision_credit_losses_m": 282,
+        "net_revenue_m": 12449,
+        "total_assets_m": 1653313,
+        "shareholders_equity_m": 119463
+      },
+      "year_ago": {
+        "diluted_eps": 3.08,
+        "diluted_shares_m": 347.2,
+        "dividends": 2.5,
+        "operating_expenses_m": 8544,
+        "compensation_m": 3619,
+        "pretax_income_m": 1736,
+        "tax_expense_m": 520,
+        "gross_net_revenue_m": 10895,
+        "provision_credit_losses_m": 615,
+        "net_revenue_m": 10280,
+        "total_assets_m": 1571386,
+        "shareholders_equity_m": 116493
+      },
+      "ytd_revenue_m": [
+        26344,
+        22675
+      ],
+      "published": "2024-08-02",
+      "source": "10-Q-2024-08-02",
+      "fy": 2024,
+      "q": 2,
+      "quarter": "Q2 FY24",
+      "balance_comparison_source": "10-Q-2023-08-03"
+    },
+    {
+      "actual": {
+        "diluted_eps": 8.4,
+        "diluted_shares_m": 330.8,
+        "dividends": 3,
+        "operating_expenses_m": 8315,
+        "compensation_m": 4122,
+        "pretax_income_m": 3987,
+        "tax_expense_m": 997,
+        "gross_net_revenue_m": 12699,
+        "provision_credit_losses_m": 397,
+        "net_revenue_m": 12302,
+        "total_assets_m": 1728080,
+        "shareholders_equity_m": 121200
+      },
+      "year_ago": {
+        "diluted_eps": 5.47,
+        "diluted_shares_m": 343.9,
+        "dividends": 2.75,
+        "operating_expenses_m": 9054,
+        "compensation_m": 4188,
+        "pretax_income_m": 2756,
+        "tax_expense_m": 698,
+        "gross_net_revenue_m": 11817,
+        "provision_credit_losses_m": 7,
+        "net_revenue_m": 11810,
+        "total_assets_m": 1577153,
+        "shareholders_equity_m": 117277
+      },
+      "ytd_revenue_m": [
+        38646,
+        34485
+      ],
+      "published": "2024-11-04",
+      "source": "10-Q-2024-11-04",
+      "fy": 2024,
+      "q": 3,
+      "quarter": "Q3 FY24",
+      "balance_comparison_source": "10-Q-2023-11-03"
+    },
+    {
+      "actual": {
+        "gross_net_revenue_m": 13869,
+        "provision_credit_losses_m": 351,
+        "net_revenue_m": 13518,
+        "operating_expenses_m": 8261,
+        "compensation_m": 3759,
+        "pretax_income_m": 5257,
+        "tax_expense_m": 1146,
+        "total_assets_m": 1675972,
+        "shareholders_equity_m": 121996,
+        "diluted_eps": 11.95,
+        "diluted_shares_m": 333.6,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from preserved source tables (display only)"
+      },
+      "year_ago": {
+        "gross_net_revenue_m": 11318,
+        "provision_credit_losses_m": 577,
+        "net_revenue_m": 10741,
+        "operating_expenses_m": 8487,
+        "compensation_m": 3602,
+        "pretax_income_m": 2254,
+        "tax_expense_m": 246,
+        "total_assets_m": 1641594,
+        "shareholders_equity_m": 116905,
+        "diluted_eps": 5.48,
+        "diluted_shares_m": 345.8,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from preserved source tables (display only)"
+      },
+      "supporting_sources": [
+        "10-Q-2024-11-04",
+        "GS-Q4-EPS-2024",
+        "10-Q-2023-11-03",
+        "GS-Q4-EPS-2023",
+        "10-Q-2022-11-03",
+        "GS-Q4-EPS-2022",
+        "10-Q-2021-11-01",
+        "GS-EX99-2022-01-18",
+        "10-Q-2020-11-02",
+        "GS-EX99-2021-01-19",
+        "10-Q-2019-11-01",
+        "GS-EX99-2020-01-15",
+        "10-Q-2018-11-02",
+        "GS-EX99-2019-01-16",
+        "10-Q-2017-11-03",
+        "10-Q-2016-11-03"
+      ],
+      "ytd_revenue_m": [
+        52164,
+        45226
+      ],
+      "published": "2025-02-27",
+      "source": "10-K-2025-02-27",
+      "fy": 2024,
+      "q": 4,
+      "quarter": "Q4 FY24",
+      "balance_comparison_source": "10-K-2024-02-23"
+    },
+    {
+      "actual": {
+        "diluted_eps": 14.12,
+        "diluted_shares_m": 324.5,
+        "dividends": 3,
+        "operating_expenses_m": 9128,
+        "compensation_m": 4876,
+        "pretax_income_m": 5647,
+        "tax_expense_m": 909,
+        "gross_net_revenue_m": 15062,
+        "provision_credit_losses_m": 287,
+        "net_revenue_m": 14775,
+        "total_assets_m": 1766181,
+        "shareholders_equity_m": 124300
+      },
+      "year_ago": {
+        "diluted_eps": 11.58,
+        "diluted_shares_m": 339.5,
+        "dividends": 2.75,
+        "operating_expenses_m": 8658,
+        "compensation_m": 4585,
+        "pretax_income_m": 5237,
+        "tax_expense_m": 1105,
+        "gross_net_revenue_m": 14213,
+        "provision_credit_losses_m": 318,
+        "net_revenue_m": 13895,
+        "total_assets_m": 1698440,
+        "shareholders_equity_m": 118546
+      },
+      "ytd_revenue_m": [
+        14775,
+        13895
+      ],
+      "published": "2025-05-05",
+      "source": "10-Q-2025-05-02",
+      "fy": 2025,
+      "q": 1,
+      "quarter": "Q1 FY25",
+      "balance_comparison_source": "10-Q-2024-05-03"
+    },
+    {
+      "actual": {
+        "diluted_eps": 10.91,
+        "diluted_shares_m": 318.3,
+        "dividends": 3,
+        "operating_expenses_m": 9241,
+        "compensation_m": 4685,
+        "pretax_income_m": 4958,
+        "tax_expense_m": 1235,
+        "gross_net_revenue_m": 14583,
+        "provision_credit_losses_m": 384,
+        "net_revenue_m": 14199,
+        "total_assets_m": 1785009,
+        "shareholders_equity_m": 124096
+      },
+      "year_ago": {
+        "diluted_eps": 8.62,
+        "diluted_shares_m": 335.5,
+        "dividends": 2.75,
+        "operating_expenses_m": 8533,
+        "compensation_m": 4240,
+        "pretax_income_m": 3916,
+        "tax_expense_m": 873,
+        "gross_net_revenue_m": 12731,
+        "provision_credit_losses_m": 282,
+        "net_revenue_m": 12449,
+        "total_assets_m": 1653313,
+        "shareholders_equity_m": 119463
+      },
+      "ytd_revenue_m": [
+        28974,
+        26344
+      ],
+      "published": "2025-08-04",
+      "source": "10-Q-2025-08-01",
+      "fy": 2025,
+      "q": 2,
+      "quarter": "Q2 FY25",
+      "balance_comparison_source": "10-Q-2024-08-02"
+    },
+    {
+      "actual": {
+        "diluted_eps": 12.25,
+        "diluted_shares_m": 315,
+        "dividends": 4,
+        "operating_expenses_m": 9453,
+        "compensation_m": 4680,
+        "pretax_income_m": 5392,
+        "tax_expense_m": 1294,
+        "gross_net_revenue_m": 15184,
+        "provision_credit_losses_m": 339,
+        "net_revenue_m": 14845,
+        "total_assets_m": 1807982,
+        "shareholders_equity_m": 124402
+      },
+      "year_ago": {
+        "diluted_eps": 8.4,
+        "diluted_shares_m": 330.8,
+        "dividends": 3,
+        "operating_expenses_m": 8315,
+        "compensation_m": 4122,
+        "pretax_income_m": 3987,
+        "tax_expense_m": 997,
+        "gross_net_revenue_m": 12699,
+        "provision_credit_losses_m": 397,
+        "net_revenue_m": 12302,
+        "total_assets_m": 1728080,
+        "shareholders_equity_m": 121200
+      },
+      "ytd_revenue_m": [
+        43819,
+        38646
+      ],
+      "published": "2025-11-03",
+      "source": "10-Q-2025-10-31",
+      "fy": 2025,
+      "q": 3,
+      "quarter": "Q3 FY25",
+      "balance_comparison_source": "10-Q-2024-11-04"
+    },
+    {
+      "actual": {
+        "gross_net_revenue_m": 13454,
+        "provision_credit_losses_m": -2123,
+        "net_revenue_m": 15577,
+        "operating_expenses_m": 9722,
+        "compensation_m": 4665,
+        "pretax_income_m": 5855,
+        "tax_expense_m": 1238,
+        "total_assets_m": 1809320,
+        "shareholders_equity_m": 124972,
+        "diluted_eps": 14.01,
+        "diluted_shares_m": 317.6,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from preserved source tables (display only)"
+      },
+      "year_ago": {
+        "gross_net_revenue_m": 13869,
+        "provision_credit_losses_m": 351,
+        "net_revenue_m": 13518,
+        "operating_expenses_m": 8261,
+        "compensation_m": 3759,
+        "pretax_income_m": 5257,
+        "tax_expense_m": 1146,
+        "total_assets_m": 1675972,
+        "shareholders_equity_m": 121996,
+        "diluted_eps": 11.95,
+        "diluted_shares_m": 333.6,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from preserved source tables (display only)"
+      },
+      "supporting_sources": [
+        "10-Q-2025-10-31",
+        "GS-Q4-EPS-2025",
+        "10-Q-2024-11-04",
+        "GS-Q4-EPS-2024",
+        "10-Q-2023-11-03",
+        "GS-Q4-EPS-2023",
+        "10-Q-2022-11-03",
+        "GS-Q4-EPS-2022",
+        "10-Q-2021-11-01",
+        "GS-EX99-2022-01-18",
+        "10-Q-2020-11-02",
+        "GS-EX99-2021-01-19",
+        "10-Q-2019-11-01",
+        "GS-EX99-2020-01-15",
+        "10-Q-2018-11-02",
+        "GS-EX99-2019-01-16",
+        "10-Q-2017-11-03",
+        "10-Q-2016-11-03"
+      ],
+      "ytd_revenue_m": [
+        59396,
+        52164
+      ],
+      "published": "2026-02-26",
+      "source": "10-K-2026-02-25",
+      "fy": 2025,
+      "q": 4,
+      "quarter": "Q4 FY25",
+      "balance_comparison_source": "10-K-2025-02-27"
+    },
+    {
+      "actual": {
+        "diluted_eps": 17.55,
+        "diluted_shares_m": 308,
+        "dividends": 4.5,
+        "operating_expenses_m": 10426,
+        "compensation_m": 5412,
+        "pretax_income_m": 6486,
+        "tax_expense_m": 856,
+        "gross_net_revenue_m": 17227,
+        "provision_credit_losses_m": 315,
+        "net_revenue_m": 16912,
+        "total_assets_m": 2060180,
+        "shareholders_equity_m": 122782
+      },
+      "year_ago": {
+        "diluted_eps": 14.12,
+        "diluted_shares_m": 324.5,
+        "dividends": 3,
+        "operating_expenses_m": 9128,
+        "compensation_m": 4876,
+        "pretax_income_m": 5647,
+        "tax_expense_m": 909,
+        "gross_net_revenue_m": 15062,
+        "provision_credit_losses_m": 287,
+        "net_revenue_m": 14775,
+        "total_assets_m": 1766181,
+        "shareholders_equity_m": 124300
+      },
+      "ytd_revenue_m": [
+        16912,
+        14775
+      ],
+      "published": "2026-05-04",
+      "source": "10-Q-2026-05-01",
+      "fy": 2026,
+      "q": 1,
+      "quarter": "Q1 FY26",
+      "balance_comparison_source": "10-Q-2025-05-02"
+    },
+    {
+      "actual": {
+        "diluted_eps": 20.98,
+        "diluted_shares_m": 304.9,
+        "dividends": 4.5,
+        "operating_expenses_m": 11673,
+        "compensation_m": 6104,
+        "pretax_income_m": 8563,
+        "tax_expense_m": 1935,
+        "gross_net_revenue_m": 20338,
+        "provision_credit_losses_m": 102,
+        "net_revenue_m": 20236,
+        "total_assets_m": 2127711,
+        "shareholders_equity_m": 122742
+      },
+      "year_ago": {
+        "diluted_eps": 10.91,
+        "diluted_shares_m": 318.3,
+        "dividends": 3,
+        "operating_expenses_m": 9241,
+        "compensation_m": 4685,
+        "pretax_income_m": 4958,
+        "tax_expense_m": 1235,
+        "gross_net_revenue_m": 14583,
+        "provision_credit_losses_m": 384,
+        "net_revenue_m": 14199,
+        "total_assets_m": 1785009,
+        "shareholders_equity_m": 124096
+      },
+      "ytd_revenue_m": [
+        37148,
+        28974
+      ],
+      "published": "2026-08-04",
+      "source": "10-Q-2026-08-03",
+      "fy": 2026,
+      "q": 2,
+      "quarter": "Q2 FY26",
+      "balance_comparison_source": "10-Q-2025-08-01"
+    },
+    {
+      "actual": {
+        "diluted_eps": 17.01,
+        "diluted_shares_m": 301.1,
+        "dividends": 5,
+        "operating_expenses_m": 11308,
+        "compensation_m": 5122,
+        "pretax_income_m": 7003,
+        "tax_expense_m": 1709,
+        "gross_net_revenue_m": 18679,
+        "provision_credit_losses_m": 368,
+        "net_revenue_m": 18311,
+        "total_assets_m": 2180426,
+        "shareholders_equity_m": 124929
+      },
+      "year_ago": {
+        "diluted_eps": 12.25,
+        "diluted_shares_m": 315,
+        "dividends": 4,
+        "operating_expenses_m": 9453,
+        "compensation_m": 4680,
+        "pretax_income_m": 5392,
+        "tax_expense_m": 1294,
+        "gross_net_revenue_m": 15184,
+        "provision_credit_losses_m": 339,
+        "net_revenue_m": 14845,
+        "total_assets_m": 1807982,
+        "shareholders_equity_m": 124402
+      },
+      "ytd_revenue_m": [
+        55459,
+        43819
+      ],
+      "published": "2026-11-03",
+      "source": "10-Q-2026-11-02",
+      "fy": 2026,
+      "q": 3,
+      "quarter": "Q3 FY26",
+      "balance_comparison_source": "10-Q-2025-10-31"
     }
   ],
   "earnings_calendar": [
@@ -10018,6 +13664,139 @@
       "pinned_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4480149-goldman-sachs-group-inc-gs-ceo-david-solomon-on-q4-2021-results-earnings-call-transcript.txt",
       "source_type": "archived earnings-call transcript header",
       "period_note": ""
+    },
+    {
+      "published": "2022-04-14",
+      "fiscal_period": "2022Q1",
+      "release_date": "2022-04-14",
+      "pinned_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_22_04_14_2130.txt",
+      "availability_basis": "independently documented public event by the close on 2022-04-14"
+    },
+    {
+      "published": "2022-07-18",
+      "fiscal_period": "2022Q2",
+      "release_date": "2022-07-18",
+      "pinned_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_22_07_18_2130.txt",
+      "availability_basis": "independently documented public event by the close on 2022-07-18"
+    },
+    {
+      "published": "2022-10-18",
+      "fiscal_period": "2022Q3",
+      "release_date": "2022-10-18",
+      "pinned_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_22_10_18_2130.txt",
+      "availability_basis": "independently documented public event by the close on 2022-10-18"
+    },
+    {
+      "published": "2023-01-17",
+      "fiscal_period": "2022Q4",
+      "release_date": "2023-01-17",
+      "pinned_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_23_01_17_2230.txt",
+      "availability_basis": "independently documented public event by the close on 2023-01-17"
+    },
+    {
+      "published": "2023-04-18",
+      "fiscal_period": "2023Q1",
+      "release_date": "2023-04-18",
+      "pinned_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_23_04_18_2130.txt",
+      "availability_basis": "independently documented public event by the close on 2023-04-18"
+    },
+    {
+      "published": "2023-07-19",
+      "fiscal_period": "2023Q2",
+      "release_date": "2023-07-19",
+      "pinned_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_23_07_19_2130.txt",
+      "availability_basis": "independently documented public event by the close on 2023-07-19"
+    },
+    {
+      "published": "2023-10-17",
+      "fiscal_period": "2023Q3",
+      "release_date": "2023-10-17",
+      "pinned_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_23_10_17_2130.txt",
+      "availability_basis": "independently documented public event by the close on 2023-10-17"
+    },
+    {
+      "published": "2024-01-16",
+      "fiscal_period": "2023Q4",
+      "release_date": "2024-01-16",
+      "pinned_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_24_01_16_2230.txt",
+      "availability_basis": "independently documented public event by the close on 2024-01-16"
+    },
+    {
+      "published": "2024-04-15",
+      "fiscal_period": "2024Q1",
+      "release_date": "2024-04-15",
+      "pinned_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_24_04_15_2130.txt",
+      "availability_basis": "independently documented public event by the close on 2024-04-15"
+    },
+    {
+      "published": "2024-07-15",
+      "fiscal_period": "2024Q2",
+      "release_date": "2024-07-15",
+      "pinned_source": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/GS/GS_24_07_15_2130.txt",
+      "availability_basis": "independently documented public event by the close on 2024-07-15"
+    },
+    {
+      "published": "2024-10-15",
+      "fiscal_period": "2024Q3",
+      "release_date": "2024-10-15",
+      "pinned_source": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/GS/0001193125-24-237206.jsonl",
+      "availability_basis": "accepted 2024-10-15 07:32 ET (before the open)"
+    },
+    {
+      "published": "2025-01-15",
+      "fiscal_period": "2024Q4",
+      "release_date": "2025-01-15",
+      "pinned_source": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/GS/0001193125-25-006554.jsonl",
+      "availability_basis": "accepted 2025-01-15 07:39 ET (before the open)"
+    },
+    {
+      "published": "2025-04-14",
+      "fiscal_period": "2025Q1",
+      "release_date": "2025-04-14",
+      "pinned_source": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/GS/0001193125-25-079625.jsonl",
+      "availability_basis": "accepted 2025-04-14 07:32 ET (before the open)"
+    },
+    {
+      "published": "2025-07-16",
+      "fiscal_period": "2025Q2",
+      "release_date": "2025-07-16",
+      "pinned_source": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/GS/0001193125-25-159560.jsonl",
+      "availability_basis": "accepted 2025-07-16 07:35 ET (before the open)"
+    },
+    {
+      "published": "2025-10-14",
+      "fiscal_period": "2025Q3",
+      "release_date": "2025-10-14",
+      "pinned_source": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/GS/0001193125-25-238058.jsonl",
+      "availability_basis": "accepted 2025-10-14 07:37 ET (before the open)"
+    },
+    {
+      "published": "2026-01-15",
+      "fiscal_period": "2025Q4",
+      "release_date": "2026-01-15",
+      "pinned_source": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/goldman_sachs/CY2025-Q4/a4q25gsearningsresults.txt",
+      "availability_basis": "accepted 2026-01-15 07:42 ET (before the open)"
+    },
+    {
+      "published": "2026-04-13",
+      "fiscal_period": "2026Q1",
+      "release_date": "2026-04-13",
+      "pinned_source": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/GS/0000886982-26-000096.jsonl",
+      "availability_basis": "accepted 2026-04-13 07:40 ET (before the open)"
+    },
+    {
+      "published": "2026-07-14",
+      "fiscal_period": "2026Q2",
+      "release_date": "2026-07-14",
+      "pinned_source": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/GS/0000886982-26-000294.jsonl",
+      "availability_basis": "accepted 2026-07-14 07:30 ET (before the open)"
+    },
+    {
+      "published": "2026-10-13",
+      "fiscal_period": "2026Q3",
+      "release_date": "2026-10-13",
+      "pinned_source": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/GS/0000886982-26-000529.jsonl",
+      "availability_basis": "accepted 2026-10-13 07:32 ET (before the open)"
     }
   ],
   "calibration": [
@@ -10306,6 +14085,36 @@
       "published": "2021-07-13",
       "source": "GS-DIV-2021-07-13",
       "quarterly_rate": 2.0
+    },
+    {
+      "published": "2022-07-18",
+      "source": "GS-DIV-2022-07-18",
+      "quarterly_rate": 2.5
+    },
+    {
+      "published": "2023-07-19",
+      "source": "GS-DIV-2023-07-19",
+      "quarterly_rate": 2.75
+    },
+    {
+      "published": "2024-07-15",
+      "source": "GS-DIV-2024-07-15",
+      "quarterly_rate": 3.0
+    },
+    {
+      "published": "2025-07-16",
+      "source": "GS-DIV-2025-07-16",
+      "quarterly_rate": 4.0
+    },
+    {
+      "published": "2026-01-15",
+      "source": "GS-DIV-2026-01-15",
+      "quarterly_rate": 4.5
+    },
+    {
+      "published": "2026-07-14",
+      "source": "GS-DIV-2026-07-14",
+      "quarterly_rate": 5.0
     }
   ],
   "business_sources": [
@@ -10345,6 +14154,35 @@
       "fiscal_year": 2021,
       "quarter_eps": 10.81,
       "annual_eps": 59.45
+    },
+    {
+      "published": "2023-01-17",
+      "source": "GS-Q4-EPS-2022",
+      "fiscal_year": 2022,
+      "quarter_eps": 3.32,
+      "annual_eps": 30.06
+    },
+    {
+      "published": "2024-01-16",
+      "source": "GS-Q4-EPS-2023",
+      "fiscal_year": 2023,
+      "quarter_eps": 5.48,
+      "annual_eps": 22.87,
+      "evidence_label": "Dated public earnings coverage reports"
+    },
+    {
+      "published": "2025-01-15",
+      "source": "GS-Q4-EPS-2024",
+      "fiscal_year": 2024,
+      "quarter_eps": 11.95,
+      "annual_eps": 40.54
+    },
+    {
+      "published": "2026-01-15",
+      "source": "GS-Q4-EPS-2025",
+      "fiscal_year": 2025,
+      "quarter_eps": 14.01,
+      "annual_eps": 51.32
     }
   ],
   "archived_group_sources": {

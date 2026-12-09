@@ -173,8 +173,9 @@ def build(as_of, facts, raw, spx, engine, out):
     for notice in facts.get('precise_eps_disclosures', []):
         if notice['published'] <= as_of and notice['fiscal_year'] > last_year:
             source_ids.append(notice['source'])
+            evidence_label = notice.get('evidence_label', 'Issuer release first states')
             release_notes.append(
-                f"Issuer release first states Q4 FY{notice['fiscal_year'] % 100:02d} GAAP diluted EPS "
+                f"{evidence_label} Q4 FY{notice['fiscal_year'] % 100:02d} GAAP diluted EPS "
                 f"${notice['quarter_eps']:.2f} and full-year ${notice['annual_eps']:.2f}. "
                 'The model uses the latest complete dated financial statement bundle.'
             )
