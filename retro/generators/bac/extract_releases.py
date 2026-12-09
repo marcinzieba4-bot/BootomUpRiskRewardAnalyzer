@@ -25,8 +25,8 @@ DIVIDENDS = {
 }
 
 
-def releases(corpus: Path, trading_days: list[str], sources: dict):
-    wanted = PERIODS.keys() | DIVIDENDS.keys()
+def releases(corpus: Path, trading_days: list[str], sources: dict, *, periods=PERIODS, dividend_events=DIVIDENDS):
+    wanted = periods.keys() | dividend_events.keys()
     docs = {}
     for section in re.split(r'^</?DOCUMENT>$', corpus.read_text(encoding='ascii'), flags=re.M):
         match = re.search(r'^TIME:(\d{14})$', section, re.M)
@@ -44,12 +44,17 @@ def releases(corpus: Path, trading_days: list[str], sources: dict):
         effective = trading_days[bisect_right(trading_days, filed)] if stamp[8:12] >= '1600' or filed not in trading_days else filed
         key = 'BAC8K' + stamp[:8]
         pieces = []
-        if stamp in PERIODS:
-            year, quarter = PERIODS[stamp]
+        if stamp in periods:
+            year, quarter = periods[stamp]
             item_offset = next(i for i, line in enumerate(lines) if line.startswith('ITEM 2.02.'))
-            info = next(line for line in lines[item_offset+1:item_offset+6] if 'announced financial results' in line)
-            line = info.split('A copy of the press release')[0].strip()
+            if periods is PERIODS:
+                info = next(line for line in lines[item_offset+1:item_offset+6] if 'announced financial results' in line)
+            else:
+                info = ' '.join(' '.join(lines[item_offset + 1:]).split())
+            line = info.split('A copy of the press release', 1)[0].strip()
             eps = re.findall(r'diluted (earnings|loss) per common share of \$(\d+(?:\.\d+)?)', line)
+            if not eps:
+                eps = re.findall(r'net (income|loss)(?: for the year)? of \$[\d.]+ (?:million|billion)\s*, or \$(\d+(?:\.\d+)?) per diluted share', line)
             assert len(eps) == (2 if quarter == 4 else 1), (stamp, eps, line)
             numbers = [float(n) * (-1 if kind == 'loss' else 1) for kind, n in eps]
             record = {'fy': year, 'q': quarter, 'quarter': f'Q{quarter} FY{year % 100:02d}', 'eps': numbers[0],
@@ -65,8 +70,8 @@ def releases(corpus: Path, trading_days: list[str], sources: dict):
                 pieces.append('contemporaneous Tier 1 ratio, including estimates where stated')
             drawn.append(record)
             pieces.append('quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02')
-        if stamp in DIVIDENDS:
-            value, quote = DIVIDENDS[stamp]
+        if stamp in dividend_events:
+            value, quote = dividend_events[stamp]
             assert quote in text, (stamp, quote)
             dividends.append({'published': effective, 'quarterly': value, 'note': f'Board declared {value:g} per common share; {key}', 'source': key})
             pieces.append('board declaration of common dividend')

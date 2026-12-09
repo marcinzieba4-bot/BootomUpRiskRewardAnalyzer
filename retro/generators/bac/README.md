@@ -20,7 +20,7 @@ Use a scratch directory with the pinned mirror's `scraped_10k/0000070858` and `s
 python3 retro/generators/bac/extract_financial_rows.py "$scratch/mirror" "$scratch/financial_rows.json"
 python3 retro/generators/bac/gen_bac_0809.py --financial-rows "$scratch/financial_rows.json" \
   --corpus "$scratch/BAC-8k-corpus.txt" --output "$scratch/BAC.json"
-cmp "$scratch/BAC.json" retro/facts/BAC.json
+git show 5e3098cb3:retro/facts/BAC.json | cmp "$scratch/BAC.json" -
 python3 retro/build_bac.py --provisional --out "$scratch/models" --weekly 2008-01-01 2008-12-31
 python3 retro/build_bac.py --provisional --out "$scratch/models" --weekly 2009-01-05 2009-12-31
 for date in "$scratch/models"/*/; do

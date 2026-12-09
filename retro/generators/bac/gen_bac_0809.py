@@ -28,7 +28,7 @@ def column(table, n):
     vals = {k: v['values'][n] for k, v in table.items()}
     # The table's pre-restructuring expense and separately reported charges
     # reconcile to GAAP pretax only when both are included.
-    vals['expense'] += vals.get('merger_charges', 0)
+    vals['expense'] += vals.get('merger_charges', 0) + vals.get('goodwill_impairment', 0)
     return vals
 
 
@@ -73,13 +73,15 @@ def history(vintages, sources, filing):
 
 
 def print_record(filing):
-    fy = int(filing['filed_date'][:4])
-    month = filing['filed_date'][5:7]
-    if filing['form'] == '10-K':
+    if reporting_period := filing.get('period_end'):
+        fy = int(reporting_period[:4])
+        q = {'03': 1, '06': 2, '09': 3, '12': 4}[reporting_period[5:7]]
+    elif filing['form'] == '10-K':
+        fy = int(filing['filed_date'][:4]) - 1
         q = 4
-        fy -= 1
     else:
-        q = {'05': 1, '08': 2, '11': 3}[month]
+        fy = int(filing['filed_date'][:4])
+        q = {'05': 1, '08': 2, '11': 3}[filing['filed_date'][5:7]]
     table = filing['tables']['quarterly']
     latest, prev, year_ago = [column(table, n) for n in (0, 1, 4)]
     raw = {}

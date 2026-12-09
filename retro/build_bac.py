@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the provisional BAC 2008-2009 analysis in a scratch directory."""
+"""Build the provisional BAC 2008-2013 analysis in a scratch directory."""
 import argparse
 import datetime as dt
 import json
@@ -38,8 +38,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # All draft filings already use the post-split share basis.
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p, as_of)
-    if not facts.get("draft") or not ("2008-01-01" <= as_of <= "2009-12-31"):
-        sys.exit("Only the isolated 2008-2009 evidence-limited BAC draft is supported")
+    if not facts.get("draft") or not ("2008-01-01" <= as_of <= "2013-12-31"):
+        sys.exit("Only the isolated 2008-2013 evidence-limited BAC draft is supported")
     thresholds = rule_t(facts["rule_t"])
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -67,7 +67,12 @@ def build(as_of, facts, raw, spx, engine, out):
                     if latest["published"] < p["published"] <= as_of and "tier1" in p), None)
     if early_annual:
         fy = str(early_annual["fy"])
-        h["eps_normalized"] = {**h["eps_normalized"], fy: early_annual["annual_eps"]}
+        annual_eps = early_annual["annual_eps"]
+        if annual_eps > 0:
+            h["eps_normalized"] = {**h["eps_normalized"], fy: annual_eps}
+        else:
+            excluded = h.get("eps_excluded", {})
+            h["eps_excluded"] = {**excluded, fy: f"released diluted EPS {annual_eps:+.2f}; nonpositive annual earnings are excluded"}
         h["extended"] += f", EPS-only release {early_annual['source']} ({early_annual['published']})"
         h["normalization"] += "; full-year reported diluted EPS is available from the release. Other annual data await the subsequent filing"
     eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}   # reported history only: the rules use this
@@ -274,10 +279,11 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("dates", nargs="*")
     ap.add_argument("--weekly", nargs=2, metavar=("START", "END"))
+    ap.add_argument("--facts", type=Path, default=FACTS)
     ap.add_argument("--provisional", action="store_true", help="acknowledge the incomplete release source set")
     ap.add_argument("--out", type=Path, required=True, help="scratch output directory outside this checkout")
     a = ap.parse_args()
-    with open(FACTS, encoding="utf-8") as fh:
+    with a.facts.open(encoding="utf-8") as fh:
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
