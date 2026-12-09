@@ -570,6 +570,25 @@
       "title": "BAC earnings call of 2018-10-15",
       "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4211742-bank-of-america-corporation-bac-ceo-brian-moynihan-on-q3-2018-results-earnings-call.txt",
       "supports": "Reported diluted EPS in management remarks; call began 08:30 Eastern"
+    },
+    "BAC10K20190226": {
+      "published": "2019-02-27",
+      "title": "BAC Form 10-K filed 2019-02-26",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2019-02-26.html",
+      "supports": "Original filing document; selected financial data; accession 0000070858-19-000012; archive SEC acceptance 16:38:01 Eastern, effective next trading session",
+      "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/filings.tsv"
+    },
+    "BAC8K20190116": {
+      "published": "2019-01-16",
+      "title": "BAC Form 8-K earnings exhibit of 2019-01-16",
+      "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2019/004/BAC_0000070858_EX991_20190116_EX-99_excerpt.txt",
+      "supports": "Original FY2018 and Q4 EPS and published operating disclosures; accession 0000070858-19-000003 accepted 06:46:08 Eastern"
+    },
+    "BACCALL20190416": {
+      "published": "2019-04-16",
+      "title": "BAC earnings call of 2019-04-16",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4254779-bank-of-america-corporation-bac-ceo-brian-moynihan-on-q1-2019-results-earnings-call.txt",
+      "supports": "Management reported diluted EPS of $0.70 during the public 08:30 Eastern earnings call"
     }
   },
   "history_vintages": [
@@ -1905,6 +1924,109 @@
       "margin_signal_name": "Pre-tax margin change",
       "normalization": "Reported GAAP diluted EPS; one-off normalization review pending.",
       "pe_window_start": "2008-01-01",
+      "company": "Bank of America Corporation",
+      "exchange": "NYSE",
+      "business_line": "bank holding company",
+      "kind": "DURABLE",
+      "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.",
+      "eps_excluded": {
+        "2009": "reported diluted EPS -0.29; nonpositive annual earnings are excluded",
+        "2010": "reported diluted EPS -0.37; nonpositive annual earnings are excluded"
+      }
+    },
+    {
+      "published": "2019-02-27",
+      "sources": [
+        "BAC10K20190226",
+        "BAC10K20140225",
+        "BAC10K20150225",
+        "BAC10K20160224",
+        "BAC10K20170223",
+        "BAC10K20180222"
+      ],
+      "fy_label": "FY18",
+      "eps_normalized": {
+        "2011": 0.01,
+        "2012": 0.22,
+        "2013": 0.83,
+        "2014": 0.42,
+        "2015": 1.31,
+        "2016": 1.49,
+        "2017": 1.56,
+        "2018": 2.61
+      },
+      "eps_published": {
+        "2009": "2014-02-26",
+        "2010": "2015-02-26",
+        "2011": "2016-02-25",
+        "2012": "2017-02-24",
+        "2013": "2018-02-23",
+        "2014": "2019-02-27",
+        "2015": "2019-02-27",
+        "2016": "2019-02-27",
+        "2017": "2019-02-27",
+        "2018": "2019-02-27"
+      },
+      "diluted_shares_m": {
+        "2009": 7729.0,
+        "2010": 9790.0,
+        "2011": 10255.0,
+        "2012": 10841.0,
+        "2013": 11491.0,
+        "2014": 10584.5,
+        "2015": 11236.2,
+        "2016": 11046.8,
+        "2017": 10778.4,
+        "2018": 10236.9
+      },
+      "shares_published": {
+        "2009": "2014-02-26",
+        "2010": "2015-02-26",
+        "2011": "2016-02-25",
+        "2012": "2017-02-24",
+        "2013": "2018-02-23",
+        "2014": "2019-02-27",
+        "2015": "2019-02-27",
+        "2016": "2019-02-27",
+        "2017": "2019-02-27",
+        "2018": "2019-02-27"
+      },
+      "revenue_usd_b": {
+        "2009": 119.643,
+        "2010": 110.22,
+        "2011": 93.454,
+        "2012": 82.798,
+        "2013": 87.502,
+        "2014": 85.894,
+        "2015": 82.965,
+        "2016": 83.701,
+        "2017": 87.352,
+        "2018": 91.247
+      },
+      "prev_fy_sales_growth": 4.5,
+      "prev_fy_op_margin": 37.9,
+      "prev_fy_op_margin_note": "income before income taxes / total revenue",
+      "prev_fy_pretax_margin": 37.9,
+      "prev_fy_pretax_margin_note": "income before income taxes / total revenue",
+      "prev_fy_credit_cost": 3.6,
+      "tax_rate": 0.1861,
+      "tax_note": "income tax expense / income before income taxes",
+      "groups": [
+        [
+          "Net interest income",
+          47.432,
+          6.2
+        ],
+        [
+          "Noninterest income",
+          43.815,
+          2.6
+        ]
+      ],
+      "groups_basis": "FY18 income statement revenue components",
+      "margin_signal_name": "Pre-tax margin change",
+      "normalization": "Reported GAAP diluted EPS; one-off normalization review pending.",
+      "pe_window_start": "2009-01-01",
       "company": "Bank of America Corporation",
       "exchange": "NYSE",
       "business_line": "bank holding company",
@@ -4127,6 +4249,53 @@
       "shares_note": "GAAP weighted-average diluted shares",
       "next_print": "Release calendar unavailable in the draft source set",
       "quarterly_dividend_paid": 0.15
+    },
+    {
+      "quarter": "Q4 FY18",
+      "q": 4,
+      "fy": 2018,
+      "release": "2019-02-26",
+      "published": "2019-02-27",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC10K20190226",
+      "raw": {
+        "revenue_m": 22736,
+        "revenue_prior_m": 20436,
+        "provision_m": 905,
+        "provision_prior_m": 1001,
+        "expense_m": 13133,
+        "expense_prior_m": 13274,
+        "pretax_m": 8698,
+        "pretax_prior_m": 6161,
+        "npa_m": 5244,
+        "npa_prior_m": 6758,
+        "loans_m": 934721,
+        "loans_prior_m": 927790,
+        "revenue_prev_q_m": 22777
+      },
+      "sales_pct": 11.3,
+      "seq_pct": -0.2,
+      "credit_cost": 3.98,
+      "credit_cost_bp": -91.8,
+      "pretax_margin": 38.26,
+      "pretax_margin_bp": 810.9,
+      "expense_pct": -1.1,
+      "expense_gap_pp": -12.3,
+      "npa_pct": -22.4,
+      "loans_pct": 0.7,
+      "npa_gap_pp": -23.2,
+      "sales_b": 22.736,
+      "npa_b": 5.244,
+      "eps_q": 0.7,
+      "eps_q_prior": 0.2,
+      "diluted_shares_m": 9996.0,
+      "tier1": 13.2,
+      "sales_note": "Q4 FY18 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.15
     }
   ],
   "release_evidence": [
@@ -4597,6 +4766,29 @@
       "published": "2018-10-15",
       "filed": "2018-10-15",
       "row": "Bank of America reported net income of $7.2 billion or $0.66 per diluted share"
+    },
+    {
+      "fy": 2018,
+      "q": 4,
+      "quarter": "Q4 FY18",
+      "eps": 0.7,
+      "annual_eps": 2.61,
+      "source": "BAC8K20190116",
+      "source_kind": "8-K",
+      "published": "2019-01-16",
+      "filed": "2019-01-16",
+      "row": "Diluted earnings 2.61 1.56 0.70 0.66 0.20"
+    },
+    {
+      "fy": 2019,
+      "q": 1,
+      "quarter": "Q1 FY19",
+      "eps": 0.7,
+      "source": "BACCALL20190416",
+      "source_kind": "earnings call",
+      "published": "2019-04-16",
+      "filed": "2019-04-16",
+      "row": "We reported diluted EPS of $0.70, which grew 13% from the first quarter"
     }
   ],
   "rule_t": {
@@ -5445,5 +5637,6 @@
       "source": "BAC10Q20180730",
       "note": "The archived 10-Q documents the Board\u2019s declaration of $0.15 per common share."
     }
-  ]
+  ],
+  "provisional_through": "2019-04-26"
 }

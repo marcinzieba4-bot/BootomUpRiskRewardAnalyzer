@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the provisional BAC 2008-2018 analysis in a scratch directory."""
+"""Build the provisional BAC analyses in a scratch directory."""
 import argparse
 import datetime as dt
 import json
@@ -18,6 +18,12 @@ from build_unp import money  # noqa: E402
 FACTS = HERE / "facts" / "BAC.json"
 ENGINE = HERE / "templates" / "bac_engine.py.tmpl"
 SYMBOL = "BAC"
+DRAFT_START = "2008-01-01"
+DRAFT_END = "2019-04-26"
+
+
+def provisional_through(facts):
+    return min(DRAFT_END, facts.get("provisional_through", "2018-12-31"))
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -38,8 +44,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # All draft filings already use the post-split share basis.
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p, as_of)
-    if not facts.get("draft") or not ("2008-01-01" <= as_of <= "2018-12-31"):
-        sys.exit("Only the isolated 2008-2018 evidence-limited BAC draft is supported")
+    if not facts.get("draft") or not (DRAFT_START <= as_of <= provisional_through(facts)):
+        sys.exit(f"The evidence-limited BAC draft stops at {provisional_through(facts)}")
     thresholds = rule_t(facts["rule_t"])
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -150,6 +156,9 @@ def build(as_of, facts, raw, spx, engine, out):
     if same_day:
         assert "before the open" in same_day[-1].get("release_time", ""), (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+
+    if as_of >= "2019-01-01" and release and release["published"] > latest["published"]:
+        tag = f"({release['quarter']} EPS available; {latest['quarter']} operating table retained)"
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
@@ -294,6 +303,10 @@ def main():
         dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["release_evidence"])
     if not a.provisional or a.out.resolve().is_relative_to(ROOT):
         ap.error("use --provisional and --out outside the repository")
+    if not facts.get("draft") or any(not DRAFT_START <= d <= provisional_through(facts) for d in dates):
+        ap.error(f"The evidence-limited BAC draft stops at {provisional_through(facts)}")
+    if a.weekly and a.weekly[1] > provisional_through(facts):
+        ap.error(f"The requested weekly range exceeds {provisional_through(facts)}")
     for d in sorted(set(dates)):
         tag, q, stage = build(d, facts, raw, spx, engine, a.out)
         print(f"{d}  {tag:<45}  latest print {q:<8}  theme evidence: {stage}")
