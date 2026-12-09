@@ -169,6 +169,15 @@ def build(as_of, facts, raw, spx, engine, out):
     source_ids = [r['source'] for r in history.values()] + [r['source'] for r in facts['calibration']]
     source_ids += [latest['source'], latest['balance_comparison_source'], predecessor['source'], latest_dividend['source']]
     source_ids += latest.get('supporting_sources', []) + facts.get('business_sources', [])
+    release_notes = []
+    for notice in facts.get('precise_eps_disclosures', []):
+        if notice['published'] <= as_of and notice['fiscal_year'] > last_year:
+            source_ids.append(notice['source'])
+            release_notes.append(
+                f"Issuer release first states Q4 FY{notice['fiscal_year'] % 100:02d} GAAP diluted EPS "
+                f"${notice['quarter_eps']:.2f} and full-year ${notice['annual_eps']:.2f}. "
+                'The model uses the latest complete dated financial statement bundle.'
+            )
     sources = public_sources(facts, source_ids, as_of)
     sources.append({'id': 'Y0', 'published': as_of, 'title': 'Yahoo Finance daily GS and S&P 500 prices',
                     'url': 'https://finance.yahoo.com/quote/GS/history', 'supports': 'Prices and market statistics through this date'})
@@ -180,6 +189,13 @@ def build(as_of, facts, raw, spx, engine, out):
     methodology = 'house v2 (EPP-distance adjustment), 6-section format; retro method r2; Goldman Sachs rule T'
     if as_of >= facts.get('archived_coverage_from', '9999'):
         methodology += '; reduced archive-filing coverage; earlier 8-K fields unverified'
+    if as_of >= facts.get('companyfacts_coverage_from', '9999'):
+        methodology += '; matched original-accession CompanyFacts and dated release extracts'
+    filing_note = facts['filing_note']
+    if as_of >= facts.get('companyfacts_coverage_from', '9999'):
+        filing_note += ' Comparable net revenue is after the separately filed provision for credit losses.'
+    if release_notes:
+        filing_note += ' ' + ' '.join(release_notes)
     constants = {
         'TICKER': SYMBOL,
         'COMPANY': 'The Goldman Sachs Group, Inc.',
@@ -223,12 +239,12 @@ def build(as_of, facts, raw, spx, engine, out):
         'FY_REVENUE_B': revenues[last_year] * (1 + annual_growth / 100),
         'FY_REVENUE_LABEL': f'{forward_label} YoY, no numerical fiscal-year guide in available filings',
         'SHARES_DIL_B': latest['actual']['diluted_shares_m'] / 1000,
-        'GROUPS': [(name, amount / 1000, None) for name, amount in groups],
+        'GROUPS': [(name, amount / 1000, prev_year.get('group_growth', {}).get(name)) for name, amount in groups],
         'GROUPS_BASIS': f'FY{last_year} reported revenue components',
         'NEXT_PRINT': 'Next earnings report',
         'SHARE_GAIN_TEXT': 'Franchise: investment banking, trading and asset management',
         'BALANCE_TEXT': f'Shareholders’ equity ${cap / 1000:.2f}B, assets-to-equity {values["leverage"]:.1f}x',
-        'REVENUE_TEXT': facts['filing_note'] + (f" Share count: {latest['actual']['diluted_shares_basis']}." if 'diluted_shares_basis' in latest['actual'] else ''),
+        'REVENUE_TEXT': filing_note + (f" Share count: {latest['actual']['diluted_shares_basis']}." if 'diluted_shares_basis' in latest['actual'] else ''),
         'CAPITAL_RETURN': f'Annualized regular dividend ${annual_dividend:.2f} per share',
         'THEME_FACTORS': [],
         'THEME_SIGNAL_NAME': 'Disruption theme: none live',
