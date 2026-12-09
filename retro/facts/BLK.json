@@ -1,6 +1,6 @@
 {
   "ticker": "BLK",
-  "batch": "2008 through early 2019 reduced-data draft",
+  "batch": "2008 through early 2019 and April 2025 through early July 2026 reduced-data drafts",
   "publication_rule": "First trading day strictly after filing. The 8-K release inventory is unavailable.",
   "earnings_calendar": [
     {
@@ -327,6 +327,46 @@
       "time": "08:28:13 ET",
       "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2019/003/BLK_0001364742_EX991_20190116_EX-99_excerpt.txt",
       "archive_metadata": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2019/003/BLK_0001364742_EX991_20190116_EX-99_metadata.json",
+      "supports": "Archived SEC acceptance time dates the release-week schedule."
+    },
+    {
+      "published": "2025-04-11",
+      "quarter": "Q1 2025",
+      "time": "06:40:46 ET",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2025-04-11_8-k.txt",
+      "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
+      "supports": "Archived SEC acceptance time dates the release-week schedule."
+    },
+    {
+      "published": "2025-07-15",
+      "quarter": "Q2 2025",
+      "time": "06:40:04 ET",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2025-07-15_8-k.txt",
+      "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
+      "supports": "Archived SEC acceptance time dates the release-week schedule."
+    },
+    {
+      "published": "2025-10-14",
+      "quarter": "Q3 2025",
+      "time": "06:38:14 ET",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2025-10-14_8-k.txt",
+      "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
+      "supports": "Archived SEC acceptance time dates the release-week schedule."
+    },
+    {
+      "published": "2026-01-15",
+      "quarter": "Q4 2025",
+      "time": "06:36:16 ET",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2026-01-15_8-k.txt",
+      "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
+      "supports": "Archived SEC acceptance time dates the release-week schedule."
+    },
+    {
+      "published": "2026-04-14",
+      "quarter": "Q1 2026",
+      "time": "06:35:09 ET",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2026-04-14_8-k.txt",
+      "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
       "supports": "Archived SEC acceptance time dates the release-week schedule."
     }
   ],
@@ -761,6 +801,203 @@
       "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459019000682/0001564590-19-000682-index.htm",
       "archive_metadata": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2019/003/BLK_0001364742_EX991_20190116_EX-99_metadata.json",
       "supports": "Declared quarterly dividend only. The archived exhibit omits the original financial tables."
+    },
+    "BLK-annual-2019": {
+      "published": "2020-03-02",
+      "filing_date": "2020-02-28",
+      "title": "BlackRock FY2019 Form 10-K MD&A",
+      "url": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2019/BLK.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459020007807/0001564590-20-007807-index.htm",
+      "supports": "Original annual GAAP results, end-of-period AUM and advisory and performance fees."
+    },
+    "BLK-annual-2019-xbrl": {
+      "published": "2020-03-02",
+      "filing_date": "2020-02-28",
+      "title": "BlackRock FY2019 Form 10-K XBRL facts",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459020007807/0001564590-20-007807-index.htm",
+      "supports": "Same-accession exact diluted shares, GAAP cross-check, and effective tax rate."
+    },
+    "BLK-annual-2020": {
+      "published": "2021-02-26",
+      "filing_date": "2021-02-25",
+      "title": "BlackRock FY2020 Form 10-K MD&A",
+      "url": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2020/BLK.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459021008796/0001564590-21-008796-index.htm",
+      "supports": "Original annual GAAP results, end-of-period AUM and advisory and performance fees."
+    },
+    "BLK-annual-2020-xbrl": {
+      "published": "2021-02-26",
+      "filing_date": "2021-02-25",
+      "title": "BlackRock FY2020 Form 10-K XBRL facts",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459021008796/0001564590-21-008796-index.htm",
+      "supports": "Same-accession exact diluted shares, GAAP cross-check, and effective tax rate."
+    },
+    "BLK-annual-2021": {
+      "published": "2022-02-28",
+      "filing_date": "2022-02-25",
+      "title": "BlackRock FY2021 Form 10-K MD&A",
+      "url": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2021/BLK.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459022007117/0001564590-22-007117-index.htm",
+      "supports": "Original annual GAAP results, end-of-period AUM and advisory and performance fees."
+    },
+    "BLK-annual-2021-xbrl": {
+      "published": "2022-02-28",
+      "filing_date": "2022-02-25",
+      "title": "BlackRock FY2021 Form 10-K XBRL facts",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459022007117/0001564590-22-007117-index.htm",
+      "supports": "Same-accession exact diluted shares, GAAP cross-check, and effective tax rate."
+    },
+    "BLK-annual-2022": {
+      "published": "2023-02-27",
+      "filing_date": "2023-02-24",
+      "title": "BlackRock FY2022 Form 10-K MD&A",
+      "url": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2022/BLK.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000095017023004343/0000950170-23-004343-index.htm",
+      "supports": "Original annual GAAP results, end-of-period AUM and advisory and performance fees."
+    },
+    "BLK-annual-2022-xbrl": {
+      "published": "2023-02-27",
+      "filing_date": "2023-02-24",
+      "title": "BlackRock FY2022 Form 10-K XBRL facts",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000095017023004343/0000950170-23-004343-index.htm",
+      "supports": "Same-accession exact diluted shares, GAAP cross-check, and effective tax rate."
+    },
+    "BLK-annual-2023": {
+      "published": "2024-02-26",
+      "filing_date": "2024-02-23",
+      "title": "BlackRock FY2023 Form 10-K MD&A",
+      "url": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2023/BLK.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000095017024019271/0000950170-24-019271-index.htm",
+      "supports": "Original annual GAAP results, end-of-period AUM and advisory and performance fees."
+    },
+    "BLK-annual-2023-xbrl": {
+      "published": "2024-02-26",
+      "filing_date": "2024-02-23",
+      "title": "BlackRock FY2023 Form 10-K XBRL facts",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000095017024019271/0000950170-24-019271-index.htm",
+      "supports": "Same-accession exact diluted shares, GAAP cross-check, and effective tax rate."
+    },
+    "BLK-modern-2025-02-25": {
+      "published": "2025-02-25",
+      "filing_date": "2025-02-25",
+      "acceptance_time_et": "15:59:36",
+      "title": "BlackRock 10-K filed 2025-02-25",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/sec_filings/10-k/blk_2024_10-k.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000095017025026584/blk-20241231.htm",
+      "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-modern-2025-04-11": {
+      "published": "2025-04-11",
+      "filing_date": "2025-04-11",
+      "acceptance_time_et": "06:40:46",
+      "title": "BlackRock 8-K Exhibit 99.1 filed 2025-04-11",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2025-04-11_8-k.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000095017025053022/blk-ex99_1.htm",
+      "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-2023-9m-revenue-xbrl": {
+      "published": "2023-11-07",
+      "filing_date": "2023-11-06",
+      "title": "BlackRock 9M FY2023 GAAP revenue",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "supports": "Prior-quarter sequential comparison. Fiscal 2023 consolidated revenue minus first nine months."
+    },
+    "BLK-modern-2025-05-07": {
+      "published": "2025-05-08",
+      "filing_date": "2025-05-07",
+      "acceptance_time_et": "16:51:08",
+      "title": "BlackRock 10-Q filed 2025-05-07",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/sec_filings/10-q/blk_2025q1_10-q.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000095017025065838/blk-20250331.htm",
+      "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-modern-2025-07-15": {
+      "published": "2025-07-15",
+      "filing_date": "2025-07-15",
+      "acceptance_time_et": "06:40:04",
+      "title": "BlackRock 8-K Exhibit 99.1 filed 2025-07-15",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2025-07-15_8-k.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000095017025095711/blk-ex99_1.htm",
+      "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-modern-2025-08-06": {
+      "published": "2025-08-06",
+      "filing_date": "2025-08-06",
+      "acceptance_time_et": "13:46:16",
+      "title": "BlackRock 10-Q filed 2025-08-06",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/sec_filings/10-q/blk_2025q2_10-q.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000095017025103780/blk-20250630.htm",
+      "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-modern-2025-10-14": {
+      "published": "2025-10-14",
+      "filing_date": "2025-10-14",
+      "acceptance_time_et": "06:38:14",
+      "title": "BlackRock 8-K Exhibit 99.1 filed 2025-10-14",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2025-10-14_8-k.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000119312525237960/blk-ex99_1.htm",
+      "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-modern-2025-11-05": {
+      "published": "2025-11-06",
+      "filing_date": "2025-11-05",
+      "acceptance_time_et": "16:29:06",
+      "title": "BlackRock 10-Q filed 2025-11-05",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/sec_filings/10-q/blk_2025q3_10-q.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000119312525267043/blk-20250930.htm",
+      "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-modern-2026-01-15": {
+      "published": "2026-01-15",
+      "filing_date": "2026-01-15",
+      "acceptance_time_et": "06:36:16",
+      "title": "BlackRock 8-K Exhibit 99.1 filed 2026-01-15",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2026-01-15_8-k.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526013503/blk-ex99_1.htm",
+      "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-modern-2026-02-25": {
+      "published": "2026-02-26",
+      "filing_date": "2026-02-25",
+      "acceptance_time_et": "16:57:59",
+      "title": "BlackRock 10-K filed 2026-02-25",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/sec_filings/10-k/blk_2025_10-k.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526071966/blk-20251231.htm",
+      "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-modern-2026-04-14": {
+      "published": "2026-04-14",
+      "filing_date": "2026-04-14",
+      "acceptance_time_et": "06:35:09",
+      "title": "BlackRock 8-K Exhibit 99.1 filed 2026-04-14",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2026-04-14_8-k.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526153768/blk-ex99_1.htm",
+      "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-modern-2026-05-06": {
+      "published": "2026-05-06",
+      "filing_date": "2026-05-06",
+      "acceptance_time_et": "15:25:15",
+      "title": "BlackRock 10-Q filed 2026-05-06",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/sec_filings/10-q/blk_2026q1_10-q.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526208766/blk-20260331.htm",
+      "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
     }
   },
   "history_vintages": [
@@ -2492,6 +2729,1983 @@
           "shares_source": "BLK-2019-02-28"
         }
       }
+    },
+    {
+      "published": "2020-03-02",
+      "source": "BLK-annual-2019",
+      "year": 2019,
+      "tax_rate": 0.21790219457404528,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2017-02-28",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2018-02-28",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2017-02-28"
+        },
+        "2015": {
+          "revenue": 11401.0,
+          "expense": 6737.0,
+          "op": 4664.0,
+          "eps": 19.79,
+          "assets": 4645412.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10461.0,
+          "shares": 169.038571,
+          "shares_source": "BLK-2018-02-28"
+        },
+        "2016": {
+          "revenue": 12261.0,
+          "expense": 7696.0,
+          "op": 4565.0,
+          "eps": 19.02,
+          "assets": 5147852.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10143.0,
+          "shares": 166.579752,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2017": {
+          "revenue": 13600.0,
+          "expense": 8346.0,
+          "op": 5254.0,
+          "eps": 30.12,
+          "assets": 6288195.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11462.0,
+          "shares": 164.415035,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2018": {
+          "revenue": 14198.0,
+          "expense": 8741.0,
+          "op": 5457.0,
+          "eps": 26.58,
+          "assets": 5975818.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11965.0,
+          "shares": 161.948732,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2019": {
+          "revenue": 14539.0,
+          "expense": 8988.0,
+          "op": 5551.0,
+          "eps": 28.43,
+          "assets": 7429633.0,
+          "fee": 12227.0,
+          "shares": 157.459546,
+          "shares_source": "BLK-annual-2019-xbrl",
+          "source": "BLK-annual-2019"
+        }
+      }
+    },
+    {
+      "published": "2021-02-26",
+      "source": "BLK-annual-2020",
+      "year": 2020,
+      "tax_rate": 0.18976088289393012,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2017-02-28",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2018-02-28",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2017-02-28"
+        },
+        "2015": {
+          "revenue": 11401.0,
+          "expense": 6737.0,
+          "op": 4664.0,
+          "eps": 19.79,
+          "assets": 4645412.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10461.0,
+          "shares": 169.038571,
+          "shares_source": "BLK-2018-02-28"
+        },
+        "2016": {
+          "revenue": 12261.0,
+          "expense": 7696.0,
+          "op": 4565.0,
+          "eps": 19.02,
+          "assets": 5147852.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10143.0,
+          "shares": 166.579752,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2017": {
+          "revenue": 13600.0,
+          "expense": 8346.0,
+          "op": 5254.0,
+          "eps": 30.12,
+          "assets": 6288195.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11462.0,
+          "shares": 164.415035,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2018": {
+          "revenue": 14198.0,
+          "expense": 8741.0,
+          "op": 5457.0,
+          "eps": 26.58,
+          "assets": 5975818.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11965.0,
+          "shares": 161.948732,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2019": {
+          "revenue": 14539.0,
+          "expense": 8988.0,
+          "op": 5551.0,
+          "eps": 28.43,
+          "assets": 7429633.0,
+          "fee": 12227.0,
+          "shares": 157.459546,
+          "shares_source": "BLK-annual-2019-xbrl",
+          "source": "BLK-annual-2019"
+        },
+        "2020": {
+          "revenue": 16205.0,
+          "expense": 10510.0,
+          "op": 5695.0,
+          "eps": 31.85,
+          "assets": 8676680.0,
+          "fee": 13743.0,
+          "shares": 154.840582,
+          "shares_source": "BLK-annual-2020-xbrl",
+          "source": "BLK-annual-2020"
+        }
+      }
+    },
+    {
+      "published": "2022-02-28",
+      "source": "BLK-annual-2021",
+      "year": 2021,
+      "tax_rate": 0.24079285452098373,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2017-02-28",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2018-02-28",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2017-02-28"
+        },
+        "2015": {
+          "revenue": 11401.0,
+          "expense": 6737.0,
+          "op": 4664.0,
+          "eps": 19.79,
+          "assets": 4645412.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10461.0,
+          "shares": 169.038571,
+          "shares_source": "BLK-2018-02-28"
+        },
+        "2016": {
+          "revenue": 12261.0,
+          "expense": 7696.0,
+          "op": 4565.0,
+          "eps": 19.02,
+          "assets": 5147852.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10143.0,
+          "shares": 166.579752,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2017": {
+          "revenue": 13600.0,
+          "expense": 8346.0,
+          "op": 5254.0,
+          "eps": 30.12,
+          "assets": 6288195.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11462.0,
+          "shares": 164.415035,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2018": {
+          "revenue": 14198.0,
+          "expense": 8741.0,
+          "op": 5457.0,
+          "eps": 26.58,
+          "assets": 5975818.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11965.0,
+          "shares": 161.948732,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2019": {
+          "revenue": 14539.0,
+          "expense": 8988.0,
+          "op": 5551.0,
+          "eps": 28.43,
+          "assets": 7429633.0,
+          "fee": 12227.0,
+          "shares": 157.459546,
+          "shares_source": "BLK-annual-2019-xbrl",
+          "source": "BLK-annual-2019"
+        },
+        "2020": {
+          "revenue": 16205.0,
+          "expense": 10510.0,
+          "op": 5695.0,
+          "eps": 31.85,
+          "assets": 8676680.0,
+          "fee": 13743.0,
+          "shares": 154.840582,
+          "shares_source": "BLK-annual-2020-xbrl",
+          "source": "BLK-annual-2020"
+        },
+        "2021": {
+          "revenue": 19374.0,
+          "expense": 11924.0,
+          "op": 7450.0,
+          "eps": 38.22,
+          "assets": 10010143.0,
+          "fee": 16403.0,
+          "shares": 154.404357,
+          "shares_source": "BLK-annual-2021-xbrl",
+          "source": "BLK-annual-2021"
+        }
+      }
+    },
+    {
+      "published": "2023-02-27",
+      "source": "BLK-annual-2022",
+      "year": 2022,
+      "tax_rate": 0.20604133545310016,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2017-02-28",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2018-02-28",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2017-02-28"
+        },
+        "2015": {
+          "revenue": 11401.0,
+          "expense": 6737.0,
+          "op": 4664.0,
+          "eps": 19.79,
+          "assets": 4645412.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10461.0,
+          "shares": 169.038571,
+          "shares_source": "BLK-2018-02-28"
+        },
+        "2016": {
+          "revenue": 12261.0,
+          "expense": 7696.0,
+          "op": 4565.0,
+          "eps": 19.02,
+          "assets": 5147852.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10143.0,
+          "shares": 166.579752,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2017": {
+          "revenue": 13600.0,
+          "expense": 8346.0,
+          "op": 5254.0,
+          "eps": 30.12,
+          "assets": 6288195.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11462.0,
+          "shares": 164.415035,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2018": {
+          "revenue": 14198.0,
+          "expense": 8741.0,
+          "op": 5457.0,
+          "eps": 26.58,
+          "assets": 5975818.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11965.0,
+          "shares": 161.948732,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2019": {
+          "revenue": 14539.0,
+          "expense": 8988.0,
+          "op": 5551.0,
+          "eps": 28.43,
+          "assets": 7429633.0,
+          "fee": 12227.0,
+          "shares": 157.459546,
+          "shares_source": "BLK-annual-2019-xbrl",
+          "source": "BLK-annual-2019"
+        },
+        "2020": {
+          "revenue": 16205.0,
+          "expense": 10510.0,
+          "op": 5695.0,
+          "eps": 31.85,
+          "assets": 8676680.0,
+          "fee": 13743.0,
+          "shares": 154.840582,
+          "shares_source": "BLK-annual-2020-xbrl",
+          "source": "BLK-annual-2020"
+        },
+        "2021": {
+          "revenue": 19374.0,
+          "expense": 11924.0,
+          "op": 7450.0,
+          "eps": 38.22,
+          "assets": 10010143.0,
+          "fee": 16403.0,
+          "shares": 154.404357,
+          "shares_source": "BLK-annual-2021-xbrl",
+          "source": "BLK-annual-2021"
+        },
+        "2022": {
+          "revenue": 17873.0,
+          "expense": 11488.0,
+          "op": 6385.0,
+          "eps": 33.97,
+          "assets": 8594485.0,
+          "fee": 14965.0,
+          "shares": 152.440471,
+          "shares_source": "BLK-annual-2022-xbrl",
+          "source": "BLK-annual-2022"
+        }
+      }
+    },
+    {
+      "published": "2024-02-26",
+      "source": "BLK-annual-2023",
+      "year": 2023,
+      "tax_rate": 0.20670859538784067,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2017-02-28",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2018-02-28",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2017-02-28"
+        },
+        "2015": {
+          "revenue": 11401.0,
+          "expense": 6737.0,
+          "op": 4664.0,
+          "eps": 19.79,
+          "assets": 4645412.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10461.0,
+          "shares": 169.038571,
+          "shares_source": "BLK-2018-02-28"
+        },
+        "2016": {
+          "revenue": 12261.0,
+          "expense": 7696.0,
+          "op": 4565.0,
+          "eps": 19.02,
+          "assets": 5147852.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10143.0,
+          "shares": 166.579752,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2017": {
+          "revenue": 13600.0,
+          "expense": 8346.0,
+          "op": 5254.0,
+          "eps": 30.12,
+          "assets": 6288195.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11462.0,
+          "shares": 164.415035,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2018": {
+          "revenue": 14198.0,
+          "expense": 8741.0,
+          "op": 5457.0,
+          "eps": 26.58,
+          "assets": 5975818.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11965.0,
+          "shares": 161.948732,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2019": {
+          "revenue": 14539.0,
+          "expense": 8988.0,
+          "op": 5551.0,
+          "eps": 28.43,
+          "assets": 7429633.0,
+          "fee": 12227.0,
+          "shares": 157.459546,
+          "shares_source": "BLK-annual-2019-xbrl",
+          "source": "BLK-annual-2019"
+        },
+        "2020": {
+          "revenue": 16205.0,
+          "expense": 10510.0,
+          "op": 5695.0,
+          "eps": 31.85,
+          "assets": 8676680.0,
+          "fee": 13743.0,
+          "shares": 154.840582,
+          "shares_source": "BLK-annual-2020-xbrl",
+          "source": "BLK-annual-2020"
+        },
+        "2021": {
+          "revenue": 19374.0,
+          "expense": 11924.0,
+          "op": 7450.0,
+          "eps": 38.22,
+          "assets": 10010143.0,
+          "fee": 16403.0,
+          "shares": 154.404357,
+          "shares_source": "BLK-annual-2021-xbrl",
+          "source": "BLK-annual-2021"
+        },
+        "2022": {
+          "revenue": 17873.0,
+          "expense": 11488.0,
+          "op": 6385.0,
+          "eps": 33.97,
+          "assets": 8594485.0,
+          "fee": 14965.0,
+          "shares": 152.440471,
+          "shares_source": "BLK-annual-2022-xbrl",
+          "source": "BLK-annual-2022"
+        },
+        "2023": {
+          "revenue": 17859.0,
+          "expense": 11584.0,
+          "op": 6275.0,
+          "eps": 36.51,
+          "assets": 10008995.0,
+          "fee": 14953.0,
+          "shares": 150.706451,
+          "shares_source": "BLK-annual-2023-xbrl",
+          "source": "BLK-annual-2023"
+        }
+      }
+    },
+    {
+      "published": "2025-02-25",
+      "source": "BLK-modern-2025-02-25",
+      "year": 2024,
+      "tax_rate": 0.2149487643158529,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2017-02-28",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2018-02-28",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2017-02-28"
+        },
+        "2015": {
+          "revenue": 11401.0,
+          "expense": 6737.0,
+          "op": 4664.0,
+          "eps": 19.79,
+          "assets": 4645412.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10461.0,
+          "shares": 169.038571,
+          "shares_source": "BLK-2018-02-28"
+        },
+        "2016": {
+          "revenue": 12261.0,
+          "expense": 7696.0,
+          "op": 4565.0,
+          "eps": 19.02,
+          "assets": 5147852.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10143.0,
+          "shares": 166.579752,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2017": {
+          "revenue": 13600.0,
+          "expense": 8346.0,
+          "op": 5254.0,
+          "eps": 30.12,
+          "assets": 6288195.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11462.0,
+          "shares": 164.415035,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2018": {
+          "revenue": 14198.0,
+          "expense": 8741.0,
+          "op": 5457.0,
+          "eps": 26.58,
+          "assets": 5975818.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11965.0,
+          "shares": 161.948732,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2019": {
+          "revenue": 14539.0,
+          "expense": 8988.0,
+          "op": 5551.0,
+          "eps": 28.43,
+          "assets": 7429633.0,
+          "fee": 12227.0,
+          "shares": 157.459546,
+          "shares_source": "BLK-annual-2019-xbrl",
+          "source": "BLK-annual-2019"
+        },
+        "2020": {
+          "revenue": 16205.0,
+          "expense": 10510.0,
+          "op": 5695.0,
+          "eps": 31.85,
+          "assets": 8676680.0,
+          "fee": 13743.0,
+          "shares": 154.840582,
+          "shares_source": "BLK-annual-2020-xbrl",
+          "source": "BLK-annual-2020"
+        },
+        "2021": {
+          "revenue": 19374.0,
+          "expense": 11924.0,
+          "op": 7450.0,
+          "eps": 38.22,
+          "assets": 10010143.0,
+          "fee": 16403.0,
+          "shares": 154.404357,
+          "shares_source": "BLK-annual-2021-xbrl",
+          "source": "BLK-annual-2021"
+        },
+        "2022": {
+          "revenue": 17873.0,
+          "expense": 11488.0,
+          "op": 6385.0,
+          "eps": 33.97,
+          "assets": 8594485.0,
+          "fee": 14965.0,
+          "shares": 152.440471,
+          "shares_source": "BLK-annual-2022-xbrl",
+          "source": "BLK-annual-2022"
+        },
+        "2023": {
+          "revenue": 17859.0,
+          "expense": 11584.0,
+          "op": 6275.0,
+          "eps": 36.51,
+          "assets": 10008995.0,
+          "fee": 14953.0,
+          "shares": 150.706451,
+          "shares_source": "BLK-annual-2023-xbrl",
+          "source": "BLK-annual-2023"
+        },
+        "2024": {
+          "revenue": 20407.0,
+          "expense": 12833.0,
+          "op": 7574.0,
+          "assets": 11551251.0,
+          "eps": 42.01,
+          "shares": 151.6,
+          "source": "BLK-modern-2025-02-25",
+          "fee": 17307.0,
+          "shares_source": "BLK-modern-2025-02-25"
+        }
+      }
+    },
+    {
+      "published": "2026-01-15",
+      "source": "BLK-modern-2026-01-15",
+      "year": 2025,
+      "tax_rate": 0.22010762567266046,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2017-02-28",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2018-02-28",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2017-02-28"
+        },
+        "2015": {
+          "revenue": 11401.0,
+          "expense": 6737.0,
+          "op": 4664.0,
+          "eps": 19.79,
+          "assets": 4645412.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10461.0,
+          "shares": 169.038571,
+          "shares_source": "BLK-2018-02-28"
+        },
+        "2016": {
+          "revenue": 12261.0,
+          "expense": 7696.0,
+          "op": 4565.0,
+          "eps": 19.02,
+          "assets": 5147852.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10143.0,
+          "shares": 166.579752,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2017": {
+          "revenue": 13600.0,
+          "expense": 8346.0,
+          "op": 5254.0,
+          "eps": 30.12,
+          "assets": 6288195.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11462.0,
+          "shares": 164.415035,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2018": {
+          "revenue": 14198.0,
+          "expense": 8741.0,
+          "op": 5457.0,
+          "eps": 26.58,
+          "assets": 5975818.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11965.0,
+          "shares": 161.948732,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2019": {
+          "revenue": 14539.0,
+          "expense": 8988.0,
+          "op": 5551.0,
+          "eps": 28.43,
+          "assets": 7429633.0,
+          "fee": 12227.0,
+          "shares": 157.459546,
+          "shares_source": "BLK-annual-2019-xbrl",
+          "source": "BLK-annual-2019"
+        },
+        "2020": {
+          "revenue": 16205.0,
+          "expense": 10510.0,
+          "op": 5695.0,
+          "eps": 31.85,
+          "assets": 8676680.0,
+          "fee": 13743.0,
+          "shares": 154.840582,
+          "shares_source": "BLK-annual-2020-xbrl",
+          "source": "BLK-annual-2020"
+        },
+        "2021": {
+          "revenue": 19374.0,
+          "expense": 11924.0,
+          "op": 7450.0,
+          "eps": 38.22,
+          "assets": 10010143.0,
+          "fee": 16403.0,
+          "shares": 154.404357,
+          "shares_source": "BLK-annual-2021-xbrl",
+          "source": "BLK-annual-2021"
+        },
+        "2022": {
+          "revenue": 17873.0,
+          "expense": 11488.0,
+          "op": 6385.0,
+          "eps": 33.97,
+          "assets": 8594485.0,
+          "fee": 14965.0,
+          "shares": 152.440471,
+          "shares_source": "BLK-annual-2022-xbrl",
+          "source": "BLK-annual-2022"
+        },
+        "2023": {
+          "revenue": 17859.0,
+          "expense": 11584.0,
+          "op": 6275.0,
+          "eps": 36.51,
+          "assets": 10008995.0,
+          "fee": 14953.0,
+          "shares": 150.706451,
+          "shares_source": "BLK-annual-2023-xbrl",
+          "source": "BLK-annual-2023"
+        },
+        "2024": {
+          "revenue": 20407.0,
+          "expense": 12833.0,
+          "op": 7574.0,
+          "assets": 11551251.0,
+          "eps": 42.01,
+          "shares": 151.6,
+          "source": "BLK-modern-2025-02-25",
+          "fee": 17307.0,
+          "shares_source": "BLK-modern-2025-02-25"
+        },
+        "2025": {
+          "revenue": 24216.0,
+          "expense": 17171.0,
+          "op": 7045.0,
+          "assets": 14041518.0,
+          "eps": 35.31,
+          "shares": 160.9,
+          "source": "BLK-modern-2026-01-15",
+          "fee": 20603.0,
+          "shares_source": "BLK-modern-2026-01-15"
+        }
+      }
+    },
+    {
+      "published": "2026-02-26",
+      "source": "BLK-modern-2026-02-25",
+      "year": 2025,
+      "tax_rate": 0.22010762567266046,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2017-02-28",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2018-02-28",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2017-02-28"
+        },
+        "2015": {
+          "revenue": 11401.0,
+          "expense": 6737.0,
+          "op": 4664.0,
+          "eps": 19.79,
+          "assets": 4645412.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10461.0,
+          "shares": 169.038571,
+          "shares_source": "BLK-2018-02-28"
+        },
+        "2016": {
+          "revenue": 12261.0,
+          "expense": 7696.0,
+          "op": 4565.0,
+          "eps": 19.02,
+          "assets": 5147852.0,
+          "source": "BLK-2019-02-28",
+          "fee": 10143.0,
+          "shares": 166.579752,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2017": {
+          "revenue": 13600.0,
+          "expense": 8346.0,
+          "op": 5254.0,
+          "eps": 30.12,
+          "assets": 6288195.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11462.0,
+          "shares": 164.415035,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2018": {
+          "revenue": 14198.0,
+          "expense": 8741.0,
+          "op": 5457.0,
+          "eps": 26.58,
+          "assets": 5975818.0,
+          "source": "BLK-2019-02-28",
+          "fee": 11965.0,
+          "shares": 161.948732,
+          "shares_source": "BLK-2019-02-28"
+        },
+        "2019": {
+          "revenue": 14539.0,
+          "expense": 8988.0,
+          "op": 5551.0,
+          "eps": 28.43,
+          "assets": 7429633.0,
+          "fee": 12227.0,
+          "shares": 157.459546,
+          "shares_source": "BLK-annual-2019-xbrl",
+          "source": "BLK-annual-2019"
+        },
+        "2020": {
+          "revenue": 16205.0,
+          "expense": 10510.0,
+          "op": 5695.0,
+          "eps": 31.85,
+          "assets": 8676680.0,
+          "fee": 13743.0,
+          "shares": 154.840582,
+          "shares_source": "BLK-annual-2020-xbrl",
+          "source": "BLK-annual-2020"
+        },
+        "2021": {
+          "revenue": 19374.0,
+          "expense": 11924.0,
+          "op": 7450.0,
+          "eps": 38.22,
+          "assets": 10010143.0,
+          "fee": 16403.0,
+          "shares": 154.404357,
+          "shares_source": "BLK-annual-2021-xbrl",
+          "source": "BLK-annual-2021"
+        },
+        "2022": {
+          "revenue": 17873.0,
+          "expense": 11488.0,
+          "op": 6385.0,
+          "eps": 33.97,
+          "assets": 8594485.0,
+          "fee": 14965.0,
+          "shares": 152.440471,
+          "shares_source": "BLK-annual-2022-xbrl",
+          "source": "BLK-annual-2022"
+        },
+        "2023": {
+          "revenue": 17859.0,
+          "expense": 11584.0,
+          "op": 6275.0,
+          "eps": 36.51,
+          "assets": 10008995.0,
+          "fee": 14953.0,
+          "shares": 150.706451,
+          "shares_source": "BLK-annual-2023-xbrl",
+          "source": "BLK-annual-2023"
+        },
+        "2024": {
+          "revenue": 20407.0,
+          "expense": 12833.0,
+          "op": 7574.0,
+          "assets": 11551251.0,
+          "eps": 42.01,
+          "shares": 151.6,
+          "source": "BLK-modern-2025-02-25",
+          "fee": 17307.0,
+          "shares_source": "BLK-modern-2025-02-25"
+        },
+        "2025": {
+          "revenue": 24216.0,
+          "expense": 17171.0,
+          "op": 7045.0,
+          "assets": 14041518.0,
+          "eps": 35.31,
+          "shares": 160.9,
+          "source": "BLK-modern-2026-02-25",
+          "fee": 20603.0,
+          "shares_source": "BLK-modern-2026-02-25"
+        }
+      }
     }
   ],
   "prints": [
@@ -3787,6 +6001,267 @@
         "source": "BLK-2019-02-28",
         "fee_source": "BLK-2018-11-09"
       }
+    },
+    {
+      "published": "2025-04-11",
+      "source": "BLK-modern-2025-04-11",
+      "fy": 2024,
+      "q": 4,
+      "quarter": "Q4 2024",
+      "current": {
+        "revenue": 5677.0,
+        "source": "BLK-modern-2025-04-11"
+      },
+      "prior": {
+        "revenue": 4631.0
+      },
+      "comparison_sources": [
+        "BLK-2023-9m-revenue-xbrl",
+        "BLK-annual-2023-xbrl"
+      ]
+    },
+    {
+      "published": "2025-04-11",
+      "source": "BLK-modern-2025-04-11",
+      "fy": 2025,
+      "q": 1,
+      "quarter": "Q1 2025",
+      "current": {
+        "revenue": 5276.0,
+        "expense": 3578.0,
+        "op": 1698.0,
+        "assets": 11583928.0,
+        "eps": 9.64,
+        "shares": 156.6,
+        "source": "BLK-modern-2025-04-11",
+        "fee": 4461.0
+      },
+      "prior": {
+        "revenue": 4728.0,
+        "expense": 3035.0,
+        "op": 1693.0,
+        "assets": 10472500.0,
+        "eps": 10.48,
+        "shares": 150.1,
+        "source": "BLK-modern-2025-04-11",
+        "fee": 3982.0
+      }
+    },
+    {
+      "published": "2025-05-08",
+      "source": "BLK-modern-2025-05-07",
+      "fy": 2025,
+      "q": 1,
+      "quarter": "Q1 2025",
+      "current": {
+        "revenue": 5276.0,
+        "expense": 3578.0,
+        "op": 1698.0,
+        "assets": 11583928.0,
+        "eps": 9.64,
+        "shares": 156.6,
+        "source": "BLK-modern-2025-05-07",
+        "fee": 4461.0
+      },
+      "prior": {
+        "revenue": 4728.0,
+        "expense": 3035.0,
+        "op": 1693.0,
+        "assets": 10472500.0,
+        "eps": 10.48,
+        "shares": 150.1,
+        "source": "BLK-modern-2025-05-07",
+        "fee": 3982.0
+      }
+    },
+    {
+      "published": "2025-07-15",
+      "source": "BLK-modern-2025-07-15",
+      "fy": 2025,
+      "q": 2,
+      "quarter": "Q2 2025",
+      "current": {
+        "revenue": 5423.0,
+        "expense": 3692.0,
+        "op": 1731.0,
+        "assets": 12527590.0,
+        "eps": 10.19,
+        "shares": 156.3,
+        "source": "BLK-modern-2025-07-15",
+        "fee": 4548.0
+      },
+      "prior": {
+        "revenue": 4805.0,
+        "expense": 3005.0,
+        "op": 1800.0,
+        "assets": 10645721.0,
+        "eps": 9.99,
+        "shares": 149.7,
+        "source": "BLK-modern-2025-07-15",
+        "fee": 4039.0
+      }
+    },
+    {
+      "published": "2025-08-06",
+      "source": "BLK-modern-2025-08-06",
+      "fy": 2025,
+      "q": 2,
+      "quarter": "Q2 2025",
+      "current": {
+        "revenue": 5423.0,
+        "expense": 3692.0,
+        "op": 1731.0,
+        "assets": 12527590.0,
+        "eps": 10.19,
+        "shares": 156.3,
+        "source": "BLK-modern-2025-08-06",
+        "fee": 4548.0
+      },
+      "prior": {
+        "revenue": 4805.0,
+        "expense": 3005.0,
+        "op": 1800.0,
+        "assets": 10645721.0,
+        "eps": 9.99,
+        "shares": 149.7,
+        "source": "BLK-modern-2025-08-06",
+        "fee": 4039.0
+      }
+    },
+    {
+      "published": "2025-10-14",
+      "source": "BLK-modern-2025-10-14",
+      "fy": 2025,
+      "q": 3,
+      "quarter": "Q3 2025",
+      "current": {
+        "revenue": 6509.0,
+        "expense": 4554.0,
+        "op": 1955.0,
+        "assets": 13463625.0,
+        "eps": 8.43,
+        "shares": 156.9,
+        "source": "BLK-modern-2025-10-14",
+        "fee": 5562.0
+      },
+      "prior": {
+        "revenue": 5197.0,
+        "expense": 3191.0,
+        "op": 2006.0,
+        "assets": 11475362.0,
+        "eps": 10.9,
+        "shares": 149.6,
+        "source": "BLK-modern-2025-10-14",
+        "fee": 4418.0
+      }
+    },
+    {
+      "published": "2025-11-06",
+      "source": "BLK-modern-2025-11-05",
+      "fy": 2025,
+      "q": 3,
+      "quarter": "Q3 2025",
+      "current": {
+        "revenue": 6509.0,
+        "expense": 4554.0,
+        "op": 1955.0,
+        "assets": 13463625.0,
+        "eps": 8.43,
+        "shares": 165.2,
+        "source": "BLK-modern-2025-11-05",
+        "fee": 5562.0
+      },
+      "prior": {
+        "revenue": 5197.0,
+        "expense": 3191.0,
+        "op": 2006.0,
+        "assets": 11475362.0,
+        "eps": 10.9,
+        "shares": 149.6,
+        "source": "BLK-modern-2025-11-05",
+        "fee": 4418.0
+      }
+    },
+    {
+      "published": "2026-01-15",
+      "source": "BLK-modern-2026-01-15",
+      "fy": 2025,
+      "q": 4,
+      "quarter": "Q4 2025",
+      "current": {
+        "revenue": 7008.0,
+        "expense": 5347.0,
+        "op": 1661.0,
+        "assets": 14041518.0,
+        "eps": 7.16,
+        "shares": 165.4,
+        "source": "BLK-modern-2026-01-15",
+        "fee": 6032.0
+      },
+      "prior": {
+        "revenue": 5677.0,
+        "expense": 3602.0,
+        "op": 2075.0,
+        "assets": 11551251.0,
+        "eps": 10.63,
+        "shares": 157.0,
+        "source": "BLK-modern-2026-01-15",
+        "fee": 4868.0
+      }
+    },
+    {
+      "published": "2026-04-14",
+      "source": "BLK-modern-2026-04-14",
+      "fy": 2026,
+      "q": 1,
+      "quarter": "Q1 2026",
+      "current": {
+        "revenue": 6698.0,
+        "expense": 3884.0,
+        "op": 2814.0,
+        "assets": 13894600.0,
+        "eps": 14.06,
+        "shares": 165.0,
+        "source": "BLK-modern-2026-04-14",
+        "fee": 5710.0
+      },
+      "prior": {
+        "revenue": 5276.0,
+        "expense": 3578.0,
+        "op": 1698.0,
+        "assets": 11583928.0,
+        "eps": 9.64,
+        "shares": 156.6,
+        "source": "BLK-modern-2026-04-14",
+        "fee": 4461.0
+      }
+    },
+    {
+      "published": "2026-05-06",
+      "source": "BLK-modern-2026-05-06",
+      "fy": 2026,
+      "q": 1,
+      "quarter": "Q1 2026",
+      "current": {
+        "revenue": 6698.0,
+        "expense": 3884.0,
+        "op": 2814.0,
+        "assets": 13894600.0,
+        "eps": 14.06,
+        "shares": 165.0,
+        "source": "BLK-modern-2026-05-06",
+        "fee": 5710.0
+      },
+      "prior": {
+        "revenue": 5276.0,
+        "expense": 3578.0,
+        "op": 1698.0,
+        "assets": 11583928.0,
+        "eps": 9.64,
+        "shares": 156.6,
+        "source": "BLK-modern-2026-05-06",
+        "fee": 4461.0
+      }
     }
   ],
   "dividends": [
@@ -3854,6 +6329,16 @@
       "published": "2019-01-16",
       "source": "BLK-8K-2019-01-16",
       "quarterly": 3.3
+    },
+    {
+      "published": "2025-02-25",
+      "source": "BLK-modern-2025-02-25",
+      "quarterly": 5.21
+    },
+    {
+      "published": "2026-01-15",
+      "source": "BLK-modern-2026-01-15",
+      "quarterly": 5.73
     }
   ],
   "rows": {
@@ -4534,6 +7019,239 @@
     },
     "BLK-8K-2019-01-16": {
       "declared quarterly dividend": "5% increase in quarterly cash dividend to $3.30 per share approved by Board of Directors"
+    },
+    "BLK-annual-2019": {
+      "revenue": "total revenue                                                                                          $14,539                       $14,198",
+      "expense": "total expense                                                                                            8,988                         8,741",
+      "op": "operating income                                                                                        $5,551                        $5,457",
+      "eps": "diluted earnings per common share                                                                       $28.43                        $26.58",
+      "assets": "ending aum                                $7,429,633             $5,975,818",
+      "base": "total base fees                                                                  11,777             11,553",
+      "performance": "total performance fees                                                              450                412"
+    },
+    "BLK-annual-2019-xbrl": {
+      "RevenueFromContractWithCustomerExcludingAssessedTax": "{\"accn\": \"0001564590-20-007807\", \"end\": \"2019-12-31\", \"filed\": \"2020-02-28\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2019, \"start\": \"2019-01-01\", \"val\": 14539000000}",
+      "OperatingIncomeLoss": "{\"accn\": \"0001564590-20-007807\", \"end\": \"2019-12-31\", \"filed\": \"2020-02-28\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2019, \"start\": \"2019-01-01\", \"val\": 5551000000}",
+      "EarningsPerShareDiluted": "{\"accn\": \"0001564590-20-007807\", \"end\": \"2019-12-31\", \"filed\": \"2020-02-28\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2019, \"start\": \"2019-01-01\", \"val\": 28.43}",
+      "WeightedAverageNumberOfDilutedSharesOutstanding": "{\"accn\": \"0001564590-20-007807\", \"end\": \"2019-12-31\", \"filed\": \"2020-02-28\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2019, \"start\": \"2019-01-01\", \"val\": 157459546}",
+      "IncomeTaxExpenseBenefit": "{\"accn\": \"0001564590-20-007807\", \"end\": \"2019-12-31\", \"filed\": \"2020-02-28\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2019, \"start\": \"2019-01-01\", \"val\": 1261000000}",
+      "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": "{\"accn\": \"0001564590-20-007807\", \"end\": \"2019-12-31\", \"filed\": \"2020-02-28\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2019, \"start\": \"2019-01-01\", \"val\": 5787000000}"
+    },
+    "BLK-annual-2020": {
+      "revenue": "total revenue                                                                                          $16,205                       $14,539",
+      "expense": "total expense                                                                                           10,510                         8,988",
+      "op": "operating income                                                                                        $5,695                        $5,551",
+      "eps": "diluted earnings per common share                                                                       $31.85                        $28.43",
+      "assets": "ending aum                            $8,676,680              $7,429,633",
+      "base": "total investment advisory, administration fees and securities lending revenue         12,639             11,777",
+      "performance": "total performance fees                                                                 1,104                450"
+    },
+    "BLK-annual-2020-xbrl": {
+      "RevenueFromContractWithCustomerExcludingAssessedTax": "{\"accn\": \"0001564590-21-008796\", \"end\": \"2020-12-31\", \"filed\": \"2021-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2020, \"start\": \"2020-01-01\", \"val\": 16205000000}",
+      "OperatingIncomeLoss": "{\"accn\": \"0001564590-21-008796\", \"end\": \"2020-12-31\", \"filed\": \"2021-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2020, \"start\": \"2020-01-01\", \"val\": 5695000000}",
+      "EarningsPerShareDiluted": "{\"accn\": \"0001564590-21-008796\", \"end\": \"2020-12-31\", \"filed\": \"2021-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2020, \"start\": \"2020-01-01\", \"val\": 31.85}",
+      "WeightedAverageNumberOfDilutedSharesOutstanding": "{\"accn\": \"0001564590-21-008796\", \"end\": \"2020-12-31\", \"filed\": \"2021-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2020, \"start\": \"2020-01-01\", \"val\": 154840582}",
+      "IncomeTaxExpenseBenefit": "{\"accn\": \"0001564590-21-008796\", \"end\": \"2020-12-31\", \"filed\": \"2021-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2020, \"start\": \"2020-01-01\", \"val\": 1238000000}",
+      "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": "{\"accn\": \"0001564590-21-008796\", \"end\": \"2020-12-31\", \"filed\": \"2021-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2020, \"start\": \"2020-01-01\", \"val\": 6524000000}"
+    },
+    "BLK-annual-2021": {
+      "revenue": "total revenue                                                                                          $19,374                       $16,205",
+      "expense": "total expense                                                                                           11,924                        10,510",
+      "op": "operating income                                                                                        $7,450                        $5,695",
+      "eps": "diluted earnings per common share                                                                       $38.22                        $31.85",
+      "assets": "ending aum                           $10,010,143                  $8,676,680",
+      "base": "total investment advisory, administration fees and securities lending revenue         15,260             12,639",
+      "performance": "total performance fees                                                                 1,143              1,104"
+    },
+    "BLK-annual-2021-xbrl": {
+      "RevenueFromContractWithCustomerExcludingAssessedTax": "{\"accn\": \"0001564590-22-007117\", \"end\": \"2021-12-31\", \"filed\": \"2022-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2021, \"start\": \"2021-01-01\", \"val\": 19374000000}",
+      "OperatingIncomeLoss": "{\"accn\": \"0001564590-22-007117\", \"end\": \"2021-12-31\", \"filed\": \"2022-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2021, \"start\": \"2021-01-01\", \"val\": 7450000000}",
+      "EarningsPerShareDiluted": "{\"accn\": \"0001564590-22-007117\", \"end\": \"2021-12-31\", \"filed\": \"2022-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2021, \"start\": \"2021-01-01\", \"val\": 38.22}",
+      "WeightedAverageNumberOfDilutedSharesOutstanding": "{\"accn\": \"0001564590-22-007117\", \"end\": \"2021-12-31\", \"filed\": \"2022-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2021, \"start\": \"2021-01-01\", \"val\": 154404357}",
+      "IncomeTaxExpenseBenefit": "{\"accn\": \"0001564590-22-007117\", \"end\": \"2021-12-31\", \"filed\": \"2022-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2021, \"start\": \"2021-01-01\", \"val\": 1968000000}",
+      "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": "{\"accn\": \"0001564590-22-007117\", \"end\": \"2021-12-31\", \"filed\": \"2022-02-25\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2021, \"start\": \"2021-01-01\", \"val\": 8173000000}"
+    },
+    "BLK-annual-2022": {
+      "revenue": "total revenue                                                                                               $17,873                  $19,374",
+      "expense": "total expense                                                                                                11,488                   11,924",
+      "op": "operating income                                                                                             $6,385                   $7,450",
+      "eps": "diluted earnings per common share                                                                            $33.97                   $38.22",
+      "assets": "ending aum                             $8,594,485                 $10,010,143",
+      "base": "total investment advisory, administration fees and securities lending revenue         14,451             15,260",
+      "performance": "total performance fees                                                                   514              1,143"
+    },
+    "BLK-annual-2022-xbrl": {
+      "RevenueFromContractWithCustomerExcludingAssessedTax": "{\"accn\": \"0000950170-23-004343\", \"end\": \"2022-12-31\", \"filed\": \"2023-02-24\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2022, \"start\": \"2022-01-01\", \"val\": 17873000000}",
+      "OperatingIncomeLoss": "{\"accn\": \"0000950170-23-004343\", \"end\": \"2022-12-31\", \"filed\": \"2023-02-24\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2022, \"start\": \"2022-01-01\", \"val\": 6385000000}",
+      "EarningsPerShareDiluted": "{\"accn\": \"0000950170-23-004343\", \"end\": \"2022-12-31\", \"filed\": \"2023-02-24\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2022, \"start\": \"2022-01-01\", \"val\": 33.97}",
+      "WeightedAverageNumberOfDilutedSharesOutstanding": "{\"accn\": \"0000950170-23-004343\", \"end\": \"2022-12-31\", \"filed\": \"2023-02-24\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2022, \"start\": \"2022-01-01\", \"val\": 152440471}",
+      "IncomeTaxExpenseBenefit": "{\"accn\": \"0000950170-23-004343\", \"end\": \"2022-12-31\", \"filed\": \"2023-02-24\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2022, \"start\": \"2022-01-01\", \"val\": 1296000000}",
+      "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": "{\"accn\": \"0000950170-23-004343\", \"end\": \"2022-12-31\", \"filed\": \"2023-02-24\", \"form\": \"10-K\", \"fp\": \"FY\", \"fy\": 2022, \"start\": \"2022-01-01\", \"val\": 6290000000}"
+    },
+    "BLK-annual-2023": {
+      "revenue": "total revenue                                                                                               $17,859                  $17,873",
+      "expense": "total expense                                                                                                11,584                   11,488",
+      "op": "operating income                                                                                             $6,275                   $6,385",
+      "eps": "diluted earnings per common share                                                                            $36.51                   $33.97",
+      "assets": "ending aum                           $10,008,995               $8,594,485",
+      "base": "total investment advisory, administration fees and securities lending revenue         14,399             14,451",
+      "performance": "total investment advisory performance fees                                               554                514"
+    },
+    "BLK-annual-2023-xbrl": {
+      "RevenueFromContractWithCustomerExcludingAssessedTax": "{\"accn\": \"0000950170-24-019271\", \"end\": \"2023-12-31\", \"filed\": \"2024-02-23\", \"form\": \"10-K\", \"fp\": \"FY\", \"frame\": \"CY2023\", \"fy\": 2023, \"start\": \"2023-01-01\", \"val\": 17859000000}",
+      "OperatingIncomeLoss": "{\"accn\": \"0000950170-24-019271\", \"end\": \"2023-12-31\", \"filed\": \"2024-02-23\", \"form\": \"10-K\", \"fp\": \"FY\", \"frame\": \"CY2023\", \"fy\": 2023, \"start\": \"2023-01-01\", \"val\": 6275000000}",
+      "EarningsPerShareDiluted": "{\"accn\": \"0000950170-24-019271\", \"end\": \"2023-12-31\", \"filed\": \"2024-02-23\", \"form\": \"10-K\", \"fp\": \"FY\", \"frame\": \"CY2023\", \"fy\": 2023, \"start\": \"2023-01-01\", \"val\": 36.51}",
+      "WeightedAverageNumberOfDilutedSharesOutstanding": "{\"accn\": \"0000950170-24-019271\", \"end\": \"2023-12-31\", \"filed\": \"2024-02-23\", \"form\": \"10-K\", \"fp\": \"FY\", \"frame\": \"CY2023\", \"fy\": 2023, \"start\": \"2023-01-01\", \"val\": 150706451}",
+      "IncomeTaxExpenseBenefit": "{\"accn\": \"0000950170-24-019271\", \"end\": \"2023-12-31\", \"filed\": \"2024-02-23\", \"form\": \"10-K\", \"fp\": \"FY\", \"frame\": \"CY2023\", \"fy\": 2023, \"start\": \"2023-01-01\", \"val\": 1479000000}",
+      "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": "{\"accn\": \"0000950170-24-019271\", \"end\": \"2023-12-31\", \"filed\": \"2024-02-23\", \"form\": \"10-K\", \"fp\": \"FY\", \"frame\": \"CY2023\", \"fy\": 2023, \"start\": \"2023-01-01\", \"val\": 7155000000}"
+    },
+    "BLK-modern-2025-02-25": {
+      "revenue": "Total revenue | 20,407 | 17,859",
+      "expense": "Total expense | 12,833 | 11,584",
+      "op": "Operating income | 7,574 | 6,275",
+      "assets": "Assets under management (end of period) | 11,551,251 | 10,008,995",
+      "base": "Total investment advisory, administration fees and securities lending revenue | 16,100 | 14,399",
+      "performance": "Investment advisory performance fees | 1,207 | 554",
+      "eps": "Diluted | 42.01 | 36.51",
+      "shares": "Diluted | 151.6 | 150.7",
+      "pretax": "Income before income taxes | 8,295 | 7,155",
+      "tax": "Income tax expense | 1,783 | 1,479",
+      "declared quarterly cash dividend": "On January 29, 2025, the Board of Directors approved BlackRock’s quarterly dividend of $5.21 per share to be paid on March 24, 2025 to stockholders of record at the close of business on March 7, 2025."
+    },
+    "BLK-2023-9m-revenue-xbrl": {
+      "GAAP consolidated revenue, 9M FY2023": "{\"accn\": \"0000950170-23-059279\", \"end\": \"2023-09-30\", \"filed\": \"2023-11-06\", \"form\": \"10-Q\", \"fp\": \"Q3\", \"fy\": 2023, \"start\": \"2023-01-01\", \"val\": 13228000000}"
+    },
+    "BLK-modern-2025-04-11": {
+      "revenue": "Total revenue | 5,276 | 4,728",
+      "expense": "Total expense | 3,578 | 3,035",
+      "op": "Operating income | 1,698 | 1,693",
+      "assets": "AUM (end of period) | 11,583,928 | 10,472,500",
+      "base": "Total investment advisory, administration fees | 4,401 | 3,778",
+      "performance": "Investment advisory performance fees | 60 | 204",
+      "eps": "Diluted | 9.64 | 10.48",
+      "shares": "Diluted | 156.6 | 150.1",
+      "pretax": "Income before income taxes | 1,763 | 1,913",
+      "tax": "Income tax expense | 248 | 290",
+      "Q4 2024 sequential GAAP consolidated revenue": "Total revenue | 5,677"
+    },
+    "BLK-modern-2025-05-07": {
+      "revenue": "Total revenue | 5,276 | 4,728",
+      "expense": "Total expense | 3,578 | 3,035",
+      "op": "Operating income | 1,698 | 1,693",
+      "assets": "Assets under management (end of period) | 11,583,928 | 10,472,500",
+      "base": "Total investment advisory, administration fees | 4,401 | 3,778",
+      "performance": "Investment advisory performance fees | 60 | 204",
+      "eps": "Diluted | 9.64 | 10.48",
+      "shares": "Diluted | 156.6 | 150.1",
+      "pretax": "Income before income taxes | 1,763 | 1,913",
+      "tax": "Income tax expense | 248 | 290"
+    },
+    "BLK-modern-2025-07-15": {
+      "revenue": "Total revenue | 5,423 | 4,805",
+      "expense": "Total expense | 3,692 | 3,005",
+      "op": "Operating income | 1,731 | 1,800",
+      "assets": "AUM (end of period) | 12,527,590 | 10,645,721",
+      "base": "Total investment advisory, administration fees | 4,454 | 3,875",
+      "performance": "Investment advisory performance fees | 94 | 164",
+      "eps": "Diluted | 10.19 | 9.99",
+      "shares": "Diluted | 156.3 | 149.7",
+      "pretax": "Income before income taxes | 2,252 | 2,014",
+      "tax": "Income tax expense | 587 | 477"
+    },
+    "BLK-modern-2025-08-06": {
+      "revenue": "Total revenue | 5,423 | 4,805",
+      "expense": "Total expense | 3,692 | 3,005",
+      "op": "Operating income | 1,731 | 1,800",
+      "assets": "Assets under management (end of period) | 12,527,590 | 10,645,721",
+      "base": "Total investment advisory, administration fees | 4,454 | 3,875",
+      "performance": "Investment advisory performance fees | 94 | 164",
+      "eps": "Diluted | 10.19 | 9.99",
+      "shares": "Diluted | 156.3 | 149.7",
+      "pretax": "Income before income taxes | 2,252 | 2,014",
+      "tax": "Income tax expense | 587 | 477"
+    },
+    "BLK-modern-2025-10-14": {
+      "revenue": "Total revenue | 6,509 | 5,197",
+      "expense": "Total expense | 4,554 | 3,191",
+      "op": "Operating income | 1,955 | 2,006",
+      "assets": "AUM (end of period) | 13,463,625 | 11,475,362",
+      "base": "Total investment advisory, administration fees | 5,046 | 4,030",
+      "performance": "Investment advisory performance fees | 516 | 388",
+      "eps": "Diluted | 8.43 | 10.90",
+      "shares": "Diluted | 156.9 | 149.6",
+      "pretax": "Income before income taxes | 1,997 | 2,265",
+      "tax": "Income tax expense | 470 | 574"
+    },
+    "BLK-modern-2025-11-05": {
+      "revenue": "Total revenue | 6,509 | 5,197",
+      "expense": "Total expense | 4,554 | 3,191",
+      "op": "Operating income | 1,955 | 2,006",
+      "assets": "Assets under management (end of period) | 13,463,625 | 11,475,362",
+      "base": "Total investment advisory, administration fees | 5,046 | 4,030",
+      "performance": "Investment advisory performance fees | 516 | 388",
+      "eps": "Diluted | 8.43 | 10.90",
+      "shares": "Diluted | 165.2 | 149.6",
+      "pretax": "Income before income taxes | 1,997 | 2,265",
+      "tax": "Income tax expense | 470 | 574"
+    },
+    "BLK-modern-2026-01-15": {
+      "revenue": "Total revenue | 7,008 | 5,677",
+      "expense": "Total expense | 5,347 | 3,602",
+      "op": "Operating income | 1,661 | 2,075",
+      "assets": "AUM (end of period) | 14,041,518 | 11,551,251",
+      "base": "Total investment advisory, administration fees | 5,278 | 4,417",
+      "performance": "Investment advisory performance fees | 754 | 451",
+      "eps": "Diluted | 7.16 | 10.63",
+      "shares": "Diluted (including Subco Units) | 165.4 | 157.0",
+      "pretax": "Income before income taxes | 1,607 | 2,103",
+      "tax": "Income tax expense | 372 | 442",
+      "declared quarterly cash dividend": "10% increase in quarterly cash dividend to $5.73 per share approved by Board of Directors, payable March 24, 2026 to shareholders of record at the close of business on March 6, 2026",
+      "FY2025 base": "Total investment advisory, administration fees | 19,179",
+      "FY2025 performance": "Investment advisory performance fees | 1,424",
+      "FY2025 revenue": "Total revenue | 24,216",
+      "FY2025 expense": "Total expense | 17,171",
+      "FY2025 op": "Operating income | 7,045",
+      "FY2025 pretax": "Income before income taxes | 7,619",
+      "FY2025 tax": "Income tax expense | 1,677",
+      "FY2025 shares": "Diluted (including Subco Units) | 160.9",
+      "FY2025 eps": "Diluted | 35.31",
+      "FY2025 assets": "AUM (end of period) | 14,041,518"
+    },
+    "BLK-modern-2026-02-25": {
+      "revenue": "Total revenue | 24,216 | 20,407",
+      "expense": "Total expense | 17,171 | 12,833",
+      "op": "Operating income | 7,045 | 7,574",
+      "assets": "Assets under management (end of period) | 14,041,518 | 11,551,251",
+      "base": "Total investment advisory, administration fees and securities lending revenue | 19,179 | 16,100",
+      "performance": "Investment advisory performance fees | 1,424 | 1,207",
+      "eps": "Diluted | 35.31 | 42.01",
+      "shares": "Diluted (including Subco Units) | 160.9 | 151.6",
+      "pretax": "Income before income taxes | 7,619 | 8,295",
+      "tax": "Income tax expense | 1,677 | 1,783"
+    },
+    "BLK-modern-2026-04-14": {
+      "revenue": "Total revenue | 6,698 | 5,276",
+      "expense": "Total expense | 3,884 | 3,578",
+      "op": "Operating income | 2,814 | 1,698",
+      "assets": "AUM (end of period) | 13,894,600 | 11,583,928",
+      "base": "Total investment advisory, administration fees | 5,438 | 4,401",
+      "performance": "Investment advisory performance fees | 272 | 60",
+      "eps": "Diluted | 14.06 | 9.64",
+      "shares": "Diluted (including Subco Units) | 165.0 | 156.6",
+      "pretax": "Income before income taxes | 2,842 | 1,763",
+      "tax": "Income tax expense | 516 | 248"
+    },
+    "BLK-modern-2026-05-06": {
+      "revenue": "Total revenue | 6,698 | 5,276",
+      "expense": "Total expense | 3,884 | 3,578",
+      "op": "Operating income | 2,814 | 1,698",
+      "assets": "Assets under management (end of period) | 13,894,600 | 11,583,928",
+      "base": "Total investment advisory, administration fees | 5,438 | 4,401",
+      "performance": "Investment advisory performance fees | 272 | 60",
+      "eps": "Diluted | 14.06 | 9.64",
+      "shares": "Diluted (including Subco Units) | 165.0 | 156.6",
+      "pretax": "Income before income taxes | 2,842 | 1,763",
+      "tax": "Income tax expense | 516 | 248"
     }
   },
   "tranches": [
@@ -4568,6 +7286,18 @@
         "time": "08:30 ET",
         "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4254752-blackrock-inc-s-blk-ceo-laurence-fink-on-q1-2019-results-earnings-call-transcript.txt"
       }
+    },
+    {
+      "start": "2025-04-11",
+      "end": "2026-07-10",
+      "includes_earnings_exhibits": true,
+      "coverage": "Begins with Q1 2025. No snapshots from the intervening archive gap. Ends before Q2 2026 earnings, for which the exhibit financial tables are unavailable.",
+      "first_excluded_release": {
+        "date": "2026-07-15",
+        "url": "https://github.com/knightwalker96/graphrag-benchmark/blob/a39bbee243e838ae71ec1e0491dda70477e48c86/data/data/BLK/8-K_2026-07-15.txt"
+      },
+      "accounting_basis": "GAAP figures. The company’s aggregate adjusted measures include multiple adjustments. Q3 2025 share denominators retain each original vintage.",
+      "release_calendar": "Five original archived issuer earnings exhibits with SEC acceptance times."
     }
   ]
 }
