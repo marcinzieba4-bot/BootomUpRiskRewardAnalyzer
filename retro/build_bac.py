@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the provisional BAC 2008-2013 analysis in a scratch directory."""
+"""Build the provisional BAC 2008-2017 analysis in a scratch directory."""
 import argparse
 import datetime as dt
 import json
@@ -38,8 +38,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # All draft filings already use the post-split share basis.
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p, as_of)
-    if not facts.get("draft") or not ("2008-01-01" <= as_of <= "2013-12-31"):
-        sys.exit("Only the isolated 2008-2013 evidence-limited BAC draft is supported")
+    if not facts.get("draft") or not ("2008-01-01" <= as_of <= "2017-12-31"):
+        sys.exit("Only the isolated 2008-2017 evidence-limited BAC draft is supported")
     thresholds = rule_t(facts["rule_t"])
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -171,7 +171,8 @@ def build(as_of, facts, raw, spx, engine, out):
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['credit_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
     if release and release["published"] > latest["published"]:
-        rev_text += (f". The {release['quarter']} 8-K reported diluted EPS of {release['eps']:+.2f}; "
+        source_kind = release.get('source_kind', '8-K')
+        rev_text += (f". The {release['quarter']} {source_kind} reported diluted EPS of {release['eps']:+.2f}; "
                      "the operating signals still use the most recent complete filed comparison table")
     cap_value = capital["tier1"] if capital else latest["tier1"]
     cap_period = capital["quarter"] if capital else latest["quarter"]

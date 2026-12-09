@@ -96,7 +96,7 @@ def tables(path, kind):
         start = next((i for i in candidates if any('Income statement' in j for j in lines[i:i+10])), None)
         if start is None:
             continue
-        end = next(i for i, row in enumerate(lines[start:], start) if re.match(r'^Tier 1(?: capital)? \| ', row, re.I)) + 1
+        end = next(i for i, row in enumerate(lines[start:], start) if re.match(r'^Tier 1(?: capital)?(?: \([\d, ]+\))? \| ', row, re.I)) + 1
         try:
             out[title] = extract(path, lines, start, end)
         except ValueError as exc:

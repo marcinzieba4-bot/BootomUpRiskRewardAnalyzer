@@ -4,6 +4,7 @@ import argparse
 from bisect import bisect_right
 import csv
 import json
+import re
 from pathlib import Path
 
 from gen_bac_0809 import MIRROR, history, load_series, print_record
@@ -26,7 +27,13 @@ def baseline_columns(vintage, sources):
     if len(ids_by_day) != len(vintage['sources']):
         raise ValueError('The baseline contains ambiguous annual source dates')
     columns = {}
-    for year, eps in vintage['eps_normalized'].items():
+    earnings = vintage['eps_normalized'].copy()
+    for year, note in vintage.get('eps_excluded', {}).items():
+        match = re.fullmatch(r'reported diluted EPS ([+-]\d+\.\d+); nonpositive annual earnings are excluded', note)
+        if not match:
+            raise ValueError(f'Could not recover excluded reported EPS for {year}')
+        earnings[year] = float(match[1])
+    for year, eps in earnings.items():
         if vintage['eps_published'][year] != vintage['shares_published'][year]:
             raise ValueError(f'Baseline EPS and shares have different source dates in {year}')
         values = {'eps': eps, 'revenue': round(vintage['revenue_usd_b'][year] * 1000),
@@ -35,12 +42,11 @@ def baseline_columns(vintage, sources):
     return columns
 
 
-def extend(base, docs, manifest, corpus):
-    if not base.get('draft') or base['history_vintages'][-1]['fy_label'] != 'FY08':
-        raise ValueError('The frozen BAC 2008–2009 provisional fact sheet is required')
+def extend_filings(base, docs, manifest, days, *, fiscal_base, start, end):
+    if not base.get('draft') or base['history_vintages'][-1]['fy_label'] != fiscal_base:
+        raise ValueError(f'The frozen provisional BAC fact sheet through {fiscal_base} is required')
     if len(docs) != 16:
         raise ValueError('This tranche requires 16 distinct annual and quarterly documents')
-    days = sorted(load_series('BAC'))
     sources = base['sources']
     latest = base['history_vintages'][-1]
     vintages = [{'columns': baseline_columns(latest, sources)}]
@@ -48,7 +54,7 @@ def extend(base, docs, manifest, corpus):
     dates = set()
     for filing in sorted(docs, key=lambda x: x['filed_date']):
         date, form = filing['filed_date'], filing['form']
-        if not '2010-01-01' <= date <= '2013-12-31' or date in dates:
+        if not start <= date <= end or date in dates:
             raise ValueError(f'Duplicate or out-of-period archive filing {date}')
         dates.add(date)
         verified = manifest[date]
@@ -72,9 +78,15 @@ def extend(base, docs, manifest, corpus):
             vintage['eps_normalized'] = {y: v for y, v in vintage['eps_normalized'].items() if y not in excluded}
             vintages.append(vintage)
         prints.append(print_record(filing))
-    earnings, _ = releases(corpus, days, sources, periods=PERIODS, dividend_events={})
     base['history_vintages'].extend({k: v for k, v in x.items() if k != 'columns'} for x in vintages[1:])
     base['prints'].extend(prints)
+    return base
+
+
+def extend(base, docs, manifest, corpus):
+    days = sorted(load_series('BAC'))
+    extend_filings(base, docs, manifest, days, fiscal_base='FY08', start='2010-01-01', end='2013-12-31')
+    earnings, _ = releases(corpus, days, base['sources'], periods=PERIODS, dividend_events={})
     base['release_evidence'].extend(earnings)
     return base
 

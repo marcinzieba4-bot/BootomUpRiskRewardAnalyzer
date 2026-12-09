@@ -19,7 +19,7 @@ git show 5e3098cb3:retro/facts/BAC.json > "$scratch/BAC-0809.json"
 python3 retro/generators/bac/gen_bac_1013.py --base-facts "$scratch/BAC-0809.json" \
   --financial-rows "$scratch/financial_rows.json" --corpus "$scratch/BAC-8k-corpus.txt" \
   --filing-manifest retro/generators/bac/filings_1013.csv --output "$scratch/BAC-extended.json"
-cmp "$scratch/BAC-extended.json" retro/facts/BAC.json
+git show f3479f402:retro/facts/BAC.json | cmp "$scratch/BAC-extended.json" -
 python3 retro/build_bac.py --provisional --out "$scratch/models" --weekly 2010-01-04 2013-12-31
 for date in "$scratch/models"/*/; do
   python3 retro/retro_tool.py --archive "$scratch/validation-index" run "$date" || exit
