@@ -1,6 +1,6 @@
 {
   "ticker": "BLK",
-  "batch": "2008 through early 2019, November 2024 through early January 2025, and April 2025 through early July 2026 reduced-data drafts",
+  "batch": "BlackRock archive-limited weekly intervals through December 2026",
   "publication_rule": "First trading day strictly after filing. The 8-K release inventory is unavailable.",
   "earnings_calendar": [
     {
@@ -1024,6 +1024,32 @@
       "url": "https://github.com/arinzefu/finrag-arch-eval/blob/ef58fd408de1daf866d3f3083fe10d20e6e54497/data/raw/10k/blk/2024-02-23_BLK_000095017024019271.htm",
       "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000095017024019271/blk-20231231.htm",
       "supports": "Board-approved quarterly dividend rate."
+    },
+    "BLK-recovered-2026-08-06": {
+      "published": "2026-08-06",
+      "filing_date": "2026-08-06",
+      "acceptance_time_et": "10:57:46",
+      "title": "BlackRock Q2 2026 Form 10-Q filing facts",
+      "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/2026/0001193125-26-337177.tsv.gz",
+      "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526337177/blk-20260630.htm",
+      "dimension_archive": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0002012383/0001193125-26-337177/dim.tsv.gz",
+      "numeric_archive": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0002012383/0001193125-26-337177/num.tsv.gz",
+      "aum_transcription": "https://github.com/onato/stock-research/blob/7eaa5d0be1191c6890564487442697718e16cd0c/research/BLK/Reports/BLK_Corrections.jsonl",
+      "supports": "Original accession-specific GAAP and fee facts and independently corroborated AUM from 10-Q MD&A."
+    },
+    "BLK-recovered-2026-11-04": {
+      "published": "2026-11-04",
+      "filing_date": "2026-11-04",
+      "acceptance_time_et": "15:18:32",
+      "title": "BlackRock Q3 2026 Form 10-Q filing facts",
+      "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/2026/0001193125-26-447043.tsv.gz",
+      "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526447043/blk-20260930.htm",
+      "dimension_archive": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0002012383/0001193125-26-447043/dim.tsv.gz",
+      "numeric_archive": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0002012383/0001193125-26-447043/num.tsv.gz",
+      "aum_transcription": "https://github.com/onato/stock-research/blob/7eaa5d0be1191c6890564487442697718e16cd0c/research/BLK/Reports/BLK_Corrections.jsonl",
+      "supports": "Original accession-specific GAAP and fee facts and independently corroborated AUM from 10-Q MD&A."
     }
   },
   "history_vintages": [
@@ -6328,6 +6354,60 @@
         "source": "BLK-modern-2026-05-06",
         "fee": 4461.0
       }
+    },
+    {
+      "published": "2026-08-06",
+      "source": "BLK-recovered-2026-08-06",
+      "fy": 2026,
+      "q": 2,
+      "quarter": "Q2 2026",
+      "current": {
+        "revenue": 7084.0,
+        "expense": 4623.0,
+        "op": 2461.0,
+        "eps": 12.19,
+        "shares": 164.647766,
+        "source": "BLK-recovered-2026-08-06",
+        "fee": 6031.0,
+        "assets": 15344624.0
+      },
+      "prior": {
+        "revenue": 5423.0,
+        "expense": 3692.0,
+        "op": 1731.0,
+        "eps": 10.19,
+        "shares": 156.253855,
+        "source": "BLK-recovered-2026-08-06",
+        "fee": 4548.0,
+        "assets": 12527590.0
+      }
+    },
+    {
+      "published": "2026-11-04",
+      "source": "BLK-recovered-2026-11-04",
+      "fy": 2026,
+      "q": 3,
+      "quarter": "Q3 2026",
+      "current": {
+        "revenue": 7752.0,
+        "expense": 5424.0,
+        "op": 2328.0,
+        "eps": 10.57,
+        "shares": 164.5,
+        "source": "BLK-recovered-2026-11-04",
+        "fee": 6666.0,
+        "assets": 15488263.0
+      },
+      "prior": {
+        "revenue": 6509.0,
+        "expense": 4554.0,
+        "op": 1955.0,
+        "eps": 8.43,
+        "shares": 165.2,
+        "source": "BLK-recovered-2026-11-04",
+        "fee": 5562.0,
+        "assets": 13463625.0
+      }
     }
   ],
   "dividends": [
@@ -7342,6 +7422,50 @@
     },
     "BLK-FY2023-dividend": {
       "declared quarterly cash dividend": "On January 12, 2024, the Board of Directors approved BlackRock’s quarterly dividend of $5.10 per share to be paid on March 22, 2024 to stockholders of record at the close of business on March 7, 2024."
+    },
+    "BLK-recovered-2026-08-06": {
+      "Q2 2026 RevenueFromContractWithCustomerExcludingAssessedTax": "{\"concept\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"end\": \"2026-06-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2026-04-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"7084000000\"}",
+      "Q2 2026 OperatingExpenses": "{\"concept\": \"OperatingExpenses\", \"end\": \"2026-06-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2026-04-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"4623000000\"}",
+      "Q2 2026 OperatingIncomeLoss": "{\"concept\": \"OperatingIncomeLoss\", \"end\": \"2026-06-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2026-04-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"2461000000\"}",
+      "Q2 2026 EarningsPerShareDiluted": "{\"concept\": \"EarningsPerShareDiluted\", \"end\": \"2026-06-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2026-04-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD/shares\", \"val\": \"12.19\"}",
+      "Q2 2026 WeightedAverageNumberOfDilutedSharesOutstanding": "{\"concept\": \"WeightedAverageNumberOfDilutedSharesOutstanding\", \"end\": \"2026-06-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2026-04-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"shares\", \"val\": \"164647766\"}",
+      "Q2 2026 InvestmentAdvice": "{\"adsh\": \"0001193125-26-337177\", \"coreg\": \"\", \"datp\": \"0.0\", \"dcml\": \"-6\", \"ddate\": \"20260630\", \"dimh\": \"0x5e9cca9c176861ebfa9deb2fe864295c\", \"dimn\": \"1\", \"durp\": \"0.013698995\", \"footlen\": \"0\", \"footnote\": \"\", \"iprx\": \"0\", \"qtrs\": \"1\", \"tag\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"uom\": \"USD\", \"value\": \"5726000000.0000\", \"version\": \"us-gaap/2025\"}",
+      "Q2 2026 InvestmentPerformance": "{\"adsh\": \"0001193125-26-337177\", \"coreg\": \"\", \"datp\": \"0.0\", \"dcml\": \"-6\", \"ddate\": \"20260630\", \"dimh\": \"0x88cf83d8911b54b8eede6fd5d63ba7bb\", \"dimn\": \"1\", \"durp\": \"0.013698995\", \"footlen\": \"0\", \"footnote\": \"\", \"iprx\": \"0\", \"qtrs\": \"1\", \"tag\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"uom\": \"USD\", \"value\": \"305000000.0000\", \"version\": \"us-gaap/2025\"}",
+      "Q2 2026 kpis:AUM": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 15344624.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q2 2026\", \"source\": \"BLK_Quarterly_Q2-2026.txt:5575\", \"target\": \"kpis:AUM\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}",
+      "Q2 2026 kpis:AUMLongTerm": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 14275777.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q2 2026\", \"source\": \"BLK_Quarterly_Q2-2026.txt:5575\", \"target\": \"kpis:AUMLongTerm\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}",
+      "Q2 2026 kpis:AUMCashManagement": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 1068847.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q2 2026\", \"source\": \"BLK_Quarterly_Q2-2026.txt:5575\", \"target\": \"kpis:AUMCashManagement\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}",
+      "Q2 2025 RevenueFromContractWithCustomerExcludingAssessedTax": "{\"concept\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"end\": \"2025-06-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2025-04-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"5423000000\"}",
+      "Q2 2025 OperatingExpenses": "{\"concept\": \"OperatingExpenses\", \"end\": \"2025-06-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2025-04-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"3692000000\"}",
+      "Q2 2025 OperatingIncomeLoss": "{\"concept\": \"OperatingIncomeLoss\", \"end\": \"2025-06-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2025-04-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"1731000000\"}",
+      "Q2 2025 EarningsPerShareDiluted": "{\"concept\": \"EarningsPerShareDiluted\", \"end\": \"2025-06-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2025-04-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD/shares\", \"val\": \"10.19\"}",
+      "Q2 2025 WeightedAverageNumberOfDilutedSharesOutstanding": "{\"concept\": \"WeightedAverageNumberOfDilutedSharesOutstanding\", \"end\": \"2025-06-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2025-04-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"shares\", \"val\": \"156253855\"}",
+      "Q2 2025 InvestmentAdvice": "{\"adsh\": \"0001193125-26-337177\", \"coreg\": \"\", \"datp\": \"0.0\", \"dcml\": \"-6\", \"ddate\": \"20250630\", \"dimh\": \"0x5e9cca9c176861ebfa9deb2fe864295c\", \"dimn\": \"1\", \"durp\": \"0.013698995\", \"footlen\": \"0\", \"footnote\": \"\", \"iprx\": \"0\", \"qtrs\": \"1\", \"tag\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"uom\": \"USD\", \"value\": \"4454000000.0000\", \"version\": \"us-gaap/2025\"}",
+      "Q2 2025 InvestmentPerformance": "{\"adsh\": \"0001193125-26-337177\", \"coreg\": \"\", \"datp\": \"0.0\", \"dcml\": \"-6\", \"ddate\": \"20250630\", \"dimh\": \"0x88cf83d8911b54b8eede6fd5d63ba7bb\", \"dimn\": \"1\", \"durp\": \"0.013698995\", \"footlen\": \"0\", \"footnote\": \"\", \"iprx\": \"0\", \"qtrs\": \"1\", \"tag\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"uom\": \"USD\", \"value\": \"94000000.0000\", \"version\": \"us-gaap/2025\"}",
+      "Q2 2025 kpis:AUM": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 12527590.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q2 2025\", \"source\": \"BLK_Quarterly_Q2-2026.txt:5575\", \"target\": \"kpis:AUM\", \"ts\": \"2026-11-14T20:11:36Z\", \"unit\": \"millions\"}",
+      "Q2 2025 kpis:AUMLongTerm": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 11557889.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q2 2025\", \"source\": \"BLK_Quarterly_Q2-2026.txt:5575\", \"target\": \"kpis:AUMLongTerm\", \"ts\": \"2026-11-14T20:11:36Z\", \"unit\": \"millions\"}",
+      "Q2 2025 kpis:AUMCashManagement": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 969701.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q2 2025\", \"source\": \"BLK_Quarterly_Q2-2026.txt:5575\", \"target\": \"kpis:AUMCashManagement\", \"ts\": \"2026-11-14T20:11:36Z\", \"unit\": \"millions\"}"
+    },
+    "BLK-recovered-2026-11-04": {
+      "Q3 2026 RevenueFromContractWithCustomerExcludingAssessedTax": "{\"concept\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"end\": \"2026-09-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2026-07-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"7752000000\"}",
+      "Q3 2026 OperatingExpenses": "{\"concept\": \"OperatingExpenses\", \"end\": \"2026-09-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2026-07-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"5424000000\"}",
+      "Q3 2026 OperatingIncomeLoss": "{\"concept\": \"OperatingIncomeLoss\", \"end\": \"2026-09-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2026-07-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"2328000000\"}",
+      "Q3 2026 EarningsPerShareDiluted": "{\"concept\": \"EarningsPerShareDiluted\", \"end\": \"2026-09-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2026-07-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD/shares\", \"val\": \"10.57\"}",
+      "Q3 2026 WeightedAverageNumberOfDilutedSharesOutstanding": "{\"concept\": \"WeightedAverageNumberOfDilutedSharesOutstanding\", \"end\": \"2026-09-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2026-07-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"shares\", \"val\": \"164500000\"}",
+      "Q3 2026 InvestmentAdvice": "{\"adsh\": \"0001193125-26-447043\", \"coreg\": \"\", \"datp\": \"0.0\", \"dcml\": \"-6\", \"ddate\": \"20260930\", \"dimh\": \"0x5e9cca9c176861ebfa9deb2fe864295c\", \"dimn\": \"1\", \"durp\": \"0.0027400255\", \"footlen\": \"0\", \"footnote\": \"\", \"iprx\": \"0\", \"qtrs\": \"1\", \"tag\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"uom\": \"USD\", \"value\": \"6036000000.0000\", \"version\": \"us-gaap/2026\"}",
+      "Q3 2026 InvestmentPerformance": "{\"adsh\": \"0001193125-26-447043\", \"coreg\": \"\", \"datp\": \"0.0\", \"dcml\": \"-6\", \"ddate\": \"20260930\", \"dimh\": \"0x88cf83d8911b54b8eede6fd5d63ba7bb\", \"dimn\": \"1\", \"durp\": \"0.0027400255\", \"footlen\": \"0\", \"footnote\": \"\", \"iprx\": \"0\", \"qtrs\": \"1\", \"tag\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"uom\": \"USD\", \"value\": \"630000000.0000\", \"version\": \"us-gaap/2026\"}",
+      "Q3 2026 kpis:AUM": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 15488263.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2026\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUM\", \"ts\": \"2026-11-14T20:11:34Z\", \"unit\": \"millions\"}",
+      "Q3 2026 kpis:AUMLongTerm": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 14387118.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2026\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUMLongTerm\", \"ts\": \"2026-11-14T20:11:34Z\", \"unit\": \"millions\"}",
+      "Q3 2026 kpis:AUMCashManagement": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 1101145.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2026\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUMCashManagement\", \"ts\": \"2026-11-14T20:11:34Z\", \"unit\": \"millions\"}",
+      "Q3 2025 RevenueFromContractWithCustomerExcludingAssessedTax": "{\"concept\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"end\": \"2025-09-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2025-07-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"6509000000\"}",
+      "Q3 2025 OperatingExpenses": "{\"concept\": \"OperatingExpenses\", \"end\": \"2025-09-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2025-07-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"4554000000\"}",
+      "Q3 2025 OperatingIncomeLoss": "{\"concept\": \"OperatingIncomeLoss\", \"end\": \"2025-09-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2025-07-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD\", \"val\": \"1955000000\"}",
+      "Q3 2025 EarningsPerShareDiluted": "{\"concept\": \"EarningsPerShareDiluted\", \"end\": \"2025-09-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2025-07-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"USD/shares\", \"val\": \"8.43\"}",
+      "Q3 2025 WeightedAverageNumberOfDilutedSharesOutstanding": "{\"concept\": \"WeightedAverageNumberOfDilutedSharesOutstanding\", \"end\": \"2025-09-30\", \"filed\": \"\", \"form\": \"\", \"fp\": \"\", \"fy\": \"\", \"start\": \"2025-07-01\", \"taxonomy\": \"us-gaap\", \"unit\": \"shares\", \"val\": \"165200000\"}",
+      "Q3 2025 InvestmentAdvice": "{\"adsh\": \"0001193125-26-447043\", \"coreg\": \"\", \"datp\": \"0.0\", \"dcml\": \"-6\", \"ddate\": \"20250930\", \"dimh\": \"0x5e9cca9c176861ebfa9deb2fe864295c\", \"dimn\": \"1\", \"durp\": \"0.0027400255\", \"footlen\": \"248\", \"footnote\": \"Amounts include securities lending revenue of $253 million and $203 million for the three months ended September 30, 2026 and 2025, respectively, and $671 million and $531 million for the nine months ended September 30, 2026 and 2025, respectively.\", \"iprx\": \"0\", \"qtrs\": \"1\", \"tag\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"uom\": \"USD\", \"value\": \"5046000000.0000\", \"version\": \"us-gaap/2026\"}",
+      "Q3 2025 InvestmentPerformance": "{\"adsh\": \"0001193125-26-447043\", \"coreg\": \"\", \"datp\": \"0.0\", \"dcml\": \"-6\", \"ddate\": \"20250930\", \"dimh\": \"0x88cf83d8911b54b8eede6fd5d63ba7bb\", \"dimn\": \"1\", \"durp\": \"0.0027400255\", \"footlen\": \"0\", \"footnote\": \"\", \"iprx\": \"0\", \"qtrs\": \"1\", \"tag\": \"RevenueFromContractWithCustomerExcludingAssessedTax\", \"uom\": \"USD\", \"value\": \"516000000.0000\", \"version\": \"us-gaap/2026\"}",
+      "Q3 2025 kpis:AUM": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 13463625.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2025\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUM\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}",
+      "Q3 2025 kpis:AUMLongTerm": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 12458896.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2025\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUMLongTerm\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}",
+      "Q3 2025 kpis:AUMCashManagement": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 1004729.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2025\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUMCashManagement\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}"
     }
   },
   "tranches": [
@@ -7399,6 +7523,20 @@
       },
       "accounting_basis": "GAAP figures. The company’s aggregate adjusted measures include multiple adjustments. Q3 2025 share denominators retain each original vintage.",
       "release_calendar": "Five original archived issuer earnings exhibits with SEC acceptance times."
+    },
+    {
+      "start": "2026-08-06",
+      "end": "2026-10-09",
+      "recovered_filing_rows": true,
+      "coverage": "From the Q2 10-Q to the last week before October earnings.",
+      "aum_corroboration": "https://github.com/chrehor36/long-term-business-analysis/blob/e856e5f1be1b2ede609a8e1687ffe95f49f64dd9/Test%20Runs/2026-09-19%20Run%20-%20BLK%20BlackRock.md"
+    },
+    {
+      "start": "2026-11-04",
+      "end": "2026-12-08",
+      "recovered_filing_rows": true,
+      "coverage": "From the Q3 10-Q through the last available close at the December 9 cutoff.",
+      "aum_corroboration": "https://github.com/shaoxyz/financial-reports-for-kids/blob/10137eddf28f87253f9cc84a2b39bb4271d75829/outputs/financial-reports/2026-10-18-BlackRock.html"
     }
   ]
 }

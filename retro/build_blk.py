@@ -104,7 +104,8 @@ def build(as_of, facts, raw, spx, engine, out):
     prints = [fact for fact in facts['prints'] if fact['published'] <= as_of]
     latest = prints[-1]
     prev = next(fact for fact in reversed(prints[:-1]) if fact['quarter'] != latest['quarter'])
-    if tranche.get('includes_earnings_exhibits') and 4 * (latest['fy'] - prev['fy']) + latest['q'] - prev['q'] != 1:
+    has_detailed_sources = tranche.get('includes_earnings_exhibits') or tranche.get('recovered_filing_rows')
+    if has_detailed_sources and 4 * (latest['fy'] - prev['fy']) + latest['q'] - prev['q'] != 1:
         raise ValueError(f'no consecutive BLK quarterly comparison on {as_of}')
     current, prior = latest['current'], latest['prior']
     signals = compare(current, prior)
@@ -187,6 +188,12 @@ def build(as_of, facts, raw, spx, engine, out):
             METHODOLOGY='house v2, retro method r2. Reduced-data draft. Archived filings and issuer earnings exhibits.',
             GUIDE_TEXT='No numerical guide observed in the available filings and earnings exhibits.',
             REVENUE_TEXT='Financial rows from contemporaneous issuer earnings exhibits or later eligible filings.',
+        )
+    if tranche.get('recovered_filing_rows'):
+        constants.update(
+            METHODOLOGY='house v2, retro method r2. Reduced-data draft. Recovered original 10-Q rows.',
+            GUIDE_TEXT='No numerical guide observed in the available filings and earnings exhibits.',
+            REVENUE_TEXT='GAAP rows from the archived filing facts. End-of-period AUM is independently corroborated.',
         )
     destination = Path(out) / as_of
     destination.mkdir(parents=True, exist_ok=True)
