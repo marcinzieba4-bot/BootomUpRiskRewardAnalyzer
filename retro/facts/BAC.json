@@ -1,0 +1,2020 @@
+{
+  "draft": true,
+  "sources": {
+    "BAC1": {
+      "published": "2005-03-02",
+      "title": "BAC Form 10-K filed 2005-03-01",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2005-03-01.html",
+      "supports": "Original filing document; selected financial data; accession unverified"
+    },
+    "BAC2": {
+      "published": "2006-03-17",
+      "title": "BAC Form 10-K filed 2006-03-16",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2006-03-16.html",
+      "supports": "Original filing document; selected financial data; accession unverified"
+    },
+    "BAC3": {
+      "published": "2007-03-01",
+      "title": "BAC Form 10-K filed 2007-02-28",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2007-02-28.html",
+      "supports": "Original filing document; selected financial data; accession unverified"
+    },
+    "BAC4": {
+      "published": "2007-05-10",
+      "title": "BAC Form 10-Q filed 2007-05-09",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2007-05-09.html",
+      "supports": "Original filing document; selected financial data; accession unverified"
+    },
+    "BAC5": {
+      "published": "2007-08-09",
+      "title": "BAC Form 10-Q filed 2007-08-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2007-08-08.html",
+      "supports": "Original filing document; selected financial data; accession unverified"
+    },
+    "BAC6": {
+      "published": "2007-11-12",
+      "title": "BAC Form 10-Q filed 2007-11-09",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2007-11-09.html",
+      "supports": "Original filing document; selected financial data; accession unverified"
+    },
+    "BAC7": {
+      "published": "2008-02-29",
+      "title": "BAC Form 10-K filed 2008-02-28",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2008-02-28.html",
+      "supports": "Original filing document; selected financial data; accession 0001193125-08-041665"
+    },
+    "BAC8": {
+      "published": "2008-05-09",
+      "title": "BAC Form 10-Q filed 2008-05-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2008-05-08.html",
+      "supports": "Original filing document; selected financial data; accession 0001193125-08-107941"
+    },
+    "BAC9": {
+      "published": "2008-08-08",
+      "title": "BAC Form 10-Q filed 2008-08-07",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2008-08-07.html",
+      "supports": "Original filing document; selected financial data; accession 0001193125-08-170071"
+    },
+    "BAC10": {
+      "published": "2008-11-07",
+      "title": "BAC Form 10-Q filed 2008-11-06",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2008-11-06.html",
+      "supports": "Original filing document; selected financial data; accession 0001193125-08-228086"
+    },
+    "BAC11": {
+      "published": "2009-03-02",
+      "title": "BAC Form 10-K filed 2009-02-27",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2009-02-27.html",
+      "supports": "Original filing document; selected financial data; accession 0001193125-09-041126"
+    },
+    "BAC12": {
+      "published": "2009-05-08",
+      "title": "BAC Form 10-Q filed 2009-05-07",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2009-05-07.html",
+      "supports": "Original filing document; selected financial data; accession 0001193125-09-103338"
+    },
+    "BAC13": {
+      "published": "2009-08-10",
+      "title": "BAC Form 10-Q filed 2009-08-07",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2009-08-07.html",
+      "supports": "Original filing document; selected financial data; accession 0001193125-09-168935"
+    },
+    "BAC14": {
+      "published": "2009-11-09",
+      "title": "BAC Form 10-Q filed 2009-11-06",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2009-11-06.html",
+      "supports": "Original filing document; selected financial data; accession 0001193125-09-227720"
+    },
+    "BAC8K20071018": {
+      "published": "2007-10-18",
+      "title": "BAC Form 8-K dated 2007-10-18",
+      "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+      "supports": "TIME 20071018072752 in Stanford corpus. contemporaneous Tier 1 ratio, including estimates where stated; quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02"
+    },
+    "BAC8K20080122": {
+      "published": "2008-01-22",
+      "title": "BAC Form 8-K dated 2008-01-22",
+      "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+      "supports": "TIME 20080122094849 in Stanford corpus. contemporaneous Tier 1 ratio, including estimates where stated; quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02"
+    },
+    "BAC8K20080421": {
+      "published": "2008-04-21",
+      "title": "BAC Form 8-K dated 2008-04-21",
+      "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+      "supports": "TIME 20080421090242 in Stanford corpus. contemporaneous Tier 1 ratio, including estimates where stated; quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02"
+    },
+    "BAC8K20080721": {
+      "published": "2008-07-21",
+      "title": "BAC Form 8-K dated 2008-07-21",
+      "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+      "supports": "TIME 20080721093527 in Stanford corpus. contemporaneous Tier 1 ratio, including estimates where stated; quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02"
+    },
+    "BAC8K20080724": {
+      "published": "2008-07-24",
+      "title": "BAC Form 8-K dated 2008-07-24",
+      "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+      "supports": "TIME 20080724114816 in Stanford corpus. board declaration of common dividend"
+    },
+    "BAC8K20081006": {
+      "published": "2008-10-07",
+      "title": "BAC Form 8-K dated 2008-10-06",
+      "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+      "supports": "TIME 20081006171015 in Stanford corpus. contemporaneous Tier 1 ratio, including estimates where stated; quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02; board declaration of common dividend"
+    },
+    "BAC8K20090116": {
+      "published": "2009-01-16",
+      "title": "BAC Form 8-K dated 2009-01-16",
+      "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+      "supports": "TIME 20090116070618 in Stanford corpus. contemporaneous Tier 1 ratio, including estimates where stated; quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02; board declaration of common dividend"
+    },
+    "BAC8K20090420": {
+      "published": "2009-04-20",
+      "title": "BAC Form 8-K dated 2009-04-20",
+      "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+      "supports": "TIME 20090420093816 in Stanford corpus. contemporaneous Tier 1 ratio, including estimates where stated; quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02"
+    },
+    "BAC8K20090717": {
+      "published": "2009-07-17",
+      "title": "BAC Form 8-K dated 2009-07-17",
+      "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+      "supports": "TIME 20090717093655 in Stanford corpus. contemporaneous Tier 1 ratio, including estimates where stated; quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02"
+    },
+    "BAC8K20091016": {
+      "published": "2009-10-16",
+      "title": "BAC Form 8-K dated 2009-10-16",
+      "url": "https://github.com/bloopton/8k-Topic-Modelling/blob/06509efe16a16ff6d03868ddff6e8679a60c0695/Data/BAC",
+      "supports": "TIME 20091016093710 in Stanford corpus. contemporaneous Tier 1 ratio, including estimates where stated; quarterly diluted EPS and annual diluted EPS if Q4, original Item 2.02"
+    }
+  },
+  "history_vintages": [
+    {
+      "published": "2005-03-02",
+      "sources": [
+        "BAC1"
+      ],
+      "fy_label": "FY04",
+      "eps_normalized": {
+        "2000": 2.26,
+        "2001": 2.09,
+        "2002": 2.95,
+        "2003": 3.57,
+        "2004": 3.69
+      },
+      "eps_published": {
+        "2000": "2005-03-02",
+        "2001": "2005-03-02",
+        "2002": "2005-03-02",
+        "2003": "2005-03-02",
+        "2004": "2005-03-02"
+      },
+      "diluted_shares_m": {
+        "2000": 3329.858,
+        "2001": 3251.308,
+        "2002": 3130.935,
+        "2003": 3030.356,
+        "2004": 3823.943
+      },
+      "shares_published": {
+        "2000": "2005-03-02",
+        "2001": "2005-03-02",
+        "2002": "2005-03-02",
+        "2003": "2005-03-02",
+        "2004": "2005-03-02"
+      },
+      "revenue_usd_b": {
+        "2000": 32.931,
+        "2001": 34.638,
+        "2002": 34.503,
+        "2003": 37.914,
+        "2004": 48.894
+      },
+      "prev_fy_sales_growth": 29.0,
+      "prev_fy_op_margin": 43.4,
+      "prev_fy_op_margin_note": "income before income taxes / total revenue",
+      "prev_fy_pretax_margin": 43.4,
+      "prev_fy_pretax_margin_note": "income before income taxes / total revenue",
+      "prev_fy_credit_cost": 5.66,
+      "tax_rate": 0.3335,
+      "tax_note": "income tax expense / income before income taxes",
+      "groups": [
+        [
+          "Net interest income",
+          28.797,
+          34.2
+        ],
+        [
+          "Noninterest income",
+          20.097,
+          22.2
+        ]
+      ],
+      "groups_basis": "FY04 income statement revenue components",
+      "margin_signal_name": "Pre-tax margin change",
+      "normalization": "Reported GAAP diluted EPS; one-off normalization review pending.",
+      "pe_window_start": "2000-01-01",
+      "company": "Bank of America Corporation",
+      "exchange": "NYSE",
+      "business_line": "bank holding company",
+      "kind": "DURABLE",
+      "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending."
+    },
+    {
+      "published": "2006-03-17",
+      "sources": [
+        "BAC2",
+        "BAC1"
+      ],
+      "fy_label": "FY05",
+      "eps_normalized": {
+        "2000": 2.26,
+        "2001": 2.3,
+        "2002": 3.05,
+        "2003": 3.55,
+        "2004": 3.64,
+        "2005": 4.04
+      },
+      "eps_published": {
+        "2000": "2005-03-02",
+        "2001": "2006-03-17",
+        "2002": "2006-03-17",
+        "2003": "2006-03-17",
+        "2004": "2006-03-17",
+        "2005": "2006-03-17"
+      },
+      "diluted_shares_m": {
+        "2000": 3329.858,
+        "2001": 3251.308,
+        "2002": 3130.935,
+        "2003": 3030.356,
+        "2004": 3823.943,
+        "2005": 4068.14
+      },
+      "shares_published": {
+        "2000": "2005-03-02",
+        "2001": "2006-03-17",
+        "2002": "2006-03-17",
+        "2003": "2006-03-17",
+        "2004": "2006-03-17",
+        "2005": "2006-03-17"
+      },
+      "revenue_usd_b": {
+        "2000": 32.931,
+        "2001": 35.767,
+        "2002": 34.991,
+        "2003": 37.834,
+        "2004": 48.965,
+        "2005": 56.091
+      },
+      "prev_fy_sales_growth": 14.6,
+      "prev_fy_op_margin": 43.64,
+      "prev_fy_op_margin_note": "income before income taxes / total revenue",
+      "prev_fy_pretax_margin": 43.64,
+      "prev_fy_pretax_margin_note": "income before income taxes / total revenue",
+      "prev_fy_credit_cost": 7.16,
+      "tax_rate": 0.3274,
+      "tax_note": "income tax expense / income before income taxes",
+      "groups": [
+        [
+          "Net interest income",
+          30.737,
+          9.9
+        ],
+        [
+          "Noninterest income",
+          25.354,
+          20.7
+        ]
+      ],
+      "groups_basis": "FY05 income statement revenue components",
+      "margin_signal_name": "Pre-tax margin change",
+      "normalization": "Reported GAAP diluted EPS; one-off normalization review pending.",
+      "pe_window_start": "2000-01-01",
+      "company": "Bank of America Corporation",
+      "exchange": "NYSE",
+      "business_line": "bank holding company",
+      "kind": "DURABLE",
+      "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending."
+    },
+    {
+      "published": "2007-03-01",
+      "sources": [
+        "BAC3",
+        "BAC1",
+        "BAC2"
+      ],
+      "fy_label": "FY06",
+      "eps_normalized": {
+        "2000": 2.26,
+        "2001": 2.3,
+        "2002": 3.05,
+        "2003": 3.55,
+        "2004": 3.64,
+        "2005": 4.04,
+        "2006": 4.59
+      },
+      "eps_published": {
+        "2000": "2005-03-02",
+        "2001": "2006-03-17",
+        "2002": "2007-03-01",
+        "2003": "2007-03-01",
+        "2004": "2007-03-01",
+        "2005": "2007-03-01",
+        "2006": "2007-03-01"
+      },
+      "diluted_shares_m": {
+        "2000": 3329.858,
+        "2001": 3251.308,
+        "2002": 3130.935,
+        "2003": 3030.356,
+        "2004": 3823.943,
+        "2005": 4068.14,
+        "2006": 4595.896
+      },
+      "shares_published": {
+        "2000": "2005-03-02",
+        "2001": "2006-03-17",
+        "2002": "2007-03-01",
+        "2003": "2007-03-01",
+        "2004": "2007-03-01",
+        "2005": "2007-03-01",
+        "2006": "2007-03-01"
+      },
+      "revenue_usd_b": {
+        "2000": 32.931,
+        "2001": 35.767,
+        "2002": 34.991,
+        "2003": 37.834,
+        "2004": 48.965,
+        "2005": 56.091,
+        "2006": 73.023
+      },
+      "prev_fy_sales_growth": 30.2,
+      "prev_fy_op_margin": 43.78,
+      "prev_fy_op_margin_note": "income before income taxes / total revenue",
+      "prev_fy_pretax_margin": 43.78,
+      "prev_fy_pretax_margin_note": "income before income taxes / total revenue",
+      "prev_fy_credit_cost": 6.86,
+      "tax_rate": 0.339,
+      "tax_note": "income tax expense / income before income taxes",
+      "groups": [
+        [
+          "Net interest income",
+          34.591,
+          12.5
+        ],
+        [
+          "Noninterest income",
+          38.432,
+          51.6
+        ]
+      ],
+      "groups_basis": "FY06 income statement revenue components",
+      "margin_signal_name": "Pre-tax margin change",
+      "normalization": "Reported GAAP diluted EPS; one-off normalization review pending.",
+      "pe_window_start": "2000-01-01",
+      "company": "Bank of America Corporation",
+      "exchange": "NYSE",
+      "business_line": "bank holding company",
+      "kind": "DURABLE",
+      "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending."
+    },
+    {
+      "published": "2008-02-29",
+      "sources": [
+        "BAC7",
+        "BAC1",
+        "BAC2",
+        "BAC3"
+      ],
+      "fy_label": "FY07",
+      "eps_normalized": {
+        "2000": 2.26,
+        "2001": 2.3,
+        "2002": 3.05,
+        "2003": 3.55,
+        "2004": 3.64,
+        "2005": 4.04,
+        "2006": 4.59,
+        "2007": 3.3
+      },
+      "eps_published": {
+        "2000": "2005-03-02",
+        "2001": "2006-03-17",
+        "2002": "2007-03-01",
+        "2003": "2008-02-29",
+        "2004": "2008-02-29",
+        "2005": "2008-02-29",
+        "2006": "2008-02-29",
+        "2007": "2008-02-29"
+      },
+      "diluted_shares_m": {
+        "2000": 3329.858,
+        "2001": 3251.308,
+        "2002": 3130.935,
+        "2003": 3030.356,
+        "2004": 3823.943,
+        "2005": 4068.14,
+        "2006": 4595.896,
+        "2007": 4480.254
+      },
+      "shares_published": {
+        "2000": "2005-03-02",
+        "2001": "2006-03-17",
+        "2002": "2007-03-01",
+        "2003": "2008-02-29",
+        "2004": "2008-02-29",
+        "2005": "2008-02-29",
+        "2006": "2008-02-29",
+        "2007": "2008-02-29"
+      },
+      "revenue_usd_b": {
+        "2000": 32.931,
+        "2001": 35.767,
+        "2002": 34.991,
+        "2003": 38.775,
+        "2004": 50.689,
+        "2005": 57.175,
+        "2006": 72.58,
+        "2007": 66.319
+      },
+      "prev_fy_sales_growth": -8.6,
+      "prev_fy_op_margin": 31.55,
+      "prev_fy_op_margin_note": "income before income taxes / total revenue",
+      "prev_fy_pretax_margin": 31.55,
+      "prev_fy_pretax_margin_note": "income before income taxes / total revenue",
+      "prev_fy_credit_cost": 12.64,
+      "tax_rate": 0.284,
+      "tax_note": "income tax expense / income before income taxes",
+      "groups": [
+        [
+          "Net interest income",
+          34.433,
+          -0.5
+        ],
+        [
+          "Noninterest income",
+          31.886,
+          -16.1
+        ]
+      ],
+      "groups_basis": "FY07 income statement revenue components",
+      "margin_signal_name": "Pre-tax margin change",
+      "normalization": "Reported GAAP diluted EPS; one-off normalization review pending.",
+      "pe_window_start": "2000-01-01",
+      "company": "Bank of America Corporation",
+      "exchange": "NYSE",
+      "business_line": "bank holding company",
+      "kind": "DURABLE",
+      "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending."
+    },
+    {
+      "published": "2009-03-02",
+      "sources": [
+        "BAC11",
+        "BAC1",
+        "BAC2",
+        "BAC3",
+        "BAC7"
+      ],
+      "fy_label": "FY08",
+      "eps_normalized": {
+        "2000": 2.26,
+        "2001": 2.3,
+        "2002": 3.05,
+        "2003": 3.55,
+        "2004": 3.64,
+        "2005": 4.04,
+        "2006": 4.59,
+        "2007": 3.3,
+        "2008": 0.55
+      },
+      "eps_published": {
+        "2000": "2005-03-02",
+        "2001": "2006-03-17",
+        "2002": "2007-03-01",
+        "2003": "2008-02-29",
+        "2004": "2009-03-02",
+        "2005": "2009-03-02",
+        "2006": "2009-03-02",
+        "2007": "2009-03-02",
+        "2008": "2009-03-02"
+      },
+      "diluted_shares_m": {
+        "2000": 3329.858,
+        "2001": 3251.308,
+        "2002": 3130.935,
+        "2003": 3030.356,
+        "2004": 3823.943,
+        "2005": 4068.14,
+        "2006": 4595.896,
+        "2007": 4480.254,
+        "2008": 4612.491
+      },
+      "shares_published": {
+        "2000": "2005-03-02",
+        "2001": "2006-03-17",
+        "2002": "2007-03-01",
+        "2003": "2008-02-29",
+        "2004": "2009-03-02",
+        "2005": "2009-03-02",
+        "2006": "2009-03-02",
+        "2007": "2009-03-02",
+        "2008": "2009-03-02"
+      },
+      "revenue_usd_b": {
+        "2000": 32.931,
+        "2001": 35.767,
+        "2002": 34.991,
+        "2003": 38.775,
+        "2004": 50.689,
+        "2005": 57.175,
+        "2006": 72.776,
+        "2007": 66.833,
+        "2008": 72.782
+      },
+      "prev_fy_sales_growth": 8.9,
+      "prev_fy_op_margin": 6.08,
+      "prev_fy_op_margin_note": "income before income taxes / total revenue",
+      "prev_fy_pretax_margin": 6.08,
+      "prev_fy_pretax_margin_note": "income before income taxes / total revenue",
+      "prev_fy_credit_cost": 36.86,
+      "tax_rate": 0.0949,
+      "tax_note": "income tax expense / income before income taxes",
+      "groups": [
+        [
+          "Net interest income",
+          45.36,
+          31.7
+        ],
+        [
+          "Noninterest income",
+          27.422,
+          -15.3
+        ]
+      ],
+      "groups_basis": "FY08 income statement revenue components",
+      "margin_signal_name": "Pre-tax margin change",
+      "normalization": "Reported GAAP diluted EPS; one-off normalization review pending.",
+      "pe_window_start": "2000-01-01",
+      "company": "Bank of America Corporation",
+      "exchange": "NYSE",
+      "business_line": "bank holding company",
+      "kind": "DURABLE",
+      "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending."
+    }
+  ],
+  "prints": [
+    {
+      "quarter": "Q1 FY07",
+      "q": 1,
+      "fy": 2007,
+      "release": "2007-05-09",
+      "published": "2007-05-10",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC4",
+      "raw": {
+        "revenue_m": 18093,
+        "revenue_prior_m": 17677,
+        "provision_m": 1235,
+        "provision_prior_m": 1270,
+        "expense_m": 9097,
+        "expense_prior_m": 8924,
+        "pretax_m": 7823,
+        "pretax_prior_m": 7497,
+        "npa_m": 2059,
+        "npa_prior_m": 1680,
+        "loans_m": 714042,
+        "loans_prior_m": 615968,
+        "revenue_prev_q_m": 18465
+      },
+      "sales_pct": 2.4,
+      "seq_pct": -2.0,
+      "credit_cost": 6.83,
+      "credit_cost_bp": -35.9,
+      "pretax_margin": 43.24,
+      "pretax_margin_bp": 82.7,
+      "expense_pct": 1.9,
+      "expense_gap_pp": -0.4,
+      "npa_pct": 22.6,
+      "loans_pct": 15.9,
+      "npa_gap_pp": 6.6,
+      "sales_b": 18.093,
+      "npa_b": 2.059,
+      "eps_q": 1.16,
+      "eps_q_prior": 1.07,
+      "diluted_shares_m": 4497.028,
+      "tier1": 8.57,
+      "sales_note": "Q1 FY07 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.56
+    },
+    {
+      "quarter": "Q2 FY07",
+      "q": 2,
+      "fy": 2007,
+      "release": "2007-08-08",
+      "published": "2007-08-09",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC5",
+      "raw": {
+        "revenue_m": 19563,
+        "revenue_prior_m": 18219,
+        "provision_m": 1810,
+        "provision_prior_m": 1005,
+        "expense_m": 9093,
+        "expense_prior_m": 8717,
+        "pretax_m": 8660,
+        "pretax_prior_m": 8497,
+        "npa_m": 2392,
+        "npa_prior_m": 1641,
+        "loans_m": 740199,
+        "loans_prior_m": 635649,
+        "revenue_prev_q_m": 18155
+      },
+      "sales_pct": 7.4,
+      "seq_pct": 7.8,
+      "credit_cost": 9.25,
+      "credit_cost_bp": 373.6,
+      "pretax_margin": 44.27,
+      "pretax_margin_bp": -237.1,
+      "expense_pct": 4.3,
+      "expense_gap_pp": -3.1,
+      "npa_pct": 45.8,
+      "loans_pct": 16.4,
+      "npa_gap_pp": 29.3,
+      "sales_b": 19.563,
+      "npa_b": 2.392,
+      "eps_q": 1.28,
+      "eps_q_prior": 1.19,
+      "diluted_shares_m": 4476.799,
+      "tier1": 8.52,
+      "sales_note": "Q2 FY07 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.56
+    },
+    {
+      "quarter": "Q3 FY07",
+      "q": 3,
+      "fy": 2007,
+      "release": "2007-11-09",
+      "published": "2007-11-12",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC6",
+      "raw": {
+        "revenue_m": 15929,
+        "revenue_prior_m": 18184,
+        "provision_m": 2030,
+        "provision_prior_m": 1165,
+        "expense_m": 8543,
+        "expense_prior_m": 8863,
+        "pretax_m": 5356,
+        "pretax_prior_m": 8156,
+        "npa_m": 3372,
+        "npa_prior_m": 1656,
+        "loans_m": 780516,
+        "loans_prior_m": 673477,
+        "revenue_prev_q_m": 19563
+      },
+      "sales_pct": -12.4,
+      "seq_pct": -18.6,
+      "credit_cost": 12.74,
+      "credit_cost_bp": 633.7,
+      "pretax_margin": 33.62,
+      "pretax_margin_bp": -1122.8,
+      "expense_pct": -3.6,
+      "expense_gap_pp": 8.8,
+      "npa_pct": 103.6,
+      "loans_pct": 15.9,
+      "npa_gap_pp": 87.7,
+      "sales_b": 15.929,
+      "npa_b": 3.372,
+      "eps_q": 0.82,
+      "eps_q_prior": 1.18,
+      "diluted_shares_m": 4475.917,
+      "tier1": 8.22,
+      "sales_note": "Q3 FY07 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.64
+    },
+    {
+      "quarter": "Q4 FY07",
+      "q": 4,
+      "fy": 2007,
+      "release": "2008-02-28",
+      "published": "2008-02-29",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC7",
+      "raw": {
+        "revenue_m": 12672,
+        "revenue_prior_m": 18486,
+        "provision_m": 3310,
+        "provision_prior_m": 1570,
+        "expense_m": 10277,
+        "expense_prior_m": 9093,
+        "pretax_m": -915,
+        "pretax_prior_m": 7823,
+        "npa_m": 5948,
+        "npa_prior_m": 1856,
+        "loans_m": 868119,
+        "loans_prior_m": 683598,
+        "revenue_prev_q_m": 15929
+      },
+      "sales_pct": -31.5,
+      "seq_pct": -20.4,
+      "credit_cost": 26.12,
+      "credit_cost_bp": 1762.8,
+      "pretax_margin": -7.22,
+      "pretax_margin_bp": -4953.9,
+      "expense_pct": 13.0,
+      "expense_gap_pp": 44.5,
+      "npa_pct": 220.5,
+      "loans_pct": 27.0,
+      "npa_gap_pp": 193.5,
+      "sales_b": 12.672,
+      "npa_b": 5.948,
+      "eps_q": 0.05,
+      "eps_q_prior": 1.16,
+      "diluted_shares_m": 4470.108,
+      "tier1": 6.87,
+      "sales_note": "Q4 FY07 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.64
+    },
+    {
+      "quarter": "Q1 FY08",
+      "q": 1,
+      "fy": 2008,
+      "release": "2008-05-08",
+      "published": "2008-05-09",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC8",
+      "raw": {
+        "revenue_m": 17003,
+        "revenue_prior_m": 18155,
+        "provision_m": 6010,
+        "provision_prior_m": 1235,
+        "expense_m": 9195,
+        "expense_prior_m": 9097,
+        "pretax_m": 1798,
+        "pretax_prior_m": 7823,
+        "npa_m": 7827,
+        "npa_prior_m": 2059,
+        "loans_m": 875661,
+        "loans_prior_m": 714042,
+        "revenue_prev_q_m": 12672
+      },
+      "sales_pct": -6.3,
+      "seq_pct": 34.2,
+      "credit_cost": 35.35,
+      "credit_cost_bp": 2854.4,
+      "pretax_margin": 10.57,
+      "pretax_margin_bp": -3251.5,
+      "expense_pct": 1.1,
+      "expense_gap_pp": 7.4,
+      "npa_pct": 280.1,
+      "loans_pct": 22.6,
+      "npa_gap_pp": 257.5,
+      "sales_b": 17.003,
+      "npa_b": 7.827,
+      "eps_q": 0.23,
+      "eps_q_prior": 1.16,
+      "diluted_shares_m": 4461.201,
+      "tier1": 7.51,
+      "sales_note": "Q1 FY08 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.64
+    },
+    {
+      "quarter": "Q2 FY08",
+      "q": 2,
+      "fy": 2008,
+      "release": "2008-08-07",
+      "published": "2008-08-08",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC9",
+      "raw": {
+        "revenue_m": 20315,
+        "revenue_prior_m": 19625,
+        "provision_m": 5830,
+        "provision_prior_m": 1810,
+        "expense_m": 9564,
+        "expense_prior_m": 9155,
+        "pretax_m": 4921,
+        "pretax_prior_m": 8660,
+        "npa_m": 9749,
+        "npa_prior_m": 2392,
+        "loans_m": 878639,
+        "loans_prior_m": 740199,
+        "revenue_prev_q_m": 17003
+      },
+      "sales_pct": 3.5,
+      "seq_pct": 19.5,
+      "credit_cost": 28.7,
+      "credit_cost_bp": 1947.5,
+      "pretax_margin": 24.22,
+      "pretax_margin_bp": -1990.4,
+      "expense_pct": 4.5,
+      "expense_gap_pp": 1.0,
+      "npa_pct": 307.6,
+      "loans_pct": 18.7,
+      "npa_gap_pp": 288.9,
+      "sales_b": 20.315,
+      "npa_b": 9.749,
+      "eps_q": 0.72,
+      "eps_q_prior": 1.28,
+      "diluted_shares_m": 4457.193,
+      "tier1": 8.25,
+      "sales_note": "Q2 FY08 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.64
+    },
+    {
+      "quarter": "Q3 FY08",
+      "q": 3,
+      "fy": 2008,
+      "release": "2008-11-06",
+      "published": "2008-11-07",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC10",
+      "raw": {
+        "revenue_m": 19621,
+        "revenue_prior_m": 16097,
+        "provision_m": 6450,
+        "provision_prior_m": 2030,
+        "expense_m": 11660,
+        "expense_prior_m": 8711,
+        "pretax_m": 1511,
+        "pretax_prior_m": 5356,
+        "npa_m": 13576,
+        "npa_prior_m": 3372,
+        "loans_m": 946914,
+        "loans_prior_m": 780516,
+        "revenue_prev_q_m": 20410
+      },
+      "sales_pct": 21.9,
+      "seq_pct": -3.9,
+      "credit_cost": 32.87,
+      "credit_cost_bp": 2026.2,
+      "pretax_margin": 7.7,
+      "pretax_margin_bp": -2557.2,
+      "expense_pct": 33.9,
+      "expense_gap_pp": 12.0,
+      "npa_pct": 302.6,
+      "loans_pct": 21.3,
+      "npa_gap_pp": 281.3,
+      "sales_b": 19.621,
+      "npa_b": 13.576,
+      "eps_q": 0.15,
+      "eps_q_prior": 0.82,
+      "diluted_shares_m": 4563.508,
+      "tier1": 7.55,
+      "sales_note": "Q3 FY08 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.64
+    },
+    {
+      "quarter": "Q4 FY08",
+      "q": 4,
+      "fy": 2008,
+      "release": "2009-02-27",
+      "published": "2009-03-02",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC11",
+      "raw": {
+        "revenue_m": 15680,
+        "revenue_prior_m": 12804,
+        "provision_m": 8535,
+        "provision_prior_m": 3310,
+        "expense_m": 10947,
+        "expense_prior_m": 10409,
+        "pretax_m": -3802,
+        "pretax_prior_m": -915,
+        "npa_m": 18232,
+        "npa_prior_m": 5948,
+        "loans_m": 941563,
+        "loans_prior_m": 868119,
+        "revenue_prev_q_m": 19621
+      },
+      "sales_pct": 22.5,
+      "seq_pct": -20.1,
+      "credit_cost": 54.43,
+      "credit_cost_bp": 2858.1,
+      "pretax_margin": -24.25,
+      "pretax_margin_bp": -1710.1,
+      "expense_pct": 5.2,
+      "expense_gap_pp": -17.3,
+      "npa_pct": 206.5,
+      "loans_pct": 8.5,
+      "npa_gap_pp": 198.1,
+      "sales_b": 15.68,
+      "npa_b": 18.232,
+      "eps_q": -0.48,
+      "eps_q_prior": 0.05,
+      "diluted_shares_m": 4957.049,
+      "tier1": 9.15,
+      "sales_note": "Q4 FY08 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.32
+    },
+    {
+      "quarter": "Q1 FY09",
+      "q": 1,
+      "fy": 2009,
+      "release": "2009-05-07",
+      "published": "2009-05-08",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC12",
+      "raw": {
+        "revenue_m": 35758,
+        "revenue_prior_m": 17071,
+        "provision_m": 13380,
+        "provision_prior_m": 6010,
+        "expense_m": 17002,
+        "expense_prior_m": 9263,
+        "pretax_m": 5376,
+        "pretax_prior_m": 1798,
+        "npa_m": 25743,
+        "npa_prior_m": 7827,
+        "loans_m": 994121,
+        "loans_prior_m": 875661,
+        "revenue_prev_q_m": 15680
+      },
+      "sales_pct": 109.5,
+      "seq_pct": 128.0,
+      "credit_cost": 37.42,
+      "credit_cost_bp": 221.2,
+      "pretax_margin": 15.03,
+      "pretax_margin_bp": 450.2,
+      "expense_pct": 83.5,
+      "expense_gap_pp": -25.9,
+      "npa_pct": 228.9,
+      "loans_pct": 13.5,
+      "npa_gap_pp": 215.4,
+      "sales_b": 35.758,
+      "npa_b": 25.743,
+      "eps_q": 0.44,
+      "eps_q_prior": 0.23,
+      "diluted_shares_m": 6431.027,
+      "tier1": 10.09,
+      "sales_note": "Q1 FY09 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.01
+    },
+    {
+      "quarter": "Q2 FY09",
+      "q": 2,
+      "fy": 2009,
+      "release": "2009-08-07",
+      "published": "2009-08-10",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC13",
+      "raw": {
+        "revenue_m": 32774,
+        "revenue_prior_m": 20410,
+        "provision_m": 13375,
+        "provision_prior_m": 5830,
+        "expense_m": 17020,
+        "expense_prior_m": 9659,
+        "pretax_m": 2379,
+        "pretax_prior_m": 4921,
+        "npa_m": 30982,
+        "npa_prior_m": 9749,
+        "loans_m": 966105,
+        "loans_prior_m": 878639,
+        "revenue_prev_q_m": 35758
+      },
+      "sales_pct": 60.6,
+      "seq_pct": -8.3,
+      "credit_cost": 40.81,
+      "credit_cost_bp": 1224.5,
+      "pretax_margin": 7.26,
+      "pretax_margin_bp": -1685.2,
+      "expense_pct": 76.2,
+      "expense_gap_pp": 15.6,
+      "npa_pct": 217.8,
+      "loans_pct": 10.0,
+      "npa_gap_pp": 207.8,
+      "sales_b": 32.774,
+      "npa_b": 30.982,
+      "eps_q": 0.33,
+      "eps_q_prior": 0.72,
+      "diluted_shares_m": 7269.518,
+      "tier1": 11.93,
+      "sales_note": "Q2 FY09 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.01
+    },
+    {
+      "quarter": "Q3 FY09",
+      "q": 3,
+      "fy": 2009,
+      "release": "2009-11-06",
+      "published": "2009-11-09",
+      "release_time": "Conservatively treated as available before the open on the session after the filing date",
+      "source": "BAC14",
+      "raw": {
+        "revenue_m": 26035,
+        "revenue_prior_m": 19621,
+        "provision_m": 11705,
+        "provision_prior_m": 6450,
+        "expense_m": 16306,
+        "expense_prior_m": 11660,
+        "pretax_m": -1976,
+        "pretax_prior_m": 1511,
+        "npa_m": 33825,
+        "npa_prior_m": 13576,
+        "loans_m": 930255,
+        "loans_prior_m": 946914,
+        "revenue_prev_q_m": 32774
+      },
+      "sales_pct": 32.7,
+      "seq_pct": -20.6,
+      "credit_cost": 44.96,
+      "credit_cost_bp": 1208.6,
+      "pretax_margin": -7.59,
+      "pretax_margin_bp": -1529.1,
+      "expense_pct": 39.8,
+      "expense_gap_pp": 7.2,
+      "npa_pct": 149.2,
+      "loans_pct": -1.8,
+      "npa_gap_pp": 150.9,
+      "sales_b": 26.035,
+      "npa_b": 33.825,
+      "eps_q": -0.26,
+      "eps_q_prior": 0.15,
+      "diluted_shares_m": 8633.834,
+      "tier1": 12.33,
+      "sales_note": "Q3 FY09 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.01
+    }
+  ],
+  "release_evidence": [
+    {
+      "fy": 2007,
+      "q": 3,
+      "quarter": "Q3 FY07",
+      "eps": 0.82,
+      "source": "BAC8K20071018",
+      "published": "2007-10-18",
+      "filed": "2007-10-18",
+      "row": "On October 18, 2007, Bank of America Corporation (the \"Registrant\") announced financial results for the third quarter ended September 30, 2007, reporting third quarter net income of $3.70 billion and diluted earnings per common share of $0.82.",
+      "tier1": 8.22,
+      "tier1_row": "Tier 1 capital ratio was 8.22 percent"
+    },
+    {
+      "fy": 2007,
+      "q": 4,
+      "quarter": "Q4 FY07",
+      "eps": 0.05,
+      "source": "BAC8K20080122",
+      "published": "2008-01-22",
+      "filed": "2008-01-22",
+      "row": "On January 22, 2008, Bank of America Corporation (the \"Registrant\") announced financial results for the fourth quarter and year ended December 31, 2007, reporting fourth quarter net income of $268 million and diluted earnings per common share of $0.05 and for the year net income of $14.98 billion and diluted earnings per common share of $3.30.",
+      "annual_eps": 3.3,
+      "tier1": 6.87,
+      "tier1_row": "Tier 1 capital ratio was 6.87 percent"
+    },
+    {
+      "fy": 2008,
+      "q": 1,
+      "quarter": "Q1 FY08",
+      "eps": 0.23,
+      "source": "BAC8K20080421",
+      "published": "2008-04-21",
+      "filed": "2008-04-21",
+      "row": "On April 21, 2008, Bank of America Corporation (the \"Registrant\") announced financial results for the first quarter ended March 31, 2008, reporting first quarter net income of $1.21 billion and diluted earnings per common share of $0.23.",
+      "tier1": 7.51,
+      "tier1_row": "Tier 1 Capital ratio was 7.51 percent"
+    },
+    {
+      "fy": 2008,
+      "q": 2,
+      "quarter": "Q2 FY08",
+      "eps": 0.72,
+      "source": "BAC8K20080721",
+      "published": "2008-07-21",
+      "filed": "2008-07-21",
+      "row": "On July 21, 2008, Bank of America Corporation (the \"Registrant\") announced financial results for the second quarter ended June 30, 2008, reporting second quarter net income of $3.41 billion and diluted earnings per common share of $0.72.",
+      "tier1": 8.25,
+      "tier1_row": "Tier 1 capital ratio was 8.25 percent"
+    },
+    {
+      "fy": 2008,
+      "q": 3,
+      "quarter": "Q3 FY08",
+      "eps": 0.15,
+      "source": "BAC8K20081006",
+      "published": "2008-10-07",
+      "filed": "2008-10-06",
+      "row": "On October 6, 2008, Bank of America Corporation (the \"Registrant\") announced financial results for the third quarter ended September 30, 2008, reporting third quarter net income of $1.18 billion and diluted earnings per common share of $0.15.",
+      "tier1": 7.5,
+      "tier1_row": "Tier 1 capital ratio estimate is 7.50 percent"
+    },
+    {
+      "fy": 2008,
+      "q": 4,
+      "quarter": "Q4 FY08",
+      "eps": -0.48,
+      "source": "BAC8K20090116",
+      "published": "2009-01-16",
+      "filed": "2009-01-16",
+      "row": "On January 16, 2009, Bank of America Corporation (the \"Registrant\") announced financial results for the fourth quarter and year ended December 31, 2008, reporting a fourth quarter net loss of $1.79 billion and diluted loss per common share of $0.48 and for the year net income of $4.01 billion and diluted earnings per common share of $0.55.",
+      "annual_eps": 0.55,
+      "tier1": 9.15,
+      "tier1_row": "Tier 1 capital ratio of 9.15 percent"
+    },
+    {
+      "fy": 2009,
+      "q": 1,
+      "quarter": "Q1 FY09",
+      "eps": 0.44,
+      "source": "BAC8K20090420",
+      "published": "2009-04-20",
+      "filed": "2009-04-20",
+      "row": "On April 20, 2009, Bank of America Corporation (the \"Registrant\") announced financial results for the first quarter ended March 31, 2009, reporting first quarter net income of $4.25 billion and diluted earnings per common share of $0.44.",
+      "tier1": 10.09,
+      "tier1_row": "Tier 1 Capital ratio was 10.09 percent"
+    },
+    {
+      "fy": 2009,
+      "q": 2,
+      "quarter": "Q2 FY09",
+      "eps": 0.33,
+      "source": "BAC8K20090717",
+      "published": "2009-07-17",
+      "filed": "2009-07-17",
+      "row": "On July 17, 2009, Bank of America Corporation (the \"Registrant\") announced financial results for the second quarter ended June 30, 2009, reporting second quarter net income of $3.22 billion and diluted earnings per common share of $0.33.",
+      "tier1": 11.93,
+      "tier1_row": "Tier 1 Capital ratio of 11.93 percent"
+    },
+    {
+      "fy": 2009,
+      "q": 3,
+      "quarter": "Q3 FY09",
+      "eps": -0.26,
+      "source": "BAC8K20091016",
+      "published": "2009-10-16",
+      "filed": "2009-10-16",
+      "row": "On October 16, 2009, Bank of America Corporation (the \"Registrant\") announced financial results for the third quarter ended September 30, 2009, reporting a third quarter net loss of $1.0 billion and diluted loss per common share of $0.26.",
+      "tier1": 12.46,
+      "tier1_row": "Tier 1 total 193,073 12.46% "
+    }
+  ],
+  "rule_t": {
+    "revenue": {
+      "unit": 1,
+      "lower_is_better": false,
+      "raw": {
+        "2001": {
+          "revenue_m": [
+            32931,
+            35767
+          ],
+          "provision_m": [
+            2535,
+            4287
+          ],
+          "expense_m": [
+            18633,
+            20709
+          ],
+          "pretax_m": [
+            11788,
+            11246
+          ],
+          "loans_m": [
+            392622,
+            365447
+          ]
+        },
+        "2002": {
+          "revenue_m": [
+            35767,
+            34991
+          ],
+          "provision_m": [
+            4287,
+            3697
+          ],
+          "expense_m": [
+            20709,
+            18445
+          ],
+          "pretax_m": [
+            11246,
+            13479
+          ],
+          "loans_m": [
+            365447,
+            336820
+          ]
+        },
+        "2003": {
+          "revenue_m": [
+            34991,
+            37834
+          ],
+          "provision_m": [
+            3697,
+            2839
+          ],
+          "expense_m": [
+            18445,
+            20155
+          ],
+          "pretax_m": [
+            13479,
+            15781
+          ],
+          "npa_m": [
+            5262,
+            3021
+          ],
+          "loans_m": [
+            336820,
+            356220
+          ]
+        },
+        "2004": {
+          "revenue_m": [
+            37834,
+            48965
+          ],
+          "provision_m": [
+            2839,
+            2769
+          ],
+          "expense_m": [
+            20155,
+            27012
+          ],
+          "pretax_m": [
+            15781,
+            20908
+          ],
+          "npa_m": [
+            3021,
+            2455
+          ],
+          "loans_m": [
+            356220,
+            472617
+          ]
+        },
+        "2005": {
+          "revenue_m": [
+            48965,
+            56091
+          ],
+          "provision_m": [
+            2769,
+            4014
+          ],
+          "expense_m": [
+            27012,
+            28681
+          ],
+          "pretax_m": [
+            20908,
+            24480
+          ],
+          "npa_m": [
+            2455,
+            1603
+          ],
+          "loans_m": [
+            472617,
+            537218
+          ]
+        },
+        "2006": {
+          "revenue_m": [
+            56091,
+            73023
+          ],
+          "provision_m": [
+            4014,
+            5010
+          ],
+          "expense_m": [
+            28681,
+            35597
+          ],
+          "pretax_m": [
+            24480,
+            31973
+          ],
+          "npa_m": [
+            1603,
+            1856
+          ],
+          "loans_m": [
+            537218,
+            652417
+          ]
+        }
+      },
+      "values": {
+        "2001": 8.61,
+        "2002": -2.17,
+        "2003": 8.12,
+        "2004": 29.42,
+        "2005": 14.55,
+        "2006": 30.19
+      },
+      "thresholds": {
+        "BEAR": -16,
+        "BASE": -2,
+        "BULL": 12,
+        "XBULL": 30
+      }
+    },
+    "credit_cost": {
+      "unit": 10,
+      "lower_is_better": true,
+      "raw": {
+        "2001": {
+          "revenue_m": [
+            32931,
+            35767
+          ],
+          "provision_m": [
+            2535,
+            4287
+          ],
+          "expense_m": [
+            18633,
+            20709
+          ],
+          "pretax_m": [
+            11788,
+            11246
+          ],
+          "loans_m": [
+            392622,
+            365447
+          ]
+        },
+        "2002": {
+          "revenue_m": [
+            35767,
+            34991
+          ],
+          "provision_m": [
+            4287,
+            3697
+          ],
+          "expense_m": [
+            20709,
+            18445
+          ],
+          "pretax_m": [
+            11246,
+            13479
+          ],
+          "loans_m": [
+            365447,
+            336820
+          ]
+        },
+        "2003": {
+          "revenue_m": [
+            34991,
+            37834
+          ],
+          "provision_m": [
+            3697,
+            2839
+          ],
+          "expense_m": [
+            18445,
+            20155
+          ],
+          "pretax_m": [
+            13479,
+            15781
+          ],
+          "npa_m": [
+            5262,
+            3021
+          ],
+          "loans_m": [
+            336820,
+            356220
+          ]
+        },
+        "2004": {
+          "revenue_m": [
+            37834,
+            48965
+          ],
+          "provision_m": [
+            2839,
+            2769
+          ],
+          "expense_m": [
+            20155,
+            27012
+          ],
+          "pretax_m": [
+            15781,
+            20908
+          ],
+          "npa_m": [
+            3021,
+            2455
+          ],
+          "loans_m": [
+            356220,
+            472617
+          ]
+        },
+        "2005": {
+          "revenue_m": [
+            48965,
+            56091
+          ],
+          "provision_m": [
+            2769,
+            4014
+          ],
+          "expense_m": [
+            27012,
+            28681
+          ],
+          "pretax_m": [
+            20908,
+            24480
+          ],
+          "npa_m": [
+            2455,
+            1603
+          ],
+          "loans_m": [
+            472617,
+            537218
+          ]
+        },
+        "2006": {
+          "revenue_m": [
+            56091,
+            73023
+          ],
+          "provision_m": [
+            4014,
+            5010
+          ],
+          "expense_m": [
+            28681,
+            35597
+          ],
+          "pretax_m": [
+            24480,
+            31973
+          ],
+          "npa_m": [
+            1603,
+            1856
+          ],
+          "loans_m": [
+            537218,
+            652417
+          ]
+        }
+      },
+      "values": {
+        "2001": 428.8,
+        "2002": -142.0,
+        "2003": -306.2,
+        "2004": -184.9,
+        "2005": 150.1,
+        "2006": -29.5
+      },
+      "thresholds": {
+        "BEAR": 940,
+        "BASE": 430,
+        "BULL": -90,
+        "XBULL": -310
+      }
+    },
+    "expense_gap": {
+      "unit": 1,
+      "lower_is_better": true,
+      "raw": {
+        "2001": {
+          "revenue_m": [
+            32931,
+            35767
+          ],
+          "provision_m": [
+            2535,
+            4287
+          ],
+          "expense_m": [
+            18633,
+            20709
+          ],
+          "pretax_m": [
+            11788,
+            11246
+          ],
+          "loans_m": [
+            392622,
+            365447
+          ]
+        },
+        "2002": {
+          "revenue_m": [
+            35767,
+            34991
+          ],
+          "provision_m": [
+            4287,
+            3697
+          ],
+          "expense_m": [
+            20709,
+            18445
+          ],
+          "pretax_m": [
+            11246,
+            13479
+          ],
+          "loans_m": [
+            365447,
+            336820
+          ]
+        },
+        "2003": {
+          "revenue_m": [
+            34991,
+            37834
+          ],
+          "provision_m": [
+            3697,
+            2839
+          ],
+          "expense_m": [
+            18445,
+            20155
+          ],
+          "pretax_m": [
+            13479,
+            15781
+          ],
+          "npa_m": [
+            5262,
+            3021
+          ],
+          "loans_m": [
+            336820,
+            356220
+          ]
+        },
+        "2004": {
+          "revenue_m": [
+            37834,
+            48965
+          ],
+          "provision_m": [
+            2839,
+            2769
+          ],
+          "expense_m": [
+            20155,
+            27012
+          ],
+          "pretax_m": [
+            15781,
+            20908
+          ],
+          "npa_m": [
+            3021,
+            2455
+          ],
+          "loans_m": [
+            356220,
+            472617
+          ]
+        },
+        "2005": {
+          "revenue_m": [
+            48965,
+            56091
+          ],
+          "provision_m": [
+            2769,
+            4014
+          ],
+          "expense_m": [
+            27012,
+            28681
+          ],
+          "pretax_m": [
+            20908,
+            24480
+          ],
+          "npa_m": [
+            2455,
+            1603
+          ],
+          "loans_m": [
+            472617,
+            537218
+          ]
+        },
+        "2006": {
+          "revenue_m": [
+            56091,
+            73023
+          ],
+          "provision_m": [
+            4014,
+            5010
+          ],
+          "expense_m": [
+            28681,
+            35597
+          ],
+          "pretax_m": [
+            24480,
+            31973
+          ],
+          "npa_m": [
+            1603,
+            1856
+          ],
+          "loans_m": [
+            537218,
+            652417
+          ]
+        }
+      },
+      "values": {
+        "2001": 2.53,
+        "2002": -8.76,
+        "2003": 1.15,
+        "2004": 4.6,
+        "2005": -8.37,
+        "2006": -6.07
+      },
+      "thresholds": {
+        "BEAR": 12,
+        "BASE": 5,
+        "BULL": -2,
+        "XBULL": -9
+      }
+    },
+    "npa_gap": {
+      "unit": 1,
+      "lower_is_better": true,
+      "raw": {
+        "2003": {
+          "revenue_m": [
+            34991,
+            37834
+          ],
+          "provision_m": [
+            3697,
+            2839
+          ],
+          "expense_m": [
+            18445,
+            20155
+          ],
+          "pretax_m": [
+            13479,
+            15781
+          ],
+          "npa_m": [
+            5262,
+            3021
+          ],
+          "loans_m": [
+            336820,
+            356220
+          ]
+        },
+        "2004": {
+          "revenue_m": [
+            37834,
+            48965
+          ],
+          "provision_m": [
+            2839,
+            2769
+          ],
+          "expense_m": [
+            20155,
+            27012
+          ],
+          "pretax_m": [
+            15781,
+            20908
+          ],
+          "npa_m": [
+            3021,
+            2455
+          ],
+          "loans_m": [
+            356220,
+            472617
+          ]
+        },
+        "2005": {
+          "revenue_m": [
+            48965,
+            56091
+          ],
+          "provision_m": [
+            2769,
+            4014
+          ],
+          "expense_m": [
+            27012,
+            28681
+          ],
+          "pretax_m": [
+            20908,
+            24480
+          ],
+          "npa_m": [
+            2455,
+            1603
+          ],
+          "loans_m": [
+            472617,
+            537218
+          ]
+        },
+        "2006": {
+          "revenue_m": [
+            56091,
+            73023
+          ],
+          "provision_m": [
+            4014,
+            5010
+          ],
+          "expense_m": [
+            28681,
+            35597
+          ],
+          "pretax_m": [
+            24480,
+            31973
+          ],
+          "npa_m": [
+            1603,
+            1856
+          ],
+          "loans_m": [
+            537218,
+            652417
+          ]
+        }
+      },
+      "values": {
+        "2003": -48.35,
+        "2004": -51.41,
+        "2005": -48.37,
+        "2006": -5.66
+      },
+      "thresholds": {
+        "BEAR": 37,
+        "BASE": -6,
+        "BULL": -48,
+        "XBULL": -51
+      }
+    },
+    "pretax_margin": {
+      "unit": 10,
+      "lower_is_better": false,
+      "raw": {
+        "2001": {
+          "revenue_m": [
+            32931,
+            35767
+          ],
+          "provision_m": [
+            2535,
+            4287
+          ],
+          "expense_m": [
+            18633,
+            20709
+          ],
+          "pretax_m": [
+            11788,
+            11246
+          ],
+          "loans_m": [
+            392622,
+            365447
+          ]
+        },
+        "2002": {
+          "revenue_m": [
+            35767,
+            34991
+          ],
+          "provision_m": [
+            4287,
+            3697
+          ],
+          "expense_m": [
+            20709,
+            18445
+          ],
+          "pretax_m": [
+            11246,
+            13479
+          ],
+          "loans_m": [
+            365447,
+            336820
+          ]
+        },
+        "2003": {
+          "revenue_m": [
+            34991,
+            37834
+          ],
+          "provision_m": [
+            3697,
+            2839
+          ],
+          "expense_m": [
+            18445,
+            20155
+          ],
+          "pretax_m": [
+            13479,
+            15781
+          ],
+          "npa_m": [
+            5262,
+            3021
+          ],
+          "loans_m": [
+            336820,
+            356220
+          ]
+        },
+        "2004": {
+          "revenue_m": [
+            37834,
+            48965
+          ],
+          "provision_m": [
+            2839,
+            2769
+          ],
+          "expense_m": [
+            20155,
+            27012
+          ],
+          "pretax_m": [
+            15781,
+            20908
+          ],
+          "npa_m": [
+            3021,
+            2455
+          ],
+          "loans_m": [
+            356220,
+            472617
+          ]
+        },
+        "2005": {
+          "revenue_m": [
+            48965,
+            56091
+          ],
+          "provision_m": [
+            2769,
+            4014
+          ],
+          "expense_m": [
+            27012,
+            28681
+          ],
+          "pretax_m": [
+            20908,
+            24480
+          ],
+          "npa_m": [
+            2455,
+            1603
+          ],
+          "loans_m": [
+            472617,
+            537218
+          ]
+        },
+        "2006": {
+          "revenue_m": [
+            56091,
+            73023
+          ],
+          "provision_m": [
+            4014,
+            5010
+          ],
+          "expense_m": [
+            28681,
+            35597
+          ],
+          "pretax_m": [
+            24480,
+            31973
+          ],
+          "npa_m": [
+            1603,
+            1856
+          ],
+          "loans_m": [
+            537218,
+            652417
+          ]
+        }
+      },
+      "values": {
+        "2001": -435.4,
+        "2002": 707.9,
+        "2003": 319.0,
+        "2004": 98.9,
+        "2005": 94.3,
+        "2006": 14.1
+      },
+      "thresholds": {
+        "BEAR": -970,
+        "BASE": -440,
+        "BULL": 100,
+        "XBULL": 710
+      }
+    }
+  },
+  "splits": [],
+  "dividends": [
+    {
+      "published": "2007-08-09",
+      "quarterly": 0.64,
+      "note": "2007 Q2 10-Q reports that the board increased the regular quarterly rate to $0.64 in July.",
+      "source": "BAC5"
+    },
+    {
+      "published": "2008-07-24",
+      "quarterly": 0.64,
+      "note": "Board declared 0.64 per common share; BAC8K20080724",
+      "source": "BAC8K20080724"
+    },
+    {
+      "published": "2008-10-07",
+      "quarterly": 0.32,
+      "note": "Board declared 0.32 per common share; BAC8K20081006",
+      "source": "BAC8K20081006"
+    },
+    {
+      "published": "2009-01-16",
+      "quarterly": 0.01,
+      "note": "Board declared 0.01 per common share; BAC8K20090116",
+      "source": "BAC8K20090116"
+    }
+  ]
+}
