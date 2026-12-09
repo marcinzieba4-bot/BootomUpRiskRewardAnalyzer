@@ -368,6 +368,14 @@
       "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2026-04-14_8-k.txt",
       "archive_metadata": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite",
       "supports": "Archived SEC acceptance time dates the release-week schedule."
+    },
+    {
+      "published": "2026-10-14",
+      "quarter": "Q3 2026",
+      "url": "https://github.com/chenyan159/investment/blob/0ad92728e0c41713b1e919d9a6f5c95d0c7b2a4b/分析报告/公司情景投资决策/备份/BLK_2026-10-28T09_46_24-07_00-72d7c89d25/BLK_经营情景市场状态投资决策_2026-10-28.md",
+      "time": "06:39:21 ET",
+      "archive_metadata": "https://github.com/alexhubenthal/sec-8k-product-extraction/blob/e6d710e1174d0abe34531a95f791c9e1511ba82c/output/filings_processed.csv",
+      "supports": "Archived premarket acceptance time dates the release-week schedule."
     }
   ],
   "sources": {
@@ -1050,6 +1058,18 @@
       "numeric_archive": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0002012383/0001193125-26-447043/num.tsv.gz",
       "aum_transcription": "https://github.com/onato/stock-research/blob/7eaa5d0be1191c6890564487442697718e16cd0c/research/BLK/Reports/BLK_Corrections.jsonl",
       "supports": "Original accession-specific GAAP and fee facts and independently corroborated AUM from 10-Q MD&A."
+    },
+    "BLK-recovered-release-2026-10-14": {
+      "published": "2026-10-14",
+      "filing_date": "2026-10-14",
+      "acceptance_time_et": "06:39:21",
+      "title": "BlackRock Q3 2026 earnings exhibit rows recovered from dated transcriptions",
+      "url": "https://github.com/chenyan159/investment/blob/0ad92728e0c41713b1e919d9a6f5c95d0c7b2a4b/分析报告/公司情景投资决策/备份/BLK_2026-10-28T09_46_24-07_00-72d7c89d25/BLK_经营情景市场状态投资决策_2026-10-28.md",
+      "independent_release_transcription": "https://github.com/shaoxyz/financial-reports-for-kids/blob/10137eddf28f87253f9cc84a2b39bb4271d75829/outputs/financial-reports/2026-10-18-BlackRock.html",
+      "archive_metadata": "https://github.com/alexhubenthal/sec-8k-product-extraction/blob/e6d710e1174d0abe34531a95f791c9e1511ba82c/output/filings_processed.csv",
+      "original_exhibit": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm",
+      "comparative_archive": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2025-10-14_8-k.txt",
+      "supports": "Release-vintage GAAP revenue, expenses, operating profit, EPS and diluted shares including Subco, exact AUM and advisory and performance fees. Q3 2025 comparison uses its original release."
     }
   },
   "history_vintages": [
@@ -6383,6 +6403,33 @@
       }
     },
     {
+      "published": "2026-10-14",
+      "source": "BLK-recovered-release-2026-10-14",
+      "fy": 2026,
+      "q": 3,
+      "quarter": "Q3 2026",
+      "current": {
+        "revenue": 7752.0,
+        "expense": 5424.0,
+        "op": 2328.0,
+        "eps": 10.57,
+        "shares": 164.5,
+        "fee": 6666.0,
+        "assets": 15488263.0,
+        "source": "BLK-recovered-release-2026-10-14"
+      },
+      "prior": {
+        "revenue": 6509.0,
+        "expense": 4554.0,
+        "op": 1955.0,
+        "assets": 13463625.0,
+        "eps": 8.43,
+        "shares": 156.9,
+        "source": "BLK-modern-2025-10-14",
+        "fee": 5562.0
+      }
+    },
+    {
       "published": "2026-11-04",
       "source": "BLK-recovered-2026-11-04",
       "fy": 2026,
@@ -7466,6 +7513,14 @@
       "Q3 2025 kpis:AUM": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 13463625.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2025\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUM\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}",
       "Q3 2025 kpis:AUMLongTerm": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 12458896.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2025\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUMLongTerm\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}",
       "Q3 2025 kpis:AUMCashManagement": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 1004729.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2025\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUMCashManagement\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}"
+    },
+    "BLK-recovered-release-2026-10-14": {
+      "accepted": "2026-10-14T06:39:21-04:00 (0001193125-26-420979, filing catalog row 117)",
+      "current AUM and GAAP EPS": "Exact AUM and independent release notes, HTML lines 25 and 44",
+      "current diluted shares": "Weighted-average diluted shares including Subco, release p3 and note 3, review line 14",
+      "current revenue and fees": "Release rows cited in review lines 53–55, revenue and operating income cross-check at HTML lines 22–23",
+      "current expense": "GAAP revenue less GAAP operating income, independently matched sum of issuer expense components at HTML line 36",
+      "prior": "Prior-period rows from BlackRock October 14 2025 Exhibit 99.1, retained on their original basis"
     }
   },
   "tranches": [
@@ -7537,6 +7592,17 @@
       "recovered_filing_rows": true,
       "coverage": "From the Q3 10-Q through the December 9 cutoff. December 4 is the last full week. December 8 is the last available close in the in-progress ISO week.",
       "aum_corroboration": "https://github.com/shaoxyz/financial-reports-for-kids/blob/10137eddf28f87253f9cc84a2b39bb4271d75829/outputs/financial-reports/2026-10-18-BlackRock.html"
+    },
+    {
+      "start": "2026-10-14",
+      "end": "2026-10-30",
+      "includes_earnings_exhibits": true,
+      "recovered_earnings_rows": true,
+      "archive_citation_dates": [
+        "2026-10-18",
+        "2026-10-28"
+      ],
+      "coverage": "From the Q3 issuer release to the last week before the November 10-Q vintage."
     }
   ]
 }

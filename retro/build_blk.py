@@ -189,6 +189,13 @@ def build(as_of, facts, raw, spx, engine, out):
             GUIDE_TEXT='No numerical guide observed in the available filings and earnings exhibits.',
             REVENUE_TEXT='Financial rows from contemporaneous issuer earnings exhibits or later eligible filings.',
         )
+    if tranche.get('recovered_earnings_rows'):
+        constants.update(
+            METHODOLOGY='house v2, retro method r2. Reduced-data draft. Recovered earnings release rows and archived filings.',
+            REVENUE_TEXT='Current quarter figures recovered from cited issuer release rows. Comparatives from the earlier issuer release.',
+        )
+        # These dates identify archive filenames. The original issue date is still checked in SOURCES.
+        constants['LINT_ALLOW'] = [date for date in tranche.get('archive_citation_dates', []) if date > as_of]
     if tranche.get('recovered_filing_rows'):
         constants.update(
             METHODOLOGY='house v2, retro method r2. Reduced-data draft. Recovered original 10-Q rows.',
