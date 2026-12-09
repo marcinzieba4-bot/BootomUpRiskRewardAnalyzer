@@ -1050,6 +1050,37 @@
       "numeric_archive": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0002012383/0001193125-26-447043/num.tsv.gz",
       "aum_transcription": "https://github.com/onato/stock-research/blob/7eaa5d0be1191c6890564487442697718e16cd0c/research/BLK/Reports/BLK_Corrections.jsonl",
       "supports": "Original accession-specific GAAP and fee facts and independently corroborated AUM from 10-Q MD&A."
+    },
+    "BLK-predecessor-Q4-2023-comparative-revenue": {
+      "published": "2024-02-26",
+      "filing_date": "2024-02-23",
+      "title": "BlackRock Q4 2023 and Q4 2022 consolidated revenue",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "supports": "Derived fourth-quarter revenue only, reported full year less same-basis first nine months."
+    },
+    "BLK-predecessor-2024-03-31-10q": {
+      "published": "2024-05-08",
+      "filing_date": "2024-05-07",
+      "acceptance_time_et": "12:07:25",
+      "title": "BlackRock predecessor Q1 2024 Form 10-Q",
+      "url": "https://github.com/shreya-b7/earnings-nlp/blob/566861047ea17d9d4f743fb60695b5bb606d5937/mda_texts.csv",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/0000950170-24-054148/blk-20240331.htm",
+      "accession": "0000950170-24-054148",
+      "filing_clock_archive": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/release_v1/identity/source_submissions_new/CIK0001364742.json",
+      "comparison_archive": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "supports": "Original consolidated AUM and advisory and performance fees, with same-accession GAAP XBRL checks."
+    },
+    "BLK-predecessor-2024-06-30-10q": {
+      "published": "2024-08-07",
+      "filing_date": "2024-08-06",
+      "acceptance_time_et": "15:57:51",
+      "title": "BlackRock predecessor Q2 2024 Form 10-Q",
+      "url": "https://github.com/shreya-b7/earnings-nlp/blob/566861047ea17d9d4f743fb60695b5bb606d5937/mda_texts.csv",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/0000950170-24-091706/blk-20240630.htm",
+      "accession": "0000950170-24-091706",
+      "filing_clock_archive": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/release_v1/identity/source_submissions_new/CIK0001364742.json",
+      "comparison_archive": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "supports": "Original consolidated AUM and advisory and performance fees, with same-accession GAAP XBRL checks."
     }
   },
   "history_vintages": [
@@ -7466,6 +7497,80 @@
       "Q3 2025 kpis:AUM": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 13463625.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2025\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUM\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}",
       "Q3 2025 kpis:AUMLongTerm": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 12458896.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2025\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUMLongTerm\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}",
       "Q3 2025 kpis:AUMCashManagement": "{\"actor\": \"swilliams\", \"col\": \"value\", \"new_value\": 1004729.0, \"old_value\": null, \"op\": \"kpi\", \"period\": \"Q3 2025\", \"source\": \"BLK_Quarterly_Q3-2026.txt:5767\", \"target\": \"kpis:AUMCashManagement\", \"ts\": \"2026-11-14T20:11:35Z\", \"unit\": \"millions\"}"
+    },
+    "BLK-predecessor-Q4-2023-comparative-revenue": {
+      "2023": {
+        "fiscal_year": {
+          "start": "2023-01-01",
+          "end": "2023-12-31",
+          "val": 17859000000,
+          "accn": "0000950170-24-019271",
+          "fy": 2023,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2024-02-23",
+          "frame": "CY2023"
+        },
+        "nine_months": {
+          "start": "2023-01-01",
+          "end": "2023-09-30",
+          "val": 13228000000,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06"
+        },
+        "fourth_quarter_m": 4631.0
+      },
+      "2022": {
+        "fiscal_year": {
+          "start": "2022-01-01",
+          "end": "2022-12-31",
+          "val": 17873000000,
+          "accn": "0000950170-24-019271",
+          "fy": 2023,
+          "fp": "FY",
+          "form": "10-K",
+          "filed": "2024-02-23",
+          "frame": "CY2022"
+        },
+        "nine_months": {
+          "start": "2022-01-01",
+          "end": "2022-09-30",
+          "val": 13536000000,
+          "accn": "0000950170-23-059279",
+          "fy": 2023,
+          "fp": "Q3",
+          "form": "10-Q",
+          "filed": "2023-11-06"
+        },
+        "fourth_quarter_m": 4337.0
+      }
+    },
+    "BLK-predecessor-2024-03-31-10q": {
+      "base": "total investment advisory, administration fees and securities lending revenue 3,778 3,502",
+      "performance": "investment advisory performance fees 204 55",
+      "revenue": "total revenue 4,728 4,243",
+      "expense": "total expense 3,035 2,805",
+      "op": "operating income 1,693 1,438",
+      "pretax": "income before income taxes 1,913 1,554",
+      "tax": "income tax expense 290 385",
+      "eps": "diluted $ 10.48 $ 7.64",
+      "shares": "diluted 150.1 151.3",
+      "assets": "assets under management (end of period) $ 10,472,500 $ 9,090,271"
+    },
+    "BLK-predecessor-2024-06-30-10q": {
+      "base": "total investment advisory, administration fees and securities lending revenue 3,875 3,611 7,653 7,113",
+      "performance": "investment advisory performance fees 164 118 368 173",
+      "revenue": "total revenue 4,805 4,463 9,533 8,706",
+      "expense": "total expense 3,005 2,848 6,040 5,653",
+      "op": "operating income 1,800 1,615 3,493 3,053",
+      "pretax": "income before income taxes 2,014 1,866 3,927 3,420",
+      "tax": "income tax expense 477 443 767 828",
+      "eps": "diluted $ 9.99 $ 9.06 $ 20.47 $ 16.70",
+      "shares": "diluted 149.7 150.7 149.9 151.0",
+      "assets": "assets under management (end of period) $ 10,645,721 $ 9,425,212 $ 10,645,721 $ 9,425,212"
     }
   },
   "tranches": [
@@ -7499,6 +7604,120 @@
         "date": "2019-04-16",
         "time": "08:30 ET",
         "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4254752-blackrock-inc-s-blk-ceo-laurence-fink-on-q1-2019-results-earnings-call-transcript.txt"
+      }
+    },
+    {
+      "start": "2024-05-08",
+      "end": "2024-07-12",
+      "quarterly_prints": [
+        {
+          "published": "2024-02-26",
+          "source": "BLK-predecessor-Q4-2023-comparative-revenue",
+          "fy": 2023,
+          "q": 4,
+          "quarter": "Q4 2023",
+          "current": {
+            "revenue": 4631.0
+          },
+          "prior": {
+            "revenue": 4337.0
+          }
+        },
+        {
+          "published": "2024-05-08",
+          "source": "BLK-predecessor-2024-03-31-10q",
+          "fy": 2024,
+          "q": 1,
+          "quarter": "Q1 2024",
+          "current": {
+            "revenue": 4728.0,
+            "expense": 3035.0,
+            "op": 1693.0,
+            "assets": 10472500.0,
+            "eps": 10.48,
+            "shares": 150.125182,
+            "fee": 3982.0
+          },
+          "prior": {
+            "revenue": 4243.0,
+            "expense": 2805.0,
+            "op": 1438.0,
+            "assets": 9090271.0,
+            "eps": 7.64,
+            "shares": 151.349829,
+            "fee": 3557.0
+          }
+        }
+      ],
+      "coverage": "From the trading session after the original predecessor 10-Q through the last close before the next quarterly earnings release.",
+      "first_excluded_release": {
+        "date": "2024-07-15",
+        "accession": "0000950170-24-083381",
+        "acceptance": "2024-07-15T10:44:03Z",
+        "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/release_v1/identity/source_submissions_new/CIK0001364742.json"
+      }
+    },
+    {
+      "start": "2024-08-07",
+      "end": "2024-10-10",
+      "quarterly_prints": [
+        {
+          "published": "2024-05-08",
+          "source": "BLK-predecessor-2024-03-31-10q",
+          "fy": 2024,
+          "q": 1,
+          "quarter": "Q1 2024",
+          "current": {
+            "revenue": 4728.0,
+            "expense": 3035.0,
+            "op": 1693.0,
+            "assets": 10472500.0,
+            "eps": 10.48,
+            "shares": 150.125182,
+            "fee": 3982.0
+          },
+          "prior": {
+            "revenue": 4243.0,
+            "expense": 2805.0,
+            "op": 1438.0,
+            "assets": 9090271.0,
+            "eps": 7.64,
+            "shares": 151.349829,
+            "fee": 3557.0
+          }
+        },
+        {
+          "published": "2024-08-07",
+          "source": "BLK-predecessor-2024-06-30-10q",
+          "fy": 2024,
+          "q": 2,
+          "quarter": "Q2 2024",
+          "current": {
+            "revenue": 4805.0,
+            "expense": 3005.0,
+            "op": 1800.0,
+            "assets": 10645721.0,
+            "eps": 9.99,
+            "shares": 149.657889,
+            "fee": 4039.0
+          },
+          "prior": {
+            "revenue": 4463.0,
+            "expense": 2848.0,
+            "op": 1615.0,
+            "assets": 9425212.0,
+            "eps": 9.06,
+            "shares": 150.739213,
+            "fee": 3729.0
+          }
+        }
+      ],
+      "coverage": "From the trading session after the original predecessor 10-Q through the last close before the next quarterly earnings release.",
+      "first_excluded_release": {
+        "date": "2024-10-11",
+        "accession": "0000950170-24-114208",
+        "acceptance": "2024-10-11T10:24:41Z",
+        "url": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite"
       }
     },
     {

@@ -101,7 +101,7 @@ def build(as_of, facts, raw, spx, engine, out):
         raise ValueError(f'BLK share basis requires split treatment on {as_of}')
     eligible_vintages = [vintage for vintage in facts['history_vintages'] if vintage['published'] <= as_of]
     annual = eligible_vintages[-1]
-    prints = [fact for fact in facts['prints'] if fact['published'] <= as_of]
+    prints = [fact for fact in tranche.get('quarterly_prints', facts['prints']) if fact['published'] <= as_of]
     latest = prints[-1]
     prev = next(fact for fact in reversed(prints[:-1]) if fact['quarter'] != latest['quarter'])
     has_detailed_sources = tranche.get('includes_earnings_exhibits') or tranche.get('recovered_filing_rows')
