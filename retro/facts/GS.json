@@ -1,7 +1,7 @@
 {
   "coverage": "provisional",
   "start": "2008-01-04",
-  "end": "2017-12-29",
+  "end": "2018-12-31",
   "sources": {
     "10-K-2000-02-14": {
       "published": "2000-02-15",
@@ -548,6 +548,45 @@
       "title": "Goldman Sachs Group Inc. (NYSE:GS) Q1 2017 Earnings Conference Call April 18, 2017 9:30 AM ET",
       "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4063131-goldman-sachs-group-gs-on-q1-2017-results-earnings-call-transcript.txt",
       "supports": "We also raised our quarterly dividend to $0.75 per common share from $0.65."
+    },
+    "10-Q-2018-05-04": {
+      "published": "2018-05-04",
+      "title": "Goldman Sachs Form 10-Q filed 2018-05-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312518151188/d535211d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2018-05-04.html",
+      "filed": "2018-05-04",
+      "accepted_utc": "2018-05-03T23:19:58.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "0f3f7c1d5690afafa04e5f8262b460c0ffbb0e417474be8b1120dc0e812d2ec7",
+      "supports": "Original statement document; accepted 2018-05-03 19:19 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2018-08-03": {
+      "published": "2018-08-03",
+      "title": "Goldman Sachs Form 10-Q filed 2018-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312518236920/d352886d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2018-08-03.html",
+      "filed": "2018-08-03",
+      "accepted_utc": "2018-08-02T23:39:19.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "51740046c130ff2e55ff0910bac7ff48e5ee4c0815b3bb76dcb2be1ebede3a8c",
+      "supports": "Original statement document; accepted 2018-08-02 19:39 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2018-11-02": {
+      "published": "2018-11-05",
+      "title": "Goldman Sachs Form 10-Q filed 2018-11-02",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312518317325/d631824d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2018-11-02.html",
+      "filed": "2018-11-02",
+      "accepted_utc": "2018-11-02T21:09:30.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "c9dd5998d9f5c8b7fa6a11360c9631fc80876752c79044be8e55a45d6fd60810",
+      "supports": "Original statement document; accepted 2018-11-02 17:09 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "GS-CALL-2018-04-17": {
+      "published": "2018-04-17",
+      "title": "The Goldman Sachs Group, Inc. (NYSE:GS) Q1 2018 Earnings Conference Call April 17, 2018 9:30 AM ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4163590-goldman-sachs-gs-q1-2018-results-earnings-call-transcript.txt",
+      "supports": "Our Board approved a 7% increase in our quarterly common stock dividend to $0.80 per share beginning in the second quarter."
     }
   },
   "history_vintages": [
@@ -5964,6 +6003,114 @@
         32073,
         30608
       ]
+    },
+    {
+      "published": "2018-05-04",
+      "source": "10-Q-2018-05-04",
+      "fy": 2018,
+      "q": 1,
+      "quarter": "Q1 FY18",
+      "actual": {
+        "net_revenue_m": 10036,
+        "operating_expenses_m": 6617,
+        "compensation_m": 4115,
+        "pretax_income_m": 3419,
+        "tax_expense_m": 587,
+        "diluted_eps": 6.95,
+        "diluted_shares_m": 393.8,
+        "dividends": 0.75,
+        "total_assets_m": 973535,
+        "shareholders_equity_m": 83579
+      },
+      "year_ago": {
+        "net_revenue_m": 8026,
+        "operating_expenses_m": 5487,
+        "compensation_m": 3291,
+        "pretax_income_m": 2539,
+        "tax_expense_m": 284,
+        "diluted_eps": 5.15,
+        "diluted_shares_m": 420.1,
+        "dividends": 0.65,
+        "total_assets_m": 894069,
+        "shareholders_equity_m": 86917
+      },
+      "balance_comparison_source": "10-Q-2017-05-04",
+      "ytd_revenue_m": [
+        10036,
+        8026
+      ]
+    },
+    {
+      "published": "2018-08-03",
+      "source": "10-Q-2018-08-03",
+      "fy": 2018,
+      "q": 2,
+      "quarter": "Q2 FY18",
+      "actual": {
+        "net_revenue_m": 9402,
+        "operating_expenses_m": 6126,
+        "compensation_m": 3466,
+        "pretax_income_m": 3276,
+        "tax_expense_m": 711,
+        "diluted_eps": 5.98,
+        "diluted_shares_m": 392.6,
+        "dividends": 0.8,
+        "total_assets_m": 968610,
+        "shareholders_equity_m": 86599
+      },
+      "year_ago": {
+        "net_revenue_m": 7887,
+        "operating_expenses_m": 5378,
+        "compensation_m": 3233,
+        "pretax_income_m": 2509,
+        "tax_expense_m": 678,
+        "diluted_eps": 3.95,
+        "diluted_shares_m": 413.3,
+        "dividends": 0.75,
+        "total_assets_m": 906518,
+        "shareholders_equity_m": 86675
+      },
+      "balance_comparison_source": "10-Q-2017-08-04",
+      "ytd_revenue_m": [
+        19438,
+        15913
+      ]
+    },
+    {
+      "published": "2018-11-05",
+      "source": "10-Q-2018-11-02",
+      "fy": 2018,
+      "q": 3,
+      "quarter": "Q3 FY18",
+      "actual": {
+        "net_revenue_m": 8646,
+        "operating_expenses_m": 5568,
+        "compensation_m": 3091,
+        "pretax_income_m": 3078,
+        "tax_expense_m": 554,
+        "diluted_eps": 6.28,
+        "diluted_shares_m": 390.5,
+        "dividends": 0.8,
+        "total_assets_m": 957190,
+        "shareholders_equity_m": 86762
+      },
+      "year_ago": {
+        "net_revenue_m": 8326,
+        "operating_expenses_m": 5350,
+        "compensation_m": 3172,
+        "pretax_income_m": 2976,
+        "tax_expense_m": 848,
+        "diluted_eps": 5.02,
+        "diluted_shares_m": 405.7,
+        "dividends": 0.75,
+        "total_assets_m": 930132,
+        "shareholders_equity_m": 86292
+      },
+      "balance_comparison_source": "10-Q-2017-11-03",
+      "ytd_revenue_m": [
+        28084,
+        24239
+      ]
     }
   ],
   "earnings_calendar": [
@@ -7061,6 +7208,58 @@
         "issuer_quarter_tax_legislation_expense_usd_m": 4400
       },
       "dividend_action_evidence": null
+    },
+    {
+      "published": "2018-04-17",
+      "ticker": "GS",
+      "fiscal_year": "2018",
+      "quarter": "1",
+      "call_date": "2018-04-17",
+      "call_time_et": "09:30",
+      "stated_timezone": "ET",
+      "transcript_header": "The Goldman Sachs Group, Inc. (NYSE:GS) Q1 2018 Earnings Conference Call April 17, 2018 9:30 AM ET",
+      "pinned_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4163590-goldman-sachs-gs-q1-2018-results-earnings-call-transcript.txt",
+      "source_type": "archived earnings-call transcript header",
+      "period_note": ""
+    },
+    {
+      "published": "2018-07-17",
+      "ticker": "GS",
+      "fiscal_year": "2018",
+      "quarter": "2",
+      "call_date": "2018-07-17",
+      "call_time_et": "09:30",
+      "stated_timezone": "ET",
+      "transcript_header": "Goldman Sachs Group Inc. (NYSE:GS) Q2 2018 Earnings Conference Call July 17, 2018 9:30 AM ET",
+      "pinned_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4187876-goldman-sachs-group-inc-gs-management-on-q2-2018-results-earnings-call-transcript.txt",
+      "source_type": "archived earnings-call transcript header",
+      "period_note": ""
+    },
+    {
+      "published": "2018-10-16",
+      "ticker": "GS",
+      "fiscal_year": "2018",
+      "quarter": "3",
+      "call_date": "2018-10-16",
+      "call_time_et": "09:30",
+      "stated_timezone": "ET",
+      "transcript_header": "Goldman Sachs Group Inc. (NYSE:GS) Q3 2018 Earnings Conference Call October 16, 2018 9:30 AM ET",
+      "pinned_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4212635-goldman-sachs-groups-gs-management-on-q3-2018-results-earnings-call-transcript.txt",
+      "source_type": "archived earnings-call transcript header",
+      "period_note": ""
+    },
+    {
+      "published": "2019-01-16",
+      "ticker": "GS",
+      "fiscal_year": "2018",
+      "quarter": "4",
+      "call_date": "2019-01-16",
+      "call_time_et": "09:30",
+      "stated_timezone": "ET",
+      "transcript_header": "Goldman Sachs Group, Inc. (NYSE:GS) Q4 2018 Earnings Conference Call January 16, 2019 9:30 AM ET",
+      "pinned_source": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4233789-goldman-sachs-group-inc-gs-ceo-david-solomon-on-q4-2018-results-earnings-call-transcript.txt",
+      "source_type": "archived earnings-call transcript header",
+      "period_note": ""
     }
   ],
   "calibration": [
@@ -7329,6 +7528,11 @@
       "published": "2017-04-18",
       "source": "GS-CALL-2017-04-18",
       "quarterly_rate": 0.75
+    },
+    {
+      "published": "2018-04-17",
+      "source": "GS-CALL-2018-04-17",
+      "quarterly_rate": 0.8
     }
   ],
   "business_sources": [
