@@ -72,7 +72,7 @@ def history(vintages, sources, filing):
     }
 
 
-def print_record(filing):
+def print_record(filing, comparison_columns=(0, 1, 4)):
     if reporting_period := filing.get('period_end'):
         fy = int(reporting_period[:4])
         q = {'03': 1, '06': 2, '09': 3, '12': 4}[reporting_period[5:7]]
@@ -83,7 +83,7 @@ def print_record(filing):
         fy = int(filing['filed_date'][:4])
         q = {'05': 1, '08': 2, '11': 3}[filing['filed_date'][5:7]]
     table = filing['tables']['quarterly']
-    latest, prev, year_ago = [column(table, n) for n in (0, 1, 4)]
+    latest, prev, year_ago = [column(table, n) for n in comparison_columns]
     raw = {}
     for key in ('revenue', 'provision', 'expense', 'pretax', 'npa', 'loans'):
         raw[f'{key}_m'] = latest[key]

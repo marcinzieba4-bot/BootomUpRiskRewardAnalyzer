@@ -19,11 +19,12 @@ FACTS = HERE / "facts" / "BAC.json"
 ENGINE = HERE / "templates" / "bac_engine.py.tmpl"
 SYMBOL = "BAC"
 DRAFT_START = "2008-01-01"
-DRAFT_END = "2019-04-26"
+DRAFT_END = "2024-12-31"
 
 
-def provisional_through(facts):
-    return min(DRAFT_END, facts.get("provisional_through", "2018-12-31"))
+def provisional_ranges(facts):
+    prefix = (DRAFT_START, facts.get("provisional_through", "2018-12-31"))
+    return [(lo, min(hi, DRAFT_END)) for lo, hi in facts.get("provisional_ranges", [prefix])]
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -44,8 +45,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # All draft filings already use the post-split share basis.
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p, as_of)
-    if not facts.get("draft") or not (DRAFT_START <= as_of <= provisional_through(facts)):
-        sys.exit(f"The evidence-limited BAC draft stops at {provisional_through(facts)}")
+    if not facts.get("draft") or not any(lo <= as_of <= hi for lo, hi in provisional_ranges(facts)):
+        sys.exit(f"{as_of}: outside the evidence-limited BAC draft ranges")
     thresholds = rule_t(facts["rule_t"])
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -97,7 +98,9 @@ def build(as_of, facts, raw, spx, engine, out):
                        ", FY".join(f"{y % 100:02d}" for y in range(last_fy + 1, cur_fy)) + " excluded)") if cur_fy > last_fy + 1 else eps_label
     # The latest complete quarterly filing supplies the provisional growth comparison.
     fwd = [latest["sales_pct"]] * 2
-    fwd_label = f"{latest['quarter']} filed revenue growth (draft guidance unavailable)"
+    exhibit_print = latest.get("source_kind") == "earnings exhibit"
+    growth_basis = "reported" if exhibit_print else "filed"
+    fwd_label = f"{latest['quarter']} {growth_basis} revenue growth (draft guidance unavailable)"
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
     guide_text = f"{next_q}: interim draft uses reported revenue growth; releases and guidance are not complete"
     cat3 = "(3) Revenue guidance not yet verified in the point-in-time release set"
@@ -156,6 +159,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if same_day:
         assert "before the open" in same_day[-1].get("release_time", ""), (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+        if exhibit_print:
+            tag = f"(first eligible session after the {latest['quarter']} exhibit)"
 
     if as_of >= "2019-01-01" and release and release["published"] > latest["published"]:
         tag = f"({release['quarter']} EPS available; {latest['quarter']} operating table retained)"
@@ -187,6 +192,7 @@ def build(as_of, facts, raw, spx, engine, out):
     cap_period = capital["quarter"] if capital else latest["quarter"]
     cap = latest.get("capital_label", "Tier 1 capital ratio")      # (2015-2017) the CET1 ratio (fully phased-in) once Tier 1 leaves
     cash_return = f"dividend {dividend_note}; {cap} {cap_value:.2f}% at the end of {cap_period}"
+    source_scope = "original dated earnings exhibits" if exhibit_print else "filing-only sources"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -205,7 +211,7 @@ TICKER      = "BAC"
 COMPANY     = {R(company)}
 AS_OF       = "{as_of}"
 PRICE_DATE  = "{as_of}"
-METHODOLOGY = ("INTERNAL DRAFT: filing-only sources, release inventory incomplete; house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs "
+METHODOLOGY = ("INTERNAL DRAFT: {source_scope}, release inventory incomplete; house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs "
                "derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, "
                "nonperforming-asset and pre-tax margin signals with Bank of America's rule-T thresholds")
 SOURCES = {json.dumps(sources, ensure_ascii=False, indent=4)}
@@ -299,14 +305,17 @@ def main():
         engine = fh.read()
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
-    if a.weekly:
-        dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["release_evidence"])
     if not a.provisional or a.out.resolve().is_relative_to(ROOT):
         ap.error("use --provisional and --out outside the repository")
-    if not facts.get("draft") or any(not DRAFT_START <= d <= provisional_through(facts) for d in dates):
-        ap.error(f"The evidence-limited BAC draft stops at {provisional_through(facts)}")
-    if a.weekly and a.weekly[1] > provisional_through(facts):
-        ap.error(f"The requested weekly range exceeds {provisional_through(facts)}")
+    ranges = provisional_ranges(facts)
+    if not facts.get("draft") or any(not any(lo <= d <= hi for lo, hi in ranges) for d in dates):
+        ap.error(f"Requested date outside the evidence-limited BAC draft ranges {ranges}")
+    if a.weekly:
+        start, end = a.weekly
+        if not any(lo <= start <= end <= hi for lo, hi in ranges):
+            ap.error(f"Requested weekly range outside the evidence-limited BAC draft ranges {ranges}")
+        release_dates = [{**p, "published": p.get("release_date", p["published"])} for p in facts["release_evidence"]]
+        dates += weekly_dates(start, end, sorted(raw), release_dates)
     for d in sorted(set(dates)):
         tag, q, stage = build(d, facts, raw, spx, engine, a.out)
         print(f"{d}  {tag:<45}  latest print {q:<8}  theme evidence: {stage}")
