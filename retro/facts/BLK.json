@@ -1,6 +1,6 @@
 {
   "ticker": "BLK",
-  "batch": "2008-2013 reduced-data draft",
+  "batch": "2008-2017 reduced-data draft",
   "publication_rule": "First trading day strictly after filing. The 8-K release inventory is unavailable.",
   "earnings_calendar": [
     {
@@ -179,6 +179,118 @@
       "quarter": "Q3 2013",
       "time": "08:30 ET",
       "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/1748542-blackrock-management-discusses-q3-2013-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2014-01-16",
+      "quarter": "Q4 2013",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/1949731-blackrock-management-discusses-q4-2013-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2014-04-17",
+      "quarter": "Q1 2014",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/2147703-blackrocks-ceo-discusses-q1-2014-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2014-07-16",
+      "quarter": "Q2 2014",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/2318675-blackrocks-blk-ceo-larry-fink-on-q2-2014-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2014-10-15",
+      "quarter": "Q3 2014",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/2565055-blackrocks-blk-ceo-laurence-fink-on-q3-2014-earnings-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2015-01-15",
+      "quarter": "Q4 2014",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/2825196-blackrocks-blk-ceo-larry-fink-on-q4-2014-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2015-04-16",
+      "quarter": "Q1 2015",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3075626-blackrocks-blk-ceo-laurence-fink-on-q1-2015-earnings-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2015-07-15",
+      "quarter": "Q2 2015",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3328225-blackrock-blk-laurence-douglas-fink-on-q2-2015-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2015-10-14",
+      "quarter": "Q3 2015",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3572556-blackrock-blk-ceo-laurence-douglas-fink-on-q3-2015-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2016-01-15",
+      "quarter": "Q4 2015",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3813686-blackrock-blk-ceo-laurence-douglas-fink-on-q4-2015-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2016-04-14",
+      "quarter": "Q1 2016",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3965176-blackrocks-blk-ceo-laurence-d-fink-on-q1-2016-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2016-07-14",
+      "quarter": "Q2 2016",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3988514-blackrocks-blk-ceo-laurence-d-fink-on-q2-2016-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2016-10-18",
+      "quarter": "Q3 2016",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4012948-blackrocks-blk-ceo-laurence-fink-on-q3-2016-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2017-01-13",
+      "quarter": "Q4 2016",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4036742-blackrocks-blk-ceo-laurence-d-fink-on-q4-2016-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2017-04-19",
+      "quarter": "Q1 2017",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4063419-blackrocks-blk-ceo-laurence-fink-on-q1-2017-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2017-07-17",
+      "quarter": "Q2 2017",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4088196-blackrocks-blk-ceo-laurence-fink-on-q2-2017-results-earnings-call-transcript.txt",
+      "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
+    },
+    {
+      "published": "2017-10-11",
+      "quarter": "Q3 2017",
+      "time": "08:30 ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4112984-blackrocks-blk-ceo-laurence-fink-on-q3-2017-results-earnings-call-transcript.txt",
       "supports": "Earnings-call time for the weekly schedule. First-public release time remains unverified."
     }
   ],
@@ -395,6 +507,164 @@
       "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2013-11-08.html",
       "supports": "As-filed financial rows, as detailed in the fact sheet",
       "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312513434891/0001193125-13-434891-index.htm"
+    },
+    "BLK-2014-02-28": {
+      "published": "2014-03-03",
+      "filing_date": "2014-02-28",
+      "title": "BlackRock Form 10-K, filed 2014-02-28",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2014-02-28.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312514076587/0001193125-14-076587-index.htm"
+    },
+    "BLK-2014-05-09": {
+      "published": "2014-05-12",
+      "filing_date": "2014-05-09",
+      "title": "BlackRock Form 10-Q, filed 2014-05-09",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2014-05-09.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312514192207/0001193125-14-192207-index.htm"
+    },
+    "BLK-2014-08-08": {
+      "published": "2014-08-11",
+      "filing_date": "2014-08-08",
+      "title": "BlackRock Form 10-Q, filed 2014-08-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2014-08-08.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312514302181/0001193125-14-302181-index.htm"
+    },
+    "BLK-2014-11-07": {
+      "published": "2014-11-10",
+      "filing_date": "2014-11-07",
+      "title": "BlackRock Form 10-Q, filed 2014-11-07",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2014-11-07.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312514403120/0001193125-14-403120-index.htm"
+    },
+    "BLK-2015-02-27": {
+      "published": "2015-03-02",
+      "filing_date": "2015-02-27",
+      "title": "BlackRock Form 10-K, filed 2015-02-27",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2015-02-27.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312515069955/0001193125-15-069955-index.htm"
+    },
+    "BLK-2015-05-08": {
+      "published": "2015-05-11",
+      "filing_date": "2015-05-08",
+      "title": "BlackRock Form 10-Q, filed 2015-05-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2015-05-08.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312515179094/0001193125-15-179094-index.htm"
+    },
+    "BLK-2015-08-07": {
+      "published": "2015-08-10",
+      "filing_date": "2015-08-07",
+      "title": "BlackRock Form 10-Q, filed 2015-08-07",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2015-08-07.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312515283171/0001193125-15-283171-index.htm"
+    },
+    "BLK-2015-11-06": {
+      "published": "2015-11-09",
+      "filing_date": "2015-11-06",
+      "title": "BlackRock Form 10-Q, filed 2015-11-06",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2015-11-06.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459015009883/0001564590-15-009883-index.htm"
+    },
+    "BLK-2016-02-26": {
+      "published": "2016-02-29",
+      "filing_date": "2016-02-26",
+      "title": "BlackRock Form 10-K, filed 2016-02-26",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2016-02-26.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459016013511/0001564590-16-013511-index.htm"
+    },
+    "BLK-2016-05-10": {
+      "published": "2016-05-11",
+      "filing_date": "2016-05-10",
+      "title": "BlackRock Form 10-Q, filed 2016-05-10",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2016-05-10.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459016018688/0001564590-16-018688-index.htm"
+    },
+    "BLK-2016-08-08": {
+      "published": "2016-08-09",
+      "filing_date": "2016-08-08",
+      "title": "BlackRock Form 10-Q, filed 2016-08-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2016-08-08.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459016023209/0001564590-16-023209-index.htm"
+    },
+    "BLK-2016-11-08": {
+      "published": "2016-11-09",
+      "filing_date": "2016-11-08",
+      "title": "BlackRock Form 10-Q, filed 2016-11-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2016-11-08.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459016028171/0001564590-16-028171-index.htm"
+    },
+    "BLK-2017-02-28": {
+      "published": "2017-03-01",
+      "filing_date": "2017-02-28",
+      "title": "BlackRock Form 10-K, filed 2017-02-28",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2017-02-28.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459017002816/0001564590-17-002816-index.htm"
+    },
+    "BLK-2017-05-09": {
+      "published": "2017-05-10",
+      "filing_date": "2017-05-09",
+      "title": "BlackRock Form 10-Q, filed 2017-05-09",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2017-05-09.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459017009686/0001564590-17-009686-index.htm"
+    },
+    "BLK-2017-08-08": {
+      "published": "2017-08-09",
+      "filing_date": "2017-08-08",
+      "title": "BlackRock Form 10-Q, filed 2017-08-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2017-08-08.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459017016394/0001564590-17-016394-index.htm"
+    },
+    "BLK-2017-11-08": {
+      "published": "2017-11-09",
+      "filing_date": "2017-11-08",
+      "title": "BlackRock Form 10-Q, filed 2017-11-08",
+      "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2017-11-08.html",
+      "supports": "As-filed financial rows, as detailed in the fact sheet",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000156459017022570/0001564590-17-022570-index.htm"
+    },
+    "BLK-8K-2015-01-15": {
+      "published": "2015-01-15",
+      "filing_date": "2015-01-15",
+      "acceptance_time_et": "09:17:07",
+      "title": "BlackRock 8-K Exhibit 99.1, filed 2015-01-15",
+      "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2015/003/BLK_0001364742_EX991_20150115_EX-99_excerpt.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312515011428/0001193125-15-011428-index.htm",
+      "archive_metadata": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2015/003/BLK_0001364742_EX991_20150115_EX-99_metadata.json",
+      "supports": "Declared quarterly dividend only. The archived exhibit omits the original financial tables."
+    },
+    "BLK-8K-2016-01-15": {
+      "published": "2016-01-15",
+      "filing_date": "2016-01-15",
+      "acceptance_time_et": "08:51:32",
+      "title": "BlackRock 8-K Exhibit 99.1, filed 2016-01-15",
+      "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2016/004/BLK_0001364742_EX991_20160115_EX-99_excerpt.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312516430525/0001193125-16-430525-index.htm",
+      "archive_metadata": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2016/004/BLK_0001364742_EX991_20160115_EX-99_metadata.json",
+      "supports": "Declared quarterly dividend only. The archived exhibit omits the original financial tables."
+    },
+    "BLK-8K-2017-01-13": {
+      "published": "2017-01-13",
+      "filing_date": "2017-01-13",
+      "acceptance_time_et": "09:21:04",
+      "title": "BlackRock 8-K Exhibit 99.1, filed 2017-01-13",
+      "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2017/004/BLK_0001364742_EX991_20170113_EX-99_excerpt.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312517009387/0001193125-17-009387-index.htm",
+      "archive_metadata": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2017/004/BLK_0001364742_EX991_20170113_EX-99_metadata.json",
+      "supports": "Declared quarterly dividend only. The archived exhibit omits the original financial tables."
     }
   },
   "history_vintages": [
@@ -1095,6 +1365,648 @@
           "fee": 8535.0,
           "shares": 178.017679,
           "shares_source": "BLK-2013-03-01"
+        }
+      }
+    },
+    {
+      "published": "2014-03-03",
+      "source": "BLK-2014-02-28",
+      "year": 2013,
+      "tax_rate": 0.25723634533098416,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2014-02-28",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2014-02-28",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2014-02-28",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2014-02-28",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2014-02-28"
+        }
+      }
+    },
+    {
+      "published": "2015-03-02",
+      "source": "BLK-2015-02-27",
+      "year": 2014,
+      "tax_rate": 0.2573378839590444,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2015-02-27",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2015-02-27",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2015-02-27",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2015-02-27",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2015-02-27"
+        }
+      }
+    },
+    {
+      "published": "2016-02-29",
+      "source": "BLK-2016-02-26",
+      "year": 2015,
+      "tax_rate": 0.27162103433289875,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2016-02-26",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2016-02-26",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2015": {
+          "revenue": 11401.0,
+          "expense": 6737.0,
+          "op": 4664.0,
+          "eps": 19.79,
+          "assets": 4645412.0,
+          "source": "BLK-2016-02-26",
+          "fee": 10461.0,
+          "shares": 169.038571,
+          "shares_source": "BLK-2016-02-26"
+        }
+      }
+    },
+    {
+      "published": "2017-03-01",
+      "source": "BLK-2017-02-28",
+      "year": 2016,
+      "tax_rate": 0.289237668161435,
+      "years": {
+        "2001": {
+          "revenue": 533.144,
+          "expense": 362.968,
+          "op": 170.176,
+          "eps": 1.65,
+          "assets": 238584.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2002": {
+          "revenue": 576.977,
+          "expense": 361.838,
+          "op": 215.139,
+          "fee": 519.165,
+          "eps": 2.04,
+          "assets": 272841.0,
+          "source": "BLK-2007-03-13"
+        },
+        "2003": {
+          "revenue": 598.212,
+          "expense": 369.936,
+          "op": 228.276,
+          "fee": 528.692,
+          "eps": 2.36,
+          "assets": 309356.0,
+          "source": "BLK-2008-02-28"
+        },
+        "2004": {
+          "revenue": 725.0,
+          "expense": 560.0,
+          "op": 165.0,
+          "fee": 634.0,
+          "eps": 2.17,
+          "assets": 341760.0,
+          "source": "BLK-2009-03-02",
+          "shares": 65.960473,
+          "shares_source": "BLK-2007-03-13"
+        },
+        "2005": {
+          "revenue": 1191.0,
+          "expense": 850.0,
+          "op": 341.0,
+          "fee": 1018.0,
+          "eps": 3.45,
+          "assets": 452682.0,
+          "source": "BLK-2010-03-10",
+          "shares": 66.875149,
+          "shares_source": "BLK-2008-02-28"
+        },
+        "2006": {
+          "revenue": 2098.0,
+          "expense": 1626.0,
+          "op": 472.0,
+          "fee": 1841.0,
+          "eps": 3.83,
+          "assets": 1124627.0,
+          "source": "BLK-2011-02-28",
+          "shares": 83.358394,
+          "shares_source": "BLK-2009-03-02"
+        },
+        "2007": {
+          "revenue": 4845.0,
+          "expense": 3551.0,
+          "op": 1294.0,
+          "fee": 4387.0,
+          "eps": 7.37,
+          "assets": 1356644.0,
+          "source": "BLK-2012-02-28",
+          "shares": 131.378061,
+          "shares_source": "BLK-2010-03-10"
+        },
+        "2008": {
+          "revenue": 5064.0,
+          "expense": 3471.0,
+          "op": 1593.0,
+          "fee": 4434.0,
+          "eps": 5.78,
+          "assets": 1307151.0,
+          "source": "BLK-2013-03-01",
+          "shares": 131.376517,
+          "shares_source": "BLK-2011-02-28"
+        },
+        "2009": {
+          "revenue": 4700.0,
+          "expense": 3422.0,
+          "op": 1278.0,
+          "eps": 6.11,
+          "assets": 3346256.0,
+          "source": "BLK-2014-02-28",
+          "fee": 4028.0,
+          "shares": 139.481449,
+          "shares_source": "BLK-2012-02-28"
+        },
+        "2010": {
+          "revenue": 8612.0,
+          "expense": 5614.0,
+          "op": 2998.0,
+          "eps": 10.55,
+          "assets": 3560968.0,
+          "source": "BLK-2015-02-27",
+          "fee": 7830.0,
+          "shares": 192.692047,
+          "shares_source": "BLK-2013-03-01"
+        },
+        "2011": {
+          "revenue": 9081.0,
+          "expense": 5832.0,
+          "op": 3249.0,
+          "eps": 12.37,
+          "assets": 3512681.0,
+          "source": "BLK-2016-02-26",
+          "fee": 8267.0,
+          "shares": 187.11641,
+          "shares_source": "BLK-2014-02-28"
+        },
+        "2012": {
+          "revenue": 9337.0,
+          "expense": 5813.0,
+          "op": 3524.0,
+          "eps": 13.79,
+          "assets": 3791588.0,
+          "source": "BLK-2017-02-28",
+          "fee": 8535.0,
+          "shares": 178.017679,
+          "shares_source": "BLK-2015-02-27"
+        },
+        "2013": {
+          "revenue": 10180.0,
+          "expense": 6323.0,
+          "op": 3857.0,
+          "eps": 16.87,
+          "assets": 4324088.0,
+          "source": "BLK-2017-02-28",
+          "fee": 9300.0,
+          "shares": 173.828902,
+          "shares_source": "BLK-2016-02-26"
+        },
+        "2014": {
+          "revenue": 11081.0,
+          "expense": 6607.0,
+          "op": 4474.0,
+          "eps": 19.25,
+          "assets": 4651895.0,
+          "source": "BLK-2017-02-28",
+          "fee": 10139.0,
+          "shares": 171.112261,
+          "shares_source": "BLK-2017-02-28"
+        },
+        "2015": {
+          "revenue": 11401.0,
+          "expense": 6737.0,
+          "op": 4664.0,
+          "eps": 19.79,
+          "assets": 4645412.0,
+          "source": "BLK-2017-02-28",
+          "fee": 10461.0,
+          "shares": 169.038571,
+          "shares_source": "BLK-2017-02-28"
+        },
+        "2016": {
+          "revenue": 11155.0,
+          "expense": 6585.0,
+          "op": 4570.0,
+          "eps": 19.04,
+          "assets": 5147852.0,
+          "source": "BLK-2017-02-28",
+          "fee": 10175.0,
+          "shares": 166.579752,
+          "shares_source": "BLK-2017-02-28"
         }
       }
     }
@@ -1813,6 +2725,446 @@
         "assets": 3673274.0,
         "source": "BLK-2013-11-08"
       }
+    },
+    {
+      "published": "2014-03-03",
+      "source": "BLK-2014-02-28",
+      "fy": 2013,
+      "q": 4,
+      "quarter": "Q4 2013",
+      "current": {
+        "revenue": 2777.0,
+        "expense": 1644.0,
+        "op": 1133.0,
+        "fee": 2548.0,
+        "eps": 4.86,
+        "shares": 172.999529,
+        "assets": 4324088.0,
+        "source": "BLK-2014-02-28",
+        "fee_source": "BLK-2013-11-08"
+      },
+      "prior": {
+        "revenue": 2539.0,
+        "expense": 1534.0,
+        "op": 1005.0,
+        "fee": 2320.0,
+        "eps": 3.93,
+        "shares": 175.176037,
+        "assets": 3791588.0,
+        "source": "BLK-2014-02-28",
+        "fee_source": "BLK-2013-11-08"
+      }
+    },
+    {
+      "published": "2014-05-12",
+      "source": "BLK-2014-05-09",
+      "fy": 2014,
+      "q": 1,
+      "quarter": "Q1 2014",
+      "current": {
+        "revenue": 2670.0,
+        "expense": 1619.0,
+        "op": 1051.0,
+        "fee": 2449.0,
+        "eps": 4.4,
+        "shares": 171.933803,
+        "assets": 4400925.0,
+        "source": "BLK-2014-05-09"
+      },
+      "prior": {
+        "revenue": 2449.0,
+        "expense": 1540.0,
+        "op": 909.0,
+        "fee": 2237.0,
+        "eps": 3.62,
+        "shares": 174.561132,
+        "assets": 3936409.0,
+        "source": "BLK-2014-05-09"
+      }
+    },
+    {
+      "published": "2014-08-11",
+      "source": "BLK-2014-08-08",
+      "fy": 2014,
+      "q": 2,
+      "quarter": "Q2 2014",
+      "current": {
+        "revenue": 2778.0,
+        "expense": 1656.0,
+        "op": 1122.0,
+        "fee": 2549.0,
+        "eps": 4.72,
+        "shares": 171.150153,
+        "assets": 4593612.0,
+        "source": "BLK-2014-08-08"
+      },
+      "prior": {
+        "revenue": 2482.0,
+        "expense": 1633.0,
+        "op": 849.0,
+        "fee": 2266.0,
+        "eps": 4.19,
+        "shares": 173.873583,
+        "assets": 3857007.0,
+        "source": "BLK-2014-08-08"
+      }
+    },
+    {
+      "published": "2014-11-10",
+      "source": "BLK-2014-11-07",
+      "fy": 2014,
+      "q": 3,
+      "quarter": "Q3 2014",
+      "current": {
+        "revenue": 2849.0,
+        "expense": 1692.0,
+        "op": 1157.0,
+        "fee": 2601.0,
+        "eps": 5.37,
+        "shares": 170.778766,
+        "assets": 4524575.0,
+        "source": "BLK-2014-11-07"
+      },
+      "prior": {
+        "revenue": 2472.0,
+        "expense": 1506.0,
+        "op": 966.0,
+        "fee": 2249.0,
+        "eps": 4.21,
+        "shares": 173.371508,
+        "assets": 4096356.0,
+        "source": "BLK-2014-11-07"
+      }
+    },
+    {
+      "published": "2015-03-02",
+      "source": "BLK-2015-02-27",
+      "fy": 2014,
+      "q": 4,
+      "quarter": "Q4 2014",
+      "current": {
+        "revenue": 2784.0,
+        "expense": 1640.0,
+        "op": 1144.0,
+        "fee": 2540.0,
+        "eps": 4.77,
+        "shares": 170.367445,
+        "assets": 4651895.0,
+        "source": "BLK-2015-02-27",
+        "fee_source": "BLK-2014-11-07"
+      },
+      "prior": {
+        "revenue": 2777.0,
+        "expense": 1644.0,
+        "op": 1133.0,
+        "fee": 2548.0,
+        "eps": 4.86,
+        "shares": 172.999529,
+        "assets": 4324088.0,
+        "source": "BLK-2015-02-27",
+        "fee_source": "BLK-2014-11-07"
+      }
+    },
+    {
+      "published": "2015-05-11",
+      "source": "BLK-2015-05-08",
+      "fy": 2015,
+      "q": 1,
+      "quarter": "Q1 2015",
+      "current": {
+        "revenue": 2723.0,
+        "expense": 1656.0,
+        "op": 1067.0,
+        "fee": 2498.0,
+        "eps": 4.84,
+        "shares": 169.723167,
+        "assets": 4774192.0,
+        "source": "BLK-2015-05-08"
+      },
+      "prior": {
+        "revenue": 2670.0,
+        "expense": 1619.0,
+        "op": 1051.0,
+        "fee": 2449.0,
+        "eps": 4.4,
+        "shares": 171.933803,
+        "assets": 4400925.0,
+        "source": "BLK-2015-05-08"
+      }
+    },
+    {
+      "published": "2015-08-10",
+      "source": "BLK-2015-08-07",
+      "fy": 2015,
+      "q": 2,
+      "quarter": "Q2 2015",
+      "current": {
+        "revenue": 2905.0,
+        "expense": 1667.0,
+        "op": 1238.0,
+        "fee": 2670.0,
+        "eps": 4.84,
+        "shares": 169.114759,
+        "assets": 4721294.0,
+        "source": "BLK-2015-08-07"
+      },
+      "prior": {
+        "revenue": 2778.0,
+        "expense": 1656.0,
+        "op": 1122.0,
+        "fee": 2549.0,
+        "eps": 4.72,
+        "shares": 171.150153,
+        "assets": 4593612.0,
+        "source": "BLK-2015-08-07"
+      }
+    },
+    {
+      "published": "2015-11-09",
+      "source": "BLK-2015-11-06",
+      "fy": 2015,
+      "q": 3,
+      "quarter": "Q3 2015",
+      "current": {
+        "revenue": 2910.0,
+        "expense": 1688.0,
+        "op": 1222.0,
+        "fee": 2664.0,
+        "eps": 5.0,
+        "shares": 168.665303,
+        "assets": 4505721.0,
+        "source": "BLK-2015-11-06"
+      },
+      "prior": {
+        "revenue": 2849.0,
+        "expense": 1692.0,
+        "op": 1157.0,
+        "fee": 2601.0,
+        "eps": 5.37,
+        "shares": 170.778766,
+        "assets": 4524575.0,
+        "source": "BLK-2015-11-06"
+      }
+    },
+    {
+      "published": "2016-02-29",
+      "source": "BLK-2016-02-26",
+      "fy": 2015,
+      "q": 4,
+      "quarter": "Q4 2015",
+      "current": {
+        "revenue": 2863.0,
+        "expense": 1726.0,
+        "op": 1137.0,
+        "fee": 2629.0,
+        "eps": 5.11,
+        "shares": 168.632558,
+        "assets": 4645412.0,
+        "source": "BLK-2016-02-26",
+        "fee_source": "BLK-2015-11-06"
+      },
+      "prior": {
+        "revenue": 2784.0,
+        "expense": 1640.0,
+        "op": 1144.0,
+        "fee": 2540.0,
+        "eps": 4.77,
+        "shares": 170.367445,
+        "assets": 4651895.0,
+        "source": "BLK-2016-02-26",
+        "fee_source": "BLK-2015-11-06"
+      }
+    },
+    {
+      "published": "2016-05-11",
+      "source": "BLK-2016-05-10",
+      "fy": 2016,
+      "q": 1,
+      "quarter": "Q1 2016",
+      "current": {
+        "revenue": 2624.0,
+        "expense": 1661.0,
+        "op": 963.0,
+        "fee": 2393.0,
+        "eps": 3.92,
+        "shares": 167.398938,
+        "assets": 4737165.0,
+        "source": "BLK-2016-05-10"
+      },
+      "prior": {
+        "revenue": 2723.0,
+        "expense": 1656.0,
+        "op": 1067.0,
+        "fee": 2498.0,
+        "eps": 4.84,
+        "shares": 169.723167,
+        "assets": 4774192.0,
+        "source": "BLK-2016-05-10"
+      }
+    },
+    {
+      "published": "2016-08-09",
+      "source": "BLK-2016-08-08",
+      "fy": 2016,
+      "q": 2,
+      "quarter": "Q2 2016",
+      "current": {
+        "revenue": 2804.0,
+        "expense": 1631.0,
+        "op": 1173.0,
+        "fee": 2563.0,
+        "eps": 4.73,
+        "shares": 166.63929,
+        "assets": 4890121.0,
+        "source": "BLK-2016-08-08"
+      },
+      "prior": {
+        "revenue": 2905.0,
+        "expense": 1667.0,
+        "op": 1238.0,
+        "fee": 2670.0,
+        "eps": 4.84,
+        "shares": 169.114759,
+        "assets": 4721294.0,
+        "source": "BLK-2016-08-08"
+      }
+    },
+    {
+      "published": "2016-11-09",
+      "source": "BLK-2016-11-08",
+      "fy": 2016,
+      "q": 3,
+      "quarter": "Q3 2016",
+      "current": {
+        "revenue": 2837.0,
+        "expense": 1628.0,
+        "op": 1209.0,
+        "fee": 2604.0,
+        "eps": 5.26,
+        "shares": 166.256598,
+        "assets": 5117421.0,
+        "source": "BLK-2016-11-08"
+      },
+      "prior": {
+        "revenue": 2910.0,
+        "expense": 1688.0,
+        "op": 1222.0,
+        "fee": 2664.0,
+        "eps": 5.0,
+        "shares": 168.665303,
+        "assets": 4505721.0,
+        "source": "BLK-2016-11-08"
+      }
+    },
+    {
+      "published": "2017-03-01",
+      "source": "BLK-2017-02-28",
+      "fy": 2016,
+      "q": 4,
+      "quarter": "Q4 2016",
+      "current": {
+        "revenue": 2890.0,
+        "expense": 1665.0,
+        "op": 1225.0,
+        "fee": 2615.0,
+        "eps": 5.13,
+        "shares": 165.854167,
+        "assets": 5147852.0,
+        "source": "BLK-2017-02-28",
+        "fee_source": "BLK-2016-11-08"
+      },
+      "prior": {
+        "revenue": 2863.0,
+        "expense": 1726.0,
+        "op": 1137.0,
+        "fee": 2629.0,
+        "eps": 5.11,
+        "shares": 168.632558,
+        "assets": 4645412.0,
+        "source": "BLK-2017-02-28",
+        "fee_source": "BLK-2016-11-08"
+      }
+    },
+    {
+      "published": "2017-05-10",
+      "source": "BLK-2017-05-09",
+      "fy": 2017,
+      "q": 1,
+      "quarter": "Q1 2017",
+      "current": {
+        "revenue": 2824.0,
+        "expense": 1677.0,
+        "op": 1147.0,
+        "fee": 2600.0,
+        "eps": 5.23,
+        "shares": 164.856183,
+        "assets": 5420477.0,
+        "source": "BLK-2017-05-09"
+      },
+      "prior": {
+        "revenue": 2624.0,
+        "expense": 1661.0,
+        "op": 963.0,
+        "fee": 2393.0,
+        "eps": 3.92,
+        "shares": 167.398938,
+        "assets": 4737165.0,
+        "source": "BLK-2017-05-09"
+      }
+    },
+    {
+      "published": "2017-08-09",
+      "source": "BLK-2017-08-08",
+      "fy": 2017,
+      "q": 2,
+      "quarter": "Q2 2017",
+      "current": {
+        "revenue": 2965.0,
+        "expense": 1723.0,
+        "op": 1242.0,
+        "fee": 2723.0,
+        "eps": 5.22,
+        "shares": 164.149861,
+        "assets": 5689273.0,
+        "source": "BLK-2017-08-08"
+      },
+      "prior": {
+        "revenue": 2804.0,
+        "expense": 1631.0,
+        "op": 1173.0,
+        "fee": 2563.0,
+        "eps": 4.73,
+        "shares": 166.63929,
+        "assets": 4890121.0,
+        "source": "BLK-2017-08-08"
+      }
+    },
+    {
+      "published": "2017-11-09",
+      "source": "BLK-2017-11-08",
+      "fy": 2017,
+      "q": 3,
+      "quarter": "Q3 2017",
+      "current": {
+        "revenue": 3233.0,
+        "expense": 1839.0,
+        "op": 1394.0,
+        "fee": 2983.0,
+        "eps": 5.78,
+        "shares": 163.773546,
+        "assets": 5976892.0,
+        "source": "BLK-2017-11-08"
+      },
+      "prior": {
+        "revenue": 2837.0,
+        "expense": 1628.0,
+        "op": 1209.0,
+        "fee": 2604.0,
+        "eps": 5.26,
+        "shares": 166.256598,
+        "assets": 5117421.0,
+        "source": "BLK-2017-11-08"
+      }
     }
   ],
   "dividends": [
@@ -1845,6 +3197,26 @@
       "published": "2013-03-04",
       "source": "BLK-2013-03-01",
       "quarterly": 1.68
+    },
+    {
+      "published": "2014-03-03",
+      "source": "BLK-2014-02-28",
+      "quarterly": 1.93
+    },
+    {
+      "published": "2015-01-15",
+      "source": "BLK-8K-2015-01-15",
+      "quarterly": 2.18
+    },
+    {
+      "published": "2016-01-15",
+      "source": "BLK-8K-2016-01-15",
+      "quarterly": 2.29
+    },
+    {
+      "published": "2017-01-13",
+      "source": "BLK-8K-2017-01-13",
+      "quarterly": 2.5
     }
   ],
   "rows": {
@@ -2207,6 +3579,235 @@
       "quarterly AUM": "Assets under management (end of period) | 4,096,356 | 3,673,274 | 4,096,356 | 3,673,274",
       "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,153 | 2,024 | 6,459 | 5,991",
       "performance fees": "Investment advisory performance fees | 96 | 103 | 293 | 224"
+    },
+    "BLK-2014-02-28": {
+      "fiscal period": "For the fiscal year ended December 31, 2013",
+      "annual revenue": "Total revenue | 10,180 | 9,337 | 9,081 | 8,612 | 4,700",
+      "annual operating expenses": "Total expenses | 6,323 | 5,813 | 5,832 | 5,614 | 3,422",
+      "annual operating income": "Operating income | 3,857 | 3,524 | 3,249 | 2,998 | 1,278",
+      "annual diluted EPS": "Diluted earnings | 16.87 | 13.79 | 12.37 | 10.55 | 6.11",
+      "annual AUM": "Total | 4,324,088 | 3,791,588 | 3,512,681 | 3,560,968 | 3,346,256",
+      "annual pre-tax income": "Income before income taxes | 3,973 | 3,470 | 3,135 | 3,021 | 1,272",
+      "annual income tax expense": "Income tax expense | 1,022 | 1,030 | 796 | 971 | 375",
+      "annual weighted diluted shares": "Diluted weighted-average common shares outstanding(3) | 173,828,902 | 178,017,679 | 187,116,410",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 8,739 | 8,072 | 7,896",
+      "performance fees": "Investment advisory performance fees | 561 | 463 | 371",
+      "Q4 FY2013 revenue": "Revenue | 2,449 | 2,482 | 2,472 | 2,777",
+      "Q4 FY2013 operating income": "Operating income | 909 | 849 | 966 | 1,133",
+      "Q4 FY2013 diluted EPS": "Diluted | 3.62 | 4.19 | 4.21 | 4.86",
+      "Q4 FY2013 weighted diluted shares": "Diluted | 174,561,132 | 173,873,583 | 173,371,508 | 172,999,529",
+      "Q4 FY2012 revenue": "Revenue | 2,249 | 2,229 | 2,320 | 2,539",
+      "Q4 FY2012 operating income": "Operating income | 815 | 829 | 875 | 1,005",
+      "Q4 FY2012 diluted EPS": "Diluted | 3.14 | 3.08 | 3.65 | 3.93",
+      "Q4 FY2012 weighted diluted shares": "Diluted | 181,917,864 | 179,590,702 | 175,450,532 | 175,176,037",
+      "declared quarterly dividend": "On January 15, 2014, the Board of Directors approved BlackRock’s quarterly dividend of $1.93 to be paid on March 24, 2014 to stockholders of record on March 7, 2014."
+    },
+    "BLK-2014-05-09": {
+      "fiscal period": "For the quarterly period ended March 31, 2014",
+      "quarterly revenue": "Total revenue | 2,670 | 2,449",
+      "quarterly operating expenses": "Total expenses | 1,619 | 1,540",
+      "quarterly operating income": "Operating income | 1,051 | 909",
+      "quarterly diluted EPS": "Diluted | $4.40 | $3.62",
+      "quarterly weighted diluted shares": "Diluted | 171,933,803 | 174,561,132",
+      "quarterly AUM": "Assets under management (end of period) | 4,400,925 | 3,936,409",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,291 | 2,129",
+      "performance fees": "Investment advisory performance fees | 158 | 108"
+    },
+    "BLK-2014-08-08": {
+      "fiscal period": "For the quarterly period ended June 30, 2014",
+      "quarterly revenue": "Total revenue | 2,778 | 2,482 | 5,448 | 4,931",
+      "quarterly operating expenses": "Total expense | 1,656 | 1,633 | 3,275 | 3,173",
+      "quarterly operating income": "Operating income | 1,122 | 849 | 2,173 | 1,758",
+      "quarterly diluted EPS": "Diluted | $4.72 | $4.19 | $9.12 | $7.81",
+      "quarterly weighted diluted shares": "Diluted | 171,150,153 | 173,873,583 | 171,540,018 | 174,268,870",
+      "quarterly AUM": "Assets under management (end of period) | 4,593,612 | 3,857,007 | 4,593,612 | 3,857,007",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,434 | 2,177 | 4,725 | 4,306",
+      "performance fees": "Investment advisory performance fees | 115 | 89 | 273 | 197"
+    },
+    "BLK-2014-11-07": {
+      "fiscal period": "For the quarterly period ended September 30, 2014",
+      "quarterly revenue": "Total revenue | 2,849 | 2,472 | 8,297 | 7,403",
+      "quarterly operating expenses": "Total expense | 1,692 | 1,506 | 4,967 | 4,679",
+      "quarterly operating income": "Operating income | 1,157 | 966 | 3,330 | 2,724",
+      "quarterly diluted EPS": "Diluted | $5.37 | $4.21 | $14.48 | $12.02",
+      "quarterly weighted diluted shares": "Diluted | 170,778,766 | 173,371,508 | 171,351,276 | 174,012,876",
+      "quarterly AUM": "Assets under management (end of period) | 4,524,575 | 4,096,356 | 4,524,575 | 4,096,356",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,468 | 2,153 | 7,193 | 6,459",
+      "performance fees": "Investment advisory performance fees | 133 | 96 | 406 | 293"
+    },
+    "BLK-2015-02-27": {
+      "fiscal period": "For the fiscal year ended December 31, 2014",
+      "annual revenue": "Total revenue | 11,081 | 10,180 | 9,337 | 9,081 | 8,612",
+      "annual operating expenses": "Total expenses | 6,607 | 6,323 | 5,813 | 5,832 | 5,614",
+      "annual operating income": "Operating income | 4,474 | 3,857 | 3,524 | 3,249 | 2,998",
+      "annual diluted EPS": "Diluted earnings | 19.25 | 16.87 | 13.79 | 12.37 | 10.55",
+      "annual AUM": "Total | 4,651,895 | 4,324,088 | 3,791,588 | 3,512,681 | 3,560,968",
+      "annual pre-tax income": "Income before income taxes | 4,395 | 3,973 | 3,470 | 3,135 | 3,021",
+      "annual income tax expense": "Income tax expense | 1,131 | 1,022 | 1,030 | 796 | 971",
+      "annual weighted diluted shares": "Diluted weighted-average common shares outstanding(3) | 171,112,261 | 173,828,902 | 178,017,679",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 9,589 | 8,739 | 8,072",
+      "performance fees": "Investment advisory performance fees | 550 | 561 | 463",
+      "Q4 FY2014 revenue": "Revenue | 2,670 | 2,778 | 2,849 | 2,784",
+      "Q4 FY2014 operating income": "Operating income | 1,051 | 1,122 | 1,157 | 1,144",
+      "Q4 FY2014 diluted EPS": "Diluted | 4.40 | 4.72 | 5.37 | 4.77",
+      "Q4 FY2014 weighted diluted shares": "Diluted | 171,933,803 | 171,150,153 | 170,778,766 | 170,367,445",
+      "Q4 FY2013 revenue": "Revenue | 2,449 | 2,482 | 2,472 | 2,777",
+      "Q4 FY2013 operating income": "Operating income | 909 | 849 | 966 | 1,133",
+      "Q4 FY2013 diluted EPS": "Diluted | 3.62 | 4.19 | 4.21 | 4.86",
+      "Q4 FY2013 weighted diluted shares": "Diluted | 174,561,132 | 173,873,583 | 173,371,508 | 172,999,529",
+      "declared quarterly dividend": "On January 14, 2015, the Board of Directors approved BlackRock’s quarterly dividend of $2.18 to be paid on March 24, 2015 to stockholders of record at the close of business on March 6, 2015."
+    },
+    "BLK-2015-05-08": {
+      "fiscal period": "For the quarterly period ended March 31, 2015",
+      "quarterly revenue": "Total revenue | 2,723 | 2,670",
+      "quarterly operating expenses": "Total expense | 1,656 | 1,619",
+      "quarterly operating income": "Operating income | 1,067 | 1,051",
+      "quarterly diluted EPS": "Diluted | $4.84 | $4.40",
+      "quarterly weighted diluted shares": "Diluted | 169,723,167 | 171,933,803",
+      "quarterly AUM": "Assets under management (end of period) | 4,774,192 | 4,400,925",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,390 | 2,291",
+      "performance fees": "Investment advisory performance fees | 108 | 158"
+    },
+    "BLK-2015-08-07": {
+      "fiscal period": "For the quarterly period ended June 30, 2015",
+      "quarterly revenue": "Total revenue | 2,905 | 2,778 | 5,628 | 5,448",
+      "quarterly operating expenses": "Total expense | 1,667 | 1,656 | 3,323 | 3,275",
+      "quarterly operating income": "Operating income | 1,238 | 1,122 | 2,305 | 2,173",
+      "quarterly diluted EPS": "Diluted | $4.84 | $4.72 | $9.69 | $9.12",
+      "quarterly weighted diluted shares": "Diluted | 169,114,759 | 171,150,153 | 169,418,964 | 171,540,018",
+      "quarterly AUM": "Assets under management (end of period) | 4,721,294 | 4,593,612 | 4,721,294 | 4,593,612",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,534 | 2,434 | 4,924 | 4,725",
+      "performance fees": "Investment advisory performance fees | 136 | 115 | 244 | 273"
+    },
+    "BLK-2015-11-06": {
+      "fiscal period": "For the quarterly period ended September 30, 2015",
+      "quarterly revenue": "Total revenue | 2,910 | 2,849 | 8,538 | 8,297",
+      "quarterly operating expenses": "Total expense | 1,688 | 1,692 | 5,011 | 4,967",
+      "quarterly operating income": "Operating income | 1,222 | 1,157 | 3,527 | 3,330",
+      "quarterly diluted EPS": "Diluted | 5.00 | 5.37 | 14.68 | 14.48",
+      "quarterly weighted diluted shares": "Diluted | 168,665,303 | 170,778,766 | 169,157,188 | 171,351,276",
+      "quarterly AUM": "Assets under management (end of period) | 4,505,721 | 4,524,575 | 4,505,721 | 4,524,575",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,456 | 2,468 | 7,380 | 7,193",
+      "performance fees": "Investment advisory performance fees | 208 | 133 | 452 | 406"
+    },
+    "BLK-2016-02-26": {
+      "fiscal period": "For the fiscal year ended December 31, 2015",
+      "annual revenue": "Total revenue | 11,401 | 11,081 | 10,180 | 9,337 | 9,081",
+      "annual operating expenses": "Total expenses | 6,737 | 6,607 | 6,323 | 5,813 | 5,832",
+      "annual operating income": "Operating income | 4,664 | 4,474 | 3,857 | 3,524 | 3,249",
+      "annual diluted EPS": "Diluted earnings | 19.79 | 19.25 | 16.87 | 13.79 | 12.37",
+      "annual AUM": "Total | 4,645,412 | 4,651,895 | 4,324,088 | 3,791,588 | 3,512,681",
+      "annual pre-tax income": "Income before income taxes | 4,602 | 4,395 | 3,973 | 3,470 | 3,135",
+      "annual income tax expense": "Income tax expense | 1,250 | 1,131 | 1,022 | 1,030 | 796",
+      "annual weighted diluted shares": "Diluted weighted-average common shares outstanding(3) | 169,038,571 | 171,112,261 | 173,828,902",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 9,840 | 9,589 | 8,739",
+      "performance fees": "Investment advisory performance fees | 621 | 550 | 561",
+      "Q4 FY2015 revenue": "Revenue | 2,723 | 2,905 | 2,910 | 2,863",
+      "Q4 FY2015 operating income": "Operating income | 1,067 | 1,238 | 1,222 | 1,137",
+      "Q4 FY2015 diluted EPS": "Diluted | 4.84 | 4.84 | 5.00 | 5.11",
+      "Q4 FY2015 weighted diluted shares": "Diluted | 169,723,167 | 169,114,759 | 168,665,303 | 168,632,558",
+      "Q4 FY2014 revenue": "Revenue | 2,670 | 2,778 | 2,849 | 2,784",
+      "Q4 FY2014 operating income": "Operating income | 1,051 | 1,122 | 1,157 | 1,144",
+      "Q4 FY2014 diluted EPS": "Diluted | 4.40 | 4.72 | 5.37 | 4.77",
+      "Q4 FY2014 weighted diluted shares": "Diluted | 171,933,803 | 171,150,153 | 170,778,766 | 170,367,445",
+      "declared quarterly dividend": "On January 14, 2016, the Board of Directors approved BlackRock’s quarterly dividend of $2.29 to be paid on March 23, 2016 to stockholders of record at the close of business on March 7, 2016."
+    },
+    "BLK-2016-05-10": {
+      "fiscal period": "For the quarterly period ended March 31, 2016",
+      "quarterly revenue": "Total revenue | 2,624 | 2,723",
+      "quarterly operating expenses": "Total expense | 1,661 | 1,656",
+      "quarterly operating income": "Operating income | 963 | 1,067",
+      "quarterly diluted EPS": "Diluted | 3.92 | 4.84",
+      "quarterly weighted diluted shares": "Diluted | 167,398,938 | 169,723,167",
+      "quarterly AUM": "Assets under management (end of period) | 4,737,165 | 4,774,192",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,359 | 2,390",
+      "performance fees": "Investment advisory performance fees | 34 | 108"
+    },
+    "BLK-2016-08-08": {
+      "fiscal period": "For the quarterly period ended June 30, 2016",
+      "quarterly revenue": "Total revenue | 2,804 | 2,905 | 5,428 | 5,628",
+      "quarterly operating expenses": "Total expense | 1,631 | 1,667 | 3,292 | 3,323",
+      "quarterly operating income": "Operating income | 1,173 | 1,238 | 2,136 | 2,305",
+      "quarterly diluted EPS": "Diluted | 4.73 | 4.84 | 8.66 | 9.69",
+      "quarterly weighted diluted shares": "Diluted | 166,639,290 | 169,114,759 | 167,023,559 | 169,418,964",
+      "quarterly AUM": "Assets under management (end of period) | 4,890,121 | 4,721,294 | 4,890,121 | 4,721,294",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,489 | 2,534 | 4,848 | 4,924",
+      "performance fees": "Investment advisory performance fees | 74 | 136 | 108 | 244"
+    },
+    "BLK-2016-11-08": {
+      "fiscal period": "For the quarterly period ended September 30, 2016",
+      "quarterly revenue": "Total revenue | 2,837 | 2,910 | 8,265 | 8,538",
+      "quarterly operating expenses": "Total expense | 1,628 | 1,688 | 4,920 | 5,011",
+      "quarterly operating income": "Operating income | 1,209 | 1,222 | 3,345 | 3,527",
+      "quarterly diluted EPS": "Diluted | 5.26 | 5.00 | 13.92 | 14.68",
+      "quarterly weighted diluted shares": "Diluted | 166,256,598 | 168,665,303 | 166,760,912 | 169,157,188",
+      "quarterly AUM": "Assets under management (end of period) | 5,117,421 | 4,505,721 | 5,117,421 | 4,505,721",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,546 | 2,456 | 7,394 | 7,380",
+      "performance fees": "Investment advisory performance fees | 58 | 208 | 166 | 452"
+    },
+    "BLK-2017-02-28": {
+      "fiscal period": "For the fiscal year ended December 31, 2016",
+      "annual revenue": "Total revenue | 11,155 | 11,401 | 11,081 | 10,180 | 9,337",
+      "annual operating expenses": "Total expense | 6,585 | 6,737 | 6,607 | 6,323 | 5,813",
+      "annual operating income": "Operating income | 4,570 | 4,664 | 4,474 | 3,857 | 3,524",
+      "annual diluted EPS": "Diluted earnings | 19.04 | 19.79 | 19.25 | 16.87 | 13.79",
+      "annual AUM": "Total | 5,147,852 | 4,645,412 | 4,651,895 | 4,324,088 | 3,791,588",
+      "annual pre-tax income": "Income before income taxes | 4,460 | 4,602 | 4,395 | 3,973 | 3,470",
+      "annual income tax expense": "Income tax expense | 1,290 | 1,250 | 1,131 | 1,022 | 1,030",
+      "annual weighted diluted shares": "Diluted weighted-average common shares outstanding(2) | 166,579,752 | 169,038,571 | 171,112,261",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 9,880 | 9,840 | 9,589",
+      "performance fees": "Investment advisory performance fees | 295 | 621 | 550",
+      "Q4 FY2016 revenue": "Revenue | 2,624 | 2,804 | 2,837 | 2,890",
+      "Q4 FY2016 operating income": "Operating income | 963 | 1,173 | 1,209 | 1,225",
+      "Q4 FY2016 diluted EPS": "Diluted | 3.92 | 4.73 | 5.26 | 5.13",
+      "Q4 FY2016 weighted diluted shares": "Diluted | 167,398,938 | 166,639,290 | 166,256,598 | 165,854,167",
+      "Q4 FY2015 revenue": "Revenue | 2,723 | 2,905 | 2,910 | 2,863",
+      "Q4 FY2015 operating income": "Operating income | 1,067 | 1,238 | 1,222 | 1,137",
+      "Q4 FY2015 diluted EPS": "Diluted | 4.84 | 4.84 | 5.00 | 5.11",
+      "Q4 FY2015 weighted diluted shares": "Diluted | 169,723,167 | 169,114,759 | 168,665,303 | 168,632,558",
+      "declared quarterly dividend": "On January 12, 2017, the Board of Directors approved BlackRock’s quarterly dividend of $2.50 to be paid on March 23, 2017 to stockholders of record at the close of business on March 6, 2017."
+    },
+    "BLK-2017-05-09": {
+      "fiscal period": "For the quarterly period ended March 31, 2017",
+      "quarterly revenue": "Total revenue | 2,824 | 2,624",
+      "quarterly operating expenses": "Total expense | 1,677 | 1,661",
+      "quarterly operating income": "Operating income | 1,147 | 963",
+      "quarterly diluted EPS": "Diluted | 5.23 | 3.92",
+      "quarterly weighted diluted shares": "Diluted | 164,856,183 | 167,398,938",
+      "quarterly AUM": "Assets under management (end of period) | 5,420,477 | 4,737,165",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,530 | 2,359",
+      "performance fees": "Investment advisory performance fees | 70 | 34"
+    },
+    "BLK-2017-08-08": {
+      "fiscal period": "For the quarterly period ended June 30, 2017",
+      "quarterly revenue": "Total revenue | 2,965 | 2,804 | 5,789 | 5,428",
+      "quarterly operating expenses": "Total expense | 1,723 | 1,631 | 3,400 | 3,292",
+      "quarterly operating income": "Operating income | 1,242 | 1,173 | 2,389 | 2,136",
+      "quarterly diluted EPS": "Diluted | 5.22 | 4.73 | 10.45 | 8.66",
+      "quarterly weighted diluted shares": "Diluted | 164,149,861 | 166,639,290 | 164,544,760 | 167,023,559",
+      "quarterly AUM": "Assets under management (end of period) | 5,689,273 | 4,890,121 | 5,689,273 | 4,890,121",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,675 | 2,489 | 5,205 | 4,848",
+      "performance fees": "Investment advisory performance fees | 48 | 74 | 118 | 108"
+    },
+    "BLK-2017-11-08": {
+      "fiscal period": "For the quarterly period ended September 30, 2017",
+      "quarterly revenue": "Total revenue | 3,233 | 2,837 | 9,022 | 8,265",
+      "quarterly operating expenses": "Total expense | 1,839 | 1,628 | 5,239 | 4,920",
+      "quarterly operating income": "Operating income | 1,394 | 1,209 | 3,783 | 3,345",
+      "quarterly diluted EPS": "Diluted | 5.78 | 5.26 | 16.23 | 13.92",
+      "quarterly weighted diluted shares": "Diluted | 163,773,546 | 166,256,598 | 164,289,042 | 166,760,912",
+      "quarterly AUM": "Assets under management (end of period) | 5,976,892 | 5,117,421 | 5,976,892 | 5,117,421",
+      "advisory, administration and lending revenue": "Total investment advisory, administration fees and securities lending revenue | 2,792 | 2,546 | 7,997 | 7,394",
+      "performance fees": "Investment advisory performance fees | 191 | 58 | 309 | 166"
+    },
+    "BLK-8K-2015-01-15": {
+      "declared quarterly dividend": "BlackRock Board of Directors Approves 13% Increase in Quarterly Dividend Per Share to $2.18 and"
+    },
+    "BLK-8K-2016-01-15": {
+      "declared quarterly dividend": "BlackRock Board of Directors Approves 5% Increase in Quarterly Dividend Per Share to $2.29"
+    },
+    "BLK-8K-2017-01-13": {
+      "declared quarterly dividend": "•   Board of Directors approves 9% increase in quarterly cash dividend to $2.50 per share and authorizes repurchase of an additional 6 million shares under existing share repurchase program"
     }
   },
   "tranches": [
@@ -2219,6 +3820,11 @@
       "start": "2010-01-04",
       "end": "2013-12-31",
       "release_calendar": "two verified Business Wire timestamps and fourteen contemporaneous earnings-call dates"
+    },
+    {
+      "start": "2014-01-06",
+      "end": "2017-12-31",
+      "release_calendar": "sixteen contemporaneous earnings-call dates"
     }
   ]
 }

@@ -86,10 +86,10 @@ def combined_fees(filing, start, stop, count):
 def annual_report(filing, year):
     cover = filing.find(rf'^For the fiscal year ended December 31, {year}', stop=20)
     filing.rows['fiscal period'] = filing.lines[cover]
-    selected = filing.find(r'^Item 6\. \| SELECTED FINANCIAL DATA$')
+    selected = filing.find(r'^Item 6\. (?:\| )?SELECTED FINANCIAL DATA$')
     count = 5
     revenue = filing.values('annual revenue', r'^Total revenue \|', selected, selected + 32, count)
-    expenses = filing.values('annual operating expenses', r'^Total expenses \|', selected, selected + 32, count)
+    expenses = filing.values('annual operating expenses', r'^Total expenses? \|', selected, selected + 32, count)
     op = filing.values('annual operating income', r'^Operating income \|', selected, selected + 32, count)
     eps = filing.values('annual diluted EPS', r'^Diluted earnings \|', selected, selected + 32, count)
     assets_table = filing.find(r'^Assets under management:', selected, selected + 75)
@@ -118,7 +118,7 @@ def quarter_record(filing, year, quarter):
     start = filing.find(r'^Total revenue \|')
     count = 2 if quarter == 1 else 4
     revenue = filing.values('quarterly revenue', r'^Total revenue \|', start, start + 1, count)
-    expenses = filing.values('quarterly operating expenses', r'^Total expenses \|', start, start + 22, count)
+    expenses = filing.values('quarterly operating expenses', r'^Total expenses? \|', start, start + 22, count)
     op = filing.values('quarterly operating income', r'^Operating income \|', start, start + 25, count)
     shares_header = filing.find(r'^Weighted-average (?:common )?shares outstanding', start, start + 55)
     eps = filing.values('quarterly diluted EPS', r'^Diluted \|', start, shares_header, count)
@@ -135,7 +135,7 @@ def fourth_quarter(filing, year, annual, fees_9m, fee_source):
     start = filing.find(r'^[0-9]+\.\s+Selected Quarterly Financial Data')
     result = []
     for i, fy in enumerate((year, year - 1)):
-        start = filing.find(rf'\b{fy} \| 1st Quarter \| 2nd Quarter', start, start + 35)
+        start = filing.find(rf'\b{fy}(?:\s*\| 1st Quarter\b|$)', start, start + 35)
         revenue = filing.values(f'Q4 FY{fy} revenue', r'^Revenue \|', start, start + 7, 4)[-1]
         op = filing.values(f'Q4 FY{fy} operating income', r'^Operating income \|', start, start + 7, 4)[-1]
         shares_header = filing.find(r'^Weighted-average common shares outstanding:', start, start + 16)
@@ -160,12 +160,17 @@ def append_facts(base, paths, days):
         {'start': '2008-01-04', 'end': '2009-12-31', 'release_calendar': 'verified Business Wire release metadata'},
         {'start': '2010-01-04', 'end': '2013-12-31', 'release_calendar': 'two verified Business Wire timestamps and fourteen contemporaneous earnings-call dates'},
     ]
-    years = copy.deepcopy(facts['history_vintages'][-1]['years'])
     fee_source = 'BLK-2009-11-06'
     fees_9m = [number(value) for value in facts['rows'][fee_source]['quarterly advisory fees'].split(' | ')[1:5]]
-    for date in sorted(set(ANNUALS) | set(QUARTERLIES)):
-        if date in ANNUALS:
-            year, accession = ANNUALS[date]
+    return append_filing_period(facts, paths, days, ANNUALS, QUARTERLIES, fee_source, fees_9m)
+
+
+def append_filing_period(facts, paths, days, annuals, quarterlies, fee_source, fees_9m):
+    """Append dated 10-K/10-Q extracts to an already prepared fact sheet."""
+    years = copy.deepcopy(facts['history_vintages'][-1]['years'])
+    for date in sorted(set(annuals) | set(quarterlies)):
+        if date in annuals:
+            year, accession = annuals[date]
             filing = Filing(paths, date, days, '10k', accession)
             annual, tax = annual_report(filing, year)
             for fy, financials in annual.items():
@@ -180,7 +185,7 @@ def append_facts(base, paths, days):
             if facts['dividends'][-1]['quarterly'] != quarterly_dividend:
                 facts['dividends'].append(dict(published=filing.published, source=filing.source, quarterly=quarterly_dividend))
         else:
-            year, q, accession = QUARTERLIES[date]
+            year, q, accession = quarterlies[date]
             filing = Filing(paths, date, days, '10q', accession)
             quarterly, fees = quarter_record(filing, year, q)
             if q == 3:

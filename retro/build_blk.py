@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build internal BLK 2008–2013 r2 retrospective drafts from dated 10-K/10-Qs.
+"""Build internal BLK r2 retrospective drafts from dated filing facts.
 
 The reduced-data fact sheet intentionally does not claim release completeness.
 Use an explicit output folder so its draft models cannot enter the staging index.
