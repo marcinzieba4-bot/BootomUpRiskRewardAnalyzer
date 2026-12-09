@@ -55792,6 +55792,37 @@ Judgement calls that could carry hindsight:
   the 10-Ks' words;
 - the parts of the filings listed as not read.
 
+## GS (Goldman Sachs)
+
+The Goldman Sachs series contains **988 weekly models** built from the dated, archive-limited facts in `retro/facts/GS.json`. Source availability determines which releases and complete statement bundles each model can use. The reduced coverage applies to all six ranges, including early snapshots that display only the house methodology label.
+
+| First model | Last model | Weekly models |
+|---|---|---:|
+| 2008-01-04 | 2009-12-31 | 105 |
+| 2010-01-08 | 2013-12-31 | 209 |
+| 2014-01-10 | 2017-12-29 | 208 |
+| 2018-01-05 | 2018-12-31 | 53 |
+| 2019-01-11 | 2021-12-31 | 156 |
+| 2022-01-07 | 2026-12-04 | 257 |
+
+**Sources and timing.** Preserved original annual and quarterly filings supply the early statement history. Archived release evidence establishes some earlier announcement dates and EPS figures, while full 8-K exhibits and a complete guidance inventory remain unavailable for portions of the series. The model uses the latest complete dated statement bundle and records separately sourced earlier earnings disclosures at their own availability dates. The later batches also use CompanyFacts observations matched to original filing accessions and dated release extracts. The source ledger retains effective availability dates. Where the available filings provide no verified numeric company-wide guidance, the growth input uses the latest verified year-over-year net revenue change. When the comparison quarter has nonpositive revenue, it uses the comparable year-to-date change from the same filing. [Original filing mirror](https://github.com/mrafayaleem/equity-portfolio-prediction/tree/99c174c9aa57664f99d25ab067eeb605cf04dc76/data) [Original-accession CompanyFacts archive](https://github.com/SkeieDK/finance-archive/tree/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982)
+
+**Q4 shares.** The preserved source tables lack quarterly diluted weighted-average shares for Q4 FY2007 through FY2025. The segment bridge and EPS cross-check display the latest available full-year weighted average as a fallback. The annual share history supplies the buyback assumption, and the valuation scenarios use the dated normalized annual EPS anchors.
+
+**Rebuild and validation.** The builder keeps the limited-coverage guard and requires `--provisional --out` with an output path outside the repository. Pass the staged folder dates to reproduce the frozen calendar. The following commands rebuild and check one date.
+
+```sh
+gs_scratch=$(mktemp -d /tmp/gs-retro.XXXXXXXX)
+python3 retro/build_gs.py --provisional --out "$gs_scratch/models" 2008-01-04
+python3 retro/retro_tool.py --archive "$gs_scratch/validation-index" run "$gs_scratch/models/2008-01-04"
+```
+
+All 988 snapshots passed the standard point-in-time run with closing-price checks and zero recorded warnings. In the final regression, the extended builder reproduced all 731 prior models byte for byte. All 257 new models also rebuilt byte for byte after observations and market data later than their individual as-of dates were removed.
+
+**Outcome labels.** The separate outcome run used Yahoo Finance daily closes and cash dividends for GS and SPY through 2026-12-08. It includes a 6-month, 1-year, 2-year or 3-year result only when that horizon had fully elapsed by the data cutoff. The within-two-year path ends at the earlier of the two-year date and the last observed close. This leaves 104 paths partially observed, including 26 snapshots with no completed horizon. These outcome files are hindsight labels.
+
+The [series table](../staging/retrospective/GS/SERIES.md) shows the complete dated print used by each model and the available outcome horizons.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

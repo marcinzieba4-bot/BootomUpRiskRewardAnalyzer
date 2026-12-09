@@ -1,0 +1,152 @@
+
+════════════════════════════════════════════════════════════════════════
+  GS  ·  The Goldman Sachs Group, Inc.  ·  $363.85  ·  RETROSPECTIVE as of 2023-02-24
+  Signal: ✕ AVOID   Ratio B: 8.97x   Adj gap: -1.37  [OVERVALUED]
+  Point-in-time: 34 sources, latest published 2023-02-24; latest print Q4 FY22 (2023-02-24)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2023E revenue, USD bn  →  FY2025E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2023E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Global Banking & Markets      $ 25.44  $25.44  $27.83    +0.00    +2.39
+    -11.6% revenue in FY2022
+  Asset & Wealth Management     $ 10.47  $10.47  $11.46    +0.00    +0.99
+    -39.1% revenue in FY2022
+  Platform Solutions            $  1.18  $ 1.18  $ 1.29    +0.00    +0.11
+    +134.7% revenue in FY2022
+  Credit-loss provision (deduc  $ -2.13  $-2.13  $-2.33    +0.00    -0.20
+    +660.5% revenue in FY2022
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 34.96  $34.96  $38.25    +0.00    +3.29
+  FY2023E = FY2022 $44.650B × (1 − 21.7%: Q4 FY22 net revenue YoY, no numerical fiscal-year guide in available filings); split pro rata to FY2022 reported revenue components
+  Q4 FY22 (2023-02-24): net revenue $9.621B, -21.7% YoY, -16.0% QoQ; operating expenses +11.3% YoY
+  Compensation share +39.1% (+1272.2bp YoY); assets-to-equity 12.3x (-1.0x YoY)
+  Pre-tax margin +15.9% (-2496.8bp YoY); diluted EPS $3.32 vs $10.81
+  PROVISIONAL: uses the original annual and quarterly statement copies. Exact 8-K availability and guidance inventory remain unresolved. Comparable net revenue is after the separately filed provision for credit losses. Share count: latest full-year weighted average; Q4 shares absent from preserved source tables (display only).
+  No numeric firm-wide guide verified in this limited filing set; uses the most recently verified quarterly net revenue growth.
+
+  FY2023E EPS check:  $34.960B × 30.2% pre-tax × (1−16.5%) ÷ 0.358B  =  $24.62  (No numeric EPS guide in the available filing set. FY22 GAAP diluted EPS.)
+  FY2025E BEAR check: $34.960B × 30.2% ÷ 0.346B  =  $25.45  (scenario $0.98)
+  FY2025E BULL check: $38.250B × 30.6% ÷ 0.346B  =  $28.21  (scenario $34.80)
+  Every 1pp of pre-tax margin ≈ $0.815 EPS ≈ $8.23/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net revenue growth                    -41.0%   ≥-12.0%    ≥18.0%    ≥49.0%    -21.7%  ⚠ BEAR  █░░░
+  Compensation share of revenue       +1060.0bp  ≤480.0bp  ≤-100.0bp  ≤-340.0bp  +1272.2bp  ⚠ BEAR  █░░░
+  Expense growth less revenue          +23.0pp    ≤9.0pp   ≤-4.0pp  ≤-13.0pp   +33.0pp  ⚠ BEAR  █░░░
+  Assets-to-equity leverage              +7.3x     ≤4.1x     ≤0.8x    ≤-1.8x     -1.0x  ▲ BULL  ███░
+  Pre-tax margin change               -1630.0bp  ≥-690.0bp  ≥250.0bp  ≥590.0bp  -2496.8bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.45 / 4.00
+  Market composite:   2.63 / 4.00  (back-solved from $363.85 + 15% hurdle)
+  SCA adjustment:    -0.09  ·  EPP-distance adj -0.10  →  Adj composite 1.26  →  Gap -1.37  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: investment banking, trading and asset management  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 12.1x FY23E vs a 10.1x 10-yr median (77th percentile of its own range)  (-0.45 × 25%  =  -0.113)
+    -  Growth vs own history: Q4 FY22 net revenue -21.7% vs a 2.9% 22-yr median  (-0.50 × 20%  =  -0.100)
+    +  Shareholders’ equity $117.19B, assets-to-equity 12.3x  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net revenue growth                    -21.7%    -41.0%  -19.3%  Markets and transaction revenues weaken
+  Compensation share of revenue       +1272.2bp  +1060.0bp  -212.2bp  Compensation absorbs more positive ne…
+  Expense growth less revenue          +33.0pp   +23.0pp  -10.0pp  Operating expenses do not fall as fas…
+  Assets-to-equity leverage              -1.0x     +7.3x   +8.3x  Assets rise relative to shareholders’…
+  Pre-tax margin change               -2496.8bp  -1630.0bp  +866.8bp  Operating expenses take more positive…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No dated disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$89.53  (model)  /  $6.76 (defined)
+  Bear probability (proxy model):  57.2%
+
+  KEY TRIGGER: net revenue went from -14.7% (Q3 FY22) to -21.7% YoY (Q4 FY22), -16.0% QoQ;
+  the bear case needs compensation to absorb more net revenue and balance-sheet leverage to rise. Watch net revenue and pre-tax income in the next report.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $30.06  (No numeric EPS guide in the available filing set. FY22 GAAP diluted EPS.)
+  Min viable P/E at panic:          8x  [median of calendar-year P/E lows: 2013 9.0x, 2014 8.9x, 2015 14.2x, 2016 8.6x, 2017 23.4x, 2018 6.2x, 2019 8.1x, 2020 5.5x, 2021 4.5x, 2022 9.3x, 2023 11.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $240.48/share
+  Current $363.85 vs Updated EPP $240.48:  +51%  ⚠ far above floor — large drawdown room
+  Bear $6.76 vs Updated EPP $240.48:  -97%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net revenue growth                           -12.0       +9.7   BASE floor (vs -21.7% now)
+  Compensation share of revenue                480.0     -792.2   BASE floor (vs +1272.2bp now)
+  Expense growth less revenue                    9.0      -24.0   BASE floor (vs +33.0pp now)
+  Assets-to-equity leverage                      4.1       +5.1   BASE floor (vs -1.0x now)
+  Pre-tax margin change                       -690.0    +1806.8   BASE floor (vs -2496.8bp now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2.0/4 now)
+
+  Conservative 2yr EPS:   $30.06 × (1+0.0%)² = $30.06
+  At 10x P/E (conservative):  $300.60/share
+  + Cumul. dividends (2yr):  +$20.60/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $300.60  (▼63.25 from $363.85)
+  Conservative total return:  -12% over 2yr  = -6%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (12.1x)
+  mean-reverts to 10x. Breakeven at 10x needs FY2025E EPS of $34.33,
+  i.e. 6.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $277.84  –  $389.58  (at 77th pct of range)
+  Annual dividend:      $10.00/share  (yield 2.7%)
+  Realized vol:         29% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.93
+  1-sigma range (1yr):  $259.79  –  $467.91  ($363.85 ± 29%)
+  2-sigma range (1yr):  $155.73  –  $571.97
+  ────────────────────────────────────────────────────────────
+  Bear $6.76 requires:  ~3.4σ price move  (unusual — requires fundamental break)
+  An investment bank whose earnings follow capital markets: the stock is +30% off its June
+  low (52 weeks) while net revenue went from -14.7% (Q3 FY22) to -21.7% YoY (Q4 FY22), -16.0% QoQ.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.98    6.9x  $   6.76    57.2%      7.0%   +50.2pp  EPS -81.9%/yr (worst year FY00-FY22, capped at 0%); P/E to its 10th pct
+  BASE       19.21   10.1x  $ 194.02    31.9%     24.6%    +7.3pp  EPS -20.1%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       34.80   11.6x  $ 403.68     9.1%     57.5%   -48.4pp  EPS +7.6%/yr (FY00-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL     103.04   17.8x  $1,834.11     1.7%     10.9%    -9.1pp  EPS +85.1%/yr (best 2-yr run FY00-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $134.41  /  Market EV: $479.57  /  Current: $363.85
+  Conservative EV (2yr, ④): $300.60 + $20.60 divs = $321.20 total value
+  Downside (→ Bear $6.76): 98.1%   Upside (→ Bull $403.68): 10.9%   Ratio B 8.97x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $363.85 the market needs $481.19 in two years —
+  above the BULL case. That is a market composite of 2.63 against a model
+  read of 1.26: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       8.97x     +51%    -1.37  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.39x     +51%    -0.98  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +51%    -1.68  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.86x     +51%    -1.33  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         12.85x     +51%    -1.42  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             8.97x     +51%    -1.07  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 8.97x     +10%    -1.27  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    8.97x     +51%    -1.26  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next earnings report — revenue against the Q4 FY22 net revenue: -21.7% YoY
+  (2) Operating leverage — compensation share +39.1% in Q4 FY22 (+1272.2bp YoY)
+    (3) Net revenue — next quarterly comparison
+    (4) Balance sheet leverage — assets relative to shareholders’ equity
+  (5) Capital at 12x — Annualized regular dividend $10.00 per share
+  ✕ AVOID  |  EPP floor $240.48  |  ADD below ~$164.92  |  TRIM above $403.68
+════════════════════════════════════════════════════════════════════════
+
