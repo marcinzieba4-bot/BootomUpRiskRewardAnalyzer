@@ -1,6 +1,6 @@
 {
   "ticker": "BLK",
-  "batch": "2008 through early 2019 and April 2025 through early July 2026 reduced-data drafts",
+  "batch": "2008 through early 2019, November 2024 through early January 2025, and April 2025 through early July 2026 reduced-data drafts",
   "publication_rule": "First trading day strictly after filing. The 8-K release inventory is unavailable.",
   "earnings_calendar": [
     {
@@ -998,6 +998,32 @@
       "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526208766/blk-20260331.htm",
       "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
       "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-modern-2024-11-06": {
+      "published": "2024-11-07",
+      "filing_date": "2024-11-06",
+      "acceptance_time_et": "16:09:36",
+      "title": "BlackRock 10-Q filed 2024-11-06",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/sec_filings/10-q/blk_2024q3_10-q.txt",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/2012383/000095017024122256/blk-20240930.htm",
+      "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+      "supports": "Original as-published GAAP statement, consolidated AUM and advisory and performance fees."
+    },
+    "BLK-Q2-2024-revenue-xbrl": {
+      "published": "2024-08-07",
+      "filing_date": "2024-08-06",
+      "title": "BlackRock Q2 2024 consolidated GAAP revenue",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "supports": "Same-accession current and year-ago quarterly revenue for the prior-quarter comparison.",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000095017024091706/blk-20240630.htm"
+    },
+    "BLK-FY2023-dividend": {
+      "published": "2024-02-26",
+      "filing_date": "2024-02-23",
+      "title": "BlackRock FY2023 Form 10-K dividend disclosure",
+      "url": "https://github.com/arinzefu/finrag-arch-eval/blob/ef58fd408de1daf866d3f3083fe10d20e6e54497/data/raw/10k/blk/2024-02-23_BLK_000095017024019271.htm",
+      "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000095017024019271/blk-20231231.htm",
+      "supports": "Board-approved quarterly dividend rate."
     }
   },
   "history_vintages": [
@@ -6003,6 +6029,46 @@
       }
     },
     {
+      "published": "2024-08-07",
+      "source": "BLK-Q2-2024-revenue-xbrl",
+      "fy": 2024,
+      "q": 2,
+      "quarter": "Q2 2024",
+      "current": {
+        "revenue": 4805.0
+      },
+      "prior": {
+        "revenue": 4463.0
+      }
+    },
+    {
+      "published": "2024-11-07",
+      "source": "BLK-modern-2024-11-06",
+      "fy": 2024,
+      "q": 3,
+      "quarter": "Q3 2024",
+      "current": {
+        "revenue": 5197.0,
+        "expense": 3191.0,
+        "op": 2006.0,
+        "assets": 11475362.0,
+        "eps": 10.9,
+        "shares": 149.6,
+        "source": "BLK-modern-2024-11-06",
+        "fee": 4418.0
+      },
+      "prior": {
+        "revenue": 4522.0,
+        "expense": 2885.0,
+        "op": 1637.0,
+        "assets": 9100825.0,
+        "eps": 10.66,
+        "shares": 150.5,
+        "source": "BLK-modern-2024-11-06",
+        "fee": 3751.0
+      }
+    },
+    {
       "published": "2025-04-11",
       "source": "BLK-modern-2025-04-11",
       "fy": 2024,
@@ -6329,6 +6395,11 @@
       "published": "2019-01-16",
       "source": "BLK-8K-2019-01-16",
       "quarterly": 3.3
+    },
+    {
+      "published": "2024-02-26",
+      "source": "BLK-FY2023-dividend",
+      "quarterly": 5.1
     },
     {
       "published": "2025-02-25",
@@ -7252,6 +7323,25 @@
       "shares": "Diluted (including Subco Units) | 165.0 | 156.6",
       "pretax": "Income before income taxes | 2,842 | 1,763",
       "tax": "Income tax expense | 516 | 248"
+    },
+    "BLK-modern-2024-11-06": {
+      "revenue": "Total revenue | 5,197 | 4,522",
+      "expense": "Total expense | 3,191 | 2,885",
+      "op": "Operating income | 2,006 | 1,637",
+      "assets": "Assets under management (end of period) | 11,475,362 | 9,100,825",
+      "base": "Total investment advisory, administration fees | 4,030 | 3,681",
+      "performance": "Investment advisory performance fees | 388 | 70",
+      "eps": "Diluted | 10.90 | 10.66",
+      "shares": "Diluted | 149.6 | 150.5",
+      "pretax": "Income before income taxes | 2,265 | 1,808",
+      "tax": "Income tax expense | 574 | 213"
+    },
+    "BLK-Q2-2024-revenue-xbrl": {
+      "Q2 2024 consolidated revenue": "{\"accn\": \"0000950170-24-091706\", \"end\": \"2024-06-30\", \"filed\": \"2024-08-06\", \"form\": \"10-Q\", \"fp\": \"Q2\", \"frame\": \"CY2024Q2\", \"fy\": 2024, \"start\": \"2024-04-01\", \"val\": 4805000000}",
+      "Q2 2023 consolidated revenue, as printed in the Q2 2024 filing": "{\"accn\": \"0000950170-24-091706\", \"end\": \"2023-06-30\", \"filed\": \"2024-08-06\", \"form\": \"10-Q\", \"fp\": \"Q2\", \"frame\": \"CY2023Q2\", \"fy\": 2024, \"start\": \"2023-04-01\", \"val\": 4463000000}"
+    },
+    "BLK-FY2023-dividend": {
+      "declared quarterly cash dividend": "On January 12, 2024, the Board of Directors approved BlackRock’s quarterly dividend of $5.10 per share to be paid on March 22, 2024 to stockholders of record at the close of business on March 7, 2024."
     }
   },
   "tranches": [
@@ -7285,6 +7375,17 @@
         "date": "2019-04-16",
         "time": "08:30 ET",
         "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4254752-blackrock-inc-s-blk-ceo-laurence-fink-on-q1-2019-results-earnings-call-transcript.txt"
+      }
+    },
+    {
+      "start": "2024-11-07",
+      "end": "2025-01-10",
+      "coverage": "Begins after the Q3 2024 Form 10-Q became eligible. Ends before the Q4 2024 earnings release.",
+      "first_excluded_release": {
+        "date": "2025-01-15",
+        "acceptance_time_et": "06:44:21",
+        "accession": "0000950170-25-005629",
+        "url": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/facts.sqlite"
       }
     },
     {
