@@ -18,7 +18,7 @@ python3 retro/generators/bac/gen_bac_1417.py --base-facts "$scratch/BAC-1013.jso
   --financial-rows "$scratch/financial_rows.json" --filing-manifest retro/generators/bac/filings_1417.csv \
   --call-calendar retro/generators/bac/calls_1417.csv --call-dir "$scratch/calls" \
   --exhibit-dir "$scratch/exhibits" --mirror "$scratch/mirror" --output "$scratch/BAC-extended.json"
-cmp "$scratch/BAC-extended.json" retro/facts/BAC.json
+git show eb82b1542:retro/facts/BAC.json | cmp "$scratch/BAC-extended.json" -
 python3 retro/build_bac.py --provisional --out "$scratch/models" --weekly 2014-01-06 2017-12-31
 for date in "$scratch/models"/*/; do
   python3 retro/retro_tool.py --archive "$scratch/validation-index" run "$date" || exit

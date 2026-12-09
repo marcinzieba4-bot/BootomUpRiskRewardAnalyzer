@@ -42,11 +42,11 @@ def baseline_columns(vintage, sources):
     return columns
 
 
-def extend_filings(base, docs, manifest, days, *, fiscal_base, start, end):
+def extend_filings(base, docs, manifest, days, *, fiscal_base, start, end, expected_filings=16):
     if not base.get('draft') or base['history_vintages'][-1]['fy_label'] != fiscal_base:
         raise ValueError(f'The frozen provisional BAC fact sheet through {fiscal_base} is required')
-    if len(docs) != 16:
-        raise ValueError('This tranche requires 16 distinct annual and quarterly documents')
+    if len(docs) != expected_filings:
+        raise ValueError(f'This tranche requires {expected_filings} distinct annual and quarterly documents')
     sources = base['sources']
     latest = base['history_vintages'][-1]
     vintages = [{'columns': baseline_columns(latest, sources)}]
