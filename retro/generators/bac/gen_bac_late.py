@@ -23,7 +23,7 @@ ANNUAL = {
     'pretax': ('pretax_income', 1_000_000),
     'tax': ('tax_expense', 1_000_000),
 }
-SEC_INDEX = 'https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/filings.tsv'
+RELEASE_ARCHIVE = 'https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/BAC'
 DRAFT_INTERVAL = list(LATER_DRAFT_INTERVAL)
 DIVIDENDS = {
     '2025-06-06': 0.26,
@@ -42,7 +42,7 @@ def exhibit_sources(facts, exhibits):
         source = {
             'title': f'BAC 8-K Exhibit 99.3 dated {day}', 'published': day, 'url': r['archive'],
             'supports': f'Issuer supplement and same-table comparatives, accession {r["accession"]}, accepted at {et:%H:%M:%S} Eastern before the open',
-            'acceptance_evidence_url': SEC_INDEX,
+            'acceptance_evidence_url': f'{RELEASE_ARCHIVE}/{r["accession"]}.jsonl',
         }
         if 'npa_archive' in r:
             source['asset_quality_table_url'] = r['npa_archive']
