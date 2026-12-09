@@ -150,8 +150,19 @@ def build(as_of, facts, raw, spx, engine, out):
     values = signals(latest['actual'], latest['year_ago'])
     prior_values = signals(predecessor['actual'], predecessor['year_ago'])
     sales_growth = values['sales_pct']
+    forward_label = f'{quarter} net revenue'
+    forward_short = 'quarterly net revenue YoY'
+    guide_text = facts['guidance_note']
     if sales_growth is None:
-        raise ValueError(f'{as_of}: no comparable base revenue or dated numeric guidance')
+        comparison = latest.get('ytd_revenue_m')
+        sales_growth = pct(*comparison) if comparison else None
+        if sales_growth is None:
+            raise ValueError(f'{as_of}: no comparable quarter or fiscal year-to-date revenue')
+        # Same-release year-to-date fallback for a nonpositive quarterly denominator (build_rcl.py).
+        forward_label = f'{quarter} year-to-date net revenue'
+        forward_short = 'year-to-date net revenue YoY'
+        guide_text += ' The comparable quarter had nonpositive revenue, so the same filing’s year-to-date revenue growth is used.'
+        engine = engine.replace("{L['sales_pct']:+.1f}% YoY in", "{_now(L['sales_pct'], '%')} YoY in", 1)
     dividends = [d for d in facts['dividends'] if d['published'] <= as_of]
     latest_dividend = dividends[-1]
     thresholds = rule_t(facts['calibration'])
@@ -166,13 +177,16 @@ def build(as_of, facts, raw, spx, engine, out):
     cap = latest['actual']['shareholders_equity_m']
     annual_dividend = latest_dividend['quarterly_rate'] * 4
     annual_growth = round(sales_growth, 1)
+    methodology = 'house v2 (EPP-distance adjustment), 6-section format; retro method r2; Goldman Sachs rule T'
+    if as_of >= facts.get('archived_coverage_from', '9999'):
+        methodology += '; reduced archive-filing coverage; earlier 8-K fields unverified'
     constants = {
         'TICKER': SYMBOL,
         'COMPANY': 'The Goldman Sachs Group, Inc.',
         'EXCHANGE': 'NYSE',
         'AS_OF': as_of,
         'PRICE_DATE': as_of,
-        'METHODOLOGY': 'house v2 (EPP-distance adjustment), 6-section format; retro method r2; Goldman Sachs rule T',
+        'METHODOLOGY': methodology,
         'SOURCES': sources,
         'PIT_PROFILE': {'kind': facts['kind'], 'risk': 2, 'why': facts['profile'], 'theme_watch': [], 'evidence': []},
         'REQUIRED_RETURN': 0.15,
@@ -200,14 +214,14 @@ def build(as_of, facts, raw, spx, engine, out):
         'EPP_TODAY_EPS': last_eps,
         'EPS_LABEL': f'No numeric EPS guide in the available filing set. FY{last_year % 100:02d} GAAP diluted EPS.',
         'FWD_GUIDE': (annual_growth, annual_growth),
-        'FWD_GUIDE_LABEL': f'{quarter} net revenue',
+        'FWD_GUIDE_LABEL': forward_label,
         'FWD_PERIOD': quarter,
-        'FWD_BASIS_SHORT': 'quarterly net revenue YoY',
-        'GUIDE_TEXT': facts['guidance_note'],
+        'FWD_BASIS_SHORT': forward_short,
+        'GUIDE_TEXT': guide_text,
         'MARGIN_GUIDED': False,
         'FY_MARGIN_BASE': prev_year['pretax_income_m'] / prev_year['net_revenue_m'] * 100,
         'FY_REVENUE_B': revenues[last_year] * (1 + annual_growth / 100),
-        'FY_REVENUE_LABEL': f'{quarter} net revenue YoY, no numerical fiscal-year guide in available filings',
+        'FY_REVENUE_LABEL': f'{forward_label} YoY, no numerical fiscal-year guide in available filings',
         'SHARES_DIL_B': latest['actual']['diluted_shares_m'] / 1000,
         'GROUPS': [(name, amount / 1000, None) for name, amount in groups],
         'GROUPS_BASIS': f'FY{last_year} reported revenue components',

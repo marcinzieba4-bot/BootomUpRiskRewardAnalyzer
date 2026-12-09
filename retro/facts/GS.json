@@ -1,7 +1,7 @@
 {
   "coverage": "provisional",
   "start": "2008-01-04",
-  "end": "2009-12-31",
+  "end": "2013-12-31",
   "sources": {
     "10-K-2000-02-14": {
       "published": "2000-02-15",
@@ -146,6 +146,214 @@
       "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2009-11-04.html",
       "filed": "2009-11-04",
       "supports": "As-published 10-Q statement rows, accepted time unresolved so use the next trading day"
+    },
+    "10-K-2010-03-01": {
+      "published": "2010-03-01",
+      "title": "Goldman Sachs Form 10-K filed 2010-03-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012310018464/y81914e10vk.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2010-03-01.html",
+      "filed": "2010-03-01",
+      "accepted_utc": "2010-02-26T23:20:23.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "56083b2db9ab18dce5eb645d87c44c1811ccd2c378897ab2ca0522ef38cca2f7",
+      "supports": "Original statement document; accepted 2010-02-26 18:20 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2010-05-10": {
+      "published": "2010-05-10",
+      "title": "Goldman Sachs Form 10-Q filed 2010-05-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012310046612/y84220e10vq.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2010-05-10.html",
+      "filed": "2010-05-10",
+      "accepted_utc": "2010-05-07T22:39:11.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "02f368eb0ccbc9157a69f28468b1b7858bf8a7ae88a1543bbb7d678fbd41e785",
+      "supports": "Original statement document; accepted 2010-05-07 18:39 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2010-08-09": {
+      "published": "2010-08-09",
+      "title": "Goldman Sachs Form 10-Q filed 2010-08-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012310074469/y81145e10vq.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2010-08-09.html",
+      "filed": "2010-08-09",
+      "accepted_utc": "2010-08-06T22:20:06.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "637b0f116ef73fd8bce39905115935c0884b81ce22bab67049ab81128634ec6b",
+      "supports": "Original statement document; accepted 2010-08-06 18:20 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2010-11-09": {
+      "published": "2010-11-09",
+      "title": "Goldman Sachs Form 10-Q filed 2010-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012310102658/y86940e10vq.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2010-11-09.html",
+      "filed": "2010-11-09",
+      "accepted_utc": "2010-11-08T23:54:48.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "75325f99caa0ba534de112620f86b69085dcedd4c85d795f4429bd00660b8a35",
+      "supports": "Original statement document; accepted 2010-11-08 18:54 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-K-2011-03-01": {
+      "published": "2011-03-01",
+      "title": "Goldman Sachs Form 10-K filed 2011-03-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012311020067/y88213e10vk.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2011-03-01.html",
+      "filed": "2011-03-01",
+      "accepted_utc": "2011-03-01T02:34:23.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "1f5e941cc01a9e746865e0e79d7500e01dda8e5b133d26ddfdf82538792de291",
+      "supports": "Original statement document; accepted 2011-02-28 21:34 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2011-05-10": {
+      "published": "2011-05-10",
+      "title": "Goldman Sachs Form 10-Q filed 2011-05-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012311047633/y90630e10vq.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2011-05-10.html",
+      "filed": "2011-05-10",
+      "accepted_utc": "2011-05-09T23:31:25.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "85dcca36105ef264ca2da7d46865b2f3b23e075ce9d64a3013562def416f2c27",
+      "supports": "Original statement document; accepted 2011-05-09 19:31 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2011-08-09": {
+      "published": "2011-08-09",
+      "title": "Goldman Sachs Form 10-Q filed 2011-08-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012311074589/y91384e10vq.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2011-08-09.html",
+      "filed": "2011-08-09",
+      "accepted_utc": "2011-08-08T23:34:31.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "ff9b6aa84a5b882e6c6ef374853133f838e2a3402f96b58b31d52afc25517c0a",
+      "supports": "Original statement document; accepted 2011-08-08 19:34 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2011-11-09": {
+      "published": "2011-11-09",
+      "title": "Goldman Sachs Form 10-Q filed 2011-11-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012311096618/y92435e10vq.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2011-11-09.html",
+      "filed": "2011-11-09",
+      "accepted_utc": "2011-11-09T00:12:38.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "7bc4ea5518b13c90c91820ad3f5f8ae5ab8abce72a42e55cf229c91500e39f23",
+      "supports": "Original statement document; accepted 2011-11-08 19:12 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-K-2012-02-28": {
+      "published": "2012-02-29",
+      "title": "Goldman Sachs Form 10-K filed 2012-02-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312512085822/d276319d10k.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2012-02-28.html",
+      "filed": "2012-02-28",
+      "accepted_utc": "2012-02-28T22:22:17.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "40d53af74636ea82e8280dfa3c7c40ef4037b2c507ada8a123ef8235f0e141d6",
+      "supports": "Original statement document; accepted 2012-02-28 17:22 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2012-05-10": {
+      "published": "2012-05-10",
+      "title": "Goldman Sachs Form 10-Q filed 2012-05-10",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312512222707/d330759d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2012-05-10.html",
+      "filed": "2012-05-10",
+      "accepted_utc": "2012-05-09T22:36:02.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "5fe6b318306775486e4b8e3736b1388416ff8e75bde9b4930cb40b16f2ad7348",
+      "supports": "Original statement document; accepted 2012-05-09 18:36 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2012-08-09": {
+      "published": "2012-08-09",
+      "title": "Goldman Sachs Form 10-Q filed 2012-08-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312512344636/d365261d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2012-08-09.html",
+      "filed": "2012-08-09",
+      "accepted_utc": "2012-08-08T23:06:33.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "7a55aee270aa404821a0d491e68c257422a2ae6b97b64bc535a805aa1393398a",
+      "supports": "Original statement document; accepted 2012-08-08 19:06 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2012-11-08": {
+      "published": "2012-11-08",
+      "title": "Goldman Sachs Form 10-Q filed 2012-11-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312512458820/d411053d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2012-11-08.html",
+      "filed": "2012-11-08",
+      "accepted_utc": "2012-11-08T11:37:02.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "1b29811b60fb3e6a7b2c16ba7cdca855998a7ab2d7e3d68a7fcd51b46014e7da",
+      "supports": "Original statement document; accepted 2012-11-08 06:37 ET (before the open). Earlier 8-K values are not backfilled."
+    },
+    "10-K-2013-03-01": {
+      "published": "2013-03-01",
+      "title": "Goldman Sachs Form 10-K filed 2013-03-01",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312513085474/d446679d10k.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2013-03-01.html",
+      "filed": "2013-03-01",
+      "accepted_utc": "2013-03-01T02:27:42.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "fa201a475dad19b0f42128fedb1806134adca2ee06004a24d1f3a77c504a3da5",
+      "supports": "Original statement document; accepted 2013-02-28 21:27 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2013-05-09": {
+      "published": "2013-05-09",
+      "title": "Goldman Sachs Form 10-Q filed 2013-05-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312513208066/d513857d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2013-05-09.html",
+      "filed": "2013-05-09",
+      "accepted_utc": "2013-05-08T22:36:23.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "ea5860492655f2935e7ef777c1e31e64fc5b94ca5033cc4604f09b2f91874776",
+      "supports": "Original statement document; accepted 2013-05-08 18:36 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2013-08-08": {
+      "published": "2013-08-08",
+      "title": "Goldman Sachs Form 10-Q filed 2013-08-08",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312513324664/d548138d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2013-08-08.html",
+      "filed": "2013-08-08",
+      "accepted_utc": "2013-08-07T22:48:16.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "eec8916df54f97fbdf8c31ce45e211a1451c142d6a74fb8054287feee8cdd9ed",
+      "supports": "Original statement document; accepted 2013-08-07 18:48 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2013-11-07": {
+      "published": "2013-11-07",
+      "title": "Goldman Sachs Form 10-Q filed 2013-11-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312513430752/d590232d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2013-11-07.html",
+      "filed": "2013-11-07",
+      "accepted_utc": "2013-11-07T01:15:16.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "472824c6db37b1bf01edd17da0fd29f0378adbe367b563e493edf6b40f97c536",
+      "supports": "Original statement document; accepted 2013-11-06 20:15 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-K-2014-02-28": {
+      "published": "2014-02-28",
+      "title": "Goldman Sachs Form 10-K filed 2014-02-28",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312514073792/d655877d10k.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2014-02-28.html",
+      "filed": "2014-02-28",
+      "accepted_utc": "2014-02-28T00:38:13.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "ed3f4c6f9faabf8f5d35b4dbaf8ace5bc7b1e0d64d9415623b937667ee5832f7",
+      "supports": "Original statement document; accepted 2014-02-27 19:38 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "GS-WIRE-2012-04-17": {
+      "published": "2012-04-17",
+      "title": "Goldman Sachs Reports First Quarter Earnings Per Common Share of $3.92 and Increases the Quarterly Dividend to $0.46 Per Common Share",
+      "url": "http://www.reuters.com/article/2012/04/17/idUS112036+17-Apr-2012+BW20120417",
+      "mirror": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20120417.pkl",
+      "supports": "The issuer headline explicitly states its new regular quarterly common dividend"
+    },
+    "GS-WIRE-2012-10-16": {
+      "published": "2012-10-16",
+      "title": "Goldman Sachs Reports Third Quarter Earnings Per Common Share of $2.85 and Increases the Quarterly Dividend to $0.50 Per Common Share",
+      "url": "http://www.reuters.com/article/2012/10/16/idUS97917+16-Oct-2012+BW20121016",
+      "mirror": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20121016.pkl",
+      "supports": "The issuer headline explicitly states its new regular quarterly common dividend"
+    },
+    "GS-WIRE-2013-10-17": {
+      "published": "2013-10-17",
+      "title": "Goldman Sachs Reports Third Quarter Earnings Per Common Share of $2.88 and Increases the Quarterly Dividend to $0.55 Per Common Share",
+      "url": "http://www.reuters.com/article/2013/10/17/ny-goldman-sachs-idUSnBw175606a+100+BSW20131017",
+      "mirror": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20131017.pkl",
+      "supports": "The issuer headline explicitly states its new regular quarterly common dividend"
     }
   },
   "history_vintages": [
@@ -1252,6 +1460,1318 @@
           ]
         }
       }
+    },
+    {
+      "source": "10-K-2010-03-01",
+      "published": "2010-03-01",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true,
+          "tax_expense_m": 6005
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true,
+          "tax_expense_m": 14
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true,
+          "tax_expense_m": 6444,
+          "groups": [
+            [
+              "Investment banking",
+              4797
+            ],
+            [
+              "Trading and principal investments",
+              28879
+            ],
+            [
+              "Asset management and securities services",
+              4090
+            ],
+            [
+              "Net interest income",
+              7407
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "source": "10-K-2011-03-01",
+      "published": "2011-03-01",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true,
+          "tax_expense_m": 14
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true,
+          "tax_expense_m": 6444
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true,
+          "tax_expense_m": 4538,
+          "groups": [
+            [
+              "Investment banking",
+              4810
+            ],
+            [
+              "Investment management",
+              4669
+            ],
+            [
+              "Commissions and fees",
+              3569
+            ],
+            [
+              "Market making",
+              13678
+            ],
+            [
+              "Other principal transactions",
+              6932
+            ],
+            [
+              "Net interest income",
+              5503
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "source": "10-K-2012-02-28",
+      "published": "2012-02-29",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true,
+          "tax_expense_m": 6444
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true,
+          "tax_expense_m": 4538
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923225,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true,
+          "tax_expense_m": 1727,
+          "groups": [
+            [
+              "Investment banking",
+              4361
+            ],
+            [
+              "Investment management",
+              4691
+            ],
+            [
+              "Commissions and fees",
+              3773
+            ],
+            [
+              "Market making",
+              9287
+            ],
+            [
+              "Other principal transactions",
+              1507
+            ],
+            [
+              "Net interest income",
+              5192
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "source": "10-K-2013-03-01",
+      "published": "2013-03-01",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true,
+          "tax_expense_m": 4538
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923225,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true,
+          "tax_expense_m": 1727
+        },
+        "2012": {
+          "net_revenue_m": 34163,
+          "compensation_m": 12944,
+          "pretax_income_m": 11207,
+          "diluted_eps": 14.13,
+          "diluted_shares_m": 516.1,
+          "total_assets_m": 938555,
+          "shareholders_equity_m": 75716,
+          "operating_expenses_m": 22956,
+          "fiscal_end": "2012-12-31",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true,
+          "tax_expense_m": 3732,
+          "groups": [
+            [
+              "Investment banking",
+              4941
+            ],
+            [
+              "Investment management",
+              4968
+            ],
+            [
+              "Commissions and fees",
+              3161
+            ],
+            [
+              "Market making",
+              11348
+            ],
+            [
+              "Other principal transactions",
+              5865
+            ],
+            [
+              "Net interest income",
+              3880
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "source": "10-K-2014-02-28",
+      "published": "2014-02-28",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923225,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true,
+          "tax_expense_m": 1727
+        },
+        "2012": {
+          "net_revenue_m": 34163,
+          "compensation_m": 12944,
+          "pretax_income_m": 11207,
+          "diluted_eps": 14.13,
+          "diluted_shares_m": 516.1,
+          "total_assets_m": 938555,
+          "shareholders_equity_m": 75716,
+          "operating_expenses_m": 22956,
+          "fiscal_end": "2012-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true,
+          "tax_expense_m": 3732
+        },
+        "2013": {
+          "net_revenue_m": 34206,
+          "compensation_m": 12613,
+          "pretax_income_m": 11737,
+          "diluted_eps": 15.46,
+          "diluted_shares_m": 499.6,
+          "total_assets_m": 911507,
+          "shareholders_equity_m": 78467,
+          "operating_expenses_m": 22469,
+          "fiscal_end": "2013-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true,
+          "tax_expense_m": 3697,
+          "groups": [
+            [
+              "Investment banking",
+              6004
+            ],
+            [
+              "Investment management",
+              5194
+            ],
+            [
+              "Commissions and fees",
+              3255
+            ],
+            [
+              "Market making",
+              9368
+            ],
+            [
+              "Other principal transactions",
+              6993
+            ],
+            [
+              "Net interest income",
+              3392
+            ]
+          ]
+        }
+      }
     }
   ],
   "prints": [
@@ -1754,6 +3274,628 @@
         "tax_expense_m": 115
       },
       "balance_comparison_source": "10-Q-2008-10-08"
+    },
+    {
+      "published": "2010-03-01",
+      "source": "10-K-2010-03-01",
+      "fy": 2009,
+      "q": 4,
+      "quarter": "Q4 FY09",
+      "actual": {
+        "net_revenue_m": 9615,
+        "operating_expenses_m": 2238,
+        "pretax_income_m": 7377,
+        "diluted_eps": 8.2,
+        "dividends": 0.35,
+        "total_assets_m": 848942,
+        "shareholders_equity_m": 70714,
+        "diluted_shares_m": 550.9,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from the source table",
+        "compensation_m": -519
+      },
+      "year_ago": {
+        "net_revenue_m": -1578,
+        "operating_expenses_m": 2021,
+        "pretax_income_m": -3599,
+        "diluted_eps": -4.97,
+        "dividends": 0.35,
+        "total_assets_m": 884547,
+        "shareholders_equity_m": 64369,
+        "compensation_m": -490
+      },
+      "balance_comparison_source": "10-K-2010-03-01",
+      "supporting_sources": [
+        "10-Q-2009-11-04",
+        "10-Q-2008-10-08"
+      ],
+      "ytd_revenue_m": [
+        45173,
+        22222
+      ]
+    },
+    {
+      "published": "2010-05-10",
+      "source": "10-Q-2010-05-10",
+      "fy": 2010,
+      "q": 1,
+      "quarter": "Q1 FY10",
+      "actual": {
+        "net_revenue_m": 12775,
+        "operating_expenses_m": 7616,
+        "compensation_m": 5493,
+        "pretax_income_m": 5159,
+        "tax_expense_m": 1703,
+        "diluted_eps": 5.59,
+        "diluted_shares_m": 590.0,
+        "dividends": 0.35,
+        "total_assets_m": 880528,
+        "shareholders_equity_m": 72944
+      },
+      "year_ago": {
+        "net_revenue_m": 9425,
+        "operating_expenses_m": 6796,
+        "compensation_m": 4712,
+        "pretax_income_m": 2629,
+        "tax_expense_m": 815,
+        "diluted_eps": 3.39,
+        "diluted_shares_m": 489.2,
+        "dividends": 0,
+        "total_assets_m": 925290,
+        "shareholders_equity_m": 63553
+      },
+      "balance_comparison_source": "10-Q-2009-05-06",
+      "ytd_revenue_m": [
+        12775,
+        9425
+      ]
+    },
+    {
+      "published": "2010-08-09",
+      "source": "10-Q-2010-08-09",
+      "fy": 2010,
+      "q": 2,
+      "quarter": "Q2 FY10",
+      "actual": {
+        "net_revenue_m": 8841,
+        "operating_expenses_m": 7393,
+        "compensation_m": 3802,
+        "pretax_income_m": 1448,
+        "tax_expense_m": 835,
+        "diluted_eps": 0.78,
+        "diluted_shares_m": 580.4,
+        "dividends": 0.35,
+        "total_assets_m": 883188,
+        "shareholders_equity_m": 73819
+      },
+      "year_ago": {
+        "net_revenue_m": 13761,
+        "operating_expenses_m": 8732,
+        "compensation_m": 6649,
+        "pretax_income_m": 5029,
+        "tax_expense_m": 1594,
+        "diluted_eps": 4.93,
+        "diluted_shares_m": 551.0,
+        "dividends": 0.35,
+        "total_assets_m": 889544,
+        "shareholders_equity_m": 62813
+      },
+      "balance_comparison_source": "10-Q-2009-08-05",
+      "ytd_revenue_m": [
+        21616,
+        23186
+      ]
+    },
+    {
+      "published": "2010-11-09",
+      "source": "10-Q-2010-11-09",
+      "fy": 2010,
+      "q": 3,
+      "quarter": "Q3 FY10",
+      "actual": {
+        "net_revenue_m": 8903,
+        "operating_expenses_m": 6092,
+        "compensation_m": 3828,
+        "pretax_income_m": 2811,
+        "tax_expense_m": 913,
+        "diluted_eps": 2.98,
+        "diluted_shares_m": 582.7,
+        "dividends": 0.35,
+        "total_assets_m": 908679,
+        "shareholders_equity_m": 75657
+      },
+      "year_ago": {
+        "net_revenue_m": 12372,
+        "operating_expenses_m": 7578,
+        "compensation_m": 5351,
+        "pretax_income_m": 4794,
+        "tax_expense_m": 1606,
+        "diluted_eps": 5.25,
+        "diluted_shares_m": 576.9,
+        "dividends": 0.35,
+        "total_assets_m": 882185,
+        "shareholders_equity_m": 65354
+      },
+      "balance_comparison_source": "10-Q-2009-11-04",
+      "ytd_revenue_m": [
+        30519,
+        35558
+      ]
+    },
+    {
+      "published": "2011-03-01",
+      "source": "10-K-2011-03-01",
+      "fy": 2010,
+      "q": 4,
+      "quarter": "Q4 FY10",
+      "actual": {
+        "net_revenue_m": 8642,
+        "operating_expenses_m": 5168,
+        "pretax_income_m": 3474,
+        "diluted_eps": 3.79,
+        "dividends": 0.35,
+        "total_assets_m": 911332,
+        "shareholders_equity_m": 77356,
+        "diluted_shares_m": 585.3,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from the source table",
+        "compensation_m": 2253
+      },
+      "year_ago": {
+        "net_revenue_m": 9615,
+        "operating_expenses_m": 2238,
+        "pretax_income_m": 7377,
+        "diluted_eps": 8.2,
+        "dividends": 0.35,
+        "total_assets_m": 848942,
+        "shareholders_equity_m": 70714,
+        "compensation_m": -519
+      },
+      "balance_comparison_source": "10-K-2011-03-01",
+      "supporting_sources": [
+        "10-Q-2010-11-09",
+        "10-Q-2009-11-04"
+      ],
+      "ytd_revenue_m": [
+        39161,
+        45173
+      ]
+    },
+    {
+      "published": "2011-05-10",
+      "source": "10-Q-2011-05-10",
+      "fy": 2011,
+      "q": 1,
+      "quarter": "Q1 FY11",
+      "actual": {
+        "net_revenue_m": 11894,
+        "operating_expenses_m": 7854,
+        "compensation_m": 5233,
+        "pretax_income_m": 4040,
+        "tax_expense_m": 1305,
+        "diluted_eps": 1.56,
+        "diluted_shares_m": 583.0,
+        "dividends": 0.35,
+        "total_assets_m": 933289,
+        "shareholders_equity_m": 72469
+      },
+      "year_ago": {
+        "net_revenue_m": 12775,
+        "operating_expenses_m": 7616,
+        "compensation_m": 5493,
+        "pretax_income_m": 5159,
+        "tax_expense_m": 1703,
+        "diluted_eps": 5.59,
+        "diluted_shares_m": 590.0,
+        "dividends": 0.35,
+        "total_assets_m": 880528,
+        "shareholders_equity_m": 72944
+      },
+      "balance_comparison_source": "10-Q-2010-05-10",
+      "ytd_revenue_m": [
+        11894,
+        12775
+      ]
+    },
+    {
+      "published": "2011-08-09",
+      "source": "10-Q-2011-08-09",
+      "fy": 2011,
+      "q": 2,
+      "quarter": "Q2 FY11",
+      "actual": {
+        "net_revenue_m": 7281,
+        "operating_expenses_m": 5669,
+        "compensation_m": 3204,
+        "pretax_income_m": 1612,
+        "tax_expense_m": 525,
+        "diluted_eps": 1.85,
+        "diluted_shares_m": 569.5,
+        "dividends": 0.35,
+        "total_assets_m": 936910,
+        "shareholders_equity_m": 72356
+      },
+      "year_ago": {
+        "net_revenue_m": 8841,
+        "operating_expenses_m": 7393,
+        "compensation_m": 3802,
+        "pretax_income_m": 1448,
+        "tax_expense_m": 835,
+        "diluted_eps": 0.78,
+        "diluted_shares_m": 580.4,
+        "dividends": 0.35,
+        "total_assets_m": 883188,
+        "shareholders_equity_m": 73819
+      },
+      "balance_comparison_source": "10-Q-2010-08-09",
+      "ytd_revenue_m": [
+        19175,
+        21616
+      ]
+    },
+    {
+      "published": "2011-11-09",
+      "source": "10-Q-2011-11-09",
+      "fy": 2011,
+      "q": 3,
+      "quarter": "Q3 FY11",
+      "actual": {
+        "net_revenue_m": 3587,
+        "operating_expenses_m": 4317,
+        "compensation_m": 1578,
+        "pretax_income_m": -730,
+        "tax_expense_m": -337,
+        "diluted_eps": -0.84,
+        "diluted_shares_m": 518.2,
+        "dividends": 0.35,
+        "total_assets_m": 948909,
+        "shareholders_equity_m": 70088
+      },
+      "year_ago": {
+        "net_revenue_m": 8903,
+        "operating_expenses_m": 6092,
+        "compensation_m": 3828,
+        "pretax_income_m": 2811,
+        "tax_expense_m": 913,
+        "diluted_eps": 2.98,
+        "diluted_shares_m": 582.7,
+        "dividends": 0.35,
+        "total_assets_m": 908679,
+        "shareholders_equity_m": 75657
+      },
+      "balance_comparison_source": "10-Q-2010-11-09",
+      "ytd_revenue_m": [
+        22762,
+        30519
+      ]
+    },
+    {
+      "published": "2012-02-29",
+      "source": "10-K-2012-02-28",
+      "fy": 2011,
+      "q": 4,
+      "quarter": "Q4 FY11",
+      "actual": {
+        "net_revenue_m": 6049,
+        "operating_expenses_m": 4802,
+        "pretax_income_m": 1247,
+        "diluted_eps": 1.84,
+        "dividends": 0.35,
+        "total_assets_m": 923225,
+        "shareholders_equity_m": 70379,
+        "diluted_shares_m": 556.9,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from the source table",
+        "compensation_m": 2208
+      },
+      "year_ago": {
+        "net_revenue_m": 8642,
+        "operating_expenses_m": 5168,
+        "pretax_income_m": 3474,
+        "diluted_eps": 3.79,
+        "dividends": 0.35,
+        "total_assets_m": 911332,
+        "shareholders_equity_m": 77356,
+        "compensation_m": 2253
+      },
+      "balance_comparison_source": "10-K-2012-02-28",
+      "supporting_sources": [
+        "10-Q-2011-11-09",
+        "10-Q-2010-11-09"
+      ],
+      "ytd_revenue_m": [
+        28811,
+        39161
+      ]
+    },
+    {
+      "published": "2012-05-10",
+      "source": "10-Q-2012-05-10",
+      "fy": 2012,
+      "q": 1,
+      "quarter": "Q1 FY12",
+      "actual": {
+        "net_revenue_m": 9949,
+        "operating_expenses_m": 6768,
+        "compensation_m": 4378,
+        "pretax_income_m": 3181,
+        "tax_expense_m": 1072,
+        "diluted_eps": 3.92,
+        "diluted_shares_m": 529.2,
+        "dividends": 0.35,
+        "total_assets_m": 950932,
+        "shareholders_equity_m": 71656
+      },
+      "year_ago": {
+        "net_revenue_m": 11894,
+        "operating_expenses_m": 7854,
+        "compensation_m": 5233,
+        "pretax_income_m": 4040,
+        "tax_expense_m": 1305,
+        "diluted_eps": 1.56,
+        "diluted_shares_m": 583.0,
+        "dividends": 0.35,
+        "total_assets_m": 933289,
+        "shareholders_equity_m": 72469
+      },
+      "balance_comparison_source": "10-Q-2011-05-10",
+      "ytd_revenue_m": [
+        9949,
+        11894
+      ]
+    },
+    {
+      "published": "2012-08-09",
+      "source": "10-Q-2012-08-09",
+      "fy": 2012,
+      "q": 2,
+      "quarter": "Q2 FY12",
+      "actual": {
+        "net_revenue_m": 6627,
+        "operating_expenses_m": 5212,
+        "compensation_m": 2915,
+        "pretax_income_m": 1415,
+        "tax_expense_m": 453,
+        "diluted_eps": 1.78,
+        "diluted_shares_m": 520.3,
+        "dividends": 0.46,
+        "total_assets_m": 948638,
+        "shareholders_equity_m": 72855
+      },
+      "year_ago": {
+        "net_revenue_m": 7281,
+        "operating_expenses_m": 5669,
+        "compensation_m": 3204,
+        "pretax_income_m": 1612,
+        "tax_expense_m": 525,
+        "diluted_eps": 1.85,
+        "diluted_shares_m": 569.5,
+        "dividends": 0.35,
+        "total_assets_m": 936910,
+        "shareholders_equity_m": 72356
+      },
+      "balance_comparison_source": "10-Q-2011-08-09",
+      "ytd_revenue_m": [
+        16576,
+        19175
+      ]
+    },
+    {
+      "published": "2012-11-08",
+      "source": "10-Q-2012-11-08",
+      "fy": 2012,
+      "q": 3,
+      "quarter": "Q3 FY12",
+      "actual": {
+        "net_revenue_m": 8351,
+        "operating_expenses_m": 6053,
+        "compensation_m": 3675,
+        "pretax_income_m": 2298,
+        "tax_expense_m": 786,
+        "diluted_eps": 2.85,
+        "diluted_shares_m": 510.9,
+        "dividends": 0.46,
+        "total_assets_m": 949207,
+        "shareholders_equity_m": 73687
+      },
+      "year_ago": {
+        "net_revenue_m": 3587,
+        "operating_expenses_m": 4317,
+        "compensation_m": 1578,
+        "pretax_income_m": -730,
+        "tax_expense_m": -337,
+        "diluted_eps": -0.84,
+        "diluted_shares_m": 518.2,
+        "dividends": 0.35,
+        "total_assets_m": 948909,
+        "shareholders_equity_m": 70088
+      },
+      "balance_comparison_source": "10-Q-2011-11-09",
+      "ytd_revenue_m": [
+        24927,
+        22762
+      ]
+    },
+    {
+      "published": "2013-03-01",
+      "source": "10-K-2013-03-01",
+      "fy": 2012,
+      "q": 4,
+      "quarter": "Q4 FY12",
+      "actual": {
+        "net_revenue_m": 9236,
+        "operating_expenses_m": 4923,
+        "pretax_income_m": 4313,
+        "diluted_eps": 5.6,
+        "dividends": 0.5,
+        "total_assets_m": 938555,
+        "shareholders_equity_m": 75716,
+        "diluted_shares_m": 516.1,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from the source table",
+        "compensation_m": 1976
+      },
+      "year_ago": {
+        "net_revenue_m": 6049,
+        "operating_expenses_m": 4802,
+        "pretax_income_m": 1247,
+        "diluted_eps": 1.84,
+        "dividends": 0.35,
+        "total_assets_m": 923225,
+        "shareholders_equity_m": 70379,
+        "compensation_m": 2208
+      },
+      "balance_comparison_source": "10-K-2013-03-01",
+      "supporting_sources": [
+        "10-Q-2012-11-08",
+        "10-Q-2011-11-09"
+      ],
+      "ytd_revenue_m": [
+        34163,
+        28811
+      ]
+    },
+    {
+      "published": "2013-05-09",
+      "source": "10-Q-2013-05-09",
+      "fy": 2013,
+      "q": 1,
+      "quarter": "Q1 FY13",
+      "actual": {
+        "net_revenue_m": 10090,
+        "operating_expenses_m": 6717,
+        "compensation_m": 4339,
+        "pretax_income_m": 3373,
+        "tax_expense_m": 1113,
+        "diluted_eps": 4.29,
+        "diluted_shares_m": 509.8,
+        "dividends": 0.5,
+        "total_assets_m": 959223,
+        "shareholders_equity_m": 77228
+      },
+      "year_ago": {
+        "net_revenue_m": 9949,
+        "operating_expenses_m": 6768,
+        "compensation_m": 4378,
+        "pretax_income_m": 3181,
+        "tax_expense_m": 1072,
+        "diluted_eps": 3.92,
+        "diluted_shares_m": 529.2,
+        "dividends": 0.35,
+        "total_assets_m": 950932,
+        "shareholders_equity_m": 71656
+      },
+      "balance_comparison_source": "10-Q-2012-05-10",
+      "ytd_revenue_m": [
+        10090,
+        9949
+      ]
+    },
+    {
+      "published": "2013-08-08",
+      "source": "10-Q-2013-08-08",
+      "fy": 2013,
+      "q": 2,
+      "quarter": "Q2 FY13",
+      "actual": {
+        "net_revenue_m": 8612,
+        "operating_expenses_m": 5967,
+        "compensation_m": 3703,
+        "pretax_income_m": 2645,
+        "tax_expense_m": 714,
+        "diluted_eps": 3.7,
+        "diluted_shares_m": 503.5,
+        "dividends": 0.5,
+        "total_assets_m": 938456,
+        "shareholders_equity_m": 78043
+      },
+      "year_ago": {
+        "net_revenue_m": 6627,
+        "operating_expenses_m": 5212,
+        "compensation_m": 2915,
+        "pretax_income_m": 1415,
+        "tax_expense_m": 453,
+        "diluted_eps": 1.78,
+        "diluted_shares_m": 520.3,
+        "dividends": 0.46,
+        "total_assets_m": 948638,
+        "shareholders_equity_m": 72855
+      },
+      "balance_comparison_source": "10-Q-2012-08-09",
+      "ytd_revenue_m": [
+        18702,
+        16576
+      ]
+    },
+    {
+      "published": "2013-11-07",
+      "source": "10-Q-2013-11-07",
+      "fy": 2013,
+      "q": 3,
+      "quarter": "Q3 FY13",
+      "actual": {
+        "net_revenue_m": 6722,
+        "operating_expenses_m": 4555,
+        "compensation_m": 2382,
+        "pretax_income_m": 2167,
+        "tax_expense_m": 650,
+        "diluted_eps": 2.88,
+        "diluted_shares_m": 496.4,
+        "dividends": 0.5,
+        "total_assets_m": 923223,
+        "shareholders_equity_m": 77616
+      },
+      "year_ago": {
+        "net_revenue_m": 8351,
+        "operating_expenses_m": 6053,
+        "compensation_m": 3675,
+        "pretax_income_m": 2298,
+        "tax_expense_m": 786,
+        "diluted_eps": 2.85,
+        "diluted_shares_m": 510.9,
+        "dividends": 0.46,
+        "total_assets_m": 949207,
+        "shareholders_equity_m": 73687
+      },
+      "balance_comparison_source": "10-Q-2012-11-08",
+      "ytd_revenue_m": [
+        25424,
+        24927
+      ]
+    },
+    {
+      "published": "2014-02-28",
+      "source": "10-K-2014-02-28",
+      "fy": 2013,
+      "q": 4,
+      "quarter": "Q4 FY13",
+      "actual": {
+        "net_revenue_m": 8782,
+        "operating_expenses_m": 5230,
+        "pretax_income_m": 3552,
+        "diluted_eps": 4.6,
+        "dividends": 0.55,
+        "total_assets_m": 911507,
+        "shareholders_equity_m": 78467,
+        "diluted_shares_m": 499.6,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from the source table",
+        "compensation_m": 2189
+      },
+      "year_ago": {
+        "net_revenue_m": 9236,
+        "operating_expenses_m": 4923,
+        "pretax_income_m": 4313,
+        "diluted_eps": 5.6,
+        "dividends": 0.5,
+        "total_assets_m": 938555,
+        "shareholders_equity_m": 75716,
+        "compensation_m": 1976
+      },
+      "balance_comparison_source": "10-K-2014-02-28",
+      "supporting_sources": [
+        "10-Q-2013-11-07",
+        "10-Q-2012-11-08"
+      ],
+      "ytd_revenue_m": [
+        34206,
+        34163
+      ]
     }
   ],
   "earnings_calendar": [
@@ -1820,6 +3962,408 @@
       "headline": "Goldman Sachs Reports Third Quarter Earnings Per Common Share of $5.25",
       "publication_url": "http://www.reuters.com/article/pressRelease/idUS102580+15-Oct-2009+BW20091015",
       "archived_feed_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20091015.pkl"
+    },
+    {
+      "published": "2010-01-21",
+      "fiscal_year": 2009,
+      "fiscal_quarter": 4,
+      "release_date": "2010-01-21",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "January 21, 2010 at 8 AM EST",
+        "reported_quarter_eps": 8.2,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "contemporaneous_news_headline",
+        "official_archive_url": "http://www.reuters.com/article/globalMarketsNews/idUSTRE60K2X320100121",
+        "headline": "Goldman Sachs rises after Q4 results",
+        "timestamp_as_archived": "20100121 8:10AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20100121.pkl"
+      },
+      "issuer_earnings_call": {
+        "source_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/183723-the-goldman-sachs-group-inc-q4-2009-earnings-call-transcript.txt",
+        "call_timestamp_as_archived": "2010-01-21 11:00 ET",
+        "not_a_press_release_time": true,
+        "issuer_full_year_diluted_eps": 22.13,
+        "issuer_quarter_diluted_eps": 8.2,
+        "annual_exact_quote": "Full year net revenues for 2009 were $45.2 billion Net earnings were $13.4 billion and earnings per diluted share were $22.13.",
+        "quarter_exact_quote": "For the fourth quarter net revenues were $9.6 billion, net earnings were $4.9 billion and earnings per diluted share were $8.20."
+      }
+    },
+    {
+      "published": "2010-04-20",
+      "fiscal_year": 2010,
+      "fiscal_quarter": 1,
+      "release_date": "2010-04-20",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "April 20, 2010 at 7 AM EDT",
+        "reported_quarter_eps": 5.59,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/pressRelease/idUS108240+20-Apr-2010+BW20100420",
+        "headline": "Goldman Sachs Reports First Quarter Earnings Per Common Share of $5.59",
+        "timestamp_as_archived": "20100420 7:01AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20100420.pkl"
+      },
+      "issuer_headline_quarter_eps": 5.59
+    },
+    {
+      "published": "2010-07-20",
+      "fiscal_year": 2010,
+      "fiscal_quarter": 2,
+      "release_date": "2010-07-20",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "July 20, 2010 at 8 AM EDT",
+        "reported_quarter_eps": 0.78,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/companyNewsAndPR/idUS113485+20-Jul-2010+BW20100720",
+        "headline": "Goldman Sachs Reports Second Quarter Earnings Per Common Share of $0.78.  Excluding the Impact of the U.K. Bank Payroll Tax and the SEC Settlement, Earnings Per Common Share Were $2.75. (1)",
+        "timestamp_as_archived": "20100720 8:05AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20100720.pkl"
+      },
+      "issuer_headline_quarter_eps": 0.78,
+      "adjusted_quarter_eps": 2.75,
+      "company_adjustment": "excluding the impact of the U.K. bank payroll tax and the SEC settlement"
+    },
+    {
+      "published": "2010-10-19",
+      "fiscal_year": 2010,
+      "fiscal_quarter": 3,
+      "release_date": "2010-10-19",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "October 19, 2010 at 8 AM EDT",
+        "reported_quarter_eps": 2.98,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2010/10/19/idUS120775+19-Oct-2010+BW20101019",
+        "headline": "Goldman Sachs Reports Third Quarter Earnings Per Common Share of $2.98",
+        "timestamp_as_archived": "20101019 8:01AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20101019.pkl"
+      },
+      "issuer_headline_quarter_eps": 2.98
+    },
+    {
+      "published": "2011-01-19",
+      "fiscal_year": 2010,
+      "fiscal_quarter": 4,
+      "release_date": "2011-01-19",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "January 19, 2011 at 8 AM EST",
+        "reported_quarter_eps": 3.79,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2011/01/19/idUS126143+19-Jan-2011+BW20110119",
+        "headline": "Goldman Sachs Reports Earnings Per Common Share of $13.18 for 2010",
+        "timestamp_as_archived": "20110119 8:02AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20110119.pkl"
+      },
+      "issuer_headline_full_year_eps": 13.18
+    },
+    {
+      "published": "2011-04-19",
+      "fiscal_year": 2011,
+      "fiscal_quarter": 1,
+      "release_date": "2011-04-19",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "April 19, 2011 at 8 AM EDT",
+        "reported_quarter_eps": 1.56,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2011/04/19/idUS126342+19-Apr-2011+BW20110419",
+        "headline": "Goldman Sachs Reports First Quarter Earnings Per Common Share of $1.56.  Excluding a Preferred Dividend of $1.64 Billion Related to the Redemption of the Firm`s Series G Preferred Stock, Earnings Per Common Share Were $4.38.",
+        "timestamp_as_archived": "20110419 8:02AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20110419.pkl"
+      },
+      "issuer_headline_quarter_eps": 1.56,
+      "adjusted_quarter_eps": 4.38,
+      "company_adjustment": "excluding a preferred dividend of $1.64 billion related to the redemption of Series G preferred stock"
+    },
+    {
+      "published": "2011-07-19",
+      "fiscal_year": 2011,
+      "fiscal_quarter": 2,
+      "release_date": "2011-07-19",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "July 19, 2011 at 8 AM EDT",
+        "reported_quarter_eps": 1.85,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2011/07/19/idUS124430+19-Jul-2011+BW20110719",
+        "headline": "Goldman Sachs Reports Second Quarter Earnings Per Common Share of $1.85",
+        "timestamp_as_archived": "20110719 8:00AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20110719.pkl"
+      },
+      "issuer_headline_quarter_eps": 1.85
+    },
+    {
+      "published": "2011-10-18",
+      "fiscal_year": 2011,
+      "fiscal_quarter": 3,
+      "release_date": "2011-10-18",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "October 18, 2011 at 7 AM EDT",
+        "reported_quarter_eps": -0.84,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2011/10/18/idUS120556+18-Oct-2011+BW20111018",
+        "headline": "Goldman Sachs Reports Third Quarter Loss Per Common Share of $0.84",
+        "timestamp_as_archived": "20111018 7:35AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20111018.pkl"
+      },
+      "issuer_headline_quarter_eps": -0.84
+    },
+    {
+      "published": "2012-01-18",
+      "fiscal_year": 2011,
+      "fiscal_quarter": 4,
+      "release_date": "2012-01-18",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "January 18, 2012 at 7 AM EST",
+        "reported_quarter_eps": 1.84,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2012/01/18/idUS111351+18-Jan-2012+BW20120118",
+        "headline": "Goldman Sachs Reports Earnings Per Common Share of $4.51 for 2011",
+        "timestamp_as_archived": "20120118 7:40AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20120118.pkl"
+      },
+      "issuer_headline_full_year_eps": 4.51
+    },
+    {
+      "published": "2012-04-17",
+      "fiscal_year": 2012,
+      "fiscal_quarter": 1,
+      "release_date": "2012-04-17",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "April 17, 2012 at 7 AM EDT",
+        "reported_quarter_eps": 3.92,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2012/04/17/idUS112036+17-Apr-2012+BW20120417",
+        "headline": "Goldman Sachs Reports First Quarter Earnings Per Common Share of $3.92 and Increases the Quarterly Dividend to $0.46 Per Common Share",
+        "timestamp_as_archived": "20120417 7:25AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20120417.pkl"
+      },
+      "issuer_headline_quarter_eps": 3.92,
+      "announced_regular_quarterly_dividend": 0.46,
+      "dividend_action_evidence": {
+        "amount_per_common_share": 0.46,
+        "earliest_verified_public_date": "2012-04-17",
+        "announcement_basis": "issuer headline explicitly states that the quarterly dividend was increased; later filing confirms Board action",
+        "board_action_date": "2012-04-16",
+        "confirmation_filing_date": "2012-05-10",
+        "board_confirmation_exact_quote": "On April 16, 2012, the Board of Directors of Group Inc. (Board) increased the firm’s quarterly dividend to $0.46 per common share from $0.35 per common share. The dividend will be paid on June 28, 2012 to common shareholders of record on May 31, 2012.",
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312512222707/d330759d10q.htm",
+        "pinned_10q_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2012-05-10.html"
+      }
+    },
+    {
+      "published": "2012-07-17",
+      "fiscal_year": 2012,
+      "fiscal_quarter": 2,
+      "release_date": "2012-07-17",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "July 17, 2012 at 7 AM EDT",
+        "reported_quarter_eps": 1.78,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2012/07/17/idUS110866+17-Jul-2012+BW20120717",
+        "headline": "Goldman Sachs Reports Second Quarter Earnings Per Common Share of $1.78",
+        "timestamp_as_archived": "20120717 7:35AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20120717.pkl"
+      },
+      "issuer_headline_quarter_eps": 1.78
+    },
+    {
+      "published": "2012-10-16",
+      "fiscal_year": 2012,
+      "fiscal_quarter": 3,
+      "release_date": "2012-10-16",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "October 16, 2012 at 7 AM EDT",
+        "reported_quarter_eps": 2.85,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2012/10/16/idUS97917+16-Oct-2012+BW20121016",
+        "headline": "Goldman Sachs Reports Third Quarter Earnings Per Common Share of $2.85 and Increases the Quarterly Dividend to $0.50 Per Common Share",
+        "timestamp_as_archived": "20121016 7:35AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20121016.pkl"
+      },
+      "issuer_headline_quarter_eps": 2.85,
+      "announced_regular_quarterly_dividend": 0.5,
+      "dividend_action_evidence": {
+        "amount_per_common_share": 0.5,
+        "earliest_verified_public_date": "2012-10-16",
+        "announcement_basis": "issuer headline explicitly states that the quarterly dividend was increased; later filing confirms Board action",
+        "board_action_date": "2012-10-15",
+        "confirmation_filing_date": "2012-11-08",
+        "board_confirmation_exact_quote": "On October 15, 2012, the Board of Directors of Group Inc. (Board) increased the firm’s quarterly dividend to $0.50 per common share from $0.46 per common share. The dividend will be paid on December 28, 2012 to common shareholders of record on November 30, 2012.",
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312512458820/d411053d10q.htm",
+        "pinned_10q_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2012-11-08.html"
+      }
+    },
+    {
+      "published": "2013-01-16",
+      "fiscal_year": 2012,
+      "fiscal_quarter": 4,
+      "release_date": "2013-01-16",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "January 16, 2013 at 7 AM EST",
+        "reported_quarter_eps": 5.6,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2013/01/16/ny-goldman-sachs-idUSnBw5qBQ5wa+118+BSW20130116",
+        "headline": "Goldman Sachs Reports Earnings Per Common Share of $14.13 for 2012",
+        "timestamp_as_archived": "20130116 7:35AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20130116.pkl"
+      },
+      "issuer_headline_full_year_eps": 14.13
+    },
+    {
+      "published": "2013-04-16",
+      "fiscal_year": 2013,
+      "fiscal_quarter": 1,
+      "release_date": "2013-04-16",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "April 16, 2013 at 7 AM EDT",
+        "reported_quarter_eps": 4.29,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2013/04/16/ny-goldman-sachs-idUSnBwbhcWFha+10c+BSW20130416",
+        "headline": "Goldman Sachs Reports First Quarter Earnings Per Common Share of $4.29",
+        "timestamp_as_archived": "20130416 7:35AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20130416.pkl"
+      },
+      "issuer_headline_quarter_eps": 4.29
+    },
+    {
+      "published": "2013-07-16",
+      "fiscal_year": 2013,
+      "fiscal_quarter": 2,
+      "release_date": "2013-07-16",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "July 16, 2013 at 7 AM EDT",
+        "reported_quarter_eps": 3.7,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2013/07/16/ny-goldman-sachs-idUSnBw165748a+100+BSW20130716",
+        "headline": "Goldman Sachs Reports Second Quarter Earnings Per Common Share of $3.70",
+        "timestamp_as_archived": "20130716 7:35AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20130716.pkl"
+      },
+      "issuer_headline_quarter_eps": 3.7
+    },
+    {
+      "published": "2013-10-17",
+      "fiscal_year": 2013,
+      "fiscal_quarter": 3,
+      "release_date": "2013-10-17",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "October 17, 2013 at 7 AM EDT",
+        "reported_quarter_eps": 2.88,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2013/10/17/ny-goldman-sachs-idUSnBw175606a+100+BSW20131017",
+        "headline": "Goldman Sachs Reports Third Quarter Earnings Per Common Share of $2.88 and Increases the Quarterly Dividend to $0.55 Per Common Share",
+        "timestamp_as_archived": "20131017 7:35AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20131017.pkl"
+      },
+      "issuer_headline_quarter_eps": 2.88,
+      "announced_regular_quarterly_dividend": 0.55,
+      "dividend_action_evidence": {
+        "amount_per_common_share": 0.55,
+        "earliest_verified_public_date": "2013-10-17",
+        "announcement_basis": "issuer headline explicitly states that the quarterly dividend was increased; later filing confirms Board action",
+        "board_action_date": "2013-10-16",
+        "confirmation_filing_date": "2013-11-07",
+        "board_confirmation_exact_quote": "On October 16, 2013, the Board of Directors of Group Inc. (Board) increased the firm’s quarterly dividend to $0.55 per common share from $0.50 per common share. The dividend will be paid on December 30, 2013 to common shareholders of record on December 2, 2013.",
+        "sec_filing_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312513430752/d590232d10q.htm",
+        "pinned_10q_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2013-11-07.html"
+      }
+    },
+    {
+      "published": "2014-01-16",
+      "fiscal_year": 2013,
+      "fiscal_quarter": 4,
+      "release_date": "2014-01-16",
+      "session": "before_regular_market_open",
+      "sec_8k_acceptance_timestamp": null,
+      "independent_calendar": {
+        "calendar_entry": "January 16, 2014 at 7 AM EST",
+        "reported_quarter_eps": 4.6,
+        "source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "contemporaneous_archive": {
+        "notice_type": "issuer_press_release_headline",
+        "official_archive_url": "http://www.reuters.com/article/2014/01/16/ny-goldman-sachs-idUSnBw165701a+100+BSW20140116",
+        "headline": "Goldman Sachs Reports Earnings Per Common Share of $15.46 for 2013",
+        "timestamp_as_archived": "20140116 7:35AM UTC",
+        "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20140116.pkl"
+      },
+      "issuer_headline_full_year_eps": 15.46
     }
   ],
   "calibration": [
@@ -2058,6 +4602,21 @@
       "published": "2009-11-05",
       "source": "10-Q-2009-11-04",
       "quarterly_rate": 0.35
+    },
+    {
+      "published": "2012-04-17",
+      "source": "GS-WIRE-2012-04-17",
+      "quarterly_rate": 0.46
+    },
+    {
+      "published": "2012-10-16",
+      "source": "GS-WIRE-2012-10-16",
+      "quarterly_rate": 0.5
+    },
+    {
+      "published": "2013-10-17",
+      "source": "GS-WIRE-2013-10-17",
+      "quarterly_rate": 0.55
     }
   ],
   "business_sources": [
@@ -2067,5 +4626,6 @@
   "kind": "DURABLE",
   "profile": "The annual filing states that conditions in global financial markets and the economy materially affect the businesses. Provisional profile follows the bank precedent when the issuer does not call the business cyclical.",
   "filing_note": "PROVISIONAL: uses the original annual and quarterly statement copies. Exact 8-K availability and guidance inventory remain unresolved.",
-  "guidance_note": "No numeric firm-wide guide verified in this limited filing set; uses the most recently verified quarterly net revenue growth."
+  "guidance_note": "No numeric firm-wide guide verified in this limited filing set; uses the most recently verified quarterly net revenue growth.",
+  "archived_coverage_from": "2010-01-01"
 }
