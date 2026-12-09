@@ -21,6 +21,7 @@ SYMBOL = "BAC"
 DRAFT_START = "2008-01-01"
 DRAFT_END = "2019-04-26"
 LATER_DRAFT_INTERVAL = ("2025-07-16", "2026-12-04")
+EARLY_2025_DRAFT_INTERVAL = ("2025-01-06", "2025-07-11")
 
 
 def provisional_through(facts):
@@ -29,6 +30,8 @@ def provisional_through(facts):
 
 def draft_intervals(facts):
     intervals = [(DRAFT_START, provisional_through(facts))]
+    if facts.get("early_2025_draft_interval") == list(EARLY_2025_DRAFT_INTERVAL):
+        intervals.append(EARLY_2025_DRAFT_INTERVAL)
     if facts.get("later_draft_interval") == list(LATER_DRAFT_INTERVAL):
         intervals.append(LATER_DRAFT_INTERVAL)
     return intervals
