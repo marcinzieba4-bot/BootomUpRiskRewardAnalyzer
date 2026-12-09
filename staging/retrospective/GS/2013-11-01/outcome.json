@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "GS",
+ "as_of": "2013-11-01",
+ "computed": "2026-12-09",
+ "data_source": "Yahoo Finance daily closes + dividends (GS, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2014-05-01",
+   "price": 160.37,
+   "dividends": 1.1,
+   "total_return_pct": -0.4,
+   "benchmark_total_return_pct": 7.9,
+   "excess_pct": -8.3,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2014-10-31",
+   "price": 189.99,
+   "dividends": 2.2,
+   "total_return_pct": 18.6,
+   "benchmark_total_return_pct": 16.5,
+   "excess_pct": 2.1,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2015-10-30",
+   "price": 187.5,
+   "dividends": 4.7,
+   "total_return_pct": 18.6,
+   "benchmark_total_return_pct": 22.4,
+   "excess_pct": -3.8,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2016-11-01",
+   "price": 178.06,
+   "dividends": 7.3,
+   "total_return_pct": 14.4,
+   "benchmark_total_return_pct": 26.7,
+   "excess_pct": -12.3,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2015-06-23",
+   "price": 218.4
+  },
+  "low": {
+   "date": "2014-04-11",
+   "price": 152.72
+  },
+  "max_drawdown_pct": -21.3,
+  "return_to_avg_price_m12_m24_pct": 19.5
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "FAIR: should land within +/-15pp of the benchmark",
+  "hit": true
+ }
+}

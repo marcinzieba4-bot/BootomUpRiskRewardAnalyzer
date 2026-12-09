@@ -1,0 +1,380 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "GS",
+ "company": "The Goldman Sachs Group, Inc.",
+ "as_of": "2019-10-04",
+ "price_date": "2019-10-04",
+ "price": 200.8,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2; Goldman Sachs rule T; reduced archive-filing coverage; earlier 8-K fields unverified; matched original-accession CompanyFacts and dated release extracts",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "The annual filing states that conditions in global financial markets and the economy materially affect the businesses. Provisional profile follows the bank precedent when the issuer does not call the business cyclical.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "The annual filing states that conditions in global financial markets and the economy materially affect the businesses. Provisional profile follows the bank precedent when the issuer does not call the business cyclical.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.73x; -1% to EPP floor; model-vs-market gap +0.75; conservative 2yr +31%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.73,
+  "ratio_b_fmt": "0.73x",
+  "epp": 202.16,
+  "epp_gap_pct": -0.7,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.15,
+  "sca": 0.16,
+  "adj_composite": 2.51,
+  "market_composite": 1.76,
+  "adj_gap": 0.75,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 31.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.83,
+    "pe": 7.8,
+    "price": 6.47,
+    "desc": "EPS -81.9%/yr (worst year FY00-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 25.23,
+    "pe": 10.4,
+    "price": 262.39,
+    "desc": "EPS -0.1%/yr (quarterly net revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 29.65,
+    "pe": 15.7,
+    "price": 465.5,
+    "desc": "EPS +8.3%/yr (FY00-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 86.62,
+    "pe": 26.3,
+    "price": 2278.11,
+    "desc": "EPS +85.1%/yr (best 2-yr run FY00-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.73,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.33,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.81,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 0.38,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 31.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.7,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 0.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.78,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 0.72,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 31.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 1.05,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.73,
+   "epp_gap_pct": -27.8,
+   "adj_gap": 0.75,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.73,
+   "epp_gap_pct": -0.7,
+   "adj_gap": 0.82,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 31.0,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "GS (retrospective, 2019-10-04) ◉ BUY — Ratio B 0.73x (96.8% downside to Bear $6.47 / +131.8% upside to Bull $465.50) | Adj composite 2.51 vs market 1.76: gap +0.75 [UNDERVALUED] | -1% above the EPP floor $202.16 (8x FY19E $25.27) | Conservative 2-yr case: +31.0% total (+15.5%/yr) | At 7.9x FY19E the 15% hurdle price $265.56 sits between the BASE and BULL cases; revenue -1.6% YoY in Q2 FY19, forward revenues -1.6% (Q2 FY19 net revenue); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "10-K-2000-02-14",
+   "published": "2000-02-15",
+   "title": "Goldman Sachs Form 10-K filed 2000-02-14",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2000-02-14.html",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2000-02-14.html",
+   "filed": "2000-02-14",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2009-01-27",
+   "published": "2009-01-28",
+   "title": "Goldman Sachs Form 10-K filed 2009-01-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012309001278/0000950123-09-001278.txt",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2009-01-27.html",
+   "filed": "2009-01-27",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2008-01-29",
+   "published": "2008-01-30",
+   "title": "Goldman Sachs Form 10-K filed 2008-01-29",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012308000857/0000950123-08-000857.txt",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2008-01-29.html",
+   "filed": "2008-01-29",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2007-02-06",
+   "published": "2007-02-07",
+   "title": "Goldman Sachs Form 10-K filed 2007-02-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012307001332/0000950123-07-001332.txt",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2007-02-06.html",
+   "filed": "2007-02-06",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2006-02-07",
+   "published": "2006-02-08",
+   "title": "Goldman Sachs Form 10-K filed 2006-02-07",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2006-02-07.html",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2006-02-07.html",
+   "filed": "2006-02-07",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2005-02-08",
+   "published": "2005-02-09",
+   "title": "Goldman Sachs Form 10-K filed 2005-02-08",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2005-02-08.html",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2005-02-08.html",
+   "filed": "2005-02-08",
+   "supports": "As-published 10-K statement rows, accepted time unresolved so use the next trading day"
+  },
+  {
+   "id": "10-K-2010-03-01",
+   "published": "2010-03-01",
+   "title": "Goldman Sachs Form 10-K filed 2010-03-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012310018464/y81914e10vk.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2010-03-01.html",
+   "filed": "2010-03-01",
+   "accepted_utc": "2010-02-26T23:20:23.000Z",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "copy_sha256": "56083b2db9ab18dce5eb645d87c44c1811ccd2c378897ab2ca0522ef38cca2f7",
+   "supports": "Original statement document; accepted 2010-02-26 18:20 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+  },
+  {
+   "id": "10-K-2011-03-01",
+   "published": "2011-03-01",
+   "title": "Goldman Sachs Form 10-K filed 2011-03-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000095012311020067/y88213e10vk.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2011-03-01.html",
+   "filed": "2011-03-01",
+   "accepted_utc": "2011-03-01T02:34:23.000Z",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "copy_sha256": "1f5e941cc01a9e746865e0e79d7500e01dda8e5b133d26ddfdf82538792de291",
+   "supports": "Original statement document; accepted 2011-02-28 21:34 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+  },
+  {
+   "id": "10-K-2012-02-28",
+   "published": "2012-02-29",
+   "title": "Goldman Sachs Form 10-K filed 2012-02-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312512085822/d276319d10k.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2012-02-28.html",
+   "filed": "2012-02-28",
+   "accepted_utc": "2012-02-28T22:22:17.000Z",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "copy_sha256": "40d53af74636ea82e8280dfa3c7c40ef4037b2c507ada8a123ef8235f0e141d6",
+   "supports": "Original statement document; accepted 2012-02-28 17:22 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+  },
+  {
+   "id": "10-K-2013-03-01",
+   "published": "2013-03-01",
+   "title": "Goldman Sachs Form 10-K filed 2013-03-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312513085474/d446679d10k.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2013-03-01.html",
+   "filed": "2013-03-01",
+   "accepted_utc": "2013-03-01T02:27:42.000Z",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "copy_sha256": "fa201a475dad19b0f42128fedb1806134adca2ee06004a24d1f3a77c504a3da5",
+   "supports": "Original statement document; accepted 2013-02-28 21:27 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+  },
+  {
+   "id": "10-K-2014-02-28",
+   "published": "2014-02-28",
+   "title": "Goldman Sachs Form 10-K filed 2014-02-28",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312514073792/d655877d10k.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2014-02-28.html",
+   "filed": "2014-02-28",
+   "accepted_utc": "2014-02-28T00:38:13.000Z",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "copy_sha256": "ed3f4c6f9faabf8f5d35b4dbaf8ace5bc7b1e0d64d9415623b937667ee5832f7",
+   "supports": "Original statement document; accepted 2014-02-27 19:38 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+  },
+  {
+   "id": "10-K-2015-02-23",
+   "published": "2015-02-23",
+   "title": "Goldman Sachs Form 10-K filed 2015-02-23",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515056785/d840464d10k.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2015-02-23.html",
+   "filed": "2015-02-23",
+   "accepted_utc": "2015-02-21T02:44:35.000Z",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "copy_sha256": "760a6c7d9d9d2d04a158a9a0621da369abed2662adea039b957fc9ffc49ddf75",
+   "supports": "Original statement document; accepted 2015-02-20 21:44 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+  },
+  {
+   "id": "10-K-2016-02-22",
+   "published": "2016-02-22",
+   "title": "Goldman Sachs Form 10-K filed 2016-02-22",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516470289/d107036d10k.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2016-02-22.html",
+   "filed": "2016-02-22",
+   "accepted_utc": "2016-02-20T00:11:09.000Z",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "copy_sha256": "33c85e21a9110350d58149cecf2b68651ff9e10d5e58698b61ba3f627bac59dc",
+   "supports": "Original statement document; accepted 2016-02-19 19:11 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+  },
+  {
+   "id": "10-K-2017-02-27",
+   "published": "2017-02-27",
+   "title": "Goldman Sachs Form 10-K filed 2017-02-27",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517056804/d308759d10k.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2017-02-27.html",
+   "filed": "2017-02-27",
+   "accepted_utc": "2017-02-25T00:08:26.000Z",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "copy_sha256": "1c0dbf5bb85aa1a94144a6c4ca3e393cebf0338ca04e0521a70baabe158b9240",
+   "supports": "Original statement document; accepted 2017-02-24 19:08 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+  },
+  {
+   "id": "10-K-2018-02-26",
+   "published": "2018-02-26",
+   "title": "Goldman Sachs Form 10-K filed 2018-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312518056383/d480167d10k.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2018-02-26.html",
+   "filed": "2018-02-26",
+   "accepted_utc": "2018-02-24T01:16:10.000Z",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "copy_sha256": "8099eee7ae2fa044a60b55e2129c0248cb539fd923456b524ca9b85848455a13",
+   "supports": "Original statement document; accepted 2018-02-23 20:16 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+  },
+  {
+   "id": "10-K-2019-02-26",
+   "published": "2019-02-26",
+   "title": "Goldman Sachs Form 10-K filed 2019-02-26",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312519050198/d669877d10k.htm",
+   "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2019/0001193125-19-050198.tsv.gz",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "accession": "0001193125-19-050198",
+   "accepted_utc": "2019-02-26T00:51:24.000Z",
+   "supports": "Exact period and unit matched against the consolidated CompanyFacts archive; accepted 2019-02-25 19:51 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+  },
+  {
+   "id": "10-Q-2019-08-05",
+   "published": "2019-08-05",
+   "title": "Goldman Sachs Form 10-Q filed 2019-08-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312519212578/d105283d10q.htm",
+   "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2019/0001193125-19-212578.tsv.gz",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "accession": "0001193125-19-212578",
+   "accepted_utc": "2019-08-05T12:42:44.000Z",
+   "supports": "Exact period and unit matched against the consolidated CompanyFacts archive; accepted 2019-08-05 08:42 ET (before the open). Net revenue shown after the separate credit-loss provision."
+  },
+  {
+   "id": "10-Q-2018-08-03",
+   "published": "2018-08-03",
+   "title": "Goldman Sachs Form 10-Q filed 2018-08-03",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312518236920/d352886d10q.htm",
+   "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2018-08-03.html",
+   "filed": "2018-08-03",
+   "accepted_utc": "2018-08-02T23:39:19.000Z",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "copy_sha256": "51740046c130ff2e55ff0910bac7ff48e5ee4c0815b3bb76dcb2be1ebede3a8c",
+   "supports": "Original statement document; accepted 2018-08-02 19:39 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+  },
+  {
+   "id": "10-Q-2019-05-06",
+   "published": "2019-05-06",
+   "title": "Goldman Sachs Form 10-Q filed 2019-05-06",
+   "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312519137184/d729034d10q.htm",
+   "mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/2019/0001193125-19-137184.tsv.gz",
+   "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+   "accession": "0001193125-19-137184",
+   "accepted_utc": "2019-05-04T00:02:30.000Z",
+   "supports": "Exact period and unit matched against the consolidated CompanyFacts archive; accepted 2019-05-03 20:02 ET (after the close), so dated the next trading day. Net revenue shown after the separate credit-loss provision."
+  },
+  {
+   "id": "GS-DIV-2019-08-29",
+   "published": "2019-08-29",
+   "title": "GS daily price-history cash distribution",
+   "url": "https://finance.yahoo.com/quote/GS/history/",
+   "supports": "GS went ex-dividend on 2019-08-29 for $1.25 in cash per share. The July 16 issuer call confirms the approved increase but does not state the exact dollars. This dated market event confirms the amount without assigning it retroactively to the board action."
+  },
+  {
+   "id": "Y0",
+   "published": "2019-10-04",
+   "title": "Yahoo Finance daily GS and S&P 500 prices",
+   "url": "https://finance.yahoo.com/quote/GS/history",
+   "supports": "Prices and market statistics through this date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-09"
+}
