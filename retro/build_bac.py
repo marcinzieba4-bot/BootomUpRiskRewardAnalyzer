@@ -20,15 +20,33 @@ ENGINE = HERE / "templates" / "bac_engine.py.tmpl"
 SYMBOL = "BAC"
 DRAFT_START = "2008-01-01"
 DRAFT_END = "2019-04-26"
+LATER_DRAFT_INTERVAL = ("2025-07-16", "2026-12-04")
 
 
 def provisional_through(facts):
     return min(DRAFT_END, facts.get("provisional_through", "2018-12-31"))
 
 
+def draft_intervals(facts):
+    intervals = [(DRAFT_START, provisional_through(facts))]
+    if facts.get("later_draft_interval") == list(LATER_DRAFT_INTERVAL):
+        intervals.append(LATER_DRAFT_INTERVAL)
+    return intervals
+
+
+def within_draft(facts, start, end):
+    return facts.get("draft") and any(a <= start <= end <= b for a, b in draft_intervals(facts))
+
+
+def coverage_error(facts):
+    return "The BAC draft covers " + ", ".join(f"{a} through {b}" for a, b in draft_intervals(facts))
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if Path(out).resolve().is_relative_to(ROOT):
         raise ValueError("The provisional BAC output must be outside the repository")
+    if not within_draft(facts, as_of, as_of):
+        sys.exit(coverage_error(facts))
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     chart = retro_tool.chart(SYMBOL)
@@ -44,8 +62,6 @@ def build(as_of, facts, raw, spx, engine, out):
     # All draft filings already use the post-split share basis.
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p, as_of)
-    if not facts.get("draft") or not (DRAFT_START <= as_of <= provisional_through(facts)):
-        sys.exit(f"The evidence-limited BAC draft stops at {provisional_through(facts)}")
     thresholds = rule_t(facts["rule_t"])
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
@@ -297,16 +313,14 @@ def main():
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
-    raw, spx = load_series(SYMBOL), load_series("^GSPC")
-    dates = list(a.dates)
-    if a.weekly:
-        dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["release_evidence"])
     if not a.provisional or a.out.resolve().is_relative_to(ROOT):
         ap.error("use --provisional and --out outside the repository")
-    if not facts.get("draft") or any(not DRAFT_START <= d <= provisional_through(facts) for d in dates):
-        ap.error(f"The evidence-limited BAC draft stops at {provisional_through(facts)}")
-    if a.weekly and a.weekly[1] > provisional_through(facts):
-        ap.error(f"The requested weekly range exceeds {provisional_through(facts)}")
+    dates = list(a.dates)
+    if not facts.get("draft") or any(not within_draft(facts, d, d) for d in dates) or (a.weekly and not within_draft(facts, *a.weekly)):
+        ap.error(coverage_error(facts))
+    raw, spx = load_series(SYMBOL), load_series("^GSPC")
+    if a.weekly:
+        dates += weekly_dates(*a.weekly, sorted(raw), facts["release_evidence"])
     for d in sorted(set(dates)):
         tag, q, stage = build(d, facts, raw, spx, engine, a.out)
         print(f"{d}  {tag:<45}  latest print {q:<8}  theme evidence: {stage}")
