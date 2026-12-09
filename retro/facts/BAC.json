@@ -701,6 +701,27 @@
       "url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2024-Q3/bac-3q24-press-release.html",
       "source_date_url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/data/backfill_provenance.csv",
       "supports": "Original preliminary consolidated GAAP operating, credit and capital tables; accession 0000070858-24-000266; report dated 2024-10-15, used from the following session"
+    },
+    "BAC8K20200115": {
+      "published": "2020-01-15",
+      "title": "BAC Form 8-K Exhibit 99.1 of 2020-01-15",
+      "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2020/004/BAC_0000070858_EX991_20200115_EX-99_excerpt.txt",
+      "source_date_url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2020/004/BAC_0000070858_EX991_20200115_EX-99_metadata.json",
+      "supports": "Original preliminary consolidated GAAP operating, credit and capital tables; accession 0000070858-20-000003 accepted 06:46:08 Eastern"
+    },
+    "BAC10Q20191028REV": {
+      "published": "2019-10-29",
+      "title": "BAC Form 10-Q exact revenue facts filed 2019-10-28",
+      "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/2019/0000070858-19-000057.tsv.gz",
+      "source_date_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/filings.tsv",
+      "supports": "Preceding-quarter GAAP revenue and same-filing year-ago revenue only; accession 0000070858-19-000057"
+    },
+    "BAC10Q20201030REV": {
+      "published": "2020-11-02",
+      "title": "BAC Form 10-Q exact revenue facts filed 2020-10-30",
+      "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/2020/0000070858-20-000071.tsv.gz",
+      "source_date_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/filings.tsv",
+      "supports": "Preceding-quarter GAAP revenue and same-filing year-ago revenue only; accession 0000070858-20-000071"
     }
   },
   "history_vintages": [
@@ -2146,6 +2167,109 @@
       "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.",
       "eps_excluded": {
         "2009": "reported diluted EPS -0.29; nonpositive annual earnings are excluded",
+        "2010": "reported diluted EPS -0.37; nonpositive annual earnings are excluded"
+      }
+    },
+    {
+      "published": "2020-01-15",
+      "sources": [
+        "BAC8K20200115",
+        "BAC10K20150225",
+        "BAC10K20160224",
+        "BAC10K20170223",
+        "BAC10K20180222",
+        "BAC10K20190226"
+      ],
+      "fy_label": "FY19",
+      "eps_normalized": {
+        "2011": 0.01,
+        "2012": 0.22,
+        "2013": 0.83,
+        "2014": 0.42,
+        "2015": 1.31,
+        "2016": 1.49,
+        "2017": 1.56,
+        "2018": 2.61,
+        "2019": 2.75
+      },
+      "eps_published": {
+        "2010": "2015-02-26",
+        "2011": "2016-02-25",
+        "2012": "2017-02-24",
+        "2013": "2018-02-23",
+        "2014": "2019-02-27",
+        "2015": "2019-02-27",
+        "2016": "2019-02-27",
+        "2017": "2019-02-27",
+        "2018": "2020-01-15",
+        "2019": "2020-01-15"
+      },
+      "diluted_shares_m": {
+        "2010": 9790.0,
+        "2011": 10255.0,
+        "2012": 10841.0,
+        "2013": 11491.0,
+        "2014": 10584.5,
+        "2015": 11236.2,
+        "2016": 11046.8,
+        "2017": 10778.4,
+        "2018": 10236.9,
+        "2019": 9442.9
+      },
+      "shares_published": {
+        "2010": "2015-02-26",
+        "2011": "2016-02-25",
+        "2012": "2017-02-24",
+        "2013": "2018-02-23",
+        "2014": "2019-02-27",
+        "2015": "2019-02-27",
+        "2016": "2019-02-27",
+        "2017": "2019-02-27",
+        "2018": "2020-01-15",
+        "2019": "2020-01-15"
+      },
+      "revenue_usd_b": {
+        "2010": 110.22,
+        "2011": 93.454,
+        "2012": 82.798,
+        "2013": 87.502,
+        "2014": 85.894,
+        "2015": 82.965,
+        "2016": 83.701,
+        "2017": 87.352,
+        "2018": 91.02,
+        "2019": 91.244
+      },
+      "prev_fy_sales_growth": 0.2,
+      "prev_fy_op_margin": 35.9,
+      "prev_fy_op_margin_note": "income before income taxes / total revenue",
+      "prev_fy_pretax_margin": 35.9,
+      "prev_fy_pretax_margin_note": "income before income taxes / total revenue",
+      "prev_fy_credit_cost": 3.93,
+      "tax_rate": 0.1625,
+      "tax_note": "income tax expense / income before income taxes",
+      "groups": [
+        [
+          "Net interest income",
+          48.891,
+          1.5
+        ],
+        [
+          "Noninterest income",
+          42.353,
+          -1.2
+        ]
+      ],
+      "groups_basis": "FY19 income statement revenue components",
+      "margin_signal_name": "Pre-tax margin change",
+      "normalization": "Reported GAAP diluted EPS; one-off normalization review pending.",
+      "pe_window_start": "2010-01-01",
+      "company": "Bank of America Corporation",
+      "exchange": "NYSE",
+      "business_line": "bank holding company",
+      "kind": "DURABLE",
+      "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.",
+      "eps_excluded": {
         "2010": "reported diluted EPS -0.37; nonpositive annual earnings are excluded"
       }
     },
@@ -4810,6 +4934,56 @@
       "quarterly_dividend_paid": 0.15
     },
     {
+      "quarter": "Q4 FY19",
+      "q": 4,
+      "fy": 2019,
+      "release": "2020-01-15",
+      "published": "2020-01-15",
+      "release_time": "Original exhibit accepted 06:46:08 Eastern before the open",
+      "source": "BAC8K20200115",
+      "raw": {
+        "revenue_m": 22349.0,
+        "revenue_prior_m": 22677.0,
+        "provision_m": 941.0,
+        "provision_prior_m": 905.0,
+        "expense_m": 13239.0,
+        "expense_prior_m": 13074.0,
+        "pretax_m": 8169.0,
+        "pretax_prior_m": 8698.0,
+        "npa_m": 3837.0,
+        "npa_prior_m": 5244.0,
+        "loans_m": 973986.0,
+        "loans_prior_m": 934721.0,
+        "revenue_prev_q_m": 22807.0
+      },
+      "sales_pct": -1.4,
+      "seq_pct": -2.0,
+      "credit_cost": 4.21,
+      "credit_cost_bp": 22.0,
+      "pretax_margin": 36.55,
+      "pretax_margin_bp": -180.4,
+      "expense_pct": 1.3,
+      "expense_gap_pp": 2.7,
+      "npa_pct": -26.8,
+      "loans_pct": 4.2,
+      "npa_gap_pp": -31.0,
+      "sales_b": 22.349,
+      "npa_b": 3.837,
+      "eps_q": 0.74,
+      "eps_q_prior": 0.7,
+      "diluted_shares_m": 9079.5,
+      "tier1": 11.2,
+      "sales_note": "Q4 FY19 GAAP net revenue",
+      "credit_note": "Reported provision for credit losses",
+      "eps_note": "GAAP diluted EPS, normalization review pending",
+      "shares_note": "GAAP weighted-average diluted shares",
+      "next_print": "Release calendar unavailable in the draft source set",
+      "quarterly_dividend_paid": 0.18,
+      "source_kind": "earnings exhibit",
+      "capital_label": "Standardized common equity Tier 1 capital ratio",
+      "note": "Operating measures and contemporaneous comparisons are from the original earnings exhibit; current-period figures are preliminary"
+    },
+    {
       "quarter": "Q4 FY20",
       "q": 4,
       "fy": 2020,
@@ -6103,6 +6277,16 @@
       "row": "We reported diluted EPS of $0.70, which grew 13% from the first quarter"
     },
     {
+      "fy": 2019,
+      "q": 4,
+      "quarter": "Q4 FY19",
+      "eps": 0.74,
+      "source": "BAC8K20200115",
+      "source_kind": "earnings exhibit",
+      "published": "2020-01-15",
+      "release_date": "2020-01-15"
+    },
+    {
       "fy": 2020,
       "q": 4,
       "quarter": "Q4 FY20",
@@ -7110,6 +7294,12 @@
       "note": "The archived 10-Q documents the Board\u2019s declaration of $0.15 per common share."
     },
     {
+      "published": "2020-01-15",
+      "quarterly": 0.18,
+      "source": "BAC8K20200115",
+      "note": "The exhibit reports USD 0.18 paid per common share in Q4 FY19, annualized"
+    },
+    {
       "published": "2021-01-20",
       "quarterly": 0.18,
       "source": "BAC8K20210119",
@@ -7147,8 +7337,32 @@
       "2019-04-26"
     ],
     [
+      "2020-01-15",
+      "2020-04-14"
+    ],
+    [
+      "2021-01-20",
+      "2021-04-14"
+    ],
+    [
       "2021-04-16",
       "2024-12-31"
     ]
-  ]
+  ],
+  "preceding_revenue": {
+    "BAC8K20200115": {
+      "published": "2019-10-29",
+      "source": "BAC10Q20191028REV",
+      "quarter": "Q3 FY19",
+      "revenue_m": 22807,
+      "revenue_prior_m": 22724
+    },
+    "BAC8K20210119": {
+      "published": "2020-11-02",
+      "source": "BAC10Q20201030REV",
+      "quarter": "Q3 FY20",
+      "revenue_m": 20336,
+      "revenue_prior_m": 22807
+    }
+  }
 }

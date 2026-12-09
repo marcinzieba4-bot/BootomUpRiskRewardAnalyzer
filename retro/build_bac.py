@@ -66,7 +66,15 @@ def build(as_of, facts, raw, spx, engine, out):
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
-    prev = (public[i - 1]["sales_pct"], public[i - 1]["quarter"])
+    preceding = facts.get("preceding_revenue", {}).get(latest["source"])
+    if preceding:
+        assert preceding["published"] <= latest["published"] <= as_of, (as_of, preceding)
+        prev = (round((preceding["revenue_m"] / preceding["revenue_prior_m"] - 1) * 100, 1),
+                preceding["quarter"])
+        prev_source = preceding["source"]
+    else:
+        prev = (public[i - 1]["sales_pct"], public[i - 1]["quarter"])
+        prev_source = public[i - 1]["source"]
     release = next((p for p in reversed(facts["release_evidence"]) if p["published"] <= as_of), None)
     early_annual = next((p for p in reversed(facts["release_evidence"])
                          if p["published"] <= as_of and "annual_eps" in p and p["fy"] > max(reported(h))), None)
@@ -159,7 +167,7 @@ def build(as_of, facts, raw, spx, engine, out):
     if same_day:
         assert "before the open" in same_day[-1].get("release_time", ""), (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
-        if exhibit_print:
+        if exhibit_print and latest["release"] < as_of:
             tag = f"(first eligible session after the {latest['quarter']} exhibit)"
 
     if as_of >= "2019-01-01" and release and release["published"] > latest["published"]:
@@ -167,7 +175,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + ([release["source"]] if release else []) + ([early_annual["source"]] if early_annual else []) + ([capital["source"]] if capital else []))
+           + [prev_source] + ([dividend_src] if dividend_src else []) + ([release["source"]] if release else []) + ([early_annual["source"]] if early_annual else []) + ([capital["source"]] if capital else []))
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, BAC and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/BAC/history",
