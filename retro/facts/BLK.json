@@ -1081,6 +1081,38 @@
       "filing_clock_archive": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/release_v1/identity/source_submissions_new/CIK0001364742.json",
       "comparison_archive": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
       "supports": "Original consolidated AUM and advisory and performance fees, with same-accession GAAP XBRL checks."
+    },
+    "BLK-FY2019-quarterly-note": {
+      "published": "2020-03-02",
+      "filing_date": "2020-03-02",
+      "acceptance_time_et": "19:05:36",
+      "accepted_date": "2020-02-28",
+      "accession": "0000713676-20-000042",
+      "title": "Original BlackRock FY2019 consolidated statements attached to the PNC Form 10-K",
+      "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/10k_data/10k_2022/004/PNC_0000713676_EX991_20191231_EX-99_excerpt.txt#L87",
+      "filing_clock_archive": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/10k_data/10k_2022/004/PNC_0000713676_EX991_20191231_EX-99_metadata.json",
+      "xbrl_archive": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "supports": "Selected quarterly financial data and subsequent events from BlackRock’s own statements."
+    },
+    "BLK-2020-01-15-exact-fee-changes": {
+      "published": "2020-01-15",
+      "filing_date": "2020-01-15",
+      "acceptance_time_et": "10:13:54",
+      "accession": "0001564590-20-001144",
+      "title": "BlackRock original Q4 FY2019 Exhibit 99.1",
+      "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2020/003/BLK_0001364742_EX991_20200115_EX-99_excerpt.txt#L165",
+      "filing_clock_archive": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2020/003/BLK_0001364742_EX991_20200115_EX-99_metadata.json",
+      "base_year_annual": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2019-02-28.html",
+      "base_year_nine_month": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2018-11-09.html",
+      "supports": "Exact year-over-year base and performance fee changes applied to the reported prior fiscal year less reported nine-month baseline."
+    },
+    "BLK-FY2019-Q3-revenue-comparison": {
+      "published": "2019-11-11",
+      "filing_date": "2019-11-08",
+      "accession": "0001564590-19-042157",
+      "title": "BlackRock Q3 2019 original consolidated revenue and comparative",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "supports": "Direct as-filed Q3 2019 and Q3 2018 consolidated revenue in the same original Q3 2019 filing."
     }
   },
   "history_vintages": [
@@ -6508,6 +6540,11 @@
       "quarterly": 3.3
     },
     {
+      "published": "2020-03-02",
+      "source": "BLK-FY2019-quarterly-note",
+      "quarterly": 3.63
+    },
+    {
       "published": "2024-02-26",
       "source": "BLK-FY2023-dividend",
       "quarterly": 5.1
@@ -7571,6 +7608,48 @@
       "eps": "diluted $ 9.99 $ 9.06 $ 20.47 $ 16.70",
       "shares": "diluted 149.7 150.7 149.9 151.0",
       "assets": "assets under management (end of period) $ 10,645,721 $ 9,425,212 $ 10,645,721 $ 9,425,212"
+    },
+    "BLK-FY2019-quarterly-note": {
+      "2019 revenue": "Revenue $ 3,346 $ 3,524 $ 3,692 $ 3,977",
+      "2019 op": "Operating income $ 1,233 $ 1,278 $ 1,502 $ 1,538",
+      "2019 eps": "Diluted $ 6.61 $ 6.41 $ 7.15 $ 8.29",
+      "2019 shares": "Diluted 159,348,431 156,360,741 156,447,387 156,894,201",
+      "2018 revenue": "Revenue $ 3,583 $ 3,605 $ 3,576 $ 3,434",
+      "2018 op": "Operating income $ 1,375 $ 1,440 $ 1,396 $ 1,246",
+      "2018 eps": "Diluted $ 6.68 $ 6.62 $ 7.54 $ 5.78",
+      "2018 shares": "Diluted 162,918,961 162,161,937 161,378,217 160,450,266",
+      "dividend": "On January 29, 2020, the Board of Directors approved BlackRock’s quarterly dividend of $3.63 per share"
+    },
+    "BLK-2020-01-15-exact-fee-changes": {
+      "advisory_change": "Investment advisory, administration fees and securities lending revenue increased $310 million from the fourth quarter of 2018",
+      "performance_change": "Performance fees increased $139 million from the fourth quarter of 2018",
+      "advisory_fy18_q4_m": 2779.0,
+      "performance_fy18_q4_m": 100.0,
+      "advisory_fy19_q4_m": 3089.0,
+      "performance_fy19_q4_m": 239.0
+    },
+    "BLK-FY2019-Q3-revenue-comparison": {
+      "2019": {
+        "start": "2019-07-01",
+        "end": "2019-09-30",
+        "val": 3692000000,
+        "accn": "0001564590-19-042157",
+        "fy": 2019,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2019-11-08"
+      },
+      "2018": {
+        "start": "2018-07-01",
+        "end": "2018-09-30",
+        "val": 3576000000,
+        "accn": "0001564590-19-042157",
+        "fy": 2019,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2019-11-08",
+        "frame": "CY2018Q3"
+      }
     }
   },
   "tranches": [
@@ -7604,6 +7683,57 @@
         "date": "2019-04-16",
         "time": "08:30 ET",
         "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4254752-blackrock-inc-s-blk-ceo-laurence-fink-on-q1-2019-results-earnings-call-transcript.txt"
+      }
+    },
+    {
+      "start": "2020-03-02",
+      "end": "2020-04-15",
+      "quarterly_prints": [
+        {
+          "published": "2019-11-11",
+          "source": "BLK-FY2019-Q3-revenue-comparison",
+          "fy": 2019,
+          "q": 3,
+          "quarter": "Q3 2019",
+          "current": {
+            "revenue": 3692.0
+          },
+          "prior": {
+            "revenue": 3576.0
+          }
+        },
+        {
+          "published": "2020-03-02",
+          "source": "BLK-FY2019-quarterly-note",
+          "fy": 2019,
+          "q": 4,
+          "quarter": "Q4 2019",
+          "current": {
+            "revenue": 3977.0,
+            "op": 1538.0,
+            "eps": 8.29,
+            "shares": 156.894201,
+            "expense": 2439.0,
+            "fee": 3328.0,
+            "fee_source": "BLK-2020-01-15-exact-fee-changes",
+            "assets": 7429633.0
+          },
+          "prior": {
+            "revenue": 3434.0,
+            "op": 1246.0,
+            "eps": 5.78,
+            "shares": 160.450266,
+            "expense": 2188.0,
+            "fee": 2879.0,
+            "assets": 5975818.0
+          }
+        }
+      ],
+      "coverage": "From the verified FY2019 original filings to the last close before the Q1 2020 earnings call.",
+      "first_excluded_earnings_call": {
+        "date": "2020-04-16",
+        "time": "07:30 ET",
+        "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4338041-blackrock-inc-blk-ceo-larry-fink-on-q1-2020-results-earnings-call-transcript.txt"
       }
     },
     {
