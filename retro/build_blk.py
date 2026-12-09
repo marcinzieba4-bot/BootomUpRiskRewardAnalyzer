@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build internal BLK 2008-2009 r2 retrospective drafts from dated 10-K/10-Qs.
+"""Build internal BLK 2008–2013 r2 retrospective drafts from dated 10-K/10-Qs.
 
 The reduced-data fact sheet intentionally does not claim release completeness.
 Use an explicit output folder so its draft models cannot enter the staging index.
@@ -93,8 +93,9 @@ def market(as_of, prices, spx, eps, eps_now, current_fy):
 
 
 def build(as_of, facts, raw, spx, engine, out):
-    if int(as_of[:4]) not in (2008, 2009):
-        raise ValueError(f'BLK draft only supports the 2008-2009 batch: {as_of}')
+    tranches = facts.get('tranches') or [{'start': '2008-01-04', 'end': '2009-12-31'}]
+    if not any(tranche['start'] <= as_of <= tranche['end'] for tranche in tranches):
+        raise ValueError(f'no sourced BLK draft tranche contains {as_of}')
     if retro_tool.split_factor(retro_tool.chart(SYMBOL), as_of) != 1:
         raise ValueError(f'BLK share basis requires split treatment on {as_of}')
     eligible_vintages = [vintage for vintage in facts['history_vintages'] if vintage['published'] <= as_of]
@@ -104,7 +105,8 @@ def build(as_of, facts, raw, spx, engine, out):
     current, prior = latest['current'], latest['prior']
     signals = compare(current, prior)
     fiscal_year = annual['year'] + 1
-    history = {int(y): values for y, values in annual['years'].items()}
+    first_fy = annual['year'] - 9
+    history = {int(y): values for y, values in annual['years'].items() if int(y) >= first_fy}
     eps = {y: record['eps'] for y, record in history.items()}
     revenue = {y: record['revenue'] / 1000 for y, record in history.items()}
     shares = {y: record['shares'] for y, record in history.items() if 'shares' in record}

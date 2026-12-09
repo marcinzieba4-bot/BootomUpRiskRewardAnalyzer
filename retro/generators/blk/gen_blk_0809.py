@@ -62,11 +62,11 @@ RELEASES = (
 )
 
 
-def release_calendar():
+def release_calendar(releases=RELEASES):
     events = []
-    for date, quarter, et, wire_id in RELEASES:
+    for date, quarter, timestamp, wire_id in releases:
         day = date.replace('-', '')
-        events.append({'published': date, 'quarter': quarter, 'time': et,
+        events.append({'published': date, 'quarter': quarter, 'time': timestamp,
                        'url': f'https://www.reuters.com/article/pressRelease/idUS{wire_id}+BW{day}',
                        'archive_url': f'{REUTERS_ARCHIVE}/{day}.pkl',
                        'supports': 'Earnings release timestamp for weekly schedule only'})
@@ -74,7 +74,7 @@ def release_calendar():
 
 
 def number(cell):
-    cell = cell.strip().replace(',', '')
+    cell = cell.strip().replace(',', '').replace('$', '')
     if cell in {'—', '–', '-'}:
         return 0
     if cell.startswith('(') and cell.endswith(')'):
