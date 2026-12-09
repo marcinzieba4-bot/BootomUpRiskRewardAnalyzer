@@ -95,7 +95,7 @@ def annual_report(filing, year):
     assets_table = filing.find(r'^Assets under management:', selected, selected + 75)
     assets = filing.values('annual AUM', r'^Total \|', assets_table, assets_table + 32, count)
     pretax = filing.values('annual pre-tax income', r'^Income before income taxes \|', selected, selected + 28, 1)[0]
-    tax = filing.values('annual income tax expense', r'^Income tax expense \|', selected, selected + 28, 1)[0]
+    tax = filing.values('annual income tax expense', r'^Income tax expense(?:\(\d+\))? \|', selected, selected + 28, 1)[0]
     shares = filing.values('annual weighted diluted shares', r'^Diluted weighted[- ]average common shares outstanding',
                            assets_table, assets_table + 100, 3)
     statements = filing.find(r'^Consolidated Statements of Income$', selected)

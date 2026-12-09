@@ -62,9 +62,9 @@ CALLS = (
 )
 
 
-def add_dividend_exhibits(facts, folder, days):
+def add_dividend_exhibits(facts, folder, days, exhibits=EXHIBITS):
     dividends = []
-    for stamp, section in EXHIBITS:
+    for stamp, section in exhibits:
         name = f'BLK_0001364742_EX991_{stamp}_EX-99'
         # The mirror's Windows path metadata contains unescaped backslashes.
         # Read only the original SEC header fields needed to identify and date this source.
