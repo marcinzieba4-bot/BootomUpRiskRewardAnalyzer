@@ -1070,6 +1070,19 @@
       "original_exhibit": "https://www.sec.gov/Archives/edgar/data/2012383/000119312526420979/blk-ex99_1.htm",
       "comparative_archive": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2025-10-14_8-k.txt",
       "supports": "Release-vintage GAAP revenue, expenses, operating profit, EPS and diluted shares including Subco, exact AUM and advisory and performance fees. Q3 2025 comparison uses its original release."
+    },
+    "BLK-Q4-2024-reconciled-2025-02-25": {
+      "published": "2025-02-25",
+      "filing_date": "2025-02-25",
+      "acceptance_time_et": "15:59:36",
+      "title": "BlackRock Q4 2024 reconciled from 2024 10-K, Q3 10-Q and released EPS",
+      "url": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/sec_filings/10-k/blk_2024_10-k.txt",
+      "prior_nine_month_statement": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/sec_filings/10-q/blk_2024q3_10-q.txt",
+      "annual_shares_archive": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/2025/0000950170-25-026584.tsv.gz",
+      "nine_month_shares_archive": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/2024/0000950170-24-122256.tsv.gz",
+      "original_eps_excerpt": "https://github.com/ssadh123/timmermann_lab/blob/dbe7c77454de078ec61253f4c85e163b407b49b9/bloomberg-logic/snippets/0000950170-25-005629.txt",
+      "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
+      "supports": "Q4 flows equal annual less nine-month statements. Diluted weighted shares are day-weighted reconstructions at the issuer’s published precision. Quarter-end AUM and EPS are directly reported."
     }
   },
   "history_vintages": [
@@ -6115,6 +6128,33 @@
       }
     },
     {
+      "published": "2025-02-25",
+      "source": "BLK-Q4-2024-reconciled-2025-02-25",
+      "fy": 2024,
+      "q": 4,
+      "quarter": "Q4 2024",
+      "current": {
+        "revenue": 5677.0,
+        "expense": 3602.0,
+        "op": 2075.0,
+        "assets": 11551251.0,
+        "eps": 10.63,
+        "shares": 157.0,
+        "source": "BLK-Q4-2024-reconciled-2025-02-25",
+        "fee": 4868.0
+      },
+      "prior": {
+        "revenue": 4631.0,
+        "expense": 3046.0,
+        "op": 1585.0,
+        "assets": 10008995.0,
+        "eps": 9.15,
+        "shares": 150.2,
+        "source": "BLK-Q4-2024-reconciled-2025-02-25",
+        "fee": 3916.0
+      }
+    },
+    {
       "published": "2025-04-11",
       "source": "BLK-modern-2025-04-11",
       "fy": 2024,
@@ -7521,6 +7561,17 @@
       "current revenue and fees": "Release rows cited in review lines 53–55, revenue and operating income cross-check at HTML lines 22–23",
       "current expense": "GAAP revenue less GAAP operating income, independently matched sum of issuer expense components at HTML line 36",
       "prior": "Prior-period rows from BlackRock October 14 2025 Exhibit 99.1, retained on their original basis"
+    },
+    "BLK-Q4-2024-reconciled-2025-02-25": {
+      "revenue": "10-K lines (10882, 10884): (20407, 17859) less 10-Q lines (576, 578): (14730, 13228)",
+      "expense": "10-K lines (10958, 10960): (12833, 11584) less 10-Q lines (660, 662): (9231, 8538)",
+      "op": "10-K lines (10966, 10968): (7574, 6275) less 10-Q lines (670, 672): (5499, 4690)",
+      "base": "10-K lines (10842, 10844): (16100, 14399) less 10-Q lines (526, 528): (11683, 10794)",
+      "performance": "10-K lines (10850, 10852): (1207, 554) less 10-Q lines (536, 538): (756, 243)",
+      "2024 weighted shares": "(151615085 × 366 - 149795958 × 274) ÷ 92 = 157032919.7608695652173913043; rounded to 157.0 million.",
+      "2023 weighted shares": "(150706451 × 365 - 150862023 × 273) ÷ 92 = 150244808; rounded to 150.2 million.",
+      "AUM": "End-of-period 10-K AUM lines 4118, 4122: (11551251, 10008995)",
+      "EPS": "January 15 2025 original EX99.1 excerpt: ('10.63', '9.15')"
     }
   },
   "tranches": [
@@ -7603,6 +7654,12 @@
         "2026-10-28"
       ],
       "coverage": "From the Q3 issuer release to the last week before the November 10-Q vintage."
+    },
+    {
+      "start": "2025-02-25",
+      "end": "2025-04-04",
+      "reconciled_quarter_flows": true,
+      "coverage": "From FY2024 Form 10-K to the last ISO week before the Q1 release week."
     }
   ]
 }
