@@ -1,7 +1,73 @@
 {
   "ticker": "BLK",
   "batch": "2008-2009 reduced data (draft)",
-  "publication_rule": "First trading day strictly after filing; 8-K release inventory unavailable",
+  "publication_rule": "First trading day strictly after filing. The 8-K release inventory is unavailable.",
+  "earnings_calendar": [
+    {
+      "published": "2008-01-17",
+      "quarter": "Q4 2007",
+      "time": "07:00 EST",
+      "url": "https://www.reuters.com/article/pressRelease/idUS125290+17-Jan-2008+BW20080117",
+      "archive_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20080117.pkl",
+      "supports": "Earnings release timestamp for weekly schedule only"
+    },
+    {
+      "published": "2008-04-16",
+      "quarter": "Q1 2008",
+      "time": "07:00 EDT",
+      "url": "https://www.reuters.com/article/pressRelease/idUS117599+16-Apr-2008+BW20080416",
+      "archive_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20080416.pkl",
+      "supports": "Earnings release timestamp for weekly schedule only"
+    },
+    {
+      "published": "2008-07-17",
+      "quarter": "Q2 2008",
+      "time": "07:08 EDT",
+      "url": "https://www.reuters.com/article/pressRelease/idUS105717+17-Jul-2008+BW20080717",
+      "archive_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20080717.pkl",
+      "supports": "Earnings release timestamp for weekly schedule only"
+    },
+    {
+      "published": "2008-10-21",
+      "quarter": "Q3 2008",
+      "time": "07:00 EDT",
+      "url": "https://www.reuters.com/article/pressRelease/idUS123696+21-Oct-2008+BW20081021",
+      "archive_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20081021.pkl",
+      "supports": "Earnings release timestamp for weekly schedule only"
+    },
+    {
+      "published": "2009-01-21",
+      "quarter": "Q4 2008",
+      "time": "07:00 EST",
+      "url": "https://www.reuters.com/article/pressRelease/idUS128221+21-Jan-2009+BW20090121",
+      "archive_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20090121.pkl",
+      "supports": "Earnings release timestamp for weekly schedule only"
+    },
+    {
+      "published": "2009-04-21",
+      "quarter": "Q1 2009",
+      "time": "07:40 EDT",
+      "url": "https://www.reuters.com/article/pressRelease/idUS117451+21-Apr-2009+BW20090421",
+      "archive_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20090421.pkl",
+      "supports": "Earnings release timestamp for weekly schedule only"
+    },
+    {
+      "published": "2009-07-21",
+      "quarter": "Q2 2009",
+      "time": "07:30 EDT",
+      "url": "https://www.reuters.com/article/pressRelease/idUS105722+21-Jul-2009+BW20090721",
+      "archive_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20090721.pkl",
+      "supports": "Earnings release timestamp for weekly schedule only"
+    },
+    {
+      "published": "2009-10-20",
+      "quarter": "Q3 2009",
+      "time": "07:30 EDT",
+      "url": "https://www.reuters.com/article/pressRelease/idUS114204+20-Oct-2009+BW20091020",
+      "archive_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20091020.pkl",
+      "supports": "Earnings release timestamp for weekly schedule only"
+    }
+  ],
   "sources": {
     "BLK-2007-03-13": {
       "published": "2007-03-14",

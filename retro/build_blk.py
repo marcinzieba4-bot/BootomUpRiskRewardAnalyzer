@@ -195,7 +195,7 @@ def main():
     raw, spx = load_series(SYMBOL), load_series('^GSPC')
     dates = args.dates
     if args.weekly:
-        dates += weekly_dates(*args.weekly, sorted(raw), facts['prints'])
+        dates += weekly_dates(*args.weekly, sorted(raw), facts['earnings_calendar'])
     for day in sorted(set(dates)):
         print(f'{day}  latest available filing: {build(day, facts, raw, spx, engine, args.out)}')
 

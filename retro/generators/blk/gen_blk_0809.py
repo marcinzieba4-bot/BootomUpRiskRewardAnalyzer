@@ -46,6 +46,33 @@ QUARTERLIES = {
 }
 
 
+# Pinned Reuters archive of issuer Business Wire headlines and timestamps.
+# Only the dates below are used to choose the weekly model date. The headline
+# archive cannot date features from the body of an unretrieved release.
+REUTERS_ARCHIVE = 'https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data'
+RELEASES = (
+    ('2008-01-17', 'Q4 2007', '07:00 EST', '125290+17-Jan-2008'),
+    ('2008-04-16', 'Q1 2008', '07:00 EDT', '117599+16-Apr-2008'),
+    ('2008-07-17', 'Q2 2008', '07:08 EDT', '105717+17-Jul-2008'),
+    ('2008-10-21', 'Q3 2008', '07:00 EDT', '123696+21-Oct-2008'),
+    ('2009-01-21', 'Q4 2008', '07:00 EST', '128221+21-Jan-2009'),
+    ('2009-04-21', 'Q1 2009', '07:40 EDT', '117451+21-Apr-2009'),
+    ('2009-07-21', 'Q2 2009', '07:30 EDT', '105722+21-Jul-2009'),
+    ('2009-10-20', 'Q3 2009', '07:30 EDT', '114204+20-Oct-2009'),
+)
+
+
+def release_calendar():
+    events = []
+    for date, quarter, et, wire_id in RELEASES:
+        day = date.replace('-', '')
+        events.append({'published': date, 'quarter': quarter, 'time': et,
+                       'url': f'https://www.reuters.com/article/pressRelease/idUS{wire_id}+BW{day}',
+                       'archive_url': f'{REUTERS_ARCHIVE}/{day}.pkl',
+                       'supports': 'Earnings release timestamp for weekly schedule only'})
+    return events
+
+
 def number(cell):
     cell = cell.strip().replace(',', '')
     if cell in {'—', '–', '-'}:
@@ -211,7 +238,8 @@ def build_facts(paths, days):
         filings[filing.source] = filing
     return {
         'ticker': 'BLK', 'batch': '2008-2009 reduced data (draft)',
-        'publication_rule': 'First trading day strictly after filing; 8-K release inventory unavailable',
+        'publication_rule': 'First trading day strictly after filing. The 8-K release inventory is unavailable.',
+        'earnings_calendar': release_calendar(),
         'sources': {key: obj.metadata for key, obj in filings.items()},
         'history_vintages': vintages, 'prints': prints, 'dividends': dividends,
         'rows': {key: obj.rows for key, obj in filings.items()},
