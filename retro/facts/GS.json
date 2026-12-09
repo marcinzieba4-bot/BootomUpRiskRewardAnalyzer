@@ -1,7 +1,7 @@
 {
   "coverage": "provisional",
   "start": "2008-01-04",
-  "end": "2013-12-31",
+  "end": "2017-12-29",
   "sources": {
     "10-K-2000-02-14": {
       "published": "2000-02-15",
@@ -354,6 +354,200 @@
       "url": "http://www.reuters.com/article/2013/10/17/ny-goldman-sachs-idUSnBw175606a+100+BSW20131017",
       "mirror": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20131017.pkl",
       "supports": "The issuer headline explicitly states its new regular quarterly common dividend"
+    },
+    "10-Q-2014-05-09": {
+      "published": "2014-05-09",
+      "title": "Goldman Sachs Form 10-Q filed 2014-05-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312514190498/d706505d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2014-05-09.html",
+      "filed": "2014-05-09",
+      "accepted_utc": "2014-05-08T23:22:16.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "713aff0787d83a789f5f49de02ee62cdfd5c0946a0f5614840eb48a780165f06",
+      "supports": "Original statement document; accepted 2014-05-08 19:22 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2014-08-07": {
+      "published": "2014-08-07",
+      "title": "Goldman Sachs Form 10-Q filed 2014-08-07",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312514298671/d746051d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2014-08-07.html",
+      "filed": "2014-08-07",
+      "accepted_utc": "2014-08-06T22:42:14.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "aa935b6cb20a2c94d0bd977e3dc4cb24898d387cfffa6d8a019adf80e1c4cdfa",
+      "supports": "Original statement document; accepted 2014-08-06 18:42 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2014-11-05": {
+      "published": "2014-11-05",
+      "title": "Goldman Sachs Form 10-Q filed 2014-11-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312514396758/d794101d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2014-11-05.html",
+      "filed": "2014-11-05",
+      "accepted_utc": "2014-11-05T00:48:28.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "86e221e4cc4ffa8a6b9cfefd37f168add64d1ad44a21ec91610d1ccc262ffa3f",
+      "supports": "Original statement document; accepted 2014-11-04 19:48 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-K-2015-02-23": {
+      "published": "2015-02-23",
+      "title": "Goldman Sachs Form 10-K filed 2015-02-23",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515056785/d840464d10k.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2015-02-23.html",
+      "filed": "2015-02-23",
+      "accepted_utc": "2015-02-21T02:44:35.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "760a6c7d9d9d2d04a158a9a0621da369abed2662adea039b957fc9ffc49ddf75",
+      "supports": "Original statement document; accepted 2015-02-20 21:44 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2015-05-05": {
+      "published": "2015-05-05",
+      "title": "Goldman Sachs Form 10-Q filed 2015-05-05",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515169551/d894305d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2015-05-05.html",
+      "filed": "2015-05-05",
+      "accepted_utc": "2015-05-05T00:10:37.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "7f0f54f8c95e61d07e1a7400be81984d452ea48ae0a10390debe2a74e19cfeb9",
+      "supports": "Original statement document; accepted 2015-05-04 20:10 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2015-08-03": {
+      "published": "2015-08-03",
+      "title": "Goldman Sachs Form 10-Q filed 2015-08-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515273233/d934020d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2015-08-03.html",
+      "filed": "2015-08-03",
+      "accepted_utc": "2015-07-31T22:03:19.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "7d7094bc26dbad9c47737a24c74595e0d4adc9de7092eea398b9cb99d8eb64ef",
+      "supports": "Original statement document; accepted 2015-07-31 18:03 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2015-11-03": {
+      "published": "2015-11-03",
+      "title": "Goldman Sachs Form 10-Q filed 2015-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515362853/d22013d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2015-11-03.html",
+      "filed": "2015-11-03",
+      "accepted_utc": "2015-11-03T01:23:45.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "17374f7a9cb9d3fbaa9db97c7c7c1ee089513887da59e1b51a3e6c29a231140f",
+      "supports": "Original statement document; accepted 2015-11-02 20:23 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-K-2016-02-22": {
+      "published": "2016-02-22",
+      "title": "Goldman Sachs Form 10-K filed 2016-02-22",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516470289/d107036d10k.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2016-02-22.html",
+      "filed": "2016-02-22",
+      "accepted_utc": "2016-02-20T00:11:09.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "33c85e21a9110350d58149cecf2b68651ff9e10d5e58698b61ba3f627bac59dc",
+      "supports": "Original statement document; accepted 2016-02-19 19:11 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2016-05-06": {
+      "published": "2016-05-06",
+      "title": "Goldman Sachs Form 10-Q filed 2016-05-06",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516580382/d137661d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2016-05-06.html",
+      "filed": "2016-05-06",
+      "accepted_utc": "2016-05-05T23:22:26.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "78c9d5262b726f90387f331e0b596f7b6c8b7c6863f790324b03c6495cbcf21f",
+      "supports": "Original statement document; accepted 2016-05-05 19:22 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2016-08-04": {
+      "published": "2016-08-04",
+      "title": "Goldman Sachs Form 10-Q filed 2016-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516670394/d220861d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2016-08-04.html",
+      "filed": "2016-08-04",
+      "accepted_utc": "2016-08-03T22:49:31.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "a53bf77a51dd09fd67719bab0487bbab047c8fd68bd21ddaf15e324bebfaa5e2",
+      "supports": "Original statement document; accepted 2016-08-03 18:49 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2016-11-03": {
+      "published": "2016-11-03",
+      "title": "Goldman Sachs Form 10-Q filed 2016-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516757421/d249880d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2016-11-03.html",
+      "filed": "2016-11-03",
+      "accepted_utc": "2016-11-02T22:36:26.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "c7672e037cb8da2184d56c1dc448157fda16e57ccc1411b273f43dcf2a1dbd91",
+      "supports": "Original statement document; accepted 2016-11-02 18:36 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-K-2017-02-27": {
+      "published": "2017-02-27",
+      "title": "Goldman Sachs Form 10-K filed 2017-02-27",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517056804/d308759d10k.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2017-02-27.html",
+      "filed": "2017-02-27",
+      "accepted_utc": "2017-02-25T00:08:26.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "1c0dbf5bb85aa1a94144a6c4ca3e393cebf0338ca04e0521a70baabe158b9240",
+      "supports": "Original statement document; accepted 2017-02-24 19:08 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2017-05-04": {
+      "published": "2017-05-04",
+      "title": "Goldman Sachs Form 10-Q filed 2017-05-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517156659/d369549d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2017-05-04.html",
+      "filed": "2017-05-04",
+      "accepted_utc": "2017-05-03T23:43:50.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "9ec190a8bc465113d314090b44f470ecfebd98e22127a5458e3dae55c2a43530",
+      "supports": "Original statement document; accepted 2017-05-03 19:43 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2017-08-04": {
+      "published": "2017-08-04",
+      "title": "Goldman Sachs Form 10-Q filed 2017-08-04",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517247803/d416122d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2017-08-04.html",
+      "filed": "2017-08-04",
+      "accepted_utc": "2017-08-04T00:35:29.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "9a66023bcab34a5aabe6e70c1dc2924814ecd6d5954ccbd1d939c03e3c166ae0",
+      "supports": "Original statement document; accepted 2017-08-03 20:35 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-Q-2017-11-03": {
+      "published": "2017-11-03",
+      "title": "Goldman Sachs Form 10-Q filed 2017-11-03",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517331475/d464365d10q.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2017-11-03.html",
+      "filed": "2017-11-03",
+      "accepted_utc": "2017-11-02T23:15:48.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "eb50cefcf17ae2cbd5303675ba6976f6f61e0b34f08ac08c77b1c200d07eeea4",
+      "supports": "Original statement document; accepted 2017-11-02 19:15 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "10-K-2018-02-26": {
+      "published": "2018-02-26",
+      "title": "Goldman Sachs Form 10-K filed 2018-02-26",
+      "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312518056383/d480167d10k.htm",
+      "mirror": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2018-02-26.html",
+      "filed": "2018-02-26",
+      "accepted_utc": "2018-02-24T01:16:10.000Z",
+      "accepted_mirror": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+      "copy_sha256": "8099eee7ae2fa044a60b55e2129c0248cb539fd923456b524ca9b85848455a13",
+      "supports": "Original statement document; accepted 2018-02-23 20:16 ET (after the close), so dated the next trading day. Earlier 8-K values are not backfilled."
+    },
+    "GS-CALL-2014-10-16": {
+      "published": "2014-10-16",
+      "title": "The Goldman Sachs Group, Inc. (NYSE:GS) Q3 2014 Earnings Conference Call October 16, 2014 9:30 AM ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/2567955-goldman-sachs-gs-q3-2014-results-earnings-call-transcript.txt",
+      "supports": "And finally, we announced an increase in our quarterly common stock dividend from $0.55 to $0.60 per share."
+    },
+    "GS-CALL-2015-04-16": {
+      "published": "2015-04-16",
+      "title": "The Goldman Sachs Group, Inc. (NYSE:GS) Q1 2015 Earnings Conference Call April 16, 2015 9:30 AM ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3075726-goldman-sachs-gs-management-on-q1-2015-results-earnings-call-transcript.txt",
+      "supports": "In terms of this year's CCAR test, we announced an increase in our quarterly dividend to $0.65 per share beginning in the second quarter."
+    },
+    "GS-CALL-2017-04-18": {
+      "published": "2017-04-18",
+      "title": "Goldman Sachs Group Inc. (NYSE:GS) Q1 2017 Earnings Conference Call April 18, 2017 9:30 AM ET",
+      "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4063131-goldman-sachs-group-gs-on-q1-2017-results-earnings-call-transcript.txt",
+      "supports": "We also raised our quarterly dividend to $0.75 per common share from $0.65."
     }
   },
   "history_vintages": [
@@ -2772,6 +2966,1296 @@
           ]
         }
       }
+    },
+    {
+      "source": "10-K-2015-02-23",
+      "published": "2015-02-23",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923225,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true
+        },
+        "2012": {
+          "net_revenue_m": 34163,
+          "compensation_m": 12944,
+          "pretax_income_m": 11207,
+          "diluted_eps": 14.13,
+          "diluted_shares_m": 516.1,
+          "total_assets_m": 938555,
+          "shareholders_equity_m": 75716,
+          "operating_expenses_m": 22956,
+          "fiscal_end": "2012-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true,
+          "tax_expense_m": 3732
+        },
+        "2013": {
+          "net_revenue_m": 34206,
+          "compensation_m": 12613,
+          "pretax_income_m": 11737,
+          "diluted_eps": 15.46,
+          "diluted_shares_m": 499.6,
+          "total_assets_m": 911507,
+          "shareholders_equity_m": 78467,
+          "operating_expenses_m": 22469,
+          "fiscal_end": "2013-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true,
+          "tax_expense_m": 3697
+        },
+        "2014": {
+          "net_revenue_m": 34528,
+          "compensation_m": 12691,
+          "pretax_income_m": 12357,
+          "diluted_eps": 17.07,
+          "diluted_shares_m": 473.2,
+          "total_assets_m": 856240,
+          "shareholders_equity_m": 82797,
+          "operating_expenses_m": 22171,
+          "fiscal_end": "2014-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true,
+          "tax_expense_m": 3880,
+          "groups": [
+            [
+              "Investment banking",
+              6464
+            ],
+            [
+              "Investment management",
+              5748
+            ],
+            [
+              "Commissions and fees",
+              3316
+            ],
+            [
+              "Market making",
+              8365
+            ],
+            [
+              "Other principal transactions",
+              6588
+            ],
+            [
+              "Net interest income",
+              4047
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "source": "10-K-2016-02-22",
+      "published": "2016-02-22",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923022,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true
+        },
+        "2012": {
+          "net_revenue_m": 34163,
+          "compensation_m": 12944,
+          "pretax_income_m": 11207,
+          "diluted_eps": 14.13,
+          "diluted_shares_m": 516.1,
+          "total_assets_m": 938205,
+          "shareholders_equity_m": 75716,
+          "operating_expenses_m": 22956,
+          "fiscal_end": "2012-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true
+        },
+        "2013": {
+          "net_revenue_m": 34206,
+          "compensation_m": 12613,
+          "pretax_income_m": 11737,
+          "diluted_eps": 15.46,
+          "diluted_shares_m": 499.6,
+          "total_assets_m": 911124,
+          "shareholders_equity_m": 78467,
+          "operating_expenses_m": 22469,
+          "fiscal_end": "2013-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true,
+          "tax_expense_m": 3697
+        },
+        "2014": {
+          "net_revenue_m": 34528,
+          "compensation_m": 12691,
+          "pretax_income_m": 12357,
+          "diluted_eps": 17.07,
+          "diluted_shares_m": 473.2,
+          "total_assets_m": 855842,
+          "shareholders_equity_m": 82797,
+          "operating_expenses_m": 22171,
+          "fiscal_end": "2014-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true,
+          "tax_expense_m": 3880
+        },
+        "2015": {
+          "net_revenue_m": 33820,
+          "compensation_m": 12678,
+          "pretax_income_m": 8778,
+          "diluted_eps": 12.14,
+          "diluted_shares_m": 458.6,
+          "total_assets_m": 861395,
+          "shareholders_equity_m": 86728,
+          "operating_expenses_m": 25042,
+          "fiscal_end": "2015-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true,
+          "tax_expense_m": 2695,
+          "groups": [
+            [
+              "Investment banking",
+              7027
+            ],
+            [
+              "Investment management",
+              5868
+            ],
+            [
+              "Commissions and fees",
+              3320
+            ],
+            [
+              "Market making",
+              9523
+            ],
+            [
+              "Other principal transactions",
+              5018
+            ],
+            [
+              "Net interest income",
+              3064
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "source": "10-K-2017-02-27",
+      "published": "2017-02-27",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923022,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true
+        },
+        "2012": {
+          "net_revenue_m": 34163,
+          "compensation_m": 12944,
+          "pretax_income_m": 11207,
+          "diluted_eps": 14.13,
+          "diluted_shares_m": 516.1,
+          "total_assets_m": 938205,
+          "shareholders_equity_m": 75716,
+          "operating_expenses_m": 22956,
+          "fiscal_end": "2012-12-31",
+          "source": "10-K-2017-02-27",
+          "eps_eligible": true
+        },
+        "2013": {
+          "net_revenue_m": 34206,
+          "compensation_m": 12613,
+          "pretax_income_m": 11737,
+          "diluted_eps": 15.46,
+          "diluted_shares_m": 499.6,
+          "total_assets_m": 911124,
+          "shareholders_equity_m": 78467,
+          "operating_expenses_m": 22469,
+          "fiscal_end": "2013-12-31",
+          "source": "10-K-2017-02-27",
+          "eps_eligible": true
+        },
+        "2014": {
+          "net_revenue_m": 34528,
+          "compensation_m": 12691,
+          "pretax_income_m": 12357,
+          "diluted_eps": 17.07,
+          "diluted_shares_m": 473.2,
+          "total_assets_m": 855842,
+          "shareholders_equity_m": 82797,
+          "operating_expenses_m": 22171,
+          "fiscal_end": "2014-12-31",
+          "source": "10-K-2017-02-27",
+          "eps_eligible": true,
+          "tax_expense_m": 3880
+        },
+        "2015": {
+          "net_revenue_m": 33820,
+          "compensation_m": 12678,
+          "pretax_income_m": 8778,
+          "diluted_eps": 12.14,
+          "diluted_shares_m": 458.6,
+          "total_assets_m": 861395,
+          "shareholders_equity_m": 86728,
+          "operating_expenses_m": 25042,
+          "fiscal_end": "2015-12-31",
+          "source": "10-K-2017-02-27",
+          "eps_eligible": true,
+          "tax_expense_m": 2695
+        },
+        "2016": {
+          "net_revenue_m": 30608,
+          "compensation_m": 11647,
+          "pretax_income_m": 10304,
+          "diluted_eps": 16.29,
+          "diluted_shares_m": 435.1,
+          "total_assets_m": 860165,
+          "shareholders_equity_m": 86893,
+          "operating_expenses_m": 20304,
+          "fiscal_end": "2016-12-31",
+          "source": "10-K-2017-02-27",
+          "eps_eligible": true,
+          "tax_expense_m": 2906,
+          "groups": [
+            [
+              "Investment banking",
+              6273
+            ],
+            [
+              "Investment management",
+              5407
+            ],
+            [
+              "Commissions and fees",
+              3208
+            ],
+            [
+              "Market making",
+              9933
+            ],
+            [
+              "Other principal transactions",
+              3200
+            ],
+            [
+              "Net interest income",
+              2587
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "source": "10-K-2018-02-26",
+      "published": "2018-02-26",
+      "fiscal_years": {
+        "1999": {
+          "year": 1999,
+          "fiscal_end": "1999-11-26",
+          "total_revenues_m": 25363,
+          "interest_expense_m": 12018,
+          "net_revenue_as_reported_m": 13345,
+          "compensation_m": 6459,
+          "other_operating_expenses_m": 4894,
+          "pretax_income_m": 1992,
+          "total_assets_m": 250491,
+          "total_long_term_borrowings_m": 20952,
+          "dividends_per_share": 0.24,
+          "shareholders_equity_m": 10145,
+          "diluted_eps": 5.57,
+          "diluted_shares_m": 486,
+          "net_revenue_m": 13345,
+          "operating_expenses_m": 11353,
+          "long_term_borrowings_m": 20952,
+          "source": "10-K-2000-02-14",
+          "eps_eligible": false,
+          "groups": [
+            [
+              "Total net revenues",
+              13345
+            ]
+          ]
+        },
+        "2004": {
+          "year": 2004,
+          "fiscal_end": "2004-11-26",
+          "total_revenues_m": 29839,
+          "interest_expense_m": 8888,
+          "net_revenue_as_reported_m": 20951,
+          "compensation_m": 9681,
+          "other_operating_expenses_m": 4594,
+          "pretax_income_m": 6676,
+          "total_assets_m": 531379,
+          "unsecured_long_term_borrowings_m": 68609,
+          "other_secured_long_term_financing_m": 12087,
+          "dividends_per_share": 1.0,
+          "shareholders_equity_m": 25079,
+          "diluted_eps": 8.92,
+          "diluted_shares_m": 510.5,
+          "net_revenue_m": 20951,
+          "operating_expenses_m": 14275,
+          "long_term_borrowings_m": 68609,
+          "total_long_term_borrowings_m": 80696,
+          "source": "10-K-2009-01-27",
+          "eps_eligible": true
+        },
+        "2003": {
+          "year": 2003,
+          "fiscal_end": "2003-11-28",
+          "total_revenues_m": 23623,
+          "interest_expense_m": 7600,
+          "net_revenue_as_reported_m": 16023,
+          "compensation_m": 7515,
+          "other_operating_expenses_m": 4063,
+          "pretax_income_m": 4445,
+          "total_assets_m": 403799,
+          "unsecured_long_term_borrowings_m": 51439,
+          "other_secured_long_term_financing_m": 6043,
+          "dividends_per_share": 0.74,
+          "shareholders_equity_m": 21632,
+          "diluted_eps": 5.87,
+          "diluted_shares_m": 511.9,
+          "net_revenue_m": 16023,
+          "operating_expenses_m": 11578,
+          "long_term_borrowings_m": 51439,
+          "total_long_term_borrowings_m": 57482,
+          "source": "10-K-2008-01-29",
+          "eps_eligible": true
+        },
+        "2002": {
+          "year": 2002,
+          "fiscal_end": "2002-11-29",
+          "total_revenues_m": 22854,
+          "interest_expense_m": 8868,
+          "net_revenue_as_reported_m": 13986,
+          "compensation_m": 7037,
+          "other_operating_expenses_m": 3696,
+          "pretax_income_m": 3253,
+          "total_assets_m": 355574,
+          "unsecured_long_term_borrowings_m": 38181,
+          "other_secured_long_term_financing_m": 530,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 19003,
+          "diluted_eps": 4.03,
+          "diluted_shares_m": 525.1,
+          "net_revenue_m": 13986,
+          "operating_expenses_m": 10733,
+          "long_term_borrowings_m": 38181,
+          "total_long_term_borrowings_m": 38711,
+          "source": "10-K-2007-02-06",
+          "eps_eligible": true
+        },
+        "2001": {
+          "year": 2001,
+          "fiscal_end": "2001-11-30",
+          "total_revenues_m": 31138,
+          "interest_expense_m": 15327,
+          "net_revenue_as_reported_m": 15811,
+          "compensation_m": 8164,
+          "other_operating_expenses_m": 3951,
+          "pretax_income_m": 3696,
+          "total_assets_m": 312218,
+          "total_long_term_borrowings_m": 31016,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 18231,
+          "diluted_eps": 4.26,
+          "diluted_shares_m": 541.8,
+          "net_revenue_m": 15811,
+          "operating_expenses_m": 12115,
+          "long_term_borrowings_m": 31016,
+          "source": "10-K-2006-02-07",
+          "eps_eligible": true
+        },
+        "2000": {
+          "year": 2000,
+          "fiscal_end": "2000-11-24",
+          "total_revenues_m": 33000,
+          "interest_expense_m": 16410,
+          "net_revenue_as_reported_m": 16590,
+          "compensation_m": 7773,
+          "other_operating_expenses_m": 3079,
+          "pretax_income_m": 5020,
+          "total_assets_m": 284410,
+          "total_long_term_borrowings_m": 31395,
+          "dividends_per_share": 0.48,
+          "shareholders_equity_m": 16530,
+          "diluted_eps": 6.0,
+          "diluted_shares_m": 511.5,
+          "net_revenue_m": 16590,
+          "operating_expenses_m": 11570,
+          "long_term_borrowings_m": 31395,
+          "source": "10-K-2005-02-08",
+          "eps_eligible": true
+        },
+        "2005": {
+          "net_revenue_m": 25238,
+          "compensation_m": 11758,
+          "pretax_income_m": 8273,
+          "diluted_eps": 11.21,
+          "diluted_shares_m": 500.2,
+          "total_assets_m": 706804,
+          "shareholders_equity_m": 28002,
+          "operating_expenses_m": 16965,
+          "fiscal_end": "2005-11-25",
+          "source": "10-K-2010-03-01",
+          "eps_eligible": true
+        },
+        "2006": {
+          "net_revenue_m": 37665,
+          "compensation_m": 16457,
+          "pretax_income_m": 14560,
+          "diluted_eps": 19.69,
+          "diluted_shares_m": 477.4,
+          "total_assets_m": 838201,
+          "shareholders_equity_m": 35786,
+          "operating_expenses_m": 23105,
+          "fiscal_end": "2006-11-24",
+          "source": "10-K-2011-03-01",
+          "eps_eligible": true
+        },
+        "2007": {
+          "net_revenue_m": 45987,
+          "compensation_m": 20190,
+          "pretax_income_m": 17604,
+          "diluted_eps": 24.73,
+          "diluted_shares_m": 461.2,
+          "total_assets_m": 1119796,
+          "shareholders_equity_m": 42800,
+          "operating_expenses_m": 28383,
+          "fiscal_end": "2007-11-30",
+          "source": "10-K-2012-02-28",
+          "eps_eligible": true
+        },
+        "2008": {
+          "net_revenue_m": 22222,
+          "compensation_m": 10934,
+          "pretax_income_m": 2336,
+          "diluted_eps": 4.47,
+          "diluted_shares_m": 456.2,
+          "total_assets_m": 884547,
+          "shareholders_equity_m": 64369,
+          "operating_expenses_m": 19886,
+          "fiscal_end": "2008-11-28",
+          "source": "10-K-2013-03-01",
+          "eps_eligible": true
+        },
+        "2009": {
+          "net_revenue_m": 45173,
+          "compensation_m": 16193,
+          "pretax_income_m": 19829,
+          "diluted_eps": 22.13,
+          "diluted_shares_m": 550.9,
+          "total_assets_m": 848942,
+          "shareholders_equity_m": 70714,
+          "operating_expenses_m": 25344,
+          "fiscal_end": "2009-12-31",
+          "source": "10-K-2014-02-28",
+          "eps_eligible": true
+        },
+        "2010": {
+          "net_revenue_m": 39161,
+          "compensation_m": 15376,
+          "pretax_income_m": 12892,
+          "diluted_eps": 13.18,
+          "diluted_shares_m": 585.3,
+          "total_assets_m": 911332,
+          "shareholders_equity_m": 77356,
+          "operating_expenses_m": 26269,
+          "fiscal_end": "2010-12-31",
+          "source": "10-K-2015-02-23",
+          "eps_eligible": true
+        },
+        "2011": {
+          "net_revenue_m": 28811,
+          "compensation_m": 12223,
+          "pretax_income_m": 6169,
+          "diluted_eps": 4.51,
+          "diluted_shares_m": 556.9,
+          "total_assets_m": 923022,
+          "shareholders_equity_m": 70379,
+          "operating_expenses_m": 22642,
+          "fiscal_end": "2011-12-31",
+          "source": "10-K-2016-02-22",
+          "eps_eligible": true
+        },
+        "2012": {
+          "net_revenue_m": 34163,
+          "compensation_m": 12944,
+          "pretax_income_m": 11207,
+          "diluted_eps": 14.13,
+          "diluted_shares_m": 516.1,
+          "total_assets_m": 938205,
+          "shareholders_equity_m": 75716,
+          "operating_expenses_m": 22956,
+          "fiscal_end": "2012-12-31",
+          "source": "10-K-2017-02-27",
+          "eps_eligible": true
+        },
+        "2013": {
+          "net_revenue_m": 34206,
+          "compensation_m": 12613,
+          "pretax_income_m": 11737,
+          "diluted_eps": 15.46,
+          "diluted_shares_m": 499.6,
+          "total_assets_m": 911124,
+          "shareholders_equity_m": 78467,
+          "operating_expenses_m": 22469,
+          "fiscal_end": "2013-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true
+        },
+        "2014": {
+          "net_revenue_m": 34528,
+          "compensation_m": 12691,
+          "pretax_income_m": 12357,
+          "diluted_eps": 17.07,
+          "diluted_shares_m": 473.2,
+          "total_assets_m": 855842,
+          "shareholders_equity_m": 82797,
+          "operating_expenses_m": 22171,
+          "fiscal_end": "2014-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true
+        },
+        "2015": {
+          "net_revenue_m": 33820,
+          "compensation_m": 12678,
+          "pretax_income_m": 8778,
+          "diluted_eps": 12.14,
+          "diluted_shares_m": 458.6,
+          "total_assets_m": 861395,
+          "shareholders_equity_m": 86728,
+          "operating_expenses_m": 25042,
+          "fiscal_end": "2015-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 2695
+        },
+        "2016": {
+          "net_revenue_m": 30608,
+          "compensation_m": 11647,
+          "pretax_income_m": 10304,
+          "diluted_eps": 16.29,
+          "diluted_shares_m": 435.1,
+          "total_assets_m": 860165,
+          "shareholders_equity_m": 86893,
+          "operating_expenses_m": 20304,
+          "fiscal_end": "2016-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 2906
+        },
+        "2017": {
+          "net_revenue_m": 32073,
+          "compensation_m": 11853,
+          "pretax_income_m": 11132,
+          "diluted_eps": 9.01,
+          "diluted_shares_m": 409.1,
+          "total_assets_m": 916776,
+          "shareholders_equity_m": 82243,
+          "operating_expenses_m": 20941,
+          "fiscal_end": "2017-12-31",
+          "source": "10-K-2018-02-26",
+          "eps_eligible": true,
+          "tax_expense_m": 6846,
+          "groups": [
+            [
+              "Investment banking",
+              7371
+            ],
+            [
+              "Investment management",
+              5803
+            ],
+            [
+              "Commissions and fees",
+              3051
+            ],
+            [
+              "Market making",
+              7660
+            ],
+            [
+              "Other principal transactions",
+              5256
+            ],
+            [
+              "Net interest income",
+              2932
+            ]
+          ]
+        }
+      }
     }
   ],
   "prints": [
@@ -3896,6 +5380,590 @@
         34206,
         34163
       ]
+    },
+    {
+      "published": "2014-05-09",
+      "source": "10-Q-2014-05-09",
+      "fy": 2014,
+      "q": 1,
+      "quarter": "Q1 FY14",
+      "actual": {
+        "net_revenue_m": 9328,
+        "operating_expenses_m": 6307,
+        "compensation_m": 4011,
+        "pretax_income_m": 3021,
+        "tax_expense_m": 988,
+        "diluted_eps": 4.02,
+        "diluted_shares_m": 484.6,
+        "dividends": 0.55,
+        "total_assets_m": 915665,
+        "shareholders_equity_m": 79099
+      },
+      "year_ago": {
+        "net_revenue_m": 10090,
+        "operating_expenses_m": 6717,
+        "compensation_m": 4339,
+        "pretax_income_m": 3373,
+        "tax_expense_m": 1113,
+        "diluted_eps": 4.29,
+        "diluted_shares_m": 509.8,
+        "dividends": 0.5,
+        "total_assets_m": 959223,
+        "shareholders_equity_m": 77228
+      },
+      "balance_comparison_source": "10-Q-2013-05-09",
+      "ytd_revenue_m": [
+        9328,
+        10090
+      ]
+    },
+    {
+      "published": "2014-08-07",
+      "source": "10-Q-2014-08-07",
+      "fy": 2014,
+      "q": 2,
+      "quarter": "Q2 FY14",
+      "actual": {
+        "net_revenue_m": 9125,
+        "operating_expenses_m": 6304,
+        "compensation_m": 3924,
+        "pretax_income_m": 2821,
+        "tax_expense_m": 784,
+        "diluted_eps": 4.1,
+        "diluted_shares_m": 475.9,
+        "dividends": 0.55,
+        "total_assets_m": 859914,
+        "shareholders_equity_m": 81629
+      },
+      "year_ago": {
+        "net_revenue_m": 8612,
+        "operating_expenses_m": 5967,
+        "compensation_m": 3703,
+        "pretax_income_m": 2645,
+        "tax_expense_m": 714,
+        "diluted_eps": 3.7,
+        "diluted_shares_m": 503.5,
+        "dividends": 0.5,
+        "total_assets_m": 938456,
+        "shareholders_equity_m": 78043
+      },
+      "balance_comparison_source": "10-Q-2013-08-08",
+      "ytd_revenue_m": [
+        18453,
+        18702
+      ]
+    },
+    {
+      "published": "2014-11-05",
+      "source": "10-Q-2014-11-05",
+      "fy": 2014,
+      "q": 3,
+      "quarter": "Q3 FY14",
+      "actual": {
+        "net_revenue_m": 8387,
+        "operating_expenses_m": 5082,
+        "compensation_m": 2801,
+        "pretax_income_m": 3305,
+        "tax_expense_m": 1064,
+        "diluted_eps": 4.57,
+        "diluted_shares_m": 469.2,
+        "dividends": 0.55,
+        "total_assets_m": 868933,
+        "shareholders_equity_m": 82275
+      },
+      "year_ago": {
+        "net_revenue_m": 6722,
+        "operating_expenses_m": 4555,
+        "compensation_m": 2382,
+        "pretax_income_m": 2167,
+        "tax_expense_m": 650,
+        "diluted_eps": 2.88,
+        "diluted_shares_m": 496.4,
+        "dividends": 0.5,
+        "total_assets_m": 923223,
+        "shareholders_equity_m": 77616
+      },
+      "balance_comparison_source": "10-Q-2013-11-07",
+      "ytd_revenue_m": [
+        26840,
+        25424
+      ]
+    },
+    {
+      "published": "2015-02-23",
+      "source": "10-K-2015-02-23",
+      "fy": 2014,
+      "q": 4,
+      "quarter": "Q4 FY14",
+      "actual": {
+        "net_revenue_m": 7688,
+        "operating_expenses_m": 4478,
+        "pretax_income_m": 3210,
+        "diluted_eps": 4.38,
+        "dividends": 0.6,
+        "total_assets_m": 856240,
+        "shareholders_equity_m": 82797,
+        "diluted_shares_m": 473.2,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from the source table",
+        "compensation_m": 1955
+      },
+      "year_ago": {
+        "net_revenue_m": 8782,
+        "operating_expenses_m": 5230,
+        "pretax_income_m": 3552,
+        "diluted_eps": 4.6,
+        "dividends": 0.55,
+        "total_assets_m": 911507,
+        "shareholders_equity_m": 78467,
+        "compensation_m": 2189
+      },
+      "balance_comparison_source": "10-K-2015-02-23",
+      "supporting_sources": [
+        "10-Q-2014-11-05",
+        "10-Q-2014-11-05"
+      ],
+      "ytd_revenue_m": [
+        34528,
+        34206
+      ]
+    },
+    {
+      "published": "2015-05-05",
+      "source": "10-Q-2015-05-05",
+      "fy": 2015,
+      "q": 1,
+      "quarter": "Q1 FY15",
+      "actual": {
+        "net_revenue_m": 10617,
+        "operating_expenses_m": 6683,
+        "compensation_m": 4459,
+        "pretax_income_m": 3934,
+        "tax_expense_m": 1090,
+        "diluted_eps": 5.94,
+        "diluted_shares_m": 462.9,
+        "dividends": 0.6,
+        "total_assets_m": 865458,
+        "shareholders_equity_m": 85127
+      },
+      "year_ago": {
+        "net_revenue_m": 9328,
+        "operating_expenses_m": 6307,
+        "compensation_m": 4011,
+        "pretax_income_m": 3021,
+        "tax_expense_m": 988,
+        "diluted_eps": 4.02,
+        "diluted_shares_m": 484.6,
+        "dividends": 0.55,
+        "total_assets_m": 915665,
+        "shareholders_equity_m": 79099
+      },
+      "balance_comparison_source": "10-Q-2014-05-09",
+      "ytd_revenue_m": [
+        10617,
+        9328
+      ]
+    },
+    {
+      "published": "2015-08-03",
+      "source": "10-Q-2015-08-03",
+      "fy": 2015,
+      "q": 2,
+      "quarter": "Q2 FY15",
+      "actual": {
+        "net_revenue_m": 9069,
+        "operating_expenses_m": 7343,
+        "compensation_m": 3809,
+        "pretax_income_m": 1726,
+        "tax_expense_m": 678,
+        "diluted_eps": 1.98,
+        "diluted_shares_m": 461.6,
+        "dividends": 0.65,
+        "total_assets_m": 859879,
+        "shareholders_equity_m": 87654
+      },
+      "year_ago": {
+        "net_revenue_m": 9125,
+        "operating_expenses_m": 6304,
+        "compensation_m": 3924,
+        "pretax_income_m": 2821,
+        "tax_expense_m": 784,
+        "diluted_eps": 4.1,
+        "diluted_shares_m": 475.9,
+        "dividends": 0.55,
+        "total_assets_m": 859914,
+        "shareholders_equity_m": 81629
+      },
+      "balance_comparison_source": "10-Q-2014-08-07",
+      "ytd_revenue_m": [
+        19686,
+        18453
+      ]
+    },
+    {
+      "published": "2015-11-03",
+      "source": "10-Q-2015-11-03",
+      "fy": 2015,
+      "q": 3,
+      "quarter": "Q3 FY15",
+      "actual": {
+        "net_revenue_m": 6861,
+        "operating_expenses_m": 4815,
+        "compensation_m": 2351,
+        "pretax_income_m": 2046,
+        "tax_expense_m": 620,
+        "diluted_eps": 2.9,
+        "diluted_shares_m": 458.6,
+        "dividends": 0.65,
+        "total_assets_m": 880559,
+        "shareholders_equity_m": 87703
+      },
+      "year_ago": {
+        "net_revenue_m": 8387,
+        "operating_expenses_m": 5082,
+        "compensation_m": 2801,
+        "pretax_income_m": 3305,
+        "tax_expense_m": 1064,
+        "diluted_eps": 4.57,
+        "diluted_shares_m": 469.2,
+        "dividends": 0.55,
+        "total_assets_m": 868933,
+        "shareholders_equity_m": 82275
+      },
+      "balance_comparison_source": "10-Q-2014-11-05",
+      "ytd_revenue_m": [
+        26547,
+        26840
+      ]
+    },
+    {
+      "published": "2016-02-22",
+      "source": "10-K-2016-02-22",
+      "fy": 2015,
+      "q": 4,
+      "quarter": "Q4 FY15",
+      "actual": {
+        "net_revenue_m": 7273,
+        "operating_expenses_m": 6201,
+        "pretax_income_m": 1072,
+        "diluted_eps": 1.27,
+        "dividends": 0.65,
+        "total_assets_m": 861395,
+        "shareholders_equity_m": 86728,
+        "diluted_shares_m": 458.6,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from the source table",
+        "compensation_m": 2059
+      },
+      "year_ago": {
+        "net_revenue_m": 7688,
+        "operating_expenses_m": 4478,
+        "pretax_income_m": 3210,
+        "diluted_eps": 4.38,
+        "dividends": 0.6,
+        "total_assets_m": 855842,
+        "shareholders_equity_m": 82797,
+        "compensation_m": 1955
+      },
+      "balance_comparison_source": "10-K-2016-02-22",
+      "supporting_sources": [
+        "10-Q-2015-11-03",
+        "10-Q-2014-11-05"
+      ],
+      "ytd_revenue_m": [
+        33820,
+        34528
+      ]
+    },
+    {
+      "published": "2016-05-06",
+      "source": "10-Q-2016-05-06",
+      "fy": 2016,
+      "q": 1,
+      "quarter": "Q1 FY16",
+      "actual": {
+        "net_revenue_m": 6338,
+        "operating_expenses_m": 4762,
+        "compensation_m": 2662,
+        "pretax_income_m": 1576,
+        "tax_expense_m": 441,
+        "diluted_eps": 2.68,
+        "diluted_shares_m": 447.4,
+        "dividends": 0.65,
+        "total_assets_m": 878036,
+        "shareholders_equity_m": 86837
+      },
+      "year_ago": {
+        "net_revenue_m": 10617,
+        "operating_expenses_m": 6683,
+        "compensation_m": 4459,
+        "pretax_income_m": 3934,
+        "tax_expense_m": 1090,
+        "diluted_eps": 5.94,
+        "diluted_shares_m": 462.9,
+        "dividends": 0.6,
+        "total_assets_m": 865458,
+        "shareholders_equity_m": 85127
+      },
+      "balance_comparison_source": "10-Q-2015-05-05",
+      "ytd_revenue_m": [
+        6338,
+        10617
+      ]
+    },
+    {
+      "published": "2016-08-04",
+      "source": "10-Q-2016-08-04",
+      "fy": 2016,
+      "q": 2,
+      "quarter": "Q2 FY16",
+      "actual": {
+        "net_revenue_m": 7932,
+        "operating_expenses_m": 5469,
+        "compensation_m": 3331,
+        "pretax_income_m": 2463,
+        "tax_expense_m": 641,
+        "diluted_eps": 3.72,
+        "diluted_shares_m": 439.2,
+        "dividends": 0.65,
+        "total_assets_m": 896843,
+        "shareholders_equity_m": 86514
+      },
+      "year_ago": {
+        "net_revenue_m": 9069,
+        "operating_expenses_m": 7343,
+        "compensation_m": 3809,
+        "pretax_income_m": 1726,
+        "tax_expense_m": 678,
+        "diluted_eps": 1.98,
+        "diluted_shares_m": 461.6,
+        "dividends": 0.65,
+        "total_assets_m": 859879,
+        "shareholders_equity_m": 87654
+      },
+      "balance_comparison_source": "10-Q-2015-08-03",
+      "ytd_revenue_m": [
+        14270,
+        19686
+      ]
+    },
+    {
+      "published": "2016-11-03",
+      "source": "10-Q-2016-11-03",
+      "fy": 2016,
+      "q": 3,
+      "quarter": "Q3 FY16",
+      "actual": {
+        "net_revenue_m": 8168,
+        "operating_expenses_m": 5300,
+        "compensation_m": 3207,
+        "pretax_income_m": 2868,
+        "tax_expense_m": 774,
+        "diluted_eps": 4.88,
+        "diluted_shares_m": 430.2,
+        "dividends": 0.65,
+        "total_assets_m": 879987,
+        "shareholders_equity_m": 87110
+      },
+      "year_ago": {
+        "net_revenue_m": 6861,
+        "operating_expenses_m": 4815,
+        "compensation_m": 2351,
+        "pretax_income_m": 2046,
+        "tax_expense_m": 620,
+        "diluted_eps": 2.9,
+        "diluted_shares_m": 458.6,
+        "dividends": 0.65,
+        "total_assets_m": 880559,
+        "shareholders_equity_m": 87703
+      },
+      "balance_comparison_source": "10-Q-2015-11-03",
+      "ytd_revenue_m": [
+        22438,
+        26547
+      ]
+    },
+    {
+      "published": "2017-02-27",
+      "source": "10-K-2017-02-27",
+      "fy": 2016,
+      "q": 4,
+      "quarter": "Q4 FY16",
+      "actual": {
+        "net_revenue_m": 8170,
+        "operating_expenses_m": 4773,
+        "pretax_income_m": 3397,
+        "diluted_eps": 5.08,
+        "dividends": 0.65,
+        "total_assets_m": 860165,
+        "shareholders_equity_m": 86893,
+        "diluted_shares_m": 435.1,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from the source table",
+        "compensation_m": 2447
+      },
+      "year_ago": {
+        "net_revenue_m": 7273,
+        "operating_expenses_m": 6201,
+        "pretax_income_m": 1072,
+        "diluted_eps": 1.27,
+        "dividends": 0.65,
+        "total_assets_m": 861395,
+        "shareholders_equity_m": 86728,
+        "compensation_m": 2059
+      },
+      "balance_comparison_source": "10-K-2017-02-27",
+      "supporting_sources": [
+        "10-Q-2016-11-03",
+        "10-Q-2015-11-03"
+      ],
+      "ytd_revenue_m": [
+        30608,
+        33820
+      ]
+    },
+    {
+      "published": "2017-05-04",
+      "source": "10-Q-2017-05-04",
+      "fy": 2017,
+      "q": 1,
+      "quarter": "Q1 FY17",
+      "actual": {
+        "net_revenue_m": 8026,
+        "operating_expenses_m": 5487,
+        "compensation_m": 3291,
+        "pretax_income_m": 2539,
+        "tax_expense_m": 284,
+        "diluted_eps": 5.15,
+        "diluted_shares_m": 420.1,
+        "dividends": 0.65,
+        "total_assets_m": 894069,
+        "shareholders_equity_m": 86917
+      },
+      "year_ago": {
+        "net_revenue_m": 6338,
+        "operating_expenses_m": 4762,
+        "compensation_m": 2662,
+        "pretax_income_m": 1576,
+        "tax_expense_m": 441,
+        "diluted_eps": 2.68,
+        "diluted_shares_m": 447.4,
+        "dividends": 0.65,
+        "total_assets_m": 878036,
+        "shareholders_equity_m": 86837
+      },
+      "balance_comparison_source": "10-Q-2016-05-06",
+      "ytd_revenue_m": [
+        8026,
+        6338
+      ]
+    },
+    {
+      "published": "2017-08-04",
+      "source": "10-Q-2017-08-04",
+      "fy": 2017,
+      "q": 2,
+      "quarter": "Q2 FY17",
+      "actual": {
+        "net_revenue_m": 7887,
+        "operating_expenses_m": 5378,
+        "compensation_m": 3233,
+        "pretax_income_m": 2509,
+        "tax_expense_m": 678,
+        "diluted_eps": 3.95,
+        "diluted_shares_m": 413.3,
+        "dividends": 0.75,
+        "total_assets_m": 906518,
+        "shareholders_equity_m": 86675
+      },
+      "year_ago": {
+        "net_revenue_m": 7932,
+        "operating_expenses_m": 5469,
+        "compensation_m": 3331,
+        "pretax_income_m": 2463,
+        "tax_expense_m": 641,
+        "diluted_eps": 3.72,
+        "diluted_shares_m": 439.2,
+        "dividends": 0.65,
+        "total_assets_m": 896843,
+        "shareholders_equity_m": 86514
+      },
+      "balance_comparison_source": "10-Q-2016-08-04",
+      "ytd_revenue_m": [
+        15913,
+        14270
+      ]
+    },
+    {
+      "published": "2017-11-03",
+      "source": "10-Q-2017-11-03",
+      "fy": 2017,
+      "q": 3,
+      "quarter": "Q3 FY17",
+      "actual": {
+        "net_revenue_m": 8326,
+        "operating_expenses_m": 5350,
+        "compensation_m": 3172,
+        "pretax_income_m": 2976,
+        "tax_expense_m": 848,
+        "diluted_eps": 5.02,
+        "diluted_shares_m": 405.7,
+        "dividends": 0.75,
+        "total_assets_m": 930132,
+        "shareholders_equity_m": 86292
+      },
+      "year_ago": {
+        "net_revenue_m": 8168,
+        "operating_expenses_m": 5300,
+        "compensation_m": 3207,
+        "pretax_income_m": 2868,
+        "tax_expense_m": 774,
+        "diluted_eps": 4.88,
+        "diluted_shares_m": 430.2,
+        "dividends": 0.65,
+        "total_assets_m": 879987,
+        "shareholders_equity_m": 87110
+      },
+      "balance_comparison_source": "10-Q-2016-11-03",
+      "ytd_revenue_m": [
+        24239,
+        22438
+      ]
+    },
+    {
+      "published": "2018-02-26",
+      "source": "10-K-2018-02-26",
+      "fy": 2017,
+      "q": 4,
+      "quarter": "Q4 FY17",
+      "actual": {
+        "net_revenue_m": 7834,
+        "operating_expenses_m": 4726,
+        "pretax_income_m": 3108,
+        "diluted_eps": -5.51,
+        "dividends": 0.75,
+        "total_assets_m": 916776,
+        "shareholders_equity_m": 82243,
+        "diluted_shares_m": 409.1,
+        "diluted_shares_basis": "latest full-year weighted average; Q4 shares absent from the source table",
+        "compensation_m": 2157
+      },
+      "year_ago": {
+        "net_revenue_m": 8170,
+        "operating_expenses_m": 4773,
+        "pretax_income_m": 3397,
+        "diluted_eps": 5.08,
+        "dividends": 0.65,
+        "total_assets_m": 860165,
+        "shareholders_equity_m": 86893,
+        "compensation_m": 2447
+      },
+      "balance_comparison_source": "10-K-2018-02-26",
+      "supporting_sources": [
+        "10-Q-2017-11-03",
+        "10-Q-2016-11-03"
+      ],
+      "ytd_revenue_m": [
+        32073,
+        30608
+      ]
     }
   ],
   "earnings_calendar": [
@@ -4364,6 +6432,635 @@
         "feed_mirror_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20140116.pkl"
       },
       "issuer_headline_full_year_eps": 15.46
+    },
+    {
+      "published": "2014-04-17",
+      "fiscal_year": 2014,
+      "fiscal_quarter": 1,
+      "release_date": "2014-04-17",
+      "first_weekly_close_using_same_day_publication": "2014-04-17",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "April 17, 2014 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 4.02,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2014-04-17T09:30:00-04:00",
+        "call_header_exact": "Goldman Sachs Group Inc. (NYSE:GS) Q1 2014 Earnings Conference Call April 17, 2014 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/2148283-goldman-sachs-groups-management-discusses-q1-2014-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": {
+        "headline_exact": "Goldman Sachs Reports First Quarter Earnings Per Common Share of $4.02",
+        "timestamp_as_mirrored": "20140417 7:42AM UTC",
+        "source_url": "http://www.reuters.com/article/2014/04/17/ny-goldman-sachs-idUSnBw175610a+100+BSW20140417",
+        "pinned_feed_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20140417.pkl",
+        "timezone_note": "historical feed UTC marker may have been attached to Eastern clock time; absolute release minute unverified"
+      },
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2014-05-09",
+        "sec_acceptance_as_mirrored": "2014-05-08T23:22:16.000Z",
+        "sec_accession": "0001193125-14-190498",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312514190498/d706505d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2014-05-09.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 4.02,
+        "exact_quarterly_eps_row": "Diluted | 4.02 | 4.29"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2014-07-15",
+      "fiscal_year": 2014,
+      "fiscal_quarter": 2,
+      "release_date": "2014-07-15",
+      "first_weekly_close_using_same_day_publication": "2014-07-18",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "July 15, 2014 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 4.1,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2014-07-15T10:30:00-04:00",
+        "call_header_exact": "The Goldman Sachs Group (NYSE:GS) Q2 2014 Earnings Call July 15, 2014 10:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/2316585-the-goldman-sachs-group-gs-q2-2014-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": {
+        "headline_exact": "Goldman Sachs Reports Second Quarter Earnings Per Common Share of $4.10",
+        "timestamp_as_mirrored": "20140715 7:35AM UTC",
+        "source_url": "http://www.reuters.com/article/2014/07/15/ny-goldman-sachs-idUSnBw155806a+100+BSW20140715",
+        "pinned_feed_url": "https://github.com/mike0sv/Reuters-full-data-set/blob/f364f74ff3ac1652f16ac9127405684d000230b7/data/20140715.pkl",
+        "timezone_note": "historical feed UTC marker may have been attached to Eastern clock time; absolute release minute unverified"
+      },
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2014-08-07",
+        "sec_acceptance_as_mirrored": "2014-08-06T22:42:14.000Z",
+        "sec_accession": "0001193125-14-298671",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312514298671/d746051d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2014-08-07.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 4.1,
+        "exact_quarterly_eps_row": "Diluted | 4.10 | 3.70 | 8.13 | 7.99"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2014-10-16",
+      "fiscal_year": 2014,
+      "fiscal_quarter": 3,
+      "release_date": "2014-10-16",
+      "first_weekly_close_using_same_day_publication": "2014-10-17",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "October 16, 2014 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 4.57,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2014-10-16T09:30:00-04:00",
+        "call_header_exact": "The Goldman Sachs Group, Inc. (NYSE:GS) Q3 2014 Earnings Conference Call October 16, 2014 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/2567955-goldman-sachs-gs-q3-2014-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2014-11-05",
+        "sec_acceptance_as_mirrored": "2014-11-05T00:48:28.000Z",
+        "sec_accession": "0001193125-14-396758",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312514396758/d794101d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2014-11-05.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 4.57,
+        "exact_quarterly_eps_row": "Diluted | 4.57 | 2.88 | 12.69 | 10.89"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": {
+        "new_quarterly_dividend": 0.6,
+        "issuer_call_publicly_confirms_by": "2014-10-16",
+        "earlier_public_announcement_verified": false,
+        "board_action_date": "2014-10-15",
+        "board_confirmation_source": {
+          "sec_filing_date": "2014-11-05",
+          "sec_acceptance_as_mirrored": "2014-11-05T00:48:28.000Z",
+          "sec_accession": "0001193125-14-396758",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312514396758/d794101d10q.htm",
+          "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2014-11-05.html",
+          "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv"
+        },
+        "board_confirmation_quote": "On October 15, 2014, the Board of Directors of Group Inc. (Board) increased the firm’s quarterly dividend to $0.60 per common share from $0.55 per common share. The dividend will be paid on December 30, 2014 to common shareholders of record on December 2, 2014.",
+        "issuer_call_announcement_exact": "And finally, we announced an increase in our quarterly common stock dividend from $0.55 to $0.60 per share."
+      }
+    },
+    {
+      "published": "2015-01-16",
+      "fiscal_year": 2014,
+      "fiscal_quarter": 4,
+      "release_date": "2015-01-16",
+      "first_weekly_close_using_same_day_publication": "2015-01-16",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "January 16, 2015 at 7 AM EST",
+        "reported_eps_labeled_by_calendar": 4.38,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2015-01-16T09:30:00-05:00",
+        "call_header_exact": "The Goldman Sachs Group, Inc. (NYSE:GS) Q4 2014 Earnings Conference Call January 16, 2015 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/2827956-goldman-sachs-gs-q4-2014-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": {
+        "sec_8k_acceptance_et": "2015-01-16T07:51:00-05:00",
+        "sec_8k_acceptance_header_literal": "20150116075100",
+        "sec_index_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515012516/0001193125-15-012516-index.htm",
+        "sec_submission_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515012516/0001193125-15-012516.txt",
+        "sec_excerpt_mirror_url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2015/001/GS_0000886982_EX991_20150116_EX-99_excerpt.txt",
+        "sec_metadata_mirror_url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2015/001/GS_0000886982_EX991_20150116_EX-99_metadata.json",
+        "issuer_exhibit_opening_paragraphs": [
+          "NEW YORK, January 16, 2015 — The Goldman Sachs Group, Inc. (NYSE: GS) today reported net revenues of $34.53 billion and net earnings of $8.48 billion for the year ended December 31, 2014. Diluted earnings per common share were $17.07 compared with $15.46 for the year ended December 31, 2013. Return on average common shareholders’ equity (ROE) (1) was 11.2% for 2014.",
+          "Fourth quarter net revenues were $7.69 billion and net earnings were $2.17 billion. Diluted earnings per common share were $4.38 compared with $4.60 for the fourth quarter of 2013 and $4.57 for the third quarter of 2014. Annualized ROE (1) was 11.1% for the fourth quarter of 2014."
+        ]
+      },
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2015-02-23",
+        "sec_acceptance_as_mirrored": "2015-02-21T02:44:35.000Z",
+        "sec_accession": "0001193125-15-056785",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515056785/d840464d10k.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2015-02-23.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 4.38,
+        "exact_quarterly_results_row": "Diluted | 4.38 | 4.57 | 4.10 | 4.02",
+        "filing_full_year_gaap_eps": 17.07,
+        "exact_annual_eps_row": "Diluted | 17.07 | 15.46 | 14.13"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2015-04-16",
+      "fiscal_year": 2015,
+      "fiscal_quarter": 1,
+      "release_date": "2015-04-16",
+      "first_weekly_close_using_same_day_publication": "2015-04-17",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "April 16, 2015 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 5.94,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2015-04-16T09:30:00-04:00",
+        "call_header_exact": "The Goldman Sachs Group, Inc. (NYSE:GS) Q1 2015 Earnings Conference Call April 16, 2015 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3075726-goldman-sachs-gs-management-on-q1-2015-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2015-05-05",
+        "sec_acceptance_as_mirrored": "2015-05-05T00:10:37.000Z",
+        "sec_accession": "0001193125-15-169551",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515169551/d894305d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2015-05-05.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 5.94,
+        "exact_quarterly_eps_row": "Diluted | 5.94 | 4.02"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": {
+        "new_quarterly_dividend": 0.65,
+        "issuer_call_publicly_confirms_by": "2015-04-16",
+        "earlier_public_announcement_verified": false,
+        "board_action_date": "2015-04-15",
+        "board_confirmation_source": {
+          "sec_filing_date": "2015-05-05",
+          "sec_acceptance_as_mirrored": "2015-05-05T00:10:37.000Z",
+          "sec_accession": "0001193125-15-169551",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515169551/d894305d10q.htm",
+          "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2015-05-05.html",
+          "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv"
+        },
+        "board_confirmation_quote": "On April 15, 2015, the Board of Directors of Group Inc. (Board) increased the firm’s quarterly dividend to $0.65 per common share from $0.60 per common share. The dividend will be paid on June 29, 2015 to common shareholders of record on June 1, 2015.",
+        "issuer_call_announcement_exact": "In terms of this year's CCAR test, we announced an increase in our quarterly dividend to $0.65 per share beginning in the second quarter."
+      }
+    },
+    {
+      "published": "2015-07-16",
+      "fiscal_year": 2015,
+      "fiscal_quarter": 2,
+      "release_date": "2015-07-16",
+      "first_weekly_close_using_same_day_publication": "2015-07-17",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "July 16, 2015 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 1.98,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2015-07-16T09:30:00-04:00",
+        "call_header_exact": "The Goldman Sachs Group, Inc. (NYSE:GS) Q2 2015 Earnings Call July 16, 2015 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3331805-the-goldman-sachs-group-gs-q2-2015-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2015-08-03",
+        "sec_acceptance_as_mirrored": "2015-07-31T22:03:19.000Z",
+        "sec_accession": "0001193125-15-273233",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515273233/d934020d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2015-08-03.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 1.98,
+        "exact_quarterly_eps_row": "Diluted | 1.98 | 4.10 | 7.93 | 8.13"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2015-10-15",
+      "fiscal_year": 2015,
+      "fiscal_quarter": 3,
+      "release_date": "2015-10-15",
+      "first_weekly_close_using_same_day_publication": "2015-10-16",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "October 15, 2015 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 2.9,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2015-10-15T09:30:00-04:00",
+        "call_header_exact": "Goldman Sachs Group Inc. (NYSE:GS) Q3 2015 Earnings Conference Call October 15, 2015 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3575896-goldman-sachs-groups-gs-management-presents-q3-2015-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2015-11-03",
+        "sec_acceptance_as_mirrored": "2015-11-03T01:23:45.000Z",
+        "sec_accession": "0001193125-15-362853",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312515362853/d22013d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2015-11-03.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 2.9,
+        "exact_quarterly_eps_row": "Diluted | 2.90 | 4.57 | 10.84 | 12.69"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2016-01-20",
+      "fiscal_year": 2015,
+      "fiscal_quarter": 4,
+      "release_date": "2016-01-20",
+      "first_weekly_close_using_same_day_publication": "2016-01-22",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "January 20, 2016 at 7 AM EST",
+        "reported_eps_labeled_by_calendar": 4.68,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2016-01-20T09:30:00-05:00",
+        "call_header_exact": "Goldman Sachs Group (NYSE:GS) Q4 2015 Results Earnings Conference Call January 20, 2016 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3821986-goldman-sachs-group-gs-q4-2015-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": {
+        "sec_8k_acceptance_et": "2016-01-20T07:39:39-05:00",
+        "sec_8k_acceptance_header_literal": "20160120073939",
+        "sec_index_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516433035/0001193125-16-433035-index.htm",
+        "sec_submission_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516433035/0001193125-16-433035.txt",
+        "sec_excerpt_mirror_url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2016/001/GS_0000886982_EX991_20160120_EX-99_excerpt.txt",
+        "sec_metadata_mirror_url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2016/001/GS_0000886982_EX991_20160120_EX-99_metadata.json",
+        "issuer_exhibit_opening_paragraphs": [
+          "NEW YORK, January 20, 2016 — The Goldman Sachs Group, Inc. (NYSE: GS) today reported net revenues of $33.82 billion and net earnings of $6.08 billion for the year ended December 31, 2015. Diluted earnings per common share were $12.14 compared with $17.07 for the year ended December 31, 2014. Return on average common shareholders’ equity (ROE) (2) was 7.4% for 2015. During 2015, the firm recorded provisions for the settlement with the RMBS Working Group (1) of $3.37 billion ($2.99 billion after-tax), which reduced diluted earnings per common share by $6.53 and ROE by 3.8 percentage points.",
+          "Fourth quarter net revenues were $7.27 billion and net earnings were $765 million. Diluted earnings per common share were $1.27 compared with $4.38 for the fourth quarter of 2014 and $2.90 for the third quarter of 2015. Annualized ROE (2) was 3.0% for the fourth quarter of 2015. During the fourth quarter of 2015, the firm recorded provisions for the settlement with the RMBS Working Group (1) of $1.80 billion ($1.54 billion after-tax), which reduced diluted earnings per common share by $3.41 and annualized ROE by 8.1 percentage points."
+        ]
+      },
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2016-02-22",
+        "sec_acceptance_as_mirrored": "2016-02-20T00:11:09.000Z",
+        "sec_accession": "0001193125-16-470289",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516470289/d107036d10k.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2016-02-22.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 1.27,
+        "exact_quarterly_results_row": "Diluted | 1.27 | 2.90 | 1.98 | 5.94",
+        "filing_full_year_gaap_eps": 12.14,
+        "exact_annual_eps_row": "Diluted | 12.14 | 17.07 | 15.46"
+      },
+      "adjustment_notes": {
+        "quarter_eps_reduction_from_RMBS_provision": 3.41,
+        "annual_eps_reduction_from_RMBS_provision": 6.53,
+        "calendar_4_68_interpretation": "secondary calendar adjusted-like amount; issuer exhibit gives GAAP $1.27 and $3.41 impact, not an explicit adjusted EPS figure. No normalization selected."
+      },
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2016-04-19",
+      "fiscal_year": 2016,
+      "fiscal_quarter": 1,
+      "release_date": "2016-04-19",
+      "first_weekly_close_using_same_day_publication": "2016-04-22",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "April 19, 2016 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 2.68,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2016-04-19T09:30:00-04:00",
+        "call_header_exact": "The Goldman Sachs Group, Inc. (NYSE:GS) Q1 2016 Earnings Call April 19, 2016 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3966310-goldman-sachs-group-gs-q1-2016-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2016-05-06",
+        "sec_acceptance_as_mirrored": "2016-05-05T23:22:26.000Z",
+        "sec_accession": "0001193125-16-580382",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516580382/d137661d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2016-05-06.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 2.68,
+        "exact_quarterly_eps_row": "Diluted | 2.68 | 5.94"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2016-07-19",
+      "fiscal_year": 2016,
+      "fiscal_quarter": 2,
+      "release_date": "2016-07-19",
+      "first_weekly_close_using_same_day_publication": "2016-07-22",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "July 19, 2016 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 3.72,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2016-07-19T09:30:00-04:00",
+        "call_header_exact": "Goldman Sachs Group Inc. (NYSE:GS) Q2 2016 Earnings Conference Call July 19, 2016 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3989543-goldman-sachs-groups-gs-on-q2-2016-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2016-08-04",
+        "sec_acceptance_as_mirrored": "2016-08-03T22:49:31.000Z",
+        "sec_accession": "0001193125-16-670394",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516670394/d220861d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2016-08-04.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 3.72,
+        "exact_quarterly_eps_row": "Diluted | 3.72 | 1.98 | 6.39 | 7.93"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2016-10-18",
+      "fiscal_year": 2016,
+      "fiscal_quarter": 3,
+      "release_date": "2016-10-18",
+      "first_weekly_close_using_same_day_publication": "2016-10-21",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "October 18, 2016 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 4.88,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2016-10-18T09:30:00-04:00",
+        "call_header_exact": "Goldman Sachs Group Inc. (NYSE:GS) Q3 2016 Earnings Conference Call October 18, 2016 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4012963-goldman-sachs-groups-gs-management-on-q3-2016-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2016-11-03",
+        "sec_acceptance_as_mirrored": "2016-11-02T22:36:26.000Z",
+        "sec_accession": "0001193125-16-757421",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312516757421/d249880d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2016-11-03.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 4.88,
+        "exact_quarterly_eps_row": "Diluted | 4.88 | 2.90 | 11.24 | 10.84"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2017-01-18",
+      "fiscal_year": 2016,
+      "fiscal_quarter": 4,
+      "release_date": "2017-01-18",
+      "first_weekly_close_using_same_day_publication": "2017-01-20",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "January 18, 2017 at 7 AM EST",
+        "reported_eps_labeled_by_calendar": 5.08,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2017-01-18T09:30:00-05:00",
+        "call_header_exact": "Goldman Sachs Group Inc. (NYSE:GS) Q4 2016 Earnings Conference Call January 18, 2017 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4037714-goldman-sachs-groups-gs-q4-2016-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": {
+        "sec_8k_acceptance_et": "2017-01-18T07:40:03-05:00",
+        "sec_8k_acceptance_header_literal": "20170118074003",
+        "sec_index_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517011736/0001193125-17-011736-index.htm",
+        "sec_submission_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517011736/0001193125-17-011736.txt",
+        "sec_excerpt_mirror_url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2017/001/GS_0000886982_EX991_20170118_EX-99_excerpt.txt",
+        "sec_metadata_mirror_url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2017/001/GS_0000886982_EX991_20170118_EX-99_metadata.json",
+        "issuer_exhibit_opening_paragraphs": [
+          "NEW YORK, January 18, 2017 — The Goldman Sachs Group, Inc. (NYSE: GS) today reported net revenues of $30.61 billion and net earnings of $7.40 billion for the year ended December 31, 2016. Diluted earnings per common share were $16.29 compared with $12.14 for the year ended December 31, 2015. Return on average common shareholders’ equity (ROE) (1) was 9.4% for 2016.",
+          "Fourth quarter net revenues were $8.17 billion and net earnings were $2.35 billion. Diluted earnings per common share were $5.08 compared with $1.27 for the fourth quarter of 2015 and $4.88 for the third quarter of 2016. Annualized ROE (1) was 11.4% for the fourth quarter of 2016."
+        ]
+      },
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2017-02-27",
+        "sec_acceptance_as_mirrored": "2017-02-25T00:08:26.000Z",
+        "sec_accession": "0001193125-17-056804",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517056804/d308759d10k.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2017-02-27.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 5.08,
+        "exact_quarterly_results_row": "Diluted | 5.08 | 4.88 | 3.72 | 2.68",
+        "filing_full_year_gaap_eps": 16.29,
+        "exact_annual_eps_row": "Diluted | 16.29 | 12.14 | 17.07"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2017-04-18",
+      "fiscal_year": 2017,
+      "fiscal_quarter": 1,
+      "release_date": "2017-04-18",
+      "first_weekly_close_using_same_day_publication": "2017-04-21",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "April 18, 2017 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 5.15,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2017-04-18T09:30:00-04:00",
+        "call_header_exact": "Goldman Sachs Group Inc. (NYSE:GS) Q1 2017 Earnings Conference Call April 18, 2017 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4063131-goldman-sachs-group-gs-on-q1-2017-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2017-05-04",
+        "sec_acceptance_as_mirrored": "2017-05-03T23:43:50.000Z",
+        "sec_accession": "0001193125-17-156659",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517156659/d369549d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2017-05-04.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 5.15,
+        "exact_quarterly_eps_row": "Diluted | $ 5.15 | $ 2.68"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": {
+        "new_quarterly_dividend": 0.75,
+        "issuer_call_publicly_confirms_by": "2017-04-18",
+        "earlier_public_announcement_verified": false,
+        "board_action_date": "2017-04-17",
+        "board_confirmation_source": {
+          "sec_filing_date": "2017-05-04",
+          "sec_acceptance_as_mirrored": "2017-05-03T23:43:50.000Z",
+          "sec_accession": "0001193125-17-156659",
+          "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517156659/d369549d10q.htm",
+          "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2017-05-04.html",
+          "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv"
+        },
+        "board_confirmation_quote": "On April 17, 2017, the Board of Directors of Group Inc. (Board) increased the firm’s quarterly dividend to $0.75 per common share from $0.65 per common share. The dividend will be paid on June 29, 2017 to common shareholders of record on June 1, 2017.",
+        "issuer_call_announcement_exact": "We also raised our quarterly dividend to $0.75 per common share from $0.65."
+      }
+    },
+    {
+      "published": "2017-07-18",
+      "fiscal_year": 2017,
+      "fiscal_quarter": 2,
+      "release_date": "2017-07-18",
+      "first_weekly_close_using_same_day_publication": "2017-07-21",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "July 18, 2017 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 3.95,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2017-07-18T09:30:00-04:00",
+        "call_header_exact": "Goldman Sachs Group Inc. (NYSE:GS) Q2 2017 Results Earnings Conference Call July 18, 2017 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4088520-goldman-sachs-group-gs-q2-2017-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2017-08-04",
+        "sec_acceptance_as_mirrored": "2017-08-04T00:35:29.000Z",
+        "sec_accession": "0001193125-17-247803",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517247803/d416122d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2017-08-04.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 3.95,
+        "exact_quarterly_eps_row": "Diluted | $ 3.95 | $ 3.72 | $ 9.10 | $ 6.39"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2017-10-17",
+      "fiscal_year": 2017,
+      "fiscal_quarter": 3,
+      "release_date": "2017-10-17",
+      "first_weekly_close_using_same_day_publication": "2017-10-20",
+      "origin": "within_2014_2017",
+      "independent_calendar": {
+        "calendar_display_exact": "October 17, 2017 at 7 AM EDT",
+        "reported_eps_labeled_by_calendar": 5.02,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2017-10-17T09:30:00-04:00",
+        "call_header_exact": "The Goldman Sachs Group, Inc. (NYSE:GS) Q3 2017 Results Earnings Conference Call October 17, 2017 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4114051-goldman-sachs-gs-q3-2017-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": null,
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2017-11-03",
+        "sec_acceptance_as_mirrored": "2017-11-02T23:15:48.000Z",
+        "sec_accession": "0001193125-17-331475",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312517331475/d464365d10q.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000886982/0000886982_2017-11-03.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": 5.02,
+        "exact_quarterly_eps_row": "Diluted | $ 5.02 | $ 4.88 | $ 14.11 | $ 11.24"
+      },
+      "adjustment_notes": null,
+      "dividend_action_evidence": null
+    },
+    {
+      "published": "2018-01-17",
+      "fiscal_year": 2017,
+      "fiscal_quarter": 4,
+      "release_date": "2018-01-17",
+      "first_weekly_close_using_same_day_publication": "2018-01-19",
+      "origin": "next_period_boundary",
+      "independent_calendar": {
+        "calendar_display_exact": "January 17, 2018 at 7 AM EST",
+        "reported_eps_labeled_by_calendar": -5.51,
+        "calendar_source_url": "https://github.com/JackQCXie/daytrade/blob/553b523f2901695439d0dfecdc9db4e3630f46e8/data/earnings/earnings-gs.json"
+      },
+      "issuer_earnings_call": {
+        "call_time_et": "2018-01-17T09:30:00-05:00",
+        "call_header_exact": "The Goldman Sachs Group, Inc. (NYSE:GS) Q4 2017 Results Earnings Conference Call January 17, 2018 9:30 AM ET",
+        "call_transcript_mirror_url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4138161-goldman-sachs-gs-q4-2017-results-earnings-call-transcript.txt"
+      },
+      "issuer_wire": null,
+      "sec_8k_exhibit": {
+        "sec_8k_acceptance_et": "2018-01-17T07:38:33-05:00",
+        "sec_8k_acceptance_header_literal": "20180117073833",
+        "sec_index_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312518011730/0001193125-18-011730-index.htm",
+        "sec_submission_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312518011730/0001193125-18-011730.txt",
+        "sec_excerpt_mirror_url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2018/001/GS_0000886982_EX991_20180117_EX-99_excerpt.txt",
+        "sec_metadata_mirror_url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2018/001/GS_0000886982_EX991_20180117_EX-99_metadata.json",
+        "issuer_exhibit_opening_paragraphs": [
+          "NEW YORK, January 17, 2018 - The Goldman Sachs Group, Inc. (NYSE: GS) today reported net revenues of $32.07 billion and net earnings of $4.29 billion for the year ended December 31, 2017. Diluted earnings per common share were $9.01 compared with $16.29 for the year ended December 31, 2016. Return on average common shareholders’ equity (ROE) (3) was 4.9% for 2017. During the fourth quarter of 2017, the firm recorded $4.40 billion of income tax expense related to Tax Legislation (1). Excluding this expense, diluted earnings per common share were $19.76 (2) and ROE was 10.8% (2) for 2017.",
+          "Fourth quarter net revenues were $7.83 billion and the net loss was $1.93 billion. The diluted loss per common share was $5.51 compared with diluted earnings per common share of $5.08 for the fourth quarter of 2016 and $5.02 for the third quarter of 2017. Excluding Tax Legislation (1), diluted earnings per common share were $5.68 (2) for the fourth quarter of 2017."
+        ]
+      },
+      "quarter_or_annual_later_filing_confirmation": {
+        "sec_filing_date": "2018-02-26",
+        "sec_acceptance_as_mirrored": "2018-02-24T01:16:10.000Z",
+        "sec_accession": "0001193125-18-056383",
+        "sec_url": "https://www.sec.gov/Archives/edgar/data/886982/000119312518056383/d480167d10k.htm",
+        "filing_mirror_url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000886982/0000886982_2018-02-26.html",
+        "acceptance_metadata_source_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000886982/filings.tsv",
+        "filing_quarter_gaap_eps": -5.51,
+        "exact_quarterly_results_row": "Diluted | $ (5.51) | $ 5.02 | $ 3.95 | $ 5.15",
+        "filing_full_year_gaap_eps": 9.01,
+        "exact_annual_eps_row": "Diluted | $ 9.01 | $ 16.29 | $ 12.14"
+      },
+      "adjustment_notes": {
+        "issuer_quarter_eps_excluding_tax_legislation": 5.68,
+        "issuer_annual_eps_excluding_tax_legislation": 19.76,
+        "issuer_quarter_tax_legislation_expense_usd_m": 4400
+      },
+      "dividend_action_evidence": null
     }
   ],
   "calibration": [
@@ -4617,6 +7314,21 @@
       "published": "2013-10-17",
       "source": "GS-WIRE-2013-10-17",
       "quarterly_rate": 0.55
+    },
+    {
+      "published": "2014-10-16",
+      "source": "GS-CALL-2014-10-16",
+      "quarterly_rate": 0.6
+    },
+    {
+      "published": "2015-04-16",
+      "source": "GS-CALL-2015-04-16",
+      "quarterly_rate": 0.65
+    },
+    {
+      "published": "2017-04-18",
+      "source": "GS-CALL-2017-04-18",
+      "quarterly_rate": 0.75
     }
   ],
   "business_sources": [
