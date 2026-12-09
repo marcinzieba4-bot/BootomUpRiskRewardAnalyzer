@@ -135,7 +135,7 @@ def fourth_quarter(filing, year, annual, fees_9m, fee_source):
     start = filing.find(r'^[0-9]+\.\s+Selected Quarterly Financial Data')
     result = []
     for i, fy in enumerate((year, year - 1)):
-        start = filing.find(rf'\b{fy}(?:\s*\| 1st Quarter\b|$)', start, start + 35)
+        start = filing.find(rf'\b{fy}(?:\(\d+\))?(?:\s*\| 1st Quarter\b|$)', start, start + 35)
         revenue = filing.values(f'Q4 FY{fy} revenue', r'^Revenue \|', start, start + 7, 4)[-1]
         op = filing.values(f'Q4 FY{fy} operating income', r'^Operating income \|', start, start + 7, 4)[-1]
         shares_header = filing.find(r'^Weighted-average common shares outstanding:', start, start + 16)
