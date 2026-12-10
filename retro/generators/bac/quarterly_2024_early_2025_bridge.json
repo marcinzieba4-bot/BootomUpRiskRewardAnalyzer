@@ -1,0 +1,624 @@
+[
+  {
+    "period_end": "2024-06-30",
+    "report_date": "2024-07-16",
+    "filed_acceptance_utc": "",
+    "accession": "",
+    "pinned_original_html": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2024-Q2/bac-2q24-press-release.html",
+    "original_html_sha256": "03f11c1298bdf59cab05f608b9141237aa4fbe8c884beecef4d20e5077c9183c",
+    "pinned_archive_report_date_metadata": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/manifests/bank_of_america_reports.json",
+    "filing_acceptance_source": "",
+    "financials": {
+      "net_interest_income": {
+        "values": [
+          13702,
+          14032,
+          14158
+        ],
+        "label": "Net interest income",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "noninterest_income": {
+        "values": [
+          11675,
+          11786,
+          11039
+        ],
+        "label": "Noninterest income",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "revenue": {
+        "values": [
+          25377,
+          25818,
+          25197
+        ],
+        "label": "Total revenue, net of interest expense",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "credit_loss_provision": {
+        "values": [
+          1508,
+          1319,
+          1125
+        ],
+        "label": "Provision for credit losses",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "noninterest_expense": {
+        "values": [
+          16309,
+          17237,
+          16038
+        ],
+        "label": "Noninterest expense",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "pretax_income": {
+        "values": [
+          7560,
+          7262,
+          8034
+        ],
+        "label": "Income before income taxes",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "income_tax_expense": {
+        "values": [
+          663,
+          588,
+          626
+        ],
+        "label": "Income tax expense",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "net_income": {
+        "values": [
+          6897,
+          6674,
+          7408
+        ],
+        "label": "Net income",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "diluted_eps": {
+        "values": [
+          0.83,
+          0.76,
+          0.88
+        ],
+        "label": "Diluted earnings",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "diluted_shares": {
+        "values": [
+          7960.9,
+          8031.4,
+          8080.7
+        ],
+        "label": "Average diluted common shares issued and outstanding",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "average_loans_and_leases": {
+        "values": [
+          1051472,
+          1047890,
+          1046608
+        ],
+        "label": "Total loans and leases",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "nonperforming_assets": {
+        "values": [
+          5691,
+          6034,
+          4274
+        ],
+        "label": "Total nonperforming loans, leases and foreclosed properties (3)",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cet1_standardized_ratio": {
+        "values": [
+          11.9,
+          11.9,
+          11.6
+        ],
+        "label": "Common equity tier 1 capital ratio - Standardized approach",
+        "rendered_line": 17,
+        "quarterly_columns": [
+          1,
+          2,
+          3
+        ]
+      }
+    }
+  },
+  {
+    "period_end": "2024-09-30",
+    "report_date": "2024-10-15",
+    "filed_acceptance_utc": "2024-10-15T10:46:39Z",
+    "accession": "0000070858-24-000266",
+    "pinned_original_html": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2024-Q3/bac-3q24-press-release.html",
+    "original_html_sha256": "c6ad18a309e759e38c7eaba9dd7c39810d269941a446e57b2ae20a7dd9fcae5b",
+    "pinned_archive_report_date_metadata": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/manifests/bank_of_america_reports.json",
+    "filing_acceptance_source": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/BAC/0000070858-24-000266.jsonl",
+    "financials": {
+      "net_interest_income": {
+        "values": [
+          13967,
+          13702,
+          14379
+        ],
+        "label": "Net interest income",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "noninterest_income": {
+        "values": [
+          11378,
+          11675,
+          10788
+        ],
+        "label": "Noninterest income",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "revenue": {
+        "values": [
+          25345,
+          25377,
+          25167
+        ],
+        "label": "Total revenue, net of interest expense",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "credit_loss_provision": {
+        "values": [
+          1542,
+          1508,
+          1234
+        ],
+        "label": "Provision for credit losses",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "noninterest_expense": {
+        "values": [
+          16479,
+          16309,
+          15838
+        ],
+        "label": "Noninterest expense",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "pretax_income": {
+        "values": [
+          7324,
+          7560,
+          8095
+        ],
+        "label": "Income before income taxes",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "income_tax_expense": {
+        "values": [
+          428,
+          663,
+          293
+        ],
+        "label": "Income tax expense",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "net_income": {
+        "values": [
+          6896,
+          6897,
+          7802
+        ],
+        "label": "Net income",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "diluted_eps": {
+        "values": [
+          0.81,
+          0.83,
+          0.9
+        ],
+        "label": "Diluted earnings",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "diluted_shares": {
+        "values": [
+          7902.1,
+          7960.9,
+          8075.9
+        ],
+        "label": "Average diluted common shares issued and outstanding",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "average_loans_and_leases": {
+        "values": [
+          1059728,
+          1051472,
+          1046254
+        ],
+        "label": "Total loans and leases",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "nonperforming_assets": {
+        "values": [
+          5824,
+          5691,
+          4993
+        ],
+        "label": "Total nonperforming loans, leases and foreclosed properties (3)",
+        "rendered_line": 15,
+        "quarterly_columns": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cet1_standardized_ratio": {
+        "values": [
+          11.8,
+          11.9,
+          11.9
+        ],
+        "label": "Common equity tier 1 capital ratio - Standardized approach",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "filed_capital": {
+      "published": "2024-10-30",
+      "ratio": 13.2,
+      "source": "https://github.com/analyticsforliving/finance-fraud-sec-edgar-nlp-investment-fraud-detection/blob/299eb1f46a4faae924c01e2cedfe1a84fc3e7813/sec_filings/sec-edgar-filings/BAC/10-Q/0000070858-24-000280/full-submission.txt",
+      "locator": "Table 8, September 30, 2024, Basel 3 Standardized Approach, Tier 1 capital ratio",
+      "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/filings.tsv",
+      "accepted_utc": "2024-10-29T20:29:36.000Z",
+      "accession": "0000070858-24-000280"
+    }
+  },
+  {
+    "period_end": "2024-12-31",
+    "report_date": "2025-01-16",
+    "filed_acceptance_utc": "2025-01-16T11:44:40Z",
+    "accession": "0000070858-25-000011",
+    "pinned_original_html": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2024-Q4/bac-4q24-press-release.html",
+    "original_html_sha256": "6feb9999a2f85ca7e769a82341d3cfb91661a438e13c22a34e0d1a0784b3e54c",
+    "pinned_archive_report_date_metadata": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/manifests/bank_of_america_reports.json",
+    "filing_acceptance_source": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/BAC/0000070858-25-000011.jsonl",
+    "financials": {
+      "net_interest_income": {
+        "values": [
+          56060,
+          56931,
+          14359,
+          13967,
+          13946
+        ],
+        "label": "Net interest income",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "noninterest_income": {
+        "values": [
+          45827,
+          41650,
+          10988,
+          11378,
+          8013
+        ],
+        "label": "Noninterest income",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "revenue": {
+        "values": [
+          101887,
+          98581,
+          25347,
+          25345,
+          21959
+        ],
+        "label": "Total revenue, net of interest expense",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "credit_loss_provision": {
+        "values": [
+          5821,
+          4394,
+          1452,
+          1542,
+          1104
+        ],
+        "label": "Provision for credit losses",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "noninterest_expense": {
+        "values": [
+          66812,
+          65845,
+          16787,
+          16479,
+          17731
+        ],
+        "label": "Noninterest expense",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "pretax_income": {
+        "values": [
+          29254,
+          28342,
+          7108,
+          7324,
+          3124
+        ],
+        "label": "Income before income taxes",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "income_tax_expense": {
+        "values": [
+          2122,
+          1827,
+          443,
+          428,
+          -20
+        ],
+        "label": "Income tax expense",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "net_income": {
+        "values": [
+          27132,
+          26515,
+          6665,
+          6896,
+          3144
+        ],
+        "label": "Net income",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "diluted_eps": {
+        "values": [
+          3.21,
+          3.08,
+          0.82,
+          0.81,
+          0.35
+        ],
+        "label": "Diluted earnings",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "diluted_shares": {
+        "values": [
+          7935.8,
+          8080.5,
+          7843.7,
+          7902.1,
+          8062.5
+        ],
+        "label": "Average diluted common shares issued and outstanding",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "average_loans_and_leases": {
+        "values": [
+          1060081,
+          1046256,
+          1081009,
+          1059728,
+          1050705
+        ],
+        "label": "Total loans and leases",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          3,
+          4,
+          5
+        ]
+      },
+      "nonperforming_assets": {
+        "values": [
+          6120,
+          5824,
+          5630
+        ],
+        "label": "Total nonperforming loans, leases and foreclosed properties (3)",
+        "rendered_line": 16,
+        "quarterly_columns": [
+          1,
+          2,
+          3
+        ]
+      },
+      "cet1_standardized_ratio": {
+        "values": [
+          11.9,
+          11.8,
+          11.8
+        ],
+        "label": "Common equity tier 1 capital ratio - Standardized approach",
+        "rendered_line": 17,
+        "quarterly_columns": [
+          1,
+          2,
+          3
+        ]
+      }
+    },
+    "filed_capital": {
+      "published": "2025-02-26",
+      "ratio": 13.2,
+      "source": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-25-000139/num.tsv.gz",
+      "locator": "Table 12, 20241231, TierOneRiskBasedCapitalToRiskWeightedAssets, 0x57e395f3a8cd0bb8e9b7e24bcc60758c, line 7487",
+      "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/filings.tsv",
+      "accepted_utc": "2025-02-25T22:07:15.000Z",
+      "accession": "0000070858-25-000139"
+    }
+  }
+]
