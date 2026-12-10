@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  BAC  ·  Bank of America Corporation  ·  $3.14  ·  RETROSPECTIVE as of 2009-03-06
+  Signal: ◉ BUY   Ratio B: 0.42x   Adj gap: +1.12  [UNDERVALUED]
+  Point-in-time: 8 sources, latest published 2009-03-06; latest print Q4 FY08 (2009-02-27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenue, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2009E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 55.57  $55.57  $67.75    +0.00   +12.18
+    +31.7% revenue in FY08
+  Noninterest income            $ 33.59  $33.59  $40.96    +0.00    +7.37
+    -15.3% revenue in FY08
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 89.16  $89.16  $108.71    +0.00   +19.55
+  FY2009E = FY08 $72.782B × (1 + 22.5%: the Q4 FY08 filed revenue growth (draft guidance unavailable), YoY, applied to the year (draft guidance unverified)); split pro rata to FY08 income statement revenue components
+  Q4 FY08 (2009-02-27): revenue $15.680B +22.5% YoY (-20.1% QoQ); nonperforming assets +206.5% (loans +8.5%); noninterest expense +5.2%;
+  provision 54.43% of revenue (+2858.1bp); pre-tax margin -24.25% (-1710.1bp); EPS $(0.48) vs $0.05
+  Revenue: Q4 FY08 GAAP net revenue; Reported provision for credit losses; GAAP diluted EPS, normalization review pending; GAAP weighted-average diluted shares
+  Q1 2009: interim draft uses reported revenue growth; releases and guidance are not complete
+
+  FY2009E EPS check:  $89.160B × 6.1% pre-tax × (1−9.5%) ÷ 4.957B  =  $0.99  (FY2009E: EPS guidance unavailable in draft sources, FY08's $0.55 stands)
+  FY2011E BEAR check: $89.160B × 6.1% ÷ 5.361B  =  $0.92  (scenario $0.02)
+  FY2011E BULL check: $108.710B × 6.5% ÷ 5.361B  =  $1.19  (scenario $0.77)
+  Every 1pp of pre-tax margin ≈ $0.163 EPS ≈ $1.87/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -16.0%    ≥-2.0%    ≥12.0%    ≥30.0%    +22.5%  ▲ BULL  ███░
+  Credit cost (provision/revenue)     +940.0bp  ≤430.0bp  ≤-90.0bp  ≤-310.0bp  +2858.1bp  ⚠ BEAR  █░░░
+  Expense growth less revenue          +12.0pp    ≤5.0pp   ≤-2.0pp   ≤-9.0pp   -17.3pp  ★ XBULL  ████
+  Nonperforming assets less loans      +37.0pp   ≤-6.0pp  ≤-48.0pp  ≤-51.0pp  +198.1pp  ⚠ BEAR  █░░░
+  Pre-tax margin change               -970.0bp  ≥-440.0bp  ≥100.0bp  ≥710.0bp  -1710.1bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   1.43 / 4.00  (back-solved from $3.14 + 15% hurdle)
+  SCA adjustment:    +0.35  ·  EPP-distance adj +0.20  →  Adj composite 2.55  →  Gap +1.12  [UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY08 revenue +8.9%, provision 36.9% of revenue; Q4 provision 54.4% of revenue (+2858bp YoY)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 5.7x FY09E vs a 11.5x 9.2-yr median (0th percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    +  Growth vs own history: Q4 FY08 filed revenue growth (draft guidance unavailable) +22.5% vs a 9.9% 8-yr median  (+0.50 × 20%  =  +0.100)
+    +  Tier 1 capital ratio 9.15% (Q4 FY08), reported nonperforming assets $18.232B (+206.5% YoY) at the end of Q4 FY08, dividend $0.04 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +22.5%    -16.0%  -38.5%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)     +2858.1bp  +940.0bp  -1918.1bp  Loan losses and reserve builds take m…
+  Expense growth less revenue          -17.3pp   +12.0pp  +29.3pp  Noninterest expense does not fall wit…
+  Nonperforming assets less loans     +198.1pp   +37.0pp  -161.1pp  Problem assets grow faster than the l…
+  Pre-tax margin change               -1710.1bp  -970.0bp  +740.1bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$2.84  (model)  /  $0.20 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue went from +21.9% (Q3 FY08) to +22.5% YoY (Q4 FY08), -20.1% on the quarter before;
+  the bear case needs credit costs (+2858.1bp of revenue now) rising further
+  and nonperforming assets (+198.1pp against loans) outgrowing the loan book. A credit downturn shows up in nonaccrual assets and the provision first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.55  (FY2009E: EPS guidance unavailable in draft sources, FY08's $0.55 stands)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2000 8.4x, 2001 10.2x, 2002 8.9x, 2003 9.2x, 2004 10.7x, 2005 10.3x, 2006 9.4x, 2007 12.5x, 2008 20.5x, 2009 5.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $4.95/share
+  Current $3.14 vs Updated EPP $4.95:  -37%  ✓ BELOW panic floor — deep-value zone
+  Bear $0.20 vs Updated EPP $4.95:  -96%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -2.0      -24.5   BASE floor (vs +22 now)
+  Credit cost (provision/revenue)              430.0    -2428.1   BASE floor (vs +2858 now)
+  Expense growth less revenue                    5.0      +22.3   BASE floor (vs -17 now)
+  Nonperforming assets less loans               -6.0     -204.1   BASE floor (vs +198 now)
+  Pre-tax margin change                       -440.0    +1270.1   BASE floor (vs -1710 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.55 × (1+16.5%)² = $0.75
+  At 11x P/E (conservative):  $8.21/share
+  + Cumul. dividends (2yr):  +$0.08/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $8.21  (▲5.07 from $3.14)
+  Conservative total return:  +164% over 2yr  = +82%/yr
+
+  At 5.7x the multiple is already near its 11x median, so the conservative
+  case is a growth question: breakeven at 11x needs FY2011E EPS of $0.28,
+  i.e. -28.9%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $2.53  –  $43.46  (at 1th pct of range)
+  Annual dividend:      $0.04/share  (yield 1.3%)
+  Realized vol:         129% annualized (1-yr daily log returns)
+  Beta vs broad market: 2.14
+  1-sigma range (1yr):  $-0.92  –  $7.20  ($3.14 ± 129%)
+  2-sigma range (1yr):  $-4.99  –  $11.27
+  ────────────────────────────────────────────────────────────
+  Bear $0.20 requires:  ~0.7σ price move  (within normal vol range)
+  A bank whose earnings follow credit and markets: the stock is +0% off its March
+  low (52 weeks) while revenue went from +21.9% (Q3 FY08) to +22.5% YoY (Q4 FY08), -20.1% on the quarter before.
+  Near the low: the multiple has not run ahead of the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.02   10.1x  $   0.20    17.6%     58.8%   -41.2pp  EPS -83.3%/yr (worst year FY00-FY08, capped at 0%); P/E to its 10th pct
+  BASE        0.77   11.5x  $   8.86    61.5%     30.7%   +30.7pp  EPS +18.5%/yr (Q4 revenue YoY + margin + buyback); P/E at its 9.2-yr median
+  BULL        0.77   13.2x  $  10.16    17.6%      8.8%    +8.8pp  EPS +18.5%/yr (FY00-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.85   27.3x  $  23.20     3.3%      1.7%    +1.7pp  EPS +24.2%/yr (best 2-yr run FY00-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $8.04  /  Market EV: $4.12  /  Current: $3.14
+  Conservative EV (2yr, ④): $8.21 + $0.08 divs = $8.29 total value
+  Downside (→ Bear $0.20): 93.6%   Upside (→ Bull $10.16): 223.6%   Ratio B 0.42x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $3.14 the market needs $4.15 in two years —
+  at or below the BASE case. That is a market composite of 1.43 against a model
+  read of 2.55: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.42x     -37%    +1.12  UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.16x     -37%    +1.33  UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.52x     -37%    +1.04  UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.40x     -37%    +1.13  UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.44x     -37%    +1.10  UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.42x     -37%    +1.42  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.42x     -52%    +1.12  UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.42x     -37%    +1.16  UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Release calendar unavailable in the draft source set — revenue against the Q4 FY08 filed revenue growth (draft guidance unavailable): +22.5% YoY
+  (2) Credit costs — the provision took 54.4% of revenue in Q4 FY08 (+2858.1bp YoY): what must turn before earnings can
+  (3) Revenue guidance not yet verified in the point-in-time release set
+  (4) Nonaccrual loans and other assets — +206.5% against loans +8.5% in Q4 FY08 (+198.1pp): problem loans outgrowing the book would show here first
+  (5) Capital at 6x — dividend Board declared 0.01 per common share; BAC8K20090116; Tier 1 capital ratio 9.15% at the end of Q4 FY08
+  ◉ BUY  |  EPP floor $4.95  |  ADD below ~$7.53  |  TRIM above $10.16
+════════════════════════════════════════════════════════════════════════
+

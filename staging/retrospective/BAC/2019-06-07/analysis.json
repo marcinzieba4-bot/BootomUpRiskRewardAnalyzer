@@ -1,0 +1,224 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BAC",
+ "company": "Bank of America Corporation",
+ "as_of": "2019-06-07",
+ "price_date": "2019-06-07",
+ "price": 27.53,
+ "methodology": "INTERNAL DRAFT: reduced-data archived XBRL, nonperforming-assets-minus-average-loans signal n/r and scored BASE at 15% weight, release inventory incomplete; house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with Bank of America's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.04x; -19% to EPP floor; model-vs-market gap +1.56; conservative 2yr +47%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.04,
+  "ratio_b_fmt": "0.04x",
+  "epp": 33.93,
+  "epp_gap_pct": -18.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.3,
+  "sca": 0.28,
+  "adj_composite": 2.78,
+  "market_composite": 1.22,
+  "adj_gap": 1.56,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 46.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.67,
+    "pe": 10.5,
+    "price": 7.04,
+    "desc": "EPS -49.4%/yr (worst year FY11-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 2.44,
+    "pe": 15.4,
+    "price": 37.58,
+    "desc": "EPS -3.4%/yr (Q1 revenue YoY + margin + buyback); P/E at its 8.4-yr ex-FY09 ex-FY10 median"
+   },
+   "BULL": {
+    "eps": 12.8,
+    "pe": 37.9,
+    "price": 485.12,
+    "desc": "EPS +121.4%/yr (FY11-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 216.63,
+    "pe": 612.0,
+    "price": 132577.56,
+    "desc": "EPS +811.0%/yr (best 2-yr run FY11-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -18.9,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": -18.9,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.12,
+   "epp_gap_pct": -18.9,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -18.9,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.05,
+   "epp_gap_pct": -18.9,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -18.9,
+   "adj_gap": 1.86,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -34.1,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.04,
+   "epp_gap_pct": -18.9,
+   "adj_gap": 1.56,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 46.7,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BAC (retrospective, 2019-06-07) ◉ BUY — Ratio B 0.04x (74.4% downside to Bear $7.04 / +1662.2% upside to Bull $485.12) | Adj composite 2.78 vs market 1.22: gap +1.56 [UNDERVALUED] | -19% above the EPP floor $33.93 (13x FY19E $2.61) | Conservative 2-yr case: +46.7% total (+23.3%/yr) | At 10.5x FY19E the 15% hurdle price $36.41 sits at or below the BASE case; revenue -0.3% YoY in Q1 FY19, forward revenues -0.3% (Q1 FY19 filed revenue growth (draft guidance unavailable)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BAC10K20190226",
+   "published": "2019-02-27",
+   "title": "BAC Form 10-K filed 2019-02-26",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2019-02-26.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-19-000012; archive SEC acceptance 16:38:01 Eastern, effective next trading session",
+   "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/filings.tsv"
+  },
+  {
+   "id": "BAC10K20140225",
+   "published": "2014-02-26",
+   "title": "BAC Form 10-K filed 2014-02-25",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2014-02-25.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-14-000012"
+  },
+  {
+   "id": "BAC10K20150225",
+   "published": "2015-02-26",
+   "title": "BAC Form 10-K filed 2015-02-25",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2015-02-25.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-15-000008"
+  },
+  {
+   "id": "BAC10K20160224",
+   "published": "2016-02-25",
+   "title": "BAC Form 10-K filed 2016-02-24",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2016-02-24.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-16-000137"
+  },
+  {
+   "id": "BAC10K20170223",
+   "published": "2017-02-24",
+   "title": "BAC Form 10-K filed 2017-02-23",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2017-02-23.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-17-000013"
+  },
+  {
+   "id": "BAC10K20180222",
+   "published": "2018-02-23",
+   "title": "BAC Form 10-K filed 2018-02-22",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2018-02-22.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-18-000009"
+  },
+  {
+   "id": "BAC10Q20190426XBRL",
+   "published": "2019-04-29",
+   "title": "BAC original Form 10-Q tagged facts filed 2019-04-26",
+   "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/2019/0000070858-19-000026.tsv.gz",
+   "source_date_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/filings.tsv",
+   "supports": "Accession 0000070858-19-000026, accepted 2019-04-26T16:06:36-04:00; original consolidated GAAP operating rows, reported consolidated provision checked by the GAAP income statement identity"
+  },
+  {
+   "id": "BACCALL20190416",
+   "published": "2019-04-16",
+   "title": "BAC earnings call of 2019-04-16",
+   "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4254779-bank-of-america-corporation-bac-ceo-brian-moynihan-on-q1-2019-results-earnings-call.txt",
+   "supports": "Management reported diluted EPS of $0.70 during the public 08:30 Eastern earnings call"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-06-07",
+   "title": "Yahoo Finance daily prices, BAC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BAC/history",
+   "supports": "close $27.53 as traded on AS_OF (share basis of the available filings), 52-week range, realized vol, beta, the 8.4-yr ex-FY09 ex-FY10 P/E distribution from 2011-01-03"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-10"
+}

@@ -1,0 +1,251 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BAC",
+ "company": "Bank of America Corporation",
+ "as_of": "2025-09-12",
+ "price_date": "2025-09-12",
+ "price": 50.58,
+ "methodology": "INTERNAL DRAFT: filing-only sources, release inventory incomplete; house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with Bank of America's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 15.67x; +75% to EPP floor; model-vs-market gap -1.57; conservative 2yr -17%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 15.67,
+  "ratio_b_fmt": "15.67x",
+  "epp": 28.89,
+  "epp_gap_pct": 75.1,
+  "epp_adj": -0.1,
+  "proxy_composite": 1.85,
+  "sca": 0.01,
+  "adj_composite": 1.76,
+  "market_composite": 3.33,
+  "adj_gap": -1.57,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -16.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.48,
+    "pe": 9.4,
+    "price": 13.91,
+    "desc": "EPS -32.0%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.76,
+    "pe": 11.7,
+    "price": 43.99,
+    "desc": "EPS +8.2%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.92,
+    "pe": 13.5,
+    "price": 52.92,
+    "desc": "EPS +10.5%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.66,
+    "pe": 15.2,
+    "price": 86.03,
+    "desc": "EPS +32.8%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 15.67,
+   "epp_gap_pct": 75.1,
+   "adj_gap": -1.57,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -16.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.89,
+   "epp_gap_pct": 75.1,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -16.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 75.1,
+   "adj_gap": -1.87,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -16.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 9.2,
+   "epp_gap_pct": 75.1,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -16.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 48.79,
+   "epp_gap_pct": 75.1,
+   "adj_gap": -1.63,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -16.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 15.67,
+   "epp_gap_pct": 75.1,
+   "adj_gap": -1.27,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -16.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 15.67,
+   "epp_gap_pct": 31.3,
+   "adj_gap": -1.47,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -16.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 15.67,
+   "epp_gap_pct": 75.1,
+   "adj_gap": -1.38,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -16.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "BAC (retrospective, 2025-09-12) ✕ AVOID — Ratio B 15.67x (72.5% downside to Bear $13.91 / +4.6% upside to Bull $52.92) | Adj composite 1.76 vs market 3.33: gap -1.57 [OVERVALUED] | +75% above the EPP floor $28.89 (9x FY25E $3.21) | Conservative 2-yr case: -16.6% total (-8.3%/yr) | At 15.8x FY25E the 15% hurdle price $66.89 sits above the BULL case; revenue +4.3% YoY in Q2 FY25, forward revenues +4.3% (Q2 FY25 filed revenue growth (draft guidance unavailable)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BAC10K20250225",
+   "published": "2025-02-26",
+   "title": "BAC FY2024 Form 10-K filed 2025-02-25",
+   "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-25-000139/num.tsv.gz",
+   "supports": "Consolidated income statements and same-filing comparative columns. Accession 0000070858-25-000139 accepted 2025-02-25T17:07:15-05:00, effective next session",
+   "presentation_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-25-000139/pre.tsv.gz",
+   "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-25-000139/sub.tsv.gz"
+  },
+  {
+   "id": "BAC10K20190226",
+   "published": "2019-02-27",
+   "title": "BAC Form 10-K filed 2019-02-26",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2019-02-26.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-19-000012; archive SEC acceptance 16:38:01 Eastern, effective next trading session",
+   "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858/filings.tsv"
+  },
+  {
+   "id": "BAC10K20200219",
+   "published": "2020-02-20",
+   "title": "BAC FY2019 Form 10-K filed 2020-02-19",
+   "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-20-000011/num.tsv.gz",
+   "supports": "Consolidated income statements and same-filing comparative columns. Accession 0000070858-20-000011 accepted 2020-02-19T16:18:13-05:00, effective next session",
+   "presentation_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-20-000011/pre.tsv.gz",
+   "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-20-000011/sub.tsv.gz"
+  },
+  {
+   "id": "BAC10K20210224",
+   "published": "2021-02-25",
+   "title": "BAC FY2020 Form 10-K filed 2021-02-24",
+   "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-21-000023/num.tsv.gz",
+   "supports": "Consolidated income statements and same-filing comparative columns. Accession 0000070858-21-000023 accepted 2021-02-24T16:56:31-05:00, effective next session",
+   "presentation_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-21-000023/pre.tsv.gz",
+   "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-21-000023/sub.tsv.gz"
+  },
+  {
+   "id": "BAC10K20220222",
+   "published": "2022-02-23",
+   "title": "BAC FY2021 Form 10-K filed 2022-02-22",
+   "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-22-000062/num.tsv.gz",
+   "supports": "Consolidated income statements and same-filing comparative columns. Accession 0000070858-22-000062 accepted 2022-02-22T17:15:02-05:00, effective next session",
+   "presentation_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-22-000062/pre.tsv.gz",
+   "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-22-000062/sub.tsv.gz"
+  },
+  {
+   "id": "BAC10K20230222",
+   "published": "2023-02-23",
+   "title": "BAC FY2022 Form 10-K filed 2023-02-22",
+   "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-23-000092/num.tsv.gz",
+   "supports": "Consolidated income statements and same-filing comparative columns. Accession 0000070858-23-000092 accepted 2023-02-22T16:33:50-05:00, effective next session",
+   "presentation_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-23-000092/pre.tsv.gz",
+   "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-23-000092/sub.tsv.gz"
+  },
+  {
+   "id": "BAC10K20240220",
+   "published": "2024-02-21",
+   "title": "BAC FY2023 Form 10-K filed 2024-02-20",
+   "url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-24-000122/num.tsv.gz",
+   "supports": "Consolidated income statements and same-filing comparative columns. Accession 0000070858-24-000122 accepted 2024-02-20T17:01:30-05:00, effective next session",
+   "presentation_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-24-000122/pre.tsv.gz",
+   "acceptance_evidence_url": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/fsn/0000070858/0000070858-24-000122/sub.tsv.gz"
+  },
+  {
+   "id": "BAC8K20250415EX993",
+   "title": "BAC 8-K Exhibit 99.3 dated 2025-04-15",
+   "published": "2025-04-15",
+   "url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2025-Q1/The%20Supplemental%20Information_1Q25_ADA.pdf",
+   "supports": "Issuer supplement and same-table comparatives, accession 0000070858-25-000187, accepted at 06:45:07 Eastern before the open",
+   "acceptance_evidence_url": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/BAC/0000070858-25-000187.jsonl"
+  },
+  {
+   "id": "BAC8K20250716EX993",
+   "title": "BAC 8-K Exhibit 99.3 dated 2025-07-16",
+   "published": "2025-07-16",
+   "url": "https://github.com/nssy2000/ARP_Citibank_NS/blob/b611fee18b1bb35bd87d164abf1d731df36f4ff6/docs/bank_of_america/CY2025-Q2/The%20Supplemental%20Information_2Q25_ADA.pdf",
+   "supports": "Issuer supplement and same-table comparatives, accession 0000070858-25-000254, accepted at 06:46:12 Eastern before the open",
+   "acceptance_evidence_url": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/BAC/0000070858-25-000254.jsonl"
+  },
+  {
+   "id": "BACDIV20250905",
+   "published": "2025-09-05",
+   "title": "BAC Yahoo Finance historical cash dividend events",
+   "url": "https://finance.yahoo.com/quote/BAC/history/",
+   "supports": "$0.28 per common share regular cash dividend observed by its ex-date"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-09-12",
+   "title": "Yahoo Finance daily prices, BAC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BAC/history",
+   "supports": "close $50.58 as traded on AS_OF (share basis of the available filings), 52-week range, realized vol, beta, the 10-yr P/E distribution from 2015-09-14"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-09"
+}
