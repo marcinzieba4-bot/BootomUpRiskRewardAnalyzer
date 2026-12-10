@@ -92,6 +92,17 @@ def market(as_of, prices, spx, eps, eps_now, current_fy):
     }
 
 
+def omit_quarterly_share_check(engine):
+    """Keep the valuation engine and mark its share-dependent display as unavailable."""
+    before, explanation, tail = engine.partition('# The EPS arithmetic check is display only.')
+    _, dashboard, after = tail.partition('print(f"\\n  ① SIGNAL DASHBOARD")')
+    share_projection = 'SHARES_FY25_B = SHARES_DIL_B * (1 - BUYBACK) ** 2\n'
+    if not explanation or not dashboard or before.count(share_projection) != 1:
+        raise ValueError('BLK share-check section moved in the engine template')
+    note = 'print("\\n  Operating EPS cross-check: n/r. Quarterly diluted shares are unavailable in the archive.")\n\n'
+    return before.replace(share_projection, '') + note + dashboard + after
+
+
 def build(as_of, facts, raw, spx, engine, out):
     tranches = facts.get('tranches') or [{'start': '2008-01-04', 'end': '2009-12-31'}]
     tranche = next((row for row in tranches if row['start'] <= as_of <= row['end']), None)
@@ -109,6 +120,11 @@ def build(as_of, facts, raw, spx, engine, out):
     if has_detailed_sources and 4 * (latest['fy'] - prev['fy']) + latest['q'] - prev['q'] != 1:
         raise ValueError(f'no consecutive BLK quarterly comparison on {as_of}')
     current, prior = latest['current'], latest['prior']
+    if tranche.get('quarterly_share_check_unavailable') and current.get('shares') is None:
+        quarterly_shares_b = None
+        engine = omit_quarterly_share_check(engine)
+    else:
+        quarterly_shares_b = current['shares'] / 1000
     signals = compare(current, prior)
     fiscal_year = annual['year'] + 1
     first_fy = annual['year'] - 9
@@ -170,7 +186,7 @@ def build(as_of, facts, raw, spx, engine, out):
         'MARGIN_GUIDED': False, 'FY_MARGIN_BASE': annual_margin,
         'FY_REVENUE_B': previous_year['revenue'] / 1000 * (1 + forward / 100),
         'FY_REVENUE_LABEL': 'latest available reported quarter revenue growth, applied to the full year',
-        'SHARES_DIL_B': current['shares'] / 1000,
+        'SHARES_DIL_B': quarterly_shares_b,
         'GROUPS': [('Advisory/admin fees', previous_year['fee'] / 1000, None), ('Other revenue', fee_other / 1000, None)],
         'GROUPS_BASIS': f'FY{annual["year"]} stated line items; other is the residual',
         'NEXT_PRINT': 'Next reported quarter',
@@ -209,6 +225,12 @@ def build(as_of, facts, raw, spx, engine, out):
             GUIDE_TEXT='No numerical guide observed in the available filings and partial release excerpt.',
             REVENUE_TEXT='Q4 flows are the full-year figures less nine-month figures. Diluted shares are reconstructed '
                          'from the two day-weighted averages at the issuer’s disclosed precision.',
+        )
+    if tranche.get('contemporaneous_rounded_aum'):
+        constants.update(
+            METHODOLOGY='house v2, retro method r2. Reduced-data draft. Archived release rows and dated news.',
+            REVENUE_TEXT='GAAP and fee rows from the archived release. Current AUM is reported to $0.01B '
+                         'in contemporary coverage. Prior AUM comes from the earlier issuer release.',
         )
     destination = Path(out) / as_of
     destination.mkdir(parents=True, exist_ok=True)

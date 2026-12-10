@@ -370,6 +370,11 @@
       "supports": "Archived SEC acceptance time dates the release-week schedule."
     },
     {
+      "published": "2026-07-15",
+      "source": "BLK-archived-release-news-2026-07-15",
+      "quarter": "Q2 2026"
+    },
+    {
       "published": "2026-10-14",
       "quarter": "Q3 2026",
       "url": "https://github.com/chenyan159/investment/blob/0ad92728e0c41713b1e919d9a6f5c95d0c7b2a4b/分析报告/公司情景投资决策/备份/BLK_2026-10-28T09_46_24-07_00-72d7c89d25/BLK_经营情景市场状态投资决策_2026-10-28.md",
@@ -1083,6 +1088,18 @@
       "original_eps_excerpt": "https://github.com/ssadh123/timmermann_lab/blob/dbe7c77454de078ec61253f4c85e163b407b49b9/bloomberg-logic/snippets/0000950170-25-005629.txt",
       "archive_metadata": "https://github.com/SkeieDK/finance-archive/blob/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0002012383/filings.tsv",
       "supports": "Q4 flows equal annual less nine-month statements. Diluted weighted shares are day-weighted reconstructions at the issuer’s published precision. Quarter-end AUM and EPS are directly reported."
+    },
+    "BLK-archived-release-news-2026-07-15": {
+      "published": "2026-07-15",
+      "filing_date": "2026-07-15",
+      "acceptance_time_et": "06:33:30",
+      "title": "BlackRock Q2 2026 archived release rows and same-day Zacks coverage",
+      "url": "https://github.com/changshoufeng0609-cmd/nocap/blob/4ec265664eaaac0a74efcb1d5f8e6407878260e0/data/snapshot/pr_facts/BLK/0001193125-26-304013.jsonl",
+      "accession": "0001193125-26-304013",
+      "independent_release_coverage": "https://github.com/Webhose/financial-news-dataset/blob/12bc98283df6fd5edc9751e079ebdec2121b4cf7/Datasets/Financial%20and%20Economic%20News_positive_20260719072616.zip",
+      "coverage_publication_time_et": "10:30:00",
+      "prior_aum_archive": "https://github.com/EtharaLabs/kang-samples/blob/904ed14cb1bd04edc8b9a41f144d7a80a1afa9e7/09364735-0529-5109-a5c5-805270e95aa7/environment/data/press_releases/blk_2025-07-15_8-k.txt",
+      "supports": "Release-vintage GAAP and fee rows. The current AUM is sourced to $0.01 billion. Prior AUM is available in the original 2025 release."
     }
   },
   "history_vintages": [
@@ -6416,6 +6433,31 @@
       }
     },
     {
+      "published": "2026-07-15",
+      "source": "BLK-archived-release-news-2026-07-15",
+      "fy": 2026,
+      "q": 2,
+      "quarter": "Q2 2026",
+      "current": {
+        "revenue": 7084.0,
+        "expense": 4623.0,
+        "op": 2461.0,
+        "eps": 12.19,
+        "fee": 6031.0,
+        "source": "BLK-archived-release-news-2026-07-15",
+        "assets": 15344620
+      },
+      "prior": {
+        "revenue": 5423.0,
+        "expense": 3692.0,
+        "op": 1731.0,
+        "eps": 10.19,
+        "fee": 4548.0,
+        "source": "BLK-archived-release-news-2026-07-15",
+        "assets": 12527590.0
+      }
+    },
+    {
       "published": "2026-08-06",
       "source": "BLK-recovered-2026-08-06",
       "fy": 2026,
@@ -7572,6 +7614,11 @@
       "2023 weighted shares": "(150706451 × 365 - 150862023 × 273) ÷ 92 = 150244808; rounded to 150.2 million.",
       "AUM": "End-of-period 10-K AUM lines 4118, 4122: (11551251, 10008995)",
       "EPS": "January 15 2025 original EX99.1 excerpt: ('10.63', '9.15')"
+    },
+    "BLK-archived-release-news-2026-07-15": {
+      "release": "{\"current\": {\"base\": \"Total investment advisory, administration fees and securities lending revenue | 5,726\", \"eps\": \"Diluted EPS | 12.19\", \"expense\": \"Total operating expense | 4,623\", \"op\": \"Operating income | 2,461\", \"performance\": \"Total investment advisory performance fees | 305\", \"revenue\": \"Revenue | 7,084\"}, \"prior\": {\"base\": \"Total investment advisory, administration fees and securities lending revenue | 4,454\", \"eps\": \"Diluted EPS | 10.19\", \"expense\": \"Total operating expense | 3,692\", \"op\": \"Operating income | 1,731\", \"performance\": \"Total investment advisory performance fees | 94\", \"revenue\": \"Revenue | 5,423\"}}",
+      "AUM": "Financial and Economic News_positive_20260719072616/article_233.json: Total Assets Under Management : $15,344.62 billion; publication 2026-07-15T17:30:00.000+03:00; prior record BLK-modern-2025-07-15",
+      "quarterly diluted shares": "n/r in the contemporaneous archives"
     }
   },
   "tranches": [
@@ -7660,6 +7707,13 @@
       "end": "2025-04-04",
       "reconciled_quarter_flows": true,
       "coverage": "From FY2024 Form 10-K to the last ISO week before the Q1 release week."
+    },
+    {
+      "start": "2026-07-15",
+      "end": "2026-07-31",
+      "includes_earnings_exhibits": true,
+      "contemporaneous_rounded_aum": true,
+      "quarterly_share_check_unavailable": true
     }
   ]
 }
