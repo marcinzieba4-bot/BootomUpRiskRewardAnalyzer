@@ -13,6 +13,7 @@ from pathlib import Path
 from statistics import median
 
 from build_acn import MONTHS, load_series, minus_years, weekly_dates
+from blk_gaap_display import render_gaap_engine
 import retro_tool
 
 RETRO = Path(__file__).resolve().parent
@@ -30,7 +31,7 @@ def operating_margin(record):
 def compare(current, prior):
     return {
         'revenue': pct(current['revenue'], prior['revenue']),
-        'assets': pct(current['assets'], prior['assets']),
+        'assets': pct(current['assets'], prior['assets']) if current.get('assets') is not None and prior.get('assets') is not None else None,
         'expense_gap': pct(current['expense'], prior['expense']) - pct(current['revenue'], prior['revenue']),
         'fee': pct(current['fee'], prior['fee']) if 'fee' in current and 'fee' in prior else None,
         'margin': (operating_margin(current) - operating_margin(prior)) * 100,
@@ -104,7 +105,8 @@ def build(as_of, facts, raw, spx, engine, out):
     prints = [fact for fact in tranche.get('quarterly_prints', facts['prints']) if fact['published'] <= as_of]
     latest = prints[-1]
     prev = next(fact for fact in reversed(prints[:-1]) if fact['quarter'] != latest['quarter'])
-    has_detailed_sources = tranche.get('includes_earnings_exhibits') or tranche.get('recovered_filing_rows')
+    gaap_only = tranche.get('gaap_only')
+    has_detailed_sources = tranche.get('includes_earnings_exhibits') or tranche.get('recovered_filing_rows') or gaap_only
     if has_detailed_sources and 4 * (latest['fy'] - prev['fy']) + latest['q'] - prev['q'] != 1:
         raise ValueError(f'no consecutive BLK quarterly comparison on {as_of}')
     current, prior = latest['current'], latest['prior']
@@ -120,13 +122,15 @@ def build(as_of, facts, raw, spx, engine, out):
     eps_now = eps[annual['year']]
     forward = round(signals['revenue'], 1)
     fee_other = previous_year['revenue'] - previous_year['fee']
-    div_fact = max((fact for fact in facts['dividends'] if fact['published'] <= as_of), key=lambda fact: fact['published'])
+    div_fact = tranche.get('cash_dividend')
+    if div_fact is None:
+        div_fact = max((fact for fact in facts['dividends'] if fact['published'] <= as_of), key=lambda fact: fact['published'])
     dividend = div_fact['quarterly'] * 4
     ids = list(dict.fromkeys([eligible_vintages[0]['source'], annual['source'], latest['source'], prev['source'], div_fact['source']]
                              + [record['source'] for record in history.values()]
                              + [record['shares_source'] for record in history.values() if 'shares_source' in record]
                              + [item['current']['fee_source'] for item in (latest, prev) if 'fee_source' in item['current']]
-                             + prev.get('comparison_sources', [])))
+                             + prev.get('comparison_sources', []) + latest.get('supporting_sources', [])))
     sources = [dict(id=source_id, **facts['sources'][source_id]) for source_id in ids]
     if any(source['published'] > as_of for source in sources):
         raise ValueError(f'future financial source appeared on {as_of}')
@@ -137,8 +141,10 @@ def build(as_of, facts, raw, spx, engine, out):
         'quarter': latest['quarter'], 'release': latest['published'],
         'sales_b': current['revenue'] / 1000, 'sales_pct': forward,
         'seq_pct': round(pct(current['revenue'], prev['current']['revenue']), 1),
-        'ca_b': current['assets'] / 1000, 'ca_pct': round(signals['assets'], 1),
-        'fee_b': current['fee'] / 1000, 'fee_pct': round(signals['fee'], 1),
+        'ca_b': current['assets'] / 1000 if signals['assets'] is not None else None,
+        'ca_pct': round(signals['assets'], 1) if signals['assets'] is not None else None,
+        'fee_b': current['fee'] / 1000 if signals['fee'] is not None else None,
+        'fee_pct': round(signals['fee'], 1) if signals['fee'] is not None else None,
         'margin': round(operating_margin(current), 2), 'margin_bp': round(signals['margin'], 1),
         'expense_pct': round(pct(current['expense'], prior['expense']), 1),
         'expense_gap_pp': round(signals['expense_gap'], 1),
@@ -174,7 +180,8 @@ def build(as_of, facts, raw, spx, engine, out):
         'GROUPS_BASIS': f'FY{annual["year"]} stated line items; other is the residual',
         'NEXT_PRINT': 'Next reported quarter',
         'SHARE_GAIN_TEXT': 'Franchise: multiple products and distribution channels as described in the annual filing.',
-        'BALANCE_TEXT': f'Assets under management ${current["assets"] / 1000:,.1f}B, operating margin {operating_margin(current):.1f}%.',
+        'BALANCE_TEXT': (f'Assets under management ${current["assets"] / 1000:,.1f}B, operating margin {operating_margin(current):.1f}%.'
+                         if signals['assets'] is not None else f'Quarterly assets under management n/r. Operating margin {operating_margin(current):.1f}%.'),
         'REVENUE_TEXT': 'As-filed financial rows. Earlier 8-K publication time and interim news remain unverified.',
         'CAPITAL_RETURN': f'Last documented quarterly cash dividend annualizes to ${dividend:.2f} per share.',
         'THEME_FACTORS': [], 'THEME_SIGNAL_NAME': 'Disruption theme: none live', 'THEME_SIGNAL_TRIGGER': 'No live in-scope theme',
@@ -195,6 +202,19 @@ def build(as_of, facts, raw, spx, engine, out):
             GUIDE_TEXT='No numerical guide observed in the available filings and earnings exhibits.',
             REVENUE_TEXT='GAAP rows from the archived filing facts. End-of-period AUM is independently corroborated.',
         )
+    if gaap_only:
+        if signals['fee'] is not None:
+            raise ValueError(f'expected unavailable BLK fee comparison on {as_of}')
+        missing_name = 'Quarterly AUM and advisory fees' if signals['assets'] is None else 'Quarterly advisory fees'
+        missing_weight = 35 if signals['assets'] is None else 15
+        disclosure = f'{missing_name} n/r ({missing_weight}% total signal weight). Each unavailable signal uses the established BASE score.'
+        constants.update(
+            METHODOLOGY=f'house v2, retro method r2. Reduced-data GAAP filing draft. {disclosure}',
+            GUIDE_TEXT='No numerical guide observed in the available filing archive.',
+            REVENUE_TEXT=disclosure,
+            CATALYST_4='(4) Advisory and administration fees — quarterly comparison n/r.',
+        )
+        engine = render_gaap_engine(engine)
     destination = Path(out) / as_of
     destination.mkdir(parents=True, exist_ok=True)
     heading = '#!/usr/bin/env python3\n# Internal reduced-data draft. Generated by retro/build_blk.py.\n\n'
