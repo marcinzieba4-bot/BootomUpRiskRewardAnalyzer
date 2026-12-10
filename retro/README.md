@@ -55823,6 +55823,29 @@ All 988 snapshots passed the standard point-in-time run with closing-price check
 
 The [series table](../staging/retrospective/GS/SERIES.md) shows the complete dated print used by each model and the available outcome horizons.
 
+## BAC (Bank of America)
+
+The Bank of America series contains **988 weekly models** built from archived filings, original-accession XBRL, earnings exhibits, and dated call transcripts. It covers each ISO week from January 4, 2008 to December 4, 2026. Data availability varies by cohort, including early snapshots that display only the house methodology label.
+
+| First model | Last model | Weekly models |
+|---|---|---:|
+| 2008-01-04 | 2009-12-31 | 105 |
+| 2010-01-08 | 2013-12-31 | 209 |
+| 2014-01-10 | 2017-12-29 | 208 |
+| 2018-01-05 | 2018-12-31 | 53 |
+| 2019-01-11 | 2021-12-31 | 156 |
+| 2022-01-07 | 2026-12-04 | 257 |
+
+**Archived operating data.** The 912 original snapshots use the eligible filing or earnings exhibit comparison. The company-wide growth input uses the latest eligible year-over-year net revenue change when a numerical guide is unavailable in the archive. The report's capital note identifies the standardized risk-based Tier 1 ratio or CET1 ratio according to the measure available on that date. Dates in the source ledger mark when facts become eligible for valuation. [Original filing mirror](https://github.com/mrafayaleem/equity-portfolio-prediction/tree/99c174c9aa57664f99d25ab067eeb605cf04dc76/data) · [Original-accession XBRL](https://github.com/SkeieDK/finance-archive/tree/5c9bc147e8b4538ac3f62c8e4b1f9b4c3971849f/obs/sec/0000070858)
+
+**XBRL snapshots.** For 69 weeks in six filing-gated windows from 2019 to early 2021, each 10-Q supplies its own GAAP current and year-ago comparisons. In 2019 the reported provision for credit losses reconciles to net revenue less noninterest expense and pretax income. The 2020 provision comes from that same exact GAAP identity. The archive lacks the comparable consolidated nonperforming-assets and average-loan rows. That comparison displays `n/r` and receives the engine's BASE score of 2 at its original 15% weight. Those snapshots also display the capital ratio as unavailable. [XBRL sources and reproduction](generators/bac/README_REDUCED_CREDIT.md)
+
+**Earnings-release timing.** Seven additional weeks record the diluted EPS announced on the latest eligible earnings call and use the preceding financial comparison for operating inputs and valuation. Five use the earlier archived XBRL comparison and score the unavailable credit signal at BASE. Two use the Q4 2019 original operating and credit comparison. The series identifies each of the 76 reduced-data snapshots with an XBRL or EPS-only label. [Call sources and reproduction](generators/bac/README_EPS_LAG.md)
+
+**Rebuild and validation.** The builder requires `--provisional --out` and a scratch path outside the repository. Pass the staged folder dates to reproduce the frozen calendar. Use the main builder and fact sheet for the original chronology through 2024. The XBRL and EPS-only instructions add the gap data to the scratch fact sheet. The Git ancestry preserves the separate builder and facts at `c0ab7c5e0c873f98b1f0cf88be85a2b1d686ed84` for January–July 2025 and `576f3f45edbc96c7ed8b60755766710ca3a5da2a` for July 2025–December 2026. The 988 as-traded prices and publication dates were verified. The 76 incremental models rebuilt byte for byte with later financial and market data removed. The 43 preserved calendar-year lint warnings are basis-point values in the credit-cost or pretax-margin signals. [Early source instructions](generators/bac/README.md) · [2025–2026 source instructions](generators/bac/README_LATE.md)
+
+**Outcome labels.** A separate run used Yahoo Finance daily closes and cash dividends for BAC and SPY through December 8, 2026. All 988 models have outcome documents with 3,614 completed horizons. A horizon enters when it fully elapses by the market data cutoff. The within-two-year price path ends at the earlier of the two-year date and the last observed close. These outcome files are hindsight labels. [Series table](../staging/retrospective/BAC/SERIES.md)
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  BAC  ·  Bank of America Corporation  ·  $37.83  ·  RETROSPECTIVE as of 2024-04-26
+  Signal: ◎ ACCUMULATE   Ratio B: 0.89x   Adj gap: -0.68  [OVERVALUED]
+  Point-in-time: 8 sources, latest published 2024-04-26; latest print Q1 FY24 (2024-04-16)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2024E revenue, USD bn  →  FY2026E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2024E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Net interest income           $ 55.96  $55.96  $57.70    +0.00    +1.74
+    +8.5% revenue in FY23
+  Noninterest income            $ 40.94  $40.94  $42.21    +0.00    +1.27
+    -2.0% revenue in FY23
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 96.90  $96.90  $99.91    +0.00    +3.01
+  FY2024E = FY23 $98.581B × (1 − 1.7%: the Q1 FY24 reported revenue growth (draft guidance unavailable), YoY, applied to the year (draft guidance unverified)); split pro rata to FY23 income statement revenue components
+  Q1 FY24 (2024-04-16): revenue $25.818B -1.7% YoY (+17.6% QoQ); nonperforming assets +47.8% (loans +0.6%); noninterest expense +6.2%;
+  provision 5.11% of revenue (+156.3bp); pre-tax margin 28.13% (-648.7bp); EPS $0.76 vs $0.94
+  Revenue: Q1 FY24 GAAP net revenue; Reported provision for credit losses; GAAP diluted EPS, normalization review pending; GAAP weighted-average diluted shares; Operating measures and contemporaneous comparisons are from the original earnings exhibit; current-period figures are preliminary
+  Q2 2024: interim draft uses reported revenue growth; releases and guidance are not complete
+
+  FY2024E EPS check:  $96.900B × 28.7% pre-tax × (1−6.5%) ÷ 8.031B  =  $3.24  (FY2024E: EPS guidance unavailable in draft sources, FY23's $3.08 stands)
+  FY2026E BEAR check: $96.900B × 28.7% ÷ 7.550B  =  $3.45  (scenario $1.42)
+  FY2026E BULL check: $99.910B × 29.1% ÷ 7.550B  =  $3.61  (scenario $4.80)
+  Every 1pp of pre-tax margin ≈ $0.113 EPS ≈ $1.33/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -16.0%    ≥-2.0%    ≥12.0%    ≥30.0%     -1.7%  ◦ BASE  ██░░
+  Credit cost (provision/revenue)     +940.0bp  ≤430.0bp  ≤-90.0bp  ≤-310.0bp  +156.3bp  ◦ BASE  ██░░
+  Expense growth less revenue          +12.0pp    ≤5.0pp   ≤-2.0pp   ≤-9.0pp    +7.8pp  ⚠ BEAR  █░░░
+  Nonperforming assets less loans      +37.0pp   ≤-6.0pp  ≤-48.0pp  ≤-51.0pp   +47.2pp  ⚠ BEAR  █░░░
+  Pre-tax margin change               -970.0bp  ≥-440.0bp  ≥100.0bp  ≥710.0bp  -648.7bp  ⚠ BEAR  █░░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.55 / 4.00
+  Market composite:   2.21 / 4.00  (back-solved from $37.83 + 15% hurdle)
+  SCA adjustment:    -0.02  ·  EPP-distance adj +0.00  →  Adj composite 1.53  →  Gap -0.68  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY23 revenue +3.8%, provision 4.5% of revenue; Q1 provision 5.1% of revenue (+156bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 12.3x FY24E vs a 11.8x 10-yr median (61st percentile of its own range)  (-0.18 × 25%  =  -0.045)
+    -  Growth vs own history: Q1 FY24 reported revenue growth (draft guidance unavailable) -1.7% vs a 3.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  Standardized common equity Tier 1 capital ratio 11.80% (Q1 FY24), reported nonperforming assets $6.034B (+47.8% YoY) at the end of Q1 FY24, dividend $0.96 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                         -1.7%    -16.0%  -14.3%  Markets and fee revenue fall with the…
+  Credit cost (provision/revenue)     +156.3bp  +940.0bp  +783.7bp  Loan losses and reserve builds take m…
+  Expense growth less revenue           +7.8pp   +12.0pp  +4.2pp  Noninterest expense does not fall wit…
+  Nonperforming assets less loans      +47.2pp   +37.0pp  -10.2pp  Problem assets grow faster than the l…
+  Pre-tax margin change               -648.7bp  -970.0bp  -321.3bp  Credit costs and expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$23.32  (model)  /  $13.35 (defined)
+  Bear probability (proxy model):  48.9%
+
+  KEY TRIGGER: revenue went from -10.5% (Q4 FY23) to -1.7% YoY (Q1 FY24), +17.6% on the quarter before;
+  the bear case needs credit costs (+156.3bp of revenue now) rising further
+  and nonperforming assets (+47.2pp against loans) outgrowing the loan book. A credit downturn shows up in nonaccrual assets and the provision first;
+  the bear needs it in revenue as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.08  (FY2024E: EPS guidance unavailable in draft sources, FY23's $3.08 stands)
+  Min viable P/E at panic:          9x  [median of calendar-year P/E lows: 2014 34.5x, 2015 11.6x, 2016 7.5x, 2017 14.1x, 2018 8.7x, 2019 8.9x, 2020 9.7x, 2021 8.3x, 2022 9.3x, 2023 8.2x, 2024 10.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $27.72/share
+  Current $37.83 vs Updated EPP $27.72:  +36%  moderate distance to floor
+  Bear $13.35 vs Updated EPP $27.72:  -52%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.00 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                -2.0       -0.3   BASE floor (vs -2 now)
+  Credit cost (provision/revenue)              430.0     +273.7   BASE floor (vs +156 now)
+  Expense growth less revenue                    5.0       -2.8   BASE floor (vs +8 now)
+  Nonperforming assets less loans               -6.0      -53.2   BASE floor (vs +47 now)
+  Pre-tax margin change                       -440.0     +208.7   BASE floor (vs -649 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.08 × (1+0.0%)² = $3.08
+  At 11x P/E (conservative):  $33.88/share
+  + Cumul. dividends (2yr):  +$1.98/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $33.88  (▼3.95 from $37.83)
+  Conservative total return:  -5% over 2yr  = -3%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (12.3x)
+  mean-reverts to 11x. Breakeven at 11x needs FY2026E EPS of $3.26,
+  i.e. 2.9%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $24.96  –  $38.49  (at 95th pct of range)
+  Annual dividend:      $0.96/share  (yield 2.5%)
+  Realized vol:         24% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.03
+  1-sigma range (1yr):  $28.71  –  $46.95  ($37.83 ± 24%)
+  2-sigma range (1yr):  $19.60  –  $56.06
+  ────────────────────────────────────────────────────────────
+  Bear $13.35 requires:  ~2.7σ price move  (unusual — requires fundamental break)
+  A bank whose earnings follow credit and markets: the stock is +50% off its October
+  low (52 weeks) while revenue went from -10.5% (Q4 FY23) to -1.7% YoY (Q1 FY24), +17.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        1.42    9.4x  $  13.35    48.9%     14.5%   +34.4pp  EPS -32.0%/yr (worst year FY14-FY23, capped at 0%); P/E to its 10th pct
+  BASE        3.16   11.8x  $  37.29    38.1%     50.7%   -12.6pp  EPS +1.3%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        4.80   13.6x  $  65.28    10.9%     29.3%   -18.3pp  EPS +24.8%/yr (FY14-FY23 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      10.93   17.0x  $ 185.81     2.1%      5.5%    -3.5pp  EPS +88.4%/yr (best 2-yr run FY14-FY23, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $31.70  /  Market EV: $50.21  /  Current: $37.83
+  Conservative EV (2yr, ④): $33.88 + $1.98 divs = $35.86 total value
+  Downside (→ Bear $13.35): 64.7%   Upside (→ Bull $65.28): 72.6%   Ratio B 0.89x  →  ◎ ACCUMULATE
+
+  To earn the 15%/yr hurdle from $37.83 the market needs $50.03 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.21 against a model
+  read of 1.53: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.89x     +36%    -0.68  OVERVALUED / ACCUMULATE
+  Multiples one band richer (p25/p75/p90/max)     0.52x     +36%    -0.20  FAIRLY VALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     1.32x     +36%    -0.87  OVERVALUED / WATCHLIST
+  Scenario EPS +1.5pp/yr                          0.82x     +36%    -0.64  OVERVALUED / ACCUMULATE
+  Scenario EPS -1.5pp/yr                          0.98x     +36%    -0.71  OVERVALUED / ACCUMULATE
+  Structural read +0.30 (bullish SCA)             0.89x     +36%    -0.38  MODESTLY OVERVALUED / ACCUMULATE
+  EPP P/E +3 turns (softer floor)                 0.89x      +2%    -0.68  OVERVALUED / ACCUMULATE
+  Hurdle 10%/yr instead of 15%                    0.89x     +36%    -0.56  OVERVALUED / ACCUMULATE
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Release calendar unavailable in the draft source set — revenue against the Q1 FY24 reported revenue growth (draft guidance unavailable): -1.7% YoY
+  (2) Credit costs — the provision took 5.1% of revenue in Q1 FY24 (+156.3bp YoY): what must turn before earnings can
+  (3) Revenue guidance not yet verified in the point-in-time release set
+  (4) Nonaccrual loans and other assets — +47.8% against loans +0.6% in Q1 FY24 (+47.2pp): problem loans outgrowing the book would show here first
+  (5) Capital at 12x — dividend The exhibit reports USD 0.24 paid per common share in Q3 FY23, annualized; Standardized common equity Tier 1 capital ratio 11.80% at the end of Q1 FY24
+  ◎ ACCUMULATE  |  EPP floor $27.72  |  ADD below ~$31.70  |  TRIM above $65.28
+════════════════════════════════════════════════════════════════════════
+

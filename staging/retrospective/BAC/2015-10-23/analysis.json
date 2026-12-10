@@ -1,0 +1,237 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BAC",
+ "company": "Bank of America Corporation",
+ "as_of": "2015-10-23",
+ "price_date": "2015-10-23",
+ "price": 16.52,
+ "methodology": "INTERNAL DRAFT: filing-only sources, release inventory incomplete; house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, nonperforming-asset and pre-tax margin signals with Bank of America's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "Draft bank franchise classification. Issuer and theme evidence reviews are pending.. durable franchise (obsolescence risk 2/5); price rich; +129% to EPP floor; model-vs-market gap +1.32; conservative 2yr -19%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 7.2,
+  "epp_gap_pct": 129.4,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.6,
+  "sca": 0.145,
+  "adj_composite": 2.545,
+  "market_composite": 1.22,
+  "adj_gap": 1.32,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": -19.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.01,
+    "pe": 11.4,
+    "price": 0.11,
+    "desc": "EPS -83.6%/yr (worst year FY05-FY14 ex-FY09 ex-FY10, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.3,
+    "pe": 36.4,
+    "price": 10.92,
+    "desc": "EPS -8.4%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY09 ex-FY10 median"
+   },
+   "BULL": {
+    "eps": 0.3,
+    "pe": 48.0,
+    "price": 14.4,
+    "desc": "EPS -8.4%/yr (FY05-FY14 ex-FY09 ex-FY10 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 32.4,
+    "pe": 631.0,
+    "price": 20444.4,
+    "desc": "EPS +848.7%/yr (best 2-yr run FY05-FY14 ex-FY09 ex-FY10, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.4,
+   "adj_gap": 1.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.09,
+   "epp_gap_pct": 129.4,
+   "adj_gap": 1.49,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -19.1,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.4,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.4,
+   "adj_gap": 1.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.4,
+   "adj_gap": 1.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.4,
+   "adj_gap": 1.62,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 99.5,
+   "adj_gap": 1.43,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.1,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.4,
+   "adj_gap": 1.32,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -19.1,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "BAC (retrospective, 2015-10-23) ✕ AVOID — Ratio B infx (99.3% downside to Bear $0.11 / -12.8% upside to Bull $14.40) | Adj composite 2.54 vs market 1.22: gap +1.32 [UNDERVALUED] | +129% above the EPP floor $7.20 (20x FY15E $0.36) | Conservative 2-yr case: -19.1% total (-9.5%/yr) | At 45.9x FY15E the 15% hurdle price $21.85 sits above the BULL case; revenue +1.7% YoY in Q2 FY15, forward revenues +1.7% (Q2 FY15 filed revenue growth (draft guidance unavailable)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "BAC10K20150225",
+   "published": "2015-02-26",
+   "title": "BAC Form 10-K filed 2015-02-25",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2015-02-25.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-15-000008"
+  },
+  {
+   "id": "BAC10K20100226",
+   "published": "2010-03-01",
+   "title": "BAC Form 10-K filed 2010-02-26",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2010-02-26.html",
+   "supports": "Original filing document; selected financial data; accession 0001193125-10-041666"
+  },
+  {
+   "id": "BAC10K20110225",
+   "published": "2011-02-28",
+   "title": "BAC Form 10-K filed 2011-02-25",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2011-02-25.html",
+   "supports": "Original filing document; selected financial data; accession 0000950123-11-018743"
+  },
+  {
+   "id": "BAC10K20120223",
+   "published": "2012-02-24",
+   "title": "BAC Form 10-K filed 2012-02-23",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2012-02-23.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-12-000155"
+  },
+  {
+   "id": "BAC10K20130228",
+   "published": "2013-03-01",
+   "title": "BAC Form 10-K filed 2013-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2013-02-28.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-13-000097"
+  },
+  {
+   "id": "BAC10K20140225",
+   "published": "2014-02-26",
+   "title": "BAC Form 10-K filed 2014-02-25",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0000070858/0000070858_2014-02-25.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-14-000012"
+  },
+  {
+   "id": "BAC10Q20150429",
+   "published": "2015-04-30",
+   "title": "BAC Form 10-Q filed 2015-04-29",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2015-04-29.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-15-000048"
+  },
+  {
+   "id": "BAC10Q20150729",
+   "published": "2015-07-30",
+   "title": "BAC Form 10-Q filed 2015-07-29",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0000070858/0000070858_2015-07-29.html",
+   "supports": "Original filing document; selected financial data; accession 0000070858-15-000078"
+  },
+  {
+   "id": "BACCALL20141015",
+   "published": "2014-10-15",
+   "title": "BAC earnings call of 2014-10-15",
+   "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/2564725-bank-of-americas-bac-ceo-brian-moynihan-on-q3-2014-results-earnings-call-transcript.txt",
+   "supports": "Reported diluted EPS in management remarks; call began 08:30 Eastern"
+  },
+  {
+   "id": "BACCALL20151014",
+   "published": "2015-10-14",
+   "title": "BAC earnings call of 2015-10-14",
+   "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/3573696-bank-of-americas-bac-ceo-brian-moynihan-on-q3-2015-results-earnings-call-transcript.txt",
+   "supports": "Reported diluted EPS in management remarks; call began 08:30 Eastern"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-10-23",
+   "title": "Yahoo Finance daily prices, BAC and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/BAC/history",
+   "supports": "close $16.52 as traded on AS_OF (share basis of the available filings), 52-week range, realized vol, beta, the 10-yr ex-FY09 ex-FY10 P/E distribution from 2005-10-24"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-09"
+}
