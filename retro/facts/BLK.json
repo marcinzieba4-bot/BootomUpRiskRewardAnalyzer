@@ -1113,6 +1113,71 @@
       "title": "BlackRock Q3 2019 original consolidated revenue and comparative",
       "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
       "supports": "Direct as-filed Q3 2019 and Q3 2018 consolidated revenue in the same original Q3 2019 filing."
+    },
+    "BLK-original-2020-PNC-dividend": {
+      "published": "2021-02-26",
+      "accession": "0000713676-21-000025",
+      "acceptance_time_et": "13:29:49",
+      "title": "Original BlackRock FY2020 consolidated statements attached to the PNC Form 10-K",
+      "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/10k_data/10k_2020/004/PNC_0000713676_EX991_20201231_EX-99_excerpt.txt#L83",
+      "filing_clock_archive": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/10k_data/10k_2020/004/PNC_0000713676_EX991_20201231_EX-99_metadata.json",
+      "supports": "BlackRock quarterly dividend, disclosed in the attached subsequent events note."
+    },
+    "BLK-FY2020-Q4-release-excerpt": {
+      "published": "2021-01-14",
+      "accession": "0001564590-21-001137",
+      "acceptance_time_et": "07:49:47",
+      "title": "BlackRock original Q4 FY2020 Exhibit 99.1 excerpt",
+      "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2021/003/BLK_0001364742_EX991_20210114_EX-99_excerpt.txt",
+      "filing_clock_archive": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2021/003/BLK_0001364742_EX991_20210114_EX-99_metadata.json",
+      "prior_fee_reference": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2020/003/BLK_0001364742_EX991_20200115_EX-99_excerpt.txt#L165",
+      "supports": "Published GAAP diluted EPS and exact Q4 fee changes from the preceding year."
+    },
+    "BLK-FY2020-Q4-annual-minus-nine-months": {
+      "published": "2021-02-26",
+      "accession": "0001564590-21-008796",
+      "quarter_accession": "0001564590-20-051202",
+      "title": "BlackRock FY2020 GAAP fourth-quarter reconciliation",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "annual_aum": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2020/BLK.txt",
+      "quarter_eps": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2021/003/BLK_0001364742_EX991_20210114_EX-99_excerpt.txt",
+      "supports": "Original consolidated annual and nine-month operating flow rows, year-end AUM and reported fourth-quarter GAAP EPS."
+    },
+    "BLK-FY2020-Q3-revenue-comparison": {
+      "published": "2020-11-06",
+      "filing_date": "2020-11-05",
+      "accession": "0001564590-20-051202",
+      "title": "BlackRock Q3 2020 original consolidated revenue and comparative",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "supports": "Reported Q3 consolidated revenue on the same form."
+    },
+    "BLK-FY2021-Q4-release-excerpt": {
+      "published": "2022-01-14",
+      "accession": "0001564590-22-001270",
+      "acceptance_time_et": "08:29:08",
+      "title": "BlackRock original Q4 FY2021 Exhibit 99.1 excerpt",
+      "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2022/003/BLK_0001364742_EX991_20220114_EX-99_excerpt.txt",
+      "filing_clock_archive": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2022/003/BLK_0001364742_EX991_20220114_EX-99_metadata.json",
+      "prior_fee_reference": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2021/003/BLK_0001364742_EX991_20210114_EX-99_excerpt.txt",
+      "supports": "Published GAAP diluted EPS and exact Q4 fee changes from the preceding year."
+    },
+    "BLK-FY2021-Q4-annual-minus-nine-months": {
+      "published": "2022-02-28",
+      "accession": "0001564590-22-007117",
+      "quarter_accession": "0001564590-21-054838",
+      "title": "BlackRock FY2021 GAAP fourth-quarter reconciliation",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "annual_aum": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2021/BLK.txt",
+      "quarter_eps": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2022/003/BLK_0001364742_EX991_20220114_EX-99_excerpt.txt",
+      "supports": "Original consolidated annual and nine-month operating flow rows, year-end AUM and reported fourth-quarter GAAP EPS."
+    },
+    "BLK-FY2021-Q3-revenue-comparison": {
+      "published": "2021-11-08",
+      "filing_date": "2021-11-05",
+      "accession": "0001564590-21-054838",
+      "title": "BlackRock Q3 2021 original consolidated revenue and comparative",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "supports": "Reported Q3 consolidated revenue on the same form."
     }
   },
   "history_vintages": [
@@ -6545,6 +6610,16 @@
       "quarterly": 3.63
     },
     {
+      "published": "2021-02-26",
+      "source": "BLK-original-2020-PNC-dividend",
+      "quarterly": 4.13
+    },
+    {
+      "published": "2022-01-14",
+      "source": "BLK-FY2021-Q4-release-excerpt",
+      "quarterly": 4.88
+    },
+    {
       "published": "2024-02-26",
       "source": "BLK-FY2023-dividend",
       "quarterly": 5.1
@@ -7650,6 +7725,358 @@
         "filed": "2019-11-08",
         "frame": "CY2018Q3"
       }
+    },
+    "BLK-original-2020-PNC-dividend": {
+      "dividend": "On January 21, 2021, the Board of Directors approved BlackRock’s quarterly dividend of $4.13 per share"
+    },
+    "BLK-FY2020-Q4-release-excerpt": {
+      "diluted_eps": "Fourth Quarter 2020 Diluted EPS of $10.02, or $10.18 as adjusted",
+      "advisory_change": "Investment advisory, administration fees and securities lending revenue increased $304 million from the fourth quarter of 2019",
+      "performance_change": "Performance fees increased $180 million from the fourth quarter of 2019",
+      "prior_reported_fees_m": [
+        3089.0,
+        239.0
+      ],
+      "current_reconciled_fees_m": [
+        3393.0,
+        419.0
+      ]
+    },
+    "BLK-FY2020-Q4-annual-minus-nine-months": {
+      "2020": {
+        "revenue": {
+          "fiscal_year": {
+            "start": "2020-01-01",
+            "end": "2020-12-31",
+            "val": 16205000000,
+            "accn": "0001564590-21-008796",
+            "fy": 2020,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2021-02-25"
+          },
+          "nine_months": {
+            "start": "2020-01-01",
+            "end": "2020-09-30",
+            "val": 11727000000,
+            "accn": "0001564590-20-051202",
+            "fy": 2020,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2020-11-05"
+          }
+        },
+        "op": {
+          "fiscal_year": {
+            "start": "2020-01-01",
+            "end": "2020-12-31",
+            "val": 5695000000,
+            "accn": "0001564590-21-008796",
+            "fy": 2020,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2021-02-25"
+          },
+          "nine_months": {
+            "start": "2020-01-01",
+            "end": "2020-09-30",
+            "val": 3847000000,
+            "accn": "0001564590-20-051202",
+            "fy": 2020,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2020-11-05"
+          }
+        },
+        "expense": {
+          "fiscal_year": {
+            "start": "2020-01-01",
+            "end": "2020-12-31",
+            "val": 10510000000,
+            "accn": "0001564590-21-008796",
+            "fy": 2020,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2021-02-25"
+          },
+          "nine_months": {
+            "start": "2020-01-01",
+            "end": "2020-09-30",
+            "val": 7880000000,
+            "accn": "0001564590-20-051202",
+            "fy": 2020,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2020-11-05"
+          }
+        }
+      },
+      "2019": {
+        "revenue": {
+          "fiscal_year": {
+            "start": "2019-01-01",
+            "end": "2019-12-31",
+            "val": 14539000000,
+            "accn": "0001564590-21-008796",
+            "fy": 2020,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2021-02-25"
+          },
+          "nine_months": {
+            "start": "2019-01-01",
+            "end": "2019-09-30",
+            "val": 10562000000,
+            "accn": "0001564590-20-051202",
+            "fy": 2020,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2020-11-05"
+          }
+        },
+        "op": {
+          "fiscal_year": {
+            "start": "2019-01-01",
+            "end": "2019-12-31",
+            "val": 5551000000,
+            "accn": "0001564590-21-008796",
+            "fy": 2020,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2021-02-25"
+          },
+          "nine_months": {
+            "start": "2019-01-01",
+            "end": "2019-09-30",
+            "val": 4013000000,
+            "accn": "0001564590-20-051202",
+            "fy": 2020,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2020-11-05"
+          }
+        },
+        "expense": {
+          "fiscal_year": {
+            "start": "2019-01-01",
+            "end": "2019-12-31",
+            "val": 8988000000,
+            "accn": "0001564590-21-008796",
+            "fy": 2020,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2021-02-25"
+          },
+          "nine_months": {
+            "start": "2019-01-01",
+            "end": "2019-09-30",
+            "val": 6549000000,
+            "accn": "0001564590-20-051202",
+            "fy": 2020,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2020-11-05"
+          }
+        }
+      }
+    },
+    "BLK-FY2020-Q3-revenue-comparison": {
+      "2020": {
+        "start": "2020-07-01",
+        "end": "2020-09-30",
+        "val": 4369000000,
+        "accn": "0001564590-20-051202",
+        "fy": 2020,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2020-11-05"
+      },
+      "2019": {
+        "start": "2019-07-01",
+        "end": "2019-09-30",
+        "val": 3692000000,
+        "accn": "0001564590-20-051202",
+        "fy": 2020,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2020-11-05",
+        "frame": "CY2019Q3"
+      }
+    },
+    "BLK-FY2021-Q4-release-excerpt": {
+      "diluted_eps": "Fourth Quarter 2021 Diluted EPS of $10.63, or $10.42 as adjusted",
+      "advisory_change": "Investment advisory, administration fees and securities lending revenue increased $575 million from the fourth quarter of 2020",
+      "performance_change": "Performance fees decreased $90 million from the fourth quarter of 2020",
+      "prior_reported_fees_m": [
+        3393.0,
+        419.0
+      ],
+      "current_reconciled_fees_m": [
+        3968.0,
+        329.0
+      ],
+      "dividend": "quarterly cash dividend to $4.88 per share approved by Board of Directors"
+    },
+    "BLK-FY2021-Q4-annual-minus-nine-months": {
+      "2021": {
+        "revenue": {
+          "fiscal_year": {
+            "start": "2021-01-01",
+            "end": "2021-12-31",
+            "val": 19374000000,
+            "accn": "0001564590-22-007117",
+            "fy": 2021,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2022-02-25"
+          },
+          "nine_months": {
+            "start": "2021-01-01",
+            "end": "2021-09-30",
+            "val": 14268000000,
+            "accn": "0001564590-21-054838",
+            "fy": 2021,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2021-11-05"
+          }
+        },
+        "op": {
+          "fiscal_year": {
+            "start": "2021-01-01",
+            "end": "2021-12-31",
+            "val": 7450000000,
+            "accn": "0001564590-22-007117",
+            "fy": 2021,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2022-02-25"
+          },
+          "nine_months": {
+            "start": "2021-01-01",
+            "end": "2021-09-30",
+            "val": 5411000000,
+            "accn": "0001564590-21-054838",
+            "fy": 2021,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2021-11-05"
+          }
+        },
+        "expense": {
+          "fiscal_year": {
+            "start": "2021-01-01",
+            "end": "2021-12-31",
+            "val": 11924000000,
+            "accn": "0001564590-22-007117",
+            "fy": 2021,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2022-02-25"
+          },
+          "nine_months": {
+            "start": "2021-01-01",
+            "end": "2021-09-30",
+            "val": 8857000000,
+            "accn": "0001564590-21-054838",
+            "fy": 2021,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2021-11-05"
+          }
+        }
+      },
+      "2020": {
+        "revenue": {
+          "fiscal_year": {
+            "start": "2020-01-01",
+            "end": "2020-12-31",
+            "val": 16205000000,
+            "accn": "0001564590-22-007117",
+            "fy": 2021,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2022-02-25"
+          },
+          "nine_months": {
+            "start": "2020-01-01",
+            "end": "2020-09-30",
+            "val": 11727000000,
+            "accn": "0001564590-21-054838",
+            "fy": 2021,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2021-11-05"
+          }
+        },
+        "op": {
+          "fiscal_year": {
+            "start": "2020-01-01",
+            "end": "2020-12-31",
+            "val": 5695000000,
+            "accn": "0001564590-22-007117",
+            "fy": 2021,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2022-02-25"
+          },
+          "nine_months": {
+            "start": "2020-01-01",
+            "end": "2020-09-30",
+            "val": 3847000000,
+            "accn": "0001564590-21-054838",
+            "fy": 2021,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2021-11-05"
+          }
+        },
+        "expense": {
+          "fiscal_year": {
+            "start": "2020-01-01",
+            "end": "2020-12-31",
+            "val": 10510000000,
+            "accn": "0001564590-22-007117",
+            "fy": 2021,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2022-02-25"
+          },
+          "nine_months": {
+            "start": "2020-01-01",
+            "end": "2020-09-30",
+            "val": 7880000000,
+            "accn": "0001564590-21-054838",
+            "fy": 2021,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2021-11-05"
+          }
+        }
+      }
+    },
+    "BLK-FY2021-Q3-revenue-comparison": {
+      "2021": {
+        "start": "2021-07-01",
+        "end": "2021-09-30",
+        "val": 5050000000,
+        "accn": "0001564590-21-054838",
+        "fy": 2021,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2021-11-05"
+      },
+      "2020": {
+        "start": "2020-07-01",
+        "end": "2020-09-30",
+        "val": 4369000000,
+        "accn": "0001564590-21-054838",
+        "fy": 2021,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2021-11-05",
+        "frame": "CY2020Q3"
+      }
     }
   },
   "tranches": [
@@ -7734,6 +8161,108 @@
         "date": "2020-04-16",
         "time": "07:30 ET",
         "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4338041-blackrock-inc-blk-ceo-larry-fink-on-q1-2020-results-earnings-call-transcript.txt"
+      }
+    },
+    {
+      "start": "2021-02-26",
+      "end": "2021-04-14",
+      "quarterly_prints": [
+        {
+          "published": "2020-11-06",
+          "source": "BLK-FY2020-Q3-revenue-comparison",
+          "fy": 2020,
+          "q": 3,
+          "quarter": "Q3 2020",
+          "current": {
+            "revenue": 4369.0
+          },
+          "prior": {
+            "revenue": 3692.0
+          }
+        },
+        {
+          "published": "2021-02-26",
+          "source": "BLK-FY2020-Q4-annual-minus-nine-months",
+          "fy": 2020,
+          "q": 4,
+          "quarter": "Q4 2020",
+          "current": {
+            "revenue": 4478.0,
+            "op": 1848.0,
+            "expense": 2630.0,
+            "assets": 8676680.0,
+            "eps": 10.02,
+            "fee": 3812.0,
+            "fee_source": "BLK-FY2020-Q4-release-excerpt"
+          },
+          "prior": {
+            "revenue": 3977.0,
+            "op": 1538.0,
+            "expense": 2439.0,
+            "assets": 7429633.0,
+            "eps": 8.29,
+            "fee": 3328.0
+          }
+        }
+      ],
+      "includes_earnings_exhibits": true,
+      "quarterly_share_check_unavailable": true,
+      "coverage": "Fourth-quarter model begins with the eligible annual accounts. The share-dependent display is unavailable.",
+      "first_excluded_earnings_call": {
+        "date": "2021-04-15",
+        "time": "08:30 ET",
+        "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4419244-blackrock-inc-blk-ceo-laurence-fink-on-q1-2021-results-earnings-call-transcript.txt"
+      }
+    },
+    {
+      "start": "2022-02-28",
+      "end": "2022-04-12",
+      "quarterly_prints": [
+        {
+          "published": "2021-11-08",
+          "source": "BLK-FY2021-Q3-revenue-comparison",
+          "fy": 2021,
+          "q": 3,
+          "quarter": "Q3 2021",
+          "current": {
+            "revenue": 5050.0
+          },
+          "prior": {
+            "revenue": 4369.0
+          }
+        },
+        {
+          "published": "2022-02-28",
+          "source": "BLK-FY2021-Q4-annual-minus-nine-months",
+          "fy": 2021,
+          "q": 4,
+          "quarter": "Q4 2021",
+          "current": {
+            "revenue": 5106.0,
+            "op": 2039.0,
+            "expense": 3067.0,
+            "assets": 10010143.0,
+            "eps": 10.63,
+            "fee": 4297.0,
+            "fee_source": "BLK-FY2021-Q4-release-excerpt"
+          },
+          "prior": {
+            "revenue": 4478.0,
+            "op": 1848.0,
+            "expense": 2630.0,
+            "assets": 8676680.0,
+            "eps": 10.02,
+            "fee": 3812.0
+          }
+        }
+      ],
+      "includes_earnings_exhibits": true,
+      "quarterly_share_check_unavailable": true,
+      "coverage": "Fourth-quarter model begins with the eligible annual accounts. The share-dependent display is unavailable.",
+      "first_excluded_earnings_call": {
+        "date": "2022-04-13",
+        "time": "08:30 ET",
+        "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4501204-blackrock-inc-blk-ceo-laurence-fink-on-q1-2022-results-earnings-call-transcript.txt"
       }
     },
     {
