@@ -93,6 +93,28 @@ def market(as_of, prices, spx, eps, eps_now, current_fy):
     }
 
 
+def omit_operating_eps_check(engine, reason):
+    """Keep the valuation engine and mark its operating EPS display as unavailable."""
+    before, explanation, tail = engine.partition('# The EPS arithmetic check is display only.')
+    _, dashboard, after = tail.partition('print(f"\\n  ① SIGNAL DASHBOARD")')
+    share_projection = 'SHARES_FY25_B = SHARES_DIL_B * (1 - BUYBACK) ** 2\n'
+    if not explanation or not dashboard or before.count(share_projection) != 1:
+        raise ValueError('BLK share-check section moved in the engine template')
+    note = f'print("\\n  Operating EPS cross-check: n/r. {reason}")\n\n'
+    return before.replace(share_projection, '') + note + dashboard + after
+
+
+def disclose_carry_forward(engine):
+    heading = 'print(f"  Point-in-time: '
+    eps_format = '\ndef _usd(v):\n'
+    if engine.count(heading) != 1 or engine.count('RESULT = {') != 1 or engine.count(eps_format) != 1:
+        raise ValueError('BLK carry-forward disclosure points moved in the engine')
+    engine = engine.replace(heading, 'print(f"  {METHODOLOGY}")\n' + heading)
+    engine = engine.replace("latest print {L['quarter']}", "operating vintage {L['quarter']}")
+    engine = engine.replace(eps_format, eps_format + '    if v is None:\n        return "n/r"\n')
+    return engine.replace('RESULT = {', 'summary += " " + METHODOLOGY\nRESULT = {')
+
+
 def build(as_of, facts, raw, spx, engine, out):
     tranches = facts.get('tranches') or [{'start': '2008-01-04', 'end': '2009-12-31'}]
     tranche = next((row for row in tranches if row['start'] <= as_of <= row['end']), None)
@@ -110,6 +132,16 @@ def build(as_of, facts, raw, spx, engine, out):
     if has_detailed_sources and 4 * (latest['fy'] - prev['fy']) + latest['q'] - prev['q'] != 1:
         raise ValueError(f'no consecutive BLK quarterly comparison on {as_of}')
     current, prior = latest['current'], latest['prior']
+    if tranche.get('quarterly_share_check_unavailable') and current.get('shares') is None:
+        quarterly_shares_b = None
+        check_missing = 'Quarterly diluted shares are unavailable in the archive.'
+    else:
+        quarterly_shares_b = current['shares'] / 1000
+        check_missing = ''
+    if annual['tax_rate'] is None:
+        check_missing = 'The full-year tax rate is unavailable in the release excerpt.'
+    if check_missing:
+        engine = omit_operating_eps_check(engine, check_missing)
     signals = compare(current, prior)
     fiscal_year = annual['year'] + 1
     first_fy = annual['year'] - 9
@@ -121,7 +153,13 @@ def build(as_of, facts, raw, spx, engine, out):
     annual_margin = operating_margin(previous_year)
     eps_now = eps[annual['year']]
     forward = round(signals['revenue'], 1)
-    fee_other = previous_year['revenue'] - previous_year['fee']
+    if 'fee' in previous_year:
+        fee_other = previous_year['revenue'] - previous_year['fee']
+        groups = [('Advisory/admin fees', previous_year['fee'] / 1000, None), ('Other revenue', fee_other / 1000, None)]
+        groups_basis = f'FY{annual["year"]} stated line items; other is the residual'
+    else:
+        groups = [('Consolidated revenue', previous_year['revenue'] / 1000, None)]
+        groups_basis = f'FY{annual["year"]} consolidated revenue. Annual fee breakdown n/r.'
     div_fact = tranche.get('cash_dividend')
     if div_fact is None:
         div_fact = max((fact for fact in facts['dividends'] if fact['published'] <= as_of), key=lambda fact: fact['published'])
@@ -175,9 +213,9 @@ def build(as_of, facts, raw, spx, engine, out):
         'MARGIN_GUIDED': False, 'FY_MARGIN_BASE': annual_margin,
         'FY_REVENUE_B': previous_year['revenue'] / 1000 * (1 + forward / 100),
         'FY_REVENUE_LABEL': 'latest available reported quarter revenue growth, applied to the full year',
-        'SHARES_DIL_B': current['shares'] / 1000,
-        'GROUPS': [('Advisory/admin fees', previous_year['fee'] / 1000, None), ('Other revenue', fee_other / 1000, None)],
-        'GROUPS_BASIS': f'FY{annual["year"]} stated line items; other is the residual',
+        'SHARES_DIL_B': quarterly_shares_b,
+        'GROUPS': groups,
+        'GROUPS_BASIS': groups_basis,
         'NEXT_PRINT': 'Next reported quarter',
         'SHARE_GAIN_TEXT': 'Franchise: multiple products and distribution channels as described in the annual filing.',
         'BALANCE_TEXT': (f'Assets under management ${current["assets"] / 1000:,.1f}B, operating margin {operating_margin(current):.1f}%.'
@@ -215,6 +253,27 @@ def build(as_of, facts, raw, spx, engine, out):
             CATALYST_4='(4) Advisory and administration fees — quarterly comparison n/r.',
         )
         engine = render_gaap_engine(engine)
+    if quarterly_shares_b is None:
+        constants['METHODOLOGY'] += ' Quarterly diluted shares unavailable for the operating EPS display check.'
+    if annual['tax_rate'] is None:
+        constants['METHODOLOGY'] += ' Fiscal-year tax rate and annual fee split unavailable in the release excerpt.'
+    if lag := tranche.get('carry_forward'):
+        vintage = f'{latest["quarter"]} available {latest["published"]}'
+        age = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(latest['published'])).days
+        disclosure = (f'Operating inputs carried from {vintage}, {age} calendar days before as-of. '
+                      f'{lag["quarter"]} earnings on {lag["release"]} date the newer event only. '
+                      'Its unavailable operating metrics are n/r in this draft.')
+        if headline := lag.get('headline_eps'):
+            disclosure += f' Separately reported {lag["quarter"]} GAAP diluted EPS of ${headline:.2f} is shown for reference only.'
+        constants.update(
+            METHODOLOGY=f'{constants["METHODOLOGY"]} Filing-lag carry-forward draft. {disclosure}',
+            REVENUE_TEXT=disclosure,
+            GUIDE_TEXT='Quarter growth is a dated proxy from the carried operating vintage.',
+            FWD_GUIDE_LABEL=f'{latest["quarter"]} carried revenue-growth observation',
+            FY_REVENUE_LABEL='growth from the dated operating vintage applied to the latest sourced fiscal year',
+            NEXT_PRINT='Next verified operating results',
+        )
+        engine = disclose_carry_forward(engine)
     destination = Path(out) / as_of
     destination.mkdir(parents=True, exist_ok=True)
     heading = '#!/usr/bin/env python3\n# Internal reduced-data draft. Generated by retro/build_blk.py.\n\n'
