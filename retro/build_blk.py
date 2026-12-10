@@ -121,6 +121,12 @@ def build(as_of, facts, raw, spx, engine, out):
     if has_detailed_sources and 4 * (latest['fy'] - prev['fy']) + latest['q'] - prev['q'] != 1:
         raise ValueError(f'no consecutive BLK quarterly comparison on {as_of}')
     current, prior = latest['current'], latest['prior']
+    quarterly_eps_missing = tranche.get('quarterly_eps_unavailable') and current.get('eps') is None
+    if quarterly_eps_missing:
+        display_eps = "{_usd(L['eps_q'])}"
+        if engine.count(display_eps) != 1:
+            raise ValueError('BLK quarterly EPS display moved in the engine template')
+        engine = engine.replace(display_eps, 'n/r', 1)
     if tranche.get('quarterly_share_check_unavailable') and current.get('shares') is None:
         quarterly_shares_b = None
         check_missing = 'Quarterly diluted shares are unavailable in the archive.'
@@ -244,6 +250,8 @@ def build(as_of, facts, raw, spx, engine, out):
         engine = render_gaap_engine(engine)
     if quarterly_shares_b is None:
         constants['METHODOLOGY'] += ' Quarterly diluted shares unavailable for the operating EPS display check.'
+    if quarterly_eps_missing:
+        constants['METHODOLOGY'] += ' Quarterly GAAP diluted EPS unavailable in the original filing archive.'
     if annual['tax_rate'] is None:
         constants['METHODOLOGY'] += ' Fiscal-year tax rate and annual fee split unavailable in the release excerpt.'
     destination = Path(out) / as_of

@@ -1193,6 +1193,31 @@
       "title": "BlackRock original Q3 FY2023 reported revenues",
       "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
       "supports": "Consolidated current and year-ago revenue in the original Q3 filing."
+    },
+    "BLK-FY2022-Q4-annual-minus-nine-months": {
+      "published": "2023-02-27",
+      "accession": "0000950170-23-004343",
+      "filing_date": "2023-02-24",
+      "quarter_accession": "0000950170-22-022155",
+      "title": "BlackRock FY2022 fourth-quarter GAAP reconciliation",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "annual_aum": "https://github.com/ansa1019/paper/blob/723e59540339800c1db1eb37acc9dc902fa29d94/old/paper_17/report/2022/BLK.txt",
+      "prior_quarter_eps": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2022/003/BLK_0001364742_EX991_20220114_EX-99_excerpt.txt",
+      "supports": "Original consolidated annual and nine-month operating flow rows, year-end AUM and the reported prior-year fourth-quarter EPS."
+    },
+    "BLK-FY2022-Q3-original-revenue-comparison": {
+      "published": "2022-11-07",
+      "accession": "0000950170-22-022155",
+      "filing_date": "2022-11-04",
+      "title": "BlackRock original Q3 FY2022 consolidated revenues",
+      "url": "https://github.com/BolgovAlex/vkr-portfolio-research/blob/a43f2ffb4b5dbd0b58579d40caa5de26c2abc0b9/data/iterations/fundamentals_20261117/predecessor_raw/CIK0001364742.json",
+      "supports": "Reported current and year-ago third-quarter consolidated revenues."
+    },
+    "BLK-market-ex-dividend-2023-03-06": {
+      "published": "2023-03-06",
+      "title": "BLK original March 2023 ex-dividend market event",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/BLK",
+      "supports": "The $5.00 quarterly cash dividend is eligible from the observed ex-dividend date."
     }
   },
   "history_vintages": [
@@ -6888,6 +6913,11 @@
       "quarterly": 4.88
     },
     {
+      "published": "2023-03-06",
+      "source": "BLK-market-ex-dividend-2023-03-06",
+      "quarterly": 5.0
+    },
+    {
       "published": "2024-01-12",
       "source": "BLK-FY2023-Q4-original-release-archive",
       "quarterly": 5.1
@@ -8452,6 +8482,171 @@
         "filed": "2023-11-06",
         "frame": "CY2022Q3"
       }
+    },
+    "BLK-FY2022-Q4-annual-minus-nine-months": {
+      "2022": {
+        "revenue": {
+          "fiscal_year": {
+            "start": "2022-01-01",
+            "end": "2022-12-31",
+            "val": 17873000000,
+            "accn": "0000950170-23-004343",
+            "fy": 2022,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2023-02-24"
+          },
+          "nine_months": {
+            "start": "2022-01-01",
+            "end": "2022-09-30",
+            "val": 13536000000,
+            "accn": "0000950170-22-022155",
+            "fy": 2022,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2022-11-04"
+          }
+        },
+        "op": {
+          "fiscal_year": {
+            "start": "2022-01-01",
+            "end": "2022-12-31",
+            "val": 6385000000,
+            "accn": "0000950170-23-004343",
+            "fy": 2022,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2023-02-24"
+          },
+          "nine_months": {
+            "start": "2022-01-01",
+            "end": "2022-09-30",
+            "val": 4958000000,
+            "accn": "0000950170-22-022155",
+            "fy": 2022,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2022-11-04"
+          }
+        },
+        "expense": {
+          "fiscal_year": {
+            "start": "2022-01-01",
+            "end": "2022-12-31",
+            "val": 11488000000,
+            "accn": "0000950170-23-004343",
+            "fy": 2022,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2023-02-24"
+          },
+          "nine_months": {
+            "start": "2022-01-01",
+            "end": "2022-09-30",
+            "val": 8578000000,
+            "accn": "0000950170-22-022155",
+            "fy": 2022,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2022-11-04"
+          }
+        }
+      },
+      "2021": {
+        "revenue": {
+          "fiscal_year": {
+            "start": "2021-01-01",
+            "end": "2021-12-31",
+            "val": 19374000000,
+            "accn": "0000950170-23-004343",
+            "fy": 2022,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2023-02-24"
+          },
+          "nine_months": {
+            "start": "2021-01-01",
+            "end": "2021-09-30",
+            "val": 14268000000,
+            "accn": "0000950170-22-022155",
+            "fy": 2022,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2022-11-04"
+          }
+        },
+        "op": {
+          "fiscal_year": {
+            "start": "2021-01-01",
+            "end": "2021-12-31",
+            "val": 7450000000,
+            "accn": "0000950170-23-004343",
+            "fy": 2022,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2023-02-24"
+          },
+          "nine_months": {
+            "start": "2021-01-01",
+            "end": "2021-09-30",
+            "val": 5411000000,
+            "accn": "0000950170-22-022155",
+            "fy": 2022,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2022-11-04"
+          }
+        },
+        "expense": {
+          "fiscal_year": {
+            "start": "2021-01-01",
+            "end": "2021-12-31",
+            "val": 11924000000,
+            "accn": "0000950170-23-004343",
+            "fy": 2022,
+            "fp": "FY",
+            "form": "10-K",
+            "filed": "2023-02-24"
+          },
+          "nine_months": {
+            "start": "2021-01-01",
+            "end": "2021-09-30",
+            "val": 8857000000,
+            "accn": "0000950170-22-022155",
+            "fy": 2022,
+            "fp": "Q3",
+            "form": "10-Q",
+            "filed": "2022-11-04"
+          }
+        }
+      }
+    },
+    "BLK-FY2022-Q3-original-revenue-comparison": {
+      "2022": {
+        "start": "2022-07-01",
+        "end": "2022-09-30",
+        "val": 4311000000,
+        "accn": "0000950170-22-022155",
+        "fy": 2022,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2022-11-04"
+      },
+      "2021": {
+        "start": "2021-07-01",
+        "end": "2021-09-30",
+        "val": 5050000000,
+        "accn": "0000950170-22-022155",
+        "fy": 2022,
+        "fp": "Q3",
+        "form": "10-Q",
+        "filed": "2022-11-04",
+        "frame": "CY2021Q3"
+      }
+    },
+    "BLK-market-ex-dividend-2023-03-06": {
+      "amount": 5.0,
+      "date": 1678113000
     }
   },
   "tranches": [
@@ -8638,6 +8833,54 @@
         "date": "2022-04-13",
         "time": "08:30 ET",
         "url": "https://github.com/personal-coding/Stock-Earnings-Call-Transcript-Natural-Language-Processing/blob/92bede825857fd49d78f740b00241d301004a8b1/article/4501204-blackrock-inc-blk-ceo-laurence-fink-on-q1-2022-results-earnings-call-transcript.txt"
+      }
+    },
+    {
+      "start": "2023-02-27",
+      "end": "2023-04-13",
+      "gaap_only": true,
+      "quarterly_prints": [
+        {
+          "published": "2022-11-07",
+          "source": "BLK-FY2022-Q3-original-revenue-comparison",
+          "quarter": "Q3 2022",
+          "fy": 2022,
+          "q": 3,
+          "current": {
+            "revenue": 4311.0
+          },
+          "prior": {
+            "revenue": 5050.0
+          }
+        },
+        {
+          "published": "2023-02-27",
+          "source": "BLK-FY2022-Q4-annual-minus-nine-months",
+          "quarter": "Q4 2022",
+          "fy": 2022,
+          "q": 4,
+          "current": {
+            "revenue": 4337.0,
+            "op": 1427.0,
+            "expense": 2910.0,
+            "assets": 8594485.0,
+            "eps": null
+          },
+          "prior": {
+            "revenue": 5106.0,
+            "op": 2039.0,
+            "expense": 3067.0,
+            "assets": 10010143.0,
+            "eps": 10.63
+          }
+        }
+      ],
+      "quarterly_share_check_unavailable": true,
+      "quarterly_eps_unavailable": true,
+      "coverage": "Original FY2022 dated accounts through the last close before Q1 2023 results.",
+      "first_excluded_earnings_call": {
+        "date": "2023-04-14",
+        "url": "https://github.com/Pzlipzli/Conference_Call_Analysis/blob/8af140503edfd1e2f6facaf726a1bf724c8a8900/bloomberg_dataset/BLK/BLK_23_04_14_1930.txt"
       }
     },
     {
