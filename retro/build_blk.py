@@ -109,7 +109,9 @@ def disclose_carry_forward(engine):
     eps_format = '\ndef _usd(v):\n'
     if engine.count(heading) != 1 or engine.count('RESULT = {') != 1 or engine.count(eps_format) != 1:
         raise ValueError('BLK carry-forward disclosure points moved in the engine')
-    engine = engine.replace(heading, 'print(f"  {METHODOLOGY}")\n' + heading)
+    methodology_line = 'print(f"  {METHODOLOGY}")\n'
+    if methodology_line not in engine:
+        engine = engine.replace(heading, methodology_line + heading)
     engine = engine.replace("latest print {L['quarter']}", "operating vintage {L['quarter']}")
     engine = engine.replace(eps_format, eps_format + '    if v is None:\n        return "n/r"\n')
     return engine.replace('RESULT = {', 'summary += " " + METHODOLOGY\nRESULT = {')
