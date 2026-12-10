@@ -1,0 +1,267 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BLK",
+ "company": "BlackRock, Inc.",
+ "as_of": "2015-03-13",
+ "price_date": "2015-03-13",
+ "price": 367.74,
+ "methodology": "house v2, retro method r2. Reduced-data draft. 10-K/10-Q filing inventory only.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [],
+  "why": "The annual business overview describes diversified products and clients with recurring management fees. The era taxonomy supplies no active disruption theme for this business."
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "The annual business overview describes diversified products and clients with recurring management fees. The era taxonomy supplies no active disruption theme for this business.. durable franchise (obsolescence risk 2/5); price rich; Ratio B 0.48x; +36% to EPP floor; model-vs-market gap -0.73; conservative 2yr +4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.48,
+  "ratio_b_fmt": "0.48x",
+  "epp": 269.5,
+  "epp_gap_pct": 36.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.45,
+  "sca": 0.025,
+  "adj_composite": 1.475,
+  "market_composite": 2.2,
+  "adj_gap": -0.73,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 4.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 11.84,
+    "pe": 13.7,
+    "price": 162.21,
+    "desc": "EPS -21.6%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 15.73,
+    "pe": 19.0,
+    "price": 298.87,
+    "desc": "EPS -9.6%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 28.21,
+    "pe": 28.1,
+    "price": 792.7,
+    "desc": "EPS +21.0%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 41.12,
+    "pe": 36.5,
+    "price": 1500.88,
+    "desc": "EPS +46.2%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.48,
+   "epp_gap_pct": 36.5,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.28,
+   "epp_gap_pct": 36.5,
+   "adj_gap": -0.32,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.28,
+   "epp_gap_pct": 36.5,
+   "adj_gap": -1.09,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.45,
+   "epp_gap_pct": 36.5,
+   "adj_gap": -0.7,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.52,
+   "epp_gap_pct": 36.5,
+   "adj_gap": -0.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.48,
+   "epp_gap_pct": 36.5,
+   "adj_gap": -0.43,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.48,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.73,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.48,
+   "epp_gap_pct": 36.5,
+   "adj_gap": -0.64,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 4.3,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "BLK (retrospective, 2015-03-13) ◉ BUY — Ratio B 0.48x (55.9% downside to Bear $162.21 / +115.6% upside to Bull $792.70) | Adj composite 1.47 vs market 2.20: gap -0.73 [OVERVALUED] | +36% above the EPP floor $269.50 (14x FY15E $19.25) | Conservative 2-yr case: +4.3% total (+2.2%/yr) | At 19.1x FY15E the 15% hurdle price $486.34 sits between the BASE and BULL cases; revenue +0.3% YoY in Q4 2014, forward revenues +0.3% (Q4 2014 reported revenue growth); no disruption theme has contemporary evidence in the available filings.",
+ "sources": [
+  {
+   "id": "BLK-2007-03-13",
+   "published": "2007-03-14",
+   "filing_date": "2007-03-13",
+   "title": "BlackRock Form 10-K, filed 2007-03-13",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2007-03-13.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet"
+  },
+  {
+   "id": "BLK-2015-02-27",
+   "published": "2015-03-02",
+   "filing_date": "2015-02-27",
+   "title": "BlackRock Form 10-K, filed 2015-02-27",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2015-02-27.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312515069955/0001193125-15-069955-index.htm"
+  },
+  {
+   "id": "BLK-2014-11-07",
+   "published": "2014-11-10",
+   "filing_date": "2014-11-07",
+   "title": "BlackRock Form 10-Q, filed 2014-11-07",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2014-11-07.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312514403120/0001193125-14-403120-index.htm"
+  },
+  {
+   "id": "BLK-8K-2015-01-15",
+   "published": "2015-01-15",
+   "filing_date": "2015-01-15",
+   "acceptance_time_et": "09:17:07",
+   "title": "BlackRock 8-K Exhibit 99.1, filed 2015-01-15",
+   "url": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2015/003/BLK_0001364742_EX991_20150115_EX-99_excerpt.txt",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312515011428/0001193125-15-011428-index.htm",
+   "archive_metadata": "https://github.com/aaronH45/Finance2_Final_Project/blob/84ef3a2856e0661a297ac843cdbd03f60a61a842/data/8k_2015/003/BLK_0001364742_EX991_20150115_EX-99_metadata.json",
+   "supports": "Declared quarterly dividend only. The archived exhibit omits the original financial tables."
+  },
+  {
+   "id": "BLK-2010-03-10",
+   "published": "2010-03-11",
+   "filing_date": "2010-03-10",
+   "title": "BlackRock Form 10-K, filed 2010-03-10",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2010-03-10.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312510052764/0001193125-10-052764-index.htm"
+  },
+  {
+   "id": "BLK-2011-02-28",
+   "published": "2011-03-01",
+   "filing_date": "2011-02-28",
+   "title": "BlackRock Form 10-K, filed 2011-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2011-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312511050218/0001193125-11-050218-index.htm"
+  },
+  {
+   "id": "BLK-2012-02-28",
+   "published": "2012-02-29",
+   "filing_date": "2012-02-28",
+   "title": "BlackRock Form 10-K, filed 2012-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2012-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312512085869/0001193125-12-085869-index.htm"
+  },
+  {
+   "id": "BLK-2013-03-01",
+   "published": "2013-03-04",
+   "filing_date": "2013-03-01",
+   "title": "BlackRock Form 10-K, filed 2013-03-01",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2013-03-01.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312513084957/0001193125-13-084957-index.htm"
+  },
+  {
+   "id": "BLK-2014-02-28",
+   "published": "2014-03-03",
+   "filing_date": "2014-02-28",
+   "title": "BlackRock Form 10-K, filed 2014-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2014-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312514076587/0001193125-14-076587-index.htm"
+  },
+  {
+   "id": "BLK-2008-02-28",
+   "published": "2008-02-29",
+   "filing_date": "2008-02-28",
+   "title": "BlackRock Form 10-K, filed 2008-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2008-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312508041884/0001193125-08-041884-index.htm"
+  },
+  {
+   "id": "BLK-2009-03-02",
+   "published": "2009-03-03",
+   "filing_date": "2009-03-02",
+   "title": "BlackRock Form 10-K, filed 2009-03-02",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2009-03-02.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312509041298/0001193125-09-041298-index.htm"
+  },
+  {
+   "id": "BLK-market",
+   "published": "2015-03-13",
+   "title": "Yahoo Finance BLK and S&P 500 daily prices",
+   "url": "https://finance.yahoo.com/quote/BLK/history/",
+   "supports": "As-traded close, market statistics and P/E window through the as-of date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-09"
+}
