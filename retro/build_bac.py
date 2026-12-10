@@ -120,7 +120,11 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         prev = (public[i - 1]["sales_pct"], public[i - 1]["quarter"])
         prev_source = public[i - 1]["source"]
-    release = next((p for p in reversed(facts["release_evidence"]) if p["published"] <= as_of), None)
+    filing_lag_release = facts.get("filing_lag_releases", {}).get(as_of)
+    if filing_lag_release:
+        assert latest["quarter"] == filing_lag_release["prior_operating_quarter"], (as_of, latest["quarter"])
+        assert latest["published"] < filing_lag_release["published"] <= as_of, (as_of, filing_lag_release)
+    release = filing_lag_release or next((p for p in reversed(facts["release_evidence"]) if p["published"] <= as_of), None)
     early_annual = next((p for p in reversed(facts["release_evidence"])
                          if p["published"] <= as_of and "annual_eps" in p and p["fy"] > max(reported(h))), None)
     capital = next((p for p in reversed(facts["release_evidence"])
@@ -219,7 +223,8 @@ def build(as_of, facts, raw, spx, engine, out):
             tag = f"(first eligible session after the {latest['quarter']} exhibit)"
 
     if as_of >= "2019-01-01" and release and release["published"] > latest["published"]:
-        tag = f"({release['quarter']} EPS available; {latest['quarter']} operating table retained)"
+        separator = "." if filing_lag_release else ";"
+        tag = f"({release['quarter']} EPS available{separator} {latest['quarter']} operating table retained)"
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
@@ -240,7 +245,10 @@ def build(as_of, facts, raw, spx, engine, out):
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['credit_note']}; {latest['eps_note']}; {latest['shares_note']}"
                 + (f"; {latest['note']}" if latest.get("note") else ""))
-    if release and release["published"] > latest["published"]:
+    if filing_lag_release:
+        rev_text += (f". The {release['quarter']} earnings call reported diluted EPS of ${release['eps']:.2f}. "
+                     f"The operating signals retain the {latest['quarter']} comparison available {latest['published']}.")
+    elif release and release["published"] > latest["published"]:
         source_kind = release.get('source_kind', '8-K')
         rev_text += (f". The {release['quarter']} {source_kind} reported diluted EPS of {release['eps']:+.2f}; "
                      "the operating signals still use the most recent complete filed comparison table")
@@ -256,6 +264,9 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         cash_return = f"dividend {dividend_note}; {cap} {cap_value:.2f}% at the end of {cap_period}"
         balance_text = f"{cap} {cap_value:.2f}% ({cap_period}), reported nonperforming assets ${latest['npa_b']:.3f}B ({latest['npa_pct']:+.1f}% YoY) at the end of {latest['quarter']}, dividend ${dividend:.2f} a year"
+    if filing_lag_release:
+        source_scope += f", EPS-only filing lag with the {latest['quarter']} operating comparison retained"
+        guide_text = f"EPS for {release['quarter']} is available from the earnings call. The draft's revenue growth reflects {latest['quarter']}."
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -334,7 +345,7 @@ FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (draft guidanc
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
-NEXT_PRINT      = {R(latest["next_print"])}
+NEXT_PRINT      = {R("Next eligible operating comparison" if filing_lag_release else latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, provision {h['prev_fy_credit_cost']:.1f}% of revenue; {latest['quarter'].split()[0]} provision {latest['credit_cost']:.1f}% of revenue ({latest['credit_cost_bp']:+.0f}bp YoY)")}
 BALANCE_TEXT    = {R(balance_text)}
 REVENUE_TEXT    = {R(rev_text)}
