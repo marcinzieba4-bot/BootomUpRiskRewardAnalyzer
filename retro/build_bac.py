@@ -24,7 +24,44 @@ DRAFT_END = "2024-12-31"
 
 def provisional_ranges(facts):
     prefix = (DRAFT_START, facts.get("provisional_through", "2018-12-31"))
-    return [(lo, min(hi, DRAFT_END)) for lo, hi in facts.get("provisional_ranges", [prefix])]
+    ranges = facts.get("provisional_ranges", [prefix]) + facts.get("credit_unavailable_ranges", [])
+    return [(lo, min(hi, DRAFT_END)) for lo, hi in ranges]
+
+
+def operating_signals(raw):
+    """Derive GAAP operating signals without substituting a loan-balance proxy."""
+    revenue, prior_revenue = raw["revenue_m"], raw["revenue_prior_m"]
+    sales_growth = (revenue / prior_revenue - 1) * 100
+    expense_growth = (raw["expense_m"] / raw["expense_prior_m"] - 1) * 100
+    credit_cost = raw["provision_m"] / revenue * 100
+    prior_credit_cost = raw["provision_prior_m"] / prior_revenue * 100
+    pretax_margin = raw["pretax_m"] / revenue * 100
+    prior_pretax_margin = raw["pretax_prior_m"] / prior_revenue * 100
+    return dict(sales_pct=round(sales_growth + 0.0, 1),
+                seq_pct=round((revenue / raw["revenue_prev_q_m"] - 1) * 100 + 0.0, 1),
+                credit_cost=round(credit_cost + 0.0, 2),
+                credit_cost_bp=round((credit_cost - prior_credit_cost) * 100 + 0.0, 1),
+                pretax_margin=round(pretax_margin + 0.0, 2),
+                pretax_margin_bp=round((pretax_margin - prior_pretax_margin) * 100 + 0.0, 1),
+                expense_pct=round(expense_growth + 0.0, 1),
+                expense_gap_pp=round(expense_growth - sales_growth + 0.0, 1))
+
+
+def render_credit_unavailable_engine(engine):
+    """Render the n/r report variant while preserving every original model template byte."""
+    replacements = {
+        'float(LATEST["npa_gap_pp"])': 'LATEST["npa_gap_pp"]',
+        'f"BASE floor (vs {s[6]:+.0f} now)"': 'f"BASE floor (vs {s[6]:+.0f} now)" if s[6] is not None else "BASE floor (n/r now)"',
+        'nonperforming assets {L[\'npa_pct\']:+.1f}% (loans {L[\'loans_pct\']:+.1f}%)': 'nonperforming assets and average loans n/r in archive',
+        '_now(bv - cv, u)': '_now(None if cv is None else bv - cv, u)',
+        'and nonperforming assets ({L[\'npa_gap_pp\']:+.1f}pp against loans) outgrowing the loan book.': 'and the comparable nonperforming-assets and average-loan series are unavailable in the archive.',
+        '{sval-sig[6]:>+9.1f}': "{_now(None if sig[6] is None else sval - sig[6], ''):>9}",
+    }
+    for old, new in replacements.items():
+        if engine.count(old) != 1:
+            raise ValueError(f"Expected a single BAC template marker: {old}")
+        engine = engine.replace(old, new)
+    return engine
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -42,9 +79,16 @@ def build(as_of, facts, raw, spx, engine, out):
     for kind in ("guides", "listings", "company_names", "events", "distributions"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the BAC builder has no encoding for {kind}; decide one first")
+    credit_unavailable = any(lo <= as_of <= hi for lo, hi in facts.get("credit_unavailable_ranges", []))
+    eligible_prints = [p for p in facts["prints"] if p["published"] <= as_of
+                       and (credit_unavailable or not p.get("credit_unavailable"))]
     # All draft filings already use the post-split share basis.
-    for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
-        check_print(p, as_of)
+    for p in eligible_prints:  # a print public on AS_OF must match its raw figures
+        if p.get("credit_unavailable"):
+            assert all(p[k] == v for k, v in operating_signals(p["raw"]).items()), (as_of, p["quarter"])
+            assert all(p[k] is None for k in ("npa_b", "npa_pct", "loans_pct", "npa_gap_pp")), (as_of, p["quarter"])
+        else:
+            check_print(p, as_of)
     if not facts.get("draft") or not any(lo <= as_of <= hi for lo, hi in provisional_ranges(facts)):
         sys.exit(f"{as_of}: outside the evidence-limited BAC draft ranges")
     thresholds = rule_t(facts["rule_t"])
@@ -57,12 +101,13 @@ def build(as_of, facts, raw, spx, engine, out):
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["quarter"].startswith("Q4") else 0)
-    public = [as_restated(p, as_of) for p in facts["prints"] if p["published"] <= as_of]
+    public = [as_restated(p, as_of) for p in eligible_prints]
     prints = [p for p in public if guide_fy(p) >= first_fy]
     if not prints:
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     h = {**h, "extended": ""}
     latest = prints[-1]
+    assert credit_unavailable == latest.get("credit_unavailable", False), (as_of, latest["quarter"])
     # the previous quarter is the print published just before the latest one (in or out of the history's scope)
     i = public.index(latest)
     assert i > 0, (as_of, "the fact sheet needs the print before the latest one")
@@ -116,7 +161,8 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_margin_base = h["prev_fy_op_margin"]
 
     # ── dividend: the latest declared quarterly rate, each from the first filing that states it ──
-    divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts.get("dividends", []) if d["published"] <= as_of]
+    divs = [(d["published"], d["quarterly"] * 4, d["note"], d["source"]) for d in facts.get("dividends", [])
+            if d["published"] <= as_of and (credit_unavailable or not d.get("credit_unavailable"))]
     _, dividend, dividend_note, dividend_src = max(divs, key=lambda x: x[0])
     exchange = h["exchange"]
 
@@ -157,7 +203,9 @@ def build(as_of, facts, raw, spx, engine, out):
     key_tail = ("A credit downturn shows up in nonaccrual assets and the provision first;\n"
                 "  the bear needs it in revenue as well.")
     theme_summary = "no disruption theme has dated evidence"
-    cat4 = (f"(4) Nonaccrual loans and other assets — {latest['npa_pct']:+.1f}% against loans {latest['loans_pct']:+.1f}% in {latest['quarter']} "
+    cat4 = ("(4) Nonperforming assets less average loans: comparable values unavailable in the archive"
+            if credit_unavailable else
+            f"(4) Nonaccrual loans and other assets — {latest['npa_pct']:+.1f}% against loans {latest['loans_pct']:+.1f}% in {latest['quarter']} "
             f"({latest['npa_gap_pp']:+.1f}pp): problem loans outgrowing the book would show here first")
     why = h["why"]
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -199,8 +247,15 @@ def build(as_of, facts, raw, spx, engine, out):
     cap_value = capital["tier1"] if capital else latest["tier1"]
     cap_period = capital["quarter"] if capital else latest["quarter"]
     cap = latest.get("capital_label", "Tier 1 capital ratio")      # (2015-2017) the CET1 ratio (fully phased-in) once Tier 1 leaves
-    cash_return = f"dividend {dividend_note}; {cap} {cap_value:.2f}% at the end of {cap_period}"
     source_scope = "original dated earnings exhibits" if exhibit_print else "filing-only sources"
+    if credit_unavailable:
+        source_scope = "reduced-data archived XBRL, nonperforming-assets-minus-average-loans signal n/r and scored BASE at 15% weight"
+        cash_return = f"dividend {dividend_note}; comparable capital ratio unavailable in the archive"
+        balance_text = f"Comparable capital ratio, nonperforming assets and average loans unavailable in the archive, dividend ${dividend:.2f} a year"
+        engine = render_credit_unavailable_engine(engine)
+    else:
+        cash_return = f"dividend {dividend_note}; {cap} {cap_value:.2f}% at the end of {cap_period}"
+        balance_text = f"{cap} {cap_value:.2f}% ({cap_period}), reported nonperforming assets ${latest['npa_b']:.3f}B ({latest['npa_pct']:+.1f}% YoY) at the end of {latest['quarter']}, dividend ${dividend:.2f} a year"
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -281,7 +336,7 @@ GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, provision {h['prev_fy_credit_cost']:.1f}% of revenue; {latest['quarter'].split()[0]} provision {latest['credit_cost']:.1f}% of revenue ({latest['credit_cost_bp']:+.0f}bp YoY)")}
-BALANCE_TEXT    = {R(f"{cap} {cap_value:.2f}% ({cap_period}), reported nonperforming assets ${latest['npa_b']:.3f}B ({latest['npa_pct']:+.1f}% YoY) at the end of {latest['quarter']}, dividend ${dividend:.2f} a year")}
+BALANCE_TEXT    = {R(balance_text)}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(cash_return)}
 THEME_FACTORS   = {R(factors)}
