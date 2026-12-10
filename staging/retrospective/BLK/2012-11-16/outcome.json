@@ -1,0 +1,62 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BLK",
+ "as_of": "2012-11-16",
+ "computed": "2026-12-09",
+ "data_source": "Yahoo Finance daily closes + dividends (BLK, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2013-05-16",
+   "price": 285.41,
+   "dividends": 3.18,
+   "total_return_pct": 54.3,
+   "benchmark_total_return_pct": 22.5,
+   "excess_pct": 31.8,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2013-11-15",
+   "price": 303.19,
+   "dividends": 6.54,
+   "total_return_pct": 65.6,
+   "benchmark_total_return_pct": 34.5,
+   "excess_pct": 31.1,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2014-11-14",
+   "price": 347.71,
+   "dividends": 14.01,
+   "total_return_pct": 93.4,
+   "benchmark_total_return_pct": 55.0,
+   "excess_pct": 38.5,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2015-11-16",
+   "price": 352.33,
+   "dividends": 22.48,
+   "total_return_pct": 100.4,
+   "benchmark_total_return_pct": 59.0,
+   "excess_pct": 41.4,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2014-11-07",
+   "price": 351.48
+  },
+  "low": {
+   "date": "2012-11-19",
+   "price": 191.16
+  },
+  "max_drawdown_pct": -15.8,
+  "return_to_avg_price_m12_m24_pct": 67.3
+ },
+ "scenario_landing_2y": "BASE",
+ "call_check_2y": {
+  "expectation": "CHEAP: should clear the hurdle or beat the benchmark",
+  "hit": true
+ }
+}

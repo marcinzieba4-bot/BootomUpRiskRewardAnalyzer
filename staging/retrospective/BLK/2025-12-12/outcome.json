@@ -1,0 +1,30 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "BLK",
+ "as_of": "2025-12-12",
+ "computed": "2026-12-09",
+ "data_source": "Yahoo Finance daily closes + dividends (BLK, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2026-06-12",
+   "price": 1032.0,
+   "dividends": 11.46,
+   "total_return_pct": -4.2,
+   "benchmark_total_return_pct": 9.4,
+   "excess_pct": -13.5,
+   "hurdle_pct": 7.2
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2026-11-11",
+   "price": 1226.31
+  },
+  "low": {
+   "date": "2026-03-12",
+   "price": 922.9
+  },
+  "max_drawdown_pct": -20.7,
+  "return_to_avg_price_m12_m24_pct": null
+ }
+}

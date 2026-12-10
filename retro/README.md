@@ -55846,6 +55846,51 @@ The Bank of America series contains **988 weekly models** built from archived fi
 
 **Outcome labels.** A separate run used Yahoo Finance daily closes and cash dividends for BAC and SPY through December 8, 2026. All 988 models have outcome documents with 3,614 completed horizons. A horizon enters when it fully elapses by the market data cutoff. The within-two-year price path ends at the earlier of the two-year date and the last observed close. These outcome files are hindsight labels. [Series table](../staging/retrospective/BAC/SERIES.md)
 
+## BLK (BlackRock)
+
+The BlackRock series contains **988 weekly models** built from archived filings, original-accession XBRL, earnings releases and dated call records. It covers each ISO week from January 4, 2008 through December 4, 2026. The operating comparison and its eligibility date appear in each model and in the series table. The weekly series ends at the last completed market week. [Series table](../staging/retrospective/BLK/SERIES.md)
+
+| First model | Last model | Weekly models |
+|---|---|---:|
+| 2008-01-04 | 2009-12-31 | 105 |
+| 2010-01-08 | 2013-12-31 | 209 |
+| 2014-01-10 | 2017-12-29 | 208 |
+| 2018-01-05 | 2018-12-31 | 53 |
+| 2019-01-11 | 2021-12-31 | 156 |
+| 2022-01-07 | 2026-12-04 | 257 |
+
+**Earlier archived models.** The 716 earlier weekly models retain their frozen financial inputs and output. In addition to the earlier quarterly history, this group includes filing-gated FY2019 and first- and second-quarter 2024 observations, a six-week FY2024 filing bridge, and three October 2026 earnings-release observations. The FY2024 bridge reconstructs quarterly diluted share averages with calendar-day weighting. [FY2019 recovery](generators/blk/README_FY2019_RECOVERY.md) · [2024 predecessor filings](generators/blk/README_2024_PREDECESSOR.md) · [FY2024 filing bridge](generators/blk/README_FEBRUARY_2025.md) · [October 2026 release](generators/blk/README_OCTOBER_2026.md)
+
+**GAAP filing windows.** For 155 weeks across the Q1–Q3 filing windows from 2019 to 2023, each original filing supplies its GAAP current and year-ago comparisons. In 14 of those 15 quarterly cohorts, both AUM growth and fee growth display `n/r` and receive the existing BASE score at weights of 20% and 15%. The original Q3 2023 filing table supplies both AUM observations, so only the 15%-weighted fee comparison is BASE in that cohort. Forecast classification and scenario probabilities can be sensitive to these scores. The individual scenario prices and Ratio B use the normal GAAP and price inputs. [Filing accessions, sources and reproduction](generators/blk/README_GAAP_ALTERNATIVE.md)
+
+**Filing and release recovery.** Fifteen FY2020 and FY2021 weeks use reported annual and nine-month figures, release excerpts and exact fee changes. The operating-EPS cross-check displays `n/r` because the contemporary quarterly diluted shares are unavailable. Seven FY2022 weeks use GAAP flows reconstructed from the annual and nine-month filings, with BASE for the unavailable 15%-weighted fee comparison. Quarterly diluted EPS and diluted shares display `n/r` in those weeks. Thirteen Q4 FY2023 weeks use the archived January 2024 release, with BASE for its unavailable 15%-weighted fee comparison. Three July 2026 weeks use the archived issuer figures and contemporaneous AUM to the reported $0.01 billion. Rule T, valuation and reports were identical at both endpoints of that rounding range. July’s operating-EPS cross-check also displays `n/r`. [FY2020–21 recovery](generators/blk/README_FY2020_21_RECOVERY.md) · [FY2022 recovery](generators/blk/README_FY2022_RECOVERY.md) · [Q4 FY2023 release](generators/blk/README_FY2023_RELEASE_RECOVERY.md) · [July 2026 release](generators/blk/README_JULY_2026.md)
+
+**Retained operating comparisons.** Seventy-nine weeks from April 18, 2019 to February 21, 2025 use the latest independently verified operating comparison already eligible on the model date. Those comparisons had been available for 48 to 112 calendar days. Each report names the newer earnings event and the missing operating data. In 46 of those weeks, a dated release or article also supplies the newer GAAP diluted EPS as a separate observation outside the score and valuation. These models use that week’s as-traded close, the independently eligible annual valuation inputs and a dated dividend. Each report identifies the retained quarter and its availability and any unavailable signals inherited from the earlier operating comparison. Six early 2023 observations carry the Q3 2022 comparison. Three subsequent observations from April 21 to May 5 carry the Q4 2022 comparison eligible from February 27. [Retained comparison sources and reproduction](generators/blk/README_CARRY_FORWARD.md)
+
+**Rebuild and validation.** Check out the exact source revision for the selected date and pass that date to the builder. Source revisions preserve their own dated fact sheet and rules. Use an explicit output directory outside the repository. This example reconstructs and validates one early model.
+
+```sh
+git switch --detach 9996678ff
+blk_scratch=$(mktemp -d /tmp/blk-retro.XXXXXXXX)
+python3 retro/build_blk.py --out "$blk_scratch/models" 2008-01-04
+python3 retro/retro_tool.py --archive "$blk_scratch/validation-index" run "$blk_scratch/models/2008-01-04"
+```
+
+| Source cohort | Git revision |
+|---|---|
+| 2008–2009, 2010–2013, 2014–2017, 2018 | `9996678ff`, `b32d06a98`, `9c3dd169d`, `ee052c836` |
+| Early 2019 and FY2019 | `f02e531dd`, `2310982c7` |
+| Archived GAAP comparison windows | `10e9515d5` |
+| FY2020 and FY2021, FY2022, Q4 FY2023 | `b9d8263a4`, `ddf77d4b9`, `09cb0f2ad` |
+| First two quarters of 2024 | `d8f2276ba` |
+| Late 2024, 2025 and early 2026, FY2024 filing bridge | `fed9f899f`, `b65333863`, `02f1d86e0` |
+| Late 2026, July 2026 release, October 2026 release | `cdb9cd4ea`, `1738a7d69`, `2ef42d162` |
+| Retained operating comparisons | `2f0c9ad45` |
+
+All 988 snapshots passed the standard point-in-time and price checks with zero recorded warnings. All 79 retained-comparison models rebuilt byte for byte with later financial and market data removed. Their evidence ledger lists the prior operating model for each date. The December 8 partial-week snapshot is separately frozen and outside this weekly series.
+
+**Outcome labels.** A separate run used Yahoo Finance daily closes and cash dividends for BLK and SPY through December 8, 2026. All 988 models have outcome documents with 3,614 completed horizons. A horizon enters when it fully elapses by the market data cutoff. The within-two-year price path ends at the earlier of the two-year date and the last observed close. These outcome files are hindsight labels. [Series table](../staging/retrospective/BLK/SERIES.md)
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

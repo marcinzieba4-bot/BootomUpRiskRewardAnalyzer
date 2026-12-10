@@ -1,0 +1,219 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BLK",
+ "company": "BlackRock, Inc.",
+ "as_of": "2010-05-14",
+ "price_date": "2010-05-14",
+ "price": 169.72,
+ "methodology": "house v2, retro method r2. Reduced-data draft. 10-K/10-Q filing inventory only.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [],
+  "why": "The annual business overview describes diversified products and clients with recurring management fees. The era taxonomy supplies no active disruption theme for this business."
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "The annual business overview describes diversified products and clients with recurring management fees. The era taxonomy supplies no active disruption theme for this business.. durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.17x; +46% to EPP floor; model-vs-market gap +2.35; conservative 2yr +204%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.17,
+  "ratio_b_fmt": "0.17x",
+  "epp": 116.09,
+  "epp_gap_pct": 46.2,
+  "epp_adj": -0.1,
+  "proxy_composite": 3.55,
+  "sca": 0.18,
+  "adj_composite": 3.63,
+  "market_composite": 1.28,
+  "adj_gap": 2.35,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 204.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.76,
+    "pe": 19.4,
+    "price": 72.94,
+    "desc": "EPS -21.6%/yr (worst year FY01-FY09, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 21.64,
+    "pe": 24.5,
+    "price": 530.18,
+    "desc": "EPS +88.2%/yr (quarterly revenue YoY + margin + buyback); P/E at its 9.4-yr median"
+   },
+   "BULL": {
+    "eps": 21.64,
+    "pe": 33.5,
+    "price": 724.94,
+    "desc": "EPS +88.2%/yr (FY01-FY09 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 21.64,
+    "pe": 36.9,
+    "price": 798.52,
+    "desc": "EPS +88.2%/yr (best 2-yr run FY01-FY09, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 46.2,
+   "adj_gap": 2.35,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 204.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.14,
+   "epp_gap_pct": 46.2,
+   "adj_gap": 2.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 204.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.28,
+   "epp_gap_pct": 46.2,
+   "adj_gap": 2.25,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 204.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.16,
+   "epp_gap_pct": 46.2,
+   "adj_gap": 2.37,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 204.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.19,
+   "epp_gap_pct": 46.2,
+   "adj_gap": 2.33,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 204.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 46.2,
+   "adj_gap": 2.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 204.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 26.3,
+   "adj_gap": 2.45,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 204.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.17,
+   "epp_gap_pct": 46.2,
+   "adj_gap": 2.53,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 204.4,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "BLK (retrospective, 2010-05-14) ◉ BUY — Ratio B 0.17x (57.0% downside to Bear $72.94 / +327.1% upside to Bull $724.94) | Adj composite 3.63 vs market 1.28: gap +2.35 [UNDERVALUED] | +46% above the EPP floor $116.09 (19x FY10E $6.11) | Conservative 2-yr case: +204.4% total (+102.2%/yr) | At 27.8x FY10E the 15% hurdle price $224.45 sits at or below the BASE case; revenue +102.1% YoY in Q1 2010, forward revenues +102.1% (Q1 2010 reported revenue growth); no disruption theme has contemporary evidence in the available filings.",
+ "sources": [
+  {
+   "id": "BLK-2007-03-13",
+   "published": "2007-03-14",
+   "filing_date": "2007-03-13",
+   "title": "BlackRock Form 10-K, filed 2007-03-13",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2007-03-13.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet"
+  },
+  {
+   "id": "BLK-2010-03-10",
+   "published": "2010-03-11",
+   "filing_date": "2010-03-10",
+   "title": "BlackRock Form 10-K, filed 2010-03-10",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2010-03-10.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312510052764/0001193125-10-052764-index.htm"
+  },
+  {
+   "id": "BLK-2010-05-10",
+   "published": "2010-05-11",
+   "filing_date": "2010-05-10",
+   "title": "BlackRock Form 10-Q, filed 2010-05-10",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2010-05-10.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312510114324/0001193125-10-114324-index.htm"
+  },
+  {
+   "id": "BLK-2008-02-28",
+   "published": "2008-02-29",
+   "filing_date": "2008-02-28",
+   "title": "BlackRock Form 10-K, filed 2008-02-28",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2008-02-28.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312508041884/0001193125-08-041884-index.htm"
+  },
+  {
+   "id": "BLK-2009-03-02",
+   "published": "2009-03-03",
+   "filing_date": "2009-03-02",
+   "title": "BlackRock Form 10-K, filed 2009-03-02",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2009-03-02.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312509041298/0001193125-09-041298-index.htm"
+  },
+  {
+   "id": "BLK-2009-11-06",
+   "published": "2009-11-09",
+   "filing_date": "2009-11-06",
+   "title": "BlackRock Form 10-Q, filed 2009-11-06",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2009-11-06.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet",
+   "original_filing": "https://www.sec.gov/Archives/edgar/data/1364742/000119312509227485/0001193125-09-227485-index.htm"
+  },
+  {
+   "id": "BLK-market",
+   "published": "2010-05-14",
+   "title": "Yahoo Finance BLK and S&P 500 daily prices",
+   "url": "https://finance.yahoo.com/quote/BLK/history/",
+   "supports": "As-traded close, market statistics and P/E window through the as-of date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-09"
+}

@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  BLK  ·  BlackRock, Inc.  ·  $963.18  ·  RETROSPECTIVE as of 2025-05-23
+  Signal: ✕ AVOID   Ratio B: 3.65x   Adj gap: -1.43  [OVERVALUED]
+  Point-in-time: 18 sources, latest published 2025-05-23; latest print Q1 2025 (2025-05-08)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenue, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2025E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Advisory/admin fees           $ 19.31  $19.31  $21.98    +0.00    +2.67
+    new in FY2024, no prior-year revenue
+  Other revenue                 $  3.46  $ 3.46  $ 3.94    +0.00    +0.48
+    new in FY2024, no prior-year revenue
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 22.77  $22.77  $25.92    +0.00    +3.15
+  FY2025E = FY24 $20.407B × (1 + 11.6%: latest available reported quarter revenue growth, applied to the full year); split pro rata to FY2024 stated line items; other is the residual
+  Q1 2025 (2025-05-08): revenue $5.276B +11.6% YoY (-7.1% QoQ); assets under management $11,583.9B +10.6%; advisory and administration fees $4.461B +12.0%;
+  operating expenses +17.9%; operating margin 32.18% (-362.4bp); EPS $9.64 vs $10.48
+  Financial rows from contemporaneous issuer earnings exhibits or later eligible filings.
+  No numerical guide observed in the available filings and earnings exhibits.
+
+  FY2025E EPS check:  $22.770B × 37.1% operating × (1−21.5%) ÷ 0.157B  =  $42.37  (FY2024 diluted GAAP. No numerical guide observed in available filings.)
+  FY2027E BEAR check: $22.770B × 37.1% ÷ 0.153B  =  $43.42  (scenario $32.72)
+  FY2027E BULL check: $25.920B × 37.5% ÷ 0.153B  =  $49.96  (scenario $53.47)
+  Every 1pp of operating margin ≈ $1.141 EPS ≈ $21.12/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -14.0%     ≥4.0%    ≥21.0%    ≥76.0%    +11.6%  ◦ BASE  ██░░
+  Assets under management growth         +7.0%    ≥10.0%    ≥14.0%   ≥148.0%    +10.6%  ◦ BASE  ██░░
+  Expense growth less revenue          +61.0pp   ≤30.0pp   ≤-1.0pp  ≤-12.0pp    +6.3pp  ◦ BASE  ██░░
+  Advisory and administration fees      -37.0%     ≥2.0%    ≥40.0%    ≥81.0%    +12.0%  ◦ BASE  ██░░
+  Operating margin change             -3150.0bp  ≥-1530.0bp   ≥90.0bp  ≥570.0bp  -362.4bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.00 / 4.00
+  Market composite:   3.41 / 4.00  (back-solved from $963.18 + 15% hurdle)
+  SCA adjustment:    +0.08  ·  EPP-distance adj -0.10  →  Adj composite 1.98  →  Gap -1.43  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: multiple products and distribution channels as described in the annual filing.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 22.9x FY25E vs a 18.5x 10-yr median (90th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q1 2025 reported revenue growth +11.6% vs a 7.5% 9-yr median  (+0.41 × 20%  =  +0.082)
+    +  Assets under management $11,583.9B, operating margin 32.2%.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +11.6%    -14.0%  -25.6%  Asset-based fees fall with markets an…
+  Assets under management growth        +10.6%     +7.0%   -3.6%  Assets under management shrink with m…
+  Expense growth less revenue           +6.3pp   +61.0pp  +54.7pp  Operating expenses do not fall with r…
+  Advisory and administration fees      +12.0%    -37.0%  -49.0%  Advisory and administration fees decline
+  Operating margin change             -362.4bp  -3150.0bp  -2787.6bp  Operating expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live in-scope theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$631.31  (model)  /  $477.71 (defined)
+  Bear probability (proxy model):  17.6%
+
+  KEY TRIGGER: revenue went from +22.6% (Q4 2024) to +11.6% YoY (Q1 2025), -7.1% on the quarter before;
+  the bear case needs assets under management (+10.6% YoY now) shrinking further
+  and advisory fees (+12.0% YoY) falling with them. The bear needs lower assets and weaker fee revenue to reach total revenue.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $42.01  (FY2024 diluted GAAP. No numerical guide observed in available filings.)
+  Min viable P/E at panic:          15x  [median of calendar-year P/E lows: 2015 14.8x, 2016 15.2x, 2017 12.3x, 2018 13.6x, 2019 13.3x, 2020 10.3x, 2021 17.9x, 2022 15.6x, 2023 16.4x, 2024 17.8x, 2025 19.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $630.15/share
+  Current $963.18 vs Updated EPP $630.15:  +53%  ⚠ far above floor — large drawdown room
+  Bear $477.71 vs Updated EPP $630.15:  -24%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 4.0       -7.6   BASE floor (vs +12 now)
+  Assets under management growth                10.0       -0.6   BASE floor (vs +11 now)
+  Expense growth less revenue                   30.0      +23.7   BASE floor (vs +6 now)
+  Advisory and administration fees               2.0      -10.0   BASE floor (vs +12 now)
+  Operating margin change                    -1530.0    -1167.6   BASE floor (vs -362 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $42.01 × (1+10.8%)² = $51.59
+  At 18x P/E (conservative):  $928.62/share
+  + Cumul. dividends (2yr):  +$42.93/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $928.62  (▼34.56 from $963.18)
+  Conservative total return:  +1% over 2yr  = +0%/yr
+
+  10.8% EPS growth is what is left once the premium multiple (22.9x)
+  mean-reverts to 18x. Breakeven at 18x needs FY2027E EPS of $51.12,
+  i.e. 10.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $752.30  –  $1,084.22  (at 64th pct of range)
+  Annual dividend:      $20.84/share  (yield 2.2%)
+  Realized vol:         26% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.04
+  1-sigma range (1yr):  $711.79  –  $1,214.57  ($963.18 ± 26%)
+  2-sigma range (1yr):  $460.40  –  $1,465.96
+  ────────────────────────────────────────────────────────────
+  Bear $477.71 requires:  ~1.9σ price move  (unusual — requires fundamental break)
+  A broker whose earnings follow markets and rates: the stock is +27% off its May
+  low (52 weeks) while revenue went from +22.6% (Q4 2024) to +11.6% YoY (Q1 2025), -7.1% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR       32.72   14.6x  $ 477.71    17.6%      2.7%   +14.9pp  EPS -11.8%/yr (worst year FY15-FY24, capped at 0%); P/E to its 10th pct
+  BASE       53.47   18.5x  $ 989.19    61.5%      9.3%   +52.1pp  EPS +12.8%/yr (quarterly revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL       53.47   20.5x  $1,096.13    17.6%     32.5%   -14.9pp  EPS +12.8%/yr (FY15-FY24 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      63.94   22.9x  $1,464.23     3.3%     55.5%   -52.1pp  EPS +23.4%/yr (best 2-yr run FY15-FY24, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $933.76  /  Market EV: $1,273.82  /  Current: $963.18
+  Conservative EV (2yr, ④): $928.62 + $42.93 divs = $971.55 total value
+  Downside (→ Bear $477.71): 50.4%   Upside (→ Bull $1096.13): 13.8%   Ratio B 3.65x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $963.18 the market needs $1,273.81 in two years —
+  above the BULL case. That is a market composite of 3.41 against a model
+  read of 1.98: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       3.65x     +53%    -1.43  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.62x     +53%    -0.96  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)    19.80x     +53%    -1.79  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          2.84x     +53%    -1.32  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                          4.98x     +53%    -1.54  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             3.65x     +53%    -1.13  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 3.65x     +27%    -1.33  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    3.65x     +53%    -1.11  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next reported quarter — revenue against the Q1 2025 reported revenue growth: +11.6% YoY
+  (2) Client assets — $11,583.9B at the end of Q1 2025 (+10.6% YoY): asset-based revenue follows them
+  (3) Numerical guide — unavailable from the collected filing inventory.
+  (4) Advisory and administration fees — compare the next disclosed period.
+  (5) Capital at 23x — Last documented quarterly cash dividend annualizes to $20.84 per share.
+  ✕ AVOID  |  EPP floor $630.15  |  ADD below ~$840.81  |  TRIM above $1,096.13
+════════════════════════════════════════════════════════════════════════
+

@@ -1,0 +1,190 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "BLK",
+ "company": "BlackRock, Inc.",
+ "as_of": "2008-02-08",
+ "price_date": "2008-02-08",
+ "price": 204.9,
+ "methodology": "house v2, retro method r2. Reduced-data draft. 10-K/10-Q filing inventory only.",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "theme_watch": [],
+  "evidence": [],
+  "why": "The annual business overview describes diversified products and clients with recurring management fees. The era taxonomy supplies no active disruption theme for this business."
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "The annual business overview describes diversified products and clients with recurring management fees. The era taxonomy supplies no active disruption theme for this business.. durable franchise (obsolescence risk 2/5); price fair; Ratio B 0.08x; +141% to EPP floor; model-vs-market gap +2.36; conservative 2yr +588%.",
+  "theme": null
+ },
+ "legacy_signal_short": "BUY",
+ "legacy_signal": "◉ BUY",
+ "metrics": {
+  "ratio_b": 0.08,
+  "ratio_b_fmt": "0.08x",
+  "epp": 85.14,
+  "epp_gap_pct": 140.7,
+  "epp_adj": -0.2,
+  "proxy_composite": 3.5,
+  "sca": 0.1,
+  "adj_composite": 3.4,
+  "market_composite": 1.04,
+  "adj_gap": 2.36,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 587.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 3.27,
+    "pe": 19.4,
+    "price": 63.44,
+    "desc": "EPS -8.1%/yr (worst year FY01-FY06, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 59.09,
+    "pe": 24.9,
+    "price": 1471.34,
+    "desc": "EPS +290.8%/yr (quarterly revenue YoY + margin + buyback); P/E at its 7.1-yr median"
+   },
+   "BULL": {
+    "eps": 59.09,
+    "pe": 35.1,
+    "price": 2074.06,
+    "desc": "EPS +290.8%/yr (FY01-FY06 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 59.09,
+    "pe": 40.9,
+    "price": 2416.78,
+    "desc": "EPS +290.8%/yr (best 2-yr run FY01-FY06, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 2.36,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 587.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.06,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 2.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 587.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 0.11,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 2.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 587.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.07,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 2.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 587.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 2.4,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 587.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 2.66,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 587.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 111.8,
+   "adj_gap": 2.36,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 587.8,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.08,
+   "epp_gap_pct": 140.7,
+   "adj_gap": 2.36,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 587.8,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR"
+ ],
+ "summary": "BLK (retrospective, 2008-02-08) ◉ BUY — Ratio B 0.08x (69.0% downside to Bear $63.44 / +912.2% upside to Bull $2074.06) | Adj composite 3.40 vs market 1.04: gap +2.36 [UNDERVALUED] | +141% above the EPP floor $85.14 (22x FY07E $3.87) | Conservative 2-yr case: +587.8% total (+293.9%/yr) | At 52.9x FY07E the 15% hurdle price $270.98 sits at or below the BASE case; revenue +301.8% YoY in Q3 2007, forward revenues +301.8% (Q3 2007 reported revenue growth); no disruption theme has contemporary evidence in the available filings.",
+ "sources": [
+  {
+   "id": "BLK-2007-03-13",
+   "published": "2007-03-14",
+   "filing_date": "2007-03-13",
+   "title": "BlackRock Form 10-K, filed 2007-03-13",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10k/0001364742/0001364742_2007-03-13.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet"
+  },
+  {
+   "id": "BLK-2007-11-08",
+   "published": "2007-11-09",
+   "filing_date": "2007-11-08",
+   "title": "BlackRock Form 10-Q, filed 2007-11-08",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2007-11-08.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet"
+  },
+  {
+   "id": "BLK-2007-08-10",
+   "published": "2007-08-13",
+   "filing_date": "2007-08-10",
+   "title": "BlackRock Form 10-Q, filed 2007-08-10",
+   "url": "https://github.com/mrafayaleem/equity-portfolio-prediction/blob/99c174c9aa57664f99d25ab067eeb605cf04dc76/data/scraped_10q/0001364742/0001364742_2007-08-10.html",
+   "supports": "As-filed financial rows, as detailed in the fact sheet"
+  },
+  {
+   "id": "BLK-market",
+   "published": "2008-02-08",
+   "title": "Yahoo Finance BLK and S&P 500 daily prices",
+   "url": "https://finance.yahoo.com/quote/BLK/history/",
+   "supports": "As-traded close, market statistics and P/E window through the as-of date"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-09"
+}

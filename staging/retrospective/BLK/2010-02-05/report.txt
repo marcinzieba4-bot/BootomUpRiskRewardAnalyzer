@@ -1,0 +1,148 @@
+
+════════════════════════════════════════════════════════════════════════
+  BLK  ·  BlackRock, Inc.  ·  $208.79  ·  RETROSPECTIVE as of 2010-02-05
+  Signal: ✕ AVOID   Ratio B: 1.90x   Adj gap: -1.30  [OVERVALUED]
+  Point-in-time: 6 sources, latest published 2010-02-05; latest print Q3 2009 (2009-11-09)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2009E revenue, USD bn  →  FY2011E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2009E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Advisory/admin fees           $  3.83  $ 3.83  $ 7.28    +0.00    +3.45
+    new in FY2008, no prior-year revenue
+  Other revenue                 $  0.57  $ 0.57  $ 1.08    +0.00    +0.51
+    new in FY2008, no prior-year revenue
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $  4.40  $ 4.40  $ 8.36    +0.00    +3.96
+  FY2009E = FY08 $5.064B × (1 − 13.2%: latest available reported quarter revenue growth, applied to the full year); split pro rata to FY2008 stated line items; other is the residual
+  Q3 2009 (2009-11-09): revenue $1.140B -13.2% YoY (+10.8% QoQ); assets under management $1,434.8B +14.0%; advisory and administration fees $0.962B -15.5%;
+  operating expenses -8.8%; operating margin 31.32% (-326.2bp); EPS $2.27 vs $1.59
+  As-filed financial rows. Earlier 8-K publication time and interim news remain unverified.
+  No numerical guide observed in the available 10-K/10-Q inventory. Earnings 8-Ks were unavailable.
+
+  FY2009E EPS check:  $4.400B × 31.5% operating × (1−38.1%) ÷ 0.136B  =  $6.31  (FY2008 diluted GAAP. No numerical guide observed in available filings.)
+  FY2011E BEAR check: $4.400B × 31.5% ÷ 0.183B  =  $4.68  (scenario $3.64)
+  FY2011E BULL check: $8.360B × 31.9% ÷ 0.183B  =  $9.01  (scenario $8.51)
+  Every 1pp of operating margin ≈ $0.200 EPS ≈ $4.83/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                        -14.0%     ≥4.0%    ≥21.0%    ≥76.0%    -13.2%  ⚠ BEAR  █░░░
+  Assets under management growth         +7.0%    ≥10.0%    ≥14.0%   ≥148.0%    +14.0%  ▲ BULL  ███░
+  Expense growth less revenue          +61.0pp   ≤30.0pp   ≤-1.0pp  ≤-12.0pp    +4.3pp  ◦ BASE  ██░░
+  Advisory and administration fees      -37.0%     ≥2.0%    ≥40.0%    ≥81.0%    -15.5%  ⚠ BEAR  █░░░
+  Operating margin change             -3150.0bp  ≥-1530.0bp   ≥90.0bp  ≥570.0bp  -326.2bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.85 / 4.00
+  Market composite:   2.95 / 4.00  (back-solved from $208.79 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.10  →  Adj composite 1.65  →  Gap -1.30  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: multiple products and distribution channels as described in the annual filing.  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 35.3x FY09E vs a 24.1x 9.1-yr median (85th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: Q3 2009 reported revenue growth -13.2% vs a 21.2% 7-yr median  (-0.50 × 20%  =  -0.100)
+    +  Assets under management $1,434.8B, operating margin 31.3%.  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        -13.2%    -14.0%   -0.8%  Asset-based fees fall with markets an…
+  Assets under management growth        +14.0%     +7.0%   -7.0%  Assets under management shrink with m…
+  Expense growth less revenue           +4.3pp   +61.0pp  +56.7pp  Operating expenses do not fall with r…
+  Advisory and administration fees      -15.5%    -37.0%  -21.5%  Advisory and administration fees decline
+  Operating margin change             -326.2bp  -3150.0bp  -2823.8bp  Operating expenses outrun revenue
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live in-scope theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$87.45  (model)  /  $70.25 (defined)
+  Bear probability (proxy model):  26.1%
+
+  KEY TRIGGER: revenue went from -25.8% (Q2 2009) to -13.2% YoY (Q3 2009), +10.8% on the quarter before;
+  the bear case needs assets under management (+14.0% YoY now) shrinking further
+  and advisory fees (-15.5% YoY) falling with them. The bear needs lower assets and weaker fee revenue to reach total revenue.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $5.91  (FY2008 diluted GAAP. No numerical guide observed in available filings.)
+  Min viable P/E at panic:          19x  [median of calendar-year P/E lows: 2001 19.3x, 2002 16.8x, 2003 16.9x, 2004 24.9x, 2005 20.0x, 2006 27.9x, 2007 19.2x, 2008 16.7x, 2009 15.3x, 2010 35.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $112.29/share
+  Current $208.79 vs Updated EPP $112.29:  +86%  ⚠ far above floor — large drawdown room
+  Bear $70.25 vs Updated EPP $112.29:  -37%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                 4.0      +17.2   BASE floor (vs -13 now)
+  Assets under management growth                10.0       -4.0   BASE floor (vs +14 now)
+  Expense growth less revenue                   30.0      +25.7   BASE floor (vs +4 now)
+  Advisory and administration fees               2.0      +17.5   BASE floor (vs -16 now)
+  Operating margin change                    -1530.0    -1203.8   BASE floor (vs -326 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $5.91 × (1+0.0%)² = $5.91
+  At 24x P/E (conservative):  $141.84/share
+  + Cumul. dividends (2yr):  +$6.43/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $141.84  (▼66.95 from $208.79)
+  Conservative total return:  -29% over 2yr  = -14%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (35.3x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2011E EPS of $8.43,
+  i.e. 19.4%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $88.91  –  $243.80  (at 77th pct of range)
+  Annual dividend:      $3.12/share  (yield 1.5%)
+  Realized vol:         50% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.56
+  1-sigma range (1yr):  $103.98  –  $313.60  ($208.79 ± 50%)
+  2-sigma range (1yr):  $-0.84  –  $418.42
+  ────────────────────────────────────────────────────────────
+  Bear $70.25 requires:  ~1.3σ price move  (within normal vol range)
+  A broker whose earnings follow markets and rates: the stock is +131% off its March
+  low (52 weeks) while revenue went from -25.8% (Q2 2009) to -13.2% YoY (Q3 2009), +10.8% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        3.64   19.3x  $  70.25    26.1%      4.7%   +21.3pp  EPS -21.5%/yr (worst year FY01-FY08, capped at 0%); P/E to its 10th pct
+  BASE        2.96   24.1x  $  71.34    55.2%     16.5%   +38.7pp  EPS -29.3%/yr (quarterly revenue YoY + margin + buyback); P/E at its 9.1-yr median
+  BULL        8.51   33.1x  $ 281.68    15.8%     57.6%   -41.8pp  EPS +20.0%/yr (FY01-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      12.71   36.7x  $ 466.46     3.0%     21.2%   -18.2pp  EPS +46.7%/yr (best 2-yr run FY01-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $116.09  /  Market EV: $276.13  /  Current: $208.79
+  Conservative EV (2yr, ④): $141.84 + $6.43 divs = $148.27 total value
+  Downside (→ Bear $70.25): 66.4%   Upside (→ Bull $281.68): 34.9%   Ratio B 1.90x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $208.79 the market needs $276.12 in two years —
+  between the BASE and BULL cases. That is a market composite of 2.95 against a model
+  read of 1.65: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.90x     +86%    -1.30  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.27x     +86%    -1.04  OVERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +86%    -1.61  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.68x     +86%    -1.24  OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.18x     +86%    -1.36  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.90x     +86%    -1.00  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.90x     +61%    -1.30  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.90x     +86%    -1.09  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Next reported quarter — revenue against the Q3 2009 reported revenue growth: -13.2% YoY
+  (2) Client assets — $1,434.8B at the end of Q3 2009 (+14.0% YoY): asset-based revenue follows them
+  (3) Numerical guide — unavailable from the collected filing inventory.
+  (4) Advisory and administration fees — compare the next disclosed period.
+  (5) Capital at 35x — Last documented quarterly cash dividend annualizes to $3.12 per share.
+  ✕ AVOID  |  EPP floor $112.29  |  ADD below ~$60.64  |  TRIM above $281.68
+════════════════════════════════════════════════════════════════════════
+
