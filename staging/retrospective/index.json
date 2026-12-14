@@ -804739,7 +804739,20 @@
    "cons_return_2yr": -2.6,
    "path": "staging/retrospective/KKR/2011-02-24",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -26.5,
+    "tr_1y": -5.5,
+    "tr_2y": 19.8,
+    "tr_3y": 66.5,
+    "excess_6m": -17.6,
+    "excess_1y": -12.1,
+    "excess_2y": -0.6,
+    "excess_3y": 18.3,
+    "avg_m12_m24": -14.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -804758,7 +804771,20 @@
    "cons_return_2yr": -8.0,
    "path": "staging/retrospective/KKR/2011-03-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -32.9,
+    "tr_1y": -17.1,
+    "tr_2y": 15.6,
+    "tr_3y": 55.4,
+    "excess_6m": -22.8,
+    "excess_1y": -22.7,
+    "excess_2y": -4.1,
+    "excess_3y": 7.0,
+    "avg_m12_m24": -18.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -804777,7 +804803,20 @@
    "cons_return_2yr": -6.6,
    "path": "staging/retrospective/KKR/2011-03-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -35.7,
+    "tr_1y": -13.8,
+    "tr_2y": 21.7,
+    "tr_3y": 58.4,
+    "excess_6m": -25.2,
+    "excess_1y": -21.0,
+    "excess_2y": -1.9,
+    "excess_3y": 8.4,
+    "avg_m12_m24": -16.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -804796,7 +804835,20 @@
    "cons_return_2yr": -0.1,
    "path": "staging/retrospective/KKR/2011-03-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -23.5,
+    "tr_1y": -7.4,
+    "tr_2y": 30.8,
+    "tr_3y": 64.4,
+    "excess_6m": -19.6,
+    "excess_1y": -19.3,
+    "excess_2y": 4.9,
+    "excess_3y": 10.9,
+    "avg_m12_m24": -10.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -804815,7 +804867,20 @@
    "cons_return_2yr": -8.9,
    "path": "staging/retrospective/KKR/2011-03-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -39.2,
+    "tr_1y": -14.5,
+    "tr_2y": 13.6,
+    "tr_3y": 46.0,
+    "excess_6m": -26.6,
+    "excess_1y": -22.9,
+    "excess_2y": -8.8,
+    "excess_3y": -3.0,
+    "avg_m12_m24": -17.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -804834,7 +804899,20 @@
    "cons_return_2yr": -3.8,
    "path": "staging/retrospective/KKR/2011-04-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -36.6,
+    "tr_1y": -7.9,
+    "tr_2y": 26.3,
+    "tr_3y": 58.2,
+    "excess_6m": -22.5,
+    "excess_1y": -15.7,
+    "excess_2y": 4.7,
+    "excess_3y": 9.8,
+    "avg_m12_m24": -12.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -804853,7 +804931,20 @@
    "cons_return_2yr": 4.9,
    "path": "staging/retrospective/KKR/2011-04-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -38.4,
+    "tr_1y": -11.3,
+    "tr_2y": 22.9,
+    "tr_3y": 48.5,
+    "excess_6m": -26.4,
+    "excess_1y": -18.5,
+    "excess_2y": 1.0,
+    "excess_3y": 2.2,
+    "avg_m12_m24": -14.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -804872,7 +804963,20 @@
    "cons_return_2yr": 0.1,
    "path": "staging/retrospective/KKR/2011-04-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -29.4,
+    "tr_1y": -18.1,
+    "tr_2y": 17.0,
+    "tr_3y": 39.8,
+    "excess_6m": -23.1,
+    "excess_1y": -23.9,
+    "excess_2y": -4.9,
+    "excess_3y": -6.8,
+    "avg_m12_m24": -17.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -804891,7 +804995,20 @@
    "cons_return_2yr": 0.2,
    "path": "staging/retrospective/KKR/2011-04-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -30.1,
+    "tr_1y": -18.6,
+    "tr_2y": 16.5,
+    "tr_3y": 45.9,
+    "excess_6m": -23.8,
+    "excess_1y": -23.6,
+    "excess_2y": -4.1,
+    "excess_3y": -0.9,
+    "avg_m12_m24": -17.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -804910,7 +805027,20 @@
    "cons_return_2yr": -3.8,
    "path": "staging/retrospective/KKR/2011-04-29",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -24.3,
+    "tr_1y": -20.1,
+    "tr_2y": 21.2,
+    "tr_3y": 40.3,
+    "excess_6m": -19.5,
+    "excess_1y": -25.0,
+    "excess_2y": 0.2,
+    "excess_3y": -4.1,
+    "avg_m12_m24": -19.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -804929,7 +805059,20 @@
    "cons_return_2yr": 254.6,
    "path": "staging/retrospective/KKR/2011-05-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -21.6,
+    "tr_1y": -20.7,
+    "tr_2y": 30.3,
+    "tr_3y": 49.2,
+    "excess_6m": -16.4,
+    "excess_1y": -25.2,
+    "excess_2y": 5.2,
+    "excess_3y": 1.3,
+    "avg_m12_m24": -12.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -804948,7 +805091,20 @@
    "cons_return_2yr": 258.9,
    "path": "staging/retrospective/KKR/2011-05-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -20.6,
+    "tr_1y": -22.6,
+    "tr_2y": 28.4,
+    "tr_3y": 53.6,
+    "excess_6m": -16.1,
+    "excess_1y": -25.7,
+    "excess_2y": 2.1,
+    "excess_3y": 5.0,
+    "avg_m12_m24": -10.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -804967,7 +805123,20 @@
    "cons_return_2yr": 265.4,
    "path": "staging/retrospective/KKR/2011-05-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -27.9,
+    "tr_1y": -31.2,
+    "tr_2y": 34.2,
+    "tr_3y": 54.3,
+    "excess_6m": -20.1,
+    "excess_1y": -30.3,
+    "excess_2y": 4.9,
+    "excess_3y": 7.0,
+    "avg_m12_m24": -8.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -804986,7 +805155,20 @@
    "cons_return_2yr": 265.6,
    "path": "staging/retrospective/KKR/2011-05-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -34.0,
+    "tr_1y": -27.7,
+    "tr_2y": 29.6,
+    "tr_3y": 54.7,
+    "excess_6m": -22.1,
+    "excess_1y": -28.6,
+    "excess_2y": 1.4,
+    "excess_3y": 4.3,
+    "avg_m12_m24": -7.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805005,7 +805187,20 @@
    "cons_return_2yr": 269.9,
    "path": "staging/retrospective/KKR/2011-06-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -21.3,
+    "tr_1y": -26.6,
+    "tr_2y": 24.5,
+    "tr_3y": 59.2,
+    "excess_6m": -18.0,
+    "excess_1y": -26.9,
+    "excess_2y": -6.0,
+    "excess_3y": 4.2,
+    "avg_m12_m24": -5.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -805024,7 +805219,20 @@
    "cons_return_2yr": 293.1,
    "path": "staging/retrospective/KKR/2011-06-10",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.5,
+    "tr_1y": -20.5,
+    "tr_2y": 34.5,
+    "tr_3y": 74.0,
+    "excess_6m": -17.2,
+    "excess_1y": -26.9,
+    "excess_2y": 0.8,
+    "excess_3y": 13.4,
+    "avg_m12_m24": 1.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805043,7 +805251,20 @@
    "cons_return_2yr": 302.0,
    "path": "staging/retrospective/KKR/2011-06-17",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.1,
+    "tr_1y": -18.4,
+    "tr_2y": 38.7,
+    "tr_3y": 77.1,
+    "excess_6m": -13.9,
+    "excess_1y": -26.1,
+    "excess_2y": 5.1,
+    "excess_3y": 17.0,
+    "avg_m12_m24": 4.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805062,7 +805283,20 @@
    "cons_return_2yr": 345.4,
    "path": "staging/retrospective/KKR/2011-06-24",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -15.0,
+    "tr_1y": -15.7,
+    "tr_2y": 25.8,
+    "tr_3y": 72.3,
+    "excess_6m": -15.8,
+    "excess_1y": -23.1,
+    "excess_2y": -2.8,
+    "excess_3y": 11.2,
+    "avg_m12_m24": 4.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -805081,7 +805315,20 @@
    "cons_return_2yr": 323.6,
    "path": "staging/retrospective/KKR/2011-07-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -21.3,
+    "tr_1y": -18.1,
+    "tr_2y": 31.4,
+    "tr_3y": 69.4,
+    "excess_6m": -16.1,
+    "excess_1y": -21.7,
+    "excess_2y": 6.4,
+    "excess_3y": 15.1,
+    "avg_m12_m24": 0.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805100,7 +805347,20 @@
    "cons_return_2yr": 349.1,
    "path": "staging/retrospective/KKR/2011-07-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -12.9,
+    "tr_1y": -11.0,
+    "tr_2y": 40.5,
+    "tr_3y": 80.0,
+    "excess_6m": -9.0,
+    "excess_1y": -13.8,
+    "excess_2y": 14.0,
+    "excess_3y": 26.9,
+    "avg_m12_m24": 6.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805119,7 +805379,20 @@
    "cons_return_2yr": 348.8,
    "path": "staging/retrospective/KKR/2011-07-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -8.7,
+    "tr_1y": -11.8,
+    "tr_2y": 44.2,
+    "tr_3y": 83.3,
+    "excess_6m": -7.6,
+    "excess_1y": -17.0,
+    "excess_2y": 11.9,
+    "excess_3y": 26.2,
+    "avg_m12_m24": 7.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805138,7 +805411,20 @@
    "cons_return_2yr": 336.3,
    "path": "staging/retrospective/KKR/2011-07-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.1,
+    "tr_1y": -8.8,
+    "tr_2y": 45.7,
+    "tr_3y": 79.2,
+    "excess_6m": -10.1,
+    "excess_1y": -12.2,
+    "excess_2y": 15.3,
+    "excess_3y": 24.8,
+    "avg_m12_m24": 5.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805157,7 +805443,20 @@
    "cons_return_2yr": 379.2,
    "path": "staging/retrospective/KKR/2011-07-29",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -4.2,
+    "tr_1y": 2.1,
+    "tr_2y": 55.6,
+    "tr_3y": 92.3,
+    "excess_6m": -7.2,
+    "excess_1y": -7.2,
+    "excess_2y": 20.5,
+    "excess_3y": 32.6,
+    "avg_m12_m24": 16.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805176,7 +805475,20 @@
    "cons_return_2yr": 112.4,
    "path": "staging/retrospective/KKR/2011-08-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.2,
+    "tr_1y": 17.6,
+    "tr_2y": 83.9,
+    "tr_3y": 116.3,
+    "excess_6m": 4.1,
+    "excess_1y": -0.5,
+    "excess_2y": 36.7,
+    "excess_3y": 47.1,
+    "avg_m12_m24": 36.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805195,7 +805507,20 @@
    "cons_return_2yr": 142.0,
    "path": "staging/retrospective/KKR/2011-08-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.3,
+    "tr_1y": 35.2,
+    "tr_2y": 105.4,
+    "tr_3y": 145.7,
+    "excess_6m": 22.4,
+    "excess_1y": 13.7,
+    "excess_2y": 57.2,
+    "excess_3y": 73.7,
+    "avg_m12_m24": 57.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805214,7 +805539,20 @@
    "cons_return_2yr": 141.3,
    "path": "staging/retrospective/KKR/2011-08-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.1,
+    "tr_1y": 37.3,
+    "tr_2y": 97.3,
+    "tr_3y": 144.6,
+    "excess_6m": 17.7,
+    "excess_1y": 8.7,
+    "excess_2y": 45.7,
+    "excess_3y": 59.9,
+    "avg_m12_m24": 57.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805233,7 +805571,20 @@
    "cons_return_2yr": 120.8,
    "path": "staging/retrospective/KKR/2011-08-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.3,
+    "tr_1y": 22.8,
+    "tr_2y": 77.4,
+    "tr_3y": 125.0,
+    "excess_6m": 8.0,
+    "excess_1y": 0.6,
+    "excess_2y": 31.5,
+    "excess_3y": 47.1,
+    "avg_m12_m24": 45.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805252,7 +805603,20 @@
    "cons_return_2yr": 131.7,
    "path": "staging/retrospective/KKR/2011-09-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.3,
+    "tr_1y": 29.5,
+    "tr_2y": 85.8,
+    "tr_3y": 137.9,
+    "excess_6m": 6.6,
+    "excess_1y": 7.5,
+    "excess_2y": 41.8,
+    "excess_3y": 59.5,
+    "avg_m12_m24": 52.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805271,7 +805635,20 @@
    "cons_return_2yr": 119.6,
    "path": "staging/retrospective/KKR/2011-09-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.1,
+    "tr_1y": 38.5,
+    "tr_2y": 103.4,
+    "tr_3y": 145.4,
+    "excess_6m": 15.2,
+    "excess_1y": 11.6,
+    "excess_2y": 53.6,
+    "excess_3y": 65.2,
+    "avg_m12_m24": 63.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805290,7 +805667,20 @@
    "cons_return_2yr": 96.8,
    "path": "staging/retrospective/KKR/2011-09-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.6,
+    "tr_1y": 32.2,
+    "tr_2y": 86.2,
+    "tr_3y": 121.2,
+    "excess_6m": 5.0,
+    "excess_1y": 9.3,
+    "excess_2y": 41.6,
+    "excess_3y": 48.8,
+    "avg_m12_m24": 47.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805309,7 +805699,20 @@
    "cons_return_2yr": 126.6,
    "path": "staging/retrospective/KKR/2011-09-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 41.8,
+    "tr_1y": 48.9,
+    "tr_2y": 108.5,
+    "tr_3y": 147.6,
+    "excess_6m": 17.6,
+    "excess_1y": 17.9,
+    "excess_2y": 53.3,
+    "excess_3y": 64.4,
+    "avg_m12_m24": 70.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805328,7 +805731,20 @@
    "cons_return_2yr": 129.5,
    "path": "staging/retrospective/KKR/2011-09-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 46.6,
+    "tr_1y": 52.0,
+    "tr_2y": 120.3,
+    "tr_3y": 154.2,
+    "excess_6m": 21.0,
+    "excess_1y": 22.3,
+    "excess_2y": 66.3,
+    "excess_3y": 71.3,
+    "avg_m12_m24": 73.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805347,7 +805763,20 @@
    "cons_return_2yr": 129.5,
    "path": "staging/retrospective/KKR/2011-10-07",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 45.3,
+    "tr_1y": 49.4,
+    "tr_2y": 121.5,
+    "tr_3y": 146.7,
+    "excess_6m": 23.3,
+    "excess_1y": 20.7,
+    "excess_2y": 71.4,
+    "excess_3y": 71.1,
+    "avg_m12_m24": 74.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805366,7 +805795,20 @@
    "cons_return_2yr": 90.2,
    "path": "staging/retrospective/KKR/2011-10-14",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.4,
+    "tr_1y": 24.7,
+    "tr_2y": 84.3,
+    "tr_3y": 92.0,
+    "excess_6m": 3.4,
+    "excess_1y": 5.8,
+    "excess_2y": 39.7,
+    "excess_3y": 30.7,
+    "avg_m12_m24": 45.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805385,7 +805827,20 @@
    "cons_return_2yr": 92.5,
    "path": "staging/retrospective/KKR/2011-10-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.0,
+    "tr_1y": 27.0,
+    "tr_2y": 103.9,
+    "tr_3y": 109.8,
+    "excess_6m": 4.6,
+    "excess_1y": 9.1,
+    "excess_2y": 58.2,
+    "excess_3y": 45.3,
+    "avg_m12_m24": 48.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805404,7 +805859,20 @@
    "cons_return_2yr": 70.1,
    "path": "staging/retrospective/KKR/2011-10-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.6,
+    "tr_1y": 10.0,
+    "tr_2y": 85.7,
+    "tr_3y": 90.7,
+    "excess_6m": -4.6,
+    "excess_1y": -2.1,
+    "excess_2y": 43.9,
+    "excess_3y": 28.7,
+    "avg_m12_m24": 32.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805423,7 +805891,20 @@
    "cons_return_2yr": 181.8,
    "path": "staging/retrospective/KKR/2011-11-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.2,
+    "tr_1y": 19.7,
+    "tr_2y": 88.1,
+    "tr_3y": 91.1,
+    "excess_6m": -9.1,
+    "excess_1y": 4.7,
+    "excess_2y": 42.2,
+    "excess_3y": 23.0,
+    "avg_m12_m24": 38.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805442,7 +805923,20 @@
    "cons_return_2yr": 179.5,
    "path": "staging/retrospective/KKR/2011-11-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.5,
+    "tr_1y": 11.9,
+    "tr_2y": 86.8,
+    "tr_3y": 92.6,
+    "excess_6m": -10.7,
+    "excess_1y": 0.6,
+    "excess_2y": 41.9,
+    "excess_3y": 23.6,
+    "avg_m12_m24": 38.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805461,7 +805955,20 @@
    "cons_return_2yr": 213.9,
    "path": "staging/retrospective/KKR/2011-11-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -4.7,
+    "tr_1y": 21.8,
+    "tr_2y": 107.8,
+    "tr_3y": 123.9,
+    "excess_6m": -12.2,
+    "excess_1y": 7.7,
+    "excess_2y": 55.6,
+    "excess_3y": 47.2,
+    "avg_m12_m24": 57.0,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805480,7 +805987,20 @@
    "cons_return_2yr": 243.6,
    "path": "staging/retrospective/KKR/2011-11-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.7,
+    "tr_1y": 34.8,
+    "tr_2y": 135.9,
+    "tr_3y": 141.8,
+    "excess_6m": -5.0,
+    "excess_1y": 10.9,
+    "excess_2y": 75.3,
+    "excess_3y": 55.3,
+    "avg_m12_m24": 73.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805499,7 +806019,20 @@
    "cons_return_2yr": 190.9,
    "path": "staging/retrospective/KKR/2011-12-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.8,
+    "tr_1y": 11.4,
+    "tr_2y": 101.3,
+    "tr_3y": 99.9,
+    "excess_6m": -10.5,
+    "excess_1y": -4.8,
+    "excess_2y": 51.7,
+    "excess_3y": 26.1,
+    "avg_m12_m24": 48.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805518,7 +806051,20 @@
    "cons_return_2yr": 194.7,
    "path": "staging/retrospective/KKR/2011-12-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.7,
+    "tr_1y": 15.1,
+    "tr_2y": 104.6,
+    "tr_3y": 106.2,
+    "excess_6m": -10.4,
+    "excess_1y": -0.2,
+    "excess_2y": 55.8,
+    "excess_3y": 34.5,
+    "avg_m12_m24": 51.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805537,7 +806083,20 @@
    "cons_return_2yr": 200.0,
    "path": "staging/retrospective/KKR/2011-12-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.7,
+    "tr_1y": 15.7,
+    "tr_2y": 116.9,
+    "tr_3y": 107.2,
+    "excess_6m": -13.0,
+    "excess_1y": -2.9,
+    "excess_2y": 65.0,
+    "excess_3y": 36.9,
+    "avg_m12_m24": 56.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805556,7 +806115,20 @@
    "cons_return_2yr": 189.1,
    "path": "staging/retrospective/KKR/2011-12-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.8,
+    "tr_1y": 16.9,
+    "tr_2y": 103.4,
+    "tr_3y": 107.8,
+    "excess_6m": -7.5,
+    "excess_1y": 1.5,
+    "excess_2y": 53.9,
+    "excess_3y": 35.3,
+    "avg_m12_m24": 51.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805575,7 +806147,20 @@
    "cons_return_2yr": 197.0,
    "path": "staging/retrospective/KKR/2011-12-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.1,
+    "tr_1y": 21.1,
+    "tr_2y": 106.2,
+    "tr_3y": 116.1,
+    "excess_6m": -5.4,
+    "excess_1y": 7.1,
+    "excess_2y": 54.6,
+    "excess_3y": 42.4,
+    "avg_m12_m24": 57.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805594,7 +806179,20 @@
    "cons_return_2yr": 184.3,
    "path": "staging/retrospective/KKR/2012-01-06",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.2,
+    "tr_1y": 21.9,
+    "tr_2y": 107.8,
+    "tr_3y": 106.0,
+    "excess_6m": -4.9,
+    "excess_1y": 4.8,
+    "excess_2y": 60.0,
+    "excess_3y": 41.4,
+    "avg_m12_m24": 51.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805613,7 +806211,20 @@
    "cons_return_2yr": 170.8,
    "path": "staging/retrospective/KKR/2012-01-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.5,
+    "tr_1y": 19.5,
+    "tr_2y": 98.1,
+    "tr_3y": 100.5,
+    "excess_6m": -9.9,
+    "excess_1y": 3.0,
+    "excess_2y": 52.1,
+    "excess_3y": 35.7,
+    "avg_m12_m24": 45.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805632,7 +806243,20 @@
    "cons_return_2yr": 170.2,
    "path": "staging/retrospective/KKR/2012-01-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.6,
+    "tr_1y": 26.0,
+    "tr_2y": 99.9,
+    "tr_3y": 96.8,
+    "excess_6m": -1.8,
+    "excess_1y": 11.3,
+    "excess_2y": 55.8,
+    "excess_3y": 35.9,
+    "avg_m12_m24": 46.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805651,7 +806275,20 @@
    "cons_return_2yr": 175.5,
    "path": "staging/retrospective/KKR/2012-01-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.7,
+    "tr_1y": 28.3,
+    "tr_2y": 91.3,
+    "tr_3y": 110.5,
+    "excess_6m": 0.5,
+    "excess_1y": 11.9,
+    "excess_2y": 51.4,
+    "excess_3y": 48.9,
+    "avg_m12_m24": 50.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805670,7 +806307,20 @@
    "cons_return_2yr": 162.1,
    "path": "staging/retrospective/KKR/2012-02-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.4,
+    "tr_1y": 26.1,
+    "tr_2y": 73.7,
+    "tr_3y": 98.8,
+    "excess_6m": -4.1,
+    "excess_1y": 11.3,
+    "excess_2y": 39.4,
+    "excess_3y": 38.9,
+    "avg_m12_m24": 44.1,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805689,7 +806339,20 @@
    "cons_return_2yr": 70.9,
    "path": "staging/retrospective/KKR/2012-02-10",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -1.5,
+    "tr_1y": 24.0,
+    "tr_2y": 78.8,
+    "tr_3y": 90.8,
+    "excess_6m": -7.3,
+    "excess_1y": 8.7,
+    "excess_2y": 40.0,
+    "excess_3y": 29.3,
+    "avg_m12_m24": 39.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -805708,7 +806371,20 @@
    "cons_return_2yr": 71.3,
    "path": "staging/retrospective/KKR/2012-02-17",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.1,
+    "tr_1y": 27.5,
+    "tr_2y": 77.2,
+    "tr_3y": 88.9,
+    "excess_6m": -7.2,
+    "excess_1y": 13.7,
+    "excess_2y": 37.6,
+    "excess_3y": 27.4,
+    "avg_m12_m24": 40.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -805727,7 +806403,20 @@
    "cons_return_2yr": 76.6,
    "path": "staging/retrospective/KKR/2012-02-24",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.0,
+    "tr_1y": 28.6,
+    "tr_2y": 81.5,
+    "tr_3y": 92.1,
+    "excess_6m": -6.3,
+    "excess_1y": 15.4,
+    "excess_2y": 41.7,
+    "excess_3y": 29.9,
+    "avg_m12_m24": 44.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805746,7 +806435,20 @@
    "cons_return_2yr": 88.2,
    "path": "staging/retrospective/KKR/2012-03-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.4,
+    "tr_1y": 40.2,
+    "tr_2y": 92.2,
+    "tr_3y": 102.0,
+    "excess_6m": 0.6,
+    "excess_1y": 27.1,
+    "excess_2y": 51.9,
+    "excess_3y": 40.1,
+    "avg_m12_m24": 53.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805765,7 +806467,20 @@
    "cons_return_2yr": 84.7,
    "path": "staging/retrospective/KKR/2012-03-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.6,
+    "tr_1y": 42.0,
+    "tr_2y": 88.6,
+    "tr_3y": 94.9,
+    "excess_6m": -3.3,
+    "excess_1y": 26.8,
+    "excess_2y": 47.1,
+    "excess_3y": 35.9,
+    "avg_m12_m24": 50.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805784,7 +806499,20 @@
    "cons_return_2yr": 84.8,
    "path": "staging/retrospective/KKR/2012-03-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.9,
+    "tr_1y": 44.7,
+    "tr_2y": 78.6,
+    "tr_3y": 91.7,
+    "excess_6m": 3.5,
+    "excess_1y": 31.3,
+    "excess_2y": 42.8,
+    "excess_3y": 36.1,
+    "avg_m12_m24": 50.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805803,7 +806531,20 @@
    "cons_return_2yr": 83.2,
    "path": "staging/retrospective/KKR/2012-03-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 5.2,
+    "tr_1y": 36.7,
+    "tr_2y": 76.5,
+    "tr_3y": 90.5,
+    "excess_6m": -0.3,
+    "excess_1y": 23.0,
+    "excess_2y": 38.4,
+    "excess_3y": 32.5,
+    "avg_m12_m24": 49.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805822,7 +806563,20 @@
    "cons_return_2yr": 80.2,
    "path": "staging/retrospective/KKR/2012-03-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.8,
+    "tr_1y": 38.5,
+    "tr_2y": 69.7,
+    "tr_3y": 84.0,
+    "excess_6m": 0.5,
+    "excess_1y": 25.0,
+    "excess_2y": 33.2,
+    "excess_3y": 28.6,
+    "avg_m12_m24": 46.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805841,7 +806595,20 @@
    "cons_return_2yr": 82.5,
    "path": "staging/retrospective/KKR/2012-04-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.9,
+    "tr_1y": 38.5,
+    "tr_2y": 78.8,
+    "tr_3y": 87.0,
+    "excess_6m": -2.7,
+    "excess_1y": 25.2,
+    "excess_2y": 40.7,
+    "excess_3y": 31.7,
+    "avg_m12_m24": 48.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805860,7 +806627,20 @@
    "cons_return_2yr": 88.9,
    "path": "staging/retrospective/KKR/2012-04-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.3,
+    "tr_1y": 46.4,
+    "tr_2y": 72.6,
+    "tr_3y": 93.0,
+    "excess_6m": 2.1,
+    "excess_1y": 28.3,
+    "excess_2y": 35.4,
+    "excess_3y": 32.8,
+    "avg_m12_m24": 54.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805879,7 +806659,20 @@
    "cons_return_2yr": 91.4,
    "path": "staging/retrospective/KKR/2012-04-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.8,
+    "tr_1y": 45.3,
+    "tr_2y": 82.3,
+    "tr_3y": 96.7,
+    "excess_6m": 3.8,
+    "excess_1y": 30.3,
+    "excess_2y": 42.3,
+    "excess_3y": 36.9,
+    "avg_m12_m24": 55.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -805898,7 +806691,20 @@
    "cons_return_2yr": 3.2,
    "path": "staging/retrospective/KKR/2012-04-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.3,
+    "tr_1y": 54.7,
+    "tr_2y": 82.8,
+    "tr_3y": 93.0,
+    "excess_6m": 2.6,
+    "excess_1y": 39.7,
+    "excess_2y": 45.4,
+    "excess_3y": 35.3,
+    "avg_m12_m24": 52.9,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -805917,7 +806723,20 @@
    "cons_return_2yr": 13.4,
    "path": "staging/retrospective/KKR/2012-05-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.1,
+    "tr_1y": 68.6,
+    "tr_2y": 94.0,
+    "tr_3y": 110.5,
+    "excess_6m": 14.7,
+    "excess_1y": 48.5,
+    "excess_2y": 51.8,
+    "excess_3y": 48.5,
+    "avg_m12_m24": 68.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -805936,7 +806755,20 @@
    "cons_return_2yr": 15.6,
    "path": "staging/retrospective/KKR/2012-05-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.3,
+    "tr_1y": 71.9,
+    "tr_2y": 96.9,
+    "tr_3y": 114.4,
+    "excess_6m": 12.3,
+    "excess_1y": 49.1,
+    "excess_2y": 53.4,
+    "excess_3y": 51.2,
+    "avg_m12_m24": 72.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -805955,7 +806787,20 @@
    "cons_return_2yr": 33.0,
    "path": "staging/retrospective/KKR/2012-05-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.0,
+    "tr_1y": 100.5,
+    "tr_2y": 128.1,
+    "tr_3y": 151.8,
+    "excess_6m": 22.8,
+    "excess_1y": 69.3,
+    "excess_2y": 78.0,
+    "excess_3y": 79.4,
+    "avg_m12_m24": 99.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -805974,7 +806819,20 @@
    "cons_return_2yr": 26.1,
    "path": "staging/retrospective/KKR/2012-05-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.8,
+    "tr_1y": 83.8,
+    "tr_2y": 121.7,
+    "tr_3y": 137.4,
+    "excess_6m": 15.6,
+    "excess_1y": 56.2,
+    "excess_2y": 72.6,
+    "excess_3y": 68.1,
+    "avg_m12_m24": 89.6,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -805993,7 +806851,20 @@
    "cons_return_2yr": 25.4,
    "path": "staging/retrospective/KKR/2012-06-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.3,
+    "tr_1y": 77.3,
+    "tr_2y": 118.3,
+    "tr_3y": 135.9,
+    "excess_6m": 8.2,
+    "excess_1y": 47.3,
+    "excess_2y": 62.8,
+    "excess_3y": 62.6,
+    "avg_m12_m24": 89.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806012,7 +806883,20 @@
    "cons_return_2yr": 22.5,
    "path": "staging/retrospective/KKR/2012-06-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.3,
+    "tr_1y": 74.5,
+    "tr_2y": 125.0,
+    "tr_3y": 132.9,
+    "excess_6m": 12.2,
+    "excess_1y": 48.2,
+    "excess_2y": 73.2,
+    "excess_3y": 68.3,
+    "avg_m12_m24": 86.3,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806031,7 +806915,20 @@
    "cons_return_2yr": 21.7,
    "path": "staging/retrospective/KKR/2012-06-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.3,
+    "tr_1y": 75.5,
+    "tr_2y": 122.8,
+    "tr_3y": 131.3,
+    "excess_6m": 11.8,
+    "excess_1y": 51.9,
+    "excess_2y": 73.6,
+    "excess_3y": 68.0,
+    "avg_m12_m24": 86.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806050,7 +806947,20 @@
    "cons_return_2yr": 15.4,
    "path": "staging/retrospective/KKR/2012-06-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.6,
+    "tr_1y": 59.0,
+    "tr_2y": 113.8,
+    "tr_3y": 121.9,
+    "excess_6m": 10.2,
+    "excess_1y": 37.4,
+    "excess_2y": 61.8,
+    "excess_3y": 54.9,
+    "avg_m12_m24": 78.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806069,7 +806979,20 @@
    "cons_return_2yr": 12.5,
    "path": "staging/retrospective/KKR/2012-06-29",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.9,
+    "tr_1y": 62.9,
+    "tr_2y": 110.2,
+    "tr_3y": 114.3,
+    "excess_6m": 12.7,
+    "excess_1y": 42.6,
+    "excess_2y": 61.3,
+    "excess_3y": 55.3,
+    "avg_m12_m24": 75.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806088,7 +807011,20 @@
    "cons_return_2yr": 9.6,
    "path": "staging/retrospective/KKR/2012-07-06",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.9,
+    "tr_1y": 57.4,
+    "tr_2y": 109.8,
+    "tr_3y": 111.5,
+    "excess_6m": 10.5,
+    "excess_1y": 34.7,
+    "excess_2y": 58.4,
+    "excess_3y": 50.8,
+    "avg_m12_m24": 71.5,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806107,7 +807043,20 @@
    "cons_return_2yr": 10.3,
    "path": "staging/retrospective/KKR/2012-07-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.7,
+    "tr_1y": 66.3,
+    "tr_2y": 110.5,
+    "tr_3y": 116.2,
+    "excess_6m": 15.0,
+    "excess_1y": 40.4,
+    "excess_2y": 60.6,
+    "excess_3y": 53.6,
+    "avg_m12_m24": 73.8,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806126,7 +807075,20 @@
    "cons_return_2yr": 3.3,
    "path": "staging/retrospective/KKR/2012-07-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.6,
+    "tr_1y": 58.9,
+    "tr_2y": 100.1,
+    "tr_3y": 104.2,
+    "excess_6m": 13.6,
+    "excess_1y": 32.5,
+    "excess_2y": 50.1,
+    "excess_3y": 40.4,
+    "avg_m12_m24": 63.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806145,7 +807107,20 @@
    "cons_return_2yr": 0.6,
    "path": "staging/retrospective/KKR/2012-07-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.9,
+    "tr_1y": 54.1,
+    "tr_2y": 93.8,
+    "tr_3y": 100.1,
+    "excess_6m": 11.3,
+    "excess_1y": 29.8,
+    "excess_2y": 46.3,
+    "excess_3y": 43.1,
+    "avg_m12_m24": 60.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806164,7 +807139,20 @@
    "cons_return_2yr": 2.7,
    "path": "staging/retrospective/KKR/2012-08-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.6,
+    "tr_1y": 59.6,
+    "tr_2y": 88.1,
+    "tr_3y": 107.9,
+    "excess_6m": 16.8,
+    "excess_1y": 34.5,
+    "excess_2y": 45.0,
+    "excess_3y": 49.5,
+    "avg_m12_m24": 64.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806183,7 +807171,20 @@
    "cons_return_2yr": 1.2,
    "path": "staging/retrospective/KKR/2012-08-10",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.0,
+    "tr_1y": 52.9,
+    "tr_2y": 84.1,
+    "tr_3y": 99.4,
+    "excess_6m": 18.0,
+    "excess_1y": 30.4,
+    "excess_2y": 42.0,
+    "excess_3y": 42.1,
+    "avg_m12_m24": 62.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806202,7 +807203,20 @@
    "cons_return_2yr": -0.3,
    "path": "staging/retrospective/KKR/2012-08-17",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.7,
+    "tr_1y": 44.7,
+    "tr_2y": 79.3,
+    "tr_3y": 88.2,
+    "excess_6m": 22.5,
+    "excess_1y": 25.7,
+    "excess_2y": 36.8,
+    "excess_3y": 32.4,
+    "avg_m12_m24": 59.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806221,7 +807235,20 @@
    "cons_return_2yr": 2.7,
    "path": "staging/retrospective/KKR/2012-08-24",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.9,
+    "tr_1y": 48.7,
+    "tr_2y": 86.2,
+    "tr_3y": 68.0,
+    "excess_6m": 23.3,
+    "excess_1y": 28.6,
+    "excess_2y": 40.5,
+    "excess_3y": 26.4,
+    "avg_m12_m24": 63.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806240,7 +807267,20 @@
    "cons_return_2yr": 2.3,
    "path": "staging/retrospective/KKR/2012-08-31",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.5,
+    "tr_1y": 45.5,
+    "tr_2y": 89.0,
+    "tr_3y": 75.6,
+    "excess_6m": 25.8,
+    "excess_1y": 27.2,
+    "excess_2y": 41.9,
+    "excess_3y": 26.7,
+    "avg_m12_m24": 63.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806259,7 +807299,20 @@
    "cons_return_2yr": 1.7,
    "path": "staging/retrospective/KKR/2012-09-07",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.6,
+    "tr_1y": 47.7,
+    "tr_2y": 82.6,
+    "tr_3y": 66.3,
+    "excess_6m": 29.1,
+    "excess_1y": 30.4,
+    "excess_2y": 38.5,
+    "excess_3y": 25.2,
+    "avg_m12_m24": 62.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806278,7 +807331,20 @@
    "cons_return_2yr": -4.5,
    "path": "staging/retrospective/KKR/2012-09-14",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.8,
+    "tr_1y": 41.3,
+    "tr_2y": 70.8,
+    "tr_3y": 53.4,
+    "excess_6m": 27.1,
+    "excess_1y": 24.0,
+    "excess_2y": 30.8,
+    "excess_3y": 12.9,
+    "avg_m12_m24": 52.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806297,7 +807363,20 @@
    "cons_return_2yr": -2.1,
    "path": "staging/retrospective/KKR/2012-09-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.7,
+    "tr_1y": 45.3,
+    "tr_2y": 73.5,
+    "tr_3y": 59.9,
+    "excess_6m": 25.7,
+    "excess_1y": 26.0,
+    "excess_2y": 31.1,
+    "excess_3y": 17.6,
+    "avg_m12_m24": 56.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806316,7 +807395,20 @@
    "cons_return_2yr": -2.7,
    "path": "staging/retrospective/KKR/2012-09-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.1,
+    "tr_1y": 49.0,
+    "tr_2y": 70.8,
+    "tr_3y": 43.2,
+    "excess_6m": 24.1,
+    "excess_1y": 29.4,
+    "excess_2y": 28.4,
+    "excess_3y": 4.8,
+    "avg_m12_m24": 55.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806335,7 +807427,20 @@
    "cons_return_2yr": -0.8,
    "path": "staging/retrospective/KKR/2012-10-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.2,
+    "tr_1y": 51.7,
+    "tr_2y": 68.9,
+    "tr_3y": 57.5,
+    "excess_6m": 27.8,
+    "excess_1y": 33.8,
+    "excess_2y": 29.6,
+    "excess_3y": 14.1,
+    "avg_m12_m24": 58.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806354,7 +807459,20 @@
    "cons_return_2yr": -1.4,
    "path": "staging/retrospective/KKR/2012-10-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.1,
+    "tr_1y": 51.4,
+    "tr_2y": 60.3,
+    "tr_3y": 57.0,
+    "excess_6m": 24.7,
+    "excess_1y": 29.9,
+    "excess_2y": 22.0,
+    "excess_3y": 8.1,
+    "avg_m12_m24": 57.3,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806373,7 +807491,20 @@
    "cons_return_2yr": -1.8,
    "path": "staging/retrospective/KKR/2012-10-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.2,
+    "tr_1y": 62.6,
+    "tr_2y": 58.9,
+    "tr_3y": 48.5,
+    "excess_6m": 24.5,
+    "excess_1y": 38.6,
+    "excess_2y": 22.6,
+    "excess_3y": -1.1,
+    "avg_m12_m24": 56.0,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806392,7 +807523,20 @@
    "cons_return_2yr": 7.4,
    "path": "staging/retrospective/KKR/2012-10-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 49.2,
+    "tr_1y": 71.5,
+    "tr_2y": 76.0,
+    "tr_3y": 55.3,
+    "excess_6m": 36.0,
+    "excess_1y": 44.6,
+    "excess_2y": 32.0,
+    "excess_3y": 0.9,
+    "avg_m12_m24": 59.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806411,7 +807555,20 @@
    "cons_return_2yr": 3.9,
    "path": "staging/retrospective/KKR/2012-11-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.8,
+    "tr_1y": 57.9,
+    "tr_2y": 65.3,
+    "tr_3y": 52.2,
+    "excess_6m": 26.7,
+    "excess_1y": 31.0,
+    "excess_2y": 17.9,
+    "excess_3y": -4.3,
+    "avg_m12_m24": 53.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806430,7 +807587,20 @@
    "cons_return_2yr": 10.0,
    "path": "staging/retrospective/KKR/2012-11-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 52.1,
+    "tr_1y": 73.3,
+    "tr_2y": 73.8,
+    "tr_3y": 62.7,
+    "excess_6m": 33.0,
+    "excess_1y": 42.5,
+    "excess_2y": 21.5,
+    "excess_3y": 3.9,
+    "avg_m12_m24": 62.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806449,7 +807619,20 @@
    "cons_return_2yr": 13.8,
    "path": "staging/retrospective/KKR/2012-11-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 54.3,
+    "tr_1y": 76.2,
+    "tr_2y": 85.2,
+    "tr_3y": 64.0,
+    "excess_6m": 31.8,
+    "excess_1y": 41.7,
+    "excess_2y": 30.2,
+    "excess_3y": 5.0,
+    "avg_m12_m24": 67.6,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806468,7 +807651,20 @@
    "cons_return_2yr": 12.5,
    "path": "staging/retrospective/KKR/2012-11-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 49.1,
+    "tr_1y": 76.6,
+    "tr_2y": 88.0,
+    "tr_3y": 58.3,
+    "excess_6m": 30.9,
+    "excess_1y": 46.3,
+    "excess_2y": 36.8,
+    "excess_3y": 2.4,
+    "avg_m12_m24": 65.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806487,7 +807683,20 @@
    "cons_return_2yr": 15.5,
    "path": "staging/retrospective/KKR/2012-11-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 53.4,
+    "tr_1y": 84.4,
+    "tr_2y": 88.6,
+    "tr_3y": 61.0,
+    "excess_6m": 35.5,
+    "excess_1y": 54.6,
+    "excess_2y": 37.8,
+    "excess_3y": 6.3,
+    "avg_m12_m24": 69.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806506,7 +807715,20 @@
    "cons_return_2yr": 13.1,
    "path": "staging/retrospective/KKR/2012-12-07",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 46.2,
+    "tr_1y": 77.0,
+    "tr_2y": 85.7,
+    "tr_3y": 52.4,
+    "excess_6m": 29.3,
+    "excess_1y": 47.6,
+    "excess_2y": 34.7,
+    "excess_3y": -1.8,
+    "avg_m12_m24": 66.2,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806525,7 +807747,20 @@
    "cons_return_2yr": 14.6,
    "path": "staging/retrospective/KKR/2012-12-14",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 49.6,
+    "tr_1y": 92.1,
+    "tr_2y": 85.3,
+    "tr_3y": 42.1,
+    "excess_6m": 33.6,
+    "excess_1y": 64.3,
+    "excess_2y": 39.0,
+    "excess_3y": -8.6,
+    "avg_m12_m24": 68.1,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806544,7 +807779,20 @@
    "cons_return_2yr": 9.1,
    "path": "staging/retrospective/KKR/2012-12-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.0,
+    "tr_1y": 79.1,
+    "tr_2y": 79.4,
+    "tr_3y": 44.7,
+    "excess_6m": 22.5,
+    "excess_1y": 49.6,
+    "excess_2y": 29.7,
+    "excess_3y": -4.5,
+    "avg_m12_m24": 59.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806563,7 +807811,20 @@
    "cons_return_2yr": 8.2,
    "path": "staging/retrospective/KKR/2012-12-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 40.3,
+    "tr_1y": 75.3,
+    "tr_2y": 82.1,
+    "tr_3y": 43.1,
+    "excess_6m": 24.7,
+    "excess_1y": 41.6,
+    "excess_2y": 28.1,
+    "excess_3y": -11.6,
+    "avg_m12_m24": 57.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806582,7 +807843,20 @@
    "cons_return_2yr": 2.8,
    "path": "staging/retrospective/KKR/2013-01-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.1,
+    "tr_1y": 73.1,
+    "tr_2y": 75.2,
+    "tr_3y": 35.6,
+    "excess_6m": 17.9,
+    "excess_1y": 45.9,
+    "excess_2y": 29.9,
+    "excess_3y": -9.5,
+    "avg_m12_m24": 49.7,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806601,7 +807875,20 @@
    "cons_return_2yr": -0.3,
    "path": "staging/retrospective/KKR/2013-01-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.5,
+    "tr_1y": 72.5,
+    "tr_2y": 71.4,
+    "tr_3y": 18.3,
+    "excess_6m": 16.6,
+    "excess_1y": 45.0,
+    "excess_2y": 27.6,
+    "excess_3y": -20.0,
+    "avg_m12_m24": 44.8,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806620,7 +807907,20 @@
    "cons_return_2yr": -5.8,
    "path": "staging/retrospective/KKR/2013-01-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.5,
+    "tr_1y": 61.5,
+    "tr_2y": 57.1,
+    "tr_3y": 10.3,
+    "excess_6m": 11.6,
+    "excess_1y": 35.4,
+    "excess_2y": 16.3,
+    "excess_3y": -24.0,
+    "avg_m12_m24": 36.4,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806639,7 +807939,20 @@
    "cons_return_2yr": -5.6,
    "path": "staging/retrospective/KKR/2013-01-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.6,
+    "tr_1y": 54.9,
+    "tr_2y": 65.1,
+    "tr_3y": 10.2,
+    "excess_6m": 16.2,
+    "excess_1y": 33.6,
+    "excess_2y": 23.9,
+    "excess_3y": -22.2,
+    "avg_m12_m24": 36.5,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806658,7 +807971,20 @@
    "cons_return_2yr": -8.7,
    "path": "staging/retrospective/KKR/2013-02-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.9,
+    "tr_1y": 47.1,
+    "tr_2y": 58.1,
+    "tr_3y": 9.4,
+    "excess_6m": 13.1,
+    "excess_1y": 27.1,
+    "excess_2y": 21.5,
+    "excess_3y": -26.1,
+    "avg_m12_m24": 31.9,
+    "scenario_landing_2y": "XBULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806677,7 +808003,20 @@
    "cons_return_2yr": 19.0,
    "path": "staging/retrospective/KKR/2013-02-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.3,
+    "tr_1y": 44.5,
+    "tr_2y": 58.9,
+    "tr_3y": 1.7,
+    "excess_6m": 7.5,
+    "excess_1y": 23.9,
+    "excess_2y": 18.8,
+    "excess_3y": -27.9,
+    "avg_m12_m24": 29.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806696,7 +808035,20 @@
    "cons_return_2yr": 17.8,
    "path": "staging/retrospective/KKR/2013-02-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.9,
+    "tr_1y": 41.7,
+    "tr_2y": 51.8,
+    "tr_3y": -8.7,
+    "excess_6m": 1.5,
+    "excess_1y": 18.5,
+    "excess_2y": 9.2,
+    "excess_3y": -38.8,
+    "avg_m12_m24": 28.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806715,7 +808067,20 @@
    "cons_return_2yr": 19.7,
    "path": "staging/retrospective/KKR/2013-02-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.2,
+    "tr_1y": 43.0,
+    "tr_2y": 55.2,
+    "tr_3y": 0.6,
+    "excess_6m": 2.9,
+    "excess_1y": 19.7,
+    "excess_2y": 11.3,
+    "excess_3y": -35.2,
+    "avg_m12_m24": 30.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806734,7 +808099,20 @@
    "cons_return_2yr": 16.1,
    "path": "staging/retrospective/KKR/2013-03-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.3,
+    "tr_1y": 39.6,
+    "tr_2y": 43.0,
+    "tr_3y": -3.5,
+    "excess_6m": -0.3,
+    "excess_1y": 15.0,
+    "excess_2y": -0.2,
+    "excess_3y": -41.2,
+    "avg_m12_m24": 26.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806753,7 +808131,20 @@
    "cons_return_2yr": 11.6,
    "path": "staging/retrospective/KKR/2013-03-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.5,
+    "tr_1y": 34.9,
+    "tr_2y": 41.9,
+    "tr_3y": -5.3,
+    "excess_6m": -1.3,
+    "excess_1y": 11.7,
+    "excess_2y": 3.8,
+    "excess_3y": -40.2,
+    "avg_m12_m24": 21.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806772,7 +808163,20 @@
    "cons_return_2yr": 8.9,
    "path": "staging/retrospective/KKR/2013-03-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.2,
+    "tr_1y": 24.9,
+    "tr_2y": 34.1,
+    "tr_3y": -4.5,
+    "excess_6m": -3.0,
+    "excess_1y": 4.7,
+    "excess_2y": -2.1,
+    "excess_3y": -41.1,
+    "avg_m12_m24": 18.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806791,7 +808195,20 @@
    "cons_return_2yr": 14.1,
    "path": "staging/retrospective/KKR/2013-03-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.9,
+    "tr_1y": 31.0,
+    "tr_2y": 41.9,
+    "tr_3y": 5.0,
+    "excess_6m": 1.1,
+    "excess_1y": 9.1,
+    "excess_2y": 1.9,
+    "excess_3y": -34.0,
+    "avg_m12_m24": 23.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806810,7 +808227,20 @@
    "cons_return_2yr": 9.9,
    "path": "staging/retrospective/KKR/2013-03-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.7,
+    "tr_1y": 23.9,
+    "tr_2y": 34.3,
+    "tr_3y": -2.7,
+    "excess_6m": 2.8,
+    "excess_1y": 3.3,
+    "excess_2y": -1.7,
+    "excess_3y": -40.0,
+    "avg_m12_m24": 19.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806829,7 +808259,20 @@
    "cons_return_2yr": 11.1,
    "path": "staging/retrospective/KKR/2013-04-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.8,
+    "tr_1y": 31.0,
+    "tr_2y": 37.3,
+    "tr_3y": -5.5,
+    "excess_6m": 2.9,
+    "excess_1y": 8.6,
+    "excess_2y": -0.5,
+    "excess_3y": -44.7,
+    "avg_m12_m24": 20.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806848,7 +808291,20 @@
    "cons_return_2yr": 8.6,
    "path": "staging/retrospective/KKR/2013-04-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.0,
+    "tr_1y": 19.0,
+    "tr_2y": 33.0,
+    "tr_3y": -8.1,
+    "excess_6m": 2.7,
+    "excess_1y": 2.5,
+    "excess_2y": -3.9,
+    "excess_3y": -45.2,
+    "avg_m12_m24": 17.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806867,7 +808323,20 @@
    "cons_return_2yr": 10.3,
    "path": "staging/retrospective/KKR/2013-04-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.2,
+    "tr_1y": 27.1,
+    "tr_2y": 37.2,
+    "tr_3y": -1.0,
+    "excess_6m": 9.0,
+    "excess_1y": 4.9,
+    "excess_2y": -1.3,
+    "excess_3y": -43.6,
+    "avg_m12_m24": 19.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -806886,7 +808355,20 @@
    "cons_return_2yr": 13.0,
    "path": "staging/retrospective/KKR/2013-04-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.6,
+    "tr_1y": 19.3,
+    "tr_2y": 26.8,
+    "tr_3y": -8.7,
+    "excess_6m": 3.4,
+    "excess_1y": -0.6,
+    "excess_2y": -11.7,
+    "excess_3y": -48.2,
+    "avg_m12_m24": 9.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806905,7 +808387,20 @@
    "cons_return_2yr": 14.5,
    "path": "staging/retrospective/KKR/2013-05-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.3,
+    "tr_1y": 16.0,
+    "tr_2y": 25.7,
+    "tr_3y": -13.0,
+    "excess_6m": 1.0,
+    "excess_1y": -2.7,
+    "excess_2y": -9.5,
+    "excess_3y": -48.0,
+    "avg_m12_m24": 11.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806924,7 +808419,20 @@
    "cons_return_2yr": 14.9,
    "path": "staging/retrospective/KKR/2013-05-10",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.9,
+    "tr_1y": 15.5,
+    "tr_2y": 26.1,
+    "tr_3y": -15.1,
+    "excess_6m": 6.4,
+    "excess_1y": -1.7,
+    "excess_2y": -7.9,
+    "excess_3y": -49.8,
+    "avg_m12_m24": 11.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806943,7 +808451,20 @@
    "cons_return_2yr": 13.7,
    "path": "staging/retrospective/KKR/2013-05-17",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.9,
+    "tr_1y": 14.7,
+    "tr_2y": 26.7,
+    "tr_3y": -15.3,
+    "excess_6m": 4.1,
+    "excess_1y": -0.0,
+    "excess_2y": -5.0,
+    "excess_3y": -45.1,
+    "avg_m12_m24": 10.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806962,7 +808483,20 @@
    "cons_return_2yr": 18.0,
    "path": "staging/retrospective/KKR/2013-05-24",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.8,
+    "tr_1y": 22.0,
+    "tr_2y": 31.1,
+    "tr_3y": -10.9,
+    "excess_6m": 8.4,
+    "excess_1y": 4.8,
+    "excess_2y": -2.2,
+    "excess_3y": -43.8,
+    "avg_m12_m24": 14.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -806981,7 +808515,20 @@
    "cons_return_2yr": 22.1,
    "path": "staging/retrospective/KKR/2013-05-31",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.2,
+    "tr_1y": 24.7,
+    "tr_2y": 35.7,
+    "tr_3y": -7.1,
+    "excess_6m": 13.4,
+    "excess_1y": 4.7,
+    "excess_2y": 2.0,
+    "excess_3y": -42.9,
+    "avg_m12_m24": 18.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807000,7 +808547,20 @@
    "cons_return_2yr": 21.6,
    "path": "staging/retrospective/KKR/2013-06-07",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.1,
+    "tr_1y": 30.9,
+    "tr_2y": 36.7,
+    "tr_3y": -4.7,
+    "excess_6m": 11.3,
+    "excess_1y": 10.3,
+    "excess_2y": 4.9,
+    "excess_3y": -40.2,
+    "avg_m12_m24": 17.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807019,7 +808579,20 @@
    "cons_return_2yr": 20.4,
    "path": "staging/retrospective/KKR/2013-06-14",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.8,
+    "tr_1y": 28.8,
+    "tr_2y": 34.6,
+    "tr_3y": -12.4,
+    "excess_6m": 19.6,
+    "excess_1y": 7.7,
+    "excess_2y": 1.4,
+    "excess_3y": -47.1,
+    "avg_m12_m24": 16.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807038,7 +808611,20 @@
    "cons_return_2yr": 43.7,
    "path": "staging/retrospective/KKR/2013-06-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.3,
+    "tr_1y": 36.9,
+    "tr_2y": 41.7,
+    "tr_3y": -5.6,
+    "excess_6m": 19.1,
+    "excess_1y": 11.5,
+    "excess_2y": 4.3,
+    "excess_3y": -44.1,
+    "avg_m12_m24": 23.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807057,7 +808643,20 @@
    "cons_return_2yr": 36.6,
    "path": "staging/retrospective/KKR/2013-06-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.1,
+    "tr_1y": 31.0,
+    "tr_2y": 35.2,
+    "tr_3y": -15.6,
+    "excess_6m": 10.4,
+    "excess_1y": 6.7,
+    "excess_2y": -0.3,
+    "excess_3y": -49.8,
+    "avg_m12_m24": 16.9,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807076,7 +808675,20 @@
    "cons_return_2yr": 37.8,
    "path": "staging/retrospective/KKR/2013-07-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.6,
+    "tr_1y": 35.6,
+    "tr_2y": 37.3,
+    "tr_3y": -14.6,
+    "excess_6m": 19.3,
+    "excess_1y": 11.8,
+    "excess_2y": 5.5,
+    "excess_3y": -49.8,
+    "avg_m12_m24": 17.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807095,7 +808707,20 @@
    "cons_return_2yr": 31.3,
    "path": "staging/retrospective/KKR/2013-07-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.0,
+    "tr_1y": 28.3,
+    "tr_2y": 30.3,
+    "tr_3y": -16.6,
+    "excess_6m": 19.0,
+    "excess_1y": 8.8,
+    "excess_2y": 1.9,
+    "excess_3y": -52.1,
+    "avg_m12_m24": 12.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807114,7 +808739,20 @@
    "cons_return_2yr": 28.5,
    "path": "staging/retrospective/KKR/2013-07-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.1,
+    "tr_1y": 27.5,
+    "tr_2y": 32.2,
+    "tr_3y": -15.6,
+    "excess_6m": 16.5,
+    "excess_1y": 8.6,
+    "excess_2y": 2.1,
+    "excess_3y": -50.5,
+    "avg_m12_m24": 9.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807133,7 +808771,20 @@
    "cons_return_2yr": 75.3,
    "path": "staging/retrospective/KKR/2013-07-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.0,
+    "tr_1y": 27.4,
+    "tr_2y": 33.6,
+    "tr_3y": -7.8,
+    "excess_6m": 15.1,
+    "excess_1y": 8.4,
+    "excess_2y": 6.1,
+    "excess_3y": -43.1,
+    "avg_m12_m24": 10.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807152,7 +808803,20 @@
    "cons_return_2yr": 75.0,
    "path": "staging/retrospective/KKR/2013-08-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.5,
+    "tr_1y": 19.3,
+    "tr_2y": 32.3,
+    "tr_3y": -11.6,
+    "excess_6m": 12.2,
+    "excess_1y": 4.6,
+    "excess_2y": 4.7,
+    "excess_3y": -44.7,
+    "avg_m12_m24": 10.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807171,7 +808835,20 @@
    "cons_return_2yr": 79.8,
    "path": "staging/retrospective/KKR/2013-08-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.1,
+    "tr_1y": 22.0,
+    "tr_2y": 31.5,
+    "tr_3y": -4.8,
+    "excess_6m": 13.9,
+    "excess_1y": 5.8,
+    "excess_2y": 4.1,
+    "excess_3y": -40.7,
+    "avg_m12_m24": 13.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807190,7 +808867,20 @@
    "cons_return_2yr": 87.1,
    "path": "staging/retrospective/KKR/2013-08-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.3,
+    "tr_1y": 25.9,
+    "tr_2y": 36.0,
+    "tr_3y": -1.4,
+    "excess_6m": 16.2,
+    "excess_1y": 5.7,
+    "excess_2y": 5.2,
+    "excess_3y": -40.1,
+    "avg_m12_m24": 18.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "KKR",
@@ -807209,7 +808899,20 @@
    "cons_return_2yr": 86.4,
    "path": "staging/retrospective/KKR/2013-08-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.0,
+    "tr_1y": 27.3,
+    "tr_2y": 18.5,
+    "tr_3y": -0.8,
+    "excess_6m": 15.6,
+    "excess_1y": 5.6,
+    "excess_2y": -4.8,
+    "excess_3y": -39.4,
+    "avg_m12_m24": 17.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807228,7 +808931,20 @@
    "cons_return_2yr": 89.6,
    "path": "staging/retrospective/KKR/2013-08-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.0,
+    "tr_1y": 32.4,
+    "tr_2y": 22.4,
+    "tr_3y": 0.4,
+    "excess_6m": 15.1,
+    "excess_1y": 7.6,
+    "excess_2y": -4.0,
+    "excess_3y": -40.2,
+    "avg_m12_m24": 19.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807247,7 +808963,20 @@
    "cons_return_2yr": 85.1,
    "path": "staging/retrospective/KKR/2013-09-06",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.6,
+    "tr_1y": 25.6,
+    "tr_2y": 13.6,
+    "tr_3y": -2.1,
+    "excess_6m": 14.2,
+    "excess_1y": 2.3,
+    "excess_2y": -7.0,
+    "excess_3y": -41.2,
+    "avg_m12_m24": 16.0,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807266,7 +808995,20 @@
    "cons_return_2yr": 80.9,
    "path": "staging/retrospective/KKR/2013-09-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.2,
+    "tr_1y": 22.6,
+    "tr_2y": 9.8,
+    "tr_3y": -5.7,
+    "excess_6m": 10.7,
+    "excess_1y": 2.9,
+    "excess_2y": -10.9,
+    "excess_3y": -38.7,
+    "avg_m12_m24": 13.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807285,7 +809027,20 @@
    "cons_return_2yr": 79.9,
    "path": "staging/retrospective/KKR/2013-09-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.0,
+    "tr_1y": 21.0,
+    "tr_2y": 10.9,
+    "tr_3y": -7.1,
+    "excess_6m": 9.5,
+    "excess_1y": 1.2,
+    "excess_2y": -8.2,
+    "excess_3y": -39.3,
+    "avg_m12_m24": 12.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807304,7 +809059,20 @@
    "cons_return_2yr": 73.4,
    "path": "staging/retrospective/KKR/2013-09-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.6,
+    "tr_1y": 15.7,
+    "tr_2y": 0.2,
+    "tr_3y": -12.3,
+    "excess_6m": 0.3,
+    "excess_1y": -3.6,
+    "excess_2y": -18.6,
+    "excess_3y": -47.1,
+    "avg_m12_m24": 7.7,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807323,7 +809091,20 @@
    "cons_return_2yr": 73.5,
    "path": "staging/retrospective/KKR/2013-10-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.7,
+    "tr_1y": 12.3,
+    "tr_2y": 0.2,
+    "tr_3y": -11.3,
+    "excess_6m": 5.2,
+    "excess_1y": -6.3,
+    "excess_2y": -19.8,
+    "excess_3y": -45.7,
+    "avg_m12_m24": 7.2,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807342,7 +809123,20 @@
    "cons_return_2yr": 72.5,
    "path": "staging/retrospective/KKR/2013-10-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.5,
+    "tr_1y": 6.3,
+    "tr_2y": 5.5,
+    "tr_3y": -11.7,
+    "excess_6m": -0.2,
+    "excess_1y": -7.7,
+    "excess_2y": -17.4,
+    "excess_3y": -44.2,
+    "avg_m12_m24": 6.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807361,7 +809155,20 @@
    "cons_return_2yr": 58.6,
    "path": "staging/retrospective/KKR/2013-10-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.1,
+    "tr_1y": -2.4,
+    "tr_2y": -6.8,
+    "tr_3y": -21.0,
+    "excess_6m": -3.8,
+    "excess_1y": -12.6,
+    "excess_2y": -27.8,
+    "excess_3y": -50.6,
+    "avg_m12_m24": -2.4,
+    "scenario_landing_2y": "BEAR",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807380,7 +809187,20 @@
    "cons_return_2yr": 22.5,
    "path": "staging/retrospective/KKR/2013-10-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.3,
+    "tr_1y": 2.8,
+    "tr_2y": -10.0,
+    "tr_3y": -18.8,
+    "excess_6m": -3.6,
+    "excess_1y": -10.9,
+    "excess_2y": -32.4,
+    "excess_3y": -47.5,
+    "avg_m12_m24": -6.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807399,7 +809219,20 @@
    "cons_return_2yr": 29.0,
    "path": "staging/retrospective/KKR/2013-11-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.8,
+    "tr_1y": 5.0,
+    "tr_2y": -9.1,
+    "tr_3y": -19.1,
+    "excess_6m": -1.1,
+    "excess_1y": -11.5,
+    "excess_2y": -31.6,
+    "excess_3y": -45.8,
+    "avg_m12_m24": -1.6,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807418,7 +809251,20 @@
    "cons_return_2yr": 24.1,
    "path": "staging/retrospective/KKR/2013-11-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.9,
+    "tr_1y": 0.3,
+    "tr_2y": -3.2,
+    "tr_3y": -22.3,
+    "excess_6m": -9.8,
+    "excess_1y": -16.5,
+    "excess_2y": -26.1,
+    "excess_3y": -50.0,
+    "avg_m12_m24": -5.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807437,7 +809283,20 @@
    "cons_return_2yr": 26.2,
    "path": "staging/retrospective/KKR/2013-11-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.5,
+    "tr_1y": 5.4,
+    "tr_2y": -7.5,
+    "tr_3y": -15.9,
+    "excess_6m": -3.6,
+    "excess_1y": -10.0,
+    "excess_2y": -24.3,
+    "excess_3y": -44.0,
+    "avg_m12_m24": -4.3,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807456,7 +809315,20 @@
    "cons_return_2yr": 24.3,
    "path": "staging/retrospective/KKR/2013-11-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.2,
+    "tr_1y": 6.9,
+    "tr_2y": -9.6,
+    "tr_3y": -15.5,
+    "excess_6m": -1.6,
+    "excess_1y": -9.4,
+    "excess_2y": -29.7,
+    "excess_3y": -44.3,
+    "avg_m12_m24": -6.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807475,7 +809347,20 @@
    "cons_return_2yr": 22.1,
    "path": "staging/retrospective/KKR/2013-11-29",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.2,
+    "tr_1y": 2.4,
+    "tr_2y": -12.7,
+    "tr_3y": -17.8,
+    "excess_6m": -7.4,
+    "excess_1y": -14.1,
+    "excess_2y": -32.8,
+    "excess_3y": -46.6,
+    "avg_m12_m24": -8.2,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807494,7 +809379,20 @@
    "cons_return_2yr": 24.7,
    "path": "staging/retrospective/KKR/2013-12-06",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.4,
+    "tr_1y": 5.3,
+    "tr_2y": -14.2,
+    "tr_3y": -13.4,
+    "excess_6m": -1.5,
+    "excess_1y": -11.7,
+    "excess_2y": -34.3,
+    "excess_3y": -42.7,
+    "avg_m12_m24": -6.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807513,7 +809411,20 @@
    "cons_return_2yr": 16.0,
    "path": "staging/retrospective/KKR/2013-12-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.8,
+    "tr_1y": -3.7,
+    "tr_2y": -24.7,
+    "tr_3y": -15.5,
+    "excess_6m": -10.8,
+    "excess_1y": -18.6,
+    "excess_2y": -42.4,
+    "excess_3y": -50.3,
+    "avg_m12_m24": -13.7,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807532,7 +809443,20 @@
    "cons_return_2yr": 18.4,
    "path": "staging/retrospective/KKR/2013-12-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.0,
+    "tr_1y": 0.2,
+    "tr_2y": -21.7,
+    "tr_3y": -13.8,
+    "excess_6m": -6.9,
+    "excess_1y": -15.7,
+    "excess_2y": -36.3,
+    "excess_3y": -45.4,
+    "avg_m12_m24": -12.5,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807551,7 +809475,20 @@
    "cons_return_2yr": 20.0,
    "path": "staging/retrospective/KKR/2013-12-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.0,
+    "tr_1y": 4.1,
+    "tr_2y": -18.6,
+    "tr_3y": -16.5,
+    "excess_6m": -3.5,
+    "excess_1y": -11.3,
+    "excess_2y": -34.9,
+    "excess_3y": -46.4,
+    "avg_m12_m24": -11.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KKR",
@@ -807570,7 +809507,20 @@
    "cons_return_2yr": 19.0,
    "path": "staging/retrospective/KKR/2013-12-31",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.7,
+    "tr_1y": 3.8,
+    "tr_2y": -21.0,
+    "tr_3y": -19.3,
+    "excess_6m": -3.2,
+    "excess_1y": -10.7,
+    "excess_2y": -36.9,
+    "excess_3y": -47.2,
+    "avg_m12_m24": -12.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "KMI",
