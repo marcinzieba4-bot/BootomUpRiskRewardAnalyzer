@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  FISV  ·  Fiserv, Inc.  ·  $53.18  ·  RETROSPECTIVE as of 2026-08-28
+  Signal: ◉ BUY   Ratio B: 0.03x   Adj gap: +0.28  [MODESTLY UNDERVALUED]
+  Point-in-time: 15 sources, latest published 2026-08-28; latest print Q2 2026 (2026-08-06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2026E revenues, USD bn  →  FY2028E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2026E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Merchant                  $    10.8  $  10.8  $  14.6      +0.0      +3.8
+    +5.3% revenues in FY25
+  Financial                 $    10.3  $  10.3  $  13.9      +0.0      +3.6
+    +2.0% revenues in FY25
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    21.1  $  21.1  $  28.5      +0.0      +7.4
+  FY2026E = FY25 $21.19B × (1 − 0.5%: FY26 organic revenue growth guide, applied to the year's total revenues); split pro rata to FY25 reportable segment revenue before Corporate and Other (the FY2025 10-K's segment note)
+  Q2 2026 (2026-08-06): revenues $5.29B -4.1%; processing and services -0.3%; adjusted internal growth -5.0% as stated;
+  operating margin 19.18% (-1157.0bp), pre-tax 14.64% (-878.0bp); EPS $1.17 vs $1.86 (-37.1%), GAAP from continuing operations
+  Activity: total revenue $5,292.0M vs $5,516.0M a year earlier (-4.1%), processing and services $4,292.0M vs $4,304.0M (-0.3%); organic revenue growth -5% as stated (total company, 'organic revenue growth' as the release's table states it (the company's organic measure, formerly called internal revenue growth: adjusted revenue excluding currency, acquisitions, dispositions and postage reimbursements); the release's table: 'Organic revenue | 4,956 | 5,196 | (5)% | 9,573 | 9,985 | (4)%'); operating margin 19.18% of total revenue (-1157bp), pre-tax income $775.0M, a 14.64% pre-tax margin (-878bp); EPS GAAP diluted EPS attributable to Fiserv (no discontinued operations, so the figure from continuing operations) $1.17 vs $1.86 (GAAP)
+  FY26: revenue growth -1 to 0% (organic revenue growth (the company's organic measure, formerly called internal revenue growth: adjusted revenue growth excluding currency, acquisitions, dispositions and postage reimbursements)) from the Q2 2026 release: 'Fiserv now expects organic revenue outlook for 2026 of (1%) to 0% and adjusted earnings per share outlook of $7.20 to $7.40.'; no EPS range that excludes only one-offs (FY25's GAAP $6.34 stands); adjusted EPS, display only: 'Fiserv now expects organic revenue outlook for 2026 of (1%) to 0% and adjusted earnings per share outlook of $7.20 to $7.40.' ('Examples of non-cash or other items may include, but are not limited to, non-cash intangible asset amortization expense associated with acquisitions; non-cash impairment charges; merger and integration costs; severance costs; certain transformation related expenses associated with the 3 News Release company’s One Fiserv action plan; gains or losses from the sale of businesses, certain assets or investments; net gains associated with early debt extinguishments; and certain discrete tax items.'); no margin guide
+
+  FY2026E EPS check:  $21.1B × 20.1% pre-tax × (1−19.0%) ÷ 0.534B  =  $6.44  (FY2026E: no EPS range for the year that excludes only one-offs (the Q2 2026 release's adjusted $7.20-7.40 also removes the recurring amortization of acquisition-related intangible assets: display only), FY25's GAAP $6.34 stands (the rollover rule))
+  FY2028E BEAR check: $21.1B × 20.1% ÷ 0.558B  =  $6.16  (scenario $2.25)
+  FY2028E BULL check: $28.5B × 20.5% ÷ 0.558B  =  $8.49  (scenario $8.12)
+  Every 1pp of pre-tax margin ≈ $0.32 EPS ≈ $9/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Processing and services revenue growth    -7.0%    ≥5.0%   ≥17.0%   ≥23.0%     -0.3%  ⚠ BEAR  █░░░
+  EPS growth (GAAP, continuing)      -38.0%   ≥-7.0%   ≥24.0%   ≥51.0%    -37.1%  ⚠ BEAR  █░░░
+  Revenue growth                      +2.0%    ≥9.0%   ≥16.0%   ≥28.0%     -4.1%  ⚠ BEAR  █░░░
+  Operating margin change (GAAP)    -390.0bp  ≥-200.0bp  ≥-10.0bp  ≥130.0bp  -1157.0bp  ⚠ BEAR  █░░░
+  Pre-tax margin change (GAAP)      -940.0bp  ≥-450.0bp  ≥40.0bp  ≥300.0bp  -878.0bp  ⚠ BEAR  █░░░
+  Crypto: net effect on payments     +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    1.15 / 4.00
+  Market composite:   1.22 / 4.00  (back-solved from $53 + 15% hurdle)
+  SCA adjustment:    +0.15  ·  EPP-distance adj +0.20  →  Adj composite 1.50  →  Gap +0.28  [MODESTLY UNDERVALUED]
+
+  Structural factors:
+    +  Franchise: FY25 revenues +3.6%, processing and services +1.5%; Q2 processing and services revenues -0.3%, organic growth -5% as stated, operating margin 19.18% (-1157bp)  (+0.40 × 20%  =  +0.080)
+    +  Multiple: 8.4x FY26E vs a 26.6x 10-yr median (2nd percentile of its own range)  (+0.50 × 25%  =  +0.125)
+    -  Growth vs own history: FY26 organic revenue growth guide -1% to +0% vs a 7.6% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY25 free cash flow $4.30B, purchases of treasury stock $5,899.0M in 2025 (the statement of cash flows); no dividend  (+0.30 × 15%  =  +0.045)
+    +  Crypto: Fiserv's own FIUSD stablecoin (FY2025 10-K)  (+0.20 × 10%  =  +0.020)
+    -  Crypto (FY2025 10-K): stablecoins and cryptocurrencies among the payment options gaining use  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Processing and services revenue growth     -0.3%     -7.0%   -6.7%  Clients consolidate or cut processing…
+  EPS growth (GAAP, continuing)       -37.1%    -38.0%   -0.9%  Acquisition interest and amortization…
+  Revenue growth                       -4.1%     +2.0%   +6.1%  Product and lending revenues fall
+  Operating margin change (GAAP)    -1157.0bp  -390.0bp  +767.0bp  Fixed processing costs on lower volumes
+  Pre-tax margin change (GAAP)      -878.0bp  -940.0bp  -62.0bp  Acquisition debt and charges add to t…
+  Crypto: net effect on payments      +2.0/4    +1.0/4  -1.0/4  Payments move to stablecoin and crypt…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$103  (model)  /  $44 (defined)
+  Bear probability (proxy model):  72.2%
+
+  KEY TRIGGER: Processing and services revenue growth went from +0.6% (Q1 2026) to -0.3% (Q2 2026; adjusted internal revenue growth -5.0% as stated);
+  the bear case needs EPS (-37.1% now) and sales
+  (-4.1% now) to give way as well. Account processing is contracted for years at a time; the bear needs bank
+  failures and lending volumes to reach the recurring base as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.34  (FY2026E: no EPS range for the year that excludes only one-offs (the Q2 2026 release's adjusted $7.20-7.40 also removes the recurring amortization of acquisition-related intangible assets: display only), FY25's GAAP $6.34 stands (the rollover rule))
+  Min viable P/E at panic:          22x  [median of calendar-year P/E lows: 2016 23.3x, 2017 18.4x, 2018 22.5x, 2019 41.0x, 2020 55.0x, 2021 48.0x, 2022 22.6x, 2023 20.0x, 2024 24.5x, 2025 9.4x, 2026 7.4x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $139/share
+  Current $53 vs Updated EPP $139:  -62%  ✓ BELOW panic floor — deep-value zone
+  Bear $44 vs Updated EPP $139:  -68%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    +0.20 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Processing and services revenue growth             5.0       +5.3   BASE floor (vs -0 now)
+  EPS growth (GAAP, continuing)               -7.0      +30.1   BASE floor (vs -37 now)
+  Revenue growth                               9.0      +13.1   BASE floor (vs -4 now)
+  Operating margin change (GAAP)            -200.0     +957.0   BASE floor (vs -1157 now)
+  Pre-tax margin change (GAAP)              -450.0     +428.0   BASE floor (vs -878 now)
+  Crypto: net effect on payments               2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.34 × (1+0.0%)² = $6.34
+  At 26x P/E (conservative):  $165/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $165  (▲112 from $53)
+  Conservative total return:  +210% over 2yr  = +105%/yr
+
+  At 8.4x the multiple is already near its 26x median, so the conservative
+  case is a growth question: breakeven at 26x needs FY2028E EPS of $2.05,
+  i.e. -43.2%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $47.04  –  $138.85  (at 7th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   69% annualized
+  Beta vs broad market: 0.62
+  1-sigma range (1yr):  $17  –  $90  ($53 ± 69%)
+  2-sigma range (1yr):  $-20  –  $126
+  ────────────────────────────────────────────────────────────
+  Bear $44 requires:  ~0.3σ price move  (within normal vol range)
+  A payments and financial-institution processor with a 0.6 beta: the stock is +13% off its June
+  low while Processing and services revenue growth went from +0.6% (Q1 2026) to -0.3% (Q2 2026; adjusted internal revenue growth -5.0% as stated).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.25  19.7x  $     44    72.2%     72.2%    +0.0pp  EPS -40.4%/yr (worst year FY16-FY25, capped at 0%); P/E to its 10th pct
+  BASE        6.00  26.6x  $    160    20.7%     20.7%    +0.0pp  EPS -2.7%/yr (FY26 organic growth guide + margin + buyback); P/E at its 10-yr median
+  BULL        8.12  51.7x  $    420     5.9%      5.9%    +0.0pp  EPS +13.2%/yr (FY16-FY25 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      17.71  67.5x  $  1,195     1.1%      1.1%    +0.0pp  EPS +67.1%/yr (best 2-yr run FY16-FY25, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $103  /  Market EV: $103  /  Current: $53
+  Conservative EV (2yr, ④): $165 + $0.00 divs = $165 total value
+  Downside (→ Bear $44): 17.3%   Upside (→ Bull $420): 689.8%   Ratio B 0.03x  →  ◉ BUY
+
+  To earn the 15%/yr hurdle from $53 the market needs $70 in two years —
+  at or below the BASE case. That is a market composite of 1.22 against a model
+  read of 1.50: the numbers support more than the price asks.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       0.03x     -62%    +0.28  MODESTLY UNDERVALUED / BUY
+  Multiples one band richer (p25/p75/p90/max)     0.00x     -62%    +0.50  MODESTLY UNDERVALUED / BUY
+  Multiples one band cheaper (p5/p25/med/p75)     0.19x     -62%    +0.23  MODESTLY UNDERVALUED / BUY
+  Scenario EPS +1.5pp/yr                          0.02x     -62%    +0.28  MODESTLY UNDERVALUED / BUY
+  Scenario EPS -1.5pp/yr                          0.03x     -62%    +0.28  MODESTLY UNDERVALUED / BUY
+  Structural read +0.30 (bullish SCA)             0.03x     -62%    +0.58  UNDERVALUED / BUY
+  EPP P/E +3 turns (softer floor)                 0.03x     -66%    +0.28  MODESTLY UNDERVALUED / BUY
+  Hurdle 10%/yr instead of 15%                    0.03x     -62%    +0.28  MODESTLY UNDERVALUED / BUY
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — the next read on processing and services revenues (-0.3% now) and internal growth (-5.0% now)
+  (2) Margins — operating -1157.0bp in Q2 2026 (GAAP): integration synergies, lending volumes and amortization
+  (3) The FY26 outlook — no EPS range that excludes only one-offs: FY25's GAAP $6.34 stands; revenue growth -1 to 0% (FY26 organic revenue growth guide)
+  (4) Free cash flow — FY25 net cash provided by operating activities $6,062.0M less capital expenditures $1,763.0M (the statement of cash flows)
+  (5) Capital return at 8x — purchases of treasury stock $5,899.0M in 2025 (the statement of cash flows); no dividend: management's own read of the multiple
+  ◉ BUY  |  EPP floor $139  |  ADD below ~$136  |  TRIM above $420
+════════════════════════════════════════════════════════════════════════
+
