@@ -413,3 +413,122 @@ drawdown -20.6 -16.0
 3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +77.7% to +187.0%
 1y range 2.4 44.3 excess 2y 16.8 78.2
 drawdown -23.0 -16.0
+
+# PGR 2022-2026 (HINDSIGHT: labels, never inputs)
+
+**Everything below is hindsight.** It was written after the 258 models of 2022-01-07 to 2026-12-11 were built, validated, firewalled,
+committed and pushed (retro/README.md, "PGR 2022-2026"), and after the 2008-2021 findings above were first opened. These are hypotheses
+for the live model, to be tested on other tickers and periods; none may feed `retro/facts/PGR.json`, `retro/build_pgr.py`, the engine or
+any rule of any ticker (CLAUDE.md, "Tickers are separate"). Tables: `python3 retro/generators/pgr/findings_tables.py
+2022,2023,2024,2025,2026` (2-year total returns from `outcome.json`, dividends in; "call held" is `call_check_2y`; a 1-year table for the
+dates whose 2-year horizon has not elapsed). Outcomes were computed on 2026-12-14: 153 dates (2022-01-07 to 2024-12-06) have a 2-year
+horizon, 52 (2024-12-13 to 2025-12-05) a 1-year one only, 26 (2025-12-12 to 2026-06-05) six months only, and the 27 after that none, so
+the 2025-2026 calls are mostly unscored.
+
+## What happened, in one paragraph
+
+The stock (as traded) went from $109.18 (2022-01-07) to $129.71 at the end of 2022, $159.28 at the end of 2023, $239.61 at the end of 2024
+(the FY2024 Ten Year Summary's close), $286.03 on 2025-05-16 (the highest weekly close), $227.72 at the end of 2025 and $223.23 on 2026-12-11 (with the $4.50
+and $13.50 annual dividends paid in January 2025 and 2026). Over two years: CHEAP 3 dates (January 2022), median +54.5%, all beat SPY;
+RICH 150 dates, median +79.2% (range -10.7% to +127.6%; median excess +36.8pp; 103 cleared the 15%/yr hurdle, 91 beat SPY, the call held
+on 47). By year: 2022 RICH median +87.9% (49 of 49 beat SPY), 2023 RICH +89.8% (42 of 52), 2024 RICH +4.5% (0 of 49 beat SPY, the call
+held on 47). Over one year, the 2025 dates fell: RICH median -18.1%, FAIR -8.7% to -19.4%, none beat SPY; the eight CHEAP dates from the
+Q3 2025 print rose +4.8% to +19.0% (5 beat SPY). Scenario landings (2-year): XBULL 100, BULL 50, BASE 3.
+
+## Observations (hypotheses)
+
+1. **RICH and AVOID in 2022-2023 was wrong on 101 of 101 dates** (2-year medians +87.9% and +89.8%; 91 beat SPY). The rollover anchor
+   priced the stock on FY21's $5.66 (a year whose combined ratio rose 7.6 points) and then FY22's $1.18 (the realized losses on securities,
+   the $224.8M goodwill impairment and a Q2 2022 loss): 19-23x, then 114-144x against a 13-15x median. Premiums grew 10-20% a year
+   throughout, the underwriting margin recovered with rate increases, and EPS went to $6.58, $14.40 and $19.23. The same hypothesis as in
+   2014-2021, now stronger: for a no-guide insurer the last full year is a trough anchor, and an insurer's trough is often marks plus a
+   pricing lag that the next year's rates repair. Excluding FY2022 (tested: 12 classes) does not fix it, since FY21's $5.66 was itself
+   depressed; an anchor on net premiums earned times a normal margin, or on a trailing four quarters, would have (untested).
+2. **The RICH call in 2024 held (47 of 49), but on a stale anchor.** It priced 2024 at 27-37x FY23's $6.58 while 2024 printed $14.40; at
+   the actual earnings the stock was 17-19x, near its median. The 2-year returns were poor (median +4.5%, none beat SPY) because the price
+   peaked in the first half of 2025 and fell as premium growth slowed (net premiums earned +20% in Q1 2025, +10% in Q4 2025, +5% by Q3 2026) and the
+   combined ratio stopped improving, with the Florida policyholder credits in Q3 2025. Right class, wrong reason: a hypothesis is that
+   growth deceleration from a record margin, not the P/E against a stale year, was the signal that mattered.
+3. **FAIR and RICH from 2024-12-13 to 2025-10-10 fell over one year (0 of 44 beat SPY)**, at 14-20x FY24's $14.40, the best margin year in the decade (a combined
+   ratio of 88.8). A cyclical insurer at a peak margin trades on the margin's direction; the frozen signals (premium growth, the combined
+   ratio change, the pre-tax margin change) were mostly at BASE-BULL then. The 2026 profile's own words ("combined ratio is at a cyclical
+   peak") say the same in hindsight.
+4. **CHEAP from the Q3 2025 print and all of 2026** (10-15x FY24's, then FY25's EPS) is too recent to score: the eight dates with a 1-year
+   horizon rose +4.8% to +19.0% (5 of 8 beat SPY), the 26 with six months a median +6.8% (8 beat SPY). The test of observation 3 is whether
+   CHEAP at a margin peak with slowing premiums holds once the 2027-2028 outcomes exist.
+5. **BEAR at -79.2%/yr from the Q4 2022 print** (FY21 to FY22, the marks year) and XBULL at +249.3%/yr from the Q4 2024 print (FY22 to
+   FY24) are both artefacts of the same trough year; the scenario landings (XBULL 100 of 153) say the trough's rebound, not a forecast,
+   set the range. Neither changed a class here.
+6. Profile drift: the 2026 profile files Progressive CYCLICAL (risk 1) against CYCLICAL (risk 2) here; no theme involved (GENAI and GLP1
+   read as out of scope on Progressive's own words).
+
+## Tables
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2022-01-07 to 2022-01-21) | 3 | +54.5% | +49.7% to +58.9% | 3 | 3 | +28.7% | 3 |
+| class RICH, legacy tier AVOID (2022-01-27 to 2022-12-30) | 49 | +87.9% | +67.1% to +119.7% | 49 | 49 | +48.0% | 0 |
+| FY21E $9.66 (last full year, FY20) (2022-01-07 to 2022-01-21) | 3 | +54.5% | +49.7% to +58.9% | 3 | 3 | +28.7% | 3 |
+| FY22E $5.66 (last full year, FY21) (2022-01-27 to 2022-12-30) | 49 | +87.9% | +67.1% to +119.7% | 49 | 49 | +48.0% | 0 |
+| latest print Q3 2021 (2022-01-07 to 2022-01-21) | 3 | +54.5% | +49.7% to +58.9% | 3 | 3 | +28.7% | 3 |
+| latest print Q4 2021 (2022-01-27 to 2022-04-08) | 11 | +78.8% | +67.1% to +87.9% | 11 | 11 | +34.5% | 0 |
+| latest print Q1 2022 (2022-04-14 to 2022-07-08) | 13 | +86.5% | +70.7% to +98.4% | 13 | 13 | +45.3% | 0 |
+| latest print Q2 2022 (2022-07-15 to 2022-10-07) | 13 | +95.9% | +79.6% to +119.7% | 13 | 13 | +53.0% | 0 |
+| latest print Q3 2022 (2022-10-14 to 2022-12-30) | 12 | +100.4% | +85.9% to +118.7% | 12 | 12 | +65.3% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 48 beat SPY; range +68.4% to +170.2%
+1y range 1.0 36.2 excess 2y 28.5 77.6
+drawdown -23.0 -23.0
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2023-01-06 to 2023-12-29) | 52 | +89.8% | +34.3% to +127.6% | 52 | 42 | +76.7% | 0 |
+| FY22E $5.66 (last full year, FY21) (2023-01-06 to 2023-01-20) | 3 | +80.9% | +79.1% to +95.7% | 3 | 3 | +66.7% | 0 |
+| FY23E $1.18 (last full year, FY22) (2023-01-26 to 2023-12-29) | 49 | +89.8% | +34.3% to +127.6% | 49 | 39 | +77.5% | 0 |
+| latest print Q3 2022 (2023-01-06 to 2023-01-20) | 3 | +80.9% | +79.1% to +95.7% | 3 | 3 | +66.7% | 0 |
+| latest print Q4 2022 (2023-01-26 to 2023-04-06) | 11 | +96.5% | +79.0% to +118.1% | 11 | 11 | +66.2% | 0 |
+| latest print Q1 2023 (2023-04-14 to 2023-07-07) | 13 | +109.6% | +92.3% to +127.6% | 13 | 13 | +91.0% | 0 |
+| latest print Q2 2023 (2023-07-14 to 2023-10-06) | 13 | +88.7% | +72.6% to +117.0% | 13 | 13 | +93.3% | 0 |
+| latest print Q3 2023 (2023-10-13 to 2023-12-29) | 12 | +45.6% | +34.3% to +58.0% | 12 | 2 | +61.6% | 0 |
+3y (49 dates with one): 47 of 52 cleared, 10 beat SPY; range +46.9% to +111.1%
+1y range 21.1 87.0 excess 2y -26.2 85.9
+drawdown -30.1 -13.2
+
+## 2024 (49 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-01-05 to 2024-12-06) | 49 | +4.5% | -10.7% to +42.9% | 2 | 0 | +5.9% | 47 |
+| FY23E $1.18 (last full year, FY22) (2024-01-05 to 2024-01-19) | 3 | +39.8% | +30.0% to +42.9% | 2 | 0 | +48.5% | 1 |
+| FY24E $6.58 (last full year, FY23) (2024-01-25 to 2024-12-06) | 46 | +4.4% | -10.7% to +26.3% | 0 | 0 | +5.3% | 46 |
+| latest print Q3 2023 (2024-01-05 to 2024-01-19) | 3 | +39.8% | +30.0% to +42.9% | 2 | 0 | +48.5% | 1 |
+| latest print Q4 2023 (2024-01-25 to 2024-04-05) | 11 | +16.3% | +1.4% to +26.3% | 0 | 0 | +28.5% | 11 |
+| latest print Q1 2024 (2024-04-12 to 2024-07-12) | 14 | +5.6% | -1.4% to +19.4% | 0 | 0 | +9.1% | 14 |
+| latest print Q2 2024 (2024-07-17 to 2024-10-11) | 13 | -4.4% | -10.7% to +7.9% | 0 | 0 | -13.7% | 13 |
+| latest print Q3 2024 (2024-10-16 to 2024-12-06) | 8 | -2.6% | -7.1% to +3.0% | 0 | 0 | -16.9% | 8 |
+3y: none yet
+1y range -15.0 52.7 excess 2y -49.7 -7.1
+drawdown -34.6 -30.1
+
+landing {'BASE': 3, 'BULL': 50, 'XBULL': 100}
+drift {'{"then": {"kind": "CYCLICAL", "risk": 2}, "today": {"kind": "CYCLICAL", "reviewed": "2026-09-22", "risk": 1, "why": "Progressive: elite underwriter, but combine'}
+no 2-year horizon yet: 105 ['2024-12-13'] ['2026-12-11']
+
+## 1-year returns where no 2-year horizon has elapsed (52 dates, 2024-12-13 to 2025-12-05)
+
+| Group | Dates | Median 1-yr total return | Range | Cleared 15% hurdle | Beat SPY |
+|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2024-12-13 to 2025-05-30) | 16 | -18.1% | -28.3% to -2.8% | 0 | 0 |
+| class FAIR, legacy tier WATCHLIST (2025-01-30 to 2025-10-10) | 22 | -8.7% | -19.0% to -0.1% | 0 | 0 |
+| class FAIR, legacy tier AVOID (2025-02-14 to 2025-06-13) | 6 | -19.4% | -24.5% to -16.8% | 0 | 0 |
+| class CHEAP, legacy tier WATCHLIST (2025-10-16 to 2025-12-05) | 5 | +9.0% | +4.8% to +10.9% | 0 | 3 |
+| class CHEAP, legacy tier ACCUMULATE (2025-10-24 to 2025-11-07) | 3 | +11.2% | +10.4% to +19.0% | 1 | 2 |
+| FY24E $6.58 (last full year, FY23) (2024-12-13 to 2025-01-24) | 7 | -4.8% | -11.2% to -2.8% | 0 | 0 |
+| FY25E $14.4 (last full year, FY24) (2025-01-30 to 2025-12-05) | 45 | -9.9% | -28.3% to +19.0% | 1 | 5 |
+| latest print Q3 2024 (2024-12-13 to 2025-01-24) | 7 | -4.8% | -11.2% to -2.8% | 0 | 0 |
+| latest print Q4 2024 (2025-01-30 to 2025-04-11) | 11 | -19.3% | -24.5% to -11.0% | 0 | 0 |
+| latest print Q1 2025 (2025-04-17 to 2025-07-11) | 13 | -19.0% | -28.3% to -0.1% | 0 | 0 |
+| latest print Q2 2025 (2025-07-17 to 2025-10-10) | 13 | -6.8% | -10.3% to -3.6% | 0 | 0 |
+| latest print Q3 2025 (2025-10-16 to 2025-12-05) | 8 | +10.6% | +4.8% to +19.0% | 1 | 5 |
