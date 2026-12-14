@@ -2785,5 +2785,26 @@ touching either directory.
   data centers a demand source; `theme_notes`, text only); no anachronism added; CHEAP 205, FAIR 26, RICH 25 of 256 dates; the signals
   at BEAR move 128 classes, a five-year window 30; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "VMC 2022-2026").
+  PGR (The Progressive Corporation, NYSE: PGR, CIK 80661), the seventy-fourth ticker, sits in `staging/retrospective/PGR` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the CB insurer
+  machinery (`build_pgr.py`, `pgr_engine.py.tmpl`, `retro/generators/pgr/`) with CB's signal set (net premiums earned, the combined ratio,
+  investment income, book value per share, the pre-tax margin) and Progressive's own rule-T thresholds over 1997-2006; Progressive files a
+  results release every month, and a print is the release of a quarter's last month (Item 2.02, its 'Quarter' columns), the other months'
+  releases reporting no quarter and so no print (each read; decided here), the quarter's total revenues, investment income and pre-tax income
+  being the year-to-date statement less the previous quarter-end release's (checked against the 10-Qs, 24 of 24); every release filed during
+  the session or before the open, so the two Friday prints (2008-10-10, 2009-07-10) date their own week; prices as traded (Yahoo's 2002 and
+  2006 splits inside the window precede every built date; every EPS figure from the 10-Ks' Ten Year Summary after both, the older diluted
+  share counts restated by the builder, `shares_published`); EPS GAAP diluted (no figure excluding one-offs is published: "We also do not
+  provide earnings estimates to the market"; realized gains and losses recur, the CB rule), 2000's $0.05 kept (an underwriting-loss year;
+  BEAR -84.8%/yr, XBULL +287%/yr on every date) and FY2008 ($(0.10), the realized losses and impairments) a loss, excluded as the latest
+  year, so FY07's $1.65 anchors every date from the Q4 2007 print; no guide in any filing, so BASE is the latest quarter's total revenue
+  growth (-37.9% and +66.6%/yr on the 2008-2009 realized losses) plus the buyback; the annual variable dividend ($0.0325, then $0.145, then
+  none for 2008), the $2.00 extraordinary dividend of 2007 not a rate (no price factor); DURABLE to the FY2007 vintage, CYCLICAL from the
+  FY2008 10-K's "Historically, the auto insurance industry has been known as a cyclical industry" (label only), no live theme; Name Your
+  Price, Progressive Home Advantage, American Strategic Insurance and Protective Insurance Corporation join the anachronism list; CHEAP and
+  BUY on all 105 dates; a five-year window moves 40 classes, FY2008 at a derived $1.29 13, FY2000 excluded 7, the signals at BEAR or XBULL
+  0; verbatim 397/397, controls 16/16 (0 earlier), leak scan 0, forward references 0, firewall 0 changes at 12 cutoffs; the live
+  `pgr_signal_model.py` and any PGR profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026
+  analyses, never inputs; the MA, C, FISV and KKR batches are separate (retro/README.md, "PGR").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
