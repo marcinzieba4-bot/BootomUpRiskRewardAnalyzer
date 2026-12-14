@@ -21,6 +21,8 @@ rows = []
 for d in sorted(glob.glob(os.path.join(REPO, "staging", "retrospective", "KKR", "20*"))):
     if os.path.basename(d)[:4] not in sys.argv[1].split(","):
         continue
+    if not os.path.exists(os.path.join(d, "outcome.json")):     # (KKR 2022-2026) no horizon elapsed yet: no outcome
+        continue
     a = json.load(open(os.path.join(d, "analysis.json")))
     o = json.load(open(os.path.join(d, "outcome.json")))
     src = open(os.path.join(d, "model.py"), encoding="utf-8").read()
