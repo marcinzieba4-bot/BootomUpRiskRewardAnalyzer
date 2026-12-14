@@ -57122,7 +57122,8 @@ Controls and checks (before any outcome):
   2022-05-31 is after AS_OF"), and the notes were made vintage-dependent before any outcome.
 - **Firewall** (after the build was committed, before any outcome; the KKR block now also plants a vintage's no-guidance words and
   energy-transition watch quote, the GENAI and GLP1 readings, the repurchase increases and a successor's KKR Holdings quote):
-  FIREWALL_RESULT
+  at the 9 cutoffs above, 0 refusals changed (no date of the range is refused, so the gate's control is vacuous, 0 of 0), and the planted
+  later facts and tenfold prices change 0 of the 568 to 826 earlier models, with no planted text.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 150, CHEAP 96, FAIR 12.** Legacy tiers AVOID 142, BUY 108, WATCHLIST 7, ACCUMULATE 1.
