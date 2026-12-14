@@ -57754,6 +57754,148 @@ Judgement calls that could carry hindsight:
 - DURABLE on the 10-Ks' words, the FY2007 risk factor read as the clients' cycle, and OFFSHORE read as in scope but not acknowledged
   (labels only).
 
+### FISV 2010-2013: four more vintages, sixteen prints, adjusted EPS ranges display only, the year-just-ended internal growth estimate, the 2013 two-for-one split, CLOUD read on the 10-Ks' words
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for FISV, 2010-2013. same rules as before"); the code is
+branch `claude/gifted-tesla-lvade2` at 4fa158d507, the coordinating session's merge with FISV 2008-2009; nothing else was merged in.
+Built in a new session without opening the 2008-2009 outcomes or findings (`outcome.json`, FINDINGS, SERIES). The method is still r2,
+and every encoding of the 2008-2009 section stands. No fact, parameter, outcome or finding of another ticker enters a FISV model (MA,
+PGR, C and KKR, extended in other sessions at the same time, included), and no 2026 analysis of Fiserv was opened. **A full-data batch:**
+on 2026-12-14 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name again.
+
+```bash
+python3 retro/tools/edgar.py fetch 798354 DIR --from 2009-12-19 --to 2014-03-15 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/fisv/gen_fisv.py --filings DIR --out DIR/FISV_0809.json      # byte for byte the 2008-2009 sheet
+python3 -I retro/generators/fisv/gen_fisv_1013.py --filings DIR --facts-in DIR/FISV_0809.json   # writes retro/facts/FISV.json
+python3 -I retro/tools/verbatim.py DIR/checklist_fisv_1013.json                         # 237/237
+python3 retro/build_fisv.py --weekly 2008-01-01 2009-12-31                              # regression: the 105 models unchanged
+python3 retro/build_fisv.py --weekly 2010-01-04 2013-12-31                              # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/fisv/controls_fisv.py --from 2009-12-19 --to 2013-12-31 --start 2008-01-01 --end 2013-12-31
+python3 retro/generators/fisv/sens_fisv_1013.py SCRATCH
+```
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Item
+2.02, Exhibit 99.1: the condensed statements of income, the GAAP-to-adjusted reconciliations, the internal revenue growth tables, the
+outlook paragraphs and the non-GAAP definitions); the 8-K of 2013-01-14 (the Open Solutions closing, with a press release of preliminary
+2012 results and preliminary 2013 guidance under Item 2.02); the 8-K of 2013-12-03 (Item 5.03, the two-for-one split); and Items 1, 5 and
+6, the statements of income and cash flows and the segment notes of the FY2009-FY2012 10-Ks, each searched in full for 'cyclical',
+'offshore' and 'cloud'. Every other 8-K of the range was read by its items and first paragraph (officers, directors, the annual meetings'
+votes, bylaws, credit agreements, notes offerings): none states a number for a year the models use. **Not read:** the 10-Qs (the
+releases carry every figure the models use), the proxy statements and the presentations and webcasts the releases point to (not
+filed). Source ids `FV24`-`FV45`. Decided on 2026-12-14, before any 2010-2013 model was built or any of its outcomes computed:
+
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:18-16:47 ET; the calls at 4 p.m. Central), so
+  each counts from the next trading day, as in 2008-2009; the FY2009-FY2011 10-Ks were accepted during the session (2010-02-26,
+  2011-02-24, 2012-02-24) and the FY2012 10-K after it (2013-02-22 16:37 ET, from 2013-02-25). Each Q4 release came three weeks before
+  its 10-K, so the Q4 print's full year extends the history until the 10-K (`fy_actual`), and its year-ago column is a `restatements`
+  record as in 2008-2009 (no year changes: each equals the 10-K's).
+- **Four more vintages** (the FY2009-FY2012 10-Ks): EPS and total revenue from each 10-K's Item 6 (five years, millions), diluted shares
+  from its statement of income (three years), and the years before them carried from the latest earlier vintage with their own sources
+  (`carried_from`), the ten fiscal years to the latest one. The FY2009 10-K's five years are on its own continuing basis (2005 $2.28,
+  2006 $2.12, 2007 $2.44, 2008 $2.20, Loan Fulfillment Solutions discontinued), as published. GAAP diluted EPS from continuing operations every
+  year: FY09 $3.04 (with its $0.04 CheckFree tax settlement), FY10 $3.34 (with the $26M loss on early debt extinguishment), FY11 $3.40
+  (the $85M loss on early debt extinguishment, $0.37 a share), FY12 $4.34; no year meets the AAPL FY2002 test or its mirror (the largest
+  listed item, 2011's debt extinguishment, is under a tenth of the year), and the company's adjusted EPS still removes the recurring
+  amortization of acquisition-related intangible assets, so GAAP stands. 'Total revenue' (singular) from the FY2010 10-K and the Q1 2010
+  release is the same line.
+- **Current-FY EPS: the last full year's GAAP EPS on every date** (the rollover rule). Every EPS range of 2010-2013 is the adjusted EPS
+  (FY2010 $3.96-4.07, FY2011 $4.42-4.54 then $4.54-4.60, FY2012 $5.04-5.20 then $5.08-5.20, FY2013 $5.88-6.07, $5.84-6.03 after the
+  Club Solutions divestiture, $5.94-6.02), each release's non-GAAP paragraph listing "non-cash intangible asset amortization expense
+  associated with acquisitions" among the items it removes: display only (`adj_eps_guides`, the 2008-2009 reading). So FY08's $2.20
+  stands to the Q4 2009 print, then FY09's $3.04, FY10's $3.34, FY11's $3.40 and, from the Q4 2012 print (2013-02-06), FY12's $4.34. The
+  preliminary-results 8-K's adjusted EPS growth figures ("approximately 12 percent" for 2012, "15 to 18 percent" for 2013) are words with
+  no field (`guide_words`; the builder's label says "adjusted EPS growth only, no field" where no range is in force).
+- **Forward revenue growth: the fiscal year's adjusted internal revenue growth guide, as decided in 2008** (no next-quarter guide in the
+  range): FY2010 1-3%, FY2011 2-4%, FY2012 3.0-4.5% and FY2013 3-4%, then the Q3 2013 release's "approximately 3 percent" (a point), each
+  reaffirmation recorded as a guide of its own. From 2012 the same sentences also give an adjusted revenue growth with acquisitions in
+  (4-6% for 2012; "in excess of 10 percent", a bound, then "approximately 10 percent" for 2013, Open Solutions in): shown in the guide
+  line only, the internal figure staying BASE. The **preliminary-results 8-K of 2013-01-14** is no print (no statement of income: the
+  WM rule); its "2012 adjusted internal revenue growth to be at 2 percent for the full year" is an estimate for the year just ended,
+  read as that year's guide (a point, the TMO and UPS rule; 3 dates, 2013-01-18 to 2013-02-01), and its preliminary 3-4% for 2013 a
+  guide the Q4 2012 release repeats. Plus the buyback; no margin guide, so no guided step.
+- **The two-for-one split** (the 8-K of 2013-12-03: "each share of Common Stock outstanding or held in treasury immediately prior to the
+  Record Date was changed into two shares", the additional shares delivered on 2013-12-16) is a `splits` record effective on Yahoo's
+  split date, 2013-12-17, the first trading day on the new basis (the V and MA encoding), marked `per_share_restated`: from it the
+  builder's `on_basis` (new for FISV) divides every per-share fact published before it by 2 (each vintage's EPS by its source's date,
+  the prints' EPS, the restatements, the ranges shown) and multiplies every share count by 2, after the checks on the published
+  figures; the 2001 split is not marked (every EPS figure in the sheet came after it). The close is as traded (Yahoo's close times the
+  2018 factor only: $57.83 on 2013-12-20 against $111.84 on 2013-12-13); the P/E distribution is the same on either basis (asserted on
+  2013-12-13 and 2013-12-20). The builder still refuses a date on or after the unencoded 2018-03-20 factor.
+- **Signals, thresholds and the growth factor as in 2008-2009** (rule T over 1997-2006, frozen). Each print against the year-ago quarter
+  as its own release shows it, so the 2013 prints' year-ago columns are without Club Solutions (sold 2013-03-14, discontinued) and the
+  2013 quarters hold Open Solutions from 2013-01-14, as published (the Q1 2013 print's $40M of merger and integration costs in its
+  margins). The Q2 2011 and Q3 2011 debt extinguishment losses stay in their pre-tax margins (as published; the next year's prints show
+  the reversal against them, Q2 2012 +676bp).
+- **Durability: DURABLE, risk 2, label only.** No FY2009-FY2012 10-K uses the word cyclical (asserted by the generator).
+- **OFFSHORE** stays in scope and not acknowledged: no FY2009-FY2012 10-K uses the word offshore or names an offshore or Indian provider in
+  its Competition section (asserted). **CLOUD** (live from 2012-10-30, scoped to public cloud displacing on-premise hardware, storage,
+  legacy databases and data-center outsourcing) is read as in scope, as Fiserv's account and transaction processing for financial
+  institutions is hosted in its own data centers (data-center outsourcing, the IBM encoding), on the watch list but not
+  company-acknowledged, since neither the FY2011 10-K in force on 2012-10-30 nor the FY2012 10-K contains the word cloud (asserted, the
+  vintage's `cloud` reading); no factor pair, no evidence, the theme signal at 2/4: label only, decided here.
+- **Dividends:** none (each 10-K: "We have never paid dividends on our common stock, and we do not anticipate paying dividends in the
+  foreseeable future."). **Listing:** Nasdaq: FISV on every date. No change of name.
+- **Segment bridge** (display only): each 10-K's segment total revenues before Corporate and Other (Financial and Payments in FY2009;
+  Payments and Financial from FY2010).
+- **Anachronism list:** no name added (the 2008-2009 batch's Popmoney, Zelle, Clover Network and Finxact stand; no model of the range
+  quotes Popmoney).
+
+Controls and checks (before any outcome):
+- **Regression:** `gen_fisv.py` regenerates the 2008-2009 sheet byte for byte, `gen_fisv_1013.py` asserts every earlier fact unchanged,
+  and the 105 models of 2008-2009 rebuild byte for byte (`git status` clean).
+- **`retro_tool run` passes on all 209 dates** with no warning (run with a scratch `--archive` so each run skips the shared index
+  rebuild, then one `index`; the outputs are byte for byte those of a run against `staging/retrospective`, checked on 2010-01-08).
+- **Generator:** every figure read from its own labelled row; every rate, margin and change computed and re-derived by the builder; 237
+  strings checked word for word against their own filings (237/237).
+- **Controls** (`controls_fisv.py` over 2008-01-04 to 2013-12-31, in memory): each 2010-2013 print's revenues +10% (every derived field re-derived, a
+  Q4 print's full-year EPS +0.01), each vintage's last-year EPS and revenue, each adjusted range +$0.10 (display only), each internal
+  growth guide +1 point (decimals and points included), each restatement's EPS +0.01 and each set of words removed: 60 controls over all
+  314 dates of 2008-2013, none changes a model dated before its publication; 59 change from the first weekly date on or after it (the
+  FY2013 EPS words only from the Q4 2012 print, when FY2013 becomes the current year), 1 is inert (the 8-K of 2013-01-14's preliminary
+  FY2013 internal growth guide, which the Q4 2012 release's identical 3-4% replaces before FY2013 is the current year).
+- **Scans:** `leak_scan.py --from 2010-01-01`: 0 hits in 58,584 (model, later token) pairs, the latest print's own token in 209 of 209.
+  `forward_refs.py`: its first run found the split record's note naming the effective date (a date after the 8-K's own), reworded to
+  name the field before any validation output was kept; then 0 in 148 facts. `selftext.py`: 13 misses in 975 tokens, all method words
+  ('FV' source ids, 'The FY'), as in 2008-2009.
+- **Firewall:** `firewall.py` at 2010-02-03, 2010-02-26, 2011-02-04, 2012-02-24, 2012-10-30,
+  2013-01-15, 2013-02-06, 2013-02-25, 2013-05-01, 2013-10-30, 2013-12-04, 2013-12-17 and 2014-01-01, run after the build, validation
+  outputs, controls and this section were committed and pushed, before any outcome: 0 files changed and 0 models with planted text at
+  every cutoff (109 to 314 dates each). The plants are 2008-2009's (a print with absurd figures, a later vintage whose every text and
+  figure is planted, later ranges, guides and words for every year guided, a later Q4 print, restatement, split, listing and dividend)
+  plus, new, a planted cloud reading in the vintage and a later split marked `per_share_restated`.
+
+Seen in the build (method behaviour, not tuned). **CHEAP 100, FAIR 31, RICH 78 of 209 dates** (BUY 113, ACCUMULATE 26, WATCHLIST 31,
+AVOID 39). CHEAP and BUY on all 52 dates of 2010: 20-22x FY08's $2.20 in January, then 15-20x FY09's $3.04 against a ten-year median of
+21.5-22.3x (1998-2007's multiples still in the window). 2011: CHEAP 38, RICH 11, FAIR 3, all BUY, at 15-19x FY10's $3.34 (the RICH and
+FAIR weeks of May-October at 18-19x, as the window's median fell to 20-21x). 2012: FAIR 25, RICH 21, CHEAP 6, at 19-23.5x FY11's $3.40
+(WATCHLIST 24, ACCUMULATE 12, AVOID 11, BUY 5). 2013: RICH 46, CHEAP 4 (2013-02-07 to 2013-03-01, 18x FY12's $4.34 after the Q4 2012
+print), FAIR 3, at up to 26x against a median of 19.1x as the price rose to $105 by October (AVOID 28); the three dates after the split
+at 27x FY12's $2.17 (the same multiple on the new basis). BASE runs +2.7%/yr on the January 2010 dates (the Q4 2009 next-quarter guide
+of 0-2%), then +4.2%, +5.6%, +7.2% and +7.5%/yr on the FY2010-FY2013 internal growth guides (each plus the buyback), +5.4%/yr on the
+three dates of the 2012 estimate and +7.0%/yr on the 2013 point. BEAR is 2008's -10.2%/yr (2008's $2.20 against 2007's $2.45), then
+-9.8%/yr from the FY2009 10-K (against 2007's $2.44); XBULL the 2000-2002 run (+38.8%/yr) until 2000 leaves the ten years at the
+Q4 2010 print (2011-02-04), then 2003-2005's (+30.4%/yr).
+
+How far each call moves the classes (`sens_fisv_1013.py`, no outcome consulted):
+- **the adjusted EPS ranges used as guides** (their midpoints against the GAAP history): 102 classes (RICH to CHEAP 70, FAIR to CHEAP
+  31, RICH to FAIR 1), 96 tiers, 2011-05-13 to 2013-11-15: the batch's largest call, the 2008-2009 decision applied again;
+- **a five-year P/E window:** 77 classes (CHEAP to RICH 34, FAIR to RICH 31, CHEAP to FAIR 12), 75 tiers;
+- **every signal at its BEAR value:** 83 classes (CHEAP to RICH 52, FAIR to RICH 31); **at its XBULL value:** 71 (to CHEAP 52, RICH to
+  FAIR 19);
+- **BASE on reported revenue growth** (no guide; Open Solutions and the dispositions in): 13 classes, 1 tier;
+- **the adjusted revenue growth with acquisitions in as the 2012-2013 guide** (4-6%, then 10%): 8 classes;
+- **no internal growth guide** (the latest quarter's internal growth): 4 classes;
+- **the 8-K of 2013-01-14's 2012 estimate unused** and **the restatements unused:** 0 classes each.
+
+Judgement calls that could carry hindsight:
+- GAAP EPS throughout, as the company's adjusted EPS removes recurring amortization (the 2008-2009 decision; tested above);
+- the internal revenue growth guide as BASE, the adjusted revenue growth with acquisitions shown only (tested above);
+- the 8-K of 2013-01-14's estimate for 2012 read as a guide for the year just ended (tested above);
+- the split effective on Yahoo's date with every earlier per-share fact restated (the P/E distribution and classes are basis-free;
+  three dates);
+- CLOUD read as in scope (data-center outsourcing) but not acknowledged, OFFSHORE as before, and DURABLE on the 10-Ks' words: labels
+  only, no factor.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

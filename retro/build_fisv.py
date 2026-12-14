@@ -35,6 +35,14 @@ and any other live theme until an encoding is decided.
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted after the close (16:16-16:47 ET).
 
+2010-2013 (retro/README.md, "FISV 2010-2013"): the same rules on four more vintages (the FY2009-FY2012 10-Ks, years before each 10-K's
+Item 6 carried from the latest earlier vintage), sixteen more prints and their adjusted ranges (display only) and internal growth
+guides; the preliminary-results 8-K of 2013-01-14 is no print, its 2012 internal growth 'at 2 percent' a guide for the year just ended
+(the TMO and UPS rule); the two-for-one split effective 2013-12-17 ('splits' with 'per_share_restated', on Yahoo's split date: per-share
+facts published before it divided by 2 and share counts multiplied by 2, on_basis, the V and MA encoding); CLOUD, live from 2012-10-30,
+read as in scope for Fiserv's hosted processing (data-center outsourcing) and not acknowledged (no 10-K contains the word cloud), no
+factor (the IBM FY2011 encoding).
+
 Output goes to staging/retrospective/FISV until the series is added to the archive (--out archive/retrospective/FISV).
 
 Usage
@@ -174,6 +182,55 @@ def pct_txt(lo, hi):
     return f"{lo:g}%" if lo == hi else f"{lo:g} to {hi:g}%" if lo < 0 else f"{lo:g}-{hi:g}%"
 
 
+def on_basis(facts, as_of):
+    """(FISV 2010-2013) The fact sheet with every per-share fact on the AS_OF share basis: a split marked 'per_share_restated' and
+    effective on or before AS_OF divides per-share values published before it and multiplies share counts published before it by its
+    ratio (the V and MA helper). A history figure's basis is the date of the filing it comes from ('eps_sources', 'shares_sources'); a
+    print's, a restatement's and a guide's is its own date. The 2001 split is not marked: every EPS figure was published after it and the
+    older share counts are restated in the sheet itself. Before 2013-12-17 this is the identity."""
+    splits = [s for s in facts["splits"] if s.get("per_share_restated") and s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    f = copy.deepcopy(facts)
+    k = lambda basis: math.prod(s["ratio"] for s in splits if basis < s["effective"])
+    pub = lambda sid: f["sources"][sid]["published"]
+    note = "; ".join(f"per share ÷{s['ratio']:g} and share counts ×{s['ratio']:g} for the {s['label']} split effective {s['effective']} "
+                     f"({s['source']})" for s in splits)
+    for v in f["history_vintages"]:
+        for key in ("eps_normalized", "eps_gaap"):
+            v[key] = {y: e / k(pub(v["eps_sources"][y])) for y, e in v[key].items()}
+        v["diluted_shares_m"] = {y: n * k(pub(v["shares_sources"][y])) for y, n in v["diluted_shares_m"].items()}
+        v["normalization"] += f"; {note}, on every year (each published before it)"
+    for p in f["prints"]:
+        r = k(p["published"])
+        if r == 1:
+            continue
+        for d in (p, p["raw"]):
+            d["eps_q"], d["eps_q_prior"] = d["eps_q"] / r, d["eps_q_prior"] / r
+        p["raw"]["dil_sh_m"] *= r
+        p["diluted_shares_m"] = round(p["diluted_shares_m"] * r, 3)
+        p["eps_note"] += f" as published; ${p['eps_q']:.3f} vs ${p['eps_q_prior']:.3f} on the split basis ({note})"
+        a = p.get("fy_actual")
+        if a:
+            a["eps"] /= r
+            a["diluted_shares_m"] *= r
+            a["prior"]["eps"] /= r
+            a["prior"]["diluted_shares_m"] *= r
+            a["note"] += f"; {note}"
+    for x in f["restatements"]:
+        r = k(x["published"])
+        x["eps"] = {y: e / r for y, e in x["eps"].items()}
+        x["diluted_shares_m"] = {y: n * r for y, n in x["diluted_shares_m"].items()}
+    for g in f["eps_guides"]:
+        g["eps_guide"] = [e / k(g["published"]) for e in g["eps_guide"]]
+    for g in f["adj_eps_guides"]:
+        r = k(g["published"])
+        g["eps_adj"] = [e / r for e in g["eps_adj"]]
+        if r > 1:
+            g["doc"] += " (on the split basis)"
+    return f, [s["source"] for s in splits]
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
@@ -197,8 +254,8 @@ def build(as_of, facts, raw, spx, engine, out):
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
-    last_split = max(d for d in splits if d <= as_of)
-    for v in vintages:                                 # the fiscal calendar the vintages state must match the rule
+    for v in vintages:
+        last_split = max(d for d in splits if d <= v["published"])   # the last split before the vintage (a later one: on_basis)                                 # the fiscal calendar the vintages state must match the rule
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
         # every EPS figure is on the share basis of the last split: each was published after it; a share count published before it is
@@ -234,6 +291,10 @@ def build(as_of, facts, raw, spx, engine, out):
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     for p in public:                                   # a print public on AS_OF must match its raw (as published) figures
         check_print(p)
+    # (FISV 2010-2013) every per-share fact on AS_OF's share basis (the 2013 split), after the checks on the published figures
+    facts, split_ids = on_basis(facts, as_of)
+    vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
+    public = [p for p in facts["prints"] if p["published"] <= as_of]
     h = copy.deepcopy(vintages[-1])                    # latest annual history public on AS_OF
     reported = lambda h: {int(k) for k in h["eps_normalized"]}
     # a Q4 print's full-year actuals extend the annual history from its release until the year's 10-K (the ACN rollover rule)
@@ -318,7 +379,8 @@ def build(as_of, facts, raw, spx, engine, out):
     if adj:
         guide_ids.append(adj[-1]["source"])
     if words:      # words with no number: the last range stands (the ACN words rule)
-        eps_label += f"; the {words[-1]['published']} words give no number (the last range stands)"
+        eps_label += (f"; the {words[-1]['published']} words give no number (the last range stands)" if egs else
+                      f"; the {words[-1]['published']} words give adjusted EPS growth only, no field")
         guide_ids.append(words[-1]["source"])
 
     # ── forward revenue growth: the next quarter's internal growth guide, else the fiscal year's, else the latest quarter's ──
@@ -402,17 +464,29 @@ def build(as_of, facts, raw, spx, engine, out):
     # integration and outsourcing) covers Fiserv's outsourced account processing; the vintage 10-K's own words decide whether the
     # company acknowledges it (none names an offshore competitor) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for FISV first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for FISV first",
+                                                                         live)
+    cloud_live = "CLOUD" in [k for _, k, _ in live]
     off = h["offshore"]
     why = h["why"] + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
     watch = [{"theme": "OFFSHORE", "status": "live, in scope; not company-acknowledged; no market read",
               "reason": (f"Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers "
                          f"Fiserv's outsourced account and transaction processing for financial institutions; {off['absent']}. No dated "
                          "evidence shows the market pricing offshore substitution for Fiserv.")}]
+    if cloud_live:    # (FISV 2010-2013) CLOUD: in scope for Fiserv's hosted processing, not acknowledged (the IBM FY2011 encoding)
+        assert "cloud" in h, (as_of, "the vintage in force needs its cloud reading")
+        watch.append({"theme": "CLOUD", "status": "live, in scope; not company-acknowledged; no market read",
+                      "reason": ("Live from 2012-10-30 and scoped to public cloud displacing on-premise hardware, storage, legacy "
+                                 "databases and data-center outsourcing, which covers Fiserv's account and transaction processing hosted "
+                                 f"in its own data centers for financial institutions; {h['cloud']['absent']}. No dated evidence shows the "
+                                 "market pricing cloud substitution for Fiserv.")})
     factors = []
     sig_name, trigger = "Offshore: in scope, not acknowledged", "The 10-K names offshore competitors and pricing pressure"
     theme_summary = ("offshore delivery is live and in scope for Fiserv's outsourcing, but its 10-K names no offshore competitor; no "
                      "dated evidence")
+    if cloud_live:
+        theme_summary += ("; public cloud is live and in scope for its hosted processing, but its 10-K does not mention cloud; no dated "
+                          "evidence")
     stage = "in scope"
     key_tail = ("Account processing is contracted for years at a time; the bear needs bank\n"
                 "  failures and lending volumes to reach the recurring base as well.")
@@ -435,14 +509,15 @@ def build(as_of, facts, raw, spx, engine, out):
     company = h["company"]
     ids = (list(h["sources"]) + [s for s in h["eps_sources"].values() if s not in h["sources"]]
            + [s for s in h["shares_sources"].values() if s not in h["sources"]] + fy_ids + rs_ids
-           + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + [dividend_src, listing[-1]["source"]])
+           + [p["source"] for p in prints] + [public[i - 1]["source"]] + guide_ids + [dividend_src, listing[-1]["source"]] + split_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": f"Yahoo Finance daily prices, {company} common stock ({exchange}: {listed}) and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
                                 f"distribution from {window[0]} (on AS_OF's share basis, after the 2001 three-for-two split, as every "
-                                "per-share fact is)"})
+                                "per-share fact is" + (", and after the 2013 two-for-one split, every earlier per-share fact restated to "
+                                                       "it" if split_ids else "") + ")"})
     for s in sources:
         assert s["published"] <= as_of, (as_of, s["id"])
 

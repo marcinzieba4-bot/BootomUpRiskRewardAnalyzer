@@ -2953,7 +2953,7 @@ touching either directory.
   release's year) was refused by `retro_tool run` and fixed before any outcome; the live `c_signal_model.py` and any C profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs; the MA, PGR, FISV
   and KKR batches are separate (retro/README.md, "C").
-  FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2009-12-31 so far),
+  FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the VMC machinery (`build_fisv.py`,
   `fisv_engine.py.tmpl`, the TMO signal set, `retro/generators/fisv/`); FISV is the series key, Yahoo's symbol and the listing on every
   built date (a later range prints each date's symbol); prices as traded (Yahoo's x4 for the 2013 and 2018 splits undone; the 2001
@@ -2976,6 +2976,20 @@ touching either directory.
   moves 38 classes, the signals at BEAR 58, every batch reading (the FY2007 range, the adjusted ranges as guides, the guide, reported
   revenue as BASE, the restatements) 0; the live `fisv_signal_model.py`, any FISV or FI profile in `data/business_profiles.json`,
   `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs; the MA, PGR, C and KKR batches are separate
-  (retro/README.md, "FISV").
+  (retro/README.md, "FISV") From 2010 (a full-data batch,
+  `gen_fisv_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none
+  refused; the FY2009-FY2012 10-Ks are four more vintages (Item 6's five years and the statements' three, the rest carried,
+  `carried_from`); GAAP diluted EPS from continuing operations every year (FY09 $3.04, FY10 $3.34, FY11 $3.40 with the $85M debt
+  extinguishment loss, FY12 $4.34; no year near the one-off tests), every EPS range adjusted (amortization removed), display only, so the
+  last full year's GAAP EPS stands on every date (the adjusted ranges as guides move 102 classes, the batch's largest call); BASE the
+  fiscal-year adjusted internal revenue growth guides (1-3%, 2-4%, 3.0-4.5%, 3-4%, then 'approximately 3 percent', a point), the 2012-2013
+  adjusted revenue growth with acquisitions in shown only; the preliminary-results 8-K of 2013-01-14 is no print, its 2012 internal growth
+  'at 2 percent' a guide for the year just ended (the TMO and UPS rule); Open Solutions (2013-01-14) and the Club Solutions sale as
+  published; the two-for-one split is a `splits` record effective on Yahoo's date, 2013-12-17, marked `per_share_restated` (`on_basis`,
+  new in `build_fisv.py`: per-share facts published before it divided by 2, share counts multiplied by 2, prices as traded; the builder
+  refuses dates from the 2018-03-20 factor); no dividend; DURABLE (no 10-K says cyclical); OFFSHORE as before, CLOUD (live 2012-10-30)
+  read as in scope for Fiserv's hosted processing (data-center outsourcing, the IBM encoding) but not acknowledged, no FY2009-FY2012 10-K
+  containing the word cloud (label only); no anachronism added; CHEAP 100, RICH 78, FAIR 31 of 209 dates (CHEAP on all of 2010, RICH on
+  46 of 2013); built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "FISV 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

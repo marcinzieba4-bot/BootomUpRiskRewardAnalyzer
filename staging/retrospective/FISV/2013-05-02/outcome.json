@@ -1,0 +1,74 @@
+{
+ "_doc": "HINDSIGHT — computed after the fact from market data; not an input to the analysis.",
+ "ticker": "FISV",
+ "as_of": "2013-05-02",
+ "computed": "2026-12-14",
+ "data_source": "Yahoo Finance daily closes + dividends (FISV, benchmark SPY)",
+ "horizons": {
+  "6m": {
+   "date": "2013-11-01",
+   "price": 104.85,
+   "dividends": 0,
+   "total_return_pct": 21.5,
+   "benchmark_total_return_pct": 11.4,
+   "excess_pct": 10.1,
+   "hurdle_pct": 7.2
+  },
+  "1y": {
+   "date": "2014-05-02",
+   "price": 123.16,
+   "dividends": 0,
+   "total_return_pct": 42.7,
+   "benchmark_total_return_pct": 19.9,
+   "excess_pct": 22.8,
+   "hurdle_pct": 15.0
+  },
+  "2y": {
+   "date": "2015-05-01",
+   "price": 157.32,
+   "dividends": 0,
+   "total_return_pct": 82.3,
+   "benchmark_total_return_pct": 36.6,
+   "excess_pct": 45.7,
+   "hurdle_pct": 32.2
+  },
+  "3y": {
+   "date": "2016-05-02",
+   "price": 198.2,
+   "dividends": 0,
+   "total_return_pct": 129.7,
+   "benchmark_total_return_pct": 37.5,
+   "excess_pct": 92.1,
+   "hurdle_pct": 52.1
+  }
+ },
+ "within_2y": {
+  "high": {
+   "date": "2015-04-08",
+   "price": 160.6
+  },
+  "low": {
+   "date": "2013-06-05",
+   "price": 85.21
+  },
+  "max_drawdown_pct": -7.9,
+  "return_to_avg_price_m12_m24_pct": 59.1
+ },
+ "scenario_landing_2y": "XBULL",
+ "call_check_2y": {
+  "expectation": "RICH: should miss the hurdle and lag the benchmark",
+  "hit": false
+ },
+ "profile_drift": {
+  "then": {
+   "kind": "DURABLE",
+   "risk": 2
+  },
+  "today": {
+   "kind": "TURNAROUND",
+   "risk": 3,
+   "why": "Fiserv: Clover/merchant deceleration and guidance reset; core banking base sticky",
+   "reviewed": "2026-09-22"
+  }
+ }
+}
