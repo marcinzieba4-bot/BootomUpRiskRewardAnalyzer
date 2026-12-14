@@ -3005,7 +3005,7 @@ touching either directory.
   non-GAAP figures from FY2019 38, the n/r signal at its extremes 6-8; verbatim 464/464, controls 35/35 and 27 more (0 earlier), leak scan
   0, forward references 0, firewall 0 changes at 29 cutoffs; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "MA 2022-2026").
-  C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2021-12-31 so far),
+  C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2026-12-11),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the WFC bank machinery
   (`build_c.py`, `c_engine.py.tmpl`, `retro/generators/c/`); C is the series key, matched as such, never as a bare letter; Yahoo's series is
   the registrant's (Travelers Group to the 1998 Citicorp merger), its 1999 and 2000 splits inside the window are `splits` records and its
@@ -3071,6 +3071,25 @@ touching either directory.
   all 40 9.01-only 8-Ks opened (offering exhibits); no anachronism added; RICH 126, CHEAP 45 (2020-02-28 to 2020-12-31, on FY19's $8.04),
   FAIR 38 of 209 dates; the signals at BEAR move 38 classes, a five-year window 24; built in a new session without opening the 2008-2017
   outcomes or findings (retro/README.md, "C 2018-2021").
+  From 2022 (a full-data batch, `gen_c_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged; C's last range):
+  258 dates, 2022-01-07 to 2026-12-11 (the last complete week before 2026-12-14), none refused, no Yahoo factor; the FY2021-FY2025 10-Ks
+  are five more vintages (each still prints a five-year summary, the rest carried); two reclassifications as published: deposit insurance
+  into operating expenses (the FY2021 10-K, 2017-2021, 2012-2016 a seam) and transaction processing fees into contra-revenue (the FY2025
+  10-K, 2021-2024), each year's revenue restated from the Q4 release that first prints it (`restates_revenue`, the JPM encoding); the recast
+  8-Ks of 2022 (the 2022 segments, the FY2021 10-K under ASC 280), 2024-01-10 and 2026-04-03 hold the consolidated years unchanged
+  (asserted), no vintage; GAAP diluted EPS from continuing operations (FY21 $10.14, FY22 $7.11, FY23 $4.04, FY24 $5.95), the releases giving
+  quarters only excluding divestiture-related impacts or notable items and the FY2023 10-K's $6.44 also removing a transfer-risk reserve
+  build (a lender's credit cost, the C 2020 reading: 4 classes), and FY2025 at the Q4 2025 supplement's $7.97 excluding the Banamex goodwill
+  impairment and the AO Citibank loss on sale (GAAP $6.99; the ACN rule, the FY2018 encoding; 0 classes); no guide in any filing (the
+  earnings presentations unfiled, exhibit 99.3 the securities list; references to call targets and a RoTCE target quoted in `no_guide`),
+  so BASE is the latest quarter's revenue growth plus the buyback on every date; dividends $0.53, $0.56, $0.60 and $0.67 a quarter from the
+  Q2 10-Qs (the CCAR 8-Ks intentions); six Friday earnings 8-Ks accepted during the session date their own week (the SCHW rule, new in
+  `build_c.py`; 2 classes); CRYPTO on the watch list from the FY2021 10-K's digital asset words (`crypto_quote`, the JPM and WFC encoding,
+  text only, no factor pair), GENAI and GLP1 out of scope on each 10-K's words (`theme_text`); the non-accrual page's segment totals from
+  Q1 2022; all 41 9.01-only 8-Ks opened (40 offering exhibits, and the Q2 2024 earnings 8-K); "Legacy Franchises", "Personal Banking and
+  Wealth Management" and "Legacy Holdings Assets" join the anachronism list; CHEAP 104 (2022-01-14 to 2024-01-05, on FY21's $10.14 and
+  FY22's $7.11), RICH 152, FAIR 2 of 258 dates; a five-year window moves 16 classes, the signals at BEAR 3; built in a new session without
+  opening the 2008-2021 outcomes or findings (retro/README.md, "C 2022-2026").
   FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2026-12-11),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the VMC machinery (`build_fisv.py`,
   `fisv_engine.py.tmpl`, the TMO signal set, `retro/generators/fisv/`); FISV is the series key, Yahoo's symbol and the listing on every

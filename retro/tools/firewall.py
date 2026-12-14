@@ -123,6 +123,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
     python3 retro/tools/firewall.py 2018-01-01 C            # C 2014-2017: also later readings of the 2015 themes (theme_text)
     python3 retro/tools/firewall.py 2022-01-01 C            # C 2018-2021: also later EV and CRYPTO readings and a later full-year revenue guide
+    python3 retro/tools/firewall.py 2026-12-12 C            # C 2022-2026: also later GENAI and GLP1 readings and later crypto words (the watch list)
     python3 retro/tools/firewall.py 2022-01-01 ETR          # ETR 2018-2021: also planted EV and CRYPTO readings and a display-only (unused) guide
     python3 retro/tools/firewall.py 2026-11-28 VMC          # VMC 2022-2026: also later readings of the 2022-2023 themes (GENAI, GLP1)
     python3 retro/tools/firewall.py 2026-11-28 ETR          # ETR 2022-2026: also planted GENAI and GLP1 readings and a later print with no merchant price (n/r)
@@ -3824,6 +3825,10 @@ try:
         # (C 2018-2021) a later vintage's own readings of the 2020 themes (EV, CRYPTO, once live), and a later full-year revenue
         # guide, C's one guide kind, for every year guided before CUTOFF and for the cutoff's year and the next
         v["theme_text"].update({k: "PLANTED" for k in ("EV", "CRYPTO")})
+        # (C 2022-2026) a later vintage's own readings of the 2022-2023 themes (GENAI, GLP1, once live) and its own crypto words, which
+        # put CRYPTO on the watch list once live
+        v["theme_text"].update({k: "PLANTED" for k in ("GENAI", "GLP1")})
+        v["crypto_quote"] = ["PLANTED"]
         for y in sorted({g["fy"] for g in f.get("guides", []) if g["published"] < cutoff and g.get("kind") == "fy_revenue_growth"}
                         | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["guides"].append({"published": later, "source": last["source"], "fy": y, "kind": "fy_revenue_growth",

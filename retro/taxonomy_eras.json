@@ -4692,6 +4692,24 @@
     "term": "Project Elevate",
     "first_seen": "2026-02-19",
     "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV 2022-2026\")"
+   },
+   {
+    "term": "Legacy Franchises",
+    "first_seen": "2022-01-14",
+    "approx": false,
+    "note": "Citigroup's reporting unit for its exited consumer franchises (C 2022-2026): first in the filings read for C 2018-2026 in the Q4 2021 earnings release, 8-K 0001104659-22-004263, accepted 2022-01-14 10:06 ET (during the session); no earlier filing read names it"
+   },
+   {
+    "term": "Personal Banking and Wealth Management",
+    "first_seen": "2022-01-14",
+    "approx": false,
+    "note": "Citigroup's operating segment from the first quarter of 2022 to the fourth quarter of 2023 (C 2022-2026): first in the filings read for C 2018-2026 in the Q4 2021 earnings release, 8-K 0001104659-22-004263, accepted 2022-01-14 10:06 ET (during the session); no earlier filing read names it"
+   },
+   {
+    "term": "Legacy Holdings Assets",
+    "first_seen": "2022-03-02",
+    "approx": false,
+    "note": "a component of Citigroup's Legacy Franchises (C 2022-2026): first in the filings read for C 2018-2026 in the summary historical financial information of the 8-K 0001104659-22-028867 (Item 7.01), accepted 2022-03-01 19:31 ET (after the close: counts from 2022-03-02); no earlier filing read names it"
    }
   ]
  }

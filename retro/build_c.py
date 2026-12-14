@@ -365,17 +365,44 @@ def build(as_of, facts, raw, spx, engine, out):
     for k in live:
         if k not in readings and k in h.get("theme_text", {}):
             readings[k] = f"{k}, live from {themes[k]['live_from']}, is scoped to '{themes[k]['scope']}': {h['theme_text'][k]}"
+    if "CRYPTO" in live and h.get("crypto_quote"):     # (C 2022-2026) read below: on the watch list
+        readings["CRYPTO"] = "CRYPTO, live from"
     unread = [k for k in live if k not in readings]
     if unread:
         sys.exit(f"{as_of}: the C builder has no reading of the live theme(s) {unread} on Citigroup's filings; decide one first")
     old_scope = "(OFFSHORE is scoped to IT services)"
     assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
-    if len(live) > 1:
+    if len(live) > 1 and not h.get("crypto_quote"):
         why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in sorted(live, key=lambda k: themes[k]["live_from"])) + ")")
+    # (C 2022-2026) from the FY2021 10-K the competition risk factor names digital assets among the emerging technologies that could
+    # "intensify competition and accelerate disruption in the financial services industry" ('crypto_quote' on the vintage, a list of
+    # verbatim fragments): CRYPTO is live and scoped to banks, so the 10-K in force puts it on the watch list, company-acknowledged, with no
+    # market read (the JPM and WFC encoding: no factor pair, the theme signal stays at 2/4, so only text changes)
+    on_watch = "CRYPTO" in live and bool(h.get("crypto_quote"))
+    if on_watch:
+        cr = themes["CRYPTO"]
+        readings["CRYPTO"] = f"CRYPTO, live from {cr['live_from']}, is scoped to '{cr['scope']}': on the watch list (below)"
+        why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in sorted(live, key=lambda k: themes[k]["live_from"])) + ")")
+        said = " ... ".join(f"'{x}'" for x in h["crypto_quote"])
+        val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+        stage = "crypto"
+        watch = [{"theme": "CRYPTO", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live: Citigroup's own FY20{tenk_label[2:]} 10-K says {said}. The stock trades at {close / eps_now:.1f}x "
+                             f"{fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market "
+                             "pricing crypto disintermediation of Citigroup's deposits and payments specifically.")}]
+        sig_name = "Crypto: disintermediation of deposits and payments"
+        trigger = "Payments and deposits move to digital assets that need no bank faster than Citi adapts its products"
+        theme_summary = "crypto is live and company-acknowledged; no dated evidence ties the multiple to it"
+        empty = "no theme in taxonomy_eras.json is live for a bank holding company on these dates ("
+        tail = "), so the watch list is empty and these words stay here (the PEP obesity rule)"
+        assert why.count(empty) == 1 and why.count(tail) == 1, (as_of, "the vintage's why must hold the empty-watch-list sentence once")
+        why = why.replace(empty, "the themes live on these dates are read on its filings (").replace(
+            tail, "); CRYPTO is scoped to banks, so the 10-K's digital asset words put it on the watch list, company-acknowledged, with no "
+                  "dated evidence that the market prices it for Citigroup")
     # (C 2018-2021) CRYPTO, live from 2020-10-21, is the first live theme whose scope names banks: Citigroup is in it, but no 10-K of the
     # range names crypto or digital currencies (its reading says so), so the watch list stays empty (the SCHW and FISV reading) and the
     # "why" no longer says that no theme is live for a bank holding company
-    if "CRYPTO" in live:
+    elif "CRYPTO" in live:
         empty = "no theme in taxonomy_eras.json is live for a bank holding company on these dates ("
         tail = "), so the watch list is empty and these words stay here (the PEP obesity rule)"
         assert why.count(empty) == 1 and why.count(tail) == 1, (as_of, "the vintage's why must hold the empty-watch-list sentence once")
@@ -387,10 +414,13 @@ def build(as_of, facts, raw, spx, engine, out):
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
     # only a print public before the open can meet AS_OF's close: Citigroup released before the open, so a print dated AS_OF occurs
     # only in a week with no trading day after it (the Friday releases of 2008-2009)
+    # (C 2022-2026) an 8-K accepted during the session on a Friday dates its own week and meets that Friday's close (the SCHW rule)
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
-        assert "before the open" in same_day[-1].get("release_time", ""), (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
-        tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+        rt = same_day[-1].get("release_time", "")
+        assert "before the open" in rt or "during the session" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the close")
+        tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if "before the open" in rt else
+               f"(day of the {same_day[-1]['quarter']} print, released during the session)")
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
