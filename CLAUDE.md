@@ -3013,7 +3013,7 @@ touching either directory.
   through 2011-04-15, RICH on every date from 2011-12-02, as BEAR stays 2006-2007's -86.9%/yr); a five-year window moves 45 classes,
   FY2007 excluded (the 2008-2009 call) 35, a flat share history 19, the signals at BEAR 12, every encoding of this batch 0; built in a
   new session without opening the 2008-2009 outcomes or findings (retro/README.md, "C 2010-2013").
-  FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2017-12-29 so far),
+  FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the VMC machinery (`build_fisv.py`,
   `fisv_engine.py.tmpl`, the TMO signal set, `retro/generators/fisv/`); FISV is the series key, Yahoo's symbol and the listing on every
   built date (a later range prints each date's symbol); prices as traded (Yahoo's x4 for the 2013 and 2018 splits undone; the 2001
@@ -3060,6 +3060,21 @@ touching either directory.
   outlook (its own name in the label); ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's words (`theme_notes`) and out of
   scope, the 'electronic commerce' Fiserv's own payments business (text only); no dividend, no split, no anachronism added; RICH and AVOID
   on all 208 dates (22.6-36.9x against a 19x median); the adjusted EPS guides move 33 classes, every other tested call 0; built in a new
-  session without opening the 2008-2013 outcomes or findings (retro/README.md, "FISV 2014-2017").
+  session without opening the 2008-2013 outcomes or findings (retro/README.md, "FISV 2014-2017"). From 2018 (a full-data batch,
+  `gen_fisv_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31,
+  none refused; the FY2017-FY2020 10-Ks are four more vintages; the 2018-03-20 two-for-one split is a second `splits` record marked
+  `per_share_restated` (on_basis applies both, each figure by its own date; no Yahoo factor left unencoded); GAAP EPS every year, all
+  kept (FY17 $5.71, then $2.86, with the Tax Act's $1.28 of benefits, under the mirror test; FY18 $2.87 with the Lending Solutions gain;
+  FY19 $1.71 and FY20 $1.40 with the First Data merger costs, under half), every EPS range adjusted (display only), so the last full
+  year's GAAP EPS stands, but for the preliminary-results 8-K of 2019-01-16's GAAP $2.87-2.88 for 2018, a guide for the year just ended
+  (`how`, new); First Data (2019-07-29) in the figures as published, its shares read as dilution in BASE; BASE the internal revenue
+  growth guides (FY2018's "at least 4.5 percent" a bound, no field; FY2019 4.5-5% without the pending First Data, then a combined 6%;
+  FY2020 6-8%, withdrawn by the Q1 2020 release: `withdrawals`, new for FISV; FY2021 8-12% to 11%); Q2 2020's EPS printed '—' ($0.00),
+  so Q2 2021's EPS growth is None (n/m); OFFSHORE company-acknowledged from the FY2017 10-K, which names Infosys Ltd. among the Financial
+  segment's competitors (the IBM reading, a factor pair netting to zero; the FY2014-FY2016 10-Ks named it too, a miss of the 2014-2017
+  batch flagged for the owner, not corrected), CLOUD in scope but not acknowledged, EV out of scope and CRYPTO in scope but off the watch
+  list (no 10-K names it; `theme_notes`, text only); DURABLE; no anachronism added; RICH 196, FAIR 13 of 209 dates; the adjusted EPS guides move 66 classes, BASE on reported revenue 51, the signals at XBULL 28, a five-year window 25, FY2017 without the Tax Act benefits 13; a
+  first-draft text leak (the 2018 split and First Data shares in the FY2017 vintage's notes) was caught by `forward_refs.py` and fixed
+  before any outcome; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "FISV 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
