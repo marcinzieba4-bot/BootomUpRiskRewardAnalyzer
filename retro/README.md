@@ -57840,6 +57840,173 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/MA/FINDINGS.md` ("2018-2021"): hypotheses, never inputs.
 
+### MA 2022-2026: GAAP every year, no gross revenue from the FY2022 10-K (the net-to-gross signal n/r from Q1 2023), no outlook in any filing, CRYPTO's factor pair from the company's own crypto programs, the last date 2026-12-11
+
+**What was asked and what was built.** On 2026-12-14 the coordinating session asked for MA 2022-2026 on the same rules, MA's last range,
+built on the branch `claude/gifted-tesla-lvade2` (3cf8e20e07, 77 tickers). All 258 weekly dates were built, 2022-01-07 to 2026-12-11,
+none refused, from the same fact sheet, builder and engine (thresholds unchanged: rule T over 1997-2006 on the FY2006 10-K vintage). The
+range starts on 2022-01-03, the Monday after the last built week, and ends on 2026-12-11, the last complete week before the batch started
+on 2026-12-14 (the earlier 2022-2026 batches ended on 2026-11-27 for the same reason). The 2008-2021 sheet regenerates byte for byte from
+`gen_ma.py`, `gen_ma_1013.py`, `gen_ma_1417.py` and `gen_ma_1821.py`, and the 731 earlier models rebuild byte-identical (step 6). Yahoo's
+MA series has no factor after the 2014-01-22 split (checked on the price data to 2026-12-11).
+
+```bash
+python3 retro/tools/edgar.py fetch 1141391 <dir> --from 2009-12-01 --to 2026-12-14 --forms 8-K 10-Q 10-K 8-K/A 10-K/A
+python3 -I retro/generators/ma/gen_ma.py --filings <dir>                  # the 2008-2009 sheet, byte for byte
+python3 -I retro/generators/ma/gen_ma_1013.py --filings <dir>             # 2010-2013, byte for byte
+python3 -I retro/generators/ma/gen_ma_1417.py --filings <dir>             # 2014-2017, byte for byte
+python3 -I retro/generators/ma/gen_ma_1821.py --filings <dir>             # 2018-2021, byte for byte
+python3 -I retro/generators/ma/gen_ma_2226.py --filings <dir>             # appends 2022-2026 -> <dir>/checklist_ma_2226.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ma_2226.json            # 464/464
+python3 retro/build_ma.py --weekly 2022-01-03 2026-12-11                   # 258 dates, 2022-01-07 .. 2026-12-11
+python3 retro/tools/controls.py MA 2022-01-01 2026-12-11
+for c in 2022-01-01 2022-01-27 2022-02-11 2022-04-28 2022-07-28 2022-10-27 2022-11-30 2023-01-26 2023-02-15 2023-04-27 2023-07-27 \
+         2023-08-08 2023-10-26 2024-01-31 2024-02-13 2024-05-01 2024-07-31 2024-10-31 2025-01-30 2025-02-12 2025-05-01 2025-07-31 \
+         2025-10-30 2026-01-29 2026-02-11 2026-04-30 2026-07-30 2026-10-29 2026-12-12; do python3 retro/tools/firewall.py $c MA; done
+python3 retro/generators/ma/sens_ma_2226.py <scratch>                      # the sensitivity table below
+```
+
+**Data.** A full-data batch: on 2026-12-14 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name, and Yahoo's chart
+API served MA, SPY and the S&P 500. Read, by the session's model directly with no delegated transcription: the twenty earnings releases of
+Q4 2021 to Q3 2026 (exhibit 99.1, the only exhibit of each: the headline tables, the statements of operations, balance sheets and cash
+flows, the non-GAAP reconciliations and their footnotes, a search of each for an outlook, guidance or expectation), the fifteen 10-Qs of
+2022-2026 (the revenue table: gross revenue in 2022, its absence from 2023), the FY2021-FY2025 10-Ks (the MD&A's three-year tables, the
+statements of operations, cash flows and balance sheets, the revenue tables, the dividend sentences and table, Items 1 and 1A by the
+sentences quoted and a search of each for "cyclical", "cloud", "streaming", "electric vehicle", "climate", "greenhouse", "oil and gas",
+"generative", "artificial intelligence", "GLP", "obesity", "weight loss", "crypto", "stablecoin", "digital asset" and "e-commerce"), the
+three Item 7.01 8-Ks (2022-03-07, the statement on suspending Russian operations; 2023-02-14, the new net revenue disaggregation;
+2024-11-13, the 2025-2027 objectives) in full, the Item 8.01 8-Ks of 2022-03-01 (Russia and Ukraine), 2024-03-26 and 2025-11-10 (the U.S.
+merchant class settlement agreements) and the 8-K/A of 2024-06-28 (the court's rejection) by their item text, and every other 8-K of
+December 2021 to December 2026 by its items (the debt offerings of 2022-02-22, 2023-03-09, 2024-05-09, 2024-09-05, 2025-02-27 and
+2026-06-08, the credit facilities of 2022-11-14 and 2025-11-12, officers, annual meetings and by-laws: no figure, guide, dividend or
+restatement). **Not read:** the 10-Qs and 10-Ks beyond the tables and sentences named, the XBRL exhibits, the settlement agreements' own
+text, the proxy statements, the debt and credit agreement exhibits, and the presentations and webcasts posted on the website (not filed).
+The sheet is extended by a fifth script, `retro/generators/ma/gen_ma_2226.py`, which loads the 2008-2021 sheet, appends, and asserts every
+earlier fact, source, guide and rule-T value unchanged; each figure is read from its labelled row (kept and asserted present in its own
+filing), each reconciliation by its own column header (the 2022-2023 tables add a net revenue column, and the label "Non-GAAP" becomes
+"Adjusted - Non-GAAP"), every value is computed, and the cross-checks run: each 10-K's year equals its Q4 release's (net revenue,
+operating income, diluted shares) and its two earlier years equal the vintage before (no restatement), each reconciliation's reported
+operating expenses and EPS equal the statement's, the FY2022-FY2025 10-Ks' two revenue categories sum to net revenue, the 8-K of
+2023-02-14's gross revenue less rebates equals net revenue for 2020-2022, each Q4 print's year-ago gross revenue equals the year-ago Q4's,
+and each print's year-ago column equals the year-ago print's (no difference). 464 strings were checked with `verbatim.py` (464/464).
+Source ids `MA130`-`MA158`, in publication order (EDGAR's acceptance time, ET). Decided on 2026-12-14, before any 2022-2026 model was
+built or any outcome of these dates computed:
+
+- **Release timing.** Every release was accepted before the open (08:01-08:07 ET; the call at 9:00 a.m. ET), on a Thursday but Q4 2023,
+  Q1 2024 and Q2 2024 (Wednesdays), so each weekly date is the next trading day; each 10-Q the same day during the session. The 10-Ks:
+  FY2021 2022-02-11 09:52 ET (during the session: the 10-K of the week's Friday), FY2022 2023-02-14 16:48 ET (dated 2023-02-15), FY2023
+  2024-02-13 12:47, FY2024 2025-02-12 14:30, FY2025 2026-02-11 11:04. A Q4 print extends the history to its 10-K: 2, 3, 2, 2 and 2 dates.
+- **EPS: GAAP every year, as from the Q2 2019 release** (FY21 $8.76, FY22 $10.22, FY23 $11.83, FY24 $13.89, FY25 $16.52), as the
+  company's non-GAAP figures ($8.40, $10.65, $12.26, $14.60, $17.01) still exclude the gains and losses on its equity investments, which
+  recur (each release reconciles them every quarter). No year is near the one-off tests: every listed item of each Q4 release's twelve
+  months is under a tenth of the year's net income (asserted; the largest, 2024's $495M of litigation provisions after tax, against
+  $12,874M). FY2017-FY2018 keep the company's figures while they are in the history (the 2018-2021 seam), so BEAR stays FY2020's
+  -19.8%/yr on every date.
+- **The 10-K vintages: the ten fiscal years to the latest one.** Each 10-K reserves Item 6 ("Item 6. Reserved", "Item 6. [Reserved]"), so
+  each takes the MD&A's and the statements' three years and carries the rest (`carried_from`); FY2011 leaves with the FY2021 10-K, then one
+  year a vintage (FY2015 with the FY2025 10-K).
+- **The operating-expense special items still leave the operating margin and the expense signal** (the ACN rule, as before): litigation
+  provisions every year, the Russia-related impacts of 2022, the restructuring charges of Q4 2024 ($190M) and 2026. The 2022 releases' and
+  their year-ago columns' "Russia-related impacts" also adjust net revenue (Q1 2022 $5,167M reported, $5,136M adjusted): net revenue stays
+  as reported, the adjustment in the print's note.
+- **Gross revenue ends with the FY2021 10-K (new for MA).** The Q1-Q3 2022 10-Qs still print gross revenue, and Q4 2021's quarter is the
+  FY2021 10-K's year less the Q3 2021 10-Q's nine months (`gross_later`, as before). The FY2022 10-K reports net revenue by "Payment
+  network" and "Value-added services and solutions", each net of rebates and incentives, with no gross revenue or rebates; the 8-K of
+  2023-02-14 (after the close, dated 2023-02-15, the 10-K's own date) gives the FY2022 gross revenue by source of the "historical
+  presentation" ($35,321M, the sum of its four printed sources) and the rebates ($13,084M), so Q4 2022's quarter is that year less the Q3
+  2022 10-Q's nine months from that date (`gross_later`) and the FY2022 vintage's net-to-gross share comes from it. From the Q1 2023 print
+  no 10-Q or 10-K reports gross revenue or rebates (asserted on each), so the net-to-gross signal is n/r (BASE) on every date from
+  2023-04-28 to the last (`gross_note` on each print, through `ma3_engine.py.tmpl`, the n/r copy that says no later figure follows:
+  `nr3_engine`, checked by the builder). The FY2022-FY2025 vintages' groups are the two net revenue categories. No new signal is chosen in
+  its place: that would be a new rule.
+- **The outlook: none in any filing.** Every release says the slides are on the website (`outlook_elsewhere`, no field), so the last full
+  year's EPS stands on every date (FY20's $6.37 to the Q4 2021 print, then FY21's $8.76 to FY25's $16.52) and BASE is the latest quarter's
+  net revenue growth plus the buyback, with no guided margin step. The 8-K of 2024-11-13's 2025-2027 objectives ("High-end of
+  low-double-digits" net revenue CAGR, "Minimum 55%" operating margin, "Mid-teens" EPS CAGR) are multi-year words, no field, as decided in
+  2008 (its base year rests on a fourth-quarter guidance given on the call). The 8-K of 2022-03-01's shares of 2021 net revenue from Russia
+  (about 4%) and Ukraine (about 2%) are history, not a guide (text only, quoted by the generator); the suspension of Russian operations is in
+  the prints as published.
+- **Dividends,** each from the first filing that states the declared rate: $0.49 (declared 2021-11-30; the FY2021 10-K), $0.57 (the FY2022
+  10-K), $0.66 (the FY2023 10-K), $0.76 (the FY2024 10-K), $0.87 (the FY2025 10-K's dividend table). The repurchases reach BASE through the
+  diluted shares.
+- **Durability and themes: DURABLE.** No FY2021-FY2025 10-K says "cyclical" (asserted). The live themes are read on each vintage's own words
+  (`theme_words`) and out of scope: no 10-K names streaming, electric vehicles, oil and gas, GLP-1 drugs, obesity or weight loss
+  (asserted); e-commerce is a payments field in which Mastercard's programs compete; the cloud (from the FY2022 10-K) is Mastercard's own
+  "cloud-native technology infrastructure" and offerings; climate change appears only among the events that could interrupt its systems and,
+  from the FY2024 10-K, its own emissions initiatives. **GENAI** (live 2022-11-30; its scope names software seats, IT services, professional
+  information, search, education content and mobility, no payments network) is out of scope: the FY2021-FY2023 10-Ks name no generative AI
+  (AI is Mastercard's own analytics and a subject of data regulation) and the FY2024-FY2025 10-Ks name it as a technique Mastercard uses on
+  its own data. **GLP1** (live 2023-08-08) is out of scope (no words). **CRYPTO** stays on the watch list on each 10-K's
+  technological-change sentence (`crypto_quote`; the FY2025 10-K's names "digital assets and blockchain"), and **new: from the FY2021 10-K
+  each 10-K names crypto programs of Mastercard's own** (`crypto_own_quote`: "During 2021, we announced the expansion of several programs
+  that enabled consumers to either use their cards to purchase cryptocurrencies ...", then the card offerings and Mastercard Send, "We work
+  with a wide range of crypto players ...", "... using crypto co-brand cards."), so the factor pair that nets to zero applies from
+  2022-02-11 (the V encoding; text and label only). No anachronism is added.
+- **Acquisitions** (Recorded Future among them) are in the figures as published; the class settlement agreements are legal text, reaching
+  the models only through the prints' litigation provisions.
+
+Controls and checks (before any outcome of these dates):
+- **`retro_tool run` passes on all 258 dates, with no warning** (run in a scratch archive holding only MA, then one `retro_tool.py --archive
+  staging/retrospective index`: 258 rows added, no other row changed).
+- **Controls** (`controls.py MA 2022-01-01 2026-12-11`): 35 of 35 change only dates on or after their publication, 0 inert (each print's
+  quarter EPS its own 7-14 dates, each Q4 print's full year the dates before its 10-K, the FY2021-FY2025 vintages 53, 52, 52, 52 and 44
+  dates, the five dividends likewise). A further script altered this batch's own encodings: Q4 2022's gross revenue from the recast 8-K
+  changes the 10 dates from 2023-02-17, Q1 2023's no-gross note 13 from 2023-04-28, each vintage's GENAI, CLOUD and crypto own-offering
+  words its own dates (FY2021's GENAI words 11 from 2022-12-02), the GLP1 words from 2023-08-11; none changes an earlier date, and four
+  are inert by design (FY2021's GLP1 words, never in force after the live date; the FY2023-FY2025 vintages' no-gross note, as the print's
+  note is the one read).
+- **Scans:** `leak_scan.py` 0 hits in 126,935 (model, later token) pairs, positive control 258 of 258; `forward_refs.py` 0 in 61 facts;
+  `selftext.py` 6 misses in 1,285 tokens (with `--allow Ks`), all reviewed: "GLP" in the five vintages' own absence wording ("names no
+  GLP-1 drug") and Q4 2022's $35,321M, the sum of the recast 8-K's four printed figures.
+- **Regression:** the 731 earlier models rebuild byte-identical; the shared code is untouched but for MA's firewall plants.
+- **Firewall** (run after the build was committed and pushed, before any outcome): passes at the 29 cutoffs above (every print, vintage, recast and dividend date of the range, GENAI's and GLP1's live dates, 2022-01-01 and 2026-12-12), 0 files changed and no planted text (731 to 989 dates each). The plants add, to the 2008-2021 set, the later vintage's planted GENAI and GLP1 words, a later vintage with no gross revenue (a planted note) and a planted no-gross note on the planted print. The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 157, FAIR 56, CHEAP 45 of 258 dates; legacy tier AVOID 153, WATCHLIST 65, ACCUMULATE 20, BUY 20.** By year: 2022 FAIR 22, CHEAP 19,
+  RICH 11; 2023 RICH 43, FAIR 9; 2024 RICH 52; 2025 RICH 41, FAIR 11; 2026 (50 dates) CHEAP 26, FAIR 14, RICH 10.
+- **The multiple against the last full year's EPS:** 32.5-58.4x in 2022 (FY20's $6.37 on the first five dates, then FY21's $8.76), 34.0-43.0x
+  in 2023 (FY22's $10.22), 37.0-45.0x in 2024 (FY23's $11.83), 35.3-45.1x in 2025 (FY24's $13.89) and 29.3-41.4x in 2026 (FY25's $16.52), at
+  the 64th-98th percentile of the window to 2025 and the 21st-85th in 2026, against a window median that rises from 27.4x to 33.5x as the
+  2012-2015 years leave it; the price is 1-166% above the EPP floor (1-44% in 2026).
+- **BASE follows the latest quarter:** +24.1% to +32.6% in 2022 (the 2021 rebound quarters: Q4 2021 +26.6%, Q1 2022 +24.4%), +13.7% to
+  +18.2% in 2023, +12.8% to +16.0% in 2024, +15.2% to +19.1% in 2025 and +16.2% to +19.8% in 2026.
+- **BEAR is FY2020's -19.8%/yr on every date** (GAAP $6.37 against GAAP $7.94); BULL is the decade CAGR (+16.0-18.2%/yr) or BASE where
+  higher, XBULL the best two-year run (+31.7%/yr, to +32.6% on BASE in early 2022).
+- **What moves the class:** the CHEAP and FAIR dates of 2022 follow the price's fall to 32.5-40x while BASE carries the rebound's growth;
+  2023-2025 are RICH but where the price dips (April 2025, October 2025, January 2026); from the Q4 2025 print (FY25's $16.52 at 29-35x, the
+  29th-66th percentile, BASE +16-20%) CHEAP holds most dates of 2026 to July.
+
+How far each call moves the classes (the 258 dates rebuilt with one encoding changed and classified offline; no outcome consulted):
+- **FY2017-FY2018 at GAAP** (the Tax Act, the Venezuela charge, the EC fine and the 2018 provisions read as recurring, $3.65 and $5.60):
+  51 classes (38 RICH to FAIR, 13 FAIR to CHEAP), 88 tiers, 2022-01-28 to 2026-11-20: the batch's largest EPS call, as the low FY2017
+  then opens the decade and raises BULL; **GAAP throughout** (FY2012-FY2016 too): 56 classes, 94 tiers;
+- FY2019-FY2025 at the company's non-GAAP figures (the equity marks out, $7.77 to $17.01): 38 classes (31 RICH to FAIR, 3 FAIR to RICH, 3
+  CHEAP to FAIR, 1 FAIR to CHEAP), 70 tiers;
+- the special items left in the prints' operating margin and expense signal: 1 class (FAIR to CHEAP, 2026-01-23), no tier;
+- the n/r net-to-gross signal (from Q1 2023) at its BEAR value instead of BASE: 8 classes (4 FAIR to RICH, 4 CHEAP to FAIR), no tier; at its
+  XBULL value: 6 classes (5 RICH to FAIR, 1 FAIR to CHEAP), no tier;
+- Q4 2022's gross revenue from the recast 8-K unused (n/r to the Q1 2023 print): 4 classes (FAIR to RICH, 2023-02-17 to 2023-04-06);
+- no CRYPTO factor pair (the own-offering words unread): no class, no tier (the pair nets to zero, by design);
+- a five-year P/E window: 151 classes (109 RICH to FAIR, 32 FAIR to CHEAP, 8 RICH to CHEAP, 2 FAIR to RICH), 200 tiers: the largest call;
+- every signal at its BEAR value: 90 classes (56 FAIR and 29 CHEAP to RICH, 5 CHEAP to FAIR), no tier; at its XBULL value: 51 classes (41
+  RICH to FAIR, 10 FAIR to CHEAP), no tier.
+
+Judgement calls that could carry hindsight:
+- FY2017-FY2018 kept at the company's figures (the 2008 call) beside GAAP from FY2019 (the 2018-2021 seam): GAAP for those two years moves
+  51 classes and 88 tiers, the batch's largest EPS call, and the company's non-GAAP figures from FY2019 38 classes;
+- the equity-investment gains and losses read as recurring, so GAAP every new year (as from the Q2 2019 release);
+- the net-to-gross signal left n/r (BASE) on every date from 2023-04-28 once no filing reports gross revenue, rather than replaced by a
+  signal chosen now (a new rule; at its BEAR or XBULL value 6-8 classes), and Q4 2022's quarter taken from the recast 8-K (4 classes);
+- the operating-expense special items left out of the margin and expense signals, net revenue as reported (1 class);
+- the slides posted on the website, the 2025-2027 objectives and the Russia 8-K read as no field (a guide given only on a call is missed by
+  design);
+- the signals and their 1997-2006 thresholds, chosen in 2026: their extremes move 51-90 classes; a five-year window moves 151;
+- DURABLE rather than CYCLICAL, every live theme but CRYPTO read as out of scope (GENAI as Mastercard's own tool), and CRYPTO's factor pair
+  on the company's own crypto programs (label and text only);
+- the last date set by the build date (2026-12-11), and the parts of the filings listed above as not read.
+
+The hindsight results are in `staging/retrospective/MA/FINDINGS.md` ("2022-2026"): hypotheses, never inputs.
+
 ## C (Citigroup Inc.): the seventy-fifth ticker, in staging, 2008-2009
 
 The C series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

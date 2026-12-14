@@ -126,6 +126,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2010-01-01 PGR          # the PGR series (The Progressive Corporation) in staging/retrospective (retro/README.md, "PGR")
     python3 retro/tools/firewall.py 2026-12-12 PGR          # PGR 2022-2026: also planted GENAI and GLP1 readings
     python3 retro/tools/firewall.py 2010-01-01 MA           # the MA series (MasterCard Incorporated) in staging/retrospective (retro/README.md, "MA")
+    python3 retro/tools/firewall.py 2026-12-12 MA           # MA 2022-2026: also planted GENAI and GLP1 readings and a later vintage with no gross revenue
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
 dividend; LOW and AAPL: also a guide with every guided field; NKE: a guide in words, and futures orders on the last print before
@@ -2722,6 +2723,11 @@ try:
         # planted print, as a planted range and as planted words (the latest guide for a quarter wins)
         v["theme_words"]["EV"] = "PLANTED"
         v.update(crypto_quote="PLANTED", crypto_own_quote="PLANTED", crypto_note="PLANTED", why_tail_builder=True)
+        # (MA 2022-2026) the later vintage's planted GENAI and GLP1 words and no gross revenue (a planted note), and a planted
+        # no-gross-revenue note on the planted print
+        v["theme_words"].update(GENAI="PLANTED", GLP1="PLANTED")
+        v.update(prev_fy_net_to_gross=None, gross_note="PLANTED")
+        last["gross_note"] = "PLANTED"
         last["eps_basis"] = "GAAP"
         for q in sorted({g["quarter"] for g in f["guides"] if "quarter" in g and g["published"] < cutoff} | {"Q2 2099"}):
             f["guides"].append({"published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "fy": int(q[3:]),
