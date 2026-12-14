@@ -127,3 +127,83 @@ are labels: they may not change the rule (retro/README.md, "The one rule").
 3. **Low current-year EPS after a good year reads RICH for an earner that marks to market.** FY14's $1.16 after FY13's $2.30 (2015) held;
    FY16's $0.59 after FY15's $1.01 (2017) failed on every date. The rollover rule takes one noisy year as the next; whether a multi-year
    average anchor would classify better is a cross-ticker question for mark-to-market earners (alternative managers, insurers, brokers).
+
+# KKR 2018-01-05 to 2021-12-31: findings (HINDSIGHT)
+
+**Hindsight.** Everything below comes from `outcome.json` (labels), computed after the 2018-2021 build, validation, README section and
+firewall were committed and pushed. These are hypotheses for the live model, never inputs: nothing here may feed `retro/facts/KKR.json`,
+`retro/build_kkr.py`, the engine or any rule (retro/README.md, "The one rule"). Every built date has a 6-month, 1-, 2- and 3-year horizon
+(Yahoo daily closes and dividends for KKR and SPY, read 2026-12-14). Tables: `retro/generators/kkr/findings_kkr.py 2018,2019,2020,2021`;
+the sensitivity variants' classes from `sens_kkr_1821.py`, scored here against the same outcomes. One stock's point returns depend on
+where the price happened to be; read the m12-24 average-price column first.
+
+## What the series says
+
+| Dates (latest print, anchor) | Class | n | 2y total | 2y vs SPY | m12-24 avg | beat SPY (2y) | call held |
+|---|---|---|---|---|---|---|---|
+| 2018-01-05 .. 2018-02-02 (Q3 2017, $0.59) | RICH 5 | 5 | +37.1% | +16.3 | +11.9% | 5/5 | 0/5 |
+| 2018-02-09 .. 2018-04-27 (Q4 2017, $1.95) | CHEAP 12 | 12 | +28.5% | +18.3 | +26.3% | 12/12 | 12/12 |
+| 2018-05-04 .. 2018-07-20 (Q1 2018, $1.95) | CHEAP 9, FAIR 3 | 12 | +27.0% | +11.4 | +13.7% | 11/12 | 8/9 |
+| 2018-07-27 .. 2018-10-19 (Q2 2018, $1.95) | FAIR 7, CHEAP 6 | 13 | +39.6% | +17.2 | +11.5% | 13/13 | 6/6 |
+| 2018-10-26 .. 2019-01-25 (Q3 2018, $1.95) | CHEAP 14 | 14 | +84.5% | +41.8 | +46.3% | 14/14 | 14/14 |
+| 2019-02-01 .. 2019-04-26 (Q4 2018, $2.06) | CHEAP 13 | 13 | +111.1% | +66.1 | +49.3% | 13/13 | 13/13 |
+| 2019-05-01 .. 2019-07-19 (Q1 2019, $2.06) | CHEAP 8, FAIR 4 | 12 | +136.7% | +86.9 | +69.3% | 12/12 | 8/8 |
+| 2019-07-26 .. 2019-10-25 (Q2 2019, $2.06) | CHEAP 14 | 14 | +147.6% | +93.6 | +82.7% | 14/14 | 14/14 |
+| 2019-10-30 .. 2020-01-24 (Q3 2019, $2.06) | FAIR 13 | 13 | +154.6% | +105.0 | +94.2% | 13/13 | 0/0 |
+| 2020-01-31 .. 2020-05-01 (Q4 2019, $3.54) | CHEAP 14 | 14 | +126.8% | +69.5 | +142.4% | 14/14 | 14/14 |
+| 2020-05-07 .. 2020-07-31 (Q1 2020, $3.54) | CHEAP 13 | 13 | +72.6% | +40.4 | +109.4% | 13/13 | 13/13 |
+| 2020-08-05 .. 2020-10-23 (Q2 2020, $3.54) | CHEAP 12 | 12 | +40.7% | +22.4 | +70.4% | 12/12 | 12/12 |
+| 2020-10-30 .. 2021-02-05 (Q3 2020, $3.54) | CHEAP 15 | 15 | +33.4% | +22.6 | +39.5% | 15/15 | 15/15 |
+| 2021-02-10 .. 2021-04-30 (Q4 2020, $3.37) | CHEAP 12 | 12 | +8.9% | +4.6 | +3.5% | 7/12 | 7/12 |
+| 2021-05-05 .. 2021-07-30 (Q1 2021, $3.37) | FAIR 10, RICH 3 | 13 | -3.7% | -8.4 | -11.8% | 0/13 | 3/3 |
+| 2021-08-04 .. 2021-10-29 (Q2 2021, $3.37) | FAIR 13 | 13 | -6.3% | -6.8 | -19.2% | 2/13 | 0/0 |
+| 2021-11-03 .. 2021-12-31 (Q3 2021, $3.37) | RICH 9 | 9 | -1.4% | -2.5 | -25.7% | 4/9 | 5/9 |
+
+(Means; "call held" is `call_check_2y`: CHEAP should clear the hurdle or beat SPY, RICH should miss the hurdle and lag SPY, FAIR has no
+expectation.) In all: CHEAP 142 dates, mean 2-year return +73.8% (+42.8 vs SPY), the call held on 136; FAIR 50, +55.0% (+33.3); RICH 17,
++9.4% (+1.7 vs SPY), the call held on 8. Legacy tiers: BUY 119 at +64.6% (+36.8, held on 117), ACCUMULATE 32 at +85.9% (+52.3), WATCHLIST
+42 at +63.1% (+37.6), AVOID 16 at +18.4% (+8.2). By year of the as-of date: 2018 +42.0% (+20.7 vs SPY), 2019 +134.4% (+84.4), 2020 +76.9%
+(+44.1), 2021 +2.6% (-0.7); the mean drawdown within two years was -43% to -48% in every year.
+
+- **The batch's CHEAP calls were the series' best.** From the Q4 2017 print to the Q4 2020 print the anchors (FY17's $1.95, FY18's $2.06,
+  FY19's $3.54) put the shares at 8-14x against a 10-14x window median, and the 142 CHEAP dates returned +74% over two years, ahead of SPY
+  on 136. The 2019 dates gained most (+111% to +148% over two years), the 2020 dates bought in the COVID-19 drawdown +73% to +127%.
+- **The FAIR dates of late 2019 did best of all** (+154.6%, 105 points ahead of SPY): a FAIR class has no call to hold, but here it was the
+  wrong side of a strong move.
+- **2021 turned.** On FY20's $3.37, as the price reached 17-25x against a 10.7x median while BASE took the Global Atlantic quarters
+  (+29.6%, +71.7%, +27.6%), the class moved from CHEAP to FAIR and RICH; the dates from the Q1 2021 print returned -1% to -6% over two
+  years (behind SPY on 29 of 35), so the turn was right in direction, but the RICH calls held on only 8 of 17 (the five RICH dates of
+  January 2018, on FY16's $0.59, returned +37.1%).
+- **Scenario landings:** CHEAP dates landed at BASE on 88, at BULL on 42 and at BEAR on 12; RICH dates at BULL on 10 and BASE on 7.
+- **Profile drift:** the live profile reads KKR as DURABLE, risk 2 ("Alternative manager with insurance balance sheet", as the earlier
+  findings quote it); every built date read DURABLE, risk 2. No drift in kind; the "insurance balance sheet" arrived with Global Atlantic on
+  2021-02-01 and is in the 2021 models only as the figures and the release's note.
+
+## The batch's calls, scored (hindsight; none changes the archive)
+
+| Variant (sens_kkr_1821.py) | CHEAP n, 2y vs SPY | FAIR n, 2y vs SPY | RICH n, 2y vs SPY |
+|---|---|---|---|
+| as built | 142, +42.8 | 50, +33.3 | 17, +1.7 |
+| the company's non-GAAP per-share measure as the EPS | 50, +43.5 | 28, +41.4 | 131, +33.8 |
+| FY2011 excluded (no rule allows it) | 104, +47.4 | 50, +26.2 | 55, +27.6 |
+| every signal at BEAR | 96, +46.0 | 88, +36.3 | 25, +6.0 |
+| no net share change in BASE | 158, +38.7 | 34, +47.6 | 17, +1.7 |
+| BASE on segment fees (like for like) | 148, +40.7 | 44, +38.9 | 17, +1.7 |
+| the dividend as the trailing four | 144, +43.4 | 48, +30.9 | 17, +1.7 |
+| the Q1 2021 print dated by its 10-Q | 143, +42.4 | 49, +34.2 | 17, +1.7 |
+
+- GAAP EPS as built did far better than the company's per-share measure would have: that variant reads 131 dates RICH, which then
+  beat SPY by 34 points. Excluding FY2011 would have read 55 dates RICH that beat SPY by 28. Both say the same about this range: the GAAP
+  anchors (and FY2011's 1,000x-plus days in the window) put more of 2018-2020 on the CHEAP side, which was the right side.
+- The batch's own new calls (the image-read Q1 2021 print, the segment-fees BASE, the dividend) move 1-6 classes and change nothing above.
+
+## Hypotheses (to test on other tickers and periods, never to fold back here)
+
+- For an alternative manager whose GAAP earnings swing with carry marks, a multiple of the last full year's GAAP EPS against the stock's
+  own window was a good value signal in 2018-2020, after doing badly in 2014; whether it worked because the window held the cheap 2011-2016
+  years or for a lasting reason is untested.
+- When a large acquisition (here an insurer) enters the AUM and fee lines, BASE's growth rates jump for four quarters; the 2021 dates show
+  a CHEAP-to-RICH turn as the price ran ahead of the last full year's EPS, and the returns after it were flat: a test for other
+  acquisition years.
+- A distorted year left in the window (FY2011's $0.01) keeps the p75 and p90 multiples far above the price for a decade; in this range
+  that helped the CHEAP calls, in 2014 it hurt them. The effect is mechanical and should be measured across tickers before any rule.

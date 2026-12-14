@@ -56809,6 +56809,181 @@ release (2018-02-08) and the FY2017 10-K, appended by a `gen_kkr_1821.py` that a
 corporation needs its encodings first, and EV and CRYPTO
 become live in 2020.
 
+### KKR 2018-2021: 209 dates, the conversion to KKR & Co. Inc., ASC 606 and Global Atlantic
+
+On 2026-12-14 the coordinating session asked, for the owner, for KKR 2018-2021 on the same rules. **All 209 weekly dates from 2018-01-05
+to 2021-12-31 are built; none is refused.** A full-data batch: `www.sec.gov`, `data.sec.gov` and EDGAR's index served `edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used). Built in a new session from the
+coordinator's branch (57fcd64145), without opening the 2011-2017 outcomes or findings; the encodings of "KKR" and "KKR 2014-2017" stand,
+and the new ones below are additions, decided on 2026-12-14 before any 2018-2021 model was built or any 2018-2021 outcome computed.
+
+```bash
+python3 retro/tools/edgar.py fetch 1404912 <dir> --from 2010-07-01 --to 2022-01-31 --forms 8-K 8-K/A 10-Q 10-K
+python3 -I retro/generators/kkr/gen_kkr.py --filings <dir>                  # the 2010-2013 sheet
+python3 -I retro/generators/kkr/gen_kkr_1417.py --filings <dir>             # + 2014-2017: byte for byte as committed
+python3 -I retro/generators/kkr/gen_kkr_1821.py --filings <dir>             # appends 2018-2021, every earlier fact asserted unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_kkr_1821.json            # 224/224
+python3 retro/build_kkr.py --weekly 2008-01-01 2017-12-31                   # regression: the 359 models byte for byte
+python3 retro/build_kkr.py --weekly 2018-01-01 2021-12-31                   # 209 built, none refused
+python3 retro/build_kkr.py --gate-md
+for d in staging/retrospective/KKR/20{18,19,20,21}-*/; do                     # a scratch --archive keeps each run from rewriting the
+  python3 retro/retro_tool.py --archive <scratch> run "$d"; done              # 66,000-entry index; then `index` once
+python3 retro/generators/kkr/controls_kkr.py 2018-01-01 2021-12-31          # 49 controls
+python3 retro/generators/kkr/sens_kkr_1821.py <scratch>
+for c in 2018-01-01 2018-02-08 2018-05-03 2018-07-02 2019-02-01 2020-02-18 2020-10-21 2021-02-09 2021-05-04 2021-11-02 2022-01-01; do
+  python3 retro/tools/firewall.py $c KKR; done
+```
+
+**Read**, by the session's model directly with no delegated transcription: the FY2017-FY2020 10-Ks (Item 6 of the FY2017-FY2019 10-Ks; the
+FY2020 10-K has no Item 6 table, so its statement of operations; the risk factors; the words for durability and every live theme), the 16
+earnings releases from Q4 2017 to Q3 2021 (each GAAP statement of operations, the segment table, the dividend or distribution and
+repurchase sentences, the one-off items each Q4 release lists), the Q1 2021 10-Q (only to check the Q1 2021 release's image figures) and
+the 52 other 8-Ks and 8-K/As of the range by their items and exhibits (`adds_nothing`, each with its reason; the generator asserts that
+every 8-K of the range is either a release or on that list). Source ids `KK8`, `KK9`, `KK24`, `KK25` (10-Ks), `KK60`-`KK75` (releases),
+`KK76` (the Q1 2021 10-Q, a check only), `KK77` (the conversion 8-K) and `KK78` (the repurchase 8-K of 2021-12-27).
+
+Encodings (the earlier ones stand: GAAP diluted EPS, no guide, BASE the latest quarter's GAAP fees growth plus the net unit or share
+change, the five signals with the prospectus's rule-T thresholds, DURABLE, the latest declared rate times four):
+- **The conversion (2018-07-01).** KKR & Co. L.P. converted into a Delaware corporation, KKR & Co. Inc., "the Corporation is a successor
+  registrant to the Partnership" under Rule 12g-3(a) and "each Partnership common unit ... will be converted into one issued and
+  outstanding ... share of Class A common stock" (the 8-K of 2018-07-02, 07:13 ET). Same CIK, file number and NYSE symbol, one share per
+  unit, no Yahoo factor: read by the existing rules as the MNST 2015 successor issuer (`successor_issuers`, text only: an `ISSUER_NOTE`
+  line in each model from that day) and a company name from the 8-K's publication (`company_names`, the SPGI, NEE and META encoding), so
+  the price series and the per-share history carry on unchanged and the models print KKR & Co. Inc. from 2018-07-02 (KKR & Co. L.P.
+  before). The EPS is per common unit to the Q1 2018 release, per share of Class A common stock from the Q2 2018 release, per share of
+  common stock from the Q2 2020 release (the releases' own labels; the earlier years' per-unit figures continue the series, as each 10-K
+  prints them). The pro forma statements of the Conversion (two 8-Ks) are unused. "KKR & Co. Inc." was already on the anachronism list
+  from 2018-07-02.
+- **History.** Four more vintages: the FY2017 10-K (Item 6: 'Fees and Other', with carried interest, as before), the FY2018 and FY2019
+  10-Ks, whose Item 6 begins with 'Total Revenues' ('Fees and Other' plus 'Capital Allocation-Based Income', the 2018 presentation, with
+  2016-2017 recast; read as the history's revenue line as published, the first line Item 6 prints), and the FY2020 10-K, which has no Item
+  6 table, so its statement of operations' three years (2018-2020) and the rest carried (`carried_from`); the FY2019 10-K prints 2017's
+  diluted units as '506,288.971', read as 506,288,971 as the FY2018 10-K prints it (`typo`). Each vintage's own no-guidance sentence
+  (`no_guide_quote`; the FY2020 10-K: "Many parts of our earnings and cash flow are highly variable ... and we generally do not intend to
+  provide earnings guidance") replaces the sheet's single note in the guide line. Each Q4 release's year extends the vintage until its
+  10-K, every one equal to the 10-K that follows (asserted).
+- **EPS: GAAP every year, all kept:** FY17 $1.95, FY18 $2.06, FY19 $3.54, FY20 $3.37 (FY10-FY16 stay, FY2011's $0.01 included). Each Q4
+  release's listed one-off, tested against the year's net income attributable to the common unitholders or stockholders (`one_off_test`,
+  shown in the EPS note): the TCJA's ~$98 million income tax expense (10% of FY2017's $984.9 million), the Conversion's $257.1 million
+  estimated net tax benefit (23% of FY2018's $1,097.7 million), the $22.8 million make-whole premium (1% of FY2019) and the $88.3 million
+  equity-method impairment (5% of FY2020): none near the AAPL FY2002 test or its mirror. The company's non-GAAP measures stay unused:
+  after-tax economic net income per adjusted unit (to FY2017) and its successor, after-tax distributable earnings per adjusted share,
+  both remove the recurring equity-based charges and realized-versus-unrealized timing and are on all adjusted shares (132 classes the
+  other way, the batch's largest call).
+- **'Fees and Other' through ASC 606.** From the Q1 2018 release KKR adopted the new revenue standard with a change in accounting policy:
+  carried interest and the general partner's capital interest moved out of 'Fees and Other' into 'Capital Allocation-Based Income', and
+  each 2018 release recasts its year-ago quarter (the generator's `recast` names it: 'GAAP fees'). The frozen BASE line stays 'Fees and
+  Other' by label (positive in every quarter; 'Total Revenues' goes negative in Q4 2018 and Q1 2020 on the carry marks), each print against
+  its own year-ago column; the Q4 2017 print is the last on the old basis (+95.6%, which BASE carries to the Q1 2018 print).
+- **Three release layouts, read by label.** The 'TOTAL REPORTABLE SEGMENTS' table to Q1 2018; the segment results table from Q2 2018
+  ('Total Fees and Other, Net', fee related earnings redefined as the fees times the segment operating margin, the year-ago columns recast,
+  named by `recast`); and, from Q1 2021, slide presentations whose text layer has one line per slide (`seq`), the segment fees being the
+  page-3 slide's 'Management Fees' plus 'Transaction and Monitoring Fees, Net' (the Asset Management segment) and AUM and FPAUM its
+  'Additional Metrics', each with its own year-ago column.
+- **Q1 2021: figures read from slide images (`figures_check`, new).** The Q1 2021 presentation (2021-05-04, before the open) has no text
+  layer for its tables (asserted: its text holds slide titles only). Its figures were read from the slide images (uudecoded from the
+  submission, each image's SHA-256 recorded) and each checked by the generator against the Q1 2021 10-Q (accepted 2021-05-10 after the
+  close), which prints the same figures, and the year-ago AUM and FPAUM (the twelve-month rollforwards' beginning balances) against the Q1
+  2020 release's (`image_checks`, dated by the 10-Q, never read by a model). The print keeps the release's date: the figures were public
+  then. Dating it by the 10-Q instead moves 1 class.
+- **Global Atlantic.** The acquisition (agreed 2020-07-10, pending and text only until it closed on 2021-02-01) is in the 2021 figures as
+  published: an Insurance segment whose revenues are outside 'Fees and Other', its AUM in the AUM (+77% to +96% in 2021), the release's
+  own note quoted in each 2021 print's activity line (`basis_note`, new); its financial statements and the pro forma combined information
+  (8-Ks of 2020-08-10 and 2021-03-23) are unused.
+- **Dividends.** The latest declared rate times four, now a dividend (`kind`, new): $0.17 a common unit to Q1 2018, $0.17 a share of
+  Class A common stock for Q2 2018, then $0.125 (Q3 2018-Q4 2019), $0.135 (2020), $0.145 (2021); the policy sentence where the release
+  has one. The Series A, B and C preferred dividends are in net income attributable to the common stockholders as published.
+- **Repurchases.** From 2018 the program is replenished to an available amount rather than authorized in increments: $500 million from
+  the Q1 2018, Q1 2019 and Q1 2020 releases and the 8-K of 2021-12-27 (`buyback_programs` with `available_m`, new), text in the capital
+  return line; repurchases, KKR Holdings exchanges, equity awards and stock issues (the 2020 common and Series C offerings, Global
+  Atlantic's management) reach BASE through the diluted count.
+- **Release timing.** Every release came before the open (06:48-06:55 ET) and dates its own day, except Q4 2020 (accepted 2021-02-08
+  17:02 ET, so dated 2021-02-09, its week's date 2021-02-10); the three Friday releases (Q4 2018, Q4 2019, Q3 2020) date their own Friday.
+- **Durability: DURABLE, risk 2,** on each vintage's words: each uses "cyclical" once, for the environments of its investment record
+  (asserted); the market-conditions risk factor ('Difficult market and economic conditions ...' from the FY2017 10-K) and the
+  variability risk factor are quoted as each 10-K words them.
+- **Themes.** EV (live 2020-01-01) and CRYPTO (2020-10-21) join; every theme is read on each vintage's own words (`theme_reads` now holds all
+  seven, text only, the theme slot at BASE as before): OFFSHORE (no "offshore"; the FY2020 10-K's "outsourc" is Global Atlantic buying
+  services), CLOUD (only ASU 2018-15's "cloud computing arrangement", an accounting standard), ECOMMERCE, STREAMING, EV and CRYPTO (no such
+  words, asserted) name no asset manager; ENERGY_TRANSITION stays in scope through the energy funds' oil and natural gas properties, and the
+  FY2019-FY2020 10-Ks name climate change only as a physical risk ("Natural disasters, such as extreme weather events, climate change ...")
+  with no greenhouse gas, carbon or decarbonisation words, so no dated evidence of a transition puts it on the watch list (the MMM reading;
+  text only, no class either way by construction).
+- **Adds nothing (52):** notes, credit agreements and indentures; directors, leadership and meetings; the Conversion's capital stock, risk
+  factors, tax and pro forma exhibits and its reclassification of the FY2017 10-K between revenues and investment income (no net income or
+  EPS changed, no recast statements, so no vintage); two monetization activity updates (2019-04-04 under Item 2.02, 2019-06-17), segment
+  components of a quarter, no print and no guide; the Investor Day 8-K of 2018-07-09 (a quarter's estimated realized carry and capital
+  markets fees, components; the presentation posted, not filed); the 2020-04-14 COVID-19 update (words); the Global Atlantic agreement,
+  statements and completion; the Series C issue; the Reorganization Agreement of 2021-10-12 (pending, text only); market-price-vested
+  awards.
+- **Names:** KKR & Co. L.P. to 2018-06-29, KKR & Co. Inc. from 2018-07-02, NYSE: KKR throughout; no anachronism added.
+
+Controls and checks (before any outcome):
+- **Regression:** `gen_kkr.py` and `gen_kkr_1417.py` regenerate the 2010-2017 sheet byte for byte, `gen_kkr_1821.py` asserts every earlier
+  fact unchanged, and the 359 earlier models rebuild byte for byte with the extended builder.
+- **Verbatim:** 224 of 224 strings, each against its own filing (the image figures against the 10-Q).
+- **Controls** (`controls_kkr.py 2018-01-01 2021-12-31`, now also each 2018-2021 vintage's CRYPTO reading and no-guidance sentence and the
+  successor registrant; a repurchase availability's own amount): 49 of 49 change no model dated before their publication, and every one
+  changes the first weekly date on or after it.
+- **Leak scans:** `leak_scan.py` 93,675 (model, later token) pairs over the 209 new models, 0 hits (positive control 209 of 209);
+  `forward_refs.py` 0 forward references (118 facts; a first draft's one, a note's maturity year in an adds-nothing entry, which no model
+  reads, was reworded); `selftext.py --allow GLP TV MNST` 0 misses in 715 tokens (the allowed are method words: the GLP1 rule's name, the
+  STREAMING scope's "TV" and the MNST precedent). A first draft's Q1 2021 activity line named the 10-Q's later date; it was caught on
+  reading the first built model, before `retro_tool run`, and the check moved to the dated `image_checks`.
+- **`retro_tool run`** passes on all 209, with no warning.
+- **Firewall** (after the build was committed, before any outcome; the KKR block now also plants a print's basis and image notes, a
+  vintage's no-guidance sentence and every theme reading, a dividend's kind, a repurchase availability and a successor registrant): at the
+  11 cutoffs above, 0 refusals changed (no date of the range is refused, so the gate's control is vacuous, 0 of 0), and the planted later
+  facts and tenfold prices change 0 of the 359 to 568 earlier models, with no planted text.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 142, FAIR 50, RICH 17.** Legacy tiers BUY 119, WATCHLIST 42, ACCUMULATE 32, AVOID 16.
+- **2018-01-05 to 2018-02-02, on FY16's $0.59:** RICH and AVOID (37x against a 21x window median).
+- **From the Q4 2017 print (FY17's $1.95), through 2018:** CHEAP and BUY on the Q4 2017 print's BASE (+95.6%, the last pre-606 'Fees and
+  Other'), then CHEAP or FAIR at 12-14x against a falling median (17.5x to 13.7x) as BASE takes the post-606 quarters (+3.7%, +8.7%);
+  CHEAP and BUY again from the Q3 2018 print (+38.3%).
+- **2019 on FY18's $2.06:** CHEAP or FAIR at 11-14x against an 11.7-12.2x median (BASE +27.4%, -5.5%, +25.5%, -15.3%).
+- **2020 on FY19's $3.54:** CHEAP and BUY on every date from the Q4 2019 print (7.6-10.3x against a 10.3-10.6x median), the COVID-19
+  quarters included.
+- **2021 on FY20's $3.37:** CHEAP and BUY to the Q1 2021 print, then FAIR and RICH as the price reaches 17-25x the last full year's EPS
+  against a 10.7x median while BASE takes Global Atlantic's quarters (+29.6%, +71.7%, +27.6%): RICH and AVOID from the Q3 2021 print.
+- The window still holds FY2011's $0.01 days (p90 and max far above the price) until they leave it in 2021-2022, so the BULL case sits
+  far above the price on most dates.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_kkr_1821.py`):
+- **the company's non-GAAP per-unit or per-share measure as the EPS** (after-tax ENI per adjusted unit to FY2017, $2.38 for FY2017;
+  after-tax distributable earnings per adjusted share from FY2018: $1.93, $1.67, $1.78; typed in the sensitivity script only): **132
+  classes** (CHEAP to RICH 74, FAIR to RICH 40, CHEAP to FAIR 18; 2018-06-22 to 2021-10-29) and 150 tiers: the largest call;
+- **FY2011 ($0.01) excluded as distorted, its own days out of the window** (no rule allows it: no item is listed): 71 classes (CHEAP to
+  FAIR 33, FAIR to RICH 33, CHEAP to RICH 5) and 22 tiers;
+- **every signal at its BEAR value:** 54 classes (CHEAP to FAIR 46, FAIR to RICH 8), no tier; **at its XBULL value:** none;
+- **no net unit or share change in BASE:** 16 classes (FAIR to CHEAP) and 35 tiers;
+- **BASE on the segment fees (like for like) instead of 'Fees and Other':** 6 classes (FAIR to CHEAP, 2021-05-14 to 2021-06-18) and 20
+  tiers;
+- **the dividend as the trailing four declared:** 2 classes; **the Q1 2021 print dated by its 10-Q (2021-05-11):** 1 class.
+
+Judgement calls that could carry hindsight:
+- GAAP net income per common unit or share as the EPS through the conversion, the company's after-tax ENI and distributable earnings per
+  adjusted share unused as they remove recurring charges (132 classes the other way), FY2011's $0.01 still kept (71 classes if excluded),
+  by a builder who knows how the shares traded;
+- 'Fees and Other' kept as BASE's line through ASC 606 (carried interest out of it from 2018), the history's revenue line switching to
+  Item 6's 'Total Revenues' from the FY2018 10-K as published (a seam between BASE's line and the history's, display and growth score only);
+- the conversion read as a successor registrant with one share per unit (no new listing, no new series);
+- the Q1 2021 figures read from slide images by the session's model, checked against the later 10-Q (1 class if dated by it);
+- the 2021 segment fees as the two fee lines' sum on the presentation's segment slide, and Global Atlantic's AUM in the AUM growth signal
+  as published;
+- ENERGY_TRANSITION read as in scope but off the watch list on climate words that name physical risk only, DURABLE on a "cyclical" that
+  names the investment environment; the non-earnings 8-Ks read by their items and exhibits for guided numbers only, the 10-Qs not read
+  (but the Q1 2021 one, as a check).
+
+**Ready to extend.** The sheet's lists are in date order and hold every key the builder reads (`successor_issuers`, `company_names`,
+`image_checks`, `figures_check`, `basis_note`, `no_guide_quote`, `available_m`, a dividend's `kind` added); the builder refuses a print
+field, a live theme a vintage was not read for, a split, distribution, company name or successor with no encoding, and any date after
+2021-12-31 (`LAST_BUILT`). A 2022-2026 batch starts with the Q4 2021 release (2022-02-08) and the FY2021 10-K, appended by a
+`gen_kkr_2226.py` that asserts this sheet unchanged; the Reorganization Agreement (pending at 2021-12-31, completed in 2022) and GENAI
+(live 2022-11-30) and GLP1 (2023-08-08) are that range's to read.
+
 ## MA (MasterCard Incorporated): the seventy-third ticker, in staging, 2008-2009
 
 The MA series is built apart from the other seventy-two and shares nothing with them but the machinery: its own fact sheet
