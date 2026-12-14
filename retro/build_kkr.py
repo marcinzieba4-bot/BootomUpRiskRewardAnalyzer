@@ -53,15 +53,16 @@ FACTS = os.path.join(HERE, "facts", "KKR.json")
 ENGINE = os.path.join(HERE, "templates", "kkr_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "KKR")
 SYMBOL = "KKR"
-GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31")]
-LAST_BUILT = "2017-12-31"     # the fact sheet holds the filings to 2017-12-31: later dates need its extension first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
+LAST_BUILT = "2021-12-31"     # the fact sheet holds the filings to 2021-12-31: later dates need its extension first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"fees": (-204, -73, 59, 110), "aum": (-17, -9, -1, 8), "fre": (-107, -58, -10, 39), "fpaum": (-7, -1, 4, 9),
                      "frem": (-3530, -2080, -630, 830)}
 RULE_T_KEYS = {"fees": (1, False), "aum": (1, False), "fre": (1, False), "fpaum": (1, False), "frem": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "fees_b", "fees_pct", "aum_b", "aum_pct",
-              "fpaum_pct", "fre_pct", "fre_margin", "fre_margin_bp", "eps_basis", "next_print", "fy_actual", "labels", "recast"}
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # the live themes the 2010-2017 filings were read for
+              "fpaum_pct", "fre_pct", "fre_margin", "fre_margin_bp", "eps_basis", "next_print", "fy_actual", "labels", "recast",
+              "figures_check", "basis_note"}
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # the live themes the 2010-2021 filings were read for
 READ_BY_VINTAGE = {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # read on each 2013-2016 10-K's own words (`theme_reads`)
 
 
@@ -193,7 +194,7 @@ def write_gate_md(secs, path):
         fh.write("```\n")
 
 
-def forward(as_of, facts, latest, cur_fy):
+def forward(as_of, facts, latest, cur_fy, V=None):
     """BASE's revenue input: no numeric revenue guide in any filing of the range, so the latest quarter's GAAP fees growth.
     Returns (lo, hi, label, short, period, guide line)."""
     assert not [g for g in facts["guides"] if g["published"] <= as_of], (as_of, "a guide needs its encoding first")
@@ -202,7 +203,7 @@ def forward(as_of, facts, latest, cur_fy):
     return lo, hi, f"no {fy_now} revenue guide in numbers, {latest['quarter']} GAAP fees", \
         f"{latest['quarter'][:2]} fees", latest["quarter"], (
             f"{fy_now}: no revenue, EPS or margin guide in numbers (BASE takes {latest['quarter']} GAAP fees growth): "
-            f"'{facts['no_guide_note']}'")
+            f"'{(V or {}).get('no_guide_quote', facts['no_guide_note'])}'")
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -213,7 +214,11 @@ def build(as_of, facts, raw, spx, engine, out):
                 if dt.datetime.utcfromtimestamp(e["date"]).date().isoformat() <= as_of], "a Yahoo split factor needs its encoding first"
     assert not [x for x in facts["splits"] + facts["distributions"] if x["published"] <= as_of], \
         "a split or distribution needs its encoding first"
-    assert not [x for x in facts["company_names"] if x["published"] <= as_of], "a company name needs its encoding first"
+    # (2018-2021) the company's name from the 8-K of its publication; a later company name or successor needs its encoding first
+    renames = [x for x in facts["company_names"] if x["published"] <= as_of]
+    assert all(x["company"] == "KKR & Co. Inc." and x["source"] == "KK77" for x in renames), "a company name needs its encoding first"
+    succ = [x for x in facts.get("successor_issuers", []) if x["published"] <= as_of]
+    assert all(x["source"] == "KK77" and x["symbol"] == SYMBOL for x in succ), "a successor issuer needs its encoding first"
     assert min(raw) == facts["series_start"]
     px = raw                                            # no split or distribution: Yahoo's close is the price as traded
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -241,7 +246,7 @@ def build(as_of, facts, raw, spx, engine, out):
     excluded_tail = "".join(f" (FY{y % 100:02d} is excluded: {excluded[y]})" for y in range(last_fy + 1, cur_fy) if y in excluded)
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide, FY{last_fy % 100:02d}'s ${money(eps_now)} ({h['status'][last_fy][3]}) stands" + excluded_tail
-    lo, hi, fwd_label, fwd_short, fwd_period, guide_text = forward(as_of, facts, latest, cur_fy)
+    lo, hi, fwd_label, fwd_short, fwd_period, guide_text = forward(as_of, facts, latest, cur_fy, V)
     fwd = [lo, hi]
 
     # ── market statistics, prices truncated at AS_OF, from the listing (the listing rule) ──
@@ -293,6 +298,15 @@ def build(as_of, facts, raw, spx, engine, out):
                 f"{words}, asserted)")
         sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers an alternative asset manager"
         theme_summary = "no theme in the registry is live for an alternative asset manager on this date; none has dated evidence"
+    elif "OFFSHORE" in V.get("theme_reads", {}):     # (2018-2021) every live theme read on the vintage's own words
+        reads = V["theme_reads"]
+        assert set(live_k) <= set(reads), (as_of, V["source"], "a live theme the vintage was not read for")
+        why += f"; of the live disruption themes, {scopes}" + "".join(f"; {k}: {reads[k]}" for k in live_k)
+        sig_name = "Disruption theme: none on the watch list"
+        trigger = ("ENERGY_TRANSITION is in scope through the energy funds' oil and gas properties; no KKR filing names a transition "
+                   "that strands them, so no dated evidence")
+        theme_summary = ("ENERGY_TRANSITION is in scope through the energy funds' oil and gas properties, with no dated evidence of a "
+                         "transition in KKR's filings; no other live theme covers an alternative asset manager")
     else:     # ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the vintage's own words (retro/README.md, "KKR 2014-2017")
         reads = V.get("theme_reads", {})
         assert set(live_k) & READ_BY_VINTAGE <= set(reads), (as_of, V["source"], "a live theme the vintage was not read for")
@@ -321,27 +335,36 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the close)"
 
     company = facts["company"]
+    if renames:
+        company = renames[-1]["company"]
     divs = [d for d in facts["dividends"] if d["published"] <= as_of]
     div = divs[-1]
     dividend = round(div["per_unit_q"] * 4, 2)
-    div_line = (f"CONS_DIVIDEND = {dividend:.2f}   # ${div['per_unit_q']:.2f} a quarter, the latest declared distribution, times four: "
+    dk = div.get("kind", "distribution")      # (2018-2021) a dividend per share of the corporation from the Q2 2018 release
+    pp = f"${div['per_unit_q']:.3f}".rstrip("0") if round(div["per_unit_q"], 2) != div["per_unit_q"] else f"${div['per_unit_q']:.2f}"
+    div_line = (f"CONS_DIVIDEND = {dividend:.2f}   # {pp} a quarter, the latest declared {dk}, times four: "
                 f"'{div['quote']}' ({div['source']})")
-    balance = f"distribution ${dividend:.2f} a year at the latest declared rate; the earnings and distributions vary with realizations"
+    balance = f"{dk} ${dividend:.2f} a year at the latest declared rate; the earnings and {dk}s vary with realizations"
     if div.get("policy"):     # from the Q3 2015 release: a fixed quarterly amount under the stated policy
-        balance = f"distribution ${dividend:.2f} a year at the latest declared rate; the distribution policy: '{div['policy']}'"
+        balance = f"{dk} ${dividend:.2f} a year at the latest declared rate; the {dk} policy: '{div['policy']}'"
     capital = (f"a ${dividend:.2f} distribution a year at the latest rate; no unit repurchases; KKR Holdings exchanges and equity "
                "awards add common units, which reach BASE through the diluted count")
     bbs = [b for b in facts.get("buyback_programs", []) if b["published"] <= as_of]
-    if bbs:
+    if bbs and "available_m" in bbs[-1]:      # (2018-2021) the program's available amount, raised to $500 million
+        capital = (f"a ${dividend:.2f} {dk} a year at the latest rate; the repurchase program's available amount raised to "
+                   f"${bbs[-1]['available_m']:,} million ('{bbs[-1]['quote']}', {bbs[-1]['source']}); repurchases, KKR Holdings exchanges, "
+                   "equity awards and stock issues reach BASE through the diluted count")
+    elif bbs:
         capital = (f"a ${dividend:.2f} distribution a year at the latest rate; unit repurchases authorized to ${bbs[-1]['total_m']:,} "
                    f"million ('{bbs[-1]['quote']}', {bbs[-1]['source']}); repurchases, KKR Holdings exchanges and equity awards reach "
                    "BASE through the diluted count")
     carried = sorted({q["carried_from"] for q in V["periods"].values() if q.get("carried_from")})
     ids = [V["source"]] + carried + [p["source"] for p in prints] + ([prev_p["source"]] if prev_p else []) + [div["source"]] + \
         [b["source"] for b in bbs[-1:]]
+    ids += [x["source"] for x in renames[-1:]]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
-                    "title": "Yahoo Finance daily prices, KKR & Co. L.P. (NYSE: KKR) and S&P 500, truncated at AS_OF",
+                    "title": f"Yahoo Finance daily prices, {company} (NYSE: KKR) and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/KKR/history",
                     "supports": f"close ${close:.2f} as traded on AS_OF, 52-week range, realized vol, beta, the {window_label} P/E "
                                 f"distribution from the listing ({window[0]})"})
@@ -356,6 +379,10 @@ def build(as_of, facts, raw, spx, engine, out):
     # the EPS check's margin: the last kept year's net income attributable to KKR & Co. L.P. on its fees (after taxes and the
     # noncontrolling interests, so no tax rate is applied)
     chk = round(per[last_fy]["ni_k"] / per[last_fy]["revenue_k"] * 100, 2)
+    # (2018-2021) from the FY2018 10-K the history's revenue line is Item 6's total revenues, and the net income the common
+    # stockholders' of KKR & Co. Inc.; the earlier models keep their words
+    rev_word = "total revenues" if V["revenue_note"].startswith("total revenues") else "fees"
+    ni_who = "KKR & Co. Inc. common stockholders" if "KKR & Co. Inc." in V["eps_basis"] else "KKR & Co. L.P."
     r_ = latest["raw"]
     mm = lambda v: f"${v / 1000:,.1f}M" if v >= 0 else f"$({-v / 1000:,.1f})M"     # a loss in parentheses, as the releases print it
     activity = (f"Activity: fees (GAAP) {mm(r_['fees_k'])} vs {mm(r_['fees_prior_k'])}; segment total fees {mm(r_['sfees_k'])} vs "
@@ -368,6 +395,10 @@ def build(as_of, facts, raw, spx, engine, out):
                     f"{lab['ni']} {mm(r_['ni_k'])} vs {mm(r_['ni_prior_k'])}; AUM ${r_['aum_k'] / 1e6:.1f}B vs "
                     f"${r_['aum_prior_k'] / 1e6:.1f}B" + (f" (the year-ago {', '.join(latest['recast'])} as this release recasts them)"
                                                           if latest.get("recast") else ""))
+    if latest.get("basis_note"):     # (2021) Global Atlantic in the figures as published, the release's own note
+        activity += f"; '{latest['basis_note']}' (its Insurance segment's revenues are outside '{latest['labels']['fees']}')"
+    if latest.get("figures_check"):
+        activity += f"; {latest['figures_check']['note']}"
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year"
     ry = sorted(rev)
@@ -379,6 +410,9 @@ def build(as_of, facts, raw, spx, engine, out):
     groups = [(n, round(v / 1e6, 4), None) for n, v in q4["fy_actual"]["segment_fees"]]
     groups_basis = f"FY{q4['fy_actual']['fy']} segment total fees ({q4['source']})"
     R = repr
+    issuer_note = (f"{succ[-1]['company']} ({succ[-1]['exchange']}: {succ[-1]['symbol']}) is the successor registrant from "
+                   f"{succ[-1]['effective']} ('{succ[-1]['quote']}' '{succ[-1]['conversion_quote']}', {succ[-1]['source']}); one share for "
+                   "each common unit, so the price series, the per-share history and the filings carry on unchanged") if succ else ""
     norm_note = (V["eps_basis"] + "; " + "; ".join(f"FY{y} {h['status'][y][3]}" for y in h["years"])
                  + (f"; extended{h['extended']}" if h["extended"] else ""))
     if carried:
@@ -436,11 +470,11 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({V["source"]}, vintage {V["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {norm_note}
-REVENUE_HIST  = {R(rev)}   # fees, USD bn; {V["revenue_note"]}, every year the vintage prints
+REVENUE_HIST  = {R(rev)}   # {rev_word}, USD bn; {V["revenue_note"]}, every year the vintage prints
 SHARES_HIST   = {R({y: round(v, 3) for y, v in shares.items()})}   # {V["shares_note"]}, millions
 FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(f"FY{max(per) % 100:02d}")}
-PREV_FY_MARGIN = {chk}   # FY{last_fy % 100:02d} net income attributable to KKR & Co. L.P. on fees, % (no margin guide: unused)
-CHECK_PRETAX_MARGIN = {chk}   # FY{last_fy % 100:02d}'s net income attributable to KKR & Co. L.P. on fees, the last year in the EPS history
+PREV_FY_MARGIN = {chk}   # FY{last_fy % 100:02d} net income attributable to {ni_who} on {rev_word}, % (no margin guide: unused)
+CHECK_PRETAX_MARGIN = {chk}   # FY{last_fy % 100:02d}'s net income attributable to {ni_who} on {rev_word}, the last year in the EPS history
 TAX_RATE      = 0.0   # the check's margin is after taxes and the noncontrolling interests
 {div_line}
 VOL_DIVIDEND  = CONS_DIVIDEND
@@ -460,7 +494,7 @@ MARGIN_GUIDED   = False   # no margin guide: no guided step; the signal uses the
 FY_MARGIN_BASE  = {chk}
 FY_REVENUE_B    = {fy_rev:.4f}
 FY_REVENUE_LABEL = {R(fy_rev_label)}
-SHARES_DIL_B    = {round(r_["dil_units"] / 1e9, 6)!r}   # diluted weighted average common units, bn ({latest["quarter"]})
+SHARES_DIL_B    = {round(r_["dil_units"] / 1e9, 6)!r}   # diluted weighted average {"common units" if "per common unit" in latest["eps_basis"] else "shares"}, bn ({latest["quarter"]})
 GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(groups_basis)}
 NEXT_PRINT      = {R(latest["next_print"])}
@@ -475,7 +509,7 @@ THEME_SUMMARY        = {R(theme_summary)}
 KEY_TRIGGER_TAIL     = {R(key_tail)}
 CATALYST_3      = {R(cat3)}
 CATALYST_4      = {R(cat4)}
-'''
+''' + (f"ISSUER_NOTE     = {R(issuer_note)}\n" if succ else "")
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
         fh.write(head + engine)
