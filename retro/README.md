@@ -57092,6 +57092,207 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/C/FINDINGS.md`: hypotheses, never inputs.
 
+### C 2010-2013: four 10-K vintages and the Credicard recast, the 1-for-10 reverse split, loss years as gaps, the mortgage settlement adjustment, the $0.01 dividend, CLOUD read on the filings
+
+209 weekly dates, 2010-01-08 to 2013-12-31 (52, 52, 52, 53), added to the 105 of 2008-2009 at the owner's request ("same rules as
+before"). The method is still r2, the engine and its rule-T thresholds are unchanged, and the batch was built in a new session without
+opening the earlier C outcomes or findings (`staging/retrospective/C/FINDINGS.md`, `SERIES.md` and the `outcome.json` files of 2008-2009
+were not read; none is an input). The code is the newest branch (`claude/gifted-tesla-lvade2` at f35da6a70f, "Merge C 2008-2009"),
+built on with nothing else merged in. The 105 earlier models rebuild byte-identical after the changes below, and the 2008-2009 sheet
+regenerates byte for byte from its filings.
+
+```bash
+python3 -I retro/generators/c/gen_c.py --filings <dir0809> --out <the 2008-2009 sheet>         # regression: byte for byte
+python3 -I retro/generators/c/gen_c_1013.py --filings <dir> --facts-in <the 2008-2009 sheet>  # 300 strings verbatim
+python3 retro/build_c.py --weekly 2010-01-04 2013-12-31                     # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/C/201[0-3]-*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series C
+for c in CUTOFFS; do python3 retro/tools/firewall.py $c C; done
+python3 retro/generators/c/sens_c_1013.py <scratch>                         # how far each call moves the classes (no outcome read)
+```
+
+**A full-data batch.** On 2026-12-14 `www.sec.gov` (every filing document) and `data.sec.gov` (the submissions index and EDGAR full-text
+search) served `edgar.py`'s generic client name with no contact address, and the Yahoo chart API served the price series; no personal or
+guessed address was sent. Every filing below was downloaded and read as a document.
+
+What was read, and how (by the session's model directly, with no delegated transcription). The filing list is EDGAR's for CIK 831001,
+cut at 2013-12-31: nothing accepted later was downloaded or opened, so the Q4 2013 release (January 2014) and the FY2013 10-K were never
+fetched. Read by row and by search: the FY2009-FY2012 10-Ks (the five-year summary of selected financial data, the EPS note's diluted
+share counts, the selected quarterly financial data, the business, risk factor and listing sentences, each searched for every form of
+"cyclical" and for "cloud"); the 8-K of 2013-08-30 recasting the FY2012 10-K for Credicard (exhibit 99.01's five-year summary and
+exhibit 99.02's statement of income); every earnings release of Q4 2009 to Q3 2013 (exhibit 99.2, the financial data supplement: the
+statement of income, the summary page's diluted EPS, share count and Tier 1 ratio, the balance sheet loans and the non-accrual assets
+page, by quarter; exhibit 99.1, the release, searched for outlook, guidance, target, expectation and dividend sentences); the 12 10-Qs of
+Q1 2010 to Q3 2013, compared by script with their releases on the revenue, provision, expense and pre-tax rows (every one matches); and
+the 61 8-Ks of the period with an item besides 9.01, 5.02 or 5.03 alone, by their item text, their exhibits searched for per-share,
+revenue, outlook and dividend statements. **Not read:** the 8-Ks with item 9.01, 5.02 or 5.03 only (exhibits to securities offerings,
+officer and charter changes), classified by item and not opened; the three investor presentations (8-Ks of 2010-03-11, 2010-11-17 and
+2011-03-09, Items 2.02/7.01 and 7.01), which are slide images with no text layer (101 images), so a figure on a slide would be missed;
+the historical reformatted supplements (8-Ks of 2010-04-13, 2012-03-26, 2013-04-05 and 2013-06-28) beyond their item text, each later
+release printing its own year-ago columns; the 10-Ks' and 10-Qs' text outside the rows and sentences named here. The fact sheet is
+extended by a script (`retro/generators/c/gen_c_1013.py`, appending to the 2008-2009 sheet and asserting every earlier fact unchanged):
+each figure is read from its own row by label (the row is kept), every rate is computed, every quoted sentence is asserted present in
+its own filing, and the 300 new strings were checked with `verbatim.py` against their own filings (300/300). The new source ids are
+`C29`-`C53`, in publication order. Decided on 2026-12-14, before any 2010-2013 model was built or scored:
+
+- **Release timing.** Every earnings 8-K of the range was accepted before the open (08:03-09:25 ET) and keeps its date; two came on a
+  Friday (2010-07-16, 2011-07-15), so each dates its own week and meets that Friday's close (the UNP Good Friday rule, the builder's
+  `release_time` check); the others' weekly date is the next trading day. The FY2009 and FY2010 10-Ks were accepted after the close
+  (2010-02-26 17:00 and 2011-02-25 17:07 ET: dated 2010-03-01 and 2011-02-28), the FY2011 10-K during the session (2012-02-24 09:31 ET)
+  and the FY2012 10-K before the open (2013-03-01 07:49 ET). Each Q4 print extends the history from its release to the 10-K (FY2009
+  excluded for 6 dates, FY2010 for 6, FY2011 for 5, FY2012 for 6).
+- **Five vintages:** the FY2009-FY2012 10-Ks and the 8-K of 2013-08-30 (accepted 16:06 ET, after the close: 2013-09-03), which revises
+  the FY2012 10-K's financial statements for Credicard (the non-Citibank branded cards business in Brazil) in discontinued operations
+  and is a vintage of its own (the MSFT recast rule and the C 2008-2009 encoding: revenue, pre-tax income and EPS from continuing
+  operations change, FY12 $2.49 to $2.46, FY11 $3.59 to $3.60, FY10 $3.55 to $3.53). Each holds the ten fiscal years to the latest one:
+  revenue and EPS for the five years of the five-year summary, diluted shares for the three years of the EPS note (the recast's from its
+  exhibit 99.02 statement of income), and a year no 2010-2013 filing reports keeps the last earlier vintage's figure, source and
+  publication date (the split helper restates each by its own date). The summary's components add to its total and the pre-tax line to
+  its parts (asserted). The FY2009 10-K restates 2005-2008 on the two-class method of FSP EITF 03-6-1 (2008 $(6.39) from the recast's
+  $(6.37), 2005 $3.67 from $3.71), as published; FY2001 leaves with the FY2011 10-K and FY2002 with the FY2012 10-K, so 2003-2012 is the last vintage's decade.
+  Three other 8-Ks re-file the 10-K's statements for segment changes only and say so, so none is a vintage: 2010-06-25 ("The information
+  included in this Form 8-K does not in any way restate or revise Citigroup’s Income Statement or Balance Sheet ..."), 2012-05-25 and
+  2013-05-17 (quoted in the sheet, `no_change_8k`).
+- **EPS, the same rule:** diluted EPS from continuing operations, each year from the latest filing that reports it, GAAP.
+  - **Loss years are excluded.** FY2009 ($(0.76), with the TARP repayment's deemed dividends and the exchange offers in its income
+    allocated to common) is a loss like FY2008, so each is excluded, the latest one with its days out of the P/E window and the earlier
+    one a gap (the MU and NEM rule; EPS growth only between years in the history), and FY07's EPS stands for FY2010E (the rollover
+    rule): $0.53 from the Q4 2009 print to the Q4 2010 print ("10-yr ex-FY08 ex-FY09" on every date of the range). The Q4 2009 release
+    gives the quarter without the TARP repayment and the loss-sharing exit ("Excluding the $6.2 billion after-tax loss associated with
+    TARP repayment and exiting the loss-sharing agreement, the fourth quarter net loss was $1.4 billion or $0.06 per share."), never the
+    year, which is a loss either way (no class either way).
+  - **No company figure excluding only one-offs.** From Q4 2010 the releases give revenue and EPS excluding CVA/DVA (the credit and debt
+    valuation adjustments, marks of its own and its counterparties' credit spreads recorded every quarter: "Full year CVA/DVA in 2011 was
+    $1.8 billion compared to $(469) million in 2010."), and from 2012 also excluding the minority investments and repositioning charges;
+    every such figure removes a recurring mark, so none excludes only one-offs and none is used (the NEE and PEP 2008 core rule). No year
+    meets the AAPL FY2002 test or its mirror: 2012's listed one-offs ("a loss of $4.6 billion ($2.9 billion after-tax) related to the
+    sale of minority investments", "$1.0 billion of repositioning charges ($653 million after-tax)", less a $582 million tax benefit)
+    are under half of its $7.5 billion of net income, CVA/DVA counted or not; 2010's and 2011's are smaller.
+  - **FY2011, adjusted by the 8-K of 2012-02-09** (Items 2.02 and 8.01, accepted 18:20 ET: 2012-02-10): "Citi will adjust its fourth
+    quarter and full year 2011 financial results to reflect an additional $84 million (after tax) charge" and "an additional $125
+    million (after tax) charge in connection with the resolution of related mortgage litigation"; its table states the year as reported
+    ($3.66) and as adjusted ($3.59), no quarter line, so from its date the Q4 2011 print's year is $3.59 (`restated`, the JPM encoding;
+    the C 2008-2009 goodwill 8-K reading), and from the FY2011 10-K (2012-02-24) its quarter is the 10-K's (operating expenses $13,211M
+    against the release's $12,936M, pre-tax $1,089M against $1,364M, EPS $0.31 against $0.38). Every other 10-K's quarterly table prints
+    its fourth quarter and the year-ago quarter as released (asserted).
+  - **FY2010 on the split basis.** The Q4 2011 release republishes FY2010 at $3.55, the FY2010 10-K's $0.35 on the post-split basis to
+    one more digit ($0.35 x 10 = $3.50), so from that release to the FY2011 10-K (5 dates) FY2010 is $3.55 (`restates`, the CB and LMT
+    encoding of a release that republishes a year on a new basis; no class either way). Every other Q4 release's prior year equals the
+    vintage in force (asserted).
+  - The anchors: FY07's $0.53 (2010-01-08 to 2011-01-14), FY10's $0.35 (2011-01-19 to 2011-05-06; $3.50 after the split, $3.55 from
+    2012-01-18), FY11's $3.66 (from 2012-01-18), $3.59 (from 2012-02-10), FY12's $2.49 (from 2013-01-18) and $2.46 (from 2013-09-06).
+- **The 1-for-10 reverse split (`splits`, the shared `on_basis` helper).** Announced by the 8-K of 2011-03-21 and effected by the 8-K of
+  2011-05-09 ("Citigroup Inc. today announced the effectiveness of its 1-for-10 reverse stock split of Citigroup common stock as of 4:10
+  p.m. Friday, May 6, 2011." "Shares of Citigroup common stock will begin trading on a split-adjusted basis on the New York Stock
+  Exchange under the symbol “C” when the exchange opens this morning."), accepted during the session of 2011-05-09, Yahoo's split date
+  (the first split-adjusted trading day). From it every per-share fact published before it is multiplied by 10 and every share count
+  divided by 10, each by its own filing's date (vintage years, prints, Q4 full years and dividends by the helper; restatements and a Q4
+  print's `restates` by the builder, new); before it the builder multiplies Yahoo's series by 0.1, so every close is the price as traded
+  ($3.50 on 2010-03-05, $41.53 on 2011-05-13). The FY2011 and later filings print every period on the new basis. The builder no longer
+  asserts that every print follows every split (it still does for the 1999 and 2000 splits).
+- **No guide in any filing.** No release, 10-Q, 10-K or other 8-K of the period gives revenue, EPS or a margin in numbers; the releases'
+  one target is a capital ratio ("We expect to begin returning capital to shareholders next year and end that year with an 8%-9% Tier 1
+  Common Capital Ratio under Basel III.", Q2 2011, recorded in `no_guide`, not encoded), and the 2013 capital plan's buyback is a capital
+  action. BASE stays the latest quarter's revenue growth plus the buyback term, with no margin step.
+- **Dividends,** the latest declared quarterly rate, each from the first filing that states it: the 8-K of 2011-03-21's "Citi also
+  announced that it intends to reinstate a quarterly dividend of $0.01 per common share in the second quarter of 2011" is an intention
+  (the JPM and WFC reading), and no filing of the period states the declaration until the Q2 2011 10-Q (2011-08-05, during the session:
+  "In the second quarter of 2011, Citigroup reinstated a quarterly dividend on its common stock of $0.01 per share."), so the dividend is
+  nil to 2011-07-29 and $0.01 a quarter from 2011-08-05; the 8-K of 2013-03-14 (CCAR) states "the maintenance of current common stock
+  dividends ($0.01 per share per quarter)" and a $1.2 billion buyback program (recorded, not encoded: the rate is unchanged).
+- **Signals and thresholds: unchanged** (rule T over 1997-2006, frozen at the 2008 vintage). Each value is the supplement's own against
+  the year-ago quarter in the same supplement, write-downs, charges, CVA/DVA and divestitures in, as published. The supplements' columns
+  change layout (to Q1 2012 from the first quarter of the prior year, five to eight quarters; from Q2 2012 the latest five), so the
+  generator finds each row's quarter columns from its page's own header (quarter and year labels, or month-end dates on the balance
+  sheet page); the non-accrual loans are the total Citigroup page's "Corporate Non-Accrual Loans" plus "Consumer Non-Accrual (Basis)
+  Loans", asserted equal to its "Non-Accrual Loans (NAL)" row. Two growth rates are against quarters of one-off losses, as published:
+  Q4 2009's pre-tax margin change (+28,206bp against Q4 2008's) and Q4 2010's revenue growth (+239.9%) and margin change (+28,501bp)
+  against Q4 2009's $5.4 billion of revenue after the loss-sharing exit.
+- **Durability: DURABLE, risk 2,** in each 10-K's own words ("Citigroup is a global diversified financial services holding company whose
+  businesses provide consumers, corporations, governments and institutions with a broad range of financial products and services";
+  "The economic recession and disruptions in the global financial markets have adversely affected, and may continue to adversely
+  affect, Citigroup’s business and results of operations." FY2009; "The continued uncertainty relating to the sustainability and pace of
+  economic recovery has adversely affected ..." FY2010 and, with "market volatility", FY2011; "Lower or negative growth in these or other
+  emerging market economies could make execution of Citi’s global strategy more challenging and could adversely affect Citi’s results
+  of operations." FY2012). No 10-K calls the business cyclical: the FY2009 10-K has no form of the word, and the FY2010-FY2012 10-Ks'
+  only form is the "countercyclical" capital buffer (asserted). Label only.
+- **CLOUD, live from 2012-10-30, read on Citigroup's own filings.** Its scope ("public cloud displaces on-premise hardware, storage,
+  legacy databases and data-center outsourcing") names no bank, and no 10-K of the period contains the word cloud (asserted). The watch
+  list stays empty, and from 2012-11-02 the "why" names CLOUD's scope beside OFFSHORE's, with the 10-K in force's own reading
+  (`cloud_note`); the builder still refuses a live theme it has no reading for (no other is live by 2013-12-31).
+- **Adds nothing:** the U.S. Treasury's sales of its common stock (2010) and the warrant and T-DECS adjustments for the split, the
+  CitiFinancial Credit Company exchange offers, the Student Loan Corporation divestiture (2010-09-17), the SEC settlements (2010-07-29,
+  2011-10-19), the foreclosure testimony (2010-11-17), the Akbank impairment (8-K of 2012-03-23, Item 2.06), the Morgan Stanley Smith
+  Barney valuation and impairment (8-Ks of 2012-07-19 and 2012-09-11, Item 2.06), the repositioning actions (2012-12-05), the Fannie Mae
+  and Freddie Mac repurchase agreements (8-Ks of 2013-07-01 and 2013-09-25), the note tender offers, the Rule 135c notices and the
+  officer, plan and charter 8-Ks. Each charge reaches the prints as published; none states a guide, a restatement or a dividend rate.
+- **No anachronism added.** The new business names of the period are not new to Citigroup's filings: EDGAR full-text search finds
+  "Global Consumer Banking" in its filings from 2001 and "Citi Capital Advisors" from 2011-06-29, in a filing this batch did not read.
+
+Controls and checks (before any outcome):
+- **Two forward references found and corrected before the build.** The first draft's vintage note named 2012's one-offs and the Q4 2011
+  release's CVA/DVA sentence in every vintage, and the Q4 2011 print's note named the 8-K of 2012-02-09 and the FY2011 10-K, later filings
+  on earlier dates; each vintage now names only what its own date allows (`NORMS`), each 10-K's cloud reading names only that 10-K, and the
+  print's note names only its release. Found by reading the draft, before any model was built.
+- **Generator assertions.** Every 10-Q's quarter matches its release on the revenue, provision, expense and pre-tax rows; each 10-K's
+  quarterly table prints its fourth quarter and year-ago quarter as released (FY2011's apart, encoded); each Q4 release's prior-year
+  revenue equals the vintage in force, and its prior-year EPS too but FY2010's split-basis figure (encoded); each supplement's corporate and
+  consumer non-accrual loans add to its total, and its revenue less provisions and expenses to its pre-tax income.
+- **Regression:** the 2008-2009 sheet regenerates byte for byte from its filings, and the 105 earlier models rebuild byte-identical with
+  the new sheet and builder (both 2008-2009 commands of the README section "C"). The shared code is untouched but for C's entries: the
+  firewall's C block also plants a later dividend, a later vintage's cloud reading and a still later vintage with a planted gap.
+- **Controls** (`controls.py C 2010-01-01 2013-12-31`): 27 controls (each print's quarter EPS, each Q4 print's full-year revenue, the FY2011
+  10-K's restatement of Q4 2011, each vintage's last EPS year, the dividend) change no model dated before their publication, and all 27
+  change the first weekly date on or after it (none inert). The 8-K of 2012-02-09 carries no quarter line, so it has no control of its own
+  (the firewall plants one).
+- **Leak scan:** 0 hits in 105,934 (model, later token) pairs; the latest print in force shows a token of its own in 209 of 209 models.
+  **Forward references:** 0 in 54 dated facts. **Self-text scan:** 3 misses in 672 tokens, all the method rules' names ("the NKE FY2018
+  and XOM FY2020 rules") in the loss notes, not facts. **Verbatim:** 300/300.
+- **`retro_tool run` passes on all 209 dates.** Its 79 warnings are numbers that look like years: the trading-day count in the P/E-window
+  comment (2012-2016 trading days, 67 models) and the FY2011E revenue of $67.2024 billion (12 models).
+- **Reading the models.** The CLOUD wording first appears on 2012-11-02 (2012-10-26 names OFFSHORE alone); the closes are as traded on
+  both sides of the reverse split ($4.52 on 2011-05-06, $41.53 on 2011-05-13), with the history on the new basis from 2011-05-13.
+
+Seen in the build (method behaviour, not tuned). The P/E window holds 2001-2007 on the post-split basis (FY07's $5.30 against the 2007
+prices gives the window's 90th percentile 80x) and leaves out every 2008-2009 day:
+- **RICH 137, CHEAP 72; legacy tier AVOID 139, BUY 32, WATCHLIST 23, ACCUMULATE 15.** CHEAP on every date to 2011-04-15 (FY07's $0.53, then
+  FY10's $0.35, at 6-14x); RICH from 2011-04-19 to 2011-09-16, CHEAP on 5 dates of September-November 2011, and RICH on every date from
+  2011-12-02 (FY10's to FY12's EPS at 6-14x against a median of 12.4-13.7x), as BEAR stays 2006-2007's -86.9%/yr on every date (FY2007
+  the year after FY2006 in a history whose 2008-2009 are gaps), which puts the bear price near nothing and the legacy tier at AVOID.
+- **BASE** follows the quarters and the dilution: -12.5% to -50.7%/yr on most prints (revenue -33.0% to +11.4% plus a share history that
+  rises from 0.49 billion post-split shares in 2007 to 3.0 billion), +222% and +224%/yr on the Q4 2010 print (+239.9% revenue against Q4
+  2009's), +12.7%/yr on Q3 2013 (+30.5%). **XBULL** is the 1999-2001 or 2000-2002 run (+18.6% to +24.1%/yr) but on the Q4 2010 print's 13
+  dates, where BASE is higher.
+- **The proxy composite** is 3.70 on Q4 2010, 1.50 on Q3 2012 (the Morgan Stanley Smith Barney loss and CVA/DVA), 3.55 on Q3 2013 and 2.1-3.25
+  elsewhere.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `retro/generators/c/sens_c_1013.py`; no outcome consulted):
+- a five-year P/E window: 45 classes (42 RICH to CHEAP, 3 RICH to FAIR), 85 tiers, the largest;
+- FY2007 excluded as distorted (the 2008-2009 batch's largest call, which sets this batch's BEAR and its 2010 anchor): 35 classes (all
+  RICH to CHEAP), 75 tiers;
+- no net share issuance in BASE (a flat share history): 19 classes (RICH to CHEAP), 45 tiers;
+- every data signal at its BEAR value: 12 classes; at its XBULL value: none;
+- this batch's own encodings: FY2012 at a derived $3.43 without its listed one-offs, the Q4 2011 adjustments unused, the Q4 2011 release's
+  FY2010 restatement unused, the Credicard recast not a vintage, the $0.01 dividend from the March 2011 intention: no class and no tier each.
+
+Judgement calls that could carry hindsight:
+- FY2007 kept at GAAP (the 2008-2009 batch's call, by a builder who knows the 2008-2009 losses), which with FY2008 and FY2009 as gaps makes
+  2006-2007 BEAR on every date of this range: 35 classes the other way;
+- the releases' CVA/DVA-excluded figures read as removing a recurring mark, so GAAP stands (no class at the 2012 derived figure);
+- the loss years as gaps, not distorted years with company figures (none is published);
+- the Q4 2011 release's FY2010 on the split basis read as a restatement, the dividend from the Q2 2011 10-Q, the Credicard 8-K as a vintage
+  (no class either way);
+- the signals: the bank engine's set and Citigroup's 1997-2006 thresholds, unchanged, scoring the Q4 2009 and Q4 2010 quarters against
+  quarters of one-off losses as published;
+- DURABLE rather than CYCLICAL (label only), and CLOUD read as out of scope;
+- the parts of the filings listed above as not read, the image-only investor presentations above all: a guide on a slide would be missed.
+
+The hindsight results are in `staging/retrospective/C/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
