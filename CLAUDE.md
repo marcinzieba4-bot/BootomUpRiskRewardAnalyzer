@@ -2953,7 +2953,7 @@ touching either directory.
   release's year) was refused by `retro_tool run` and fixed before any outcome; the live `c_signal_model.py` and any C profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs; the MA, PGR, FISV
   and KKR batches are separate (retro/README.md, "C").
-  FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2013-12-31 so far),
+  FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the VMC machinery (`build_fisv.py`,
   `fisv_engine.py.tmpl`, the TMO signal set, `retro/generators/fisv/`); FISV is the series key, Yahoo's symbol and the listing on every
   built date (a later range prints each date's symbol); prices as traded (Yahoo's x4 for the 2013 and 2018 splits undone; the 2001
@@ -2990,6 +2990,16 @@ touching either directory.
   refuses dates from the 2018-03-20 factor); no dividend; DURABLE (no 10-K says cyclical); OFFSHORE as before, CLOUD (live 2012-10-30)
   read as in scope for Fiserv's hosted processing (data-center outsourcing, the IBM encoding) but not acknowledged, no FY2009-FY2012 10-K
   containing the word cloud (label only); no anachronism added; CHEAP 100, RICH 78, FAIR 31 of 209 dates (CHEAP on all of 2010, RICH on
-  46 of 2013); built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "FISV 2010-2013").
+  46 of 2013); built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "FISV 2010-2013"). From 2014 (a full-data batch,
+  `gen_fisv_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none
+  refused; the FY2013-FY2016 10-Ks are four more vintages on the 2013 split's basis, carried earlier years restated by `on_basis` from
+  their own sources (the builder's basis checks now concern only unmarked splits; no earlier model moves); GAAP diluted EPS every year
+  (FY13 $2.44, FY14 $2.99, FY15 $2.99, FY16 $4.15; the StoneRiver gains and the 2015 debt extinguishment loss far under the one-off tests),
+  every EPS range adjusted (amortization removed), display only, so the last full year's GAAP EPS stands; BASE the fiscal-year internal
+  revenue growth guides (4-4.5%, 5-6%, 5-6%, 4-5%, the third-quarter points 5%, 4%, 4%), named "internal revenue growth" from the Q4 2014
+  outlook (its own name in the label); ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's words (`theme_notes`) and out of
+  scope, the 'electronic commerce' Fiserv's own payments business (text only); no dividend, no split, no anachronism added; RICH and AVOID
+  on all 208 dates (22.6-36.9x against a 19x median); the adjusted EPS guides move 33 classes, every other tested call 0; built in a new
+  session without opening the 2008-2013 outcomes or findings (retro/README.md, "FISV 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
