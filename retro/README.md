@@ -59013,7 +59013,10 @@ Controls and checks (before any outcome):
   method notes. **Verbatim:** 319/319.
 - **`retro_tool run` passes on all 209 dates.** Its 68 warnings are numbers that look like years: the trading-day count in the P/E-window
   comment (2022-2099 trading days, 17 dates of 2018) and the FY2020 diluted share count of 2,099.0 million (51 dates from 2021-03-05).
-- **Firewall:** run after the build, validation outputs and this section were committed, before any outcome (the result follows).
+- **Firewall** (run after the build, validation outputs and this section were committed, before any outcome): it passes at all 28
+  cutoffs in the command above (2018-01-02, every print, restatement, vintage, dividend and guide date of the range, the EV and CRYPTO live
+  dates, and 2022-01-01: 522 to 731 dates each), 0 files changed and no planted text, on its first run; its last cutoff rebuilds every C
+  model byte for byte.
 
 Seen in the build (method behaviour, not tuned). The P/E window is the ten years to AS_OF less the 2008-2009 days until they leave it
 (median 10.5-11.8x):
