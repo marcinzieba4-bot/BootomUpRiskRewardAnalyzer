@@ -57556,7 +57556,12 @@ Controls and checks (before any outcome):
   rebuild, then one `index`; the outputs are byte for byte those of a run against `staging/retrospective`, checked on 2010-01-08).
 - **Generator:** every figure read from its own labelled row; every rate, margin and change computed and re-derived by the builder; 237
   strings checked word for word against their own filings (237/237).
-- **Controls** (`controls_fisv.py` over 2008-01-04 to 2013-12-31, in memory): CONTROLS_RESULT
+- **Controls** (`controls_fisv.py` over 2008-01-04 to 2013-12-31, in memory): each 2010-2013 print's revenues +10% (every derived field re-derived, a
+  Q4 print's full-year EPS +0.01), each vintage's last-year EPS and revenue, each adjusted range +$0.10 (display only), each internal
+  growth guide +1 point (decimals and points included), each restatement's EPS +0.01 and each set of words removed: 60 controls over all
+  314 dates of 2008-2013, none changes a model dated before its publication; 59 change from the first weekly date on or after it (the
+  FY2013 EPS words only from the Q4 2012 print, when FY2013 becomes the current year), 1 is inert (the 8-K of 2013-01-14's preliminary
+  FY2013 internal growth guide, which the Q4 2012 release's identical 3-4% replaces before FY2013 is the current year).
 - **Scans:** `leak_scan.py --from 2010-01-01`: 0 hits in 58,584 (model, later token) pairs, the latest print's own token in 209 of 209.
   `forward_refs.py`: its first run found the split record's note naming the effective date (a date after the 8-K's own), reworded to
   name the field before any validation output was kept; then 0 in 148 facts. `selftext.py`: 13 misses in 975 tokens, all method words
