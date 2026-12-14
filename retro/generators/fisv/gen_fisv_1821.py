@@ -249,7 +249,7 @@ for fy in sorted(TENK):
         else:
             spans.append([y, y, k_])
     src_title = lambda s_: f_["sources"][s_]["title"].replace("Fiserv ", "the ").replace(" (CIK 798354)", "")
-    basis_txt = ("before the 2018 two-for-one split" if fy == 2017 else "on the 2018 two-for-one split's basis")
+    basis_txt = ("on the 2013 two-for-one split's basis" if fy == 2017 else "on the 2018 two-for-one split's basis")
     norm_txt = ("GAAP diluted EPS from continuing operations, each year from the latest filing that reports it ("
                 + "; ".join((f"{a}-{b}" if a != b else a) + f" {src_title(k_)}" for a, b, k_ in spans)
                 + f"; the FY{fy} 10-K's five years {basis_txt}, the earlier ones as their own filings published them; net income per "
@@ -284,9 +284,10 @@ for fy in sorted(TENK):
         "prev_fy_sales_growth": G.g1(rv_[1], rv_[0]), "prev_fy_ps_growth": G.g1(ps_[1], ps_[0]),
         "normalization": norm_txt,
         "shares_note": ("diluted weighted-average shares, millions (each year from the latest statement of income that reports it; the "
-                        "FY1999 and FY2000 statements' counts times 1.5 for the 2001 three-for-two split; counts published before the 2013 "
-                        "and 2018 two-for-one splits as published, restated by the builder; the First Data merger shares in from 2019, as "
-                        "published)"),
+                        "FY1999 and FY2000 statements' counts times 1.5 for the 2001 three-for-two split; counts published before the "
+                        + ("2013 two-for-one split as published, restated by the builder)" if fy == 2017 else
+                           "2013 and 2018 two-for-one splits as published, restated by the builder"
+                           + ("; the First Data merger shares in from 2019, as published)" if fy >= 2019 else ")"))),
         "margin_signal_name": "Operating margin change (GAAP)", "kind": "DURABLE",
         "kind_text": "A financial-institution processor" if fy <= 2018 else "A payments and financial-institution processor",
         "why": why, "offshore": offshore, "cloud": cloud, "theme_notes": theme_notes,
@@ -466,7 +467,7 @@ for qtr, gfy, rng, rx in ADJ:
 # ── revenue: the fiscal year's internal revenue growth guide (no next-quarter guide in 2018-2021) ──
 BASIS = ("internal revenue growth (the company's organic measure: adjusted revenue without postage reimbursements, with deferred revenue "
          "purchase accounting adjustments, excluding acquisitions and dispositions)")
-FD_OUT = "; the outlook leaves out the then pending First Data acquisition, as the release states (used as published: the pending-deal rule)"
+FD_OUT = "; the outlook leaves out the pending First Data acquisition, as the release states (used as published: the pending-deal rule)"
 COMB = ("internal revenue growth on a combined basis with First Data and in constant currency (the company's organic measure from the Q3 "
         "2019 release: First Data's revenue in both years, without postage reimbursements and the Merchant Services adjustment, "
         "excluding acquisitions and dispositions)")

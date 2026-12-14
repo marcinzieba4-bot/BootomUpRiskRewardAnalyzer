@@ -77,6 +77,10 @@ def bump_rev(g):
     up = lambda t: (f"{float(t) + 1:.1f}" if "." in t else str(int(t) + 1))       # (2010-2013) decimals and points too
     q = re.sub(r"(-?\d+(?:\.\d+)?) to (-?\d+(?:\.\d+)?) percent", lambda m: f"{up(m.group(1))} to {up(m.group(2))} percent", q)
     q = re.sub(r"\b(at|approximately|of) (\d+) percent", lambda m: f"{m.group(1)} {up(m.group(2))} percent", q)   # (2014-2017) 'of 5'
+    if re.search(r"\d% to -?\d", q):                                   # (2018-2021) '6% to 8%': one substitution per quote
+        q = re.sub(r"(-?\d+(?:\.\d+)?)% to (-?\d+(?:\.\d+)?)%", lambda m: f"{up(m.group(1))}% to {up(m.group(2))}%", q)
+    else:                                                                 # (2018-2021) a point: 'of 6% for', 'to 11%'
+        q = re.sub(r"\b(of|to) (\d+)%", lambda m: f"{m.group(1)} {up(m.group(2))}%", q)
     g["rev_growth"], g["quote"] = new, q
 
 
@@ -107,6 +111,9 @@ for i, r in enumerate(facts0["restatements"]):
     if inside(r):
         cs.append((f"restatement of {r['published']} ({r['doc']}), its EPS +0.01", r["published"],
                    lambda f, i=i: f["restatements"][i]["eps"].update({y: e + 0.01 for y, e in f["restatements"][i]["eps"].items()})))
+for i, w in enumerate(facts0.get("withdrawals", [])):   # (2018-2021) the withdrawal removed
+    if inside(w):
+        cs.append((f"FY{w['fy']} withdrawal of {w['published']} removed", w["published"], lambda f, i=i: f["withdrawals"].pop(i)))
 for i, w in enumerate(facts0["guide_words"]):
     if inside(w):
         cs.append((f"FY{w['fy']} {w['about']} words of {w['published']} removed", w["published"], lambda f, i=i: f["guide_words"].pop(i)))

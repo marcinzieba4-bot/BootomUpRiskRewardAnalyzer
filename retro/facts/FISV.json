@@ -2666,8 +2666,8 @@
    "tax_note": "FY17 income tax provision $158.0M / pre-tax income $1,358.0M",
    "prev_fy_sales_growth": 3.5,
    "prev_fy_ps_growth": 4.5,
-   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (2008 the FY2012 10-K; 2009 the FY2013 10-K; 2010 the FY2014 10-K; 2011 the FY2015 10-K; 2012 the FY2016 10-K; 2013-2017 the FY2017 10-K; the FY2017 10-K's five years before the 2018 two-for-one split, the earlier ones as their own filings published them; net income per diluted share where a table reports no continuing figure, to FY2003: seams as published, the dispositions of each filing in its own years); the company's adjusted EPS removes the recurring amortization of acquisition-related intangible assets, so GAAP stands; no year of 2008-2017 meets the AAPL FY2002 test or its mirror (the largest listed items, 2008's loss on the sale of businesses, 2011's and 2015's losses on early debt extinguishment, 2013's and 2016's StoneRiver gains, 2017's discrete tax benefits of the Tax Cuts and Jobs Act ($1.28 of $5.71), are each under half their years' EPS)",
-   "shares_note": "diluted weighted-average shares, millions (each year from the latest statement of income that reports it; the FY1999 and FY2000 statements' counts times 1.5 for the 2001 three-for-two split; counts published before the 2013 and 2018 two-for-one splits as published, restated by the builder; the First Data merger shares in from 2019, as published)",
+   "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (2008 the FY2012 10-K; 2009 the FY2013 10-K; 2010 the FY2014 10-K; 2011 the FY2015 10-K; 2012 the FY2016 10-K; 2013-2017 the FY2017 10-K; the FY2017 10-K's five years on the 2013 two-for-one split's basis, the earlier ones as their own filings published them; net income per diluted share where a table reports no continuing figure, to FY2003: seams as published, the dispositions of each filing in its own years); the company's adjusted EPS removes the recurring amortization of acquisition-related intangible assets, so GAAP stands; no year of 2008-2017 meets the AAPL FY2002 test or its mirror (the largest listed items, 2008's loss on the sale of businesses, 2011's and 2015's losses on early debt extinguishment, 2013's and 2016's StoneRiver gains, 2017's discrete tax benefits of the Tax Cuts and Jobs Act ($1.28 of $5.71), are each under half their years' EPS)",
+   "shares_note": "diluted weighted-average shares, millions (each year from the latest statement of income that reports it; the FY1999 and FY2000 statements' counts times 1.5 for the 2001 three-for-two split; counts published before the 2013 two-for-one split as published, restated by the builder)",
    "margin_signal_name": "Operating margin change (GAAP)",
    "kind": "DURABLE",
    "kind_text": "A financial-institution processor",
@@ -2851,7 +2851,7 @@
    "prev_fy_sales_growth": 2.2,
    "prev_fy_ps_growth": 2.9,
    "normalization": "GAAP diluted EPS from continuing operations, each year from the latest filing that reports it (2009 the FY2013 10-K; 2010 the FY2014 10-K; 2011 the FY2015 10-K; 2012 the FY2016 10-K; 2013 the FY2017 10-K; 2014-2018 the FY2018 10-K; the FY2018 10-K's five years on the 2018 two-for-one split's basis, the earlier ones as their own filings published them; net income per diluted share where a table reports no continuing figure, to FY2003: seams as published, the dispositions of each filing in its own years); the company's adjusted EPS removes the recurring amortization of acquisition-related intangible assets, so GAAP stands; no year of 2009-2018 meets the AAPL FY2002 test or its mirror (the largest listed items, 2008's loss on the sale of businesses, 2011's and 2015's losses on early debt extinguishment, 2013's and 2016's StoneRiver gains, 2017's discrete tax benefits of the Tax Cuts and Jobs Act ($1.28 of $5.71), 2018's gain on the sale of 55% of the Lending Solutions business ($0.37 of $2.87), are each under half their years' EPS)",
-   "shares_note": "diluted weighted-average shares, millions (each year from the latest statement of income that reports it; the FY1999 and FY2000 statements' counts times 1.5 for the 2001 three-for-two split; counts published before the 2013 and 2018 two-for-one splits as published, restated by the builder; the First Data merger shares in from 2019, as published)",
+   "shares_note": "diluted weighted-average shares, millions (each year from the latest statement of income that reports it; the FY1999 and FY2000 statements' counts times 1.5 for the 2001 three-for-two split; counts published before the 2013 and 2018 two-for-one splits as published, restated by the builder)",
    "margin_signal_name": "Operating margin change (GAAP)",
    "kind": "DURABLE",
    "kind_text": "A financial-institution processor",
@@ -8004,7 +8004,7 @@
     5
    ],
    "quote": "Fiserv expects internal revenue growth in a range of 4.5 to 5 percent in 2019",
-   "basis": "internal revenue growth (the company's organic measure: adjusted revenue without postage reimbursements, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the outlook leaves out the then pending First Data acquisition, as the release states (used as published: the pending-deal rule)"
+   "basis": "internal revenue growth (the company's organic measure: adjusted revenue without postage reimbursements, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the outlook leaves out the pending First Data acquisition, as the release states (used as published: the pending-deal rule)"
   },
   {
    "fy": 2019,
@@ -8018,7 +8018,7 @@
     5
    ],
    "quote": "Fiserv expects internal revenue growth in a range of 4.5 to 5 percent for 2019",
-   "basis": "internal revenue growth (the company's organic measure: adjusted revenue without postage reimbursements, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the outlook leaves out the then pending First Data acquisition, as the release states (used as published: the pending-deal rule)"
+   "basis": "internal revenue growth (the company's organic measure: adjusted revenue without postage reimbursements, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the outlook leaves out the pending First Data acquisition, as the release states (used as published: the pending-deal rule)"
   },
   {
    "fy": 2019,
@@ -8032,7 +8032,7 @@
     5
    ],
    "quote": "Fiserv continues to expect internal revenue growth in a range of 4.5 to 5 percent for the year",
-   "basis": "internal revenue growth (the company's organic measure: adjusted revenue without postage reimbursements, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the outlook leaves out the then pending First Data acquisition, as the release states (used as published: the pending-deal rule)"
+   "basis": "internal revenue growth (the company's organic measure: adjusted revenue without postage reimbursements, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the outlook leaves out the pending First Data acquisition, as the release states (used as published: the pending-deal rule)"
   },
   {
    "fy": 2019,
@@ -8046,7 +8046,7 @@
     5
    ],
    "quote": "Fiserv continues to expect internal revenue growth in a range of 4.5 to 5 percent for the year",
-   "basis": "internal revenue growth (the company's organic measure: adjusted revenue without postage reimbursements, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the outlook leaves out the then pending First Data acquisition, as the release states (used as published: the pending-deal rule)"
+   "basis": "internal revenue growth (the company's organic measure: adjusted revenue without postage reimbursements, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the outlook leaves out the pending First Data acquisition, as the release states (used as published: the pending-deal rule)"
   },
   {
    "fy": 2019,
