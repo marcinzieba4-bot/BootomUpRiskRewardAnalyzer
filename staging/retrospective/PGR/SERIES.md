@@ -109,3 +109,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2009-12-18 | $17.19 | Progressive September 2009 results | 2.30 | +1.63 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.7% | +3.0pp | +14.9% | ✓ |
 | 2009-12-24 | $18.03 | Progressive September 2009 results | 2.30 | +1.63 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.6% | -1.1pp | +9.4% | ✗ |
 | 2009-12-31 | $17.99 | Progressive September 2009 results | 2.30 | +1.43 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.1% | +0.2pp | +9.7% | ✓ |
+| 2010-01-08 | $17.71 | Progressive September 2009 results | 2.30 | +1.43 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.0% | +3.3pp | +11.3% | ✓ |
+| 2010-01-15 | $17.43 | Progressive September 2009 results | 2.30 | +1.43 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.7% | +3.0pp | +13.1% | ✓ |
+| 2010-01-21 | $17.37 | Progressive December 2009 results | 2.50 | +1.71 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +28.9% | +6.4pp | +13.6% | ✓ |
+| 2010-01-29 | $16.58 | Progressive December 2009 results | 2.50 | +1.54 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +34.1% | +6.9pp | +19.1% | ✓ |
+| 2010-02-05 | $16.52 | Progressive December 2009 results | 2.50 | +1.54 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +40.2% | +9.5pp | +19.6% | ✓ |
+| 2010-02-12 | $16.71 | Progressive December 2009 results | 2.50 | +1.34 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +39.1% | +10.3pp | +18.4% | ✓ |
+| 2010-02-19 | $17.15 | Progressive December 2009 results | 2.50 | +1.32 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +35.5% | +8.5pp | +15.5% | ✓ |
+| 2010-02-26 | $17.15 | Progressive December 2009 results | 2.50 | +1.32 | 0.81x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +35.5% | +7.5pp | +15.6% | ✓ |
+| 2010-03-05 | $17.32 | Progressive December 2009 results | 2.50 | +1.70 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.2% | +12.3pp | +14.6% | ✓ |
+| 2010-03-12 | $17.09 | Progressive December 2009 results | 2.50 | +1.54 | 0.17x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.5% | +15.1pp | +16.2% | ✓ |
+| 2010-03-19 | $18.10 | Progressive December 2009 results | 2.50 | +1.45 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.1% | +10.3pp | +10.0% | ✓ |
+| 2010-03-26 | $19.27 | Progressive December 2009 results | 2.50 | +1.36 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +29.4% | +3.6pp | +3.5% | ✓ |
+| 2010-04-01 | $19.22 | Progressive December 2009 results | 2.50 | +1.36 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +30.0% | +6.2pp | +3.9% | ✓ |
+| 2010-04-09 | $19.40 | Progressive December 2009 results | 2.50 | +1.34 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +27.0% | +7.3pp | +3.2% | ✓ |
+| 2010-04-15 | $20.73 | Progressive March 2010 results | 2.10 | +0.71 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.5% | -0.7pp | -3.4% | ✗ |
+| 2010-04-23 | $20.86 | Progressive March 2010 results | 2.10 | +0.70 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.5% | -5.9pp | -3.8% | ✗ |
+| 2010-04-30 | $20.09 | Progressive March 2010 results | 2.10 | +0.74 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.0% | -6.9pp | -0.1% | ✗ |
+| 2010-05-07 | $19.55 | Progressive March 2010 results | 2.10 | +0.79 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.6% | -6.1pp | +2.6% | ✗ |
+| 2010-05-14 | $20.30 | Progressive March 2010 results | 2.10 | +0.72 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.1% | -5.0pp | -1.1% | ✗ |
+| 2010-05-21 | $19.81 | Progressive March 2010 results | 2.10 | +0.76 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.6% | -8.9pp | +1.3% | ✗ |
+| 2010-05-28 | $19.59 | Progressive March 2010 results | 2.10 | +0.78 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +19.5% | -5.8pp | +2.4% | ✗ |
+| 2010-06-04 | $18.96 | Progressive March 2010 results | 2.10 | +0.83 | 0.23x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.8% | -3.8pp | +5.9% | ✗ |
+| 2010-06-11 | $19.60 | Progressive March 2010 results | 2.10 | +0.77 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.3% | -6.1pp | +2.6% | ✗ |
+| 2010-06-18 | $20.15 | Progressive March 2010 results | 2.10 | +0.73 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.1% | -12.8pp | -0.2% | ✗ |
+| 2010-06-25 | $19.49 | Progressive March 2010 results | 2.10 | +0.77 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.9% | -12.6pp | +3.2% | ✗ |
+| 2010-07-02 | $18.62 | Progressive March 2010 results | 2.10 | +0.84 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.8% | -17.8pp | +8.0% | ✗ |
+| 2010-07-09 | $19.96 | Progressive March 2010 results | 2.10 | +0.74 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.0% | -18.1pp | +0.7% | ✗ |
+| 2010-07-15 | $20.10 | Progressive June 2010 results | 2.15 | +0.76 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.4% | -20.1pp | -0.1% | ✗ |
+| 2010-07-23 | $19.87 | Progressive June 2010 results | 2.15 | +0.78 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.0% | -18.0pp | +1.1% | ✗ |
+| 2010-07-30 | $19.64 | Progressive June 2010 results | 2.15 | +0.79 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.2% | -20.3pp | +2.2% | ✗ |
+| 2010-08-06 | $19.65 | Progressive June 2010 results | 2.15 | +0.79 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.4% | -20.4pp | +2.2% | ✗ |
+| 2010-08-13 | $19.18 | Progressive June 2010 results | 2.15 | +0.84 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +12.3% | -22.4pp | +4.9% | ✗ |
+| 2010-08-20 | $19.45 | Progressive June 2010 results | 2.15 | +0.80 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +10.9% | -26.1pp | +3.6% | ✗ |
+| 2010-08-27 | $19.90 | Progressive June 2010 results | 2.15 | +0.76 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.1% | -28.2pp | +1.4% | ✗ |
+| 2010-09-03 | $20.74 | Progressive June 2010 results | 2.15 | +0.68 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +2.9% | -29.1pp | -2.6% | ✗ |
+| 2010-09-10 | $20.35 | Progressive June 2010 results | 2.15 | +0.71 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +5.3% | -28.0pp | -0.6% | ✗ |
+| 2010-09-17 | $21.12 | Progressive June 2010 results | 2.15 | +0.64 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +6.9% | -27.6pp | -4.0% | ✗ |
+| 2010-09-24 | $21.34 | Progressive June 2010 results | 2.15 | +0.63 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +7.2% | -24.3pp | -4.7% | ✗ |
+| 2010-10-01 | $20.86 | Progressive June 2010 results | 2.15 | +0.66 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +8.8% | -21.8pp | -2.2% | ✗ |
+| 2010-10-08 | $21.12 | Progressive June 2010 results | 2.15 | +0.63 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +11.9% | -17.7pp | -3.1% | ✗ |
+| 2010-10-15 | $20.71 | Progressive September 2010 results | 2.15 | +0.65 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.8% | -11.1pp | -0.8% | ✗ |
+| 2010-10-22 | $20.97 | Progressive September 2010 results | 2.15 | +0.63 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.3% | -8.3pp | -1.6% | ✗ |
+| 2010-10-29 | $21.16 | Progressive September 2010 results | 2.15 | +0.62 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +15.2% | -8.5pp | -2.2% | ✗ |
+| 2010-11-05 | $21.94 | Progressive September 2010 results | 2.15 | +0.56 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +9.4% | -10.5pp | -5.4% | ✗ |
+| 2010-11-12 | $21.18 | Progressive September 2010 results | 2.15 | +0.61 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +13.6% | -5.8pp | -1.7% | ✗ |
+| 2010-11-19 | $20.76 | Progressive September 2010 results | 2.15 | +0.64 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.9% | -3.1pp | +0.6% | ✗ |
+| 2010-11-26 | $20.65 | Progressive September 2010 results | 2.15 | +0.65 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +18.5% | -4.7pp | +1.5% | ✗ |
+| 2010-12-03 | $20.85 | Progressive September 2010 results | 2.15 | +0.62 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.9% | -4.5pp | +0.8% | ✗ |
+| 2010-12-10 | $20.97 | Progressive September 2010 results | 2.15 | +0.61 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.7% | -2.0pp | +0.5% | ✗ |
+| 2010-12-17 | $19.62 | Progressive September 2010 results | 2.15 | +0.73 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +17.6% | -1.8pp | +7.7% | ✗ |
+| 2010-12-23 | $19.75 | Progressive September 2010 results | 2.15 | +0.71 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +16.5% | -1.7pp | +7.2% | ✗ |
+| 2010-12-31 | $19.87 | Progressive September 2010 results | 2.15 | +0.69 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +14.0% | -1.9pp | +6.7% | ✗ |
+| 2011-01-07 | $19.74 | Progressive September 2010 results | 2.15 | +0.71 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +20.7% | +1.4pp | +7.6% | ✓ |
+| 2011-01-14 | $19.47 | Progressive September 2010 results | 2.15 | +0.74 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.1% | +7.0pp | +9.4% | ✓ |
+| 2011-01-21 | $19.64 | Progressive December 2010 results | 1.65 | +0.21 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +24.9% | +4.9pp | +8.6% | ✓ |
+| 2011-01-28 | $19.66 | Progressive December 2010 results | 1.65 | +0.21 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.0% | +1.0pp | +8.7% | ✓ |
+| 2011-02-04 | $20.13 | Progressive December 2010 results | 1.65 | +0.16 | 0.37x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +21.1% | +2.7pp | +6.4% | ✓ |
+| 2011-02-11 | $20.15 | Progressive December 2010 results | 1.65 | +0.16 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.3% | +7.0pp | +6.5% | ✓ |
+| 2011-02-18 | $20.40 | Progressive December 2010 results | 1.65 | +0.13 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.9% | +9.6pp | +5.3% | ✓ |
+| 2011-02-25 | $20.43 | Progressive December 2010 results | 1.65 | +0.12 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.0% | +9.2pp | +5.5% | ✓ |
+| 2011-03-04 | $20.88 | Progressive December 2010 results | 1.65 | -0.65 | 1.11x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +25.5% | +5.8pp | +3.5% | ✗ |
+| 2011-03-11 | $20.85 | Progressive December 2010 results | 1.65 | -0.65 | 1.11x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +27.6% | +4.0pp | +4.0% | ✗ |
+| 2011-03-18 | $20.67 | Progressive December 2010 results | 1.65 | -0.63 | 1.07x | ACCUMULATE | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +28.8% | +2.9pp | +5.1% | ✗ |
+| 2011-03-25 | $20.87 | Progressive December 2010 results | 1.65 | -0.65 | 1.11x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +27.2% | +4.7pp | +4.3% | ✗ |
+| 2011-04-01 | $21.21 | Progressive December 2010 results | 1.65 | -0.70 | 1.19x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +27.3% | +5.7pp | +2.8% | ✗ |
+| 2011-04-08 | $21.26 | Progressive December 2010 results | 1.65 | -0.70 | 1.23x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +28.5% | +6.6pp | +2.8% | ✗ |
+| 2011-04-15 | $21.43 | Progressive March 2011 results | 2.00 | -0.13 | 1.27x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.3% | +2.4pp | +2.2% | ✓ |
+| 2011-04-21 | $21.12 | Progressive March 2011 results | 2.00 | -0.10 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.2% | +4.6pp | +3.9% | ✓ |
+| 2011-04-29 | $21.94 | Progressive March 2011 results | 2.00 | -0.19 | 1.41x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +22.8% | +1.7pp | +0.4% | ✓ |
+| 2011-05-06 | $21.68 | Progressive March 2011 results | 2.00 | -0.17 | 1.34x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +24.4% | -0.5pp | +1.9% | ✓ |
+| 2011-05-13 | $21.15 | Progressive March 2011 results | 2.00 | -0.10 | 1.20x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +29.5% | +3.2pp | +4.8% | ✓ |
+| 2011-05-20 | $21.65 | Progressive March 2011 results | 2.00 | -0.17 | 1.33x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.8% | -0.5pp | +2.8% | ✓ |
+| 2011-05-27 | $21.58 | Progressive March 2011 results | 2.00 | -0.16 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.4% | -0.7pp | +3.5% | ✓ |
+| 2011-06-03 | $20.97 | Progressive March 2011 results | 2.00 | -0.09 | 1.19x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.0% | -2.5pp | +6.9% | ✓ |
+| 2011-06-10 | $20.01 | Progressive March 2011 results | 2.00 | +0.06 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.3% | -1.4pp | +12.4% | ✓ |
+| 2011-06-17 | $20.36 | Progressive March 2011 results | 2.00 | +0.00 | 1.05x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.2% | -2.3pp | +10.8% | ✓ |
+| 2011-06-24 | $20.56 | Progressive March 2011 results | 2.00 | -0.03 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.4% | -3.2pp | +10.1% | ✓ |
+| 2011-07-01 | $21.44 | Progressive March 2011 results | 2.00 | -0.16 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.2% | +2.3pp | +6.0% | ✓ |
+| 2011-07-08 | $21.44 | Progressive March 2011 results | 2.00 | -0.17 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +29.9% | +3.4pp | +6.4% | ✓ |
+| 2011-07-15 | $20.06 | Progressive June 2011 results | 1.85 | -0.15 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +36.9% | +4.7pp | +14.3% | ✓ |
+| 2011-07-22 | $20.47 | Progressive June 2011 results | 1.85 | -0.22 | 1.07x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +37.1% | +6.7pp | +12.6% | ✓ |
+| 2011-07-29 | $19.68 | Progressive June 2011 results | 1.85 | -0.09 | 0.92x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.5% | +5.5pp | +17.7% | ✓ |
+| 2011-08-05 | $18.48 | Progressive June 2011 results | 1.85 | +0.10 | 0.72x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +49.9% | +2.7pp | +26.1% | ✓ |
+| 2011-08-12 | $18.25 | Progressive June 2011 results | 1.85 | +0.15 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +49.2% | +0.9pp | +28.3% | ✓ |
+| 2011-08-19 | $17.47 | Progressive June 2011 results | 1.85 | +0.28 | 0.59x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +52.9% | +1.3pp | +34.7% | ✓ |
+| 2011-08-26 | $18.24 | Progressive June 2011 results | 1.85 | +0.14 | 0.69x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +49.1% | +3.3pp | +29.6% | ✓ |
+| 2011-09-02 | $18.30 | Progressive June 2011 results | 1.85 | +0.13 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +46.2% | +2.3pp | +29.7% | ✓ |
+| 2011-09-09 | $18.04 | Progressive June 2011 results | 1.85 | +0.18 | 0.67x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +53.0% | +3.2pp | +32.2% | ✓ |
+| 2011-09-16 | $18.27 | Progressive June 2011 results | 1.85 | +0.14 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +52.8% | +8.2pp | +31.2% | ✓ |
+| 2011-09-23 | $17.16 | Progressive June 2011 results | 1.85 | +0.31 | 0.55x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.1% | +11.9pp | +40.3% | ✓ |
+| 2011-09-30 | $17.76 | Progressive June 2011 results | 1.85 | +0.21 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +62.8% | +8.8pp | +36.3% | ✓ |
+| 2011-10-07 | $18.09 | Progressive June 2011 results | 1.85 | +0.15 | 0.68x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +58.8% | +8.7pp | +34.5% | ✓ |
+| 2011-10-13 | $18.19 | Progressive September 2011 results | 1.70 | -0.21 | 0.70x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +56.3% | +9.8pp | +34.2% | ✓ |
+| 2011-10-21 | $18.59 | Progressive September 2011 results | 1.70 | -0.27 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +55.2% | +9.5pp | +31.8% | ✓ |
+| 2011-10-28 | $19.47 | Progressive September 2011 results | 1.70 | -0.40 | 0.91x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +43.5% | +1.6pp | +26.3% | ✓ |
+| 2011-11-04 | $18.53 | Progressive September 2011 results | 1.70 | -0.27 | 0.77x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +50.5% | +4.6pp | +33.0% | ✓ |
+| 2011-11-11 | $19.63 | Progressive September 2011 results | 1.70 | -0.43 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +43.7% | -1.2pp | +26.0% | ✓ |
+| 2011-11-18 | $18.58 | Progressive September 2011 results | 1.70 | -0.28 | 0.78x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +55.8% | +3.6pp | +33.6% | ✓ |
+| 2011-11-25 | $17.58 | Progressive September 2011 results | 1.70 | -0.11 | 0.64x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +67.5% | +6.8pp | +41.8% | ✓ |
+| 2011-12-02 | $18.60 | Progressive September 2011 results | 1.70 | -0.29 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +60.4% | +10.8pp | +34.6% | ✓ |
+| 2011-12-09 | $18.32 | Progressive September 2011 results | 1.70 | -0.25 | 0.75x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +59.4% | +10.5pp | +37.4% | ✓ |
+| 2011-12-16 | $18.67 | Progressive September 2011 results | 1.70 | -0.31 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +50.0% | -1.9pp | +35.4% | ✓ |
+| 2011-12-23 | $19.28 | Progressive September 2011 results | 1.70 | -0.40 | 0.94x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +47.9% | -1.6pp | +31.6% | ✓ |
+| 2011-12-30 | $19.51 | Progressive September 2011 results | 1.70 | -0.44 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +47.9% | -3.7pp | +30.6% | ✓ |
+| 2012-01-06 | $19.51 | Progressive September 2011 results | 1.70 | -0.44 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +42.8% | -5.0pp | +31.0% | ✓ |
+| 2012-01-13 | $19.47 | Progressive September 2011 results | 1.70 | -0.43 | 0.98x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +40.7% | -5.3pp | +31.6% | ✓ |
+| 2012-01-20 | $20.83 | Progressive December 2011 results | 1.70 | -0.65 | 1.55x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 5/8 RICH | +31.6% | -12.4pp | +23.3% | ✓ |
+| 2012-01-27 | $20.43 | Progressive December 2011 results | 1.70 | -0.59 | 1.41x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +27.1% | -12.9pp | +25.9% | ✓ |
+| 2012-02-03 | $21.35 | Progressive December 2011 results | 1.70 | -0.73 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +18.8% | -15.4pp | +20.5% | ✓ |
+| 2012-02-10 | $21.44 | Progressive December 2011 results | 1.70 | -0.75 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +21.1% | -17.7pp | +20.0% | ✓ |
+| 2012-02-17 | $21.44 | Progressive December 2011 results | 1.70 | -0.75 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +24.8% | -14.8pp | +20.0% | ✓ |
+| 2012-02-24 | $21.43 | Progressive December 2011 results | 1.70 | -0.75 | 1.86x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +23.8% | -15.9pp | +20.0% | ✓ |
+| 2012-03-02 | $21.57 | Progressive December 2011 results | 1.70 | -0.99 | 3.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.4% | -14.0pp | +19.2% | ✓ |
+| 2012-03-09 | $21.65 | Progressive December 2011 results | 1.70 | -1.00 | 3.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.8% | -15.8pp | +18.7% | ✓ |
+| 2012-03-16 | $22.59 | Progressive December 2011 results | 1.70 | -1.23 | 4.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.2% | -18.6pp | +13.7% | ✓ |
+| 2012-03-23 | $22.81 | Progressive December 2011 results | 1.70 | -1.25 | 4.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.4% | -19.7pp | +12.5% | ✓ |
+| 2012-03-30 | $23.18 | Progressive December 2011 results | 1.70 | -1.28 | 5.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.4% | -21.0pp | +10.6% | ✓ |
+| 2012-04-05 | $23.11 | Progressive December 2011 results | 1.70 | -1.29 | 5.74x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.0% | -21.1pp | +10.8% | ✓ |
+| 2012-04-12 | $22.59 | Progressive March 2012 results | 1.85 | -1.06 | 4.48x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.0% | -18.5pp | +13.2% | ✓ |
+| 2012-04-20 | $21.37 | Progressive March 2012 results | 1.85 | -0.79 | 2.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.1% | -14.8pp | +19.7% | ✓ |
+| 2012-04-27 | $21.51 | Progressive March 2012 results | 1.85 | -0.85 | 2.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +23.5% | -13.9pp | +18.8% | ✓ |
+| 2012-05-04 | $21.79 | Progressive March 2012 results | 1.85 | -0.91 | 3.26x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +26.6% | -15.6pp | +17.2% | ✓ |
+| 2012-05-11 | $21.99 | Progressive March 2012 results | 1.85 | -0.93 | 3.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.7% | -18.8pp | +16.0% | ✓ |
+| 2012-05-18 | $21.31 | Progressive March 2012 results | 1.85 | -0.83 | 2.76x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +32.0% | -18.0pp | +19.6% | ✓ |
+| 2012-05-25 | $21.61 | Progressive March 2012 results | 1.85 | -0.90 | 3.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.0% | -20.1pp | +17.9% | ✓ |
+| 2012-06-01 | $21.27 | Progressive March 2012 results | 1.85 | -0.86 | 2.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +30.7% | -24.8pp | +19.7% | ✓ |
+| 2012-06-08 | $21.90 | Progressive March 2012 results | 1.85 | -0.95 | 3.59x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.0% | -23.8pp | +16.3% | ✓ |
+| 2012-06-15 | $20.75 | Progressive March 2012 results | 1.85 | -0.74 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +35.3% | -13.9pp | +22.8% | ✗ |
+| 2012-06-22 | $20.60 | Progressive March 2012 results | 1.85 | -0.71 | 2.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +38.6% | -13.4pp | +23.8% | ✗ |
+| 2012-06-29 | $20.83 | Progressive March 2012 results | 1.85 | -0.77 | 2.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +34.6% | -14.4pp | +22.5% | ✗ |
+| 2012-07-06 | $20.58 | Progressive March 2012 results | 1.85 | -0.71 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +35.8% | -15.6pp | +23.9% | ✗ |
+| 2012-07-13 | $19.98 | Progressive June 2012 results | 1.85 | -0.47 | 1.72x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.2% | -13.7pp | +27.5% | ✓ |
+| 2012-07-20 | $20.02 | Progressive June 2012 results | 1.85 | -0.48 | 1.74x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +34.6% | -15.4pp | +27.1% | ✗ |
+| 2012-07-27 | $19.78 | Progressive June 2012 results | 1.85 | -0.44 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.3% | -11.2pp | +28.5% | ✓ |
+| 2012-08-03 | $19.57 | Progressive June 2012 results | 1.85 | -0.39 | 1.54x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +32.8% | -10.3pp | +29.6% | ✓ |
+| 2012-08-10 | $19.75 | Progressive June 2012 results | 1.85 | -0.45 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +34.1% | -8.0pp | +28.2% | ✓ |
+| 2012-08-17 | $19.74 | Progressive June 2012 results | 1.85 | -0.44 | 1.66x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +38.5% | -4.0pp | +28.1% | ✓ |
+| 2012-08-24 | $19.76 | Progressive June 2012 results | 1.85 | -0.45 | 1.67x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.5% | -6.1pp | +27.9% | ✓ |
+| 2012-08-31 | $19.53 | Progressive June 2012 results | 1.85 | -0.39 | 1.57x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +42.3% | -4.7pp | +29.4% | ✓ |
+| 2012-09-07 | $19.39 | Progressive June 2012 results | 1.85 | -0.36 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +44.0% | -0.1pp | +30.3% | ✓ |
+| 2012-09-14 | $20.81 | Progressive June 2012 results | 1.85 | -0.70 | 2.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +33.8% | -6.2pp | +21.3% | ✗ |
+| 2012-09-21 | $21.27 | Progressive June 2012 results | 1.85 | -0.82 | 2.62x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +32.1% | -10.3pp | +18.6% | ✓ |
+| 2012-09-28 | $20.74 | Progressive June 2012 results | 1.85 | -0.69 | 2.22x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +36.2% | -6.2pp | +21.4% | ✗ |
+| 2012-10-05 | $21.81 | Progressive June 2012 results | 1.85 | -0.90 | 3.14x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +30.3% | -9.0pp | +15.3% | ✓ |
+| 2012-10-11 | $22.06 | Progressive September 2012 results | 2.00 | -0.36 | 1.63x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.9% | -11.9pp | +13.9% | ✓ |
+| 2012-10-19 | $22.92 | Progressive September 2012 results | 2.00 | -0.60 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +20.1% | -16.2pp | +9.4% | ✓ |
+| 2012-10-26 | $22.58 | Progressive September 2012 results | 2.00 | -0.54 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +26.9% | -17.1pp | +10.9% | ✓ |
+| 2012-11-02 | $22.07 | Progressive September 2012 results | 2.00 | -0.36 | 1.64x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.3% | -15.2pp | +13.5% | ✗ |
+| 2012-11-09 | $22.35 | Progressive September 2012 results | 2.00 | -0.51 | 1.74x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +32.6% | -19.7pp | +12.1% | ✗ |
+| 2012-11-16 | $22.55 | Progressive September 2012 results | 2.00 | -0.54 | 1.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +32.0% | -23.0pp | +11.1% | ✓ |
+| 2012-11-23 | $21.82 | Progressive September 2012 results | 2.00 | -0.33 | 1.55x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.5% | -17.7pp | +14.8% | ✗ |
+| 2012-11-30 | $21.25 | Progressive September 2012 results | 2.00 | -0.23 | 1.37x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +36.6% | -14.2pp | +17.8% | ✓ |
+| 2012-12-07 | $21.48 | Progressive September 2012 results | 2.00 | -0.28 | 1.44x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +35.2% | -15.8pp | +16.5% | ✗ |
+| 2012-12-14 | $20.99 | Progressive September 2012 results | 2.00 | -0.17 | 1.30x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +34.2% | -12.2pp | +19.2% | ✓ |
+| 2012-12-21 | $21.20 | Progressive September 2012 results | 2.00 | -0.22 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +33.7% | -16.0pp | +18.0% | ✗ |
+| 2012-12-28 | $20.85 | Progressive September 2012 results | 2.00 | -0.15 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +38.1% | -15.9pp | +20.0% | ✗ |
+| 2013-01-04 | $22.27 | Progressive September 2012 results | 2.00 | -0.50 | 1.71x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +29.4% | -15.9pp | +12.4% | ✓ |
+| 2013-01-11 | $22.34 | Progressive September 2012 results | 2.00 | -0.51 | 1.74x | WATCHLIST | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +28.5% | -15.3pp | +12.1% | ✓ |
+| 2013-01-18 | $22.72 | Progressive December 2012 results | 1.85 | -1.08 | 5.02x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.9% | -16.9pp | +10.3% | ✓ |
+| 2013-01-25 | $22.63 | Progressive December 2012 results | 1.85 | -1.07 | 4.79x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.7% | -17.5pp | +10.8% | ✓ |
+| 2013-02-01 | $22.68 | Progressive December 2012 results | 1.85 | -1.07 | 4.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.0% | -15.6pp | +10.8% | ✓ |
+| 2013-02-08 | $23.44 | Progressive December 2012 results | 1.85 | -1.13 | 7.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.8% | -18.3pp | +7.5% | ✓ |
+| 2013-02-15 | $24.19 | Progressive December 2012 results | 1.85 | -1.18 | 12.38x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.1% | -21.6pp | +4.4% | ✓ |
+| 2013-02-22 | $24.72 | Progressive December 2012 results | 1.85 | -1.21 | 17.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.5% | -27.3pp | +2.4% | ✓ |
+| 2013-03-01 | $24.42 | Progressive December 2012 results | 1.85 | -1.92 | 11.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +18.1% | -25.2pp | +3.9% | ✓ |
+| 2013-03-08 | $24.84 | Progressive December 2012 results | 1.85 | -1.92 | 17.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.5% | -23.6pp | +2.3% | ✓ |
+| 2013-03-15 | $25.13 | Progressive December 2012 results | 1.85 | -1.92 | 27.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.1% | -22.2pp | +1.3% | ✓ |
+| 2013-03-22 | $24.87 | Progressive December 2012 results | 1.85 | -1.92 | 18.46x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.9% | -20.1pp | +2.7% | ✓ |
+| 2013-03-28 | $25.27 | Progressive December 2012 results | 1.85 | -1.92 | 36.56x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.6% | -20.5pp | +1.3% | ✓ |
+| 2013-04-05 | $25.37 | Progressive December 2012 results | 1.85 | -1.92 | 30.42x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.4% | -23.5pp | +1.1% | ✓ |
+| 2013-04-11 | $25.72 | Progressive March 2013 results | 2.05 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +13.1% | -23.5pp | -0.1% | ✓ |
+| 2013-04-19 | $24.74 | Progressive March 2013 results | 2.05 | -1.74 | 25.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.9% | -21.6pp | +4.1% | ✓ |
+| 2013-04-26 | $25.19 | Progressive March 2013 results | 2.05 | -1.74 | 104.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.3% | -23.2pp | +2.5% | ✓ |
+| 2013-05-03 | $25.05 | Progressive March 2013 results | 2.05 | -1.74 | 32.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +16.4% | -18.8pp | +3.2% | ✓ |
+| 2013-05-10 | $25.72 | Progressive March 2013 results | 2.05 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.0% | -20.1pp | +0.7% | ✓ |
+| 2013-05-17 | $26.19 | Progressive March 2013 results | 2.05 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +12.3% | -19.4pp | -0.9% | ✓ |
+| 2013-05-24 | $25.81 | Progressive March 2013 results | 2.05 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +14.1% | -19.2pp | +0.7% | ✓ |
+| 2013-05-31 | $25.49 | Progressive March 2013 results | 2.05 | -1.74 | 398.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +15.8% | -17.9pp | +2.1% | ✓ |
+| 2013-06-07 | $24.79 | Progressive March 2013 results | 2.05 | -1.74 | 16.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.0% | -12.8pp | +5.2% | ✓ |
+| 2013-06-14 | $24.70 | Progressive March 2013 results | 2.05 | -1.74 | 14.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.3% | -12.0pp | +5.7% | ✓ |
+| 2013-06-21 | $24.55 | Progressive March 2013 results | 2.05 | -1.74 | 12.82x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.3% | -14.1pp | +6.6% | ✓ |
+| 2013-06-28 | $25.42 | Progressive March 2013 results | 2.05 | -1.74 | 52.90x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.0% | -15.6pp | +3.1% | ✓ |
+| 2013-07-05 | $25.94 | Progressive March 2013 results | 2.05 | -1.74 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +17.3% | -14.6pp | +1.2% | ✓ |
+| 2013-07-12 | $25.97 | Progressive June 2013 results | 2.20 | -1.57 | 22.81x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.6% | -6.8pp | +1.4% | ✓ |
+| 2013-07-19 | $26.30 | Progressive June 2013 results | 2.20 | -1.57 | 42.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.2% | -2.9pp | +0.6% | ✓ |
+| 2013-07-26 | $26.00 | Progressive June 2013 results | 2.20 | -1.73 | 18.69x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.7% | -1.8pp | +2.3% | ✓ |
+| 2013-08-02 | $26.20 | Progressive June 2013 results | 2.20 | -1.73 | 24.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.7% | -2.9pp | +2.0% | ✓ |
+| 2013-08-09 | $25.72 | Progressive June 2013 results | 2.20 | -1.70 | 13.94x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.3% | +0.0pp | +4.5% | ✗ |
+| 2013-08-16 | $25.14 | Progressive June 2013 results | 2.20 | -1.70 | 8.96x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +32.1% | +1.2pp | +7.4% | ✗ |
+| 2013-08-23 | $25.49 | Progressive June 2013 results | 2.20 | -1.70 | 11.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.1% | +2.8pp | +6.4% | ✗ |
+| 2013-08-30 | $25.07 | Progressive June 2013 results | 2.20 | -1.70 | 8.57x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.6% | +2.1pp | +8.5% | ✗ |
+| 2013-09-06 | $25.49 | Progressive June 2013 results | 2.20 | -1.73 | 11.47x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +24.2% | +3.6pp | +7.1% | ✗ |
+| 2013-09-13 | $25.93 | Progressive June 2013 results | 2.20 | -1.73 | 17.24x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.0% | +4.3pp | +5.6% | ✗ |
+| 2013-09-20 | $26.98 | Progressive June 2013 results | 2.20 | -1.57 | 193.67x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.6% | +2.5pp | +1.9% | ✗ |
+| 2013-09-27 | $27.32 | Progressive June 2013 results | 2.20 | -1.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.2% | +1.4pp | +1.0% | ✗ |
+| 2013-10-04 | $27.35 | Progressive June 2013 results | 2.20 | -1.57 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.5% | +1.4pp | +1.3% | ✗ |
+| 2013-10-10 | $26.94 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.2% | +3.5pp | +3.3% | ✗ |
+| 2013-10-18 | $27.14 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +27.9% | +6.8pp | +3.1% | ✗ |
+| 2013-10-25 | $26.45 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.2% | +10.8pp | +6.3% | ✗ |
+| 2013-11-01 | $26.02 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.7% | +13.3pp | +8.6% | ✗ |
+| 2013-11-08 | $26.58 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.6% | +5.7pp | +6.8% | ✗ |
+| 2013-11-15 | $27.40 | Progressive September 2013 results | 2.05 | -1.83 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.1% | +3.2pp | +3.9% | ✗ |
+| 2013-11-22 | $27.67 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +22.0% | +1.9pp | +3.2% | ✗ |
+| 2013-11-29 | $27.93 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +19.2% | -0.9pp | +2.5% | ✓ |
+| 2013-12-06 | $27.53 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +21.3% | +1.2pp | +4.2% | ✗ |
+| 2013-12-13 | $26.24 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.7% | +6.0pp | +9.7% | ✗ |
+| 2013-12-20 | $26.82 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +23.1% | +8.5pp | +7.7% | ✗ |
+| 2013-12-27 | $27.07 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.3% | +10.0pp | +6.9% | ✗ |
+| 2013-12-31 | $27.27 | Progressive September 2013 results | 2.05 | -1.85 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.5% | +10.7pp | +6.4% | ✗ |

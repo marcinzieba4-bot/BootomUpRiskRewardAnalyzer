@@ -2756,6 +2756,7 @@ try:
                  prev_fy_sales_growth=-99.0, prev_fy_npe_growth=-99.0, tax_rate=0.99, tax_note="PLANTED", book_value_ps=0.01,
                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02",
                  kind="CYCLICAL")
+        v.update(cloud_quote="PLANTED", cloud_doc="PLANTED")   # (PGR 2010-2013) the 10-K's cloud words the 'why' quotes
     if TICKER == "UNH":    # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later restatement of the last print
                            # before CUTOFF (the 'restated' 10-Q field), later guides with a derived margin (from a point and, UNH

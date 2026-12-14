@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  PGR  ·  The Progressive Corporation  ·  $24.70  ·  RETROSPECTIVE as of 2013-06-14
+  Signal: ✕ AVOID   Ratio B: 14.85x   Adj gap: -1.74  [OVERVALUED]
+  Point-in-time: 12 sources, latest published 2013-06-14; latest print Q1 2013 (2013-04-10)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2013E revenue, USD bn  →  FY2015E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2013E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Personal Lines – Agency       $  9.29  $ 9.29  $10.03    +0.00    +0.74
+    +6.2% net premiums earned in FY12
+  Personal Lines – Direct       $  7.18  $ 7.18  $ 7.75    +0.00    +0.57
+    +7.9% net premiums earned in FY12
+  Commercial Auto               $  1.89  $ 1.89  $ 2.04    +0.00    +0.15
+    +12.4% net premiums earned in FY12
+  Other indemnity               $  0.00  $ 0.00  $ 0.00    +0.00    +0.00
+    -80.4% net premiums earned in FY12
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 18.36  $18.36  $19.82    +0.00    +1.46
+  FY2013E = FY12 $17.084B × (1 + 7.5%: the Q1 2013 revenue growth (no Q2 2013 guide), YoY, applied to the year (no FY13 revenue guide)); split pro rata to FY12 segment revenues (net premiums earned) by segment (FY12 growth)
+  Q1 2013 (2013-04-10): total revenues $4.437B +7.5% YoY (+3.6% QoQ); net premiums earned +8.2% (written +6.9%); investment income -12.4%;
+  combined ratio 92.4% (-170.0bp); pre-tax margin 10.44% (+112.8bp); book value per share +3.5%; EPS $0.51 vs $0.42
+  Revenue: total revenues $4,437.2M vs $4,126.4M a year earlier (+7.5%; the quarter's year-to-date statement, both years' columns, net realized gains and losses in); net premiums earned $4,179.3M (+8.2%), written $4,449.4M (+6.9%), combined ratio 92.4 vs 94.1; Personal Auto policies in force 8,934.1K vs 8,804.1K (+1.5%); quarter EPS $0.51 vs $0.42 (diluted); income before income taxes $463.1M vs $384.1M, investment income $100.5M (-12.4%); 604.4M average equivalent shares in the quarter; book value per share $10.59 vs $10.23 a year earlier; from this release total revenues include fees and other revenues, the year-ago quarter's too ('Fees and other revenues | 68.4 | 65.2 | 5': the FY2012 10-K's revision); the previous quarter's total revenues (the sequential change) are on the earlier presentation, as published
+  Q2 2013: no revenue, EPS or margin guide in any filing for FY13 ('We also do not provide earnings estimates to the market and do not comment on earnings estimates by analysts.', each 10-K); the latest quarter's revenue growth stands in (the UNP rule)
+
+  FY2013E EPS check:  $18.360B × 7.7% pre-tax × (1−31.5%) ÷ 0.604B  =  $1.60  (FY2013E: no EPS guide in any filing, FY12's $1.48 stands)
+  FY2015E BEAR check: $18.360B × 7.7% ÷ 0.554B  =  $1.75  (scenario $0.91)
+  FY2015E BULL check: $19.820B × 8.1% ÷ 0.554B  =  $1.99  (scenario $1.85)
+  Every 1pp of pre-tax margin ≈ $0.208 EPS ≈ $2.62/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Net premiums earned growth            -10.0%     ≥3.0%    ≥16.0%    ≥31.0%     +8.2%  ◦ BASE  ██░░
+  Combined ratio (GAAP)               +1500.0bp  ≤670.0bp  ≤-160.0bp  ≤-920.0bp  -170.0bp  ▲ BULL  ███░
+  Investment income growth               -6.0%     ≥2.0%    ≥10.0%    ≥22.0%    -12.4%  ⚠ BEAR  █░░░
+  Book value per share growth           -11.0%     ≥4.0%    ≥18.0%    ≥34.0%     +3.5%  ⚠ BEAR  █░░░
+  Pre-tax margin change               -1350.0bp  ≥-630.0bp  ≥100.0bp  ≥740.0bp  +112.8bp  ▲ BULL  ███░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.05 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $24.70 + 15% hurdle)
+  SCA adjustment:    +0.08  ·  EPP-distance adj -0.10  →  Adj composite 2.03  →  Gap -1.74  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY12 total revenues +8.3%, net premiums earned +7.5%, combined ratio 95.6%; Q1 combined ratio 92.4% (-170bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.7x FY13E vs a 12.6x 10-yr ex-FY08 median (95th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q1 2013 revenue growth (no Q2 2013 guide) +7.5% vs a 3.7% 9-yr median  (+0.38 × 20%  =  +0.076)
+    +  Book value $10.59 a share (+3.5% YoY) at the end of Q1 2013 (FY12 $9.94), dividend $0.28 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Net premiums earned growth             +8.2%    -10.0%  -18.2%  Premiums shrink as prices soften or e…
+  Combined ratio (GAAP)               -170.0bp  +1500.0bp  +1670.0bp  Losses and expenses take more of prem…
+  Investment income growth              -12.4%     -6.0%   +6.4%  Yields and invested assets fall
+  Book value per share growth            +3.5%    -11.0%  -14.5%  Investment marks and losses erode cap…
+  Pre-tax margin change               +112.8bp  -1350.0bp  -1462.8bp  Realized losses and claims outrun rev…
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$13.56  (model)  /  $9.55 (defined)
+  Bear probability (proxy model):  17.0%
+
+  KEY TRIGGER: revenue went from +8.9% (Q4 2012) to +7.5% YoY (Q1 2013), +3.6% on the quarter before;
+  the bear case needs the combined ratio (-170.0bp YoY now) rising further
+  and book value (+3.5% YoY) shrinking under losses and marks. Catastrophes and reserve charges show up in the combined ratio first;
+  investment marks show up in book value before they reach earnings.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.48  (FY2013E: no EPS guide in any filing, FY12's $1.48 stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2003 11.4x, 2004 9.7x, 2005 11.8x, 2006 10.6x, 2007 10.5x, 2009 6.3x, 2010 10.1x, 2011 10.7x, 2012 13.0x, 2013 14.7x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $14.80/share
+  Current $24.70 vs Updated EPP $14.80:  +67%  ⚠ far above floor — large drawdown room
+  Bear $9.55 vs Updated EPP $14.80:  -35%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Net premiums earned growth                     3.0       -5.2   BASE floor (vs +8 now)
+  Combined ratio (GAAP)                        670.0     +840.0   BASE floor (vs -170 now)
+  Investment income growth                       2.0      +14.4   BASE floor (vs -12 now)
+  Book value per share growth                    4.0       +0.5   BASE floor (vs +4 now)
+  Pre-tax margin change                       -630.0     -742.8   BASE floor (vs +113 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.48 × (1+9.7%)² = $1.78
+  At 12x P/E (conservative):  $21.38/share
+  + Cumul. dividends (2yr):  +$0.58/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $21.38  (▼3.32 from $24.70)
+  Conservative total return:  -11% over 2yr  = -6%/yr
+
+  9.7% EPS growth is what is left once the premium multiple (16.7x)
+  mean-reverts to 12x. Breakeven at 12x needs FY2015E EPS of $2.01,
+  i.e. 16.5%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $19.17  –  $26.39  (at 77th pct of range)
+  Annual dividend:      $0.28/share  (yield 1.1%)
+  Realized vol:         16% annualized (1-yr daily log returns)
+  Beta vs broad market: 0.66
+  1-sigma range (1yr):  $20.67  –  $28.73  ($24.70 ± 16%)
+  2-sigma range (1yr):  $16.65  –  $32.75
+  ────────────────────────────────────────────────────────────
+  Bear $9.55 requires:  ~3.8σ price move  (unusual — requires fundamental break)
+  An insurer whose earnings follow the underwriting cycle, catastrophes and markets: the stock is +28% off its August
+  low (52 weeks) while revenue went from +8.9% (Q4 2012) to +7.5% YoY (Q1 2013), +3.6% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        0.91   10.5x  $   9.55    17.0%      1.2%   +15.7pp  EPS -21.4%/yr (worst year FY03-FY12 ex-FY08, capped at 0%); P/E to its 10th pct
+  BASE        1.85   12.6x  $  23.31    59.2%      4.3%   +54.9pp  EPS +11.7%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 median
+  BULL        1.85   13.9x  $  25.72    20.0%     15.0%    +5.0pp  EPS +11.7%/yr (FY03-FY12 ex-FY08 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       1.85   14.9x  $  27.57     3.8%     79.5%   -75.7pp  EPS +11.7%/yr (best 2-yr run FY03-FY12 ex-FY08, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $21.62  /  Market EV: $26.89  /  Current: $24.70
+  Conservative EV (2yr, ④): $21.38 + $0.58 divs = $21.96 total value
+  Downside (→ Bear $9.55): 61.3%   Upside (→ Bull $25.72): 4.1%   Ratio B 14.85x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $24.70 the market needs $32.67 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.03: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                      14.85x     +67%    -1.74  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     5.02x     +67%    -1.74  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +67%    -1.77  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          8.30x     +67%    -1.74  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         61.72x     +67%    -1.74  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)            14.85x     +67%    -1.44  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                14.85x     +28%    -1.64  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                   14.85x     +67%    -1.74  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (June results, mid-July) — revenue against the Q1 2013 revenue growth (no Q2 2013 guide): +7.5% YoY
+  (2) Underwriting — the combined ratio was 92.4% in Q1 2013 (-170.0bp YoY): what must hold for premiums to turn into earnings
+  (3) The FY13 outlook — none in any filing: Progressive gives no revenue, EPS or margin outlook in numbers; the monthly releases report each month as it closes
+  (4) Book value — $10.59 a share at the end of Q1 2013 (+3.5% YoY): investment marks and reserve charges reach capital here first
+  (5) Capital at 17x — dividend $0.2845 a year, the annual variable dividend for 2012 ('The amount of the dividend is $.2845 per common share, or an estimated $172.0 million in the aggregate, and is reflected in our 2012 financial statements.'); book value $10.59 a share at the end of Q1 2013
+  ✕ AVOID  |  EPP floor $14.80  |  ADD below ~$19.81  |  TRIM above $25.72
+════════════════════════════════════════════════════════════════════════
+

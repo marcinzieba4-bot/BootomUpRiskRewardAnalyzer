@@ -2805,7 +2805,20 @@ touching either directory.
   BUY on all 105 dates; a five-year window moves 40 classes, FY2008 at a derived $1.29 13, FY2000 excluded 7, the signals at BEAR or XBULL
   0; verbatim 397/397, controls 16/16 (0 earlier), leak scan 0, forward references 0, firewall 0 changes at 12 cutoffs; the live
   `pgr_signal_model.py` and any PGR profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026
-  analyses, never inputs; the MA, C, FISV and KKR batches are separate (retro/README.md, "PGR").
+  analyses, never inputs; the MA, C, FISV and KKR batches are separate (retro/README.md, "PGR"). From 2010 (a full-data batch,
+  `gen_pgr_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none
+  refused, no Yahoo factor; the FY2009-FY2012 10-Ks are four more vintages (each annual report's Ten Year Summary), the 16 quarter-end
+  releases the prints, read as before (36 of 36 derived quarters equal the 10-Qs'); GAAP every year (FY09 $1.57, FY10 $1.61, FY11 $1.59,
+  FY12 $1.48), FY2008 still excluded, a gap ("ex-FY08" on every date), 2000's $0.05 kept until the FY2010 10-K (BULL +46.7%/yr and XBULL
+  +287.3%/yr from it to 2011-02-25); the FY2012 10-K revises every year's total revenues (fees and other revenues), each year from the
+  latest filing that reports it, the releases from Q1 2013 (0 classes either way); still no guide in any filing (the 96 combined ratio
+  goal a standing objective), so the last full year's EPS stands and BASE is the latest quarter's revenue growth plus the buyback; the
+  annual variable dividends $0.1613 to $0.4072 from the Q4 releases, the $1.00 special dividends of 2010, 2012 and 2013 text only (not a
+  rate); CYCLICAL on every vintage; CLOUD (live 2012-10-30) out of scope, every live theme's scope quoted and the FY2011-FY2012 10-Ks'
+  "cloud computing" words (a service Progressive buys) read in the "why" (`cloud_quote`, text only, new in `build_pgr.py`); "Snapshot
+  Discount" and "ARX Holding" join the anachronism list; CHEAP 78, FAIR 39, RICH 92 of 209 dates (CHEAP on all of 2010, RICH on all of
+  2013); a five-year window moves 67 classes, the signals at BEAR 55, FY2000 excluded 19; built in a new session without opening the
+  2008-2009 outcomes or findings (retro/README.md, "PGR 2010-2013").
   KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2013-12-31 so far; 2008-01-04 to 2011-02-18 refused),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the AWK
   gate-and-model machinery (`build_kkr.py`, `kkr_engine.py.tmpl`, `retro/generators/kkr/`); the common units first traded on the NYSE on
