@@ -735,211 +735,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $349.31 | Mastercard Incorporated 8-K: Q3 2021 results | 3.05 | -0.36 | 9.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.0% | +16.2pp | +9.5% | ✗ |
 | 2021-12-23 | $360.58 | Mastercard Incorporated 8-K: Q3 2021 results | 3.05 | -0.42 | 16.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.8% | +15.4pp | +6.6% | ✗ |
 | 2021-12-31 | $359.32 | Mastercard Incorporated 8-K: Q3 2021 results | 3.05 | -0.41 | 13.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.9% | +17.1pp | +7.3% | ✗ |
-| 2022-01-07 | $369.65 | Mastercard Incorporated 8-K: Q3 2021 results | 3.05 | -0.47 | 24.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2022-01-14 | $372.14 | Mastercard Incorporated 8-K: Q3 2021 results | 3.05 | -0.48 | 28.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2022-01-21 | $355.08 | Mastercard Incorporated 8-K: Q3 2021 results | 3.05 | -0.37 | 9.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2022-01-28 | $382.51 | Mastercard Incorporated 8-K: Q4 2021 results | 3.00 | -0.01 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2022-02-04 | $382.20 | Mastercard Incorporated 8-K: Q4 2021 results | 3.00 | +0.00 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2022-02-11 | $369.77 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.36 | 1.90x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
-| 2022-02-18 | $369.95 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.37 | 1.88x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
-| 2022-02-25 | $369.09 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.40 | 1.84x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
-| 2022-03-04 | $330.76 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.79 | 1.21x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
-| 2022-03-11 | $324.79 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.85 | 1.12x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-03-18 | $350.09 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.63 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-03-25 | $349.02 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.65 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-04-01 | $363.97 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.50 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-04-08 | $352.27 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.62 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-04-14 | $357.82 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.58 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-04-22 | $351.18 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.65 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-04-29 | $363.38 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.57 | 1.78x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
-| 2022-05-06 | $347.12 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.75 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-05-13 | $332.80 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.89 | 1.24x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
-| 2022-05-20 | $336.18 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.88 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
-| 2022-05-27 | $357.78 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.69 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-06-03 | $357.82 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.69 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-06-10 | $334.75 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.91 | 1.19x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
-| 2022-06-17 | $310.69 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +1.13 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-06-24 | $330.50 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.96 | 1.11x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-07-01 | $318.24 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +1.07 | 0.97x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-07-08 | $323.06 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +1.04 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-07-15 | $332.57 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.96 | 1.10x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-07-22 | $343.88 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.86 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
-| 2022-07-29 | $353.79 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.51 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-08-05 | $357.51 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.48 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-08-12 | $354.27 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.52 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-08-19 | $354.28 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.53 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-08-26 | $331.96 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.75 | 1.18x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
-| 2022-09-02 | $322.56 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.83 | 1.06x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-09-09 | $335.85 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.71 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | - | - | - | - |
-| 2022-09-16 | $315.13 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.89 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-09-23 | $293.58 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +1.10 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-09-30 | $284.34 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +1.21 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-10-07 | $294.97 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +1.10 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-10-14 | $288.69 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +1.16 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-10-21 | $302.37 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +1.02 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | - | - |
-| 2022-10-28 | $329.47 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.00 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-11-04 | $318.37 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | +0.11 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-11-11 | $339.29 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.13 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
-| 2022-11-18 | $343.69 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.19 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2022-11-25 | $351.29 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.28 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2022-12-02 | $360.06 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.36 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2022-12-09 | $348.83 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.23 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2022-12-16 | $345.84 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.18 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2022-12-23 | $343.60 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.14 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2022-12-30 | $347.73 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.19 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2023-01-06 | $367.67 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.40 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-01-13 | $375.52 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.45 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-01-20 | $376.28 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.46 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-01-27 | $374.03 | Mastercard Incorporated 8-K: Q4 2022 results | 2.30 | -0.69 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-02-03 | $373.91 | Mastercard Incorporated 8-K: Q4 2022 results | 2.30 | -0.69 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-02-10 | $366.83 | Mastercard Incorporated 8-K: Q4 2022 results | 2.30 | -0.60 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2023-02-17 | $361.13 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.32 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2023-02-24 | $353.12 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.23 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2023-03-03 | $361.50 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.32 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2023-03-10 | $347.11 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.16 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2023-03-17 | $349.66 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.19 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2023-03-24 | $351.63 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.20 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2023-03-31 | $363.41 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.34 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2023-04-06 | $361.47 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.31 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2023-04-14 | $372.43 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.44 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2023-04-21 | $375.24 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.47 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2023-04-28 | $380.03 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.03 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-05-05 | $384.66 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.06 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-05-12 | $381.92 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.03 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-05-19 | $385.57 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.06 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-05-26 | $374.37 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -0.94 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-06-02 | $373.73 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -0.92 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-06-09 | $369.22 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -0.85 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-06-16 | $376.53 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -0.94 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-06-23 | $379.81 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -0.97 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-06-30 | $393.30 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.10 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-07-07 | $388.68 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.05 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-07-14 | $402.51 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.16 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2023-07-21 | $397.49 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.12 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2023-07-28 | $392.96 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.69 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-08-04 | $391.35 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.67 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-08-11 | $394.98 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.70 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-08-18 | $392.17 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.67 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-08-25 | $402.89 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.76 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-09-01 | $415.57 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.85 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-09-08 | $414.84 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.84 | 2.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-09-15 | $414.31 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.83 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-09-22 | $402.22 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.74 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-09-29 | $395.91 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.68 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-10-06 | $397.97 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.70 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-10-13 | $398.03 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.70 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-10-20 | $384.41 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.54 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2023-10-27 | $364.08 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.47 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2023-11-03 | $386.05 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.73 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-11-10 | $394.38 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.82 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-11-17 | $400.30 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.87 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-11-24 | $412.50 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.96 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-12-01 | $414.36 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.97 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-12-08 | $412.16 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.96 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-12-15 | $418.57 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.00 | 2.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-12-22 | $424.10 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.04 | 2.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2023-12-29 | $426.51 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.05 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-01-05 | $419.42 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.00 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-01-12 | $429.10 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.06 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-01-19 | $436.78 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.11 | 3.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-01-26 | $438.53 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.11 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-02-01 | $460.92 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -0.96 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-02-09 | $457.88 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -0.94 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-02-16 | $468.13 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.00 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-02-23 | $473.42 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.03 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-03-01 | $476.63 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.04 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-03-08 | $469.26 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.00 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-03-15 | $475.83 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.03 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-03-22 | $481.67 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.06 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-03-28 | $481.57 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.06 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-04-05 | $477.15 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.03 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-04-12 | $465.38 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -0.96 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-04-19 | $455.39 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -0.89 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-04-26 | $462.42 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -0.94 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-05-02 | $441.10 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.17 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-05-10 | $456.98 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.30 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-05-17 | $460.27 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.32 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-05-24 | $451.18 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.24 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-05-31 | $447.07 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.20 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-06-07 | $449.79 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.21 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-06-14 | $444.63 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.16 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-06-21 | $454.85 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.24 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-06-28 | $441.16 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.10 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-07-05 | $449.49 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.19 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-07-12 | $440.11 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.08 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-07-19 | $443.69 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.11 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-07-26 | $438.18 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.05 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-08-01 | $462.41 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -0.91 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-08-09 | $456.78 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -0.85 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-08-16 | $468.88 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -0.95 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-08-23 | $466.44 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -0.93 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-08-30 | $483.34 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.04 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-09-06 | $476.12 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.00 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-09-13 | $493.36 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.10 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-09-20 | $492.74 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.09 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-09-27 | $493.64 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.09 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-10-04 | $497.70 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.12 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-10-11 | $502.26 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.14 | 3.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-10-18 | $516.34 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.20 | 3.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-10-25 | $507.36 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.15 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-11-01 | $508.08 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -0.95 | 3.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2024-11-08 | $524.76 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.03 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-11-15 | $521.89 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.02 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-11-22 | $520.86 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.00 | 3.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-11-29 | $532.94 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.06 | 4.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-12-06 | $528.57 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.04 | 4.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-12-13 | $529.00 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.03 | 4.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-12-20 | $528.03 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.02 | 4.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2024-12-27 | $532.20 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.03 | 4.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2025-01-03 | $521.36 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -0.98 | 3.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-01-10 | $504.67 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -0.88 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-01-17 | $524.70 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -0.99 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2025-01-24 | $533.49 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.03 | 4.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | - | - |
-| 2025-01-31 | $555.43 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.77 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-02-07 | $562.75 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.81 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-02-14 | $564.76 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.81 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-02-21 | $557.51 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.77 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-02-28 | $576.31 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.86 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-03-07 | $546.77 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.70 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-03-14 | $527.64 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.54 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2025-03-21 | $535.69 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.61 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2025-03-28 | $540.61 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.64 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-04-04 | $489.77 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.08 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2025-04-11 | $509.75 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.25 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | - | - |
-| 2025-04-17 | $517.33 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.30 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2025-04-25 | $533.48 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.57 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2025-05-02 | $559.39 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.75 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-05-09 | $568.64 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.80 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-05-16 | $583.28 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.87 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-05-23 | $563.58 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.76 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-05-30 | $585.60 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.88 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-06-06 | $590.12 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.89 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-06-13 | $562.03 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.74 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-06-20 | $532.97 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.51 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | - | - |
-| 2025-06-27 | $550.32 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.66 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-07-03 | $569.24 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.77 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-07-11 | $550.18 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.65 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-07-18 | $552.66 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.66 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-07-25 | $568.22 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.76 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-08-01 | $559.89 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.32 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2025-08-08 | $574.32 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.44 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-08-15 | $581.70 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.48 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-08-22 | $598.96 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.59 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-08-29 | $595.29 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.56 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-09-05 | $584.22 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.49 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-09-12 | $580.41 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.46 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-09-19 | $584.16 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.48 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-09-26 | $565.13 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.32 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2025-10-03 | $580.45 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.44 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | - | - |
-| 2025-10-10 | $557.48 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.24 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2025-10-17 | $560.97 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.26 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2025-10-24 | $573.67 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.37 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
-| 2025-10-31 | $551.99 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.18 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2025-11-07 | $551.97 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.17 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | - | - |
-| 2025-11-14 | $545.73 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.11 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
-| 2025-11-21 | $540.40 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.06 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
-| 2025-11-28 | $550.53 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.14 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
-| 2025-12-05 | $545.52 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.10 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | - | - |
+| 2022-01-07 | $369.65 | Mastercard Incorporated 8-K: Q3 2021 results | 3.05 | -0.47 | 24.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.5% | +11.3pp | +4.6% | ✗ |
+| 2022-01-14 | $372.14 | Mastercard Incorporated 8-K: Q3 2021 results | 3.05 | -0.48 | 28.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.5% | +11.1pp | +4.1% | ✗ |
+| 2022-01-21 | $355.08 | Mastercard Incorporated 8-K: Q3 2021 results | 3.05 | -0.37 | 9.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.3% | +11.1pp | +9.4% | ✗ |
+| 2022-01-28 | $382.51 | Mastercard Incorporated 8-K: Q4 2021 results | 3.00 | -0.01 | 2.25x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.8% | +2.6pp | +1.9% | ✗ |
+| 2022-02-04 | $382.20 | Mastercard Incorporated 8-K: Q4 2021 results | 3.00 | +0.00 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +21.7% | +8.6pp | +2.4% | ✗ |
+| 2022-02-11 | $369.77 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.36 | 1.90x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +25.0% | +8.3pp | +6.3% | ✓ |
+| 2022-02-18 | $369.95 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.37 | 1.88x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.7% | +9.7pp | +6.8% | ✓ |
+| 2022-02-25 | $369.09 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.40 | 1.84x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +29.5% | +10.5pp | +7.5% | ✓ |
+| 2022-03-04 | $330.76 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.79 | 1.21x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +43.0% | +21.4pp | +20.8% | ✓ |
+| 2022-03-11 | $324.79 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.85 | 1.12x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +45.8% | +21.0pp | +23.7% | ✓ |
+| 2022-03-18 | $350.09 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.63 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.1% | +19.7pp | +15.4% | ✗ |
+| 2022-03-25 | $349.02 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.65 | 1.42x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.7% | +19.9pp | +16.6% | ✗ |
+| 2022-04-01 | $363.97 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.50 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +32.7% | +14.5pp | +12.3% | ✓ |
+| 2022-04-08 | $352.27 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.62 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.2% | +18.4pp | +16.7% | ✗ |
+| 2022-04-14 | $357.82 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.58 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.3% | +11.6pp | +15.4% | ✓ |
+| 2022-04-22 | $351.18 | Mastercard Incorporated 8-K: Q4 2021 results | 3.20 | +0.65 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.4% | +11.0pp | +18.1% | ✓ |
+| 2022-04-29 | $363.38 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.57 | 1.78x | AVOID | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +27.1% | +0.1pp | +14.6% | ✓ |
+| 2022-05-06 | $347.12 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.75 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.8% | +2.0pp | +20.4% | ✓ |
+| 2022-05-13 | $332.80 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.89 | 1.24x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +38.9% | +6.0pp | +26.0% | ✓ |
+| 2022-05-20 | $336.18 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.88 | 1.26x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +38.1% | -1.3pp | +25.1% | ✓ |
+| 2022-05-27 | $357.78 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.69 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +27.4% | -3.3pp | +18.0% | ✓ |
+| 2022-06-03 | $357.82 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.69 | 1.55x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.1% | -6.6pp | +18.3% | ✓ |
+| 2022-06-10 | $334.75 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.91 | 1.19x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +35.6% | -5.2pp | +26.9% | ✓ |
+| 2022-06-17 | $310.69 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +1.13 | 0.91x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +45.7% | -7.0pp | +37.2% | ✓ |
+| 2022-06-24 | $330.50 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.96 | 1.11x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.6% | -2.9pp | +29.4% | ✓ |
+| 2022-07-01 | $318.24 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +1.07 | 0.97x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +38.9% | -7.6pp | +34.7% | ✓ |
+| 2022-07-08 | $323.06 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +1.04 | 1.01x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +39.4% | -6.9pp | +33.0% | ✓ |
+| 2022-07-15 | $332.57 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.96 | 1.10x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +34.9% | -14.3pp | +29.4% | ✓ |
+| 2022-07-22 | $343.88 | Mastercard Incorporated 8-K: Q1 2022 results | 3.35 | +0.86 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +31.6% | -12.1pp | +25.5% | ✗ |
+| 2022-07-29 | $353.79 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.51 | 1.57x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +26.1% | -9.4pp | +22.2% | ✓ |
+| 2022-08-05 | $357.51 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.48 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.0% | -3.4pp | +21.2% | ✓ |
+| 2022-08-12 | $354.27 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.52 | 1.54x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.0% | +2.0pp | +22.7% | ✓ |
+| 2022-08-19 | $354.28 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.53 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +33.2% | -2.6pp | +23.1% | ✓ |
+| 2022-08-26 | $331.96 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.75 | 1.18x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +42.6% | +0.9pp | +31.7% | ✓ |
+| 2022-09-02 | $322.56 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.83 | 1.06x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +51.3% | +4.2pp | +35.9% | ✓ |
+| 2022-09-09 | $335.85 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.71 | 1.22x | WATCHLIST | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | +46.4% | +8.8pp | +30.9% | ✓ |
+| 2022-09-16 | $315.13 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +0.89 | 0.98x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +59.4% | +10.4pp | +40.0% | ✓ |
+| 2022-09-23 | $293.58 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +1.10 | 0.77x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +71.0% | +12.5pp | +50.9% | ✓ |
+| 2022-09-30 | $284.34 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +1.21 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +75.3% | +10.9pp | +56.4% | ✓ |
+| 2022-10-07 | $294.97 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +1.10 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +68.0% | +7.8pp | +51.5% | ✓ |
+| 2022-10-14 | $288.69 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +1.16 | 0.73x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +77.2% | +10.0pp | +55.5% | ✓ |
+| 2022-10-21 | $302.37 | Mastercard Incorporated 8-K: Q2 2022 results | 3.20 | +1.02 | 0.85x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +72.0% | +12.4pp | +49.2% | ✓ |
+| 2022-10-28 | $329.47 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.00 | 1.53x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +55.7% | +3.0pp | +37.8% | ✓ |
+| 2022-11-04 | $318.37 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | +0.11 | 1.33x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +60.3% | +5.4pp | +43.4% | ✓ |
+| 2022-11-11 | $339.29 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.13 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +57.7% | +4.1pp | +35.3% | ✓ |
+| 2022-11-18 | $343.69 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.19 | 1.84x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +53.2% | +1.3pp | +34.3% | ✗ |
+| 2022-11-25 | $351.29 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.28 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +51.3% | -0.6pp | +32.0% | ✗ |
+| 2022-12-02 | $360.06 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.36 | 2.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.9% | -2.7pp | +29.3% | ✗ |
+| 2022-12-09 | $348.83 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.23 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +51.3% | -5.9pp | +34.1% | ✗ |
+| 2022-12-16 | $345.84 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.18 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +54.8% | -6.6pp | +35.9% | ✗ |
+| 2022-12-23 | $343.60 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.14 | 1.73x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +55.4% | -3.5pp | +37.4% | ✓ |
+| 2022-12-30 | $347.73 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.19 | 1.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +52.6% | -4.8pp | +36.3% | ✗ |
+| 2023-01-06 | $367.67 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.40 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.4% | -16.5pp | +29.3% | ✗ |
+| 2023-01-13 | $375.52 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.45 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.8% | -13.5pp | +27.0% | ✗ |
+| 2023-01-20 | $376.28 | Mastercard Incorporated 8-K: Q3 2022 results | 2.70 | -0.46 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +40.8% | -13.6pp | +27.2% | ✗ |
+| 2023-01-27 | $374.03 | Mastercard Incorporated 8-K: Q4 2022 results | 2.30 | -0.69 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.8% | -3.3pp | +28.4% | ✗ |
+| 2023-02-03 | $373.91 | Mastercard Incorporated 8-K: Q4 2022 results | 2.30 | -0.69 | 1.97x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.2% | +3.9pp | +29.0% | ✗ |
+| 2023-02-10 | $366.83 | Mastercard Incorporated 8-K: Q4 2022 results | 2.30 | -0.60 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +55.5% | +4.0pp | +32.1% | ✗ |
+| 2023-02-17 | $361.13 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.32 | 1.62x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +57.8% | +4.7pp | +34.7% | ✓ |
+| 2023-02-24 | $353.12 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.23 | 1.46x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +59.8% | +5.6pp | +38.3% | ✓ |
+| 2023-03-03 | $361.50 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.32 | 1.63x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +60.5% | +12.6pp | +35.6% | ✓ |
+| 2023-03-10 | $347.11 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.16 | 1.36x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.2% | +7.4pp | +41.6% | ✓ |
+| 2023-03-17 | $349.66 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.19 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +53.6% | +5.1pp | +40.9% | ✓ |
+| 2023-03-24 | $351.63 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.20 | 1.43x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +56.1% | +7.5pp | +40.4% | ✓ |
+| 2023-03-31 | $363.41 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.34 | 1.66x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +50.2% | +11.0pp | +36.2% | ✓ |
+| 2023-04-06 | $361.47 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.31 | 1.60x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +36.7% | +9.9pp | +37.2% | ✓ |
+| 2023-04-14 | $372.43 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.44 | 1.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +39.0% | +4.9pp | +33.3% | ✗ |
+| 2023-04-21 | $375.24 | Mastercard Incorporated 8-K: Q4 2022 results | 2.50 | -0.47 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +37.1% | +9.1pp | +32.6% | ✗ |
+| 2023-04-28 | $380.03 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.03 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.0% | +6.3pp | +31.3% | ✗ |
+| 2023-05-05 | $384.66 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.06 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.3% | +7.3pp | +30.3% | ✗ |
+| 2023-05-12 | $381.92 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.03 | 2.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.8% | +7.8pp | +31.8% | ✗ |
+| 2023-05-19 | $385.57 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.06 | 2.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +53.5% | +8.0pp | +31.2% | ✗ |
+| 2023-05-26 | $374.37 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -0.94 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.0% | +10.8pp | +35.7% | ✗ |
+| 2023-06-02 | $373.73 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -0.92 | 1.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +56.9% | +15.2pp | +36.6% | ✗ |
+| 2023-06-09 | $369.22 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -0.85 | 1.65x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +59.7% | +17.0pp | +39.0% | ✗ |
+| 2023-06-16 | $376.53 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -0.94 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +52.4% | +12.5pp | +37.0% | ✗ |
+| 2023-06-23 | $379.81 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -0.97 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.2% | +2.4pp | +36.2% | ✗ |
+| 2023-06-30 | $393.30 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.10 | 2.22x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.2% | +1.7pp | +32.1% | ✗ |
+| 2023-07-07 | $388.68 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.05 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.6% | +1.9pp | +34.1% | ✗ |
+| 2023-07-14 | $402.51 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.16 | 2.50x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.8% | -3.4pp | +30.1% | ✗ |
+| 2023-07-21 | $397.49 | Mastercard Incorporated 8-K: Q1 2023 results | 2.00 | -1.12 | 2.29x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +40.9% | -1.2pp | +32.3% | ✗ |
+| 2023-07-28 | $392.96 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.69 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.0% | +3.5pp | +34.5% | ✗ |
+| 2023-08-04 | $391.35 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.67 | 2.08x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +47.0% | +2.6pp | +35.6% | ✗ |
+| 2023-08-11 | $394.98 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.70 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.6% | +0.8pp | +34.9% | ✗ |
+| 2023-08-18 | $392.17 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.67 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +50.4% | -0.2pp | +36.5% | ✗ |
+| 2023-08-25 | $402.89 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.76 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +48.6% | -0.6pp | +33.5% | ✗ |
+| 2023-09-01 | $415.57 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.85 | 2.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.6% | -1.5pp | +29.9% | ✗ |
+| 2023-09-08 | $414.84 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.84 | 2.72x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.7% | -6.1pp | +30.6% | ✗ |
+| 2023-09-15 | $414.31 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.83 | 2.70x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.0% | -9.8pp | +31.2% | ✗ |
+| 2023-09-22 | $402.22 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.74 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.7% | -11.6pp | +35.6% | ✗ |
+| 2023-09-29 | $395.91 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.68 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +44.9% | -13.7pp | +38.2% | ✗ |
+| 2023-10-06 | $397.97 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.70 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +46.7% | -13.0pp | +37.9% | ✗ |
+| 2023-10-13 | $398.03 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.70 | 2.13x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.9% | -15.0pp | +38.2% | ✗ |
+| 2023-10-20 | $384.41 | Mastercard Incorporated 8-K: Q2 2023 results | 2.30 | -0.54 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +48.8% | -14.0pp | +43.3% | ✗ |
+| 2023-10-27 | $364.08 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.47 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +58.8% | -11.6pp | +51.7% | ✓ |
+| 2023-11-03 | $386.05 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.73 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +42.4% | -18.1pp | +43.3% | ✗ |
+| 2023-11-10 | $394.38 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.82 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +41.7% | -16.2pp | +40.5% | ✗ |
+| 2023-11-17 | $400.30 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.87 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +35.5% | -15.3pp | +38.5% | ✗ |
+| 2023-11-24 | $412.50 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.96 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +31.8% | -18.2pp | +34.5% | ✓ |
+| 2023-12-01 | $414.36 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.97 | 2.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.7% | -18.6pp | +34.0% | ✗ |
+| 2023-12-08 | $412.16 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -0.96 | 2.44x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +32.5% | -19.1pp | +34.8% | ✗ |
+| 2023-12-15 | $418.57 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.00 | 2.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.3% | -10.3pp | +32.8% | ✗ |
+| 2023-12-22 | $424.10 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.04 | 2.85x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +37.1% | -10.5pp | +31.3% | ✗ |
+| 2023-12-29 | $426.51 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.05 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.8% | -10.9pp | +30.7% | ✗ |
+| 2024-01-05 | $419.42 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.00 | 2.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +36.9% | -13.1pp | +33.1% | ✗ |
+| 2024-01-12 | $429.10 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.06 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +33.3% | -15.5pp | +30.4% | ✗ |
+| 2024-01-19 | $436.78 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.11 | 3.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.9% | -21.5pp | +28.2% | ✓ |
+| 2024-01-26 | $438.53 | Mastercard Incorporated 8-K: Q3 2023 results | 2.15 | -1.11 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.6% | -23.5pp | +27.7% | ✓ |
+| 2024-02-01 | $460.92 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -0.96 | 2.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.2% | -26.2pp | +21.4% | ✓ |
+| 2024-02-09 | $457.88 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -0.94 | 2.60x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +18.2% | -23.1pp | +22.1% | ✓ |
+| 2024-02-16 | $468.13 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.00 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.0% | -27.4pp | +19.3% | ✓ |
+| 2024-02-23 | $473.42 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.03 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +6.0% | -31.2pp | +17.8% | ✓ |
+| 2024-03-01 | $476.63 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.04 | 3.26x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +9.7% | -26.8pp | +16.8% | ✓ |
+| 2024-03-08 | $469.26 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.00 | 2.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +12.6% | -21.6pp | +18.5% | ✓ |
+| 2024-03-15 | $475.83 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.03 | 3.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +5.9% | -26.5pp | +16.8% | ✓ |
+| 2024-03-22 | $481.67 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.06 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.3% | -23.0pp | +15.2% | ✓ |
+| 2024-03-28 | $481.57 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.06 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +1.8% | -22.2pp | +15.0% | ✓ |
+| 2024-04-05 | $477.15 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -1.03 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +4.6% | -24.7pp | +16.0% | ✓ |
+| 2024-04-12 | $465.38 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -0.96 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +8.5% | -27.4pp | +18.9% | ✓ |
+| 2024-04-19 | $455.39 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -0.89 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +15.8% | -30.5pp | +21.5% | ✓ |
+| 2024-04-26 | $462.42 | Mastercard Incorporated 8-K: Q4 2023 results | 2.15 | -0.94 | 2.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +10.3% | -33.0pp | +19.6% | ✓ |
+| 2024-05-02 | $441.10 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.17 | 1.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.7% | -31.9pp | +25.2% | ✓ |
+| 2024-05-10 | $456.98 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.30 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.8% | -34.7pp | +20.6% | ✓ |
+| 2024-05-17 | $460.27 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.32 | 2.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +8.7% | -33.7pp | +19.3% | ✓ |
+| 2024-05-24 | $451.18 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.24 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.8% | -31.7pp | +21.4% | ✓ |
+| 2024-05-31 | $447.07 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.20 | 1.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.9% | -34.3pp | +22.2% | ✓ |
+| 2024-06-07 | $449.79 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.21 | 1.99x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.5% | -30.3pp | +21.0% | ✓ |
+| 2024-06-14 | $444.63 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.16 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.6% | -27.8pp | +22.0% | ✓ |
+| 2024-06-21 | $454.85 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.24 | 2.06x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.0% | -30.8pp | +19.1% | ✓ |
+| 2024-06-28 | $441.16 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.10 | 1.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.5% | -22.2pp | +22.5% | ✓ |
+| 2024-07-05 | $449.49 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.19 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.4% | -15.6pp | +20.1% | ✓ |
+| 2024-07-12 | $440.11 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.08 | 1.71x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.1% | -16.3pp | +22.5% | ✓ |
+| 2024-07-19 | $443.69 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.11 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.9% | -14.1pp | +21.4% | ✓ |
+| 2024-07-26 | $438.18 | Mastercard Incorporated 8-K: Q1 2024 results | 1.80 | -1.05 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.6% | -13.8pp | +22.9% | ✓ |
+| 2024-08-01 | $462.41 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -0.91 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.3% | -15.0pp | +16.4% | ✓ |
+| 2024-08-09 | $456.78 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -0.85 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.6% | -23.2pp | +17.9% | ✓ |
+| 2024-08-16 | $468.88 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -0.95 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +22.8% | -19.9pp | +14.8% | ✓ |
+| 2024-08-23 | $466.44 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -0.93 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +25.8% | -13.0pp | +15.3% | ✓ |
+| 2024-08-30 | $483.34 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.04 | 2.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +24.5% | -14.6pp | +11.3% | ✓ |
+| 2024-09-06 | $476.12 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.00 | 2.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +23.0% | -22.3pp | +13.0% | ✓ |
+| 2024-09-13 | $493.36 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.10 | 2.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.6% | -22.0pp | +9.0% | ✓ |
+| 2024-09-20 | $492.74 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.09 | 2.88x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.0% | -20.7pp | +9.0% | ✓ |
+| 2024-09-27 | $493.64 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.09 | 2.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.3% | -21.3pp | +8.8% | ✓ |
+| 2024-10-04 | $497.70 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.12 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +12.2% | -24.7pp | +7.8% | ✓ |
+| 2024-10-11 | $502.26 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.14 | 3.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +18.6% | -18.3pp | +6.9% | ✓ |
+| 2024-10-18 | $516.34 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.20 | 3.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.8% | -12.3pp | +4.1% | ✓ |
+| 2024-10-25 | $507.36 | Mastercard Incorporated 8-K: Q2 2024 results | 2.15 | -1.15 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.2% | -9.6pp | +6.2% | ✓ |
+| 2024-11-01 | $508.08 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -0.95 | 3.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +26.9% | -8.1pp | +6.3% | ✓ |
+| 2024-11-08 | $524.76 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.03 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.6% | +0.2pp | +3.3% | ✗ |
+| 2024-11-15 | $521.89 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.02 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.9% | -3.4pp | +4.3% | ✓ |
+| 2024-11-22 | $520.86 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.00 | 3.81x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.4% | +3.0pp | +4.9% | ✗ |
+| 2024-11-29 | $532.94 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.06 | 4.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.4% | +3.0pp | +2.8% | ✗ |
+| 2024-12-06 | $528.57 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.04 | 4.19x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.6% | +5.4pp | +4.1% | ✗ |
+| 2024-12-13 | $529.00 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.03 | 4.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.5% | - |
+| 2024-12-20 | $528.03 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.02 | 4.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +4.6% | - |
+| 2024-12-27 | $532.20 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.03 | 4.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +3.7% | - |
+| 2025-01-03 | $521.36 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -0.98 | 3.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +5.8% | - |
+| 2025-01-10 | $504.67 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -0.88 | 2.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +9.2% | - |
+| 2025-01-17 | $524.70 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -0.99 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +5.1% | - |
+| 2025-01-24 | $533.49 | Mastercard Incorporated 8-K: Q3 2024 results | 2.30 | -1.03 | 4.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | +3.4% | - |
+| 2025-01-31 | $555.43 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.77 | 2.59x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -0.6% | - |
+| 2025-02-07 | $562.75 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.81 | 2.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -1.9% | - |
+| 2025-02-14 | $564.76 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.81 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -2.1% | - |
+| 2025-02-21 | $557.51 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.77 | 2.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -0.8% | - |
+| 2025-02-28 | $576.31 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.86 | 3.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -3.8% | - |
+| 2025-03-07 | $546.77 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.70 | 2.23x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +1.5% | - |
+| 2025-03-14 | $527.64 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.54 | 1.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +5.5% | - |
+| 2025-03-21 | $535.69 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.61 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +4.2% | - |
+| 2025-03-28 | $540.61 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.64 | 2.04x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +3.5% | - |
+| 2025-04-04 | $489.77 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.08 | 1.27x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +14.6% | - |
+| 2025-04-11 | $509.75 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.25 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | - | - | +10.4% | - |
+| 2025-04-17 | $517.33 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.30 | 1.61x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +9.1% | - |
+| 2025-04-25 | $533.48 | Mastercard Incorporated 8-K: Q4 2024 results | 2.30 | -0.57 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +6.1% | - |
+| 2025-05-02 | $559.39 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.75 | 2.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +1.5% | - |
+| 2025-05-09 | $568.64 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.80 | 2.57x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +0.3% | - |
+| 2025-05-16 | $583.28 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.87 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -1.8% | - |
+| 2025-05-23 | $563.58 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.76 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +2.1% | - |
+| 2025-05-30 | $585.60 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.88 | 3.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -1.3% | - |
+| 2025-06-06 | $590.12 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.89 | 3.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -1.5% | - |
+| 2025-06-13 | $562.03 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.74 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +4.1% | - |
+| 2025-06-20 | $532.97 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.51 | 1.74x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 3/8 RICH | - | - | +10.4% | - |
+| 2025-06-27 | $550.32 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.66 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +7.6% | - |
+| 2025-07-03 | $569.24 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.77 | 2.41x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +4.5% | - |
+| 2025-07-11 | $550.18 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.65 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +8.7% | - |
+| 2025-07-18 | $552.66 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.66 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +8.7% | - |
+| 2025-07-25 | $568.22 | Mastercard Incorporated 8-K: Q1 2025 results | 2.30 | -0.76 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +6.3% | - |
+| 2025-08-01 | $559.89 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.32 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +8.3% | - |
+| 2025-08-08 | $574.32 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.44 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +5.9% | - |
+| 2025-08-15 | $581.70 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.48 | 2.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +5.0% | - |
+| 2025-08-22 | $598.96 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.59 | 2.51x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +2.4% | - |
+| 2025-08-29 | $595.29 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.56 | 2.40x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +3.2% | - |
+| 2025-09-05 | $584.22 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.49 | 2.17x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +5.5% | - |
+| 2025-09-12 | $580.41 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.46 | 2.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +6.7% | - |
+| 2025-09-19 | $584.16 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.48 | 2.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +6.8% | - |
+| 2025-09-26 | $565.13 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.32 | 1.80x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +11.4% | - |
+| 2025-10-03 | $580.45 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.44 | 2.03x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | +9.7% | - |
+| 2025-10-10 | $557.48 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.24 | 1.67x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +15.5% | - |
+| 2025-10-17 | $560.97 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.26 | 1.70x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +15.6% | - |
+| 2025-10-24 | $573.67 | Mastercard Incorporated 8-K: Q2 2025 results | 2.50 | -0.37 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | +13.7% | - |
+| 2025-10-31 | $551.99 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.18 | 1.58x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +19.2% | - |
+| 2025-11-07 | $551.97 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.17 | 1.56x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | - | - | +19.2% | - |
+| 2025-11-14 | $545.73 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.11 | 1.47x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +20.5% | - |
+| 2025-11-21 | $540.40 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.06 | 1.40x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.9% | - |
+| 2025-11-28 | $550.53 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.14 | 1.52x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +21.4% | - |
+| 2025-12-05 | $545.52 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.10 | 1.45x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | +22.9% | - |
 | 2025-12-12 | $571.93 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.32 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2025-12-19 | $572.23 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.32 | 1.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
 | 2025-12-26 | $579.60 | Mastercard Incorporated 8-K: Q3 2025 results | 2.50 | -0.38 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | - | - | - | - |
