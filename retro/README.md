@@ -56584,6 +56584,158 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/MA/FINDINGS.md`: hypotheses, never inputs.
 
+### MA 2010-2013: the company's figures without special items, FY2008 revised to $9.41, "Thoughts" slides as headings only, the cross-border pricing seam, the 2011-2012 litigation provisions
+
+**What was asked and what was built.** On 2026-12-14 the coordinating session asked for MA 2010-2013 on the same rules, built on the
+branch `claude/gifted-tesla-lvade2` (c3067c87d1, 75 tickers). All 209 weekly dates were built, 2010-01-08 to 2013-12-31, none refused,
+from the same fact sheet, builder and engine (thresholds unchanged: rule T over 1997-2006 on the FY2006 10-K vintage). The 2008-2009
+sheet regenerates byte for byte from `gen_ma.py`, and the 105 earlier models rebuild byte-identical (step 6). Yahoo's only factor, the
+ten-for-one split of 2014-01-22, follows every built date and is undone as before; the builder still refuses any split fact.
+
+```bash
+python3 retro/tools/edgar.py fetch 1141391 <dir> --from 2009-12-01 --to 2014-02-28 --forms 8-K 10-Q 10-K 8-K/A 10-K/A
+python3 -I retro/generators/ma/gen_ma.py --filings <dir>                  # the 2008-2009 sheet, byte for byte (212/212)
+python3 -I retro/generators/ma/gen_ma_1013.py --filings <dir>             # appends 2010-2013 -> <dir>/checklist_ma_1013.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ma_1013.json            # 279/279
+python3 retro/build_ma.py --weekly 2010-01-01 2013-12-31                   # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/tools/controls.py MA 2010-01-01 2013-12-31
+for c in 2010-02-04 2010-02-18 2010-05-04 2010-08-03 2010-11-02 2011-02-03 2011-02-24 2011-05-03 2011-08-03 2011-11-02 2012-02-02 \
+         2012-02-16 2012-05-02 2012-08-01 2012-10-31 2013-01-31 2013-02-15 2013-05-01 2013-07-31 2013-10-31 2013-12-11 2014-01-01; do
+  python3 retro/tools/firewall.py $c MA; done
+python3 retro/generators/ma/sens_ma_1013.py <scratch>                      # the sensitivity table below
+```
+
+**Data.** A full-data batch: on 2026-12-14 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name. Read, by the
+session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2009 to Q3 2013 (exhibit 99.1: the
+statements of operations, balance sheets and cash flows, the reconciliations of special items, the opening bullets and full-year
+paragraphs) and their presentations (exhibit 99.2: the revenue detail and revenue charts of the Q4 presentations, the "Thoughts for"
+and objectives slides of every one; from 2010 the slides are images with a text layer, and the outlook slide's image was looked at
+to confirm it carries no more than its text layer), the twelve 10-Qs of 2010-2013 (the revenue analysis table, the dividend
+sentences), the FY2009-FY2012 10-Ks (Item 6, the statements of operations, cash flows and balance sheets, the revenue analysis table,
+the non-GAAP tables, the dividend sentences, Items 1 and 1A by the sentences quoted and a search for "cyclical" and "cloud": none), the
+two 10-K/As (2010-04-22: Part III only; 2011-11-23: two re-filed exhibits; neither a vintage), the investment community meeting 8-Ks of
+2010-09-15, 2011-09-15, 2012-09-20 and 2013-09-11 and the conference 8-K of 2010-12-09 (their outlook and objectives slides), the
+capital-actions 8-K of 2013-12-10, and every other 8-K of 2010-2013 by its items (officer, director, by-law, meeting, agreement,
+trading-plan and litigation-sharing 8-Ks: no figure, guide, dividend or restatement). **Not read:** the presentations beyond the
+slides named, the 10-Qs and 10-Ks beyond the tables and sentences named, the XBRL exhibits, the proxy statements, and the agreement
+exhibits. The sheet is extended by a second script, `retro/generators/ma/gen_ma_1013.py`, which loads the 2008-2009 sheet, appends,
+and asserts every earlier fact, source and rule-T value unchanged: each figure is read from its labelled row and column (the row is
+kept and asserted present in its own filing), every value is computed, and the cross-checks run: each 10-K's revenue lines sum to
+its total, each Q4 print's gross revenues (the Q3 10-Q's nine months plus the quarter) equal the 10-K's year (to $1M), and each
+print's year-ago column is compared with the year-ago print (all match but the Q2 and Q3 2013 10-Qs' gross revenues for Q2 and Q3
+2012, $2,460M and $2,570M against $2,481M and $2,595M, a reclassification the 10-Qs print; each print's own column is used). 279
+strings were checked with `verbatim.py` (279/279). Source ids `MA30`-`MA62`, in publication order (EDGAR's acceptance time, ET).
+Decided on 2026-12-14, before any 2010-2013 model was built or any outcome of these dates computed:
+
+- **Release timing.** Every release was accepted before the open (08:03-08:35 ET; the call at 9:00 a.m. ET, Q3 2012's at 10:00 a.m.),
+  and each 10-Q the same day during the session, so each weekly date is the first trading day after the release (none falls on a
+  Friday). The FY2009-FY2011 10-Ks were accepted during the session (dated their own day); the FY2012 10-K at 17:02 ET on 2013-02-14,
+  dated 2013-02-15. A Q4 print extends the history to its 10-K: 2, 3, 2 and 2 dates.
+- **EPS: the company's figure excluding the special items it lists, as decided in 2008** (the ACN rule), from each Q4 release in every
+  vintage that holds the year, as no 10-K of the range prints a per-share figure without them (their non-GAAP tables reconcile
+  operating expenses and the tax rate only): FY2009 $11.19 (the $7M of litigation settlements; GAAP $11.16), FY2011 $18.70 (the $770M
+  provision for the U.S. merchant litigations, $495M after tax; GAAP $14.85), FY2012 $22.04 (the incremental $20M provision; GAAP
+  $21.94). FY2010 is GAAP $14.05: no 2010 release lists a special item, and the FY2010 10-K's non-GAAP table has none for 2010 (its $5M
+  of litigation settlements stay in). No year is near the one-off tests (FY2011's provision is a quarter of its net income).
+- **FY2008 revised to $9.41.** The Q4 2009 release prints FY2008's figure excluding special items as $9.41 (GAAP $(1.94)), "revised in
+  accordance with the adoption of a new earnings per share accounting standard related to instruments granted in share-based payment
+  transactions on January 1, 2009" (the participating-securities rule): from that release FY2008 is $9.41 (`restates` on its full-year
+  actuals, new in `build_ma.py`; the V and JPM encoding), then in every vintage. FY2005-FY2007 keep the company's figures as first
+  published ($2.35, $3.37, $7.58), as no filing revises them (the FY2009 10-K restates only GAAP: 2007 $7.96 against $8.00): a seam.
+  Diluted shares are each 10-K's statement figures (2007 135.153M from the FY2009 10-K), the years before carried (`carried_from`);
+  from the FY2010 10-K the filings print millions, so the rounded figures replace the exact ones (the OKE and LLY rule).
+- **No outlook in numbers.** From the Q4 2009 presentation each "Thoughts for" slide lists headings only ("Thoughts for 2010 – Net
+  Revenue – Total Operating Expenses ... – Operating margin and net income growth"; "Thoughts for 2013 Revenue Operating Expenses Tax
+  Rate FX sensitivity"), the figures given on the call and never filed: quoted in the guide line as `outlook_headings` (new in
+  `build_ma.py`), no field. The investment community meetings' objectives are multi-year and add nothing, as decided in 2008: the
+  2011-2013 "12-14% CAGR" net revenue growth, "minimum 50% annually" operating margin and "20% + CAGR" EPS growth (8-K of 2010-09-15,
+  restated for 2012-2013 in the Q4 2011 presentation), and the 2013-2015 "11-14%" and "at least 20%" (8-K of 2012-09-20, which expects
+  "the early part of the 2013-2015 period may be slightly below the 11-14% range": words). The 2010 meeting's "Net Income Growth ...
+  Achieve at least 20%" is a one-sided bound, and the 2013 meeting's "2nd Half revenue growth similar to 1st Half of 12%" a half-year
+  figure (the MRNA rule): no field. So the last full year's EPS stands on every date (FY08's $9.45 to the Q4 2009 print, then FY09's
+  $11.19, FY10's $14.05, FY11's $18.70, FY12's $22.04) and BASE is the latest quarter's net revenue growth plus the buyback.
+- **Special items** leave the operating margin and the expense signal only where the release reconciles them: Q4 2009's year-ago $6M
+  litigation settlement, the Q4 2011 and Q2 2012 provisions and their year-ago quarters (Q4 2012, Q2 2013). The 2010 releases list no
+  special item, so the Q3 and Q4 2010 litigation lines ($1M and $4M, against $6M and none) stay in, and the Q3 2010 print's year-ago
+  EPS is the release's GAAP $3.45 (the Q3 2009 release's figure without its special item was $3.48), as published.
+- **Gross revenues** (the net-to-gross signal): each Q1-Q3 print's from its own 10-Q's revenue table, the year-ago column as that 10-Q
+  prints it (public the same day, `gross_published`); Q4 2009's from its presentation's revenue detail ("1,650 1,873 Gross revenues");
+  Q4 2010-Q4 2012 from the presentation's revenue chart, as net revenues plus the rebates and incentives it prints ("($574) ($594)",
+  "($594) ($646)", "($646) ($782)"), each checked against the slide's stated rebate growth (3.5%, 8.8%, +21%) and against the 10-K's
+  year less the Q3 10-Q's nine months. **The cross-border seam.** From 2010-10-01 MasterCard collapsed its acquirer cross-border rebates
+  into gross revenue, "Simplified structure with no Net Revenue impact" (8-K of 2010-09-15); the year-ago columns of Q4 2010 to Q3 2011
+  are as reported, so the net-to-gross change reads +106 to +309bp across them (the Q4 2010 presentation's adjusted view of Q4 2009 to
+  Q3 2010, "Gross Revenue 1,816 n/a 1,873 13.5", is in the Q4 2010 print's note only; read instead, no class moves).
+- **Dividends,** each from the first filing that states the declared rate: $0.15 a quarter as before (every declaration of 2010-2011),
+  $0.30 from the FY2011 10-K (declared 2012-02-07; 2012-02-16), $0.60 from the FY2012 10-K (declared 2013-02-05; 2013-02-15), $1.10 on
+  a pre-split basis from the 8-K of 2013-12-10 (after the close; 2013-12-11). The ten-for-one split declared with it (record date
+  2014-01-09, distribution 2014-01-21) follows every built date: no split record (the builder would refuse it), the prices as traded
+  through Yahoo's undone factor; the $3.5 billion repurchase program is text and reaches BASE only through the diluted shares.
+- **Acquisitions** (DataCash, 2010; Access Prepaid, 2011) are in the figures as published.
+- **Durability: DURABLE, no live theme.** No FY2009-FY2012 10-K says "cyclical" (asserted). CLOUD, live from 2012-10-30, is scoped to
+  on-premise hardware and data-center outsourcing and no MasterCard 10-K names the cloud: from its live date the "why" quotes its scope
+  and reads it as out of scope (a builder clause from `taxonomy_eras.json`; 62 dates). No anachronism is added.
+- **Adds nothing:** the 10-K/As, the share-repurchase and class B conversion programs (through the diluted shares), the omnibus
+  judgment and settlement sharing agreements (8-Ks of 2011-02-03 and 2011-02-08) and the 2012 merchant settlement 8-Ks (2012-07-16,
+  2012-10-19: the provisions reach the models through the prints' special items), the DataCash acquisition (8-K of 2010-08-19), the
+  DOJ settlement (8-K of 2010-10-04), the 2010 and 2012 credit facilities, the officer, director, meeting and trading-plan 8-Ks.
+
+Controls and checks (before any outcome of these dates):
+- **`retro_tool run` passes on all 209 dates, with no warning** (run in a scratch archive holding only MA, then one `retro_tool.py
+  --archive staging/retrospective index`: 209 rows added, no other row changed).
+- **Controls** (`controls.py MA 2010-01-01 2013-12-31`): 27 of 27 change only dates on or after their publication, 0 inert: each
+  print's quarter EPS its own 10-13 dates, each Q4 print's full-year revenue the 2-3 dates before its 10-K, the FY2009-FY2012 vintages
+  47-53 dates each, the three dividends 52, 43 and 4.
+- **Scans:** `leak_scan.py` 3 hits in 75,952 (model, later token) pairs, all trading-day counts in the P/E-window comment (1000, 1107,
+  1228; the SCHW case), positive control 209 of 209; `forward_refs.py` 0 in the 56 new facts; `selftext.py` 0 misses in 710 tokens
+  (with `--allow Ks`); a first draft stated three computed sums in notes (an operating income excluding special items, a full year's
+  revenue rounded, a Q4 gross revenue) and missed them; they were reworded to the components the filings print before any outcome.
+- **Regression:** the 105 earlier models rebuild byte-identical; the shared code is untouched but for MA's firewall plants.
+- **Firewall** (run after the build was committed, before any outcome): passes at the 22 cutoffs above (every print, vintage and
+  dividend date of the range, and 2014-01-01), 0 files changed and no planted text (109 to 314 dates each). The plants add, to the
+  2008-2009 set, a restatement of every year of the latest vintage before the cutoff on the planted Q4 actuals and planted outlook
+  headings for the cutoff's year; the price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **CHEAP 95, FAIR 58, RICH 56 of 209 dates; legacy tier BUY 167, ACCUMULATE 20, WATCHLIST 10, AVOID 12.** By year: 2010 CHEAP 30,
+  FAIR 18, RICH 4 (the January dates on FY08's $9.45 at the 87th percentile); 2011 CHEAP 36, FAIR 16; 2012 CHEAP 29, RICH 12, FAIR 11;
+  2013 RICH 40, FAIR 13 (RICH on every date from 2013-05-02).
+- **The anchor steps up each February:** FY09's $11.19 (19.7x on 2010-02-05), FY10's $14.05 (17.6x on 2011-02-04), FY11's $18.70
+  (20.9x on 2012-02-03), FY12's $22.04 (23.5x on 2013-02-01); the window's median, from the 2006 listing, stays 17.5-19.8x, so as the
+  price outruns the last full year's EPS within each year the class drifts from CHEAP to FAIR or RICH; on 2013-12-31 the price is 37.9x
+  FY12's $22.04, the 100th percentile.
+- **BASE follows the latest quarter:** net revenue growth of 4.7-13.1% in 2010, 10.7-27.3% in 2011, 5.5-20.2% in 2012 and 8.4-15.6% in
+  2013, plus the history's net buyback; the signals mostly score BULL or XBULL (revenue growth above the 15% median in 2011, operating
+  margins up 36 to 901bp and the expense gap negative in every quarter but Q4 2009's, -219bp and +3.7pp).
+- **BEAR is the 0% cap throughout** (no EPS decline in FY2004-FY2012 on the company's figures); BULL and XBULL are the history's runs.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline; no outcome consulted):
+- **GAAP EPS throughout** (FY2006 distorted and FY2008 a loss, both excluded; FY2007 $8.00, then $7.96; FY2009 $11.16, FY2011 $14.85,
+  FY2012 $21.94): 51 classes (24 CHEAP to RICH, 19 FAIR to RICH, 7 CHEAP to FAIR, 1 RICH to FAIR), 60 tiers, 2010-02-05 to 2013-08-30;
+- **the 2011-2012 provisions read as recurring** (FY2011 $14.85, FY2012 $21.94): 37 classes (20 CHEAP to RICH, 11 FAIR to RICH, 5 CHEAP
+  to FAIR, 1 RICH to FAIR), 56 tiers, 2012-02-03 to 2013-08-30: the batch's own largest EPS call;
+- FY2008 kept at $9.45 (no participating-securities revision): no class, 1 tier;
+- the special items left in the prints' operating margin and expense signal: 4 classes (FAIR to RICH, 2012-09-14 to 2012-10-26), no tier;
+- the cross-border seam read on the adjusted year-ago gross revenues: no class, no tier;
+- the longer-term objectives read as BASE's revenue range (12-15% for 2010, 12-14% for 2011-2012, 11-14% for 2013 from 2012-09-20): 48
+  classes (23 CHEAP to FAIR, 15 RICH to FAIR, 10 FAIR to CHEAP), no tier;
+- a five-year P/E window (the window from the listing passes five years on 2011-05-25): 13 classes (7 FAIR to CHEAP, 6 FAIR to RICH),
+  14 tiers;
+- every signal at its BEAR value: 153 classes (87 CHEAP to RICH, 58 FAIR to RICH, 8 CHEAP to FAIR), no tier; at its XBULL value: 44
+  classes (33 RICH to FAIR, 11 FAIR to CHEAP).
+
+Judgement calls that could carry hindsight:
+- the litigation settlements and provisions read as one-offs, as each release lists them (the 2008 call): GAAP throughout moves 51
+  classes, the 2011-2012 provisions alone 37;
+- FY2005-FY2007 kept at the company's first-published figures beside FY2008's revised $9.41 (a seam; no class);
+- the "Thoughts for" headings and the multi-year objectives read as no field (48 classes if the objectives were BASE's revenue range);
+- the cross-border pricing seam left in the net-to-gross signal as published (no class either way);
+- the signals and their 1997-2006 thresholds, chosen in 2026: their extremes move 44-153 classes, the largest swing;
+- DURABLE rather than CYCLICAL, and CLOUD read as out of scope (label and text only);
+- the parts of the filings listed above as not read: a guide in an unread exhibit would be missed.
+
+The hindsight results are in `staging/retrospective/MA/FINDINGS.md` ("2010-2013"): hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

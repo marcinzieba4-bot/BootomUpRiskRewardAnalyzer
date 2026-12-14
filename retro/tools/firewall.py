@@ -2646,6 +2646,10 @@ try:
               "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
               "pretax_margin_note": "PLANTED", "net_to_gross": 1.0, "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED",
               "groups": [["PLANTED", 1, -99]], "groups_basis": "PLANTED"}
+        # (MA 2010-2013) the planted Q4 actuals restate every year of the latest vintage before CUTOFF (the Q4 2009 encoding), and the
+        # planted print's presentation lists planted headings for the cutoff's year (headings only: no field)
+        fa["restates"] = {y: {"eps_normalized": 0.01, "note": "PLANTED"} for y in v0["eps_normalized"]}
+        last["outlook_headings"] = "PLANTED"
         last["fy_actual"] = fa
         last["outlook_fy"] = int(cutoff[:4])
         q4 = copy.deepcopy(last)

@@ -2860,6 +2860,20 @@ touching either directory.
   FAIR 49, CHEAP 45 of 105 dates (CHEAP on all 43 from 2008-09-26 to 2009-07-17), BUY 97; the signals at BEAR move 82 classes; verbatim
   212/212, controls 12/12 (0 earlier changes), leak scan 0, self-text 0 misses, firewall 0 changes at 10 cutoffs; any MA profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` and the live `ma_signal_model.py` are 2026 analyses,
-  never inputs; the PGR, C, FISV and KKR batches are separate (retro/README.md, "MA").
+  never inputs; the PGR, C, FISV and KKR batches are separate (retro/README.md, "MA"). From 2010 (a full-data batch, `gen_ma_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates,
+  2010-01-08 to 2013-12-31, none refused, no Yahoo factor before the 2014 split; the FY2009-FY2012 10-Ks are four more vintages (the
+  10-K/As change no figure); EPS at the company's figure excluding the special items each Q4 release lists, as decided in 2008 (FY09
+  $11.19, FY11 $18.70 without the $770M U.S. merchant litigation provision, FY12 $22.04; GAAP $11.16, $14.85, $21.94), FY2010 GAAP
+  $14.05 (no special item), FY2008 revised to $9.41 by the Q4 2009 release for the participating-securities standard (`restates`, new
+  in `build_ma.py`), FY2005-FY2007 as first published (a seam); no outlook in numbers: the "Thoughts for" slides list headings only
+  (`outlook_headings`, new, no field), the 2011-2013 and 2013-2015 objectives are multi-year, 2010's "at least 20%" a bound and 2013's
+  half-year words no field, so the last full year's EPS stands and BASE is the latest quarter's net revenue growth plus the buyback;
+  special items leave the margin and expense signals only where a release reconciles them; gross revenues from each 10-Q and the Q4
+  presentations' revenue charts (checked against each 10-K), the 2010-10-01 cross-border pricing change a seam as published; dividends
+  $0.30 and $0.60 from the FY2011 and FY2012 10-Ks and $1.10 (pre-split) from the 8-K of 2013-12-10, the split declared with it after
+  the range; DURABLE, CLOUD out of scope with its scope quoted from its live date; CHEAP 95, FAIR 58, RICH 56 of 209 dates (RICH on
+  every date from 2013-05-02); GAAP throughout moves 51 classes, the 2011-2012 provisions as recurring 37, the objectives as BASE 48,
+  the signals at BEAR 153; verbatim 279/279, controls 27/27, firewall 0 changes at 22 cutoffs; built in a new session without opening
+  the 2008-2009 outcomes or findings (retro/README.md, "MA 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
