@@ -4529,6 +4529,26 @@
     "first_seen": "2025-02-18",
     "approx": true,
     "note": "a Vulcan Materials name (VMC 2008-2009): the earliest of the 12 hits of EDGAR full-text search under CIK 1396009 (from 2001); no model of any ticker contains it"
+   },
+   {
+    "term": "Popmoney",
+    "first_seen": "2012-02-02",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV\")"
+   },
+   {
+    "term": "Clover Network",
+    "first_seen": "2020-02-27",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV\")"
+   },
+   {
+    "term": "Zelle",
+    "first_seen": "2018-02-22",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV\")"
+   },
+   {
+    "term": "Finxact",
+    "first_seen": "2022-02-08",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV\")"
    }
   ]
  }

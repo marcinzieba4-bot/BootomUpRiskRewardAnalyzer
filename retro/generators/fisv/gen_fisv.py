@@ -415,7 +415,7 @@ def main():
         assert all(("cyclical market conditions put pressure on" in c) or c.startswith("Cyclical fluctuations in economic conditions affect "
                                                                                       "the profitability and revenue growth of those that use "
                                                                                       "our products and services") for c in cyc), (fy, cyc)
-        why = (f"'{f.find(biz)}' (the FY{fy} 10-K's own words); no Fiserv 10-K of FY2006-FY2008 calls its own business cyclical"
+        why = (f"'{f.find(biz)}' (the FY{fy} 10-K's own words); the FY{fy} 10-K does not call Fiserv's own business cyclical"
                + (" (its 'cyclical' names only its clients' markets: " + " ".join(f"'{f.quote(c)}'" for c in cyc) + ")" if cyc else "")
                + ": DURABLE (the MU, CAT and TMO rule; the clients' cycle read as in SPGI's 'Cyclical Nature of Customers' Businesses'; "
                  "label only)")
@@ -456,8 +456,10 @@ def main():
                     + "; net income per diluted share where the table reports no continuing figure, to FY2003: seams as published, "
                       "the dispositions of each 10-K in its own years; per-share figures on the basis after the 2001 three-for-two split); "
                       "the company's adjusted EPS removes the recurring amortization of acquisition-related intangible assets, so GAAP "
-                      "stands; no year meets the AAPL FY2002 test or its mirror (the largest listed items, 2005's $86.8M realized gain from "
-                      "the sale of investments and 2008's $0.35 loss on the sale of businesses, are under a fifth of their years' EPS)")
+                      f"stands; no year of {fy - 9}-{fy} meets the AAPL FY2002 test or its mirror (the largest listed items, 2005's $86.8M "
+                      "realized gain from the sale of investments"
+                    + (" and 2008's $0.35 loss on the sale of businesses, are" if fy >= 2008 else ", is")
+                    + " under a fifth of their years' EPS)")
         vint = {
             "published": TENK[fy][1], "sources": [sid[("10-K", fy)]], "company": "Fiserv, Inc.", "exchange": "Nasdaq", "symbol": "FISV",
             "business_line": ("information management systems and services for financial institutions and insurers: account and "
