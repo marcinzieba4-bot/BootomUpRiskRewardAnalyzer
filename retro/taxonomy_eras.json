@@ -4567,6 +4567,36 @@
     "first_seen": "2020-07-10",
     "approx": true,
     "note": "the insurance company KKR agreed to acquire (KKR 2008-2013): the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1404912 (from 2001): the 8-K 0001140361-20-015828 (accepted 17:25 ET, after the close); not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "MasterPass",
+    "first_seen": "2013-05-01",
+    "approx": true,
+    "note": "a later MasterCard name (MA 2008-2009): the earliest of the 26 hits of EDGAR full-text search under CIK 1141391 (from 2001); no model of any ticker contains it"
+   },
+   {
+    "term": "DataCash",
+    "first_seen": "2010-08-19",
+    "approx": true,
+    "note": "a later MasterCard name (MA 2008-2009): the earliest of the 30 hits of EDGAR full-text search under CIK 1141391 (from 2001); no model of any ticker contains it"
+   },
+   {
+    "term": "Access Prepaid",
+    "first_seen": "2011-08-03",
+    "approx": true,
+    "note": "a later MasterCard name (MA 2008-2009): the earliest of the 19 hits of EDGAR full-text search under CIK 1141391 (from 2001); no model of any ticker contains it"
+   },
+   {
+    "term": "Mastercard Send",
+    "first_seen": "2016-02-12",
+    "approx": true,
+    "note": "a later MasterCard name (MA 2008-2009): the earliest of the 21 hits of EDGAR full-text search under CIK 1141391 (from 2001); no model of any ticker contains it"
+   },
+   {
+    "term": "Vocalink",
+    "first_seen": "2016-07-21",
+    "approx": true,
+    "note": "a later MasterCard name (MA 2008-2009): the earliest of the 40 hits of EDGAR full-text search under CIK 1141391 (from 2001); no model of any ticker contains it"
    }
   ]
  }
