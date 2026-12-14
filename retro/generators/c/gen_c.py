@@ -765,6 +765,8 @@ qrows = {m: labelled(F8, rx, iq, iq + 40, 8, join=0) for m, rx in (
     ("rev", r"Revenues, net of interest expense \|"), ("opex", r"Operating expenses \|"),
     ("prov", r"Provisions for credit losses and for benefits and claims \|"),
     ("pretax", r"Income \(loss\) from continuing operations before (income )?taxes"))}
+idq = [j for j in range(iq, iq + 30) if lines(F8)[j] == "Diluted"][0]
+qrows["eps"] = labelled(F8, r"Income from continuing operations \|", idq, idq + 2, 8, join=0)
 p08 = [p for p in prints if p["quarter"] == "Q4 2008"][0]
 qv = {m: x[1] for m, x in qrows.items()}           # Fourth, Third, Second, First of 2008, then of 2007
 raw10 = dict(p08["raw"], revenue_m=qv["rev"][0], revenue_prior_m=qv["rev"][4], revenue_prev_q_m=qv["rev"][1],
@@ -781,10 +783,17 @@ GWQ = quote(doc_like(GW8K, "EX-99.1__"), "Giving effect to these charges, Net In
                                      "and Net Income (Loss) was $(27.7) billion, resulting in Diluted Earnings per Share of $(6.42) and $(5.59) "
                                      "respectively.")
 rs = dict(published=SRC[S["K08"]]["published"], source=S["K08"], raw=raw10, **der10, sales_b=round(raw10["revenue_m"] / 1000, 3),
+          eps_q=qv["eps"][0], eps_q_prior=qv["eps"][4],
+          eps_note=f"diluted EPS from continuing operations {ep(qv['eps'][0])} vs {ep(qv['eps'][4])}, GAAP (the FY2008 10-K's quarter)",
           rows=[x[0] for x in qrows.values()],
           sales_note=(f"revenues, net of interest expense ${raw10['revenue_m']:,.0f}M vs ${raw10['revenue_prior_m']:,.0f}M a year earlier, "
                       f"${raw10['revenue_prev_q_m']:,.0f}M the quarter before (the FY2008 10-K's selected quarterly financial data, with the "
-                      "goodwill impairment of the 8-K of 2009-02-27)"))
+                      "goodwill impairment of the 8-K of 2009-02-27)"),
+          credit_note=(f"provisions for credit losses and for benefits and claims ${raw10['provision_m']:,.0f}M vs "
+                       f"${raw10['provision_prior_m']:,.0f}M; cash-basis (non-accrual) loans ${raw10['npa_m']:,.0f}M vs "
+                       f"${raw10['npa_prior_m']:,.0f}M a year earlier; loans ${raw10['loans_m']:,.0f}M vs ${raw10['loans_prior_m']:,.0f}M (as released)"),
+          shares_note=(f"diluted shares {p08['diluted_shares_m']:,.1f}M; Tier 1 capital ratio {p08['tier1']:.2f}%; operating expenses "
+                       f"${raw10['expense_m']:,.0f}M vs ${raw10['expense_prior_m']:,.0f}M (the FY2008 10-K's quarter)"))
 # the 8-K of 2009-02-27 (Item 2.02, during the session) restates the year's loss from its own date (the year stays excluded; its note
 # quotes the 8-K): a restatement with the release's quarter lines unchanged, then the 10-K's quarter lines with the same year (the first
 # draft appended the 8-K's words to the release's own note, a later filing's words on earlier dates; retro_tool run refused the six

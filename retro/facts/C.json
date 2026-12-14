@@ -1682,13 +1682,19 @@
      "loans_pct": -10.7,
      "npa_gap_pp": 159.4,
      "sales_b": 5.595,
+     "eps_q": -4.12,
+     "eps_q_prior": -2.03,
+     "eps_note": "diluted EPS from continuing operations $(4.12) vs $(2.03), GAAP (the FY2008 10-K's quarter)",
      "rows": [
       "Revenues, net of interest expense | 5,595 | 16,680 | 18,077 | 12,441 | 6,419 | 21,640 | 25,790 | 24,646",
       "Operating expenses | 25,290 | 14,425 | 15,644 | 15,775 | 16,100 | 14,152 | 14,429 | 15,121",
       "Provisions for credit losses and for benefits and claims | 12,695 | 9,067 | 7,100 | 5,852 | 7,661 | 4,867 | 2,579 | 2,810",
-      "Income (loss) from continuing operations before income taxes and minority interest | (32,390) | (6,812) | (4,667) | (9,186) | (17,342) | 2,621 | 8,782 | 6,715"
+      "Income (loss) from continuing operations before income taxes and minority interest | (32,390) | (6,812) | (4,667) | (9,186) | (17,342) | 2,621 | 8,782 | 6,715",
+      "Income from continuing operations | (4.12) | (0.71) | (0.51) | (1.04) | (2.03) | 0.42 | 1.21 | 0.98"
      ],
      "sales_note": "revenues, net of interest expense $5,595M vs $6,419M a year earlier, $16,680M the quarter before (the FY2008 10-K's selected quarterly financial data, with the goodwill impairment of the 8-K of 2009-02-27)",
+     "credit_note": "provisions for credit losses and for benefits and claims $12,695M vs $7,661M; cash-basis (non-accrual) loans $22,297M vs $8,968M a year earlier; loans $694,531M vs $777,993M (as released)",
+     "shares_note": "diluted shares 5,922.0M; Tier 1 capital ratio 11.80%; operating expenses $25,290M vs $16,100M (the FY2008 10-K's quarter)",
      "fy_actual": {
       "fy": 2008,
       "fy_label": "FY08",
