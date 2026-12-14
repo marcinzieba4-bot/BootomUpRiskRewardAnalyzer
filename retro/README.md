@@ -57509,6 +57509,181 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/MA/FINDINGS.md` ("2014-2017"): hypotheses, never inputs.
 
+### MA 2018-2021: the company's figures to FY2018, GAAP from the Q2 2019 methodology change, ASC 606 unrestated, a filed Q1 2020 guide and its revision in words, CRYPTO on the watch list
+
+**What was asked and what was built.** On 2026-12-14 the coordinating session asked for MA 2018-2021 on the same rules, built on the
+branch `claude/gifted-tesla-lvade2` (de8299791d, 76 tickers). All 209 weekly dates were built, 2018-01-05 to 2021-12-31, none refused,
+from the same fact sheet, builder and engine (thresholds unchanged: rule T over 1997-2006 on the FY2006 10-K vintage). The 2008-2017
+sheet regenerates byte for byte from `gen_ma.py`, `gen_ma_1013.py` and `gen_ma_1417.py`, and the 522 earlier models rebuild byte-identical
+(step 6; a rebuild from 2008 also re-creates 2014-01-03, deleted as in 2014-2017). No Yahoo factor after the 2014-01-22 split.
+
+```bash
+python3 retro/tools/edgar.py fetch 1141391 <dir> --from 2009-12-01 --to 2022-03-31 --forms 8-K 10-Q 10-K 8-K/A 10-K/A
+python3 -I retro/generators/ma/gen_ma.py --filings <dir>                  # the 2008-2009 sheet, byte for byte
+python3 -I retro/generators/ma/gen_ma_1013.py --filings <dir>             # 2010-2013, byte for byte
+python3 -I retro/generators/ma/gen_ma_1417.py --filings <dir>             # 2014-2017, byte for byte
+python3 -I retro/generators/ma/gen_ma_1821.py --filings <dir>             # appends 2018-2021 -> <dir>/checklist_ma_1821.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ma_1821.json            # 342/342
+python3 retro/build_ma.py --weekly 2018-01-01 2021-12-31                   # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/tools/controls.py MA 2018-01-01 2021-12-31
+for c in 2018-02-01 2018-02-14 2018-05-02 2018-07-26 2018-10-30 2019-01-31 2019-02-13 2019-04-30 2019-07-30 2019-10-29 2020-01-01 \
+         2020-01-29 2020-02-14 2020-02-25 2020-03-24 2020-04-29 2020-07-30 2020-10-21 2020-10-28 2021-01-28 2021-02-12 2021-04-29 \
+         2021-07-29 2021-10-28 2022-01-01; do python3 retro/tools/firewall.py $c MA; done
+python3 retro/generators/ma/sens_ma_1821.py <scratch>                      # the sensitivity table below
+```
+
+**Data.** A full-data batch: on 2026-12-14 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name, and Yahoo's chart
+API served MA, SPY and the S&P 500. Read, by the session's model directly with no delegated transcription: the sixteen earnings releases
+of Q4 2017 to Q3 2021 (exhibit 99.1: the headline bullets, the statements of operations, balance sheets and cash flows, the non-GAAP
+reconciliations and their footnotes; none files a presentation), the twelve 10-Qs of 2018-2021 (the revenue analysis table and the dividend
+sentences), the FY2017-FY2020 10-Ks (Item 6, the MD&A's summary tables, the statements of operations, cash flows and balance sheets, the
+revenue analysis table, the dividend sentences, Items 1 and 1A by the sentences quoted and a search for "cyclical", "crypto", "digital
+currenc", "blockchain", "cloud", "climate", "greenhouse", "oil and gas", "e-commerce", "streaming" and "electric vehicle"), the eleven Item
+7.01 8-Ks of the range (2018-06-28, the $210M U.S. merchant reserve; 2018-12-04, the European Commission matter; 2020-02-24 and 2020-03-24,
+the 2020 outlook updates; the six operating-metrics updates of 2020-05-13 to 2021-02-25; 2021-11-10, the 2022-2024 objectives) in full,
+and every other 8-K of 2018-2021 by its items (debt offerings and redemptions, credit facilities, the amended class settlement agreement,
+officers, annual meetings, by-laws: no figure, guide, dividend or restatement). **Not read:** the 10-Qs and 10-Ks beyond the tables and
+sentences named, the XBRL exhibits, the proxy statements and the debt and agreement exhibits; the Q4 2021 release and the FY2021 10-K
+(2022 filings) are left for the next range. The sheet is extended by a fourth script, `retro/generators/ma/gen_ma_1821.py`, which loads
+the 2008-2017 sheet, appends, and asserts every earlier fact, source and rule-T value unchanged; each figure is read from its labelled row
+and column (kept and asserted present in its own filing), every value is computed, and the cross-checks run: each 10-K's revenue lines sum
+to its total and its year equals the Q4 release's (revenue, operating income, diluted shares), each reconciliation's reported operating
+expenses and EPS equal the statement's, each Q4 print's year-ago gross revenue (the 10-K's prior year less the Q3 10-Q's prior nine months)
+equals the year-ago Q4's, and each print's year-ago column equals the year-ago print's (no difference). 342 strings were checked with
+`verbatim.py` (342/342). Source ids `MA96`-`MA129`, in publication order (EDGAR's acceptance time, ET). Decided on 2026-12-14, before any
+2018-2021 model was built or any outcome of these dates computed:
+
+- **Release timing.** Every release was accepted before the open (07:47-08:05 ET; the call at 9:00 a.m. ET), each 10-Q the same day during
+  the session but Q2 2020's (18:21 ET, dated 2020-07-31, the print's first weekly date: `gross_published`), and each 10-K during the session
+  or (FY2019, 09:29 ET) before the open. No release fell on a Friday, so each weekly date is the next trading day. A Q4 print extends the
+  history to its 10-K: 2 dates each.
+- **EPS: the company's figure excluding the special items it lists, while that figure removes only one-offs** (the ACN rule, as decided
+  in 2008): FY2017 $4.58 (the Q4 2017 release: the $873M Tax Act charge, the $167M Venezuela deconsolidation charge and the Canadian
+  merchant litigation provision; GAAP $3.65) and FY2018 $6.49 (the Q4 2018 release: $1,128M of litigation provisions, the $654M European
+  Commission fine among them, and the Tax Act items; GAAP $5.60), in every vintage that holds the year.
+- **GAAP from the Q2 2019 release.** That release: "For the three months ended June 30, 2019, Mastercard updated its non-GAAP methodology
+  to exclude the impact of gains and losses on the company’s equity investments." Those gains and losses are mostly unrealized fair-value
+  marks, reported every quarter of 2019-2021, so the company's figure now also removes a recurring item (the AVGO, PFE, V and SPGI rule):
+  from that release the prints' EPS are GAAP in both columns (`eps_basis`), and FY2019 ($7.94; the company's $7.77) and FY2020 ($6.37; the
+  company's $6.43) are GAAP. FY2017 and FY2018 keep the company's figures ("Prior year periods were not restated, as the impact of the
+  change was de minimis"; the FY2019 and FY2020 10-Ks print FY2018 at $6.49): a seam, as published, which sets BEAR at FY2020's
+  -19.8%/yr from 2021-01-29 (the GAAP FY2019 carries $0.12 of equity gains). No year is near the one-off tests.
+- **The operating-expense special items still leave the operating margin and the expense signal** where the release reconciles them (the
+  ACN rule, as before): the change touches only other income. Each print's special items are its reconciliation's reported operating
+  expenses less those excluding special items (Q4 2017 $167M; 2018 $117M, $225M, $29M and $757M; Q1 and Q2 2020 $6M and $22M; Q4 2020
+  $44M; Q2 2021 $66M; Q3 2021 $110M with the foreign indirect tax matter), the year-ago quarter as the same release reconciles it; a quarter
+  with no table is the statement's. The full years' operating margins likewise (FY2020 with its $73M).
+- **The revenue standard (ASC 606) from 2018-01-01, without restating 2017** (the Q1 2018 release: "The new revenue recognition rules and
+  acquisitions contributed 4 and 2.5 percentage points to this growth, respectively."): the 2018 prints' year-ago columns and the FY2018
+  vintage's earlier years are as published under the earlier standard (a seam in the growth, the net-to-gross share and the margin; the
+  2018 prints say so in their note).
+- **Gross revenues** (the net-to-gross signal): each Q1-Q3 print's from its own 10-Q's revenue table. No Q4 release prints gross revenue
+  or files a presentation, so each Q4 print's signal is n/r (BASE) on the 2 dates before its 10-K, through `ma2_engine.py.tmpl`, and from
+  the 10-K's date the quarter is its year less the Q3 10-Q's nine months (`gross_later`, the Q4 2016 encoding).
+- **The outlook.** Every release says the presentation slides are on the website (`outlook_elsewhere`, no field), so on most dates the last
+  full year's EPS stands (FY16's $3.77 to the Q4 2017 print, then FY17's $4.58, FY18's $6.49, FY19's $7.94, FY20's $6.37) and BASE is the
+  latest quarter's net revenue growth plus the buyback, with no guided margin step. **New for MA: a filed next-quarter guide** (`guides`
+  with a `quarter`). The 8-K of 2020-02-24 (after the close; 2020-02-25) states "we would expect year-over-year net revenue growth of 9-10%
+  in the first quarter on a currency-neutral basis, excluding acquisitions" (its reconciliation's GAAP growth is words, "High end of high
+  single-digits"): the range is method r2's next-quarter revenue input, read like the organic ranges of MMM, PG and SYK, on the 4 dates of
+  2020-02-28 to 2020-03-20; its full-year words ("at the low end of the low-teens range") give no field. The 8-K of 2020-03-24 (before the
+  open) revises Q1 2020 to "low-single-digits" and suspends the 2020 outlook: the later guide for the same quarter replaces the earlier one
+  and words give no field, so from 2020-03-27 the 9-10% no longer stands and BASE is again the latest quarter's (Q4 2019's) growth to the Q1
+  2020 print (decided here: a revision in words is not the ACN words rule's restatement of a range, since it contradicts the range). The
+  investment community meeting of 2021-11-10 gives 2022-2024 objectives ("High-teens" net revenue CAGR, "Minimum 50%" margin,
+  "Low-twenties" EPS CAGR): multi-year, words, no field, as decided in 2008. The six 2020-2021 operating-metrics 8-Ks give volumes and
+  words ("services growth will continue to outperform"), no field; the reserve and EC 8-Ks of 2018 reach the models through the prints'
+  special items.
+- **Dividends,** each from the first filing that states the declared rate: $0.25 (declared 2017-12-04; the FY2017 10-K), $0.33 (the FY2018
+  10-K), $0.40 (the FY2019 10-K), $0.44 (the FY2020 10-K). The repurchase programs reach BASE through the diluted shares.
+- **The ten fiscal years:** FY2008 leaves with the FY2018 10-K, FY2009 with the FY2019 10-K, FY2010 with the FY2020 10-K. The FY2020 10-K
+  has no five-year table ("The statement of operations data ... for the years ended December 31, 2020, 2019 and 2018 ... are presented in
+  the audited consolidated financial statements"), so its three statement years, the rest carried (`carried_from`).
+- **Durability and themes: DURABLE.** No FY2017-FY2020 10-K says "cyclical" (asserted); the "why" quotes the technology-company sentence,
+  the spending sentence (FY2017) or, from the FY2018 10-K, "Adverse economic trends in key countries in which we operate may adversely
+  affect our financial performance.", and "We compete worldwide with payment networks such as Visa, American Express, JCB, China UnionPay
+  and Discover, among others." CLOUD, ECOMMERCE, STREAMING, ENERGY_TRANSITION and EV (live 2020-01-01) are read on each vintage's words and
+  out of scope (`theme_words`): no 10-K names cloud, streaming or electric vehicles (asserted); e-commerce is a payments field in which
+  Mastercard's programs compete; the FY2019 and FY2020 10-Ks name climate change only among "major environmental events" that could
+  disrupt the business. **CRYPTO** (live 2020-10-21; its scope, "crypto / DeFi disintermediates payments networks, banks, exchanges,
+  remittance", names payments networks) joins the watch list from its live date on the 10-K in force (`crypto_quote`: "Technological changes,
+  including continuing developments of technologies in the areas of smart cards and devices, contactless and mobile payments, e-commerce,
+  cryptocurrency and block chain technology, machine learning and AI, could result in new technologies that may be superior to, or render
+  obsolete, the technologies we currently use in our programs and services."), company-acknowledged with no market read (the V encoding);
+  the FY2019 and FY2020 10-Ks name cryptocurrency only among competing forms of payment and technological changes, never a crypto offering
+  of Mastercard's own, so no factor pair is added and the theme signal stays at 2/4 (text only; 63 dates from 2020-10-23). The 2018-2019
+  vintages' words are recorded but never in force after the live date. From these vintages the builder writes the watch-list sentence by
+  date (`why_tail_builder`). No anachronism is added.
+- **Acquisitions** are in the figures as published (pro forma unused); a pending deal is text until it closes.
+
+Controls and checks (before any outcome of these dates):
+- **`retro_tool run` passes on all 209 dates, with no warning** (run in a scratch archive holding only MA, then one `retro_tool.py --archive
+  staging/retrospective index`: 209 rows added, no other row changed). A first build's year check flagged a real leak (46 warnings): the
+  FY2017 vintage's EPS note named the 2019 methodology change and the 2018 European Commission fine; the note now names only the items and
+  changes public by each vintage's date, and the dates were rebuilt before any outcome.
+- **Controls** (`controls.py MA 2018-01-01 2021-12-31`): 28 of 28 change only dates on or after their publication, 0 inert: each print's
+  quarter EPS its own 10-14 dates, each Q4 print's full-year revenue the 2 dates before its 10-K, the FY2017-FY2020 vintages 52, 52, 52
+  and 47 dates, the four dividends likewise. A further script altered the two guides and each new vintage's CRYPTO and EV words: the Q1
+  2020 range changes 9 dates from 2020-02-28 (the later 5 through the revision's text), its revision 5 from 2020-03-27, the FY2019 CRYPTO
+  words 16 dates from 2020-10-23, the FY2020 words 47 from 2021-02-12, the FY2018 EV words 6 dates from 2020-01-03; none changes an earlier
+  date, and the FY2017-FY2018 CRYPTO words and the FY2017 EV words are inert (not in force after the live dates).
+- **Scans:** `leak_scan.py` 0 hits in 96,156 (model, later token) pairs, positive control 209 of 209; `forward_refs.py` 3, all reviewed:
+  Q2 2020's 10-Q date (`gross_published`, 2020-07-31, by design) and the two guides naming the quarter they guide; `selftext.py` 1 miss in
+  933 tokens (with `--allow Ks`): Q2 2020's gross revenue, from its 10-Q of the next day (the same design). A first draft stated each Q4
+  quarter's gross revenue as a computed difference and missed 2; the note now gives the 10-K's and the 10-Q's figures.
+- **Regression:** the 522 earlier models rebuild byte-identical; the shared code is untouched but for MA's firewall plants.
+- **Firewall** (run after the build was committed, before any outcome): passes at the 25 cutoffs above (every print, vintage, guide and
+  dividend date of the range, EV's and CRYPTO's live dates and 2022-01-01), 0 files changed and no planted text (526 to 731 dates each).
+  The plants add, to the 2008-2017 set, a later next-quarter guide for every quarter guided before the cutoff and for the planted print's
+  next quarter, as a planted range and as planted words, the later vintage's planted EV words and CRYPTO words with a planted own offering,
+  and the planted print on the GAAP basis. The price caches parse after the runs.
+
+Seen in the build (method behaviour, not tuned):
+- **RICH 206, FAIR 2, CHEAP 1 of 209 dates; legacy tier AVOID 206, WATCHLIST 2, BUY 1.** By year: 2018 RICH 52; 2019 RICH 52; 2020 RICH
+  50, CHEAP 1 (2020-03-20), FAIR 2 (2020-03-27, 2020-04-03); 2021 RICH 52.
+- **The price runs far ahead of the last full year's EPS:** 36.1-48.6x in 2018 (FY16's $3.77 in January, then FY17's $4.58), 32.9-46.3x in
+  2019 (FY18's $6.49), 26.6-49.9x in 2020 (FY19's $7.94) and 40.7-61.7x in 2021 (FY20's $6.37, the pandemic year), at the 87th-100th
+  percentile of the window but in March-April 2020 (61st-90th), against a window median that rises from 22.6x to 27.4x as the 2008-2010
+  lows leave it; the price is 21-181% above the EPP floor.
+- **The March 2020 dates:** CHEAP on 2020-03-20 (26.6x FY19's $7.94, 21% above the floor, BASE +12.3% on the 9-10% guide), FAIR on
+  2020-03-27 and 2020-04-03 (BASE +18.7% on Q4 2019's 15.9% growth once the guide is revised in words), RICH again from 2020-04-09.
+- **BASE follows the latest quarter:** +20-33% in 2018 (ASC 606 and acquisitions inside the year's growth), +11-19% in 2019, +12.3% on the
+  Q1 2020 guide, then +5.9% on Q1 2020, -16.1% on Q2 2020, -11.3% on Q3 2020 and -4.0% on Q4 2020, +6.3% on Q1 2021, +38.5% on Q2 2021 and
+  +32.6% on Q3 2021 (against the pandemic quarters).
+- **BEAR is the 0% cap to 2021-01-28, then -19.8%/yr** (FY2020's GAAP $6.37 against FY2019's GAAP $7.94, which carries the equity gains);
+  BULL is the decade CAGR (+14.6-22.4%/yr) or BASE where higher, XBULL the best two-year run (+29.3-31.7%/yr, to +38.5% in 2021).
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline; no outcome consulted):
+- **GAAP EPS throughout** (FY2008 a loss, excluded; FY2009 $11.16, FY2011 $14.85, FY2012 $2.19, FY2013 $2.56, FY2015 $3.35, FY2016 $3.69,
+  FY2017 $3.65, FY2018 $5.60): 5 classes (4 RICH to FAIR, 1 FAIR to CHEAP), 9 tiers, 2020-03-13 to 2020-04-24;
+- **FY2017-FY2018 at GAAP** (the Tax Act, the Venezuela charge, the EC fine and the 2018 provisions read as recurring): the same 5 classes,
+  6 tiers: the batch's largest EPS call, all in the March-April 2020 dip;
+- FY2019-FY2020 at the company's non-GAAP figures (the equity marks out, $7.77 and $6.43): no class, 1 tier; derived without only their
+  listed one-offs ($7.88, $6.44, figures no filing prints): no class, 1 tier;
+- the special items left in the prints' operating margin and expense signal: 1 class (FAIR to CHEAP, 2020-04-03), no tier;
+- the Q1 2020 guide unused, or the 9-10% kept to the Q1 2020 print (the words revision unread): no class, no tier;
+- each Q4 print's gross revenue read from the release date (a hindsight reading the builder refuses): no class;
+- a five-year P/E window: 18 classes (14 RICH to FAIR, 2 FAIR to CHEAP, 2 RICH to CHEAP), 55 tiers, 2020-02-28 to 2021-12-03: the largest
+  call;
+- every signal at its BEAR value: 3 classes (CHEAP or FAIR to RICH, 2020-03-20 to 2020-04-03), no tier; at its XBULL value: 3 classes
+  (2020-04-03 to 2020-04-24), no tier.
+
+Judgement calls that could carry hindsight:
+- the 2017-2018 special items (the Tax Act, the Venezuela charge, the EC fine, the litigation provisions) read as one-offs, as each release
+  lists them (the 2008 call; FY2017-FY2018 at GAAP moves 5 classes);
+- the equity-investment gains and losses read as recurring, so GAAP from the Q2 2019 release while FY2017-FY2018 keep the company's
+  figures (a seam that sets BEAR at -19.8%/yr; the company's or derived figures move no class);
+- the filed Q1 2020 guide (currency-neutral, excluding acquisitions) read as BASE's next-quarter input, and its revision in words read as
+  ending it (decided here; either reading moves no class);
+- the operating-expense special items, the 2021 indirect tax matter among them, left out of the margin and expense signals (1 class);
+- the slides posted on the website, the multi-year objectives and the operating-metrics updates read as no field;
+- the signals and their 1997-2006 thresholds, chosen in 2026: their extremes move 3 classes; a five-year window moves 18;
+- DURABLE rather than CYCLICAL, the live themes but CRYPTO read as out of scope, and CRYPTO on the watch list without a factor pair (label
+  and text only);
+- the parts of the filings listed above as not read: a guide in an unread exhibit would be missed.
+
+The hindsight results are in `staging/retrospective/MA/FINDINGS.md` ("2018-2021"): hypotheses, never inputs.
+
 ## C (Citigroup Inc.): the seventy-fifth ticker, in staging, 2008-2009
 
 The C series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

@@ -2947,7 +2947,22 @@ touching either directory.
   no anachronism added; RICH 178, FAIR 30 of 208 dates; a five-year window moves 48 classes, GAAP EPS throughout 27, the signals at BEAR
   30; a first-draft text leak (the 2015 pension termination named in the FY2013-FY2014 vintages' note) was flagged by `retro_tool run`'s
   year warning and fixed before any outcome; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
-  "MA 2014-2017").
+  "MA 2014-2017"). From 2018 (a full-data batch, `gen_ma_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the FY2017-FY2020 10-Ks are four more vintages (the
+  FY2020 10-K's three statement years, the rest carried); EPS at the company's figure excluding the special items each Q4 release lists,
+  as decided in 2008, while that figure removes only one-offs (FY17 $4.58 without the Tax Act, the Venezuela charge and a provision; FY18
+  $6.49 without the litigation provisions, the $654M EC fine among them; GAAP $3.65, $5.60), and GAAP from the Q2 2019 release, whose
+  non-GAAP methodology also removes the recurring equity-investment marks (FY19 $7.94, FY20 $6.37; the prints' `eps_basis`; a seam that
+  sets BEAR at -19.8%/yr from 2021-01-29); the operating-expense special items still leave the margin and expense signals; ASC 606 from
+  2018 without restating 2017 (a seam); each Q4 print's net-to-gross signal n/r until its 10-K (`gross_later`); new: the 8-K of
+  2020-02-24's Q1 2020 net revenue growth of 9-10% (currency-neutral, excluding acquisitions) is BASE's next-quarter input (`guides` with
+  a `quarter`), its revision in words by the 8-K of 2020-03-24 (with the 2020 outlook suspended) ends it; the posted slides, the 2022-2024
+  objectives and the 2020 operating-metrics 8-Ks no field; dividends $0.25 to $0.44 from the 10-Ks; DURABLE; EV joins the themes read as
+  out of scope and CRYPTO (scoped to payments networks) is on the watch list from its live date on the 10-Ks' technological-change
+  sentence (`crypto_quote`, the V encoding, no factor pair: no own offering named); RICH 206, FAIR 2, CHEAP 1 of 209 dates (the
+  non-RICH all in March-April 2020); a five-year window moves 18 classes, FY2017-FY2018 at GAAP 5; a first-draft text leak (the 2019
+  methodology change and the EC fine in the FY2017 vintage's note) was flagged by `retro_tool run`'s year warning and fixed before any
+  outcome; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "MA 2018-2021").
   C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the WFC bank machinery
   (`build_c.py`, `c_engine.py.tmpl`, `retro/generators/c/`); C is the series key, matched as such, never as a bare letter; Yahoo's series is
