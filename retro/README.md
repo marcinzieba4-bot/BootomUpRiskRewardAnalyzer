@@ -58442,7 +58442,10 @@ Controls and checks (before any outcome):
 - **Leak scan:** 0 hits in 94,931 (model, later token) pairs; the latest print in force shows a token of its own in 208 of 208 models.
   **Forward references:** 0 in 66 dated facts. **Self-text scan:** 0 misses in 803 tokens. **Verbatim:** 352/352.
 - **`retro_tool run` passes on all 208 dates, with no warning.**
-- **Firewall:** run after the build, validation outputs and this section were committed, before any outcome (the result follows).
+- **Firewall** (run after the build, validation outputs and this section were committed, before any outcome): it passes at all 32
+  cutoffs in the command above (2014-01-06, every print, restatement, vintage and dividend date of the range, the three themes' live dates,
+  and 2018-01-01: 314 to 522 dates each), 0 files changed and no planted text, on its first run; its last cutoff rebuilds every C model
+  byte for byte.
 
 Seen in the build (method behaviour, not tuned). The P/E window is the ten years to AS_OF less the 2008-2009 days, on the post-split
 basis (2007's prices against FY07's $5.30 and the 2010-2017 prices against $2.20-$5.42; median 11.6-13.2x):
