@@ -59236,8 +59236,10 @@ Controls and checks (before any outcome):
 - **`retro_tool run` passes on all 258 dates.** Its 258 warnings are numbers that look like years: the diluted share counts of 2,049.4
   million (FY2021) and 2,099.0 million (FY2020) in the share history (one warning per date) and, on 13 dates of 2024, the revenue estimate's
   digits (77.2066).
-- **Firewall** (run after the build, validation outputs and this section were committed, before any outcome): to be run at the 33 cutoffs
-  in the command above; the result follows in the next commit.
+- **Firewall** (run after the build, validation outputs and this section were committed, before any outcome): it passes at all 33
+  cutoffs in the command above (2022-01-01, every print, vintage and dividend date of the range, the GENAI and GLP1 live dates, and
+  2026-12-12: 731 to 989 dates each), 0 files changed and no planted text, on its first run; its last cutoff rebuilds every C model byte
+  for byte.
 
 Seen in the build (method behaviour, not tuned). The P/E window is the ten years to AS_OF (median 9.5-11.1x):
 - **RICH 152, CHEAP 104, FAIR 2; legacy tier AVOID 152, BUY 97, ACCUMULATE 7, WATCHLIST 2.** RICH on 2022-01-07 (FY20's $4.73 at
