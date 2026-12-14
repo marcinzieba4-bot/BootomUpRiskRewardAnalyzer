@@ -163,6 +163,174 @@
    "title": "KKR & Co. L.P. press release 'KKR & Co. L.P. Now Trading on NYSE' (Form 8-K, Exhibit 99.1)",
    "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465910038689/a10-14121_1ex99d1",
    "supports": "the listing of the common units on the New York Stock Exchange on 2010-07-15"
+  },
+  "KK4": {
+   "published": "2014-02-24",
+   "filed": "2014-02-24 06:19 ET (before the open)",
+   "accession": "0001047469-14-001189",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm",
+   "supports": "Item 6 selected financial data 2009-2013 (fees, net income attributable to KKR & Co. L.P., diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  "KK5": {
+   "published": "2015-03-02",
+   "filed": "2015-02-27 17:07 ET (after the close)",
+   "accession": "0001047469-15-001418",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000104746915001418/a2223180z10-k.htm",
+   "supports": "Item 6 selected financial data 2010-2014 (fees, net income attributable to KKR & Co. L.P., diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  "KK6": {
+   "published": "2016-02-29",
+   "filed": "2016-02-26 17:20 ET (after the close)",
+   "accession": "0001404912-16-000009",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491216000009/kkr-2015123110xk.htm",
+   "supports": "Item 6 selected financial data 2011-2015 (fees, net income attributable to KKR & Co. L.P., diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  "KK7": {
+   "published": "2017-02-27",
+   "filed": "2017-02-24 16:33 ET (after the close)",
+   "accession": "0001404912-17-000005",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491217000005/kkr-2016123110xk.htm",
+   "supports": "Item 6 selected financial data 2012-2016 (fees, net income attributable to KKR & Co. L.P. common unitholders, diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  "KK40": {
+   "published": "2014-02-06",
+   "filed": "2014-02-06 08:03 ET (before the open)",
+   "accession": "0001157523-14-000459",
+   "title": "KKR & Co. L.P. Q4 2013 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752314000459/a50798318_ex991.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK41": {
+   "published": "2014-04-24",
+   "filed": "2014-04-24 08:03 ET (before the open)",
+   "accession": "0001157523-14-001544",
+   "title": "KKR & Co. L.P. Q1 2014 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752314001544/a50849835-ex991.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK42": {
+   "published": "2014-07-24",
+   "filed": "2014-07-24 08:04 ET (before the open)",
+   "accession": "0001157523-14-002963",
+   "title": "KKR & Co. L.P. Q2 2014 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752314002963/a50911386ex99_1.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK43": {
+   "published": "2014-10-23",
+   "filed": "2014-10-23 08:04 ET (before the open)",
+   "accession": "0001157523-14-004033",
+   "title": "KKR & Co. L.P. Q3 2014 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752314004033/a50967967ex99_1.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK44": {
+   "published": "2015-02-10",
+   "filed": "2015-02-10 08:03 ET (before the open)",
+   "accession": "0001157523-15-000486",
+   "title": "KKR & Co. L.P. Q4 2014 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752315000486/a51036546_ex991.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK45": {
+   "published": "2015-04-23",
+   "filed": "2015-04-23 08:04 ET (before the open)",
+   "accession": "0001157523-15-001270",
+   "title": "KKR & Co. L.P. Q1 2015 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752315001270/a51085664ex99_1.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK46": {
+   "published": "2015-07-23",
+   "filed": "2015-07-23 07:03 ET (before the open)",
+   "accession": "0001157523-15-002466",
+   "title": "KKR & Co. L.P. Q2 2015 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752315002466/a51147487ex99_1.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK47": {
+   "published": "2015-10-28",
+   "filed": "2015-10-27 16:17 ET (after the close)",
+   "accession": "0001157523-15-003454",
+   "title": "KKR & Co. L.P. Q3 2015 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752315003454/a51209752ex99_1.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK48": {
+   "published": "2016-02-11",
+   "filed": "2016-02-11 06:47 ET (before the open)",
+   "accession": "0001157523-16-004551",
+   "title": "KKR & Co. L.P. Q4 2015 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752316004551/a51277524ex99_1.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK49": {
+   "published": "2016-04-25",
+   "filed": "2016-04-25 06:31 ET (before the open)",
+   "accession": "0001157523-16-005194",
+   "title": "KKR & Co. L.P. Q1 2016 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752316005194/a51326820_ex991.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK50": {
+   "published": "2016-07-26",
+   "filed": "2016-07-25 21:27 ET (after the close)",
+   "accession": "0001404912-16-000015",
+   "title": "KKR & Co. L.P. Q2 2016 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491216000015/q216earningsrelease.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK51": {
+   "published": "2016-10-25",
+   "filed": "2016-10-24 20:29 ET (after the close)",
+   "accession": "0001404912-16-000019",
+   "title": "KKR & Co. L.P. Q3 2016 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491216000019/q316earningsrelease.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK52": {
+   "published": "2017-02-09",
+   "filed": "2017-02-08 21:06 ET (after the close)",
+   "accession": "0001404912-17-000002",
+   "title": "KKR & Co. L.P. Q4 2016 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491217000002/q416earningsrelease.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK53": {
+   "published": "2017-04-27",
+   "filed": "2017-04-26 20:26 ET (after the close)",
+   "accession": "0001404912-17-000008",
+   "title": "KKR & Co. L.P. Q1 2017 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491217000008/q117earningsrelease.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK54": {
+   "published": "2017-07-27",
+   "filed": "2017-07-26 20:46 ET (after the close)",
+   "accession": "0001404912-17-000012",
+   "title": "KKR & Co. L.P. Q2 2017 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491217000012/q217earningsrelease.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK55": {
+   "published": "2017-10-26",
+   "filed": "2017-10-26 06:50 ET (before the open)",
+   "accession": "0001404912-17-000018",
+   "title": "KKR & Co. L.P. Q3 2017 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491217000018/q317earningsrelease.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  "KK56": {
+   "published": "2015-10-28",
+   "filed": "2015-10-27 16:17 ET (after the close)",
+   "accession": "0001157523-15-003454",
+   "title": "KKR & Co. L.P. current report on Form 8-K of 2015-10-27 (Item 8.01, beside the Q3 2015 release)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752315003454/a51209752.htm",
+   "supports": "the authorization of a program to repurchase up to $500 million of common units"
   }
  },
  "history_vintages": [
@@ -353,6 +521,235 @@
     "Our earnings and cash flow are highly variable due to the nature of our business and we do not intend to provide earnings guidance, each of which may cause the value of interests in our business to be volatile."
    ],
    "no_cyclical": "the FY2012 10-K uses 'cyclical' once, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'), not for its business (asserted)"
+  },
+  {
+   "source": "KK4",
+   "published": "2014-02-24",
+   "kind": "FY2013 10-K",
+   "fy_label": "FY13",
+   "periods": {
+    "2013": {
+     "revenue_k": 762546.0,
+     "ni_k": 691226.0,
+     "eps_gaap": 2.3,
+     "diluted_units_m": 300.25409
+    },
+    "2012": {
+     "revenue_k": 568442.0,
+     "ni_k": 560836.0,
+     "eps_gaap": 2.21,
+     "diluted_units_m": 254.09316
+    },
+    "2011": {
+     "revenue_k": 723620.0,
+     "ni_k": 1921.0,
+     "eps_gaap": 0.01,
+     "diluted_units_m": 222.519174
+    },
+    "2010": {
+     "revenue_k": 435386.0,
+     "ni_k": 333178.0,
+     "eps_gaap": 1.62,
+     "diluted_units_m": 206.039244
+    },
+    "2009": {
+     "revenue_k": 331271.0,
+     "ni_k": 849685.0,
+     "eps_gaap": null,
+     "diluted_units_m": null
+    }
+   },
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit; the units date from the Transactions of 2009-10-01, so 2009 is the period from October 1 to December 31 ($(0.38)), not a year",
+   "revenue_note": "fees, the first line of the statement of operations (Item 6, 2009-2013)",
+   "shares_note": "diluted weighted average common units (the KKR Holdings units are excluded)",
+   "durability_quotes": [
+    "Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.",
+    "Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds and other investment vehicles and our principal assets and the fees earned from our businesses.",
+    "Our earnings and cash flow are highly variable due to the nature of our business and we do not intend to provide earnings guidance, each of which may cause the value of interests in our business to be volatile."
+   ],
+   "no_cyclical": "the FY2013 10-K uses 'cyclical' once, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'), not for its business (asserted)",
+   "theme_reads": {
+    "ECOMMERCE": "its scope names physical retail and distribution, not an asset manager, and the FY2013 10-K does not use the words 'e-commerce' or 'online retail' (asserted)",
+    "STREAMING": "its scope names linear TV networks and pay-TV bundles, not an asset manager, and the FY2013 10-K does not use the words 'streaming' or 'cord-cutting' (asserted)",
+    "ENERGY_TRANSITION": "in scope, as KKR's energy funds and balance sheet hold oil and natural gas properties ('Failure of such operators to comply with applicable laws, rules and regulations could result in liabilities to us, reduce the value of our interest in the oil and natural gas properties, adversely affect our cash flows and results of operations.' 'Furthermore, as we make additional investments in oil and gas companies and assets, the value of our portfolio may become increasingly sensitive to oil and gas prices.'), but the FY2013 10-K names no climate change, greenhouse gas, carbon or decarbonisation (asserted), so no dated evidence puts it on the watch list (the PEP and MNST GLP1 rule, text only)"
+   }
+  },
+  {
+   "source": "KK5",
+   "published": "2015-03-02",
+   "kind": "FY2014 10-K",
+   "fy_label": "FY14",
+   "periods": {
+    "2014": {
+     "revenue_k": 1110008.0,
+     "ni_k": 477611.0,
+     "eps_gaap": 1.16,
+     "diluted_units_m": 412.049275
+    },
+    "2013": {
+     "revenue_k": 762546.0,
+     "ni_k": 691226.0,
+     "eps_gaap": 2.3,
+     "diluted_units_m": 300.25409
+    },
+    "2012": {
+     "revenue_k": 568442.0,
+     "ni_k": 560836.0,
+     "eps_gaap": 2.21,
+     "diluted_units_m": 254.09316
+    },
+    "2011": {
+     "revenue_k": 723620.0,
+     "ni_k": 1921.0,
+     "eps_gaap": 0.01,
+     "diluted_units_m": 222.519174
+    },
+    "2010": {
+     "revenue_k": 435386.0,
+     "ni_k": 333178.0,
+     "eps_gaap": 1.62,
+     "diluted_units_m": 206.039244
+    }
+   },
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "revenue_note": "fees and other, the first line of the statement of operations (Item 6, 2010-2014)",
+   "shares_note": "diluted weighted average common units (the KKR Holdings units are excluded)",
+   "durability_quotes": [
+    "Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.",
+    "Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds and other investment vehicles and our balance sheet assets and the fees earned from our businesses.",
+    "Our earnings and cash flow are highly variable due to the nature of our business and we do not intend to provide earnings guidance, each of which may cause the value of interests in our business to be volatile."
+   ],
+   "no_cyclical": "the FY2014 10-K uses 'cyclical' once, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'), not for its business (asserted)",
+   "theme_reads": {
+    "ECOMMERCE": "its scope names physical retail and distribution, not an asset manager, and the FY2014 10-K does not use the words 'e-commerce' or 'online retail' (asserted)",
+    "STREAMING": "its scope names linear TV networks and pay-TV bundles, not an asset manager, and the FY2014 10-K does not use the words 'streaming' or 'cord-cutting' (asserted)",
+    "ENERGY_TRANSITION": "in scope, as KKR's energy funds and balance sheet hold oil and natural gas properties ('Failure of such operators to comply with applicable laws, rules and regulations could result in liabilities to us, reduce the value of our interest in the oil and natural gas properties, adversely affect our cash flows and results of operations.' 'As we make additional investments in oil and gas companies and assets, the value of our portfolio and the investment income we realize may become increasingly sensitive to oil and gas prices.'), but the FY2014 10-K names no climate change, greenhouse gas, carbon or decarbonisation (asserted), so no dated evidence puts it on the watch list (the PEP and MNST GLP1 rule, text only)"
+   }
+  },
+  {
+   "source": "KK6",
+   "published": "2016-02-29",
+   "kind": "FY2015 10-K",
+   "fy_label": "FY15",
+   "periods": {
+    "2015": {
+     "revenue_k": 1043768.0,
+     "ni_k": 488482.0,
+     "eps_gaap": 1.01,
+     "diluted_units_m": 482.699194
+    },
+    "2014": {
+     "revenue_k": 1110008.0,
+     "ni_k": 477611.0,
+     "eps_gaap": 1.16,
+     "diluted_units_m": 412.049275
+    },
+    "2013": {
+     "revenue_k": 762546.0,
+     "ni_k": 691226.0,
+     "eps_gaap": 2.3,
+     "diluted_units_m": 300.25409
+    },
+    "2012": {
+     "revenue_k": 568442.0,
+     "ni_k": 560836.0,
+     "eps_gaap": 2.21,
+     "diluted_units_m": 254.09316
+    },
+    "2011": {
+     "revenue_k": 723620.0,
+     "ni_k": 1921.0,
+     "eps_gaap": 0.01,
+     "diluted_units_m": 222.519174
+    },
+    "2010": {
+     "revenue_k": 435386.0,
+     "ni_k": 333178.0,
+     "eps_gaap": 1.62,
+     "diluted_units_m": 206.039244,
+     "carried_from": "KK5"
+    }
+   },
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "revenue_note": "fees and other, the first line of the statement of operations (Item 6, 2011-2015, the earlier years from the vintage that last printed them)",
+   "shares_note": "diluted weighted average common units (the KKR Holdings units are excluded)",
+   "durability_quotes": [
+    "Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.",
+    "Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds, other investment vehicles and our principal assets and the fees earned from our businesses.",
+    "Our earnings and cash flow are highly variable due to the nature of our business and we do not intend to provide earnings guidance, each of which may cause the value of interests in our business to be volatile."
+   ],
+   "no_cyclical": "the FY2015 10-K uses 'cyclical' twice, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated') and for the credit markets ('Additionally, credit spreads in the lowest rated high yield bonds have increased from cyclical lows in 2014, and financing sources particularly in the U.S., are exercising caution in providing new credits.'), not for its business (asserted)",
+   "theme_reads": {
+    "ECOMMERCE": "its scope names physical retail and distribution, not an asset manager, and the FY2015 10-K does not use the words 'e-commerce' or 'online retail' (asserted)",
+    "STREAMING": "its scope names linear TV networks and pay-TV bundles, not an asset manager, and the FY2015 10-K does not use the words 'streaming' or 'cord-cutting' (asserted)",
+    "ENERGY_TRANSITION": "in scope, as KKR's energy funds and balance sheet hold oil and natural gas properties ('Failure of such operators to comply with applicable laws, rules and regulations could result in liabilities to us, reduce the value of our interest in the oil and natural gas properties, adversely affect our cash flows and results of operations.' 'As we make additional investments in oil and gas companies and assets, the value of our portfolio and the investment income we realize may become increasingly sensitive to oil and gas prices.'), but the FY2015 10-K names no climate change, greenhouse gas, carbon or decarbonisation (asserted), so no dated evidence puts it on the watch list (the PEP and MNST GLP1 rule, text only)"
+   }
+  },
+  {
+   "source": "KK7",
+   "published": "2017-02-27",
+   "kind": "FY2016 10-K",
+   "fy_label": "FY16",
+   "periods": {
+    "2016": {
+     "revenue_k": 1908093.0,
+     "ni_k": 287072.0,
+     "eps_gaap": 0.59,
+     "diluted_units_m": 483.431048
+    },
+    "2015": {
+     "revenue_k": 1043768.0,
+     "ni_k": 488482.0,
+     "eps_gaap": 1.01,
+     "diluted_units_m": 482.699194
+    },
+    "2014": {
+     "revenue_k": 1110008.0,
+     "ni_k": 477611.0,
+     "eps_gaap": 1.16,
+     "diluted_units_m": 412.049275
+    },
+    "2013": {
+     "revenue_k": 762546.0,
+     "ni_k": 691226.0,
+     "eps_gaap": 2.3,
+     "diluted_units_m": 300.25409
+    },
+    "2012": {
+     "revenue_k": 568442.0,
+     "ni_k": 560836.0,
+     "eps_gaap": 2.21,
+     "diluted_units_m": 254.09316
+    },
+    "2011": {
+     "revenue_k": 723620.0,
+     "ni_k": 1921.0,
+     "eps_gaap": 0.01,
+     "diluted_units_m": 222.519174,
+     "carried_from": "KK6"
+    },
+    "2010": {
+     "revenue_k": 435386.0,
+     "ni_k": 333178.0,
+     "eps_gaap": 1.62,
+     "diluted_units_m": 206.039244,
+     "carried_from": "KK5"
+    }
+   },
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. common unitholders per common unit (after the Series A and Series B preferred unit distributions, from 2016)",
+   "revenue_note": "fees and other, the first line of the statement of operations (Item 6, 2012-2016, the earlier years from the vintage that last printed them, from 2016 after the deconsolidation of most investment funds (ASU 2015-02), earlier years not restated)",
+   "shares_note": "diluted weighted average common units (the KKR Holdings units are excluded)",
+   "durability_quotes": [
+    "Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.",
+    "Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds, other investment vehicles and our balance sheet assets and the fees earned from our businesses.",
+    "Our earnings and cash flow are highly variable due to the nature of our business and we do not intend to provide earnings guidance, each of which may cause the value of interests in our business to be volatile."
+   ],
+   "no_cyclical": "the FY2016 10-K uses 'cyclical' once, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'), not for its business (asserted)",
+   "theme_reads": {
+    "ECOMMERCE": "its scope names physical retail and distribution, not an asset manager, and the FY2016 10-K does not use the words 'e-commerce' or 'online retail' (asserted)",
+    "STREAMING": "its scope names linear TV networks and pay-TV bundles, not an asset manager, and the FY2016 10-K does not use the words 'streaming' or 'cord-cutting' (asserted)",
+    "ENERGY_TRANSITION": "in scope, as KKR's energy funds and balance sheet hold oil and natural gas properties ('Failure of such operators to comply with applicable laws, rules and regulations could result in liabilities to us, reduce the value of our interest in the oil and natural gas properties, adversely affect our cash flows and results of operations.' 'Given our investments in oil and gas companies and assets, the value of this portfolio and the investment income we realize is sensitive to oil and gas prices.'), but the FY2016 10-K names no climate change, greenhouse gas, carbon or decarbonisation (asserted), so no dated evidence puts it on the watch list (the PEP and MNST GLP1 rule, text only)"
+   }
   }
  ],
  "prints": [
@@ -926,6 +1323,788 @@
    "fre_margin_bp": -306.6,
    "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
    "next_print": "the Q4 2013 earnings release"
+  },
+  {
+   "quarter": "Q4 2013",
+   "fy": 2013,
+   "q": 4,
+   "published": "2014-02-06",
+   "source": "KK40",
+   "release": "2014-02-06",
+   "release_time": "2014-02-06 08:03 ET (before the open)",
+   "raw": {
+    "fees_k": 224902.0,
+    "fees_prior_k": 177621.0,
+    "ni_k": 277913.0,
+    "ni_prior_k": 96728.0,
+    "eps_q": 0.89,
+    "eps_q_prior": 0.36,
+    "dil_units": 312340336.0,
+    "sfees_k": 295684.0,
+    "sfees_prior_k": 228542.0,
+    "fre_k": 120133.0,
+    "fre_prior_k": 85979.0,
+    "aum_k": 94320300.0,
+    "aum_prior_k": 75527500.0,
+    "fpaum_k": 77397500.0,
+    "fpaum_prior_k": 60846000.0
+   },
+   "fees_b": 0.2249,
+   "fees_pct": 26.6,
+   "aum_b": 94.3203,
+   "aum_pct": 24.9,
+   "fpaum_pct": 27.2,
+   "fre_pct": 39.7,
+   "fre_margin": 40.63,
+   "fre_margin_bp": 300.8,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "next_print": "the Q1 2014 earnings release",
+   "labels": {
+    "fees": "Fees",
+    "sfees": "Total fees",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P."
+   },
+   "fy_actual": {
+    "fy": 2013,
+    "eps_gaap": 2.3,
+    "revenue_k": 762546.0,
+    "ni_k": 691226.0,
+    "diluted_units_m": 300.25409,
+    "segment_fees": [
+     [
+      "Private Markets",
+      593219.0
+     ],
+     [
+      "Public Markets",
+      288857.0
+     ],
+     [
+      "Capital Markets and Principal Activities",
+      146254.0
+     ]
+    ],
+    "headline": "GAAP results for the quarter and year ended December 31, 2013 included net income attributable to KKR & Co. L.P. of $277.9 million and $691.2 million, respectively, and net income attributable to KKR & Co. L.P. per common unit of $0.89 and $2.30, respectively, on a diluted basis."
+   }
+  },
+  {
+   "quarter": "Q1 2014",
+   "fy": 2014,
+   "q": 1,
+   "published": "2014-04-24",
+   "source": "KK41",
+   "release": "2014-04-24",
+   "release_time": "2014-04-24 08:03 ET (before the open)",
+   "raw": {
+    "fees_k": 302926.0,
+    "fees_prior_k": 151240.0,
+    "ni_k": 210041.0,
+    "ni_prior_k": 193439.0,
+    "eps_q": 0.65,
+    "eps_q_prior": 0.69,
+    "dil_units": 325104229.0,
+    "sfees_k": 327623.0,
+    "sfees_prior_k": 221114.0,
+    "fre_k": 151718.0,
+    "fre_prior_k": 88000.0,
+    "aum_k": 102277500.0,
+    "aum_prior_k": 78253400.0,
+    "fpaum_k": 83611600.0,
+    "fpaum_prior_k": 62454100.0
+   },
+   "fees_b": 0.3029,
+   "fees_pct": 100.3,
+   "aum_b": 102.2775,
+   "aum_pct": 30.7,
+   "fpaum_pct": 33.9,
+   "fre_pct": 72.4,
+   "fre_margin": 46.31,
+   "fre_margin_bp": 651.0,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "next_print": "the Q2 2014 earnings release",
+   "labels": {
+    "fees": "Fees",
+    "sfees": "Total fees",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P."
+   }
+  },
+  {
+   "quarter": "Q2 2014",
+   "fy": 2014,
+   "q": 2,
+   "published": "2014-07-24",
+   "source": "KK42",
+   "release": "2014-07-24",
+   "release_time": "2014-07-24 08:04 ET (before the open)",
+   "raw": {
+    "fees_k": 249370.0,
+    "fees_prior_k": 166376.0,
+    "ni_k": 178215.0,
+    "ni_prior_k": 15134.0,
+    "eps_q": 0.43,
+    "eps_q_prior": 0.05,
+    "dil_units": 410179838.0,
+    "sfees_k": 242759.0,
+    "sfees_prior_k": 221117.0,
+    "fre_k": 93725.0,
+    "fre_prior_k": 98177.0,
+    "aum_k": 97957900.0,
+    "aum_prior_k": 83500900.0,
+    "fpaum_k": 79656300.0,
+    "fpaum_prior_k": 67956400.0
+   },
+   "fees_b": 0.2494,
+   "fees_pct": 49.9,
+   "aum_b": 97.9579,
+   "aum_pct": 17.3,
+   "fpaum_pct": 17.2,
+   "fre_pct": -4.5,
+   "fre_margin": 38.61,
+   "fre_margin_bp": -579.2,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "next_print": "the Q3 2014 earnings release",
+   "labels": {
+    "fees": "Fees",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P."
+   },
+   "recast": [
+    "segment fees"
+   ]
+  },
+  {
+   "quarter": "Q3 2014",
+   "fy": 2014,
+   "q": 3,
+   "published": "2014-10-23",
+   "source": "KK43",
+   "release": "2014-10-23",
+   "release_time": "2014-10-23 08:04 ET (before the open)",
+   "raw": {
+    "fees_k": 344768.0,
+    "fees_prior_k": 220028.0,
+    "ni_k": 89938.0,
+    "ni_prior_k": 204740.0,
+    "eps_q": 0.2,
+    "eps_q_prior": 0.66,
+    "dil_units": 452019742.0,
+    "sfees_k": 301114.0,
+    "sfees_prior_k": 273600.0,
+    "fre_k": 125603.0,
+    "fre_prior_k": 106038.0,
+    "aum_k": 96149900.0,
+    "aum_prior_k": 90169200.0,
+    "fpaum_k": 81356700.0,
+    "fpaum_prior_k": 73611900.0
+   },
+   "fees_b": 0.3448,
+   "fees_pct": 56.7,
+   "aum_b": 96.1499,
+   "aum_pct": 6.6,
+   "fpaum_pct": 10.5,
+   "fre_pct": 18.4,
+   "fre_margin": 41.71,
+   "fre_margin_bp": 295.6,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "next_print": "the Q4 2014 earnings release",
+   "labels": {
+    "fees": "Fees",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P."
+   },
+   "recast": [
+    "segment fees"
+   ]
+  },
+  {
+   "quarter": "Q4 2014",
+   "fy": 2014,
+   "q": 4,
+   "published": "2015-02-10",
+   "source": "KK44",
+   "release": "2015-02-10",
+   "release_time": "2015-02-10 08:03 ET (before the open)",
+   "raw": {
+    "fees_k": 212944.0,
+    "fees_prior_k": 224902.0,
+    "ni_k": -583.0,
+    "ni_prior_k": 277913.0,
+    "eps_q": 0.0,
+    "eps_q_prior": 0.89,
+    "dil_units": 458982859.0,
+    "sfees_k": 244366.0,
+    "sfees_prior_k": 258989.0,
+    "fre_k": 89043.0,
+    "fre_prior_k": 120133.0,
+    "aum_k": 98612500.0,
+    "aum_prior_k": 94320300.0,
+    "fpaum_k": 83046400.0,
+    "fpaum_prior_k": 77397500.0
+   },
+   "fees_b": 0.2129,
+   "fees_pct": -5.3,
+   "aum_b": 98.6125,
+   "aum_pct": 4.5,
+   "fpaum_pct": 7.3,
+   "fre_pct": -25.9,
+   "fre_margin": 36.44,
+   "fre_margin_bp": -994.7,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "next_print": "the Q1 2015 earnings release",
+   "labels": {
+    "fees": "Fees",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P."
+   },
+   "recast": [
+    "segment fees"
+   ],
+   "fy_actual": {
+    "fy": 2014,
+    "eps_gaap": 1.16,
+    "revenue_k": 1110008.0,
+    "ni_k": 477611.0,
+    "diluted_units_m": 412.049275,
+    "segment_fees": [
+     [
+      "Private Markets",
+      604302.0
+     ],
+     [
+      "Public Markets",
+      276621.0
+     ],
+     [
+      "Capital Markets and Other",
+      217920.0
+     ]
+    ],
+    "headline": "GAAP net income (loss) for the quarter and year ended December 31, 2014, included net income (loss) attributable to KKR & Co. L.P. of ($0.6) million and $477.6 million, respectively, and net income (loss) attributable to KKR & Co. L.P. per common unit of $0.00 and $1.16, respectively, on a diluted basis."
+   }
+  },
+  {
+   "quarter": "Q1 2015",
+   "fy": 2015,
+   "q": 1,
+   "published": "2015-04-23",
+   "source": "KK45",
+   "release": "2015-04-23",
+   "release_time": "2015-04-23 08:04 ET (before the open)",
+   "raw": {
+    "fees_k": 291345.0,
+    "fees_prior_k": 302926.0,
+    "ni_k": 270507.0,
+    "ni_prior_k": 210041.0,
+    "eps_q": 0.57,
+    "eps_q_prior": 0.65,
+    "dil_units": 472225344.0,
+    "sfees_k": 294410.0,
+    "sfees_prior_k": 310604.0,
+    "fre_k": 117306.0,
+    "fre_prior_k": 151718.0,
+    "aum_k": 99128000.0,
+    "aum_prior_k": 102277500.0,
+    "fpaum_k": 82884500.0,
+    "fpaum_prior_k": 83611600.0
+   },
+   "fees_b": 0.2913,
+   "fees_pct": -3.8,
+   "aum_b": 99.128,
+   "aum_pct": -3.1,
+   "fpaum_pct": -0.9,
+   "fre_pct": -22.7,
+   "fre_margin": 39.84,
+   "fre_margin_bp": -900.2,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "next_print": "the Q2 2015 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P."
+   },
+   "recast": [
+    "segment fees"
+   ]
+  },
+  {
+   "quarter": "Q2 2015",
+   "fy": 2015,
+   "q": 2,
+   "published": "2015-07-23",
+   "source": "KK46",
+   "release": "2015-07-23",
+   "release_time": "2015-07-23 07:03 ET (before the open)",
+   "raw": {
+    "fees_k": 255874.0,
+    "fees_prior_k": 249370.0,
+    "ni_k": 376306.0,
+    "ni_prior_k": 178215.0,
+    "eps_q": 0.78,
+    "eps_q_prior": 0.43,
+    "dil_units": 482651491.0,
+    "sfees_k": 265607.0,
+    "sfees_prior_k": 242759.0,
+    "fre_k": 105541.0,
+    "fre_prior_k": 93725.0,
+    "aum_k": 101569600.0,
+    "aum_prior_k": 97957900.0,
+    "fpaum_k": 83732800.0,
+    "fpaum_prior_k": 79656300.0
+   },
+   "fees_b": 0.2559,
+   "fees_pct": 2.6,
+   "aum_b": 101.5696,
+   "aum_pct": 3.7,
+   "fpaum_pct": 5.1,
+   "fre_pct": 12.6,
+   "fre_margin": 39.74,
+   "fre_margin_bp": 112.8,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "next_print": "the Q3 2015 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P."
+   }
+  },
+  {
+   "quarter": "Q3 2015",
+   "fy": 2015,
+   "q": 3,
+   "published": "2015-10-28",
+   "source": "KK47",
+   "release": "2015-10-28",
+   "release_time": "2015-10-27 16:17 ET (after the close)",
+   "raw": {
+    "fees_k": 188626.0,
+    "fees_prior_k": 344768.0,
+    "ni_k": -190588.0,
+    "ni_prior_k": 89938.0,
+    "eps_q": -0.42,
+    "eps_q_prior": 0.2,
+    "dil_units": 452165697.0,
+    "sfees_k": 244888.0,
+    "sfees_prior_k": 301114.0,
+    "fre_k": 89934.0,
+    "fre_prior_k": 125603.0,
+    "aum_k": 98708500.0,
+    "aum_prior_k": 96149900.0,
+    "fpaum_k": 82889000.0,
+    "fpaum_prior_k": 81356700.0
+   },
+   "fees_b": 0.1886,
+   "fees_pct": -45.3,
+   "aum_b": 98.7085,
+   "aum_pct": 2.7,
+   "fpaum_pct": 1.9,
+   "fre_pct": -28.4,
+   "fre_margin": 36.72,
+   "fre_margin_bp": -498.8,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "next_print": "the Q4 2015 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P."
+   }
+  },
+  {
+   "quarter": "Q4 2015",
+   "fy": 2015,
+   "q": 4,
+   "published": "2016-02-11",
+   "source": "KK48",
+   "release": "2016-02-11",
+   "release_time": "2016-02-11 06:47 ET (before the open)",
+   "raw": {
+    "fees_k": 307923.0,
+    "fees_prior_k": 212944.0,
+    "ni_k": 32257.0,
+    "ni_prior_k": -583.0,
+    "eps_q": 0.07,
+    "eps_q_prior": 0.0,
+    "dil_units": 489704787.0,
+    "sfees_k": 337145.0,
+    "sfees_prior_k": 244366.0,
+    "fre_k": 180848.0,
+    "fre_prior_k": 126416.0,
+    "aum_k": 119544300.0,
+    "aum_prior_k": 107119300.0,
+    "fpaum_k": 91720500.0,
+    "fpaum_prior_k": 85857200.0
+   },
+   "fees_b": 0.3079,
+   "fees_pct": 44.6,
+   "aum_b": 119.5443,
+   "aum_pct": 11.6,
+   "fpaum_pct": 6.8,
+   "fre_pct": 43.1,
+   "fre_margin": 53.64,
+   "fre_margin_bp": 190.9,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "next_print": "the Q1 2016 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P."
+   },
+   "recast": [
+    "fee related earnings",
+    "AUM",
+    "FPAUM"
+   ],
+   "fy_actual": {
+    "fy": 2015,
+    "eps_gaap": 1.01,
+    "revenue_k": 1043768.0,
+    "ni_k": 488482.0,
+    "diluted_units_m": 482.699194,
+    "segment_fees": [
+     [
+      "Private Markets",
+      679845.0
+     ],
+     [
+      "Public Markets",
+      270735.0
+     ],
+     [
+      "Capital Markets",
+      191470.0
+     ]
+    ],
+    "headline": "GAAP net income (loss) for the quarter and year ended December 31, 2015, included net income (loss) attributable to KKR & Co. L.P. of $32.3 million and $488.5 million, respectively, and net income (loss) attributable to KKR & Co. L.P. per common unit of $0.07 and $1.01, respectively, on a diluted basis.",
+    "one_off_test": {
+     "quote": "The increase was principally attributable to (i) a non-recurring increase in monitoring fees in our Private Markets segment, which increased segment revenues by $55.5 million net of associated fee credits, (ii) an increase in transaction fees primarily reflecting larger transaction sizes in both our Private Markets segment and Capital Markets segment and (iii) higher performance income from increased carried interest primarily reflecting more favorable performance in our carry earning Private Markets funds.",
+     "item_m": 55.5,
+     "ni_m": 488.5,
+     "why": "the $55.5 million of segment monitoring fees (net of fee credits, before compensation, taxes and the KKR Holdings interests) is 11% of the year's $488.5 million net income attributable to KKR & Co. L.P.: under the mirror of the AAPL FY2002 test, so FY2015 is kept at GAAP"
+    }
+   }
+  },
+  {
+   "quarter": "Q1 2016",
+   "fy": 2016,
+   "q": 1,
+   "published": "2016-04-25",
+   "source": "KK49",
+   "release": "2016-04-25",
+   "release_time": "2016-04-25 06:31 ET (before the open)",
+   "raw": {
+    "fees_k": 162805.0,
+    "fees_prior_k": 291345.0,
+    "ni_k": -329939.0,
+    "ni_prior_k": 270507.0,
+    "eps_q": -0.73,
+    "eps_q_prior": 0.57,
+    "dil_units": 450262143.0,
+    "sfees_k": 279915.0,
+    "sfees_prior_k": 294410.0,
+    "fre_k": 140998.0,
+    "fre_prior_k": 158479.0,
+    "aum_k": 126388900.0,
+    "aum_prior_k": 107624700.0,
+    "fpaum_k": 93719700.0,
+    "fpaum_prior_k": 85712500.0
+   },
+   "fees_b": 0.1628,
+   "fees_pct": -44.1,
+   "aum_b": 126.3889,
+   "aum_pct": 17.4,
+   "fpaum_pct": 9.3,
+   "fre_pct": -11.0,
+   "fre_margin": 50.37,
+   "fre_margin_bp": -345.8,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. per common unit",
+   "next_print": "the Q2 2016 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P."
+   },
+   "recast": [
+    "fee related earnings",
+    "AUM",
+    "FPAUM"
+   ]
+  },
+  {
+   "quarter": "Q2 2016",
+   "fy": 2016,
+   "q": 2,
+   "published": "2016-07-26",
+   "source": "KK50",
+   "release": "2016-07-26",
+   "release_time": "2016-07-25 21:27 ET (after the close)",
+   "raw": {
+    "fees_k": 576757.0,
+    "fees_prior_k": 255874.0,
+    "ni_k": 93890.0,
+    "ni_prior_k": 376306.0,
+    "eps_q": 0.19,
+    "eps_q_prior": 0.78,
+    "dil_units": 481809612.0,
+    "sfees_k": 262106.0,
+    "sfees_prior_k": 265607.0,
+    "fre_k": 137761.0,
+    "fre_prior_k": 143646.0,
+    "aum_k": 130990500.0,
+    "aum_prior_k": 114472700.0,
+    "fpaum_k": 94608100.0,
+    "fpaum_prior_k": 86880900.0
+   },
+   "fees_b": 0.5768,
+   "fees_pct": 125.4,
+   "aum_b": 130.9905,
+   "aum_pct": 14.4,
+   "fpaum_pct": 8.9,
+   "fre_pct": -4.1,
+   "fre_margin": 52.56,
+   "fre_margin_bp": -152.3,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. common unitholders per common unit (after the preferred unit distributions)",
+   "next_print": "the Q3 2016 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P. Common Unitholders"
+   },
+   "recast": [
+    "fee related earnings",
+    "AUM",
+    "FPAUM"
+   ]
+  },
+  {
+   "quarter": "Q3 2016",
+   "fy": 2016,
+   "q": 3,
+   "published": "2016-10-25",
+   "source": "KK51",
+   "release": "2016-10-25",
+   "release_time": "2016-10-24 20:29 ET (after the close)",
+   "raw": {
+    "fees_k": 687056.0,
+    "fees_prior_k": 188626.0,
+    "ni_k": 352152.0,
+    "ni_prior_k": -190588.0,
+    "eps_q": 0.73,
+    "eps_q_prior": -0.42,
+    "dil_units": 479975675.0,
+    "sfees_k": 276561.0,
+    "sfees_prior_k": 244888.0,
+    "fre_k": 142253.0,
+    "fre_prior_k": 127523.0,
+    "aum_k": 131101800.0,
+    "aum_prior_k": 112414500.0,
+    "fpaum_k": 93153800.0,
+    "fpaum_prior_k": 85861800.0
+   },
+   "fees_b": 0.6871,
+   "fees_pct": 264.2,
+   "aum_b": 131.1018,
+   "aum_pct": 16.6,
+   "fpaum_pct": 8.5,
+   "fre_pct": 11.6,
+   "fre_margin": 51.44,
+   "fre_margin_bp": -63.8,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. common unitholders per common unit (after the preferred unit distributions)",
+   "next_print": "the Q4 2016 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P. Common Unitholders"
+   },
+   "recast": [
+    "fee related earnings",
+    "AUM",
+    "FPAUM"
+   ]
+  },
+  {
+   "quarter": "Q4 2016",
+   "fy": 2016,
+   "q": 4,
+   "published": "2017-02-09",
+   "source": "KK52",
+   "release": "2017-02-09",
+   "release_time": "2017-02-08 21:06 ET (after the close)",
+   "raw": {
+    "fees_k": 481475.0,
+    "fees_prior_k": 307923.0,
+    "ni_k": 170969.0,
+    "ni_prior_k": 32257.0,
+    "eps_q": 0.35,
+    "eps_q_prior": 0.07,
+    "dil_units": 484312804.0,
+    "sfees_k": 256280.0,
+    "sfees_prior_k": 337145.0,
+    "fre_k": 116407.0,
+    "fre_prior_k": 180848.0,
+    "aum_k": 129555700.0,
+    "aum_prior_k": 119544300.0,
+    "fpaum_k": 101473400.0,
+    "fpaum_prior_k": 91720500.0
+   },
+   "fees_b": 0.4815,
+   "fees_pct": 56.4,
+   "aum_b": 129.5557,
+   "aum_pct": 8.4,
+   "fpaum_pct": 10.6,
+   "fre_pct": -35.6,
+   "fre_margin": 45.42,
+   "fre_margin_bp": -821.9,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. common unitholders per common unit (after the preferred unit distributions)",
+   "next_print": "the Q1 2017 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P. Common Unitholders"
+   },
+   "fy_actual": {
+    "fy": 2016,
+    "eps_gaap": 0.59,
+    "revenue_k": 1908093.0,
+    "ni_k": 287072.0,
+    "diluted_units_m": 483.431048,
+    "segment_fees": [
+     [
+      "Private Markets",
+      559799.0
+     ],
+     [
+      "Public Markets",
+      333546.0
+     ],
+     [
+      "Capital Markets",
+      181517.0
+     ]
+    ],
+    "headline": "GAAP net income (loss) attributable to KKR & Co. L.P. common unitholders was $171.0 million and $287.1 million for the quarter and full year ended December 31, 2016, respectively, compared to $32.3 million and $488.5 million in the comparable periods of 2015."
+   }
+  },
+  {
+   "quarter": "Q1 2017",
+   "fy": 2017,
+   "q": 1,
+   "published": "2017-04-27",
+   "source": "KK53",
+   "release": "2017-04-27",
+   "release_time": "2017-04-26 20:26 ET (after the close)",
+   "raw": {
+    "fees_k": 715952.0,
+    "fees_prior_k": 162805.0,
+    "ni_k": 259343.0,
+    "ni_prior_k": -329939.0,
+    "eps_q": 0.52,
+    "eps_q_prior": -0.73,
+    "dil_units": 496684340.0,
+    "sfees_k": 375522.0,
+    "sfees_prior_k": 279915.0,
+    "fre_k": 221989.0,
+    "fre_prior_k": 140998.0,
+    "aum_k": 137616300.0,
+    "aum_prior_k": 126388900.0,
+    "fpaum_k": 107131100.0,
+    "fpaum_prior_k": 93719700.0
+   },
+   "fees_b": 0.716,
+   "fees_pct": 339.8,
+   "aum_b": 137.6163,
+   "aum_pct": 8.9,
+   "fpaum_pct": 14.3,
+   "fre_pct": 57.4,
+   "fre_margin": 59.11,
+   "fre_margin_bp": 874.3,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. common unitholders per common unit (after the preferred unit distributions)",
+   "next_print": "the Q2 2017 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P. Common Unitholders"
+   }
+  },
+  {
+   "quarter": "Q2 2017",
+   "fy": 2017,
+   "q": 2,
+   "published": "2017-07-27",
+   "source": "KK54",
+   "release": "2017-07-27",
+   "release_time": "2017-07-26 20:46 ET (after the close)",
+   "raw": {
+    "fees_k": 931788.0,
+    "fees_prior_k": 576757.0,
+    "ni_k": 405646.0,
+    "ni_prior_k": 93890.0,
+    "eps_q": 0.81,
+    "eps_q_prior": 0.19,
+    "dil_units": 501177423.0,
+    "sfees_k": 365160.0,
+    "sfees_prior_k": 262106.0,
+    "fre_k": 214357.0,
+    "fre_prior_k": 137761.0,
+    "aum_k": 148483000.0,
+    "aum_prior_k": 130990500.0,
+    "fpaum_k": 112646200.0,
+    "fpaum_prior_k": 94608100.0
+   },
+   "fees_b": 0.9318,
+   "fees_pct": 61.6,
+   "aum_b": 148.483,
+   "aum_pct": 13.3,
+   "fpaum_pct": 19.1,
+   "fre_pct": 55.6,
+   "fre_margin": 58.7,
+   "fre_margin_bp": 614.3,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. common unitholders per common unit (after the preferred unit distributions)",
+   "next_print": "the Q3 2017 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P. Common Unitholders"
+   }
+  },
+  {
+   "quarter": "Q3 2017",
+   "fy": 2017,
+   "q": 3,
+   "published": "2017-10-26",
+   "source": "KK55",
+   "release": "2017-10-26",
+   "release_time": "2017-10-26 06:50 ET (before the open)",
+   "raw": {
+    "fees_k": 692877.0,
+    "fees_prior_k": 687056.0,
+    "ni_k": 153563.0,
+    "ni_prior_k": 352152.0,
+    "eps_q": 0.3,
+    "eps_q_prior": 0.73,
+    "dil_units": 506873177.0,
+    "sfees_k": 355716.0,
+    "sfees_prior_k": 276561.0,
+    "fre_k": 191880.0,
+    "fre_prior_k": 142253.0,
+    "aum_k": 153339500.0,
+    "aum_prior_k": 131101800.0,
+    "fpaum_k": 113723000.0,
+    "fpaum_prior_k": 93153800.0
+   },
+   "fees_b": 0.6929,
+   "fees_pct": 0.8,
+   "aum_b": 153.3395,
+   "aum_pct": 17.0,
+   "fpaum_pct": 22.1,
+   "fre_pct": 34.9,
+   "fre_margin": 53.94,
+   "fre_margin_bp": 250.6,
+   "eps_basis": "GAAP diluted net income attributable to KKR & Co. L.P. common unitholders per common unit (after the preferred unit distributions)",
+   "next_print": "the Q4 2017 earnings release",
+   "labels": {
+    "fees": "Fees and Other",
+    "sfees": "Total Management, Monitoring and Transaction Fees, Net",
+    "ni": "Net Income (Loss) Attributable to KKR & Co. L.P. Common Unitholders"
+   }
   }
  ],
  "dividends": [
@@ -1012,6 +2191,111 @@
    "source": "KK23",
    "per_unit_q": 0.23,
    "quote": "KKR & Co. L.P. declares a third quarter distribution of $0.23 per common unit."
+  },
+  {
+   "published": "2014-02-06",
+   "source": "KK40",
+   "per_unit_q": 0.48,
+   "quote": "KKR & Co. L.P. declares a fourth quarter distribution of $0.48 per common unit, bringing year-to-date distributions for 2013 to $1.40 per common unit, up from $1.22 per common unit for 2012."
+  },
+  {
+   "published": "2014-04-24",
+   "source": "KK41",
+   "per_unit_q": 0.43,
+   "quote": "KKR & Co. L.P. declares a first quarter of 2014 distribution of $0.43 per common unit, up from $0.27 in the first quarter of 2013."
+  },
+  {
+   "published": "2014-07-24",
+   "source": "KK42",
+   "per_unit_q": 0.67,
+   "quote": "KKR declares a distribution of $0.67 per common unit, which includes $0.41 of realized cash carry, the 17th consecutive quarter that realized cash carry has been a component of the distribution."
+  },
+  {
+   "published": "2014-10-23",
+   "source": "KK43",
+   "per_unit_q": 0.45,
+   "quote": "KKR declares a distribution of $0.45 per common unit, which includes $0.18 of realized cash carry, the 18th consecutive quarter that realized cash carry has been a component of the distribution."
+  },
+  {
+   "published": "2015-02-10",
+   "source": "KK44",
+   "per_unit_q": 0.35,
+   "quote": "KKR declares a distribution of $0.35 per common unit, which includes $0.15 of realized cash carry, the 19th consecutive quarter that realized cash carry has been a component of the distribution, bringing full-year distributions to $1.90 per common unit."
+  },
+  {
+   "published": "2015-04-23",
+   "source": "KK45",
+   "per_unit_q": 0.46,
+   "quote": "KKR declares a distribution of $0.46 per common unit, which includes $0.22 of realized cash carry, the 20th consecutive quarter that realized cash carry has been a component of the distribution."
+  },
+  {
+   "published": "2015-07-23",
+   "source": "KK46",
+   "per_unit_q": 0.42,
+   "quote": "A distribution of $0.42 per common unit has been declared, comprised of (i) $0.07 per common unit from after-tax FRE, (ii) $0.18 per common unit from realized cash carry, (iii) $0.10 per common unit from KKR’s net realized investment income and (iv) $0.07 per common unit from KFN’s net realized investment income."
+  },
+  {
+   "published": "2015-10-28",
+   "source": "KK47",
+   "per_unit_q": 0.35,
+   "quote": "A distribution of $0.35 per common unit has been declared, comprised of (i) $0.08 per common unit from after-tax FRE, (ii) $0.19 per common unit from realized cash carry, (iii) $0.03 per common unit from KKR’s net realized investment income and (iv) $0.05 per common unit from KFN’s net realized investment income.",
+   "policy": "Under the new distribution policy, KKR intends to make equal quarterly distributions to holders of its common units in an amount of $0.16 per common unit per quarter."
+  },
+  {
+   "published": "2016-02-11",
+   "source": "KK48",
+   "per_unit_q": 0.16,
+   "quote": "A distribution of $0.16 per common unit has been declared, which will be paid on March 8, 2016 to unitholders of record as of the close of business on February 22, 2016.",
+   "policy": "Under KKR's distribution policy, KKR intends to make equal quarterly distributions to holders of common units in an amount of $0.16 per common unit per quarter."
+  },
+  {
+   "published": "2016-04-25",
+   "source": "KK49",
+   "per_unit_q": 0.16,
+   "quote": "A distribution of $0.16 per common unit has been declared, which will be paid on May 19, 2016 to holders of record of common units as of the close of business on May 5, 2016.",
+   "policy": "Under KKR's distribution policy for its common units, KKR intends to make equal quarterly distributions to holders of common units in an amount of $0.16 per common unit per quarter."
+  },
+  {
+   "published": "2016-07-26",
+   "source": "KK50",
+   "per_unit_q": 0.16,
+   "quote": "A distribution of $0.16 per common unit has been declared, which will be paid on August 19, 2016 to holders of record of common units as of the close of business on August 5, 2016.",
+   "policy": "Under KKR's distribution policy for its common units, KKR intends to make equal quarterly distributions to holders of common units in an amount of $0.16 per common unit per quarter."
+  },
+  {
+   "published": "2016-10-25",
+   "source": "KK51",
+   "per_unit_q": 0.16,
+   "quote": "A distribution of $0.16 per common unit has been declared, which will be paid on November 22, 2016 to holders of record of common units as of the close of business on November 4, 2016.",
+   "policy": "Under KKR's distribution policy for its common units, KKR intends to make equal quarterly distributions to holders of common units in an amount of $0.16 per common unit per quarter."
+  },
+  {
+   "published": "2017-02-09",
+   "source": "KK52",
+   "per_unit_q": 0.16,
+   "quote": "A distribution of $0.16 per common unit has been declared, which will be paid on March 7, 2017 to holders of record of common units as of the close of business on February 21, 2017.",
+   "policy": "Under KKR's current distribution policy for its common units, KKR has made equal quarterly distributions to holders of common units in an amount of $0.16 per common unit per quarter."
+  },
+  {
+   "published": "2017-04-27",
+   "source": "KK53",
+   "per_unit_q": 0.17,
+   "quote": "A distribution of $0.17 per common unit has been declared, which will be paid on May 23, 2017 to holders of record of common units as of the close of business on May 8, 2017.",
+   "policy": "Under KKR's current distribution policy, KKR intends to make equal quarterly distributions of $0.17 per unit to holders of its common units."
+  },
+  {
+   "published": "2017-07-27",
+   "source": "KK54",
+   "per_unit_q": 0.17,
+   "quote": "A distribution of $0.17 per common unit has been declared, which will be paid on August 22, 2017 to holders of record of common units as of the close of business on August 7, 2017.",
+   "policy": "Under KKR's current distribution policy, KKR intends to make equal quarterly distributions of $0.17 per unit to holders of its common units."
+  },
+  {
+   "published": "2017-10-26",
+   "source": "KK55",
+   "per_unit_q": 0.17,
+   "quote": "A distribution of $0.17 per common unit has been declared, which will be paid on November 21, 2017 to holders of record of common units as of the close of business on November 6, 2017.",
+   "policy": "Under KKR's current distribution policy, KKR intends to make equal quarterly distributions of $0.17 per unit to holders of its common units."
   }
  ],
  "company_eps": [],
@@ -1252,6 +2536,204 @@
    "filed": "2011-02-23 08:39 ET (before the open)",
    "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465911009143/a11-6487_1ex99d1",
    "why": "beside the Q4 2010 release, the amended credit agreement (Items 1.01, 2.03), a director's appointment (Item 5.02, Exhibit 99.2) and KKR Holdings unit grants (Item 8.01): no guided figure"
+  },
+  {
+   "accession": "0001104659-14-011259",
+   "published": "2014-02-19",
+   "filed": "2014-02-19 09:15 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465914011259/a14-5025_18k.htm",
+   "why": "the completion of the Avoca Capital acquisition (Item 7.01): Avoca in the figures as published"
+  },
+  {
+   "accession": "0001104659-14-019962",
+   "published": "2014-03-17",
+   "filed": "2014-03-17 08:39 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465914019962/a14-8160_18k.htm",
+   "why": "a director's appointment (Items 5.02, 7.01): no figure"
+  },
+  {
+   "accession": "0001104659-14-034655",
+   "published": "2014-05-06",
+   "filed": "2014-05-05 17:05 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465914034655/a14-11936_18k.htm",
+   "why": "the completion of the acquisition of KKR Financial Holdings LLC (Items 2.01, 7.01): KFN in the figures as published from its 2014-04-30 completion; the common units issued reach BASE through the diluted count"
+  },
+  {
+   "accession": "0001104659-14-040584",
+   "published": "2014-05-21",
+   "filed": "2014-05-21 08:55 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465914040584/a14-12190_18k.htm",
+   "why": "a senior notes offering of KKR Group Finance Co. III LLC (Item 7.01): no revenue, EPS or margin figure"
+  },
+  {
+   "accession": "0001104659-14-040754",
+   "published": "2014-05-22",
+   "filed": "2014-05-21 17:06 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465914040754/a14-12190_28k.htm",
+   "why": "the pricing of the senior notes (Item 7.01): debt, no guided figure"
+  },
+  {
+   "accession": "0001104659-14-042490",
+   "published": "2014-05-30",
+   "filed": "2014-05-29 17:17 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465914042490/a14-13696_18k.htm",
+   "why": "the senior notes indenture (Items 1.01, 2.03): debt, no guided figure"
+  },
+  {
+   "accession": "0001104659-14-046001",
+   "published": "2014-06-16",
+   "filed": "2014-06-13 17:00 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465914046001/a14-15208_18ka.htm",
+   "why": "an amendment stating that no KFN financial statements or pro forma information are required (Item 9.01): no figure"
+  },
+  {
+   "accession": "0001104659-14-050890",
+   "published": "2014-07-10",
+   "filed": "2014-07-10 08:30 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465914050890/a14-16921_18k.htm",
+   "why": "a presentation of a new segment format posted on the company's website (Item 7.01): not filed, unused"
+  },
+  {
+   "accession": "0001104659-14-052590",
+   "published": "2014-07-22",
+   "filed": "2014-07-22 08:04 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465914052590/a14-17489_18k.htm",
+   "why": "recast prior-period segment information posted on the company's website (Item 7.01): not filed, unused; each release's own year-ago columns are read"
+  },
+  {
+   "accession": "0001104659-14-073704",
+   "published": "2014-10-27",
+   "filed": "2014-10-24 17:01 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465914073704/a14-22894_18k.htm",
+   "why": "a new credit agreement replacing the 2011 one (Items 1.01, 1.02, 2.03): debt, no guided figure"
+  },
+  {
+   "accession": "0001104659-15-018716",
+   "published": "2015-03-11",
+   "filed": "2015-03-11 08:51 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465915018716/a15-6324_18k.htm",
+   "why": "an offering of additional senior notes (Item 7.01): no revenue, EPS or margin figure"
+  },
+  {
+   "accession": "0001104659-15-018892",
+   "published": "2015-03-12",
+   "filed": "2015-03-11 17:15 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465915018892/a15-6324_28k.htm",
+   "why": "the pricing of the additional senior notes (Item 7.01): debt, no guided figure"
+  },
+  {
+   "accession": "0001104659-15-020800",
+   "published": "2015-03-19",
+   "filed": "2015-03-18 17:02 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465915020800/a15-7017_18k.htm",
+   "why": "the senior notes supplemental indenture (Items 1.01, 2.03): debt, no guided figure"
+  },
+  {
+   "accession": "0001157523-15-003095",
+   "published": "2015-09-09",
+   "filed": "2015-09-09 06:02 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752315003095/a51177035.htm",
+   "why": "the strategic partnership with Marshall Wace (Items 3.02, 7.01): a minority interest, text only"
+  },
+  {
+   "accession": "0001104659-16-089416",
+   "published": "2016-01-13",
+   "filed": "2016-01-12 16:30 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465916089416/a16-1691_18k.htm",
+   "why": "segment presentation changes posted on the company's website (Item 7.01): not filed, unused"
+  },
+  {
+   "accession": "0001104659-16-092912",
+   "published": "2016-02-02",
+   "filed": "2016-02-01 16:18 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465916092912/a16-3137_18k.htm",
+   "why": "recast historical segment information posted on the company's website (Item 7.01): not filed, unused; each release's own year-ago columns are read"
+  },
+  {
+   "accession": "0001104659-16-105422",
+   "published": "2016-03-16",
+   "filed": "2016-03-16 11:43 ET (during the session)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465916105422/a16-6414_18k.htm",
+   "why": "the underwriting agreement for the 6.75% Series A preferred units (Item 8.01): financing; the preferred distributions come out of net income attributable to common unitholders as published"
+  },
+  {
+   "accession": "0001104659-16-105872",
+   "published": "2016-03-18",
+   "filed": "2016-03-17 16:39 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000110465916105872/a16-6767_18k.htm",
+   "why": "the Series A preferred units' issue and the amended partnership agreement (Items 1.01, 3.03, 5.03): financing, no guided figure"
+  },
+  {
+   "accession": "0001567619-16-002518",
+   "published": "2016-06-17",
+   "filed": "2016-06-16 18:19 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000156761916002518/s001340x1_8k.htm",
+   "why": "the underwriting agreement for the 6.50% Series B preferred units (Item 8.01): financing"
+  },
+  {
+   "accession": "0001567619-16-002527",
+   "published": "2016-06-21",
+   "filed": "2016-06-20 16:35 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000156761916002527/s001344x1_8k.htm",
+   "why": "the Series B preferred units' issue and the amended partnership agreement (Items 1.01, 3.03, 5.03): financing, no guided figure"
+  },
+  {
+   "accession": "0001157523-17-000361",
+   "published": "2017-02-07",
+   "filed": "2017-02-06 16:12 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752317000361/a51505616.htm",
+   "why": "the agreement to combine KKR Prisma with PAAMCO (Item 7.01): a pending deal, text only; once closed, in the figures as published"
+  },
+  {
+   "accession": "0001140361-17-012782",
+   "published": "2017-03-21",
+   "filed": "2017-03-21 08:30 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036117012782/form8k.htm",
+   "why": "segment expense allocations posted on the company's website (Item 7.01): not filed, unused"
+  },
+  {
+   "accession": "0001140361-17-027361",
+   "published": "2017-07-07",
+   "filed": "2017-07-06 16:45 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036117027361/form8k.htm",
+   "why": "a credit agreement amendment (Items 1.01, 2.03): debt, no guided figure"
+  },
+  {
+   "accession": "0001140361-17-028193",
+   "published": "2017-07-20",
+   "filed": "2017-07-19 16:30 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036117028193/form8k.htm",
+   "why": "leadership appointments (Items 5.02, 7.01): no figure"
+  },
+  {
+   "accession": "0001140361-17-040989",
+   "published": "2017-11-06",
+   "filed": "2017-11-03 17:00 ET (after the close)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036117040989/form8ka.htm",
+   "why": "an amendment to the leadership 8-K (Item 5.02): no figure"
+  },
+  {
+   "accession": "0001140361-17-045552",
+   "published": "2017-12-11",
+   "filed": "2017-12-11 07:55 ET (before the open)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036117045552/form8k.htm",
+   "why": "the strategic partnership with FS Investments (Item 7.01): a pending deal, text only"
+  }
+ ],
+ "buyback_programs": [
+  {
+   "published": "2015-10-28",
+   "source": "KK56",
+   "authorized_m": 500,
+   "total_m": 500,
+   "quote": "Separately, on October 27, 2015, KKR announced the authorization of a program providing for the repurchase by KKR of up to $500 million in the aggregate of its outstanding common units."
+  },
+  {
+   "published": "2017-02-09",
+   "source": "KK52",
+   "authorized_m": 250,
+   "total_m": 750,
+   "quote": "In addition, KKR has announced an incremental $250 million has been authorized to repurchase common units."
   }
  ]
 }

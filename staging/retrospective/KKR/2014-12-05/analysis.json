@@ -1,0 +1,211 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KKR",
+ "company": "KKR & Co. L.P.",
+ "as_of": "2014-12-05",
+ "price_date": "2014-12-05",
+ "price": 22.42,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); alternative asset manager signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY13 history (KK4, the FY2013 10-K): the FY2013 10-K uses 'cyclical' once, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'), not for its business (asserted), so the kind is DURABLE (label only; the CHTR and NFLX reading of a 'cyclical' that names the environment): an alternative asset manager whose fees, carried interest and principal investments ride the markets: 'Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.' 'Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds and other investment vehicles and our principal assets and the fees earned from our businesses.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an asset manager (the FY2013 10-K does not use the words 'offshore', 'outsourcing' or 'cloud', asserted)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "FY13 history (KK4, the FY2013 10-K): the FY2013 10-K uses 'cyclical' once, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'), not for its business (asserted), so the kind is DURABLE (label only; the CHTR and NFLX reading of a 'cyclical' that names the environment): an alternative asset manager whose fees, carried interest and principal investments ride the markets: 'Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.' 'Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds and other investment vehicles and our principal assets and the fees earned from our businesses.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing': none names an asset manager (the FY2013 10-K does not use the words 'offshore', 'outsourcing' or 'cloud', asserted). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 0.76x; +62% to EPP floor; model-vs-market gap +1.67; conservative 2yr +105%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 0.76,
+  "ratio_b_fmt": "0.76x",
+  "epp": 13.8,
+  "epp_gap_pct": 62.5,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.8,
+  "sca": 0.195,
+  "adj_composite": 2.895,
+  "market_composite": 1.22,
+  "adj_gap": 1.67,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 105.1,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.0,
+    "pe": 6.3,
+    "price": 0,
+    "desc": "EPS -99.4%/yr (worst year FY10-FY13, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.83,
+    "pe": 9.1,
+    "price": 44,
+    "desc": "EPS +44.9%/yr (Q3 fees + margin + buyback); P/E at its 4.4-yr median"
+   },
+   "BULL": {
+    "eps": 4.83,
+    "pe": 10.8,
+    "price": 52,
+    "desc": "EPS +44.9%/yr (FY10-FY13 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 529.0,
+    "pe": 1564.0,
+    "price": 827356,
+    "desc": "EPS +1416.6%/yr (best 2-yr run FY10-FY13, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 62.5,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 105.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.0,
+   "epp_gap_pct": 62.5,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.04,
+   "epp_gap_pct": 62.5,
+   "adj_gap": 1.84,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 105.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.71,
+   "epp_gap_pct": 62.5,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 105.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 0.78,
+   "epp_gap_pct": 62.5,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 105.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 62.5,
+   "adj_gap": 1.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 105.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 8.3,
+   "adj_gap": 1.77,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 105.1,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 0.76,
+   "epp_gap_pct": 62.5,
+   "adj_gap": 1.67,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 105.1,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP"
+ ],
+ "summary": "KKR (retrospective, 2014-12-05) ◎ ACCUMULATE — Ratio B 0.76x (100.0% downside to Bear $0 / +131.9% upside to Bull $52) | Adj composite 2.89 vs market 1.22: gap +1.67 [UNDERVALUED] | +62% above the EPP floor $14 (6x FY14E $2.30) | Conservative 2-yr case: +105.1% total (+52.5%/yr) | At 9.7x FY14E the 15% hurdle price $30 sits at or below the BASE case; fees +56.7% and AUM +6.6% in Q3 2014, forward revenues +56.7% (no FY14 revenue guide in numbers, Q3 2014 GAAP fees); no theme in the registry is live for an alternative asset manager on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "KK4",
+   "published": "2014-02-24",
+   "filed": "2014-02-24 06:19 ET (before the open)",
+   "accession": "0001047469-14-001189",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000104746914001189/a2218358z10-k.htm",
+   "supports": "Item 6 selected financial data 2009-2013 (fees, net income attributable to KKR & Co. L.P., diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK40",
+   "published": "2014-02-06",
+   "filed": "2014-02-06 08:03 ET (before the open)",
+   "accession": "0001157523-14-000459",
+   "title": "KKR & Co. L.P. Q4 2013 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752314000459/a50798318_ex991.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  {
+   "id": "KK41",
+   "published": "2014-04-24",
+   "filed": "2014-04-24 08:03 ET (before the open)",
+   "accession": "0001157523-14-001544",
+   "title": "KKR & Co. L.P. Q1 2014 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752314001544/a50849835-ex991.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  {
+   "id": "KK42",
+   "published": "2014-07-24",
+   "filed": "2014-07-24 08:04 ET (before the open)",
+   "accession": "0001157523-14-002963",
+   "title": "KKR & Co. L.P. Q2 2014 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752314002963/a50911386ex99_1.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  {
+   "id": "KK43",
+   "published": "2014-10-23",
+   "filed": "2014-10-23 08:04 ET (before the open)",
+   "accession": "0001157523-14-004033",
+   "title": "KKR & Co. L.P. Q3 2014 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752314004033/a50967967ex99_1.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  {
+   "id": "Y0",
+   "published": "2014-12-05",
+   "title": "Yahoo Finance daily prices, KKR & Co. L.P. (NYSE: KKR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KKR/history",
+   "supports": "close $22.42 as traded on AS_OF, 52-week range, realized vol, beta, the 4.4-yr P/E distribution from the listing (2010-07-15)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}
