@@ -57255,6 +57255,11 @@ Controls and checks (before any outcome):
   and XOM FY2020 rules") in the loss notes, not facts. **Verbatim:** 300/300.
 - **`retro_tool run` passes on all 209 dates.** Its 79 warnings are numbers that look like years: the trading-day count in the P/E-window
   comment (2012-2016 trading days, 67 models) and the FY2011E revenue of $67.2024 billion (12 models).
+- **Firewall** (run after the build, validation outputs and README section were committed, before any outcome): it passes at all 27
+  cutoffs in the command above (2010-01-10, every print, restatement, vintage, split and dividend date of the range, the first day
+  CLOUD is live, and 2014-01-01: 106 to 314 dates each), 0 files changed and no planted text. The first run stopped at its second cutoff
+  on its own clean-up step (a `git checkout` that failed after the test itself had passed); the run was stopped, the fact sheet restored
+  from git, the price caches fetched afresh (every model rebuilds byte for byte), and the cutoffs from 2010-01-19 run again.
 - **Reading the models.** The CLOUD wording first appears on 2012-11-02 (2012-10-26 names OFFSHORE alone); the closes are as traded on
   both sides of the reverse split ($4.52 on 2011-05-06, $41.53 on 2011-05-13), with the history on the new basis from 2011-05-13.
 
