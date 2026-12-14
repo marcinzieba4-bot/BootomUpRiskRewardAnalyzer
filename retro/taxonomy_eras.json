@@ -4579,6 +4579,26 @@
     "note": "the insurance company KKR agreed to acquire (KKR 2008-2013): the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1404912 (from 2001): the 8-K 0001140361-20-015828 (accepted 17:25 ET, after the close); not read beyond the search result; no model of any ticker dated before it contains it"
    },
    {
+    "term": "KJR Management",
+    "first_seen": "2022-04-28",
+    "note": "the Japanese real estate manager KKR acquired (KKR 2022-2026): the earliest file date in EDGAR full-text search results for filings under CIK 1404912 (from 2001, 27 hits): the 8-K 0001140361-22-016307; no model of any ticker contains it"
+   },
+   {
+    "term": "KKR Group Co. Inc.",
+    "first_seen": "2022-05-31",
+    "note": "the old KKR & Co. Inc.'s name after the 2022-05-31 Reorganization (KKR 2022-2026): first in the Form 8-K12B 0001140361-22-021298 (filed 2022-05-31, accepted after the close), read in full; no model of any ticker contains it"
+   },
+   {
+    "term": "HealthCare Royalty Partners",
+    "first_seen": "2025-07-31",
+    "note": "a royalty investor KKR acquired a majority stake in (KKR 2022-2026): the earliest file date in EDGAR full-text search results for filings under CIK 1404912 (from 2001, 3 hits): the Q2 2025 release 0001404912-25-000025; no model of any ticker contains it"
+   },
+   {
+    "term": "Arctos Partners",
+    "first_seen": "2026-02-05",
+    "note": "the sports investment firm KKR agreed to acquire (KKR 2022-2026): the earliest file date in EDGAR full-text search results for filings under CIK 1404912 (from 2001, 12 hits): the 8-K 0001140361-26-003765; no model of any ticker contains it"
+   },
+   {
     "term": "MasterPass",
     "first_seen": "2013-05-01",
     "approx": true,

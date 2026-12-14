@@ -563,7 +563,7 @@ successor_issuers = [{
     "holdings_quote": quote(prg, "each unit representing Class A limited partner interests in KKR Holdings was converted into the right to "
                                  "receive, subject to certain lock-up conditions, (A) one validly issued, fully paid and non-assessable share "
                                  "of New Pubco Common Stock"),
-    "note": ("a holding-company reorganization under DGCL Section 251(g): the new KKR & Co. Inc. succeeds the old one (renamed KKR Group "
+    "note": ("a holding-company reorganization under Section 251(g) of the DGCL: the new KKR & Co. Inc. succeeds the old one (renamed KKR Group "
              "Co. Inc.) as registrant under the same CIK 1404912 and file number 001-34820, one share for each share, the same name, "
              "NYSE symbol and CUSIP, so the price series, the per-share history and the filings carry on unchanged (the MNST 2015 and "
              "KKR 2018 successor encoding, text only); Yahoo records no factor; the KKR Holdings units' exchange into common stock "
