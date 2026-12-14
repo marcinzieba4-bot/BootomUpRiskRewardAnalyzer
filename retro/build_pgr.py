@@ -50,11 +50,20 @@ prints (gen_pgr_1821.py); EPS per share available to common shareholders from 20
 figures from its 2021-06-01 close; the dividend rate four times the latest quarterly dividend plus the latest annual dividend under the
 policy of 2018-12-07 (each record's 'annual'); EV and CRYPTO read on each vintage 10-K's own words ('theme_reads'), out of scope.
 
+2022-2026 (retro/README.md, "PGR 2022-2026"), PGR's last range: the same readings and code, the FY2021-FY2025 10-K vintages and the Q4
+2021 to Q3 2026 prints (gen_pgr_2226.py); the figures in whole millions from 2023 as published; the ARX goodwill impairment (2022) and the
+Florida policyholder credits (2025) in the figures as statement lines; the Series B preferred redeemed in February 2024; the dividend rate
+as in 2018-2021 (no annual dividend for 2022, first stated in the FY2022 10-K); GENAI and GLP1 read on each vintage 10-K's own words
+('theme_reads'), out of scope; three prints on their own Friday (2022-07-15, 2023-10-13, 2024-04-12) and one on the Thursday before Good
+Friday (2022-04-14).
+
 Usage
   python3 retro/build_pgr.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_pgr.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_pgr.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_pgr.py --weekly 2014-01-01 2017-12-31
+  python3 retro/build_pgr.py --weekly 2018-01-01 2021-12-31
+  python3 retro/build_pgr.py --weekly 2022-01-03 2026-12-11
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PGR/<AS_OF>
 """
 import argparse
