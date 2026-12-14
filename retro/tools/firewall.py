@@ -121,6 +121,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
     python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
+    python3 retro/tools/firewall.py 2018-01-01 C            # C 2014-2017: also later readings of the 2015 themes (theme_text)
     python3 retro/tools/firewall.py 2022-01-01 ETR          # ETR 2018-2021: also planted EV and CRYPTO readings and a display-only (unused) guide
     python3 retro/tools/firewall.py 2026-11-28 VMC          # VMC 2022-2026: also later readings of the 2022-2023 themes (GENAI, GLP1)
     python3 retro/tools/firewall.py 2026-11-28 ETR          # ETR 2022-2026: also planted GENAI and GLP1 readings and a later print with no merchant price (n/r)
@@ -3817,6 +3818,8 @@ try:
         # vintage with a planted loss year as a gap before its latest year
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
         v["cloud_note"] = "PLANTED"
+        # (C 2014-2017) a later vintage's own readings of the 2015 themes (ECOMMERCE, STREAMING, ENERGY_TRANSITION, once live)
+        v["theme_text"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
         v2 = copy.deepcopy(v)
         v2["published"] = (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat()
         y2 = max(int(y) for y in v2["eps_normalized"])

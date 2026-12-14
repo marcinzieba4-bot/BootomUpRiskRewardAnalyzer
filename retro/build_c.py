@@ -32,6 +32,9 @@ gap; the 2011-05-09 one-for-ten reverse split is a 'splits' record (every per-sh
 divided by 10); a Q4 release that republishes the year before on the new share basis restates it until the next 10-K ('restates');
 the 8-K of 2012-02-09 adjusts FY2011 and the FY2011 10-K the fourth quarter ('restated'); the 8-K of 2013-08-30 recasting the FY2012
 10-K for Credicard is a vintage of its own; CLOUD, live from 2012-10-30, is read on the 10-K in force ('cloud_note').
+From 2014 (C 2014-2017, the same rules): the 8-Ks of 2014-02-28 and 2014-10-30 adjust Q4 2013 (and FY2013) and Q3 2014 ('restated');
+the 8-Ks of 2014-06-13 and 2015-05-27 re-filing the FY2013 and FY2014 10-Ks' statements are vintages of their own; ECOMMERCE,
+STREAMING and ENERGY_TRANSITION, live from 2015, are read on the 10-K in force ('theme_text').
 The kind is DURABLE: the 10-Ks tie results to the economy and do not use the word cyclical (the JPM, WFC, LOW and SHW reading). No
 disruption theme in taxonomy_eras.json is live for a bank holding company in 2008-2009 (OFFSHORE is scoped to IT services), so the
 builder refuses events and any later live theme until a reading is decided, and it refuses guides, listings, company names and
@@ -47,6 +50,7 @@ Usage
   python3 retro/build_c.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_c.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_c.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_c.py --weekly 2014-01-06 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/C/<AS_OF>
 """
 import argparse
@@ -331,6 +335,11 @@ def build(as_of, facts, raw, spx, engine, out):
         assert h.get("cloud_note"), (as_of, "CLOUD is live: the vintage needs its cloud reading")
         readings["CLOUD"] = (f"CLOUD, live from {themes['CLOUD']['live_from']}, is scoped to '{themes['CLOUD']['scope']}', which names no "
                              f"bank, and {h['cloud_note']}")
+    # (C 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION, live from 2015, read on the 10-K in force ('theme_text', the WFC
+    # 2014-2017 encoding): each vintage quotes its own words
+    for k in live:
+        if k not in readings and k in h.get("theme_text", {}):
+            readings[k] = f"{k}, live from {themes[k]['live_from']}, is scoped to '{themes[k]['scope']}': {h['theme_text'][k]}"
     unread = [k for k in live if k not in readings]
     if unread:
         sys.exit(f"{as_of}: the C builder has no reading of the live theme(s) {unread} on Citigroup's filings; decide one first")

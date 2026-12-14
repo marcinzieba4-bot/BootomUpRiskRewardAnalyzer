@@ -93,3 +93,51 @@ BULL 142, BASE 35, BEAR 32.
 
 One stock over four years mostly tests "buy lower" and the stale-anchor effect (retro/README.md, "Scoring a single stock"). The bank
 signal set is not tested by this; the 2010-2013 dates of C, JPM, WFC and BAC together would be a first such test.
+
+# C 2014-2017: hindsight findings
+
+**HINDSIGHT**, as above: computed from `outcome.json` after the 2014-2017 models, validation outputs, README section and firewall result
+were committed and pushed; hypotheses, never inputs. Tables: `python3 retro/generators/c/findings_tables.py 2014,2015,2016,2017`. Every
+date has its full 2-year horizon (the 2-year hurdle +32.2%).
+
+## The calls
+
+| Group | Dates | Median 2-yr total return | Range | Cleared hurdle | Beat SPY |
+|---|---|---|---|---|---|
+| 2014, RICH and AVOID on FY12's, FY13's EPS ($46-56, 11-13x after the Q4 2013 print) | 51 | -8.3% | -23.7% to +13.1% | 0 | 1 |
+| 2015, RICH and AVOID (on FY14's $2.20 from the Q4 2014 print, 22-27x) | 53 | +19.7% | +10.4% to +51.1% | 18 | 28 |
+| 2016, CHEAP (WATCHLIST 8, AVOID 4) on FY15's $5.42 at 6.9-7.9x, 2016-01-15 to 2016-04-08 | 12 | +88.0% | +62.8% to +103.5% | 12 | 12 |
+| 2016, RICH and AVOID on FY15's $5.42 (7.4-11.3x) | 40 | +54.7% | -13.5% to +73.5% | 32 | 32 |
+| 2017, RICH and AVOID on FY15's and FY16's EPS (11-16x) | 52 | +9.2% | -5.5% to +25.5% | 0 | 0 |
+
+The class held on 50 of 51 dates of 2014, 25 of 53 of 2015, 20 of 52 of 2016 (all 12 CHEAP, 8 of 40 RICH) and 52 of 52 of 2017.
+Scenario landing over two years: BULL 202, BASE 6.
+
+## What stands out (hypotheses)
+
+1. **The one CHEAP call won, on a recent anchor.** The 12 CHEAP dates of January-April 2016 ($37.5-43, 6.9-7.9x FY15's $5.42, the 2016
+   trough) all cleared the hurdle and beat SPY (median +88%). Unlike the CHEAP calls of 2008-2010, the anchor was the last full year on
+   the current share base. Hypothesis: the stale-anchor failures of the earlier findings are about pre-recapitalization anchors, not
+   about CHEAP on a bank as such.
+2. **RICH at 7-11x in 2016 was wrong, and it rests on the buyback term.** The 40 RICH dates of 2016 returned a median +55% (32 cleared
+   the hurdle) at 7.4-11.3x the last full year. BASE was -15% to -29%/yr on those dates, nearly all of it the decade's share-count change
+   (-16% to -18%/yr), which reads the 2009-2010 recapitalization as dilution still under way while the count was falling. The
+   sensitivity run (before any outcome) gives 22 classes the other way with a flat share history, most of them in 2016. Hypothesis: a
+   decade buyback term that spans a recapitalization is a stale input of the same kind as finding 2 of 2008-2009's stale anchor; a rule
+   that measures it only after the last large issuance is worth testing on other tickers (BAC, AIG-like cases), never by re-reading this
+   batch.
+3. **RICH held where the price ran ahead of the last year and the multiple was not low**: all 51 dates of 2014 bar one (11-13x FY13's
+   $4.26; median -8.3%) and all 52 of 2017 (11-16x; median +9.2%, none beat SPY). Both stretches end at a later decline (the 2016 trough,
+   then 2018-2019), so the result is the price path as much as the call.
+4. **The 2015 RICH dates split by date**: the call held on 19 of the 26 dates of the first half (median +15.7%) and on 6 of the 27 of the
+   second half (median +37.8%), whose two-year window starts near the 2016 low; the class did not change on any new fact in between
+   (BASE stayed -8% to -23%/yr).
+5. **This batch's own encodings moved nothing.** The Banamex and Q3 2014 adjustments, the two re-filing vintages and the dividends from
+   the 10-Qs change no class; FY2014 kept at GAAP (the mortgage settlement and tax charge in) moved 11 classes in the sensitivity, all in
+   the CHEAP window, which the outcome favoured as computed.
+
+## Not concluded
+
+One stock over four years, two thirds of them in one regime (RICH and AVOID with BEAR near nothing), mostly tests "buy lower"
+(retro/README.md, "Scoring a single stock"). The bank signal set is not tested by this; the 2014-2017 dates of C, JPM, WFC and BAC
+together would be a first such test.

@@ -120,11 +120,14 @@ d["source"] = [k for k, x in f["sources"].items() if x["published"] == "2011-03-
 variants["the $0.01 dividend from the 8-K of 2011-03-21 (an intention)"] = (f, engine0, True, 10)
 # 7. no net share issuance in BASE (a flat share history; the 2009-2010 issuance and exchanges make it -20% to -30%/yr)
 f = copy.deepcopy(facts0)
+# (corrected by C 2014-2017) the split helper divides a count published before the 2011-05-09 reverse split by 10, so such counts are
+# set to 10,000 and every count is 1,000 on the AS_OF basis; the first version set every count to 1,000, a tenfold issuance across the
+# split (19 classes, 45 tiers as first reported; 43 and 62 with the correction)
 for v in f["history_vintages"]:
-    v["diluted_shares_m"] = {y: 1000.0 for y in v["diluted_shares_m"]}
+    v["diluted_shares_m"] = {y: 10000.0 if v["shares_published"][y] < "2011-05-09" else 1000.0 for y in v["diluted_shares_m"]}
 for p in f["prints"]:
     if p.get("fy_actual"):
-        p["fy_actual"]["diluted_shares_m"] = 1000.0
+        p["fy_actual"]["diluted_shares_m"] = 10000.0 if p["published"] < "2011-05-09" else 1000.0
 variants["no net buyback in BASE (flat share history)"] = (f, engine0, True, 10)
 # 8. a five-year P/E window
 variants["a five-year P/E window"] = (facts0, engine0, True, 5)
