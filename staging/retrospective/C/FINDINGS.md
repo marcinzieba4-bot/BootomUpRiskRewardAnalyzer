@@ -191,3 +191,59 @@ BEAR 46. The profile drift field shows today's reading as CYCLICAL ("Restructuri
 One stock over four years, two regimes (RICH on a last-year anchor the price had run ahead of, CHEAP in the 2020 crash), mostly tests
 "buy lower" (retro/README.md, "Scoring a single stock"). The bank signal set is still not tested; that needs the other banks on the same
 dates.
+
+# C 2022-2026: hindsight findings
+
+**HINDSIGHT**, as above: computed from `outcome.json` after the 2022-2026 models, validation outputs, README section and firewall result
+were committed and pushed; hypotheses, never inputs. Tables: `python3 retro/generators/c/findings_tables.py 2022,2023,2024,2025,2026`.
+The price data end on 2026-12-14, so only the 154 dates to 2024-12-13 have their full 2-year horizon (the 2-year hurdle +32.2%); 52 dates
+(2024-12-20 to 2025-12-12) have a 1-year horizon only and the 52 from 2025-12-19 none. They are counted on their own lines, never in the
+2-year tables.
+
+## The calls
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| 2022, RICH / AVOID (2022-01-07, FY20's $4.73) | 1 | -11.1% | -11.1% | 0 | 0 | -29.9% | 1 |
+| 2022, CHEAP / BUY (2022-01-14 to 2022-12-30, FY21's $10.14) | 51 | +32.6% | -15.2% to +70.8% | 27 | 14 | +3.6% | 32 |
+| 2023, CHEAP / BUY or ACCUMULATE (2023-01-06 to 2023-12-29, FY21's $10.14, then FY22's $7.11) | 52 | +100.8% | +36.2% to +175.7% | 52 | 51 | +51.7% | 52 |
+| 2024, CHEAP / ACCUMULATE (2024-01-05, FY22's $7.11) | 1 | +135.2% | +135.2% | 1 | 1 | +61.1% | 1 |
+| 2024, RICH / AVOID (2024-01-12 to 2024-12-13, FY23's $4.04) | 49 | +111.5% | +58.5% to +149.0% | 49 | 49 | +73.4% | 0 |
+
+By latest print within 2022: the 13 CHEAP dates on the Q4 2021 print (2022-01-14 to 2022-04-08) returned a median -3.1% over two years
+(2 beat SPY; the call held on 2), the 38 from the Q1 2022 print to the year's end +32.3% to +60.1% by print (30 of 38 held). Three-year
+returns: 2022's 52 dates +19.2% to +184.6% (35 cleared the hurdle, 43 beat SPY), 2023's 49 with a 3-year horizon +124.3% to +253.9% (all
+cleared and beat SPY). The 2-year landing: BEAR 45 and BASE 7 in 2022, BASE 28 and BULL 24 in 2023, XBULL 49 and BULL 1 in 2024.
+
+Without a 2-year horizon: the 2 RICH dates of late 2024 returned +69.4% and +72.9% in a year; of 2025's 52 dates (RICH 50, FAIR 2), the 50
+with a 1-year horizon returned -1.4% to +112.1% (median +48.8%; the 2 FAIR dates of April 2025 +105.6% median), 49 beat SPY; 2026's 50
+dates (all RICH) have no horizon yet.
+
+## What stands out (hypotheses)
+
+- **The CHEAP calls of 2022-2023 held, but the anchor's first months did not.** From the Q4 2021 print the last full year's EPS was FY21's
+  $10.14, a year whose provisions were a net release of $3.8 billion (the reserves built in 2020); the stock traded at 5-7x it and kept
+  falling into 2022 (the first 13 CHEAP dates: median -3.1% over two years, drawdowns to -44%). The calls made later in 2022 and through
+  2023, at 4-7x the same or FY22's $7.11, cleared the hurdle on every 2023 date (2022's 51 CHEAP dates beat SPY on only 14). Hypothesis: for a bank, a last-year anchor that includes a
+  reserve release (negative provisions) overstates the earnings the next year can carry; a test would compare banks' CHEAP calls in the
+  year after a reserve-release year with those after an ordinary year (JPM, WFC, BAC, C 2022 are candidates).
+- **The RICH calls from 2024 were wrong for two years running.** From the Q4 2023 print the anchor was FY23's GAAP $4.04, with the year's
+  notable items in (the FDIC special assessment, the restructuring, the Argentine devaluation and a $1.3 billion transfer-risk reserve
+  build); against a ten-year median of 9.5-10.2x the stock looked RICH at 8-18x, then doubled (all 49 2-year dates +58% to +149%, every one
+  beating SPY; the 2025 RICH dates +48.6% median in one year). The company's $6.44 excluding those items (not used: it also removes a
+  provision) moves only 4 classes, so the anchor is not the main cause; the window is: a decade of 7-12x multiples on a bank in
+  restructuring sets a median the market left once the exits and the reorganization advanced. Hypothesis: when a company announces and
+  executes a multi-year simplification (Citi's 14 exits, the 2023 reorganization), the stock's own ten-year P/E median under-prices the
+  re-rating; the five-year window (16 classes, all CHEAP to FAIR in 2022-2023) does not address it either. Not to be folded back: this is
+  one stock's one re-rating.
+- **No filed guide in five years.** Citi gave its revenue and expense guidance on calls and in unfiled presentations, so BASE rested on
+  the latest quarter's revenue growth on every date; whether filed call guidance would have changed a call is not testable from the
+  filings (the README's "not read" list includes no transcript, as none was filed in the range).
+- **The theme reading moved nothing.** CRYPTO on the watch list from the FY2021 10-K (text only) changed no class; the stock's 2024-2026
+  rise is not a crypto or AI story in any filing.
+
+## Not concluded
+
+One stock over five years, two regimes (CHEAP on reserve-release and post-exit anchors while the price fell and then recovered, RICH on a
+GAAP year with notable items while the stock re-rated), and the last 104 dates without a 2-year horizon. The bank signal set is still not
+tested on its own; that needs the other banks on the same dates.
