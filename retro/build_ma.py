@@ -34,6 +34,14 @@ encodings are decided.
 2010-2013 (retro/README.md, "MA 2010-2013"): the same rules; a Q4 release that revises an earlier year's company figure restates it from
 its date ('restates' on its full-year actuals: FY2008's $9.41 from the Q4 2009 release), and the presentations' "Thoughts for" slides,
 headings only from the Q4 2009 release ('outlook_headings'), give no field.
+2014-2017 (retro/README.md, "MA 2014-2017"): the ten-for-one split effective 2014-01-22 ('splits', on Yahoo's split date; per-share
+facts published before it divided by 10 and share counts multiplied by 10: on_basis, the V encoding); each vintage and a Q4 print's
+extension hold the ten fiscal years to the latest one; the Q1 2015 presentation's revision of prepaid program management fees restates
+2013-2014 net revenue from its date ('restates_revenue', the JPM encoding); from Q2 2016 no presentation is filed ('outlook_elsewhere',
+no field); the Q4 2016 release prints no gross revenue, so the net-to-gross signal is n/r (BASE) through ma2_engine.py.tmpl, the
+None-tolerant copy (nr_engine), until the FY2016 10-K gives the quarter ('gross_later', the MNST encoding); Mastercard Incorporated from
+2016-09-30 ('company_names'); the live themes CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each vintage's 10-K words
+('theme_words', the AXP encoding).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it (a release on the week's last trading day, before the open, dates its own week).
@@ -46,6 +54,7 @@ Usage
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/MA/<AS_OF>
 """
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -61,6 +70,9 @@ from build_unp import money  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "MA.json")
 ENGINE = os.path.join(HERE, "templates", "ma_engine.py.tmpl")
+ENGINE_NR = os.path.join(HERE, "templates", "ma2_engine.py.tmpl")
+# (MA 2014-2017) live themes read on each vintage's own 10-K words ('theme_words'), all out of scope; any other needs an encoding
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 OUT = os.path.join(ROOT, "staging", "retrospective", "MA")
 SYMBOL = "MA"
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
@@ -130,10 +142,100 @@ def derived(r):
                 receivables_gap_pp=r1(pct(r["receivables_prior_m"], r["receivables_m"]) - pct(r["sales_prior_m"], r["sales_m"])))
 
 
+def derived_nr(r):
+    """(MA 2014-2017) derived(), with the net-to-gross share None where the print reports no gross revenue (Q4 2016 until the 10-K)."""
+    if r["gross_m"] is not None:
+        return derived(r)
+    d = derived({**r, "gross_m": 1.0, "gross_prior_m": 1.0})
+    d.update(net_to_gross=None, net_to_gross_bp=None)
+    return d
+
+
 def check_print(p):
     """Re-derive a print's growth, shares, margins and gaps from its raw figures; they must match the fact sheet."""
-    for k, v in derived(p["raw"]).items():
+    for k, v in derived_nr(p["raw"]).items():
         assert p[k] == v, (p["quarter"], k, p[k], v)
+
+
+# (MA 2014-2017) the None-tolerant engine: the net-to-gross signal of a print that reports no gross revenue stays None, scores BASE and
+# prints n/r (the NEE, ETR and MNST encoding); ma2_engine.py.tmpl must equal nr_engine(ma_engine.py.tmpl)
+NR_EDITS = [
+    ("# history is too short to measure.\n",
+     "# history is too short to measure.\n"
+     "# ma2: the None-tolerant copy (MA 2014-2017): a print whose release reports no gross revenue (Q4 2016,\n"
+     "# until the FY2016 10-K) leaves the net-to-gross signal None: BASE, shown n/r (retro/README.md, \"MA 2014-2017\").\n"),
+    ("def _usd(v):", "def _f(v):          # (ma2) a signal the print does not report stays None: BASE, shown n/r\n"
+                    "    return None if v is None else float(v)\n\n"
+                    "def _fx(v, fmt):    # a reported figure, or n/r\n"
+                    "    return \"n/r\" if v is None else format(v, fmt)\n\n"
+                    "def _usd(v):"),
+    ('float(LATEST["net_to_gross_bp"])', '_f(LATEST["net_to_gross_bp"])'),
+    ('CONS_SIGNALS = [(i, s[3], f"BASE floor (vs {s[6]:+.0f} now)") for i, s in enumerate(SIGNALS)]',
+     'CONS_SIGNALS = [(i, s[3], f"BASE floor (vs {_fx(s[6], \'+.0f\')} now)") for i, s in enumerate(SIGNALS)]'),
+    ("print(f\"  net-to-gross {L['net_to_gross']:.2f}% ({L['net_to_gross_bp']:+.1f}bp);",
+     "print(f\"  net-to-gross {_fx(L['net_to_gross'], '.2f')}% ({_fx(L['net_to_gross_bp'], '+.1f')}bp);"),
+    ("{_now(bv - cv, u):>6}  {trigger}", "{_now(None if cv is None else bv - cv, u):>6}  {trigger}"),
+    ("of gross revenues ({L['net_to_gross_bp']:+.1f}bp now)", "of gross revenues ({_fx(L['net_to_gross_bp'], '+.1f')}bp now)"),
+    ("{sval-sig[6]:>+9.1f}   {srat[:34]}", "{_fx(None if sig[6] is None else sval - sig[6], '>+9.1f'):>9}   {srat[:34]}"),
+    ("print(f\"  (2) Rebates and incentives — {L['net_to_gross']:.1f}% of gross revenues kept in {L['quarter']} ({L['net_to_gross_bp']:+.1f}bp YoY): pricing, what must hold if volume does not\")",
+     "print(f\"  (2) Rebates and incentives — {L['net_to_gross']:.1f}% of gross revenues kept in {L['quarter']} ({L['net_to_gross_bp']:+.1f}bp YoY): pricing, what must hold if volume does not\"\n"
+     "      if L['net_to_gross'] is not None else\n"
+     "      f\"  (2) Rebates and incentives — n/r in {L['quarter']} (the release reports no gross revenue; the 10-K's figures follow): pricing, what must hold if volume does not\")"),
+]
+
+
+def nr_engine(engine):
+    """The None-tolerant engine: `engine` with the n/r edits."""
+    for old, new in NR_EDITS:
+        assert engine.count(old) == 1, ("an n/r edit must match the engine once", old)
+        engine = engine.replace(old, new)
+    return engine
+
+
+def on_basis(facts, as_of):
+    """(MA 2014-2017) The fact sheet with every per-share fact on the AS_OF share basis: a split effective on or before AS_OF divides
+    per-share values whose share basis predates it and multiplies share counts by it (the V, NVDA and GOOG helper). A history figure's
+    basis is the date of the filing it comes from ('eps_sources', 'shares_sources'); a print's is its own date, a dividend's its
+    filing's. MasterCard's one split in scope is the ten-for-one split of 2014-01-22: before it this is the identity."""
+    splits = [s for s in facts.get("splits", []) if s["effective"] <= as_of]
+    if not splits:
+        return facts, []
+    f = copy.deepcopy(facts)
+    k = lambda basis: math.prod(s["ratio"] for s in splits if basis < s["effective"])
+    pub = lambda v, kind, y: (f["sources"][v[kind][y]]["published"] if y in v.get(kind, {}) else v["published"])
+    note = lambda r: "; ".join(f"per share ÷{s['ratio']:g} and share counts ×{s['ratio']:g} for the split effective {s['effective']} "
+                               f"({s['source']})" for s in splits if r > 1)
+    for v in f["history_vintages"]:
+        eb = lambda y: pub(v, "eps_sources", y)
+        sb = lambda y: pub(v, "shares_sources", y)
+        v["eps_normalized"] = {y: e / k(eb(y)) for y, e in v["eps_normalized"].items()}
+        v["diluted_shares_m"] = {y: n * k(sb(y)) for y, n in v["diluted_shares_m"].items()}
+        notes = []
+        for s in splits:
+            restated = [y for y in sorted(v["eps_normalized"]) if eb(y) < s["effective"]]
+            if restated:
+                notes.append(f"per share ÷{s['ratio']:g} for the split effective {s['effective']} ({s['source']}) on "
+                             + ", ".join(f"FY{y[2:]}" for y in restated))
+        v["split_note"] = "; ".join(notes)
+    for p in f["prints"]:
+        r = k(p["published"])
+        for key in ("eps_q", "eps_q_prior"):
+            p[key] = p[key] / r
+        p["diluted_shares_m"] = p["diluted_shares_m"] * r
+        a = p.get("fy_actual")
+        if a:
+            a["eps_normalized"] /= r
+            a["diluted_shares_m"] *= r
+            for y, x in a.get("restates", {}).items():
+                x["eps_normalized"] /= r
+        if r > 1:
+            p["split_note"] = f"the print's own figures, {note(r)}"
+    for d in f.get("dividends", []):
+        r = k(d["published"])
+        d["quarterly"] /= r
+        if r > 1:
+            d["note"] = f"{d['note']}; ${d['quarterly']:g} a quarter on the split basis ({note(r)})"
+    return f, [s["source"] for s in splits]
 
 
 def _usd_b(x):
@@ -146,15 +248,33 @@ def build(as_of, facts, raw, spx, engine, out):
     chart = retro_tool.chart(SYMBOL)
     fx = retro_tool.split_factor(chart, as_of)       # Yahoo's series is on today's shares: undo the later split
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}
+    yahoo_splits = {dt.datetime.fromtimestamp(v["date"] + chart["meta"]["gmtoffset"], dt.timezone.utc).date().isoformat()
+                    for v in chart.get("events", {}).get("splits", {}).values()}
+    assert all(s["effective"] in yahoo_splits for s in facts.get("splits", [])), "a split's effective date must match the price data"
     # no guide, listing change, change of company name, theme event, split or 10-Q restatement is encoded: the builder refuses any
     # such fact until its encoding is decided (MasterCard gives no numeric guide in 2008-2009, retro/README.md, "MA")
-    for kind in ("guides", "listings", "company_names", "events", "splits"):
+    # (MA 2014-2017) splits: on_basis; company names: the latest name public on AS_OF
+    for kind in ("guides", "listings", "events"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the MA builder has no encoding for {kind}; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         assert "restated" not in p and "guide" not in p and "guides" not in p, (p["quarter"], "an encoding must be decided first")
         check_print(p)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
+    facts, split_ids = on_basis(facts, as_of)
+    # (MA 2014-2017) a print's gross revenue that only a later 10-K gives (Q4 2016) replaces the n/r from the 10-K's date
+    gl_ids = []
+    for p in facts["prints"]:
+        gl = p.get("gross_later")
+        if gl and gl["published"] <= as_of:
+            if facts is not None and not gl_ids:
+                facts = copy.deepcopy(facts)
+            p = next(x for x in facts["prints"] if x["quarter"] == p["quarter"])
+            p["raw"] = {**p["raw"], "gross_m": gl["gross_m"], "gross_prior_m": gl["gross_prior_m"]}
+            p.update(derived(p["raw"]))
+            p["sales_note"] = p["sales_note"].split("; gross revenue not reported")[0] + "; " + gl["note"]
+            p["extra_sources"] = p["extra_sources"] + [gl["source"]]
+            gl_ids.append(gl["source"])
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
@@ -170,6 +290,13 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: no quarterly print after FY{first_fy - 1} is public yet")
     # a Q4 print's full-year actuals extend the annual history from its release until the next 10-K vintage
     h = {**h, "extended": ""}
+    # (MA 2014-2017) a print's restatement of earlier years' net revenue (the Q1 2015 presentation's prepaid program management fees
+    # revision) applies from its date while the vintage in force predates it (the JPM 'restates_revenue' encoding)
+    for p in public:
+        rr = p.get("restates_revenue")
+        if rr and p["published"] > h["published"]:
+            h.update(revenue_usd_b={**h["revenue_usd_b"], **{y: x for y, x in rr.items() if y in h["revenue_usd_b"]}},
+                     extended=f'{h["extended"]}, {p["restates_revenue_note"]} from {p["source"]} ({p["published"]})')
     for p in prints:
         a = p.get("fy_actual")
         if a and a["fy"] not in reported(h):          # the 10-K vintage, once out, wins
@@ -189,6 +316,11 @@ def build(as_of, facts, raw, spx, engine, out):
                      tax_rate=a["tax_rate"], tax_note=f'{a["tax_note"]} ({p["source"]})',
                      groups=a["groups"], groups_basis=a["groups_basis"],
                      extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            # (MA 2014-2017) the history holds the ten fiscal years to the latest one (the HON, UPS, WM and TMO rule); a Q4 print's year
+            # never reaches an eleventh before 2014
+            ten = lambda d: {k: v for k, v in d.items() if int(k) > int(y) - 10}
+            h.update(eps_normalized=ten(h["eps_normalized"]), revenue_usd_b=ten(h["revenue_usd_b"]),
+                     diluted_shares_m=ten(h["diluted_shares_m"]))
     latest = prints[-1]
     # the gross revenues of the latest print come from its 10-Q (Q1-Q3) or its own presentation (Q4): public by AS_OF
     assert latest["gross_published"] <= as_of, (as_of, latest["quarter"], "the print's gross revenues are not public yet")
@@ -206,6 +338,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── no outlook in numbers: MasterCard guides neither revenue, EPS nor a margin in any filing of 2007-2009; the presentations'
     # "thoughts" for the year are words, which give no field (the ACN and LOW words rule) and go in the guide line ──
     ow = [p for p in public if p.get("outlook_words") and p.get("outlook_fy") == cur_fy]
+    # (MA 2014-2017) from Q2 2016 no presentation is filed: the release says the slides are on the website (no field)
+    oe = [p for p in public if p.get("outlook_elsewhere") and p.get("outlook_fy") == cur_fy]
     # (MA 2010-2013) from the Q4 2009 presentation the "Thoughts for" slide lists headings only, the figures given on the call: no field
     oh = [p for p in public if p.get("outlook_headings") and p.get("outlook_fy") == cur_fy]
     # current-FY EPS: the last full year's (the rollover rule)
@@ -218,7 +352,12 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label = f"{latest['quarter']} net revenue growth (no {fy_now} revenue guide in numbers)"
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
     fy_rev_label = f"the {fwd_label}, YoY, applied to the year"
-    if oh and (not ow or oh[-1]["published"] > ow[-1]["published"]):
+    if oe and (not oh or oe[-1]["published"] > oh[-1]["published"]):
+        guide_text = (f"{fy_now}: no outlook in numbers in any filing; the {oe[-1]['quarter']} release files no presentation ('"
+                      f"{oe[-1]['outlook_elsewhere']}': the slides were posted, not filed), so it gives no field: the latest quarter's net "
+                      "revenue growth stands in (the UNP rule), the last full year's EPS stands (the rollover rule), and there is no guided "
+                      "margin step; the investment community meetings' longer-term objectives are multi-year and add nothing")
+    elif oh and (not ow or oh[-1]["published"] > ow[-1]["published"]):
         guide_text = (f"{fy_now}: no outlook in numbers in any filing; the {oh[-1]['quarter']} presentation lists '{oh[-1]['outlook_headings']}' "
                       "as headings only (the figures were given on the call, not filed), so it gives no field: the latest quarter's net "
                       "revenue growth stands in (the UNP rule), the last full year's EPS stands (the rollover rule), and there is no guided "
@@ -285,7 +424,15 @@ def build(as_of, facts, raw, spx, engine, out):
     # (MA 2010-2013) CLOUD is live from 2012-10-30; its scope names no payments network and no MasterCard 10-K names the cloud, so it is
     # out of scope: its scope is quoted from its live date (the V and other 2010-2013 readings)
     cl = retro_tool.load_taxonomy()["themes"]["CLOUD"]
-    if cl["live_from"] <= as_of:
+    if h.get("theme_words"):
+        # (MA 2014-2017) each live theme on the vintage's own 10-K words (the AXP encoding); any theme not read here needs an encoding
+        tax = retro_tool.load_taxonomy()["themes"]
+        live = sorted((t["live_from"], k) for k, t in tax.items() if t["live_from"] <= as_of and k != "OFFSHORE")
+        if not {k for _, k in live} <= READ_THEMES:
+            sys.exit(f"{as_of}: live themes {live}: the MA builder reads only {sorted(READ_THEMES)}; decide an encoding first")
+        why += "".join(f"; {k} is live (from {d}) but its scope ('{tax[k]['scope']}') names no payments network ({h['theme_words'][k]}): "
+                       "out of scope" for d, k in live)
+    elif cl["live_from"] <= as_of:
         why += (f"; CLOUD is live (from {cl['live_from']}) but its scope ('{cl['scope']}') names no payments network and no MasterCard "
                 "10-K names the cloud: out of scope")
 
@@ -299,8 +446,13 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
 
     company = h["company"]
+    names = [c for c in facts.get("company_names", []) if c["published"] <= as_of]     # (MA 2014-2017) Mastercard from 2016-09-30
+    name_ids = []
+    if names:
+        company, name_ids = names[-1]["name"], [names[-1]["source"]]
+    rr_ids = [p["source"] for p in public if p.get("restates_revenue") and p["published"] > vintages[-1]["published"]]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []))
+           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + split_ids + name_ids + rr_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, MA and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/MA/history",
@@ -318,8 +470,18 @@ def build(as_of, facts, raw, spx, engine, out):
     shares = {int(k): v for k, v in h["diluted_shares_m"].items()}
     first_excl = "; ".join(f"FY{int(y) % 100:02d} {t}" for y, t in sorted(h.get("eps_first_excluded", {}).items()))
     rev_text = (f"Revenue: {latest['sales_note']}; {latest['special_note']}; {latest['receivables_note']}; {latest['eps_note']}; "
-                f"{latest['shares_note']}" + (f"; {latest['note']}" if latest.get("note") else ""))
+                f"{latest['shares_note']}" + (f"; {latest['note']}" if latest.get("note") else "")
+                + (f"; {latest['split_note']}" if latest.get("split_note") else ""))
     cash_return = f"dividend {dividend_note}"
+    if h["prev_fy_net_to_gross"] is not None and latest["net_to_gross"] is not None:
+        share_gain = (f"Franchise: {h['fy_label']} net revenues {h['prev_fy_sales_growth']:+.1f}%, {h['prev_fy_net_to_gross']:.1f}% of gross "
+                      f"revenues kept after rebates and incentives; {latest['quarter'].split()[0]} {latest['net_to_gross']:.2f}% "
+                      f"({latest['net_to_gross_bp']:+.0f}bp YoY)")
+    else:       # (MA 2014-2017) Q4 2016 until the FY2016 10-K: no gross revenue reported
+        share_gain = (f"Franchise: {h['fy_label']} net revenues {h['prev_fy_sales_growth']:+.1f}%; the share of gross revenues kept after "
+                      f"rebates and incentives is n/r ({latest['quarter']}'s release reports no gross revenue)")
+    if latest["net_to_gross_bp"] is None:
+        engine = nr_engine(engine)     # the None-tolerant copy (ma2_engine.py.tmpl; sensitivity variants carry over)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -369,7 +531,7 @@ REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
 REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
 # ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
-EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}
+EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}{"; " + h["split_note"] if h.get("split_note") else ""}
 EPS_FIRST_EXCLUDED = {R(first_excl)}
 EPS_EXCLUDED  = {R({y: t for y, t in sorted(excluded.items())})}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # net revenues, USD bn
@@ -398,7 +560,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} net revenues {h['prev_fy_sales_growth']:+.1f}%, {h['prev_fy_net_to_gross']:.1f}% of gross revenues kept after rebates and incentives; {latest['quarter'].split()[0]} {latest['net_to_gross']:.2f}% ({latest['net_to_gross_bp']:+.0f}bp YoY)")}
+SHARE_GAIN_TEXT = {R(share_gain)}
 BALANCE_TEXT    = {R(f"Cash and cash equivalents ${latest['cash_b']:.3f}B, {latest['debt_note']} ({latest['quarter']}), {h['fcf_label']} free cash flow {_usd_b(h['fcf_b'])} ({h['fcf_note']}), " + (f"dividend ${dividend:.2f} a year" if dividend else "no dividend"))}
 REVENUE_TEXT    = {R(rev_text)}
 CAPITAL_RETURN  = {R(cash_return)}
@@ -426,6 +588,9 @@ def main():
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
+    with open(ENGINE_NR, encoding="utf-8") as fh:
+        engine_nr = fh.read()
+    assert engine_nr == nr_engine(engine), "ma2_engine.py.tmpl must equal nr_engine(ma_engine.py.tmpl)"
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:

@@ -318,3 +318,211 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2013-12-20 | $817.05 | MasterCard Incorporated 8-K: Q3 2013 results | 3.05 | -0.18 | 4.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.2% | +4.6pp | +13.0% | ✗ |
 | 2013-12-27 | $827.87 | MasterCard Incorporated 8-K: Q3 2013 results | 3.05 | -0.20 | 5.35x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.4% | +4.1pp | +11.7% | ✗ |
 | 2013-12-31 | $835.46 | MasterCard Incorporated 8-K: Q3 2013 results | 3.05 | -0.21 | 5.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.6% | +3.8pp | +10.9% | ✗ |
+| 2014-01-10 | $834.76 | MasterCard Incorporated 8-K: Q3 2013 results | 3.05 | -0.10 | 5.34x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.1% | +0.5pp | +11.3% | ✗ |
+| 2014-01-17 | $818.42 | MasterCard Incorporated 8-K: Q3 2013 results | 3.05 | -0.06 | 4.14x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +9.8% | +3.2pp | +13.6% | ✗ |
+| 2014-01-24 | $78.51 | MasterCard Incorporated 8-K: Q3 2013 results | 3.05 | +0.01 | 2.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +13.6% | +2.6pp | +18.5% | ✗ |
+| 2014-01-31 | $75.68 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.33 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.2% | +5.9pp | +23.1% | ✗ |
+| 2014-02-07 | $76.31 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.34 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +10.0% | +0.9pp | +22.1% | ✗ |
+| 2014-02-14 | $77.39 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.36 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +11.2% | +5.4pp | +20.3% | ✗ |
+| 2014-02-21 | $75.70 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.32 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +16.2% | +7.4pp | +22.9% | ✗ |
+| 2014-02-28 | $77.72 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.36 | 1.61x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.2% | +5.1pp | +19.6% | ✗ |
+| 2014-03-07 | $77.94 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.36 | 1.64x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +14.8% | +4.0pp | +19.2% | ✗ |
+| 2014-03-14 | $76.34 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.32 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.9% | +3.9pp | +21.7% | ✗ |
+| 2014-03-21 | $75.99 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.30 | 1.45x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +23.1% | +8.7pp | +22.3% | ✗ |
+| 2014-03-28 | $73.22 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.23 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.2% | +12.2pp | +27.0% | ✗ |
+| 2014-04-04 | $72.18 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.20 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.3% | +18.2pp | +29.0% | ✗ |
+| 2014-04-11 | $68.68 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.12 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +37.9% | +20.9pp | +35.8% | ✗ |
+| 2014-04-17 | $74.13 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.25 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.1% | +16.2pp | +26.0% | ✗ |
+| 2014-04-25 | $70.66 | MasterCard Incorporated 8-K: Q4 2013 results | 2.50 | -0.16 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +39.0% | +22.6pp | +32.4% | ✗ |
+| 2014-05-02 | $73.78 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.03 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +34.2% | +19.2pp | +27.0% | ✗ |
+| 2014-05-09 | $74.38 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.04 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +31.7% | +17.8pp | +26.1% | ✗ |
+| 2014-05-16 | $73.75 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.02 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +32.1% | +17.7pp | +27.3% | ✗ |
+| 2014-05-23 | $76.45 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.09 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.0% | +13.8pp | +22.8% | ✗ |
+| 2014-05-30 | $76.45 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.09 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.7% | +15.3pp | +22.9% | ✗ |
+| 2014-06-06 | $77.47 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.11 | 1.50x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | +13.9pp | +21.4% | ✗ |
+| 2014-06-13 | $75.94 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.07 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +25.7% | +14.0pp | +23.9% | ✗ |
+| 2014-06-20 | $73.81 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.02 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +29.5% | +19.1pp | +27.5% | ✗ |
+| 2014-06-27 | $73.40 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.00 | 1.16x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +23.0% | +16.8pp | +28.1% | ✗ |
+| 2014-07-03 | $76.74 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.09 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.4% | +7.2pp | +22.5% | ✗ |
+| 2014-07-11 | $75.83 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.06 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +18.8% | +6.0pp | +23.8% | ✗ |
+| 2014-07-18 | $77.50 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.10 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +19.9% | +6.2pp | +21.0% | ✗ |
+| 2014-07-25 | $75.75 | MasterCard Incorporated 8-K: Q1 2014 results | 2.65 | -0.05 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.5% | +10.7pp | +23.7% | ✗ |
+| 2014-08-01 | $74.98 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.51 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.6% | +11.5pp | +24.9% | ✗ |
+| 2014-08-08 | $75.17 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.51 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.5% | +13.3pp | +24.6% | ✗ |
+| 2014-08-15 | $75.21 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.51 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.0% | +13.7pp | +24.5% | ✗ |
+| 2014-08-22 | $76.48 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.54 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +27.0% | +13.0pp | +22.4% | ✗ |
+| 2014-08-29 | $75.81 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.52 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.4% | +16.4pp | +23.6% | ✗ |
+| 2014-09-05 | $76.86 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.54 | 1.35x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.1% | +16.3pp | +22.1% | ✗ |
+| 2014-09-12 | $75.47 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.50 | 1.22x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.4% | +21.5pp | +24.5% | ✗ |
+| 2014-09-19 | $77.28 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.54 | 1.34x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.7% | +20.1pp | +21.8% | ✗ |
+| 2014-09-26 | $75.06 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.48 | 1.16x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.5% | +24.0pp | +25.7% | ✗ |
+| 2014-10-03 | $74.33 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.46 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +38.8% | +24.7pp | +27.2% | ✗ |
+| 2014-10-10 | $70.50 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.38 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +47.6% | +29.7pp | +34.3% | ✗ |
+| 2014-10-17 | $71.56 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.40 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +42.9% | +25.7pp | +32.4% | ✗ |
+| 2014-10-24 | $74.00 | MasterCard Incorporated 8-K: Q2 2014 results | 2.20 | -0.45 | 1.06x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +41.3% | +27.6pp | +28.2% | ✗ |
+| 2014-10-31 | $83.75 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.55 | 1.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.3% | +19.7pp | +13.3% | ✗ |
+| 2014-11-07 | $84.80 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.58 | 1.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.6% | +17.6pp | +12.1% | ✗ |
+| 2014-11-14 | $84.05 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.55 | 1.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.0% | +11.8pp | +13.2% | ✗ |
+| 2014-11-21 | $84.72 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.57 | 1.91x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.7% | +16.0pp | +12.4% | ✗ |
+| 2014-11-28 | $87.29 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.62 | 2.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.0% | +9.5pp | +9.2% | ✗ |
+| 2014-12-05 | $89.08 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.66 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +17.8% | +7.5pp | +7.2% | ✗ |
+| 2014-12-12 | $84.13 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.52 | 1.68x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.4% | +7.5pp | +13.6% | ✗ |
+| 2014-12-19 | $86.44 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.57 | 1.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.4% | +8.0pp | +10.7% | ✗ |
+| 2014-12-26 | $87.77 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.60 | 2.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +20.9% | +8.4pp | +9.1% | ✗ |
+| 2015-01-02 | $85.68 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.55 | 1.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | +9.1pp | +11.9% | ✗ |
+| 2015-01-09 | $84.44 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.51 | 1.63x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.1% | +13.9pp | +13.9% | ✗ |
+| 2015-01-16 | $83.80 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.49 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.5% | +14.5pp | +15.1% | ✗ |
+| 2015-01-23 | $84.39 | MasterCard Incorporated 8-K: Q3 2014 results | 2.35 | -0.50 | 1.60x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.6% | +17.0pp | +14.8% | ✗ |
+| 2015-01-30 | $82.03 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.14 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +35.0% | +16.6pp | +18.7% | ✗ |
+| 2015-02-06 | $84.16 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.17 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +28.4% | +12.8pp | +16.1% | ✓ |
+| 2015-02-13 | $87.14 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.23 | 1.00x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +25.9% | +10.8pp | +12.7% | ✗ |
+| 2015-02-20 | $90.79 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.31 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +22.1% | +6.7pp | +8.6% | ✗ |
+| 2015-02-27 | $90.13 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.29 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +24.3% | +7.6pp | +9.9% | ✗ |
+| 2015-03-06 | $90.79 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.30 | 1.17x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +24.3% | +5.5pp | +9.6% | ✗ |
+| 2015-03-13 | $87.75 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.24 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +28.8% | +9.0pp | +13.9% | ✗ |
+| 2015-03-20 | $89.82 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.28 | 1.11x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +26.8% | +10.0pp | +11.8% | ✗ |
+| 2015-03-27 | $87.25 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.23 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.0% | +12.1pp | +15.5% | ✓ |
+| 2015-04-02 | $87.03 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.22 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +30.9% | +12.4pp | +16.1% | ✓ |
+| 2015-04-10 | $88.57 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.25 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +28.5% | +12.3pp | +14.6% | ✗ |
+| 2015-04-17 | $86.93 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.21 | 0.96x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +31.4% | +14.3pp | +17.1% | ✓ |
+| 2015-04-24 | $90.72 | MasterCard Incorporated 8-K: Q4 2014 results | 2.40 | -0.29 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +29.2% | +13.0pp | +12.5% | ✗ |
+| 2015-04-30 | $90.21 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.70 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.6% | +12.2pp | +13.5% | ✗ |
+| 2015-05-08 | $93.51 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.76 | 1.30x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.3% | +8.9pp | +10.0% | ✗ |
+| 2015-05-15 | $93.22 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.75 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.4% | +11.2pp | +10.8% | ✗ |
+| 2015-05-22 | $92.69 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.74 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.0% | +13.4pp | +11.9% | ✗ |
+| 2015-05-29 | $92.26 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.73 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +33.5% | +14.8pp | +12.9% | ✗ |
+| 2015-06-05 | $92.62 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.73 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +37.6% | +17.0pp | +13.0% | ✗ |
+| 2015-06-12 | $93.77 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.75 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.4% | +10.3pp | +12.2% | ✗ |
+| 2015-06-19 | $94.81 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.77 | 1.35x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.4% | +11.1pp | +11.5% | ✗ |
+| 2015-06-26 | $94.51 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.76 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.3% | +12.1pp | +12.5% | ✗ |
+| 2015-07-02 | $94.24 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.75 | 1.29x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +30.5% | +9.5pp | +13.5% | ✗ |
+| 2015-07-10 | $94.62 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.76 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.4% | +10.2pp | +13.6% | ✗ |
+| 2015-07-17 | $96.08 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.79 | 1.41x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.3% | +14.5pp | +12.6% | ✗ |
+| 2015-07-24 | $95.83 | MasterCard Incorporated 8-K: Q1 2015 results | 2.15 | -0.78 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +36.8% | +13.8pp | +13.7% | ✗ |
+| 2015-07-30 | $98.41 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.83 | 1.53x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +31.6% | +10.2pp | +11.3% | ✗ |
+| 2015-08-07 | $97.77 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.82 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.0% | +11.4pp | +12.8% | ✗ |
+| 2015-08-14 | $97.89 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.82 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +35.5% | +13.5pp | +13.4% | ✗ |
+| 2015-08-21 | $90.68 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.68 | 1.07x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.2% | +19.9pp | +23.2% | ✗ |
+| 2015-08-28 | $94.08 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.74 | 1.24x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +44.0% | +16.7pp | +19.5% | ✗ |
+| 2015-09-04 | $90.53 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.68 | 1.06x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.9% | +15.6pp | +24.9% | ✗ |
+| 2015-09-11 | $91.35 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.69 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.2% | +25.9pp | +24.5% | ✗ |
+| 2015-09-18 | $92.15 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.70 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.2% | +22.7pp | +24.3% | ✗ |
+| 2015-09-25 | $91.30 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.69 | 1.08x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.5% | +19.7pp | +26.4% | ✗ |
+| 2015-10-02 | $92.07 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.70 | 1.12x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +55.8% | +21.6pp | +26.2% | ✗ |
+| 2015-10-09 | $95.82 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.77 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.6% | +21.9pp | +22.1% | ✗ |
+| 2015-10-16 | $97.64 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.80 | 1.44x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.4% | +21.3pp | +20.7% | ✗ |
+| 2015-10-23 | $99.79 | MasterCard Incorporated 8-K: Q2 2015 results | 2.15 | -0.84 | 1.59x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.5% | +19.7pp | +19.0% | ✗ |
+| 2015-10-30 | $98.99 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.82 | 1.51x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.1% | +24.2pp | +20.8% | ✗ |
+| 2015-11-06 | $101.50 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.87 | 1.69x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.5% | +21.9pp | +18.7% | ✗ |
+| 2015-11-13 | $96.86 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.77 | 1.37x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.2% | +24.1pp | +25.3% | ✗ |
+| 2015-11-20 | $99.50 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.82 | 1.54x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.0% | +24.2pp | +22.9% | ✗ |
+| 2015-11-27 | $98.67 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.81 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.7% | +28.1pp | +24.7% | ✗ |
+| 2015-12-04 | $98.70 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.81 | 1.49x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.0% | +16.6pp | +25.6% | ✗ |
+| 2015-12-11 | $94.83 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.73 | 1.23x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.8% | +24.4pp | +31.6% | ✗ |
+| 2015-12-18 | $96.29 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.75 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +60.7% | +22.0pp | +30.6% | ✗ |
+| 2015-12-24 | $98.59 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.80 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.7% | +20.1pp | +28.4% | ✗ |
+| 2015-12-31 | $97.36 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.77 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.1% | +21.7pp | +30.8% | ✗ |
+| 2016-01-08 | $89.89 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.64 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +79.1% | +31.5pp | +42.7% | ✗ |
+| 2016-01-15 | $88.71 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.62 | 0.93x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +84.9% | +32.0pp | +45.6% | ✗ |
+| 2016-01-22 | $88.00 | MasterCard Incorporated 8-K: Q3 2015 results | 2.15 | -0.61 | 0.90x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +93.2% | +39.9pp | +48.0% | ✗ |
+| 2016-01-29 | $89.03 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.17 | 0.76x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +91.2% | +39.5pp | +47.6% | ✗ |
+| 2016-02-05 | $82.76 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.02 | 0.57x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +100.9% | +55.5pp | +60.3% | ✗ |
+| 2016-02-12 | $84.89 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.07 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +100.1% | +53.0pp | +57.6% | ✗ |
+| 2016-02-19 | $86.79 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.12 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +104.3% | +57.2pp | +55.5% | ✗ |
+| 2016-02-26 | $87.57 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.14 | 0.71x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 8/8 FAIR | +105.1% | +57.8pp | +55.4% | ✗ |
+| 2016-03-04 | $90.05 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.28 | 0.79x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.2% | +57.3pp | +52.4% | ✗ |
+| 2016-03-11 | $88.58 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.16 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +108.8% | +66.6pp | +56.5% | ✗ |
+| 2016-03-18 | $92.31 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.32 | 0.86x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +99.6% | +60.8pp | +51.7% | ✗ |
+| 2016-03-24 | $91.91 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.31 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +88.8% | +57.1pp | +53.8% | ✗ |
+| 2016-04-01 | $95.87 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.38 | 1.01x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +84.5% | +52.8pp | +48.6% | ✗ |
+| 2016-04-08 | $93.79 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.35 | 0.92x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.8% | +51.2pp | +53.1% | ✗ |
+| 2016-04-15 | $96.68 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.40 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.1% | +49.9pp | +49.7% | ✗ |
+| 2016-04-22 | $97.45 | MasterCard Incorporated 8-K: Q4 2015 results | 2.45 | -0.41 | 1.06x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.5% | +51.4pp | +49.8% | ✗ |
+| 2016-04-29 | $96.99 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.77 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +83.2% | +49.5pp | +51.7% | ✗ |
+| 2016-05-06 | $96.68 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.76 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +96.5% | +62.6pp | +53.6% | ✗ |
+| 2016-05-13 | $95.36 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.74 | 0.96x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +104.6% | +66.8pp | +57.3% | ✗ |
+| 2016-05-20 | $95.47 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.74 | 0.97x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +101.3% | +64.7pp | +58.6% | ✗ |
+| 2016-05-27 | $97.18 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.77 | 1.04x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | +98.5% | +64.6pp | +57.3% | ✗ |
+| 2016-06-03 | $96.03 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.74 | 0.98x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +105.3% | +70.7pp | +60.3% | ✗ |
+| 2016-06-10 | $95.21 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.73 | 0.94x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +112.0% | +75.1pp | +63.3% | ✗ |
+| 2016-06-17 | $93.29 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.69 | 0.86x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +115.8% | +77.0pp | +68.3% | ✗ |
+| 2016-06-24 | $91.47 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.66 | 0.80x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +122.2% | +82.3pp | +73.3% | ✗ |
+| 2016-07-01 | $88.85 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.49 | 0.71x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +123.2% | +89.4pp | +80.1% | ✗ |
+| 2016-07-08 | $88.56 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.49 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +127.3% | +93.3pp | +82.1% | ✗ |
+| 2016-07-15 | $90.93 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.64 | 0.77x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | +128.5% | +94.5pp | +79.0% | ✗ |
+| 2016-07-22 | $93.66 | MasterCard Incorporated 8-K: Q1 2016 results | 2.00 | -0.68 | 0.85x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +122.6% | +89.5pp | +75.5% | ✗ |
+| 2016-07-29 | $95.24 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.28 | 0.91x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +115.0% | +81.0pp | +74.2% | ✗ |
+| 2016-08-05 | $96.88 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.21 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +109.6% | +75.2pp | +72.7% | ✗ |
+| 2016-08-12 | $96.12 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.19 | 0.94x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +112.7% | +78.7pp | +75.6% | ✗ |
+| 2016-08-19 | $95.22 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.17 | 0.90x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +115.3% | +80.5pp | +78.8% | ✗ |
+| 2016-08-26 | $96.47 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.20 | 0.95x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +118.9% | +82.2pp | +77.9% | ✗ |
+| 2016-09-02 | $97.89 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.22 | 0.99x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +122.1% | +84.7pp | +77.0% | ✗ |
+| 2016-09-09 | $98.15 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.22 | 1.00x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +116.9% | +77.6pp | +77.8% | ✗ |
+| 2016-09-16 | $99.36 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.25 | 1.06x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +121.2% | +80.9pp | +77.1% | ✗ |
+| 2016-09-23 | $101.66 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.29 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +120.1% | +80.3pp | +74.6% | ✗ |
+| 2016-09-30 | $101.77 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.29 | 1.15x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +120.5% | +81.6pp | +76.0% | ✗ |
+| 2016-10-07 | $102.25 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.29 | 1.16x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +110.4% | +72.0pp | +76.7% | ✗ |
+| 2016-10-14 | $100.88 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.26 | 1.10x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +104.3% | +70.2pp | +80.2% | ✗ |
+| 2016-10-21 | $102.85 | MasterCard Incorporated 8-K: Q2 2016 results | 2.35 | -0.30 | 1.17x | WATCHLIST | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +99.3% | +65.6pp | +77.9% | ✗ |
+| 2016-10-28 | $106.90 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.45 | 1.39x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +86.5% | +57.1pp | +72.2% | ✗ |
+| 2016-11-04 | $103.03 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.36 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +93.7% | +58.7pp | +79.5% | ✗ |
+| 2016-11-11 | $104.62 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.40 | 1.26x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +98.3% | +65.5pp | +77.8% | ✗ |
+| 2016-11-18 | $104.78 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.40 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +91.8% | +62.0pp | +78.5% | ✗ |
+| 2016-11-25 | $105.73 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.42 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +74.5% | +51.2pp | +77.4% | ✗ |
+| 2016-12-02 | $101.10 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.22 | 1.09x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +100.7% | +70.8pp | +86.5% | ✗ |
+| 2016-12-09 | $104.41 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.39 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +90.0% | +69.3pp | +81.6% | ✗ |
+| 2016-12-16 | $103.43 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.37 | 1.20x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +90.7% | +71.2pp | +84.2% | ✗ |
+| 2016-12-23 | $104.71 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.40 | 1.27x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +69.1% | +58.1pp | +82.6% | ✗ |
+| 2016-12-30 | $103.25 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.37 | 1.19x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +82.1% | +66.9pp | +85.7% | ✗ |
+| 2017-01-06 | $107.76 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.46 | 1.42x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +77.6% | +62.2pp | +78.4% | ✗ |
+| 2017-01-13 | $108.70 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.48 | 1.48x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +82.1% | +63.6pp | +77.4% | ✗ |
+| 2017-01-20 | $109.96 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.51 | 1.56x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +85.5% | +63.6pp | +75.9% | ✗ |
+| 2017-01-27 | $109.84 | MasterCard Incorporated 8-K: Q3 2016 results | 2.35 | -0.50 | 1.53x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 6/8 RICH | +86.6% | +66.2pp | +76.7% | ✗ |
+| 2017-02-01 | $105.00 | MasterCard Incorporated 8-K: Q4 2016 results | 2.10 | -1.13 | 1.62x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +105.5% | +82.5pp | +85.4% | ✗ |
+| 2017-02-10 | $107.27 | MasterCard Incorporated 8-K: Q4 2016 results | 2.10 | -1.21 | 1.82x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +103.8% | +82.7pp | +82.5% | ✗ |
+| 2017-02-17 | $109.42 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.07 | 2.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +104.8% | +82.6pp | +79.8% | ✗ |
+| 2017-02-24 | $111.00 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.12 | 2.18x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +103.0% | +80.9pp | +77.9% | ✗ |
+| 2017-03-03 | $111.74 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.13 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +105.2% | +83.4pp | +77.6% | ✗ |
+| 2017-03-10 | $111.21 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.12 | 2.21x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +101.3% | +81.7pp | +79.2% | ✗ |
+| 2017-03-17 | $112.83 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.15 | 2.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +106.6% | +83.7pp | +77.5% | ✗ |
+| 2017-03-24 | $111.98 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.13 | 2.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +107.8% | +84.1pp | +79.8% | ✗ |
+| 2017-03-31 | $112.47 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.14 | 2.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +111.1% | +87.0pp | +80.0% | ✗ |
+| 2017-04-07 | $112.24 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.13 | 2.28x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +112.4% | +85.4pp | +81.5% | ✗ |
+| 2017-04-13 | $111.22 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.09 | 2.10x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +116.6% | +87.5pp | +84.3% | ✗ |
+| 2017-04-21 | $114.27 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.28 | 2.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +112.6% | +84.7pp | +80.4% | ✗ |
+| 2017-04-28 | $116.32 | MasterCard Incorporated 8-K: Q4 2016 results | 2.30 | -1.34 | 2.83x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +113.9% | +86.4pp | +78.4% | ✗ |
+| 2017-05-03 | $117.33 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.46 | 3.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +113.1% | +85.6pp | +77.9% | ✗ |
+| 2017-05-12 | $117.13 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.45 | 2.98x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +113.0% | +88.3pp | +79.2% | ✗ |
+| 2017-05-19 | $117.58 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.46 | 3.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +116.6% | +92.4pp | +79.5% | ✗ |
+| 2017-05-26 | $121.63 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.59 | 3.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +108.5% | +87.3pp | +74.5% | ✗ |
+| 2017-06-02 | $125.20 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.72 | 5.31x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +102.5% | +85.7pp | +70.3% | ✗ |
+| 2017-06-09 | $123.04 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.63 | 4.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +117.7% | +95.4pp | +74.2% | ✗ |
+| 2017-06-16 | $121.96 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.58 | 3.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +115.0% | +92.1pp | +76.8% | ✗ |
+| 2017-06-23 | $124.01 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.66 | 4.61x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +115.0% | +89.8pp | +74.9% | ✗ |
+| 2017-06-30 | $121.45 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.55 | 3.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +119.5% | +94.1pp | +79.6% | ✗ |
+| 2017-07-07 | $122.20 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.58 | 3.87x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +124.2% | +96.7pp | +79.5% | ✗ |
+| 2017-07-14 | $127.01 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.76 | 5.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +121.8% | +95.2pp | +73.8% | ✗ |
+| 2017-07-21 | $129.27 | MasterCard Incorporated 8-K: Q1 2017 results | 2.05 | -1.89 | 6.92x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +114.9% | +90.3pp | +71.9% | ✗ |
+| 2017-07-28 | $127.91 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.74 | 6.02x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +122.3% | +95.7pp | +74.8% | ✗ |
+| 2017-08-04 | $129.82 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -2.04 | 7.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +109.3% | +86.8pp | +73.4% | ✗ |
+| 2017-08-11 | $128.55 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -2.04 | 6.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +115.6% | +91.9pp | +76.1% | ✗ |
+| 2017-08-18 | $131.14 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.88 | 8.12x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +110.9% | +87.6pp | +73.7% | ✗ |
+| 2017-08-25 | $132.75 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.88 | 9.37x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +106.5% | +85.8pp | +72.7% | ✗ |
+| 2017-09-01 | $133.24 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.88 | 9.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +112.8% | +90.7pp | +73.0% | ✗ |
+| 2017-09-08 | $137.22 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.88 | 19.07x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +114.0% | +88.9pp | +68.9% | ✗ |
+| 2017-09-15 | $141.58 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.88 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.7% | +72.2pp | +64.5% | ✗ |
+| 2017-09-22 | $141.89 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.88 | 614.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +92.7% | +68.9pp | +65.0% | ✗ |
+| 2017-09-29 | $141.20 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.78 | 102.89x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +92.2% | +70.4pp | +66.5% | ✗ |
+| 2017-10-06 | $143.52 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +92.3% | +72.5pp | +64.5% | ✗ |
+| 2017-10-13 | $147.34 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +88.8% | +68.5pp | +61.2% | ✗ |
+| 2017-10-20 | $145.38 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +87.7% | +67.8pp | +64.3% | ✗ |
+| 2017-10-27 | $148.52 | MasterCard Incorporated 8-K: Q2 2017 results | 2.05 | -1.91 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.5% | +62.4pp | +61.7% | ✗ |
+| 2017-11-01 | $148.89 | MasterCard Incorporated 8-K: Q3 2017 results | 2.25 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +89.0% | +66.0pp | +62.3% | ✗ |
+| 2017-11-10 | $149.54 | MasterCard Incorporated 8-K: Q3 2017 results | 2.25 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +85.4% | +61.6pp | +62.6% | ✗ |
+| 2017-11-17 | $149.02 | MasterCard Incorporated 8-K: Q3 2017 results | 2.25 | -1.62 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +90.0% | +65.0pp | +64.3% | ✗ |
+| 2017-11-24 | $152.74 | MasterCard Incorporated 8-K: Q3 2017 results | 2.25 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +86.5% | +63.1pp | +61.4% | ✗ |
+| 2017-12-01 | $149.69 | MasterCard Incorporated 8-K: Q3 2017 results | 2.25 | -1.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.8% | +74.0pp | +65.8% | ✗ |
+| 2017-12-08 | $149.89 | MasterCard Incorporated 8-K: Q3 2017 results | 2.25 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +95.3% | +72.7pp | +66.6% | ✗ |
+| 2017-12-15 | $153.40 | MasterCard Incorporated 8-K: Q3 2017 results | 2.25 | -1.60 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +94.5% | +72.0pp | +64.0% | ✗ |
+| 2017-12-22 | $150.85 | MasterCard Incorporated 8-K: Q3 2017 results | 2.25 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +99.5% | +75.6pp | +68.2% | ✗ |
+| 2017-12-29 | $151.36 | MasterCard Incorporated 8-K: Q3 2017 results | 2.25 | -1.65 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +100.2% | +75.2pp | +68.9% | ✗ |

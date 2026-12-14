@@ -355,7 +355,9 @@ date; from MNST 2022-2026 the planted vintage's GENAI and GLP1 readings and the 
 full-year actuals); MA: the V plants (a print with absurd revenue, gross revenues, special items, margins, gaps, EPS and notes and
 absurd full-year actuals for the year after the latest vintage before CUTOFF, planted outlook words for the cutoff's year and the next,
 a later Q4 print with absurd actuals for the year after, a later vintage with every text and figure the models quote planted, a planted
-listing, window start and kind, an excluded year and the excluded early years readmitted; the generic guide, dividend and listing). Run
+listing, window start and kind, an excluded year and the excluded early years readmitted; the generic guide, dividend and listing;
+from MA 2014-2017 a planted restatement of every year's net revenue, a planted pointer to slides on the website, a later 10-K's planted
+gross revenue on the latest real print, a later name and the later vintage's planted theme words). Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -2674,6 +2676,18 @@ try:
                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02",
                  listing="1990-01-02", kind="CYCLICAL", eps_first_excluded={}, margin_signal_name="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+        # (MA 2014-2017) the planted print restates every year's net revenue of the latest vintage before CUTOFF ('restates_revenue')
+        # and points to slides posted on the website ('outlook_elsewhere'); the latest real print before CUTOFF gets a later 10-K's
+        # planted gross revenue ('gross_later'); a later name ('company_names'); the later vintage's planted words on the live themes
+        last["restates_revenue"] = {y: 0.01 for y in v0["revenue_usd_b"]}
+        last["restates_revenue_note"] = "PLANTED"
+        last["outlook_elsewhere"] = "PLANTED"
+        # (a real gross_later, Q4 2016's from the FY2016 10-K, is left as it is: replacing it would change the dates after its own date)
+        real = max((p for p in f["prints"] if p["published"] < cutoff and "gross_later" not in p), key=lambda p: p["published"])
+        real["gross_later"] = {"published": later, "source": real["source"], "gross_m": 99999.0, "gross_prior_m": 1.0,
+                               "rows": ["PLANTED"], "note": "PLANTED"}
+        f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED", "quote": "PLANTED"})
+        v["theme_words"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
     if TICKER == "SPGI":   # absurd full-year actuals on the planted print, for the year after the latest vintage before CUTOFF, a later
                            # guide in the growth form only (so the latest EPS guide is a growth guide on a planted base), and a later
                            # vintage whose every text and figure the models quote is planted (SPGI 2008-2009)

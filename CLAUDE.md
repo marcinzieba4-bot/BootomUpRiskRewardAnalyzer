@@ -2851,7 +2851,7 @@ touching either directory.
   188/188, controls 35/35, leak scan 0, forward references 0, self-text 0 misses, firewall 0 changes at 13 cutoffs; the live
   `kkr_signal_model.py` and any KKR profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026
   analyses, never inputs (retro/README.md, "KKR").
-  MA (MasterCard Incorporated, NYSE: MA, CIK 1141391), the seventy-third ticker, sits in `staging/retrospective/MA` (2008-01-04 to 2009-12-31 so far),
+  MA (MasterCard Incorporated, NYSE: MA, CIK 1141391), the seventy-third ticker, sits in `staging/retrospective/MA` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the V machinery (`build_ma.py`,
   `ma_engine.py.tmpl`, `retro/generators/ma/`) with a calendar fiscal year; prices as traded (Yahoo's 2014-01-22 ten-for-one split undone,
   the builder refusing any split fact until encoded); EPS is diluted EPS on the shares as reclassified at the 2006 IPO, each year from the
@@ -2884,7 +2884,25 @@ touching either directory.
   the range; DURABLE, CLOUD out of scope with its scope quoted from its live date; CHEAP 95, FAIR 58, RICH 56 of 209 dates (RICH on
   every date from 2013-05-02); GAAP throughout moves 51 classes, the 2011-2012 provisions as recurring 37, the objectives as BASE 48,
   the signals at BEAR 153; verbatim 279/279, controls 27/27, firewall 0 changes at 22 cutoffs; built in a new session without opening
-  the 2008-2009 outcomes or findings (retro/README.md, "MA 2010-2013").
+  the 2008-2009 outcomes or findings (retro/README.md, "MA 2010-2013"). From 2014 (a full-data batch, `gen_ma_1417.py` appending to
+  the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none refused; the ten-for-one split
+  is a `splits` record effective on Yahoo's date, 2014-01-22 (`on_basis`, the V encoding, new in `build_ma.py`: per-share facts published
+  before it divided by 10, share counts multiplied by 10, prices as traded); the FY2013-FY2016 10-Ks are four more vintages, each the ten
+  fiscal years to its latest one (a Q4 print's year keeps it at ten, new for MA); EPS at the company's figure excluding the special items
+  each Q4 release lists, as decided in 2008 (FY13 $2.61, FY15 $3.43 with the 2015 pension plan termination read as a listed one-off, FY16
+  $3.77; GAAP $2.56, $3.35, $3.69), FY2014 GAAP $3.10 ("There were no Special Items recorded in 2014"), FY2012 $2.20 as the Q4 2013 release
+  prints it on the split basis (`restates`); the Q1 2015 presentation's prepaid program management fees revision restates 2013-2014 net
+  revenue from its date (`restates_revenue`, the JPM encoding, new; 0 classes); still no outlook in numbers ("Thoughts for" headings to Q1
+  2016, then slides posted, not filed: `outlook_elsewhere`, new; the investment community meetings' words and 2016-2018 objectives no
+  field), so the last full year's EPS stands and BASE is the latest quarter's net revenue growth plus the buyback; the Q4 2016 release
+  prints no gross revenue, so the net-to-gross signal is n/r (BASE) on 2 dates through `ma2_engine.py.tmpl`, the None-tolerant copy, then
+  the FY2016 10-K's year less the nine months (`gross_later`, the MNST encoding); Mastercard Incorporated from 2016-09-30
+  (`company_names`); dividends $0.11 (split basis), $0.16, $0.19, $0.22 from the 10-Ks that first state them; DURABLE; ECOMMERCE,
+  STREAMING and ENERGY_TRANSITION join CLOUD, each read on the vintage's 10-K words and out of scope (`theme_words`, the AXP encoding);
+  no anachronism added; RICH 178, FAIR 30 of 208 dates; a five-year window moves 48 classes, GAAP EPS throughout 27, the signals at BEAR
+  30; a first-draft text leak (the 2015 pension termination named in the FY2013-FY2014 vintages' note) was flagged by `retro_tool run`'s
+  year warning and fixed before any outcome; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
+  "MA 2014-2017").
   C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the WFC bank machinery
   (`build_c.py`, `c_engine.py.tmpl`, `retro/generators/c/`); C is the series key, matched as such, never as a bare letter; Yahoo's series is
