@@ -2785,7 +2785,7 @@ touching either directory.
   data centers a demand source; `theme_notes`, text only); no anachronism added; CHEAP 205, FAIR 26, RICH 25 of 256 dates; the signals
   at BEAR move 128 classes, a five-year window 30; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "VMC 2022-2026").
-  PGR (The Progressive Corporation, NYSE: PGR, CIK 80661), the seventy-fourth ticker, sits in `staging/retrospective/PGR` (2008-01-04 to 2021-12-31 so far),
+  PGR (The Progressive Corporation, NYSE: PGR, CIK 80661), the seventy-fourth ticker, sits in `staging/retrospective/PGR` (2008-01-04 to 2026-12-11),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the CB insurer
   machinery (`build_pgr.py`, `pgr_engine.py.tmpl`, `retro/generators/pgr/`) with CB's signal set (net premiums earned, the combined ratio,
   investment income, book value per share, the pre-tax margin) and Progressive's own rule-T thresholds over 1997-2006; Progressive files a
@@ -2841,7 +2841,20 @@ touching either directory.
   risk sentence a risk to auto insurance demand); no anachronism added; RICH 101, CHEAP 85, FAIR 23 of 209 dates (RICH on all of 2018,
   CHEAP from the Q4 2019 print on FY19's $6.72 and FY20's $9.66); a five-year window moves 74 classes, the signals at BEAR 48, revenue as
   net premiums earned 26, FY2017 without the Tax Act benefit 8; built in a new session without opening the 2008-2017 outcomes or findings
-  (retro/README.md, "PGR 2018-2021").
+  (retro/README.md, "PGR 2018-2021"). From 2022 (a full-data batch, `gen_pgr_2226.py` appending to the 2008-2021
+  sheet, every earlier fact asserted unchanged; PGR's last range): 258 dates, 2022-01-07 to 2026-12-11 (the last complete week before the
+  batch began), none refused, no Yahoo factor; the FY2021-FY2025 10-Ks are five more vintages (each Ten Year Summary, whole millions from the
+  FY2024 annual report as published), the 20 quarter-end releases the prints, read as before (45 of 45 derived quarters equal the 10-Qs'),
+  the readers widened for the 2024 layout (no year-ago month column) and the whole-million releases from the December 2024 results; GAAP every
+  year (FY21 $5.66, FY22 $1.18 with the $224.8M ARX goodwill impairment and the realized losses, FY23 $6.58, FY24 $14.40, FY25 $19.23 with the
+  $1,224M Florida policyholder credits; no year near the one-off tests), so BEAR is FY21-FY22's -79.2%/yr from the Q4 2022 print; the Series B
+  preferred redeemed in February 2024, as published; still no guide in any filing; three Friday prints and the Thursday before Good Friday
+  2022 date their own week; dividends under the 2019 policy: $1.90, then $0.40 from the FY2022 10-K (the first filing that states no annual
+  dividend for 2022), $1.15, $4.90 and $13.90; CYCLICAL on every vintage; GENAI and GLP1 read on each 10-K's words and out of scope (AI as a
+  technology Progressive adopts and is regulated on; no GLP-1 words; `theme_reads`, text only); no anachronism added; RICH 166, CHEAP 64, FAIR
+  28 of 258 dates (RICH on all of 2023-2024 on FY22's $1.18 and FY23's $6.58, CHEAP on all of 2026); a five-year window moves 39 classes, the
+  signals at BEAR 27, FY2022 excluded 12; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
+  "PGR 2022-2026").
   KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2017-12-29 so far; 2008-01-04 to 2011-02-18 refused),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the AWK
   gate-and-model machinery (`build_kkr.py`, `kkr_engine.py.tmpl`, `retro/generators/kkr/`); the common units first traded on the NYSE on

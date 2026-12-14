@@ -56479,6 +56479,157 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/PGR/FINDINGS.md`: hypotheses, never inputs.
 
+### PGR 2022-2026: five more vintages, the releases in whole millions, the ARX goodwill impairment and the Florida policyholder credits as statement lines, no annual dividend for 2022, GENAI and GLP1 read on the 10-Ks' words, the last date 2026-12-11
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for PGR, 2022-2026. same rules as before"); the code is branch
+`claude/gifted-tesla-lvade2` at 13b8ed8927 (the coordinating session's merge of PGR 2018-2021), nothing else merged in. PGR's last range.
+Built in a new session without opening the 2008-2021 outcomes or findings (`staging/retrospective/PGR/FINDINGS.md`, `SERIES.md` and the
+`outcome.json` files were not read before the build, validation and firewall were committed); MA, C, FISV and KKR, extended in other sessions
+at the same time, and the live 2026 PGR analyses were not opened. The method is still r2, the engine and its rule-T thresholds are
+unchanged. **A full-data batch:** on 2026-12-14 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name.
+
+```bash
+python3 retro/tools/edgar.py fetch 80661 DIR --from 2006-10-01 --to 2026-12-11 --forms 8-K 8-K/A 10-Q 10-K 10-K/A   # plus gen_pgr.py's downloads
+python3 -I retro/generators/pgr/gen_pgr.py --filings DIR --out SCRATCH/PGR_0809.json        # then gen_pgr_1013.py, gen_pgr_1417.py and
+python3 -I retro/generators/pgr/gen_pgr_1821.py --filings DIR --sheet SCRATCH/PGR_1417.json --out SCRATCH/PGR_1821.json   # (= the 2008-2021 sheet)
+python3 -I retro/generators/pgr/gen_pgr_2226.py --filings DIR --sheet SCRATCH/PGR_1821.json --out retro/facts/PGR.json
+python3 -I retro/tools/verbatim.py DIR/checklist_pgr_2226.json                       # 646/646
+python3 retro/build_pgr.py --weekly 2022-01-03 2026-12-11                            # 258 dates, 2022-01-07 .. 2026-12-11
+python3 retro/generators/pgr/controls_pgr.py --from 2022-01-01 --to 2026-12-11 --start 2022-01-03 --end 2026-12-11
+python3 retro/generators/pgr/sens_pgr_2226.py SCRATCH
+```
+
+`gen_pgr_2226.py` reads the sheet `gen_pgr_1821.py` writes and asserts every earlier fact unchanged; it reuses `gen_pgr.py`'s readers.
+**Regression:** the 2008-2021 sheet regenerates byte for byte from the filings, and the 732 earlier models rebuild unchanged with the
+extended sheet and builder (`git status` clean; the builder's only change is its docstring). The fact sheet only gains facts (3,187 lines,
+the `_doc` line the one changed). The first date is 2022-01-07, the Friday of the week after 2021-12-31; the last is 2026-12-11, the last
+complete week before the batch started on 2026-12-14 (the coordinator's end date for this batch, a fortnight past the other 2022-2026
+batches' 2026-11-27). The newest dates have no outcome yet, and those whose horizons have not elapsed get only the outcomes the tool can
+compute.
+
+Read, by the session's model directly with no delegated transcription: every 8-K of 2022-01 to 2026-12-11 (75: the 20 quarter-end releases,
+the 39 other months' releases and 16 others), the 16 others by their items and the text of each item (and the Exhibit 99 of the Hurricane
+Ian update of 2022-12-21 and the Catastrophe Reinsurance Program report of 2026-08-10); the 20 quarter-end releases (Q4 2021 to Q3 2026)
+through the generator's readers and their goodwill, preferred redemption, policyholder credit and dividend footnotes, each searched for
+"guidance", "outlook", "expect" and "anticipate"; the FY2021-FY2025 10-Ks (Items 1 and 1A: the business sentence, the cyclical sentences,
+the 'earnings estimates' sentence, the cloud, e-commerce, streaming, climate, autonomous-vehicle, electric-vehicle, crypto, artificial
+intelligence, generative, GLP-1 and obesity words; the annual report in Exhibit 13: the statements of income, the segment and growth
+tables and the Ten Year Summary, and its dividend sentences); the 15 Q1-Q3 10-Qs, only to check the quarter figures. **Searched, not read
+in full:** the 39 other months' releases (each for its headline, a quarter, a guide and a dividend: a month and the year to date, no
+quarter, no guide; the dividend declarations below). **Not read:** the proxy statements, the 10-Qs beyond their statements of income, the
+debt offerings' exhibits, the conference calls, the annual shareholders' letters and the press releases posted on the website only (not
+filed). Sources `PG93`-`PG119`. Decided on 2026-12-14, before any model of the range was built or any outcome of it computed:
+
+- **The 2008-2021 readings stand,** unchanged: the release of a quarter's last month is the print (each 'Month | Quarter' table asserted);
+  the quarter's total revenues, investment income and income before income taxes are the year to date less the previous quarter-end
+  release's (45 of 45 equal to the 10-Qs', asserted, not used); total revenues as the statement adds them; GAAP diluted EPS per common share
+  (each 10-K still says "We do not provide earnings estimates to the market and do not comment on earnings estimates by analysts."); no
+  guide in any filing, so the last full year's EPS stands and BASE is the latest quarter's total revenue growth plus the buyback; CB's
+  signal set with the frozen rule-T thresholds.
+- **The releases' layouts change, the readings do not.** From the December 2024 results the figures are whole millions (before, tenths),
+  as published, so a derived quarter is two rounded year-to-date figures apart (all 45 still equal the 10-Qs' quarters, asserted, with a $1
+  million tolerance from 2025 that no quarter used). The December 2023 to November 2024 releases' opening table drops the
+  year-ago month's column ('March | Quarter 2024 | 2023 | Change'); the quarter's two columns, the ones a print reads, are in every
+  layout (asserted). The headline reads 'for the month ended March 31, 2024 and the first quarter of 2024' from 2024 and 'for the month and
+  quarter ended December 31, 2024' from the December 2024 results (each asserted). Readers widened in `gen_pgr_2226.py`, no rule changed.
+- **Five vintages** (the FY2021-FY2025 10-Ks), each the ten years of its Ten Year Summary (2012-2021 to 2016-2025), the statement's diluted
+  EPS asserted equal to the summary's; the statements and the summary print whole millions from the FY2024 annual report, the rounded
+  figures replacing the earlier tenths (the OKE and LLY rule). Each Q4 release's year extends the history until its 10-K (FY21 $5.66, FY22
+  $1.18, FY23 $6.58, FY24 $14.40, FY25 $19.23; each equal to the 10-K that follows, a check only). Every 10-K was accepted during the
+  session (09:40 to 10:46 ET). The segment display (net premiums earned by business) comes from the segment note to the FY2023 annual
+  report and, as the FY2024 annual report no longer tabulates revenues by segment (Property within Personal Lines), from MD&A's growth
+  table of net premiums earned from then (display only).
+- **No year meets the AAPL FY2002 test or its mirror on the items the filings list,** so every year is GAAP. FY2022's $1.18 carries the
+  $224.8 million non-cash goodwill impairment of the ARX reporting unit (Property), a statement line from the June 2022 results ("Reflects
+  partial write down of goodwill associated with the ARX Holding Corp. acquisition.", quoted in the Q2 2022 print's `note`), under a third
+  of the year's $721.5 million net income, and no filing prints the year without it; its net realized losses on securities recur (the CB
+  rule). FY2025's $19.23 carries the $1,224 million policyholder credit expense (the Florida personal auto credits accrued from September
+  2025, a statement line, quoted in the Q3 and Q4 2025 prints' `note`), under a tenth of the year's pre-tax income. So BEAR is FY20 to FY21
+  (-41.4%/yr) from the Q4 2021 print, then FY21 to FY22 (-79.2%/yr) from the Q4 2022 print on every later date; XBULL the 2016-2018 run
+  (+58.5%/yr), then FY22 to FY24 (+249.3%/yr) from the Q4 2024 print.
+- **The Series B preferred shares** were redeemed in February 2024 (the Q1 2024 release's footnote "Includes the original issuance costs
+  and excise tax related to the preferred share redemption in February 2024.", quoted in the Q1 2024 print's `note`): from then net income is
+  all available to common shareholders, as published.
+- **Release timing:** every quarter-end release was accepted before the open or during the session (08:34 to 14:49 ET). Three fall on a
+  Friday and date their own week (2022-07-15 and 2024-04-12 before the open, 2023-10-13 during the session; the SCHW, LYB and VMC rule, as
+  in 2008-2009), and the March 2022 results (Thursday 2022-04-14, during the session) date their own week, as 2022-04-15 was Good Friday.
+- **Dividends,** four times the latest declared quarterly dividend plus the latest annual dividend under the policy of 2018-12-07, as decided
+  in 2018-2021, each from the filing that first states it: $1.90 from 2022-01-26 (the Q4 2021 release's footnote: the $1.50 annual and $0.10
+  quarterly dividends declared in December 2021); **$0.40 from 2023-02-27**, as the FY2022 10-K first states "The Board decided not to
+  declare an annual-variable dividend for 2022 after assessing our capital position, existing capital resources, and expected future capital
+  needs" (the November 2022 results name only the quarterly declaration; a non-declaration counts from the filing that states it, the 2008
+  "confirmed that there would not be a shareholder dividend paid for 2008" reading; from 2022-12-14 instead moves 0 classes); $1.15 from
+  2024-02-26 (the FY2023 10-K's $0.75 annual-variable dividend, in no earlier filing); $4.90 from 2024-12-13 and $13.90 from 2025-12-17 (the
+  November 2024 and 2025 results: $4.50 and $13.50 annual dividends). The FY2025 Ten Year Summary's 'Dividends declared per common share'
+  (1.90, 0.40, 1.15, 4.90, 13.90) prints the same sums (a check, read by no model). The quarterly $0.10 is unchanged throughout.
+- **Durability: CYCLICAL on every vintage** (each 10-K's "Historically, the auto and property insurance markets have been described as
+  cyclical, with periods of relatively strong profitability being followed by increased pricing competition among insurers."; label only).
+- **The themes:** ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV and CRYPTO read on each vintage 10-K's words as in 2018-2021, all out of
+  scope (no 10-K or annual report of the range contains 'e-commerce', 'streaming', 'electric vehicle', 'battery', 'crypto', 'bitcoin',
+  'blockchain' or 'digital currenc', asserted; the climate and autonomous-vehicle sentences quoted). **GENAI (live 2022-11-30) and GLP1 (live
+  2023-08-08)** are read on every vintage of the range (`theme_reads`, text only; the FY2021 vintage stands on GENAI's live date, the FY2022
+  vintage on GLP1's): the FY2021 and FY2022 10-Ks' only AI words are the regulation of insurers' "use of artificial intelligence and
+  algorithms"; from the FY2023 10-K a risk factor on Progressive's own "development and use of new technology, such as generative artificial
+  intelligence" (from the FY2025 10-K "generative and agentic", with competitors that may "incorporate Advanced AI into their products and
+  operations" faster): AI as a technology Progressive adopts and is regulated on, and insurance is no software seat, IT service or BPO hour
+  (GENAI's scope), so out of scope (the AWK, PG and DOW reading; the batch's theme call); no 10-K contains 'GLP-1', 'obesity' or 'weight loss'
+  (asserted) and Progressive sells no snack, beverage or device, so GLP1 is out of scope. The watch list stays empty. CLOUD stays out of
+  scope on the vendor security sentence (quoted from each vintage).
+- **Adds nothing** (`other_8k_2226`, each with its reason): the debt offerings (2022-03-09, 2023-05-25, 2026-03-26), the Hurricane Ian loss
+  estimate update (2022-12-21, an estimate for a quarter already reported), the quarterly dividend declarations at the unchanged $0.10
+  (with the Series B preferred dividends), the Catastrophe Reinsurance Program report (2026-08-10, after the close), and the officer,
+  director, vote and bylaw 8-Ks. The monthly releases' sentences with "we expect" (premium growth timing, the 2026 Florida credits) are
+  words, no guide.
+- **Anachronism list:** no term added.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 258 dates;** 206 carry a false calendar-year warning, the digits of `TAX_RATE` (0.2041, 0.2042, 0.2047,
+  0.2049, 0.2084; the CB, UNH and AWK kind). The index was rebuilt once after the runs.
+- **Generator:** 646 strings checked word for word against their own filings (646/646); the 45 derived quarter figures equal to the
+  10-Qs'; each Q4 release's year equal to its 10-K's; each vintage's statement EPS equal to its summary's; the 2021-2025 dividend sums equal
+  to the FY2025 Ten Year Summary's.
+- **Controls** (`controls_pgr.py`, in memory, the range's facts): 30 controls (20 prints, 5 vintages, 5 dividends), none changes a model
+  dated before its publication, all 30 change the first weekly date on or after it.
+- **Scans:** `leak_scan.py` 0 hits in 141,102 (model, later token) pairs, the latest print's own token in 258 of 258; `forward_refs.py` 0 in
+  57 facts; `selftext.py` 20 misses in 1,049 tokens: 15 derived quarters' total revenues (as in 2008-2021) and 5 the theme name GLP1 in the
+  vintages' readings (a method word).
+
+Seen in the build (method behaviour, not tuned). **RICH 166, CHEAP 64, FAIR 28 of 258 dates** (tiers AVOID 172, BUY 49, WATCHLIST 30,
+ACCUMULATE 7):
+- **2022: RICH 49, CHEAP 3** ($105.54-132.51): CHEAP on the three January dates before the Q4 2021 print (11.3x FY20's $9.66), then RICH on
+  FY21's $5.66 (19.0-23.4x against a 13.0-13.9x median, the 90th-100th percentile); BASE -2.8% to +10.2%.
+- **2023: RICH on all 52** ($116.79-163.72; 22.5x on FY21's $5.66, then 114-139x on FY22's $1.18 from the Q4 2022 print); BASE +8.1% to
+  +33.6%.
+- **2024: RICH on all 52** ($162.71-268.88; 137.9x on FY22's $1.18 to the Q4 2023 print, then 27.1-37x on FY23's $6.58, the 87th-100th
+  percentile against a 14.9-16.7x median); BASE +18.2% to +26.8%.
+- **2025: FAIR 28, RICH 13, CHEAP 11** ($206.00-286.03, 14.3-19.8x on FY24's $14.40 from the Q4 2024 print, the 31st-80th percentile against
+  a 15.9-16.8x median); CHEAP from 2025-10-16; BASE +14.2% to +26.8%.
+- **2026: CHEAP on all 50** ($190.40-239.14, 9.9-14.9x on FY24's $14.40, then FY25's $19.23 from 2026-01-29, the 10th-37th percentile);
+  BASE +2.9% to +14.2%.
+
+How far each call moves the classes (`sens_pgr_2226.py`, no outcome consulted):
+- **a five-year P/E window:** 39 classes (FAIR to CHEAP 23, RICH to FAIR 13, CHEAP to RICH 3) and 52 tiers, the largest;
+- **every data signal at its BEAR value:** 27 classes (CHEAP to FAIR 16, FAIR to RICH 9, CHEAP to RICH 2); at its XBULL value 0;
+- **FY2022 excluded as distorted** (its net realized losses on securities read as one-offs, which the CB rule reads as recurring): 12
+  classes and 8 tiers, the batch's largest EPS call (2023-07-14 to 2025-12-12; FY21's $5.66 then stands through 2023, still RICH);
+- **FY2022 without the goodwill impairment** ($1.56; no filing publishes it): 2 classes (RICH to FAIR, 2025);
+- **revenue as net premiums earned** (BASE and the history): 1 class;
+- **FY2025 without the policyholder credits** ($20.88 at the year's tax rate; no filing publishes it) and no 2022 annual dividend from the
+  November 2022 results: 0 classes each.
+
+Judgement calls that could carry hindsight:
+- the 2008-2021 calls, carried: the monthly releases (the quarter-end release as the print), the derived quarters (now from figures rounded
+  to millions), CB's signal set chosen by a builder who knows the 2008 marks;
+- FY2022 kept at GAAP with its realized losses and the goodwill impairment (12 classes if excluded, 2 without the impairment), FY2025 with the
+  Florida policyholder credits (0 classes);
+- the 2022 dividend's annual part read as nil from the FY2022 10-K (0 classes either way);
+- the segment display from MD&A's growth table from the FY2024 annual report (display only);
+- CYCLICAL on every vintage (label only); GENAI and GLP1, with ECOMMERCE, STREAMING, ENERGY_TRANSITION, EV, CRYPTO and CLOUD, read as out of
+  scope on Progressive's own words (no class: no theme has a factor here);
+- the parts of the filings listed above as searched or not read.
+
+The hindsight results are in `staging/retrospective/PGR/FINDINGS.md`: hypotheses, never inputs.
+
 ## KKR (KKR & Co. L.P.): the seventy-seventh ticker, in staging, from its 2010 listing
 
 The KKR series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

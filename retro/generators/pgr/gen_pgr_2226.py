@@ -5,12 +5,12 @@ Extend retro/facts/PGR.json with 2022-2026 (retro/README.md, "PGR 2022-2026"), f
 
 Reads the sheet gen_pgr_1821.py wrote (2008-2021) and asserts every earlier fact unchanged, then appends, from the filings accepted from
 2022-01-01 to 2026-12-11, read exactly as gen_pgr_1821.py reads 2018-2021:
-  - the FY2021-FY2025 10-K vintages: each annual report's Ten Year Summary, its statement of income (whole millions from the FY2023
+  - the FY2021-FY2025 10-K vintages: each annual report's Ten Year Summary, its statement of income (whole millions from the FY2024
     annual report, as published; a year the statement no longer prints carries its diluted shares from the latest earlier vintage that
     does), its segment table and Items 1 and 1A's words (the business, the cyclical sentences, the 'earnings estimates' sentence, the
     cloud words and each live theme's reading: 'theme_reads', GENAI from 2022-11-30 and GLP1 from 2023-08-08 added);
   - the 20 quarter-end releases (Q4 2021 to Q3 2026) as prints, each Q4 with its full year until the 10-K ('fy_actual'); the releases'
-    figures are in whole millions from 2023 and their headline reads 'the month ended ...' from 2024 and 'the month and quarter ended
+    figures are in whole millions from the December 2024 results and their headline reads 'the month ended ...' from 2024 and 'the month and quarter ended
     ...' from the December 2024 results, the same month and quarter table;
   - the common share dividends, four times the latest declared quarterly dividend plus the latest annual dividend under the policy of
     2018-12-07, each from the filing that first states it (the FY2022 10-K first states that no annual dividend was declared for 2022);
@@ -138,7 +138,7 @@ def ten_year(fy):
     return out, rows
 
 
-N = r"\(?[\d,]+(?:\.\d)?\)?"   # a figure in tenths of millions (to the FY2022 annual report) or whole millions (from FY2023)
+N = r"\(?[\d,]+(?:\.\d)?\)?"   # a figure in tenths of millions (to the FY2023 annual report) or whole millions (from FY2024)
 TY = {fy: ten_year(fy) for fy in TENK}
 SPLIT_NOTE = {}
 for fy in TENK:   # no annual report of the range names a stock split (asserted): every year it prints, 2008 on, follows the 2006 split
@@ -293,8 +293,8 @@ for fy in sorted(TENK):
         cur, pri = c[0], c[2]
         groups.append([nm, round(cur / 1000, 4), G.g1(pri, cur) if pri and pri > 0 and cur > 0 else None])
         grows.append(ln)
-    rev_note = ("; from the FY2023 annual report the statements and the Ten Year Summary print whole millions, as published (the rounded "
-                "figures replacing the earlier tenths, the OKE and LLY rule)" if fy >= 2023 else "")
+    rev_note = ("; from the FY2024 annual report the statements and the Ten Year Summary print whole millions, as published (the rounded "
+                "figures replacing the earlier tenths, the OKE and LLY rule)" if fy >= 2024 else "")
     norm_txt = (f"GAAP diluted EPS (net income per diluted share), each year from the latest filing that reports it: the FY{fy} 10-K's "
                 f"Ten Year Summary for {fy - 9}-{fy} " + (f"('{SPLIT_NOTE[fy]}'), every figure after the splits;" if SPLIT_NOTE[fy] else
                 "(every year it prints follows the 2006 split, its last);") + f" the company publishes no EPS "
@@ -564,9 +564,9 @@ for p in prints:
     f = F(TENQ[p["quarter"]], "10-Q*")
     for k, rx in {"revenue": r"^Total revenues \|", "nii": r"^Investment income \|", "pretax": r"^Income( \(loss\))? before income taxes \|"}.items():
         c = [num(x) for x in re.sub(r"\s*\|\s*\)", ")", f.row(rx)[0]).split("|")[1:]]
-        # whole millions from 2023: a quarter derived from two rounded year-to-date figures may differ from the 10-Q's own rounded
-        # quarter by $1 million (counted); in tenths (2022) it must be equal
-        tol = 1.0 if p["fy"] >= 2023 else 0.05
+        # whole millions from the December 2024 results: a quarter derived from two rounded year-to-date figures may differ from the
+        # 10-Q's own rounded quarter by $1 million (counted); in tenths (to 2024) it must be equal
+        tol = 1.0 if p["fy"] >= 2025 else 0.05
         dv = max(abs(c[0] - p["raw"][f"{k}_m"]), abs(c[1] - p["raw"][f"{k}_prior_m"]))
         assert dv <= tol + 1e-9, (p["quarter"], k, c, p["raw"])
         nq += 1
