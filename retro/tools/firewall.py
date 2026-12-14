@@ -3883,15 +3883,17 @@ try:
                            # with absurd full-year actuals for the year after the latest vintage; a later restatement of every year of
                            # the latest vintage; a later split, listing and dividend; (FISV 2010-2013) a planted cloud reading
                            # in the vintage and a later split marked per_share_restated (the on_basis reading); (FISV 2014-2017)
-                           # planted ECOMMERCE, STREAMING and ENERGY_TRANSITION readings in the vintage
+                           # planted ECOMMERCE, STREAMING and ENERGY_TRANSITION readings in the vintage; (FISV 2018-2021) planted
+                           # EV and CRYPTO readings, a planted acknowledged offshore reading (its Infosys and own-delivery words), a
+                           # later withdrawal for every year guided and the next, and a planted reading ('how') on the later range
         v["cloud"] = {"absent": "PLANTED"}
-        v["theme_notes"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        v["theme_notes"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", revenue_note="PLANTED", prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
                  tax_note="PLANTED", prev_fy_sales_growth=-60.0, prev_fy_ps_growth=-60.0, fcf_b=99.0, fcf_label="PLANTED",
                  fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]], groups_basis="PLANTED",
                  margin_signal_name="PLANTED", kind_text="PLANTED", pe_window_start="2099-01-01", why="PLANTED",
-                 offshore={"competitors_quote": "PLANTED", "absent": "PLANTED"},
+                 offshore={"competitors_quote": "PLANTED", "absent": "PLANTED", "infosys": "PLANTED", "own_delivery": "PLANTED"},
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
                  eps_sources={**v["eps_sources"], "2099": last["source"]}, revenue_sources={**v["revenue_sources"], "2099": last["source"]},
@@ -3900,7 +3902,9 @@ try:
                     | {int(cutoff[:4]), int(cutoff[:4]) + 1})
         for y in ys:
             b = {"fy": y, "published": later, "source": last["source"], "doc": "PLANTED"}
-            f["eps_guides"].append({**b, "kind": "range", "eps_guide": [0.01, 0.02], "quote": "PLANTED 0.01 0.02", "basis": "PLANTED"})
+            f["eps_guides"].append({**b, "kind": "range", "eps_guide": [0.01, 0.02], "quote": "PLANTED 0.01 0.02", "basis": "PLANTED",
+                                    "how": "PLANTED"})
+            f["withdrawals"].append({**b, "quote": "PLANTED"})
             f["adj_eps_guides"].append({**b, "eps_adj": [0.01, 0.02], "quote": "PLANTED $0.01 $0.02", "adj_why": "PLANTED amortization"})
             f["rev_guides"].append({**b, "kind": "fy", "quarter": None, "rev_growth": [-99, -98], "quote": "PLANTED -99 -98",
                                     "basis": "PLANTED"})

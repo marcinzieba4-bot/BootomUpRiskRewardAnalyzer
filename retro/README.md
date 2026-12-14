@@ -59292,6 +59292,180 @@ Judgement calls that could carry hindsight:
 - ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope, CLOUD as in scope but not acknowledged, OFFSHORE as before, and
   DURABLE on the 10-Ks' words: labels only, no factor.
 
+### FISV 2018-2021: four more vintages, sixteen prints, the 2018 two-for-one split, First Data as published, a bound and a withdrawal with no field, OFFSHORE acknowledged on a named Indian competitor
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for FISV, 2018-2021. same rules as before"); the code is
+branch `claude/gifted-tesla-lvade2` at 4240329347, the coordinating session's merge with FISV 2014-2017; nothing else was merged in.
+Built in a new session without opening the 2008-2017 outcomes or findings (`outcome.json`, FINDINGS, SERIES). The method is still r2,
+and every encoding of the earlier FISV sections stands. No fact, parameter, outcome or finding of another ticker enters a FISV model (MA,
+PGR, C and KKR, extended in other sessions at the same time, included, though Fiserv's 10-Ks name Mastercard among its competitors and
+FIS beside it), and no 2026 analysis of Fiserv was opened. **A full-data batch:** on 2026-12-14 `www.sec.gov` and `data.sec.gov` served
+`retro/tools/edgar.py`'s generic client name again.
+
+```bash
+python3 retro/tools/edgar.py fetch 798354 DIR --from 2017-12-19 --to 2022-03-15 --forms 8-K 8-K/A 10-K 10-K/A 10-Q
+python3 -I retro/generators/fisv/gen_fisv.py --filings DIR --out DIR/FISV_0809.json
+python3 -I retro/generators/fisv/gen_fisv_1013.py --filings DIR --facts-in DIR/FISV_0809.json --out DIR/FISV_0813.json
+python3 -I retro/generators/fisv/gen_fisv_1417.py --filings DIR --facts-in DIR/FISV_0813.json --out DIR/FISV_0817.json   # byte for byte the 2008-2017 sheet
+python3 -I retro/generators/fisv/gen_fisv_1821.py --filings DIR --facts-in DIR/FISV_0817.json   # writes retro/facts/FISV.json
+python3 -I retro/tools/verbatim.py DIR/checklist_fisv_1821.json                                 # 246/246
+python3 retro/build_fisv.py --weekly 2008-01-01 2013-12-31; python3 retro/build_fisv.py --weekly 2014-01-06 2017-12-31   # regression
+python3 retro/build_fisv.py --weekly 2018-01-01 2021-12-31                                      # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/fisv/controls_fisv.py --from 2017-12-19 --to 2021-12-31 --start 2017-07-01 --end 2021-12-31
+python3 retro/generators/fisv/sens_fisv_1821.py SCRATCH
+```
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2017 to Q3 2021 (8-K Item
+2.02, Exhibit 99.1: the condensed statements of income, the GAAP-to-adjusted reconciliations, the internal revenue growth tables, the
+outlook paragraphs and the non-GAAP definitions); the preliminary-results 8-K of 2019-01-16 (Items 2.02 and 8.01, with the First Data
+merger announcement); the 8-K of 2018-02-27 (Item 5.03, the two-for-one split); the 8-K of 2019-07-29 (the First Data closing, Items
+2.01 and 5.03); the Item 2.02 8-Ks of 2019-10-03 and 2020-04-01 (combined historical and recast segment schedules, no quarter's
+statement of income and no outlook); and Items 1, 1A, 5 and 6, the statements of income and cash flows and the segment notes of the
+FY2017-FY2020 10-Ks, each searched in full for 'cyclical', 'offshore', 'Infosys', 'India', 'cloud', 'e-commerce', 'streaming',
+'television', 'climate', 'greenhouse', 'carbon', 'oil', 'fossil', 'electric vehicle', 'crypto', 'digital currency', 'virtual currency',
+'blockchain', 'distributed ledger' and 'bitcoin' (asserted by the generator). Every other 8-K of the range was read by its items and
+first paragraph (directors and officers, the annual meetings' votes, bylaws, the 2018 tender offer, credit agreements and notes
+offerings, the 2020 401(k) blackout notices): none states a number for a year the models use. **Not read:** the 10-Qs (the releases
+carry every figure the models use), the proxy statements, the S-4 and First Data's own filings (another issuer; its statements in the
+8-K of 2019-07-29 are pro forma inputs, unused), and the presentations and webcasts the releases point to (not filed). Source ids
+`FV66`-`FV87`. Decided on 2026-12-14, before any 2018-2021 model was built or any of its outcomes computed:
+
+- **Release timing.** The earnings 8-Ks of Q4 2017 to Q4 2020 were accepted after the close (16:13-16:29 ET), so each counts from the
+  next trading day; those of 2021 before the open (07:15-07:26 ET), each public on its own day (the weekly rule still takes the next
+  trading day). The FY2017-FY2019 10-Ks were accepted after the close (from 2018-02-23, 2019-02-22, 2020-02-28), the FY2020 10-K before
+  the open (2021-02-26). Each Q4 release came two to three weeks before its 10-K, so its full year extends the history (`fy_actual`) and
+  its year-ago column is a `restatements` record (Q4 2018's FY2017 is $2.86 on the split basis, against the FY2017 10-K's $5.71 before
+  it, $2.855: the rounding seam as published).
+- **The two-for-one split** (the 8-K of 2018-02-27, accepted after the close and dated 2018-02-28: "each share of Common Stock outstanding
+  or held in treasury immediately prior to the Record Date will be changed into two shares of Common Stock", the additional shares
+  delivered on 2018-03-19) is a second `splits` record marked `per_share_restated`, effective on Yahoo's date, 2018-03-20 (the 2013
+  encoding): `on_basis` applies both marked splits, each figure by its own source's date, so a year first published before 2013 is
+  divided by 4 from 2018-03-20. No Yahoo factor is now unencoded; the builder still refuses one.
+- **Four more vintages** (the FY2017-FY2020 10-Ks): EPS and total revenue from Item 6 (five years; the FY2020 10-K still prints it),
+  diluted shares from the statement of income (three years), the years before carried with their own sources (`carried_from`). GAAP
+  diluted EPS from continuing operations (attributable to Fiserv from FY2019), each year kept: FY17 $5.71 (then $2.86 after the split)
+  with the Tax Cuts and Jobs Act's $1.28 of discrete benefits, its listed benefits ($1.39 with the StoneRiver and business-sale gains)
+  under the $4.32 without them, so the mirror of the AAPL FY2002 test is not met and no filing prints the year without only them; FY18
+  $2.87 with the $0.37 gain on the sale of 55% of Lending Solutions; FY19 $1.71 and FY20 $1.40 with the First Data merger and
+  integration, severance and debt financing costs (about $696M and $438M after tax, net of the 2020 Investment Services gain, against
+  $893M and $958M of net income: under half, so not distorted; the amortization of acquisition-related intangibles recurs and is left in).
+  The company's adjusted EPS still removes that amortization, so GAAP stands.
+- **First Data** (acquired 2019-07-29 for shares) is in the figures as published from the Q3 2019 release: revenue +122-161% and EPS down
+  in the merger quarters, the merger's 286 million shares read as dilution in BASE's buyback term (the OKE and WMB rule), the releases'
+  combined and pro forma figures unused. The Q4 2019 to Q2 2020 prints' growth rates are against quarters without it, as published.
+- **Current-FY EPS: the last full year's GAAP EPS** (the rollover rule), as every EPS range of 2018-2021 is the adjusted EPS without the
+  amortization (display only, `adj_eps_guides`: FY2018 $6.05-6.30, then the split-adjusted $3.02-3.15 to $3.10-3.15; FY2019
+  $3.39-3.52, then $3.98-4.02 with First Data; FY2020 $4.86-5.02; FY2021 $5.30-5.50 to $5.55-5.60). One exception, new: the
+  **preliminary-results 8-K of 2019-01-16** (before the open; no statement of income, so no print: the WM rule, as in 2013) gives
+  "GAAP earnings per share from continuing operations ... in the range of $2.87 to $2.88 for the full year" 2018, an estimate for the year
+  just ended, read as that year's guide (the TMO and UPS rule, the FISV 2013 reading; a GAAP range with the Lending gain in, on the
+  history's basis; `eps_guides` with its own reading, `how`, new in `build_fisv.py`; 3 dates, 2019-01-18 to 2019-02-01).
+- **Forward revenue growth: the fiscal year's internal revenue growth guide, as decided in 2008.** FY2018's "of at least 4.5 percent"
+  (four releases) is a one-sided bound, no field (the UNH, AXP, SYK, MMM and IBM reading; recorded as `guide_words`, the builder's text
+  naming the bound), so BASE is the latest quarter's internal growth as stated through 2018. FY2019 4.5-5% (the preliminary 8-K, then
+  the Q4 2018 to Q2 2019 releases), each "does not include any impact related to" the pending First Data acquisition (used as published,
+  the pending-deal rule, past the 2019-07-29 closing to the next print); the Q3 2019 release's "6% for the full year" (a point) is on a
+  combined basis with First Data in constant currency (the company's organic measure: First Data's revenue in both years). FY2020 6-8%
+  (Q4 2019). **The Q1 2020 release withdraws the 2020 outlook** ("Due to the uncertainty surrounding the COVID-19 pandemic ..., the company
+  is withdrawing its previously communicated financial outlook for the year."): `withdrawals`, new for FISV (the SPGI, UNH and MMM
+  encoding), voids every earlier field for the year, so BASE is the latest quarter's internal growth from 2020-05-08 (+4%, -7%, +3%);
+  the Q2 and Q3 2020 adjusted EPS growth bounds ("at least 10%", "at least 11%") are words, no field. FY2021 8-12% to 9-12%, 10-12% and
+  the Q3 2021 point of 11%. Plus the buyback; no margin guide, so no guided step.
+- **Signals, thresholds and the growth factor as in 2008-2009** (rule T over 1997-2006, frozen), each print against the year-ago quarter
+  as its own release shows it. The Q1 2018 Lending gain ($232M) is in its operating and pre-tax margins (+1,604bp, then -1,739bp a year
+  later), as published. The Q2 2020 release prints the quarter's EPS of $0.00 as '—' (read as $0.00): its EPS growth is -100%, and the
+  Q2 2021 print's year-ago $0.00 gives no growth rate (None, n/m: the F rule, the NEM and NEE encoding; the FISV engine already scores a
+  None at BASE and prints n/r, so no engine copy; `check_print` accepts it). The internal growth table changes layout from the Q3 2019
+  release (a Total Company block whose 'Internal revenue' row states the growth); Q4 2018's 4.5% is kept to its decimal.
+- **Durability: DURABLE, risk 2, label only.** No FY2017-FY2020 10-K uses the word cyclical (asserted).
+- **OFFSHORE company-acknowledged from the FY2017 10-K** (2018-02-23): each 10-K of the range names Infosys Ltd., an India-based IT
+  services company, among the vendors of transaction processing to financial institutions its Financial (from FY2020 Fintech) segment
+  competes with ('In addition, we compete with vendors that offer similar transaction processing products and services to financial
+  institutions, including ... Infosys Ltd., ...'), and Fiserv runs operations in India itself (its Rupee hedge, "to hedge foreign
+  currency exposure to our operating costs in India" from FY2019). That is the IBM reading ("company-acknowledged from the FY2008 10-K's
+  Indian competitors") and the ACN encoding: a factor pair netting to zero (+0.2 and -0.2 at 10% each), the theme signal at 2/4, no
+  market read, so no class moves (tested below). The text reads India-based from general knowledge; the filings do not say it.
+  **A miss in the 2014-2017 batch, flagged for the owner, not corrected here:** the FY2014, FY2015 and FY2016 10-Ks already name
+  Infosys Ltd. in the same sentence (checked in this session), while their vintages say "names no offshore or Indian provider among its
+  competitors" (that batch searched for the words 'India', 'Indian' and 'offshore' only), so the models of 2015-02-23 to 2018-02-22 (the
+  first five weeks of this range included, the FY2016 vintage being in force) read OFFSHORE as not acknowledged. Correcting them changes
+  those models' text, watch status and factor rows (never a class: the pair nets to zero), which this batch's regression forbids; the
+  owner's call.
+- **CLOUD** stays in scope (data-center outsourcing) and not acknowledged: the FY2017 10-K has no 'cloud', the FY2018 10-K's one is an
+  accounting standard (ASU 2018-15), and the FY2019-FY2020 10-Ks name cloud only as Fiserv's own offering or delivery ("our cloud-based
+  Clover® line of payment solutions", "software-as-a-service hosted in the cloud"), never as a competitor or a shift away from its hosted
+  processing (the IBM FY2011 reading; label only). **ECOMMERCE**, **STREAMING** and **ENERGY_TRANSITION** stay out of scope (the FY2019-FY2020
+  10-Ks name e-commerce as a service Fiserv provides to merchants, its First Data and Clover businesses, which serve online and physical
+  sales alike). **EV** (live 2020-01-01) is out of scope (no vehicles; no 10-K uses the words). **CRYPTO** (live 2020-10-21, scoped to payments
+  networks, banks, exchanges and remittance) is read as in scope, as Fiserv processes payments and runs debit networks (STAR, Accel), but
+  off the watch list: no FY2019 or FY2020 10-K uses crypto, cryptocurrency, digital currency, virtual currency, blockchain, distributed
+  ledger or bitcoin (the SCHW and MNST rule). Each reading is in `theme_notes`, text only.
+- **Dividends:** none (each 10-K: "We have never paid dividends on our common stock ..."). **Listing:** Nasdaq: FISV on every date (the
+  10-Ks: "under the symbol “FISV.”"). No change of name.
+- **Segment bridge** (display only): each 10-K's segment total revenues before Corporate and Other (Payments and Financial in FY2017-FY2018;
+  First Data, Payments and Financial in FY2019, First Data with no prior year; Acceptance, Fintech and Payments in FY2020). The 8-K of
+  2020-04-01's segment recast changes no consolidated figure, so it is no vintage (the TMO rule).
+- **Anachronism list:** no name added.
+
+Controls and checks (before any outcome):
+- **Regression:** the three earlier generators regenerate the 2008-2017 sheet byte for byte, `gen_fisv_1821.py` asserts every earlier
+  fact unchanged, and the 522 models of 2008-2017 rebuild byte for byte (`git status` clean; every builder change is new-field or
+  text-identical for earlier dates).
+- **`retro_tool run` passes on all 209 dates** with no warning (with a scratch `--archive`, then one `index`).
+- **Generator:** every figure read from its own labelled row (the releases' run-together labels, 'incomefrom', 'lossfrom', matched); every
+  rate, margin and change computed and re-derived by the builder; 246 strings checked word for word against their own filings (246/246).
+- **Controls:** `controls_fisv.py` over 2017-07-01 to 2021-12-31 (235 dates, in memory; its revenue bump now also reads
+  '6% to 8%' and '11%', and a control removes the withdrawal): each print's revenues +10%, each vintage's last-year EPS and revenue, the
+  2018 GAAP range +$0.10, each adjusted range +$0.10 (display only), each internal growth guide +1 point, each restatement's EPS +0.01,
+  each set of words removed and the withdrawal removed: 56 controls, none changes a model dated before its publication; 54 change from
+  the first weekly date on or after it, 2 are inert (the preliminary 8-K's FY2019 adjusted range and internal growth guide, which the Q4
+  2018 release repeats before FY2019 is the current year, as in 2013).
+- **Scans:** `leak_scan.py --from 2018-01-01`: 48 hits in 68,376 (model, later token) pairs, all '447.8', the FY2016 diluted share count the
+  FY2016 statement published (223.9) times the 2018 split's 2, which equals the FY2018 10-K's restated figure: the same arithmetic, not a
+  later fact (the 2014-2017 batch's 288.4 case); the latest print's own token in 209 of 209. `forward_refs.py`: its first run found the
+  FY2017 vintage's notes naming the 2018 split and the First Data merger shares (a vintage published before both), reworded so each
+  vintage names only its own basis, before any validation output was kept; then 0 in 83 facts. `selftext.py`: 4 misses in 782 tokens,
+  all 'TV' in the STREAMING reading's scope words (method words).
+- **Firewall:** `firewall.py` at 2018-02-08, 2018-02-23, 2018-02-28, 2018-03-20, 2018-05-02, 2019-01-16, 2019-02-08, 2019-02-22,
+  2019-07-26, 2019-11-07, 2020-01-01, 2020-02-05, 2020-02-28, 2020-05-08, 2020-10-21, 2021-02-10, 2021-02-26, 2021-04-27, 2021-10-27 and
+  2022-01-01, run after the build, validation outputs, controls and this section were committed and pushed, before any outcome: 0 files
+  changed and 0 models with planted text at every cutoff (527 to 731 dates each). The plants are 2014-2017's plus, new, planted EV and
+  CRYPTO readings, a planted acknowledged offshore reading (its Infosys and own-delivery words), a later withdrawal for every year guided
+  and the next, and a planted reading ('how') on the later EPS range.
+
+Seen in the build (method behaviour, not tuned). **RICH 196, FAIR 13 of 209 dates** (AVOID 174, WATCHLIST 30, ACCUMULATE 5). FAIR on the
+13 dates from the Q4 2017 print to the Q1 2018 print (2018-02-09 to 2018-05-03), at 24x FY17's $5.71 ($2.855 on the split basis) with the
+Tax Act benefits in, against a ten-year median of 19.1x; RICH everywhere else: 32x FY16's $4.15 in January 2018, 25-30x through 2018-2019,
+then 56-88x as FY19's $1.71 and FY20's $1.40 (First Data's amortization and merger costs in GAAP) meet a price of $96-124, while the
+window's median rises from 19x to 25x. BASE runs +8.7%/yr in January 2018 (FY2017's 4% point), +7.7% to +10.7%/yr on the 2018 quarters'
+internal growth, +9.4% to +10.6%/yr on the FY2019 guides, +8.7%/yr on FY2020's 6-8%, then +5.7%, -5.3% and +4.7%/yr on the withdrawn
+year's quarters (+4%, -7%, +3%), and +8.1% to +9.1%/yr on the FY2021 guides (each net of the merger shares' dilution). BEAR is 2008's
+-9.8%/yr in January 2018, the 0% cap from the Q4 2017 print (2008 leaves the ten years), and 2019's -40.4%/yr from the Q4 2019 print
+(FY19's $1.71 against FY18's $2.87); XBULL the 2015-2017 run (+38%/yr, FY17 with its Tax Act benefits).
+
+How far each call moves the classes (`sens_fisv_1821.py`, no outcome consulted):
+- **the adjusted EPS ranges used as guides** (their midpoints against the GAAP history): 66 classes (RICH to FAIR 39, RICH to CHEAP 26,
+  FAIR to CHEAP 1), 118 tiers, 2018-02-09 to 2021-12-31: the largest call, the 2008-2009 decision applied again;
+- **BASE on reported revenue growth** (no guide; First Data in): 51 classes (RICH to FAIR), 51 tiers, 2019-11-08 to 2020-10-23;
+- **every signal at its XBULL value:** 28 classes (RICH to FAIR); **at its BEAR value:** 13 (FAIR to RICH);
+- **a five-year P/E window:** 25 classes (FAIR to CHEAP 13, RICH to CHEAP 8, RICH to FAIR 4), 67 tiers, all in 2018;
+- **FY2017 without the Tax Act benefits** (a derived $4.43, $2.215 after the split, which no filing publishes): 13 classes (all 13 FAIR dates
+  to RICH), 34 tiers;
+- **no buyback term** (the First Data shares not read as dilution): 12 classes (FAIR to RICH, early 2018);
+- **FY2018's bound read as a 4.5% point:** 5 classes (2 FAIR to RICH, 3 RICH to FAIR), no tier;
+- **the 2018 preliminary GAAP range unused**, **the 2020 withdrawal unread**, **OFFSHORE not acknowledged**, **the pre-closing FY2019 guide
+  void from the closing** and **no internal growth guide:** 0 classes each.
+
+Judgement calls that could carry hindsight:
+- GAAP EPS throughout (the 2008 decision), FY2017 kept with its Tax Act benefits and FY2019-FY2020 with the First Data merger costs (tested
+  above);
+- the preliminary 8-K's GAAP range for 2018 read as a guide for the year just ended (tested above);
+- the FY2018 "at least" bound and the 2020 withdrawal read as no field, the pre-closing FY2019 guide used past the closing, and the
+  combined-basis internal growth as BASE after First Data (tested above);
+- the First Data shares as dilution in the buyback term (tested above);
+- OFFSHORE acknowledged on Infosys Ltd. (an India-based vendor by general knowledge, not the filing's words), CRYPTO in scope but off the
+  watch list, CLOUD in scope but not acknowledged, the others out of scope, and DURABLE on the 10-Ks' words: labels only (tested above).
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

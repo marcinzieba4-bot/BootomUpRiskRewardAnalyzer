@@ -1,0 +1,153 @@
+
+════════════════════════════════════════════════════════════════════════
+  FISV  ·  Fiserv, Inc.  ·  $101.22  ·  RETROSPECTIVE as of 2020-10-16
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.67  [OVERVALUED]
+  Point-in-time: 15 sources, latest published 2020-10-16; latest print Q2 2020 (2020-08-06)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2020E revenues, USD bn  →  FY2022E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2020E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  First Data                $     3.8  $   3.8  $   4.6      +0.0      +0.8
+    new in FY19 (no prior year)
+  Payments                  $     3.5  $   3.5  $   4.2      +0.0      +0.7
+    +8.0% revenues in FY19
+  Financial                 $     2.2  $   2.2  $   2.7      +0.0      +0.5
+    +0.5% revenues in FY19
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $     9.5  $   9.5  $  11.5      +0.0      +2.0
+  FY2020E = FY19 $10.19B × (1 − 7.0%: no FY20 revenue guide in numbers (withdrawn), Q2 2020 internal revenue growth as stated, applied to the year's total revenues); split pro rata to FY19 segment total revenues before Corporate and Other (the FY2019 10-K's segment note)
+  Q2 2020 (2020-08-06): revenues $3.46B +129.2%; processing and services +117.6%; adjusted internal growth -7.0% as stated;
+  operating margin 4.76% (-2064.0bp), pre-tax -0.23% (-1948.0bp); EPS $0.00 vs $0.56 (-100.0%), GAAP from continuing operations
+  Activity: total revenue $3,465.0M vs $1,512.0M a year earlier (+129.2%), processing and services $2,890.0M vs $1,328.0M (+117.6%); First Data from 2019-07-29, as published; internal revenue growth -7% as stated (total company, 'internal revenue growth' on a combined basis with First Data and in constant currency (without postage reimbursements and the Merchant Services adjustment, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions); the release's table: 'Internal revenue | 3,152 | 3,400 | (7)% | 6,522 | 6,654 | (2)%'); operating margin 4.76% of total revenue (-2064bp), pre-tax income $-8.0M, a -0.23% pre-tax margin (-1948bp); EPS GAAP diluted attributable to Fiserv (no discontinued operations, so the figure from continuing operations) $0.00 vs $0.56 (GAAP)
+  FY20: revenue growth withdrawn, so BASE takes Q2 2020's internal revenue growth as stated (-7%, total company, 'internal revenue growth' on a combined basis with First Data and in constant currency (without postage reimbursements and the Merchant Services adjustment, with deferred revenue purchase accounting adjustments, excluding acquisitions and dispositions)); the Q1 2020 release withdrew the outlook for the year: 'Due to the uncertainty surrounding the COVID-19 pandemic and the related negative impact on global economic activity, the company is withdrawing its previously communicated financial outlook for the year.'; no EPS range that excludes only one-offs (FY19's GAAP $1.71 stands); words: 'Fiserv expects full year 2020 adjusted earnings per share to grow at least 10% over adjusted earnings per share for 2019, as revised for the net impact of divestitures.'; no margin guide
+
+  FY2020E EPS check:  $9.5B × 10.6% pre-tax × (1−18.3%) ÷ 0.681B  =  $1.21  (FY2020E: no EPS range for the year that excludes only one-offs, FY19's GAAP $1.71 stands (the rollover rule); the 2020-08-06 words give adjusted EPS growth only, no field)
+  FY2022E BEAR check: $9.5B × 10.6% ÷ 0.658B  =  $1.25  (scenario $0.61)
+  FY2022E BULL check: $11.5B × 11.0% ÷ 0.658B  =  $1.57  (scenario $2.01)
+  Every 1pp of pre-tax margin ≈ $0.11 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Processing and services revenue growth    -7.0%    ≥5.0%   ≥17.0%   ≥23.0%   +117.6%  ★ XBULL  ████
+  EPS growth (GAAP, continuing)      -38.0%   ≥-7.0%   ≥24.0%   ≥51.0%   -100.0%  ⚠ BEAR  █░░░
+  Revenue growth                      +2.0%    ≥9.0%   ≥16.0%   ≥28.0%   +129.2%  ★ XBULL  ████
+  Operating margin change (GAAP)    -390.0bp  ≥-200.0bp  ≥-10.0bp  ≥130.0bp  -2064.0bp  ⚠ BEAR  █░░░
+  Pre-tax margin change (GAAP)      -940.0bp  ≥-450.0bp  ≥40.0bp  ≥300.0bp  -1948.0bp  ⚠ BEAR  █░░░
+  Offshore: net effect on processing   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   3.47 / 4.00  (back-solved from $101 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 1.80  →  Gap -1.67  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY19 revenues +74.9%, processing and services +72.3%; Q2 processing and services revenues +117.6%, adjusted internal growth -7% as stated, operating margin 4.76% (-2064bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 59.2x FY20E vs a 22.7x 10-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY20 revenue guide in numbers (withdrawn), Q2 2020 internal revenue growth as stated -7% vs a 4.8% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  FY19 free cash flow $2.07B, purchases of treasury stock $561.0M in 2019 (the statement of cash flows); no dividend  (+0.30 × 15%  =  +0.045)
+    +  Own delivery: Fiserv runs operations in India itself (its 10-K's Rupee hedge)  (+0.20 × 10%  =  +0.020)
+    -  Infosys Ltd. among the vendors of transaction processing to financial institutions it competes with  (-0.20 × 10%  =  -0.020)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Processing and services revenue growth   +117.6%     -7.0%  -124.6%  Clients consolidate or cut processing…
+  EPS growth (GAAP, continuing)      -100.0%    -38.0%  +62.0%  Acquisition interest and amortization…
+  Revenue growth                     +129.2%     +2.0%  -127.2%  Product and lending revenues fall
+  Operating margin change (GAAP)    -2064.0bp  -390.0bp  +1674.0bp  Fixed processing costs on lower volumes
+  Pre-tax margin change (GAAP)      -1948.0bp  -940.0bp  +1008.0bp  Acquisition debt and charges add to t…
+  Offshore: net effect on processing    +2.0/4    +1.0/4  -1.0/4  India-based vendors take account-proc…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$20  (model)  /  $10 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: Processing and services revenue growth went from +137.8% (Q1 2020) to +117.6% (Q2 2020; adjusted internal revenue growth -7.0% as stated);
+  the bear case needs EPS (-100.0% now) and sales
+  (+129.2% now) to give way as well. Account processing is contracted for years at a time; the bear needs bank
+  failures and lending volumes to reach the recurring base as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $1.71  (FY2020E: no EPS range for the year that excludes only one-offs, FY19's GAAP $1.71 stands (the rollover rule); the 2020-08-06 words give adjusted EPS growth only, no field)
+  Min viable P/E at panic:          18x  [median of calendar-year P/E lows: 2010 16.4x, 2011 14.6x, 2012 13.5x, 2013 16.3x, 2014 18.3x, 2015 23.4x, 2016 20.9x, 2017 18.4x, 2018 22.5x, 2019 41.0x, 2020 45.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $31/share
+  Current $101 vs Updated EPP $31:  +229%  ⚠ far above floor — large drawdown room
+  Bear $10 vs Updated EPP $31:  -68%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Processing and services revenue growth             5.0     -112.6   BASE floor (vs +118 now)
+  EPS growth (GAAP, continuing)               -7.0      +93.0   BASE floor (vs -100 now)
+  Revenue growth                               9.0     -120.2   BASE floor (vs +129 now)
+  Operating margin change (GAAP)            -200.0    +1864.0   BASE floor (vs -2064 now)
+  Pre-tax margin change (GAAP)              -450.0    +1498.0   BASE floor (vs -1948 now)
+  Offshore: net effect on processing             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $1.71 × (1+0.0%)² = $1.71
+  At 22x P/E (conservative):  $38/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $38  (▼64 from $101)
+  Conservative total return:  -63% over 2yr  = -31%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (59.2x)
+  mean-reverts to 22x. Breakeven at 22x needs FY2022E EPS of $4.60,
+  i.e. 64.0%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $73.50  –  $125.05  (at 54th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   46% annualized
+  Beta vs broad market: 1.15
+  1-sigma range (1yr):  $54  –  $148  ($101 ± 46%)
+  2-sigma range (1yr):  $8  –  $195
+  ────────────────────────────────────────────────────────────
+  Bear $10 requires:  ~2.0σ price move  (unusual — requires fundamental break)
+  A payments and financial-institution processor with a 1.1 beta: the stock is +31% off its March
+  low while Processing and services revenue growth went from +137.8% (Q1 2020) to +117.6% (Q2 2020; adjusted internal revenue growth -7.0% as stated).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.61  16.6x  $     10    14.7%      2.4%   +12.3pp  EPS -40.4%/yr (worst year FY10-FY19, capped at 0%); P/E to its 10th pct
+  BASE        1.53  22.7x  $     35    51.3%      8.3%   +43.0pp  EPS -5.3%/yr (Q2 internal growth + margin + buyback); P/E at its 10-yr median
+  BULL        2.01  27.7x  $     56    28.6%     29.0%    -0.4pp  EPS +8.4%/yr (FY10-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       3.28  57.9x  $    190     5.4%     60.3%   -54.9pp  EPS +38.5%/yr (best 2-yr run FY10-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $46  /  Market EV: $134  /  Current: $101
+  Conservative EV (2yr, ④): $38 + $0.00 divs = $38 total value
+  Downside (→ Bear $10): 90.1%   Upside (→ Bull $56): -44.7%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $101 the market needs $134 in two years —
+  above the BULL case. That is a market composite of 3.47 against a model
+  read of 1.80: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +229%    -1.67  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     6.10x    +229%    -1.25  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +229%    -1.95  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +229%    -1.63  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +229%    -1.71  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +229%    -1.37  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +182%    -1.57  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +229%    -1.57  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q3 print (late October) — the next read on processing and services revenues (+117.6% now) and internal growth (-7.0% now)
+  (2) Margins — operating -2064.0bp in Q2 2020 (GAAP): integration synergies, lending volumes and amortization
+  (3) The FY20 outlook — no EPS range that excludes only one-offs: FY19's GAAP $1.71 stands; revenue growth -7% (no FY20 revenue guide in numbers (withdrawn), Q2 2020 internal revenue growth as stated)
+  (4) Free cash flow — FY19 net cash provided by operating activities from continuing operations $2,795.0M less capital expenditures $721.0M (the statement of cash flows)
+  (5) Capital return at 59x — purchases of treasury stock $561.0M in 2019 (the statement of cash flows); no dividend: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $31  |  ADD below ~$30  |  TRIM above $56
+════════════════════════════════════════════════════════════════════════
+
