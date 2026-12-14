@@ -57991,7 +57991,11 @@ Controls and checks (before any outcome):
   that the FY2011 statement published before the split (144.2) times the split's 2, which equals the FY2013 10-K's restated figure: the
   same arithmetic, not a later fact; the latest print's own token in 208 of 208. `forward_refs.py`: 0 in 80 facts. `selftext.py`: 4 misses
   in 614 tokens, all 'TV' in the STREAMING reading's scope words (method words).
-- **Firewall:** see below.
+- **Firewall:** `firewall.py` at 2014-02-06, 2014-02-21, 2014-07-30, 2015-01-01, 2015-02-04, 2015-02-23, 2015-08-04, 2015-10-28,
+  2015-12-12, 2016-02-03, 2016-02-22, 2016-05-06, 2016-10-27, 2017-02-09, 2017-02-24, 2017-11-01 and 2018-01-01, run after the build,
+  validation outputs, controls and this section were committed and pushed, before any outcome: 0 files changed and 0 models with planted
+  text at every cutoff (318 to 522 dates each). The plants are 2010-2013's plus, new, planted ECOMMERCE, STREAMING and ENERGY_TRANSITION
+  readings in the later vintage.
 
 Seen in the build (method behaviour, not tuned). **RICH and AVOID on all 208 dates**, robust to every tested call but one. The price runs
 from $55 (2014) to $132 (December 2017) at 22.6-36.9x the last full year's GAAP EPS ($2.44, $2.99, $2.99, $4.15) against a ten-year median
