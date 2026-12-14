@@ -59604,6 +59604,12 @@ Controls and checks (before any outcome):
 - **Scans:** `leak_scan.py --from 2022-01-01`: 0 hits in 116,481 (model, later token) pairs, the latest print's own token in 258 of 258.
   `forward_refs.py`: 0 in 108 facts. `selftext.py`: 11 misses in 1,051 tokens, all method words ('GLP' of GLP-1 in the theme readings,
   'Ks' of "10-Ks", 'TV').
+- **Firewall:** `firewall.py` at 2022-02-08, 2022-02-24, 2022-11-30, 2023-02-07, 2023-02-23, 2023-05-26, 2023-06-07, 2023-08-08,
+  2023-11-15, 2024-02-06, 2024-02-22, 2024-10-22, 2025-02-05, 2025-02-20, 2025-10-29, 2025-11-11, 2026-02-10, 2026-02-20, 2026-06-15,
+  2026-08-06, 2026-11-03 and 2026-12-12, run serially after the build, validation outputs, controls and this section were committed and
+  pushed, before any outcome: 0 files changed and 0 models with planted text at every cutoff (736 to 989 dates each). The plants are
+  2018-2021's plus, new, planted GENAI and GLP1 readings, a planted GENAI reading ('genai') and a planted crypto acknowledgment ('crypto',
+  its quote and own offering) in the later vintage.
 
 Seen in the build (method behaviour, not tuned). **CHEAP 126, RICH 84, FAIR 48 of 258 dates** (BUY 152, AVOID 57, ACCUMULATE 25,
 WATCHLIST 24). RICH and AVOID on all 52 dates of 2022: the price of $89-109 at 45-78x the last full year's GAAP EPS (FY20's $1.40 in
@@ -59611,9 +59617,10 @@ January, then FY21's $1.99, the First Data merger costs and amortization in it) 
 15, RICH 5, at 28-34x FY22's $3.91 from the Q4 2022 print (53x FY21's $1.99 in January). 2024: CHEAP 29, FAIR 12, RICH 11 (RICH from
 2024-10-18, at $197-222), at 29-45x FY23's $4.98. 2025: CHEAP 32, RICH 16, FAIR 4: 43x FY24's $5.38 in February ($231-236), 26-31x by
 the Q2 2025 print, then 11-12x after the Q3 2025 reset ($61-70). CHEAP and BUY on all 50 dates of 2026, at 7-13x FY25's $6.34 ($44-70)
-against a median of 26.6-26.8x (the 0-8th percentile of its own window). BASE runs +5.8% to +9.1%/yr on the FY2022 and FY2023 organic
-guides, +13.8% to +14.3%/yr on FY2024's 15-17%, +8.8% and +7.8%/yr on FY2025's 10-12% and 10%, +1.5%/yr after the 3.5-4% reset, and
--0.2%/yr and -2.7%/yr on FY2026's 1-3% and (1%) to 0% (each with a 2-6%/yr buyback). BEAR is 2019's -40.4%/yr (FY19's $1.71 against
+against a median of 26.6-26.8x (the 0-8th percentile of its own window). BASE runs +9.1%/yr in January 2022 (FY2021's 11% point), +5.8% to
++8.8%/yr on the FY2022 and FY2023 organic guides, +13.8% to +14.3%/yr on FY2024's 15-17%, +8.8% and +7.8%/yr on FY2025's 10-12% and 10%,
++1.5%/yr after the 3.5-4% reset, and -0.2%/yr and -2.7%/yr on FY2026's 1-3% and (1%) to 0%, each net of a buyback term of -1.9% to
+-2.2%/yr (the 2019 First Data merger shares still in the ten-year share history, read as dilution despite the repurchases since). BEAR is 2019's -40.4%/yr (FY19's $1.71 against
 FY18's $2.87) on every date; XBULL the 2015-2017 run (+38.5%/yr) through 2022, then FY20-FY22's (+67.1%/yr) from the Q4 2022 print.
 Processing and services and total revenue growth sit below their BASE thresholds (5% and 9%) on every print from Q1 2025 (+4.0% to
 -1.0% and +8.0% to -4.1%), and the operating margin change, above XBULL (+130bp) on 10 of the 13 prints of Q4 2021 to Q4 2024 as the
