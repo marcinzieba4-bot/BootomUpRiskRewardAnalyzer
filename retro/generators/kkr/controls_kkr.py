@@ -8,8 +8,8 @@ repository changes. (The gate's own test is firewall.py's KKR block.)
 build_kkr.py's check_print re-derives every rate from a print's raw figures, so a print's control raises its GAAP fees by $1 million and
 re-derives the fees growth (a Q4 print: also its full-year EPS by $0.01 and its full-year diluted units by one million); a vintage's
 control raises its last year's fees and alters its durability sentence (the first vintage's figures are rule T's, frozen and checked by
-the builder: its durability words only); a distribution's control alters its quarterly rate. Only the facts published from START to END
-are controlled.
+the builder: its durability words only); a distribution's control alters its quarterly rate; a repurchase program's control (2014-2017)
+alters its authorized total. Only the facts published from START to END are controlled.
 """
 import contextlib
 import copy
@@ -78,6 +78,10 @@ for i, d in enumerate(facts0["dividends"]):
     if inrange(d["published"]):
         C.append((f"distribution of {d['published']} ({d['source']})", d["published"],
                   lambda f, i=i: f["dividends"][i].update(per_unit_q=0.99)))
+for i, b in enumerate(facts0.get("buyback_programs", [])):     # KKR 2014-2017: the unit repurchase authorizations
+    if inrange(b["published"]):
+        C.append((f"repurchase program of {b['published']} ({b['source']})", b["published"],
+                  lambda f, i=i: f["buyback_programs"][i].update(total_m=99999)))
 base = build_all(facts0)
 bad = first_hit = inert = 0
 for name, pub, fn in C:
