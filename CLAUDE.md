@@ -2890,8 +2890,8 @@ touching either directory.
   (`company_names`); dividends $0.11 (split basis), $0.16, $0.19, $0.22 from the 10-Ks that first state them; DURABLE; ECOMMERCE,
   STREAMING and ENERGY_TRANSITION join CLOUD, each read on the vintage's 10-K words and out of scope (`theme_words`, the AXP encoding);
   no anachronism added; RICH 178, FAIR 30 of 208 dates; a five-year window moves 48 classes, GAAP EPS throughout 27, the signals at BEAR
-  30; a first-draft text leak (the 2015 pension termination named in the FY2013-FY2014 vintages' note) was caught by `retro_tool run`
-  and fixed before any outcome; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
+  30; a first-draft text leak (the 2015 pension termination named in the FY2013-FY2014 vintages' note) was flagged by `retro_tool run`'s
+  year warning and fixed before any outcome; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
   "MA 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

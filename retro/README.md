@@ -56856,8 +56856,8 @@ dates computed:
 Controls and checks (before any outcome of these dates):
 - **`retro_tool run` passes on all 208 dates** (run in a scratch archive holding only MA, then one `retro_tool.py --archive
   staging/retrospective index`: 208 rows added, no other row changed). 34 dates carry a false calendar-year warning: digit runs that
-  are not years (trading-day counts in the P/E-window comment, 2017 to 2095, and the constants 1.2050 and 12.2092). A first build failed
-  the year check on a real leak: the FY2013 and FY2014 vintages' EPS note named "the 2015 termination of the U.S. employee pension plan";
+  are not years (trading-day counts in the P/E-window comment, 2017 to 2095, and the constants 1.2050 and 12.2092). A first build's year
+  check flagged a real leak (a warning): the FY2013 and FY2014 vintages' EPS note named "the 2015 termination of the U.S. employee pension plan";
   the note now names only the special items listed by each vintage's date, and the dates were rebuilt before any outcome.
 - **Controls** (`controls.py MA 2014-01-01 2017-12-31`): 27 of 27 change only dates on or after their publication, 0 inert: each print's
   quarter EPS its own 9-14 dates, each Q4 print's full-year revenue the 2 dates before its 10-K, the FY2013-FY2016 vintages 46-53 dates
