@@ -74,7 +74,9 @@ def bump_range(g, key, fmt):
 def bump_rev(g):
     new = [x + 1 for x in g["rev_growth"]]
     q = g["quote"]
-    q = re.sub(r"(-?\d+) to (-?\d+) percent", lambda m: f"{int(m.group(1)) + 1} to {int(m.group(2)) + 1} percent", q)
+    up = lambda t: (f"{float(t) + 1:.1f}" if "." in t else str(int(t) + 1))       # (2010-2013) decimals and points too
+    q = re.sub(r"(-?\d+(?:\.\d+)?) to (-?\d+(?:\.\d+)?) percent", lambda m: f"{up(m.group(1))} to {up(m.group(2))} percent", q)
+    q = re.sub(r"\b(at|approximately) (\d+) percent", lambda m: f"{m.group(1)} {up(m.group(2))} percent", q)
     g["rev_growth"], g["quote"] = new, q
 
 

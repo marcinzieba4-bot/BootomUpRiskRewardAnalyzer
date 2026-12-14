@@ -3821,7 +3821,9 @@ try:
                            # reading and kind included); a later EPS range, adjusted range, fiscal-year and next-quarter internal growth
                            # guide and words for every year guided before CUTOFF and for the cutoff's year and the next; a later Q4 print
                            # with absurd full-year actuals for the year after the latest vintage; a later restatement of every year of
-                           # the latest vintage; a later split, listing and dividend
+                           # the latest vintage; a later split, listing and dividend; (FISV 2010-2013) a planted cloud reading
+                           # in the vintage and a later split marked per_share_restated (the on_basis reading)
+        v["cloud"] = {"absent": "PLANTED"}
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", revenue_note="PLANTED", prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
                  tax_note="PLANTED", prev_fy_sales_growth=-60.0, prev_fy_ps_growth=-60.0, fcf_b=99.0, fcf_label="PLANTED",
@@ -3857,7 +3859,8 @@ try:
         f["restatements"].append({"published": later, "source": last["source"], "doc": "PLANTED", "why": "PLANTED",
                                   "eps": {y: 0.01 for y in v0["eps_normalized"]}, "revenue_usd_b": {y: 0.01 for y in v0["eps_normalized"]},
                                   "diluted_shares_m": {y: 1.0 for y in v0["eps_normalized"]}})
-        f["splits"].append({"effective": later, "published": later, "ratio": 9.0, "label": "PLANTED", "note": "PLANTED"})
+        f["splits"].append({"effective": later, "published": later, "ratio": 9.0, "label": "PLANTED", "note": "PLANTED",
+                            "source": last["source"], "per_share_restated": True})
         f["listings"].append({"symbol": "PLANTED", "exchange": "PLANTED", "published": later, "effective": later, "source": last["source"],
                               "note": "PLANTED"})
         f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
