@@ -164,9 +164,11 @@ def build(as_of, facts, raw, spx, engine, out):
             sys.exit(f"{as_of}: the C builder has no encoding for {kind}; decide one first")
     # every print, restatement and dividend follows the 2000 split (asserted), so only the vintages' earlier years are restated by
     # the shared split helper (each year by its own filing's date: 'eps_published', 'shares_published')
+    # (a split effective after AS_OF restates nothing on AS_OF: the series is put on AS_OF's basis by Yahoo's factor instead)
+    done = [s for s in facts["splits"] if s["effective"] <= as_of]
     for p in facts["prints"]:
-        assert all(x["published"] >= s["effective"] for s in facts["splits"] for x in [p] + p.get("restated", [])), p["quarter"]
-    assert all(d["published"] >= s["effective"] for s in facts["splits"] for d in facts["dividends"])
+        assert all(x["published"] >= s["effective"] for s in done for x in [p] + p.get("restated", [])), p["quarter"]
+    assert all(d["published"] >= s["effective"] for s in done for d in facts["dividends"])
     # on_basis divides every Q4 print's full-year EPS; an excluded year has none, so a NaN stands in for it there and None comes
     # back after (the UNH, LLY and BMY encoding: FY2008, a loss)
     held = {p["quarter"] for p in facts["prints"] if "fy_actual" in p and p["fy_actual"]["eps_normalized"] is None}
