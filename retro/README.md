@@ -56021,6 +56021,12 @@ Controls and checks (before any outcome):
   (227 tokens, 45 dated filings).
 - **Years after the as-of date:** none in the 150 models other than FY labels; `retro_tool run` passes on all 150, with 11 false
   calendar-year warnings (the figure 0.2094, Q4 2011's fees in $bn, read as a year on the 11 dates from 2012-02-10).
+- **Firewall** (run after the build was committed, before any outcome; `firewall.py`'s KKR block, the AWK encoding): at the 13 cutoffs
+  above, 0 refusals changed by the planted later vintage, and on 2010-07-15 the plant makes the 9 refused dates with a close after it pass
+  (9 of 9; vacuous, 0 of 0, from 2011-02-23, when no later date is refused); from 2011-03-08 the planted print with a full year, vintage
+  with its texts, distribution, guide, split, distribution record and company name and the tenfold prices change 0 of the 2 to 150
+  earlier models, with no planted text. Rerun at 2011-03-08 and 2014-01-01 after a text fix to the first vintage's unit-count note
+  (2 models, text only): 0 changes.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: CHEAP 97, RICH 51, FAIR 2.** Legacy tiers BUY 88, AVOID 51, ACCUMULATE 11; robustness 8 of 8 on 94 dates.
