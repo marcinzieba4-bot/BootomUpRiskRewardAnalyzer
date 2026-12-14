@@ -735,3 +735,261 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2021-12-17 | $103.65 | Fiserv Q3 2021 results | 2.70 | -0.81 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.3% | +23.5pp | +13.1% | ✗ |
 | 2021-12-23 | $105.54 | Fiserv Q3 2021 results | 2.70 | -0.83 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +26.6% | +23.2pp | +11.7% | ✗ |
 | 2021-12-31 | $103.79 | Fiserv Q3 2021 results | 2.70 | -0.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +28.0% | +25.2pp | +14.1% | ✗ |
+| 2022-01-07 | $108.83 | Fiserv Q3 2021 results | 2.70 | -0.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +21.8% | +18.6pp | +9.3% | ✗ |
+| 2022-01-14 | $109.11 | Fiserv Q3 2021 results | 2.70 | -0.86 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +25.5% | +20.1pp | +9.6% | ✗ |
+| 2022-01-21 | $104.86 | Fiserv Q3 2021 results | 2.70 | -0.80 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +32.6% | +19.5pp | +14.6% | ✗ |
+| 2022-01-28 | $104.89 | Fiserv Q3 2021 results | 2.70 | -0.79 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +34.8% | +21.5pp | +15.2% | ✗ |
+| 2022-02-04 | $104.88 | Fiserv Q3 2021 results | 2.70 | -0.78 | infx | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +38.2% | +25.1pp | +15.9% | ✗ |
+| 2022-02-09 | $102.18 | Fiserv Q4 2021 results | 2.15 | -0.94 | 5.36x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +41.2% | +28.8pp | +19.6% | ✗ |
+| 2022-02-18 | $94.13 | Fiserv Q4 2021 results | 2.15 | -0.79 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.3% | +39.3pp | +30.4% | ✗ |
+| 2022-02-25 | $98.05 | Fiserv Q4 2021 results | 2.15 | -0.86 | 4.11x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.8% | +34.8pp | +25.8% | ✗ |
+| 2022-03-04 | $97.32 | Fiserv Q4 2021 results | 2.15 | -0.85 | 3.94x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.1% | +32.6pp | +27.5% | ✗ |
+| 2022-03-11 | $94.15 | Fiserv Q4 2021 results | 2.15 | -0.79 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.0% | +34.2pp | +32.5% | ✗ |
+| 2022-03-18 | $100.61 | Fiserv Q4 2021 results | 2.15 | -0.91 | 4.76x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.2% | +32.9pp | +24.9% | ✗ |
+| 2022-03-25 | $100.51 | Fiserv Q4 2021 results | 2.15 | -0.91 | 4.73x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +56.0% | +38.3pp | +25.9% | ✗ |
+| 2022-04-01 | $102.99 | Fiserv Q4 2021 results | 2.15 | -0.95 | 5.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +54.0% | +35.8pp | +23.6% | ✗ |
+| 2022-04-08 | $100.55 | Fiserv Q4 2021 results | 2.15 | -0.91 | 4.75x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.0% | +38.1pp | +27.5% | ✗ |
+| 2022-04-14 | $99.67 | Fiserv Q4 2021 results | 2.15 | -0.89 | 4.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +51.7% | +32.0pp | +29.3% | ✗ |
+| 2022-04-22 | $97.36 | Fiserv Q4 2021 results | 2.15 | -0.85 | 3.90x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +52.8% | +32.4pp | +33.0% | ✗ |
+| 2022-04-28 | $104.74 | Fiserv Q1 2022 results | 3.00 | -0.13 | 6.43x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.8% | +26.9pp | +24.2% | ✗ |
+| 2022-05-06 | $95.71 | Fiserv Q1 2022 results | 3.00 | +0.04 | 3.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +57.3% | +28.6pp | +36.7% | ✗ |
+| 2022-05-13 | $96.17 | Fiserv Q1 2022 results | 3.00 | +0.03 | 3.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.3% | +26.4pp | +36.7% | ✗ |
+| 2022-05-20 | $95.59 | Fiserv Q1 2022 results | 3.00 | +0.04 | 3.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.3% | +18.9pp | +38.3% | ✗ |
+| 2022-05-27 | $101.37 | Fiserv Q1 2022 results | 3.00 | -0.07 | 5.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +48.3% | +17.6pp | +31.0% | ✗ |
+| 2022-06-03 | $99.67 | Fiserv Q1 2022 results | 3.00 | -0.04 | 4.48x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +49.0% | +17.2pp | +33.9% | ✗ |
+| 2022-06-10 | $94.34 | Fiserv Q1 2022 results | 3.00 | +0.07 | 3.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.6% | +17.8pp | +42.2% | ✗ |
+| 2022-06-17 | $89.15 | Fiserv Q1 2022 results | 3.00 | +0.18 | 2.55x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +68.0% | +15.2pp | +51.1% | ✗ |
+| 2022-06-24 | $94.19 | Fiserv Q1 2022 results | 3.00 | +0.07 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +59.5% | +17.0pp | +43.5% | ✗ |
+| 2022-07-01 | $92.58 | Fiserv Q1 2022 results | 3.00 | +0.10 | 3.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.9% | +12.4pp | +46.6% | ✗ |
+| 2022-07-08 | $93.06 | Fiserv Q1 2022 results | 3.00 | +0.09 | 3.09x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.2% | +15.9pp | +46.2% | ✗ |
+| 2022-07-15 | $94.16 | Fiserv Q1 2022 results | 3.00 | +0.07 | 3.27x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +65.0% | +15.8pp | +45.0% | ✗ |
+| 2022-07-22 | $99.87 | Fiserv Q1 2022 results | 3.00 | -0.05 | 4.54x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +58.8% | +15.1pp | +37.3% | ✗ |
+| 2022-07-27 | $104.46 | Fiserv Q2 2022 results | 2.85 | -0.22 | 5.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.1% | +14.0pp | +31.8% | ✗ |
+| 2022-08-05 | $106.08 | Fiserv Q2 2022 results | 2.85 | -0.25 | 6.24x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +45.9% | +17.5pp | +30.5% | ✗ |
+| 2022-08-12 | $109.37 | Fiserv Q2 2022 results | 2.85 | -0.30 | 7.63x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +47.3% | +19.3pp | +27.2% | ✗ |
+| 2022-08-19 | $109.48 | Fiserv Q2 2022 results | 2.85 | -0.30 | 7.71x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +53.4% | +17.6pp | +27.9% | ✗ |
+| 2022-08-26 | $103.83 | Fiserv Q2 2022 results | 2.85 | -0.20 | 5.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +63.6% | +21.9pp | +35.8% | ✗ |
+| 2022-09-02 | $101.44 | Fiserv Q2 2022 results | 2.85 | -0.15 | 4.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +72.1% | +25.0pp | +39.8% | ✗ |
+| 2022-09-09 | $106.46 | Fiserv Q2 2022 results | 2.85 | -0.25 | 6.01x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +62.0% | +24.3pp | +34.1% | ✗ |
+| 2022-09-16 | $103.61 | Fiserv Q2 2022 results | 2.85 | -0.18 | 4.67x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +69.2% | +20.2pp | +38.8% | ✗ |
+| 2022-09-23 | $97.95 | Fiserv Q2 2022 results | 2.85 | -0.07 | 3.39x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +83.1% | +24.6pp | +48.0% | ✗ |
+| 2022-09-30 | $93.57 | Fiserv Q2 2022 results | 2.85 | +0.03 | 2.74x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +92.0% | +27.6pp | +56.3% | ✗ |
+| 2022-10-07 | $98.70 | Fiserv Q2 2022 results | 2.85 | -0.08 | 3.49x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +87.4% | +27.2pp | +49.6% | ✗ |
+| 2022-10-14 | $94.14 | Fiserv Q2 2022 results | 2.85 | +0.02 | 2.78x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +105.3% | +38.1pp | +58.5% | ✗ |
+| 2022-10-21 | $96.74 | Fiserv Q2 2022 results | 2.85 | -0.03 | 3.15x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +103.8% | +44.3pp | +55.9% | ✗ |
+| 2022-10-28 | $102.60 | Fiserv Q3 2022 results | 2.30 | -0.70 | 3.96x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.3% | +43.5pp | +48.7% | ✗ |
+| 2022-11-04 | $94.32 | Fiserv Q3 2022 results | 2.30 | -0.50 | 2.62x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +112.9% | +57.9pp | +63.6% | ✗ |
+| 2022-11-11 | $100.47 | Fiserv Q3 2022 results | 2.30 | -0.65 | 3.53x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +113.9% | +60.2pp | +55.3% | ✗ |
+| 2022-11-18 | $99.86 | Fiserv Q3 2022 results | 2.30 | -0.64 | 3.42x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +113.0% | +61.1pp | +58.0% | ✗ |
+| 2022-11-25 | $102.49 | Fiserv Q3 2022 results | 2.30 | -0.69 | 3.93x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +116.4% | +64.5pp | +55.7% | ✗ |
+| 2022-12-02 | $105.46 | Fiserv Q3 2022 results | 2.30 | -0.75 | 4.68x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +107.2% | +55.5pp | +52.8% | ✗ |
+| 2022-12-09 | $100.64 | Fiserv Q3 2022 results | 2.30 | -0.65 | 3.56x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +101.6% | +44.4pp | +61.7% | ✗ |
+| 2022-12-16 | $98.58 | Fiserv Q3 2022 results | 2.30 | -0.60 | 3.20x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +106.3% | +44.9pp | +66.4% | ✗ |
+| 2022-12-23 | $100.46 | Fiserv Q3 2022 results | 2.30 | -0.65 | 3.52x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +105.8% | +46.9pp | +64.7% | ✗ |
+| 2022-12-30 | $101.07 | Fiserv Q3 2022 results | 2.30 | -0.66 | 3.64x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +104.1% | +46.7pp | +64.9% | ✗ |
+| 2023-01-06 | $102.18 | Fiserv Q3 2022 results | 2.30 | -0.69 | 3.86x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +101.2% | +44.3pp | +64.3% | ✗ |
+| 2023-01-13 | $102.56 | Fiserv Q3 2022 results | 2.30 | -0.70 | 3.95x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +96.5% | +47.2pp | +64.8% | ✗ |
+| 2023-01-20 | $104.05 | Fiserv Q3 2022 results | 2.30 | -0.73 | 4.30x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +100.5% | +46.1pp | +63.5% | ✗ |
+| 2023-01-27 | $106.49 | Fiserv Q3 2022 results | 2.30 | -0.77 | 5.00x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +100.1% | +49.0pp | +61.1% | ✗ |
+| 2023-02-03 | $106.60 | Fiserv Q3 2022 results | 2.30 | -0.76 | 4.77x | AVOID | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | +103.2% | +54.9pp | +62.2% | ✗ |
+| 2023-02-08 | $115.90 | Fiserv Q4 2022 results | 2.85 | +0.90 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +98.5% | +48.9pp | +50.4% | ✗ |
+| 2023-02-17 | $115.37 | Fiserv Q4 2022 results | 2.85 | +0.91 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +99.9% | +46.8pp | +52.6% | ✗ |
+| 2023-02-24 | $114.45 | Fiserv Q4 2022 results | 2.85 | +0.91 | 0.59x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +102.8% | +48.7pp | +55.2% | ✗ |
+| 2023-03-03 | $118.26 | Fiserv Q4 2022 results | 2.85 | +0.89 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +101.1% | +53.3pp | +51.7% | ✗ |
+| 2023-03-10 | $111.83 | Fiserv Q4 2022 results | 2.85 | +0.95 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +91.9% | +43.1pp | +61.6% | ✓ |
+| 2023-03-17 | $108.17 | Fiserv Q4 2022 results | 2.85 | +1.03 | 0.52x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +101.7% | +53.1pp | +68.3% | ✓ |
+| 2023-03-24 | $112.52 | Fiserv Q4 2022 results | 2.85 | +0.95 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +97.1% | +48.5pp | +62.9% | ✓ |
+| 2023-03-31 | $113.03 | Fiserv Q4 2022 results | 2.85 | +0.94 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +91.2% | +52.1pp | +63.0% | ✓ |
+| 2023-04-06 | $113.01 | Fiserv Q4 2022 results | 2.85 | +0.94 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +75.7% | +48.9pp | +64.1% | ✓ |
+| 2023-04-14 | $115.59 | Fiserv Q4 2022 results | 2.85 | +0.91 | 0.60x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +83.6% | +49.5pp | +61.4% | ✗ |
+| 2023-04-21 | $116.96 | Fiserv Q4 2022 results | 2.85 | +0.90 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +77.4% | +49.3pp | +60.5% | ✗ |
+| 2023-04-26 | $118.38 | Fiserv Q1 2023 results | 1.95 | -0.00 | 0.63x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +50.0% | +10.4pp | +59.3% | ✓ |
+| 2023-05-05 | $120.30 | Fiserv Q1 2023 results | 1.95 | -0.01 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +54.2% | +14.3pp | +57.3% | ✓ |
+| 2023-05-12 | $119.45 | Fiserv Q1 2023 results | 1.95 | -0.01 | 0.64x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +56.4% | +11.4pp | +58.9% | ✓ |
+| 2023-05-19 | $119.54 | Fiserv Q1 2023 results | 1.95 | -0.01 | 0.64x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +41.5% | -3.9pp | +59.1% | ✓ |
+| 2023-05-26 | $113.77 | Fiserv Q1 2023 results | 1.95 | +0.05 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +40.1% | -1.1pp | +67.5% | ✓ |
+| 2023-06-02 | $113.90 | Fiserv Q1 2023 results | 1.95 | +0.05 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +42.2% | +0.5pp | +67.4% | ✓ |
+| 2023-06-09 | $116.82 | Fiserv Q1 2023 results | 1.95 | +0.02 | 0.61x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +42.9% | +0.2pp | +63.5% | ✓ |
+| 2023-06-16 | $119.96 | Fiserv Q1 2023 results | 1.95 | -0.01 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +37.5% | -2.5pp | +59.5% | ✓ |
+| 2023-06-23 | $120.49 | Fiserv Q1 2023 results | 1.95 | -0.11 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +41.5% | -0.2pp | +59.0% | ✓ |
+| 2023-06-30 | $126.15 | Fiserv Q1 2023 results | 1.95 | -0.17 | 0.72x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +36.7% | -5.9pp | +52.2% | ✓ |
+| 2023-07-07 | $125.20 | Fiserv Q1 2023 results | 1.95 | -0.16 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +38.4% | -6.3pp | +53.7% | ✓ |
+| 2023-07-14 | $128.00 | Fiserv Q1 2023 results | 1.95 | -0.18 | 0.74x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +30.5% | -11.7pp | +50.6% | ✓ |
+| 2023-07-21 | $128.53 | Fiserv Q1 2023 results | 1.95 | -0.19 | 0.75x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +28.7% | -13.4pp | +50.1% | ✓ |
+| 2023-07-27 | $123.51 | Fiserv Q2 2023 results | 2.45 | +0.41 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +15.0% | -28.9pp | +56.2% | ✗ |
+| 2023-08-04 | $124.82 | Fiserv Q2 2023 results | 2.45 | +0.40 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +9.1% | -35.3pp | +54.0% | ✗ |
+| 2023-08-11 | $125.59 | Fiserv Q2 2023 results | 2.45 | +0.39 | 0.71x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +5.3% | -40.6pp | +52.7% | ✗ |
+| 2023-08-18 | $120.08 | Fiserv Q2 2023 results | 2.45 | +0.54 | 0.64x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +14.1% | -36.4pp | +59.2% | ✗ |
+| 2023-08-25 | $121.48 | Fiserv Q2 2023 results | 2.45 | +0.42 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +13.0% | -36.2pp | +56.9% | ✗ |
+| 2023-09-01 | $122.81 | Fiserv Q2 2023 results | 2.45 | +0.41 | 0.67x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +12.5% | -33.6pp | +54.8% | ✗ |
+| 2023-09-08 | $121.60 | Fiserv Q2 2023 results | 2.45 | +0.42 | 0.66x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +11.2% | -37.6pp | +55.7% | ✗ |
+| 2023-09-15 | $121.05 | Fiserv Q2 2023 results | 2.45 | +0.43 | 0.65x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | +9.6% | -42.3pp | +55.7% | ✗ |
+| 2023-09-22 | $116.08 | Fiserv Q2 2023 results | 2.45 | +0.59 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.4% | -45.8pp | +61.6% | ✗ |
+| 2023-09-29 | $112.96 | Fiserv Q2 2023 results | 2.45 | +0.64 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +15.5% | -43.1pp | +65.3% | ✗ |
+| 2023-10-06 | $114.06 | Fiserv Q2 2023 results | 2.45 | +0.62 | 0.57x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.6% | -50.0pp | +62.7% | ✗ |
+| 2023-10-13 | $112.48 | Fiserv Q2 2023 results | 2.45 | +0.65 | 0.56x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.0% | -48.0pp | +63.8% | ✗ |
+| 2023-10-20 | $110.50 | Fiserv Q2 2023 results | 2.45 | +0.69 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +12.3% | -50.4pp | +65.4% | ✗ |
+| 2023-10-25 | $114.12 | Fiserv Q3 2023 results | 2.85 | +1.04 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | +9.7% | -55.9pp | +59.1% | ✗ |
+| 2023-11-03 | $119.54 | Fiserv Q3 2023 results | 2.85 | +0.96 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -45.5% | -106.0pp | +49.6% | ✗ |
+| 2023-11-10 | $121.51 | Fiserv Q3 2023 results | 2.85 | +0.85 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -47.5% | -105.4pp | +44.9% | ✗ |
+| 2023-11-17 | $124.08 | Fiserv Q3 2023 results | 2.85 | +0.81 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -49.5% | -100.3pp | +39.5% | ✗ |
+| 2023-11-24 | $125.80 | Fiserv Q3 2023 results | 2.85 | +0.79 | 0.71x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -51.8% | -101.8pp | +35.1% | ✗ |
+| 2023-12-01 | $130.61 | Fiserv Q3 2023 results | 2.85 | +0.75 | 0.77x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -52.0% | -103.3pp | +28.1% | ✗ |
+| 2023-12-08 | $132.36 | Fiserv Q3 2023 results | 2.85 | +0.74 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -50.3% | -102.0pp | +24.2% | ✗ |
+| 2023-12-15 | $133.01 | Fiserv Q3 2023 results | 2.85 | +0.73 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -48.1% | -95.8pp | +21.6% | ✗ |
+| 2023-12-22 | $133.61 | Fiserv Q3 2023 results | 2.85 | +0.73 | 0.81x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -48.6% | -96.3pp | +19.0% | ✗ |
+| 2023-12-29 | $132.84 | Fiserv Q3 2023 results | 2.85 | +0.73 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -49.4% | -97.1pp | +18.0% | ✗ |
+| 2024-01-05 | $132.57 | Fiserv Q3 2023 results | 2.85 | +0.75 | 0.80x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -49.5% | -99.5pp | +16.5% | ✗ |
+| 2024-01-12 | $136.92 | Fiserv Q3 2023 results | 2.85 | +0.70 | 0.86x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -50.2% | -99.0pp | +11.0% | ✗ |
+| 2024-01-19 | $139.02 | Fiserv Q3 2023 results | 2.85 | +0.69 | 0.89x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -52.3% | -98.7pp | +7.6% | ✗ |
+| 2024-01-26 | $141.34 | Fiserv Q3 2023 results | 2.85 | +0.67 | 0.93x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -52.5% | -97.6pp | +4.0% | ✗ |
+| 2024-02-02 | $144.90 | Fiserv Q3 2023 results | 2.85 | +0.64 | 0.98x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -56.6% | -100.1pp | -0.6% | ✗ |
+| 2024-02-07 | $142.71 | Fiserv Q4 2023 results | 2.30 | +0.57 | 0.54x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -58.0% | -99.5pp | -1.2% | ✗ |
+| 2024-02-16 | $148.04 | Fiserv Q4 2023 results | 2.30 | +0.51 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -59.9% | -99.3pp | -7.0% | ✗ |
+| 2024-02-23 | $150.76 | Fiserv Q4 2023 results | 2.30 | +0.46 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -61.3% | -98.5pp | -10.7% | ✗ |
+| 2024-03-01 | $150.35 | Fiserv Q4 2023 results | 2.30 | +0.48 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -58.6% | -95.1pp | -12.6% | ✗ |
+| 2024-03-08 | $151.24 | Fiserv Q4 2023 results | 2.30 | +0.45 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -58.3% | -92.5pp | -15.2% | ✗ |
+| 2024-03-15 | $149.63 | Fiserv Q4 2023 results | 2.30 | +0.49 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -62.1% | -94.5pp | -16.4% | ✗ |
+| 2024-03-22 | $156.29 | Fiserv Q4 2023 results | 2.30 | +0.32 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -63.5% | -90.7pp | -22.0% | ✗ |
+| 2024-03-28 | $159.82 | Fiserv Q4 2023 results | 2.30 | +0.28 | 0.69x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 2/8 FAIR | -66.3% | -90.3pp | -25.8% | ✗ |
+| 2024-04-05 | $157.38 | Fiserv Q4 2023 results | 2.30 | +0.31 | 0.66x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 6/8 CHEAP | -64.3% | -93.6pp | -26.5% | ✗ |
+| 2024-04-12 | $151.20 | Fiserv Q4 2023 results | 2.30 | +0.48 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -62.9% | -98.8pp | -25.5% | ✗ |
+| 2024-04-19 | $148.62 | Fiserv Q4 2023 results | 2.30 | +0.51 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -57.0% | -103.3pp | -25.9% | ✗ |
+| 2024-04-24 | $152.25 | Fiserv Q1 2024 results | 2.65 | +0.80 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -60.0% | -104.2pp | -29.3% | ✗ |
+| 2024-05-03 | $149.22 | Fiserv Q1 2024 results | 2.65 | +0.85 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -58.4% | -102.1pp | -29.7% | ✗ |
+| 2024-05-10 | $154.22 | Fiserv Q1 2024 results | 2.65 | +0.69 | 0.64x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -64.0% | -108.4pp | -33.6% | ✗ |
+| 2024-05-17 | $152.71 | Fiserv Q1 2024 results | 2.65 | +0.80 | 0.63x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -63.8% | -106.1pp | -34.6% | ✗ |
+| 2024-05-24 | $150.34 | Fiserv Q1 2024 results | 2.65 | +0.84 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -62.0% | -105.6pp | -35.0% | ✗ |
+| 2024-05-31 | $149.76 | Fiserv Q1 2024 results | 2.65 | +0.85 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -62.2% | -108.4pp | -35.8% | ✗ |
+| 2024-06-07 | $151.42 | Fiserv Q1 2024 results | 2.65 | +0.82 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -64.1% | -104.9pp | -38.0% | ✗ |
+| 2024-06-14 | $148.94 | Fiserv Q1 2024 results | 2.65 | +0.86 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -63.9% | -103.2pp | -38.4% | ✗ |
+| 2024-06-21 | $149.79 | Fiserv Q1 2024 results | 2.65 | +0.85 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -68.0% | -107.9pp | -40.0% | ✗ |
+| 2024-06-28 | $149.04 | Fiserv Q1 2024 results | 2.65 | +0.86 | 0.59x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -66.8% | -103.5pp | -41.4% | ✗ |
+| 2024-07-05 | $150.51 | Fiserv Q1 2024 results | 2.65 | +0.84 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -65.2% | -102.2pp | -43.3% | ✗ |
+| 2024-07-12 | $153.20 | Fiserv Q1 2024 results | 2.65 | +0.80 | 0.62x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -67.1% | -104.5pp | -45.8% | ✗ |
+| 2024-07-19 | $156.04 | Fiserv Q1 2024 results | 2.65 | +0.68 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -67.6% | -105.6pp | -48.3% | ✗ |
+| 2024-07-25 | $156.01 | Fiserv Q2 2024 results | 2.65 | +0.68 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -67.3% | -107.3pp | -49.5% | ✗ |
+| 2024-08-02 | $158.92 | Fiserv Q2 2024 results | 2.65 | +0.66 | 0.67x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -66.1% | -109.0pp | -51.5% | ✗ |
+| 2024-08-09 | $161.59 | Fiserv Q2 2024 results | 2.65 | +0.63 | 0.70x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -67.6% | -115.4pp | -53.3% | ✗ |
+| 2024-08-16 | $167.32 | Fiserv Q2 2024 results | 2.65 | +0.59 | 0.76x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -67.5% | -110.2pp | -55.9% | ✗ |
+| 2024-08-23 | $169.81 | Fiserv Q2 2024 results | 2.65 | +0.57 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -69.0% | -107.9pp | -57.6% | ✗ |
+| 2024-08-30 | $174.60 | Fiserv Q2 2024 results | 2.65 | +0.54 | 0.83x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -69.5% | -108.6pp | -59.7% | ✗ |
+| 2024-09-06 | $170.02 | Fiserv Q2 2024 results | 2.65 | +0.57 | 0.78x | ACCUMULATE | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | -68.8% | -114.1pp | -59.5% | ✗ |
+| 2024-09-13 | $174.89 | Fiserv Q2 2024 results | 2.65 | +0.54 | 0.84x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -70.5% | -109.1pp | -61.5% | ✗ |
+| 2024-09-20 | $177.61 | Fiserv Q2 2024 results | 2.65 | +0.52 | 0.87x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -73.4% | -110.1pp | -63.0% | ✗ |
+| 2024-09-27 | $178.38 | Fiserv Q2 2024 results | 2.65 | +0.52 | 0.88x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -73.9% | -111.5pp | -64.1% | ✗ |
+| 2024-10-04 | $185.42 | Fiserv Q2 2024 results | 2.65 | +0.47 | 0.97x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -76.1% | -113.0pp | -66.4% | ✗ |
+| 2024-10-11 | $190.35 | Fiserv Q2 2024 results | 2.65 | +0.44 | 1.03x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | -76.0% | -112.9pp | -68.1% | ✗ |
+| 2024-10-18 | $197.29 | Fiserv Q2 2024 results | 2.65 | +0.40 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 5/8 RICH | -75.9% | -109.0pp | -70.0% | ✓ |
+| 2024-10-23 | $202.36 | Fiserv Q3 2024 results | 1.65 | -0.62 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -75.4% | -109.4pp | -71.3% | ✓ |
+| 2024-11-01 | $202.05 | Fiserv Q3 2024 results | 1.65 | -0.62 | 1.21x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -75.2% | -110.2pp | -71.9% | ✓ |
+| 2024-11-08 | $210.70 | Fiserv Q3 2024 results | 1.65 | -0.67 | 1.36x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -70.2% | -95.6pp | -73.0% | ✓ |
+| 2024-11-15 | $210.92 | Fiserv Q3 2024 results | 1.65 | -0.67 | 1.36x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -69.8% | -101.1pp | -73.1% | ✓ |
+| 2024-11-22 | $221.56 | Fiserv Q3 2024 results | 1.65 | -0.83 | 1.58x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -74.8% | -93.1pp | -74.4% | ✓ |
+| 2024-11-29 | $220.96 | Fiserv Q3 2024 results | 1.65 | -0.82 | 1.57x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -72.2% | -95.5pp | -74.3% | ✓ |
+| 2024-12-06 | $207.28 | Fiserv Q3 2024 results | 1.65 | -0.65 | 1.30x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | -73.9% | -96.2pp | -72.7% | ✓ |
+| 2024-12-13 | $204.66 | Fiserv Q3 2024 results | 1.65 | -0.62 | 1.25x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -72.5% | - |
+| 2024-12-20 | $206.05 | Fiserv Q3 2024 results | 1.65 | -0.64 | 1.28x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -72.8% | - |
+| 2024-12-27 | $207.95 | Fiserv Q3 2024 results | 1.65 | -0.65 | 1.31x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -73.2% | - |
+| 2025-01-03 | $208.57 | Fiserv Q3 2024 results | 1.65 | -0.65 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -73.3% | - |
+| 2025-01-10 | $200.51 | Fiserv Q3 2024 results | 1.65 | -0.60 | 1.18x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -72.4% | - |
+| 2025-01-17 | $208.58 | Fiserv Q3 2024 results | 1.65 | -0.65 | 1.32x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -73.6% | - |
+| 2025-01-24 | $208.84 | Fiserv Q3 2024 results | 1.65 | -0.65 | 1.33x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -73.7% | - |
+| 2025-01-31 | $216.04 | Fiserv Q3 2024 results | 1.65 | -0.69 | 1.46x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -74.7% | - |
+| 2025-02-06 | $231.24 | Fiserv Q4 2024 results | 2.15 | -0.23 | 1.36x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -76.4% | - |
+| 2025-02-14 | $230.60 | Fiserv Q4 2024 results | 2.15 | -0.23 | 1.35x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -76.4% | - |
+| 2025-02-21 | $232.34 | Fiserv Q4 2024 results | 2.15 | -0.24 | 1.38x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -76.7% | - |
+| 2025-02-28 | $235.69 | Fiserv Q4 2024 results | 2.15 | -0.25 | 1.43x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -77.1% | - |
+| 2025-03-07 | $218.04 | Fiserv Q4 2024 results | 2.15 | -0.17 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -75.3% | - |
+| 2025-03-14 | $214.61 | Fiserv Q4 2024 results | 2.15 | -0.14 | 1.10x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -75.0% | - |
+| 2025-03-21 | $218.09 | Fiserv Q4 2024 results | 2.15 | -0.17 | 1.15x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -75.4% | - |
+| 2025-03-28 | $216.13 | Fiserv Q4 2024 results | 2.15 | -0.14 | 1.13x | WATCHLIST | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -75.2% | - |
+| 2025-04-04 | $198.60 | Fiserv Q4 2024 results | 2.15 | -0.05 | 0.91x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 7/8 RICH | - | - | -73.1% | - |
+| 2025-04-11 | $208.14 | Fiserv Q4 2024 results | 2.15 | -0.10 | 1.02x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -74.4% | - |
+| 2025-04-17 | $208.66 | Fiserv Q4 2024 results | 2.15 | -0.11 | 1.03x | ACCUMULATE | QUALITY, PRICED FOR PERFECTION (RICH) | 8/8 RICH | - | - | -74.5% | - |
+| 2025-04-25 | $177.53 | Fiserv Q1 2025 results | 2.10 | +0.14 | 0.70x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -70.2% | - |
+| 2025-05-02 | $184.37 | Fiserv Q1 2025 results | 2.10 | -0.01 | 0.76x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -71.5% | - |
+| 2025-05-09 | $184.07 | Fiserv Q1 2025 results | 2.10 | -0.00 | 0.76x | ACCUMULATE | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -71.5% | - |
+| 2025-05-16 | $166.66 | Fiserv Q1 2025 results | 2.10 | +0.22 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -68.6% | - |
+| 2025-05-23 | $159.34 | Fiserv Q1 2025 results | 2.10 | +0.30 | 0.55x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -67.3% | - |
+| 2025-05-30 | $162.79 | Fiserv Q1 2025 results | 2.10 | +0.25 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -68.0% | - |
+| 2025-06-06 | $166.71 | Fiserv Q1 2025 results | 2.10 | +0.22 | 0.61x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -68.9% | - |
+| 2025-06-13 | $163.02 | Fiserv Q1 2025 results | 2.10 | +0.24 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -68.2% | - |
+| 2025-06-20 | $163.38 | Fiserv Q1 2025 results | 2.10 | +0.24 | 0.58x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -68.2% | - |
+| 2025-06-27 | $172.33 | Fiserv Q1 2025 results | 2.10 | +0.17 | 0.65x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -69.7% | - |
+| 2025-07-03 | $175.55 | Fiserv Q1 2025 results | 2.10 | +0.15 | 0.68x | BUY | QUALITY, NEUTRALLY VALUED (FAIR) | 7/8 FAIR | - | - | -70.3% | - |
+| 2025-07-11 | $165.52 | Fiserv Q1 2025 results | 2.10 | +0.23 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -68.4% | - |
+| 2025-07-18 | $165.74 | Fiserv Q1 2025 results | 2.10 | +0.23 | 0.60x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -68.4% | - |
+| 2025-07-24 | $140.08 | Fiserv Q2 2025 results | 2.10 | +0.54 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -62.6% | - |
+| 2025-08-01 | $135.33 | Fiserv Q2 2025 results | 2.10 | +0.61 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -61.3% | - |
+| 2025-08-08 | $133.24 | Fiserv Q2 2025 results | 2.10 | +0.65 | 0.38x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -60.8% | - |
+| 2025-08-15 | $136.70 | Fiserv Q2 2025 results | 2.10 | +0.59 | 0.40x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -61.9% | - |
+| 2025-08-22 | $139.68 | Fiserv Q2 2025 results | 2.10 | +0.54 | 0.42x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -62.7% | - |
+| 2025-08-29 | $138.18 | Fiserv Q2 2025 results | 2.10 | +0.56 | 0.41x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -62.3% | - |
+| 2025-09-05 | $135.05 | Fiserv Q2 2025 results | 2.10 | +0.61 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -61.4% | - |
+| 2025-09-12 | $134.32 | Fiserv Q2 2025 results | 2.10 | +0.62 | 0.39x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -61.1% | - |
+| 2025-09-19 | $131.80 | Fiserv Q2 2025 results | 2.10 | +0.66 | 0.37x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -60.2% | - |
+| 2025-09-26 | $129.56 | Fiserv Q2 2025 results | 2.10 | +0.70 | 0.36x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -59.1% | - |
+| 2025-10-03 | $127.56 | Fiserv Q2 2025 results | 2.10 | +0.72 | 0.35x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -57.8% | - |
+| 2025-10-10 | $122.63 | Fiserv Q2 2025 results | 2.10 | +0.76 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -55.4% | - |
+| 2025-10-17 | $121.65 | Fiserv Q2 2025 results | 2.10 | +0.77 | 0.32x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -54.2% | - |
+| 2025-10-24 | $125.17 | Fiserv Q2 2025 results | 2.10 | +0.74 | 0.34x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 7/8 CHEAP | - | - | -54.6% | - |
+| 2025-10-30 | $65.19 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -10.7% | - |
+| 2025-11-07 | $63.70 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -9.1% | - |
+| 2025-11-14 | $63.42 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -10.9% | - |
+| 2025-11-21 | $60.84 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -9.0% | - |
+| 2025-11-28 | $61.47 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -12.4% | - |
+| 2025-12-05 | $66.28 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | -22.7% | - |
+| 2025-12-12 | $68.75 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2025-12-19 | $67.94 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2025-12-26 | $67.50 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-02 | $65.59 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-09 | $69.85 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-16 | $66.29 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-23 | $67.56 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-01-30 | $63.73 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-06 | $60.00 | Fiserv Q3 2025 results | 1.55 | +0.70 | 0.06x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-11 | $62.11 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-20 | $61.47 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-02-27 | $62.29 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-06 | $63.10 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-13 | $56.74 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-20 | $57.07 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-03-27 | $53.90 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-02 | $56.16 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-10 | $56.09 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-17 | $63.97 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.05x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-04-24 | $60.84 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-01 | $62.14 | Fiserv Q4 2025 results | 1.30 | +0.43 | 0.04x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-06 | $56.11 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-15 | $55.33 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-22 | $57.13 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-05-29 | $56.56 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-05 | $54.43 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-12 | $53.78 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-18 | $47.86 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-06-26 | $49.45 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-02 | $52.33 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-10 | $50.45 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-17 | $50.63 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-24 | $51.02 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-07-31 | $53.94 | Fiserv Q1 2026 results | 1.15 | +0.28 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-07 | $52.41 | Fiserv Q2 2026 results | 1.15 | +0.28 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-14 | $54.39 | Fiserv Q2 2026 results | 1.15 | +0.28 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-21 | $52.58 | Fiserv Q2 2026 results | 1.15 | +0.28 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-08-28 | $53.18 | Fiserv Q2 2026 results | 1.15 | +0.28 | 0.03x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-04 | $53.00 | Fiserv Q2 2026 results | 1.15 | +0.28 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-11 | $51.58 | Fiserv Q2 2026 results | 1.15 | +0.50 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-18 | $47.19 | Fiserv Q2 2026 results | 1.15 | +0.50 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-09-25 | $46.48 | Fiserv Q2 2026 results | 1.15 | +0.50 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-02 | $44.36 | Fiserv Q2 2026 results | 1.15 | +0.50 | 0.00x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-09 | $45.63 | Fiserv Q2 2026 results | 1.15 | +0.50 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-16 | $47.55 | Fiserv Q2 2026 results | 1.15 | +0.28 | 0.01x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-23 | $49.86 | Fiserv Q2 2026 results | 1.15 | +0.28 | 0.02x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-10-30 | $50.02 | Fiserv Q2 2026 results | 1.15 | +0.28 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-04 | $62.05 | Fiserv Q3 2026 results | 1.15 | +0.50 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-13 | $63.78 | Fiserv Q3 2026 results | 1.15 | +0.50 | 0.11x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-20 | $55.88 | Fiserv Q3 2026 results | 1.15 | +0.50 | 0.09x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-11-27 | $61.49 | Fiserv Q3 2026 results | 1.15 | +0.50 | 0.10x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-04 | $54.01 | Fiserv Q3 2026 results | 1.15 | +0.50 | 0.08x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
+| 2026-12-11 | $48.66 | Fiserv Q3 2026 results | 1.15 | +0.50 | 0.07x | BUY | COMPOUNDER AT LOW PRICE (CHEAP) | 8/8 CHEAP | - | - | - | - |
