@@ -2866,7 +2866,23 @@ touching either directory.
   STREAMING out of scope, ENERGY_TRANSITION in scope through the energy funds' oil and natural gas properties but off the watch list as no
   10-K names climate change or carbon (the PEP and MNST GLP1 rule, text only; `theme_reads`); CHEAP 97, RICH 92, FAIR 20 of 209 dates; the
   signals at BEAR move 54 classes, FY2011 excluded 25; verbatim 213/213, controls 42/42, firewall 0 changes at 10 cutoffs; built in a new
-  session without opening the 2011-2013 outcomes or findings (retro/README.md, "KKR 2014-2017").
+  session without opening the 2011-2013 outcomes or findings (retro/README.md, "KKR 2014-2017"). From 2018 (a full-data batch, `gen_kkr_1821.py` appending to the 2010-2017 sheet, every earlier fact
+  asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the 2018-07-01 conversion into KKR & Co. Inc.
+  is a Rule 12g-3(a) successor registrant with one share of Class A common stock per common unit, the same CIK and NYSE: KKR
+  (`successor_issuers`, the MNST 2015 encoding, text only; `company_names` from the 8-K of 2018-07-02), so the price series and the
+  per-share history carry on; the FY2017-FY2020 10-Ks are four more vintages (from the FY2018 10-K Item 6's first line is 'Total Revenues',
+  read as the history's revenue line as published; the FY2020 10-K has no Item 6, so three statement years, the rest carried); GAAP every
+  year, all kept (FY17 $1.95, FY18 $2.06 with the Conversion's $257.1 million tax benefit at 23%, FY19 $3.54, FY20 $3.37; each Q4
+  release's listed item tested, `one_off_test`), after-tax ENI and distributable earnings per adjusted share unused (132 classes the
+  other way, the batch's largest call), FY2011's $0.01 still kept (71); BASE stays the 'Fees and Other' line by label through ASC 606
+  (carried interest out of it from Q1 2018, each release's recast year-ago column); three release layouts read by label, the 2021
+  presentations by their one-line-per-slide text layer, and Q1 2021's figures, in slide images with no text layer, read from the images
+  and checked against the later 10-Q (`figures_check`, `image_checks`; the print keeps the release's date, 1 class otherwise); Global
+  Atlantic (2021-02-01) in the figures as published (`basis_note`); dividends $0.17 to $0.145 a quarter (`kind`), the repurchase
+  program's availability raised to $500 million four times (`available_m`); DURABLE; EV and CRYPTO join the themes, all seven read on
+  each 10-K's words (`theme_reads`, text only), ENERGY_TRANSITION in scope but off the watch list on climate words naming physical risk
+  only; CHEAP 142, FAIR 50, RICH 17 of 209 dates; verbatim 224/224, controls 49/49, firewall 0 changes at 11 cutoffs; built in a new
+  session without opening the 2011-2017 outcomes or findings (retro/README.md, "KKR 2018-2021").
   MA (MasterCard Incorporated, NYSE: MA, CIK 1141391), the seventy-third ticker, sits in `staging/retrospective/MA` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the V machinery (`build_ma.py`,
   `ma_engine.py.tmpl`, `retro/generators/ma/`) with a calendar fiscal year; prices as traded (Yahoo's 2014-01-22 ten-for-one split undone,
