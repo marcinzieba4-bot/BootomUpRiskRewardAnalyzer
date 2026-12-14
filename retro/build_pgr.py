@@ -40,10 +40,16 @@ Output goes to staging/retrospective/PGR until the series is added to the archiv
 other revenues), each year from the latest filing that reports it; the special dividends of 2010, 2012 and 2013 are text only; from CLOUD's
 live date every live theme's scope is quoted and CLOUD is read on the 10-Ks' own words.
 
+2014-2017 (retro/README.md, "PGR 2014-2017"): the same readings, the FY2013-FY2016 10-K vintages and the Q4 2013 to Q3 2017 prints
+(gen_pgr_1417.py); ARX Holding Corp. in the figures as the releases publish them from its 2015-04-01 consolidation (EPS after the
+noncontrolling interest); the themes live from 2015 (ECOMMERCE, STREAMING, ENERGY_TRANSITION) are read on each vintage 10-K's own words
+('theme_reads', text only), all out of scope.
+
 Usage
   python3 retro/build_pgr.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_pgr.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_pgr.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_pgr.py --weekly 2014-01-01 2017-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PGR/<AS_OF>
 """
 import argparse
@@ -304,6 +310,13 @@ def build(as_of, facts, raw, spx, engine, out):
         if h.get("cloud_quote"):
             why += (f"; CLOUD read on the company's own words ({h['cloud_doc']}): '{h['cloud_quote']}': Progressive buys such services "
                     "from its vendors, and no insurance product is displaced (text only)")
+        # (PGR 2014-2017) the themes live from 2015 (ECOMMERCE, STREAMING, ENERGY_TRANSITION) read on the vintage 10-K's own words
+        # ('theme_reads', text only); a theme live on AS_OF with no reading in the vintage is refused until one is decided
+        for _, k, _ in live:
+            if k in ("OFFSHORE", "CLOUD"):
+                continue
+            assert k in h.get("theme_reads", {}), (as_of, k, "a live theme with no reading of the vintage 10-K")
+            why += f"; {k} read on the company's own words: {h['theme_reads'][k]}"
     else:
         why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE "
                "is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)")

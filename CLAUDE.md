@@ -2785,7 +2785,7 @@ touching either directory.
   data centers a demand source; `theme_notes`, text only); no anachronism added; CHEAP 205, FAIR 26, RICH 25 of 256 dates; the signals
   at BEAR move 128 classes, a five-year window 30; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "VMC 2022-2026").
-  PGR (The Progressive Corporation, NYSE: PGR, CIK 80661), the seventy-fourth ticker, sits in `staging/retrospective/PGR` (2008-01-04 to 2009-12-31 so far),
+  PGR (The Progressive Corporation, NYSE: PGR, CIK 80661), the seventy-fourth ticker, sits in `staging/retrospective/PGR` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the CB insurer
   machinery (`build_pgr.py`, `pgr_engine.py.tmpl`, `retro/generators/pgr/`) with CB's signal set (net premiums earned, the combined ratio,
   investment income, book value per share, the pre-tax margin) and Progressive's own rule-T thresholds over 1997-2006; Progressive files a
@@ -2818,7 +2818,17 @@ touching either directory.
   "cloud computing" words (a service Progressive buys) read in the "why" (`cloud_quote`, text only, new in `build_pgr.py`); "Snapshot
   Discount" and "ARX Holding" join the anachronism list; CHEAP 78, FAIR 39, RICH 92 of 209 dates (CHEAP on all of 2010, RICH on all of
   2013); a five-year window moves 67 classes, the signals at BEAR 55, FY2000 excluded 19; built in a new session without opening the
-  2008-2009 outcomes or findings (retro/README.md, "PGR 2010-2013").
+  2008-2009 outcomes or findings (retro/README.md, "PGR 2010-2013"). From 2014 (a full-data batch, `gen_pgr_1417.py` appending to the 2008-2013 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2014-01-03 to 2017-12-29, none refused, no Yahoo factor; the FY2013-FY2016 10-Ks are four more vintages (each
+  Ten Year Summary, no restatement), the 16 quarter-end releases the prints, read as before (36 of 36 derived quarters equal the 10-Qs');
+  GAAP every year (FY13 $1.93, FY14 $2.15, FY15 $2.15, FY16 $1.76), FY2008 still excluded ("ex-FY08"), so BEAR is 2007's -21.4%/yr, then
+  2016's -18.1%/yr from the FY2016 10-K; ARX Holding Corp. (agreed 2014-12-16, text until its 2015-04-01 close) in the figures as published,
+  EPS after the noncontrolling interest, the Property segment in the bridge from the FY2015 10-K; Q4 2014's 14 weeks as published (11
+  classes at 13 weeks); still no guide in any filing; the annual variable dividends $0.4929 to $0.8882 from the Q4 releases; CYCLICAL on
+  every vintage; ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's words and out of scope (`theme_reads`, new in
+  `build_pgr.py`, text only), the FY2016 10-K's autonomous-vehicle sentence unencoded (no registered theme); RICH 196, FAIR 13 of 209 dates;
+  the signals at XBULL move 39 classes; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
+  "PGR 2014-2017").
   KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2013-12-31 so far; 2008-01-04 to 2011-02-18 refused),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the AWK
   gate-and-model machinery (`build_kkr.py`, `kkr_engine.py.tmpl`, `retro/generators/kkr/`); the common units first traded on the NYSE on

@@ -56218,6 +56218,128 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/PGR/FINDINGS.md`: hypotheses, never inputs.
 
+### PGR 2014-2017: four more vintages, ARX consolidated as published, the 14-week Q4 2014, the 2015 themes read on the 10-Ks' words
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for PGR, 2014-2017. same rules as before"); the code is branch
+`claude/gifted-tesla-lvade2` at b4b579e38d (the coordinating session's merge of PGR 2010-2013), nothing else merged in. Built in a new
+session without opening the 2008-2013 outcomes or findings (`staging/retrospective/PGR/FINDINGS.md` and the `outcome.json` files were not
+read); MA, C, FISV and KKR, extended in other sessions at the same time, and the live 2026 PGR analyses were not opened. The method is still
+r2. **A full-data batch:** on 2026-12-14 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name.
+
+```bash
+python3 retro/tools/edgar.py fetch 80661 DIR --from 2006-10-01 --to 2018-03-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A   # plus gen_pgr.py's downloads
+python3 -I retro/generators/pgr/gen_pgr.py --filings DIR --out SCRATCH/PGR_0809.json
+python3 -I retro/generators/pgr/gen_pgr_1013.py --filings DIR --sheet SCRATCH/PGR_0809.json --out SCRATCH/PGR_1013.json   # = the committed sheet
+python3 -I retro/generators/pgr/gen_pgr_1417.py --filings DIR --sheet SCRATCH/PGR_1013.json --out retro/facts/PGR.json
+python3 -I retro/tools/verbatim.py DIR/checklist_pgr_1417.json                       # 531/531
+python3 retro/build_pgr.py --weekly 2014-01-01 2017-12-31                            # 209 dates, 2014-01-03 .. 2017-12-29
+python3 retro/generators/pgr/controls_pgr.py --from 2014-01-01 --to 2017-12-31 --start 2014-01-01 --end 2017-12-31
+python3 retro/generators/pgr/sens_pgr_1417.py SCRATCH
+```
+
+`gen_pgr_1417.py` reads the sheet `gen_pgr_1013.py` writes and asserts every earlier fact unchanged; it reuses `gen_pgr.py`'s readers.
+**Regression:** the 2008-2013 sheet regenerates byte for byte from the filings, and the 314 earlier models rebuild unchanged with the
+extended sheet and builder (`git status` clean). The first date is 2014-01-03, the last trading day of the ISO week that holds 2013-12-31
+(the last 2010-2013 date), as most 2014-2017 batches start.
+
+Read, by the session's model directly with no delegated transcription: every 8-K of 2014-01 to 2017-12 (79: the 16 quarter-end releases,
+the 32 other months' releases and 31 others), the 31 others by their items and the text of each item; the 16 quarter-end releases (Q4 2013
+to Q3 2017) through the generator's readers and their dividend, ARX and weeks footnotes; the FY2013-FY2016 10-Ks (Items 1 and 1A: the
+business sentence, the cyclical sentences, the 'earnings estimates' sentence, the cloud, e-commerce, streaming, climate and oil words; the
+annual report in Exhibit 13: the statements of income, the segment table and the Ten Year Summary); the 12 Q1-Q3 10-Qs, only to check the
+quarter figures. **Searched, not read in full:** the 32 other months' releases (each for its headline: a month and the year to date, no
+quarter, no guide; the December releases' dividend declarations give no amount, "Consistent with our policy of not providing projections
+of our financial results") and the three Reports on Loss Reserving Practices (reserving methods). **Not read:** the proxy statements, the
+10-Qs beyond their statements of income, the conference calls and the shareholders' letters posted on the website (not filed). Sources
+`PG51`-`PG70`. Decided on 2026-12-14, before any model of the range was built or any outcome of it computed:
+
+- **The 2008-2013 readings stand,** unchanged: the release of a quarter's last month is the print (from Q2 2015 some releases' opening
+  sentence names only the month, "for June 2015", while the table's 'Month | Quarter' columns report the quarter, asserted on every print);
+  the quarter's total revenues, investment income and income before income taxes are the year to date less the previous quarter-end
+  release's (36 of 36 equal to the 10-Qs', asserted, not used); GAAP diluted EPS (each 10-K still says "We also do not provide earnings
+  estimates to the market"); no guide in any filing, so the last full year's EPS stands and BASE is the latest quarter's total revenue growth
+  plus the buyback; CB's signal set with the frozen rule-T thresholds; FY2008 excluded, a gap ("10-yr ex-FY08" on every date).
+- **Four vintages** (the FY2013-FY2016 10-Ks, accepted during the session: 2014-02-26 13:05, 2015-03-02 10:59, 2016-02-29 12:40,
+  2017-03-01 11:59 ET), each the ten years of its Ten Year Summary (2004-2013 to 2007-2016), the statement's diluted EPS asserted equal to
+  the summary's; each Q4 release's year extends the history until its 10-K (FY13 $1.93, FY14 $2.15, FY15 $2.15, FY16 $1.76; each equal to
+  the 10-K that follows, a check only). The FY2016 annual report no longer names the 2006 split (asserted; every year it prints follows it).
+  No year of 2004-2016 meets the AAPL FY2002 test or its mirror on the items the filings list (none is listed as a one-off), so all are kept
+  at GAAP; BEAR is 2007's -21.4%/yr to the FY2016 10-K, then 2016's -18.1%/yr (2006 leaves the history).
+- **ARX Holding Corp.** (the agreement for about 62% of it, 8-K of 2014-12-16, is a pending deal, text only until the 2015-04-01 close; the
+  closing 8-K of 2015-04-03): consolidated from 2015-04-01 and in the figures as the releases publish them (the Property segment, its
+  premiums and revenues; pro forma unused), so the Q2 2015 to Q1 2016 prints' revenue growth is against year-ago quarters without ARX, as
+  published (the release's own sentence quoted in the Q2 2015 print's `note`). EPS from the Q2 2015 release is net income available (from
+  Q4 2016, attributable) to Progressive per share, after the noncontrolling interest, as the releases and the Ten Year Summary print it; the
+  pre-tax margin's income before income taxes is the consolidated statement line (before the noncontrolling interest), as published. The
+  segment bridge takes each vintage's own segments (Commercial Auto, then Commercial Lines from the FY2014 10-K; Property from the FY2015
+  10-K, its growth n/a in its first year).
+- **Weeks as published:** Q4 2014 has 14 weeks and FY2014 53 ("Operating results include 5 weeks of activity for December 2014 and 14 weeks
+  for the Fourth Quarter 2014", the release's footnote, quoted in the print's `note`), and Q4 2015's 13 weeks face it ("Operating results for
+  the vehicle businesses for 2015 include 52 weeks of activity, compared to 53 weeks in 2014."): the growth rates as published.
+- **Release timing:** every quarter-end release was accepted before the open or during the session (08:03 to 11:34 ET); the three Friday
+  releases (Q3 2014 on 2014-10-10, Q2 2015 on 2015-07-17, Q3 2015 on 2015-10-16) date their own week (the 2008-2009 rule); the others' week
+  dates are the next trading day.
+- **Dividends:** the annual variable dividend's amount, from each Q4 release that first states it: $0.4929 from 2014-01-22 (the release
+  also states the 2013 special dividend, $1.00, text only as in 2010-2013), $0.6862 from 2015-01-28, $0.8882 from 2016-01-27, $0.6808 from
+  2017-01-25. No special dividend was declared in 2014-2017.
+- **Durability: CYCLICAL on every vintage** (each 10-K's Item 1A: "Historically, the auto insurance industry has been known as a cyclical
+  industry" to FY2014, "the auto and property insurance markets have been known (FY2016: described) as cyclical" from FY2015; label only).
+- **The themes live from 2015** (ECOMMERCE 2015-01-01, STREAMING 2015-08-04, ENERGY_TRANSITION 2015-12-12) are read on each vintage
+  10-K's own words (`theme_reads`, new in `build_pgr.py`, which refuses a live theme without a reading; the "why" quotes each from its live
+  date, text only): no 10-K or annual report of the range contains "e-commerce", "ecommerce" or "streaming" (asserted), and the climate
+  words ("changing climate conditions ... may increase how often severe weather events and other natural disasters occur") are a cause of
+  insured losses and oil and gas prices a driver of how much people drive: Progressive holds no reserves or refining, so all three are out
+  of scope (the TRGP, OKE and AWK reading), the watch list empty. CLOUD stays out of scope on each 10-K's "cloud computing" words (from the
+  FY2015 10-K the security sentence, the earlier one gone, asserted). The FY2016 10-K's new risk sentence on "advances in autonomous vehicles
+  and vehicle sharing" names no registered theme (EV is scoped to battery-electric vehicles and live only from 2020): read, not encoded.
+- **Adds nothing** (`other_8k_1417`, each with its reason): the ARX agreement and closing (above), the clarification of 2014-02-28 (words on
+  new application growth from a conference call, no figure for a year), the PNC lines of credit, the 4.35% Senior Notes and later debt
+  offerings, the Reports on Loss Reserving Practices, and the officer, director, vote, bylaw and compensation 8-Ks (the 2015-03-10
+  leadership changes and the 2016-07-06 CEO transition among them).
+- **Anachronism list:** no term added (ARX Holding, from 2014-12-16, was added in 2010-2013).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates** with no warning; the index was rebuilt once after the runs.
+- **Generator:** 531 strings checked word for word against their own filings (531/531); the 36 derived quarter figures equal to the
+  10-Qs'; each Q4 release's year equal to its 10-K's; each vintage's statement EPS equal to its summary's.
+- **Controls** (`controls_pgr.py`, in memory, the range's facts): 24 controls (16 prints, 4 vintages, 4 dividends), none changes a model
+  dated before its publication, all 24 change the first weekly date on or after it.
+- **Scans:** `leak_scan.py` 0 hits in 81,040 (model, later token) pairs, the latest print's own token in 209 of 209; `forward_refs.py` 0 in
+  44 facts; `selftext.py` 4 misses in 726 tokens, each a derived quarter's total revenues (as in 2008-2013).
+- **Firewall** (`firewall.py` at the 16 print dates, the four 10-K dates, the three theme live dates 2015-01-01, 2015-08-04 and 2015-12-12,
+  and 2018-01-01, 24 cutoffs, run after the build and validation outputs were committed, before any outcome): 0 files changed and 0 models
+  with planted text at every cutoff (317 to 523 dates each, the 2008-2013 dates included), every price cache parsing after the 24 runs, made
+  one at a time. The PGR plants now include the later vintage's theme readings (`theme_reads`).
+
+Seen in the build (method behaviour, not tuned). **RICH 196, FAIR 13 of 209 dates** (tiers AVOID 182, WATCHLIST 17, ACCUMULATE 10;
+robustness 8 of 8 on 177):
+- **2014: RICH 50, FAIR 2** ($23.13-27.35, 12.0-17.8x on FY12's $1.48 to the Q4 2013 print, then FY13's $1.93, against a 12.6-12.8x median,
+  the 33rd-97th percentile); FAIR on 2014-01-31 and 2014-02-07; BASE +2.2% to +6.2%.
+- **2015: RICH 42, FAIR 11** ($26.26-33.13, 12.2-15.4x on FY14's $2.15); FAIR on the 11 dates from the Q4 2014 print to 2015-04-10, BASE
+  +12.1% on that 14-week quarter's revenue; then +4.0% to +11.4%.
+- **2016: RICH on all 52** ($29.91-35.72, 13.9-16.6x FY15's $2.15, the 80th-100th percentile); BASE +4.4% to +13.5%.
+- **2017: RICH on all 52** ($36.03-56.32, 16.8-32.0x FY15's $2.15, then FY16's $1.76 from 2017-01-26, the 98th-100th percentile); BASE
+  +12.5% to +14.4%.
+- **Ratio B 0.95 to infinite**; BULL is the decade CAGR or BASE's rate (+6.4% to +16.7%/yr), XBULL +10.2% to +20.5%/yr.
+
+How far each call moves the classes (`sens_pgr_1417.py`, no outcome consulted):
+- **every data signal at its XBULL value:** 39 classes (RICH to FAIR 26, FAIR to CHEAP 13), the largest; at its BEAR value 13 (FAIR to RICH);
+- **Q4 2014's revenues on 13 weeks** (x13/14, a rough scaling: no filing publishes it): 11 classes (FAIR to RICH, every FAIR date of 2015);
+- **FY2008 at a derived $1.29** without its realized losses: 1 class and 4 tiers; **revenue as net premiums earned**: 1 class and 15 tiers;
+- **a five-year P/E window:** 0 classes, 11 tiers; **the ARX quarters' revenue growth at Q1 2015's** (+4.0%): 0 classes, 0 tiers.
+
+Judgement calls that could carry hindsight:
+- the 2008-2013 calls, carried: the monthly releases (the quarter-end release as the print), the derived quarters, CB's signal set chosen
+  by a builder who knows the 2008 marks, FY2008 excluded as a loss;
+- ARX in the figures as published (the acquisition's step in four quarters' revenue growth; no class either way) and EPS after the
+  noncontrolling interest;
+- the 14-week Q4 2014 as published (11 classes);
+- CYCLICAL on every vintage (label only); ECOMMERCE, STREAMING, ENERGY_TRANSITION and CLOUD read as out of scope on Progressive's own
+  words, and the autonomous-vehicle sentence left unencoded (no class: no theme has a factor here);
+- the parts of the filings listed above as searched or not read.
+
+The hindsight results are in `staging/retrospective/PGR/FINDINGS.md`: hypotheses, never inputs.
+
 ## KKR (KKR & Co. L.P.): the seventy-seventh ticker, in staging, from its 2010 listing
 
 The KKR series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
