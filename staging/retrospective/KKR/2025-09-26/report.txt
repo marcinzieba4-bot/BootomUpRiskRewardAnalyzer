@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  KKR  ·  KKR & Co. Inc.  ·  $134.01  ·  RETROSPECTIVE as of 2025-09-26
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -0.46  [MODESTLY OVERVALUED]
+  Point-in-time: 12 sources, latest published 2025-09-26; latest print Q2 2025 (2025-07-31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2025E revenues, USD bn  →  FY2027E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Reportable segment           FY2025E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Management Fees           $  18.396  $18.396  $36.171    +0.000    +17.775
+    segment fees of FY2024
+  Transaction and Monitori  $   6.196  $ 6.196  $12.183    +0.000    +5.987
+    segment fees of FY2024
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $  24.592  $24.592  $48.354    +0.000    +23.762
+  FY2025E = FY24 fees $21.879B × (1 + 12.4%: no FY25 revenue guide in numbers, Q2 2025 GAAP fees, applied to the year); split pro rata to FY2024 segment total fees (KK97)
+  Q2 2025 (2025-07-31): fees $0.924B +12.4%; AUM $685.8B +14.1%, FPAUM +14.1%;
+  fee related earnings +17.4%, margin 72.09% of segment fees (+150.6bp); EPS $0.50 vs $0.72 (GAAP diluted net income attributable to KKR & Co. Inc. common stockholders per share of common stock (after the preferred dividends))
+  Activity: Asset Management and Strategic Holdings Fees and Other (GAAP) $924.4M vs $822.3M; segment Management Fees plus Transaction and Monitoring Fees, Net (the Asset Management segment slide) $1,230.0M vs $1,070.2M; fee related earnings $886.8M vs $755.4M; Net Income (Loss) Attributable to KKR & Co. Inc. Common Stockholders $472.4M vs $667.9M; AUM $685.8B vs $601.3B
+  FY25: no revenue, EPS or margin guide in numbers (BASE takes Q2 2025 GAAP fees growth): the FY2024 10-K no longer carries the no-guidance sentence and no filing of the range guides revenue, EPS or a margin in numbers (asserted: no 'do not intend to provide' words)
+
+  FY2025E EPS check:  $24.592B × 14.1% attributable × (1−0.0%) ÷ 0.954B  =  $3.62  (FY2025E: no EPS guide, FY24's $3.28 (GAAP $3.28) stands)
+  FY2027E BEAR check: $24.592B × 14.1% ÷ 1.095B  =  $3.16  (scenario $1.12)
+  FY2027E BULL check: $48.354B × 14.5% ÷ 1.095B  =  $6.39  (scenario $4.26)
+  Every 1pp of attributable margin ≈ $0.26 EPS ≈ $3/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Fees growth (GAAP)                -204.0%  ≥-73.0%   ≥59.0%  ≥110.0%    +12.4%  ◦ BASE  ██░░
+  AUM growth                         -17.0%   ≥-9.0%   ≥-1.0%    ≥8.0%    +14.1%  ★ XBULL  ████
+  Fee related earnings growth       -107.0%  ≥-58.0%  ≥-10.0%   ≥39.0%    +17.4%  ▲ BULL  ███░
+  FPAUM growth                        -7.0%   ≥-1.0%    ≥4.0%    ≥9.0%    +14.1%  ★ XBULL  ████
+  Fee related earnings margin chg   -3530.0bp  ≥-2080.0bp  ≥-630.0bp  ≥830.0bp  +150.6bp  ▲ BULL  ███░
+  Energy transition: the energy funds' oil and gas properties   +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   3.06 / 4.00  (back-solved from $134 + 15% hurdle)
+  SCA adjustment:    -0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.60  →  Gap -0.46  [MODESTLY OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY24 fees +50.9%; Q2 AUM $685.8B (+14.1%), fee related earnings margin 72.1% of segment fees  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 40.9x FY25E vs a 11.5x 10-yr ex-FY22 median (93rd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    -  Growth vs own history: no FY25 revenue guide in numbers, Q2 2025 GAAP fees +12.4% vs a 74.4% 9-yr median  (-0.50 × 20%  =  -0.100)
+    +  dividend $0.74 a year at the latest declared rate; the earnings and dividends vary with realizations  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Fees growth (GAAP)                  +12.4%   -204.0%  -216.4%  Deal and fund-raising activity dries up
+  AUM growth                          +14.1%    -17.0%  -31.1%  Portfolio marks fall and distribution…
+  Fee related earnings growth         +17.4%   -107.0%  -124.4%  Transaction fees vanish while costs stay
+  FPAUM growth                        +14.1%     -7.0%  -21.1%  Fee-paying capital shrinks: realizati…
+  Fee related earnings margin chg   +150.6bp  -3530.0bp  -3680.6bp  Compensation and expansion outrun fees
+  Energy transition: the energy funds' oil and gas properties    +2.0/4    +1.0/4  -1.0/4  Climate legislation and the shift to …
+
+  Bear composite:  1.00  →  Bear scenario price: ~$25  (model)  /  $8 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: fees growth went from +27.9% (Q1 2025) to +12.4% (Q2 2025);
+  the bear case needs AUM (+14.1% now) and the fee related earnings
+  margin (+151bp now) to give way as well. Carried interest and principal investments are marked to
+  market every quarter, so GAAP earnings swing with the portfolio.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.28  (FY2025E: no EPS guide, FY24's $3.28 (GAAP $3.28) stands)
+  Min viable P/E at panic:          10x  [median of calendar-year P/E lows: 2015 14.3x, 2016 18.9x, 2017 8.1x, 2018 9.1x, 2019 5.3x, 2020 5.5x, 2021 5.1x, 2023 11.4x, 2024 24.4x, 2025 28.3x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $33/share
+  Current $134 vs Updated EPP $33:  +309%  ⚠ far above floor — large drawdown room
+  Bear $8 vs Updated EPP $33:  -76%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Fees growth (GAAP)                         -73.0      -85.4   BASE floor (vs +12 now)
+  AUM growth                                  -9.0      -23.1   BASE floor (vs +14 now)
+  Fee related earnings growth                -58.0      -75.4   BASE floor (vs +17 now)
+  FPAUM growth                                -1.0      -15.1   BASE floor (vs +14 now)
+  Fee related earnings margin chg          -2080.0    -2230.6   BASE floor (vs +151 now)
+  Energy transition: the energy funds' oil and gas properties             2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.28 × (1+3.3%)² = $3.50
+  At 11x P/E (conservative):  $38/share
+  + Cumul. dividends (2yr):  +$1.52/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $38  (▼96 from $134)
+  Conservative total return:  -70% over 2yr  = -35%/yr
+
+  3.3% EPS growth is what is left once the premium multiple (40.9x)
+  mean-reverts to 11x. Breakeven at 11x needs FY2027E EPS of $12.04,
+  i.e. 91.6%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $86.15  –  $170.40  (at 57th pct of range)
+  Annual dividend:      $0.74/share  (yield 0.6%)
+  Realized vol (1yr):   46% annualized
+  Beta vs broad market: 1.95
+  1-sigma range (1yr):  $73  –  $195  ($134 ± 46%)
+  2-sigma range (1yr):  $12  –  $256
+  ────────────────────────────────────────────────────────────
+  Bear $8 requires:  ~2.1σ price move  (unusual — requires fundamental break)
+  An alternative asset manager with a 1.9 beta: the stock is +44% off its April
+  low while fees growth went from +27.9% (Q1 2025) to +12.4% (Q2 2025).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        1.12   7.1x  $      8     4.6%      4.3%    +0.2pp  EPS -41.6%/yr (worst year FY15-FY24 ex-FY22, capped at 0%); P/E to its 10th pct
+  BASE        3.64  11.5x  $     42    15.9%     15.1%    +0.8pp  EPS +5.3%/yr (Q2 fees + margin + buyback); P/E at its 10-yr ex-FY22 median
+  BULL        4.26  23.7x  $    101    55.5%     52.6%    +2.8pp  EPS +14.0%/yr (FY15-FY24 ex-FY22 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.45  36.3x  $    416    24.1%     27.9%    -3.8pp  EPS +86.9%/yr (best 2-yr run FY15-FY24 ex-FY22, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $163  /  Market EV: $176  /  Current: $134
+  Conservative EV (2yr, ④): $38 + $1.52 divs = $40 total value
+  Downside (→ Bear $8): 94.0%   Upside (→ Bull $101): -24.6%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $134 the market needs $177 in two years —
+  above the BULL case. That is a market composite of 3.06 against a model
+  read of 2.60: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +309%    -0.46  MODESTLY OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     5.91x    +309%    -0.06  FAIRLY VALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +309%    -0.85  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +309%    -0.44  MODESTLY OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +309%    -0.49  MODESTLY OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +309%    -0.16  FAIRLY VALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +214%    -0.46  MODESTLY OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +309%    -0.39  MODESTLY OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q3 2025 earnings release — the next read on fees (+12.4% now) and AUM (+14.1% now)
+  (2) Fee related earnings — +17.4% and a margin move of +150.6bp in Q2 2025: transaction fees, fund-raising and compensation
+  (3) The FY25 outlook — no FY25 revenue guide in numbers, Q2 2025 GAAP fees
+  (4) Fee-paying capital — FPAUM +14.1% and AUM +14.1% in Q2 2025: fund-raising against realizations
+  (5) Capital return at 41x — a $0.74 dividend a year at the latest rate; the repurchase program's available amount raised to $500 million ('increased the repurchase program to $500 million', KK89); repurchases, equity awards and stock issues reach BASE through the diluted count: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $33  |  ADD below ~$36  |  TRIM above $101
+════════════════════════════════════════════════════════════════════════
+

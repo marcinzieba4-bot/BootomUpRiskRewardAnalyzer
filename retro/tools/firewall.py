@@ -108,6 +108,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2011-02-23 KKR          # the KKR gate, and from 2011-02-24 its models (KKR & Co. L.P.; retro/README.md, "KKR")
     python3 retro/tools/firewall.py 2018-01-01 KKR          # KKR 2014-2017: also planted labels, recasts, a one-off test, theme readings, a distribution policy and a repurchase program
     python3 retro/tools/firewall.py 2022-01-01 KKR          # KKR 2018-2021: also a basis note, an image note, a no-guidance sentence, a dividend kind, a repurchase availability, a successor registrant
+    python3 retro/tools/firewall.py 2026-12-12 KKR          # KKR 2022-2026: also no-guidance words, an energy-transition watch quote, GENAI and GLP1 readings, repurchase increases
     python3 retro/tools/firewall.py 2021-03-01 BMW          # BMW 2018-2021: also a planted outlook base, bound and revision, EV event, EV words and CRYPTO reading
     python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
     python3 retro/tools/firewall.py 2010-01-01 ETR          # the ETR series (Entergy Corporation) in staging/retrospective (retro/README.md, "ETR")
@@ -1311,7 +1312,8 @@ if TICKER == "KKR":    # (retro/README.md, "KKR") the gate's test (the MRNA, DOW
                        # unit repurchase program; from KKR 2014-2017 a print's labels, recasts and one-off test, a vintage's theme readings,
                        # a distribution policy; from KKR 2018-2021 a print's basis note and image-figures note, a vintage's
                        # no-guidance sentence and every theme reading, a dividend's kind, a repurchase availability and a successor
-                       # registrant) and
+                       # registrant; from KKR 2022-2026 a vintage's no-guidance words and ENERGY_TRANSITION watch quote, the GENAI and
+                       # GLP1 readings, a repurchase increase and automatic increase, and a successor's KKR Holdings quote) and
                        # every price of KKR and the S&P 500 from the cutoff on times 10; every model dated before the cutoff must rebuild
                        # byte for byte with no planted text
     sys.path.insert(0, os.path.join(ROOT, "retro"))
@@ -1364,15 +1366,19 @@ if TICKER == "KKR":    # (retro/README.md, "KKR") the gate's test (the MRNA, DOW
                  durability_quotes=["PLANTED", "PLANTED", "PLANTED"],
                  theme_reads={k: "PLANTED" for k in build_kkr.READ_BY_VINTAGE | build_kkr.LIVE_READ},
                  **{k: "PLANTED" for k in ("eps_basis", "revenue_note", "shares_note", "no_cyclical", "no_guide_quote")})
+        v.update(no_guide_words="PLANTED", et_watch_quote="PLANTED")     # KKR 2022-2026
         f["history_vintages"].append(v)
         f["dividends"].append({"published": later, "source": last["source"], "per_unit_q": 9.99, "quote": "PLANTED", "policy": "PLANTED",
                                "kind": "PLANTED"})
         f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "authorized_m": 99999,
                                                      "total_m": 99999, "quote": "PLANTED"})
         f["buyback_programs"].append({"published": later, "source": last["source"], "available_m": 99999, "quote": "PLANTED"})
+        f["buyback_programs"].append({"published": later, "source": last["source"], "increase_m": 99999, "quote": "PLANTED"})   # 2022-2026
+        f["buyback_programs"].append({"published": later, "source": last["source"], "auto_increase_m": 99999, "quote": "PLANTED"})
         f.setdefault("successor_issuers", []).append({"published": later, "source": "PLANTED", "effective": later, "company": "PLANTED",
                                                       "exchange": "PLANTED", "symbol": "PLANTED", "quote": "PLANTED",
-                                                      "conversion_quote": "PLANTED", "name_quote": "PLANTED", "note": "PLANTED"})
+                                                      "conversion_quote": "PLANTED", "name_quote": "PLANTED", "note": "PLANTED",
+                                                      "holdings_quote": "PLANTED"})
         f["guides"].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED", "why": "PLANTED"})
         f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 99, "quote": "PLANTED"})
         f["distributions"].append({"published": later, "source": last["source"], "effective": later, "quote": "PLANTED"})

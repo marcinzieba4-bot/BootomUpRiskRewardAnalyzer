@@ -2855,7 +2855,7 @@ touching either directory.
   28 of 258 dates (RICH on all of 2023-2024 on FY22's $1.18 and FY23's $6.58, CHEAP on all of 2026); a five-year window moves 39 classes, the
   signals at BEAR 27, FY2022 excluded 12; built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md,
   "PGR 2022-2026").
-  KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2021-12-31 so far; 2008-01-04 to 2011-02-18 refused),
+  KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2026-12-11; 2008-01-04 to 2011-02-18 refused),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the AWK
   gate-and-model machinery (`build_kkr.py`, `kkr_engine.py.tmpl`, `retro/generators/kkr/`); the common units first traded on the NYSE on
   2010-07-15, the first day of Yahoo's KKR series (no split factor), and no KKR security traded on a U.S. exchange before: KKR Private Equity
@@ -2908,7 +2908,22 @@ touching either directory.
   program's availability raised to $500 million four times (`available_m`); DURABLE; EV and CRYPTO join the themes, all seven read on
   each 10-K's words (`theme_reads`, text only), ENERGY_TRANSITION in scope but off the watch list on climate words naming physical risk
   only; CHEAP 142, FAIR 50, RICH 17 of 209 dates; verbatim 224/224, controls 49/49, firewall 0 changes at 11 cutoffs; built in a new
-  session without opening the 2011-2017 outcomes or findings (retro/README.md, "KKR 2018-2021").
+  session without opening the 2011-2017 outcomes or findings (retro/README.md, "KKR 2018-2021"). From 2022 (a full-data batch, `gen_kkr_2226.py`
+  appending to the 2010-2021 sheet, every earlier fact asserted unchanged; KKR's last range): 258 dates, 2022-01-07 to 2026-12-11 (the
+  last complete week before 2026-12-14), none refused, no Yahoo factor; the FY2021-FY2025 10-Ks reserve Item 6, so three statement years
+  each, the rest carried, and from 2022 the builder holds the ten fiscal years to the latest one (new for KKR; the 2021 models' eleven
+  years flagged, not changed); GAAP EPS (FY21 $7.31, then $7.42 with LDTI from the FY2023 10-K; FY23 $4.09, FY24 $3.28, FY25 $2.34, each
+  far from the one-off tests), FY2022 ($(1.21), then $(0.79)) a loss, excluded as the latest year and then a gap ("ex-FY22"; the builder's
+  cut now only for a history's first years: 51 classes the other way), the distributable earnings and adjusted net income per adjusted
+  share unused (104 classes, the batch's largest call); the 2022-05-31 Reorganization's 8-K12B a second successor issuer (text only), the
+  KKR Holdings units' exchange into common stock reaching BASE through the diluted count (0 classes); the slide releases read by label,
+  BASE's line 'Asset Management (and Strategic Holdings) Fees and Other', the segment slide the Asset Management segment's from Q1 2024
+  (three segments); no guide in any filing (the FY2023-FY2025 10-Ks drop the no-guidance sentence, `no_guide_words`); dividends $0.145 to
+  $0.195; repurchase increases text (`increase_m`, `auto_increase_m`); GENAI and GLP1 out of scope on each 10-K's words, ENERGY_TRANSITION
+  on the watch list from the FY2023 10-K's climate transition risks (company-acknowledged, text only); KJR Management, KKR Group Co. Inc.,
+  HealthCare Royalty Partners and Arctos Partners join the anachronism list; RICH 150, CHEAP 96, FAIR 12 (CHEAP on all 96 dates on FY21's
+  $7.31, RICH on all 149 from the Q4 2023 print); built in a new session without opening the 2011-2021 outcomes or findings
+  (retro/README.md, "KKR 2022-2026").
   MA (MasterCard Incorporated, NYSE: MA, CIK 1141391), the seventy-third ticker, sits in `staging/retrospective/MA` (2008-01-04 to 2026-12-11),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the V machinery (`build_ma.py`,
   `ma_engine.py.tmpl`, `retro/generators/ma/`) with a calendar fiscal year; prices as traded (Yahoo's 2014-01-22 ten-for-one split undone,

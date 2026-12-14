@@ -57140,6 +57140,190 @@ field, a live theme a vintage was not read for, a split, distribution, company n
 `gen_kkr_2226.py` that asserts this sheet unchanged; the Reorganization Agreement (pending at 2021-12-31, completed in 2022) and GENAI
 (live 2022-11-30) and GLP1 (2023-08-08) are that range's to read.
 
+### KKR 2022-2026: 258 dates, the Reorganization, a loss year, the ten-year history and three segments
+
+On 2026-12-14 the coordinating session asked, for the owner, for KKR 2022-2026 on the same rules, KKR's last range. **All 258 weekly
+dates from 2022-01-07 to 2026-12-11 (the last complete week before the batch started on 2026-12-14) are built; none is refused.** A
+full-data batch: `www.sec.gov`, `data.sec.gov` and EDGAR full-text search served `edgar.py`'s generic client name ("BottomUpRetro
+research-bot", no contact address; the owner's email was not used). Built in a new session from the coordinator's branch (827e3e137b),
+without opening the 2011-2021 outcomes or findings; the encodings of "KKR", "KKR 2014-2017" and "KKR 2018-2021" stand, and the new ones
+below are additions, decided on 2026-12-14 before any 2022-2026 model was built or any 2022-2026 outcome computed.
+
+```bash
+python3 retro/tools/edgar.py fetch 1404912 <dir> --from 2010-07-01 --to 2026-12-14 --forms 8-K 8-K/A 8-K12B 10-K
+python3 retro/tools/edgar.py fetch 1404912 <dir> --from 2010-07-01 --to 2026-12-14 --forms 10-Q 424B3 \
+    --acc 0001047469-10-006275 0001404912-21-000019                         # the prospectus and the Q1 2021 10-Q (a check)
+python3 -I retro/generators/kkr/gen_kkr.py --filings <dir>                  # the 2010-2013 sheet
+python3 -I retro/generators/kkr/gen_kkr_1417.py --filings <dir>             # + 2014-2017
+python3 -I retro/generators/kkr/gen_kkr_1821.py --filings <dir>             # + 2018-2021: byte for byte as committed
+python3 -I retro/generators/kkr/gen_kkr_2226.py --filings <dir>             # appends 2022-2026, every earlier fact asserted unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_kkr_2226.json            # 208/208
+python3 retro/build_kkr.py --weekly 2008-01-01 2021-12-31; python3 retro/build_kkr.py 2013-12-31   # regression: 568 byte for byte
+python3 retro/build_kkr.py --weekly 2022-01-01 2026-12-11                   # 258 built, none refused
+python3 retro/build_kkr.py --gate-md
+for d in staging/retrospective/KKR/202[2-6]-*/; do python3 retro/retro_tool.py --archive <scratch> run "$d"; done
+python3 retro/generators/kkr/controls_kkr.py 2022-01-01 2026-12-11          # 62 controls
+python3 retro/generators/kkr/sens_kkr_2226.py <scratch>
+for c in 2022-01-01 2022-02-08 2022-06-01 2023-02-28 2024-03-01 2025-02-04 2026-02-05 2026-12-10 2026-12-12; do python3 retro/tools/firewall.py $c KKR; done
+```
+
+**Read**, by the session's model directly with no delegated transcription: the FY2021-FY2025 10-Ks (Item 6 "[Reserved]" in each, so the
+statement of operations; the risk factors; the words for durability and every live theme), the 20 earnings releases from Q4 2021 to Q3
+2026 (slide presentations with a text layer, one line per slide: the GAAP results slide, the GAAP income statement, the segment slide,
+the dividend and repurchase sentences, the reconciliation of GAAP to non-GAAP measures), the Form 8-K12B of the Reorganization and the 63
+other 8-Ks and 8-K/As of the range by their items and exhibits (`adds_nothing`, each with its reason; the generator asserts every 8-K,
+8-K/A and 8-K12B of the range is a release or on that list). The 10-Qs were not read (the releases carry every figure a model reads).
+Source ids `KK80`-`KK84` (10-Ks), `KK85`-`KK104` (releases), `KK105` (the 8-K12B) and `KK106` (the repurchase 8-K of 2026-12-09).
+
+Encodings (the earlier ones stand: GAAP diluted EPS, no guide, BASE the latest quarter's GAAP 'Fees and Other' growth plus the net share
+change, the five signals with the prospectus's rule-T thresholds, DURABLE, the latest declared dividend times four):
+- **EPS: GAAP diluted net income attributable to KKR & Co. Inc. common stockholders per share of common stock, each year from the latest
+  filing that reports it:** FY21 $7.31 (restated to $7.42 by the FY2023 10-K), FY22 $(1.21) (restated to $(0.79)), FY23 $4.09, FY24 $3.28,
+  FY25 $2.34. The long-duration insurance accounting (LDTI, adopted 2023-01-01 with a transition date of 2021-02-01) restates 2021-2022
+  from the FY2023 10-K, the first filing that prints the restated years (the vintage rule; the Q4 2023 release's restated FY'22 column
+  and the presentation of 2023-05-03 posted on the website are not read for the history). No Q4 release lists a one-off; each positive
+  year's one-off test sums the reconciliation's transaction-related lines (impairments, transaction costs, owned real estate
+  depreciation, contingent liabilities; recurring every year, summed as if one-offs as an upper bound): $25.2M, $39.2M, $142.6M and
+  $138.6M, 1%, 1%, 5% and 6% of the year's net income attributable to the common stockholders (`one_off_test`): FY2021, FY2023-FY2025 kept.
+  The company's after-tax distributable earnings and, from the Q4 2024 release, adjusted net income per adjusted share still remove the
+  recurring equity-based compensation and unrealized marks and are on all adjusted shares, so they stay unused (FY21 $4.44, FY22 $3.90,
+  FY23 $3.42, FY24 $4.70, FY25 $4.87: 104 classes the other way, the batch's largest call).
+- **FY2022, a loss, excluded as the latest year and then a gap (new for KKR).** From the Q4 2022 print (2023-02-07) FY2022 is the latest
+  year and a loss, so its own days leave the P/E window ("10-yr ex-FY22") and FY21's $7.31 stands (the rollover rule); from the Q4 2023
+  print (2024-02-06) FY2022 is no longer the latest year and stays a gap, its days still out of the window, as the MU 2010-2013, NEM,
+  INTC, LYB and MRNA batches read a loss that follows kept years. The builder's earlier code would have made it take the years before
+  it (the MU FY2003 rule for a history's first years): that rule now applies only to a loss with no kept year before it, which changes
+  no earlier KKR model (none had a loss year). The other reading moves 51 classes (RICH to FAIR 28, RICH to CHEAP 23, 2024-10-25 to
+  2026-11-06), the batch's second-largest call.
+- **The ten fiscal years to the latest one (new for KKR, from 2022).** The FY2021-FY2025 10-Ks print three statement years each; each
+  vintage carries the earlier years from the latest earlier vintage (`carried_from`) back to the ten fiscal years to its latest, and from
+  2022-01-01 the builder cuts every history to the ten fiscal years to the latest one, a Q4 print's year included ("Adding dates" step 4,
+  the PYPL and TRGP 2022 reading; `TEN_YEARS_FROM`). The earlier vintages kept every year since 2010 (the 2014-2017 `carried_from`
+  reading, "so the EPS history and the P/E window keep every year since the listing"), which by the FY2020 10-K held eleven years
+  (2010-2020): the 2021 models' EPS history holds FY2010 and BEAR takes the FY10-to-FY11 change. That earlier deviation is not changed
+  here (a changed rule for earlier dates is a new method version, the owner's call); it is flagged. No cut moves 6 classes of this range.
+  FY2011's $0.01 leaves the EPS history with the Q4 2021 print (2022-02-08).
+- **The Reorganization (2022-05-31): a second successor issuer.** "In connection with the Mergers and by operation of Rule 12g-3(a)
+  promulgated under the Exchange Act, New Pubco is the successor issuer to Old Pubco and has succeeded to the attributes of Old Pubco as
+  the registrant." (the Form 8-K12B, accepted 2022-05-31 16:14 ET, so 2022-06-01). New Pubco (KKR Aubergine Inc.) took the name KKR &
+  Co. Inc., the old one became KKR Group Co. Inc.; same CIK, file number, NYSE symbol and CUSIP, one share for each share, no Yahoo factor:
+  read as the 2018 conversion was (`successor_issuers`, text only: the `ISSUER_NOTE` line names it from 2022-06-01). In the Mergers the KKR
+  Holdings units (the principals' interest, a noncontrolling interest before) were exchanged for common stock, so the diluted count
+  rises from 643.4M (Q4 2021) to 886.3M (Q4 2022) and the EPS from then is on all the shares, as published; the exchange reaches BASE
+  through the diluted count as KKR Holdings exchanges always did (no net share change in BASE: 0 classes, 9 tiers).
+- **Prints, read by label from the slide text.** The GAAP results slide (net income attributable to the common stockholders, its label
+  'Net Income - KKR Common Stockholders', then 'Net Income (Loss) - ...'; diluted EPS; diluted shares; total revenues), the GAAP income
+  statement (BASE's line by its label: 'Asset Management Fees and Other' to Q4 2023, 'Asset Management and Strategic Holdings Fees and
+  Other' from Q1 2024, the same first revenue line), and the segment slide with the two fee lines (the segment fees), fee related
+  earnings, AUM and FPAUM: the page-3 segment earnings slide to Q4 2023, the 'Asset Management Segment' slide from Q1 2024, when KKR
+  reports three segments (Asset Management, Insurance, Strategic Holdings; each print against its own year-ago column, `labels`, and
+  a release's restated year-ago figures named, `recast`). Each release's basis notes are quoted in its activity line (`basis_note`):
+  Global Atlantic's eleven months of 2021 in the year-ago columns, LDTI from Q1 2023, the three segments from Q1 2024. The Q4 groups are
+  the year's two fee lines.
+- **Acquisitions and disposals as published:** KJR Management (2022-04-28), the remaining Global Atlantic equity (2024-01-02, already
+  consolidated: the noncontrolling interest's share as published), HealthCare Royalty Partners (2025-07-30), Arctos Partners (agreed
+  2026-02-04, closed 2026-05-04; text until then); the agreed USI sale is pending at the last date (text only).
+- **No guide in any filing.** The FY2021 and FY2022 10-Ks keep the no-guidance sentence ("we generally do not intend to provide regular
+  earnings guidance", FY2022); from the FY2023 10-K the sentence is gone and no filing of the range guides revenue, EPS or a margin in
+  numbers, so the guide line states it in the generator's words (`no_guide_words`, new). The 2024 Investor Day presentation and the
+  other website presentations of 8-K Item 7.01 were posted, not filed (unused).
+- **Dividends,** each from the release that declares it, the latest quarter's times four: $0.145 (Q4 2021), $0.155 (from Q1 2022), $0.165
+  (Q1 2023), $0.175 (Q1 2024), $0.185 (Q1 2025), $0.195 (Q1 2026); each Q4 release's intention to raise the next year's rate is unused
+  until the declaration. The Series C and Series D mandatory convertible preferred dividends are in net income attributable to the
+  common stockholders as published.
+- **Repurchases (text):** the available amount raised to $500 million (the Q4 2022 release), then increases of $500 million (the Q1 2026
+  and Q3 2026 releases, `increase_m`, new) and the amendment adding $500 million automatically when $50 million or less remains (the 8-K
+  of 2026-12-09, accepted after the close, so 2026-12-10; `auto_increase_m`, new); repurchases and stock issues reach BASE through the
+  diluted count.
+- **Release timing.** Every release came before the open (06:49-06:55 ET) and dates its own day; the Friday Q3 2025 release (2025-11-07)
+  dates its own Friday. The FY2022-FY2025 10-Ks were accepted after the close (dated the next trading day).
+- **Durability: DURABLE, risk 2,** on each vintage's words: "cyclical" names the environments of the investment record, the airline
+  industry its aircraft leasing serves (FY2023 10-K) and the companies its core private equity strategy buys (FY2024-FY2025 10-Ks), never
+  the business (asserted, each use quoted).
+- **Themes.** GENAI (live 2022-11-30) and GLP1 (2023-08-08) join; all nine are read on each vintage's own words (`theme_reads`). OFFSHORE
+  ("offshore" only for offshore reinsurance in insurance regulation; "outsourc" for services KKR and Global Atlantic buy), CLOUD (from the
+  FY2023 10-K only the portfolio company Cloudera, Inc.), ECOMMERCE, STREAMING, EV and GLP1 (no such words, asserted) and CRYPTO (the FY2022
+  10-K's "our business has only minimal crypto exposure") name no asset manager. GENAI is read as out of scope (its scope names no asset
+  manager: the JPM, V, SCHW and AXP reading of a financial company), the 10-Ks' AI words quoted, text only: the FY2022 10-K's regulation
+  sentence, the FY2023-FY2024 10-Ks' "the use of generative artificial intelligence tools by our competitors may disrupt our industry and
+  existing business models, including ours" and every 10-K's AI risk factor heading from FY2023. **ENERGY_TRANSITION goes on the watch list
+  from the FY2023 10-K (2024-03-01), company-acknowledged, no market read** (new for KKR; the XOM, SO, KMI and LYB rule, text only, no
+  factor pair): KKR's energy funds and balance sheet hold oil and natural gas properties, and the FY2023 and FY2024 10-Ks say "We and our
+  investments also face climate transition risks ... (such as the process of transitioning to a lower-carbon economy)", the FY2025 10-K
+  "climate-related transition risks that may arise from exposure to the transition to a low-carbon economy ..."; the FY2021 and FY2022
+  10-Ks name climate change only as a physical risk or a disclosure rule and the energy transition only as a sector KKR invests in, so
+  it stays off the list before (the MMM reading). No class moves either way by construction.
+- **Adds nothing (64):** directors, officers and meetings; notes, credit agreements and indentures; charter amendments; the Series D
+  issue; the KJR Management, Global Atlantic minority, Arctos and USI deals before completion or as text; the Antitrust Division
+  complaint and stipulation (litigation, text); presentations posted on the website (not filed); the 8-K/A on Global Atlantic's
+  statements; the 8-K12B (the successor) and the repurchase 8-K (`buyback_programs`).
+- **Names:** KKR & Co. Inc., NYSE: KKR throughout. "KJR Management", "KKR Group Co. Inc.", "HealthCare Royalty Partners" and "Arctos
+  Partners" join the anachronism list (dated by EDGAR full-text search under CIK 1404912, or the 8-K12B itself); no model of any ticker
+  contains them.
+
+Controls and checks (before any outcome):
+- **Regression:** `gen_kkr.py`, `gen_kkr_1417.py` and `gen_kkr_1821.py` regenerate the 2010-2021 sheet byte for byte, `gen_kkr_2226.py`
+  asserts every earlier fact unchanged, and the 568 earlier models rebuild byte for byte with the extended builder (2013-12-31 by its own
+  date, as it is the 2010-2013 range's last day and not a weekly date of a 2008-2021 run).
+- **Verbatim:** 208 of 208 strings, each against its own filing.
+- **Controls** (`controls_kkr.py 2022-01-01 2026-12-11`, now also each 2022-2026 vintage's GENAI reading and ENERGY_TRANSITION watch
+  quote and the repurchase increases): 62 of 62 change no model dated before their publication, and 61 change the first weekly date on
+  or after it; the FY2021 vintage's GENAI reading changes the dates only from GENAI's live date, 2022-11-30 (13 dates), by design.
+- **Leak scans:** `leak_scan.py` 121,251 (model, later token) pairs over the 258 new models, 1 hit, a coincidence (the 2025-07-03 close of
+  $138.60 against FY2025's $138.6 million reconciliation sum; positive control 258 of 258); `forward_refs.py` 0 forward references (141
+  facts); `selftext.py` 0 misses in 887 tokens (a first draft's one, "DGCL Section" for the filing's "Section 251(g) of the ... (the
+  “DGCL”)" in the successor note, which no model prints, was reworded).
+- **`retro_tool run`** passes on all 258, with no warning. A first draft's FY2021 10-K vintage notes named the 2022-05-31 Reorganization
+  (the author's words, a forward reference): `retro_tool run` refused the 13 dates from the FY2021 10-K to the Reorganization ("date
+  2022-05-31 is after AS_OF"), and the notes were made vintage-dependent before any outcome.
+- **Firewall** (after the build was committed, before any outcome; the KKR block now also plants a vintage's no-guidance words and
+  energy-transition watch quote, the GENAI and GLP1 readings, the repurchase increases and a successor's KKR Holdings quote):
+  at the 9 cutoffs above, 0 refusals changed (no date of the range is refused, so the gate's control is vacuous, 0 of 0), and the planted
+  later facts and tenfold prices change 0 of the 568 to 826 earlier models, with no planted text.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 150, CHEAP 96, FAIR 12.** Legacy tiers AVOID 142, BUY 108, WATCHLIST 7, ACCUMULATE 1.
+- **2022-01-07 to 2022-02-04, on FY20's $3.37:** FAIR and BUY on the 5 dates (19.5-21.0x against a 10.7x median, BASE +27.6% on Q3 2021's
+  fees).
+- **From the Q4 2021 print to 2023-12-08, on FY21's $7.31:** CHEAP and BUY on all 96 dates, at 5.9-10.5x against a 10.0-10.4x median, BASE
+  from +58.2% (Q1 2022) to -21.9% (Q4 2022); FY2022's loss is excluded from 2023-02-07, so FY21's $7.31 keeps standing through 2023.
+- **2023-12-15 to 2024-02-02:** FAIR on 7 dates, then RICH (ACCUMULATE) on 2024-02-02, as the price reaches 11.1-12.2x the same $7.31.
+- **From the Q4 2023 print (FY23's $4.09), then FY24's $3.28 and FY25's $2.34:** RICH on every one of the 149 dates, at 22.6-48.7x against a
+  11.5x median (the window's 2014-2023 days), AVOID but for 7 WATCHLIST dates from 2024-10-25 to 2025-01-10 (on the Q3 2024 print's
+  BASE, +68.7% GAAP fees growth).
+- The window's p75 and p90 rise from 19.7x and 23.0x (2022-01-07) to 36.8x and 49.9x (2026-12-11) as the 2024-2026 days enter it, while
+  the median stays 10.0-11.5x.
+
+Sensitivity (each call changed alone, the 258 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_kkr_2226.py`):
+- **the company's non-GAAP per-share measure as the EPS** (after-tax distributable earnings per adjusted share to FY2023, adjusted net
+  income per adjusted share from FY2024, FY2022 then positive; typed in the sensitivity script only): **104 classes** (CHEAP to RICH 33,
+  CHEAP to FAIR 24, RICH to CHEAP 21, RICH to FAIR 14, FAIR to RICH 12) and 136 tiers: the largest call;
+- **FY2022 taking the years before it once it is not the latest** (the MU FY2003 reading, the window from 2023): 51 classes (RICH to FAIR
+  28, RICH to CHEAP 23; 2024-10-25 to 2026-11-06) and 48 tiers;
+- **every signal at its BEAR value:** 40 classes (CHEAP to RICH 22, FAIR to RICH 12, CHEAP to FAIR 6), no tier; **at its XBULL value:** 1;
+- **no ten-year cut** (every year since 2010, as the 2018-2021 vintages carried them): 6 classes and 17 tiers, all to 2024-02-02;
+- **no net share change in BASE** (the KKR Holdings exchange not read as dilution): 0 classes, 9 tiers; **BASE on the segment fees**: 0
+  classes, 7 tiers; **the dividend as the trailing four declared:** none.
+
+Judgement calls that could carry hindsight:
+- GAAP net income per share as the EPS through the Reorganization and LDTI, the company's distributable earnings and adjusted net income
+  per adjusted share unused as they remove recurring items (104 classes the other way), by a builder who knows how the shares traded;
+- FY2022's loss kept a gap once FY2023 is in (the later batches' reading; 51 classes the other way), with the builder's cut rule narrowed
+  to a history's first years;
+- the ten-year history from 2022 (the "Adding dates" rule) while the 2021 models kept eleven years (flagged, not changed: the owner's
+  call);
+- ENERGY_TRANSITION on the watch list from the FY2023 10-K on KKR's own climate transition words, GENAI out of scope for an asset manager
+  despite the FY2023-FY2024 10-Ks' "may disrupt our industry and existing business models, including ours" (text only either way);
+- the Reorganization read as a successor issuer with one share per share, the KKR Holdings exchange read as dilution in BASE (0
+  classes);
+- the segment slide switch in 2024 (the Asset Management segment's fee lines, FRE, AUM and FPAUM); the one-off tests summing recurring
+  transaction-related lines as an upper bound; DURABLE on "cyclical" words that name other things; the non-earnings 8-Ks read by their
+  items and exhibits for guided numbers only, the 10-Qs not read.
+
+**Complete.** This is KKR's last range (2011-02-24 to 2026-12-11, 826 built dates; 164 refused before the first full year of per-unit
+EPS). The builder refuses any date after 2026-12-11 (`LAST_BUILT`) and any fact kind it has no encoding for.
+
 ## MA (MasterCard Incorporated): the seventy-third ticker, in staging, 2008-2009
 
 The MA series is built apart from the other seventy-two and shares nothing with them but the machinery: its own fact sheet

@@ -32,6 +32,10 @@ pre-tax of the noncontrolling interests, on all units, and also removes the recu
 amortization: unused). No filing guides revenue, EPS or a margin ('we do not intend to provide earnings guidance'), so the last full
 year's EPS stands (the rollover rule), BASE is the latest quarter's GAAP fees growth plus the net buyback (common unit issuance reads as
 dilution), and there is no guided margin step. The distribution is the latest declared rate (a quarter's, times four).
+(2022-2026, KKR's last range; retro/README.md, "KKR 2022-2026"): the 2022-05-31 Reorganization's holding company is a second successor
+issuer (text only; the KKR Holdings units reach BASE through the diluted count); from 2022 the history holds the ten fiscal years to the
+latest one; FY2022, a GAAP loss, is excluded as the latest year and then stays a gap; from the FY2023 10-K ENERGY_TRANSITION is on the
+watch list on KKR's own climate transition words (text only); the repurchase program's increments are text.
 Weekly dates: one per ISO week, the week's last trading day, except in a week with an earnings release, where it is the first trading
 day after its 'published' date (a Friday release before the open dates its own Friday).
 """
@@ -53,8 +57,10 @@ FACTS = os.path.join(HERE, "facts", "KKR.json")
 ENGINE = os.path.join(HERE, "templates", "kkr_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "KKR")
 SYMBOL = "KKR"
-GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31")]
-LAST_BUILT = "2021-12-31"     # the fact sheet holds the filings to 2021-12-31: later dates need its extension first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31"), ("2018-01-01", "2021-12-31"), ("2022-01-01", "2026-12-11")]
+LAST_BUILT = "2026-12-11"     # the fact sheet holds the filings to 2026-12-11 (KKR's last range): later dates need its extension first
+TEN_YEARS_FROM = "2022-01-01"   # (2022-2026) the history holds the ten fiscal years to the latest one ("Adding dates"); earlier dates as built
+SUCCESSORS = {"KK77": "2018-07-02", "KK105": "2022-06-01"}   # the 2018 conversion and the 2022 Reorganization (text only)
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"fees": (-204, -73, 59, 110), "aum": (-17, -9, -1, 8), "fre": (-107, -58, -10, 39), "fpaum": (-7, -1, 4, 9),
                      "frem": (-3530, -2080, -630, 830)}
@@ -62,7 +68,7 @@ RULE_T_KEYS = {"fees": (1, False), "aum": (1, False), "fre": (1, False), "fpaum"
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "fees_b", "fees_pct", "aum_b", "aum_pct",
               "fpaum_pct", "fre_pct", "fre_margin", "fre_margin_bp", "eps_basis", "next_print", "fy_actual", "labels", "recast",
               "figures_check", "basis_note"}
-LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO"}   # the live themes the 2010-2021 filings were read for
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1"}   # the live themes the 2010-2026 filings were read for
 READ_BY_VINTAGE = {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # read on each 2013-2016 10-K's own words (`theme_reads`)
 
 
@@ -140,15 +146,22 @@ def compose(as_of, facts):
             per[a["fy"]] = {"revenue_k": a["revenue_k"], "ni_k": a["ni_k"], "eps_gaap": a["eps_gaap"],
                             "diluted_units_m": a["diluted_units_m"]}
             extended += f", FY{a['fy'] % 100:02d} from {p['source']} ({p['published']})"
+    if as_of >= TEN_YEARS_FROM:      # (2022-2026) the ten fiscal years to the latest one, a Q4 print's year included
+        per = {y: q for y, q in per.items() if y > max(per) - 10}
     status = {}
     for y, q in sorted(per.items()):
         if q["eps_gaap"] is None:
             continue                                      # no earnings per common unit: not a year of the EPS history
         ok = q["eps_gaap"] > 0
-        status[y] = (q["eps_gaap"], ok, None if ok else f"a GAAP loss per common unit (${q['eps_gaap']:.2f})",
+        status[y] = (q["eps_gaap"], ok, None if ok else ("a GAAP loss per share of common stock" if y >= 2018 else
+                                                          "a GAAP loss per common unit") + (f" (${q['eps_gaap']:.2f})" if y < 2018 else f" ($({-q['eps_gaap']:.2f}))"),
                      f"GAAP ${q['eps_gaap']:.2f}" if q["eps_gaap"] >= 0 else f"GAAP $({-q['eps_gaap']:.2f})")
     last = max(status) if status else None
-    cut = max([y for y, s in status.items() if not s[1] and y < last], default=None) if status else None
+    # an excluded year that is not the latest takes the years before it only where no kept year precedes it (the history's first
+    # years, the MU FY2003 rule); a loss after a kept year was excluded as the latest year and stays a gap (the MU 2010-2013, NEM,
+    # INTC and MRNA encoding; (2022-2026) FY2022, the first KKR loss after a kept year)
+    cut = max([y for y, s in status.items() if not s[1] and y < last and not any(status[z][1] for z in status if z < y)],
+              default=None) if status else None
     years = [y for y in sorted(status) if cut is None or y > cut]
     kept = {y: status[y][0] for y in years if status[y][1]}
     excluded = {y: status[y][2] for y in years if not status[y][1]}
@@ -200,10 +213,11 @@ def forward(as_of, facts, latest, cur_fy, V=None):
     assert not [g for g in facts["guides"] if g["published"] <= as_of], (as_of, "a guide needs its encoding first")
     fy_now = f"FY{cur_fy % 100:02d}"
     lo = hi = latest["fees_pct"]
+    ng = (V or {}).get("no_guide_words")     # (2022-2026) from the FY2023 10-K the no-guidance sentence is gone: the generator's words
     return lo, hi, f"no {fy_now} revenue guide in numbers, {latest['quarter']} GAAP fees", \
         f"{latest['quarter'][:2]} fees", latest["quarter"], (
             f"{fy_now}: no revenue, EPS or margin guide in numbers (BASE takes {latest['quarter']} GAAP fees growth): "
-            f"'{(V or {}).get('no_guide_quote', facts['no_guide_note'])}'")
+            + (ng if ng else f"'{(V or {}).get('no_guide_quote', facts['no_guide_note'])}'"))
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -218,7 +232,8 @@ def build(as_of, facts, raw, spx, engine, out):
     renames = [x for x in facts["company_names"] if x["published"] <= as_of]
     assert all(x["company"] == "KKR & Co. Inc." and x["source"] == "KK77" for x in renames), "a company name needs its encoding first"
     succ = [x for x in facts.get("successor_issuers", []) if x["published"] <= as_of]
-    assert all(x["source"] == "KK77" and x["symbol"] == SYMBOL for x in succ), "a successor issuer needs its encoding first"
+    assert all(SUCCESSORS.get(x["source"]) == x["published"] and x["symbol"] == SYMBOL and x["company"] == "KKR & Co. Inc."
+               for x in succ), "a successor issuer needs its encoding first"
     assert min(raw) == facts["series_start"]
     px = raw                                            # no split or distribution: Yahoo's close is the price as traded
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -307,6 +322,24 @@ def build(as_of, facts, raw, spx, engine, out):
                    "that strands them, so no dated evidence")
         theme_summary = ("ENERGY_TRANSITION is in scope through the energy funds' oil and gas properties, with no dated evidence of a "
                          "transition in KKR's filings; no other live theme covers an alternative asset manager")
+        if "ENERGY_TRANSITION" in live_k and V.get("et_watch_quote"):
+            # (2022-2026) from the FY2023 10-K KKR names climate transition risks to its own investments, which include the energy
+            # funds' oil and natural gas properties: on the watch list, company-acknowledged, no market read (the XOM, SO, KMI and LYB
+            # rule); no factor pair, so only text changes
+            val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else
+                        "near its own median")
+            stage = "transition"
+            watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: KKR's own {V['kind']} says '{V['et_watch_quote']}' Its energy funds and balance sheet hold oil "
+                                 f"and natural gas properties. The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file "
+                                 "as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing "
+                                 "decarbonisation of KKR's energy holdings specifically.")}]
+            sig_name = "Energy transition: the energy funds' oil and gas properties"
+            trigger = ("Climate legislation and the shift to a lower-carbon economy cut the value of the oil and natural gas properties "
+                       "KKR's energy funds hold")
+            theme_summary = ("the energy transition is live and company-acknowledged (KKR names climate transition risks to its "
+                             "investments); no dated evidence ties the multiple to it; no other live theme covers an alternative asset "
+                             "manager")
     else:     # ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the vintage's own words (retro/README.md, "KKR 2014-2017")
         reads = V.get("theme_reads", {})
         assert set(live_k) & READ_BY_VINTAGE <= set(reads), (as_of, V["source"], "a live theme the vintage was not read for")
@@ -350,10 +383,17 @@ def build(as_of, facts, raw, spx, engine, out):
     capital = (f"a ${dividend:.2f} distribution a year at the latest rate; no unit repurchases; KKR Holdings exchanges and equity "
                "awards add common units, which reach BASE through the diluted count")
     bbs = [b for b in facts.get("buyback_programs", []) if b["published"] <= as_of]
-    if bbs and "available_m" in bbs[-1]:      # (2018-2021) the program's available amount, raised to $500 million
+    if bbs and ("increase_m" in bbs[-1] or "auto_increase_m" in bbs[-1]):     # (2026) increments to the program, then an automatic one
+        b_ = bbs[-1]
+        what = (f"the repurchase program increased by ${b_['increase_m']:,} million" if "increase_m" in b_ else
+                f"the repurchase program amended to add ${b_['auto_increase_m']:,} million automatically when $50 million or less remains")
+        capital = (f"a ${dividend:.2f} {dk} a year at the latest rate; {what} ('{b_['quote']}', {b_['source']}); repurchases, equity awards "
+                   "and stock issues reach BASE through the diluted count")
+    elif bbs and "available_m" in bbs[-1]:      # (2018-2021) the program's available amount, raised to $500 million
         capital = (f"a ${dividend:.2f} {dk} a year at the latest rate; the repurchase program's available amount raised to "
-                   f"${bbs[-1]['available_m']:,} million ('{bbs[-1]['quote']}', {bbs[-1]['source']}); repurchases, KKR Holdings exchanges, "
-                   "equity awards and stock issues reach BASE through the diluted count")
+                   f"${bbs[-1]['available_m']:,} million ('{bbs[-1]['quote']}', {bbs[-1]['source']}); repurchases, "
+                   + ("" if as_of >= SUCCESSORS["KK105"] else "KKR Holdings exchanges, ")
+                   + "equity awards and stock issues reach BASE through the diluted count")
     elif bbs:
         capital = (f"a ${dividend:.2f} distribution a year at the latest rate; unit repurchases authorized to ${bbs[-1]['total_m']:,} "
                    f"million ('{bbs[-1]['quote']}', {bbs[-1]['source']}); repurchases, KKR Holdings exchanges and equity awards reach "
@@ -413,6 +453,11 @@ def build(as_of, facts, raw, spx, engine, out):
     issuer_note = (f"{succ[-1]['company']} ({succ[-1]['exchange']}: {succ[-1]['symbol']}) is the successor registrant from "
                    f"{succ[-1]['effective']} ('{succ[-1]['quote']}' '{succ[-1]['conversion_quote']}', {succ[-1]['source']}); one share for "
                    "each common unit, so the price series, the per-share history and the filings carry on unchanged") if succ else ""
+    if succ and succ[-1]["source"] == "KK105":     # (2022-2026) the Reorganization's holding company, one share for each share
+        issuer_note = (f"{succ[-1]['company']} ({succ[-1]['exchange']}: {succ[-1]['symbol']}) is the successor issuer from "
+                       f"{succ[-1]['effective']} ('{succ[-1]['quote']}' '{succ[-1]['conversion_quote']}', {succ[-1]['source']}); one share "
+                       "for each share, so the price series, the per-share history and the filings carry on unchanged; in the "
+                       f"Reorganization '{succ[-1]['holdings_quote']}', so the KKR Holdings units reach BASE through the diluted count")
     norm_note = (V["eps_basis"] + "; " + "; ".join(f"FY{y} {h['status'][y][3]}" for y in h["years"])
                  + (f"; extended{h['extended']}" if h["extended"] else ""))
     if carried:
