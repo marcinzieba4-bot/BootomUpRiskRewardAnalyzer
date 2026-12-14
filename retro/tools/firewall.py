@@ -2673,7 +2673,8 @@ try:
         last["restates_revenue"] = {y: 0.01 for y in v0["revenue_usd_b"]}
         last["restates_revenue_note"] = "PLANTED"
         last["outlook_elsewhere"] = "PLANTED"
-        real = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
+        # (a real gross_later, Q4 2016's from the FY2016 10-K, is left as it is: replacing it would change the dates after its own date)
+        real = max((p for p in f["prints"] if p["published"] < cutoff and "gross_later" not in p), key=lambda p: p["published"])
         real["gross_later"] = {"published": later, "source": real["source"], "gross_m": 99999.0, "gross_prior_m": 1.0,
                                "rows": ["PLANTED"], "note": "PLANTED"}
         f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED", "quote": "PLANTED"})
