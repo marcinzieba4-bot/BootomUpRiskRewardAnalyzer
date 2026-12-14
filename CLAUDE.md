@@ -2785,5 +2785,26 @@ touching either directory.
   data centers a demand source; `theme_notes`, text only); no anachronism added; CHEAP 205, FAIR 26, RICH 25 of 256 dates; the signals
   at BEAR move 128 classes, a five-year window 30; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "VMC 2022-2026").
+  C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the WFC bank machinery
+  (`build_c.py`, `c_engine.py.tmpl`, `retro/generators/c/`); C is the series key, matched as such, never as a bare letter; Yahoo's series is
+  the registrant's (Travelers Group to the 1998 Citicorp merger), its 1999 and 2000 splits inside the window are `splits` records and its
+  2011-05-09 one-for-ten reverse split is undone (x0.1, prices as traded; the builder refuses a later date until it is encoded); the 2002
+  Travelers Property Casualty distribution has no Yahoo factor (as traded). EPS is diluted EPS from continuing operations, each year from
+  the latest filing that reports it, GAAP: no filing prints a figure excluding one-offs, and FY2007 ($0.72) is kept, its $18.1 billion of
+  Q4 sub-prime write-downs and credit costs read as trading results and provisions (the JPM and WFC readings; excluded as distorted, 42
+  classes move RICH to CHEAP, the batch's largest call); FY2008 ($(4.72), then $(6.42) after the goodwill 8-K of 2009-02-27) is a loss,
+  excluded as the latest year ("ex-FY08"), so FY07's EPS stands for 2009; three 8-Ks recasting a 10-K's statements for discontinued
+  operations (2008-08-14, 2009-01-23, 2009-10-13) are vintages of their own (the MSFT recast rule), moving FY07 to $0.68, $0.59 and $0.53;
+  the FY2008 10-K's quarterly data restates Q4 2008 (`restated`); no guide in any filing, so BASE is the latest quarter's revenue growth
+  plus the buyback; dividends $0.54, $0.32, $0.16, then nil from the 2009-02-27 suspension (the $0.01 of 2009-01-20, first stated after it,
+  and the TARP cap left out); the bank signal set with Citigroup's rule-T thresholds over 1997-2006, its insurance and pooling seams as
+  published; DURABLE (no 10-K says cyclical), no live theme; "Morgan Stanley Smith Barney", "Citi Holdings", "Special Asset Pool", "Local
+  Consumer Lending" and "Regional Consumer Banking" join the anachronism list; CHEAP 54, RICH 51 of 105 dates (CHEAP before the Q4 2007
+  print and on every date from the Q4 2008 print; RICH on FY07's $0.72 and $0.68 at 14-41x); verbatim 279/279, controls 19/19 (0 earlier),
+  leak scan 0, forward references 0, firewall 0 changes at 17 cutoffs; a first-draft leak (the goodwill 8-K's words on the Q4 2008
+  release's year) was refused by `retro_tool run` and fixed before any outcome; the live `c_signal_model.py` and any C profile in
+  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs; the MA, PGR, FISV
+  and KKR batches are separate (retro/README.md, "C").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
