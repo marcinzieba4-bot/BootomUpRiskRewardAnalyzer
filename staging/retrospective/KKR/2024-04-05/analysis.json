@@ -1,0 +1,262 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KKR",
+ "company": "KKR & Co. Inc.",
+ "as_of": "2024-04-05",
+ "price_date": "2024-04-05",
+ "price": 100.93,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); alternative asset manager signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY23 history (KK82, the FY2023 10-K): the FY2023 10-K uses 'cyclical' 2 times, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'); for the airline industry its aircraft leasing serves ('contractual arrangements related to air craft leasing are impacted by the cyclical and competitive attributes of the airline industry'), never for its own business (asserted), so the kind is DURABLE (label only; the CHTR and NFLX reading of a 'cyclical' that names the environment): an alternative asset manager whose fees, carried interest and principal investments ride the markets: 'Difficult market and economic conditions can, and periodically do, materially and adversely affect KKR.' 'Many parts of our earnings are highly variable from quarter to quarter due to volatility of investment valuations, the investment returns by our funds and other investment vehicles, and the accrual and payment of carried interest and fees earned from our investment activities.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; OFFSHORE: its scope names IT services, consulting and outsourcing providers, not an asset manager; the FY2023 10-K uses 'offshore' or 'outsourc' only for reinsurance regulation or services KKR and Global Atlantic buy ('On October 26, 2022, the SEC proposed a new rule and related amendments to prohibit SEC-registered investment advisers from outsourcing certain services or functions to service providers without meeting certain requirements, including substantial diligence and monitoring obligations.') (asserted); CLOUD: its scope names on-premise hardware, storage and data-center outsourcing, not an asset manager; the FY2023 10-K uses 'cloud' only in a portfolio company's name ('Cloudera, Inc.'), asserted; ECOMMERCE: its scope names physical retail and distribution, not an asset manager, and the FY2023 10-K does not use the words 'e-commerce' or 'online retail' (asserted); STREAMING: its scope names linear TV networks and pay-TV bundles, not an asset manager, and the FY2023 10-K does not use the words 'streaming' or 'cord-cutting' (asserted); ENERGY_TRANSITION: in scope, as KKR's energy funds and balance sheet hold oil and natural gas properties ('Certain energy investments are made through consolidated investment funds, including investments in working and royalty interests in oil and natural gas properties as well as investments in operating companies that operate in the energy industry.'); the FY2023 10-K names the climate transition as a risk to its own investments ('We and our investments also face climate transition risks that could arise, for example, from climate-related legislation and policy developments (both domestically and internationally), and business trends and changes in consumer behavior related to climate change and technology (such as the process of transitioning to a lower-carbon economy).'): on the watch list, company-acknowledged, no market read (the XOM, SO, KMI and LYB rule; text only, no factor); EV: its scope names ICE powertrains, auto parts suppliers and fuel retail, not an asset manager, and the FY2023 10-K does not use the words 'electric vehicle' (asserted); CRYPTO: its scope names payments networks, banks, exchanges and remittance, not an asset manager, and the FY2023 10-K does not use the words 'crypto', 'bitcoin', 'blockchain' or 'digital asset' (asserted); GENAI: its scope names software seats, IT services and BPO hours, professional information, search, education content and mobility, not an asset manager (the JPM, V, SCHW and AXP reading of a financial company); the FY2023 10-K's AI words are a competitive, operational and regulatory risk it names for its own industry ('the use of generative artificial intelligence tools by our competitors may disrupt our industry and existing business models, including ours' 'Artificial intelligence could increase competitive, operational, legal and regulatory risks to our businesses in ways that we cannot predict.'), quoted, text only; GLP1: its scope names snacks, beverages and sleep-apnea, diabetes and cardio devices, not an asset manager, and the FY2023 10-K does not use the words 'GLP-1', 'obesity' or 'weight loss' (asserted)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: KKR's own FY2023 10-K says 'We and our investments also face climate transition risks that could arise, for example, from climate-related legislation and policy developments (both domestically and internationally), and business trends and changes in consumer behavior related to climate change and technology (such as the process of transitioning to a lower-carbon economy).' Its energy funds and balance sheet hold oil and natural gas properties. The stock trades at 24.7x FY24E — a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of KKR's energy holdings specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY23 history (KK82, the FY2023 10-K): the FY2023 10-K uses 'cyclical' 2 times, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'); for the airline industry its aircraft leasing serves ('contractual arrangements related to air craft leasing are impacted by the cyclical and competitive attributes of the airline industry'), never for its own business (asserted), so the kind is DURABLE (label only; the CHTR and NFLX reading of a 'cyclical' that names the environment): an alternative asset manager whose fees, carried interest and principal investments ride the markets: 'Difficult market and economic conditions can, and periodically do, materially and adversely affect KKR.' 'Many parts of our earnings are highly variable from quarter to quarter due to volatility of investment valuations, the investment returns by our funds and other investment vehicles, and the accrual and payment of carried interest and fees earned from our investment activities.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices'; OFFSHORE: its scope names IT services, consulting and outsourcing providers, not an asset manager; the FY2023 10-K uses 'offshore' or 'outsourc' only for reinsurance regulation or services KKR and Global Atlantic buy ('On October 26, 2022, the SEC proposed a new rule and related amendments to prohibit SEC-registered investment advisers from outsourcing certain services or functions to service providers without meeting certain requirements, including substantial diligence and monitoring obligations.') (asserted); CLOUD: its scope names on-premise hardware, storage and data-center outsourcing, not an asset manager; the FY2023 10-K uses 'cloud' only in a portfolio company's name ('Cloudera, Inc.'), asserted; ECOMMERCE: its scope names physical retail and distribution, not an asset manager, and the FY2023 10-K does not use the words 'e-commerce' or 'online retail' (asserted); STREAMING: its scope names linear TV networks and pay-TV bundles, not an asset manager, and the FY2023 10-K does not use the words 'streaming' or 'cord-cutting' (asserted); ENERGY_TRANSITION: in scope, as KKR's energy funds and balance sheet hold oil and natural gas properties ('Certain energy investments are made through consolidated investment funds, including investments in working and royalty interests in oil and natural gas properties as well as investments in operating companies that operate in the energy industry.'); the FY2023 10-K names the climate transition as a risk to its own investments ('We and our investments also face climate transition risks that could arise, for example, from climate-related legislation and policy developments (both domestically and internationally), and business trends and changes in consumer behavior related to climate change and technology (such as the process of transitioning to a lower-carbon economy).'): on the watch list, company-acknowledged, no market read (the XOM, SO, KMI and LYB rule; text only, no factor); EV: its scope names ICE powertrains, auto parts suppliers and fuel retail, not an asset manager, and the FY2023 10-K does not use the words 'electric vehicle' (asserted); CRYPTO: its scope names payments networks, banks, exchanges and remittance, not an asset manager, and the FY2023 10-K does not use the words 'crypto', 'bitcoin', 'blockchain' or 'digital asset' (asserted); GENAI: its scope names software seats, IT services and BPO hours, professional information, search, education content and mobility, not an asset manager (the JPM, V, SCHW and AXP reading of a financial company); the FY2023 10-K's AI words are a competitive, operational and regulatory risk it names for its own industry ('the use of generative artificial intelligence tools by our competitors may disrupt our industry and existing business models, including ours' 'Artificial intelligence could increase competitive, operational, legal and regulatory risks to our businesses in ways that we cannot predict.'), quoted, text only; GLP1: its scope names snacks, beverages and sleep-apnea, diabetes and cardio devices, not an asset manager, and the FY2023 10-K does not use the words 'GLP-1', 'obesity' or 'weight loss' (asserted). durable franchise (obsolescence risk 2/5); price rich; Ratio B 14.98x; +147% to EPP floor; model-vs-market gap -0.33; conservative 2yr -48%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 14.98,
+  "ratio_b_fmt": "14.98x",
+  "epp": 40.9,
+  "epp_gap_pct": 146.8,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.85,
+  "sca": -0.1,
+  "adj_composite": 2.55,
+  "market_composite": 2.88,
+  "adj_gap": -0.33,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": -48.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.4,
+    "pe": 7.1,
+    "price": 10,
+    "desc": "EPS -41.6%/yr (worst year FY14-FY23 ex-FY22, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.78,
+    "pe": 11.5,
+    "price": 55,
+    "desc": "EPS +8.2%/yr (Q4 fees + margin + buyback); P/E at its 10-yr ex-FY22 median"
+   },
+   "BULL": {
+    "eps": 5.41,
+    "pe": 19.8,
+    "price": 107,
+    "desc": "EPS +15.0%/yr (FY14-FY23 ex-FY22 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.28,
+    "pe": 23.4,
+    "price": 334,
+    "desc": "EPS +86.9%/yr (best 2-yr run FY14-FY23 ex-FY22, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 14.98,
+   "epp_gap_pct": 146.8,
+   "adj_gap": -0.33,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.37,
+   "epp_gap_pct": 146.8,
+   "adj_gap": 0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 146.8,
+   "adj_gap": -0.6,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 10.03,
+   "epp_gap_pct": 146.8,
+   "adj_gap": -0.3,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 29.62,
+   "epp_gap_pct": 146.8,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 14.98,
+   "epp_gap_pct": 146.8,
+   "adj_gap": -0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 14.98,
+   "epp_gap_pct": 89.8,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 14.98,
+   "epp_gap_pct": 146.8,
+   "adj_gap": -0.23,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -48.4,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "KKR (retrospective, 2024-04-05) ✕ AVOID — Ratio B 14.98x (90.1% downside to Bear $10 / +6.0% upside to Bull $107) | Adj composite 2.55 vs market 2.88: gap -0.33 [MODESTLY OVERVALUED] | +147% above the EPP floor $41 (10x FY24E $4.09) | Conservative 2-yr case: -48.4% total (-24.2%/yr) | At 24.7x FY24E the 15% hurdle price $133 sits above the BULL case; fees +16.6% and AUM +9.7% in Q4 2023, forward revenues +16.6% (no FY24 revenue guide in numbers, Q4 2023 GAAP fees); the energy transition is live and company-acknowledged (KKR names climate transition risks to its investments); no dated evidence ties the multiple to it; no other live theme covers an alternative asset manager.",
+ "sources": [
+  {
+   "id": "KK82",
+   "published": "2024-03-01",
+   "filed": "2024-02-29 16:21 ET (after the close)",
+   "accession": "0001404912-24-000005",
+   "title": "KKR & Co. Inc. annual report on Form 10-K for fiscal 2023",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491224000005/kkr-20231231.htm",
+   "supports": "the statement of operations, 2021-2023 (Item 6 reserved: total revenues, net income attributable to the common stockholders, diluted earnings per share of common stock and the diluted weighted average shares); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK24",
+   "published": "2020-02-18",
+   "filed": "2020-02-14 18:25 ET (after the close)",
+   "accession": "0001404912-20-000006",
+   "title": "KKR & Co. Inc. annual report on Form 10-K for fiscal 2019",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491220000006/kkr-2019123110xk.htm",
+   "supports": "Item 6, 2015-2019 (total revenues, net income attributable to the common stockholders, diluted earnings per common share and the diluted weighted average); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK25",
+   "published": "2021-02-22",
+   "filed": "2021-02-19 16:43 ET (after the close)",
+   "accession": "0001404912-21-000008",
+   "title": "KKR & Co. Inc. annual report on Form 10-K for fiscal 2020",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491221000008/kkr-20201231.htm",
+   "supports": "the statement of operations, 2018-2020 (no Item 6 table) (total revenues, net income attributable to the common stockholders, diluted earnings per common share and the diluted weighted average); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK80",
+   "published": "2022-02-28",
+   "filed": "2022-02-28 06:16 ET (before the open)",
+   "accession": "0001404912-22-000004",
+   "title": "KKR & Co. Inc. annual report on Form 10-K for fiscal 2021",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491222000004/kkr-20211231.htm",
+   "supports": "the statement of operations, 2019-2021 (Item 6 reserved: total revenues, net income attributable to the common stockholders, diluted earnings per share of common stock and the diluted weighted average shares); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK81",
+   "published": "2023-02-28",
+   "filed": "2023-02-27 17:10 ET (after the close)",
+   "accession": "0001404912-23-000005",
+   "title": "KKR & Co. Inc. annual report on Form 10-K for fiscal 2022",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491223000005/kkr-20221231.htm",
+   "supports": "the statement of operations, 2020-2022 (Item 6 reserved: total revenues, net income attributable to the common stockholders, diluted earnings per share of common stock and the diluted weighted average shares); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK9",
+   "published": "2019-02-19",
+   "filed": "2019-02-15 16:57 ET (after the close)",
+   "accession": "0001404912-19-000006",
+   "title": "KKR & Co. Inc. annual report on Form 10-K for fiscal 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491219000006/kkr-2018123110xk.htm",
+   "supports": "Item 6, 2014-2018 (total revenues, net income attributable to the common stockholders, diluted earnings per common share and the diluted weighted average); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK93",
+   "published": "2024-02-06",
+   "filed": "2024-02-06 06:50 ET (before the open)",
+   "accession": "0001404912-24-000002",
+   "title": "KKR & Co. Inc. Q4 2023 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491224000002/q423earningsrelease_vf.htm",
+   "supports": "the GAAP results (net income attributable to the common stockholders, diluted earnings per share of common stock and the diluted weighted average shares; total revenues); the GAAP income statement's fees and other; the segment fees, fee related earnings, AUM and FPAUM; the dividend declared"
+  },
+  {
+   "id": "KK92",
+   "published": "2023-11-07",
+   "filed": "2023-11-07 06:50 ET (before the open)",
+   "accession": "0001404912-23-000022",
+   "title": "KKR & Co. Inc. Q3 2023 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491223000022/q323earningsrelease_vf.htm",
+   "supports": "the GAAP results (net income attributable to the common stockholders, diluted earnings per share of common stock and the diluted weighted average shares; total revenues); the GAAP income statement's fees and other; the segment fees, fee related earnings, AUM and FPAUM; the dividend declared"
+  },
+  {
+   "id": "KK89",
+   "published": "2023-02-07",
+   "filed": "2023-02-07 06:50 ET (before the open)",
+   "accession": "0001404912-23-000002",
+   "title": "KKR & Co. Inc. Q4 2022 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491223000002/q422earningsrelease_vf.htm",
+   "supports": "the GAAP results (net income attributable to the common stockholders, diluted earnings per share of common stock and the diluted weighted average shares; total revenues); the GAAP income statement's fees and other; the segment fees, fee related earnings, AUM and FPAUM; the dividend declared"
+  },
+  {
+   "id": "KK77",
+   "published": "2018-07-02",
+   "filed": "2018-07-02 07:13 ET (before the open)",
+   "accession": "0001140361-18-030821",
+   "title": "KKR & Co. Inc. current report on Form 8-K of 2018-07-02 (Items 3.01, 3.03, 5.02, 5.03, 8.01: the Conversion)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000114036118030821/form8k.htm",
+   "supports": "the conversion of KKR & Co. L.P. into KKR & Co. Inc. effective 2018-07-01; each common unit converted into one share of Class A common stock; the successor registrant"
+  },
+  {
+   "id": "Y0",
+   "published": "2024-04-05",
+   "title": "Yahoo Finance daily prices, KKR & Co. Inc. (NYSE: KKR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KKR/history",
+   "supports": "close $100.93 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY22 P/E distribution from the listing (2014-04-07)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}
