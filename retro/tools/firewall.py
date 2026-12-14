@@ -3893,9 +3893,13 @@ try:
                            # in the vintage and a later split marked per_share_restated (the on_basis reading); (FISV 2014-2017)
                            # planted ECOMMERCE, STREAMING and ENERGY_TRANSITION readings in the vintage; (FISV 2018-2021) planted
                            # EV and CRYPTO readings, a planted acknowledged offshore reading (its Infosys and own-delivery words), a
-                           # later withdrawal for every year guided and the next, and a planted reading ('how') on the later range
+                           # later withdrawal for every year guided and the next, and a planted reading ('how') on the later range;
+                           # (FISV 2022-2026) planted GENAI and GLP1 readings, a planted GENAI reading ('genai') and a planted crypto
+                           # acknowledgment ('crypto', its quote and own offering) in the vintage
         v["cloud"] = {"absent": "PLANTED"}
-        v["theme_notes"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}
+        v["theme_notes"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
+        v["genai"] = {"absent": "PLANTED"}
+        v["crypto"] = {"quote": "PLANTED", "own_quote": "PLANTED"}
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", revenue_note="PLANTED", prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
                  tax_note="PLANTED", prev_fy_sales_growth=-60.0, prev_fy_ps_growth=-60.0, fcf_b=99.0, fcf_label="PLANTED",

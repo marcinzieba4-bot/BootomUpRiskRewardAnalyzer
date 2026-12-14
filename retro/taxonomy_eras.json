@@ -4672,6 +4672,26 @@
     "term": "Finxact",
     "first_seen": "2022-02-08",
     "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV\")"
+   },
+   {
+    "term": "Clover Capital",
+    "first_seen": "2023-02-23",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV 2022-2026\")"
+   },
+   {
+    "term": "CashFlow Central",
+    "first_seen": "2024-02-22",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV 2022-2026\")"
+   },
+   {
+    "term": "FIUSD",
+    "first_seen": "2025-07-23",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV 2022-2026\")"
+   },
+   {
+    "term": "Project Elevate",
+    "first_seen": "2026-02-19",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV 2022-2026\")"
    }
   ]
  }

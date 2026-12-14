@@ -77,7 +77,17 @@ def bump_rev(g):
     up = lambda t: (f"{float(t) + 1:.1f}" if "." in t else str(int(t) + 1))       # (2010-2013) decimals and points too
     q = re.sub(r"(-?\d+(?:\.\d+)?) to (-?\d+(?:\.\d+)?) percent", lambda m: f"{up(m.group(1))} to {up(m.group(2))} percent", q)
     q = re.sub(r"\b(at|approximately|of) (\d+) percent", lambda m: f"{m.group(1)} {up(m.group(2))} percent", q)   # (2014-2017) 'of 5'
-    if re.search(r"\d% to -?\d", q):                                   # (2018-2021) '6% to 8%': one substitution per quote
+    if re.search(r"\((\d+)%\) to (\d+)%", q):                         # (2022-2026) '(1%) to 0%'
+        q = re.sub(r"\((\d+)%\) to (\d+)%", lambda m: f"({-int(m.group(1)) + 1}%) to {int(m.group(2)) + 1}%", q)
+    elif re.search(r"\d to \d+(?:\.\d+)?%", q):                         # (2022-2026) '3.5 to 4%'
+        q = re.sub(r"(\d+(?:\.\d+)?) to (\d+(?:\.\d+)?)%", lambda m: f"{up(m.group(1))} to {up(m.group(2))}%", q, count=1)
+    elif re.search(r"approximately \d+%", q):                            # (2022-2026) 'approximately 10%'
+        q = re.sub(r"approximately (\d+)%", lambda m: f"approximately {up(m.group(1))}%", q)
+    elif re.search(r"growth of \d+% and", q):                            # (2022-2026) a point beside an EPS growth range
+        q = re.sub(r"growth of (\d+)% and", lambda m: f"growth of {up(m.group(1))}% and", q, count=1)
+    elif re.search(r"\d+% - \d+%", q):                                   # (2022-2026) the 2023 investor conference row '11% - 13%'
+        q = re.sub(r"(\d+)% - (\d+)%", lambda m: f"{up(m.group(1))}% - {up(m.group(2))}%", q, count=1)
+    elif re.search(r"\d% to -?\d", q):                                   # (2018-2021) '6% to 8%': one substitution per quote
         q = re.sub(r"(-?\d+(?:\.\d+)?)% to (-?\d+(?:\.\d+)?)%", lambda m: f"{up(m.group(1))}% to {up(m.group(2))}%", q)
     else:                                                                 # (2018-2021) a point: 'of 6% for', 'to 11%'
         q = re.sub(r"\b(of|to) (\d+)%", lambda m: f"{m.group(1)} {up(m.group(2))}%", q)
@@ -114,6 +124,9 @@ for i, r in enumerate(facts0["restatements"]):
 for i, w in enumerate(facts0.get("withdrawals", [])):   # (2018-2021) the withdrawal removed
     if inside(w):
         cs.append((f"FY{w['fy']} withdrawal of {w['published']} removed", w["published"], lambda f, i=i: f["withdrawals"].pop(i)))
+for i, x in enumerate(facts0["listings"]):        # (2022-2026) a change of listing removed
+    if inside(x):
+        cs.append((f"{x['exchange']}: {x['symbol']} listing of {x['published']} removed", x["published"], lambda f, i=i: f["listings"].pop(i)))
 for i, w in enumerate(facts0["guide_words"]):
     if inside(w):
         cs.append((f"FY{w['fy']} {w['about']} words of {w['published']} removed", w["published"], lambda f, i=i: f["guide_words"].pop(i)))

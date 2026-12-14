@@ -3071,7 +3071,7 @@ touching either directory.
   all 40 9.01-only 8-Ks opened (offering exhibits); no anachronism added; RICH 126, CHEAP 45 (2020-02-28 to 2020-12-31, on FY19's $8.04),
   FAIR 38 of 209 dates; the signals at BEAR move 38 classes, a five-year window 24; built in a new session without opening the 2008-2017
   outcomes or findings (retro/README.md, "C 2018-2021").
-  FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2021-12-31 so far),
+  FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2026-12-11),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the VMC machinery (`build_fisv.py`,
   `fisv_engine.py.tmpl`, the TMO signal set, `retro/generators/fisv/`); FISV is the series key, Yahoo's symbol and the listing on every
   built date (a later range prints each date's symbol); prices as traded (Yahoo's x4 for the 2013 and 2018 splits undone; the 2001
@@ -3133,6 +3133,22 @@ touching either directory.
   batch flagged for the owner, not corrected), CLOUD in scope but not acknowledged, EV out of scope and CRYPTO in scope but off the watch
   list (no 10-K names it; `theme_notes`, text only); DURABLE; no anachronism added; RICH 196, FAIR 13 of 209 dates; the adjusted EPS guides move 66 classes, BASE on reported revenue 51, the signals at XBULL 28, a five-year window 25, FY2017 without the Tax Act benefits 13; a
   first-draft text leak (the 2018 split and First Data shares in the FY2017 vintage's notes) was caught by `forward_refs.py` and fixed
-  before any outcome; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "FISV 2018-2021").
+  before any outcome; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "FISV 2018-2021"). From 2022 (a full-data batch,
+  `gen_fisv_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged; FISV's last range, 989 dates in all): 258
+  dates, 2022-01-07 to 2026-12-11 (the last complete week before 2026-12-14), none refused, no Yahoo factor; the FY2021-FY2025 10-Ks
+  reserve Item 6, so three statement years per vintage, the rest carried; GAAP EPS every year, all kept by the one-off tests on each Q4
+  release's listed per-share items net of tax, the amortization lines left in as recurring (FY21 $1.99, FY22 $3.91, FY23 $4.98, FY24 $5.38
+  with the WFMS impairment, FY25 $6.34), every EPS range adjusted (display only), so the last full year's GAAP EPS stands; BASE the
+  fiscal-year guide of "organic revenue growth, formerly referred to as internal revenue growth" (each label naming it so; FY2022 7-9% to
+  FY2026 (1%) to 0%, a negative end in parentheses read by the builder, new), the 8-K of 2023-11-15's preliminary 2024 range a guide (inert)
+  and its medium-term 2025-2026 range unused; Q3 2026's $6,452 million goodwill impairment in the print as published; NYSE: FI from
+  2023-06-07 and Nasdaq: FISV again from 2025-11-11 (`listings`, each 8-K's Item 3.01; the models print each date's symbol); no dividend;
+  DURABLE; OFFSHORE no longer acknowledged from the FY2021 10-K, which names no Indian competitor; GENAI in scope (IT services, the
+  OFFSHORE and CLOUD reading) and on the watch list, not acknowledged (AI as Fiserv's own tool and a pace of change; `genai`, label only);
+  CRYPTO company-acknowledged from the FY2025 10-K's stablecoin words and its own FIUSD, a net-zero factor pair (the V, MA and PYPL
+  encoding, `crypto`, new in `build_fisv.py`); GLP1 and the others out of scope; Clover Capital, CashFlow Central, FIUSD and Project
+  Elevate join the anachronism list; CHEAP 126, RICH 84, FAIR 48 of 258 dates (RICH on all of 2022, CHEAP on all of 2026); the adjusted
+  EPS guides move 132 classes, the signals at BEAR 101, a five-year window 92; built in a new session without opening the 2008-2021
+  outcomes or findings (retro/README.md, "FISV 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
