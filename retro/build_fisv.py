@@ -43,6 +43,12 @@ facts published before it divided by 2 and share counts multiplied by 2, on_basi
 read as in scope for Fiserv's hosted processing (data-center outsourcing) and not acknowledged (no 10-K contains the word cloud), no
 factor (the IBM FY2011 encoding).
 
+2014-2017 (retro/README.md, "FISV 2014-2017"): the same rules on four more vintages (the FY2013-FY2016 10-Ks, whose Item 6 prints
+2009 on the 2013 split's basis; years carried from earlier vintages keep their own sources, so on_basis restates those published before
+the split, and the basis checks concern only the unmarked splits), sixteen more prints (from 2016 'GAAP earnings per share - diluted',
+no discontinued operations) with their adjusted ranges (display only) and internal growth guides (points included); ECOMMERCE,
+STREAMING and ENERGY_TRANSITION, live from 2015, are read on each 10-K's own words ('theme_notes') and are out of scope (text only).
+
 Output goes to staging/retrospective/FISV until the series is added to the archive (--out archive/retrospective/FISV).
 
 Usage
@@ -88,6 +94,7 @@ ADJ_KEYS = {"fy", "published", "source", "doc", "eps_adj", "quote", "adj_why"}
 REV_KEYS = {"fy", "published", "source", "doc", "kind", "quarter", "rev_growth", "quote", "basis"}
 WORDS_KEYS = {"fy", "published", "source", "about", "quote"}
 RESTATE_KEYS = {"published", "source", "doc", "eps", "revenue_usd_b", "diluted_shares_m", "why", "rows"}
+THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")   # (FISV 2014-2017) each needs the vintage 10-K's reading ('theme_notes')
 # Yahoo's factors: the three-for-two splits of 1991-1993, 1998, 1999 and 2001 ('splits' records) and the two-for-one splits of
 # 2013-12-17 and 2018-03-20 (unencoded: the builder refuses a date on or after them)
 YAHOO_FACTORS = {"1991-07-02": 1.5, "1992-06-01": 1.5, "1993-05-03": 1.5, "1998-06-01": 1.5, "1999-05-03": 1.5, "2001-09-04": 1.5,
@@ -254,8 +261,11 @@ def build(as_of, facts, raw, spx, engine, out):
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     if not vintages:
         sys.exit(f"{as_of}: no history vintage in the fact sheet is public yet")
+    # (FISV 2014-2017) a split marked 'per_share_restated' (2013) is applied by on_basis to each figure by its own date, so the basis
+    # checks below concern only the unmarked splits (every EPS figure in the sheet was published after the last of them, 2001)
+    plain = {d: s for d, s in splits.items() if not s.get("per_share_restated")}
     for v in vintages:
-        last_split = max(d for d in splits if d <= v["published"])   # the last split before the vintage (a later one: on_basis)                                 # the fiscal calendar the vintages state must match the rule
+        last_split = max(d for d in plain if d <= v["published"])    # the last unmarked split before the vintage                                 # the fiscal calendar the vintages state must match the rule
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
         # every EPS figure is on the share basis of the last split: each was published after it; a share count published before it is
@@ -265,7 +275,7 @@ def build(as_of, facts, raw, spx, engine, out):
         for y, sid in v["shares_sources"].items():
             pub = facts["sources"][sid]["published"]
             assert pub <= v["published"], (y, sid, "a vintage fact published after its vintage")
-            later = [s["ratio"] for d, s in splits.items() if pub < d <= v["published"]]
+            later = [s["ratio"] for d, s in plain.items() if pub < d <= v["published"]]
             f_ = math.prod(later) if later else 1.0
             if f_ != 1.0:
                 assert abs(v["shares_published_m"][y] * f_ - v["diluted_shares_m"][y]) < 0.002, (y, "a restated share count")
@@ -396,7 +406,8 @@ def build(as_of, facts, raw, spx, engine, out):
     elif fyg:
         rg = fyg[-1]
         fwd = list(rg["rev_growth"])
-        fwd_label, fwd_short, fwd_period = (f"{fy_now} adjusted internal revenue growth guide", f"{fy_now} internal growth guide", fy_now)
+        adj_w = "adjusted " if rg["basis"].startswith("adjusted") else ""    # (2014-2017) the measure's own name from the Q4 2014 outlook
+        fwd_label, fwd_short, fwd_period = (f"{fy_now} {adj_w}internal revenue growth guide", f"{fy_now} internal growth guide", fy_now)
         guide_ids.append(rg["source"])
     else:
         rg = None
@@ -464,11 +475,15 @@ def build(as_of, facts, raw, spx, engine, out):
     # integration and outsourcing) covers Fiserv's outsourced account processing; the vintage 10-K's own words decide whether the
     # company acknowledges it (none names an offshore competitor) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for FISV first",
-                                                                         live)
-    cloud_live = "CLOUD" in [k for _, k, _ in live]
+    lk = [k for _, k, _ in live]
+    assert all(k in ("OFFSHORE", "CLOUD") + THEMES_READ for k in lk), (as_of, "a live theme needs its scope reading for FISV first", live)
+    for k in THEMES_READ:                              # (FISV 2014-2017) each later theme read on the vintage 10-K's own words
+        if k in lk:
+            assert h.get("theme_notes", {}).get(k), (as_of, f"{k} is live: the vintage 10-K's words need reading first")
+    cloud_live = "CLOUD" in lk
     off = h["offshore"]
-    why = h["why"] + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
+    why = (h["why"] + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
+           + "".join(f"; {k}: {h['theme_notes'][k]}" for k in THEMES_READ if k in lk))
     watch = [{"theme": "OFFSHORE", "status": "live, in scope; not company-acknowledged; no market read",
               "reason": (f"Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers "
                          f"Fiserv's outsourced account and transaction processing for financial institutions; {off['absent']}. No dated "

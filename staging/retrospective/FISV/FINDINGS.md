@@ -181,3 +181,101 @@ drawdown -8.7 -7.9
 1y range 20.0 43.8 excess 2y 29.8 61.7
 drawdown -11.3 -7.9
 landing {'BASE': 79, 'BULL': 43, 'XBULL': 87}
+
+# FISV 2014-2017: findings (HINDSIGHT)
+
+**Everything below is hindsight.** It was written after the 208 models of 2014-2017 were built, validated, controlled, firewalled,
+committed and pushed (retro/README.md, "FISV 2014-2017"). Hypotheses only; none may feed `retro/facts/FISV.json`,
+`retro/build_fisv.py`, the engine or any rule of any ticker. Tables: `python3 retro/generators/fisv/findings_tables.py
+2014,2015,2016,2017`.
+
+## What happened, in one paragraph
+
+The stock (as traded) rose from $58.30 (2014-01-10) to $131.13 (2017-12-29), with no drawdown deeper than about 16% inside any year.
+Every one of the 208 dates' two-year total return was positive (+31% to +81%), 207 cleared the 15%/yr hurdle and 205 beat SPY; the
+three-year return cleared the hurdle on 205 of 208. The models called RICH and AVOID on every date, so no call held (0 of 208), and
+the scenarios landed at XBULL on every date: the price outran even the decade's best two-year EPS run.
+
+## Observations (hypotheses)
+
+- **The same failure as 2010-2013, now on every date.** The class rests on the last full year's GAAP EPS ($2.44, $2.99, $2.99, $4.15)
+  while the company's adjusted ranges, which remove the recurring amortization of acquisition-related intangibles, ran 21-49% above the standing GAAP figure
+  ($3.28-5.17). Against GAAP EPS the stock sat at 23-37x, the 87th-100th percentile of its own window; with the adjusted ranges as guides
+  25 dates would have been CHEAP and 8 FAIR (the batch's one sensitive call). For a serial acquirer the GAAP rollover reads a steady
+  re-rating as richness; a hypothesis for the live model (test on other acquirers whose GAAP EPS carries large amortization), not a rule
+  change here.
+- **The ten-year median stopped moving** (18.6-19.2x once the 2003-2007 multiples were the window's floor), so a compounder re-rating to
+  25-37x stayed at the top of its own distribution for four years: an own-history median is a weak anchor for a business whose earnings
+  quality improved (flat GAAP 2014-2015 while internal growth accelerated from 3% to 5%).
+- **The signals were inert and the growth signals misleading:** revenue and processing and services growth sat at BEAR from 2015 against
+  thresholds set by 1997-2006's acquisition-fuelled 13-28%, yet nothing moved a class (signals at BEAR or XBULL: 0 classes). The 1997-2006
+  rule-T bands no longer describe this business's organic cadence.
+- **BASE (8.5-10%/yr) was right in direction but the return came from the multiple and buybacks**, not from the guided organic growth
+  (4-5%): roughly 4-5%/yr of BASE was the buyback.
+
+## Tables
+
+
+## 2014 (51 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2014-01-10 to 2014-12-26) | 51 | +65.8% | +42.8% to +81.2% | 51 | 51 | +52.4% | 0 |
+| FY13E $2.17 (last full year, FY12) (2014-01-10 to 2014-01-31) | 4 | +62.2% | +50.1% to +68.7% | 4 | 4 | +51.4% | 0 |
+| FY14E $2.44 (last full year, FY13) (2014-02-07 to 2014-12-26) | 47 | +68.5% | +42.8% to +81.2% | 47 | 47 | +52.9% | 0 |
+| latest print Q3 2013 (2014-01-10 to 2014-01-31) | 4 | +62.2% | +50.1% to +68.7% | 4 | 4 | +51.4% | 0 |
+| latest print Q4 2013 (2014-02-07 to 2014-04-25) | 12 | +73.3% | +64.3% to +81.2% | 12 | 12 | +55.4% | 0 |
+| latest print Q1 2014 (2014-05-01 to 2014-07-25) | 13 | +74.9% | +60.4% to +80.2% | 13 | 13 | +53.8% | 0 |
+| latest print Q2 2014 (2014-07-31 to 2014-10-24) | 13 | +59.1% | +51.1% to +79.0% | 13 | 13 | +52.4% | 0 |
+| latest print Q3 2014 (2014-10-30 to 2014-12-26) | 9 | +48.9% | +42.8% to +53.4% | 9 | 9 | +42.6% | 0 |
+3y (51 dates with one): 51 of 51 cleared, 51 beat SPY; range +79.6% to +114.0%
+1y range 23.6 46.5 excess 2y 32.5 68.2
+drawdown -12.8 -11.3
+
+## 2015 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2015-01-02 to 2015-12-31) | 53 | +45.3% | +32.6% to +56.4% | 53 | 53 | +31.8% | 0 |
+| FY14E $2.44 (last full year, FY13) (2015-01-02 to 2015-01-30) | 5 | +50.0% | +46.7% to +51.0% | 5 | 5 | +41.3% | 0 |
+| FY15E $2.99 (last full year, FY14) (2015-02-05 to 2015-12-31) | 48 | +44.8% | +32.6% to +56.4% | 48 | 48 | +31.4% | 0 |
+| latest print Q3 2014 (2015-01-02 to 2015-01-30) | 5 | +50.0% | +46.7% to +51.0% | 5 | 5 | +41.3% | 0 |
+| latest print Q4 2014 (2015-02-05 to 2015-05-01) | 13 | +47.3% | +38.4% to +52.3% | 13 | 13 | +34.1% | 0 |
+| latest print Q1 2015 (2015-05-07 to 2015-07-24) | 12 | +49.3% | +42.2% to +56.4% | 12 | 12 | +33.1% | 0 |
+| latest print Q2 2015 (2015-07-31 to 2015-10-23) | 13 | +42.3% | +33.7% to +46.2% | 13 | 13 | +30.0% | 0 |
+| latest print Q3 2015 (2015-10-29 to 2015-12-31) | 10 | +38.5% | +32.6% to +44.7% | 10 | 10 | +25.6% | 0 |
+3y (53 dates with one): 52 of 53 cleared, 53 beat SPY; range +48.3% to +96.5%
+1y range 1.7 32.4 excess 2y 3.7 37.4
+drawdown -12.8 -12.8
+
+## 2016 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2016-01-08 to 2016-12-30) | 52 | +46.5% | +31.3% to +65.6% | 51 | 49 | +33.6% | 0 |
+| FY15E $2.99 (last full year, FY14) (2016-01-08 to 2016-01-29) | 4 | +54.1% | +51.3% to +57.1% | 4 | 2 | +39.5% | 0 |
+| FY16E $2.99 (last full year, FY15) (2016-02-04 to 2016-12-30) | 48 | +46.3% | +31.3% to +65.6% | 47 | 47 | +32.8% | 0 |
+| latest print Q3 2015 (2016-01-08 to 2016-01-29) | 4 | +54.1% | +51.3% to +57.1% | 4 | 2 | +39.5% | 0 |
+| latest print Q4 2015 (2016-02-04 to 2016-04-29) | 13 | +46.1% | +38.0% to +51.0% | 13 | 12 | +29.4% | 0 |
+| latest print Q1 2016 (2016-05-06 to 2016-07-29) | 13 | +40.0% | +35.9% to +46.5% | 13 | 13 | +25.2% | 0 |
+| latest print Q2 2016 (2016-08-04 to 2016-10-21) | 12 | +58.4% | +44.4% to +65.6% | 12 | 12 | +40.7% | 0 |
+| latest print Q3 2016 (2016-10-28 to 2016-12-30) | 10 | +53.1% | +31.3% to +59.6% | 9 | 10 | +41.7% | 0 |
+3y (52 dates with one): 52 of 52 cleared, 52 beat SPY; range +55.9% to +121.1%
+1y range 10.6 32.4 excess 2y -6.1 29.0
+drawdown -16.2 -9.7
+
+## 2017 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2017-01-06 to 2017-12-29) | 52 | +55.4% | +33.3% to +79.1% | 52 | 52 | +36.1% | 0 |
+| FY16E $2.99 (last full year, FY15) (2017-01-06 to 2017-02-03) | 5 | +42.0% | +33.3% to +57.4% | 5 | 5 | +36.9% | 0 |
+| FY17E $4.15 (last full year, FY16) (2017-02-10 to 2017-12-29) | 47 | +57.1% | +36.6% to +79.1% | 47 | 47 | +35.6% | 0 |
+| latest print Q3 2016 (2017-01-06 to 2017-02-03) | 5 | +42.0% | +33.3% to +57.4% | 5 | 5 | +36.9% | 0 |
+| latest print Q4 2016 (2017-02-10 to 2017-04-21) | 11 | +47.6% | +43.7% to +57.1% | 11 | 11 | +33.5% | 0 |
+| latest print Q1 2017 (2017-04-28 to 2017-07-28) | 14 | +46.1% | +36.6% to +62.1% | 14 | 14 | +32.1% | 0 |
+| latest print Q2 2017 (2017-08-03 to 2017-10-27) | 13 | +66.3% | +57.5% to +78.2% | 13 | 13 | +38.5% | 0 |
+| latest print Q3 2017 (2017-11-02 to 2017-12-29) | 9 | +77.4% | +68.8% to +79.1% | 9 | 9 | +42.2% | 0 |
+3y (52 dates with one): 50 of 52 cleared, 52 beat SPY; range +48.4% to +128.5%
+1y range 8.8 32.0 excess 2y 15.7 55.4
+drawdown -16.2 -16.2

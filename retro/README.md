@@ -58610,6 +58610,127 @@ Judgement calls that could carry hindsight:
 - CLOUD read as in scope (data-center outsourcing) but not acknowledged, OFFSHORE as before, and DURABLE on the 10-Ks' words: labels
   only, no factor.
 
+### FISV 2014-2017: four more vintages on the 2013 split's basis, sixteen prints, the measure renamed internal revenue growth, three themes read on the 10-Ks' words
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for FISV, 2014-2017. same rules as before"); the code is
+branch `claude/gifted-tesla-lvade2` at c9d2ad11c3, the coordinating session's merge with FISV 2010-2013; nothing else was merged in.
+Built in a new session without opening the 2008-2013 outcomes or findings (`outcome.json`, FINDINGS, SERIES). The method is still r2,
+and every encoding of the 2008-2009 and 2010-2013 sections stands. No fact, parameter, outcome or finding of another ticker enters a FISV
+model (MA, PGR, C and KKR, extended in other sessions at the same time, included), and no 2026 analysis of Fiserv was opened. **A
+full-data batch:** on 2026-12-14 `www.sec.gov` and `data.sec.gov` served `retro/tools/edgar.py`'s generic client name again.
+
+```bash
+python3 retro/tools/edgar.py fetch 798354 DIR --from 2013-12-19 --to 2018-03-15 --forms 8-K 8-K/A 10-K 10-K/A
+python3 -I retro/generators/fisv/gen_fisv.py --filings DIR --out DIR/FISV_0809.json
+python3 -I retro/generators/fisv/gen_fisv_1013.py --filings DIR --facts-in DIR/FISV_0809.json --out DIR/FISV_0813.json   # byte for byte the 2008-2013 sheet
+python3 -I retro/generators/fisv/gen_fisv_1417.py --filings DIR --facts-in DIR/FISV_0813.json   # writes retro/facts/FISV.json
+python3 -I retro/tools/verbatim.py DIR/checklist_fisv_1417.json                                 # 236/236
+python3 retro/build_fisv.py --weekly 2008-01-01 2013-12-31                                      # regression: the 314 models unchanged
+python3 retro/build_fisv.py --weekly 2014-01-06 2017-12-31                                      # 208 dates, 2014-01-10 .. 2017-12-29
+python3 retro/generators/fisv/controls_fisv.py --from 2013-12-19 --to 2017-12-31 --start 2013-07-01 --end 2017-12-31
+python3 retro/generators/fisv/sens_fisv_1417.py SCRATCH
+```
+
+Read, by the session's model directly with no delegated transcription: the sixteen earnings releases of Q4 2013 to Q3 2017 (8-K Item
+2.02, Exhibit 99.1: the condensed statements of income, the GAAP-to-adjusted reconciliations, the internal revenue growth tables, the
+outlook paragraphs, the non-GAAP definitions and, from 2016, the forward-looking non-GAAP page); and Items 1, 5 and 6, the statements of
+income and cash flows and the segment notes of the FY2013-FY2016 10-Ks, each searched in full for 'cyclical', 'offshore', 'cloud',
+'e-commerce', 'streaming', 'television', 'climate', 'greenhouse', 'carbon', 'oil' and 'fossil' (asserted by the generator). Every other
+8-K of the range was read by its items and first paragraph (the chairman appointments of 2014 and 2017, officers and directors, the annual
+meetings' votes, the May 2015 notes offering and its ratio of earnings to fixed charges, the December 2017 director plans): none states a
+number for a year the models use. **Not read:** the 10-Qs (the releases carry every figure the models use), the proxy statements and the
+supplemental materials and webcasts the releases point to (not filed). Source ids `FV46`-`FV65`. The first week of 2014 is 2013-12-31's
+ISO week, so the range starts on 2014-01-06 (the "Adding dates" rule). Decided on 2026-12-14, before any 2014-2017 model was built or any
+of its outcomes computed:
+
+- **Release timing.** Every earnings 8-K of the range was accepted after the close (16:13-16:31 ET; the calls at 4 p.m. Central), so each
+  counts from the next trading day, as before (the Q1 2016 release, accepted Thursday 2016-05-05, counts from Friday 2016-05-06); every
+  10-K too (FY2013 2014-02-20 16:55 ET, from 2014-02-21; FY2014 2015-02-20 16:13 ET, from 2015-02-23; FY2015 2016-02-19 16:54 ET, from
+  2016-02-22; FY2016 2017-02-23 16:49 ET, from 2017-02-24). Each Q4 release came two to three weeks before its 10-K, so its full year
+  extends the history until the 10-K (`fy_actual`), and its year-ago column is a `restatements` record (the Q4 2013 release's 2012 is
+  $2.15, $4,436M, without Club Solutions and on the split basis, against the FY2012 10-K's $4.34 before the split and $4,482M; the later
+  ones equal their 10-Ks).
+- **Four more vintages** (the FY2013-FY2016 10-Ks): EPS and total revenue from Item 6 (five years), diluted shares from the statement of
+  income (three years), the years before carried from the latest earlier vintage with their own sources (`carried_from`), the ten fiscal
+  years to the latest one. Each 10-K's per-share figures are on the 2013 two-for-one split's basis (the FY2013 10-K's 2009 $1.50, Club
+  Solutions out), while the carried years keep the figures their own filings published before the split; the builder's `on_basis` divides
+  each by the split's ratio by its source's date, as decided in 2010-2013, so no figure is restated in the sheet. **Builder change:** the
+  vintage basis checks (every EPS figure published after the last split; a share count restated by a later split's ratio) now concern only
+  the splits not marked `per_share_restated` (the 2001 three-for-two), as `on_basis` applies the marked one; no earlier model changes.
+  GAAP diluted EPS from continuing operations every year: FY13 $2.44 (with the Q4 StoneRiver gain, $0.20 of it), FY14 $2.99, FY15 $2.99
+  (with the $85M loss on early debt extinguishment, $0.25), FY16 $4.15 (with the $146M StoneRiver gain, $0.39); no year meets the AAPL
+  FY2002 test or its mirror, and the adjusted EPS still removes the recurring amortization of acquisition-related intangible assets, so
+  GAAP stands. From the Q1 2016 release the statements report no discontinued operations, the EPS row is 'GAAP earnings per share -
+  diluted' and the pre-tax row 'Income before income taxes and income from investment in unconsolidated affiliate' (the same lines; the
+  print's note names its basis).
+- **Current-FY EPS: the last full year's GAAP EPS on every date** (the rollover rule). Every EPS range of 2014-2017 is the adjusted EPS
+  (FY2014 $3.28-3.37 to $3.34-3.38, FY2015 $3.73-3.83 then $3.84-3.87, FY2016 $4.32-4.44 to $4.43-4.46, FY2017 $5.03-5.17 then
+  $5.05-5.12), each release's non-GAAP paragraph (from 2016 its forward-looking page) listing "non-cash intangible asset amortization
+  expense associated with acquisitions" among the items it removes: display only (`adj_eps_guides`). So FY12's $2.17 (split basis)
+  stands to the Q4 2013 print, then FY13's $2.44, FY14's $2.99, FY15's $2.99 and, from the Q4 2016 print (2017-02-10), FY16's $4.15.
+- **Forward revenue growth: the fiscal year's internal revenue growth guide, as decided in 2008** (no next-quarter guide in the range):
+  FY2014 4-4.5% (the 2014 sentences' adjusted revenue growth of 4-5%, acquisitions in, shown only), FY2015 5-6% then the Q3 2015
+  release's 5% (a point), FY2016 5-6% then 4%, FY2017 4-5% then 4%, each reaffirmation recorded as a guide of its own. From the Q4 2014
+  outlook the company calls the measure "internal revenue growth" (no longer "adjusted"), and from 2015 its definition also excludes
+  dispositions from the year-ago revenue: the same organic measure, its own name in the label (a builder text change; no earlier model
+  changes). Plus the buyback; no margin guide, so no guided step.
+- **Signals, thresholds and the growth factor as in 2008-2009** (rule T over 1997-2006, frozen). Each print against the year-ago quarter
+  as its own release shows it (Q2 2015's $85M debt extinguishment loss in its pre-tax margin, so Q2 2016 shows +883bp; Q1 2016's StoneRiver
+  gain below the pre-tax line, in EPS).
+- **Durability: DURABLE, risk 2, label only.** No FY2013-FY2016 10-K uses the word cyclical (asserted).
+- **Themes.** OFFSHORE and CLOUD as decided before: in scope, not acknowledged (no 10-K names an offshore or Indian provider in its
+  Competition section; its only 'Indian' is the Rupee hedge of Fiserv's own operations; none contains the word cloud). **ECOMMERCE**
+  (live 2015-01-01), **STREAMING** (2015-08-04) and **ENERGY_TRANSITION** (2015-12-12) are read on each 10-K's own words (`theme_notes`, new
+  in `build_fisv.py`, the VMC encoding) and are out of scope: Fiserv is no physical retailer, owns no TV network and holds no reserves; no
+  10-K uses the words e-commerce, streaming, television, climate, greenhouse, carbon, oil or fossil, and its 'electronic commerce' is
+  Fiserv's own payments business ('The success of our electronic commerce businesses also relies in part on financial institutions,
+  billers and other third parties to market our services to their customers.', quoted); text only, never on the watch list.
+- **Dividends:** none (each 10-K). **Listing:** Nasdaq: FISV on every date. No change of name, no split (Yahoo's 2018-03-20 factor is still
+  refused, for a later range).
+- **Segment bridge** (display only): each 10-K's Payments and Financial segment total revenues before Corporate and Other.
+- **Anachronism list:** no name added.
+
+Controls and checks (before any outcome):
+- **Regression:** `gen_fisv.py` and `gen_fisv_1013.py` regenerate the 2008-2013 sheet byte for byte, `gen_fisv_1417.py` asserts every
+  earlier fact unchanged, and the 314 models of 2008-2013 rebuild byte for byte (`git status` clean).
+- **`retro_tool run` passes on all 208 dates** with no warning (with a scratch `--archive`, then one `index`).
+- **Generator:** every figure read from its own labelled row (row labels the HTML conversion ran together, 'taxesand', matched with an
+  optional space); every rate, margin and change computed and re-derived by the builder; 236 strings checked word for word against their
+  own filings (236/236).
+- **Controls** (`controls_fisv.py` over 2013-07-01 to 2017-12-31, 235 dates, in memory; its revenue bump now also reads 'of N percent'):
+  each print's revenues +10%, each vintage's last-year EPS and revenue, each adjusted range +$0.10 (display only), each internal growth
+  guide +1 point, each restatement's EPS +0.01: 56 controls, none changes a model dated before its publication, all 56 change from the
+  first weekly date on or after it, none inert.
+- **Scans:** `leak_scan.py --from 2014-01-01`: 6 hits in 56,597 (model, later token) pairs, all '288.4', the FY2011 diluted share count
+  that the FY2011 statement published before the split (144.2) times the split's 2, which equals the FY2013 10-K's restated figure: the
+  same arithmetic, not a later fact; the latest print's own token in 208 of 208. `forward_refs.py`: 0 in 80 facts. `selftext.py`: 4 misses
+  in 614 tokens, all 'TV' in the STREAMING reading's scope words (method words).
+- **Firewall:** `firewall.py` at 2014-02-06, 2014-02-21, 2014-07-30, 2015-01-01, 2015-02-04, 2015-02-23, 2015-08-04, 2015-10-28,
+  2015-12-12, 2016-02-03, 2016-02-22, 2016-05-06, 2016-10-27, 2017-02-09, 2017-02-24, 2017-11-01 and 2018-01-01, run after the build,
+  validation outputs, controls and this section were committed and pushed, before any outcome: 0 files changed and 0 models with planted
+  text at every cutoff (318 to 522 dates each). The plants are 2010-2013's plus, new, planted ECOMMERCE, STREAMING and ENERGY_TRANSITION
+  readings in the later vintage.
+
+Seen in the build (method behaviour, not tuned). **RICH and AVOID on all 208 dates**, robust to every tested call but one. The price runs
+from $55 (2014) to $132 (December 2017) at 22.6-36.9x the last full year's GAAP EPS ($2.44, $2.99, $2.99, $4.15) against a ten-year median
+of 18.6-19.2x (the 87th-100th percentile of its own window). BASE runs +7.0%/yr on the January 2014 dates (FY2013's 3-4% guide), then
++8.5% to +10.2%/yr on the FY2014-FY2017 internal growth guides plus a 4-5%/yr buyback; BEAR is 2008's -9.8%/yr on every date (2008's $1.10
+against 2007's $1.22 on the split basis), XBULL 2003-2005's +30.4%/yr in January 2014, then +22.5-23.2%/yr. Processing and services and
+total revenue growth sit at BEAR on most prints from 2015 (3-6%/yr against thresholds set by 1997-2006's 13-28%), EPS growth at BASE.
+
+How far each call moves the classes (`sens_fisv_1417.py`, no outcome consulted):
+- **the adjusted EPS ranges used as guides** (their midpoints against the GAAP history): 33 classes (RICH to CHEAP 25, RICH to FAIR 8), 88
+  tiers, 2014-02-07 to 2017-02-17: the batch's only call that moves a class, the 2008-2009 decision applied again;
+- **a five-year P/E window**, **every signal at its BEAR or XBULL value**, **no internal growth guide**, **BASE on reported revenue
+  growth**, **the 2014 adjusted revenue growth (acquisitions in) as the guide**, **the third-quarter points unused** and **the restatements
+  unused:** 0 classes each.
+
+Judgement calls that could carry hindsight:
+- GAAP EPS throughout, as the company's adjusted EPS removes recurring amortization (tested above: 33 classes);
+- the internal revenue growth guide as BASE through its 2015 renaming and redefinition (tested above: no class);
+- ECOMMERCE, STREAMING and ENERGY_TRANSITION read as out of scope, CLOUD as in scope but not acknowledged, OFFSHORE as before, and
+  DURABLE on the 10-Ks' words: labels only, no factor.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
