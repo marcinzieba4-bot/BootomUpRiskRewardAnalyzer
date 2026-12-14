@@ -56089,6 +56089,184 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/PGR/FINDINGS.md`: hypotheses, never inputs.
 
+## KKR (KKR & Co. L.P.): the seventy-seventh ticker, in staging, from its 2010 listing
+
+The KKR series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/KKR.json`, generated from the filings by `retro/generators/kkr/gen_kkr.py`), builder (`retro/build_kkr.py`, the AWK
+gate-and-model builder) and engine (`retro/templates/kkr_engine.py.tmpl`, the AWK engine with alternative asset manager signals). The
+method is still r2. No fact, parameter, outcome or finding of another ticker enters a KKR model: KKR Private Equity Investors (KKR
+Guernsey, Euronext Amsterdam), KKR Financial Holdings (NYSE: KFN) and the private KKR funds and partnerships are other issuers, and their
+prices and history are never substituted; the other tickers set up beside it (MA, PGR, C, FISV) are separate, and the GS, BAC and BLK
+sections were read only for how earlier batches named their revenue lines. The live `kkr_signal_model.py` (other branches) and any KKR
+profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses and were not read.
+Outputs go to `staging/retrospective/KKR/`.
+
+```bash
+python3 retro/tools/edgar.py index 1404912 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1404912 <dir> --from 2010-07-01 --to 2013-12-31 --forms 8-K 8-K/A 10-Q 10-K
+python3 retro/tools/edgar.py fetch 1404912 <dir> --from 2010-07-01 --to 2010-07-08 --acc 0001047469-10-006275   # the listing prospectus
+python3 -I retro/generators/kkr/gen_kkr.py --filings <dir>                  # retro/facts/KKR.json and <dir>/checklist_kkr.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_kkr.json                 # 188/188
+python3 retro/build_kkr.py --weekly 2008-01-01 2013-12-31                   # 164 refused (2008-01-04 .. 2011-02-18), 150 built
+python3 retro/build_kkr.py --gate-md                                        # staging/retrospective/KKR/GATE.md: 314 dates, 164 refused
+for d in staging/retrospective/KKR/20*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series KKR
+python3 retro/generators/kkr/controls_kkr.py                                # 35 controls
+python3 retro/generators/kkr/sens_kkr.py <scratch>                          # the sensitivity below
+for c in 2010-07-15 2011-02-23 2011-02-24 2011-03-08 2011-05-04 2011-11-04 2012-02-09 2012-02-27 2012-07-27 2013-02-07 2013-02-25 \
+         2013-10-24 2014-01-01; do python3 retro/tools/firewall.py $c KKR; done
+```
+
+**What the coordinating session asked for and what could be built.** On 2026-12-14 the coordinating session asked, for the owner, for
+KKR 2008-2013 "from its 2010 listing" on the same rules. Under method r2 **the first date that can be built is 2011-02-24**; this batch
+builds the 150 weekly dates to 2013-12-31. The 164 earlier weekly dates are refused, each with its reason in `GATE.md`; nothing was
+invented to fill them (the CTVA, KMI, PYPL, PM, DOW and AWK precedents):
+
+- **2008-01-04 to 2010-07-09 (132 dates): no KKR security traded on a U.S. exchange.** The common units of KKR & Co. L.P. first traded on
+  the New York Stock Exchange on 2010-07-15 ("KKR & Co. L.P. (NYSE: KKR) today announced that its common units began trading today on the
+  New York Stock Exchange under the symbol “KKR”.", the 8-K of 2010-07-20), the first day of Yahoo's KKR series (no split factor in it).
+  Before it the business's only listed equity was KKR Private Equity Investors' units in Amsterdam, a different issuer whose combination
+  with KKR (the Transactions of 2009-10-01) created the KKR Group Partnership units KKR & Co. L.P. holds; its prices are not KKR's. KMI's
+  and CTVA's sections are the model: no date before the listing is built, and no other issuer's history stands in.
+- **2010-07-16 to 2011-02-18 (32 dates): no full year of earnings per common unit.** The listing prospectus (424B3 of 2010-07-07) prints
+  no historical earnings per unit ("Historically, KKR's business was conducted through multiple entities for which there was no single
+  holding entity"; its pro forma 2009 and first-quarter 2010 figures are unused, the CTVA, CHTR and FANG rule), and the Q2 and Q3 2010
+  releases print per-unit figures for quarters only; the FY2010 10-K's statement of operations prints the period from October 1 to
+  December 31, 2009 ($(0.38)), not a year (the CTVA 2017 rule). The Q4 2010 release (8-K accepted 2011-02-23 08:39 ET, before the open) is
+  the first filing with a full year: "GAAP results for the quarter and year ended December 31, 2010 included net income attributable to
+  KKR & Co. L.P. of $180.6 million and $333.2 million, respectively, and net income per common unit attributable to KKR & Co. L.P. of
+  $0.86 and $1.62, respectively." Its week's date is the trading day after it, 2011-02-24.
+
+**A full-data batch.** `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name ("BottomUpRetro
+research-bot") on 2026-12-14 (no contact address; the owner's email was not used), and EDGAR full-text search served the anachronism
+dating. Read, by the session's model directly with no delegated transcription: the listing prospectus (selected data 2005-2009, the
+MD&A's AUM and FPAUM roll-forwards, the 2007-2009 segment note, the risk factors), the FY2010-FY2012 10-Ks (Item 6, the statements of
+operations, the risk factors), the fourteen earnings releases from Q2 2010 to Q3 2013 (each GAAP statement of operations, the total
+reportable segments table, the distribution sentence) and every other 8-K of the range by its items and exhibits (`adds_nothing`, each
+with its reason). Source ids `KK0`-`KK3`, `KK10`-`KK23` and `KK30`; 188 strings were checked with `verbatim.py`, each against its own
+filing (188/188). Decided on 2026-12-14, before any KKR model was built or any KKR outcome computed:
+
+- **EPS: GAAP diluted net income attributable to KKR & Co. L.P. per common unit, each year from the latest filing that reports it (the
+  series' largest call).** KKR consolidates its funds, and most of their income belongs to the noncontrolling interests (the fund
+  investors and KKR Holdings, the principals' 70% of the business). The company's non-GAAP measure, economic net income (ENI) after taxes
+  per adjusted unit, is computed before the noncontrolling interests held by KKR Holdings on all adjusted units and removes the non-cash
+  equity-based charges of the units granted at the Transactions and the amortization of intangibles, which recur in every period it
+  tabulates: it does not remove only one-offs, so it is unused (the AVGO, PFE, V, CB and TMO rule). No filing lists a one-off item for any
+  year, so the AAPL FY2002 test and its mirror exclude nothing: FY2010 $1.62, **FY2011 $0.01** ("The decrease in both comparative periods
+  was primarily due to a lower level of investment appreciation recorded in net gains (losses) from investment activities in the
+  consolidated and combined statements of operations.", the Q4 2011 release: mark-to-market investment income, which recurs) and FY2012
+  $2.21. FY2011 is kept at its positive $0.01 (the F 2009 and AAPL FY2003 near-zero precedent: method behaviour, not tuned), so from the
+  Q4 2011 print its days stand at 990-1,900x in the P/E window. ENI per adjusted unit (FY10 $2.83, FY11 $0.73, FY12 $2.90) moves 11
+  classes; FY2011 excluded as distorted, which no rule allows, moves 38 (sensitivity below).
+- **History.** Four vintages: the listing prospectus (fees 2005-2009, no per-unit year), then the FY2010-FY2012 10-Ks (Item 6's five years
+  of fees, EPS and diluted units from the statements of operations, from 2010); each Q4 release's year extends the vintage until its 10-K
+  (two to three weeks later). The fees history keeps the years the vintage prints, the predecessor KKR Group's included as published (the
+  PM and META reading of a company's own pre-listing years; the 2010-only reading moves 5 classes); EPS and units start with 2010.
+- **No guide in any filing**, by the company's own words: "Our earnings and cash flow are highly variable due to the nature of our business
+  and we do not intend to provide earnings guidance, each of which may cause the value of interests in our business to be volatile." (every
+  vintage). So the last full year's EPS stands (the rollover rule), BASE is the latest quarter's GAAP fees growth (fees are the statement of
+  operations' only revenue line) plus the net buyback (KKR Holdings exchanges and equity awards add common units: 206.0M, 222.5M, 254.1M
+  diluted, -7.7%/yr, then -10.5%/yr), and there is no guided margin step.
+- **The listing and prices.** The P/E window runs from 2010-07-15 (the listing rule): 156 trading days on 2011-02-24, 3.5 years on
+  2013-12-31; the range, realized volatility and beta are those since the listing while under a year (the AVGO rule). Yahoo records no split
+  or distribution for KKR, so its close is the price as traded; the builder refuses a Yahoo split factor or a split, distribution or company
+  name record it has no encoding for, from its date. KKR & Co. L.P., NYSE: KKR, on every date (the 2018 conversion is a later range's).
+- **Release timing.** Every release from Q3 2010 came before the open (07:02-08:39 ET), so each print is dated its own day and its week's date
+  is the trading day after it; the five Friday releases (Q3 2011, Q1-Q3 2012, Q2 2013) date their own Friday (the weekly rule's fallback,
+  `release_time` before the open). The Q2 2010 release came after the close (2010-08-09 18:29 ET) and reaches no built date.
+- **Signals.** Five, with the house weights, each against the year-ago quarter as the release shows it: GAAP fees growth (0.20); AUM growth
+  at period end (0.20); fee related earnings growth (0.15; a year-ago loss on its absolute value, the CAT rule, never reached); fee paying AUM
+  growth (0.15); the fee related earnings margin change on segment total fees (0.15, the margin slot); the theme slot at 2/4. Fees are the GAAP
+  statement's; the rest come from the release's total reportable segments table (the measures each 10-K says the company manages by), Prisma
+  in from the Q4 2012 release as published.
+- **Thresholds by rule T over the annual changes the listing prospectus reports** (the first vintage, the AWK reading; the bounds rule:
+  two values at least):
+
+  | Signal | Annual values | BEAR / BASE / BULL / XBULL |
+  |---|---|---|
+  | GAAP fees growth | 2006-2009: 76.15, 110.14, -72.73, 40.86 % | -204 / -73 / 59 / 110 % |
+  | AUM growth | 2008-2009: -8.95, 7.75 % | -17 / -9 / -1 / 8 % |
+  | fee related earnings growth | 2008-2009: -58.23, 38.80 % | -107 / -58 / -10 / 39 % |
+  | FPAUM growth | 2008-2009: 8.90, -1.46 % | -7 / -1 / 4 / 9 % |
+  | FRE margin change | 2008-2009: -2079.3, 828.8 bp | -3530 / -2080 / -630 / 830 bp |
+
+  The 2009 AUM and FPAUM changes carry the exclusion of KPE's NAV at the Transactions, as published.
+- **Durability: DURABLE, risk 2.** Each vintage uses "cyclical" once, for the environments of its investment record ("despite the cyclical and
+  sometimes challenging environments in which we have operated", asserted the only use), not for its business: the CHTR and NFLX reading of a
+  "cyclical" that names something else, label only. The "why" quotes the risk factors "Difficult market conditions can adversely affect our
+  business ..." and "Our earnings are highly variable from quarter to quarter due to the volatility of investment returns ...". **Themes:**
+  OFFSHORE (IT services) and, from 2012-10-30, CLOUD are live; neither scope names an asset manager, and no vintage uses "offshore",
+  "outsourcing" or "cloud" (asserted), so the watch list stays empty.
+- **Distributions,** each from the release that declares it, the latest declared quarter times four (the dividend rule): $0.29 (Q4 2010) to
+  $0.70 (Q4 2012), $0.27 to $0.42 in 2013 (the Q1 and Q2 2013 sentences say how much of each came from realized carry, as published). KKR's
+  distribution follows its realizations, so the rate swings; a trailing-four-quarter reading moves 6 classes.
+- **Adds nothing:** 15 non-earnings 8-Ks (the senior notes of 2010 and 2013, directors, the distribution record-date correction, Prisma's
+  agreement and completion, Alliance Boots, Nephila, the Avoca agreement for up to 5.0 million units) and the other items of the Q4 2010 8-K;
+  the agreement of 2013-12-17 to acquire KKR Financial Holdings in an all-equity transaction is pending on every date, text only.
+- **Names:** "KKR Real Estate Finance Trust", "KKR & Co. Inc." and "Global Atlantic", later KKR names, join the anachronism list (dated by
+  EDGAR full-text search under CIK 1404912, the first page of results, not read beyond it); no model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **Controls** (`controls_kkr.py`): each print's fees (a Q4 print also its full-year EPS and units), each 10-K vintage's last-year fees and
+  EPS, each vintage's durability words and each distribution: 35 of 35 change no model dated before their publication; 32 change the first
+  weekly date on or after it, and 3 are inert by design (the Q2 2010 print and the Q2 and Q3 2010 distributions, superseded before the first
+  built date; the gate's own test is the firewall's).
+- **Leak scans:** `leak_scan.py` 31,701 (model, later token) pairs, 0 hits (positive control 150 of 150); `forward_refs.py` 0 forward
+  references (70 facts; a first draft's three, in the adds-nothing notes, which no model reads, were reworded); `selftext.py` 0 misses
+  (227 tokens, 45 dated filings).
+- **Years after the as-of date:** none in the 150 models other than FY labels; `retro_tool run` passes on all 150, with 11 false
+  calendar-year warnings (the figure 0.2094, Q4 2011's fees in $bn, read as a year on the 11 dates from 2012-02-10).
+- **Firewall** (run after the build was committed, before any outcome; `firewall.py`'s KKR block, the AWK encoding): at the 13 cutoffs
+  above, 0 refusals changed by the planted later vintage, and on 2010-07-15 the plant makes the 9 refused dates with a close after it pass
+  (9 of 9; vacuous, 0 of 0, from 2011-02-23, when no later date is refused); from 2011-03-08 the planted print with a full year, vintage
+  with its texts, distribution, guide, split, distribution record and company name and the tenfold prices change 0 of the 2 to 150
+  earlier models, with no planted text. Rerun at 2011-03-08 and 2014-01-01 after a text fix to the first vintage's unit-count note
+  (2 models, text only): 0 changes.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 97, RICH 51, FAIR 2.** Legacy tiers BUY 88, AVOID 51, ACCUMULATE 11; robustness 8 of 8 on 94 dates.
+- **2011 on FY10's $1.62:** RICH and AVOID on the 10 dates of the Q4 2010 print (10-12x against a 7.8-8.2x window median of 156 to 201
+  trading days, the 88th-100th percentile; BASE +12.6%), then CHEAP and BUY on all 40 from the Q1 2011 print to 2012-02-03, as BASE takes the
+  quarters' fees growth (+118.7%, +35.1%, +71.6%) and the price falls to 6-9x (median 8.1-9.3x).
+- **2012 on FY11's $0.01:** every P/E is 1,100-1,750x, the window holds the 2010 days at 5-11x below them, and the percentiles split between
+  the two (median 1,293-1,399x, p10 6.3-6.6x): CHEAP 9 and FAIR 2 (ACCUMULATE) on the Q4 2011 print's dates (BASE +35.7%), RICH and AVOID on all
+  41 from the Q1 2012 print to 2013-02-01 (BASE -57.2%, -11.9%, -9.0% on the falling quarters' fees; Ratio B infinite on 22, 11-749 on
+  the rest).
+- **2013 on FY12's $2.21:** CHEAP and BUY on all 48, at 8-11x against a window median of 7.1-8.7x, as the FY2011 days keep p75 and p90 at
+  1,100-1,700x, so the BULL case's price is far above the price (Ratio B 0.00 on 27, at most 0.01) whatever BASE says.
+- The class therefore follows FY2011's $0.01 more than any signal: from 2012 the BEAR case prices at the 10th percentile (a 2010 or 2012
+  multiple) and the BULL case at the 75th (a 2011 one).
+
+Sensitivity (each call changed alone, the 150 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_kkr.py`):
+- **FY2011 ($0.01) excluded as distorted, its own days out of the window** (no rule allows it: no item is listed): **38 classes** (CHEAP to
+  RICH 34, CHEAP to FAIR 2, FAIR to CHEAP 2; 2012-02-10 to 2013-12-31) and 46 tiers: the largest call;
+- **every signal at its BEAR value:** 38 classes (CHEAP to FAIR 28, CHEAP to RICH 8, FAIR to RICH 2), no tier; **at its XBULL value:** 2
+  (FAIR to CHEAP);
+- **after-tax ENI per adjusted unit as the EPS:** 11 classes (CHEAP to FAIR, 2012-02-24 to 2013-12-31), no tier;
+- **the distribution as the trailing four declared:** 6 classes (CHEAP to FAIR, 2013-03-08 to 2013-04-19); **the fees history from 2010
+  only:** 5 (CHEAP to FAIR, 2012-02-24 to 2012-04-05); **no net unit change in BASE:** none.
+
+Judgement calls that could carry hindsight:
+- GAAP net income attributable per common unit as the EPS, ENI per adjusted unit unused as it removes recurring charges, and FY2011's $0.01
+  kept as a positive year (38 classes if excluded), by a builder who knows how the units traded;
+- the first date set by the first full year of per-unit EPS (2011-02-24), the Q4 2009 period and the pro forma figures unused;
+- the signals, chosen by a builder who knows 2011-2013: GAAP fees, AUM, fee related earnings, FPAUM and the fee related earnings margin
+  (rule T then sets the thresholds mechanically from two to four years of the prospectus, 2008's crisis in them);
+- the predecessor's fees years kept in the history (5 classes), the latest distribution times four (6 classes);
+- DURABLE on a "cyclical" that names the investment environment; the non-earnings 8-Ks read by their items and exhibits for guided numbers
+  only, the 10-Qs not read (the releases carry every figure a model reads).
+
+**Ready to extend.** The fact sheet's lists are in date order and hold every key the builder reads (`dividends`, `guides`, `splits`,
+`distributions`, `company_names`); the builder refuses a print field, a guide, a live theme the filings were not read for, a split,
+distribution or company name with no encoding and any date after 2013-12-31 (`LAST_BUILT`). A 2014-2017 batch starts with the Q4 2013
+release (2014-02-06) and the FY2013 10-K (2014-02-24), appended by a `gen_kkr_1417.py` that asserts this sheet unchanged; the KFN
+acquisition (pending at 2013-12-31) and the 2018 conversion to a corporation are a later range's to encode, and ECOMMERCE, STREAMING and
+ENERGY_TRANSITION become live there.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

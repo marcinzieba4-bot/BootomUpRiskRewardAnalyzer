@@ -4549,6 +4549,24 @@
     "term": "Protective Insurance Corporation",
     "first_seen": "2021-02-16",
     "note": "acquired by Progressive in 2021 (PGR 2008-2009): first in Progressive's filings 2021-02-16 (EDGAR full-text search under CIK 80661, from 2001)"
+   },
+   {
+    "term": "KKR Real Estate Finance Trust",
+    "first_seen": "2015-02-27",
+    "approx": true,
+    "note": "a KKR-sponsored real estate finance company (KKR 2008-2013): the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1404912 (from 2001): the FY2014 10-K, 0001047469-15-001418; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "KKR & Co. Inc.",
+    "first_seen": "2018-07-02",
+    "approx": true,
+    "note": "KKR's name after its conversion from a partnership to a corporation (KKR 2008-2013): the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1404912 (from 2001): the 8-K 0001140361-18-030821; not read beyond the search result; no model of any ticker dated before it contains it"
+   },
+   {
+    "term": "Global Atlantic",
+    "first_seen": "2020-07-10",
+    "approx": true,
+    "note": "the insurance company KKR agreed to acquire (KKR 2008-2013): the earliest file date on the first page of EDGAR full-text search results for filings under CIK 1404912 (from 2001): the 8-K 0001140361-20-015828 (accepted 17:25 ET, after the close); not read beyond the search result; no model of any ticker dated before it contains it"
    }
   ]
  }

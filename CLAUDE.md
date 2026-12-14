@@ -2806,5 +2806,27 @@ touching either directory.
   0; verbatim 397/397, controls 16/16 (0 earlier), leak scan 0, forward references 0, firewall 0 changes at 12 cutoffs; the live
   `pgr_signal_model.py` and any PGR profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026
   analyses, never inputs; the MA, C, FISV and KKR batches are separate (retro/README.md, "PGR").
+  KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2013-12-31 so far; 2008-01-04 to 2011-02-18 refused),
+  a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the AWK
+  gate-and-model machinery (`build_kkr.py`, `kkr_engine.py.tmpl`, `retro/generators/kkr/`); the common units first traded on the NYSE on
+  2010-07-15, the first day of Yahoo's KKR series (no split factor), and no KKR security traded on a U.S. exchange before: KKR Private Equity
+  Investors (KKR Guernsey, Euronext Amsterdam), KKR Financial Holdings (NYSE: KFN) and the private KKR funds are other issuers, never
+  substituted (the KMI and CTVA rule), so the gate refuses the 132 weekly dates before the listing and the 32 after it that have no full year
+  of earnings per common unit (the units date from the Transactions of 2009-10-01: the prospectus prints none, its pro forma figures unused,
+  and the 2009 period from October 1 is not a year), with their reasons (`staging/retrospective/KKR/GATE.md`); the Q4 2010 release
+  (2011-02-23, before the open) prints the first full year, so 150 dates are built from 2011-02-24. EPS is GAAP diluted net income
+  attributable to KKR & Co. L.P. per common unit (the series' largest call): economic net income per adjusted unit is before the KKR
+  Holdings noncontrolling interests and also removes the recurring non-cash equity-based charges and amortization, so it is unused (11
+  classes); no filing lists a one-off, so FY10 $1.62, FY11 $0.01 (lower investment appreciation, recurring marks; kept, the F 2009 and AAPL
+  FY2003 near-zero precedent) and FY12 $2.21 stand, FY2011's days at 990-1,900x in the window (excluded instead, 38 classes and 46 tiers);
+  no guide in any filing ("we do not intend to provide earnings guidance"), so the last full year's EPS stands and BASE is the latest
+  quarter's GAAP fees growth plus the net unit change (KKR Holdings exchanges read as dilution); signals GAAP fees, AUM, fee related
+  earnings and FPAUM growth and the fee related earnings margin change, rule T over the listing prospectus's 2006-2009 changes; DURABLE
+  (each vintage's one "cyclical" is the investment environment's), OFFSHORE and CLOUD out of scope; distributions the latest declared
+  quarter times four; the KFN acquisition (agreed 2013-12-17) pending, text only; "KKR Real Estate Finance Trust", "KKR & Co. Inc." and
+  "Global Atlantic" join the anachronism list; CHEAP 97, RICH 51, FAIR 2 of 150 dates; the signals at BEAR move 38 classes; verbatim
+  188/188, controls 35/35, leak scan 0, forward references 0, self-text 0 misses, firewall 0 changes at 13 cutoffs; the live
+  `kkr_signal_model.py` and any KKR profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026
+  analyses, never inputs (retro/README.md, "KKR").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

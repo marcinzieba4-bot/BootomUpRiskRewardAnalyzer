@@ -1,0 +1,151 @@
+
+════════════════════════════════════════════════════════════════════════
+  KKR  ·  KKR & Co. L.P.  ·  $15.05  ·  RETROSPECTIVE as of 2012-10-19
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.43  [OVERVALUED]
+  Point-in-time: 5 sources, latest published 2012-10-19; latest print Q2 2012 (2012-07-27)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2012E revenues, USD bn  →  FY2014E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Reportable segment           FY2012E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Private Markets           $   0.467  $ 0.467  $ 0.428    +0.000    -0.039
+    segment fees of FY2011
+  Public Markets            $   0.095  $ 0.095  $ 0.087    +0.000    -0.008
+    segment fees of FY2011
+  Capital Markets and Prin  $   0.129  $ 0.129  $ 0.118    +0.000    -0.011
+    segment fees of FY2011
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $   0.691  $ 0.691  $ 0.633    +0.000    -0.058
+  FY2012E = FY11 fees $0.724B × (1 − 4.5%: no FY12 revenue guide in numbers, Q2 2012 GAAP fees, applied to the year); split pro rata to FY2011 segment total fees (KK16)
+  Q2 2012 (2012-07-27): fees $0.112B -4.5%; AUM $61.5B -0.7%, FPAUM +1.6%;
+  fee related earnings -8.4%, margin 37.02% of segment fees (-188.5bp); EPS $0.58 vs $0.18 (GAAP diluted net income attributable to KKR & Co. L.P. per common unit)
+  Activity: fees (GAAP) $112.4M vs $117.6M; segment total fees $188.5M vs $195.7M; fee related earnings $69.8M vs $76.1M; net income attributable to KKR & Co. L.P. $146.3M vs $39.6M; AUM $61.5B vs $61.9B
+  FY12: no revenue, EPS or margin guide in numbers (BASE takes Q2 2012 GAAP fees growth): 'Our earnings and cash flow are highly variable due to the nature of our business and we do not intend to provide earnings guidance, each of which may cause the value of interests in our business to be volatile.'
+
+  FY2012E EPS check:  $0.691B × 0.3% attributable × (1−0.0%) ÷ 0.253B  =  $0.01  (FY2012E: no EPS guide, FY11's $0.01 (GAAP $0.01) stands)
+  FY2014E BEAR check: $0.691B × 0.3% ÷ 0.291B  =  $0.01  (scenario $0.00)
+  FY2014E BULL check: $0.633B × 0.7% ÷ 0.291B  =  $0.01  (scenario $0.01)
+  Every 1pp of attributable margin ≈ $0.03 EPS ≈ $38/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Fees growth (GAAP)                -204.0%  ≥-73.0%   ≥59.0%  ≥110.0%     -4.5%  ◦ BASE  ██░░
+  AUM growth                         -17.0%   ≥-9.0%   ≥-1.0%    ≥8.0%     -0.7%  ▲ BULL  ███░
+  Fee related earnings growth       -107.0%  ≥-58.0%  ≥-10.0%   ≥39.0%     -8.4%  ▲ BULL  ███░
+  FPAUM growth                        -7.0%   ≥-1.0%    ≥4.0%    ≥9.0%     +1.6%  ◦ BASE  ██░░
+  Fee related earnings margin chg   -3530.0bp  ≥-2080.0bp  ≥-630.0bp  ≥830.0bp  -188.5bp  ▲ BULL  ███░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $15 + 15% hurdle)
+  SCA adjustment:    -0.08  ·  EPP-distance adj -0.10  →  Adj composite 2.32  →  Gap -1.43  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY11 fees +66.2%; Q2 AUM $61.5B (-0.7%), fee related earnings margin 37.0% of segment fees  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 1505.0x FY12E vs a 1371.0x 2.3-yr median (76th percentile of its own range)  (-0.43 × 25%  =  -0.107)
+    -  Growth vs own history: no FY12 revenue guide in numbers, Q2 2012 GAAP fees -4.5% vs a 36.1% 4-yr median  (-0.50 × 20%  =  -0.100)
+    +  distribution $0.52 a year at the latest declared rate; the earnings and distributions vary with realizations  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Fees growth (GAAP)                   -4.5%   -204.0%  -199.5%  Deal and fund-raising activity dries up
+  AUM growth                           -0.7%    -17.0%  -16.3%  Portfolio marks fall and distribution…
+  Fee related earnings growth          -8.4%   -107.0%  -98.6%  Transaction fees vanish while costs stay
+  FPAUM growth                         +1.6%     -7.0%   -8.6%  Fee-paying capital shrinks: realizati…
+  Fee related earnings margin chg   -188.5bp  -3530.0bp  -3341.5bp  Compensation and expansion outrun fees
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers an al…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$4  (model)  /  $0 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: fees growth went from -49.8% (Q1 2012) to -4.5% (Q2 2012);
+  the bear case needs AUM (-0.7% now) and the fee related earnings
+  margin (-188bp now) to give way as well. Carried interest and principal investments are marked to
+  market every quarter, so GAAP earnings swing with the portfolio.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.01  (FY2012E: no EPS guide, FY11's $0.01 (GAAP $0.01) stands)
+  Min viable P/E at panic:          992x  [median of calendar-year P/E lows: 2010 5.4x, 2011 992.0x, 2012 1110.0x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $10/share
+  Current $15 vs Updated EPP $10:  +52%  ⚠ far above floor — large drawdown room
+  Bear $0 vs Updated EPP $10:  -100%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Fees growth (GAAP)                         -73.0      -68.5   BASE floor (vs -4 now)
+  AUM growth                                  -9.0       -8.3   BASE floor (vs -1 now)
+  Fee related earnings growth                -58.0      -49.6   BASE floor (vs -8 now)
+  FPAUM growth                                -1.0       -2.6   BASE floor (vs +2 now)
+  Fee related earnings margin chg          -2080.0    -1891.5   BASE floor (vs -188 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.01 × (1+0.0%)² = $0.01
+  At 1371x P/E (conservative):  $14/share
+  + Cumul. dividends (2yr):  +$1.07/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $14  (▼1 from $15)
+  Conservative total return:  -2% over 2yr  = -1%/yr
+
+  At 1505.0x the multiple is already near its 1371x median, so the conservative
+  case is a growth question: breakeven at 1371x needs FY2014E EPS of $0.01,
+  i.e. 1.0%/yr — the business, not the multiple, carries the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $11.01  –  $15.68  (at 87th pct of range)
+  Annual dividend:      $0.52/share  (yield 3.5%)
+  Realized vol (1yr):   36% annualized
+  Beta vs broad market: 1.60
+  1-sigma range (1yr):  $10  –  $20  ($15 ± 36%)
+  2-sigma range (1yr):  $4  –  $26
+  ────────────────────────────────────────────────────────────
+  Bear $0 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  An alternative asset manager with a 1.6 beta: the stock is +36% off its November
+  low while fees growth went from -49.8% (Q1 2012) to -4.5% (Q2 2012).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.00   6.6x  $      0     9.3%      1.2%    +8.0pp  EPS -99.4%/yr (worst year FY10-FY11, capped at 0%); P/E to its 10th pct
+  BASE        0.01  1371.0x  $     14    32.4%      4.3%   +28.1pp  EPS -11.9%/yr (Q2 fees + margin + buyback); P/E at its 2.3-yr median
+  BULL        0.01  1501.0x  $     15    49.1%     15.0%   +34.1pp  EPS -11.9%/yr (FY10-FY11 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.01  1692.0x  $     17     9.3%     79.5%   -70.2pp  EPS -11.9%/yr (no 2-yr run in FY10-FY11: BULL's rate); P/E at its 90th pct
+
+  Proxy EV (2yr): $13  /  Market EV: $16  /  Current: $15
+  Conservative EV (2yr, ④): $14 + $1.07 divs = $15 total value
+  Downside (→ Bear $0): 100.0%   Upside (→ Bull $15): -0.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $15 the market needs $20 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 2.32: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx     +52%    -1.43  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     7.72x     +52%    -1.43  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +52%    -1.48  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx     +52%    -1.43  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx     +52%    -1.43  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx     +52%    -1.13  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx     +51%    -1.43  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx     +52%    -1.43  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) the Q3 2012 earnings release — the next read on fees (-4.5% now) and AUM (-0.7% now)
+  (2) Fee related earnings — -8.4% and a margin move of -188.5bp in Q2 2012: transaction fees, fund-raising and compensation
+  (3) The FY12 outlook — no FY12 revenue guide in numbers, Q2 2012 GAAP fees
+  (4) Fee-paying capital — FPAUM +1.6% and AUM -0.7% in Q2 2012: fund-raising against realizations
+  (5) Capital return at 1505x — a $0.52 distribution a year at the latest rate; no unit repurchases; KKR Holdings exchanges and equity awards add common units, which reach BASE through the diluted count: management's own read of the multiple
+  ✕ AVOID  |  EPP floor $10  |  ADD below ~$12  |  TRIM above $15
+════════════════════════════════════════════════════════════════════════
+
