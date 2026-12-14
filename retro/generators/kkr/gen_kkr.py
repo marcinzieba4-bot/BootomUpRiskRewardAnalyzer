@@ -337,8 +337,8 @@ ADDS = [("0001104659-10-049434", "a senior notes offering of KKR Group Finance C
         ("0001104659-11-014171", "a director's appointment (Items 5.02, 7.01): no figure"),
         ("0001157523-11-004417", "a director's appointment (Items 5.02, 7.01): no figure"),
         ("0001104659-12-008211", "a correction of the Q4 2011 distribution's record date (Item 8.01): the $0.32 rate unchanged"),
-        ("0001157523-12-003353", "the agreement to acquire Prisma Capital Partners (Item 7.01): a pending deal, text until it closed "
-                                 "(2012-10-01); Prisma is in the figures from the Q4 2012 release as published"),
+        ("0001157523-12-003353", "the agreement to acquire Prisma Capital Partners (Item 7.01): a pending deal, text only; once closed, "
+                                 "Prisma is in the figures as published"),
         ("0001157523-12-003365", "a portfolio company's transaction (Alliance Boots and Walgreens, Item 7.01): no KKR figure"),
         ("0001104659-12-066565", "the completion of the Prisma acquisition (Item 7.01): no guided figure"),
         ("0001104659-13-004165", "a strategic partnership with Nephila Capital (Item 7.01): no figure"),
@@ -348,7 +348,7 @@ ADDS = [("0001104659-10-049434", "a senior notes offering of KKR Group Finance C
         ("0001104659-13-076233", "the agreement to acquire Avoca Capital for up to 5.0 million common units (Items 3.02, 7.01): a pending "
                                  "deal, text only"),
         ("0001104659-13-090591", "the agreement to acquire KKR Financial Holdings LLC (NYSE: KFN) in an all-equity transaction (Items "
-                                 "1.01, 7.01): a pending deal at 2013-12-31, text only; KFN's prices and history are never substituted")]
+                                 "1.01, 7.01): a pending deal, text only; KFN's prices and history are never substituted")]
 adds_nothing = []
 for acc, why in ADDS:
     d, filed = published(acc)
