@@ -2896,7 +2896,7 @@ touching either directory.
   each 10-K's words (`theme_reads`, text only), ENERGY_TRANSITION in scope but off the watch list on climate words naming physical risk
   only; CHEAP 142, FAIR 50, RICH 17 of 209 dates; verbatim 224/224, controls 49/49, firewall 0 changes at 11 cutoffs; built in a new
   session without opening the 2011-2017 outcomes or findings (retro/README.md, "KKR 2018-2021").
-  MA (MasterCard Incorporated, NYSE: MA, CIK 1141391), the seventy-third ticker, sits in `staging/retrospective/MA` (2008-01-04 to 2021-12-31 so far),
+  MA (MasterCard Incorporated, NYSE: MA, CIK 1141391), the seventy-third ticker, sits in `staging/retrospective/MA` (2008-01-04 to 2026-12-11),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the V machinery (`build_ma.py`,
   `ma_engine.py.tmpl`, `retro/generators/ma/`) with a calendar fiscal year; prices as traded (Yahoo's 2014-01-22 ten-for-one split undone,
   the builder refusing any split fact until encoded); EPS is diluted EPS on the shares as reclassified at the 2006 IPO, each year from the
@@ -2962,7 +2962,21 @@ touching either directory.
   sentence (`crypto_quote`, the V encoding, no factor pair: no own offering named); RICH 206, FAIR 2, CHEAP 1 of 209 dates (the
   non-RICH all in March-April 2020); a five-year window moves 18 classes, FY2017-FY2018 at GAAP 5; a first-draft text leak (the 2019
   methodology change and the EC fine in the FY2017 vintage's note) was flagged by `retro_tool run`'s year warning and fixed before any
-  outcome; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "MA 2018-2021").
+  outcome; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "MA 2018-2021"). From 2022 (a full-data batch,
+  `gen_ma_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted unchanged; MA's last range): 258 dates, 2022-01-07 to
+  2026-12-11 (the last complete week before the 2026-12-14 build), none refused, no Yahoo factor; the FY2021-FY2025 10-Ks reserve Item 6,
+  so three statement years per vintage, the rest carried (no restatement); GAAP every year (FY21 $8.76 to FY25 $16.52; the non-GAAP
+  figures still remove the recurring equity-investment marks; no year near the one-off tests), FY2017-FY2018 keeping the company's
+  figures (BEAR -19.8%/yr on every date); no outlook in any filing (`outlook_elsewhere`; the 2025-2027 objectives multi-year words);
+  new: from the FY2022 10-K no filing reports gross revenue or rebates (net revenue by payment network and value-added services), so Q4
+  2022's quarter comes from the 8-K of 2023-02-14's historical presentation (`gross_later`) and from the Q1 2023 print the net-to-gross
+  signal is n/r on every date (`gross_note`, through `ma3_engine.py.tmpl`, `nr3_engine`); dividends $0.49 to $0.87 from the 10-Ks;
+  DURABLE; GENAI (Mastercard's own AI) and GLP1 out of scope on each 10-K's words (`theme_words`), CRYPTO on the watch list with the
+  factor pair that nets to zero from the FY2021 10-K, which names Mastercard's own crypto programs (`crypto_own_quote`, the V encoding);
+  RICH 157, FAIR 56, CHEAP 45 of 258 dates; a five-year window moves 151 classes, the signals at BEAR 90, FY2017-FY2018 at GAAP 51, the
+  non-GAAP figures from FY2019 38, the n/r signal at its extremes 6-8; verbatim 464/464, controls 35/35 and 27 more (0 earlier), leak scan
+  0, forward references 0, firewall 0 changes at 29 cutoffs; built in a new session without opening the 2008-2021 outcomes or findings
+  (retro/README.md, "MA 2022-2026").
   C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the WFC bank machinery
   (`build_c.py`, `c_engine.py.tmpl`, `retro/generators/c/`); C is the series key, matched as such, never as a bare letter; Yahoo's series is
