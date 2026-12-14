@@ -98,7 +98,7 @@ V["the distribution as the trailing four declared (or as many as declared) inste
 f = copy.deepcopy(facts0)
 for v in f["history_vintages"]:
     v["periods"] = {y: p for y, p in v["periods"].items() if int(y) >= 2010}
-V["fees history from 2010 only (no pre-listing years)"] = (f, engine0, None)
+V["fees history from 2010 only (no pre-listing years)"] = (f, engine0, "nocheck")
 
 
 def ex2011(orig):
@@ -112,15 +112,17 @@ def ex2011(orig):
 
 
 V["FY2011 ($0.01) excluded as distorted, its own days out of the window (no rule allows it: no item is listed)"] = (facts0, engine0, ex2011)
-orig = B.compose
+orig, orig_check = B.compose, B.check_rule_t_values
 for name, (ff, e, patch) in V.items():
-    if patch:
+    if patch == "nocheck":       # rule T's own inputs are the prospectus's years, removed here: its self-check is skipped
+        B.check_rule_t_values = lambda f: None
+    elif patch:
         B.compose = patch(orig)
     try:
         n, nt, mv, span = diff(base, classify_all(ff, e, "v"))
     except AssertionError as ex:
         print(f"{name}: not buildable ({ex})", flush=True)
-        B.compose = orig
+        B.compose, B.check_rule_t_values = orig, orig_check
         continue
-    B.compose = orig
+    B.compose, B.check_rule_t_values = orig, orig_check
     print(f"{name}: {n} classes {mv}{f' ({span[0]} .. {span[1]})' if span else ''}, {nt} tiers", flush=True)
