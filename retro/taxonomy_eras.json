@@ -4529,6 +4529,26 @@
     "first_seen": "2025-02-18",
     "approx": true,
     "note": "a Vulcan Materials name (VMC 2008-2009): the earliest of the 12 hits of EDGAR full-text search under CIK 1396009 (from 2001); no model of any ticker contains it"
+   },
+   {
+    "term": "Name Your Price",
+    "first_seen": "2008-08-07",
+    "note": "a Progressive name (PGR 2008-2009): its auto quoting tool, first in its filings in the Q2 2008 10-Q (filed 2008-08-07; EDGAR full-text search under CIK 80661, from 2001); no model of any ticker contains it"
+   },
+   {
+    "term": "Progressive Home Advantage",
+    "first_seen": "2009-02-25",
+    "note": "a Progressive name (PGR 2008-2009): its homeowners program, first in its filings in the FY2008 10-K (EDGAR full-text search under CIK 80661, from 2001)"
+   },
+   {
+    "term": "American Strategic Insurance",
+    "first_seen": "2012-08-02",
+    "note": "a later Progressive subsidiary (PGR 2008-2009): first in Progressive's filings in the Q2 2012 10-Q (EDGAR full-text search under CIK 80661, from 2001)"
+   },
+   {
+    "term": "Protective Insurance Corporation",
+    "first_seen": "2021-02-16",
+    "note": "acquired by Progressive in 2021 (PGR 2008-2009): first in Progressive's filings 2021-02-16 (EDGAR full-text search under CIK 80661, from 2001)"
    }
   ]
  }
