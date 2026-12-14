@@ -208,7 +208,7 @@ vintages = [{"source": "KK0", "published": SOURCES["KK0"]["published"], "kind": 
                            "entities for which there was no single holding entity' (the prospectus's pro forma net "
                            "income per common unit is unused, the CTVA and CHTR rule)"),
              "revenue_note": "fees, the first line of the statement of operations (selected historical data, 2005-2009)",
-             "shares_note": "no common unit count for any year",
+             "shares_note": "diluted weighted average common units (none before the Transactions; a Q4 release's year adds its own)",
              "durability_quotes": vintage_words(ppro, "funds"),
              "no_cyclical": ("the prospectus uses 'cyclical' once, for the environments of its investment record ('" + dq_cyc + "'), "
                              "not for its business (asserted)")}]

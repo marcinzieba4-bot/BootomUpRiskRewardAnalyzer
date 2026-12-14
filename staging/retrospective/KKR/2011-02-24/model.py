@@ -82,7 +82,7 @@ REF_LOW_LABEL   = 'July'
 # ── FACTS: company history (KK0, vintage 2010-07-07, FY10 from KK12 (2011-02-23)) ──
 EPS_NORM      = {2010: 1.62}   # no earnings per common unit for any year: 'Historically, KKR's business was conducted through multiple entities for which there was no single holding entity' (the prospectus's pro forma net income per common unit is unused, the CTVA and CHTR rule); FY2010 GAAP $1.62; extended, FY10 from KK12 (2011-02-23)
 REVENUE_HIST  = {2005: 0.2329, 2006: 0.4103, 2007: 0.8623, 2008: 0.2352, 2009: 0.3313, 2010: 0.4354}   # fees, USD bn; fees, the first line of the statement of operations (selected historical data, 2005-2009), every year the vintage prints
-SHARES_HIST   = {2010: 206.039}   # no common unit count for any year, millions
+SHARES_HIST   = {2010: 206.039}   # diluted weighted average common units (none before the Transactions; a Q4 release's year adds its own), millions
 FY_E, FY_E_S, FY_H, FY_PREV = 'FY2011E', 'FY11E', 'FY2013E', 'FY10'
 PREV_FY_MARGIN = 76.52   # FY10 net income attributable to KKR & Co. L.P. on fees, % (no margin guide: unused)
 CHECK_PRETAX_MARGIN = 76.52   # FY10's net income attributable to KKR & Co. L.P. on fees, the last year in the EPS history

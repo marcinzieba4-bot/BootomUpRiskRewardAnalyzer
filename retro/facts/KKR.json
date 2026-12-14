@@ -205,7 +205,7 @@
    },
    "eps_basis": "no earnings per common unit for any year: 'Historically, KKR's business was conducted through multiple entities for which there was no single holding entity' (the prospectus's pro forma net income per common unit is unused, the CTVA and CHTR rule)",
    "revenue_note": "fees, the first line of the statement of operations (selected historical data, 2005-2009)",
-   "shares_note": "no common unit count for any year",
+   "shares_note": "diluted weighted average common units (none before the Transactions; a Q4 release's year adds its own)",
    "durability_quotes": [
     "Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.",
     "Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds and other investment vehicles and our principal assets and the fees earned from our funds.",
