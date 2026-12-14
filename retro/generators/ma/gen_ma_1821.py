@@ -428,7 +428,7 @@ def main():
             g9, g90, g9row = gross_check[yr]
             gross_later = {"published": TENK[yr - 2017][2], "source": S[f"k{yr % 100:02d}"], "gross_m": ky[0] - g9,
                            "gross_prior_m": ky[1] - g90, "rows": [ky_ln, g9row],
-                           "note": (f"gross revenue ${ky[0] - g9:,.0f}M vs ${ky[1] - g90:,.0f}M: the FY{yr} 10-K's year (${ky[0]:,.0f}M vs "
+                           "note": (f"gross revenue: the FY{yr} 10-K's year (${ky[0]:,.0f}M vs "
                                     f"${ky[1]:,.0f}M) less the Q3 {yr} 10-Q's nine months (${g9:,.0f}M vs ${g90:,.0f}M), from the 10-K's "
                                     "date (the 2016 gross_later encoding)")}
             prev_q4 = next((p for p in prints if p["quarter"] == f"Q4 {yr - 1}"), old_prints.get(f"Q4 {yr - 1}"))

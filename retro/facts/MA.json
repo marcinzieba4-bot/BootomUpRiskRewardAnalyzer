@@ -6872,7 +6872,7 @@
      "Gross revenue | 18,345 | 15,553 | 13,647 | 18% | 14%",
      "Gross revenue | 4,868 | 4,105 | 19% | 13,315 | 11,427 | 17%"
     ],
-    "note": "gross revenue $5,030M vs $4,126M: the FY2017 10-K's year ($18,345M vs $15,553M) less the Q3 2017 10-Q's nine months ($13,315M vs $11,427M), from the 10-K's date (the 2016 gross_later encoding)"
+    "note": "gross revenue: the FY2017 10-K's year ($18,345M vs $15,553M) less the Q3 2017 10-Q's nine months ($13,315M vs $11,427M), from the 10-K's date (the 2016 gross_later encoding)"
    },
    "fy_actual": {
     "fy": 2017,
@@ -7216,7 +7216,7 @@
      "Gross revenue | 21,831 | 18,345 | 15,553 | 19% | 18%",
      "Gross revenue | 5,633 | 4,868 | 16% | 16,053 | 13,315 | 21%"
     ],
-    "note": "gross revenue $5,778M vs $5,030M: the FY2018 10-K's year ($21,831M vs $18,345M) less the Q3 2018 10-Q's nine months ($16,053M vs $13,315M), from the 10-K's date (the 2016 gross_later encoding)"
+    "note": "gross revenue: the FY2018 10-K's year ($21,831M vs $18,345M) less the Q3 2018 10-Q's nine months ($16,053M vs $13,315M), from the 10-K's date (the 2016 gross_later encoding)"
    },
    "fy_actual": {
     "fy": 2018,
@@ -7564,7 +7564,7 @@
      "Gross revenue | 24,980 | 21,831 | 18,345 | 14% | 19%",
      "Gross revenue | 6,557 | 5,633 | 18,258 | 16,053"
     ],
-    "note": "gross revenue $6,722M vs $5,778M: the FY2019 10-K's year ($24,980M vs $21,831M) less the Q3 2019 10-Q's nine months ($18,258M vs $16,053M), from the 10-K's date (the 2016 gross_later encoding)"
+    "note": "gross revenue: the FY2019 10-K's year ($24,980M vs $21,831M) less the Q3 2019 10-Q's nine months ($18,258M vs $16,053M), from the 10-K's date (the 2016 gross_later encoding)"
    },
    "fy_actual": {
     "fy": 2019,
@@ -7912,7 +7912,7 @@
      "Gross revenue | 23,616 | 24,980 | 21,831 | (5)% | 14%",
      "Gross revenue | 5,935 | 6,557 | 17,190 | 18,258"
     ],
-    "note": "gross revenue $6,426M vs $6,722M: the FY2020 10-K's year ($23,616M vs $24,980M) less the Q3 2020 10-Q's nine months ($17,190M vs $18,258M), from the 10-K's date (the 2016 gross_later encoding)"
+    "note": "gross revenue: the FY2020 10-K's year ($23,616M vs $24,980M) less the Q3 2020 10-Q's nine months ($17,190M vs $18,258M), from the 10-K's date (the 2016 gross_later encoding)"
    },
    "fy_actual": {
     "fy": 2020,

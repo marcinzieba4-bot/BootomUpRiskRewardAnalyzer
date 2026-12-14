@@ -357,7 +357,9 @@ absurd full-year actuals for the year after the latest vintage before CUTOFF, pl
 a later Q4 print with absurd actuals for the year after, a later vintage with every text and figure the models quote planted, a planted
 listing, window start and kind, an excluded year and the excluded early years readmitted; the generic guide, dividend and listing;
 from MA 2014-2017 a planted restatement of every year's net revenue, a planted pointer to slides on the website, a later 10-K's planted
-gross revenue on the latest real print, a later name and the later vintage's planted theme words). Run
+gross revenue on the latest real print, a later name and the later vintage's planted theme words; from MA 2018-2021 a later
+next-quarter guide, as a range and as words, for every quarter guided before CUTOFF, and the later vintage's planted EV and CRYPTO words
+with a planted own crypto offering). Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -2688,6 +2690,19 @@ try:
                                "rows": ["PLANTED"], "note": "PLANTED"}
         f["company_names"].append({"published": later, "source": last["source"], "name": "PLANTED", "quote": "PLANTED"})
         v["theme_words"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        # (MA 2018-2021) the later vintage's planted EV words and CRYPTO words with a planted own offering (a factor pair), the planted
+        # print on the GAAP basis, and a later next-quarter guide for every quarter guided before CUTOFF and the quarter after the
+        # planted print, as a planted range and as planted words (the latest guide for a quarter wins)
+        v["theme_words"]["EV"] = "PLANTED"
+        v.update(crypto_quote="PLANTED", crypto_own_quote="PLANTED", crypto_note="PLANTED", why_tail_builder=True)
+        last["eps_basis"] = "GAAP"
+        for q in sorted({g["quarter"] for g in f["guides"] if "quarter" in g and g["published"] < cutoff} | {"Q2 2099"}):
+            f["guides"].append({"published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "fy": int(q[3:]),
+                                "q_rev_growth": [-99.0, -98.0], "basis": "PLANTED", "quote": "PLANTED", "gaap_words": "PLANTED",
+                                "fy_words": "PLANTED", "rows": ["PLANTED"], "note": "PLANTED"})
+            f["guides"].append({"published": later, "source": last["source"], "doc": "PLANTED", "quarter": q, "fy": int(q[3:]),
+                                "q_rev_growth": None, "basis": "PLANTED", "quote": "PLANTED", "words": "PLANTED",
+                                "withdrawn_fy": "PLANTED", "rows": ["PLANTED"], "note": "PLANTED"})
     if TICKER == "SPGI":   # absurd full-year actuals on the planted print, for the year after the latest vintage before CUTOFF, a later
                            # guide in the growth form only (so the latest EPS guide is a growth guide on a planted base), and a later
                            # vintage whose every text and figure the models quote is planted (SPGI 2008-2009)
