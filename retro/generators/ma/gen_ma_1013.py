@@ -376,8 +376,8 @@ def main():
             stated = float(re.findall(r"([\d.]+)%", s2)[-2 if q == "Q4 2012" else 0])
             assert round(pct(b0, b1), 0 if q == "Q4 2012" else 1) == stated, (q, b0, b1, stated)
             g_rows = [s, s2]
-            g_txt = (f"gross revenues ${gross_m:,.0f}M vs ${gross_prior_m:,.0f}M: net revenues plus the rebates and incentives of the "
-                     f"presentation's revenue chart (${b1:,.0f}M vs ${b0:,.0f}M)")
+            g_txt = (f"gross revenues: net revenues ${rv[0] / unit:,.0f}M plus rebates and incentives ${b1:,.0f}M (the presentation's "
+                     f"revenue chart), against ${rv[1] / unit:,.0f}M plus ${b0:,.0f}M a year earlier")
             gross_src, gross_pub = S["r" + q], pub
             if q == "Q4 2010":
                 adj = sl.quote("Gross Revenue 1,816 n/a 1,873 13.5")
@@ -464,11 +464,11 @@ def main():
                   "normalization_note": (f"FY{yr % 100:02d} ${fe:.2f}" + (", the company's figure excluding special items (GAAP "
                                          f"{fmt(eg[2])})" if fe != eg[2] else " (GAAP; no special item)") + f", from the Q4 {yr} release until the FY{yr} 10-K"),
                   "op_margin": r2((fop + fsp) / frev * 100),
-                  "op_margin_note": (f"FY{yr % 100:02d} operating income" + (" excluding special items" if fsp else "")
-                                     + f" ${fop + fsp:,.1f}M over net revenues ${frev:,.1f}M (the Q4 release)"),
+                  "op_margin_note": (f"FY{yr % 100:02d} operating income ${fop:,.1f}M" + (f" plus the ${fsp:,.1f}M special item" if fsp else "")
+                                     + f" over net revenues ${frev:,.1f}M (the Q4 release)"),
                   "pretax_margin": r2(pre / frev * 100),
-                  "pretax_margin_note": (f"FY{yr % 100:02d} income before income taxes excluding special items ${pre:,.0f}M / net revenues "
-                                         f"${frev:,.0f}M (the Q4 release's statement or reconciliation)"),
+                  "pretax_margin_note": (f"FY{yr % 100:02d} income before income taxes excluding special items ${pre:,.0f}M over net "
+                                         "revenues (the Q4 release's statement or reconciliation)"),
                   "net_to_gross": r2(frev / gy * 100), "sales_growth": r1(pct(ys[3], ys[2])), "tax_rate": round(tax / pre, 4),
                   "tax_note": f"FY{yr % 100:02d} tax on income excluding special items",
                   "groups": [["Gross revenues", round(gy / 1000, 3), r1(pct(gy0, gy))],
