@@ -123,6 +123,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2026-11-28 VMC          # VMC 2022-2026: also later readings of the 2022-2023 themes (GENAI, GLP1)
     python3 retro/tools/firewall.py 2026-11-28 ETR          # ETR 2022-2026: also planted GENAI and GLP1 readings and a later print with no merchant price (n/r)
     python3 retro/tools/firewall.py 2010-01-01 PGR          # the PGR series (The Progressive Corporation) in staging/retrospective (retro/README.md, "PGR")
+    python3 retro/tools/firewall.py 2026-12-12 PGR          # PGR 2022-2026: also planted GENAI and GLP1 readings
     python3 retro/tools/firewall.py 2010-01-01 MA           # the MA series (MasterCard Incorporated) in staging/retrospective (retro/README.md, "MA")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
@@ -2824,8 +2825,9 @@ try:
                  groups=[["PLANTED", 1, -99]], groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02",
                  kind="CYCLICAL")
         v.update(cloud_quote="PLANTED", cloud_doc="PLANTED")   # (PGR 2010-2013) the 10-K's cloud words the 'why' quotes
-        v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")}   # (PGR 2014-2017,
-                                                                                    # EV and CRYPTO from 2018-2021) the 10-K's theme readings
+        v["theme_reads"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")}
+                                                                                    # (PGR 2014-2017, EV and CRYPTO from 2018-2021, GENAI
+                                                                                    # and GLP1 from 2022-2026) the 10-K's theme readings
     if TICKER == "UNH":    # absurd full-year actuals on the planted print for the year after the latest vintage (or Q4 print) before
                            # CUTOFF, a later Q4 print whose full-year actuals exclude its own year, a later restatement of the last print
                            # before CUTOFF (the 'restated' 10-Q field), later guides with a derived margin (from a point and, UNH

@@ -2,7 +2,9 @@
 """HINDSIGHT. Tables for staging/retrospective/PGR/FINDINGS.md from outcome.json (labels, never inputs): 2-year returns by
 class and legacy tier, by current-FY EPS and by latest print, per year, plus 3-year and drawdown lines.
 
-    python3 retro/generators/vmc/findings_tables.py 2008,2009
+    python3 retro/generators/pgr/findings_tables.py 2008,2009
+
+(PGR 2022-2026) Dates with a 1-year horizon but no 2-year one get a 1-year table (by class, current year and latest print).
 
 Run it only after the batch's build, validation outputs, README section and firewall result are committed and pushed, and
 `retro_tool.py outcome` has written the outcomes (retro/README.md, "Adding dates"). Nothing it prints may feed a fact sheet,
@@ -18,6 +20,7 @@ import sys
 REPO = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 rows = []
 pending = []
+one = []
 for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospective", "PGR", "20*")) if os.path.basename(x)[:4] in sys.argv[1].split(",")):
     a = json.load(open(os.path.join(d, "analysis.json")))
     if not os.path.exists(os.path.join(d, "outcome.json")):     # (NEM 2022-2026) the newest date: no outcome yet
@@ -35,6 +38,11 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     h2, h3 = o["horizons"].get("2y"), o["horizons"].get("3y")
     if not h2 or o.get("within_2y") is None or o.get("call_check_2y") is None:   # (NEE 2022-2026) no 2-year horizon yet: left out
         pending.append(a["as_of"])
+        h1 = o["horizons"].get("1y")
+        if h1:   # (PGR 2022-2026) a 1-year horizon only: kept for the 1-year table
+            one.append(dict(date=a["as_of"], cls=a["classification"]["price_state"], tier=a["legacy_signal_short"],
+                            fy=f"{fyl[:2]}{fyl[4:]} ${now} ({src})", lq=lq, r1=h1["total_return_pct"], x1=h1["excess_pct"],
+                            hu1=h1["hurdle_pct"]))
         continue
     rows.append(dict(date=a["as_of"], price=a["price"], cls=a["classification"]["price_state"], tier=a["legacy_signal_short"],
                      fy=f"{fyl[:2]}{fyl[4:]} ${now} ({src})", lq=lq,
@@ -79,3 +87,16 @@ print("drift", {json.dumps(r["drift"], sort_keys=True)[:160] for r in rows})
 for r in rows:
     print(r["date"], r["price"], r["fy"], r["lq"], r["r2"], r["x2"], r["hu2"], r["r3"], r["avg"], r["dd"], r["hit"], r["land"])
 print("no 2-year horizon yet:", len(pending), pending[:1], pending[-1:])
+if one:
+    print(f"\n## 1-year returns where no 2-year horizon has elapsed ({len(one)} dates, {one[0]['date']} to {one[-1]['date']})\n")
+    print("| Group | Dates | Median 1-yr total return | Range | Cleared 15% hurdle | Beat SPY |")
+    print("|---|---|---|---|---|---|")
+    for key in ("cls", "fy", "lq"):
+        groups = {}
+        for r in one:
+            k = f"class {r['cls']}, legacy tier {r['tier']}" if key == "cls" else (r[key] if key == "fy" else f"latest print {r[key]}")
+            groups.setdefault(k, []).append(r)
+        for k, g in groups.items():
+            print(f"| {k} ({g[0]['date']} to {g[-1]['date']}) | {len(g)} | {statistics.median_high([r['r1'] for r in g]):+.1f}% | "
+                  f"{min(r['r1'] for r in g):+.1f}% to {max(r['r1'] for r in g):+.1f}% | {sum(r['r1'] >= r['hu1'] for r in g)} | "
+                  f"{sum(r['x1'] > 0 for r in g)} |")
