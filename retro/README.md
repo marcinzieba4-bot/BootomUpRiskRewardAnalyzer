@@ -56445,7 +56445,7 @@ Controls and checks (before any outcome):
   47 facts; `selftext.py` 6 misses in 775 tokens, each a derived quarter's total revenues (as in 2008-2017).
 - **Firewall:** `firewall.py` at the 16 print dates, the four 10-K dates, the two dividend filings that are no print (2019-03-13,
   2019-12-11), the two theme live dates (2020-01-01, 2020-10-21) and 2022-01-01, 25 cutoffs, run one at a time after the build and
-  validation outputs were committed, before any outcome: 0 files changed and 0 models with planted text at every cutoff (523 to 732 dates each, the 2008-2017
+  validation outputs were committed, before any outcome: 0 files changed and 0 models with planted text at every cutoff (526 to 732 dates each, the 2008-2017
   dates included), every price cache parsing after each run. The PGR plants now include planted EV and CRYPTO readings.
 
 Seen in the build (method behaviour, not tuned). **RICH 101, CHEAP 85, FAIR 23 of 209 dates** (tiers AVOID 101, BUY 73, WATCHLIST 19,
