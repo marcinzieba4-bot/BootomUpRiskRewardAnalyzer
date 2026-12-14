@@ -951934,7 +951934,20 @@
    "cons_return_2yr": -27.5,
    "path": "staging/retrospective/MA/2010-01-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.3,
+    "tr_1y": -8.8,
+    "tr_2y": 35.5,
+    "tr_3y": 104.8,
+    "excess_6m": -11.7,
+    "excess_1y": -21.7,
+    "excess_2y": 19.8,
+    "excess_3y": 70.9,
+    "avg_m12_m24": 18.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -951953,7 +951966,20 @@
    "cons_return_2yr": -26.2,
    "path": "staging/retrospective/MA/2010-01-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -19.2,
+    "tr_1y": -9.6,
+    "tr_2y": 29.6,
+    "tr_3y": 100.0,
+    "excess_6m": -16.6,
+    "excess_1y": -25.3,
+    "excess_2y": 11.9,
+    "excess_3y": 63.6,
+    "avg_m12_m24": 15.4,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -951972,7 +951998,20 @@
    "cons_return_2yr": -23.1,
    "path": "staging/retrospective/MA/2010-01-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -17.1,
+    "tr_1y": -7.0,
+    "tr_2y": 35.8,
+    "tr_3y": 107.4,
+    "excess_6m": -18.3,
+    "excess_1y": -26.6,
+    "excess_2y": 10.5,
+    "excess_3y": 63.5,
+    "avg_m12_m24": 21.1,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -951991,7 +952030,20 @@
    "cons_return_2yr": -22.5,
    "path": "staging/retrospective/MA/2010-01-29",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -16.5,
+    "tr_1y": -5.8,
+    "tr_2y": 40.1,
+    "tr_3y": 108.4,
+    "excess_6m": -20.1,
+    "excess_1y": -26.8,
+    "excess_2y": 12.8,
+    "excess_3y": 60.7,
+    "avg_m12_m24": 22.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952010,7 +952062,20 @@
    "cons_return_2yr": 0.6,
    "path": "staging/retrospective/MA/2010-02-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -8.5,
+    "tr_1y": 12.3,
+    "tr_2y": 77.4,
+    "tr_3y": 137.0,
+    "excess_6m": -15.3,
+    "excess_1y": -12.8,
+    "excess_2y": 46.7,
+    "excess_3y": 87.9,
+    "avg_m12_m24": 40.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952029,7 +952094,20 @@
    "cons_return_2yr": -1.5,
    "path": "staging/retrospective/MA/2010-02-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -5.9,
+    "tr_1y": 12.7,
+    "tr_2y": 76.2,
+    "tr_3y": 131.5,
+    "excess_6m": -7.4,
+    "excess_1y": -12.6,
+    "excess_2y": 47.4,
+    "excess_3y": 83.5,
+    "avg_m12_m24": 38.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952048,7 +952126,20 @@
    "cons_return_2yr": 5.3,
    "path": "staging/retrospective/MA/2010-02-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -6.0,
+    "tr_1y": 12.9,
+    "tr_2y": 78.4,
+    "tr_3y": 135.9,
+    "excess_6m": -4.0,
+    "excess_1y": -10.2,
+    "excess_2y": 51.3,
+    "excess_3y": 90.9,
+    "avg_m12_m24": 41.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952067,7 +952158,20 @@
    "cons_return_2yr": 4.5,
    "path": "staging/retrospective/MA/2010-02-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.3,
+    "tr_1y": 10.2,
+    "tr_2y": 85.8,
+    "tr_3y": 128.2,
+    "excess_6m": -5.3,
+    "excess_1y": -11.3,
+    "excess_2y": 57.7,
+    "excess_3y": 85.6,
+    "avg_m12_m24": 41.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952086,7 +952190,20 @@
    "cons_return_2yr": -2.2,
    "path": "staging/retrospective/MA/2010-03-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.5,
+    "tr_1y": 4.5,
+    "tr_2y": 74.8,
+    "tr_3y": 121.0,
+    "excess_6m": -11.4,
+    "excess_1y": -13.4,
+    "excess_2y": 50.9,
+    "excess_3y": 79.0,
+    "avg_m12_m24": 34.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952105,7 +952222,20 @@
    "cons_return_2yr": -6.2,
    "path": "staging/retrospective/MA/2010-03-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -20.6,
+    "tr_1y": -0.4,
+    "tr_2y": 68.4,
+    "tr_3y": 110.2,
+    "excess_6m": -18.0,
+    "excess_1y": -15.7,
+    "excess_2y": 45.1,
+    "excess_3y": 68.5,
+    "avg_m12_m24": 30.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952124,7 +952254,20 @@
    "cons_return_2yr": -4.1,
    "path": "staging/retrospective/MA/2010-03-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -12.4,
+    "tr_1y": -0.9,
+    "tr_2y": 74.5,
+    "tr_3y": 110.3,
+    "excess_6m": -10.4,
+    "excess_1y": -13.0,
+    "excess_2y": 48.7,
+    "excess_3y": 70.0,
+    "avg_m12_m24": 34.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952143,7 +952286,20 @@
    "cons_return_2yr": -4.8,
    "path": "staging/retrospective/MA/2010-03-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.9,
+    "tr_1y": 0.8,
+    "tr_2y": 77.4,
+    "tr_3y": 118.4,
+    "excess_6m": -9.4,
+    "excess_1y": -13.8,
+    "excess_2y": 51.7,
+    "excess_3y": 77.5,
+    "avg_m12_m24": 34.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952162,7 +952318,20 @@
    "cons_return_2yr": -7.7,
    "path": "staging/retrospective/MA/2010-04-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.4,
+    "tr_1y": 0.1,
+    "tr_2y": 66.1,
+    "tr_3y": 112.5,
+    "excess_6m": -9.6,
+    "excess_1y": -14.9,
+    "excess_2y": 42.3,
+    "excess_3y": 73.1,
+    "avg_m12_m24": 31.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952181,7 +952350,20 @@
    "cons_return_2yr": -9.5,
    "path": "staging/retrospective/MA/2010-04-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -13.9,
+    "tr_1y": 1.8,
+    "tr_2y": 70.2,
+    "tr_3y": 104.9,
+    "excess_6m": -12.3,
+    "excess_1y": -11.2,
+    "excess_2y": 50.4,
+    "excess_3y": 67.0,
+    "avg_m12_m24": 30.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952200,7 +952382,20 @@
    "cons_return_2yr": -9.7,
    "path": "staging/retrospective/MA/2010-04-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.8,
+    "tr_1y": 3.3,
+    "tr_2y": 67.2,
+    "tr_3y": 105.9,
+    "excess_6m": -9.4,
+    "excess_1y": -9.2,
+    "excess_2y": 48.3,
+    "excess_3y": 67.2,
+    "avg_m12_m24": 31.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952219,7 +952414,20 @@
    "cons_return_2yr": -12.3,
    "path": "staging/retrospective/MA/2010-04-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.1,
+    "tr_1y": 2.5,
+    "tr_2y": 61.5,
+    "tr_3y": 99.8,
+    "excess_6m": -7.2,
+    "excess_1y": -9.3,
+    "excess_2y": 45.1,
+    "excess_3y": 63.6,
+    "avg_m12_m24": 29.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952238,7 +952446,20 @@
    "cons_return_2yr": -5.5,
    "path": "staging/retrospective/MA/2010-04-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.1,
+    "tr_1y": 11.5,
+    "tr_2y": 82.9,
+    "tr_3y": 124.1,
+    "excess_6m": -3.8,
+    "excess_1y": -5.3,
+    "excess_2y": 61.0,
+    "excess_3y": 82.8,
+    "avg_m12_m24": 40.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952257,7 +952478,20 @@
    "cons_return_2yr": 12.2,
    "path": "staging/retrospective/MA/2010-05-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.8,
+    "tr_1y": 15.6,
+    "tr_2y": 85.4,
+    "tr_3y": 133.8,
+    "excess_6m": 1.8,
+    "excess_1y": -0.8,
+    "excess_2y": 63.8,
+    "excess_3y": 88.7,
+    "avg_m12_m24": 47.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952276,7 +952510,20 @@
    "cons_return_2yr": 25.7,
    "path": "staging/retrospective/MA/2010-05-14",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.6,
+    "tr_1y": 32.1,
+    "tr_2y": 95.7,
+    "tr_3y": 169.5,
+    "excess_6m": 8.1,
+    "excess_1y": 12.3,
+    "excess_2y": 73.6,
+    "excess_3y": 117.2,
+    "avg_m12_m24": 66.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952295,7 +952542,20 @@
    "cons_return_2yr": 24.9,
    "path": "staging/retrospective/MA/2010-05-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.2,
+    "tr_1y": 30.1,
+    "tr_2y": 92.6,
+    "tr_3y": 174.8,
+    "excess_6m": 2.9,
+    "excess_1y": 5.5,
+    "excess_2y": 67.1,
+    "excess_3y": 114.1,
+    "avg_m12_m24": 66.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952314,7 +952574,20 @@
    "cons_return_2yr": 32.4,
    "path": "staging/retrospective/MA/2010-05-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.7,
+    "tr_1y": 41.7,
+    "tr_2y": 105.8,
+    "tr_3y": 186.8,
+    "excess_6m": 7.0,
+    "excess_1y": 17.5,
+    "excess_2y": 80.5,
+    "excess_3y": 127.2,
+    "avg_m12_m24": 78.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952333,7 +952606,20 @@
    "cons_return_2yr": 35.8,
    "path": "staging/retrospective/MA/2010-06-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.8,
+    "tr_1y": 41.2,
+    "tr_2y": 104.2,
+    "tr_3y": 190.4,
+    "excess_6m": 10.7,
+    "excess_1y": 16.9,
+    "excess_2y": 79.6,
+    "excess_3y": 129.6,
+    "avg_m12_m24": 83.8,
+    "scenario_landing_2y": "BASE",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952352,7 +952638,20 @@
    "cons_return_2yr": 30.4,
    "path": "staging/retrospective/MA/2010-06-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.5,
+    "tr_1y": 30.6,
+    "tr_2y": 102.7,
+    "tr_3y": 174.9,
+    "excess_6m": 10.0,
+    "excess_1y": 12.2,
+    "excess_2y": 78.3,
+    "excess_3y": 118.8,
+    "avg_m12_m24": 77.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952371,7 +952670,20 @@
    "cons_return_2yr": 24.6,
    "path": "staging/retrospective/MA/2010-06-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.4,
+    "tr_1y": 24.5,
+    "tr_2y": 99.3,
+    "tr_3y": 174.1,
+    "excess_6m": -9.0,
+    "excess_1y": 8.6,
+    "excess_2y": 74.4,
+    "excess_3y": 118.9,
+    "avg_m12_m24": 71.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952390,7 +952702,20 @@
    "cons_return_2yr": 22.3,
    "path": "staging/retrospective/MA/2010-06-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.1,
+    "tr_1y": 25.8,
+    "tr_2y": 96.8,
+    "tr_3y": 159.8,
+    "excess_6m": -17.5,
+    "excess_1y": 6.0,
+    "excess_2y": 70.3,
+    "excess_3y": 105.0,
+    "avg_m12_m24": 69.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952409,7 +952734,20 @@
    "cons_return_2yr": 31.7,
    "path": "staging/retrospective/MA/2010-07-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.6,
+    "tr_1y": 55.3,
+    "tr_2y": 117.5,
+    "tr_3y": 188.9,
+    "excess_6m": -13.7,
+    "excess_1y": 21.9,
+    "excess_2y": 78.9,
+    "excess_3y": 122.9,
+    "avg_m12_m24": 84.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952428,7 +952766,20 @@
    "cons_return_2yr": 23.9,
    "path": "staging/retrospective/MA/2010-07-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.4,
+    "tr_1y": 46.6,
+    "tr_2y": 100.8,
+    "tr_3y": 177.0,
+    "excess_6m": -11.6,
+    "excess_1y": 19.8,
+    "excess_2y": 70.7,
+    "excess_3y": 116.2,
+    "avg_m12_m24": 74.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952447,7 +952798,20 @@
    "cons_return_2yr": 35.4,
    "path": "staging/retrospective/MA/2010-07-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.3,
+    "tr_1y": 56.2,
+    "tr_2y": 122.3,
+    "tr_3y": 200.7,
+    "excess_6m": -2.1,
+    "excess_1y": 30.5,
+    "excess_2y": 90.5,
+    "excess_3y": 135.7,
+    "avg_m12_m24": 91.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952466,7 +952830,20 @@
    "cons_return_2yr": 25.4,
    "path": "staging/retrospective/MA/2010-07-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.8,
+    "tr_1y": 47.8,
+    "tr_2y": 96.1,
+    "tr_3y": 182.4,
+    "excess_6m": -7.6,
+    "excess_1y": 23.7,
+    "excess_2y": 69.1,
+    "excess_3y": 121.5,
+    "avg_m12_m24": 78.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952485,7 +952862,20 @@
    "cons_return_2yr": 27.1,
    "path": "staging/retrospective/MA/2010-07-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.0,
+    "tr_1y": 44.7,
+    "tr_2y": 110.7,
+    "tr_3y": 187.9,
+    "excess_6m": -5.0,
+    "excess_1y": 25.2,
+    "excess_2y": 80.3,
+    "excess_3y": 127.3,
+    "avg_m12_m24": 81.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952504,7 +952894,20 @@
    "cons_return_2yr": 15.5,
    "path": "staging/retrospective/MA/2010-08-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.6,
+    "tr_1y": 57.4,
+    "tr_2y": 107.3,
+    "tr_3y": 216.1,
+    "excess_6m": 3.4,
+    "excess_1y": 48.8,
+    "excess_2y": 79.4,
+    "excess_3y": 157.2,
+    "avg_m12_m24": 87.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952523,7 +952926,20 @@
    "cons_return_2yr": 12.5,
    "path": "staging/retrospective/MA/2010-08-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.5,
+    "tr_1y": 56.0,
+    "tr_2y": 102.8,
+    "tr_3y": 202.2,
+    "excess_6m": -3.6,
+    "excess_1y": 44.7,
+    "excess_2y": 68.1,
+    "excess_3y": 137.8,
+    "avg_m12_m24": 83.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952542,7 +952958,20 @@
    "cons_return_2yr": 14.9,
    "path": "staging/retrospective/MA/2010-08-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.6,
+    "tr_1y": 45.7,
+    "tr_2y": 107.7,
+    "tr_3y": 203.2,
+    "excess_6m": -4.6,
+    "excess_1y": 38.7,
+    "excess_2y": 70.7,
+    "excess_3y": 141.3,
+    "avg_m12_m24": 88.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952561,7 +952990,20 @@
    "cons_return_2yr": 14.7,
    "path": "staging/retrospective/MA/2010-08-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.5,
+    "tr_1y": 57.7,
+    "tr_2y": 105.7,
+    "tr_3y": 195.8,
+    "excess_6m": -5.5,
+    "excess_1y": 45.1,
+    "excess_2y": 68.4,
+    "excess_3y": 135.1,
+    "avg_m12_m24": 89.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952580,7 +953022,20 @@
    "cons_return_2yr": 14.5,
    "path": "staging/retrospective/MA/2010-09-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.7,
+    "tr_1y": 55.2,
+    "tr_2y": 105.0,
+    "tr_3y": 202.8,
+    "excess_6m": 0.2,
+    "excess_1y": 46.7,
+    "excess_2y": 73.1,
+    "excess_3y": 146.9,
+    "avg_m12_m24": 89.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952599,7 +953054,20 @@
    "cons_return_2yr": 19.6,
    "path": "staging/retrospective/MA/2010-09-10",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.1,
+    "tr_1y": 62.8,
+    "tr_2y": 121.6,
+    "tr_3y": 230.5,
+    "excess_6m": 5.4,
+    "excess_1y": 56.7,
+    "excess_2y": 88.2,
+    "excess_3y": 171.4,
+    "avg_m12_m24": 98.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952618,7 +953086,20 @@
    "cons_return_2yr": 10.9,
    "path": "staging/retrospective/MA/2010-09-17",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.2,
+    "tr_1y": 62.7,
+    "tr_2y": 112.9,
+    "tr_3y": 219.4,
+    "excess_6m": -0.0,
+    "excess_1y": 52.4,
+    "excess_2y": 78.5,
+    "excess_3y": 160.3,
+    "avg_m12_m24": 85.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952637,7 +953118,20 @@
    "cons_return_2yr": 7.0,
    "path": "staging/retrospective/MA/2010-09-24",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.0,
+    "tr_1y": 52.4,
+    "tr_2y": 106.2,
+    "tr_3y": 210.8,
+    "excess_6m": -1.0,
+    "excess_1y": 51.4,
+    "excess_2y": 74.7,
+    "excess_3y": 155.6,
+    "avg_m12_m24": 79.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952656,7 +953150,20 @@
    "cons_return_2yr": 5.5,
    "path": "staging/retrospective/MA/2010-10-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.9,
+    "tr_1y": 41.4,
+    "tr_2y": 103.9,
+    "tr_3y": 203.0,
+    "excess_6m": -4.3,
+    "excess_1y": 40.5,
+    "excess_2y": 73.3,
+    "excess_3y": 147.7,
+    "avg_m12_m24": 78.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952675,7 +953182,20 @@
    "cons_return_2yr": 6.5,
    "path": "staging/retrospective/MA/2010-10-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.3,
+    "tr_1y": 40.2,
+    "tr_2y": 112.8,
+    "tr_3y": 195.4,
+    "excess_6m": 3.3,
+    "excess_1y": 38.8,
+    "excess_2y": 83.2,
+    "excess_3y": 146.0,
+    "avg_m12_m24": 81.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952694,7 +953214,20 @@
    "cons_return_2yr": 1.4,
    "path": "staging/retrospective/MA/2010-10-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.6,
+    "tr_1y": 46.4,
+    "tr_2y": 104.3,
+    "tr_3y": 195.3,
+    "excess_6m": 1.4,
+    "excess_1y": 40.2,
+    "excess_2y": 77.4,
+    "excess_3y": 143.7,
+    "avg_m12_m24": 74.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952713,7 +953246,20 @@
    "cons_return_2yr": -2.3,
    "path": "staging/retrospective/MA/2010-10-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.8,
+    "tr_1y": 37.7,
+    "tr_2y": 93.1,
+    "tr_3y": 197.7,
+    "excess_6m": -1.3,
+    "excess_1y": 30.8,
+    "excess_2y": 67.5,
+    "excess_3y": 142.2,
+    "avg_m12_m24": 68.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952732,7 +953278,20 @@
    "cons_return_2yr": -1.3,
    "path": "staging/retrospective/MA/2010-10-29",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.1,
+    "tr_1y": 48.0,
+    "tr_2y": 89.4,
+    "tr_3y": 206.7,
+    "excess_6m": -1.1,
+    "excess_1y": 37.3,
+    "excess_2y": 65.6,
+    "excess_3y": 149.8,
+    "avg_m12_m24": 71.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -952751,7 +953310,20 @@
    "cons_return_2yr": -9.2,
    "path": "staging/retrospective/MA/2010-11-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.3,
+    "tr_1y": 45.8,
+    "tr_2y": 87.1,
+    "tr_3y": 194.3,
+    "excess_6m": -1.9,
+    "excess_1y": 38.5,
+    "excess_2y": 64.6,
+    "excess_3y": 140.2,
+    "avg_m12_m24": 64.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952770,7 +953342,20 @@
    "cons_return_2yr": -6.0,
    "path": "staging/retrospective/MA/2010-11-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.1,
+    "tr_1y": 52.5,
+    "tr_2y": 94.0,
+    "tr_3y": 204.9,
+    "excess_6m": 2.8,
+    "excess_1y": 45.0,
+    "excess_2y": 74.5,
+    "excess_3y": 150.4,
+    "avg_m12_m24": 71.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952789,7 +953374,20 @@
    "cons_return_2yr": -6.3,
    "path": "staging/retrospective/MA/2010-11-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.6,
+    "tr_1y": 48.0,
+    "tr_2y": 97.0,
+    "tr_3y": 207.8,
+    "excess_6m": 3.6,
+    "excess_1y": 44.6,
+    "excess_2y": 76.9,
+    "excess_3y": 151.7,
+    "avg_m12_m24": 71.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952808,7 +953406,20 @@
    "cons_return_2yr": -2.8,
    "path": "staging/retrospective/MA/2010-11-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.1,
+    "tr_1y": 47.5,
+    "tr_2y": 104.8,
+    "tr_3y": 223.5,
+    "excess_6m": 7.1,
+    "excess_1y": 47.5,
+    "excess_2y": 81.6,
+    "excess_3y": 164.1,
+    "avg_m12_m24": 78.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952827,7 +953438,20 @@
    "cons_return_2yr": -8.2,
    "path": "staging/retrospective/MA/2010-12-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.4,
+    "tr_1y": 52.2,
+    "tr_2y": 96.0,
+    "tr_3y": 204.3,
+    "excess_6m": 4.2,
+    "excess_1y": 48.5,
+    "excess_2y": 76.6,
+    "excess_3y": 150.9,
+    "avg_m12_m24": 69.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952846,7 +953470,20 @@
    "cons_return_2yr": -10.3,
    "path": "staging/retrospective/MA/2010-12-10",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.9,
+    "tr_1y": 48.4,
+    "tr_2y": 88.9,
+    "tr_3y": 201.2,
+    "excess_6m": 1.5,
+    "excess_1y": 45.1,
+    "excess_2y": 70.2,
+    "excess_3y": 149.0,
+    "avg_m12_m24": 66.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952865,7 +953502,20 @@
    "cons_return_2yr": 3.3,
    "path": "staging/retrospective/MA/2010-12-17",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.4,
+    "tr_1y": 64.0,
+    "tr_2y": 121.9,
+    "tr_3y": 262.3,
+    "excess_6m": 17.2,
+    "excess_1y": 64.1,
+    "excess_2y": 102.5,
+    "excess_3y": 212.1,
+    "avg_m12_m24": 92.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952884,7 +953534,20 @@
    "cons_return_2yr": 4.7,
    "path": "staging/retrospective/MA/2010-12-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.3,
+    "tr_1y": 73.5,
+    "tr_2y": 126.9,
+    "tr_3y": 275.1,
+    "excess_6m": 22.2,
+    "excess_1y": 70.8,
+    "excess_2y": 108.6,
+    "excess_3y": 222.6,
+    "avg_m12_m24": 96.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952903,7 +953566,20 @@
    "cons_return_2yr": 2.0,
    "path": "staging/retrospective/MA/2010-12-31",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.6,
+    "tr_1y": 66.6,
+    "tr_2y": 116.3,
+    "tr_3y": 273.5,
+    "excess_6m": 28.7,
+    "excess_1y": 64.8,
+    "excess_2y": 100.4,
+    "excess_3y": 220.1,
+    "avg_m12_m24": 92.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952922,7 +953598,20 @@
    "cons_return_2yr": -1.1,
    "path": "staging/retrospective/MA/2011-01-07",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.2,
+    "tr_1y": 48.7,
+    "tr_2y": 125.6,
+    "tr_3y": 264.3,
+    "excess_6m": 30.8,
+    "excess_1y": 46.2,
+    "excess_2y": 106.3,
+    "excess_3y": 212.9,
+    "avg_m12_m24": 87.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952941,7 +953630,20 @@
    "cons_return_2yr": -3.5,
    "path": "staging/retrospective/MA/2011-01-14",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.2,
+    "tr_1y": 43.4,
+    "tr_2y": 121.7,
+    "tr_3y": 248.8,
+    "excess_6m": 27.0,
+    "excess_1y": 41.7,
+    "excess_2y": 103.7,
+    "excess_3y": 199.8,
+    "avg_m12_m24": 84.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952960,7 +953662,20 @@
    "cons_return_2yr": -2.1,
    "path": "staging/retrospective/MA/2011-01-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 33.1,
+    "tr_1y": 46.1,
+    "tr_2y": 123.9,
+    "tr_3y": 252.5,
+    "excess_6m": 27.4,
+    "excess_1y": 41.3,
+    "excess_2y": 103.9,
+    "excess_3y": 202.0,
+    "avg_m12_m24": 88.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952979,7 +953694,20 @@
    "cons_return_2yr": -2.7,
    "path": "staging/retrospective/MA/2011-01-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.8,
+    "tr_1y": 48.8,
+    "tr_2y": 119.7,
+    "tr_3y": 237.6,
+    "excess_6m": 27.9,
+    "excess_1y": 43.5,
+    "excess_2y": 97.7,
+    "excess_3y": 190.4,
+    "avg_m12_m24": 88.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -952998,7 +953726,20 @@
    "cons_return_2yr": 15.7,
    "path": "staging/retrospective/MA/2011-02-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.6,
+    "tr_1y": 58.1,
+    "tr_2y": 108.7,
+    "tr_3y": 197.6,
+    "excess_6m": 38.0,
+    "excess_1y": 53.6,
+    "excess_2y": 90.4,
+    "excess_3y": 157.0,
+    "avg_m12_m24": 80.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953017,7 +953758,20 @@
    "cons_return_2yr": 12.8,
    "path": "staging/retrospective/MA/2011-02-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.3,
+    "tr_1y": 56.5,
+    "tr_2y": 106.2,
+    "tr_3y": 202.4,
+    "excess_6m": 40.2,
+    "excess_1y": 53.6,
+    "excess_2y": 87.9,
+    "excess_3y": 158.9,
+    "avg_m12_m24": 77.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953036,7 +953790,20 @@
    "cons_return_2yr": 14.1,
    "path": "staging/retrospective/MA/2011-02-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.7,
+    "tr_1y": 58.2,
+    "tr_2y": 109.4,
+    "tr_3y": 210.9,
+    "excess_6m": 35.7,
+    "excess_1y": 54.9,
+    "excess_2y": 92.1,
+    "excess_3y": 167.3,
+    "avg_m12_m24": 80.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953055,7 +953822,20 @@
    "cons_return_2yr": 15.9,
    "path": "staging/retrospective/MA/2011-02-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.0,
+    "tr_1y": 68.7,
+    "tr_2y": 107.8,
+    "tr_3y": 213.0,
+    "excess_6m": 42.2,
+    "excess_1y": 63.3,
+    "excess_2y": 90.9,
+    "excess_3y": 166.5,
+    "avg_m12_m24": 83.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953074,7 +953854,20 @@
    "cons_return_2yr": 14.5,
    "path": "staging/retrospective/MA/2011-03-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.5,
+    "tr_1y": 65.5,
+    "tr_2y": 109.5,
+    "tr_3y": 216.2,
+    "excess_6m": 38.7,
+    "excess_1y": 59.9,
+    "excess_2y": 89.8,
+    "excess_3y": 167.8,
+    "avg_m12_m24": 82.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953093,7 +953886,20 @@
    "cons_return_2yr": 15.1,
    "path": "staging/retrospective/MA/2011-03-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.7,
+    "tr_1y": 69.1,
+    "tr_2y": 114.4,
+    "tr_3y": 215.5,
+    "excess_6m": 40.2,
+    "excess_1y": 62.0,
+    "excess_2y": 90.8,
+    "excess_3y": 165.5,
+    "avg_m12_m24": 84.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953112,7 +953918,20 @@
    "cons_return_2yr": 18.4,
    "path": "staging/retrospective/MA/2011-03-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 43.7,
+    "tr_1y": 74.1,
+    "tr_2y": 113.8,
+    "tr_3y": 228.5,
+    "excess_6m": 47.6,
+    "excess_1y": 62.2,
+    "excess_2y": 88.0,
+    "excess_3y": 175.0,
+    "avg_m12_m24": 90.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953131,7 +953950,20 @@
    "cons_return_2yr": 15.5,
    "path": "staging/retrospective/MA/2011-03-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.2,
+    "tr_1y": 71.4,
+    "tr_2y": 110.7,
+    "tr_3y": 205.8,
+    "excess_6m": 48.8,
+    "excess_1y": 63.1,
+    "excess_2y": 88.2,
+    "excess_3y": 156.8,
+    "avg_m12_m24": 86.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953150,7 +953982,20 @@
    "cons_return_2yr": 12.8,
    "path": "staging/retrospective/MA/2011-04-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.2,
+    "tr_1y": 66.1,
+    "tr_2y": 112.6,
+    "tr_3y": 196.9,
+    "excess_6m": 39.3,
+    "excess_1y": 58.4,
+    "excess_2y": 91.0,
+    "excess_3y": 148.5,
+    "avg_m12_m24": 82.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953169,7 +954014,20 @@
    "cons_return_2yr": 8.7,
    "path": "staging/retrospective/MA/2011-04-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.5,
+    "tr_1y": 67.5,
+    "tr_2y": 104.0,
+    "tr_3y": 174.0,
+    "excess_6m": 30.5,
+    "excess_1y": 60.3,
+    "excess_2y": 82.0,
+    "excess_3y": 127.7,
+    "avg_m12_m24": 76.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953188,7 +954046,20 @@
    "cons_return_2yr": 6.9,
    "path": "staging/retrospective/MA/2011-04-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.8,
+    "tr_1y": 64.9,
+    "tr_2y": 95.8,
+    "tr_3y": 171.8,
+    "excess_6m": 34.0,
+    "excess_1y": 59.0,
+    "excess_2y": 73.9,
+    "excess_3y": 125.2,
+    "avg_m12_m24": 74.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953207,7 +954078,20 @@
    "cons_return_2yr": 4.7,
    "path": "staging/retrospective/MA/2011-04-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.1,
+    "tr_1y": 61.4,
+    "tr_2y": 91.8,
+    "tr_3y": 174.0,
+    "excess_6m": 28.5,
+    "excess_1y": 56.4,
+    "excess_2y": 71.3,
+    "excess_3y": 127.2,
+    "avg_m12_m24": 71.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953226,7 +954110,20 @@
    "cons_return_2yr": 3.7,
    "path": "staging/retrospective/MA/2011-04-29",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.6,
+    "tr_1y": 66.1,
+    "tr_2y": 96.2,
+    "tr_3y": 163.1,
+    "excess_6m": 33.5,
+    "excess_1y": 61.3,
+    "excess_2y": 75.2,
+    "excess_3y": 118.7,
+    "avg_m12_m24": 70.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953245,7 +954142,20 @@
    "cons_return_2yr": 9.0,
    "path": "staging/retrospective/MA/2011-05-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.6,
+    "tr_1y": 56.0,
+    "tr_2y": 96.8,
+    "tr_3y": 163.3,
+    "excess_6m": 33.6,
+    "excess_1y": 52.4,
+    "excess_2y": 72.8,
+    "excess_3y": 116.9,
+    "avg_m12_m24": 67.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953264,7 +954174,20 @@
    "cons_return_2yr": 9.9,
    "path": "staging/retrospective/MA/2011-05-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.3,
+    "tr_1y": 51.1,
+    "tr_2y": 99.3,
+    "tr_3y": 169.3,
+    "excess_6m": 36.9,
+    "excess_1y": 48.0,
+    "excess_2y": 73.0,
+    "excess_3y": 120.6,
+    "avg_m12_m24": 69.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953283,7 +954206,20 @@
    "cons_return_2yr": 10.9,
    "path": "staging/retrospective/MA/2011-05-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.0,
+    "tr_1y": 42.4,
+    "tr_2y": 111.0,
+    "tr_3y": 167.4,
+    "excess_6m": 37.7,
+    "excess_1y": 43.3,
+    "excess_2y": 81.7,
+    "excess_3y": 120.0,
+    "avg_m12_m24": 72.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953302,7 +954238,20 @@
    "cons_return_2yr": 7.9,
    "path": "staging/retrospective/MA/2011-05-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.5,
+    "tr_1y": 45.4,
+    "tr_2y": 101.1,
+    "tr_3y": 172.0,
+    "excess_6m": 33.4,
+    "excess_1y": 44.5,
+    "excess_2y": 73.0,
+    "excess_3y": 121.6,
+    "avg_m12_m24": 68.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953321,7 +954270,20 @@
    "cons_return_2yr": 11.1,
    "path": "staging/retrospective/MA/2011-06-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.7,
+    "tr_1y": 41.7,
+    "tr_2y": 108.7,
+    "tr_3y": 177.6,
+    "excess_6m": 40.0,
+    "excess_1y": 41.4,
+    "excess_2y": 78.2,
+    "excess_3y": 122.6,
+    "avg_m12_m24": 74.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953340,7 +954302,20 @@
    "cons_return_2yr": 15.3,
    "path": "staging/retrospective/MA/2011-06-10",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 41.5,
+    "tr_1y": 56.3,
+    "tr_2y": 112.7,
+    "tr_3y": 191.8,
+    "excess_6m": 41.7,
+    "excess_1y": 49.9,
+    "excess_2y": 79.0,
+    "excess_3y": 131.2,
+    "avg_m12_m24": 82.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953359,7 +954334,20 @@
    "cons_return_2yr": 15.7,
    "path": "staging/retrospective/MA/2011-06-17",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 36.2,
+    "tr_1y": 60.6,
+    "tr_2y": 118.1,
+    "tr_3y": 183.9,
+    "excess_6m": 39.4,
+    "excess_1y": 52.9,
+    "excess_2y": 84.6,
+    "excess_3y": 123.7,
+    "avg_m12_m24": 84.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953378,7 +954366,20 @@
    "cons_return_2yr": 12.3,
    "path": "staging/retrospective/MA/2011-06-24",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.0,
+    "tr_1y": 58.9,
+    "tr_2y": 106.0,
+    "tr_3y": 167.2,
+    "excess_6m": 37.3,
+    "excess_1y": 51.6,
+    "excess_2y": 77.4,
+    "excess_3y": 106.1,
+    "avg_m12_m24": 80.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953397,7 +954398,20 @@
    "cons_return_2yr": -2.1,
    "path": "staging/retrospective/MA/2011-07-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.7,
+    "tr_1y": 37.0,
+    "tr_2y": 86.2,
+    "tr_3y": 142.0,
+    "excess_6m": 23.9,
+    "excess_1y": 33.4,
+    "excess_2y": 61.2,
+    "excess_3y": 87.7,
+    "avg_m12_m24": 57.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953416,7 +954430,20 @@
    "cons_return_2yr": -2.4,
    "path": "staging/retrospective/MA/2011-07-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.9,
+    "tr_1y": 40.4,
+    "tr_2y": 87.8,
+    "tr_3y": 142.2,
+    "excess_6m": 12.8,
+    "excess_1y": 37.5,
+    "excess_2y": 61.3,
+    "excess_3y": 89.0,
+    "avg_m12_m24": 58.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953435,7 +954462,20 @@
    "cons_return_2yr": 0.1,
    "path": "staging/retrospective/MA/2011-07-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.3,
+    "tr_1y": 40.0,
+    "tr_2y": 94.6,
+    "tr_3y": 156.8,
+    "excess_6m": 11.5,
+    "excess_1y": 34.8,
+    "excess_2y": 62.4,
+    "excess_3y": 99.7,
+    "avg_m12_m24": 63.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953454,7 +954494,20 @@
    "cons_return_2yr": -2.0,
    "path": "staging/retrospective/MA/2011-07-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.5,
+    "tr_1y": 35.0,
+    "tr_2y": 92.7,
+    "tr_3y": 151.3,
+    "excess_6m": 9.5,
+    "excess_1y": 31.6,
+    "excess_2y": 62.3,
+    "excess_3y": 96.8,
+    "avg_m12_m24": 60.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953473,7 +954526,20 @@
    "cons_return_2yr": 1.5,
    "path": "staging/retrospective/MA/2011-07-29",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.1,
+    "tr_1y": 44.3,
+    "tr_2y": 97.8,
+    "tr_3y": 152.4,
+    "excess_6m": 12.1,
+    "excess_1y": 35.0,
+    "excess_2y": 62.7,
+    "excess_3y": 92.7,
+    "avg_m12_m24": 67.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953492,7 +954558,20 @@
    "cons_return_2yr": 14.4,
    "path": "staging/retrospective/MA/2011-08-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.1,
+    "tr_1y": 31.8,
+    "tr_2y": 101.0,
+    "tr_3y": 136.6,
+    "excess_6m": 8.1,
+    "excess_1y": 13.6,
+    "excess_2y": 53.8,
+    "excess_3y": 67.4,
+    "avg_m12_m24": 58.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953511,7 +954590,20 @@
    "cons_return_2yr": 12.5,
    "path": "staging/retrospective/MA/2011-08-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.8,
+    "tr_1y": 30.1,
+    "tr_2y": 93.1,
+    "tr_3y": 132.5,
+    "excess_6m": 5.9,
+    "excess_1y": 8.6,
+    "excess_2y": 44.8,
+    "excess_3y": 60.6,
+    "avg_m12_m24": 57.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953530,7 +954622,20 @@
    "cons_return_2yr": 23.0,
    "path": "staging/retrospective/MA/2011-08-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.0,
+    "tr_1y": 42.5,
+    "tr_2y": 107.4,
+    "tr_3y": 156.7,
+    "excess_6m": 9.7,
+    "excess_1y": 13.9,
+    "excess_2y": 55.8,
+    "excess_3y": 72.1,
+    "avg_m12_m24": 73.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953549,7 +954654,20 @@
    "cons_return_2yr": 13.4,
    "path": "staging/retrospective/MA/2011-08-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 27.8,
+    "tr_1y": 30.1,
+    "tr_2y": 89.9,
+    "tr_3y": 138.7,
+    "excess_6m": 10.6,
+    "excess_1y": 7.9,
+    "excess_2y": 44.1,
+    "excess_3y": 60.8,
+    "avg_m12_m24": 61.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953568,7 +954686,20 @@
    "cons_return_2yr": 15.1,
    "path": "staging/retrospective/MA/2011-09-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.8,
+    "tr_1y": 32.2,
+    "tr_2y": 89.8,
+    "tr_3y": 137.7,
+    "excess_6m": 11.1,
+    "excess_1y": 10.1,
+    "excess_2y": 45.9,
+    "excess_3y": 59.4,
+    "avg_m12_m24": 64.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953587,7 +954718,20 @@
    "cons_return_2yr": 14.6,
    "path": "staging/retrospective/MA/2011-09-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 30.4,
+    "tr_1y": 35.7,
+    "tr_2y": 99.7,
+    "tr_3y": 138.3,
+    "excess_6m": 10.5,
+    "excess_1y": 8.9,
+    "excess_2y": 49.9,
+    "excess_3y": 58.0,
+    "avg_m12_m24": 65.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953606,7 +954750,20 @@
    "cons_return_2yr": 6.4,
    "path": "staging/retrospective/MA/2011-09-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.2,
+    "tr_1y": 31.2,
+    "tr_2y": 94.2,
+    "tr_3y": 122.7,
+    "excess_6m": 4.6,
+    "excess_1y": 8.3,
+    "excess_2y": 49.6,
+    "excess_3y": 50.3,
+    "avg_m12_m24": 54.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953625,7 +954782,20 @@
    "cons_return_2yr": 9.5,
    "path": "staging/retrospective/MA/2011-09-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.9,
+    "tr_1y": 36.6,
+    "tr_2y": 103.5,
+    "tr_3y": 126.0,
+    "excess_6m": 1.7,
+    "excess_1y": 5.6,
+    "excess_2y": 48.3,
+    "excess_3y": 42.9,
+    "avg_m12_m24": 60.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953644,7 +954814,20 @@
    "cons_return_2yr": 16.4,
    "path": "staging/retrospective/MA/2011-09-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.7,
+    "tr_1y": 42.6,
+    "tr_2y": 113.0,
+    "tr_3y": 135.1,
+    "excess_6m": 7.0,
+    "excess_1y": 12.9,
+    "excess_2y": 59.0,
+    "excess_3y": 52.3,
+    "avg_m12_m24": 72.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953663,7 +954846,20 @@
    "cons_return_2yr": 18.5,
    "path": "staging/retrospective/MA/2011-10-07",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 41.4,
+    "tr_1y": 52.9,
+    "tr_2y": 114.9,
+    "tr_3y": 136.6,
+    "excess_6m": 19.4,
+    "excess_1y": 24.2,
+    "excess_2y": 64.8,
+    "excess_3y": 61.0,
+    "avg_m12_m24": 76.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953682,7 +954878,20 @@
    "cons_return_2yr": 8.0,
    "path": "staging/retrospective/MA/2011-10-14",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.1,
+    "tr_1y": 38.9,
+    "tr_2y": 102.7,
+    "tr_3y": 110.1,
+    "excess_6m": 16.1,
+    "excess_1y": 20.0,
+    "excess_2y": 58.1,
+    "excess_3y": 48.8,
+    "avg_m12_m24": 62.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953701,7 +954910,20 @@
    "cons_return_2yr": 10.7,
    "path": "staging/retrospective/MA/2011-10-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.2,
+    "tr_1y": 41.3,
+    "tr_2y": 116.3,
+    "tr_3y": 124.7,
+    "excess_6m": 19.8,
+    "excess_1y": 23.3,
+    "excess_2y": 70.5,
+    "excess_3y": 60.1,
+    "avg_m12_m24": 67.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953720,7 +954942,20 @@
    "cons_return_2yr": 4.1,
    "path": "staging/retrospective/MA/2011-10-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.2,
+    "tr_1y": 28.0,
+    "tr_2y": 106.7,
+    "tr_3y": 116.5,
+    "excess_6m": 18.9,
+    "excess_1y": 15.9,
+    "excess_2y": 64.9,
+    "excess_3y": 54.5,
+    "avg_m12_m24": 59.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953739,7 +954974,20 @@
    "cons_return_2yr": 9.5,
    "path": "staging/retrospective/MA/2011-11-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.8,
+    "tr_1y": 28.3,
+    "tr_2y": 102.0,
+    "tr_3y": 131.6,
+    "excess_6m": 9.4,
+    "excess_1y": 14.0,
+    "excess_2y": 57.5,
+    "excess_3y": 63.9,
+    "avg_m12_m24": 54.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953758,7 +955006,20 @@
    "cons_return_2yr": 8.5,
    "path": "staging/retrospective/MA/2011-11-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.2,
+    "tr_1y": 25.8,
+    "tr_2y": 101.1,
+    "tr_3y": 130.6,
+    "excess_6m": 6.1,
+    "excess_1y": 14.5,
+    "excess_2y": 56.2,
+    "excess_3y": 61.5,
+    "avg_m12_m24": 55.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953777,7 +955038,20 @@
    "cons_return_2yr": 11.4,
    "path": "staging/retrospective/MA/2011-11-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 9.6,
+    "tr_1y": 29.2,
+    "tr_2y": 110.2,
+    "tr_3y": 134.9,
+    "excess_6m": 2.1,
+    "excess_1y": 15.1,
+    "excess_2y": 58.0,
+    "excess_3y": 58.2,
+    "avg_m12_m24": 60.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953796,7 +955070,20 @@
    "cons_return_2yr": 16.0,
    "path": "staging/retrospective/MA/2011-11-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.7,
+    "tr_1y": 39.3,
+    "tr_2y": 119.4,
+    "tr_3y": 151.6,
+    "excess_6m": 5.0,
+    "excess_1y": 15.4,
+    "excess_2y": 58.8,
+    "excess_3y": 65.0,
+    "avg_m12_m24": 68.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953815,7 +955102,20 @@
    "cons_return_2yr": 6.1,
    "path": "staging/retrospective/MA/2011-12-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 3.7,
+    "tr_1y": 29.4,
+    "tr_2y": 100.7,
+    "tr_3y": 133.7,
+    "excess_6m": -0.1,
+    "excess_1y": 13.3,
+    "excess_2y": 51.1,
+    "excess_3y": 59.9,
+    "avg_m12_m24": 55.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953834,7 +955134,20 @@
    "cons_return_2yr": 6.4,
    "path": "staging/retrospective/MA/2011-12-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.5,
+    "tr_1y": 26.4,
+    "tr_2y": 101.9,
+    "tr_3y": 134.7,
+    "excess_6m": 3.8,
+    "excess_1y": 11.2,
+    "excess_2y": 53.0,
+    "excess_3y": 63.1,
+    "avg_m12_m24": 57.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953853,7 +955166,20 @@
    "cons_return_2yr": 10.9,
    "path": "staging/retrospective/MA/2011-12-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.9,
+    "tr_1y": 33.5,
+    "tr_2y": 120.9,
+    "tr_3y": 130.3,
+    "excess_6m": 6.5,
+    "excess_1y": 14.9,
+    "excess_2y": 69.0,
+    "excess_3y": 60.0,
+    "avg_m12_m24": 65.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953872,7 +955198,20 @@
    "cons_return_2yr": 6.2,
    "path": "staging/retrospective/MA/2011-12-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.2,
+    "tr_1y": 30.8,
+    "tr_2y": 116.4,
+    "tr_3y": 133.7,
+    "excess_6m": 8.5,
+    "excess_1y": 15.4,
+    "excess_2y": 66.9,
+    "excess_3y": 61.2,
+    "avg_m12_m24": 60.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953891,7 +955230,20 @@
    "cons_return_2yr": 7.7,
    "path": "staging/retrospective/MA/2011-12-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.5,
+    "tr_1y": 29.9,
+    "tr_2y": 124.4,
+    "tr_3y": 135.3,
+    "excess_6m": 6.0,
+    "excess_1y": 15.8,
+    "excess_2y": 72.7,
+    "excess_3y": 61.7,
+    "avg_m12_m24": 64.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -953910,7 +955262,20 @@
    "cons_return_2yr": 17.1,
    "path": "staging/retrospective/MA/2012-01-06",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 29.0,
+    "tr_1y": 49.3,
+    "tr_2y": 141.9,
+    "tr_3y": 144.5,
+    "excess_6m": 21.8,
+    "excess_1y": 32.2,
+    "excess_2y": 94.1,
+    "excess_3y": 79.9,
+    "avg_m12_m24": 79.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953929,7 +955294,20 @@
    "cons_return_2yr": 18.4,
    "path": "staging/retrospective/MA/2012-01-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.9,
+    "tr_1y": 56.3,
+    "tr_2y": 140.1,
+    "tr_3y": 149.1,
+    "excess_6m": 20.5,
+    "excess_1y": 39.7,
+    "excess_2y": 94.1,
+    "excess_3y": 84.2,
+    "avg_m12_m24": 83.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953948,7 +955326,20 @@
    "cons_return_2yr": 17.8,
    "path": "staging/retrospective/MA/2012-01-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.4,
+    "tr_1y": 53.3,
+    "tr_2y": 141.4,
+    "tr_3y": 150.0,
+    "excess_6m": 20.0,
+    "excess_1y": 38.5,
+    "excess_2y": 97.4,
+    "excess_3y": 89.1,
+    "avg_m12_m24": 84.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953967,7 +955358,20 @@
    "cons_return_2yr": 15.1,
    "path": "staging/retrospective/MA/2012-01-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.4,
+    "tr_1y": 49.3,
+    "tr_2y": 119.2,
+    "tr_3y": 137.0,
+    "excess_6m": 19.2,
+    "excess_1y": 32.9,
+    "excess_2y": 79.3,
+    "excess_3y": 75.4,
+    "avg_m12_m24": 81.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -953986,7 +955390,20 @@
    "cons_return_2yr": 15.6,
    "path": "staging/retrospective/MA/2012-02-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.8,
+    "tr_1y": 33.2,
+    "tr_2y": 90.4,
+    "tr_3y": 117.0,
+    "excess_6m": 4.3,
+    "excess_1y": 18.5,
+    "excess_2y": 56.2,
+    "excess_3y": 57.1,
+    "avg_m12_m24": 63.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954005,7 +955422,20 @@
    "cons_return_2yr": 13.9,
    "path": "staging/retrospective/MA/2012-02-10",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.7,
+    "tr_1y": 32.7,
+    "tr_2y": 93.8,
+    "tr_3y": 114.9,
+    "excess_6m": 1.9,
+    "excess_1y": 17.4,
+    "excess_2y": 55.0,
+    "excess_3y": 53.3,
+    "avg_m12_m24": 62.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954024,7 +955454,20 @@
    "cons_return_2yr": 14.2,
    "path": "staging/retrospective/MA/2012-02-17",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.9,
+    "tr_1y": 32.4,
+    "tr_2y": 96.5,
+    "tr_3y": 123.3,
+    "excess_6m": 2.7,
+    "excess_1y": 18.6,
+    "excess_2y": 56.8,
+    "excess_3y": 61.7,
+    "avg_m12_m24": 63.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954043,7 +955486,20 @@
    "cons_return_2yr": 8.8,
    "path": "staging/retrospective/MA/2012-02-24",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.8,
+    "tr_1y": 26.3,
+    "tr_2y": 83.8,
+    "tr_3y": 121.9,
+    "excess_6m": -2.5,
+    "excess_1y": 13.1,
+    "excess_2y": 44.0,
+    "excess_3y": 59.7,
+    "avg_m12_m24": 56.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954062,7 +955518,20 @@
    "cons_return_2yr": 9.6,
    "path": "staging/retrospective/MA/2012-03-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.6,
+    "tr_1y": 25.9,
+    "tr_2y": 89.3,
+    "tr_3y": 125.1,
+    "excess_6m": -1.2,
+    "excess_1y": 12.8,
+    "excess_2y": 48.9,
+    "excess_3y": 63.2,
+    "avg_m12_m24": 59.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954081,7 +955550,20 @@
    "cons_return_2yr": 7.8,
    "path": "staging/retrospective/MA/2012-03-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.1,
+    "tr_1y": 26.4,
+    "tr_2y": 86.8,
+    "tr_3y": 119.3,
+    "excess_6m": -1.7,
+    "excess_1y": 11.2,
+    "excess_2y": 45.2,
+    "excess_3y": 60.4,
+    "avg_m12_m24": 57.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954100,7 +955582,20 @@
    "cons_return_2yr": 7.7,
    "path": "staging/retrospective/MA/2012-03-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.2,
+    "tr_1y": 23.9,
+    "tr_2y": 82.7,
+    "tr_3y": 113.3,
+    "excess_6m": 2.8,
+    "excess_1y": 10.6,
+    "excess_2y": 46.9,
+    "excess_3y": 57.7,
+    "avg_m12_m24": 58.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954119,7 +955614,20 @@
    "cons_return_2yr": 6.7,
    "path": "staging/retrospective/MA/2012-03-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.5,
+    "tr_1y": 22.3,
+    "tr_2y": 80.2,
+    "tr_3y": 112.8,
+    "excess_6m": 3.0,
+    "excess_1y": 8.6,
+    "excess_2y": 42.1,
+    "excess_3y": 54.8,
+    "avg_m12_m24": 58.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954138,7 +955646,20 @@
    "cons_return_2yr": 7.6,
    "path": "staging/retrospective/MA/2012-03-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.5,
+    "tr_1y": 29.0,
+    "tr_2y": 75.1,
+    "tr_3y": 110.6,
+    "excess_6m": 4.2,
+    "excess_1y": 15.4,
+    "excess_2y": 38.6,
+    "excess_3y": 55.2,
+    "avg_m12_m24": 60.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954157,7 +955678,20 @@
    "cons_return_2yr": 2.8,
    "path": "staging/retrospective/MA/2012-04-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 8.2,
+    "tr_1y": 21.2,
+    "tr_2y": 65.0,
+    "tr_3y": 99.8,
+    "excess_6m": 2.6,
+    "excess_1y": 7.9,
+    "excess_2y": 26.9,
+    "excess_3y": 44.6,
+    "avg_m12_m24": 54.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954176,7 +955710,20 @@
    "cons_return_2yr": 2.7,
    "path": "staging/retrospective/MA/2012-04-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.6,
+    "tr_1y": 21.3,
+    "tr_2y": 57.0,
+    "tr_3y": 102.7,
+    "excess_6m": 2.3,
+    "excess_1y": 3.2,
+    "excess_2y": 19.8,
+    "excess_3y": 42.5,
+    "avg_m12_m24": 55.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954195,7 +955742,20 @@
    "cons_return_2yr": 2.7,
    "path": "staging/retrospective/MA/2012-04-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.9,
+    "tr_1y": 18.8,
+    "tr_2y": 69.4,
+    "tr_3y": 100.6,
+    "excess_6m": 1.9,
+    "excess_1y": 3.8,
+    "excess_2y": 29.5,
+    "excess_3y": 40.8,
+    "avg_m12_m24": 55.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954214,7 +955774,20 @@
    "cons_return_2yr": -1.1,
    "path": "staging/retrospective/MA/2012-04-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -0.9,
+    "tr_1y": 17.3,
+    "tr_2y": 55.5,
+    "tr_3y": 98.4,
+    "excess_6m": -2.6,
+    "excess_1y": 2.3,
+    "excess_2y": 18.0,
+    "excess_3y": 40.7,
+    "avg_m12_m24": 51.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954233,7 +955806,20 @@
    "cons_return_2yr": -3.0,
    "path": "staging/retrospective/MA/2012-05-03",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 6.2,
+    "tr_1y": 25.5,
+    "tr_2y": 67.9,
+    "tr_3y": 108.6,
+    "excess_6m": 3.5,
+    "excess_1y": 7.3,
+    "excess_2y": 28.0,
+    "excess_3y": 49.6,
+    "avg_m12_m24": 57.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954252,7 +955838,20 @@
    "cons_return_2yr": 1.6,
    "path": "staging/retrospective/MA/2012-05-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 10.1,
+    "tr_1y": 31.8,
+    "tr_2y": 77.2,
+    "tr_3y": 121.5,
+    "excess_6m": 7.2,
+    "excess_1y": 8.9,
+    "excess_2y": 33.7,
+    "excess_3y": 58.3,
+    "avg_m12_m24": 65.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954271,7 +955870,20 @@
    "cons_return_2yr": 8.8,
    "path": "staging/retrospective/MA/2012-05-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.9,
+    "tr_1y": 48.6,
+    "tr_2y": 88.2,
+    "tr_3y": 138.5,
+    "excess_6m": 11.7,
+    "excess_1y": 17.5,
+    "excess_2y": 38.1,
+    "excess_3y": 66.1,
+    "avg_m12_m24": 77.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954290,7 +955902,20 @@
    "cons_return_2yr": 3.7,
    "path": "staging/retrospective/MA/2012-05-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.4,
+    "tr_1y": 38.4,
+    "tr_2y": 85.9,
+    "tr_3y": 126.4,
+    "excess_6m": 8.3,
+    "excess_1y": 10.9,
+    "excess_2y": 36.7,
+    "excess_3y": 57.1,
+    "avg_m12_m24": 70.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954309,7 +955934,20 @@
    "cons_return_2yr": 9.6,
    "path": "staging/retrospective/MA/2012-06-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.9,
+    "tr_1y": 45.9,
+    "tr_2y": 96.4,
+    "tr_3y": 138.9,
+    "excess_6m": 12.8,
+    "excess_1y": 15.9,
+    "excess_2y": 40.8,
+    "excess_3y": 65.5,
+    "avg_m12_m24": 80.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954328,7 +955966,20 @@
    "cons_return_2yr": 3.0,
    "path": "staging/retrospective/MA/2012-06-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.4,
+    "tr_1y": 36.3,
+    "tr_2y": 87.2,
+    "tr_3y": 123.1,
+    "excess_6m": 6.3,
+    "excess_1y": 10.1,
+    "excess_2y": 35.4,
+    "excess_3y": 58.5,
+    "avg_m12_m24": 71.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954347,7 +955998,20 @@
    "cons_return_2yr": 0.6,
    "path": "staging/retrospective/MA/2012-06-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.2,
+    "tr_1y": 34.2,
+    "tr_2y": 79.1,
+    "tr_3y": 121.1,
+    "excess_6m": 6.7,
+    "excess_1y": 10.7,
+    "excess_2y": 29.9,
+    "excess_3y": 57.8,
+    "avg_m12_m24": 67.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954366,7 +956030,20 @@
    "cons_return_2yr": -1.3,
    "path": "staging/retrospective/MA/2012-06-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.6,
+    "tr_1y": 32.1,
+    "tr_2y": 70.8,
+    "tr_3y": 121.7,
+    "excess_6m": 5.2,
+    "excess_1y": 10.4,
+    "excess_2y": 18.8,
+    "excess_3y": 54.7,
+    "avg_m12_m24": 65.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954385,7 +956062,20 @@
    "cons_return_2yr": -0.2,
    "path": "staging/retrospective/MA/2012-06-29",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.5,
+    "tr_1y": 33.9,
+    "tr_2y": 71.8,
+    "tr_3y": 117.5,
+    "excess_6m": 8.2,
+    "excess_1y": 13.6,
+    "excess_2y": 22.8,
+    "excess_3y": 58.5,
+    "avg_m12_m24": 68.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954404,7 +956094,20 @@
    "cons_return_2yr": -2.8,
    "path": "staging/retrospective/MA/2012-07-06",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.8,
+    "tr_1y": 35.1,
+    "tr_2y": 74.8,
+    "tr_3y": 116.3,
+    "excess_6m": 6.4,
+    "excess_1y": 12.4,
+    "excess_2y": 23.4,
+    "excess_3y": 55.6,
+    "avg_m12_m24": 64.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954423,7 +956126,20 @@
    "cons_return_2yr": -0.1,
    "path": "staging/retrospective/MA/2012-07-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.2,
+    "tr_1y": 39.8,
+    "tr_2y": 77.8,
+    "tr_3y": 125.0,
+    "excess_6m": 13.5,
+    "excess_1y": 14.0,
+    "excess_2y": 27.9,
+    "excess_3y": 62.4,
+    "avg_m12_m24": 69.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954442,7 +956158,20 @@
    "cons_return_2yr": 1.4,
    "path": "staging/retrospective/MA/2012-07-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.3,
+    "tr_1y": 40.6,
+    "tr_2y": 84.5,
+    "tr_3y": 132.6,
+    "excess_6m": 13.3,
+    "excess_1y": 14.2,
+    "excess_2y": 34.6,
+    "excess_3y": 68.8,
+    "avg_m12_m24": 73.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954461,7 +956190,20 @@
    "cons_return_2yr": -1.7,
    "path": "staging/retrospective/MA/2012-07-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.1,
+    "tr_1y": 37.4,
+    "tr_2y": 74.7,
+    "tr_3y": 118.8,
+    "excess_6m": 9.4,
+    "excess_1y": 13.0,
+    "excess_2y": 27.2,
+    "excess_3y": 61.8,
+    "avg_m12_m24": 68.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": true
+   }
   },
   {
    "ticker": "MA",
@@ -954480,7 +956222,20 @@
    "cons_return_2yr": -11.9,
    "path": "staging/retrospective/MA/2012-08-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.6,
+    "tr_1y": 52.9,
+    "tr_2y": 78.4,
+    "tr_3y": 132.8,
+    "excess_6m": 10.6,
+    "excess_1y": 25.3,
+    "excess_2y": 32.5,
+    "excess_3y": 70.7,
+    "avg_m12_m24": 74.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954499,7 +956254,20 @@
    "cons_return_2yr": -12.4,
    "path": "staging/retrospective/MA/2012-08-10",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.2,
+    "tr_1y": 50.2,
+    "tr_2y": 77.8,
+    "tr_3y": 132.9,
+    "excess_6m": 14.2,
+    "excess_1y": 27.6,
+    "excess_2y": 35.7,
+    "excess_3y": 75.7,
+    "avg_m12_m24": 73.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954518,7 +956286,20 @@
    "cons_return_2yr": -12.6,
    "path": "staging/retrospective/MA/2012-08-17",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.7,
+    "tr_1y": 45.3,
+    "tr_2y": 77.5,
+    "tr_3y": 132.0,
+    "excess_6m": 14.5,
+    "excess_1y": 26.3,
+    "excess_2y": 35.0,
+    "excess_3y": 76.2,
+    "avg_m12_m24": 74.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954537,7 +956318,20 @@
    "cons_return_2yr": -11.7,
    "path": "staging/retrospective/MA/2012-08-24",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.1,
+    "tr_1y": 48.6,
+    "tr_2y": 82.4,
+    "tr_3y": 110.7,
+    "excess_6m": 15.5,
+    "excess_1y": 28.5,
+    "excess_2y": 36.7,
+    "excess_3y": 69.0,
+    "avg_m12_m24": 76.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954556,7 +956350,20 @@
    "cons_return_2yr": -11.8,
    "path": "staging/retrospective/MA/2012-08-31",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.6,
+    "tr_1y": 43.7,
+    "tr_2y": 80.6,
+    "tr_3y": 125.2,
+    "excess_6m": 13.9,
+    "excess_1y": 25.4,
+    "excess_2y": 33.5,
+    "excess_3y": 76.3,
+    "avg_m12_m24": 77.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954575,7 +956382,20 @@
    "cons_return_2yr": -9.5,
    "path": "staging/retrospective/MA/2012-09-07",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.9,
+    "tr_1y": 46.4,
+    "tr_2y": 77.5,
+    "tr_3y": 110.2,
+    "excess_6m": 12.4,
+    "excess_1y": 29.0,
+    "excess_2y": 33.4,
+    "excess_3y": 69.2,
+    "avg_m12_m24": 72.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954594,7 +956414,20 @@
    "cons_return_2yr": -13.1,
    "path": "staging/retrospective/MA/2012-09-14",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.2,
+    "tr_1y": 47.1,
+    "tr_2y": 67.4,
+    "tr_3y": 102.8,
+    "excess_6m": 8.5,
+    "excess_1y": 29.9,
+    "excess_2y": 27.5,
+    "excess_3y": 62.2,
+    "avg_m12_m24": 65.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954613,7 +956446,20 @@
    "cons_return_2yr": -14.1,
    "path": "staging/retrospective/MA/2012-09-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.0,
+    "tr_1y": 49.6,
+    "tr_2y": 69.4,
+    "tr_3y": 105.0,
+    "excess_6m": 5.0,
+    "excess_1y": 30.3,
+    "excess_2y": 27.0,
+    "excess_3y": 62.7,
+    "avg_m12_m24": 64.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954632,7 +956478,20 @@
    "cons_return_2yr": -12.6,
    "path": "staging/retrospective/MA/2012-09-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.0,
+    "tr_1y": 51.4,
+    "tr_2y": 67.5,
+    "tr_3y": 98.3,
+    "excess_6m": 10.0,
+    "excess_1y": 31.7,
+    "excess_2y": 25.1,
+    "excess_3y": 59.9,
+    "avg_m12_m24": 67.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954651,7 +956510,20 @@
    "cons_return_2yr": -16.9,
    "path": "staging/retrospective/MA/2012-10-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.0,
+    "tr_1y": 42.0,
+    "tr_2y": 57.5,
+    "tr_3y": 100.9,
+    "excess_6m": 4.7,
+    "excess_1y": 24.1,
+    "excess_2y": 18.2,
+    "excess_3y": 57.4,
+    "avg_m12_m24": 59.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954670,7 +956542,20 @@
    "cons_return_2yr": -16.6,
    "path": "staging/retrospective/MA/2012-10-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 12.8,
+    "tr_1y": 45.0,
+    "tr_2y": 50.3,
+    "tr_3y": 106.9,
+    "excess_6m": 0.5,
+    "excess_1y": 23.5,
+    "excess_2y": 12.0,
+    "excess_3y": 58.0,
+    "avg_m12_m24": 60.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954689,7 +956574,20 @@
    "cons_return_2yr": -16.0,
    "path": "staging/retrospective/MA/2012-10-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 11.2,
+    "tr_1y": 52.6,
+    "tr_2y": 53.6,
+    "tr_3y": 110.7,
+    "excess_6m": 1.6,
+    "excess_1y": 28.6,
+    "excess_2y": 17.2,
+    "excess_3y": 61.0,
+    "avg_m12_m24": 61.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954708,7 +956606,20 @@
    "cons_return_2yr": -12.8,
    "path": "staging/retrospective/MA/2012-10-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.4,
+    "tr_1y": 60.2,
+    "tr_2y": 64.8,
+    "tr_3y": 122.8,
+    "excess_6m": 5.2,
+    "excess_1y": 33.4,
+    "excess_2y": 20.8,
+    "excess_3y": 68.4,
+    "avg_m12_m24": 67.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954727,7 +956638,20 @@
    "cons_return_2yr": -21.4,
    "path": "staging/retrospective/MA/2012-11-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.4,
+    "tr_1y": 57.8,
+    "tr_2y": 80.1,
+    "tr_3y": 114.0,
+    "excess_6m": 3.3,
+    "excess_1y": 32.1,
+    "excess_2y": 33.9,
+    "excess_3y": 60.5,
+    "avg_m12_m24": 62.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954746,7 +956670,20 @@
    "cons_return_2yr": -20.7,
    "path": "staging/retrospective/MA/2012-11-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.0,
+    "tr_1y": 58.5,
+    "tr_2y": 83.9,
+    "tr_3y": 119.0,
+    "excess_6m": -0.2,
+    "excess_1y": 27.7,
+    "excess_2y": 31.6,
+    "excess_3y": 60.3,
+    "avg_m12_m24": 64.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954765,7 +956702,20 @@
    "cons_return_2yr": -20.7,
    "path": "staging/retrospective/MA/2012-11-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.9,
+    "tr_1y": 62.4,
+    "tr_2y": 82.3,
+    "tr_3y": 114.4,
+    "excess_6m": 0.4,
+    "excess_1y": 27.9,
+    "excess_2y": 27.4,
+    "excess_3y": 55.4,
+    "avg_m12_m24": 64.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954784,7 +956734,20 @@
    "cons_return_2yr": -23.5,
    "path": "staging/retrospective/MA/2012-11-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.6,
+    "tr_1y": 57.2,
+    "tr_2y": 77.4,
+    "tr_3y": 109.2,
+    "excess_6m": 0.3,
+    "excess_1y": 26.9,
+    "excess_2y": 26.2,
+    "excess_3y": 53.3,
+    "avg_m12_m24": 59.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954803,7 +956766,20 @@
    "cons_return_2yr": -24.6,
    "path": "staging/retrospective/MA/2012-11-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.1,
+    "tr_1y": 56.1,
+    "tr_2y": 80.0,
+    "tr_3y": 103.0,
+    "excess_6m": 0.2,
+    "excess_1y": 26.4,
+    "excess_2y": 29.2,
+    "excess_3y": 48.3,
+    "avg_m12_m24": 57.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954822,7 +956798,20 @@
    "cons_return_2yr": -22.6,
    "path": "staging/retrospective/MA/2012-12-07",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.1,
+    "tr_1y": 59.8,
+    "tr_2y": 88.5,
+    "tr_3y": 108.2,
+    "excess_6m": 2.2,
+    "excess_1y": 30.3,
+    "excess_2y": 37.4,
+    "excess_3y": 54.0,
+    "avg_m12_m24": 62.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954841,7 +956830,20 @@
    "cons_return_2yr": -23.6,
    "path": "staging/retrospective/MA/2012-12-14",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.6,
+    "tr_1y": 63.8,
+    "tr_2y": 75.8,
+    "tr_3y": 102.3,
+    "excess_6m": 2.6,
+    "excess_1y": 36.1,
+    "excess_2y": 29.4,
+    "excess_3y": 51.7,
+    "avg_m12_m24": 60.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954860,7 +956862,20 @@
    "cons_return_2yr": -25.4,
    "path": "staging/retrospective/MA/2012-12-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 16.3,
+    "tr_1y": 66.0,
+    "tr_2y": 76.4,
+    "tr_3y": 99.2,
+    "excess_6m": 3.9,
+    "excess_1y": 36.5,
+    "excess_2y": 26.8,
+    "excess_3y": 50.0,
+    "avg_m12_m24": 56.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954879,7 +956894,20 @@
    "cons_return_2yr": -23.7,
    "path": "staging/retrospective/MA/2012-12-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.1,
+    "tr_1y": 71.8,
+    "tr_2y": 83.0,
+    "tr_3y": 106.6,
+    "excess_6m": 3.5,
+    "excess_1y": 38.1,
+    "excess_2y": 29.0,
+    "excess_3y": 51.9,
+    "avg_m12_m24": 60.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954898,7 +956926,20 @@
    "cons_return_2yr": -27.9,
    "path": "staging/retrospective/MA/2013-01-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.9,
+    "tr_1y": 63.0,
+    "tr_2y": 68.9,
+    "tr_3y": 88.1,
+    "excess_6m": 3.7,
+    "excess_1y": 35.8,
+    "excess_2y": 23.7,
+    "excess_3y": 42.9,
+    "avg_m12_m24": 51.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954917,7 +956958,20 @@
    "cons_return_2yr": -30.3,
    "path": "staging/retrospective/MA/2013-01-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 13.9,
+    "tr_1y": 58.4,
+    "tr_2y": 61.2,
+    "tr_3y": 74.1,
+    "excess_6m": -1.0,
+    "excess_1y": 31.0,
+    "excess_2y": 17.4,
+    "excess_3y": 35.7,
+    "avg_m12_m24": 46.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954936,7 +956990,20 @@
    "cons_return_2yr": -29.3,
    "path": "staging/retrospective/MA/2013-01-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.8,
+    "tr_1y": 57.6,
+    "tr_2y": 62.3,
+    "tr_3y": 73.1,
+    "excess_6m": -0.1,
+    "excess_1y": 31.6,
+    "excess_2y": 21.6,
+    "excess_3y": 38.8,
+    "avg_m12_m24": 48.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954955,7 +957022,20 @@
    "cons_return_2yr": -29.1,
    "path": "staging/retrospective/MA/2013-01-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.5,
+    "tr_1y": 51.7,
+    "tr_2y": 64.0,
+    "tr_3y": 69.8,
+    "excess_6m": 2.1,
+    "excess_1y": 30.4,
+    "excess_2y": 22.8,
+    "excess_3y": 37.4,
+    "avg_m12_m24": 49.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954974,7 +957054,20 @@
    "cons_return_2yr": -9.4,
    "path": "staging/retrospective/MA/2013-02-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 24.8,
+    "tr_1y": 46.5,
+    "tr_2y": 59.6,
+    "tr_3y": 73.7,
+    "excess_6m": 11.0,
+    "excess_1y": 26.4,
+    "excess_2y": 23.0,
+    "excess_3y": 38.1,
+    "avg_m12_m24": 49.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -954993,7 +957086,20 @@
    "cons_return_2yr": -10.4,
    "path": "staging/retrospective/MA/2013-02-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 23.4,
+    "tr_1y": 46.1,
+    "tr_2y": 62.0,
+    "tr_3y": 56.5,
+    "excess_6m": 10.5,
+    "excess_1y": 25.5,
+    "excess_2y": 21.8,
+    "excess_3y": 26.9,
+    "avg_m12_m24": 48.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955012,7 +957118,20 @@
    "cons_return_2yr": -9.7,
    "path": "staging/retrospective/MA/2013-02-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.5,
+    "tr_1y": 48.5,
+    "tr_2y": 68.1,
+    "tr_3y": 65.0,
+    "excess_6m": 8.1,
+    "excess_1y": 25.3,
+    "excess_2y": 25.4,
+    "excess_3y": 34.9,
+    "avg_m12_m24": 49.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955031,7 +957150,20 @@
    "cons_return_2yr": -9.8,
    "path": "staging/retrospective/MA/2013-02-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 18.8,
+    "tr_1y": 45.1,
+    "tr_2y": 74.8,
+    "tr_3y": 70.4,
+    "excess_6m": 8.5,
+    "excess_1y": 21.8,
+    "excess_2y": 31.0,
+    "excess_3y": 34.7,
+    "avg_m12_m24": 49.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955050,7 +957182,20 @@
    "cons_return_2yr": -8.8,
    "path": "staging/retrospective/MA/2013-03-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.2,
+    "tr_1y": 50.5,
+    "tr_2y": 75.4,
+    "tr_3y": 76.6,
+    "excess_6m": 8.6,
+    "excess_1y": 25.8,
+    "excess_2y": 32.2,
+    "excess_3y": 38.9,
+    "avg_m12_m24": 51.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955069,7 +957214,20 @@
    "cons_return_2yr": -10.7,
    "path": "staging/retrospective/MA/2013-03-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 20.5,
+    "tr_1y": 47.8,
+    "tr_2y": 73.0,
+    "tr_3y": 66.8,
+    "excess_6m": 12.7,
+    "excess_1y": 24.5,
+    "excess_2y": 34.9,
+    "excess_3y": 31.9,
+    "avg_m12_m24": 49.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955088,7 +957246,20 @@
    "cons_return_2yr": -9.0,
    "path": "staging/retrospective/MA/2013-03-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.5,
+    "tr_1y": 47.5,
+    "tr_2y": 70.5,
+    "tr_3y": 74.8,
+    "excess_6m": 19.3,
+    "excess_1y": 27.3,
+    "excess_2y": 34.2,
+    "excess_3y": 38.2,
+    "avg_m12_m24": 52.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955107,7 +957278,20 @@
    "cons_return_2yr": -8.7,
    "path": "staging/retrospective/MA/2013-03-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.7,
+    "tr_1y": 47.4,
+    "tr_2y": 75.1,
+    "tr_3y": 80.1,
+    "excess_6m": 21.9,
+    "excess_1y": 25.5,
+    "excess_2y": 35.1,
+    "excess_3y": 41.1,
+    "avg_m12_m24": 53.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955126,7 +957310,20 @@
    "cons_return_2yr": -12.7,
    "path": "staging/retrospective/MA/2013-03-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.2,
+    "tr_1y": 35.8,
+    "tr_2y": 62.7,
+    "tr_3y": 71.3,
+    "excess_6m": 17.3,
+    "excess_1y": 15.2,
+    "excess_2y": 26.6,
+    "excess_3y": 34.1,
+    "avg_m12_m24": 47.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955145,7 +957342,20 @@
    "cons_return_2yr": -11.1,
    "path": "staging/retrospective/MA/2013-04-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 26.8,
+    "tr_1y": 36.2,
+    "tr_2y": 65.1,
+    "tr_3y": 80.1,
+    "excess_6m": 16.8,
+    "excess_1y": 13.8,
+    "excess_2y": 27.2,
+    "excess_3y": 40.9,
+    "avg_m12_m24": 50.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955164,7 +957374,20 @@
    "cons_return_2yr": -11.3,
    "path": "staging/retrospective/MA/2013-04-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.6,
+    "tr_1y": 29.5,
+    "tr_2y": 67.8,
+    "tr_3y": 79.1,
+    "excess_6m": 20.3,
+    "excess_1y": 13.0,
+    "excess_2y": 30.9,
+    "excess_3y": 42.0,
+    "avg_m12_m24": 50.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955183,7 +957406,20 @@
    "cons_return_2yr": -9.5,
    "path": "staging/retrospective/MA/2013-04-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 37.2,
+    "tr_1y": 42.7,
+    "tr_2y": 68.2,
+    "tr_3y": 89.3,
+    "excess_6m": 24.0,
+    "excess_1y": 20.6,
+    "excess_2y": 29.7,
+    "excess_3y": 46.8,
+    "avg_m12_m24": 54.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955202,7 +957438,20 @@
    "cons_return_2yr": -11.7,
    "path": "staging/retrospective/MA/2013-04-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.4,
+    "tr_1y": 32.6,
+    "tr_2y": 71.1,
+    "tr_3y": 84.7,
+    "excess_6m": 23.2,
+    "excess_1y": 12.7,
+    "excess_2y": 32.7,
+    "excess_3y": 45.2,
+    "avg_m12_m24": 50.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955221,7 +957470,20 @@
    "cons_return_2yr": -15.4,
    "path": "staging/retrospective/MA/2013-05-02",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 35.4,
+    "tr_1y": 35.9,
+    "tr_2y": 68.9,
+    "tr_3y": 82.1,
+    "excess_6m": 24.1,
+    "excess_1y": 16.0,
+    "excess_2y": 32.3,
+    "excess_3y": 44.6,
+    "avg_m12_m24": 48.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955240,7 +957502,20 @@
    "cons_return_2yr": -16.9,
    "path": "staging/retrospective/MA/2013-05-10",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.5,
+    "tr_1y": 34.6,
+    "tr_2y": 70.0,
+    "tr_3y": 78.7,
+    "excess_6m": 23.0,
+    "excess_1y": 17.4,
+    "excess_2y": 36.0,
+    "excess_3y": 44.0,
+    "avg_m12_m24": 46.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955259,7 +957534,20 @@
    "cons_return_2yr": -21.1,
    "path": "staging/retrospective/MA/2013-05-17",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.8,
+    "tr_1y": 26.7,
+    "tr_2y": 60.9,
+    "tr_3y": 66.2,
+    "excess_6m": 20.0,
+    "excess_1y": 12.0,
+    "excess_2y": 29.2,
+    "excess_3y": 36.4,
+    "avg_m12_m24": 39.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955278,7 +957566,20 @@
    "cons_return_2yr": -19.3,
    "path": "staging/retrospective/MA/2013-05-24",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 32.2,
+    "tr_1y": 34.4,
+    "tr_2y": 63.7,
+    "tr_3y": 71.6,
+    "excess_6m": 21.8,
+    "excess_1y": 17.1,
+    "excess_2y": 30.4,
+    "excess_3y": 38.7,
+    "avg_m12_m24": 43.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955297,7 +957598,20 @@
    "cons_return_2yr": -19.1,
    "path": "staging/retrospective/MA/2013-05-31",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 33.6,
+    "tr_1y": 34.7,
+    "tr_2y": 63.3,
+    "tr_3y": 73.2,
+    "excess_6m": 21.9,
+    "excess_1y": 14.6,
+    "excess_2y": 29.6,
+    "excess_3y": 37.4,
+    "avg_m12_m24": 44.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955316,7 +957630,20 @@
    "cons_return_2yr": -18.5,
    "path": "staging/retrospective/MA/2013-06-07",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 34.2,
+    "tr_1y": 37.4,
+    "tr_2y": 65.1,
+    "tr_3y": 73.5,
+    "excess_6m": 23.3,
+    "excess_1y": 16.7,
+    "excess_2y": 33.3,
+    "excess_3y": 38.0,
+    "avg_m12_m24": 46.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955335,7 +957662,20 @@
    "cons_return_2yr": -19.2,
    "path": "staging/retrospective/MA/2013-06-14",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.2,
+    "tr_1y": 33.6,
+    "tr_2y": 65.7,
+    "tr_3y": 67.5,
+    "excess_6m": 28.0,
+    "excess_1y": 12.5,
+    "excess_2y": 32.5,
+    "excess_3y": 32.8,
+    "avg_m12_m24": 45.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955354,7 +957694,20 @@
    "cons_return_2yr": -19.5,
    "path": "staging/retrospective/MA/2013-06-21",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 42.7,
+    "tr_1y": 29.3,
+    "tr_2y": 66.9,
+    "tr_3y": 68.7,
+    "excess_6m": 27.4,
+    "excess_1y": 3.9,
+    "excess_2y": 29.6,
+    "excess_3y": 30.1,
+    "avg_m12_m24": 45.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955373,7 +957726,20 @@
    "cons_return_2yr": -19.7,
    "path": "staging/retrospective/MA/2013-06-28",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 44.3,
+    "tr_1y": 28.4,
+    "tr_2y": 66.0,
+    "tr_3y": 60.1,
+    "excess_6m": 28.6,
+    "excess_1y": 4.1,
+    "excess_2y": 30.5,
+    "excess_3y": 26.0,
+    "avg_m12_m24": 46.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955392,7 +957758,20 @@
    "cons_return_2yr": -22.5,
    "path": "staging/retrospective/MA/2013-07-05",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.7,
+    "tr_1y": 29.4,
+    "tr_2y": 59.8,
+    "tr_3y": 50.8,
+    "excess_6m": 26.4,
+    "excess_1y": 5.7,
+    "excess_2y": 27.9,
+    "excess_3y": 15.7,
+    "avg_m12_m24": 41.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955411,7 +957790,20 @@
    "cons_return_2yr": -23.0,
    "path": "staging/retrospective/MA/2013-07-12",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 39.7,
+    "tr_1y": 27.3,
+    "tr_2y": 59.6,
+    "tr_3y": 53.1,
+    "excess_6m": 28.7,
+    "excess_1y": 7.8,
+    "excess_2y": 31.2,
+    "excess_3y": 17.7,
+    "avg_m12_m24": 41.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955430,7 +957822,20 @@
    "cons_return_2yr": -22.2,
    "path": "staging/retrospective/MA/2013-07-19",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 38.2,
+    "tr_1y": 31.3,
+    "tr_2y": 63.6,
+    "tr_3y": 58.6,
+    "excess_6m": 28.6,
+    "excess_1y": 12.3,
+    "excess_2y": 33.5,
+    "excess_3y": 23.7,
+    "avg_m12_m24": 43.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955449,7 +957854,20 @@
    "cons_return_2yr": -22.9,
    "path": "staging/retrospective/MA/2013-07-26",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 31.5,
+    "tr_1y": 27.3,
+    "tr_2y": 61.8,
+    "tr_3y": 59.1,
+    "excess_6m": 24.7,
+    "excess_1y": 8.3,
+    "excess_2y": 34.3,
+    "excess_3y": 23.8,
+    "avg_m12_m24": 42.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955468,7 +957886,20 @@
    "cons_return_2yr": -19.4,
    "path": "staging/retrospective/MA/2013-08-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 17.3,
+    "tr_1y": 16.6,
+    "tr_2y": 52.2,
+    "tr_3y": 49.7,
+    "excess_6m": 11.9,
+    "excess_1y": 1.7,
+    "excess_2y": 24.4,
+    "excess_3y": 15.6,
+    "avg_m12_m24": 32.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955487,7 +957918,20 @@
    "cons_return_2yr": -18.3,
    "path": "staging/retrospective/MA/2013-08-09",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 19.9,
+    "tr_1y": 18.4,
+    "tr_2y": 54.8,
+    "tr_3y": 54.3,
+    "excess_6m": 12.7,
+    "excess_1y": 2.2,
+    "excess_2y": 27.5,
+    "excess_3y": 18.3,
+    "avg_m12_m24": 35.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955506,7 +957950,20 @@
    "cons_return_2yr": -15.7,
    "path": "staging/retrospective/MA/2013-08-16",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 25.5,
+    "tr_1y": 22.3,
+    "tr_2y": 59.9,
+    "tr_3y": 57.4,
+    "excess_6m": 13.4,
+    "excess_1y": 2.1,
+    "excess_2y": 29.1,
+    "excess_3y": 18.8,
+    "avg_m12_m24": 40.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955525,7 +957982,20 @@
    "cons_return_2yr": -16.8,
    "path": "staging/retrospective/MA/2013-08-23",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 21.2,
+    "tr_1y": 22.8,
+    "tr_2y": 46.4,
+    "tr_3y": 56.5,
+    "excess_6m": 9.7,
+    "excess_1y": 1.1,
+    "excess_2y": 23.1,
+    "excess_3y": 17.9,
+    "avg_m12_m24": 38.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955544,7 +958014,20 @@
    "cons_return_2yr": -14.0,
    "path": "staging/retrospective/MA/2013-08-30",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 28.5,
+    "tr_1y": 25.7,
+    "tr_2y": 56.8,
+    "tr_3y": 63.0,
+    "excess_6m": 13.6,
+    "excess_1y": 0.9,
+    "excess_2y": 30.4,
+    "excess_3y": 22.5,
+    "avg_m12_m24": 43.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955563,7 +958046,20 @@
    "cons_return_2yr": -18.1,
    "path": "staging/retrospective/MA/2013-09-06",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 22.2,
+    "tr_1y": 21.3,
+    "tr_2y": 43.7,
+    "tr_3y": 57.9,
+    "excess_6m": 7.8,
+    "excess_1y": -1.9,
+    "excess_2y": 23.2,
+    "excess_3y": 18.7,
+    "avg_m12_m24": 37.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955582,7 +958078,20 @@
    "cons_return_2yr": -21.8,
    "path": "staging/retrospective/MA/2013-09-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 15.2,
+    "tr_1y": 13.8,
+    "tr_2y": 38.5,
+    "tr_3y": 51.7,
+    "excess_6m": 4.8,
+    "excess_1y": -5.9,
+    "excess_2y": 17.9,
+    "excess_3y": 18.7,
+    "avg_m12_m24": 31.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955601,7 +958110,20 @@
    "cons_return_2yr": -24.0,
    "path": "staging/retrospective/MA/2013-09-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 14.6,
+    "tr_1y": 13.3,
+    "tr_2y": 35.8,
+    "tr_3y": 49.0,
+    "excess_6m": 4.0,
+    "excess_1y": -6.5,
+    "excess_2y": 16.7,
+    "excess_3y": 16.9,
+    "avg_m12_m24": 28.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955620,7 +958142,20 @@
    "cons_return_2yr": -23.6,
    "path": "staging/retrospective/MA/2013-09-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.8,
+    "tr_1y": 10.7,
+    "tr_2y": 35.3,
+    "tr_3y": 51.3,
+    "excess_6m": -2.5,
+    "excess_1y": -8.7,
+    "excess_2y": 16.5,
+    "excess_3y": 16.4,
+    "avg_m12_m24": 29.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955639,7 +958174,20 @@
    "cons_return_2yr": -22.6,
    "path": "staging/retrospective/MA/2013-10-04",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 7.5,
+    "tr_1y": 11.0,
+    "tr_2y": 38.2,
+    "tr_3y": 52.9,
+    "excess_6m": -4.0,
+    "excess_1y": -7.6,
+    "excess_2y": 18.1,
+    "excess_3y": 18.5,
+    "avg_m12_m24": 31.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955658,7 +958206,20 @@
    "cons_return_2yr": -23.8,
    "path": "staging/retrospective/MA/2013-10-11",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.7,
+    "tr_1y": 3.7,
+    "tr_2y": 41.6,
+    "tr_3y": 50.8,
+    "excess_6m": -7.0,
+    "excess_1y": -10.4,
+    "excess_2y": 18.8,
+    "excess_3y": 18.3,
+    "avg_m12_m24": 30.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955677,7 +958238,20 @@
    "cons_return_2yr": -27.1,
    "path": "staging/retrospective/MA/2013-10-18",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 4.0,
+    "tr_1y": 0.7,
+    "tr_2y": 38.0,
+    "tr_3y": 44.8,
+    "excess_6m": -4.0,
+    "excess_1y": -9.5,
+    "excess_2y": 17.0,
+    "excess_3y": 15.3,
+    "avg_m12_m24": 25.4,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955696,7 +958270,20 @@
    "cons_return_2yr": -28.0,
    "path": "staging/retrospective/MA/2013-10-25",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.1,
+    "tr_1y": 2.8,
+    "tr_2y": 39.4,
+    "tr_3y": 44.7,
+    "excess_6m": -9.0,
+    "excess_1y": -10.9,
+    "excess_2y": 17.0,
+    "excess_3y": 16.0,
+    "avg_m12_m24": 24.6,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955715,7 +958302,20 @@
    "cons_return_2yr": -28.8,
    "path": "staging/retrospective/MA/2013-11-01",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.9,
+    "tr_1y": 14.2,
+    "tr_2y": 35.7,
+    "tr_3y": 44.8,
+    "excess_6m": -7.0,
+    "excess_1y": -2.4,
+    "excess_2y": 13.3,
+    "excess_3y": 18.1,
+    "avg_m12_m24": 22.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955734,7 +958334,20 @@
    "cons_return_2yr": -28.6,
    "path": "staging/retrospective/MA/2013-11-08",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.4,
+    "tr_1y": 16.1,
+    "tr_2y": 39.7,
+    "tr_3y": 46.4,
+    "excess_6m": -5.5,
+    "excess_1y": -0.7,
+    "excess_2y": 16.8,
+    "excess_3y": 18.8,
+    "avg_m12_m24": 23.8,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955753,7 +958366,20 @@
    "cons_return_2yr": -30.2,
    "path": "staging/retrospective/MA/2013-11-15",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -2.6,
+    "tr_1y": 12.3,
+    "tr_2y": 30.2,
+    "tr_3y": 38.7,
+    "excess_6m": -7.6,
+    "excess_1y": -3.2,
+    "excess_2y": 13.4,
+    "excess_3y": 10.6,
+    "avg_m12_m24": 21.2,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955772,7 +958398,20 @@
    "cons_return_2yr": -30.4,
    "path": "staging/retrospective/MA/2013-11-22",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 0.7,
+    "tr_1y": 12.9,
+    "tr_2y": 33.3,
+    "tr_3y": 42.8,
+    "excess_6m": -5.2,
+    "excess_1y": -3.5,
+    "excess_2y": 13.2,
+    "excess_3y": 14.1,
+    "avg_m12_m24": 21.3,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955791,7 +958430,20 @@
    "cons_return_2yr": -31.0,
    "path": "staging/retrospective/MA/2013-11-29",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 1.2,
+    "tr_1y": 15.3,
+    "tr_2y": 31.1,
+    "tr_3y": 38.9,
+    "excess_6m": -6.1,
+    "excess_1y": -1.2,
+    "excess_2y": 11.0,
+    "excess_3y": 10.1,
+    "avg_m12_m24": 20.5,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955810,7 +958462,20 @@
    "cons_return_2yr": -30.8,
    "path": "staging/retrospective/MA/2013-12-06",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": 2.4,
+    "tr_1y": 18.0,
+    "tr_2y": 31.6,
+    "tr_3y": 36.9,
+    "excess_6m": -6.5,
+    "excess_1y": 1.0,
+    "excess_2y": 11.4,
+    "excess_3y": 7.6,
+    "avg_m12_m24": 21.1,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955829,7 +958494,20 @@
    "cons_return_2yr": -32.9,
    "path": "staging/retrospective/MA/2013-12-13",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -3.3,
+    "tr_1y": 7.3,
+    "tr_2y": 21.7,
+    "tr_3y": 33.5,
+    "excess_6m": -13.4,
+    "excess_1y": -7.5,
+    "excess_2y": 4.0,
+    "excess_3y": -1.3,
+    "avg_m12_m24": 16.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955848,7 +958526,20 @@
    "cons_return_2yr": -35.3,
    "path": "staging/retrospective/MA/2013-12-20",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -9.4,
+    "tr_1y": 6.3,
+    "tr_2y": 19.2,
+    "tr_3y": 30.2,
+    "excess_6m": -18.3,
+    "excess_1y": -9.5,
+    "excess_2y": 4.6,
+    "excess_3y": -1.4,
+    "avg_m12_m24": 13.0,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955867,7 +958558,20 @@
    "cons_return_2yr": -36.1,
    "path": "staging/retrospective/MA/2013-12-27",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.1,
+    "tr_1y": 6.6,
+    "tr_2y": 20.4,
+    "tr_3y": 28.8,
+    "excess_6m": -18.5,
+    "excess_1y": -8.9,
+    "excess_2y": 4.1,
+    "excess_3y": -1.1,
+    "avg_m12_m24": 11.7,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MA",
@@ -955886,7 +958590,20 @@
    "cons_return_2yr": -36.7,
    "path": "staging/retrospective/MA/2013-12-31",
    "generated": "2026-12-14",
-   "outcome": null
+   "outcome": {
+    "hindsight": true,
+    "tr_6m": -11.8,
+    "tr_1y": 4.6,
+    "tr_2y": 19.6,
+    "tr_3y": 25.8,
+    "excess_6m": -18.7,
+    "excess_1y": -9.9,
+    "excess_2y": 3.8,
+    "excess_3y": -2.1,
+    "avg_m12_m24": 10.9,
+    "scenario_landing_2y": "BULL",
+    "call_hit_2y": false
+   }
   },
   {
    "ticker": "MAR",
