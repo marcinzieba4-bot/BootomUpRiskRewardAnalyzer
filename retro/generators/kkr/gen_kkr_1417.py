@@ -398,7 +398,7 @@ buyback_programs = [
 ADDS = [("0001104659-14-011259", "the completion of the Avoca Capital acquisition (Item 7.01): Avoca in the figures as published"),
         ("0001104659-14-019962", "a director's appointment (Items 5.02, 7.01): no figure"),
         ("0001104659-14-034655", "the completion of the acquisition of KKR Financial Holdings LLC (Items 2.01, 7.01): KFN in the figures "
-                                 "as published from the Q2 2014 release; the common units issued reach BASE through the diluted count"),
+                                 "as published from its 2014-04-30 completion; the common units issued reach BASE through the diluted count"),
         ("0001104659-14-040584", "a senior notes offering of KKR Group Finance Co. III LLC (Item 7.01): no revenue, EPS or margin figure"),
         ("0001104659-14-040754", "the pricing of the senior notes (Item 7.01): debt, no guided figure"),
         ("0001104659-14-042490", "the senior notes indenture (Items 1.01, 2.03): debt, no guided figure"),

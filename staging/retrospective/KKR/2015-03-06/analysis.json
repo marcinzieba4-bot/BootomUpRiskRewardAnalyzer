@@ -1,0 +1,194 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KKR",
+ "company": "KKR & Co. L.P.",
+ "as_of": "2015-03-06",
+ "price_date": "2015-03-06",
+ "price": 23.71,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); alternative asset manager signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY14 history (KK5, the FY2014 10-K): the FY2014 10-K uses 'cyclical' once, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'), not for its business (asserted), so the kind is DURABLE (label only; the CHTR and NFLX reading of a 'cyclical' that names the environment): an alternative asset manager whose fees, carried interest and principal investments ride the markets: 'Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.' 'Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds and other investment vehicles and our balance sheet assets and the fees earned from our businesses.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': OFFSHORE and CLOUD name no asset manager (the FY2014 10-K does not use the words 'offshore', 'outsourcing' or 'cloud', asserted); ECOMMERCE: its scope names physical retail and distribution, not an asset manager, and the FY2014 10-K does not use the words 'e-commerce' or 'online retail' (asserted)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY14 history (KK5, the FY2014 10-K): the FY2014 10-K uses 'cyclical' once, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated'), not for its business (asserted), so the kind is DURABLE (label only; the CHTR and NFLX reading of a 'cyclical' that names the environment): an alternative asset manager whose fees, carried interest and principal investments ride the markets: 'Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.' 'Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds and other investment vehicles and our balance sheet assets and the fees earned from our businesses.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': OFFSHORE and CLOUD name no asset manager (the FY2014 10-K does not use the words 'offshore', 'outsourcing' or 'cloud', asserted); ECOMMERCE: its scope names physical retail and distribution, not an asset manager, and the FY2014 10-K does not use the words 'e-commerce' or 'online retail' (asserted). durable franchise (obsolescence risk 2/5); price rich; +86% to EPP floor; model-vs-market gap +0.97; conservative 2yr -39%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 12.76,
+  "epp_gap_pct": 85.8,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.35,
+  "sca": -0.055,
+  "adj_composite": 2.195,
+  "market_composite": 1.22,
+  "adj_gap": 0.97,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": -38.9,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.0,
+    "pe": 6.3,
+    "price": 0,
+    "desc": "EPS -99.4%/yr (worst year FY10-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.72,
+    "pe": 10.0,
+    "price": 7,
+    "desc": "EPS -21.2%/yr (Q4 fees + margin + buyback); P/E at its 4.6-yr median"
+   },
+   "BULL": {
+    "eps": 0.98,
+    "pe": 21.1,
+    "price": 21,
+    "desc": "EPS -8.0%/yr (FY10-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 266.8,
+    "pe": 1542.0,
+    "price": 411406,
+    "desc": "EPS +1416.6%/yr (best 2-yr run FY10-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 85.8,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.02,
+   "epp_gap_pct": 85.8,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": -38.9,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 85.8,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 85.8,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 85.8,
+   "adj_gap": 1.14,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 85.8,
+   "adj_gap": 1.28,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 46.0,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.9,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 85.8,
+   "adj_gap": 0.97,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -38.9,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "KKR (retrospective, 2015-03-06) ✕ AVOID — Ratio B infx (100.0% downside to Bear $0 / +-11.4% upside to Bull $21) | Adj composite 2.19 vs market 1.22: gap +0.97 [UNDERVALUED] | +86% above the EPP floor $13 (11x FY15E $1.16) | Conservative 2-yr case: -38.9% total (-19.5%/yr) | At 20.4x FY15E the 15% hurdle price $31 sits above the BULL case; fees -5.3% and AUM +4.5% in Q4 2014, forward revenues -5.3% (no FY15 revenue guide in numbers, Q4 2014 GAAP fees); no theme in the registry is live for an alternative asset manager on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "KK5",
+   "published": "2015-03-02",
+   "filed": "2015-02-27 17:07 ET (after the close)",
+   "accession": "0001047469-15-001418",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000104746915001418/a2223180z10-k.htm",
+   "supports": "Item 6 selected financial data 2010-2014 (fees, net income attributable to KKR & Co. L.P., diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK44",
+   "published": "2015-02-10",
+   "filed": "2015-02-10 08:03 ET (before the open)",
+   "accession": "0001157523-15-000486",
+   "title": "KKR & Co. L.P. Q4 2014 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752315000486/a51036546_ex991.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  {
+   "id": "KK43",
+   "published": "2014-10-23",
+   "filed": "2014-10-23 08:04 ET (before the open)",
+   "accession": "0001157523-14-004033",
+   "title": "KKR & Co. L.P. Q3 2014 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000115752314004033/a50967967ex99_1.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-03-06",
+   "title": "Yahoo Finance daily prices, KKR & Co. L.P. (NYSE: KKR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KKR/history",
+   "supports": "close $23.71 as traded on AS_OF, 52-week range, realized vol, beta, the 4.6-yr P/E distribution from the listing (2010-07-15)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}

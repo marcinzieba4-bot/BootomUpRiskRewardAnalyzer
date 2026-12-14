@@ -1,0 +1,203 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "KKR",
+ "company": "KKR & Co. L.P.",
+ "as_of": "2017-02-17",
+ "price_date": "2017-02-17",
+ "price": 18.25,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); alternative asset manager signals",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "FY16 history (KK6, the FY2015 10-K): the FY2015 10-K uses 'cyclical' twice, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated') and for the credit markets ('Additionally, credit spreads in the lowest rated high yield bonds have increased from cyclical lows in 2014, and financing sources particularly in the U.S., are exercising caution in providing new credits.'), not for its business (asserted), so the kind is DURABLE (label only; the CHTR and NFLX reading of a 'cyclical' that names the environment): an alternative asset manager whose fees, carried interest and principal investments ride the markets: 'Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.' 'Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds, other investment vehicles and our principal assets and the fees earned from our businesses.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': OFFSHORE and CLOUD name no asset manager (the FY2015 10-K does not use the words 'offshore', 'outsourcing' or 'cloud', asserted); ECOMMERCE: its scope names physical retail and distribution, not an asset manager, and the FY2015 10-K does not use the words 'e-commerce' or 'online retail' (asserted); STREAMING: its scope names linear TV networks and pay-TV bundles, not an asset manager, and the FY2015 10-K does not use the words 'streaming' or 'cord-cutting' (asserted); ENERGY_TRANSITION: in scope, as KKR's energy funds and balance sheet hold oil and natural gas properties ('Failure of such operators to comply with applicable laws, rules and regulations could result in liabilities to us, reduce the value of our interest in the oil and natural gas properties, adversely affect our cash flows and results of operations.' 'As we make additional investments in oil and gas companies and assets, the value of our portfolio and the investment income we realize may become increasingly sensitive to oil and gas prices.'), but the FY2015 10-K names no climate change, greenhouse gas, carbon or decarbonisation (asserted), so no dated evidence puts it on the watch list (the PEP and MNST GLP1 rule, text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "FY16 history (KK6, the FY2015 10-K): the FY2015 10-K uses 'cyclical' twice, for the environments of its investment record ('despite the cyclical and sometimes challenging environments in which we have operated') and for the credit markets ('Additionally, credit spreads in the lowest rated high yield bonds have increased from cyclical lows in 2014, and financing sources particularly in the U.S., are exercising caution in providing new credits.'), not for its business (asserted), so the kind is DURABLE (label only; the CHTR and NFLX reading of a 'cyclical' that names the environment): an alternative asset manager whose fees, carried interest and principal investments ride the markets: 'Difficult market conditions can adversely affect our business in many ways, including by reducing the value or performance of the investments that we manage or by reducing the ability of our funds to raise or deploy capital, each of which could negatively impact our net income and cash flow and adversely affect our financial condition.' 'Our earnings are highly variable from quarter to quarter due to the volatility of investment returns of most of our funds, other investment vehicles and our principal assets and the fees earned from our businesses.'; of the live disruption themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining': OFFSHORE and CLOUD name no asset manager (the FY2015 10-K does not use the words 'offshore', 'outsourcing' or 'cloud', asserted); ECOMMERCE: its scope names physical retail and distribution, not an asset manager, and the FY2015 10-K does not use the words 'e-commerce' or 'online retail' (asserted); STREAMING: its scope names linear TV networks and pay-TV bundles, not an asset manager, and the FY2015 10-K does not use the words 'streaming' or 'cord-cutting' (asserted); ENERGY_TRANSITION: in scope, as KKR's energy funds and balance sheet hold oil and natural gas properties ('Failure of such operators to comply with applicable laws, rules and regulations could result in liabilities to us, reduce the value of our interest in the oil and natural gas properties, adversely affect our cash flows and results of operations.' 'As we make additional investments in oil and gas companies and assets, the value of our portfolio and the investment income we realize may become increasingly sensitive to oil and gas prices.'), but the FY2015 10-K names no climate change, greenhouse gas, carbon or decarbonisation (asserted), so no dated evidence puts it on the watch list (the PEP and MNST GLP1 rule, text only). durable franchise (obsolescence risk 2/5); price rich; Ratio B 1.70x; +106% to EPP floor; model-vs-market gap +1.38; conservative 2yr +30%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.7,
+  "ratio_b_fmt": "1.70x",
+  "epp": 8.85,
+  "epp_gap_pct": 106.2,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.7,
+  "sca": 0.1,
+  "adj_composite": 2.6,
+  "market_composite": 1.22,
+  "adj_gap": 1.38,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 29.6,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.0,
+    "pe": 6.4,
+    "price": 0,
+    "desc": "EPS -99.4%/yr (worst year FY10-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 1.21,
+    "pe": 19.8,
+    "price": 24,
+    "desc": "EPS +43.1%/yr (Q4 fees + margin + buyback); P/E at its 6.6-yr median"
+   },
+   "BULL": {
+    "eps": 1.21,
+    "pe": 24.0,
+    "price": 29,
+    "desc": "EPS +43.1%/yr (FY10-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 135.7,
+    "pe": 1310.0,
+    "price": 177767,
+    "desc": "EPS +1416.6%/yr (best 2-yr run FY10-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.7,
+   "epp_gap_pct": 106.2,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 29.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.01,
+   "epp_gap_pct": 106.2,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 29.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.17,
+   "epp_gap_pct": 106.2,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 29.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.55,
+   "epp_gap_pct": 106.2,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 29.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.87,
+   "epp_gap_pct": 106.2,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 29.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.7,
+   "epp_gap_pct": 106.2,
+   "adj_gap": 1.68,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 29.6,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.7,
+   "epp_gap_pct": 71.8,
+   "adj_gap": 1.48,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 29.6,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.7,
+   "epp_gap_pct": 106.2,
+   "adj_gap": 1.38,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 29.6,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "KKR (retrospective, 2017-02-17) ◐ WATCHLIST — Ratio B 1.70x (100.0% downside to Bear $0 / +58.9% upside to Bull $29) | Adj composite 2.60 vs market 1.22: gap +1.38 [UNDERVALUED] | +106% above the EPP floor $9 (15x FY17E $0.59) | Conservative 2-yr case: +29.6% total (+14.8%/yr) | At 30.9x FY17E the 15% hurdle price $24 sits between the BASE and BULL cases; fees +56.4% and AUM +8.4% in Q4 2016, forward revenues +56.4% (no FY17 revenue guide in numbers, Q4 2016 GAAP fees); ENERGY_TRANSITION is in scope through the energy funds' oil and gas properties, with no dated evidence in KKR's filings; no other live theme covers an alternative asset manager.",
+ "sources": [
+  {
+   "id": "KK6",
+   "published": "2016-02-29",
+   "filed": "2016-02-26 17:20 ET (after the close)",
+   "accession": "0001404912-16-000009",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491216000009/kkr-2015123110xk.htm",
+   "supports": "Item 6 selected financial data 2011-2015 (fees, net income attributable to KKR & Co. L.P., diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK5",
+   "published": "2015-03-02",
+   "filed": "2015-02-27 17:07 ET (after the close)",
+   "accession": "0001047469-15-001418",
+   "title": "KKR & Co. L.P. annual report on Form 10-K for fiscal 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000104746915001418/a2223180z10-k.htm",
+   "supports": "Item 6 selected financial data 2010-2014 (fees, net income attributable to KKR & Co. L.P., diluted earnings per common unit and weighted average common units); the risk factors; the theme readings"
+  },
+  {
+   "id": "KK52",
+   "published": "2017-02-09",
+   "filed": "2017-02-08 21:06 ET (after the close)",
+   "accession": "0001404912-17-000002",
+   "title": "KKR & Co. L.P. Q4 2016 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491217000002/q416earningsrelease.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  {
+   "id": "KK51",
+   "published": "2016-10-25",
+   "filed": "2016-10-24 20:29 ET (after the close)",
+   "accession": "0001404912-16-000019",
+   "title": "KKR & Co. L.P. Q3 2016 earnings release (Form 8-K, Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1404912/000140491216000019/q316earningsrelease.htm",
+   "supports": "the GAAP statement of operations (fees, net income attributable to KKR & Co. L.P. or its common unitholders, diluted earnings per common unit and weighted average common units); the total reportable segments (fees, fee related earnings, AUM, FPAUM); the distribution declared"
+  },
+  {
+   "id": "Y0",
+   "published": "2017-02-17",
+   "title": "Yahoo Finance daily prices, KKR & Co. L.P. (NYSE: KKR) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/KKR/history",
+   "supports": "close $18.25 as traded on AS_OF, 52-week range, realized vol, beta, the 6.6-yr P/E distribution from the listing (2010-07-15)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}
