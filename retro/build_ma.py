@@ -28,8 +28,12 @@ was built or scored):
     presentation (gross operations fees and gross assessments);
   - dividend: the latest declared quarterly rate, from the first filing that states it ('dividends').
 The kind is DURABLE: the 10-Ks tie results to spending but do not call the business cyclical (the LOW, SHW, JPM and V reading). No
-disruption theme in taxonomy_eras.json is live for a payments network in 2008-2009, so the builder refuses events, guides, listings,
-company names, splits and 10-Q restatements until their encodings are decided.
+disruption theme in taxonomy_eras.json is live for a payments network in 2008-2013 (CLOUD, live from 2012-10-30, is quoted as out of
+scope from its live date), so the builder refuses events, guides, listings, company names, splits and 10-Q restatements until their
+encodings are decided.
+2010-2013 (retro/README.md, "MA 2010-2013"): the same rules; a Q4 release that revises an earlier year's company figure restates it from
+its date ('restates' on its full-year actuals: FY2008's $9.41 from the Q4 2009 release), and the presentations' "Thoughts for" slides,
+headings only from the Q4 2009 release ('outlook_headings'), give no field.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it (a release on the week's last trading day, before the open, dates its own week).
@@ -171,8 +175,11 @@ def build(as_of, facts, raw, spx, engine, out):
         if a and a["fy"] not in reported(h):          # the 10-K vintage, once out, wins
             y = str(a["fy"])
             assert a["eps_normalized"] is not None, (p["quarter"], "an excluded Q4 year needs its encoding decided first")
+            # (MA 2010-2013) a Q4 release that revises an earlier year's company figure restates it from its date (the V and JPM
+            # 'restates' encoding: FY2008's $9.41 from the Q4 2009 release, the participating-securities standard)
+            rs = {k: v["eps_normalized"] for k, v in a.get("restates", {}).items() if k in h["eps_normalized"]}
             h.update(fy_label=a["fy_label"],
-                     eps_normalized={**h["eps_normalized"], y: a["eps_normalized"]},
+                     eps_normalized={**h["eps_normalized"], **rs, y: a["eps_normalized"]},
                      revenue_usd_b={**h["revenue_usd_b"], y: a["revenue_usd_b"]},
                      diluted_shares_m={**h["diluted_shares_m"], y: a["diluted_shares_m"]},
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}',
@@ -199,6 +206,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── no outlook in numbers: MasterCard guides neither revenue, EPS nor a margin in any filing of 2007-2009; the presentations'
     # "thoughts" for the year are words, which give no field (the ACN and LOW words rule) and go in the guide line ──
     ow = [p for p in public if p.get("outlook_words") and p.get("outlook_fy") == cur_fy]
+    # (MA 2010-2013) from the Q4 2009 presentation the "Thoughts for" slide lists headings only, the figures given on the call: no field
+    oh = [p for p in public if p.get("outlook_headings") and p.get("outlook_fy") == cur_fy]
     # current-FY EPS: the last full year's (the rollover rule)
     eps_now = eps_hist[last_fy]
     eps_label = f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
@@ -209,7 +218,12 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label = f"{latest['quarter']} net revenue growth (no {fy_now} revenue guide in numbers)"
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
     fy_rev_label = f"the {fwd_label}, YoY, applied to the year"
-    if ow:
+    if oh and (not ow or oh[-1]["published"] > ow[-1]["published"]):
+        guide_text = (f"{fy_now}: no outlook in numbers in any filing; the {oh[-1]['quarter']} presentation lists '{oh[-1]['outlook_headings']}' "
+                      "as headings only (the figures were given on the call, not filed), so it gives no field: the latest quarter's net "
+                      "revenue growth stands in (the UNP rule), the last full year's EPS stands (the rollover rule), and there is no guided "
+                      "margin step; the investment community meetings' longer-term objectives are multi-year and add nothing")
+    elif ow:
         guide_text = (f"{fy_now}: no outlook in numbers in any filing; the {ow[-1]['quarter']} presentation's '{ow[-1]['outlook_words']}' "
                       "is words and gives no field (the ACN words rule): the latest quarter's net revenue growth stands in (the UNP "
                       "rule), the last full year's EPS stands (the rollover rule), and there is no guided margin step")
@@ -268,6 +282,12 @@ def build(as_of, facts, raw, spx, engine, out):
     cat4 = (f"(4) Receivables — {latest['receivables_pct']:+.1f}% against revenue {latest['sales_pct']:+.1f}% in {latest['quarter']} "
             f"({latest['receivables_gap_pp']:+.1f}pp): customers paying more slowly would show here first")
     why = h["why"]
+    # (MA 2010-2013) CLOUD is live from 2012-10-30; its scope names no payments network and no MasterCard 10-K names the cloud, so it is
+    # out of scope: its scope is quoted from its live date (the V and other 2010-2013 readings)
+    cl = retro_tool.load_taxonomy()["themes"]["CLOUD"]
+    if cl["live_from"] <= as_of:
+        why += (f"; CLOUD is live (from {cl['live_from']}) but its scope ('{cl['scope']}') names no payments network and no MasterCard "
+                "10-K names the cloud: out of scope")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
