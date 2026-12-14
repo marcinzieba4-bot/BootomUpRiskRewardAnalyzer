@@ -136,7 +136,9 @@ for name, (ff, e, patch) in V.items():
     elif patch:
         B.compose = patch(orig)
     try:
-        n, nt, mv, span = diff(base, classify_all(ff, e, "v"))
+        res = classify_all(ff, e, "v")
+        json.dump(res, open(os.path.join(OUT, f"variant_{list(V).index(name)}.json"), "w"), indent=0)   # for the hindsight tables only
+        n, nt, mv, span = diff(base, res)
     except AssertionError as ex:
         print(f"{name}: not buildable ({ex})", flush=True)
         B.compose, B.check_rule_t_values, B.check_print = orig, orig_check, orig_print
