@@ -42,6 +42,12 @@ no field); the Q4 2016 release prints no gross revenue, so the net-to-gross sign
 None-tolerant copy (nr_engine), until the FY2016 10-K gives the quarter ('gross_later', the MNST encoding); Mastercard Incorporated from
 2016-09-30 ('company_names'); the live themes CLOUD, ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each vintage's 10-K words
 ('theme_words', the AXP encoding).
+2018-2021 (retro/README.md, "MA 2018-2021"): the company's figures to FY2018, GAAP from the Q2 2019 release, whose non-GAAP methodology
+also removes the recurring equity-investment marks (the prints' 'eps_basis'); each Q4 print's net-to-gross signal n/r until its 10-K
+('gross_later'); the next-quarter net revenue guide of the 8-K of 2020-02-24 ('guides' with a 'quarter': 9-10% currency-neutral
+excluding acquisitions, BASE's next-quarter input) and its revision in words by the 8-K of 2020-03-24 (no field); EV read on each
+vintage's words, out of scope; CRYPTO, whose scope names payments networks, on the watch list from its live date on the 10-K's own
+words ('crypto_quote', the V encoding), with a factor pair only for a crypto offering of Mastercard's own ('crypto_own_quote': none).
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it (a release on the week's last trading day, before the open, dates its own week).
@@ -72,8 +78,11 @@ FACTS = os.path.join(HERE, "facts", "MA.json")
 ENGINE = os.path.join(HERE, "templates", "ma_engine.py.tmpl")
 ENGINE_NR = os.path.join(HERE, "templates", "ma2_engine.py.tmpl")
 # (MA 2014-2017) live themes read on each vintage's own 10-K words ('theme_words'), all out of scope; any other needs an encoding
-READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",
+               "EV", "CRYPTO"}      # (MA 2018-2021) EV read on the vintage's words; CRYPTO on the watch list from its live date
 OUT = os.path.join(ROOT, "staging", "retrospective", "MA")
+GUIDE_KEYS = {"published", "source", "doc", "quarter", "fy", "q_rev_growth", "basis", "quote", "gaap_words", "fy_words", "rows",
+              "note", "words", "withdrawn_fy"}
 SYMBOL = "MA"
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"revenue": (8, 11, 15, 19), "net_to_gross": (-660, -540, -410, 50), "opex_gap": (20, 9, -2, -9),
@@ -254,7 +263,12 @@ def build(as_of, facts, raw, spx, engine, out):
     # no guide, listing change, change of company name, theme event, split or 10-Q restatement is encoded: the builder refuses any
     # such fact until its encoding is decided (MasterCard gives no numeric guide in 2008-2009, retro/README.md, "MA")
     # (MA 2014-2017) splits: on_basis; company names: the latest name public on AS_OF
-    for kind in ("guides", "listings", "events"):
+    # (MA 2018-2021) a guide is a next-quarter net revenue guide ('quarter', 'q_rev_growth' a range or None for words): any other
+    # kind of guide needs an encoding first
+    for g in [g for g in facts.get("guides", []) if g["published"] <= as_of]:
+        if not ("quarter" in g and "q_rev_growth" in g and set(g) <= GUIDE_KEYS):
+            sys.exit(f"{as_of}: the MA builder reads only next-quarter net revenue guides; decide an encoding first")
+    for kind in ("listings", "events"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the MA builder has no encoding for {kind}; decide one first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
@@ -352,7 +366,33 @@ def build(as_of, facts, raw, spx, engine, out):
     fwd_label = f"{latest['quarter']} net revenue growth (no {fy_now} revenue guide in numbers)"
     fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
     fy_rev_label = f"the {fwd_label}, YoY, applied to the year"
-    if oe and (not oh or oe[-1]["published"] > oh[-1]["published"]):
+    # (MA 2018-2021) a next-quarter net revenue guide filed in an 8-K: the latest guide for the quarter after the latest print wins; a
+    # range is BASE's next-quarter input, a revision in words gives no field and the earlier range no longer stands
+    gq = [g for g in facts.get("guides", []) if g["published"] <= as_of and g["quarter"] == next_q]
+    gq_text, guide_ids = None, []
+    fwd_comment = "no revenue guide in numbers: the latest quarter's net revenue growth"
+    if gq:
+        g = gq[-1]
+        guide_ids = [x["source"] for x in gq]
+        if g["q_rev_growth"]:
+            lo, hi = g["q_rev_growth"]
+            fwd = [lo, hi]
+            fwd_label = f"{next_q} net revenue growth guide, {g['basis']} ({g['doc']})"
+            fwd_short, fwd_period = f"{next_q.split()[0]} guide", next_q
+            fy_rev_label = f"the {fwd_label}, applied to the year"
+            fwd_comment = f"the {next_q} net revenue growth guide ({g['basis']}), {g['source']}"
+            gq_text = (f"{fy_now}: {g['doc']} guides {next_q} net revenue growth at {lo:g}-{hi:g}% ('{g['quote']}'), BASE's next-quarter "
+                       f"input (the organic-range reading: {g['basis']}); its GAAP growth is words ('{g['gaap_words']}') and the year's "
+                       f"words ('{g['fy_words']}') give no field; the last full year's EPS stands (the rollover rule), and there is no "
+                       "guided margin step")
+        else:
+            gq_text = (f"{fy_now}: {g['doc']} revises the {next_q} net revenue guide to words ('{g['quote']}') and says '"
+                       f"{g['withdrawn_fy']}': the earlier range ({gq[-2]['q_rev_growth'][0]:g}-{gq[-2]['q_rev_growth'][1]:g}%, "
+                       f"{gq[-2]['doc']}) no longer stands and words give no field, so the latest quarter's net revenue growth stands in "
+                       "(the UNP rule), the last full year's EPS stands (the rollover rule), and there is no guided margin step")
+    if gq_text:
+        guide_text = gq_text
+    elif oe and (not oh or oe[-1]["published"] > oh[-1]["published"]):
         guide_text = (f"{fy_now}: no outlook in numbers in any filing; the {oe[-1]['quarter']} release files no presentation ('"
                       f"{oe[-1]['outlook_elsewhere']}': the slides were posted, not filed), so it gives no field: the latest quarter's net "
                       "revenue growth stands in (the UNP rule), the last full year's EPS stands (the rollover rule), and there is no guided "
@@ -430,8 +470,35 @@ def build(as_of, facts, raw, spx, engine, out):
         live = sorted((t["live_from"], k) for k, t in tax.items() if t["live_from"] <= as_of and k != "OFFSHORE")
         if not {k for _, k in live} <= READ_THEMES:
             sys.exit(f"{as_of}: live themes {live}: the MA builder reads only {sorted(READ_THEMES)}; decide an encoding first")
+        # (MA 2018-2021) CRYPTO's scope names payments networks: from its live date the 10-K's own words put it on the watch list,
+        # company-acknowledged, with no market read (the V encoding); a factor pair that nets to zero only if the 10-K names a crypto
+        # offering of Mastercard's own ('crypto_own_quote'). The theme signal stays at 2/4, so only text changes
+        crypto_live = any(k == "CRYPTO" for _, k in live)
+        if crypto_live:
+            assert h.get("crypto_quote"), (as_of, "CRYPTO is live: the vintage needs its 10-K's crypto words")
         why += "".join(f"; {k} is live (from {d}) but its scope ('{tax[k]['scope']}') names no payments network ({h['theme_words'][k]}): "
-                       "out of scope" for d, k in live)
+                       "out of scope" for d, k in live if k != "CRYPTO")
+        if h.get("why_tail_builder"):     # (MA 2018-2021) the watch-list sentence follows the date, not the vintage
+            why += ("; OFFSHORE is scoped to IT services" + (", and no other live theme names a payments network, so the watch list is "
+                                                             "empty" if not crypto_live else ""))
+        if crypto_live:
+            val_word = "a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median"
+            own = h.get("crypto_own_quote")
+            stage = "crypto"
+            watch = [{"theme": "CRYPTO", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: Mastercard's own {h['fy_label']} 10-K says '{h['crypto_quote']}' ({h['crypto_note']})"
+                                 + (f" It names a crypto offering of its own: '{own}'" if own else "")
+                                 + f". The stock trades at {close / eps_now:.1f}x {fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (CRYPTO) only if dated evidence shows the market pricing crypto "
+                                   "disintermediation of Mastercard's network specifically.")}]
+            if own:
+                factors = [(f"Crypto: Mastercard's own crypto offering ({h['fy_label']} 10-K)", 0.2, 0.10),
+                           (f"Crypto competition ({h['fy_label']} 10-K): cryptocurrencies among the changes in global payments", -0.2, 0.10)]
+            sig_name = "Crypto: disintermediation of card payments"
+            trigger = "Payments move to crypto rails that bypass card networks faster than Mastercard links them to its own"
+            theme_summary = "crypto is live and company-acknowledged; no dated evidence ties the multiple to it"
+            why += (f"; CRYPTO is live (from {tax['CRYPTO']['live_from']}) and its scope ('{tax['CRYPTO']['scope']}') names payments "
+                    "networks: the 10-K's words put it on the watch list, company-acknowledged, with no dated evidence that the market "
+                    "prices it for Mastercard")
     elif cl["live_from"] <= as_of:
         why += (f"; CLOUD is live (from {cl['live_from']}) but its scope ('{cl['scope']}') names no payments network and no MasterCard "
                 "10-K names the cloud: out of scope")
@@ -452,7 +519,7 @@ def build(as_of, facts, raw, spx, engine, out):
         company, name_ids = names[-1]["name"], [names[-1]["source"]]
     rr_ids = [p["source"] for p in public if p.get("restates_revenue") and p["published"] > vintages[-1]["published"]]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + split_ids + name_ids + rr_ids)
+           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + split_ids + name_ids + rr_ids + guide_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, MA and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/MA/history",
@@ -549,7 +616,7 @@ LATEST          = {R({k: latest.get(k) for k in latest_keys})}
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label_short}
 EPS_LABEL       = {R(eps_label_short)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in numbers: the latest quarter's net revenue growth
+FWD_GUIDE       = {R(tuple(fwd))}   # {fwd_comment}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # {margin_comment}
