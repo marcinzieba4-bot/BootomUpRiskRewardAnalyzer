@@ -56043,8 +56043,13 @@ Controls and checks (before any outcome):
   reworded before any validation output was kept). `forward_refs.py`: 0 in 61 facts. `selftext.py`: its first run found the 2001 split
   record's note (dated 2002-02-27) naming later 10-Ks, a text leak in the fact sheet (never printed in a model), reworded before any model
   was kept; then 13 misses in 417 tokens, all method words ('FV' source ids, 'The FY').
-- **Firewall**: run after the build, validation outputs and this section were committed and pushed, before any outcome (the result
-  follows).
+- **Firewall** (`firewall.py` at 2008-01-11, 2008-02-07, 2008-02-29, 2008-05-01, 2008-07-30, 2008-10-29, 2009-02-04, 2009-03-02,
+  2009-05-01, 2009-07-30, 2009-10-26, 2009-10-28 and 2010-01-01, run after the build, validation outputs and this section were committed
+  and pushed, before any outcome): 0 files changed and 0 models with planted text at every cutoff (1 to 105 dates each). The plants: a
+  print with absurd figures and notes; a later vintage whose every text and figure is planted (its offshore reading and window start
+  included); a later EPS range, adjusted range, fiscal-year and next-quarter internal growth guide and words for every year guided before
+  the cutoff and the cutoff's year and the next; a later Q4 print with absurd full-year actuals; a later restatement of every year of the
+  latest vintage; a later split, listing, company name and dividend; and prices from the cutoff multiplied by 10.
 
 Seen in the build (method behaviour, not tuned). **CHEAP and BUY on all 105 dates.** The ten-year window holds 1998-2007's own P/E
 (median 22-26x): 19.2x FY07E ($2.78) in January 2008, 18-22x FY07's $2.42 to September 2008, then 11-15x as the price fell to $30.70
