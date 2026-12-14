@@ -2976,7 +2976,7 @@ touching either directory.
   non-RICH all in March-April 2020); a five-year window moves 18 classes, FY2017-FY2018 at GAAP 5; a first-draft text leak (the 2019
   methodology change and the EC fine in the FY2017 vintage's note) was flagged by `retro_tool run`'s year warning and fixed before any
   outcome; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "MA 2018-2021").
-  C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2013-12-31 so far),
+  C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2017-12-29 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the WFC bank machinery
   (`build_c.py`, `c_engine.py.tmpl`, `retro/generators/c/`); C is the series key, matched as such, never as a bare letter; Yahoo's series is
   the registrant's (Travelers Group to the 1998 Citicorp merger), its 1999 and 2000 splits inside the window are `splits` records and its
@@ -3012,7 +3012,20 @@ touching either directory.
   out of scope from 2012-10-30, no 10-K naming the cloud (`cloud_note`); no anachronism added; RICH 137, CHEAP 72 of 209 dates (CHEAP
   through 2011-04-15, RICH on every date from 2011-12-02, as BEAR stays 2006-2007's -86.9%/yr); a five-year window moves 45 classes,
   FY2007 excluded (the 2008-2009 call) 35, a flat share history 19, the signals at BEAR 12, every encoding of this batch 0; built in a
-  new session without opening the 2008-2009 outcomes or findings (retro/README.md, "C 2010-2013").
+  new session without opening the 2008-2009 outcomes or findings (retro/README.md, "C 2010-2013"). From 2014 (a full-data batch, `gen_c_1417.py`
+  appending to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none refused, no Yahoo
+  factor; six more vintages (the FY2013-FY2016 10-Ks and the 8-Ks of 2014-06-13, revenues and expenses reclassified, and 2015-05-27, the
+  FY2014 10-K re-filed for ASU 2014-01, each a vintage of its own; the 2016 and 2017 re-filings leave the consolidated figures unchanged,
+  asserted, not vintages); GAAP diluted EPS from continuing operations every year (FY13 $4.26, then $4.25; FY14 $2.20, its mortgage
+  settlement and tax charge $3.9 billion after tax against $7.5 billion of income, under the AAPL FY2002 test; FY15 $5.42; FY16 $4.74),
+  FY2008-FY2009 still gaps; Q4 2013 restated by the 8-K of 2014-02-28 (the Banamex fraud, the year only) and the FY2013 10-K's quarter,
+  and Q3 2014 by the 8-K of 2014-10-30 (the $600 million legal accruals, which names the lines; `restated`); EDGAR's index lists two of
+  those 8-Ks as Item 9.01 alone, so every 9.01-only 8-K of the period was opened, and a full-text search of 2008-2013 found no earlier one
+  missed; still no guide in any filing (ROA, ROTCE and efficiency targets, `no_guide`); dividends $0.05, $0.16 and $0.32 a quarter from the
+  10-Qs that first state each as declared (the CCAR 8-Ks' increases intentions); ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each
+  10-K's words, all out of scope (`theme_text`, the WFC encoding; energy a lender's exposure), CLOUD still out of scope; no anachronism
+  added; RICH 196, CHEAP 12 (2016-01-15 to 2016-04-08, on FY15's $5.42) of 208 dates; FY2014 at a derived $3.49 moves 11 classes, a
+  five-year window 9; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "C 2014-2017").
   FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the VMC machinery (`build_fisv.py`,
   `fisv_engine.py.tmpl`, the TMO signal set, `retro/generators/fisv/`); FISV is the series key, Yahoo's symbol and the listing on every

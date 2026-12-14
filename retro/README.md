@@ -58282,6 +58282,202 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/C/FINDINGS.md`: hypotheses, never inputs.
 
+### C 2014-2017: four 10-K vintages and two re-filings, the Banamex and legal-accrual adjustments, GAAP every year, three declared dividend rates, the 2015 themes read on the filings
+
+208 weekly dates, 2014-01-10 to 2017-12-29 (51, 53, 52, 52), added to the 314 of 2008-2013 at the owner's request ("same rules as
+before"). The range starts on the Monday after the last built week (2013-12-31 is the date of the ISO week of 2014-01-01; the "Adding
+dates" step 7, the WFC 2014-2017 reading). The method is still r2, the engine and its rule-T thresholds are unchanged, and the batch was
+built in a new session without opening the earlier C outcomes or findings (`staging/retrospective/C/FINDINGS.md`, `SERIES.md` and the
+`outcome.json` files of 2008-2013 were not read; none is an input). The code is the newest branch (`claude/gifted-tesla-lvade2` at
+f8445ae11c, "Merge C 2010-2013"), built on with nothing else merged in. The 2008-2013 sheet regenerates byte for byte from its filings
+(`gen_c.py`, then `gen_c_1013.py`), and the 314 earlier models rebuild byte-identical after the changes below.
+
+```bash
+python3 -I retro/generators/c/gen_c.py --filings <dir0813> --out <the 2008-2009 sheet>                     # regression: byte for byte
+python3 -I retro/generators/c/gen_c_1013.py --filings <dir0813> --facts-in <the 2008-2009 sheet> --out <the 2008-2013 sheet>
+python3 -I retro/generators/c/gen_c_1417.py --filings <dir> --facts-in <the 2008-2013 sheet>   # 352 strings verbatim
+python3 retro/build_c.py --weekly 2014-01-06 2017-12-31                     # 208 dates, 2014-01-10 .. 2017-12-29
+for d in staging/retrospective/C/201[4-7]-*/; do
+  python3 retro/retro_tool.py --archive staging/retrospective run "$d"
+  python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
+done
+python3 retro/retro_tool.py --archive staging/retrospective series C
+for c in 2014-01-06 2014-01-16 2014-02-28 2014-03-03 2014-04-14 2014-06-16 2014-07-14 2014-10-14 2014-10-31 2015-01-01 2015-01-15 \
+         2015-02-26 2015-04-16 2015-05-28 2015-07-16 2015-08-03 2015-08-04 2015-10-15 2015-12-12 2016-01-15 2016-02-29 2016-04-15 \
+         2016-07-15 2016-10-14 2016-10-31 2017-01-18 2017-02-27 2017-04-13 2017-07-14 2017-10-12 2017-11-01 2018-01-01; do
+  python3 retro/tools/firewall.py $c C; done
+python3 retro/generators/c/sens_c_1417.py <scratch>                         # how far each call moves the classes (no outcome read)
+```
+
+**A full-data batch.** On 2026-12-14 `www.sec.gov` (every filing document), `data.sec.gov` (the submissions index) and EDGAR full-text
+search served `edgar.py`'s generic client name with no contact address, and the Yahoo chart API served the price series; no personal or
+guessed address was sent. Every filing below was downloaded and read as a document.
+
+What was read, and how (by the session's model directly, with no delegated transcription). The filing list is EDGAR's for CIK 831001,
+cut at 2017-12-31: nothing accepted later was opened, so the Q4 2017 release (January 2018) and the FY2017 10-K were never fetched. Read
+by row and by search: the FY2013-FY2016 10-Ks (the five-year summary of selected financial data, the EPS note's diluted share counts, the
+selected quarterly financial data, and the business, risk factor, listing and stock performance sentences, each searched for every form
+of "cyclical" and for "cloud", "e-commerce", "streaming", "online video", "climate" and "energy"); every earnings release of Q4 2013 to
+Q3 2017 (exhibit 99.2, the financial data supplement: the statement of income, the summary page's diluted EPS, share count and Tier 1
+ratio, the balance sheet loans and the non-accrual assets page, by quarter, each row's quarter columns located from its page's header;
+exhibit 99.1, the release, searched for outlook, guidance, target, expectation and dividend sentences); the 12 10-Qs of Q1 2014 to Q3
+2017, compared by script with their releases on the revenue, provision, expense and pre-tax rows (every one matches but Q3 2014's,
+encoded below) and searched for dividend sentences; and **all 138 8-Ks of the period**, by their item text, their exhibits searched for
+per-share, revenue, outlook and dividend statements. That last point is new: EDGAR's index lists two 8-Ks that carry Items 2.02 or 8.01
+as Item 9.01 alone (the 8-K of 2014-10-30 adjusting Q3 2014, and the 8-K of 2015-05-27 re-filing the FY2014 10-K, both encoded below),
+so this batch opened every 9.01-only 8-K too (89 filings: 85 are exhibits to securities offerings, one a Rule 135c notice, and the two
+named here plus the 8-K of 2016-06-17, also a re-filing). The earlier ranges skipped 9.01-only 8-Ks, so EDGAR full-text search was asked
+for every Citigroup 8-K of 2008-2013 containing "Results of Operations and Financial Condition", "conformed to reflect" or "Other Events"
+(38, 7 and 80 documents): the only 9.01-only ones among them are two offering 8-Ks (2012-12-21 and 2013-11-13), and every re-filing it
+finds is one the earlier batches read, so no earlier date is affected. **Not read:** the 10-Ks' and 10-Qs' text outside the rows and
+sentences named here; the revised historical supplements (8-Ks of 2014-04-02, 2015-04-08, 2016-04-12 and 2017-04-06) beyond their item
+text and the check that each later release prints its own year-ago columns; the offering 8-Ks' exhibits. The fact sheet is extended by a
+script (`retro/generators/c/gen_c_1417.py`, appending to the 2008-2013 sheet and asserting every earlier fact unchanged): each figure is
+read from its own row by label (the row is kept), every rate is computed, every quoted sentence is asserted present in its own filing,
+and the 352 new strings were checked with `verbatim.py` against their own filings (352/352). The new source ids are `C54`-`C80`, in
+publication order. Decided on 2026-12-14, before any 2014-2017 model was built or scored:
+
+- **Release timing.** Every earnings 8-K of the range was accepted before the open (07:55-09:27 ET) and keeps its date. Six came on a
+  Friday (2016-01-15, 2016-04-15, 2016-07-15, 2016-10-14 and 2017-07-14) or on the Thursday before Good Friday (2017-04-13, the market
+  closed on the Friday), so each dates its own week and meets that day's close (the UNP Good Friday rule, the builder's `release_time`
+  check); the others' weekly date is the next trading day. The FY2013 10-K was accepted before the open (2014-03-03 07:57 ET), the FY2014,
+  FY2015 and FY2016 10-Ks after the close (dated 2015-02-26, 2016-02-29 and 2017-02-27). Each Q4 print extends the history from its
+  release to the 10-K.
+- **Six vintages:** the FY2013-FY2016 10-Ks and two 8-Ks that re-file a 10-K's statements with changed consolidated figures, each a vintage
+  of its own (the MSFT recast rule; the C 2008-2009 and Credicard encodings):
+  - the 8-K of 2014-06-13 (after the close: 2014-06-16) re-files the FY2013 10-K's statements with "certain reclassifications in revenues
+    and expenses" (quoted): revenues and operating expenses rise by the same amounts for 2011-2013 ($76,366M to $76,419M for 2013), pre-tax
+    income and EPS unchanged (asserted). It prints no five-year summary, so 2011-2013 come from its statement of income and earlier years
+    from the FY2013 10-K;
+  - the 8-K of 2015-05-27 (after the close: 2015-05-28) re-files the FY2014 10-K's five-year summary and statements for the 2015
+    realignment and the adoption of ASU 2014-01 (investments in qualified affordable housing projects), which changes 2010-2014 revenue,
+    pre-tax income and EPS (2014 revenue $76,882M to $77,219M; 2013 EPS $4.26 to $4.25, 2012 $2.46 to $2.44, 2011 $3.60 to $3.58).
+  Each holds the ten fiscal years to the latest one (2003 leaves with the FY2013 10-K, 2006 with the FY2016 10-K), a year no 2014-2017
+  filing reports keeping the last earlier vintage's figure, source and date. Two other re-filings say the consolidated results are
+  unchanged, and their statements equal the 10-K's (asserted), so neither is a vintage: the 8-Ks of 2016-06-17 and 2017-06-16 (Citi
+  Holdings into Corporate/Other), recorded in `no_change_8k` with the four revised historical supplements.
+- **EPS, the same rule:** diluted EPS from continuing operations, each year from the latest filing that reports it, GAAP: FY13 $4.26 (then
+  $4.25), FY14 $2.20, FY15 $5.42, FY16 $4.74; FY2008 and FY2009 stay excluded ("10-yr ex-FY08 ex-FY09" on every date).
+  - **No company figure excluding only one-offs.** The releases' figures exclude CVA/DVA, a mark recorded every quarter, beside each
+    listed item, so none is used (the 2010-2013 reading). No year meets the AAPL FY2002 test or its mirror: 2014's listed one-offs ("a
+    charge of $3.8 billion ($3.7 billion after-tax) to settle RMBS and CDO-related claims" and the $210 million tax charge) are $3.9
+    billion after tax against $7.5 billion of income from continuing operations; the Q4 2014 legal and repositioning charges ($3.5
+    billion, "Legal and related expenses and repositioning charges totaled $3.5 billion in the current quarter") are not listed as items
+    the company excludes, and legal and related expenses recur every year; 2013's Credicard benefit and fraud loss and 2015's and 2016's
+    items are small fractions. From 2016 the DVA on fair value option liabilities is in other comprehensive income (ASU 2016-01, early
+    adopted prospectively), as published.
+  - **Q4 2013 adjusted twice (`restated`, the C 2012 encoding).** The 8-K of 2014-02-28 (before the open) adjusts the fourth quarter and
+    year for "a fraud recently discovered in its subsidiary in Mexico" (Banamex, $360 million pre-tax, $235 million after tax): its table
+    states the year as previously reported ($4.33) and as adjusted ($4.26), no quarter line, so from its date the Q4 2013 print's year is
+    $4.26; the FY2013 10-K (2014-03-03) prints the quarter with the charge (operating expenses $12,293M against the release's $11,933M,
+    pre-tax $3,415M, EPS $0.71 against $0.79; asserted to differ by exactly the 8-K's $360 million), which the print takes from that date
+    (the revised supplement furnished the same morning prints the same quarter, asserted).
+  - **Q3 2014 adjusted (`restated`).** The 8-K of 2014-10-30 (after the close: 2014-10-31) adjusts the quarter for "a $600 million increase
+    in legal accruals" and names its lines (operating expenses $12,355M to $12,955M, pre-tax $5,499M to $4,899M, EPS $1.08 to $0.88);
+    the Q3 2014 10-Q, accepted the same evening, prints the quarter so (asserted), so from 2014-10-31 the print is the adjusted quarter
+    (the WFC 2016 reading of an 8-K that names the line).
+  - **Every Q4 release's prior year equals the vintage in force** (asserted): the Q4 2014 release prints 2013 as reclassified, the Q4 2015
+    release 2014 as the 8-K of 2015-05-27 revised it, so no `restates` is needed in the range.
+  - **No EPS guide in any filing,** so the last full year stands (the rollover rule): FY12's $2.46 on 2014-01-10, FY13's $4.33 from the Q4
+    2013 print (2014-01-17), $4.26 from 2014-02-28, FY14's $2.20 from 2015-01-16, FY15's $5.42 from 2016-01-15, FY16's $4.74 from
+    2017-01-19.
+- **No guide in any filing.** No release, 10-Q, 10-K or other 8-K of the period gives revenue, EPS or a margin in numbers: the targets
+  the releases name are a return on assets, a return on tangible common equity and an efficiency ratio ("We remain on track to deliver
+  our full-year efficiency and ROA targets.", Q3 2015; "We made further progress towards the targets we discussed on investor day in terms
+  of ROTCE, 9.8% ex-DTA year-to-date, and efficiency ratio, 57% year-to-date.", Q3 2017; the investor day was not filed), and the 8-K of
+  2014-12-09's expected fourth-quarter legal and repositioning charges are cost components of a quarter in progress; all are quoted in
+  `no_guide` and none is encoded. BASE stays the latest quarter's revenue growth plus the buyback term, with no margin step.
+- **Dividends,** the latest declared quarterly rate, each from the first filing that states it as declared. The CCAR 8-Ks (2015-03-11,
+  2016-06-29, 2017-06-28) give each increase "subject to quarterly approval by Citi’s Board of Directors", an intention (the JPM and WFC
+  reading), and no release states a per-share rate, so the rate comes from the 10-Q that first reports it declared: $0.05 from the Q2
+  2015 10-Q (2015-08-03), $0.16 from the Q3 2016 10-Q (2016-10-31) and $0.32 from the Q3 2017 10-Q (after the close: 2017-11-01); $0.01
+  before (the 8-K of 2014-03-26 continuing it after the Federal Reserve's objection to the 2014 capital plan, recorded).
+- **Signals and thresholds: unchanged** (rule T over 1997-2006, frozen at the 2008 vintage). Each value is the supplement's own against
+  the year-ago quarter in the same supplement, the mortgage settlement, the legal accruals, CVA/DVA, the 2015 accounting change and the
+  divestitures in, as published; each supplement's corporate and consumer non-accrual loans add to its total and its revenue less
+  provisions and expenses to its pre-tax income (asserted). The Tier 1 ratio is displayed under each supplement's own label (Basel I to
+  Q4 2013, "Estimated Basel III" from Q1 2014, "Basel III" from Q3 2014, then plain from Q1 2015), never scored.
+- **Durability: DURABLE, risk 2,** in each 10-K's own words ("Citigroup is a global diversified financial services holding company, whose
+  businesses provide consumers, corporations, governments and institutions with a broad range of financial products and services";
+  FY2013's risk factor on the U.S. government debt "have adversely affected, and could continue to adversely affect, U.S. and global
+  financial markets, economic conditions and Citi’s businesses and results of operations"; from FY2014 "Macroeconomic Challenges ...
+  Could Have a Negative Impact on Citi’s Businesses and Results of Operations."). Each 10-K's only form of "cyclical" is the
+  countercyclical capital buffer (asserted). Label only.
+- **Three themes go live and are read on Citigroup's own filings** (`theme_text`, the WFC 2014-2017 encoding; the builder reads each live
+  theme from the vintage in force and still refuses one it has no reading for); all are out of scope, so the watch list stays empty and
+  the "why" quotes each:
+  - **ECOMMERCE** (live 2015-01-01): the FY2013 10-K names e-commerce only among Citibank's own offerings ("... cash management, trade
+    finance and e-commerce products and services; ..."), and the FY2014-FY2016 10-Ks do not contain the word (asserted);
+  - **STREAMING** (live 2015-08-04): no 10-K of the period names streaming or online video (asserted);
+  - **ENERGY_TRANSITION** (live 2015-12-12): Citigroup holds no reserves or refining of its own; each 10-K names energy as a sector it lends
+    to and assesses ("Citi’s total corporate credit exposure to the energy and energy-related sector ... was approximately $60 billion",
+    FY2014; the 2016 reserve builds "in its energy and energy-related portfolios", FY2015; the commercial banking energy exposure, FY2016;
+    with "Citigroup also has incorporated climate risk assessment and reporting criteria for certain obligors, as necessary."), a lender's
+    exposure that reaches the provision and non-accrual signals as credit costs (the WFC, TRGP and OKE reading). This is the batch's theme
+    call: the 2015-2016 energy reserve builds are in the signals as published.
+  - CLOUD stays out of scope: the FY2013-FY2015 10-Ks do not contain the word, and the FY2016 10-K names cloud technologies and cloud
+    service providers only among Citi's operational and cyber risks (`cloud_note`, quoted).
+- **Adds nothing:** the note tender offers and Rule 135c notices, the mortgage-backed securities settlements (8-Ks of 2014-04-07 and
+  2014-07-14; the July charge reaches Q2 2014 as published), the foreign exchange settlements (2014-11-12, 2015-05-20), the CCAR 8-Ks'
+  repurchase programs (reaching BASE through the diluted shares) and the November 2016 increase, the 2015-2017 exits from consumer
+  businesses (held for sale and sold as published; the small results of discontinued operations stay outside EPS from continuing
+  operations), the Costco portfolio (2016) and the officer,
+  plan and annual meeting 8-Ks. None states a guide, a restatement or a dividend rate.
+- **No anachronism added.** The business names of the period read here ("Banking", "Markets and Securities Services", "Corporate/Other")
+  are generic or earlier; no later-coined Citigroup term appears in a model.
+
+Controls and checks (before any outcome):
+- **Generator assertions.** Every 10-Q's quarter matches its release on the revenue, provision, expense and pre-tax rows but Q3 2014's,
+  which differs by exactly the 8-K of 2014-10-30's adjustment; each 10-K's quarterly table prints its fourth quarter as released (FY2013's
+  apart, encoded) and the year-ago fourth quarter as the release did but for the FY2014 10-K's $1 million rounding of Q4 2013's expense and
+  pre-tax lines (the print keeps its release's columns); each Q4 release's prior year equals the vintage in force; each re-filing's figures
+  differ from or equal its 10-K's as stated above; each summary's components add to its total and its pre-tax line to its parts.
+- **Regression:** the 2008-2013 sheet regenerates byte for byte from its filings, and the 314 earlier models rebuild byte-identical with
+  the new sheet and builder. The shared code is untouched but for C's entries: the firewall's C block also plants a later vintage's
+  readings of the 2015 themes.
+- **Controls** (`controls.py C 2014-01-06 2017-12-31`): 31 controls (each print's quarter EPS, each Q4 print's full-year revenue, the two
+  restated quarters' EPS, each vintage's last EPS year, each dividend) change no model dated before their publication, and all 31 change
+  the first weekly date on or after it (none inert). The 8-K of 2014-02-28 carries no quarter line, so it has no control of its own (the
+  firewall plants one).
+- **Leak scan:** 0 hits in 94,931 (model, later token) pairs; the latest print in force shows a token of its own in 208 of 208 models.
+  **Forward references:** 0 in 66 dated facts. **Self-text scan:** 0 misses in 803 tokens. **Verbatim:** 352/352.
+- **`retro_tool run` passes on all 208 dates, with no warning.**
+- **Firewall:** run after the build, validation outputs and this section were committed, before any outcome (the result follows).
+
+Seen in the build (method behaviour, not tuned). The P/E window is the ten years to AS_OF less the 2008-2009 days, on the post-split
+basis (2007's prices against FY07's $5.30 and the 2010-2017 prices against $2.20-$5.42; median 11.6-13.2x):
+- **RICH 196, CHEAP 12; legacy tier AVOID 200, WATCHLIST 8.** CHEAP on the 12 dates from the Q4 2015 print (2016-01-15) to 2016-04-08, on
+  FY15's $5.42 at 6.9-7.9x; RICH on every other date.
+- **BASE** is negative on every print but the 2014-01-10 date (Q3 2013's +12.7%): -8.3% to -29.3%/yr, as revenue grows -11.1% to +9.5% a
+  year and the buyback term carries the share history from 2007's 0.49 billion post-split shares to 2.9-3.0 billion (dilution, -20%/yr
+  and more). **BEAR** is 2006-2007's -86.9%/yr to the FY2016 10-K, then 2013-2014's -48.2%/yr as 2006 leaves the ten years (2017-03-03
+  on); **XBULL** is the decade's best two-year run between years in the history (+18.6%/yr to the FY2014 10-K, +8.8% and +9.0%/yr in 2015,
+  +12.9%/yr from the Q4 2015 print), then 2014-2016's +46.8%/yr from the Q4 2016 print.
+- **The proxy composite** is 1.80-2.80: highest on Q4 2013 (2.80) and Q3 2014 (2.70, revenue +9.5%), lowest (1.80) on Q4 2014 (the
+  legal and repositioning charges) and Q1-Q3 2016 (revenue -5.0% to -11.1%).
+
+How far each call moves the classes (the 208 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `retro/generators/c/sens_c_1417.py`; no outcome consulted):
+- FY2014 at a derived $3.49 without its listed one-offs (the mortgage settlement and the tax charge; no filing prints it): 11 classes
+  (CHEAP to RICH), 8 tiers, the batch's largest own call;
+- a five-year P/E window: 9 classes (CHEAP to RICH), 7 tiers;
+- no net share issuance in BASE (a flat share history): 8 classes (CHEAP to RICH), 6 tiers;
+- FY2007 excluded as distorted (the 2008-2009 batch's call): 7 classes (CHEAP to RICH), 4 tiers;
+- every data signal at its BEAR value: 4 classes; at its XBULL value: none;
+- the Q4 2013 and Q3 2014 adjustments unused, the two re-filings not vintages, each dividend from its CCAR 8-K: no class and no tier each.
+
+Judgement calls that could carry hindsight:
+- 2014 kept at GAAP, the Q4 2014 legal and repositioning charges read as recurring (the company never excludes them), by a builder who
+  knows the later years: 11 classes the other way at the derived figure;
+- the CVA/DVA-excluded figures read as removing a recurring mark, so GAAP stands (the 2010-2013 call, unchanged);
+- FY2007 kept and FY2008-FY2009 as gaps (the earlier batches' calls), which with the post-split share history put BEAR at -86.9%/yr to
+  early 2017 and BASE below zero on almost every date;
+- the two re-filing 8-Ks as vintages and the two adjustment 8-Ks as restatements (no class either way);
+- the energy exposure read as a lender's (ENERGY_TRANSITION out of scope) and DURABLE rather than CYCLICAL (label only);
+- the parts of the filings listed above as not read: a guide in an unread part of a 10-K or 10-Q would be missed.
+
+The hindsight results are in `staging/retrospective/C/FINDINGS.md`: hypotheses, never inputs.
+
 ## FISV (Fiserv, Inc.): the seventy-sixth ticker, in staging, 2008-2009
 
 The FISV series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet
