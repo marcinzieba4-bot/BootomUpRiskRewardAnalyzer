@@ -116,6 +116,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2018-01-01 ETR          # ETR 2014-2017: also a planted reading of every live theme (theme_reads)
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
+    python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
     python3 retro/tools/firewall.py 2022-01-01 ETR          # ETR 2018-2021: also planted EV and CRYPTO readings and a display-only (unused) guide
     python3 retro/tools/firewall.py 2026-11-28 VMC          # VMC 2022-2026: also later readings of the 2022-2023 themes (GENAI, GLP1)
     python3 retro/tools/firewall.py 2026-11-28 ETR          # ETR 2022-2026: also planted GENAI and GLP1 readings and a later print with no merchant price (n/r)
@@ -3744,6 +3745,16 @@ try:
                  prev_fy_sales_growth=-99.0, tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]],
                  groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02", kind="CYCLICAL",
                  eps_first_excluded={"1990": "PLANTED"}, why="PLANTED (OFFSHORE is scoped to IT services)")
+        # (C 2010-2013) a later dividend rate, a later vintage's own cloud reading (the CLOUD text once live) and a still later
+        # vintage with a planted loss year as a gap before its latest year
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED"})
+        v["cloud_note"] = "PLANTED"
+        v2 = copy.deepcopy(v)
+        v2["published"] = (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat()
+        y2 = max(int(y) for y in v2["eps_normalized"])
+        v2["eps_excluded"] = {**v2["eps_excluded"], str(y2 - 1): "PLANTED"}
+        v2["eps_normalized"] = {y: e for y, e in v2["eps_normalized"].items() if y != str(y2 - 1)}
+        f["history_vintages"].append(v2)
     if TICKER == "VMC":    # a later vintage whose every text and figure the models quote is planted, excluding a year; a later EPS range,
                            # withdrawal and words for every year guided before CUTOFF and for the cutoff's year and the next; a later Q4
                            # print with absurd full-year actuals for the year after the latest vintage; a later split, listing and
