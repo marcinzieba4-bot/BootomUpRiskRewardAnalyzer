@@ -58865,7 +58865,12 @@ Controls and checks (before any outcome):
   FY2017 vintage's notes naming the 2018 split and the First Data merger shares (a vintage published before both), reworded so each
   vintage names only its own basis, before any validation output was kept; then 0 in 83 facts. `selftext.py`: 4 misses in 782 tokens,
   all 'TV' in the STREAMING reading's scope words (method words).
-- **Firewall:** FIREWALL_PENDING
+- **Firewall:** `firewall.py` at 2018-02-08, 2018-02-23, 2018-02-28, 2018-03-20, 2018-05-02, 2019-01-16, 2019-02-08, 2019-02-22,
+  2019-07-26, 2019-11-07, 2020-01-01, 2020-02-05, 2020-02-28, 2020-05-08, 2020-10-21, 2021-02-10, 2021-02-26, 2021-04-27, 2021-10-27 and
+  2022-01-01, run after the build, validation outputs, controls and this section were committed and pushed, before any outcome: 0 files
+  changed and 0 models with planted text at every cutoff (527 to 731 dates each). The plants are 2014-2017's plus, new, planted EV and
+  CRYPTO readings, a planted acknowledged offshore reading (its Infosys and own-delivery words), a later withdrawal for every year guided
+  and the next, and a planted reading ('how') on the later EPS range.
 
 Seen in the build (method behaviour, not tuned). **RICH 196, FAIR 13 of 209 dates** (AVOID 174, WATCHLIST 30, ACCUMULATE 5). FAIR on the
 13 dates from the Q4 2017 print to the Q1 2018 print (2018-02-09 to 2018-05-03), at 24x FY17's $5.71 ($2.855 on the split basis) with the
