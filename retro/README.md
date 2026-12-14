@@ -57566,7 +57566,12 @@ Controls and checks (before any outcome):
   `forward_refs.py`: its first run found the split record's note naming the effective date (a date after the 8-K's own), reworded to
   name the field before any validation output was kept; then 0 in 148 facts. `selftext.py`: 13 misses in 975 tokens, all method words
   ('FV' source ids, 'The FY'), as in 2008-2009.
-- **Firewall:** FIREWALL_RESULT
+- **Firewall:** `firewall.py` at 2010-02-03, 2010-02-26, 2011-02-04, 2012-02-24, 2012-10-30,
+  2013-01-15, 2013-02-06, 2013-02-25, 2013-05-01, 2013-10-30, 2013-12-04, 2013-12-17 and 2014-01-01, run after the build, validation
+  outputs, controls and this section were committed and pushed, before any outcome: 0 files changed and 0 models with planted text at
+  every cutoff (109 to 314 dates each). The plants are 2008-2009's (a print with absurd figures, a later vintage whose every text and
+  figure is planted, later ranges, guides and words for every year guided, a later Q4 print, restatement, split, listing and dividend)
+  plus, new, a planted cloud reading in the vintage and a later split marked `per_share_restated`.
 
 Seen in the build (method behaviour, not tuned). **CHEAP 100, FAIR 31, RICH 78 of 209 dates** (BUY 113, ACCUMULATE 26, WATCHLIST 31,
 AVOID 39). CHEAP and BUY on all 52 dates of 2010: 20-22x FY08's $2.20 in January, then 15-20x FY09's $3.04 against a ten-year median of
