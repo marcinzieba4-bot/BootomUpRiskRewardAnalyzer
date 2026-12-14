@@ -743,7 +743,7 @@ ADDS = [("0001140361-18-011725", "leadership appointments (Items 5.02, 7.01): no
         ("0001140361-19-011166", "a senior notes offering (Item 7.01): debt, no revenue, EPS or margin figure"),
         ("0001140361-19-011364", "directors and the annual meeting (Items 5.02, 5.07): no figure"),
         ("0001140361-19-011831", "a credit agreement amendment (Items 1.01, 2.03): debt, no guided figure"),
-        ("0001140361-19-012157", "the senior notes indenture and the redemption of the 2020 notes (Items 1.01, 2.03, 8.01): debt"),
+        ("0001140361-19-012157", "the senior notes indenture and the redemption of the 6.375% senior notes (Items 1.01, 2.03, 8.01): debt"),
         ("0001140361-19-021253", "an unregistered issue of common stock (Item 3.02): reaches BASE through the diluted count"),
         ("0001140361-19-022292", "leadership appointments (Items 5.02, 7.01): no figure"),
         ("0001140361-20-000051", "compensation agreements (Item 1.01): no figure"),
