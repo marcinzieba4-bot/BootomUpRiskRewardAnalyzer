@@ -26,8 +26,8 @@ was built or scored):
     filing ('shares_published', the shared on_basis rule: every EPS figure, print and dividend in the sheet follows both splits);
   - dividend: the latest declared annual amount (the annual variable dividend from 2007), from the first filing that states it.
 The kind is DURABLE to the FY2007 vintage and CYCLICAL from the FY2008 10-K ('Historically, the auto insurance industry has been known
-as a cyclical industry'; label only). No disruption theme in taxonomy_eras.json is live for an insurer in 2008-2009 (OFFSHORE is scoped
-to IT services), so the builder refuses events, guides, name and listing changes and distributions until their encoding is decided.
+as a cyclical industry'; label only). No disruption theme in taxonomy_eras.json is live for an insurer in 2008-2013 (OFFSHORE is scoped
+to IT services, CLOUD to public cloud displacing on-premise IT), so the builder refuses events, guides, name and listing changes and distributions until their encoding is decided.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it; Progressive's releases were filed during the session or before the open, so a Friday print dates
@@ -35,9 +35,15 @@ its own week (public before that day's close: the SCHW, LYB and VMC rule).
 
 Output goes to staging/retrospective/PGR until the series is added to the archive (--out archive/retrospective/PGR).
 
+2010-2013 (retro/README.md, "PGR 2010-2013"): the same readings, the FY2009-FY2012 10-K vintages and the Q4 2009 to Q3 2013 prints
+(gen_pgr_1013.py); FY2008 stays excluded as a gap once later years are in; the FY2012 10-K revises every year's total revenues (fees and
+other revenues), each year from the latest filing that reports it; the special dividends of 2010, 2012 and 2013 are text only; from CLOUD's
+live date every live theme's scope is quoted and CLOUD is read on the 10-Ks' own words.
+
 Usage
   python3 retro/build_pgr.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_pgr.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_pgr.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/PGR/<AS_OF>
 """
 import argparse
@@ -288,8 +294,19 @@ def build(as_of, facts, raw, spx, engine, out):
     theme_summary = "no disruption theme has dated evidence"
     cat4 = (f"(4) Book value — ${latest['bvps_now']:.2f} a share at the end of {latest['quarter']} ({latest['bvps_pct']:+.1f}% YoY): "
             "investment marks and reserve charges reach capital here first")
-    why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE "
-           "is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)")
+    live = sorted((t["live_from"], k, t["scope"]) for k, t in TAXO["themes"].items() if t["live_from"] <= as_of)
+    if len(live) > 1:     # (PGR 2010-2013) from CLOUD's live date (2012-10-30) every live theme is quoted with its registered scope
+                          # (the CB 2014-2017 wording), and CLOUD is read on the vintage 10-K's own words ('cloud_quote', text only)
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (of the "
+               f"live themes, {scopes}: none names insurance), so the watch list is empty and these words stay here (the PEP obesity "
+               "rule)")
+        if h.get("cloud_quote"):
+            why += (f"; CLOUD read on the company's own words ({h['cloud_doc']}): '{h['cloud_quote']}': Progressive buys such services "
+                    "from its vendors, and no insurance product is displaced (text only)")
+    else:
+        why = (h["why"] + "; no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (OFFSHORE "
+               "is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"

@@ -4551,6 +4551,16 @@
     "note": "acquired by Progressive in 2021 (PGR 2008-2009): first in Progressive's filings 2021-02-16 (EDGAR full-text search under CIK 80661, from 2001)"
    },
    {
+    "term": "Snapshot Discount",
+    "first_seen": "2010-08-05",
+    "note": "a Progressive name (PGR 2010-2013): its usage-based auto discount, first in its filings in the Q2 2010 10-Q (filed 2010-08-05; EDGAR full-text search under CIK 80661, from 2001, 42 hits); no model of any ticker contains it"
+   },
+   {
+    "term": "ARX Holding",
+    "first_seen": "2014-12-16",
+    "note": "acquired by Progressive in 2015 (PGR 2010-2013): first in its filings 2014-12-16 (EDGAR full-text search under CIK 80661, from 2001, both pages of 154 hits); no model of any ticker contains it"
+   },
+   {
     "term": "KKR Real Estate Finance Trust",
     "first_seen": "2015-02-27",
     "approx": true,
