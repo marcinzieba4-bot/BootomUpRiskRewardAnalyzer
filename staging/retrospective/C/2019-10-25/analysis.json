@@ -1,0 +1,303 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "C",
+ "company": "Citigroup Inc.",
+ "as_of": "2019-10-25",
+ "price_date": "2019-10-25",
+ "price": 73.17,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, non-accrual loan and pre-tax margin signals with Citigroup's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Citigroup is a global diversified financial services holding company whose businesses provide consumers, corporations, governments and institutions with a broad, yet focused, range of financial products and services.' (FY2018 10-K, the company) 'Macroeconomic and Geopolitical Challenges and Uncertainties Globally Could Have a Negative Impact on Citi’s Businesses and Results of Operations.' (FY2018 10-K, risk factors); DURABLE, risk 2: the 10-K ties results to the economy and does not call the business cyclical (its only form of the word is the 'countercyclical' capital buffer), a cycle in the \"why\", not the company's own label (the JPM, WFC, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2018 10-K names cloud only as a technology Citi and its vendors use ('For example, Citi continues to make investments to enhance its digital capabilities across the franchise, including digital platforms and mobile and cloud architecture'; 'With the evolving proliferation of new technologies and the increasing use of the Internet, mobile devices and cloud technologies to conduct financial transactions, large global financial institutions such as Citi have been, and will continue to be, subject to an increasing risk of operational disruption or cyber or information security incidents from these activities', among its operational and cyber risks), neither as a threat to nor as a business of the company; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the FY2018 10-K does not contain the word e-commerce (asserted), so a bank holding company is out of its scope; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2018 10-K names neither streaming nor online video (asserted), so it is out of scope; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': Citigroup holds no reserves or refining of its own; the FY2018 10-K names energy as a sector it lends to and climate as a risk it assesses ('The 2016 increase in corporate non-accrual loans was primarily related to Citi’s North America and EMEA energy and energy-related corporate credit exposure' 'Citigroup has also incorporated environmental factors such as climate risk assessment and reporting criteria for certain obligors, as necessary.'), a lender's exposure that reaches the provision and non-accrual signals as credit costs, so it is out of scope (the WFC, TRGP and OKE reading)), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Citigroup is a global diversified financial services holding company whose businesses provide consumers, corporations, governments and institutions with a broad, yet focused, range of financial products and services.' (FY2018 10-K, the company) 'Macroeconomic and Geopolitical Challenges and Uncertainties Globally Could Have a Negative Impact on Citi’s Businesses and Results of Operations.' (FY2018 10-K, risk factors); DURABLE, risk 2: the 10-K ties results to the economy and does not call the business cyclical (its only form of the word is the 'countercyclical' capital buffer), a cycle in the \"why\", not the company's own label (the JPM, WFC, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', which names no bank, and the FY2018 10-K names cloud only as a technology Citi and its vendors use ('For example, Citi continues to make investments to enhance its digital capabilities across the franchise, including digital platforms and mobile and cloud architecture'; 'With the evolving proliferation of new technologies and the increasing use of the Internet, mobile devices and cloud technologies to conduct financial transactions, large global financial institutions such as Citi have been, and will continue to be, subject to an increasing risk of operational disruption or cyber or information security incidents from these activities', among its operational and cyber risks), neither as a threat to nor as a business of the company; ECOMMERCE, live from 2015-01-01, is scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution': the FY2018 10-K does not contain the word e-commerce (asserted), so a bank holding company is out of its scope; STREAMING, live from 2015-08-04, is scoped to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles': the FY2018 10-K names neither streaming nor online video (asserted), so it is out of scope; ENERGY_TRANSITION, live from 2015-12-12, is scoped to 'decarbonisation strands oil, gas and coal reserves and refining': Citigroup holds no reserves or refining of its own; the FY2018 10-K names energy as a sector it lends to and climate as a risk it assesses ('The 2016 increase in corporate non-accrual loans was primarily related to Citi’s North America and EMEA energy and energy-related corporate credit exposure' 'Citigroup has also incorporated environmental factors such as climate risk assessment and reporting criteria for certain obligors, as necessary.'), a lender's exposure that reaches the provision and non-accrual signals as credit costs, so it is out of scope (the WFC, TRGP and OKE reading)), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.27x; +38% to EPP floor; model-vs-market gap -0.54; conservative 2yr +5%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.27,
+  "ratio_b_fmt": "2.27x",
+  "epp": 53.2,
+  "epp_gap_pct": 37.5,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": 0.133,
+  "adj_composite": 1.933,
+  "market_composite": 2.47,
+  "adj_gap": -0.54,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": 5.0,
+  "scenarios": {
+   "BEAR": {
+    "eps": 1.78,
+    "pe": 9.2,
+    "price": 16.38,
+    "desc": "EPS -48.2%/yr (worst year FY10-FY18, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.79,
+    "pe": 11.0,
+    "price": 63.69,
+    "desc": "EPS -6.7%/yr (Q3 revenue YoY + margin + buyback); P/E at its 9.8-yr ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 7.79,
+    "pe": 12.6,
+    "price": 98.15,
+    "desc": "EPS +8.2%/yr (FY10-FY18 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 14.33,
+    "pe": 21.1,
+    "price": 302.36,
+    "desc": "EPS +46.8%/yr (best 2-yr run FY10-FY18, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.27,
+   "epp_gap_pct": 37.5,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.61,
+   "epp_gap_pct": 37.5,
+   "adj_gap": -0.16,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 5.0,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 4.64,
+   "epp_gap_pct": 37.5,
+   "adj_gap": -1.0,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 2.01,
+   "epp_gap_pct": 37.5,
+   "adj_gap": -0.5,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.6,
+   "epp_gap_pct": 37.5,
+   "adj_gap": -0.59,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.27,
+   "epp_gap_pct": 37.5,
+   "adj_gap": -0.24,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.27,
+   "epp_gap_pct": 0.0,
+   "adj_gap": -0.54,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.27,
+   "epp_gap_pct": 37.5,
+   "adj_gap": -0.42,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 5.0,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "C (retrospective, 2019-10-25) ✕ AVOID — Ratio B 2.27x (77.6% downside to Bear $16.38 / +34.1% upside to Bull $98.15) | Adj composite 1.93 vs market 2.47: gap -0.54 [OVERVALUED] | +38% above the EPP floor $53.20 (8x FY19E $6.65) | Conservative 2-yr case: +5.0% total (+2.5%/yr) | At 11.0x FY19E the 15% hurdle price $96.77 sits between the BASE and BULL cases; revenue +1.0% YoY in Q3 2019, forward revenues +1% (Q3 2019 revenue growth (no Q4 2019 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "C89",
+   "published": "2019-02-25",
+   "filed": "accepted 2019-02-22 16:50 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. FY2018 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100119000027/c-12312018x10k.htm",
+   "supports": "the five-year summary (2014-2018), the EPS note's diluted shares (2016-2018), the 2017 results excluding Tax Reform and the selected quarterly financial data: the FY18 history vintage; the business, risk factor, listing and theme sentences"
+  },
+  {
+   "id": "C44",
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-24 09:31 ET (during market hours)",
+   "title": "Citigroup Inc. FY2011 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000120677412000799/citigroup_10k.htm",
+   "supports": "the five-year summary (2007-2011), the EPS note's diluted shares (2009-2011) and the selected quarterly financial data: the FY11 history vintage; the business, risk factor and listing sentences"
+  },
+  {
+   "id": "C52",
+   "published": "2013-09-03",
+   "filed": "accepted 2013-08-30 16:06 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. 8-K (Item 8.01) of 2013-08-30: the FY2012 10-K's financial statements with Credicard in discontinued operations",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465913067493/a13-19320_1ex99d01.htm",
+   "supports": "the five-year summary (2008-2012) and EPS note as revised: the FY12 vintage as revised"
+  },
+  {
+   "id": "C56",
+   "published": "2014-03-03",
+   "filed": "accepted 2014-03-03 07:57 ET (before the open)",
+   "title": "Citigroup Inc. FY2013 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465914015152/a14-3681_610k.htm",
+   "supports": "the five-year summary (2009-2013), the EPS note's diluted shares (2011-2013) and the selected quarterly financial data: the FY13 history vintage; the business, risk factor, listing and theme sentences"
+  },
+  {
+   "id": "C58",
+   "published": "2014-06-16",
+   "filed": "accepted 2014-06-13 17:07 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. 8-K (Item 8.01) of 2014-06-13: the FY2013 10-K's financial statements with revenues and expenses reclassified",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000144530514002590/june20148-kexhibit9901.htm",
+   "supports": "the statement of income (2011-2013) as reclassified: the FY13 vintage as reclassified"
+  },
+  {
+   "id": "C65",
+   "published": "2015-05-28",
+   "filed": "accepted 2015-05-27 18:07 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. 8-K (Item 8.01) of 2015-05-27: the FY2014 10-K's five-year summary and financial statements conformed for the 2015 realignment and ASU 2014-01",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100115000096/c-5272015xex9901.htm",
+   "supports": "the five-year summary (2010-2014) as conformed: the FY14 vintage as revised"
+  },
+  {
+   "id": "C70",
+   "published": "2016-02-29",
+   "filed": "accepted 2016-02-26 16:45 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. FY2015 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100116000235/c-12312015x10k.htm",
+   "supports": "the five-year summary (2011-2015), the EPS note's diluted shares (2013-2015) and the selected quarterly financial data: the FY15 history vintage; the business, risk factor, listing and theme sentences"
+  },
+  {
+   "id": "C76",
+   "published": "2017-02-27",
+   "filed": "accepted 2017-02-24 16:46 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. FY2016 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100117000038/c-12312016x10k.htm",
+   "supports": "the five-year summary (2012-2016), the EPS note's diluted shares (2014-2016) and the selected quarterly financial data: the FY16 history vintage; the business, risk factor, listing and theme sentences"
+  },
+  {
+   "id": "C83",
+   "published": "2018-04-09",
+   "filed": "accepted 2018-04-09 10:33 ET (during market hours)",
+   "title": "Citigroup Inc. 8-K (Item 2.02) of 2018-04-09: the revised 4Q17 historical quarterly financial data supplement",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465918022998/a18-9779_1ex99d1.htm",
+   "supports": "the full years 2013-2017 restated for the revenue recognition standard: the FY17 vintage as revised"
+  },
+  {
+   "id": "C88",
+   "published": "2019-01-14",
+   "filed": "accepted 2019-01-14 08:31 ET (before the open)",
+   "title": "Citigroup Q4 2018 earnings release and financial data supplement (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465919001687/a19-2779_1ex99d2.htm",
+   "supports": "Q4 2018: the statement of income, the balance sheet loans, the non-accrual loans and the Tier 1 ratio by quarter; the full year's actuals"
+  },
+  {
+   "id": "C90",
+   "published": "2019-04-15",
+   "filed": "accepted 2019-04-15 09:25 ET (before the open)",
+   "title": "Citigroup Q1 2019 earnings release and financial data supplement (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465919021242/a19-8318_1ex99d2.htm",
+   "supports": "Q1 2019: the statement of income, the balance sheet loans, the non-accrual loans and the Tier 1 ratio by quarter"
+  },
+  {
+   "id": "C91",
+   "published": "2019-07-15",
+   "filed": "accepted 2019-07-15 09:59 ET (during market hours)",
+   "title": "Citigroup Q2 2019 earnings release and financial data supplement (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000155837019006093/c001-20190715ex992501abf.htm",
+   "supports": "Q2 2019: the statement of income, the balance sheet loans, the non-accrual loans and the Tier 1 ratio by quarter"
+  },
+  {
+   "id": "C92",
+   "published": "2019-10-15",
+   "filed": "accepted 2019-10-15 08:28 ET (before the open)",
+   "title": "Citigroup Q3 2019 earnings release and financial data supplement (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000114420419048230/c-20191015ex9928e0b79.htm",
+   "supports": "Q3 2019: the statement of income, the balance sheet loans, the non-accrual loans and the Tier 1 ratio by quarter"
+  },
+  {
+   "id": "C87",
+   "published": "2018-10-31",
+   "filed": "accepted 2018-10-30 17:15 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. Q3 2018 10-Q",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000083100118000131/c-9302018x10q.htm",
+   "supports": "the quarterly common stock dividends declared"
+  },
+  {
+   "id": "C2",
+   "published": "2000-03-10",
+   "filed": "accepted 2000-03-10 (EDGAR gives the date only; treated as before the open)",
+   "title": "Citigroup Inc. FY1999 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000100547700002089/1",
+   "supports": "the 1997-1999 consolidated statement of income: revenues net of interest expense and income before income taxes for the 1998 pre-tax margin change; the 1997 diluted shares (EPS note)"
+  },
+  {
+   "id": "C3",
+   "published": "2001-03-14",
+   "filed": "accepted 2001-03-14 (EDGAR gives the date only; treated as before the open)",
+   "title": "Citigroup Inc. FY2000 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000091205701007605/a2040499z10-k405.txt",
+   "supports": "the five-year summary (1996-2000), the five-year loans and cash-basis loans: the 1996-1997 revenue, credit cost, expense and cash-basis loan changes; the 1998 diluted shares (EPS note)"
+  },
+  {
+   "id": "C38",
+   "published": "2011-05-09",
+   "filed": "accepted 2011-05-09 12:53 ET (during market hours)",
+   "title": "Citigroup Inc. 8-K (Items 3.03, 5.03 and 8.01) of 2011-05-09: the 1-for-10 reverse stock split effected",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312511131957/dex991.htm",
+   "supports": "the 1-for-10 reverse stock split, effective after the close on May 6, 2011; split-adjusted trading from May 9, 2011"
+  },
+  {
+   "id": "Y0",
+   "published": "2019-10-25",
+   "title": "Yahoo Finance daily prices, C and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/C/history",
+   "supports": "close $73.17 as traded on AS_OF (Yahoo's split-adjusted close x1), 52-week range, realized vol, beta, the 9.8-yr ex-FY09 P/E distribution from 2010-01-04"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}
