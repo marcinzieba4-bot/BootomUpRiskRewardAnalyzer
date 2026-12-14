@@ -2842,7 +2842,7 @@ touching either directory.
   CHEAP from the Q4 2019 print on FY19's $6.72 and FY20's $9.66); a five-year window moves 74 classes, the signals at BEAR 48, revenue as
   net premiums earned 26, FY2017 without the Tax Act benefit 8; built in a new session without opening the 2008-2017 outcomes or findings
   (retro/README.md, "PGR 2018-2021").
-  KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2017-12-29 so far; 2008-01-04 to 2011-02-18 refused),
+  KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2021-12-31 so far; 2008-01-04 to 2011-02-18 refused),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the AWK
   gate-and-model machinery (`build_kkr.py`, `kkr_engine.py.tmpl`, `retro/generators/kkr/`); the common units first traded on the NYSE on
   2010-07-15, the first day of Yahoo's KKR series (no split factor), and no KKR security traded on a U.S. exchange before: KKR Private Equity
