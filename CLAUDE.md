@@ -2785,7 +2785,7 @@ touching either directory.
   data centers a demand source; `theme_notes`, text only); no anachronism added; CHEAP 205, FAIR 26, RICH 25 of 256 dates; the signals
   at BEAR move 128 classes, a five-year window 30; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "VMC 2022-2026").
-  PGR (The Progressive Corporation, NYSE: PGR, CIK 80661), the seventy-fourth ticker, sits in `staging/retrospective/PGR` (2008-01-04 to 2017-12-29 so far),
+  PGR (The Progressive Corporation, NYSE: PGR, CIK 80661), the seventy-fourth ticker, sits in `staging/retrospective/PGR` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the CB insurer
   machinery (`build_pgr.py`, `pgr_engine.py.tmpl`, `retro/generators/pgr/`) with CB's signal set (net premiums earned, the combined ratio,
   investment income, book value per share, the pre-tax margin) and Progressive's own rule-T thresholds over 1997-2006; Progressive files a
@@ -2828,7 +2828,20 @@ touching either directory.
   every vintage; ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each 10-K's words and out of scope (`theme_reads`, new in
   `build_pgr.py`, text only), the FY2016 10-K's autonomous-vehicle sentence unencoded (no registered theme); RICH 196, FAIR 13 of 209 dates;
   the signals at XBULL move 39 classes; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
-  "PGR 2014-2017").
+  "PGR 2014-2017"). From 2018 (a full-data batch, `gen_pgr_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the FY2017-FY2020 10-Ks are four more vintages (each Ten
+  Year Summary; the FY2017 10-K, accepted after the close, counts from 2018-02-28; FY2008 leaves the history with the FY2018 10-K); GAAP
+  every year (FY17 $2.72 with the $99.5M Tax Act benefit, FY18 $4.42, FY19 $6.72, FY20 $9.66 with the $1,077.4M policyholder credit
+  expense; no year near the one-off tests), per common share after the Series B preferred dividends from 2018, as published; the 16
+  quarter-end releases the prints, read as before (36 of 36 derived quarters equal the 10-Qs'); still no guide in any filing; the ARX
+  buyout (2020-04-01) and Protective Insurance (2021-06-01) as published, pro forma unused; dividends: the annual variable $1.1247 and
+  $2.5140, then, under the policy of 2018-12-07, four times the latest quarterly dividend plus the latest annual dividend ($0.40, $2.65,
+  $4.90; decided here, the Ten Year Summary's sums), each from the filing that first states it; CYCLICAL on every vintage; EV and CRYPTO
+  join the themes read on each 10-K's words (`theme_reads`), all out of scope (no electric-vehicle or crypto words; the autonomous-vehicle
+  risk sentence a risk to auto insurance demand); no anachronism added; RICH 101, CHEAP 85, FAIR 23 of 209 dates (RICH on all of 2018,
+  CHEAP from the Q4 2019 print on FY19's $6.72 and FY20's $9.66); a five-year window moves 74 classes, the signals at BEAR 48, revenue as
+  net premiums earned 26, FY2017 without the Tax Act benefit 8; built in a new session without opening the 2008-2017 outcomes or findings
+  (retro/README.md, "PGR 2018-2021").
   KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2017-12-29 so far; 2008-01-04 to 2011-02-18 refused),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the AWK
   gate-and-model machinery (`build_kkr.py`, `kkr_engine.py.tmpl`, `retro/generators/kkr/`); the common units first traded on the NYSE on

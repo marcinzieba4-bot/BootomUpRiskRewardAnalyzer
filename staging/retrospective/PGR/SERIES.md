@@ -527,3 +527,212 @@ Point-in-time columns use only information public on the as-of date. The last fo
 | 2017-12-15 | $55.46 | Progressive September 2017 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.2% | +14.7pp | +33.0% | ✗ |
 | 2017-12-22 | $56.09 | Progressive September 2017 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.0% | +11.1pp | +31.9% | ✗ |
 | 2017-12-29 | $56.32 | Progressive September 2017 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.1% | +10.1pp | +31.7% | ✗ |
+| 2018-01-05 | $55.53 | Progressive September 2017 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +40.9% | +19.1pp | +34.0% | ✗ |
+| 2018-01-12 | $55.94 | Progressive September 2017 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.0% | +21.9pp | +33.4% | ✗ |
+| 2018-01-19 | $57.66 | Progressive September 2017 results | 2.15 | -1.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.2% | +21.0pp | +29.9% | ✗ |
+| 2018-01-25 | $55.76 | Progressive December 2017 results | 2.35 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.9% | +29.1pp | +34.7% | ✗ |
+| 2018-02-02 | $53.24 | Progressive December 2017 results | 2.35 | -1.40 | 15.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +61.3% | +40.6pp | +41.5% | ✗ |
+| 2018-02-09 | $52.22 | Progressive December 2017 results | 2.35 | -1.40 | 10.05x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +69.3% | +38.2pp | +44.8% | ✗ |
+| 2018-02-16 | $57.35 | Progressive December 2017 results | 2.35 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +55.1% | +27.5pp | +32.4% | ✗ |
+| 2018-02-23 | $57.71 | Progressive December 2017 results | 2.35 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +50.1% | +24.8pp | +31.8% | ✗ |
+| 2018-03-02 | $57.58 | Progressive December 2017 results | 2.35 | -1.40 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.0% | +27.1pp | +32.3% | ✗ |
+| 2018-03-09 | $60.37 | Progressive December 2017 results | 2.35 | -1.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.3% | +31.1pp | +26.4% | ✗ |
+| 2018-03-16 | $61.92 | Progressive December 2017 results | 2.35 | -1.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +26.2% | +35.3pp | +23.3% | ✗ |
+| 2018-03-23 | $59.68 | Progressive December 2017 results | 2.35 | -1.42 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +20.2% | +29.5pp | +27.8% | ✗ |
+| 2018-03-29 | $60.93 | Progressive December 2017 results | 2.35 | -1.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +29.2% | +28.7pp | +25.2% | ✗ |
+| 2018-04-06 | $60.04 | Progressive December 2017 results | 2.35 | -1.51 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.3% | +29.1pp | +27.1% | ✗ |
+| 2018-04-13 | $60.07 | Progressive December 2017 results | 2.35 | -1.52 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +37.1% | +29.0pp | +27.3% | ✗ |
+| 2018-04-18 | $61.18 | Progressive March 2018 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.5% | +33.4pp | +25.1% | ✗ |
+| 2018-04-27 | $60.98 | Progressive March 2018 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.7% | +32.9pp | +25.8% | ✗ |
+| 2018-05-04 | $59.81 | Progressive March 2018 results | 2.85 | -0.92 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.6% | +24.9pp | +28.3% | ✗ |
+| 2018-05-11 | $62.43 | Progressive March 2018 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +25.6% | +14.4pp | +22.9% | ✗ |
+| 2018-05-18 | $60.93 | Progressive March 2018 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +34.4% | +21.6pp | +25.9% | ✗ |
+| 2018-05-25 | $62.35 | Progressive March 2018 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +28.3% | +15.7pp | +22.9% | ✗ |
+| 2018-06-01 | $62.43 | Progressive March 2018 results | 2.85 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +33.9% | +18.2pp | +22.7% | ✗ |
+| 2018-06-08 | $62.84 | Progressive March 2018 results | 2.85 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +38.1% | +17.9pp | +21.8% | ✗ |
+| 2018-06-15 | $62.36 | Progressive March 2018 results | 2.85 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +35.6% | +21.3pp | +22.6% | ✗ |
+| 2018-06-22 | $60.78 | Progressive March 2018 results | 2.85 | -1.01 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.6% | +24.5pp | +25.8% | ✗ |
+| 2018-06-29 | $59.15 | Progressive March 2018 results | 2.85 | -0.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +41.4% | +25.1pp | +29.2% | ✗ |
+| 2018-07-06 | $59.19 | Progressive March 2018 results | 2.85 | -0.95 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.2% | +24.1pp | +29.1% | ✗ |
+| 2018-07-13 | $58.44 | Progressive March 2018 results | 2.85 | -0.90 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.6% | +30.0pp | +30.6% | ✗ |
+| 2018-07-18 | $60.39 | Progressive June 2018 results | 2.85 | -1.02 | 24.50x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.0% | +35.6pp | +26.4% | ✗ |
+| 2018-07-27 | $59.87 | Progressive June 2018 results | 2.85 | -1.02 | 18.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.8% | +36.0pp | +27.8% | ✗ |
+| 2018-08-03 | $61.55 | Progressive June 2018 results | 2.85 | -1.02 | 82.51x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +54.8% | +34.9pp | +24.6% | ✗ |
+| 2018-08-10 | $62.44 | Progressive June 2018 results | 2.85 | -1.02 | 97.66x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.9% | +30.5pp | +23.2% | ✗ |
+| 2018-08-17 | $66.28 | Progressive June 2018 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.1% | +19.7pp | +16.4% | ✗ |
+| 2018-08-24 | $66.92 | Progressive June 2018 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.5% | +22.3pp | +15.7% | ✗ |
+| 2018-08-31 | $67.53 | Progressive June 2018 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.7% | +22.1pp | +15.1% | ✗ |
+| 2018-09-07 | $68.87 | Progressive June 2018 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +42.7% | +19.7pp | +13.3% | ✗ |
+| 2018-09-14 | $68.24 | Progressive June 2018 results | 2.85 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +48.9% | +28.7pp | +14.9% | ✗ |
+| 2018-09-21 | $70.72 | Progressive June 2018 results | 2.85 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.3% | +29.5pp | +11.5% | ✗ |
+| 2018-09-28 | $71.04 | Progressive June 2018 results | 2.85 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.8% | +21.0pp | +11.4% | ✗ |
+| 2018-10-05 | $70.67 | Progressive June 2018 results | 2.85 | -1.02 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +43.4% | +21.5pp | +12.5% | ✗ |
+| 2018-10-12 | $66.86 | Progressive June 2018 results | 2.85 | -1.00 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +59.8% | +28.0pp | +19.6% | ✗ |
+| 2018-10-17 | $70.63 | Progressive September 2018 results | 3.15 | -0.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +44.4% | +16.6pp | +13.8% | ✗ |
+| 2018-10-26 | $68.11 | Progressive September 2018 results | 3.15 | -0.72 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +45.8% | +13.7pp | +18.9% | ✗ |
+| 2018-11-02 | $68.38 | Progressive September 2018 results | 3.15 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +46.0% | +20.5pp | +19.1% | ✗ |
+| 2018-11-09 | $73.19 | Progressive September 2018 results | 3.15 | -0.70 | infx | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +31.0% | -0.7pp | +11.9% | ✓ |
+| 2018-11-16 | $66.34 | Progressive September 2018 results | 3.15 | -0.70 | 22.21x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +52.8% | +16.3pp | +24.1% | ✗ |
+| 2018-11-23 | $62.95 | Progressive September 2018 results | 3.15 | -0.70 | 7.32x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +56.3% | +16.3pp | +31.5% | ✗ |
+| 2018-11-30 | $66.29 | Progressive September 2018 results | 3.15 | -0.72 | 13.49x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +39.7% | +4.3pp | +25.3% | ✗ |
+| 2018-12-07 | $63.42 | Progressive September 2018 results | 3.15 | -0.70 | 6.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +50.9% | +6.6pp | +31.5% | ✗ |
+| 2018-12-14 | $62.00 | Progressive September 2018 results | 3.15 | -0.60 | 4.93x | AVOID | TOO MUCH CYCLE RISK (RICH) | 8/8 RICH | +60.6% | +16.3pp | +35.2% | ✗ |
+| 2018-12-21 | $59.42 | Progressive September 2018 results | 3.15 | -0.30 | 3.43x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +74.0% | +16.5pp | +41.9% | ✗ |
+| 2018-12-28 | $59.65 | Progressive September 2018 results | 3.15 | -0.29 | 3.39x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +73.7% | +18.9pp | +42.1% | ✗ |
+| 2019-01-04 | $59.56 | Progressive September 2018 results | 3.15 | -0.29 | 3.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +72.3% | +21.7pp | +42.9% | ✗ |
+| 2019-01-11 | $61.68 | Progressive September 2018 results | 3.15 | -0.42 | 4.10x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +70.5% | +19.9pp | +38.7% | ✗ |
+| 2019-01-18 | $64.42 | Progressive September 2018 results | 3.15 | -0.65 | 5.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +62.8% | +17.5pp | +33.4% | ✗ |
+| 2019-01-24 | $65.24 | Progressive December 2018 results | 2.35 | +0.00 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +56.9% | +7.3pp | +32.1% | ✗ |
+| 2019-02-01 | $65.80 | Progressive December 2018 results | 2.35 | -0.02 | 1.83x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +42.5% | -1.0pp | +31.3% | ✗ |
+| 2019-02-08 | $68.36 | Progressive December 2018 results | 2.35 | -0.25 | 2.27x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +37.1% | -11.5pp | +26.5% | ✗ |
+| 2019-02-15 | $71.26 | Progressive December 2018 results | 2.35 | -0.39 | 2.88x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +31.7% | -14.0pp | +21.5% | ✓ |
+| 2019-02-22 | $72.27 | Progressive December 2018 results | 2.35 | -0.43 | 3.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +31.9% | -10.8pp | +19.9% | ✓ |
+| 2019-03-01 | $73.02 | Progressive December 2018 results | 2.35 | -0.44 | 3.37x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +30.4% | -12.6pp | +18.9% | ✓ |
+| 2019-03-08 | $72.27 | Progressive December 2018 results | 2.35 | -0.42 | 3.12x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +36.4% | -6.8pp | +20.4% | ✗ |
+| 2019-03-15 | $73.61 | Progressive February 2019 results | 2.35 | -0.46 | 3.60x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +37.1% | -7.4pp | +18.7% | ✗ |
+| 2019-03-22 | $72.78 | Progressive February 2019 results | 2.35 | -0.44 | 3.29x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +34.2% | -10.4pp | +20.6% | ✗ |
+| 2019-03-29 | $72.09 | Progressive February 2019 results | 2.35 | -0.42 | 3.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.9% | -0.2pp | +22.3% | ✗ |
+| 2019-04-05 | $72.70 | Progressive February 2019 results | 2.35 | -0.43 | 3.09x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.3% | -1.5pp | +21.8% | ✗ |
+| 2019-04-12 | $72.61 | Progressive February 2019 results | 2.35 | -0.42 | 3.06x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.2% | -2.6pp | +22.4% | ✗ |
+| 2019-04-17 | $76.16 | Progressive March 2019 results | 2.65 | +0.25 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +39.6% | -8.5pp | +17.2% | ✓ |
+| 2019-04-26 | $76.19 | Progressive March 2019 results | 2.65 | +0.25 | 1.51x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +41.0% | -5.2pp | +17.7% | ✓ |
+| 2019-05-03 | $74.43 | Progressive March 2019 results | 2.65 | +0.32 | 1.36x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +47.9% | +1.8pp | +21.0% | ✓ |
+| 2019-05-10 | $73.43 | Progressive March 2019 results | 2.65 | +0.37 | 1.25x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +54.3% | +5.3pp | +23.4% | ✓ |
+| 2019-05-17 | $77.72 | Progressive March 2019 results | 2.65 | +0.19 | 1.60x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +46.8% | -2.5pp | +17.4% | ✓ |
+| 2019-05-24 | $80.22 | Progressive March 2019 results | 2.65 | +0.09 | 1.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +30.9% | -21.3pp | +14.4% | ✓ |
+| 2019-05-31 | $79.28 | Progressive March 2019 results | 2.65 | +0.13 | 1.75x | AVOID | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +34.5% | -22.2pp | +16.2% | ✗ |
+| 2019-06-07 | $83.18 | Progressive March 2019 results | 2.65 | -0.03 | 2.15x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.0% | -25.8pp | +11.2% | ✓ |
+| 2019-06-14 | $81.96 | Progressive March 2019 results | 2.65 | +0.03 | 1.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +22.8% | -28.1pp | +13.3% | ✓ |
+| 2019-06-21 | $80.12 | Progressive March 2019 results | 2.65 | +0.11 | 1.78x | AVOID | TOO MUCH CYCLE RISK (RICH) | 3/8 RICH | +27.5% | -19.5pp | +16.2% | ✓ |
+| 2019-06-28 | $79.93 | Progressive March 2019 results | 2.65 | +0.13 | 1.71x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +31.2% | -18.5pp | +16.9% | ✗ |
+| 2019-07-05 | $83.99 | Progressive March 2019 results | 2.65 | -0.05 | 2.19x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +26.7% | -22.4pp | +11.6% | ✓ |
+| 2019-07-12 | $84.39 | Progressive March 2019 results | 2.65 | -0.06 | 2.25x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +27.3% | -21.8pp | +11.5% | ✓ |
+| 2019-07-18 | $81.19 | Progressive June 2019 results | 2.60 | -0.25 | 3.45x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +27.8% | -20.4pp | +16.2% | ✓ |
+| 2019-07-26 | $81.70 | Progressive June 2019 results | 2.60 | -0.26 | 3.59x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +25.1% | -24.7pp | +15.6% | ✓ |
+| 2019-08-02 | $79.76 | Progressive June 2019 results | 2.60 | -0.20 | 2.89x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +28.6% | -24.8pp | +18.6% | ✓ |
+| 2019-08-09 | $80.60 | Progressive June 2019 results | 2.60 | -0.21 | 2.99x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +29.9% | -25.6pp | +17.5% | ✓ |
+| 2019-08-16 | $77.49 | Progressive June 2019 results | 2.60 | -0.10 | 2.33x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +35.0% | -23.6pp | +22.4% | ✗ |
+| 2019-08-23 | $75.15 | Progressive June 2019 results | 2.60 | +0.01 | 1.95x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +39.5% | -21.5pp | +26.4% | ✗ |
+| 2019-08-30 | $75.80 | Progressive June 2019 results | 2.60 | -0.02 | 2.04x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +36.8% | -21.7pp | +25.4% | ✗ |
+| 2019-09-06 | $77.39 | Progressive June 2019 results | 2.60 | -0.09 | 2.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +34.1% | -21.7pp | +22.9% | ✗ |
+| 2019-09-13 | $72.68 | Progressive June 2019 results | 2.60 | +0.13 | 1.60x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.7% | -12.4pp | +30.8% | ✓ |
+| 2019-09-20 | $76.01 | Progressive June 2019 results | 2.60 | -0.01 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +31.2% | -18.1pp | +25.0% | ✓ |
+| 2019-09-27 | $77.10 | Progressive June 2019 results | 2.60 | -0.06 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +27.4% | -26.3pp | +23.2% | ✓ |
+| 2019-10-04 | $76.90 | Progressive June 2019 results | 2.60 | -0.03 | 2.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +27.1% | -22.4pp | +23.4% | ✓ |
+| 2019-10-11 | $75.22 | Progressive June 2019 results | 2.60 | +0.04 | 1.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 4/8 RICH | +31.3% | -19.3pp | +26.1% | ✓ |
+| 2019-10-17 | $71.47 | Progressive September 2019 results | 2.30 | -0.33 | 2.18x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +38.2% | -14.5pp | +32.5% | ✗ |
+| 2019-10-25 | $69.30 | Progressive September 2019 results | 2.30 | -0.21 | 1.77x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +49.9% | -4.9pp | +36.6% | ✗ |
+| 2019-11-01 | $69.78 | Progressive September 2019 results | 2.30 | -0.24 | 1.84x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +46.5% | -7.4pp | +35.7% | ✗ |
+| 2019-11-08 | $73.67 | Progressive September 2019 results | 2.30 | -0.44 | 2.55x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +41.1% | -14.3pp | +28.5% | ✗ |
+| 2019-11-15 | $72.90 | Progressive September 2019 results | 2.30 | -0.40 | 2.36x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +39.3% | -14.3pp | +30.0% | ✗ |
+| 2019-11-22 | $70.83 | Progressive September 2019 results | 2.30 | -0.28 | 1.98x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +40.6% | -13.4pp | +33.7% | ✗ |
+| 2019-11-29 | $73.05 | Progressive September 2019 results | 2.30 | -0.39 | 2.31x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +40.3% | -11.1pp | +29.7% | ✗ |
+| 2019-12-06 | $72.98 | Progressive September 2019 results | 2.30 | -0.39 | 2.30x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +43.0% | -6.3pp | +30.0% | ✗ |
+| 2019-12-13 | $72.17 | Progressive November 2019 results | 2.30 | -0.32 | 2.08x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +44.4% | -6.2pp | +31.5% | ✗ |
+| 2019-12-20 | $71.76 | Progressive November 2019 results | 2.30 | -0.30 | 2.01x | AVOID | TOO MUCH CYCLE RISK (RICH) | 6/8 RICH | +54.1% | +8.7pp | +32.4% | ✗ |
+| 2019-12-27 | $72.15 | Progressive November 2019 results | 2.30 | -0.32 | 2.07x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +55.7% | +4.4pp | +31.8% | ✗ |
+| 2020-01-03 | $74.32 | Progressive November 2019 results | 2.30 | -0.43 | 2.40x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +49.4% | -2.3pp | +28.1% | ✗ |
+| 2020-01-10 | $73.70 | Progressive November 2019 results | 2.30 | -0.30 | 2.28x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +58.5% | +12.1pp | +29.4% | ✗ |
+| 2020-01-17 | $76.30 | Progressive November 2019 results | 2.30 | -0.49 | 2.74x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +52.8% | +9.3pp | +25.3% | ✗ |
+| 2020-01-24 | $76.75 | Progressive November 2019 results | 2.30 | -0.51 | 2.85x | AVOID | TOO MUCH CYCLE RISK (RICH) | 7/8 RICH | +52.0% | +14.8pp | +24.9% | ✗ |
+| 2020-01-30 | $81.77 | Progressive December 2019 results | 2.65 | +1.46 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.3% | +2.9pp | +17.7% | ✓ |
+| 2020-02-07 | $83.26 | Progressive December 2019 results | 2.65 | +1.42 | 0.34x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.2% | +1.1pp | +16.1% | ✓ |
+| 2020-02-14 | $83.77 | Progressive December 2019 results | 2.65 | +1.40 | 0.35x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +34.9% | +1.5pp | +15.9% | ✓ |
+| 2020-02-21 | $81.46 | Progressive December 2019 results | 2.65 | +1.47 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.0% | +5.3pp | +19.6% | ✓ |
+| 2020-02-28 | $73.16 | Progressive December 2019 results | 2.65 | +1.80 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +54.1% | +2.9pp | +33.6% | ✓ |
+| 2020-03-06 | $80.52 | Progressive December 2019 results | 2.65 | +1.49 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +41.6% | -7.6pp | +21.8% | ✓ |
+| 2020-03-13 | $78.07 | Progressive December 2019 results | 2.65 | +1.54 | 0.27x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +43.9% | -16.3pp | +26.0% | ✓ |
+| 2020-03-20 | $68.28 | Progressive December 2019 results | 2.65 | +1.87 | 0.16x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.8% | -26.4pp | +44.5% | ✓ |
+| 2020-03-27 | $73.54 | Progressive December 2019 results | 2.65 | +1.80 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.9% | -15.2pp | +34.7% | ✓ |
+| 2020-04-03 | $75.94 | Progressive December 2019 results | 2.65 | +1.57 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +60.6% | -26.4pp | +31.0% | ✓ |
+| 2020-04-09 | $80.39 | Progressive December 2019 results | 2.65 | +1.49 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +55.9% | -9.1pp | +24.2% | ✓ |
+| 2020-04-16 | $79.09 | Progressive March 2020 results | 2.05 | +0.08 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.3% | -10.6pp | +26.6% | ✓ |
+| 2020-04-24 | $82.87 | Progressive March 2020 results | 2.05 | -0.05 | 0.63x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +38.9% | -15.6pp | +21.1% | ✓ |
+| 2020-05-01 | $76.18 | Progressive March 2020 results | 2.05 | +0.16 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.9% | +0.1pp | +32.0% | ✓ |
+| 2020-05-08 | $74.27 | Progressive March 2020 results | 2.05 | +0.23 | 0.39x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.5% | +12.0pp | +35.6% | ✓ |
+| 2020-05-15 | $76.21 | Progressive March 2020 results | 2.05 | +0.16 | 0.44x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +50.4% | +6.1pp | +32.2% | ✓ |
+| 2020-05-22 | $74.72 | Progressive March 2020 results | 2.05 | +0.21 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.6% | +21.9pp | +35.0% | ✓ |
+| 2020-05-29 | $77.68 | Progressive March 2020 results | 2.05 | +0.12 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.7% | +23.5pp | +30.4% | ✓ |
+| 2020-06-05 | $81.87 | Progressive March 2020 results | 2.05 | -0.02 | 0.60x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.8% | +21.7pp | +24.1% | ✓ |
+| 2020-06-12 | $76.60 | Progressive March 2020 results | 2.05 | +0.15 | 0.45x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.1% | +25.3pp | +33.2% | ✓ |
+| 2020-06-19 | $80.99 | Progressive March 2020 results | 2.05 | +0.01 | 0.57x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +43.7% | +21.4pp | +26.4% | ✓ |
+| 2020-06-26 | $77.89 | Progressive March 2020 results | 2.05 | +0.12 | 0.48x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.6% | +23.8pp | +31.8% | ✓ |
+| 2020-07-02 | $79.23 | Progressive March 2020 results | 2.05 | +0.07 | 0.52x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +58.1% | +32.3pp | +30.1% | ✓ |
+| 2020-07-10 | $80.76 | Progressive March 2020 results | 2.05 | +0.01 | 0.56x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +57.5% | +31.5pp | +28.0% | ✓ |
+| 2020-07-16 | $87.11 | Progressive June 2020 results | 2.50 | +0.81 | 0.76x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +41.1% | +17.4pp | +19.1% | ✓ |
+| 2020-07-24 | $87.86 | Progressive June 2020 results | 2.50 | +0.78 | 0.79x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +34.3% | +7.6pp | +18.5% | ✓ |
+| 2020-07-31 | $90.34 | Progressive June 2020 results | 2.50 | +0.66 | 0.89x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +34.9% | +5.2pp | +15.6% | ✓ |
+| 2020-08-07 | $90.73 | Progressive June 2020 results | 2.50 | +0.64 | 0.90x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +37.9% | +10.8pp | +15.6% | ✓ |
+| 2020-08-14 | $88.97 | Progressive June 2020 results | 2.50 | +0.75 | 0.83x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +44.5% | +14.3pp | +18.4% | ✓ |
+| 2020-08-21 | $91.82 | Progressive June 2020 results | 2.50 | +0.60 | 0.95x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +46.2% | +18.5pp | +15.3% | ✓ |
+| 2020-08-28 | $93.68 | Progressive June 2020 results | 2.50 | +0.52 | 1.04x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +40.9% | +21.9pp | +13.7% | ✓ |
+| 2020-09-04 | $92.94 | Progressive June 2020 results | 2.50 | +0.55 | 1.00x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +39.0% | +21.1pp | +15.1% | ✓ |
+| 2020-09-11 | $94.98 | Progressive June 2020 results | 2.50 | +0.46 | 1.10x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +42.6% | +17.5pp | +13.2% | ✗ |
+| 2020-09-18 | $96.86 | Progressive June 2020 results | 2.50 | +0.38 | 1.21x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +36.0% | +15.8pp | +11.7% | ✗ |
+| 2020-09-25 | $92.60 | Progressive June 2020 results | 2.50 | +0.56 | 0.99x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +38.6% | +23.1pp | +17.6% | ✓ |
+| 2020-10-02 | $94.21 | Progressive June 2020 results | 2.50 | +0.50 | 1.07x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +30.6% | +20.0pp | +16.1% | ✓ |
+| 2020-10-09 | $99.88 | Progressive June 2020 results | 2.50 | +0.26 | 1.40x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +28.9% | +20.9pp | +10.2% | ✗ |
+| 2020-10-15 | $97.51 | Progressive September 2020 results | 2.35 | +0.17 | 1.26x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +25.8% | +19.5pp | +13.5% | ✗ |
+| 2020-10-23 | $94.62 | Progressive September 2020 results | 2.35 | +0.29 | 1.10x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +36.6% | +24.9pp | +17.5% | ✗ |
+| 2020-10-30 | $91.90 | Progressive September 2020 results | 2.35 | +0.41 | 0.97x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +48.5% | +25.8pp | +21.6% | ✗ |
+| 2020-11-06 | $97.91 | Progressive September 2020 results | 2.35 | +0.16 | 1.29x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +36.3% | +25.4pp | +14.8% | ✗ |
+| 2020-11-13 | $95.66 | Progressive September 2020 results | 2.35 | +0.25 | 1.16x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +39.1% | +24.5pp | +18.2% | ✗ |
+| 2020-11-20 | $93.14 | Progressive September 2020 results | 2.35 | +0.37 | 1.03x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 4/8 FAIR | +45.1% | +30.3pp | +22.1% | ✗ |
+| 2020-11-27 | $88.43 | Progressive September 2020 results | 2.35 | +0.60 | 0.82x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 7/8 CHEAP | +56.5% | +42.6pp | +29.2% | ✓ |
+| 2020-12-04 | $89.52 | Progressive September 2020 results | 2.35 | +0.55 | 0.86x | ACCUMULATE | CYCLICAL, RISK PRICED IN (CHEAP) | 6/8 CHEAP | +55.6% | +42.4pp | +28.5% | ✓ |
+| 2020-12-11 | $94.39 | Progressive September 2020 results | 2.35 | +0.32 | 1.09x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +44.3% | +33.7pp | +22.6% | ✗ |
+| 2020-12-18 | $96.95 | Progressive September 2020 results | 2.35 | +0.21 | 1.23x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +37.4% | +30.4pp | +19.9% | ✗ |
+| 2020-12-24 | $98.31 | Progressive September 2020 results | 2.35 | +0.15 | 1.31x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.6% | +31.6pp | +18.8% | ✗ |
+| 2020-12-31 | $98.88 | Progressive September 2020 results | 2.35 | +0.13 | 1.35x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 6/8 FAIR | +38.1% | +32.6pp | +18.5% | ✗ |
+| 2021-01-08 | $94.50 | Progressive September 2020 results | 2.35 | +0.31 | 1.10x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +44.9% | +39.9pp | +24.6% | ✗ |
+| 2021-01-15 | $94.80 | Progressive September 2020 results | 2.35 | +0.30 | 1.11x | WATCHLIST | CYCLICAL, NEUTRALLY VALUED (FAIR) | 5/8 FAIR | +43.4% | +34.1pp | +24.7% | ✗ |
+| 2021-01-22 | $92.31 | Progressive September 2020 results | 2.35 | +0.42 | 0.99x | ACCUMULATE | CYCLICAL, NEUTRALLY VALUED (FAIR) | 3/8 FAIR | +40.8% | +34.2pp | +28.4% | ✗ |
+| 2021-01-28 | $88.49 | Progressive December 2020 results | 2.35 | +1.21 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +55.2% | +44.6pp | +34.5% | ✓ |
+| 2021-02-05 | $87.47 | Progressive December 2020 results | 2.35 | +1.23 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +58.5% | +49.0pp | +36.6% | ✓ |
+| 2021-02-12 | $86.27 | Progressive December 2020 results | 2.35 | +1.25 | 0.20x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.5% | +56.5pp | +39.3% | ✓ |
+| 2021-02-19 | $87.06 | Progressive December 2020 results | 2.35 | +1.23 | 0.21x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +65.2% | +57.7pp | +38.8% | ✓ |
+| 2021-02-26 | $85.95 | Progressive December 2020 results | 2.35 | +1.25 | 0.19x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +67.7% | +60.3pp | +41.3% | ✓ |
+| 2021-03-05 | $89.56 | Progressive December 2020 results | 2.35 | +1.19 | 0.22x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +65.1% | +56.6pp | +36.4% | ✓ |
+| 2021-03-12 | $93.04 | Progressive December 2020 results | 2.35 | +1.14 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +53.6% | +52.7pp | +32.1% | ✓ |
+| 2021-03-19 | $90.94 | Progressive December 2020 results | 2.35 | +1.17 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.4% | +49.2pp | +35.9% | ✓ |
+| 2021-03-26 | $95.25 | Progressive December 2020 results | 2.35 | +1.11 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +49.8% | +46.8pp | +30.3% | ✓ |
+| 2021-04-01 | $95.55 | Progressive December 2020 results | 2.35 | +1.10 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.1% | +46.9pp | +30.4% | ✓ |
+| 2021-04-09 | $95.68 | Progressive December 2020 results | 2.35 | +1.10 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.3% | +53.9pp | +30.8% | ✓ |
+| 2021-04-16 | $98.76 | Progressive March 2021 results | 2.15 | +1.21 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.9% | +38.1pp | +27.2% | ✓ |
+| 2021-04-23 | $100.76 | Progressive March 2021 results | 2.15 | +1.19 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.3% | +36.4pp | +25.2% | ✓ |
+| 2021-04-30 | $100.74 | Progressive March 2021 results | 2.15 | +1.19 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +37.7% | +35.1pp | +25.8% | ✓ |
+| 2021-05-07 | $105.18 | Progressive March 2021 results | 2.15 | +1.14 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +25.3% | +24.7pp | +20.8% | ✓ |
+| 2021-05-14 | $107.10 | Progressive March 2021 results | 2.15 | +0.91 | 0.41x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +26.7% | +25.0pp | +19.1% | ✓ |
+| 2021-05-21 | $99.14 | Progressive March 2021 results | 2.15 | +1.20 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.6% | +34.7pp | +29.2% | ✓ |
+| 2021-05-28 | $99.08 | Progressive March 2021 results | 2.15 | +1.20 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.0% | +29.1pp | +29.5% | ✓ |
+| 2021-06-04 | $100.36 | Progressive March 2021 results | 2.15 | +1.19 | 0.33x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +31.3% | +27.2pp | +28.0% | ✓ |
+| 2021-06-11 | $93.60 | Progressive March 2021 results | 2.15 | +1.26 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +42.3% | +38.1pp | +37.6% | ✓ |
+| 2021-06-18 | $92.31 | Progressive March 2021 results | 2.15 | +1.27 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +43.3% | +34.4pp | +39.9% | ✓ |
+| 2021-06-25 | $96.85 | Progressive March 2021 results | 2.15 | +1.22 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.5% | +35.0pp | +33.6% | ✓ |
+| 2021-07-02 | $98.97 | Progressive March 2021 results | 2.15 | +1.20 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +36.1% | +31.0pp | +31.1% | ✓ |
+| 2021-07-09 | $99.63 | Progressive March 2021 results | 2.15 | +1.19 | 0.32x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +34.1% | +30.5pp | +30.4% | ✓ |
+| 2021-07-16 | $96.18 | Progressive June 2021 results | 1.50 | +0.31 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +23.8% | +16.8pp | +35.3% | ✓ |
+| 2021-07-23 | $94.73 | Progressive June 2021 results | 1.50 | +0.33 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.7% | +28.1pp | +37.6% | ✓ |
+| 2021-07-30 | $95.16 | Progressive June 2021 results | 1.50 | +0.32 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +33.8% | +26.8pp | +37.2% | ✓ |
+| 2021-08-06 | $96.92 | Progressive June 2021 results | 1.50 | +0.30 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +32.9% | +29.1pp | +34.9% | ✓ |
+| 2021-08-13 | $96.12 | Progressive June 2021 results | 1.50 | +0.31 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +35.4% | +32.6pp | +36.2% | ✓ |
+| 2021-08-20 | $97.57 | Progressive June 2021 results | 1.50 | +0.29 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +39.6% | +38.3pp | +34.3% | ✓ |
+| 2021-08-27 | $97.49 | Progressive June 2021 results | 1.50 | +0.29 | 0.31x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +38.4% | +37.9pp | +34.5% | ✓ |
+| 2021-09-03 | $96.23 | Progressive June 2021 results | 1.50 | +0.31 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +43.2% | +40.8pp | +36.5% | ✓ |
+| 2021-09-10 | $93.12 | Progressive June 2021 results | 1.50 | +0.35 | 0.26x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +48.3% | +45.4pp | +41.2% | ✓ |
+| 2021-09-17 | $92.61 | Progressive June 2021 results | 1.50 | +0.36 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.3% | +49.0pp | +42.2% | ✓ |
+| 2021-09-24 | $91.56 | Progressive June 2021 results | 1.50 | +0.37 | 0.25x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.0% | +59.2pp | +44.2% | ✓ |
+| 2021-10-01 | $90.94 | Progressive June 2021 results | 1.50 | +0.38 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +55.7% | +54.3pp | +45.7% | ✓ |
+| 2021-10-08 | $90.93 | Progressive June 2021 results | 1.50 | +0.38 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +59.6% | +58.6pp | +46.2% | ✓ |
+| 2021-10-15 | $91.25 | Progressive September 2021 results | 1.35 | +0.22 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.3% | +72.7pp | +46.2% | ✓ |
+| 2021-10-22 | $95.62 | Progressive September 2021 results | 1.35 | +0.16 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +64.3% | +68.6pp | +40.3% | ✓ |
+| 2021-10-29 | $94.88 | Progressive September 2021 results | 1.35 | +0.17 | 0.28x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +63.7% | +71.6pp | +42.0% | ✓ |
+| 2021-11-05 | $95.84 | Progressive September 2021 results | 1.35 | +0.16 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +65.4% | +69.9pp | +41.2% | ✓ |
+| 2021-11-12 | $96.17 | Progressive September 2021 results | 1.35 | +0.15 | 0.30x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +69.2% | +72.2pp | +41.4% | ✓ |
+| 2021-11-19 | $90.30 | Progressive September 2021 results | 1.35 | +0.23 | 0.24x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +77.0% | +78.2pp | +51.3% | ✓ |
+| 2021-11-26 | $94.59 | Progressive September 2021 results | 1.35 | +0.17 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +75.5% | +73.6pp | +45.0% | ✓ |
+| 2021-12-03 | $95.22 | Progressive September 2021 results | 1.35 | +0.16 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +73.0% | +69.0pp | +44.7% | ✓ |
+| 2021-12-10 | $95.06 | Progressive September 2021 results | 1.35 | +0.16 | 0.29x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +72.0% | +71.5pp | +45.6% | ✓ |
+| 2021-12-17 | $100.97 | Progressive September 2021 results | 1.35 | +0.08 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +52.7% | +47.9pp | +37.7% | ✓ |
+| 2021-12-23 | $101.25 | Progressive September 2021 results | 1.35 | +0.07 | 0.36x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +56.6% | +53.2pp | +37.9% | ✓ |
+| 2021-12-31 | $102.65 | Progressive September 2021 results | 1.35 | +0.04 | 0.38x | BUY | CYCLICAL, RISK PRICED IN (CHEAP) | 8/8 CHEAP | +55.9% | +53.1pp | +36.4% | ✓ |

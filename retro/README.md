@@ -56340,6 +56340,145 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/PGR/FINDINGS.md`: hypotheses, never inputs.
 
+### PGR 2018-2021: four more vintages, EPS per common share after the Series B preferred, the 2019 dividend policy, Protective as published, EV and CRYPTO read on the 10-Ks' words
+
+The owner asked for 2018-2021 ("find newest code. do retrospective analysis for PGR, 2018-2021. same rules as before"); the code is branch
+`claude/gifted-tesla-lvade2` at cb0ef10226 (the coordinating session's merge of PGR 2014-2017), nothing else merged in. Built in a new
+session without opening the 2008-2017 outcomes or findings (`staging/retrospective/PGR/FINDINGS.md` and the `outcome.json` files were not
+read); MA, C, FISV and KKR, extended in other sessions at the same time, and the live 2026 PGR analyses were not opened. The method is still
+r2. **A full-data batch:** on 2026-12-14 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name.
+
+```bash
+python3 retro/tools/edgar.py fetch 80661 DIR --from 2006-10-01 --to 2022-03-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A   # plus gen_pgr.py's downloads
+python3 -I retro/generators/pgr/gen_pgr.py --filings DIR --out SCRATCH/PGR_0809.json
+python3 -I retro/generators/pgr/gen_pgr_1013.py --filings DIR --sheet SCRATCH/PGR_0809.json --out SCRATCH/PGR_1013.json
+python3 -I retro/generators/pgr/gen_pgr_1417.py --filings DIR --sheet SCRATCH/PGR_1013.json --out SCRATCH/PGR_1417.json   # = the committed sheet
+python3 -I retro/generators/pgr/gen_pgr_1821.py --filings DIR --sheet SCRATCH/PGR_1417.json --out retro/facts/PGR.json
+python3 -I retro/tools/verbatim.py DIR/checklist_pgr_1821.json                       # 539/539
+python3 retro/build_pgr.py --weekly 2018-01-01 2021-12-31                            # 209 dates, 2018-01-05 .. 2021-12-31
+python3 retro/generators/pgr/controls_pgr.py --from 2018-01-01 --to 2021-12-31 --start 2018-01-01 --end 2021-12-31
+python3 retro/generators/pgr/sens_pgr_1821.py SCRATCH
+```
+
+`gen_pgr_1821.py` reads the sheet `gen_pgr_1417.py` writes and asserts every earlier fact unchanged; it reuses `gen_pgr.py`'s readers.
+**Regression:** the 2008-2017 sheet regenerates byte for byte from the filings, and the 523 earlier models rebuild unchanged with the
+extended sheet and builder (`git status` clean; the builder's only change is its docstring). The first date is 2018-01-05, the Friday of
+the week after 2017-12-29.
+
+Read, by the session's model directly with no delegated transcription: every 8-K of 2018-01 to 2021-12 (66: the 16 quarter-end releases,
+the 32 other months' releases and 18 others), the 18 others by their items and the text of each item; the 16 quarter-end releases (Q4 2017
+to Q3 2021) through the generator's readers and their dividend, ARX, policyholder credit and Protective footnotes; the FY2017-FY2020 10-Ks
+(Items 1 and 1A: the business sentence, the cyclical sentences, the 'earnings estimates' sentence, the cloud, e-commerce, streaming,
+climate, oil, autonomous-vehicle, electric-vehicle and crypto words; the annual report in Exhibit 13: the statements of income, the segment
+table and the Ten Year Summary); the 12 Q1-Q3 10-Qs, only to check the quarter figures. **Searched, not read in full:** the 32 other months'
+releases (each for its headline, a quarter, a guide and a dividend: a month and the year to date, no quarter, no guide; the dividend
+declarations below) and the New Dividend Policy Q&A of 2018-12-12 (Exhibit 99.2). **Not read:** the proxy statements, the 10-Qs beyond
+their statements of income, the conference calls, the annual shareholders' letters and the press releases posted on the website only (not
+filed). Sources `PG71`-`PG92`. Decided on 2026-12-14, before any model of the range was built or any outcome of it computed:
+
+- **The 2008-2017 readings stand,** unchanged: the release of a quarter's last month is the print (each 'Month | Quarter' table asserted);
+  the quarter's total revenues, investment income and income before income taxes are the year to date less the previous quarter-end
+  release's (36 of 36 equal to the 10-Qs', asserted, not used); total revenues as the statement adds them (from 2018 the net realized gains
+  and losses include the fair value changes of equity securities, as published: the realized gains and losses recur, the CB rule); GAAP
+  diluted EPS (each 10-K still says it does not provide earnings estimates); no guide in any filing, so the last full year's EPS stands and
+  BASE is the latest quarter's total revenue growth plus the buyback; CB's signal set with the frozen rule-T thresholds.
+- **Four vintages** (the FY2017-FY2020 10-Ks), each the ten years of its Ten Year Summary (2008-2017 to 2011-2020), the statement's diluted
+  EPS asserted equal to the summary's; each Q4 release's year extends the history until its 10-K (FY17 $2.72, FY18 $4.42, FY19 $6.72, FY20
+  $9.66; each equal to the 10-K that follows, a check only). **The FY2017 10-K was accepted after the close** (2018-02-27 16:46 ET), so it
+  counts from 2018-02-28 (new in the generator, `AFTER_CLOSE`; the FY2003 10-K's encoding); the others during the session or before the open.
+  FY2008 stays excluded in the FY2017 vintage ("ex-FY08") and leaves the history with the FY2018 10-K (2009-2018), so the window is the full
+  ten years from 2019-03-01. **No year meets the AAPL FY2002 test or its mirror:** FY2017's $99.5 million Tax Act revaluation benefit (the Q4
+  2017 release's monthly commentary) is 6% of its $1,592.2 million net income and no filing prints the year without it, and FY2020's $1,077.4
+  million policyholder credit expense (the personal auto premium credits of the 8-K of 2020-04-08, a statement line) is under a fifth of the
+  year's pre-tax income and no filing prints the year without it, so both stay at GAAP. BEAR is 2016's -18.1%/yr on every date; XBULL the
+  2016-2018 run (+58.5%/yr) from the Q4 2018 print.
+- **EPS per common share from 2018:** the Series B preferred shares (8-K of 2018-03-14) carry dividends, so from the March 2018 results the
+  releases' EPS is 'Per share available to common shareholders' and from the FY2018 10-K the summary's 'Per common share - diluted', after
+  the preferred dividends, as published (the Q1 2018 print's `note`). ARX's remaining shares were acquired on 2020-04-01 (the March 2020
+  results' footnote, quoted in the Q1 2020 print's `note`): the noncontrolling interest leaves the figures as published.
+- **Protective Insurance Corporation** (the agreement of 2021-02-16 a pending deal, text only; the closing 8-K of 2021-06-01): in the figures
+  from 2021-06-01 as the releases publish them, mostly in Commercial Lines (the June 2021 release's sentence quoted in the Q2 2021 print's
+  `note`), so the Q2 and Q3 2021 prints' growth is against year-ago quarters without it; pro forma unused.
+- **The policyholder credits** (8-K of 2020-04-08, after the close: about $1 billion to personal auto customers, subject to regulatory
+  approval) are words and an amount, no guide; they reach the figures as the statement line 'Policyholder credit expense', quoted in the Q2,
+  Q3 and Q4 2020 prints' `note`.
+- **Release timing:** every quarter-end release was accepted before the open or during the session (08:37 to 11:26 ET), each on a Tuesday,
+  Wednesday or Thursday, so the week date is the next trading day; no Friday release in the range.
+- **Dividends (decided here).** The annual variable dividend to 2018: $1.1247 from 2018-01-24 and $2.5140 from 2019-01-23, each from the Q4
+  release that first states it. The 8-K of 2018-12-12 terminates that policy after the 2018 dividend: "In lieu of the annual variable
+  dividend policy, beginning in 2019, the Board expects to declare regular, quarterly common share dividends and, on at least an annual
+  basis, consider declaring an additional common share dividend" (an intention with no amount, unused). From then the rate is **four times
+  the latest declared quarterly dividend plus the latest annual dividend declared under the new policy**, each from the filing that first
+  states it: $0.40 from 2019-03-13 (the February 2019 results, the first filing that states the first $0.10 quarterly dividend; the variable
+  policy ended, no annual dividend declared yet), $2.65 from 2019-12-11 (the November 2019 results: $0.10 and an annual $2.25), $4.90 from
+  2021-01-27 (the Q4 2020 release's "fourth quarter and annual common share dividends of $4.60 per share, in the aggregate", less the $0.10
+  quarterly rate the February 2020 results state; the December 2020 declarations were in no earlier filing). The FY2020 10-K's Ten Year
+  Summary prints 'Dividends declared per common share' of 2.65 for 2019 and 4.90 for 2020, the same sums (a check, asserted, read by no
+  model). The December 2021 declarations are first stated in the Q4 2021 release (2022-01-26), after the range. Keeping the terminated
+  2018 variable dividend in the 2019 rate moves 0 classes.
+- **Durability: CYCLICAL on every vintage** (each 10-K's Item 1A: "Historically, the auto and property insurance markets have been
+  described as cyclical"; the FY2019 and FY2020 10-Ks drop the second sentence, asserted; label only).
+- **The themes:** ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each vintage 10-K's words as in 2014-2017 (the climate sentence now
+  also "how long they last" and "may change where the events occur"; the oil and gas price words as a driver of driving patterns), all out
+  of scope. **EV (live 2020-01-01) and CRYPTO (live 2020-10-21)** are read on every vintage of the range (`theme_reads`, text only, the
+  builder refusing a live theme without a reading): no 10-K or annual report of the range contains 'electric vehicle', 'battery', 'crypto',
+  'bitcoin', 'blockchain' or 'digital currenc' (asserted); the 10-Ks' risk sentence on "advances in vehicle technology, autonomous or
+  semi-autonomous vehicles, or vehicle sharing arrangements" is a risk to auto insurance demand, not a battery-electric powertrain
+  displacing a product Progressive makes or sells (EV's scope: ICE powertrains, auto parts suppliers and fuel retail), so EV is out of scope
+  (the batch's theme call), and Progressive is no payments network, bank, exchange or remittance business, so CRYPTO is out of scope; the
+  watch list stays empty. CLOUD stays out of scope on the vendor security sentence (the FY2020 10-K adds "our increasing reliance on
+  third-party systems including “cloud computing” environments and applications", quoted).
+- **Adds nothing** (`other_8k_1821`, each with its reason): the Series B preferred shares' articles (8-K of 2018-03-14), the Senior Notes
+  offerings (2018-10-23, 2020-03-26), the Protective agreement and closing and the policyholder credits (above), and the officer, director,
+  vote, bylaw and compensation 8-Ks.
+- **Anachronism list:** no term added (Protective Insurance Corporation, from 2021-02-16, was added in 2008-2009).
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates;** 49 dates (2021-01-28 to 2021-12-31) carry a false calendar-year warning, the digits of
+  `TAX_RATE = 0.2047` (the CB, UNH and AWK kind). The index was rebuilt once after the runs.
+- **Generator:** 539 strings checked word for word against their own filings (539/539); the 36 derived quarter figures equal to the
+  10-Qs'; each Q4 release's year equal to its 10-K's; each vintage's statement EPS equal to its summary's; the 2019-2020 dividend sums equal
+  to the FY2020 Ten Year Summary's.
+- **Controls** (`controls_pgr.py`, in memory, the range's facts): 25 controls (16 prints, 4 vintages, 5 dividends), none changes a model
+  dated before its publication, all 25 change the first weekly date on or after it.
+- **Scans:** `leak_scan.py` 0 hits in 85,178 (model, later token) pairs, the latest print's own token in 209 of 209; `forward_refs.py` 0 in
+  47 facts; `selftext.py` 6 misses in 775 tokens, each a derived quarter's total revenues (as in 2008-2017).
+- **Firewall:** `firewall.py` at the 16 print dates, the four 10-K dates, the two dividend filings that are no print (2019-03-13,
+  2019-12-11), the two theme live dates (2020-01-01, 2020-10-21) and 2022-01-01, 25 cutoffs, run one at a time after the build and
+  validation outputs were committed, before any outcome: 0 files changed and 0 models with planted text at every cutoff (526 to 732 dates each, the 2008-2017
+  dates included), every price cache parsing after each run. The PGR plants now include planted EV and CRYPTO readings.
+
+Seen in the build (method behaviour, not tuned). **RICH 101, CHEAP 85, FAIR 23 of 209 dates** (tiers AVOID 101, BUY 73, WATCHLIST 19,
+ACCUMULATE 16):
+- **2018: RICH on all 52** ($52.22-73.19, 19.2-32.8x on FY16's $1.76 to the Q4 2017 print, then FY17's $2.72, against a 13.1-13.3x median,
+  the 93rd-100th percentile); BASE +14.4% to +25.1%.
+- **2019: RICH 45, FAIR 7** ($59.56-84.39, 14.8-23.7x on FY17's $2.72, then FY18's $4.42 from 2019-01-24); FAIR on 2019-04-17 to 2019-05-17,
+  2019-06-28 and 2019-09-13; BASE +12.2% to +25.2%.
+- **2020: RICH 4, CHEAP 36, FAIR 13** ($68.28-99.88, 10.2-17.4x; RICH on the four January dates on FY18's $4.42, CHEAP from the Q4 2019
+  print on FY19's $6.72, FAIR on 13 dates of September-December); BASE +0.3% (Q1 2020) to +33.7% (Q4 2019).
+- **2021: CHEAP 49, FAIR 3** ($85.95-107.10, 8.9-14.1x on FY19's $6.72, then FY20's $9.66 from 2021-01-28, the 6th-64th percentile against a
+  13.1-13.4x median); BASE +6.3% to +22.8%.
+
+How far each call moves the classes (`sens_pgr_1821.py`, no outcome consulted):
+- **a five-year P/E window:** 74 classes (RICH to FAIR 50, FAIR to CHEAP 22, CHEAP to FAIR 2) and 84 tiers, the largest;
+- **every data signal at its BEAR value:** 48 classes (FAIR to RICH 23, CHEAP to RICH 25); at its XBULL value 23;
+- **revenue as net premiums earned** (BASE and the history): 26 classes;
+- **FY2017 without the Tax Act benefit** ($2.55; no filing publishes it): 8 classes (RICH to FAIR 7, FAIR to CHEAP 1) and 12 tiers;
+- **FY2020 without the policyholder credits** ($11.12 at the year's tax rate; no filing publishes it), the terminated 2018 variable
+  dividend kept in the 2019 rate, and the Protective quarters at Q1 2021's revenue growth: 0 classes each.
+
+Judgement calls that could carry hindsight:
+- the 2008-2017 calls, carried: the monthly releases (the quarter-end release as the print), the derived quarters, CB's signal set chosen
+  by a builder who knows the 2008 marks;
+- FY2017 kept at GAAP with the Tax Act benefit (8 classes) and FY2020 with the policyholder credits (0 classes);
+- the dividend rate under the 2019 policy (four times the quarterly plus the latest annual dividend; no class either way);
+- Protective and the ARX buyout in the figures as published (no class either way) and EPS after the preferred dividends;
+- CYCLICAL on every vintage (label only); EV and CRYPTO, with ECOMMERCE, STREAMING, ENERGY_TRANSITION and CLOUD, read as out of scope on
+  Progressive's own words (no class: no theme has a factor here);
+- the parts of the filings listed above as searched or not read.
+
+The hindsight results are in `staging/retrospective/PGR/FINDINGS.md`: hypotheses, never inputs.
+
 ## KKR (KKR & Co. L.P.): the seventy-seventh ticker, in staging, from its 2010 listing
 
 The KKR series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet

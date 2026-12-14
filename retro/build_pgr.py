@@ -45,6 +45,11 @@ live date every live theme's scope is quoted and CLOUD is read on the 10-Ks' own
 noncontrolling interest); the themes live from 2015 (ECOMMERCE, STREAMING, ENERGY_TRANSITION) are read on each vintage 10-K's own words
 ('theme_reads', text only), all out of scope.
 
+2018-2021 (retro/README.md, "PGR 2018-2021"): the same readings and code, the FY2017-FY2020 10-K vintages and the Q4 2017 to Q3 2021
+prints (gen_pgr_1821.py); EPS per share available to common shareholders from 2018 (the Series B preferred), Protective Insurance in the
+figures from its 2021-06-01 close; the dividend rate four times the latest quarterly dividend plus the latest annual dividend under the
+policy of 2018-12-07 (each record's 'annual'); EV and CRYPTO read on each vintage 10-K's own words ('theme_reads'), out of scope.
+
 Usage
   python3 retro/build_pgr.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_pgr.py --weekly 2009-01-05 2009-12-31
