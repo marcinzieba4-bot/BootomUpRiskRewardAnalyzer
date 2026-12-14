@@ -1,0 +1,155 @@
+
+════════════════════════════════════════════════════════════════════════
+  MA  ·  Mastercard Incorporated  ·  $246.68  ·  RETROSPECTIVE as of 2019-04-26
+  Signal: ✕ AVOID   Ratio B: 9.66x   Adj gap: -1.32  [OVERVALUED]
+  Point-in-time: 20 sources, latest published 2019-04-26; latest print Q4 2018 (Jan 31)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2019E revenue, USD bn  →  FY2021E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Segment                        FY2019E     Bear     Bull   Δ Bear   Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Domestic assessments          $  7.05  $ 7.05  $ 8.96    +0.00    +1.91
+    +19.6% revenue in FY18
+  Cross-border volume fees      $  5.69  $ 5.69  $ 7.23    +0.00    +1.54
+    +18.7% revenue in FY18
+  Transaction processing        $  8.49  $ 8.49  $10.79    +0.00    +2.30
+    +19.4% revenue in FY18
+  Other revenues                $  3.85  $ 3.85  $ 4.89    +0.00    +1.04
+    +17.4% revenue in FY18
+  Rebates and incentives        $ -7.91  $-7.91  $-10.04    +0.00    -2.13
+    +17.7% revenue in FY18
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                         $ 17.17  $17.17  $21.83    +0.00    +4.66
+  FY2019E = FY18 $14.950B × (1 + 14.9%: the Q4 2018 net revenue growth (no FY19 revenue guide in numbers), YoY, applied to the year); split pro rata to FY18 gross revenue by type (domestic assessments, cross-border volume fees, transaction processing, other revenues), less rebates and incentives (FY2018 10-K's revenue analysis; growth on FY17)
+  Q4 2018 (Jan 31): net revenues $3.807B +14.9% YoY (-2.3% QoQ); receivables +15.6%; operating expenses ex special items +11.9%;
+  net-to-gross 65.89% (+4.3bp); operating margin 52.30% (+130.2bp); EPS $1.55 vs $1.14
+  Revenue: net revenue $3,807.0M vs $3,312.0M a year earlier, $3,898.0M the quarter before; gross revenue $5,778M vs $5,030M: the FY2018 10-K's year ($21,831M vs $18,345M) less the Q3 2018 10-Q's nine months ($16,053M vs $13,315M), from the 10-K's date (the 2016 gross_later encoding); operating expenses $2,573M as reported and $1,816M excluding special items, against $1,790M and $1,623M a year earlier (the release's reconciliation; the quarter's items: Litigation provisions, Tax act; the year-ago quarter's: Tax act, Venezuela charge): the special items in operating expenses leave the operating margin and the expense signal, as the reconciliation does; accounts receivable $2,276.0M (2018-12-31) vs $1,969.0M a year earlier (2017-12-31); diluted EPS excluding special items $1.55 vs $1.14 (the release's reconciliation; GAAP $0.87 vs $0.21); diluted weighted average shares 1038M (the release rounds to millions); ASC 606 from 2018-01-01 without restating 2017: the year-ago column is as published under the earlier standard
+  FY19: no outlook in numbers in any filing; the Q4 2018 release files no presentation ('Presentation slides used on this call will also be available on the website.': the slides were posted, not filed), so it gives no field: the latest quarter's net revenue growth stands in (the UNP rule), the last full year's EPS stands (the rollover rule), and there is no guided margin step; the investment community meetings' longer-term objectives are multi-year and add nothing
+
+  FY2019E EPS check:  $17.170B × 55.7% pre-tax × (1−18.5%) ÷ 1.038B  =  $7.51  (FY2019E: no EPS guide in numbers, FY18's $6.49 stands)
+  FY2021E BEAR check: $17.170B × 55.7% ÷ 0.988B  =  $7.89  (scenario $6.49)
+  FY2021E BULL check: $21.830B × 56.1% ÷ 0.988B  =  $10.11  (scenario $9.59)
+  Every 1pp of pre-tax margin ≈ $0.135 EPS ≈ $3.25/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                                  BEAR      BASE      BULL     XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Revenue growth                         +8.0%    ≥11.0%    ≥15.0%    ≥19.0%    +14.9%  ◦ BASE  ██░░
+  Net-to-gross revenue change         -660.0bp  ≥-540.0bp  ≥-410.0bp   ≥50.0bp    +4.3bp  ▲ BULL  ███░
+  Opex growth less revenue             +20.0pp    ≤9.0pp   ≤-2.0pp   ≤-9.0pp    -3.1pp  ▲ BULL  ███░
+  Receivables growth less revenue      +28.0pp   ≤17.0pp    ≤5.0pp   ≤-7.0pp    +0.6pp  ▲ BULL  ███░
+  Operating margin change (excl. special items)  -1440.0bp  ≥-630.0bp  ≥190.0bp  ≥700.0bp  +130.2bp  ◦ BASE  ██░░
+  Disruption theme: none live           +1.0/4    ≥2.0/4    ≥3.0/4    ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.50 / 4.00
+  Market composite:   3.77 / 4.00  (back-solved from $246.68 + 15% hurdle)
+  SCA adjustment:    +0.05  ·  EPP-distance adj -0.10  →  Adj composite 2.45  →  Gap -1.32  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY18 net revenues +19.6%, 68.5% of gross revenues kept after rebates and incentives; Q4 65.89% (+4bp YoY)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 38.0x FY19E vs a 24.1x 10-yr median (100th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: Q4 2018 net revenue growth (no FY19 revenue guide in numbers) +14.9% vs a 12.5% 9-yr median  (+0.24 × 20%  =  +0.048)
+    +  Cash and cash equivalents $6.682B, long-term debt $5,834.0M (Q4 2018), FY18 free cash flow $5.719B (net cash provided by operating activities $6,223M less purchases of property and equipment and capitalized software $504M), dividend $1.32 a year  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                               Current  Bear val  Move    Trigger
+  Revenue growth                        +14.9%     +8.0%   -6.9%  Spending and cross-border travel slow…
+  Net-to-gross revenue change           +4.3bp  -660.0bp  -664.3bp  Rebates and incentives take more of g…
+  Opex growth less revenue              -3.1pp   +20.0pp  +23.1pp  Marketing and personnel do not slow w…
+  Receivables growth less revenue       +0.6pp   +28.0pp  +27.4pp  Customers pay more slowly: collection…
+  Operating margin change (excl. special items)  +130.2bp  -1440.0bp  -1570.2bp  Operating leverage works in reverse
+  Disruption theme: none live           +2.0/4    +1.0/4  -1.0/4  No live disruption theme
+
+  Bear composite:  1.00  →  Bear scenario price: ~$136.58  (model)  /  $100.59 (defined)
+  Bear probability (proxy model):  9.3%
+
+  KEY TRIGGER: revenue went from +14.7% (Q3 2018) to +14.9% YoY (Q4 2018), -2.3% on the quarter before;
+  the bear case needs rebates and incentives taking more of gross revenues (+4.3bp now)
+  and receivables (+0.6pp against revenue) giving way. A spending slowdown shows up in gross dollar volume and cross-border volume first;
+  the bear needs it in processed transactions as well.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $6.49  (FY2019E: no EPS guide in numbers, FY18's $6.49 stands)
+  Min viable P/E at panic:          21x  [median of calendar-year P/E lows: 2009 14.0x, 2010 13.6x, 2011 11.8x, 2012 15.4x, 2013 19.5x, 2014 22.2x, 2015 23.5x, 2016 21.4x, 2017 22.9x, 2018 23.4x, 2019 27.9x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $136.29/share
+  Current $246.68 vs Updated EPP $136.29:  +81%  ⚠ far above floor — large drawdown room
+  Bear $100.59 vs Updated EPP $136.29:  -26%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                                Conservative  vs Current  Rationale
+  Revenue growth                                11.0       -3.9   BASE floor (vs +15 now)
+  Net-to-gross revenue change                 -540.0     -544.3   BASE floor (vs +4 now)
+  Opex growth less revenue                       9.0      +12.1   BASE floor (vs -3 now)
+  Receivables growth less revenue               17.0      +16.4   BASE floor (vs +1 now)
+  Operating margin change (excl. special items)          -630.0     -760.2   BASE floor (vs +130 now)
+  Disruption theme: none live                    2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $6.49 × (1+15.3%)² = $8.63
+  At 24x P/E (conservative):  $207.19/share
+  + Cumul. dividends (2yr):  +$2.72/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $207.19  (▼39.49 from $246.68)
+  Conservative total return:  -15% over 2yr  = -7%/yr
+
+  15.3% EPS growth is what is left once the premium multiple (38.0x)
+  mean-reverts to 24x. Breakeven at 24x needs FY2021E EPS of $10.17,
+  i.e. 25.2%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT  (1-yr)
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $171.89  –  $247.15  (at 99th pct of range)
+  Annual dividend:      $1.32/share  (yield 0.5%)
+  Realized vol:         27% annualized (1-yr daily log returns)
+  Beta vs broad market: 1.44
+  1-sigma range (1yr):  $180.57  –  $312.79  ($246.68 ± 27%)
+  2-sigma range (1yr):  $114.46  –  $378.90
+  ────────────────────────────────────────────────────────────
+  Bear $100.59 requires:  ~2.2σ price move  (unusual — requires fundamental break)
+  A payments network whose revenue follows consumer spending: the stock is +41% off its December
+  low (52 weeks) while revenue went from +14.7% (Q3 2018) to +14.9% YoY (Q4 2018), -2.3% on the quarter before.
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS     P/E     Price   Proxy%   Market%      Gap  Description
+  BEAR        6.49   15.5x  $ 100.59     9.3%      1.2%    +8.0pp  EPS +0.0%/yr (worst year FY09-FY18, capped at 0%); P/E to its 10th pct
+  BASE        8.93   24.1x  $ 215.21    32.4%      4.3%   +28.1pp  EPS +17.3%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median
+  BULL        9.59   27.3x  $ 261.81    49.1%     15.0%   +34.1pp  EPS +21.6%/yr (FY09-FY18 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL      11.17   30.6x  $ 341.80     9.3%     79.5%   -70.2pp  EPS +31.2%/yr (best 2-yr run FY09-FY18, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $239.20  /  Market EV: $321.38  /  Current: $246.68
+  Conservative EV (2yr, ④): $207.19 + $2.72 divs = $209.91 total value
+  Downside (→ Bear $100.59): 59.2%   Upside (→ Bull $261.81): 6.1%   Ratio B 9.66x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $246.68 the market needs $326.23 in two years —
+  above the BULL case. That is a market composite of 3.77 against a model
+  read of 2.45: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       9.66x     +81%    -1.32  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     2.65x     +81%    -0.71  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx     +81%    -1.32  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          6.21x     +81%    -1.22  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                         20.34x     +81%    -1.32  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             9.66x     +81%    -1.02  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 9.66x     +58%    -1.32  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    9.66x     +81%    -0.97  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q1 2019 print — revenue against the Q4 2018 net revenue growth (no FY19 revenue guide in numbers): +14.9% YoY
+  (2) Rebates and incentives — 65.9% of gross revenues kept in Q4 2018 (+4.3bp YoY): pricing, what must hold if volume does not
+  (3) Gross dollar volume, processed transactions and cross-border volume — the drivers of assessments and operations fees, in each release (Q4 2018: see the revenue line)
+  (4) Receivables — +15.6% against revenue +14.9% in Q4 2018 (+0.6pp): customers paying more slowly would show here first
+  (5) Capital structure at 38x — dividend $0.33 a quarter, declared December 4, 2018 (the FY2018 10-K, the first filing that states it)
+  ✕ AVOID  |  EPP floor $136.29  |  ADD below ~$182.93  |  TRIM above $261.81
+════════════════════════════════════════════════════════════════════════
+

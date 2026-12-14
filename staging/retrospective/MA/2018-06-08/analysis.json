@@ -1,0 +1,326 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "MA",
+ "company": "Mastercard Incorporated",
+ "as_of": "2018-06-08",
+ "price_date": "2018-06-08",
+ "price": 200.04,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, net-to-gross, expense, receivables and operating-margin signals with MasterCard's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Mastercard is a technology company in the global payments industry that connects consumers, financial institutions, merchants, governments, digital partners, businesses and other organizations worldwide, enabling them to use electronic forms of payment instead of cash and checks.' 'The global payments industry depends heavily upon the overall level of consumer, business and government spending.' 'We compete worldwide with payment networks such as Visa, American Express, JCB, China UnionPay and Discover, among others.'; no 10-K calls the business cyclical (the economy and spending are a 'why', not the company's own label: the LOW, SHW, JPM and V reading), so the kind is DURABLE; CLOUD is live (from 2012-10-30) but its scope ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing') names no payments network (the FY2017 10-K names no cloud): out of scope; ECOMMERCE is live (from 2015-01-01) but its scope ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution') names no payments network (the FY2017 10-K's e-commerce is a payments field in which Mastercard's own payment programs compete ('We also compete against new entrants that have developed alternative payments systems, e-commerce payments systems and payments systems for mobile devices, as well as physical store locations.'), not a retailer's): out of scope; STREAMING is live (from 2015-08-04) but its scope ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles') names no payments network (the FY2017 10-K names no streaming): out of scope; ENERGY_TRANSITION is live (from 2015-12-12) but its scope ('decarbonisation strands oil, gas and coal reserves and refining') names no payments network (the FY2017 10-K names no climate change, greenhouse gas, oil or gas): out of scope; OFFSHORE is scoped to IT services, and no other live theme names a payments network, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Mastercard is a technology company in the global payments industry that connects consumers, financial institutions, merchants, governments, digital partners, businesses and other organizations worldwide, enabling them to use electronic forms of payment instead of cash and checks.' 'The global payments industry depends heavily upon the overall level of consumer, business and government spending.' 'We compete worldwide with payment networks such as Visa, American Express, JCB, China UnionPay and Discover, among others.'; no 10-K calls the business cyclical (the economy and spending are a 'why', not the company's own label: the LOW, SHW, JPM and V reading), so the kind is DURABLE; CLOUD is live (from 2012-10-30) but its scope ('public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing') names no payments network (the FY2017 10-K names no cloud): out of scope; ECOMMERCE is live (from 2015-01-01) but its scope ('e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution') names no payments network (the FY2017 10-K's e-commerce is a payments field in which Mastercard's own payment programs compete ('We also compete against new entrants that have developed alternative payments systems, e-commerce payments systems and payments systems for mobile devices, as well as physical store locations.'), not a retailer's): out of scope; STREAMING is live (from 2015-08-04) but its scope ('cord-cutting / streaming displaces linear TV networks and pay-TV bundles') names no payments network (the FY2017 10-K names no streaming): out of scope; ENERGY_TRANSITION is live (from 2015-12-12) but its scope ('decarbonisation strands oil, gas and coal reserves and refining') names no payments network (the FY2017 10-K names no climate change, greenhouse gas, oil or gas): out of scope; OFFSHORE is scoped to IT services, and no other live theme names a payments network, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 8.43x; +130% to EPP floor; model-vs-market gap -1.07; conservative 2yr -8%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 8.43,
+  "ratio_b_fmt": "8.43x",
+  "epp": 87.02,
+  "epp_gap_pct": 129.9,
+  "epp_adj": -0.2,
+  "proxy_composite": 2.8,
+  "sca": 0.1,
+  "adj_composite": 2.7,
+  "market_composite": 3.77,
+  "adj_gap": -1.07,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -8.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.58,
+    "pe": 14.8,
+    "price": 67.78,
+    "desc": "EPS +0.0%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 8.11,
+    "pe": 23.0,
+    "price": 186.53,
+    "desc": "EPS +33.1%/yr (Q1 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 8.11,
+    "pe": 26.6,
+    "price": 215.73,
+    "desc": "EPS +33.1%/yr (FY08-FY17 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 8.11,
+    "pe": 29.0,
+    "price": 235.19,
+    "desc": "EPS +33.1%/yr (best 2-yr run FY08-FY17, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 8.43,
+   "epp_gap_pct": 129.9,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 3.36,
+   "epp_gap_pct": 129.9,
+   "adj_gap": -0.4,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 129.9,
+   "adj_gap": -1.05,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 5.86,
+   "epp_gap_pct": 129.9,
+   "adj_gap": -1.2,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 14.5,
+   "epp_gap_pct": 129.9,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 8.43,
+   "epp_gap_pct": 129.9,
+   "adj_gap": -0.77,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 8.43,
+   "epp_gap_pct": 98.5,
+   "adj_gap": -0.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 8.43,
+   "epp_gap_pct": 129.9,
+   "adj_gap": -1.07,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -8.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "MA (retrospective, 2018-06-08) ✕ AVOID — Ratio B 8.43x (66.1% downside to Bear $67.78 / +7.8% upside to Bull $215.73) | Adj composite 2.70 vs market 3.77: gap -1.07 [OVERVALUED] | +130% above the EPP floor $87.02 (19x FY18E $4.58) | Conservative 2-yr case: -8.5% total (-4.3%/yr) | At 43.7x FY18E the 15% hurdle price $264.55 sits above the BULL case; revenue +30.9% YoY in Q1 2018, forward revenues +30.9% (Q1 2018 net revenue growth (no FY18 revenue guide in numbers)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "MA97",
+   "published": "2018-02-14",
+   "filed": "accepted 2018-02-14 12:37 ET (during the session)",
+   "title": "Mastercard Incorporated Form 10-K for 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139118000009/0001141391-18-000009.txt",
+   "supports": "the 2017 history vintage: selected financial data or the statements of operations, the revenue analysis table, cash flows, the business and risk-factor sentences quoted; the dividend declared after the year"
+  },
+  {
+   "id": "MA30",
+   "published": "2010-02-04",
+   "filed": "accepted 2010-02-04 08:28 ET (before the open); the call at 9:00 a.m. ET",
+   "title": "MasterCard Incorporated 8-K: Q4 2009 results (exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312510021630/0001193125-10-021630.txt",
+   "supports": "Q4 2009 statements of operations, balance sheet, any reconciliation of special items and the presentation"
+  },
+  {
+   "id": "MA72",
+   "published": "2015-02-13",
+   "filed": "accepted 2015-02-13 10:23 ET (during the session)",
+   "title": "MasterCard Incorporated Form 10-K for 2014",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139115000011/0001141391-15-000011.txt",
+   "supports": "the 2014 history vintage: selected financial data, statements of operations, the revenue analysis table, cash flows, the non-GAAP tables, the business and risk-factor sentences quoted; the dividend declared after the year"
+  },
+  {
+   "id": "MA46",
+   "published": "2012-02-02",
+   "filed": "accepted 2012-02-02 08:08 ET (before the open); the call at 9:00 a.m. ET",
+   "title": "MasterCard Incorporated 8-K: Q4 2011 results (exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312512035616/0001193125-12-035616.txt",
+   "supports": "Q4 2011 statements of operations, balance sheet, any reconciliation of special items and the presentation"
+  },
+  {
+   "id": "MA63",
+   "published": "2014-01-31",
+   "filed": "accepted 2014-01-31 08:04 ET (before the open); the call at 9:00 a.m. ET",
+   "title": "MasterCard Incorporated 8-K: Q4 2013 results (exhibit 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312514029641/0001193125-14-029641.txt",
+   "supports": "Q4 2013 statements of operations, balance sheet, any reconciliation of special items and the presentation"
+  },
+  {
+   "id": "MA79",
+   "published": "2016-01-29",
+   "filed": "accepted 2016-01-29 08:01 ET (before the open); the call at 9:00 a.m. ET",
+   "title": "MasterCard Incorporated 8-K: Q4 2015 results (exhibit 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139116000078/0001141391-16-000078.txt",
+   "supports": "Q4 2015 statements of operations, balance sheet, any reconciliation of special items and the presentation"
+  },
+  {
+   "id": "MA88",
+   "published": "2017-01-31",
+   "filed": "accepted 2017-01-31 08:02 ET (before the open); the call at 9:00 a.m. ET",
+   "title": "MasterCard Incorporated 8-K: Q4 2016 results (exhibit 99.1; no presentation filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139117000007/0001141391-17-000007.txt",
+   "supports": "Q4 2016 statements of operations, balance sheet, any reconciliation of special items"
+  },
+  {
+   "id": "MA96",
+   "published": "2018-02-01",
+   "filed": "accepted 2018-02-01 08:02 ET (before the open); the call at 9:00 a.m. ET",
+   "title": "Mastercard Incorporated 8-K: Q4 2017 results (exhibit 99.1; no presentation filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139118000005/0001141391-18-000005.txt",
+   "supports": "Q4 2017 statements of operations, balance sheet and the reconciliation of special items"
+  },
+  {
+   "id": "MA55",
+   "published": "2013-02-15",
+   "filed": "accepted 2013-02-14 17:02 ET (after the 16:00 ET close)",
+   "title": "MasterCard Incorporated Form 10-K for 2012",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139113000003/0001141391-13-000003.txt",
+   "supports": "the 2012 history vintage: selected financial data, statements of operations, the revenue analysis table, cash flows, the business and risk-factor sentences quoted; the $0.60 dividend declared 2013-02-05"
+  },
+  {
+   "id": "MA64",
+   "published": "2014-02-14",
+   "filed": "accepted 2014-02-14 11:26 ET (during the session)",
+   "title": "MasterCard Incorporated Form 10-K for 2013",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139114000003/0001141391-14-000003.txt",
+   "supports": "the 2013 history vintage: selected financial data, statements of operations, the revenue analysis table, cash flows, the non-GAAP tables, the business and risk-factor sentences quoted; the dividend declared after the year"
+  },
+  {
+   "id": "MA80",
+   "published": "2016-02-12",
+   "filed": "accepted 2016-02-12 10:42 ET (during the session)",
+   "title": "MasterCard Incorporated Form 10-K for 2015",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139116000085/0001141391-16-000085.txt",
+   "supports": "the 2015 history vintage: selected financial data, statements of operations, the revenue analysis table, cash flows, the non-GAAP tables, the business and risk-factor sentences quoted; the dividend declared after the year"
+  },
+  {
+   "id": "MA89",
+   "published": "2017-02-15",
+   "filed": "accepted 2017-02-15 10:22 ET (during the session)",
+   "title": "Mastercard Incorporated Form 10-K for 2016",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139117000014/0001141391-17-000014.txt",
+   "supports": "the 2016 history vintage: selected financial data, statements of operations, the revenue analysis table, cash flows, the non-GAAP tables, the business and risk-factor sentences quoted; the dividend declared after the year"
+  },
+  {
+   "id": "MA39",
+   "published": "2011-02-24",
+   "filed": "accepted 2011-02-24 11:04 ET (during the session)",
+   "title": "MasterCard Incorporated Form 10-K for 2010",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312511044721/0001193125-11-044721.txt",
+   "supports": "the 2010 history vintage: selected financial data, statements of operations, the revenue analysis table, cash flows, the business and risk-factor sentences quoted"
+  },
+  {
+   "id": "MA47",
+   "published": "2012-02-16",
+   "filed": "accepted 2012-02-16 12:23 ET (during the session)",
+   "title": "MasterCard Incorporated Form 10-K for 2011",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139112000003/0001141391-12-000003.txt",
+   "supports": "the 2011 history vintage: selected financial data, statements of operations, the revenue analysis table, cash flows, the business and risk-factor sentences quoted; the $0.30 dividend declared 2012-02-07"
+  },
+  {
+   "id": "MA95",
+   "published": "2017-10-31",
+   "filed": "accepted 2017-10-31 10:23 ET (during the session)",
+   "title": "MasterCard Incorporated Form 10-Q for Q3 2017",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139117000152/0001141391-17-000152.txt",
+   "supports": "Q3 2017 gross revenues against the year-ago quarter (the revenue analysis table)"
+  },
+  {
+   "id": "MA98",
+   "published": "2018-05-02",
+   "filed": "accepted 2018-05-02 08:05 ET (before the open); the call at 9:00 a.m. ET",
+   "title": "Mastercard Incorporated 8-K: Q1 2018 results (exhibit 99.1; no presentation filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139118000054/0001141391-18-000054.txt",
+   "supports": "Q1 2018 statements of operations, balance sheet and the reconciliation of special items"
+  },
+  {
+   "id": "MA99",
+   "published": "2018-05-02",
+   "filed": "accepted 2018-05-02 10:38 ET (during the session)",
+   "title": "Mastercard Incorporated Form 10-Q for Q1 2018",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139118000056/0001141391-18-000056.txt",
+   "supports": "Q1 2018 gross revenues against the year-ago quarter (the revenue analysis table)"
+  },
+  {
+   "id": "MA90",
+   "published": "2017-05-02",
+   "filed": "accepted 2017-05-02 08:00 ET (before the open); the call at 9:00 a.m. ET",
+   "title": "MasterCard Incorporated 8-K: Q1 2017 results (exhibit 99.1; no presentation filed)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139117000060/0001141391-17-000060.txt",
+   "supports": "Q1 2017 statements of operations, balance sheet, any reconciliation of special items"
+  },
+  {
+   "id": "MA62",
+   "published": "2013-12-11",
+   "filed": "accepted 2013-12-10 16:32 ET (after the 16:00 ET close)",
+   "title": "MasterCard Incorporated 8-K: capital actions (exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000119312513468488/0001193125-13-468488.txt",
+   "supports": "the quarterly dividend of $1.10 a share on a pre-split basis"
+  },
+  {
+   "id": "MA85",
+   "published": "2016-09-30",
+   "filed": "accepted 2016-09-29 16:12 ET (after the 16:00 ET close)",
+   "title": "Mastercard Incorporated 8-K: corporate name change (Item 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139116000220/0001141391-16-000220.txt",
+   "supports": "the name Mastercard Incorporated from 2016-09-29"
+  },
+  {
+   "id": "Y0",
+   "published": "2018-06-08",
+   "title": "Yahoo Finance daily prices, MA and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/MA/history",
+   "supports": "close $200.04 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2008-06-09"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}
