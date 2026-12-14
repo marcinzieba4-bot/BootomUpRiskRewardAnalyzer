@@ -59466,6 +59466,185 @@ Judgement calls that could carry hindsight:
 - OFFSHORE acknowledged on Infosys Ltd. (an India-based vendor by general knowledge, not the filing's words), CRYPTO in scope but off the
   watch list, CLOUD in scope but not acknowledged, the others out of scope, and DURABLE on the 10-Ks' words: labels only (tested above).
 
+### FISV 2022-2026: five vintages, twenty prints, organic revenue growth as BASE, NYSE: FI from 2023-06-07 to 2025-11-10, OFFSHORE no longer acknowledged, GENAI in scope, CRYPTO acknowledged on FIUSD
+
+The owner asked for 2022-2026 ("find newest code. do retrospective analysis for FISV, 2022-2026. same rules as before"); the code is
+branch `claude/gifted-tesla-lvade2` at 62921e33f5, the coordinating session's merge with FISV 2018-2021; nothing else was merged in.
+Built in a new session without opening the 2008-2021 outcomes or findings (`outcome.json`, FINDINGS, SERIES). The method is still r2,
+and every encoding of the earlier FISV sections stands. No fact, parameter, outcome or finding of another ticker enters a FISV model (MA,
+PGR, C and KKR, extended in other sessions at the same time, included), and no 2026 analysis of Fiserv was opened. **A full-data batch:**
+on 2026-12-14 `www.sec.gov`, `data.sec.gov` and EDGAR full-text search served `retro/tools/edgar.py`'s generic client name again. This is
+FISV's last range: 989 dates in all, 2008-01-04 to 2026-12-11.
+
+```bash
+python3 retro/tools/edgar.py fetch 798354 DIR --from 2021-12-19 --to 2026-12-14 --forms 8-K 8-K/A 10-K 10-K/A 10-Q 8-A12B 25
+# (and the four earlier ranges' fetches, for the regression)
+python3 -I retro/generators/fisv/gen_fisv.py --filings DIR --out DIR/FISV_0809.json
+python3 -I retro/generators/fisv/gen_fisv_1013.py --filings DIR --facts-in DIR/FISV_0809.json --out DIR/FISV_0813.json
+python3 -I retro/generators/fisv/gen_fisv_1417.py --filings DIR --facts-in DIR/FISV_0813.json --out DIR/FISV_0817.json
+python3 -I retro/generators/fisv/gen_fisv_1821.py --filings DIR --facts-in DIR/FISV_0817.json --out DIR/FISV_0821.json   # byte for byte the 2008-2021 sheet
+python3 -I retro/generators/fisv/gen_fisv_2226.py --filings DIR --facts-in DIR/FISV_0821.json   # writes retro/facts/FISV.json
+python3 -I retro/tools/verbatim.py DIR/checklist_fisv_2226.json                                 # 326/326
+python3 retro/build_fisv.py --weekly 2008-01-01 2013-12-31; python3 retro/build_fisv.py --weekly 2014-01-06 2017-12-31
+python3 retro/build_fisv.py --weekly 2018-01-01 2021-12-31                                      # regression: the 731 models unchanged
+python3 retro/build_fisv.py --weekly 2022-01-03 2026-12-11                                      # 258 dates, 2022-01-07 .. 2026-12-11
+python3 retro/generators/fisv/controls_fisv.py --from 2021-12-19 --to 2026-12-11 --start 2021-07-01 --end 2026-12-11
+python3 retro/generators/fisv/sens_fisv_2226.py SCRATCH
+```
+
+Read, by the session's model directly with no delegated transcription: the twenty earnings releases of Q4 2021 to Q3 2026 (8-K Item
+2.02, Exhibit 99.1: the condensed statements of income, the GAAP-to-adjusted reconciliations, the organic revenue growth tables, the
+outlook paragraphs, the non-GAAP definitions and the forward-looking non-GAAP page); the investor conference 8-K of 2023-11-15 (Items 2.02
+and 8.01: recast segment revenue schedules and the 2024 and 2025-2026 organic revenue growth outlook); the segment recast 8-K of
+2024-03-26 (Items 2.02 and 8.01; total company revenue unchanged, so no vintage: the TMO rule); the Item 2.06 8-K of 2024-09-25 (the
+expected $400-600 million impairment of the Wells Fargo Merchant Services equity method investment, with no change to the medium-term
+outlook); the listing 8-Ks of 2023-05-25 (Nasdaq to the NYSE, symbol FI), 2023-07-05 (the notes only) and 2025-10-29 (the NYSE back to
+Nasdaq, symbol FISV); the leadership 8-K of 2026-06-15 (Item 7.01, the 2026 outlook reaffirmed); and the statements of income and cash
+flows, Item 5 and the segment notes of the FY2021-FY2025 10-Ks, each searched in full for 'cyclical', 'offshore', 'Infosys', 'India',
+'cloud', 'e-commerce', 'streaming', 'television', 'climate', 'greenhouse', 'carbon', 'oil', 'fossil', 'electric vehicle', 'crypto',
+'stablecoin', 'digital currency', 'digital asset', 'blockchain', 'distributed ledger', 'bitcoin', 'artificial intelligence', 'AI',
+'generative', 'GLP-1', 'obesity' and 'weight-loss' (asserted by the generator). Every other 8-K of the range was read by its items and
+first paragraph (the chairman and CEO changes of 2022, 2025 and 2026, the annual meetings' votes, credit agreements, notes offerings and
+the June 2026 tender offers, the 2026 equity award): none states a number for a year the models use. **Not read:** the 10-Qs (the
+releases carry every figure the models use), the proxy statements and the presentations and webcasts the releases point to (not filed).
+Source ids `FV88`-`FV116`. The first week of 2022 starts on 2022-01-03 (2021-12-31 closed the 2018-2021 range). Decided on 2026-12-14,
+before any 2022-2026 model was built or any of its outcomes computed:
+
+- **Release timing.** Every earnings 8-K of the range was accepted before the open (07:09-08:11 ET), public on its own day (the weekly
+  rule takes the next trading day, as in 2021); no release fell on a Friday. The FY2021-FY2024 10-Ks were accepted before the open
+  (2022-02-24, 2023-02-23, 2024-02-22, 2025-02-20), the FY2025 10-K after the close (2026-02-19 16:18 ET, from 2026-02-20). Each Q4
+  release came two to three weeks before its 10-K, so its full year extends the history (`fy_actual`, each asserted equal to the 10-K's
+  year) and its year-ago column is a `restatements` record (each equal to the earlier 10-K's).
+- **Five more vintages** (the FY2021-FY2025 10-Ks). Every 10-K of the range reserves Item 6, so each vintage takes its statement of
+  income's three years (EPS, total revenue, diluted shares; each year asserted equal to the year before's 10-K where both print it) and
+  carries the earlier years from the latest earlier vintage with their own sources (`carried_from`; the builder's `on_basis` restates the
+  ones published before the 2013 and 2018 splits), the ten fiscal years to the latest one. GAAP diluted EPS attributable to Fiserv (no
+  discontinued operations), each year kept: **FY21 $1.99, FY22 $3.91, FY23 $4.98, FY24 $5.38 (with $635 million of equity method impairments, the $570 million WFMS one among them),
+  FY25 $6.34.** The one-off tests (the AAPL FY2002 test and its mirror) are run on each Q4 release's reconciliation of GAAP to adjusted
+  EPS, net of income taxes, every line summed but the amortization of acquisition-related intangible assets and the non wholly-owned entity
+  activities (the same amortization at affiliates and minority holders, which recurs): 2021 a net $1.26 (merger and integration $0.99,
+  severance $0.09, discrete tax $0.18) against $3.25 without them, 2022 $0.40 against $4.31, 2023 $0.28 against $5.26, 2024 $1.34 (the
+  equity method impairment $0.85, the pension settlement $0.16) against $6.72, 2025 $0.41 against $6.75: each under half (asserted by the
+  generator). The company's adjusted EPS still removes the recurring amortization, so GAAP stands.
+- **Current-FY EPS: the last full year's GAAP EPS on every date** (the rollover rule). Every EPS range of 2022-2026 is the adjusted EPS
+  (FY2022 $6.40-6.55 to $6.48-6.55, FY2023 $7.25-7.40 to $7.47-7.52, FY2024 $8.55-8.70 to $8.73-8.80, FY2025 $10.10-10.30, then
+  $8.50-8.60 after the Q3 2025 reset, FY2026 $8.00-8.30, then $7.20-7.40), each release's non-GAAP paragraph listing "non-cash intangible
+  asset amortization expense associated with acquisitions" among the items it removes: display only (`adj_eps_guides`). No filing of the
+  range gives a GAAP EPS range or a preliminary year. So FY20's $1.40 stands to the Q4 2021 print, then FY21's $1.99 (2022-02-09), FY22's
+  $3.91, FY23's $4.98, FY24's $5.38 and, from the Q4 2025 print (2026-02-11), FY25's $6.34.
+- **Forward revenue growth: the fiscal year's organic revenue growth guide, as decided in 2008.** From the Q4 2021 release the company's
+  organic measure is "organic revenue growth, formerly referred to as internal revenue growth" (the same definition: adjusted revenue
+  excluding currency, acquisitions, dispositions and the postage reimbursements), its own name in each label (a builder text change; no
+  earlier model changes): FY2022 7-9%, 9-11%, then 11% (a point); FY2023 7-9%, 8-9%, 9-11%, 11%; FY2024 15-17% to 16-17%; FY2025 10-12%,
+  "approximately 10%" (a point), then 3.5-4% (the Q3 2025 reset); FY2026 1-3% (the Q4 2025 and Q1 2026 releases and the 8-K of
+  2026-06-15's reaffirmation), then "(1%) to 0%" from the Q2 2026 release (a negative end quoted in parentheses: the builder's quotation
+  check reads it, new). The investor conference 8-K of 2023-11-15 gives a preliminary 2024 range of 11-13% (total company), recorded as a
+  guide for the next year (the 2013 and 2019 preliminary reading; inert, as the Q4 2023 release gives FY2024's range before FY2024 is the
+  current year), and a medium-term 2025-2026 range of 9-12%, multi-year and unused (the MA objectives rule; the 8-K of 2024-09-25 repeats
+  it). No next-quarter guide in numbers (the Q3 2026 release's "revenue acceleration we expect in the fourth quarter" is words). Plus the
+  buyback; no margin guide, so no guided step.
+- **Signals, thresholds and the growth factor as in 2008-2009** (rule T over 1997-2006, frozen), each print against the year-ago quarter
+  as its own release shows it, every one-off as published: Q1 2022's $147 million gain on sale of assets in operating income, Q3 2024's
+  $570 million WFMS impairment below the pre-tax line (in EPS, -37.2%), the Argentine peso devaluation, the Q2 2026 gain on early debt
+  extinguishment, and **Q3 2026's $6,452 million non-cash goodwill impairment in operating income** (a GAAP operating margin of -105.7%,
+  -13,302bp, and EPS of $(11.17) against $1.46: the signals at BEAR on the six dates from 2026-11-04; the print's note quotes the release's
+  row). The organic growth table is read by its 'Organic revenue' row in the Total Company block ('—%' read as 0, new in the generator). The
+  2024 segment realignment (Merchant Solutions, Financial Solutions) changes no consolidated figure.
+- **Listings.** Nasdaq: FISV to 2023-06-06; **NYSE: FI** from 2023-06-07, as the 8-K of 2023-05-25 (accepted after the close, dated
+  2023-05-26) announces ("the listing and trading of its Common Stock on the NYSE to begin at market open on or about June 7, 2023", "the
+  symbol “FI”") and the FY2023 10-K confirms; **Nasdaq: FISV** again from 2025-11-11, as the 8-K of 2025-10-29 announces (`listings`,
+  the existing encoding; each effective on the date the 8-K announces, the NEE rule). The models print each date's exchange and symbol
+  (`LISTED_SYMBOL` FI on the 127 dates of 2023-06-09 to 2025-11-07); FISV stays the series key and Yahoo's symbol (Yahoo's series is
+  continuous and records no factor after 2018). No change of name (Fiserv, Inc. throughout).
+- **Durability: DURABLE, risk 2, label only.** No FY2021-FY2025 10-K uses the word cyclical (asserted).
+- **Themes.** **OFFSHORE is no longer company-acknowledged from the FY2021 10-K** (2022-02-24): its competitors sentence now ends "In
+  addition, we compete with vendors that offer similar transaction processing products and services to financial institutions." and no
+  FY2021-FY2025 10-K names Infosys, an offshore or an Indian provider (asserted), so the vintage's reading has no 'infosys' key and the
+  factor pair drops (the 7 dates of 2022 before the FY2021 10-K keep the FY2020 vintage's acknowledgment). **CLOUD** stays in scope and
+  not acknowledged (each 10-K names cloud only as Fiserv's own offering, "the Clover® cloud-based point-of-sale"). **GENAI** (live from
+  2022-11-30, scoped to software seats, IT services and BPO hours) is read as in scope, as Fiserv's outsourced account and transaction
+  processing is IT services (the OFFSHORE and CLOUD reading, the IBM encoding), on the watch list but not company-acknowledged: the FY2021
+  and FY2022 10-Ks have no AI words, and the FY2023-FY2025 10-Ks name artificial intelligence as Fiserv's own tool ("We currently use AI in
+  a variety of ways ...", "We are embedding artificial intelligence (“AI”) capabilities in our account processing solutions, led by
+  Finxact.") and as part of the pace of technological change ("If we fail to keep pace with technological change, including as a result of
+  artificial intelligence, we could lose clients ..."), from FY2024 one that competitors may adopt faster, never as a substitute for the
+  processing it sells (the vintage's `genai` reading, new; label only, no factor; the IBM reading, where ADBE's acknowledgment needed a
+  competitor offering that replaces its product). **CRYPTO** stays in scope and off the watch list to the FY2024 vintage (no words), and
+  is **company-acknowledged from the FY2025 10-K** (2026-02-20), which says "Stablecoins and cryptocurrencies may also become more widely
+  used as digital currencies provide increased accessibility and efficiency." and names a stablecoin offering of Fiserv's own ("We are
+  building our stablecoin capabilities with the launch of FIUSD, ..."): on the watch list with a factor pair netting to zero (+0.2 and
+  -0.2 at 10% each; the V, MA and PYPL encoding; the vintage's `crypto`, new in `build_fisv.py`), the theme signal at 2/4, no market read.
+  **GLP1** (live from 2023-08-08) is out of scope (no words; Fiserv sells no snacks, beverages or devices), and **ECOMMERCE**,
+  **STREAMING**, **ENERGY_TRANSITION** and **EV** stay out of scope on each 10-K's words (`theme_notes`, text only).
+- **Dividends:** none (each 10-K: "We have never paid dividends on our common stock and we do not anticipate paying dividends in the
+  foreseeable future."). The repurchases reach BASE through the diluted shares (the Q3 2026 release's planned $500 million for the fourth
+  quarter is text, not encoded).
+- **Acquisitions and dispositions** (Finxact, the 2025 acquisitions, the 2026 sale of 51% of the MoneyPass, ATM Managed Services and Cash
+  Intelligence businesses) are in the figures as published.
+- **Segment bridge** (display only): each 10-K's segment total revenues before Corporate and Other (Acceptance, Fintech and Payments in
+  FY2021-FY2023; Merchant and Financial 'Reportable segment revenue' in FY2024-FY2025).
+- **Anachronism list:** Clover Capital (2023-02-23), CashFlow Central (2024-02-22), FIUSD (2025-07-23) and Project Elevate (2026-02-19)
+  join `taxonomy_eras.json`, each the earliest EDGAR full-text search hit under CIK 798354 ('One Fiserv' is not added: the FY2020 10-K
+  already uses the words); only FISV models from 2026-02-20 contain FIUSD and Project Elevate, after those dates.
+
+Controls and checks (before any outcome):
+- **Regression:** the four earlier generators regenerate the 2008-2021 sheet byte for byte, `gen_fisv_2226.py` asserts every earlier fact
+  unchanged, and the 731 models of 2008-2021 rebuild byte for byte with the new sheet and builder (`git status` clean).
+- **`retro_tool run` passes on all 258 dates** with no warning (with a scratch `--archive`, then one `index`), and `retro_tool lint` again
+  on all 258 after the anachronism terms were added.
+- **Generator:** every figure read from its own labelled row; every rate, margin and change computed and re-derived by the builder; 326
+  strings checked word for word against their own filings (326/326).
+- **Controls:** `controls_fisv.py` over 2021-07-01 to 2026-12-11 (285 dates, in memory; its revenue bump now also reads '3.5 to 4%',
+  'approximately 10%', '(1%) to 0%', the '11% - 13%' row and a point beside an EPS growth range, and a control removes each listing
+  change): each print's revenues +10%, each vintage's last-year EPS and revenue, each adjusted range +$0.10 (display only), each organic
+  growth guide +1 point, each restatement's EPS +0.01 and each listing removed: 74 controls, none changes a model dated before its
+  publication; 71 change from the first weekly date on or after it, the two listing controls from their effective dates (127 dates from
+  2023-06-09 and 57 from 2025-11-14), 1 is inert (the 8-K of 2023-11-15's preliminary FY2024 guide, which the Q4 2023 release's own range
+  replaces before FY2024 is the current year, as in 2013 and 2019).
+- **Scans:** `leak_scan.py --from 2022-01-01`: 0 hits in 116,481 (model, later token) pairs, the latest print's own token in 258 of 258.
+  `forward_refs.py`: 0 in 108 facts. `selftext.py`: 11 misses in 1,051 tokens, all method words ('GLP' of GLP-1 in the theme readings,
+  'Ks' of "10-Ks", 'TV').
+
+Seen in the build (method behaviour, not tuned). **CHEAP 126, RICH 84, FAIR 48 of 258 dates** (BUY 152, AVOID 57, ACCUMULATE 25,
+WATCHLIST 24). RICH and AVOID on all 52 dates of 2022: the price of $89-109 at 45-78x the last full year's GAAP EPS (FY20's $1.40 in
+January, then FY21's $1.99, the First Data merger costs and amortization in it) against a ten-year median of 25-27x. 2023: FAIR 32, CHEAP
+15, RICH 5, at 28-34x FY22's $3.91 from the Q4 2022 print (53x FY21's $1.99 in January). 2024: CHEAP 29, FAIR 12, RICH 11 (RICH from
+2024-10-18, at $197-222), at 29-45x FY23's $4.98. 2025: CHEAP 32, RICH 16, FAIR 4: 43x FY24's $5.38 in February ($231-236), 26-31x by
+the Q2 2025 print, then 11-12x after the Q3 2025 reset ($61-70). CHEAP and BUY on all 50 dates of 2026, at 7-13x FY25's $6.34 ($44-70)
+against a median of 26.6-26.8x (the 0-8th percentile of its own window). BASE runs +5.8% to +9.1%/yr on the FY2022 and FY2023 organic
+guides, +13.8% to +14.3%/yr on FY2024's 15-17%, +8.8% and +7.8%/yr on FY2025's 10-12% and 10%, +1.5%/yr after the 3.5-4% reset, and
+-0.2%/yr and -2.7%/yr on FY2026's 1-3% and (1%) to 0% (each with a 2-6%/yr buyback). BEAR is 2019's -40.4%/yr (FY19's $1.71 against
+FY18's $2.87) on every date; XBULL the 2015-2017 run (+38.5%/yr) through 2022, then FY20-FY22's (+67.1%/yr) from the Q4 2022 print.
+Processing and services and total revenue growth sit below their BASE thresholds (5% and 9%) on every print from Q1 2025 (+4.0% to
+-1.0% and +8.0% to -4.1%), and the operating margin change, above XBULL (+130bp) on 10 of the 13 prints of Q4 2021 to Q4 2024 as the
+First Data merger costs left the year-ago quarters, below BASE (-200bp) on every print from Q3 2025 (-344bp to -13,302bp).
+
+How far each call moves the classes (`sens_fisv_2226.py`, no outcome consulted):
+- **the adjusted EPS ranges used as guides** (their midpoints against the GAAP history): 132 classes (RICH to CHEAP 84, FAIR to CHEAP 48),
+  106 tiers, 2022-01-07 to 2025-07-03: the largest call, the 2008-2009 decision applied again;
+- **every signal at its BEAR value:** 101 classes (CHEAP to RICH 53, FAIR to RICH 48); **at its XBULL value:** 26 (RICH to FAIR 25, FAIR
+  to CHEAP 1);
+- **a five-year P/E window:** 92 classes (FAIR to CHEAP 48, RICH to FAIR 41, RICH to CHEAP 3), 61 tiers;
+- **FY2021-FY2025 without their listed one-offs** (GAAP plus each Q4 release's net per-share items, $3.25, $4.31, $5.26, $6.72 and $6.75,
+  derived figures no filing publishes): 72 classes (CHEAP to FAIR 28, RICH to FAIR 26, FAIR to CHEAP 10, FAIR to RICH 8), 131 tiers;
+- **BASE on reported revenue growth** (no guide): 60 classes (CHEAP to FAIR 40, FAIR to RICH 11, FAIR to CHEAP 6, CHEAP to RICH 3), no tier;
+- **no organic growth guide** (the latest quarter's organic growth): 28 classes, 2 tiers;
+- **no buyback term:** 26 classes (FAIR to CHEAP 24, RICH to FAIR 2), 5 tiers;
+- **the Q3 2026 goodwill impairment left out of the print**, **the 2023-11-15 preliminary guide and the 2026-06-15 reaffirmation unused**,
+  **OFFSHORE still acknowledged** (the FY2020 10-K's Infosys words carried), **CRYPTO not acknowledged** and **GENAI acknowledged** (a
+  net-zero pair from the FY2023 10-K): 0 classes each.
+
+Judgement calls that could carry hindsight:
+- GAAP EPS throughout (the 2008 decision), FY2021-FY2025 kept by the one-off tests on the Q4 releases' listed items, the non wholly-owned
+  entity activities read as recurring amortization (tested above: 132 and 72 classes);
+- the organic revenue growth guide as BASE through its renaming, the preliminary 2024 range read as a guide and the medium-term range
+  unused (tested above);
+- the Q3 2026 goodwill impairment left in the print as published (no class either way);
+- the listing changes effective on the dates the 8-Ks announce (text only; the price series is continuous);
+- OFFSHORE no longer acknowledged once the 10-Ks stop naming Infosys, GENAI read as in scope but not acknowledged, CRYPTO acknowledged
+  on the FY2025 10-K's stablecoin words and FIUSD, GLP1 and the others out of scope, and DURABLE on the 10-Ks' words: labels only (tested
+  above: no class).
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
