@@ -35,6 +35,12 @@ the 8-K of 2012-02-09 adjusts FY2011 and the FY2011 10-K the fourth quarter ('re
 From 2014 (C 2014-2017, the same rules): the 8-Ks of 2014-02-28 and 2014-10-30 adjust Q4 2013 (and FY2013) and Q3 2014 ('restated');
 the 8-Ks of 2014-06-13 and 2015-05-27 re-filing the FY2013 and FY2014 10-Ks' statements are vintages of their own; ECOMMERCE,
 STREAMING and ENERGY_TRANSITION, live from 2015, are read on the 10-K in force ('theme_text').
+From 2018 (C 2018-2021, the same rules): FY2017 and FY2018 are the company's EPS excluding the one-time impact of Tax Reform (the ACN
+rule; the vintages carry them as facts); the 8-K of 2018-04-09's revised historical supplement is a vintage of its own; the FY2017 and
+FY2020 10-Ks restate Q4 2017 and Q4 2020 ('restated'); the Q3 2020 call's transcript (8-K of 2020-10-16) gives FY2020 revenues as
+"roughly flat", C's one guide ('guides', kind 'fy_revenue_growth': 0%, the 'flat is 0' rule), which stands in for the next-quarter
+revenue guide while its year is the current one (method r2's full-year fallback); EV (live 2020-01-01) and CRYPTO (2020-10-21) are
+read on the 10-K in force ('theme_text').
 The kind is DURABLE: the 10-Ks tie results to the economy and do not use the word cyclical (the JPM, WFC, LOW and SHW reading). No
 disruption theme in taxonomy_eras.json is live for a bank holding company in 2008-2009 (OFFSHORE is scoped to IT services), so the
 builder refuses events and any later live theme until a reading is decided, and it refuses guides, listings, company names and
@@ -51,6 +57,7 @@ Usage
   python3 retro/build_c.py --weekly 2009-01-05 2009-12-31
   python3 retro/build_c.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_c.py --weekly 2014-01-06 2017-12-31
+  python3 retro/build_c.py --weekly 2018-01-01 2021-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/C/<AS_OF>
 """
 import argparse
@@ -167,11 +174,14 @@ def build(as_of, facts, raw, spx, engine, out):
     encoded = {s["effective"] for s in facts.get("splits", [])}
     if any(minus_years(as_of, 10) < d <= as_of and d not in encoded for d in yahoo_splits):
         sys.exit(f"{as_of}: the price data has a split on or before AS_OF that the fact sheet does not encode; encode it first")
-    # no filing guides revenue, EPS or a margin in numbers, and none states a listing change, a change of company name or a
-    # distribution: the builder refuses any such fact, and any event, until its encoding is decided
-    for kind in ("guides", "listings", "company_names", "events", "distributions"):
+    # no filing states a listing change, a change of company name or a distribution: the builder refuses any such fact, and any event,
+    # until its encoding is decided; of guides it knows one kind, a full-year revenue growth guide (C 2018-2021: FY2020 'roughly flat')
+    for kind in ("listings", "company_names", "events", "distributions"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the C builder has no encoding for {kind}; decide one first")
+    guides = [g for g in facts.get("guides", []) if g["published"] <= as_of]
+    if any(g.get("kind") != "fy_revenue_growth" for g in guides):
+        sys.exit(f"{as_of}: the C builder has no encoding for a guide of another kind; decide one first")
     # the shared split helper restates every per-share fact published before a split effective on or before AS_OF: the vintages'
     # years by their own filings' dates ('eps_published', 'shares_published'), prints, Q4 full years and dividends by their own dates;
     # the 2011 reverse split (C 2010-2013) also reaches prints, restatements and dividends published before it, which the shared
@@ -269,14 +279,29 @@ def build(as_of, facts, raw, spx, engine, out):
         f" (FY{y % 100:02d} is excluded: {excluded[y]})" for y in range(last_fy + 1, cur_fy))
     eps_label_short = (f"{fy_e}: no EPS guide in numbers, FY{last_fy % 100:02d}'s ${money(eps_now)} stands (FY" +
                        ", FY".join(f"{y % 100:02d}" for y in range(last_fy + 1, cur_fy)) + " excluded)") if cur_fy > last_fy + 1 else eps_label
-    # ── forward revenue growth: no revenue guide in any filing, so the latest quarter's revenue growth (the UNP rule) ──
-    fwd = [latest["sales_pct"]] * 2
-    fwd_label = f"{latest['quarter']} revenue growth (no {next_q} guide)"
-    fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
-    guide_text = (f"{next_q}: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in "
-                  "(the UNP rule); the releases give credit outlooks in words, which method r2 has no input for")
-    cat3 = (f"(3) A {next_q} revenue guide — none: Citigroup gives no company-wide revenue, EPS or margin outlook in any filing; "
-            "net credit losses, reserve builds and write-downs are in each release")
+    # ── forward revenue growth: no next-quarter revenue guide in any filing; a full-year revenue guide for the current year stands in
+    #    (method r2's fallback: C 2018-2021, FY2020 'roughly flat' from the 8-K of 2020-10-16), else the latest quarter's revenue growth
+    #    (the UNP rule) ──
+    fyg = [g for g in guides if g["fy"] == cur_fy]
+    guide_src = []
+    if fyg:
+        g = fyg[-1]
+        guide_src = [g["source"]]
+        fwd = list(g["revenue_growth"])
+        fwd_label = f"{fy_now} revenue guide {fwd[0]:+.0f}% to {fwd[1]:+.0f}% (no {next_q} guide; {g['source']}, {g['published']})"
+        fwd_short, fwd_period = f"{fy_now} revenue guide", fy_now
+        guide_text = (f"{next_q}: no next-quarter revenue guide; {g['note']}; the full-year revenue guide stands in (method r2's fallback); "
+                      "no EPS or margin guide in numbers in any filing")
+        cat3 = (f"(3) A {next_q} revenue guide — none in numbers; the {fy_now} revenue guide ({fwd[0]:+.0f}% to {fwd[1]:+.0f}%) is the "
+                "year's; net credit losses, reserve builds and write-downs are in each release")
+    else:
+        fwd = [latest["sales_pct"]] * 2
+        fwd_label = f"{latest['quarter']} revenue growth (no {next_q} guide)"
+        fwd_short, fwd_period = f"{latest['quarter'].split()[0]} revenue YoY", latest["quarter"]
+        guide_text = (f"{next_q}: no revenue, EPS or margin guide in numbers in any filing; the latest quarter's revenue growth stands in "
+                      "(the UNP rule); the releases give credit outlooks in words, which method r2 has no input for")
+        cat3 = (f"(3) A {next_q} revenue guide — none: Citigroup gives no company-wide revenue, EPS or margin outlook in any filing; "
+                "net credit losses, reserve builds and write-downs are in each release")
     margin_guided = False                          # no margin guide: no guided step; the signal uses the latest quarter's change
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -347,6 +372,16 @@ def build(as_of, facts, raw, spx, engine, out):
     assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
     if len(live) > 1:
         why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in sorted(live, key=lambda k: themes[k]["live_from"])) + ")")
+    # (C 2018-2021) CRYPTO, live from 2020-10-21, is the first live theme whose scope names banks: Citigroup is in it, but no 10-K of the
+    # range names crypto or digital currencies (its reading says so), so the watch list stays empty (the SCHW and FISV reading) and the
+    # "why" no longer says that no theme is live for a bank holding company
+    if "CRYPTO" in live:
+        empty = "no theme in taxonomy_eras.json is live for a bank holding company on these dates ("
+        tail = "), so the watch list is empty and these words stay here (the PEP obesity rule)"
+        assert why.count(empty) == 1 and why.count(tail) == 1, (as_of, "the vintage's why must hold the empty-watch-list sentence once")
+        why = why.replace(empty, "every theme live on these dates is read on its filings (").replace(
+            tail, "); CRYPTO's scope names banks, but the 10-K does not acknowledge it, so the watch list is empty and these words stay "
+                  "here (the PEP obesity rule)")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"
@@ -359,7 +394,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     company = h["company"]
     ids = (list(h["sources"]) + [x for p in prints for x in [p["source"]] + p.get("extra_sources", [])]
-           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + split_ids)
+           + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + guide_src + split_ids)
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of, "title": "Yahoo Finance daily prices, C and S&P 500, truncated at AS_OF",
                     "url": "https://finance.yahoo.com/quote/C/history",
@@ -445,13 +480,13 @@ LATEST          = {R({k: latest.get(k) for k in latest_keys})}
 PREV_SALES      = {R(prev)}
 EPP_TODAY_EPS   = {round(eps_now, 6)}   # {eps_label_short}
 EPS_LABEL       = {R(eps_label_short)}
-FWD_GUIDE       = {R(tuple(fwd))}   # no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)
+FWD_GUIDE       = {R(tuple(fwd))}   # {"the full-year revenue guide (no next-quarter guide)" if fyg else "no revenue guide in any filing: the latest quarter's revenue growth (the UNP rule)"}
 FWD_GUIDE_LABEL, FWD_PERIOD, FWD_BASIS_SHORT = {R(fwd_label)}, {R(fwd_period)}, {R(fwd_short)}
 GUIDE_TEXT      = {R(guide_text)}
 MARGIN_GUIDED   = {margin_guided}   # False: no margin guide, so no guided step; the signal uses the latest quarter's change
 FY_MARGIN_BASE  = {fy_margin_base}
 FY_REVENUE_B    = {rev[max(rev)] * (1 + sum(fwd) / 2 / 100):.4f}
-FY_REVENUE_LABEL = {R(f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
+FY_REVENUE_LABEL = {R(f"the {fwd_label}, applied to the year" if fyg else f"the {fwd_label}, YoY, applied to the year (no {fy_now} revenue guide)")}
 SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}
 GROUPS          = {R([tuple(g) for g in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}

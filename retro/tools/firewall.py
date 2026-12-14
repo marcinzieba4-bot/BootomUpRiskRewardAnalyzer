@@ -3820,6 +3820,13 @@ try:
         v["cloud_note"] = "PLANTED"
         # (C 2014-2017) a later vintage's own readings of the 2015 themes (ECOMMERCE, STREAMING, ENERGY_TRANSITION, once live)
         v["theme_text"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        # (C 2018-2021) a later vintage's own readings of the 2020 themes (EV, CRYPTO, once live), and a later full-year revenue
+        # guide, C's one guide kind, for every year guided before CUTOFF and for the cutoff's year and the next
+        v["theme_text"].update({k: "PLANTED" for k in ("EV", "CRYPTO")})
+        for y in sorted({g["fy"] for g in f.get("guides", []) if g["published"] < cutoff and g.get("kind") == "fy_revenue_growth"}
+                        | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["guides"].append({"published": later, "source": last["source"], "fy": y, "kind": "fy_revenue_growth",
+                                "revenue_growth": [-99.0, -98.0], "note": "PLANTED"})
         v2 = copy.deepcopy(v)
         v2["published"] = (dt.date.fromisoformat(later) + dt.timedelta(days=1)).isoformat()
         y2 = max(int(y) for y in v2["eps_normalized"])
