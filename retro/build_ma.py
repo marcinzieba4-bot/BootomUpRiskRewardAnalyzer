@@ -242,7 +242,7 @@ def _usd_b(x):
     return f"${x:.3f}B" if x >= 0 else f"$({-x:.3f})B"
 
 
-def build(as_of, facts, raw, spx, engine, out, engine_nr=None):
+def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
     chart = retro_tool.chart(SYMBOL)
@@ -481,8 +481,7 @@ def build(as_of, facts, raw, spx, engine, out, engine_nr=None):
         share_gain = (f"Franchise: {h['fy_label']} net revenues {h['prev_fy_sales_growth']:+.1f}%; the share of gross revenues kept after "
                       f"rebates and incentives is n/r ({latest['quarter']}'s release reports no gross revenue)")
     if latest["net_to_gross_bp"] is None:
-        assert engine_nr is not None, (as_of, "a print without gross revenue needs the None-tolerant engine")
-        engine = engine_nr
+        engine = nr_engine(engine)     # the None-tolerant copy (ma2_engine.py.tmpl; sensitivity variants carry over)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
@@ -597,7 +596,7 @@ def main():
     if a.weekly:
         dates += weekly_dates(a.weekly[0], a.weekly[1], sorted(raw), facts["prints"])
     for d in sorted(set(dates)):
-        tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out), engine_nr)
+        tag, q, stage = build(d, facts, raw, spx, engine, os.path.abspath(a.out))
         print(f"{d}  {tag:<45}  latest print {q:<8}  theme evidence: {stage}")
 
 
