@@ -106,6 +106,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2016-01-01 BMW          # the BMW gate, and from 2016-03-18 its models (BMW Group's own reports; retro/README.md, "BMW")
     python3 retro/tools/firewall.py 2009-02-26 AWK          # the AWK gate, and from 2009-02-27 its models (American Water Works Company, Inc.; retro/README.md, "AWK")
     python3 retro/tools/firewall.py 2011-02-23 KKR          # the KKR gate, and from 2011-02-24 its models (KKR & Co. L.P.; retro/README.md, "KKR")
+    python3 retro/tools/firewall.py 2018-01-01 KKR          # KKR 2014-2017: also planted labels, recasts, a one-off test, theme readings, a distribution policy and a repurchase program
     python3 retro/tools/firewall.py 2021-03-01 BMW          # BMW 2018-2021: also a planted outlook base, bound and revision, EV event, EV words and CRYPTO reading
     python3 retro/tools/firewall.py 2024-01-01 BMW          # BMW 2022-2026: also planted GENAI and GLP1 readings and an excluded year in the planted vintage
     python3 retro/tools/firewall.py 2010-01-01 ETR          # the ETR series (Entergy Corporation) in staging/retrospective (retro/README.md, "ETR")
@@ -1266,7 +1267,9 @@ if TICKER == "KKR":    # (retro/README.md, "KKR") the gate's test (the MRNA, DOW
                        # positive year of earnings per common unit; every weekly date before CUTOFF must keep its exact refusal or pass, and
                        # the planted vintage must make the dates after it pass where the real facts refuse them only for want of a year of
                        # EPS. Models: on disk, every kind of fact the builder reads planted after the cutoff with absurd values (a print with
-                       # a full year, a vintage with its texts, a distribution, a guide, a split, a distribution record, a company name) and
+                       # a full year, a vintage with its texts, a distribution, a guide, a split, a distribution record, a company name, a
+                       # unit repurchase program; from KKR 2014-2017 a print's labels, recasts and one-off test, a vintage's theme readings,
+                       # a distribution policy) and
                        # every price of KKR and the S&P 500 from the cutoff on times 10; every model dated before the cutoff must rebuild
                        # byte for byte with no planted text
     sys.path.insert(0, os.path.join(ROOT, "retro"))
@@ -1307,16 +1310,21 @@ if TICKER == "KKR":    # (retro/README.md, "KKR") the gate's test (the MRNA, DOW
                     fees_b=0.0, fees_pct=-50.0, aum_b=0.0, aum_pct=-50.0, fpaum_pct=-50.0, fre_pct=-200.0, fre_margin=-100.0,
                     fre_margin_bp=round((-100.0 - 50.0) * 100, 1), eps_basis="PLANTED", next_print="PLANTED",
                     fy_actual={"fy": 2099, "eps_gaap": 9.99, "revenue_k": 0.01, "ni_k": 0.01, "diluted_units_m": 1.0,
-                               "segment_fees": [["PLANTED", 1.0]], "headline": "PLANTED"})
+                               "segment_fees": [["PLANTED", 1.0]], "headline": "PLANTED",
+                               "one_off_test": {"quote": "PLANTED", "item_m": 9.9, "ni_m": 9.9, "why": "PLANTED"}},
+                    labels={"fees": "PLANTED", "sfees": "PLANTED", "ni": "PLANTED"}, recast=["PLANTED"])
         f["prints"].append(last)
         v = copy.deepcopy(max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"]))
         v.update(published=later, source=last["source"], kind="PLANTED", fy_label="FY99",
                  periods={y: {**p, "revenue_k": 0.01, "eps_gaap": (0.01 if p["eps_gaap"] is not None else None),
                               "diluted_units_m": (1.0 if p["diluted_units_m"] is not None else None)} for y, p in v["periods"].items()},
                  durability_quotes=["PLANTED", "PLANTED", "PLANTED"],
+                 theme_reads={k: "PLANTED" for k in build_kkr.READ_BY_VINTAGE},
                  **{k: "PLANTED" for k in ("eps_basis", "revenue_note", "shares_note", "no_cyclical")})
         f["history_vintages"].append(v)
-        f["dividends"].append({"published": later, "source": last["source"], "per_unit_q": 9.99, "quote": "PLANTED"})
+        f["dividends"].append({"published": later, "source": last["source"], "per_unit_q": 9.99, "quote": "PLANTED", "policy": "PLANTED"})
+        f.setdefault("buyback_programs", []).append({"published": later, "source": last["source"], "authorized_m": 99999,
+                                                     "total_m": 99999, "quote": "PLANTED"})
         f["guides"].append({"published": later, "source": last["source"], "fy": 2099, "quote": "PLANTED", "why": "PLANTED"})
         f["splits"].append({"published": later, "source": last["source"], "effective": later, "ratio": 99, "quote": "PLANTED"})
         f["distributions"].append({"published": later, "source": last["source"], "effective": later, "quote": "PLANTED"})

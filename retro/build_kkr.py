@@ -53,15 +53,16 @@ FACTS = os.path.join(HERE, "facts", "KKR.json")
 ENGINE = os.path.join(HERE, "templates", "kkr_engine.py.tmpl")
 OUT = os.path.join(ROOT, "staging", "retrospective", "KKR")
 SYMBOL = "KKR"
-GATE_RANGES = [("2008-01-01", "2013-12-31")]
-LAST_BUILT = "2013-12-31"     # the fact sheet holds the filings to 2013-12-31: later dates need its extension first
+GATE_RANGES = [("2008-01-01", "2013-12-31"), ("2014-01-01", "2017-12-31")]
+LAST_BUILT = "2017-12-31"     # the fact sheet holds the filings to 2017-12-31: later dates need its extension first
 # rule T, the engine's signal thresholds: (BEAR, BASE, BULL, XBULL); the builder checks the fact sheet against them
 ENGINE_THRESHOLDS = {"fees": (-204, -73, 59, 110), "aum": (-17, -9, -1, 8), "fre": (-107, -58, -10, 39), "fpaum": (-7, -1, 4, 9),
                      "frem": (-3530, -2080, -630, 830)}
 RULE_T_KEYS = {"fees": (1, False), "aum": (1, False), "fre": (1, False), "fpaum": (1, False), "frem": (10, False)}
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "fees_b", "fees_pct", "aum_b", "aum_pct",
-              "fpaum_pct", "fre_pct", "fre_margin", "fre_margin_bp", "eps_basis", "next_print", "fy_actual"}
-LIVE_READ = {"OFFSHORE", "CLOUD"}      # the live themes the 2010-2013 filings were read for
+              "fpaum_pct", "fre_pct", "fre_margin", "fre_margin_bp", "eps_basis", "next_print", "fy_actual", "labels", "recast"}
+LIVE_READ = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # the live themes the 2010-2017 filings were read for
+READ_BY_VINTAGE = {"ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}   # read on each 2013-2016 10-K's own words (`theme_reads`)
 
 
 def trading_days(symbol):
@@ -286,11 +287,26 @@ def build(as_of, facts, raw, spx, engine, out):
     assert set(live_k) <= LIVE_READ, (as_of, "a live theme the KKR filings were not read for", live_k)
     scopes = ", ".join(f"{k} {'is scoped to' if n == 0 else 'to'} '{sc}'" for n, (_, k, sc) in enumerate(live))
     words = "'offshore', 'outsourcing' or 'cloud'" if "CLOUD" in live_k else "'offshore' or 'outsourcing'"
-    why += (f"; of the live disruption themes, {scopes}: none names an asset manager (the {V['kind']} does not use the words "
-            f"{words}, asserted)")
     stage, watch, factors = "none", [], []
-    sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers an alternative asset manager"
-    theme_summary = "no theme in the registry is live for an alternative asset manager on this date; none has dated evidence"
+    if not set(live_k) & READ_BY_VINTAGE:
+        why += (f"; of the live disruption themes, {scopes}: none names an asset manager (the {V['kind']} does not use the words "
+                f"{words}, asserted)")
+        sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers an alternative asset manager"
+        theme_summary = "no theme in the registry is live for an alternative asset manager on this date; none has dated evidence"
+    else:     # ECOMMERCE, STREAMING and ENERGY_TRANSITION are read on the vintage's own words (retro/README.md, "KKR 2014-2017")
+        reads = V.get("theme_reads", {})
+        assert set(live_k) & READ_BY_VINTAGE <= set(reads), (as_of, V["source"], "a live theme the vintage was not read for")
+        why += (f"; of the live disruption themes, {scopes}: OFFSHORE and CLOUD name no asset manager (the {V['kind']} does not use "
+                f"the words {words}, asserted)" + "".join(f"; {k}: {reads[k]}" for k in live_k if k in READ_BY_VINTAGE))
+        if "ENERGY_TRANSITION" in live_k:
+            sig_name = "Disruption theme: none on the watch list"
+            trigger = ("ENERGY_TRANSITION is in scope through the energy funds' oil and gas properties; no KKR filing names it, "
+                       "so no dated evidence")
+            theme_summary = ("ENERGY_TRANSITION is in scope through the energy funds' oil and gas properties, with no dated evidence "
+                             "in KKR's filings; no other live theme covers an alternative asset manager")
+        else:
+            sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers an alternative asset manager"
+            theme_summary = "no theme in the registry is live for an alternative asset manager on this date; none has dated evidence"
     key_tail = ("Carried interest and principal investments are marked to\n"
                 "  market every quarter, so GAAP earnings swing with the portfolio.")
     cat3 = f"(3) The {fy_now} outlook — {fwd_label}"
@@ -310,7 +326,19 @@ def build(as_of, facts, raw, spx, engine, out):
     dividend = round(div["per_unit_q"] * 4, 2)
     div_line = (f"CONS_DIVIDEND = {dividend:.2f}   # ${div['per_unit_q']:.2f} a quarter, the latest declared distribution, times four: "
                 f"'{div['quote']}' ({div['source']})")
-    ids = [V["source"]] + [p["source"] for p in prints] + ([prev_p["source"]] if prev_p else []) + [div["source"]]
+    balance = f"distribution ${dividend:.2f} a year at the latest declared rate; the earnings and distributions vary with realizations"
+    if div.get("policy"):     # from the Q3 2015 release: a fixed quarterly amount under the stated policy
+        balance = f"distribution ${dividend:.2f} a year at the latest declared rate; the distribution policy: '{div['policy']}'"
+    capital = (f"a ${dividend:.2f} distribution a year at the latest rate; no unit repurchases; KKR Holdings exchanges and equity "
+               "awards add common units, which reach BASE through the diluted count")
+    bbs = [b for b in facts.get("buyback_programs", []) if b["published"] <= as_of]
+    if bbs:
+        capital = (f"a ${dividend:.2f} distribution a year at the latest rate; unit repurchases authorized to ${bbs[-1]['total_m']:,} "
+                   f"million ('{bbs[-1]['quote']}', {bbs[-1]['source']}); repurchases, KKR Holdings exchanges and equity awards reach "
+                   "BASE through the diluted count")
+    carried = sorted({q["carried_from"] for q in V["periods"].values() if q.get("carried_from")})
+    ids = [V["source"]] + carried + [p["source"] for p in prints] + ([prev_p["source"]] if prev_p else []) + [div["source"]] + \
+        [b["source"] for b in bbs[-1:]]
     sources = [dict(id=x, **facts["sources"][x]) for x in dict.fromkeys(ids)]
     sources.append({"id": "Y0", "published": as_of,
                     "title": "Yahoo Finance daily prices, KKR & Co. L.P. (NYSE: KKR) and S&P 500, truncated at AS_OF",
@@ -333,6 +361,13 @@ def build(as_of, facts, raw, spx, engine, out):
     activity = (f"Activity: fees (GAAP) {mm(r_['fees_k'])} vs {mm(r_['fees_prior_k'])}; segment total fees {mm(r_['sfees_k'])} vs "
                 f"{mm(r_['sfees_prior_k'])}; fee related earnings {mm(r_['fre_k'])} vs {mm(r_['fre_prior_k'])}; net income attributable to "
                 f"KKR & Co. L.P. {mm(r_['ni_k'])} vs {mm(r_['ni_prior_k'])}; AUM ${r_['aum_k'] / 1e6:.1f}B vs ${r_['aum_prior_k'] / 1e6:.1f}B")
+    if latest.get("labels"):     # the 2014-2017 releases: each line by the release's own label, the recast year-ago figures named
+        lab = latest["labels"]
+        activity = (f"Activity: {lab['fees']} (GAAP) {mm(r_['fees_k'])} vs {mm(r_['fees_prior_k'])}; segment {lab['sfees']} "
+                    f"{mm(r_['sfees_k'])} vs {mm(r_['sfees_prior_k'])}; fee related earnings {mm(r_['fre_k'])} vs {mm(r_['fre_prior_k'])}; "
+                    f"{lab['ni']} {mm(r_['ni_k'])} vs {mm(r_['ni_prior_k'])}; AUM ${r_['aum_k'] / 1e6:.1f}B vs "
+                    f"${r_['aum_prior_k'] / 1e6:.1f}B" + (f" (the year-ago {', '.join(latest['recast'])} as this release recasts them)"
+                                                          if latest.get("recast") else ""))
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year"
     ry = sorted(rev)
@@ -346,6 +381,13 @@ def build(as_of, facts, raw, spx, engine, out):
     R = repr
     norm_note = (V["eps_basis"] + "; " + "; ".join(f"FY{y} {h['status'][y][3]}" for y in h["years"])
                  + (f"; extended{h['extended']}" if h["extended"] else ""))
+    if carried:
+        norm_note += "; " + ", ".join(f"FY{y} carried from {q['carried_from']}" for y, q in sorted(V["periods"].items())
+                                      if q.get("carried_from"))
+    for p in public:
+        t_ = (p.get("fy_actual") or {}).get("one_off_test")
+        if t_ and p["fy_actual"]["fy"] in h["years"]:
+            norm_note += f"; FY{p['fy_actual']['fy']} kept ({p['source']}): {t_['why']}"
     head = f'''#!/usr/bin/env python3
 """
 KKR Signal Model  ·  RETROSPECTIVE as of {as_of}  {tag}  (methodology v2, retro method r2)
@@ -423,9 +465,9 @@ GROUPS          = {R(groups)}
 GROUPS_BASIS    = {R(groups_basis)}
 NEXT_PRINT      = {R(latest["next_print"])}
 SHARE_GAIN_TEXT = {R(franchise)}
-BALANCE_TEXT    = {R(f"distribution ${dividend:.2f} a year at the latest declared rate; the earnings and distributions vary with realizations")}
+BALANCE_TEXT    = {R(balance)}
 ACTIVITY_TEXT   = {R(activity)}
-CAPITAL_RETURN  = {R(f"a ${dividend:.2f} distribution a year at the latest rate; no unit repurchases; KKR Holdings exchanges and equity awards add common units, which reach BASE through the diluted count")}
+CAPITAL_RETURN  = {R(capital)}
 THEME_FACTORS   = {R(factors)}
 THEME_SIGNAL_NAME    = {R(sig_name)}
 THEME_SIGNAL_TRIGGER = {R(trigger)}
