@@ -2806,7 +2806,7 @@ touching either directory.
   0; verbatim 397/397, controls 16/16 (0 earlier), leak scan 0, forward references 0, firewall 0 changes at 12 cutoffs; the live
   `pgr_signal_model.py` and any PGR profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026
   analyses, never inputs; the MA, C, FISV and KKR batches are separate (retro/README.md, "PGR").
-  KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2013-12-31 so far; 2008-01-04 to 2011-02-18 refused),
+  KKR (KKR & Co. L.P., NYSE: KKR, CIK 1404912), the seventy-seventh ticker, sits in `staging/retrospective/KKR` (from its 2010 listing: 2011-02-24 to 2017-12-29 so far; 2008-01-04 to 2011-02-18 refused),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-14): the AWK
   gate-and-model machinery (`build_kkr.py`, `kkr_engine.py.tmpl`, `retro/generators/kkr/`); the common units first traded on the NYSE on
   2010-07-15, the first day of Yahoo's KKR series (no split factor), and no KKR security traded on a U.S. exchange before: KKR Private Equity
@@ -2827,6 +2827,22 @@ touching either directory.
   "Global Atlantic" join the anachronism list; CHEAP 97, RICH 51, FAIR 2 of 150 dates; the signals at BEAR move 38 classes; verbatim
   188/188, controls 35/35, leak scan 0, forward references 0, self-text 0 misses, firewall 0 changes at 13 cutoffs; the live
   `kkr_signal_model.py` and any KKR profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026
-  analyses, never inputs (retro/README.md, "KKR").
+  analyses, never inputs (retro/README.md, "KKR"). From 2014 (a full-data batch, `gen_kkr_1417.py` appending to the 2010-2013 sheet, every earlier
+  fact asserted unchanged): 209 dates, 2014-01-03 to 2017-12-29, none refused, no Yahoo factor; the FY2013-FY2016 10-Ks are four more
+  vintages (Item 6's five years, EPS and units included), a year from 2010 that Item 6 no longer prints carried from the latest earlier
+  vintage (`carried_from`, the AWK and PYPL encoding) so the window keeps every year since the listing; GAAP every year, all kept (FY13
+  $2.30, FY14 $1.16, FY15 $1.01 with the Q4 2015 release's $55.5 million non-recurring monitoring fees far under half, FY16 $0.59 per
+  common unit after the 2016 Series A and B preferred distributions), FY2011's $0.01 still kept; each release read by its own labels
+  ('Fees and Other' from Q1 2015, the segment 'Total Management, Monitoring and Transaction Fees, Net' from Q2 2014) against its own
+  year-ago column, the recast figures named (`labels`, `recast`: the KFN segment format of 2014, the FRE and AUM redefinitions of Q4 2015);
+  KFN (2014-04-30, all equity) in the figures as published, its units reaching BASE through the diluted count; the 2016-01-01 deconsolidation
+  (ASU 2015-02, no restatement) as published, so BASE's GAAP fees growth swings from -44% to +340% on carried interest against consolidated
+  year-ago quarters (the frozen rule kept, the batch's largest call: segment fees instead move 73 classes, on 2016-2017 alone 44); the fixed
+  $0.16 (then $0.17) distribution policy from the Q3 2015 release (`policy`, text) and the $500 million and $250 million repurchase
+  authorizations (`buyback_programs`, new, text); DURABLE (the FY2015 10-K's second "cyclical" is the credit markets'); ECOMMERCE and
+  STREAMING out of scope, ENERGY_TRANSITION in scope through the energy funds' oil and natural gas properties but off the watch list as no
+  10-K names climate change or carbon (the PEP and MNST GLP1 rule, text only; `theme_reads`); CHEAP 97, RICH 92, FAIR 20 of 209 dates; the
+  signals at BEAR move 54 classes, FY2011 excluded 25; verbatim 213/213, controls 42/42, firewall 0 changes at 10 cutoffs; built in a new
+  session without opening the 2011-2013 outcomes or findings (retro/README.md, "KKR 2014-2017").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

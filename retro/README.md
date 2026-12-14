@@ -56267,6 +56267,158 @@ release (2014-02-06) and the FY2013 10-K (2014-02-24), appended by a `gen_kkr_14
 acquisition (pending at 2013-12-31) and the 2018 conversion to a corporation are a later range's to encode, and ECOMMERCE, STREAMING and
 ENERGY_TRANSITION become live there.
 
+### KKR 2014-2017: 209 dates, the KFN acquisition, the 2016 deconsolidation and a fixed distribution
+
+On 2026-12-14 the coordinating session asked, for the owner, for KKR 2014-2017 on the same rules. **All 209 weekly dates from 2014-01-03
+to 2017-12-29 are built; none is refused** (2014-01-03 shares its ISO week with 2013-12-31, the last date of the earlier batch, as in the
+other 2014-2017 batches that start there). A full-data batch: `www.sec.gov`, `data.sec.gov` and EDGAR's index served `edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used). Built in a new session without opening
+the 2011-2013 outcomes or findings; the encodings of "KKR" stand, and the new ones below are additions, decided on 2026-12-14 before any
+2014-2017 model was built or any 2014-2017 outcome computed.
+
+```bash
+python3 retro/tools/edgar.py fetch 1404912 <dir> --from 2010-07-01 --to 2017-12-31 --forms 8-K 8-K/A 10-Q 10-K
+python3 -I retro/generators/kkr/gen_kkr.py --filings <dir>                  # the 2010-2013 sheet: byte for byte as committed
+python3 -I retro/generators/kkr/gen_kkr_1417.py --filings <dir>             # appends 2014-2017, every earlier fact asserted unchanged
+python3 -I retro/tools/verbatim.py <dir>/checklist_kkr_1417.json            # 213/213
+python3 retro/build_kkr.py --weekly 2008-01-01 2013-12-31                   # regression: the 150 models byte for byte
+python3 retro/build_kkr.py --weekly 2014-01-01 2017-12-31                   # 209 built, none refused
+python3 retro/build_kkr.py --gate-md
+python3 retro/generators/kkr/controls_kkr.py 2014-01-01 2017-12-31          # 42 controls
+python3 retro/generators/kkr/sens_kkr_1417.py <scratch>
+for c in 2014-01-01 2014-02-06 2014-02-24 2015-02-10 2015-10-28 2016-02-11 2016-04-25 2017-02-09 2017-10-26 2018-01-01; do
+  python3 retro/tools/firewall.py $c KKR; done
+```
+
+**Read**, by the session's model directly with no delegated transcription: the FY2013-FY2016 10-Ks (Item 6, which from the FY2013 10-K
+prints five years of diluted earnings per common unit and units; the risk factors; the words for durability and every live theme), the
+16 earnings releases from Q4 2013 to Q3 2017 (each statement of operations, the total reportable segments table, the distribution and
+repurchase sentences) and the 26 other 8-Ks of the range by their items and exhibits (`adds_nothing`, each with its reason; the generator
+asserts that every 8-K and 8-K/A of the range is either a release or on that list). The 10-Qs were not read (the releases carry every
+figure a model reads). Source ids `KK4`-`KK7` (10-Ks), `KK40`-`KK55` (releases) and `KK56` (the 8-K of 2015-10-27's Item 8.01).
+
+Encodings (the earlier ones stand: GAAP diluted EPS per common unit, no guide, BASE the latest quarter's GAAP fees growth plus the net unit
+change, the five signals with the prospectus's rule-T thresholds, DURABLE, the distribution times four):
+- **History.** Four more vintages, the FY2013-FY2016 10-Ks (Item 6's five years: fees, labelled 'Fees and Other' from the FY2014 10-K
+  with the same figures; net income attributable to KKR & Co. L.P., to its common unitholders in the FY2016 10-K; diluted EPS and units).
+  New: **a year from 2010 on that Item 6 no longer prints is carried from the latest earlier vintage that prints it (`carried_from`)**, the
+  AWK and PYPL encoding, so the EPS history and the P/E window keep every year since the 2010-07-15 listing (2010 from the FY2015 10-K on,
+  2011 from the FY2016 10-K); the predecessor's fees years before 2010 keep leaving as before. Each Q4 release's year extends the vintage
+  until its 10-K, every one equal to the 10-K that follows (asserted).
+- **EPS: GAAP every year, all kept:** FY13 $2.30, FY14 $1.16, FY15 $1.01, FY16 $0.59 (FY10 $1.62, FY11 $0.01 and FY12 $2.21 stay). No Q4
+  release lists a one-off but the Q4 2015 release's "non-recurring increase in monitoring fees in our Private Markets segment, which
+  increased segment revenues by $55.5 million net of associated fee credits" (segment revenues, before compensation, taxes and the KKR
+  Holdings interests): 11% of FY2015's $488.5 million net income attributable to KKR & Co. L.P., under the mirror of the AAPL FY2002 test,
+  so FY2015 is kept (`one_off_test`, shown in the EPS note). From 2016 the EPS is per common unit after the Series A (March 2016) and
+  Series B (June 2016) preferred unit distributions, as each release and the FY2016 10-K print it ('Net Income (Loss) Attributable to KKR
+  & Co. L.P. Common Unitholders'); ENI per adjusted unit stays unused (it still removes the recurring equity-based charges).
+- **Prints as each release prints them.** New print fields: `labels` (the release's own names for the GAAP fees line, 'Fees' to Q4 2014
+  and 'Fees and Other' from Q1 2015; the segment fees line, 'Total fees' to Q1 2014 and 'Total Management, Monitoring and Transaction Fees,
+  Net' from Q2 2014, when incentive fees left it for performance income; the net income line) and `recast` (the year-ago figures a release
+  restates against the year-ago release's own: the segment fees in Q2 2014-Q1 2015, after the new segment format of the KFN acquisition;
+  fee related earnings, AUM and FPAUM in Q4 2015-Q3 2016, after the FRE and AUM redefinitions, AUM from Q4 2015 including KKR's pro-rata
+  share of its strategic partnerships' AUM). Each signal is read against the year-ago column of its own release, so each seam is a recast
+  as published, never a mix; the activity line names the labels and recasts.
+- **The 2016 deconsolidation, as published.** On 2016-01-01 KKR adopted ASU 2015-02 and deconsolidated most of its investment funds
+  ("Restatement of the prior period results is not required"), so from Q1 2016 'Fees and Other' holds the carried interest of the
+  deconsolidated funds, and each 2016 release compares it with a consolidated year-ago quarter: BASE's GAAP fees growth reads -44.1%
+  (Q1 2016), +125.4%, +264.2% and, against a deconsolidated base, +56.4% (Q4 2016), +339.8% (Q1 2017), +61.6% and +0.8%. The frozen rule
+  (the latest quarter's GAAP fees growth) is kept and the seam disclosed: the batch's largest call (below).
+- **KFN, Avoca, Marshall Wace, Prisma/PAAMCO, FS Investments.** KKR Financial Holdings (completed 2014-04-30, all equity) and Avoca are in
+  the figures as published, KFN's units reaching BASE through the diluted count (diluted units 300.3M in 2013, 412.0M in 2014, 482.7M in
+  2015, 483.4M in 2016); KFN's prices and history are never substituted; the 8-K/A of 2014-06-13 states no KFN statements or pro forma
+  information are required. The Marshall Wace stake, the PAAMCO Prisma combination (closed 2017-06-01, then reported net) and the FS
+  Investments partnership (agreed 2017-12-11, pending) are as published or text.
+- **Distributions.** Each from the release that declares it, the latest quarter's times four: $0.48 (Q4 2013) to $0.35 (Q3 2015), then,
+  under the policy the Q3 2015 release announced ('Under the new distribution policy, KKR intends to make equal quarterly distributions ...
+  $0.16 per common unit per quarter'), $0.16 from the Q4 2015 release and $0.17 from the Q1 2017 release; new: the policy sentence
+  (`policy`) is shown in the balance line from its release.
+- **Unit repurchases (new, `buyback_programs`):** $500 million from the 8-K of 2015-10-27 (Item 8.01, accepted 16:17 ET, so 2015-10-28) and
+  $250 million more from the Q4 2016 release, $750 million in all; text in the capital return line, the repurchases reaching BASE through
+  the diluted count.
+- **Release timing.** The Q4 2013-Q2 2015, Q4 2015, Q1 2016 and Q3 2017 releases came before the open; the Q3 2015 release after the close
+  (a 5:00 p.m. call; dated 2015-10-28), and the Q2 2016-Q2 2017 8-Ks were accepted the evening before releases dated (and with 10:00 a.m.
+  calls) the next morning, so each dates the next trading day by the acceptance rule and its week's date is the day after (no Friday release
+  in the range).
+- **Durability: DURABLE, risk 2,** on each vintage's words: the FY2015 10-K uses "cyclical" twice, the second time for the credit markets
+  ("credit spreads in the lowest rated high yield bonds have increased from cyclical lows in 2014"), not the business (asserted, quoted).
+  The variability risk factor's own wording each year is quoted.
+- **Themes.** ECOMMERCE (live 2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) join OFFSHORE and CLOUD, each read on
+  the vintage's own words (`theme_reads`, new; text only, the theme slot at BASE as before): no 10-K of the range uses "offshore",
+  "outsourcing", "cloud", "e-commerce", "online retail", "streaming" or "cord-cutting" (asserted), so those name no asset manager.
+  ENERGY_TRANSITION is read as **in scope**, as KKR's energy funds and balance sheet hold oil and natural gas properties ("reduce the value
+  of our interest in the oil and natural gas properties"; "the value of our portfolio and the investment income we realize may become
+  increasingly sensitive to oil and gas prices"), but no 10-K of the range names climate change, greenhouse gas, carbon or decarbonisation
+  (asserted), so no dated evidence puts it on the watch list (the PEP and MNST GLP1 rule; the theme signal's name and trigger say so). Read
+  as out of scope instead (the TRGP and OKE reading of a holder with no reserves of its own), the class and tier are the same by construction.
+- **Adds nothing (26):** the Avoca and KFN completions, the senior notes of 2014 and 2015 and the 2014 and 2017 credit agreements, the
+  website postings of new and recast segment formats (2014, 2016) and of 2017 segment expense allocations (not filed, unused), the Series A
+  and B preferred unit issues, the Marshall Wace, PAAMCO and FS Investments agreements, directors and leadership.
+- **Names:** KKR & Co. L.P., NYSE: KKR on every date; no new anachronism (the 2018 conversion and KKR & Co. Inc. remain a later range's).
+
+Controls and checks (before any outcome):
+- **Regression:** `gen_kkr.py` regenerates the 2010-2013 sheet byte for byte, `gen_kkr_1417.py` asserts every earlier fact unchanged, and
+  the 150 earlier models rebuild byte for byte with the extended builder.
+- **Verbatim:** 213 of 213 strings, each against its own filing.
+- **Controls** (`controls_kkr.py 2014-01-01 2017-12-31`, now also each repurchase program): 42 of 42 change no model dated before their
+  publication, and every one changes the first weekly date on or after it.
+- **Leak scans:** `leak_scan.py` 219,080 (model, later token) pairs over all 359 models, 11 hits, all one coincidence (the Q4 2015
+  release's recast year-ago fee related earnings, $126.4 million, against the Q1 2016 release's later AUM of $126.4 billion; read, no
+  leak); `forward_refs.py` 0 forward references (85 facts; a first draft's one, "from the Q2 2014 release" in the KFN adds-nothing note, which
+  no model reads, was reworded); `selftext.py --allow GLP TV` 0 misses in 497 tokens (the two allowed are method words: the GLP1 rule's name
+  and the STREAMING scope's "TV").
+- **`retro_tool run`** passes on all 209, with no warning.
+- **Firewall** (after the build was committed, before any outcome; the KKR block now also plants a print's labels, recasts and one-off
+  test, a vintage's theme readings, a distribution policy and a repurchase program): at the 10 cutoffs above, 0 refusals changed by the planted later facts (no date of the range is refused, so the gate's control is vacuous, 0 of 0), and the planted print, vintage, distribution, guide, split, distribution record, company name, repurchase program and tenfold prices change 0 of the 150 to 359 earlier models, with no planted text.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 97, RICH 92, FAIR 20.** Legacy tiers BUY 87, AVOID 75, WATCHLIST 24, ACCUMULATE 23; robustness 8 of 8 on 70 dates.
+- **2014 to the Q4 2014 print, on FY12's $2.21 then FY13's $2.30:** CHEAP on all 58 (BUY 46, ACCUMULATE 12), at 8.9-11.7x against a window
+  median of 8.4-9.2x: the FY2011 days held p75 at 1,076-1,144x until mid-2014 (Ratio B 0.00-0.01), and with p75 at 10.7-11.4x after it the
+  BULL case still priced above the price on BASE +50-57% (Ratio B 0.7-1.0).
+- **From the Q4 2014 print, on FY14's $1.16:** RICH and AVOID on all 52 to 2016-02-05, at 12-21x as the window's median rises from 9.9x to
+  17-18x, with BASE -5.3%, -3.8%, +2.6% and -45.3% (Ratio B infinite on most).
+- **2016-2017, the deconsolidation's BASE:** CHEAP and BUY on the 11 dates of the Q4 2015 print (BASE +44.6%, FY15's $1.01 at 12-15x against a
+  17x median); RICH 9 and FAIR 4 (AVOID) on the Q1 2016 print's (-44.1%); CHEAP and BUY on all 28 of the Q2 and Q3 2016 prints (+125.4%,
+  +264.2%). From the Q4 2016 print FY16's $0.59 puts the price at 29-36x against a 20-21x median: RICH 8 and FAIR 3 (WATCHLIST), FAIR and BUY
+  on the 13 of Q1 2017 (+339.8%), RICH on the 23 of Q2 and Q3 2017 (WATCHLIST, then AVOID on +0.8%).
+- The class follows BASE's swings in GAAP fees more than any other input: from 2016 a quarter's carried interest moves the 'Fees and Other'
+  line, and the year-ago quarters of 2016 were consolidated.
+
+Sensitivity (each call changed alone, the 209 dates rebuilt and reclassified offline with `retro_tool`'s own classifier; no outcome
+consulted; `sens_kkr_1417.py`):
+- **BASE on the segment management, monitoring and transaction fees (like for like, each release's own year-ago column) instead of the GAAP
+  fees:** **73 classes** (CHEAP to RICH 54, FAIR to RICH 16, CHEAP to FAIR 3; 2014-07-25 to 2017-07-21) and 97 tiers, the largest call; on
+  the 2016-2017 prints only (the deconsolidation seam): 44 classes (CHEAP to RICH 27, FAIR to RICH 16, CHEAP to FAIR 1) and 65 tiers;
+- **every signal at its BEAR value:** 54 classes (CHEAP to FAIR 50, FAIR to RICH 4), no tier; **at its XBULL value:** none;
+- **FY2011 ($0.01) excluded as distorted, its own days out of the window** (no rule allows it): 25 classes (CHEAP to RICH 14, FAIR to RICH 7,
+  CHEAP to FAIR 4) and 53 tiers;
+- **no net unit change in BASE** (the KFN units and the repurchases out): 15 classes (RICH to FAIR 12, FAIR to CHEAP 3; 2017) and 46 tiers;
+- **after-tax ENI per adjusted unit as the EPS** (FY13 $2.99, FY14 $1.84, FY15 $1.21, FY16 $0.68, each from its Q4 release, typed in the
+  sensitivity script only): 7 classes (FAIR to RICH) and 23 tiers;
+- **the distribution as the trailing four declared:** none; **the fees history from 2010 only:** none.
+
+Judgement calls that could carry hindsight:
+- BASE kept on the GAAP fees line through the 2016 deconsolidation, against consolidated year-ago quarters (the frozen rule; 44-73 classes
+  the other way), by a builder who knows how the units traded;
+- GAAP net income per common unit as the EPS (after the preferred distributions from 2016), FY2015 kept on the one item its release calls
+  non-recurring, FY2011's $0.01 still kept (25 classes if excluded);
+- the carried years (2010 and 2011 kept in the history and the P/E window once Item 6 drops them), which the window needs to run from the
+  listing;
+- each release's recast year-ago figures read as published (the FRE, AUM and FPAUM redefinitions of Q4 2015, the segment format of Q2
+  2014);
+- ENERGY_TRANSITION read as in scope but off the watch list (text only: no class or tier either way), DURABLE on two "cyclical" words that
+  name the environment and the credit markets;
+- the non-earnings 8-Ks read by their items and exhibits for guided numbers only, the website postings (not filed) unused, the 10-Qs not
+  read.
+
+**Ready to extend.** The sheet's lists are in date order and hold every key the builder reads (`buyback_programs`, `policy`, `labels`,
+`recast`, `carried_from`, `theme_reads` added); the builder refuses a print field, a live theme a vintage was not read for, a split,
+distribution or company name with no encoding, and any date after 2017-12-31 (`LAST_BUILT`). A 2018-2021 batch starts with the Q4 2017
+release (2018-02-08) and the FY2017 10-K, appended by a `gen_kkr_1821.py` that asserts this sheet unchanged; the 2018 conversion to a
+corporation needs its encodings first, and EV and CRYPTO
+become live in 2020.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
