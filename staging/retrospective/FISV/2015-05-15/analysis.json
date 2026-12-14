@@ -1,0 +1,273 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "FISV",
+ "company": "Fiserv, Inc.",
+ "as_of": "2015-05-15",
+ "price_date": "2015-05-15",
+ "price": 80.98,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); financial-institution processor signals with Fiserv's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Fiserv, Inc. is a leading global provider of financial services technology.' (the FY2014 10-K's own words); the FY2014 10-K does not use the word cyclical: DURABLE (the MU, CAT and TMO rule; label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; ECOMMERCE: out of scope: Fiserv is a financial services technology provider, not a physical retailer, mall, grocer or distributor; the FY2014 10-K does not use the word e-commerce, and its 'electronic commerce' is Fiserv's own payments business ('The success of our electronic commerce businesses also relies in part on financial institutions, billers and other third parties to market our services to their customers.')",
+  "theme_watch": [
+   {
+    "theme": "OFFSHORE",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers Fiserv's outsourced account and transaction processing for financial institutions; Fiserv's FY2014 10-K names no offshore or Indian provider among its competitors ('Our principal competitors include other vendors of financial services technology, data processing affiliates of large companies, large computer hardware manufacturers, and processing centers owned and operated as user cooperatives.'); it does not use the word offshore. No dated evidence shows the market pricing offshore substitution for Fiserv."
+   },
+   {
+    "theme": "CLOUD",
+    "status": "live, in scope; not company-acknowledged; no market read",
+    "reason": "Live from 2012-10-30 and scoped to public cloud displacing on-premise hardware, storage, legacy databases and data-center outsourcing, which covers Fiserv's account and transaction processing hosted in its own data centers for financial institutions; the FY2014 10-K does not contain the word cloud (its competitors: 'Our principal competitors include other vendors of financial services technology, data processing affiliates of large companies, large computer hardware manufacturers, and processing centers owned and operated as user cooperatives.'). No dated evidence shows the market pricing cloud substitution for Fiserv."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Fiserv, Inc. is a leading global provider of financial services technology.' (the FY2014 10-K's own words); the FY2014 10-K does not use the word cyclical: DURABLE (the MU, CAT and TMO rule; label only); live themes: OFFSHORE (from 2004-11-05), scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (from 2012-10-30), scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; ECOMMERCE (from 2015-01-01), scoped to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution'; ECOMMERCE: out of scope: Fiserv is a financial services technology provider, not a physical retailer, mall, grocer or distributor; the FY2014 10-K does not use the word e-commerce, and its 'electronic commerce' is Fiserv's own payments business ('The success of our electronic commerce businesses also relies in part on financial institutions, billers and other third parties to market our services to their customers.'). durable franchise (obsolescence risk 2/5); price rich; +69% to EPP floor; model-vs-market gap -1.76; conservative 2yr -22%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": Infinity,
+  "ratio_b_fmt": "infx",
+  "epp": 47.84,
+  "epp_gap_pct": 69.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.1,
+  "sca": 0.006,
+  "adj_composite": 2.006,
+  "market_composite": 3.77,
+  "adj_gap": -1.76,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -22.2,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.43,
+    "pe": 15.0,
+    "price": 36,
+    "desc": "EPS -9.8%/yr (worst year FY05-FY14, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.63,
+    "pe": 18.9,
+    "price": 69,
+    "desc": "EPS +10.2%/yr (FY15 internal growth guide + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.7,
+    "pe": 21.5,
+    "price": 80,
+    "desc": "EPS +11.3%/yr (FY05-FY14 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 4.48,
+    "pe": 23.4,
+    "price": 105,
+    "desc": "EPS +22.5%/yr (best 2-yr run FY05-FY14, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 69.3,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 6.81,
+   "epp_gap_pct": 69.3,
+   "adj_gap": -1.51,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 69.3,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 42.14,
+   "epp_gap_pct": 69.3,
+   "adj_gap": -1.74,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 69.3,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 69.3,
+   "adj_gap": -1.46,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 42.5,
+   "adj_gap": -1.76,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.2,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 69.3,
+   "adj_gap": -1.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -22.2,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "FISV (retrospective, 2015-05-15) ✕ AVOID — Ratio B infx (55.5% downside to Bear $36 / +-1.2% upside to Bull $80) | Adj composite 2.01 vs market 3.77: gap -1.76 [OVERVALUED] | +69% above the EPP floor $48 (16x FY15E $2.99) | Conservative 2-yr case: -22.2% total (-11.1%/yr) | At 27.1x FY15E the 15% hurdle price $107 sits above the BULL case; processing and services revenues +3.9% and EPS +12.3% (GAAP, continuing) in Q1 2015, forward revenues +5-6% (FY15 internal revenue growth guide); offshore delivery is live and in scope for Fiserv's outsourcing, but its 10-K names no offshore competitor; no dated evidence; public cloud is live and in scope for its hosted processing, but its 10-K does not mention cloud; no dated evidence.",
+ "sources": [
+  {
+   "id": "FV47",
+   "published": "2015-02-23",
+   "filed": "accepted 2015-02-20 16:13 ET, after the close: counts from 2015-02-23",
+   "title": "Fiserv FY2014 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312515056319/0001193125-15-056319.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV24",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 14:29 ET, during the session",
+   "title": "Fiserv FY2009 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312510042577/0001193125-10-042577.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV25",
+   "published": "2011-02-24",
+   "filed": "accepted 2011-02-24 13:44 ET, during the session",
+   "title": "Fiserv FY2010 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312511045000/0001193125-11-045000.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV26",
+   "published": "2012-02-24",
+   "filed": "accepted 2012-02-24 12:26 ET, during the session",
+   "title": "Fiserv FY2011 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312512077375/0001193125-12-077375.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV27",
+   "published": "2013-02-25",
+   "filed": "accepted 2013-02-22 16:37 ET, after the close: counts from 2013-02-25",
+   "title": "Fiserv FY2012 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312513071589/0001193125-13-071589.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV46",
+   "published": "2014-02-21",
+   "filed": "accepted 2014-02-20 16:55 ET, after the close: counts from 2014-02-21",
+   "title": "Fiserv FY2013 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312514060861/0001193125-14-060861.txt",
+   "supports": "the selected financial data, the statements of income and cash flows and the segment note; history vintage"
+  },
+  {
+   "id": "FV10",
+   "published": "2008-02-29",
+   "filed": "accepted 2008-02-28 16:46 ET, after the close: counts from 2008-02-29",
+   "title": "Fiserv FY2007 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312508041891/0001193125-08-041891.txt",
+   "supports": "the statement of income and the selected financial data; history vintage"
+  },
+  {
+   "id": "FV11",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 16:40 ET, after the close: counts from 2009-03-02",
+   "title": "Fiserv FY2008 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312509041067/0001193125-09-041067.txt",
+   "supports": "the statement of income and the selected financial data; history vintage"
+  },
+  {
+   "id": "FV54",
+   "published": "2015-02-04",
+   "filed": "accepted 2015-02-03 16:27 ET, after the close: counts from 2015-02-04",
+   "title": "Fiserv Q4 2014 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312515031591/0001193125-15-031591.txt",
+   "supports": "Q4 2014: processing and services and total revenue, operating income, pre-tax income, diluted EPS and shares, internal revenue growth, the full year, the outlook"
+  },
+  {
+   "id": "FV55",
+   "published": "2015-05-06",
+   "filed": "accepted 2015-05-05 16:21 ET, after the close: counts from 2015-05-06",
+   "title": "Fiserv Q1 2015 results (8-K Item 2.02, Exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312515172138/0001193125-15-172138.txt",
+   "supports": "Q1 2015: processing and services and total revenue, operating income, pre-tax income, diluted EPS and shares, internal revenue growth, the outlook"
+  },
+  {
+   "id": "FV9",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:53 ET, after the close: counts from 2007-03-01",
+   "title": "Fiserv FY2006 10-K (CIK 798354)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312507042737/0001193125-07-042737.txt",
+   "supports": "the statement of income and the selected financial data; history vintage"
+  },
+  {
+   "id": "FV45",
+   "published": "2013-12-04",
+   "filed": "accepted 2013-12-03 16:27 ET, after the close: counts from 2013-12-04",
+   "title": "Fiserv 8-K: amendment to the articles effecting a two-for-one stock split (Item 5.03)",
+   "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312513460615/0001193125-13-460615.txt",
+   "supports": "the two-for-one split of the common stock"
+  },
+  {
+   "id": "Y0",
+   "published": "2015-05-15",
+   "title": "Yahoo Finance daily prices, Fiserv, Inc. common stock (Nasdaq: FISV) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/FISV/history",
+   "supports": "close $80.98 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2005-05-16 (on AS_OF's share basis, after the 2001 three-for-two split, as every per-share fact is, and after the 2013 two-for-one split, every earlier per-share fact restated to it)"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}

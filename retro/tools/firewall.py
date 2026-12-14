@@ -3830,8 +3830,10 @@ try:
                            # guide and words for every year guided before CUTOFF and for the cutoff's year and the next; a later Q4 print
                            # with absurd full-year actuals for the year after the latest vintage; a later restatement of every year of
                            # the latest vintage; a later split, listing and dividend; (FISV 2010-2013) a planted cloud reading
-                           # in the vintage and a later split marked per_share_restated (the on_basis reading)
+                           # in the vintage and a later split marked per_share_restated (the on_basis reading); (FISV 2014-2017)
+                           # planted ECOMMERCE, STREAMING and ENERGY_TRANSITION readings in the vintage
         v["cloud"] = {"absent": "PLANTED"}
+        v["theme_notes"] = {k: "PLANTED" for k in ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
         v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", revenue_note="PLANTED", prev_fy_op_margin=-50.0,
                  prev_fy_op_margin_note="PLANTED", check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99,
                  tax_note="PLANTED", prev_fy_sales_growth=-60.0, prev_fy_ps_growth=-60.0, fcf_b=99.0, fcf_label="PLANTED",

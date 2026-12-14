@@ -76,7 +76,7 @@ def bump_rev(g):
     q = g["quote"]
     up = lambda t: (f"{float(t) + 1:.1f}" if "." in t else str(int(t) + 1))       # (2010-2013) decimals and points too
     q = re.sub(r"(-?\d+(?:\.\d+)?) to (-?\d+(?:\.\d+)?) percent", lambda m: f"{up(m.group(1))} to {up(m.group(2))} percent", q)
-    q = re.sub(r"\b(at|approximately) (\d+) percent", lambda m: f"{m.group(1)} {up(m.group(2))} percent", q)
+    q = re.sub(r"\b(at|approximately|of) (\d+) percent", lambda m: f"{m.group(1)} {up(m.group(2))} percent", q)   # (2014-2017) 'of 5'
     g["rev_growth"], g["quote"] = new, q
 
 

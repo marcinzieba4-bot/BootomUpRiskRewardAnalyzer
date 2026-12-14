@@ -406,7 +406,8 @@ def build(as_of, facts, raw, spx, engine, out):
     elif fyg:
         rg = fyg[-1]
         fwd = list(rg["rev_growth"])
-        fwd_label, fwd_short, fwd_period = (f"{fy_now} adjusted internal revenue growth guide", f"{fy_now} internal growth guide", fy_now)
+        adj_w = "adjusted " if rg["basis"].startswith("adjusted") else ""    # (2014-2017) the measure's own name from the Q4 2014 outlook
+        fwd_label, fwd_short, fwd_period = (f"{fy_now} {adj_w}internal revenue growth guide", f"{fy_now} internal growth guide", fy_now)
         guide_ids.append(rg["source"])
     else:
         rg = None
