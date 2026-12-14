@@ -141,3 +141,53 @@ Scenario landing over two years: BULL 202, BASE 6.
 One stock over four years, two thirds of them in one regime (RICH and AVOID with BEAR near nothing), mostly tests "buy lower"
 (retro/README.md, "Scoring a single stock"). The bank signal set is not tested by this; the 2014-2017 dates of C, JPM, WFC and BAC
 together would be a first such test.
+
+# C 2018-2021: hindsight findings
+
+**HINDSIGHT**, as above: computed from `outcome.json` after the 2018-2021 models, validation outputs, README section and firewall result
+were committed and pushed; hypotheses, never inputs. Tables: `python3 retro/generators/c/findings_tables.py 2018,2019,2020,2021`. Every
+date has its full 2-year horizon (the 2-year hurdle +32.2%).
+
+## The calls
+
+| Group | Dates | Median 2-yr total return | Range | Cleared hurdle | Beat SPY |
+|---|---|---|---|---|---|
+| 2018, RICH and AVOID on FY16's $4.74, then FY17's $5.33 and $5.37 (10.9-16.2x) | 49 | -21.5% | -42.5% to +11.8% | 0 | 0 |
+| 2018, FAIR and WATCHLIST on FY17's $5.37 (2018-12-14 to 2018-12-28) | 3 | +25.6% | +14.0% to +29.8% | 0 | 0 |
+| 2019, FAIR and WATCHLIST on FY17's $5.37, then FY18's $6.65 (9.2-10.3x) | 28 | +16.7% | -1.9% to +33.2% | 1 | 0 |
+| 2019, RICH and AVOID on FY17's $5.37, then FY18's $6.65 (10.4-12.0x) | 24 | +2.4% | -20.6% to +24.2% | 0 | 0 |
+| 2020, RICH or FAIR on FY18's $6.65, then FY19's $8.04 (2020-01-03 to 2020-02-21) | 8 | -11.2% | -15.7% to -8.3% | 0 | 0 |
+| 2020, CHEAP (BUY 42, ACCUMULATE 3) on FY19's $8.04 at 4.7-7.9x (2020-02-28 to 2020-12-31) | 45 | +8.4% | -20.2% to +61.4% | 4 | 2 |
+| 2021, FAIR on FY19's $8.04 (2021-01-08) | 1 | -21.4% | | 0 | 0 |
+| 2021, RICH and AVOID on FY20's $4.88, then $4.73 (11.9-16.8x) | 51 | -30.0% | -39.5% to -4.4% | 0 | 0 |
+
+The class held on 49 of 52 dates of 2018, 24 of 52 of 2019, 8 of 53 of 2020 and 51 of 52 of 2021 (every RICH date, 6 CHEAP dates and
+no FAIR date). Over three years no date of the range cleared the hurdle or beat SPY. Scenario landing over two years: BULL 10, BASE 153,
+BEAR 46. The profile drift field shows today's reading as CYCLICAL ("Restructuring money-center bank") against DURABLE then (label only).
+
+## What stands out (hypotheses)
+
+1. **RICH held on all 126 of its dates**, at 10.4-16.8x the last full year against a ten-year median of 10.5-11.8x: 2018 (median -21.5%,
+   the late-2018 sell-off and then the 2020 crash inside the two years) and 2021 (median -30.0%, the 2022 decline). The 2021 calls rest on
+   the batch's largest judgement call, FY2020 kept at GAAP with its reserve builds in ($4.73): read the other way (the WFC exclusion of its
+   own FY2020), 37 of those dates would have been CHEAP and 14 FAIR, and wrong. As finding 1 of 2008-2009 already said, that the call worked
+   is not evidence for it: it was decided by a builder who knows what followed. The hypothesis it repeats, a bank's trailing year that
+   carries its credit costs as a better anchor than an exclusion, needs other banks and cycles, never a re-reading of this batch.
+2. **The COVID-19 CHEAP calls paid in the first year and gave most of it back in the second.** The 45 CHEAP dates (FY19's $8.04, a peak
+   year, at 4.7-7.9x) returned a median +46.6% over one year (32 beat SPY) but +8.4% over two (4 cleared the hurdle, 2 beat SPY); the dates
+   from the March 2020 trough to May 2020 returned +14% to +61% over two years, those from the summer on a median in the low single digits. Hypothesis: a CHEAP
+   call on a peak-year anchor in a credit downturn is a recovery trade with a horizon shorter than the method's two years.
+3. **The classes sorted absolute returns, not relative ones.** Over two years RICH returned a median -21.3%, FAIR +14.1% and CHEAP +8.4%,
+   while SPY returned a median +22.8% over the same windows: 2 of 209 dates beat it over two years and none over three. Citigroup lagged
+   the market through the whole range whatever its class (hypothesis: the stock's own history sets a multiple band, not a relative
+   outcome; the 2018-2021 dates of C, JPM, WFC and BAC together would test whether this is the bank group or Citigroup).
+4. **This batch's own encodings moved almost nothing.** FY2018 at GAAP, the FY2020 'roughly flat' guide, the revised supplement as a
+   vintage, the two 10-K quarter restatements and the dividends from the 10-Qs change no class; FY2017 at GAAP (a loss, excluded) moves 6
+   (FAIR to RICH). The signals at their BEAR values move 38 classes (all FAIR to RICH), the input the classes rest on most after the
+   anchor year.
+
+## Not concluded
+
+One stock over four years, two regimes (RICH on a last-year anchor the price had run ahead of, CHEAP in the 2020 crash), mostly tests
+"buy lower" (retro/README.md, "Scoring a single stock"). The bank signal set is still not tested; that needs the other banks on the same
+dates.

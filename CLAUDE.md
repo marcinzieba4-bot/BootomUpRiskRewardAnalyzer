@@ -3005,7 +3005,7 @@ touching either directory.
   non-GAAP figures from FY2019 38, the n/r signal at its extremes 6-8; verbatim 464/464, controls 35/35 and 27 more (0 earlier), leak scan
   0, forward references 0, firewall 0 changes at 29 cutoffs; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "MA 2022-2026").
-  C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2017-12-29 so far),
+  C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the WFC bank machinery
   (`build_c.py`, `c_engine.py.tmpl`, `retro/generators/c/`); C is the series key, matched as such, never as a bare letter; Yahoo's series is
   the registrant's (Travelers Group to the 1998 Citicorp merger), its 1999 and 2000 splits inside the window are `splits` records and its
@@ -3055,7 +3055,22 @@ touching either directory.
   10-K's words, all out of scope (`theme_text`, the WFC encoding; energy a lender's exposure), CLOUD still out of scope; no anachronism
   added; RICH 196, CHEAP 12 (2016-01-15 to 2016-04-08, on FY15's $5.42) of 208 dates; a flat share history moves 22 classes (the 2009-2010
   recapitalization in the frozen buyback term; a corrected sensitivity also gives 43 for 2010-2013, not 19), FY2014 at a derived $3.49
-  11; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "C 2014-2017").
+  11; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "C 2014-2017"). From 2018 (a full-data
+  batch, `gen_c_1821.py` appending to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31,
+  none refused, no Yahoo factor; five more vintages (the FY2017-FY2020 10-Ks and the 8-K of 2018-04-09, a revised historical supplement
+  restating 2013-2017 revenue for the revenue recognition standard, net income unchanged: a vintage of its own); FY2017 and FY2018 at the
+  company's figures excluding the one-time impact of Tax Reform (the ACN rule: FY17 $5.33 on net income from the Q4 2017 release, then
+  $5.37 from continuing operations from the FY2017 10-K, GAAP $(2.94), a loss; FY18 $6.65 from the Q4 2018 release, GAAP $6.69), FY19
+  $8.04 and FY20 $4.73 GAAP (2020's provisions a lender's credit costs, its listed items small; the WFC reading excluding FY2020 moves 51
+  classes, the batch's largest call; FY2017 at GAAP 6); the FY2017 and FY2020 10-Ks restate Q4 2017 (the final Tax Reform charge) and Q4
+  2020 (the $390 million of operational losses added after the release) from their dates (`restated`); C's first `guides` fact, the Q3
+  2020 call transcript's (8-K of 2020-10-16) FY2020 revenues "roughly flat", read as 0% and BASE's full-year fallback for 12 dates (the
+  builder accepts only kind `fy_revenue_growth`; no class either way); dividends $0.45 and $0.51 from the Q3 10-Qs (the CCAR 8-Ks
+  intentions); four releases during the session and four Friday releases dating their own week; EV and CRYPTO read on each 10-K's words
+  (`theme_text`), EV out of scope, CRYPTO in scope (it names banks) but unacknowledged, off the watch list (the SCHW and FISV reading);
+  all 40 9.01-only 8-Ks opened (offering exhibits); no anachronism added; RICH 126, CHEAP 45 (2020-02-28 to 2020-12-31, on FY19's $8.04),
+  FAIR 38 of 209 dates; the signals at BEAR move 38 classes, a five-year window 24; built in a new session without opening the 2008-2017
+  outcomes or findings (retro/README.md, "C 2018-2021").
   FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the VMC machinery (`build_fisv.py`,
   `fisv_engine.py.tmpl`, the TMO signal set, `retro/generators/fisv/`); FISV is the series key, Yahoo's symbol and the listing on every
