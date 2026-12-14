@@ -2924,5 +2924,29 @@ touching either directory.
   release's year) was refused by `retro_tool run` and fixed before any outcome; the live `c_signal_model.py` and any C profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs; the MA, PGR, FISV
   and KKR batches are separate (retro/README.md, "C").
+  FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the VMC machinery (`build_fisv.py`,
+  `fisv_engine.py.tmpl`, the TMO signal set, `retro/generators/fisv/`); FISV is the series key, Yahoo's symbol and the listing on every
+  built date (a later range prints each date's symbol); prices as traded (Yahoo's x4 for the 2013 and 2018 splits undone; the 2001
+  three-for-two split inside the window is the `splits` record, every EPS figure published after it and the 1997-1998 share counts
+  restated x1.5; the builder refuses a date on or after the unencoded 2013 factor); EPS is GAAP diluted from continuing operations, each
+  year from the latest filing that reports it (the company's adjusted EPS from the Q4 2007 release also removes the recurring
+  amortization of acquisition-related intangible assets: the AVGO, PFE, V and TMO rule), no year near the one-off tests (2005's $86.8M
+  investment gain, 2008's $0.35 loss on the sale of 51% of Fiserv Insurance); a Q4 release's year extends the history until its 10-K, and
+  a filing republishing an earlier year on a new basis replaces it until the next 10-K (`restatements`, new: the Q4 releases' year-ago
+  columns, the 8-K of 2009-10-26 recasting 2008 for Loan Fulfillment Solutions); current-FY EPS is FY2007's $2.74-2.82 range (it excludes
+  only the insurance segment's one-off charge, the ACN rule; 'low end' words keep it), then the last full year's GAAP EPS, as every
+  2008-2009 range is adjusted EPS without the amortization (display only, `adj_eps_guides`); BASE is the adjusted internal revenue growth
+  guide, the company's organic measure (next quarter's where given: Q4 2008 1-3%, Q4 2009 0-2%; else the year's: 5-7%, 4-6%, 0-4%, -2 to
+  1%; FY2007 in words, so Q3 2007's +1%) plus the buyback; no margin guide, no dividend; signals processing and services revenue growth,
+  GAAP EPS growth, revenue growth and the operating and pre-tax margin changes under rule T over 1997-2006 (processing and services from
+  1999: eight values); CheckFree (2007-12-03) and the Health, ISS, Insurance and LFS dispositions as published (an EITF 01-14 revenue seam
+  in 2000, a restatement seam in BEAR, -18.3%/yr, for three weeks of 2008); DURABLE (the 10-Ks' 'cyclical' names only the clients'
+  markets: the SPGI reading), OFFSHORE in scope for its outsourcing and on the watch list, never company-acknowledged (the IBM encoding,
+  label only); Popmoney, Zelle, Clover Network and Finxact join the anachronism list; CHEAP and BUY on all 105 dates; a five-year window
+  moves 38 classes, the signals at BEAR 58, every batch reading (the FY2007 range, the adjusted ranges as guides, the guide, reported
+  revenue as BASE, the restatements) 0; the live `fisv_signal_model.py`, any FISV or FI profile in `data/business_profiles.json`,
+  `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs; the MA, PGR, C and KKR batches are separate
+  (retro/README.md, "FISV").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

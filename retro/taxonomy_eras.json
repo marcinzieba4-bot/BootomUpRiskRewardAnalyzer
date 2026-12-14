@@ -4632,6 +4632,26 @@
     "term": "Regional Consumer Banking",
     "first_seen": "2009-07-10",
     "note": "a Citicorp segment (C 2008-2009): first in the filings read for C 2008-2009 in the historical reformatted supplement, 8-K 0001104659-09-042725 (Item 2.02), accepted 2009-07-10 08:23 ET (before the open); no earlier filing read names it"
+   },
+   {
+    "term": "Popmoney",
+    "first_seen": "2012-02-02",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV\")"
+   },
+   {
+    "term": "Clover Network",
+    "first_seen": "2020-02-27",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV\")"
+   },
+   {
+    "term": "Zelle",
+    "first_seen": "2018-02-22",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV\")"
+   },
+   {
+    "term": "Finxact",
+    "first_seen": "2022-02-08",
+    "note": "FISV: the earliest EDGAR full-text search hit under Fiserv's CIK 798354 (retro/README.md, \"FISV\")"
    }
   ]
  }
