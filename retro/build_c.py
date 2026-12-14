@@ -27,6 +27,11 @@ was built or scored):
   - guided margin step: none (no margin guide); the margin signal uses the latest quarter's pre-tax margin change;
   - a quarter restated by a later filing takes that filing's figures from its date ('restated': Q4 2008 by the FY2008 10-K);
   - dividend: the latest declared quarterly rate, each from the first filing that states it ('dividends'; 0 once suspended).
+From 2010 (C 2010-2013, the same rules): loss years (2008, 2009) are excluded, the latest as the latest year and the earlier one a
+gap; the 2011-05-09 one-for-ten reverse split is a 'splits' record (every per-share fact published before it times 10, share counts
+divided by 10); a Q4 release that republishes the year before on the new share basis restates it until the next 10-K ('restates');
+the 8-K of 2012-02-09 adjusts FY2011 and the FY2011 10-K the fourth quarter ('restated'); the 8-K of 2013-08-30 recasting the FY2012
+10-K for Credicard is a vintage of its own; CLOUD, live from 2012-10-30, is read on the 10-K in force ('cloud_note').
 The kind is DURABLE: the 10-Ks tie results to the economy and do not use the word cyclical (the JPM, WFC, LOW and SHW reading). No
 disruption theme in taxonomy_eras.json is live for a bank holding company in 2008-2009 (OFFSHORE is scoped to IT services), so the
 builder refuses events and any later live theme until a reading is decided, and it refuses guides, listings, company names and
@@ -41,6 +46,7 @@ Output goes to staging/retrospective/C until the series is added to the archive 
 Usage
   python3 retro/build_c.py --weekly 2008-01-01 2008-12-31
   python3 retro/build_c.py --weekly 2009-01-05 2009-12-31
+  python3 retro/build_c.py --weekly 2010-01-04 2013-12-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/C/<AS_OF>
 """
 import argparse
@@ -162,13 +168,15 @@ def build(as_of, facts, raw, spx, engine, out):
     for kind in ("guides", "listings", "company_names", "events", "distributions"):
         if [x for x in facts.get(kind, []) if x.get("published", x.get("effective", "")) <= as_of]:
             sys.exit(f"{as_of}: the C builder has no encoding for {kind}; decide one first")
-    # every print, restatement and dividend follows the 2000 split (asserted), so only the vintages' earlier years are restated by
-    # the shared split helper (each year by its own filing's date: 'eps_published', 'shares_published')
+    # the shared split helper restates every per-share fact published before a split effective on or before AS_OF: the vintages'
+    # years by their own filings' dates ('eps_published', 'shares_published'), prints, Q4 full years and dividends by their own dates;
+    # the 2011 reverse split (C 2010-2013) also reaches prints, restatements and dividends published before it, which the shared
+    # helper does not scale inside a print's restatements or its 'restates', so those are scaled here by their own dates
     # (a split effective after AS_OF restates nothing on AS_OF: the series is put on AS_OF's basis by Yahoo's factor instead)
     done = [s for s in facts["splits"] if s["effective"] <= as_of]
-    for p in facts["prints"]:
-        assert all(x["published"] >= s["effective"] for s in done for x in [p] + p.get("restated", [])), p["quarter"]
-    assert all(d["published"] >= s["effective"] for s in done for d in facts["dividends"])
+    kf = lambda pub: math.prod(s["ratio"] for s in done if pub < s["effective"])
+    assert all(x["published"] >= s["effective"] for s in done if s["effective"] < "2011-01-01"
+               for p in facts["prints"] for x in [p] + p.get("restated", [])), "a print before the 1999 or 2000 split"
     # on_basis divides every Q4 print's full-year EPS; an excluded year has none, so a NaN stands in for it there and None comes
     # back after (the UNH, LLY and BMY encoding: FY2008, a loss)
     held = {p["quarter"] for p in facts["prints"] if "fy_actual" in p and p["fy_actual"]["eps_normalized"] is None}
@@ -178,6 +186,20 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in facts["prints"]:
         if p["quarter"] in held:
             p["fy_actual"]["eps_normalized"] = None
+        a = p.get("fy_actual")
+        if a and a.get("restates"):
+            a["restates"] = {y: e / kf(p["published"]) for y, e in a["restates"].items()}
+        for rs in p.get("restated", []):
+            r = kf(rs["published"])
+            for key in ("eps_q", "eps_q_prior"):
+                if key in rs:
+                    rs[key] = rs[key] / r
+            if rs.get("fy_actual"):
+                ra = rs["fy_actual"] = dict(rs["fy_actual"])
+                if ra.get("eps_normalized") is not None:
+                    ra["eps_normalized"] = ra["eps_normalized"] / r
+                if ra.get("diluted_shares_m") is not None:
+                    ra["diluted_shares_m"] = ra["diluted_shares_m"] * r
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:  # a print public on AS_OF must match its raw figures
         check_print(p, as_of)
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -305,11 +327,17 @@ def build(as_of, facts, raw, spx, engine, out):
     themes = retro_tool.load_taxonomy()["themes"]
     live = [k for k, t in themes.items() if t["live_from"] <= as_of]
     readings = {"OFFSHORE": "OFFSHORE is scoped to IT services"}
+    if "CLOUD" in live:                   # (C 2010-2013) read on the 10-K in force: none of the period contains the word cloud
+        assert h.get("cloud_note"), (as_of, "CLOUD is live: the vintage needs its cloud reading")
+        readings["CLOUD"] = (f"CLOUD, live from {themes['CLOUD']['live_from']}, is scoped to '{themes['CLOUD']['scope']}', which names no "
+                             f"bank, and {h['cloud_note']}")
     unread = [k for k in live if k not in readings]
     if unread:
         sys.exit(f"{as_of}: the C builder has no reading of the live theme(s) {unread} on Citigroup's filings; decide one first")
     old_scope = "(OFFSHORE is scoped to IT services)"
     assert why.count(old_scope) == 1, (as_of, "the vintage's why must name the live themes' scopes once")
+    if len(live) > 1:
+        why = why.replace(old_scope, "(" + "; ".join(readings[k] for k in sorted(live, key=lambda k: themes[k]["live_from"])) + ")")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
     tag = f"(day after the {after_print[-1]['quarter']} print)" if after_print else f"(pre-{next_q} print)"

@@ -1,0 +1,295 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "C",
+ "company": "Citigroup Inc.",
+ "as_of": "2010-09-10",
+ "price_date": "2010-09-10",
+ "price": 3.91,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); revenue, credit cost, expense, non-accrual loan and pre-tax margin signals with Citigroup's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Citigroup is a global diversified financial services holding company whose businesses provide consumers, corporations, governments and institutions with a broad range of financial products and services.' (FY2009 10-K, the company) 'The economic recession and disruptions in the global financial markets have adversely affected, and may continue to adversely affect, Citigroup’s business and results of operations.' (FY2009 10-K, risk factors); DURABLE, risk 2: the 10-K ties results to the economy and does not call the business cyclical (the word is not in it), a cycle in the \"why\", not the company's own label (the JPM, WFC, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "COMPOUNDER AT LOW PRICE",
+  "quality_label": "◉ COMPOUNDER AT LOW PRICE",
+  "quality_color": "#4ade80",
+  "quality_tone": "green",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "CHEAP",
+  "quality_note": "'Citigroup is a global diversified financial services holding company whose businesses provide consumers, corporations, governments and institutions with a broad range of financial products and services.' (FY2009 10-K, the company) 'The economic recession and disruptions in the global financial markets have adversely affected, and may continue to adversely affect, Citigroup’s business and results of operations.' (FY2009 10-K, risk factors); DURABLE, risk 2: the 10-K ties results to the economy and does not call the business cyclical (the word is not in it), a cycle in the \"why\", not the company's own label (the JPM, WFC, SCHW, LOW and SHW reading); no theme in taxonomy_eras.json is live for a bank holding company on these dates (OFFSHORE is scoped to IT services), so the watch list is empty and these words stay here (the PEP obesity rule). durable franchise (obsolescence risk 2/5); price cheap; Ratio B 1.18x; -33% to EPP floor; model-vs-market gap +0.59; conservative 2yr +90%.",
+  "theme": null
+ },
+ "legacy_signal_short": "WATCHLIST",
+ "legacy_signal": "◐ WATCHLIST",
+ "metrics": {
+  "ratio_b": 1.18,
+  "ratio_b_fmt": "1.18x",
+  "epp": 5.83,
+  "epp_gap_pct": -32.9,
+  "epp_adj": 0.2,
+  "proxy_composite": 2.2,
+  "sca": 0.15,
+  "adj_composite": 2.55,
+  "market_composite": 1.96,
+  "adj_gap": 0.59,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 89.8,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.01,
+    "pe": 10.3,
+    "price": 0.1,
+    "desc": "EPS -86.9%/yr (worst year FY00-FY07, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 0.22,
+    "pe": 14.8,
+    "price": 3.26,
+    "desc": "EPS -35.5%/yr (Q2 revenue YoY + margin + buyback); P/E at its 10-yr ex-FY08 ex-FY09 median"
+   },
+   "BULL": {
+    "eps": 0.35,
+    "pe": 20.4,
+    "price": 7.14,
+    "desc": "EPS -19.3%/yr (FY00-FY07 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 0.75,
+    "pe": 80.5,
+    "price": 60.38,
+    "desc": "EPS +18.6%/yr (best 2-yr run FY00-FY07, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.18,
+   "epp_gap_pct": -32.9,
+   "adj_gap": 0.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 89.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.16,
+   "epp_gap_pct": -32.9,
+   "adj_gap": 1.13,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 89.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.02,
+   "epp_gap_pct": -32.9,
+   "adj_gap": -0.04,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 89.8,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.1,
+   "epp_gap_pct": -32.9,
+   "adj_gap": 0.63,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 89.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.26,
+   "epp_gap_pct": -32.9,
+   "adj_gap": 0.54,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 89.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.18,
+   "epp_gap_pct": -32.9,
+   "adj_gap": 0.89,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 89.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.18,
+   "epp_gap_pct": -47.3,
+   "adj_gap": 0.59,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 89.8,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.18,
+   "epp_gap_pct": -32.9,
+   "adj_gap": 0.71,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 89.8,
+   "price_state": "CHEAP"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "RICH"
+ ],
+ "summary": "C (retrospective, 2010-09-10) ◐ WATCHLIST — Ratio B 1.18x (97.4% downside to Bear $0.10 / +82.6% upside to Bull $7.14) | Adj composite 2.55 vs market 1.96: gap +0.59 [UNDERVALUED] | -33% above the EPP floor $5.83 (11x FY10E $0.53) | Conservative 2-yr case: +89.8% total (+44.9%/yr) | At 7.4x FY10E the 15% hurdle price $5.17 sits between the BASE and BULL cases; revenue -26.4% YoY in Q2 2010, forward revenues -26.4% (Q2 2010 revenue growth (no Q3 2010 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "C30",
+   "published": "2010-03-01",
+   "filed": "accepted 2010-02-26 17:00 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. FY2009 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000120677410000406/citi_10k.htm",
+   "supports": "the five-year summary (2005-2009), the EPS note's diluted shares (2007-2009) and the selected quarterly financial data: the FY09 history vintage; the business, risk factor and listing sentences"
+  },
+  {
+   "id": "C5",
+   "published": "2003-03-03",
+   "filed": "accepted 2003-03-03 12:57 ET (during market hours)",
+   "title": "Citigroup Inc. FY2002 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000104746903007460/a2104619z10-k.txt",
+   "supports": "the five-year summary (1998-2002, Travelers Property Casualty in discontinued operations), the five-year loans and cash-basis loans: the 1998-1999 changes, the 1998 EPS and revenue; the 2000 diluted shares (EPS note)"
+  },
+  {
+   "id": "C6",
+   "published": "2004-03-01",
+   "filed": "accepted 2004-03-01 15:06 ET (during market hours)",
+   "title": "Citigroup Inc. FY2003 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000104746904006087/a2129612z10-k.htm",
+   "supports": "the five-year summary (1999-2003), the five-year loans and cash-basis loans: the 1999-2000 changes, the 1999 EPS and revenue; the 2001 diluted shares (EPS note)"
+  },
+  {
+   "id": "C7",
+   "published": "2005-03-01",
+   "filed": "accepted 2005-02-28 17:10 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. FY2004 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000104746905004988/a2152655z10-k.htm",
+   "supports": "the five-year summary (2000-2004), the five-year loans and cash-basis loans: the 2000-2001 changes, the 2000 EPS and revenue; the 2002 diluted shares (EPS note)"
+  },
+  {
+   "id": "C8",
+   "published": "2006-02-24",
+   "filed": "accepted 2006-02-23 19:02 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. FY2005 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000104746906002377/a2167745z10-k.htm",
+   "supports": "the five-year summary (2001-2005), the five-year loans and cash-basis loans: the 2001-2002 changes, the 2001 EPS and revenue; the 2003 diluted shares (EPS note)"
+  },
+  {
+   "id": "C9",
+   "published": "2007-02-26",
+   "filed": "accepted 2007-02-23 17:29 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. FY2006 10-K (and annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312507038505/d10k.htm",
+   "supports": "the five-year summary (2002-2006), the five-year loans and cash-basis loans, the 2004-2006 statement of income and EPS note: the FY06 history vintage; the 2002-2006 rule-T changes it reports; the business, risk factor and listing sentences; the quarterly dividend of $0.54"
+  },
+  {
+   "id": "C14",
+   "published": "2008-02-25",
+   "filed": "accepted 2008-02-22 17:23 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. FY2007 10-K (and annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312508036445/d10k.htm",
+   "supports": "the five-year summary (2003-2007), the 2005-2007 statement of income and EPS note: the FY07 history vintage"
+  },
+  {
+   "id": "C21",
+   "published": "2009-01-26",
+   "filed": "accepted 2009-01-23 16:48 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. 8-K (Item 8.01) of 2009-01-23: the FY2007 10-K's financial statements with German Retail Banking (and CitiCapital) in discontinued operations",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465909003902/a09-3547_1ex99d02.htm",
+   "supports": "the 2005-2007 statement of income as revised: the FY07 vintage as revised again"
+  },
+  {
+   "id": "C24",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 17:29 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. FY2008 10-K (and annual report)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312509041237/d10k.htm",
+   "supports": "the five-year summary (2004-2008), the 2006-2008 statement of income and EPS note and the selected quarterly financial data: the FY08 history vintage; Q4 2008 as filed"
+  },
+  {
+   "id": "C27",
+   "published": "2009-10-14",
+   "filed": "accepted 2009-10-13 17:27 ET (after the close), so dated the next trading day",
+   "title": "Citigroup Inc. 8-K (Item 8.01) of 2009-10-13: the FY2008 10-K's financial statements with Nikko Cordial Securities in discontinued operations",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465909058749/a09-31444_1ex99d02.htm",
+   "supports": "the 2006-2008 statement of income as revised: the FY08 vintage as revised"
+  },
+  {
+   "id": "C29",
+   "published": "2010-01-19",
+   "filed": "accepted 2010-01-19 08:18 ET (before the open)",
+   "title": "Citigroup Q4 2009 earnings release and financial data supplement (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465910001969/a10-2003_1ex99d2.htm",
+   "supports": "Q4 2009: the statement of income, the balance sheet loans, the non-accrual loans and the Tier 1 ratio by quarter; the full year's actuals"
+  },
+  {
+   "id": "C31",
+   "published": "2010-04-19",
+   "filed": "accepted 2010-04-19 08:03 ET (before the open)",
+   "title": "Citigroup Q1 2010 earnings release and financial data supplement (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465910020186/a10-8324_1ex99d2.htm",
+   "supports": "Q1 2010: the statement of income, the balance sheet loans, the non-accrual loans and the Tier 1 ratio by quarter"
+  },
+  {
+   "id": "C32",
+   "published": "2010-07-16",
+   "filed": "accepted 2010-07-16 08:17 ET (before the open)",
+   "title": "Citigroup Q2 2010 earnings release and financial data supplement (8-K exhibits 99.1 and 99.2)",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465910038273/a10-14140_1ex99d2.htm",
+   "supports": "Q2 2010: the statement of income, the balance sheet loans, the non-accrual loans and the Tier 1 ratio by quarter"
+  },
+  {
+   "id": "C22",
+   "published": "2009-02-27",
+   "filed": "accepted 2009-02-27 14:57 ET (during market hours)",
+   "title": "Citigroup Inc. 8-K (Item 8.01) of 2009-02-27: the exchange offer and the dividend suspension",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000095010309000421/dp12698_ex9901.htm",
+   "supports": "the common stock dividend suspended"
+  },
+  {
+   "id": "C2",
+   "published": "2000-03-10",
+   "filed": "accepted 2000-03-10 (EDGAR gives the date only; treated as before the open)",
+   "title": "Citigroup Inc. FY1999 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000100547700002089/1",
+   "supports": "the 1997-1999 consolidated statement of income: revenues net of interest expense and income before income taxes for the 1998 pre-tax margin change; the 1997 diluted shares (EPS note)"
+  },
+  {
+   "id": "C3",
+   "published": "2001-03-14",
+   "filed": "accepted 2001-03-14 (EDGAR gives the date only; treated as before the open)",
+   "title": "Citigroup Inc. FY2000 10-K405",
+   "url": "https://www.sec.gov/Archives/edgar/data/831001/000091205701007605/a2040499z10-k405.txt",
+   "supports": "the five-year summary (1996-2000), the five-year loans and cash-basis loans: the 1996-1997 revenue, credit cost, expense and cash-basis loan changes; the 1998 diluted shares (EPS note)"
+  },
+  {
+   "id": "Y0",
+   "published": "2010-09-10",
+   "title": "Yahoo Finance daily prices, C and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/C/history",
+   "supports": "close $3.91 as traded on AS_OF (Yahoo's split-adjusted close x0.1), 52-week range, realized vol, beta, the 10-yr ex-FY08 ex-FY09 P/E distribution from 2000-09-11"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-14"
+}

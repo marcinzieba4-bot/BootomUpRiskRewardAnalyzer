@@ -51,3 +51,45 @@ drawdown within two years.
 One stock over two years mostly tests "buy lower" (retro/README.md, "Scoring a single stock"). Nothing here is evidence for or against the
 bank signal set as a whole; testing it needs the other banks on the same dates. The 2008-2009 dates of C, JPM, WFC, BAC and GS together
 would be a first such test.
+
+# C 2010-2013: hindsight findings
+
+**HINDSIGHT**, as above: computed from `outcome.json` after the 2010-2013 models, validation outputs, README section and firewall result
+were committed and pushed; hypotheses, never inputs. Tables: `python3 retro/generators/c/findings_tables.py 2010,2011,2012,2013`. Every
+date has its full 2-year horizon (the 2-year hurdle +32.2%).
+
+## The calls
+
+| Group | Dates | Median 2-yr total return | Range | Cleared hurdle | Beat SPY |
+|---|---|---|---|---|---|
+| 2010, CHEAP on FY07's $0.53 (BUY 19, ACCUMULATE 15, WATCHLIST 18) | 52 | -18.4% | -36.8% to +4.3% | 0 | 0 |
+| 2011, CHEAP and BUY on FY10's $0.35 (2011-01-19 to 2011-04-15) | 13 | -5.2% | -12.3% to +4.3% | 0 | 0 |
+| 2011, RICH and AVOID (2011-04-19 to 2011-12-30) | 32 | +58.3% | -0.4% to +97.6% | 20 | 21 |
+| 2011, CHEAP (WATCHLIST or AVOID) in September-November | 7 | +95.9% | -17.6% to +125.9% | 5 | 5 |
+| 2012, RICH and AVOID on FY10's and FY11's EPS | 52 | +52.8% | +28.0% to +88.8% | 50 | 37 |
+| 2013, RICH and AVOID on FY11's and FY12's EPS | 53 | +11.1% | -1.5% to +28.1% | 0 | 0 |
+
+The class held on 0 of 52 dates of 2010, 15 of 52 of 2011, 2 of 52 of 2012 and 53 of 53 of 2013. Scenario landing over two years:
+BULL 142, BASE 35, BEAR 32.
+
+## What stands out (hypotheses)
+
+1. **CHEAP on a pre-dilution anchor lost again.** All 52 dates of 2010 were CHEAP on FY07's $0.53, a per-share figure on the 2007 share
+   count, while the 2009 exchange offers and issuance had multiplied the diluted shares about five times (4.9 billion in 2007 to 29.7
+   billion in 2010, pre-split); none cleared the hurdle or beat SPY. It repeats finding 2 of 2008-2009: an anchor from before a large
+   conversion into common overstates per-share earnings for every share after it.
+2. **RICH in 2011-2012 was mostly wrong, and it rests on BEAR.** The 84 RICH and AVOID dates of April 2011 to December 2012 returned a
+   median +55% over two years (70 cleared the hurdle) at 6-14x the last full year. Their class follows BEAR, which stays 2006-2007's
+   -86.9%/yr on every date because FY2008 and FY2009 are gaps; read with FY2007 excluded (the 2008-2009 batch's largest call), 35 of them
+   would have been CHEAP. Hypothesis: a bear case taken from the year that opened a crisis keeps a bank's classes pinned for years after
+   it has repaired its earnings; a rule bounding how old the worst year can be is worth testing on other tickers, never by re-reading
+   this batch.
+3. **The 2013 RICH call held on all 53 dates** (median +11.1%, none beat SPY), on FY12's $2.49 and $2.46 at about 16-21x: the one
+   stretch where the price had run ahead of the last full year.
+4. **The September-November 2011 CHEAP dates** (the 2011 trough, about $23-29) returned a median +96%; the classifier flipped between
+   CHEAP and RICH there as the price crossed its own percentiles, not on any new fact.
+
+## Not concluded
+
+One stock over four years mostly tests "buy lower" and the stale-anchor effect (retro/README.md, "Scoring a single stock"). The bank
+signal set is not tested by this; the 2010-2013 dates of C, JPM, WFC and BAC together would be a first such test.

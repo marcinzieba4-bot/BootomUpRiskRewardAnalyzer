@@ -2976,7 +2976,7 @@ touching either directory.
   non-RICH all in March-April 2020); a five-year window moves 18 classes, FY2017-FY2018 at GAAP 5; a first-draft text leak (the 2019
   methodology change and the EC fine in the FY2017 vintage's note) was flagged by `retro_tool run`'s year warning and fixed before any
   outcome; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md, "MA 2018-2021").
-  C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2009-12-31 so far),
+  C (Citigroup Inc., NYSE: C, CIK 831001), the seventy-fifth ticker, sits in `staging/retrospective/C` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the WFC bank machinery
   (`build_c.py`, `c_engine.py.tmpl`, `retro/generators/c/`); C is the series key, matched as such, never as a bare letter; Yahoo's series is
   the registrant's (Travelers Group to the 1998 Citicorp merger), its 1999 and 2000 splits inside the window are `splits` records and its
@@ -2996,7 +2996,23 @@ touching either directory.
   leak scan 0, forward references 0, firewall 0 changes at 17 cutoffs; a first-draft leak (the goodwill 8-K's words on the Q4 2008
   release's year) was refused by `retro_tool run` and fixed before any outcome; the live `c_signal_model.py` and any C profile in
   `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` are 2026 analyses, never inputs; the MA, PGR, FISV
-  and KKR batches are separate (retro/README.md, "C").
+  and KKR batches are separate (retro/README.md, "C"). From 2010 (a full-data batch, `gen_c_1013.py` appending to the 2008-2009 sheet,
+  every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused; the FY2009-FY2012 10-Ks and the 8-K of
+  2013-08-30 recasting the FY2012 10-K for Credicard (discontinued; a vintage of its own) are five more vintages; GAAP diluted EPS from
+  continuing operations, the releases' figures excluding CVA/DVA unused (recurring marks: the NEE and PEP 2008 core rule), no year near
+  the AAPL FY2002 test (2012's minority-investment loss and repositioning charges under half its income); FY2009 ($(0.76)) a loss like
+  FY2008, so both are excluded, the earlier a gap ("10-yr ex-FY08 ex-FY09"), and FY07's $0.53 anchors 2010; FY10 $0.35, FY11 $3.66
+  then $3.59 from the 8-K of 2012-02-09 (the mortgage settlement; `restated`, the FY2011 10-K's quarter from its date), FY12 $2.49 then
+  $2.46; the 1-for-10 reverse split effective 2011-05-09 (Yahoo's date) is the third `splits` record (per-share facts published before
+  it x10, prints, restatements and dividends included; the builder's restatement scaling is new), and the Q4 2011 release's FY2010 $3.55
+  on the new basis restates the 10-K's $0.35 until the FY2011 10-K (`restates`); no guide in any filing (a Basel III capital ratio
+  target recorded in `no_guide`), so BASE is the latest quarter's revenue growth plus the buyback (2009-2010 issuance: about -20 to
+  -30%/yr); the dividend nil to the Q2 2011 10-Q, then $0.01 a quarter (the 8-K of 2011-03-21 an intention); supplement columns read
+  from each page's own header (two layouts); DURABLE (the FY2010-FY2012 10-Ks' only "countercyclical" is the capital buffer); CLOUD
+  out of scope from 2012-10-30, no 10-K naming the cloud (`cloud_note`); no anachronism added; RICH 137, CHEAP 72 of 209 dates (CHEAP
+  through 2011-04-15, RICH on every date from 2011-12-02, as BEAR stays 2006-2007's -86.9%/yr); a five-year window moves 45 classes,
+  FY2007 excluded (the 2008-2009 call) 35, a flat share history 19, the signals at BEAR 12, every encoding of this batch 0; built in a
+  new session without opening the 2008-2009 outcomes or findings (retro/README.md, "C 2010-2013").
   FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the VMC machinery (`build_fisv.py`,
   `fisv_engine.py.tmpl`, the TMO signal set, `retro/generators/fisv/`); FISV is the series key, Yahoo's symbol and the listing on every
