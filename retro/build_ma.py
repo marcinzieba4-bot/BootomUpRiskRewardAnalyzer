@@ -48,6 +48,11 @@ also removes the recurring equity-investment marks (the prints' 'eps_basis'); ea
 excluding acquisitions, BASE's next-quarter input) and its revision in words by the 8-K of 2020-03-24 (no field); EV read on each
 vintage's words, out of scope; CRYPTO, whose scope names payments networks, on the watch list from its live date on the 10-K's own
 words ('crypto_quote', the V encoding), with a factor pair only for a crypto offering of Mastercard's own ('crypto_own_quote': none).
+2022-2026 (retro/README.md, "MA 2022-2026"): GAAP still; from the FY2022 10-K Mastercard reports net revenue by payment network and
+value-added services and solutions with no gross revenue or rebates: Q4 2022's quarter comes from the 8-K of 2023-02-14's historical
+presentation ('gross_later'), and from the Q1 2023 print the net-to-gross signal is n/r on every date ('gross_note', through
+ma3_engine.py.tmpl, nr3_engine); GENAI and GLP1 read on each vintage's words, out of scope; from the FY2021 10-K each 10-K names crypto
+programs of Mastercard's own ('crypto_own_quote'), so the CRYPTO factor pair that nets to zero applies.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it (a release on the week's last trading day, before the open, dates its own week).
@@ -77,9 +82,11 @@ from build_unp import money  # noqa: E402
 FACTS = os.path.join(HERE, "facts", "MA.json")
 ENGINE = os.path.join(HERE, "templates", "ma_engine.py.tmpl")
 ENGINE_NR = os.path.join(HERE, "templates", "ma2_engine.py.tmpl")
+ENGINE_NR3 = os.path.join(HERE, "templates", "ma3_engine.py.tmpl")
 # (MA 2014-2017) live themes read on each vintage's own 10-K words ('theme_words'), all out of scope; any other needs an encoding
 READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION",
-               "EV", "CRYPTO"}      # (MA 2018-2021) EV read on the vintage's words; CRYPTO on the watch list from its live date
+               "EV", "CRYPTO",      # (MA 2018-2021) EV read on the vintage's words; CRYPTO on the watch list from its live date
+               "GENAI", "GLP1"}     # (MA 2022-2026) read on the vintage's words, out of scope
 OUT = os.path.join(ROOT, "staging", "retrospective", "MA")
 GUIDE_KEYS = {"published", "source", "doc", "quarter", "fy", "q_rev_growth", "basis", "quote", "gaap_words", "fy_words", "rows",
               "note", "words", "withdrawn_fy"}
@@ -197,6 +204,27 @@ def nr_engine(engine):
     """The None-tolerant engine: `engine` with the n/r edits."""
     for old, new in NR_EDITS:
         assert engine.count(old) == 1, ("an n/r edit must match the engine once", old)
+        engine = engine.replace(old, new)
+    return engine
+
+
+# (MA 2022-2026) from the Q1 2023 print no 10-Q or 10-K reports gross revenue or rebates ('gross_note' on the print): the n/r copy
+# says so instead of "the 10-K's figures follow"; ma3_engine.py.tmpl must equal nr3_engine(ma_engine.py.tmpl)
+NR3_EDITS = [
+    ("# until the FY2016 10-K) leaves the net-to-gross signal None: BASE, shown n/r (retro/README.md, \"MA 2014-2017\").\n",
+     "# until the FY2016 10-K) leaves the net-to-gross signal None: BASE, shown n/r (retro/README.md, \"MA 2014-2017\").\n"
+     "# ma3 (MA 2022-2026): from the Q1 2023 print no 10-Q or 10-K reports gross revenue or rebates, so the signal is n/r\n"
+     "# on every date and no later figure follows (retro/README.md, \"MA 2022-2026\").\n"),
+    ("(the release reports no gross revenue; the 10-K's figures follow)",
+     "(from its FY2022 10-K Mastercard reports no gross revenue or rebates)"),
+]
+
+
+def nr3_engine(engine):
+    """The n/r engine for the prints whose gross revenue no filing reports (from Q1 2023)."""
+    engine = nr_engine(engine)
+    for old, new in NR3_EDITS:
+        assert engine.count(old) == 1, ("an n/r3 edit must match the engine once", old)
         engine = engine.replace(old, new)
     return engine
 
@@ -544,10 +572,15 @@ def build(as_of, facts, raw, spx, engine, out):
         share_gain = (f"Franchise: {h['fy_label']} net revenues {h['prev_fy_sales_growth']:+.1f}%, {h['prev_fy_net_to_gross']:.1f}% of gross "
                       f"revenues kept after rebates and incentives; {latest['quarter'].split()[0]} {latest['net_to_gross']:.2f}% "
                       f"({latest['net_to_gross_bp']:+.0f}bp YoY)")
+    elif latest.get("gross_note"):     # (MA 2022-2026) from Q1 2023 no filing reports gross revenue or rebates
+        share_gain = (f"Franchise: {h['fy_label']} net revenues {h['prev_fy_sales_growth']:+.1f}%; the share of gross revenues kept after "
+                      f"rebates and incentives is n/r ({latest['gross_note']})")
     else:       # (MA 2014-2017) Q4 2016 until the FY2016 10-K: no gross revenue reported
         share_gain = (f"Franchise: {h['fy_label']} net revenues {h['prev_fy_sales_growth']:+.1f}%; the share of gross revenues kept after "
                       f"rebates and incentives is n/r ({latest['quarter']}'s release reports no gross revenue)")
-    if latest["net_to_gross_bp"] is None:
+    if latest["net_to_gross_bp"] is None and latest.get("gross_note"):
+        engine = nr3_engine(engine)    # (MA 2022-2026) the n/r copy with no later figure (ma3_engine.py.tmpl)
+    elif latest["net_to_gross_bp"] is None:
         engine = nr_engine(engine)     # the None-tolerant copy (ma2_engine.py.tmpl; sensitivity variants carry over)
     R = repr
     head = f'''#!/usr/bin/env python3
@@ -658,6 +691,8 @@ def main():
     with open(ENGINE_NR, encoding="utf-8") as fh:
         engine_nr = fh.read()
     assert engine_nr == nr_engine(engine), "ma2_engine.py.tmpl must equal nr_engine(ma_engine.py.tmpl)"
+    with open(ENGINE_NR3, encoding="utf-8") as fh:
+        assert fh.read() == nr3_engine(engine), "ma3_engine.py.tmpl must equal nr3_engine(ma_engine.py.tmpl)"
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:
