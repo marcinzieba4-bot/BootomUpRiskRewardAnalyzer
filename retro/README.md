@@ -57110,7 +57110,9 @@ for d in staging/retrospective/C/201[0-3]-*/; do
   python3 retro/retro_tool.py --archive staging/retrospective outcome "$d"
 done
 python3 retro/retro_tool.py --archive staging/retrospective series C
-for c in CUTOFFS; do python3 retro/tools/firewall.py $c C; done
+for c in 2010-01-10 2010-01-19 2010-03-01 2010-04-19 2010-07-16 2010-10-18 2011-01-18 2011-02-28 2011-04-18 2011-05-09 \
+         2011-07-15 2011-08-05 2011-10-17 2012-01-17 2012-02-10 2012-02-24 2012-04-16 2012-07-16 2012-10-15 2012-10-30 2013-01-17 \
+         2013-03-01 2013-04-15 2013-07-15 2013-09-03 2013-10-15 2014-01-01; do python3 retro/tools/firewall.py $c C; done
 python3 retro/generators/c/sens_c_1013.py <scratch>                         # how far each call moves the classes (no outcome read)
 ```
 
@@ -57259,10 +57261,10 @@ Controls and checks (before any outcome):
 Seen in the build (method behaviour, not tuned). The P/E window holds 2001-2007 on the post-split basis (FY07's $5.30 against the 2007
 prices gives the window's 90th percentile 80x) and leaves out every 2008-2009 day:
 - **RICH 137, CHEAP 72; legacy tier AVOID 139, BUY 32, WATCHLIST 23, ACCUMULATE 15.** CHEAP on every date to 2011-04-15 (FY07's $0.53, then
-  FY10's $0.35, at 6-14x); RICH from 2011-04-19 to 2011-09-16, CHEAP on 5 dates of September-November 2011, and RICH on every date from
-  2011-12-02 (FY10's to FY12's EPS at 6-14x against a median of 12.4-13.7x), as BEAR stays 2006-2007's -86.9%/yr on every date (FY2007
+  FY10's $0.35, at 6.0-14.0x against a median of 13.8-16.0x); RICH from 2011-04-19 to 2011-09-16, CHEAP on 5 dates of September-November 2011, and RICH on every date from
+  2011-12-02 (FY11's and FY12's EPS at 7.1-21.5x against a median of 12.4-13.2x), as BEAR stays 2006-2007's -86.9%/yr on every date (FY2007
   the year after FY2006 in a history whose 2008-2009 are gaps), which puts the bear price near nothing and the legacy tier at AVOID.
-- **BASE** follows the quarters and the dilution: -12.5% to -50.7%/yr on most prints (revenue -33.0% to +11.4% plus a share history that
+- **BASE** follows the quarters and the dilution: -5.4% to -50.7%/yr on every print but two (revenue -33.0% to +11.4% plus a share history that
   rises from 0.49 billion post-split shares in 2007 to 3.0 billion), +222% and +224%/yr on the Q4 2010 print (+239.9% revenue against Q4
   2009's), +12.7%/yr on Q3 2013 (+30.5%). **XBULL** is the 1999-2001 or 2000-2002 run (+18.6% to +24.1%/yr) but on the Q4 2010 print's 13
   dates, where BASE is higher.
