@@ -168,7 +168,7 @@ FY_E, FY_E_S, FY_H, FY_PREV = 'FY2008E', 'FY08E', 'FY2010E', 'FY07'
 PREV_FY_MARGIN = 11.53   # pre-tax margin, FY07 income before income taxes $1,693.0M / total revenues $14,686.8M (FY2007 10-K)
 CHECK_PRETAX_MARGIN = 11.53   # pre-tax margin for the EPS check (display), FY07 income before income taxes $1,693.0M / total revenues $14,686.8M (FY2007 10-K)
 TAX_RATE      = 0.3015   # FY07 provision for income taxes $510.5M on pre-tax $1,693.0M
-CONS_DIVIDEND = 0.14   # $0.145 a year, the annual variable dividend for 2007 declared on December 14, 2007 ('The amount of the dividend is $.1450 per Common Share, or $98.6 million in the aggregate, and is reflected in our 2007 financial statements.'), paid 2008-01-31
+CONS_DIVIDEND = 0.14   # $0.145 a year, the annual variable dividend for 2007 declared on December 14, 2007 ('The amount of the dividend is $.1450 per Common Share, or $98.6 million in the aggregate, and is reflected in our 2007 financial statements.'; payable on January 31, 2008)
 VOL_DIVIDEND  = CONS_DIVIDEND
 MARGIN_SIGNAL_NAME = 'Pre-tax margin change'
 
@@ -191,7 +191,7 @@ NEXT_PRINT      = 'Q4 print (December results, mid-January)'
 SHARE_GAIN_TEXT = 'Franchise: FY07 total revenues -0.7%, net premiums earned -1.7%, combined ratio 92.6%; Q3 combined ratio 95.1% (+140bp YoY)'
 BALANCE_TEXT    = 'Book value $6.31 a share (-17.5% YoY) at the end of Q3 2008 (FY07 $7.26), dividend $0.14 a year'
 REVENUE_TEXT    = "Revenue: total revenues $2,210.1M vs $3,709.6M a year earlier (-40.4%; the year-to-date statement less the June release's, both years' columns, net realized gains and losses in); net premiums earned $3,416.2M (-1.3%), written $3,511.4M (+0.8%), combined ratio 95.1 vs 93.7; Personal Auto policies in force 7,119.0K vs 7,031.1K (+1.3%); quarter EPS $(1.03) vs $0.42 (basic (a net loss: the release discloses basic EPS, diluted being antidilutive)); income before income taxes $-1,080.9M vs $422.6M, investment income $163.5M (-11.1%); 666.3M average equivalent shares in the quarter; book value per share $6.31 vs $7.65 a year earlier"
-CAPITAL_RETURN  = "dividend $0.145 a year, the annual variable dividend for 2007 declared on December 14, 2007 ('The amount of the dividend is $.1450 per Common Share, or $98.6 million in the aggregate, and is reflected in our 2007 financial statements.'), paid 2008-01-31; book value $6.31 a share at the end of Q3 2008"
+CAPITAL_RETURN  = "dividend $0.145 a year, the annual variable dividend for 2007 declared on December 14, 2007 ('The amount of the dividend is $.1450 per Common Share, or $98.6 million in the aggregate, and is reflected in our 2007 financial statements.'; payable on January 31, 2008); book value $6.31 a share at the end of Q3 2008"
 THEME_FACTORS   = []
 THEME_SIGNAL_NAME    = 'Disruption theme: none live'
 THEME_SIGNAL_TRIGGER = 'No live disruption theme'

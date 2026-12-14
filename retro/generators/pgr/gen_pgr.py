@@ -328,7 +328,7 @@ def main():
     for fy in (2006, 2007, 2008):
         t, trows = TY[fy]
         s, srows = ST[fy]
-        eps, rev, esrc, sh, ssrc, spub, srow = {}, {}, {}, {}, {}, {}, {}
+        eps, rev, esrc, sh, ssrc, spub, srow, npe_h = {}, {}, {}, {}, {}, {}, {}, {}
         excluded = {}
         for y in range(fy - 9, fy + 1):
             e = t[y]["eps"]
@@ -338,6 +338,7 @@ def main():
                 eps[str(y)] = e
             esrc[str(y)] = sid[("10-K", fy)]
             rev[str(y)] = round(t[y]["rev"] / 1000, 4)
+            npe_h[str(y)] = round(t[y]["npe"] / 1000, 4)
             n_, sd, pb, ln = shares_for(fy, y)
             sh[str(y)], ssrc[str(y)], spub[str(y)], srow[str(y)] = n_, sd, pb, ln
         cur, prv = 0, 1
@@ -373,7 +374,7 @@ def main():
                              "through independent agents and direct, Commercial Auto)",
             "fy_label": f"FY{fy % 100:02d}", "kind": kind, "why": why,
             "eps_normalized": eps, "eps_sources": esrc, "eps_excluded": excluded if fy == 2008 else {}, "eps_first_excluded": {},
-            "revenue_usd_b": rev, "revenue_sources": dict(esrc), "diluted_shares_m": sh, "shares_sources": ssrc, "shares_published": spub,
+            "revenue_usd_b": rev, "revenue_sources": dict(esrc), "npe_usd_b": npe_h, "diluted_shares_m": sh, "shares_sources": ssrc, "shares_published": spub,
             "shares_rows": srow,
             "margin_signal_name": "Pre-tax margin change",
             "prev_fy_op_margin": round(pti / rv * 100, 2),
@@ -541,7 +542,7 @@ def main():
             eps_y = ytd["eps"][1][0]
             rv, pt_, tx_ = ytd["rev"][1][0], ytd["pti"][1][0], ytd["tax"][1][0]
             a_ = {"fy": fy, "fy_label": f"FY{fy % 100:02d}", "eps_normalized": eps_y if eps_y > 0 else None,
-                  "revenue_usd_b": round(rv / 1000, 4), "diluted_shares_m": ytd["sh"][1][0],
+                  "revenue_usd_b": round(rv / 1000, 4), "npe_usd_b": round(ytd["npe"][1][0] / 1000, 4), "diluted_shares_m": ytd["sh"][1][0],
                   "normalization_note": (f"FY{fy % 100:02d} ${eps_y:.2f} diluted from the {quarter} release ({pub}) until the 10-K" if eps_y > 0 else
                                          f"FY{fy % 100:02d} a loss ($({-eps_y:.2f}) a share, the {quarter} release, {pub}), excluded as the latest year"),
                   "op_margin": round(pt_ / rv * 100, 2), "op_margin_note": f"FY{fy % 100:02d} income before income taxes ${pt_:,.1f}M / total revenues ${rv:,.1f}M ({quarter} release)",
@@ -596,7 +597,7 @@ def main():
         {"published": TENK[2006][1], "annual": 0.0325, "source": sid[("10-K", 2006)],
          "note": f"$0.0325 a year, the dividends paid in 2006 ('{t2}'), the latest stated: '{t1}' The 2007 amount is not yet declared"},
         {"published": "2008-01-16", "annual": 0.145, "source": sid[("rel", "Dec07")],
-         "note": f"$0.145 a year, the annual variable dividend for 2007 declared on December 14, 2007 ('{t3}'), paid 2008-01-31"},
+         "note": f"$0.145 a year, the annual variable dividend for 2007 declared on December 14, 2007 ('{t3}'; payable on January 31, 2008)"},
         {"published": "2009-01-21", "annual": 0.0, "source": sid[("rel", "Dec08")],
          "note": f"none for 2008: '{t4}'"},
     ]
