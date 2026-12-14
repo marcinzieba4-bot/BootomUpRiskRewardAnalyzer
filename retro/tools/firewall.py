@@ -114,6 +114,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2018-01-01 VMC          # VMC 2014-2017: also a later net earnings guide, later theme readings and a later print's revenue label
     python3 retro/tools/firewall.py 2018-01-01 ETR          # ETR 2014-2017: also a planted reading of every live theme (theme_reads)
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
+    python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
     python3 retro/tools/firewall.py 2022-01-01 ETR          # ETR 2018-2021: also planted EV and CRYPTO readings and a display-only (unused) guide
     python3 retro/tools/firewall.py 2026-11-28 VMC          # VMC 2022-2026: also later readings of the 2022-2023 themes (GENAI, GLP1)
     python3 retro/tools/firewall.py 2026-11-28 ETR          # ETR 2022-2026: also planted GENAI and GLP1 readings and a later print with no merchant price (n/r)
@@ -413,7 +414,8 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "AWK": "staging/retrospective/AWK",
           "ETR": "staging/retrospective/ETR",
           "EIX": "staging/retrospective/EIX",
-          "VMC": "staging/retrospective/VMC"}[TICKER]
+          "VMC": "staging/retrospective/VMC",
+          "C": "staging/retrospective/C"}[TICKER]
 ARCHIVE = os.path.join(ROOT, OUTDIR)
 BUILDER = os.path.join(ROOT, "retro", f"build_{TICKER.lower()}.py")
 # absurd values for every field the builder reads from a print
@@ -595,6 +597,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      eps_note="PLANTED", shares_note="PLANTED", next_print="PLANTED", cash_return_text="PLANTED", note="PLANTED",
                      raw=dict(revenue_m=1, revenue_prior_m=99, revenue_prev_q_m=99, provision_m=99, provision_prior_m=1, expense_m=99,
                               expense_prior_m=1, pretax_m=-99, pretax_prior_m=99, npa_m=99, npa_prior_m=1, loans_m=1, loans_prior_m=99)),
+         "C": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
+                   npa_b=99.0, sales_pct=-60.0, seq_pct=-60.0, credit_cost=99.0, credit_cost_bp=9999.0, pretax_margin=-50.0,
+                   pretax_margin_bp=-9999.0, expense_pct=99.0, expense_gap_pp=99.0, npa_pct=999.0, loans_pct=-99.0, npa_gap_pp=999.0,
+                   eps_q=0.01, eps_q_prior=9.99, diluted_shares_m=1.0, tier1=0.1, sales_note="PLANTED", credit_note="PLANTED",
+                   eps_note="PLANTED", shares_note="PLANTED", next_print="PLANTED", note="PLANTED",
+                   raw=dict(revenue_m=1, revenue_prior_m=99, revenue_prev_q_m=99, provision_m=99, provision_prior_m=1, expense_m=99,
+                            expense_prior_m=1, pretax_m=-99, pretax_prior_m=99, npa_m=99, npa_prior_m=1, loans_m=1, loans_prior_m=99)),
          "WFC": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period_end="PLANTED", sales_b=0.01,
                      npa_b=99.0, sales_pct=-60.0, seq_pct=-60.0, credit_cost=99.0, credit_cost_bp=9999.0, pretax_margin=-50.0,
                      pretax_margin_bp=-9999.0, expense_pct=99.0, expense_gap_pp=99.0, npa_pct=999.0, loans_pct=-99.0, npa_gap_pp=999.0,
@@ -3536,6 +3545,38 @@ try:
                            "margin_note": "PLANTED", "gross_margin": 1.0, "tax_rate": 0.99, "tax_note": "PLANTED", "sales_growth": -60.0,
                            "note": "PLANTED"}
         f["prints"].append(q4)
+    if TICKER == "C":      # (the WFC 2008-2009 block) absurd full-year actuals on the planted print for the year after the latest vintage (or
+                           # Q4 print) before CUTOFF, restating every year's EPS and revenue; a later Q4 print whose full-year actuals exclude
+                           # its own year (a loss); a later restatement of the last print before CUTOFF with absurd figures (a real one public
+                           # before CUTOFF stays); a later vintage excluding a year with planted texts, figures, kind and window start; and
+                           # a later split of the price series' basis is not planted (the builder refuses any split it does not encode)
+        last.pop("restated", None)
+        v0 = max((x for x in f["history_vintages"] if x["published"] < cutoff), key=lambda x: x["published"])
+        y0 = max(int(y) for y in [*v0["eps_normalized"], *v0.get("eps_excluded", {})]) + 1
+        fa = {"fy": y0, "fy_label": "FY99", "eps_normalized": 0.01, "revenue_usd_b": 0.01, "diluted_shares_m": 1.0,
+              "normalization_note": "PLANTED", "op_margin": -99.0, "op_margin_note": "PLANTED", "pretax_margin": -99.0,
+              "pretax_margin_note": "PLANTED", "credit_cost": 99.0, "sales_growth": -99.0, "tax_rate": 0.99, "tax_note": "PLANTED",
+              "restates": {y: 0.01 for y in v0["eps_normalized"]}, "restates_note": "PLANTED",
+              "restates_revenue": {y: 0.01 for y in v0["revenue_usd_b"]}, "restates_revenue_note": "PLANTED"}
+        last["fy_actual"] = fa
+        q4 = copy.deepcopy(last)
+        q4.update(quarter="Q4 2098", fy=2098, q=4, published=later)
+        q4["fy_actual"] = {**fa, "fy": 2098, "fy_label": "FY98", "eps_normalized": None, "excluded_note": "PLANTED"}
+        f["prints"].append(q4)
+        p0 = max((p for p in f["prints"] if p["published"] < cutoff), key=lambda p: p["published"])
+        p0["restated"] = list(p0.get("restated", [])) + [
+            {"published": later, "source": p0["source"], "raw": dict(PLANT["raw"]),
+             **{k: PLANT[k] for k in ("sales_pct", "seq_pct", "credit_cost", "credit_cost_bp", "pretax_margin", "pretax_margin_bp",
+                                      "expense_pct", "expense_gap_pp", "npa_b", "npa_pct", "loans_pct", "npa_gap_pp", "credit_note",
+                                      "sales_b", "eps_q", "sales_note", "eps_note", "note")}, "rows": {}}]
+        if "fy_actual" in p0:
+            p0["restated"][-1]["fy_actual"] = {**p0["fy_actual"], **{k: fa[k] for k in fa if k not in ("fy", "fy_label")}}
+        v["eps_excluded"] = {**v.get("eps_excluded", {}), "2098": "PLANTED"}
+        v.update(normalization="PLANTED", business_line="PLANTED", prev_fy_op_margin=-99.0, prev_fy_op_margin_note="PLANTED",
+                 prev_fy_pretax_margin=-99.0, prev_fy_pretax_margin_note="PLANTED", prev_fy_credit_cost=99.0,
+                 prev_fy_sales_growth=-99.0, tax_rate=0.99, tax_note="PLANTED", groups=[["PLANTED", 1, -99]],
+                 groups_basis="PLANTED", exchange="PLANTED", pe_window_start="1990-01-02", kind="CYCLICAL",
+                 eps_first_excluded={"1990": "PLANTED"}, why="PLANTED (OFFSHORE is scoped to IT services)")
     if TICKER == "VMC":    # a later vintage whose every text and figure the models quote is planted, excluding a year; a later EPS range,
                            # withdrawal and words for every year guided before CUTOFF and for the cutoff's year and the next; a later Q4
                            # print with absurd full-year actuals for the year after the latest vintage; a later split, listing and
