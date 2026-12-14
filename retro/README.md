@@ -56593,6 +56593,11 @@ Controls and checks (before any outcome):
 - **Scans:** `leak_scan.py` 0 hits in 141,102 (model, later token) pairs, the latest print's own token in 258 of 258; `forward_refs.py` 0 in
   57 facts; `selftext.py` 20 misses in 1,049 tokens: 15 derived quarters' total revenues (as in 2008-2021) and 5 the theme name GLP1 in the
   vintages' readings (a method word).
+- **Firewall:** `firewall.py` at the 20 print dates, the five 10-K dates, the two dividend filings that are no print (2024-12-13,
+  2025-12-17), the two theme live dates (2022-11-30, 2023-08-08) and 2026-12-12, 30 cutoffs, run one at a time after the build, validation
+  outputs and this section were committed, before any outcome: 0 files changed and 0 models with planted text at every cutoff (735 to 990
+  dates each, the 2008-2021 dates included), every price cache parsing after each run. The PGR plants now include planted GENAI and GLP1
+  readings.
 
 Seen in the build (method behaviour, not tuned). **RICH 166, CHEAP 64, FAIR 28 of 258 dates** (tiers AVOID 172, BUY 49, WATCHLIST 30,
 ACCUMULATE 7):
