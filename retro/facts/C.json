@@ -870,7 +870,7 @@
     "2008": "2009-03-02"
    },
    "eps_excluded": {
-    "2008": "a loss ($(6.42) diluted from continuing operations, Citigroup Inc. FY2008 10-K (and annual report)): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules)"
+    "2008": "a loss ($(6.42) diluted from continuing operations, source C24): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules)"
    },
    "eps_first_excluded": {},
    "revenue_usd_b": {
@@ -1027,7 +1027,7 @@
     "2008": "2009-10-14"
    },
    "eps_excluded": {
-    "2008": "a loss ($(6.37) diluted from continuing operations, Citigroup Inc. 8-K (Item 8.01) of 2009-10-13: the FY2008 10-K's financial statements with Nikko Cordial Securities in discontinued operations): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules)"
+    "2008": "a loss ($(6.37) diluted from continuing operations, source C27): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules)"
    },
    "eps_first_excluded": {},
    "revenue_usd_b": {
@@ -1582,7 +1582,7 @@
     "eps_normalized": null,
     "revenue_usd_b": 52.793,
     "diluted_shares_m": 5795.1,
-    "normalization_note": "FY08 excluded: a loss ($(4.72) diluted from continuing operations, the Q4 2008 release): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules); the 8-K of 2009-02-27 (Item 2.02): 'Giving effect to these charges, Net Income (Loss) from Continuing Operations for 2008 was $(32.1) billion and Net Income (Loss) was $(27.7) billion, resulting in Diluted Earnings per Share of $(6.42) and $(5.59) respectively.'",
+    "normalization_note": "FY08 excluded: a loss ($(4.72) diluted from continuing operations, the Q4 2008 release): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules)",
     "op_margin": -81.66,
     "op_margin_note": "FY08 income from continuing operations before taxes $(43,113)M / revenues $52,793M (Q4 2008 release)",
     "pretax_margin": -81.66,
@@ -1599,9 +1599,59 @@
      "Income (Loss) from Continuing Operations | 0.98 | 1.21 | 0.42 | (2.03 | )(1) | (1.04 | )(1) | (0.51 | )(1) | (0.71 | )(1) | (2.44 | )(1) | (20 | )% | 0.59 | (4.72 | )(1) | NM",
      "Average Diluted | 4,967.9 | 4,992.9 | 5,010.9 | 5,009.3 | 5,591.1 | 5,800.0 | 5,867.3 | 5,922.0 | 18% | 4,995.3 | 5,795.1"
     ],
-    "excluded_note": "a loss ($(4.72) diluted from continuing operations, the Q4 2008 release): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules); the 8-K of 2009-02-27 (Item 2.02): 'Giving effect to these charges, Net Income (Loss) from Continuing Operations for 2008 was $(32.1) billion and Net Income (Loss) was $(27.7) billion, resulting in Diluted Earnings per Share of $(6.42) and $(5.59) respectively.'"
+    "excluded_note": "a loss ($(4.72) diluted from continuing operations, the Q4 2008 release): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules)"
    },
    "restated": [
+    {
+     "published": "2009-02-27",
+     "source": "C23",
+     "raw": {
+      "revenue_m": 5595.0,
+      "revenue_prior_m": 6419.0,
+      "revenue_prev_q_m": 16680.0,
+      "provision_m": 12695.0,
+      "provision_prior_m": 7661.0,
+      "expense_m": 15348.0,
+      "expense_prior_m": 16100.0,
+      "pretax_m": -22448.0,
+      "pretax_prior_m": -17342.0,
+      "npa_m": 22297.0,
+      "npa_prior_m": 8968.0,
+      "loans_m": 694531.0,
+      "loans_prior_m": 777993.0
+     },
+     "sales_pct": -12.8,
+     "seq_pct": -66.5,
+     "credit_cost": 226.9,
+     "credit_cost_bp": 10755.0,
+     "pretax_margin": -401.22,
+     "pretax_margin_bp": -13104.9,
+     "expense_pct": -4.7,
+     "expense_gap_pp": 8.2,
+     "npa_pct": 148.6,
+     "loans_pct": -10.7,
+     "npa_gap_pp": 159.4,
+     "fy_actual": {
+      "fy": 2008,
+      "fy_label": "FY08",
+      "eps_normalized": null,
+      "revenue_usd_b": 52.793,
+      "diluted_shares_m": 5795.1,
+      "normalization_note": "FY08 excluded: a loss ($(4.72) diluted from continuing operations, the Q4 2008 release): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules); the 8-K of 2009-02-27 (Item 2.02): 'Giving effect to these charges, Net Income (Loss) from Continuing Operations for 2008 was $(32.1) billion and Net Income (Loss) was $(27.7) billion, resulting in Diluted Earnings per Share of $(6.42) and $(5.59) respectively.'",
+      "op_margin": -81.66,
+      "op_margin_note": "FY08 income from continuing operations before taxes $(43,113)M / revenues $52,793M (Q4 2008 release)",
+      "pretax_margin": -81.66,
+      "pretax_margin_note": "FY08 income from continuing operations before taxes $(43,113)M / revenues $52,793M (Q4 2008 release)",
+      "credit_cost": 65.75,
+      "sales_growth": -32.7,
+      "tax_rate": 0.4555,
+      "tax_note": "FY08 income tax benefit $19,639M on pre-tax $(43,113)M",
+      "excluded_note": "a loss ($(4.72) diluted from continuing operations, the Q4 2008 release): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules); the 8-K of 2009-02-27 (Item 2.02): 'Giving effect to these charges, Net Income (Loss) from Continuing Operations for 2008 was $(32.1) billion and Net Income (Loss) was $(27.7) billion, resulting in Diluted Earnings per Share of $(6.42) and $(5.59) respectively.'"
+     },
+     "rows": [
+      "Giving effect to these charges, Net Income (Loss) from Continuing Operations for 2008 was $(32.1) billion and Net Income (Loss) was $(27.7) billion, resulting in Diluted Earnings per Share of $(6.42) and $(5.59) respectively."
+     ]
+    },
     {
      "published": "2009-03-02",
      "source": "C24",
@@ -1638,7 +1688,24 @@
       "Provisions for credit losses and for benefits and claims | 12,695 | 9,067 | 7,100 | 5,852 | 7,661 | 4,867 | 2,579 | 2,810",
       "Income (loss) from continuing operations before income taxes and minority interest | (32,390) | (6,812) | (4,667) | (9,186) | (17,342) | 2,621 | 8,782 | 6,715"
      ],
-     "sales_note": "revenues, net of interest expense $5,595M vs $6,419M a year earlier, $16,680M the quarter before (the FY2008 10-K's selected quarterly financial data, with the goodwill impairment of the 8-K of 2009-02-27)"
+     "sales_note": "revenues, net of interest expense $5,595M vs $6,419M a year earlier, $16,680M the quarter before (the FY2008 10-K's selected quarterly financial data, with the goodwill impairment of the 8-K of 2009-02-27)",
+     "fy_actual": {
+      "fy": 2008,
+      "fy_label": "FY08",
+      "eps_normalized": null,
+      "revenue_usd_b": 52.793,
+      "diluted_shares_m": 5795.1,
+      "normalization_note": "FY08 excluded: a loss ($(4.72) diluted from continuing operations, the Q4 2008 release): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules); the 8-K of 2009-02-27 (Item 2.02): 'Giving effect to these charges, Net Income (Loss) from Continuing Operations for 2008 was $(32.1) billion and Net Income (Loss) was $(27.7) billion, resulting in Diluted Earnings per Share of $(6.42) and $(5.59) respectively.'",
+      "op_margin": -81.66,
+      "op_margin_note": "FY08 income from continuing operations before taxes $(43,113)M / revenues $52,793M (Q4 2008 release)",
+      "pretax_margin": -81.66,
+      "pretax_margin_note": "FY08 income from continuing operations before taxes $(43,113)M / revenues $52,793M (Q4 2008 release)",
+      "credit_cost": 65.75,
+      "sales_growth": -32.7,
+      "tax_rate": 0.4555,
+      "tax_note": "FY08 income tax benefit $19,639M on pre-tax $(43,113)M",
+      "excluded_note": "a loss ($(4.72) diluted from continuing operations, the Q4 2008 release): no P/E, so it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules); the 8-K of 2009-02-27 (Item 2.02): 'Giving effect to these charges, Net Income (Loss) from Continuing Operations for 2008 was $(32.1) billion and Net Income (Loss) was $(27.7) billion, resulting in Diluted Earnings per Share of $(6.42) and $(5.59) respectively.'"
+     }
     }
    ]
   },

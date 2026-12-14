@@ -21,6 +21,7 @@ assets page, each by quarter). Later ranges extend this script with a sibling (g
 TRGP and WFC pattern): every helper here is importable once the module-level run is guarded by the --filings argument.
 """
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -566,7 +567,7 @@ def vintage(k):
            f"{DUR}")
     excluded = {}
     if eps[str(y)] < 0:                  # a loss year: reported, but out of the EPS history (the F, MU and CRM loss rule)
-        excluded[str(y)] = (f"a loss ({ep(eps[str(y)])} diluted from continuing operations, {SRC[eps_src[str(y)]]['title']}): no P/E, so "
+        excluded[str(y)] = (f"a loss ({ep(eps[str(y)])} diluted from continuing operations, source {eps_src[str(y)]}): no P/E, so "
                             "it is excluded as the latest year, its days out of the P/E window (the NKE FY2018 and XOM FY2020 rules)")
         eps.pop(str(y))
     rev_prev = latest("rev", [y - 1], by)[1][1][y - 1]
@@ -784,9 +785,19 @@ rs = dict(published=SRC[S["K08"]]["published"], source=S["K08"], raw=raw10, **de
           sales_note=(f"revenues, net of interest expense ${raw10['revenue_m']:,.0f}M vs ${raw10['revenue_prior_m']:,.0f}M a year earlier, "
                       f"${raw10['revenue_prev_q_m']:,.0f}M the quarter before (the FY2008 10-K's selected quarterly financial data, with the "
                       "goodwill impairment of the 8-K of 2009-02-27)"))
-p08["restated"] = [rs]
-p08["fy_actual"]["excluded_note"] += f"; the 8-K of 2009-02-27 (Item 2.02): '{GWQ}'"
-p08["fy_actual"]["normalization_note"] = f"FY08 excluded: {p08['fy_actual']['excluded_note']}"
+# the 8-K of 2009-02-27 (Item 2.02, during the session) restates the year's loss from its own date (the year stays excluded; its note
+# quotes the 8-K): a restatement with the release's quarter lines unchanged, then the 10-K's quarter lines with the same year (the first
+# draft appended the 8-K's words to the release's own note, a later filing's words on earlier dates; retro_tool run refused the six
+# dates from 2009-01-16 to 2009-02-20 before any outcome)
+fa8 = copy.deepcopy(p08["fy_actual"])
+fa8.pop("rows", None)
+fa8["excluded_note"] += f"; the 8-K of 2009-02-27 (Item 2.02): '{GWQ}'"
+fa8["normalization_note"] = f"FY08 excluded: {fa8['excluded_note']}"
+der8 = {k: p08[k] for k in ("sales_pct", "seq_pct", "credit_cost", "credit_cost_bp", "pretax_margin", "pretax_margin_bp", "expense_pct",
+                            "expense_gap_pp", "npa_pct", "loans_pct", "npa_gap_pp")}
+rs0 = dict(published=SRC[S["GW8K"]]["published"], source=S["GW8K"], raw=dict(p08["raw"]), **der8, fy_actual=fa8, rows=[GWQ])
+rs["fy_actual"] = fa8
+p08["restated"] = [rs0, rs]
 
 # ── dividends: the latest declared quarterly rate, each from the first filing that states it ─────────────────────────────
 D0 = quote(F["K06"], "The Board of Directors increased the quarterly common dividend by 11% during 2006 and by an additional 10% in January "
