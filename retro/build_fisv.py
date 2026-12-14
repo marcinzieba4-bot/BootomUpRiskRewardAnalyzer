@@ -59,6 +59,15 @@ voids every earlier field for the year; 'at least' revenue words are one-sided b
 segment's competitors ('offshore.infosys'), OFFSHORE is company-acknowledged with a factor pair netting to zero (the IBM and ACN
 encoding).
 
+2022-2026 (retro/README.md, "FISV 2022-2026"): the same rules on five more vintages (the FY2021-FY2025 10-Ks, Item 6 reserved, so three
+statement years each, the earlier years carried) and twenty more prints; the company's organic measure is renamed 'organic revenue
+growth' (formerly internal revenue growth), each label naming it so; a range with a negative end is quoted in parentheses ('(1%) to
+0%'); Nasdaq: FISV to 2023-06-06, NYSE: FI from 2023-06-07 and Nasdaq: FISV from 2025-11-11 ('listings', each 8-K's Item 3.01); from
+the FY2021 10-K, which names no offshore competitor, OFFSHORE is no longer acknowledged; GENAI (from 2022-11-30) is read as in scope and
+not acknowledged (the vintage's 'genai' reading, label only) and GLP1 as out of scope; from the FY2025 10-K, which names stablecoins and
+cryptocurrencies among the payment options gaining use and Fiserv's own FIUSD stablecoin ('crypto'), CRYPTO is company-acknowledged
+with a factor pair netting to zero (the V, MA and PYPL encoding).
+
 Output goes to staging/retrospective/FISV until the series is added to the archive (--out archive/retrospective/FISV).
 
 Usage
@@ -106,8 +115,8 @@ ADJ_KEYS = {"fy", "published", "source", "doc", "eps_adj", "quote", "adj_why"}
 REV_KEYS = {"fy", "published", "source", "doc", "kind", "quarter", "rev_growth", "quote", "basis"}
 WORDS_KEYS = {"fy", "published", "source", "about", "quote"}
 RESTATE_KEYS = {"published", "source", "doc", "eps", "revenue_usd_b", "diluted_shares_m", "why", "rows"}
-THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")   # (FISV 2014-2017, 2018-2021) each needs the vintage
-# 10-K's reading ('theme_notes')
+THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO", "GENAI", "GLP1")   # (FISV 2014-2017, 2018-2021,
+# 2022-2026) each needs the vintage 10-K's reading ('theme_notes')
 # Yahoo's factors: the three-for-two splits of 1991-1993, 1998, 1999 and 2001 ('splits' records) and the two-for-one splits of
 # 2013-12-17 and 2018-03-20 (both 'splits' records marked per_share_restated from the 2010-2013 and 2018-2021 batches; a factor with no
 # record is refused on and after its date)
@@ -306,7 +315,9 @@ def build(as_of, facts, raw, spx, engine, out):
     for g in [g for g in facts["rev_guides"] if g["published"] <= as_of]:
         assert set(g) == REV_KEYS and g["kind"] in ("fy", "next_q"), (g["doc"], "a revenue guide with no encoding yet")
         assert (g["kind"] == "next_q") == (g["quarter"] is not None), (g["doc"], "a next-quarter guide names its quarter")
-        assert all(f"{x:g}" in g["quote"] for x in g["rev_growth"]), (g["doc"], "the range is the quotation's")
+        # (FISV 2022-2026) a negative end is quoted in parentheses: '(1%) to 0%'
+        assert all(f"{x:g}" in g["quote"] or (x < 0 and f"({-x:g}%)" in g["quote"]) for x in g["rev_growth"]), \
+            (g["doc"], "the range is the quotation's")
     for w in [w for w in facts["guide_words"] if w["published"] <= as_of]:
         assert set(w) == WORDS_KEYS and w["about"] in ("eps", "revenue"), (w, "words with no encoding yet")
     for w in [w for w in facts["withdrawals"] if w["published"] <= as_of]:      # (FISV 2018-2021) the Q1 2020 release's withdrawal
@@ -416,6 +427,7 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── forward revenue growth: the next quarter's internal growth guide, else the fiscal year's, else the latest quarter's ──
     rgs = [g for g in facts["rev_guides"] if g["published"] <= as_of]
+    org = "'organic revenue growth'" in latest["internal_scope"]          # (FISV 2022-2026) the measure renamed organic revenue growth
     nqg = [g for g in rgs if g["kind"] == "next_q" and g["quarter"] == next_q]
     fyg = [g for g in rgs if g["kind"] == "fy" and g["fy"] == cur_fy and g["published"] > cut]
     rwords = [w for w in facts["guide_words"] if cut < w["published"] <= as_of and w["fy"] == cur_fy and w["about"] == "revenue"]
@@ -429,6 +441,8 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd = list(rg["rev_growth"])
         adj_w = "adjusted " if rg["basis"].startswith("adjusted") else ""    # (2014-2017) the measure's own name from the Q4 2014 outlook
         fwd_label, fwd_short, fwd_period = (f"{fy_now} {adj_w}internal revenue growth guide", f"{fy_now} internal growth guide", fy_now)
+        if rg["basis"].startswith("organic"):                                # (2022-2026) renamed organic revenue growth
+            fwd_label, fwd_short = f"{fy_now} organic revenue growth guide", f"{fy_now} organic growth guide"
         guide_ids.append(rg["source"])
     else:
         rg = None
@@ -437,14 +451,17 @@ def build(as_of, facts, raw, spx, engine, out):
         fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide in numbers{' (withdrawn)' if wd else ''}, {latest['quarter']} "
                                             f"{adj_l}internal revenue growth as stated", f"{latest['quarter'][:2]} internal growth",
                                             latest["quarter"])
+        if org:                                                              # (2022-2026) renamed organic revenue growth
+            fwd_label = fwd_label.replace(f"{adj_l}internal revenue growth", "organic revenue growth")
+            fwd_short = f"{latest['quarter'][:2]} organic growth"
     rw_after = [w for w in rwords if not rg or w["published"] > rg["published"]]
     if rw_after:
         guide_ids.append(rw_after[-1]["source"])
     fyg_txt = (f"the {fyg[-1]['doc']}'s {pct_txt(*fyg[-1]['rev_growth'])} for {fy_now}" if fyg else "")
     guide_text = (f"{fy_now}: revenue growth "
                   + (f"{pct_txt(*rg['rev_growth'])} ({rg['basis']}) from the {rg['doc']}: '{rg['quote']}'" if rg else
-                     f"{'withdrawn' if wd else 'in words only'}, so BASE takes {latest['quarter']}'s {adj_l}internal revenue "
-                     "growth as stated "
+                     f"{'withdrawn' if wd else 'in words only'}, so BASE takes {latest['quarter']}'s "
+                     f"{'organic' if org else adj_l + 'internal'} revenue growth as stated "
                      f"({latest['internal_pct']:+g}%, {latest['internal_scope']})")
                   + (f" (the fiscal year: {fyg_txt})" if nqg and fyg else "")
                   + (f"; revenue words: '{rw_after[-1]['quote']}' (the last range stands)" if rw_after and rg else
@@ -530,6 +547,24 @@ def build(as_of, facts, raw, spx, engine, out):
                                  "databases and data-center outsourcing, which covers Fiserv's account and transaction processing hosted "
                                  f"in its own data centers for financial institutions; {h['cloud']['absent']}. No dated evidence shows the "
                                  "market pricing cloud substitution for Fiserv.")})
+    # (FISV 2022-2026) GENAI, live from 2022-11-30 and scoped to IT services and BPO hours: in scope for Fiserv's outsourced processing,
+    # not acknowledged (the vintage's 'genai' reading: AI as Fiserv's own tool and a pace of change, never a substitute), no factor
+    if "GENAI" in lk:
+        assert "genai" in h, (as_of, "the vintage in force needs its GENAI reading")
+        watch.append({"theme": "GENAI", "status": "live, in scope; not company-acknowledged; no market read",
+                      "reason": ("Live from 2022-11-30 and scoped to generative AI substituting software seats, IT services and BPO hours, "
+                                 "which covers Fiserv's outsourced account and transaction processing for financial institutions; "
+                                 f"{h['genai']['absent']}. No dated evidence shows the market pricing AI substitution for Fiserv.")})
+    # (FISV 2022-2026) CRYPTO: from the FY2025 10-K, which names stablecoins and cryptocurrencies among the payment options gaining use
+    # and Fiserv's own FIUSD stablecoin, on the watch list, company-acknowledged, with a factor pair that nets to zero (the V, MA and PYPL
+    # encoding); before, in scope but off the watch list (the vintage's theme_notes, text only)
+    crypto = h.get("crypto") if "CRYPTO" in lk else None
+    if crypto:
+        watch.append({"theme": "CRYPTO", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live from 2020-10-21 and scoped to crypto disintermediating payments networks and banks, which covers "
+                                 f"Fiserv's payments processing and debit networks. Fiserv's own {vint_10k} 10-K says '{crypto['quote']}' "
+                                 f"It names a stablecoin offering of its own: '{crypto['own_quote']}' Re-file as DISRUPTION_EXPOSED "
+                                 "(CRYPTO) only if dated evidence shows the market pricing crypto disintermediation of Fiserv specifically.")})
     if "infosys" in off:
         factors = [("Own delivery: Fiserv runs operations in India itself (its 10-K's Rupee hedge)", 0.2, 0.1),
                    ("Infosys Ltd. among the vendors of transaction processing to financial institutions it competes with", -0.2, 0.1)]
@@ -542,9 +577,20 @@ def build(as_of, facts, raw, spx, engine, out):
         sig_name, trigger = "Offshore: in scope, not acknowledged", "The 10-K names offshore competitors and pricing pressure"
         theme_summary = ("offshore delivery is live and in scope for Fiserv's outsourcing, but its 10-K names no offshore competitor; no "
                          "dated evidence")
+    if crypto:
+        factors += [(f"Crypto: Fiserv's own FIUSD stablecoin ({vint_10k} 10-K)", 0.2, 0.1),
+                    (f"Crypto ({vint_10k} 10-K): stablecoins and cryptocurrencies among the payment options gaining use", -0.2, 0.1)]
+        if "infosys" not in off:
+            sig_name, trigger = ("Crypto: net effect on payments",
+                                 "Payments move to stablecoin and crypto rails that bypass Fiserv's networks faster than FIUSD links them")
     if cloud_live:
-        theme_summary += ("; public cloud is live and in scope for its hosted processing, but its 10-K does not mention cloud; no dated "
-                          "evidence")
+        theme_summary += ("; public cloud is live and in scope for its hosted processing, but its 10-K "
+                          + ("names cloud only as its own offering" if "genai" in h else "does not mention cloud")
+                          + "; no dated evidence")
+    if "GENAI" in lk:
+        theme_summary += "; generative AI is live and in scope for its outsourced processing, but its 10-K names AI only as its own tool and a pace of change; no dated evidence"
+    if crypto:
+        theme_summary += "; crypto is live and company-acknowledged (its 10-K names stablecoins and its own FIUSD); no dated evidence"
     stage = "company-acknowledged" if "infosys" in off else "in scope"
     key_tail = ("Account processing is contracted for years at a time; the bear needs bank\n"
                 "  failures and lending volumes to reach the recurring base as well.")
@@ -586,7 +632,8 @@ def build(as_of, facts, raw, spx, engine, out):
     activity = f"Activity: {latest['sales_note']}; {latest['seg_note']}; {latest['margin_note']}; EPS {latest['eps_note']}"
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year's total revenues"
-    franchise_q = (f"{latest['quarter'].split()[0]} processing and services revenues {latest['ps_pct']:+.1f}%, adjusted internal growth "
+    franchise_q = (f"{latest['quarter'].split()[0]} processing and services revenues {latest['ps_pct']:+.1f}%, "
+                   f"{'organic' if org else 'adjusted internal'} growth "
                    f"{latest['internal_pct']:+g}% as stated, operating margin {latest['opm']:.2f}% ({latest['opm_bp']:+.0f}bp)")
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     LATEST = {k: latest.get(k) for k in latest_keys}
