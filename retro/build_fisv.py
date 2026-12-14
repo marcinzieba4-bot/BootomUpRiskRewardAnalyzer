@@ -49,6 +49,16 @@ the split, and the basis checks concern only the unmarked splits), sixteen more 
 no discontinued operations) with their adjusted ranges (display only) and internal growth guides (points included); ECOMMERCE,
 STREAMING and ENERGY_TRANSITION, live from 2015, are read on each 10-K's own words ('theme_notes') and are out of scope (text only).
 
+2018-2021 (retro/README.md, "FISV 2018-2021"): the same rules on four more vintages (the FY2017-FY2020 10-Ks) and sixteen more prints;
+the two-for-one split effective 2018-03-20 is a second 'splits' record marked per_share_restated (on_basis applies both, each figure by
+its own date); First Data (from 2019-07-29) in the figures as published; a year-ago EPS of $0.00 (Q2 2020, printed '—') gives no EPS
+growth (None, n/m: the F rule; the engine scores it BASE); the preliminary-results 8-K of 2019-01-16's GAAP range for 2018, the year just
+ended, is an EPS guide with its own reading ('how'); the Q1 2020 release's withdrawal of the 2020 outlook ('withdrawals', new for FISV)
+voids every earlier field for the year; 'at least' revenue words are one-sided bounds, no field; EV (from 2020-01-01) and CRYPTO (from
+2020-10-21) are read on each 10-K's words ('theme_notes'); from the FY2017 10-K, which names Infosys Ltd. among the Financial
+segment's competitors ('offshore.infosys'), OFFSHORE is company-acknowledged with a factor pair netting to zero (the IBM and ACN
+encoding).
+
 Output goes to staging/retrospective/FISV until the series is added to the archive (--out archive/retrospective/FISV).
 
 Usage
@@ -90,13 +100,17 @@ RAW_KEYS = {"ps_m", "ps_prior_m", "rev_m", "rev_prior_m", "oi_m", "oi_prior_m", 
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps", "revenue_usd_b", "diluted_shares_m", "margin", "margin_note", "pretax_margin", "tax_rate",
                   "tax_note", "sales_growth", "ps_growth", "note", "prior"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "kind", "eps_guide", "quote", "basis"}
+GUIDE_OPT = {"how"}                  # (FISV 2018-2021) the reading of a range that is not the 2007 kind
+WITHDRAW_KEYS = {"fy", "published", "source", "doc", "quote"}
 ADJ_KEYS = {"fy", "published", "source", "doc", "eps_adj", "quote", "adj_why"}
 REV_KEYS = {"fy", "published", "source", "doc", "kind", "quarter", "rev_growth", "quote", "basis"}
 WORDS_KEYS = {"fy", "published", "source", "about", "quote"}
 RESTATE_KEYS = {"published", "source", "doc", "eps", "revenue_usd_b", "diluted_shares_m", "why", "rows"}
-THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")   # (FISV 2014-2017) each needs the vintage 10-K's reading ('theme_notes')
+THEMES_READ = ("ECOMMERCE", "STREAMING", "ENERGY_TRANSITION", "EV", "CRYPTO")   # (FISV 2014-2017, 2018-2021) each needs the vintage
+# 10-K's reading ('theme_notes')
 # Yahoo's factors: the three-for-two splits of 1991-1993, 1998, 1999 and 2001 ('splits' records) and the two-for-one splits of
-# 2013-12-17 and 2018-03-20 (unencoded: the builder refuses a date on or after them)
+# 2013-12-17 and 2018-03-20 (both 'splits' records marked per_share_restated from the 2010-2013 and 2018-2021 batches; a factor with no
+# record is refused on and after its date)
 YAHOO_FACTORS = {"1991-07-02": 1.5, "1992-06-01": 1.5, "1993-05-03": 1.5, "1998-06-01": 1.5, "1999-05-03": 1.5, "2001-09-04": 1.5,
                  "2013-12-17": 2.0, "2018-03-20": 2.0}
 
@@ -151,12 +165,13 @@ def check_print(p):
     mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
     want = {"sales_b": round(r["rev_m"] / 1000, 4), "sales_pct": g(r["rev_prior_m"], r["rev_m"]), "ps_pct": g(r["ps_prior_m"], r["ps_m"]),
             "internal_pct": r["internal_pct"],
-            "eps_pct": round((r["eps_q"] - r["eps_q_prior"]) / abs(r["eps_q_prior"]) * 100 + 0.0, 1),
+            # (FISV 2018-2021) a year-ago EPS of $0.00 gives no growth rate: None (n/m, the F rule)
+            "eps_pct": (None if r["eps_q_prior"] == 0 else round((r["eps_q"] - r["eps_q_prior"]) / abs(r["eps_q_prior"]) * 100 + 0.0, 1)),
             "opm": mg(r["oi_m"], r["rev_m"]), "opm_bp": round((mg(r["oi_m"], r["rev_m"]) - mg(r["oi_prior_m"], r["rev_prior_m"])) * 100, 1),
             "ptm": mg(r["pti_m"], r["rev_m"]), "ptm_bp": round((mg(r["pti_m"], r["rev_m"]) - mg(r["pti_prior_m"], r["rev_prior_m"])) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "diluted_shares_m": round(r["dil_sh_m"], 3)}
     for k, v in want.items():
-        assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
+        assert p[k] == v or (v is not None and p[k] is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
     a = p.get("fy_actual")
     if a:
         assert set(a) == FY_ACTUAL_KEYS and p["q"] == 4 and a["fy"] == p["fy"], (p["quarter"], "full-year actuals")
@@ -282,7 +297,7 @@ def build(as_of, facts, raw, spx, engine, out):
             else:
                 assert y not in v.get("shares_published_m", {}), (y, "a share count restated with no split after it")
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
+        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPT, (g["doc"], "a guide field with no encoding yet; decide one first")
         assert g["kind"] == "range" and g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide kind with no encoding yet")
         assert all(f"{x:.2f}" in g["quote"] for x in g["eps_guide"]), (g["doc"], "the range is the quotation's")
     for g in [g for g in facts["adj_eps_guides"] if g["published"] <= as_of]:
@@ -294,7 +309,8 @@ def build(as_of, facts, raw, spx, engine, out):
         assert all(f"{x:g}" in g["quote"] for x in g["rev_growth"]), (g["doc"], "the range is the quotation's")
     for w in [w for w in facts["guide_words"] if w["published"] <= as_of]:
         assert set(w) == WORDS_KEYS and w["about"] in ("eps", "revenue"), (w, "words with no encoding yet")
-    assert not [w for w in facts["withdrawals"] if w["published"] <= as_of], "a withdrawal needs its encoding first"
+    for w in [w for w in facts["withdrawals"] if w["published"] <= as_of]:      # (FISV 2018-2021) the Q1 2020 release's withdrawal
+        assert set(w) == WITHDRAW_KEYS, (w["doc"], "a withdrawal field with no encoding yet")
     assert not [g for g in facts["bound_guides"] if g["published"] <= as_of], "a one-sided bound needs its encoding first"
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -306,6 +322,7 @@ def build(as_of, facts, raw, spx, engine, out):
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     h = copy.deepcopy(vintages[-1])                    # latest annual history public on AS_OF
+    vint_10k = f"FY{int(max(vintages[-1]['eps_normalized']))}"     # the vintage's own 10-K (its theme words)
     reported = lambda h: {int(k) for k in h["eps_normalized"]}
     # a Q4 print's full-year actuals extend the annual history from its release until the year's 10-K (the ACN rollover rule)
     fy_ids = []
@@ -367,16 +384,20 @@ def build(as_of, facts, raw, spx, engine, out):
     next_q = f"Q{nq % 4 + 1} {latest['fy'] + (1 if nq == 4 else 0)}"
 
     # ── current-FY EPS: the latest range for the year that excludes only one-offs (midpoint), else the last full year's GAAP EPS ──
-    egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    adj = [g for g in facts["adj_eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
-    words = [w for w in facts["guide_words"] if w["published"] <= as_of and w["fy"] == cur_fy and w["about"] == "eps"
+    # (FISV 2018-2021) a withdrawal of the year's outlook voids every earlier field for that year (the SPGI, UNH and MMM encoding)
+    wd = [w for w in facts["withdrawals"] if w["published"] <= as_of and w["fy"] == cur_fy]
+    cut = wd[-1]["published"] if wd else ""
+    egs = [g for g in facts["eps_guides"] if cut < g["published"] <= as_of and g["fy"] == cur_fy]
+    adj = [g for g in facts["adj_eps_guides"] if cut < g["published"] <= as_of and g["fy"] == cur_fy]
+    words = [w for w in facts["guide_words"] if cut < w["published"] <= as_of and w["fy"] == cur_fy and w["about"] == "eps"
              and (not egs or w["published"] > egs[-1]["published"])]
-    guide_ids = []
+    guide_ids = [wd[-1]["source"]] if wd else []
     if egs:
         eg = egs[-1]
         lo, hi = eg["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
-        how = f"the {eg['doc']}'s ${money(lo)}-{money(hi)}, midpoint, a range excluding only a one-off (the ACN rule)"
+        how = (f"the {eg['doc']}'s ${money(lo)}-{money(hi)}, midpoint, "
+               + (eg["how"] if "how" in eg else "a range excluding only a one-off (the ACN rule)"))
         eps_label = f"{fy_e}: EPS guide from continuing operations, {how} = ${money(eps_now)}"
         guide_ids.append(eg["source"])
     else:
@@ -396,8 +417,8 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── forward revenue growth: the next quarter's internal growth guide, else the fiscal year's, else the latest quarter's ──
     rgs = [g for g in facts["rev_guides"] if g["published"] <= as_of]
     nqg = [g for g in rgs if g["kind"] == "next_q" and g["quarter"] == next_q]
-    fyg = [g for g in rgs if g["kind"] == "fy" and g["fy"] == cur_fy]
-    rwords = [w for w in facts["guide_words"] if w["published"] <= as_of and w["fy"] == cur_fy and w["about"] == "revenue"]
+    fyg = [g for g in rgs if g["kind"] == "fy" and g["fy"] == cur_fy and g["published"] > cut]
+    rwords = [w for w in facts["guide_words"] if cut < w["published"] <= as_of and w["fy"] == cur_fy and w["about"] == "revenue"]
     if nqg:
         rg = nqg[-1]
         fwd = list(rg["rev_growth"])
@@ -412,19 +433,24 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         rg = None
         fwd = [latest["internal_pct"]] * 2
-        fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide in numbers, {latest['quarter']} adjusted internal revenue growth "
-                                            "as stated", f"{latest['quarter'][:2]} internal growth", latest["quarter"])
+        adj_l = "" if "'internal revenue growth'" in latest["internal_scope"] else "adjusted "   # (2018-2021) the measure's own name
+        fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide in numbers{' (withdrawn)' if wd else ''}, {latest['quarter']} "
+                                            f"{adj_l}internal revenue growth as stated", f"{latest['quarter'][:2]} internal growth",
+                                            latest["quarter"])
     rw_after = [w for w in rwords if not rg or w["published"] > rg["published"]]
     if rw_after:
         guide_ids.append(rw_after[-1]["source"])
     fyg_txt = (f"the {fyg[-1]['doc']}'s {pct_txt(*fyg[-1]['rev_growth'])} for {fy_now}" if fyg else "")
     guide_text = (f"{fy_now}: revenue growth "
                   + (f"{pct_txt(*rg['rev_growth'])} ({rg['basis']}) from the {rg['doc']}: '{rg['quote']}'" if rg else
-                     f"in words only, so BASE takes {latest['quarter']}'s adjusted internal revenue growth as stated "
-                     f"({latest['internal_pct']:+.0f}%, {latest['internal_scope']})")
+                     f"{'withdrawn' if wd else 'in words only'}, so BASE takes {latest['quarter']}'s {adj_l}internal revenue "
+                     "growth as stated "
+                     f"({latest['internal_pct']:+g}%, {latest['internal_scope']})")
                   + (f" (the fiscal year: {fyg_txt})" if nqg and fyg else "")
                   + (f"; revenue words: '{rw_after[-1]['quote']}' (the last range stands)" if rw_after and rg else
                      f"; revenue words: '{rw_after[-1]['quote']}'" if rw_after else "")
+                  + (" (a one-sided bound, no field)" if rw_after and "at least" in rw_after[-1]["quote"] else "")
+                  + (f"; the {wd[-1]['doc']} withdrew the outlook for the year: '{wd[-1]['quote']}'" if wd else "")
                   + "; " + (f"EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}' ({eg['basis']})" if eg else
                             f"no EPS range that excludes only one-offs (FY{last_fy % 100:02d}'s GAAP ${money(eps_now)} stands)")
                   + (f"; words: '{words[-1]['quote']}'" if words else "")
@@ -484,10 +510,19 @@ def build(as_of, facts, raw, spx, engine, out):
     off = h["offshore"]
     why = (h["why"] + "; live themes: " + "; ".join(f"{k} (from {lf}), scoped to '{sc}'" for lf, k, sc in live)
            + "".join(f"; {k}: {h['theme_notes'][k]}" for k in THEMES_READ if k in lk))
-    watch = [{"theme": "OFFSHORE", "status": "live, in scope; not company-acknowledged; no market read",
-              "reason": (f"Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers "
-                         f"Fiserv's outsourced account and transaction processing for financial institutions; {off['absent']}. No dated "
-                         "evidence shows the market pricing offshore substitution for Fiserv.")}]
+    if "infosys" in off:     # (FISV 2018-2021) the 10-K names Infosys Ltd. among its competitors (the IBM and ACN encoding)
+        watch = [{"theme": "OFFSHORE", "status": "live, company-acknowledged; no market read",
+                  "reason": (f"Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers "
+                             f"Fiserv's outsourced account and transaction processing for financial institutions. Fiserv's own {vint_10k} "
+                             f"10-K names Infosys Ltd., an India-based IT services company, among the vendors it competes with: "
+                             f"'{off['infosys']}' Fiserv runs operations in India itself: '{off['own_delivery']}' Re-file as "
+                             "DISRUPTION_EXPOSED (OFFSHORE) only if dated evidence shows the market pricing offshore substitution for Fiserv "
+                             "specifically.")}]
+    else:
+        watch = [{"theme": "OFFSHORE", "status": "live, in scope; not company-acknowledged; no market read",
+                  "reason": (f"Live from 2004-11-05 and scoped to Western consulting, systems integration and outsourcing, which covers "
+                             f"Fiserv's outsourced account and transaction processing for financial institutions; {off['absent']}. No dated "
+                             "evidence shows the market pricing offshore substitution for Fiserv.")}]
     if cloud_live:    # (FISV 2010-2013) CLOUD: in scope for Fiserv's hosted processing, not acknowledged (the IBM FY2011 encoding)
         assert "cloud" in h, (as_of, "the vintage in force needs its cloud reading")
         watch.append({"theme": "CLOUD", "status": "live, in scope; not company-acknowledged; no market read",
@@ -495,14 +530,22 @@ def build(as_of, facts, raw, spx, engine, out):
                                  "databases and data-center outsourcing, which covers Fiserv's account and transaction processing hosted "
                                  f"in its own data centers for financial institutions; {h['cloud']['absent']}. No dated evidence shows the "
                                  "market pricing cloud substitution for Fiserv.")})
-    factors = []
-    sig_name, trigger = "Offshore: in scope, not acknowledged", "The 10-K names offshore competitors and pricing pressure"
-    theme_summary = ("offshore delivery is live and in scope for Fiserv's outsourcing, but its 10-K names no offshore competitor; no "
-                     "dated evidence")
+    if "infosys" in off:
+        factors = [("Own delivery: Fiserv runs operations in India itself (its 10-K's Rupee hedge)", 0.2, 0.1),
+                   ("Infosys Ltd. among the vendors of transaction processing to financial institutions it competes with", -0.2, 0.1)]
+        sig_name, trigger = ("Offshore: net effect on processing",
+                             "India-based vendors take account-processing share faster than Fiserv's own delivery")
+        theme_summary = ("offshore competition is live and company-acknowledged (its 10-K names Infosys Ltd. among its competitors); no "
+                         "dated evidence ties the multiple to it")
+    else:
+        factors = []
+        sig_name, trigger = "Offshore: in scope, not acknowledged", "The 10-K names offshore competitors and pricing pressure"
+        theme_summary = ("offshore delivery is live and in scope for Fiserv's outsourcing, but its 10-K names no offshore competitor; no "
+                         "dated evidence")
     if cloud_live:
         theme_summary += ("; public cloud is live and in scope for its hosted processing, but its 10-K does not mention cloud; no dated "
                           "evidence")
-    stage = "in scope"
+    stage = "company-acknowledged" if "infosys" in off else "in scope"
     key_tail = ("Account processing is contracted for years at a time; the bear needs bank\n"
                 "  failures and lending volumes to reach the recurring base as well.")
     kind, pit_risk = h["kind"], 2
@@ -544,7 +587,7 @@ def build(as_of, facts, raw, spx, engine, out):
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year's total revenues"
     franchise_q = (f"{latest['quarter'].split()[0]} processing and services revenues {latest['ps_pct']:+.1f}%, adjusted internal growth "
-                   f"{latest['internal_pct']:+.0f}% as stated, operating margin {latest['opm']:.2f}% ({latest['opm_bp']:+.0f}bp)")
+                   f"{latest['internal_pct']:+g}% as stated, operating margin {latest['opm']:.2f}% ({latest['opm_bp']:+.0f}bp)")
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     LATEST = {k: latest.get(k) for k in latest_keys}
     R = repr
