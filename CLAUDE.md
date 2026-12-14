@@ -2785,5 +2785,25 @@ touching either directory.
   data centers a demand source; `theme_notes`, text only); no anachronism added; CHEAP 205, FAIR 26, RICH 25 of 256 dates; the signals
   at BEAR move 128 classes, a five-year window 30; built in a new session without opening the 2008-2021 outcomes or findings
   (retro/README.md, "VMC 2022-2026").
+  MA (MasterCard Incorporated, NYSE: MA, CIK 1141391), the seventy-third ticker, sits in `staging/retrospective/MA` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the V machinery (`build_ma.py`,
+  `ma_engine.py.tmpl`, `retro/generators/ma/`) with a calendar fiscal year; prices as traded (Yahoo's 2014-01-22 ten-for-one split undone,
+  the builder refusing any split fact until encoded); EPS is diluted EPS on the shares as reclassified at the 2006 IPO, each year from the
+  latest filing that reports it, at the company's figure excluding the special items it lists where a filing prints it (the ACN rule:
+  FY2005 $2.35, FY2006 $3.37 without the $395M stock donation to the MasterCard Foundation, FY2007 $7.58, FY2008 $9.45 without the
+  American Express and Discover settlements; GAAP $1.98, $0.37, $8.00, $(1.95)), GAAP for FY2004 ($1.76); the litigation settlements,
+  recorded every year from 2003, read as one-offs as the releases list them (GAAP throughout moves 35 classes, the batch's largest EPS
+  call); FY2003 ($(2.90), the U.S. merchant lawsuit) is a loss and takes the years before it, so the history starts with FY2004 (the MU
+  rule); the P/E window runs from the 2006-05-25 listing (the AVGO and V rule); no filing guides revenue, EPS or a margin in numbers (the
+  presentations' 'thoughts' are words, the 12-15% revenue and 20-30% net income growth objectives multi-year, display only: read as BASE
+  they move 23 classes), so the last full year's EPS stands and BASE is the latest quarter's net revenue growth plus the buyback; the
+  operating margin and expense signal leave out the special items, as each release's reconciliation does; signals V's set (net revenue
+  growth, the net-to-gross share with gross revenues from each 10-Q and the Q4 presentations, `gross_published`, the expense gap, the
+  receivables gap, the operating margin) with MasterCard's rule-T thresholds over 1999-2006; DURABLE (no 10-K says cyclical), no live
+  theme; dividend $0.15 a quarter; MasterPass, DataCash, Access Prepaid, Mastercard Send and Vocalink join the anachronism list; RICH 11,
+  FAIR 49, CHEAP 45 of 105 dates (CHEAP on all 43 from 2008-09-26 to 2009-07-17), BUY 97; the signals at BEAR move 82 classes; verbatim
+  212/212, controls 12/12 (0 earlier changes), leak scan 0, self-text 0 misses, firewall 0 changes at 10 cutoffs; any MA profile in
+  `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` and the live `ma_signal_model.py` are 2026 analyses,
+  never inputs; the PGR, C, FISV and KKR batches are separate (retro/README.md, "MA").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
