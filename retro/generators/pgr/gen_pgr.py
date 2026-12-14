@@ -602,8 +602,8 @@ def main():
          "note": f"none for 2008: '{t4}'"},
     ]
     specials = [{"published": "2007-06-14", "amount": 2.0, "source": sid[("8-K", "2007-06-14")], "quote": t5,
-                 "note": "the $2.00 extraordinary cash dividend of the 2007 recapitalization (paid 2007-09-14; Yahoo ex-date 2007-08-29, booked "
-                         "as a dividend, no price factor): a one-time return of capital, not a rate (the LYB and NEM rule); text only"}]
+                 "note": "the $2.00 extraordinary cash dividend of the 2007 recapitalization (Yahoo's series books it as a dividend, no price "
+                         "factor): a one-time return of capital, not a rate (the LYB and NEM rule); text only"}]
 
     # ── splits: Yahoo's 3:1 of 2002-04-23 and 4:1 of 2006-05-19, both inside the 10-year P/E window ──
     sp1 = K13[2002].find(r"[^.]*3-for-1 stock split[^.]*\.")
