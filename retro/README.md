@@ -56089,6 +56089,135 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/PGR/FINDINGS.md`: hypotheses, never inputs.
 
+### PGR 2010-2013: four more vintages, the FY2012 revenue revision, special dividends as text, CLOUD read on the 10-Ks' words
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for PGR, 2010-2013. same rules as before"); the code is branch
+`claude/gifted-tesla-lvade2` at 48d625e80e (the coordinating session's merge of PGR 2008-2009 and KKR 2008-2013), nothing else merged in.
+Built in a new session without opening the 2008-2009 outcomes or findings (`staging/retrospective/PGR/FINDINGS.md` and the `outcome.json`
+files were not read); MA, C, FISV and KKR, extended in other sessions at the same time, and the live 2026 PGR analyses were not opened.
+The method is still r2. **A full-data batch:** on 2026-12-14 `www.sec.gov` and `data.sec.gov` served `edgar.py`'s generic client name,
+and EDGAR full-text search answered the same client for the anachronism dates.
+
+```bash
+python3 retro/tools/edgar.py fetch 80661 DIR --from 2010-01-01 --to 2014-03-31 --forms 8-K 8-K/A 10-Q 10-K 10-K/A   # plus gen_pgr.py's downloads
+python3 -I retro/generators/pgr/gen_pgr.py --filings DIR --out SCRATCH/PGR_0809.json   # the 2008-2009 sheet, byte for byte
+python3 -I retro/generators/pgr/gen_pgr_1013.py --filings DIR --sheet SCRATCH/PGR_0809.json --out retro/facts/PGR.json
+python3 -I retro/tools/verbatim.py DIR/checklist_pgr_1013.json                       # 510/510
+python3 retro/build_pgr.py --weekly 2010-01-04 2013-12-31                            # 209 dates, 2010-01-08 .. 2013-12-31
+python3 retro/generators/pgr/controls_pgr.py --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end 2013-12-31
+python3 retro/generators/pgr/sens_pgr_1013.py SCRATCH
+```
+
+`gen_pgr_1013.py` reads the sheet `gen_pgr.py` writes and asserts every earlier fact unchanged; it reuses `gen_pgr.py`'s readers.
+**Regression:** the 2008-2009 sheet regenerates byte for byte from the filings, and the 105 earlier models rebuild unchanged with the
+extended sheet and builder (`git status` clean).
+
+Read, by the session's model directly with no delegated transcription: every 8-K of 2010-01 to 2013-12 (86: the 16 quarter-end releases, the
+32 other months' releases and 38 others), the 38 others by their items and the text of each item; the 16 quarter-end releases (Q4 2009 to Q3 2013) through the generator's readers (the month and quarter table, the
+year-to-date statement of income, the per-share computation, the supplemental combined ratio, the balance sheet's book value and the
+policies in force) and their dividend and footnote passages; the FY2009-FY2012 10-Ks (Items 1 and 1A: the business sentence, the
+cyclical sentences, the 'earnings estimates' sentence and the cloud words; the annual report in Exhibit 13: the statements of income, the
+segment table, the Ten Year Summary and Note 1's revision); the 12 Q1-Q3 10-Qs, only to check the quarter figures. **Searched, not read
+in full:** the 32 other months' releases (each for its headline, a quarter, a guide, a dividend amount and forward words: none states a
+quarter, a guide or a dividend amount), the annual meeting remarks of 2010-2012 (Items 2.02 and 7.01: words on a quarter already
+printed; the "96 combined ratio goal" is the company's standing objective, not a guide for a fiscal year) and the four Reports on Loss
+Reserving Practices (Item 7.01: reserving methods). **Not read:** the proxy statements, the 10-Qs beyond their statements of income, the
+conference calls and the shareholders' letters posted on the website (not filed). Sources `PG28`-`PG50`. Decided on 2026-12-14,
+before any model of the range was built or any outcome of it computed:
+
+- **The 2008-2009 readings stand,** unchanged: the release of a quarter's last month is the print and the other months' releases are no
+  print (32 read for their headlines: each reports a month and the year to date); the quarter's total revenues, investment income and
+  income before income taxes are the year to date less the previous quarter-end release's (36 of 36 equal to the three-month columns of the
+  10-Qs filed weeks later, asserted, not used); total revenues as the statement adds them (from 2010 they include the net gains (losses) on
+  extinguishment of debt of the debenture repurchases, as published); GAAP diluted EPS (no filing publishes a figure excluding one-offs;
+  each 10-K still says "We also do not provide earnings estimates to the market"); no guide in any filing, so the last full year's EPS
+  stands (the rollover rule) and BASE is the latest quarter's total revenue growth plus the buyback; CB's signal set with the frozen rule-T
+  thresholds; diluted shares from the latest statement of income that reports each year (a year the vintage's statement no longer prints
+  carries the earlier vintage's count, its source and its publication date).
+- **Four vintages** (the FY2009-FY2012 10-Ks, accepted during the session: 2010-03-01 12:58, 2011-03-01 11:13, 2012-02-28 11:01,
+  2013-02-26 11:06 ET), each the ten years of its Ten Year Summary (2000-2009 to 2003-2012), the statement's diluted EPS asserted equal to the
+  summary's; each Q4 release's year extends the history until its 10-K (FY09 $1.57, FY10 $1.61, FY11 $1.59, FY12 $1.48; each asserted equal
+  to the 10-K that follows, a check only). **FY2008 stays excluded** ($(0.10), basic as diluted was antidilutive), a gap once later years are
+  in (the MU and NEM gap reading): "10-yr ex-FY08" on every date, growth measured only between years in the history. **2000's $0.05 stays**
+  (the 2008-2009 call) until the FY2010 10-K's ten years start with 2001: BEAR is 2000's -84.8%/yr on the dates of the FY2008 vintage
+  (to 2010-02-26, 1999 still in the history), then 2007's -21.4%/yr (1999 out, so the 1999-2000 change is no longer measured); BULL is the
+  FY00-FY09 CAGR from $0.05 (+46.7%/yr, then +41.5% with the Q4 2010 print) and XBULL the 2000-2002 run (+287.3%/yr) to 2011-02-25, then
+  +14.9% and +75.7% (2001-2003), +8.7% to +17.8% (at least BASE) and +59.6% (2002-2004) from 2012-03-02, and from the FY2012 10-K (history
+  2003-2012) BULL and XBULL are BASE's rate (the 2003-2012 CAGR and every two-year run fall under it).
+- **The FY2012 10-K revises every year's total revenues** ("Revenues for 2011 and prior have been revised to conform to the 2012
+  presentation": fees and other revenues, previously netted in other underwriting expenses, now in total revenues; net income and EPS
+  unchanged), so the FY2012 vintage's ten years are the revised ones (each year from the latest filing that reports it) and the Q4 2012
+  print's FY2012 ($16,802.1M, the earlier presentation) stands from 2013-01-18 to the 10-K. The releases switch with the Q1 2013 release,
+  whose year-ago quarter is revised too, so every 2013 quarter's growth compares like with like; only the Q1 2013 print's sequential change
+  (display) sets the new presentation against Q4 2012's earlier one (`note`). Using the earlier presentation throughout moves 0 classes.
+- **Weeks and days as published:** the Q4 2009 quarter has 14 weeks and FY2009 53 (the release's own footnote, quoted in the print's
+  `note`), and the growth rates are as published.
+- **Release timing:** every quarter-end release was accepted before the open or during the session (08:29 to 09:59 ET); the Q4 2012
+  release (Friday 2013-01-18, 08:43 ET, before the open) dates its own week (the 2008-2009 rule); the others' week dates are the next
+  trading day.
+- **Dividends:** the annual variable dividend's amount is first stated in each Q4 release (the December declarations in the November
+  releases say "The amount of the dividend will be determined based on the Company's ... financial results"): $0.1613 from 2010-01-20,
+  $0.3987 from 2011-01-20, $0.4072 from 2012-01-19, $0.2845 from 2013-01-18. The **special dividends** of $1.00 (the 8-Ks of 2010-10-22
+  and 2012-10-12, and the November 2013 release of 2013-12-11, which declares one with the 2013 annual dividend and gives no estimate of
+  the annual amount) are one-time returns of capital, not a rate (the 2007 encoding, the LYB and NEM rule; text only in the sheet,
+  `special_dividends`), and Yahoo books them as dividends, no price factor. Counted in the annual rate, 0 classes move.
+- **Durability: CYCLICAL on every vintage** (each 10-K's Item 1A keeps "Historically, the auto insurance industry has been known as a
+  cyclical industry", FY2011's wording "with periods of"; label only).
+- **CLOUD** (live 2012-10-30, the only theme that goes live in the range) is scoped to public cloud displacing on-premise IT: from
+  2012-11-02 the "why" quotes every live theme's registered scope (the CB 2014-2017 wording; new in `build_pgr.py`, earlier dates
+  byte-identical) and reads CLOUD on the vintage 10-K's own words: the FY2011 and FY2012 10-Ks' Item 1A names "cloud computing" among the
+  computer services Progressive buys from third-party vendors (`cloud_quote`; the FY2009 and FY2010 10-Ks contain no "cloud", asserted),
+  so a buyer, no insurance product displaced: out of scope, the watch list empty (text only).
+- **Adds nothing** (`other_8k_1013`, each with its reason): the credit line amendments and the 2013 line of credit, the 6.70% Debentures
+  tender offer and covenant 8-Ks, the 3.75% Senior Notes, the indenture amendments, the officer, director, vote and compensation 8-Ks,
+  the chairman's death (2013-11-25) and the repurchase of 4,000,000 shares from his trust (2013-12-20, after the close; in the share count
+  through the quarters).
+- **Anachronism list:** Snapshot Discount (2010-08-05, the Q2 2010 10-Q) and ARX Holding (2014-12-16) join `taxonomy_eras.json`, each
+  the earliest EDGAR full-text search hit under CIK 80661; no model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates;** 14 dates (2010-10-15 to 2011-01-14) carry a false calendar-year warning, the digits of
+  `FY_REVENUE_B = 15.2044` (the CB, UNH and AWK kind). The index was rebuilt once after the runs (the 2008-2009 note).
+- **Generator:** 510 strings checked word for word against their own filings (510/510); the 36 derived quarter figures equal to the
+  10-Qs'; each Q4 release's year equal to its 10-K's; each vintage's statement EPS equal to its summary's.
+- **Controls** (`controls_pgr.py`, in memory, the range's facts): 24 controls (16 prints, 4 vintages, 4 dividends), none changes a model
+  dated before its publication, all 24 change the first weekly date on or after it.
+- **Scans:** `leak_scan.py` 1 hit in 84,266 (model, later token) pairs, a coincidence (the 52-week low $15.77 on 2010-08-06 against the
+  FY2012 10-K's revised 2011 revenue, $15.7746 billion), the latest print's own token in 209 of 209; `forward_refs.py` 0 in 50 facts;
+  `selftext.py` 7 misses in 662 tokens, each a derived quarter's total revenues (as in 2008-2009).
+- **Firewall** (`firewall.py` at the 16 print dates, the four 10-K dates, CLOUD's live date 2012-10-30 and 2014-01-01, 22 cutoffs, run after the build and validation outputs were committed, before any outcome):
+  0 files changed and 0 models with planted text at every cutoff (107 to 314 dates each, the 2008-2009 dates included); the sheet restored and every price cache parsing after the 22 runs, made one at a time. The PGR plants now include the later vintage's cloud words (`cloud_quote`, `cloud_doc`).
+
+Seen in the build (method behaviour, not tuned). **CHEAP 78, FAIR 39, RICH 92 of 209 dates** (tiers BUY 66, ACCUMULATE 25, WATCHLIST
+37, AVOID 81):
+- **2010: CHEAP on all 52** ($16.52-21.94, 10.5-14.0x FY10E against a 12.7-13.1x median, the 12th-65th percentile); BASE +66.6% on the two
+  January dates (Q3 2009's revenue +63.4% against the 2008 losses), then +6.1% to +14.4%; BULL +46.7%/yr from 2000's $0.05.
+- **2011: CHEAP 26, FAIR 20, RICH 6** ($17.16-21.94, 10.7-13.6x FY11E on FY10's $1.61, median 12.3-12.7x); from the FY2010 10-K 2000 leaves
+  the history and BULL falls to +14.9%/yr; BASE +1.5% to +9.7%; book value growth slows to +3.7% to +4.7% and -7.4% (Q3 2011) after the
+  2010 special dividend.
+- **2012: FAIR 19, RICH 33** ($19.39-23.18, 12.1-14.6x FY12E on FY11's $1.59 against a 12.3x median, the 45th-93rd percentile); BASE +4.6%
+  to +17.8% (Q3 2012's revenue +14.0% with its realized gains).
+- **2013: RICH on all 53** ($22.27-27.93, 14.0-18.9x FY13E on FY12's $1.48, the 88th-100th percentile; Ratio B 1.71 to infinite).
+
+How far each call moves the classes (`sens_pgr_1013.py`, no outcome consulted):
+- **a five-year P/E window:** 67 classes (CHEAP to FAIR 40, FAIR to RICH 27) and 60 tiers, the largest;
+- **every data signal at its BEAR value:** 55 classes (FAIR to RICH 39, CHEAP to RICH 15); at its XBULL value 33;
+- **FY2000 excluded as distorted** (its days out of the window, in the history to 2011-02-25): 19 classes (CHEAP to FAIR 15, to RICH 4)
+  and 37 tiers;
+- **revenue as net premiums earned** (BASE and the history): 8 classes (FAIR to RICH, October-December 2012);
+- **FY2008 at a derived $1.29** without its realized losses: 3 classes (RICH to FAIR) and 10 tiers;
+- the FY2012 revenue revision unused, the special dividends counted in the annual rate: 0 classes each.
+
+Judgement calls that could carry hindsight:
+- the 2008-2009 calls, carried: the monthly releases (the quarter-end release as the print), the derived quarters, CB's signal set chosen
+  by a builder who knows the 2008 marks, 2000's $0.05 kept (19 classes here) and FY2008 excluded as a loss (3 classes);
+- the special dividends read as one-time returns of capital (no class either way);
+- CYCLICAL on every vintage (label only) and CLOUD read as out of scope on Progressive's own words (no class: the theme has no factor);
+- the "96 combined ratio goal" read as a standing objective, not a guide;
+- the parts of the filings listed above as searched or not read.
+
+The hindsight results are in `staging/retrospective/PGR/FINDINGS.md`: hypotheses, never inputs.
+
 ## KKR (KKR & Co. L.P.): the seventy-seventh ticker, in staging, from its 2010 listing
 
 The KKR series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
