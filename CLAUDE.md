@@ -2896,7 +2896,7 @@ touching either directory.
   each 10-K's words (`theme_reads`, text only), ENERGY_TRANSITION in scope but off the watch list on climate words naming physical risk
   only; CHEAP 142, FAIR 50, RICH 17 of 209 dates; verbatim 224/224, controls 49/49, firewall 0 changes at 11 cutoffs; built in a new
   session without opening the 2011-2017 outcomes or findings (retro/README.md, "KKR 2018-2021").
-  MA (MasterCard Incorporated, NYSE: MA, CIK 1141391), the seventy-third ticker, sits in `staging/retrospective/MA` (2008-01-04 to 2017-12-29 so far),
+  MA (MasterCard Incorporated, NYSE: MA, CIK 1141391), the seventy-third ticker, sits in `staging/retrospective/MA` (2008-01-04 to 2021-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the V machinery (`build_ma.py`,
   `ma_engine.py.tmpl`, `retro/generators/ma/`) with a calendar fiscal year; prices as traded (Yahoo's 2014-01-22 ten-for-one split undone,
   the builder refusing any split fact until encoded); EPS is diluted EPS on the shares as reclassified at the 2006 IPO, each year from the
