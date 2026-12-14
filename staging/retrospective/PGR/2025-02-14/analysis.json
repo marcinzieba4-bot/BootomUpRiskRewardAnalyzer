@@ -1,0 +1,282 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "PGR",
+ "company": "The Progressive Corporation",
+ "as_of": "2025-02-14",
+ "price_date": "2025-02-14",
+ "price": 262.6,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); net premiums earned, combined ratio, investment income, book value and pre-tax margin signals (the CB set) with Progressive's rule-T thresholds",
+ "pit_profile": {
+  "kind": "CYCLICAL",
+  "risk": 2,
+  "why": "'Our insurance subsidiaries write personal and commercial auto insurance, personal residential property insurance, business-related general liability and commercial property insurance predominantly for small businesses, workers’ compensation insurance primarily for the transportation industry, and other specialty property-casualty insurance and provide related services.' 'Historically, the auto and property insurance markets have been described as cyclical, with periods of relatively strong profitability being followed by increased pricing competition among insurers.' (FY2023 10-K, Items 1 and 1A): the company's own industry, called cyclical in its own words (the CB, XOM and CAT reading, as from the FY2008 10-K), so CYCLICAL (label only); 'We do not provide earnings estimates to the market and do not comment on earnings estimates by analysts.'; no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names insurance), so the watch list is empty and these words stay here (the PEP obesity rule); CLOUD read on the company's own words (FY2023 10-K): 'In addition, we seek to protect the security and confidentiality of information provided to our vendors under cloud computing or other arrangements through appropriate risk evaluation, security and financial due diligence, contracts designed to require high security and confidentiality standards, and review of third-party compliance with the required standards.': Progressive buys such services from its vendors, and no insurance product is displaced (text only); ECOMMERCE read on the company's own words: no FY2023 10-K word names e-commerce (the 10-K and its annual report contain neither 'e-commerce' nor 'ecommerce'); Progressive sells insurance online and by phone as its own direct channel, no physical retail is displaced: out of scope (text only); STREAMING read on the company's own words: no FY2023 10-K word names streaming (the 10-K and its annual report do not contain the word): out of scope (text only); ENERGY_TRANSITION read on the company's own words: the FY2023 10-K's climate words are a cause of insured weather losses ('Moreover, climate change may be contributing to the increase in frequency of severe weather events and other natural disasters, how long they last, and how much insured damage they cause, and may change where the events occur.'): Progressive holds no oil, gas or coal reserves and no refining, so nothing it owns is stranded: out of scope (the TRGP, OKE and AWK reading; text only); EV read on the company's own words: no FY2023 10-K word names electric vehicles or batteries (the 10-K and its annual report contain neither 'electric vehicle' nor 'battery'); its vehicle-technology risk is 'In addition, because auto insurance constitutes a significant portion of our overall business, we may be more sensitive than other insurers to, and more adversely affected by, trends that could decrease auto insurance rates or reduce demand for auto insurance over time, such as advances in vehicle technology, autonomous or semi-autonomous vehicles, or vehicle-sharing arrangements.', a risk to auto insurance demand from vehicle technology, not a battery-electric powertrain displacing a product Progressive makes or sells (EV's scope is ICE powertrains, auto parts suppliers and fuel retail): out of scope (text only); CRYPTO read on the company's own words: no FY2023 10-K word names crypto assets (the 10-K and its annual report contain none of 'crypto', 'bitcoin', 'blockchain' or 'digital currency'), and Progressive is no payments network, bank, exchange or remittance business: out of scope (text only); GENAI read on the company's own words: the FY2023 10-K: its AI words are the regulation of insurers' 'In recent years, legislation, regulatory measures, and voter initiatives have been introduced, and in some cases adopted, which deal with use of consumer information, cybersecurity, use of credit and other information in underwriting and rating, insurance rate development, use of artificial intelligence and algorithms, rate of return limitations, and the ability of insurers to cancel or non-renew insurance policies.' and a risk factor on its own use, 'Our development and use of new technology, such as generative artificial intelligence, may present additional risks, may not be successful, and could have a material adverse effect on our business.': AI is a technology Progressive adopts and is regulated on, and insurance is no software seat, IT service or BPO hour (GENAI's scope), so out of scope (the AWK, PG and DOW reading; text only); GLP1 read on the company's own words: no FY2023 10-K word names GLP-1 drugs, obesity or weight loss, and Progressive sells no snack, beverage or medical device (GLP1's scope): out of scope (text only)",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "CYCLICAL, NEUTRALLY VALUED",
+  "quality_label": "◐ CYCLICAL, NEUTRALLY VALUED",
+  "quality_color": "#60a5fa",
+  "quality_tone": "blue",
+  "business_kind": "CYCLICAL",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'Our insurance subsidiaries write personal and commercial auto insurance, personal residential property insurance, business-related general liability and commercial property insurance predominantly for small businesses, workers’ compensation insurance primarily for the transportation industry, and other specialty property-casualty insurance and provide related services.' 'Historically, the auto and property insurance markets have been described as cyclical, with periods of relatively strong profitability being followed by increased pricing competition among insurers.' (FY2023 10-K, Items 1 and 1A): the company's own industry, called cyclical in its own words (the CB, XOM and CAT reading, as from the FY2008 10-K), so CYCLICAL (label only); 'We do not provide earnings estimates to the market and do not comment on earnings estimates by analysts.'; no disruption theme in taxonomy_eras.json is live for a property and casualty insurer on this date (of the live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles', ENERGY_TRANSITION to 'decarbonisation strands oil, gas and coal reserves and refining', EV to 'battery-electric vehicles displace ICE powertrains, auto parts suppliers and fuel retail', CRYPTO to 'crypto / DeFi disintermediates payments networks, banks, exchanges, remittance', GENAI to 'generative / autonomous AI substitutes the core product: software seats, IT services and BPO hours, professional information, search, education content, mobility', GLP1 to 'GLP-1 obesity drugs reduce demand for snacks, beverages, sleep-apnea/diabetes/cardio devices': none names insurance), so the watch list is empty and these words stay here (the PEP obesity rule); CLOUD read on the company's own words (FY2023 10-K): 'In addition, we seek to protect the security and confidentiality of information provided to our vendors under cloud computing or other arrangements through appropriate risk evaluation, security and financial due diligence, contracts designed to require high security and confidentiality standards, and review of third-party compliance with the required standards.': Progressive buys such services from its vendors, and no insurance product is displaced (text only); ECOMMERCE read on the company's own words: no FY2023 10-K word names e-commerce (the 10-K and its annual report contain neither 'e-commerce' nor 'ecommerce'); Progressive sells insurance online and by phone as its own direct channel, no physical retail is displaced: out of scope (text only); STREAMING read on the company's own words: no FY2023 10-K word names streaming (the 10-K and its annual report do not contain the word): out of scope (text only); ENERGY_TRANSITION read on the company's own words: the FY2023 10-K's climate words are a cause of insured weather losses ('Moreover, climate change may be contributing to the increase in frequency of severe weather events and other natural disasters, how long they last, and how much insured damage they cause, and may change where the events occur.'): Progressive holds no oil, gas or coal reserves and no refining, so nothing it owns is stranded: out of scope (the TRGP, OKE and AWK reading; text only); EV read on the company's own words: no FY2023 10-K word names electric vehicles or batteries (the 10-K and its annual report contain neither 'electric vehicle' nor 'battery'); its vehicle-technology risk is 'In addition, because auto insurance constitutes a significant portion of our overall business, we may be more sensitive than other insurers to, and more adversely affected by, trends that could decrease auto insurance rates or reduce demand for auto insurance over time, such as advances in vehicle technology, autonomous or semi-autonomous vehicles, or vehicle-sharing arrangements.', a risk to auto insurance demand from vehicle technology, not a battery-electric powertrain displacing a product Progressive makes or sells (EV's scope is ICE powertrains, auto parts suppliers and fuel retail): out of scope (text only); CRYPTO read on the company's own words: no FY2023 10-K word names crypto assets (the 10-K and its annual report contain none of 'crypto', 'bitcoin', 'blockchain' or 'digital currency'), and Progressive is no payments network, bank, exchange or remittance business: out of scope (text only); GENAI read on the company's own words: the FY2023 10-K: its AI words are the regulation of insurers' 'In recent years, legislation, regulatory measures, and voter initiatives have been introduced, and in some cases adopted, which deal with use of consumer information, cybersecurity, use of credit and other information in underwriting and rating, insurance rate development, use of artificial intelligence and algorithms, rate of return limitations, and the ability of insurers to cancel or non-renew insurance policies.' and a risk factor on its own use, 'Our development and use of new technology, such as generative artificial intelligence, may present additional risks, may not be successful, and could have a material adverse effect on our business.': AI is a technology Progressive adopts and is regulated on, and insurance is no software seat, IT service or BPO hour (GENAI's scope), so out of scope (the AWK, PG and DOW reading; text only); GLP1 read on the company's own words: no FY2023 10-K word names GLP-1 drugs, obesity or weight loss, and Progressive sells no snack, beverage or medical device (GLP1's scope): out of scope (text only). cyclical (obsolescence risk 2/5); price fair; Ratio B 1.92x; +40% to EPP floor; model-vs-market gap +0.93; conservative 2yr +26%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 1.92,
+  "ratio_b_fmt": "1.92x",
+  "epp": 187.2,
+  "epp_gap_pct": 40.3,
+  "epp_adj": -0.1,
+  "proxy_composite": 2.65,
+  "sca": 0.138,
+  "adj_composite": 2.688,
+  "market_composite": 1.76,
+  "adj_gap": 0.93,
+  "valuation": "UNDERVALUED",
+  "cons_return_2yr": 26.3,
+  "scenarios": {
+   "BEAR": {
+    "eps": 0.63,
+    "pe": 10.0,
+    "price": 6.3,
+    "desc": "EPS -79.2%/yr (worst year FY14-FY24, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 20.78,
+    "pe": 16.0,
+    "price": 332.48,
+    "desc": "EPS +20.1%/yr (Q4 revenue YoY + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 21.06,
+    "pe": 18.8,
+    "price": 395.93,
+    "desc": "EPS +20.9%/yr (FY14-FY24 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 175.73,
+    "pe": 25.0,
+    "price": 4393.25,
+    "desc": "EPS +249.3%/yr (best 2-yr run FY14-FY24, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.92,
+   "epp_gap_pct": 40.3,
+   "adj_gap": 0.93,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.96,
+   "epp_gap_pct": 40.3,
+   "adj_gap": 1.43,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 26.3,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.46,
+   "epp_gap_pct": 40.3,
+   "adj_gap": 0.65,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.76,
+   "epp_gap_pct": 40.3,
+   "adj_gap": 0.96,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.11,
+   "epp_gap_pct": 40.3,
+   "adj_gap": 0.9,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.3,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.92,
+   "epp_gap_pct": 40.3,
+   "adj_gap": 1.23,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.92,
+   "epp_gap_pct": 14.0,
+   "adj_gap": 1.03,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.92,
+   "epp_gap_pct": 40.3,
+   "adj_gap": 1.01,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 26.3,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "PGR (retrospective, 2025-02-14) ✕ AVOID — Ratio B 1.92x (97.6% downside to Bear $6.30 / +50.8% upside to Bull $395.93) | Adj composite 2.69 vs market 1.76: gap +0.93 [UNDERVALUED] | +40% above the EPP floor $187.20 (13x FY25E $14.40) | Conservative 2-yr case: +26.3% total (+13.1%/yr) | At 18.2x FY25E the 15% hurdle price $347.29 sits between the BASE and BULL cases; revenue +20.0% YoY in Q4 2024, forward revenues +20% (Q4 2024 revenue growth (no Q1 2025 guide)); no disruption theme has dated evidence.",
+ "sources": [
+  {
+   "id": "PG95",
+   "published": "2024-02-26",
+   "filed": "accepted 2024-02-26 10:46 ET, during the session",
+   "title": "Progressive FY2023 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066124000007/0000080661-24-000007.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG54",
+   "published": "2017-03-01",
+   "filed": "accepted 2017-03-01 11:59 ET, during the session",
+   "title": "Progressive FY2016 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066117000012/0000080661-17-000012.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG71",
+   "published": "2018-02-28",
+   "filed": "accepted 2018-02-27 16:46 ET, after the close: counts from 2018-02-28",
+   "title": "Progressive FY2017 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066118000011/0000080661-18-000011.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG72",
+   "published": "2019-02-27",
+   "filed": "accepted 2019-02-27 08:23 ET, before the open",
+   "title": "Progressive FY2018 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066119000008/0000080661-19-000008.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG73",
+   "published": "2020-03-02",
+   "filed": "accepted 2020-03-02 15:56 ET, during the session",
+   "title": "Progressive FY2019 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066120000006/0000080661-20-000006.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG74",
+   "published": "2021-03-01",
+   "filed": "accepted 2021-03-01 10:23 ET, during the session",
+   "title": "Progressive FY2020 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066121000014/0000080661-21-000014.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG93",
+   "published": "2022-02-28",
+   "filed": "accepted 2022-02-28 09:40 ET, during the session",
+   "title": "Progressive FY2021 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066122000046/0000080661-22-000046.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG94",
+   "published": "2023-02-27",
+   "filed": "accepted 2023-02-27 10:13 ET, during the session",
+   "title": "Progressive FY2022 10-K (the annual report, Exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066123000006/0000080661-23-000006.txt",
+   "supports": "the statements of income, the Ten Year Summary and Items 1 and 1A; history vintage"
+  },
+  {
+   "id": "PG106",
+   "published": "2024-01-24",
+   "filed": "accepted 2024-01-24 08:41 ET, before the open: public before that day's close",
+   "title": "Progressive December 2023 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066124000002/0000080661-24-000002.txt",
+   "supports": "Q4 2023: the month and quarter table, the year-to-date statement of income, book value per share; the full year"
+  },
+  {
+   "id": "PG107",
+   "published": "2024-04-12",
+   "filed": "accepted 2024-04-12 09:01 ET, before the open: public before that day's close",
+   "title": "Progressive March 2024 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066124000016/0000080661-24-000016.txt",
+   "supports": "Q1 2024: the month and quarter table, the year-to-date statement of income, book value per share"
+  },
+  {
+   "id": "PG108",
+   "published": "2024-07-16",
+   "filed": "accepted 2024-07-16 08:34 ET, before the open: public before that day's close",
+   "title": "Progressive June 2024 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066124000028/0000080661-24-000028.txt",
+   "supports": "Q2 2024: the month and quarter table, the year-to-date statement of income, book value per share"
+  },
+  {
+   "id": "PG109",
+   "published": "2024-10-15",
+   "filed": "accepted 2024-10-15 08:39 ET, before the open: public before that day's close",
+   "title": "Progressive September 2024 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066124000042/0000080661-24-000042.txt",
+   "supports": "Q3 2024: the month and quarter table, the year-to-date statement of income, book value per share"
+  },
+  {
+   "id": "PG110",
+   "published": "2025-01-29",
+   "filed": "accepted 2025-01-29 12:12 ET, during the session: public before that day's close",
+   "title": "Progressive December 2024 results (8-K Item 2.02, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066125000002/0000080661-25-000002.txt",
+   "supports": "Q4 2024: the month and quarter table, the year-to-date statement of income, book value per share; the full year"
+  },
+  {
+   "id": "PG118",
+   "published": "2024-12-13",
+   "filed": "accepted 2024-12-13 08:49 ET, before the open: public before that day's close",
+   "title": "Progressive November 2024 results (8-K Item 7.01, Exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/80661/000008066124000049/0000080661-24-000049.txt",
+   "supports": "the quarterly ($0.10) and annual ($4.50) common share dividends declared in December 2024"
+  },
+  {
+   "id": "Y0",
+   "published": "2025-02-14",
+   "title": "Yahoo Finance daily prices, PGR and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/PGR/history",
+   "supports": "close $262.60 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2015-02-17"
+  }
+ ],
+ "warnings": [
+  "calendar year(s) 2084 after 2025 outside FY labels — make sure they are forecasts"
+ ],
+ "generated": "2026-12-14"
+}
