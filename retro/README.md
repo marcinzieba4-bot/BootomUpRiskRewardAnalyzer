@@ -58452,29 +58452,40 @@ basis (2007's prices against FY07's $5.30 and the 2010-2017 prices against $2.20
 - **RICH 196, CHEAP 12; legacy tier AVOID 200, WATCHLIST 8.** CHEAP on the 12 dates from the Q4 2015 print (2016-01-15) to 2016-04-08, on
   FY15's $5.42 at 6.9-7.9x; RICH on every other date.
 - **BASE** is negative on every print but the 2014-01-10 date (Q3 2013's +12.7%): -8.3% to -29.3%/yr, as revenue grows -11.1% to +9.5% a
-  year and the buyback term carries the share history from 2007's 0.49 billion post-split shares to 2.9-3.0 billion (dilution, -20%/yr
-  and more). **BEAR** is 2006-2007's -86.9%/yr to the FY2016 10-K, then 2013-2014's -48.2%/yr as 2006 leaves the ten years (2017-03-03
+  year and the buyback term, the decade's change in diluted shares, is -16.2% to -18.2%/yr: the 2004-2007 counts (0.49-0.52 billion on
+  the post-split basis) against 2.9-3.0 billion after the 2009-2010 recapitalization, though the count falls from 2014 with the
+  repurchases. **BEAR** is 2006-2007's -86.9%/yr to the FY2016 10-K, then 2013-2014's -48.2%/yr as 2006 leaves the ten years (2017-03-03
   on); **XBULL** is the decade's best two-year run between years in the history (+18.6%/yr to the FY2014 10-K, +8.8% and +9.0%/yr in 2015,
   +12.9%/yr from the Q4 2015 print), then 2014-2016's +46.8%/yr from the Q4 2016 print.
 - **The proxy composite** is 1.80-2.80: highest on Q4 2013 (2.80) and Q3 2014 (2.70, revenue +9.5%), lowest (1.80) on Q4 2014 (the
   legal and repositioning charges) and Q1-Q3 2016 (revenue -5.0% to -11.1%).
 
 How far each call moves the classes (the 208 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
-classifier, `retro/generators/c/sens_c_1417.py`; no outcome consulted):
+classifier, `retro/generators/c/sens_c_1417.py`; no outcome consulted, but the flat-share line was re-run after the outcomes, below):
+- no net share issuance or repurchase in BASE (a flat share history): 22 classes (20 RICH to CHEAP, 2 RICH to FAIR), 32 tiers, the
+  largest: the frozen buyback term reads the 2009-2010 recapitalization as continuing dilution on every date;
 - FY2014 at a derived $3.49 without its listed one-offs (the mortgage settlement and the tax charge; no filing prints it): 11 classes
-  (CHEAP to RICH), 8 tiers, the batch's largest own call;
+  (CHEAP to RICH), 8 tiers, the batch's largest own encoding;
 - a five-year P/E window: 9 classes (CHEAP to RICH), 7 tiers;
-- no net share issuance in BASE (a flat share history): 8 classes (CHEAP to RICH), 6 tiers;
 - FY2007 excluded as distorted (the 2008-2009 batch's call): 7 classes (CHEAP to RICH), 4 tiers;
 - every data signal at its BEAR value: 4 classes; at its XBULL value: none;
 - the Q4 2013 and Q3 2014 adjustments unused, the two re-filings not vintages, each dividend from its CCAR 8-K: no class and no tier each.
+
+A correction to the sensitivity scripts (text only, no model, rule or class changed; found after the 2014-2017 outcomes were computed,
+while checking a counter-intuitive sensitivity result before writing the findings, so the flat-share figure above was re-run then):
+`sens_c_1013.py`'s flat share history set every count to 1,000, which the split helper divides by 10 when published before the
+2011-05-09 reverse split, so that variant was a tenfold issuance, not a flat history (the first 2014-2017 run copied it: 8 classes the
+other way); `sens_c_1417.py` sets the pre-split counts to 10,000. Re-run with that correction (on the unchanged 2010-2013 models; no
+2010-2013 outcome was read for it), the 2010-2013 flat share history moves 43 classes (all RICH to CHEAP) and 62 tiers, not the 19 and 45 its
+section states: the buyback term was then that batch's largest call too. `sens_c_1013.py` now carries the corrected variant.
 
 Judgement calls that could carry hindsight:
 - 2014 kept at GAAP, the Q4 2014 legal and repositioning charges read as recurring (the company never excludes them), by a builder who
   knows the later years: 11 classes the other way at the derived figure;
 - the CVA/DVA-excluded figures read as removing a recurring mark, so GAAP stands (the 2010-2013 call, unchanged);
-- FY2007 kept and FY2008-FY2009 as gaps (the earlier batches' calls), which with the post-split share history put BEAR at -86.9%/yr to
-  early 2017 and BASE below zero on almost every date;
+- FY2007 kept and FY2008-FY2009 as gaps (the earlier batches' calls), which put BEAR at -86.9%/yr to early 2017;
+- the buyback term over a decade that spans the 2009-2010 recapitalization (method r2 as frozen, not a call of this batch, but the input
+  that moves the most classes: 22), which keeps BASE below zero on every date but one;
 - the two re-filing 8-Ks as vintages and the two adjustment 8-Ks as restatements (no class either way);
 - the energy exposure read as a lender's (ENERGY_TRANSITION out of scope) and DURABLE rather than CYCLICAL (label only);
 - the parts of the filings listed above as not read: a guide in an unread part of a 10-K or 10-Q would be missed.

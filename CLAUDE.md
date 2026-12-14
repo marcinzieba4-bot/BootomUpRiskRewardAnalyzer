@@ -3024,8 +3024,9 @@ touching either directory.
   missed; still no guide in any filing (ROA, ROTCE and efficiency targets, `no_guide`); dividends $0.05, $0.16 and $0.32 a quarter from the
   10-Qs that first state each as declared (the CCAR 8-Ks' increases intentions); ECOMMERCE, STREAMING and ENERGY_TRANSITION read on each
   10-K's words, all out of scope (`theme_text`, the WFC encoding; energy a lender's exposure), CLOUD still out of scope; no anachronism
-  added; RICH 196, CHEAP 12 (2016-01-15 to 2016-04-08, on FY15's $5.42) of 208 dates; FY2014 at a derived $3.49 moves 11 classes, a
-  five-year window 9; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "C 2014-2017").
+  added; RICH 196, CHEAP 12 (2016-01-15 to 2016-04-08, on FY15's $5.42) of 208 dates; a flat share history moves 22 classes (the 2009-2010
+  recapitalization in the frozen buyback term; a corrected sensitivity also gives 43 for 2010-2013, not 19), FY2014 at a derived $3.49
+  11; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md, "C 2014-2017").
   FISV (Fiserv, Inc., Nasdaq: FISV, CIK 798354), the seventy-sixth ticker, sits in `staging/retrospective/FISV` (2008-01-04 to 2013-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-14): the VMC machinery (`build_fisv.py`,
   `fisv_engine.py.tmpl`, the TMO signal set, `retro/generators/fisv/`); FISV is the series key, Yahoo's symbol and the listing on every

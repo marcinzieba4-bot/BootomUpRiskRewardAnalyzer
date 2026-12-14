@@ -121,11 +121,14 @@ for d in f["dividends"]:
 variants["the dividends from the CCAR 8-Ks (intentions)"] = (f, engine0, True, 10)
 # 7. no net share issuance or repurchase in BASE (a flat share history)
 f = copy.deepcopy(facts0)
+# (the split helper divides a count published before the 2011-05-09 reverse split by 10, so such counts are set to 10,000 and every
+#  count is 1,000 on the AS_OF basis: a truly flat history; the 2010-2013 script set every count to 1,000, which the helper turned into
+#  a tenfold issuance across the split)
 for v in f["history_vintages"]:
-    v["diluted_shares_m"] = {y: 1000.0 for y in v["diluted_shares_m"]}
+    v["diluted_shares_m"] = {y: 10000.0 if v["shares_published"][y] < "2011-05-09" else 1000.0 for y in v["diluted_shares_m"]}
 for p in f["prints"]:
     if p.get("fy_actual"):
-        p["fy_actual"]["diluted_shares_m"] = 1000.0
+        p["fy_actual"]["diluted_shares_m"] = 10000.0 if p["published"] < "2011-05-09" else 1000.0
 variants["no net buyback in BASE (flat share history)"] = (f, engine0, True, 10)
 # 8. a five-year P/E window
 variants["a five-year P/E window"] = (facts0, engine0, True, 5)
