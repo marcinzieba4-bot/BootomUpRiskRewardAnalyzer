@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 The generic retro/tools/controls.py alters a print's eps_q alone, which build_pcg.py's check that every print matches its raw
 figures refuses; here each print's revenues are raised 10% with every derived field re-derived, each vintage's last-year EPS and
 revenue are raised, each EPS guide from operations and each GAAP display guide is raised by $0.10, each dividend is set to $0.99 a
-quarter and the listing's exchange is set to CTRL (the EIX controls); from 2014 each release's no-guidance words are set to CTRL.
+quarter and the listing's exchange is set to CTRL (the EIX controls); from 2014 each release's no-guidance words are set to CTRL;
+from 2018 each GAAP range and non-GAAP core range is raised by $0.10.
 """
 import argparse
 import contextlib
@@ -84,6 +85,11 @@ for i, g in enumerate(facts0.get("guide_words", [])):     # (PCG 2014-2017) the 
     if inside(g):
         cs.append((f"FY{g['fy']} guide words of {g['published']} ({g['doc']}), quote CTRL", g["published"],
                    lambda f, i=i: f["guide_words"][i].update(quote="CTRL")))
+for key in ("gaap_guides", "core_guides"):     # (PCG 2018-2021) the GAAP ranges (fields) and the non-GAAP core ranges (shown only)
+    for i, g in enumerate(facts0.get(key, [])):
+        if inside(g):
+            cs.append((f"FY{g['fy']} {key[:-7]} guide of {g['published']} ({g['doc']}), +$0.10", g["published"],
+                       lambda f, i=i, key=key: f[key][i].update(eps_guide=[round(x + 0.10, 2) for x in f[key][i]["eps_guide"]])))
 for i, x in enumerate(facts0["listings"]):
     if inside(x):
         cs.append((f"listing of {x['published']}, exchange CTRL", x["published"], lambda f, i=i: f["listings"][i].update(exchange="CTRL")))
