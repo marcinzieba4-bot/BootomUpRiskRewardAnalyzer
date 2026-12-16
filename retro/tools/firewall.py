@@ -61,6 +61,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 EIX          # the EIX series, 2018-2021 too (retro/README.md, "EIX 2018-2021")
     python3 retro/tools/firewall.py 2026-11-28 EIX          # the EIX series, 2022-2026 too (retro/README.md, "EIX 2022-2026")
     python3 retro/tools/firewall.py 2009-01-01 PCG          # the PCG series (PG&E Corporation) in staging/retrospective
+    python3 retro/tools/firewall.py 2009-01-01 SRE          # the SRE series (Sempra Energy) in staging/retrospective
     python3 retro/tools/firewall.py 2014-01-01 WMB          # the WMB series, 2010-2013 too (retro/README.md, "WMB 2010-2013")
     python3 retro/tools/firewall.py 2018-01-01 WMB          # the WMB series, 2014-2017 too (retro/README.md, "WMB 2014-2017")
     python3 retro/tools/firewall.py 2022-01-01 WMB          # the WMB series, 2018-2021 too (retro/README.md, "WMB 2018-2021")
@@ -388,7 +389,10 @@ listing, and prices from the cutoff multiplied by 10; from PCG 2014-2017 the lat
 sentence, later no-guidance words for every year guided before CUTOFF and the next, and a later print with no dividend row; from PCG
 2018-2021 the later vintage's EV and CRYPTO readings, a later GAAP range and a later non-GAAP core range for every year guided before
 CUTOFF and the next, and a later print whose EPS is GAAP; from PCG 2022-2026 the later vintage's GENAI and GLP1 readings and later
-core-only guide words for every year guided before CUTOFF and the next). Run
+core-only guide words for every year guided before CUTOFF and the next); SRE: the PCG plants (a print with absurd revenue, utilities'
+earnings and revenue figures, margins, EPS, notes and raw figures, a later vintage whose texts, figures, window start and excluded years
+are planted, a later EPS guide for every year guided before CUTOFF and for the cutoff's year and the next, later guide words and a later
+segment range for those years; the generic dividend and listing, and prices from the cutoff multiplied by 10). Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -456,6 +460,7 @@ OUTDIR = {"ACN": "archive/retrospective/ACN", "UNP": "staging/retrospective/UNP"
           "ETR": "staging/retrospective/ETR",
           "EIX": "staging/retrospective/EIX",
           "PCG": "staging/retrospective/PCG",
+          "SRE": "staging/retrospective/SRE",
           "VMC": "staging/retrospective/VMC",
           "PGR": "staging/retrospective/PGR",
           "MA": "staging/retrospective/MA",
@@ -848,6 +853,13 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                               util_m=-99, util_prior_m=99, eps_q=0.01, eps_q_prior=9.99, eps_gaap_q=0.01, eps_gaap_q_prior=9.99,
                               dil_sh_m=1.0, dividend_q=9.99),
                      figures_source="PLANTED", figures_sources=["PC1"]),   # a Q4 print's figures note
+         "SRE": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.01, sales_pct=-60.0,
+                     util_pct=-60.0, urev_pct=-60.0, ptm=-50.0, ptm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99, eps_pct=-99.9,
+                     diluted_shares_m=1.0, shares_note="PLANTED", sales_note="PLANTED", util_note="PLANTED", urev_note="PLANTED",
+                     margin_note="PLANTED", eps_note="PLANTED", div_note="PLANTED", next_print="PLANTED", source_title="PLANTED",
+                     rows={"PLANTED": "PLANTED"},
+                     raw=dict(rev_m=4, rev_prior_m=10, urev_m=1, urev_prior_m=10, pti_m=-2, pti_prior_m=5, util_m=-99, util_prior_m=99,
+                              sdge_m=-50, socalgas_m=-49, eps_q=0.01, eps_q_prior=9.99, dil_sh_m=1.0, dividend_q=9.99)),   # (SRE 2008-2009)
          "PG": dict(quarter="Q1 FY99", fy=2099, q=1, release="PLANTED", release_time="PLANTED", period="PLANTED", sales_b=0.01,
                     sales_pct=-60.0, org_pct=-60.0, vol_pct=-60.0, gm=1.0, gm_bp=-999.0, opm=-50.0, opm_bp=-999.0, eps_q=0.01, eps_q_prior=9.99,
                     diluted_shares_m=1.0, sales_note="PLANTED", org_note="PLANTED", margin_note="PLANTED", eps_note="PLANTED",
@@ -4111,6 +4123,25 @@ try:
                         | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f.setdefault("guide_words", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
                                                     "quote": "PLANTED"})
+    if TICKER == "SRE":    # a later vintage whose every text and figure the models quote is planted, excluding a year; a later EPS guide,
+                           # later guide words and a later segment range for every year guided before CUTOFF and for the cutoff's year and
+                           # the next (SRE 2008-2009)
+        v.update(business_line="PLANTED", normalization="PLANTED", shares_note="PLANTED", prev_fy_pt_margin=-50.0,
+                 check_pretax_margin=-50.0, check_pretax_note="PLANTED", tax_rate=0.99, tax_note="PLANTED", prev_fy_sales_growth=-60.0,
+                 fcf_b=99.0, fcf_label="PLANTED", fcf_note="PLANTED", cash_return_text="PLANTED", groups=[["PLANTED", 1, -99]],
+                 groups_basis="PLANTED", margin_signal_name="PLANTED", kind_text="PLANTED", why="PLANTED", listing_quote="PLANTED",
+                 pe_window_start="2099-01-01", pe_window_note="PLANTED",
+                 revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
+                 fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
+                 eps_sources={**v["eps_sources"], "2099": last["source"]}, revenue_sources={**v["revenue_sources"], "2099": last["source"]},
+                 shares_sources={**v["shares_sources"], "2099": last["source"]}, eps_rows={**v["eps_rows"], "2099": "PLANTED"},
+                 eps_excluded={**v.get("eps_excluded", {}), "2098": "PLANTED"}, eps_first_excluded={"2097": "PLANTED"})
+        for y in sorted({g["fy"] for g in f["eps_guides"] + f["guide_words"] + f["segment_ranges"] if g["published"] < cutoff}
+                        | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
+                                    "quote": "PLANTED"})
+            f["guide_words"].append({"fy": y, "published": later, "source": last["source"], "quote": "PLANTED"})
+            f["segment_ranges"].append({"fy": y, "published": later, "source": last["source"], "quote": "PLANTED", "note": "PLANTED"})
     if TICKER == "PG":     # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every
                            # fiscal year and quarter guided before CUTOFF and for the cutoff's fiscal year and the next; a later restatement
                            # of every year; a later Q4 print with absurd fiscal-year actuals for the year after the latest vintage (PG 2008-2009)

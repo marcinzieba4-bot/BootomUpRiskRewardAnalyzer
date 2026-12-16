@@ -4890,6 +4890,36 @@
     "first_seen": "2020-03-16",
     "approx": false,
     "note": "the Virginia law of 2020 Dominion's later filings discuss (D 2014-2017): first in EDGAR full-text search on 2020-03-16 (0001193125-20-073988); no filing of 2001-01-01 to 2020-03-15 names it"
+   },
+   {
+    "term": "Sempra U.S. Gas & Power",
+    "first_seen": "2011-09-16",
+    "approx": false,
+    "note": "Sempra Energy's later segment combining its U.S. generation and gas businesses (SRE 2008-2009): first in EDGAR full-text search on 2011-09-16 (0000086521-11-000073); no filing of 2001-01-01 to the day before names it (a search with that end date returns none)"
+   },
+   {
+    "term": "Sempra Renewables",
+    "first_seen": "2012-02-28",
+    "approx": false,
+    "note": "Sempra Energy's later renewables business (SRE 2008-2009): first in EDGAR full-text search on 2012-02-28 (0000086521-12-000010); no filing of 2001-01-01 to the day before names it (a search with that end date returns none)"
+   },
+   {
+    "term": "Sempra South American Utilities",
+    "first_seen": "2012-02-28",
+    "approx": false,
+    "note": "Sempra Energy's later segment for its Chilean and Peruvian utilities (SRE 2008-2009): first in EDGAR full-text search on 2012-02-28 (0000086521-12-000010); no filing of 2001-01-01 to the day before names it (a search with that end date returns none)"
+   },
+   {
+    "term": "IEnova",
+    "first_seen": "2013-03-21",
+    "approx": false,
+    "note": "Infraestructura Energetica Nova, Sempra's later listed Mexican subsidiary (SRE 2008-2009): first in EDGAR full-text search on 2013-03-21 (0001308179-13-000098); no filing of 2001-01-01 to the day before names it (a search with that end date returns none)"
+   },
+   {
+    "term": "Sempra Infrastructure",
+    "first_seen": "2017-02-28",
+    "approx": false,
+    "note": "Sempra Energy's later infrastructure business name (SRE 2008-2009): first in EDGAR full-text search on 2017-02-28 (0000086521-17-000014); no filing of 2001-01-01 to the day before names it (a search with that end date returns none)"
    }
   ]
  }
