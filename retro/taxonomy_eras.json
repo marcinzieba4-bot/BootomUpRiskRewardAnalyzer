@@ -4854,6 +4854,24 @@
     "first_seen": "2017-05-15",
     "approx": false,
     "note": "the gas utility Dominion acquired with Questar, renamed later (D 2010-2013): first in EDGAR full-text search on 2017-05-15 (0001193125-17-169827); no filing of 2001-01-01 to 2017-05-14 names it"
+   },
+   {
+    "term": "Dominion Energy Virginia",
+    "first_seen": "2017-05-15",
+    "approx": false,
+    "note": "Virginia Electric and Power Company's later trade name (D 2014-2017): first in EDGAR full-text search on 2017-05-15 (0001193125-17-169827); no filing of 2001-01-01 to 2017-05-14 names it"
+   },
+   {
+    "term": "Dominion Energy Midstream",
+    "first_seen": "2017-05-15",
+    "approx": false,
+    "note": "Dominion Midstream Partners' later name (D 2014-2017): first in EDGAR full-text search on 2017-05-15 (0001193125-17-169827); no filing of 2001-01-01 to 2017-05-14 names it"
+   },
+   {
+    "term": "Virginia Clean Economy Act",
+    "first_seen": "2020-03-16",
+    "approx": false,
+    "note": "the Virginia law of 2020 Dominion's later filings discuss (D 2014-2017): first in EDGAR full-text search on 2020-03-16 (0001193125-20-073988); no filing of 2001-01-01 to 2020-03-15 names it"
    }
   ]
  }

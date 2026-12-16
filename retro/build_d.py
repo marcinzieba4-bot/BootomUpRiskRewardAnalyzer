@@ -32,6 +32,12 @@ fiscal years to the latest one. No disruption theme in taxonomy_eras.json is liv
 to IT services), so the watch list is empty; the builder refuses events, a change of company name, a split or distribution it has no
 record for and any live theme beyond OFFSHORE until Dominion's reading is decided on its own words.
 
+(D 2014-2017) The same rules on the FY2013-FY2016 vintages and the releases of Q4 2013 to Q3 2017: a print's revenue from a later 10-Q is
+'rev_later' like a Q4 print's from the 10-K; the segments renamed in 2017 (Power Delivery, Power Generation, Gas Infrastructure) are the
+same lines ('gen_label', 'segment_note'); Dominion Energy, Inc. from 2017-05-11 ('company_names', the SPGI and NEE encoding); from
+ECOMMERCE's 2015-01-01 every live theme is read on the vintage's own 10-K ('theme_reads', the ETR encoding), and from the FY2016 10-K,
+which names Wexpro's gas reserves, ENERGY_TRANSITION is on the watch list (text only; the SO and NEE rule).
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every release of the range came before the open, but the Q1 2009 release (accepted 09:32 ET, during
 the session); the Q3 2009 release came on a Friday (2009-10-30), so that week is dated the release day and the print meets that day's
@@ -41,6 +47,8 @@ Output goes to staging/retrospective/D until the series is added to the archive 
 
 Usage
   python3 retro/build_d.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_d.py --weekly 2010-01-04 2013-12-31
+  python3 retro/build_d.py --weekly 2014-01-06 2017-12-31
   python3 retro/build_d.py 2008-01-31
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/D/<AS_OF>
 """
@@ -77,7 +85,13 @@ RECURRING = {"Peoples and Hope operations",
              # (D 2010-2013) a business's own results or a recurring mark (retro/README.md, "D 2010-2013")
              "Peoples operations", "Net gains (losses) in nuclear decommissioning trust funds", "Net gain in nuclear decommissioning trust funds",
              "Kewaunee operations", "Brayton Point, Kincaid, Elwood operations", "Kewaunee", "Kewaunee power station",
-             "Fossil fuel-fired merchant power stations"}
+             "Fossil fuel-fired merchant power stations",
+             # (D 2014-2017) the trusts' gains under their Q1 2017 label (retro/README.md, "D 2014-2017")
+             "Net gain on NDT funds"}
+# (D 2014-2017) the live themes whose reading a vintage carries on its own 10-K's words ('theme_reads', from the FY2013 vintage; the ETR
+# encoding): from ECOMMERCE's 2015-01-01 every live theme's reading is printed, and ENERGY_TRANSITION goes on the watch list where the
+# vintage's 10-K names reserves of Dominion's own ('reserves_quote', 'transition_quote': the FY2016 10-K's Wexpro; the SO and NEE rule)
+READ_THEMES = {"OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps_normalized", "eps_basis", "revenue_usd_b", "diluted_shares_m", "normalization_note", "restates",
                   "margin", "margin_note", "sales_growth", "gen_pct", "infra_pct", "gen_m", "infra_m", "carried_note", "raw",
                   "excluded", "test_note"}       # (D 2010-2013) 'excluded' (a distorted year) and 'test_note' (the one-off test passed)
@@ -243,8 +257,9 @@ def build(as_of, facts, raw, spx, engine, out):
     events = [e for e in facts["events"] if e["published"] <= as_of]
     if events:
         sys.exit(f"{as_of}: the D builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
-    if [n for n in facts["company_names"] if n["published"] <= as_of]:
-        sys.exit(f"{as_of}: a change of company name needs its encoding first")
+    # (D 2014-2017) a name changed since the vintage applies from its publication, until a later vintage carries it (the SPGI and NEE
+    # encoding): Dominion Energy, Inc. from the 8-K of 2017-05-10 (accepted after the close, so 2017-05-11)
+    renames = [n for n in facts["company_names"] if n["published"] <= as_of]
     facts = {**facts, "prints": [apply_later(p, as_of) for p in facts["prints"]]}
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     for p in public:                               # a print public on AS_OF must match its raw figures
@@ -418,7 +433,7 @@ def build(as_of, facts, raw, spx, engine, out):
         why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to '"
                           + live[0][2] + "'), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here "
                           "(the PEP obesity rule)")
-    elif [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"]:
+    elif [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"] and not h.get("theme_reads"):
         # (D 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the NEE and ETR 2010-2013 wording), and the
         # vintage's own reading of its 10-K
         assert h.get("theme_note"), (as_of, "the vintage needs its own reading of the CLOUD theme")
@@ -426,8 +441,39 @@ def build(as_of, facts, raw, spx, engine, out):
         why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (of the live themes, "
                           f"{scopes}: none names an electric utility, and {h['theme_note']}), so the watch list is empty and the "
                           "10-K's words on greenhouse gas rules stay here (the PEP obesity rule)")
+    elif set(k for _, k, _ in live) <= READ_THEMES:
+        # (D 2014-2017) every live theme with its registered scope and the vintage's own reading of its 10-K's words for each (the ETR
+        # 2014-2017 wording); from the FY2016 10-K, which names Wexpro's gas reserves, ENERGY_TRANSITION is on the watch list,
+        # company-acknowledged, with no market read (the SO and NEE rule); no factor pair, so only text changes
+        reads = h["theme_reads"]
+        assert all(k in reads for _, k, _ in live if k != "OFFSHORE"), (as_of, "the vintage needs its own reading of every live theme")
+        et_live = any(k == "ENERGY_TRANSITION" for _, k, _ in live)
+        if et_live and h.get("reserves_quote"):
+            assert h.get("transition_quote"), (as_of, "the vintage needs its own 10-K words for the watch list")
+            val_word = ("a premium" if pe_now_pctl >= 70 else "a discount to its own history" if pe_now_pctl <= 30 else "near its own median")
+            stage = "transition"
+            watch = [{"theme": "ENERGY_TRANSITION", "status": "live, company-acknowledged; no market read",
+                      "reason": (f"Live: Dominion's own FY20{h['fy_label'][2:]} 10-K says '{h['reserves_quote']}' and, of the greenhouse gas "
+                                 f"rules its fossil-fuelled fleet faces, '{h['transition_quote']}' The stock trades at {close / eps_now:.1f}x "
+                                 f"{fy_e_s} — {val_word}. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the "
+                                 "market pricing decarbonisation of Dominion's gas reserves and fossil units specifically.")}]
+            sig_name = "Energy transition: GHG rules on gas reserves and fossil units"
+            trigger = "Greenhouse gas rules strand Wexpro's gas reserves and Dominion's fossil units faster than rates and contracts recover them"
+            theme_summary = "the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it"
+            others = [(lf, k, sc) for lf, k, sc in live if k != "ENERGY_TRANSITION"]
+            scopes = ", ".join(f"{k} {'is scoped to' if i_ == 0 else 'to'} '{sc}'" for i_, (_, k, sc) in enumerate(others))
+            readings = "; ".join(f"{k}: {reads[k]}" for _, k, _ in others if k != "OFFSHORE")
+            et = taxonomy["ENERGY_TRANSITION"]
+            why = h["why"] + (f"; ENERGY_TRANSITION is live (from {et['live_from']}, scoped to '{et['scope']}'): {reads['ENERGY_TRANSITION']}; "
+                              f"of the other live themes, {scopes}; read on the vintage's own 10-K: {readings}")
+        else:
+            scopes = ", ".join(f"{k} {'is scoped to' if i_ == 0 else 'to'} '{sc}'" for i_, (_, k, sc) in enumerate(live))
+            readings = "; ".join(f"{k}: {reads[k]}" for _, k, _ in live if k != "OFFSHORE")
+            why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (of the live themes, "
+                              f"{scopes}; read on the vintage's own 10-K: {readings}), so the watch list is empty and the 10-K's words on "
+                              "greenhouse gas rules stay here (the PEP obesity rule)")
     else:
-        sys.exit(f"{as_of}: a theme beyond OFFSHORE and CLOUD is live ({[k for _, k, _ in live]}); decide its reading on Dominion's own words first")
+        sys.exit(f"{as_of}: a theme outside {sorted(READ_THEMES)} is live ({[k for _, k, _ in live]}); decide its reading on Dominion's own words first")
     kind, pit_risk = "DURABLE", 2
     if not g and shown:
         cat3 = (f"(3) The {fy_now} operating EPS guidance (${money(shown[-1]['eps_lo'])}-{money(shown[-1]['eps_hi'])}, {shown[-1]['doc']}) — "
@@ -439,7 +485,8 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         cat3 = f"(3) A {fy_now} EPS guidance range — none in any filing; FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the multiple"
     rw = latest["raw"]
-    cat4 = (f"(4) Dominion Generation's operating earnings — {latest['gen_pct']:+.1f}% in {latest['quarter']} (${rw['gen_prior_m']:,.0f}M "
+    gen_name = latest.get("gen_label", "Dominion Generation")          # (D 2014-2017) Power Generation from the Q2 2017 release
+    cat4 = (f"(4) {gen_name}'s operating earnings — {latest['gen_pct']:+.1f}% in {latest['quarter']} (${rw['gen_prior_m']:,.0f}M "
             f"to ${rw['gen_m']:,.0f}M): merchant power prices, outages and the Virginia fuel factor")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -451,10 +498,11 @@ def build(as_of, facts, raw, spx, engine, out):
         tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if "before the open" in rt else
                f"(day of the {same_day[-1]['quarter']} print, released during the session)")
 
-    company = h["company"]
+    company = renames[-1]["name"] if renames and renames[-1]["published"] > h["published"] else h["company"]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]]
            + [p[k] for p in prints for k in ("rev_source", "revision_source") if p.get(k)] + ([dividend_src] if dividend_src else [])
-           + [lst[-1]["source"]] + split_ids + ([g["source"]] if g else []) + ([shown[-1]["source"], shown[-1]["unused_source"]] if shown else []))
+           + [lst[-1]["source"]] + split_ids + ([g["source"]] if g else []) + ([shown[-1]["source"], shown[-1]["unused_source"]] if shown else [])
+           + [n["source"] for n in renames if n["published"] > h["published"]])
     sources = [dict(id=i, **{k: v for k, v in facts["sources"][i].items() if k != "accession"}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": f"Yahoo Finance daily prices, {listed} and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
@@ -464,7 +512,8 @@ def build(as_of, facts, raw, spx, engine, out):
 
     latest_keys = ("quarter", "release", "sales_b", "sales_pct", "margin", "margin_bp", "gen_pct", "infra_pct",
                    "eps_q", "eps_q_prior", "eps_pct", "eps_basis")
-    parts = ", ".join(f"{'Dominion Delivery' if n == 'Delivery' and latest['infra_label'].startswith('Dominion Delivery') else 'Dominion Virginia Power' if n == 'Delivery' else 'Dominion Energy'} "
+    renamed = latest["infra_label"].startswith("Power Delivery")     # (D 2014-2017) the segments renamed from the Q2 2017 release
+    parts = ", ".join(f"{('Power Delivery' if renamed else 'Dominion Delivery' if latest['infra_label'].startswith('Dominion Delivery') else 'Dominion Virginia Power') if n == 'Delivery' else ('Gas Infrastructure' if renamed else 'Dominion Energy')} "
                       f"${b:,.0f}M to ${a:,.0f}M" for n, a, b in rw["infra_parts"])
     if rw["rev_m"] is None:                        # (D 2010-2013) a Q4 release with no revenue, before the 10-K
         rev_txt = "operating revenue n/r (the release prints none; the next 10-K's quarterly data gives the quarter)"
@@ -472,10 +521,11 @@ def build(as_of, facts, raw, spx, engine, out):
         rev_txt = (f"operating revenue {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to ${rw['rev_m']:,.0f}M, GAAP based"
                    + (f"; {latest['rev_note']}" if latest.get("rev_note") else
                       f"; the same-day 10-Q's statement of income, {latest['rev_source']}" if latest.get("rev_source") else "") + ")")
-    volumes = (f"Schedule 1's operating earnings: Dominion Generation {latest['gen_pct']:+.1f}% (${rw['gen_prior_m']:,.0f}M to "
+    volumes = (f"Schedule 1's operating earnings: {gen_name} {latest['gen_pct']:+.1f}% (${rw['gen_prior_m']:,.0f}M to "
                f"${rw['gen_m']:,.0f}M), {latest['infra_label']} {latest['infra_pct']:+.1f}% ({parts}); {rev_txt}; operating earnings "
                f"${rw['op_prior_m']:,.0f}M to ${rw['op_m']:,.0f}M, GAAP earnings ${rw['gaap_prior_m']:,.0f}M to ${rw['gaap_m']:,.0f}M; "
-               f"EPS: {latest['eps_note']}" + basis_note(latest["published"]))
+               f"EPS: {latest['eps_note']}" + basis_note(latest["published"])
+               + (f"; '{latest['segment_note']}' ({latest['source']})" if latest.get("segment_note") else ""))
     fyrev_txt = "revenue n/r (the release prints none)" if h["prev_fy_sales_growth"] is None else f"revenue {h['prev_fy_sales_growth']:+.1f}%"
     marg_txt = ("n/r (revenue not yet public)" if latest["margin"] is None else f"{latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")
     share_gain = (f"Franchise: {h['fy_label']} {fyrev_txt}, Dominion Generation's earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), "

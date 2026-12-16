@@ -3814,6 +3814,12 @@ try:
                              "sales_pct": -60.0, "margin": -50.0, "margin_prior": 50.0, "margin_bp": -10000.0, "note": "PLANTED"}
         last["revisions"] = [{"published": later, "source": last["source"], "eps_gaap": 0.01, "gaap_m": -2.0, "fy_eps_gaap": 0.01,
                               "fy_gaap_m": -2.0, "note": "PLANTED"}]
+        # (D 2014-2017) the vintage's reading of every live theme and the ENERGY_TRANSITION watch-list quotes, the 2017 segment names and
+        # rename sentence on the planted print, and a later change of the company's name
+        v.update(theme_reads={k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")},
+                 reserves_quote="PLANTED", transition_quote="PLANTED")
+        last.update(gen_label="PLANTED", segment_note="PLANTED", infra_label="Power Delivery and Gas Infrastructure PLANTED")
+        f.setdefault("company_names", []).append({"published": later, "name": "PLANTED", "source": last["source"], "note": "PLANTED"})
     if TICKER == "NEM":    # a later vintage whose every text and figure the models quote is planted, excluding a year, and a later
                            # display-only outlook for every year (NEM 2008-2009); the generic plant's guide carries fields the builder
                            # refuses, so it is made display-only
