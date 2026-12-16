@@ -1,0 +1,81 @@
+# SRE (Sempra Energy) 2008-2009: hindsight findings
+
+**HINDSIGHT. These are outcomes (`outcome.json`), labels and never inputs.** Nothing here may feed `retro/facts/SRE.json`,
+`retro/build_sre.py`, the engine or any rule; a pattern below is a hypothesis to test on other tickers or periods (retro/README.md, "The
+one rule"). Written after the build, validation outputs, README section and firewall result were committed and pushed, from
+`retro/generators/sre/findings_tables.py 2008,2009` (2-year total returns with dividends, against SPY and the 15%/yr hurdle).
+
+## The calls against what followed
+
+| Class | Dates | Median 2-yr total return | Beat SPY | Cleared 15%/yr | Call held | Median m12-24 average price |
+|---|---|---|---|---|---|---|
+| RICH | 70 | +0.9% | 40 | 0 | 30 | -5.8% |
+| CHEAP | 33 | +28.1% | 4 | 11 | 11 | +17.0% |
+| FAIR | 2 | +16.5% | 0 | 0 | 0 | +9.0% |
+
+- **RICH before the crash (40 dates, 2008-01-04 to 2008-10-03): the absolute call held, the relative one did not.** At 12.7-16.3x
+  the current year's guidance midpoint (the 79th-95th percentile of the stock's own P/E since 1998), the 2-year total return was -15.6%
+  to +15.9% (median about -5%), none cleared the hurdle and the average price 12-24 months later sat about 10% below the entry; but
+  every one beat SPY, which fell further in 2008-2009, so `call_check_2y` (miss the hurdle *and* lag the benchmark) counts none as held.
+- **CHEAP in the market's fall (33 dates, 2008-10-10 to 2009-06-05):** +21.2% to +49.6% over 2 years (median +28.1%), 11 cleared the
+  hurdle (the October-December 2008 and February-May 2009 BUY dates at $38-47), but only 4 beat SPY, whose rebound from March 2009 was
+  sharper than a utility's; the calls were right in direction, small against the market.
+- **RICH after the rebound (30 dates, 2009-06-12 to 2009-12-31):** +1.0% to +18.0% over 2 years, none beat SPY or cleared the hurdle:
+  all 30 held. Their RICH came from BASE at -27% to -36%/yr on the 2009 quarters' revenue falls (gas prices passed through, the
+  commodities deconsolidation) against 10.6-12.6x guidance; the 6 dates of 2009-06-12 to 2009-07-17 that BASE at 0% would have made
+  FAIR returned +10.9% to +18.0%.
+- **Scenario landing (2 years):** BULL 69, BASE 35, BEAR 1. EPS did not fall (the Q3 2009 release's nine months, $3.37 against $3.13,
+  was the last print of the range), so the multiple, not the earnings, set the outcome on most dates.
+- **Profile drift (label only):** then DURABLE, risk 2; the 2026 profile DURABLE, risk 1.
+
+## Hypotheses (for other tickers and periods, never this archive)
+
+- For a utility holding company the RICH class tracked the absolute return well and the relative one badly in a market crash:
+  `call_check_2y`'s "and lag the benchmark" may need a regime note before RICH calls are scored across 2008.
+- BASE built on reported revenue growth, when revenue is mostly commodity pass-through, turned a 10-12x utility RICH in late 2009; a
+  revenue measure without pass-through (or margin-based BASE) is worth testing on other utilities, as a new method version, never here.
+- The P/E window from a 1998 listing held the 2002-2003 lows (5.6x, 6.5x) that set the EPP floor at 8-9x; the CHEAP calls near that
+  floor were the batch's best absolute returns.
+
+## Tables
+### 2008 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2008-01-04 to 2008-09-26) | 39 | -5.1% | -15.6% to +8.0% | 0 | 39 | -10.1% | 0 |
+| class RICH, legacy tier WATCHLIST (2008-10-03 to 2008-10-03) | 1 | +15.9% | +15.9% to +15.9% | 0 | 1 | +3.1% | 0 |
+| class CHEAP, legacy tier BUY (2008-10-10 to 2008-12-26) | 9 | +34.7% | +28.1% to +49.6% | 7 | 4 | +23.8% | 7 |
+| class CHEAP, legacy tier ACCUMULATE (2008-11-21 to 2008-12-05) | 2 | +25.0% | +22.8% to +25.0% | 0 | 0 | +17.6% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2008-11-28 to 2008-11-28) | 1 | +14.3% | +14.3% to +14.3% | 0 | 0 | +9.2% | 0 |
+| FY07E $3.85 (the Q4 2006 release's $3.75-3.95) (2008-01-04 to 2008-02-22) | 8 | -5.0% | -8.1% to +0.8% | 0 | 8 | -11.8% | 0 |
+| FY08E $3.75 (the Q4 2007 release's $3.65-3.85) (2008-02-27 to 2008-08-01) | 23 | -6.2% | -15.6% to +8.0% | 0 | 23 | -9.5% | 0 |
+| FY08E $3.9 (the Q2 2008 release's $3.80-4.00) (2008-08-08 to 2008-12-26) | 21 | +22.8% | -6.7% to +49.6% | 7 | 13 | +17.0% | 7 |
+| latest print Q3 2007 (2008-01-04 to 2008-02-22) | 8 | -5.0% | -8.1% to +0.8% | 0 | 8 | -11.8% | 0 |
+| latest print Q4 2007 (2008-02-27 to 2008-04-25) | 9 | -1.6% | -9.0% to +8.0% | 0 | 9 | -7.5% | 0 |
+| latest print Q1 2008 (2008-05-02 to 2008-08-01) | 14 | -9.4% | -15.6% to -1.8% | 0 | 14 | -10.0% | 0 |
+| latest print Q2 2008 (2008-08-08 to 2008-11-07) | 14 | +6.4% | -6.7% to +49.6% | 5 | 13 | -4.4% | 5 |
+| latest print Q3 2008 (2008-11-11 to 2008-12-26) | 7 | +28.1% | +14.3% to +37.5% | 2 | 0 | +19.8% | 2 |
+3y (52 dates with one): 1 of 52 cleared, 29 beat SPY; range -11.9% to +55.5%
+1y range -28.1 43.5 excess 2y -34.1 16.6
+drawdown -41.3 -21.7
+### 2009 (53 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier ACCUMULATE (2009-01-02 to 2009-06-05) | 9 | +25.6% | +21.2% to +29.2% | 0 | 0 | +15.6% | 0 |
+| class FAIR, legacy tier WATCHLIST (2009-02-06 to 2009-02-06) | 1 | +18.7% | +18.7% to +18.7% | 0 | 0 | +8.7% | 0 |
+| class CHEAP, legacy tier BUY (2009-02-20 to 2009-05-29) | 13 | +27.6% | +22.8% to +48.5% | 4 | 0 | +16.3% | 4 |
+| class RICH, legacy tier ACCUMULATE (2009-06-12 to 2009-07-17) | 5 | +14.7% | +13.2% to +18.0% | 0 | 0 | +7.7% | 5 |
+| class RICH, legacy tier WATCHLIST (2009-06-26 to 2009-11-20) | 17 | +8.9% | -0.1% to +12.3% | 0 | 0 | +3.0% | 17 |
+| class RICH, legacy tier AVOID (2009-10-16 to 2009-12-31) | 8 | +3.5% | +1.0% to +7.2% | 0 | 0 | -4.4% | 8 |
+| FY08E $3.9 (the Q2 2008 release's $3.80-4.00) (2009-01-02 to 2009-02-20) | 8 | +27.1% | +18.7% to +43.3% | 1 | 0 | +16.0% | 1 |
+| FY09E $4.475 (the Q4 2008 release's $4.35-4.60) (2009-02-25 to 2009-07-24) | 22 | +24.3% | +6.7% to +48.5% | 3 | 0 | +11.8% | 10 |
+| FY09E $4.475 (the Q2 2009 release's $4.35-4.60) (2009-07-31 to 2009-12-31) | 23 | +5.2% | -0.1% to +12.3% | 0 | 0 | +0.8% | 23 |
+| latest print Q3 2008 (2009-01-02 to 2009-02-20) | 8 | +27.1% | +18.7% to +43.3% | 1 | 0 | +16.0% | 1 |
+| latest print Q4 2008 (2009-02-25 to 2009-05-01) | 10 | +25.8% | +21.7% to +48.5% | 3 | 0 | +14.0% | 3 |
+| latest print Q1 2009 (2009-05-06 to 2009-07-24) | 12 | +18.0% | +6.7% to +31.8% | 0 | 0 | +10.7% | 7 |
+| latest print Q2 2009 (2009-07-31 to 2009-11-06) | 15 | +7.1% | -0.1% to +12.3% | 0 | 0 | +3.0% | 15 |
+| latest print Q3 2009 (2009-11-10 to 2009-12-31) | 8 | +3.5% | +1.0% to +8.9% | 0 | 0 | -4.4% | 8 |
+3y (53 dates with one): 11 of 53 cleared, 16 beat SPY; range +34.3% to +65.8%
+1y range -4.5 34.2 excess 2y -50.1 -4.9
+drawdown -21.7 -20.5
