@@ -290,7 +290,7 @@ q4_actuals.append({"published": day, "source": "VS15", "fy": 2018,
                    "period": period(ISSUER, "2018-01-01", "2018-12-31", 12, rev[0], ni[0], eps[0], round(sh[0] / 1e6, 6)),
                    "ongoing_quote": quote(p, "For the full year, Vistra reported a Net Loss from Ongoing Operations of $7 million"),
                    "note": ("the release's only other earnings figure, the Ongoing Operations net loss ($7 million, the Asset Closure "
-                            "segment's results excluded: a segment's own results, which recur, the ETR EWC reading), is a loss too and "
+                            "segment's results excluded: a segment's own results, which recur, the ETR reading of a business's own results), is a loss too and "
                             "has no per-share figure; nothing is derived")})
 
 # ── the interim periods: each 10-Q's year to date (2017-2019); never a year ─────────────────────────────────────────────────────
