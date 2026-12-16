@@ -4842,6 +4842,18 @@
     "first_seen": "2021-02-26",
     "approx": true,
     "note": "the February 2021 storm in Texas (VST): first named in Vistra's filings by the Q4 2020 release (8-K 0001193125-21-058302, accepted 2021-02-26 06:31 ET, before the open), after the storm of 2021-02-13 to 2021-02-18; other issuers' filings not searched; no model of another ticker contains it (retro/README.md, \"VST 2020-2023\")"
+   },
+   {
+    "term": "Greensville County Power Station",
+    "first_seen": "2017-05-04",
+    "approx": false,
+    "note": "Dominion's gas-fired power station in Greensville County, Virginia (D 2010-2013): first in EDGAR full-text search on 2017-05-04 (0000715957-17-000016); no filing of 2001-01-01 to 2017-05-03 names it"
+   },
+   {
+    "term": "Dominion Energy Questar",
+    "first_seen": "2017-05-15",
+    "approx": false,
+    "note": "the gas utility Dominion acquired with Questar, renamed later (D 2010-2013): first in EDGAR full-text search on 2017-05-15 (0001193125-17-169827); no filing of 2001-01-01 to 2017-05-14 names it"
    }
   ]
  }

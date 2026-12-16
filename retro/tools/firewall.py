@@ -3802,10 +3802,18 @@ try:
             f["guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_lo": 0.03, "eps_hi": 0.04,
                                 "display": "PLANTED", "basis": "PLANTED", "words": "PLANTED"})
             f.setdefault("basis_statements", []).append({"fy": y, "published": later, "source": last["source"], "quote": "PLANTED",
-                                                         "note": "PLANTED"})
+                                                         "note": "PLANTED", "what": "PLANTED"})
         for x in f.get("listings", []):
             if x.get("note") == "PLANTED":
                 x["symbol"] = "PLANTED"
+        # (D 2010-2013) the later encodings: the vintage's CLOUD reading, the full year's one-off test note, a later 10-K's revenue for the
+        # planted print ('rev_later') and a later 8-K revision of its reported earnings ('revisions')
+        v.update(theme_note="PLANTED")
+        last["fy_actual"]["test_note"] = "PLANTED"
+        last["rev_later"] = {"published": later, "source": last["source"], "rev_m": 4.0, "rev_prior_m": 10.0, "sales_b": 0.004,
+                             "sales_pct": -60.0, "margin": -50.0, "margin_prior": 50.0, "margin_bp": -10000.0, "note": "PLANTED"}
+        last["revisions"] = [{"published": later, "source": last["source"], "eps_gaap": 0.01, "gaap_m": -2.0, "fy_eps_gaap": 0.01,
+                              "fy_gaap_m": -2.0, "note": "PLANTED"}]
     if TICKER == "NEM":    # a later vintage whose every text and figure the models quote is planted, excluding a year, and a later
                            # display-only outlook for every year (NEM 2008-2009); the generic plant's guide carries fields the builder
                            # refuses, so it is made display-only
