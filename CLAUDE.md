@@ -3210,5 +3210,27 @@ touching either directory.
   and "Vistra Vision" join the anachronism list; verbatim 78/78, forward references 0, self-text 0 misses, controls 21/21, firewall 0
   changes at 14 cutoffs; any VST profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` and any live
   model are 2026 analyses, never inputs; the AEP, D, PCG and CEG batches are separate (retro/README.md, "VST").
+  AEP (American Electric Power Company, Inc., NYSE: AEP, CIK 4904), the seventy-eighth ticker, sits in `staging/retrospective/AEP` (2008-01-04 to 2009-12-31),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the EIX builder for a utility holding
+  company with ETR's Q4 extension (`build_aep.py`, `aep_engine.py.tmpl`, `retro/generators/aep/`); the 10-K and 10-Q are combined filings
+  with the subsidiary registrants, and only the parent's consolidated figures and per-share data are read (each table asserted under the
+  parent's own heading); prices as traded (Yahoo records no AEP factor; the builder refuses a date on or after one). EPS is the company's
+  ongoing EPS ("earnings excluding special items") from 2002, each year from the latest release that prints it (2002 $2.86 to 2008 $3.24;
+  every special item of 2002-2008 read as a one-off: exits and impairments of the non-core businesses, discontinued operations, accounting
+  changes, the Texas and Virginia regulatory charges, the New Source Review and Tractebel settlements, the FERC SIA ruling), 2001 at GAAP
+  $2.98 from continuing operations (no earlier release is filed); FY2000 ($0.55) is excluded by the AAPL FY2002 test (the COLI disallowance,
+  the CSW merger costs and two write-downs, $559 million after tax against $302 million), taking the years before it, so the history and
+  the P/E window start with FY2001; each Q4 release extends the history until its 10-K (`fy_actual`, 4 and 5 dates); current-FY EPS is the
+  latest ongoing range's midpoint (AEP gives no GAAP equivalent: FY2007 $2.90-3.00 from the 8-K of 2007-10-09, FY2008 $3.10-3.30 then
+  $3.15-3.25, FY2009 $3.00-3.40 from the 8-K of 2008-12-02, $2.75-3.05 from the 8-K of 2009-03-30, $2.90-3.05); no revenue or margin guide,
+  so BASE is the latest quarter's revenue growth plus the buyback, read from the release's revenue to $0.1 billion until the 10-Q's (or for
+  a Q4 the 10-K's quarterly) statement is public (`stmt`), the operating margin n/r before it (13 dates); signals Utility Operations'
+  ongoing earnings and total domestic retail KWH (the releases' tables), revenue, the operating margin and ongoing EPS, rule T on the
+  releases' and 10-Ks' 1997-2006 values as published (Utility from 2003, KWH from 2002); dividends from the 10-Qs; DURABLE (no 10-K says
+  cyclical), no live theme; "AEP OnSite Partners", "Wind Catcher" and "North Central Wind" join the anachronism list; CHEAP 69, FAIR 20,
+  RICH 16 of 105 dates; the signals at BEAR move 56 classes, FY1998-FY2000 kept at GAAP 49, GAAP throughout 43, FY2000 kept 36; verbatim
+  179/179, controls 47 (6 inert, 0 earlier), leak scan 0, forward references 0, self-text 0 misses, firewall 0 changes at 20 cutoffs;
+  any AEP profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input;
+  the D, PCG, VST and CEG batches are separate (retro/README.md, "AEP").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

@@ -4746,6 +4746,24 @@
     "first_seen": "2023-03-07",
     "approx": true,
     "note": "Vistra's nuclear, retail and renewables subsidiary (VST): the earliest EDGAR full-text search hit under Vistra's CIK 1692819 (10-K, 10-Q and 8-K, every page), the 8-K 0001193125-23-062837 (Items 1.01 and 8.01), accepted 2023-03-07 14:47 ET (during the session); not read beyond the search result; no model of any ticker contains it (retro/README.md, \"VST\")"
+   },
+   {
+    "term": "AEP OnSite Partners",
+    "first_seen": "2016-02-24",
+    "approx": true,
+    "note": "AEP's distributed generation subsidiary (AEP 2008-2009), the earliest file date in EDGAR full-text search results for filings under CIK 4904 (from 2001; 100 hits, all returned, none before it in a search to 2026-12-15); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Wind Catcher",
+    "first_seen": "2017-07-27",
+    "approx": true,
+    "note": "AEP's Wind Catcher Energy Connection wind project (AEP 2008-2009), the earliest file date in EDGAR full-text search results for filings under CIK 4904 (from 2001; 20 hits, all returned, none before it in a search to 2026-12-15); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "North Central Wind",
+    "first_seen": "2019-07-25",
+    "approx": true,
+    "note": "AEP's North Central Wind Energy Facilities (AEP 2008-2009), the earliest file date in EDGAR full-text search results for filings under CIK 4904 (from 2001; 49 hits, all returned, none before it in a search to 2026-12-15); an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }
