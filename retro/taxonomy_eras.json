@@ -4710,6 +4710,54 @@
     "first_seen": "2022-03-02",
     "approx": false,
     "note": "a component of Citigroup's Legacy Franchises (C 2022-2026): first in the filings read for C 2018-2026 in the summary historical financial information of the 8-K 0001104659-22-028867 (Item 7.01), accepted 2022-03-01 19:31 ET (after the close: counts from 2022-03-02); no earlier filing read names it"
+   },
+   {
+    "term": "San Bruno",
+    "first_seen": "2010-09-10",
+    "approx": true,
+    "note": "the September 2010 natural gas pipeline explosion in San Bruno, California (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Public Safety Power Shutoff",
+    "first_seen": "2018-06-11",
+    "approx": true,
+    "note": "PG&E's later de-energization program (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Camp Fire",
+    "first_seen": "2018-11-13",
+    "approx": true,
+    "note": "the November 2018 Northern California wildfire (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Tubbs Fire",
+    "first_seen": "2019-01-25",
+    "approx": true,
+    "note": "the October 2017 Northern California wildfire (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Kincade Fire",
+    "first_seen": "2019-11-07",
+    "approx": true,
+    "note": "the October 2019 Northern California wildfire (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Fire Victim Trust",
+    "first_seen": "2019-12-09",
+    "approx": true,
+    "note": "the trust of PG&E's 2020 plan of reorganization (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Dixie Fire",
+    "first_seen": "2021-07-29",
+    "approx": true,
+    "note": "the July 2021 Northern California wildfire (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Pacific Generation",
+    "first_seen": "2022-10-27",
+    "approx": true,
+    "note": "PG&E's later generation subsidiary (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }
