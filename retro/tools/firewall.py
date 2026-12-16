@@ -146,6 +146,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2018-01-01 D            # D 2014-2017: also planted theme readings, watch-list quotes, 2017 segment names and a later name
     python3 retro/tools/firewall.py 2022-01-01 D            # D 2018-2021: also planted EV and CRYPTO readings, vintage segment names, an excluded year, successor segments and an EPS scope
     python3 retro/tools/firewall.py 2010-01-01 DTE          # the DTE series (DTE Energy Company) in staging/retrospective (retro/README.md, "DTE")
+    python3 retro/tools/firewall.py 2014-01-01 DTE          # DTE 2010-2013: also a planted CLOUD reading, utility and segment names and a sales note
     python3 retro/tools/firewall.py 2010-01-01 DUK          # the DUK series (Duke Energy Corporation) in staging/retrospective (retro/README.md, "DUK")
 
 Plants a print, a history vintage, an event per live theme and a company name (UNP: also a guide and a
@@ -813,6 +814,7 @@ PLANT = {"ACN": dict(quarter="Q9 FY99", revenue_lc=-60, margin_bp=-999, fy_eps_g
                      elec_pct=-60.0, gwh_pct=-60.0, margin=-50.0, margin_prior=50.0, margin_bp=-10000.0, eps_q=0.01, eps_q_prior=9.99,
                      eps_pct=-99.9, eps_basis="as reported", eps_note="PLANTED", diluted_shares_m=1.0, next_print="PLANTED",
                      source_title="PLANTED", rows={"PLANTED": "PLANTED"},
+                     segment_label="PLANTED", utility_name="PLANTED", gwh_note="PLANTED",   # the 2010-2013 fields (DTE 2010-2013)
                      raw=dict(rev_m=4, rev_prior_m=10, oi_m=-2, oi_prior_m=5, elec_m=4, elec_prior_m=10, gwh=4, gwh_prior=10,
                               eps_gaap=0.01, eps_gaap_prior=9.99, eps_op=0.01, eps_op_prior=9.99, dil_sh_m=1.0)),
          "DUK": dict(quarter="Q1 2099", fy=2099, q=1, release="PLANTED", release_time="PLANTED", sales_b=0.004, sales_pct=-60.0,
@@ -3926,6 +3928,7 @@ try:
                  tax_rate=0.99, prev_fy_elec_pct=-60.0, prev_fy_gwh_pct=-60.0, prev_fy_elec_m=1.0, prev_fy_gwh=1.0,
                  prev_fy_sales_growth=-60.0, cash_b=99.0, fcf_b=99.0, margin_signal_name="PLANTED",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0})
+        v.update(theme_note="PLANTED", utility_name="PLANTED")     # (DTE 2010-2013) the vintage's CLOUD reading and the utility's name
         for g in f["guides"]:
             if g.get("doc") == "PLANTED":
                 for k in ("eps_guide", "rev_guide", "rev_guide_label", "volume_guide"):

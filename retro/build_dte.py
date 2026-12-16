@@ -297,8 +297,16 @@ def build(as_of, facts, raw, spx, engine, out):
     if [k for _, k, _ in live] == ["OFFSHORE"]:
         why = h["why"] + ("; no disruption theme in the registry is live for an electric and gas utility on this date (OFFSHORE is "
                           "scoped to '" + live[0][2] + "'), so the watch list is empty")
+    elif [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"]:
+        # (DTE 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the D, NEE and ETR 2010-2013 wording), and
+        # the vintage's own reading of its 10-K
+        assert h.get("theme_note"), (as_of, "the vintage needs its own reading of the CLOUD theme")
+        scopes = ", ".join(f"{k} {'is scoped to' if i_ == 0 else 'to'} '{sc}'" for i_, (_, k, sc) in enumerate(live))
+        why = h["why"] + ("; no disruption theme in the registry is live for an electric and gas utility on this date (of the live themes, "
+                          f"{scopes}: none names an electric or gas utility, and {h['theme_note']}), so the watch list is empty")
     else:
-        sys.exit(f"{as_of}: a theme beyond OFFSHORE is live ({[k for _, k, _ in live]}); decide its reading on DTE's own words first")
+        sys.exit(f"{as_of}: a theme beyond OFFSHORE and CLOUD is live ({[k for _, k, _ in live]}); decide its reading on DTE's own words "
+                 "first")
     kind, pit_risk = "DURABLE", 2
     if not g and shown:
         cat3 = (f"(3) The {fy_now} operating EPS guidance (${money(shown[-1]['eps_lo'])}-{money(shown[-1]['eps_hi'])}, {shown[-1]['doc']}) — "
@@ -309,7 +317,9 @@ def build(as_of, facts, raw, spx, engine, out):
     else:
         cat3 = f"(3) A {fy_now} EPS guidance range — none in any filing; FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the multiple"
     rw = latest["raw"]
-    cat4 = (f"(4) Detroit Edison's electric sales — {latest['gwh_pct']:+.1f}% in {latest['quarter']} ({rw['gwh_prior']:,.0f} to "
+    uname = latest.get("utility_name", "Detroit Edison")     # (DTE 2010-2013) DTE Electric from the Q4 2012 release, as it prints it
+    seg = latest.get("segment_label", "Electric Utility (Detroit Edison)")
+    cat4 = (f"(4) {uname}'s electric sales — {latest['gwh_pct']:+.1f}% in {latest['quarter']} ({rw['gwh_prior']:,.0f} to "
             f"{rw['gwh']:,.0f} GWh): the Michigan economy and the auto industry, weather and Electric Choice")
 
     after_print = [p for p in prints if p["published"] < as_of and not any(p["published"] < d < as_of for d in days)]
@@ -335,9 +345,9 @@ def build(as_of, facts, raw, spx, engine, out):
 
     latest_keys = ("quarter", "release", "sales_b", "sales_pct", "margin", "margin_bp", "elec_pct", "gwh_pct",
                    "eps_q", "eps_q_prior", "eps_pct", "eps_basis")
-    volumes = (f"the release's segment net income: Electric Utility (Detroit Edison) {latest['elec_pct']:+.1f}% (${rw['elec_prior_m']:,.0f}M "
-               f"to ${rw['elec_m']:,.0f}M reported); Detroit Edison's total electric sales {latest['gwh_pct']:+.1f}% ({rw['gwh_prior']:,.0f} to "
-               f"{rw['gwh']:,.0f} GWh, the sales analysis); operating revenues {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to "
+    volumes = (f"the release's segment net income: {seg} {latest['elec_pct']:+.1f}% (${rw['elec_prior_m']:,.0f}M "
+               f"to ${rw['elec_m']:,.0f}M reported); {uname}'s total electric sales {latest['gwh_pct']:+.1f}% ({rw['gwh_prior']:,.0f} to "
+               f"{rw['gwh']:,.0f} GWh, the sales analysis" + (f"; {latest['gwh_note']}" if latest.get("gwh_note") else "") + f"); operating revenues {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to "
                f"${rw['rev_m']:,.0f}M); operating income ${rw['oi_prior_m']:,.0f}M to ${rw['oi_m']:,.0f}M; EPS: {latest['eps_note']}")
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
@@ -418,7 +428,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}   # {dil_note}
 GROUPS          = {R([tuple(g_) for g_ in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, the Electric Utility segment's net income {h['prev_fy_elec_pct']:+.1f}% (${h['prev_fy_elec_m']:,.0f}M), Detroit Edison's electric sales and deliveries {h['prev_fy_gwh_pct']:+.1f}% ({h['prev_fy_gwh']:,.0f} GWh); {latest['quarter']} operating margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, the Electric Utility segment's net income {h['prev_fy_elec_pct']:+.1f}% (${h['prev_fy_elec_m']:,.0f}M), {h.get('utility_name', 'Detroit Edison')}'s electric sales and deliveries {h['prev_fy_gwh_pct']:+.1f}% ({h['prev_fy_gwh']:,.0f} GWh); {latest['quarter']} operating margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")}
 BALANCE_TEXT    = {R(f"{h['fy_label']} year-end cash ${h['cash_b']:.3f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
