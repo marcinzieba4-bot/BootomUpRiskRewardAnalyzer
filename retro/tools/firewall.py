@@ -129,6 +129,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-01-01 AEP          # AEP 2018-2021, and the cutoffs retro/README.md, "AEP 2018-2021" lists
     python3 retro/tools/firewall.py 2026-12-12 AEP          # AEP 2022-2026, and the cutoffs retro/README.md, "AEP 2022-2026" lists
     python3 retro/tools/firewall.py 2010-01-01 WEC          # the WEC series (Wisconsin Energy Corporation) in staging/retrospective (retro/README.md, "WEC")
+    python3 retro/tools/firewall.py 2014-01-01 WEC          # WEC 2010-2013 (the 2011 split, the investor presentations' ranges, the declared dividends; retro/README.md, "WEC 2010-2013")
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
     python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
@@ -3827,7 +3828,11 @@ try:
                  groups_basis="PLANTED", margin_signal_name="PLANTED", kind_text="PLANTED", pe_window_start="2099-01-01",
                  revenue_usd_b={**v["revenue_usd_b"], "2099": 0.01}, diluted_shares_m={**v["diluted_shares_m"], "2099": 1.0},
                  eps_gaap={**v["eps_gaap"], "2099": 0.01}, fiscal_year_ends={**v["fiscal_year_ends"], "2099": "2099-12-31"},
-                 one_off_tests={"2099": "PLANTED"})
+                 one_off_tests={"2099": "PLANTED"}, cloud_words="PLANTED",
+                 eps_published={y: "2099-01-01" for y in v["eps_normalized"]},
+                 shares_published={y: "2099-01-01" for y in v["diluted_shares_m"]})     # (WEC 2010-2013) the later vintage's basis dates
+        f["dividends"].append({"published": later, "source": last["source"], "quarterly": 9.99, "note": "PLANTED",
+                               "declared": True})                               # (WEC 2010-2013) a later declared rate
         f["guides"] = [g for g in f["guides"] if g.get("doc") != "PLANTED"]
         for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
