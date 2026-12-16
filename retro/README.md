@@ -61847,6 +61847,165 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are added to `staging/retrospective/D/FINDINGS.md`: hypotheses, never inputs.
 
+### D 2014-2017: 208 weekly dates, 2014-01-10 to 2017-12-29
+
+The owner asked for 2014-2017 ("find newest code. do retrospective analysis for D, 2014-2017. same rules as before"); the code is branch
+`claude/peaceful-goodall-nfkhoa` at c7577667fa (the coordinating session's merge of D 2010-2013), and nothing else was merged in. Built in a
+new session without opening D's 2008-2013 outcomes, `SERIES.md` or `FINDINGS.md`; only SO's, NEE's, ETR's, EIX's, KMI's and WMB's sections
+and the ETR and NEE builders were read, for method encodings. A full-data batch: on 2026-12-16 `www.sec.gov` and `data.sec.gov` served
+`edgar.py`'s generic client name, and EDGAR full-text search answered it for the anachronism dates. The range starts on Monday 2014-01-06
+(2014-01-03 shares ISO week 2014-W01 with the last built date, 2013-12-31), so its first date is 2014-01-10.
+
+```bash
+python3 retro/tools/edgar.py fetch 715957 DIR --from 2014-01-01 --to 2017-12-31 --forms 10-K 10-K/A 10-Q 8-K 8-K/A
+python3 -I retro/generators/d/gen_d_1417.py --filings DIR     # appends to retro/facts/D.json, every earlier fact asserted unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist_d_1417.json  # 312/312
+python3 retro/build_d.py --weekly 2008-01-01 2013-12-31       # the regression: the 314 earlier models byte for byte
+python3 retro/build_d.py --weekly 2014-01-06 2017-12-31       # 208 dates
+python3 retro/generators/d/controls_d_1417.py; python3 retro/generators/d/sens_d_1417.py SCRATCH
+```
+
+With the 2008-2013 downloads in the same folder, `gen_d.py`, `gen_d_1013.py --facts-in` and `gen_d_1417.py --facts-in` regenerate
+`retro/facts/D.json` byte for byte. Read, by the session's model directly: the sixteen earnings releases of Q4 2013 to Q3 2017 (Schedule 1's
+segment and consolidated operating earnings, reported earnings, EPS and diluted shares; from Q2 2016 the release's own consolidated statement
+of income; the reconciliations of each year's operating to reported earnings, read cell by cell from the HTML: after-tax tables to Q1 2016,
+pre-tax tables with a tax line from Q2 2016, each figure in the header column nearest its cell, the items summed to the table's totals and
+reported earnings plus the adjustments to operating earnings, in every column; the headline guidance bullets and paragraphs); the
+FY2013-FY2016 10-Ks (Item 6's five years, the statements of income and cash flows, the MD&A segment table, the segment note, the quarterly
+financial data, Item 1 and Item 1A, the Marcellus conveyances, the Questar and Wexpro sentences); the 10-Qs of Q1 2014 to Q1 2016 (the
+statement of income's operating revenue only); the 8-K of 2017-05-10 (Items 5.03 and 5.07, the change of name); the Questar 8-K of 2016-02-01
+(Item 7.01, the merger agreement and its slides, words on 2017-2018 growth and accretion, no number for a year the models use); every other
+8-K by its items and first paragraph (officers and compensation, annual meetings, debt and equity offerings, the at-the-market and forward
+sale agreements, the equity units, the bylaw amendment, the Questar completion of 2016-09-16, the shareholder proposals date). **Not read:**
+the 10-Qs beyond their revenue line, the Earnings Release Kits and Guidance Kits the releases point to on the website, the analyst meeting of
+2015-02-09 (its 2015 guidance was not filed), the proxies and the calls. Sources `D61`-`D88`. Decided on 2026-12-16, before any 2014-2017
+outcome was computed:
+
+- **EPS, the frozen rule applied item by item on each year's final reconciliation** (the Q4 release's table for the year, as in 2010-2013).
+  The decommissioning trusts' net gains stay a recurring mark ('Net gain in nuclear decommissioning trust funds', from Q1 2017 'Net gain on
+  NDT funds'); every other item of 2013-2017 is a one-off: the Brayton Point and Kincaid discontinued operations, the gas infrastructure
+  impairment and Producer Services repositioning, the biennial review orders, the O&M and organizational design initiatives (severance), the
+  ARO revision, the unregulated retail goodwill write-off, the North Anna and offshore wind charges of the 2014 Virginia legislation, the
+  liability management exercise's call premiums, the deferred fuel write-off, the ash pond and landfill closure charges (a type that recurs in
+  2014, 2015 and 2016, each a listed charge for a rule's or settlement's future closure costs, read as the Dominion Capital charges and NUG
+  buyouts were in 2008), the Questar transaction, transition and integration costs, Hurricane Matthew, the regulatory asset write-off, a
+  divestiture tax settlement and deferred taxes refundable to customers. So:
+  - **2013 GAAP:** $2.93 in the Q4 2013 release (its operating $3.25 also removes $39M of trust gains), then the FY2013 10-K's $3.09 from
+    continuing operations; its one-offs ($223M after tax) are far under its income.
+  - **2014 operating $3.43, 2015 operating $3.44** (GAAP $2.24, $3.20): their tables, in every release that prints them, list no trust gains
+    (folded into other items, as in 2010).
+  - **2016 operating $3.80** (GAAP $3.44): the Q2 and Q3 2016 releases list the trusts' 2016 gains ($13M and $29M pre-tax year to date), but
+    the Q4 2016 release, the year's final list, folds them into other items, so the year's own list carries no recurring item (the 2010
+    reading; asserted). The batch's EPS call (FY2016 at GAAP: 6 classes).
+  - **2012 back in the history at $2.49.** The FY2012 vintage excluded 2012 as distorted; the FY2013 10-K restates it from continuing
+    operations (Brayton Point and Kincaid discontinued: $2.49, income $1,427M), so the test is re-run on the restated year (the WFC 2022
+    re-test): every row of the Q4 2013 release's 2012 table but the discontinued operations, $1,425M after tax with the combined plant rows in
+    full, is under that income, and the FY2013 10-K's own footnote lists only the $303M Kewaunee charge inside continuing operations, so 2012
+    is kept from 2014-02-28 (`fy2012` note in each vintage's normalization; 2 classes the other way). 2011 is $2.55 from continuing operations
+    (the FY2013 10-K), 2009 $2.19.
+  - Each year from the latest filing that reports it; 2000-2007 keep the FY2008 vintage's operating figures, 2010 its operating $3.34.
+- **The guides and their basis.** Every guide is an operating EPS range (no GAAP equivalent), used at its midpoint until a release's
+  reconciliation of the year shows a recurring item with a nonzero year-to-date figure (`basis_statements`, computed from the tables): 2014
+  and 2015 have none (their tables never list trust gains), 2016 from the Q2 2016 release, 2017 from the Q1 2017 release. So FY2014E $3.50
+  ($3.35-3.65) on every date of 2014 from 2014-01-31; FY2015E: the Q4 2014 release (2015-02-06, accepted 16:12 ET, after the close, so dated
+  2015-02-09) guides only the first quarter and points to an analyst meeting whose 2015 guidance was not filed, so FY14's $3.43 stands to
+  the Q1 2015 release, then $3.675 ($3.50-3.85); FY2016E $3.80 ($3.60-4.00) from 2016-02-02, then FY15's $3.44 from 2016-08-04; FY2017E
+  $3.65 ($3.40-3.90) from 2017-02-02, then FY16's $3.80 from 2017-05-05 (the rollover rule). No revenue or margin guide in numbers, so BASE
+  stays the latest quarter's operating revenue growth plus the buyback.
+- **Revenue.** To Q1 2016 the releases print no revenue: a print's revenue is its 10-Q's statement of income, from the print's own date where
+  the 10-Q was public that day (Q1 2014, `rev_source`) and from the 10-Q's own date otherwise (`rev_later`, now also a 10-Q's: Q2 2014 on
+  2014-07-31, Q3 2014 on 2014-11-04, Q1 2015 to Q1 2016 a day after their releases); a Q4 print's from the next 10-K's quarterly data (Q4
+  2013, Q4 2014, Q4 2015); until then the print's revenue growth and margin are n/r (`d2_engine.py.tmpl`) and BASE takes the latest quarter
+  whose revenue is public. From the Q2 2016 release the releases print their statement of income again, and the print's revenue is the
+  release's own (Q4 2016's year too, $11,733M, the 10-K's $11,737M from its date).
+- **Questar** (agreed 2016-02-01, completed 2016-09-16) is text until it closes and in the figures as published from Q3 2016: Gas
+  Infrastructure (Dominion Energy) and revenue carry it against year-ago quarters without it (revenue +20.6% in Q4 2016, +15.8% in Q1 2017),
+  pro forma figures unused; the 2016 equity issued for it reaches BASE through the diluted shares. Dominion Midstream Partners (listed
+  October 2014) is consolidated, EPS on net income attributable to Dominion, as published.
+- **The 2017 rename of the segments.** The Q2 2017 release: "In connection with its corporate rebranding, Dominion Energy changed the names of
+  its principal operating segments to Power Delivery, Power Generation and Gas Infrastructure from Dominion Virginia Power, Dominion
+  Generation and Dominion Energy, respectively." The same segments, so the signals read Power Generation and Power Delivery plus Gas
+  Infrastructure (`gen_label`, `segment_note`; new in `build_d.py`), against the year-ago quarters the release shows.
+- **The company's name.** Dominion Energy, Inc. from the 8-K of 2017-05-10 (Articles of Amendment effective that day; accepted 16:18 ET, so
+  2017-05-11; `company_names`, the SPGI and NEE encoding, new in `build_d.py`), NYSE: D unchanged.
+- **Release timing.** Every release came before the open but Q4 2014's (above); the Q4 2013 and Q3 2014 releases came on a Friday
+  (2014-01-31, 2014-10-31), so those weeks are dated the release day. The 10-Ks: FY2013 2014-02-27 17:37 ET (dated 2014-02-28), FY2014
+  2015-02-27 and FY2015 2016-02-26 during the session, FY2016 2017-02-28 before the open.
+- **Dividends:** $2.40 a year from the Q4 2013 release, $2.80 from the Q4 2015 release; 2015's $2.59 and 2017's $3.02 first appear in the
+  FY2014 and FY2016 10-Ks (the Q4 2016 release says only "an increase of 8 percent"), so the vintages carry them from their dates.
+- **Themes.** ECOMMERCE (2015-01-01), STREAMING (2015-08-04) and ENERGY_TRANSITION (2015-12-12) go live in the range; each vintage carries its
+  own 10-K's reading of every live theme (`theme_reads`, the ETR encoding, new in `build_d.py`): no FY2013-FY2016 10-K contains "cloud",
+  "e-commerce", "ecommerce", "streaming", "proved reserves" or "coal reserves" (asserted). ENERGY_TRANSITION, scoped to stranded oil, gas and
+  coal reserves and refining, is read as out of scope on the FY2013-FY2015 10-Ks (no reserves of Dominion's own: of the Marcellus development
+  rights it conveys under its storage fields it keeps "an overriding royalty interest in gas produced from the acreage", a royalty with no
+  reserves stated, and the coal and gas its fleet burns are bought; the ETR and KMI reading) and **on the watch list from the FY2016 10-K**
+  (2017-02-28), which says "Wexpro develops and produces natural gas from reserves supplied to Questar Gas under a cost-of-service framework."
+  and, of the greenhouse gas rules, "However, such expenditures, if material, could make Dominion's and Virginia Power's generation
+  facilities uneconomical to operate, result in the impairment of assets, or otherwise adversely affect Dominion's or Virginia Power's results
+  of operations, financial performance or liquidity.": a holder of reserves, company-acknowledged, no market read (the SO and NEE rule;
+  `reserves_quote`, `transition_quote`). No factor pair, so only text changes (by construction, no class). DURABLE, risk 2: no FY2013-FY2016
+  10-K contains "cyclical" (asserted).
+- **No split, distribution or listing change** in the range; the builder still refuses an unencoded one, and a theme outside the five.
+- **Anachronism list:** "Dominion Energy Virginia" and "Dominion Energy Midstream" (first in EDGAR full-text search on 2017-05-15) and
+  "Virginia Clean Economy Act" (2020-03-16) join `taxonomy_eras.json`, each with no filing of 2001 to the day before naming it; no model of
+  any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 208 dates** (no error, no warning; the loop was stopped once by the session's 30-minute limit at 184 dates, which left `index.json` half-written: it was restored from git, the remaining 24 dates and the interrupted one run again, and the index rebuilt with `retro_tool index`, which parses).
+- **Verbatim:** 312 of 312 strings in their own filings. **Regression:** the 314 models of 2008-2013 rebuild byte for byte with the extended
+  builder and sheet.
+- **Controls** (`controls_d_1417.py`, in memory): 53 controls (each print's Generation earnings, each Q4 print's full-year EPS, each later 10-Q or 10-K revenue, each vintage's last-year revenue, each guide's lower bound, each dividend, each basis statement removed, the name change and the FY2016 vintage's reserves quote): none changes a model dated before its publication, and all 53 change the first weekly date on or after it (the display-only guides change their dates' text).
+- **Leak scan:** 70 hits in 41,872 (model, later token) pairs (12,353 later tokens dropped as already carried), all reviewed: 57 are the
+  phrase "after the close" (the acceptance-time words of earlier sources' `filed` fields, which the Q4 2014 release's carries too) and 3 the
+  token '11.68' in the models of 2015-05-05 to 2015-05-22, whose computed FY2015E revenue ($11.68B) equals by chance the FY2015 10-K's
+  $11,683M; no later fact. The latest print in force shows a token of its own in 208 of 208 models.
+- **Forward references:** 0 in 76 dated facts. **Self-text:** 0 misses of 713 tokens over 76 facts with `--allow April May Delivery 2002
+  '$223M'` (the next print's months from the builder's template, the segment key, "the AAPL FY2002 test" and the sum of the Q4 2013 release's
+  listed one-offs, which the release does not print as a total); without it, those 5 tokens of the Q4 2013 print.
+- **Firewall:** it passes at all 32 cutoffs (2014-01-17, the first week after the first built date; every print, vintage, later 10-Q
+  or 10-K revenue, guide, basis statement, dividend and name date of the range; the three theme live dates, 2015-01-01, 2015-08-04 and
+  2015-12-12; and 2018-01-01: 315 to 522 dates each), 0 files changed and no planted text. Besides the 2008-2013 plants, the D plant now
+  carries a planted reading of every live theme (`theme_reads`), planted watch-list quotes (`reserves_quote`, `transition_quote`), planted
+  2017 segment names and rename sentence on the planted print, and a later change of the company's name; run after the build and validation
+  outputs were committed and pushed, before any outcome.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 191, FAIR 16, CHEAP 1.** 2014: RICH 51; 2015: RICH 53; 2016: RICH 52; 2017: RICH 35, FAIR 16, CHEAP 1. Legacy tiers: AVOID
+  191, WATCHLIST 17.
+- Dominion's window median rises from 16.0x to 19.4x as 2004-2008's low multiples leave it and 2012 comes back (from 2014-02-28), the 10th
+  percentile 12.9-13.1x; the stock trades at 17.7-27.2x the current-year EPS: 27.2x on FY11's $2.49 in January 2014, 19.4x on FY14E $3.50,
+  22.3x on FY14's $3.43 standing for FY2015 (2015-02-10 to 2015-04-28), 18.4-22.2x on the 2015-2016 guides and FY15's $3.44, the 56th-100th
+  percentile: RICH and AVOID on every date to 2017-01-27.
+- **2017:** CHEAP on 2017-02-02 (FY17E $3.65 at 19.6x, the 62nd percentile, BASE on Q4 2016's +20.6% revenue with Questar), FAIR on the 12
+  dates to 2017-04-28 and on 2017-06-30 to 2017-07-28 (not 2017-07-21), RICH elsewhere (FY16's $3.80 at 19.9-22.3x).
+
+How far each call moves the classes (`sens_d_1417.py`, offline with `retro_tool`'s classifier; no outcome consulted):
+- every data signal at its BEAR value: 17 classes (FAIR to RICH 16, CHEAP to RICH 1; 2017); at XBULL: 6 (RICH to FAIR, 2017);
+- BASE at 0% on the Questar quarters (Q4 2016 to Q3 2017, the acquired revenue against year-ago quarters without it): 17 classes (FAIR to
+  RICH 16, CHEAP to RICH 1): every non-RICH date of the range rests on Questar's revenue in BASE, the batch's largest call;
+- a five-year P/E window: 25 classes (RICH to FAIR 10, FAIR to CHEAP 15; 2015-12-11 to 2017-07-21) and 18 tiers;
+- FY2016 at GAAP ($3.44, the folded trusts' gains read as recurring): 6 classes (FAIR to RICH 4, FAIR to CHEAP 2; 2017);
+- GAAP EPS for 2014-2016 ($2.24, $3.20, $3.44): 6 classes, the same dates;
+- the 2016-2017 operating guides used all year (no basis statement): 4 classes (FAIR to RICH, 2017-06-30 to 2017-07-28);
+- the trusts' gains read as a one-off (2013 at $3.25, every guide used): 4 classes, the same;
+- no EPS guide at all: 3 classes (FAIR to CHEAP, February-March 2017);
+- FY2012 still excluded (no re-test on the restated figure): 2 classes.
+The 2014-2016 RICH calls hold under every tested encoding but the five-year window (10 of them turn FAIR from 2015-12-11); the 2017 FAIR
+and CHEAP calls move with Questar's revenue in BASE and with the signals at BEAR.
+
+Judgement calls that could carry hindsight:
+- FY2016 at its operating $3.80 because the Q4 2016 release's final list folds the trusts' gains into other items, though two earlier 2016
+  releases had listed them (6 classes; GAAP for 2014-2016: 6);
+- 2012 re-tested on the FY2013 10-K's continuing figure and kept at $2.49 (2 classes);
+- the trusts' gains still read as a recurring mark and the ash pond closure charges, the Questar costs and the organizational design
+  severance as one-offs, by a builder who knows how Dominion's items ran later;
+- the Questar quarters in BASE as published, pro forma figures unused (BASE at 0% on them: 17 classes, every non-RICH date);
+- ENERGY_TRANSITION on the watch list from the FY2016 10-K's Wexpro words and out of scope before (text only, by construction), the Marcellus
+  royalty interests read as no reserves;
+- the signals and their 1997-2006 thresholds, frozen in 2008 (17 classes at BEAR, 6 at XBULL); and the parts of the filings not read (above).
+
+The hindsight results are added to `staging/retrospective/D/FINDINGS.md`: hypotheses, never inputs.
+
 ## PCG (PG&E Corporation): the eightieth ticker, in staging, 2008-2009
 
 The PCG series is built apart from the other tickers and shares nothing with them but the machinery: its own fact sheet

@@ -3365,7 +3365,27 @@ touching either directory.
   new); dividends $1.83 to $2.25 a year from the Q4 releases; CLOUD (live 2012-10-30) out of scope, no 10-K naming the cloud, DURABLE;
   "Greensville County Power Station" and "Dominion Energy Questar" join the anachronism list; RICH 173, CHEAP 20, FAIR 16 of 209 dates
   (RICH on all 141 from 2011-04-29); the signals at BEAR move 36 classes, operating EPS throughout 33; built in a new session without
-  opening the 2008-2009 outcomes or findings (retro/README.md, "D 2010-2013").
+  opening the 2008-2009 outcomes or findings (retro/README.md, "D 2010-2013"). From 2014 (a full-data batch, `gen_d_1417.py` appending
+  to the 2008-2013 sheet, every earlier fact asserted unchanged): 208 dates, 2014-01-10 to 2017-12-29, none refused, no Yahoo factor; the
+  FY2013-FY2016 10-Ks are four more vintages; each year's final reconciliation read item by item as before (the reconciliations are
+  after-tax tables to Q1 2016 and pre-tax tables with a tax line from Q2 2016, read from the HTML), the trusts' net gains still a recurring
+  mark and every other item a one-off (the ash pond closure charges, the Questar costs and the organizational design severance among them):
+  2013 GAAP ($2.93, then $3.09 from continuing operations), 2014 $3.43, 2015 $3.44 and 2016 $3.80 operating (GAAP $2.24, $3.20, $3.44; the
+  Q4 2016 release folds the 2016 trust gains, listed by the Q2 and Q3 releases, into other items, the 2010 reading: 6 classes); 2012 is
+  re-tested on the FY2013 10-K's continuing $2.49 and kept (the WFC re-test, 2 classes); the operating guides used until each year's first
+  reconciliation with trust gains (2016 from Q2 2016, 2017 from Q1 2017; none for 2014-2015), and the Q4 2014 release (after the close on
+  Friday 2015-02-06, dated 2015-02-09) gives no 2015 range (an unfiled analyst meeting), so FY14's $3.43 stands to the Q1 2015 release; a
+  print's revenue is the 10-Q's to Q1 2016 (from the 10-Q's own date when later, `rev_later`, n/r before) and the release's own statement
+  from Q2 2016; Questar (completed 2016-09-16) in the figures as published, pro forma unused, so BASE carries its revenue in Q4 2016 to Q3
+  2017 (BASE at 0% there moves all 17 non-RICH dates, the batch's largest call); the segments renamed Power Delivery, Power Generation and
+  Gas Infrastructure from the Q2 2017 release, the same lines (`gen_label`, `segment_note`); Dominion Energy, Inc. from 2017-05-11
+  (`company_names`, new in `build_d.py`); dividends $2.40, $2.59, $2.80, $3.02; DURABLE; every live theme read on each 10-K's words
+  (`theme_reads`, the ETR encoding), ECOMMERCE and STREAMING out of scope, ENERGY_TRANSITION out of scope on the FY2013-FY2015 10-Ks (no
+  reserves of its own, the Marcellus royalty interests no reserves stated) and on the watch list from the FY2016 10-K's Wexpro reserves
+  (company-acknowledged, text only; the SO and NEE rule); "Dominion Energy Virginia", "Dominion Energy Midstream" and "Virginia Clean
+  Economy Act" join the anachronism list; RICH 191, FAIR 16, CHEAP 1 of 208 dates (RICH on every date to 2017-01-27); a five-year window
+  moves 25 classes, the signals at BEAR 17; built in a new session without opening the 2008-2013 outcomes or findings (retro/README.md,
+  "D 2014-2017").
   PCG (PG&E Corporation, NYSE: PCG, CIK 1004980), the eightieth ticker, sits in `staging/retrospective/PCG` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the EIX machinery (`build_pcg.py`,
   `pcg_engine.py.tmpl`, `retro/generators/pcg/`); the 10-K is combined with Pacific Gas and Electric Company, so PG&E Corporation's
