@@ -3232,5 +3232,30 @@ touching either directory.
   179/179, controls 47 (6 inert, 0 earlier), leak scan 0, forward references 0, self-text 0 misses, firewall 0 changes at 20 cutoffs;
   any AEP profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input;
   the D, PCG, VST and CEG batches are separate (retro/README.md, "AEP").
+  D (Dominion Resources, Inc., NYSE: D, CIK 715957; EDGAR's current name Dominion Energy, Inc.), the seventy-ninth ticker, sits in `staging/retrospective/D` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the ETR
+  machinery (`build_d.py`, `d_engine.py.tmpl`, `retro/generators/d/`); the 10-K is a combined filing with Virginia Electric and Power, so only
+  the parent's consolidated figures and per-share data are read; Yahoo's 2-for-1 split of 2007-11-20 precedes every built date and is the
+  `splits` record (per-share facts published before it halved by the shared on_basis helper, each history year by its own date; prices as
+  traded), the 1992 split before every fact; EPS is the company's operating EPS (GAAP 'adjusted for certain items') where every item it
+  excludes is a one-off (the ACN rule: 2000 $3.33 to 2007 $2.56 after the split, each from the latest Q4 release that prints it, FY2006
+  restated to $2.53 by the Q4 2007 release, `restates`, new), GAAP for 1997-1999 (no operating figure in any filing; 1999 $2.81 before the
+  extraordinary item from the FY2001 statement of income, not the selected data's $1.48 net income per share, 26 classes) and for 2008 ($3.16,
+  equal to operating), as the operating measure from the Q1 2008 release leaves out Peoples' and Hope's own earnings (two gas distribution
+  subsidiaries held for a pending sale, kept in continuing operations: the ETR 2004 and 2006 reading); no year near the one-off tests, so the
+  window runs ten full years; current-FY EPS the latest operating range's midpoint (FY2008 $3.05-3.15 from 2008-01-31), FY2007 none (FY06's
+  $2.58), and from the filings that state the Peoples and Hope exclusion for the year (`basis_statements`: the Q1 2008 release for 2008, the
+  Q4 2008 release for 2009) no range gives a field, no GAAP range being published, so FY07's $2.56 stands for FY2008 from 2008-05-02 and FY08's
+  $3.16 for FY2009 (the rollover rule; the batch's deciding call, 23 classes if the ranges are used as published); no revenue or margin guide,
+  so BASE is the latest quarter's operating revenue growth plus the buyback (dilution from the 2000 CNG merger's shares); the prints' EPS
+  operating where both quarters' items are one-offs (Q2-Q4 2007), reported otherwise; signals Dominion Generation's and the delivery and
+  energy segments' operating earnings (Schedule 1), revenue, EPS and the operating earnings margin under rule T over 1997-2006 (the segments
+  on the FY2003-FY2006 10-Ks' 2002-2006 changes); dividends $0.395 a quarter (the 8-K of 2007-10-29, after the split) and $0.4375 (the Q4 2008
+  release); DURABLE (no 10-K says cyclical), no live theme (the greenhouse gas words stay in the "why"); "Atlantic Coast Pipeline",
+  "Coastal Virginia Offshore Wind" and "Dominion Energy South Carolina" join the anachronism list; CHEAP 78, RICH 27 of 105 dates (RICH on
+  January 2008 and 2008-05-02 to 2008-10-03, CHEAP on every date of 2009); the signals at BEAR move 49 classes, 1999 at $1.48 26, GAAP EPS
+  throughout 24, the ranges as published 23; any D profile in `data/business_profiles.json`, `scripts/quality_classify.py`,
+  `reports/*.json` and the root's live models is a 2026 analysis, never an input; the AEP, PCG, VST and CEG batches are separate
+  (retro/README.md, "D").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
