@@ -60085,6 +60085,165 @@ Judgement calls that could carry hindsight:
   on the FY2025 10-K's stablecoin words and FIUSD, GLP1 and the others out of scope, and DURABLE on the 10-Ks' words: labels only (tested
   above: no class).
 
+## CEG (Constellation Energy Corporation): the eighty-second ticker, in staging, 2008-2023 requested from its 2022 listing (every date refused)
+
+The CEG series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/CEG.json`, generated from the filings by `retro/generators/ceg/gen_ceg.py`), builder (`retro/build_ceg.py`, a gate that
+decides whether method r2 can build a date and writes nothing but `GATE.md` when it cannot; the CHTR, FANG and MRNA encoding) and engine
+(`retro/templates/ceg_engine.py.tmpl`, a copy of the ETR electric-utility engine with every signal threshold unset and the signals renamed
+as placeholders, which stops with an error if any model is run on it, so no ETR value is carried). The method is still r2. No fact,
+parameter, outcome or finding of another ticker (ETR, NEE and SO included, and AEP, D, PCG and VST, the other tickers of this batch, built
+in other sessions) enters CEG's files, and neither does any 2026 analysis (`data/business_profiles.json`, its CEG entry included,
+`scripts/quality_classify.py`, `reports/*.json`, any signal model in the repository root). Exelon Corporation's and Exelon Generation
+Company, LLC's histories are not substituted (the CTVA and KMI rule). The symbol CEG was used before by Constellation Energy Group, Inc.
+(NYSE: CEG, CIK 1004440), a different issuer, which is not part of this series: Yahoo's CEG series starts on 2022-01-19 and holds no row
+of its stock (checked: `firstTradeDate` and the first timestamp are both 2022-01-19), and no row of it is used. Outputs go to
+`staging/retrospective/CEG/`, which holds only `GATE.md`, the builder's refusal of each date.
+
+```bash
+python3 retro/tools/edgar.py index 1868275 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1868275 <dir> --from 2021-12-01 --to 2023-12-31 --forms 10-12B 10-12B/A 10-K 10-Q 8-K 8-K/A
+python3 -I retro/generators/ceg/gen_ceg.py --filings <dir>                  # retro/facts/CEG.json and <dir>/checklist_ceg.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_ceg.json                 # 64/64
+python3 retro/build_ceg.py --weekly 2008-01-01 2023-12-31                   # 835 dates, every one refused, nothing written
+python3 retro/build_ceg.py --gate-md                                        # staging/retrospective/CEG/GATE.md (five ranges, 836 lines)
+python3 retro/build_ceg.py --ttm --weekly 2008-01-01 2023-12-31             # sensitivity: a trailing-twelve-month EPS (writes nothing)
+python3 retro/build_ceg.py --pro-forma --weekly 2008-01-01 2023-12-31       # sensitivity: the pro forma EPS counted (writes nothing)
+python3 retro/generators/ceg/controls_ceg.py                                # the gate's controls (14)
+for c in 2008-02-01 2010-01-01 2014-01-01 2018-01-01 2021-11-20 2021-12-09 2022-01-18 2022-02-01 2022-02-26 2022-05-13 2022-08-05 \
+         2022-11-09 2023-01-01 2023-02-17 2023-05-05 2023-08-04 2023-11-07 2024-01-01; do python3 retro/tools/firewall.py $c CEG; done
+```
+
+### CEG 2008-2023: requested, no date can be built
+
+**What the owner asked for and what could be built.** On 2026-12-16 the owner asked for CEG 2008-2023 on the same rules ("find newest
+code. do retrospective analysis for CEG, 2008-2023 (from its 2022 listing). same rules as before"), through the coordinating session
+that starts the AEP, D, PCG, VST and CEG range sessions; the newest code is its branch (`claude/peaceful-goodall-nfkhoa` at cfbc5b523c),
+checked out as the base with nothing else merged in, and this batch is on `claude/ceg-retro-2008-2023`. Under method r2 **no weekly date
+from 2008-01-04 to 2023-12-29 can be built** (835 ISO weeks; `GATE.md`'s five ranges list 836 lines, as 2013-12-31 and 2014-01-03 share
+an ISO week across the ranges' boundary, the CHTR, FANG and MRNA convention), so none was, and nothing was invented to fill the gap (the
+BKR 2018, CTVA, KMI, LYB, CHTR, FANG, MRNA, DOW and AWK precedents). Checked against the filings, before any price level was read (Yahoo
+was read for its CEG series' first date, its trading days and its event types only: it records 20 dividends and no split, so no factor
+needs an encoding and the close is the price as traded):
+
+- **No CEG share before 2022-01-19, and no regular-way close before 2022-02-02 (the listing rule; 735 dates).** Constellation Energy
+  Corporation (CIK 1868275) "a Pennsylvania corporation and a direct, wholly owned subsidiary of Exelon, was newly formed for the purpose of
+  separation and had not engaged in any activities except in preparation for the distribution" (the FY2021 10-K). Its first public filing
+  is the Form 10 of 2021-12-08 (before it, EDGAR lists confidential draft registration statements); the final information statement (8-K
+  of 2022-01-28, dated 2022-01-31): "Currently, there is no public market for our common stock." and "We anticipate that trading in shares
+  of our common stock will begin on a when-issued basis on or shortly before the record date and will continue up to and including the
+  distribution date."; the 8-K of 2022-02-02 (before the open): "Constellation will begin “regular way” trading on the Nasdaq Global Select
+  Market today under the symbol “CEG.”"; the FY2021 10-K: the distribution on 2022-02-01, "for every three shares of Exelon common stock held
+  on January 20, 2022", and "regular-way trading began on February 2, 2022". Yahoo's series starts with the when-issued days of 2022-01-19 to
+  2022-02-01, which are not read (the DOW rule): 733 dates have no CEG close, 2 (2022-01-21, 2022-01-28) a when-issued close only. No
+  Exelon price, no Exelon Generation history and no price of Constellation Energy Group, Inc. stands in.
+- **No full year of positive EPS of CEG's own shares in any filing to 2023-12-31 (100 dates with a regular-way close, 2022-02-04 to
+  2023-12-29).** The information statements' historical years (2018-2020) are Exelon Generation Company, LLC's, a limited liability
+  company whose net income is "attributable to membership interest" (2018 $370M, 2019 $1,125M, 2020 $589M), with no per-share figure; the
+  FY2021 10-K's statements are Constellation's (Generation renamed; 2019-2021, net income attributable to membership interest, 2021 $(205)M),
+  with no per-share line, and its Item 6 reads "Not Applicable"; the FY2022 10-K (2023-02-16, during the session) prints the first
+  per-share year, FY2022 $(0.49) diluted, a loss, and a dash for 2020 and 2021; the Q4 2022 release (the same morning, before the open)
+  prints the same $(0.49). A loss, or a year with no per-share figure, has no P/E, so no history can anchor the window, the EPP floor or
+  the scenarios (the loss rule of F, MU, CRM, CHTR and MRNA).
+- **The pro forma figures are never used (the CTVA, CHTR, FANG and DOW rule).** Each information statement (the Form 10, its Amendment
+  No. 1 and the final one) prints pro forma diluted earnings per share "on the estimated number of outstanding shares of our common stock
+  upon the consummation of the separation", as if it had occurred on 2020-01-01: 2020 $1.68 and the nine months of 2021 $(1.20). They are
+  stored (`eps_pro_forma`), quoted in each refusal as "pro forma, never used", and never anchor. (The PM 2008 reading counted a Form
+  10/A's "Adjusted Diluted EPS" because it was historical net earnings over the distributed shares, "not pro forma"; CEG's figures are
+  Article 11 pro forma statements, which that reading does not cover.)
+- **The 2022-2023 interim income is in quarters and year-to-date periods, which are not years (the CTVA 2017 rule).** The releases print
+  diluted earnings per share of $0.32 (the first quarter of 2022), $(0.02) (six months), $(0.59) (nine months), then $0.29, $2.84 and
+  $5.11 for the three, six and nine months of 2023 (each release before the open; the 2021 columns a dash). Each refusal from 2022-05-13
+  names the latest interim, "not a year".
+
+The first date that could be built lies after 2023-12-31 and was **not determined** in this session: the FY2023 filings were not read
+(the range ends on 2023-12-31, the CHTR, FANG and MRNA stop), so whether FY2023 is a positive year that passes the AAPL FY2002 test and its
+mirror, and from which date, is the next range session's to establish from the filings. From that date the bounds rule would cover a
+one-year history and the listing rule the window (from 2022-02-02, FY2022's days out of it as a loss), as for AVGO, V, KMI, CTVA, LYB,
+FANG, MRNA and DOW.
+
+**A full-data batch.** On 2026-12-16 `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name
+("BottomUpRetro research-bot", no contact address; the owner's email was not used). Read by the session's model directly, with no delegated
+transcription: the three Form 10 filings (the information statement's summary historical and pro forma data in the Form 10 and its
+Amendment No. 1; Amendment No. 2 files the cover and one exhibit, no information statement, so it is not a vintage, `amendments`), the
+final information statement (8-K of 2022-01-28, exhibit 99.1), the 8-K of 2022-02-02 (the completion and the press release), the FY2021
+10-K (Items 5 and 6, the statement of operations, the corporate history), the FY2022 10-K (the statement of operations and its per-share
+rows), the Q4 2022 release and the Q1-Q3 2022 and 2023 releases (their GAAP statements of operations' per-share rows). The other 8-Ks of
+2021-12 to 2023-12 and the 10-Qs were downloaded and searched only for the anachronism terms (below). The fact sheet is generated by a
+script from the filings' converted rows: each figure is read from its labelled row (the information statements' tables carry zero-width
+cells, dropped when read and kept in the checklist as the file holds them), the row is asserted present in its own filing, and 64 strings
+were checked with `verbatim.py`, each against its own filing, and all 64 were found. Each source's date comes from EDGAR's acceptance time
+(ET): `CE1` the Form 10 (2021-12-08 10:53, during the session), `CE2` its Amendment No. 1 and `CE3` No. 2 (each after the close: dated
+2021-12-16 and 2021-12-21), `CE4` the final information statement (after the close: 2022-01-31), `CE5` the 8-K of 2022-02-02 (before the
+open), `CE6` the FY2021 10-K (2022-02-25, during the session), `CE7`-`CE9` and `CE12`-`CE14` the interim releases and `CE10` the Q4 2022
+release (each before the open), `CE11` the FY2022 10-K (2023-02-16 11:04, during the session).
+
+**What was set up.** The fact sheet holds only what decides buildability: five history vintages (the three information statements, the
+FY2021 and FY2022 10-Ks: total operating revenues, net income on the basis each prints, the per-share figure where printed, the pro forma
+figure apart, each period with its months), the Q4 2022 release's year, six interim periods, five listing facts, the name (Constellation
+Energy Corporation from the Form 10; the models would print Constellation Energy Corporation and CEG), three corporate-history sentences
+and the price basis (`series_start` 2022-01-19, `listing_date` 2022-02-02). No print, guide, dividend, signal, rule-T value or theme event
+is transcribed: the builder stops with an error at any date that passes the gate rather than build from a partial sheet, and the engine
+refuses to run with its thresholds unset. Its placeholder signals (generation output, realized power price, revenue, EPS, the margin) are
+names only: choosing CEG's signals and deriving their rule-T values from Constellation's own filings is the first buildable batch's
+decision. The live themes (ENERGY_TRANSITION, EV, CRYPTO, GENAI and GLP1 among them) were not read: no date reaches a "why".
+"Constellation Energy Corporation" (2021-12-08, the Form 10) and "Constellation Energy Generation" (2022-02-04, the 8-K of 2022-02-03
+after the close, the first CEG filing read that names it) join the anachronism list, each at its first appearance in the CEG filings
+downloaded here (approximate: other issuers' filings, Exelon's included, not searched); no model of any ticker contains either. To extend
+(2024 on): a `gen_ceg_2426.py` that reads this sheet and asserts every earlier fact unchanged (the FANG, TRGP, PYPL and MRNA pattern), the
+later vintages, Q4 releases and interims appended, `GATE_RANGES` extended, and, once a date passes, the prints, guides, dividends (the
+first quarterly dividend, $0.1410, was declared on 2022-02-08, per the FY2021 10-K), signals and model code (the MRNA 2022-2026 path).
+
+Decided here (no outcome exists to consult):
+- **Exelon Generation's membership-interest years are not years of CEG's EPS**, though its statements are the predecessor's and the FY2022
+  10-K labels their net income "attributable to common shareholders" (2020 $589M, 2021 $(205)M, a dash per share): no filing divides them
+  by CEG's shares, and deriving a figure would be a new rule;
+- **the pro forma EPS is unused**, though its 2020 figure is positive (the sensitivity below);
+- **interim periods are not years**, and a trailing-twelve-month EPS would be a new rule (below), the owner's call;
+- **when-issued days are not a listing** (the DOW rule);
+- **gate dates are each ISO week's last trading day** (the CHTR, FANG and MRNA gates); a built series would use the earnings-week rule;
+- **a refusal names no later filing**: before the Form 10 the reason says only that no information statement or 10-K of the company is
+  public on the date (the MRNA lesson, applied from the first draft).
+
+Checks (no model exists, so `retro_tool.py run`, outcomes, the series table and the leak scan have nothing to process; `staging/
+retrospective/index.json` gains no row and was regenerated, its stamp only changing):
+- **Verbatim:** 64 of 64 strings (every table header and row behind a figure, and every quoted sentence), each against its own filing.
+- **Forward references** (`forward_refs.py CEG`): 0 in 37 dated facts. **Self-text** (`selftext.py CEG --allow CE`): 0 misses of 153 tokens
+  (the first draft's note named the FY2021 10-K's Item 6 in title case, "Selected Financial Data", where the filing prints it in capitals;
+  the note now quotes it as printed).
+- **Controls** (`controls_ceg.py`): 14 of 14. Setting each vintage's latest full year to a positive EPS changes the gate's result on exactly
+  the weekly dates from that vintage's publication to the next vintage and lets each of them with a regular-way close pass (the Form 10:
+  1 date, 0 with a regular-way close; its Amendment No. 1: 7, 0; the final information statement: 3, 3; the FY2021 10-K: 51, 51; the FY2022
+  10-K: 46, 46); the Q4 2022 release's year likewise until its 10-K (vacuous: the release and the 10-K fall on the same day); altering each
+  interim changes only the dates whose refusal names it (8 to 14 each), every one still refused; a CEG close a year before the series start
+  removes only that year's "no close" reason (52 dates, each still refused), and the listing date moved to the series start removes only
+  the when-issued reason of 2022-01-21 and 2022-01-28 (each still refused).
+- **Firewall** (the gate's version, in `firewall.py`'s CEG branch: in memory, a later 10-K vintage with every year positive, a later Q4
+  release's year, a later interim, a later listing fact and a later corporate-history sentence): at the 18 cutoffs above no refusal of a
+  date before the cutoff changes (5 to 835 dates each), and every weekly date between the plant and the next real vintage changes (1 to 10
+  dates): all 18 pass (exit 0).
+
+Sensitivities (the gate re-run, nothing written; no outcome consulted):
+- **A trailing-twelve-month EPS counted as a year** (`--ttm`: the last full year plus the latest interim of the next year less its
+  year-ago period, per-share figures on different share counts summed) lets the 22 weekly dates from 2023-08-04 to 2023-12-29 pass the gate
+  (about $2.37 after the Q2 2023 release, $5.21 after Q3); after the Q1 2023 release it is a loss ($(0.52)), and no TTM exists before (no
+  2021 per-share figure). Those dates would still need prints, guides and signals, which are not transcribed, and a P/E series on a
+  trailing basis, which method r2 does not have.
+- **The pro forma EPS counted** (`--pro-forma`) lets the 3 weekly dates from 2022-02-04 to 2022-02-18 pass (the final information
+  statement's 2020 $1.68, until the FY2021 10-K of 2022-02-25, which prints no per-share year and no pro forma figure).
+
+Judgement calls that could carry hindsight (the builder knows what Constellation's stock and earnings did after 2023):
+- the interim 2023 income not a year, and no trailing-twelve-month anchor (the CTVA 2017 rule; the alternative admits 22 dates and is the
+  batch's deciding call, the owner's);
+- the pro forma 2020 EPS unused (the alternative admits 3 dates);
+- Exelon Generation's membership-interest years not divided by CEG's shares (no filing does so);
+- stopping at the gate rather than reading the FY2023 filings or transcribing 2022-2023 prints that no model would use;
+- the placeholder signal names in the engine template, chosen by a builder who knows Constellation's later course (no threshold is set,
+  and no model runs on them);
+- the two anachronism terms and their dates (approximate, from this batch's downloads only).
+
+No outcome was computed, so there is no `FINDINGS.md`.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are

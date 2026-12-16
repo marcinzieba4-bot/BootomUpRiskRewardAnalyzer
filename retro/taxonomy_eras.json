@@ -4710,6 +4710,18 @@
     "first_seen": "2022-03-02",
     "approx": false,
     "note": "a component of Citigroup's Legacy Franchises (C 2022-2026): first in the filings read for C 2018-2026 in the summary historical financial information of the 8-K 0001104659-22-028867 (Item 7.01), accepted 2022-03-01 19:31 ET (after the close: counts from 2022-03-02); no earlier filing read names it"
+   },
+   {
+    "term": "Constellation Energy Corporation",
+    "first_seen": "2021-12-08",
+    "approx": true,
+    "note": "the issuer of the CEG series, formed for Exelon's separation of its generation business (CEG 2008-2023): first public in its own filings in the Form 10 registration statement (10-12B 0001104659-21-147516, accepted 2021-12-08 10:53 ET, during the session; the earlier draft registration statements were confidential); other issuers' filings (Exelon's included) not searched; not Constellation Energy Group, Inc. (CIK 1004440), another issuer; no model of any ticker contains it"
+   },
+   {
+    "term": "Constellation Energy Generation",
+    "first_seen": "2022-02-04",
+    "approx": true,
+    "note": "the name of Exelon Generation Company, LLC after the separation (CEG 2008-2023): first in the CEG filings read for the batch (2021-12 to 2023-12) in the 8-K 0001104659-22-011412 (Items 1.01, 1.02), accepted 2022-02-03 17:02 ET (after the close: counts from 2022-02-04); not in the Form 10 filings or the 8-K of 2022-02-02; other issuers' filings (Exelon's included) not searched; no model of any ticker contains it"
    }
   ]
  }
