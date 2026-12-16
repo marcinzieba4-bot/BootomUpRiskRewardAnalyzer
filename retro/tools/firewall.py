@@ -84,7 +84,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2022-02-01 CEG          # the CEG gate (Constellation Energy Corporation; every date of 2008-2023 refused; retro/README.md, "CEG"),
                                                             # and from 2024-02-28 its models ("CEG 2024-2026")
     python3 retro/tools/firewall.py 2017-11-03 VST          # the VST gate, and from 2020-02-28 its models (retro/README.md, "VST", "VST 2020-2023")
-    python3 retro/tools/firewall.py 2026-12-12 VST          # VST 2024-2026: also a planted completed acquisition, AI words and a 10-Q after its release
+    python3 retro/tools/firewall.py 2026-12-01 VST          # VST 2024-2026: also a planted completed acquisition, AI words and a 10-Q after its release
     python3 retro/tools/firewall.py 2009-01-01 AMGN         # the AMGN series (Amgen Inc.) in staging/retrospective (2026-11-28: all 988 models to 2026-11-27)
     python3 retro/tools/firewall.py 2009-01-01 AMD          # the AMD series (Advanced Micro Devices, Inc.) in staging/retrospective (retro/README.md, "AMD")
     python3 retro/tools/firewall.py 2010-01-01 PM           # the PM gate, and from 2008-04-04 its models (Philip Morris International Inc.; retro/README.md, "PM")
@@ -1341,7 +1341,7 @@ if TICKER == "VST":    # (retro/README.md, "VST", "VST 2020-2023", "VST 2024-202
         # its release (the planted print's filing, a day later than the release)
         f["events"] += [{"published": later, "source": "PLANTED", "kind": "completed_acquisition", "quote": "PLANTED", "note": "PLANTED",
                          "closes": e["source"]} for e in f0["events"] if e["kind"] == "pending_acquisition"]
-        nxt_day = min(d for d in build_vst.trading_days("^GSPC") if d > later)
+        nxt_day = min([d for d in build_vst.trading_days("^GSPC") if d > later] or [later])
         f["sources"]["PLANTED-10Q"] = {"published": nxt_day, "filed": "PLANTED (after the close)", "accession": "PLANTED",
                                        "title": "PLANTED", "url": "PLANTED", "supports": "PLANTED"}
         last["filing_source"] = "PLANTED-10Q"
