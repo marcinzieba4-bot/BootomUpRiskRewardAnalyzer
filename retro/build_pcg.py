@@ -72,7 +72,8 @@ RULE_T_KEYS = {"utility": (1, False), "electric": (1, False), "revenue": (1, Fal
 PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_time", "raw", "rows", "sales_b", "sales_pct",
               "util_pct", "elec_pct", "opm", "opm_bp", "ptm", "ptm_bp", "eps_q", "eps_q_prior", "eps_pct", "diluted_shares_m",
               "shares_note", "sales_note", "util_note", "elec_note", "margin_note", "eps_note", "div_note", "next_print", "source_title",
-              "figures_source", "figures_sources"}     # a Q4 print: the year less the Q3 release's nine months
+              "figures_source", "figures_sources",     # a Q4 print: the year less the Q3 release's nine months
+              "fy_actual"}     # (PCG 2010-2013) a Q4 print whose 10-K comes after the first weekly date: the year's actuals
 RAW_KEYS = {"rev_m", "rev_prior_m", "elec_m", "elec_prior_m", "oi_m", "oi_prior_m", "pti_m", "pti_prior_m", "util_m", "util_prior_m",
             "eps_q", "eps_q_prior", "eps_gaap_q", "eps_gaap_q_prior", "dil_sh_m", "dividend_q"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
@@ -131,14 +132,20 @@ def check_print(p):
     g = lambda a, b: round((b / a - 1) * 100 + 0.0, 1) if a > 0 else round((b - a) / abs(a) * 100 + 0.0, 1)   # over a loss's |value|
     mg = lambda x, rev: round(x / rev * 100 + 0.0, 2)
     assert ("figures_source" in p) == ("figures_sources" in p) == (p["q"] == 4), (p["quarter"], "a Q4 print's figures note")
+    # (PCG 2010-2013) from the Q1 2013 release the Utility's earnings from operations are not reported: None (n/r, scored at BASE)
+    assert (r["util_m"] is None) == (r["util_prior_m"] is None) == (p["fy"] >= 2013), (p["quarter"], "an n/r Utility figure")
+    util = None if r["util_m"] is None else g(r["util_prior_m"], r["util_m"])
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": g(r["rev_prior_m"], r["rev_m"]),
-            "util_pct": g(r["util_prior_m"], r["util_m"]), "elec_pct": g(r["elec_prior_m"], r["elec_m"]),
+            "util_pct": util, "elec_pct": g(r["elec_prior_m"], r["elec_m"]),
             "opm": mg(r["oi_m"], r["rev_m"]), "opm_bp": round((mg(r["oi_m"], r["rev_m"]) - mg(r["oi_prior_m"], r["rev_prior_m"])) * 100, 1),
             "ptm": mg(r["pti_m"], r["rev_m"]), "ptm_bp": round((mg(r["pti_m"], r["rev_m"]) - mg(r["pti_prior_m"], r["rev_prior_m"])) * 100, 1),
             "eps_q": r["eps_q"], "eps_q_prior": r["eps_q_prior"], "eps_pct": g(r["eps_q_prior"], r["eps_q"]),
             "diluted_shares_m": r["dil_sh_m"]}
     for k, v in want.items():
         assert p[k] == v or (p[k] is not None and v is not None and abs(p[k] - v) < 1e-9), (p["quarter"], k, p[k], v)
+    a = p.get("fy_actual")
+    if a:                                              # (PCG 2010-2013) the Q4 release's year, its EPS from operations
+        assert p["q"] == 4 and a["fy"] == p["fy"] and a["eps_basis"] == "EFO", p["quarter"]
 
 
 def shares_lit(x):
@@ -191,8 +198,27 @@ def build(as_of, facts, raw, spx, engine, out):
         check_print(p)
     h = copy.deepcopy(vintages[-1])                    # latest annual history public on AS_OF
     reported = lambda h: {int(k) for k in h["eps_normalized"]} | {int(k) for k in h.get("eps_excluded", {})}
-    # every Q4 release's year is in a 10-K public by the first weekly date after the release, so no Q4 print extends a vintage
-    assert not [p for p in public if p.get("fy_actual")], (as_of, "a Q4 print's full-year actuals need their encoding first")
+    # every Q4 release's year but FY2009's is in a 10-K public by the first weekly date after the release; the Q4 2009 release came on
+    # Friday 2010-02-19 before the open and its 10-K after that day's close, so its year extends the FY2008 vintage on that one date
+    # (PCG 2010-2013: the WM, UPS and ETR 'fy_actual' encoding); the history keeps the ten fiscal years to the latest one
+    first_fy = max(reported(h)) + 1
+    h["extended"] = ""
+    for p in [p for p in public if p.get("fy_actual") and p["fy"] + 1 >= first_fy]:
+        a = p["fy_actual"]
+        if a["fy"] in reported(h):                     # the 10-K vintage, once out, wins
+            continue
+        y = str(a["fy"])
+        keep = lambda d: {k: v for k, v in d.items() if int(k) > a["fy"] - 10}
+        h.update(fy_label=a["fy_label"], eps_normalized=keep({**h["eps_normalized"], y: a["eps_normalized"]}),
+                 eps_gaap=keep({**h["eps_gaap"], y: a["eps_gaap"]}), eps_basis=keep({**h["eps_basis"], y: a["eps_basis"]}),
+                 revenue_usd_b=keep({**h["revenue_usd_b"], y: a["revenue_usd_b"]}),
+                 diluted_shares_m=keep({**h["diluted_shares_m"], y: a["diluted_shares_m"]}),
+                 normalization=f'{h["normalization"]}; {a["normalization_note"]}',
+                 prev_fy_op_margin=a["prev_fy_op_margin"], prev_fy_op_margin_note=a["prev_fy_op_margin_note"],
+                 check_pretax_margin=a["check_pretax_margin"], check_pretax_note=a["check_pretax_note"],
+                 tax_rate=a["tax_rate"], tax_note=a["tax_note"], prev_fy_sales_growth=a["prev_fy_sales_growth"],
+                 groups=a["groups"], groups_basis=a["groups_basis"], sources=h["sources"] + [p["source"]],
+                 extended=f'{h["extended"]}, FY{y[2:]} from the {p["quarter"]} release ({p["source"]}, {p["published"]})')
     first_fy = max(reported(h)) + 1
     guide_fy = lambda p: p["fy"] + (1 if p["q"] == 4 else 0)
     prints = [p for p in public if guide_fy(p) >= first_fy]
@@ -291,13 +317,20 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for an electric and gas utility on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for PCG first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for PCG first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric and natural gas utility holding company on this date; none has dated evidence"
     key_tail = ("the Utility's rate-regulated earnings on its rate base carry almost\n"
                 "  all of it; the bear needs the rate cases to give way.")
     why = h["why"]
+    if len(live) > 1:   # (PCG 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB, NEE, OKE, WMB and
+        # EIX wording); no PG&E Corporation 10-K of FY2009-FY2012 contains the word cloud (the generator asserts it), so CLOUD is out of scope
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        why += (f"; no disruption theme in the registry is live for an electric and natural gas utility holding company on this date (of "
+                f"the live themes, {scopes}: none names utilities, and {h['theme_quotes']['CLOUD_absent']}), so the watch list is empty")
+        theme_summary = ("no theme in the registry is live for an electric and natural gas utility holding company on this date (CLOUD and "
+                         "OFFSHORE are scoped to IT); none has dated evidence")
     notes = []
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — EPS from operations ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
@@ -340,7 +373,8 @@ def build(as_of, facts, raw, spx, engine, out):
     bp_txt = f"{latest['opm_bp']:+.0f}"
     if re.fullmatch(r"\+(19|20)\d\d", bp_txt) and bp_txt[1:] > as_of[:4]:     # +2095bp would read as a later year
         bp_txt = f"{latest['opm_bp']:+,.0f}"
-    franchise_q = (f"{latest['quarter'].split()[0]} Utility earnings from operations {latest['util_pct']:+.1f}%, operating margin "
+    util_txt = f"{latest['util_pct']:+.1f}%" if latest["util_pct"] is not None else "n/r (not reported from Q1 2013)"
+    franchise_q = (f"{latest['quarter'].split()[0]} Utility earnings from operations {util_txt}, operating margin "
                    f"{latest['opm']:.2f}% ({bp_txt}bp)")
     fcf_text = f"${h['fcf_b']:.2f}B" if h["fcf_b"] >= 0 else f"$({-h['fcf_b']:.2f})B"
     LATEST = {k: latest.get(k) for k in latest_keys}
@@ -393,7 +427,7 @@ VOL_52W_HIGH    = {high52:.2f}
 REF_LOW         = {px[ref][2]:.2f}   # lowest close of the last 52 weeks, {ref}
 REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 
-# ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}) ──
+# ── FACTS: company history ({", ".join(h["sources"])}, vintage {h["published"]}{h["extended"]}) ──
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]} ({basis_note}; GAAP diluted from continuing operations: {gaap_note})
 EPS_FIRST_EXCLUDED = {R(first_excl)}
 REVENUE_HIST  = {R({y: round(v, 6) for y, v in rev.items()})}   # total operating revenues, USD bn
