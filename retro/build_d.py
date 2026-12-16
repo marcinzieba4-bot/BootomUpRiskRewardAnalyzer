@@ -45,6 +45,7 @@ Usage
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/D/<AS_OF>
 """
 import argparse
+import copy
 import datetime as dt
 import json
 import math
@@ -60,6 +61,7 @@ from build_unp import money, on_basis  # noqa: E402
 
 FACTS = os.path.join(HERE, "facts", "D.json")
 ENGINE = os.path.join(HERE, "templates", "d_engine.py.tmpl")
+ENGINE_NR = os.path.join(HERE, "templates", "d2_engine.py.tmpl")     # (D 2010-2013) the None-tolerant copy: nr_engine(ENGINE)
 OUT = os.path.join(ROOT, "staging", "retrospective", "D")
 SYMBOL = "D"                     # the series key and Yahoo's symbol; the listing of each date comes from 'listings'
 # rule T, the engine's signal thresholds over 1997-2006 (the FY2006 10-K, the vintage public on 2008-01-04): (BEAR, BASE, BULL, XBULL);
@@ -71,7 +73,45 @@ RULE_T_KEYS = {"gen": (1, False), "infra": (1, False), "revenue": (1, False), "e
 FIRST_FACT = "1998-01-01"          # every fact is published after it: a split of the price data before it (1992) restates nothing
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
 # items the company excludes from operating earnings that are a business's own recurring results (the fact sheet's EPS basis per print)
-RECURRING = {"Peoples and Hope operations"}
+RECURRING = {"Peoples and Hope operations",
+             # (D 2010-2013) a business's own results or a recurring mark (retro/README.md, "D 2010-2013")
+             "Peoples operations", "Net gains (losses) in nuclear decommissioning trust funds", "Net gain in nuclear decommissioning trust funds",
+             "Kewaunee operations", "Brayton Point, Kincaid, Elwood operations", "Kewaunee", "Kewaunee power station",
+             "Fossil fuel-fired merchant power stations"}
+FY_ACTUAL_KEYS = {"fy", "fy_label", "eps_normalized", "eps_basis", "revenue_usd_b", "diluted_shares_m", "normalization_note", "restates",
+                  "margin", "margin_note", "sales_growth", "gen_pct", "infra_pct", "gen_m", "infra_m", "carried_note", "raw",
+                  "excluded", "test_note"}       # (D 2010-2013) 'excluded' (a distorted year) and 'test_note' (the one-off test passed)
+REVISION_KEYS = {"published", "source", "eps_gaap", "gaap_m", "fy_eps_gaap", "fy_gaap_m", "note", "eps_q", "eps_pct", "fy_eps"}
+# (D 2010-2013) the n/r edits of the None-tolerant copy, each asserted once (the NEE and ETR nr_engine encoding): from Q3 2011 the releases
+# print no revenue, and a Q4 print's revenue comes only with the next 10-K, so until then revenue growth and the margin are None, score
+# BASE and print n/r
+NR_EDITS = [
+    ("# bridge (its operating segments) and the report wording differ.\n",
+     "# bridge (its operating segments) and the report wording differ.\n"
+     "# This copy is the one used when the latest print's operating revenue is not yet public (a Q4 release from\n"
+     "# 2012 prints none, and the quarter's revenue comes with the next 10-K): a figure not public stays None,\n"
+     "# scores BASE and prints \"n/r\" (not reported). Rules, thresholds and weights are those of\n"
+     "# d_engine.py.tmpl, line for line (the BKR, SPGI, SCHW, NEE and ETR encoding; retro/README.md, \"D 2010-2013\").\n"),
+    ("def _now(v, u):", "def _f(v):\n    return None if v is None else float(v)              # a figure not public on AS_OF stays None\n\n"
+                        "def _usd_b(v):\n    return \"n/r\" if v is None else f\"${v:.2f}B\"\n\n"
+                        "def _pct2(v):\n    return \"n/r\" if v is None else f\"{v:.2f}%\"\n\n"
+                        "def _now(v, u):"),
+    ('float(LATEST["sales_pct"])', '_f(LATEST["sales_pct"])'),
+    ('else float(LATEST["margin_bp"])', 'else _f(LATEST["margin_bp"])'),
+    ("total revenues ${L['sales_b']:.2f}B {L['sales_pct']:+.1f}%; ", "total revenues {_usd_b(L['sales_b'])} {_now(L['sales_pct'], '%')}; "),
+    ("operating earnings margin {L['margin']:.2f}% ({L['margin_bp']:+.1f}bp); ",
+     "operating earnings margin {_pct2(L['margin'])} ({_now(L['margin_bp'], 'bp')}); "),
+    ("operating earnings margin ({L['margin_bp']:+.1f}bp now)", "operating earnings margin ({_now(L['margin_bp'], 'bp')} now)"),
+    ("Operating earnings margin — {L['margin_bp']:+.1f}bp in {L['quarter']}:", "Operating earnings margin — {_now(L['margin_bp'], 'bp')} in {L['quarter']}:"),
+]
+
+
+def nr_engine(engine):
+    """The None-tolerant engine: `engine` with the n/r edits (the sensitivity variants of an engine carry over)."""
+    for old, new in NR_EDITS:
+        assert engine.count(old) == 1, ("an n/r edit must match the engine once", old)
+        engine = engine.replace(old, new)
+    return engine
 
 
 def fiscal_year_end(n):
@@ -115,13 +155,16 @@ def check_print(p):
     its EPS basis from the recurring items it names."""
     r = p["raw"]
     pct = lambda a, b: round(round((b / a - 1) * 100, 2), 1)
-    m, m0 = r["op_m"] / r["rev_m"] * 100, r["op_prior_m"] / r["rev_prior_m"] * 100
     assert r["infra_m"] == sum(x[1] for x in r["infra_parts"]) and r["infra_prior_m"] == sum(x[2] for x in r["infra_parts"]), p["quarter"]
-    want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]),
-            "gen_pct": pct(r["gen_prior_m"], r["gen_m"]), "infra_pct": pct(r["infra_prior_m"], r["infra_m"]),
-            "margin": round(m, 2), "margin_prior": round(m0, 2), "margin_bp": round((m - m0) * 100, 1),
+    want = {"gen_pct": pct(r["gen_prior_m"], r["gen_m"]), "infra_pct": pct(r["infra_prior_m"], r["infra_m"]),
             "eps_pct": (pct(p["eps_q_prior"], p["eps_q"]) if p["eps_q_prior"] > 0 else      # a year-ago loss: on its absolute value
                         round(round((p["eps_q"] - p["eps_q_prior"]) / abs(p["eps_q_prior"]) * 100, 2), 1))}
+    if r["rev_m"] is not None:                     # (D 2010-2013) a Q4 print's revenue comes with the next 10-K ('rev_later')
+        m, m0 = r["op_m"] / r["rev_m"] * 100, r["op_prior_m"] / r["rev_prior_m"] * 100
+        want.update({"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]),
+                     "margin": round(m, 2), "margin_prior": round(m0, 2), "margin_bp": round((m - m0) * 100, 1)})
+    else:
+        assert all(p[k] is None for k in ("sales_b", "sales_pct", "margin", "margin_prior", "margin_bp")), (p["quarter"], "revenue not public")
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     rec = [n for n, a, b in p["recurring_items"] if n in RECURRING and (a or b)]
@@ -130,6 +173,40 @@ def check_print(p):
     assert p["eps_basis"] == basis, (p["quarter"], "EPS basis")
     assert (p["eps_q"], p["eps_q_prior"]) == ((p["eps_op"], p["eps_op_prior"]) if basis != "as-reported" else
                                               (p["eps_gaap"], p["eps_gaap_prior"])), (p["quarter"], "EPS figures")
+
+
+def apply_later(p, as_of):
+    """(D 2010-2013) A print as public on AS_OF: the revenue that a later filing gives ('rev_later', a Q4 print's quarter from the next
+    10-K) and the latest 8-K revision of its reported earnings ('revisions'), each from its own date; a print without either is returned
+    unchanged."""
+    if not p.get("rev_later") and not p.get("revisions"):
+        return p
+    p = copy.deepcopy(p)
+    rl = p.pop("rev_later", None)
+    if rl and rl["published"] <= as_of:
+        p["raw"].update(rev_m=rl["rev_m"], rev_prior_m=rl["rev_prior_m"])
+        p.update({k: rl[k] for k in ("sales_b", "sales_pct", "margin", "margin_prior", "margin_bp")})
+        p["rev_source"] = rl["source"]
+        p["rev_note"] = rl["note"]
+    revs = [r for r in p.pop("revisions", []) if r["published"] <= as_of]
+    for r in revs:
+        assert set(r) <= REVISION_KEYS, (p["quarter"], "a revision field the builder has no encoding for")
+    if revs:
+        r = revs[-1]
+        p["eps_gaap"], p["raw"]["gaap_m"] = r["eps_gaap"], r["gaap_m"]
+        if "eps_q" in r:
+            assert p["eps_basis"] == "as-reported", p["quarter"]
+            p["eps_q"], p["eps_pct"] = r["eps_q"], r["eps_pct"]
+        p["eps_note"] = (f"{p['eps_note']}; revised by the {r['source']} filing of {r['published']}: reported EPS ${r['eps_gaap']:.2f}, "
+                         f"FY ${r['fy_eps_gaap']:.2f} ({r['note']})")
+        if "fy_eps" in r:
+            a = p["fy_actual"]
+            assert a["eps_basis"] == "as-reported", p["quarter"]
+            a["eps_normalized"] = r["fy_eps"]
+            a["normalization_note"] = (f"{a['normalization_note']}; the {r['source']} filing of {r['published']} revises the year's reported EPS "
+                                       f"to ${r['fy_eps']:.2f}")
+        p["revision_source"] = r["source"]
+    return p
 
 
 def build(as_of, facts, raw, spx, engine, out):
@@ -163,6 +240,7 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: the D builder has no encoding for event kinds {sorted({e['kind'] for e in events})}; decide one first")
     if [n for n in facts["company_names"] if n["published"] <= as_of]:
         sys.exit(f"{as_of}: a change of company name needs its encoding first")
+    facts = {**facts, "prints": [apply_later(p, as_of) for p in facts["prints"]]}
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     for p in public:                               # a print public on AS_OF must match its raw figures
         check_print(p)
@@ -192,16 +270,22 @@ def build(as_of, facts, raw, spx, engine, out):
     for p in prints:
         a = p.get("fy_actual")
         if a and a["fy"] not in reported(h):                      # the 10-K vintage, once out, wins
+            assert set(a) <= FY_ACTUAL_KEYS, (p["quarter"], "a full-year field the builder has no encoding for", set(a) - FY_ACTUAL_KEYS)
             y = str(a["fy"])
             keep = lambda d: {k: v for k, v in d.items() if int(k) > a["fy"] - 10}
             rs = a.get("restates", {})               # an earlier year the release republishes (its EPS or revenue), until the 10-K
             assert set(rs) <= {"eps", "revenue_usd_b"} and all(int(k) < a["fy"] for d in rs.values() for k in d), (p["quarter"], rs)
+            # (D 2010-2013) a year excluded as distorted (its own days leave the window, a gap after it); a release with no revenue
+            # (Q4 2011 on) leaves the year's revenue and margin to the 10-K (the last 10-K's margin stays, display only)
+            ex = {y: a["excluded"]} if "excluded" in a else {}
+            rv = {y: a["revenue_usd_b"]} if a["revenue_usd_b"] is not None else {}
             h.update(fy_label=a["fy_label"], eps_normalized=keep({**h["eps_normalized"], **rs.get("eps", {}), y: a["eps_normalized"]}),
-                     eps_excluded=keep(h.get("eps_excluded", {})),
-                     revenue_usd_b=keep({**h["revenue_usd_b"], **rs.get("revenue_usd_b", {}), y: a["revenue_usd_b"]}),
+                     eps_excluded=keep({**h.get("eps_excluded", {}), **ex}),
+                     revenue_usd_b=keep({**h["revenue_usd_b"], **rs.get("revenue_usd_b", {}), **rv}),
                      diluted_shares_m=keep({**h["diluted_shares_m"], y: a["diluted_shares_m"]}),
-                     normalization=f'{h["normalization"]}; {a["normalization_note"]}',
-                     prev_fy_margin=a["margin"], prev_fy_margin_note=a["margin_note"],
+                     normalization=f'{h["normalization"]}; {a["normalization_note"]}' + (f'; {a["test_note"]}' if "test_note" in a else ""),
+                     prev_fy_margin=a["margin"] if a["margin"] is not None else h["prev_fy_margin"],
+                     prev_fy_margin_note=a["margin_note"] if a["margin"] is not None else f'{h["prev_fy_margin_note"]}; {a["margin_note"]}',
                      check_pretax_note=f'{h["check_pretax_note"]}; {a["carried_note"]}',
                      prev_fy_sales_growth=a["sales_growth"], prev_fy_gen_pct=a["gen_pct"], prev_fy_infra_pct=a["infra_pct"],
                      prev_fy_gen_m=a["gen_m"], prev_fy_infra_m=a["infra_m"],
@@ -210,20 +294,30 @@ def build(as_of, facts, raw, spx, engine, out):
     i = public.index(latest)
     assert i > 0, "the previous quarter must be in the fact sheet"
     prev = (public[i - 1]["gen_pct"], public[i - 1]["quarter"])
-    eps_hist = {int(k): v for k, v in h["eps_normalized"].items()}
     excluded = {int(k): v for k, v in h.get("eps_excluded", {}).items()}
-    assert all(y < min(eps_hist) for y in excluded), "an excluded year inside the history needs its encoding first"
+    # (D 2010-2013) a year excluded in place (its EPS in the history's years: the latest year, then a gap) leaves the EPS history and its
+    # own days leave the P/E window (the MU, NEM and VMC rule); its revenue and shares stay
+    gaps = {y for y in excluded if str(y) in h["eps_normalized"]}
+    eps_hist = {int(k): v for k, v in h["eps_normalized"].items() if int(k) not in gaps}
+    assert all(y < min(eps_hist) for y in excluded if y not in gaps), "an excluded year inside the history needs its encoding first"
     # a leading excluded year: the history (EPS, revenue and shares) and the P/E window start after it
-    lead = max(excluded) if excluded else None
+    lead = max(y for y in excluded if y not in gaps) if set(excluded) - gaps else None
     rev = {int(k): v for k, v in h["revenue_usd_b"].items() if lead is None or int(k) > lead}
     shares = {int(k): v for k, v in h["diluted_shares_m"].items() if lead is None or int(k) > lead}
-    assert min(rev) == min(shares) == min(eps_hist) and max(rev) == max(shares) == max(eps_hist), (as_of, "history spans differ")
+    top = max(int(k) for k in h["eps_normalized"])
+    assert min(rev) == min(shares) == min(eps_hist) and max(shares) == top and max(rev) in (top, top - 1), (as_of, "history spans differ")
+    assert max(rev) == top or all(p_.get("fy_actual", {}).get("revenue_usd_b", 0) is None for p_ in prints if p_.get("fy_actual", {}).get("fy") == top), \
+        (as_of, "a year without revenue must be a Q4 print's whose release prints none")
     pe_start = f"{lead + 1}-01-01" if lead else None
     cur_fy = max(reported(h)) + 1
     last_fy = max(eps_hist)
     fy_e, fy_e_s, fy_h, fy_now = f"FY{cur_fy}E", f"FY{cur_fy % 100:02d}E", f"FY{cur_fy + 2}E", f"FY{cur_fy % 100:02d}"
     nq = latest["q"]
     next_q = f"Q{nq % 4 + 1} {latest['fy'] + (1 if nq == 4 else 0)}"
+
+    # (D 2010-2013) BASE reads the latest print whose operating revenue is public on AS_OF (a Q4 print's comes with the next 10-K)
+    rev_print = next(p for p in reversed(public) if p["sales_pct"] is not None)
+    rev_q = rev_print["quarter"]
 
     # ── current-FY EPS: the latest guidance range's midpoint on a usable basis, else the last full year's EPS ──
     allg = [g for g in facts["guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
@@ -233,7 +327,8 @@ def build(as_of, facts, raw, spx, engine, out):
     latest_g = allg[-1] if allg else None
     stated = [b for b in facts.get("basis_statements", []) if b["published"] <= as_of and b["fy"] == cur_fy]
     guides = [latest_g] if latest_g is not None and not stated else []
-    shown = [dict(latest_g, unused=stated[0]["note"], unused_source=stated[0]["source"])] if latest_g is not None and stated else []
+    shown = [dict(latest_g, unused=stated[0]["note"], unused_source=stated[0]["source"],
+                  what=stated[0].get("what", "Peoples' and Hope's own earnings"))] if latest_g is not None and stated else []
     if guides:
         g = guides[-1]
         eps_now = round((g["eps_lo"] + g["eps_hi"]) / 2, 2)
@@ -242,23 +337,30 @@ def build(as_of, facts, raw, spx, engine, out):
                         if ratio(g["published"]) != 1 else "") + ")")
         guide_text = (f"{fy_now}: operating EPS guidance ${money(g['eps_lo'])}-{money(g['eps_hi'])} ({g['doc']}, {g['published']}): "
                       f"{g['display']} — basis: {g['basis']}" + (f"; {g['words']}" if g.get("words") else "") + basis_note(g["published"])
-                      + f"; no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth)")
+                      + f"; no revenue or margin guide in numbers (BASE takes {rev_q} revenue growth)")
     elif shown:
         g, gs = None, shown[-1]
         eps_now = eps_hist[last_fy]
-        eps_label = (f"{fy_e}: no EPS guide on a usable basis (the {gs['doc']}'s operating range leaves Peoples' and Hope's own earnings "
+        eps_label = (f"{fy_e}: no EPS guide on a usable basis (the {gs['doc']}'s operating range leaves {gs['what']} "
                      f"out), FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
         guide_text = (f"{fy_now}: operating EPS guidance ${money(gs['eps_lo'])}-{money(gs['eps_hi'])} ({gs['doc']}, {gs['published']}, "
                       f"display only): {gs['display']} — basis: {gs['basis']}; {gs['unused']}" + (f"; {gs['words']}" if gs.get("words") else "")
-                      + basis_note(gs["published"]) + f"; no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth)")
+                      + basis_note(gs["published"]) + f"; no revenue or margin guide in numbers (BASE takes {rev_q} revenue growth)")
     else:
         g = None
         eps_now = eps_hist[last_fy]
         eps_label = f"{fy_e}: no EPS guide in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
-        guide_text = f"{fy_now}: no EPS, revenue or margin guide in numbers in scope (BASE takes {latest['quarter']} revenue growth)"
-    fwd = [latest["sales_pct"]] * 2
-    fwd_label, fwd_short, fwd_period = (f"no {next_q} revenue guide, {latest['quarter']} revenue as reported",
-                                        f"{latest['quarter'][:2]} revenue", latest["quarter"])
+        guide_text = f"{fy_now}: no EPS, revenue or margin guide in numbers in scope (BASE takes {rev_q} revenue growth)"
+    later_ex = sorted(y for y in gaps if y > last_fy)
+    if not guides and later_ex:                    # (D 2010-2013) the year after the standing one is excluded as distorted
+        eps_label += f"; {', '.join(f'FY{y % 100:02d}' for y in later_ex)} excluded as distorted (the AAPL FY2002 test)"
+    fwd = [rev_print["sales_pct"]] * 2
+    if rev_print is latest:
+        fwd_label, fwd_short, fwd_period = (f"no {next_q} revenue guide, {latest['quarter']} revenue as reported",
+                                            f"{latest['quarter'][:2]} revenue", latest["quarter"])
+    else:                                          # (D 2010-2013) the latest print's revenue is not yet public
+        fwd_label, fwd_short, fwd_period = (f"no {next_q} revenue guide; {latest['quarter']} revenue not yet public (the release prints "
+                                            f"none, the next 10-K gives it), {rev_q} revenue as reported", f"{rev_q[:2]} revenue", rev_q)
     margin_guided = False
     fy_margin_base = h["prev_fy_margin"]
 
@@ -286,10 +388,11 @@ def build(as_of, facts, raw, spx, engine, out):
     beta = (sum((x - ma) * (y - mm) for x, y in zip(ra, rm)) / len(ra)) / (sum((y - mm) ** 2 for y in rm) / len(rm))
     eps = {**eps_hist, cur_fy: eps_now}
     fy = lambda d: min(fiscal_year(d), cur_fy)     # a day past the last guided year keeps that year's EPS
-    window = [d for d in days if d > minus_years(as_of, 10) and (not pe_start or d >= pe_start)]
+    window = [d for d in days if d > minus_years(as_of, 10) and (not pe_start or d >= pe_start) and fiscal_year(d) not in gaps]
     assert all(fy(d) in eps for d in window), (as_of, "P/E window needs EPS for every fiscal year")
     years = (dt.date.fromisoformat(as_of) - dt.date.fromisoformat(window[0])).days / 365.25
     window_label = "10-yr" if years > 9.9 else f"{years:.1f}-yr"
+    window_label += "".join(f" ex-FY{y % 100:02d}" for y in sorted(gaps) if window[0][:4] <= str(y) <= as_of[:4])
     pe = {d: px[d][2] / eps[fy(d)] for d in window}
     srt = sorted(pe.values())
     qtl = lambda p: round(srt[int(p * (len(srt) - 1))], 1)
@@ -310,12 +413,20 @@ def build(as_of, facts, raw, spx, engine, out):
         why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to '"
                           + live[0][2] + "'), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here "
                           "(the PEP obesity rule)")
+    elif [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"]:
+        # (D 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the NEE and ETR 2010-2013 wording), and the
+        # vintage's own reading of its 10-K
+        assert h.get("theme_note"), (as_of, "the vintage needs its own reading of the CLOUD theme")
+        scopes = ", ".join(f"{k} {'is scoped to' if i_ == 0 else 'to'} '{sc}'" for i_, (_, k, sc) in enumerate(live))
+        why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (of the live themes, "
+                          f"{scopes}: none names an electric utility, and {h['theme_note']}), so the watch list is empty and the "
+                          "10-K's words on greenhouse gas rules stay here (the PEP obesity rule)")
     else:
-        sys.exit(f"{as_of}: a theme beyond OFFSHORE is live ({[k for _, k, _ in live]}); decide its reading on Dominion's own words first")
+        sys.exit(f"{as_of}: a theme beyond OFFSHORE and CLOUD is live ({[k for _, k, _ in live]}); decide its reading on Dominion's own words first")
     kind, pit_risk = "DURABLE", 2
     if not g and shown:
         cat3 = (f"(3) The {fy_now} operating EPS guidance (${money(shown[-1]['eps_lo'])}-{money(shown[-1]['eps_hi'])}, {shown[-1]['doc']}) — "
-                f"display only: it leaves Peoples' and Hope's own earnings out, so FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the "
+                f"display only: it leaves {shown[-1]['what']} out, so FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the "
                 f"multiple")
     elif g:
         cat3 = (f"(3) The {fy_now} operating EPS guidance (${money(g['eps_lo'])}-{money(g['eps_hi'])}, {g['doc']}) — midpoint "
@@ -336,7 +447,8 @@ def build(as_of, facts, raw, spx, engine, out):
                f"(day of the {same_day[-1]['quarter']} print, released during the session)")
 
     company = h["company"]
-    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else [])
+    ids = (list(h["sources"]) + [p["source"] for p in prints] + [public[i - 1]["source"]]
+           + [p[k] for p in prints for k in ("rev_source", "revision_source") if p.get(k)] + ([dividend_src] if dividend_src else [])
            + [lst[-1]["source"]] + split_ids + ([g["source"]] if g else []) + ([shown[-1]["source"], shown[-1]["unused_source"]] if shown else []))
     sources = [dict(id=i, **{k: v for k, v in facts["sources"][i].items() if k != "accession"}) for i in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": f"Yahoo Finance daily prices, {listed} and S&P 500, truncated at AS_OF",
@@ -349,11 +461,25 @@ def build(as_of, facts, raw, spx, engine, out):
                    "eps_q", "eps_q_prior", "eps_pct", "eps_basis")
     parts = ", ".join(f"{'Dominion Delivery' if n == 'Delivery' and latest['infra_label'].startswith('Dominion Delivery') else 'Dominion Virginia Power' if n == 'Delivery' else 'Dominion Energy'} "
                       f"${b:,.0f}M to ${a:,.0f}M" for n, a, b in rw["infra_parts"])
+    if rw["rev_m"] is None:                        # (D 2010-2013) a Q4 release with no revenue, before the 10-K
+        rev_txt = "operating revenue n/r (the release prints none; the next 10-K's quarterly data gives the quarter)"
+    else:
+        rev_txt = (f"operating revenue {latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to ${rw['rev_m']:,.0f}M, GAAP based"
+                   + (f"; {latest['rev_note']}" if latest.get("rev_note") else
+                      f"; the same-day 10-Q's statement of income, {latest['rev_source']}" if latest.get("rev_source") else "") + ")")
     volumes = (f"Schedule 1's operating earnings: Dominion Generation {latest['gen_pct']:+.1f}% (${rw['gen_prior_m']:,.0f}M to "
-               f"${rw['gen_m']:,.0f}M), {latest['infra_label']} {latest['infra_pct']:+.1f}% ({parts}); operating revenue "
-               f"{latest['sales_pct']:+.1f}% (${rw['rev_prior_m']:,.0f}M to ${rw['rev_m']:,.0f}M, GAAP based); operating earnings "
+               f"${rw['gen_m']:,.0f}M), {latest['infra_label']} {latest['infra_pct']:+.1f}% ({parts}); {rev_txt}; operating earnings "
                f"${rw['op_prior_m']:,.0f}M to ${rw['op_m']:,.0f}M, GAAP earnings ${rw['gaap_prior_m']:,.0f}M to ${rw['gaap_m']:,.0f}M; "
                f"EPS: {latest['eps_note']}" + basis_note(latest["published"]))
+    fyrev_txt = "revenue n/r (the release prints none)" if h["prev_fy_sales_growth"] is None else f"revenue {h['prev_fy_sales_growth']:+.1f}%"
+    marg_txt = ("n/r (revenue not yet public)" if latest["margin"] is None else f"{latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")
+    share_gain = (f"Franchise: {h['fy_label']} {fyrev_txt}, Dominion Generation's earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), "
+                  f"the delivery and energy segments' {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M); {latest['quarter']} operating "
+                  f"earnings margin {marg_txt}" if latest["margin"] is None else
+                  f"Franchise: {h['fy_label']} {fyrev_txt}, Dominion Generation's earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), "
+                  f"the delivery and energy segments' {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M); {latest['quarter']} operating "
+                  f"earnings margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")
+    fy_prev_label = h["fy_label"] if max(rev) == top else f"FY{max(rev) % 100:02d}"   # (D 2010-2013) the revenue history's last year
     fy_rev = rev[max(rev)] * (1 + sum(fwd) / 2 / 100)
     fy_rev_label = f"{fwd_label}, applied to the year (no {fy_now} revenue guide)"
     dil_note = f"the release's weighted-average diluted shares ({latest['quarter']}; display only)"
@@ -409,7 +535,7 @@ REF_LOW_LABEL   = {R(MONTHS[int(ref[5:7]) - 1])}
 EPS_NORM      = {R({y: round(v, 4) for y, v in eps_hist.items()})}   # {h["normalization"]}{("; " + "; ".join(excluded.values())) if excluded else ""}{("; " + h["split_note"]) if h.get("split_note") else ""}
 REVENUE_HIST  = {R(rev)}   # Dominion Resources operating revenue, USD bn
 SHARES_HIST   = {R({y: round(v, 1) for y, v in shares.items()})}   # diluted, millions ({h["shares_note"]})
-FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(h["fy_label"])}
+FY_E, FY_E_S, FY_H, FY_PREV = {R(fy_e)}, {R(fy_e_s)}, {R(fy_h)}, {R(fy_prev_label)}
 PREV_FY_MARGIN = {h["prev_fy_margin"]}   # {h["prev_fy_margin_note"]}
 CHECK_MARGIN_PCT = {h["check_pretax_margin"]}   # pre-tax margin, for the EPS check: {h["check_pretax_note"]}
 TAX_RATE      = {h["tax_rate"]}   # {h["tax_note"]}
@@ -433,7 +559,7 @@ SHARES_DIL_B    = {latest["diluted_shares_m"] / 1000:.4f}   # {dil_note}
 GROUPS          = {R([tuple(g_) for g_ in h["groups"]])}
 GROUPS_BASIS    = {R(h["groups_basis"])}
 NEXT_PRINT      = {R(latest["next_print"])}
-SHARE_GAIN_TEXT = {R(f"Franchise: {h['fy_label']} revenue {h['prev_fy_sales_growth']:+.1f}%, Dominion Generation's earnings {h['prev_fy_gen_pct']:+.1f}% (${h['prev_fy_gen_m']:,.0f}M), the delivery and energy segments' {h['prev_fy_infra_pct']:+.1f}% (${h['prev_fy_infra_m']:,.0f}M); {latest['quarter']} operating earnings margin {latest['margin']:.1f}% ({latest['margin_bp']:+.1f}bp)")}
+SHARE_GAIN_TEXT = {R(share_gain)}
 BALANCE_TEXT    = {R(f"{h['fy_label']} year-end cash ${h['cash_b']:.3f}B, {h['fcf_label']} free cash flow ${h['fcf_b']:.2f}B ({h['fcf_note']}), dividend ${dividend:.2f} a year, {h['cash_return_text']}")}
 VOLUMES_TEXT    = {R(volumes)}
 CAPITAL_RETURN  = {R(h["cash_return_text"])}
@@ -446,7 +572,7 @@ CATALYST_4      = {R(cat4)}
 '''
     os.makedirs(os.path.join(out, as_of), exist_ok=True)
     with open(os.path.join(out, as_of, "model.py"), "w", encoding="utf-8") as fh:
-        fh.write(head + engine)
+        fh.write(head + (nr_engine(engine) if latest["sales_pct"] is None else engine))
     return tag, latest["quarter"], stage
 
 
@@ -460,6 +586,8 @@ def main():
         facts = json.load(fh)
     with open(ENGINE, encoding="utf-8") as fh:
         engine = fh.read()
+    with open(ENGINE_NR, encoding="utf-8") as fh:      # the committed None-tolerant copy must be nr_engine(ENGINE), line for line
+        assert fh.read() == nr_engine(engine), "d2_engine.py.tmpl must equal nr_engine(d_engine.py.tmpl)"
     raw, spx = load_series(SYMBOL), load_series("^GSPC")
     dates = list(a.dates)
     if a.weekly:
