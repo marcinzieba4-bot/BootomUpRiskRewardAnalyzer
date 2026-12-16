@@ -3169,5 +3169,26 @@ touching either directory.
   Elevate join the anachronism list; CHEAP 126, RICH 84, FAIR 48 of 258 dates (RICH on all of 2022, CHEAP on all of 2026); the adjusted
   EPS guides move 132 classes, the signals at BEAR 101, a five-year window 92; built in a new session without opening the 2008-2021
   outcomes or findings (retro/README.md, "FISV 2022-2026").
+  PCG (PG&E Corporation, NYSE: PCG, CIK 1004980), the eightieth ticker, sits in `staging/retrospective/PCG` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov and data.sec.gov served edgar.py's generic client name on 2026-12-16): the EIX machinery (`build_pcg.py`,
+  `pcg_engine.py.tmpl`, `retro/generators/pcg/`); the 10-K is combined with Pacific Gas and Electric Company, so PG&E Corporation's
+  consolidated figures and per-share data are used, the Utility's own securities never priced; prices as traded (Yahoo's PCG series has no
+  split or distribution factor; the builder refuses any). EPS is diluted EPS (the company's measure) at its earnings from operations per
+  share where every item impacting comparability is a one-off (the ACN rule: 2004 $2.12 against GAAP $8.97, the Chapter 11 settlement
+  regulatory asset gain and the bankruptcy-era interest and costs read as one-offs; 2005 $2.34, 2006 $2.57, 2007 $2.78, 2008 $2.95 without
+  the 2001-2004 tax settlement), GAAP from continuing operations for 2001-2003 ($2.80, $4.49, $1.92), whose earnings from operations leave out
+  headroom, a recurring result of the frozen-rate years (the ETR 2004/2006 and NEE/PEP core rule); FY2000 ($(9.49)) is a loss and takes the
+  years before it, so the history and the P/E window start with FY2001, and the energy crisis and Chapter 11 years' prices set the BEAR P/E
+  (4.0-4.4x) on every date; no Q4 print extends a vintage (each 10-K public by the first weekly date after its release; the Friday Q4 2007
+  release dates its own week), the Q4 quarters the year less the Q3 release's nine months (`figures_source`); current-FY EPS the midpoint of
+  the earnings-from-operations range (FY2007 $2.70-2.80, FY2008 $2.90-3.00, FY2009 $3.15-3.25), the GAAP ranges display only; no revenue or
+  margin guide, so BASE is the latest quarter's revenue growth plus the buyback (-8% to -12% in 2009, commodity pass-through); signals the
+  Utility's earnings from operations, electric revenue, revenue, the operating margin and EPS from operations under rule T over 1997-2006
+  (the crisis, recovery and settlement years in, as published); dividends $0.36, $0.39 from the Q4 2007 release, $0.42 from Q1 2009;
+  DURABLE, no live theme; "San Bruno", "Public Safety Power Shutoff", "Camp Fire", "Tubbs Fire", "Kincade Fire", "Fire Victim Trust",
+  "Dixie Fire" and "Pacific Generation" join the anachronism list; RICH 63, FAIR 40, CHEAP 2 of 105 dates (AVOID 86); the 2001-2003 years out
+  of the window moves 93 classes, the series' largest call, GAAP throughout 98, FY2004 excluded 92; verbatim 223/223, controls 46 (0 earlier),
+  leak scan 0, forward references 0; the AEP, D, VST and CEG batches are separate; any PCG profile in `data/business_profiles.json`,
+  `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input (retro/README.md, "PCG").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
