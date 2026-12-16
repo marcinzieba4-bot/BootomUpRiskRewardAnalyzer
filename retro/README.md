@@ -60085,6 +60085,174 @@ Judgement calls that could carry hindsight:
   on the FY2025 10-K's stablecoin words and FIUSD, GLP1 and the others out of scope, and DURABLE on the 10-Ks' words: labels only (tested
   above: no class).
 
+## VST (Vistra Energy Corp.): the eighty-first ticker, in staging, 2008-2019 requested (from its 2016 trading start; every date refused)
+
+The VST series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
+(`retro/facts/VST.json`, generated from Vistra Energy's own filings by `retro/generators/vst/gen_vst.py`), builder (`retro/build_vst.py`, a
+gate that decides whether method r2 can build a date and writes nothing but `GATE.md` when it cannot; the CHTR, FANG and MRNA encoding) and
+engine (`retro/templates/vst_engine.py.tmpl`, a copy of the ETR power-generation engine with every signal threshold unset and the signals
+named as placeholders, which stops with an error if any model is run on it, so no ETR value is carried). The method is still r2. No fact,
+parameter, outcome or finding of another ticker enters VST's files: KMI, CTVA, DOW, LYB, CHTR and MRNA are precedents for method encodings
+only, NEE, SO and ETR for power-generation readings only, and the other tickers of this batch (AEP, D, PCG, CEG) are separate, though their
+filings may name each other; nor does any 2026 analysis (`data/business_profiles.json`, its VST entry included, `reports/*.json`,
+`scripts/quality_classify.py`, any signal model in the repository root). Outputs go to `staging/retrospective/VST/`, which holds only
+`GATE.md`, the builder's refusal of each date.
+
+```bash
+python3 retro/tools/edgar.py index 1692819 <dir>                            # the downloads (outside the repository)
+python3 retro/tools/edgar.py fetch 1692819 <dir> --from 2016-12-01 --to 2019-12-31 --forms S-1 S-1/A 8-A12B 424B3 10-K 10-K/A 10-Q 8-K 8-K/A
+python3 -I retro/generators/vst/gen_vst.py --filings <dir>                  # retro/facts/VST.json and <dir>/checklist_vst.json
+python3 -I retro/tools/verbatim.py <dir>/checklist_vst.json                 # 78/78
+python3 retro/build_vst.py --weekly 2008-01-01 2019-12-31                   # 627 dates, every one refused, nothing written
+python3 retro/build_vst.py --gate-md                                        # staging/retrospective/VST/GATE.md (four ranges, 628 lines)
+python3 retro/build_vst.py --ttm --weekly 2008-01-01 2019-12-31             # the sensitivity below (writes nothing)
+python3 retro/generators/vst/controls_vst.py                                # the gate's controls (21)
+python3 retro/tools/forward_refs.py VST; python3 -I retro/tools/selftext.py VST --filings <dir> --allow VS
+for c in 2008-02-01 2016-10-03 2016-12-23 2017-02-14 2017-04-05 2017-05-02 2017-05-10 2017-11-03 2018-02-26 2018-05-04 2019-02-28 \
+         2019-03-01 2019-11-05 2020-01-01; do python3 retro/tools/firewall.py $c VST; done
+```
+
+### VST 2008-2019: requested, no date can be built
+
+**What the owner asked for and what could be built.** On 2026-12-16 the owner asked for VST 2008-2019 from its listing on the same rules
+("find newest code. do retrospective analysis for VST, 2008-2019 (from its listing). same rules as before"), through the coordinating
+session, which starts the range sessions for AEP, D, PCG, VST and CEG and merges their branches; the newest code is its branch
+(`claude/peaceful-goodall-nfkhoa` at cfbc5b52, 77 tickers merged), checked out as the base with nothing else merged in, and this batch is
+on `claude/vst-retro-2008-2019`. Under method r2 **no weekly date from 2008-01-04 to 2019-12-31 can be built** (627 ISO weeks; `GATE.md`'s
+four ranges list 628 lines, as 2013-12-31 and 2014-01-03 share an ISO week across the ranges' boundary, the CHTR, FANG and MRNA
+convention), so none was, and nothing was invented to fill the gap (the BKR 2018, CTVA, KMI, LYB, CHTR, FANG and MRNA precedents). Checked
+against the filings, before any price level was read (Yahoo was read for its VST series' first date, its trading days and its event types
+only: it records no split, so no factor needs an encoding, and the builder asserts there is none):
+
+- **No share before October 2016 (the listing rule; 458 lines, 2008-01-04 to 2016-09-30).** Vistra Energy Corp. (CIK 1692819; "Vistra
+  Energy Corp., formerly known as TCEH Corp.", the S-1; EDGAR's current name Vistra Corp. is later) is the company formed when "subsidiaries
+  of TCEH that were Debtors in the Chapter 11 Cases (the TCEH Debtors) and certain EFH Corp. subsidiaries (the Contributed EFH Debtors)
+  completed their reorganization under the Bankruptcy Code and emerged from the Chapter 11 Cases as subsidiaries of a newly formed company,
+  Vistra Energy (our Successor)" on the Effective Date, October 3, 2016 (the FY2017 10-K). Yahoo's VST series starts on 2016-10-05
+  (`firstTradeDate`). No share of the issuer traded before, and its Predecessor (TCEH, the Energy Future Holdings debtors) had no common
+  shares: no predecessor's history and no price of Energy Future Holdings' or its subsidiaries' securities stands in (the KMI, CTVA, LYB,
+  CHTR, DOW and MRNA rule).
+- **Which trading counts (decided here, disclosed).** The stock was quoted on the OTCQX U.S. market before its exchange listing: "Our common
+  stock is quoted on the OTCQX U.S. market under the symbol “VSTE” and has been trading since October 4, 2016. No established trading
+  market existed for our common stock prior to this date." (the S-1, 2016-12-23); the Form 8-A12B registers it on the New York Stock
+  Exchange (2017-05-05), and "Since May 10, 2017, Vistra Energy's common stock has been listed on the NYSE under the symbol "VST". Upon
+  Emergence and through May 9, 2017, Vistra Energy's common stock was listed on the OTCQX U.S. under the symbol "VSTE"." (the FY2017 10-K).
+  The OTCQX quotation is the stock's own trading, as traded, so it counts: the LYB reading (Pink Sheets from the 2010-04-30 share issue, the
+  P/E window from then) and the CHTR one (its new Class A on the OTC before NASDAQ). A date has a close from 2016-10-05, Yahoo's first point;
+  the filings date the first OTCQX trade October 4, 2016, a day for which Yahoo has no close (no weekly date falls between). Counting only
+  NYSE trading would move the window's start to 2017-05-10 and refuse the 31 dates from 2016-10-07 to 2017-05-05 on the price as well;
+  no date passes either way.
+- **No offering document before 2016-12-23 (11 dates, 2016-10-07 to 2016-12-16).** The S-1 (accepted 2016-12-22 21:48 ET, dated
+  2016-12-23) is Vistra Energy's first filing; each refusal before it says only that no offering document or 10-K is public (the MRNA
+  reason, which names no later filing).
+- **No full year of positive EPS of Vistra Energy's own shares in any filing to 2019-12-31 (159 dates with a document).** The vintages:
+  - the S-1 and S-1/A No. 1 (2016-12-23, 2017-02-14; 15 dates) print only the Predecessor's selected data (the years 2011-2015 and the nine
+    months of 2015 and 2016, operating revenues and net loss, no per-share figure);
+  - the S-1/A No. 2 and No. 3 and the 424B3 prospectus of 2017-05-09 (2017-04-05, 2017-05-02, dated 2017-05-10; 47 dates) add the
+    Successor's period from October 3, 2016 through December 31, 2016, $(0.38) diluted on 428 million shares, a period and not a year (the
+    CTVA 2017 and CHTR 2009 rule), beside the Predecessor's periods; the special dividend of $2.32 a share (record date 2016-12-19) is not a
+    rate, and Yahoo books it as a dividend, with no price factor;
+  - the FY2017 10-K (2018-02-26, before the open, with the Q4 2017 release twelve minutes later; 52 dates): 2017 $(0.59) diluted, "primarily
+    due to the $451 million write-down of its deferred tax asset balance as a result of tax reform’s reduction in the federal corporate tax
+    rate from 35% to 21%, as well as the $206 million charge related to Vistra’s decision in 2017 to retire three coal plants" (the Q4
+    2017 release); the items are stated in dollars only, and Vistra Energy publishes no per-share figure excluding one-offs (its non-GAAP
+    measures are Adjusted EBITDA and adjusted free cash flow), so the year is a loss with no company figure, excluded like any loss
+    (nothing derived: the XOM FY2020 rule's premise);
+  - the FY2018 10-K (accepted 2019-02-28 16:48 ET, dated 2019-03-01; the Q4 2018 release that morning, the same weekly date; 45 dates):
+    2018 $(0.11) diluted (net loss attributable to Vistra Energy $54 million, Dynegy merged from 2018-04-09 as published); the release's
+    only other earnings figure, the Net Loss from Ongoing Operations of $7 million (the Asset Closure segment's results excluded: a
+    segment's own results, which recur, the ETR reading of a business's own results), is a loss too and has no per-share figure. The
+    10-K/A of 2019-07-19 replaces the certifications only, not a vintage.
+  The 10-Qs' year-to-date periods are interims, not years (9 of them, 2017-05-18 to 2019-11-05); the last, nine months of 2019 at $1.42
+  diluted, is named in each refusal from 2019-11-05. The pro forma figures are never used and are losses in any case: 2016 as if emerged on
+  January 1, $(0.02) (the 424B3), and 2016 combined with Dynegy, $(1.50) (the joint proxy statement and prospectus of 2018-01-25).
+
+The first date that could be built lies after 2019-12-31 and was **not determined** in this session: the FY2019 filings (the Q4 2019
+release and the FY2019 10-K of 2020-02-28) were not read (the coordinator's range and the CHTR, FANG and MRNA stop), so whether FY2019 is a
+positive year that passes the AAPL FY2002 test and its mirror, and from which date, is the next range session's to establish from the
+filings. From that date the bounds rule would cover a one-year history (2017 and 2018 losses, excluded, take nothing before them, as the
+Predecessor's years are another issuer's), and the listing rule the window (from 2016-10-05, the losses' days out of it), as for AVGO, KMI,
+CTVA, LYB, DOW and MRNA.
+
+**A full-data batch.** On 2026-12-16 `www.sec.gov`, `data.sec.gov` and EDGAR full-text search served every request to `edgar.py`'s generic
+client name ("BottomUpRetro research-bot", no contact address; the owner's email was not used). Read by the session's model directly, with
+no delegated transcription: the S-1, the S-1/A No. 1, No. 2 and No. 3 and the 424B3 prospectus (the selected historical consolidated
+financial information, the pro forma statement of income, the OTCQX trading and listing sentences, the corporate history), the Form
+8-A12B, the FY2017 and FY2018 10-Ks (Items 5 and 6, the earnings per share notes), the FY2018 10-K/A, the Q4 2017 and Q4 2018 releases (the
+statements of consolidated income, the net loss's named items, the Ongoing Operations figures), the Q3 2018 release (the dividend program),
+the 2017-2019 10-Qs (their per-share rows), and the joint proxy statement and prospectus for the Dynegy merger (its pro forma per-share
+rows). The other 8-Ks of 2017-2019 were downloaded and their exhibits searched for an adjusted EPS, adjusted net income or a
+per-share figure excluding items (none) but not otherwise read. The
+fact sheet is generated by a script from the filings' converted rows: each figure is read from its labelled row, the row is asserted present
+in its own filing, and 78 strings were checked with `verbatim.py`, each against its own filing (78/78). Each source's date comes from EDGAR's
+acceptance time (ET): `VS1` S-1 (dated 2016-12-23), `VS2`-`VS4` the S-1/As (2017-02-14 during the session, 2017-04-05 before the open,
+dated 2017-05-02), `VS5` the 424B3 (dated 2017-05-10), `VS6` the 8-A12B (dated 2017-05-05), `VS7`-`VS9`, `VS12`-`VS14`, `VS18`-`VS20` the
+10-Qs, `VS10` and `VS16` the 10-Ks, `VS11` and `VS15` the Q4 releases, `VS17` the 10-K/A, `VS21` the joint proxy statement and prospectus,
+`VS22` the Q3 2018 release.
+
+**What was set up.** The fact sheet holds only what decides buildability: seven history vintages (S-1, S-1/A No. 1, No. 2, No. 3, the
+424B3, the FY2017 and FY2018 10-Ks: operating revenues, net income (loss), the per-share figure and diluted shares for each period, each
+with its issuer, Vistra Energy's or the Predecessor's, and its months), two Q4 releases' years, nine interim periods, two pro forma records,
+four listing facts, the name and corporate history, the dividend record (the 2016 special dividend; the dividend program "expected to begin
+in the first quarter of 2019", an intention; the initial $0.125 quarterly dividend announced in the Q4 2018 release) and the price basis. No
+print, guide, signal, rule-T value or theme event is transcribed: the builder stops with an error at any date that passes the gate rather
+than build from a partial sheet, and the engine refuses to run with its thresholds unset. Its placeholder signals (retail customer counts,
+generation volumes, revenue and EPS growth, the operating margin) are names only: choosing VST's signals and deriving their rule-T values
+from Vistra's own filings (the Successor's years only, so the bounds rule) is the first buildable batch's decision. The live themes were
+not read (no date reaches a "why"); ENERGY_TRANSITION (from 2015-12-12) and EV and CRYPTO (from 2020) will need reading on Vistra's own
+10-Ks once a date is built. "Vistra Corp." (2020-06-30), "Vistra Zero" (2020-09-29), "Energy Harbor" and "Vistra Vision" (2023-03-07) join
+the anachronism list, each at its earliest EDGAR full-text search hit under Vistra's CIK (every page of 10-K, 10-Q and 8-K hits;
+approximate); no model of any ticker contains any of them. To extend (2020 on): a `gen_vst_2023.py` that reads this sheet and asserts every
+earlier fact unchanged (the FANG, TRGP, PYPL and MRNA pattern), the later vintages, Q4 releases and interims appended, and `GATE_RANGES`
+extended.
+
+Decided here (no outcome exists to consult):
+- **The OTCQX quotation counts as trading** (above; moot for buildability).
+- **The Successor's 2016 period and the 10-Qs' year-to-date periods are not years**, and a trailing-twelve-month EPS would be a new rule
+  (below), the owner's call.
+- **The Predecessor's periods are another issuer's** (TCEH had no common shares; its 2016 period to October 2 carries the $22.121 billion
+  of reorganization gains): never a year of Vistra Energy's EPS, even if positive (a control checks it).
+- **Gate dates are each ISO week's last trading day** (the CHTR, FANG and MRNA gates); a built series would use the earnings-week rule.
+
+Checks (no model exists, so `retro_tool.py run`, outcomes, the series table and the leak scan have nothing to process; `staging/
+retrospective/index.json` gains no row and was regenerated, its stamp only changing):
+- **Verbatim:** 78 of 78 strings (every table header and row behind a figure, and every quoted sentence), each against its own filing.
+- **Forward references** (`forward_refs.py VST`): 0 in 52 dated facts. **Self-text** (`selftext.py VST --allow VS`): 0 misses of 240
+  tokens (the first draft named another ticker's segment abbreviation in the Q4 2018 note, a miss; reworded and the sheet
+  regenerated before the validation commit). Both scans caught a planted later fact in the S-1 vintage (a later year; a later company name), and the sheet was restored.
+- **Controls** (`controls_vst.py`): 21 of 21. Setting each vintage's latest full year of Vistra Energy's own shares to a positive EPS (or
+  planting one in a vintage with none) changes the gate's result on exactly the weekly dates from that vintage's publication to the next
+  and lets each of them pass (S-1: 8 dates; S-1/A No. 1: 7; No. 2: 4; No. 3: 1; the 424B3: 42; FY2017 10-K: 52; FY2018 10-K: 45); each Q4
+  release's year until its 10-K (0 and 0 dates: each Q4 release and its 10-K fall in one week, so both controls are vacuous); altering each
+  interim changes only the dates whose refusal names it (9 to 17 each), every one still refused; every Predecessor period at a positive EPS
+  and every pro forma figure positive change nothing; a VST close a year before the series start removes only that year's price reason (52
+  dates, each still refused).
+- **Firewall** (the gate's version, in `firewall.py`'s VST branch: in memory, a later 10-K vintage of Vistra Energy's positive years, a later
+  Q4 release's positive year, a later interim, a later pro forma figure, a later listing and a later dividend record): at the 14 cutoffs
+  above no refusal of a date before the cutoff changes (5 to 627 dates each), and every weekly date between the plant and the next real
+  vintage changes (2 to 10 dates, each with a close passing): all 14 pass.
+
+Sensitivity (the gate re-run, nothing written; no outcome consulted): **a trailing-twelve-month EPS counted as a year** (`--ttm`: the last
+full year plus the latest interim of the next year less its year-ago period; with no full year, the Successor's 2016 period plus the nine
+months of 2017; per-share figures on different share counts summed) lets 53 weekly dates pass the gate: the 17 from 2017-11-03 to
+2018-02-23 (about $0.38 for October 2016 to September 2017) and the 36 from 2019-05-03 to 2019-12-31 (about $1.04 after the Q1 2019 10-Q,
+$1.45 after Q2, $1.05 after Q3); every other date stays refused. Those dates would still need prints, guides and signals, which are not
+transcribed, and a P/E series on a trailing basis, which method r2 does not have. Counting the pro forma figures adds nothing (both are
+losses).
+
+Judgement calls that could carry hindsight (the builder knows what Vistra's stock and earnings did after 2019):
+- the interim 2017 and 2019 income not years, and no trailing-twelve-month anchor (the CTVA 2017 rule; the alternative admits 53 dates and
+  is the batch's deciding call, the owner's);
+- FY2017 a loss with its tax-reform write-down in, as no filing prints a per-share figure without it (nothing derived; a derived figure
+  would be a new rule);
+- the Ongoing Operations measure read as removing a segment's recurring results (moot: a loss either way);
+- the OTCQX quotation counted as trading (moot: no date passes on either reading);
+- stopping at the gate rather than reading the FY2019 filings or transcribing 2017-2019 prints that no model would use;
+- the placeholder signal names in the engine template (no threshold is set, and no model runs on them);
+- the four anachronism terms and their dates (approximate, from EDGAR full-text search under Vistra's CIK only).
+
+No outcome was computed, so there is no `FINDINGS.md`.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
