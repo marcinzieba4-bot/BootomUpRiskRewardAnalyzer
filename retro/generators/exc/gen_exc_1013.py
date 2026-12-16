@@ -316,6 +316,10 @@ for sid, acc, qtr, fy, qn, rel, nxt in REL:
                            "rows": rowsy + rowsr}
     PRINTS.append(pr)
 assert [p["eps_q"] for p in PRINTS if p["q"] == 4] == [0.88, 0.79, 0.91, 0.44], "the Q4 releases' GAAP quarters"
+# the nuclear supply row leaves out the Constellation Energy Nuclear Group plants held through an equity method investment (README)
+quote(path("0001193125-13-042252", "EX-99.1__*.rows.txt"), "(b) | Includes the proportionate share of output where Generation has an "
+      "undivided ownership interest in jointly-owned generating plants and does not include ownership through equity method "
+      "investments (e.g. CENG).")
 assert ADJ12[2012][1][0] == 1.42 and ADJ12[2012][4] == 0.92, ADJ12[2012]
 
 # FY2012 read the other way (the amortization as a one-off): the sensitivity, not the encoding (README, "EXC 2010-2013")
