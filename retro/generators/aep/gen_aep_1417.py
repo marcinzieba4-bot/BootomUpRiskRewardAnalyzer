@@ -603,7 +603,7 @@ UNUSED = ("display only: from the Q1 2014 release the operating measure also rem
           "activities, a recurring item, and AEP gives no GAAP forecast of the year")
 RG = {(2013, 4): (2014, [3.20, 3.40], "Management reaffirmed 2014 operating earnings guidance of $3.20 to $3.40 per share."),
       (2014, 1): (2014, [3.35, 3.55], "Management is increasing 2014 operating earnings guidance to $3.35 to $3.55 per share, from $3.20 "
-                                      "to $3.40 per share, while reaffirming 2015 and 2016 earnings guidance."),
+                                      "to $3.40 per share"),
       (2014, 2): (2014, [3.35, 3.55], "Management reaffirmed its 2014 operating earnings guidance range of $3.35 to $3.55 per share."),
       (2014, 3): (2014, [3.40, 3.50], "Management narrowed its 2014 operating earnings guidance range to $3.40 to $3.50 per share from $3.35 "
                                       "to $3.55 per share."),
