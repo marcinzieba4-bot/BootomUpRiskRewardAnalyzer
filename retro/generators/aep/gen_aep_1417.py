@@ -430,7 +430,20 @@ CO2 = {2013: ("If substantial CO2 emission reductions are required, there will b
        2016: ("If substantial additional CO2 emission reductions are required, there will be significant increases in capital "
               "expenditures and operating costs which would hasten the ultimate retirement of older, less-efficient, coal-fired units.")}
 CLOUD_ASU = "whether a cloud computing arrangement includes a software license"
-BUSINESS = v_old["business_line"]
+SEGS = ["Vertically Integrated Utilities", "Transmission and Distribution Utilities", "AEP Transmission Holdco", "Generation & Marketing"]
+
+
+def business(fy, k):
+    """The vintage's business line in its own 10-K's segment names (each asserted in the 10-K; AEP River Operations, the commercial
+    barges, while the 10-K reports it as a segment)."""
+    t = text(k)[0]
+    for s_ in SEGS:
+        assert s_ in t, (fy, s_)
+    river = fy <= 2014
+    return ("an electric utility holding company: rate-regulated utilities (the Vertically Integrated Utilities and Transmission and "
+            "Distribution Utilities segments: AEP Ohio, AEP Texas, Appalachian Power, Indiana Michigan Power, Kentucky Power, Public "
+            "Service Company of Oklahoma, Southwestern Electric Power), the transmission-only companies (AEP Transmission Holdco) and "
+            "competitive generation and marketing (Generation & Marketing)" + ("; the commercial barges (AEP River Operations)" if river else ""))
 ITEMS = {2013: "2013's plant impairments (Muskingum River 5, Big Sandy FGD, Turk), the Amos Unit 3 disallowance, the reversed Virginia storm "
                "deferral, the restructuring and the UK windfall tax credit"}
 
@@ -514,7 +527,7 @@ def vintage(fy, ong, carried):
     v = {"published": SOURCES[sid]["published"],
          "sources": [sid] + sorted({s_ for s_ in list(eps_s.values()) + [rsrc[y] for y in keep] if s_ != sid},
                                    key=lambda x: int(x[2:])),
-         "company": "American Electric Power Company, Inc.", "exchange": "NYSE", "symbol": "AEP", "business_line": BUSINESS,
+         "company": "American Electric Power Company, Inc.", "exchange": "NYSE", "symbol": "AEP", "business_line": business(fy, k),
          "fy_label": f"FY{fy % 100:02d}", "fiscal_year_ends": {y: f"{y}-12-31" for y in keep},
          "eps_normalized": eps_n, "eps_gaap": {y: gaap[y] for y in keep}, "eps_sources": eps_s,
          "eps_first_excluded": {},
