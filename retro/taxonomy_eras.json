@@ -4832,6 +4832,18 @@
     "note": "PG&E's later generation subsidiary (PCG); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-15); not read beyond the search result; an upper bound, so approx; no model of any ticker contains it"
    },
    {
+    "term": "Butte fire",
+    "first_seen": "2015-09-18",
+    "approx": true,
+    "note": "the September 2015 wildfire in Amador and Calaveras Counties (PCG 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-16); an upper bound, so approx; the PCG models name it from the Q1 2016 release (2016-05-04); no other ticker's model contains it"
+   },
+   {
+    "term": "Northern California wildfires",
+    "first_seen": "2017-11-02",
+    "approx": true,
+    "note": "the October 2017 wildfires (PCG 2014-2017); the earliest file date in EDGAR full-text search results for filings under CIK 1004980 (from 2001; none before it in a search to 2026-12-16), the Q3 2017 release; an upper bound, so approx; the PCG models name it from that release; no other ticker's model contains it"
+   },
+   {
     "term": "Crane Clean Energy Center",
     "first_seen": "2024-09-20",
     "approx": true,

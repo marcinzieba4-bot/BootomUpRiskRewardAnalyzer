@@ -77,6 +77,7 @@ PRINT_KEYS = {"quarter", "fy", "q", "published", "source", "release", "release_t
 RAW_KEYS = {"rev_m", "rev_prior_m", "elec_m", "elec_prior_m", "oi_m", "oi_prior_m", "pti_m", "pti_prior_m", "util_m", "util_prior_m",
             "eps_q", "eps_q_prior", "eps_gaap_q", "eps_gaap_q_prior", "dil_sh_m", "dividend_q"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
+WORDS_KEYS = {"fy", "published", "source", "doc", "quote"}     # (PCG 2014-2017) 'guide_words': no range given for the year, text only
 DISPLAY_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote", "basis_note"}
 # Yahoo's PCG series records no split or distribution factor; any factor refuses the dates from it until it is encoded
 YAHOO_FACTORS = {}
@@ -190,6 +191,8 @@ def build(as_of, facts, raw, spx, engine, out):
         assert set(g) == GUIDE_KEYS, (g["doc"], "a guide field with no encoding yet; decide one first")
     for g in [g for g in facts["display_guides"] if g["published"] <= as_of]:
         assert set(g) == DISPLAY_KEYS, (g["doc"], "a display guide field with no encoding yet; decide one first")
+    for g in [g for g in facts.get("guide_words", []) if g["published"] <= as_of]:
+        assert set(g) == WORDS_KEYS, (g["doc"], "a guide-words field with no encoding yet; decide one first")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -258,6 +261,11 @@ def build(as_of, facts, raw, spx, engine, out):
         eps_label = (f"{fy_e}: no EPS guide for the year in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} "
                      f"({'from operations' if h['eps_basis'][str(last_fy)] == 'EFO' else 'GAAP'}) stands")
         guide_ids = []
+    # (PCG 2014-2017) a release that gives no range for the year says so in words ('not at this time providing guidance'): text only
+    gws = [g for g in facts.get("guide_words", []) if g["published"] <= as_of and g["fy"] == cur_fy]
+    if gws and not eg:
+        eps_label += f" (the {gws[-1]['doc']}: '{gws[-1]['quote']}')"
+        guide_ids.append(gws[-1]["source"])
     if dgs:       # the GAAP ranges, with the estimated items impacting comparability: shown only
         dg = dgs[-1]
         eps_label += (f"; the {dg['doc']}'s ${money(dg['eps_guide'][0])}-{money(dg['eps_guide'][1])} is {dg['basis_note']}, so it is "
@@ -268,7 +276,7 @@ def build(as_of, facts, raw, spx, engine, out):
                                         f"{latest['quarter'][:2]} revenue", latest["quarter"])
     guide_text = (f"{fy_now}: no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth as reported); "
                   + (f"EPS from operations ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}'" if eg else
-                     "no EPS guide for the year")
+                     "no EPS guide for the year" + (f" (the {gws[-1]['doc']}: '{gws[-1]['quote']}')" if gws else ""))
                   + (f"; shown only: '{dgs[-1]['quote']}' ({dgs[-1]['doc']}, {dgs[-1]['basis_note']})" if dgs else ""))
     margin_guided = False                          # no margin guide: no guided step
     fy_margin_base = h["prev_fy_op_margin"]
@@ -317,14 +325,25 @@ def build(as_of, facts, raw, spx, engine, out):
     # ── era-dependent text, from facts only: no disruption theme in the registry is live for an electric and gas utility on these
     # dates (OFFSHORE is scoped to IT services) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for PCG first", live)
+    # (PCG 2014-2017) ECOMMERCE, STREAMING and ENERGY_TRANSITION join from 2015, each read on the vintage 10-K's own words (theme_reads)
+    order = ["OFFSHORE", "CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION"]
+    assert [k for _, k, _ in live] in [order[:n] for n in range(1, 6)], (as_of, "a live theme needs its scope reading for PCG first", live)
+    assert len(live) <= 2 or "theme_reads" in h, (as_of, "a theme live from 2015 needs the vintage's reading")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric and natural gas utility holding company on this date; none has dated evidence"
     key_tail = ("the Utility's rate-regulated earnings on its rate base carry almost\n"
                 "  all of it; the bear needs the rate cases to give way.")
     why = h["why"]
-    if len(live) > 1:   # (PCG 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB, NEE, OKE, WMB and
+    if "theme_reads" in h:   # (PCG 2014-2017) each live theme with its registered scope and the vintage 10-K's own words on it
+        scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
+        reads = "; ".join(f"{k}: {h['theme_reads'][k]}" for _, k, _ in live if k in h["theme_reads"])
+        why += (f"; no disruption theme in the registry is live for an electric and natural gas utility holding company on this date (of "
+                f"the live themes, {scopes}: none names utilities; {reads}), so the watch list is empty")
+        theme_summary = ("no theme in the registry is live for an electric and natural gas utility holding company on this date (each live "
+                         "theme's scope names other businesses, and the 10-K's words give none a reading for the Utility); none has dated "
+                         "evidence")
+    elif len(live) > 1:   # (PCG 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope (the UNH, CB, NEE, OKE, WMB and
         # EIX wording); no PG&E Corporation 10-K of FY2009-FY2012 contains the word cloud (the generator asserts it), so CLOUD is out of scope
         scopes = ", ".join(f"{k} {'is scoped to' if i == 0 else 'to'} '{sc}'" for i, (_, k, sc) in enumerate(live))
         why += (f"; no disruption theme in the registry is live for an electric and natural gas utility holding company on this date (of "

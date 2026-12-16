@@ -378,7 +378,8 @@ next-quarter guide, as a range and as words, for every quarter guided before CUT
 with a planted own crypto offering); PCG: the EIX plants (a print with absurd revenue, Utility and electric figures, margins, EPS and
 notes, a later vintage whose texts, figures, EPS bases, window start and excluded years are planted, a later EPS guide from operations
 and a later GAAP display guide for every year guided before CUTOFF and for the cutoff's year and the next; the generic dividend and
-listing, and prices from the cutoff multiplied by 10). Run
+listing, and prices from the cutoff multiplied by 10; from PCG 2014-2017 the later vintage's planted theme readings and listing
+sentence, later no-guidance words for every year guided before CUTOFF and the next, and a later print with no dividend row). Run
 it on a clean working tree (commit first). Exit code 0 means no model before CUTOFF changed.
 
 Controls (does altering one real input change exactly the dates after its release?) are case by case;
@@ -4031,6 +4032,17 @@ try:
         nr.pop("figures_sources", None)
         nr["raw"] = dict(nr["raw"], util_m=None, util_prior_m=None)
         f["prints"].append(nr)
+        # (PCG 2014-2017) the later vintage's theme readings, its first risk factor and listing sentence; later no-guidance words for
+        # every year guided before CUTOFF and for the cutoff's year and the next; a later print whose statement prints no dividend row
+        v["theme_reads"] = {k: "PLANTED" for k in ("CLOUD", "ECOMMERCE", "STREAMING", "ENERGY_TRANSITION")}
+        v["listing_quote"] = "PLANTED"
+        for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
+            f.setdefault("guide_words", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                                    "quote": "PLANTED"})
+        nd = copy.deepcopy(nr)
+        nd.update(quarter="Q3 2099", q=3, published=(dt.date.fromisoformat(later) + dt.timedelta(days=3)).isoformat(), div_note="PLANTED")
+        nd["raw"] = dict(nd["raw"], dividend_q=None)
+        f["prints"].append(nd)
     if TICKER == "PG":     # a later vintage whose every text and figure the models quote is planted; later guides of every kind for every
                            # fiscal year and quarter guided before CUTOFF and for the cutoff's fiscal year and the next; a later restatement
                            # of every year; a later Q4 print with absurd fiscal-year actuals for the year after the latest vintage (PG 2008-2009)
