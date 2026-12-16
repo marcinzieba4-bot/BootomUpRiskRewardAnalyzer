@@ -1,0 +1,318 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AEP",
+ "company": "American Electric Power Company, Inc.",
+ "as_of": "2013-09-27",
+ "price_date": "2013-09-27",
+ "price": 43.44,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric utility signals with American Electric Power's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2012 10-K's own words; no AEP 10-K of FY2006-FY2012 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry covers an electric utility on this date: OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (live from 2012-10-30) is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; no AEP 10-K of FY2009-FY2012 contains the word cloud or offshore, so the watch list is empty",
+  "theme_watch": [],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The sale of electric power is generally a seasonal business.' (the FY2012 10-K's own words; no AEP 10-K of FY2006-FY2012 uses the word cyclical, so DURABLE, the MU rule); no disruption theme in the registry covers an electric utility on this date: OFFSHORE (live from 2004-11-05) is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing'; CLOUD (live from 2012-10-30) is scoped to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing'; no AEP 10-K of FY2009-FY2012 contains the word cloud or offshore, so the watch list is empty. durable franchise (obsolescence risk 2/5); price rich; Ratio B 6.03x; +25% to EPP floor; model-vs-market gap -1.99; conservative 2yr -4%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 6.03,
+  "ratio_b_fmt": "6.03x",
+  "epp": 34.65,
+  "epp_gap_pct": 25.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 1.8,
+  "sca": -0.023,
+  "adj_composite": 1.776,
+  "market_composite": 3.77,
+  "adj_gap": -1.99,
+  "valuation": "OVERVALUED",
+  "cons_return_2yr": -3.7,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.65,
+    "pe": 10.6,
+    "price": 28,
+    "desc": "EPS -8.3%/yr (worst year FY03-FY12, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 3.05,
+    "pe": 12.9,
+    "price": 39,
+    "desc": "EPS -1.6%/yr (Q2 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 3.29,
+    "pe": 14.1,
+    "price": 46,
+    "desc": "EPS +2.2%/yr (FY03-FY12 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 3.74,
+    "pe": 15.1,
+    "price": 56,
+    "desc": "EPS +9.0%/yr (best 2-yr run FY03-FY12, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 6.03,
+   "epp_gap_pct": 25.4,
+   "adj_gap": -1.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.9,
+   "epp_gap_pct": 25.4,
+   "adj_gap": -1.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": Infinity,
+   "epp_gap_pct": 25.4,
+   "adj_gap": -2.15,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 3.17,
+   "epp_gap_pct": 25.4,
+   "adj_gap": -1.99,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 10.54,
+   "epp_gap_pct": 25.4,
+   "adj_gap": -1.97,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 6.03,
+   "epp_gap_pct": 25.4,
+   "adj_gap": -1.69,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 6.03,
+   "epp_gap_pct": -1.5,
+   "adj_gap": -1.79,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 6.03,
+   "epp_gap_pct": 25.4,
+   "adj_gap": -1.86,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": -3.7,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "RICH"
+ ],
+ "summary": "AEP (retrospective, 2013-09-27) ✕ AVOID — Ratio B 6.03x (35.5% downside to Bear $28 / +5.9% upside to Bull $46) | Adj composite 1.78 vs market 3.77: gap -1.99 [OVERVALUED] | +25% above the EPP floor $35 (11x FY13E $3.15) | Conservative 2-yr case: -3.7% total (-1.8%/yr) | At 13.8x FY13E the 15% hurdle price $57 sits above the BULL case; Utility Operations ongoing earnings -14.0% and retail KWH -4.5% in Q2 2013, forward revenues +0.9% (no FY13 revenue guide, Q2 2013 revenue growth (the statement of income)); no theme in the registry is live for an electric utility holding company on this date; none has dated evidence.",
+ "sources": [
+  {
+   "id": "AE38",
+   "published": "2013-02-26",
+   "filed": "accepted 2013-02-26 14:40 ET, during the session",
+   "title": "American Electric Power FY2012 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490413000025/0000004904-13-000025.txt",
+   "supports": "history vintage FY2012; the Q4 2012 quarter (Unaudited Quarterly Financial Information); the 'why'"
+  },
+  {
+   "id": "AE8",
+   "published": "2008-02-28",
+   "filed": "accepted 2008-02-28 14:36 ET, during the session",
+   "title": "American Electric Power FY2007 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490408000022/0000004904-08-000022.txt",
+   "supports": "history vintage FY2007; the Q4 2007 quarter (Unaudited Quarterly Financial Information); the 'why'"
+  },
+  {
+   "id": "AE9",
+   "published": "2009-03-02",
+   "filed": "accepted 2009-02-27 17:13 ET, after the close: counts from 2009-03-02",
+   "title": "American Electric Power FY2008 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490409000040/0000004904-09-000040.txt",
+   "supports": "history vintage FY2008; the Q4 2008 quarter (Unaudited Quarterly Financial Information); the 'why'"
+  },
+  {
+   "id": "AE11",
+   "published": "2005-01-27",
+   "filed": "accepted 2005-01-27 10:25 ET, during the session",
+   "title": "AEP 2004 year-end and fourth-quarter earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000127528705000270/0001275287-05-000270.txt",
+   "supports": "the company's ongoing EPS for 2003; Utility Operations' ongoing earnings 2003-2004 (rule T)"
+  },
+  {
+   "id": "AE12",
+   "published": "2006-02-01",
+   "filed": "accepted 2006-02-01 08:29 ET, before the open",
+   "title": "AEP 2005 year-end and fourth-quarter earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000127528706000537/0001275287-06-000537.txt",
+   "supports": "the company's ongoing EPS for 2004; Utility Operations' ongoing earnings 2004-2005 (rule T)"
+  },
+  {
+   "id": "AE13",
+   "published": "2007-01-30",
+   "filed": "accepted 2007-01-30 08:31 ET, before the open",
+   "title": "AEP 2006 year-end and fourth-quarter earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000127528707000393/0001275287-07-000393.txt",
+   "supports": "the company's ongoing EPS for 2005 and 2006; Utility Operations' ongoing earnings 2005-2006 (rule T)"
+  },
+  {
+   "id": "AE16",
+   "published": "2008-01-29",
+   "filed": "accepted 2008-01-29 07:54 ET, before the open",
+   "title": "AEP Q4 2007 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420408004550/0001144204-08-004550.txt",
+   "supports": "the Q4 2007 print and its ongoing EPS guidance"
+  },
+  {
+   "id": "AE20",
+   "published": "2009-01-29",
+   "filed": "accepted 2009-01-29 08:25 ET, before the open",
+   "title": "AEP Q4 2008 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420409003978/0001144204-09-003978.txt",
+   "supports": "the Q4 2008 print and its ongoing EPS guidance"
+  },
+  {
+   "id": "AE35",
+   "published": "2010-02-26",
+   "filed": "accepted 2010-02-26 15:29 ET, during the session",
+   "title": "American Electric Power FY2009 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490410000018/0000004904-10-000018.txt",
+   "supports": "history vintage FY2009; the Q4 2009 quarter (Unaudited Quarterly Financial Information); the 'why'"
+  },
+  {
+   "id": "AE36",
+   "published": "2011-02-25",
+   "filed": "accepted 2011-02-25 13:48 ET, during the session",
+   "title": "American Electric Power FY2010 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490411000023/0000004904-11-000023.txt",
+   "supports": "history vintage FY2010; the Q4 2010 quarter (Unaudited Quarterly Financial Information); the 'why'"
+  },
+  {
+   "id": "AE37",
+   "published": "2012-02-28",
+   "filed": "accepted 2012-02-28 11:42 ET, during the session",
+   "title": "American Electric Power FY2011 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490412000013/0000004904-12-000013.txt",
+   "supports": "history vintage FY2011; the Q4 2011 quarter (Unaudited Quarterly Financial Information); the 'why'"
+  },
+  {
+   "id": "AE39",
+   "published": "2010-01-28",
+   "filed": "accepted 2010-01-28 08:06 ET, before the open",
+   "title": "AEP Q4 2009 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420410003997/0001144204-10-003997.txt",
+   "supports": "the Q4 2009 print and its earnings guidance"
+  },
+  {
+   "id": "AE43",
+   "published": "2011-01-28",
+   "filed": "accepted 2011-01-28 07:49 ET, before the open",
+   "title": "AEP Q4 2010 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420411004522/0001144204-11-004522.txt",
+   "supports": "the Q4 2010 print and its earnings guidance"
+  },
+  {
+   "id": "AE47",
+   "published": "2012-01-27",
+   "filed": "accepted 2012-01-27 07:45 ET, before the open",
+   "title": "AEP Q4 2011 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420412004270/0001144204-12-004270.txt",
+   "supports": "the Q4 2011 print and its earnings guidance"
+  },
+  {
+   "id": "AE51",
+   "published": "2013-02-15",
+   "filed": "accepted 2013-02-15 07:33 ET, before the open",
+   "title": "AEP Q4 2012 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420413009497/0001144204-13-009497.txt",
+   "supports": "the Q4 2012 print and its earnings guidance"
+  },
+  {
+   "id": "AE52",
+   "published": "2013-04-26",
+   "filed": "accepted 2013-04-26 07:59 ET, before the open",
+   "title": "AEP Q1 2013 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420413024096/0001144204-13-024096.txt",
+   "supports": "the Q1 2013 print and its earnings guidance"
+  },
+  {
+   "id": "AE53",
+   "published": "2013-07-25",
+   "filed": "accepted 2013-07-25 07:13 ET, before the open",
+   "title": "AEP Q2 2013 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420413041051/0001144204-13-041051.txt",
+   "supports": "the Q2 2013 print and its earnings guidance"
+  },
+  {
+   "id": "AE65",
+   "published": "2013-07-26",
+   "filed": "accepted 2013-07-26 11:44 ET, during the session",
+   "title": "American Electric Power Q2 2013 10-Q (condensed consolidated statements of income)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490413000072/0000004904-13-000072.txt",
+   "supports": "the Q2 2013 quarter's revenues, operating income and dividend"
+  },
+  {
+   "id": "AE7",
+   "published": "2007-03-01",
+   "filed": "accepted 2007-02-28 16:00 ET, after the close: counts from 2007-03-01",
+   "title": "American Electric Power FY2006 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490407000041/0000004904-07-000041.txt",
+   "supports": "history vintage FY2006; rule T: 2003-2006 (Selected Consolidated Financial Data: 2002-2006) and 2005-2006 retail KWH; the 'why'"
+  },
+  {
+   "id": "Y0",
+   "published": "2013-09-27",
+   "title": "Yahoo Finance daily prices, American Electric Power Company, Inc. common stock (NYSE: AEP) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AEP/history",
+   "supports": "close $43.44 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution from 2003-09-29"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}

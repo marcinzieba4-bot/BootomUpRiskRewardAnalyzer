@@ -3288,7 +3288,25 @@ touching either directory.
   RICH 16 of 105 dates; the signals at BEAR move 56 classes, FY1998-FY2000 kept at GAAP 49, GAAP throughout 43, FY2000 kept 36; verbatim
   179/179, controls 47 (6 inert, 0 earlier), leak scan 0, forward references 0, self-text 0 misses, firewall 0 changes at 20 cutoffs;
   any AEP profile in `data/business_profiles.json`, `scripts/quality_classify.py` and `reports/*.json` is a 2026 analysis, never an input;
-  the D, PCG, VST and CEG batches are separate (retro/README.md, "AEP").
+  the D, PCG, VST and CEG batches are separate (retro/README.md, "AEP"). From 2010 (a full-data batch, `gen_aep_1013.py` appending to
+  the 2008-2009 sheet, every earlier fact asserted unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused, no Yahoo factor; the
+  FY2009-FY2012 10-Ks are four more vintages, each holding the ten fiscal years to the latest one (new for AEP's vintages; the FY2000 note
+  leaves with FY2001 from 2012-01-27, a builder change that moves no earlier model); EPS the company's ongoing EPS as decided in 2008 (2009
+  $2.97, 2010 $3.03, 2011 $3.12, 2012 $3.09; GAAP from continuing operations before extraordinary items $2.97, $2.53, $3.25, $2.60), named
+  "operating earnings" from the Q2 2012 release (the same measure, `measure` on a guide), every 2009-2013 special item read as a one-off
+  (plant retirements and impairments, the Virginia carbon capture disallowance, the 2010 and 2012 restructurings, the 2011 Texas Supreme
+  Court stranded-cost decision, the UK windfall tax items); each Q4 print extends the history until its 10-K (4, 4, 5 and 2 dates); the
+  ongoing ranges' midpoints (FY2010 $2.80-3.20, then $2.95-3.05; FY2011 $3.00-3.20, then $3.07-3.17; FY2013 $3.05-3.25, then $3.15-3.25),
+  and for FY2012 the 2011 releases' "2012 earnings midpoint estimate of $3.25" as a point on 4 dates (the Q4 2011 release's words text
+  only, `eps_guide_words`), the 8-K of 2012-02-21's $3.05-3.25, then the Q1 2012 release's withdrawal ("not reaffirming", then "remains
+  suspended"; `eps_guide_withdrawals`, new in `build_aep.py`), so FY11's $3.12 stands from 2012-04-20 to the Q4 2012 print; still no revenue
+  or margin guide (BASE the latest quarter's revenue growth plus the buyback, the release's rounded revenue until the statement, 25
+  dates); Transmission Operations a segment of its own from the Q1 2012 release, each print's Utility signal on its own two columns;
+  dividends $0.41 to $0.49 a quarter from the 10-Qs; DURABLE; CLOUD (live 2012-10-30) read as out of scope, both live scopes quoted, no
+  AEP 10-K containing cloud or offshore; no anachronism added; RICH 153, FAIR 33, CHEAP 23 of 209 dates (RICH on all 105 of 2012-2013);
+  GAAP EPS throughout moves 91 classes, the signals at BEAR 56, at XBULL 38, no EPS guide 20, the FY2012 readings 0; a first-draft forward
+  reference (the 2012 rename and later years' items in the FY2009-FY2011 vintages' note) was caught by `forward_refs.py` and fixed before
+  any validation output; built in a new session without opening the 2008-2009 outcomes or findings (retro/README.md, "AEP 2010-2013").
   D (Dominion Resources, Inc., NYSE: D, CIK 715957; EDGAR's current name Dominion Energy, Inc.), the seventy-ninth ticker, sits in `staging/retrospective/D` (2008-01-04 to 2009-12-31 so far),
   a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the ETR
   machinery (`build_d.py`, `d_engine.py.tmpl`, `retro/generators/d/`); the 10-K is a combined filing with Virginia Electric and Power, so only
