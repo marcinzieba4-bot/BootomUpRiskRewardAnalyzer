@@ -1,0 +1,309 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "D",
+ "company": "Dominion Energy, Inc.",
+ "as_of": "2018-03-02",
+ "price_date": "2018-03-02",
+ "price": 72.5,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); utility holding company signals on Dominion's own lines",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'Dominion Energy manages its daily operations through three primary operating segments: Power Delivery, Power Generation and Gas Infrastructure.' (D89); 'Variability in earnings provided by Dominion Energy’s nonrenewable merchant fleet relates to changes in market-based prices received for electricity and capacity.' (D89); no FY2017 10-K word 'cyclical' (asserted); among the rules it faces: 'However, such expenditures, if material, could make the Companies’ facilities uneconomical to operate, result in the impairment of assets, or otherwise adversely affect the Companies’ results of operations, financial performance or liquidity.' (D89); ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): in scope and on the watch list: the FY2017 10-K says Dominion holds gas reserves through Wexpro ('Wexpro develops and produces natural gas from reserves supplied to Questar Gas under a cost-of-service framework.'), and of the greenhouse gas rules 'However, such expenditures, if material, could make the Companies’ facilities uneconomical to operate, result in the impairment of assets, or otherwise adversely affect the Companies’ results of operations, financial performance or liquidity.' (the SO and NEE rule: a holder of reserves, company-acknowledged, no market read); of the other live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; read on the vintage's own 10-K: CLOUD: out of scope: the FY2017 10-K does not contain the word 'cloud' (asserted); ECOMMERCE: out of scope: the FY2017 10-K contains neither 'e-commerce' nor 'ecommerce' (asserted); a utility's sales are not retail; STREAMING: out of scope: the FY2017 10-K does not contain the word 'streaming' (asserted)",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: Dominion's own FY2017 10-K says 'Wexpro develops and produces natural gas from reserves supplied to Questar Gas under a cost-of-service framework.' and, of the greenhouse gas rules its fossil-fuelled fleet faces, 'However, such expenditures, if material, could make the Companies’ facilities uneconomical to operate, result in the impairment of assets, or otherwise adversely affect the Companies’ results of operations, financial performance or liquidity.' The stock trades at 18.0x FY18E — near its own median. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of Dominion's gas reserves and fossil units specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, PRICED FOR PERFECTION",
+  "quality_label": "✕ QUALITY, PRICED FOR PERFECTION",
+  "quality_color": "#f87171",
+  "quality_tone": "red",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "RICH",
+  "quality_note": "'Dominion Energy manages its daily operations through three primary operating segments: Power Delivery, Power Generation and Gas Infrastructure.' (D89); 'Variability in earnings provided by Dominion Energy’s nonrenewable merchant fleet relates to changes in market-based prices received for electricity and capacity.' (D89); no FY2017 10-K word 'cyclical' (asserted); among the rules it faces: 'However, such expenditures, if material, could make the Companies’ facilities uneconomical to operate, result in the impairment of assets, or otherwise adversely affect the Companies’ results of operations, financial performance or liquidity.' (D89); ENERGY_TRANSITION is live (from 2015-12-12, scoped to 'decarbonisation strands oil, gas and coal reserves and refining'): in scope and on the watch list: the FY2017 10-K says Dominion holds gas reserves through Wexpro ('Wexpro develops and produces natural gas from reserves supplied to Questar Gas under a cost-of-service framework.'), and of the greenhouse gas rules 'However, such expenditures, if material, could make the Companies’ facilities uneconomical to operate, result in the impairment of assets, or otherwise adversely affect the Companies’ results of operations, financial performance or liquidity.' (the SO and NEE rule: a holder of reserves, company-acknowledged, no market read); of the other live themes, OFFSHORE is scoped to 'lower-cost offshore delivery (Indian IT services) takes share and price from Western consulting, systems integration and outsourcing', CLOUD to 'public cloud displaces on-premise hardware, storage, legacy databases and data-center outsourcing', ECOMMERCE to 'e-commerce (Amazon effect) displaces physical retail, malls, grocery, distribution', STREAMING to 'cord-cutting / streaming displaces linear TV networks and pay-TV bundles'; read on the vintage's own 10-K: CLOUD: out of scope: the FY2017 10-K does not contain the word 'cloud' (asserted); ECOMMERCE: out of scope: the FY2017 10-K contains neither 'e-commerce' nor 'ecommerce' (asserted); a utility's sales are not retail; STREAMING: out of scope: the FY2017 10-K does not contain the word 'streaming' (asserted). durable franchise (obsolescence risk 2/5); price rich; Ratio B 2.13x; +12% to EPP floor; model-vs-market gap -0.37; conservative 2yr +12%.",
+  "theme": null
+ },
+ "legacy_signal_short": "AVOID",
+ "legacy_signal": "✕ AVOID",
+ "metrics": {
+  "ratio_b": 2.13,
+  "ratio_b_fmt": "2.13x",
+  "epp": 64.48,
+  "epp_gap_pct": 12.4,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.5,
+  "sca": 0.255,
+  "adj_composite": 2.755,
+  "market_composite": 3.12,
+  "adj_gap": -0.37,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 11.5,
+  "scenarios": {
+   "BEAR": {
+    "eps": 2.35,
+    "pe": 13.1,
+    "price": 31,
+    "desc": "EPS -23.7%/yr (worst year FY08-FY17, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 4.28,
+    "pe": 18.7,
+    "price": 80,
+    "desc": "EPS +3.0%/yr (Q4 revenue + margin + buyback); P/E at its 10-yr median"
+   },
+   "BULL": {
+    "eps": 4.54,
+    "pe": 20.2,
+    "price": 92,
+    "desc": "EPS +6.2%/yr (FY08-FY17 CAGR); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.55,
+    "pe": 21.0,
+    "price": 117,
+    "desc": "EPS +17.4%/yr (best 2-yr run FY08-FY17); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 2.13,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.37,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 1.53,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.08,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 11.5,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 3.48,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.62,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 1.88,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 2.58,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.5,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 2.13,
+   "epp_gap_pct": 12.4,
+   "adj_gap": -0.07,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 2.13,
+   "epp_gap_pct": -5.3,
+   "adj_gap": -0.17,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.5,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 2.13,
+   "epp_gap_pct": 12.4,
+   "adj_gap": 0.11,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 11.5,
+   "price_state": "RICH"
+  }
+ ],
+ "robustness_price_states": [
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "D (retrospective, 2018-03-02) ✕ AVOID — Ratio B 2.13x (57.2% downside to Bear $31 / +26.9% upside to Bull $92) | Adj composite 2.75 vs market 3.12: gap -0.37 [MODESTLY OVERVALUED] | +12% above the EPP floor $64 (16x FY18E $4.03) | Conservative 2-yr case: +11.5% total (+5.8%/yr) | At 18.0x FY18E the 15% hurdle price $96 sits above the BULL case; Dominion Generation operating earnings -6.0% in Q4 2017, forward revenues +4% (no Q1 2018 revenue guide, Q4 2017 revenue as reported); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "D30",
+   "published": "2011-03-01",
+   "filed": "2011-02-28 16:10 ET (after the close)",
+   "title": "Dominion Resources, Inc. FY2010 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312511049905/d10k",
+   "supports": "FY2010 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, the quarterly financial data, Item 1 and Item 1A"
+  },
+  {
+   "id": "D31",
+   "published": "2012-02-29",
+   "filed": "2012-02-28 17:20 ET (after the close)",
+   "title": "Dominion Resources, Inc. FY2011 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312512085811/d283555d10k",
+   "supports": "FY2011 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, the quarterly financial data, Item 1 and Item 1A"
+  },
+  {
+   "id": "D32",
+   "published": "2013-02-28",
+   "filed": "2013-02-28 12:09 ET (during the session)",
+   "title": "Dominion Resources, Inc. FY2012 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312513082933/d431694d10k",
+   "supports": "FY2012 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, the quarterly financial data, Item 1 and Item 1A"
+  },
+  {
+   "id": "D37",
+   "published": "2011-01-28",
+   "filed": "2011-01-28 07:35 ET (before the open)",
+   "title": "Dominion Q4 2010 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595711000004/exhibit99",
+   "supports": "Q4 2010: Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, operating revenue, and the reconciliations of operating to reported earnings"
+  },
+  {
+   "id": "D61",
+   "published": "2014-02-28",
+   "filed": "2014-02-27 17:37 ET (after the close)",
+   "title": "Dominion Resources, Inc. FY2013 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312514073496/d660169d10k",
+   "supports": "FY2013 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, the quarterly financial data, Item 1 and Item 1A"
+  },
+  {
+   "id": "D62",
+   "published": "2015-02-27",
+   "filed": "2015-02-27 10:12 ET (during the session)",
+   "title": "Dominion Resources, Inc. FY2014 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312515067777/d856078d10k",
+   "supports": "FY2014 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, the quarterly financial data, Item 1 and Item 1A"
+  },
+  {
+   "id": "D63",
+   "published": "2016-02-26",
+   "filed": "2016-02-26 12:51 ET (during the session)",
+   "title": "Dominion Resources, Inc. FY2015 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312516480850/d126742d10k",
+   "supports": "FY2015 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, the quarterly financial data, Item 1 and Item 1A"
+  },
+  {
+   "id": "D64",
+   "published": "2017-02-28",
+   "filed": "2017-02-28 08:30 ET (before the open)",
+   "title": "Dominion Resources, Inc. FY2016 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312517060413/d334692d10k",
+   "supports": "FY2016 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, the quarterly financial data, Item 1 and Item 1A"
+  },
+  {
+   "id": "D72",
+   "published": "2015-02-09",
+   "filed": "2015-02-06 16:12 ET (after the close)",
+   "title": "Dominion Q4 2014 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595715000005/exhibit99",
+   "supports": "Q4 2014: Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, and the reconciliations of operating to reported earnings"
+  },
+  {
+   "id": "D79",
+   "published": "2016-02-01",
+   "filed": "2016-02-01 08:14 ET (before the open)",
+   "title": "Dominion Q4 2015 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595716000036/exhibit99",
+   "supports": "Q4 2015: Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, and the reconciliations of operating to reported earnings"
+  },
+  {
+   "id": "D84",
+   "published": "2017-02-01",
+   "filed": "2017-02-01 08:01 ET (before the open)",
+   "title": "Dominion Q4 2016 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595717000007/ex99",
+   "supports": "Q4 2016: Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, the statement of income (operating revenue), and the reconciliations of operating to reported earnings"
+  },
+  {
+   "id": "D89",
+   "published": "2018-02-27",
+   "filed": "2018-02-27 09:13 ET (before the open)",
+   "title": "Dominion Energy, Inc. FY2017 Form 10-K",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312518059578/d512216d10k",
+   "supports": "FY2017 annual report: selected financial data, consolidated statements of income and cash flows, the segment tables, Item 1 and Item 1A"
+  },
+  {
+   "id": "D93",
+   "published": "2018-01-29",
+   "filed": "2018-01-29 08:02 ET (before the open)",
+   "title": "Dominion Energy Q4 2017 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595718000004/exhibit99",
+   "supports": "Q4 2017: the consolidated statement of income (operating revenue), Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, and the reconciliations of reported to operating earnings"
+  },
+  {
+   "id": "D87",
+   "published": "2017-10-30",
+   "filed": "2017-10-30 08:02 ET (before the open)",
+   "title": "Dominion Q3 2017 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595717000030/ex99",
+   "supports": "Q3 2017: Schedule 1's segment and consolidated operating earnings and EPS, reported (GAAP) earnings and EPS, the diluted share count, the statement of income (operating revenue), and the reconciliations of operating to reported earnings"
+  },
+  {
+   "id": "D109",
+   "published": "2018-02-27",
+   "filed": "2018-02-27 09:20 ET (before the open)",
+   "title": "Dominion Energy 8-K/A of 2018-02-27 (Item 2.02): the Q4 2017 release's reported earnings revised",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/000119312518059612/d640187d8ka",
+   "supports": "Q4 2017 and FY2017 reported net income and EPS, revised for the 2017 tax reform remeasurement"
+  },
+  {
+   "id": "D17",
+   "published": "2007-08-01",
+   "filed": "2007-08-01 09:37 ET (during the session)",
+   "title": "Dominion Q2 2007 earnings release (8-K, Item 2.02, exhibit 99)",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-07-000048.txt",
+   "supports": "Q2 2007: Schedule 1's operating revenue, segment and consolidated operating earnings and EPS, GAAP earnings and EPS, the diluted share count, and the reconciliations of operating to GAAP earnings"
+  },
+  {
+   "id": "D28",
+   "published": "2007-10-30",
+   "filed": "2007-10-29 17:08 ET (after the close)",
+   "title": "Dominion 8-K (Items 5.02 and 8.01, exhibit 99): the two-for-one stock split and the dividend increase",
+   "url": "https://www.sec.gov/Archives/edgar/data/715957/0000715957-07-000063.txt",
+   "supports": "the two-for-one split of the common stock and the quarterly dividend rate of $0.79 (39.5 cents after the split)"
+  },
+  {
+   "id": "W0",
+   "published": "2018-03-02",
+   "title": "Yahoo Finance daily prices, D and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/D/history",
+   "supports": "close $72.50 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr P/E distribution"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}
