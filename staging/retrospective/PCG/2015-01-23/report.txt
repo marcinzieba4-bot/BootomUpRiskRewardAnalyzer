@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PCG  ·  PG&E Corporation  ·  $58.87  ·  RETROSPECTIVE as of 2015-01-23
+  Signal: ✕ AVOID   Ratio B: 1.79x   Adj gap: -0.72  [OVERVALUED]
+  Point-in-time: 22 sources, latest published 2015-01-23; latest print Q3 2014 (Oct 28)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2014E revenues, USD bn  →  FY2016E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2014E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric                  $    14.8  $  14.8  $  15.9      +0.0      +1.1
+    +4.0% revenues in FY13
+  Natural gas               $     3.7  $   3.7  $   4.0      +0.0      +0.3
+    +2.7% revenues in FY13
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    18.5  $  18.5  $  19.9      +0.0      +1.4
+  FY2014E = FY13 $15.60B × (1 + 18.3%: no FY14 revenue guide in numbers, Q3 2014 revenue as reported, applied to the year (no FY14 revenue guide)); split pro rata to FY13 operating revenues by line (the statement of income)
+  Q3 2014 (Oct 28): revenues $4.94B +18.3%; Utility earnings n/r, electric revenues +14.1%;
+  operating margin 21.56% (+1459.0bp); pre-tax margin 18.81% (+1546.0bp); EPS from operations $1.73 vs $0.88
+  Activity: total operating revenues $4,939M vs $4,175M a year earlier; Pacific Gas and Electric Company earnings from operations not reported (the release reconciles PG&E Corporation's only, from Q1 2013): n/r; electric operating revenues $4,012M vs $3,517M; operating income $1,065M, income before income taxes $929M; dividends declared $0.46 a share in the quarter (the statement's rounding of $0.455); EPS from operations $1.73 vs $0.88 (GAAP net $1.71 vs $0.36); items impacting comparability excluded: Natural gas matters, Environmental-related costs
+  FY14: no revenue or margin guide in numbers (BASE takes Q3 2014 revenue growth as reported); EPS from operations $3.50 from the Q3 2014 release: 'PG&E Corporation is issuing 2014 guidance for non-GAAP earnings from operations of $3.45 to $3.55 per share.'; shown only: 'On a GAAP basis, the range for projected earnings is $3.06 to $3.23 per share.' (Q3 2014 release, GAAP diluted EPS, with the items impacting comparability the company estimates (Natural gas matters, Environmental-related costs))
+
+  FY2014E EPS check:  $18.5B × 7.0% pre-tax × (1−24.4%) ÷ 0.474B  =  $2.07  (FY2014E: EPS from operations guide, the Q3 2014 release's earnings from operations EPS range $3.45-3.55, midpoint = $3.50; the Q3 2014 release's $3.06-3.23 is GAAP diluted EPS, with the items impacting comparability the company estimates (Natural gas matters, Environmental-related costs), so it is shown only)
+  FY2016E BEAR check: $18.5B × 7.0% ÷ 0.483B  =  $2.03  (scenario $2.50)
+  FY2016E BULL check: $19.9B × 7.4% ÷ 0.483B  =  $2.31  (scenario $4.82)
+  Every 1pp of pre-tax margin ≈ $0.29 EPS ≈ $4/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility earnings growth           -1123.0%  ≥-560.0%    ≥4.0%  ≥340.0%       n/r  ◦ BASE  ██░░
+  Electric revenue growth            -17.0%   ≥-7.0%    ≥2.0%   ≥12.0%    +14.1%  ★ XBULL  ████
+  Revenue growth                     -16.0%   ≥-5.0%    ≥6.0%   ≥59.0%    +18.3%  ▲ BULL  ███░
+  Operating margin change           -14390.0bp  ≥-7420.0bp  ≥-450.0bp  ≥7780.0bp  +1459.0bp  ▲ BULL  ███░
+  EPS growth (from operations)      -125.0%  ≥-57.0%   ≥10.0%   ≥60.0%    +96.6%  ★ XBULL  ████
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    3.00 / 4.00
+  Market composite:   3.72 / 4.00  (back-solved from $59 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.10  →  Adj composite 3.00  →  Gap -0.72  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY13 revenues +3.7%; Q3 Utility earnings from operations n/r (not reported from Q1 2013), operating margin 21.56% (+1459bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 16.8x FY14E vs a 13.7x 10-yr median (92nd percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY14 revenue guide in numbers, Q3 2014 revenue as reported +18.3% vs a 5.6% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY13 free cash flow $(1.78)B (consolidated), dividend $1.82 a year, common stock dividends paid $782M in 2013; common stock issued $1,045M, none repurchased (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility earnings growth                n/r  -1123.0%     n/r  Rate cases and cost recovery go again…
+  Electric revenue growth             +14.1%    -17.0%  -31.1%  Electric rates, loads and procurement…
+  Revenue growth                      +18.3%    -16.0%  -34.3%  Gas and power prices and volumes fall
+  Operating margin change           +1459.0bp  -14390.0bp  -15849.0bp  Costs and charges outrun revenues
+  EPS growth (from operations)        +96.6%   -125.0%  -221.6%  Earnings from operations per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$41  (model)  /  $30 (defined)
+  Bear probability (proxy model):  4.6%
+
+  KEY TRIGGER: Utility earnings growth went from n/r (Q2 2014) to n/r (Q3 2014);
+  the bear case needs electric revenues (+14.1% now) and revenues
+  (+18.3% now) to give way as well. the Utility's rate-regulated earnings on its rate base carry almost
+  all of it; the bear needs the rate cases to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $3.50  (FY2014E: EPS from operations guide, the Q3 2014 release's earnings from operations EPS range $3.45-3.55, midpoint = $3.50; the Q3 2014 release's $3.06-3.23 is GAAP diluted EPS, with the items impacting comparability the company estimates (Natural gas matters, Environmental-related costs), so it is shown only)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2005 14.3x, 2006 14.1x, 2007 15.4x, 2008 10.1x, 2009 10.8x, 2010 11.7x, 2011 10.3x, 2012 12.3x, 2013 14.7x, 2014 11.3x, 2015 15.2x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $42/share
+  Current $59 vs Updated EPP $42:  +40%  ⚠ far above floor — large drawdown room
+  Bear $30 vs Updated EPP $42:  -29%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.10 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility earnings growth                   -560.0        n/r   BASE floor (not reported now)
+  Electric revenue growth                     -7.0      -21.1   BASE floor (vs +14 now)
+  Revenue growth                              -5.0      -23.3   BASE floor (vs +18 now)
+  Operating margin change                  -7420.0    -8879.0   BASE floor (vs +1459 now)
+  EPS growth (from operations)               -57.0     -153.6   BASE floor (vs +97 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $3.50 × (1+15.3%)² = $4.65
+  At 13x P/E (conservative):  $61/share
+  + Cumul. dividends (2yr):  +$3.75/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $61  (▲2 from $59)
+  Conservative total return:  +9% over 2yr  = +5%/yr
+
+  15.3% EPS growth is what is left once the premium multiple (16.8x)
+  mean-reverts to 13x. Breakeven at 13x needs FY2016E EPS of $4.24,
+  i.e. 10.1%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $40.77  –  $59.10  (at 99th pct of range)
+  Annual dividend:      $1.82/share  (yield 3.1%)
+  Realized vol (1yr):   17% annualized
+  Beta vs broad market: 0.36
+  1-sigma range (1yr):  $49  –  $69  ($59 ± 17%)
+  2-sigma range (1yr):  $38  –  $79
+  ────────────────────────────────────────────────────────────
+  Bear $30 requires:  ~2.8σ price move  (unusual — requires fundamental break)
+  A regulated electric and natural gas utility holding company with a 0.4 beta: the stock is +44% off its January
+  low while Utility earnings growth went from n/r (Q2 2014) to n/r (Q3 2014).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        2.50  11.8x  $     30     4.6%      1.3%    +3.2pp  EPS -15.5%/yr (worst year FY04-FY13, capped at 0%); P/E to its 10th pct
+  BASE        4.82  13.7x  $     66    15.9%      4.7%   +11.2pp  EPS +17.3%/yr (Q3 revenue + margin + buyback); P/E at its 10-yr median
+  BULL        4.82  15.6x  $     75    55.5%     16.2%   +39.2pp  EPS +17.3%/yr (FY04-FY13 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       4.82  16.7x  $     80    24.1%     77.8%   -53.7pp  EPS +17.3%/yr (best 2-yr run FY04-FY13, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $73  /  Market EV: $78  /  Current: $59
+  Conservative EV (2yr, ④): $61 + $3.75 divs = $64 total value
+  Downside (→ Bear $30): 49.0%   Upside (→ Bull $75): 27.4%   Ratio B 1.79x  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $59 the market needs $78 in two years —
+  above the BULL case. That is a market composite of 3.72 against a model
+  read of 3.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                       1.79x     +40%    -0.72  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)     1.27x     +40%    +0.23  MODESTLY UNDERVALUED / WATCHLIST
+  Multiples one band cheaper (p5/p25/med/p75)     4.19x     +40%    -0.93  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                          1.59x     +40%    -0.37  MODESTLY OVERVALUED / WATCHLIST
+  Scenario EPS -1.5pp/yr                          2.11x     +40%    -0.75  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)             1.79x     +40%    -0.42  MODESTLY OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                 1.79x     +12%    -0.62  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                    1.79x     +40%    +0.28  MODESTLY UNDERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q4 print (mid February) — the next read on the Utility's earnings (n/r now) and electric revenues (+14.1% now)
+  (2) Margins — operating +1459.0bp and pre-tax +1546.0bp in Q3 2014: rate cases, power prices and charges
+  (3) The FY14 outlook — EPS from operations $3.50 (the Q3 2014 release's earnings from operations EPS range $3.45-3.55, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY13 net cash provided by operating activities $3,427M less capital expenditures $5,207M (consolidated: the Utility's investment in its rate base above all)
+  (5) Capital return at 17x — common stock dividends paid $782M in 2013; common stock issued $1,045M, none repurchased (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $42  |  ADD below ~$56  |  TRIM above $75
+════════════════════════════════════════════════════════════════════════
+

@@ -549,11 +549,12 @@ Q_D16 = quote(dp["PC64"], "Also effective May 23, 2016, the Board of Directors o
 Q_D17 = quote(dp["PC65"], "On May 31, 2017, the Board of Directors of PG&E Corporation approved a new annual common stock cash dividend of "
               "$2.12 per share ($0.53 per share quarterly), an increase from the current annual cash dividend of $1.96 per share ($0.49 per "
               "share quarterly)")
-Q_D18 = quote(dp["PC66"], "On December 20, 2017, the Boards of Directors of PG&E Corporation (the “Corporation”) and its subsidiary, Pacific "
-              "Gas and Electric Company (the “Utility”), determined to suspend quarterly cash dividends on both the Corporation’s common "
-              "stock, beginning with the fourth quarter of 2017, and the Utility’s preferred stock, beginning with the three-month period "
-              "ending January 31, 2018, due to uncertainty related to causes and potential liabilities associated with the extraordinary "
-              "October 2017 Northern California wildfires.")
+# the sentence goes on to the Utility's preferred stock and a period ending in the next year, so it is quoted in two fragments
+Q_D18 = (quote(dp["PC66"], "On December 20, 2017, the Boards of Directors of PG&E Corporation (the “Corporation”) and its subsidiary, "
+               "Pacific Gas and Electric Company (the “Utility”), determined to suspend quarterly cash dividends on both the Corporation’s "
+               "common stock, beginning with the fourth quarter of 2017,") + " ... "
+         + quote(dp["PC66"], "due to uncertainty related to causes and potential liabilities associated with the extraordinary October 2017 "
+                 "Northern California wildfires."))
 for p_ in PRINTS:
     d_ = p_["raw"]["dividend_q"]
     assert d_ is None or d_ in (0.45, 0.46, 0.49, 0.53), (p_["quarter"], d_)
