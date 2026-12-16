@@ -30,8 +30,10 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     now = float(re.search(r'^EPP_TODAY_EPS\s+= ([\d.]+)', m, re.M).group(1))
     g = re.search(r"(FY\d{4}E): EPS from operations guide, the (.+?)'s earnings from operations EPS range \$([\d.]+-[\d.]+)", eps)
     n = re.search(r"(FY\d{4}E): no EPS guide for the year in scope, (FY\d\d)'s \$([\d.]+)", eps)
-    src = f"the {g.group(2)}'s ${g.group(3)}" if g else f"last full year, {n.group(2)}"
-    fyl = (g or n).group(1)
+    gg = re.search(r"(FY\d{4}E): GAAP EPS guide, the (.+?)'s GAAP EPS range (\$[\d.]+ to \$[\d.]+)", eps)   # (PCG 2018-2021)
+    src = (f"the {g.group(2)}'s ${g.group(3)}" if g else f"the {gg.group(2)}'s GAAP {gg.group(3)}" if gg
+           else f"last full year, {n.group(2)}")
+    fyl = (g or gg or n).group(1)
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)
     lq = re.search(r"LATEST\s+= \{'quarter': '(Q\d \d{4})'", m).group(1)
     h2, h3 = o["horizons"].get("2y"), o["horizons"].get("3y")
