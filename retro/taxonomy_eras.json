@@ -4890,6 +4890,18 @@
     "first_seen": "2020-03-16",
     "approx": false,
     "note": "the Virginia law of 2020 Dominion's later filings discuss (D 2014-2017): first in EDGAR full-text search on 2020-03-16 (0001193125-20-073988); no filing of 2001-01-01 to 2020-03-15 names it"
+   },
+   {
+    "term": "Future Energy Jobs Act",
+    "first_seen": "2017-02-08",
+    "approx": true,
+    "note": "the Illinois law of December 2016 supporting ComEd and Exelon's Illinois nuclear plants (EXC 2008-2009), the earliest file date in EDGAR full-text search results for filings under CIK 1109357 (from 2001; 58 hits, all returned, none before it in a search to 2026-12-15); an upper bound, so approx; no model of any ticker contains it"
+   },
+   {
+    "term": "Climate and Equitable Jobs Act",
+    "first_seen": "2022-05-09",
+    "approx": true,
+    "note": "the Illinois energy law of 2021 (EXC 2008-2009), the earliest file date in EDGAR full-text search results for filings under CIK 1109357 (from 2001; 25 hits, all returned, none before it in a search to 2026-12-15); an upper bound, so approx; no model of any ticker contains it"
    }
   ]
  }
