@@ -4722,6 +4722,30 @@
     "first_seen": "2022-02-04",
     "approx": true,
     "note": "the name of Exelon Generation Company, LLC after the separation (CEG 2008-2023): first in the CEG filings read for the batch (2021-12 to 2023-12) in the 8-K 0001104659-22-011412 (Items 1.01, 1.02), accepted 2022-02-03 17:02 ET (after the close: counts from 2022-02-04); not in the Form 10 filings or the 8-K of 2022-02-02; other issuers' filings (Exelon's included) not searched; no model of any ticker contains it"
+   },
+   {
+    "term": "Vistra Corp.",
+    "first_seen": "2020-06-30",
+    "approx": true,
+    "note": "Vistra Energy Corp.'s name from 2020 (VST): the earliest EDGAR full-text search hit under Vistra's CIK 1692819 (10-K, 10-Q and 8-K, every page), the 8-K 0001193125-20-182350 (Item 5.03), accepted 2020-06-29 16:19 ET (after the close: counts from 2020-06-30); not read beyond the search result; no model of any ticker contains it (retro/README.md, \"VST\")"
+   },
+   {
+    "term": "Vistra Zero",
+    "first_seen": "2020-09-29",
+    "approx": true,
+    "note": "Vistra's zero-carbon generation portfolio (VST): the earliest EDGAR full-text search hit under Vistra's CIK 1692819 (10-K, 10-Q and 8-K, every page), the 8-K 0001193125-20-257269 (Item 7.01), accepted 2020-09-29 09:06 ET (before the open); not read beyond the search result; no model of any ticker contains it (retro/README.md, \"VST\")"
+   },
+   {
+    "term": "Energy Harbor",
+    "first_seen": "2023-03-07",
+    "approx": true,
+    "note": "the nuclear and retail company Vistra agreed to acquire (VST): the earliest EDGAR full-text search hit under Vistra's CIK 1692819 (10-K, 10-Q and 8-K, every page), the 8-K 0001193125-23-062837 (Items 1.01 and 8.01), accepted 2023-03-07 14:47 ET (during the session); not read beyond the search result; other issuers' filings not searched; no model of any ticker contains it (retro/README.md, \"VST\")"
+   },
+   {
+    "term": "Vistra Vision",
+    "first_seen": "2023-03-07",
+    "approx": true,
+    "note": "Vistra's nuclear, retail and renewables subsidiary (VST): the earliest EDGAR full-text search hit under Vistra's CIK 1692819 (10-K, 10-Q and 8-K, every page), the 8-K 0001193125-23-062837 (Items 1.01 and 8.01), accepted 2023-03-07 14:47 ET (during the session); not read beyond the search result; no model of any ticker contains it (retro/README.md, \"VST\")"
    }
   ]
  }
