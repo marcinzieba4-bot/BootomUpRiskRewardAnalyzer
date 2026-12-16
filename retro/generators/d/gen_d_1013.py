@@ -514,7 +514,8 @@ for (fy, q), acc, revsrc in RELEASES:
         pr.update(sales_b=round(r1 / 1000, 3), sales_pct=pct(r0, r1), margin=round(m, 2), margin_prior=round(m0, 2), margin_bp=round((m - m0) * 100, 1))
     else:
         pr.update(sales_b=None, sales_pct=None, margin=None, margin_prior=None, margin_bp=None)
-    rec_txt = "; ".join(f"{n} (${a:.0f}M in the quarter, ${b:.0f}M a year earlier: {RECURRING[n]})" for n, a, b in pr["recurring_items"])
+    usd = lambda x: f"{'-' if x < 0 else ''}${abs(x):,.0f}M"
+    rec_txt = "; ".join(f"{n} ({usd(a)} in the quarter, {usd(b)} a year earlier: {RECURRING[n]})" for n, a, b in pr["recurring_items"])
     if operational:
         pr["eps_note"] = (f"operating EPS ${s1['eps_op'][0]:.2f} vs ${s1['eps_op'][1]:.2f}, the company's figure excluding only its listed items "
                           f"(every item excluded in either quarter a one-off); reported EPS ${s1['eps_gaap'][0]:.2f} vs ${s1['eps_gaap'][1]:.2f}")
@@ -864,7 +865,7 @@ for acc, doc, text, fy, lo, hi in (("0000715957-12-000007", "Dominion 8-K of 201
                                    ("0000715957-13-000053", "Dominion 8-K of 2013-09-23 (Item 7.01)",
                                     "The company also affirms its operating earnings guidance for the full year 2013 of $3.20 to $3.50 per share.", 2013, 3.20, 3.50)):
     pp = path(acc, "8-K__*.rows.txt") if acc != "0000715957-12-000010" else path(acc, "EX-99*.rows.txt")
-    sid = source(acc, pp, f"Dominion 8-K ({doc[-11:-1]}) of {FILINGS[acc][0]}", f"affirms the {fy} operating earnings guidance")
+    sid = source(acc, pp, f"Dominion 8-K {doc[-11:]} of {FILINGS[acc][0]}", f"affirms the {fy} operating earnings guidance")
     pub = SOURCES[sid]["published"]
     guide(fy, sid, doc, lo, hi, pp, text, B_OP if pub < {2012: PR[(2012, 1)]["published"], 2013: PR[(2013, 1)]["published"]}[fy] else B_REC)
 GUIDES.sort(key=lambda g: (g["published"], g["fy"]))

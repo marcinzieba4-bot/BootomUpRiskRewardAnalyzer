@@ -462,7 +462,7 @@
    "published": "2012-03-07",
    "filed": "2012-03-07 08:56 ET (before the open)",
    "accession": "0000715957-12-000007",
-   "title": "Dominion 8-K ((Item 7.01) of 2012-03-07",
+   "title": "Dominion 8-K (Item 7.01) of 2012-03-07",
    "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595712000007/drinewengland8k03072012",
    "supports": "affirms the 2012 operating earnings guidance"
   },
@@ -470,7 +470,7 @@
    "published": "2012-04-03",
    "filed": "2012-04-03 08:30 ET (before the open)",
    "accession": "0000715957-12-000010",
-   "title": "Dominion 8-K ((Item 2.02) of 2012-04-03",
+   "title": "Dominion 8-K (Item 2.02) of 2012-04-03",
    "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595712000010/exhibit99",
    "supports": "affirms the 2012 operating earnings guidance"
   },
@@ -478,7 +478,7 @@
    "published": "2013-09-23",
    "filed": "2013-09-23 07:25 ET (before the open)",
    "accession": "0000715957-13-000053",
-   "title": "Dominion 8-K ((Item 7.01) of 2013-09-23",
+   "title": "Dominion 8-K (Item 7.01) of 2013-09-23",
    "url": "https://www.sec.gov/Archives/edgar/data/715957/000071595713000053/dri8kseptember232013",
    "supports": "affirms the 2013 operating earnings guidance"
   }
@@ -2602,7 +2602,7 @@
    "margin": 13.82,
    "margin_prior": 12.52,
    "margin_bp": 130.3,
-   "eps_note": "reported EPS $0.29 vs $0.42 (the release's GAAP earnings per share); the release's operating $0.96 vs $0.98 also removes Net gains (losses) in nuclear decommissioning trust funds ($0M in the quarter, $-50M a year earlier: the net gains and losses on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)), so the reported figure stands"
+   "eps_note": "reported EPS $0.29 vs $0.42 (the release's GAAP earnings per share); the release's operating $0.96 vs $0.98 also removes Net gains (losses) in nuclear decommissioning trust funds ($0M in the quarter, -$50M a year earlier: the net gains and losses on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)), so the reported figure stands"
   },
   {
    "quarter": "Q2 2010",
@@ -2662,7 +2662,7 @@
    "margin": 12.78,
    "margin_prior": 11.86,
    "margin_bp": 92.0,
-   "eps_note": "reported EPS $2.98 vs $0.76 (the release's GAAP earnings per share); the release's operating $0.72 vs $0.68 also removes Net gains (losses) in nuclear decommissioning trust funds ($-12M in the quarter, $12M a year earlier: the net gains and losses on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)), so the reported figure stands"
+   "eps_note": "reported EPS $2.98 vs $0.76 (the release's GAAP earnings per share); the release's operating $0.72 vs $0.68 also removes Net gains (losses) in nuclear decommissioning trust funds (-$12M in the quarter, $12M a year earlier: the net gains and losses on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)), so the reported figure stands"
   },
   {
    "quarter": "Q3 2010",
@@ -2903,7 +2903,7 @@
    "margin": 13.33,
    "margin_prior": 13.82,
    "margin_bp": -48.5,
-   "eps_note": "reported EPS $0.82 vs $0.29 (the release's GAAP earnings per share); the release's operating $0.93 vs $0.96 also removes Kewaunee operations ($-19M in the quarter, $0M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands"
+   "eps_note": "reported EPS $0.82 vs $0.29 (the release's GAAP earnings per share); the release's operating $0.93 vs $0.96 also removes Kewaunee operations (-$19M in the quarter, $0M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands"
   },
   {
    "quarter": "Q2 2011",
@@ -2963,7 +2963,7 @@
    "margin": 10.12,
    "margin_prior": 12.78,
    "margin_bp": -266.5,
-   "eps_note": "reported EPS $0.58 vs $2.98 (the release's GAAP earnings per share); the release's operating $0.59 vs $0.72 also removes Kewaunee operations ($-1M in the quarter, $0M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands"
+   "eps_note": "reported EPS $0.58 vs $2.98 (the release's GAAP earnings per share); the release's operating $0.59 vs $0.72 also removes Kewaunee operations (-$1M in the quarter, $0M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands"
   },
   {
    "quarter": "Q3 2011",
@@ -3024,7 +3024,7 @@
    "margin": 14.23,
    "margin_prior": 15.27,
    "margin_bp": -104.0,
-   "eps_note": "reported EPS $0.69 vs $0.98 (the release's GAAP earnings per share); the release's operating $0.95 vs $1.03 also removes Kewaunee operations ($-12M in the quarter, $0M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands"
+   "eps_note": "reported EPS $0.69 vs $0.98 (the release's GAAP earnings per share); the release's operating $0.95 vs $1.03 also removes Kewaunee operations (-$12M in the quarter, $0M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands"
   },
   {
    "quarter": "Q4 2011",
@@ -3084,7 +3084,7 @@
    "margin": null,
    "margin_prior": null,
    "margin_bp": null,
-   "eps_note": "reported EPS $0.35 vs $0.51 (the release's GAAP earnings per share); the release's operating $0.58 vs $0.63 also removes Kewaunee operations ($-7M in the quarter, $0M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands",
+   "eps_note": "reported EPS $0.35 vs $0.51 (the release's GAAP earnings per share); the release's operating $0.58 vs $0.63 also removes Kewaunee operations (-$7M in the quarter, $0M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands",
    "rev_later": {
     "published": "2012-02-29",
     "source": "D31",
@@ -3204,7 +3204,7 @@
    "margin": 13.95,
    "margin_prior": 13.33,
    "margin_bp": 61.1,
-   "eps_note": "reported EPS $0.86 vs $0.82 (the release's GAAP earnings per share); the release's operating $0.85 vs $0.93 also removes Net gain in nuclear decommissioning trust funds ($5M in the quarter, $0M a year earlier: the net gains on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)); Kewaunee operations ($2M in the quarter, $-19M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands"
+   "eps_note": "reported EPS $0.86 vs $0.82 (the release's GAAP earnings per share); the release's operating $0.85 vs $0.93 also removes Net gain in nuclear decommissioning trust funds ($5M in the quarter, $0M a year earlier: the net gains on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)); Kewaunee operations ($2M in the quarter, -$19M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands"
   },
   {
    "quarter": "Q2 2012",
@@ -3270,7 +3270,7 @@
    "margin": 11.04,
    "margin_prior": 10.28,
    "margin_bp": 75.9,
-   "eps_note": "reported EPS $0.45 vs $0.58 (the release's GAAP earnings per share); the release's operating $0.59 vs $0.59 also removes Kewaunee operations ($-18M in the quarter, $-1M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations); Net gain in nuclear decommissioning trust funds ($2M in the quarter, $0M a year earlier: the net gains on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)), so the reported figure stands"
+   "eps_note": "reported EPS $0.45 vs $0.58 (the release's GAAP earnings per share); the release's operating $0.59 vs $0.59 also removes Kewaunee operations (-$18M in the quarter, -$1M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations); Net gain in nuclear decommissioning trust funds ($2M in the quarter, $0M a year earlier: the net gains on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)), so the reported figure stands"
   },
   {
    "quarter": "Q3 2012",
@@ -3346,7 +3346,7 @@
    "margin": 15.42,
    "margin_prior": 14.45,
    "margin_bp": 97.5,
-   "eps_note": "reported EPS $0.36 vs $0.69 (the release's GAAP earnings per share); the release's operating $0.92 vs $0.95 also removes Kewaunee ($-281M in the quarter, $0M a year earlier: the Kewaunee nuclear merchant power station's charges together with its operating results (its 1Q12 figure is the 'Kewaunee operations' of the Q1 2012 release)); Brayton Point, Kincaid, Elwood operations ($-45M in the quarter, $0M a year earlier: the operating results of three fossil fuel-fired merchant power stations marketed for sale, kept in continuing operations); Net gain in nuclear decommissioning trust funds ($2M in the quarter, $0M a year earlier: the net gains on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)); Kewaunee operations ($0M in the quarter, $-12M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands"
+   "eps_note": "reported EPS $0.36 vs $0.69 (the release's GAAP earnings per share); the release's operating $0.92 vs $0.95 also removes Kewaunee (-$281M in the quarter, $0M a year earlier: the Kewaunee nuclear merchant power station's charges together with its operating results (its 1Q12 figure is the 'Kewaunee operations' of the Q1 2012 release)); Brayton Point, Kincaid, Elwood operations (-$45M in the quarter, $0M a year earlier: the operating results of three fossil fuel-fired merchant power stations marketed for sale, kept in continuing operations); Net gain in nuclear decommissioning trust funds ($2M in the quarter, $0M a year earlier: the net gains on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)); Kewaunee operations ($0M in the quarter, -$12M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands"
   },
   {
    "quarter": "Q4 2012",
@@ -3416,7 +3416,7 @@
    "margin": null,
    "margin_prior": null,
    "margin_bp": null,
-   "eps_note": "reported EPS $-0.66 vs $0.35 (the release's GAAP earnings per share); the release's operating $0.69 vs $0.58 also removes Fossil fuel-fired merchant power stations ($-750M in the quarter, $0M a year earlier: the three fossil fuel-fired merchant power stations' impairment together with their operating results (its 3Q12 figure is the 'Brayton Point, Kincaid, Elwood operations' of the Q3 2012 release)); Kewaunee power station ($-6M in the quarter, $0M a year earlier: the Kewaunee nuclear merchant power station's charges together with its operating results (its 1Q12 figure is the 'Kewaunee operations' of the Q1 2012 release)); Kewaunee operations ($0M in the quarter, $-7M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands",
+   "eps_note": "reported EPS $-0.66 vs $0.35 (the release's GAAP earnings per share); the release's operating $0.69 vs $0.58 also removes Fossil fuel-fired merchant power stations (-$750M in the quarter, $0M a year earlier: the three fossil fuel-fired merchant power stations' impairment together with their operating results (its 3Q12 figure is the 'Brayton Point, Kincaid, Elwood operations' of the Q3 2012 release)); Kewaunee power station (-$6M in the quarter, $0M a year earlier: the Kewaunee nuclear merchant power station's charges together with its operating results (its 1Q12 figure is the 'Kewaunee operations' of the Q1 2012 release)); Kewaunee operations ($0M in the quarter, -$7M a year earlier: the operating results of the Kewaunee nuclear merchant power station, marketed for sale and kept in continuing operations), so the reported figure stands",
    "rev_later": {
     "published": "2013-02-28",
     "source": "D32",
@@ -3602,7 +3602,7 @@
    "margin": 11.91,
    "margin_prior": 11.21,
    "margin_bp": 69.8,
-   "eps_note": "reported EPS $0.35 vs $0.45 (the release's GAAP earnings per share); the release's operating $0.62 vs $0.59 also removes Net gain in nuclear decommissioning trust funds ($1M in the quarter, $0M a year earlier: the net gains on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)); Kewaunee power station ($0M in the quarter, $-18M a year earlier: the Kewaunee nuclear merchant power station's charges together with its operating results (its 1Q12 figure is the 'Kewaunee operations' of the Q1 2012 release)), so the reported figure stands"
+   "eps_note": "reported EPS $0.35 vs $0.45 (the release's GAAP earnings per share); the release's operating $0.62 vs $0.59 also removes Net gain in nuclear decommissioning trust funds ($1M in the quarter, $0M a year earlier: the net gains on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)); Kewaunee power station ($0M in the quarter, -$18M a year earlier: the Kewaunee nuclear merchant power station's charges together with its operating results (its 1Q12 figure is the 'Kewaunee operations' of the Q1 2012 release)), so the reported figure stands"
   },
   {
    "quarter": "Q3 2013",
@@ -3673,7 +3673,7 @@
    "margin": 16.99,
    "margin_prior": 15.79,
    "margin_bp": 120.1,
-   "eps_note": "reported EPS $0.98 vs $0.36 (the release's GAAP earnings per share); the release's operating $1.00 vs $0.92 also removes Net gain in nuclear decommissioning trust funds ($9M in the quarter, $0M a year earlier: the net gains on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)); Fossil fuel-fired merchant power stations ($0M in the quarter, $-45M a year earlier: the three fossil fuel-fired merchant power stations' impairment together with their operating results (its 3Q12 figure is the 'Brayton Point, Kincaid, Elwood operations' of the Q3 2012 release)); Kewaunee power station ($0M in the quarter, $-281M a year earlier: the Kewaunee nuclear merchant power station's charges together with its operating results (its 1Q12 figure is the 'Kewaunee operations' of the Q1 2012 release)), so the reported figure stands"
+   "eps_note": "reported EPS $0.98 vs $0.36 (the release's GAAP earnings per share); the release's operating $1.00 vs $0.92 also removes Net gain in nuclear decommissioning trust funds ($9M in the quarter, $0M a year earlier: the net gains on the nuclear decommissioning trusts' investments, booked every year (a recurring mark)); Fossil fuel-fired merchant power stations ($0M in the quarter, -$45M a year earlier: the three fossil fuel-fired merchant power stations' impairment together with their operating results (its 3Q12 figure is the 'Brayton Point, Kincaid, Elwood operations' of the Q3 2012 release)); Kewaunee power station ($0M in the quarter, -$281M a year earlier: the Kewaunee nuclear merchant power station's charges together with its operating results (its 1Q12 figure is the 'Kewaunee operations' of the Q1 2012 release)), so the reported figure stands"
   }
  ],
  "guides": [

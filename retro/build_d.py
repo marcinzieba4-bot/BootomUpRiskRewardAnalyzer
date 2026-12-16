@@ -175,6 +175,11 @@ def check_print(p):
                                               (p["eps_gaap"], p["eps_gaap_prior"])), (p["quarter"], "EPS figures")
 
 
+def money_s(x):
+    """A signed dollar figure: $(0.01) for a loss."""
+    return f"$({abs(x):.2f})" if x < 0 else f"${x:.2f}"
+
+
 def apply_later(p, as_of):
     """(D 2010-2013) A print as public on AS_OF: the revenue that a later filing gives ('rev_later', a Q4 print's quarter from the next
     10-K) and the latest 8-K revision of its reported earnings ('revisions'), each from its own date; a print without either is returned
@@ -197,8 +202,8 @@ def apply_later(p, as_of):
         if "eps_q" in r:
             assert p["eps_basis"] == "as-reported", p["quarter"]
             p["eps_q"], p["eps_pct"] = r["eps_q"], r["eps_pct"]
-        p["eps_note"] = (f"{p['eps_note']}; revised by the {r['source']} filing of {r['published']}: reported EPS ${r['eps_gaap']:.2f}, "
-                         f"FY ${r['fy_eps_gaap']:.2f} ({r['note']})")
+        p["eps_note"] = (f"{p['eps_note']}; revised by the {r['source']} filing of {r['published']}: reported EPS {money_s(r['eps_gaap'])}, "
+                         f"FY {money_s(r['fy_eps_gaap'])} ({r['note']})")
         if "fy_eps" in r:
             a = p["fy_actual"]
             assert a["eps_basis"] == "as-reported", p["quarter"]
