@@ -3402,6 +3402,23 @@ touching either directory.
   FY2016 cloud words an accounting standard, no reserves or refinery), the watch list empty; "Butte fire" and "Northern California
   wildfires" join the anachronism list; RICH 195, CHEAP 8, FAIR 5 of 208 dates (CHEAP and FAIR only from the Q3 2014 range to 2015-02-06);
   GAAP throughout moves 25 classes, the items as recurring 24, no EPS guide 16, the Butte fire alone 0; built in a new session without
-  opening the 2008-2013 outcomes or findings (retro/README.md, "PCG 2014-2017").
+  opening the 2008-2013 outcomes or findings (retro/README.md, "PCG 2014-2017"). From 2018 (a full-data batch, `gen_pcg_1821.py` appending
+  to the 2008-2017 sheet, every earlier fact asserted unchanged): 209 dates, 2018-01-05 to 2021-12-31, none refused, no Yahoo factor; the
+  FY2017-FY2020 10-Ks are four more vintages (the FY2020 10-K's Item 6 "Not applicable.", so three statement years, the rest carried; the
+  Part III 10-K/As no vintage); EPS at the company's earnings from operations as decided in 2008 (2017 $3.68, 2018 $4.00 against GAAP
+  $(13.25), 2019 $3.93 as non-GAAP core earnings, the same measure renamed, against GAAP $(14.50)), the 2017 and 2018 wildfires' claims,
+  the Chapter 11 costs and the enhanced electric asset inspections read as listed one-offs (the San Bruno, Butte fire and 2009 gas work
+  readings); from the Q2 2020 release the non-core items hold the amortization of the Wildfire Fund contribution, which recurs (the EIX 2019
+  reading), so the prints' EPS is GAAP (`eps_basis`, through `pcg2_engine.py.tmpl`, the GAAP-worded copy) and FY2020 ($(1.05)) is a GAAP
+  loss, excluded ("ex-FY20", `eps_excluded`); no EPS range for 2018-2020 until the Q2 2020 release (words, `guide_words`), so FY17's $3.68,
+  FY18's $4.00 and FY19's $3.93 stand; from then the GAAP range is the year's guide (`gaap_guides`, the SPGI, SYK and UNH rule) and the
+  core range shown only (`core_guides`), a loss midpoint giving no field (the LLY 2008 rule): FY21E $0.14 and $0.08 on 27 dates of
+  2021-04-30 to 2021-10-29, FY19's $3.93 otherwise; the Q3 2019 release read from its slides' text layer (`trow`), the Q1 2020 8-K/A's
+  revised statement asserted equal; no dividend (suspended from Q4 2017); DURABLE; EV and CRYPTO join the themes read on each 10-K's words,
+  all out of scope (EV as load an electric utility serves), the watch list empty; no anachronism added; CHEAP 146, RICH 60, FAIR 3 of 209
+  dates (CHEAP on every date of 2018-11-16 to 2021-04-23 at 1.2-7.2x FY17's to FY19's per-share earnings on the old share count, RICH on
+  the 27 GAAP-guide dates at 66-149x); the Wildfire Fund amortization as a one-off moves 34 classes, the 2011-2019 non-core items as
+  recurring 33, the GAAP ranges unused 27; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md,
+  "PCG 2018-2021").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
