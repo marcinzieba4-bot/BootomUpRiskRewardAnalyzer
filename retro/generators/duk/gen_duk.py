@@ -340,6 +340,7 @@ NEXT = {(2007, 2): "Q3 2007 print (early November)", (2007, 3): "Q4 2007 print (
         (2008, 1): "Q2 2008 print (early August)", (2008, 2): "Q3 2008 print (early November)", (2008, 3): "Q4 2008 print (early February)",
         (2008, 4): "Q1 2009 print (early May)", (2009, 1): "Q2 2009 print (early August)", (2009, 2): "Q3 2009 print (late October or early November)",
         (2009, 3): "Q4 2009 print (February)"}
+Q_W07_EARLY = quote(REL_P[(2007, 3)], "Company expects year-end EPS to be well above the 2007 employee ongoing diluted incentive target of $1.15.")
 Q_W08_EARLY = quote(REL_P[(2008, 3)], "Although we don’t believe we will be able to achieve our 2008 employee incentive target of $1.27 of adjusted diluted earnings per share by year’")
 PRINTS, HL = [], {}
 for (fy, q), acc in RELEASES:
@@ -372,6 +373,8 @@ for (fy, q), acc in RELEASES:
           "eps_q": eq, "eps_q_prior": eqp, "eps_pct": pct(eqp, eq), "eps_basis": basis, "eps_gaap": h["eps"][0], "eps_gaap_prior": h["eps"][1],
           "eps_op": e_now, "eps_op_prior": e_pri, "op_measure": measure,
           "diluted_shares_m": h["sh"][0], "next_print": NEXT[(fy, q)], "eps_note": note}
+    if (fy, q) == (2007, 3):
+        pr["eps_note"] += f"; the release's words on the 2007 target (the last numeric figure stands): '{Q_W07_EARLY}'"
     if (fy, q) == (2008, 3):
         pr["eps_note"] += f"; the release's words on the 2008 target: '{Q_W08_EARLY}...'"
     PRINTS.append(pr)
@@ -411,7 +414,7 @@ for pr in PRINTS:
         a = {"fy": 2008, "fy_label": "FY08", "eps_normalized": h["eps"][2], "eps_basis": "as-reported",
              "normalization_note": (f"FY08 reported diluted EPS from continuing operations ${h['eps'][2]:.2f} from the Q4 2008 release "
                                     f"({pr['source']}): the release's adjusted $1.21 also removes the mark-to-market of Commercial Power's "
-                                    "economic hedges ($48M after tax for the year), a recurring mark (the NEE, WMB and AEP 2014 reading), so the "
+                                    "economic hedges ($48M after tax for the year), a recurring mark (the NEE, WMB and AEP reading of such marks), so the "
                                     "reported figure stands; its special items (the Cinergy merger's costs to achieve $27M, the Crescent project "
                                     "impairments $131M, an emission allowances impairment $52M) are far from the AAPL FY2002 test against $1,279M "
                                     "of income from continuing operations; the extraordinary item ($0.05) is outside it; the 10-K replaces it"),
@@ -501,8 +504,8 @@ def vintage(fy, pub_src, eps, eps_src, excluded, norm_note, srcs):
 EXC03 = lambda src, e: (f"FY2003 excluded: diluted EPS from continuing operations ${e:.2f}, a loss on the Spectra-free basis ({src}; no filing "
                         "prints a figure excluding its one-offs on that basis), so it takes the years before it and the history and the "
                         "P/E window start with FY2004 (the MU and NEM rule; 2002's $0.87 goes with it)")
-NORM0 = ("EPS: GAAP diluted EPS from continuing operations on the Spectra-free basis of the recast (2004-2006; no filing yet prints an "
-         "ongoing figure for these years without the natural gas businesses)")
+NORM0 = (f"EPS: GAAP diluted EPS from continuing operations on the Spectra-free basis of the recast (2004-2006; no filing yet prints an "
+         f"ongoing figure for these years without the natural gas businesses): '{Q_RECAST2}' (DK1)")
 V0 = vintage(2006, "DK1", {y: SEL[2006][y]["eps"] for y in (2004, 2005, 2006)}, {y: "DK1" for y in (2004, 2005, 2006)},
              {2003: EXC03("DK1", SEL[2006][2003]["eps"])}, NORM0, ["DK1"])
 NORM1 = ("EPS: the company's ongoing diluted EPS where every item it excludes is a one-off (2006 $0.99 from the Q4 2007 release, DK7; 2007 "
@@ -533,11 +536,9 @@ TESTS = {"2004": {"items_pre_tax_m": 425, "income_continuing_m": SEL[2007][2004]
 Q_T07 = quote(P_Q406, "Our overriding focus in 2007 is on achieving our employee incentive target of $1.15 per share on an ongoing diluted basis, which reflects the spinoff of Spectra Energy.")
 Q_T08 = quote(REL_P[(2007, 4)], "Company sets 2008 employee incentive target at $1.27, based on ongoing diluted earnings per share")
 Q_T09 = quote(REL_P[(2008, 4)], "Company sets 2009 employee incentive target of $1.20, based on adjusted diluted EPS")
-Q_W07 = quote(REL_P[(2007, 3)], "Company expects year-end EPS to be well above the 2007 employee ongoing diluted incentive target of $1.15.")
 GUIDES = [
     {"fy": 2007, "published": SOURCES["DK17"]["published"], "source": "DK17", "doc": "the Q4 2006 release", "eps_lo": 1.15, "eps_hi": 1.15,
-     "display": f"'{Q_T07}'", "basis": "ongoing diluted EPS (special items and discontinued operations excluded)",
-     "words": f"the Q3 2007 release's words keep it: '{Q_W07}'"},
+     "display": f"'{Q_T07}'", "basis": "ongoing diluted EPS (special items and discontinued operations excluded)"},
     {"fy": 2008, "published": SOURCES["DK7"]["published"], "source": "DK7", "doc": "the Q4 2007 release", "eps_lo": 1.27, "eps_hi": 1.27,
      "display": f"'{Q_T08}'", "basis": "ongoing diluted EPS as the release defines it"},
     {"fy": 2009, "published": SOURCES["DK11"]["published"], "source": "DK11", "doc": "the Q4 2008 release", "eps_lo": 1.20, "eps_hi": 1.20,
@@ -546,7 +547,7 @@ GUIDES = [
 BASIS_STATEMENTS = [
     {"fy": 2008, "published": SOURCES["DK8"]["published"], "source": "DK8", "quote": Q_MTM,
      "note": "the Q1 2008 release states that the adjusted measure, the basis of the 2008 target from then on, also excludes the "
-             "mark-to-market of Commercial Power's economic hedges, a recurring mark (the NEE, WMB and AEP 2014 reading), so the target is "
+             "mark-to-market of Commercial Power's economic hedges, a recurring mark (the NEE, WMB and AEP reading of such marks), so the target is "
              "not the company's figure excluding only one-offs and no GAAP target is published; the last full year's EPS stands (the rollover "
              "rule, the D 2008 encoding)"},
     {"fy": 2009, "published": SOURCES["DK11"]["published"], "source": "DK11", "quote": Q_MTM_Q4,
@@ -580,10 +581,10 @@ LISTINGS = [{"symbol": "DUK", "exchange": "NYSE", "published": SOURCES["DK4"]["p
 quote(REL_P[(2007, 4)], "Headquartered in Charlotte, N.C., Duke Energy is a Fortune 500 company traded on the New York Stock Exchange under the symbol DUK.")
 DISTRIBUTIONS = [{"effective": "2007-01-03", "yahoo_factor": 1.7209, "published": SOURCES["DK16"]["published"], "source": "DK16",
                   "kind": "spin-off",
-                  "note": (f"the spin-off of Spectra Energy Corp: '{Q_DIST}' (DK16); Yahoo books it as a 10000:5811 split on 2007-01-03, the "
-                           "first day Duke traded without Spectra; it is not a split, so its factor is undone for the days before it and "
-                           "prices stay as traded (the window's earlier days with Spectra, the SO Mirant, OKE ONE Gas and WMB WPX reading); "
-                           f"per-share facts are not restated, and the history is Spectra-free from the recast 8-K of 2007-10-01: '{Q_RECAST2}' (DK1)")}]
+                  "note": (f"the spin-off of Spectra Energy Corp: '{Q_DIST}' (DK16); Yahoo's price series books it as a 10000:5811 split on "
+                           "its effective date, the first day Duke traded without Spectra; it is not a split, so its factor is undone for the "
+                           "days before it and prices stay as traded (the window's earlier days with Spectra, the SO Mirant, OKE ONE Gas and "
+                           "WMB WPX reading); per-share facts are not restated")}]
 SUCCESSOR = [{"published": SOURCES["DK4"]["published"], "source": "DK4", "effective": "2006-04-03",
               "note": (f"'{Q_HC}' '{Q_SUCC}' (DK4): the registrant (CIK 1326160, formerly Duke Energy Holding Corp.) is the successor "
                        "issuer of the old Duke Energy Corporation (CIK 30371, now Duke Energy Carolinas, LLC), one share for one, NYSE: DUK "

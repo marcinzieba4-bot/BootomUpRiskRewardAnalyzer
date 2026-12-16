@@ -169,7 +169,7 @@
    "eps_excluded": {
     "2003": "FY2003 excluded: diluted EPS from continuing operations $-0.46, a loss on the Spectra-free basis (DK1; no filing prints a figure excluding its one-offs on that basis), so it takes the years before it and the history and the P/E window start with FY2004 (the MU and NEM rule; 2002's $0.87 goes with it)"
    },
-   "normalization": "EPS: GAAP diluted EPS from continuing operations on the Spectra-free basis of the recast (2004-2006; no filing yet prints an ongoing figure for these years without the natural gas businesses)",
+   "normalization": "EPS: GAAP diluted EPS from continuing operations on the Spectra-free basis of the recast (2004-2006; no filing yet prints an ongoing figure for these years without the natural gas businesses): 'As a result of the spin-off, results of operations of the natural gas businesses have been reflected as a component of discontinued operations for all periods presented.' (DK1)",
    "revenue_usd_b": {
     "2003": 6.006,
     "2004": 6.357,
@@ -522,7 +522,7 @@
    "op_measure": "ongoing",
    "diluted_shares_m": 1265.0,
    "next_print": "Q4 2007 print (early February)",
-   "eps_note": "ongoing diluted EPS $0.48 vs $0.29 (the release's reconciliation: special items and discontinued operations excluded, each a one-off); reported from continuing operations $0.48 vs $0.38"
+   "eps_note": "ongoing diluted EPS $0.48 vs $0.29 (the release's reconciliation: special items and discontinued operations excluded, each a one-off); reported from continuing operations $0.48 vs $0.38; the release's words on the 2007 target (the last numeric figure stands): 'Company expects year-end EPS to be well above the 2007 employee ongoing diluted incentive target of $1.15.'"
   },
   {
    "quarter": "Q4 2007",
@@ -782,7 +782,7 @@
     "fy_label": "FY08",
     "eps_normalized": 1.01,
     "eps_basis": "as-reported",
-    "normalization_note": "FY08 reported diluted EPS from continuing operations $1.01 from the Q4 2008 release (DK11): the release's adjusted $1.21 also removes the mark-to-market of Commercial Power's economic hedges ($48M after tax for the year), a recurring mark (the NEE, WMB and AEP 2014 reading), so the reported figure stands; its special items (the Cinergy merger's costs to achieve $27M, the Crescent project impairments $131M, an emission allowances impairment $52M) are far from the AAPL FY2002 test against $1,279M of income from continuing operations; the extraordinary item ($0.05) is outside it; the 10-K replaces it",
+    "normalization_note": "FY08 reported diluted EPS from continuing operations $1.01 from the Q4 2008 release (DK11): the release's adjusted $1.21 also removes the mark-to-market of Commercial Power's economic hedges ($48M after tax for the year), a recurring mark (the NEE, WMB and AEP reading of such marks), so the reported figure stands; its special items (the Cinergy merger's costs to achieve $27M, the Crescent project impairments $131M, an emission allowances impairment $52M) are far from the AAPL FY2002 test against $1,279M of income from continuing operations; the extraordinary item ($0.05) is outside it; the 10-K replaces it",
     "restates": {},
     "revenue_usd_b": 13.207,
     "diluted_shares_m": 1268.0,
@@ -943,8 +943,7 @@
    "eps_lo": 1.15,
    "eps_hi": 1.15,
    "display": "'Our overriding focus in 2007 is on achieving our employee incentive target of $1.15 per share on an ongoing diluted basis, which reflects the spinoff of Spectra Energy.'",
-   "basis": "ongoing diluted EPS (special items and discontinued operations excluded)",
-   "words": "the Q3 2007 release's words keep it: 'Company expects year-end EPS to be well above the 2007 employee ongoing diluted incentive target of $1.15.'"
+   "basis": "ongoing diluted EPS (special items and discontinued operations excluded)"
   },
   {
    "fy": 2008,
@@ -973,7 +972,7 @@
    "published": "2008-05-02",
    "source": "DK8",
    "quote": "Starting in the first quarter 2008, Duke Energy has begun presenting adjusted earnings, which excludes the impacts of special items and discontinued operations, as well as the mark-to-market impacts of economic hedges in the Commercial Power segment.",
-   "note": "the Q1 2008 release states that the adjusted measure, the basis of the 2008 target from then on, also excludes the mark-to-market of Commercial Power's economic hedges, a recurring mark (the NEE, WMB and AEP 2014 reading), so the target is not the company's figure excluding only one-offs and no GAAP target is published; the last full year's EPS stands (the rollover rule, the D 2008 encoding)"
+   "note": "the Q1 2008 release states that the adjusted measure, the basis of the 2008 target from then on, also excludes the mark-to-market of Commercial Power's economic hedges, a recurring mark (the NEE, WMB and AEP reading of such marks), so the target is not the company's figure excluding only one-offs and no GAAP target is published; the last full year's EPS stands (the rollover rule, the D 2008 encoding)"
   },
   {
    "fy": 2009,
@@ -1047,7 +1046,7 @@
    "published": "2006-12-11",
    "source": "DK16",
    "kind": "spin-off",
-   "note": "the spin-off of Spectra Energy Corp: 'Duke Energy will distribute one-half share of Spectra Energy common stock for each share of Duke Energy common stock held by Duke Energy shareholders of record as of the close of business on December 18, 2006, the record date of the Distribution.' (DK16); Yahoo books it as a 10000:5811 split on 2007-01-03, the first day Duke traded without Spectra; it is not a split, so its factor is undone for the days before it and prices stay as traded (the window's earlier days with Spectra, the SO Mirant, OKE ONE Gas and WMB WPX reading); per-share facts are not restated, and the history is Spectra-free from the recast 8-K of 2007-10-01: 'As a result of the spin-off, results of operations of the natural gas businesses have been reflected as a component of discontinued operations for all periods presented.' (DK1)"
+   "note": "the spin-off of Spectra Energy Corp: 'Duke Energy will distribute one-half share of Spectra Energy common stock for each share of Duke Energy common stock held by Duke Energy shareholders of record as of the close of business on December 18, 2006, the record date of the Distribution.' (DK16); Yahoo's price series books it as a 10000:5811 split on its effective date, the first day Duke traded without Spectra; it is not a split, so its factor is undone for the days before it and prices stay as traded (the window's earlier days with Spectra, the SO Mirant, OKE ONE Gas and WMB WPX reading); per-share facts are not restated"
   }
  ],
  "successor_issuers": [
