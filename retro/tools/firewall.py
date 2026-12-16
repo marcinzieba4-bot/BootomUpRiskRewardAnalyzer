@@ -4087,6 +4087,12 @@ try:
         f["distributions"].append({"effective": later, "yahoo_factor": 9.9, "published": later, "source": last["source"],
                                    "kind": "PLANTED", "note": "PLANTED"})
         f["successor_issuers"].append({"published": later, "source": last["source"], "effective": later, "note": "PLANTED"})
+        # (DUK 2010-2013) a later 1-for-3 split record with the builder's own fields; the vintage's carried-year dates, its listing words and
+        # its CLOUD reading planted; a later dividend restated by the split rule would show
+        f["splits"].append({"effective": later, "ratio": 1 / 3, "per_share_multiplier": 3, "published": later, "source": last["source"],
+                            "approved": later, "approved_source": last["source"], "note": "PLANTED"})
+        v.update(theme_note="PLANTED", listing_quote="PLANTED", carried_from={y: "PLANTED" for y in v["eps_normalized"]},
+                 eps_published={y: later for y in v["eps_normalized"]}, shares_published={y: later for y in v["diluted_shares_m"]})
     if TICKER == "NEM":    # a later vintage whose every text and figure the models quote is planted, excluding a year, and a later
                            # display-only outlook for every year (NEM 2008-2009); the generic plant's guide carries fields the builder
                            # refuses, so it is made display-only

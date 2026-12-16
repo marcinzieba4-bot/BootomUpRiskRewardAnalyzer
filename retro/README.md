@@ -64260,6 +64260,170 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/DUK/FINDINGS.md`: hypotheses, never inputs.
 
+### DUK 2010-2013: the FY2009-FY2012 vintages, the Progress Energy merger, the 1-for-3 reverse split, segment income from 2012, CLOUD read on the filings
+
+209 weekly dates, 2010-01-08 to 2013-12-31 (52, 52, 52, 53), added to the 105 of 2008-2009 at the owner's request ("find newest code. do
+retrospective analysis for DUK, 2010-2013. same rules as before"), built on the coordinating session's branch `claude/peaceful-goodall-nfkhoa`
+(e6505357d4, 85 tickers) with nothing else merged in. The method is still r2, the engine (`duk_engine.py.tmpl`) and its rule-T thresholds
+are unchanged, and the batch was built in a new session without opening the earlier DUK outcomes or findings
+(`staging/retrospective/DUK/FINDINGS.md`, `SERIES.md` and the 2008-2009 `outcome.json` files were not read; none is an input). The 105
+earlier models rebuild byte-identical after the builder changes below. The 2008-2009 sheet was not regenerated from its filings (they were
+not downloaded again); `gen_duk_1013.py` reads the committed sheet and asserts every earlier fact unchanged.
+
+```bash
+python3 retro/tools/edgar.py index 1326160 DIR
+python3 retro/tools/edgar.py fetch 1326160 DIR --from 2010-01-01 --to 2013-12-31 --forms 10-K 10-K/A 10-Q 8-K 8-K/A
+python3 -I retro/generators/duk/gen_duk_1013.py --filings DIR --facts-in <the 2008-2009 sheet>   # -> retro/facts/DUK.json
+python3 -I retro/tools/verbatim.py DIR/checklist_duk_1013.json                                  # 366/366
+python3 retro/build_duk.py --weekly 2008-01-01 2009-12-31 --out SCRATCH                          # regression: 105 byte-identical
+python3 retro/build_duk.py --weekly 2010-01-04 2013-12-31                                        # 209 dates, 2010-01-08 .. 2013-12-31
+for d in staging/retrospective/DUK/201[0-3]-*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/duk/controls_duk_1013.py                                                # 53 controls, 0 change an earlier date
+python3 retro/generators/duk/sens_duk_1013.py SCRATCH                                            # the calls below
+for c in 2010-02-12 2010-03-01 2010-05-04 2011-02-17 2011-02-25 2011-08-26 2012-02-16 2012-02-29 2012-07-03 2012-07-05 \
+         2012-08-02 2012-10-30 2013-02-13 2013-03-01 2013-05-03 2013-11-06 2014-01-01; do python3 retro/tools/firewall.py $c DUK; done
+```
+
+**A full-data batch.** On 2026-12-16 `www.sec.gov`, `data.sec.gov` and EDGAR full-text search served `edgar.py`'s generic client name
+(no contact address); Yahoo answered without a 429. Nothing here is reduced.
+
+Read, by the session's model directly with no delegated transcription, cut at 2013-12-31 (nothing accepted later was opened; the Q4 2013
+release and the FY2013 10-K were never fetched): the sixteen earnings releases of Q4 2009 to Q3 2013 (8-K Item 2.02, exhibit 99.1: the
+quarterly highlights' common stock data, dividends and U.S. Franchised Electric and Gas block, the condensed consolidated statement of
+operations, the reconciliations of reported to adjusted earnings for the quarter and the year, every guidance sentence); the FY2009-FY2012
+10-Ks (Item 6, the statements of operations and cash flows, the segment note, Item 7's U.S. Franchised Electric and Gas table, Items 1, 1A
+and 5, each searched for every form of "cyclical" and for "cloud"); the 8-K of 2010-02-16 (the investor meeting, the 2010 outlook); the 8-K of
+2011-08-26 (Item 5.07, the shareholders' approval of the reverse split); the 8-K of 2012-07-03 (Items 2.01, 5.03, 7.01, 8.01: the merger
+completed, the reverse split effected, the combined 2012 range); the segment recasts and statistical supplements of 2012-2013 (8-Ks of
+2012-04-09, 2012-05-18 and its 8-K/A, 2012-08-21, 2012-12-03, 2013-03-18, 2013-05-20, 2013-08-21 and 2013-11-18; segment detail only, no
+consolidated figure changed: `no_change_8k`, neither prints nor vintages); and every other 8-K of 2010-2013 with Item 2.02, 2.06, 5.03, 7.01
+or 8.01 by its item text (rate cases, Edwardsport cost updates and impairments, Crystal River 3, debt offerings, the merger's approvals).
+**Not read:** the 10-Qs (each release's own statement of operations is the print), the subsidiary registrants' sections of the combined
+filings, the proxy statement/prospectus of the merger (S-4), the investor presentation slides beyond the 8-K's item text, the earnings calls
+and the presentations the releases point to (not filed). The fact sheet is extended by a script (`retro/generators/duk/gen_duk_1013.py`,
+appending to the 2008-2009 sheet and asserting every earlier fact unchanged): each figure is read from its own row by label, every rate is
+computed, every quoted sentence is asserted present in its own filing, and the 366 new strings were checked with `verbatim.py` (366/366).
+The new source ids are `DK18`-`DK40`, in publication order. Decided on 2026-12-16, before any 2010-2013 model was built or any outcome
+computed:
+
+- **Release timing.** Fifteen earnings 8-Ks were accepted before the open (07:11-08:02 ET) and keep their date; two came on a Friday
+  (2012-05-04, 2013-05-03), so each dates its own week. The Q4 2009 8-K says the release was issued on 2010-02-09 but was accepted at 14:49
+  ET on Friday 2010-02-12, during the session: the acceptance time governs (the UPS rule), so the print dates its own week and meets that
+  day's close (the UNP Good Friday, SCHW and LYB rule; the builder's same-day check now accepts "during the session"). The FY2009 10-K
+  (2010-02-26 16:59 ET) counts from 2010-03-01, the FY2010 10-K (2011-02-25 14:57 ET) from its own Friday, the FY2011 10-K (2012-02-28
+  16:47 ET) from 2012-02-29 and the FY2012 10-K (2013-03-01 09:24 ET) from its day; each Q4 print extends the history until its 10-K (3, 1,
+  2 and 2 dates).
+- **Four vintages** (the FY2009-FY2012 10-Ks). Each takes its own years from its five-year data and carries the years it no longer prints
+  from the latest earlier vintage with their sources and publication dates (`carried_from`, `eps_published`, `shares_published`); the FY2012
+  10-K's Item 6 prints only revenue, continuing EPS and dividends, so its 2010-2012 pre-tax income, tax and diluted shares come from its
+  statement of operations. FY2003 stays excluded (the 2008 call), so the history and the P/E window start with FY2004: 6 to 9 fiscal years,
+  a 6.0- to 10-year window (10-yr from 2013-12-31).
+- **EPS, the same rule:** GAAP diluted EPS from continuing operations every new year (FY09 $0.82, FY10 $1.00, FY11 $1.28; FY12 $3.01 and,
+  as the FY2012 10-K restates them on the new share basis, FY10 $2.99, FY11 $3.83, FY09 $2.46, FY08 $3.03), as the company's adjusted EPS
+  still removes the mark-to-market of Commercial Power's economic hedges, a recurring mark ("adjusted for the per-share impact of special items
+  and the mark-to-market impacts of economic hedges in the Commercial Power segment"; every release's definition checked by the generator);
+  2006-2007 keep the company's ongoing figures as decided in 2008. No year meets the AAPL FY2002 test or its mirror on the special items its
+  Q4 release lists for the year, the economic hedges and discontinued operations left out (`one_off_tests`): 2009 $0.37 a share of net
+  charges (the Commercial Power goodwill impairment above all) against $0.82; 2010 $0.44 against $1.00 (the $0.46 goodwill and other
+  impairments net of the $0.12 asset sales gains); 2011 $0.18 against $1.28; 2012 $1.30 against $3.01 (the Progress costs to achieve and the
+  Edwardsport charges, $0.70 each). Q2 2010 is a quarterly loss ($(0.17)), so Q2 2011's EPS growth is measured on its absolute value (the CAT
+  and SPGI rule, new in `build_duk.py`: +294.1%).
+- **Guides, display only.** Every EPS guide of the range is an adjusted diluted EPS range (2010 $1.25-1.30 from the 8-K of 2010-02-16, then
+  $1.30-1.35 and $1.40-1.45; 2011 $1.35-1.40, then $1.40-1.45; 2012 $1.40-1.45 stand-alone, then the combined company's $4.20-4.35 from the
+  8-K of 2012-07-03; 2013 $4.20-4.45 from the Q1 2013 release, then $4.25-4.45), each with a `basis_statements` record dated by its first
+  filing: no GAAP range is published, so the last full year's GAAP EPS stands on every date (the rollover rule, the 2008 encoding). The
+  2010-2012 releases' long-term "4 to 6 percent" compound growth target off 2009's adjusted base is words, no field. No revenue or margin
+  guide in numbers, so BASE is the latest quarter's operating revenue growth plus the buyback term, as before.
+- **The Progress Energy merger** (agreed 2011-01-08, completed 2012-07-02) is text until it closes and then in the figures as published
+  ("Duke Energy’s consolidated financial statements include Progress Energy, Progress Energy Carolinas and Progress Energy Florida activity
+  from July 2, 2012, forward.", the FY2012 10-K): revenue growth +69.6%, +69.1%, +62.5% and +64.4% on the four quarters against Duke stand-alone
+  quarters, the 0.87083 exchange shares (diluted shares 446M to 699M) in the buyback term as dilution; pro forma figures unused.
+- **The 1-for-3 reverse split** (approved by the shareholders on 2011-08-23, the 8-K of 2011-08-26; effected immediately before the merger,
+  the 8-K of 2012-07-03, accepted 17:07 ET and so public from 2012-07-05; Yahoo's factor of 2012-07-03, the first day DUK traded on the new
+  basis) is a `splits` record: from it every per-share fact published before it (vintage years by their own dates, prints, Q4 full years,
+  the 8-K revision of 2008, guides and dividends) is multiplied by 3 and every share count divided by 3 (`on_split_basis` in `build_duk.py`,
+  the shared `on_basis` rule for DUK's own fields), each scaled print and dividend saying so; before it Yahoo's series times 1/3 is the
+  price as traded ($16.84 on 2010-01-08, $66.23 on 2012-07-06). No date falls between the split and its 8-K (the week's date is 2012-07-06).
+  The builder no longer refuses dates on or after 2012-07-03; it asserts Yahoo's four factors and refuses any other.
+- **The prints.** Operating revenues, pre-tax income from continuing operations and net income come from each release's condensed
+  consolidated statement of operations (asserted equal to the highlights where those print them); a Q4 quarter is the year less the Q3
+  release's nine months, both years' columns (Q4 2009 from the release's own quarterly highlights, the Q3 2009 release being outside this
+  batch's downloads). EPS is reported diluted EPS from continuing operations as each release prints it, the year-ago quarter restated by the
+  release itself for the reverse split from Q2 2012.
+- **Segment income from 2012.** From 2012 Duke measures its segments on net income ("Beginning in 2012, Duke Energy Corporation’s chief
+  operating decision maker began evaluating segment financial performance and allocation of resources on a net income basis rather than the
+  previous segment measure of earnings before income and taxes", the 8-K of 2012-04-09), and the releases print no EBIT. The frozen U.S.
+  Franchised Electric and Gas EBIT signal is derived from each release's own rows on the old definition, the segment's operating income plus
+  its other income and expenses (both columns, as the release shows the year-ago quarter); the FY2012 10-K's table likewise. The new
+  allocation also moves governance costs into the segment ("Includes governance costs of $186 million in USFE&G ... which were previously
+  reflected in the Other Segment"), so the derived 2011 EBIT is $2,422M against the FY2011 10-K's printed $2,604M: a seam between vintages,
+  each print comparing two columns on one basis. Progress's utilities are in the segment from Q3 2012 as published; Duke Energy Carolinas'
+  GWh sales are printed throughout.
+- **Dividends**, the declared quarterly rate as each release prints it (Q1 and Q4 one declaration; Q2 two, the raised rate the quarter less
+  the six months' first; Q3 none; Q4 2012 none in the quarter): $0.24, $0.245 (Q2 2010), $0.25 (Q2 2011), $0.765 after the split (Q2 2012),
+  $0.78 (Q2 2013).
+- **Durability: DURABLE, risk 2.** The FY2009, FY2010 and FY2012 10-Ks call no business of Duke's cyclical (asserted); the FY2011 10-K's
+  "Duke Energy’s business model provides diversification between relatively stable regulated businesses like those in USFE&G, and the
+  commodity cyclical and contracted businesses like Commercial Power and International Energy." is read as the 2008 sentence was (the
+  regulated franchise, by far the larger business, being the stable one). Label only.
+- **CLOUD, live from 2012-10-30, read on Duke's own filings.** Its scope names no electric utility and no FY2009-FY2012 10-K contains the
+  word "cloud" (asserted): the watch list stays empty, and from 2012-11-02 the "why" quotes every live theme's scope with the 10-K in force's
+  own reading (`theme_note`, the D, NEE and ETR 2010-2013 wording); the builder still refuses any other live theme.
+- **Anachronism list:** nothing added. "Duke Energy Progress" is in filings from 2011-01-10 (EDGAR full-text search), and "Duke Energy
+  Florida" (2013-05-03) is already on the list; no model before its date contains it.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates.**
+- **Controls** (`controls_duk_1013.py`, in memory, 2009-12-31 and the 209 dates): raising each print's USFE&G EBIT (the rate re-derived),
+  each Q4 print's full-year revenue, each vintage's last-year revenue and its CLOUD reading, each guide's low end, moving each basis statement
+  off its year, setting each dividend to $0.99 and the listing's exchange to CTRL change no model dated before its publication: 53 controls,
+  50 changing the first weekly date on or after it; the FY2009 and FY2010 vintages' CLOUD readings are inert (not in force once CLOUD is
+  live) and the FY2011 one changes from 2012-11-02.
+- **Leak scan:** 5 hits in 48,262 (model, later token) pairs, all the words "during the session" from the 2006 distribution 8-K's own filing
+  time in the January 2010 models' sources; the latest print in force shows a token of its own in 209 of 209 models.
+- **Forward references:** 0 in the 76 dated facts' own words. **Self-text scan:** 0 misses of 692 tokens over 76 facts (157 dated filings;
+  the source-id prefix "DK", the signal name's "Gas EBIT" and the next-print month "May" allowed as method words).
+- **Regression:** the 105 models of 2008-2009 rebuild byte-identical; the shared code is untouched but for the firewall tool's DUK plant.
+- **Firewall** (run after the set-up, build and validation outputs were committed, serially): 0 files changed and no planted text at
+  all 17 cutoffs above (110 to 314 dates each). The plant (the 2008-2009 one, extended): a print with absurd revenue, segment EBIT, GWh,
+  margins, EPS and notes; absurd full-year actuals restating every year of the vintage; a later 8-K revision; a later vintage whose texts,
+  figures, groups, excluded year, carried-year dates, listing words and CLOUD reading are planted; a later guide and basis statement for
+  every year guided before the cutoff, the cutoff's year and the next; a later 1-for-3 split record with the builder's own fields; a
+  dividend, a listing with a planted symbol, a later distribution, a later successor-issuer note, a company name and prices from the
+  cutoff multiplied by 10.
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: CHEAP 140, RICH 58, FAIR 11; BUY 151, ACCUMULATE 49, WATCHLIST 8, AVOID 1.** RICH on the 5 dates of January 2010 (16.7x FY08's
+  $1.01 against a 6.0-year median of 20.0x), CHEAP from the Q4 2009 print to 2011-04-29 but for three
+  dates of late 2010, RICH 2011-05-04 to 2011-07-29 and 2011-11-04 to 2012-07-27, CHEAP on every date from the Q2 2012 print (2012-08-03) to
+  2013-11-01 (BASE carries Progress's revenue from the Q3 2012 print), then RICH on 2013-11-07 and FAIR on the 8 dates to 2013-12-31.
+- **The window is still priced with Spectra before 2007:** its 2004-2006 days ($19-34 as traded, before the split) carry Duke with its gas
+  businesses against EPS without them, and the median falls from 21x to 18x as the post-spin days accumulate, then rises to 20.7x by
+  2013-12-31 as 2012-2013's own multiples (22-24x FY12's $3.01) enter.
+- **BEAR:** 2009's -18.8% ($1.01 to $0.82) from the Q4 2009 print, then 2012's -21.4% ($3.83 to $3.01) from the Q4 2012 print.
+
+How far each call moves the classes (the 209 dates rebuilt with one encoding changed and classified offline with `retro_tool`'s own
+classifier, `sens_duk_1013.py`; no outcome consulted):
+- every data signal at its BEAR value: 109 classes (CHEAP to RICH 88); at its XBULL value: 61;
+- the Spectra distribution read as a split, or the P/E window from 2007-01-03 only: 99 classes each (CHEAP to RICH 88, FAIR to RICH 11), 156
+  tiers: **the largest call** carried over from 2008-2009;
+- a five-year P/E window: 77 classes;
+- the Progress merger quarters' revenue growth at 0% (Q3 2012-Q2 2013): 38 classes (CHEAP to FAIR 29, to RICH 9), all from 2013-02-14;
+- the adjusted measure as usable from 2008 (history, Q4 years, prints and ranges on the company's adjusted EPS): 30 classes; the 2010-2013
+  adjusted ranges used as published on the GAAP history: 29;
+- the derived USFE&G EBIT from Q1 2012 read as n/r (scored at BASE): 6.
+
+Judgement calls that could carry hindsight:
+- the `distributions` reading of the Spectra spin-off (decided in 2008) still prices the window's 2004-2006 days with the gas businesses;
+  it carries 99 of 209 classes;
+- the Progress merger in the figures as published, which makes BASE +62-70% for four quarters (38 classes of 2013);
+- GAAP EPS and display-only guides, because the adjusted measure removes the economic hedges' marks (29-30 classes);
+- the derived EBIT from 2012 on the old definition, its governance-cost seam, and the reading of the FY2011 10-K's "commodity cyclical"
+  sentence as DURABLE (6 classes; label only);
+- the Q4 2009 print dated by its 8-K's acceptance during the session of 2010-02-12, though the release was issued on 2010-02-09 (by the
+  wire date that week's model would be 2010-02-10 instead of 2010-02-12; untested);
+- the parts of the filings listed above as not read.
+
 ## PEG (Public Service Enterprise Group Incorporated): the eighty-sixth ticker, in staging, 2008-2009
 
 The PEG series is built apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
