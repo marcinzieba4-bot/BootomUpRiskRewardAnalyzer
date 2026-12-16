@@ -60988,10 +60988,10 @@ proxies and the calls. Sources `D29`-`D60`. Decided on 2026-12-16, before any 20
   (2017-05-15) join `taxonomy_eras.json`; no model of any ticker contains them.
 
 Controls and checks (before any outcome):
-- **`retro_tool run` passes on all 209 dates** (RUN_RESULT_PLACEHOLDER).
+- **`retro_tool run` passes on all 209 dates** (no error, no warning).
 - **Verbatim:** 316 of 316 strings in their own filings. **Regression:** the 105 models of 2008-2009 rebuild byte for byte with the
   extended builder and sheet (and with the builder on the old sheet).
-- **Controls** (`controls_d_1013.py`, in memory): CONTROLS_PLACEHOLDER
+- **Controls** (`controls_d_1013.py`, in memory): 56 controls (each print's Generation earnings, each Q4 print's full-year EPS, each vintage's last-year revenue, each guide's lower bound, each dividend, each 10-K revenue for a Q4 print, each 8-K revision, and each basis statement removed): none changes a model dated before its publication; 54 change the first weekly date on or after it and 2 are inert (the Q4 2012 full year, excluded, and the Q3 2010 release's 2011 outlook, superseded before 2011 is current).
 - **Leak scan:** 5 hits in 49,431 (model, later token) pairs, all one token, '11.86', in the models of 2010-01-29 to 2010-02-26: their
   computed FY2010E revenue ($11.86B) equals by chance a later print's year-ago margin (11.86%); reviewed, no later fact. The latest print in
   force shows a token of its own in 209 of 209 models.
