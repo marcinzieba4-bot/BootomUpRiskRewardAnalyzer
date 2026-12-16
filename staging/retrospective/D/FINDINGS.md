@@ -370,3 +370,87 @@ FAIR calls on 2 of 29. No date cleared the 15%/yr hurdle over three years, and 9
 (28 dates, all to 2018-11-02) the CHEAP calls of 2018 held and the RICH calls of January-March 2018 and three of the four
 FAIR calls missed. These are labels: none of
 them feeds the fact sheet, the builder or a rule.
+
+## D 2022-2026 (258 dates, scored 2026-12-16)
+
+The 2022-2026 batch was scored only after its set-up, build, validation outputs, README section and firewall result were committed and
+pushed (ceed13024f, 1895872198, b571ab6363, 4253002901, 8706dc8c6c), and its models were built in a new session without opening the
+2008-2021 outcomes, SERIES.md or this file. The outcomes run to 2026-12-16, so only the 154 dates to 2024-12-13 have a 2-year horizon, the
+104 from 2024-12-20 to 2026-12-11 are left out of the tables (1-year and 6-month lines below), and only the 102 dates to 2023-12-15 have a
+3-year one. The `profile_drift` label (today "SPECIAL", being acquired by NextEra in an all-stock deal, reviewed 2026-09-22) is the 2026
+profile, first seen in the outcomes; the merger was agreed on 2026-05-15 and is in the models as text only from the 8-K of 2026-05-18.
+Total returns include the $2.67 a year dividends (no factor: every price is as traded). The 2-year hurdle is +32.2%.
+
+## 2022 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class RICH, legacy tier AVOID (2022-01-07 to 2022-09-23) | 36 | -30.8% | -38.8% to -18.7% | 0 | 0 | -40.8% | 36 |
+| class RICH, legacy tier WATCHLIST (2022-02-11 to 2022-02-18) | 2 | -35.3% | -36.7% to -35.3% | 0 | 0 | -36.8% | 2 |
+| class FAIR, legacy tier WATCHLIST (2022-09-30 to 2022-10-28) | 2 | -5.7% | -8.6% to -5.7% | 0 | 0 | -27.0% | 0 |
+| class FAIR, legacy tier ACCUMULATE (2022-10-07 to 2022-10-21) | 3 | -3.0% | -3.2% to -0.2% | 0 | 0 | -23.0% | 0 |
+| class CHEAP, legacy tier BUY (2022-11-04 to 2022-12-30) | 9 | +3.0% | -6.2% to +6.6% | 0 | 0 | -14.2% | 0 |
+| FY21E $3.19 (2022-01-07 to 2022-02-04) | 5 | -35.9% | -36.4% to -32.2% | 0 | 0 | -35.8% | 5 |
+| FY22E $4.10 (2022-02-11 to 2022-04-29) | 12 | -35.6% | -38.8% to -30.8% | 0 | 0 | -40.3% | 12 |
+| FY22E $3.19 (2022-05-06 to 2022-12-30) | 35 | -25.2% | -34.3% to +6.6% | 0 | 0 | -38.5% | 21 |
+| latest print Q3 2021 (2022-01-07 to 2022-02-04) | 5 | -35.9% | -36.4% to -32.2% | 0 | 0 | -35.8% | 5 |
+| latest print Q4 2021 (2022-02-11 to 2022-04-29) | 12 | -35.6% | -38.8% to -30.8% | 0 | 0 | -40.3% | 12 |
+| latest print Q1 2022 (2022-05-06 to 2022-08-05) | 14 | -28.8% | -34.3% to -25.4% | 0 | 0 | -40.9% | 14 |
+| latest print Q2 2022 (2022-08-09 to 2022-10-28) | 12 | -18.7% | -28.0% to -0.2% | 0 | 0 | -36.9% | 7 |
+| latest print Q3 2022 (2022-11-04 to 2022-12-30) | 9 | +3.0% | -6.2% to +6.6% | 0 | 0 | -14.2% | 0 |
+
+- **The RICH calls of 2022 held on all 38** (-38.8% to -18.7% over two years, every one behind SPY), on FY18's and FY21's $3.19 and the FY22E
+  $4.10 guide; **the FAIR calls of October 2022 missed on all 5** (-8.6% to -0.2%, 35pp or more behind SPY) and **the CHEAP calls of
+  November-December 2022 missed on all 9** (-6.2% to +6.6%, none over the hurdle or ahead of SPY).
+- Over three years none of the 52 cleared the hurdle (-34.7% to +17.4%) or beat SPY; drawdowns inside two years reached 55%.
+
+## 2023 (52 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier BUY (2023-01-06 to 2023-12-29) | 50 | +18.4% | -6.5% to +66.9% | 20 | 3 | +6.3% | 20 |
+| class CHEAP, legacy tier ACCUMULATE (2023-08-11 to 2023-12-15) | 2 | +34.8% | +34.5% to +34.8% | 2 | 0 | +18.0% | 2 |
+| FY22E $3.19 (2023-01-06 to 2023-02-03) | 5 | -2.9% | -6.5% to +2.3% | 0 | 0 | -15.2% | 0 |
+| FY23E $3.19 (2023-02-09 to 2023-12-29) | 47 | +23.6% | -0.5% to +66.9% | 22 | 3 | +10.2% | 22 |
+| latest print Q3 2022 (2023-01-06 to 2023-02-03) | 5 | -2.9% | -6.5% to +2.3% | 0 | 0 | -15.2% | 0 |
+| latest print Q4 2022 (2023-02-09 to 2023-04-28) | 12 | +7.9% | -0.5% to +16.3% | 0 | 0 | -4.2% | 0 |
+| latest print Q1 2023 (2023-05-05 to 2023-07-28) | 13 | +18.1% | +5.8% to +24.6% | 0 | 0 | +5.3% | 0 |
+| latest print Q2 2023 (2023-08-04 to 2023-10-27) | 13 | +36.0% | +34.3% to +66.9% | 13 | 3 | +18.4% | 13 |
+| latest print Q3 2023 (2023-11-03 to 2023-12-29) | 9 | +40.3% | +33.7% to +47.3% | 9 | 0 | +22.1% | 9 |
+
+- **The CHEAP calls of 2023 (all 52, every one resting on FY2022's exclusion with FY21's $3.19 standing) held on 22**: the 22 from the Q2 2023
+  print on (2023-08-04 to 2023-12-29: +33.7% to +66.9%, all over the hurdle, 3 ahead of SPY); the 30 before it (2023-01-06 to 2023-07-28:
+  -6.5% to +24.6%) missed, under the hurdle and behind SPY.
+- Over three years 17 of the 50 with one cleared the hurdle (+6.5% to +83.1%) and none beat SPY.
+
+## 2024 (50 dates)
+
+| Group | Dates | Median 2-yr total return | Range | Cleared 15%/yr hurdle | Beat SPY | Median m12-24 avg price | Call held |
+|---|---|---|---|---|---|---|---|
+| class CHEAP, legacy tier ACCUMULATE (2024-01-05 to 2024-01-05) | 1 | +30.6% | +30.6% to +30.6% | 0 | 0 | +17.2% | 0 |
+| class CHEAP, legacy tier BUY (2024-01-12 to 2024-02-16) | 6 | +46.7% | +34.7% to +56.7% | 6 | 3 | +26.8% | 6 |
+| class RICH, legacy tier AVOID (2024-02-23 to 2024-12-13) | 42 | +33.5% | +14.5% to +52.9% | 24 | 19 | +15.1% | 14 |
+| class CHEAP, legacy tier WATCHLIST (2024-03-01 to 2024-03-01) | 1 | +52.9% | +52.9% to +52.9% | 1 | 1 | +30.5% | 1 |
+| FY23E $3.19 (2024-01-05 to 2024-02-16) | 7 | +44.0% | +30.6% to +56.7% | 6 | 3 | +26.8% | 6 |
+| FY24E $2.48 (2024-02-23 to 2024-12-13) | 34 | +28.0% | +14.5% to +52.9% | 16 | 13 | +13.1% | 14 |
+| FY24E $2.75 (2024-03-01 to 2024-04-26) | 9 | +40.2% | +33.9% to +52.9% | 9 | 7 | +21.8% | 1 |
+| latest print Q3 2023 (2024-01-05 to 2024-02-16) | 7 | +44.0% | +30.6% to +56.7% | 6 | 3 | +26.8% | 6 |
+| latest print Q4 2023 (2024-02-23 to 2024-04-26) | 10 | +42.2% | +33.9% to +52.9% | 10 | 8 | +21.9% | 1 |
+| latest print Q1 2024 (2024-05-03 to 2024-07-26) | 13 | +45.1% | +25.4% to +52.9% | 11 | 7 | +18.6% | 2 |
+| latest print Q2 2024 (2024-08-02 to 2024-10-25) | 13 | +19.8% | +14.5% to +33.5% | 3 | 0 | +11.2% | 10 |
+| latest print Q3 2024 (2024-11-01 to 2024-12-13) | 7 | +26.7% | +22.0% to +32.9% | 1 | 5 | +10.7% | 2 |
+
+- **The CHEAP calls of January-March 2024 held on 7 of 8** (+30.6% to +56.7%; the ACCUMULATE date of 2024-01-05 missed at +30.6%), the last
+  of them the single FY24E $2.745 date of 2024-03-01 (+52.9%, ahead of SPY).
+- **The RICH calls of 2024 held on 14 of 42** (2024-02-23 to 2024-12-13: +14.5% to +52.9%; 24 cleared the hurdle and 19 beat SPY). The 28 misses
+  include the eight RICH dates of the FY24E $2.745 guide (March-April 2024), 2024-02-23 and 11 of the 13 dates of May-July 2024 on FY23's
+  $2.48 (the guide unused from the Q1 release and the trusts' marks read as recurring: the README's largest calls, 64 and 83 classes).
+
+**2025 and 2026 (104 dates, no 2-year horizon yet).** Over one year, the 11 CHEAP dates of February-April 2025 (FY25E $3.40) returned +13.8%
+to +26.9% (median +20.5%, 5 ahead of SPY), the 39 RICH dates of 2025 with a 1-year horizon +4.0% to +31.1% (median +16.1%, 17 ahead of SPY);
+over six months the 8 RICH dates of January-February 2026 returned +4.3% to +22.1%, the 16 CHEAP dates from 2026-02-24 to 2026-06-12 -4.2% to
++13.0%. These are partial labels; the 2-year calls are not scored.
+
+Across 2022-2024 (154 dates with a 2-year horizon): the RICH calls held on 52 of 80, the CHEAP calls on 29 of 69, the FAIR calls on 0 of 5.
+No date beat SPY over three years. The CHEAP calls of 2023 that held all came after the Q2 2023 print; the RICH calls of 2022 held throughout.
+These are labels: none of them feeds the fact sheet, the builder or a rule.
