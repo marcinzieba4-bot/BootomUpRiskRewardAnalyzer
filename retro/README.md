@@ -62696,8 +62696,13 @@ Controls and checks (before any outcome):
 - **Regression:** the shared code is untouched but for `build_pcg.py` (the GENAI and GLP1 readings, the core-only catalyst wording),
   `firewall.py`'s PCG plant and its doc line, and `taxonomy_eras.json`'s one term; the 731 2008-2021 PCG models rebuild byte-identically and
   no other ticker's model changes.
-- **Firewall**: see the firewall commit (run after the build, validation outputs and this section are committed and pushed, before any
-  outcome).
+- **Firewall** (run after the build, validation outputs and this section were committed and pushed, before any outcome): it passes at all
+  16 cutoffs (2022-01-08; 2022-02-11 with the Q4 2021 print and the FY2021 vintage, FY2021 excluded; 2022-04-29; 2022-10-28; 2022-12-01
+  after GENAI's live date; 2023-02-24 with the first after-close print; 2023-08-09 after GLP1's; 2023-11-29 after the presentation; 2024-02-23
+  with the reinstated dividend; 2024-12-03; 2025-02-14; 2025-08-01 with the last GAAP range; 2025-10-24 with the first core-only release;
+  2026-02-13 with FY2026's no-field year; 2026-10-23 and 2026-12-12: 732 to 989 dates each, the 2008-2021 dates included), 0 files changed
+  and no planted text; the price caches parse after the runs. The PCG plant now adds the later vintage's GENAI and GLP1 readings and later
+  core-only guide words for every year guided before the cutoff and the next.
 
 Seen in the build (method behaviour, not tuned). RICH 218, CHEAP 26, FAIR 14 of 258 dates (the offline classifier); legacy tiers AVOID 218,
 WATCHLIST 20, BUY 10, ACCUMULATE 10. The window's 10th-percentile P/E is 2.9x in January 2022 and 4.9x from 2022-02-11 on, set by the
