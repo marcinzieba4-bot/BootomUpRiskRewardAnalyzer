@@ -121,6 +121,7 @@ and require byte-identical models. Restores the fact sheet and the price cache a
     python3 retro/tools/firewall.py 2018-01-01 VMC          # VMC 2014-2017: also a later net earnings guide, later theme readings and a later print's revenue label
     python3 retro/tools/firewall.py 2018-01-01 ETR          # ETR 2014-2017: also a planted reading of every live theme (theme_reads)
     python3 retro/tools/firewall.py 2010-01-01 AEP          # the AEP series (American Electric Power Company, Inc.) in staging/retrospective (retro/README.md, "AEP")
+    python3 retro/tools/firewall.py 2014-01-01 AEP          # AEP 2010-2013, and the cutoffs retro/README.md, "AEP 2010-2013" lists
     python3 retro/tools/firewall.py 2022-01-01 VMC          # VMC 2018-2021: also later readings of the 2020 themes (EV, CRYPTO)
     python3 retro/tools/firewall.py 2010-01-01 C            # the C series (Citigroup Inc.) in staging/retrospective (retro/README.md, "C")
     python3 retro/tools/firewall.py 2014-01-01 C            # C 2010-2013: also a later dividend, a later cloud reading and a later vintage with a planted gap
@@ -3582,6 +3583,12 @@ try:
         for y in sorted({g["fy"] for g in f["eps_guides"] if g["published"] < cutoff} | {int(cutoff[:4]), int(cutoff[:4]) + 1}):
             f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.01, 0.02],
                                     "quote": "PLANTED"})
+            f["eps_guides"].append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED", "eps_guide": [0.03, 0.03],
+                                    "quote": "PLANTED", "measure": "operating"})       # (AEP 2010-2013) a later point, renamed measure
+            f.setdefault("eps_guide_withdrawals", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                                              "quote": "PLANTED"})       # (AEP 2010-2013) a later withdrawal
+            f.setdefault("eps_guide_words", []).append({"fy": y, "published": later, "source": last["source"], "doc": "PLANTED",
+                                                        "quote": "PLANTED"})             # (AEP 2010-2013) later guide words
         for x in f.get("listings", []):
             if x.get("note") == "PLANTED":
                 x["symbol"] = "PLANTED"

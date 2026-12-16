@@ -8,7 +8,8 @@ after it changes (a fact that changes nothing is 'inert').
 build_aep.py checks every print against its raw figures, so a print's control raises its retail KWH 10% (the rate re-derived), each
 statement's control (dated by its 10-Q or 10-K) raises its revenues 10%, each Q4 print's full-year ongoing EPS is raised $0.01, each
 vintage's last-year EPS and revenue are raised, each ongoing EPS guide is raised by $0.10, each dividend is set to $0.99 a quarter and
-the listing's exchange is set to CTRL.
+the listing's exchange is set to CTRL. For 2010-2013 (AEP 2010-2013): --from 2010-01-01 --to 2013-12-31 --start 2010-01-01 --end
+2013-12-31; each 2012 guidance withdrawal is also removed and the Q4 2011 release's 2012 words are set to CTRL.
 """
 import argparse
 import contextlib
@@ -83,6 +84,14 @@ for i, g in enumerate(facts0["eps_guides"]):
     if inside(g):
         cs.append((f"FY{g['fy']} EPS guide of {g['published']} ({g['doc']}), +$0.10", g["published"],
                    lambda f, i=i: f["eps_guides"][i].update(eps_guide=[x + 0.10 for x in f["eps_guides"][i]["eps_guide"]])))
+for i, w in enumerate(facts0.get("eps_guide_withdrawals", [])):     # (AEP 2010-2013) the 2012 guidance withdrawn: dropped
+    if inside(w):
+        cs.append((f"FY{w['fy']} guide withdrawal of {w['published']} ({w['doc']}), removed", w["published"],
+                   lambda f, i=i: f["eps_guide_withdrawals"].pop(i)))
+for i, w in enumerate(facts0.get("eps_guide_words", [])):           # (AEP 2010-2013) the Q4 2011 release's 2012 words, text only
+    if inside(w):
+        cs.append((f"FY{w['fy']} guide words of {w['published']} ({w['doc']}), quote CTRL", w["published"],
+                   lambda f, i=i: f["eps_guide_words"][i].update(quote="CTRL")))
 for i, d in enumerate(facts0["dividends"]):
     if inside(d):
         cs.append((f"dividend of {d['published']}, $0.99 a quarter", d["published"], lambda f, i=i: f["dividends"][i].update(quarterly=0.99)))

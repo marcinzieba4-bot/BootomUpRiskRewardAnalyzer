@@ -28,6 +28,12 @@ The method r2 inputs map as follows (retro/README.md, "AEP"; decided before any 
     operating margin change is n/r (None, scored at BASE) before it;
   - guided margin step: none (no margin guide); the fifth signal is ongoing EPS growth (the NEE, SO and EIX set);
   - dividend: the latest 10-Q's cash dividends paid per share for the quarter, x4, else the vintage's year (the 10-K's selected data).
+From 2010 (retro/README.md, "AEP 2010-2013"): the same measure is named 'operating earnings' from the Q2 2012 release (a guide's
+'measure'); a guide given as a single figure (the 2011 releases' "2012 earnings midpoint estimate of $3.25") is a point; the Q1 2012
+release withdraws the 2012 guidance ('eps_guide_withdrawals': no guide of the year before the latest withdrawal counts, so the last full
+year's ongoing EPS stands), and a release's words on the year with no number are text only ('eps_guide_words'); each vintage holds the
+ten fiscal years to the latest one, and the FY2000 note leaves with FY2001; CLOUD (live from 2012-10-30) is read as out of scope (its
+scope quoted; no AEP 10-K of FY2009-FY2012 contains the word cloud).
 The kind is DURABLE: no AEP 10-K of FY2006-FY2008 uses the word cyclical. No disruption theme in taxonomy_eras.json is live for an
 electric utility in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a split or
 distribution and any other live theme until an encoding is decided. The subsidiaries' own securities are never priced; their
@@ -41,6 +47,7 @@ Output goes to staging/retrospective/AEP until the series is added to the archiv
 
 Usage
   python3 retro/build_aep.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_aep.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_aep.py 2008-01-30
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/AEP/<AS_OF>
 """
@@ -76,6 +83,8 @@ RAW_KEYS = {"rev_b_release", "rev_b_release_prior", "util_m", "util_prior_m", "k
 STMT_KEYS = {"published", "source", "rev_m", "rev_prior_m", "oi_m", "oi_prior_m", "rows", "sales_pct", "opm", "opm_bp", "note"}
 FYA_KEYS = {"fy", "fy_label", "eps_normalized", "eps_gaap", "revenue_usd_b", "diluted_shares_m", "sales_growth", "normalization_note"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_guide", "quote"}
+GUIDE_OPT = {"measure"}                     # 'operating' from the Q4 2012 release ('ongoing' when absent): the same measure renamed
+WITHDRAW_KEYS = {"fy", "published", "source", "doc", "quote"}
 
 
 def fiscal_year_end(n):
@@ -174,7 +183,10 @@ def build(as_of, facts, raw, spx, engine, out):
         for y, end in v.get("fiscal_year_ends", {}).items():
             assert fiscal_year_end(int(y)).isoformat() == end, (y, end)
     for g in [g for g in facts["eps_guides"] if g["published"] <= as_of]:
-        assert set(g) == GUIDE_KEYS and 0 < g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide field with no encoding yet")
+        assert GUIDE_KEYS <= set(g) <= GUIDE_KEYS | GUIDE_OPT and 0 < g["eps_guide"][0] <= g["eps_guide"][1], (g["doc"], "a guide field with no encoding yet")
+        assert g.get("measure", "ongoing") in ("ongoing", "operating"), (g["doc"], "a guide measure with no encoding yet")
+    for w in [w for w in facts.get("eps_guide_withdrawals", []) + facts.get("eps_guide_words", []) if w["published"] <= as_of]:
+        assert set(w) == WITHDRAW_KEYS, (w["doc"], "a withdrawal or guide-words field with no encoding yet")
     assert not [g for g in facts["guides"] if g["published"] <= as_of], "a revenue or margin guide needs its encoding first"
     assert not [n for n in facts["company_names"] if n["published"] <= as_of], "a change of company name needs its encoding first"
     assert rule_t(facts["rule_t"]) == ENGINE_THRESHOLDS, "the engine's thresholds must follow rule T on the fact sheet's values"
@@ -200,6 +212,8 @@ def build(as_of, facts, raw, spx, engine, out):
                      diluted_shares_m=keep({**h["diluted_shares_m"], y: a["diluted_shares_m"]}),
                      normalization=f'{h["normalization"]}; {a["normalization_note"]}', prev_fy_sales_growth=a["sales_growth"],
                      sources=h["sources"] + [p["source"]], extended=f'{h["extended"]}, FY{y[2:]} from {p["source"]} ({p["published"]})')
+            # a first excluded year's note stays only while the history starts right after it (FY2000's leaves with FY2001)
+            h["eps_first_excluded"] = {k: v for k, v in h.get("eps_first_excluded", {}).items() if str(int(k) + 1) in h["eps_normalized"]}
     for p in prints:                                   # a Q4 print in scope has its year in the history (its own or the 10-K's)
         assert p["q"] != 4 or p["fy"] in reported(h), (as_of, p["quarter"], "a Q4 print ahead of its 10-K needs full-year actuals")
     events = [e for e in facts["events"] if e["published"] <= as_of]
@@ -229,28 +243,45 @@ def build(as_of, facts, raw, spx, engine, out):
         rev_note = (f"{latest['sales_note']}; the release prints no statement of income and none for the quarter is public yet, so "
                     "the operating margin is n/r")
 
-    # ── current-FY EPS: the latest ongoing EPS range for the year (midpoint), else the last full year's ongoing EPS ──
-    egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy]
+    # ── current-FY EPS: the latest ongoing (operating) EPS range or point for the year (midpoint), after the year's last withdrawal;
+    # else the last full year's ongoing EPS (the rollover rule) ──
+    wds = [w for w in facts.get("eps_guide_withdrawals", []) if w["published"] <= as_of and w["fy"] == cur_fy]
+    wd = wds[-1] if wds else None
+    egs = [g for g in facts["eps_guides"] if g["published"] <= as_of and g["fy"] == cur_fy
+           and not (wds and g["published"] <= wds[-1]["published"])]
+    later = [x["published"] for x in facts["eps_guides"] + facts.get("eps_guide_withdrawals", []) if x["published"] <= as_of and x["fy"] == cur_fy]
+    words = [w for w in facts.get("eps_guide_words", []) if w["published"] <= as_of and w["fy"] == cur_fy
+             and all(w["published"] > d for d in later)]
     if egs:
         eg = egs[-1]
         lo, hi = eg["eps_guide"]
         eps_now = round((lo + hi) / 2, 3)
-        how = f"the {eg['doc']}'s ongoing EPS range ${money(lo)}-{money(hi)}, midpoint"
-        eps_label = f"{fy_e}: ongoing EPS guide, {how} = ${money(eps_now)}"
-        guide_ids = [eg["source"]]
+        meas = eg.get("measure", "ongoing")
+        how = (f"the {eg['doc']}'s {meas} EPS figure ${money(lo)} (a point)" if lo == hi else
+               f"the {eg['doc']}'s {meas} EPS range ${money(lo)}-{money(hi)}, midpoint")
+        eps_label = f"{fy_e}: {meas} EPS guide, {how} = ${money(eps_now)}"
+        guide_ids = [eg["source"]] + [w["source"] for w in words]
     else:
         eg = None
         eps_now = eps_hist[last_fy]
         how = None
-        eps_label = f"{fy_e}: no ongoing EPS guide for the year in scope, FY{last_fy % 100:02d}'s ongoing ${money(eps_now)} stands"
-        guide_ids = []
+        eps_label = (f"{fy_e}: the {wd['doc']} withdraws the year's ongoing EPS guide, FY{last_fy % 100:02d}'s ongoing ${money(eps_now)} "
+                     "stands" if wd else
+                     f"{fy_e}: no ongoing EPS guide for the year in scope, FY{last_fy % 100:02d}'s ongoing ${money(eps_now)} stands")
+        guide_ids = ([wd["source"]] if wd else []) + [w["source"] for w in words]
     fwd = [sales_pct] * 2
     fwd_label, fwd_short, fwd_period = (f"no {fy_now} revenue guide, {latest['quarter']} revenue growth "
                                         + ("(the statement of income)" if st_public else "(the release, to $0.1 billion)"),
                                         f"{latest['quarter'][:2]} revenue", latest["quarter"])
     guide_text = (f"{fy_now}: no revenue or margin guide in numbers (BASE takes {latest['quarter']} revenue growth); "
-                  + (f"ongoing EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}' ({facts['eps_guide_basis']})" if eg else
-                     "no ongoing EPS guide for the year"))
+                  + (f"{eg.get('measure', 'ongoing')} EPS ${money(eps_now)} from the {eg['doc']}: '{eg['quote']}' ("
+                     + (facts['eps_guide_basis'] if eg.get('measure', 'ongoing') == 'ongoing' else
+                        "operating EPS, the ongoing measure renamed (earnings excluding special items); " + facts['eps_guide_basis'].split('; ', 1)[1])
+                     + ")"
+                     if eg else
+                     f"no ongoing EPS guide for the year: the {wd['doc']}: '{wd['quote']}'" if wd else
+                     "no ongoing EPS guide for the year")
+                  + "".join(f"; the {w['doc']}, words with no number: '{w['quote']}'" for w in words))
     margin_guided = False
     fy_margin_base = h["prev_fy_op_margin"]
 
@@ -291,18 +322,24 @@ def build(as_of, facts, raw, spx, engine, out):
         yearly.append((y, round(pe[dd], 1), dd))
     ref = min(yr, key=lambda d: px[d][2])
 
-    # ── era-dependent text: no disruption theme in the registry is live for an electric utility on these dates ──
+    # ── era-dependent text: no disruption theme in the registry is live for an electric utility on these dates (OFFSHORE is scoped to IT
+    # services; CLOUD, live from 2012-10-30, to on-premise IT, and no AEP 10-K of FY2009-FY2012 contains the word cloud) ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for AEP first", live)
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for AEP first", live)
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for an electric utility holding company on this date; none has dated evidence"
     key_tail = ("Utility Operations carries nearly all of the ongoing earnings; off-system\n"
                 "  sales and the barges the rest; the bear needs the utilities to give way.")
     why = h["why"] + (f"; no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to "
-                      f"'{live[0][2]}'), so the watch list is empty")
+                      f"'{live[0][2]}'), so the watch list is empty" if len(live) == 1 else
+                      "; no disruption theme in the registry covers an electric utility on this date: "
+                      + "; ".join(f"{k} (live from {d}) is scoped to '{sc}'" for d, k, sc in live)
+                      + "; no AEP 10-K of FY2009-FY2012 contains the word cloud or offshore, so the watch list is empty")
     kind, pit_risk = "DURABLE", 2
-    cat3 = (f"(3) The {fy_now} outlook — ongoing EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
+    cat3 = (f"(3) The {fy_now} outlook — {eg.get('measure', 'ongoing')} EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers"
+            if eg else
+            f"(3) The {fy_now} outlook — guidance withdrawn by the {wd['doc']}: AEP guides ongoing EPS, not revenue or a margin" if wd else
             f"(3) The {fy_now} outlook — no ongoing EPS guide for the year in scope: AEP guides ongoing EPS, not revenue or a margin")
     cat4 = f"(4) Free cash flow — {h['fcf_label']} {h['fcf_note']}"
 
