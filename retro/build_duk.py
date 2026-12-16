@@ -33,6 +33,12 @@ date ('revisions'). No disruption theme in taxonomy_eras.json is live for an ele
 services), so the watch list is empty; the builder refuses events, a change of company name, a split or distribution it has no record for
 and any live theme beyond OFFSHORE until Duke's reading is decided on its own words.
 
+From 2010 (retro/README.md, "DUK 2010-2013"): GAAP diluted EPS from continuing operations every new year (the adjusted measure still
+removes the marks), every adjusted guidance range display only; the 1-for-3 reverse split of 2012-07-03 is a 'splits' record (per-share
+facts published before it x3 on dates from it, each by its own date; prices as traded); the Q4 2009 8-K, accepted during the session of
+Friday 2010-02-12, dates its own week; a year-ago loss measures EPS growth on its absolute value; from CLOUD's 2012-10-30 every live theme's
+scope is quoted with the vintage's own reading ('theme_note').
+
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every release of the range came before the open; the Q1 2008 (2008-05-02) and Q3 2009 (2009-10-30)
 releases came on a Friday, so those weeks are dated the release day and the print meets that day's close.
@@ -71,7 +77,11 @@ RULE_T_KEYS = {"usfeg": (1, False), "gwh": (1, False), "revenue": (1, False), "e
 # Energy distribution (encoded); the 1-for-3 reverse split of 2012-07-03 follows every built date (the price as traded: undone)
 YAHOO_FACTORS = {"1990-10-01": 2.0, "2001-01-29": 2.0, "2007-01-03": 1.7209, "2012-07-03": 0.3333}
 FIRST_FACT = "2002-01-01"
-LAST_BUILDABLE = "2012-07-02"      # a date on or after the reverse split needs its per-share encoding first
+# (DUK 2010-2013) the 1-for-3 reverse split of 2012-07-03 is the 'splits' record: on a date from it every per-share fact published before
+# it is multiplied by 3 and every share count divided by 3, each by its own filing's date (the shared on_basis rule of build_unp.py, here
+# for DUK's own fields); before it Yahoo's series is put on the as-traded basis by its factor
+SPLIT_KEYS = {"effective", "ratio", "per_share_multiplier", "published", "source", "approved", "approved_source", "note"}
+READ_THEMES = {"OFFSHORE", "CLOUD"}
 GUIDE_KEYS = {"fy", "published", "source", "doc", "eps_lo", "eps_hi", "display", "basis"}
 FY_ACTUAL_KEYS = {"fy", "fy_label", "eps_normalized", "eps_basis", "revenue_usd_b", "diluted_shares_m", "normalization_note", "restates",
                   "margin", "margin_note", "sales_growth", "usfeg_pct", "usfeg_m", "gwh_pct", "carried_note", "raw"}
@@ -113,6 +123,11 @@ def rule_t(rt):
     return out
 
 
+def eps_growth(prior, now):
+    """EPS growth against the year-ago quarter; a year-ago loss is measured on its absolute value (the CAT and SPGI rule)."""
+    return round(round((now / prior - 1) * 100, 2), 1) if prior > 0 else round(round((now - prior) / abs(prior) * 100, 2), 1)
+
+
 def check_print(p):
     """Re-derive a print's growth rates, margins and EPS growth from its raw published figures (they must match the fact sheet), and its
     EPS basis from the company's measure (ongoing in 2007; adjusted, which also removes the marks, from 2008)."""
@@ -122,8 +137,8 @@ def check_print(p):
     want = {"sales_b": round(r["rev_m"] / 1000, 3), "sales_pct": pct(r["rev_prior_m"], r["rev_m"]),
             "usfeg_pct": pct(r["usfeg_prior_m"], r["usfeg_m"]), "gwh_pct": pct(r["gwh_prior"], r["gwh"]),
             "margin": round(m, 2), "margin_prior": round(m0, 2), "margin_bp": round((m - m0) * 100, 1),
-            "eps_pct": pct(p["eps_q_prior"], p["eps_q"])}
-    assert p["eps_q_prior"] > 0, (p["quarter"], "a year-ago loss needs its encoding first")
+            "eps_pct": eps_growth(p["eps_q_prior"], p["eps_q"])}
+    assert p["eps_q_prior"] != 0, (p["quarter"], "a year-ago EPS of zero needs its encoding first")
     for k, v in want.items():
         assert p[k] == v or abs(p[k] - v) < 1e-9, (p["quarter"], k, p[k], v)
     basis = {"ongoing": "ongoing", "adjusted": "as-reported"}[p["op_measure"]]
@@ -154,11 +169,58 @@ def apply_later(p, as_of):
     return p
 
 
+def on_split_basis(facts, as_of):
+    """The fact sheet with every per-share fact on AS_OF's share basis: a split effective on or before AS_OF multiplies per-share values
+    published before its effective date by its per-share multiplier and divides share counts by it, each by its own publication date
+    (a vintage's years by 'eps_published' and 'shares_published'). A scaled print's text says so."""
+    done = [x for x in facts["splits"] if x["effective"] <= as_of]
+    if not done:
+        return facts
+    f = copy.deepcopy(facts)
+    k = lambda pub: math.prod(x["per_share_multiplier"] for x in done if pub < x["effective"])
+    for v in f["history_vintages"]:
+        ke = {y: k(v.get("eps_published", {}).get(y, v["published"])) for y in v["eps_normalized"]}
+        ks = {y: k(v.get("shares_published", {}).get(y, v["published"])) for y in v["diluted_shares_m"]}
+        v["eps_normalized"] = {y: round(e * ke[y], 4) for y, e in v["eps_normalized"].items()}
+        v["diluted_shares_m"] = {y: round(n / ks[y], 3) for y, n in v["diluted_shares_m"].items()}
+        v["dividend_annual"] = round(v["dividend_annual"] * k(v["published"]), 4)
+        restated = sorted(y for y in ke if ke[y] != 1)
+        if restated:
+            v["normalization"] += "".join(f"; {restated[0]}-{restated[-1]} per share x{x['per_share_multiplier']} for the 1-for-"
+                                          f"{x['per_share_multiplier']} reverse split effective {x['effective']} ({x['source']}; published "
+                                          "before it)" for x in done)
+    for p in f["prints"]:
+        r = k(p["published"])
+        if r == 1:
+            continue
+        for key in ("eps_q", "eps_q_prior", "eps_gaap", "eps_gaap_prior", "eps_op", "eps_op_prior"):
+            p[key] = round(p[key] * r, 4)
+        p["diluted_shares_m"] = round(p["diluted_shares_m"] / r, 3)
+        p["eps_note"] += f" (published before the 1-for-3 reverse split: x{r} on this date's basis)"
+        a = p.get("fy_actual")
+        if a:
+            a["eps_normalized"] = round(a["eps_normalized"] * r, 4)
+            a["diluted_shares_m"] = round(a["diluted_shares_m"] / r, 3)
+            a["restates"] = {kk: {y: round(e * r, 4) for y, e in d.items()} for kk, d in a.get("restates", {}).items()}
+        for rv in p.get("revisions", []):
+            rv["eps_q"] = round(rv["eps_q"] * k(rv["published"]), 4)
+            rv["fy_eps"] = round(rv["fy_eps"] * k(rv["published"]), 4)
+    for g in f["guides"]:
+        r = k(g["published"])
+        if r != 1:
+            g["basis"] += f" (${g['eps_lo']:.2f}-{g['eps_hi']:.2f} as published, before the reverse split: x{r})"
+            g["eps_lo"], g["eps_hi"] = round(g["eps_lo"] * r, 4), round(g["eps_hi"] * r, 4)
+    for d in f["dividends"]:
+        r = k(d["published"])
+        if r != 1:
+            d["quarterly"] = round(d["quarterly"] * r, 4)
+            d["note"] += f" (before the 1-for-3 reverse split: ${d['quarterly']:.3f} a quarter on this date's basis)"
+    return f
+
+
 def build(as_of, facts, raw, spx, engine, out):
     if as_of not in raw:
         sys.exit(f"{as_of} is not a trading day")
-    if as_of > LAST_BUILDABLE:
-        sys.exit(f"{as_of}: on or after Yahoo's 2012-07-03 reverse split; encode it first")
     taxonomy = retro_tool.load_taxonomy()["themes"]
     chart = retro_tool.chart(SYMBOL)
     off = chart["meta"]["gmtoffset"]
@@ -166,9 +228,12 @@ def build(as_of, facts, raw, spx, engine, out):
     yahoo = {ydate(v): v["numerator"] / v["denominator"] for v in chart.get("events", {}).get("splits", {}).values()}
     assert {d: round(x, 4) for d, x in yahoo.items()} == YAHOO_FACTORS, (as_of, "Yahoo's factors differ from the encoded ones")
     dists = facts["distributions"]
-    encoded = {x["effective"] for x in dists} | {d for d in yahoo if d > as_of}
+    encoded = {x["effective"] for x in dists} | {x["effective"] for x in facts["splits"]} | {d for d in yahoo if d > as_of}
     assert not [d for d in yahoo if FIRST_FACT <= d <= as_of and d not in encoded], (as_of, "an unencoded split or distribution")
-    assert not [x for x in facts["splits"] if x["published"] <= as_of or x["effective"] <= as_of], "a split record needs its encoding first"
+    for x in [x for x in facts["splits"] if x["effective"] <= as_of or x["published"] <= as_of]:
+        assert set(x) == SPLIT_KEYS, (x["effective"], "a split field the builder has no encoding for")
+        assert x["effective"] in yahoo and round(yahoo[x["effective"]], 4) == round(1 / x["per_share_multiplier"], 4), (x["effective"], "the split factor")
+        assert abs(x["ratio"] * x["per_share_multiplier"] - 1) < 1e-9 and x["published"] <= as_of, (as_of, "a split in effect must be public")
     fx = retro_tool.split_factor(chart, as_of)
     px = {d: tuple(v * fx for v in hlc) for d, hlc in raw.items()}   # Yahoo's close times the later factors: the price as traded
     # the Spectra Energy distribution is not a split: Yahoo books it as a 10000:5811 split on 2007-01-03, so its factor is undone for the
@@ -191,6 +256,8 @@ def build(as_of, facts, raw, spx, engine, out):
         sys.exit(f"{as_of}: a change of company name needs its encoding first")
     for p in [p for p in facts["prints"] if p["published"] <= as_of]:      # each print as published must match its raw figures
         check_print(p)
+    facts = on_split_basis(facts, as_of)
+    split_ids = [x["source"] for x in facts["splits"] if x["effective"] <= as_of]
     facts = {**facts, "prints": [apply_later(p, as_of) for p in facts["prints"]]}
     public = [p for p in facts["prints"] if p["published"] <= as_of]
     vintages = [v for v in facts["history_vintages"] if v["published"] <= as_of]
@@ -254,10 +321,17 @@ def build(as_of, facts, raw, spx, engine, out):
                       f"{g['basis']}" + (f"; {g['words']}" if g.get("words") else "") + tail)
     elif shown:
         eps_now = eps_hist[last_fy]
-        eps_label = (f"{fy_e}: no EPS target on a usable basis (the {shown['doc']}'s target is on adjusted EPS, which also removes the "
+        if shown["fy"] >= 2010:      # (DUK 2010-2013) the company guides an adjusted EPS range
+            rng = f"${money(shown['eps_lo'])}-{money(shown['eps_hi'])}"
+            eps_label = (f"{fy_e}: no EPS guide on a usable basis ({shown['doc']}'s {rng} range is adjusted EPS, which also removes the "
+                         f"mark-to-market of economic hedges), FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
+            guide_text = (f"{fy_now}: adjusted diluted EPS guidance range {rng} ({shown['doc']}, {shown['published']}, display only): "
+                          f"{shown['display']} — basis: {shown['basis']}; {shown['unused']}" + tail)
+        else:
+          eps_label = (f"{fy_e}: no EPS target on a usable basis (the {shown['doc']}'s target is on adjusted EPS, which also removes the "
                      f"mark-to-market of economic hedges), FY{last_fy % 100:02d}'s ${money(eps_now)} stands")
-        guide_text = (f"{fy_now}: employee incentive EPS target ${money(shown['eps_lo'])} ({shown['doc']}, {shown['published']}, display "
-                      f"only): {shown['display']} — basis: {shown['basis']}; {shown['unused']}" + (f"; {shown['words']}" if shown.get("words") else "") + tail)
+          guide_text = (f"{fy_now}: employee incentive EPS target ${money(shown['eps_lo'])} ({shown['doc']}, {shown['published']}, display "
+                        f"only): {shown['display']} — basis: {shown['basis']}; {shown['unused']}" + (f"; {shown['words']}" if shown.get("words") else "") + tail)
     else:
         eps_now = eps_hist[last_fy]
         eps_label = f"{fy_e}: no EPS target in scope, FY{last_fy % 100:02d}'s ${money(eps_now)} stands"
@@ -316,10 +390,21 @@ def build(as_of, facts, raw, spx, engine, out):
         why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (OFFSHORE is scoped to '"
                           + live[0][2] + "'), so the watch list is empty and the 10-K's words on greenhouse gas rules stay here "
                           "(the PEP obesity rule)")
+    elif [k for _, k, _ in live] == ["OFFSHORE", "CLOUD"]:
+        # (DUK 2010-2013) from CLOUD's 2012-10-30: every live theme with its registered scope and the vintage's own reading of its 10-K
+        # (the D, NEE and ETR 2010-2013 wording)
+        assert h.get("theme_note"), (as_of, "the vintage needs its own reading of the CLOUD theme")
+        scopes = ", ".join(f"{k} {'is scoped to' if i_ == 0 else 'to'} '{sc}'" for i_, (_, k, sc) in enumerate(live))
+        why = h["why"] + ("; no disruption theme in the registry is live for an electric utility on this date (of the live themes, "
+                          f"{scopes}: none names an electric utility, and {h['theme_note']}), so the watch list is empty and the "
+                          "10-K's words on greenhouse gas rules stay here (the PEP obesity rule)")
     else:
-        sys.exit(f"{as_of}: a theme beyond OFFSHORE is live ({[k for _, k, _ in live]}); decide its reading on Duke's own words first")
+        sys.exit(f"{as_of}: a theme beyond {sorted(READ_THEMES)} is live ({[k for _, k, _ in live]}); decide its reading on Duke's own words first")
     kind, pit_risk = "DURABLE", 2
-    if shown:
+    if shown and shown["fy"] >= 2010:
+        cat3 = (f"(3) The {fy_now} adjusted EPS guidance range (${money(shown['eps_lo'])}-{money(shown['eps_hi'])}, {shown['doc']}) — display "
+                f"only: it removes the mark-to-market of economic hedges, so FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the multiple")
+    elif shown:
         cat3 = (f"(3) The {fy_now} employee incentive EPS target (${money(shown['eps_lo'])}, {shown['doc']}) — display only: it is on "
                 f"adjusted EPS, which removes the mark-to-market of economic hedges, so FY{last_fy % 100:02d}'s ${money(eps_now)} anchors the multiple")
     elif g:
@@ -335,14 +420,18 @@ def build(as_of, facts, raw, spx, engine, out):
     same_day = [p for p in prints if p["published"] == as_of]
     if same_day:
         rt = same_day[-1].get("release_time", "")
-        assert "before the open" in rt, (as_of, same_day[-1]["quarter"], "released on AS_OF, not before the open")
-        tag = f"(day of the {same_day[-1]['quarter']} print, public before the open)"
+        assert rt in ("before the open", "during the session"), (as_of, same_day[-1]["quarter"], "released on AS_OF after the close")
+        # (DUK 2010-2013) the Q4 2009 8-K was accepted during the session of Friday 2010-02-12: it dates its own week and meets that
+        # day's close (the UNP Good Friday, SCHW and LYB rule)
+        tag = (f"(day of the {same_day[-1]['quarter']} print, public before the open)" if rt == "before the open" else
+               f"(day of the {same_day[-1]['quarter']} print, accepted during the session)")
 
     company = h["company"]
     succ = [x for x in facts["successor_issuers"] if x["published"] <= as_of]
     ids = (list(h["sources"]) + [p["source"] for p in prints] + [p["revision_source"] for p in prints if p.get("revision_source")]
            + [public[i - 1]["source"]] + ([dividend_src] if dividend_src else []) + [lst[-1]["source"]] + [x["source"] for x in spun]
-           + [x["source"] for x in succ] + ([g["source"]] if g else []) + ([shown["source"], shown["unused_source"]] if shown else []))
+           + [x["source"] for x in succ] + ([g["source"]] if g else []) + ([shown["source"], shown["unused_source"]] if shown else [])
+           + split_ids)
     sources = [dict(id=x, **{k: v for k, v in facts["sources"][x].items() if k != "accession"}) for x in dict.fromkeys(ids)]
     sources.append({"id": "W0", "published": as_of, "title": f"Yahoo Finance daily prices, {listed} and S&P 500, truncated at AS_OF",
                     "url": f"https://finance.yahoo.com/quote/{SYMBOL}/history",
@@ -364,6 +453,8 @@ def build(as_of, facts, raw, spx, engine, out):
     window_note = (f"; FY{lead} excluded (a loss on the Spectra-free basis), so the window starts {pe_start}" if lead else "")
     window_note += "".join(f"; days before {x['effective']} as traded, with Spectra Energy (the 'distributions' rule)" for x in spun)
     window_note += "".join(f"; before {x['effective']} the old Duke Energy Corporation's stock, of which DUK is the successor issuer" for x in succ)
+    window_note += "".join(f"; days before {x['effective']} on the post-split basis (Yahoo's split-adjusted close, x{x['per_share_multiplier']} "
+                           "the price as traded, like the per-share facts)" for x in facts["splits"] if x["effective"] <= as_of)
     R = repr
     head = f'''#!/usr/bin/env python3
 """
