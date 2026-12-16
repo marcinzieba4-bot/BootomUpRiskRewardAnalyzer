@@ -3256,6 +3256,23 @@ touching either directory.
   January 2008 and 2008-05-02 to 2008-10-03, CHEAP on every date of 2009); the signals at BEAR move 49 classes, 1999 at $1.48 26, GAAP EPS
   throughout 24, the ranges as published 23; any D profile in `data/business_profiles.json`, `scripts/quality_classify.py`,
   `reports/*.json` and the root's live models is a 2026 analysis, never an input; the AEP, PCG, VST and CEG batches are separate
-  (retro/README.md, "D").
+  (retro/README.md, "D"). From 2010 (a full-data batch, `gen_d_1013.py` appending to the 2008-2009 sheet, every earlier fact asserted
+  unchanged): 209 dates, 2010-01-08 to 2013-12-31, none refused, no Yahoo factor; the FY2009-FY2012 10-Ks are four more vintages (2008 on
+  GAAP from continuing operations from each latest 10-K, Peoples then State Line, Salem Harbor, Brayton Point and Kincaid discontinued as
+  published); each year's reconciliation read item by item from the releases' HTML: the decommissioning trusts' net gains read as a
+  recurring mark (the NEE 2008-2009 reading) and the operating results of plants marketed for sale but kept in continuing operations
+  (Kewaunee from Q1 2011, Brayton Point, Kincaid and Elwood, and the Q4 2012 release's combined plant rows) as a business's own results (the
+  Peoples reading), so 2009 is GAAP ($2.46, $2.17 after the 8-K of 2010-02-26, then $2.13, $2.15), 2010 the operating $3.34 (its final list
+  all one-offs, the $1.4 billion E&P gain among them; GAAP $5.02 moves 40 classes, the batch's largest EPS call), 2011 GAAP ($2.45, then
+  $2.49), and 2012 ($1.01, then $0.57) excluded as distorted by the AAPL FY2002 test ($1,107M of listed one-offs against $581M;
+  `eps_excluded` and `fy_actual.excluded`, new in `build_d.py`, "ex-FY12"); every guide an operating range, used until the year's first
+  reconciliation with a recurring item (`basis_statements`, now computed: 2011, 2012 and 2013 from each Q1 release, none for 2010), then
+  the last full year's EPS (the rollover rule); from Q3 2011 the releases print no revenue, so a print's revenue is its same-day 10-Q's and a
+  Q4 print's the next 10-K's quarterly data from that date (`rev_later`, new), n/r before through `d2_engine.py.tmpl` (`nr_engine`), BASE
+  from the latest quarter with public revenue; the 8-Ks of 2010-02-26 and 2011-02-14 revise a Q4 release's reported EPS (`revisions`,
+  new); dividends $1.83 to $2.25 a year from the Q4 releases; CLOUD (live 2012-10-30) out of scope, no 10-K naming the cloud, DURABLE;
+  "Greensville County Power Station" and "Dominion Energy Questar" join the anachronism list; RICH 173, CHEAP 20, FAIR 16 of 209 dates
+  (RICH on all 141 from 2011-04-29); the signals at BEAR move 36 classes, operating EPS throughout 33; built in a new session without
+  opening the 2008-2009 outcomes or findings (retro/README.md, "D 2010-2013").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

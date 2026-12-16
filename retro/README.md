@@ -60890,6 +60890,152 @@ Judgement calls that could carry hindsight:
 
 The hindsight results are in `staging/retrospective/D/FINDINGS.md`: hypotheses, never inputs.
 
+### D 2010-2013: 209 weekly dates, 2010-01-08 to 2013-12-31
+
+The owner asked for 2010-2013 ("find newest code. do retrospective analysis for D, 2010-2013. same rules as before"); the code is branch
+`claude/peaceful-goodall-nfkhoa` at 9236c0f0d1 (the coordinating session's merge of D 2008-2009), and nothing else was merged in. Built in
+a new session without opening D's 2008-2009 outcomes, `SERIES.md` or `FINDINGS.md`; only SO's, NEE's, ETR's, EIX's, KMI's, WMB's and VMC's
+sections and builders were read, for method encodings. A full-data batch: on 2026-12-16 `www.sec.gov` and `data.sec.gov` served
+`edgar.py`'s generic client name, and EDGAR full-text search answered it for the anachronism dates.
+
+```bash
+python3 retro/tools/edgar.py fetch 715957 DIR --from 2010-01-01 --to 2013-12-31 --forms 10-K 10-K/A 8-K 8-K/A
+python3 retro/tools/edgar.py fetch 715957 DIR --from 2011-07-01 --to 2013-12-31 --forms 10-Q
+python3 -I retro/generators/d/gen_d_1013.py --filings DIR     # appends to retro/facts/D.json, every earlier fact asserted unchanged
+python3 -I retro/tools/verbatim.py DIR/checklist_d_1013.json  # 316/316
+python3 retro/build_d.py --weekly 2008-01-01 2009-12-31       # the regression: the 105 earlier models byte for byte
+python3 retro/build_d.py --weekly 2010-01-04 2013-12-31       # 209 dates
+python3 retro/generators/d/controls_d_1013.py; python3 retro/generators/d/sens_d_1013.py SCRATCH
+```
+
+With the 2008-2009 downloads in the same folder, `gen_d.py` then `gen_d_1013.py --facts-in` regenerate `retro/facts/D.json` byte for
+byte (checked). Read, by the session's model directly: the sixteen earnings releases of Q4 2009 to Q3 2013 (Schedule 1's segment and
+consolidated operating earnings, reported earnings, EPS and diluted shares; Schedules 2 and 3, the after-tax reconciliations of each
+year's operating to reported earnings, read cell by cell from the HTML so that a blank quarter keeps its column, each table's items summed
+to its total in every column; the headline guidance bullets); the FY2009-FY2012 10-Ks (Item 6's five years, the statements of income and
+cash flows, the MD&A segment table, the segment note, the quarterly financial data, Item 1 and Item 1A); the 10-Qs of Q3 2011 to Q3 2013
+(the statement of income's operating revenue only); the 8-Ks of 2010-02-26 and 2011-02-14 (Item 2.02, reported earnings revised), 2012-03-07
+and 2013-09-23 (Item 7.01) and 2012-04-03 (Item 2.02, the first-quarter call date and weather), each affirming a guide; the Kewaunee 8-K of
+2012-10-22 and the 8-K of 2012-09-06 (three merchant plants marketed for sale), which add nothing a model reads; every other 8-K by its
+items and first paragraph (debt offerings, credit agreements, officers, the CONSOL sale agreement of 2010-03-15, the biennial review order
+of 2011-12-01, the S-3 of 2012-01-27, the Cove Point milestones of 2013-04-01, the equity units of 2013-06-07, the common stock description
+8-K/A of 2013-06-25). **Not read:** the 10-Qs beyond their revenue line, the Earnings Release Kits and Guidance Kits the releases point to
+on the website (not filed: the Q3 2012 release's "full-year 2013 operating earnings guidance" heading has its number only there), the
+proxies and the calls. Sources `D29`-`D60`. Decided on 2026-12-16, before any 2010-2013 outcome was computed:
+
+- **EPS, the frozen rule applied item by item on each year's reconciliation.** Dominion's operating earnings stay "reported (GAAP) earnings
+  adjusted for certain items"; a year is at its operating EPS where every item its latest reconciliation lists is a one-off, and at GAAP
+  diluted EPS from continuing operations (each year from the latest 10-K that reports it) otherwise. New for 2010-2013, read on the
+  releases' own words: the **net gains or losses on the nuclear decommissioning trusts' investments** (listed in 2009, in the Q1-Q3 2012
+  and 2013 tables) are a recurring mark, booked every year (the NEE 2008-2009 reading of decommissioning-fund impairments; the batch's
+  method call), and the operating results of plants marketed for sale but kept in continuing operations (**"Kewaunee operations"** from Q1
+  2011, **"Brayton Point, Kincaid, Elwood operations"** in Q3 2012, and the Q4 2012 release's combined rows "Kewaunee power station" and
+  "Fossil fuel-fired merchant power stations", whose 1Q12 and 3Q12 figures equal those operations rows, asserted) are a business's own
+  results (the Peoples reading of 2008-2009). Discontinued operations (Peoples from Q1 2010, State Line and Salem Harbor, Brayton Point and
+  Kincaid), impairments, restructuring, storms, rate settlements, the Appalachian E&P sale and the interim tax provision are one-offs, as in
+  2000-2007. So:
+  - **2009 GAAP:** $2.46 in the Q4 2009 release (its operating $3.27 also removes Peoples' own earnings, $26M, and the trusts' $2M), $2.17
+    from the 8-K of 2010-02-26 (the rate settlement reserve raised to $435M after tax), then the 10-Ks' $2.17, $2.13 (Peoples discontinued)
+    and $2.15; its listed one-offs ($509M after tax) are under its income (the AAPL FY2002 test not met).
+  - **2010 operating, $3.34** (the Q4 2010 release, and every later release's 2010 table): the Appalachian E&P sale's $1.4 billion net
+    benefit, the work force reduction program, Peoples' discontinued operations, merchant impairments, the health care tax charge, the rate
+    credit reserve (reversed by the 8-K of 2011-02-14) and the interim tax provision, all one-offs. The Q2 2010 release lists the trusts'
+    gains for 2010 at $12M and $(12)M (net $0 for the year) and later releases fold them into other items, so no 2010 list carries a
+    recurring item; the Q1 2011 release's Kewaunee operations rows are 2011's and a pre-tax table, the 2010 table unchanged (asserted).
+  - **2011 GAAP:** $2.45 (the Q4 2011 release and the FY2011 10-K), then $2.49 (the FY2012 10-K, State Line and Salem Harbor
+    discontinued); the operating $3.05 also removes Kewaunee's own results ($39M); listed one-offs $307M, under its income.
+  - **2012 GAAP and excluded as distorted:** $1.01 in the Q4 2012 release, $0.57 from continuing operations in the FY2012 10-K; the
+    release's listed one-offs (the combined rows less the plants' identified operating results), $1,107M after tax, exceed its $581M of
+    reported net income (the AAPL FY2002 test; no filing prints the year excluding only them), so it is excluded as the latest year and its
+    days leave the window ("10-yr ex-FY12"; `fy_actual.excluded` and `eps_excluded`, new in `build_d.py`), FY11's $2.45, then $2.49,
+    standing for FY2013 once the guide is unused. Counted with the combined rows in full it is distorted either way (asserted).
+  - 2000-2007 keep the FY2008 vintage's operating figures (and 1997-1999 their GAAP ones); 2008 is GAAP from continuing operations from
+    each latest 10-K ($3.16, then $2.83 with Peoples discontinued, then $2.75).
+- **The guides and their basis.** Every guide is an operating EPS range (no GAAP equivalent: "Dominion is not able to provide a
+  corresponding GAAP equivalent"), used at its midpoint until a release's reconciliation of the year's operating earnings shows a recurring
+  item with a nonzero year-to-date figure (`basis_statements`, the 2008-2009 encoding, now computed from the tables: the first such release
+  for each year): 2011 from the Q1 2011 release (Kewaunee's own results), 2012 from the Q1 2012 release (the trusts' gains and Kewaunee's
+  results), 2013 from the Q1 2013 release (the trusts' gains); 2010 has none. From each, the last full year's EPS stands (the rollover rule):
+  FY2010E $3.30, $3.325, $3.35 (2010-01-29 to 2011-01-21); FY2011E $3.15 (2011-01-28 to 2011-04-21), then FY10's $3.34; FY2012E $3.225
+  (2012-01-27 to 2012-04-20), then FY11's $2.45; FY2013E $3.35 (2013-02-01 to 2013-04-19), then FY11's $2.49 (FY2012 excluded). The 8-Ks
+  of 2010-02-26, 2011-02-14, 2012-03-07, 2012-04-03 and 2013-09-23 are guides of their own (affirmations). No revenue or margin guide in
+  numbers, so BASE stays the latest quarter's operating revenue growth plus the buyback.
+- **Revenue from Q3 2011.** The releases from Q3 2011 print no operating revenue. Each 10-Q of Q3 2011 to Q3 2013 was accepted during the
+  session on its release's own day, so a print's revenue (and its operating earnings margin) is the same-day 10-Q's statement of income
+  (`rev_source`; asserted public on the print's date). A Q4 print's quarter comes only with the next 10-K's quarterly financial data, from
+  the 10-K's own date (`rev_later`, a dated fact of its own, new): until then the print's revenue growth and margin are n/r through
+  `d2_engine.py.tmpl`, the None-tolerant copy (`nr_engine`, the NEE and ETR encoding; asserted equal line for line), BASE takes the latest
+  print whose revenue is public (Q3 2011 and Q3 2012, 5 and 4 dates), and the Q4 print's full year carries no revenue (the history's revenue
+  ends a year earlier, labelled as such in the bridge; the last 10-K's margin stays, display only).
+- **Revisions before the 10-K.** The 8-K of 2010-02-26 (before the open) revises the Q4 2009 quarter's reported EPS to $(0.01) and the
+  year's to $2.17; the 8-K of 2011-02-14 (after the close, dated 2011-02-15) revises Q4 2010's to $0.51 and the year's to $4.76
+  (`revisions`, dated facts of their own, new in `build_d.py`): the print's reported EPS (the basis of its EPS signal) from each date; the
+  year's EPS only where the year is on the as-reported basis (2009). The later releases print the revised quarters (asserted).
+- **The prints' EPS signal** is the reported EPS on every print of the range: each quarter or its year-ago quarter carries the trusts'
+  gains, Peoples' or Kewaunee's or the plants' own results (the release's operating figures are in each print's note). A year-ago loss
+  (Q4 2009's $(0.01), Q4 2011's $0.35 against Q4 2012's $(0.66)) measures growth on its absolute value, as before.
+- **Release timing.** Every release came before the open; the Q3 2011 and Q4 2011 releases came on a Friday (2011-10-28, 2012-01-27), so
+  those weeks are dated the release day ("day of the print, public before the open"). The 10-Ks: FY2009 2010-02-26 16:06 ET, FY2010
+  2011-02-28 16:10 ET, FY2011 2012-02-28 17:20 ET (each dated the next trading day), FY2012 2013-02-28 12:09 ET (during the session).
+- **Dividends:** a quarter of each year's rate from the Q4 release that sets it ($1.83, $1.97, $2.11, $2.25 a year); each 10-K's
+  sentence in its vintage.
+- **Themes.** CLOUD is live from 2012-10-30: the "why" then quotes every live theme's scope, none naming an electric utility, and the
+  vintage's own reading (no FY2011 or FY2012 10-K contains the word 'cloud', asserted; `theme_note`, the ETR encoding); the watch list
+  stays empty and the greenhouse gas words stay in the "why". DURABLE, risk 2: no FY2009-FY2012 10-K contains "cyclical" (asserted).
+- **No split, distribution, name change or listing change** in the range; the builder still refuses an unencoded one, and a theme
+  beyond OFFSHORE and CLOUD.
+- **Anachronism list:** "Greensville County Power Station" (first in EDGAR full-text search on 2017-05-04) and "Dominion Energy Questar"
+  (2017-05-15) join `taxonomy_eras.json`; no model of any ticker contains them.
+
+Controls and checks (before any outcome):
+- **`retro_tool run` passes on all 209 dates** (RUN_RESULT_PLACEHOLDER).
+- **Verbatim:** 316 of 316 strings in their own filings. **Regression:** the 105 models of 2008-2009 rebuild byte for byte with the
+  extended builder and sheet (and with the builder on the old sheet).
+- **Controls** (`controls_d_1013.py`, in memory): CONTROLS_PLACEHOLDER
+- **Leak scan:** 5 hits in 49,431 (model, later token) pairs, all one token, '11.86', in the models of 2010-01-29 to 2010-02-26: their
+  computed FY2010E revenue ($11.86B) equals by chance a later print's year-ago margin (11.86%); reviewed, no later fact. The latest print in
+  force shows a token of its own in 209 of 209 models.
+- **Forward references:** 0 in 84 dated facts. **Self-text:** 0 misses of 695 tokens over 84 facts (136 dated filings).
+- **Firewall:** FIREWALL_PLACEHOLDER
+
+Seen in the build (method behaviour, not tuned):
+- **Totals: RICH 173, CHEAP 20, FAIR 16.** 2010: RICH 32, CHEAP 19, FAIR 1; 2011: RICH 36, FAIR 15, CHEAP 1; 2012: RICH 52; 2013: RICH
+  53. Legacy tiers: AVOID 153, WATCHLIST 46, BUY 6, ACCUMULATE 4.
+- **2010** CHEAP on 19 dates: the 3 of January 2010 (FY08's $3.16 standing for FY2009, 12.2x), 2010-05-21 to 2010-06-04, 2010-07-02 to
+  2010-07-16, 2010-07-29 and 2010-10-29 to 2010-12-23 (9); RICH on the other 32 from 2010-01-29, where BASE carries the year-ago falls in
+  revenue (Q4 2009 -21.7%, Q1 2010 -9.1%: BASE -24.2%/yr on 2010-01-29) though the guide's midpoint ($3.30-3.35) puts the multiple at 11-13x,
+  the 5th-20th percentile of the window; FAIR from 2010-12-31.
+- **2011** FAIR on 15 of the 16 dates to 2011-04-21 (CHEAP on 2011-03-18; FY11E $3.15, BASE +13.8%/yr on Q4 2010's +15.5% revenue), then
+  RICH on all 141 dates from 2011-04-29 to the last: FY10's operating $3.34 (13.9x on 2011-04-29), then FY11's GAAP $2.45 and $2.49 with
+  the 2012 and 2013 guides unused from April (21.1x on 2012-06-01, 24.5x on 2013-05-03, 26.0x on 2013-12-31), against a window median of
+  14.4x-16.0x as the multiples on 2008-2009's GAAP EPS enter it; the Feb-April guide midpoints ($3.225, $3.35) put it at 15-16x, RICH too.
+
+How far each call moves the classes (`sens_d_1013.py`, offline with `retro_tool`'s classifier; no outcome consulted):
+- GAAP EPS for every year from 2009, 2010 at $5.02 (then $5.20) too: 40 classes (RICH to CHEAP 39, 2011-03-18 to 2012-01-20), the largest
+  EPS call (the 2010 operating reading is what keeps 2011's dates RICH);
+- every data signal at its BEAR value: 36 classes (CHEAP to RICH 20, FAIR to RICH 16); at XBULL: 33 (to FAIR or CHEAP);
+- operating EPS throughout 2009-2012 (the trusts' gains and the plants' and Kewaunee's own results read as one-offs, every guide used,
+  2012 kept at $3.05): 33 classes, all to 2011-04-21;
+- no EPS guide at all: 32 classes; a five-year P/E window: 25;
+- a 2010 basis statement from the Q2 2010 release (the trusts' net $0 read as a statement): 14 classes (to RICH, 2010-07-29 to 2011-01-21);
+- the trusts' net gains read as a one-off (no 2013 statement; 2009 at $3.27 from the FY2010 vintage): 7 classes (FAIR to CHEAP, 2011);
+- the 2011-2013 guides used all year (no basis statement): 0 classes; FY2012 kept at GAAP: 0 classes.
+
+Judgement calls that could carry hindsight:
+- the decommissioning trusts' net gains read as a recurring mark, and Kewaunee's and the merchant plants' operating results as a business's
+  own results, by a builder who knows that Dominion later sold or closed those plants (7 classes for the trusts alone; 33 for operating EPS
+  throughout);
+- 2010 at its operating $3.34 because its final list carries no recurring item, the Q2 2010 net-$0 trusts row read as no statement (14
+  classes) and the year's $1.4 billion E&P gain thus out of the anchor (GAAP for 2010 moves 40 classes);
+- FY2012 excluded as distorted on the listed one-offs with the combined rows less the identified operations (0 classes either way here,
+  as the 2013 guide and then FY11 anchor every 2013 date);
+- the revenue reading from Q3 2011: the same-day 10-Q's operating revenue, n/r on the Q4 prints until the 10-K, BASE then from the latest
+  quarter whose revenue is public;
+- the signals and their 1997-2006 thresholds, frozen in 2008 (36 classes at BEAR, 33 at XBULL);
+- DURABLE, risk 2, no theme on the watch list; and the parts of the filings not read (above).
+
+The hindsight results are added to `staging/retrospective/D/FINDINGS.md`: hypotheses, never inputs.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
