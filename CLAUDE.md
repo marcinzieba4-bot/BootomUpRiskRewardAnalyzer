@@ -3504,5 +3504,30 @@ touching either directory.
   of 258 dates (the window's 10th percentile 4.9x on the bankruptcy-era prices and the old share count's per-share earnings); the pre-2022
   per-share years out of the window move 118 classes, a five-year window 68, the GAAP ranges unused 41, the amortization as a one-off 18;
   built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "PCG 2022-2026").
+  WEC (Wisconsin Energy Corporation, NYSE: WEC, CIK 783325), the eighty-eighth ticker, sits in `staging/retrospective/WEC` (2008-01-04 to 2009-12-31 so far),
+  a full-data batch (www.sec.gov, data.sec.gov and EDGAR full-text search served edgar.py's generic client name on 2026-12-16): the AEP
+  machinery (`build_wec.py`, `wec_engine.py.tmpl`, `retro/generators/wec/`) for the holding company of Wisconsin Electric and Wisconsin Gas
+  (We Energies), Edison Sault and We Power, its consolidated figures and per-share data read, the subsidiaries' securities never priced;
+  the Point Beach sale (closed 2007-09-28, its deferred gain returned to customers, the 'Amortization of Gain' line inside operating income)
+  as published; prices as traded (Yahoo's 2011-03-02 two-for-one split undone, x2; the 1992 split precedes every window; the builder refuses
+  a date within ten years after any other factor). EPS is diluted EPS, each year from the latest filing that reports it (1997-2000 on net
+  income with the manufacturing business, 2001 on from continuing operations: seams as published), at the company's adjusted EPS from
+  continuing operations for 2004-2006 (2004 $2.13 without the debt redemption and severance costs, 2005 $2.42 and 2006 $2.58 without the
+  state tax loss reversals and the Guardian gain; GAAP $1.84, $2.56, $2.64; the ACN rule), GAAP otherwise (1997 $0.54 to 2003 $1.70, 2007
+  $2.84, 2008 $3.03), the Q4 2003 release's adjusted 2002-2003 on an earlier basis unused (33 classes the other way); no year meets the
+  one-off tests (1997's write-offs, 2000's merger costs and 2002's non-utility charge each under half the year), so the history and the P/E
+  window run the full ten years and BEAR is 2000's -29.1%/yr on every date (2000 excluded: 19 classes, 73 tiers); each Q4 release extends
+  the history until its 10-K (`fy_actual`, 3 dates each); current-FY EPS is the latest range's midpoint (FY2007 none in a filing, so FY06's
+  $2.58; FY2008 $2.80-2.90 from the 8-K of 2008-01-18; FY2009 none until the Q2 2009 release's $3.05-3.15 'remains', so FY08's $3.03 for 25
+  dates, then $3.12-3.17 from the 8-K of 2009-12-22; its 2010 range recorded, never current); no revenue or margin guide, so BASE is the
+  latest quarter's revenue growth from the release's income statement plus the buyback; signals electric MWh sales (the 10-Q's electric
+  utility table, a Q4 the 10-K's year less the nine months, from its own date, n/r before), revenue, the operating and pre-tax margins and
+  EPS (Q4 2006's and Q2 2009's quarters at the company's figures without a listed item), rule T over 1997-2006 (the operating margin from
+  1998, the pre-tax margin from 1999, the first changes the statements print on the later presentation); dividends from each release's
+  quarter ($0.25, $0.27, $0.3375); DURABLE (each 10-K's one 'cyclical' is the real estate investments'), no live theme; "WEC Energy Group"
+  and "Badger Hollow" join the anachronism list; RICH 65, FAIR 35, CHEAP 5 of 105 dates; the signals at BEAR move 40 classes, at XBULL 31;
+  verbatim 194/194, controls 41 (3 inert, 0 earlier), leak scan 0, forward references 0, self-text 0 misses, firewall 0 changes at 20
+  cutoffs; any WEC profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and any root signal model is a
+  2026 analysis, never an input; the D, DTE, DUK, EXC, PEG and SRE batches are separate (retro/README.md, "WEC").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
