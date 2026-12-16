@@ -60395,6 +60395,9 @@ Judgement calls that could carry hindsight (the builder knows what Constellation
 - the Calpine acquisition costs read as one-offs in FY2025's test (far from either threshold either way);
 - not adopting the trailing-twelve-month anchor (the owner's open call; it would add the 8 dates of January-February 2024).
 
+The outcomes (`retro_tool.py outcome`, run serially after the above was committed and pushed) and `staging/retrospective/CEG/FINDINGS.md`
+are hindsight labels, never inputs: 42 dates (2024) have a two-year horizon, 92 more a one-year horizon only.
+
 ## Categories change with the era
 
 The five base kinds (DURABLE, CYCLICAL, STRUCTURAL, TURNAROUND, SPECIAL) are
