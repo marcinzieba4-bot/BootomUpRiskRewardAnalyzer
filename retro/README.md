@@ -60996,7 +60996,7 @@ Controls and checks (before any outcome):
   computed FY2010E revenue ($11.86B) equals by chance a later print's year-ago margin (11.86%); reviewed, no later fact. The latest print in
   force shows a token of its own in 209 of 209 models.
 - **Forward references:** 0 in 84 dated facts. **Self-text:** 0 misses of 695 tokens over 84 facts (136 dated filings).
-- **Firewall:** FIREWALL_PLACEHOLDER
+- **Firewall:** it passes at all 27 cutoffs (2010-01-15, the first week after the first built date; every print, vintage, revision, guide, basis statement, 10-K revenue and dividend date of the range; and 2014-01-01: 106 to 314 dates each), 0 files changed and no planted text. Besides the 2008-2009 plants (a print, its full year restating every year, a vintage, guides and basis statements for every year, a dividend, a listing, a name, theme events, prices x10), the plants now include the vintage's CLOUD reading, the full year's one-off test note, a later 10-K's revenue for the planted print (`rev_later`) and a later 8-K revision of its reported earnings (`revisions`); run after the build and validation outputs were committed and pushed, before any outcome.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 173, CHEAP 20, FAIR 16.** 2010: RICH 32, CHEAP 19, FAIR 1; 2011: RICH 36, FAIR 15, CHEAP 1; 2012: RICH 52; 2013: RICH
