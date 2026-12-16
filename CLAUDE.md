@@ -3436,6 +3436,22 @@ touching either directory.
   dates (CHEAP on every date of 2018-11-16 to 2021-04-23 at 1.2-7.2x FY17's to FY19's per-share earnings on the old share count, RICH on
   the 27 GAAP-guide dates at 66-149x); the Wildfire Fund amortization as a one-off moves 34 classes, the 2011-2019 non-core items as
   recurring 33, the GAAP ranges unused 27; built in a new session without opening the 2008-2017 outcomes or findings (retro/README.md,
-  "PCG 2018-2021").
+  "PCG 2018-2021"). From 2022 (a full-data batch, `gen_pcg_2226.py` appending to the 2008-2021 sheet, every earlier fact asserted
+  unchanged; PCG's last range): 258 dates, 2022-01-07 to 2026-12-11 (the last complete week before the 2026-12-16 build), none refused,
+  no Yahoo factor; the FY2021-FY2025 10-Ks are five more vintages (Item 6 "Not applicable." then "[RESERVED]", so three statement years
+  each, the rest carried; no year restated), the ten fiscal years to the latest one; GAAP still, as every reconciliation and guidance table
+  keeps the Wildfire Fund amortization among the non-core items: FY2021 ($(0.05)) a loss, excluded like FY2020 ("ex-FY20 ex-FY21"), FY22
+  $0.84, FY23 $1.05, FY24 $1.15 and FY25 $1.18 kept by the one-off tests on each Q4 release's non-core items less the amortization (none
+  near either test); the GAAP ranges' midpoints are the guide (FY2022 $0.89-1.23 to FY2025 $1.26-1.32), the investor presentation 8-K of
+  2023-11-28's narrowed FY2023 $1.04-1.08 included (read from its slides' text layer), the core ranges shown only; from the Q3 2025
+  release the releases guide core EPS only ("unable to provide GAAP guidance", `guide_words`), so the Q2 2025 GAAP range stands for 2025
+  (the UNH 2016 and MMM 2022 reading) and FY2026 has no field, FY25's $1.18 standing; releases after the close from Q4 2022 (each counting
+  from the next trading day, a Thursday); no revenue or margin guide (BASE the latest quarter's revenue growth plus the buyback); the
+  Utility's figure n/r; the dividend reinstated at $0.01 a quarter from the FY2023 10-K, $0.025 from the 8-K of 2024-12-02, $0.05 from the
+  FY2025 10-K; DURABLE; GENAI (AI named only among cybersecurity risks, data centers as load) and GLP1 out of scope with the other live
+  themes on each 10-K's words (`theme_reads`), the watch list empty; "Mosquito Fire" joins the anachronism list; RICH 218, CHEAP 26, FAIR 14
+  of 258 dates (the window's 10th percentile 4.9x on the bankruptcy-era prices and the old share count's per-share earnings); the pre-2022
+  per-share years out of the window move 118 classes, a five-year window 68, the GAAP ranges unused 41, the amortization as a one-off 18;
+  built in a new session without opening the 2008-2021 outcomes or findings (retro/README.md, "PCG 2022-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).
