@@ -3188,6 +3188,25 @@ touching either directory.
   signal or theme event is transcribed; "Constellation Energy Corporation" and "Constellation Energy Generation" join the anachronism list;
   verbatim 64/64, forward references 0, self-text 0 misses, controls 14/14, firewall 18 cutoffs (0 earlier refusals change); any CEG
   profile in `data/business_profiles.json`, `scripts/quality_classify.py`, `reports/*.json` and any root signal model are 2026 analyses,
-  never inputs; the AEP, D, PCG and VST batches are separate (retro/README.md, "CEG").
+  never inputs; the AEP, D, PCG and VST batches are separate (retro/README.md, "CEG"). From 2024 (a full-data batch, `gen_ceg_2426.py`
+  appending to the 2008-2023 sheet, every earlier fact asserted unchanged; CEG's last range): of 154 weekly dates, 2024-01-05 to 2026-12-11
+  (the last complete week before the 2026-12-16 build), 146 are built from 2024-02-28 and 8 refused (2024-01-05 to 2024-02-23, the gate's
+  2023 refusal), as the Q4 2023 release and the FY2023 10-K (both 2024-02-27) print the first positive year, FY2023 $5.01 diluted; the
+  trailing-twelve-month and pro forma alternatives stay the owner's calls, not adopted (a TTM anchor would add the 8 dates); no Yahoo split;
+  EPS GAAP diluted, as the Adjusted (non-GAAP) Operating Earnings also remove the unrealized fair value adjustments and the
+  decommissioning-related activities, which recur (the NEE marks rule): FY23 $5.01, FY24 $11.89, FY25 $7.40, each kept by the one-off tests on
+  its Q4 release's listed items; FY2022 ($(0.49), the first year with a per-share figure) excluded with the years before it, so the history,
+  revenue, shares and the P/E window start with FY2023 (the bounds rule on the first dates); each 10-K reserves Item 6 and came the same day as
+  its Q4 release; every EPS guide is adjusted operating earnings per share ($7.23-8.03 to $12.50-12.80), display only (`unused`), so the last
+  full year's EPS stands; no revenue or margin guide, so BASE is the latest quarter's operating revenue growth plus the net buyback (Q1-Q3
+  2026 +64%, +23%, +45% with Calpine); CEG's own signals chosen here (total nuclear generation, operating revenues, O&M lower-is-better, the
+  operating and pre-tax margin changes) with rule T over the FY2021-FY2023 10-Ks' 2020-2023 changes (2019 the predecessor's statement in the
+  FY2021 10-K, thresholds only), nuclear output rounded to a tenth (a whole percent puts all four at 0), through `ceg_engine.py.tmpl` (the MRNA
+  engine copy, replacing the placeholder); DURABLE (no 10-K says cyclical), every live theme read on each 10-K's words and out of scope
+  (`theme_reads`; ENERGY_TRANSITION: no reserves or refinery; GENAI: a cyber tool, data-center demand for its own output, its own tool),
+  watch list empty; dividends $0.3525, $0.3878, $0.4265 a quarter; the Calpine merger (agreed 2025-01-13) text until its 2026-01-07 completion,
+  then in the figures as published; "Crane Clean Energy Center" joins the anachronism list; RICH 84, FAIR 42, CHEAP 20 of 146 dates (RICH on all
+  44 of 2024 at 33-57x FY23's $5.01); the adjusted EPS and guides as fields move 71 classes, the signals at BEAR 41, rule T without the 2019
+  base 13; built in a new session without opening any CEG outcome (retro/README.md, "CEG 2024-2026").
 - **Never use the owner's personal email** in request headers to external
   services (SEC asks for a contact in the User-Agent).

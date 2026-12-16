@@ -60085,7 +60085,7 @@ Judgement calls that could carry hindsight:
   on the FY2025 10-K's stablecoin words and FIUSD, GLP1 and the others out of scope, and DURABLE on the 10-Ks' words: labels only (tested
   above: no class).
 
-## CEG (Constellation Energy Corporation): the eighty-second ticker, in staging, 2008-2023 requested from its 2022 listing (every date refused)
+## CEG (Constellation Energy Corporation): the eighty-second ticker, in staging, built from 2024-02-28 (to 2026-12-11; 2008-2023 requested from its 2022 listing: every date to 2024-02-23 refused)
 
 The CEG series is set up apart from every other ticker and shares nothing with them but the machinery: its own fact sheet
 (`retro/facts/CEG.json`, generated from the filings by `retro/generators/ceg/gen_ceg.py`), builder (`retro/build_ceg.py`, a gate that
@@ -60112,6 +60112,17 @@ python3 retro/build_ceg.py --pro-forma --weekly 2008-01-01 2023-12-31       # se
 python3 retro/generators/ceg/controls_ceg.py                                # the gate's controls (14)
 for c in 2008-02-01 2010-01-01 2014-01-01 2018-01-01 2021-11-20 2021-12-09 2022-01-18 2022-02-01 2022-02-26 2022-05-13 2022-08-05 \
          2022-11-09 2023-01-01 2023-02-17 2023-05-05 2023-08-04 2023-11-07 2024-01-01; do python3 retro/tools/firewall.py $c CEG; done
+# 2024-2026 ("CEG 2024-2026"): the FY2023-FY2025 filings appended, the models built and checked
+python3 retro/tools/edgar.py fetch 1868275 <dir> --from 2023-11-07 --to 2026-12-15 --forms 10-K 10-K/A 10-Q 8-K 8-K/A
+python3 -I retro/generators/ceg/gen_ceg_2426.py --filings <dir>             # appends to the 2008-2023 sheet (regenerate that first)
+python3 -I retro/tools/verbatim.py <dir>/checklist_ceg_2426.json            # 315/315
+python3 retro/build_ceg.py --weekly 2024-01-01 2026-12-11                   # 8 refused, 146 built
+python3 retro/build_ceg.py --gate-md                                        # GATE.md (six ranges)
+for d in staging/retrospective/CEG/20*/; do python3 retro/retro_tool.py --archive staging/retrospective run "$d"; done
+python3 retro/generators/ceg/controls_ceg_models.py                         # 41 controls
+python3 retro/generators/ceg/sens_ceg_2426.py <scratch>                     # the sensitivities below
+for c in 2024-01-01 2024-02-27 2024-02-29 2024-05-09 2024-08-06 2024-11-04 2025-01-10 2025-01-14 2025-02-18 2025-05-06 2025-08-07 \
+         2025-11-07 2026-01-08 2026-02-24 2026-03-31 2026-05-11 2026-08-06 2026-11-09 2026-12-01 2026-12-12; do python3 retro/tools/firewall.py $c CEG; done
 ```
 
 ### CEG 2008-2023: requested, no date can be built
@@ -60243,6 +60254,146 @@ Judgement calls that could carry hindsight (the builder knows what Constellation
 - the two anachronism terms and their dates (approximate, from this batch's downloads only).
 
 No outcome was computed, so there is no `FINDINGS.md`.
+
+### CEG 2024-2026: FY2023 the first anchor, 146 models from 2024-02-28, GAAP EPS against adjusted guides (display only), Calpine as published, the last date 2026-12-11
+
+**What the owner asked for and what was built.** On 2026-12-16 the owner asked for CEG 2024-2026 on the same rules ("find newest code. do
+retrospective analysis for CEG, 2024-2026. same rules as before"), through the coordinating session that starts the AEP, D, PCG, VST and CEG
+range sessions; the newest code is its branch (`claude/peaceful-goodall-nfkhoa` at bb9d02eeb0, CEG set up with every date to 2023-12-29
+refused), checked out as the base with nothing else merged in, and this batch is on `claude/ceg-retro-2024-2026`. Of the 154 weekly dates from
+2024-01-05 to 2026-12-11 (the last complete week before the build), **146 are built (2024-02-28 to 2026-12-11) and 8 are refused** (2024-01-05
+to 2024-02-23): until the Q4 2023 release no filing holds a positive full year of CEG's own EPS, so those dates keep the 2008-2023 gate's
+refusal (the FY2022 10-K's loss and its years without a per-share figure; the nine months of 2023 not a year). The Q4 2023 release (8-K of
+2024-02-27, 06:02 ET, before the open) and the FY2023 10-K (the same day, 11:57 ET, during the session) print FY2023 at $5.01 diluted, the
+first anchor, so the first built date is 2024-02-28 (the earnings-week rule). Yahoo's CEG series records no split (its dividends are cash), so
+the close is the price as traded on every date. The two alternatives the 2008-2023 batch left to the owner were **not** adopted (the
+coordinator's instruction): a trailing-twelve-month anchor would also admit the 8 refused dates (about $5.21 after the Q3 2023 release), and
+the pro forma EPS admits none of them; the method is unchanged and both calls stay open ("CEG 2008-2023"). The 2008-2023 refusals are
+unchanged (the 836 GATE.md lines of the five earlier ranges are byte-identical; the 2024-2026 range is appended, its dates the builder's
+earnings-week dates).
+
+**A full-data batch.** On 2026-12-16 `www.sec.gov` and `data.sec.gov` served every document to `edgar.py`'s generic client name
+("BottomUpRetro research-bot", no contact address; the owner's email was not used). Read by the session's model directly: the FY2023-FY2025
+10-Ks (each Item 6 "RESERVED", so the statement of operations' three years, Item 5's dividend sentence, the MD&A's nuclear output and
+operating revenues by region, the balance sheet's cash and the words read for the live themes), the 13 earnings releases from Q3 2023 to Q3
+2026 (each consolidated statement of operations with its year-ago quarter, the GAAP reconciliation table's diluted EPS and shares, the
+statistics' total nuclear generation, the Q4 releases' listed reconciling items, the dividend and guidance sentences), the Q4 2023 release's
+investor update (exhibit 99.2), the Item 7.01 8-Ks of 2025-01-10 (the Calpine acquisition presentation, exhibit 99.2) and 2026-03-31 (the
+2026 outlook), and the Calpine 8-Ks of 2025-01-13 (the merger agreement) and 2026-01-07 (the completion); for rule T only, the FY2021 and
+FY2022 10-Ks (already in the sheet as `CE6`, `CE11`). Every other 8-K and 10-Q of 2023-11 to 2026-12 was downloaded and searched for EPS,
+revenue or margin outlooks in numbers (none but the adjusted operating earnings ranges) and for anachronism terms. `gen_ceg_2426.py` reads
+the 2008-2023 sheet, asserts it unchanged (a SHA-256 of its sections), reads each figure from its labelled row, asserts each quoted sentence in
+its own filing, and writes a checklist: 315 of 315 strings verbatim.
+
+**The anchor and the history.** EPS is GAAP diluted EPS (net income attributable to common shareholders): the company's Adjusted
+(non-GAAP) Operating Earnings exclude "Unrealized impacts of fair value adjustments" and "Decommissioning-related activities" (the nuclear
+decommissioning trusts' gains and losses, ARO accretion and remeasurement), marks and costs that recur, so no filing publishes a figure
+excluding only one-offs (the NEE hedge and decommissioning-fund marks rule, the PEP 2008 core rule). Each kept year faces the AAPL FY2002
+test and its mirror on the items its Q4 release lists, every line summed except the marks, the pension and OPEB non-service credits and the
+noncontrolling interests' share: FY23 $5.01 (the Q4 2023 release's Adjusted EBITDA reconciliation, before tax, the only table it prints:
+impairments, separation, acquisition, ERP and environmental costs less plant retirement gains, $224M net against $1,623M), FY24 $11.89 ($64M
+net after tax against $3,749M), FY25 $7.40 ($139M against $2,319M, the Calpine acquisition costs above all): all kept. FY2022 ($(0.49), a loss)
+is the first year with a per-share figure (2019-2021 print none), so it is excluded with the years before it and the history and the P/E window
+start with FY2023 (2023-01-01; the MU FY2003, NEM and MRNA rule); revenue and diluted shares start there too, so to the Q4 2024 print the history
+has one year (the bounds rule: BEAR the 0% cap, BULL BASE's rate, XBULL BULL's, growth factor 0, no net buyback), from 2025-02-19 two (BEAR
+still the cap, BULL and XBULL FY23-FY24's +137.3%/yr), and from 2026-02-25 three (BEAR FY24-FY25's -37.8%/yr, BULL and XBULL
+FY23-FY25's +21.5%/yr). Each 10-K reserves Item 6 and came the same
+day as its Q4 release, during the session, so the 10-K's figures are in force on every weekly date after the release (no date reads a
+release's year alone; `fy_actual` is kept for the firewall and the controls). No year was restated between filings.
+
+**Guides.** Every EPS guide is Adjusted (non-GAAP) Operating Earnings per share, display only (`unused`), so the last full year's GAAP EPS
+stands (the rollover rule): FY2024 $7.23-8.03 (the Q4 2023 investor update, affirmed in Q1), $7.60-8.40 (Q2), $8.00-8.40 (Q3), the 8-K of
+2025-01-10's "Expected to Exceed Top End of Guidance Range" words in the FY2024 guide line; FY2025 $8.90-9.60 (first in that 8-K, the
+standalone range without the then pending Calpine acquisition, read by no model as FY2024 is still the current year until the Q4 2024
+release, which affirms it), $9.05-9.45 (Q3 2025); FY2026 $11.00-12.00 (the 8-K of 2026-03-31, affirmed in Q1), $11.50-12.50 (Q2), $12.50-12.80
+(Q3). No filing guides revenue or a margin in numbers (the long-term base EPS growth targets are multi-year words), so BASE is the latest
+quarter's operating revenue growth plus the net buyback, and the margin signal is the latest quarter's change (no guided step): Q4 2023 -21.0%
+on the first dates, then -18.6% to +12.9% to Q4 2025, and +63.9%, +23.0% and +45.4% for Q1-Q3 2026, the Calpine quarters as published.
+
+**Signals (rule T, Constellation's own).** The set-up named placeholders only; chosen here from what every release prints with its year-ago
+quarter and what the filings public on 2024-02-28 report for at least two years (rule T's minimum). EPS growth is not among them: no two
+consecutive years of CEG's own EPS exist on that date. The five, with rule T over the annual changes those filings report (2019 from the
+FY2021 10-K's statement of the predecessor, Constellation Energy Generation, as that 10-K presents it; 2020 from the FY2022 10-K; 2021-2023
+from the FY2023 10-K; used for rule T's thresholds only, never for EPS):
+- total nuclear generation growth (the releases' statistics; each 10-K's own year-on-year pair for 2021-2023: -0.06%, +0.21%, +0.40%):
+  -0.3 / -0.1 / +0.2 / +0.4%, **rounded to a tenth of a percent** (decided here: rule T's whole-percent rounding puts all four at 0);
+- operating revenues growth (-21 / -7 / +7 / +24%);
+- operating and maintenance expense growth, affiliates' included where a statement prints them apart, lower is better (+27 / +17 / +8 / -12%);
+- the operating margin change (-1,140 / -550 / +30 / +440bp);
+- the pre-tax margin change (-730 / -540 / -350 / +1,200bp).
+The builder re-derives every value and threshold from the sheet's annual figures (`rule_t_years`). The engine is `ceg_engine.py.tmpl`, a copy
+of `mrna_engine.py.tmpl` (the new-listing code path with the bounds rule) with these signals; the placeholder template of the set-up is
+replaced.
+
+**Durability, themes, capital and events.** DURABLE: no FY2023-FY2025 10-K uses the word cyclical (label only, the LLY rule). No live theme's
+scope names a competitive power generator, each read on the vintage's own 10-K (`theme_reads`, quoted in every model's "why"): OFFSHORE,
+ECOMMERCE, STREAMING and CRYPTO find no words; CLOUD only an accounting policy (and, in the FY2025 10-K, Constellation's own IT hosting); EV only the
+glossary; ENERGY_TRANSITION is scoped to reserves and refining, and Constellation holds neither (its plants are nuclear, hydro, wind, solar
+and gas- and oil-fired; the SO 2022, TRGP and ETR reading), its climate words a physical risk; GENAI is AI as a tool of cyber attackers
+(FY2023), hyperscalers' AI investment as demand for Constellation's own output (FY2024, the NVDA, AVGO and ETR reading of one's own market) and
+generative AI as Constellation's own tool (FY2025); GLP1 finds no words. So the watch list is empty on every date. The dividend is the
+quarterly rate each filing first states as declared, times four: $0.3525 (the Q4 2023 investor update), $0.3878 (Q4 2024), $0.4265 (Q4
+2025); share repurchases reach BASE through the diluted share count only. The Calpine merger agreement (8-K of 2025-01-13, after the close,
+dated 2025-01-14) is text until the completion (8-K of 2026-01-07, after the close, dated 2026-01-08); Calpine is in the figures as
+published from the Q1 2026 release (pro forma unused), its share issuance in the Q1-Q3 2026 diluted counts (354-360 million against 313-314
+million) and in no annual share count of the range. The models print Constellation Energy Corporation and Nasdaq: CEG on every date (no name or
+listing change). "Crane Clean Energy Center" (2024-09-20) joins the anachronism list, at its first appearance in this batch's downloads
+(approximate); no model of any ticker contains it.
+
+**Results (no outcome consulted).** RICH 84, FAIR 42, CHEAP 20 of 146 dates; BUY 70, AVOID 59, WATCHLIST 13, ACCUMULATE 4. By year: 2024
+RICH 44 (every date: 33-57x FY23's $5.01 against a window median of 19-24x); 2025 FAIR 29, RICH 14, CHEAP 9 (14-69x: FY24's $11.89
+from 2025-02-19, FY23's $5.01 before); 2026 RICH 26, FAIR 13, CHEAP 11 (22-44x, on FY25's $7.40 from 2026-02-25, with BEAR at -37.8%/yr).
+
+Decided here (no outcome exists to consult):
+- **the signals and their directions** (above), the first buildable batch's decision under the set-up's note, by rule T's two-value
+  minimum, and the nuclear output's tenth-of-a-percent rounding;
+- **rule T's 2019 base from the FY2021 10-K's statement of the predecessor** (thresholds only; EPS never substituted);
+- **the unrealized fair value adjustments and the decommissioning-related activities are recurring marks** (the NEE rule), so GAAP stands and
+  every adjusted guide is display only;
+- **the FY2023 one-off test on the Adjusted EBITDA reconciliation's pre-tax items** (the Q4 2023 release prints no after-tax table);
+- **the Calpine agreement is text, the completion puts Calpine in the figures as published** (the pending-deal rule).
+
+Checks:
+- **Verbatim:** 315 of 315 strings, each against its own filing. **Forward references** (`forward_refs.py CEG --from 2023-11-01`): 0 in 55
+  dated facts. **Self-text** (`selftext.py CEG --allow CE --from 2023-11-01`): 0 misses of 531 tokens. The first draft had 1 forward reference
+  (the closing event's note named "the Q1 2026 print") and 6 self-text misses (the tokens "GLP" and "MD&A" in the vintages' own words), all
+  reworded before any validation output.
+- **Point-in-time validation:** `retro_tool.py run` on all 146 dates, no error and no warning (no false calendar-year warning: the
+  models quote no later year).
+- **Leak scan** (`leak_scan.py CEG --from 2024-01-01`): 0 hits in 146 models (the positive control finds the print in force in 146 of 146).
+- **Controls:** the gate's (`controls_ceg.py`): 17 of 17 (the three new vintages vacuous before 2024; the 14 earlier ones as before); the
+  models' (`controls_ceg_models.py`): 41 controls (each print's O&M and a Q4 print's full-year shares, each vintage's last revenue and EPS, its
+  business sentence and GENAI reading, every guide, dividend and event), none changes a model dated before its fact; 39 change the first
+  weekly date on or after it, 2 change none (the Q3 2023 print's O&M, which no model reads, and the 8-K of 2025-01-10's FY2025 range,
+  superseded by the Q4 2024 release's affirmation before FY2025 becomes the current year).
+- **Firewall** (`firewall.py <cutoff> CEG`, run serially; the CEG branch now reads the gate as MRNA's does, the planted vintage's years
+  positive where the real facts refuse the dates after it and losses where they pass them, and adds the model test): at the 20 cutoffs
+  above and at 2008-02-01, 2022-02-01 and 2023-11-07 (23 in all) no refusal or pass before the cutoff changes (5 to 989 dates each), every control window
+  moves, and every model dated before it rebuilds byte for byte with no planted text under a planted later print with a full year, a
+  later 10-K vintage with its model fields, a guide, a dividend, an event and a listing, and every CEG and S&P 500 price from the cutoff
+  times 10 (1 to 146 models each, 0 files changed). At 2026-12-12 the gate's control window is empty (Yahoo's series ends 2026-12-15, so
+  no weekly date follows the plant), so the tool exits 1 by design there, as MRNA's at its last cutoff; its model test passes (146 models,
+  0 files changed).
+- **Regression:** the 2008-2023 refusals are unchanged (GATE.md's five earlier ranges byte-identical; `--weekly 2008-01-01 2023-12-31`: 835
+  dates, every one refused); `staging/retrospective/index.json` regenerated with `retro_tool.py index`.
+
+Sensitivity (`sens_ceg_2426.py`, rebuilt in memory and classified offline; no outcome consulted): the offline classification reproduces the
+run (RICH 84, FAIR 42, CHEAP 20).
+- the adjusted operating EPS as the history (FY23 $6.28 and FY24 $8.67 from the Q4 2024 release, FY25 $9.39 from the Q4 2025 release) and the
+  guides' midpoints as the current year: 71 classes, 61 tiers (2025-02-19 to 2026-11-10), the batch's largest call; the guides' midpoints on
+  the GAAP history alone: 62 classes;
+- every signal at its BEAR value: 41 classes (FAIR to RICH 29, CHEAP to FAIR 11, CHEAP to RICH 1); at its XBULL value: 14 classes;
+- rule T on 2021-2023 only (no 2019 base): 13 classes (FAIR to RICH, 2025-08-01 to 2026-01-09);
+- no net share change in BASE: 4 classes; the nuclear thresholds at a whole percent (all 0): 1 class;
+- a trailing-twelve-month anchor (the gate's `--ttm`): the 8 refused dates of 2024 would pass; the pro forma EPS (`--pro-forma`): none of them.
+
+Judgement calls that could carry hindsight (the builder knows what Constellation's earnings and stock did after each date):
+- the signal set and directions (O&M lower-is-better), and the tenth-of-a-percent rounding of the nuclear thresholds, chosen by a builder who
+  knows the later quarters (the thresholds are rule T's, from the 2019-2023 statements only);
+- the marks read as recurring (the adjusted EPS and guides unused): the largest call, 71 classes;
+- rule T's 2019 base from the predecessor's statement in the FY2021 10-K (13 classes without it);
+- the Calpine acquisition costs read as one-offs in FY2025's test (far from either threshold either way);
+- not adopting the trailing-twelve-month anchor (the owner's open call; it would add the 8 dates of January-February 2024).
 
 ## Categories change with the era
 
