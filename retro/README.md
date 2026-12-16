@@ -62682,7 +62682,11 @@ Controls and checks (before any outcome):
 - **Forward references:** 0 in 82 dated facts. **Self-text:** 0 misses of 1,533 tokens over 82 facts (115 dated filings), with `--allow 2002
   April May Generation` (method words) and the five derived dollar figures of the excluded years' reasons ($1,423M, $1,687M, $2,222M, $2,875M
   from the 2021 filings the FY2020 vintage cited, carried; $2,297M, the Q3 2023 release's restated $2,724M less the FY2023 10-K's $427M).
-- **Firewall:** run after the build, validation outputs and this section were committed and pushed, before any outcome (the result is recorded by the next commit).
+- **Firewall:** it passes at all 32 cutoffs (2022-01-14, the first week after the first built date; every print, vintage, guide, basis
+  statement and pending-deal date of the range; the GENAI and GLP1 live dates, 2022-11-30 and 2023-08-08; and 2026-12-12: 732 to 989 dates
+  each), 0 files changed and no planted text. Besides the 2008-2021 plants, the D plant now carries planted GENAI and GLP1 readings, a
+  planted carried-from map, a planted segment in neither signal (`out_parts`) and a later planted pending-deal note; run after the build,
+  validation outputs and this section were committed and pushed, before any outcome.
 
 Seen in the build (method behaviour, not tuned):
 - **Totals: RICH 131, CHEAP 120, FAIR 7.** 2022: RICH 38, CHEAP 9, FAIR 5; 2023: CHEAP 52; 2024: RICH 44, CHEAP 8; 2025: RICH 41, CHEAP 11;
