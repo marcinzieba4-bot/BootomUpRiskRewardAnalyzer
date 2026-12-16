@@ -1,0 +1,278 @@
+{
+ "_doc": "Point-in-time retrospective. Every input was public on as_of; see sources. Hindsight lives only in outcome.json.",
+ "ticker": "AEP",
+ "company": "American Electric Power Company, Inc.",
+ "as_of": "2021-06-18",
+ "price_date": "2021-06-18",
+ "price": 82.35,
+ "methodology": "house v2 (EPP-distance adjustment), 6-section format; retro method r2: scenario inputs derived from dated facts by frozen rules (retro/README.md); electric utility signals with American Electric Power's rule-T thresholds",
+ "pit_profile": {
+  "kind": "DURABLE",
+  "risk": 2,
+  "why": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The consumption of electric power is generally seasonal.' (the FY2020 10-K's own words; no AEP 10-K of FY2006-FY2020 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2020 10-K's own words: OFFSHORE (live from 2004-11-05): out of scope: its scope is IT services; no AEP 10-K or annual report contains the word offshore; CLOUD (live from 2012-10-30): out of scope: its scope is on-premise IT; no FY2020 10-K or annual report contains the word cloud; ECOMMERCE (live from 2015-01-01): out of scope: its scope is physical retail; no FY2020 10-K or annual report contains e-commerce; STREAMING (live from 2015-08-04): out of scope: its scope is linear TV; no FY2020 10-K or annual report contains streaming; ENERGY_TRANSITION (live from 2015-12-12): in scope: its scope names coal reserves, and the 10-K says SWEPCo owns and operates a lignite mine; with its CO2 risk factor, company-acknowledged, no market read (the SO encoding); EV (live from 2020-01-01): out of scope: its scope is ICE powertrains, auto parts suppliers and fuel retail, none of them AEP's business; no FY2020 10-K or annual report contains the words electric vehicle; CRYPTO (live from 2020-10-21): out of scope: its scope is payments networks, banks, exchanges and remittance; no FY2020 10-K or annual report contains crypto, blockchain, bitcoin or digital currency; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for American Electric Power",
+  "theme_watch": [
+   {
+    "theme": "ENERGY_TRANSITION",
+    "status": "live, company-acknowledged; no market read",
+    "reason": "Live: American Electric Power's own FY2020 10-K says 'SWEPCo also owns and operates a lignite coal-mining operation.' and, of CO2 regulation, 'Costs of compliance with the environmental regulation of CO2 emissions, if any, could reduce future net income and negatively impact financial condition and/or could cause AEP to retire generating capacity prior to the end of its estimated useful life.' The stock trades at 18.5x FY21E — a premium. Re-file as DISRUPTION_EXPOSED (ENERGY_TRANSITION) only if dated evidence shows the market pricing decarbonisation of AEP's lignite mine and the coal-fired units it serves specifically."
+   }
+  ],
+  "evidence": []
+ },
+ "classification": {
+  "quality_class": "QUALITY, NEUTRALLY VALUED",
+  "quality_label": "◎ QUALITY, NEUTRALLY VALUED",
+  "quality_color": "#f0b429",
+  "quality_tone": "amber",
+  "business_kind": "DURABLE",
+  "obsolescence_risk": 2,
+  "price_state": "FAIR",
+  "quality_note": "'It is a public utility holding company that owns, directly or indirectly, all of the outstanding common stock of its public utility subsidiaries and varying percentages of other subsidiaries.' 'The consumption of electric power is generally seasonal.' (the FY2020 10-K's own words; no AEP 10-K of FY2006-FY2020 uses the word cyclical, so DURABLE, the MU rule); the live themes read on the FY2020 10-K's own words: OFFSHORE (live from 2004-11-05): out of scope: its scope is IT services; no AEP 10-K or annual report contains the word offshore; CLOUD (live from 2012-10-30): out of scope: its scope is on-premise IT; no FY2020 10-K or annual report contains the word cloud; ECOMMERCE (live from 2015-01-01): out of scope: its scope is physical retail; no FY2020 10-K or annual report contains e-commerce; STREAMING (live from 2015-08-04): out of scope: its scope is linear TV; no FY2020 10-K or annual report contains streaming; ENERGY_TRANSITION (live from 2015-12-12): in scope: its scope names coal reserves, and the 10-K says SWEPCo owns and operates a lignite mine; with its CO2 risk factor, company-acknowledged, no market read (the SO encoding); EV (live from 2020-01-01): out of scope: its scope is ICE powertrains, auto parts suppliers and fuel retail, none of them AEP's business; no FY2020 10-K or annual report contains the words electric vehicle; CRYPTO (live from 2020-10-21): out of scope: its scope is payments networks, banks, exchanges and remittance; no FY2020 10-K or annual report contains crypto, blockchain, bitcoin or digital currency; ENERGY_TRANSITION goes on the watch list, company-acknowledged, with no dated evidence that the market prices it for American Electric Power. durable franchise (obsolescence risk 2/5); price fair; Ratio B 1.03x; +24% to EPP floor; model-vs-market gap -0.27; conservative 2yr +15%.",
+  "theme": null
+ },
+ "legacy_signal_short": "ACCUMULATE",
+ "legacy_signal": "◎ ACCUMULATE",
+ "metrics": {
+  "ratio_b": 1.03,
+  "ratio_b_fmt": "1.03x",
+  "epp": 66.6,
+  "epp_gap_pct": 23.6,
+  "epp_adj": 0.0,
+  "proxy_composite": 2.7,
+  "sca": 0.133,
+  "adj_composite": 2.833,
+  "market_composite": 3.1,
+  "adj_gap": -0.27,
+  "valuation": "MODESTLY OVERVALUED",
+  "cons_return_2yr": 15.4,
+  "scenarios": {
+   "BEAR": {
+    "eps": 4.36,
+    "pe": 12.9,
+    "price": 56,
+    "desc": "EPS -1.0%/yr (worst year FY11-FY20 ex-FY16, capped at 0%); P/E to its 10th pct"
+   },
+   "BASE": {
+    "eps": 5.76,
+    "pe": 16.9,
+    "price": 97,
+    "desc": "EPS +13.9%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY16 median"
+   },
+   "BULL": {
+    "eps": 5.76,
+    "pe": 18.8,
+    "price": 108,
+    "desc": "EPS +13.9%/yr (FY11-FY20 ex-FY16 CAGR, at least BASE); P/E holds its 75th pct"
+   },
+   "XBULL": {
+    "eps": 5.76,
+    "pe": 21.4,
+    "price": 123,
+    "desc": "EPS +13.9%/yr (best 2-yr run FY11-FY20 ex-FY16, at least BULL); P/E at its 90th pct"
+   }
+  }
+ },
+ "robustness": [
+  {
+   "variant": "Main case",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 23.6,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Multiples one band richer (p25/p75/p90/max)",
+   "ratio_b": 0.45,
+   "epp_gap_pct": 23.6,
+   "adj_gap": 0.57,
+   "verdict": "UNDERVALUED",
+   "legacy_tier": "BUY",
+   "cons_return_2yr": 15.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Multiples one band cheaper (p5/p25/med/p75)",
+   "ratio_b": 1.94,
+   "epp_gap_pct": 23.6,
+   "adj_gap": -0.92,
+   "verdict": "OVERVALUED",
+   "legacy_tier": "AVOID",
+   "cons_return_2yr": 15.4,
+   "price_state": "RICH"
+  },
+  {
+   "variant": "Scenario EPS +1.5pp/yr",
+   "ratio_b": 0.82,
+   "epp_gap_pct": 23.6,
+   "adj_gap": 0.06,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.4,
+   "price_state": "CHEAP"
+  },
+  {
+   "variant": "Scenario EPS -1.5pp/yr",
+   "ratio_b": 1.21,
+   "epp_gap_pct": 23.6,
+   "adj_gap": -0.46,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "WATCHLIST",
+   "cons_return_2yr": 15.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Structural read +0.30 (bullish SCA)",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 23.6,
+   "adj_gap": 0.03,
+   "verdict": "FAIRLY VALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "EPP P/E +3 turns (softer floor)",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 3.0,
+   "adj_gap": -0.27,
+   "verdict": "MODESTLY OVERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.4,
+   "price_state": "FAIR"
+  },
+  {
+   "variant": "Hurdle 10%/yr instead of 15%",
+   "ratio_b": 1.03,
+   "epp_gap_pct": 23.6,
+   "adj_gap": 0.4,
+   "verdict": "MODESTLY UNDERVALUED",
+   "legacy_tier": "ACCUMULATE",
+   "cons_return_2yr": 15.4,
+   "price_state": "FAIR"
+  }
+ ],
+ "robustness_price_states": [
+  "CHEAP",
+  "FAIR",
+  "RICH"
+ ],
+ "summary": "AEP (retrospective, 2021-06-18) ◎ ACCUMULATE — Ratio B 1.03x (32.0% downside to Bear $56 / +31.1% upside to Bull $108) | Adj composite 2.83 vs market 3.10: gap -0.27 [MODESTLY OVERVALUED] | +24% above the EPP floor $67 (15x FY21E $4.44) | Conservative 2-yr case: +15.4% total (+7.7%/yr) | At 18.5x FY21E the 15% hurdle price $109 sits above the BULL case; Regulated utilities' operating earnings +5.7% and retail KWH +0.0% in Q1 2021, forward revenues +14.2% (no FY21 revenue guide, Q1 2021 revenue growth (the statement of income)); the energy transition is live and company-acknowledged; no dated evidence ties the multiple to it.",
+ "sources": [
+  {
+   "id": "AE104",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 08:27 ET, before the open",
+   "title": "American Electric Power FY2020 10-K (Items 1, 1A, 5, 7 and 8)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490421000010/0000004904-21-000010.txt",
+   "supports": "history vintage FY2020; the Q4 2020 quarter (the year's statement of income less the Q3 2020 10-Q's nine months); the 'why' and the theme readings"
+  },
+  {
+   "id": "AE51",
+   "published": "2013-02-15",
+   "filed": "accepted 2013-02-15 07:33 ET, before the open",
+   "title": "AEP Q4 2012 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420413009497/0001144204-13-009497.txt",
+   "supports": "the Q4 2012 print and its earnings guidance"
+  },
+  {
+   "id": "AE71",
+   "published": "2016-02-24",
+   "filed": "accepted 2016-02-23 18:04 ET, after the close: counts from 2016-02-24",
+   "title": "American Electric Power FY2015 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490416000056/0000004904-16-000056.txt",
+   "supports": "history vintage FY2015; the Q4 2015 quarter (Unaudited Quarterly Financial Information); the 'why' and the theme readings"
+  },
+  {
+   "id": "AE72",
+   "published": "2017-02-28",
+   "filed": "accepted 2017-02-27 18:59 ET, after the close: counts from 2017-02-28",
+   "title": "American Electric Power FY2016 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490417000019/0000004904-17-000019.txt",
+   "supports": "history vintage FY2016; the Q4 2016 quarter (Unaudited Quarterly Financial Information); the 'why' and the theme readings"
+  },
+  {
+   "id": "AE73",
+   "published": "2014-01-27",
+   "filed": "accepted 2014-01-27 07:42 ET, before the open",
+   "title": "AEP Q4 2013 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420414004074/0001144204-14-004074.txt",
+   "supports": "the Q4 2013 print and its earnings guidance"
+  },
+  {
+   "id": "AE77",
+   "published": "2015-01-28",
+   "filed": "accepted 2015-01-28 07:46 ET, before the open",
+   "title": "AEP Q4 2014 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000114420415004159/0001144204-15-004159.txt",
+   "supports": "the Q4 2014 print and its earnings guidance"
+  },
+  {
+   "id": "AE101",
+   "published": "2018-02-23",
+   "filed": "accepted 2018-02-22 17:53 ET, after the close: counts from 2018-02-23",
+   "title": "American Electric Power FY2017 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490418000009/0000004904-18-000009.txt",
+   "supports": "history vintage FY2017; the Q4 2017 quarter (Unaudited Quarterly Financial Information); the 'why' and the theme readings"
+  },
+  {
+   "id": "AE102",
+   "published": "2019-02-22",
+   "filed": "accepted 2019-02-21 16:27 ET, after the close: counts from 2019-02-22",
+   "title": "American Electric Power FY2018 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490419000009/0000004904-19-000009.txt",
+   "supports": "history vintage FY2018; the Q4 2018 quarter (Unaudited Quarterly Financial Information); the 'why' and the theme readings"
+  },
+  {
+   "id": "AE103",
+   "published": "2020-02-20",
+   "filed": "accepted 2020-02-20 08:52 ET, before the open",
+   "title": "American Electric Power FY2019 10-K (annual report, exhibit 13)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490420000007/0000004904-20-000007.txt",
+   "supports": "history vintage FY2019; the Q4 2019 quarter (Unaudited Quarterly Financial Information); the 'why' and the theme readings"
+  },
+  {
+   "id": "AE117",
+   "published": "2021-02-25",
+   "filed": "accepted 2021-02-25 07:03 ET, before the open",
+   "title": "AEP Q4 2020 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490421000009/0000004904-21-000009.txt",
+   "supports": "the Q4 2020 print and its earnings guidance"
+  },
+  {
+   "id": "AE118",
+   "published": "2021-04-22",
+   "filed": "accepted 2021-04-22 07:02 ET, before the open",
+   "title": "AEP Q1 2021 earnings (8-K exhibit 99.1)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490421000032/0000004904-21-000032.txt",
+   "supports": "the Q1 2021 print and its earnings guidance"
+  },
+  {
+   "id": "AE130",
+   "published": "2021-04-22",
+   "filed": "accepted 2021-04-22 08:10 ET, before the open",
+   "title": "American Electric Power Q1 2021 10-Q (condensed consolidated statements of income and of changes in equity)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490421000033/0000004904-21-000033.txt",
+   "supports": "the Q1 2021 quarter's revenues, operating income and dividend"
+  },
+  {
+   "id": "AE133",
+   "published": "2020-09-15",
+   "filed": "accepted 2020-09-15 08:04 ET, before the open",
+   "title": "American Electric Power 8-K (Item 3.01, transfer of listing)",
+   "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490420000069/0000004904-20-000069.txt",
+   "supports": "the listing on The NASDAQ Stock Market from 2020-10-01"
+  },
+  {
+   "id": "Y0",
+   "published": "2021-06-18",
+   "title": "Yahoo Finance daily prices, American Electric Power Company, Inc. common stock (NASDAQ: AEP) and S&P 500, truncated at AS_OF",
+   "url": "https://finance.yahoo.com/quote/AEP/history",
+   "supports": "close $82.35 as traded on AS_OF, 52-week range, realized vol, beta, the 10-yr ex-FY16 P/E distribution from 2011-06-20"
+  }
+ ],
+ "warnings": [],
+ "generated": "2026-12-16"
+}
