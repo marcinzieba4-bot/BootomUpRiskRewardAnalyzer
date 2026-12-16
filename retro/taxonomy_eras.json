@@ -4890,6 +4890,18 @@
     "first_seen": "2020-03-16",
     "approx": false,
     "note": "the Virginia law of 2020 Dominion's later filings discuss (D 2014-2017): first in EDGAR full-text search on 2020-03-16 (0001193125-20-073988); no filing of 2001-01-01 to 2020-03-15 names it"
+   },
+   {
+    "term": "Duke Energy Renewables",
+    "first_seen": "2011-05-09",
+    "approx": false,
+    "note": "Duke Energy's later renewables business name (DUK 2008-2009): first in EDGAR full-text search on 2011-05-09 (0001193125-11-132025); no filing of 2001-01-01 to 2011-05-08 names it"
+   },
+   {
+    "term": "Duke Energy Florida",
+    "first_seen": "2013-05-03",
+    "approx": false,
+    "note": "Progress Energy Florida's later name after the 2012 merger (DUK 2008-2009): first in EDGAR full-text search on 2013-05-03 (0001193125-13-197473); no filing of 2001-01-01 to 2013-05-02 names it"
    }
   ]
  }
