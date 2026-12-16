@@ -30,10 +30,19 @@ The method r2 inputs map as follows (retro/README.md, "EXC"; decided before any 
     rule), from the release's own consolidating statements of operations;
   - guided margin step: none (no margin guide); the fifth signal is GAAP EPS growth (the NEE, SO, EIX and AEP set);
   - dividend: the latest declared quarterly rate x4 from the first filing that states it (the 10-Q, 8-K, release or 10-K).
-The kind is DURABLE: no Exelon 10-K of FY2006-FY2008 uses the word cyclical. No disruption theme in taxonomy_eras.json is live for a
-utility holding company in 2008-2009 (OFFSHORE is scoped to IT services), so the builder refuses events, a change of name, a
-distribution and any other live theme until an encoding is decided. The subsidiaries' own securities are never priced; their
-consolidation is in as published. The pending NRG exchange offer (from 2008-10-19) never closed in the range and is not encoded.
+The kind is DURABLE: no Exelon 10-K of FY2006-FY2012 uses the word cyclical. No disruption theme in taxonomy_eras.json is live for a
+utility holding company in 2008-2013 (OFFSHORE is scoped to IT services; CLOUD, live from 2012-10-30, to on-premise IT, and no Exelon
+10-K of FY2009-FY2012 contains the word cloud), so the builder refuses events, a change of name, a distribution and any other live
+theme until an encoding is decided. The subsidiaries' own securities are never priced; their
+consolidation is in as published. The pending NRG exchange offer (from 2008-10-19) never closed and is not encoded.
+
+2010-2013 (retro/README.md, "EXC 2010-2013"): four more vintages (the FY2009-FY2012 10-Ks; a year from 2006 that Item 6 no longer prints
+is carried from the latest earlier vintage, 'carried_from'), GAAP every year (FY09 $4.09, FY10 $3.87, FY11 $3.75, FY12 $1.42), each kept
+by the one-off tests on its Q4 release's listed items, the purchase accounting's amortization of the acquired Constellation commodity
+contract intangibles read as recurring (acquired intangibles); no filing of 2010-2013 gives a GAAP EPS range, so the last full year's
+GAAP EPS stands on every date (the adjusted ranges display only); Constellation Energy, BGE included, is in the figures from its
+2012-03-12 merger as published (a BGE column in the releases' consolidating statements; the deliveries signal stays ComEd and PECO);
+the dividend $0.31 a quarter from the Q1 2013 10-Q.
 
 Weekly dates (--weekly START END): one per ISO week, the week's last trading day, except in a week with an earnings release, where it
 is the first trading day after it. Every earnings 8-K of 2007-2009 was accepted before the open; the four released on a Friday
@@ -43,6 +52,7 @@ Output goes to staging/retrospective/EXC until the series is added to the archiv
 
 Usage
   python3 retro/build_exc.py --weekly 2008-01-01 2009-12-31
+  python3 retro/build_exc.py --weekly 2010-01-04 2013-12-31
   python3 retro/build_exc.py 2008-01-24
 Then: python3 retro/retro_tool.py --archive staging/retrospective run staging/retrospective/EXC/<AS_OF>
 """
@@ -306,14 +316,20 @@ def build(as_of, facts, raw, spx, engine, out):
 
     # ── era-dependent text: no disruption theme in the registry is live for a utility holding company on these dates ──
     live = sorted(((t["live_from"], k, t["scope"]) for k, t in retro_tool.load_taxonomy()["themes"].items() if t["live_from"] <= as_of))
-    assert [k for _, k, _ in live] == ["OFFSHORE"], (as_of, "a live theme needs its scope reading for EXC first", live)
+    # (EXC 2010-2013) CLOUD, live from 2012-10-30, is scoped to on-premise IT: read as out of scope, as no Exelon 10-K of FY2009-FY2012
+    # contains the word cloud (the vintage's 'theme_note'); any later theme needs its reading first
+    assert [k for _, k, _ in live] in (["OFFSHORE"], ["OFFSHORE", "CLOUD"]), (as_of, "a live theme needs its scope reading for EXC first", live)
+    assert len(live) == 1 or h.get("theme_note"), (as_of, "the vintage needs its reading of the live themes' words")
     stage, watch, factors = "none", [], []
     sig_name, trigger = "Disruption theme: none in scope", "No live disruption theme covers utilities"
     theme_summary = "no theme in the registry is live for a utility holding company on this date; none has dated evidence"
     key_tail = ("Generation's nuclear fleet carries most of the earnings; ComEd\n"
                 "  and PECO the rest; the bear needs power prices and the fleet to give way.")
     why = h["why"] + (f"; no disruption theme in the registry is live for a utility holding company on this date (OFFSHORE is scoped to "
-                      f"'{live[0][2]}'), so the watch list is empty")
+                      f"'{live[0][2]}'), so the watch list is empty" if len(live) == 1 else
+                      "; no disruption theme in the registry covers a utility holding company on this date: "
+                      + "; ".join(f"{k} (live from {d}) is scoped to '{sc}'" for d, k, sc in live)
+                      + f"; {h['theme_note']}, so the watch list is empty")
     kind, pit_risk = "DURABLE", 2
     cat3 = (f"(3) The {fy_now} outlook — GAAP EPS ${money(eps_now)} ({how}); no revenue or margin guide in numbers" if eg else
             f"(3) The {fy_now} outlook — no GAAP EPS guide for the year in scope; no revenue or margin guide in numbers")
