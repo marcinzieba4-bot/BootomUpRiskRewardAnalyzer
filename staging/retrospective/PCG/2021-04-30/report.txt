@@ -1,0 +1,149 @@
+
+════════════════════════════════════════════════════════════════════════
+  PCG  ·  PG&E Corporation  ·  $11.32  ·  RETROSPECTIVE as of 2021-04-30
+  Signal: ✕ AVOID   Ratio B: infx   Adj gap: -1.75  [OVERVALUED]
+  Point-in-time: 21 sources, latest published 2021-04-30; latest print Q1 2021 (Apr 29)
+════════════════════════════════════════════════════════════════════════
+
+  SEGMENT REVENUE BRIDGE  (FY2021E revenues, USD bn  →  FY2023E BEAR / BULL)
+  ──────────────────────────────────────────────────────────────────────
+  Operating segment            FY2021E      Bear      Bull    Δ Bear    Δ Bull
+  ──────────────────────────────────────────────────────────────────────
+  Electric                  $    15.2  $  15.2  $  15.9      +0.0      +0.7
+    +8.8% revenues in FY20
+  Natural gas               $     5.0  $   5.0  $   5.3      +0.0      +0.3
+    +5.1% revenues in FY20
+  ──────────────────────────────────────────────────────────────────────
+  TOTAL                     $    20.2  $  20.2  $  21.2      +0.0      +1.0
+  FY2021E = FY20 $18.47B × (1 + 9.5%: no FY21 revenue guide in numbers, Q1 2021 revenue as reported, applied to the year (no FY21 revenue guide)); split pro rata to FY20 operating revenues by line (the statement of income)
+  Q1 2021 (Apr 29): revenues $4.72B +9.5%; Utility earnings n/r, electric revenues +11.7%;
+  operating margin 6.45% (-876.0bp); pre-tax margin 0.53% (-732.0bp); EPS from operations $0.06 vs $0.57
+  Activity: total operating revenues $4,716M vs $4,306M a year earlier; Pacific Gas and Electric Company earnings from operations not reported (the release reconciles PG&E Corporation's only, from Q1 2013): n/r; electric operating revenues $3,395M vs $3,040M; operating income $304M, income before income taxes $25M; the release's statement of income prints no dividend row (dividends suspended from the fourth quarter of 2017); EPS GAAP net $0.06 vs $0.57 (non-GAAP core earnings $0.23 vs $0.89, which exclude the amortization of the Wildfire Fund contribution, a recurring expense, so GAAP is used); non-core items excluded from non-GAAP core earnings: 2019-2020 wildfire-related costs, net of insurance, Prior period net regulatory recoveries, Amortization of Wildfire Fund contribution, Bankruptcy and legal costs, Investigation remedies
+  FY21: no revenue or margin guide in numbers (BASE takes Q1 2021 revenue growth as reported); GAAP EPS $0.14 from the Q1 2021 release: 'PG&E Corporation is adjusting 2021 GAAP earnings guidance in the range of $0.07 to $0.21 per share, which includes non-core items.'; shown only: 'On a non-GAAP basis, the guidance range for projected 2021 core earnings is reaffirmed at $0.95 to $1.05 per share.' (Q1 2021 release, non-GAAP core EPS, which also excludes the amortization of the Wildfire Fund contribution (a recurring expense of each year of the fund's life))
+
+  FY2021E EPS check:  $20.2B × -5.1% pre-tax × (1−-38.4%) ÷ 2.131B  =  $-0.67  (FY2021E: GAAP EPS guide, the Q1 2021 release's GAAP EPS range $0.07 to $0.21, midpoint = $0.14 (GAAP diluted EPS, which includes the year's estimated non-core items (Bankruptcy and legal costs, Investigation remedies, Amortization of Wildfire Fund contribution, 2019-2020 wildfire-related costs, Net securitization inception impact, Prior period net regulatory recoveries); the company's non-GAAP core range also excludes the amortization of the Wildfire Fund contribution, a recurring expense); the Q1 2021 release's non-GAAP core $0.95-1.05 is non-GAAP core EPS, which also excludes the amortization of the Wildfire Fund contribution (a recurring expense of each year of the fund's life), so it is shown only)
+  FY2023E BEAR check: $20.2B × -5.1% ÷ 2.668B  =  $-0.53  (scenario $0.10)
+  FY2023E BULL check: $21.2B × -4.7% ÷ 2.668B  =  $-0.52  (scenario $0.14)
+  Every 1pp of pre-tax margin ≈ $0.13 EPS ≈ $2/share at the median P/E
+
+  ① SIGNAL DASHBOARD
+  Signal                               BEAR     BASE     BULL    XBULL       NOW  Score
+  ──────────────────────────────────────────────────────────────────────
+  Utility earnings growth           -1123.0%  ≥-560.0%    ≥4.0%  ≥340.0%       n/r  ◦ BASE  ██░░
+  Electric revenue growth            -17.0%   ≥-7.0%    ≥2.0%   ≥12.0%    +11.7%  ▲ BULL  ███░
+  Revenue growth                     -16.0%   ≥-5.0%    ≥6.0%   ≥59.0%     +9.5%  ▲ BULL  ███░
+  Operating margin change           -14390.0bp  ≥-7420.0bp  ≥-450.0bp  ≥7780.0bp  -876.0bp  ◦ BASE  ██░░
+  EPS growth (GAAP)                 -125.0%  ≥-57.0%   ≥10.0%   ≥60.0%    -89.5%  ⚠ BEAR  █░░░
+  Disruption theme: none in scope    +1.0/4   ≥2.0/4   ≥3.0/4   ≥4.0/4    +2.0/4  ◦ BASE  ██░░
+
+  Proxy composite:    2.20 / 4.00
+  Market composite:   3.75 / 4.00  (back-solved from $11 + 15% hurdle)
+  SCA adjustment:    +0.10  ·  EPP-distance adj -0.30  →  Adj composite 2.00  →  Gap -1.75  [OVERVALUED]
+
+  Structural factors:
+    +  Franchise: FY20 revenues +7.8%; Q1 Utility earnings from operations n/r (not reported from Q1 2013), operating margin 6.45% (-876bp)  (+0.40 × 20%  =  +0.080)
+    -  Multiple: 80.9x FY21E vs a 14.0x 10-yr ex-FY20 median (98th percentile of its own range)  (-0.50 × 25%  =  -0.125)
+    +  Growth vs own history: no FY21 revenue guide in numbers, Q1 2021 revenue as reported +9.5% vs a 2.2% 9-yr median  (+0.50 × 20%  =  +0.100)
+    +  FY20 free cash flow $(26.82)B (consolidated), dividend $0.00 a year, no common stock dividends paid in 2020 (suspended from the fourth quarter of 2017); common stock issued $7,582M, none repurchased (the statement of cash flows)  (+0.30 × 15%  =  +0.045)
+
+  ② BEAR CASE ANATOMY  (what variables need to do for BEAR to materialise)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                             Current  Bear val  Move    Trigger
+  Utility earnings growth                n/r  -1123.0%     n/r  Rate cases and cost recovery go again…
+  Electric revenue growth             +11.7%    -17.0%  -28.7%  Electric rates, loads and procurement…
+  Revenue growth                       +9.5%    -16.0%  -25.5%  Gas and power prices and volumes fall
+  Operating margin change           -876.0bp  -14390.0bp  -13514.0bp  Costs and charges outrun revenues
+  EPS growth (GAAP)                   -89.5%   -125.0%  -35.5%  GAAP earnings per share fall
+  Disruption theme: none in scope     +2.0/4    +1.0/4  -1.0/4  No live disruption theme covers utili…
+
+  Bear composite:  1.00  →  Bear scenario price: ~$1  (model)  /  $1 (defined)
+  Bear probability (proxy model):  14.7%
+
+  KEY TRIGGER: Utility earnings growth went from n/r (Q4 2020) to n/r (Q1 2021);
+  the bear case needs electric revenues (+11.7% now) and revenues
+  (+9.5% now) to give way as well. the Utility's rate-regulated earnings on its rate base carry almost
+  all of it; the bear needs the rate cases to give way.
+
+  ③ UPDATED EPP  (floor anchored on TODAY's fundamentals × trough multiple)
+  ──────────────────────────────────────────────────────────────────────
+  Today's normalized EPS:          $0.14  (FY2021E: GAAP EPS guide, the Q1 2021 release's GAAP EPS range $0.07 to $0.21, midpoint = $0.14 (GAAP diluted EPS, which includes the year's estimated non-core items (Bankruptcy and legal costs, Investigation remedies, Amortization of Wildfire Fund contribution, 2019-2020 wildfire-related costs, Net securitization inception impact, Prior period net regulatory recoveries); the company's non-GAAP core range also excludes the amortization of the Wildfire Fund contribution, a recurring expense); the Q1 2021 release's non-GAAP core $0.95-1.05 is non-GAAP core EPS, which also excludes the amortization of the Wildfire Fund contribution (a recurring expense of each year of the fund's life), so it is shown only)
+  Min viable P/E at panic:          12x  [median of calendar-year P/E lows: 2011 10.3x, 2012 12.3x, 2013 14.7x, 2014 11.3x, 2015 15.3x, 2016 13.6x, 2017 12.1x, 2018 4.4x, 2019 1.0x, 2021 75.1x]
+  ────────────────────────────────────────────────────────────
+  UPDATED EPP:                     $2/share
+  Current $11 vs Updated EPP $2:  +574%  ⚠ far above floor — large drawdown room
+  Bear $1 vs Updated EPP $2:  -40%  ← bear sits below the floor (multiple-driven)
+  EPP-distance adjustment (v2):    -0.30 on the composite
+
+  ④ CONSERVATIVE GROWTH  (2-yr, signals at BASE lower bound — no tailwinds)
+  ──────────────────────────────────────────────────────────────────────
+  Signal                              Conservative  vs Current  Rationale
+  Utility earnings growth                   -560.0        n/r   BASE floor (not reported now)
+  Electric revenue growth                     -7.0      -18.7   BASE floor (vs +12 now)
+  Revenue growth                              -5.0      -14.5   BASE floor (vs +10 now)
+  Operating margin change                  -7420.0    -6544.0   BASE floor (vs -876 now)
+  EPS growth (GAAP)                          -57.0      +32.5   BASE floor (vs -90 now)
+  Disruption theme: none in scope              2.0       +0.0   BASE floor (vs +2 now)
+
+  Conservative 2yr EPS:   $0.14 × (1+0.0%)² = $0.14
+  At 14x P/E (conservative):  $2/share
+  + Cumul. dividends (2yr):  +$0.00/share
+  ────────────────────────────────────────────────────────────
+  Conservative 2yr price:     $2  (▼9 from $11)
+  Conservative total return:  -83% over 2yr  = -41%/yr
+
+  0.0% EPS growth is what is left once the premium multiple (80.9x)
+  mean-reverts to 14x. Breakeven at 14x needs FY2023E EPS of $0.81,
+  i.e. 140.3%/yr — the multiple, not the business, is the risk.
+
+  ⑤ VOLATILITY CONTEXT
+  ──────────────────────────────────────────────────────────────────────
+  52-week range:        $8.35  –  $13.34  (at 60th pct of range)
+  Annual dividend:      $0.00/share  (yield 0.0%)
+  Realized vol (1yr):   40% annualized
+  Beta vs broad market: 0.76
+  1-sigma range (1yr):  $7  –  $16  ($11 ± 40%)
+  2-sigma range (1yr):  $2  –  $20
+  ────────────────────────────────────────────────────────────
+  Bear $1 requires:  ~2.3σ price move  (unusual — requires fundamental break)
+  A regulated electric and natural gas utility holding company with a 0.8 beta: the stock is +32% off its July
+  low while Utility earnings growth went from n/r (Q4 2020) to n/r (Q1 2021).
+  The rally is in the multiple, not the numbers.
+
+  ⑥ SCENARIO PROBABILITIES  (proxy model vs market-implied)
+  ──────────────────────────────────────────────────────────────────────
+  Scenario     EPS    P/E     Price   Proxy%   Market%     Gap  Description
+  BEAR        0.10   5.5x  $      1    14.7%      1.2%   +13.5pp  EPS -15.5%/yr (worst year FY11-FY19, capped at 0%); P/E to its 10th pct
+  BASE        0.13  14.0x  $      2    51.3%      4.3%   +47.0pp  EPS -2.4%/yr (Q1 revenue + margin + buyback); P/E at its 10-yr ex-FY20 median
+  BULL        0.14  16.6x  $      2    28.6%     15.0%   +13.6pp  EPS +1.2%/yr (FY11-FY19 CAGR, at least BASE); P/E holds its 75th pct
+  XBULL       0.17  18.0x  $      3     5.4%     79.5%   -74.1pp  EPS +8.6%/yr (best 2-yr run FY11-FY19, at least BULL); P/E at its 90th pct
+
+  Proxy EV (2yr): $2  /  Market EV: $3  /  Current: $11
+  Conservative EV (2yr, ④): $2 + $0.00 divs = $2 total value
+  Downside (→ Bear $1): 91.2%   Upside (→ Bull $2): -82.3%   Ratio B infx  →  ✕ AVOID
+
+  To earn the 15%/yr hurdle from $11 the market needs $15 in two years —
+  above the BULL case. That is a market composite of 3.75 against a model
+  read of 2.00: the price asks for more than the numbers support.
+
+  ⑦ ROBUSTNESS  (each line changes one input; classification uses the same rules)
+  ──────────────────────────────────────────────────────────────────────
+  Variant                                       Ratio B  EPP gap  Adj gap  Verdict
+  Main case                                        infx    +574%    -1.75  OVERVALUED / AVOID
+  Multiples one band richer (p25/p75/p90/max)      infx    +574%    -1.77  OVERVALUED / AVOID
+  Multiples one band cheaper (p5/p25/med/p75)      infx    +574%    -1.75  OVERVALUED / AVOID
+  Scenario EPS +1.5pp/yr                           infx    +574%    -1.75  OVERVALUED / AVOID
+  Scenario EPS -1.5pp/yr                           infx    +574%    -1.75  OVERVALUED / AVOID
+  Structural read +0.30 (bullish SCA)              infx    +574%    -1.45  OVERVALUED / AVOID
+  EPP P/E +3 turns (softer floor)                  infx    +439%    -1.75  OVERVALUED / AVOID
+  Hurdle 10%/yr instead of 15%                     infx    +574%    -1.75  OVERVALUED / AVOID
+
+════════════════════════════════════════════════════════════════════════
+  Key catalysts to watch (from the as-of date):
+  (1) Q2 print (late July) — the next read on the Utility's earnings (n/r now) and electric revenues (+11.7% now)
+  (2) Margins — operating -876.0bp and pre-tax -732.0bp in Q1 2021: rate cases, power prices and charges
+  (3) The FY21 outlook — GAAP EPS $0.14 (the Q1 2021 release's GAAP EPS range $0.07 to $0.21, midpoint); no revenue or margin guide in numbers
+  (4) Free cash flow — FY20 net cash used in operating activities $19,130M and capital expenditures $7,690M (consolidated: the Utility's investment in its rate base above all; 2020's operating cash flow holds the wildfire claims paid under the Plan of Reorganization)
+  (5) Capital return at 81x — no common stock dividends paid in 2020 (suspended from the fourth quarter of 2017); common stock issued $7,582M, none repurchased (the statement of cash flows): management's own read of the multiple
+  ✕ AVOID  |  EPP floor $2  |  ADD below ~$2  |  TRIM above $2
+════════════════════════════════════════════════════════════════════════
+
