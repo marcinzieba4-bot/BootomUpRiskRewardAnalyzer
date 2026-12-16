@@ -30,7 +30,7 @@ for d in sorted(x for x in glob.glob(os.path.join(REPO, "staging", "retrospectiv
     now = float(re.search(r'^EPP_TODAY_EPS\s+= ([\d.]+)', m, re.M).group(1))
     g = re.search(r"(FY\d{4}E): operating EPS guide, the (.+?)'s operating EPS range \$([\d.]+-[\d.]+)", eps)
     n = re.search(r"(FY\d{4}E): (?:no operating EPS guide for the year in scope|the .+? also excludes recurring items, so it gives no "
-                  r"field); (FY\d\d)'s operating \$([\d.]+) stands|(FY\d{4}E): no operating EPS guide for the year in scope, (FY\d\d)'s", eps)
+                  r"field); (FY\d\d)'s (?:operating|GAAP) \$([\d.]+) stands|(FY\d{4}E): no operating EPS guide for the year in scope, (FY\d\d)'s", eps)
     src = f"the {g.group(2)}'s ${g.group(3)}" if g else f"last full year, {n.group(2) or n.group(5)}"
     fyl = g.group(1) if g else (n.group(1) or n.group(4))
     q = re.search(r"latest print (Q\d \d{4})", a["summary"]) or re.search(r'"quarter": "(Q\d \d{4})"', m)
